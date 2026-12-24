@@ -2176,7 +2176,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'providence-day': {
         kind: 'scope',
-        text: 'Transitional Kindergarten at the 1–6 p.m. tier, five days a week, billed monthly at $750. The yearly total assumes 9 billing months, and the school states outright that its number of billing months is not published. TK dismisses at 1:00 p.m., so this covers 5 hours a day; Grades 1–5 at 3–6 p.m. is $470/mo, and there is no drop-in option.',
+        text: 'Transitional Kindergarten at the 1–6 p.m. tier, five days a week, billed monthly at $750. The yearly total assumes 9 billing months, because the school does not publish the number. TK dismisses at 1:00 p.m., so this covers 5 hours a day; Grades 1–5 at 3–6 p.m. is $470/mo, and there is no drop-in option.',
       },
       'charlotte-prep': { kind: 'scope', text: 'Prep publishes annual prices. The highest is the Early School’s Pre-Primary/Primary Extended Day, 12:00–5:30 p.m., at $5,900 a year. The monthly figure above spreads that over 10 months, not a rate the school quotes. The K–8 After School Program, 3:00–5:30 p.m., is $4,500 a year, and drop-in care is $20 an hour.' },
       'trinity-episcopal': { kind: 'scope', text: 'Trinity Extended Day has one monthly rate for every grade K–8: $380, or $355 for each additional sibling. It runs from dismissal to 6:00 p.m., and the school publishes no days-a-week pricing. The yearly total assumes 9 billing months, which the school does not publish.' },
@@ -2299,7 +2299,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'covenant-day': {
         kind: 'scope',
-        text: '19 distinct camps named on the public 2026 page — a per-camp count, not the per-week session count most schools beside it publish. The school separately markets "29 camps"; per-week variants and portal-only offerings likely account for the difference.',
+        text: '19 distinct camps named on the public 2026 page — a per-camp count, not the per-week session count most schools beside it publish. The school gives its total as 29 camps, which likely includes per-week versions and camps listed only in its sign-up portal.',
       },
       'charlotte-prep': { kind: 'scope', text: '35 camps on the school’s own 2027 summer page, each counted once however many weeks it runs. Nike Soccer Camp, run on campus by US Sports Camps, is included.' },
       'trinity-episcopal': { kind: 'scope', text: '83 camp sessions in the school’s own 2026 grid, from 71 distinct camps. A camp offered in two weeks counts twice.' },
@@ -2344,11 +2344,11 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-latin': {
         kind: 'official',
-        text: 'The school states camps are "open to all campers ages 3.5 - 18 years old". Age is calculated as of August 1, 2027, and all Pre-K campers must be toilet trained.',
+        text: 'Camps are open to all campers ages 3.5 to 18. Age is calculated as of August 1, 2027, and all Pre-K campers must be toilet trained.',
       },
       'providence-day': {
         kind: 'official',
-        text: 'The brochure says campers must be "at least four years old by January 1, 2027"; the About page states ages 4.5 to 18. Both are the school’s own wording.',
+        text: 'The brochure says campers must be at least four years old by January 1, 2027, while the About page gives ages 4.5 to 18.',
       },
       'charlotte-country-day': {
         kind: 'scope',
@@ -2360,7 +2360,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       cannon: {
         kind: 'official',
-        text: 'The school states Camp Cannon is "open to all children ages 4 to 18". Campers must be fully potty trained, and only camps matching a child’s age appear during online registration.',
+        text: 'Camp Cannon is open to all children ages 4 to 18. Campers must be fully potty trained, and only camps matching a child’s age appear during online registration.',
       },
       'covenant-day': {
         kind: 'scope',

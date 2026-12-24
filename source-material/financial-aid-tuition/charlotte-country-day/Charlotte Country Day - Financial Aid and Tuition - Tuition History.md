@@ -74,8 +74,8 @@ calculation would produce — the school rounds each band to a clean figure. Exa
 | Grades 5–8 | $31,142.86 | **$31,145** | 4.99% |
 | Grades 9–12 | $32,452.38 | **$32,450** | 5.01% |
 
-This confirms the school's "5.0%" claim is accurate to rounding, and it validates using
-the real published figures rather than the derived ones in any year-over-year chart.
+So the school’s 5.0% figure is right once you allow for rounding. This page uses the prices the
+school published, not ones we worked out.
 
 ## Year-over-year increases (computed from the published figures above, for reference only)
 

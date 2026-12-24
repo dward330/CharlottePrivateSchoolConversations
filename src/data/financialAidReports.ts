@@ -164,7 +164,7 @@ const COUNTRY_DAY: FinancialAidReport = {
     {
       icon: 'info',
       title: 'Unpublished ≠ deficient.',
-      body: '"Not published" flags a transparency gap — never a judgment that the aid program is small or unwelcoming.',
+      body: '"Not published" only means the school has not posted the answer. It is never a judgment that the aid program is small or unwelcoming.',
     },
     {
       icon: 'clock',
@@ -197,7 +197,7 @@ const COUNTRY_DAY: FinancialAidReport = {
         { label: 'Grades 9–12', amount: 34075, prior: 32450, delta: '+5.0%' },
       ],
       figureNote:
-        'Five bands cover all 14 grades — the school has never priced individual grades. Tuition covers "the core educational experience including technology," per the school\'s wording. 2025–26 rates are the school\'s own published figures, recovered from archived copies of the tuition page.',
+        'Five price bands cover all 14 grades, so there is no separate price for each grade. The school says tuition covers the core educational experience, including technology. The 2025–26 rates are the school\'s own, from archived copies of its tuition page.',
       boxes: [
         { tag: 'NOT PUBLISHED', title: 'Four tuition-table specifics', body: '' },
       ],
@@ -225,7 +225,7 @@ const COUNTRY_DAY: FinancialAidReport = {
       figureNote:
         'Scale $0–700. A bounded estimate per division, not an itemized fee schedule — covers textbooks & supplies (gr. 5–12), activity fees, and athletic fees. Enrollment deposit: 10% of tuition, credited toward tuition due.',
       componentsTitle: 'Fourteen confirmed cost components — 3 unpriced',
-      componentsAside: 'All-in estimate not built: 21% unpriced, plus 21% in a range only',
+      componentsAside: 'No all-in estimate: 21% of the costs have no published price, and another 21% have only a range',
       components: [
         { label: 'Tuition — five bands, priced', status: 'priced' },
         { label: 'Textbooks & supplies · in range only', status: 'range' },
@@ -282,7 +282,7 @@ const COUNTRY_DAY: FinancialAidReport = {
         },
         {
           tag: 'NOT PUBLISHED',
-          body: 'No appeals process · no mid-year change-of-circumstance policy. **Hazard:** a stale portal page still names the old SSS platform — the live admissions page (Clarity) is the one to trust.',
+          body: 'No appeals process · no mid-year change-of-circumstance policy. **Good to know:** one portal page mentions the older SSS platform. Apply through Clarity, as the admissions page says.',
         },
       ],
       source:
@@ -347,7 +347,7 @@ const COUNTRY_DAY: FinancialAidReport = {
           figure: '10×',
           label: 'Ten-month plan',
           detail:
-            'Automatic bank draft. Whether it carries a fee or interest is not stated — absence of a published fee is not a statement that none is charged.',
+            'Automatic bank draft. The school does not say whether it carries a fee or interest, so ask before you choose it.',
         },
       ],
       boxes: [
@@ -381,7 +381,7 @@ const COUNTRY_DAY: FinancialAidReport = {
         },
       ],
       questionsNote:
-        'Each is unanswerable from published sources and materially affects what a family pays or receives.',
+        'The school does not publish these answers, and each one affects what a family pays or receives.',
       questions: [
         'Which school year does each published aid figure describe: $9.4M to 341 students, or $10.1M to 347? And which enrollment is the ~20% share measured against?',
         'What are this year\'s average and median awards, the range — and does any award cover full tuition?',
@@ -403,7 +403,7 @@ const CANNON: FinancialAidReport = {
     {
       icon: 'info',
       title: 'Unpublished ≠ deficient.',
-      body: '"Not published" flags a transparency gap — never a judgment that the aid program is small or unwelcoming.',
+      body: '"Not published" only means the school has not posted the answer. It is never a judgment that the aid program is small or unwelcoming.',
     },
     {
       icon: 'clock',
@@ -413,7 +413,7 @@ const CANNON: FinancialAidReport = {
     {
       icon: 'book',
       title: 'K–12 aid only.',
-      body: 'Tuition assistance while enrolled — not college aid. Not financial advice. Roughly 81% of this series\' questions could be answered from published sources.',
+      body: 'Tuition assistance while enrolled — not college aid. Not financial advice. Published sources answer roughly 81% of the questions in this series.',
     },
   ],
   sections: [
@@ -435,13 +435,13 @@ const CANNON: FinancialAidReport = {
         { label: 'Grades 9–12', amount: 32070, prior: 30690, delta: '+4.5%' },
       ],
       figureNote:
-        'Five bands, priced by band rather than by individual grade. What tuition includes is not stated affirmatively. The live site publishes only current rates, but archived copies of the tuition page carry 2021–22 through 2025–26 — every band rose about 4.5% into 2026–27.',
+        'Five bands, priced by band rather than by individual grade. The school does not say what tuition includes. The live site publishes only current rates, but archived copies of the tuition page carry 2021–22 through 2025–26 — every band rose about 4.5% into 2026–27.',
       boxes: [{ tag: 'NOT PUBLISHED', title: 'Tuition-table specifics', body: '' }],
       bullets: [
         'New-student vs returning-student rates',
         'Half-day, part-week or partial-enrollment variants for JrK or K',
-        'What tuition includes, stated affirmatively',
-        'Rate history on the live site — recovered only from archived copies',
+        'What tuition includes',
+        'Past years\' tuition rates (ours come from archived copies of its page)',
       ],
       source:
         'cannonschool.org — [Tuition & Affordability](https://www.cannonschool.org/admission/tuition-and-fees), retrieved 23 Jul 2026',
@@ -454,7 +454,7 @@ const CANNON: FinancialAidReport = {
       // Cannon publishes a grade-by-grade fee schedule rather than per-division
       // ranges, so this section renders the component grid only.
       componentsTitle: 'Ten confirmed components for a Grade 9 student — 4 unpriced',
-      componentsAside: 'All-in estimate not built: 40% unpriced > 33% threshold',
+      componentsAside: 'No all-in estimate: 40% of the costs have no published price, and our limit is 33%',
       components: [
         { label: 'Tuition — five bands, priced', status: 'priced' },
         { label: 'Required class trip · $400 (gr. 9)', status: 'priced' },
@@ -468,7 +468,7 @@ const CANNON: FinancialAidReport = {
         { label: 'Tuition Refund Plan · no rate', status: 'unpriced' },
       ],
       componentsNote:
-        'Four of the ten items have no published price. The estimate is built only where at least two-thirds can be priced, so none is shown. For the Lower School the question does not arise — the 2026–27 fee document lists cost categories with no dollar figures at all, though the 2024–25 edition did price them.',
+        'Four of the ten items have no published price. The estimate is built only where at least two-thirds can be priced, so none is shown. There is no Lower School estimate either, because the 2026–27 fee list names the costs without prices. The 2024–25 list did give prices.',
       boxes: [
         {
           title: 'Deposit, 2026–27',
@@ -520,7 +520,7 @@ const CANNON: FinancialAidReport = {
         },
         {
           tag: 'NOT PUBLISHED',
-          body: 'No process to appeal or ask for a second look · no policy for a mid-year change in a family\'s situation · no exact release date for aid decisions (only that first-round offers come in March). **Hazard:** the total awarded appears only in the Student Profile, a document written for college admissions offices. A family reading the financial aid page top to bottom would never see it.',
+          body: 'No process to appeal or ask for a second look · no policy for a mid-year change in a family\'s situation · no exact release date for aid decisions (only that first-round offers come in March). **Good to know:** the total awarded is only in the Student Profile, which the school writes for college admissions offices. It is not on the financial aid page.',
         },
       ],
       source:
@@ -542,19 +542,19 @@ const CANNON: FinancialAidReport = {
       ],
       rangeMax: 26000,
       figureNote:
-        'Scale $0–26,000. No grant covers full tuition. The school also states that maximum-grant families pay $3,000 per student per year — which does not reconcile with the $26,000 ceiling against $32,070 Grades 9–12 tuition, a difference of $6,070 rather than $3,000.',
+        'Scale $0–26,000. No grant covers full tuition. The school also says families with the largest grants pay $3,000 per student per year. But a $26,000 grant toward $32,070 Grades 9–12 tuition would leave $6,070, not $3,000. Ask the school how the two fit together.',
       boxes: [
         {
           title: 'No merit track',
-          body: 'On two separate pages, Cannon states plainly that it offers no merit scholarships, and specifically no academic, arts or athletics scholarships. All grants are strictly need-based. A grant is not a loan: it does not have to be paid back to the school.',
+          body: 'Cannon does not offer merit scholarships, and that includes academic, arts and athletics scholarships. All grants are strictly need-based. A grant is not a loan: it does not have to be paid back to the school.',
         },
         {
           tag: 'NOT PUBLISHED',
-          body: 'No sibling tuition discount · no employee remission · no clergy, military or first-responder discount · no indexed or variable tuition. The pages are silent rather than negative — silence is not a stated "no". A sibling rate *is* published for bus service ($1,890 vs $1,990 round-trip).',
+          body: 'No sibling tuition discount · no employee remission · no clergy, military or first-responder discount · no indexed or variable tuition. The school does not mention these discounts either way, so it is worth asking. A sibling rate *is* published for bus service ($1,890 vs $1,990 round-trip).',
         },
         {
           title: 'State program ending',
-          body: 'North Carolina Opportunity Scholarship participation concludes after 2025–26. Recipients ran 11 ($45,000) in 2020–21 to 149 ($654,168) in 2024–25; the 2025–26 figure is not published in a retrieved source.',
+          body: 'North Carolina Opportunity Scholarship participation concludes after 2025–26. Recipients ran 11 ($45,000) in 2020–21 to 149 ($654,168) in 2024–25; a 2025–26 figure is not published.',
         },
       ],
       source:
@@ -629,7 +629,7 @@ const CANNON: FinancialAidReport = {
         },
       ],
       questionsNote:
-        'Each is unanswerable from published sources and materially affects what a family pays or receives.',
+        'The school does not publish these answers, and each one affects what a family pays or receives.',
       questions: [
         'Which figure governs the largest grants — the published $26,000 Grades 9–12 ceiling, or the statement that maximum-grant families pay $3,000 per student per year?',
         'What is the average grant, and the median? How many students or families receive aid?',
@@ -652,7 +652,7 @@ const CHARLOTTE_CHRISTIAN: FinancialAidReport = {
     {
       icon: 'info',
       title: 'Unpublished ≠ deficient.',
-      body: '"Not published" flags a transparency gap — never a judgment that the aid program is small or unwelcoming.',
+      body: '"Not published" only means the school has not posted the answer. It is never a judgment that the aid program is small or unwelcoming.',
     },
     {
       icon: 'clock',
@@ -687,8 +687,8 @@ const CHARLOTTE_CHRISTIAN: FinancialAidReport = {
         'Caveat: in 2023–24 the school grouped grades 1–5 and 6–8; from 2024–25 it groups 1–4 and 5–8. Grade five moved bands, so those two rows are not strictly like-for-like across that boundary.',
       boxes: [
         {
-          title: 'What tuition includes — stated affirmatively',
-          body: 'Unusually, the school says: daily lunch by a contracted food service · textbooks and language arts novels · instructional technology support and an assigned device (iPad gr. 5–8, MacBook Air for Upper School) · the middle and upper school two-day spiritual life retreat and field trips · caps and gowns for seniors.',
+          title: 'What tuition includes',
+          body: 'The school says tuition covers: daily lunch by a contracted food service · textbooks and language arts novels · instructional technology support and an assigned device (iPad gr. 5–8, MacBook Air for Upper School) · the middle and upper school two-day spiritual life retreat and field trips · caps and gowns for seniors.',
         },
       ],
       source:
@@ -722,7 +722,7 @@ const CHARLOTTE_CHRISTIAN: FinancialAidReport = {
         { label: 'Clarity aid application fee · $65', status: 'priced' },
       ],
       componentsNote:
-        'The enrollment fee of $1,500 per student is non-refundable but applied to the tuition balance. The $300 installment fee includes the required $250 Tuition Protection Program, which leaves a $50 difference. The school does not publish an athletics participation fee or a fine arts schedule. That is not the same as confirming no such costs exist.',
+        'The enrollment fee of $1,500 per student is non-refundable but applied to the tuition balance. The $300 installment fee includes the required $250 Tuition Protection Program, which leaves a $50 difference. The school does not publish an athletics participation fee or a fine arts schedule, so ask whether there are costs for either.',
       stats: [
         { value: '$21,600', label: 'Early Education all-in, common case (JK–K)' },
         { value: '$27,355', label: 'Upper School all-in, common case (gr. 9–12)' },
@@ -767,7 +767,7 @@ const CHARLOTTE_CHRISTIAN: FinancialAidReport = {
         },
         {
           tag: 'DOCUMENTATION HAZARD',
-          body: 'The 2026–27 instruction sheet lists the documentation requirement **twice, and the two statements do not match**. One asks for the 2024 return, plus the 2025 return when available and a 2025 W-2. The other asks for the 2025 return, or the 2024 return with 2025 W-2s. This report does not pick one; confirm with the school.',
+          body: 'The 2026–27 instruction sheet gives the documentation requirement **twice, and the two versions differ**. One asks for the 2024 return, plus the 2025 return when available and a 2025 W-2. The other asks for the 2025 return, or the 2024 return with 2025 W-2s. Ask the school which one to follow.',
         },
         {
           title: 'Renewal & conditions',
@@ -793,7 +793,7 @@ const CHARLOTTE_CHRISTIAN: FinancialAidReport = {
         { gift: 'Upper', share: 50, detail: 'ceiling · $13,527.50/yr' },
       ],
       figureNote:
-        'Parents remain responsible for the balance of tuition and for all fees. No average or median award, and no reach data, is published — the ceiling is the only award figure on the public record.',
+        'Parents remain responsible for the balance of tuition and for all fees. The school does not publish an average or median award, or how many families receive aid. The ceiling is the only award figure it gives.',
       boxes: [
         {
           title: 'Family Fellowship — a published discount',
@@ -844,7 +844,7 @@ const CHARLOTTE_CHRISTIAN: FinancialAidReport = {
       ],
       boxes: [
         {
-          tag: 'CURRENCY WARNING — CONTRACT TERMS TAGGED 2023–24',
+          tag: 'PLEASE CHECK — THESE CONTRACT TERMS ARE FROM 2023–24',
           body: 'These terms come from the 2023–24 enrollment packet, three years behind the tuition table above. We could not confirm they are still current. As published then, the terms allow **no tuition refund for any reason** without the Tuition Protection Program. With it, 90% of unused tuition is refunded on withdrawal before 1 May, and there is **no refund after 30 April**. Withdrawal begins with written notice to the division principal.',
         },
         {
@@ -875,7 +875,7 @@ const CHARLOTTE_CHRISTIAN: FinancialAidReport = {
         },
         {
           tag: 'THE REACH GAP',
-          body: 'Section 4\'s weak point is how far aid reaches and how large awards are. The 50% ceiling is published, but no total awarded, no share of students, no average and no median. Gifts received into the assistance fund are published: $48,422 in 2020–21, falling to $23,798 in 2024–25. But money received is not money awarded, and one should not be read as the other.',
+          body: 'Section 4 cannot show how far aid reaches or how large awards are. The school publishes its 50% ceiling, but not the total awarded, the share of students, the average or the median. It does publish the gifts its assistance fund received: $48,422 in 2020–21, falling to $23,798 in 2024–25. That is money given to the fund, not money awarded to families.',
         },
       ],
       questionsNote:
@@ -908,7 +908,7 @@ const COVENANT_DAY: FinancialAidReport = {
     {
       icon: 'info',
       title: 'Unpublished ≠ deficient.',
-      body: '"Not published" flags a transparency gap — never a judgment that the aid program is small or unwelcoming.',
+      body: '"Not published" only means the school has not posted the answer. It is never a judgment that the aid program is small or unwelcoming.',
     },
     {
       icon: 'clock',
@@ -1007,7 +1007,7 @@ const COVENANT_DAY: FinancialAidReport = {
         },
         {
           tag: 'NOT PUBLISHED',
-          body: 'No appeals process and no award-ceiling policy appears on the public record.',
+          body: 'The school does not publish an appeals process or a limit on awards.',
         },
       ],
       source:
@@ -1030,8 +1030,8 @@ const COVENANT_DAY: FinancialAidReport = {
           body: 'The school’s 2025–26 Annual Report lists **$1,406,137** for “Financial Aid & Base Discounts” in its operating budget. It counts aid and discounts together, so it is not an aid total by itself.',
         },
         {
-          tag: 'NOT PUBLISHED — AND NOT RECOVERABLE',
-          body: 'Covenant Day is a ministry of Christ Covenant Church (PCA), and the IRS designates it a **religious organization not required to file Form 990** (EIN 56-1656570, exempt since 1989). ProPublica’s Nonprofit Explorer confirms no filing exists. When a school files a Form 990, its aid totals can be checked against a return. Here there is **no filing to check**. The gap comes from how the school is set up, not from a page that has yet to be found.',
+          tag: 'NOT PUBLISHED',
+          body: 'Covenant Day is a ministry of Christ Covenant Church (PCA), and the IRS designates it a **religious organization not required to file Form 990** (EIN 56-1656570, exempt since 1989). When a school files a Form 990, you can check its aid totals there. Covenant Day has **no filing to check**, because of how the school is set up. For aid totals, ask the school directly.',
         },
       ],
       source:
@@ -1063,7 +1063,7 @@ const COVENANT_DAY: FinancialAidReport = {
       boxes: [
         {
           tag: 'NOT PUBLISHED',
-          body: 'No merit scholarships appear on the public record. Aid is need-based only. No sibling discount before the third child, no military or clergy discount, and no employee-remission policy is published.',
+          body: 'The school does not list merit scholarships; its aid is need-based only. It does not publish a sibling discount before the third child, a military or clergy discount, or an employee-remission policy.',
         },
       ],
       source:
@@ -1114,7 +1114,7 @@ const COVENANT_DAY: FinancialAidReport = {
         { value: '$22,790', label: 'top band' },
         { value: '2 yrs', label: 'of published rates (2025–26 and 2026–27 terms PDFs)' },
       ],
-      questionsTitle: 'Questions the public record cannot answer',
+      questionsTitle: 'Questions to ask the school',
       questions: [
         'What share of families receive aid, and what is the average award?',
         'What are the 2027–28 aid deadlines and decision dates? The published packet covers 2026–27.',
@@ -1136,12 +1136,12 @@ const DAVIDSON_DAY: FinancialAidReport = {
     {
       icon: 'info',
       title: 'Unpublished ≠ deficient.',
-      body: '"Not published" flags a transparency gap — never a judgment that the aid program is small or unwelcoming.',
+      body: '"Not published" only means the school has not posted the answer. It is never a judgment that the aid program is small or unwelcoming.',
     },
     {
       icon: 'clock',
       title: 'Published ≠ current.',
-      body: 'The current-year table overwrites the previous one. Archived copies carry rates back to 2022–23. Undated figures are flagged, not guessed.',
+      body: 'The school replaces its tuition table each year. Rates back to 2022–23 come from saved copies. If a figure has no date, we say so.',
     },
     {
       icon: 'book',
@@ -1181,7 +1181,7 @@ const DAVIDSON_DAY: FinancialAidReport = {
       title: 'Fees and Additional Costs',
       confidence: 70,
       componentsTitle: 'Roughly a dozen components — only 6 priced',
-      componentsAside: 'All-in estimate not built: too few parts priced',
+      componentsAside: 'No all-in estimate: too few of the costs have a published price',
       components: [
         { label: 'Refund Plan fee · 2.8% of tuition', status: 'priced' },
         { label: 'Yearbook · $75', status: 'priced' },
@@ -1197,15 +1197,15 @@ const DAVIDSON_DAY: FinancialAidReport = {
         { label: 'Current enrollment deposit · no amount', status: 'unpriced' },
       ],
       componentsNote:
-        'A range built mostly from missing prices would look reliable but mislead, so we have not built one. Extended care, athletics and arts are the main gaps. All three are also named in the aid exclusions. So they are confirmed real costs a family pays on top of an award.',
+        'Too many prices are missing to give a fair range, so we do not show one. Extended care, athletics and arts are the main gaps. Financial aid does not cover any of the three, so a family pays for them on top of an award.',
       boxes: [
         {
           tag: 'NOT PUBLISHED — THE DEPOSIT',
-          body: 'The deposit was **$2,400 per student for 2022–23**. The current amount is not published. The school says only two things about the deposit. It appears in each family\'s Enrollment Tuition Contract, inside the family portal. And it is drafted by bank transfer as soon as the contract is signed. Refundability is not published either.',
+          body: 'The deposit was **$2,400 per student for 2022–23**. The current amount is not published, and neither is whether it can be refunded. The school says each family will see the deposit in its Enrollment Tuition Contract, inside the family portal. It is drafted by bank transfer as soon as the contract is signed.',
         },
         {
           title: 'Uniforms & transportation',
-          body: 'Uniforms are required (Early Preschool exempt). Families buy them from regular stores, and a local vendor adds the logo. So clothing prices are set by those sellers, and the school does not publish them as a fee. No school bus or transportation charge was found. Most likely that is because none is offered, not because a price is being withheld.',
+          body: 'Uniforms are required (Early Preschool exempt). Families buy them from regular stores, and a local vendor adds the logo. So clothing prices are set by those sellers, and the school does not publish them as a fee. The school does not list a bus or transportation charge, most likely because it does not offer a bus.',
         },
       ],
       source:
@@ -1250,7 +1250,7 @@ const DAVIDSON_DAY: FinancialAidReport = {
         },
         {
           tag: 'NOT PUBLISHED',
-          body: 'No process to appeal or ask for a second look · no policy for a mid-year change in a family\'s situation · no public position on whether admission is need-blind (decided without looking at ability to pay) or need-aware (ability to pay can count) · no list of who sits on the committee. **Hazard:** retired aid pages still in search results describe Acclaim as being for rising 8th-graders and Wolter for rising 9th-graders in 2025–26. The current live page says Class of 2030 and Upper School applicants.',
+          body: 'No process to appeal or ask for a second look · no policy for a mid-year change in a family\'s situation · no public position on whether admission is need-blind (decided without looking at ability to pay) or need-aware (ability to pay can count) · no list of who sits on the committee. **Good to know:** older aid pages still come up in searches. They describe Acclaim as being for rising 8th-graders and Wolter for rising 9th-graders in 2025–26. The school’s page now says Class of 2030 and Upper School applicants.',
         },
       ],
       source:
@@ -1288,11 +1288,11 @@ const DAVIDSON_DAY: FinancialAidReport = {
       boxes: [
         {
           tag: 'NOT PUBLISHED — THE AWARD CEILING\'S ARITHMETIC',
-          body: 'The school states no award covers full tuition and that maximum-award families pay **$3,000 per year, per student** (2026–27). Against published tuition that implies ceilings of $19,590 (Early Childhood) to $23,910 (Upper School) — our arithmetic, not a school figure. The school’s two named scholarships state larger awards, so ask whether the $3,000 minimum applies to them. No share of students on aid, total aid budget, average or median award is published at all.',
+          body: 'The school states no award covers full tuition and that maximum-award families pay **$3,000 per year, per student** (2026–27). Against published tuition that implies ceilings of $19,590 (Early Childhood) to $23,910 (Upper School) — our arithmetic, not a school figure. The school’s two named scholarships state larger awards, so ask whether the $3,000 minimum applies to them. The school does not publish the share of students on aid, its total aid budget, or the average or median award.',
         },
         {
           tag: 'NOT PUBLISHED — DISCOUNTS',
-          body: 'No sibling, military or clergy discount is published. No indexed tuition (a price set by family income) or sliding scale is published either. Employee parents have a separate enrollment process. But the public record does not show whether working at the school brings any tuition remission (reduced tuition for employees). How many scholarships are given each year, and what it takes to renew them beyond "good standing," are also unpublished.',
+          body: 'No sibling, military or clergy discount is published. No indexed tuition (a price set by family income) or sliding scale is published either. Employee parents have a separate enrollment process. But the school does not say whether employees get any tuition remission (reduced tuition for employees). How many scholarships are given each year, and what it takes to renew them beyond "good standing," are also unpublished.',
         },
       ],
       source:
@@ -1308,7 +1308,7 @@ const DAVIDSON_DAY: FinancialAidReport = {
           figure: '2.8%',
           label: 'Refund Plan fee',
           detail:
-            'Of tuition, 2026–27 — without stating whether it is required or elective. On Upper School tuition of $26,910 that is a meaningful sum the public record does not resolve.',
+            'Of tuition, 2026–27. The school does not say whether it is required or optional. On Upper School tuition of $26,910 that is a meaningful sum, so it is worth asking.',
         },
         {
           figure: '2 wk',
@@ -1356,7 +1356,7 @@ const DAVIDSON_DAY: FinancialAidReport = {
         },
       ],
       questionsNote:
-        'Each is unanswerable from published sources and materially affects what a family pays or receives.',
+        'The school does not publish these answers, and each one affects what a family pays or receives.',
       questions: [
         'What share of students receive tuition assistance, and is that share of total enrollment or of families who applied?',
         'What is the total aid budget this year, and what is the average award?',
@@ -1381,7 +1381,7 @@ const CHARLOTTE_LATIN: FinancialAidReport = {
     {
       icon: 'info',
       title: 'Unpublished ≠ deficient.',
-      body: '"Not published" flags a transparency gap — never a judgment that the aid program is small or unwelcoming.',
+      body: '"Not published" only means the school has not posted the answer. It is never a judgment that the aid program is small or unwelcoming.',
     },
     {
       icon: 'clock',
@@ -1414,7 +1414,7 @@ const CHARLOTTE_LATIN: FinancialAidReport = {
         { label: 'Grades 9–12', amount: 36500 },
       ],
       figureNote:
-        'Four bands cover the full stated span of Transitional Kindergarten through Grade 12, so no grade is unpriced. The school labels the table "These fees are from the 2026-27 school year." Tuition includes most course and laboratory fees. Textbooks are included in TK–5. In grades 6–12 they are an additional expense, and that amount is not published.',
+        'Four price bands cover every grade, Transitional Kindergarten through Grade 12. The fees are for the 2026-27 school year. Tuition includes most course and laboratory fees. Textbooks are included in TK–5. In grades 6–12 they are an additional expense, and that amount is not published.',
       figureNote2:
         'Enrollment context: 1,555 students total, 586 in the Upper School (2025–26 Upper School Profile).',
       source:
@@ -1426,7 +1426,7 @@ const CHARLOTTE_LATIN: FinancialAidReport = {
       title: 'Beyond Tuition — The Real Cost of Attendance',
       confidence: 72,
       componentsTitle: 'Fourteen confirmed components for a 2026–27 family — 6 unpriced',
-      componentsAside: 'All-in estimate not built: 43% unpriced > 33% threshold',
+      componentsAside: 'No all-in estimate: 43% of the costs have no published price, and our limit is 33%',
       components: [
         { label: 'Tuition — four bands, priced', status: 'priced' },
         { label: 'Enrollment deposit · $2,500, non-refundable', status: 'priced' },
@@ -1444,7 +1444,7 @@ const CHARLOTTE_LATIN: FinancialAidReport = {
         { label: 'Lower School uniforms · supplier purchase, no amount', status: 'unpriced' },
       ],
       componentsNote:
-        'Eight components are priced at 2026–27. The other six have no published rate. The school\'s own strategic plan confirms these charges are real: families "often arrive with tuition assistance but are unprepared for the additional costs … including the costs of athletics, school trips, and other activities."',
+        'Eight components are priced at 2026–27. The other six have no published rate. In its strategic plan, the school says families often arrive with tuition assistance but are unprepared for extra costs, such as athletics, school trips and other activities.',
       boxes: [
         {
           title: 'Bus service — two pages, two school years',
@@ -1455,12 +1455,12 @@ const CHARLOTTE_LATIN: FinancialAidReport = {
           body: 'Per-semester, TK–5, 2026–27. Three of five rows scale exactly with their own one-day rate; two do not. TK/K 1:30–4:30 p.m.: $635 a semester for one day a week implies $2,540 for four days and $3,175 for five. The table prints **$2300** and **$2,540**. Grades 1–5 2:55–4:30 p.m.: $295 a semester for one day a week implies $1,180 for four days. The table prints **$1,880**. Reproduced exactly as published rather than corrected — confirm both with the business office.',
         },
         {
-          tag: 'NO PUBLISHED EVIDENCE — TREATED AS NOT CHARGED',
+          tag: 'NOT LISTED, SO NOT COUNTED AS A CHARGE',
           body: 'General activity, technology, facilities, new-family and graduation fees · arts, instrument or production fees · a required device purchase · a costed summer coursework requirement. Silence on a fee schedule most likely means the charge does not apply, but confirm rather than assume. Admissions testing is a separate charge: the CAIS brochure gives $300 for the WPPSI or WISC-V, paid to the psychologist.',
         },
         {
           tag: 'THE SCHOOL INTENDS TO ANSWER THIS ITSELF',
-          body: 'Goal 5.1 of the published strategic plan commits the school to "conduct a comprehensive audit of the full costs of a Latin education, including tuition, trips, extracurricular programs, and out of school experiences." A family asking these questions is asking for something the school has already said it wants to produce.',
+          body: 'The school plans to study this itself. Goal 5.1 of its strategic plan is a comprehensive audit of the full costs of a Latin education. It would cover tuition, trips, extracurricular programs and out-of-school experiences. So these are questions the school already wants to answer.',
         },
       ],
       source:
@@ -1498,11 +1498,11 @@ const CHARLOTTE_LATIN: FinancialAidReport = {
         },
         {
           title: 'How need is determined, and who decides',
-          body: 'The school defines need plainly: "the difference between tuition and the family\'s ability to pay for tuition." It states it "strives to cover 100% of the identified family\'s need" — an aim, not a guarantee, and not read here as a promise of any particular award. A **Financial Aid Committee** conducts the review and decision.',
+          body: 'The school defines need as the difference between tuition and what the family is able to pay. It says it strives to cover 100% of the need it identifies. That is a goal, not a guarantee of any particular award. A **Financial Aid Committee** conducts the review and decision.',
         },
         {
           title: 'Need-blind (admission decided without looking at ability to pay)',
-          body: 'The published financial aid questions-and-answers document states an applying family can expect "**a need-blind decision**" — the clearest available statement that applying for aid is described as not affecting the admission decision.',
+          body: 'The school says an applying family can expect a decision that is **need-blind** (made without looking at ability to pay). In other words, applying for aid does not affect the admission decision.',
         },
         {
           tag: 'NOT PUBLISHED',
@@ -1517,7 +1517,7 @@ const CHARLOTTE_LATIN: FinancialAidReport = {
       navTitle: 'The Aid Numbers',
       title: 'The Aid Numbers — How Much, To Whom, How Far',
       confidence: 80,
-      note: 'unusually full disclosure for a public page',
+      note: 'the school shares an unusual amount of detail here',
       stats: [
         { value: '$3.25M', label: 'total financial aid awarded (2024–25)' },
         { value: '6%', label: 'of the total operational budget (2024–25)' },
@@ -1528,11 +1528,11 @@ const CHARLOTTE_LATIN: FinancialAidReport = {
       boxes: [
         {
           title: 'What is published, and where',
-          body: 'The tuition page gives four 2024–25 figures: total awarded **$3.25M** · aid as **6%** of operational budget · average award **$17,900** · **36 students across 17 endowed scholarships**. Two other pages give other totals: **$3.125M** offered in 2021–22 (strategic plan) and "over three million dollars" with no year (policies page). This report does not add these together or treat them as a trend. They come from different pages and different years, and one has no year at all.',
+          body: 'The tuition page gives four 2024–25 figures: total awarded **$3.25M** · aid as **6%** of operational budget · average award **$17,900** · **36 students across 17 endowed scholarships**. The school also gives two other totals: **$3.125M** offered in 2021–22 (strategic plan) and over three million dollars, with no year (policies page). These come from different years, so do not add them together or read them as a trend.',
         },
         {
-          tag: 'THE PARTICIPATION SHARE CARRIES A DENOMINATOR BUT NO YEAR',
-          body: 'The measure most families look for first **is** published. It appears on the strategic-plan site, a separate website from admissions, as "14% of students receiving some funding." It is clear what the share is out of, and it is the right group. It is a share of **students**, not of applicants or aid filers. Shares of those groups are different and usually look larger. It carries no year. It sits beside a figure tagged 2021–22, but sitting beside a dated figure does not give it that year, and this report does not treat it that way.',
+          tag: 'THE SHARE OF STUDENTS WITH AID HAS NO YEAR',
+          body: 'The measure most families look for first **is** published. On its strategic-plan site, the school says 14% of students receive some funding. That is a share of all **students**, not of applicants or families who filed for aid, where the share usually looks larger. The school does not give a year for it. The figure next to it is from 2021–22, but this one may not be.',
         },
         {
           tag: 'NOT PUBLISHED',
@@ -1567,11 +1567,11 @@ const CHARLOTTE_LATIN: FinancialAidReport = {
         },
         {
           tag: 'NOT PUBLISHED — SIZES, SELECTION AND STACKING',
-          body: 'For each named fund, the public record does not state the award amount or how many are given in a year. Nor does it say whether a scholarship can be held alongside need-based aid. The one number published is that **36 students held awards from 17 endowed scholarships in 2024–25**. That shows how many students the funds reach, not how large an award is. Ask which scholarships an applicant would be considered for, and whether an award reduces need-based aid.',
+          body: 'The school does not publish each named fund’s award amount or how many are given in a year. Nor does it say whether a scholarship can be held alongside need-based aid. It does say that **36 students held awards from 17 endowed scholarships in 2024–25**. That shows how many students the funds reach, not how large an award is. Ask which scholarships an applicant would be considered for, and whether an award reduces need-based aid.',
         },
         {
           tag: 'NOT PUBLISHED — DISCOUNTS',
-          body: 'Sibling discounts · employee tuition remission · clergy, military or first-responder discounts · an indexed or variable tuition program · whether merit awards may be held together with need-based aid. Each is recorded as not published rather than as not offered.',
+          body: 'Sibling discounts · employee tuition remission · clergy, military or first-responder discounts · an indexed or variable tuition program · whether merit awards may be held together with need-based aid. The school does not publish these, which does not mean it does not offer them.',
         },
       ],
       source:
@@ -1613,7 +1613,7 @@ const CHARLOTTE_LATIN: FinancialAidReport = {
         },
         {
           tag: 'NOT PUBLISHED — THE WITHDRAWAL OBLIGATION',
-          body: 'The public pages do not say what a family owes if it withdraws or leaves mid-year. They give no refund schedule, and they do not say when the full year\'s tuition is owed whether or not the student attends. The optional Tuition Refund Plan, at 0.53% of tuition, suggests a family still owes something after a withdrawal, since that is what such plans exist to cover. But the terms themselves are not on the public record. **This is the single most consequential unpublished item in this report;** read the contract carefully before signing.',
+          body: 'The public pages do not say what a family owes if it withdraws or leaves mid-year. They give no refund schedule, and they do not say when the full year\'s tuition is owed whether or not the student attends. The optional Tuition Refund Plan, at 0.53% of tuition, suggests a family still owes something after a withdrawal, since that is what such plans exist to cover. But the school does not publish the terms themselves. **This is the most important question to ask before you enroll,** so read the contract carefully before signing.',
         },
         {
           tag: 'NOT PUBLISHED',
@@ -1647,15 +1647,15 @@ const CHARLOTTE_LATIN: FinancialAidReport = {
         },
         {
           tag: 'THE MIDDLE-INCOME QUESTION',
-          body: 'The school publishes an aim to meet up to 100% of demonstrated need, and a share of students receiving some funding. It publishes nothing for families above the aid threshold who would still find full tuition hard to pay. It publishes no indexed tuition (a price set by family income), no middle-income program and no guidance on where the threshold falls. This is a gap in what is published, not a statement about who the school serves.',
+          body: 'The school says it aims to meet up to 100% of demonstrated need, and it gives the share of students receiving some funding. It does not publish guidance for families above the aid threshold who would still find full tuition hard to pay. It does not mention indexed tuition (a price set by family income), a middle-income program or where the threshold falls. That is no reflection on who the school serves, so ask the financial aid office.',
         },
         {
           tag: 'TWO NAVIGATION HAZARDS',
-          body: '**A stale page is still circulating.** The live tuition page gives the aid deadline as 15 January 2027. But search engines still show saved text from the same address that gives 15 January 2026. Open the page directly rather than trusting the search snippet. **The contact address is misspelled in one document**. The school\'s "How to Apply for Financial Aid" document gives an email address whose domain has two letters swapped. The tuition page has the correct address, so use that one.',
+          body: '**Check the deadline on the school\'s own tuition page.** It gives the aid deadline as 15 January 2027. Search engines may still show older text from that page that says 15 January 2026. **Use the email address on the tuition page.** The one in the school\'s "How to Apply for Financial Aid" document has two letters swapped.',
         },
       ],
       questionsNote:
-        'Each is unanswerable from published sources and materially affects what a family pays or receives.',
+        'The school does not publish these answers, and each one affects what a family pays or receives.',
       questions: [
         'What is the withdrawal and mid-year departure obligation, and is there a refund schedule?',
         'What does a year of school meals cost, by division, and what do textbooks cost in grades 6, 9 and 12?',
@@ -1679,7 +1679,7 @@ const PROVIDENCE_DAY: FinancialAidReport = {
     {
       icon: 'info',
       title: 'Unpublished ≠ deficient.',
-      body: '"Not published" flags a transparency gap — never a judgment that the aid program is small or unwelcoming. The school discloses more than its tuition page suggests — the detailed figures live in the Report on Philanthropy.',
+      body: '"Not published" only means the school does not share that detail publicly. It never means the aid program is small or unwelcoming. The school shares more than its tuition page suggests, and the detailed figures are in its Report on Philanthropy.',
     },
     {
       icon: 'clock',
@@ -1729,7 +1729,7 @@ const PROVIDENCE_DAY: FinancialAidReport = {
       title: 'Beyond Tuition — The Real Cost of Attendance',
       confidence: 60,
       componentsTitle: 'Twenty-one confirmed components for a 2026–27 family — 11 unpriced',
-      componentsAside: 'All-in estimate not built: 52% unpriced > 33% threshold',
+      componentsAside: 'No all-in estimate: 52% of the costs have no published price, and our limit is 33%',
       components: [
         { label: 'Tuition — four bands, priced', status: 'priced' },
         { label: 'Enrollment deposit · $2,500, non-refundable', status: 'priced' },
@@ -1754,7 +1754,7 @@ const PROVIDENCE_DAY: FinancialAidReport = {
         { label: 'Activity (late) bus, new fall 2026 · no rate', status: 'unpriced' },
       ],
       componentsNote:
-        'Of twenty-one confirmed cost items, ten have a published price and eleven do not. That leaves 52% unpriced. This report shows an all-in estimate only when one-third of the items or fewer are unpriced. So it shows none here, rather than build a range mostly from missing prices. Two endowed funds (Section 5) exist to pay for costs above and beyond tuition. Their existence is separate evidence that these charges are real. The school says financial assistance "may be available for some of these additional costs."',
+        'Of these twenty-one costs, ten have a published price and eleven do not. That leaves 52% without a price. We give an all-in estimate only when one-third of the items or fewer are missing a price, so there is none here. Two endowed funds (Section 5) help pay for costs above and beyond tuition. The school also says financial assistance may be available for some of these additional costs.',
       boxes: [
         {
           title: 'The deposit, 2026–27',
@@ -1803,7 +1803,7 @@ const PROVIDENCE_DAY: FinancialAidReport = {
         },
         {
           title: 'Aid and admission are separate',
-          body: 'The school states plainly that applying for assistance does **not** affect whether a candidate is admitted. It also says separate committees decide admission and assistance. The school does not use the terms "need-blind" or "need-aware," so this report applies neither label.',
+          body: 'The school says applying for assistance does **not** affect whether a candidate is admitted. It also says separate committees decide admission and assistance. The school does not use the terms "need-blind" or "need-aware," so we don\'t use them here either.', // plain-ok: quoted
         },
         {
           tag: 'NOT PUBLISHED — FIVE PROCESS QUESTIONS',
@@ -1827,7 +1827,7 @@ const PROVIDENCE_DAY: FinancialAidReport = {
       // printed on the old tuition page (Nov 2026). The rebuilt
       // /admissions/tuition page carries no aid figure at all. Kept, dated.
       stats: [
-        { value: '≈21%', label: 'of families receive some assistance — the school\'s tuition page as last published, Nov 2026; no year or denominator stated' },
+        { value: '≈21%', label: 'of families receive some assistance — from the school\'s tuition page as last published, Nov 2026; it did not say which year or which families it counted' },
         { value: '$3,683,971', label: 'total aid awarded, 2017–18 — the most recent detailed year published' },
         { value: '$13,695', label: 'average grant, 2017–18 (the school\'s own term; not a median)' },
         { value: '16%', label: 'of students assisted, 2017–18 — and also 2012–13' },
@@ -1835,7 +1835,7 @@ const PROVIDENCE_DAY: FinancialAidReport = {
       boxes: [
         {
           title: 'Where the detailed figures live',
-          body: 'The rebuilt tuition page gives no aid figure; until Nov 2026 it gave one, the ≈21% of families. The numbers live in the annual **Report on Philanthropy**, "Enrollment at a Glance." Published editions: **2012–13** $3,105,191 awarded, avg $12,273, 16% of students · **2013–14** $3,013,928, avg $12,664 · **2017–18** $3,683,971, avg $13,695, 16%. No comparable figures were located after 2017–18. A parent reading only the tuition page would never encounter any of this — a placement finding, not a disclosure gap.',
+          body: 'The tuition page does not give an aid figure now; until Nov 2026 it gave one, the ≈21% of families. The numbers are in the school\'s annual **Report on Philanthropy**, "Enrollment at a Glance." Published editions: **2012–13** $3,105,191 awarded, avg $12,273, 16% of students · **2013–14** $3,013,928, avg $12,664 · **2017–18** $3,683,971, avg $13,695, 16%. The newest comparable figures here are from 2017–18. These numbers are easy to miss if you read only the tuition page.',
         },
         {
           tag: 'AVERAGE IS NOT MEDIAN',
@@ -1843,11 +1843,11 @@ const PROVIDENCE_DAY: FinancialAidReport = {
         },
         {
           tag: 'A UNIT CHANGE THAT BLOCKS COMPARISON',
-          body: 'The historical editions count **students** receiving aid (16%); the tuition page, as last published in Nov 2026, counted **families** receiving assistance (≈21%). Different units, different bases — the apparent 16% → 21% movement cannot be read as growth in reach. It may be an artifact of the unit change, entirely real, or a mixture. This report declines to reconcile them.',
+          body: 'The older reports count **students** receiving aid (16%). The tuition page, as last published in Nov 2026, counted **families** receiving assistance (≈21%). Because those are different groups, 16% → 21% does not tell you that aid now reaches more people. The change may come from the new way of counting, from real growth, or from both.',
         },
         {
-          title: 'An internal discrepancy, reported not resolved',
-          body: 'The 2012–13 Report on Philanthropy gives two figures. Its enrollment page states **$3,105,191** as total aid awarded. Its expense breakdown, a page later, shows **$3,092,165** as the financial-aid line. That is a **$13,026** difference, and the school published both in the same document. This report shows both. The likeliest explanation is different accounting bases, but the school does not say so, and inferring it would be a guess.',
+          title: 'Two aid figures for the same year',
+          body: 'The 2012–13 Report on Philanthropy gives two figures. Its enrollment page shows **$3,105,191** as total aid awarded. Its expense breakdown, a page later, shows **$3,092,165** for financial aid. The likeliest reason for the **$13,026** difference is two ways of accounting, but the school does not say, so we show both.',
         },
         {
           tag: 'HOW AID IS FUNDED',
@@ -1883,7 +1883,7 @@ const PROVIDENCE_DAY: FinancialAidReport = {
         },
         {
           title: 'Two funds for the costs outside tuition',
-          body: 'The **Gilmer L. Murdock, Jr. Endowment** and **The Latchwood Endowment** exist specifically to help students with demonstrated need pay for costs above and beyond tuition. Their published descriptions name tutoring, review classes, calculators, class trips, sports equipment, team camps, tournaments, dining and activity fees. These are the same kinds of costs that appear unpriced in Section 2. The funds\' existence confirms those costs are real.',
+          body: 'The **Gilmer L. Murdock, Jr. Endowment** and **The Latchwood Endowment** exist specifically to help students with demonstrated need pay for costs above and beyond tuition. Their published descriptions name tutoring, review classes, calculators, class trips, sports equipment, team camps, tournaments, dining and activity fees. These are the same kinds of costs that appear without a price in Section 2, so plan for them.',
         },
         {
           title: 'Children of faculty and staff',
@@ -1891,7 +1891,7 @@ const PROVIDENCE_DAY: FinancialAidReport = {
         },
         {
           tag: 'NOT PUBLISHED — SIX ITEMS',
-          body: 'No indexed or variable tuition · no sibling tuition discount (the bus has lower sibling fares) · no clergy, military or first-responder discount · no general merit program · no figure for how many awards any named fund makes in a year or what a typical award is worth · no statement of whether a named-fund award stacks with or substitutes for a need-based grant. Absence of a published discount is not evidence none exists — several are commonly handled case by case.',
+          body: 'No indexed or variable tuition · no sibling tuition discount (the bus has lower sibling fares) · no clergy, military or first-responder discount · no general merit program · no figure for how many awards any named fund makes in a year or what a typical award is worth · no statement of whether a named-fund award stacks with or substitutes for a need-based grant. The school may still offer some of these, since several are commonly handled case by case.',
         },
       ],
       source:
@@ -1911,23 +1911,23 @@ const PROVIDENCE_DAY: FinancialAidReport = {
         {
           figure: '3×',
           label: 'Three installments',
-          detail: 'Structure published; the terms, fee or interest attached are not.',
+          detail: 'The school publishes how the plan is set up, but not its terms, fee or interest.',
         },
         {
           figure: '10×',
           label: 'Ten installments',
-          detail: 'Structure published; the terms, fee or interest attached are not.',
+          detail: 'The school publishes how the plan is set up, but not its terms, fee or interest.',
         },
         {
           figure: '12×',
           label: 'Twelve installments',
-          detail: 'Structure published; the terms, fee or interest attached are not.',
+          detail: 'The school publishes how the plan is set up, but not its terms, fee or interest.',
         },
       ],
       boxes: [
         {
           title: 'The deposit as a contract term',
-          body: 'The **$2,500** deposit is non-refundable. It secures a place for an accepted student and is credited to the overall tuition cost. The school\'s published wording makes clear it is not returned if a family withdraws after signing. They do not say what more, if anything, a family owes if it withdraws later in the year.',
+          body: 'The **$2,500** deposit is non-refundable. It secures a place for an accepted student and is credited to the overall tuition cost. It is not returned if a family withdraws after signing. The school does not say what more, if anything, a family owes if it withdraws later in the year.',
         },
         {
           tag: 'NOT PUBLISHED — SEVEN CONTRACT & PAYMENT QUESTIONS',
@@ -1954,7 +1954,7 @@ const PROVIDENCE_DAY: FinancialAidReport = {
       boxes: [
         {
           title: 'The aid trend the school does publish',
-          body: 'Total aid awarded rose from **$3,105,191 (2012–13)** to **$3,683,971 (2017–18)**, with a $3,013,928 dip in 2013–14 between. The average grant rose $12,273 → $13,695; the share of students at 16% at both ends. Enrollment grew 1,552 → 1,627 students over the window. No comparable figures were located after 2017–18. Endowment market value grew $6,486,512 (Jun 2013) → $14,029,707 (Jun 2018); the school\'s strategic framework targets $55M by 2030. The school\'s giving history says the Charging Forward Campaign (concluded December 2018, more than $27.8 million) "doubled the school\'s endowment."',
+          body: 'Total aid awarded rose from **$3,105,191 (2012–13)** to **$3,683,971 (2017–18)**, with a $3,013,928 dip in 2013–14 between. The average grant rose $12,273 → $13,695; the share of students at 16% at both ends. Enrollment grew 1,552 → 1,627 students over the window. No comparable figures were located after 2017–18. Endowment market value grew $6,486,512 (Jun 2013) → $14,029,707 (Jun 2018); the school\'s strategic framework targets $55M by 2030. The school says its Charging Forward Campaign (concluded December 2018, more than $27.8 million) doubled the endowment.',
         },
       ],
       questionsNote:
@@ -1993,7 +1993,7 @@ const CARMEL_CHRISTIAN: FinancialAidReport = {
     {
       icon: 'info',
       title: 'Unpublished ≠ deficient.',
-      body: '"Not published" flags a transparency gap — never a judgment that the aid program is small or unwelcoming.',
+      body: '"Not published" only means the school has not posted the answer. It is never a judgment that the aid program is small or unwelcoming.',
     },
     {
       icon: 'clock',
@@ -2022,9 +2022,9 @@ const CARMEL_CHRISTIAN: FinancialAidReport = {
         { label: 'Grades 9–12', amount: 18750 },
       ],
       figureNote:
-        'Four bands from kindergarten through grade 12, a $6,250 spread from lowest to highest. Figures are the school\'s own 2026–27 Tuition and Enrollment Fees PDF, dated 5 December 2025. No rate history is published, and none was recovered from the archive, so no prior-year comparison is drawn.',
+        'Four bands from kindergarten through grade 12, a $6,250 spread from lowest to highest. Figures are the school\'s own 2026–27 Tuition and Enrollment Fees PDF, dated 5 December 2025. The school does not publish past rates, so we do not compare with earlier years.',
       figureNote2:
-        'A separate "2026-2027 International Student Tuition" PDF is referenced on the aid page but was not retrieved; international rates are not captured here.',
+        'The school has a separate "2026-2027 International Student Tuition" PDF. Those rates are not shown here, so ask the school for them.',
       source:
         'carmelchristian.org — [2026-2027 Tuition and Enrollment Fees](https://www.carmelchristian.org/pdf/2026-2027%20Tuition%20and%20Enrollment%20Fees_web.pdf) (PDF, dated 5 Dec 2025), retrieved 16 Aug 2026',
     },
@@ -2079,7 +2079,7 @@ const CARMEL_CHRISTIAN: FinancialAidReport = {
         },
         {
           tag: 'NOT PUBLISHED',
-          body: 'No decision timeline, no appeals process, and no award-ceiling policy appears on the public record. Any FACTS application fee, and whether aid must be reapplied for annually, are also unstated. No ESA+ or other named partnership appears in the retrieved sources.',
+          body: 'The school does not publish a decision timeline, an appeals process or a limit on awards. It also does not say whether FACTS charges an application fee, or whether families must reapply for aid each year. It does not mention an ESA+ or other named partnership.',
         },
       ],
       source:
@@ -2098,8 +2098,8 @@ const CARMEL_CHRISTIAN: FinancialAidReport = {
         'The school publishes no share of students on aid, no total awarded and no average award.',
       boxes: [
         {
-          tag: 'NOT PUBLISHED — AND NOT RECOVERABLE',
-          body: 'Carmel Christian is a ministry of Carmel Baptist Church. As a church-affiliated organization, it is **not required to file Form 990**, and ProPublica returns no filing for the school itself. When a school files a Form 990, its aid totals can be checked against a return. Here there is **no filing to check**. The gap comes from how the school is set up, not from a page that has yet to be found.',
+          tag: 'NOT PUBLISHED',
+          body: 'Carmel Christian is a ministry of Carmel Baptist Church. As a church-affiliated organization, it is **not required to file Form 990**, the yearly tax return many nonprofits make public. A Form 990 can show a school’s aid totals, but here there is **no filing to look at**. That is simply how the school is set up.',
         },
         {
           tag: 'A RELATED ENTITY — NOT SCHOOL AID',
@@ -2124,7 +2124,7 @@ const CARMEL_CHRISTIAN: FinancialAidReport = {
         {
           figure: '$600',
           label: 'Multi-child discount',
-          detail: 'Per child, applied **beginning with the 3rd child enrolled** from the same household. Two-child families get nothing.',
+          detail: 'Per child, applied **beginning with the 3rd child enrolled** from the same household. It does not apply to families with two children.',
         },
         {
           figure: 'NC',
@@ -2135,7 +2135,7 @@ const CARMEL_CHRISTIAN: FinancialAidReport = {
       boxes: [
         {
           tag: 'NOT PUBLISHED',
-          body: 'No merit scholarships appear on the public record — school aid is need-based only. No sibling discount before the third child, no military or clergy discount, and no employee-remission policy is published. No ESA+ or other named state partnership appears in the retrieved sources.',
+          body: 'The school does not list merit scholarships; its aid is need-based only. It does not publish a sibling discount before the third child, a military or clergy discount, or an employee-remission policy. It does not mention an ESA+ or other named state partnership.',
         },
       ],
       source:
@@ -2161,7 +2161,7 @@ const CARMEL_CHRISTIAN: FinancialAidReport = {
       boxes: [
         {
           tag: 'NOT PUBLISHED',
-          body: 'The **number of monthly installments** and any FACTS plan fee are not stated on the public pages. They are found inside the family\'s FACTS portal. No annual or paid-in-full option, no prepayment discount, and no late-payment or withdrawal terms appear in the sources checked.',
+          body: 'The school does not publish the **number of monthly installments** or any FACTS plan fee. Families can see them in their FACTS portal. The school also does not publish an annual or paid-in-full option, a prepayment discount, or late-payment and withdrawal terms.',
         },
       ],
       source:
@@ -2176,7 +2176,7 @@ const CARMEL_CHRISTIAN: FinancialAidReport = {
         { value: '$18,750', label: 'top band (grades 9–12), 2026–27' },
         { value: '1 yr', label: 'of published rates — no history recovered' },
       ],
-      questionsTitle: 'Questions the public record cannot answer',
+      questionsTitle: 'Questions to ask the school',
       questions: [
         'What share of families receive aid, and what is the average award?',
         'How many monthly installments does the FACTS plan run, and does it carry a fee?',
@@ -2211,7 +2211,7 @@ const HICKORY_GROVE_CHRISTIAN: FinancialAidReport = {
     {
       icon: 'info',
       title: 'Unpublished ≠ deficient.',
-      body: '"Not published" flags a transparency gap — never a judgment that the aid program is small or unwelcoming.',
+      body: '"Not published" only means the school has not posted the answer. It is never a judgment that the aid program is small or unwelcoming.',
     },
     {
       icon: 'clock',
@@ -2273,7 +2273,7 @@ const HICKORY_GROVE_CHRISTIAN: FinancialAidReport = {
         },
         {
           tag: 'NOT PUBLISHED',
-          body: 'The public record has no decision timeline, no appeals process and no award-ceiling policy. For the FACTS payment plan, the number of payments and any plan fee are set in the portal. The school says it does **not provide automatic discounts**, such as multi-child or pastor discounts.',
+          body: 'The school does not publish a decision timeline, an appeals process or a limit on awards. For the FACTS payment plan, the number of payments and any plan fee are set in the portal. The school says it does **not provide automatic discounts**, such as multi-child or pastor discounts.',
         },
       ],
       source:
@@ -2293,7 +2293,7 @@ const HICKORY_GROVE_CHRISTIAN: FinancialAidReport = {
         'The school publishes no percentage of students on aid, no total awarded and no average award. None can be worked out either, because there is no public financial disclosure to work them out from.',
       boxes: [
         {
-          tag: 'NOT PUBLISHED — AND NOT RECOVERABLE',
+          tag: 'NOT PUBLISHED',
           body: 'Hickory Grove Christian is a ministry of **Hickory Grove Baptist Church**. As a church-affiliated organization, it is **not required to file Form 990**, and ProPublica returns no filing for the church as a school operator. When a school files a Form 990, its aid totals can be checked against a return. Here there is **no filing to check**. The gap comes from how the school is set up, not from a page that has yet to be found.',
         },
         {
@@ -2350,7 +2350,7 @@ const HICKORY_GROVE_CHRISTIAN: FinancialAidReport = {
         {
           figure: 'FACTS',
           label: 'Annual billing, monthly draft',
-          detail: 'Tuition is "billed annually and divided into equal payments based on the plan you select," drafted monthly through **FACTS**. The number of installments and any plan fee are set inside the portal.',
+          detail: 'Tuition is billed annually and divided into equal payments based on the plan you select, drafted monthly through **FACTS**. The number of installments and any plan fee are set inside the portal.',
         },
       ],
       boxes: [
@@ -2375,7 +2375,7 @@ const HICKORY_GROVE_CHRISTIAN: FinancialAidReport = {
         { value: '$14,100', label: 'top band (grades 9–12)' },
         { value: '1 yr', label: 'of published rates — no history recovered' },
       ],
-      questionsTitle: 'Questions the public record cannot answer',
+      questionsTitle: 'Questions to ask the school',
       questions: [
         'What share of families receive the school\'s own FACTS-based aid, and what is the average award? (No figure is published, and the church files no 990.)',
         'How many monthly installments does the FACTS plan run, and does it carry a fee?',
@@ -2406,7 +2406,7 @@ const GASTON_DAY: FinancialAidReport = {
     {
       icon: 'info',
       title: 'Unpublished ≠ deficient.',
-      body: '"Not published" flags a transparency gap — never a judgment that the aid program is small or unwelcoming.',
+      body: '"Not published" only means the school has not posted the answer. It is never a judgment that the aid program is small or unwelcoming.',
     },
     {
       icon: 'clock',
@@ -2497,14 +2497,14 @@ const GASTON_DAY: FinancialAidReport = {
         },
         {
           when: 'Deadline',
-          detail: 'The aid deadline is **rolling** — but the school warns funds "may become limited or unavailable towards the beginning of the new school year (August)"',
+          detail: 'The aid deadline is **rolling** — but the school warns that funds may become limited or unavailable toward the beginning of the new school year (August)',
           emphasis: true,
         },
       ],
       boxes: [
         {
           title: 'A rolling deadline is a soft deadline',
-          body: 'Rolling sounds permissive and is really the opposite: there is no date protecting a late applicant, and the school states outright that money runs out by August. Applying early is the whole strategy. Contact: **Kevin Napp**, Director of Admissions, 704.864.7744 ext. 414.',
+          body: 'Rolling can sound relaxed, but no date protects a late applicant, and the school warns that money may run out by August. So apply early. Contact: **Kevin Napp**, Director of Admissions, 704.864.7744 ext. 414.',
         },
         {
           tag: 'NOT PUBLISHED',
@@ -2627,7 +2627,7 @@ const GASTON_DAY: FinancialAidReport = {
         { value: '+4%', label: 'approximate increase in every band since 2025–26' },
         { value: '3 yrs', label: 'of fee schedules posted on the school’s site (2024–25 to 2026–27)' },
       ],
-      questionsTitle: 'Questions the public record cannot answer',
+      questionsTitle: 'Questions to ask the school',
       questions: [
         'What is the total aid budget, the average award, and how many families receive aid?',
         'What does the Tuition Refund Program cover, and what happens if a family withdraws or pays late?',
@@ -2766,7 +2766,7 @@ const CHARLOTTE_CATHOLIC: FinancialAidReport = {
         {
           tag: 'NOT PUBLISHED',
           title: 'No per-school aid figures exist',
-          body: 'MACS publishes aid data **diocese-wide only, never per school**. There is no published percentage of CCHS students receiving aid, no total aid awarded at CCHS, and no average award. This is a disclosure structure, not a research gap — the figures are not published anywhere for this school specifically.',
+          body: 'MACS publishes aid data **diocese-wide only, never per school**. There is no published percentage of CCHS students receiving aid, no total aid awarded at CCHS, and no average award. MACS reports for the diocese as a whole, so these figures are not published for this school on its own.',
         },
       ],
       source: 'discovermacs.org — [Tuition & Affordability](https://www.discovermacs.org/admissions/tuitionandaffordability)',
@@ -2791,7 +2791,7 @@ const CHARLOTTE_CATHOLIC: FinancialAidReport = {
       boxes: [
         {
           tag: 'NOT PUBLISHED',
-          body: 'CCHS and MACS publish **no merit scholarships** of their own. No academic, athletic or arts merit awards appear anywhere in the published record. Aid here is need-based (FIT), based on parish status (the Catholic rate and multi-child discounts), or state-funded.',
+          body: 'CCHS and MACS publish **no merit scholarships** of their own. The school does not list academic, athletic or arts merit awards. Aid here is need-based (FIT), based on parish status (the Catholic rate and multi-child discounts), or state-funded.',
         },
       ],
       source:
@@ -2913,7 +2913,7 @@ const TRINITY_EPISCOPAL: FinancialAidReport = {
         'The tuition page prints the full cost table for each grade: tuition, the activity fee, the Extended Day (TED) rates and the FLIK lunch plans.',
             bullets: [
         'New-student versus returning-student rates',
-        'What tuition itself includes — no inclusions statement appears anywhere',
+        'What tuition itself includes',
         'Any multi-child or sibling tuition discount',
       ],
       source:
@@ -2957,9 +2957,9 @@ const TRINITY_EPISCOPAL: FinancialAidReport = {
         { label: 'Enrollment deposit', status: 'unpriced' },
       ],
       componentsNote:
-        'The tuition page lists tuition and an activity fee for each grade, and no charge for books. It never says books are included, so neither does this report. The summer camp prices are for the 2026 season. The camp page says to check back in January 2027 for the next registration.',
+        'The tuition page lists tuition and an activity fee for each grade, and no charge for books. It does not say whether books are included, so ask the school. The summer camp prices are for the 2026 season. The camp page says to check back in January 2027 for the next registration.',
       componentsAside:
-        'The school uses the **Tuition Refund Plan** from **A.W.G. Dewar, Inc.**, which it says is "used at more than 1,200 independent schools." It links the 2026-2027 plan brochure but publishes no price for the plan.',
+        'The school uses the **Tuition Refund Plan** from **A.W.G. Dewar, Inc.**, which it says is used at more than 1,200 independent schools. It links the 2026-2027 plan brochure but publishes no price for the plan.',
       source:
         'tescharlotte.org — [Tuition & Financial Support](https://www.tescharlotte.org/admissions/tuition-financial-support); [Applying to Trinity](https://www.tescharlotte.org/admissions/applying-to-trinity); [2027-28 Clarity Family Application Guide](https://drive.google.com/file/d/1DgVzX9VYJtoFMZiw8IWnYkPnhj5g2M22/preview); [Wildcat Summer Camp 2026 camp grid](https://docs.google.com/spreadsheets/d/1KkkMI4t7nInLLNfDj1yhNgRo_Ajl7B99I_TZAaJpfHk/edit?gid=0#gid=0) (the school\'s own document), checked 14 Nov 2026',
     },
@@ -3008,7 +3008,7 @@ const TRINITY_EPISCOPAL: FinancialAidReport = {
       boxes: [
         {
           title: 'Returning families are due two months earlier',
-          body: 'This is the single most consequential date on the page and it is easy to get wrong, because the two deadlines sit near each other on the same tuition page. A returning family that works from the **1 Feb** prospective-family date is **two months late**. The school states the basis plainly: "Financial awards are based on **demonstrated need** as assessed by Clarity," and "**The application for financial support has no bearing on admission.**"',
+          body: 'This is the single most consequential date on the page and it is easy to get wrong, because the two deadlines sit near each other on the same tuition page. A returning family that works from the **1 Feb** prospective-family date is **two months late**. The school says awards are based on **demonstrated need**, as assessed by Clarity, and that **applying for financial support has no bearing on admission**.',
         },
                       ],
       source:
@@ -3026,7 +3026,7 @@ const TRINITY_EPISCOPAL: FinancialAidReport = {
         { value: '$11.09M', label: 'operating budget, 2026-27' },
       ],
       figureNote:
-        'These 2026-27 figures come from the school\'s 2026-27 School Profile. They carry its own qualifier, "**(excludes Tuition Remission)**", so employee tuition benefits sit outside them. The school\'s Trinity At a Glance page rounds the total to "$2.1 million" in financial support awarded for 2026-27.',
+        'These 2026-27 figures come from the school\'s 2026-27 School Profile. They **do not include Tuition Remission**, so employee tuition benefits are not counted. The school\'s Trinity At a Glance page rounds the total to $2.1 million in financial support awarded for 2026-27.',
       figureNote2:
         'Reported aid is school-wide only — there is no split by grade band, and no separate figure for K–5 against 6–8.',
       // No boxes (user, 2026-09-17). All three were apparatus about the
@@ -3045,7 +3045,7 @@ const TRINITY_EPISCOPAL: FinancialAidReport = {
       ladder: [
         {
           gift: 'State',
-          detail: '**NC Opportunity Scholarship** — a state program. Trinity "has accepted the Opportunity Scholarship since the program\'s beginning in 2014," and **families seeking financial support from Trinity are required to also apply for one**. Applications for 2027-28 open on the first Monday of February 2027, and award notices begin in April 2027. The school does not state an amount or an eligibility threshold.',
+          detail: '**NC Opportunity Scholarship** — a state program. Trinity says it has accepted the Opportunity Scholarship since the program began in 2014, and **families seeking financial support from Trinity are required to also apply for one**. Applications for 2027-28 open on the first Monday of February 2027, and award notices begin in April 2027. The school does not state an amount or an eligibility threshold.',
         },
         {
           gift: 'Need',
@@ -3055,7 +3055,7 @@ const TRINITY_EPISCOPAL: FinancialAidReport = {
       boxes: [
         {
           title: 'Two channels, and no merit program at all',
-          body: 'Every dollar of the school\'s own aid is need-based, and no merit scholarship appears anywhere on the site. A family that applies for Trinity support must also apply for an Opportunity Scholarship. The school does not say how a state award changes a Trinity award. Its giving page also names the **Mayor Vi Lyles Endowed Scholarship**, created "to further Trinity\'s mission of allowing families from all socioeconomic backgrounds to experience a Trinity education." It gives no amount, criteria or number of awards.',
+          body: 'Every dollar of the school\'s own aid is need-based, and no merit scholarship appears anywhere on the site. A family that applies for Trinity support must also apply for an Opportunity Scholarship. The school does not say how a state award changes a Trinity award. There is also the **Mayor Vi Lyles Endowed Scholarship**. The school says it was created to help families from all socioeconomic backgrounds experience a Trinity education. It does not publish the amount, criteria or number of awards.',
         },
               ],
       source:
@@ -3118,7 +3118,7 @@ const CHARLOTTE_PREP: FinancialAidReport = {
         { label: 'Grades 5–8', amount: 30200, prior: 26250, delta: '+15% (2 yrs)' },
       ],
       figureNote:
-        'The comparison is with **2024-25**, the last year the school\'s tuition page survives in the archive — 2025-26 was never captured — so each change covers **two years**, about 7% a year. The school **folded its athletics, fine arts and technology fees into tuition** in 2024-25, so both years in this comparison include them. The board\'s stated aim is to keep tuition "**at or below the median of peer schools**".',
+        'The comparison is with **2024-25**, the last year the school\'s tuition page survives in the archive — 2025-26 was never captured — so each change covers **two years**, about 7% a year. The school **folded its athletics, fine arts and technology fees into tuition** in 2024-25, so both years in this comparison include them. The school says its board aims to keep tuition **at or below the median of peer schools**.',
       figureNote2:
         'A **3% discount** applies for younger siblings of current students.',
       source:
@@ -3134,14 +3134,14 @@ const CHARLOTTE_PREP: FinancialAidReport = {
         { label: 'Down payment — $2,000, credited to tuition', status: 'priced' },
         { label: 'New Family Commitment Fee — $1,000, one time', status: 'priced' },
         { label: 'Parents\' Association — $150 per student per year', status: 'priced' },
-        { label: 'Tuition Refund Plan — "approximately 1.45%" of tuition', status: 'priced' },
+        { label: 'Tuition Refund Plan — approximately 1.45% of tuition', status: 'priced' },
         { label: 'After School Program, K–8 — $4,500 a year', status: 'priced' },
         { label: 'Drop-in after school — $20 an hour', status: 'priced' },
         { label: 'Early School Extended Day — $2,700 (TK) to $5,900 (Pre-Primary/Primary)', status: 'range' },
         { label: 'Summer camp — $265 to $545 a week (2027)', status: 'range' },
         { label: 'Lunch through FLIK — billed separately', status: 'unpriced' },
         { label: 'After School Studios — a fee for each class', status: 'unpriced' },
-        { label: 'Field trips — "may be assessed"', status: 'unpriced' },
+        { label: 'Field trips — there may be a charge', status: 'unpriced' },
       ],
       componentsNote:
         'The **Tuition Refund Plan is required unless the full annual fees are paid by May 1**, in which case it is optional. At about 1.45%, it would add roughly $418 to Grades 1–4 tuition — our estimate, since the school gives a percentage and no dollar figure.',
@@ -3160,7 +3160,7 @@ const CHARLOTTE_PREP: FinancialAidReport = {
         },
         {
           when: 'Platform',
-          detail: 'Apply through **Clarity**; awards consider "financial need, academic merit, and the student\'s fit"',
+          detail: 'Apply through **Clarity**; awards consider financial need, academic merit and the student\'s fit',
         },
         {
           when: 'Jan 2 or Jan 15',
@@ -3175,7 +3175,7 @@ const CHARLOTTE_PREP: FinancialAidReport = {
       boxes: [
         {
           title: 'Aid stops below Kindergarten',
-          body: 'Assistance is "offered in grades K-8th", so a family entering at **Pre-Primary, Primary or TK** pays full tuition until Kindergarten. Plan to pay full price for those years.',
+          body: 'Assistance is offered in grades K-8, so a family entering at **Pre-Primary, Primary or TK** pays full tuition until Kindergarten. Plan to pay full price for those years.',
         },
       ],
       source: 'charlotteprep.org — [Tuition Assistance](https://charlotteprep.org/admissions/tuition-fees#financial); [Tuition & Fees 2026-27](https://charlotteprep.org/admissions/tuition-fees), retrieved 19 Oct 2026',

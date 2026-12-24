@@ -522,7 +522,7 @@ export const gastonDay: SummerProgram = {
     ],
     aside: {
       title: 'Registration opens in February',
-      text: 'Links go live for Gaston Day families on **Monday, Feb. 9th at noon**, through the Popsicle app. Families can return to add camps as the summer takes shape. Camps are open to non-students — "You do not have to be a student at Gaston Day to participate in summer camps!"',
+      text: 'Links go live for Gaston Day families on **Monday, Feb. 9th at noon**, through the Popsicle app. Families can return to add camps as the summer takes shape. Camps are open to non-students, so your child does not have to attend Gaston Day.',
     },
     flags: [
       {

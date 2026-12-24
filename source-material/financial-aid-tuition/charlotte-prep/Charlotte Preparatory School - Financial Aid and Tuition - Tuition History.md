@@ -32,7 +32,7 @@ These percentages are our own arithmetic on the school's published prices, not f
 
 Before 2019, Charlotte Prep raised Grades 1–8 tuition about 2–4% a year, and held Kindergarten flat for two of those years. From 2021–22 on the pace picked up to roughly 5–7% a year. The two years from 2024–25 to 2026–27 added 15%, about 7% a year.
 
-Two things changed alongside the prices. From 2024–25 the school folded its athletics, fine arts and technology fees into tuition, so part of that year's rise replaced fees families used to pay separately. Before-school care from 7:30 a.m. was free through 2021–22; by 2023–24 the page said "No additional before school care is available at this time."
+Two things changed alongside the prices. From 2024–25 the school folded its athletics, fine arts and technology fees into tuition, so part of that year's rise replaced fees families used to pay separately. Before-school care from 7:30 a.m. was free through 2021–22; by 2023–24 the school said no additional before-school care was available at that time.
 
 ### Montessori Early School, morning and school-day programs
 
@@ -112,3 +112,7 @@ already inside the 2024-25 prices.
 
 https://charlotteprep.org/about/strategic-plan-2022-2027 (HTTP 200, 2026-11-22) matches the note above. The "2-4% a
 year" sentence was narrowed to Grades 1-8: Kindergarten rose 0%, 0% and 3% over those three years.
+
+### Exact wording kept 2026-12-24 (plan voicepass4)
+
+The tuition page by 2023–24: "No additional before school care is available at this time."

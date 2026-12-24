@@ -3527,7 +3527,7 @@ export const providenceDay: SummerProgram = {
     ],
     aside: {
       title: 'Registration opens January 19.',
-      text: 'Online registration closes at 9am on the Friday before each session. The school says the favorites "fill up fast" but publishes no per-camp fill rates, and **sibling and multi-week discounts are not published at all** — the only bundled rate is Complete Care. Payment is due in full at registration, so there is no deposit option.',
+      text: 'Online registration closes at 9am on the Friday before each session. The school says the favorites fill up fast, though it does not say how full each camp gets. It also **does not publish sibling or multi-week discounts** — the only bundled rate is Complete Care. Payment is due in full at registration, so there is no deposit option.',
     },
     flags: [
       {

@@ -752,7 +752,7 @@ export const charlottePrep: SummerProgram = {
       },
       {
         label:
-          '**Holiday discount:** "Take advantage of 10% off now through January 9, 2027 with promo code HOLIDAY10."',
+          '**Holiday discount:** 10% off now through January 9, 2027 with promo code HOLIDAY10.',
         note: true,
       },
       {

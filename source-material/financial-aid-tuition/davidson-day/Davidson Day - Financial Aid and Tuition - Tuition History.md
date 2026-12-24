@@ -73,7 +73,8 @@ Note: snapshot `20230718230721` of the tuition-and-financial-aid URL was retriev
 | Middle School (5–8) | $21,560 | $23,070 | $24,110 | $25,190 | $26,320 |
 | Upper School (9–12) | $22,040 | $23,580 | $24,640 | $25,750 | $26,910 |
 
-Per-column sourcing (verbatim quotes from the retrieved snapshots):
+Where each year’s prices come from (the school’s own tuition page, as saved by the Internet
+Archive):
 
 - **2022–23** — Wayback `20220520180654`, under "2022-2023 Tuition and Fees": "Toddler
   (5 full days) $18,500 | Eaglets $18,500 | Transitional Kindergarten $18,500 | Lower
@@ -92,8 +93,8 @@ Per-column sourcing (verbatim quotes from the retrieved snapshots):
 - **2026–27** — Wayback `20260415013011` and `20260213103546`, under "26-27 Tuition and
   Fees": "Early Childhood (Two year olds - Junior Kindergarten) $22,590 | Lower School
   (Kindergarten - 4th Grade) $25,010 | Middle School (5th - 8th Grade) $26,320 | Upper
-  School (9th - 12th Grade) $26,910". These match the 2026–27 figures already held in the
-  project, which independently validates this retrieval chain.
+  School (9th - 12th Grade) $26,910". These match the 2026–27 prices shown elsewhere on this
+  site.
 
 ## Reduced-day early-childhood options (discontinued from the published table)
 

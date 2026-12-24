@@ -24,7 +24,7 @@ const frac = (hour: number, minute = 0) => (hour + minute / 60 - 13) / 5
 export const providenceDay: AfterSchoolProgram = {
   coverage: {
     headline:
-      'Two programs cover TK through grade 8 until 6:00 p.m. — Extended Day for Lower School, which the school calls “an enriching experience”, and the drop-in Clubhouse for Middle School.',
+      'Two programs cover TK through grade 8 until 6:00 p.m. Lower School has Extended Day, which the school describes as an enriching experience, and Middle School has the drop-in Clubhouse.',
     subhead:
       'Upper School has no published option after dismissal, and there is no before-school care at any division on regular days. Summer Programs carry the coverage year-round under separate registration.',
     hours: ['1 pm', '2 pm', '3 pm', '4 pm', '5 pm', '6 pm'],
@@ -102,7 +102,7 @@ export const providenceDay: AfterSchoolProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'The Activity Day fee is never stated. The school says a separate fee applies on teacher workdays and holidays, but it publishes no amount. So families cannot budget for it, on exactly the days they most need coverage.',
+        text: 'The school says a separate Activity Day fee applies on teacher workdays and holidays, but it does not publish the amount. Ask about it early, so you can budget for the days you most need coverage.',
       },
       {
         kind: 'verify',
@@ -209,7 +209,7 @@ export const providenceDay: AfterSchoolProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'The number of billing months is never stated. The fee document publishes monthly rates but not how many months are billed, so an annual total cannot be computed exactly. The school-year figures here assume **9 months**. The school has not confirmed that number, so ask how many months it bills.',
+        text: 'The school publishes monthly rates but not how many months it bills, so we cannot work out an exact annual total. The school-year figures here assume **9 months**. The school has not confirmed that number, so ask how many months it bills.',
       },
       {
         kind: 'gap',
@@ -246,7 +246,7 @@ export const providenceDay: AfterSchoolProgram = {
 
   dayInside: {
     headline:
-      'Extended Day is a child-development program, not a waiting room — nurturing relationships, flexible scheduling and child-led choice are the school’s own framing.',
+      'Extended Day is a child-development program, not a waiting room. The school says it is built on nurturing relationships, flexible scheduling and child-led choice.',
     subhead:
       'The school publishes the enrichment afternoon step by step, and it changes by division. TK and K are picked up from their classrooms. Grades 1–2 are walked to the Dining Hall, and grades 3–5 make their own way there.',
     rhythmTitle: 'The enrichment afternoon, division by division',
@@ -274,7 +274,7 @@ export const providenceDay: AfterSchoolProgram = {
           'Nut-free snack and a bathroom break, escorted to enrichment, supervised throughout, escorted to dismissal',
       },
     ],
-    wordsTitle: 'The Clubhouse, in the school’s words',
+    wordsTitle: 'What the Clubhouse offers',
     words: ['study', 'catch up with friends', 'unwind', 'play', 'eat', 'safe & supervised'],
     wordsText:
       'A drop-in spot for every registered Middle Schooler, every school day, with no daily sign-up. Once registered, students may **sign themselves in and out** for practices, games, music lessons and rehearsals. So Middle Schoolers get much more freedom than younger students. In Lower School, study hall runs for grades 3–5 only, Monday–Thursday, 3:15–4:00 p.m., and is explicitly independent study with no one-on-one academic help.',
@@ -412,7 +412,7 @@ export const providenceDay: AfterSchoolProgram = {
       },
       {
         kind: 'gap',
-        text: 'No staff-to-child ratio is published for either Extended Day or Clubhouse, and Clubhouse publishes no daily structure or homework-support commitment at all.',
+        text: 'The school does not publish a staff-to-child ratio for Extended Day or Clubhouse. It also does not publish a daily structure or a homework-support commitment for Clubhouse, so ask about those.',
       },
     ],
     sources: [
@@ -438,7 +438,7 @@ export const providenceDay: AfterSchoolProgram = {
 
   verdict: {
     headline:
-      'A strong TK–8 story: a Lower School program built on “nurturing relationships” and “flexible scheduling”, with unusually transparent pricing, plus a dedicated Middle School drop-in model.',
+      'A strong TK–8 story. The school describes a Lower School program built on nurturing relationships and flexible scheduling, and its pricing is unusually transparent. Middle School has its own drop-in model.',
     subhead:
       'The open questions are ratios, the Upper School gap, and the unpublished Activity Day fee — exactly what a visit answers.',
     strengths: [
@@ -447,17 +447,17 @@ export const providenceDay: AfterSchoolProgram = {
       '**A real enrichment catalog with real prices** — 15 Fall 2026 classes at $200–$220 across 10 sessions, taught by named outside professionals and PDS faculty.',
       '**A published, division-specific enrichment rhythm** with escorted transitions and a school-provided nut-free snack — unusually concrete operational detail.',
       '**Serious health and safety infrastructure** — an RN on duty daily, Magnus records integration, full CPR/AED/First Aid training, a nut-free protocol and a locked medication log.',
-      '**Financial assistance may extend to Extended Day and Clubhouse**, written on the tuition page.',
+      '**Financial assistance may extend to Extended Day and Clubhouse**, the school says.',
       '**Strong Activity Day coverage** — 7:45 a.m.–6:00 p.m. on teacher workdays and most holidays, opening at 7:00 a.m. on conference days.',
       '**Clubhouse is cheap and frictionless** — $100/year flat, unlimited drop-in, with self-sign-out to practices and rehearsals.',
     ],
     watchouts: [
       '**Upper School isn’t covered.** Grades 9–12 dismiss at 3:10 p.m. with no published program of any kind.',
-      '**No before-school care on regular days** at any division — even though Activity Days show the capability exists at 7:45 a.m., or 7:00 a.m. on conference days.',
-      '**No drop-in for Extended Day**, stated explicitly. Occasional-need families are pushed to the $30/hour adjustment rate, which the school says is not drop-in pricing.',
+      '**No before-school care on regular days** at any division. On Activity Days, care does start at 7:45 a.m., or 7:00 a.m. on conference days.',
+      '**No drop-in for Extended Day.** Families who need care only now and then would use the $30/hour adjustment rate, which the school says is not drop-in pricing.',
       '**Enrichment is gated behind Extended Day enrollment**, so a single class always carries a monthly Extended Day charge with it.',
-      '**The Activity Day fee is unpublished** — an unbudgetable cost on the days that most often break childcare.',
-      '**Study hall is thin** — grades 3–5 only, Monday–Thursday, 45 minutes, and explicitly independent study with no one-on-one help. Grades 1–2 get none.',
+      '**The school does not publish the Activity Day fee**, so ask what to budget for the days that most often break childcare.',
+      '**Study hall is limited** — grades 3–5 only, Monday–Thursday, 45 minutes, and it is independent study with no one-on-one help. Grades 1–2 do not have one.',
       '**Cost stacks on already-high tuition** — grades 1–5 full-time is $470/month on top of $32,960; TK full-time is $750/month on top of $25,510.',
       '**Late pickup is $1.00 per minute** and unbounded.',
     ],

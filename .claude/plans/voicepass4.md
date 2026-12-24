@@ -1,7 +1,7 @@
 ---
 name: voicepass4
 title: Speak with the school, batch 4 of 5 — Financial Aid, After School and Summer Programs
-status: not-implemented
+status: in-progress
 phases: 2
 created: 2026-12-24
 branch: feat/voicepass4
@@ -104,3 +104,30 @@ As in `voicepass.md`, plus:
 
 - Kept lines — **default:** none.
 - Do all nine tuition-history paragraphs render? — **default:** change only the ones that do.
+
+## Implementation notes
+
+### Phase 1 (2026-12-24)
+
+- **Kept lines:** the user gave none, so the batch went in whole, except four tuition-history paragraphs.
+- **Tuition history:** five of the nine paragraphs render and were changed (V22762 in two schools, V22763, V22774,
+  V22783, V22795). V22765, V22771, V22792 and V22801 sit in blocks no page shows, so they keep their text and
+  left `rewrites.json`. Prep's dropped quote is kept under `## Method`.
+- **Gaston Day (V19242):** the live aid page, checked 2026-12-24, says funds "may become limited or unavailable
+  towards the beginning of the new school year (August)". The correction stands and the record has a dated note.
+- **Own read:** every change was read old against new. Eight were reworded: V7869 and V7880 (Carmel, a total compared
+  with a count), V7808 (Carmel, "have not changed" read as last year's prices), V7735 (Covenant Day, "may be"),
+  V7767 (Davidson Day, past tense for a 2020 page), V18479b (Providence Day, "not published" claimed more than we
+  know), V18427 and V18547 (one "No all-in estimate" wording).
+- **"In the school's words" boxes:** the heading stays only where the text still quotes the school (Charlotte
+  Christian, Latin, Trinity) or the box shows word chips and no text (Prep). Cannon, Carmel, Country Day, Gaston Day
+  and Hickory Grove now say what the program offers, Providence Day what the Clubhouse offers. The shared default is
+  used by no school and did not change, so no locale catalog changes.
+- **Beyond the 216:** V7913 and V7914 moved in from `mild.json` (now 729 lines), and X11 to X16 are new rows (five box
+  headings and Country Day's "No all-in estimate" label). `apply.mjs --batch 4` no longer runs, since the headings
+  share one text.
+- **V19299 (Trinity) does not show.** Its `bullets` list has no `boxes` beside it, and the component draws bullets only
+  inside a box. That predates this batch and is left for a separate fix.
+- **`check:live`** fails as expected until Phase 2, only in this batch's overlays. `check:metrics` fails on standing
+  advisories, as on `main`.
+- **Browser:** every other change was found on its page and in the Compare tooltips; no overflow, no script error.

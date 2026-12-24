@@ -1,5 +1,5 @@
 # Cannon School — Financial Aid & Tuition
-> Distilled from 2 source document(s) in `source-material/financial-aid-tuition/cannon/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-22.
+> Distilled from 2 source document(s) in `source-material/financial-aid-tuition/cannon/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-24.
 **Documents:** Deep Dive Report, Tuition History
 
 
@@ -622,7 +622,8 @@ Additional snapshot checked carrying the same 2025–26 figures: `20251212154459
 | Grades 5–8 | $22,500 | $23,395 | $25,380 | $27,285 | $28,580 | $29,870 |
 | Grades 9–12 | $25,080 | $26,075 | $27,770 | $29,300 | $30,690 | $32,070 |
 
-Per-column sourcing (verbatim quotes from the retrieved snapshots):
+Where each year’s prices come from (the school’s own tuition page, as saved by the Internet
+Archive):
 
 - **2021–22** — Wayback `20220127142845`: "Tuition and Expenses: 2021-2022 Tuition: JrK
  $18,330 Kindergarten $18,965 Grades 1- 4 $20,350 Grades 5 - 8 $22,500 Grades 9 - 12
@@ -641,8 +642,8 @@ Per-column sourcing (verbatim quotes from the retrieved snapshots):
  $30,690", under "Tuition and Expenses: 2025-2026".
 - **2026–27** — Wayback `20260313015924`: "Tuition: JrK $21,450 per year Kindergarten
  $22,300 per year Grades 1- 4 $26,080 per year Grades 5 - 8 $29,870 per year Grades 9 -
- 12 $32,070 per year", under "Tuition and Expenses: 2026-2027". These match the 2026–27
- figures already held in the project, which independently validates this retrieval chain.
+ 12 $32,070 per year", under "Tuition and Expenses: 2026-2027". These match the 2026–27 prices
+ shown elsewhere on this site.
 
 ## Related detail captured in the same snapshots
 

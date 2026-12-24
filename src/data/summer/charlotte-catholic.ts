@@ -43,7 +43,7 @@ export const charlotteCatholic: SummerProgram = {
     subhead:
       'Charlotte Catholic is a 9–12 school. Its summer slate is outreach coaching for younger children in the neighborhood, plus two non-CCHS programs it points its own students toward.',
     intro:
-      'Every camp below is a half-day athletic camp hosted by a CCHS coaching staff and open to the community. Baseball goes by age, and basketball and football by rising grade. Most campers are younger than CCHS students. Football also takes rising 9th graders, who are incoming high schoolers. The school runs no academic summer school and no credit recovery — its handbook twice states that a student who fails a course retakes it externally, "at their expense over the summer".',
+      'Every camp below is a half-day athletic camp hosted by a CCHS coaching staff and open to the community. Baseball goes by age, and basketball and football by rising grade. Most campers are younger than CCHS students. Football also takes rising 9th graders, who are incoming high schoolers. The school runs no academic summer school and no credit recovery. A student who fails a course retakes it outside the school over the summer, at their own expense.',
     categoryFilters: [
       { token: 'all', label: 'All' },
       { token: 'sports', label: 'Sports' },

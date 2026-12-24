@@ -2156,7 +2156,7 @@ export const charlotteChristian: SummerProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'No **sibling discount, multi-week discount, or deposit option** is published. Walk-up campers "must register and pay for camps in full before attending".',
+        text: 'No **sibling discount, multi-week discount, or deposit option** is published. Walk-up campers must register and pay for camps in full before attending.',
       },
     ],
     sources: [

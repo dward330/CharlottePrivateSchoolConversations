@@ -76,11 +76,11 @@ export const charlottePrep: AfterSchoolProgram = {
     facts: [
       {
         label: 'Age groups',
-        text: '"kindergarteners, first and second graders, third and fourth graders, and then our middle school students"',
+        text: 'Kindergarteners, first and second graders, third and fourth graders, and middle school students',
       },
       {
         label: 'Siblings',
-        text: '"We provide complimentary care for younger students who have siblings with a later dismissal time."',
+        text: 'The school provides free care for younger students who have siblings with a later dismissal time.',
       },
       {
         label: 'Drop-in',
@@ -145,7 +145,7 @@ export const charlottePrep: AfterSchoolProgram = {
       { label: 'Pre-Primary/Primary School Day, 12:00–2:30/3:00', value: '$3,400' },
       {
         label:
-          'The **School Day** option is only "for students with siblings enrolled at Prep in TK-8th grade." **After School Studios** carry a separate fee for each class, which the school does not state.',
+          'The **School Day** option is only for students with siblings enrolled at Prep in TK-8th grade. **After School Studios** carry a separate fee for each class, which the school does not state.',
         note: true,
       },
     ],
@@ -160,7 +160,7 @@ export const charlottePrep: AfterSchoolProgram = {
     headline:
       'Snack, homework time, monthly themes, hands-on activities and free time — plus 12-week studios in language, drama, music, art and STEM.',
     subhead:
-      '"Classes are led by warm and enthusiastic teachers and include a healthy mix of age-appropriate activities, homework time, and free time."',
+      'The school says warm and enthusiastic teachers lead the classes, with a healthy mix of age-appropriate activities, homework time and free time.',
     rhythm: [],
     wordsTitle: 'The program, in the school’s words',
     words: [
@@ -174,7 +174,7 @@ export const charlottePrep: AfterSchoolProgram = {
     ],
     catalogTitle: 'After School Studios — a sample',
     catalogIntro:
-      '"A new selection of studio choices is typically offered each fall and spring, and each session lasts approximately 12 weeks." Studios run **45 minutes to an hour**, students are walked to them by their teacher, and "there is a fee, separate from Charlotte Prep\'s annual tuition, associated with each class." The school lists these as **sample** offerings, not this term’s schedule.',
+      'A new set of studios is typically offered each fall and spring, and each session lasts about 12 weeks. Studios run **45 minutes to an hour**, and students are walked to them by their teacher. Each class has its own fee, separate from Charlotte Prep\'s annual tuition. The school lists these as **sample** offerings, not this term’s schedule.',
     dayFilters: [],
     gradeFilters: [],
     classes: [
