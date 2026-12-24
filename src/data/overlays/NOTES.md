@@ -4388,8 +4388,8 @@ rendered or glossed differently in each locale (es "(de toda la vida)", it “st
 
 ## Transportation & Carpool (`transportccd`) — Phase 2, 2026-12-24
 
-New topic `transportation`, Charlotte Country Day only: 133 strings and 23 or so chrome keys per
-locale, from a fresh extract, plus three re-worded After School strings (1,079 kept, 3 added, 3
+New topic `transportation`, Charlotte Country Day only: 133 strings and 17 to 21 chrome keys per
+locale (plural forms differ), from a fresh extract, plus three re-worded After School strings (1,079 kept, 3 added, 3
 dropped per locale). The clock times, time ranges and route names were filled by rule from the
 English, so no digit was typed by hand. Everything else was written against each string's field path.
 
@@ -4407,7 +4407,12 @@ between an Arabic-script word and a digit draws on the far side of the number.
 and hi write it in their own script; fr uses *covoiturage* for the names and *dépose / reprise* for
 the act; fa and ar say "by car" (`رفت‌وآمد با خودرو`, `التوصيل بالسيارات`).
 
-**`check:digits` keeps:** fr writes ninth graders as `9e` and third grade as `3e année`.
+**Caught in the browser:** each stop was one bidi unit that opened on a Latin name, so it ran left to
+right and Arabic drew `صباحًا` ahead of the stop. `Transportation.tsx` now sets the unit right to left
+in fa and ar and isolates the time inside it. No mark is stored.
+
+**Checks:** `i18n:leaks` lists only fr `CONTACT`, the same word, a KEEP. `check:digits` 2 to review, both
+KEEPs: fr writes ninth graders as `9e` and third grade as `3e année`.
 
 **Soft spots for a native reviewer:** "late activity bus" (fr *bus tardif*, it *autobus tardivo*, hi
 *देर वाली बस*, te *ఆలస్యపు బస్సు*: it must read as "runs late in the day", not "is delayed"); "pass"
