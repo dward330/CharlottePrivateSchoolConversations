@@ -4564,3 +4564,40 @@ completo", bn `/week` and `/day`, hi and fa `/month` (`ea849f22`, `ab9a5c7b`, `6
 - hi `b7978482` writes "three million dollars" as *मिलियन*, not lakh. te `77475e79` adds "(rounding)" after *సవరణ*.
 - **"Enrichment"** at Gaston Day (`b45428a9`, `fd8f34b3`) is the English word in bn and it, as at the other schools; untouched
   Gaston lines may still say *সমৃদ্ধিমূলক* or *arricchimento*.
+
+## Speak with the school, batch 5 (`voicepass5`) — Phase 2, 2026-12-24
+
+290 English strings reworded in Student Clubs, Admissions, Course Offerings, School at a Glance, Global Exposure,
+Transportation and the Compare cells that restate them (92 / 64 / 41 / 20 / 3 / 2 / 68 per locale), plus six lines in
+the locale catalogs. Same method and rule as batches 1–4: each is a **revision of its approved predecessor**. No
+untouched translation changed. This is the last batch.
+
+**The six catalog lines** are `cardLabels.verdictSynthesized`, `verdictSynthesized_1a1d` (same words as the first),
+`staffFromAggregated`, `aggregatorNotUsed`, `compare.clubs.tipQuoted` and `finAid.metersCaption`. No check notices a stale
+translation of a changed catalog line, so a later edit to one of them must be carried to all nine by hand.
+
+**Corrected against the English:**
+- "By" a date read as "before" it in much of the approved text in es (*antes del*), fr (*avant le*), ht (*anvan*) and ar. The
+  new lines use *a más tardar el*, *au plus tard le*, *pa pita pase* and *بحلول*. **Untouched lines still carry the older form.**
+- ar "every quarter" had been *every semester* (`7821c989`). bn, hi and te "by graduation" at Trinity, a K–8 school, no
+  longer suggests a university degree (`1732644d`). it Covenant Day's two new lines say *Kindergarten*, as its section title
+  does; five untouched lines there still say *scuola dell'infanzia*.
+- A courtroom artist's gender, which the English does not state, came out of es and ar (`55b2a774`).
+
+**Area words were kept apart on purpose,** so a new line matches its untouched neighbors: it *caparra* and *lettere di
+raccomandazione* in the Admissions guides, *deposito* and *referenze* in Compare; ar *دفعة* and *عربون* for a deposit likewise;
+bn *জমা* in Charlotte Latin's guide, *ডিপোজিট* in Compare; fr *au fil de l'eau* in the guides, *en continu* in Compare;
+te *నీడ-రోజు* for a shadow visit; fa *هیئت آموزشی* in School at a Glance, *هیئت علمی* elsewhere.
+
+**`check:digits`: 2 to review, both kept, both hi:** "Fifth and sixth" is *कक्षा 5 और 6* (`59c76b86`), and "1-on-1" is
+*1:1 (आमने-सामने)* (`54a93d8e`). `i18n:leaks` lists nothing from this batch.
+
+**Soft spots for a native reviewer:**
+- **"Developmental lens"** (`f7f612de`), Charlotte Christian: every language says "by the students' stage of development".
+- **"Sits atop"** a program (`477fa35d`, `cfe389c6`): every language says "is built on" it.
+- **"Advocacy trip"** (`7e873291`, `16e81776`): es *viaje de defensa de causas*, fr *voyage de plaidoyer*, ar *رحلة مناصرة*.
+- **Montessori "grading"** (`9a8fa006`) means ordering by size: ht says so; es and fr *gradation*, fa *درجه‌بندی*, ar *التدرّج*.
+- **"Dismissal"** beside suspension and expulsion (`8cc5ded2`): es *la baja*, it *allontanamento*, bn "being dropped".
+- es `be6b8e71` keeps *siglo 20*, not *XX*, because figures are copied as written.
+- fr writes *le Kindergarten* in Compare and *la Kindergarten* in the guides, and *maternelle* for Covenant Day, all as approved.
+- "Runner-up": fr *deuxième place*, so it does not read as a Blumey *finaliste*.
