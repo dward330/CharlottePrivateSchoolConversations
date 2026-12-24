@@ -8304,6 +8304,18 @@ a.cs-college-name:focus-visible {
    area's gold-on-dark ink in dark mode, where --brand (#00664A) is unreadable. */
 .sg-fig{font-family:'Barlow Condensed',var(--font-display,sans-serif);font-weight:600;font-size:30px;line-height:1.1;color:var(--ls-ink);margin:2px 0 6px}
 .sg-year{min-width:3.4em;text-align:center}
+
+/* Transportation & Carpool, Bus Routes & Stops (plan `transportcannon`), from the
+   design project page "Transportation & Carpool Section": each stop is an outlined
+   pill, no fill. A leg keeps an arrow with the stop it leads to. `tr-stops-list`
+   is the same pills with no order and no times (a school that names only places). */
+.tr-stops { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.tr-stop { display: inline-block; white-space: nowrap; padding: 2px 11px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--text) 30%, var(--bg)); color: var(--text); line-height: 1.5; }
+.tr-leg { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; }
+.tr-arrow { color: var(--ink); font-weight: 600; }
+.tr-stops-list { list-style: none; margin: 0; padding: 0; }
+.tr-stops-more { margin-top: 6px; }
+@media (max-width: 480px) { .tr-stop { white-space: normal; border-radius: 14px; } }
 /* A long Accreditation & Leadership or History card scrolls in Learning
    Support's box (.ls-staff-scroll, which also handles focus, scroll shadows and
    printing in full), in a window 30% shorter than that box's min(32rem, 70vh)

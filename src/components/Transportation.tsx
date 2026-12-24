@@ -5,30 +5,35 @@
 // Built to the design project page "Transportation & Carpool Section" (approved
 // by the user 2026-12-23, plan `transportccd`, Charlotte Country Day first). It
 // REUSES the Learning Support classes (`ls-*`) and School at a Glance's `sg-fig`
-// and `sg-year`, and has no class of its own. Never add a parallel class, and
-// never use an `ad-` prefix, which EasyList hides.
+// and `sg-year`. Its only classes of its own are the `tr-*` stop pills (plan
+// `transportcannon`). Never add a parallel class, and never use an `ad-` prefix,
+// which EasyList hides.
 //
-// Four display rules are load-bearing:
+// Five display rules are load-bearing:
 //  - A NOT STATED chip is ALWAYS rendered in place of a fact the school's pages
 //    do not state, and its legend heads EVERY card that holds one: each card
 //    opens on its own.
 //  - Ask the School shows askQuestions(program): the gap cells' own questions
 //    first, then the card's. The list is composed, never typed twice.
 //  - The ARROW between two stops is drawn here, never in the data: `→` left to
-//    right, `←` right to left, so the first stop always leads.
+//    right, `←` right to left, so the first stop always leads. It wraps with the
+//    stop it points to, never left alone at a line end.
+//  - PLACES WITHOUT TIMES (`areas`) are pills in a plain list: no AM or PM chip
+//    and no arrow, because their order on the route is not published.
 //  - `verify` notes are research bookkeeping: dev server only.
 //
 // Every route, cell, entry and question is data, so a school may carry more or
 // fewer with no change here. A new icon, card or layout is a design change, and
 // this area has no standing approval for one.
 
-import { Fragment, type ReactNode } from 'react'
+import type { ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
 import { isRtl, localizeMoneyText } from '../lib/format.ts'
 import { CellSvg, Figure, StatStrip, VerifyNotes } from './GlancePrimitives.tsx'
 import { SourceRow } from './SourceRow.tsx'
 import { askQuestions } from '../data/transportationAsk.ts'
 import {
+  type TransportAreaRow,
   type TransportAskCard,
   type TransportChip,
   type TransportEntriesCard,
@@ -92,15 +97,22 @@ function NotStatedChip() {
   )
 }
 
-/** The legend for the NOT STATED chip, at the top of every card that holds one. */
-function NotStatedLegend() {
+/** The NOT STATED chip with its meaning, for a card's legend. */
+function NotStatedLegendItem() {
   const { t } = useTranslation()
   return (
+    <span className="ls-legend-item">
+      <NotStatedChip />
+      {t('transportation.legend.notStated')}
+    </span>
+  )
+}
+
+/** The legend for the NOT STATED chip, at the top of every grid card that holds one. */
+function NotStatedLegend() {
+  return (
     <div className="ls-legend">
-      <span className="ls-legend-item">
-        <NotStatedChip />
-        {t('transportation.legend.notStated')}
-      </span>
+      <NotStatedLegendItem />
     </div>
   )
 }
@@ -136,45 +148,85 @@ function CardNote({ note }: { note?: string }) {
   return <p className="text-muted ls-note">{localizeMoneyText(note)}</p>
 }
 
-/** A route's stops in order, each kept whole, with the arrow drawn between.
- *  The unit is set right to left in fa/ar: a Latin stop name would otherwise make
+/** A route's stops in order, each a pill, with the arrow drawn between.
+ *  Each pill is set right to left in fa/ar: a Latin stop name would otherwise make
  *  it left to right and put the Arabic "am" word ahead of the name. */
 function Stops({ stops }: { stops: TransportStop[] }) {
   const arrow = isRtl() ? '←' : '→'
   return (
     <>
-      {stops.map((s, i) => (
-        <Fragment key={i}>
-          {i > 0 && ` ${arrow} `}
-          <bdi dir={isRtl() ? 'rtl' : undefined}>
+      {stops.map((s, i) => {
+        const pill = (
+          <bdi key={i} className="tr-stop" dir={isRtl() ? 'rtl' : undefined}>
             {s.stop} <bdi>{localizeMoneyText(s.time)}</bdi>
           </bdi>
-        </Fragment>
-      ))}
+        )
+        return i === 0 ? (
+          pill
+        ) : (
+          <span key={i} className="tr-leg">
+            <span className="tr-arrow">{` ${arrow} `}</span>
+            {pill}
+          </span>
+        )
+      })}
     </>
+  )
+}
+
+/** One `areas` row: place names as pills, or a gap with its NOT STATED chip. */
+function AreaRow({ row }: { row: TransportAreaRow }) {
+  return (
+    <div className="ls-row">
+      <div className="ls-row-service">{localizeMoneyText(row.name)}</div>
+      <div className="ls-row-code">{row.status === 'notStated' && <NotStatedChip />}</div>
+      <div className="ls-row-detail">
+        {row.status === 'notStated' ? (
+          localizeMoneyText(row.text)
+        ) : (
+          <>
+            <ul className="tr-stops tr-stops-list">
+              {row.places.map((p) => (
+                <li key={p}>
+                  <bdi className="tr-stop">{p}</bdi>
+                </li>
+              ))}
+            </ul>
+            {row.text && (
+              <div className="text-muted tr-stops-more">{localizeMoneyText(row.text)}</div>
+            )}
+          </>
+        )}
+      </div>
+    </div>
   )
 }
 
 /* ----------------------------------------------------------------- cards -- */
 
-/** Bus Routes & Stops: groups of route rows under an AM / PM legend. */
+/** Bus Routes & Stops: groups of timed route rows under an AM / PM legend, then
+ *  groups of place rows for a school that publishes no times. */
 function RoutesBody({ data }: { data: TransportRoutesCard }) {
   const { t } = useTranslation()
-  const directions = (['am', 'pm'] as const).filter((d) =>
-    data.groups.some((g) => g.direction === d),
-  )
+  const groups = data.groups ?? []
+  const areas = data.areas ?? []
+  const directions = (['am', 'pm'] as const).filter((d) => groups.some((g) => g.direction === d))
+  const hasGap = areas.some((g) => g.rows.some((r) => r.status === 'notStated'))
   return (
     <div className="ls-body">
-      <div className="ls-legend">
-        {directions.map((d) => (
-          <span key={d} className="ls-legend-item">
-            <DirectionChip direction={d} />
-            {t(`transportation.legend.${d}`)}
-          </span>
-        ))}
-      </div>
+      {(directions.length > 0 || hasGap) && (
+        <div className="ls-legend">
+          {directions.map((d) => (
+            <span key={d} className="ls-legend-item">
+              <DirectionChip direction={d} />
+              {t(`transportation.legend.${d}`)}
+            </span>
+          ))}
+          {hasGap && <NotStatedLegendItem />}
+        </div>
+      )}
       <div className="ls-groups">
-        {data.groups.map((g, gi) => (
+        {groups.map((g, gi) => (
           <div key={gi} className="ls-group">
             <div className="ls-group-head">
               <span className="ls-group-name">{localizeMoneyText(g.name)}</span>
@@ -188,10 +240,20 @@ function RoutesBody({ data }: { data: TransportRoutesCard }) {
                 <div className="ls-row-code">
                   <DirectionChip direction={g.direction} />
                 </div>
-                <div className="ls-row-detail">
+                <div className="ls-row-detail tr-stops">
                   <Stops stops={r.stops} />
                 </div>
               </div>
+            ))}
+          </div>
+        ))}
+        {areas.map((g, gi) => (
+          <div key={`area-${gi}`} className="ls-group">
+            <div className="ls-group-head">
+              <span className="ls-group-name">{localizeMoneyText(g.name)}</span>
+            </div>
+            {g.rows.map((r, ri) => (
+              <AreaRow key={ri} row={r} />
             ))}
           </div>
         ))}

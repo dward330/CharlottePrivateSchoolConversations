@@ -80,6 +80,7 @@ export const NEW_CONTENT: readonly NewContentEntry[] = [
 
   // Transportation & Carpool
   { kind: 'area', school: 'charlotte-country-day', area: 'transportation', addedOn: '2026-12-24' }, // plan transportccd; date set at merge
+  { kind: 'area', school: 'cannon', area: 'transportation', addedOn: '2026-12-24' }, // plan transportcannon; re-date at merge
 
   // Admissions
   { kind: 'area', school: 'carmel-christian', area: 'admissions', addedOn: '2026-12-19' }, // a5d43e75 #597
