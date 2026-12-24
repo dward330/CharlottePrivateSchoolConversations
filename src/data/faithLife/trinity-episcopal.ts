@@ -176,7 +176,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
     cells: [
       {
         title: '6th grade: Camp Kanuga',
-        text: 'The school also mentions a 6th-grade retreat to Camp Kanuga in Hendersonville.',
+        text: 'The school mentions a 6th-grade retreat to Camp Kanuga in Hendersonville.',
       },
       {
         title: 'Middle School: Koinonia retreat',
@@ -217,13 +217,12 @@ export const trinityEpiscopal: FaithLifeProgram = {
         text: 'A Middle School club on the 2026–27 School Profile’s list. No 2026–27 page describes it.',
       },
     ],
-    sources: [LS, MS, PROFILE, CAREERS],
+    sources: [LS, MS, PROFILE],
     verify: [
       'Koinonia: how groups are formed, how often they meet and whether they include prayer are not on a live page. The old Middle School Enrichments page (Wayback, LEAD) described 10-12 students and one adult leader meeting every morning; not printed. The Fall 2026 Voice shows one teacher leading a group.',
       'Spirituality and Chapel Music is a name only, on the Profile club list. The Feb 2026 news (dated) mentions a new "Chapel Music Affinity Group" in Middle School, possibly the same group. The Student Clubs catalog row for this club quotes that announcement, so the card says no 2026–27 page describes the club. On Ask the School.',
       'The Spirituality Award (8th grade, nominated by classmates; June 2026 commencement) is not on the card: no page says what it recognizes. On Ask the School.',
       'No student Bible study, student vestry or student chaplain role is published.',
-      '"staculty": /about-us/career-opportunities defines it as "an inclusive reflection of our shared work".',
     ],
   },
 

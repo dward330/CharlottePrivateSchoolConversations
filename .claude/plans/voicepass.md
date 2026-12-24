@@ -1,7 +1,7 @@
 ---
 name: voicepass
 title: Speak with the school, batch 1 of 5 — Faith & Spiritual Life and Learning Support
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-24
 branch: feat/voicepass
@@ -203,6 +203,25 @@ locale catalog changes in this batch.
   fixes, all in `faith-spiritual-life`, `learning-support` and `metric-values`.
 - **Browser:** every change was found on the rendered page (`?lang=en`), including the Learning Support
   picker and the Compare tooltips; no overflow (Cannon and Trinity at 390px), no script error.
-- **Beyond the ledger:** the review added three Compare cells (X1–X3) and one removed line (X4) to
-  `rewrites.json`. Trinity's `groups.entries[0].muted` is gone, so Phase 2 has one string fewer there.
+- **Beyond the ledger:** the review added three Compare cells (X1–X3) to `rewrites.json`. Trinity's `groups.entries[0].muted` is gone, so Phase 2 has one string fewer there.
 - **Batch 5 (V4968)** already says "faculty or staff members" for the same Trinity fact; keep it.
+
+### Adversarial review 2026-12-24
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|--:|--:|--:|--:|--:|
+| 1 | 16 | 16 | 0 | 16 | 0 |
+| 2 (on the pass-1 fixes) | 3 | 3 | 0 | 3 | 0 |
+| 3 | skipped: every pass-2 fix was a pure deletion | | | | |
+
+Pass 1, all fixed: (1) Covenant Day's Compare cell still quoted the "Christ-follower" rule; (2) Charlotte
+Christian's "this semester" dated to fall 2026; (3) Providence Day's counseling line narrowed the school's
+"social-emotional programming"; (4) Trinity's Camp Kanuga retreat stated too firmly for a photo caption;
+(5) Charlotte Catholic's chapel-prayer line read badly; (6) the user's 2026-11-29 quote "to advocate for the
+voiceless" restored; (7) Trinity's "biweekly" credited to the school; (8) a stiff Country Day line; (9) Carmel's
+Chapel Day wording; (10) Trinity's "staculty" → "faculty or staff members"; (11) two Compare cells still quoted
+plan names; (12) an added purpose in Charlotte Catholic's evaluator line; (13) Hickory Grove's apologetics line
+credited to the school; (14) leftover capitals; (15) dev-only notes that said "quotes"; (16) this record.
+
+Pass 2, all fixed: (1) an unused source and note on Trinity's Small Groups card; (2) a stray "also";
+(3) a bookkeeping row in `rewrites.json`.

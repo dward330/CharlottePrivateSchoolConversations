@@ -1,6 +1,6 @@
 # Voice batch 1: before and after
 
-385 changes. To keep an original, give its number.
+384 changes. To keep an original, give its number.
 
 ## Your call first
 
@@ -773,7 +773,7 @@ Page: `/school/trinity-episcopal/#topic-faith-spiritual-life`
 
 - **V13325** `retreats.cells[0].text`
   - Before: The school’s Beyond the Classroom page shows a “6th Grade retreat to Camp Kanuga in Hendersonville”.
-  - After: The school also mentions a 6th-grade retreat to Camp Kanuga in Hendersonville.
+  - After: The school mentions a 6th-grade retreat to Camp Kanuga in Hendersonville.
 
 - **V13332** `groups.entries[0].text`
   - Before: “Based on the Biblical 12 Tribes of Israel, Trinity Tribes are co-ed groups of students in grades 3-5”. Students from different grades get to know one another. “Each Tribe is led by 2 adult staculty members.”
@@ -822,10 +822,6 @@ Page: `/school/trinity-episcopal/#topic-faith-spiritual-life`
 - **V13428** `parents.entries[3].text`
   - Before: Parents volunteer, “including driving students to their service-learning partners.”
   - After: Parents volunteer, including by driving students to their service-learning partners.
-
-- **X4** `groups.entries[0].muted`
-  - Before: The school calls its faculty and staff “staculty”.
-  - After: (line removed: the entry now says “faculty or staff members”)
 
 
 # Learning Support & Student Services
