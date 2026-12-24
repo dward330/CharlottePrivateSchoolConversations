@@ -182,7 +182,7 @@ export const charlotteChristian: AfterSchoolProgram = {
       },
       {
         kind: 'verify',
-        text: 'The sibling discount is thin — 25% for the **third** student only, applied to the lowest of the three rates. Two-child families get nothing.',
+        text: 'The sibling discount is limited — 25% for the **third** student only, applied to the lowest of the three rates, so two-child families do not get one.',
       },
       {
         kind: 'gap',
@@ -301,7 +301,7 @@ export const charlotteChristian: AfterSchoolProgram = {
       '**Middle School ends at 5:00 p.m., a full hour before Lower School.** A family with a 3rd grader and a 6th grader manages two different hard deadlines, and the MS late fee starts at 5:01.',
       '**No Upper School after-school care at all** — grades 9–12 dismiss at 3:20 with athletics, arts, or nothing.',
       '**Snack is not provided** in either program.',
-      '**The sibling discount is thin** — third child only, on the lowest rate. Two-child families get nothing.',
+      '**The sibling discount is limited** — it covers the third child only, on the lowest rate, so two-child families do not get one.',
       '**Club fees are shared after enrollment.** Prices for the 8-week club sessions go out in the parent Focus email, so ask the school for them before you enroll.',
       '**Half days cost an extra $25**, so your total can run above the monthly figure. The school does not publish any teacher-workday or holiday care.',
     ],

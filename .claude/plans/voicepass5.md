@@ -84,7 +84,7 @@ As in `voicepass.md`, plus:
 
 ## After this batch
 
-All 1,265 clear rewrites have shipped. Ask the user whether to do the 722 in `mild.json`.
+All 1,265 clear rewrites have shipped. Ask the user whether to do the 721 in `mild.json`.
 
 ## Open questions
 

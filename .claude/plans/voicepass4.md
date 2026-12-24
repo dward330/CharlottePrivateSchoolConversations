@@ -125,7 +125,7 @@ As in `voicepass.md`, plus:
   used by no school and did not change, so no locale catalog changes.
 - **Beyond the 216:** V7913 and V7914 moved in from `mild.json` and X11 to X16 are new rows (five box headings and
   Country Day's "No all-in estimate" label). The review added X17 to X20 and seven more mild rows (V7310b, V7937,
-  V18524a, V18540, V18661, V19009, V20112), so `mild.json` holds 722. `apply.mjs --batch 4` no longer runs, since the headings
+  V18524a, V18540, V18661, V19009, V20112), so `mild.json` holds 721 (V7429 and one more line came with pass 2). `apply.mjs --batch 4` no longer runs, since the headings
   share one text.
 - **V19299 (Trinity) does not show.** Its `bullets` list has no `boxes` beside it, and the component draws bullets only
   inside a box. That predates this batch and is left for a separate fix.
@@ -138,6 +138,7 @@ As in `voicepass.md`, plus:
 | Pass | Found | Confirmed | Rejected | Fixed | Declined |
 |---|--:|--:|--:|--:|--:|
 | 1 | 16 | 16 | 0 | 16 | 0 |
+| 2 (on the pass-1 fixes) | 3 | 3 | 0 | 3 | 0 |
 
 Pass 1, all fixed: (1) Cannon's fee pages "do not show dollar figures", though its fee PDF does; (2) Davidson Day's 2020
 ratio stated as current; (3) Providence Day's "located after 2017–18" left in a second box; (4) a "404" left at Latin;
@@ -146,3 +147,6 @@ ratio stated as current; (3) Providence Day's "located after 2017–18" left in 
 (9) Covenant Day's Compare cell still quoting "for 10 Months"; (10) an unclear Cannon phrase; (11) "need-blind"
 explained twice (Latin); (12) a "question" never named (Latin); (13) Trinity's camp registration firmer than its source,
 in three places; (14) mixed tenses (Davidson Day); (15) four approved mild rows taken early; (16) out-of-date counts.
+
+Pass 2, all fixed: (1) a `plain-ok` marker the checker could not read (Latin); (2) an "its" with nothing to refer to
+(Cannon); (3) "Two-child families get nothing" still at Charlotte Christian, in two places.

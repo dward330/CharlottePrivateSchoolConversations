@@ -1,6 +1,6 @@
 # Voice batch 4: before and after
 
-231 changes. To keep an original, give its number.
+233 changes. To keep an original, give its number.
 
 ## Your call first
 
@@ -548,7 +548,7 @@ Page: `/school/cannon/#topic-after-school`
 
 - **V7602** `cost.flags[1].text`
   - Before: The pricing is effectively hidden from families looking at the school. The rate card exists only on an orphaned backup URL inside a collapsed accordion. The program page, the tuition page and the official Non-Tuition Fees PDF all omit it. That PDF even lists "After School Program" and "Beyond the Bell" as fee-bearing, but gives them no amount. Yet the PDF prices many other items, down to a $98 AP exam.
-  - After: After School prices are hard to find if your child is not enrolled yet. The rates are on an older page of its site. They are not on the program page, the tuition page or the Non-Tuition Fees PDF. That PDF lists "After School Program" and "Beyond the Bell" as having fees, but without amounts. It does price many other items, down to a $98 AP exam.
+  - After: After School prices are hard to find if your child is not enrolled yet. The rates are on an older page of the school’s site. They are not on the program page, the tuition page or the Non-Tuition Fees PDF. That PDF lists "After School Program" and "Beyond the Bell" as having fees, but without amounts. It does price many other items, down to a $98 AP exam.
 
 - **V7604** `dayInside.headline`
   - Before: cooking, nature and a garden — but never says when any of it happens.
@@ -639,6 +639,14 @@ Page: `/school/charlotte-christian/#topic-after-school`
 - **V7431** `verdict.watchouts[7]`
   - Before: **Half days cost an extra $25**, so the monthly figure is a floor rather than a ceiling — and no teacher-workday or holiday care is published at all.
   - After: **Half days cost an extra $25**, so your total can run above the monthly figure. The school does not publish any teacher-workday or holiday care.
+
+- **V7429** `verdict.watchouts[5]`
+  - Before: **The sibling discount is thin** — third child only, on the lowest rate. Two-child families get nothing.
+  - After: **The sibling discount is limited** — it covers the third child only, on the lowest rate, so two-child families do not get one.
+
+- **X21** `cost.flags`
+  - Before: The sibling discount is thin — 25% for the **third** student only, applied to the lowest of the three rates. Two-child families get nothing.
+  - After: The sibling discount is limited — 25% for the **third** student only, applied to the lowest of the three rates, so two-child families do not get one.
 
 
 ## Charlotte Country Day School

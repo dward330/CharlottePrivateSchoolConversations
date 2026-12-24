@@ -169,7 +169,7 @@ export const cannon: AfterSchoolProgram = {
       },
       {
         kind: 'gap',
-        text: 'After School prices are hard to find if your child is not enrolled yet. The rates are on an older page of its site. They are not on the program page, the tuition page or the Non-Tuition Fees PDF. That PDF lists "After School Program" and "Beyond the Bell" as having fees, but without amounts. It does price many other items, down to a $98 AP exam.',
+        text: 'After School prices are hard to find if your child is not enrolled yet. The rates are on an older page of the school’s site. They are not on the program page, the tuition page or the Non-Tuition Fees PDF. That PDF lists "After School Program" and "Beyond the Bell" as having fees, but without amounts. It does price many other items, down to a $98 AP exam.',
       },
       {
         kind: 'gap',

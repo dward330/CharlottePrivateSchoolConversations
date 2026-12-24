@@ -1502,7 +1502,7 @@ const CHARLOTTE_LATIN: FinancialAidReport = {
         },
         {
           title: 'Need-blind (admission decided without looking at ability to pay)',
-          body: 'The school says an applying family can expect a decision that is **need-blind**. In other words, applying for aid does not affect the admission decision.', // plain-ok: need-blind (the box title explains it)
+          body: 'The school says an applying family can expect a decision that is **need-blind**. In other words, applying for aid does not affect the admission decision.', // plain-ok: need-blind
         },
         {
           tag: 'NOT PUBLISHED',
