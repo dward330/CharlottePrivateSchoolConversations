@@ -34,7 +34,7 @@
  *       that cell's qual names the teaser's number too (an attributed split).
  *   R5  Ratio notation is "~N:1"; a stat value or Compare cell reading "1:N",
  *       or prose saying "roughly 1:N", fails.
- *   R6  A Where Graduates Go bucket "n / total" whose note says "absent …" names
+ *   R6  A Where Graduates Go bucket "n / total" whose note says "absent …" (or "… not on the list") names
  *       exactly total − n institutions. An Ivy Plus note may leave the Ivy
  *       absences to the Ivy row; a note qualified "at the very top" is partial
  *       by its own words and skipped.

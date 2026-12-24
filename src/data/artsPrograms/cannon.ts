@@ -67,7 +67,7 @@ export const cannon: ArtsProgram = {
           'Choice-based (TAB) visual art — drawing, painting, collage, paper sculpture, clay, fiber art',
           'The school says students work the way practicing artists do, with autonomy over creative direction',
           'Music built on the Orff approach, expanding into advanced ensembles later',
-          'TAB was piloted here in 2011 by Krista Johns, then adopted upward — an idea that started with one teacher',
+          'TAB was piloted here in 2011 by Krista Johns, then adopted upward — an idea that started with a teacher',
         ],
       },
       {
@@ -356,7 +356,7 @@ export const cannon: ArtsProgram = {
         text: 'fifteen Blumey finalist placements, five in each of 2023, 2025 and 2026, plus an every-year NCTC festival commitment.',
       },
       {
-        label: 'Choice-based art began with one teacher in 2011',
+        label: 'Choice-based art began with a teacher in 2011',
         text: 'TAB was piloted in the Lower School in 2011 by the teacher who is now Director of Arts, then adopted upward once it worked. Upper School Studio-2D and 3D are choice-based classrooms too.',
       },
       {

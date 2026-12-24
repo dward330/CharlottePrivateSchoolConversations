@@ -1667,7 +1667,7 @@ a gate.
   commit rows against the roster (the funnel and bars are now *derived*,
   `src/lib/pipeline.ts`), camp intros against the camp rows, course teasers against
   Compare and the rendered rows ("shown here as N entries"), the teaser's AP count against `advanced-courses`, `~N:1`
-  ratio notation, "absent …" lists against their `n / total`, Sports Offered season
+  ratio notation, "absent …" and "… not on the list" notes against their `n / total`, Sports Offered season
   headers and "N sports" figures, a camp row's "offered in N weeks" against its week list,
   Financial Aid component counts and percentages against the grid, and one conference and
   level per college and sport group across every school's roster (R12), the Winning Record

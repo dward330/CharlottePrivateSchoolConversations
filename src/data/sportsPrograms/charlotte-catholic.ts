@@ -266,7 +266,7 @@ export const charlotteCatholic: SportsProgram = {
     funnel: [
       { label: 'Student body', hint: 'grades 9–12, 2023–24', count: '1,330', width: 1.0, shade: 'pale' },
       { label: 'Alumni who played in college', hint: 'NCAA / NAIA / JUCO, all years', count: '1000+', width: 0.62, shade: 'pale' },
-      { label: 'Documented commits', hint: 'Classes of 2024–2026', derive: 'all', width: 0.46, shade: 'mid' },
+      { label: 'Known commits', hint: 'Classes of 2024–2026', derive: 'all', width: 0.46, shade: 'mid' },
       { label: 'Division I', hint: 'includes Power Four', derive: 'd1', width: 0.33, shade: 'mid' },
       { label: 'Power Four', hint: 'ACC · Big Ten · Big 12 · SEC, plus Notre Dame', derive: 'p4', width: 0.13, shade: 'full' },
     ],

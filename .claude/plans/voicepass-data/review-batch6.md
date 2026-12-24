@@ -1,6 +1,6 @@
 # Voice batch 6: before and after
 
-334 changes. To keep an original, give its number.
+335 changes. To keep an original, give its number.
 
 ## Your call first
 
@@ -802,6 +802,10 @@ Page: `/school/charlotte-catholic/#topic-sports`
   - Before: The care model is outsourced to a hospital system rather than run in house.
   - After: The athletic trainers come from a hospital system rather than the school’s own staff.
 
+- **X35** `pipeline.funnel label`
+  - Before: Documented commits
+  - After: Known commits
+
 
 ## Charlotte Christian School
 
@@ -1074,11 +1078,11 @@ Page: `/school/cannon/#topic-the-arts`
 
 - **V3934** `verdict.holdsUp[2].label`
   - Before: Choice-based art is teacher-originated and 15 years deep
-  - After: Choice-based art began with one teacher in 2011
+  - After: Choice-based art began with a teacher in 2011
 
 - **X28** `theatre/visual list`
   - Before: teacher-originated, roughly 15 years deep
-  - After: an idea that started with one teacher
+  - After: an idea that started with a teacher
 
 
 ## Carmel Christian School
@@ -1144,7 +1148,7 @@ Page: `/school/charlotte-catholic/#topic-the-arts`
 
 - **X32** `theatre.seasonTitle`
   - Before: The documented production season
-  - After: The production season
+  - After: The musicals, year by year
 
 
 ## Charlotte Christian School
@@ -1399,7 +1403,7 @@ Page: `/school/gaston-day/#topic-the-arts`
 
 - **V4412** `verdict.holdsUp[5].text`
   - Before: Read it as context for how the department grades rather than as a difficulty signal.
-  - After: The grades show how the department marks, not how hard the courses are.
+  - After: That spread shows how the department grades, not how hard the courses are.
 
 
 ## Hickory Grove Christian School
