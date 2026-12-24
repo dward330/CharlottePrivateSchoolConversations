@@ -116,7 +116,7 @@ export const charlotteCatholic: LearningSupportProgram = {
   colors: { brand: '#3a759e', gold: '#d7102a' },
   lead: {
     strong:
-      'Charlotte Catholic runs two programs: the Academic Achievement Program, formerly the Learning Support Program, for students with a psychologist’s DSM diagnosis, and the Options/Pathways Program, “tailored specifically for students with developmental disabilities.”',
+      'Charlotte Catholic runs two programs. The Academic Achievement Program, formerly the Learning Support Program, is for students with a psychologist’s DSM diagnosis. The Options/Pathways Program is designed for students with developmental disabilities.',
     muted: 'Academic Achievement has no published fee. The Options Program has its own 2026-27 tuition rate.',
   },
   stats: [
@@ -130,12 +130,12 @@ export const charlotteCatholic: LearningSupportProgram = {
     headline:
       'The Academic Achievement Program serves students with a diagnosis and recent testing; the Options/Pathways Program serves students with developmental disabilities.',
     eligible:
-      'Students are eligible for Academic Achievement “if they have completed Psychoeducational Assessment and have received a DSM diagnosis from a psychologist,” with testing dated “within the last 3 years.” The Options/Pathways Program is “tailored specifically for students with developmental disabilities.”',
+      'Students are eligible for Academic Achievement if they have completed a Psychoeducational Assessment and have a DSM diagnosis from a psychologist. The testing must be dated within the last 3 years. The Options/Pathways Program is tailored specifically for students with developmental disabilities.',
     plan:
-      'The school’s pages do not mention 504 plans or IEPs. Eligibility rests on a Psychoeducational or Neurological Assessment; with another type of assessment, “more documentation may be requested and required.” Approved accommodations are recorded in a “Student Accommodation Plan.”',
+      'The school’s pages do not mention 504 plans or IEPs. Eligibility rests on a Psychoeducational or Neurological Assessment. With another type of assessment, the school may ask for and require more documentation. Approved accommodations are recorded in a Student Accommodation Plan.',
     scope:
       '“Students who are disabled in any way will be accepted if the school program and educational facilities are able to effectively meet the needs of the student.” The program’s last goal is “To provide parents with information regarding other educational opportunities should we be unable to meet the needs of a student.”',
-    note: 'College Board and ACT accommodations are “an external process”: “Decisions on these accommodations ARE NOT made by Charlotte Catholic High School staff.”',
+    note: 'College Board and ACT accommodations are decided outside the school. Charlotte Catholic High School staff do not make those decisions.',
     sources: [AA, FORMS, PIG, OPTIONS, HANDBOOK, CONSENT, TESTACC],
   },
 
@@ -145,11 +145,11 @@ export const charlotteCatholic: LearningSupportProgram = {
     verdicts: {
       read: {
         head: 'Accommodations and small-group support, but no named reading method.',
-        body: 'Program teachers provide “individual, small group, and/or push-in support.” No reading-intervention method is named for Academic Achievement students; Options Program students take “Specialized English and Mathematics courses.”',
+        body: 'Program teachers provide individual, small-group or push-in support, or a mix. No reading-intervention method is named for Academic Achievement students. Options Program students take specialized English and math courses.',
       },
       attn: {
         head: 'A one-semester Academic Skills course in executive function (planning, organizing and focus skills), then Guided Academic Support.',
-        body: 'Academic Skills (508, 509) teaches “executive function strategies and self-advocacy.” Guided Academic Support (511) follows in grades 10–12 for Academic Achievement students “with a GPA 2.9 or below.”',
+        body: 'Academic Skills (508, 509) teaches executive function (planning, organizing and focus) strategies and self-advocacy. Guided Academic Support (511) follows in grades 10–12 for Academic Achievement students with a GPA of 2.9 or below.',
       },
       math: {
         head: 'No math intervention for Academic Achievement students; life-skills math in the Options Program.',
@@ -165,11 +165,11 @@ export const charlotteCatholic: LearningSupportProgram = {
       },
       social: {
         head: 'A Director of Counseling and five school counselors, a Mental Health Intervention Counselor and a crisis-resources page.',
-        body: 'The Mental Health Interventionist “works with students referred by the School Counselors to assess and provide in-depth short-term counseling.” The crisis page lists the 988 Suicide & Crisis Lifeline and the North Carolina Peer Warmline.',
+        body: 'The Mental Health Interventionist works with students the school counselors refer, assessing them and providing in-depth short-term counseling. The crisis page lists the 988 Suicide & Crisis Lifeline and the North Carolina Peer Warmline.',
       },
       gifted: {
         head: 'No gifted program, but an honors pathway.',
-        body: 'The St. Augustine Scholars Program is a “four-year honors pathway.” No gifted identification or services are described.',
+        body: 'The St. Augustine Scholars Program is a four-year honors pathway. No gifted identification or services are described.',
       },
     },
     groups: [
@@ -197,13 +197,13 @@ export const charlotteCatholic: LearningSupportProgram = {
           {
             service: '1:1 / small-group instruction',
             code: 'IH',
-            detail: 'Program teachers provide “individual, small group, and/or push-in support” for students who need the most help.',
+            detail: 'Program teachers provide individual, small-group or push-in support, or a mix, for students who need the most help.',
             needs: ['read', 'attn', 'math'],
           },
           {
             service: 'Executive-function coaching',
             code: 'IH',
-            detail: 'The Academic Skills course teaches “executive function strategies and self-advocacy alongside lessons that develop independent work habits and effective time management and organizational skills.”',
+            detail: 'The Academic Skills course teaches executive function (planning, organizing and focus) strategies and self-advocacy. Its lessons also build independent work habits, time management and organizational skills.',
             needs: ['attn'],
           },
           {
@@ -215,13 +215,13 @@ export const charlotteCatholic: LearningSupportProgram = {
           {
             service: 'Accommodations & learning plan',
             code: 'IH',
-            detail: 'The program’s goals include “Identify, provide, and assess accommodations and interventions,” and approved accommodations are recorded in a “Student Accommodation Plan.”',
+            detail: 'The program aims to identify, provide and assess accommodations and interventions. Approved accommodations are recorded in a Student Accommodation Plan.',
             needs: ['read', 'attn', 'math'],
           },
           {
             service: 'Specially designed instruction',
             code: 'IH',
-            detail: 'Options Program only: a “Life Skills Curriculum” of “Specialized English and Mathematics courses,” alongside classes with peers.',
+            detail: 'Options Program only: a life skills curriculum of specialized English and math courses, alongside classes with peers.',
             needs: ['read', 'math', 'social'],
           },
           {
@@ -233,7 +233,7 @@ export const charlotteCatholic: LearningSupportProgram = {
           {
             service: 'Gifted / advanced',
             code: 'NS',
-            detail: 'No gifted program is described. The St. Augustine Scholars Program is a “four-year honors pathway.”',
+            detail: 'No gifted program is described. The St. Augustine Scholars Program is a four-year honors pathway.',
             needs: ['gifted'],
           },
           {
@@ -264,7 +264,7 @@ export const charlotteCatholic: LearningSupportProgram = {
           {
             service: 'Testing accommodations',
             code: 'IH',
-            detail: 'SAT and ACT Special Testing is “directly administered through Academic Achievement.” The school is a national test center for the SAT but not the ACT.',
+            detail: 'SAT and ACT Special Testing is given directly through Academic Achievement. The school is a national test center for the SAT but not the ACT.',
             needs: ['read', 'attn'],
           },
           {
@@ -287,13 +287,13 @@ export const charlotteCatholic: LearningSupportProgram = {
           {
             service: 'Counseling & emotional support',
             code: 'IH',
-            detail: 'Five school counselors, assigned by last name and kept for all four years, help with “personal, emotional, or social concerns.” A Director of Counseling counsels new students in grades 10–12.',
+            detail: 'Five school counselors, assigned by last name and kept for all four years, help with personal, emotional or social concerns. A Director of Counseling counsels new students in grades 10–12.',
             needs: ['social'],
           },
           {
             service: 'Emotional & behavioral intervention',
             code: 'IH',
-            detail: 'A Mental Health Interventionist provides “in-depth short-term counseling” to students referred by their counselors.',
+            detail: 'A Mental Health Interventionist provides in-depth short-term counseling to students referred by their counselors.',
             needs: ['social'],
           },
           {
@@ -334,7 +334,7 @@ export const charlotteCatholic: LearningSupportProgram = {
       { name: 'Occupational', code: 'NS' },
       { name: 'Physical', code: 'NS' },
     ],
-    note: 'When necessary, school counselors “refer students to other professionals for assistance in meeting their personal and academic needs.”',
+    note: 'When necessary, school counselors refer students to other professionals who can help with their personal and academic needs.',
     sources: [AA, HANDBOOK],
   },
 
@@ -345,30 +345,30 @@ export const charlotteCatholic: LearningSupportProgram = {
       {
         code: 'IH',
         title: 'Application and eligibility review',
-        text: 'Families start with the Academic Achievement Program Application. A Psychoeducational or Neurological Assessment “will be reviewed for eligibility” if it is dated within the last three years.',
-        muted: 'Who makes the final decision is not stated. The Academic Skills course lists its prerequisite as “Recommendation from an Academic Achievement teacher and grade evaluation.”',
+        text: 'Families start with the Academic Achievement Program Application. The school reviews a Psychoeducational or Neurological Assessment for eligibility if it is dated within the last three years.',
+        muted: 'The school does not say who makes the final decision. The Academic Skills course calls for a recommendation from an Academic Achievement teacher and a grade evaluation.',
       },
       {
         code: 'RF',
         title: 'Psychoeducational evaluation',
-        text: 'Done by outside providers. The Assessments page lists 12 psychoeducational evaluators, and the school states: “WE DO NOT ENDORSE, RECOMMEND, OR GUARANTEE” them.',
+        text: 'Done by outside providers. The school’s Assessments page lists 12 psychoeducational evaluators as a resource. The school does not endorse, recommend or guarantee them.',
         muted: 'The Handbook refers families to a parent support policy for testing and evaluations; that policy is not published.',
       },
       {
         code: 'IH',
         title: 'Student Accommodation Plan',
-        text: 'Approved accommodations are recorded in a “Student Accommodation Plan.” Ending support needs a signed consent form, and “reinstatement of special needs support services is not automatic.”',
+        text: 'Approved accommodations are recorded in a Student Accommodation Plan. Ending support needs a signed consent form, and getting special needs support services back later is not automatic.',
       },
       {
         code: 'IH',
         title: 'SAT and ACT Special Testing',
-        text: 'For students whose College Board or ACT accommodations require Special Testing, the test “will be directly administered through Academic Achievement.” A school coordinator submits SAT requests, and ACT needs the school’s consent form on file.',
-        muted: 'Accommodation decisions “ARE NOT made by Charlotte Catholic High School staff.” Special Testing dates for this year are listed as TBA.',
+        text: 'For students whose College Board or ACT accommodations require Special Testing, the test is given directly through Academic Achievement. A school coordinator submits SAT requests, and ACT needs the school’s consent form on file.',
+        muted: 'Charlotte Catholic High School staff do not make the accommodation decisions. Special Testing dates for this year are listed as TBA.',
       },
       {
         code: 'NS',
         title: 'Screening',
-        text: 'No screening process is described. One program goal is “To assist the school community in identifying students needing additional educational support.”',
+        text: 'The school does not describe a screening process. One program goal is to help the school community identify students who need additional educational support.',
       },
     ],
     sources: [FORMS, AA, GUIDE, ASSESS, HANDBOOK, CONSENT, SPECIAL, TESTACC],

@@ -57,9 +57,9 @@ export const trinityEpiscopal: FaithLifeProgram = {
 
   lead: {
     strong:
-      'Trinity Episcopal School says it “welcomes all to our community.” Every grade has Faith Studies each week, and the whole school meets for chapel on Fridays.',
+      'Trinity Episcopal School says it welcomes all to its community. Every grade has Faith Studies each week, and the whole school meets for chapel on Fridays.',
     muted:
-      'Its roots are “in the Episcopal Church”. The school says “Our mission is not to convert” and publishes no statement of faith.',
+      'Its roots are in the Episcopal Church. The school says its mission is not to convert, and it does not publish a statement of faith.',
   },
 
   stats: [
@@ -76,48 +76,48 @@ export const trinityEpiscopal: FaithLifeProgram = {
       {
         chip: { word: 'weekly' },
         title: 'K-8 Chapel',
-        text: '“The entire Trinity Episcopal School community gathers in the Gym every Friday for K-8 Chapel”. It has music, Scripture and a message from the chaplains, staff or visiting clergy “from the Episcopal Church and other faiths.”',
+        text: 'The whole school gathers in the Gym every Friday for K-8 Chapel. It has music, Scripture and a message from the chaplains, staff or visiting clergy from the Episcopal Church and other faiths.',
         muted: 'Most weeks on the 2026–27 calendar, it runs from 8:05 to 8:45 a.m.',
       },
       {
         chip: { band: '6–8' },
         title: 'Middle School chapel',
-        text: 'Middle schoolers have chapel every Wednesday, 8:05 to 8:30 a.m., in the CCA (the Center for Community and the Arts). With Greet the Week and K-8 Chapel, they worship “three times a week”.',
+        text: 'Middle schoolers have chapel every Wednesday, 8:05 to 8:30 a.m., in the CCA (the Center for Community and the Arts). With Greet the Week and K-8 Chapel, they worship three times a week.',
       },
       {
         chip: { band: 'K–5' },
         title: 'Lower School chapel',
-        text: 'Lower School students also have chapel “biweekly”. On the 2026–27 calendar, grades K–2 meet on Tuesdays and grades 3–5 on Thursdays, 8:05 to 8:30 a.m.',
+        text: 'The school says Lower School students also have chapel biweekly. On the 2026–27 calendar, grades K–2 meet on Tuesdays and grades 3–5 on Thursdays, 8:05 to 8:30 a.m.',
       },
       {
         chip: { word: 'weekly' },
         title: 'Greet the Week',
-        text: 'On Monday mornings “the school gathers as a community to begin the week with songs, Bible verses, the Lord’s Prayer and announcements.”',
+        text: 'On Monday mornings, the school gathers as a community to begin the week with songs, Bible verses, the Lord’s Prayer and announcements.',
         muted: 'The 2026–27 calendar places it in the Courtyard, 8:05 to 8:30 a.m.',
       },
       {
         chip: { word: 'all' },
         title: 'The church year and other faiths',
-        text: 'Special chapels follow “the Episcopal Church\'s liturgical calendar”. The 2026–27 calendar has two K-8 chapels with Eucharist (Holy Communion), in September and on All Saints’ Day. Others include Advent, Lessons and Carols, Ash Wednesday, Palm Sunday and Easter.',
+        text: 'Special chapels follow the Episcopal Church\'s liturgical calendar. The 2026–27 calendar has two K-8 chapels with Eucharist (Holy Communion), in September and on All Saints’ Day. Others include Advent, Lessons and Carols, Ash Wednesday, Palm Sunday and Easter.',
         muted: 'Other chapels include Hispanic Heritage Month, Black History Month, the Jewish High Holy Days and Diwali.',
       },
       {
         chip: { word: 'all' },
         title: 'Students lead',
-        text: '“Students are active participants in Chapel, leading us in prayers, reading scripture, and music.” The school says students lead “grade-level and schoolwide services”.',
+        text: 'Students take an active part in chapel, leading prayers, reading Scripture and leading music. The school says students lead grade-level and schoolwide services.',
       },
     ],
     note: {
       strong: 'Prayer-book worship.',
       text: 'In the Middle School, worship is guided by the “Book of Common Prayer” (the Episcopal prayer book) and the Revised Common Lectionary (a shared calendar of Bible readings).',
-      muted: 'Guest preachers come from “a variety of religious traditions and expressions”.',
+      muted: 'Guest preachers come from a variety of religious traditions and expressions.',
     },
     sources: [CHAPEL, MS, K8, PROFILE, CALENDAR, ADMISSION_EVENTS],
     verify: [
       'Days, times and rooms are from the 2026-27 online calendar (element 2820) and its event pop-ups, read 2026-11-29 and 2026-11-30. K-8 Chapel: 30 entries, 28 on Fridays, "8:05 AM - 8:45 AM", "Gym". Two fall on Wednesdays ("K-8 Freedom Fete Chapel", Jan 27; "K-8 Chapel (Ash Wednesday)", Feb 10, in the CCA), Blessing of the Pets (Oct 2) is on "Trinity Field" and Palm Sunday (Mar 19) in the "Courtyard and Gym". The card says "every Friday" only in the school’s own words.',
       'Times: most K-8 chapels are "8:05 AM - 8:45 AM", so the card says "most weeks". Exceptions on the calendar: All Saints Day with Eucharist (Oct 30, "8:05 AM - 9:00 AM"), Lessons and Carols (Dec 18, "10:00 AM - 11:00 AM") and Grandfriends\' Day (May 7 2027, "10:30 AM - 11:15 AM", shown on Faith Life for Parents); a few others end at 8:30 or 8:35.',
       'Middle School Chapel: 31 calendar entries, all Wednesdays, "8:05 AM - 8:30 AM", "CCA" (pop-up). CCA is spelled out on /admissions/admission-events-tours. The room rests on one pop-up (Sep 2 2026), the only Middle School Chapel pop-up read; it is printed because the chapel page and the calendar agree on Wednesdays, the Profile says "6-8 Weekly Chapel", and nothing gives another room. The Lower School room is held back because no page states it (next line).',
-      'Lower School: K-2 Chapel on 13 Tuesdays and 3-5 Chapel on 11 Thursdays, "8:05 AM - 8:30 AM". "Biweekly" is quoted, not glossed; the calendar pattern is about every other week (INFERENCE). Six pop-ups give the room as "CCA" and none of the K-2 or 3-5 pop-ups another, but no page says so; not printed. The one other room is a K-5 chapel in the Gym (Feb 5 2027), so a K-5 chapel can be in either room.',
+      'Lower School: K-2 Chapel on 13 Tuesdays and 3-5 Chapel on 11 Thursdays, "8:05 AM - 8:30 AM". "Biweekly" is the school’s word, credited and not glossed; the calendar pattern is about every other week (INFERENCE). Six pop-ups give the room as "CCA" and none of the K-2 or 3-5 pop-ups another, but no page says so; not printed. The one other room is a K-5 chapel in the Gym (Feb 5 2027), so a K-5 chapel can be in either room.',
       'Eucharist appears only in two calendar titles: "K-8 Chapel (Service Learning and Eucharist)", Sep 4 2026, and "K-8 Chapel (All Saints Day with Eucharist)", Oct 30 2026. Who may receive communion is not stated: on Ask the School.',
       'The other-faith list is the chapel page’s ("Hispanic Heritage Month, Black History Month, the Jewish High Holy Days, and others"); Diwali is from the calendar ("K-8 Chapel (Diwali)", Nov 6 2026).',
       'The Academic Calendar PDF (updated 7/31/2026) lists "25 - Maundy Thursday Chapel / Half Day" in March 2027; the online calendar shows only a half-day dismissal that day. Not printed; on Ask the School.',
@@ -131,8 +131,8 @@ export const trinityEpiscopal: FaithLifeProgram = {
     headline:
       'Faith Studies is taught in every grade, every week. Lower School classes study Bible stories and other faiths, and each Middle School grade has its own course.',
     intro: {
-      text: '“All Trinity students in every grade receive instruction in Faith Studies in the classroom each week.”',
-      muted: 'It covers the Bible and world faiths, and also “practices, experiences, and relationships that develop and strengthen their faith in God.”',
+      text: 'Every Trinity student, in every grade, has Faith Studies in the classroom each week.',
+      muted: 'It covers the Bible and world faiths. The school says it also includes practices, experiences and relationships that develop and strengthen students’ faith in God.',
     },
     groups: [
       {
@@ -142,7 +142,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
           {
             label: 'Kindergarten to Grade 5',
             band: 'K–5',
-            detail: 'Classes “hear and discuss the stories of the Bible”. Students connect them to their own stories and to “stories from other faith traditions.” There is also time to reflect on service learning and on diversity.',
+            detail: 'Classes hear and discuss the stories of the Bible. Students connect them to their own stories and to stories from other faith traditions. There is also time to reflect on service learning and on diversity.',
           },
         ],
       },
@@ -158,7 +158,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
     ],
     note: {
       strong: 'Faith across subjects.',
-      text: '“The School’s chaplains work in concert with faculty to integrate faith coursework and service to the community into other subjects.”',
+      text: 'The school’s chaplains work with faculty to bring faith coursework and community service into other subjects.',
     },
     sources: [FAITH_STUDIES, LS, MS, PROFILE],
     verify: [
@@ -176,7 +176,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
     cells: [
       {
         title: '6th grade: Camp Kanuga',
-        text: 'The school’s Beyond the Classroom page shows a “6th Grade retreat to Camp Kanuga in Hendersonville”.',
+        text: 'The school mentions a 6th-grade retreat to Camp Kanuga in Hendersonville.',
       },
       {
         title: 'Middle School: Koinonia retreat',
@@ -203,13 +203,12 @@ export const trinityEpiscopal: FaithLifeProgram = {
       {
         chip: { band: '3–5' },
         title: '12 Tribes of Trinity',
-        text: '“Based on the Biblical 12 Tribes of Israel, Trinity Tribes are co-ed groups of students in grades 3-5”. Students from different grades get to know one another. “Each Tribe is led by 2 adult staculty members.”',
-        muted: 'The school calls its faculty and staff “staculty”.',
+        text: 'Trinity Tribes are co-ed groups of students in grades 3-5, based on the Biblical 12 Tribes of Israel. Students from different grades get to know one another. Each Tribe is led by 2 adult faculty or staff members.',
       },
       {
         chip: { band: '6–8' },
         title: 'Koinonia advisory groups',
-        text: 'Middle schoolers build “deeper relationships with peers and teachers in their Koinonia advisory groups.”',
+        text: 'Middle schoolers build deeper relationships with peers and teachers in their Koinonia advisory groups.',
         muted: 'The 2026–27 School Profile lists Koinonia Representatives among the Middle School clubs and groups.',
       },
       {
@@ -218,13 +217,12 @@ export const trinityEpiscopal: FaithLifeProgram = {
         text: 'A Middle School club on the 2026–27 School Profile’s list. No 2026–27 page describes it.',
       },
     ],
-    sources: [LS, MS, PROFILE, CAREERS],
+    sources: [LS, MS, PROFILE],
     verify: [
       'Koinonia: how groups are formed, how often they meet and whether they include prayer are not on a live page. The old Middle School Enrichments page (Wayback, LEAD) described 10-12 students and one adult leader meeting every morning; not printed. The Fall 2026 Voice shows one teacher leading a group.',
       'Spirituality and Chapel Music is a name only, on the Profile club list. The Feb 2026 news (dated) mentions a new "Chapel Music Affinity Group" in Middle School, possibly the same group. The Student Clubs catalog row for this club quotes that announcement, so the card says no 2026–27 page describes the club. On Ask the School.',
       'The Spirituality Award (8th grade, nominated by classmates; June 2026 commencement) is not on the card: no page says what it recognizes. On Ask the School.',
       'No student Bible study, student vestry or student chaplain role is published.',
-      '"staculty": /about-us/career-opportunities defines it as "an inclusive reflection of our shared work".',
     ],
   },
 
@@ -272,7 +270,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
           {
             label: 'Families of any faith',
             status: 'published',
-            detail: 'The school nurtures students’ spirituality “whether they come from a certain faith tradition or no faith background”.',
+            detail: 'The school says it nurtures students’ spirituality whether they come from a certain faith tradition or no faith background.',
           },
           {
             label: 'Not to convert',
@@ -297,7 +295,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
           {
             label: 'Financial aid',
             status: 'published',
-            detail: 'Awards are “based on demonstrated need”, and applying “has no bearing on admission.” No faith condition is stated.',
+            detail: 'Awards are based on demonstrated need, and the school says applying has no bearing on admission. It does not state any faith condition.',
           },
         ],
       },
@@ -305,7 +303,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
         name: 'Once you enroll',
         rows: [
           { label: 'Faith Studies', status: 'published', detail: 'Every grade has Faith Studies each week.' },
-          { label: 'Chapel', status: 'published', detail: '“The entire Trinity Episcopal School community gathers” for K-8 Chapel on Fridays.' },
+          { label: 'Chapel', status: 'published', detail: 'The whole school gathers for K-8 Chapel on Fridays.' },
           {
             label: 'Opting out',
             status: 'notStated',
@@ -329,7 +327,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
           {
             label: 'Staff values',
             status: 'published',
-            detail: 'Job postings ask for “a commitment to our three primary values of scholarship, diversity, and spirituality”.',
+            detail: 'Job postings ask for a commitment to the school’s three primary values of scholarship, diversity and spirituality.',
           },
           {
             label: 'Staff faith',
@@ -378,7 +376,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
       {
         chip: { band: '3' },
         title: 'Roof Above',
-        text: 'Each month, third graders “walk a mile to the Urban Ministry Center where they work with our homeless neighbors in Charlotte.”',
+        text: 'Each month, third graders walk a mile to the Urban Ministry Center, where they work with homeless neighbors in Charlotte.',
       },
       {
         chip: { band: '4' },
@@ -388,7 +386,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
       {
         chip: { band: '5' },
         title: 'Galilee Ministries of East Charlotte',
-        text: 'It serves refugees, immigrants, migrants and neighbors in East Charlotte. The school calls it “a special mission of the Episcopal Diocese of North Carolina”.',
+        text: 'It serves refugees, immigrants, migrants and neighbors in East Charlotte. The school describes it as a special mission of the Episcopal Diocese of North Carolina.',
       },
       {
         chip: { band: '6' },
@@ -403,7 +401,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
       {
         chip: { band: '8' },
         title: 'Advocacy and Social Action',
-        text: 'A year of advocacy work, “culminating in a capstone advocacy trip to Washington, DC.”',
+        text: 'A year of advocacy work that ends with a capstone advocacy trip to Washington, DC.',
         muted: 'The trip is in the spring.',
       },
     ],
@@ -416,7 +414,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
     verify: [
       'Partners and themes are from the nine grade tabs on /spirituality/service-learning (hidden panels, read from the HTML). "10" is from /about-us/trinity-at-a-glance. The tabs name exactly ten distinct organizations, counting Nourish Up once and Roof Above once; that these are "the ten" is an INFERENCE.',
       'Spelling: "Nourish Up" on the K and 1st-grade tabs, "NourishUp" on the 6th-grade tab. The card uses "Nourish Up" throughout. The Student Clubs Service card reproduces both spellings as published.',
-      '3rd grade: the tab heading says "Roof Above"; its text says "Urban Ministry of Charlotte" and "Urban Ministry Center". The card names the partner Roof Above and quotes the walk, as the Clubs card does.',
+      '3rd grade: the tab heading says "Roof Above"; its text says "Urban Ministry of Charlotte" and "Urban Ministry Center". The card names the partner Roof Above and describes the walk, as the Clubs card does.',
       'The 4th-grade tab has a partner and a theme line only; the card paraphrases the theme.',
       'The 8th-grade trip: "in May" on the Social Issues Seminar tile (/academics/middle-school); the card gives the season only.',
       'Calendar tie-ins, not printed: "K-8 Chapel (Service Learning and Eucharist)", Sep 4 2026, and "K-8 Chapel (Blessing of the Cans)", Nov 20 2026.',
@@ -459,17 +457,17 @@ export const trinityEpiscopal: FaithLifeProgram = {
       {
         chip: { word: 'yearly' },
         title: 'Grandfriends’ Day chapel',
-        text: 'Grandfriends visit “each May”. The 2026–27 calendar has a K-8 Chapel for Grandfriends’ Day on May 7, 2027, at 10:30 a.m. in the Gym.',
+        text: 'Grandfriends visit each May. The 2026–27 calendar has a K-8 Chapel for Grandfriends’ Day on May 7, 2027, at 10:30 a.m. in the Gym.',
       },
       {
         chip: { band: '1' },
         title: 'Serving with first graders',
-        text: 'First graders “and their parents will have the opportunity to deliver groceries to our neighbors who are unable to obtain food because of age or infirmity.”',
+        text: 'First graders and their parents have the chance to deliver groceries to neighbors who cannot get food because of age or infirmity.',
       },
       {
         chip: { word: 'all' },
         title: 'Driving to service partners',
-        text: 'Parents volunteer, “including driving students to their service-learning partners.”',
+        text: 'Parents volunteer, including by driving students to their service-learning partners.',
       },
     ],
     sources: [CALENDAR, PA, SERVICE],

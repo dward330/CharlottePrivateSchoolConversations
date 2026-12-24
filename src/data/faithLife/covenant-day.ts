@@ -55,7 +55,7 @@ export const covenantDay: FaithLifeProgram = {
 
   lead: {
     strong:
-      'Covenant Day School is “a ministry of Christ Covenant Church (PCA)”, a Presbyterian church in Matthews. Students take Bible in every grade, and chapel meets every week.',
+      'Covenant Day School is a ministry of Christ Covenant Church (PCA), a Presbyterian church in Matthews. Students take Bible in every grade, and chapel meets every week.',
     muted:
       'Its first core value: “Our foundation is built on the absolute truth of God and His word, and every aspect of our education is permeated by our faith in Christ.”',
   },
@@ -74,13 +74,13 @@ export const covenantDay: FaithLifeProgram = {
       {
         chip: { word: 'weekly' },
         title: 'Weekly chapel',
-        text: '“Chapels are separated by age and include praise songs, scripture reading, and a message from guest speakers, principals, or teachers.”',
+        text: 'Chapels are separated by age. They include praise songs, scripture reading and a message from guest speakers, principals or teachers.',
         muted: 'Junior kindergarten and kindergarten students attend chapel every week.',
       },
       {
         chip: { band: '6–8' },
         title: 'Middle school chapel',
-        text: 'The school lists “meaningful chapels” among what middle schoolers gain. Students in 8th grade “can participate in chapel leadership.”',
+        text: 'The school counts meaningful chapels among what middle schoolers gain. Students in 8th grade can take part in chapel leadership.',
       },
       {
         chip: { word: 'all' },
@@ -101,8 +101,8 @@ export const covenantDay: FaithLifeProgram = {
     ],
     note: {
       strong: 'Teachers pray too.',
-      text: '“Several times every week, teachers gather before homeroom to pray for one another and their students.”',
-      muted: 'The whole faculty and staff also “meet quarterly for worship and devotions.”',
+      text: 'The school says teachers gather before homeroom several times every week to pray for one another and their students.',
+      muted: 'The whole faculty and staff also meet quarterly for worship and devotions.',
     },
     sources: [DISCIPLESHIP, MS, LS, CAMPUS_MAP, CALENDAR, KEY_DATES, MUSIC, HS],
     verify: [
@@ -111,7 +111,7 @@ export const covenantDay: FaithLifeProgram = {
       'Whether chapel attendance is required is not stated on any public page. It is a NOT STATED row on What It Asks of Families.',
       'No page mentions sacraments or a liturgy in chapel.',
       'The worship teacher is "Worship and Choir Teacher" on /arts/music, /about-us/careers and /about-us/our-stories, and "MS/HS Choir Director & Music Teacher" in the directory. The Staff card uses the music page’s form, as the Arts card does.',
-      '"Chapel Leadership (8th grade)" is a named elective in the 2026-27 Viewbook, which is reached from an unlinked download page. The card quotes /academics/middle-school instead.',
+      '"Chapel Leadership (8th grade)" is a named elective in the 2026-27 Viewbook, which is reached from an unlinked download page. The card follows /academics/middle-school instead.',
     ],
   },
 
@@ -119,7 +119,7 @@ export const covenantDay: FaithLifeProgram = {
     headline:
       'Bible is taught in every grade, from junior kindergarten through 12th grade. Here is what each grade studies, and the Bible units a high schooler needs to graduate.',
     intro: {
-      text: 'The school says “All subjects are taught from a biblical worldview”.',
+      text: 'The school says all subjects are taught from a biblical worldview.',
       muted: 'It names theology among its core subjects, beside literature, math, science, history and world languages.',
     },
     groups: [
@@ -140,8 +140,8 @@ export const covenantDay: FaithLifeProgram = {
         name: 'Middle School',
         tally: 'Bible every year',
         rows: [
-          { label: 'Old Testament survey', band: '6', detail: 'Students build a Christian worldview “from the study of scripture.”' },
-          { label: 'The Gospels', band: '7', detail: 'The life of Christ, how to study the Bible, and “the habit of personal devotions.”' },
+          { label: 'Old Testament survey', band: '6', detail: 'Students build a Christian worldview from the study of scripture.' },
+          { label: 'The Gospels', band: '7', detail: 'The life of Christ, how to study the Bible, and the habit of personal devotions.' },
           { label: 'Acts and the letters of Paul', band: '8', detail: 'Applying Scripture to daily life, and learning how to share their faith.' },
         ],
       },
@@ -162,7 +162,7 @@ export const covenantDay: FaithLifeProgram = {
     ],
     note: {
       strong: 'A Bible course every year.',
-      text: 'High schoolers “must be enrolled in a Bible course each year”. 3.5 units of Bible count toward the 25 units needed to graduate.',
+      text: 'High schoolers must be enrolled in a Bible course each year. 3.5 units of Bible count toward the 25 units needed to graduate.',
       muted: 'The school does not say which course carries the half unit.',
     },
     sources: [ACADEMICS, LS, MS, HS, PROFILE],
@@ -180,16 +180,16 @@ export const covenantDay: FaithLifeProgram = {
     cells: [
       {
         title: 'High school: Windy Gap',
-        text: 'Students and teachers “step away from the busyness of life to reconnect—with one another and, most importantly, with the Lord.” The days hold games, skits, cabin time and “time in God’s Word”.',
+        text: 'Students and teachers step away from the busyness of life to reconnect with one another and, most importantly, with the Lord. The days hold games, skits, cabin time and time in God’s Word.',
       },
       {
         title: 'Middle school: Windy Gap',
-        text: 'A trip in August with friends and teachers, “filled with chapels, team-building, and free time”.',
+        text: 'A trip in August with friends and teachers, filled with chapels, team-building and free time.',
       },
     ],
     note: {
       strong: 'In tuition.',
-      text: 'Tuition includes “school retreats and required field trips”.',
+      text: 'Tuition includes school retreats and required field trips.',
       muted: 'Fifth graders also take an overnight trip to Fort Caswell, on the North Carolina coast, in the spring.',
     },
     sources: [HS, MS, STUDENT_LIFE, CALENDAR, TUITION, LS],
@@ -209,18 +209,18 @@ export const covenantDay: FaithLifeProgram = {
       {
         chip: { band: '6–8' },
         title: 'Homeroom devotions',
-        text: '“Each day during homeroom, teachers lead a devotional for students.” Students share prayer requests and pray for one another.',
+        text: 'Each day during homeroom, teachers lead a devotional for students. Students share prayer requests and pray for one another.',
       },
       {
         chip: { band: '9–12' },
         title: 'Advisory groups',
-        text: 'Teacher-led groups meet weekly and “stay together all year long.” Students learn about the year’s spiritual theme, report on their schoolwork and pray together.',
-        muted: 'Groups are often “guided by a book study focused on spiritual growth.”',
+        text: 'Teacher-led groups meet weekly and stay together all year long. Students learn about the year’s spiritual theme, report on their schoolwork and pray together.',
+        muted: 'Groups are often guided by a book study focused on spiritual growth.',
       },
       {
         chip: { word: 'all' },
         title: 'Student Bible studies',
-        text: 'Small discipleship groups “usually organized and led by students”. They meet before and after school.',
+        text: 'Small discipleship groups, usually organized and led by students. They meet before and after school.',
       },
     ],
     sources: [DISCIPLESHIP, MS, HS],
@@ -248,8 +248,8 @@ export const covenantDay: FaithLifeProgram = {
     ],
     note: {
       strong: 'A ministry of Christ Covenant Church (PCA).',
-      text: 'The church is “a congregation in the Presbyterian Church in America”. The school says it “is guided by the same doctrinal convictions”, found in the Westminster Confession of Faith and Catechisms.',
-      muted: 'The school also says “many—indeed, most—of our families come from other church traditions.”',
+      text: 'The church is a congregation in the Presbyterian Church in America. The school says it is guided by the same doctrinal convictions, found in the Westminster Confession of Faith and Catechisms.',
+      muted: 'The school also says that many of its families, and in fact most, come from other church traditions.',
     },
     articles: [
       '“We believe the Bible is the written word of God, inspired by the Holy Spirit and without error in the original manuscripts. The Bible is the revelation of God’s truth and is infallible and authoritative in all matters of faith and practice.”',
@@ -277,10 +277,10 @@ export const covenantDay: FaithLifeProgram = {
       {
         name: 'When you apply',
         rows: [
-          { label: 'A Christian parent', status: 'published', detail: 'The school partners with families where “at least one parent is a Christ-follower and is actively involved in a local Christian church.”' },
-          { label: 'Your Christian testimony', status: 'published', detail: 'At the parent interview, “parents will be asked to discuss their Christian testimony”.' },
-          { label: 'Pastor’s recommendation', status: 'published', detail: 'Required for grades JK–11. If you do not know your senior pastor, the form may come from “another pastor on staff, an elder, a deacon, or a ministry leader who knows your family well”.' },
-          { label: 'Church involvement', status: 'published', detail: 'The admission criteria include “The family’s active involvement in a local church”.' },
+          { label: 'A Christian parent', status: 'published', detail: 'The school partners with families where at least one parent is a Christ-follower and is actively involved in a local Christian church.' },
+          { label: 'Your Christian testimony', status: 'published', detail: 'At the parent interview, parents will be asked to discuss their Christian testimony.' },
+          { label: 'Pastor’s recommendation', status: 'published', detail: 'Required for grades JK–11. If you do not know your senior pastor, the form may come from another pastor on staff, an elder, a deacon or a ministry leader who knows your family well.' },
+          { label: 'Church involvement', status: 'published', detail: 'The admission criteria include the family’s active involvement in a local church.' },
           { label: 'The student’s own faith', status: 'notStated', detail: 'The public pages do not say whether a student must profess faith or answer faith questions.' },
           { label: 'Signing the school’s beliefs', status: 'notStated', detail: 'The public pages do not say whether parents must sign or affirm the belief summary.' },
         ],
@@ -288,8 +288,8 @@ export const covenantDay: FaithLifeProgram = {
       {
         name: 'Once you enroll',
         rows: [
-          { label: 'Bible class', status: 'published', detail: 'High schoolers “must be enrolled in a Bible course each year”.' },
-          { label: 'Church-member discount', status: 'published', detail: '“A $400 discount is available for each student in grades JK-12 whose parents are members of Christ Covenant Church.” The family “must affirm the church membership statement that is part of the online enrollment process.”' },
+          { label: 'Bible class', status: 'published', detail: 'High schoolers must be enrolled in a Bible course each year.' },
+          { label: 'Church-member discount', status: 'published', detail: 'A $400 discount is available for each student in grades JK-12 whose parents are members of Christ Covenant Church. The family must affirm the church membership statement that is part of online enrollment.' },
           { label: 'Chapel attendance', status: 'notStated', detail: 'The public pages do not say whether chapel is required.' },
           { label: 'A family agreement', status: 'notStated', detail: 'No family agreement, handbook or conduct code is on the school’s public pages.' },
         ],
@@ -304,11 +304,11 @@ export const covenantDay: FaithLifeProgram = {
     ],
     note: {
       strong: 'A “three-legged stool”.',
-      text: 'The school wants “the church, family, and school to all be on the same page.”',
+      text: 'The school wants the church, family and school to all be on the same page.',
     },
     sources: [PROCESS, FAQS, TUITION, TUITION_TERMS, PROFILE, CAREERS, LEADERSHIP],
     verify: [
-      'Two wordings of the parent rule: /admissions/process ("at least one parent is a Christ-follower and is actively involved in a local Christian church") and /admissions/faqs ("at least one parent must be a professing Christian with a personal relationship with Jesus Christ and active participation in a Christian church"). The card quotes the process page, as the Admissions card does.',
+      'Two wordings of the parent rule: /admissions/process ("at least one parent is a Christ-follower and is actively involved in a local Christian church") and /admissions/faqs ("at least one parent must be a professing Christian with a personal relationship with Jesus Christ and active participation in a Christian church"). The card follows the process page, as the Admissions card does.',
       'Who is interviewed: the FAQ lists "The interview with the parents and student (grades 6-11)", and the process page has every family schedule a parent interview with the Admissions Director. The two pages agree: a parent interview in every band, and a student interview in grades 6–11, as the Admissions card shows (re-checked 2026-12-06, plan consistency7, COV-W1).',
       'The online application, the pastor’s form and the enrollment church membership statement are behind a login and were not read.',
       'The membership-statement sentence is from the 2026-2027 Tuition Payment Terms and Conditions PDF: "To receive this discount, the responsible party must affirm the church membership statement that is part of the online enrollment process."',
@@ -321,12 +321,12 @@ export const covenantDay: FaithLifeProgram = {
       'Service grows with age, from campus jobs in lower school to a high school team that builds homes from shipping containers. Mission trips have gone to Spain, Haiti, Belize and South Dakota.',
     entries: [
       { chip: { band: 'JK–5' }, title: 'Lower school service', text: 'On campus, students help with flag and safety patrol and collect recyclables. Projects also include boxes for Operation Christmas Child, visits to a nearby assisted living home and support for the Matthews HELP Center.' },
-      { chip: { band: '4' }, title: 'Goodness Gorillas', text: 'Fourth graders “serve at nearly twenty different sites”. It ends their Bible unit on the fruit of the Spirit.' },
-      { chip: { band: 'JK–5' }, title: 'Missions Week', text: 'Students “hear from missionaries and learn about cultures from around the world.”', muted: 'It falls in February on the 2026–27 calendar.' },
+      { chip: { band: '4' }, title: 'Goodness Gorillas', text: 'Fourth graders serve at nearly twenty different sites. It ends their Bible unit on the fruit of the Spirit.' },
+      { chip: { band: 'JK–5' }, title: 'Missions Week', text: 'Students hear from missionaries and learn about cultures from around the world.', muted: 'It falls in February on the 2026–27 calendar.' },
       { chip: { band: '6–8' }, title: 'Doulos Days', text: 'Twice a year, middle school students spend a day serving local ministries, nonprofits and neighbors, with service days for each grade. The schoolwide Penny Wars contest helps pay for the projects.' },
-      { chip: { band: '9–12' }, title: 'ContainIt', text: 'Students turn used shipping containers into homes for teens on Pine Ridge Reservation in South Dakota. “Their vision is to provide housing for more than 30 teens.”' },
+      { chip: { band: '9–12' }, title: 'ContainIt', text: 'Students turn used shipping containers into homes for teens on Pine Ridge Reservation in South Dakota. The team’s vision is to provide housing for more than 30 teens.' },
       { chip: { band: '9–12' }, title: 'High school service', text: 'Beta Club projects, weekly lunchtime tutoring at local schools, and service with partners such as Matthews Habitat for Humanity, Alexander Children’s Home and Love INC.' },
-      { chip: { word: 'all' }, title: 'Mission trips', text: 'Students “have been on school-sponsored mission trips to Spain, Haiti, Belize, and Pine Ridge Reservation in South Dakota.”', muted: 'The school does not list trip years or a 2026–27 trip.' },
+      { chip: { word: 'all' }, title: 'Mission trips', text: 'Students have been on school-sponsored mission trips to Spain, Haiti, Belize and Pine Ridge Reservation in South Dakota.', muted: 'The school does not list trip years or a 2026–27 trip.' },
     ],
     note: {
       strong: 'No hours published.',
@@ -371,8 +371,8 @@ export const covenantDay: FaithLifeProgram = {
   parents: {
     headline: 'Weekly prayer groups for moms and for dads, and ways for grandparents and boosters to pray for the school.',
     entries: [
-      { chip: { word: 'weekly' }, title: 'Moms in Prayer', text: '“Covenant Day School’s Moms in Prayer groups meet weekly during the school year.” Moms pray together for the school community.' },
-      { chip: { word: 'weekly' }, title: 'Dads Prayer Gathering', text: '“Every Friday, CDS dads gather at the tennis gazebo for a time of fellowship and prayer.”' },
+      { chip: { word: 'weekly' }, title: 'Moms in Prayer', text: 'Covenant Day School’s Moms in Prayer groups meet weekly during the school year. Moms pray together for the school community.' },
+      { chip: { word: 'weekly' }, title: 'Dads Prayer Gathering', text: 'Every Friday, CDS dads gather at the tennis gazebo for a time of fellowship and prayer.' },
       { chip: { word: 'yearly' }, title: 'Grandparents Prayer Walk', text: 'The 2026–27 calendar lists a Grandparents Prayer Walk in August.' },
       { chip: { word: 'all' }, title: 'Booster Club prayer partners', text: 'Booster Club members can sign up for a “Prayer partnership”: a coach and an athlete to pray for all year.' },
     ],

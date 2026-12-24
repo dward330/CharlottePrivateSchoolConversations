@@ -3155,7 +3155,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-christian': {
         kind: 'scope',
-        text: 'The school says it “is not under the direction, influence or support of any particular church.” Its trustees, teachers and students come from various denominations.',
+        text: 'The school says it is not under the direction, influence or support of any particular church. Its trustees, teachers and students come from various denominations.',
       },
       'covenant-day': {
         kind: 'scope',
@@ -3167,7 +3167,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'trinity-episcopal': {
         kind: 'scope',
-        text: 'The school says its roots are “in the Episcopal Church”. Its pages name no sponsoring parish or diocese.',
+        text: 'The school says its roots are in the Episcopal Church. It does not name a sponsoring parish or diocese.',
       },
     },
   },
@@ -3197,7 +3197,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-catholic': {
         kind: 'scope',
-        text: 'MACS, which handles admissions, puts participating Catholics ahead of non-participating Catholic and community families. The handbook says “not all our students are Catholic”.',
+        text: 'MACS, which handles admissions, puts participating Catholics ahead of non-participating Catholic and community families. The handbook also notes that not all of the school’s students are Catholic.',
       },
       'charlotte-christian': {
         kind: 'scope',
@@ -3205,7 +3205,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'covenant-day': {
         kind: 'scope',
-        text: 'The school partners with families where “at least one parent is a Christ-follower and is actively involved in a local Christian church.” Parents discuss their Christian testimony at the interview.',
+        text: 'The school partners with families where at least one parent is a Christ-follower and is actively involved in a local Christian church. Parents discuss their Christian testimony at the interview.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
@@ -3213,7 +3213,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'trinity-episcopal': {
         kind: 'scope',
-        text: 'The school nurtures students’ spirituality “whether they come from a certain faith tradition or no faith background”. It says “Our mission is not to convert”.',
+        text: 'The school says it nurtures students’ spirituality whether they come from a certain faith tradition or no faith background. It says its mission is not to convert.',
       },
     },
   },
@@ -3290,7 +3290,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-catholic': {
         kind: 'scope',
-        text: 'The employment page describes “an immersive, accessible and authentically Catholic environment”. It does not state a faith requirement for staff.',
+        text: 'The school tells job seekers it is an immersive, accessible and authentically Catholic environment. It does not state a faith requirement for staff.',
       },
       'charlotte-christian': {
         kind: 'scope',
@@ -3302,11 +3302,11 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'hickory-grove-christian': {
         kind: 'scope',
-        text: 'The job posting asks for a “Committed Christian in agreement with the school’s Statement of Faith” who is “Active in a local bible-believing church.”',
+        text: 'The job posting asks for a committed Christian who agrees with the school’s Statement of Faith and is active in a local Bible-believing church.',
       },
       'trinity-episcopal': {
         kind: 'scope',
-        text: 'Job postings ask for “a commitment to our three primary values of scholarship, diversity, and spirituality”. The pages do not say whether staff must share a faith.',
+        text: 'Job postings ask for a commitment to the school’s three primary values: scholarship, diversity and spirituality. The school does not say whether staff must share a faith.',
       },
     },
   },
@@ -3336,7 +3336,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-catholic': {
         kind: 'scope',
-        text: 'The handbook says “it is required that all students attend Mass demonstrating reverence and respect.” Juniors and seniors who miss more than two in a semester lose their exam exemptions.',
+        text: 'The handbook requires all students to attend Mass, with reverence and respect. Juniors and seniors who miss more than two in a semester lose their exam exemptions.',
       },
       'charlotte-christian': {
         kind: 'scope',
@@ -3352,7 +3352,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'trinity-episcopal': {
         kind: 'scope',
-        text: 'The school says “The entire Trinity Episcopal School community gathers” for Friday chapel. Its pages do not say whether a family may opt a child out.',
+        text: 'The school says its entire community gathers for Friday chapel. It does not say whether a family may opt a child out.',
       },
     },
   },
@@ -3403,7 +3403,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'trinity-episcopal': {
         kind: 'scope',
-        text: 'The whole school meets for K-8 Chapel on Fridays. Lower School students also have chapel “biweekly”, grades K–2 on Tuesdays and grades 3–5 on Thursdays.',
+        text: 'The whole school meets for K-8 Chapel on Fridays. The school says Lower School students also have chapel biweekly, grades K–2 on Tuesdays and grades 3–5 on Thursdays.',
       },
     },
   },
@@ -3433,7 +3433,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       'carmel-christian': {
         kind: 'scope',
-        text: 'High schoolers “will be required to take a Bible Course each year they are enrolled.” Bible is 4 of the 27 credits needed to graduate.',
+        text: 'High schoolers must take a Bible course each year they are enrolled. Bible is 4 of the 27 credits needed to graduate.',
       },
       'charlotte-catholic': {
         kind: 'scope',
@@ -3441,15 +3441,15 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-christian': {
         kind: 'scope',
-        text: '“Students must complete a Bible class each year they are enrolled at Charlotte Christian School.”',
+        text: 'Students must complete a Bible class each year they are enrolled at Charlotte Christian.',
       },
       'covenant-day': {
         kind: 'scope',
-        text: 'High schoolers “must be enrolled in a Bible course each year”. Bible is 3.5 of the 25 units needed to graduate.',
+        text: 'High schoolers must be enrolled in a Bible course each year. Bible is 3.5 of the 25 units needed to graduate.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
-        text: '“Bible classes are mandatory at the elementary, middle, and high school levels”. Bible is 4 of the 27 credits needed to graduate.',
+        text: 'Bible classes are mandatory in elementary, middle and high school. Bible is 4 of the 27 credits needed to graduate.',
       },
       'trinity-episcopal': {
         kind: 'scope',
@@ -3486,7 +3486,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-catholic': {
         kind: 'scope',
-        text: 'At Camp Thunderbird. The school says “Grade level retreats are mandatory and part of the CCHS curriculum.”',
+        text: 'At Camp Thunderbird. Grade-level retreats are mandatory and part of the CCHS curriculum.',
       },
       'charlotte-christian': {
         kind: 'scope',
@@ -3534,11 +3534,11 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-catholic': {
         kind: 'scope',
-        text: 'Freshmen submit 10 hours, and sophomores, juniors and seniors 20 each year. The handbook requires them of all students, “Catholic or non-Catholic”.',
+        text: 'Freshmen submit 10 hours, and sophomores, juniors and seniors 20 each year. The handbook requires them of all students, Catholic or not.',
       },
       'charlotte-christian': {
         kind: 'scope',
-        text: '“Beginning in sixth grade, students are encouraged to earn service hours each year”. The class of 2026 earned 12,556 hours in the Upper School.',
+        text: 'Beginning in sixth grade, students are encouraged to earn service hours each year. The class of 2026 earned 12,556 hours in the Upper School.',
       },
       'covenant-day': {
         kind: 'scope',
@@ -3588,15 +3588,15 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-christian': {
         kind: 'scope',
-        text: '“The upper school offers various local, regional, and international mission trip opportunities throughout the year, including during Winterim.”',
+        text: 'The Upper School offers various local, regional and international mission trips throughout the year, including during Winterim.',
       },
       'covenant-day': {
         kind: 'scope',
-        text: 'Students “have been on school-sponsored mission trips to Spain, Haiti, Belize, and Pine Ridge Reservation in South Dakota.” The school does not list the years.',
+        text: 'Students have been on school-sponsored mission trips to Spain, Haiti, Belize and Pine Ridge Reservation in South Dakota. The school does not list the years.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
-        text: '“Our seniors serve together annually on a mission trip to the Dominican Republic.” The rest of the high school serves locally that week.',
+        text: 'Seniors serve together each year on a mission trip to the Dominican Republic. The rest of the high school serves locally that week.',
       },
       'trinity-episcopal': {
         kind: 'scope',
@@ -3630,7 +3630,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-catholic': {
         kind: 'scope',
-        text: 'The MACS Parish Subsidy Program “provides assistance to qualified participating Catholic parishioners with children attending MACS.”',
+        text: 'The MACS Parish Subsidy Program gives assistance to qualified participating Catholic parishioners with children attending MACS.',
       },
       'charlotte-christian': {
         kind: 'scope',
@@ -3646,7 +3646,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'trinity-episcopal': {
         kind: 'scope',
-        text: 'The school’s pages name no sponsoring parish or diocese. Financial aid is “based on demonstrated need”.',
+        text: 'The school does not name a sponsoring parish or diocese. Financial aid is based on demonstrated need.',
       },
     },
   },
@@ -3831,7 +3831,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-country-day': {
         kind: 'scope',
-        text: 'Nineteen learning specialists and four Upper School academic coaches, led by a director in each division. Lower School specialists “bring advanced training, including Orton-Gillingham.”',
+        text: 'Nineteen learning specialists and four Upper School academic coaches, led by a director in each division. The school says its Lower School specialists bring advanced training, including Orton-Gillingham.',
       },
       'davidson-day': {
         kind: 'scope',
@@ -3839,7 +3839,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'hickory-grove-christian': {
         kind: 'scope',
-        text: '“ESS teachers and academic coaches/tutors have specialized training.” Two ESS teachers and two teacher assistants are named.',
+        text: 'The school says its ESS teachers and academic coaches/tutors have specialized training. Two ESS teachers and two teacher assistants are named.',
       },
       'providence-day': {
         kind: 'scope',
@@ -3875,7 +3875,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-catholic': {
         kind: 'scope',
-        text: 'Program teachers provide “individual, small group, and/or push-in support” for students who need the most help.',
+        text: 'Program teachers provide individual, small-group or push-in support, or a mix, for students who need the most help.',
       },
       'charlotte-country-day': {
         kind: 'scope',
@@ -3883,7 +3883,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'davidson-day': {
         kind: 'scope',
-        text: 'Instructors “meet with students in a one-on-one setting for one or more sessions per week.” The family pays for these sessions beyond tuition.',
+        text: 'Instructors meet with students one-on-one for one or more sessions per week. The family pays for these sessions beyond tuition.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
@@ -3891,7 +3891,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'providence-day': {
         kind: 'scope',
-        text: 'The PD Tutoring Program offers “one-on-one tutoring in most subject areas and at all grade levels,” before and after school. Parents pay the tutor, and no rate is published.',
+        text: 'The PD Tutoring Program offers one-on-one tutoring in most subject areas and at all grade levels, before and after school. Parents pay the tutor, and no rate is published.',
       },
     },
   },
@@ -3920,23 +3920,23 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'scope',
-        text: 'One-on-one academic coaching in the Middle School, and Upper School Academic Coaches who build “executive functioning (EF) skills.”',
+        text: 'One-on-one academic coaching in the Middle School, and Upper School Academic Coaches who build executive functioning (EF) skills.',
       },
       'charlotte-catholic': {
         kind: 'scope',
-        text: 'The Academic Skills course teaches “executive function strategies and self-advocacy.”',
+        text: 'The Academic Skills course teaches executive function (planning, organizing and focus) strategies and self-advocacy.',
       },
       'charlotte-country-day': {
         kind: 'scope',
-        text: 'Upper School academic coaching costs extra: one coach across core classes in 9th grade, then Humanities or STEM coaching. Middle School support covers “organization, planning, study routines.”',
+        text: 'Upper School academic coaching costs extra: one coach across core classes in 9th grade, then Humanities or STEM coaching. Middle School support covers organization, planning and study routines.',
       },
       'davidson-day': {
         kind: 'scope',
-        text: 'Academic coaching builds “organizational and time management skills, learning techniques, and self-advocacy.” The family pays for it beyond tuition.',
+        text: 'Academic coaching builds organizational and time management skills, learning techniques and self-advocacy. The family pays for it beyond tuition.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
-        text: 'High school Academic Coaching, up to 3 hours a week, carries a fee beyond tuition. ESS also builds “executive functioning skills.”',
+        text: 'High school Academic Coaching, up to 3 hours a week, carries a fee beyond tuition. ESS also builds executive functioning (planning, organizing and focus) skills.',
       },
       'providence-day': {
         kind: 'scope',
@@ -3971,19 +3971,19 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'scope',
-        text: 'The Learning Specialist writes a Learning Plan listing classroom and testing accommodations, such as “extended time for tests.”',
+        text: 'The Learning Specialist writes a Learning Plan listing classroom and testing accommodations, such as extended time for tests.',
       },
       'charlotte-catholic': {
         kind: 'scope',
-        text: 'Approved accommodations are recorded in a “Student Accommodation Plan.”',
+        text: 'Approved accommodations are recorded in a Student Accommodation Plan.',
       },
       'charlotte-country-day': {
         kind: 'scope',
-        text: 'Accommodations come from the school’s approved list and are recorded in a “Confidential Academic Plan (CAP)” that every teacher can see.',
+        text: 'Accommodations come from the school’s approved list and are recorded in a Confidential Academic Plan (CAP) that every teacher can see.',
       },
       'davidson-day': {
         kind: 'scope',
-        text: 'The school’s pages do not describe an accommodations plan. Learning specialists “will have direct contact with the classroom teacher.”',
+        text: 'The school’s pages do not describe an accommodations plan. Learning specialists do have direct contact with the classroom teacher.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
@@ -3991,7 +3991,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'providence-day': {
         kind: 'scope',
-        text: 'Families “may seek classroom and standardized testing accommodations through the Learning Specialists.”',
+        text: 'Families may ask the Learning Specialists for accommodations in the classroom and on standardized tests.',
       },
     },
   },
@@ -4029,11 +4029,11 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-country-day': {
         kind: 'scope',
-        text: 'There is no learning-support class, but paid sessions “are a permanent part of student schedules” and are “treated as class periods.”',
+        text: 'There is no learning-support class, but paid sessions are a permanent part of student schedules and are treated as class periods.',
       },
       'davidson-day': {
         kind: 'scope',
-        text: 'No learning-support class is described, but “every Middle School student takes a study skills course each year.”',
+        text: 'No learning-support class is described, but every Middle School student takes a study skills course each year.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
@@ -4071,7 +4071,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'scope',
-        text: 'The admissions checklist “may include” an Entrance Evaluation and a Readiness Evaluation.',
+        text: 'The admissions checklist may include an Entrance Evaluation and a Readiness Evaluation.',
       },
       'charlotte-catholic': {
         kind: 'scope',
@@ -4120,15 +4120,15 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'scope',
-        text: 'Testing accommodations are part of each Learning Plan. After a plan has been in place “for at least four months,” the Learning Specialist may help request College Board and ACT accommodations.',
+        text: 'Testing accommodations are part of each Learning Plan. After a plan has been in place for at least four months, the Learning Specialist may help request College Board and ACT accommodations.',
       },
       'charlotte-catholic': {
         kind: 'scope',
-        text: 'SAT and ACT Special Testing is “directly administered through Academic Achievement.”',
+        text: 'SAT and ACT Special Testing is run directly through Academic Achievement.',
       },
       'charlotte-country-day': {
         kind: 'scope',
-        text: 'Approved accommodations include “Extended time (50% more)” on Country Day tests. The school submits College Board, ACT and IB requests, but “Country Day accommodations do not automatically transfer.”',
+        text: 'Approved accommodations include extended time (50% more) on Country Day tests. The school submits College Board, ACT and IB requests, but Country Day accommodations do not automatically transfer.',
       },
       'davidson-day': {
         kind: 'scope',
@@ -4169,7 +4169,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'scope',
-        text: 'Families supply it, from “a licensed clinical psychologist.” The school does not say it tests in-house or name providers.',
+        text: 'Families supply it, from a licensed clinical psychologist. The school does not say it tests in-house or name providers.',
       },
       'charlotte-catholic': {
         kind: 'scope',
@@ -4185,11 +4185,11 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'hickory-grove-christian': {
         kind: 'scope',
-        text: '“We assist families in connecting with educational testing providers, as needed.”',
+        text: 'The school helps families connect with educational testing providers, as needed.',
       },
       'providence-day': {
         kind: 'scope',
-        text: 'The school serves students “undergoing psychoeducational evaluations” but does not say who carries them out.',
+        text: 'The school serves students going through psychoeducational evaluations, but it does not say who carries them out.',
       },
     },
   },
@@ -4235,7 +4235,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'hickory-grove-christian': {
         kind: 'scope',
-        text: 'Admissions checklists ask for “Educational/diagnostic testing results, current IEP/504” if applicable.',
+        text: 'Admissions checklists ask for educational or diagnostic testing results and a current IEP/504, if applicable.',
       },
       'providence-day': {
         kind: 'scope',
@@ -4268,7 +4268,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'scope',
-        text: 'The Lower School Learning Specialist helps families “secure external resources, such as speech therapists.”',
+        text: 'The Lower School Learning Specialist helps families find outside help, such as speech therapists.',
       },
       'charlotte-catholic': {
         kind: 'scope',
@@ -4280,7 +4280,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'davidson-day': {
         kind: 'scope',
-        text: 'Through a contract with Speech Techniques, one-on-one and “on campus during the school day.” The family pays beyond tuition.',
+        text: 'Through a contract with Speech Techniques, one-on-one and on campus during the school day. The family pays beyond tuition.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
@@ -4288,7 +4288,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'providence-day': {
         kind: 'scope',
-        text: '“Providence Day currently contracts with two speech and language therapists.” Sessions are on campus for Lower School students, and parents pay the clinician directly.',
+        text: 'Providence Day currently contracts with two speech and language therapists. Sessions are on campus for Lower School students, and parents pay the clinician directly.',
       },
     },
   },
@@ -4319,15 +4319,15 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'scope',
-        text: 'Five school counselors offer wellness lessons, check-ins, “short-term individual counseling sessions” and small groups.',
+        text: 'Five school counselors offer wellness lessons, check-ins, short-term individual counseling sessions and small groups.',
       },
       'charlotte-catholic': {
         kind: 'scope',
-        text: 'Five school counselors, assigned by last name and kept for all four years, help with “personal, emotional, or social concerns.”',
+        text: 'Five school counselors, assigned by last name and kept for all four years, help with personal, emotional or social concerns.',
       },
       'charlotte-country-day': {
         kind: 'scope',
-        text: 'Six school counselors, two in each division. Lower School counselors refer families “to outside experts when appropriate.”',
+        text: 'Six school counselors, two in each division. Lower School counselors refer families to outside experts when appropriate.',
       },
       'davidson-day': {
         kind: 'scope',
@@ -4335,11 +4335,11 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'hickory-grove-christian': {
         kind: 'scope',
-        text: 'The wellness team offers “biblical counsel through mentorship and discipleship, peer support groups.” It is separate from ESS, and the school does not describe it as clinical.',
+        text: 'The wellness team offers biblical counsel through mentorship and discipleship, and peer support groups. It is separate from ESS, and the school does not describe it as clinical.',
       },
       'providence-day': {
         kind: 'scope',
-        text: 'Two school counselors in each division offer “direct counseling services.”',
+        text: 'Two school counselors in each division offer direct counseling services.',
       },
     },
   },
@@ -4389,7 +4389,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'providence-day': {
         kind: 'scope',
-        text: 'The school’s pages list no crisis lines. School counselors are trained in “crisis prevention and intervention.”',
+        text: 'The school’s pages list no crisis lines. School counselors are trained in crisis prevention and intervention.',
       },
     },
   },
@@ -4424,7 +4424,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-country-day': {
         kind: 'scope',
-        text: '“Two full-time nurses on each campus.”',
+        text: 'Two full-time nurses on each campus.',
       },
       'davidson-day': {
         kind: 'scope',

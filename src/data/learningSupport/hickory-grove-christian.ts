@@ -83,12 +83,12 @@ export const hickoryGroveChristian: LearningSupportProgram = {
       muted: 'Eligibility is often the fact that decides it for a family, so it comes first.',
     },
     eligible:
-      'Students with “identified learning differences.” Families are encouraged to share “any documents that describe their students’ learning needs or diagnoses” when they begin the admissions process. The school does not say what documentation it accepts or how recent it must be.',
+      'Students with identified learning differences. Families are encouraged to share any documents that describe their students’ learning needs or diagnoses when they begin the admissions process. The school does not say what documentation it accepts or how recent it must be.',
     plan:
       '“All students who enroll with a [[504|Section 504 Plan]], an [[iep|Individual Education Plan (IEP)]], or an academic accommodations plan from a previous school may be enrolled under the umbrella of Educational Support Services.”',
     scope:
       '“Currently, our specialization does not extend to providing emotional and behavioral interventions, as our staff is best equipped to provide academic interventions.”',
-    note: 'That limit is on ESS’s academic services. A separate wellness team offers “biblical counsel through mentorship and discipleship, peer support groups”; the school does not describe that support as clinical or behavioral intervention.',
+    note: 'That limit is on ESS’s academic services. A separate wellness team offers biblical counsel through mentorship and discipleship, and peer support groups. The school does not describe that support as clinical or behavioral intervention.',
     sources: [ESS, HUB, WELLNESS],
   },
 
@@ -98,11 +98,11 @@ export const hickoryGroveChristian: LearningSupportProgram = {
     verdicts: {
       read: {
         head: 'Specialized teachers and paid 1:1 or small-group instruction. No reading method is named.',
-        body: 'ESS teachers “have specialized training”; K–8 pull-out or push-in instruction is billed by sessions per week. Ask which reading approach ESS teachers use.',
+        body: 'The school says its ESS teachers have specialized training; K–8 pull-out or push-in instruction is billed by sessions per week. Ask which reading approach ESS teachers use.',
       },
       attn: {
         head: 'Executive-function coaching and accommodations are offered.',
-        body: 'ESS names organizational skills, self-advocacy and “other executive functioning skills,” and high school Academic Coaching runs up to 3 hours a week. Behavioral intervention is outside its scope.',
+        body: 'ESS works on organizational skills, self-advocacy and other executive functioning (planning, organizing and focus) skills. High school Academic Coaching runs up to 3 hours a week. Behavioral intervention is outside its scope.',
       },
       math: {
         head: 'Specialized teachers and tutoring. No math-specific intervention is named.',
@@ -118,11 +118,11 @@ export const hickoryGroveChristian: LearningSupportProgram = {
       },
       social: {
         head: 'Faith-based counsel and peer support, but no emotional or behavioral intervention.',
-        body: 'The wellness team offers “biblical counsel through mentorship and discipleship, peer support groups,” while ESS says its staff “is best equipped to provide academic interventions.”',
+        body: 'The wellness team offers biblical counsel through mentorship and discipleship, and peer support groups. ESS says its staff is best equipped to provide academic interventions.',
       },
       gifted: {
         head: 'Gifted students are named on the Student Services page.',
-        body: 'It describes support for “academically gifted students alongside students who require specialized academic support.” No program detail is published.',
+        body: 'It describes support for academically gifted students alongside students who need specialized academic support. The school does not publish program details.',
       },
     },
     groups: [
@@ -132,7 +132,7 @@ export const hickoryGroveChristian: LearningSupportProgram = {
           {
             service: 'Specialized teachers',
             code: 'IH',
-            detail: '“ESS teachers and academic coaches/tutors have specialized training.” Two ESS teachers and two teacher assistants are named.',
+            detail: 'The school says its ESS teachers and academic coaches/tutors have specialized training. Two ESS teachers and two teacher assistants are named.',
             needs: ['read', 'attn', 'math'],
           },
           {
@@ -162,7 +162,7 @@ export const hickoryGroveChristian: LearningSupportProgram = {
           {
             service: 'Executive-function coaching',
             code: 'IH_FEE',
-            detail: 'ESS promotes “self-advocacy, organizational skills, personal responsibility, and other executive functioning skills.” High school Academic Coaching, up to 3 hours weekly: $2,227 a year, or $1,113 a semester.',
+            detail: 'ESS promotes self-advocacy, organizational skills, personal responsibility and other executive functioning (planning, organizing and focus) skills. High school Academic Coaching, up to 3 hours weekly: $2,227 a year, or $1,113 a semester.',
             needs: ['attn'],
           },
           {
@@ -180,7 +180,7 @@ export const hickoryGroveChristian: LearningSupportProgram = {
           {
             service: 'Specially designed instruction',
             code: 'IH_FEE',
-            detail: '“Applied Interventions/Specially Designed Instruction,” added to a plan based on “professional diagnosis, teacher feedback, specialist observations”: $1,500 to $2,000 a year.',
+            detail: '“Applied Interventions/Specially Designed Instruction,” added to a plan based on professional diagnosis, teacher feedback and specialist observations: $1,500 to $2,000 a year.',
             needs: ['read', 'attn', 'math'],
           },
           {
@@ -198,7 +198,7 @@ export const hickoryGroveChristian: LearningSupportProgram = {
           {
             service: 'Eligibility documentation',
             code: 'REQUIRED',
-            detail: 'Admissions checklists ask for “Educational/diagnostic testing results, current IEP/504” if applicable.',
+            detail: 'Admissions checklists ask for educational or diagnostic testing results and a current IEP/504, if applicable.',
             needs: ['read', 'attn', 'math', 'speech', 'motor', 'social'],
           },
         ],
@@ -229,7 +229,7 @@ export const hickoryGroveChristian: LearningSupportProgram = {
           {
             service: 'Psychoeducational evaluation',
             code: 'RF',
-            detail: '“We assist families in connecting with educational testing providers, as needed.”',
+            detail: 'The school helps families connect with educational testing providers, as needed.',
             needs: ['read', 'attn', 'math', 'speech', 'motor'],
           },
         ],
@@ -240,7 +240,7 @@ export const hickoryGroveChristian: LearningSupportProgram = {
           {
             service: 'Counseling & emotional support',
             code: 'IH',
-            detail: 'The wellness team offers “biblical counsel through mentorship and discipleship, peer support groups.” The high school has a Director of Counseling. This team is separate from ESS, and the school does not describe its support as clinical or behavioral intervention.',
+            detail: 'The wellness team offers biblical counsel through mentorship and discipleship, and peer support groups. The high school has a Director of Counseling. This team is separate from ESS, and the school does not describe its support as clinical or behavioral intervention.',
             needs: ['social'],
           },
           {
@@ -291,13 +291,13 @@ export const hickoryGroveChristian: LearningSupportProgram = {
       {
         code: 'RF',
         title: 'Referral to private testing',
-        text: '“We assist families in connecting with educational testing providers, as needed.”',
+        text: 'The school helps families connect with educational testing providers, as needed.',
         muted: 'The school does not name providers or say what age or type of testing it accepts.',
       },
       {
         code: 'REQUIRED',
         title: 'Results at admission',
-        text: 'Both admissions checklists ask for “Educational/diagnostic testing results, current IEP/504” if applicable, and the final decision includes a “Review of IEP/504/Psychoeducational Evaluation.”',
+        text: 'Both admissions checklists ask for educational or diagnostic testing results and a current IEP/504, if applicable. The final decision includes a review of any IEP, 504 or psychoeducational evaluation.',
       },
     ],
     sources: [ESS, CHECKLIST_ES, CHECKLIST_MHS],

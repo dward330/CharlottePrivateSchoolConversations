@@ -80,7 +80,7 @@ export const carmelChristian: FaithLifeProgram = {
 
   lead: {
     strong:
-      'Carmel Christian School is “a ministry of Carmel Baptist Church”. Its statement of faith is the Baptist Faith and Message, with the church’s own position papers. Students take Bible in every grade, and chapel meets every week.',
+      'Carmel Christian School is a ministry of Carmel Baptist Church. Its statement of faith is the Baptist Faith and Message, with the church’s own position papers. Students take Bible in every grade, and chapel meets every week.',
     muted: 'Parents are interviewed about their faith. The school says “Carmel serves families who are Christ-followers.”',
   },
 
@@ -99,24 +99,24 @@ export const carmelChristian: FaithLifeProgram = {
         chip: { band: 'K–5' },
         title: 'Elementary chapel',
         text: 'Wednesday mornings in the SC Auditorium, in three groups: K–1st at 8:30, 2nd–3rd at 9:05 and 4th–5th at 9:55.',
-        muted: 'Chapel has worship, teaching and “follow-up small group discussion”. The school says “Parents are always welcome to join us each week.”',
+        muted: 'Chapel has worship, teaching and small group discussion afterward. The school says parents are always welcome to join each week.',
       },
       {
         chip: { band: '6–8' },
         title: 'Middle school chapel',
-        text: 'Thursdays, 9:00–9:45 a.m., in the SC Auditorium. The school calls it “a time of worship and relevant, age-appropriate teaching from God’s Word.”',
+        text: 'Thursdays, 9:00–9:45 a.m., in the SC Auditorium. The school describes it as a time of worship, with teaching from God’s Word that is relevant and fits students’ ages.',
       },
       {
         chip: { band: '9–12' },
         title: 'High school chapel',
-        text: 'Thursdays, 10:45–11:30 a.m., in the SC Auditorium. Students worship together and hear “the gospel of God’s grace”.',
+        text: 'Thursdays, 10:45–11:30 a.m., in the SC Auditorium. Students worship together and hear the gospel of God’s grace.',
         muted: 'A student-led praise band leads the worship.',
       },
       {
         chip: { band: '6–12' },
         title: 'Ignite praise bands',
-        text: 'Worship band students “have opportunities to lead worship during school chapels”. The middle school Ignite Praise Band (grades 7–8, by audition) and the high school Ignite Band lead worship for their peers.',
-        muted: 'Sixth graders can take Ignite the Sound, which teaches “the basics of worship music”.',
+        text: 'Worship band students have chances to lead worship during school chapels. The middle school Ignite Praise Band (grades 7–8, by audition) and the high school Ignite Band lead worship for their peers.',
+        muted: 'Sixth graders can take Ignite the Sound, which teaches the basics of worship music.',
       },
       {
         chip: { word: 'all' },
@@ -127,7 +127,7 @@ export const carmelChristian: FaithLifeProgram = {
     ],
     note: {
       strong: 'Chapel speakers.',
-      text: 'Among the steps on its Biblical Unity page, the school lists: “Invited more ethnically diverse pastors and speakers to speak in chapels, classrooms, and other student settings.”',
+      text: 'As one of its steps toward biblical unity, the school says it has invited more ethnically diverse pastors and speakers to chapels, classrooms and other student settings.',
     },
     sources: [ES_DISC, MS_DISC, HS_DISC, CALENDAR, WORSHIP, MS_ELECTIVES, HS_ARTS, UNITY_DONE],
     verify: [
@@ -166,7 +166,7 @@ export const carmelChristian: FaithLifeProgram = {
         tally: 'Bible every year',
         rows: [
           { label: 'Sixth Grade Bible', band: '6', detail: 'God’s larger story, picking up where 5th grade left off.' },
-          { label: 'Seventh Grade Bible', band: '7', detail: 'The life of Christ. The goal is for students “to develop a personal relationship with Jesus.”' },
+          { label: 'Seventh Grade Bible', band: '7', detail: 'The life of Christ. The goal is for students to develop a personal relationship with Jesus.' },
           { label: 'Eighth Grade Bible', band: '8', detail: 'Bridging Bible knowledge and daily life, through worldview, philosophy, ethics, history and theology.' },
         ],
       },
@@ -175,7 +175,7 @@ export const carmelChristian: FaithLifeProgram = {
         tally: '4 Bible credits to graduate',
         rows: [
           { label: 'Biblical Foundations', band: '9', detail: 'The nature and authority of Scripture, the Bible as one story, and Christian living.' },
-          { label: 'Apologetics', band: '10', detail: 'How to “explain and support the Christian faith with clarity and confidence.”' },
+          { label: 'Apologetics', band: '10', detail: 'How to explain and support the Christian faith with clarity and confidence.' },
           { label: 'Introduction to Worldviews', band: '11', detail: 'The Christian worldview beside five others: secularism, Marxism, postmodernism, new spirituality and Islam.' },
           { label: 'Understanding the Culture', band: '12', detail: 'The last course in the Understanding the Times series.' },
         ],
@@ -185,14 +185,14 @@ export const carmelChristian: FaithLifeProgram = {
         rows: [
           { label: 'Christian Leadership', band: '6–7', detail: 'A Christ-centered view of leadership in the church. Students apply, with teacher recommendations.' },
           { label: 'Young Men and Young Ladies Bible Study', band: '8', detail: 'Weekly Scripture study, discussion and prayer.' },
-          { label: 'Honors Christian Thought', band: '9–12', detail: 'For students who want to go “above & beyond the scope of their core Bible class”. It does not replace it.' },
+          { label: 'Honors Christian Thought', band: '9–12', detail: 'For students who want to go above and beyond their core Bible class. It does not replace that class.' },
           { label: 'World Missions: History, Culture, and Future Impact', band: '9–12', detail: 'The history and practice of Christian missions, with talks from missionaries.' },
         ],
       },
     ],
     note: {
       strong: 'A Bible course every year.',
-      text: 'High schoolers “will be required to take a Bible Course each year they are enrolled.” Biblical Studies is 4 of the 27 credits needed to graduate.',
+      text: 'High schoolers must take a Bible course each year they are enrolled. Biblical Studies is 4 of the 27 credits needed to graduate.',
       muted: 'The school does not print a credit for each course.',
     },
     sources: [ES_BIBLE, MS_BIBLE, MS_ELECTIVES, MS_GUIDE, HS_BIBLE, HS_ELECTIVES, GRAD_REQS],
@@ -213,15 +213,15 @@ export const carmelChristian: FaithLifeProgram = {
     cells: [
       {
         title: 'High school: Windy Gap',
-        text: 'A retreat that “focuses on a spiritual theme featuring teaching, discussion times and team-building activities.”',
+        text: 'A retreat built on a spiritual theme, with teaching, discussion times and team-building activities.',
       },
       {
         title: 'Middle school: Windy Gap',
-        text: 'Students start the school year together “in the mountains of North Carolina”, with worship and small groups by grade. They “develop and grow their relationship with Christ.”',
+        text: 'Students start the school year together in the mountains of North Carolina, with worship and small groups by grade. The school says it is a time for them to grow in their relationship with Christ.',
       },
       {
         title: 'Elementary and middle school: Connexion Week',
-        text: '“This is a spiritual emphasis week that serves as a catalyst for spiritual growth early in the second semester.”',
+        text: 'A week early in the second semester with a spiritual focus. The school says it helps students grow in their faith.',
       },
     ],
     note: {
@@ -247,7 +247,7 @@ export const carmelChristian: FaithLifeProgram = {
       {
         chip: { band: '6–8' },
         title: 'House',
-        text: 'Students meet “in small groups by same gender and grade level once a week to begin their Chapel Day”.',
+        text: 'Once a week, students begin their Chapel Day in small groups by grade level, with boys and girls meeting separately.',
       },
       {
         chip: { band: '9–12' },
@@ -262,7 +262,7 @@ export const carmelChristian: FaithLifeProgram = {
       {
         chip: { band: '9–12' },
         title: 'Prayer teams and student-led groups',
-        text: 'Students meet “with prayer teams to pray for each other and the school”. They also study God’s Word in student-led groups planned by the Christian Leadership Crew.',
+        text: 'Students meet in prayer teams to pray for each other and the school. They also study God’s Word in student-led groups planned by the Christian Leadership Crew.',
       },
       {
         chip: { band: '9–12' },
@@ -345,11 +345,11 @@ export const carmelChristian: FaithLifeProgram = {
       },
       {
         label: 'Serving on the board',
-        detail: '“Parents who are members of Carmel Baptist Church may be invited to serve on the School Board.” The 2026–27 board includes an Elder Liaison.',
+        detail: 'Parents who are members of Carmel Baptist Church may be invited to serve on the School Board. The 2026–27 board includes an Elder Liaison.',
       },
       {
         label: 'The school’s foundation',
-        detail: 'Gifts to the school go through the Carmel Educational Foundation (CEF). “The CEF is governed by a 7-person Committee appointed by Carmel Baptist Church and is separate from the CCS School Board.”',
+        detail: 'Gifts to the school go through the Carmel Educational Foundation (CEF). Carmel Baptist Church appoints the 7-person committee that governs the CEF, which is separate from the CCS School Board.',
       },
       {
         label: 'Tuition',
@@ -357,7 +357,7 @@ export const carmelChristian: FaithLifeProgram = {
       },
       {
         label: 'A shared campus',
-        detail: 'After-school check-in is in the Worship Center, “subject to change based on school/church events”. Parents “park and walk through the Main Church Entrance”. The 2026–27 calendar puts all-school chapel, Baccalaureate and graduation in the Worship Center.',
+        detail: 'After-school check-in is in the Worship Center, though school or church events can change that. Parents park and walk in through the Main Church Entrance. The 2026–27 calendar puts all-school chapel, Baccalaureate and graduation in the Worship Center.',
       },
       {
         label: 'Church events',
@@ -394,9 +394,9 @@ export const carmelChristian: FaithLifeProgram = {
       {
         name: 'Once you enroll',
         rows: [
-          { label: 'Bible class', status: 'published', detail: 'High schoolers “will be required to take a Bible Course each year they are enrolled.”' },
+          { label: 'Bible class', status: 'published', detail: 'High schoolers must take a Bible course each year they are enrolled.' },
           { label: 'Windy Gap', status: 'published', detail: 'Every middle and high school student is expected to attend, unless the principal approves an exception.' },
-          { label: 'Service and missions', status: 'published', detail: 'To graduate, high schoolers complete “20 service hours (per year that you attend CCS)”, Impact Week each year, and a mission trip.' },
+          { label: 'Service and missions', status: 'published', detail: 'To graduate, high schoolers complete 20 service hours for each year they attend, Impact Week each year, and a mission trip.' },
           { label: 'Church membership', status: 'notStated', detail: 'The public pages do not say whether a family must belong to or attend a church.' },
           { label: 'Signing a statement', status: 'notStated', detail: 'The public pages do not say whether parents sign a statement of faith or a family agreement.' },
           { label: 'Chapel attendance', status: 'notStated', detail: 'The public pages do not say whether chapel is required.' },
@@ -430,7 +430,7 @@ export const carmelChristian: FaithLifeProgram = {
       {
         chip: { band: 'K–5' },
         title: 'Class mission projects',
-        text: '“Each class participates in a mission project during the school year.” Projects include making cards, collecting donations and partnering with local schools.',
+        text: 'Each class takes part in a mission project during the school year. Projects include making cards, collecting donations and partnering with local schools.',
       },
       {
         chip: { band: '6–8' },
@@ -446,18 +446,18 @@ export const carmelChristian: FaithLifeProgram = {
       {
         chip: { band: '9–12' },
         title: 'The Timothy Project',
-        text: 'High schoolers mentor children in the after-school program one hour a week, Monday to Friday, 3:30–4:30 p.m. Its goal is “to encourage and train high school students to impact the next generation for Christ.”',
+        text: 'High schoolers mentor children in the after-school program for one hour a week. The program meets Monday to Friday, 3:30–4:30 p.m., and its goal is to encourage and train high school students to make a difference for Christ in the next generation.',
         muted: 'Applications for 2026–27 are closed.',
       },
     ],
     note: {
       strong: '20 hours a year.',
-      text: 'High schoolers log their hours on a Service Hours Form for the Guidance Office. The form says mission trips “typically fulfill the annual requirement”.',
+      text: 'High schoolers log their hours on a Service Hours Form for the Guidance Office. Mission trips typically meet the yearly requirement.',
     },
     sources: [ES_DISC, CALENDAR, GRAD_REQS, HS_DISC, TUITION, TIMOTHY, SERVICE_FORM],
     verify: [
       'Graduation Requirements PDF: "OTHER ● Mission Trip (local, stateside or abroad) ● Impact Week (each year that you attend CCS) ● 20 service hours (per year that you attend CCS)". How the Mission Trip requirement relates to Impact Week’s Mission Experience is not stated; on Ask the School.',
-      'Conflict: the Service Hours Form says "J-Term service trips and mission trips typically fulfill the annual requirement"; every current page says Impact Week. The card quotes only "typically fulfill the annual requirement". Older pages and the 2024-25 profile say "mission experience" rather than "Mission Trip".',
+      'Conflict: the Service Hours Form says "J-Term service trips and mission trips typically fulfill the annual requirement"; every current page says Impact Week. The card follows the form: "typically fulfill the annual requirement". Older pages and the 2024-25 profile say "mission experience" rather than "Mission Trip".',
       'Impact Week’s month: the 2026-27 profile (image-only, LEAD) says March; the 2024-25 profile says February; the calendar lists none. Not printed; on Ask the School.',
       'Named partners (Project 658, Mission Charlotte, Rainbow Express Ministries) and 2024-25 Impact Week projects are in dated news posts only (LEAD by image folder). Not printed.',
       'Second place: the Student Clubs Service card gives the same 20 hours ("per grade level", from the 2021-22 handbook) and the same Timothy Project schedule.',
@@ -498,7 +498,7 @@ export const carmelChristian: FaithLifeProgram = {
       {
         chip: { word: 'monthly' },
         title: 'CCS Prayer Ministry',
-        text: '“Parents gather monthly to pray for our students, families, faculty, staff & school.” Grandparents are welcome too.',
+        text: 'Parents gather monthly to pray for students, families, faculty, staff and the school. Grandparents are welcome too.',
         muted: 'The 2026–27 calendar lists its meetings on Friday mornings at 8:30 in the Carmel Room.',
       },
       {
@@ -529,13 +529,13 @@ export const carmelChristian: FaithLifeProgram = {
       {
         chip: { word: 'all' },
         title: 'Parent University',
-        text: 'The school lists Parent University: “Resources for parents to grow spiritually and to enhance parenting skills”.',
+        text: 'The school also has Parent University, with resources to help parents grow spiritually and build their parenting skills.',
         muted: 'It does not publish what is offered.',
       },
     ],
     sources: [COMMUNITY, CALENDAR, GRANDPARENTS, ALUMNI_PARENTS],
     verify: [
-      'CCS Prayer Ministry: the calendar lists "CCS Prayer Ministry - All Parents" on four Fridays (September and December 2026, March and May 2027), plus a "Prayer Walk", "Praying Over Student Names", "Praying over Faculty & Staff Names" and gatherings by grade. The card quotes the page’s "monthly".',
+      'CCS Prayer Ministry: the calendar lists "CCS Prayer Ministry - All Parents" on four Fridays (September and December 2026, March and May 2027), plus a "Prayer Walk", "Praying Over Student Names", "Praying over Faculty & Staff Names" and gatherings by grade. The card follows the page’s "monthly".',
       'HS Mom’s Prayer: "Virtual" most weeks, twice "On Campus" in the Prayer Room. The meeting link on the calendar is not copied.',
       'Who leads Dads for Carmel, HS Mom’s Prayer and the ES book study, and the book, are not stated.',
       'Grandparent dates from u503056/p1121930 ("Grandparent Prayer Walks - August 7 and June 3"; "Grandparent Prayer Gatherings - October 23, January 15 and April 9"). Months only on the card.',

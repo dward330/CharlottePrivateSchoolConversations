@@ -66,7 +66,7 @@ export const providenceDay: LearningSupportProgram = {
   colors: { brand: '#002855', gold: '#a83338' },
   lead: {
     strong:
-      'Providence Day’s Student Services Department has a Learning Specialist in every division and two school counselors in each. Learning Specialist services are for students “diagnosed with learning differences as well as those undergoing psychoeducational evaluations.”',
+      'Providence Day’s Student Services Department has a Learning Specialist in every division and two school counselors in each. Learning Specialists work with students who have a diagnosed learning difference. They also work with students going through a psychoeducational evaluation (testing of how a child learns).',
     muted: 'Speech and occupational therapy for Lower School students, and one-on-one tutoring at every grade, are paid to the provider. No rates are published.',
   },
   stats: [
@@ -80,11 +80,11 @@ export const providenceDay: LearningSupportProgram = {
     headline:
       'Learning support is for students with a diagnosed learning difference or an evaluation under way. Families ask the Learning Specialists for accommodations.',
     eligible:
-      '“Services are available to students who have been diagnosed with learning differences as well as those undergoing psychoeducational evaluations.” Teachers may also consult a Learning Specialist about a student who seems to be struggling.',
+      'Services are for students who have been diagnosed with learning differences and for those going through psychoeducational evaluations. Teachers may also consult a Learning Specialist about a student who seems to be struggling.',
     plan:
-      'The school’s pages do not say how a 504 plan or IEP from another school is handled. Families “may seek classroom and standardized testing accommodations through the Learning Specialists.”',
+      'The school does not say how it handles a 504 plan or IEP from another school. Families may ask the Learning Specialists for accommodations in the classroom and on standardized tests.',
     scope:
-      '“In the event students require more specialized services, the Learning Specialists will work with parents and school personnel to identify appropriate outside services when necessary.”',
+      'If a student needs more specialized services, the Learning Specialists will work with parents and school staff to find the right outside services when necessary.',
     sources: [SS],
   },
 
@@ -94,11 +94,11 @@ export const providenceDay: LearningSupportProgram = {
     verdicts: {
       read: {
         head: 'Learning Specialists and paid one-on-one tutoring, but no named reading intervention.',
-        body: 'Lower School literacy is built on “structured literacy principles.” The PD Tutoring Program offers “one-on-one tutoring in most subject areas and at all grade levels.”',
+        body: 'Lower School literacy is built on structured literacy principles. The PD Tutoring Program offers one-on-one tutoring in most subject areas and at all grade levels.',
       },
       attn: {
         head: 'Accommodations through the Learning Specialists; no executive-function coaching is named.',
-        body: 'Their “primary role” is to “help students become successful learners and self-advocates.” Families can request accommodations for classroom and standardized tests through them.',
+        body: 'Their main role, the school says, is to help students become successful learners and self-advocates. Families can request accommodations for classroom and standardized tests through them.',
       },
       math: {
         head: 'No math intervention is named.',
@@ -106,15 +106,15 @@ export const providenceDay: LearningSupportProgram = {
       },
       speech: {
         head: 'Speech-language therapy on campus for Lower School students, paid to the clinician.',
-        body: '“Providence Day currently contracts with two speech and language therapists.” The pages do not say whether Middle or Upper School students can be seen.',
+        body: 'Providence Day currently contracts with two speech and language therapists. The school does not say whether Middle or Upper School students can be seen.',
       },
       motor: {
         head: 'Occupational therapy on campus for Lower School students; no physical therapy is listed.',
-        body: 'OT covers handwriting, sensory regulation and motor skills, “on the school campus with payment from the student’s parents directly to the therapist.”',
+        body: 'OT covers handwriting, sensory regulation and motor skills. It takes place on campus, and parents pay the therapist directly.',
       },
       social: {
         head: 'Two school counselors in each division.',
-        body: 'The counseling program has three parts: “direct counseling services, indirect support services, and creating social-emotional programming for all students.” Counselors also “partner with families, therapists, and other treatment providers.”',
+        body: 'The counseling program has three parts. It gives direct counseling, indirect support, and programs in social-emotional learning (handling feelings and friendships) for all students. Counselors also work with families, therapists and others who treat a child.',
       },
       gifted: {
         head: 'No gifted program is described.',
@@ -128,13 +128,13 @@ export const providenceDay: LearningSupportProgram = {
           {
             service: 'Specialized teachers',
             code: 'IH',
-            detail: 'Four Learning Specialists: one each in the Lower and Middle School and two in the Upper School. They help students “become successful learners and self-advocates.”',
+            detail: 'Four Learning Specialists: one each in the Lower and Middle School and two in the Upper School. The school says they help students become successful learners and self-advocates.',
             needs: ['read', 'attn', 'math'],
           },
           {
             service: 'Reading intervention',
             code: 'NS',
-            detail: 'No reading intervention is named. Lower School literacy is built on “structured literacy principles.”',
+            detail: 'The school does not name a reading intervention. Lower School literacy is built on structured literacy principles.',
             needs: ['read'],
           },
           {
@@ -146,7 +146,7 @@ export const providenceDay: LearningSupportProgram = {
           {
             service: '1:1 / small-group instruction',
             code: 'IH_FEE',
-            detail: 'The PD Tutoring Program offers “one-on-one tutoring in most subject areas and at all grade levels,” before and after school. Parents pay the tutor weekly or monthly; no rate is published.',
+            detail: 'The PD Tutoring Program offers one-on-one tutoring in most subject areas and at all grade levels, before and after school. Parents pay the tutor weekly or monthly; no rate is published.',
             needs: ['read', 'attn', 'math'],
           },
           { service: 'Executive-function coaching', code: 'NS', detail: 'Not listed by the school.', needs: ['attn'] },
@@ -154,7 +154,7 @@ export const providenceDay: LearningSupportProgram = {
           {
             service: 'Accommodations & learning plan',
             code: 'IH',
-            detail: 'Families “may seek classroom and standardized testing accommodations through the Learning Specialists.”',
+            detail: 'Families may ask the Learning Specialists for accommodations in the classroom and on standardized tests.',
             needs: ['read', 'attn', 'math'],
           },
           { service: 'Specially designed instruction', code: 'NS', detail: 'Not listed by the school.', needs: ['read', 'math'] },
@@ -174,13 +174,13 @@ export const providenceDay: LearningSupportProgram = {
           {
             service: 'Speech-language therapy',
             code: 'IH_FEE',
-            detail: '“Providence Day currently contracts with two speech and language therapists.” Sessions are on campus for Lower School students, and parents pay the clinician directly.',
+            detail: 'Providence Day currently contracts with two speech and language therapists. Sessions are on campus for Lower School students, and parents pay the clinician directly.',
             needs: ['speech'],
           },
           {
             service: 'Occupational therapy',
             code: 'IH_FEE',
-            detail: 'For Lower School students, on campus, “with payment from the student’s parents directly to the therapist.”',
+            detail: 'For Lower School students, on campus. Parents pay the therapist directly.',
             needs: ['motor'],
           },
           { service: 'Physical therapy', code: 'NS', detail: 'Not listed by the school.', needs: ['motor'] },
@@ -192,7 +192,7 @@ export const providenceDay: LearningSupportProgram = {
           {
             service: 'Early identification',
             code: 'IH',
-            detail: 'Teachers “may also consult with the Learning Specialist” when a learning difference may be holding a student back. Counselors work with teachers and parents on “early identification and intervention.” No screening program is described.',
+            detail: 'Teachers may also consult the Learning Specialist when a learning difference may be holding a student back. Counselors work with teachers and parents to spot needs early and step in. The school does not describe a screening program.',
             needs: ['read', 'attn', 'math'],
           },
           {
@@ -210,7 +210,7 @@ export const providenceDay: LearningSupportProgram = {
           {
             service: 'Psychoeducational evaluation',
             code: 'NS',
-            detail: 'The school serves students “undergoing psychoeducational evaluations” but does not say who carries them out.',
+            detail: 'The school serves students going through psychoeducational evaluations, but it does not say who carries them out.',
             needs: ['read', 'attn', 'math'],
           },
         ],
@@ -221,14 +221,14 @@ export const providenceDay: LearningSupportProgram = {
           {
             service: 'Counseling & emotional support',
             code: 'IH',
-            detail: 'Two school counselors in each division offer “direct counseling services,” and Middle and Upper School students meet in small Advisory groups.',
+            detail: 'Two school counselors in each division offer direct counseling, and Middle and Upper School students meet in small Advisory groups.',
             needs: ['social'],
           },
           { service: 'Emotional & behavioral intervention', code: 'NS', detail: 'Not listed by the school.', needs: ['social'] },
           {
             service: 'Crisis resources',
             code: 'NS',
-            detail: 'No crisis lines are listed. School counselors are trained in “crisis prevention and intervention.”',
+            detail: 'The school does not list crisis lines. School counselors are trained in crisis prevention and intervention.',
             needs: ['social'],
           },
           { service: 'School psychologist', code: 'NS', detail: 'None named.', needs: ['social'] },
@@ -272,23 +272,23 @@ export const providenceDay: LearningSupportProgram = {
       {
         code: 'IH',
         title: 'Teacher consultation',
-        text: 'Teachers “may also consult with the Learning Specialist when a potential learning difference may be interfering with a student’s academic progress.”',
+        text: 'Teachers may also consult the Learning Specialist when a possible learning difference may be getting in the way of a student’s progress in class.',
       },
       {
         code: 'IH',
         title: 'Counselors’ early identification',
-        text: 'School counselors “collaborate with teachers and parents on early identification and intervention of children’s academic and social-emotional needs.”',
+        text: 'School counselors work with teachers and parents to spot a child’s academic, social and emotional needs early and step in.',
       },
       {
         code: 'IH',
         title: 'Accommodations',
-        text: 'Families “may seek classroom and standardized testing accommodations through the Learning Specialists.”',
+        text: 'Families may ask the Learning Specialists for accommodations in the classroom and on standardized tests.',
         muted: 'Who files College Board and ACT requests is not stated.',
       },
       {
         code: 'NS',
         title: 'Psychoeducational evaluation',
-        text: 'Services cover students “undergoing psychoeducational evaluations,” but the pages do not say who carries them out or whether the school keeps a list of evaluators.',
+        text: 'Services cover students going through psychoeducational evaluations. The school does not say who carries them out or whether it keeps a list of evaluators.',
       },
       {
         code: 'NS',

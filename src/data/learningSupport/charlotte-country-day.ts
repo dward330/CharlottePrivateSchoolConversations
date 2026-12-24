@@ -111,7 +111,7 @@ export const charlotteCountryDay: LearningSupportProgram = {
   colors: { brand: '#00664A', gold: '#FFC757' },
   lead: {
     strong:
-      'Country Day’s Educational Resource Program “assists students in grades junior kindergarten through grade 12,” the school says. The program gives one-on-one learning support in the Lower and Middle Schools and academic coaching in the Upper School. Students with a documented disability can get accommodations.',
+      'Country Day’s Educational Resource Program helps students from junior kindergarten through grade 12. The program gives one-on-one learning support in the Lower and Middle Schools and academic coaching in the Upper School. Students with a documented disability can get accommodations.',
     muted: 'Sessions are billed to the student’s account: $82 for 45 minutes in the Lower School, $85 a session in the Middle and Upper Schools.',
   },
   stats: [
@@ -125,12 +125,12 @@ export const charlotteCountryDay: LearningSupportProgram = {
     headline:
       'Country Day gives school-based accommodations to students with a documented disability, from its own approved list. Learning-support sessions need no testing.',
     eligible:
-      'Accommodations are for “students with documented disabilities,” which a licensed service provider must document “through a full psychoeducational evaluation.” Learning-support sessions are different. A psychoeducational evaluation (testing of how a child learns) “is not required for services,” the Lower School says. Middle School support is open to students “both with and without formal testing.”',
+      'Accommodations are for students with a documented disability. A licensed service provider must document it with a full psychoeducational evaluation (testing of how a child learns). Learning-support sessions are different. The Lower School does not require an evaluation for them. Middle School support is open to students with or without formal testing.',
     plan:
-      'The school’s pages do not mention 504 plans or IEPs. A full psychoeducational evaluation is the only evaluation accepted for formal accommodations: “A simple doctor’s note or medical diagnosis (e.g., ADHD or anxiety) does not provide enough information to justify accommodations.” Supports an outside provider suggests “are considered recommendations and are not mandated.”',
+      'The school’s pages do not mention 504 plans or IEPs. A full psychoeducational evaluation is the only evaluation accepted for formal accommodations: “A simple doctor’s note or medical diagnosis (e.g., ADHD or anxiety) does not provide enough information to justify accommodations.” If an outside provider suggests supports, the school treats them as recommendations, not requirements.',
     scope:
       '“Students are eligible only for Country Day-approved accommodations; accommodations outside this list are not granted.” The approved list covers classroom accommodations, Country Day tests and standardized-test requests.',
-    note: 'A speech-language, occupational therapy or auditory processing evaluation “may receive school approved accommodations for one year.”',
+    note: 'A student with a speech-language, occupational therapy or auditory processing evaluation may receive school-approved accommodations for one year.',
     sources: [ACCOM, LS, MS, POLICY, APPROVED],
   },
 
@@ -140,27 +140,27 @@ export const charlotteCountryDay: LearningSupportProgram = {
     verdicts: {
       read: {
         head: 'One-on-one Orton-Gillingham-based support in the Lower School, and small reading groups in K–1.',
-        body: 'Lower School specialists “bring advanced training, including Orton-Gillingham,” and the Hochman Method (The Writing Revolution). “For K–1 students, the Reading Specialist provides small-group literacy instruction.”',
+        body: 'Lower School specialists have advanced training, the school says, including Orton-Gillingham and the Hochman Method (The Writing Revolution). In K–1, the Reading Specialist teaches literacy in small groups.',
       },
       attn: {
         head: 'Academic coaching in the Upper School, and executive-skills support in the Middle School.',
-        body: 'Each coaching session “uses a student’s current coursework as the practice ground.” Upper School coaching is scheduled “on a first-come, first-served basis” and “begins after the first day of school as staffing allows.”',
+        body: 'In each coaching session, students practice on their current coursework. Upper School coaching is scheduled first come, first served. It begins after the first day of school, as staffing allows.',
       },
       math: {
         head: 'One-on-one multi-sensory math in the Lower School, and math support in the Middle School.',
-        body: 'Lower School math is taught with “hands-on manipulatives, explicit language and multi-sensory engagement.” Middle School specialists help students strengthen “writing, math, and reading comprehension within the context of their coursework.”',
+        body: 'Lower School math support uses hands-on materials, clear and direct language, and multi-sensory work. Middle School specialists help students strengthen writing, math and reading comprehension through their own coursework.',
       },
       speech: {
         head: 'Screening and therapy on campus, through an independent provider the family pays directly.',
-        body: 'TerrificTalkers’ speech-language pathologists screen on campus for $25.00 and “operate independently of this school and are not employees of the school.” Therapy is arranged and paid for with the provider.',
+        body: 'TerrificTalkers’ speech-language pathologists screen on campus for $25.00. They work independently and are not school employees. Therapy is arranged and paid for with the provider.',
       },
       motor: {
         head: 'Occupational therapy on campus through an independent provider. No physical therapy is listed.',
-        body: 'Southern Piedmont Pediatric Therapy screens for $25, and “OT’s are on campus 1-2 days per week.” If you schedule therapy, “all financial arrangements will be between you and Southern Piedmont Pediatric Therapy.”',
+        body: 'Southern Piedmont Pediatric Therapy screens for $25, and its occupational therapists are on campus 1-2 days per week. If you schedule therapy, you arrange all payment directly with Southern Piedmont Pediatric Therapy.',
       },
       social: {
         head: 'Six school counselors, two in each division, and published crisis lines.',
-        body: 'Lower School counselors provide “short-term individual and/or family counseling if needed, and referral to outside experts when appropriate.” The Health Services page links 988, the Crisis Text Line and the NC Peer Warmline.',
+        body: 'Lower School counselors offer short-term counseling for a child or family if needed, and refer families to outside experts when appropriate. The school also shares 988, the Crisis Text Line and the NC Peer Warmline.',
       },
       gifted: {
         head: 'No gifted or advanced-learner program is described.',
@@ -174,13 +174,13 @@ export const charlotteCountryDay: LearningSupportProgram = {
           {
             service: 'Specialized teachers',
             code: 'IH',
-            detail: 'Nineteen learning specialists and four Upper School academic coaches, led by a director in each division, plus a Lower School Reading Specialist and Literacy Coach. Lower School specialists “bring advanced training, including Orton-Gillingham.”',
+            detail: 'Nineteen learning specialists and four Upper School academic coaches, led by a director in each division, plus a Lower School Reading Specialist and Literacy Coach. The school says its Lower School specialists have advanced training, including Orton-Gillingham.',
             needs: ['read', 'attn', 'math'],
           },
           {
             service: 'Reading intervention',
             code: 'IH_FEE',
-            detail: 'Lower School specialists give one-on-one support in reading and writing, “typically twice per week,” drawing on Orton-Gillingham and the Hochman Method. K–1 students may also get “small-group literacy instruction” from the Reading Specialist; the school does not say whether those groups are billed.',
+            detail: 'Lower School specialists give one-on-one support in reading and writing, typically twice a week, drawing on Orton-Gillingham and the Hochman Method. K–1 students may also get small-group literacy lessons from the Reading Specialist; the school does not say whether those groups are billed.',
             needs: ['read'],
           },
           {
@@ -192,31 +192,31 @@ export const charlotteCountryDay: LearningSupportProgram = {
           {
             service: '1:1 / small-group instruction',
             code: 'IH_FEE',
-            detail: 'One-on-one in every division: Lower School sessions are “$82 per 45-minute session,” Middle School sessions “$85 per session.” Small groups are for K–1 literacy only.',
+            detail: 'One-on-one in every division: $82 for a 45-minute session in the Lower School and $85 a session in the Middle School. Small groups are for K–1 literacy only.',
             needs: ['read', 'attn', 'math'],
           },
           {
             service: 'Executive-function coaching',
             code: 'IH_FEE',
-            detail: 'Upper School academic coaching is “billed at $85 per session”: one coach across core classes in 9th grade, then Humanities or STEM coaching in grades 10–12. Middle School support covers executive skills: “organization, planning, study routines.”',
+            detail: 'Upper School academic coaching costs $85 a session: one coach across core classes in 9th grade, then Humanities or STEM coaching in grades 10–12. Middle School support covers executive skills such as organization, planning and study routines.',
             needs: ['attn'],
           },
           {
             service: 'Learning-support class',
             code: 'IH_FEE',
-            detail: 'No learning-support class is offered, but sessions “are a permanent part of student schedules” and are “treated as class periods,” held during study halls, special-area classes or lunch.',
+            detail: 'No learning-support class is offered, but sessions are a permanent part of a student’s schedule and are treated like class periods. They are held during study halls, special-area classes or lunch.',
             needs: ['read', 'attn', 'math'],
           },
           {
             service: 'Accommodations & learning plan',
             code: 'IH',
-            detail: 'Accommodations come only from the school’s approved list and are recorded in a “Confidential Academic Plan (CAP)” that every teacher can see. Middle and Upper School students with “a documented mental health diagnosis may receive temporary accommodations” while awaiting an evaluation.',
+            detail: 'Accommodations come only from the school’s approved list. They are recorded in a Confidential Academic Plan (CAP) that every teacher can see. Middle and Upper School students with a documented mental health diagnosis may get temporary accommodations while they wait for an evaluation.',
             needs: ['read', 'attn', 'math', 'speech', 'motor'],
           },
           {
             service: 'Specially designed instruction',
             code: 'NS',
-            detail: 'Not described. The school says accommodations change “how a student accesses learning—not what they are expected to learn.”',
+            detail: 'The school does not describe any. It says accommodations change how a student learns, not what the student is expected to learn.',
             needs: ['read', 'attn', 'math'],
           },
           {
@@ -245,13 +245,13 @@ export const charlotteCountryDay: LearningSupportProgram = {
           {
             service: 'Speech-language therapy',
             code: 'IH_FEE',
-            detail: 'TerrificTalkers screens on campus for $25.00 and can provide therapy at school; the family pays the provider directly. The school calls them “contracted” therapists “who provide additional services during the school day.”',
+            detail: 'TerrificTalkers screens on campus for $25.00 and can provide therapy at school; the family pays the provider directly. The school describes them as contracted therapists who provide extra services during the school day.',
             needs: ['speech'],
           },
           {
             service: 'Occupational therapy',
             code: 'IH_FEE',
-            detail: 'Southern Piedmont Pediatric Therapy screens for $25 and is “on campus 1-2 days per week”; therapy is arranged and paid for with the provider.',
+            detail: 'Southern Piedmont Pediatric Therapy screens for $25 and is on campus 1-2 days per week; therapy is arranged and paid for with the provider.',
             needs: ['motor'],
           },
           { service: 'Physical therapy', code: 'NS', detail: 'Not listed by the school.', needs: ['motor'] },
@@ -263,13 +263,13 @@ export const charlotteCountryDay: LearningSupportProgram = {
           {
             service: 'Early identification (JK–2)',
             code: 'IH',
-            detail: 'Lower School students are identified through “benchmark assessments given at the beginning, middle, and end of the school year,” and the school offers speech-language and occupational therapy screenings.',
+            detail: 'Lower School students are identified through benchmark assessments at the beginning, middle and end of the school year. The school also offers speech-language and occupational therapy screenings.',
             needs: ['read', 'attn', 'math', 'speech'],
           },
           {
             service: 'Testing accommodations',
             code: 'IH',
-            detail: 'Approved accommodations include “Extended time (50% more)” on Country Day tests. The ERP submits College Board, ACT and IB requests, but “Country Day accommodations do not automatically transfer.”',
+            detail: 'Approved accommodations include extended time (50% more) on Country Day tests. The ERP submits College Board, ACT and IB requests, but Country Day accommodations do not automatically carry over to those tests.',
             needs: ['read', 'attn', 'math'],
           },
           {
@@ -281,7 +281,7 @@ export const charlotteCountryDay: LearningSupportProgram = {
           {
             service: 'Psychoeducational evaluation',
             code: 'RF',
-            detail: 'Done by outside providers at the family’s cost. The school publishes a list of preferred providers, updated January 2026, some accepting insurance, and “financial aid options are available for qualifying families.”',
+            detail: 'Done by outside providers at the family’s cost. The school publishes a list of preferred providers, updated January 2026, and some accept insurance. It says financial aid options are available for families who qualify.',
             needs: ['read', 'attn', 'math', 'speech', 'motor'],
           },
         ],
@@ -292,7 +292,7 @@ export const charlotteCountryDay: LearningSupportProgram = {
           {
             service: 'Counseling & emotional support',
             code: 'IH',
-            detail: 'Six school counselors, two in each division; three hold the title Director of Counseling. Lower School counselors provide “short-term individual and/or family counseling if needed, and referral to outside experts when appropriate.”',
+            detail: 'Six school counselors, two in each division; three hold the title Director of Counseling. Lower School counselors offer short-term counseling for a child or family if needed, and refer families to outside experts when appropriate.',
             needs: ['social'],
           },
           {
@@ -313,7 +313,7 @@ export const charlotteCountryDay: LearningSupportProgram = {
             detail: 'None named. The Director of Health and Wellness, who started July 1, 2026, is described by the school as a licensed clinical psychologist.',
             needs: ['social'],
           },
-          { service: 'School nurse', code: 'IH', detail: '“Two full-time nurses on each campus.”', needs: [] },
+          { service: 'School nurse', code: 'IH', detail: 'Two full-time nurses on each campus.', needs: [] },
         ],
       },
       {
@@ -322,7 +322,7 @@ export const charlotteCountryDay: LearningSupportProgram = {
           {
             service: 'ESL / English-language support',
             code: 'IH',
-            detail: 'The school has “a full-time English as a Second Language program,” and the directory lists an English and ESL Teacher in the Upper School.',
+            detail: 'The school has a full-time English as a Second Language program, with an English and ESL Teacher in the Upper School.',
             needs: [],
           },
         ],
@@ -350,35 +350,35 @@ export const charlotteCountryDay: LearningSupportProgram = {
       {
         code: 'IH',
         title: 'Benchmark screening (K–4)',
-        text: '“Students are identified for support based on benchmark assessments given at the beginning, middle, and end of the school year.”',
+        text: 'Students are identified for support through benchmark assessments at the beginning, middle and end of the school year.',
         muted: 'Data analysis meetings with the Literacy Leadership Team decide which of three tiers of support fits: classroom strategies, K–1 small groups, or one-on-one sessions.',
       },
       {
         code: 'IH',
         title: 'Educational screening',
-        text: 'With a parent’s signed consent, the school does “an educational screening” to “identify individual educational needs in order to aid in individualizing instruction.”',
+        text: 'With a parent’s signed consent, the school does an educational screening. It shows what a child needs, so teaching can be fitted to that child.',
       },
       {
         code: 'IH_FEE',
         title: 'Speech-language and occupational therapy screening',
-        text: 'Independent providers screen on campus for $25. OT screenings are “brief 15-20 minute clinical observations to determine if an OT evaluation is needed”; the speech screening “does not serve as a comprehensive speech/language evaluation.”',
+        text: 'Independent providers screen on campus for $25. An OT screening is a brief 15-20 minute clinical observation to see if an OT evaluation is needed. The speech screening does not take the place of a full speech and language evaluation.',
       },
       {
         code: 'RF',
         title: 'Psychoeducational evaluation',
-        text: '“A licensed service provider must document disabilities through a full psychoeducational evaluation,” at the family’s cost. The school publishes a preferred-provider list, updated January 2026.',
+        text: 'A licensed service provider must document a disability through a full psychoeducational evaluation, at the family’s cost. The school publishes a preferred-provider list, updated January 2026.',
         muted: 'The accommodations page says evaluations are reviewed every three years in Lower and Middle School and every four in Upper School. But the linked policy says three years through grade 5 and four from grade 6.',
       },
       {
         code: 'IH',
         title: 'Confidential Academic Plan',
-        text: '“Teachers and Learning Support staff review each student’s psychoeducational profile and recommended accommodations,” and approved accommodations go into the student’s Confidential Academic Plan (CAP).',
+        text: 'Teachers and Learning Support staff review each student’s psychoeducational profile and recommended accommodations. Approved accommodations go into the student’s Confidential Academic Plan (CAP).',
         muted: 'Middle and Upper School students with a documented mental health diagnosis may get temporary accommodations through the school counselor while awaiting an evaluation.',
       },
       {
         code: 'IH',
         title: 'Testing accommodations',
-        text: 'Approved accommodations apply to daily coursework and quizzes and to “Country Day-administered exams, including midterms and finals.” Standardized-test accommodations “must be approved separately by the College Board or ACT.”',
+        text: 'Approved accommodations apply to daily coursework, quizzes and the exams Country Day gives, including midterms and finals. The College Board or ACT must approve standardized-test accommodations separately.',
         muted: 'In grades 6–12, testing must reach the school at least seven business days before reading day to be used on exams.',
       },
     ],

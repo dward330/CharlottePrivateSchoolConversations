@@ -75,13 +75,13 @@ export const cannon: LearningSupportProgram = {
   colors: { brand: '#87212e', gold: '#e39e25' },
   lead: {
     strong:
-      'Cannon’s Learning Support Program “helps students with diagnosed learning differences become successful learners and confident self-advocates,” with a learning specialist in each division from Junior Kindergarten through 12th grade.',
+      'Cannon’s Learning Support Program is for students with diagnosed learning differences. The school says it helps them become successful learners and confident self-advocates. Each division has a learning specialist, from Junior Kindergarten through 12th grade.',
     muted: 'The school publishes no fee for learning support.',
   },
   stats: [
     { value: 'JK–12', label: 'served by the program', note: 'Junior Kindergarten through 12th grade, across the Lower, Middle and Upper Schools' },
     { value: '4', label: 'learning specialists and deans', note: 'one in the Lower School, one in the Middle School, two in the Upper School' },
-    { value: '~240', label: 'Upper School students used the ARC', note: '“last year,” per the school’s story on the Hudson ARC’s Aug. 31 opening' },
+    { value: '~240', label: 'Upper School students used the ARC', note: 'in the year before the Hudson ARC opened on Aug. 31, the school says' },
     { value: '5', label: 'school counselors', note: 'Junior Kindergarten through 12th grade, on the Student Support Team' },
   ],
 
@@ -89,12 +89,12 @@ export const cannon: LearningSupportProgram = {
     headline:
       'Learning support is for enrolled Cannon students with a diagnosed learning difference, documented by a recent psychoeducational evaluation.',
     eligible:
-      'The policy requires that the student “must be a current student enrolled at Cannon School,” that parents “complete a request for Learning Support Services,” a “history of academic difficulty,” and a learning difference “diagnosed and documented by a certified professional in a recent (last 3 years) formal psycho-educational evaluation” done “by a licensed clinical psychologist.”',
+      'The student must be currently enrolled at Cannon School and have a history of academic difficulty. Parents complete a request for Learning Support Services. A certified professional must have diagnosed and documented the learning difference in a formal psycho-educational evaluation. It must be recent (last 3 years) and done by a licensed clinical psychologist.',
     plan:
       'The school’s pages do not mention 504 plans or IEPs. Accommodations need documentation: “No accommodation will be provided unless a disclosure with appropriate documentation has been made to the school,” and “No official Learning Plan will be constructed without a complete psychological-educational evaluation.” The request form asks what accommodations the student has had in the past.',
     scope:
       '“Acceptance of a student into Cannon School does not imply that the school will assume the responsibility for all of the special learning needs of the child, especially when such needs may require a modification/alteration of the school’s curriculum or when the child’s needs are beyond Cannon’s present resources.”',
-    note: 'For a hearing, speech/language or vision impairment without a full evaluation, accommodations “will be considered on a case-by-case basis.”',
+    note: 'For a hearing, speech/language or vision impairment without a full evaluation, the school considers accommodations case by case.',
     sources: [LSP, POLICY, MS_HANDBOOK, APPLY],
   },
 
@@ -104,19 +104,19 @@ export const cannon: LearningSupportProgram = {
     verdicts: {
       read: {
         head: 'A Lower School reading interventionist and specialist-built learning plans. No reading method is named.',
-        body: 'The Reading Interventionist “may provide small-group instruction designed to close specific skill gaps.” Ask which reading approach is used, and what reading support looks like after 4th grade.',
+        body: 'The Reading Interventionist may teach small groups designed to close specific skill gaps. Ask which reading approach is used, and what reading support looks like after 4th grade.',
       },
       attn: {
         head: 'One-on-one executive-function coaching in the Middle and Upper Schools.',
-        body: 'Upper School Academic Coaches work “in a relational 1:1 environment” on “planning, organization, task initiation, flexibility, attention, self-control, metacognition, and more.”',
+        body: 'Upper School Academic Coaches work 1:1 with students and build a relationship with them. They help with planning, organization, getting started on tasks, flexibility, attention and self-control. They also work on metacognition (thinking about how you think) and more.',
       },
       math: {
         head: 'Peer-led Math Lab in the Upper School. No math-specific intervention is named.',
-        body: 'In the Math Lab, tutors and teachers “partner with learners to break down challenging concepts.” The school does not describe math intervention below the Upper School.',
+        body: 'In the Math Lab, tutors and teachers work with students to break down challenging concepts. The school does not describe math intervention below the Upper School.',
       },
       speech: {
         head: 'By referral. Plan on an outside provider.',
-        body: 'The Lower School Learning Specialist gives “guidance for families to secure external resources, such as speech therapists or tutors.”',
+        body: 'The Lower School Learning Specialist guides families in finding outside help, such as speech therapists or tutors.',
       },
       motor: {
         head: 'Not published. Plan on an outside provider.',
@@ -124,11 +124,11 @@ export const cannon: LearningSupportProgram = {
       },
       social: {
         head: 'Five counselors offer short-term counseling and refer out for longer-term therapy.',
-        body: 'Lower School counselors provide “short-term individual counseling sessions” and “community resource referrals (including longer-term therapy services).”',
+        body: 'Lower School counselors offer short-term individual counseling sessions. They also refer families to community resources, including longer-term therapy services.',
       },
       gifted: {
         head: 'Reading enrichment in the Lower School and an advanced course track in the Upper School.',
-        body: 'The Reading Interventionist “may offer targeted academic enrichment”; the Upper School offers Honors Accelerated, AP and AT courses and an Independent Study Program. No formal gifted program is described.',
+        body: 'The Reading Interventionist may offer targeted academic enrichment; the Upper School offers Honors Accelerated, AP and AT courses and an Independent Study Program. No formal gifted program is described.',
       },
     },
     groups: [
@@ -144,7 +144,7 @@ export const cannon: LearningSupportProgram = {
           {
             service: 'Reading intervention',
             code: 'IH',
-            detail: 'Lower School small groups with the Reading Interventionist “designed to close specific skill gaps.” No method (e.g., Orton-Gillingham, structured literacy) is named.',
+            detail: 'Lower School small groups with the Reading Interventionist, designed to close specific skill gaps. No method (e.g., Orton-Gillingham, structured literacy) is named.',
             needs: ['read'],
           },
           {
@@ -162,13 +162,13 @@ export const cannon: LearningSupportProgram = {
           {
             service: 'Academic Labs (9–12)',
             code: 'IH',
-            detail: 'The Upper School’s Academic Labs offer “faculty-facilitated, peer-led tutoring in writing, math, and science,” plus a World Languages Lab, open at “consistent times and locations during the school day.” In the Middle School, help from teachers: “No fee is charged.”',
+            detail: 'The Upper School’s Academic Labs offer peer-led tutoring in writing, math and science, overseen by faculty, plus a World Languages Lab. They keep consistent times and locations during the school day. In the Middle School, students get help from teachers at no charge.',
             needs: ['read', 'math'],
           },
           {
             service: 'Executive-function coaching',
             code: 'IH',
-            detail: 'One-on-one academic coaching in the Middle School and, in the Upper School, Academic Coaches who build “executive functioning (EF) skills.”',
+            detail: 'One-on-one academic coaching in the Middle School and, in the Upper School, Academic Coaches who build executive functioning (EF) skills.',
             needs: ['attn'],
           },
           {
@@ -180,19 +180,19 @@ export const cannon: LearningSupportProgram = {
           {
             service: 'Accommodations & learning plan',
             code: 'IH',
-            detail: 'The Learning Specialist writes a Learning Plan listing classroom and testing accommodations, such as “preferential seating, note-taking assistance, extended time for tests, alternate assessment location.”',
+            detail: 'The Learning Specialist writes a Learning Plan listing classroom and testing accommodations, such as preferential seating, note-taking assistance, extended time for tests or an alternate assessment location.',
             needs: ['read', 'attn', 'math', 'speech', 'motor'],
           },
           {
             service: 'Specially designed instruction',
             code: 'NS',
-            detail: 'Not described. The policy says acceptance does not imply responsibility for needs that “may require a modification/alteration of the school’s curriculum.”',
+            detail: 'Not described. The policy says that accepting a student does not mean the school takes on needs that may require a change to its curriculum.',
             needs: ['read', 'attn', 'math'],
           },
           {
             service: 'Self-contained / separate program',
             code: 'NS',
-            detail: 'No separate program described; the Middle School ARC brings “neurodiverse and non-neurodiverse learners” together “side by side.”',
+            detail: 'No separate program described; the school says neurodiverse and non-neurodiverse learners work side by side in the Middle School ARC.',
             needs: [],
           },
           {
@@ -204,7 +204,7 @@ export const cannon: LearningSupportProgram = {
           {
             service: 'Eligibility documentation',
             code: 'REQUIRED',
-            detail: 'A complete psychoeducational evaluation from the last 3 years, with “test results with subtest scores (standard or scaled scores)” and recommended accommodations.',
+            detail: 'A complete psychoeducational evaluation from the last 3 years, with test results, subtest scores (standard or scaled scores) and recommended accommodations.',
             needs: ['read', 'attn', 'math', 'speech', 'motor', 'social'],
           },
         ],
@@ -215,7 +215,7 @@ export const cannon: LearningSupportProgram = {
           {
             service: 'Speech-language therapy',
             code: 'RF',
-            detail: 'The Lower School Learning Specialist helps families “secure external resources, such as speech therapists.”',
+            detail: 'The Lower School Learning Specialist helps families find outside help, such as speech therapists.',
             needs: ['speech'],
           },
           { service: 'Occupational therapy', code: 'NS', detail: 'Not listed by the school.', needs: ['motor'] },
@@ -228,25 +228,25 @@ export const cannon: LearningSupportProgram = {
           {
             service: 'Early identification (JK–2)',
             code: 'IH',
-            detail: 'Learning support in JK–2 “focuses on early identification and classroom-based interventions”; the Learning Specialist works with teachers “to assess student needs.”',
+            detail: 'Learning support in JK–2 focuses on spotting needs early and helping in the classroom; the Learning Specialist works with teachers to assess student needs.',
             needs: ['read', 'attn', 'math', 'speech'],
           },
           {
             service: 'Testing accommodations',
             code: 'IH',
-            detail: 'Testing accommodations are part of each Learning Plan. Once a plan has been in place “for at least four months,” the Learning Specialist may help families request College Board and ACT accommodations.',
+            detail: 'Testing accommodations are part of each Learning Plan. Once a plan has been in place for at least four months, the Learning Specialist may help families request College Board and ACT accommodations.',
             needs: ['read', 'attn', 'math'],
           },
           {
             service: 'Entrance testing',
             code: 'ADM',
-            detail: 'The admissions checklist “may include” an Entrance Evaluation and a Readiness Evaluation.',
+            detail: 'The admissions checklist may include an Entrance Evaluation and a Readiness Evaluation.',
             needs: [],
           },
           {
             service: 'Psychoeducational evaluation',
             code: 'REQUIRED',
-            detail: 'Families supply it, from “a licensed clinical psychologist.” The school does not say it tests in-house or name providers.',
+            detail: 'Families supply it, from a licensed clinical psychologist. The school does not say it tests in-house or name providers.',
             needs: ['read', 'attn', 'math', 'speech', 'motor'],
           },
         ],
@@ -257,19 +257,19 @@ export const cannon: LearningSupportProgram = {
           {
             service: 'Counseling & emotional support',
             code: 'IH',
-            detail: 'Five school counselors offer wellness lessons, check-ins, “short-term individual counseling sessions” and small groups, working “in collaboration with Learning Specialists.”',
+            detail: 'Five school counselors offer wellness lessons, check-ins, short-term individual counseling sessions and small groups, and they work together with the Learning Specialists.',
             needs: ['social'],
           },
           {
             service: 'Emotional & behavioral intervention',
             code: 'RF',
-            detail: 'Longer-term help is by referral: counselors provide “community resource referrals (including longer-term therapy services).”',
+            detail: 'Longer-term help is by referral: counselors refer families to community resources, including longer-term therapy services.',
             needs: ['social'],
           },
           {
             service: 'Crisis resources',
             code: 'RF',
-            detail: 'A Mental Health and Crisis Resources page lists the Suicide and Crisis Lifeline (“call 988 or text HOME to 741741”) and the NC Peer Warmline; Middle School counselors provide “support to students in crisis.”',
+            detail: 'A Mental Health and Crisis Resources page lists the Suicide and Crisis Lifeline (call 988 or text HOME to 741741) and the NC Peer Warmline. Middle School counselors support students in crisis.',
             needs: ['social'],
           },
           { service: 'School psychologist', code: 'NS', detail: 'None named.', needs: ['social'] },
@@ -313,18 +313,18 @@ export const cannon: LearningSupportProgram = {
       {
         code: 'REQUIRED',
         title: 'A recent psychoeducational evaluation',
-        text: 'The evaluation must be from “a recent (last 3 years)” period and done “by a licensed clinical psychologist,” with “comprehensive cognitive and academic assessment.”',
+        text: 'The evaluation must be recent (last 3 years) and done by a licensed clinical psychologist. It must include a comprehensive cognitive and academic assessment.',
         muted: 'The school does not test in-house or name providers.',
       },
       {
         code: 'IH',
         title: 'Classroom identification, JK–2',
-        text: 'The Learning Specialist “collaborates closely with teachers to assess student needs, differentiate instruction, and implement targeted strategies within the classroom.”',
+        text: 'The Learning Specialist works closely with teachers to assess student needs, adjust teaching to each student and use targeted strategies in the classroom.',
       },
       {
         code: 'IH',
         title: 'College Board and ACT accommodations',
-        text: 'For juniors and seniors, “additional guidance is offered to help navigate the process of requesting testing accommodations from the College Board and ACT,” once a Learning Plan has been in place for at least four months.',
+        text: 'Juniors and seniors get extra guidance on requesting testing accommodations from the College Board and ACT, once a Learning Plan has been in place for at least four months.',
       },
     ],
     sources: [POLICY, LSP],

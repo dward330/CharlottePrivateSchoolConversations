@@ -62,7 +62,7 @@ export const davidsonDay: LearningSupportProgram = {
   colors: { brand: '#062042', gold: '#C41A3B' },
   lead: {
     strong:
-      'Davidson Day’s Learning Enrichment Center “provides personalized, one-on-one instruction that supports students ages two through grade 12,” with tutoring, academic coaching, social skills groups, and speech and occupational therapy on campus.',
+      'Davidson Day’s Learning Enrichment Center teaches students one-on-one, from age two through grade 12, with lessons shaped to each child. On campus it offers tutoring, academic coaching, social skills groups, and speech and occupational therapy.',
     muted: 'Services are billed. The school publishes its summer rates, not its school-year rates.',
   },
   stats: [
@@ -76,12 +76,12 @@ export const davidsonDay: LearningSupportProgram = {
     headline:
       'The Learning Enrichment Center is open to students at every grade, by request. The school publishes no eligibility criteria and does not mention 504 plans or IEPs.',
     eligible:
-      'Each LEC service is “available to students at all grade levels,” and the center supports “students ages two through grade 12.” Families “submit our request form,” and the Director of Learning Services “will then call you to discuss the kind of academic support your child needs.” The 2026-2027 request form asks for no diagnosis. The form also asks for no evaluation or other documentation.',
+      'Each LEC service is open to students at all grade levels, and the center supports students from age two through grade 12. Families submit a request form. The Director of Learning Services then calls to talk about the kind of academic support your child needs. The 2026-2027 request form asks for no diagnosis. The form also asks for no evaluation or other documentation.',
     plan:
       'The school’s pages do not mention 504 plans, IEPs or accommodations, and the LEC request form does not ask about them.',
     scope:
-      'The school’s pages do not say what the LEC does not provide. The one stated limit is on coaching: “Academic Coaching is more than ‘homework help’,” and “Students will likely have homework remaining after sessions.”',
-    note: 'Admission asks for “current transcripts and teacher recommendations,” and the school says it “does not discriminate on the basis of” disability, among other categories.',
+      'The school’s pages do not say what the LEC does not provide. The one limit it gives is on coaching. The school says Academic Coaching is more than homework help, and students will likely still have homework left after sessions.',
+    note: 'Admission asks for current transcripts and teacher recommendations. The school says it does not discriminate on the basis of disability, among other categories.',
     sources: [LEC, FORM, ADMISSION],
   },
 
@@ -91,31 +91,31 @@ export const davidsonDay: LearningSupportProgram = {
     verdicts: {
       read: {
         head: 'One-on-one tutoring for reading, plus a Lower School literacy coach and reading specialist. No reading method is named.',
-        body: 'LEC tutoring can “address specific academic difficulties (reading fluency and comprehension or math skills).” Ask which reading approach the specialists use.',
+        body: 'LEC tutoring can help with specific academic difficulties (reading fluency and comprehension or math skills). Ask which reading approach the specialists use.',
       },
       attn: {
         head: 'One-on-one academic coaching for executive function (planning, organizing and focus skills), at every grade.',
-        body: 'Coaching helps students “develop organizational and time management skills, learning techniques, and self-advocacy,” and every Middle School student takes a study skills course each year.',
+        body: 'Coaching helps students build organization and time management skills, learning techniques and self-advocacy, and every Middle School student takes a study skills course each year.',
       },
       math: {
         head: 'One-on-one math tutoring, by request.',
-        body: 'LEC instructors give “review or remedial instruction” in subjects including Math, and tutoring “is often done during the school day, often during a study hall period.”',
+        body: 'LEC instructors review or reteach material in subjects including Math. Tutoring often takes place during the school day, often in a study hall period.',
       },
       speech: {
         head: 'On campus during the school day, through a contracted provider.',
-        body: '“Davidson Day School has a contract with Speech Techniques to provide speech-language services on campus during the school day,” with sessions “typically lasting 30-minutes.”',
+        body: 'Speech Techniques provides speech-language services on campus during the school day, under a contract with the school. Sessions typically last 30 minutes.',
       },
       motor: {
         head: 'Occupational therapy on campus through a contracted provider. No physical therapy is listed.',
-        body: 'Integrative Wellness provides OT “on campus during the school day as an additional service,” for “handwriting, visual-motor integration, sensory processing, social skills, and other fine motor skills.”',
+        body: 'Integrative Wellness provides OT on campus during the school day as an additional service. It covers handwriting, visual-motor integration, sensory processing, social skills and other fine motor skills.',
       },
       social: {
         head: 'Social skills groups led by an occupational therapist, and two school counselors.',
-        body: 'Groups of “3-4 students, grouped by age and goal areas” meet weekly for 30 minutes. The directory lists a Lower School Counselor and a Middle and Upper School Counselor.',
+        body: 'Groups of 3-4 students, matched by age and goals, meet weekly for 30 minutes. The school also has a Lower School Counselor and a Middle and Upper School Counselor.',
       },
       gifted: {
         head: 'Upper School courses for ready Middle Schoolers, and an enrichment option in the LEC. No formal gifted program.',
-        body: 'Middle Schoolers “ready to learn at the next level” can take world language and mathematics in the Upper School, and the LEC request form offers “Personalized Exploration (Enrichment) focused on student\'s passions and curiosities.”',
+        body: 'Middle Schoolers who are ready for the next level can take world language and mathematics in the Upper School. The LEC request form also offers Personalized Exploration (Enrichment), built around a student’s passions and curiosities.',
       },
     },
     groups: [
@@ -131,43 +131,43 @@ export const davidsonDay: LearningSupportProgram = {
           {
             service: 'Reading intervention',
             code: 'IH_FEE',
-            detail: 'One-on-one tutoring can “address specific academic difficulties (reading fluency and comprehension or math skills).” No method (e.g., Orton-Gillingham, structured literacy) is named.',
+            detail: 'One-on-one tutoring can help with specific academic difficulties (reading fluency and comprehension or math skills). No method (e.g., Orton-Gillingham, structured literacy) is named.',
             needs: ['read'],
           },
           {
             service: 'Math intervention',
             code: 'IH_FEE',
-            detail: 'One-on-one tutoring in “math skills,” as part of LEC tutoring.',
+            detail: 'One-on-one tutoring in math skills, as part of LEC tutoring.',
             needs: ['math'],
           },
           {
             service: '1:1 / small-group instruction',
             code: 'IH_FEE',
-            detail: 'LEC instructors “meet with students in a one-on-one setting for one or more sessions per week.” The only small groups are the social skills groups, of “3-4 students.”',
+            detail: 'LEC instructors meet with students one-on-one for one or more sessions per week. The only small groups are the social skills groups, of 3-4 students.',
             needs: ['read', 'attn', 'math'],
           },
           {
             service: 'Subject tutoring',
             code: 'IH_FEE',
-            detail: 'Sessions provide “review or remedial instruction in a specific subject area (Language Arts, Math, Science, Social Studies, and/or Foreign Language),” often “during a study hall period.”',
+            detail: 'Sessions review or reteach a specific subject (Language Arts, Math, Science, Social Studies and/or Foreign Language), often during a study hall period.',
             needs: ['read', 'math'],
           },
           {
             service: 'Executive-function coaching',
             code: 'IH_FEE',
-            detail: 'Academic coaching builds “organizational and time management skills, learning techniques, and self-advocacy.” It “is more than ‘homework help’.”',
+            detail: 'Academic coaching builds organization and time management skills, learning techniques and self-advocacy. The school says it is more than homework help.',
             needs: ['attn'],
           },
           {
             service: 'Learning-support class',
             code: 'IH',
-            detail: 'No learning-support class is described, but “every Middle School student takes a study skills course each year.”',
+            detail: 'No learning-support class is described, but every Middle School student takes a study skills course each year.',
             needs: ['attn'],
           },
           {
             service: 'Accommodations & learning plan',
             code: 'NS',
-            detail: 'Not described. The LEC’s learning specialists “will have direct contact with the classroom teacher,” and families get a weekly email.',
+            detail: 'Not described. The LEC’s learning specialists are in direct contact with the classroom teacher, and families get a weekly email.',
             needs: ['read', 'attn', 'math', 'speech', 'motor'],
           },
           {
@@ -191,13 +191,13 @@ export const davidsonDay: LearningSupportProgram = {
           {
             service: 'Eligibility documentation',
             code: 'NS',
-            detail: 'None asked. The LEC request form asks for grade, services, goals and frequency; admission asks for “current transcripts and teacher recommendations.”',
+            detail: 'None asked. The LEC request form asks for grade, services, goals and frequency; admission asks for current transcripts and teacher recommendations.',
             needs: ['read', 'attn', 'math', 'speech', 'motor', 'social'],
           },
           {
             service: 'Summer tutoring & therapy',
             code: 'IH_FEE',
-            detail: 'June 1 to July 30, 2026: tutoring $47 for 30 minutes, $63 for 40 and $78 for 50; occupational therapy $160 for a 60-minute session; speech therapy $80 for a 30-minute session, all “billed directly to your Patriot Account.”',
+            detail: 'June 1 to July 30, 2026: tutoring $47 for 30 minutes, $63 for 40 and $78 for 50; occupational therapy $160 for a 60-minute session; speech therapy $80 for a 30-minute session, all billed directly to your Patriot Account.',
             needs: ['read', 'attn', 'math', 'speech', 'motor'],
           },
         ],
@@ -208,13 +208,13 @@ export const davidsonDay: LearningSupportProgram = {
           {
             service: 'Speech-language therapy',
             code: 'IH_FEE',
-            detail: 'Through a contract with Speech Techniques, “on campus during the school day,” one-on-one, with sessions “typically lasting 30-minutes.”',
+            detail: 'Through a contract with Speech Techniques, on campus during the school day. Sessions are one-on-one and typically last 30 minutes.',
             needs: ['speech'],
           },
           {
             service: 'Occupational therapy',
             code: 'IH_FEE',
-            detail: 'Through a contract with Integrative Wellness, “on campus during the school day as an additional service,” one-on-one.',
+            detail: 'Through a contract with Integrative Wellness, on campus during the school day, one-on-one, as an additional service.',
             needs: ['motor'],
           },
           { service: 'Physical therapy', code: 'NS', detail: 'Not listed by the school.', needs: ['motor'] },
@@ -255,13 +255,13 @@ export const davidsonDay: LearningSupportProgram = {
           {
             service: 'Counseling & emotional support',
             code: 'IH',
-            detail: 'The directory lists a Lower School Counselor and a Middle and Upper School Counselor; “Social-emotional learning is a cornerstone of the Davidson Day Lower School experience.”',
+            detail: 'The school has a Lower School Counselor and a Middle and Upper School Counselor. It calls social-emotional learning (handling feelings and friendships) a cornerstone of the Lower School experience.',
             needs: ['social'],
           },
           {
             service: 'Social skills groups',
             code: 'IH_FEE',
-            detail: 'Groups are “led and directed by an occupational therapist,” for “3-4 students, grouped by age and goal areas,” meeting weekly for 30 minutes.',
+            detail: 'An occupational therapist leads the groups. Each has 3-4 students, matched by age and goals, and meets weekly for 30 minutes.',
             needs: ['social'],
           },
           {
@@ -288,7 +288,7 @@ export const davidsonDay: LearningSupportProgram = {
       'Speech and occupational therapy are on campus during the school day through contracted providers, as billed LEC services. Physical therapy is not listed.',
     items: [
       { name: 'Speech-language', code: 'IH_FEE', detail: 'Speech Techniques, on campus; sessions typically 30 minutes. Summer 2026: $80 a session.' },
-      { name: 'Occupational', code: 'IH_FEE', detail: 'Integrative Wellness, on campus, “an additional service.” Summer 2026: $160 for a 60-minute session.' },
+      { name: 'Occupational', code: 'IH_FEE', detail: 'Integrative Wellness, on campus, as an additional service. Summer 2026: $160 for a 60-minute session.' },
       { name: 'Physical', code: 'NS' },
     ],
     people: [
@@ -306,7 +306,7 @@ export const davidsonDay: LearningSupportProgram = {
       {
         code: 'IH',
         title: 'Request and intake call',
-        text: 'Families “submit our request form,” and the Director of Learning Services “will then call you to discuss the kind of academic support your child needs and what type of tutoring services are available.”',
+        text: 'Families submit a request form. The Director of Learning Services then calls to talk about the kind of academic support your child needs and what types of tutoring are available.',
         muted: 'The 2026-2027 request form asks for no diagnosis, evaluation or other documentation.',
       },
       {

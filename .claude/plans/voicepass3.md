@@ -1,0 +1,75 @@
+---
+name: voicepass3
+title: Speak with the school, batch 3 of 5 — The Arts and Sports
+status: not-implemented
+phases: 2
+created: 2026-12-24
+branch: feat/voicepass3
+prs: []
+---
+
+# Speak with the school, batch 3 of 5 — The Arts and Sports
+
+**Read [`voicepass.md`](voicepass.md) first.** Its Context, Decisions, Steps, Verification and
+Risks are the method for this batch. Wherever it says batch 1, use batch 3. This file holds only
+what differs.
+
+## Goal
+
+Apply this batch's 204 approved rewrites (187 passages, 8,400 words) so these pages speak with the
+school instead of quoting scraps of it, in English and then in nine languages.
+
+**Run it after batch 2 has merged**, from an up-to-date `main`.
+
+## Approvals needed
+
+None. The user approved the set on 2026-12-24 and reviews this batch's English before translation.
+
+## Out of scope
+
+As in `voicepass.md`.
+
+## Steps
+
+### Phase 1 — English
+
+`voicepass.md` steps 1–6 with `--batch 3`. Expect `204 changes in 187 passages; 187 placed`.
+97 rows carry `flags`, the most of any batch: these pages separate what a school claims, what a
+source confirms, and what was only nominated. The review file is `review-batch3.md`.
+
+**→ STOP for the user's review.**
+
+### Phase 2 — Every other locale
+
+`voicepass.md` Phase 2, for the `the-arts`, `sports`, `metric-values` and `course-offerings`
+overlays.
+
+## Notes for this batch
+
+- **Claims must stay claims.** "The school says it has won five NCTC state championships" (V3776) is
+  right; "has won" is not. Finalist, nominee and winner never swap (V3887).
+- **Two passages are shared with Course Offerings** (V4494, V4504, Charlotte Prep). `apply.mjs`
+  changes both places, so `course-offerings` needs translating too.
+- **V3056, V3814 and V3826 change headlines or labels.** Look at each on the page.
+- **Titles containing "Verdict" are not touched.** A rename there needs a link alias.
+- **Student names:** athletes only, and only for athletics. No rewrite adds a name.
+
+## Files touched
+
+`src/data/artsPrograms/*.ts`, `src/data/sportsPrograms/*.ts`, `src/data/courseOfferings.ts` (two
+strings), `src/data/metricValues.ts`, their overlays and work files, the review file, this plan,
+`INDEX.md`.
+
+## Verification
+
+As in `voicepass.md`, plus:
+
+- [ ] Phase 1: `check:cup`, `check:sportsmatrix`, `check:matrices`, `check:collegeurls`
+- [ ] Phase 1: `plain_review.mjs --dir src/data/artsPrograms --arts-markers` and
+      `--dir src/data/sportsPrograms --sports-markers`; only guard (d) is expected, and (h), (n)
+      and (p) are read line by line
+- [ ] Browser: Cannon and Charlotte Country Day, The Arts and Sports, every card open
+
+## Open questions
+
+- Kept lines — **default:** none.
