@@ -546,3 +546,52 @@ Only after the user confirms the English.
 - None blocking. The user's two decisions of 2026-12-23 are recorded above.
 - The ImaginOn gloss ("the nearby library") — **default:** keep it only if a school page says what
   ImaginOn is; otherwise use the fallback wording in Step 4.
+
+## Implementation notes
+
+**Phase 1 built 2026-12-23/24** (UTC midnight passed during the build), in the window that
+wrote the plan. Differences from the plan:
+
+- **A new source, BEYOND** (`/academics/beyondclassroom`). The Step 2 re-read searched the site
+  for "ImaginOn" and found it. It calls ImaginOn "the ImaginOn library", which settles the plan's
+  open question: the gloss stays. It also says "nearly 200,000" steps where At a Glance says
+  "200,000+". That difference is too small to matter to a parent, so At a Glance's figure prints
+  and a `verify` note records the other. BEYOND joins Students & Campus's `sources` and the
+  record's Sources table (*Stated two ways* 5a).
+- **The ImaginOn cell wording** is "Steps walked to and from the ImaginOn library each year, from
+  the At a Glance page." (plan: "…ImaginOn, the nearby library, each year.").
+- **The endowed-funds note was rewritten** to keep each sentence under the hook's 30 words. The
+  plan's single sentence was 33 words. After review finding #5 it reads: "The school’s Ways to
+  Give page names four funds. Two are … The other two are …".
+- **`newContent.ts` `addedOn` is `2026-12-24`**, the UTC date at build time. Set it to the real
+  UTC merge day before merging.
+- **Manifest:** the ingest reordered `schools.json` (it moved Cannon's Admissions entry and
+  dropped the trailing newline), as in `addschoolglanceprep`. It was rebuilt in HEAD's order with
+  only Trinity's two new entries. The other schools' notes, which changed only their rebuild date,
+  were restored.
+- **`check:metrics` exits 1, as on `main`.** A worktree run of `main` gives the same findings,
+  plus one local gitignored PNG the worktree lacks. None involves School at a Glance.
+- **Coverage floor:** Trinity 9/13 → 10/13 areas (measured on `main` in a worktree, because the
+  ingest had already run). It stays under "Excluded from the floor", and the bar did not move.
+- **Dependents:** the plan's four pairs, plus Admissions (review finding #2: Fé Patriciu, Chief
+  Enrollment Officer, both ways). So the header comment, the README rule and the schema sentence
+  say five groups. The re-grep found no other restatement. The Clubs card mentions "the ImaginOn
+  library" with no step count, and the summer catalog's Sherrill is a camp coach.
+- **Browser check** (installed Chrome, headless, from `vite preview`, every card open, 1280
+  light, 1280 dark, 390):
+  - Welcome Video (y 432) → School at a Glance (y 1138) → Latest News (y 4533). Both contents
+    lists put the area in the top group with its NEW flag.
+  - Tiles `419`, `20:1`, `1,060`, `2000`, each with its small print.
+  - Five cards, two-up when closed (473 px), with History full width (966 px); one column at 390.
+  - NOT STATED cells 4 / 2 / 0 / 0 / 0, with the legend on the first two cards only. The DOM
+    count reads 5 / 3, because the legend holds one sample chip.
+  - Scroll captions "8 entries" and "7 entries".
+  - Every `href` right, with 1997 linking MAGAZINE.
+  - Every listed figure renders as written. No `verify` text and no debt word on the page.
+  - 0 overflow. `#school-at-a-glance/history` lands at the top of the viewport and opens.
+- **Open for the user: dark-mode contrast.** The year chips, drawn from `gold` `#006f51`, measure
+  **4.03:1** in dark mode, against 4.82 (Covenant Day) to 9.03 (Charlotte Latin) for the other
+  schools measured. Light mode is 10.05:1. The plan says to ask before changing a school's color,
+  so the color is unchanged.
+- **`audit:mobile`** widened to a full sweep by itself (`newContent.ts` has no scope rule): no
+  broken card and no page overflow at any width. None of Trinity's Glance cards scrolls sideways.

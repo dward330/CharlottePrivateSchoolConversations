@@ -1451,12 +1451,12 @@ For Charlotte Prep, the area's first K–8 school, no other area restates its fi
 Endowment is `None` from its Form 990 for the year ending June 30, 2026. Its History shows only
 the 2025 opening of the new Lower School building, never the 2023 loss of the old one (user,
 2026-12-23).
-For Trinity Episcopal, the second K–8 school and the last roster school, four groups:
+For Trinity Episcopal, the second K–8 school and the last roster school, five groups:
 High School Placement's 1,060 graduates of the Classes of 2004–2026 and first class of 2004,
 Student Clubs' Honor Code (2003), Faith & Spiritual Life's mission quote and Head Chaplain,
-and Financial Aid & Tuition's 419 enrollment, operating budget and Mayor Vi Lyles Endowed
-Scholarship. Its Endowment cell is the school's own "More than $25 million" (February 2026)
-over its Form 990's earlier Schedule D figure.
+Financial Aid & Tuition's 419 enrollment, operating budget and Mayor Vi Lyles Endowed
+Scholarship, and Admissions' Chief Enrollment Officer. Its Endowment cell is the school's own
+"More than $25 million" (February 2026) over its Form 990's earlier Schedule D figure.
 **No debt figure, ever** (user, 2026-12-16): no total debt, loan, bond, refinancing,
 interest rate or 990 liabilities, for any school, as it may read more negatively than
 intended. A `verify` note records it was left out. Net assets stay.

@@ -32,13 +32,14 @@
 // school is coed); the 990's total liabilities (user, 2026-12-16, no-debt rule),
 // revenue and expenses; the earlier heads of school the 990 alone names.
 //
-// Five facts here are also printed by other areas, and must match them (each
+// Facts here are also printed by five other areas, and must match them (each
 // pair is registered in scripts/data_dependents.json): High School Placement's
 // 1,060 graduates of the Classes of 2004–2026 and its first class of 2004;
 // Student Clubs' Honor Code, adopted 2003; Faith & Spiritual Life's mission
 // quote and Head Chaplain; Financial Aid & Tuition's 419 enrollment, its $11.09M
 // operating budget tile (the profile's "$11.09 million", printed here as written)
-// and the Mayor Vi Lyles Endowed Scholarship.
+// and the Mayor Vi Lyles Endowed Scholarship; and Admissions' Fé Patriciu,
+// Chief Enrollment Officer, the same title the Senior Leadership Team entry gives.
 //
 // `colors` are the school's own primary #002d56 and its stylesheet's labeled
 // secondary #006f51, from source-material/branding/trinity-episcopal/ (the badge
@@ -173,7 +174,7 @@ export const trinityEpiscopal: SchoolGlanceProgram = {
         icon: 'refresh',
         title: 'Re-enrollment rate',
         status: 'notStated',
-        text: 'The school said in February 2026 that attrition “has been cut nearly in half over the past 3 years,” but gives no rate.',
+        text: 'The school said in February 2026 that the share of students leaving “has been cut nearly in half over the past 3 years,” but gives no rate.',
       },
       {
         icon: 'users',
@@ -196,6 +197,7 @@ export const trinityEpiscopal: SchoolGlanceProgram = {
     verify: [
       'Alumni: GLANCE and the profile give 1,060 (Classes of 2004-2026); the Alumni page says “nearly 1,100”. The specific figure on two pages is printed.',
       'Lifers: the commencement article and The Voice Fall 2026 say “one of 30 Trinity “lifers””; the news board’s summary line says 31.',
+      'No live page defines “lifer”: The Voice marks lifers with a dagger and gives no definition. The High School Placement code comment’s “students enrolled since Kindergarten” is from an older source, so no definition is printed.',
       'Steps: GLANCE says “200,000+”; Beyond the Classroom says “nearly 200,000” and calls it “the ImaginOn library”. GLANCE is printed.',
       'The 22:2 and 24:2 ratios look like two teachers in a class of 22 or 24, but no page says so, so no class size is derived.',
       'Campus size and enrollment by division: not on At a Glance, the profile, the Lower and Middle School pages or the Admissions pages.',
@@ -235,7 +237,7 @@ export const trinityEpiscopal: SchoolGlanceProgram = {
         icon: 'cap',
         title: 'Staff pursuing advanced degrees',
         value: '7',
-        text: 'Paid for by the Trinity Fund in 2025–26, from the school’s Impact Report.',
+        text: 'Supported by the Trinity Fund in 2025–26, from the school’s Impact Report.',
       },
       {
         icon: 'clock',
@@ -397,7 +399,7 @@ export const trinityEpiscopal: SchoolGlanceProgram = {
     ],
     note: {
       strong: 'Named endowed funds.',
-      text: 'The school’s Ways to Give page names four: The Trinity Endowment and the Faculty and Staff Compensation and Benefits Endowment. The others are the Mayor Vi Lyles Endowed Scholarship and the Tom Franz Outstanding Teaching and Service Endowment.',
+      text: 'The school’s Ways to Give page names four funds. Two are The Trinity Endowment and the Faculty and Staff Compensation and Benefits Endowment. The other two are the Mayor Vi Lyles Endowed Scholarship and the Tom Franz Outstanding Teaching and Service Endowment.',
     },
     sources: [STATE, TAX, PROFILE, FUND, IMPACT, TRUE_NORTH, GIVING_DAY, WAYS],
     verify: [
@@ -421,7 +423,7 @@ export const trinityEpiscopal: SchoolGlanceProgram = {
             chip: { year: '1997' },
             title: 'Founding families seek a site',
             href: MAGAZINE.url,
-            text: 'Families hoping to open an Episcopal school ask the city to buy the land at 9th and McDowell Streets. Ted Rast is the founding chair of the Board of Trustees.',
+            text: 'Families hoping to open an Episcopal school ask the city to sell them the land at 9th and McDowell Streets. Ted Rast is the founding chair of the Board of Trustees.',
           },
           {
             chip: { year: '2000' },

@@ -249,11 +249,12 @@ on the first card; that changed at the English review.)
   440 over the Admissions page's "around 400" (user, 2026-12-23). Its History shows only the 2025
   opening of the new Lower School building and never the 2023 loss of the old one, and no line
   says "rebuild" (user, 2026-12-23).
-  For Trinity Episcopal there are four groups. High School Placement prints the 1,060 graduates
+  For Trinity Episcopal there are five groups. High School Placement prints the 1,060 graduates
   of the Classes of 2004–2026 and the first class of 2004. Student Clubs prints the Honor Code,
   adopted 2003. Faith & Spiritual Life prints the mission, quoted whole, and the Head Chaplain.
   Financial Aid & Tuition prints the 419 enrollment, the operating budget (its `$11.09M` tile;
   this area prints the profile's "$11.09 million") and the Mayor Vi Lyles Endowed Scholarship.
+  Admissions names Fé Patriciu, Chief Enrollment Officer, as the Senior Leadership Team entry does.
   Its Endowment cell is the school's own "More than $25 million" (February 2026), over its Form
   990's earlier Schedule D figure. Its 1997 History entry comes from the school's own Spring 2025
   magazine article, linked from its news (user, 2026-12-23).
