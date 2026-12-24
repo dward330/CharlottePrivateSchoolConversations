@@ -13,8 +13,10 @@ same day (plan `addschoolglancecannon`), likewise, Davidson Day School the same 
 `addschoolglancecm`), likewise, Covenant Day School the same day (plan
 `addschoolglancecovenant`), likewise, Hickory Grove Christian School on 2026-12-23 (plan
 `addschoolglancehg`), with four cards: it publishes no finances, Gaston Day School the same
-day (plan `addschoolglancegds`), with no new shape, and Charlotte Preparatory School the same day
-(plan `addschoolglanceprep`), the area's first K–8 school, with no new shape.
+day (plan `addschoolglancegds`), with no new shape, Charlotte Preparatory School the same day
+(plan `addschoolglanceprep`), the area's first K–8 school, with no new shape, and Trinity
+Episcopal School on 2026-12-24 (plan `addschoolglancetrinity`), the second K–8 school and the
+last roster school, with no new shape. Every roster school now holds the area.
 
 The area answers a parent's first questions about a school: how big it is, how big a
 class is, who teaches, how many families come back, who accredits and runs it, how it is
@@ -247,6 +249,14 @@ on the first card; that changed at the English review.)
   440 over the Admissions page's "around 400" (user, 2026-12-23). Its History shows only the 2025
   opening of the new Lower School building and never the 2023 loss of the old one, and no line
   says "rebuild" (user, 2026-12-23).
+  For Trinity Episcopal there are four groups. High School Placement prints the 1,060 graduates
+  of the Classes of 2004–2026 and the first class of 2004. Student Clubs prints the Honor Code,
+  adopted 2003. Faith & Spiritual Life prints the mission, quoted whole, and the Head Chaplain.
+  Financial Aid & Tuition prints the 419 enrollment, the operating budget (its `$11.09M` tile;
+  this area prints the profile's "$11.09 million") and the Mayor Vi Lyles Endowed Scholarship.
+  Its Endowment cell is the school's own "More than $25 million" (February 2026), over its Form
+  990's earlier Schedule D figure. Its 1997 History entry comes from the school's own Spring 2025
+  magazine article, linked from its news (user, 2026-12-23).
 - **Check the school's other cards first.** A fact another area also states (an opening
   year, a campus figure) must agree with it or stay out of this area; the conflict goes
   under *Stated two ways* in the research record.
