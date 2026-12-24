@@ -1,7 +1,7 @@
 ---
 name: voicepass5
 title: Speak with the school, batch 5 of 5 — Clubs, Admissions, Courses, the smaller areas and footer lines
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-24
 branch: feat/voicepass5
@@ -138,3 +138,29 @@ Pass 2, fixed: (1) "its team" in the Mock Trial line could mean the Program's ow
 - **Covenant Day's guide:** "Wechsler" and "WPPSI" replace two spellings in its labels too, so those strings need new
   stamps although their translations barely move.
 - The four footer labels `src/lib/labels.ts` now matches need no overlay work.
+
+### Phase 2 (2026-12-24)
+
+- **Approval:** the user approved the English as it stood.
+- **Work:** 290 distinct strings per locale (92 Student Clubs, 64 Admissions, 41 Course Offerings, 20 School at a Glance,
+  3 Global Exposure, 2 Transportation, 68 Compare), equal in all nine, plus the six catalog keys in all nine catalogs. Each
+  was revised from its approved predecessor by one translator per locale and applied centrally by stamp. No untouched
+  translation changed, and each catalog's diff is exactly six lines.
+- **Central fixes:** terms put back to the word each area already uses (it, bn, te, fr), es "sits atop", and hi and te "by
+  graduation". They and the soft spots are in `src/data/overlays/NOTES.md`.
+- **Checks:** `npm run build` green (so `check:live` is back to 0); `check:fr`, `bidi`, `fa`, `hi`, `script`, `dates`, `money`,
+  `currency`, `moneytext`, and `check_figures.py` and `check:sepdrift` per locale pass; `check:digits` 2 to review, both kept
+  (`NOTES.md`); `i18n:leaks` lists nothing from this batch. `check_work_integrity.mjs` was replaced by a scripted
+  comparison, as in batches 1–4.
+- **Browser:** every changed line was found in es, hi and fa on all 13 school pages, in Compare (68 of 68) and on the printable
+  admissions checklists of Covenant Day and Providence Day, and in fa and ar at 390px on Charlotte Latin, Charlotte Prep and
+  Trinity. The three reworded footer lines show translated in es, hi and fa at Davidson Day, Providence Day and Charlotte
+  Prep. No English left, no overflow, no script error. The four audits ran over every page:
+  `audit:mobile`, `audit:rtlpunct` and `audit:daterender` pass. `audit:moneyrender` exits 1 on one item only, a live Charlotte
+  Catholic Latest News story with "$1,000" in its headline and preview. News is never localized, and that audit, unlike the
+  date audit, does not skip the section. Nothing from this batch.
+- **English left as it was, for a later pass:** `8cc5ded2` (Gaston Day) lists penalties as if they were violations;
+  `8e912986` (Charlotte Christian) says "not a form-fill" just before "Print the form"; `b627b284` (Trinity) "competition at
+  other schools"; `b8237596` (Country Day) "the number as 100+" could mean employers or industries; `724379d9` (Davidson
+  Day) "it" has no clear referent; `c71ec56d` "Seventh and 8th"; `2e84508e` "two weeks" and `1c8b1ddc` "thirteen days"
+  describe the same gap.
