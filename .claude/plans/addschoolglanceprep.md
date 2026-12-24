@@ -1,11 +1,11 @@
 ---
 name: addschoolglanceprep
 title: Add Charlotte Preparatory School to School at a Glance (four tiles, five cards), the area's first K–8 school, English first
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-23
 branch: feat/addschoolglanceprep
-prs: []
+prs: [631]
 ---
 
 # Add Charlotte Preparatory School to School at a Glance
