@@ -3878,7 +3878,7 @@ export const cannon: SummerProgram = {
     ],
     aside: {
       title: 'Registration opened February 15 at 8:00 p.m.',
-      text: 'A **50% deposit** secures a spot, with the balance due May 15, 2026. Deposits are fully refunded before May 15; **on or after that date there are no refunds at all.** The school says plainly that "some popular camps fill very shortly after registration opens."',
+      text: 'A **50% deposit** secures a spot, with the balance due May 15, 2026. Deposits are fully refunded before May 15; **on or after that date there are no refunds at all.** The school says some popular camps fill very shortly after registration opens.',
     },
     flags: [
       {

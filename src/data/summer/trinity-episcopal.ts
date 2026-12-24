@@ -43,7 +43,7 @@ export const trinityEpiscopal: SummerProgram = {
     headline:
       'The 2026 season: 83 camp sessions across six weeks for rising K–8, from a $225 half-day craft camp to a $785 three-week academic session. Camps are open to any child in the community, not only Trinity families.',
     subhead:
-      'The 2026 camps ran 15 June to 24 July 2026 on the uptown campus, and two of the six weeks were four-day weeks. Registration for 2027 opens in January: "Check back in January 2027 for Camp Registration!" Half days are 9 a.m.–12 p.m. or 1–4 p.m., and full days 9 a.m.–4 p.m. Drop-off starts at 8:45 a.m., or 12:45 p.m. for an afternoon half-day camp.',
+      'The 2026 camps ran 15 June to 24 July 2026 on the uptown campus, and two of the six weeks were four-day weeks. The school says to check back in January 2027 for 2027 camp registration. Half days are 9 a.m.–12 p.m. or 1–4 p.m., and full days 9 a.m.–4 p.m. Drop-off starts at 8:45 a.m., or 12:45 p.m. for an afternoon half-day camp.',
     // No intro (user, 2026-09-16). It explained a sampling that no longer
     // exists (the catalog lists every priced row since plan trinitycamps) and
     // restated slate statistics the headline and the catalog already give.

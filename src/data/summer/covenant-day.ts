@@ -26,7 +26,7 @@ export const covenantDay: SummerProgram = {
     headline:
       '19 camps named for summer 2026 across eight weeks, June 1 – July 31 — anchored by Camp Lion and Cub Camp, the traditional day camps that bundle care free.',
     subhead:
-      'Registration runs on the CampBrain portal with early-bird discounts through February 27. The school markets "29 camps"; 19 are enumerable on the public page.',
+      'Registration runs on the CampBrain portal with early-bird discounts through February 27. The school says it offers 29 camps, and its public page names 19 of them.',
     intro:
       'All 19 publicly named camps are listed. **Current per-camp prices and hours are portal-gated**. So the prices below are estimates, from the third-party current range ($170–$325/week) and the school’s own 2018 catalog. The care add-on rates on the Cost Planner are the school’s own current figures.',
     categoryFilters: [

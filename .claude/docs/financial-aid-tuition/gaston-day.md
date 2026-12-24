@@ -1,5 +1,5 @@
 # Gaston Day School — Financial Aid & Tuition
-> Distilled from 1 source document(s) in `source-material/financial-aid-tuition/gaston-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-22.
+> Distilled from 1 source document(s) in `source-material/financial-aid-tuition/gaston-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-24.
 **Documents:** Schedule and Aid Programs 2026
 
 
@@ -177,6 +177,10 @@ Opened 2026-11-22 (curl, HTTP 200; pdftotext, and the rendered first-grade page 
  schedules are posted. 2024-2025 totals: half day $8,360; full day $10,365; Kindergarten $18,255;
  First - Fourth $18,565; Fifth - Eighth $20,400; Ninth - Twelfth $21,325.
 - Derived runs at 2026-27 rates: PK-12 $295,280; grades 5-12 $182,440; grades 9-12 $93,240.
+
+### Re-verification 2026-12-24 (plan voicepass4, implement)
+
+https://www.gastonday.org/cost-and-financial-aid/ (HTTP 200) still says "The financial aid deadline is rolling, but funds may become limited or unavailable towards the beginning of the new school year (August)." The app said the money "runs out by August"; it now says it may.
 
 
 ---

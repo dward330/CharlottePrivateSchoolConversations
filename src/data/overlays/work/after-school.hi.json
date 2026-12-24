@@ -5,12 +5,12 @@
   "note": "Translate each `text` into `t`. Leave `of` and `at` untouched — they are how the overlay is rebuilt and drift-checked.",
   "strings": [
     {
-      "text": "Two programs cover TK through grade 8 until 6:00 p.m. — Extended Day for Lower School, which the school calls “an enriching experience”, and the drop-in Clubhouse for Middle School.",
-      "of": "ff2e36e7",
+      "text": "Two programs cover TK through grade 8 until 6:00 p.m. Lower School has Extended Day, which the school describes as an enriching experience, and Middle School has the drop-in Clubhouse.",
+      "of": "34d51dcd",
       "at": [
         "providence-day:coverage.headline"
       ],
-      "t": "दो कार्यक्रम TK से कक्षा 8 तक 6:00 p.m. तक कवरेज देते हैं — Lower School के लिए Extended Day, जिसे स्कूल “an enriching experience” कहता है, और Middle School के लिए drop-in Clubhouse।"
+      "t": "दो कार्यक्रम TK से कक्षा 8 तक के बच्चों को 6:00 p.m. तक कवरेज देते हैं। Lower School के लिए Extended Day है, जिसे स्कूल एक समृद्ध करने वाला अनुभव बताता है, और Middle School के लिए drop-in Clubhouse है।"
     },
     {
       "text": "Upper School has no published option after dismissal, and there is no before-school care at any division on regular days. Summer Programs carry the coverage year-round under separate registration.",
@@ -175,12 +175,12 @@
       "t": "सामान्य दिनों में कोई कार्यक्रम नहीं; 7:30–7:50 a.m. की आगमन अवधि बिना पर्यवेक्षण वाला drop-off है"
     },
     {
-      "text": "The Activity Day fee is never stated. The school says a separate fee applies on teacher workdays and holidays, but it publishes no amount. So families cannot budget for it, on exactly the days they most need coverage.",
-      "of": "aabfb0ba",
+      "text": "The school says a separate Activity Day fee applies on teacher workdays and holidays, but it does not publish the amount. Ask about it early, so you can budget for the days you most need coverage.",
+      "of": "f8dc38d3",
       "at": [
         "providence-day:coverage.flags[0].text"
       ],
-      "t": "Activity Day का शुल्क कहीं नहीं बताया गया। स्कूल कहता है कि शिक्षकों के कार्यदिवसों और छुट्टियों पर अलग शुल्क लगता है, पर वह कोई राशि प्रकाशित नहीं करता। इसलिए परिवार इसका बजट नहीं बना सकते, और वह भी ठीक उन्हीं दिनों पर, जब उन्हें कवरेज की सबसे ज़्यादा ज़रूरत होती है।"
+      "t": "स्कूल का कहना है कि शिक्षकों के कार्यदिवसों और छुट्टियों पर Activity Day का अलग शुल्क लगता है, पर वह राशि प्रकाशित नहीं करता। इसके बारे में पहले ही पूछ लें, ताकि आप उन दिनों का बजट बना सकें जब आपको कवरेज की सबसे ज़्यादा ज़रूरत होती है।"
     },
     {
       "text": "Grades 1–5 dismiss at **2:50** but the fee matrix bills them from **3:00**. The ten-minute gap is not explained on any published page.",
@@ -454,12 +454,12 @@
       "t": "शेड्यूल में बदलाव ईमेल से, महीने की 1 तारीख तक। बिल हर महीने Blackbaud Tuition Management के ज़रिये आता है। $30/घंटा की समायोजन दर स्पष्ट रूप से drop-in कीमत **नहीं** है — स्कूल Extended Day के लिए कोई drop-in नहीं देता।"
     },
     {
-      "text": "The number of billing months is never stated. The fee document publishes monthly rates but not how many months are billed, so an annual total cannot be computed exactly. The school-year figures here assume **9 months**. The school has not confirmed that number, so ask how many months it bills.",
-      "of": "7256c226",
+      "text": "The school publishes monthly rates but not how many months it bills, so we cannot work out an exact annual total. The school-year figures here assume **9 months**. The school has not confirmed that number, so ask how many months it bills.",
+      "of": "9a035b5c",
       "at": [
         "providence-day:cost.flags[0].text"
       ],
-      "t": "बिलिंग महीनों की संख्या कहीं नहीं बताई गई। शुल्क दस्तावेज़ मासिक दरें प्रकाशित करता है, पर यह नहीं कि कितने महीनों का बिल आता है, इसलिए वार्षिक कुल की सटीक गणना नहीं हो सकती। यहाँ दिए गए स्कूल-वर्ष के आँकड़े **9 महीने** मानकर चलते हैं। स्कूल ने इस संख्या की पुष्टि नहीं की है, इसलिए पूछें कि वह कितने महीनों का बिल भेजता है।"
+      "t": "स्कूल मासिक दरें प्रकाशित करता है, पर यह नहीं कि वह कितने महीनों का बिल भेजता है, इसलिए हम साल का सटीक कुल नहीं निकाल सकते। यहाँ दिए गए स्कूल-वर्ष के आँकड़े **9 महीने** मानकर चलते हैं। स्कूल ने इस संख्या की पुष्टि नहीं की है, इसलिए पूछें कि वह कितने महीनों का बिल भेजता है।"
     },
     {
       "text": "No sibling discount is published for either tuition or Extended Day. Two children in grades 1–5 at the full 3:00–6:00 tier is $940/month.",
@@ -486,12 +486,12 @@
       "t": "यहाँ वित्तीय सहायता after-school तक पहुँचती है, जो असामान्य है — ट्यूशन पृष्ठ कहता है कि सहायता \"may be available for some of these additional costs\", और इसमें Extended Day तथा Clubhouse का नाम लिया गया है। यह एक सतर्क कथन है, कोई गारंटी नहीं।"
     },
     {
-      "text": "Extended Day is a child-development program, not a waiting room — nurturing relationships, flexible scheduling and child-led choice are the school’s own framing.",
-      "of": "e7656616",
+      "text": "Extended Day is a child-development program, not a waiting room. The school says it is built on nurturing relationships, flexible scheduling and child-led choice.",
+      "of": "c7069ac2",
       "at": [
         "providence-day:dayInside.headline"
       ],
-      "t": "Extended Day एक बाल-विकास कार्यक्रम है, प्रतीक्षा कक्ष नहीं — पोषक रिश्ते, लचीला शेड्यूल और बच्चे की अपनी पसंद, यह स्कूल का ही कहा हुआ है।"
+      "t": "Extended Day एक बाल-विकास कार्यक्रम है, प्रतीक्षा कक्ष नहीं। स्कूल का कहना है कि यह स्नेह भरे रिश्तों, लचीले शेड्यूल और बच्चे की अपनी पसंद पर टिका है।"
     },
     {
       "text": "The school publishes the enrichment afternoon step by step, and it changes by division. TK and K are picked up from their classrooms. Grades 1–2 are walked to the Dining Hall, and grades 3–5 make their own way there.",
@@ -607,12 +607,12 @@
       "t": "nut-free नाश्ता और शौचालय का विराम, enrichment तक साथ ले जाना, पूरे समय पर्यवेक्षण, और छुट्टी तक साथ ले जाना"
     },
     {
-      "text": "The Clubhouse, in the school’s words",
-      "of": "fb3f4021",
+      "text": "What the Clubhouse offers",
+      "of": "d8f836eb",
       "at": [
         "providence-day:dayInside.wordsTitle"
       ],
-      "t": "Clubhouse, स्कूल के अपने शब्दों में"
+      "t": "Clubhouse में क्या-क्या मिलता है"
     },
     {
       "text": "study",
@@ -879,20 +879,20 @@
       "t": "enrichment **Extended Day में नामांकन के पीछे बंद है** — कोई भी कक्षा हमेशा मासिक Extended Day शुल्क के ऊपर जुड़ती है, और Fall 2026 का पंजीकरण 26 जुलाई को बंद हो गया, कक्षाएँ पहले आओ-पहले पाओ के आधार पर भरीं।"
     },
     {
-      "text": "No staff-to-child ratio is published for either Extended Day or Clubhouse, and Clubhouse publishes no daily structure or homework-support commitment at all.",
-      "of": "a4bc60b3",
+      "text": "The school does not publish a staff-to-child ratio for Extended Day or Clubhouse. It also does not publish a daily structure or a homework-support commitment for Clubhouse, so ask about those.",
+      "of": "344f699a",
       "at": [
         "providence-day:dayInside.flags[1].text"
       ],
-      "t": "न Extended Day के लिए और न Clubhouse के लिए स्टाफ़-प्रति-बच्चा अनुपात प्रकाशित है, और Clubhouse तो कोई दैनिक ढाँचा या होमवर्क-सहायता का वादा भी प्रकाशित नहीं करता।"
+      "t": "स्कूल Extended Day या Clubhouse के लिए स्टाफ़-प्रति-बच्चा अनुपात प्रकाशित नहीं करता। वह Clubhouse के लिए दैनिक ढाँचा या होमवर्क-सहायता का कोई वादा भी प्रकाशित नहीं करता, इसलिए इनके बारे में पूछें।"
     },
     {
-      "text": "A strong TK–8 story: a Lower School program built on “nurturing relationships” and “flexible scheduling”, with unusually transparent pricing, plus a dedicated Middle School drop-in model.",
-      "of": "d599be11",
+      "text": "A strong TK–8 story. The school describes a Lower School program built on nurturing relationships and flexible scheduling, and its pricing is unusually transparent. Middle School has its own drop-in model.",
+      "of": "72c1a945",
       "at": [
         "providence-day:verdict.headline"
       ],
-      "t": "TK–8 के लिए एक मज़बूत तस्वीर: “nurturing relationships” और “flexible scheduling” पर टिका Lower School कार्यक्रम, जिसकी कीमतें असामान्य रूप से पारदर्शी हैं, साथ में Middle School के लिए एक समर्पित drop-in मॉडल।"
+      "t": "TK–8 के लिए एक मज़बूत तस्वीर। स्कूल के अनुसार Lower School का कार्यक्रम स्नेह भरे रिश्तों और लचीले शेड्यूल पर टिका है, और उसकी कीमतें असामान्य रूप से पारदर्शी हैं। Middle School का अपना drop-in मॉडल है।"
     },
     {
       "text": "The open questions are ratios, the Upper School gap, and the unpublished Activity Day fee — exactly what a visit answers.",
@@ -943,12 +943,12 @@
       "t": "**स्वास्थ्य और सुरक्षा का गंभीर ढाँचा** — रोज़ ड्यूटी पर एक RN, Magnus रिकॉर्ड का एकीकरण, पूरा CPR/AED/First Aid प्रशिक्षण, nut-free प्रोटोकॉल और ताले में रखा दवा-रजिस्टर।"
     },
     {
-      "text": "**Financial assistance may extend to Extended Day and Clubhouse**, written on the tuition page.",
-      "of": "a6e1b3c6",
+      "text": "**Financial assistance may extend to Extended Day and Clubhouse**, the school says.",
+      "of": "0858dc8d",
       "at": [
         "providence-day:verdict.strengths[5]"
       ],
-      "t": "**वित्तीय सहायता Extended Day और Clubhouse तक पहुँच सकती है**, ऐसा ट्यूशन पृष्ठ पर लिखा है।"
+      "t": "स्कूल के अनुसार, **वित्तीय सहायता Extended Day और Clubhouse पर भी लागू हो सकती है**।"
     },
     {
       "text": "**Strong Activity Day coverage** — 7:45 a.m.–6:00 p.m. on teacher workdays and most holidays, opening at 7:00 a.m. on conference days.",
@@ -975,20 +975,20 @@
       "t": "**Upper School कवर नहीं है।** कक्षा 9–12 की छुट्टी 3:10 p.m. पर होती है और किसी भी तरह का कोई प्रकाशित कार्यक्रम नहीं है।"
     },
     {
-      "text": "**No before-school care on regular days** at any division — even though Activity Days show the capability exists at 7:45 a.m., or 7:00 a.m. on conference days.",
-      "of": "9a3ecd83",
+      "text": "**No before-school care on regular days** at any division. On Activity Days, care does start at 7:45 a.m., or 7:00 a.m. on conference days.",
+      "of": "b8db03c1",
       "at": [
         "providence-day:verdict.watchouts[1]"
       ],
-      "t": "**सामान्य दिनों में किसी भी division में स्कूल-पूर्व देखभाल नहीं** — जबकि Activity Days दिखाते हैं कि 7:45 a.m. पर, और conference वाले दिनों में 7:00 a.m. पर, यह क्षमता मौजूद है।"
+      "t": "**सामान्य दिनों में स्कूल-पूर्व देखभाल नहीं**, किसी भी division में। Activity Days पर देखभाल 7:45 a.m. से शुरू होती है, या conference वाले दिनों में 7:00 a.m. से।"
     },
     {
-      "text": "**No drop-in for Extended Day**, stated explicitly. Occasional-need families are pushed to the $30/hour adjustment rate, which the school says is not drop-in pricing.",
-      "of": "587279bc",
+      "text": "**No drop-in for Extended Day.** Families who need care only now and then would use the $30/hour adjustment rate, which the school says is not drop-in pricing.",
+      "of": "f7bdcea6",
       "at": [
         "providence-day:verdict.watchouts[2]"
       ],
-      "t": "**Extended Day के लिए कोई drop-in नहीं**, यह स्पष्ट रूप से कहा गया है। कभी-कभार ज़रूरत वाले परिवारों को $30/घंटा की समायोजन दर की ओर धकेल दिया जाता है, जिसे स्कूल drop-in कीमत नहीं मानता।"
+      "t": "**Extended Day के लिए drop-in नहीं है।** जिन परिवारों को कभी-कभार ही देखभाल चाहिए, वे $30/घंटा की समायोजन दर का उपयोग करेंगे, जिसके बारे में स्कूल कहता है कि यह drop-in कीमत नहीं है।"
     },
     {
       "text": "**Enrichment is gated behind Extended Day enrollment**, so a single class always carries a monthly Extended Day charge with it.",
@@ -999,20 +999,20 @@
       "t": "**enrichment Extended Day में नामांकन के पीछे बंद है**, इसलिए एक अकेली कक्षा भी हमेशा अपने साथ मासिक Extended Day शुल्क लेकर आती है।"
     },
     {
-      "text": "**The Activity Day fee is unpublished** — an unbudgetable cost on the days that most often break childcare.",
-      "of": "a179ed2f",
+      "text": "**The school does not publish the Activity Day fee**, so ask what to budget for the days that most often break childcare.",
+      "of": "2c1f6d03",
       "at": [
         "providence-day:verdict.watchouts[4]"
       ],
-      "t": "**Activity Day का शुल्क अप्रकाशित है** — उन्हीं दिनों पर एक ऐसी लागत जिसका बजट नहीं बनाया जा सकता, जो दिन बच्चों की देखभाल की व्यवस्था सबसे ज़्यादा बिगाड़ते हैं।"
+      "t": "**स्कूल Activity Day का शुल्क प्रकाशित नहीं करता**, इसलिए पूछ लें कि उन दिनों के लिए कितना बजट रखें, जब बच्चों की देखभाल की व्यवस्था सबसे ज़्यादा बिगड़ती है।"
     },
     {
-      "text": "**Study hall is thin** — grades 3–5 only, Monday–Thursday, 45 minutes, and explicitly independent study with no one-on-one help. Grades 1–2 get none.",
-      "of": "c97132a6",
+      "text": "**Study hall is limited** — grades 3–5 only, Monday–Thursday, 45 minutes, and it is independent study with no one-on-one help. Grades 1–2 do not have one.",
+      "of": "e6fb1711",
       "at": [
         "providence-day:verdict.watchouts[5]"
       ],
-      "t": "**study hall कमज़ोर है** — केवल कक्षा 3–5, सोमवार–गुरुवार, 45 मिनट, और स्पष्ट रूप से स्वतंत्र अध्ययन, बिना एक-पर-एक मदद के। कक्षा 1–2 को कुछ नहीं मिलता।"
+      "t": "**study hall सीमित है** — केवल कक्षा 3–5, सोमवार–गुरुवार, 45 मिनट, और इसमें बच्चे खुद पढ़ते हैं, एक-पर-एक मदद नहीं मिलती। कक्षा 1–2 के लिए study hall नहीं है।"
     },
     {
       "text": "**Cost stacks on already-high tuition** — grades 1–5 full-time is $470/month on top of $32,960; TK full-time is $750/month on top of $25,510.",
@@ -1135,12 +1135,12 @@
       "t": "Hawks’ Club एक समर्पित after-school इमारत से TK से कक्षा 5 तक 6:00 p.m. तक कवरेज देता है, और हर कमरे में दो प्रमाणित वयस्क रहते हैं।"
     },
     {
-      "text": "Coverage then stops dead: there is no paid after-school care for Middle or Upper School at all, and Middle School is the worst served — its library closes at dismissal.",
-      "of": "00406818",
+      "text": "There is no paid after-school care for Middle or Upper School, and the Middle School library closes at dismissal.",
+      "of": "4542f658",
       "at": [
         "charlotte-latin:coverage.subhead"
       ],
-      "t": "इसके बाद कवरेज बिल्कुल रुक जाती है: Middle या Upper School के लिए कोई सशुल्क after-school देखभाल है ही नहीं, और Middle School की स्थिति सबसे खराब है — उसका पुस्तकालय छुट्टी के साथ ही बंद हो जाता है।"
+      "t": "Middle या Upper School के लिए कोई सशुल्क after-school देखभाल नहीं है, और Middle School का पुस्तकालय छुट्टी के साथ ही बंद हो जाता है।"
     },
     {
       "text": "Prices on the bars are the **full-time PER-SEMESTER rate — 5 days a week**. Latin bills twice a year rather than monthly, so double them for a school year. Otherwise the price goes up evenly with each day on three of the five rows. The two rows ending at 4:30 break the pattern. Open **The Cost Planner** below to see them, or to price any combination.",
@@ -1297,12 +1297,12 @@
       "t": "स्कूल-रहित दिनों के पूरे-दिन वाले कार्यक्रम की लागत कहीं नहीं बताई गई — यह भी नहीं कहा गया कि वे दिन सेमेस्टर की दर में शामिल हैं या उनका अलग बिल आता है।"
     },
     {
-      "text": "No before-school care is published. The only morning data points are the 7:30 a.m. library opening and the bus window. That window ends at 7:25 on the Student Life Transportation page and 7:20 on the Admissions one.",
-      "of": "1477536d",
+      "text": "The school does not list any before-school care. In the morning, the library opens at 7:30 a.m. The morning bus window ends at 7:25 on the Student Life Transportation page and 7:20 on the Admissions one.",
+      "of": "af79ce8d",
       "at": [
         "charlotte-latin:coverage.flags[2].text"
       ],
-      "t": "स्कूल-पूर्व देखभाल के बारे में कुछ प्रकाशित नहीं है। सुबह के बारे में केवल दो जानकारियाँ हैं: 7:30 a.m. पर पुस्तकालय का खुलना और बस-अवधि। यह अवधि Student Life के Transportation पृष्ठ पर 7:25 पर ख़त्म होती है और Admissions वाले पर 7:20 पर।"
+      "t": "स्कूल किसी स्कूल-पूर्व देखभाल का ज़िक्र नहीं करता। सुबह पुस्तकालय 7:30 a.m. पर खुलता है। सुबह की बस-अवधि Student Life के Transportation पृष्ठ के अनुसार 7:25 पर ख़त्म होती है और Admissions वाले पृष्ठ के अनुसार 7:20 पर।"
     },
     {
       "text": "Hawks’ Club bills PER SEMESTER, not per month — two charges a year, on 23 September and 20 January.",
@@ -1502,12 +1502,12 @@
       "t": "कोई प्रकाशित नहीं"
     },
     {
-      "text": "Registration for 2026-27 opened on **14 May 2026 at 8:00 p.m.** — an evening hard-open is the signature of a program where popular classes fill in minutes.",
-      "of": "88916c7c",
+      "text": "Registration for 2026-27 opened on **14 May 2026 at 8:00 p.m.** Be ready at opening time, since popular classes may fill fast.",
+      "of": "3a5fd4d8",
       "at": [
         "charlotte-latin:cost.fees[5].label"
       ],
-      "t": "2026-27 का पंजीकरण **14 मई 2026 को 8:00 p.m.** पर खुला — शाम को एकाएक खुलना उस कार्यक्रम की पहचान है जिसमें लोकप्रिय कक्षाएँ मिनटों में भर जाती हैं।"
+      "t": "2026-27 का पंजीकरण **14 मई 2026 को 8:00 p.m.** पर खुला। खुलने के समय तैयार रहें, क्योंकि लोकप्रिय कक्षाएँ जल्दी भर सकती हैं।"
     },
     {
       "text": "The **TK/K 1:30–4:30 row does not compute.** Every other row is exactly linear, but this one prices 4 days at $2,300 and 5 days at $2,540 where linear would give $2,540 and $3,175 — so five days costs what four days should. Either an unadvertised volume discount on the most popular tier or a published error, and a $635-per-semester question. The same two values appeared in an earlier research pass, which favours \"real\". The Grades 1–5 2:55–4:30 row breaks it too: re-read live 2026-11-20 (plan consistency LAT-3), it prints 4 days at $1,880 against $1,475 for 5 days, where linear gives $1,180, so four days costs more than five. The July record read $1,180; whether the page changed since is unknown.",
@@ -1518,20 +1518,20 @@
       "t": "**TK/K 1:30–4:30 वाली पंक्ति का गणित नहीं बैठता।** बाकी हर पंक्ति ठीक-ठीक रैखिक है, पर यह 4 दिन की कीमत $2,300 और 5 दिन की $2,540 रखती है, जबकि रैखिक हिसाब से ये $2,540 और $3,175 होनी चाहिए — यानी पाँच दिन की कीमत उतनी है जितनी चार दिन की होनी चाहिए। या तो यह सबसे लोकप्रिय स्तर पर बिना घोषित की गई मात्रा-छूट है, या फिर प्रकाशित गलती — और यह प्रति सेमेस्टर $635 का सवाल है। ये दोनों मान पहले के एक शोध चरण में भी मिले थे, जिससे इनके \"असली\" होने का पलड़ा भारी है। कक्षा 1–5 की 2:55–4:30 वाली पंक्ति भी यह क्रम तोड़ती है: 2026-11-20 को लाइव पृष्ठ दोबारा पढ़ने पर (plan consistency LAT-3), यह 4 दिन के लिए $1,880 दिखाती है, जबकि 5 दिन के लिए $1,475; रैखिक हिसाब से यह $1,180 होता, यानी चार दिन की कीमत पाँच दिन से ज़्यादा है। जुलाई के रिकॉर्ड में $1,180 दर्ज था; तब से पृष्ठ बदला है या नहीं, यह पता नहीं।"
     },
     {
-      "text": "Almost every other fee is unpublished: registration · late pickup · schedule changes · cancellation and refunds · any drop-in or occasional-use rate. No drop-in option is described anywhere. The model appears to be pre-registered fixed days only. Latin’s summer camp publishes its own version of each one, so the school clearly can publish them. The school-year program simply does not.",
-      "of": "0ce3eb8b",
+      "text": "The school does not publish most other fees: registration · late pickup · schedule changes · cancellation and refunds · any drop-in or occasional-use rate. It does not describe a drop-in option, so care appears to be for pre-registered, fixed days only. Latin’s summer camp does publish its own version of each fee, so it is worth asking Hawks’ Club for theirs.",
+      "of": "6e5903e0",
       "at": [
         "charlotte-latin:cost.flags[1].text"
       ],
-      "t": "लगभग हर दूसरा शुल्क अप्रकाशित है: पंजीकरण · देर से pickup · शेड्यूल बदलाव · रद्दीकरण और वापसी · कोई भी drop-in या कभी-कभार उपयोग की दर। drop-in विकल्प का कहीं कोई वर्णन नहीं है। मॉडल केवल पहले से पंजीकृत निश्चित दिनों का लगता है। Latin का summer camp इनमें से हर एक का अपना रूप प्रकाशित करता है, इसलिए साफ़ है कि स्कूल इन्हें प्रकाशित कर सकता है। स्कूल-वर्ष वाला कार्यक्रम बस ऐसा नहीं करता।"
+      "t": "स्कूल ज़्यादातर दूसरे शुल्क प्रकाशित नहीं करता: पंजीकरण · देर से pickup · शेड्यूल बदलाव · रद्दीकरण और धन-वापसी · कोई भी drop-in या कभी-कभार उपयोग की दर। वह किसी drop-in विकल्प का वर्णन नहीं करता, इसलिए लगता है कि देखभाल केवल पहले से पंजीकृत, निश्चित दिनों के लिए है। Latin का summer camp इनमें से हर शुल्क का अपना रूप प्रकाशित करता है, इसलिए Hawks’ Club से उसके शुल्क पूछना अच्छा रहेगा।"
     },
     {
-      "text": "Financial-aid applicability is unstated, and the framing is discouraging: the tuition page files after-school under \"other optional costs… transportation and our Extended Day and enrichment programs\", with no statement that aid applies.",
-      "of": "b428c44f",
+      "text": "The school does not say whether financial aid applies to after-school care. It lists Extended Day and enrichment programs with its other optional costs, like transportation, so ask the financial aid office.",
+      "of": "792a13a2",
       "at": [
         "charlotte-latin:cost.flags[2].text"
       ],
-      "t": "वित्तीय सहायता लागू होती है या नहीं, यह बताया नहीं गया, और जिस तरह बात रखी गई है वह निराश करने वाली है: ट्यूशन पृष्ठ after-school को \"other optional costs… transportation and our Extended Day and enrichment programs\" के अंतर्गत रखता है, और यह कहीं नहीं कहता कि सहायता लागू होती है।"
+      "t": "स्कूल यह नहीं बताता कि वित्तीय सहायता after-school देखभाल पर लागू होती है या नहीं। वह Extended Day और enrichment कार्यक्रमों को परिवहन जैसी अपनी दूसरी वैकल्पिक लागतों के साथ रखता है, इसलिए वित्तीय सहायता कार्यालय से पूछें।"
     },
     {
       "text": "Hawks’ Club runs out of a dedicated after-school building — not a borrowed cafeteria or gym — with a lead teacher and an assistant teacher in every classroom.",
@@ -1542,12 +1542,12 @@
       "t": "Hawks’ Club एक समर्पित after-school इमारत से चलता है — किसी उधार ली गई cafeteria या gym से नहीं — और हर कक्षा में एक lead teacher तथा एक assistant teacher रहते हैं।"
     },
     {
-      "text": "The school publishes what the afternoon contains but never when: there is no hour-by-hour rhythm anywhere. What it does publish is how each division gets there.",
-      "of": "3a410b29",
+      "text": "The school describes what the afternoon includes but does not publish an hour-by-hour schedule. It does explain how each division gets there.",
+      "of": "7748586f",
       "at": [
         "charlotte-latin:dayInside.subhead"
       ],
-      "t": "स्कूल यह प्रकाशित करता है कि दोपहर में क्या-क्या होता है, पर कब, यह कभी नहीं: कहीं भी घंटे-दर-घंटे की दिनचर्या नहीं है। जो वह प्रकाशित करता है, वह यह है कि हर division वहाँ तक कैसे पहुँचता है।"
+      "t": "स्कूल बताता है कि दोपहर में क्या-क्या होता है, पर घंटे-दर-घंटे की समय-सारिणी प्रकाशित नहीं करता। वह यह ज़रूर समझाता है कि हर division के बच्चे वहाँ तक कैसे पहुँचते हैं।"
     },
     {
       "text": "How the afternoon starts, by division",
@@ -1651,9 +1651,6 @@
       "at": [
         "charlotte-latin:dayInside.wordsTitle",
         "charlotte-christian:dayInside.wordsTitle",
-        "charlotte-country-day:dayInside.wordsTitle",
-        "cannon:dayInside.wordsTitle",
-        "carmel-christian:dayInside.wordsTitle",
         "trinity-episcopal:dayInside.wordsTitle",
         "charlotte-prep:dayInside.wordsTitle"
       ],
@@ -1724,12 +1721,12 @@
       "t": "enrichment सूची — 27 कक्षाएँ"
     },
     {
-      "text": "Latin publishes six-, eight- and ten-week enrichment classes \"open to all Lower School students\", taught by professional instructors. The **class names below are exactly as published**. But the school publishes no day, no grade range and no fee for any of them, so those columns say not published.",
-      "of": "7f865900",
+      "text": "Latin offers six-, eight- and ten-week enrichment classes, open to all Lower School students and taught by professional instructors. The **class names below are exactly as published**. But the school publishes no day, no grade range and no fee for any of them, so those columns say not published.",
+      "of": "09ebbfd3",
       "at": [
         "charlotte-latin:dayInside.catalogIntro"
       ],
-      "t": "Latin छह, आठ और दस सप्ताह की enrichment कक्षाएँ प्रकाशित करता है, जो \"open to all Lower School students\" हैं और पेशेवर प्रशिक्षकों द्वारा पढ़ाई जाती हैं। **नीचे दिए गए कक्षाओं के नाम ठीक वैसे ही हैं जैसे प्रकाशित हैं**। पर स्कूल इनमें से किसी के लिए भी न दिन, न कक्षा-श्रेणी और न शुल्क प्रकाशित करता है, इसलिए उन स्तंभों में \"प्रकाशित नहीं\" लिखा है।"
+      "t": "Latin छह, आठ और दस सप्ताह की enrichment कक्षाएँ देता है, जो Lower School के सभी छात्रों के लिए खुली हैं और जिन्हें पेशेवर प्रशिक्षक पढ़ाते हैं। **नीचे दिए गए कक्षाओं के नाम ठीक वैसे ही हैं जैसे प्रकाशित हैं**। पर स्कूल इनमें से किसी के लिए भी न दिन, न कक्षा-श्रेणी और न शुल्क प्रकाशित करता है, इसलिए उन स्तंभों में यही लिखा है कि जानकारी प्रकाशित नहीं है।"
     },
     {
       "text": "Outside provider — hands-on science",
@@ -1982,12 +1979,12 @@
       "t": "आसन, श्वास और सजगता"
     },
     {
-      "text": "Enrichment is a catalog of names with no operational detail — **no day of week, no grade range and no fee** for any of the 27 classes. The page that once carried that grid now returns a 404 and appears to have moved behind the parent portal.",
-      "of": "856ad461",
+      "text": "The school lists its enrichment classes by name, with **no day of week, no grade range and no fee** for any of the 27 classes. The page that once had those details is no longer up, and they appear to have moved to the parent portal.",
+      "of": "e7aeb932",
       "at": [
         "charlotte-latin:dayInside.flags[0].text"
       ],
-      "t": "enrichment केवल नामों की एक सूची है, जिसमें संचालन का कोई विवरण नहीं — 27 में से किसी भी कक्षा के लिए **न सप्ताह का दिन, न कक्षा-श्रेणी और न शुल्क**। जिस पृष्ठ पर कभी वह तालिका थी, वह अब 404 देता है और लगता है कि अभिभावक portal के पीछे चला गया है।"
+      "t": "स्कूल अपनी enrichment कक्षाओं के केवल नाम देता है, और 27 में से किसी भी कक्षा के लिए **न सप्ताह का दिन, न कक्षा-श्रेणी और न शुल्क** बताता है। जिस पृष्ठ पर कभी ये विवरण थे, वह अब उपलब्ध नहीं है, और लगता है कि वे अभिभावक portal में चले गए हैं।"
     },
     {
       "text": "No hour-by-hour daily schedule is published, and no staff-to-child ratio or group size is given — only that each classroom has a lead teacher and an assistant.",
@@ -2014,12 +2011,12 @@
       "t": "असामान्य रूप से अच्छी इमारत और अच्छे स्टाफ़ वाला Lower School कार्यक्रम, जिसकी कीमतें ज़्यादातर रैखिक हैं — पर जो कक्षा 5 पर पूरी तरह रुक जाता है।"
     },
     {
-      "text": "The TK/K cost cliff and the near-total fee opacity are the two things to press on, and Middle School families should ask what happens after dismissal.",
-      "of": "ad3ee503",
+      "text": "Two things are worth asking about: the extra cost for TK and K, and the fees the school does not publish. Middle School families should ask what happens after dismissal.",
+      "of": "d84f6b12",
       "at": [
         "charlotte-latin:verdict.subhead"
       ],
-      "t": "TK/K की लागत-खाई और शुल्कों की लगभग पूरी अपारदर्शिता — ये दो बातें हैं जिन पर दबाव डालना चाहिए, और Middle School वाले परिवारों को पूछना चाहिए कि छुट्टी के बाद क्या होता है।"
+      "t": "दो बातों के बारे में पूछना अच्छा रहेगा: TK और K की अतिरिक्त लागत, और वे शुल्क जिन्हें स्कूल प्रकाशित नहीं करता। Middle School वाले परिवारों को पूछना चाहिए कि छुट्टी के बाद क्या होता है।"
     },
     {
       "text": "**A dedicated after-school building**, not a repurposed cafeteria or gym — materially better for a child spending three-plus hours a day there.",
@@ -2030,12 +2027,12 @@
       "t": "**एक समर्पित after-school इमारत**, न कि किसी और काम की cafeteria या gym — उस बच्चे के लिए वास्तव में बेहतर जो वहाँ रोज़ तीन-से-ज़्यादा घंटे बिताता है।"
     },
     {
-      "text": "**Two credentialed adults per room** — \"a dedicated lead teacher and assistant teacher\" is a stated, structural commitment.",
-      "of": "3afdaccd",
+      "text": "**Two credentialed adults per room** — the school says each classroom has a dedicated lead teacher and an assistant teacher.",
+      "of": "c8af2035",
       "at": [
         "charlotte-latin:verdict.strengths[1]"
       ],
-      "t": "**हर कमरे में दो प्रमाणित वयस्क** — \"a dedicated lead teacher and assistant teacher\" एक घोषित, ढाँचागत प्रतिबद्धता है।"
+      "t": "**हर कमरे में दो प्रमाणित वयस्क** — स्कूल का कहना है कि हर कक्षा में एक समर्पित मुख्य शिक्षक और एक सहायक शिक्षक होते हैं।"
     },
     {
       "text": "**Mostly linear pricing with real granularity** — three genuine pickup times and 1–5 day choice, so a family needing exactly two days to 4:30 pays for exactly that.",
@@ -2086,20 +2083,20 @@
       "t": "**activity bus का तालमेल**, जिससे after-school में भाग लेने के लिए pickup पर कार होना अनिवार्य नहीं रह जाता। बाद की बसें 5:30 और 6:00 पर हैं। Lower School की बस का समय Hawks’ Club और Admissions के पृष्ठों पर 4:30 है, और Student Life के पृष्ठ पर 4:45।"
     },
     {
-      "text": "**Coverage stops dead at grade 5.** There is no Middle or Upper School after-school care of any kind. Middle School is the most stranded: its library closes at dismissal, leaving athletics or nothing.",
-      "of": "9e8d2e28",
+      "text": "**After-school care ends at grade 5.** There is no Middle or Upper School after-school care. The Middle School library closes at dismissal, which leaves athletics as the option after school.",
+      "of": "fe06ab5d",
       "at": [
         "charlotte-latin:verdict.watchouts[0]"
       ],
-      "t": "**कवरेज कक्षा 5 पर बिल्कुल रुक जाती है।** Middle या Upper School के लिए किसी भी तरह की after-school देखभाल नहीं है। Middle School सबसे ज़्यादा फँसा हुआ है: उसका पुस्तकालय छुट्टी पर बंद हो जाता है, यानी या तो खेल, या कुछ नहीं।"
+      "t": "**after-school देखभाल कक्षा 5 पर ख़त्म हो जाती है।** Middle या Upper School के लिए after-school देखभाल नहीं है। Middle School का पुस्तकालय छुट्टी के साथ ही बंद हो जाता है, इसलिए स्कूल के बाद खेल ही विकल्प रह जाता है।"
     },
     {
-      "text": "**The TK/K cost cliff is severe** — $1,725 a semester just for TK/K care from 1:30 to 2:55, and $9,300 a year for five-day coverage to 6:00 p.m.",
-      "of": "edb7a3c5",
+      "text": "**TK and K families pay more**, because their day ends earlier. Care from 1:30 to 2:55 is $1,725 a semester, and five-day coverage to 6:00 p.m. is $9,300 a year.",
+      "of": "6ae96813",
       "at": [
         "charlotte-latin:verdict.watchouts[1]"
       ],
-      "t": "**TK/K की लागत-खाई गहरी है** — 1:30 से 2:55 तक TK/K की देखभाल भर के लिए प्रति सेमेस्टर $1,725, और 6:00 p.m. तक पाँच दिन की कवरेज के लिए साल में $9,300।"
+      "t": "**TK और K वाले परिवार ज़्यादा चुकाते हैं**, क्योंकि उनका दिन पहले ख़त्म हो जाता है। 1:30 से 2:55 तक की देखभाल प्रति सेमेस्टर $1,725 है, और 6:00 p.m. तक पाँच दिन की कवरेज साल में $9,300 है।"
     },
     {
       "text": "**No published daily schedule** for a program a child may spend three hours a day in.",
@@ -2110,12 +2107,12 @@
       "t": "**कोई प्रकाशित दैनिक समय-सारिणी नहीं**, जबकि बच्चा इस कार्यक्रम में रोज़ तीन घंटे तक बिता सकता है।"
     },
     {
-      "text": "**Enrichment publishes names only** — no days, no grade ranges, no fees, and the page that once held that grid now 404s.",
-      "of": "ad0db4e1",
+      "text": "**Enrichment classes are listed by name only.** The school does not publish days, grade ranges or fees, and the page that once had them is no longer up.",
+      "of": "c48d5a32",
       "at": [
         "charlotte-latin:verdict.watchouts[3]"
       ],
-      "t": "**enrichment केवल नाम प्रकाशित करता है** — न दिन, न कक्षा-श्रेणियाँ, न शुल्क, और जिस पृष्ठ पर कभी वह तालिका थी वह अब 404 देता है।"
+      "t": "**enrichment कक्षाओं के केवल नाम दिए गए हैं।** स्कूल दिन, कक्षा-श्रेणियाँ या शुल्क प्रकाशित नहीं करता, और जिस पृष्ठ पर कभी ये थे वह अब उपलब्ध नहीं है।"
     },
     {
       "text": "**No drop-in option is published.** The model appears to be pre-registered fixed days billed by semester, with no published way to change mid-semester.",
@@ -2126,28 +2123,28 @@
       "t": "**कोई drop-in विकल्प प्रकाशित नहीं है।** मॉडल पहले से पंजीकृत निश्चित दिनों का लगता है, जिसका बिल सेमेस्टर के हिसाब से आता है, और सेमेस्टर के बीच बदलाव का कोई प्रकाशित तरीका नहीं है।"
     },
     {
-      "text": "**Fee opacity across the board** — registration, late pickup, schedule changes, refunds and the non-school-day rate are all unpublished, even though the summer camp publishes every one of its equivalents.",
-      "of": "5130f69b",
+      "text": "**Some fees are not published**: registration, late pickup, schedule changes, refunds and the non-school-day rate. The summer camp does publish its version of each, so ask Hawks’ Club for theirs.",
+      "of": "fc8f47f9",
       "at": [
         "charlotte-latin:verdict.watchouts[5]"
       ],
-      "t": "**हर जगह शुल्कों की अपारदर्शिता** — पंजीकरण, देर से pickup, शेड्यूल बदलाव, वापसी और स्कूल-रहित दिनों की दर, सब अप्रकाशित हैं, जबकि summer camp इनमें से हर समकक्ष जानकारी प्रकाशित करता है।"
+      "t": "**कुछ शुल्क प्रकाशित नहीं हैं**: पंजीकरण, देर से pickup, शेड्यूल बदलाव, धन-वापसी और स्कूल-रहित दिनों की दर। summer camp इनमें से हर एक का अपना रूप प्रकाशित करता है, इसलिए Hawks’ Club से उसके शुल्क पूछें।"
     },
     {
-      "text": "**Financial aid is not stated to apply**, and after-school is filed under \"other optional costs\" alongside transportation.",
-      "of": "0408d40b",
+      "text": "**The school does not say whether financial aid applies.** It lists after-school with its other optional costs, alongside transportation.",
+      "of": "83dff756",
       "at": [
         "charlotte-latin:verdict.watchouts[6]"
       ],
-      "t": "**यह नहीं कहा गया कि वित्तीय सहायता लागू होती है**, और after-school को परिवहन के साथ \"other optional costs\" के अंतर्गत रखा गया है।"
+      "t": "**स्कूल यह नहीं बताता कि वित्तीय सहायता लागू होती है या नहीं।** वह after-school को परिवहन के साथ अपनी दूसरी वैकल्पिक लागतों में रखता है।"
     },
     {
-      "text": "**The site contradicts itself on dismissal times**, and two pricing rows break the pattern every other row follows.",
-      "of": "461af1a1",
+      "text": "**The school’s pages give different dismissal times**, so confirm yours. Two pricing rows also break the pattern every other row follows.",
+      "of": "32a454de",
       "at": [
         "charlotte-latin:verdict.watchouts[7]"
       ],
-      "t": "**छुट्टी के समय को लेकर साइट खुद अपना ही खंडन करती है**, और कीमत की दो पंक्तियाँ उस पैटर्न को तोड़ती हैं जिसका बाकी हर पंक्ति पालन करती है।"
+      "t": "**स्कूल के पृष्ठ छुट्टी के अलग-अलग समय बताते हैं**, इसलिए अपने बच्चे का समय पक्का कर लें। कीमत की दो पंक्तियाँ भी उस पैटर्न से हटकर हैं जिस पर बाकी हर पंक्ति चलती है।"
     },
     {
       "text": "What are our options for after-school supervision once our child reaches Middle School? Is there anything between dismissal (3:20 or 3:30) and the 5:30 activity bus?",
@@ -2411,20 +2408,20 @@
       "t": "$25 प्रति दिन, मासिक शुल्क के ऊपर"
     },
     {
-      "text": "no paid program — students are simply \"welcomed on campus at 7:15 a.m.\"",
-      "of": "bf9eeafa",
+      "text": "no paid program — the school welcomes students on campus at 7:15 a.m.",
+      "of": "cc96c3b4",
       "at": [
         "charlotte-christian:coverage.facts[3].text"
       ],
-      "t": "कोई सशुल्क कार्यक्रम नहीं — छात्रों का बस \"welcomed on campus at 7:15 a.m.\" होना कहा गया है"
+      "t": "कोई सशुल्क कार्यक्रम नहीं — स्कूल 7:15 a.m. से कैंपस पर छात्रों का स्वागत करता है"
     },
     {
-      "text": "No teacher-workday or holiday-break care is published anywhere. On breaks, families are likely on their own.",
-      "of": "a297b417",
+      "text": "The school does not publish any teacher-workday or holiday-break care. Families will likely need their own plans for breaks.",
+      "of": "da8fd1d6",
       "at": [
         "charlotte-christian:coverage.flags[0].text"
       ],
-      "t": "शिक्षकों के कार्यदिवसों या छुट्टियों के दौरान देखभाल के बारे में कहीं कुछ प्रकाशित नहीं है। छुट्टियों में परिवारों को संभवतः खुद ही व्यवस्था करनी होगी।"
+      "t": "स्कूल शिक्षकों के कार्यदिवसों या छुट्टियों के अवकाश के लिए कोई देखभाल प्रकाशित नहीं करता। अवकाश के दिनों के लिए परिवारों को संभवतः अपनी व्यवस्था करनी होगी।"
     },
     {
       "text": "The Extended Day page references a 3:15 p.m. middle-school figure, which is the carpool-clearance deadline rather than the bell. The MS packet reconciles it: dismissal 3:00, carpool by 3:15, auto-billed to Extended Day from 3:20.",
@@ -2612,12 +2609,12 @@
       "t": "**3:05 p.m. वाला स्वतः-बिलिंग नियम महँगा है**: 2:40 वाला carpool 25 मिनट से चूकिए और $50 का drop-in लग जाता है। \"समय पर\" और पूरे drop-in दिन के बीच कोई रियायती स्तर नहीं है।"
     },
     {
-      "text": "The sibling discount is thin — 25% for the **third** student only, applied to the lowest of the three rates. Two-child families get nothing.",
-      "of": "df5048fe",
+      "text": "The sibling discount is limited — 25% for the **third** student only, applied to the lowest of the three rates, so two-child families do not get one.",
+      "of": "e51270c8",
       "at": [
         "charlotte-christian:cost.flags[2].text"
       ],
-      "t": "भाई-बहन छूट बहुत कम है — केवल **तीसरे** छात्र पर 25%, जो तीनों दरों में सबसे कम पर लागू होती है। दो बच्चों वाले परिवारों को कुछ नहीं मिलता।"
+      "t": "भाई-बहन छूट सीमित है — केवल **तीसरे** छात्र पर 25%, जो तीनों दरों में सबसे कम पर लागू होती है, इसलिए दो बच्चों वाले परिवारों को यह छूट नहीं मिलती।"
     },
     {
       "text": "Bridge Care is published as a flat $125/month without a days-per-week breakdown, so the columns above repeat that one published figure rather than implying five distinct prices.",
@@ -2636,12 +2633,12 @@
       "t": "Charlotte Christian वास्तव में समय सहित दैनिक समय-सारिणी प्रकाशित करता है, और दोनों divisions में होमवर्क खंड सुरक्षित रखता है: Lower School में 45 मिनट, Middle School में 30।"
     },
     {
-      "text": "The Middle School program deliberately splits students into separate age groups. The school says it is \"tailored to the developmental needs of our two distinct cohorts — grades 5 and 6, and grades 7 and 8.\"",
-      "of": "9f1ce37d",
+      "text": "The Middle School program deliberately splits students into two age groups: grades 5 and 6, and grades 7 and 8. The school says the program is tailored to the developmental needs of each group.",
+      "of": "3d354736",
       "at": [
         "charlotte-christian:dayInside.subhead"
       ],
-      "t": "Middle School का कार्यक्रम जान-बूझकर छात्रों को अलग-अलग आयु-समूहों में बाँटता है। स्कूल कहता है कि यह \"tailored to the developmental needs of our two distinct cohorts — grades 5 and 6, and grades 7 and 8.\""
+      "t": "Middle School का कार्यक्रम जान-बूझकर छात्रों को दो आयु-समूहों में बाँटता है: कक्षा 5 और 6, तथा कक्षा 7 और 8। स्कूल का कहना है कि कार्यक्रम हर समूह की विकास-संबंधी ज़रूरतों के हिसाब से बनाया गया है।"
     },
     {
       "text": "The Lower School afternoon, as published",
@@ -2796,20 +2793,20 @@
       "t": "पर्यवेक्षित मुक्त समय"
     },
     {
-      "text": "\"Through organized activities and supervised free time, the Extended Day program is designed to enrich the intellectual, spiritual, social, and physical development of students.\" Middle School follows the same pattern on a shorter clock: attendance and snack 3:00–3:30 · activity 3:30–4:00 · homework and reading 4:00–4:30 · then free play to 5:00. **Snack is not provided in either program**: \"Please send your student with a snack and water bottle.\" Pickup rules are clearly stated and enforced — \"We will not release your child to anyone other than the parents or those authorized,\" with ID checks early in the year.",
-      "of": "3c0b91aa",
+      "text": "\"Through organized activities and supervised free time, the Extended Day program is designed to enrich the intellectual, spiritual, social, and physical development of students.\" Middle School follows the same pattern on a shorter clock: attendance and snack 3:00–3:30 · activity 3:30–4:00 · homework and reading 4:00–4:30 · then free play to 5:00. **Snack is not provided in either program**, so send your student with a snack and water bottle. Pickup rules are clear and enforced. The school will not release a child to anyone other than the parents or those authorized, and it checks IDs early in the year.",
+      "of": "bd5913fc",
       "at": [
         "charlotte-christian:dayInside.wordsText"
       ],
-      "t": "\"Through organized activities and supervised free time, the Extended Day program is designed to enrich the intellectual, spiritual, social, and physical development of students.\" Middle School यही क्रम छोटी घड़ी पर चलाता है: हाज़िरी और नाश्ता 3:00–3:30 · गतिविधि 3:30–4:00 · होमवर्क और पठन 4:00–4:30 · फिर 5:00 तक मुक्त खेल। **किसी भी कार्यक्रम में नाश्ता नहीं दिया जाता**: \"Please send your student with a snack and water bottle.\" pickup के नियम साफ़ बताए गए हैं और उनका पालन कराया जाता है — \"We will not release your child to anyone other than the parents or those authorized,\" और साल की शुरुआत में पहचान-पत्र की जाँच होती है।"
+      "t": "\"Through organized activities and supervised free time, the Extended Day program is designed to enrich the intellectual, spiritual, social, and physical development of students.\" Middle School में यही क्रम कम समय में चलता है: हाज़िरी और नाश्ता 3:00–3:30 · गतिविधि 3:30–4:00 · होमवर्क और पठन 4:00–4:30 · फिर 5:00 तक मुक्त खेल। **किसी भी कार्यक्रम में नाश्ता नहीं दिया जाता**, इसलिए अपने बच्चे के साथ नाश्ता और पानी की बोतल भेजें। pickup के नियम साफ़ हैं और उनका पालन कराया जाता है। स्कूल बच्चे को माता-पिता या अधिकृत लोगों के अलावा किसी और को नहीं सौंपता, और साल की शुरुआत में पहचान-पत्र जाँचता है।"
     },
     {
-      "text": "The after-school club catalog is **deliberately private**: descriptions and registration go out only through the parents’ weekly Focus email. The school does name the clubs. Lower School: art · coding · flag football · lacrosse · running · soccer · STEM. Middle School: mountain biking · wrestling · chess · baseball · cheer · esports. Plus: Junior Knights basketball and intramural cheerleading. But the school publishes **no day, no grade range and no fee** for any of them.",
-      "of": "78cee9fd",
+      "text": "**Current parents get the after-school club catalog**: descriptions and registration go out only through the parents’ weekly Focus email. The school does name the clubs. Lower School: art · coding · flag football · lacrosse · running · soccer · STEM. Middle School: mountain biking · wrestling · chess · baseball · cheer · esports. Plus: Junior Knights basketball and intramural cheerleading. But the school publishes **no day, no grade range and no fee** for any of them.",
+      "of": "7afb03f8",
       "at": [
         "charlotte-christian:dayInside.flags[0].text"
       ],
-      "t": "after-school clubs की सूची **जान-बूझकर निजी रखी गई है**: विवरण और पंजीकरण केवल अभिभावकों को जाने वाले साप्ताहिक Focus ईमेल से भेजे जाते हैं। स्कूल clubs के नाम बताता है। Lower School: art · coding · flag football · lacrosse · running · soccer · STEM। Middle School: mountain biking · wrestling · chess · baseball · cheer · esports। साथ ही: Junior Knights basketball और intramural cheerleading। पर स्कूल इनमें से किसी के लिए भी **न दिन, न कक्षा-श्रेणी और न शुल्क** प्रकाशित करता है।"
+      "t": "**after-school clubs की सूची मौजूदा अभिभावकों को मिलती है**: विवरण और पंजीकरण केवल अभिभावकों को जाने वाले साप्ताहिक Focus ईमेल से भेजे जाते हैं। स्कूल clubs के नाम ज़रूर बताता है। Lower School: art · coding · flag football · lacrosse · running · soccer · STEM। Middle School: mountain biking · wrestling · chess · baseball · cheer · esports। साथ ही: Junior Knights basketball और intramural cheerleading। पर स्कूल इनमें से किसी के लिए भी **न दिन, न कक्षा-श्रेणी और न शुल्क** प्रकाशित करता है।"
     },
     {
       "text": "Clubs run in an \"eight-week stretch of both semesters for an additional fee\" — two sessions a year, priced separately from Extended Day. The amount of that fee is never stated.",
@@ -2820,12 +2817,12 @@
       "t": "Clubs \"eight-week stretch of both semesters for an additional fee\" के रूप में चलते हैं — साल में दो सत्र, जिनकी कीमत Extended Day से अलग है। उस शुल्क की राशि कहीं नहीं बताई गई।"
     },
     {
-      "text": "No staff-to-student ratio and no program capacity are published for either division, and both published schedules are hedged \"subject to change as needed\".",
-      "of": "cf5ce407",
+      "text": "The school does not publish a staff-to-student ratio or a program capacity for either division. Both schedules are subject to change as needed.",
+      "of": "5d4dab1f",
       "at": [
         "charlotte-christian:dayInside.flags[2].text"
       ],
-      "t": "किसी भी division के लिए न स्टाफ़-प्रति-छात्र अनुपात प्रकाशित है और न कार्यक्रम की क्षमता, और दोनों प्रकाशित समय-सारिणियों पर \"subject to change as needed\" की शर्त लगी है।"
+      "t": "स्कूल किसी भी division के लिए स्टाफ़-प्रति-छात्र अनुपात या कार्यक्रम की क्षमता प्रकाशित नहीं करता। दोनों समय-सारिणियाँ ज़रूरत के अनुसार बदल सकती हैं।"
     },
     {
       "text": "An unusually transparent program — a published schedule, a protected homework block, and two short, low-cost Bridge Care tiers — wrapped around rates that have risen very fast.",
@@ -2908,12 +2905,12 @@
       "t": "**दो साल में दरें 32–52% बढ़ गईं**, और सबसे तेज़ बढ़ोतरी बीच वाले दिन-स्तरों पर हुई। पुराने आँकड़ों के आधार पर बजट न बनाएँ।"
     },
     {
-      "text": "**The 3:05 p.m. auto-billing rule is punitive** — 25 minutes late off the 2:40 bell costs a $50 drop-in, with no grace tier.",
-      "of": "57616f7f",
+      "text": "**The 3:05 p.m. auto-billing rule is strict** — a pickup 25 minutes after the 2:40 bell costs a $50 drop-in, with no grace tier.",
+      "of": "e24dce1c",
       "at": [
         "charlotte-christian:verdict.watchouts[1]"
       ],
-      "t": "**3:05 p.m. वाला स्वतः-बिलिंग नियम कड़ा दंड जैसा है** — 2:40 की घंटी से 25 मिनट की देरी पर $50 का drop-in लग जाता है, और कोई रियायती स्तर नहीं है।"
+      "t": "**3:05 p.m. वाला स्वतः-बिलिंग नियम सख़्त है** — 2:40 की घंटी के 25 मिनट बाद pickup करने पर $50 का drop-in लग जाता है, और कोई रियायती स्तर नहीं है।"
     },
     {
       "text": "**Middle School ends at 5:00 p.m., a full hour before Lower School.** A family with a 3rd grader and a 6th grader manages two different hard deadlines, and the MS late fee starts at 5:01.",
@@ -2940,28 +2937,28 @@
       "t": "**नाश्ता नहीं दिया जाता**, किसी भी कार्यक्रम में।"
     },
     {
-      "text": "**The sibling discount is thin** — third child only, on the lowest rate. Two-child families get nothing.",
-      "of": "3d7afda3",
+      "text": "**The sibling discount is limited** — it covers the third child only, on the lowest rate, so two-child families do not get one.",
+      "of": "1b9ddcd5",
       "at": [
         "charlotte-christian:verdict.watchouts[5]"
       ],
-      "t": "**भाई-बहन छूट बहुत कम है** — केवल तीसरे बच्चे पर, सबसे कम दर पर। दो बच्चों वाले परिवारों को कुछ नहीं मिलता।"
+      "t": "**भाई-बहन छूट सीमित है** — यह केवल तीसरे बच्चे पर, सबसे कम दर पर मिलती है, इसलिए दो बच्चों वाले परिवारों को यह छूट नहीं मिलती।"
     },
     {
-      "text": "**Club fees are invisible before enrollment.** You cannot price the 8-week club sessions without already receiving the parent Focus email.",
-      "of": "ff400f49",
+      "text": "**Club fees are shared after enrollment.** Prices for the 8-week club sessions go out in the parent Focus email, so ask the school for them before you enroll.",
+      "of": "25c0c0f8",
       "at": [
         "charlotte-christian:verdict.watchouts[6]"
       ],
-      "t": "**नामांकन से पहले club शुल्क दिखते ही नहीं।** अभिभावकों वाला Focus ईमेल मिले बिना आप 8-सप्ताह के club सत्रों की कीमत जान ही नहीं सकते।"
+      "t": "**club के शुल्क नामांकन के बाद बताए जाते हैं।** 8-सप्ताह के club सत्रों की कीमतें अभिभावकों वाले Focus ईमेल में भेजी जाती हैं, इसलिए नामांकन से पहले स्कूल से पूछ लें।"
     },
     {
-      "text": "**Half days cost an extra $25**, so the monthly figure is a floor rather than a ceiling — and no teacher-workday or holiday care is published at all.",
-      "of": "3b3b8aee",
+      "text": "**Half days cost an extra $25**, so your total can run above the monthly figure. The school does not publish any teacher-workday or holiday care.",
+      "of": "5d21089b",
       "at": [
         "charlotte-christian:verdict.watchouts[7]"
       ],
-      "t": "**आधे दिनों पर अतिरिक्त $25 लगते हैं**, इसलिए मासिक आँकड़ा अधिकतम नहीं बल्कि न्यूनतम है — और शिक्षकों के कार्यदिवसों या छुट्टियों के लिए कोई देखभाल प्रकाशित ही नहीं है।"
+      "t": "**आधे दिनों पर अतिरिक्त $25 लगते हैं**, इसलिए आपका कुल ख़र्च मासिक आँकड़े से ऊपर जा सकता है। स्कूल शिक्षकों के कार्यदिवसों या छुट्टियों के लिए कोई देखभाल प्रकाशित नहीं करता।"
     },
     {
       "text": "What do the 8-week after-school clubs actually cost, and can I see the current catalog with days of the week and grade ranges?",
@@ -3170,12 +3167,12 @@
       "t": "Conference और professional दिन"
     },
     {
-      "text": "the program runs full-day \"at a separate cost\" — the amount is never stated",
-      "of": "89d96428",
+      "text": "the program runs full-day at a separate cost, and the school does not publish the amount",
+      "of": "43551536",
       "at": [
         "charlotte-country-day:coverage.facts[3].text"
       ],
-      "t": "कार्यक्रम पूरे दिन चलता है \"at a separate cost\" — राशि कहीं नहीं बताई गई"
+      "t": "कार्यक्रम अलग शुल्क पर पूरे दिन चलता है, और स्कूल राशि प्रकाशित नहीं करता"
     },
     {
       "text": "The only before-school care published for the school year is the Lower School’s free Supervised Morning Wait, 7:15–7:45 a.m. Nothing earlier, and nothing for Middle School, is published.",
@@ -3186,12 +3183,12 @@
       "t": "स्कूल-वर्ष के लिए प्रकाशित एकमात्र स्कूल-पूर्व देखभाल Lower School का मुफ़्त Supervised Morning Wait (निगरानी में सुबह का इंतज़ार) है, 7:15–7:45 a.m. इससे पहले का कुछ भी, और Middle School के लिए कुछ भी, प्रकाशित नहीं है।"
     },
     {
-      "text": "School holiday and break coverage is not published at all, and the full-day conference-day rate is described only as \"a separate cost\".",
-      "of": "0c9f32b9",
+      "text": "The school does not say whether it offers care on school holidays and breaks. Full-day care on conference days has a separate cost, and the school does not publish the rate.",
+      "of": "b1e818a4",
       "at": [
         "charlotte-country-day:coverage.flags[1].text"
       ],
-      "t": "स्कूल की छुट्टियों और अवकाश के दौरान कवरेज के बारे में कुछ भी प्रकाशित नहीं है, और conference वाले दिनों की पूरे-दिन की दर को केवल \"a separate cost\" कहकर छोड़ दिया गया है।"
+      "t": "स्कूल यह नहीं बताता कि वह छुट्टियों और अवकाश के दौरान देखभाल देता है या नहीं। conference वाले दिनों की पूरे-दिन की देखभाल का शुल्क अलग है, और स्कूल उसकी दर प्रकाशित नहीं करता।"
     },
     {
       "text": "Registration for 2026-27 closed on **5 June 2026**. A family enrolling now may be routed to $19/hour drop-in or a waitlist; post-deadline availability is not published.",
@@ -3563,12 +3560,12 @@
       "t": "सहायता के कुल आँकड़े दो लाइव पृष्ठों पर अलग हैं (2026-11-22 को दोबारा पढ़े गए, plan consistency4 CCD-T3): ट्यूशन पृष्ठ **341 छात्रों को $9.4 मिलियन** बताता है, Fast Facts **347 को $10.1 मिलियन**। दोनों में से किसी पर तारीख़ नहीं है। दोनों दिखाए गए हैं, और किसी एक को सही नहीं चुना गया।"
     },
     {
-      "text": "Extended Day is framed around working families — \"more than 50 percent of our two-parent families are dual income,\" and the program is built to match.",
-      "of": "85d2b10e",
+      "text": "Extended Day is built around working families: the school says more than 50 percent of its two-parent families have two incomes.",
+      "of": "4917b7c3",
       "at": [
         "charlotte-country-day:dayInside.headline"
       ],
-      "t": "Extended Day को कामकाजी परिवारों को ध्यान में रखकर पेश किया गया है — \"more than 50 percent of our two-parent families are dual income,\" और कार्यक्रम उसी के अनुरूप बनाया गया है।"
+      "t": "Extended Day कामकाजी परिवारों को ध्यान में रखकर बनाया गया है: स्कूल के अनुसार, दो अभिभावकों वाले उसके 50 प्रतिशत से ज़्यादा परिवारों में दोनों कमाते हैं।"
     },
     {
       "text": "The school publishes the parts of the afternoon but never puts them in order with clock times. What it does publish in detail is when enrichment starts. JK, Kindergarten and grades 3–4 classes start at dismissal. Grades 1–2 wait 15 minutes, Middle School 10 and Upper School 30.",
@@ -3683,6 +3680,17 @@
       "t": "17:1 अनुपात पर पूरा एक घंटा; कक्षा 9–12 के लिए 3:45–4:45, 20:1 पर"
     },
     {
+      "text": "What the program offers",
+      "of": "88067757",
+      "at": [
+        "charlotte-country-day:dayInside.wordsTitle",
+        "cannon:dayInside.wordsTitle",
+        "carmel-christian:dayInside.wordsTitle",
+        "gaston-day:dayInside.wordsTitle"
+      ],
+      "t": "इस कार्यक्रम में क्या-क्या मिलता है"
+    },
+    {
       "text": "homework time",
       "of": "a3f22180",
       "at": [
@@ -3733,20 +3741,20 @@
       "t": "आत्मीय और सुव्यवस्थित"
     },
     {
-      "text": "\"Our Extended Day program provides a warm, structured environment for students from JK through grade 8. Whether attending daily or dropping in occasionally, students enjoy a mix of homework time, outdoor play, games, enrichment, and a healthy snack.\" The school’s own feature describes it as \"a home away from home filled with connection, creativity, and exploration\", and names real activities — collaborative art, board games, Lego building, and playground time with **Peaches, the school dog**. Upper School students, who have no Extended Day of their own, appear in the program as cross-grade helpers.",
-      "of": "76226130",
+      "text": "The school describes Extended Day as a warm, structured place for students from JK through grade 8. Whether they come every day or drop in now and then, students get a mix of homework time, outdoor play, games, enrichment and a healthy snack. The school calls it a home away from home. Children make art together, play board games, build with Lego and spend playground time with **Peaches, the school dog**. Upper School students, who have no Extended Day of their own, help out in the program.",
+      "of": "5366ea61",
       "at": [
         "charlotte-country-day:dayInside.wordsText"
       ],
-      "t": "\"Our Extended Day program provides a warm, structured environment for students from JK through grade 8. Whether attending daily or dropping in occasionally, students enjoy a mix of homework time, outdoor play, games, enrichment, and a healthy snack.\" स्कूल का अपना लेख इसे \"a home away from home filled with connection, creativity, and exploration\" बताता है, और असली गतिविधियों के नाम गिनाता है — सामूहिक कला, board games, Lego निर्माण, और **Peaches, स्कूल के कुत्ते** के साथ खेल के मैदान में समय। Upper School के छात्र, जिनका अपना कोई Extended Day नहीं है, इस कार्यक्रम में अलग-अलग कक्षाओं के बच्चों की मदद करने वालों के रूप में दिखाई देते हैं।"
+      "t": "स्कूल Extended Day को JK से कक्षा 8 तक के छात्रों के लिए एक आत्मीय और व्यवस्थित जगह बताता है। बच्चे रोज़ आएँ या कभी-कभार drop-in करें, उन्हें होमवर्क का समय, बाहर खेलना, तरह-तरह के खेल, enrichment और सेहतमंद नाश्ता, सब मिलता है। स्कूल इसे घर से दूर एक घर कहता है। बच्चे मिलकर कला बनाते हैं, board games खेलते हैं, Lego से चीज़ें बनाते हैं और खेल के मैदान में **Peaches, स्कूल के कुत्ते** के साथ समय बिताते हैं। Upper School के छात्र, जिनका अपना कोई Extended Day नहीं है, इस कार्यक्रम में हाथ बँटाते हैं।"
     },
     {
-      "text": "The enrichment catalog is invisible to prospective families. The school advertises \"more than 25 after-school enrichment classes\". Its examples: music · art · science · chess · karate · cheerleading · field hockey · baseball · volleyball · SAT/ACT prep · coding · drama · robotics. But the class list sits behind the SchoolDoc registration portal, so it is not public. No public page gives names with days, grades and fees.",
-      "of": "4739d2d5",
+      "text": "The school says it offers more than 25 after-school enrichment classes. Its examples: music · art · science · chess · karate · cheerleading · field hockey · baseball · volleyball · SAT/ACT prep · coding · drama · robotics. The full class list, with days, grades and fees, is inside the SchoolDoc registration portal and is not public. Ask the school for a copy.",
+      "of": "b67ac3ed",
       "at": [
         "charlotte-country-day:dayInside.flags[0].text"
       ],
-      "t": "enrichment की सूची संभावित परिवारों को दिखती ही नहीं। स्कूल \"more than 25 after-school enrichment classes\" का प्रचार करता है। उसके उदाहरण: संगीत · कला · विज्ञान · chess · karate · cheerleading · field hockey · baseball · volleyball · SAT/ACT की तैयारी · coding · नाटक · robotics। पर कक्षाओं की सूची SchoolDoc पंजीकरण portal के पीछे रहती है, इसलिए वह सार्वजनिक नहीं है। कोई सार्वजनिक पृष्ठ नामों के साथ दिन, कक्षाएँ और शुल्क नहीं देता।"
+      "t": "स्कूल का कहना है कि वह 25 से ज़्यादा after-school enrichment कक्षाएँ देता है। उसके उदाहरण: संगीत · कला · विज्ञान · chess · karate · cheerleading · field hockey · baseball · volleyball · SAT/ACT की तैयारी · coding · नाटक · robotics। दिन, कक्षा-श्रेणी और शुल्क समेत पूरी सूची SchoolDoc पंजीकरण portal के भीतर है और सार्वजनिक नहीं है। स्कूल से उसकी एक प्रति माँग लें।"
     },
     {
       "text": "Published enrichment session prices are **$260 for a 7-week full session** (about $37/class) and **$225 for a 3-week mini** (about $75/class), across four cycles a year — Fall, Mini-Winter, Winter and Mini-Spring.",
@@ -3813,12 +3821,12 @@
       "t": "**खुले वेब पर पूरी दर-सूची।** अनुबंध, drop-in, विलंब और बदलाव के सभी शुल्क प्रकाशित हैं — कहीं \"call for pricing\" नहीं।"
     },
     {
-      "text": "**Built for working parents by design**, and the school says so: \"more than 50 percent of our two-parent families are dual income\".",
-      "of": "6a4234c0",
+      "text": "**Built with working parents in mind.** The school says more than 50 percent of its two-parent families have two incomes.",
+      "of": "08014ef5",
       "at": [
         "charlotte-country-day:verdict.strengths[2]"
       ],
-      "t": "**डिज़ाइन से ही कामकाजी अभिभावकों के लिए बना**, और स्कूल खुद यह कहता है: \"more than 50 percent of our two-parent families are dual income\"।"
+      "t": "**कामकाजी अभिभावकों को ध्यान में रखकर बना।** स्कूल के अनुसार, दो अभिभावकों वाले उसके 50 प्रतिशत से ज़्यादा परिवारों में दोनों कमाते हैं।"
     },
     {
       "text": "**Enrichment starts soon after dismissal**, with published per-grade ratios. JK, Kindergarten and grades 3–4 start at the bell. Grades 1–2 wait 15 minutes, Middle School 10 and Upper School 30.",
@@ -3909,12 +3917,12 @@
       "t": "**कोई प्रकाशित दैनिक समय-सारिणी नहीं।** हिस्सों की सूची तो है, पर उन्हें क्रम में कभी नहीं रखा गया, और होमवर्क में मदद के लिए स्टाफ़ का कोई ढाँचा नहीं है।"
     },
     {
-      "text": "**The enrichment catalog is invisible** to prospective families — it sits behind a registration portal.",
-      "of": "a540045a",
+      "text": "**The enrichment class list is not public.** It is inside the registration portal, so ask the school to share it.",
+      "of": "7cbf0e0b",
       "at": [
         "charlotte-country-day:verdict.watchouts[6]"
       ],
-      "t": "**enrichment की सूची संभावित परिवारों को दिखती ही नहीं** — वह एक पंजीकरण portal के पीछे है।"
+      "t": "**enrichment कक्षाओं की सूची सार्वजनिक नहीं है।** वह पंजीकरण portal के भीतर है, इसलिए स्कूल से उसे साझा करने को कहें।"
     },
     {
       "text": "**Four portals, four logins** — Extended Day on Veracross, enrichment on SchoolDoc, summer on CampDoc, swim on Jackrabbit.",
@@ -4061,12 +4069,12 @@
       "t": "एक ही समान कार्यक्रम JrK से कक्षा 8 तक 3:00 से 6:00 p.m. तक कवरेज देता है — न आयु के आधार पर कोई कटौती, न Lower और Middle School के बीच कोई बँटवारा, और साथ में एक असली drop-in विकल्प।"
     },
     {
-      "text": "Upper School has nothing. Every division dismisses at 3:00, so the coverage question here is simply whether a child is in grade 8 or below.",
-      "of": "1911c3e1",
+      "text": "Upper School does not have an after-school program. Every division dismisses at 3:00, so the coverage question here is simply whether a child is in grade 8 or below.",
+      "of": "8e92d1bc",
       "at": [
         "cannon:coverage.subhead"
       ],
-      "t": "Upper School के लिए कुछ नहीं है। हर division की छुट्टी 3:00 पर होती है, इसलिए यहाँ कवरेज का सवाल बस इतना है कि बच्चा कक्षा 8 में या उससे नीचे है या नहीं।"
+      "t": "Upper School के लिए after-school कार्यक्रम नहीं है। हर division की छुट्टी 3:00 पर होती है, इसलिए यहाँ कवरेज का सवाल बस इतना है कि बच्चा कक्षा 8 में या उससे नीचे है या नहीं।"
     },
     {
       "text": "The price on the bar is the **full-time annual rate — 5 days a week**, and Cannon publishes a single annual figure rather than a monthly one. 1–4 days a week runs $1,018–$3,290, or skip the contract entirely at $11.50 an hour; open **The Cost Planner** below for the full ladder. These are 2025-26 rates — no 2026-27 card is published.",
@@ -4165,12 +4173,12 @@
       "t": "रोज़ nut-free नाश्ता दिया जाता है; कुछ में दूध-उत्पाद या gluten हो सकता है"
     },
     {
-      "text": "Teacher-workday and holiday coverage is not published at all — only early-dismissal days are addressed.",
-      "of": "ad7ef780",
+      "text": "The school offers care on early-dismissal days. It does not say whether there is care on teacher workdays and holidays.",
+      "of": "f6961e0c",
       "at": [
         "cannon:coverage.flags[0].text"
       ],
-      "t": "शिक्षकों के कार्यदिवसों और छुट्टियों की कवरेज के बारे में कुछ भी प्रकाशित नहीं है — केवल जल्दी छुट्टी वाले दिनों की बात की गई है।"
+      "t": "स्कूल जल्दी छुट्टी वाले दिनों में देखभाल देता है। वह यह नहीं बताता कि शिक्षकों के कार्यदिवसों और छुट्टियों पर देखभाल मिलती है या नहीं।"
     },
     {
       "text": "JrK and Kindergarten dismissal is not published separately; both are grouped under Lower School’s 3:00 p.m.",
@@ -4197,12 +4205,12 @@
       "t": "Cannon After School की कीमत प्रति सप्ताह दिनों के आधार पर एक ही वार्षिक अनुबंध के रूप में तय करता है — साथ में $11.50 प्रति घंटा वाला एक असली drop-in विकल्प, जिसमें कोई अनुबंध नहीं।"
     },
     {
-      "text": "These rates are 2025-26, the most recent published, and they survive only on an orphaned backup page — the live fee pages carry no dollar figures whatsoever.",
-      "of": "54c0fd77",
+      "text": "These rates are 2025-26, the most recent published. They come from an older page on the school’s site, because its current pages do not give After School prices.",
+      "of": "ae52df7b",
       "at": [
         "cannon:cost.subhead"
       ],
-      "t": "ये दरें 2025-26 की हैं, जो सबसे हाल में प्रकाशित हैं, और ये केवल एक अनाथ backup पृष्ठ पर बची हैं — चालू शुल्क पृष्ठों पर डॉलर के आँकड़े हैं ही नहीं।"
+      "t": "ये दरें 2025-26 की हैं, जो सबसे हाल में प्रकाशित हैं। ये स्कूल की साइट के एक पुराने पृष्ठ से ली गई हैं, क्योंकि उसके मौजूदा पृष्ठ After School की कीमतें नहीं बताते।"
     },
     {
       "text": "annual contract",
@@ -4277,20 +4285,20 @@
       "t": "पंजीकरण Veracross के ज़रिये होता है। **$1/मिनट का विलंब शुल्क drop-in परिवारों पर भी लगता है** — 20 मिनट की देरी पर $20, जो प्रति-घंटा दर से लगभग दोगुना है। पंजीकरण शुल्क की छूट 2025-26 में 1 अगस्त से पहले नामांकन कराने से जुड़ी थी; यह दोहराई जाएगी या नहीं, यह प्रकाशित नहीं है।"
     },
     {
-      "text": "Every figure above is **2025-26, not 2026-27**. No current rate card is published anywhere — the live Back-to-School Center was emptied and now simply points families to the My Cannon Portal. Treat these as a one-cycle-old floor and expect an increase.",
-      "of": "3450b8eb",
+      "text": "Every figure above is **2025-26, not 2026-27**. The school does not publish its current rates. Its Back-to-School Center now points families to the My Cannon Portal. These rates are one year old, so expect an increase.",
+      "of": "0b8525a9",
       "at": [
         "cannon:cost.flags[0].text"
       ],
-      "t": "ऊपर का हर आँकड़ा **2025-26 का है, 2026-27 का नहीं**। मौजूदा दर-सूची कहीं प्रकाशित नहीं है — चालू Back-to-School Center खाली कर दिया गया है और अब वह परिवारों को बस My Cannon Portal की ओर भेज देता है। इन्हें एक चक्र पुरानी न्यूनतम सीमा मानें और बढ़ोतरी की उम्मीद रखें।"
+      "t": "ऊपर का हर आँकड़ा **2025-26 का है, 2026-27 का नहीं**। स्कूल अपनी मौजूदा दरें प्रकाशित नहीं करता। उसका Back-to-School Center अब परिवारों को My Cannon Portal पर भेजता है। ये दरें एक साल पुरानी हैं, इसलिए बढ़ोतरी की उम्मीद रखें।"
     },
     {
-      "text": "The pricing is effectively hidden from families looking at the school. The rate card exists only on an orphaned backup URL inside a collapsed accordion. The program page, the tuition page and the official Non-Tuition Fees PDF all omit it. That PDF even lists \"After School Program\" and \"Beyond the Bell\" as fee-bearing, but gives them no amount. Yet the PDF prices many other items, down to a $98 AP exam.",
-      "of": "c3e72dfd",
+      "text": "After School prices are hard to find if your child is not enrolled yet. The rates are on an older page of the school’s site. They are not on the program page, the tuition page or the Non-Tuition Fees PDF. That PDF lists \"After School Program\" and \"Beyond the Bell\" as having fees, but without amounts. It does price many other items, down to a $98 AP exam.",
+      "of": "15d6f238",
       "at": [
         "cannon:cost.flags[1].text"
       ],
-      "t": "स्कूल को देख रहे परिवारों से कीमतें व्यावहारिक रूप से छिपी हुई हैं। दर-सूची केवल एक अनाथ backup URL पर, एक बंद accordion के भीतर मौजूद है। कार्यक्रम पृष्ठ, ट्यूशन पृष्ठ और आधिकारिक Non-Tuition Fees PDF, सब उसे छोड़ देते हैं। वह PDF तो \"After School Program\" और \"Beyond the Bell\" को शुल्क-सहित सूचीबद्ध करता है, पर उनके सामने कोई राशि नहीं देता। फिर भी वह PDF कई दूसरी चीज़ों की कीमत बताता है, $98 वाली AP exam तक की।"
+      "t": "अगर आपका बच्चा अभी यहाँ नहीं पढ़ता, तो After School की कीमतें ढूँढ़ना मुश्किल है। दरें स्कूल की साइट के एक पुराने पृष्ठ पर हैं। वे न कार्यक्रम पृष्ठ पर हैं, न ट्यूशन पृष्ठ पर, न Non-Tuition Fees PDF में। वह PDF \"After School Program\" और \"Beyond the Bell\" को शुल्क वाली चीज़ों में गिनता है, पर राशि नहीं देता। कई दूसरी चीज़ों की कीमत वह बताता है, $98 वाली AP exam तक की।"
     },
     {
       "text": "Sibling discounts, financial-aid applicability to After School, and the billing cadence — annual up front, per semester, or monthly — are all unpublished.",
@@ -4309,12 +4317,12 @@
       "t": "यह सीढ़ी ज़्यादा उपयोग करने वालों को फ़ायदा देती है: पाँच दिन ($3,784) की कीमत एक दिन की दर से केवल लगभग **3.7 गुना** है, इसलिए हर अतिरिक्त दिन लगातार सस्ता पड़ता जाता है। पाँच दिन की देखभाल JrK की ट्यूशन का लगभग 13% है।"
     },
     {
-      "text": "The school describes homework help, sports, art, cooking, nature and a garden — but never says when any of it happens.",
-      "of": "d66b80d3",
+      "text": "The school describes homework help, sports, art, cooking, nature and a garden. It does not publish a daily schedule.",
+      "of": "02c42d64",
       "at": [
         "cannon:dayInside.headline"
       ],
-      "t": "स्कूल होमवर्क में मदद, खेल, कला, खाना बनाना, प्रकृति और एक बगीचे का वर्णन करता है — पर यह कभी नहीं बताता कि इनमें से कुछ भी कब होता है।"
+      "t": "स्कूल होमवर्क में मदद, खेल, कला, खाना बनाना, प्रकृति और एक बगीचे के बारे में बताता है। वह दैनिक समय-सारिणी प्रकाशित नहीं करता।"
     },
     {
       "text": "What Cannon does publish in real detail is Beyond the Bell, with three 10-week enrichment sessions a year. Every class has a day, a grade band, a provider or role, and a fee.",
@@ -4381,12 +4389,12 @@
       "t": "बगीचा"
     },
     {
-      "text": "\"Cannon School’s After School Program (ASP) provides students in grades JrK - 8 with a safe, nurturing environment. Students have the opportunity to receive assistance with their homework, play sports, participate in art activities, cook, discover and explore nature, and experience cultivating and observing our garden.\" The school adds that experiences \"foster their individual, developmental, social, and emotional needs\" so that \"the students truly become adaptive experts\". The Admission FAQs stress the flexibility: care \"can be used on an as-needed, drop-in basis\".",
-      "of": "2bdca07e",
+      "text": "The After School Program (ASP) is for students in grades JrK - 8, and the school describes it as a safe, nurturing environment. Students can get help with homework, play sports, make art, cook, explore nature, and tend and observe the school garden. The school says the experiences support each child’s individual, developmental, social and emotional needs, and help students become adaptive experts. Care is flexible too: families can use it as needed, on a drop-in basis.",
+      "of": "121d7494",
       "at": [
         "cannon:dayInside.wordsText"
       ],
-      "t": "\"Cannon School’s After School Program (ASP) provides students in grades JrK - 8 with a safe, nurturing environment. Students have the opportunity to receive assistance with their homework, play sports, participate in art activities, cook, discover and explore nature, and experience cultivating and observing our garden.\" स्कूल यह भी जोड़ता है कि ये अनुभव \"foster their individual, developmental, social, and emotional needs\" ताकि \"the students truly become adaptive experts\"। Admission FAQs लचीलेपन पर ज़ोर देते हैं: देखभाल \"can be used on an as-needed, drop-in basis\"।"
+      "t": "After School Program (ASP) कक्षा JrK - 8 के छात्रों के लिए है, और स्कूल इसे एक सुरक्षित, स्नेह भरा माहौल बताता है। छात्र होमवर्क में मदद ले सकते हैं, खेल सकते हैं, कला बना सकते हैं, खाना बना सकते हैं, प्रकृति को जान सकते हैं, और स्कूल के बगीचे की देखभाल और अवलोकन कर सकते हैं। स्कूल का कहना है कि ये अनुभव हर बच्चे की व्यक्तिगत, विकास-संबंधी, सामाजिक और भावनात्मक ज़रूरतों में सहारा देते हैं, और छात्रों को परिस्थिति के अनुसार ढलने वाले विशेषज्ञ बनने में मदद करते हैं। देखभाल लचीली भी है: परिवार ज़रूरत के हिसाब से, drop-in आधार पर इसका उपयोग कर सकते हैं।"
     },
     {
       "text": "Beyond the Bell — Session 2, 2026–27",
@@ -4810,20 +4818,20 @@
       "t": "खुद After School Program के लिए न घंटे-दर-घंटे की दिनचर्या प्रकाशित है और न स्टाफ़-प्रति-बच्चा अनुपात। Middle School का कोई अलग कार्यक्रम-विवरण नहीं है: कक्षा 5–8 उसी JrK–8 कार्यक्रम के भीतर आते हैं।"
     },
     {
-      "text": "An unusually flexible program for occasional users, with a deep published enrichment catalog — wrapped in pricing that is technically public but practically invisible.",
-      "of": "c1ab6ae3",
+      "text": "An unusually flexible program for occasional users, with a deep enrichment catalog. The After School prices are hard to find, though.",
+      "of": "c748acc2",
       "at": [
         "cannon:verdict.headline"
       ],
-      "t": "कभी-कभार उपयोग करने वालों के लिए एक असामान्य रूप से लचीला कार्यक्रम, और प्रकाशित enrichment सूची गहरी — पर यह सब ऐसी कीमतों में लिपटा है जो तकनीकी रूप से सार्वजनिक हैं, पर व्यावहारिक रूप से दिखती ही नहीं।"
+      "t": "कभी-कभार उपयोग करने वालों के लिए एक असामान्य रूप से लचीला कार्यक्रम, जिसकी enrichment सूची भी गहरी है। हाँ, After School की कीमतें ढूँढ़ना मुश्किल है।"
     },
     {
-      "text": "The rate card survives only on an orphaned backup page, the figures are a year old, and grades 9–12 get nothing.",
-      "of": "428a4129",
+      "text": "The rates come from an older page on the school’s site and are a year old, and there is no program for grades 9–12.",
+      "of": "c4942a9e",
       "at": [
         "cannon:verdict.subhead"
       ],
-      "t": "दर-सूची केवल एक अनाथ backup पृष्ठ पर बची है, आँकड़े साल भर पुराने हैं, और कक्षा 9–12 को कुछ नहीं मिलता।"
+      "t": "दरें स्कूल की साइट के एक पुराने पृष्ठ से हैं और साल भर पुरानी हैं, और कक्षा 9–12 के लिए कोई कार्यक्रम नहीं है।"
     },
     {
       "text": "**Long, uniform coverage** — 3:00 to 6:00 p.m. every regular day across the whole JrK–8 span, with no age-based cutoff and no split Lower/Middle program.",
@@ -4890,12 +4898,12 @@
       "t": "**कक्षा 9–12 के लिए after-school कवरेज है ही नहीं।** जिस परिवार में एक Upper School और एक Lower School का बच्चा हो, उसे केवल एक के लिए देखभाल मिलती है।"
     },
     {
-      "text": "**The pricing is practically hidden.** The rate card exists only on an orphaned backup URL inside a collapsed accordion, while the live page, the tuition page and the official fee PDF all omit it. A family doing normal research will not find it.",
-      "of": "6f337713",
+      "text": "**The prices are hard to find.** The rates are on an older page of the school’s site, not on the current program page, the tuition page or the fee PDF. Most families will need to ask the school for them.",
+      "of": "e901eacb",
       "at": [
         "cannon:verdict.watchouts[1]"
       ],
-      "t": "**कीमतें व्यावहारिक रूप से छिपी हुई हैं।** दर-सूची केवल एक अनाथ backup URL पर, एक बंद accordion के भीतर मौजूद है, जबकि चालू पृष्ठ, ट्यूशन पृष्ठ और आधिकारिक शुल्क PDF, सब उसे छोड़ देते हैं। सामान्य खोजबीन करने वाले परिवार को वह नहीं मिलेगी।"
+      "t": "**कीमतें ढूँढ़ना मुश्किल है।** दरें स्कूल की साइट के एक पुराने पृष्ठ पर हैं, न कि मौजूदा कार्यक्रम पृष्ठ, ट्यूशन पृष्ठ या शुल्क PDF में। ज़्यादातर परिवारों को इनके लिए स्कूल से पूछना पड़ेगा।"
     },
     {
       "text": "**The published rates are 2025-26**, so expect an increase for 2026-27 that is not yet knowable.",
@@ -5122,12 +5130,12 @@
       "t": "एक सीढ़ी, कई गुना: प्रति 90-मिनट सत्र $58–$248 महीना, प्रति सप्ताह दिनों से गुणा — इसलिए असली लागत यह है कि आपका dismissal समय कितने सत्र थोपता है।"
     },
     {
-      "text": "August and December bill at exactly half, which is why the school’s own annual table ($522–$6,696 \"for 10 Months\") is cheaper than ten times the monthly rate.",
-      "of": "5afd7613",
+      "text": "August and December bill at exactly half. That is why the school’s annual price for 10 months ($522–$6,696) is cheaper than ten times the monthly rate.",
+      "of": "bbac81da",
       "at": [
         "covenant-day:cost.subhead"
       ],
-      "t": "अगस्त और दिसंबर ठीक आधे पर बिल होते हैं, यही वजह है कि स्कूल की अपनी वार्षिक तालिका ($522–$6,696 \"for 10 Months\") मासिक दर के दस गुना से सस्ती है।"
+      "t": "अगस्त और दिसंबर का बिल ठीक आधा होता है। इसीलिए स्कूल की 10 महीनों की वार्षिक कीमत ($522–$6,696) मासिक दर के दस गुना से सस्ती है।"
     },
     {
       "text": "10 billing months (Aug & Dec at half rate)",
@@ -5194,12 +5202,12 @@
       "t": "स्कूल की अपनी वार्षिक तालिका इसे खरीदने का सस्ता तरीका है।"
     },
     {
-      "text": "Priced \"for 10 Months,\" one session five days a week is **$2,232** (vs. $2,480 at 10× monthly) and the full three-session, five-day JK/K stack is **$6,696** — the half-rate August and December are baked in. Before-school care from 7:30 a.m. is free either way.",
-      "of": "1329b6d8",
+      "text": "Priced for 10 months, one session five days a week is **$2,232** (vs. $2,480 at 10× monthly) and the full three-session, five-day JK/K stack is **$6,696** — the half-rate August and December are baked in. Before-school care from 7:30 a.m. is free either way.",
+      "of": "4d139776",
       "at": [
         "covenant-day:cost.aside.text"
       ],
-      "t": "\"for 10 Months\" कीमत में, सप्ताह में पाँच दिन एक सत्र **$2,232** है (मासिक के 10× पर $2,480 के मुकाबले) और पूरा तीन-सत्र, पाँच-दिन का JK/K स्टैक **$6,696** है — आधी-दर वाले अगस्त और दिसंबर इसमें शामिल हैं। 7:30 a.m. से before-school देखभाल दोनों ही तरह मुफ़्त है।"
+      "t": "10 महीनों की कीमत में, सप्ताह में पाँच दिन एक सत्र **$2,232** है (मासिक के 10× पर $2,480 के मुकाबले) और JK/K के लिए सप्ताह में पाँच दिन पूरे तीन सत्र **$6,696** हैं — आधी दर वाले अगस्त और दिसंबर इसमें शामिल हैं। 7:30 a.m. से स्कूल-पूर्व देखभाल दोनों ही तरह मुफ़्त है।"
     },
     {
       "text": "$20 / session",
@@ -5250,20 +5258,20 @@
       "t": "Extended Day पेज पर दरें बिना तारीख के हैं — बजट बनाने से पहले पुष्टि करें कि वे 2026–27 के लिए मौजूदा हैं।"
     },
     {
-      "text": "An unusually parent-friendly entry price — free morning care, $20 drop-ins — with a session system that quietly triples for the youngest families.",
-      "of": "e798e2dd",
+      "text": "An unusually parent-friendly entry price — free morning care, $20 drop-ins — with a session system that triples the cost for the youngest families.",
+      "of": "dcf7003c",
       "at": [
         "covenant-day:verdict.headline"
       ],
-      "t": "असामान्य रूप से अभिभावक-अनुकूल प्रवेश कीमत — मुफ़्त सुबह की देखभाल, $20 drop-in — एक सत्र प्रणाली के साथ जो सबसे छोटे परिवारों के लिए चुपचाप तिगुनी हो जाती है।"
+      "t": "असामान्य रूप से अभिभावक-अनुकूल शुरुआती कीमत — सुबह की मुफ़्त देखभाल, $20 drop-in — पर सत्र प्रणाली ऐसी कि सबसे छोटे बच्चों वाले परिवारों की लागत तिगुनी हो जाती है।"
     },
     {
-      "text": "Coverage runs to a 6:00 p.m. close; the catalog opacity is the one real gap.",
-      "of": "a8bc3d13",
+      "text": "Care runs until 6:00 p.m. The one real gap is that you need a login to see the enrichment classes.",
+      "of": "45c3554c",
       "at": [
         "covenant-day:verdict.subhead"
       ],
-      "t": "कवरेज 6:00 p.m. के समापन समय तक चलता है; catalog की अपारदर्शिता एकमात्र असली कमी है।"
+      "t": "देखभाल 6:00 p.m. तक चलती है। असली कमी बस एक है: enrichment कक्षाएँ देखने के लिए login चाहिए।"
     },
     {
       "text": "**Free before-school care from 7:30 a.m., school-wide**. The Wednesday 8:50 late start is absorbed free too.",
@@ -5290,12 +5298,12 @@
       "t": "**JK–8 के लिए 6:00 p.m. तक कवरेज**।"
     },
     {
-      "text": "**The published pricing is complete and current-looking** — monthly and annual tables both, on a live page, with the August/December rule stated in plain words.",
-      "of": "fd71c89a",
+      "text": "**The school publishes its full pricing, and it looks up to date**. You get both monthly and annual tables, with the August/December rule in plain words.",
+      "of": "0523c944",
       "at": [
         "covenant-day:verdict.strengths[3]"
       ],
-      "t": "**प्रकाशित मूल्य पूर्ण और मौजूदा दिखता है** — मासिक और वार्षिक दोनों तालिकाएँ, एक live पेज पर, अगस्त/दिसंबर नियम सरल शब्दों में कहा गया।"
+      "t": "**स्कूल अपनी पूरी कीमतें प्रकाशित करता है, और वे ताज़ा लगती हैं**। आपको मासिक और वार्षिक दोनों तालिकाएँ मिलती हैं, और अगस्त/दिसंबर का नियम सरल शब्दों में लिखा है।"
     },
     {
       "text": "**The session system compounds for JK/K**: a 1:30 dismissal means three stacked sessions to reach 6:00. That is $744 a month at the monthly rate. The single-session headline is $248, which is easy to misread as the full cost.",
@@ -5314,20 +5322,20 @@
       "t": "**कक्षा 9–12 के लिए कोई aftercare नहीं** — high schoolers 3:15 पर खेल या गतिविधियों में छूटते हैं, किसी पर्यवेक्षित कार्यक्रम में नहीं।"
     },
     {
-      "text": "**The enrichment catalog is invisible** — five category names and a login wall. No class, day, grade band or fee is public.",
-      "of": "fcb2d2d7",
+      "text": "**You need a login to see the enrichment classes**. The public site gives five category names, but no class, day, grade band or fee.",
+      "of": "a23439da",
       "at": [
         "covenant-day:verdict.watchouts[2]"
       ],
-      "t": "**enrichment catalog अदृश्य है** — पाँच श्रेणी के नाम और एक login दीवार। कोई कक्षा, दिन, कक्षा-श्रेणी या शुल्क सार्वजनिक नहीं है।"
+      "t": "**enrichment कक्षाएँ देखने के लिए login चाहिए**। सार्वजनिक साइट पाँच श्रेणियों के नाम देती है, पर कोई कक्षा, दिन, कक्षा-श्रेणी या शुल्क नहीं।"
     },
     {
-      "text": "**No late-pickup fee is published**, which usually means one exists in the parent handbook — ask.",
-      "of": "fbffe09a",
+      "text": "**The school does not publish a late-pickup fee**. There may be one in the parent handbook, so ask.",
+      "of": "4155b232",
       "at": [
         "covenant-day:verdict.watchouts[3]"
       ],
-      "t": "**कोई देर-से-pickup शुल्क प्रकाशित नहीं है**, जिसका आमतौर पर मतलब है कि एक अभिभावक पुस्तिका में मौजूद है — पूछें।"
+      "t": "**स्कूल देर से pickup का शुल्क प्रकाशित नहीं करता**। हो सकता है कि अभिभावक पुस्तिका में ऐसा कोई शुल्क हो, इसलिए पूछ लें।"
     },
     {
       "text": "Are the posted Extended Day rates current for 2026–27, and when do they reset?",
@@ -5370,20 +5378,20 @@
       "t": "JK/K परिवारों के लिए: क्या कोई बच्चा कुछ दिन केवल 1:30–3:00 सत्र में आ सकता है और अन्य दिन 6:00 तक रुक सकता है, सत्रों में दिन-गिनती मिलाकर?"
     },
     {
-      "text": "After-school care exists for Traditional Toddler through grade 8 — but the pages describing it have been removed from the school’s site, and no rate has ever been published.",
-      "of": "27feab80",
+      "text": "The school offers after-school care for Traditional Toddler through grade 8. Its website no longer describes the program, and no rate is published.",
+      "of": "61592773",
       "at": [
         "davidson-day:coverage.headline"
       ],
-      "t": "Traditional Toddler से कक्षा 8 तक after-school देखभाल मौजूद है — पर उसका वर्णन करने वाले पृष्ठ स्कूल की साइट से हटा दिए गए हैं, और कोई दर कभी प्रकाशित ही नहीं हुई।"
+      "t": "स्कूल Traditional Toddler से कक्षा 8 तक after-school देखभाल देता है। उसकी वेबसाइट पर अब कार्यक्रम का वर्णन नहीं है, और कोई दर प्रकाशित नहीं है।"
     },
     {
-      "text": "The dismissal times below are current and live. The program hours come from a saved copy of a 2020 page that no longer exists, and they no longer line up with the current bell schedule.",
-      "of": "1aa7e8f1",
+      "text": "The dismissal times below are current. The program hours are from the school’s 2020 page, which is no longer online, and they do not match today’s bell schedule.",
+      "of": "d23779dc",
       "at": [
         "davidson-day:coverage.subhead"
       ],
-      "t": "नीचे दिए गए छुट्टी के समय मौजूदा और चालू हैं। कार्यक्रम के घंटे एक ऐसे पृष्ठ की 2020 की सहेजी गई प्रति से आए हैं जो अब मौजूद नहीं है, और वे अब मौजूदा घंटी-समय-सारिणी से मेल नहीं खाते।"
+      "t": "नीचे दिए गए छुट्टी के समय मौजूदा हैं। कार्यक्रम के घंटे स्कूल के 2020 के पृष्ठ से हैं, जो अब ऑनलाइन नहीं है, और वे आज की घंटी-समय-सारिणी से मेल नहीं खाते।"
     },
     {
       "text": "dismissal 2:45",
@@ -5436,12 +5444,12 @@
       "t": "नाम दर्ज कराना"
     },
     {
-      "text": "the live FAQ says only that \"after-school care sign-ups will be released in **mid-July**\" — late for families planning childcare",
-      "of": "c87855b4",
+      "text": "the school says after-school care sign-ups come out in **mid-July** — late for families planning childcare",
+      "of": "659d8383",
       "at": [
         "davidson-day:coverage.facts[0].text"
       ],
-      "t": "चालू FAQ बस इतना कहता है कि \"after-school care sign-ups will be released in **mid-July**\" — बच्चों की देखभाल की योजना बनाने वाले परिवारों के लिए यह देर है"
+      "t": "स्कूल का कहना है कि after-school देखभाल के पंजीकरण **जुलाई के मध्य** में आते हैं — बच्चों की देखभाल की योजना बनाने वाले परिवारों के लिए यह देर है"
     },
     {
       "text": "Before School Care",
@@ -5484,20 +5492,20 @@
       "t": "archive में दर्ज **TT–8 के लिए 2:45–6:00 p.m.** वाली After School Care अवधि **18 मई 2020 — यानी छह साल पुरानी** पृष्ठ की एक सहेजी गई प्रति से आई है। यह अब मौजूदा समय-सारिणी से मेल नहीं खाती: 2:45 p.m. अब केवल Early Preschool–JK की छुट्टी है, जबकि K–4 की छुट्टी 3:05 पर और कक्षा 5–8 की 3:25 पर होती है। बड़े छात्र अपनी छुट्टी से कवर होते हैं या नहीं, यह अज्ञात है।"
     },
     {
-      "text": "The **Extended Care and After School Programs pages have been removed from the live site entirely**. Both now show a 404 page-not-found error, confirmed in July 2026, and neither appears in the current site map. A 2026-27 family has no published description of the program at all.",
-      "of": "b4938add",
+      "text": "The school’s **Extended Care and After School Programs pages are no longer online**. Both were already gone in July 2026, so the school does not publish a description of the program for 2026-27.",
+      "of": "3da746bb",
       "at": [
         "davidson-day:coverage.flags[1].text"
       ],
-      "t": "**Extended Care और After School Programs वाले पृष्ठ चालू साइट से पूरी तरह हटा दिए गए हैं**। दोनों पर अब 404 \"पृष्ठ नहीं मिला\" त्रुटि दिखती है, जिसकी पुष्टि जुलाई 2026 में हुई, और दोनों में से कोई भी मौजूदा site map में नहीं है। 2026-27 वाले परिवार के पास कार्यक्रम का कोई प्रकाशित विवरण है ही नहीं।"
+      "t": "स्कूल के **Extended Care और After School Programs वाले पृष्ठ अब ऑनलाइन नहीं हैं**। दोनों जुलाई 2026 में ही हट चुके थे, इसलिए स्कूल 2026-27 के लिए कार्यक्रम का कोई विवरण प्रकाशित नहीं करता।"
     },
     {
-      "text": "No summer camp is published on the live site, and no summer page exists in the site map. An archived 2019 camp page and a third-party listing site exist, but the school has not confirmed either one on its own pages. The Learning Enrichment Center’s summer tutoring and therapy are separate: see Learning Support.",
-      "of": "a2ba01c8",
+      "text": "The school does not mention a summer camp on its website. You may come across an old 2019 camp page or a listing on another site, but the school does not confirm either one. The Learning Enrichment Center’s summer tutoring and therapy are separate: see Learning Support.",
+      "of": "37dc6355",
       "at": [
         "davidson-day:coverage.flags[2].text"
       ],
-      "t": "चालू साइट पर कोई summer camp प्रकाशित नहीं है, और site map में कोई summer पृष्ठ भी नहीं है। 2019 का एक archive किया गया camp पृष्ठ और एक तीसरे पक्ष की सूची-साइट मौजूद है, पर स्कूल ने अपने पृष्ठों पर इनमें से किसी की भी पुष्टि नहीं की है। Learning Enrichment Center की गर्मियों की tutoring और थेरेपी अलग हैं: Learning Support देखें।"
+      "t": "स्कूल अपनी वेबसाइट पर किसी summer camp का ज़िक्र नहीं करता। हो सकता है कि आपको 2019 का कोई पुराना camp पृष्ठ या किसी दूसरी साइट पर कोई सूची दिख जाए, पर स्कूल इनमें से किसी की पुष्टि नहीं करता। Learning Enrichment Center की गर्मियों की tutoring और थेरेपी अलग हैं: Learning Support देखें।"
     },
     {
       "text": "Whether care runs on half-days or conference days is not published. The 2026-27 calendar does confirm the dates that would need it — half-days 18 Dec 2026, 15 Apr and 26 May 2027, and conference closures 14–18 Sep 2026, 4 Jan and 16 Apr 2027.",
@@ -5508,28 +5516,28 @@
       "t": "आधे दिनों या conference वाले दिनों में देखभाल चलती है या नहीं, यह प्रकाशित नहीं है। 2026-27 का calendar उन तारीखों की पुष्टि ज़रूर करता है जिन पर इसकी ज़रूरत पड़ेगी — आधे दिन 18 दिसंबर 2026, 15 अप्रैल और 26 मई 2027, और conference के कारण बंद 14–18 सितंबर 2026, 4 जनवरी और 16 अप्रैल 2027।"
     },
     {
-      "text": "The program describes itself as \"a safe, engaging, and nurturing environment for supervised play and homework completion\" — in words from a page that no longer exists.",
-      "of": "52d005ee",
+      "text": "The school has described the program as a safe, engaging and nurturing place for supervised play and homework. That comes from an older page that is no longer online.",
+      "of": "fd1f9f8c",
       "at": [
         "davidson-day:dayInside.headline"
       ],
-      "t": "कार्यक्रम खुद को \"a safe, engaging, and nurturing environment for supervised play and homework completion\" बताता है — ये शब्द एक ऐसे पृष्ठ के हैं जो अब मौजूद नहीं है।"
+      "t": "स्कूल ने इस कार्यक्रम को निगरानी में खेलने और होमवर्क करने के लिए एक सुरक्षित, रोचक और स्नेह भरी जगह बताया है। यह बात एक पुराने पृष्ठ से है, जो अब ऑनलाइन नहीं है।"
     },
     {
-      "text": "No daily schedule, no current program description, and no enrichment catalog is published anywhere on the live site.",
-      "of": "2867543a",
+      "text": "The school does not publish a daily schedule, a current program description or an enrichment catalog.",
+      "of": "431efb9a",
       "at": [
         "davidson-day:dayInside.subhead"
       ],
-      "t": "चालू साइट पर कहीं भी न कोई दैनिक समय-सारिणी प्रकाशित है, न कार्यक्रम का मौजूदा विवरण, और न कोई enrichment सूची।"
+      "t": "स्कूल न दैनिक समय-सारिणी प्रकाशित करता है, न कार्यक्रम का मौजूदा विवरण, और न enrichment सूची।"
     },
     {
-      "text": "The program, in its own (archived) words",
-      "of": "230044b3",
+      "text": "How the school has described the program",
+      "of": "a4bf7b0e",
       "at": [
         "davidson-day:dayInside.wordsTitle"
       ],
-      "t": "यह कार्यक्रम, उसके अपने (archive किए गए) शब्दों में"
+      "t": "स्कूल ने इस कार्यक्रम के बारे में क्या बताया है"
     },
     {
       "text": "safe",
@@ -5572,20 +5580,20 @@
       "t": "होमवर्क पूरा करना"
     },
     {
-      "text": "Students are \"subdivided into age- and attendance-appropriate groups as determined by Extended Care staff\". They \"must be signed out… by a parent or other authorized persons as listed on the Extended Care Application.\" The next point is unusual to see in writing. The school itself described the roughly **15:1** after-school ratio as \"significantly higher than comparable Davidson Day classroom student-to-staff ratios,\" while noting it \"complies with State of North Carolina standards.\" All of this comes from a saved copy of the school’s 2020 page.",
-      "of": "8aaf6005",
+      "text": "On its 2020 page, the school said Extended Care staff grouped students by age and attendance. A parent, or another authorized person listed on the Extended Care Application, had to sign them out. The after-school ratio was roughly **15:1**, students to staff. The school said that was significantly higher than in its comparable classrooms, and that it met State of North Carolina standards. All of this comes from a saved copy of that page.",
+      "of": "2e766f31",
       "at": [
         "davidson-day:dayInside.wordsText"
       ],
-      "t": "छात्रों को \"subdivided into age- and attendance-appropriate groups as determined by Extended Care staff\" किया जाता है। उन्हें \"must be signed out… by a parent or other authorized persons as listed on the Extended Care Application.\" अगली बात लिखित रूप में कम ही देखने को मिलती है। स्कूल ने खुद लगभग **15:1** वाले after-school अनुपात को \"significantly higher than comparable Davidson Day classroom student-to-staff ratios,\" बताया, साथ ही यह भी कहा कि यह \"complies with State of North Carolina standards.\" यह सब स्कूल के 2020 के पृष्ठ की सहेजी गई प्रति से है।"
+      "t": "अपने 2020 के पृष्ठ पर स्कूल ने बताया था कि Extended Care का स्टाफ़ छात्रों को उम्र और उपस्थिति के हिसाब से समूहों में बाँटता था। बच्चे को ले जाते समय माता-पिता को, या Extended Care Application में दर्ज किसी दूसरे अधिकृत व्यक्ति को, हस्ताक्षर करने होते थे। after-school में छात्र-स्टाफ़ अनुपात लगभग **15:1** था। स्कूल ने कहा था कि यह उसकी तुलनीय कक्षाओं के अनुपात से काफ़ी ज़्यादा था, और State of North Carolina के मानकों को पूरा करता था। यह सब उस पृष्ठ की सहेजी गई प्रति से है।"
     },
     {
-      "text": "Every quotation above comes from an archived copy of the page dated **May 2020**. The live site carries no program description at all, so the school has not confirmed any of it for 2026-27, including the 15:1 ratio.",
-      "of": "4fb99244",
+      "text": "The details above come from a saved copy of the school’s page dated **May 2020**. The school does not describe the program online today, so ask whether they still hold for 2026-27, including the 15:1 ratio.",
+      "of": "c9c48333",
       "at": [
         "davidson-day:dayInside.flags[0].text"
       ],
-      "t": "ऊपर का हर उद्धरण **मई 2020** की पृष्ठ की एक archive की गई प्रति से आया है। चालू साइट पर कार्यक्रम का कोई विवरण है ही नहीं, इसलिए स्कूल ने 2026-27 के लिए इनमें से किसी की पुष्टि नहीं की है, 15:1 अनुपात की भी नहीं।"
+      "t": "ऊपर के विवरण स्कूल के पृष्ठ की **मई 2020** की सहेजी गई प्रति से हैं। स्कूल आज ऑनलाइन इस कार्यक्रम का वर्णन नहीं करता, इसलिए पूछें कि क्या ये बातें, 15:1 अनुपात समेत, 2026-27 में भी लागू हैं।"
     },
     {
       "text": "No enrichment catalog is recoverable. The archived page said the school \"contracts with both internal and external providers… Programs are offered daily between 2:45-6 p.m., and fees vary by program. Sample offerings include:\" — and the sample offerings resolve to three photo blocks with **empty captions**. No class name, day, grade range or fee survives, so none is listed here.",
@@ -5604,20 +5612,20 @@
       "t": "**Learning Enrichment Center** अकेला ऐसा संबंधित कार्यक्रम है जिसका चालू पृष्ठ है, पर वह ट्यूशन, occupational therapy और वाक्-चिकित्सा है — जिसका समय \"during the school day, often during a study hall period\" ठीक इसीलिए रखा गया है ताकि छात्र after-school गतिविधियाँ कर सकें। यह after-school देखभाल नहीं है।"
     },
     {
-      "text": "A program that almost certainly works fine — and that a prospective family has no way to evaluate, price, or even read about before enrolling.",
-      "of": "451e44bd",
+      "text": "The school has an after-school program, but it does not publish a price or a current description. Plan to ask about both before enrolling.",
+      "of": "fb1920c8",
       "at": [
         "davidson-day:verdict.headline"
       ],
-      "t": "एक ऐसा कार्यक्रम जो लगभग निश्चित रूप से ठीक ही चलता होगा — पर जिसे संभावित परिवार नामांकन से पहले न परख सकता है, न उसकी कीमत जान सकता है, न उसके बारे में पढ़ ही सकता है।"
+      "t": "स्कूल में after-school कार्यक्रम है, पर वह न कीमत प्रकाशित करता है, न मौजूदा विवरण। नामांकन से पहले दोनों के बारे में पूछने की योजना बनाएँ।"
     },
     {
-      "text": "Extended care is explicitly excluded from financial aid, which makes the missing price tag a real decision problem rather than a documentation quibble.",
-      "of": "705f8d2f",
+      "text": "Financial aid does not cover extended care, and the price is not published. So the cost is an important thing to ask about before you decide.",
+      "of": "d2843de3",
       "at": [
         "davidson-day:verdict.subhead"
       ],
-      "t": "extended care को स्पष्ट रूप से वित्तीय सहायता से बाहर रखा गया है, जिससे कीमत का न होना दस्तावेज़ीकरण की मामूली शिकायत नहीं, बल्कि निर्णय लेने की असली समस्या बन जाता है।"
+      "t": "वित्तीय सहायता में extended care शामिल नहीं है, और उसकी कीमत प्रकाशित नहीं है। इसलिए फ़ैसला करने से पहले लागत के बारे में पूछना ज़रूरी है।"
     },
     {
       "text": "**Coverage ran to 6:00 p.m.** for **Traditional Toddler through grade 8** on the school’s 2020 page. Confirm it still does.",
@@ -5636,12 +5644,12 @@
       "t": "**Before School Care में 7:1 अनुपात पर शिक्षक रहते थे** — before-care के लिए वाकई मज़बूत, और बाहर से रखे गए लोगों के बजाय Davidson Day के पूर्णकालिक शिक्षक, बशर्ते यह अब भी लागू हो।"
     },
     {
-      "text": "**The school is straightforwardly honest that aid does not reach extended care**, stating it plainly on the tuition page rather than burying it in a fee schedule.",
-      "of": "1f3553f5",
+      "text": "**The school is clear that aid does not cover extended care.** It says so right on the tuition page.",
+      "of": "a737b3b7",
       "at": [
         "davidson-day:verdict.strengths[2]"
       ],
-      "t": "**स्कूल सीधे-सीधे ईमानदारी से कहता है कि सहायता extended care तक नहीं पहुँचती**, और यह बात शुल्क-तालिका में दबाने के बजाय ट्यूशन पृष्ठ पर साफ़ लिखता है।"
+      "t": "**स्कूल साफ़ बताता है कि वित्तीय सहायता में extended care शामिल नहीं है।** यह बात सीधे ट्यूशन पृष्ठ पर लिखी है।"
     },
     {
       "text": "**A long-running program with a real operating history** — the archived material describes an established operation with sign-out procedures and age-appropriate grouping.",
@@ -5652,36 +5660,36 @@
       "t": "**लंबे समय से चलता आ रहा कार्यक्रम, जिसका असली संचालन-इतिहास है** — archive की गई सामग्री एक जमे-जमाए संचालन का वर्णन करती है, जिसमें बच्चे को ले जाने की प्रक्रिया और आयु के अनुसार समूह-विभाजन है।"
     },
     {
-      "text": "**Total pricing opacity.** No registration fee, no daily or hourly rate, no late-pickup fee, no billing method. Nothing appears anywhere, including in the 2020 archive. It appears to be long-standing, not a broken page.",
-      "of": "16cc237c",
+      "text": "**Prices are not published.** The school does not give a registration fee, a daily or hourly rate, a late-pickup fee or a billing method. Its 2020 page did not give them either.",
+      "of": "59682d43",
       "at": [
         "davidson-day:verdict.watchouts[0]"
       ],
-      "t": "**कीमतों में पूरी अपारदर्शिता।** न कोई पंजीकरण शुल्क, न दैनिक या प्रति-घंटा दर, न देर से pickup का शुल्क, न बिलिंग का तरीका। कहीं कुछ नहीं दिखता, 2020 के archive में भी नहीं। यह लंबे समय से चला आ रहा लगता है, कोई टूटा हुआ पृष्ठ नहीं।"
+      "t": "**कीमतें प्रकाशित नहीं हैं।** स्कूल न पंजीकरण शुल्क बताता है, न दैनिक या प्रति-घंटा दर, न देर से pickup का शुल्क, न बिलिंग का तरीका। उसके 2020 के पृष्ठ पर भी ये नहीं थे।"
     },
     {
-      "text": "**The program pages have been deleted from the live site.** Both the Extended Care and After School Programs URLs return 404 and neither appears in the site map, so there is no current published description to read.",
-      "of": "b58d634b",
+      "text": "**The program pages are no longer online.** The Extended Care and After School Programs links both lead nowhere, so there is no current description to read.",
+      "of": "c67c9eb5",
       "at": [
         "davidson-day:verdict.watchouts[1]"
       ],
-      "t": "**कार्यक्रम के पृष्ठ चालू साइट से हटा दिए गए हैं।** Extended Care और After School Programs, दोनों के URL 404 देते हैं और दोनों में से कोई site map में नहीं है, इसलिए पढ़ने के लिए कोई मौजूदा प्रकाशित विवरण है ही नहीं।"
+      "t": "**कार्यक्रम के पृष्ठ अब ऑनलाइन नहीं हैं।** Extended Care और After School Programs, दोनों के लिंक कहीं नहीं पहुँचाते, इसलिए पढ़ने के लिए कोई मौजूदा विवरण नहीं है।"
     },
     {
-      "text": "**Extended care is excluded from financial aid** — \"Financial Aid does not cover extended care\" — making it a pure out-of-pocket add-on on top of $22,590–$26,910 tuition. Maximum aid still requires families to pay $3,000 a year per student.",
-      "of": "8b22d3f3",
+      "text": "**Financial aid does not cover extended care**, so families pay for it themselves on top of $22,590–$26,910 tuition. Maximum aid still requires families to pay $3,000 a year per student.",
+      "of": "2bdf9c35",
       "at": [
         "davidson-day:verdict.watchouts[2]"
       ],
-      "t": "**extended care को वित्तीय सहायता से बाहर रखा गया है** — \"Financial Aid does not cover extended care\" — जिससे यह $22,590–$26,910 की ट्यूशन के ऊपर पूरी तरह अपनी जेब से चुकाया जाने वाला अतिरिक्त खर्च बन जाता है। अधिकतम सहायता मिलने पर भी परिवारों को प्रति छात्र साल में $3,000 देने ही पड़ते हैं।"
+      "t": "**वित्तीय सहायता में extended care शामिल नहीं है**, इसलिए परिवार इसका ख़र्च $22,590–$26,910 के ट्यूशन के ऊपर खुद उठाते हैं। अधिकतम सहायता मिलने पर भी परिवारों को प्रति छात्र साल में $3,000 देने ही पड़ते हैं।"
     },
     {
-      "text": "**The school itself flagged the ratio.** A roughly 15:1 after-school ratio was described in its own words as \"significantly higher than comparable Davidson Day classroom student-to-staff ratios.\"",
-      "of": "3da20a44",
+      "text": "**There were more students per adult than in class.** On its 2020 page, the school said its after-school ratio, roughly 15:1, was significantly higher than in comparable Davidson Day classrooms. Ask what it is now.",
+      "of": "15fafda1",
       "at": [
         "davidson-day:verdict.watchouts[3]"
       ],
-      "t": "**अनुपात को लेकर स्कूल ने खुद ध्यान दिलाया।** लगभग 15:1 वाले after-school अनुपात को उसके अपने शब्दों में \"significantly higher than comparable Davidson Day classroom student-to-staff ratios.\" बताया गया।"
+      "t": "**हर वयस्क पर कक्षा से ज़्यादा छात्र थे।** अपने 2020 के पृष्ठ पर स्कूल ने कहा था कि उसका after-school अनुपात, लगभग 15:1, Davidson Day की तुलनीय कक्षाओं के अनुपात से काफ़ी ज़्यादा था। पूछें कि अब यह कितना है।"
     },
     {
       "text": "**Sign-ups are not released until mid-July**, which is late for families arranging childcare around a work schedule.",
@@ -5700,12 +5708,12 @@
       "t": "**Upper School के लिए कोई कवरेज नहीं**, और एक से अधिक division में बच्चों वाले परिवारों के लिए क्रमबद्ध छुट्टियों का 40 मिनट का फैलाव।"
     },
     {
-      "text": "**No enrichment catalog survives at all** — not a single class name, day or fee appears in any source, old or new.",
-      "of": "f7ab6889",
+      "text": "**No enrichment catalog is published** — the school does not list class names, days or fees.",
+      "of": "6fc4fb5c",
       "at": [
         "davidson-day:verdict.watchouts[6]"
       ],
-      "t": "**कोई enrichment सूची बची ही नहीं** — किसी भी स्रोत में, पुराने या नए, एक भी कक्षा का नाम, दिन या शुल्क नहीं मिलता।"
+      "t": "**कोई enrichment सूची प्रकाशित नहीं है** — स्कूल कक्षाओं के नाम, दिन या शुल्क नहीं बताता।"
     },
     {
       "text": "What are the actual 2026-27 rates and structure — an annual contract, or drop-in? This is the first question, because nothing is published.",
@@ -5903,12 +5911,12 @@
       "t": "Worship Center में सुबह 7:35 बजे एक मुफ़्त **Morning Sibling Care** मौजूद है, पर यह भुगतान वाले Extended Day प्रोग्राम का हिस्सा नहीं है — यह अलग निगरानी-सहित जल्दी ड्रॉप-ऑफ है।"
     },
     {
-      "text": "The 2026-2027 web overview shows Extended Day as **“Registration for 2026-2027 is now full.”** That is a note about space in the program, not a change to the published hours or prices. But a family that wants to join mid-year may face a waitlist.",
-      "of": "5856bd0a",
+      "text": "The school says **Extended Day registration for 2026-2027 is now full**. That is only about space, so the published hours and prices still stand. But a family that wants to join mid-year may face a waitlist.",
+      "of": "3c7f2c4e",
       "at": [
         "carmel-christian:coverage.flags[1].text"
       ],
-      "t": "2026-2027 वेब सारांश Extended Day को **“Registration for 2026-2027 is now full.”** दिखाता है। यह कार्यक्रम में जगह के बारे में एक सूचना है, प्रकाशित घंटों या कीमतों में बदलाव नहीं। पर साल के बीच में जुड़ना चाहने वाले परिवार को प्रतीक्षा-सूची का सामना करना पड़ सकता है।"
+      "t": "स्कूल का कहना है कि **2026-2027 के लिए Extended Day का पंजीकरण अब भर चुका है**। यह केवल जगह की बात है, इसलिए प्रकाशित घंटे और कीमतें वही रहती हैं। पर साल के बीच में जुड़ना चाहने वाले परिवार को प्रतीक्षा-सूची का सामना करना पड़ सकता है।"
     },
     {
       "text": "Every session is priced as a flat monthly rate by days per week — 5-day, 3-day, or drop-in — billed monthly over 9 months through FACTS.",
@@ -6079,12 +6087,12 @@
       "t": "कोई वार्षिक डॉलर कुल राशि प्रकाशित नहीं है। हैंडबुक **9 महीनों** में बिल की जाने वाली मासिक दरें देती है पर कभी कोई स्कूल-वर्ष का आँकड़ा नहीं बताती, इसलिए यहाँ के कुल आँकड़े मासिक दर × 9 हैं।"
     },
     {
-      "text": "No registration fee and no sibling discount are published for Extended Day. Neither is stated to exist or not exist — they are simply absent from the handbook.",
-      "of": "da328bcf",
+      "text": "The school does not publish a registration fee or a sibling discount for Extended Day, so ask whether either one applies.",
+      "of": "a806a9cf",
       "at": [
         "carmel-christian:cost.flags[1].text"
       ],
-      "t": "Extended Day के लिए कोई पंजीकरण शुल्क और कोई भाई-बहन छूट प्रकाशित नहीं है। न इनके होने और न न-होने का ज़िक्र है — ये बस हैंडबुक से अनुपस्थित हैं।"
+      "t": "स्कूल Extended Day के लिए पंजीकरण शुल्क या भाई-बहन छूट प्रकाशित नहीं करता, इसलिए पूछें कि इनमें से कोई लागू होता है या नहीं।"
     },
     {
       "text": "Only 5-day and 3-day rates are published for each session — there is no separate 1-, 2- or 4-day rate, so the intermediate columns show “—.” Occasional days go through the flat drop-in rate instead.",
@@ -6159,12 +6167,12 @@
       "t": "कहानी · कला · गतिविधियाँ"
     },
     {
-      "text": "Three rotations — a story block, an art block and an activities block — built on “exciting and educational weekly themes”",
-      "of": "d0f0ca6c",
+      "text": "Three rotations — a story block, an art block and an activities block — built on an educational theme each week",
+      "of": "a0afeff9",
       "at": [
         "carmel-christian:dayInside.rhythm[1].detail"
       ],
-      "t": "तीन रोटेशन — एक कहानी ब्लॉक, एक कला ब्लॉक और एक गतिविधि ब्लॉक — “exciting and educational weekly themes” पर आधारित"
+      "t": "तीन रोटेशन — एक कहानी ब्लॉक, एक कला ब्लॉक और एक गतिविधि ब्लॉक — हर सप्ताह एक शैक्षिक थीम पर आधारित"
     },
     {
       "text": "3:00",
@@ -6263,12 +6271,12 @@
       "t": "गृहकार्य स्थान"
     },
     {
-      "text": "The Extended Day mission is “GROW to become followers of Christ and GO make Him known to the world” (Matthew 28:19–20) — the “Grow and Go” framing. Young Cougars Club is described as “a structured, literature based program with 3 rotations (story, art and activities) with exciting and educational weekly themes.” After School care for grades 1–8 provides space for homework, with a separate area for Middle School students.",
-      "of": "92ef2a7d",
+      "text": "The Extended Day mission is “GROW to become followers of Christ and GO make Him known to the world” (Matthew 28:19–20) — the “Grow and Go” framing. The school describes Young Cougars Club as a structured, literature-based program with 3 rotations (story, art and activities) and an educational theme each week. After School care for grades 1–8 provides space for homework, with a separate area for Middle School students.",
+      "of": "33795064",
       "at": [
         "carmel-christian:dayInside.wordsText"
       ],
-      "t": "Extended Day का मिशन है “GROW to become followers of Christ and GO make Him known to the world” (Matthew 28:19–20) — “Grow and Go” ढाँचा। Young Cougars Club को “a structured, literature based program with 3 rotations (story, art and activities) with exciting and educational weekly themes” के रूप में वर्णित किया गया है। ग्रेड 1–8 के लिए After School देखभाल गृहकार्य के लिए स्थान देती है, जिसमें Middle School छात्रों के लिए एक अलग क्षेत्र है।"
+      "t": "Extended Day का मिशन है “GROW to become followers of Christ and GO make Him known to the world” (Matthew 28:19–20) — “Grow and Go” की सोच। स्कूल Young Cougars Club को एक व्यवस्थित, साहित्य-आधारित कार्यक्रम बताता है, जिसमें 3 रोटेशन (कहानी, कला और गतिविधियाँ) और हर सप्ताह एक शैक्षिक थीम होती है। कक्षा 1–8 के लिए After School देखभाल होमवर्क के लिए जगह देती है, और Middle School के छात्रों के लिए एक अलग क्षेत्र है।"
     },
     {
       "text": "Enrichment & music lessons",
@@ -6356,12 +6364,12 @@
       "t": "Kelly Hudson के साथ लगभग 30 मिनट का एक निजी पाठ, रिसेस में या स्कूल के बाद। छात्र वसंत के एक recital में गाते हैं।"
     },
     {
-      "text": "Only the per-lesson music rate is shown. The school’s 2026–27 music price sheet still prints last year’s semester dates, and two of its yearly totals do not match its lesson counts. Confirm the semester total with the Extended Day office.",
-      "of": "6dc9fb67",
+      "text": "Only the per-lesson music rate is shown. The school’s 2026–27 music price sheet shows last year’s semester dates, and two of its yearly totals do not match its number of lessons. Please confirm the semester total with the Extended Day office.",
+      "of": "c5422ea0",
       "at": [
         "carmel-christian:dayInside.flags[0].text"
       ],
-      "t": "केवल प्रति-पाठ संगीत दर दिखाई गई है। स्कूल की 2026–27 संगीत मूल्य-सूची पर अब भी पिछले साल की सेमेस्टर तारीख़ें छपी हैं, और उसके दो सालाना कुल योग उसकी पाठ-गिनती से मेल नहीं खाते। सेमेस्टर का कुल योग Extended Day कार्यालय से पक्का करें।"
+      "t": "केवल प्रति-पाठ संगीत दर दिखाई गई है। स्कूल की 2026–27 संगीत मूल्य-सूची पर पिछले साल की सेमेस्टर तारीख़ें हैं, और उसके दो सालाना कुल योग उसके पाठों की संख्या से मेल नहीं खाते। कृपया सेमेस्टर का कुल योग Extended Day कार्यालय से पक्का कर लें।"
     },
     {
       "text": "No staff-to-child ratio or group size is published for YCC or After School care, and no hour-by-hour schedule is given for the grades 1–8 afternoon beyond “homework space.”",
@@ -6380,12 +6388,12 @@
       "t": "एक ही K–8 प्रोग्राम जो पूरे कार्य-दिवस को कवर करता है — सुबह 7:30 से शाम 6:00 बजे तक — पूरी तरह प्रकाशित, स्पष्ट रूप से मूल्य-निर्धारित दरों और सचमुच संरचित किंडरगार्टन दोपहर के साथ।"
     },
     {
-      "text": "The open questions are capacity (the year is already “full”) and the unpublished registration fee and sibling discount — exactly what a visit answers.",
-      "of": "431c8ae1",
+      "text": "A visit is a good time to ask about capacity (the year is already full), and about a registration fee and sibling discount, which the school does not publish.",
+      "of": "d02aae10",
       "at": [
         "carmel-christian:verdict.subhead"
       ],
-      "t": "खुले सवाल हैं क्षमता (साल पहले से ही “full” है) और अप्रकाशित पंजीकरण शुल्क तथा भाई-बहन छूट — ठीक वही जिनका जवाब एक विज़िट देती है।"
+      "t": "स्कूल भ्रमण के दौरान क्षमता के बारे में पूछना अच्छा रहेगा (यह साल पहले ही भर चुका है), और पंजीकरण शुल्क तथा भाई-बहन छूट के बारे में भी, जिन्हें स्कूल प्रकाशित नहीं करता।"
     },
     {
       "text": "**Whole-work-day coverage in one program** — before care from 7:30 a.m. and After School to 6:00 p.m., spanning kindergarten through grade 8 without a division gap.",
@@ -6444,12 +6452,12 @@
       "t": "**2026-2027 का साल पहले से ही full के रूप में सूचीबद्ध है।** अभी आवेदन करने वाले परिवार को खुले नामांकन के बजाय प्रतीक्षा-सूची का सामना करना पड़ सकता है।"
     },
     {
-      "text": "**Music semester totals need checking** — the school’s 2026–27 music price sheet prints last year’s semester dates, and two of its yearly totals do not match its lesson counts.",
-      "of": "59c5e30f",
+      "text": "**Confirm the music semester total** — the school’s 2026–27 music price sheet shows last year’s semester dates, and two of its yearly totals do not match its number of lessons.",
+      "of": "0aef5b06",
       "at": [
         "carmel-christian:verdict.watchouts[1]"
       ],
-      "t": "**संगीत के सेमेस्टर कुल योग जाँचने होंगे** — स्कूल की 2026–27 संगीत मूल्य-सूची पर पिछले साल की सेमेस्टर तारीख़ें छपी हैं, और उसके दो सालाना कुल योग उसकी पाठ-गिनती से मेल नहीं खाते।"
+      "t": "**संगीत के सेमेस्टर का कुल योग पक्का कर लें** — स्कूल की 2026–27 संगीत मूल्य-सूची पर पिछले साल की सेमेस्टर तारीख़ें हैं, और उसके दो सालाना कुल योग उसके पाठों की संख्या से मेल नहीं खाते।"
     },
     {
       "text": "**No registration fee or sibling discount is published**, so the true cost for a multi-child family cannot be computed from the handbook alone.",
@@ -6637,12 +6645,12 @@
       "t": "नामांकन"
     },
     {
-      "text": "full-year programs, **not available for single-day drop-ins**; \"tuition is billed annually and divided into equal payments based on the plan you select\"",
-      "of": "a56284b0",
+      "text": "full-year programs, **not available for single-day drop-ins**; tuition is billed annually and divided into equal payments based on the plan you select",
+      "of": "1ab1b210",
       "at": [
         "hickory-grove-christian:coverage.facts[1].text"
       ],
-      "t": "पूरे वर्ष के कार्यक्रम, **एक-दिन के drop-in के लिए उपलब्ध नहीं**; \"tuition is billed annually and divided into equal payments based on the plan you select\""
+      "t": "पूरे वर्ष के कार्यक्रम, **एक-दिन के drop-in के लिए उपलब्ध नहीं**; ट्यूशन का बिल सालाना बनता है और आपकी चुनी हुई योजना के अनुसार बराबर भुगतानों में बाँट दिया जाता है"
     },
     {
       "text": "Adventure Days (separate)",
@@ -6709,20 +6717,20 @@
       "t": "दोपहर का समय उम्र के अनुसार बँटता है: TK–5 में homework help, बाहर खेल, पढ़ाई और computer lab बारी-बारी से चलते हैं, जबकि कक्षा 6–11 को एक शांत, निगरानी वाला Study Hall मिलता है, जो दिन का काम पूरा करने पर केंद्रित है।"
     },
     {
-      "text": "Both run the single 2:30–5:30 p.m. window; the two tracks are described in the school's own words below.",
-      "of": "caddab8a",
+      "text": "Both run the single 2:30–5:30 p.m. window; here is what each track offers.",
+      "of": "731267ed",
       "at": [
         "hickory-grove-christian:dayInside.subhead"
       ],
-      "t": "दोनों 2:30–5:30 p.m. की एक ही अवधि में चलते हैं; दोनों ट्रैक नीचे स्कूल के अपने शब्दों में बताए गए हैं।"
+      "t": "दोनों 2:30–5:30 p.m. की एक ही अवधि में चलते हैं; हर ट्रैक में क्या-क्या मिलता है, यह यहाँ देखें।"
     },
     {
-      "text": "The program, in the school's words",
-      "of": "a1862a27",
+      "text": "What each program offers",
+      "of": "b2a3a303",
       "at": [
         "hickory-grove-christian:dayInside.wordsTitle"
       ],
-      "t": "कार्यक्रम, स्कूल के अपने शब्दों में"
+      "t": "हर कार्यक्रम में क्या-क्या मिलता है"
     },
     {
       "text": "Homework Help",
@@ -6773,12 +6781,12 @@
       "t": "Friday Choice Time"
     },
     {
-      "text": "The Afterschool Program (TK–5) lists Homework Help (\"focused time with teacher support\"), Outdoor Play (\"fresh air and active time on the playground every day\"), Reading Adventures (\"creative activities that foster a love for reading\") and Computer Lab Time (\"educational games and interactive digital learning\"), plus Arts & Crafts and Games Galore. Study Hall (grades 6–11) is framed as \"a calm, focused space to complete homework, stay organized, and manage their workload effectively,\" with a Snack Break, Homework Completion, Quiet Reading and Friday Choice Time.",
-      "of": "7c9cf823",
+      "text": "The Afterschool Program (TK–5) offers Homework Help with teacher support and Outdoor Play on the playground every day. Reading Adventures has creative activities meant to build a love of reading, and Computer Lab Time has educational games and interactive digital learning. There is also Arts & Crafts and Games Galore. The school describes Study Hall (grades 6–11) as a calm, focused space to finish homework, stay organized and manage the workload. It has a Snack Break, Homework Completion, Quiet Reading and Friday Choice Time.",
+      "of": "f05d168b",
       "at": [
         "hickory-grove-christian:dayInside.wordsText"
       ],
-      "t": "Afterschool Program (TK–5) में Homework Help (\"focused time with teacher support\"), Outdoor Play (\"fresh air and active time on the playground every day\"), Reading Adventures (\"creative activities that foster a love for reading\") और Computer Lab Time (\"educational games and interactive digital learning\") शामिल हैं, साथ ही Arts & Crafts और Games Galore भी। Study Hall (कक्षा 6–11) को \"a calm, focused space to complete homework, stay organized, and manage their workload effectively,\" के रूप में बताया गया है, जिसमें Snack Break, Homework Completion, Quiet Reading और Friday Choice Time शामिल हैं।"
+      "t": "Afterschool Program (TK–5) में शिक्षकों की मदद के साथ Homework Help और हर दिन खेल के मैदान में Outdoor Play होता है। Reading Adventures में पढ़ने का शौक़ जगाने वाली रचनात्मक गतिविधियाँ होती हैं, और Computer Lab Time में शैक्षिक खेल और इंटरैक्टिव डिजिटल शिक्षण। साथ ही Arts & Crafts और Games Galore भी हैं। स्कूल Study Hall (कक्षा 6–11) को होमवर्क पूरा करने, व्यवस्थित रहने और काम का बोझ सँभालने के लिए एक शांत, एकाग्र जगह बताता है। इसमें Snack Break, Homework Completion, Quiet Reading और Friday Choice Time होते हैं।"
     },
     {
       "text": "2:30",
@@ -6901,12 +6909,12 @@
       "t": "**TK से कम से कम 11वीं कक्षा तक के लिए एक ही अवधि** — TK–5 Afterschool और 6–11 Study Hall दोनों 2:30–5:30 p.m. चलते हैं।"
     },
     {
-      "text": "**A clearly described afternoon** — the TK–5 activity list (homework help, outdoor play, reading, computer lab) and the 6–11 Study Hall framing are published in the school's own words.",
-      "of": "6974dccc",
+      "text": "**A clearly described afternoon** — the school spells out the TK–5 activities (homework help, outdoor play, reading, computer lab) and what the 6–11 Study Hall is for.",
+      "of": "4e54dec4",
       "at": [
         "hickory-grove-christian:verdict.strengths[1]"
       ],
-      "t": "**साफ़-साफ़ बताई गई दोपहर** — TK–5 की गतिविधि-सूची (homework help, बाहर खेल, पढ़ाई, computer lab) और 6–11 वाले Study Hall का विवरण स्कूल के अपने शब्दों में प्रकाशित हैं।"
+      "t": "**साफ़-साफ़ बताई गई दोपहर** — स्कूल TK–5 की गतिविधियाँ (होमवर्क में मदद, बाहर खेल, पढ़ना, computer lab) और यह भी साफ़ बताता है कि 6–11 का Study Hall किस काम के लिए है।"
     },
     {
       "text": "**An older-grade study track** — Study Hall for grades 6–11 is a genuine supervised-homework option, not just younger-child care.",
@@ -7399,12 +7407,12 @@
       "t": "मिनट-दर-मिनट प्रकाशित एक दोपहर: पहले choice time, फिर कक्षा-स्तर के अनुसार नाश्ता और गृहकार्य, फिर STEAM की सामूहिक गतिविधि, फिर दोबारा choice time।"
     },
     {
-      "text": "Unusually, Gaston Day prints the actual clock rather than describing the program in general terms.",
-      "of": "ebe2676a",
+      "text": "Gaston Day publishes the actual times for each part of the afternoon.",
+      "of": "dfd0f8e6",
       "at": [
         "gaston-day:dayInside.subhead"
       ],
-      "t": "असामान्य रूप से, Gaston Day कार्यक्रम को सामान्य शब्दों में बताने के बजाय असली घड़ी छापता है।"
+      "t": "Gaston Day दोपहर के हर हिस्से का असली समय प्रकाशित करता है।"
     },
     {
       "text": "The published afternoon",
@@ -7511,14 +7519,6 @@
       "t": "लेने आने तक स्वतंत्र चुनाव। तकनीक से जुड़ी गतिविधियाँ केवल शुक्रवार को उपलब्ध होती हैं।"
     },
     {
-      "text": "In the school’s own words",
-      "of": "ce7ecbde",
-      "at": [
-        "gaston-day:dayInside.wordsTitle"
-      ],
-      "t": "स्कूल के अपने शब्दों में"
-    },
-    {
       "text": "Relax/Choice Time",
       "of": "2f656d06",
       "at": [
@@ -7583,12 +7583,12 @@
       "t": "संवर्धन कक्षाएँ"
     },
     {
-      "text": "The school’s page lists enrichment programs as **“coming soon”**. Its 2026–27 fee schedule names planned programs: dance, art and painting, cheer, running (Speedy Spartans), sports (volleyball and basketball), and science and nature. It says details will be sent home during the year.",
-      "of": "d1e158aa",
+      "text": "The school says enrichment programs are **coming soon**. Its 2026–27 fee schedule names planned programs: dance, art and painting, cheer, running (Speedy Spartans), sports (volleyball and basketball), and science and nature. It says details will be sent home during the year.",
+      "of": "b45428a9",
       "at": [
         "gaston-day:dayInside.catalogIntro"
       ],
-      "t": "स्कूल का पेज संवर्धन कार्यक्रमों को **“coming soon”** बताता है। उसकी 2026–27 की शुल्क अनुसूची में नियोजित कार्यक्रमों के नाम हैं: नृत्य, कला और चित्रकारी, cheer, दौड़ (Speedy Spartans), खेल (वॉलीबॉल और बास्केटबॉल), तथा विज्ञान और प्रकृति। उसमें लिखा है कि ब्योरा साल के दौरान घर भेजा जाएगा।"
+      "t": "स्कूल का कहना है कि enrichment कार्यक्रम **जल्द आ रहे हैं**। उसकी 2026–27 की शुल्क अनुसूची में नियोजित कार्यक्रमों के नाम हैं: नृत्य, कला और चित्रकारी, cheer, दौड़ (Speedy Spartans), खेल (वॉलीबॉल और बास्केटबॉल), तथा विज्ञान और प्रकृति। उसमें लिखा है कि ब्योरा साल के दौरान घर भेजा जाएगा।"
     },
     {
       "text": "The school names planned enrichment subjects but publishes no classes, days, grades or fees, so there is no catalog yet.",
@@ -7711,12 +7711,12 @@
       "t": "**दर साप्ताहिक है, पर बिल मासिक।** Finance Office देखभाल का बिल हर महीने भेजता है। स्कूल साल का कोई कुल प्रकाशित नहीं करता।"
     },
     {
-      "text": "**Enrichment is still \"coming soon\"** on the program page. The fee schedule names planned subjects, with no days or fees.",
-      "of": "a67f0030",
+      "text": "**Enrichment programs are still to come.** The fee schedule names planned subjects, with no days or fees.",
+      "of": "fd8f34b3",
       "at": [
         "gaston-day:verdict.watchouts[2]"
       ],
-      "t": "कार्यक्रम के पेज पर **संवर्धन अब भी \"coming soon\" है**। शुल्क अनुसूची में नियोजित विषयों के नाम हैं, पर दिन या शुल्क नहीं।"
+      "t": "**enrichment कार्यक्रम अभी आने बाक़ी हैं।** शुल्क अनुसूची में नियोजित विषयों के नाम हैं, पर दिन या शुल्क नहीं।"
     },
     {
       "text": "**No Upper School care.** Grades 9–12 have no published after-school program.",
@@ -7873,12 +7873,12 @@
       "t": "जल्दी छुट्टी से TED · मासिक छात्रों के लिए मुफ़्त, वरना $51/दिन"
     },
     {
-      "text": "**Wildcat Summer Camp, 2026 season** — six weeks of full- and half-day camps for rising grades K–8, **15 June to 24 July 2026**, open to any child in the community. In 2026, before-camp care 7:45–9:00 a.m. was **$85/week**, after-camp care 4:00–5:30 p.m. **$90/week**, or **$175/week** for both. Registration for the 2027 camps opens in January 2027.",
-      "of": "43060d1a",
+      "text": "**Wildcat Summer Camp, 2026 season** — six weeks of full- and half-day camps for rising grades K–8, **15 June to 24 July 2026**, open to any child in the community. In 2026, before-camp care 7:45–9:00 a.m. was **$85/week**, after-camp care 4:00–5:30 p.m. **$90/week**, or **$175/week** for both. The school says to check back in January 2027 for 2027 camp registration.",
+      "of": "ea849f22",
       "at": [
         "trinity-episcopal:coverage.summer.text"
       ],
-      "t": "**Wildcat Summer Camp, 2026 सीज़न** — कक्षा K–8 में जाने वाले बच्चों के लिए छह सप्ताह के पूरे दिन और आधे दिन के camp, **15 जून से 24 जुलाई 2026** तक, जो समुदाय के किसी भी बच्चे के लिए खुले हैं। 2026 में camp से पहले सुबह 7:45–9:00 की देखभाल **$85/सप्ताह** थी, camp के बाद शाम 4:00–5:30 की देखभाल **$90/सप्ताह**, या दोनों के लिए **$175/सप्ताह**। 2027 के camps के लिए पंजीकरण जनवरी 2027 में खुलता है।"
+      "t": "**Wildcat Summer Camp, 2026 सीज़न** — कक्षा K–8 में जाने वाले बच्चों के लिए छह सप्ताह के पूरे दिन और आधे दिन के कैंप, **15 जून से 24 जुलाई 2026** तक, जो समुदाय के किसी भी बच्चे के लिए खुले हैं। 2026 में कैंप से पहले सुबह 7:45–9:00 की देखभाल **$85/सप्ताह** थी, कैंप के बाद शाम 4:00–5:30 की देखभाल **$90/सप्ताह**, या दोनों के लिए **$175/सप्ताह**। स्कूल का कहना है कि 2027 के कैंप पंजीकरण के लिए जनवरी 2027 में फिर देखें।"
     },
     {
       "text": "Monthly rate",
@@ -8058,12 +8058,12 @@
       "t": "Enrichment — नाम दिए गए, क़ीमत नहीं"
     },
     {
-      "text": "In addition to TED programming, \"seasonal enrichments are offered **for an additional fee**.\" The school names three and adds \"and much more\", so this is **not the full roster**. It states no fee for any of them. Note that Trinity uses \"enrichments\" for two different things. The ones named here are the **paid** after-school add-ons. The Lower and Middle School pages use \"Enrichments\" for subjects taught during the school day.",
-      "of": "13d435a6",
+      "text": "In addition to TED programming, the school offers seasonal enrichments **for an additional fee**. It names three and says there is much more, so this is **not the full list**. It does not publish a fee for any of them. Note that Trinity uses \"enrichments\" for two different things. The ones named here are the **paid** after-school add-ons. The Lower and Middle School pages use \"Enrichments\" for subjects taught during the school day.",
+      "of": "ae21bba2",
       "at": [
         "trinity-episcopal:dayInside.catalogIntro"
       ],
-      "t": "TED के कार्यक्रमों के अलावा, \"seasonal enrichments are offered **for an additional fee**.\" स्कूल तीन के नाम देता है और साथ में \"and much more\" जोड़ता है, इसलिए यह **पूरी सूची नहीं है**। वह इनमें से किसी का शुल्क नहीं बताता। ध्यान दीजिए कि Trinity \"enrichments\" शब्द दो अलग चीज़ों के लिए इस्तेमाल करता है। यहाँ जिनके नाम हैं, वे **शुल्क वाले** after-school अतिरिक्त कार्यक्रम हैं। Lower और Middle School के पृष्ठ \"Enrichments\" शब्द स्कूल के दिन में पढ़ाए जाने वाले विषयों के लिए इस्तेमाल करते हैं।"
+      "t": "TED के कार्यक्रमों के अलावा, स्कूल **अतिरिक्त शुल्क पर** मौसमी enrichment कार्यक्रम देता है। वह तीन के नाम देता है और कहता है कि और भी बहुत कुछ है, इसलिए यह **पूरी सूची नहीं है**। वह इनमें से किसी का शुल्क प्रकाशित नहीं करता। ध्यान दीजिए कि Trinity \"enrichments\" शब्द दो अलग चीज़ों के लिए इस्तेमाल करता है। यहाँ जिनके नाम हैं, वे **शुल्क वाले** after-school अतिरिक्त कार्यक्रम हैं। Lower और Middle School के पृष्ठ \"Enrichments\" शब्द स्कूल के दिन में पढ़ाए जाने वाले विषयों के लिए इस्तेमाल करते हैं।"
     },
     {
       "text": "Named by the school as an example of a seasonal TED enrichment; day, grade band and fee are not published.",
@@ -8141,12 +8141,12 @@
       "t": "**देखभाल शाम 6:00 बजे तक चलती है**, जो काफ़ी देर तक है, और यह पूरे K–8 दायरे में एक ही समान कार्यक्रम है, न कि Lower/Middle का अलग-अलग इंतज़ाम।"
     },
     {
-      "text": "**Conference days are covered** — a full-day rate of $72/day is \"offered during conferences\".",
-      "of": "456bf7df",
+      "text": "**Conference days are covered** — full-day care is offered during conferences at $72/day.",
+      "of": "ab9a5c7b",
       "at": [
         "trinity-episcopal:verdict.strengths[5]"
       ],
-      "t": "**Conference के दिन भी शामिल हैं** — $72/दिन की पूरे दिन वाली दर \"offered during conferences\" है।"
+      "t": "**Conference के दिन भी शामिल हैं** — conference के दौरान पूरे दिन की देखभाल $72/दिन पर मिलती है।"
     },
     {
       "text": "**The program has a stated purpose beyond supervision**: dedicated time for homework and reading, outdoor play, and activities such as art and board games.",
@@ -8333,12 +8333,12 @@
       "t": "आयु समूह"
     },
     {
-      "text": "\"kindergarteners, first and second graders, third and fourth graders, and then our middle school students\"",
-      "of": "1b8efb9d",
+      "text": "Kindergarteners, first and second graders, third and fourth graders, and middle school students",
+      "of": "c0df7f10",
       "at": [
         "charlotte-prep:coverage.facts[0].text"
       ],
-      "t": "\"kindergarteners, first and second graders, third and fourth graders, and then our middle school students\""
+      "t": "किंडरगार्टन के बच्चे, पहली और दूसरी कक्षा के बच्चे, तीसरी और चौथी कक्षा के बच्चे, और middle school के छात्र"
     },
     {
       "text": "Siblings",
@@ -8349,12 +8349,12 @@
       "t": "भाई-बहन"
     },
     {
-      "text": "\"We provide complimentary care for younger students who have siblings with a later dismissal time.\"",
-      "of": "0b44d9cd",
+      "text": "The school provides free care for younger students who have siblings with a later dismissal time.",
+      "of": "b5d9e11f",
       "at": [
         "charlotte-prep:coverage.facts[1].text"
       ],
-      "t": "\"We provide complimentary care for younger students who have siblings with a later dismissal time.\""
+      "t": "स्कूल उन छोटे छात्रों को मुफ़्त देखभाल देता है जिनके भाई-बहन की छुट्टी बाद में होती है।"
     },
     {
       "text": "**$20/hour**, Montessori Kindergarten through 8th grade",
@@ -8509,12 +8509,12 @@
       "t": "$3,400"
     },
     {
-      "text": "The **School Day** option is only \"for students with siblings enrolled at Prep in TK-8th grade.\" **After School Studios** carry a separate fee for each class, which the school does not state.",
-      "of": "b093f039",
+      "text": "The **School Day** option is only for students with siblings enrolled at Prep in TK-8th grade. **After School Studios** carry a separate fee for each class, which the school does not state.",
+      "of": "8fade15f",
       "at": [
         "charlotte-prep:cost.fees[3].label"
       ],
-      "t": "**School Day** विकल्प, स्कूल के शब्दों में, केवल \"for students with siblings enrolled at Prep in TK-8th grade.\" है। **After School Studios** की हर कक्षा का अलग शुल्क है, जिसे स्कूल नहीं बताता।"
+      "t": "**School Day** विकल्प केवल उन छात्रों के लिए है जिनके भाई-बहन Prep में TK से कक्षा 8 तक में नामांकित हैं। **After School Studios** की हर कक्षा का अलग शुल्क है, जिसे स्कूल नहीं बताता।"
     },
     {
       "text": "Snack, homework time, monthly themes, hands-on activities and free time — plus 12-week studios in language, drama, music, art and STEM.",
@@ -8525,12 +8525,12 @@
       "t": "नाश्ता, होमवर्क का समय, मासिक थीम, हाथों से की जाने वाली गतिविधियाँ और खाली समय — साथ में भाषा, ड्रामा, संगीत, कला और STEM में 12 सप्ताह के स्टूडियो।"
     },
     {
-      "text": "\"Classes are led by warm and enthusiastic teachers and include a healthy mix of age-appropriate activities, homework time, and free time.\"",
-      "of": "a9321611",
+      "text": "The school says warm and enthusiastic teachers lead the classes, with a healthy mix of age-appropriate activities, homework time and free time.",
+      "of": "c0f4c832",
       "at": [
         "charlotte-prep:dayInside.subhead"
       ],
-      "t": "\"Classes are led by warm and enthusiastic teachers and include a healthy mix of age-appropriate activities, homework time, and free time.\""
+      "t": "स्कूल का कहना है कि कक्षाएँ स्नेही और उत्साही शिक्षक चलाते हैं, और उनमें उम्र के अनुकूल गतिविधियों, होमवर्क के समय और खाली समय का अच्छा मेल होता है।"
     },
     {
       "text": "afternoon snack",
@@ -8589,12 +8589,12 @@
       "t": "After School Studios — एक नमूना"
     },
     {
-      "text": "\"A new selection of studio choices is typically offered each fall and spring, and each session lasts approximately 12 weeks.\" Studios run **45 minutes to an hour**, students are walked to them by their teacher, and \"there is a fee, separate from Charlotte Prep's annual tuition, associated with each class.\" The school lists these as **sample** offerings, not this term’s schedule.",
-      "of": "a057204d",
+      "text": "A new set of studios is typically offered each fall and spring, and each session lasts about 12 weeks. Studios run **45 minutes to an hour**, and students are walked to them by their teacher. Each class has its own fee, separate from Charlotte Prep's annual tuition. The school lists these as **sample** offerings, not this term’s schedule.",
+      "of": "0806836f",
       "at": [
         "charlotte-prep:dayInside.catalogIntro"
       ],
-      "t": "\"A new selection of studio choices is typically offered each fall and spring, and each session lasts approximately 12 weeks.\" स्टूडियो **45 मिनट से एक घंटे** तक चलते हैं, शिक्षक छात्रों को पैदल वहाँ तक ले जाते हैं, और \"there is a fee, separate from Charlotte Prep's annual tuition, associated with each class.\" स्कूल इन्हें **नमूने** के तौर पर दिए गए विकल्प बताता है, इस सत्र की समय-सारिणी नहीं।"
+      "t": "आम तौर पर हर पतझड़ और वसंत में स्टूडियो का नया समूह पेश किया जाता है, और हर सत्र लगभग 12 सप्ताह चलता है। स्टूडियो **45 मिनट से एक घंटे** तक चलते हैं, और शिक्षक छात्रों को पैदल वहाँ तक ले जाते हैं। हर कक्षा का अपना शुल्क है, जो Charlotte Prep के वार्षिक ट्यूशन से अलग है। स्कूल इन्हें **नमूने** के तौर पर दिए गए विकल्प बताता है, इस सत्र की समय-सारिणी नहीं।"
     },
     {
       "text": "Weekly: speaking for younger students, writing for advanced students, and culture through art and crafts.",

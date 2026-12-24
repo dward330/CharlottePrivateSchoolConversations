@@ -1,11 +1,11 @@
 ---
 name: voicepass4
 title: Speak with the school, batch 4 of 5 — Financial Aid, After School and Summer Programs
-status: not-implemented
+status: implemented
 phases: 2
 created: 2026-12-24
 branch: feat/voicepass4
-prs: []
+prs: [643]
 ---
 
 # Speak with the school, batch 4 of 5 — Financial Aid, After School and Summer Programs
@@ -104,3 +104,73 @@ As in `voicepass.md`, plus:
 
 - Kept lines — **default:** none.
 - Do all nine tuition-history paragraphs render? — **default:** change only the ones that do.
+
+## Implementation notes
+
+### Phase 1 (2026-12-24)
+
+- **Kept lines:** the user gave none, so the batch went in whole, except four tuition-history paragraphs.
+- **Tuition history:** five of the nine paragraphs render and were changed (V22762 in two schools, V22763, V22774,
+  V22783, V22795). V22765, V22771, V22792 and V22801 sit in blocks no page shows, so they keep their text and
+  left `rewrites.json`. Prep's dropped quote is kept under `## Method`.
+- **Gaston Day (V19242):** the live aid page, checked 2026-12-24, says funds "may become limited or unavailable
+  towards the beginning of the new school year (August)". The correction stands and the record has a dated note.
+- **Own read:** every change was read old against new. Eight were reworded: V7869 and V7880 (Carmel, a total compared
+  with a count), V7808 (Carmel, "have not changed" read as last year's prices), V7735 (Covenant Day, "may be"),
+  V7767 (Davidson Day, past tense for a 2020 page), V18479b (Providence Day, "not published" claimed more than we
+  know), V18427 and V18547 (one "No all-in estimate" wording).
+- **"In the school's words" boxes:** the heading stays only where the text still quotes the school (Charlotte
+  Christian, Latin, Trinity) or the box shows word chips and no text (Prep). Cannon, Carmel, Country Day, Gaston Day
+  and Hickory Grove now say what the program offers, Providence Day what the Clubhouse offers. The shared default is
+  used by no school and did not change, so no locale catalog changes.
+- **Beyond the 216:** V7913 and V7914 moved in from `mild.json` and X11 to X16 are new rows (five box headings and
+  Country Day's "No all-in estimate" label). The review added X17 to X20 and seven more mild rows (V7310b, V7937,
+  V18524a, V18540, V18661, V19009, V20112), so `mild.json` holds 721 (V7429 came with pass 2). `apply.mjs --batch 4` no longer runs, since the headings
+  share one text.
+- **V19299 (Trinity) does not show.** Its `bullets` list has no `boxes` beside it, and the component draws bullets only
+  inside a box. That predates this batch and is left for a separate fix.
+- **`check:live`** fails as expected until Phase 2, only in this batch's overlays. `check:metrics` fails on standing
+  advisories, as on `main`.
+- **Browser:** every other change was found on its page and in the Compare tooltips; no overflow, no script error.
+
+### Adversarial review 2026-12-24
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|--:|--:|--:|--:|--:|
+| 1 | 16 | 16 | 0 | 16 | 0 |
+| 2 (on the pass-1 fixes) | 3 | 3 | 0 | 3 | 0 |
+| 3 (on the pass-2 fixes) | 0 | 0 | 0 | 0 | 0 |
+| 4 | skipped: pass 3 led to no fix | | | | |
+
+Pass 1, all fixed: (1) Cannon's fee pages "do not show dollar figures", though its fee PDF does; (2) Davidson Day's 2020
+ratio stated as current; (3) Providence Day's "located after 2017–18" left in a second box; (4) a "404" left at Latin;
+(5) two "HAZARD" tags above softened text (Latin, Charlotte Christian); (6) an unclear Cannon workday sentence;
+(7) Country Day's "not ones we worked out" under a worked-out column; (8) a claim of ours credited to Country Day;
+(9) Covenant Day's Compare cell still quoting "for 10 Months"; (10) an unclear Cannon phrase; (11) "need-blind"
+explained twice (Latin); (12) a "question" never named (Latin); (13) Trinity's camp registration firmer than its source,
+in three places; (14) mixed tenses (Davidson Day); (15) four approved mild rows taken early; (16) out-of-date counts.
+
+Pass 2, all fixed: (1) a `plain-ok` marker the checker could not read (Latin); (2) an "its" with nothing to refer to
+(Cannon); (3) "Two-child families get nothing" still at Charlotte Christian, in the verdict and
+in a dev-only `verify` flag, which parents never see.
+
+### Phase 2 (2026-12-24)
+
+- **Approval:** the user approved the English as it stood.
+- **Work:** 221 distinct strings per locale (105 After School, 96 Financial Aid report, 8 Summer Programs, 7 Compare,
+  5 Tuition & Aid content blocks), equal in all nine. Each was revised from its approved predecessor by one translator
+  per locale and applied centrally by stamp. No untouched translation changed.
+- **Central fixes:** units left in English in it, bn, hi and fa. They and the soft spots are in
+  `src/data/overlays/NOTES.md`.
+- **Checks:** `npm run build` green (so `check:live` is back to 0); `check:fr`, `bidi`, `fa`, `hi`, `script`, `money`, `currency`,
+  `moneytext`, and `check_figures.py` and `check:sepdrift` per locale pass; `check:digits` 4 to review, all kept on purpose
+  (`NOTES.md`). `check_work_integrity.mjs` was replaced by a scripted comparison, as in batches 1–3.
+- **Browser:** the changed lines were found in es, hi and fa on all 13 school pages and in Compare, and in fa and ar at
+  390px on three, except two that no parent page shows: Trinity's V19299 (above) and Charlotte Christian's dev-only
+  `verify` flag (`e51270c8`), which is translated all the same. No English left, no overflow, no script error.
+  `audit:mobile`, `audit:rtlpunct`, `audit:daterender` and `audit:moneyrender` at default scope pass, run one at a time.
+- **English left as it was, for a later pass:** `5de62fbb`, `9de69db4`, `8c18e609`, `5631f004` and `a0a717e8` open with
+  bare "No X · no Y" lists that can read as "does not exist"; `723e367a` "publish no merit scholarships of their own"
+  can read the same way; `c0df7f10` is a grade list with no verb; `25c0c0f8` "enrollment" could mean the club or the
+  school; `dcf7003c` "the youngest families" could mean young parents; `4d139776` "stack"; `85a39526` still quotes
+  "good standing"; `3da746bb` "so the school does not publish" is a loose inference; `f05d168b` "every day" is unclear.

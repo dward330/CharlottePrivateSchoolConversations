@@ -56,7 +56,7 @@ export const hickoryGroveChristian: AfterSchoolProgram = {
       { label: 'Latest pickup', text: '5:30 p.m.' },
       {
         label: 'Enrollment',
-        text: 'full-year programs, **not available for single-day drop-ins**; "tuition is billed annually and divided into equal payments based on the plan you select"',
+        text: 'full-year programs, **not available for single-day drop-ins**; tuition is billed annually and divided into equal payments based on the plan you select',
       },
       {
         label: 'Adventure Days (separate)',
@@ -85,8 +85,8 @@ export const hickoryGroveChristian: AfterSchoolProgram = {
     headline:
       'The afternoon splits by age: TK–5 rotates homework help, outdoor play, reading and computer lab, while grades 6–11 get a calm, supervised Study Hall built around finishing the day\'s work.',
     subhead:
-      'Both run the single 2:30–5:30 p.m. window; the two tracks are described in the school\'s own words below.',
-    wordsTitle: 'The program, in the school\'s words',
+      'Both run the single 2:30–5:30 p.m. window; here is what each track offers.',
+    wordsTitle: 'What each program offers',
     words: [
       'Homework Help',
       'Outdoor Play',
@@ -96,7 +96,7 @@ export const hickoryGroveChristian: AfterSchoolProgram = {
       'Friday Choice Time',
     ],
     wordsText:
-      'The Afterschool Program (TK–5) lists Homework Help ("focused time with teacher support"), Outdoor Play ("fresh air and active time on the playground every day"), Reading Adventures ("creative activities that foster a love for reading") and Computer Lab Time ("educational games and interactive digital learning"), plus Arts & Crafts and Games Galore. Study Hall (grades 6–11) is framed as "a calm, focused space to complete homework, stay organized, and manage their workload effectively," with a Snack Break, Homework Completion, Quiet Reading and Friday Choice Time.',
+      'The Afterschool Program (TK–5) offers Homework Help with teacher support and Outdoor Play on the playground every day. Reading Adventures has creative activities meant to build a love of reading, and Computer Lab Time has educational games and interactive digital learning. There is also Arts & Crafts and Games Galore. The school describes Study Hall (grades 6–11) as a calm, focused space to finish homework, stay organized and manage the workload. It has a Snack Break, Homework Completion, Quiet Reading and Friday Choice Time.',
     rhythm: [
       {
         time: '2:30',
@@ -140,7 +140,7 @@ export const hickoryGroveChristian: AfterSchoolProgram = {
       'The open questions are the missing staff ratio, which grades Study Hall serves, and the fact that both tracks are full-year commitments with no drop-in option.',
     strengths: [
       '**One window for TK through at least 11th grade** — TK–5 Afterschool and 6–11 Study Hall both run 2:30–5:30 p.m.',
-      '**A clearly described afternoon** — the TK–5 activity list (homework help, outdoor play, reading, computer lab) and the 6–11 Study Hall framing are published in the school\'s own words.',
+      '**A clearly described afternoon** — the school spells out the TK–5 activities (homework help, outdoor play, reading, computer lab) and what the 6–11 Study Hall is for.',
       '**An older-grade study track** — Study Hall for grades 6–11 is a genuine supervised-homework option, not just younger-child care.',
       '**A named director** — Belinda Jackson, with a direct phone line, runs the program.',
     ],

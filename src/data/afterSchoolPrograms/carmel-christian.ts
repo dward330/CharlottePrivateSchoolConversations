@@ -80,7 +80,7 @@ export const carmelChristian: AfterSchoolProgram = {
       },
       {
         kind: 'gap',
-        text: 'The 2026-2027 web overview shows Extended Day as **“Registration for 2026-2027 is now full.”** That is a note about space in the program, not a change to the published hours or prices. But a family that wants to join mid-year may face a waitlist.',
+        text: 'The school says **Extended Day registration for 2026-2027 is now full**. That is only about space, so the published hours and prices still stand. But a family that wants to join mid-year may face a waitlist.',
       },
     ],
     sources: [
@@ -165,7 +165,7 @@ export const carmelChristian: AfterSchoolProgram = {
       },
       {
         kind: 'gap',
-        text: 'No registration fee and no sibling discount are published for Extended Day. Neither is stated to exist or not exist — they are simply absent from the handbook.',
+        text: 'The school does not publish a registration fee or a sibling discount for Extended Day, so ask whether either one applies.',
       },
       {
         kind: 'verify',
@@ -201,7 +201,7 @@ export const carmelChristian: AfterSchoolProgram = {
         time: 'Rotations',
         name: 'Story · art · activities',
         detail:
-          'Three rotations — a story block, an art block and an activities block — built on “exciting and educational weekly themes”',
+          'Three rotations — a story block, an art block and an activities block — built on an educational theme each week',
       },
       {
         time: '3:00',
@@ -216,7 +216,7 @@ export const carmelChristian: AfterSchoolProgram = {
           'After-YCC children join the elementary After School group for the final hour, through 6:00 p.m. pickup',
       },
     ],
-    wordsTitle: 'The program, in the school’s words',
+    wordsTitle: 'What the program offers',
     words: [
       'Grow and Go',
       'structured',
@@ -226,7 +226,7 @@ export const carmelChristian: AfterSchoolProgram = {
       'homework space',
     ],
     wordsText:
-      'The Extended Day mission is “GROW to become followers of Christ and GO make Him known to the world” (Matthew 28:19–20) — the “Grow and Go” framing. Young Cougars Club is described as “a structured, literature based program with 3 rotations (story, art and activities) with exciting and educational weekly themes.” After School care for grades 1–8 provides space for homework, with a separate area for Middle School students.',
+      'The Extended Day mission is “GROW to become followers of Christ and GO make Him known to the world” (Matthew 28:19–20) — the “Grow and Go” framing. The school describes Young Cougars Club as a structured, literature-based program with 3 rotations (story, art and activities) and an educational theme each week. After School care for grades 1–8 provides space for homework, with a separate area for Middle School students.',
     catalogTitle: 'Enrichment & music lessons',
     catalogEstimated: false,
     catalogIntro:
@@ -298,7 +298,7 @@ export const carmelChristian: AfterSchoolProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'Only the per-lesson music rate is shown. The school’s 2026–27 music price sheet still prints last year’s semester dates, and two of its yearly totals do not match its lesson counts. Confirm the semester total with the Extended Day office.',
+        text: 'Only the per-lesson music rate is shown. The school’s 2026–27 music price sheet shows last year’s semester dates, and two of its yearly totals do not match its number of lessons. Please confirm the semester total with the Extended Day office.',
       },
       {
         kind: 'gap',
@@ -349,7 +349,7 @@ export const carmelChristian: AfterSchoolProgram = {
     headline:
       'A single K–8 program that covers the whole work day — 7:30 a.m. to 6:00 p.m. — with fully published, plainly priced rates and a genuinely structured kindergarten afternoon.',
     subhead:
-      'The open questions are capacity (the year is already “full”) and the unpublished registration fee and sibling discount — exactly what a visit answers.',
+      'A visit is a good time to ask about capacity (the year is already full), and about a registration fee and sibling discount, which the school does not publish.',
     strengths: [
       '**Whole-work-day coverage in one program** — before care from 7:30 a.m. and After School to 6:00 p.m., spanning kindergarten through grade 8 without a division gap.',
       '**Fully published, readable pricing** — every session has a 5-day, 3-day and drop-in rate in the handbook, so a family can compute its exact monthly cost before applying.',
@@ -360,7 +360,7 @@ export const carmelChristian: AfterSchoolProgram = {
     ],
     watchouts: [
       '**The 2026-2027 year is already listed as full.** A family applying now may face a waitlist rather than open enrollment.',
-      '**Music semester totals need checking** — the school’s 2026–27 music price sheet prints last year’s semester dates, and two of its yearly totals do not match its lesson counts.',
+      '**Confirm the music semester total** — the school’s 2026–27 music price sheet shows last year’s semester dates, and two of its yearly totals do not match its number of lessons.',
       '**No registration fee or sibling discount is published**, so the true cost for a multi-child family cannot be computed from the handbook alone.',
       '**No annual dollar total is stated** — only monthly rates billed over 9 months, so the year figure must be derived.',
       '**Only 5-day and 3-day contracts are offered**, with no 2- or 4-day rate; anything in between goes through the flat drop-in rate.',

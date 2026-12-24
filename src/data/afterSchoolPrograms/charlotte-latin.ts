@@ -25,7 +25,7 @@ export const charlotteLatin: AfterSchoolProgram = {
     headline:
       'Hawks’ Club covers TK through grade 5 to 6:00 p.m. from a dedicated after-school building, with two credentialed adults in every room.',
     subhead:
-      'Coverage then stops dead: there is no paid after-school care for Middle or Upper School at all, and Middle School is the worst served — its library closes at dismissal.',
+      'There is no paid after-school care for Middle or Upper School, and the Middle School library closes at dismissal.',
     hours: ['1 pm', '2 pm', '3 pm', '4 pm', '5 pm', '6 pm'],
     basisNote:
       'Prices on the bars are the **full-time PER-SEMESTER rate — 5 days a week**. Latin bills twice a year rather than monthly, so double them for a school year. Otherwise the price goes up evenly with each day on three of the five rows. The two rows ending at 4:30 break the pattern. Open **The Cost Planner** below to see them, or to price any combination.',
@@ -104,7 +104,7 @@ export const charlotteLatin: AfterSchoolProgram = {
       },
       {
         kind: 'gap',
-        text: 'No before-school care is published. The only morning data points are the 7:30 a.m. library opening and the bus window. That window ends at 7:25 on the Student Life Transportation page and 7:20 on the Admissions one.',
+        text: 'The school does not list any before-school care. In the morning, the library opens at 7:30 a.m. The morning bus window ends at 7:25 on the Student Life Transportation page and 7:20 on the Admissions one.',
       },
     ],
     sources: [
@@ -186,7 +186,7 @@ export const charlotteLatin: AfterSchoolProgram = {
       { label: 'Schedule-change fee', value: 'not published' },
       { label: 'Drop-in rate', value: 'none published' },
       {
-        label: 'Registration for 2026-27 opened on **14 May 2026 at 8:00 p.m.** — an evening hard-open is the signature of a program where popular classes fill in minutes.',
+        label: 'Registration for 2026-27 opened on **14 May 2026 at 8:00 p.m.** Be ready at opening time, since popular classes may fill fast.',
         note: true,
       },
     ],
@@ -197,11 +197,11 @@ export const charlotteLatin: AfterSchoolProgram = {
       },
       {
         kind: 'gap',
-        text: 'Almost every other fee is unpublished: registration · late pickup · schedule changes · cancellation and refunds · any drop-in or occasional-use rate. No drop-in option is described anywhere. The model appears to be pre-registered fixed days only. Latin’s summer camp publishes its own version of each one, so the school clearly can publish them. The school-year program simply does not.',
+        text: 'The school does not publish most other fees: registration · late pickup · schedule changes · cancellation and refunds · any drop-in or occasional-use rate. It does not describe a drop-in option, so care appears to be for pre-registered, fixed days only. Latin’s summer camp does publish its own version of each fee, so it is worth asking Hawks’ Club for theirs.',
       },
       {
         kind: 'gap',
-        text: 'Financial-aid applicability is unstated, and the framing is discouraging: the tuition page files after-school under "other optional costs… transportation and our Extended Day and enrichment programs", with no statement that aid applies.',
+        text: 'The school does not say whether financial aid applies to after-school care. It lists Extended Day and enrichment programs with its other optional costs, like transportation, so ask the financial aid office.',
       },
     ],
     sources: [
@@ -224,7 +224,7 @@ export const charlotteLatin: AfterSchoolProgram = {
     headline:
       'Hawks’ Club runs out of a dedicated after-school building — not a borrowed cafeteria or gym — with a lead teacher and an assistant teacher in every classroom.',
     subhead:
-      'The school publishes what the afternoon contains but never when: there is no hour-by-hour rhythm anywhere. What it does publish is how each division gets there.',
+      'The school describes what the afternoon includes but does not publish an hour-by-hour schedule. It does explain how each division gets there.',
     rhythmTitle: 'How the afternoon starts, by division',
     rhythm: [
       {
@@ -264,7 +264,7 @@ export const charlotteLatin: AfterSchoolProgram = {
     catalogTitle: 'The enrichment catalog — 27 classes',
     catalogEstimated: false,
     catalogIntro:
-      'Latin publishes six-, eight- and ten-week enrichment classes "open to all Lower School students", taught by professional instructors. The **class names below are exactly as published**. But the school publishes no day, no grade range and no fee for any of them, so those columns say not published.',
+      'Latin offers six-, eight- and ten-week enrichment classes, open to all Lower School students and taught by professional instructors. The **class names below are exactly as published**. But the school publishes no day, no grade range and no fee for any of them, so those columns say not published.',
     dayFilters: [],
     gradeFilters: [],
     classes: [
@@ -299,7 +299,7 @@ export const charlotteLatin: AfterSchoolProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'Enrichment is a catalog of names with no operational detail — **no day of week, no grade range and no fee** for any of the 27 classes. The page that once carried that grid now returns a 404 and appears to have moved behind the parent portal.',
+        text: 'The school lists its enrichment classes by name, with **no day of week, no grade range and no fee** for any of the 27 classes. The page that once had those details is no longer up, and they appear to have moved to the parent portal.',
       },
       {
         kind: 'gap',
@@ -334,10 +334,10 @@ export const charlotteLatin: AfterSchoolProgram = {
     headline:
       'An unusually well-housed and well-staffed Lower School program with mostly linear pricing — that stops completely at grade 5.',
     subhead:
-      'The TK/K cost cliff and the near-total fee opacity are the two things to press on, and Middle School families should ask what happens after dismissal.',
+      'Two things are worth asking about: the extra cost for TK and K, and the fees the school does not publish. Middle School families should ask what happens after dismissal.',
     strengths: [
       '**A dedicated after-school building**, not a repurposed cafeteria or gym — materially better for a child spending three-plus hours a day there.',
-      '**Two credentialed adults per room** — "a dedicated lead teacher and assistant teacher" is a stated, structural commitment.',
+      '**Two credentialed adults per room** — the school says each classroom has a dedicated lead teacher and an assistant teacher.',
       '**Mostly linear pricing with real granularity** — three genuine pickup times and 1–5 day choice, so a family needing exactly two days to 4:30 pays for exactly that.',
       '**Grades 1–5 pricing** — $295 a semester for one day a week to 4:30, and $2,950 a year for five-day coverage to 4:30.',
       '**Full-day coverage on teacher workdays and conference days**, 7:30 a.m.–4:45 p.m., with real field trips — solving the days that most often break childcare.',
@@ -346,14 +346,14 @@ export const charlotteLatin: AfterSchoolProgram = {
       '**Activity-bus integration**, so after-school participation doesn’t strictly require a car at pickup. The later buses are at 5:30 and 6:00. The Lower School bus is at 4:30 on the Hawks’ Club and Admissions pages, and 4:45 on the Student Life page.',
     ],
     watchouts: [
-      '**Coverage stops dead at grade 5.** There is no Middle or Upper School after-school care of any kind. Middle School is the most stranded: its library closes at dismissal, leaving athletics or nothing.',
-      '**The TK/K cost cliff is severe** — $1,725 a semester just for TK/K care from 1:30 to 2:55, and $9,300 a year for five-day coverage to 6:00 p.m.',
+      '**After-school care ends at grade 5.** There is no Middle or Upper School after-school care. The Middle School library closes at dismissal, which leaves athletics as the option after school.',
+      '**TK and K families pay more**, because their day ends earlier. Care from 1:30 to 2:55 is $1,725 a semester, and five-day coverage to 6:00 p.m. is $9,300 a year.',
       '**No published daily schedule** for a program a child may spend three hours a day in.',
-      '**Enrichment publishes names only** — no days, no grade ranges, no fees, and the page that once held that grid now 404s.',
+      '**Enrichment classes are listed by name only.** The school does not publish days, grade ranges or fees, and the page that once had them is no longer up.',
       '**No drop-in option is published.** The model appears to be pre-registered fixed days billed by semester, with no published way to change mid-semester.',
-      '**Fee opacity across the board** — registration, late pickup, schedule changes, refunds and the non-school-day rate are all unpublished, even though the summer camp publishes every one of its equivalents.',
-      '**Financial aid is not stated to apply**, and after-school is filed under "other optional costs" alongside transportation.',
-      '**The site contradicts itself on dismissal times**, and two pricing rows break the pattern every other row follows.',
+      '**Some fees are not published**: registration, late pickup, schedule changes, refunds and the non-school-day rate. The summer camp does publish its version of each, so ask Hawks’ Club for theirs.',
+      '**The school does not say whether financial aid applies.** It lists after-school with its other optional costs, alongside transportation.',
+      '**The school’s pages give different dismissal times**, so confirm yours. Two pricing rows also break the pattern every other row follows.',
     ],
     checklist: [
       'What are our options for after-school supervision once our child reaches Middle School? Is there anything between dismissal (3:20 or 3:30) and the 5:30 activity bus?',

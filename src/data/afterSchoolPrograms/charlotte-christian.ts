@@ -87,13 +87,13 @@ export const charlotteChristian: AfterSchoolProgram = {
       { label: 'Half days', text: '$25 per day, charged on top of the monthly fee' },
       {
         label: 'Before school',
-        text: 'no paid program — students are simply "welcomed on campus at 7:15 a.m."',
+        text: 'no paid program — the school welcomes students on campus at 7:15 a.m.',
       },
     ],
     flags: [
       {
         kind: 'gap',
-        text: 'No teacher-workday or holiday-break care is published anywhere. On breaks, families are likely on their own.',
+        text: 'The school does not publish any teacher-workday or holiday-break care. Families will likely need their own plans for breaks.',
       },
       {
         kind: 'verify',
@@ -182,7 +182,7 @@ export const charlotteChristian: AfterSchoolProgram = {
       },
       {
         kind: 'verify',
-        text: 'The sibling discount is thin — 25% for the **third** student only, applied to the lowest of the three rates. Two-child families get nothing.',
+        text: 'The sibling discount is limited — 25% for the **third** student only, applied to the lowest of the three rates, so two-child families do not get one.',
       },
       {
         kind: 'gap',
@@ -209,7 +209,7 @@ export const charlotteChristian: AfterSchoolProgram = {
     headline:
       'Charlotte Christian publishes an actual timed daily schedule, and it protects a homework block in both divisions: 45 minutes in Lower School, 30 in Middle School.',
     subhead:
-      'The Middle School program deliberately splits students into separate age groups. The school says it is "tailored to the developmental needs of our two distinct cohorts — grades 5 and 6, and grades 7 and 8."',
+      'The Middle School program deliberately splits students into two age groups: grades 5 and 6, and grades 7 and 8. The school says the program is tailored to the developmental needs of each group.',
     rhythmTitle: 'The Lower School afternoon, as published',
     rhythm: [
       {
@@ -243,14 +243,14 @@ export const charlotteChristian: AfterSchoolProgram = {
       'supervised free time',
     ],
     wordsText:
-      '"Through organized activities and supervised free time, the Extended Day program is designed to enrich the intellectual, spiritual, social, and physical development of students." Middle School follows the same pattern on a shorter clock: attendance and snack 3:00–3:30 · activity 3:30–4:00 · homework and reading 4:00–4:30 · then free play to 5:00. **Snack is not provided in either program**: "Please send your student with a snack and water bottle." Pickup rules are clearly stated and enforced — "We will not release your child to anyone other than the parents or those authorized," with ID checks early in the year.',
+      '"Through organized activities and supervised free time, the Extended Day program is designed to enrich the intellectual, spiritual, social, and physical development of students." Middle School follows the same pattern on a shorter clock: attendance and snack 3:00–3:30 · activity 3:30–4:00 · homework and reading 4:00–4:30 · then free play to 5:00. **Snack is not provided in either program**, so send your student with a snack and water bottle. Pickup rules are clear and enforced. The school will not release a child to anyone other than the parents or those authorized, and it checks IDs early in the year.',
     dayFilters: [],
     gradeFilters: [],
     classes: [],
     flags: [
       {
         kind: 'gap',
-        text: 'The after-school club catalog is **deliberately private**: descriptions and registration go out only through the parents’ weekly Focus email. The school does name the clubs. Lower School: art · coding · flag football · lacrosse · running · soccer · STEM. Middle School: mountain biking · wrestling · chess · baseball · cheer · esports. Plus: Junior Knights basketball and intramural cheerleading. But the school publishes **no day, no grade range and no fee** for any of them.',
+        text: '**Current parents get the after-school club catalog**: descriptions and registration go out only through the parents’ weekly Focus email. The school does name the clubs. Lower School: art · coding · flag football · lacrosse · running · soccer · STEM. Middle School: mountain biking · wrestling · chess · baseball · cheer · esports. Plus: Junior Knights basketball and intramural cheerleading. But the school publishes **no day, no grade range and no fee** for any of them.',
       },
       {
         kind: 'verify',
@@ -258,7 +258,7 @@ export const charlotteChristian: AfterSchoolProgram = {
       },
       {
         kind: 'gap',
-        text: 'No staff-to-student ratio and no program capacity are published for either division, and both published schedules are hedged "subject to change as needed".',
+        text: 'The school does not publish a staff-to-student ratio or a program capacity for either division. Both schedules are subject to change as needed.',
       },
     ],
     sources: [
@@ -297,13 +297,13 @@ export const charlotteChristian: AfterSchoolProgram = {
     ],
     watchouts: [
       '**Rates jumped 32–52% in two years**, with the steepest rises on the mid-week tiers. Do not budget off older figures.',
-      '**The 3:05 p.m. auto-billing rule is punitive** — 25 minutes late off the 2:40 bell costs a $50 drop-in, with no grace tier.',
+      '**The 3:05 p.m. auto-billing rule is strict** — a pickup 25 minutes after the 2:40 bell costs a $50 drop-in, with no grace tier.',
       '**Middle School ends at 5:00 p.m., a full hour before Lower School.** A family with a 3rd grader and a 6th grader manages two different hard deadlines, and the MS late fee starts at 5:01.',
       '**No Upper School after-school care at all** — grades 9–12 dismiss at 3:20 with athletics, arts, or nothing.',
       '**Snack is not provided** in either program.',
-      '**The sibling discount is thin** — third child only, on the lowest rate. Two-child families get nothing.',
-      '**Club fees are invisible before enrollment.** You cannot price the 8-week club sessions without already receiving the parent Focus email.',
-      '**Half days cost an extra $25**, so the monthly figure is a floor rather than a ceiling — and no teacher-workday or holiday care is published at all.',
+      '**The sibling discount is limited** — it covers the third child only, on the lowest rate, so two-child families do not get one.',
+      '**Club fees are shared after enrollment.** Prices for the 8-week club sessions go out in the parent Focus email, so ask the school for them before you enroll.',
+      '**Half days cost an extra $25**, so your total can run above the monthly figure. The school does not publish any teacher-workday or holiday care.',
     ],
     checklist: [
       'What do the 8-week after-school clubs actually cost, and can I see the current catalog with days of the week and grade ranges?',

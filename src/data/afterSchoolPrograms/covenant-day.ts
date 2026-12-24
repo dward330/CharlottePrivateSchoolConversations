@@ -109,7 +109,7 @@ export const covenantDay: AfterSchoolProgram = {
     headline:
       'One ladder, multiplied: $58–$248 a month per 90-minute session by days per week — so the real cost is how many sessions your dismissal time forces.',
     subhead:
-      'August and December bill at exactly half, which is why the school’s own annual table ($522–$6,696 "for 10 Months") is cheaper than ten times the monthly rate.',
+      'August and December bill at exactly half. That is why the school’s annual price for 10 months ($522–$6,696) is cheaper than ten times the monthly rate.',
     basis: 'monthly',
     // Ten billing months with August and December at half rate = 9 full months;
     // ×9 reproduces every annual cell the school publishes (plan consistency COV-23).
@@ -140,7 +140,7 @@ export const covenantDay: AfterSchoolProgram = {
     ],
     aside: {
       title: 'The school’s own annual table is the cheaper way to buy it.',
-      text: 'Priced "for 10 Months," one session five days a week is **$2,232** (vs. $2,480 at 10× monthly) and the full three-session, five-day JK/K stack is **$6,696** — the half-rate August and December are baked in. Before-school care from 7:30 a.m. is free either way.',
+      text: 'Priced for 10 months, one session five days a week is **$2,232** (vs. $2,480 at 10× monthly) and the full three-session, five-day JK/K stack is **$6,696** — the half-rate August and December are baked in. Before-school care from 7:30 a.m. is free either way.',
     },
     fees: [
       { label: 'Drop-in', value: '$20 / session' },
@@ -172,20 +172,20 @@ export const covenantDay: AfterSchoolProgram = {
 
   verdict: {
     headline:
-      'An unusually parent-friendly entry price — free morning care, $20 drop-ins — with a session system that quietly triples for the youngest families.',
+      'An unusually parent-friendly entry price — free morning care, $20 drop-ins — with a session system that triples the cost for the youngest families.',
     subhead:
-      'Coverage runs to a 6:00 p.m. close; the catalog opacity is the one real gap.',
+      'Care runs until 6:00 p.m. The one real gap is that you need a login to see the enrichment classes.',
     strengths: [
       '**Free before-school care from 7:30 a.m., school-wide**. The Wednesday 8:50 late start is absorbed free too.',
       '**Genuine flexibility**: $20 drop-ins, day-count tiers from one to five days, and an annual table with the half-rate months already priced in.',
       '**Coverage to 6:00 p.m. for JK–8**.',
-      '**The published pricing is complete and current-looking** — monthly and annual tables both, on a live page, with the August/December rule stated in plain words.',
+      '**The school publishes its full pricing, and it looks up to date**. You get both monthly and annual tables, with the August/December rule in plain words.',
     ],
     watchouts: [
       '**The session system compounds for JK/K**: a 1:30 dismissal means three stacked sessions to reach 6:00. That is $744 a month at the monthly rate. The single-session headline is $248, which is easy to misread as the full cost.',
       '**No aftercare for grades 9–12** — high schoolers dismiss at 3:15 into athletics or activities, not a supervised program.',
-      '**The enrichment catalog is invisible** — five category names and a login wall. No class, day, grade band or fee is public.',
-      '**No late-pickup fee is published**, which usually means one exists in the parent handbook — ask.',
+      '**You need a login to see the enrichment classes**. The public site gives five category names, but no class, day, grade band or fee.',
+      '**The school does not publish a late-pickup fee**. There may be one in the parent handbook, so ask.',
     ],
     checklist: [
       'Are the posted Extended Day rates current for 2026–27, and when do they reset?',

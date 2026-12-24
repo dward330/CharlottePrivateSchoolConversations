@@ -96,7 +96,7 @@ export const charlotteCountryDay: AfterSchoolProgram = {
       { label: 'Late pickup', text: '$10 per 10-minute interval after 6:00 p.m.' },
       {
         label: 'Conference & professional days',
-        text: 'the program runs full-day "at a separate cost" — the amount is never stated',
+        text: 'the program runs full-day at a separate cost, and the school does not publish the amount',
       },
     ],
     flags: [
@@ -106,7 +106,7 @@ export const charlotteCountryDay: AfterSchoolProgram = {
       },
       {
         kind: 'gap',
-        text: 'School holiday and break coverage is not published at all, and the full-day conference-day rate is described only as "a separate cost".',
+        text: 'The school does not say whether it offers care on school holidays and breaks. Full-day care on conference days has a separate cost, and the school does not publish the rate.',
       },
       {
         kind: 'verify',
@@ -303,7 +303,7 @@ export const charlotteCountryDay: AfterSchoolProgram = {
 
   dayInside: {
     headline:
-      'Extended Day is framed around working families — "more than 50 percent of our two-parent families are dual income," and the program is built to match.',
+      'Extended Day is built around working families: the school says more than 50 percent of its two-parent families have two incomes.',
     subhead:
       'The school publishes the parts of the afternoon but never puts them in order with clock times. What it does publish in detail is when enrichment starts. JK, Kindergarten and grades 3–4 classes start at dismissal. Grades 1–2 wait 15 minutes, Middle School 10 and Upper School 30.',
     rhythmTitle: 'Enrichment after dismissal — published slots and ratios',
@@ -329,7 +329,7 @@ export const charlotteCountryDay: AfterSchoolProgram = {
         detail: 'A full hour at a 17:1 ratio; grades 9–12 run 3:45–4:45 at 20:1',
       },
     ],
-    wordsTitle: 'The program, in the school’s words',
+    wordsTitle: 'What the program offers',
     words: [
       'homework time',
       'outdoor play',
@@ -339,14 +339,14 @@ export const charlotteCountryDay: AfterSchoolProgram = {
       'warm & structured',
     ],
     wordsText:
-      '"Our Extended Day program provides a warm, structured environment for students from JK through grade 8. Whether attending daily or dropping in occasionally, students enjoy a mix of homework time, outdoor play, games, enrichment, and a healthy snack." The school’s own feature describes it as "a home away from home filled with connection, creativity, and exploration", and names real activities — collaborative art, board games, Lego building, and playground time with **Peaches, the school dog**. Upper School students, who have no Extended Day of their own, appear in the program as cross-grade helpers.',
+      'The school describes Extended Day as a warm, structured place for students from JK through grade 8. Whether they come every day or drop in now and then, students get a mix of homework time, outdoor play, games, enrichment and a healthy snack. The school calls it a home away from home. Children make art together, play board games, build with Lego and spend playground time with **Peaches, the school dog**. Upper School students, who have no Extended Day of their own, help out in the program.',
     dayFilters: [],
     gradeFilters: [],
     classes: [],
     flags: [
       {
         kind: 'gap',
-        text: 'The enrichment catalog is invisible to prospective families. The school advertises "more than 25 after-school enrichment classes". Its examples: music · art · science · chess · karate · cheerleading · field hockey · baseball · volleyball · SAT/ACT prep · coding · drama · robotics. But the class list sits behind the SchoolDoc registration portal, so it is not public. No public page gives names with days, grades and fees.',
+        text: 'The school says it offers more than 25 after-school enrichment classes. Its examples: music · art · science · chess · karate · cheerleading · field hockey · baseball · volleyball · SAT/ACT prep · coding · drama · robotics. The full class list, with days, grades and fees, is inside the SchoolDoc registration portal and is not public. Ask the school for a copy.',
       },
       {
         kind: 'verify',
@@ -393,7 +393,7 @@ export const charlotteCountryDay: AfterSchoolProgram = {
     strengths: [
       '**An unusually granular pricing ladder** — 13 rows across five pickup times and five day-counts. A JK family needing 2:00 p.m. coverage twice a week pays $115/month, not a flat care fee.',
       '**A full rate card on the open web.** Contract, drop-in, late and change fees are all published — no "call for pricing".',
-      '**Built for working parents by design**, and the school says so: "more than 50 percent of our two-parent families are dual income".',
+      '**Built with working parents in mind.** The school says more than 50 percent of its two-parent families have two incomes.',
       '**Enrichment starts soon after dismissal**, with published per-grade ratios. JK, Kindergarten and grades 3–4 start at the bell. Grades 1–2 wait 15 minutes, Middle School 10 and Upper School 30.',
       '**Four enrichment cycles a year**, including a low-commitment 3-week mini at $225, so a child can sample without a season-long commitment.',
       '**Drop-in is a real option**, not a token one — $19/hour with a modest one-time $40 fee.',
@@ -407,7 +407,7 @@ export const charlotteCountryDay: AfterSchoolProgram = {
       '**Contract rigidity** — one change per semester, $50 for any additional change, and no changes at all in August or December.',
       '**The 2026-27 registration deadline has already passed** (5 June 2026), so a family enrolling now may face drop-in rates or a waitlist.',
       '**No published daily schedule.** Components are listed but never sequenced, and there is no homework-help staffing model.',
-      '**The enrichment catalog is invisible** to prospective families — it sits behind a registration portal.',
+      '**The enrichment class list is not public.** It is inside the registration portal, so ask the school to share it.',
       '**Four portals, four logins** — Extended Day on Veracross, enrichment on SchoolDoc, summer on CampDoc, swim on Jackrabbit.',
     ],
     checklist: [

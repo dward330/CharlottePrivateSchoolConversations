@@ -38,7 +38,7 @@ export const cannon: AfterSchoolProgram = {
     headline:
       'One uniform program covers JrK through grade 8 from 3:00 to 6:00 p.m. — no age-based cutoff, no split between Lower and Middle School, and a genuine drop-in option.',
     subhead:
-      'Upper School has nothing. Every division dismisses at 3:00, so the coverage question here is simply whether a child is in grade 8 or below.',
+      'Upper School does not have an after-school program. Every division dismisses at 3:00, so the coverage question here is simply whether a child is in grade 8 or below.',
     hours: ['2 pm', '3 pm', '4 pm', '5 pm', '6 pm'],
     basisNote:
       'The price on the bar is the **full-time annual rate — 5 days a week**, and Cannon publishes a single annual figure rather than a monthly one. 1–4 days a week runs $1,018–$3,290, or skip the contract entirely at $11.50 an hour; open **The Cost Planner** below for the full ladder. These are 2025-26 rates — no 2026-27 card is published.',
@@ -94,7 +94,7 @@ export const cannon: AfterSchoolProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'Teacher-workday and holiday coverage is not published at all — only early-dismissal days are addressed.',
+        text: 'The school offers care on early-dismissal days. It does not say whether there is care on teacher workdays and holidays.',
       },
       {
         kind: 'gap',
@@ -133,7 +133,7 @@ export const cannon: AfterSchoolProgram = {
     headline:
       'Cannon prices After School as a single annual contract by days per week — with a real drop-in alternative at $11.50 an hour and no contract at all.',
     subhead:
-      'These rates are 2025-26, the most recent published, and they survive only on an orphaned backup page — the live fee pages carry no dollar figures whatsoever.',
+      'These rates are 2025-26, the most recent published. They come from an older page on the school’s site, because its current pages do not give After School prices.',
     basis: 'annual',
     periods: 1,
     periodsLabel: 'annual contract',
@@ -165,11 +165,11 @@ export const cannon: AfterSchoolProgram = {
     flags: [
       {
         kind: 'stale',
-        text: 'Every figure above is **2025-26, not 2026-27**. No current rate card is published anywhere — the live Back-to-School Center was emptied and now simply points families to the My Cannon Portal. Treat these as a one-cycle-old floor and expect an increase.',
+        text: 'Every figure above is **2025-26, not 2026-27**. The school does not publish its current rates. Its Back-to-School Center now points families to the My Cannon Portal. These rates are one year old, so expect an increase.',
       },
       {
         kind: 'gap',
-        text: 'The pricing is effectively hidden from families looking at the school. The rate card exists only on an orphaned backup URL inside a collapsed accordion. The program page, the tuition page and the official Non-Tuition Fees PDF all omit it. That PDF even lists "After School Program" and "Beyond the Bell" as fee-bearing, but gives them no amount. Yet the PDF prices many other items, down to a $98 AP exam.',
+        text: 'After School prices are hard to find if your child is not enrolled yet. The rates are on an older page of the school’s site. They are not on the program page, the tuition page or the Non-Tuition Fees PDF. That PDF lists "After School Program" and "Beyond the Bell" as having fees, but without amounts. It does price many other items, down to a $98 AP exam.',
       },
       {
         kind: 'gap',
@@ -198,11 +198,11 @@ export const cannon: AfterSchoolProgram = {
 
   dayInside: {
     headline:
-      'The school describes homework help, sports, art, cooking, nature and a garden — but never says when any of it happens.',
+      'The school describes homework help, sports, art, cooking, nature and a garden. It does not publish a daily schedule.',
     subhead:
       'What Cannon does publish in real detail is Beyond the Bell, with three 10-week enrichment sessions a year. Every class has a day, a grade band, a provider or role, and a fee.',
     rhythm: [],
-    wordsTitle: 'The program, in the school’s words',
+    wordsTitle: 'What the program offers',
     words: [
       'safe, nurturing environment',
       'homework assistance',
@@ -213,7 +213,7 @@ export const cannon: AfterSchoolProgram = {
       'the garden',
     ],
     wordsText:
-      '"Cannon School’s After School Program (ASP) provides students in grades JrK - 8 with a safe, nurturing environment. Students have the opportunity to receive assistance with their homework, play sports, participate in art activities, cook, discover and explore nature, and experience cultivating and observing our garden." The school adds that experiences "foster their individual, developmental, social, and emotional needs" so that "the students truly become adaptive experts". The Admission FAQs stress the flexibility: care "can be used on an as-needed, drop-in basis".',
+      'The After School Program (ASP) is for students in grades JrK - 8, and the school describes it as a safe, nurturing environment. Students can get help with homework, play sports, make art, cook, explore nature, and tend and observe the school garden. The school says the experiences support each child’s individual, developmental, social and emotional needs, and help students become adaptive experts. Care is flexible too: families can use it as needed, on a drop-in basis.',
     catalogTitle: 'Beyond the Bell — Session 2, 2026–27',
     catalogIntro:
       'Three 10-week sessions run each year for JrK–grade 8, plus private music lessons for K–12. The 31 classes below are the Session 2 catalog, **November 30 to February 5**. They come from the school’s own session brochure. Fees are shown per class and per session. Note that Beyond the Bell is a **separate purchase from ASP**: a 3:00–4:00 class does not cover you to 6:00.',
@@ -284,9 +284,9 @@ export const cannon: AfterSchoolProgram = {
 
   verdict: {
     headline:
-      'An unusually flexible program for occasional users, with a deep published enrichment catalog — wrapped in pricing that is technically public but practically invisible.',
+      'An unusually flexible program for occasional users, with a deep enrichment catalog. The After School prices are hard to find, though.',
     subhead:
-      'The rate card survives only on an orphaned backup page, the figures are a year old, and grades 9–12 get nothing.',
+      'The rates come from an older page on the school’s site and are a year old, and there is no program for grades 9–12.',
     strengths: [
       '**Long, uniform coverage** — 3:00 to 6:00 p.m. every regular day across the whole JrK–8 span, with no age-based cutoff and no split Lower/Middle program.',
       '**Early-dismissal days are covered**, 11:45 a.m.–4:00 p.m.',
@@ -298,7 +298,7 @@ export const cannon: AfterSchoolProgram = {
     ],
     watchouts: [
       '**No after-school coverage for grades 9–12 at all.** A family with an Upper Schooler and a Lower Schooler gets care for only one.',
-      '**The pricing is practically hidden.** The rate card exists only on an orphaned backup URL inside a collapsed accordion, while the live page, the tuition page and the official fee PDF all omit it. A family doing normal research will not find it.',
+      '**The prices are hard to find.** The rates are on an older page of the school’s site, not on the current program page, the tuition page or the fee PDF. Most families will need to ask the school for them.',
       '**The published rates are 2025-26**, so expect an increase for 2026-27 that is not yet knowable.',
       '**The $1/minute late fee is steep and applies to drop-in families too** — 20 minutes late costs $20, nearly double the hourly rate.',
       '**Enrichment and care are separate purchases.** A 3:00–4:00 Beyond the Bell class does not cover you to 6:00, so the costs stack.',

@@ -87,7 +87,7 @@ export const trinityEpiscopal: AfterSchoolProgram = {
     ],
     summer: {
       season: 'JUN–JUL',
-      text: '**Wildcat Summer Camp, 2026 season** — six weeks of full- and half-day camps for rising grades K–8, **15 June to 24 July 2026**, open to any child in the community. In 2026, before-camp care 7:45–9:00 a.m. was **$85/week**, after-camp care 4:00–5:30 p.m. **$90/week**, or **$175/week** for both. Registration for the 2027 camps opens in January 2027.',
+      text: '**Wildcat Summer Camp, 2026 season** — six weeks of full- and half-day camps for rising grades K–8, **15 June to 24 July 2026**, open to any child in the community. In 2026, before-camp care 7:45–9:00 a.m. was **$85/week**, after-camp care 4:00–5:30 p.m. **$90/week**, or **$175/week** for both. The school says to check back in January 2027 for 2027 camp registration.',
     },
     facts: [
       {
@@ -165,7 +165,7 @@ export const trinityEpiscopal: AfterSchoolProgram = {
       '"When the school day ends, there is still a space for students to engage in learning, flex their activity, and get their bodies moving before heading home." TED offers "dedicated time for homework and reading, outdoor play, and activities such as art, board games, and Fun/Film Fridays."',
     catalogTitle: 'Enrichments — named, and unpriced',
     catalogIntro:
-      'In addition to TED programming, "seasonal enrichments are offered **for an additional fee**." The school names three and adds "and much more", so this is **not the full roster**. It states no fee for any of them. Note that Trinity uses "enrichments" for two different things. The ones named here are the **paid** after-school add-ons. The Lower and Middle School pages use "Enrichments" for subjects taught during the school day.',
+      'In addition to TED programming, the school offers seasonal enrichments **for an additional fee**. It names three and says there is much more, so this is **not the full list**. It does not publish a fee for any of them. Note that Trinity uses "enrichments" for two different things. The ones named here are the **paid** after-school add-ons. The Lower and Middle School pages use "Enrichments" for subjects taught during the school day.',
     dayFilters: [],
     gradeFilters: [],
     classes: [
@@ -231,7 +231,7 @@ export const trinityEpiscopal: AfterSchoolProgram = {
       '**Half days are complimentary for monthly registered students.** Early-dismissal days are where care is hardest to arrange.',
       '**A sibling rate is published** — $355 against $380 for each additional sibling — so the discount is stated rather than implied.',
       '**Coverage runs to 6:00 p.m.**, a late close, and it is one uniform program across the whole K–8 span rather than a split Lower/Middle arrangement.',
-      '**Conference days are covered** — a full-day rate of $72/day is "offered during conferences".',
+      '**Conference days are covered** — full-day care is offered during conferences at $72/day.',
       '**The program has a stated purpose beyond supervision**: dedicated time for homework and reading, outdoor play, and activities such as art and board games.',
     ],
     // No watch-outs (user, 2026-09-16) — notes on what TED does not publish (no

@@ -28,9 +28,9 @@ const frac = (hour: number, minute = 0) => (hour + minute / 60 - 14) / 4
 export const davidsonDay: AfterSchoolProgram = {
   coverage: {
     headline:
-      'After-school care exists for Traditional Toddler through grade 8 — but the pages describing it have been removed from the school’s site, and no rate has ever been published.',
+      'The school offers after-school care for Traditional Toddler through grade 8. Its website no longer describes the program, and no rate is published.',
     subhead:
-      'The dismissal times below are current and live. The program hours come from a saved copy of a 2020 page that no longer exists, and they no longer line up with the current bell schedule.',
+      'The dismissal times below are current. The program hours are from the school’s 2020 page, which is no longer online, and they do not match today’s bell schedule.',
     hours: ['2 pm', '3 pm', '4 pm', '5 pm', '6 pm'],
     rows: [
       {
@@ -70,7 +70,7 @@ export const davidsonDay: AfterSchoolProgram = {
     facts: [
       {
         label: 'Sign-ups',
-        text: 'the live FAQ says only that "after-school care sign-ups will be released in **mid-July**" — late for families planning childcare',
+        text: 'the school says after-school care sign-ups come out in **mid-July** — late for families planning childcare',
       },
       {
         label: 'Before School Care',
@@ -88,11 +88,11 @@ export const davidsonDay: AfterSchoolProgram = {
       },
       {
         kind: 'gap',
-        text: 'The **Extended Care and After School Programs pages have been removed from the live site entirely**. Both now show a 404 page-not-found error, confirmed in July 2026, and neither appears in the current site map. A 2026-27 family has no published description of the program at all.',
+        text: 'The school’s **Extended Care and After School Programs pages are no longer online**. Both were already gone in July 2026, so the school does not publish a description of the program for 2026-27.',
       },
       {
         kind: 'gap',
-        text: 'No summer camp is published on the live site, and no summer page exists in the site map. An archived 2019 camp page and a third-party listing site exist, but the school has not confirmed either one on its own pages. The Learning Enrichment Center’s summer tutoring and therapy are separate: see Learning Support.',
+        text: 'The school does not mention a summer camp on its website. You may come across an old 2019 camp page or a listing on another site, but the school does not confirm either one. The Learning Enrichment Center’s summer tutoring and therapy are separate: see Learning Support.',
       },
       {
         kind: 'gap',
@@ -124,21 +124,21 @@ export const davidsonDay: AfterSchoolProgram = {
 
   dayInside: {
     headline:
-      'The program describes itself as "a safe, engaging, and nurturing environment for supervised play and homework completion" — in words from a page that no longer exists.',
+      'The school has described the program as a safe, engaging and nurturing place for supervised play and homework. That comes from an older page that is no longer online.',
     subhead:
-      'No daily schedule, no current program description, and no enrichment catalog is published anywhere on the live site.',
+      'The school does not publish a daily schedule, a current program description or an enrichment catalog.',
     rhythm: [],
-    wordsTitle: 'The program, in its own (archived) words',
+    wordsTitle: 'How the school has described the program',
     words: ['safe', 'engaging', 'nurturing', 'supervised play', 'homework completion'],
     wordsText:
-      'Students are "subdivided into age- and attendance-appropriate groups as determined by Extended Care staff". They "must be signed out… by a parent or other authorized persons as listed on the Extended Care Application." The next point is unusual to see in writing. The school itself described the roughly **15:1** after-school ratio as "significantly higher than comparable Davidson Day classroom student-to-staff ratios," while noting it "complies with State of North Carolina standards." All of this comes from a saved copy of the school’s 2020 page.',
+      'On its 2020 page, the school said Extended Care staff grouped students by age and attendance. A parent, or another authorized person listed on the Extended Care Application, had to sign them out. The after-school ratio was roughly **15:1**, students to staff. The school said that was significantly higher than in its comparable classrooms, and that it met State of North Carolina standards. All of this comes from a saved copy of that page.',
     dayFilters: [],
     gradeFilters: [],
     classes: [],
     flags: [
       {
         kind: 'stale',
-        text: 'Every quotation above comes from an archived copy of the page dated **May 2020**. The live site carries no program description at all, so the school has not confirmed any of it for 2026-27, including the 15:1 ratio.',
+        text: 'The details above come from a saved copy of the school’s page dated **May 2020**. The school does not describe the program online today, so ask whether they still hold for 2026-27, including the 15:1 ratio.',
       },
       {
         kind: 'verify',
@@ -167,23 +167,23 @@ export const davidsonDay: AfterSchoolProgram = {
 
   verdict: {
     headline:
-      'A program that almost certainly works fine — and that a prospective family has no way to evaluate, price, or even read about before enrolling.',
+      'The school has an after-school program, but it does not publish a price or a current description. Plan to ask about both before enrolling.',
     subhead:
-      'Extended care is explicitly excluded from financial aid, which makes the missing price tag a real decision problem rather than a documentation quibble.',
+      'Financial aid does not cover extended care, and the price is not published. So the cost is an important thing to ask about before you decide.',
     strengths: [
       '**Coverage ran to 6:00 p.m.** for **Traditional Toddler through grade 8** on the school’s 2020 page. Confirm it still does.',
       '**Before School Care was teacher-staffed at 7:1** — genuinely strong for before-care, and staffed by full-time Davidson Day teachers rather than outside hires, if it still holds.',
-      '**The school is straightforwardly honest that aid does not reach extended care**, stating it plainly on the tuition page rather than burying it in a fee schedule.',
+      '**The school is clear that aid does not cover extended care.** It says so right on the tuition page.',
       '**A long-running program with a real operating history** — the archived material describes an established operation with sign-out procedures and age-appropriate grouping.',
     ],
     watchouts: [
-      '**Total pricing opacity.** No registration fee, no daily or hourly rate, no late-pickup fee, no billing method. Nothing appears anywhere, including in the 2020 archive. It appears to be long-standing, not a broken page.',
-      '**The program pages have been deleted from the live site.** Both the Extended Care and After School Programs URLs return 404 and neither appears in the site map, so there is no current published description to read.',
-      '**Extended care is excluded from financial aid** — "Financial Aid does not cover extended care" — making it a pure out-of-pocket add-on on top of $22,590–$26,910 tuition. Maximum aid still requires families to pay $3,000 a year per student.',
-      '**The school itself flagged the ratio.** A roughly 15:1 after-school ratio was described in its own words as "significantly higher than comparable Davidson Day classroom student-to-staff ratios."',
+      '**Prices are not published.** The school does not give a registration fee, a daily or hourly rate, a late-pickup fee or a billing method. Its 2020 page did not give them either.',
+      '**The program pages are no longer online.** The Extended Care and After School Programs links both lead nowhere, so there is no current description to read.',
+      '**Financial aid does not cover extended care**, so families pay for it themselves on top of $22,590–$26,910 tuition. Maximum aid still requires families to pay $3,000 a year per student.',
+      '**There were more students per adult than in class.** On its 2020 page, the school said its after-school ratio, roughly 15:1, was significantly higher than in comparable Davidson Day classrooms. Ask what it is now.',
       '**Sign-ups are not released until mid-July**, which is late for families arranging childcare around a work schedule.',
       '**No Upper School coverage**, and a 40-minute spread of staggered dismissals for families with children in more than one division.',
-      '**No enrichment catalog survives at all** — not a single class name, day or fee appears in any source, old or new.',
+      '**No enrichment catalog is published** — the school does not list class names, days or fees.',
     ],
     checklist: [
       'What are the actual 2026-27 rates and structure — an annual contract, or drop-in? This is the first question, because nothing is published.',

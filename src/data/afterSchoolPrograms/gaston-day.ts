@@ -172,7 +172,7 @@ export const gastonDay: AfterSchoolProgram = {
     headline:
       'A published minute-by-minute afternoon: choice time, then snack and homework by grade level, then a STEAM group activity, then choice time again.',
     subhead:
-      'Unusually, Gaston Day prints the actual clock rather than describing the program in general terms.',
+      'Gaston Day publishes the actual times for each part of the afternoon.',
     rhythmTitle: 'The published afternoon',
     rhythm: [
       {
@@ -196,7 +196,7 @@ export const gastonDay: AfterSchoolProgram = {
         detail: 'Free choice until pickup. Tech activities are available on Fridays only.',
       },
     ],
-    wordsTitle: 'In the school’s own words',
+    wordsTitle: 'What the program offers',
     words: [
       'Relax/Choice Time',
       'STEAM',
@@ -209,7 +209,7 @@ export const gastonDay: AfterSchoolProgram = {
       'The school frames the afternoon as play first, then structure. First: students arrive to unstructured play. Then they move into a separate homework and snack time, come together for a STEAM-and-collaboration block, and return to their own choice of activity. Middle School students waiting for music lessons may work on homework at no charge. That arrangement is the one stated link with another school program.',
     catalogTitle: 'Enrichment classes',
     catalogIntro:
-      'The school’s page lists enrichment programs as **“coming soon”**. Its 2026–27 fee schedule names planned programs: dance, art and painting, cheer, running (Speedy Spartans), sports (volleyball and basketball), and science and nature. It says details will be sent home during the year.',
+      'The school says enrichment programs are **coming soon**. Its 2026–27 fee schedule names planned programs: dance, art and painting, cheer, running (Speedy Spartans), sports (volleyball and basketball), and science and nature. It says details will be sent home during the year.',
     dayFilters: [],
     gradeFilters: [],
     classes: [],
@@ -252,7 +252,7 @@ export const gastonDay: AfterSchoolProgram = {
     watchouts: [
       '**Pickup is by 5:30.** Neither division has a later option on the fee schedule.',
       '**The rate is weekly, but the bill is monthly.** The Finance Office bills care monthly. The school publishes no total for the year.',
-      '**Enrichment is still "coming soon"** on the program page. The fee schedule names planned subjects, with no days or fees.',
+      '**Enrichment programs are still to come.** The fee schedule names planned subjects, with no days or fees.',
       '**No Upper School care.** Grades 9–12 have no published after-school program.',
       '**Late fees start fast** — $10 within the first five minutes, then $5 per five minutes.',
       '**Nothing published on ratios or capacity**, so there is no way to know how many children one adult supervises.',
