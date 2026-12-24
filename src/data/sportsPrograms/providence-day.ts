@@ -268,7 +268,7 @@ export const providenceDay: SportsProgram = {
       },
     ],
     funnelNote:
-      'Treat the D1 count as a floor, not a ceiling. The school’s own graphic for a single senior class claims 31 future NCAA student-athletes across 15 sports and 24 colleges. The 2026–27 profile puts the Class of 2026 at 31 college athletes, 13 of them at Division I. An offer is also not a commitment. One top recruit can hold 7–8 Power 4 offers but makes one commitment. Of the 16 P4 commits, the ACC has 9, the Big Ten 4 and the SEC 3. The Big 12 has none in this window.',
+      'The full D1 count may well be higher than this one. For a single senior class, the school’s own graphic shows 31 future NCAA student-athletes across 15 sports and 24 colleges. The 2026–27 profile puts the Class of 2026 at 31 college athletes, 13 of them at Division I. An offer is also not a commitment. One top recruit can hold 7–8 Power 4 offers but makes one commitment. Of the 16 P4 commits, the ACC has 9, the Big Ten 4 and the SEC 3. The Big 12 has none in this window.',
     sportBars: [
       { sport: 'Football', match: ['Football'] },
       { sport: 'Swimming', match: ['Swimming'] },
@@ -425,7 +425,7 @@ export const providenceDay: SportsProgram = {
     headline:
       'Four verified pros — an NFL top-10 pick, two NBA players and a Team USA Olympian — atop an NC-record run of Gatorade Players of the Year.',
     subhead:
-      'Every name individually verified; PD does not maintain a single pro-alumni tracker.',
+      'PD does not keep one single list of its pro alumni.',
     pros: [
       {
         kicker: "NFL · Class of '19",
@@ -515,7 +515,7 @@ export const providenceDay: SportsProgram = {
           { value: '#1', label: 'win % in NC, coaches with 100+ games' },
         ],
         detail:
-          'QB-developer reputation: coached his son Will Grier (NFL), Sam Hartman (most TD passes in ACC history) and Jadyn Davis (Mr. Football). Every starting QB across 12+ years has gone on to play college football. Built Davidson Day from scratch (64–9, four titles in six years), then turned around Oceanside Collegiate in South Carolina. Stated reason for staying: raising his youngest son near family.',
+          'QB-developer reputation: coached his son Will Grier (NFL), Sam Hartman (most TD passes in ACC history) and Jadyn Davis (Mr. Football). Every starting QB across 12+ years has gone on to play college football. Built Davidson Day from scratch (64–9, four titles in six years), then turned around Oceanside Collegiate in South Carolina. He has said he stayed to raise his youngest son near family.',
       },
       {
         kicker: 'The continuity anchor · XC / Track, since 2002',
@@ -558,7 +558,7 @@ export const providenceDay: SportsProgram = {
   /* ------------------------------------------------------- 1g facilities -- */
   facilities: {
     headline:
-      'Two weight rooms the program calls "two of the very best in the nation," a 2012 stadium, and an in-house medical staff of three certified trainers plus a team physician.',
+      'Two weight rooms the program counts among the very best in the nation, a 2012 stadium, and an in-house medical staff of three certified trainers plus a team physician.',
     subhead: 'Facilities build the athlete; the care model keeps them on the field.',
     photos: [
       {
@@ -613,7 +613,7 @@ export const providenceDay: SportsProgram = {
       },
       {
         label: 'Recognition',
-        text: '2020 National Safe Sports School 1st Team; 5-year Strength of America Award; training room "comparable to most college facilities"',
+        text: '2020 National Safe Sports School 1st Team; 5-year Strength of America Award; a training room the school describes as comparable to most college facilities',
       },
     ],
     careNote:

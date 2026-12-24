@@ -9002,7 +9002,7 @@ const CHARLOTTE_PREP: CourseOfferings = {
             {
               title: 'Music',
               tag: 'All Early School',
-              description: '"All early school students participate in music classes."',
+              description: 'All Early School students take part in music classes.',
             },
             {
               title: 'Art',
@@ -9184,7 +9184,7 @@ const CHARLOTTE_PREP: CourseOfferings = {
             {
               title: 'Drama or Art',
               tag: 'Gr 7–8',
-              description: '"Once they are in 7th grade they may choose between Drama and Art."',
+              description: 'From 7th grade, students may choose between Drama and Art.',
             },
             {
               title: 'Physical Education',

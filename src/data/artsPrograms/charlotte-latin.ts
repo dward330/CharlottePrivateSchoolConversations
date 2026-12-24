@@ -38,9 +38,9 @@ const CL_ARTSWALK = 'https://www.charlottelatin.org/the-arts/artswalk'
 export const charlotteLatin: ArtsProgram = {
   ladder: {
     headline:
-      'A TK–12 arts program built for breadth over selection — band, orchestra and choir, each open to grades 5–12 with no auditioned tier, and the stage "open to everyone."',
+      'A TK–12 arts program built for breadth over selection. Band, orchestra and choir are each open to grades 5–12 with no auditioned tier, and the school says its stage is open to everyone.',
     subhead:
-      'Over 80% of students participate (school-reported, no methodology published). Anchored by the Horne Performing Arts Center, six visual art studios, a Student Art Gallery and the permanent Arts Walk collection.',
+      'The school says over 80% of students participate. Anchored by the Horne Performing Arts Center, six visual art studios, a Student Art Gallery and the permanent Arts Walk collection.',
     stats: [
       { value: 'TK–12', label: '1,500+ students · 80%+ participate' },
       { value: '1 AP', label: 'Music Theory — the only arts AP' },
@@ -99,7 +99,7 @@ export const charlotteLatin: ArtsProgram = {
       },
       {
         label: 'The season calendar',
-        text: 'Mosaic Night · Behind the Curtain · the Youth Art Month opening reception · the Senior Art Show · music recitals · a community sing-along · a student fashion show. It is a full calendar of named events, not vague promises.',
+        text: 'Mosaic Night · Behind the Curtain · the Youth Art Month opening reception · the Senior Art Show · music recitals · a community sing-along · a student fashion show. It is a full calendar of events.',
       },
       {
         label: 'Guest artists',
@@ -110,7 +110,7 @@ export const charlotteLatin: ArtsProgram = {
       src: '/arts/charlotte-latin-arts-facilities.jpg',
       name: 'The arts building',
       caption:
-        'Etched-glass panels of a microphone and instruments mark the entrance. The school’s Arts Facilities page is a photo gallery with no descriptive text, so room names and seat counts are unpublished.',
+        'Etched-glass panels of a microphone and instruments mark the entrance. The school shares photos of its arts facilities but does not publish room names or seat counts.',
       credit: 'charlottelatin.org — Arts Facilities gallery',
     },
     sources: [
@@ -124,7 +124,7 @@ export const charlotteLatin: ArtsProgram = {
 
   theatre: {
     headline:
-      'A Best Actress Blumey win in 2022 — the region’s marquee individual award — from a program whose recent record has cooled.',
+      'A Best Actress Blumey win in 2022, the region’s marquee individual award, with quieter results since.',
     subhead:
       'The Blumeys are Blumenthal Performing Arts’ Charlotte-region high-school musical-theater awards; 59 schools competed in 2026. Latin has entered since the inaugural 2012 year.',
     seasonTitle: 'The season rhythm — five productions across three divisions',
@@ -149,7 +149,7 @@ export const charlotteLatin: ArtsProgram = {
       },
     ],
     whoRunsIt:
-      'Alicia Long heads the performing arts program. The tech track is laid out step by step, and the school undersells it. First, the arts page lists Backstage from Grade 6, a year before Theater, though the Middle School course list names no backstage class. Then the Upper School sequence runs Stagecraft I → Stagecraft II → Advanced Design, plus an after-school stagecraft option. The track produced a 2025 Blumey nomination for Best Student Stage Manager.',
+      'Alicia Long heads the performing arts program. The tech track is laid out step by step. First comes Backstage from Grade 6, a year before Theater, though the Middle School course list does not include a backstage class. Then the Upper School sequence runs Stagecraft I → Stagecraft II → Advanced Design, plus an after-school stagecraft option. The track produced a 2025 Blumey nomination for Best Student Stage Manager.',
     venueNote:
       'Latin runs a dedicated box office (boxoffice@charlottelatin.org) with a waitlist for sold-out shows. The theatre program runs like a ticketed venue. The school publishes no name for a theatre director or technical director.',
     ledgerTitle: 'The Blumey ledger — results from six years',
@@ -193,7 +193,7 @@ export const charlotteLatin: ArtsProgram = {
       },
     ],
     honestContext:
-      'A Best Actress Blumey is the most competitive individual honor in the region, and Latin has one, plus Best Featured Performer the same night. That is a real peak. But results since then are modest. Latin had five finalists in each year from 2023 to 2026. Its one nomination in 2024–26 was for stage manager in 2025. Latin is a real participant, not a dominant one. Separately, no NCTC one-act festival results could be found anywhere. Latin’s competitive theatre centers on the Blumeys (musicals), not on NCTC (a play festival). This ledger covers six years of Blumenthal releases, so it is a floor, not a complete history.',
+      'A Best Actress Blumey is the most competitive individual honor in the region, and Latin has one, plus Best Featured Performer the same night. Results since then have been quieter. Latin had five finalists in each year from 2023 to 2026. Its one nomination in 2024–26 was for stage manager in 2025. Latin’s competitive theatre centers on the Blumeys (musicals), not on NCTC (a play festival), and no NCTC one-act results are published. This list covers six years of Blumenthal releases, so Latin may have earned more in other years.',
     photo: {
       src: '/arts/charlotte-latin-production.jpg',
       name: 'Winnie the Pooh Jr.',
@@ -231,7 +231,7 @@ export const charlotteLatin: ArtsProgram = {
     headline:
       'Band, orchestra and choir, each open to grades 5–12 with no auditioned tier — deliberately inclusive, with a two-step theory path to AP.',
     subhead:
-      'The school’s own framing: a place for "both the most advanced student and those trying something new for the first time."',
+      'The school describes it as a place for both the most advanced students and those trying something new for the first time.',
     tracks: [
       {
         label: 'Curricular — join by enrolling',
@@ -253,7 +253,7 @@ export const charlotteLatin: ArtsProgram = {
       },
     ],
     boardNote:
-      'Alicia Long chairs performing arts; Pam Sweer is named as Assistant Band Director. No Director of Bands, orchestra director or choral director is publicly named — an odd gap. Orchestra splits into MS and US groups for spring concerts. Whether the Community Chorale is auditioned, or includes adults, is not published.',
+      'Alicia Long chairs performing arts; Pam Sweer is named as Assistant Band Director. The school does not publish the names of a Director of Bands, orchestra director or choral director. Orchestra splits into MS and US groups for spring concerts. Whether the Community Chorale is auditioned, or includes adults, is not published.',
     ladderTitle: 'The honors ladder — how far it goes',
     ladder: [
       {
@@ -266,7 +266,7 @@ export const charlotteLatin: ArtsProgram = {
       },
       {
         label: 'Get selected beyond campus',
-        text: 'an eighth-grade clarinetist cleared the South Central District audition at UNC Greensboro. She earned 11th chair of 20 in the NC Music Educators Association All-State Honors Band, announced May 2026. The school ran this as a standalone "Kudos" post and named no other selected students. That suggests such a selection is uncommon rather than routine.',
+        text: 'an eighth-grade clarinetist cleared the South Central District audition at UNC Greensboro. She earned 11th chair of 20 in the NC Music Educators Association All-State Honors Band, announced May 2026. The school celebrated this one selection in a news post and named no other selected students.',
       },
       {
         label: 'Be honored for it',
@@ -274,7 +274,7 @@ export const charlotteLatin: ArtsProgram = {
       },
     ],
     ladderNote:
-      'Latin’s public record of music honors is one named All-State student. For a 1,500-student school, that is thin outside proof. And with no auditioned ensembles published, an already-advanced player has no published way to keep moving up on campus. How that player keeps progressing is the sharpest question on the tour list.',
+      'Latin, a 1,500-student school, has shared one All-State music honor publicly. It lists no auditioned ensembles for an already-advanced player to move up into. So a good question for your tour is how that player keeps progressing.',
     sources: [
       { label: 'charlottelatin.org — Performing Arts', url: CL_PERF },
       { label: 'Upper School course offerings', url: CL_COURSES },
@@ -307,7 +307,7 @@ export const charlotteLatin: ArtsProgram = {
       { name: 'Art Studio IV', terminal: true },
     ],
     pathNote:
-      'Photography runs alongside. There is NO AP Studio Art, no AP 2-D/3-D Art & Design and no AP Art History — the capstone is Art Studio IV plus the Senior Art Show. The course page does list AP Music Theory, so the absence is structural, not a publishing gap',
+      'Photography runs alongside. Latin does not offer AP Studio Art, AP 2-D/3-D Art & Design or AP Art History. The capstone is Art Studio IV plus the Senior Art Show. AP Music Theory is the one arts AP on the course list',
     exhibits: [
       {
         when: 'February',
@@ -331,7 +331,7 @@ export const charlotteLatin: ArtsProgram = {
       },
     ],
     footnote:
-      'Richard Fletcher chairs visual arts. Scholastic Art & Writing recognition found: a student took a GOLD KEY for "Strike" (photography), the top regional award, which advances to national judging · a student (fashion, "Silk Strength") · another student (fashion, 2023) · another student (oil painting, 2023) · another student (drawing, 2023). The Fab Lab is mentioned once, in connection with portfolio work. But it sits under Innovation & Design, not the arts department. No cross-disciplinary art course, project or equipment list is named, so the Fab Lab is not shown here as an arts facility. No other visual-arts faculty are named anywhere on the school’s pages, which refer only to "a team of dedicated and experienced art educators."',
+      'Richard Fletcher chairs visual arts. Scholastic Art & Writing recognition found: a student took a GOLD KEY for "Strike" (photography), the top regional award, which advances to national judging · a student (fashion, "Silk Strength") · another student (fashion, 2023) · another student (oil painting, 2023) · another student (drawing, 2023). The school mentions the Fab Lab in connection with portfolio work, but it is part of Innovation & Design, not the arts department. The school does not describe a cross-disciplinary art course, project or equipment list, so the Fab Lab is not shown here as an arts facility. The school describes its visual arts faculty as a team of dedicated and experienced art educators, and does not name the others.',
     sources: [
       { label: 'charlottelatin.org — Visual Arts', url: CL_VISUAL },
       { label: 'Upper School course offerings', url: CL_COURSES },
@@ -346,9 +346,9 @@ export const charlotteLatin: ArtsProgram = {
 
   verdict: {
     headline:
-      'A broad, inclusive arts culture with a real Blumey win and a strong tech-theatre track — but thin external validation and no AP studio path.',
+      'A broad, inclusive arts culture with a real Blumey win and a strong tech-theatre track, though with few outside honors and no AP studio path.',
     subhead:
-      'The gaps here are unusually specific, which makes them good tour questions: no auditioned ensembles, no AP studio art, and an arts facilities page with no text on it.',
+      'Three things make good tour questions: there are no auditioned ensembles listed, there is no AP studio art, and the arts facilities are shown only in photos.',
     holdsUp: [
       {
         label: 'A Blumey win in the marquee category',

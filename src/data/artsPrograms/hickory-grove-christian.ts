@@ -141,7 +141,7 @@ export const hickoryGroveChristian: ArtsProgram = {
       },
     ],
     honestContext:
-      'Three performers each appear in both years. But no Blumey win is published for HGCS in either year. The school’s recognition came as nominees and finalists only. No director name, venue or recent non-Blumey show title is published either.',
+      'Three performers each appear in both years. The recognition in both years came as nominees and finalists, and no win is listed. The school also does not publish the director’s name, the venue or recent shows outside the Blumeys.',
     sources: [
       { label: 'hgchristian.org — Performing Arts (productions, Blumey participation)', url: PERFORMING },
       { label: 'hgchristian.org — Arts (two productions a year)', url: ARTS },
@@ -235,7 +235,7 @@ export const hickoryGroveChristian: ArtsProgram = {
     headline:
       'A band-and-choir music program and a step-by-step studio track. The theatre program has drawn Blumey recognition two years running. The open questions are the unpublished venue, director and orchestra.',
     subhead:
-      'The Blumey finalist places across Seussical (2025) and The Little Mermaid (2026) are the real, verified headline; the gaps are the undocumented facilities and the absence of orchestra and a cappella.',
+      'The highlight is the Blumey finalist places for Seussical (2025) and The Little Mermaid (2026). The school does not describe its performance spaces, and it does not list an orchestra or an a cappella group.',
     holdsUp: [
       {
         label: 'Back-to-back Blumey recognition',

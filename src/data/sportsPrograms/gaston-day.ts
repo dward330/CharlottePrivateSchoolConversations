@@ -108,7 +108,7 @@ export const gastonDay: SportsProgram = {
       },
     ],
     footnote:
-      'Levels shown are what the sources actually publish. Volleyball is the one sport whose team levels are documented: MaxPreps lists varsity, JV and freshman teams. So it is the only row carrying a JV chip. Every other sport shows V alone, because the school’s athletics site does not list its other levels in a form this page can show. The Middle School fields its own teams in soccer, basketball, track & field and swimming (grades 6–8, subject to academic standing and behavior). But the school does not publish a full MS roster, so no MS chips are claimed. Cheering and track & field come from Private School Review rather than the MaxPreps season grid.',
+      'The levels shown are the ones that are published. MaxPreps lists varsity, JV and freshman teams for volleyball, so it is the only row with a JV chip. Every other sport shows V alone, because the school’s athletics site does not list its other levels in a form this page can show. The Middle School fields its own teams in soccer, basketball, track & field and swimming (grades 6–8, subject to academic standing and behavior). The school does not publish a full MS roster, so we do not show MS chips. Cheering and track & field come from Private School Review rather than the MaxPreps season grid.',
     sources: [
       { label: 'MaxPreps — Gaston Day Spartans (sport list by gender and season)', url: MAXPREPS },
       { label: 'MaxPreps — Gaston Day volleyball (varsity / JV / freshman levels, 2A classification)', url: MAXPREPS_VB },
@@ -299,9 +299,9 @@ export const gastonDay: SportsProgram = {
   /* --------------------------------------------------------- 1e honors ---- */
   honors: {
     headline:
-      'The public honors record is thin next to the championship ledger — the school publishes team results, not individual accolades.',
+      'Team titles lead the honors here: the school publishes team results, not individual awards.',
     subhead:
-      'No professional alumni, All-State lists or player-of-the-year awards appear in any published source, and the athletics site that would carry them is not machine-readable.',
+      'The school does not publish a list of professional alumni, All-State selections or player-of-the-year awards, so ask the athletics office.',
     pros: [],
     honors: [
       {
@@ -389,7 +389,7 @@ export const gastonDay: SportsProgram = {
       },
       {
         label: 'Athletic training / sports medicine',
-        text: 'Not published. No athletic trainer, team physician or concussion protocol is named in any accessible source.',
+        text: 'The school does not publish the name of an athletic trainer or team physician, or a concussion protocol. Ask the athletics office about all three.',
       },
       {
         label: 'Eligibility',

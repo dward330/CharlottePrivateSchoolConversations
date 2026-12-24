@@ -1651,7 +1651,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'gaston-day': {
         kind: 'scope',
-        text: 'Chorus students earned “superior” ratings in regional adjudications across six years — the school\'s own phrasing, which it does not break down by year or name the adjudicating body. Students have also gained admission to the UNC School of the Arts and to Governor\'s School.',
+        text: 'The school says its chorus students earned superior ratings in regional adjudications across six years. It does not list them by year or say who the judges were. Students have also gained admission to the UNC School of the Arts and to Governor\'s School.',
       },
       cannon: {
         kind: 'scope',
@@ -1713,7 +1713,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-catholic': {
         kind: 'scope',
         text:
-          'AP Studio Art is the only AP arts course CCHS offers — there is no AP Music Theory and no AP Art History, confirmed by sweeping all 199 courses in the curriculum guide. Reporting the AP count alone would make a 39-course department, the largest in the school, read as thin.',
+          'AP Studio Art is the only AP arts course among the 199 courses in the curriculum guide. There is no AP Music Theory and no AP Art History. Still, the arts department is the largest in the school, with 39 courses.',
       },
       'gaston-day': {
         kind: 'scope',
@@ -1787,7 +1787,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-christian': {
         kind: 'minimum',
-        text: '40+ arts electives across four areas — a stated floor rather than an exact catalog count.',
+        text: 'The school says it has 40+ arts electives across four areas. That is a minimum, not an exact count.',
       },
       'charlotte-latin': {
         kind: 'scope',

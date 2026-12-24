@@ -236,7 +236,7 @@ export const cannon: SportsProgram = {
   /* --------------------------------------------------------- 1d pipeline -- */
   pipeline: {
     headline:
-      'Twenty-three documented college commitments across 2024–26, twelve of them Division I and four Power 4 — still a floor, because Cannon publishes no consolidated signing list.',
+      'Twenty-three known college commitments across 2024–26, twelve of them Division I and four Power 4. There may be more, because Cannon does not publish one full signing list.',
     subhead:
       'Lacrosse leads the way. The three-time state champion Class of 2024 sent seven players on to college programs. Five of them went to Division I programs, including North Carolina, Brown and St. John’s. Basketball follows with a Miami signee and East Carolina, Elon and East Tennessee State commits. Six current seniors already hold public Division I commitments: Princeton, Coastal Carolina, Ohio, Furman, Villanova and Brown.',
     funnel: [
@@ -258,7 +258,7 @@ export const cannon: SportsProgram = {
       },
     ],
     funnelNote:
-      'Treat every figure on this card as a floor. Cannon publishes no "alumni at the next level" roster, so these names come from college rosters and recruiting services rather than from the school. This card counts collegiate athletes, with or without a scholarship. Division III programs award no athletic scholarships.',
+      'The true numbers may be higher than the ones on this card. Cannon does not publish a list of alumni playing in college. So these names come from college rosters and recruiting services rather than from the school. This card counts collegiate athletes, with or without a scholarship. Division III programs award no athletic scholarships.',
     sportBars: [
       { sport: 'Boys Lacrosse', match: ['Boys Lacrosse'] },
       { sport: 'Boys Basketball', match: ['Boys Basketball'] },
@@ -523,7 +523,7 @@ export const cannon: SportsProgram = {
     headline:
       'A two-floor strength center open to every student, a turf stadium with a three-booth press box, and a Novant Health partnership staffing the training room.',
     subhead:
-      'Athletic training and strength & conditioning explicitly "operate as one team" here.',
+      'The school says athletic training and strength & conditioning work as one team here.',
     photos: [
       {
         src: '/facilities/cannon-randy-marion-field.jpg',

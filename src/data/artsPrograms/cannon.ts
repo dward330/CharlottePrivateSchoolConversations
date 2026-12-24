@@ -65,7 +65,7 @@ export const cannon: ArtsProgram = {
         grades: 'JrK–4',
         items: [
           'Choice-based (TAB) visual art — drawing, painting, collage, paper sculpture, clay, fiber art',
-          'Students work "like practising artists," with autonomy over creative direction',
+          'The school says students work the way practicing artists do, with autonomy over creative direction',
           'Music built on the Orff approach, expanding into advanced ensembles later',
           'TAB was piloted here in 2011 by Krista Johns, then adopted upward — teacher-originated, roughly 15 years deep',
         ],
@@ -108,8 +108,8 @@ export const cannon: ArtsProgram = {
         text: 'The makerspace is called The Mill, where 3D printers print students’ designs. The recently opened Texas Grace Audio Lab supports sound engineering and music production. The lab is the space behind the three-level music technology track.',
       },
       {
-        label: 'A documented arts mission process',
-        text: 'In spring 2022, the Head of School assigned the three arts directors and Dr. Regina Nixon to rebuild Cannon’s artistic mission and vision. They spent a year on it, surveying students, faculty and parents through an "I like, I wish, I wonder" exercise. The result is meant to guide decisions about courses and extracurricular activities. Cannon’s mission work is a dated process with named owners, and a good tour topic: what actually changed as a result?',
+        label: 'How the arts mission was rebuilt',
+        text: 'In spring 2022, the Head of School assigned the three arts directors and Dr. Regina Nixon to rebuild Cannon’s artistic mission and vision. They spent a year on it, surveying students, faculty and parents through an "I like, I wish, I wonder" exercise. The result is meant to guide decisions about courses and extracurricular activities. It makes a good tour topic: what has changed as a result?',
       },
     ],
     photo: {
@@ -154,7 +154,7 @@ export const cannon: ArtsProgram = {
       },
     ],
     whoRunsIt:
-      'Andy Macdonald, Director of Theater Arts since 2012, teaches all three Upper School theater levels. He directs both the fall one-acts and the winter musical. Rob Burlington, Director of Music Arts, is music director for the winter musical. So the show that competes in the Blumeys is co-led by the theater and music directors. The catalog has no course titled "Acting" or "Stagecraft", even though the website names them. The real sequence is Honors Theater I, II and Theater in Performance. Students can also enter Theater in Performance by doing three company productions instead of the prerequisite. No technical director is named publicly. Instead, the tech side is built into the building. The catwalk above the stage lets students help rig lighting. And the AV control room at the back of the theater has computer systems that were, in the school’s words, "specifically designed for students to assist in the technical side of productions."',
+      'Andy Macdonald, Director of Theater Arts since 2012, teaches all three Upper School theater levels. He directs both the fall one-acts and the winter musical. Rob Burlington, Director of Music Arts, is music director for the winter musical. So the show that competes in the Blumeys is co-led by the theater and music directors. The website mentions acting and stagecraft, but they are not separate courses in the catalog. The courses run Honors Theater I, II and Theater in Performance. Students can also enter Theater in Performance by doing three company productions instead of the prerequisite. No technical director is named publicly. Instead, the tech side is built into the building. The catwalk above the stage lets students help rig lighting. There is also an AV control room at the back of the theater. The school says its computer systems were specifically designed so students can help with the technical side of productions.',
     venueNote:
       'All of it happens in the Cindric Performing Arts Center, on the Leck Family thrust stage. The stage juts into the audience on three sides. Its hardwood floor is painted black and lets crews firmly anchor multiple sets. A built-in grid overhead handles set changes and rearranging the curtains.',
     ledgerTitle: 'The Blumey ledger — finalist placements by year',
@@ -175,7 +175,7 @@ export const cannon: ArtsProgram = {
         year: '2024',
         show: 'Not in the nominee list',
         result:
-          'Cannon does not appear in either 2024 all-nominees document. It may have taken part without earning finalist placements. This is a verified absence from the nominee list, not evidence that Cannon sat the year out.',
+          'Cannon is not on either of the 2024 nominee lists. That does not mean it sat the year out. It may have taken part without earning finalist placements.',
       },
       {
         year: '2023',
@@ -185,7 +185,7 @@ export const cannon: ArtsProgram = {
       },
     ],
     honestContext:
-      'Two things a parent should keep in mind together. The record is real: five finalist placements in each of 2023, 2025 and 2026. But every line found sits under a "Finalists for…" heading, and no Cannon winner line was found in any year checked. Treat this as fifteen finalist placements, not fifteen awards. NCTC is built into the program, and Cannon takes part every year. But no year-by-year regional placement, state advancement or named award could be found, so no NCTC ledger is shown. For scale, the NCTC festival draws 3,500+ students from 100+ schools across 130+ productions. Select plays advance from regionals to state. The director’s own view is notably not about trophies. He says the judges’ feedback and seeing other schools’ work is what makes the festival special. Blumey involvement appears to go back to at least 2019, but that page can no longer be read.',
+      'Cannon earned five Blumey finalist placements in each of 2023, 2025 and 2026. These are fifteen finalist placements, not fifteen awards. No Cannon win is listed. NCTC is built into the program, and Cannon takes part every year. The school does not publish its regional placements, state advancement or named awards by year, so they are not listed here. For scale, the NCTC festival draws 3,500+ students from 100+ schools across 130+ productions. Select plays advance from regionals to state. The director’s own view is notably not about trophies. He says the judges’ feedback and seeing other schools’ work is what makes the festival special. Cannon appears to have taken part in the Blumeys since at least 2019.',
     photo: {
       src: '/arts/cannon-ctc-production.png',
       name: 'Cannon Theater Company',
@@ -216,7 +216,7 @@ export const cannon: ArtsProgram = {
 
   music: {
     headline:
-      'A four-year strings ladder, a Hip-Hop-inclusive Modern Ensemble, and a novice-to-portfolio production track on Ableton and Logic Pro — but no documented external honors pipeline.',
+      'A four-year strings ladder, a Hip-Hop-inclusive Modern Ensemble, and a novice-to-portfolio production track on Ableton and Logic Pro. The school does not publish outside honors, such as All-State selections.',
     subhead:
       'All eleven Upper School music courses carry an Honors designation, and most can be repeated. The transcript keeps the same course name while the work gets harder each year.',
     tracks: [
@@ -251,8 +251,8 @@ export const cannon: ArtsProgram = {
       },
     ],
     boardNote:
-      'Rob Burlington directs Music Arts (since 2012) and teaches Middle and Upper School chorus. No band, strings, jazz or music-technology instructor is named publicly, and the catalog names no instructors. Modern Ensemble is unusually contemporary. It takes "any combination of rhythm section, winds, strings, vocalists, or Hip-Hop MCs" across rock, R&B and rap. It works heavily in multi-track recording on Soundtrap. A named Hip-Hop MC role in a for-credit honors ensemble is genuinely rare. The Jazz Combo is audition-only and requires a year of "Jazz 1," a course that does not appear in the Upper School catalog.',
-    ladderTitle: 'The honors ladder — and where it goes undocumented',
+      'Rob Burlington directs Music Arts (since 2012) and teaches Middle and Upper School chorus. No band, strings, jazz or music-technology instructor is named publicly, and the catalog names no instructors. Modern Ensemble is unusually contemporary. It takes any mix of rhythm section, winds, strings, vocalists or Hip-Hop MCs, across rock, R&B and rap. It works heavily in multi-track recording on Soundtrap. A named Hip-Hop MC role in a for-credit honors ensemble is genuinely rare. The Jazz Combo is audition-only and requires a year of "Jazz 1," a course that does not appear in the Upper School catalog.',
+    ladderTitle: 'The honors ladder — and what is not published',
     ladder: [
       {
         label: 'Join an ensemble',
@@ -260,19 +260,19 @@ export const cannon: ArtsProgram = {
       },
       {
         label: 'Audition up, or climb',
-        text: 'the Jazz Combo is audition-only, and String Ensemble runs a genuine four-year ladder to "increasingly sophisticated repertoire, higher levels of technical mastery and leadership." Outside the timetable, Varsity Chorus and Varsity Orchestra are auditioned at 7:30 a.m.',
+        text: 'the Jazz Combo is audition-only. String Ensemble runs a genuine four-year ladder toward harder music, stronger technique and leadership. Outside the timetable, Varsity Chorus and Varsity Orchestra are auditioned at 7:30 a.m.',
       },
       {
         label: 'Build a portfolio instead',
-        text: 'this is where music’s real depth sits. Music Technology I is "designed for the music novice"; II moves to Ableton Live and the Push controller and ends in "a well stocked audio portfolio"; III adds Logic Pro and self-directed projects. Backed by the new Texas Grace Audio Lab. For a student who wants to produce rather than perform, that is a real four-year path.',
+        text: 'this is where music’s real depth sits. Music Technology I is designed for beginners. II moves to Ableton Live and the Push controller and ends with a well-stocked audio portfolio. III adds Logic Pro and self-directed projects. Backed by the new Texas Grace Audio Lab. For a student who wants to produce rather than perform, that is a real four-year path.',
       },
       {
-        label: 'External honors — mostly not documented',
-        text: 'the Upper School page lists a Tri-M Music Honor Society chapter. But no All-State or All-District selections, no NCAIS honors ensembles, no adjudicated festival ratings and no named jazz festival appearances could be confirmed in any source.',
+        label: 'Outside honors — mostly not published',
+        text: 'the Upper School has a Tri-M Music Honor Society chapter. The school does not publish All-State or All-District selections, NCAIS honors ensembles, adjudicated festival ratings or named jazz festival appearances.',
       },
     ],
     ladderNote:
-      'That last rung is a real finding, not a gap in the research. What Cannon publishes about music documents participation and facilities, not a path to outside honors. Theatre carries all of the school’s verified outside recognition. If your child’s goal is All-State selection, ask directly whether students audition and how they do.',
+      'What Cannon shares about music covers participation and facilities, not a path to outside honors. Its published outside recognition is all in theatre. If your child’s goal is All-State selection, ask directly whether students audition and how they do.',
     sources: [
       { label: 'cannonschool.org — Music', url: CS_MUSIC },
       { label: 'Arts', url: CS_ARTS },
@@ -285,7 +285,7 @@ export const cannon: ArtsProgram = {
     headline:
       'Three visual pathways behind one mandatory gateway course — studio art, media arts, and a design-engineering track running CNC, laser cutting and electronics.',
     subhead:
-      'Choice-based practice is written into the catalog itself, not just the marketing: both Studio-2D and Studio-3D are described as choice-based classrooms where students pursue themes they develop independently.',
+      'Choice-based practice is part of the courses themselves. Both Studio-2D and Studio-3D are choice-based classrooms where students pursue themes they develop independently.',
     mediaTitle: 'Studio media',
     media: [
       { name: '2-D studio', detail: 'drawing, painting, printmaking, digital production' },
@@ -326,7 +326,7 @@ export const cannon: ArtsProgram = {
       },
     ],
     footnote:
-      'Krista Johns is the school’s Director of Arts. She joined in 2007 as the Lower School art teacher, piloted TAB in the Lower School in 2011 and became Visual Art Director in 2022. Her view of why the choice-based approach works: "when you\'re creating work that\'s based on your own experiences and interests, and you\'re not comparing yourself to anyone next to you, you\'re more willing to try new things." The school names no CDE or Media Arts instructor. Two caveats are worth taking on a tour. Media Arts is promoted on the website and cited as an AP prerequisite, but it has NO course entry in the 2026–27 catalog. And AP Studio Art\'s stated prerequisites name "Studio Arts I" and "Media Arts I," but neither exists as a catalog course. So ask which courses actually count for AP entry. No external visual-arts recognition (Scholastic Art & Writing or otherwise) could be found for any year.',
+      'Krista Johns is the school’s Director of Arts. She joined in 2007 as the Lower School art teacher, piloted TAB in the Lower School in 2011 and became Visual Art Director in 2022. Her view of why the choice-based approach works: "when you\'re creating work that\'s based on your own experiences and interests, and you\'re not comparing yourself to anyone next to you, you\'re more willing to try new things." The school does not name its CDE or Media Arts instructors. Two things are worth asking about on a tour. Media Arts is on the website and is an AP prerequisite, but it has no course entry in the 2026–27 catalog. AP Studio Art also asks for "Studio Arts I" and "Media Arts I," and neither is a course in the catalog. So ask which courses count for AP entry. No external visual-arts recognition (Scholastic Art & Writing or otherwise) could be found for any year.',
     photo: {
       src: '/arts/cannon-campbell-gallery.jpg',
       name: 'Campbell Gallery',
@@ -345,19 +345,19 @@ export const cannon: ArtsProgram = {
     headline:
       'An arts department that sets every arts course at an academic level — 24 courses all at honors or above, a two-year requirement, and a documented strategic mission.',
     subhead:
-      'The asymmetry is the thing to understand: theatre carries hard third-party validation, while music’s external recognition is undocumented and its strength lies in production instead.',
+      'Theatre and music are strong in different ways. Theatre has earned outside recognition. Music’s strength lies in production, and the school does not publish outside honors for it.',
     holdsUp: [
       {
         label: 'The arts carry academic course levels',
-        text: 'all 24 Upper School arts courses are Honors, AP or Advanced Topics — there is no regular-track arts course. On top of that, there is a two-year arts graduation requirement. That is a signal you can check about how the arts appear on a transcript, not a slogan. Only AP Studio Art and AT Art History add GPA weight; Honors adds none.',
+        text: 'all 24 Upper School arts courses are Honors, AP or Advanced Topics — there is no regular-track arts course. On top of that, there is a two-year arts graduation requirement. You can see that in how the arts appear on a transcript. Only AP Studio Art and AT Art History add GPA weight; Honors adds none.',
       },
       {
-        label: 'Theatre has hard third-party validation',
+        label: 'Theatre has earned outside recognition',
         text: 'fifteen Blumey finalist placements, five in each of 2023, 2025 and 2026, plus an every-year NCTC festival commitment.',
       },
       {
         label: 'Choice-based art is teacher-originated and 15 years deep',
-        text: 'TAB was piloted in the Lower School in 2011 by the teacher who is now Director of Arts, then adopted upward once it worked. The catalog itself, not just the marketing, describes Studio-2D and 3D as choice-based classrooms.',
+        text: 'TAB was piloted in the Lower School in 2011 by the teacher who is now Director of Arts, then adopted upward once it worked. Upper School Studio-2D and 3D are choice-based classrooms too.',
       },
       {
         label: 'A design-engineering track inside the arts',
@@ -365,7 +365,7 @@ export const cannon: ArtsProgram = {
       },
       {
         label: 'A real production path for the non-performer',
-        text: 'Music Technology I–III takes a beginner to a portfolio on Ableton Live and Logic Pro, supported by the new Texas Grace Audio Lab. The track does not depend on the missing honors pipeline.',
+        text: 'Music Technology I–III takes a beginner to a portfolio on Ableton Live and Logic Pro, supported by the new Texas Grace Audio Lab.',
       },
       {
         label: 'Access without a timetable conflict',

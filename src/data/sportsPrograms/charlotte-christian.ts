@@ -539,7 +539,7 @@ export const charlotteChristian: SportsProgram = {
       },
       {
         label: 'Team physician',
-        text: 'Not named publicly — the Atrium partnership is confirmed, the individual physician is not',
+        text: 'The school partners with Atrium but does not name the individual physician publicly.',
       },
       {
         label: 'Concussions',

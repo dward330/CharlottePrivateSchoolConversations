@@ -101,9 +101,9 @@ https://www.charlottecountryday.org/cd-experience/arts
 - **Mixed Choir** in grades 7–8.
 - Drama with staged Middle School plays and musicals (recent: *Aladdin, Jr.*).
 - Visual arts across 3 dedicated rooms.
-- **MS Chamber Orchestra top state adjudication ratings** — **[NOT FOUND]**. No page fetched in
-  this pass documents a specific adjudication rating, year, or festival for a Middle School
-  Chamber Orchestra. Do not surface as verified.
+- **MS Chamber Orchestra top state adjudication ratings** — **[VERIFIED 2026-12-24]**. The school’s
+  March 10, 2026 news story says the group earned Superior ratings from every judge at the North
+  Carolina Music Educators Association’s Music Performance Adjudication: https://www.charlottecountryday.org/news-events/news-details-page/~board/school-news/post/middle-school-chamber-orchestra-earns-top-ratings-at-state-adjudication
 - **MS "The Iron Ring" NCTC honors** — **[NOT FOUND]**. No source located naming *The Iron Ring*
   or a Middle School NCTC award. Flag as unverified in the app.
 
@@ -428,8 +428,8 @@ https://www.charlottecountryday.org/cd-experience/arts
     Institute**, **Eastern Music Festival**, **Heifetz International Summer Music Institute**
   - These are strong, recognizable credentials. Note they are *student placements the school
     reports*, not counts — no numbers per year were published. **[NOT FOUND]** for counts.
-- **MS Chamber Orchestra top state adjudication ratings** — **[NOT FOUND]**. No festival,
-  year, or rating located.
+- **MS Chamber Orchestra top state adjudication ratings** — **[VERIFIED 2026-12-24]**, March 10, 2026
+  school news story (see the Middle School section above).
 - **Tri-M Music Honor Society chapter** — **[NOT FOUND]**. Not mentioned on any page fetched.
   Do not assert.
 - **Fine Arts Honor Society** — **[NOT FOUND]** as a named CCD chapter.
@@ -671,8 +671,8 @@ Press / third party
    be pulled manually; none were exposed in fetched content.
 
 **Medium priority**
-5. **MS Chamber Orchestra "top state adjudication ratings": [NOT FOUND]** — no festival, year or
-   rating.
+5. **MS Chamber Orchestra "top state adjudication ratings": [RESOLVED 2026-12-24]** — see the
+   Middle School section above.
 6. **MS "The Iron Ring" NCTC honors: [NOT FOUND]** — the title appears nowhere in sources fetched.
 7. **The ~39 US fine arts courses figure: [SCHOOL-CLAIM]** — no itemized catalog located to
    corroborate.
@@ -721,3 +721,17 @@ left out on purpose.
 - https://www.blumenthalarts.org/assets/doc/2024-Blumey-All-Nominees-and-Finalists-c0f5a7ba22.pdf
 
 2026: five finalists and no nomination. 2025: five finalists. 2024: five nominations (Direction, Ensemble/Chorus, Actor, Supporting Actress, Stage Manager) and five finalists, with no Choreography nomination. This supersedes the tiers above.
+
+### Re-verification 2026-12-24 (plan `voicepass3`, implement)
+
+Read on the live site in Claude in Chrome. The Arts page (https://www.charlottecountryday.org/cd-experience/arts)
+links a school news story dated 3/10/26, "Middle School Chamber Orchestra Earns Top Ratings at State
+Adjudication": "The Middle School Chamber Orchestra recently delivered an outstanding performance at the
+North Carolina Music Educators Association’s Music Performance Adjudication, earning Superior ratings from
+every judge—the highest distinction awarded."
+https://www.charlottecountryday.org/news-events/news-details-page/~board/school-news/post/middle-school-chamber-orchestra-earns-top-ratings-at-state-adjudication
+The earlier [NOT FOUND] was a miss by that pass, so the card now states the result. The Arts page still
+gives "20+" for "Number of prestigious music events and programs where our student musicians compete and
+earn recognition at top state and regional competitions", with no list.
+The story names the group and its director, Mandi Colson, an adult in a staff role. Neither it, the Music page nor the
+Middle School page says how students join it or whether it is separate from the Middle School Orchestra class.

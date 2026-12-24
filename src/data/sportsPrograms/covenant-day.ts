@@ -168,7 +168,7 @@ export const covenantDay: SportsProgram = {
       },
       {
         program: 'Boys Soccer',
-        text: 'Made the program’s first NCISAA 4A final in 2024–25. In 2025–26 the team earned the #1 overall seed and hosted the championship game for a second consecutive year. That season, the team was "ranked first in the nation" during an 8-game unbeaten streak before falling 2–1 to Christ School.',
+        text: 'Made the program’s first NCISAA 4A final in 2024–25. In 2025–26 the team earned the #1 overall seed and hosted the championship game for a second consecutive year. The school says the team was ranked first in the nation that season during an 8-game unbeaten streak before falling 2–1 to Christ School.',
       },
       {
         // `program` values are skipped as sport-name identifiers by the i18n
@@ -219,7 +219,7 @@ export const covenantDay: SportsProgram = {
       },
     ],
     funnelNote:
-      'These counts come from the school’s own signing posts, which name every signee in the classes of 2024–26. They also come from the Lions Beyond CDS lists of alumni playing in college, which each team page publishes. Elijah Green ’24 is listed from William Peace’s roster. The real count may be higher. The school’s cumulative claim is 175+ collegiate athletes since 2006.',
+      'These counts come from the school’s own signing posts, which name every signee in the classes of 2024–26. They also come from the Lions Beyond CDS lists of alumni playing in college, which each team page publishes. Elijah Green ’24 is listed from William Peace’s roster. The real count may be higher. The school says it has had 175+ collegiate athletes since 2006.',
     sportBars: [
       { sport: 'Soccer', match: ['Soccer'] },
       { sport: 'Baseball', match: ['Baseball'] },
@@ -432,7 +432,7 @@ export const covenantDay: SportsProgram = {
       },
       {
         label: 'Athletic training',
-        text: 'No athletic trainers or sports-medicine partnership (OrthoCarolina / Novant / Atrium) are named anywhere on the athletics site — the S&C program above is the published extent of athlete care.',
+        text: 'The athletics site does not name any athletic trainers or a sports-medicine partner (OrthoCarolina / Novant / Atrium). The strength program above is all it shares about athlete care, so ask the athletic office who treats injuries.',
       },
     ],
     careNote:

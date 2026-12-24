@@ -19,11 +19,12 @@
 //     field). Five finalist places each year 2023–26 (plan consistency4, X2).
 //
 // Several baseline claims did NOT survive checking and are therefore absent
-// here rather than asserted: the Middle School Chamber Orchestra's state
-// adjudication ratings and the MS "Iron Ring" NCTC honor. (Tri-M and the
-// National Art Honor Society were later found on the Fast Facts page, and the
-// Upper School course guide names the AP Studio and IB Art titles and the
-// three auditioned honors groups — plan `consistency2`, CCD-9 and CCD-R1.)
+// here rather than asserted: the MS "Iron Ring" NCTC honor. (The Middle School
+// Chamber Orchestra's ratings were confirmed on the school's own news page on
+// 2026-12-24, plan `voicepass3`. Tri-M and the National Art Honor Society were
+// later found on the Fast Facts page, and the Upper School course guide names
+// the AP Studio and IB Art titles and the three auditioned honors groups — plan
+// `consistency2`, CCD-9 and CCD-R1.)
 //
 // The strongest independently verified credential is not a trophy at all:
 // NCTC named Jenny Goodfellow North Carolina's 2022 K-12 Theatre Arts Educator,
@@ -100,7 +101,7 @@ export const charlotteCountryDay: ArtsProgram = {
       },
       {
         label: 'Edinburgh Fringe',
-        text: 'The drama page lists the Edinburgh Festival Fringe as a program opportunity. A school post confirms a trip really happened: the theatre director shared photos and highlights from Country Day’s travels to Scotland. The year and the production performed are not published. It is worth asking how often the trip happens.',
+        text: 'The school describes the Edinburgh Festival Fringe as one of its drama program’s opportunities. The theatre director has shared photos and highlights from Country Day’s travels to Scotland. The school does not publish the year or the production performed, so ask how often the trip happens.',
       },
       {
         label: 'Friends of the Arts',
@@ -126,7 +127,7 @@ export const charlotteCountryDay: ArtsProgram = {
         season: 'Fall',
         kind: 'One-Act Play',
         detail:
-          'The NCTC festival entry. Country Day competed at the NCTC regional at Charlotte Catholic on Nov 7–8, 2025, so a 2025-26 one-act existed — but its title is not published anywhere findable.',
+          'The NCTC festival entry. Country Day competed at the NCTC regional at Charlotte Catholic on Nov 7–8, 2025. The school does not publish the title of its 2025-26 one-act.',
       },
       {
         season: 'Winter',
@@ -142,7 +143,7 @@ export const charlotteCountryDay: ArtsProgram = {
       },
     ],
     whoRunsIt:
-      'Jenny Goodfellow directs Upper School theatre. Karl Hoffman is technical director, Linda Booth does the choreography and Jaclyn Orchard does costumes. Country Day staffs three dedicated drama directors, one per division: Krista Maggart (Lower), Aaron Mize (Middle) and Goodfellow (Upper). That staffing backs up the JK–12 theatre claim better than the "100% participation" figure does. That figure is a result of drama being required from JK, so it does not measure how many students choose drama. An outside source has confirmed the technical-theatre track: a student was a Blumey Best Student Stage Manager nominee in 2024. The school also reports stage-manager recognition in 2023.',
+      'Jenny Goodfellow directs Upper School theatre. Karl Hoffman is technical director, Linda Booth does the choreography and Jaclyn Orchard does costumes. Country Day staffs three dedicated drama directors, one per division: Krista Maggart (Lower), Aaron Mize (Middle) and Goodfellow (Upper). The school’s 100% participation figure for JK–12 theatre reflects drama being required from JK, not how many students choose it. The technical-theatre track has been recognized too: a student was a Blumey Best Student Stage Manager nominee in 2024. The school also reports stage-manager recognition in 2023.',
     venueNote:
       'The 400-seat Gorelick Family Theater is the main stage. The Black Box Theater in the Hance Fine Arts Center adds more space, so performance, rehearsal and studio work never compete for the same room.',
     ledgerTitle: 'The Blumey ledger — from the official nominee records',
@@ -186,12 +187,12 @@ export const charlotteCountryDay: ArtsProgram = {
       },
     ],
     honestContext:
-      'Country Day is a steady, credible Blumey contender, not a current front-runner. It had nominations or finalist places every year from 2022 through 2026, but no wins after 2022. It had no nominations in 2026. Its best year was truly strong: two wins, including Best Direction. One student placed in three consecutive cycles, twice in the Best Actress category (2023 and 2025). On NCTC, the school claims five state championships, but only one play title could be verified. That title is The Crane Wife, a second consecutive championship, which places it in fall 2018, with the prior title in fall 2017 (title unknown). The other three years and titles could not be found. Country Day did not place at the 2025 state festival, so all five come before 2025. Treat "five championships" as the school’s claim. The strongest independently verified credential here is about teaching, not trophies. NCTC named Jenny Goodfellow North Carolina’s 2022 K-12 Theatre Arts Educator, confirmed on NCTC’s own awards page. For scale, the NCTC festival draws 3,500+ students from 100+ schools across 130+ productions.',
+      'Country Day is a steady Blumey contender. It had nominations or finalist places every year from 2022 through 2026, with no wins after 2022. It had no nominations in 2026. Its best year was truly strong: two wins, including Best Direction. One student placed in three consecutive cycles, twice in the Best Actress category (2023 and 2025). The school says it has won five NCTC state championships. One was for The Crane Wife, a second consecutive championship, which places it in fall 2018. The one before it was in fall 2017. That play is not named, and neither are the years and plays for the other three. Country Day did not place at the 2025 state festival, so all five come before 2025. The teaching has been honored too: NCTC named Jenny Goodfellow North Carolina’s 2022 K-12 Theatre Arts Educator. For scale, the NCTC festival draws 3,500+ students from 100+ schools across 130+ productions.',
     photo: {
       src: '/arts/charlotte-country-day-anastasia.jpg',
       name: 'Anastasia (2022)',
       caption:
-        'The full cast on the Gorelick stage. This production won Best Choreography and Best Direction at the 2022 Blumeys — the program’s only verified wins.',
+        'The full cast on the Gorelick stage. This production won Best Choreography and Best Direction at the 2022 Blumeys, the program’s two listed wins.',
       credit: 'charlottecountryday.org — school news',
     },
     sources: [
@@ -223,7 +224,7 @@ export const charlotteCountryDay: ArtsProgram = {
     headline:
       'Eight ensembles across Middle and Upper School, tiered into honors and entry sections, feeding conservatory summers and national honor bands.',
     subhead:
-      'The school reports students earn recognition at 20+ state and regional music events a year; no itemized list of those events or results is published.',
+      'The school reports students earn recognition at 20+ state and regional music events a year.',
     tracks: [
       {
         label: 'Honors / select tier — Upper School',
@@ -243,12 +244,16 @@ export const charlotteCountryDay: ArtsProgram = {
         ensembles: ['Band', 'Orchestra', 'Mixed Choir (7–8)', 'General Music'],
       },
       {
+        label: 'Middle School — chamber group',
+        ensembles: ['Chamber Orchestra'],
+      },
+      {
         label: 'Classroom — theory track',
         ensembles: ['AP Music Theory'],
       },
     ],
     boardNote:
-      'Chris Rydel directs Upper School instrumental music. No choral director or arts department chair is named on the public pages. The school counts eight ensembles. The board lists 13 groups and classes across both divisions, including Piano class and General Music, so the school’s count uses a narrower definition it does not state. The Upper School course guide sets an audition for all four honors groups. Symphonic Band and Orchestra take students from the Middle School programs, or others by audition. Percussion Ensemble needs no musical experience.',
+      'Chris Rydel directs Upper School instrumental music. The school does not name a choral director or arts department chair on its site. The school counts eight ensembles. The board here lists 15 groups and classes across both divisions, including Piano class, General Music and AP Music Theory, so it counts more broadly than the school does. The school does not say how students join the Middle School Chamber Orchestra. The Upper School course guide sets an audition for all four honors groups. Symphonic Band and Orchestra take students from the Middle School programs, or others by audition. Percussion Ensemble needs no musical experience.',
     ladderTitle: 'The honors ladder — how far it goes',
     ladder: [
       {
@@ -261,18 +266,22 @@ export const charlotteCountryDay: ArtsProgram = {
       },
       {
         label: 'Get selected beyond campus',
-        text: 'the school reports students placed in: NC All-State Honors Band, Chorus and Orchestra · the John Philip Sousa National High School Honor Band · NC Governor’s School · the Charlotte Symphony Youth Orchestras. Summer conservatory placements include: Brevard Music Center · Boston University Tanglewood Institute · Eastern Music Festival · the Heifetz International Summer Music Institute. These are strong, well-known credentials. But the school reports them as placements students reach, with no counts for each year.',
+        text: 'the school reports students placed in: NC All-State Honors Band, Chorus and Orchestra · the John Philip Sousa National High School Honor Band · NC Governor’s School · the Charlotte Symphony Youth Orchestras. Summer conservatory placements include: Brevard Music Center · Boston University Tanglewood Institute · Eastern Music Festival · the Heifetz International Summer Music Institute. These are strong, well-known credentials. The school does not publish how many students reach them each year.',
       },
       {
         label: 'Be honored for it',
-        text: 'the school’s Fast Facts page lists the Tri-M Music Honor Society and the National Art Honor Society among its memberships.',
+        text: 'the school counts the Tri-M Music Honor Society and the National Art Honor Society among its memberships.',
       },
     ],
     ladderNote:
-      'Two claims could not be backed up, so they are left out on purpose. One is the Middle School Chamber Orchestra’s "top state adjudication ratings" (no festival, year or rating could be located). The other is an itemized record of the "20+ music events" figure.',
+      'In March 2026 the school shared that its Middle School Chamber Orchestra earned Superior ratings from every judge at the North Carolina Music Educators Association’s Music Performance Adjudication. The school does not list its 20+ music events, so ask which ones students take part in.',
     sources: [
       { label: 'charlottecountryday.org — Music', url: CCD_MUSIC },
       { label: 'Arts', url: CCD_ARTS },
+      {
+        label: 'School news — Middle School Chamber Orchestra ratings (March 10, 2026)',
+        url: 'https://www.charlottecountryday.org/news-events/news-details-page/~board/school-news/post/middle-school-chamber-orchestra-earns-top-ratings-at-state-adjudication',
+      },
       { label: 'Fast Facts (honor societies)', url: 'https://www.charlottecountryday.org/about/fast-facts' },
     ],
   },
@@ -321,7 +330,7 @@ export const charlotteCountryDay: ArtsProgram = {
       },
     ],
     footnote:
-      'Stacy Utley teaches Upper School art. No visual arts or arts department chair is named publicly. The school cites recognition at: the Scholastic Art & Writing Awards, at both regional and national level · the National Congressional Art Competition · the Mint Museum Sculpture Exhibition · the Matthews Art Fest · the Rube Goldberg Competition. But specific years, student names and Gold/Silver Key counts are not published, so no number is given here. The school’s Fast Facts page lists a National Art Honor Society chapter. Its service projects are not published. No dated 2025-26 exhibition schedule is available to the public.',
+      'Stacy Utley teaches Upper School art. The school does not name a visual arts or arts department chair on its site. Its students have earned recognition, the school says, at: the Scholastic Art & Writing Awards, at both regional and national level · the National Congressional Art Competition · the Mint Museum Sculpture Exhibition · the Matthews Art Fest · the Rube Goldberg Competition. The school does not publish the years or the number of Gold and Silver Keys. It also has a National Art Honor Society chapter. The school does not publish the chapter’s service projects or a dated 2025-26 exhibition schedule.',
     sources: [
       { label: 'charlottecountryday.org — Visual Arts', url: CCD_VISUAL },
       { label: 'Arts', url: CCD_ARTS },
@@ -331,12 +340,12 @@ export const charlotteCountryDay: ArtsProgram = {
 
   verdict: {
     headline:
-      'Unusually deep arts facilities, a dual AP-and-IB ceiling, and a statewide-honored theatre director — with a Blumey record that has cooled sharply.',
+      'Unusually deep arts facilities, a dual AP-and-IB ceiling, and a statewide-honored theatre director — with a quieter Blumey record in recent years.',
     subhead:
-      'The open questions are about the undocumented NCTC championship count and the lack of 2026 nominations — both good tour material.',
+      'Two good things to ask about on a tour: the years and plays behind the NCTC championships, and the 2026 Blumey season, which brought no nominations.',
     holdsUp: [
       {
-        label: 'The facility is top-tier and verified',
+        label: 'The facility is top-tier',
         text: 'a 45,730 sq ft fine arts center. It holds four studios, a two-story dance studio, a music suite with practice rooms and a Black Box Theater. There is also a separate 400-seat proscenium theater (one whose stage is framed by an arch), so performance, rehearsal and studio work never compete for the same room.',
       },
       {
@@ -353,10 +362,10 @@ export const charlotteCountryDay: ArtsProgram = {
       },
       {
         label: 'The strongest credential is about the teaching',
-        text: 'NCTC named Jenny Goodfellow North Carolina’s 2022 K-12 Theatre Arts Educator — verified on NCTC’s own awards page, not the school’s. A statewide body picked Country Day’s director out of every K-12 theatre teacher in the state.',
+        text: 'NCTC named Jenny Goodfellow North Carolina’s 2022 K-12 Theatre Arts Educator. A statewide body picked Country Day’s director out of every K-12 theatre teacher in the state.',
       },
       {
-        label: 'The JK–12 pipeline is staffed, not just asserted',
+        label: 'The JK–12 pipeline has a drama director at every level',
         text: 'three dedicated drama directors, one per division, with 7th graders staging Henry V and Julius Caesar.',
       },
     ],
