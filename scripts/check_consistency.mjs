@@ -36,7 +36,7 @@
  *       or prose saying "roughly 1:N", fails.
  *   R6  A Where Graduates Go bucket "n / total" whose note says "absent …" (or "… not on the list") names
  *       exactly total − n institutions. An Ivy Plus note may leave the Ivy
- *       absences to the Ivy row; a note qualified "at the very top" is partial
+ *       absences to the Ivy row; a note qualified "at the very top" or "near the top" is partial
  *       by its own words and skipped.
  *   R7  Sports Offered: every "N varsity" season header counts on ONE basis per
  *       school — rows, or boys' and girls' teams separately (a "B & G" row
