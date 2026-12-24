@@ -80,7 +80,15 @@ line and write `[name withheld]` in place of the name, in every column.
    cross-references (step numbers, file paths, `L` line refs) still point at real things; no
    two documents now contradict each other.
 
-Do not report wording or style preferences, translation (Phase 2 has its own checks), or
+10. **Voice** (`CLAUDE.md`, "Speak with the school"). Read each new or changed parent-facing
+    sentence as a parent would. Report one that points at the school instead of speaking with
+    it: a scrap of the school's wording held up in quotes, "the page states that …", or a
+    stiff, evidence-style line with no quote marks at all, which the hook cannot see. Give the
+    natural rewrite. Also report a rewrite that lost a condition or claims more than the
+    school said. Exact words stay for a statement of faith, an official name, a policy or
+    disclaimer, and a question where two pages disagree. This is `should-fix`, never taste.
+
+Do not report other wording or style preferences, translation (Phase 2 has its own checks), or
 anything the plan's *Out of scope* excludes, unless the diff made it worse.
 
 ## Second-pass mode

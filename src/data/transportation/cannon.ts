@@ -129,7 +129,7 @@ export const cannon: TransportationProgram = {
               'Highland Creek',
               'North Stone',
             ],
-            text: 'The school adds “numerous other neighborhoods.”',
+            text: 'The school also mentions stops in numerous other neighborhoods.',
           },
           {
             name: 'Stop places and times',
@@ -218,7 +218,7 @@ export const cannon: TransportationProgram = {
       {
         chip: { word: 'MIDDLE SCHOOL' },
         title: 'Built around team practice',
-        text: 'The school says the bus “caters to the Middle School sports team practice schedule.”',
+        text: 'The activity bus is timed around Middle School sports practices.',
       },
     ],
     sources: [BUS, FAQ],
@@ -236,7 +236,7 @@ export const cannon: TransportationProgram = {
       {
         chip: { word: 'SPACE' },
         title: 'Seats are limited',
-        text: 'The school offers the bus “space permitting.”',
+        text: 'Bus seats are offered as space allows.',
       },
       {
         chip: { word: 'DROP-IN' },

@@ -77,7 +77,9 @@ It is built from the Learning Support and School at a Glance classes (`ls-sectio
   Country Day's About page says "7 bus stops" and its schedule names six. The card prints
   what the most specific live page says (the schedule itself), never a merged figure, and
   Ask the School quotes both. A dev-only `verify` note records it too.
-- **Direct quotes stay in quotation marks and stay short.**
+- **Speak with the school** (`CLAUDE.md`, user 2026-12-24): a card says it in our own natural
+  sentence. Quote only when the exact words matter, as when two pages disagree. A quote that
+  stays is short and in quotation marks.
 - **Every fact keeps its source URL**, and every card's Show sources lists the pages.
 - **Plain parent-facing language** (8th–10th grade), in line with the copy on the page.
 - **Fares always state their school year.**
