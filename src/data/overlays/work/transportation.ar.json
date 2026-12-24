@@ -259,7 +259,8 @@
       "text": "7:30 am",
       "of": "8f2c25ab",
       "at": [
-        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time"
+        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
+        "cannon:carpool.cells[0].value"
       ],
       "t": "7:30 صباحًا"
     },
@@ -283,7 +284,9 @@
       "text": "3:00 pm",
       "of": "436af2cf",
       "at": [
-        "charlotte-country-day:routes.groups[1].rows[0].stops[0].time"
+        "charlotte-country-day:routes.groups[1].rows[0].stops[0].time",
+        "cannon:stats[3].value",
+        "cannon:carpool.cells[2].value"
       ],
       "t": "3:00 مساءً"
     },
@@ -751,7 +754,8 @@
       "text": "CONTACT",
       "of": "d04dc443",
       "at": [
-        "charlotte-country-day:signup.entries[5].chip.word"
+        "charlotte-country-day:signup.entries[5].chip.word",
+        "cannon:signup.entries[5].chip.word"
       ],
       "t": "للتواصل"
     },
@@ -759,7 +763,8 @@
       "text": "Who to ask about the bus",
       "of": "89a0df01",
       "at": [
-        "charlotte-country-day:signup.entries[5].title"
+        "charlotte-country-day:signup.entries[5].title",
+        "cannon:signup.entries[5].title"
       ],
       "t": "من تسأل عن الحافلة"
     },
@@ -951,7 +956,8 @@
       "text": "Student drivers",
       "of": "a2697e17",
       "at": [
-        "charlotte-country-day:carpool.cells[9].title"
+        "charlotte-country-day:carpool.cells[9].title",
+        "cannon:carpool.cells[9].title"
       ],
       "t": "الطلاب السائقون"
     },
@@ -967,7 +973,8 @@
       "text": "Lightning hold",
       "of": "0c135b06",
       "at": [
-        "charlotte-country-day:carpool.cells[10].title"
+        "charlotte-country-day:carpool.cells[10].title",
+        "cannon:carpool.cells[8].title"
       ],
       "t": "التوقف عند البرق"
     },
@@ -999,7 +1006,8 @@
       "text": "Questions the school’s own pages leave open, to bring to a tour or an admissions call.",
       "of": "1efec13f",
       "at": [
-        "charlotte-country-day:ask.headline"
+        "charlotte-country-day:ask.headline",
+        "cannon:ask.headline"
       ],
       "t": "أسئلة تتركها صفحات المدرسة بلا إجابة، لتطرحها في جولة أو في مكالمة مع مكتب القبول."
     },
@@ -1090,6 +1098,753 @@
         "charlotte-country-day:ask.asOf"
       ],
       "t": "23 ديسمبر 2026"
+    },
+    {
+      "text": "Getting to school at Cannon: buses cover four counties and pick up at group stops called hubs, from Mooresville and Salisbury to Charlotte. An activity bus runs in each sports season.",
+      "of": "555a4dcd",
+      "at": [
+        "cannon:lead.strong"
+      ],
+      "t": "الوصول إلى Cannon: تغطي الحافلات أربع مقاطعات وتنقل الطلاب من محطات جماعية تُسمى hub، من Mooresville وSalisbury إلى Charlotte. وتعمل حافلة للأنشطة في كل موسم رياضي."
+    },
+    {
+      "text": "Families register in the My Cannon Portal, and seats depend on space. The public pages give no deadline.",
+      "of": "c91a0a31",
+      "at": [
+        "cannon:lead.muted"
+      ],
+      "t": "تسجّل العائلات في My Cannon Portal، وتتوقف المقاعد على توفّر الأماكن. ولا تذكر الصفحات العامة موعدًا نهائيًا."
+    },
+    {
+      "text": "bus routes",
+      "of": "863cd7a1",
+      "at": [
+        "cannon:stats[0].label"
+      ],
+      "t": "خط حافلات"
+    },
+    {
+      "text": "with nearly 40 hub stops",
+      "of": "4061df98",
+      "at": [
+        "cannon:stats[0].note"
+      ],
+      "t": "مع نحو 40 محطة hub"
+    },
+    {
+      "text": "round trip, first child",
+      "of": "56bc515e",
+      "at": [
+        "cannon:stats[1].label"
+      ],
+      "t": "ذهابًا وإيابًا، الطفل الأول"
+    },
+    {
+      "text": "2026–27 fee; the school lists one price, with no zones",
+      "of": "dba7991f",
+      "at": [
+        "cannon:stats[1].note"
+      ],
+      "t": "رسوم 2026–27؛ تذكر المدرسة سعرًا واحدًا دون مناطق"
+    },
+    {
+      "text": "activity bus",
+      "of": "748ef682",
+      "at": [
+        "cannon:stats[2].label"
+      ],
+      "t": "حافلة الأنشطة"
+    },
+    {
+      "text": "per athletic season in 2026–27",
+      "of": "9a575c24",
+      "at": [
+        "cannon:stats[2].note"
+      ],
+      "t": "لكل موسم رياضي في 2026–27"
+    },
+    {
+      "text": "pickup begins",
+      "of": "8c3ca969",
+      "at": [
+        "cannon:stats[3].label"
+      ],
+      "t": "بدء الاصطحاب"
+    },
+    {
+      "text": "for every division; 11:45 am on early-dismissal days",
+      "of": "45a48c37",
+      "at": [
+        "cannon:stats[3].note"
+      ],
+      "t": "لجميع الأقسام؛ 11:45 صباحًا في أيام الانصراف المبكّر"
+    },
+    {
+      "text": "Cannon runs 14 bus routes with nearly 40 group stops, called hubs. The public pages name the areas and some neighborhoods, but not the stop times.",
+      "of": "c1294900",
+      "at": [
+        "cannon:routes.headline"
+      ],
+      "t": "تشغّل Cannon عدد 14 خط حافلات مع نحو 40 محطة جماعية تُسمى hub. وتسمّي الصفحات العامة المناطق وبعض الأحياء، لكنها لا تذكر أوقات المحطات."
+    },
+    {
+      "text": "Where the buses go",
+      "of": "509ac5c9",
+      "at": [
+        "cannon:routes.areas[0].name"
+      ],
+      "t": "إلى أين تذهب الحافلات"
+    },
+    {
+      "text": "Areas on the bus routes",
+      "of": "3cafa16f",
+      "at": [
+        "cannon:routes.areas[0].rows[0].name"
+      ],
+      "t": "المناطق على خطوط الحافلات"
+    },
+    {
+      "text": "Neighborhoods with a stop",
+      "of": "da69c4b3",
+      "at": [
+        "cannon:routes.areas[0].rows[1].name"
+      ],
+      "t": "الأحياء التي فيها محطة"
+    },
+    {
+      "text": "The school adds “numerous other neighborhoods.”",
+      "of": "92abacd6",
+      "at": [
+        "cannon:routes.areas[0].rows[1].text"
+      ],
+      "t": "وتضيف المدرسة «أحياء أخرى كثيرة»."
+    },
+    {
+      "text": "Stop places and times",
+      "of": "06acf4e0",
+      "at": [
+        "cannon:routes.areas[0].rows[2].name"
+      ],
+      "t": "أماكن المحطات وأوقاتها"
+    },
+    {
+      "text": "Families see the hub stops after they log in to the My Cannon Portal.",
+      "of": "bb9ffa57",
+      "at": [
+        "cannon:routes.areas[0].rows[2].text"
+      ],
+      "t": "ترى العائلات محطات hub بعد تسجيل الدخول إلى My Cannon Portal."
+    },
+    {
+      "text": "Where are the hub stops, and what time does the bus reach each one?",
+      "of": "37e6eec0",
+      "at": [
+        "cannon:routes.areas[0].rows[2].question"
+      ],
+      "t": "أين تقع محطات hub، ومتى تصل الحافلة إلى كل منها؟"
+    },
+    {
+      "text": "A hub is a group stop. The school says hubs cut ride times and improve on-time arrivals.",
+      "of": "8fde7d20",
+      "at": [
+        "cannon:routes.note"
+      ],
+      "t": "المقصود بكلمة hub محطة جماعية. وتقول المدرسة إن هذه المحطات تقصّر مدة الرحلة وتحسّن الوصول في الموعد."
+    },
+    {
+      "text": "A round trip costs $1,990 for a first child and $1,890 for each sibling in 2026–27. Families who ride now and then pay $12.00 a ride, plus a $200 registration fee.",
+      "of": "b2fc7b9c",
+      "at": [
+        "cannon:cost.headline"
+      ],
+      "t": "تبلغ تكلفة الذهاب والإياب $1,990 للطفل الأول و$1,890 لكل شقيق في 2026–27. أما العائلات التي تستخدم الحافلة من حين إلى آخر فتدفع $12.00 للرحلة، إضافة إلى رسم تسجيل قدره $200."
+    },
+    {
+      "text": "Round trip, first child",
+      "of": "48e6227e",
+      "at": [
+        "cannon:cost.cells[0].title"
+      ],
+      "t": "ذهابًا وإيابًا، الطفل الأول"
+    },
+    {
+      "text": "For 2026–27.",
+      "of": "cb761d26",
+      "at": [
+        "cannon:cost.cells[0].text",
+        "cannon:cost.cells[1].text",
+        "cannon:cost.cells[2].text",
+        "cannon:cost.cells[3].text"
+      ],
+      "t": "لعام 2026–27."
+    },
+    {
+      "text": "Round trip, each sibling",
+      "of": "1c581051",
+      "at": [
+        "cannon:cost.cells[1].title"
+      ],
+      "t": "ذهابًا وإيابًا، كل شقيق"
+    },
+    {
+      "text": "One way, first child",
+      "of": "14a31200",
+      "at": [
+        "cannon:cost.cells[2].title"
+      ],
+      "t": "اتجاه واحد، الطفل الأول"
+    },
+    {
+      "text": "One way, each sibling",
+      "of": "afe16433",
+      "at": [
+        "cannon:cost.cells[3].title"
+      ],
+      "t": "اتجاه واحد، كل شقيق"
+    },
+    {
+      "text": "Single drop-in ride",
+      "of": "3dda8f08",
+      "at": [
+        "cannon:cost.cells[4].title"
+      ],
+      "t": "رحلة عرضية واحدة"
+    },
+    {
+      "text": "One way, in 2026–27, for students without a bus contract.",
+      "of": "b1aa4d63",
+      "at": [
+        "cannon:cost.cells[4].text"
+      ],
+      "t": "اتجاه واحد، في 2026–27، للطلاب الذين ليس لديهم عقد حافلة."
+    },
+    {
+      "text": "Drop-in registration",
+      "of": "7d52e771",
+      "at": [
+        "cannon:cost.cells[5].title"
+      ],
+      "t": "تسجيل الرحلات العرضية"
+    },
+    {
+      "text": "New in 2026–27 for families who ride now and then. It holds a seat and is non-refundable.",
+      "of": "d5bb8f03",
+      "at": [
+        "cannon:cost.cells[5].text"
+      ],
+      "t": "جديد في 2026–27 للعائلات التي تستخدم الحافلة من حين إلى آخر. ويحجز مقعدًا وهو غير قابل للاسترداد."
+    },
+    {
+      "text": "Activity bus",
+      "of": "9c619c22",
+      "at": [
+        "cannon:cost.cells[6].title"
+      ],
+      "t": "حافلة الأنشطة"
+    },
+    {
+      "text": "Per athletic season in 2026–27: fall, winter or spring.",
+      "of": "44ef0912",
+      "at": [
+        "cannon:cost.cells[6].text"
+      ],
+      "t": "لكل موسم رياضي في 2026–27: الخريف أو الشتاء أو الربيع."
+    },
+    {
+      "text": "Financial aid",
+      "of": "d9077902",
+      "at": [
+        "cannon:cost.cells[7].title"
+      ],
+      "t": "المساعدات المالية"
+    },
+    {
+      "text": "Cannon’s financial aid does not cover the bus.",
+      "of": "8e5082bd",
+      "at": [
+        "cannon:cost.cells[7].text"
+      ],
+      "t": "لا تغطي المساعدات المالية في Cannon الحافلة."
+    },
+    {
+      "text": "An activity bus runs in the fall, winter and spring sports seasons for $290 a season. The public pages do not give its times or stops.",
+      "of": "8e883109",
+      "at": [
+        "cannon:late.headline"
+      ],
+      "t": "تعمل حافلة للأنشطة في المواسم الرياضية للخريف والشتاء والربيع مقابل $290 للموسم. ولا تذكر الصفحات العامة أوقاتها ولا محطاتها."
+    },
+    {
+      "text": "ACTIVITY BUS",
+      "of": "933642a2",
+      "at": [
+        "cannon:late.entries[0].chip.word"
+      ],
+      "t": "حافلة الأنشطة"
+    },
+    {
+      "text": "Sold by the season",
+      "of": "862da0c8",
+      "at": [
+        "cannon:late.entries[0].title"
+      ],
+      "t": "تُباع بالموسم"
+    },
+    {
+      "text": "Fall, winter or spring, at $290 per athletic season in 2026–27.",
+      "of": "d93ec848",
+      "at": [
+        "cannon:late.entries[0].text"
+      ],
+      "t": "الخريف أو الشتاء أو الربيع، مقابل $290 لكل موسم رياضي في 2026–27."
+    },
+    {
+      "text": "MIDDLE SCHOOL",
+      "of": "f44b30b4",
+      "at": [
+        "cannon:late.entries[1].chip.word"
+      ],
+      "t": "MIDDLE SCHOOL"
+    },
+    {
+      "text": "Built around team practice",
+      "of": "f262a062",
+      "at": [
+        "cannon:late.entries[1].title"
+      ],
+      "t": "مصمّمة حول تدريبات الفرق"
+    },
+    {
+      "text": "The school says the bus “caters to the Middle School sports team practice schedule.”",
+      "of": "377a42f1",
+      "at": [
+        "cannon:late.entries[1].text"
+      ],
+      "t": "تقول المدرسة إن الحافلة «تلائم جدول تدريبات الفرق الرياضية في Middle School»."
+    },
+    {
+      "text": "Families register for the bus in the My Cannon Portal, and seats depend on space. Bus contracts are billed in September and January.",
+      "of": "7ef11dff",
+      "at": [
+        "cannon:signup.headline"
+      ],
+      "t": "تسجّل العائلات للحافلة في My Cannon Portal، وتتوقف المقاعد على توفّر الأماكن. وتصدر فواتير عقود الحافلات في سبتمبر ويناير."
+    },
+    {
+      "text": "PORTAL",
+      "of": "94591b4b",
+      "at": [
+        "cannon:signup.entries[0].chip.word"
+      ],
+      "t": "البوابة"
+    },
+    {
+      "text": "Where to register",
+      "of": "e6ebe3c6",
+      "at": [
+        "cannon:signup.entries[0].title"
+      ],
+      "t": "أين تسجّل"
+    },
+    {
+      "text": "Log in to the My Cannon Portal to sign up, see the hub stops and read the bus policies.",
+      "of": "fe3481e8",
+      "at": [
+        "cannon:signup.entries[0].text"
+      ],
+      "t": "سجّل الدخول إلى My Cannon Portal للتسجيل والاطلاع على محطات hub وقراءة قواعد الحافلات."
+    },
+    {
+      "text": "SPACE",
+      "of": "1808f0e5",
+      "at": [
+        "cannon:signup.entries[1].chip.word"
+      ],
+      "t": "الأماكن"
+    },
+    {
+      "text": "Seats are limited",
+      "of": "b4e10cf1",
+      "at": [
+        "cannon:signup.entries[1].title"
+      ],
+      "t": "المقاعد محدودة"
+    },
+    {
+      "text": "The school offers the bus “space permitting.”",
+      "of": "b32010ee",
+      "at": [
+        "cannon:signup.entries[1].text"
+      ],
+      "t": "تقدّم المدرسة الحافلة «إذا توفّرت أماكن»."
+    },
+    {
+      "text": "DROP-IN",
+      "of": "f5aab980",
+      "at": [
+        "cannon:signup.entries[2].chip.word"
+      ],
+      "t": "رحلات عرضية"
+    },
+    {
+      "text": "For families who ride now and then",
+      "of": "36838d76",
+      "at": [
+        "cannon:signup.entries[2].title"
+      ],
+      "t": "للعائلات التي تستخدم الحافلة من حين إلى آخر"
+    },
+    {
+      "text": "Register and pay the $200 fee, which holds a seat. Each ride is then $12.00 one way.",
+      "of": "b6159a2f",
+      "at": [
+        "cannon:signup.entries[2].text"
+      ],
+      "t": "سجّل وادفع رسم $200 الذي يحجز مقعدًا. وبعد ذلك تكلّف كل رحلة $12.00 لاتجاه واحد."
+    },
+    {
+      "text": "NO CONTRACT",
+      "of": "810d58ec",
+      "at": [
+        "cannon:signup.entries[3].chip.word"
+      ],
+      "t": "بلا عقد"
+    },
+    {
+      "text": "Riding home with a friend",
+      "of": "bce3dc2e",
+      "at": [
+        "cannon:signup.entries[3].title"
+      ],
+      "t": "العودة إلى المنزل مع صديق"
+    },
+    {
+      "text": "A student who rides without a contract is billed the drop-in rate.",
+      "of": "bccdc73b",
+      "at": [
+        "cannon:signup.entries[3].text"
+      ],
+      "t": "الطالب الذي يركب دون عقد يُحاسَب بسعر الرحلة العرضية."
+    },
+    {
+      "text": "September",
+      "of": "c212b600",
+      "at": [
+        "cannon:signup.entries[4].chip.when"
+      ],
+      "t": "سبتمبر"
+    },
+    {
+      "text": "The first bus bill",
+      "of": "23b4f03d",
+      "at": [
+        "cannon:signup.entries[4].title"
+      ],
+      "t": "أول فاتورة للحافلة"
+    },
+    {
+      "text": "Contracts are billed twice a year, in September and January. Drop-in rides go on the monthly statement.",
+      "of": "2d391bbd",
+      "at": [
+        "cannon:signup.entries[4].text"
+      ],
+      "t": "تصدر فواتير العقود مرتين في السنة، في سبتمبر ويناير. وتُضاف الرحلات العرضية إلى كشف الحساب الشهري."
+    },
+    {
+      "text": "The Admission Office, admission@cannonschool.org. The bus page lists no contact of its own.",
+      "of": "abb6a39a",
+      "at": [
+        "cannon:signup.entries[5].text"
+      ],
+      "t": "مكتب Admission Office (مكتب القبول)، admission@cannonschool.org، ولا تذكر صفحة الحافلات جهة اتصال خاصة بها."
+    },
+    {
+      "text": "Students may arrive from 7:30 am, and pickup begins at 3:00 pm. Parents who drive use the car line and stay in their cars.",
+      "of": "d847fdb6",
+      "at": [
+        "cannon:carpool.headline"
+      ],
+      "t": "يمكن للطلاب الوصول بدءًا من 7:30 صباحًا، ويبدأ الاصطحاب عند 3:00 مساءً. ويستخدم الآباء والأمهات القادمون بالسيارة صفّ السيارات ويبقون في سياراتهم."
+    },
+    {
+      "text": "Earliest drop-off",
+      "of": "2607e441",
+      "at": [
+        "cannon:carpool.cells[0].title"
+      ],
+      "t": "أبكر وقت للإنزال"
+    },
+    {
+      "text": "For every division.",
+      "of": "d613c7bc",
+      "at": [
+        "cannon:carpool.cells[0].text"
+      ],
+      "t": "لجميع الأقسام."
+    },
+    {
+      "text": "When a student is late",
+      "of": "9091ca99",
+      "at": [
+        "cannon:carpool.cells[1].title"
+      ],
+      "t": "متى يُعدّ الطالب متأخرًا"
+    },
+    {
+      "text": "From 8:10 am in Lower School, 8:05 am in Middle School and 8:11 am in Upper School.",
+      "of": "0cd78001",
+      "at": [
+        "cannon:carpool.cells[1].text"
+      ],
+      "t": "بدءًا من 8:10 صباحًا في Lower School، و8:05 صباحًا في Middle School، و8:11 صباحًا في Upper School."
+    },
+    {
+      "text": "Pickup",
+      "of": "856f3aa5",
+      "at": [
+        "cannon:carpool.cells[2].title"
+      ],
+      "t": "الاصطحاب"
+    },
+    {
+      "text": "For every division. On early-dismissal days, pickup is at 11:45 am.",
+      "of": "3a9a0097",
+      "at": [
+        "cannon:carpool.cells[2].text"
+      ],
+      "t": "لجميع الأقسام. وفي أيام الانصراف المبكّر يكون الاصطحاب عند 11:45 صباحًا."
+    },
+    {
+      "text": "Joining the afternoon line",
+      "of": "56a3a0b2",
+      "at": [
+        "cannon:carpool.cells[3].title"
+      ],
+      "t": "الانضمام إلى صفّ ما بعد الظهر"
+    },
+    {
+      "text": "2:30 pm",
+      "of": "4174f8f9",
+      "at": [
+        "cannon:carpool.cells[3].value"
+      ],
+      "t": "2:30 مساءً"
+    },
+    {
+      "text": "The school asks parents to arrive no earlier than this.",
+      "of": "b14ab06f",
+      "at": [
+        "cannon:carpool.cells[3].text"
+      ],
+      "t": "تطلب المدرسة من أولياء الأمور ألا يصلوا قبل هذا الوقت."
+    },
+    {
+      "text": "Morning car line",
+      "of": "6d178381",
+      "at": [
+        "cannon:carpool.cells[4].title"
+      ],
+      "t": "صفّ السيارات صباحًا"
+    },
+    {
+      "text": "Pull as far forward as staff direct and stay in the car. Children get out on the right side, and staff help those who need it.",
+      "of": "04e6b609",
+      "at": [
+        "cannon:carpool.cells[4].text"
+      ],
+      "t": "تقدّم إلى أبعد ما يوجّهك إليه الموظفون وابقَ في السيارة. ينزل الأطفال من الجهة اليمنى، ويساعد الموظفون من يحتاج إلى المساعدة."
+    },
+    {
+      "text": "Afternoon car line",
+      "of": "b5f088a9",
+      "at": [
+        "cannon:carpool.cells[5].title"
+      ],
+      "t": "صفّ السيارات بعد الظهر"
+    },
+    {
+      "text": "Put your name placard on the dashboard, then the green sheet on top once your children are in. Parents may not park and wait. Staff walk Lower School students to the car.",
+      "of": "9c979694",
+      "at": [
+        "cannon:carpool.cells[5].text"
+      ],
+      "t": "ضع لافتة اسمك على لوحة القيادة، ثم ضع الورقة الخضراء فوقها بعد صعود أطفالك. ولا يجوز لأولياء الأمور إيقاف السيارة والانتظار. ويرافق الموظفون طلاب Lower School سيرًا إلى السيارة."
+    },
+    {
+      "text": "Finding the bus",
+      "of": "9ad708d3",
+      "at": [
+        "cannon:carpool.cells[6].title"
+      ],
+      "t": "العثور على الحافلة"
+    },
+    {
+      "text": "Buses line up in a different order each day. Drivers stand outside to help students find the right one.",
+      "of": "35f61a9c",
+      "at": [
+        "cannon:carpool.cells[6].text"
+      ],
+      "t": "تصطف الحافلات بترتيب مختلف كل يوم. ويقف السائقون في الخارج لمساعدة الطلاب على العثور على حافلتهم."
+    },
+    {
+      "text": "Walking to Kings Crossing",
+      "of": "e9580da7",
+      "at": [
+        "cannon:carpool.cells[7].title"
+      ],
+      "t": "السير إلى Kings Crossing"
+    },
+    {
+      "text": "Students are supervised at the crosswalk.",
+      "of": "a9af73cc",
+      "at": [
+        "cannon:carpool.cells[7].text"
+      ],
+      "t": "يخضع الطلاب للإشراف عند ممر المشاة."
+    },
+    {
+      "text": "Dismissal stops during a lightning alert. The school tells families by email, phone and text. If traffic backs up, wait at the Dorton Park lot.",
+      "of": "c5826b28",
+      "at": [
+        "cannon:carpool.cells[8].text"
+      ],
+      "t": "يتوقف الانصراف أثناء إنذار البرق. وتُبلغ المدرسة العائلات بالبريد الإلكتروني والهاتف والرسائل النصية. وإذا ازدحم المرور فانتظر في موقف Dorton Park."
+    },
+    {
+      "text": "The public pages do not say which grades may drive, or whether a parking permit is needed.",
+      "of": "958df961",
+      "at": [
+        "cannon:carpool.cells[9].text"
+      ],
+      "t": "لا تذكر الصفحات العامة أي الصفوف يجوز لطلابها القيادة، ولا ما إذا كان تصريح الوقوف مطلوبًا."
+    },
+    {
+      "text": "Which grades may drive to school, and is a parking permit needed? If so, what does it cost?",
+      "of": "bc7256b8",
+      "at": [
+        "cannon:carpool.cells[9].question"
+      ],
+      "t": "أي الصفوف يجوز لطلابها القيادة إلى المدرسة، وهل يلزم تصريح وقوف؟ وإن كان كذلك، فكم يكلّف؟"
+    },
+    {
+      "text": "The car-line rules come from a page written for 2025–26, during construction that has since finished. Ask whether anything has changed.",
+      "of": "6d3ac2db",
+      "at": [
+        "cannon:carpool.note"
+      ],
+      "t": "قواعد صفّ السيارات مأخوذة من صفحة كُتبت لعام 2025–26، أثناء أعمال بناء انتهت منذ ذلك الحين. اسأل عمّا إذا تغيّر شيء."
+    },
+    {
+      "text": "Your homepage says 14 bus routes, and your Transportation page says “a dozen.” How many run this year?",
+      "of": "4548625e",
+      "at": [
+        "cannon:ask.questions[0]"
+      ],
+      "t": "تذكر صفحتكم الرئيسية 14 خط حافلات، وتذكر صفحة Transportation «دزينة». فكم خطًا يعمل هذا العام؟"
+    },
+    {
+      "text": "Which hub is closest to south Charlotte? The homepage says stops reach “South Charlotte,” but the route list says only “Charlotte.”",
+      "of": "63a70b28",
+      "at": [
+        "cannon:ask.questions[1]"
+      ],
+      "t": "أي محطة hub هي الأقرب إلى جنوب Charlotte؟ تقول الصفحة الرئيسية إن المحطات تصل إلى «South Charlotte»، لكن قائمة الخطوط تذكر «Charlotte» فقط."
+    },
+    {
+      "text": "Is there a hub in Cornelius? The FAQ lists it as a pick-up area, but the Transportation page’s list does not.",
+      "of": "8900300e",
+      "at": [
+        "cannon:ask.questions[2]"
+      ],
+      "t": "هل توجد محطة hub في Cornelius؟ تذكرها صفحة FAQ منطقةً لنقل الطلاب، لكن قائمة صفحة Transportation لا تذكرها."
+    },
+    {
+      "text": "Is the $200 drop-in registration paid once or every year, and is it per child or per family?",
+      "of": "f94944d0",
+      "at": [
+        "cannon:ask.questions[3]"
+      ],
+      "t": "هل يُدفع رسم تسجيل الرحلات العرضية البالغ $200 مرة واحدة أم كل سنة، وهل هو لكل طفل أم لكل عائلة؟"
+    },
+    {
+      "text": "If my child rides home with a friend once, do we owe the $200 as well as the $12.00 ride?",
+      "of": "e6dba0d2",
+      "at": [
+        "cannon:ask.questions[4]"
+      ],
+      "t": "إذا عاد طفلي إلى المنزل مع صديق مرة واحدة، فهل علينا دفع $200 إضافة إلى رحلة $12.00؟"
+    },
+    {
+      "text": "When does bus registration open and close, and is there a waitlist when a route is full?",
+      "of": "d5992cb9",
+      "at": [
+        "cannon:ask.questions[5]"
+      ],
+      "t": "متى يُفتح التسجيل للحافلات ومتى يُغلق، وهل توجد قائمة انتظار عندما يمتلئ الخط؟"
+    },
+    {
+      "text": "When does the activity bus leave, where does it stop, and may Upper School athletes ride it?",
+      "of": "90f4de00",
+      "at": [
+        "cannon:ask.questions[6]"
+      ],
+      "t": "متى تغادر حافلة الأنشطة، وأين تتوقف، وهل يجوز لرياضيي Upper School ركوبها؟"
+    },
+    {
+      "text": "Where do buses unload in the morning now that construction is finished? Has the car line changed too?",
+      "of": "e3c5feab",
+      "at": [
+        "cannon:ask.questions[7]"
+      ],
+      "t": "أين ينزل الطلاب من الحافلات صباحًا بعد انتهاء أعمال البناء؟ وهل تغيّر صفّ السيارات أيضًا؟"
+    },
+    {
+      "text": "How early can students be dropped off? The School Hours page says 7:30 am, and the drop-off map says 7:00 am.",
+      "of": "05da2c5e",
+      "at": [
+        "cannon:ask.questions[8]"
+      ],
+      "t": "ما أبكر وقت يمكن فيه إنزال الطلاب؟ تقول صفحة School Hours إنه 7:30 صباحًا، وتقول خريطة الإنزال إنه 7:00 صباحًا."
+    },
+    {
+      "text": "What time does the day start? The FAQ says 8:05 am. The School Hours page says 8:00 am for Lower and Middle School and 8:10 am for Upper School.",
+      "of": "008260fd",
+      "at": [
+        "cannon:ask.questions[9]"
+      ],
+      "t": "متى يبدأ اليوم الدراسي؟ تقول صفحة FAQ إنه يبدأ عند 8:05 صباحًا. وتقول صفحة School Hours إنه يبدأ عند 8:00 صباحًا في Lower School وMiddle School، وعند 8:10 صباحًا في Upper School."
+    },
+    {
+      "text": "The 2025–26 Middle School handbook says students are supervised until 3:15 pm, then sent to After School Care. Is that still the rule, is there a charge, and is it the same in every division?",
+      "of": "ce24bcbe",
+      "at": [
+        "cannon:ask.questions[10]"
+      ],
+      "t": "يقول دليل Middle School لعام 2025–26 إن الطلاب يخضعون للإشراف حتى 3:15 مساءً، ثم يُرسلون إلى After School Care. فهل ما زالت هذه القاعدة سارية، وهل عليها رسم، وهل هي نفسها في جميع الأقسام؟"
+    },
+    {
+      "text": "Who runs the bus program this year? The Transportation page lists no contact.",
+      "of": "8d977808",
+      "at": [
+        "cannon:ask.questions[11]"
+      ],
+      "t": "من يدير برنامج الحافلات هذا العام؟ لا تذكر صفحة Transportation جهة اتصال."
+    },
+    {
+      "text": "How do families find out that a bus is running late?",
+      "of": "c856f3d7",
+      "at": [
+        "cannon:ask.questions[12]"
+      ],
+      "t": "كيف تعرف العائلات أن حافلة متأخرة؟"
+    },
+    {
+      "text": "December 24, 2026",
+      "of": "1b4e7caa",
+      "at": [
+        "cannon:ask.asOf"
+      ],
+      "t": "24 ديسمبر 2026"
     }
   ]
 }

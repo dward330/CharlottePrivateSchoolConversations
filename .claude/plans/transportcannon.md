@@ -1,7 +1,7 @@
 ---
 name: transportcannon
 title: Add Cannon School to Transportation & Carpool, with a places-without-times layout for Bus Routes & Stops and outlined stop pills on every school's routes card
-status: english-done
+status: in-progress
 phases: 2
 created: 2026-12-24
 branch: feat/transportcannon

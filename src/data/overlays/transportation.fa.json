@@ -227,7 +227,8 @@
       "t": "7:30 a.m.",
       "of": "8f2c25ab",
       "at": [
-        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time"
+        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
+        "cannon:carpool.cells[0].value"
       ]
     },
     {
@@ -248,7 +249,9 @@
       "t": "3:00 p.m.",
       "of": "436af2cf",
       "at": [
-        "charlotte-country-day:routes.groups[1].rows[0].stops[0].time"
+        "charlotte-country-day:routes.groups[1].rows[0].stops[0].time",
+        "cannon:stats[3].value",
+        "cannon:carpool.cells[2].value"
       ]
     },
     {
@@ -659,14 +662,16 @@
       "t": "تماس",
       "of": "d04dc443",
       "at": [
-        "charlotte-country-day:signup.entries[5].chip.word"
+        "charlotte-country-day:signup.entries[5].chip.word",
+        "cannon:signup.entries[5].chip.word"
       ]
     },
     {
       "t": "دربارهٔ اتوبوس از چه کسی بپرسید",
       "of": "89a0df01",
       "at": [
-        "charlotte-country-day:signup.entries[5].title"
+        "charlotte-country-day:signup.entries[5].title",
+        "cannon:signup.entries[5].title"
       ]
     },
     {
@@ -834,7 +839,8 @@
       "t": "دانش‌آموزان راننده",
       "of": "a2697e17",
       "at": [
-        "charlotte-country-day:carpool.cells[9].title"
+        "charlotte-country-day:carpool.cells[9].title",
+        "cannon:carpool.cells[9].title"
       ]
     },
     {
@@ -848,7 +854,8 @@
       "t": "توقف هنگام صاعقه",
       "of": "0c135b06",
       "at": [
-        "charlotte-country-day:carpool.cells[10].title"
+        "charlotte-country-day:carpool.cells[10].title",
+        "cannon:carpool.cells[8].title"
       ]
     },
     {
@@ -876,7 +883,8 @@
       "t": "پرسش‌هایی که صفحه‌های خود مدرسه بی‌پاسخ می‌گذارند، برای بازدید یا تماس با بخش پذیرش.",
       "of": "1efec13f",
       "at": [
-        "charlotte-country-day:ask.headline"
+        "charlotte-country-day:ask.headline",
+        "cannon:ask.headline"
       ]
     },
     {
@@ -954,6 +962,660 @@
       "of": "76eefbb3",
       "at": [
         "charlotte-country-day:ask.asOf"
+      ]
+    },
+    {
+      "t": "رفت‌وآمد به Cannon: اتوبوس‌ها چهار شهرستان را پوشش می‌دهند و دانش‌آموزان را از ایستگاه‌های گروهی به نام hub سوار می‌کنند، از Mooresville و Salisbury تا Charlotte. در هر فصل ورزشی یک اتوبوس فعالیت‌ها کار می‌کند.",
+      "of": "555a4dcd",
+      "at": [
+        "cannon:lead.strong"
+      ]
+    },
+    {
+      "t": "خانواده‌ها در My Cannon Portal ثبت‌نام می‌کنند و صندلی‌ها به ظرفیت بستگی دارند. صفحه‌های عمومی مهلتی اعلام نمی‌کنند.",
+      "of": "c91a0a31",
+      "at": [
+        "cannon:lead.muted"
+      ]
+    },
+    {
+      "t": "مسیر اتوبوس",
+      "of": "863cd7a1",
+      "at": [
+        "cannon:stats[0].label"
+      ]
+    },
+    {
+      "t": "با نزدیک به 40 ایستگاه hub",
+      "of": "4061df98",
+      "at": [
+        "cannon:stats[0].note"
+      ]
+    },
+    {
+      "t": "رفت و برگشت، فرزند اول",
+      "of": "56bc515e",
+      "at": [
+        "cannon:stats[1].label"
+      ]
+    },
+    {
+      "t": "هزینهٔ 2026–27؛ مدرسه یک قیمت اعلام می‌کند، بدون منطقه‌بندی",
+      "of": "dba7991f",
+      "at": [
+        "cannon:stats[1].note"
+      ]
+    },
+    {
+      "t": "اتوبوس فعالیت‌ها",
+      "of": "748ef682",
+      "at": [
+        "cannon:stats[2].label"
+      ]
+    },
+    {
+      "t": "برای هر فصل ورزشی در 2026–27",
+      "of": "9a575c24",
+      "at": [
+        "cannon:stats[2].note"
+      ]
+    },
+    {
+      "t": "آغاز تحویل گرفتن",
+      "of": "8c3ca969",
+      "at": [
+        "cannon:stats[3].label"
+      ]
+    },
+    {
+      "t": "برای همهٔ بخش‌ها؛ در روزهای تعطیلی زودهنگام ساعت 11:45 a.m.",
+      "of": "45a48c37",
+      "at": [
+        "cannon:stats[3].note"
+      ]
+    },
+    {
+      "t": "Cannon دارای 14 مسیر اتوبوس با نزدیک به 40 ایستگاه گروهی به نام hub است. صفحه‌های عمومی منطقه‌ها و برخی محله‌ها را نام می‌برند، اما ساعت ایستگاه‌ها را نمی‌گویند.",
+      "of": "c1294900",
+      "at": [
+        "cannon:routes.headline"
+      ]
+    },
+    {
+      "t": "اتوبوس‌ها کجا می‌روند",
+      "of": "509ac5c9",
+      "at": [
+        "cannon:routes.areas[0].name"
+      ]
+    },
+    {
+      "t": "منطقه‌های روی مسیر اتوبوس‌ها",
+      "of": "3cafa16f",
+      "at": [
+        "cannon:routes.areas[0].rows[0].name"
+      ]
+    },
+    {
+      "t": "محله‌های دارای ایستگاه",
+      "of": "da69c4b3",
+      "at": [
+        "cannon:routes.areas[0].rows[1].name"
+      ]
+    },
+    {
+      "t": "مدرسه «محله‌های بسیار دیگر» را هم اضافه می‌کند.",
+      "of": "92abacd6",
+      "at": [
+        "cannon:routes.areas[0].rows[1].text"
+      ]
+    },
+    {
+      "t": "محل و ساعت ایستگاه‌ها",
+      "of": "06acf4e0",
+      "at": [
+        "cannon:routes.areas[0].rows[2].name"
+      ]
+    },
+    {
+      "t": "خانواده‌ها پس از ورود به My Cannon Portal ایستگاه‌های hub را می‌بینند.",
+      "of": "bb9ffa57",
+      "at": [
+        "cannon:routes.areas[0].rows[2].text"
+      ]
+    },
+    {
+      "t": "ایستگاه‌های hub کجا هستند و اتوبوس چه ساعتی به هر کدام می‌رسد؟",
+      "of": "37e6eec0",
+      "at": [
+        "cannon:routes.areas[0].rows[2].question"
+      ]
+    },
+    {
+      "t": "یک hub ایستگاه گروهی است. مدرسه می‌گوید hubها زمان سفر را کوتاه می‌کنند و به رسیدن به‌موقع کمک می‌کنند.",
+      "of": "8fde7d20",
+      "at": [
+        "cannon:routes.note"
+      ]
+    },
+    {
+      "t": "رفت و برگشت در 2026–27 برای فرزند اول $1,990 و برای هر خواهر یا برادر $1,890 است. خانواده‌هایی که گاه‌به‌گاه از اتوبوس استفاده می‌کنند برای هر سفر $12.00 و یک هزینهٔ ثبت‌نام $200 می‌پردازند.",
+      "of": "b2fc7b9c",
+      "at": [
+        "cannon:cost.headline"
+      ]
+    },
+    {
+      "t": "رفت و برگشت، فرزند اول",
+      "of": "48e6227e",
+      "at": [
+        "cannon:cost.cells[0].title"
+      ]
+    },
+    {
+      "t": "برای 2026–27.",
+      "of": "cb761d26",
+      "at": [
+        "cannon:cost.cells[0].text",
+        "cannon:cost.cells[1].text",
+        "cannon:cost.cells[2].text",
+        "cannon:cost.cells[3].text"
+      ]
+    },
+    {
+      "t": "رفت و برگشت، هر خواهر یا برادر",
+      "of": "1c581051",
+      "at": [
+        "cannon:cost.cells[1].title"
+      ]
+    },
+    {
+      "t": "یک‌طرفه، فرزند اول",
+      "of": "14a31200",
+      "at": [
+        "cannon:cost.cells[2].title"
+      ]
+    },
+    {
+      "t": "یک‌طرفه، هر خواهر یا برادر",
+      "of": "afe16433",
+      "at": [
+        "cannon:cost.cells[3].title"
+      ]
+    },
+    {
+      "t": "یک سفر موردی",
+      "of": "3dda8f08",
+      "at": [
+        "cannon:cost.cells[4].title"
+      ]
+    },
+    {
+      "t": "یک‌طرفه، در 2026–27، برای دانش‌آموزان بدون قرارداد اتوبوس.",
+      "of": "b1aa4d63",
+      "at": [
+        "cannon:cost.cells[4].text"
+      ]
+    },
+    {
+      "t": "ثبت‌نام سفرهای موردی",
+      "of": "7d52e771",
+      "at": [
+        "cannon:cost.cells[5].title"
+      ]
+    },
+    {
+      "t": "تازه در 2026–27 برای خانواده‌هایی که گاه‌به‌گاه از اتوبوس استفاده می‌کنند. یک صندلی را نگه می‌دارد و بازگشت‌ناپذیر است.",
+      "of": "d5bb8f03",
+      "at": [
+        "cannon:cost.cells[5].text"
+      ]
+    },
+    {
+      "t": "اتوبوس فعالیت‌ها",
+      "of": "9c619c22",
+      "at": [
+        "cannon:cost.cells[6].title"
+      ]
+    },
+    {
+      "t": "برای هر فصل ورزشی در 2026–27: پاییز، زمستان یا بهار.",
+      "of": "44ef0912",
+      "at": [
+        "cannon:cost.cells[6].text"
+      ]
+    },
+    {
+      "t": "کمک‌هزینهٔ مالی",
+      "of": "d9077902",
+      "at": [
+        "cannon:cost.cells[7].title"
+      ]
+    },
+    {
+      "t": "کمک‌هزینهٔ مالی Cannon اتوبوس را پوشش نمی‌دهد.",
+      "of": "8e5082bd",
+      "at": [
+        "cannon:cost.cells[7].text"
+      ]
+    },
+    {
+      "t": "یک اتوبوس فعالیت‌ها در فصل‌های ورزشی پاییز، زمستان و بهار با هزینهٔ $290 برای هر فصل کار می‌کند. صفحه‌های عمومی ساعت‌ها و ایستگاه‌های آن را نمی‌گویند.",
+      "of": "8e883109",
+      "at": [
+        "cannon:late.headline"
+      ]
+    },
+    {
+      "t": "اتوبوس فعالیت‌ها",
+      "of": "933642a2",
+      "at": [
+        "cannon:late.entries[0].chip.word"
+      ]
+    },
+    {
+      "t": "فروش فصلی",
+      "of": "862da0c8",
+      "at": [
+        "cannon:late.entries[0].title"
+      ]
+    },
+    {
+      "t": "پاییز، زمستان یا بهار، $290 برای هر فصل ورزشی در 2026–27.",
+      "of": "d93ec848",
+      "at": [
+        "cannon:late.entries[0].text"
+      ]
+    },
+    {
+      "t": "MIDDLE SCHOOL",
+      "of": "f44b30b4",
+      "at": [
+        "cannon:late.entries[1].chip.word"
+      ]
+    },
+    {
+      "t": "هماهنگ با تمرین تیم‌ها",
+      "of": "f262a062",
+      "at": [
+        "cannon:late.entries[1].title"
+      ]
+    },
+    {
+      "t": "مدرسه می‌گوید این اتوبوس «با برنامهٔ تمرین تیم‌های ورزشی Middle School هماهنگ است».",
+      "of": "377a42f1",
+      "at": [
+        "cannon:late.entries[1].text"
+      ]
+    },
+    {
+      "t": "خانواده‌ها برای اتوبوس در My Cannon Portal ثبت‌نام می‌کنند و صندلی‌ها به ظرفیت بستگی دارند. صورت‌حساب قراردادهای اتوبوس در سپتامبر و ژانویه صادر می‌شود.",
+      "of": "7ef11dff",
+      "at": [
+        "cannon:signup.headline"
+      ]
+    },
+    {
+      "t": "پورتال",
+      "of": "94591b4b",
+      "at": [
+        "cannon:signup.entries[0].chip.word"
+      ]
+    },
+    {
+      "t": "کجا ثبت‌نام کنید",
+      "of": "e6ebe3c6",
+      "at": [
+        "cannon:signup.entries[0].title"
+      ]
+    },
+    {
+      "t": "برای ثبت‌نام، دیدن ایستگاه‌های hub و خواندن مقررات اتوبوس وارد My Cannon Portal شوید.",
+      "of": "fe3481e8",
+      "at": [
+        "cannon:signup.entries[0].text"
+      ]
+    },
+    {
+      "t": "ظرفیت",
+      "of": "1808f0e5",
+      "at": [
+        "cannon:signup.entries[1].chip.word"
+      ]
+    },
+    {
+      "t": "صندلی‌ها محدودند",
+      "of": "b4e10cf1",
+      "at": [
+        "cannon:signup.entries[1].title"
+      ]
+    },
+    {
+      "t": "مدرسه اتوبوس را «در صورت وجود ظرفیت» ارائه می‌کند.",
+      "of": "b32010ee",
+      "at": [
+        "cannon:signup.entries[1].text"
+      ]
+    },
+    {
+      "t": "موردی",
+      "of": "f5aab980",
+      "at": [
+        "cannon:signup.entries[2].chip.word"
+      ]
+    },
+    {
+      "t": "برای خانواده‌هایی که گاه‌به‌گاه از اتوبوس استفاده می‌کنند",
+      "of": "36838d76",
+      "at": [
+        "cannon:signup.entries[2].title"
+      ]
+    },
+    {
+      "t": "ثبت‌نام کنید و هزینهٔ $200 را بپردازید که یک صندلی را نگه می‌دارد. پس از آن هر سفر $12.00 است، یک‌طرفه.",
+      "of": "b6159a2f",
+      "at": [
+        "cannon:signup.entries[2].text"
+      ]
+    },
+    {
+      "t": "بدون قرارداد",
+      "of": "810d58ec",
+      "at": [
+        "cannon:signup.entries[3].chip.word"
+      ]
+    },
+    {
+      "t": "رفتن به خانه با یک دوست",
+      "of": "bce3dc2e",
+      "at": [
+        "cannon:signup.entries[3].title"
+      ]
+    },
+    {
+      "t": "برای دانش‌آموزی که بدون قرارداد سوار شود، نرخ سفر موردی حساب می‌شود.",
+      "of": "bccdc73b",
+      "at": [
+        "cannon:signup.entries[3].text"
+      ]
+    },
+    {
+      "t": "سپتامبر",
+      "of": "c212b600",
+      "at": [
+        "cannon:signup.entries[4].chip.when"
+      ]
+    },
+    {
+      "t": "نخستین صورت‌حساب اتوبوس",
+      "of": "23b4f03d",
+      "at": [
+        "cannon:signup.entries[4].title"
+      ]
+    },
+    {
+      "t": "صورت‌حساب قراردادها سالی دو بار، در سپتامبر و ژانویه، صادر می‌شود. سفرهای موردی در صورت‌حساب ماهانه می‌آیند.",
+      "of": "2d391bbd",
+      "at": [
+        "cannon:signup.entries[4].text"
+      ]
+    },
+    {
+      "t": "بخش Admission Office (دفتر پذیرش)، admission@cannonschool.org؛ صفحهٔ اتوبوس تماس جداگانه‌ای معرفی نمی‌کند.",
+      "of": "abb6a39a",
+      "at": [
+        "cannon:signup.entries[5].text"
+      ]
+    },
+    {
+      "t": "دانش‌آموزان می‌توانند از ساعت 7:30 a.m. بیایند و تحویل گرفتن ساعت 3:00 p.m. آغاز می‌شود. والدینی که با خودرو می‌آیند در صف خودروها می‌ایستند و در خودرو می‌مانند.",
+      "of": "d847fdb6",
+      "at": [
+        "cannon:carpool.headline"
+      ]
+    },
+    {
+      "t": "زودترین زمان رساندن",
+      "of": "2607e441",
+      "at": [
+        "cannon:carpool.cells[0].title"
+      ]
+    },
+    {
+      "t": "برای همهٔ بخش‌ها.",
+      "of": "d613c7bc",
+      "at": [
+        "cannon:carpool.cells[0].text"
+      ]
+    },
+    {
+      "t": "از چه ساعتی دانش‌آموز دیرکرده به شمار می‌آید",
+      "of": "9091ca99",
+      "at": [
+        "cannon:carpool.cells[1].title"
+      ]
+    },
+    {
+      "t": "از ساعت 8:10 a.m. در Lower School، ساعت 8:05 a.m. در Middle School و ساعت 8:11 a.m. در Upper School.",
+      "of": "0cd78001",
+      "at": [
+        "cannon:carpool.cells[1].text"
+      ]
+    },
+    {
+      "t": "تحویل گرفتن",
+      "of": "856f3aa5",
+      "at": [
+        "cannon:carpool.cells[2].title"
+      ]
+    },
+    {
+      "t": "برای همهٔ بخش‌ها. در روزهای تعطیلی زودهنگام، تحویل گرفتن ساعت 11:45 a.m. است.",
+      "of": "3a9a0097",
+      "at": [
+        "cannon:carpool.cells[2].text"
+      ]
+    },
+    {
+      "t": "پیوستن به صف بعدازظهر",
+      "of": "56a3a0b2",
+      "at": [
+        "cannon:carpool.cells[3].title"
+      ]
+    },
+    {
+      "t": "2:30 p.m.",
+      "of": "4174f8f9",
+      "at": [
+        "cannon:carpool.cells[3].value"
+      ]
+    },
+    {
+      "t": "مدرسه از والدین می‌خواهد زودتر از این ساعت نیایند.",
+      "of": "b14ab06f",
+      "at": [
+        "cannon:carpool.cells[3].text"
+      ]
+    },
+    {
+      "t": "صف خودروها در صبح",
+      "of": "6d178381",
+      "at": [
+        "cannon:carpool.cells[4].title"
+      ]
+    },
+    {
+      "t": "تا جایی که کارکنان می‌گویند جلو بروید و در خودرو بمانید. کودکان از سمت راست پیاده می‌شوند و کارکنان به هر کس که نیاز دارد کمک می‌کنند.",
+      "of": "04e6b609",
+      "at": [
+        "cannon:carpool.cells[4].text"
+      ]
+    },
+    {
+      "t": "صف خودروها در بعدازظهر",
+      "of": "b5f088a9",
+      "at": [
+        "cannon:carpool.cells[5].title"
+      ]
+    },
+    {
+      "t": "کارت نام خود را روی داشبورد بگذارید و وقتی فرزندانتان سوار شدند، برگهٔ سبز را روی آن بگذارید. والدین نمی‌توانند پارک کنند و منتظر بمانند. کارکنان دانش‌آموزان Lower School را پیاده تا خودرو همراهی می‌کنند.",
+      "of": "9c979694",
+      "at": [
+        "cannon:carpool.cells[5].text"
+      ]
+    },
+    {
+      "t": "پیدا کردن اتوبوس",
+      "of": "9ad708d3",
+      "at": [
+        "cannon:carpool.cells[6].title"
+      ]
+    },
+    {
+      "t": "اتوبوس‌ها هر روز با ترتیب متفاوتی صف می‌کشند. رانندگان بیرون می‌ایستند تا به دانش‌آموزان در پیدا کردن اتوبوس درست کمک کنند.",
+      "of": "35f61a9c",
+      "at": [
+        "cannon:carpool.cells[6].text"
+      ]
+    },
+    {
+      "t": "پیاده رفتن به Kings Crossing",
+      "of": "e9580da7",
+      "at": [
+        "cannon:carpool.cells[7].title"
+      ]
+    },
+    {
+      "t": "در گذرگاه عابر پیاده بر دانش‌آموزان نظارت می‌شود.",
+      "of": "a9af73cc",
+      "at": [
+        "cannon:carpool.cells[7].text"
+      ]
+    },
+    {
+      "t": "هنگام هشدار صاعقه، مرخص کردن دانش‌آموزان متوقف می‌شود. مدرسه با ایمیل، تلفن و پیامک به خانواده‌ها خبر می‌دهد. اگر ترافیک سنگین شد، در پارکینگ Dorton Park منتظر بمانید.",
+      "of": "c5826b28",
+      "at": [
+        "cannon:carpool.cells[8].text"
+      ]
+    },
+    {
+      "t": "صفحه‌های عمومی نمی‌گویند کدام پایه‌ها می‌توانند رانندگی کنند، یا اینکه مجوز پارکینگ لازم است یا نه.",
+      "of": "958df961",
+      "at": [
+        "cannon:carpool.cells[9].text"
+      ]
+    },
+    {
+      "t": "کدام پایه‌ها می‌توانند با رانندگی به مدرسه بیایند، و آیا مجوز پارکینگ لازم است؟ اگر بله، هزینهٔ آن چقدر است؟",
+      "of": "bc7256b8",
+      "at": [
+        "cannon:carpool.cells[9].question"
+      ]
+    },
+    {
+      "t": "مقررات صف خودروها از صفحه‌ای است که برای 2025–26 نوشته شده، در زمان ساخت‌وسازی که اکنون تمام شده است. بپرسید که آیا چیزی تغییر کرده است.",
+      "of": "6d3ac2db",
+      "at": [
+        "cannon:carpool.note"
+      ]
+    },
+    {
+      "t": "صفحهٔ اصلی شما می‌گوید 14 مسیر اتوبوس، و صفحهٔ Transportation شما می‌گوید «یک دوجین». امسال چند مسیر کار می‌کند؟",
+      "of": "4548625e",
+      "at": [
+        "cannon:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "کدام hub به جنوب Charlotte نزدیک‌تر است؟ صفحهٔ اصلی می‌گوید ایستگاه‌ها تا «South Charlotte» می‌رسند، اما فهرست مسیرها فقط می‌گوید «Charlotte».",
+      "of": "63a70b28",
+      "at": [
+        "cannon:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "آیا در Cornelius ایستگاه hub هست؟ صفحهٔ FAQ آن را منطقهٔ سوار شدن می‌داند، اما در فهرست صفحهٔ Transportation نیست.",
+      "of": "8900300e",
+      "at": [
+        "cannon:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "آیا ثبت‌نام $200 برای سفرهای موردی یک بار پرداخت می‌شود یا هر سال، و برای هر فرزند است یا هر خانواده؟",
+      "of": "f94944d0",
+      "at": [
+        "cannon:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "اگر فرزندم یک بار با دوستش به خانه برود، آیا افزون بر سفر $12.00 باید $200 را هم بپردازیم؟",
+      "of": "e6dba0d2",
+      "at": [
+        "cannon:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "ثبت‌نام اتوبوس چه زمانی باز و بسته می‌شود، و آیا وقتی مسیری پر است فهرست انتظار وجود دارد؟",
+      "of": "d5992cb9",
+      "at": [
+        "cannon:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "اتوبوس فعالیت‌ها چه ساعتی حرکت می‌کند، کجا می‌ایستد، و آیا ورزشکاران Upper School می‌توانند سوار آن شوند؟",
+      "of": "90f4de00",
+      "at": [
+        "cannon:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "حالا که ساخت‌وساز تمام شده، دانش‌آموزان صبح‌ها کجا از اتوبوس پیاده می‌شوند؟ آیا صف خودروها هم تغییر کرده است؟",
+      "of": "e3c5feab",
+      "at": [
+        "cannon:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "دانش‌آموزان را از چه ساعتی می‌توان رساند؟ صفحهٔ School Hours می‌گوید 7:30 a.m. و نقشهٔ رساندن صبح می‌گوید 7:00 a.m.",
+      "of": "05da2c5e",
+      "at": [
+        "cannon:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "روز مدرسه چه ساعتی آغاز می‌شود؟ صفحهٔ FAQ می‌گوید 8:05 a.m. است. صفحهٔ School Hours برای Lower School و Middle School ساعت 8:00 a.m. و برای Upper School ساعت 8:10 a.m. را می‌گوید.",
+      "of": "008260fd",
+      "at": [
+        "cannon:ask.questions[9]"
+      ]
+    },
+    {
+      "t": "کتابچهٔ راهنمای Middle School برای 2025–26 می‌گوید دانش‌آموزان تا ساعت 3:15 p.m. تحت نظارت هستند و سپس به After School Care فرستاده می‌شوند. آیا این قاعده هنوز برقرار است، آیا هزینه دارد، و آیا در همهٔ بخش‌ها یکسان است؟",
+      "of": "ce24bcbe",
+      "at": [
+        "cannon:ask.questions[10]"
+      ]
+    },
+    {
+      "t": "امسال چه کسی برنامهٔ اتوبوس را اداره می‌کند؟ صفحهٔ Transportation کسی را برای تماس معرفی نمی‌کند.",
+      "of": "8d977808",
+      "at": [
+        "cannon:ask.questions[11]"
+      ]
+    },
+    {
+      "t": "خانواده‌ها چگونه می‌فهمند که اتوبوسی دیر کرده است؟",
+      "of": "c856f3d7",
+      "at": [
+        "cannon:ask.questions[12]"
+      ]
+    },
+    {
+      "t": "24 دسامبر 2026",
+      "of": "1b4e7caa",
+      "at": [
+        "cannon:ask.asOf"
       ]
     }
   ]

@@ -4417,3 +4417,21 @@ KEEPs: fr writes ninth graders as `9e` and third grade as `3e année`.
 **Soft spots for a native reviewer:** "late activity bus" (fr *bus tardif*, it *autobus tardivo*, hi
 *देर वाली बस*, te *ఆలస్యపు బస్సు*: it must read as "runs late in the day", not "is delayed"); "pass"
 (fr *abonnement* / *carte*, ht *kat bis*, ar *بطاقة*); "Lightning hold"; the fa and ar area names.
+
+## Transportation & Carpool, Cannon (`transportcannon`) — Phase 2, 2026-12-24
+
+93 new strings per locale; Country Day's 133 kept. No chrome key was added.
+
+**Kept as published in every locale:** `hub` (glossed as a group stop where the page explains it),
+My Cannon Portal, School Hours, Transportation (the page names), After School Care, Kings Crossing,
+Dorton Park, `South Charlotte` in its quote, and Lower / Middle / Upper School. The
+Admission Office keeps its name with a gloss. The other school quotes are translated.
+
+**"Drop-in"** is a family that rides now and then, not a place to call in. es, fr, it, ht, fa and ar say
+"occasional" (*viaje ocasional*, *trajet occasionnel*, *corsa occasionale*, *detanzantan*, `سفر موردی`,
+`رحلة عرضية`), which differs from After School's *acceso libre* for care. bn, te and hi keep `drop-in`, as
+After School does, with a gloss at the fare.
+
+**Leaks report, all KEEP:** es `PORTAL` and fr `CONTACT` (the same words); `DROP-IN` in bn, te and hi.
+
+**Soft spots for a native reviewer:** "hub"; ar `دزينة` for the school's "a dozen"; "early-dismissal day".

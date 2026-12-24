@@ -227,7 +227,8 @@
       "t": "7:30 a.m.",
       "of": "8f2c25ab",
       "at": [
-        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time"
+        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
+        "cannon:carpool.cells[0].value"
       ]
     },
     {
@@ -248,7 +249,9 @@
       "t": "3:00 p.m.",
       "of": "436af2cf",
       "at": [
-        "charlotte-country-day:routes.groups[1].rows[0].stops[0].time"
+        "charlotte-country-day:routes.groups[1].rows[0].stops[0].time",
+        "cannon:stats[3].value",
+        "cannon:carpool.cells[2].value"
       ]
     },
     {
@@ -659,14 +662,16 @@
       "t": "CONTACTO",
       "of": "d04dc443",
       "at": [
-        "charlotte-country-day:signup.entries[5].chip.word"
+        "charlotte-country-day:signup.entries[5].chip.word",
+        "cannon:signup.entries[5].chip.word"
       ]
     },
     {
       "t": "A quién preguntar por el autobús",
       "of": "89a0df01",
       "at": [
-        "charlotte-country-day:signup.entries[5].title"
+        "charlotte-country-day:signup.entries[5].title",
+        "cannon:signup.entries[5].title"
       ]
     },
     {
@@ -834,7 +839,8 @@
       "t": "Estudiantes que conducen",
       "of": "a2697e17",
       "at": [
-        "charlotte-country-day:carpool.cells[9].title"
+        "charlotte-country-day:carpool.cells[9].title",
+        "cannon:carpool.cells[9].title"
       ]
     },
     {
@@ -848,7 +854,8 @@
       "t": "Pausa por rayos",
       "of": "0c135b06",
       "at": [
-        "charlotte-country-day:carpool.cells[10].title"
+        "charlotte-country-day:carpool.cells[10].title",
+        "cannon:carpool.cells[8].title"
       ]
     },
     {
@@ -876,7 +883,8 @@
       "t": "Preguntas que las páginas de la escuela dejan abiertas, para llevar a una visita o a una llamada con admisiones.",
       "of": "1efec13f",
       "at": [
-        "charlotte-country-day:ask.headline"
+        "charlotte-country-day:ask.headline",
+        "cannon:ask.headline"
       ]
     },
     {
@@ -954,6 +962,660 @@
       "of": "76eefbb3",
       "at": [
         "charlotte-country-day:ask.asOf"
+      ]
+    },
+    {
+      "t": "Cómo se llega a Cannon: los autobuses cubren cuatro condados y recogen en paradas de grupo llamadas hubs, desde Mooresville y Salisbury hasta Charlotte. En cada temporada deportiva circula un autobús de actividades.",
+      "of": "555a4dcd",
+      "at": [
+        "cannon:lead.strong"
+      ]
+    },
+    {
+      "t": "Las familias se inscriben en My Cannon Portal, y los asientos dependen del espacio. Las páginas públicas no dan una fecha límite.",
+      "of": "c91a0a31",
+      "at": [
+        "cannon:lead.muted"
+      ]
+    },
+    {
+      "t": "rutas de autobús",
+      "of": "863cd7a1",
+      "at": [
+        "cannon:stats[0].label"
+      ]
+    },
+    {
+      "t": "con casi 40 paradas hub",
+      "of": "4061df98",
+      "at": [
+        "cannon:stats[0].note"
+      ]
+    },
+    {
+      "t": "ida y vuelta, primer hijo",
+      "of": "56bc515e",
+      "at": [
+        "cannon:stats[1].label"
+      ]
+    },
+    {
+      "t": "tarifa de 2026–27; la escuela indica un solo precio, sin zonas",
+      "of": "dba7991f",
+      "at": [
+        "cannon:stats[1].note"
+      ]
+    },
+    {
+      "t": "autobús de actividades",
+      "of": "748ef682",
+      "at": [
+        "cannon:stats[2].label"
+      ]
+    },
+    {
+      "t": "por temporada deportiva en 2026–27",
+      "of": "9a575c24",
+      "at": [
+        "cannon:stats[2].note"
+      ]
+    },
+    {
+      "t": "empieza la recogida",
+      "of": "8c3ca969",
+      "at": [
+        "cannon:stats[3].label"
+      ]
+    },
+    {
+      "t": "para todas las divisiones; 11:45 a.m. en los días de salida temprana",
+      "of": "45a48c37",
+      "at": [
+        "cannon:stats[3].note"
+      ]
+    },
+    {
+      "t": "Cannon tiene 14 rutas de autobús con casi 40 paradas de grupo, llamadas hubs. Las páginas públicas nombran las zonas y algunos vecindarios, pero no las horas de las paradas.",
+      "of": "c1294900",
+      "at": [
+        "cannon:routes.headline"
+      ]
+    },
+    {
+      "t": "Adónde van los autobuses",
+      "of": "509ac5c9",
+      "at": [
+        "cannon:routes.areas[0].name"
+      ]
+    },
+    {
+      "t": "Zonas en las rutas de autobús",
+      "of": "3cafa16f",
+      "at": [
+        "cannon:routes.areas[0].rows[0].name"
+      ]
+    },
+    {
+      "t": "Vecindarios con parada",
+      "of": "da69c4b3",
+      "at": [
+        "cannon:routes.areas[0].rows[1].name"
+      ]
+    },
+    {
+      "t": "La escuela añade “muchos otros vecindarios”.",
+      "of": "92abacd6",
+      "at": [
+        "cannon:routes.areas[0].rows[1].text"
+      ]
+    },
+    {
+      "t": "Lugares y horas de las paradas",
+      "of": "06acf4e0",
+      "at": [
+        "cannon:routes.areas[0].rows[2].name"
+      ]
+    },
+    {
+      "t": "Las familias ven las paradas hub después de entrar en My Cannon Portal.",
+      "of": "bb9ffa57",
+      "at": [
+        "cannon:routes.areas[0].rows[2].text"
+      ]
+    },
+    {
+      "t": "¿Dónde están las paradas hub y a qué hora llega el autobús a cada una?",
+      "of": "37e6eec0",
+      "at": [
+        "cannon:routes.areas[0].rows[2].question"
+      ]
+    },
+    {
+      "t": "Un hub es una parada de grupo. La escuela dice que los hubs acortan los viajes y ayudan a llegar a tiempo.",
+      "of": "8fde7d20",
+      "at": [
+        "cannon:routes.note"
+      ]
+    },
+    {
+      "t": "Un viaje de ida y vuelta cuesta $1,990 para el primer hijo y $1,890 para cada hermano en 2026–27. Las familias que viajan de vez en cuando pagan $12.00 por viaje, más una cuota de inscripción de $200.",
+      "of": "b2fc7b9c",
+      "at": [
+        "cannon:cost.headline"
+      ]
+    },
+    {
+      "t": "Ida y vuelta, primer hijo",
+      "of": "48e6227e",
+      "at": [
+        "cannon:cost.cells[0].title"
+      ]
+    },
+    {
+      "t": "Para 2026–27.",
+      "of": "cb761d26",
+      "at": [
+        "cannon:cost.cells[0].text",
+        "cannon:cost.cells[1].text",
+        "cannon:cost.cells[2].text",
+        "cannon:cost.cells[3].text"
+      ]
+    },
+    {
+      "t": "Ida y vuelta, cada hermano",
+      "of": "1c581051",
+      "at": [
+        "cannon:cost.cells[1].title"
+      ]
+    },
+    {
+      "t": "Solo ida, primer hijo",
+      "of": "14a31200",
+      "at": [
+        "cannon:cost.cells[2].title"
+      ]
+    },
+    {
+      "t": "Solo ida, cada hermano",
+      "of": "afe16433",
+      "at": [
+        "cannon:cost.cells[3].title"
+      ]
+    },
+    {
+      "t": "Viaje ocasional",
+      "of": "3dda8f08",
+      "at": [
+        "cannon:cost.cells[4].title"
+      ]
+    },
+    {
+      "t": "Solo ida, en 2026–27, para estudiantes sin contrato de autobús.",
+      "of": "b1aa4d63",
+      "at": [
+        "cannon:cost.cells[4].text"
+      ]
+    },
+    {
+      "t": "Inscripción para viajes ocasionales",
+      "of": "7d52e771",
+      "at": [
+        "cannon:cost.cells[5].title"
+      ]
+    },
+    {
+      "t": "Nueva en 2026–27 para las familias que viajan de vez en cuando. Reserva un asiento y no es reembolsable.",
+      "of": "d5bb8f03",
+      "at": [
+        "cannon:cost.cells[5].text"
+      ]
+    },
+    {
+      "t": "Autobús de actividades",
+      "of": "9c619c22",
+      "at": [
+        "cannon:cost.cells[6].title"
+      ]
+    },
+    {
+      "t": "Por temporada deportiva en 2026–27: otoño, invierno o primavera.",
+      "of": "44ef0912",
+      "at": [
+        "cannon:cost.cells[6].text"
+      ]
+    },
+    {
+      "t": "Ayuda financiera",
+      "of": "d9077902",
+      "at": [
+        "cannon:cost.cells[7].title"
+      ]
+    },
+    {
+      "t": "La ayuda financiera de Cannon no cubre el autobús.",
+      "of": "8e5082bd",
+      "at": [
+        "cannon:cost.cells[7].text"
+      ]
+    },
+    {
+      "t": "Un autobús de actividades circula en las temporadas deportivas de otoño, invierno y primavera por $290 la temporada. Las páginas públicas no dan sus horas ni sus paradas.",
+      "of": "8e883109",
+      "at": [
+        "cannon:late.headline"
+      ]
+    },
+    {
+      "t": "AUTOBÚS DE ACTIVIDADES",
+      "of": "933642a2",
+      "at": [
+        "cannon:late.entries[0].chip.word"
+      ]
+    },
+    {
+      "t": "Se vende por temporada",
+      "of": "862da0c8",
+      "at": [
+        "cannon:late.entries[0].title"
+      ]
+    },
+    {
+      "t": "Otoño, invierno o primavera, a $290 por temporada deportiva en 2026–27.",
+      "of": "d93ec848",
+      "at": [
+        "cannon:late.entries[0].text"
+      ]
+    },
+    {
+      "t": "MIDDLE SCHOOL",
+      "of": "f44b30b4",
+      "at": [
+        "cannon:late.entries[1].chip.word"
+      ]
+    },
+    {
+      "t": "Pensado para los entrenamientos de los equipos",
+      "of": "f262a062",
+      "at": [
+        "cannon:late.entries[1].title"
+      ]
+    },
+    {
+      "t": "La escuela dice que el autobús “se ajusta al horario de entrenamiento de los equipos deportivos de Middle School”.",
+      "of": "377a42f1",
+      "at": [
+        "cannon:late.entries[1].text"
+      ]
+    },
+    {
+      "t": "Las familias se inscriben para el autobús en My Cannon Portal, y los asientos dependen del espacio. Los contratos de autobús se facturan en septiembre y enero.",
+      "of": "7ef11dff",
+      "at": [
+        "cannon:signup.headline"
+      ]
+    },
+    {
+      "t": "PORTAL",
+      "of": "94591b4b",
+      "at": [
+        "cannon:signup.entries[0].chip.word"
+      ]
+    },
+    {
+      "t": "Dónde inscribirse",
+      "of": "e6ebe3c6",
+      "at": [
+        "cannon:signup.entries[0].title"
+      ]
+    },
+    {
+      "t": "Entre en My Cannon Portal para inscribirse, ver las paradas hub y leer las normas del autobús.",
+      "of": "fe3481e8",
+      "at": [
+        "cannon:signup.entries[0].text"
+      ]
+    },
+    {
+      "t": "ESPACIO",
+      "of": "1808f0e5",
+      "at": [
+        "cannon:signup.entries[1].chip.word"
+      ]
+    },
+    {
+      "t": "Los asientos son limitados",
+      "of": "b4e10cf1",
+      "at": [
+        "cannon:signup.entries[1].title"
+      ]
+    },
+    {
+      "t": "La escuela ofrece el autobús “si hay espacio”.",
+      "of": "b32010ee",
+      "at": [
+        "cannon:signup.entries[1].text"
+      ]
+    },
+    {
+      "t": "OCASIONAL",
+      "of": "f5aab980",
+      "at": [
+        "cannon:signup.entries[2].chip.word"
+      ]
+    },
+    {
+      "t": "Para las familias que viajan de vez en cuando",
+      "of": "36838d76",
+      "at": [
+        "cannon:signup.entries[2].title"
+      ]
+    },
+    {
+      "t": "Inscríbase y pague la cuota de $200, que reserva un asiento. Después, cada viaje cuesta $12.00, solo ida.",
+      "of": "b6159a2f",
+      "at": [
+        "cannon:signup.entries[2].text"
+      ]
+    },
+    {
+      "t": "SIN CONTRATO",
+      "of": "810d58ec",
+      "at": [
+        "cannon:signup.entries[3].chip.word"
+      ]
+    },
+    {
+      "t": "Volver a casa con un amigo",
+      "of": "bce3dc2e",
+      "at": [
+        "cannon:signup.entries[3].title"
+      ]
+    },
+    {
+      "t": "A un estudiante que viaja sin contrato se le cobra la tarifa de viaje ocasional.",
+      "of": "bccdc73b",
+      "at": [
+        "cannon:signup.entries[3].text"
+      ]
+    },
+    {
+      "t": "Septiembre",
+      "of": "c212b600",
+      "at": [
+        "cannon:signup.entries[4].chip.when"
+      ]
+    },
+    {
+      "t": "La primera factura del autobús",
+      "of": "23b4f03d",
+      "at": [
+        "cannon:signup.entries[4].title"
+      ]
+    },
+    {
+      "t": "Los contratos se facturan dos veces al año, en septiembre y enero. Los viajes ocasionales van en el estado de cuenta mensual.",
+      "of": "2d391bbd",
+      "at": [
+        "cannon:signup.entries[4].text"
+      ]
+    },
+    {
+      "t": "La Admission Office (oficina de admisiones), admission@cannonschool.org. La página del autobús no indica un contacto propio.",
+      "of": "abb6a39a",
+      "at": [
+        "cannon:signup.entries[5].text"
+      ]
+    },
+    {
+      "t": "Los estudiantes pueden llegar desde las 7:30 a.m., y la recogida empieza a las 3:00 p.m. Los padres que van en auto usan la fila de autos y no se bajan.",
+      "of": "d847fdb6",
+      "at": [
+        "cannon:carpool.headline"
+      ]
+    },
+    {
+      "t": "Hora más temprana de llegada",
+      "of": "2607e441",
+      "at": [
+        "cannon:carpool.cells[0].title"
+      ]
+    },
+    {
+      "t": "Para todas las divisiones.",
+      "of": "d613c7bc",
+      "at": [
+        "cannon:carpool.cells[0].text"
+      ]
+    },
+    {
+      "t": "Cuándo un estudiante llega tarde",
+      "of": "9091ca99",
+      "at": [
+        "cannon:carpool.cells[1].title"
+      ]
+    },
+    {
+      "t": "Desde las 8:10 a.m. en Lower School, las 8:05 a.m. en Middle School y las 8:11 a.m. en Upper School.",
+      "of": "0cd78001",
+      "at": [
+        "cannon:carpool.cells[1].text"
+      ]
+    },
+    {
+      "t": "Recogida",
+      "of": "856f3aa5",
+      "at": [
+        "cannon:carpool.cells[2].title"
+      ]
+    },
+    {
+      "t": "Para todas las divisiones. En los días de salida temprana, la recogida es a las 11:45 a.m.",
+      "of": "3a9a0097",
+      "at": [
+        "cannon:carpool.cells[2].text"
+      ]
+    },
+    {
+      "t": "Entrar en la fila de la tarde",
+      "of": "56a3a0b2",
+      "at": [
+        "cannon:carpool.cells[3].title"
+      ]
+    },
+    {
+      "t": "2:30 p.m.",
+      "of": "4174f8f9",
+      "at": [
+        "cannon:carpool.cells[3].value"
+      ]
+    },
+    {
+      "t": "La escuela pide a los padres que no lleguen antes de esta hora.",
+      "of": "b14ab06f",
+      "at": [
+        "cannon:carpool.cells[3].text"
+      ]
+    },
+    {
+      "t": "Fila de autos de la mañana",
+      "of": "6d178381",
+      "at": [
+        "cannon:carpool.cells[4].title"
+      ]
+    },
+    {
+      "t": "Avance hasta donde le indique el personal y quédese en el auto. Los niños bajan por el lado derecho, y el personal ayuda a quienes lo necesitan.",
+      "of": "04e6b609",
+      "at": [
+        "cannon:carpool.cells[4].text"
+      ]
+    },
+    {
+      "t": "Fila de autos de la tarde",
+      "of": "b5f088a9",
+      "at": [
+        "cannon:carpool.cells[5].title"
+      ]
+    },
+    {
+      "t": "Ponga el cartel con su nombre en el tablero y, cuando sus hijos hayan subido, la hoja verde encima. Los padres no pueden estacionarse a esperar. El personal acompaña a los estudiantes de Lower School hasta el auto.",
+      "of": "9c979694",
+      "at": [
+        "cannon:carpool.cells[5].text"
+      ]
+    },
+    {
+      "t": "Encontrar el autobús",
+      "of": "9ad708d3",
+      "at": [
+        "cannon:carpool.cells[6].title"
+      ]
+    },
+    {
+      "t": "Los autobuses se alinean en un orden distinto cada día. Los conductores esperan afuera para ayudar a los estudiantes a encontrar el suyo.",
+      "of": "35f61a9c",
+      "at": [
+        "cannon:carpool.cells[6].text"
+      ]
+    },
+    {
+      "t": "Ir a pie a Kings Crossing",
+      "of": "e9580da7",
+      "at": [
+        "cannon:carpool.cells[7].title"
+      ]
+    },
+    {
+      "t": "Los estudiantes cruzan con supervisión en el paso de peatones.",
+      "of": "a9af73cc",
+      "at": [
+        "cannon:carpool.cells[7].text"
+      ]
+    },
+    {
+      "t": "La salida se detiene durante una alerta de rayos. La escuela avisa a las familias por correo electrónico, teléfono y mensaje de texto. Si el tráfico se acumula, espere en el estacionamiento de Dorton Park.",
+      "of": "c5826b28",
+      "at": [
+        "cannon:carpool.cells[8].text"
+      ]
+    },
+    {
+      "t": "Las páginas públicas no dicen qué grados pueden conducir ni si hace falta un permiso de estacionamiento.",
+      "of": "958df961",
+      "at": [
+        "cannon:carpool.cells[9].text"
+      ]
+    },
+    {
+      "t": "¿Qué grados pueden ir a la escuela conduciendo, y hace falta un permiso de estacionamiento? Si es así, ¿cuánto cuesta?",
+      "of": "bc7256b8",
+      "at": [
+        "cannon:carpool.cells[9].question"
+      ]
+    },
+    {
+      "t": "Las reglas de la fila de autos vienen de una página escrita para 2025–26, durante unas obras que ya terminaron. Pregunte si algo ha cambiado.",
+      "of": "6d3ac2db",
+      "at": [
+        "cannon:carpool.note"
+      ]
+    },
+    {
+      "t": "Su página de inicio dice 14 rutas de autobús, y su página Transportation dice “una docena”. ¿Cuántas hay este año?",
+      "of": "4548625e",
+      "at": [
+        "cannon:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "¿Qué hub queda más cerca del sur de Charlotte? La página de inicio dice que las paradas llegan a “South Charlotte”, pero la lista de rutas solo dice “Charlotte”.",
+      "of": "63a70b28",
+      "at": [
+        "cannon:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "¿Hay un hub en Cornelius? Las preguntas frecuentes lo mencionan como zona de recogida, pero la lista de la página Transportation no.",
+      "of": "8900300e",
+      "at": [
+        "cannon:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "¿La inscripción de $200 para viajes ocasionales se paga una sola vez o cada año, y es por hijo o por familia?",
+      "of": "f94944d0",
+      "at": [
+        "cannon:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "Si mi hijo vuelve a casa con un amigo una sola vez, ¿debemos los $200 además del viaje de $12.00?",
+      "of": "e6dba0d2",
+      "at": [
+        "cannon:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "¿Cuándo se abre y se cierra la inscripción del autobús, y hay lista de espera cuando una ruta está llena?",
+      "of": "d5992cb9",
+      "at": [
+        "cannon:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "¿Cuándo sale el autobús de actividades, dónde para, y pueden usarlo los deportistas de Upper School?",
+      "of": "90f4de00",
+      "at": [
+        "cannon:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "¿Dónde bajan los estudiantes de los autobuses por la mañana ahora que terminaron las obras? ¿Ha cambiado también la fila de autos?",
+      "of": "e3c5feab",
+      "at": [
+        "cannon:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "¿Desde qué hora se puede dejar a los estudiantes? La página School Hours dice 7:30 a.m., y el mapa de llegada dice 7:00 a.m.",
+      "of": "05da2c5e",
+      "at": [
+        "cannon:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "¿A qué hora empieza el día? Las preguntas frecuentes dicen 8:05 a.m. La página School Hours dice 8:00 a.m. para Lower School y Middle School, y 8:10 a.m. para Upper School.",
+      "of": "008260fd",
+      "at": [
+        "cannon:ask.questions[9]"
+      ]
+    },
+    {
+      "t": "El manual de Middle School de 2025–26 dice que los estudiantes están supervisados hasta las 3:15 p.m. y luego pasan a After School Care. ¿Sigue vigente esa regla, tiene costo, y es igual en todas las divisiones?",
+      "of": "ce24bcbe",
+      "at": [
+        "cannon:ask.questions[10]"
+      ]
+    },
+    {
+      "t": "¿Quién dirige el programa de autobuses este año? La página Transportation no indica un contacto.",
+      "of": "8d977808",
+      "at": [
+        "cannon:ask.questions[11]"
+      ]
+    },
+    {
+      "t": "¿Cómo se enteran las familias de que un autobús lleva retraso?",
+      "of": "c856f3d7",
+      "at": [
+        "cannon:ask.questions[12]"
+      ]
+    },
+    {
+      "t": "24 de diciembre de 2026",
+      "of": "1b4e7caa",
+      "at": [
+        "cannon:ask.asOf"
       ]
     }
   ]
