@@ -7,7 +7,7 @@
 > materially changed gets recorded here **in the same PR that changes it** — see
 > [Maintaining this index](#maintaining) at the bottom.
 
-**23 active** · 0 retired · Last updated **2026-12-22**
+**24 active** · 0 retired · Last updated **2026-12-23**
 
 ---
 
@@ -32,6 +32,7 @@
 | 🎧 | [`learning-support-episode`](#learning-support-episode) | One school's Learning Support → podcast | ❌ Generates files | Single |
 | ✝️ | [`faith-life`](#faith-life) | A faith-based school's own site → two research passes → go/no-go → Faith & Spiritual Life plan | ❌ Never | — |
 | 🏛️ | [`school-at-a-glance`](#school-at-a-glance) | The school's own live site → every basic fact (size, faculty, who stays, governance, finances, history) → go/no-go → School at a Glance plan | ❌ Never | — |
+| 🚌 | [`transportation-and-carpool`](#transportation-and-carpool) | The school's own live site → bus routes, fares, shuttle and late bus, sign-up, carpool and parking → four Compare values → go/no-go → Transportation & Carpool plan (the first run also plans the area's one-time build) | ❌ Never | — |
 | 🏆 | [`wells-fargo-cup`](#wells-fargo-cup) | Official Cup tables → go/no-go → next school's Cup card plan | ❌ Never | — |
 | 🗓️ | [`summer-schedule-builder`](#summer-schedule-builder) | The school's live summer pages + brochure → shape fit → go/no-go → Summer Schedule Builder plan | ❌ Never | — |
 | 📣 | [`cup-episode`](#cup-episode) | One Cup division → podcast | ❌ Generates files | Single |
@@ -52,14 +53,16 @@
                                                         single time
 ```
 
-Fourteen skills feed research **into** that road at any point:
+Fifteen skills feed research **into** that road at any point:
 `nc-admissions-data` (admit rates), `nc-admissions-refresh` (the yearly roll of the admit-rate
 card to a new fall term, ending in a `/plan` handoff), `global-exposure` (a school's Global Exposure area,
 ending in a `/plan` handoff), `learning-support` (a school's Learning Support area, researched from the school's own
 live site and ending in a go/no-go and then a `/plan` handoff), `faith-life` (a faith-based
 school's Faith & Spiritual Life area, researched the same way and ending the same way),
 `school-at-a-glance` (a school's basic facts, researched from its own live site and ending
-in a go/no-go and then a `/plan` handoff), `wells-fargo-cup` (the next school's Cup card,
+in a go/no-go and then a `/plan` handoff), `transportation-and-carpool` (how students get
+to a school, researched the same way and ending the same way, with any design change put to
+the user first), `wells-fargo-cup` (the next school's Cup card,
 ending the same way), `athlete-commits` (a roster school's College Pipeline refresh, ending
 the same way), `consistency-self-scan` (a whole-app scan for self-contradictions, ending the
 same way), `site-recheck` (one school's own website against everything the app cites and
@@ -903,6 +906,89 @@ there is no deep-research prompt: the skill reads the school's pages itself.
 **Deliberately cannot:** edit app code, use non-official or archived evidence, print a LEAD,
 name a student, compare schools, build a new shape undesigned, or limit a school to the
 design's cells.
+
+---
+
+<a id="transportation-and-carpool"></a>
+
+## 🚌 `transportation-and-carpool`
+
+**Research how students get to one school from its own website (bus routes and stops, fares,
+shuttles and the late bus, sign-up, carpool, parking and student driving), decide whether it
+makes a healthy Transportation & Carpool section, and hand a GO to `/plan`. The area is not
+built yet: the first run (Charlotte Country Day) also plans its one-time build.**
+
+`.claude/skills/transportation-and-carpool/SKILL.md` · added 2026-12-23
+
+Picked from `/research-area-ideas` (2026-12-14, idea #3, 7 of 13 schools), named by the user
+the same day, and designed first: the design project page *Transportation & Carpool Section*,
+drawn from Charlotte Country Day. The user approved the design and asked for this skill on
+2026-12-23, modeled on `school-at-a-glance`: same phases, file locations and conventions.
+
+| Step | What it does |
+|---|---|
+| **0** | Resolves the school from the argument; with none, or no exact match, it asks first. Picks the mode from the repo: **first-school** while `src/data/transportation.ts` does not exist, **next-school** after. |
+| **1** | Reads the approved design page from the design project **every run**, and stops if the artifact connector cannot read it. In next-school mode it also reads the live data contract and every shipped school's file. |
+| **2** | Reads the school's site **in Claude in Chrome**, following transportation wherever it lives: bus pages, public portal pages, handbooks, fee schedules, registration forms, route PDFs, maps, parking and driver policies, carpool pages, a bus provider the school links to. Saves raw PDFs and map images beside the record (local only). |
+| **3** | Writes `Official Site Research.md`: a sources table (URL and date read), every fact quoted with its page, stated two ways, not found, **held with no card yet**, the **four Compare values**, LEADs. |
+| **4** | Re-verifies every time, fare, date and quote the cards would print, and that each tile equals its card figure. |
+| **5** | Scores the six cards with counts and gives a **GO / NO-GO**. |
+| **6** | Reports, with three extra parts (found with no place in the design, marked NOT STATED, design change proposals), and asks one round of questions. |
+| **7** | Only when the data clearly does not fit: draws a **design change proposal** on its own page in the design project and waits for approval on that change. |
+| **8** | Invokes `/plan` with the brief. The first plan carries Part A (build the area once) and Part B (this school) as separate steps. |
+
+> **⛔ No standing approval.** School at a Glance may add a card without asking; this area
+> may not. A new card, a different card layout, a route map, a fare calculator or a new stat
+> pattern is a proposal the user approves first, and it is built from the approved design
+> page, never from the proposal text. The bar is high: one strong proposal beats five
+> marginal ones.
+
+> **🧩 Adapting without asking.** Inside the approved design: which four facts fill the
+> tiles, dropping a card the school has nothing for, the school's own names for zones,
+> routes, codes and cells, and more or fewer routes, entries and questions. Each is listed
+> in the report.
+
+> **❓ NOT STATED feeds Ask the School.** Every gap a parent would expect is a dashed NOT
+> STATED cell with a sentence on what was looked for, **and** a question in Ask the School.
+> The data type requires the question, so a gap without one does not compile. A
+> contradiction between the school's own pages ("7 bus stops" against six named stops) is a
+> question too, never resolved by us.
+
+> **📦 Where things are kept.** The committed record is the research `.md`. Raw PDFs and map
+> images sit beside it but are gitignored, so they stay on the machine that ran the skill.
+> Data beyond the design stays in the record's "Held, no card yet" section, never unrendered
+> in `src/data`, which ships publicly and is translated nine times. A school that gets no
+> section keeps its four Compare values in `source-material/transportation/_compare/`,
+> because a `<school>/` folder would make the section render.
+
+> **📊 Four Compare values, no Compare rows.** Bus service, round-trip fare for a first
+> child, activity or late bus, registration deadline: captured per school in a comparable
+> form and held in a typed, unrendered `compare` block. The area is off Compare until its
+> rows get their own plan and design page.
+
+> **🔒 Official live pages only; never sign in.** Local press is a LEAD and nothing from it
+> is printed. A third-party bus provider's page counts only when the school's site links to
+> it. No student is named, and no bus driver's name or phone number is carried, though route
+> sheets often print both.
+
+> **🔁 Figures already live elsewhere.** Bus fares and times sit in some schools' Financial
+> Aid, After School, Summer Programs and School at a Glance cards. This area is their home;
+> each restated figure must match and is registered in `scripts/data_dependents.json`.
+
+> **📏 GO bar:** a live page says how students get to school (a "no buses" statement
+> counts), two of the five content cards hold a published fact, four published facts in all,
+> and (once schools have shipped) 60% of the thinnest shipped school's content-card count,
+> counted every run. A school that publishes nothing gets no section.
+
+> **📍 Placement and floor (user-approved plan, 2026-12-23):** a research area directly
+> after After School. Out of the `/add-school` area floor, since a school may publish
+> nothing on getting to school.
+
+**Deliberately cannot:** edit app code, work from a summary when the design page cannot be
+read, sign in, use press or third-party pages as evidence, guess or borrow a figure, resolve
+a school's own contradiction, name a student or a driver, compare schools, build an
+unapproved shape, add a section for a school that publishes nothing, or build the Compare
+rows.
 
 ---
 

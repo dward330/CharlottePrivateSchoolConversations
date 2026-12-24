@@ -1,0 +1,480 @@
+---
+name: transportation-and-carpool
+description: >
+  Build a school's Transportation & Carpool research area (slug `transportation`) from the
+  school's OWN live website: bus routes and stops, what the bus costs, shuttles and the late
+  bus, how to sign up, carpool, parking and student driving. Takes the school as its
+  argument (`/transportation-and-carpool charlotte-country-day`); with no argument, or one
+  that does not match exactly one school in the app, it asks before doing anything else.
+  Reads the approved design page at the start of every run, reads every page that says how
+  students get to school (in Claude in Chrome, since most roster sites block scripted
+  fetches), records every fact with its URL and read date, re-verifies what the cards would
+  print, captures the four Compare values, scores a go / no-go and hands off to /plan. The
+  FIRST run (Charlotte Country Day) also plans the one-time build of the area itself. A
+  school that needs a card or layout the design does not have gets a design-change proposal
+  page and waits for the user's approval; there is NO standing approval here. Use when the
+  user types /transportation-and-carpool, or asks to "add Transportation & Carpool for
+  <school>", "do the bus and carpool section for <school>", "add the next school to
+  Transportation & Carpool". This skill writes ONLY source-material, a design proposal page
+  when one is needed, and the plan (via /plan), never app code.
+---
+
+# /transportation-and-carpool — from a school's own website to a Transportation & Carpool plan
+
+How a child gets to this school and home again: the bus routes and every stop, the fare, the
+shuttle and the late bus, how and when to sign up, and what the school says about carpool,
+parking and student drivers. The flow is **resolve the school → read the design page → read
+the school's own site → record every fact → re-verify → score → go / no-go → propose any
+design change → `/plan` → `/implement`**.
+
+It is modeled on [`/school-at-a-glance`](../school-at-a-glance/SKILL.md) (user, 2026-12-23)
+and keeps that skill's phases, file locations and conventions. Where the two differ, the
+difference is listed under *What differs from School at a Glance* below.
+
+**The approved design** is the design project page
+[*Transportation & Carpool Section*](https://claude.ai/artifact/D5AVGBQ3UNbK1AgznrDZcd#page-Transportation-Carpool-Section)
+(`project/Transportation & Carpool Section.dc.html`, design project slug
+`61c27c59-5840-4642-8db0-3a225d662262`). Its reference school is Charlotte Country Day and
+its figures were read on 2026-12-14. **Every figure on it is an example of the pattern,
+never data to copy.** The area name was set by the user on 2026-12-14: "Transportation &
+Carpool", never "Getting to School".
+
+## What the design contains, in order
+
+1. The section head, then a **two-sentence lead**: a bold sentence on how students get to
+   this school, and a muted sentence on how and when families sign up.
+2. **Four stat tiles**, each a value, a label and a one-line note.
+3. **Six cards**, closed by default, each with a title, a teaser, a body and Show sources:
+
+   | Key | Title | Shape |
+   |---|---|---|
+   | `routes` | Bus Routes & Stops (wide) | Groups (Morning / Afternoon); each row a route name, an AM or PM code, and every stop with its time in order; a legend; a note on how to read the times |
+   | `cost` | What the Bus Costs | One cell per fare zone with the round-trip figure and the one-way price, a cell for a second child, a billing note |
+   | `late` | Shuttle & Late Bus | Time-coded entries for shuttles and the late activity bus, and who may ride it |
+   | `signup` | Signing Up | Date-coded entries (opens, deadline, passes arrive) and word-coded entries (capacity, delay notices) |
+   | `carpool` | Carpool, Parking & Driving | Cells for student drivers, weather holds, drop-off spots, carpool line times |
+   | `ask` | Ask the School (wide) | A numbered list of questions the school's own pages leave open |
+
+4. A "Research current as of <date>" line.
+
+It is built from the Learning Support and School at a Glance classes (`ls-section`,
+`ls-stats`, `ls-groups` / `ls-row` / `ls-code`, `ls-grid` / `ls-cell`, `ls-entries` /
+`ls-entry`, `ls-questions`, `sg-fig`, `srcrow`). All of them already exist in
+`src/index.css`. **Reuse those components; never create parallel ones.**
+
+## The rules the design sets
+
+- **NOT STATED is a first-class value.** When the school's own pages do not say something a
+  parent would expect (a sibling fare, carpool times), the cell shows the dashed NOT STATED
+  code and one sentence saying what was looked for. Never guess, never fill from another
+  school, never leave the cell out silently.
+- **Every NOT STATED also becomes a question in Ask the School**, written the way a parent
+  would ask it. The data type requires the question on the gap cell, so a gap without one
+  does not compile.
+- **A contradiction between the school's own pages is a question, not ours to resolve.**
+  Country Day's About page says "7 bus stops" and its schedule names six. The card prints
+  what the most specific live page says (the schedule itself), never a merged figure, and
+  Ask the School quotes both. A dev-only `verify` note records it too.
+- **Direct quotes stay in quotation marks and stay short.**
+- **Every fact keeps its source URL**, and every card's Show sources lists the pages.
+- **Plain parent-facing language** (8th–10th grade), in line with the copy on the page.
+- **Fares always state their school year.**
+
+## Adapting without asking
+
+These are inside the approved design. The skill does them on its own and lists them in its
+report:
+
+- **Stat tiles:** the four most useful published facts for this school, in the value /
+  label / note shape. A school with no bus fills them from carpool, parking, shuttle or
+  care facts. Every tile figure is also printed on a card, char-for-char, so it has a source.
+- **Drop a card the school has nothing for**; never ship an empty one. The exception: when
+  the absence is the finding (no bus service at all), say so plainly in the lead and in the
+  card it belongs to.
+- **Rename groups, codes and cell titles to the school's own terms** (zones, route names,
+  campuses, divisions). They are data, never fixed chrome.
+- **More or fewer routes, zones, entries and questions** than the reference.
+- **If the school publishes nothing at all on getting to school, do not add the section.**
+  Report that and stop (Step 5).
+
+## ⛔ Design changes need the user's approval
+
+There is **no standing approval** in this area (School at a Glance has one; it covers that
+area only). When the research shows the school needs something the design does not have (a
+new card, a different layout for a card, a route map, a fare calculator, a per-division
+carpool timetable, a new stat pattern), do not build it and do not squeeze the data into a
+card that does not fit. Step 7 holds the procedure. **Keep the bar high:** propose a change
+only when the data clearly does not fit, never for a difference the adapting rules cover.
+One strong proposal is better than five marginal ones.
+
+## Hard constraints
+
+- **This skill writes no app code.** Its outputs are research records under
+  `source-material/transportation/`, a design proposal page when Step 7 needs one, and a
+  `/plan` handoff. `/implement` ingests, builds, verifies in a browser and re-captures the
+  design project.
+- **Official school sources only.** The school's own domain, and documents its own site
+  links as its own (a route PDF, a fee schedule, a handbook, a registration form, a Google
+  Doc). A third-party bus provider's page counts only when the school's own site links to
+  it; say so in the record. Public pages only: **never sign in, never go around a login or
+  a paywall.** A parent-portal page counts only when it opens without signing in.
+- **Local press is a LEAD, never evidence.** It may point to a page worth reading. It is
+  recorded as a lead, marked as not from the school, and nothing from it is printed. A gap
+  press seems to fill stays NOT STATED with its question. Niche, Private School Review,
+  forums and search snippets are never evidence either.
+- **Live pages only.** A Wayback copy or a prior-year route sheet is a LEAD.
+- **Copy every figure char-for-char,** with its page: every time, fare, date and count.
+  Never round, total, annualize or convert a fare. Write the clock as the design does
+  (`7:20 am`, `5:15 pm`) with the school's own digits.
+- **No comparisons with other schools,** in a card or in a question.
+- **No student is named,** anywhere: research records, the plan, a commit, a reply. Look at
+  every route map and photo for a readable name before saving it. **No bus driver's name or
+  phone number** is carried either, though route sheets often print both. A staff contact is
+  named only in a work role (a transportation coordinator) with the school's published work
+  contact.
+- **Do not let a figure drift from another area that states it.** Bus fares, bus times and
+  carpool times already sit in other cards for some schools (a Financial Aid hidden-cost
+  line, After School, Summer Programs, School at a Glance). Before drafting, grep the
+  school's other data files for `bus`, `shuttle` and `carpool`. This area is the home of
+  those facts; a restated figure must match char-for-char, and the plan registers each one
+  in `scripts/data_dependents.json`. A conflict found there is reconciled against the live
+  page and reported.
+- **The design page's wording is a draft, not a source.** Every fact a card prints traces
+  to this run's research record, never to the mock.
+- **Research bookkeeping is dev-only.** What a search returned, what could not be opened,
+  how a count was made: `verify` notes, never parent-facing text.
+- **Plain language, American spelling.** The no-trip-prices rule does not apply here: a bus
+  fare is a published fee, not a trip cost.
+
+## Step 0 — which school, and which mode
+
+1. **Resolve the school from the argument.** Match it against `src/data/schools.json` by
+   slug or name. **No argument, no match or more than one match: ask which school before
+   doing anything else.** A school that is not in the app is `/add-school`'s job; say so and
+   stop.
+2. **Confirm the school by name and city** on its own pages. Same-name schools exist in
+   other states.
+3. **Pick the mode from the repo, never from memory:**
+   - **First-school mode** when `src/data/transportation.ts` does not exist. The area is not
+     built. The plan this run hands off builds the area once (Part A) and adds this school
+     (Part B), kept as separately labelled steps. The first school is **Charlotte Country
+     Day** (user, 2026-12-23), so the built page can be compared with the design side by
+     side. If the user names another school while the area is unbuilt, say so and ask.
+   - **Next-school mode** once it exists. Read its live contract in Step 1.
+4. If the school already holds the area, ask whether this is a refresh. If
+   `.claude/plans/INDEX.md` already has a plan for it, say so.
+5. Tell the developer to turn on the Claude in Chrome extension, and confirm it is connected.
+
+## Step 1 — read the design page and the live contract
+
+Every run, before any research:
+
+- `list_files` on the design project, then `read_file` on
+  `project/Transportation & Carpool Section.dc.html`, so the run builds from the current
+  approved design. Read any `… - Proposal - <School>.dc.html` page beside it and note its
+  status. **If the artifact tools cannot list or read the project, stop and ask the user to
+  reconnect the Claude artifacts connector.** Never work from this file's summary instead.
+- In next-school mode: `src/data/transportation.ts` (registry, types, icon vocabulary),
+  `src/data/transportation/README.md`, **every shipped school's data file** (card and cell
+  counts, for Step 5), the area's chrome keys in `src/locales/en.json`, and the area's
+  section of `.claude/docs/DATA-SCHEMA.md`, including the data points each school carries.
+  A data point another school carries is a prompt to look for it here.
+
+Never list cards, fields or keys from memory.
+
+## Step 2 — read the school's site
+
+**Use Claude in Chrome**, in the main thread. Nine of thirteen roster sites answer a
+scripted fetch with a Cloudflare challenge. Open a new tab and close it at the end.
+
+- Read **`textContent`**, not `innerText`: accordions, tabs and pop-up tiles hide their text.
+- Strip URLs and `?=&` from what a script returns; keep each batch to one or two pages.
+- `charlottecatholic.org` has opened in Chrome since 2026-12-17, while a scripted fetch
+  still gets a 403. If the extension refuses it, read its own PDFs by fetch.
+- A route sheet is often a PDF, an image or an embedded Google Sheet. Open it at its own
+  URL and read every row; never transcribe a timetable from a thumbnail.
+
+**Start with the school's own site and follow it wherever transportation lives:**
+
+1. transportation and bus pages (often under Admissions, Student Life or a parent menu);
+2. parent-portal pages that are public;
+3. family and student handbooks, by division;
+4. fee schedules and the tuition page's "other fees";
+5. bus registration forms and contracts;
+6. route PDFs and campus maps;
+7. parking and student-driver policies;
+8. carpool instructions and arrival / dismissal pages, by division;
+9. before- and after-care hand-off (where a late bus meets extended day);
+10. a third-party bus provider the school's site links to;
+11. **then** local press, only to find leads, marked as not from the school.
+
+**The checklist: start here, never stop here.** The pull is expected to go beyond the
+design. Keep everything relevant, with its source, including things no card shows yet.
+
+| Theme | Look for |
+|---|---|
+| Bus service | whether there is one; who runs it; how many routes; which neighborhoods, towns or counties; which grades may ride; which campuses |
+| Routes and stops | every route, every stop and its time, morning and afternoon; how to read the times; early-release and half-day schedules |
+| Fares | round trip and one way per zone, and the school year; a second child; a seasonal or per-ride pass; when and how it is billed; refunds; whether financial aid applies |
+| Shuttles | between campuses or to a satellite lot; times; fare; seat limits |
+| Late and activity buses | times, stops, who may ride, any extra fee; buses for athletics or after-school programs |
+| Signing up | when registration opens, the deadline and what happens after it, waitlists and seat caps, when passes arrive, how to change or cancel |
+| Service notices | how delays and cancellations are announced; weather rules; rider conduct rules |
+| Carpool | drop-off and pickup windows by division; carpool tags or numbers; where each division loads; walk-up rules; late pickup |
+| Parking and driving | which grades may drive, permits and fees, lots, rules; visitor parking |
+| Other ways in | walking and biking rules, public transit the school names, a carpool-matching tool or family directory |
+| Contacts | the transportation office or coordinator, in a work role |
+
+When a theme is not found, write what was looked at. "Not found in this read" is not "not
+published": before recording NOT STATED, check the transportation page, the handbooks, the
+fee schedule and every division's arrival page.
+
+**Save the raw material beside the record** in
+`source-material/transportation/<slug>/`: route PDFs, fee schedules, registration forms and
+images of route maps. `.gitignore` keeps everything there except `.md` files out of the
+repo, so these stay on this machine as a re-verification aid. (School at a Glance keeps no
+raw files; a timetable is easier to re-check against its PDF.) The committed record is the
+`.md` in Step 3. Look at each image for a readable
+student name first.
+
+## Step 3 — the research record
+
+Write `source-material/transportation/<slug>/<School> - Transportation & Carpool - Official Site Research.md`:
+
+- a provenance header (who, when, how: "read in Claude in Chrome on <date>");
+- **a sources table**: every page and file read, its URL, the date read, and the local
+  filename when a raw copy was saved;
+- per theme, every fact as a quote copied char-for-char, with its page URL;
+- **"Stated two ways"**: every fact the school prints differently on two of its pages, with
+  both quotes and URLs. Each one a parent would care about becomes an Ask the School
+  question;
+- **"Not found"** per theme, with the pages checked;
+- **"Held, no card yet"**: everything relevant that no card in the design shows, with its
+  source. This is where data beyond the design is kept (user-approved plan, 2026-12-23):
+  the record is committed and ingested, while anything in `src/data` ships in the public
+  bundle and is translated nine times, so unrendered data does not go there;
+- **"Compare values"**: the four values in the form below;
+- **LEADs** (press, prior-year sheets, snippets), marked not to be printed;
+- internal notes under `## Method`.
+
+**The four Compare values** are captured for every school this skill runs on, in a
+comparable form. The Compare page section is **not** built in this work; the values wait in
+the record and in the school's data file (a typed, unrendered `compare` block).
+
+| Value | Form |
+|---|---|
+| Bus service | `yes` / `no` (only when the school says so) / `not stated`, with a short detail ("12 routes") |
+| Round-trip fare, first child | the lowest and, if zones differ, the highest full-year round-trip figure as printed, each with its zone, plus the school year. A school that prices another way (per ride, per month, one way only) is recorded as published with its basis, never annualized |
+| Activity or late bus | the departure time as printed, or `none` (only when the school says so), or `not stated` |
+| Registration deadline | the date as printed with its school year, or `rolling` (only when the school says so), or `not stated` |
+
+**A school that gets no section still gets its four values.** Its record goes in
+`source-material/transportation/_compare/<School> - Transportation & Carpool - Compare Values.md`,
+never in a `<slug>/` folder: a topic folder for a school makes the section render (the
+Admissions `_compare/` precedent).
+
+If a gap is worth one more look, do one targeted pass and record it as
+`### Second pass <date>` under `## Method`.
+
+## Step 4 — re-verify what the cards would print
+
+Re-open each page behind a printed fact and confirm it still reads the same: every route
+time, every fare and its school year, every date, every count, every quote. Check that each
+stat tile's figure equals the card figure it restates, char-for-char. Record it under
+`## Method` as `### Re-verification <date> (/transportation-and-carpool)`. If a value moved,
+the live page wins and the record says what changed.
+
+## Step 5 — score the coverage: the go / no-go
+
+Map the verified facts onto the cards. Print this table, **always with counts**:
+
+| Card | What this school can fill (verified only) | Status |
+|---|---|---|
+| Tile row | tiles: n of 4, and which facts | — |
+| Bus Routes & Stops | routes: n; stops with a time: n | at standard / thin / omitted |
+| What the Bus Costs | fares: n; not stated: m | … |
+| Shuttle & Late Bus | entries: n | … |
+| Signing Up | dated entries: n; other entries: n | … |
+| Carpool, Parking & Driving | cells with a published fact: n; not stated: m | … |
+| Ask the School | questions: n (gaps: a; contradictions: b; other: c) | … |
+
+**A card whose cells would all be NOT STATED is omitted**, never shipped as a row of chips.
+Its gaps still become Ask the School questions when a sibling card remains.
+
+**GO** when all of these hold:
+
+1. at least one live page of the school's own says how students get to school (a "we do not
+   run buses" statement counts: the absence is the finding);
+2. at least **two of the five** content cards (Ask the School excluded) hold a published
+   fact;
+3. at least **four published facts** in all, so the tile row can be filled from real figures;
+4. **next-school mode only:** the school fills at least **60% of the thinnest shipped
+   school's content-card count**, rounded up. Count it from the data files every run; never
+   carry a number forward.
+
+**NO-GO** otherwise. Say which test failed, with counts. **Before a NO-GO, offer one deeper
+pass** (every handbook, the fee schedule, every division's arrival page). A deep pass that
+confirms the gaps is a useful result. On a confirmed NO-GO, write the `_compare/` record,
+report, and stop: no section, no plan. Never soften a no-go.
+
+## Step 6 — report, and ask only what is the user's to decide (one round)
+
+The report has the same parts as School at a Glance's (the GO / NO-GO with the coverage
+table, and what was adapted without asking), plus three this area adds:
+
+- **Found, with no place in the design:** each item in "Held, no card yet", with its source.
+- **Marked NOT STATED:** each gap, what was looked for, and its Ask the School question.
+- **Design change proposals:** each one from Step 7, with its page link, or "none".
+
+Then ask, in one round: whether to proceed; and anything only the user can decide (a fact
+stated two ways where it is unclear which page is the specific one). Do not ask about
+anything the adapting rules cover.
+
+## Step 7 — a design change proposal (only when the data clearly does not fit)
+
+1. Everything that fits the approved design still goes to `/plan` in Step 8.
+2. The extra data stays in the record's "Held, no card yet" section.
+3. Write the proposal: what was found, why the current design cannot show it well, what is
+   proposed, which other schools it would likely apply to, and the exact data it would
+   display, with sources.
+4. **Put it in the design project, on a page of its own beside the approved page.** The
+   approved page is replaced by a capture of the built app after every build
+   (`design:capture`), which would erase a block added to it, so the proposal goes on a
+   sibling page, as School at a Glance's variants do:
+   - `list_files` on the design project; read the type's `SKILL.md` once per session and
+     `project/Transportation & Carpool Section.dc.html`;
+   - copy the approved section unchanged, and under it add the proposed element in a block
+     clearly labelled **"PROPOSAL for <School> — not approved, not built"**, drawn with the
+     app's own classes and this school's own figures;
+   - publish it as
+     `project/Transportation & Carpool Section - Proposal - <School>.dc.html` with
+     `publish_files` (mode `patch`), add it to `project/compat.json` → `pages` by inserting
+     one entry into the raw file (keep `report` exactly as read), then `read_file` and
+     `npm run design:verify` both files. See `.claude/docs/design-sync.md`.
+   - If the project cannot be written from here, say so, and give the user a ready-to-paste
+     brief to take to the design project themselves.
+5. **Stop and wait on the proposed change.** Give the user the page's `#page-` link. Build
+   it only after the user approves, in its own `/plan`, **from the approved design page,
+   never from the proposal text.**
+
+## Step 8 — hand off to `/plan`
+
+Invoke the `plan` skill with a brief carrying everything a fresh window needs:
+
+- the slug, the mode, the research record and its re-verification date;
+- the coverage table and the GO verdict with its counts;
+- the drafted wording: the two-sentence lead, the four tiles, and every card's teaser and
+  body, each figure with its page; the questions for Ask the School in order;
+- every adaptation made without asking;
+- the four Compare values;
+- the restated figures found in the school's other cards, each to be registered in
+  `scripts/data_dependents.json`;
+- the dev-only `verify` notes, the LEADs marked not to be printed, and the "Held, no card
+  yet" list marked not to be rendered;
+- the design page and its version, and any proposal page with its status. A proposal that
+  is not approved is named in the brief as **awaiting approval: do not build**;
+- the user's decisions from Step 6, quoted with their date;
+- the hard constraints above.
+
+**Every plan is two-phase** (English first, then every locale in `PROSE_TRANSLATED`), keeps
+`DATA-SCHEMA.md` current through `npm run schema` and `check:schema`, adds the school's
+`area` entry to `src/data/newContent.ts` dated to the merge day in UTC, and ends by
+re-capturing the design project's *Transportation & Carpool Section* page and *Home* (whose
+area counts move). `/implement`'s closing report repeats the three extra report parts from
+Step 6.
+
+**Verification every plan carries:**
+
+- every figure on the page traces to the research record; times and fares match the source
+  char-for-char; every fare states its school year;
+- every source link resolves, opened in Chrome;
+- the stat tiles agree with the cards; every NOT STATED cell has its question;
+- restated figures match the other areas that print them;
+- `npx tsc -b`, `npm run build`, the plain-language check, a name check;
+- real Chrome at 1280 light, 1280 dark and 390 with every card open;
+- `audit:mobile`, `audit:daterender`, `audit:moneyrender`, `audit:rtlpunct` at their default
+  scope (a first build changes render code, so they widen by themselves), and
+  `audit:cardlink` for the new card links;
+- the built page read against the design page, card by card.
+
+**Next-school plans** add the school's data file and register it, ingest the record, and
+add no component or CSS unless an approved proposal drew a new shape.
+
+**The first-build plan (Part A, once) must also cover the list below.** Keep Part A and
+Part B as separately labelled steps in the one plan.
+
+- **The area:** topic slug `transportation` (the design's `topic-transportation`; permanent
+  once shipped), display name "Transportation & Carpool", so card links read
+  `#transportation-and-carpool/<card name>`. In `TOPIC_ORDER` (`src/lib/metrics.ts`)
+  **directly after `after-school`**. A catch-all `RULES['transportation']` entry, so the
+  ingested record never slugifies into an orphan prose card.
+- **Data:** `src/data/transportation.ts` (types, the six-card registry with `routes` and
+  `ask` wide, the overlay loader), `src/data/transportation/<slug>.ts`, and a README with
+  the data rules. Every card's cells, entries, groups, routes and questions are **lists in
+  the school's file**, so a school can carry more or fewer with no component change.
+  Group names, codes and cell titles are data. **A route's stops are an ordered list of
+  stop and time**, and the component draws the arrows, so the order cannot reverse in fa
+  and ar. **A NOT STATED cell's type requires its question.** The typed `compare` block is
+  unrendered and pinned out of the prose extractor.
+- **Component:** `src/components/Transportation.tsx`, on the existing `ls-*` classes and
+  `sg-fig` / `sg-year`; no parallel classes, and never an `ad-` prefix. The section glyph
+  (the bus) and each cell icon are copied path for path from the design file.
+- **Wiring, as other research areas:** the header chip and side contents entry, the
+  school's research-area count and the meta description (`check:seo`, ≤160 characters),
+  deep links to each card (`scripts/card_link_names.json`, `check:cardlink`), light and
+  dark, phone width, every supported language including RTL, and the NEW-flag entry.
+- **Chrome strings** in `en.json` in Phase 1 and the other nine catalogs in Phase 2: the
+  topic name, the six card titles, the NOT STATED chip and legend, the as-of line.
+- **i18n:** the topic in `scripts/i18n_topics.mjs`; `verify[]` and `compare` pinned false in
+  `PATH_OVERRIDES`; date-bearing `value` and chip fields promoted so dates translate
+  (`check:dates`, `audit:daterender`); stop names kept as proper nouns.
+- **Compare and the floor:** off Compare through `COMPARE_DEFERRED_TOPICS` until its rows
+  get their own plan (which first draws *Compare Schools - Transportation & Carpool*); out
+  of the `/add-school` area floor through `FLOOR_EXCLUDED_AREAS`, because a school may
+  publish nothing on getting to school (user-approved plan, 2026-12-23).
+- **Generated and registered files:** `scripts/gen_data_schema.mjs` (the area in the grid
+  and card tables, each card's data points per school, the K–8 shape), a `transportation`
+  entry in `scripts/data_dependents.json`, the section map in `scripts/design_capture.mjs`,
+  `scripts/audit_scope.mjs`, and the `ingest-source-material` rules.
+- **A build check worth adding:** each tile figure and each `compare` value appears on one
+  of the school's cards char-for-char.
+- **This skill and its index entries, in the same PR:** switch Step 0 to next-school mode
+  with the shipped contract's paths, record what the first build settled (as School at a
+  Glance's *Layout and order* section does), and update `.claude/SKILLS.md`, the Skills
+  Guide artifact and `CLAUDE.md`.
+
+`/plan` asks for the plan name and ends with the `/implement <name>` handoff. **Do not
+commit** the research records; `/implement` commits them on its branch.
+
+## Step 9 — `/implement`
+
+The normal flow, with its adversarial review at the end of Phase 1 and its stop for the
+user's English review. **Never deploy** unless the user asks at that moment.
+
+## What differs from School at a Glance
+
+| | School at a Glance | Here |
+|---|---|---|
+| Section lead | removed (user, 2026-12-15) | kept: the design has one |
+| Ask the School | removed (user, 2026-12-15) | kept: every gap and contradiction feeds it |
+| Stated two ways | the most current page wins; a `verify` note | a question in Ask the School; never resolved by us |
+| New cards and shapes | standing approval, drawn first | **approval per proposal**, on a proposal page |
+| Second source | the school's Form 990, for finances | none |
+| Press | never evidence | a LEAD only, same result |
+| Raw files | none kept | route PDFs and maps saved locally beside the record |
+| `/add-school` floor | counted | not counted |
+
+## Deliberately cannot
+
+- Edit `src/**`, a locale catalog or any generated file.
+- Work from this file's summary of the design when the design page cannot be read.
+- Sign in, or go around a login or a paywall.
+- Use press, a third-party page, a search snippet or an archived page as evidence.
+- Print a fact the research record marks LEAD, held or not found.
+- Fill a gap from another school, guess, or leave a NOT STATED cell out.
+- Resolve a contradiction between the school's own pages.
+- Name a student or a bus driver.
+- Compare the school with another school on its own page.
+- Build a card, layout or stat pattern the design does not have without the user's approval.
+- Add a section for a school that publishes nothing on getting to school.
+- Build the Compare rows.

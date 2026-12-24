@@ -439,6 +439,32 @@ card by card, so the next school can see what the others hold.
 See [`.claude/skills/school-at-a-glance/SKILL.md`](.claude/skills/school-at-a-glance/SKILL.md)
 and [`src/data/schoolGlance/README.md`](src/data/schoolGlance/README.md).
 
+### Transportation & Carpool research area — `/transportation-and-carpool`
+
+**Transportation & Carpool** (slug `transportation`) is a planned research area on how
+students get to a school: bus routes and stops, what the bus costs, shuttles and the late
+bus, signing up, and carpool, parking and student driving, then Ask the School. It was idea
+#3 from `/research-area-ideas` on 2026-12-14, named by the user that day, and its design is
+the design project page *Transportation & Carpool Section*, drawn from Charlotte Country Day
+and approved on 2026-12-23. **It is not built yet.** `/transportation-and-carpool <school>`
+is modeled on `/school-at-a-glance`: it reads the design page every run, researches the
+school's own site in Claude in Chrome, scores a go / no-go and hands off to `/plan`. Its
+first run, on **Charlotte Country Day**, also plans the one-time build of the area, which
+will sit **directly after After School**, off Compare and out of the `/add-school` area
+floor (a school may publish nothing on getting to school).
+
+Five rules travel with the area. **The design's figures are examples, never data.** **A gap
+is a NOT STATED cell and also a question in Ask the School**, and so is a contradiction
+between the school's own pages, which we never resolve. **There is no standing approval**: a
+card, layout or stat pattern the design lacks is a proposal page in the design project, and
+it waits for the user. **Official live pages only**: press is a lead, the skill never signs
+in, and no student or bus driver is named. **Four Compare values are captured per school**
+(bus service, round-trip fare for a first child, activity or late bus, registration
+deadline) and held unrendered until the Compare rows get their own plan. Data beyond the
+design stays in the research record, never unrendered in `src/data`.
+
+See [`.claude/skills/transportation-and-carpool/SKILL.md`](.claude/skills/transportation-and-carpool/SKILL.md).
+
 ### Summer Schedule Builder card — `/summer-schedule-builder`
 
 **The Summer Schedule Builder** is the third Summer Programs card (plan `schedulebuilder`,
