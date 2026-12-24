@@ -485,3 +485,15 @@ Phase 1 built 2026-12-24 on `feat/transportcannon`. What differs from the steps 
 - #5 minor: `SKILL.md` gave the old gap-question order in one place. **Fixed**.
 - #6 minor: `DATA-SCHEMA.md` printed the raw `notStated` in the Compare values table. **Fixed** in the
   generator.
+
+**Pass 2** (reviewed the pass-1 fixes, `4cd1d803..02c1421d`): 5 found, 5 confirmed, 0 rejected,
+4 fixed on the user's pick, 0 declined; the fifth is a step already owed.
+
+- #1 should-fix: the pass-1 question said "paid after-school care", which the handbook does not say.
+  **Fixed**: it asks whether there is a charge.
+- #2 minor: `cannon.ts`'s header comment said last year's handbooks are kept out. **Fixed**: it names
+  the 3:15 rule as the exception.
+- #3 minor: the plan index still counted 14 questions. **Fixed**: 15.
+- #4 minor: the 3:15 rule was not in `data_dependents.json`. **Fixed**, both ways.
+- #5 minor: the design project's Cannon page predates the fixes. Re-captured after the last pass
+  (Step 14).

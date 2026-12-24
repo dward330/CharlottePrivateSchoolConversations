@@ -20,7 +20,9 @@
 // Kept out on purpose: the bus driver the Transportation page names, phone
 // numbers, the bus and driving rules for visiting international students, driving
 // directions, the drivers' license line, last year's fares and bus email address,
-// and last year's handbooks.
+// and last year's handbooks. The one exception is the 2025–26 Middle School
+// handbook's 3:15 rule, which Ask the School names with its year and asks about
+// (user, 2026-12-24).
 //
 // The bus fares are also printed by Financial Aid & Tuition
 // (src/data/financialAidReports.ts), the route count by School at a Glance, and
@@ -345,7 +347,7 @@ export const cannon: TransportationProgram = {
       'Where do buses unload in the morning now that construction is finished? Has the car line changed too?',
       'How early can students be dropped off? The School Hours page says 7:30 am, and the drop-off map says 7:00 am.',
       'What time does the day start? The FAQ says 8:05 am. The School Hours page says 8:00 am for Lower and Middle School and 8:10 am for Upper School.',
-      'The 2025–26 Middle School handbook says staff supervise students until 3:15 pm, then send them to paid after-school care. Is that still the rule, and is it the same in every division?',
+      'The 2025–26 Middle School handbook says students are supervised until 3:15 pm, then sent to After School Care. Is that still the rule, is there a charge, and is it the same in every division?',
       'Who runs the bus program this year? The Transportation page lists no contact.',
       'How do families find out that a bus is running late?',
     ],

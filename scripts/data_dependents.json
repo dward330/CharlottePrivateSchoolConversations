@@ -312,7 +312,7 @@
         { "file": "src/data/transportation/<slug>.ts", "field": "the lead, the four stat tiles, each card's headline and the unrendered compare block", "why": "They restate the cards' routes, fares, times and dates; check:transportation holds the tiles and compare to the cards, not the lead or the headlines (plan transportccd)" },
         { "file": "src/data/financialAidReports.ts", "field": "the hidden-costs bus line (for Country Day: $1,670–$1,785 round trip, $955–$1005 one way; campus shuttle $715 / $400, 2026–27; for Cannon: the hidden-costs bus line $1,990 and the 2026–27 bus tariff box, $1,990 / $1,890, $1,270 / $1,200, activity bus $290, drop-in $12.00 and $200)", "why": "Financial Aid & Tuition prints the same bus fares, so they must match char-for-char (plans transportccd, transportcannon)" },
         { "file": "src/data/schoolGlance/<slug>.ts", "field": "the Bus routes cell (for Cannon: 14 routes, nearly 40 hub stops)", "why": "The routes card and its tile print the same count (plan transportcannon)" },
-        { "file": "src/data/afterSchoolPrograms/<slug>.ts", "field": "the coverage rows' dismissal times, and the subhead, gap flag and checklist line on morning care (for Country Day: dismissals 1:15, 2:00, 2:50–3:05, 3:10 and 3:15; Supervised Morning Wait 7:15–7:45 a.m.; for Cannon: dismissal 3:00, early dismissal 11:45, arrival from 7:30 a.m.)", "why": "The Carpool card prints the same end-of-day times and the same morning care (plans transportccd, transportcannon)" },
+        { "file": "src/data/afterSchoolPrograms/<slug>.ts", "field": "the coverage rows' dismissal times, and the subhead, gap flag and checklist line on morning care (for Country Day: dismissals 1:15, 2:00, 2:50–3:05, 3:10 and 3:15; Supervised Morning Wait 7:15–7:45 a.m.; for Cannon: dismissal 3:00, early dismissal 11:45, arrival from 7:30 a.m., and the Middle School 3:15 rule in the facts, watch-outs and checklist, which Ask the School asks about)", "why": "The Carpool card prints the same end-of-day times and the same morning care (plans transportccd, transportcannon)" },
         { "file": "src/data/overlays/transportation.<lang>.json", "field": "changed units", "why": "translation (Phase 2): re-splice by stamp" }
       ],
       "commands": [
@@ -327,7 +327,7 @@
       ],
       "auto": [],
       "review": [
-        { "file": "src/data/transportation/<slug>.ts", "field": "the Carpool, Parking & Driving cells for pickup times and morning care (for Country Day: dismissals 1:15, 2:00, 2:50, 3:05, 3:10 and 3:15 pm; Supervised Morning Wait 7:15–7:45 am; for Cannon: 3:00 pm, 11:45 am and 7:30 am)", "why": "The Carpool card prints the same end-of-day times and the same morning care as the coverage rows, so they must match (plans transportccd, transportcannon)" }
+        { "file": "src/data/transportation/<slug>.ts", "field": "the Carpool, Parking & Driving cells for pickup times and morning care (for Country Day: dismissals 1:15, 2:00, 2:50, 3:05, 3:10 and 3:15 pm; Supervised Morning Wait 7:15–7:45 am; for Cannon: 3:00 pm, 11:45 am and 7:30 am, and the Ask the School question on the Middle School 3:15 rule)", "why": "The Carpool card prints the same end-of-day times and the same morning care as the coverage rows, so they must match (plans transportccd, transportcannon)" }
       ],
       "commands": [
         "npm run check:consistency -- --report"
