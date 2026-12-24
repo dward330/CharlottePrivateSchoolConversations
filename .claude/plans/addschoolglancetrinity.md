@@ -1,11 +1,11 @@
 ---
 name: addschoolglancetrinity
 title: Add Trinity Episcopal School to School at a Glance (four tiles, five cards), the area's second K–8 school and its last roster school, English first
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-23
 branch: feat/addschoolglancetrinity
-prs: []
+prs: [635]
 ---
 
 # Add Trinity Episcopal School to School at a Glance
