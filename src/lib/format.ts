@@ -22,8 +22,10 @@ const PDI = '⁩'
  * Read off the live <html dir>, which syncHtml() maintains, rather than from a
  * list of locale codes — the same "ask, don't hardcode" rule currencyLeads()
  * follows. During SSR/tests there is no document, so LTR is the safe default.
+ * Exported for the one glyph a component draws itself: the arrow between a bus
+ * route's stops (Transportation.tsx).
  */
-function isRtl(): boolean {
+export function isRtl(): boolean {
   return typeof document !== 'undefined'
     && document.documentElement.getAttribute('dir') === 'rtl'
 }

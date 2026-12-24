@@ -274,6 +274,11 @@ const STRUCTURED = [
   // /add-school area floor (user, 2026-12-14). Its per-school files import
   // under Node (no glob), so §3 lists every data point each school carries.
   { topic: 'school-at-a-glance', file: 'schoolGlance.ts', reg: 'SCHOOL_GLANCE_CARDS', root: 'SchoolGlanceProgram', dir: 'schoolGlance' },
+  // Added 2026-12-23 (plan `transportccd`), Charlotte Country Day first, directly
+  // after After School. Off Compare (COMPARE_DEFERRED_TOPICS) until its rows get
+  // their own plan, and out of the /add-school area floor (FLOOR_EXCLUDED_AREAS).
+  // Its per-school files import under Node, so §3 lists each school's data points.
+  { topic: 'transportation', file: 'transportation.ts', reg: 'TRANSPORTATION_CARDS', root: 'TransportationProgram', dir: 'transportation' },
 ]
 
 for (const s of STRUCTURED) {
@@ -1184,6 +1189,117 @@ for (const s of STRUCTURED) {
       table(rows)
     }
   }
+  if (s.topic === 'transportation') {
+    // Standing rules from plan `transportccd` (2026-12-23, Charlotte Country Day
+    // first). The full wording is in src/data/transportation/README.md.
+    w('**How a child gets to school and home again**: bus routes and stops, the fare, the')
+    w('shuttle and late bus, signing up, carpool, parking and driving, then Ask the School. It')
+    w('sits directly after After School. It is **off Compare** (`COMPARE_DEFERRED_TOPICS`) until')
+    w('its rows get their own plan, and **out of the `/add-school` area floor**')
+    w('(`FLOOR_EXCLUDED_AREAS`): a school may publish nothing on getting to school. A school is')
+    w('added with `/transportation-and-carpool`.')
+    w()
+    w('**Only the school\'s own live pages, and documents those pages link to, are evidence.**')
+    w('Local press is a lead. Figures are copied char-for-char, and **a fare always states its')
+    w('school year**. Raw handbooks and route sheets go in')
+    w('`source-material/transportation/_raw/<slug>/`, never the school\'s own folder: the ingest')
+    w('reads every file there, and a handbook would ship in `src/content/`.')
+    w()
+    w('**A gap is also a question.** A `notStated` cell renders the dashed NOT STATED chip, and')
+    w('its type requires the `question` a parent would ask (`TransportGapCell`). Ask the School is')
+    w('composed by `askQuestions()` (`src/data/transportationAsk.ts`): the gap cells\' questions')
+    w('first, cost then carpool, then `ask.questions`. Never type a gap\'s question twice. The NOT')
+    w('STATED legend renders on every card that holds a gap.')
+    w()
+    w('**A contradiction between the school\'s own pages is a question, never ours to resolve.**')
+    w('When two pages give two figures and neither is clearly the specific one, no figure is')
+    w('printed: Country Day\'s bus billing dates (three versions) and the time of its morning')
+    w('shuttle from Bissell (two) are quoted in Ask the School only.')
+    w()
+    w('**A route\'s stops are an ordered `{ stop, time }` list.** The component draws the arrow')
+    w('between them, `→` or, right to left, `←`; an arrow is never typed. A stop name is a proper')
+    w('noun and is never translated. Its time is prose, so each locale writes its own am/pm and')
+    w('keeps the digits.')
+    w()
+    w('**Group names, route names, chips and cell titles are data**, in the school\'s own terms, so')
+    w('a school may carry more or fewer of each with no component change. **There is no standing')
+    w('approval** for anything else: a new card, layout, icon or stat pattern is a proposal page in')
+    w('the design project and waits for the user. A card with nothing to show is omitted, and so is')
+    w('a grid card whose cells would all be gaps.')
+    w()
+    w('**`compare` holds four values, typed and unrendered** (bus service, round-trip fare, late')
+    w('bus, registration deadline), waiting for the Compare rows. `npm run check:transportation`')
+    w('(in the build) holds them and the stat tiles to the cards, checks that every route\'s times')
+    w('rise in order, and fails on a gap with no question.')
+    w()
+    w('**No student and no bus driver is named**, no phone number is carried, and no school is')
+    w('compared with another. A staff contact appears only in a work role, with the published work')
+    w('email. Figures other areas also print are registered in `scripts/data_dependents.json` (for')
+    w('Country Day, the bus fares in Financial Aid & Tuition, and the dismissal times and morning')
+    w('care in After School).')
+    w()
+    // Every data point each school carries, read from the per-school files
+    // themselves, as for School at a Glance above. Its own reader, because the
+    // shapes differ: route groups, plain `entries`, `when` / `word` chips, and
+    // gap cells that carry a question.
+    const { askQuestions } = await import('../src/data/transportationAsk.ts')
+    const progs = []
+    for (const slug of s.schools) {
+      const mod = await import(url(`../src/data/${s.dir}/${slug}.ts`).href)
+      const prog = Object.values(mod).find((v) => v && typeof v === 'object' && !Array.isArray(v))
+      if (prog) progs.push([slug, prog])
+    }
+    const nameOf = (slug) => (schools.find((x) => x.slug === slug)?.name ?? slug).replace(/ School$/, '')
+    const section = (heading, fill) => {
+      const rows = new Map()
+      const add = (label, slug, mark) => {
+        if (!rows.has(label)) rows.set(label, new Map())
+        rows.get(label).set(slug, mark)
+      }
+      for (const [slug, prog] of progs) fill(prog, (label, mark) => add(label, slug, mark))
+      if (!rows.size) return
+      w(heading)
+      w()
+      w(`| Data point | ${progs.map(([sl]) => esc(nameOf(sl))).join(' | ')} |`)
+      w(`|---|${progs.map(() => ':-:').join('|')}|`)
+      for (const [label, by] of rows) w(`| ${esc(label)} | ${progs.map(([sl]) => esc(by.get(sl) ?? '—')).join(' | ')} |`)
+      w()
+    }
+    w('#### Data points per school')
+    w()
+    w('Read from each school\'s own file. A route group shows its routes and timed stops; a grid')
+    w('cell shows its figure, ✓ for a fact with no figure, or "not stated"; an entry shows its')
+    w('chip and title; — means the school does not carry that data point.')
+    w()
+    section('**Stat tiles**', (prog, add) => {
+      for (const st of prog.stats ?? []) add(st.label, st.value)
+    })
+    for (const c of s.cards) {
+      section(`**${esc(c.title)}** \`${c.key}\``, (prog, add) => {
+        const card = prog[c.key]
+        if (!card) return
+        for (const g of card.groups ?? [])
+          add(g.name, `${g.rows.length} routes, ${g.rows.reduce((n, r) => n + r.stops.length, 0)} stops`)
+        for (const cell of card.cells ?? [])
+          add(cell.title, cell.status === 'notStated' ? 'not stated' : (cell.value ?? '✓'))
+        for (const e of card.entries ?? []) add(`${e.chip.when ?? e.chip.word} · ${e.title}`, '✓')
+        if (card.note) add('*Note paragraph*', '✓')
+        if (card.questions) {
+          const all = askQuestions(prog).length
+          add('Questions', `${all} (${all - card.questions.length} from gaps)`)
+        }
+      })
+    }
+    section('**Compare values** `compare` (unrendered)', (prog, add) => {
+      const { busService, roundTripFare: f, lateBus, deadline } = prog.compare
+      add('Bus service', busService.status === 'yes' ? `yes, ${busService.routes} routes` : busService.status)
+      add('Round-trip fare, first child', f.status === 'year'
+        ? `${f.low.amount}${f.high ? ` to ${f.high.amount}` : ''}, ${f.schoolYear}`
+        : f.status === 'other' ? f.basis : f.status)
+      add('Activity or late bus', lateBus.status === 'time' ? `${lateBus.time}, ${lateBus.from}` : lateBus.status)
+      add('Registration deadline', deadline.status === 'date' ? `${deadline.date}, ${deadline.schoolYear}` : deadline.status)
+    })
+  }
   const missing = schools.map((x) => x.slug).filter((x) => !s.schools.includes(x))
   w(`**Schools with data:** ${s.schools.length}/${schools.length}` +
     (missing.length ? ` — absent: ${missing.map((m) => `\`${m}\``).join(', ')}` : ''))
@@ -1581,7 +1697,8 @@ w()
   w('**The flag is `hasHighSchool: false`** in `src/data/brands.ts`. It drives the')
   w('Compare exclusion (`comparableSchools` in `src/lib/manifest.ts`) and, through it,')
   w('the Compare topic list (`comparableTopics`, same file; it also drops the editorially')
-  w('deferred `COMPARE_DEFERRED_TOPICS`, today Read Reviews and School at a Glance) — and nothing else')
+  w('deferred `COMPARE_DEFERRED_TOPICS`, today Read Reviews, School at a Glance and')
+  w('Transportation & Carpool) — and nothing else')
   w('automatically. Every rule below is a research and authoring decision.')
   w()
   w('**One widening:** on a topic in `COMPARE_K8_TOPICS` (Faith & Spiritual Life, plan')
@@ -1617,6 +1734,10 @@ w()
   w('history do not depend on the grades it serves, so the area counts toward a K-8 school\'s')
   w('area floor like any other.')
   w()
+  w('**Any school, K-8 included, can hold Transportation & Carpool** (plan `transportccd`,')
+  w('2026-12-23), but the floor does not count it: a school may publish nothing on getting to')
+  w('school. Its own skill, `/transportation-and-carpool`, adds it later, never `/add-school`.')
+  w()
   w('### What changes, and why')
   w()
   // Card counts come from the live registries, so a renamed or added card
@@ -1628,7 +1749,7 @@ w()
   w('|---|---|---|')
   w(`| Research areas | up to ${topics.length - 1} of ${topics.length}, or ${topics.length - 2} for a school that is not faith-based (only a faith-based school holds Faith & Spiritual Life) | **up to ${topics.length - 1} of ${topics.length}, or ${topics.length - 2} if not faith-based** — the same ceiling, but College Support swaps for High School Placement |`)
   w('| Compare page | a column | **excluded**, with five exceptions — no button, no column and no `metricValues.ts` rows on every topic but Faith & Spiritual Life, Summer Programs, After School, Financial Aid & Tuition and Admissions (`COMPARE_K8_TOPICS`), where a K-8 school that holds the area is a column with its own button and cells (plans `faithcompare`, `k8compare`, `admissionscompare`) |')
-  w('| Compare topics | every area it researches | an area held **only** by K-8 schools (today High School Placement) gets **no Compare topic pill and no home "What you can compare" cell** — derived by `comparableTopics` in `src/lib/manifest.ts`, never a hardcoded slug. Read Reviews and School at a Glance are likewise off Compare for every school, but as an editorial deferral (`COMPARE_DEFERRED_TOPICS`; International Travel left the list when it joined Compare 2026-10-26, Faith & Spiritual Life on 2026-11-30, Learning Support on 2026-12-07), not a data absence. A K-8 school that holds Faith & Spiritual Life, Summer Programs, After School, Financial Aid & Tuition or Admissions **is** a column on that topic |')
+  w('| Compare topics | every area it researches | an area held **only** by K-8 schools (today High School Placement) gets **no Compare topic pill and no home "What you can compare" cell** — derived by `comparableTopics` in `src/lib/manifest.ts`, never a hardcoded slug. Read Reviews, School at a Glance and Transportation & Carpool are likewise off Compare for every school, but as an editorial deferral (`COMPARE_DEFERRED_TOPICS`; International Travel left the list when it joined Compare 2026-10-26, Faith & Spiritual Life on 2026-11-30, Learning Support on 2026-12-07), not a data absence. A K-8 school that holds Faith & Spiritual Life, Summer Programs, After School, Financial Aid & Tuition or Admissions **is** a column on that topic |')
   w(`| Sports cards | up to ${sportsAll} | **up to ${sportsAll - K8_SPORTS_DROPPED.length}** — the ${K8_SPORTS_DROPPED.length} college-bound ones do not apply |`)
   w(`| College Support | ${nCards('college-support')} cards | **none** |`)
   w(`| High School Placement | none | **up to ${nCards('high-school-placement')} cards** |`)

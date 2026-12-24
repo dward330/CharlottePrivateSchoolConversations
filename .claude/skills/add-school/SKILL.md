@@ -647,6 +647,9 @@ The brief must carry, explicitly:
 
   Whether the area counts toward the floor is whatever its first build decided; read
   `FLOOR_EXCLUDED_AREAS` in `scripts/coverage_floor.mjs`, never this line.
+- **Not Transportation & Carpool.** That area is added later by its own skill,
+  [`/transportation-and-carpool`](../transportation-and-carpool/SKILL.md), and is not counted
+  toward the area floor, so never score a candidate on it.
 
 Then make sure the plan `/plan` writes carries these, since they are the parts a fresh
 implementing window would otherwise get wrong:

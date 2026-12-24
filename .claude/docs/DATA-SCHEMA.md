@@ -7,7 +7,7 @@
 Every level and category of school data this app presents, derived from the code that
 defines it. This is the answer to "what do we hold on a school, and where does it live?"
 
-**13 schools × 15 research areas**, 627 ingested research documents.
+**13 schools × 16 research areas**, 628 ingested research documents.
 
 This file is **generated**. Adding a research area, a card, or a Compare row updates it
 on the next `npm run schema`; `npm run check:schema` fails the build if it has drifted,
@@ -69,6 +69,7 @@ exists yet and **the section does not render at all** for that school.
 | College Support | `college-support` | 12 | 4 | 3 | 13 | 11 | 13 | — | 9 | 13 | 2 | 3 | 13 | — |
 | High School Placement | `high-school-placement` | — | — | — | — | — | — | 3 | — | — | — | — | — | 3 |
 | After School | `after-school` | 5 | 1 | — | 6 | 6 | 6 | 1 | 4 | 5 | 1 | 1 | 7 | 1 |
+| Transportation & Carpool | `transportation` | — | — | — | — | 1 | — | — | — | — | — | — | — | — |
 | Summer Programs | `summer-programs` | 1 | 1 | 1 | 2 | 1 | 1 | 2 | 1 | — | 1 | 1 | 3 | 2 |
 | Financial Aid & Tuition | `financial-aid-tuition` | 2 | 1 | 1 | 1 | 2 | 2 | 4 | 2 | 2 | 1 | 1 | 3 | 4 |
 | Read Reviews | `read-reviews` | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
@@ -201,6 +202,12 @@ research dossier folds in behind a structured card.
 | `in-depth-report` | In-Depth Report | 7/13 | 3 |
 | `redesign-research` | After School Research Dossier (2026) | 7/13 | 3 |
 
+### Transportation & Carpool `transportation`
+
+| Card key | Label | Schools | Distinct subtopic phrasings |
+|---|---|--:|--:|
+| `redesign-research` | Transportation & Carpool Research (2026) | 1/13 | 1 |
+
 ### Summer Programs `summer-programs`
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
@@ -230,7 +237,7 @@ research dossier folds in behind a structured card.
 
 ## 3. Structured cards (typed layer)
 
-12 research areas render as **typed, interactive cards** rather than ingested prose.
+13 research areas render as **typed, interactive cards** rather than ingested prose.
 For these, the prose above folds onto one dossier key and the card registry below is what
 a parent actually sees. Each card is one optional field on the topic's root type: a school
 missing that field simply does not render the card.
@@ -1982,6 +1989,223 @@ its entry count; — means the school does not carry that data point.
 
 </details>
 
+### Transportation & Carpool `transportation`
+
+Root type `TransportationProgram` · registry `TRANSPORTATION_CARDS` · `src/data/transportation.ts` · per-school `src/data/transportation/<slug>.ts`
+
+| Card key | Title | Parent question / kicker |
+|---|---|---|
+| `routes` | Bus Routes & Stops | — |
+| `cost` | What the Bus Costs | — |
+| `late` | Shuttle & Late Bus | — |
+| `signup` | Signing Up | — |
+| `carpool` | Carpool, Parking & Driving | — |
+| `ask` | Ask the School | — |
+
+**How a child gets to school and home again**: bus routes and stops, the fare, the
+shuttle and late bus, signing up, carpool, parking and driving, then Ask the School. It
+sits directly after After School. It is **off Compare** (`COMPARE_DEFERRED_TOPICS`) until
+its rows get their own plan, and **out of the `/add-school` area floor**
+(`FLOOR_EXCLUDED_AREAS`): a school may publish nothing on getting to school. A school is
+added with `/transportation-and-carpool`.
+
+**Only the school's own live pages, and documents those pages link to, are evidence.**
+Local press is a lead. Figures are copied char-for-char, and **a fare always states its
+school year**. Raw handbooks and route sheets go in
+`source-material/transportation/_raw/<slug>/`, never the school's own folder: the ingest
+reads every file there, and a handbook would ship in `src/content/`.
+
+**A gap is also a question.** A `notStated` cell renders the dashed NOT STATED chip, and
+its type requires the `question` a parent would ask (`TransportGapCell`). Ask the School is
+composed by `askQuestions()` (`src/data/transportationAsk.ts`): the gap cells' questions
+first, cost then carpool, then `ask.questions`. Never type a gap's question twice. The NOT
+STATED legend renders on every card that holds a gap.
+
+**A contradiction between the school's own pages is a question, never ours to resolve.**
+When two pages give two figures and neither is clearly the specific one, no figure is
+printed: Country Day's bus billing dates (three versions) and the time of its morning
+shuttle from Bissell (two) are quoted in Ask the School only.
+
+**A route's stops are an ordered `{ stop, time }` list.** The component draws the arrow
+between them, `→` or, right to left, `←`; an arrow is never typed. A stop name is a proper
+noun and is never translated. Its time is prose, so each locale writes its own am/pm and
+keeps the digits.
+
+**Group names, route names, chips and cell titles are data**, in the school's own terms, so
+a school may carry more or fewer of each with no component change. **There is no standing
+approval** for anything else: a new card, layout, icon or stat pattern is a proposal page in
+the design project and waits for the user. A card with nothing to show is omitted, and so is
+a grid card whose cells would all be gaps.
+
+**`compare` holds four values, typed and unrendered** (bus service, round-trip fare, late
+bus, registration deadline), waiting for the Compare rows. `npm run check:transportation`
+(in the build) holds them and the stat tiles to the cards, checks that every route's times
+rise in order, and fails on a gap with no question.
+
+**No student and no bus driver is named**, no phone number is carried, and no school is
+compared with another. A staff contact appears only in a work role, with the published work
+email. Figures other areas also print are registered in `scripts/data_dependents.json` (for
+Country Day, the bus fares in Financial Aid & Tuition, and the dismissal times and morning
+care in After School).
+
+#### Data points per school
+
+Read from each school's own file. A route group shows its routes and timed stops; a grid
+cell shows its figure, ✓ for a fact with no figure, or "not stated"; an entry shows its
+chip and title; — means the school does not carry that data point.
+
+**Stat tiles**
+
+| Data point | Charlotte Country Day |
+|---|:-:|
+| bus routes on the schedule | 12 |
+| round trip from Myers Park/Cornwell | $1,670 |
+| late activity bus | 5:15 pm |
+| registration deadline | June 5 |
+
+**Bus Routes & Stops** `routes`
+
+| Data point | Charlotte Country Day |
+|---|:-:|
+| Morning routes | 6 routes, 19 stops |
+| Afternoon routes | 6 routes, 22 stops |
+| *Note paragraph* | ✓ |
+
+**What the Bus Costs** `cost`
+
+| Data point | Charlotte Country Day |
+|---|:-:|
+| Myers Park/Cornwell | $1,670 |
+| Charlotte Country Club | $1,785 |
+| Campus shuttle | $715 |
+| A second child | not stated |
+| *Note paragraph* | ✓ |
+
+**Shuttle & Late Bus** `late`
+
+| Data point | Charlotte Country Day |
+|---|:-:|
+| 7:20 am · Morning shuttles | ✓ |
+| 3:05 pm · Afternoon shuttles | ✓ |
+| 5:15 pm · Late activity bus | ✓ |
+| PASS · Who can ride the late bus to Cornwell | ✓ |
+| EXTENDED DAY · Middle School students in Extended Day | ✓ |
+
+**Signing Up** `signup`
+
+| Data point | Charlotte Country Day |
+|---|:-:|
+| May · Registration opens | ✓ |
+| June 5 · Deadline for 2026–27 | ✓ |
+| August · Passes arrive | ✓ |
+| SHUTTLE · The campus shuttle has room for everyone | ✓ |
+| DELAYS · If a bus runs late | ✓ |
+| CONTACT · Who to ask about the bus | ✓ |
+
+**Carpool, Parking & Driving** `carpool`
+
+| Data point | Charlotte Country Day |
+|---|:-:|
+| Lower School morning drop-off | 7:45–8:00 am |
+| Early drop-off | 7:15–7:45 am |
+| Afternoon pickup at Fairview Road | ✓ |
+| Afternoon pickup at Carmel Road | ✓ |
+| Carpools with more than one grade | ✓ |
+| If you are running late | ✓ |
+| Waiting for a Middle School sibling | 3:30 pm |
+| Middle School drop-off and pickup | ✓ |
+| Middle and Upper School carpool times | not stated |
+| Student drivers | $10 |
+| Lightning hold | ✓ |
+| Uber and Lyft | ✓ |
+
+**Ask the School** `ask`
+
+| Data point | Charlotte Country Day |
+|---|:-:|
+| Questions | 12 (2 from gaps) |
+
+**Compare values** `compare` (unrendered)
+
+| Data point | Charlotte Country Day |
+|---|:-:|
+| Bus service | yes, 12 routes |
+| Round-trip fare, first child | $1,670 to $1,785, 2026–27 |
+| Activity or late bus | 5:15 pm, Bissell Campus |
+| Registration deadline | June 5, 2026–27 |
+
+**Schools with data:** 1/13 — absent: `cannon`, `carmel-christian`, `charlotte-catholic`, `charlotte-christian`, `charlotte-latin`, `charlotte-prep`, `covenant-day`, `davidson-day`, `gaston-day`, `hickory-grove-christian`, `providence-day`, `trinity-episcopal`
+
+<details><summary>Types defined in <code>transportation.ts</code> (34)</summary>
+
+`TransportIcon` *(union)* — `pin` \| `arrow` \| `people` \| `car` \| `bolt` \| `parking` \| `clock`
+
+`TransportLead` — `strong`, `muted?`
+
+`TransportStat` — `value`, `label`, `note?`
+
+`TransportStop` — `stop`, `time`
+
+`TransportRoute` — `name`, `stops`
+
+`TransportRouteGroup` — `name`, `direction`, `rows`
+
+`TransportFactCell` — `icon`, `title`, `value?`, `text`, `status?`, `question?`
+
+`TransportGapCell` — `icon`, `title`, `value?`, `text`, `status`, `question`
+
+`TransportCell` *(one of)* — `TransportFactCell` \| `TransportGapCell`
+
+`TransportWhenChip` — `when`, `word?`
+
+`TransportWordChip` — `word`, `when?`
+
+`TransportChip` *(one of)* — `TransportWhenChip` \| `TransportWordChip`
+
+`TransportEntry` — `chip`, `title`, `text`
+
+`TransportRoutesCard` — `headline`, `groups`, `note?`, `sources`, `verify?`
+
+`TransportGridCard` — `headline`, `cells`, `note?`, `sources`, `verify?`
+
+`TransportEntriesCard` — `headline`, `entries`, `note?`, `sources`, `verify?`
+
+`TransportAskCard` — `headline`, `questions`, `asOf`, `verify?`
+
+`TransportBusYes` — `status`, `routes`
+
+`TransportBusOther` — `status`
+
+`TransportBusService` *(one of)* — `TransportBusYes` \| `TransportBusOther`
+
+`TransportFare` — `amount`, `zone`
+
+`TransportYearFare` — `status`, `low`, `high?`, `schoolYear`
+
+`TransportOtherFare` — `status`, `basis`
+
+`TransportFareNotStated` — `status`
+
+`TransportRoundTripFare` *(one of)* — `TransportYearFare` \| `TransportOtherFare` \| `TransportFareNotStated`
+
+`TransportLateBusTime` — `status`, `time`, `from`
+
+`TransportLateBusOther` — `status`
+
+`TransportLateBus` *(one of)* — `TransportLateBusTime` \| `TransportLateBusOther`
+
+`TransportDeadlineDate` — `status`, `date`, `schoolYear`
+
+`TransportDeadlineOther` — `status`
+
+`TransportDeadline` *(one of)* — `TransportDeadlineDate` \| `TransportDeadlineOther`
+
+`TransportCompare` — `busService`, `roundTripFare`, `lateBus`, `deadline`
+
+`TransportationProgram` — `colors`, `lead`, `stats`, `compare`, `routes?`, `cost?`, `late?`, `signup?`, `carpool?`, `ask?`
+
+</details>
+
 ## 4. Compare rows (quantitative layer)
 
 `VALUE_METRICS` powers both the Compare table and the stat tiles on a school page (a
@@ -2577,7 +2801,7 @@ date of the merge commit on `main` (day 1), and disappears in the visitor's brow
 from 00:00 UTC on day 31 with no redeploy. The pre-render and the design capture
 suppress every flag, so no static page or design file carries one.
 
-Entries today: 43. `npm run check:newcontent` (in the build) fails on a bad
+Entries today: 44. `npm run check:newcontent` (in the build) fails on a bad
 date, an unknown school, an area the school does not hold, a card key that is not
 that area's, a Compare cell that does not exist, or a duplicate; it lists expired
 entries as safe to delete and suggests school, area and Compare-cell entries for
@@ -2620,6 +2844,7 @@ additions that have none (never a card entry: add those by hand).
 | area | `gaston-day` | `school-at-a-glance` | — | 2026-12-23 |
 | area | `charlotte-prep` | `school-at-a-glance` | — | 2026-12-24 |
 | area | `trinity-episcopal` | `school-at-a-glance` | — | 2026-12-24 |
+| area | `charlotte-country-day` | `transportation` | — | 2026-12-24 |
 | area | `carmel-christian` | `admissions` | — | 2026-12-19 |
 | area | `cannon` | `admissions` | — | 2026-12-19 |
 | area | `gaston-day` | `admissions` | — | 2026-12-19 |
@@ -2685,7 +2910,8 @@ counted as gaps in its coverage.
 **The flag is `hasHighSchool: false`** in `src/data/brands.ts`. It drives the
 Compare exclusion (`comparableSchools` in `src/lib/manifest.ts`) and, through it,
 the Compare topic list (`comparableTopics`, same file; it also drops the editorially
-deferred `COMPARE_DEFERRED_TOPICS`, today Read Reviews and School at a Glance) — and nothing else
+deferred `COMPARE_DEFERRED_TOPICS`, today Read Reviews, School at a Glance and
+Transportation & Carpool) — and nothing else
 automatically. Every rule below is a research and authoring decision.
 
 **One widening:** on a topic in `COMPARE_K8_TOPICS` (Faith & Spiritual Life, plan
@@ -2719,13 +2945,17 @@ at grade 8", and its TK rows render "No TK" if it starts at kindergarten (`hasTk
 history do not depend on the grades it serves, so the area counts toward a K-8 school's
 area floor like any other.
 
+**Any school, K-8 included, can hold Transportation & Carpool** (plan `transportccd`,
+2026-12-23), but the floor does not count it: a school may publish nothing on getting to
+school. Its own skill, `/transportation-and-carpool`, adds it later, never `/add-school`.
+
 ### What changes, and why
 
 | Layer | K-12 school | K-8 school |
 |---|---|---|
-| Research areas | up to 14 of 15, or 13 for a school that is not faith-based (only a faith-based school holds Faith & Spiritual Life) | **up to 14 of 15, or 13 if not faith-based** — the same ceiling, but College Support swaps for High School Placement |
+| Research areas | up to 15 of 16, or 14 for a school that is not faith-based (only a faith-based school holds Faith & Spiritual Life) | **up to 15 of 16, or 14 if not faith-based** — the same ceiling, but College Support swaps for High School Placement |
 | Compare page | a column | **excluded**, with five exceptions — no button, no column and no `metricValues.ts` rows on every topic but Faith & Spiritual Life, Summer Programs, After School, Financial Aid & Tuition and Admissions (`COMPARE_K8_TOPICS`), where a K-8 school that holds the area is a column with its own button and cells (plans `faithcompare`, `k8compare`, `admissionscompare`) |
-| Compare topics | every area it researches | an area held **only** by K-8 schools (today High School Placement) gets **no Compare topic pill and no home "What you can compare" cell** — derived by `comparableTopics` in `src/lib/manifest.ts`, never a hardcoded slug. Read Reviews and School at a Glance are likewise off Compare for every school, but as an editorial deferral (`COMPARE_DEFERRED_TOPICS`; International Travel left the list when it joined Compare 2026-10-26, Faith & Spiritual Life on 2026-11-30, Learning Support on 2026-12-07), not a data absence. A K-8 school that holds Faith & Spiritual Life, Summer Programs, After School, Financial Aid & Tuition or Admissions **is** a column on that topic |
+| Compare topics | every area it researches | an area held **only** by K-8 schools (today High School Placement) gets **no Compare topic pill and no home "What you can compare" cell** — derived by `comparableTopics` in `src/lib/manifest.ts`, never a hardcoded slug. Read Reviews, School at a Glance and Transportation & Carpool are likewise off Compare for every school, but as an editorial deferral (`COMPARE_DEFERRED_TOPICS`; International Travel left the list when it joined Compare 2026-10-26, Faith & Spiritual Life on 2026-11-30, Learning Support on 2026-12-07), not a data absence. A K-8 school that holds Faith & Spiritual Life, Summer Programs, After School, Financial Aid & Tuition or Admissions **is** a column on that topic |
 | Sports cards | up to 8 | **up to 3** — the 5 college-bound ones do not apply |
 | College Support | 7 cards | **none** |
 | High School Placement | none | **up to 4 cards** |
@@ -2814,6 +3044,7 @@ sparser in the college-facing areas and no thinner anywhere else.
 | learning-support | — | 0/6 |
 | faith-spiritual-life | `chapel`, `classes`, `retreats`, `groups`, `beliefs`, `families`, `service`, `staff`, `parents`, `ask` | 10/11 |
 | school-at-a-glance | `size`, `faculty`, `governance`, `finances`, `history` | 5/5 |
+| transportation | — | 0/6 |
 
 Read from `trinity-episcopal`'s own data files, so it tracks the real page rather than a
 plan. An area at 0 is not necessarily a failure — College Support is 0 by design.

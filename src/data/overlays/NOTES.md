@@ -4385,3 +4385,35 @@ passes in both.
 `अश्वेत` for "Black or African American", the word its "of color" cells already use. "lifers" is
 rendered or glossed differently in each locale (es "(de toda la vida)", it “studenti a vita”, ar
 «أبناء المدرسة منذ البداية»), and no live page defines the term.
+
+## Transportation & Carpool (`transportccd`) — Phase 2, 2026-12-24
+
+New topic `transportation`, Charlotte Country Day only: 133 strings and 17 to 21 chrome keys per
+locale (plural forms differ), from a fresh extract, plus three re-worded After School strings (1,079 kept, 3 added, 3
+dropped per locale). The clock times, time ranges and route names were filled by rule from the
+English, so no digit was typed by hand. Everything else was written against each string's field path.
+
+**Kept as published in every locale:** the stops and campuses (Westminster, Cornwell Center, Little
+Church, Cannon Campus, Bissell Campus…), roads, buildings, Extended Day, JK, Business Office (with a
+gloss), Uber and Lyft. `Supervised Morning Wait` and `Late Wait Carpool` keep the name with a gloss.
+The form's own words “Registration Closed” stay English with a gloss, because that is what a parent
+sees on the form. The other school quotes are translated inside their quotation marks.
+
+**Times:** `7:20 am` is `7:20 a.m.` everywhere but ar, which writes `صباحًا` / `مساءً`, as After School
+does. **Route names:** `Route #1` keeps its `#`, except in fa and ar (`مسیر 1`, `الخط 1`): there a `#`
+between an Arabic-script word and a digit draws on the far side of the number.
+
+**"Carpool"** is the school's drop-off line, not only shared rides. es, it and ht keep the word; bn, te
+and hi write it in their own script; fr uses *covoiturage* for the names and *dépose / reprise* for
+the act; fa and ar say "by car" (`رفت‌وآمد با خودرو`, `التوصيل بالسيارات`).
+
+**Caught in the browser:** each stop was one bidi unit that opened on a Latin name, so it ran left to
+right and Arabic drew `صباحًا` ahead of the stop. `Transportation.tsx` now sets the unit right to left
+in fa and ar and isolates the time inside it. No mark is stored.
+
+**Checks:** `i18n:leaks` lists only fr `CONTACT`, the same word, a KEEP. `check:digits` 2 to review, both
+KEEPs: fr writes ninth graders as `9e` and third grade as `3e année`.
+
+**Soft spots for a native reviewer:** "late activity bus" (fr *bus tardif*, it *autobus tardivo*, hi
+*देर वाली बस*, te *ఆలస్యపు బస్సు*: it must read as "runs late in the day", not "is delayed"); "pass"
+(fr *abonnement* / *carte*, ht *kat bis*, ar *بطاقة*); "Lightning hold"; the fa and ar area names.

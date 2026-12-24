@@ -119,6 +119,8 @@ const LOADERS = {
   'src/data/learningSupport.ts': 'learning-support',
   'src/data/faithLife.ts': 'faith-spiritual-life',
   'src/data/schoolGlance.ts': 'school-at-a-glance',
+  'src/data/transportation.ts': 'transportation',
+  'src/data/transportationAsk.ts': 'transportation',
 }
 
 /** Single-module accessors: path -> [export, page topic]. */

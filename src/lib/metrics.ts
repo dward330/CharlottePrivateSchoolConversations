@@ -138,6 +138,17 @@ const RULES: Record<string, Rule[]> = {
       label: 'School at a Glance Research (2026)',
     },
   ],
+  // Transportation & Carpool renders as six structured cards driven by
+  // data/transportation.ts (plan `transportccd`, 2026-12-23) — the same full
+  // substitution as School at a Glance. Every slice of the research folds onto
+  // one key.
+  transportation: [
+    {
+      match: /.*/,
+      key: 'redesign-research',
+      label: 'Transportation & Carpool Research (2026)',
+    },
+  ],
   // Read Reviews renders as link boxes driven by data/reviewSites.ts, never as
   // prose cards (plan `readreviews`, 2026-11-25) — the same full substitution
   // as Learning Support. Every slice of the research folds onto one key.
@@ -431,6 +442,9 @@ const TOPIC_ORDER: string[] = [
   // hours, then what happens over the summer.
   'high-school-placement',
   'after-school',
+  // Added 2026-12-23 (plan `transportccd`): directly after After School, which
+  // answers the other half of the same question, how the school day ends.
+  'transportation',
   'summer-programs'
 ]
 

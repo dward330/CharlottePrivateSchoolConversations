@@ -223,7 +223,8 @@
     "learning-support": "Learning Support & Student Services",
     "faith-spiritual-life": "Faith & Spiritual Life",
     "read-reviews": "Read Reviews",
-    "school-at-a-glance": "School at a Glance"
+    "school-at-a-glance": "School at a Glance",
+    "transportation": "Transportation & Carpool"
   },
   "metrics": {
     "admissions.redesign-research": "Admissions Research Dossier (2026)",
@@ -276,7 +277,8 @@
     "international-travel.redesign-research": "Global Exposure Research Dossier (2026)",
     "learning-support.redesign-research": "Learning Support Research (2026)",
     "faith-spiritual-life.redesign-research": "Faith & Spiritual Life Research (2026)",
-    "school-at-a-glance.redesign-research": "School at a Glance Research (2026)"
+    "school-at-a-glance.redesign-research": "School at a Glance Research (2026)",
+    "transportation.redesign-research": "Transportation & Carpool Research (2026)"
   },
   "nav": {
     "brandName": "Charlotte School Insights",
@@ -936,7 +938,13 @@
     "school-at-a-glance.faculty": "The Faculty",
     "school-at-a-glance.governance": "Accreditation & Leadership",
     "school-at-a-glance.finances": "The School’s Finances",
-    "school-at-a-glance.history": "History"
+    "school-at-a-glance.history": "History",
+    "transportation.routes": "Bus Routes & Stops",
+    "transportation.cost": "What the Bus Costs",
+    "transportation.late": "Shuttle & Late Bus",
+    "transportation.signup": "Signing Up",
+    "transportation.carpool": "Carpool, Parking & Driving",
+    "transportation.ask": "Ask the School"
   },
   "cardLabels": {
     "afternoonRhythm": "The afternoon rhythm",
@@ -1154,6 +1162,21 @@
     },
     "entriesScroll_one": "{{count}} entry. Scroll the list to see it.",
     "entriesScroll_other": "{{count}} entries. Scroll the list to see them all."
+  },
+  "transportation": {
+    "code": {
+      "am": "AM",
+      "pm": "PM",
+      "notStated": "NOT STATED"
+    },
+    "legend": {
+      "am": "morning route, to campus",
+      "pm": "afternoon route, from campus",
+      "notStated": "not found on the school's site — not the same as not true"
+    },
+    "routes_one": "{{count}} route",
+    "routes_other": "{{count}} routes",
+    "asOf": "Research current as of {{date}}."
   },
   "travel": {
     "allDivisions": "All divisions",

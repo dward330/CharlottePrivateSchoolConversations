@@ -108,7 +108,7 @@ function expectHome(t) {
 /* -------------------------------------------------------------- targets */
 
 const newest = (list) => [...list].sort((a, b) => (a.addedOn < b.addedOn ? 1 : -1))[0]
-const LS_AREAS = new Set(['school-at-a-glance', 'learning-support', 'faith-spiritual-life'])
+const LS_AREAS = new Set(['school-at-a-glance', 'learning-support', 'faith-spiritual-life', 'transportation'])
 const todayStart = utcDayStart(new Date().toISOString().slice(0, 10))
 const targets = []
 if (FIXTURE) {

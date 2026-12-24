@@ -1051,6 +1051,34 @@ export const PATH_OVERRIDES = new Map([
   ['finances.verify[]', false],
   ['history.verify[]', false],
 
+  /* ------------------------------------------ transportation & carpool -- */
+
+  // Charlotte Country Day first (2026-12-23, plan `transportccd`), written for
+  // all six cards so a later school's data needs no new entry. The four Compare
+  // values are typed and unrendered, so they are never translated. A stop is a
+  // proper noun; its `time` ('7:20 am') is prose, so each locale writes its own
+  // am/pm and keeps the digits. `direction` is a render code (chrome:
+  // transportation.code.*). Chips are the school's own terms, so they are data:
+  // times and dates in `when`, words in `word`. A gap cell's `question` opens Ask
+  // the School. (`ask.verify[]` is above, shared with Faith & Spiritual Life.)
+  ['compare.*', false],
+  ['routes.groups[].direction', false],
+  ['routes.groups[].rows[].stops[].stop', false],
+  ['routes.groups[].name', true],
+  ['routes.groups[].rows[].name', true],
+  ['routes.groups[].rows[].stops[].time', true],
+  ['late.entries[].chip.when', true],
+  ['late.entries[].chip.word', true],
+  ['signup.entries[].chip.when', true],
+  ['signup.entries[].chip.word', true],
+  ['cost.cells[].question', true],
+  ['carpool.cells[].question', true],
+  ['routes.verify[]', false],
+  ['cost.verify[]', false],
+  ['late.verify[]', false],
+  ['signup.verify[]', false],
+  ['carpool.verify[]', false],
+
   // College Support's "Where the Class of … enrolled" block (plan `pdrevamp`).
   // `classLabel` fills the {{classLabel}} slot of the translated chrome heading
   // `sections.whereClassEnrolled`, so it must translate with it; `region` is a
@@ -1118,8 +1146,13 @@ export const WORDED_VALUES = new Map([
   // 'Mean Girls: High School Version (listed by Blumenthal as …)' — an attribution beside a title
   ['theatre.ledger[].show', /\(listed by /],
   // 'Weekly' on a Faith & Spiritual Life stat tile (plan `faithlife`) — a whole
-  // word, never '4', '130', '12,556', '$300+' or 'K5–12'
-  ['stats[].value', /^[A-Za-z]{4,}$/],
+  // word, never '4', '130', '12,556', '$300+' or 'K5–12'. Also a clock time
+  // ('5:15 pm') or a date ('June 5') on a Transportation & Carpool tile (plan
+  // `transportccd`): each locale writes its own am/pm and month.
+  [
+    'stats[].value',
+    /^[A-Za-z]{4,}$|^\d{1,2}(?::\d{2})? [ap]m$|^(?:January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}$/,
+  ],
   // A School at a Glance cell figure carrying a unit word ('117 acres',
   // '$86.8 million'), plan `addschoolglanceccd` — never '1,745', '8:1', '98%' or
   // '80–85%'. The translator moves the word and keeps the figure char-for-char.
@@ -1127,6 +1160,10 @@ export const WORDED_VALUES = new Map([
   ['faculty.cells[].value', /[A-Za-z]{2}/],
   ['stay.cells[].value', /[A-Za-z]{2}/],
   ['finances.cells[].value', /[A-Za-z]{2}/],
+  // A Transportation & Carpool cell value holding a clock time ('7:45–8:00 am'),
+  // plan `transportccd` — never '$1,670' or '$10'
+  ['cost.cells[].value', /[A-Za-z]{2}/],
+  ['carpool.cells[].value', /[A-Za-z]{2}/],
 ])
 
 /**

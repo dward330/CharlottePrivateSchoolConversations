@@ -216,7 +216,8 @@
     "learning-support": "پشتیبانی یادگیری و خدمات دانش‌آموزی",
     "faith-spiritual-life": "ایمان و زندگی روحانی",
     "read-reviews": "خواندن نظرات",
-    "school-at-a-glance": "مدرسه در یک نگاه"
+    "school-at-a-glance": "مدرسه در یک نگاه",
+    "transportation": "حمل‌ونقل و رفت‌وآمد با خودرو"
   },
   "metrics": {
     "admissions.redesign-research": "پروندهٔ پژوهش پذیرش (2026)",
@@ -269,7 +270,8 @@
     "international-travel.redesign-research": "پروندهٔ پژوهش تجربهٔ جهانی (2026)",
     "learning-support.redesign-research": "پژوهش پشتیبانی یادگیری (2026)",
     "faith-spiritual-life.redesign-research": "پژوهش ایمان و زندگی روحانی (2026)",
-    "school-at-a-glance.redesign-research": "پژوهش مدرسه در یک نگاه (2026)"
+    "school-at-a-glance.redesign-research": "پژوهش مدرسه در یک نگاه (2026)",
+    "transportation.redesign-research": "پژوهش حمل‌ونقل و رفت‌وآمد با خودرو (2026)"
   },
   "nav": {
     "brandName": "Charlotte School Insights",
@@ -926,7 +928,13 @@
     "school-at-a-glance.faculty": "کادر آموزشی",
     "school-at-a-glance.governance": "اعتباربخشی و رهبری",
     "school-at-a-glance.finances": "امور مالی مدرسه",
-    "school-at-a-glance.history": "تاریخچه"
+    "school-at-a-glance.history": "تاریخچه",
+    "transportation.routes": "مسیرها و ایستگاه‌های اتوبوس",
+    "transportation.cost": "هزینهٔ اتوبوس",
+    "transportation.late": "شاتل و اتوبوس دیرهنگام",
+    "transportation.signup": "ثبت‌نام",
+    "transportation.carpool": "رفت‌وآمد با خودرو، پارکینگ و رانندگی",
+    "transportation.ask": "از مدرسه بپرسید"
   },
   "cardLabels": {
     "afternoonRhythm": "ریتم بعدازظهر",
@@ -1151,6 +1159,21 @@
     },
     "entriesScroll_one": "{{count}} مورد. برای دیدن آن، فهرست را پیمایش کنید.",
     "entriesScroll_other": "{{count}} مورد. برای دیدن همه، فهرست را پیمایش کنید."
+  },
+  "transportation": {
+    "code": {
+      "am": "صبح",
+      "pm": "بعدازظهر",
+      "notStated": "ذکر نشده"
+    },
+    "legend": {
+      "am": "مسیر صبح، به سوی پردیس",
+      "pm": "مسیر بعدازظهر، از پردیس",
+      "notStated": "در سایت مدرسه یافت نشد، که به معنای نادرست بودن نیست"
+    },
+    "routes_one": "{{count}} مسیر",
+    "routes_other": "{{count}} مسیر",
+    "asOf": "پژوهش به‌روز تا {{date}}."
   },
   "travel": {
     "allDivisions": "همهٔ دوره‌ها",

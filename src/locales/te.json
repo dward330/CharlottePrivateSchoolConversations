@@ -216,7 +216,8 @@
     "learning-support": "అభ్యసన సహాయం, విద్యార్థి సేవలు",
     "faith-spiritual-life": "విశ్వాసం, ఆత్మీయ జీవితం",
     "read-reviews": "రివ్యూలు చదవండి",
-    "school-at-a-glance": "పాఠశాల ఒక చూపులో"
+    "school-at-a-glance": "పాఠశాల ఒక చూపులో",
+    "transportation": "రవాణా మరియు కార్‌పూల్"
   },
   "metrics": {
     "admissions.redesign-research": "ప్రవేశాల పరిశోధన సంపుటి (2026)",
@@ -269,7 +270,8 @@
     "international-travel.redesign-research": "అంతర్జాతీయ అనుభవ పరిశోధన సంపుటి (2026)",
     "learning-support.redesign-research": "అభ్యసన సహాయంపై పరిశోధన (2026)",
     "faith-spiritual-life.redesign-research": "విశ్వాసం, ఆత్మీయ జీవితంపై పరిశోధన (2026)",
-    "school-at-a-glance.redesign-research": "పాఠశాల ఒక చూపులో: పరిశోధన (2026)"
+    "school-at-a-glance.redesign-research": "పాఠశాల ఒక చూపులో: పరిశోధన (2026)",
+    "transportation.redesign-research": "రవాణా మరియు కార్‌పూల్ పరిశోధన (2026)"
   },
   "nav": {
     "brandName": "Charlotte School Insights",
@@ -926,7 +928,13 @@
     "school-at-a-glance.faculty": "అధ్యాపకులు",
     "school-at-a-glance.governance": "గుర్తింపు, నాయకత్వం",
     "school-at-a-glance.finances": "పాఠశాల ఆర్థిక స్థితి",
-    "school-at-a-glance.history": "చరిత్ర"
+    "school-at-a-glance.history": "చరిత్ర",
+    "transportation.routes": "బస్సు రూట్లు మరియు స్టాప్‌లు",
+    "transportation.cost": "బస్సు ఖర్చు",
+    "transportation.late": "షటిల్ మరియు ఆలస్యపు బస్సు",
+    "transportation.signup": "నమోదు చేసుకోవడం",
+    "transportation.carpool": "కార్‌పూల్, పార్కింగ్ మరియు డ్రైవింగ్",
+    "transportation.ask": "పాఠశాలను అడగండి"
   },
   "cardLabels": {
     "afternoonRhythm": "మధ్యాహ్నపు సాగు",
@@ -1151,6 +1159,21 @@
     },
     "entriesScroll_one": "{{count}} అంశం. దాన్ని చూడటానికి జాబితాను స్క్రోల్ చేయండి.",
     "entriesScroll_other": "{{count}} అంశాలు. అన్నింటినీ చూడటానికి జాబితాను స్క్రోల్ చేయండి."
+  },
+  "transportation": {
+    "code": {
+      "am": "ఉదయం",
+      "pm": "మధ్యాహ్నం",
+      "notStated": "పేర్కొనలేదు"
+    },
+    "legend": {
+      "am": "ఉదయపు రూట్, క్యాంపస్‌కు",
+      "pm": "మధ్యాహ్నపు రూట్, క్యాంపస్ నుంచి",
+      "notStated": "పాఠశాల సైట్‌లో కనిపించలేదు, అంటే అది నిజం కాదని కాదు"
+    },
+    "routes_one": "{{count}} రూట్",
+    "routes_other": "{{count}} రూట్లు",
+    "asOf": "పరిశోధన {{date}} నాటికి తాజాగా ఉంది."
   },
   "travel": {
     "allDivisions": "అన్ని విభాగాలు",

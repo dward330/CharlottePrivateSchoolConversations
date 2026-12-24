@@ -216,7 +216,8 @@
     "learning-support": "শেখায় সহায়তা ও শিক্ষার্থী সেবা",
     "faith-spiritual-life": "বিশ্বাস ও আধ্যাত্মিক জীবন",
     "read-reviews": "রিভিউ পড়ুন",
-    "school-at-a-glance": "এক নজরে স্কুল"
+    "school-at-a-glance": "এক নজরে স্কুল",
+    "transportation": "পরিবহন ও কারপুল"
   },
   "metrics": {
     "admissions.redesign-research": "ভর্তি বিষয়ক গবেষণা নথি (2026)",
@@ -269,7 +270,8 @@
     "international-travel.redesign-research": "বৈশ্বিক অভিজ্ঞতা গবেষণা নথি (2026)",
     "learning-support.redesign-research": "শেখায় সহায়তা বিষয়ক গবেষণা (2026)",
     "faith-spiritual-life.redesign-research": "বিশ্বাস ও আধ্যাত্মিক জীবন বিষয়ক গবেষণা (2026)",
-    "school-at-a-glance.redesign-research": "এক নজরে স্কুল বিষয়ক গবেষণা (2026)"
+    "school-at-a-glance.redesign-research": "এক নজরে স্কুল বিষয়ক গবেষণা (2026)",
+    "transportation.redesign-research": "পরিবহন ও কারপুল বিষয়ক গবেষণা (2026)"
   },
   "nav": {
     "brandName": "Charlotte School Insights",
@@ -930,7 +932,13 @@
     "school-at-a-glance.faculty": "শিক্ষকমণ্ডলী",
     "school-at-a-glance.governance": "স্বীকৃতি ও নেতৃত্ব",
     "school-at-a-glance.finances": "স্কুলের আর্থিক অবস্থা",
-    "school-at-a-glance.history": "ইতিহাস"
+    "school-at-a-glance.history": "ইতিহাস",
+    "transportation.routes": "বাসের রুট ও স্টপ",
+    "transportation.cost": "বাসের খরচ",
+    "transportation.late": "শাটল ও দেরির বাস",
+    "transportation.signup": "নিবন্ধন করা",
+    "transportation.carpool": "কারপুল, পার্কিং ও গাড়ি চালানো",
+    "transportation.ask": "স্কুলকে জিজ্ঞাসা করুন"
   },
   "cardLabels": {
     "afternoonRhythm": "বিকেলের ছন্দ",
@@ -1155,6 +1163,21 @@
     },
     "entriesScroll_one": "{{count}}টি এন্ট্রি। দেখতে তালিকাটি স্ক্রল করুন।",
     "entriesScroll_other": "{{count}}টি এন্ট্রি। সবগুলো দেখতে তালিকাটি স্ক্রল করুন।"
+  },
+  "transportation": {
+    "code": {
+      "am": "সকাল",
+      "pm": "বিকেল",
+      "notStated": "উল্লেখ নেই"
+    },
+    "legend": {
+      "am": "সকালের রুট, ক্যাম্পাসের দিকে",
+      "pm": "বিকেলের রুট, ক্যাম্পাস থেকে",
+      "notStated": "স্কুলের সাইটে পাওয়া যায়নি, এর মানে এই নয় যে তথ্যটি সত্য নয়"
+    },
+    "routes_one": "{{count}}টি রুট",
+    "routes_other": "{{count}}টি রুট",
+    "asOf": "গবেষণা {{date}} পর্যন্ত হালনাগাদ।"
   },
   "travel": {
     "allDivisions": "সব বিভাগ",

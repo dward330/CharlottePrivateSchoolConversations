@@ -208,6 +208,10 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Providence Day School](the-arts/providence-day.md) — 8 docs
 - [Trinity Episcopal School](the-arts/trinity-episcopal.md) — 2 docs
 
+### Transportation & Carpool (`transportation/`)
+
+- [Charlotte Country Day School](transportation/charlotte-country-day.md) — 1 docs
+
 
 ## Data layer
-- `src/data/schools.json` — 627 documents across 15 topics and 13 schools.
+- `src/data/schools.json` — 628 documents across 16 topics and 13 schools.

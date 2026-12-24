@@ -115,6 +115,10 @@
     {
       "slug": "the-arts",
       "name": "The Arts"
+    },
+    {
+      "slug": "transportation",
+      "name": "Transportation & Carpool"
     }
   ],
   "matrix": [
@@ -907,6 +911,11 @@
       "topic_slug": "the-arts",
       "school_slug": "trinity-episcopal",
       "doc_count": 2
+    },
+    {
+      "topic_slug": "transportation",
+      "school_slug": "charlotte-country-day",
+      "doc_count": 1
     }
   ],
   "documents": [
@@ -7178,6 +7187,16 @@
       "subtopic": "Official Site Research",
       "source_file": "source-material/school-at-a-glance/trinity-episcopal/Trinity Episcopal School - School at a Glance - Official Site Research.md",
       "note_file": ".claude/docs/school-at-a-glance/trinity-episcopal.md",
+      "type": "md"
+    },
+    {
+      "school_slug": "charlotte-country-day",
+      "school": "Charlotte Country Day School",
+      "topic_slug": "transportation",
+      "topic": "Transportation & Carpool",
+      "subtopic": "Official Site Research",
+      "source_file": "source-material/transportation/charlotte-country-day/Charlotte Country Day - Transportation & Carpool - Official Site Research.md",
+      "note_file": ".claude/docs/transportation/charlotte-country-day.md",
       "type": "md"
     }
   ]

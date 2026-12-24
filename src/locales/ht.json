@@ -216,7 +216,8 @@
     "learning-support": "Sipò pou aprantisaj ak sèvis pou elèv",
     "faith-spiritual-life": "Lafwa ak lavi espirityèl",
     "read-reviews": "Li kòmantè yo",
-    "school-at-a-glance": "Yon koudèy sou lekòl la"
+    "school-at-a-glance": "Yon koudèy sou lekòl la",
+    "transportation": "Transpò ak Carpool"
   },
   "metrics": {
     "admissions.redesign-research": "Dosye Rechèch Admisyon (2026)",
@@ -269,7 +270,8 @@
     "international-travel.redesign-research": "Dosye Rechèch Ouvèti sou Mond lan (2026)",
     "learning-support.redesign-research": "Rechèch sou sipò pou aprantisaj (2026)",
     "faith-spiritual-life.redesign-research": "Rechèch sou lafwa ak lavi espirityèl (2026)",
-    "school-at-a-glance.redesign-research": "Rechèch pou yon koudèy sou lekòl la (2026)"
+    "school-at-a-glance.redesign-research": "Rechèch pou yon koudèy sou lekòl la (2026)",
+    "transportation.redesign-research": "Rechèch sou transpò ak carpool (2026)"
   },
   "nav": {
     "brandName": "Charlotte School Insights",
@@ -930,7 +932,13 @@
     "school-at-a-glance.faculty": "Pwofesè yo",
     "school-at-a-glance.governance": "Akreditasyon ak direksyon",
     "school-at-a-glance.finances": "Finans lekòl la",
-    "school-at-a-glance.history": "Istwa"
+    "school-at-a-glance.history": "Istwa",
+    "transportation.routes": "Wout Bis ak Arè",
+    "transportation.cost": "Konbyen Bis la Koute",
+    "transportation.late": "Navèt ak Bis Ta",
+    "transportation.signup": "Ki Jan pou Enskri",
+    "transportation.carpool": "Carpool, Pakin ak Kondui",
+    "transportation.ask": "Kesyon pou poze lekòl la"
   },
   "cardLabels": {
     "afternoonRhythm": "Ritm aprèmidi a",
@@ -1155,6 +1163,21 @@
     },
     "entriesScroll_one": "{{count}} antre. Fè lis la defile pou w wè l.",
     "entriesScroll_other": "{{count}} antre. Fè lis la defile pou w wè yo tout."
+  },
+  "transportation": {
+    "code": {
+      "am": "AM",
+      "pm": "PM",
+      "notStated": "PA ENDIKE"
+    },
+    "legend": {
+      "am": "wout maten, pou ale nan kanpis la",
+      "pm": "wout aprèmidi, soti nan kanpis la",
+      "notStated": "pa sou sit lekòl la, sa pa vle di se pa vre"
+    },
+    "routes_one": "{{count}} wout",
+    "routes_other": "{{count}} wout",
+    "asOf": "Rechèch la ajou depi {{date}}."
   },
   "travel": {
     "allDivisions": "Tout divizyon yo",

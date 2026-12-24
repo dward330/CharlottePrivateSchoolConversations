@@ -134,9 +134,12 @@ export function topicsForSchool(schoolSlug: string): Topic[] {
 // School at a Glance joined 2026-12-14 (plan `addschoolglanceccd`): its Compare
 // rows come later, in their own plan (user, 2026-12-14), so the area is off
 // Compare until then.
+// Transportation & Carpool joined 2026-12-23 (plan `transportccd`), the same way:
+// each school's four Compare values wait, typed and unrendered, in its data file.
 export const COMPARE_DEFERRED_TOPICS: ReadonlySet<string> = new Set([
   'read-reviews',
   'school-at-a-glance',
+  'transportation',
 ])
 
 /**
