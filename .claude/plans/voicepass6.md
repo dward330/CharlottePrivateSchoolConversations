@@ -1,7 +1,7 @@
 ---
 name: voicepass6
 title: Speak with the school, milder lines 1 of 2 — College Support, High School Placement, Sports, The Arts and eight site labels
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-24
 branch: feat/voicepass6
@@ -165,3 +165,24 @@ As in `voicepass.md`, plus:
   picker logs one script error on Charlotte Prep and Trinity (`scrollWidth` of null). The live site does the same, so it is
   not from this batch.
 - **Built in a separate worktree**, not the user's checkout.
+
+### Adversarial review 2026-12-24
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|--:|--:|--:|--:|--:|
+| 1 | 11 | 11 | 0 | 11 | 0 |
+| 2 (on the pass-1 fixes) | 6 | 6 | 0 | 6 | 0 |
+| 3 (on the pass-2 fixes) | 2 | 2 | 0 | 2 | 0 |
+| 4 (on the pass-3 fixes) | 0 | 0 | 0 | 0 | 0 |
+
+Pass 1, all fixed: (1) a false "only" about Providence Day's missing liberal arts colleges; (2) `check:consistency` rule R6 read
+only "absent …", so it skipped two reworded notes: it now reads "… not on the list" too, tested with a wrong count at Cannon and
+Davidson Day; (3) an unclear "it" (Gaston Day); (4) "dossier" left in Trinity's headline; (5) the school's credit lost on Carmel's
+K–4 arts line; (6) two labels fixed at two schools but not at Country Day and Providence Day; (7) an awkward Carnegie Hall line;
+(8) "15 years ago" at Cannon; (9) "documented" left in small labels; (10) Hickory Grove "no orchestra" beside "ask whether there
+is one", also in Compare; (11) old counts in `voicepass.md`.
+
+Pass 2, all fixed: (1) British "marks"; (2) "Documented commits" (Charlotte Catholic); (3) a heading that oversold a partial list
+(Charlotte Catholic's musicals); (4) "one teacher" (Cannon); (5) counts in these records; (6) the R6 descriptions.
+
+Pass 3, both fixed: (1) a row count here; (2) the R6 comment.
