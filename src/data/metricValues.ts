@@ -3205,7 +3205,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'covenant-day': {
         kind: 'scope',
-        text: 'The school partners with families where “at least one parent is a Christ-follower and is actively involved in a local Christian church.” Parents discuss their Christian testimony at the interview.',
+        text: 'The school partners with families where at least one parent is a Christ-follower and is actively involved in a local Christian church. Parents discuss their Christian testimony at the interview.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
@@ -3975,11 +3975,11 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-catholic': {
         kind: 'scope',
-        text: 'Approved accommodations are recorded in a “Student Accommodation Plan.”',
+        text: 'Approved accommodations are recorded in a Student Accommodation Plan.',
       },
       'charlotte-country-day': {
         kind: 'scope',
-        text: 'Accommodations come from the school’s approved list and are recorded in a “Confidential Academic Plan (CAP)” that every teacher can see.',
+        text: 'Accommodations come from the school’s approved list and are recorded in a Confidential Academic Plan (CAP) that every teacher can see.',
       },
       'davidson-day': {
         kind: 'scope',

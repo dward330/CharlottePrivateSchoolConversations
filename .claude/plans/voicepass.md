@@ -192,3 +192,17 @@ locale catalog changes in this batch.
 - Which lines does the user want kept? — **default:** none; apply all and say so.
 - Should V12612, V12614 and V12811 keep the school's exact words? — **default:** use the rewrite,
   and show the three at the top of the review file.
+
+## Implementation notes
+
+### Phase 1 (2026-12-24)
+
+- **Kept lines:** the user gave none, so all 381 rewrites went in.
+- **Own read:** every change was read old against new. Three were reworded (V13057, V13428, V12189).
+- **`check:live`** fails as expected until Phase 2: 395 stale entries per locale before the review
+  fixes, all in `faith-spiritual-life`, `learning-support` and `metric-values`.
+- **Browser:** every change was found on the rendered page (`?lang=en`), including the Learning Support
+  picker and the Compare tooltips; no overflow (Cannon and Trinity at 390px), no script error.
+- **Beyond the ledger:** the review added three Compare cells (X1–X3) and one removed line (X4) to
+  `rewrites.json`. Trinity's `groups.entries[0].muted` is gone, so Phase 2 has one string fewer there.
+- **Batch 5 (V4968)** already says "faculty or staff members" for the same Trinity fact; keep it.

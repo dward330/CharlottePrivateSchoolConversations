@@ -247,7 +247,7 @@ export const carmelChristian: FaithLifeProgram = {
       {
         chip: { band: '6–8' },
         title: 'House',
-        text: 'Students begin their Chapel Day once a week in small groups, by grade level, with boys and girls meeting separately.',
+        text: 'Once a week, students begin their Chapel Day in small groups by grade level, with boys and girls meeting separately.',
       },
       {
         chip: { band: '9–12' },
@@ -457,7 +457,7 @@ export const carmelChristian: FaithLifeProgram = {
     sources: [ES_DISC, CALENDAR, GRAD_REQS, HS_DISC, TUITION, TIMOTHY, SERVICE_FORM],
     verify: [
       'Graduation Requirements PDF: "OTHER ● Mission Trip (local, stateside or abroad) ● Impact Week (each year that you attend CCS) ● 20 service hours (per year that you attend CCS)". How the Mission Trip requirement relates to Impact Week’s Mission Experience is not stated; on Ask the School.',
-      'Conflict: the Service Hours Form says "J-Term service trips and mission trips typically fulfill the annual requirement"; every current page says Impact Week. The card quotes only "typically fulfill the annual requirement". Older pages and the 2024-25 profile say "mission experience" rather than "Mission Trip".',
+      'Conflict: the Service Hours Form says "J-Term service trips and mission trips typically fulfill the annual requirement"; every current page says Impact Week. The card follows the form: "typically fulfill the annual requirement". Older pages and the 2024-25 profile say "mission experience" rather than "Mission Trip".',
       'Impact Week’s month: the 2026-27 profile (image-only, LEAD) says March; the 2024-25 profile says February; the calendar lists none. Not printed; on Ask the School.',
       'Named partners (Project 658, Mission Charlotte, Rainbow Express Ministries) and 2024-25 Impact Week projects are in dated news posts only (LEAD by image folder). Not printed.',
       'Second place: the Student Clubs Service card gives the same 20 hours ("per grade level", from the 2021-22 handbook) and the same Timothy Project schedule.',
@@ -535,7 +535,7 @@ export const carmelChristian: FaithLifeProgram = {
     ],
     sources: [COMMUNITY, CALENDAR, GRANDPARENTS, ALUMNI_PARENTS],
     verify: [
-      'CCS Prayer Ministry: the calendar lists "CCS Prayer Ministry - All Parents" on four Fridays (September and December 2026, March and May 2027), plus a "Prayer Walk", "Praying Over Student Names", "Praying over Faculty & Staff Names" and gatherings by grade. The card quotes the page’s "monthly".',
+      'CCS Prayer Ministry: the calendar lists "CCS Prayer Ministry - All Parents" on four Fridays (September and December 2026, March and May 2027), plus a "Prayer Walk", "Praying Over Student Names", "Praying over Faculty & Staff Names" and gatherings by grade. The card follows the page’s "monthly".',
       'HS Mom’s Prayer: "Virtual" most weeks, twice "On Campus" in the Prayer Room. The meeting link on the calendar is not copied.',
       'Who leads Dads for Carmel, HS Mom’s Prayer and the ES book study, and the book, are not stated.',
       'Grandparent dates from u503056/p1121930 ("Grandparent Prayer Walks - August 7 and June 3"; "Grandparent Prayer Gatherings - October 23, January 15 and April 9"). Months only on the card.',

@@ -1,6 +1,6 @@
 # Voice batch 1: before and after
 
-381 changes. To keep an original, give its number.
+385 changes. To keep an original, give its number.
 
 ## Your call first
 
@@ -84,7 +84,7 @@ Page: `/school/carmel-christian/#topic-faith-spiritual-life`
 
 - **V12961** `groups.entries[0].text`
   - Before: Students meet “in small groups by same gender and grade level once a week to begin their Chapel Day”.
-  - After: Students begin their Chapel Day once a week in small groups, by grade level, with boys and girls meeting separately.
+  - After: Once a week, students begin their Chapel Day in small groups by grade level, with boys and girls meeting separately.
 
 - **V12967** `groups.entries[3].text`
   - Before: Students meet “with prayer teams to pray for each other and the school”.
@@ -149,7 +149,7 @@ Page: `/school/charlotte-catholic/#topic-faith-spiritual-life`
 
 - **V12495** `chapel.entries[2].muted`
   - Before: “The opportunity to pray in the chapel is always available, along with Adoration.”
-  - After: The school says students can always pray in the chapel, along with Adoration.
+  - After: The school says there is always a chance to pray in the chapel, as well as at Adoration.
 
 - **V12499** `chapel.entries[4].text`
   - Before: Each day begins in homeroom with “attendance, morning prayer, and announcements.”
@@ -197,7 +197,7 @@ Page: `/school/charlotte-catholic/#topic-faith-spiritual-life`
 
 - **V12569** `groups.entries[3].text`
   - Before: Educates students “on beginning and end of life issues” and works “to advocate for the voiceless through prayer, service projects, and guest speakers.”
-  - After: Educates students on beginning and end of life issues. The club says it works to advocate for the voiceless through prayer, service projects and guest speakers.
+  - After: Educates students on beginning and end of life issues. The club works “to advocate for the voiceless” through prayer, service projects and guest speakers.
 
 - **V12571** `groups.entries[4].text`
   - Before: Helps athletes “to know and grow in Christ and lead others to do the same through volunteering and evangelization.”
@@ -290,7 +290,7 @@ Page: `/school/charlotte-christian/#topic-faith-spiritual-life`
 
 - **V12306** `chapel.entries[4].text`
   - Before: “Students in grades 3 and 4 are eligible to audition”. The team rehearses on Wednesdays after school and leads “worship for lower school chapel several times this semester.”
-  - After: Students in grades 3 and 4 are eligible to audition. The team rehearses on Wednesdays after school and leads worship for Lower School chapel several times this semester.
+  - After: Students in grades 3 and 4 are eligible to audition. The team rehearses on Wednesdays after school. In fall 2026 it leads worship for Lower School chapel several times.
 
 - **V12308** `chapel.entries[5].text`
   - Before: A student worship team of “vocalists, instrumentalists, and student technicians in grades 9-12 who lead worship in chapels throughout the year.”
@@ -612,7 +612,7 @@ Page: `/school/hickory-grove-christian/#topic-faith-spiritual-life`
 
 - **V13142** `classes.groups[0].rows[1].detail`
   - Before: A special class with “Biblically based lessons about things like communication, conflict resolution, problem solving, and sportsmanship”.
-  - After: A special class with Biblically based lessons about things like communication, conflict resolution, problem solving and sportsmanship.
+  - After: A special class with biblically based lessons about things like communication, conflict resolution, problem solving and sportsmanship.
 
 - **V13150** `classes.groups[1].rows[2].detail`
   - Before: Helps students “understand how they can live out their Christian worldview in a post-Christian culture.”
@@ -624,7 +624,7 @@ Page: `/school/hickory-grove-christian/#topic-faith-spiritual-life`
 
 - **V13160** `classes.groups[2].rows[2].detail`
   - Before: Students learn “the logical, philosophical, historical, and scientific evidences for the Christian faith.”
-  - After: Students learn the logical, philosophical, historical and scientific evidences for the Christian faith.
+  - After: The school says students learn the logical, philosophical, historical and scientific evidences for the Christian faith.
 
 - **V13162** `classes.groups[2].rows[3].detail`
   - Before: Students “solidify their understanding of doctrines essential to the orthodox Christian faith.”
@@ -737,7 +737,7 @@ Page: `/school/trinity-episcopal/#topic-faith-spiritual-life`
 
 - **V13294** `chapel.entries[2].text`
   - Before: Lower School students also have chapel “biweekly”.
-  - After: Lower School students also have chapel biweekly.
+  - After: The school says Lower School students also have chapel biweekly.
 
 - **V13296** `chapel.entries[3].text`
   - Before: On Monday mornings “the school gathers as a community to begin the week with songs, Bible verses, the Lord’s Prayer and announcements.”
@@ -773,11 +773,11 @@ Page: `/school/trinity-episcopal/#topic-faith-spiritual-life`
 
 - **V13325** `retreats.cells[0].text`
   - Before: The school’s Beyond the Classroom page shows a “6th Grade retreat to Camp Kanuga in Hendersonville”.
-  - After: The school has a 6th Grade retreat to Camp Kanuga in Hendersonville.
+  - After: The school also mentions a 6th-grade retreat to Camp Kanuga in Hendersonville.
 
 - **V13332** `groups.entries[0].text`
   - Before: “Based on the Biblical 12 Tribes of Israel, Trinity Tribes are co-ed groups of students in grades 3-5”. Students from different grades get to know one another. “Each Tribe is led by 2 adult staculty members.”
-  - After: Trinity Tribes are co-ed groups of students in grades 3-5, based on the Biblical 12 Tribes of Israel. Students from different grades get to know one another. Each Tribe is led by 2 adult staculty members.
+  - After: Trinity Tribes are co-ed groups of students in grades 3-5, based on the Biblical 12 Tribes of Israel. Students from different grades get to know one another. Each Tribe is led by 2 adult faculty or staff members.
 
 - **V13335** `groups.entries[1].text`
   - Before: Middle schoolers build “deeper relationships with peers and teachers in their Koinonia advisory groups.”
@@ -822,6 +822,10 @@ Page: `/school/trinity-episcopal/#topic-faith-spiritual-life`
 - **V13428** `parents.entries[3].text`
   - Before: Parents volunteer, “including driving students to their service-learning partners.”
   - After: Parents volunteer, including by driving students to their service-learning partners.
+
+- **X4** `groups.entries[0].muted`
+  - Before: The school calls its faculty and staff “staculty”.
+  - After: (line removed: the entry now says “faculty or staff members”)
 
 
 # Learning Support & Student Services
@@ -1026,7 +1030,7 @@ Page: `/school/charlotte-catholic/#topic-learning-support`
 
 - **V11742** `testing.entries[1].text`
   - Before: The Assessments page lists 12 psychoeducational evaluators, and the school states: “WE DO NOT ENDORSE, RECOMMEND, OR GUARANTEE” them.
-  - After: The school’s Assessments page lists 12 psychoeducational evaluators to help families look. The school does not endorse, recommend or guarantee them.
+  - After: The school’s Assessments page lists 12 psychoeducational evaluators as a resource. The school does not endorse, recommend or guarantee them.
 
 - **V11745** `testing.entries[2].text`
   - Before: Approved accommodations are recorded in a “Student Accommodation Plan.” Ending support needs a signed consent form, and “reinstatement of special needs support services is not automatic.”
@@ -1115,7 +1119,7 @@ Page: `/school/charlotte-country-day/#topic-learning-support`
 
 - **V11830** `services.groups[0].rows[7].detail`
   - Before: Not described. The school says accommodations change “how a student accesses learning—not what they are expected to learn.”
-  - After: The school does not describe any. It says accommodations change how a student gets to the learning, not what the student is expected to learn.
+  - After: The school does not describe any. It says accommodations change how a student learns, not what the student is expected to learn.
 
 - **V11838** `services.groups[1].rows[0].detail`
   - Before: The school calls them “contracted” therapists “who provide additional services during the school day.”
@@ -1366,7 +1370,7 @@ Page: `/school/providence-day/#topic-learning-support`
 
 - **V11557** `services.verdicts.social.body`
   - Before: The counseling program has three parts: “direct counseling services, indirect support services, and creating social-emotional programming for all students.” Counselors also “partner with families, therapists, and other treatment providers.”
-  - After: The counseling program has three parts: direct counseling, indirect support, and lessons on feelings and friendships for all students. Counselors also partner with families, therapists and other treatment providers.
+  - After: The counseling program has three parts. It gives direct counseling, indirect support, and programs in social-emotional learning (handling feelings and friendships) for all students. Counselors also work with families, therapists and others who treat a child.
 
 - **V11562** `services.groups[0].rows[0].detail`
   - Before: They help students “become successful learners and self-advocates.”
@@ -1600,3 +1604,15 @@ Page: `/compare`, Faith & Spiritual Life and Learning Support.
 - **V20689** `[80].quals.providence-day.text`
   - Before: School counselors are trained in “crisis prevention and intervention.”
   - After: School counselors are trained in crisis prevention and intervention.
+
+- **X1** `[56].quals.covenant-day.text`
+  - Before: “at least one parent is a Christ-follower and is actively involved in a local Christian church.” Parents discuss
+  - After: at least one parent is a Christ-follower and is actively involved in a local Christian church. Parents discuss
+
+- **X2** `[72].quals.charlotte-catholic.text`
+  - Before: recorded in a “Student Accommodation Plan.”
+  - After: recorded in a Student Accommodation Plan.
+
+- **X3** `[72].quals.charlotte-country-day.text`
+  - Before: recorded in a “Confidential Academic Plan (CAP)” that every teacher can see
+  - After: recorded in a Confidential Academic Plan (CAP) that every teacher can see

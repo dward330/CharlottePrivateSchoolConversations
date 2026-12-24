@@ -105,7 +105,7 @@ export const charlotteCatholic: FaithLifeProgram = {
         chip: { word: 'weekly' },
         title: 'Eucharistic Adoration',
         text: 'Fridays, 8:00 a.m. to 2:30 p.m., before the 3:15 Mass.',
-        muted: 'The school says students can always pray in the chapel, along with Adoration.',
+        muted: 'The school says there is always a chance to pray in the chapel, as well as at Adoration.',
       },
       {
         chip: { word: 'weekly' },
@@ -269,7 +269,7 @@ export const charlotteCatholic: FaithLifeProgram = {
       {
         chip: { band: '9–12' },
         title: 'Voices for Life',
-        text: 'Educates students on beginning and end of life issues. The club says it works to advocate for the voiceless through prayer, service projects and guest speakers.',
+        text: 'Educates students on beginning and end of life issues. The club works “to advocate for the voiceless” through prayer, service projects and guest speakers.',
       },
       {
         chip: { band: '9–12' },
@@ -533,7 +533,7 @@ export const charlotteCatholic: FaithLifeProgram = {
     ],
     sources: [PARENT_INVOLVEMENT, PIG_VOLUNTEER, CALENDAR, PTO_CALENDAR, PTO_SENIORS],
     verify: [
-      'Volunteers quote: "Campus Ministry: Work within the CCHS faith community to help with service, retreats, and other opportunities to support the spiritual life of the students and faculty at CCHS." (Parent Information Guide). The card quotes from "with service".',
+      'Volunteers quote: "Campus Ministry: Work within the CCHS faith community to help with service, retreats, and other opportunities to support the spiritual life of the students and faculty at CCHS." (Parent Information Guide). The card follows it from "with service".',
       'Senior retreat chaperones: the page asks for chaperones "for the overnight portion" (ratio "will not exceed 7:1"). The overnight conflict is on Ask the School; the card does not say overnight.',
       'Moms’ Mass: calendar pop-up, "All women in the Charlotte Catholic community are invited to join us for our all-school Mass followed by fellowship on the Feast Day of Our Lady of Mercy." PTO Calendar: "24 Moms’ Mass" (September).',
       'Dads Mass: PTO Calendar "19 Dads Mass" (March). No current page calls it a St. Joseph Mass (the dated Strategic Framework 3 does).',

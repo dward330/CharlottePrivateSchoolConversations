@@ -216,7 +216,7 @@ export const charlotteCountryDay: LearningSupportProgram = {
           {
             service: 'Specially designed instruction',
             code: 'NS',
-            detail: 'The school does not describe any. It says accommodations change how a student gets to the learning, not what the student is expected to learn.',
+            detail: 'The school does not describe any. It says accommodations change how a student learns, not what the student is expected to learn.',
             needs: ['read', 'attn', 'math'],
           },
           {

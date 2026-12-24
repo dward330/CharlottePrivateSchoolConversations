@@ -114,7 +114,7 @@ export const providenceDay: LearningSupportProgram = {
       },
       social: {
         head: 'Two school counselors in each division.',
-        body: 'The counseling program has three parts: direct counseling, indirect support, and lessons on feelings and friendships for all students. Counselors also partner with families, therapists and other treatment providers.',
+        body: 'The counseling program has three parts. It gives direct counseling, indirect support, and programs in social-emotional learning (handling feelings and friendships) for all students. Counselors also work with families, therapists and others who treat a child.',
       },
       gifted: {
         head: 'No gifted program is described.',

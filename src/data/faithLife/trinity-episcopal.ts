@@ -87,7 +87,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
       {
         chip: { band: 'K–5' },
         title: 'Lower School chapel',
-        text: 'Lower School students also have chapel biweekly. On the 2026–27 calendar, grades K–2 meet on Tuesdays and grades 3–5 on Thursdays, 8:05 to 8:30 a.m.',
+        text: 'The school says Lower School students also have chapel biweekly. On the 2026–27 calendar, grades K–2 meet on Tuesdays and grades 3–5 on Thursdays, 8:05 to 8:30 a.m.',
       },
       {
         chip: { word: 'weekly' },
@@ -117,7 +117,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
       'Days, times and rooms are from the 2026-27 online calendar (element 2820) and its event pop-ups, read 2026-11-29 and 2026-11-30. K-8 Chapel: 30 entries, 28 on Fridays, "8:05 AM - 8:45 AM", "Gym". Two fall on Wednesdays ("K-8 Freedom Fete Chapel", Jan 27; "K-8 Chapel (Ash Wednesday)", Feb 10, in the CCA), Blessing of the Pets (Oct 2) is on "Trinity Field" and Palm Sunday (Mar 19) in the "Courtyard and Gym". The card says "every Friday" only in the school’s own words.',
       'Times: most K-8 chapels are "8:05 AM - 8:45 AM", so the card says "most weeks". Exceptions on the calendar: All Saints Day with Eucharist (Oct 30, "8:05 AM - 9:00 AM"), Lessons and Carols (Dec 18, "10:00 AM - 11:00 AM") and Grandfriends\' Day (May 7 2027, "10:30 AM - 11:15 AM", shown on Faith Life for Parents); a few others end at 8:30 or 8:35.',
       'Middle School Chapel: 31 calendar entries, all Wednesdays, "8:05 AM - 8:30 AM", "CCA" (pop-up). CCA is spelled out on /admissions/admission-events-tours. The room rests on one pop-up (Sep 2 2026), the only Middle School Chapel pop-up read; it is printed because the chapel page and the calendar agree on Wednesdays, the Profile says "6-8 Weekly Chapel", and nothing gives another room. The Lower School room is held back because no page states it (next line).',
-      'Lower School: K-2 Chapel on 13 Tuesdays and 3-5 Chapel on 11 Thursdays, "8:05 AM - 8:30 AM". "Biweekly" is quoted, not glossed; the calendar pattern is about every other week (INFERENCE). Six pop-ups give the room as "CCA" and none of the K-2 or 3-5 pop-ups another, but no page says so; not printed. The one other room is a K-5 chapel in the Gym (Feb 5 2027), so a K-5 chapel can be in either room.',
+      'Lower School: K-2 Chapel on 13 Tuesdays and 3-5 Chapel on 11 Thursdays, "8:05 AM - 8:30 AM". "Biweekly" is the school’s word, credited and not glossed; the calendar pattern is about every other week (INFERENCE). Six pop-ups give the room as "CCA" and none of the K-2 or 3-5 pop-ups another, but no page says so; not printed. The one other room is a K-5 chapel in the Gym (Feb 5 2027), so a K-5 chapel can be in either room.',
       'Eucharist appears only in two calendar titles: "K-8 Chapel (Service Learning and Eucharist)", Sep 4 2026, and "K-8 Chapel (All Saints Day with Eucharist)", Oct 30 2026. Who may receive communion is not stated: on Ask the School.',
       'The other-faith list is the chapel page’s ("Hispanic Heritage Month, Black History Month, the Jewish High Holy Days, and others"); Diwali is from the calendar ("K-8 Chapel (Diwali)", Nov 6 2026).',
       'The Academic Calendar PDF (updated 7/31/2026) lists "25 - Maundy Thursday Chapel / Half Day" in March 2027; the online calendar shows only a half-day dismissal that day. Not printed; on Ask the School.',
@@ -176,7 +176,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
     cells: [
       {
         title: '6th grade: Camp Kanuga',
-        text: 'The school has a 6th Grade retreat to Camp Kanuga in Hendersonville.',
+        text: 'The school also mentions a 6th-grade retreat to Camp Kanuga in Hendersonville.',
       },
       {
         title: 'Middle School: Koinonia retreat',
@@ -203,8 +203,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
       {
         chip: { band: '3–5' },
         title: '12 Tribes of Trinity',
-        text: 'Trinity Tribes are co-ed groups of students in grades 3-5, based on the Biblical 12 Tribes of Israel. Students from different grades get to know one another. Each Tribe is led by 2 adult staculty members.',
-        muted: 'The school calls its faculty and staff “staculty”.',
+        text: 'Trinity Tribes are co-ed groups of students in grades 3-5, based on the Biblical 12 Tribes of Israel. Students from different grades get to know one another. Each Tribe is led by 2 adult faculty or staff members.',
       },
       {
         chip: { band: '6–8' },
@@ -416,7 +415,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
     verify: [
       'Partners and themes are from the nine grade tabs on /spirituality/service-learning (hidden panels, read from the HTML). "10" is from /about-us/trinity-at-a-glance. The tabs name exactly ten distinct organizations, counting Nourish Up once and Roof Above once; that these are "the ten" is an INFERENCE.',
       'Spelling: "Nourish Up" on the K and 1st-grade tabs, "NourishUp" on the 6th-grade tab. The card uses "Nourish Up" throughout. The Student Clubs Service card reproduces both spellings as published.',
-      '3rd grade: the tab heading says "Roof Above"; its text says "Urban Ministry of Charlotte" and "Urban Ministry Center". The card names the partner Roof Above and quotes the walk, as the Clubs card does.',
+      '3rd grade: the tab heading says "Roof Above"; its text says "Urban Ministry of Charlotte" and "Urban Ministry Center". The card names the partner Roof Above and describes the walk, as the Clubs card does.',
       'The 4th-grade tab has a partner and a theme line only; the card paraphrases the theme.',
       'The 8th-grade trip: "in May" on the Social Issues Seminar tile (/academics/middle-school); the card gives the season only.',
       'Calendar tie-ins, not printed: "K-8 Chapel (Service Learning and Eucharist)", Sep 4 2026, and "K-8 Chapel (Blessing of the Cans)", Nov 20 2026.',

@@ -351,7 +351,7 @@ export const charlotteCatholic: LearningSupportProgram = {
       {
         code: 'RF',
         title: 'Psychoeducational evaluation',
-        text: 'Done by outside providers. The school’s Assessments page lists 12 psychoeducational evaluators to help families look. The school does not endorse, recommend or guarantee them.',
+        text: 'Done by outside providers. The school’s Assessments page lists 12 psychoeducational evaluators as a resource. The school does not endorse, recommend or guarantee them.',
         muted: 'The Handbook refers families to a parent support policy for testing and evaluations; that policy is not published.',
       },
       {

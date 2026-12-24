@@ -220,7 +220,7 @@ export const hickoryGroveChristian: FaithLifeProgram = {
             label: 'Kingdom Builders',
             band: '4–5',
             detail:
-              'A special class with Biblically based lessons about things like communication, conflict resolution, problem solving and sportsmanship.',
+              'A special class with biblically based lessons about things like communication, conflict resolution, problem solving and sportsmanship.',
           },
         ],
       },
@@ -274,7 +274,7 @@ export const hickoryGroveChristian: FaithLifeProgram = {
             band: '11',
             credit: '1',
             detail:
-              'College prep or honors. Students learn the logical, philosophical, historical and scientific evidences for the Christian faith. Honors Introduction to Philosophy is the other choice.',
+              'College prep or honors. The school says students learn the logical, philosophical, historical and scientific evidences for the Christian faith. Honors Introduction to Philosophy is the other choice.',
           },
           {
             label: 'Systematic Theology',
@@ -463,7 +463,7 @@ export const hickoryGroveChristian: FaithLifeProgram = {
       'Mallard Creek EEC interest form (Google Form) asks "Are you and your family an active member of a church?", church involvement, "your walk with the Lord (description of the parent\'s faith)" and whether parents "support all aspects of the school\'s mission". It states no admission rule and covers the preschool only.',
       'The Honor Code is signed at the Aug. 27 "Chapel/Honor Code Ceremony" by INFERENCE only. The MS page links the same code; whether MS and ES students sign it is not stated.',
       'By the user\'s decision (2026-11-26) the MS/HS dress code\'s presentation sentence is not on the card.',
-      'The employment line is quoted from /employment; the employment application also asks for a church reference.',
+      'The employment line follows /employment; the employment application also asks for a church reference.',
     ],
   },
 

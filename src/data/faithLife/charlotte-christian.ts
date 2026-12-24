@@ -152,7 +152,7 @@ export const charlotteChristian: FaithLifeProgram = {
       {
         chip: { band: '3–4' },
         title: 'KnightLight Worship',
-        text: 'The Lower School worship team. Students in grades 3 and 4 are eligible to audition. The team rehearses on Wednesdays after school and leads worship for Lower School chapel several times this semester.',
+        text: 'The Lower School worship team. Students in grades 3 and 4 are eligible to audition. The team rehearses on Wednesdays after school. In fall 2026 it leads worship for Lower School chapel several times.',
       },
       {
         chip: { band: '9–12' },

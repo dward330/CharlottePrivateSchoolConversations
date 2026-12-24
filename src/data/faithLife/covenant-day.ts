@@ -111,7 +111,7 @@ export const covenantDay: FaithLifeProgram = {
       'Whether chapel attendance is required is not stated on any public page. It is a NOT STATED row on What It Asks of Families.',
       'No page mentions sacraments or a liturgy in chapel.',
       'The worship teacher is "Worship and Choir Teacher" on /arts/music, /about-us/careers and /about-us/our-stories, and "MS/HS Choir Director & Music Teacher" in the directory. The Staff card uses the music page’s form, as the Arts card does.',
-      '"Chapel Leadership (8th grade)" is a named elective in the 2026-27 Viewbook, which is reached from an unlinked download page. The card quotes /academics/middle-school instead.',
+      '"Chapel Leadership (8th grade)" is a named elective in the 2026-27 Viewbook, which is reached from an unlinked download page. The card follows /academics/middle-school instead.',
     ],
   },
 
@@ -308,7 +308,7 @@ export const covenantDay: FaithLifeProgram = {
     },
     sources: [PROCESS, FAQS, TUITION, TUITION_TERMS, PROFILE, CAREERS, LEADERSHIP],
     verify: [
-      'Two wordings of the parent rule: /admissions/process ("at least one parent is a Christ-follower and is actively involved in a local Christian church") and /admissions/faqs ("at least one parent must be a professing Christian with a personal relationship with Jesus Christ and active participation in a Christian church"). The card quotes the process page, as the Admissions card does.',
+      'Two wordings of the parent rule: /admissions/process ("at least one parent is a Christ-follower and is actively involved in a local Christian church") and /admissions/faqs ("at least one parent must be a professing Christian with a personal relationship with Jesus Christ and active participation in a Christian church"). The card follows the process page, as the Admissions card does.',
       'Who is interviewed: the FAQ lists "The interview with the parents and student (grades 6-11)", and the process page has every family schedule a parent interview with the Admissions Director. The two pages agree: a parent interview in every band, and a student interview in grades 6–11, as the Admissions card shows (re-checked 2026-12-06, plan consistency7, COV-W1).',
       'The online application, the pastor’s form and the enrollment church membership statement are behind a login and were not read.',
       'The membership-statement sentence is from the 2026-2027 Tuition Payment Terms and Conditions PDF: "To receive this discount, the responsible party must affirm the church membership statement that is part of the online enrollment process."',
