@@ -26,6 +26,8 @@
  *      first letter or digit and its closing mark right of its last; in a
  *      guillemet span («SOLD OUT!») the punctuation at the inner edge must draw
  *      right of the text (the guillemets themselves mirror correctly either way).
+ *   D. a "#" that opens a Latin word ("#OnePrepStrong") must draw left of the
+ *      letter after it (plan addschoolglanceprep's follow-up, 2026-12-24).
  * Each mark is compared with the letter or digit next to it ON THE SAME LINE: a
  * long quote wraps, and a glyph on the line above says nothing.
  * The patterns are read out of format.ts at startup, never copied, so the audit
@@ -132,6 +134,9 @@ const PATTERNS = {
   address: live('ADDRESS'),
   trailing: live('TRAILING_NEUTRALS'),
   leading: live('LEADING_NEUTRAL'),
+  // Shape D, measured rather than skipped: HASHTAG's lookbehind refuses a "#" that
+  // already has its LRM, so the census takes the "#" with or without one.
+  hashtag: live('HASHTAG').replace(/\(\?<!\[\^(.*?)\]\)/, (_, cls) => `(?<=^|[${cls}\\u200E])`),
 }
 
 const slugs = JSON.parse(readFileSync(join(ROOT, 'src/data/schools.json'), 'utf8')).schools.map((s) => s.slug)
@@ -211,6 +216,12 @@ const harvest = (rootSel = 'body') => page.evaluate(([P, rootSel]) => {
         const dot = box(n, end - 1)
         const letter = box(n, end - 2)
         if (dot && letter && dot.left < letter.right - 1) push(out, n, 'A', `period drawn left of "${m[0]}"`)
+      }
+      // D: a "#" that opens a Latin word draws left of the letter after it.
+      for (const m of v.matchAll(new RegExp(P.hashtag, 'g'))) {
+        if (ADDRESS.test(tokenAt(v, m.index))) continue
+        const hash = box(n, m.index), letter = box(n, m.index + 1)
+        if (hash && letter && sameLine(hash, letter) && hash.left > letter.left + 1) push(out, n, 'D', '"#" drawn right of its word')
       }
       // C: an English quote's opening mark left of its first letter, closing mark
       // right of its last.

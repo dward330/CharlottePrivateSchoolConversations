@@ -168,6 +168,10 @@ const TRAILING_NEUTRALS =
 const LEADING_NEUTRAL =
   /^["'“‘«(]/
 
+/** Shape D: a "#" that opens a Latin word (#OnePrepStrong), not yet after an LRM. */
+const HASHTAG =
+  /(?<![^\s"'“‘«(\u2066])#(?=[A-Za-z])/g
+
 /** A web address or an email. An autolink takes everything up to whitespace
     (`\S+`), so a mark touching one would end up inside its href. */
 const ADDRESS =
@@ -224,7 +228,7 @@ function tokenAt(text: string, at: number): string {
  *     "… 4:00 p.m." in Farsi         ->  ".p.m"
  *     "تقول “Lake Normal High School”" ->  the curly quotes face the wrong way
  *
- * Three shapes are fixed, each closed and narrow:
+ * Four shapes are fixed, each closed and narrow:
  *   A. An abbreviation's final period (a closed word list, or dotted segments of
  *      1–2 letters: "p.m.", "D.C.", "Ph.D.") gets an LRM after it.
  *   B. A string with a Latin letter and no Arabic-script letter gets an LRM after a
@@ -239,6 +243,13 @@ function tokenAt(text: string, at: number): string {
  *      guillemets mirror correctly in RTL, so «Blue» already draws right, but the
  *      "!" drew on the far side of "SOLD OUT" (found by audit:rtlpunct, 11 spans
  *      in fa). Isolated, it draws «SOLD OUT!», as «Blue» does.
+ *   D. A "#" that opens a Latin word ("#OnePrepStrong", a campaign name) gets an LRM
+ *      before it. "#" is neutral too: at the start of a title, or after an Arabic
+ *      letter, it took the paragraph's direction and drew after the word,
+ *      "ONEPREPSTRONG#" (Charlotte Prep's School at a Glance in fa and ar, plan
+ *      addschoolglanceprep, 2026-12-23). With the strong-L LRM before it and a Latin
+ *      letter after it, it resolves left to right (rule N1). Only a "#" at the start
+ *      of a token, so a URL fragment ("/page#top") and "#3" are left alone.
  *
  * WHY AN LRM WORKS HERE when the money comment above says it is "not sufficient".
  * Money is a "$"-digit cluster positioned as a unit; an LRM beside it does not move
@@ -262,7 +273,7 @@ export function keepLatinPunctuation(text: string): string {
   if (!isRtl()) return text
   let out = text
   const hasArabic = ARABIC_SCRIPT.test(out)
-  // C, then A, then B.
+  // C, then A, then D, then B.
   if (hasArabic) {
     out = out.replace(QUOTED_SPAN, (span, at: number, whole: string) =>
       whole[at - 1] === LRI || !/[A-Za-z]/.test(span) || ARABIC_SCRIPT.test(span) || ADDRESS.test(span)
@@ -272,6 +283,8 @@ export function keepLatinPunctuation(text: string): string {
   }
   out = out.replace(ABBREVIATION_PERIOD, (m, at: number, whole: string) =>
     ADDRESS.test(tokenAt(whole, at)) ? m : `${m}${LRM}`)
+  out = out.replace(HASHTAG, (m, at: number, whole: string) =>
+    ADDRESS.test(tokenAt(whole, at)) ? m : `${LRM}${m}`)
   if (!hasArabic && /[A-Za-z]/.test(out)) {
     const lastToken = out.slice(out.search(/\S*$/))
     if (TRAILING_NEUTRALS.test(out) && !ADDRESS.test(lastToken)) out = `${out}${LRM}`

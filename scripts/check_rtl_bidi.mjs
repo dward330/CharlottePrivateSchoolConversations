@@ -85,6 +85,8 @@ const LATIN_PUNCT_REGEXES = {
   /[.,;:!?"'”’»…]+$/,
   LEADING_NEUTRAL:
   /^["'“‘«(]/,
+  HASHTAG:
+  /(?<![^\s"'“‘«(\u2066])#(?=[A-Za-z])/g,
   ADDRESS:
   /:\/\/|www\.|@/,
 }
@@ -341,6 +343,12 @@ const PUNCT_CASES = [
   ['see https://example.org/page.', 'see https://example.org/page.', 'whole-English URL: no mark'],
   ['example.co.uk. متن', 'example.co.uk. متن', 'domain: no mark'],
   ['Upper School', 'Upper School', 'plain English: untouched'],
+  ['#OnePrepStrong', '{LRM}#OnePrepStrong', 'hashtag: whole-English title'],
+  ['کارزار #OnePrepStrong در', 'کارزار {LRM}#OnePrepStrong در', 'hashtag: after a Farsi word'],
+  ['حملة “#OnePrepStrong” في', 'حملة {LRI}“{LRM}#OnePrepStrong”{PDI} في', 'hashtag: inside an isolated quote (LRM harmless)'],
+  ['ببینید https://x.org/page#top متن', 'ببینید https://x.org/page#top متن', 'URL fragment: no mark'],
+  ['کلاس #3 متن', 'کلاس #3 متن', 'hashtag on a digit: untouched'],
+  ['a@b.org #tag', 'a@b.org {LRM}#tag', 'hashtag beside an email: email untouched'],
 ]
 const rtlKeep = makeKeepLatin(true)
 const ltrKeep = makeKeepLatin(false)

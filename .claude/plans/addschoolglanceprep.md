@@ -622,7 +622,8 @@ The user approved the English (2026-12-23) and Phase 2 ran in the same window.
 - **Known render issue, out of scope:** in fa and ar the title `#OnePrepStrong` draws as
   `ONEPREPSTRONG#` (two titles: Finances and History). `keepLatinPunctuation()` has no rule for a
   leading `#`, and `audit:rtlpunct` (full sweep, passing) does not look for one. Fixing it is a
-  render-code change; suggested as a follow-up.
+  render-code change; fixed in a follow-up PR the same night (user request, 2026-12-24): shape D in
+  `keepLatinPunctuation()`, mirrored in `check:bidi`, measured by `audit:rtlpunct`.
 - **Design project:** the plan named only *Home*, but *School Page (K-8)* is captured from Charlotte
   Prep's own page, which now holds the area, so both were re-captured at `876130aa` and verified byte
   for byte (artifact version `1798069221-4ab6`): Home 19,764 bytes (Prep at 11 areas, 613 source
