@@ -190,8 +190,9 @@ cell order is drafted in each plan.
 - **The site is rated E for everyone** (user, 2026-11-27). Handbooks hold policy sections
   this area never carries.
 - **Do not restate another area's figures.** Tuition and financial aid totals live in
-  Financial Aid & Tuition, test scores and college lists in College Support, bus fares in
-  After School, course counts in Course Offerings. Link to the area instead. If a figure
+  Financial Aid & Tuition, test scores and college lists in College Support, bus routes,
+  fares and carpool in Transportation & Carpool (once a school holds that area; see
+  `/transportation-and-carpool`), course counts in Course Offerings. Link to the area instead. If a figure
   must appear in both, it must match, and the plan registers **every** such figure in
   `scripts/data_dependents.json` (Country Day's first review found three restated College
   Support figures that had not been registered).
