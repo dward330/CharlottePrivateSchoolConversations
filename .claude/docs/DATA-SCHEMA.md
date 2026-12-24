@@ -2582,7 +2582,7 @@ additions that have none (never a card entry: add those by hand).
 | area | `covenant-day` | `school-at-a-glance` | — | 2026-12-23 |
 | area | `hickory-grove-christian` | `school-at-a-glance` | — | 2026-12-23 |
 | area | `gaston-day` | `school-at-a-glance` | — | 2026-12-23 |
-| area | `charlotte-prep` | `school-at-a-glance` | — | 2026-12-23 |
+| area | `charlotte-prep` | `school-at-a-glance` | — | 2026-12-24 |
 | area | `carmel-christian` | `admissions` | — | 2026-12-19 |
 | area | `cannon` | `admissions` | — | 2026-12-19 |
 | area | `gaston-day` | `admissions` | — | 2026-12-19 |
