@@ -1,7 +1,7 @@
 ---
 name: voicepass2
 title: Speak with the school, batch 2 of 5 — College Support and High School Placement
-status: english-done
+status: in-progress
 phases: 2
 created: 2026-12-24
 branch: feat/voicepass2
@@ -115,3 +115,19 @@ Christian's headline and subhead gave the same advice; (4) the Covenant Day flag
 from editions that skip 2025–26.
 
 Pass 3, fixed: (1) Gaston Day's “not through the school’s name” went further than the original.
+
+### Phase 2 (2026-12-24)
+
+- **Approval:** the user approved the English as it stood, so V5555 and V5369 keep the rewrite.
+- **Work:** 172 distinct strings per locale (155 / 12 / 5), equal in all nine. Each was revised from its approved
+  predecessor by one translator per locale and applied centrally by stamp. No untouched translation changed.
+- **Central wording fixes** in it, ht, hi and fa; they and the soft spots are in `src/data/overlays/NOTES.md`.
+- **Checks:** `npm run build` green (so `check:live` is back to 0); `check:fr`, `bidi`, `fa`, `hi`, `script`, and
+  `check_figures.py` and `check:sepdrift` per locale pass. `check:digits` 1 to review, kept (es ordinals in
+  `9/10/11/12`, as approved before). `check_work_integrity.mjs` was replaced by a scripted comparison, as in batch 1.
+- **Browser:** every changed line that can render was found in es, hi and fa on all 13 school pages and in Compare,
+  and in fa and ar at 390px on three; no English left, no overflow, no script error. V6341, V6830 and the dev-only
+  Covenant Day flag never render. `audit:mobile`, `audit:rtlpunct` and `audit:daterender` at default scope pass.
+- **Run the audits one at a time, or expect a wider scope:** started together they share a temp folder, so a base
+  import can fail and that school's whole area is audited instead. Nothing is missed.
+- **For batches 3 to 5:** check each page's own word for a term ("quintile", "decile") before a translator unifies it.

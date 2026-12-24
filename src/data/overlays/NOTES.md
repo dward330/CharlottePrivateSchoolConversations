@@ -4465,3 +4465,34 @@ and body using the loanword. Both now read *এক্সিকিউটিভ �
 - **"accommodations":** it now says *adattamenti* in every reworded line; seven untouched Learning Support lines still say *accomodamenti*.
 - **"psychoeducational":** hi, bn and ht each keep two approved forms, split by school.
 - bn "make a difference for Christ" (*ইতিবাচক পরিবর্তন*); ht "immersive"; it *conta anche funzioni significative*.
+
+## Speak with the school, batch 2 (`voicepass2`) — Phase 2, 2026-12-24
+
+172 English strings reworded in College Support, High School Placement and the Compare notes that restate them
+(155 / 12 / 5 per locale). Same method and rule as batch 1: each is a **revision of its approved predecessor**.
+No untouched translation changed.
+
+**Corrected centrally, against the English:**
+- it *la GPA* (Davidson Day, Cannon) and *transcript* (Gaston Day) now follow the untouched text on the same cards;
+  a stray gloss came out of "research defenses".
+- ht "quintile" and "decile" have two approved words each (*senkyèm* / *kentil*, *dizyèm* / *desil*), split by school.
+  Five new lines were moved to the word their own page already uses. ht "self-advocates" was *defann tèt yo*
+  (can read as self-defense); now *pale pou tèt yo*.
+- hi "decile" is likewise split by school (*दशमक* on Charlotte Catholic, *डेसाइल* elsewhere); three new lines now match.
+- fa "that policy would say whether…" read as a policy that *used to* say it; now *مشخص می‌کند*.
+
+**`check:digits`: 1 to review, a KEEP already approved:** es `9.º/10.º/11.º/12.º` for the grade list `9/10/11/12`.
+`i18n:leaks` lists nothing from this batch.
+
+**Two pairs of figures are deliberate.** `73d87890` and `6cc66a71` each state two figures the school itself publishes.
+`deaa1a25` is a dev-only `verify` flag, so its research wording never reaches a parent.
+
+**Soft spots for a native reviewer:**
+- **"stand out"** (students): ht *fè yo remake*, te *ప్రత్యేకంగా నిలవడం*, fa *متمایز شدن*, bn *আলাদা করে নজরে আসা*.
+- **"caseload"** (students per counselor): ar *عبء الحالات*, bn *কাজের চাপ*, fa *بار کاری*; hi keeps the English word.
+- **"shape of the class":** bn *ব্যাচের চেহারা*; fr rewords it as *répartition de la promotion*.
+- ht "percentile" is *pousantil* in every new line; some untouched lines and the catalog label still say *pousantaj*.
+- bn *quintile* stays in Latin letters; older Charlotte Christian lines may use *কুইন্টাইল*. te *కాలవ్యవధి* for the
+  15-year window; older lines may use *గవాక్షం*.
+- hi "median" is *मध्यमान*, the approved word everywhere; some readers take it as "mean", so a change would be site-wide.
+- fr *établissement pourvoyeur* for "feeder school"; ar *رؤية كتابية للعالم* can also read as "written".
