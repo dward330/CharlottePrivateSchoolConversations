@@ -1,11 +1,11 @@
 ---
 name: transportccd
 title: Build the Transportation & Carpool research area, with Charlotte Country Day first — four tiles and six data-driven cards directly after After School, off Compare, out of the area floor
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-23
 branch: feat/transportccd
-prs: []
+prs: [637]
 ---
 
 # Transportation & Carpool research area — Charlotte Country Day first
@@ -614,6 +614,16 @@ Built 2026-12-23 on `feat/transportccd`. What differs from the plan:
 - **`audit:daterender`** lists seven English dates per locale, all in this area's untranslated text,
   and **`audit:rtlpunct`** one mark, the untranslated "Research current as of …" line. Phase 2
   clears both. `audit:moneyrender` lists only a Latest News headline and preview, which are exempt.
+
+- **Phase 2 (2026-12-24)** translated 133 strings, the chrome keys and three After School strings into
+  nine locales; the build is green, `check:live` included. **One render change:** each bus stop is laid
+  out right to left in fa and ar with its time isolated, because Arabic drew "am" ahead of the stop
+  name. English looks the same (one extra `<bdi>` in the markup), so the design project was not
+  re-captured.
+- **The Phase 2 browser audits ran on the changed cards** (Country Day's Transportation & Carpool and
+  its two After School cards, in every locale each audit covers), not as full sweeps. The full sweeps
+  ran in Phase 1; Phase 2 only added catalog keys and changed one component that no other school
+  renders. All were clean.
 
 ### Adversarial review 2026-12-24
 
