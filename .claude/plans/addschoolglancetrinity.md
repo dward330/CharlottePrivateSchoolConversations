@@ -621,3 +621,48 @@ Pass 3 reviewed a registry-only fix, so it needed no new dump.
 
 Fixed, not re-reviewed: none. Open: none (the dark-mode chip contrast above is a question for the
 user, not a review finding).
+
+### Phase 2 built 2026-12-24
+
+The user approved the English (2026-12-24), leaving the dark-mode chip contrast unanswered, so the
+school's green `#006f51` stays. Phase 2 ran in the same window.
+
+- **Splice:** School at a Glance 1169 kept, 90 added, 0 dropped per locale.
+- **Copied by stamp:** the mission, plus the History title "The Honor Code", were copied from each
+  locale's Trinity Faith & Spiritual Life translation, so the two areas agree.
+- **Translation:** nine translators, one per locale, each in its own scratch folder. Their maps
+  were applied centrally by `of` after a scan (every English figure present; no empty value; no
+  bidi mark). 88 units per locale.
+- **Fixed centrally:**
+  - Outside glosses on Ground Zero were removed in ht, te, fa and ar.
+  - fr and it now read "11 septembre (9/11)" / "l’11 settembre (9/11)".
+  - In fa and ar, "Father “Smokey” Oats" is written in Latin. In the browser its quote marks had
+    drawn on the wrong side (fa `«Smokey «Oats`): a data fix, with no mark added.
+- **Checks:**
+  - build green;
+  - `check:runtime` all nine resolve; `check:live`, `check:dates` and `check:moneytext` pass;
+  - `check_figures.py` and `check:sepdrift` clean in all nine;
+  - `check:digits`: 810 units, 3 to review, all the deliberate "11 September (9/11)" (KEEP);
+  - `check:fr`, `check:fa`, `check:hi`, `check:bidi` and `check:spans` pass;
+  - `i18n:leaks`: the only Glance hit is "Trinity Fund, 2025–26" kept as a name (KEEP; the other
+    Trinity hits are older Course Offerings strings);
+  - `check_work_integrity.mjs`: only the splice growth, 1169 → 1259, one per locale as every
+    splice;
+  - hand spot-check in es and hi.
+- **Browser** (real Chrome, headless, every Glance card open):
+  - es, hi, fa, fr, te and it at 1280; fa, ar, bn and ht at 390;
+  - the four tiles as written, five cards, no English sentence left, no verify text, 0 overflow;
+  - the RTL History cards read in order after the fix (fa and ar screenshots checked).
+- **Audits** (all full sweeps by themselves, because `newContent.ts` has no scope rule):
+  - `audit:rtlpunct` passes in fa and ar.
+  - `audit:daterender` passes in all nine.
+  - `audit:moneyrender` reports only `$1,000` in Charlotte Catholic's live Latest News headline
+    and preview (es and fr). That section is never translated, the finding was already on `main`
+    (Prep's Phase 2 notes it), and it is out of scope. Trinity has no finding.
+- **Design project:**
+  - *Home* re-captured at `7a6bafaa` and verified byte for byte (19,764 bytes, artifact version
+    `1798081010-1d7a`).
+  - No page is captured from Trinity's area list (*School at a Glance Section* is Country Day,
+    *School Page (K-8)* is Prep).
+  - `design-sync.md` now covers thirteen schools. Its *Held by* counts were stale (11 / 10, from
+    before Prep); they are corrected to 13, with 12 for Finances.

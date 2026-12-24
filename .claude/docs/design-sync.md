@@ -176,14 +176,17 @@ with only existing shapes and **four cards**: it publishes no finances, so it ha
 project has no Gaston Day school page. Charlotte Prep (plan `addschoolglanceprep`, 2026-12-23) is the twelfth
 and the area's **first K–8 school**, with only existing shapes and all five cards; it shows in the
 project on the *School Page (K-8)* page (cards closed), which is captured from Charlotte Prep.
+Trinity Episcopal (plan `addschoolglancetrinity`, 2026-12-24) is the thirteenth and the second K–8
+school, with only existing shapes and all five cards; the project has no Trinity school page, so
+only *Home* was re-captured (its area counts moved). Every roster school now holds the area.
 
 | Card (link name) | Kind | Held by | Captured from | Deep link |
 |---|---|--:|---|---|
-| `students-and-campus` | grid | 11 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/students-and-campus |
-| `the-faculty` | grid, with a note | 11 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/the-faculty |
-| `accreditation-and-leadership` | entries (scrolling past six) | 11 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-country-day/#school-at-a-glance/accreditation-and-leadership |
-| `the-schools-finances` | grid, a linked cell title | 10 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/the-schools-finances |
-| `history` | entries in groups, scrolling | 11 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/history |
+| `students-and-campus` | grid | 13 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/students-and-campus |
+| `the-faculty` | grid, with a note | 13 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/the-faculty |
+| `accreditation-and-leadership` | entries (scrolling past six) | 13 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-country-day/#school-at-a-glance/accreditation-and-leadership |
+| `the-schools-finances` | grid, a linked cell title | 12 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/the-schools-finances |
+| `history` | entries in groups, scrolling | 13 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/history |
 
 Families Who Stay and Ask the School were removed (user, 2026-12-15); their links resolve to
 the area through the card-link fallback.
@@ -498,7 +501,7 @@ and needs `<out>/fonts/` from `--fonts` beside it when published.
 
 ```
 # Home
-npm run design:capture -- '--page' '/' '--name' 'Home' '--out' <out> '--refs' 'Home page' '--sha' '876130aa' '--card-links' 'off' '--interactive' 'the school cards and the language menu'
+npm run design:capture -- '--page' '/' '--name' 'Home' '--out' <out> '--refs' 'Home page' '--sha' '7a6bafaa' '--card-links' 'off' '--interactive' 'the school cards and the language menu'
 
 # Compare Schools
 npm run design:capture -- '--page' '/compare/?topic=college-support&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day' '--name' 'Compare Schools' '--out' <out> '--refs' 'every high school, College Support (the default Compare topic)' '--sha' 'de39229f' '--card-links' 'off' '--interactive' 'the topic and school pickers, row tips and the leader tint'
