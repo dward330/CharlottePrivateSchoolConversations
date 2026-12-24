@@ -36,7 +36,8 @@ export function sourceLabel(t: TFunction, label: string): string {
   // Both spellings occur in the data: The Arts and After School use the American
   // "synthesized", College Support the British "synthesised". Matching only one
   // shipped the other untranslated for a whole stage.
-  if (/^Verdict synthesi[sz]ed by the researcher/.test(label)) {
+  // Charlotte Prep's two verdict cards drop "by the researcher" (plan voicepass5).
+  if (/^Verdict synthesi[sz]ed (by the researcher )?from the sources/.test(label)) {
     return label.includes('1a–1d')
       ? t('cardLabels.verdictSynthesized_1a1d', { defaultValue: label })
       : t('cardLabels.verdictSynthesized', { defaultValue: label })
@@ -46,8 +47,9 @@ export function sourceLabel(t: TFunction, label: string): string {
   // line was a real citation; these are not. They tell a family how far to trust
   // the card they sit under — a provenance hedge, not a document name — so by the
   // same uniform test they are chrome. "Staff backgrounds"/"Staff details" differ
-  // only in that one noun across two topics, hence one key for both.
-  if (/^Staff (backgrounds|details) partly from aggregated/.test(label)) {
+  // only in that one noun across two topics, hence one key for both. #206 put
+  // "Method: " in front of both, which hid them from this match until voicepass5.
+  if (/^(Method: )?staff (backgrounds|details) partly from aggregated/i.test(label)) {
     return t('cardLabels.staffFromAggregated', { defaultValue: label })
   }
   if (/^Aggregator score ranges consulted/.test(label)) {

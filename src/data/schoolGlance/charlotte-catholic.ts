@@ -238,7 +238,7 @@ export const charlotteCatholic: SchoolGlanceProgram = {
           {
             chip: { word: 'accredited' },
             title: 'Lumen Accreditation',
-            text: 'From The Catholic University of America. The school shows its seal on every page of its website and calls itself “fully accredited.”',
+            text: 'From The Catholic University of America. The school says it is fully accredited, and it shows its accreditation seal on every page of its website.',
           },
           {
             chip: { word: 'head' },

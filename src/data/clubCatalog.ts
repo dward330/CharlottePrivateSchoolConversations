@@ -127,7 +127,7 @@ const CHARLOTTE_LATIN: ClubCatalog = {
     },
     {
       label: 'Lower School (TK–5)',
-      text: "Enrichment-based (Hawks' Club + Enrichment blocks), not a club roster — structural, not a gap",
+      text: "Enrichment-based by design (Hawks' Club + Enrichment blocks), rather than a club roster",
       tag: 'Structural',
     },
   ],
@@ -302,7 +302,7 @@ const CHARLOTTE_COUNTRY_DAY: ClubCatalog = {
   divisions: [
     {
       label: 'Also on offer',
-      text: 'The Upper School page cites "nearly 50 clubs" and the 2025–26 School Profile lists "45 different clubs and activities." The school also runs 9 Upper School affinity groups (DEIB page). It has 5 Upper School honor societies, or 6 with the Middle School’s NJHS.',
+      text: 'The school says the Upper School has nearly 50 clubs, and its 2025–26 School Profile counts 45 clubs and activities. The school also runs 9 Upper School affinity groups. It has 5 Upper School honor societies, or 6 with the Middle School’s NJHS.',
       tag: 'School-reported',
     },
   ],
@@ -324,8 +324,8 @@ const CHARLOTTE_COUNTRY_DAY: ClubCatalog = {
 // programs (robotics deep-dive, DECA/MUN results) keep their own cards.
 const CANNON: ClubCatalog = {
   verdict:
-    'One consolidated view of every student organization Cannon names directly, across Upper, Middle, and Lower School — the school publishes no chartered directory, so this is representative, not exhaustive.',
-  verdictHint: 'Filter the named spine by interest; the full roster shifts year to year and is not fully disclosed.',
+    'Here is every student organization Cannon names, across Upper, Middle, and Lower School. The school does not publish a full club list, so there may be more.',
+  verdictHint: 'Filter the clubs by interest. The full list changes from year to year, and the school does not publish all of it.',
   countNoun: 'named orgs',
   categories: [
     { key: 'comp', short: 'Competitive', full: 'Competitive program' },
@@ -350,7 +350,7 @@ const CANNON: ClubCatalog = {
     { name: 'Upper School Student Council', cat: 'gov', note: 'Elected Upper School student governance body' },
     { name: 'Middle School Student Council', cat: 'gov', note: 'Grades 5–8, ~4 elected students per grade; plans events and supports student life' },
     { name: 'Lower School Student Council', cat: 'gov', note: 'Elected Lower School leadership; year-long core-values initiatives' },
-    { name: 'Honor Council', cat: 'gov', note: 'Student-elected Upper School body, which the school calls “a model of community governance and integrity”' },
+    { name: 'Honor Council', cat: 'gov', note: 'Student-elected Upper School body; the school sees it as a model of community governance and integrity' },
     // Service (named clubs / teams)
     { name: 'Habitat Club', cat: 'svc', note: 'Upper School service club; Habitat for Humanity builds incl. Winterm trips' },
     { name: 'Special Olympics Team (MS)', cat: 'svc', note: 'Middle School team coordinating volunteers for the Special Olympics of Cabarrus County' },
@@ -359,7 +359,7 @@ const CANNON: ClubCatalog = {
     // Publications
     { name: 'Yearbook (The Flashback)', cat: 'media', note: 'Active Upper School publication with student editors and a dedication ceremony' },
     // Interest
-    { name: 'Star Wars Club', cat: 'interest', note: 'Cited as a representative “fun and adventurous” Upper School interest club' },
+    { name: 'Star Wars Club', cat: 'interest', note: 'Upper School interest club; one the school describes as fun and adventurous' },
   ],
   divisions: [
     {
@@ -369,7 +369,7 @@ const CANNON: ClubCatalog = {
     },
     {
       label: 'Lower School (JrK–4)',
-      text: 'Instead of a roster of standing interest clubs, this division runs on: elected student leadership · signature traditions · Adaptive Expertise (AE) “passion class” days · after-school enrichment (After School Program + Beyond the Bell). That is a difference in structure, not a gap.',
+      text: 'Instead of a roster of standing interest clubs, this division runs on: elected student leadership · signature traditions · Adaptive Expertise (AE) “passion class” days · after-school enrichment (After School Program + Beyond the Bell). It is simply set up differently.',
       tag: 'Structural',
     },
     {
@@ -422,8 +422,8 @@ const CHARLOTTE_CHRISTIAN: ClubCatalog = {
     { name: 'National Honor Society', cat: 'honor', note: 'Academic honor society' },
     { name: 'Spanish National Honor Society', cat: 'honor', note: 'Spanish-language honor society' },
     { name: 'Tri-M Music Honor Society', cat: 'honor', note: 'Music honor society' },
-    { name: 'National Art Honor Society', cat: 'honor', note: 'Visual-arts honor society (retained per the series rule)' },
-    { name: 'International Thespian Society', cat: 'honor', note: 'Theater honor society (retained per the series rule)' },
+    { name: 'National Art Honor Society', cat: 'honor', note: 'Visual-arts honor society' },
+    { name: 'International Thespian Society', cat: 'honor', note: 'Theater honor society' },
     // Leadership / media (3)
     { name: 'Prefect Leadership System', cat: 'lead', note: 'Nine student leadership roles across the Upper School' },
     { name: 'Knights Knews', cat: 'lead', note: 'Student broadcast / news media program' },
@@ -434,7 +434,7 @@ const CHARLOTTE_CHRISTIAN: ClubCatalog = {
   divisions: [
     {
       label: 'Middle School (5–8)',
-      text: 'Named minimum: Mountain Biking, Wrestling, Chess (incl. a competitive Chess Team), Baseball, Cheer and Esports, plus a Global Knights student group — some offerings are schedule-embedded and not posted publicly, so this is a floor, not a total.',
+      text: 'The clubs we can name are Mountain Biking, Wrestling, Chess (incl. a competitive Chess Team), Baseball, Cheer and Esports, plus a Global Knights student group. Some offerings are built into the school schedule and not posted publicly, so there may be more.',
       tag: 'Named minimum',
     },
     {
@@ -444,7 +444,7 @@ const CHARLOTTE_CHRISTIAN: ClubCatalog = {
     },
     {
       label: 'Count & scope',
-      text: '38 named organizations counted here, JK–12 (23 Upper + 7 Middle + 8 Lower). There is no single published directory. Left out as non-clubs: the “kingdom” system, Reading Knights, Knights Serve, and parent and community groups (PTF, boosters, etc.). Knights Nations Club, named in an undated school article, is not on the Upper School clubs list and is not counted. Could not confirm: a Middle School student council or an NJHS chapter.',
+      text: 'We count 38 named organizations here, JK–12 (23 Upper + 7 Middle + 8 Lower). The school does not publish a single directory. We left out groups that are not clubs: the “kingdom” system, Reading Knights, Knights Serve, and parent and community groups (PTF, boosters, etc.). Knights Nations Club is in an undated school article but not on the Upper School clubs list, so we do not count it. Ask the school whether it has a Middle School student council or an NJHS chapter.',
       tag: 'School-reported',
     },
   ],
@@ -470,7 +470,7 @@ const CHARLOTTE_CHRISTIAN: ClubCatalog = {
 // Society, MS Board Game Club) were removed.
 const COVENANT_DAY: ClubCatalog = {
   verdict:
-    'A documented floor of Upper School clubs and honor societies — the school publishes no directory, so this is what its own pages confirm.',
+    'These are the Upper School clubs and honor societies the school names on its pages. The school does not publish a club directory, so there may be more.',
   verdictHint: 'Filter by category to see the clubs in each area.',
   countNoun: 'documented orgs',
   categories: [
@@ -521,7 +521,7 @@ const DAVIDSON_DAY: ClubCatalog = {
   clubs: [
     { name: 'Student Belonging Council', cat: 'lead', note: 'Developed by students; started hosting monthly belonging forums in 2020' },
     { name: 'Upper School Belonging Council', cat: 'lead', note: 'Upper School student leaders with a faculty sponsor' },
-    { name: 'Upper School Community Engagement Council', cat: 'svc', note: 'The school says it “demonstrates a deep commitment to service and leadership”' },
+    { name: 'Upper School Community Engagement Council', cat: 'svc', note: 'The school says it shows a deep commitment to service and leadership' },
     { name: 'National Honor Society', cat: 'honor', note: '28 members in the Class of 2025' },
   ],
   divisions: [
@@ -615,7 +615,7 @@ const HICKORY_GROVE_CHRISTIAN: ClubCatalog = {
   divisions: [
     {
       label: 'No published club list',
-      text: 'The school’s site has no clubs or activities page. Its High School page sets aside “time during the school day for student clubs to meet,” but no list of those clubs is published.',
+      text: 'The school’s site does not have a clubs or activities page. The High School sets aside time during the school day for student clubs to meet, but the school does not publish a list of those clubs.',
       tag: 'Not published',
     },
     {
@@ -784,7 +784,7 @@ const CHARLOTTE_CATHOLIC: ClubCatalog = {
     },
     {
       label: 'Membership size',
-      text: 'The directory publishes advisors and rooms but no membership numbers, application process or meeting schedule, so how large or selective any given club is cannot be judged from it.',
+      text: 'The directory gives advisors and rooms but not membership numbers, how to apply or a meeting schedule. To learn how large or selective a club is, ask its advisor.',
       tag: 'Not published',
     },
   ],
@@ -859,7 +859,7 @@ const TRINITY_EPISCOPAL: ClubCatalog = {
     {
       name: 'Young Children of Color',
       cat: 'aff',
-      note: 'Lower School — named in the 2026-27 School Profile. The school describes its affinity groups as "inclusive spaces for students and adults that are built around shared identities and experiences"',
+      note: 'Lower School, from the 2026-27 School Profile. The school describes its affinity groups as inclusive spaces for students and adults, built around shared identities and experiences',
     },
     {
       name: 'Young People of Color',
@@ -879,12 +879,12 @@ const TRINITY_EPISCOPAL: ClubCatalog = {
     {
       name: 'Invisible Differences',
       cat: 'aff',
-      note: 'Listed among Middle School clubs and groups in the 2026-27 School Profile and nowhere else on the site; no description is published',
+      note: 'One of the Middle School clubs and groups in the 2026-27 School Profile. The school does not publish a description',
     },
     {
       name: 'Mock Trial',
       cat: 'comp',
-      note: 'Middle School — one of the 7th–8th grade electives, listed as "Mock Trial and Speech & Debate", running on alternating days all year. Coached by Jennifer Bader, the school’s Mock Trial and Speech and Debate Coach',
+      note: 'Middle School — part of the Mock Trial and Speech & Debate elective for 7th–8th grade, which runs on alternating days all year. Coached by Jennifer Bader, the school’s Mock Trial and Speech and Debate Coach',
     },
     {
       name: 'Speech & Debate',
@@ -894,22 +894,22 @@ const TRINITY_EPISCOPAL: ClubCatalog = {
     {
       name: 'Odyssey of the Mind',
       cat: 'comp',
-      note: 'Named in the 2026-27 School Profile and nowhere else on the site; no description, advisor or competition result is published',
+      note: 'From the 2026-27 School Profile. The school does not publish a description, advisor or competition results',
     },
     {
       name: 'Monday Math Mania',
       cat: 'comp',
-      note: 'Named in the 2026-27 School Profile and nowhere else on the site; no description is published',
+      note: 'From the 2026-27 School Profile. The school does not publish a description',
     },
     {
       name: 'Creative Writing',
       cat: 'comp',
-      note: 'Named in the 2026-27 School Profile as a Middle School club; the phrase appears elsewhere on the site only as a teacher’s conference topic, never as a club',
+      note: 'A Middle School club, from the 2026-27 School Profile. The school does not publish a description',
     },
     {
       name: 'Honor Council',
       cat: 'lead',
-      note: 'Middle School — "Each fall, Middle School students elect their peers to serve on the Honor Council," which holds classmates to the Middle School Pledge. The Honor Code was written by Middle School students and adopted in 2003',
+      note: 'Middle School — each fall, students elect their peers to serve on the Honor Council, which holds classmates to the Middle School Pledge. The Honor Code was written by Middle School students and adopted in 2003',
     },
     {
       name: 'Koinonia Representatives',
@@ -919,27 +919,27 @@ const TRINITY_EPISCOPAL: ClubCatalog = {
     {
       name: 'Climate Justice',
       cat: 'lead',
-      note: 'Named in the 2026-27 School Profile and nowhere else on the site; no description, advisor or activity is published',
+      note: 'From the 2026-27 School Profile. The school does not publish a description, advisor or activities',
     },
     {
       name: 'Spirituality and Chapel Music',
       cat: 'spirit',
-      note: 'In February 2026 the school announced "the creation of a Chapel Music Affinity Group in Middle School." Matt Moorman is Middle School Chaplain and Music Chaplain. Around it: biweekly Lower School chapels, a weekly Middle School chapel on Wednesdays, and a K–8 chapel every Friday in the Gym',
+      note: 'In February 2026 the school announced a new Chapel Music Affinity Group in Middle School. Matt Moorman is Middle School Chaplain and Music Chaplain. Around it: biweekly Lower School chapels, a weekly Middle School chapel on Wednesdays, and a K–8 chapel every Friday in the Gym',
     },
     {
       name: 'Girls on the Run & Let Me Run',
       cat: 'act',
-      note: 'Lower School — named as one entry, "Girls on the Run & Let Me Run", in the 2026-27 School Profile. Trinity Extended Day also offers "boys and girls run clubs" among its paid seasonal enrichments',
+      note: 'Lower School — Girls on the Run & Let Me Run, from the 2026-27 School Profile. Trinity Extended Day also offers boys and girls run clubs among its paid seasonal enrichments',
     },
     {
       name: 'Chess Club',
       cat: 'spec',
-      note: 'Listed as a Lower School club in the School Profile. On the site it appears as a paid Trinity Extended Day enrichment: "seasonal enrichments are offered for an additional fee. These include chess club, boys and girls run clubs, music lessons, and much more."',
+      note: 'A Lower School club, from the School Profile. Trinity Extended Day also offers chess club as a seasonal enrichment for an additional fee, along with boys and girls run clubs, music lessons and much more',
     },
     {
       name: 'Radagast Rabies',
       cat: 'spec',
-      note: 'Named in the 2026-27 School Profile and nowhere else on the site; no description of any kind is published, and the name gives no clue to its purpose',
+      note: 'From the 2026-27 School Profile. The school does not publish a description, so ask what the club does',
     },
   ],
   // No `divisions` (user, 2026-09-16). The four notes here — no clubs page, the
@@ -1008,7 +1008,7 @@ const CHARLOTTE_PREP: ClubCatalog = {
   divisions: [
     {
       label: 'Joy Term (K–8)',
-      text: 'Each January since 2025, "over 20 mini-courses" — from Juggling and Prep Poetry Jam to Show Choir and Surviving the Zombie Apocalypse — with each student taking 3 to 4.',
+      text: 'Each January since 2025, over 20 mini-courses — from Juggling and Prep Poetry Jam to Show Choir and Surviving the Zombie Apocalypse — with each student taking 3 to 4.',
       tag: 'School-reported',
     },
     {

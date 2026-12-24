@@ -81,7 +81,7 @@ const PROVIDENCE_DAY: ClubClusters = {
       oneLiner: 'Speech & Debate, Mock Trial, Model U.N., World Quest, Quiz Bowl',
       evidence: 'reported',
       evidenceLabel: 'Official list',
-      note: "Five civic and rhetoric programs confirmed on the official Upper School list. Event placements are largely not public — existence, not results, is what's confirmed.",
+      note: "Five civic and rhetoric programs from the school’s Upper School list. Their event results are largely not public.",
       source: "Upper School Club List '25–26",
     },
     {
@@ -142,7 +142,7 @@ const CHARLOTTE_LATIN: ClubClusters = {
       oneLiner: "Div B (MS) + Div C (US); reached the NC state tournament in '26",
       evidence: 'verified',
       evidenceLabel: 'Verified entry',
-      note: "Appearing in the '26 NC State Tournament field confirms the Div C team advanced past regionals. The public result table doesn't list a confirmed finishing rank, so no placement is claimed.",
+      note: "The Div C team advanced past regionals to the '26 NC State Tournament. Its finishing rank there is not published.",
       source: "NC Science Olympiad; Duosmium '26 NC State (Div. C)",
     },
     {
@@ -234,7 +234,7 @@ const CHARLOTTE_CHRISTIAN: ClubClusters = {
       oneLiner: 'Competitive Middle School team — earned 2nd place at a tournament',
       evidence: 'verified',
       evidenceLabel: 'Verified — event',
-      note: 'Chess is a Middle School after-school club with a competitive team; school news reported the team earning second place at a tournament ("Making Their Move"). It is the one documented competitive result in this slate.',
+      note: 'Chess is a Middle School after-school club with a competitive team; school news reported the team earning second place at a tournament ("Making Their Move"). It is the one competition result the school shares for these clubs.',
       source: 'charlottechristian.com — Middle School; CCS News',
     },
     {
@@ -273,18 +273,18 @@ const CHARLOTTE_COUNTRY_DAY: ClubClusters = {
     },
     {
       name: 'Robotics',
-      oneLiner: 'Confirmed by name through student profiles; no results published',
+      oneLiner: 'Mentioned in the school’s student profiles; it does not publish results',
       evidence: 'reported',
       evidenceLabel: 'Named only',
-      note: 'Robotics is confirmed by name via student profiles in the news archive, but no public competition results (FIRST, VEX, or similar) surfaced for the Upper School program.',
+      note: 'The school mentions robotics in its student profiles. It does not publish competition results (FIRST, VEX or similar) for the Upper School program.',
       source: 'charlottecountryday.org — school news (scholarship nominee profiles)',
     },
     {
       name: 'World Quest',
-      oneLiner: 'First place at Academic WorldQuest “nearly every year,” the school says',
+      oneLiner: 'First place at Academic WorldQuest nearly every year, the school says',
       evidence: 'reported',
       evidenceLabel: 'School-reported',
-      note: 'The school’s International Studies page says students “finish in first place at the Academic WorldQuest competition nearly every year.” It also counts 23 wins across Academic WorldQuest, Euro Challenge and Model UN conferences combined. It does not list the years.',
+      note: 'The school says its students finish in first place at the Academic WorldQuest competition nearly every year. It also counts 23 wins across Academic WorldQuest, Euro Challenge and Model UN conferences combined. It does not list the years.',
       source: 'charlottecountryday.org/cd-education/international-studies — International Studies',
     },
     {
@@ -331,7 +331,7 @@ const DAVIDSON_DAY: ClubClusters = {
 // documented floor. The two third-party-roster rows (STEM clubs, language
 // clubs) were removed (user, 2026-11-10: school sources only for every club list; plan plainclubs). From src/content/student-clubs/covenant-day.json.
 const COVENANT_DAY: ClubClusters = {
-  verdict: 'A documented floor of a slate; Mock Trial carries the statewide result.',
+  verdict: 'These are the clubs the school names, and there may be more. Mock Trial has the statewide result.',
   verdictHint: 'Open any row for the full research note and its source.',
   rows: [
     {
@@ -339,7 +339,7 @@ const COVENANT_DAY: ClubClusters = {
       oneLiner: 'Courtroom artist: regional champion, 2025 NC state runner-up',
       evidence: 'verified',
       evidenceLabel: 'Verified — NC Mock Trial',
-      note: 'The school’s flagship competitive club, named on its own high-school page. NC Mock Trial Program records show a "Covenant Day School Blue" team. The suffix implies more than one team. A courtroom artist on that team won the courtroom-artist regional in Hickory and finished as 2025 State Champion Courtroom Artist runner-up.',
+      note: 'The school’s flagship competitive club. The NC Mock Trial Program lists the school’s team as Covenant Day School Blue, so there may be more than one. A courtroom artist on that team won the courtroom-artist regional in Hickory and finished as 2025 State Champion Courtroom Artist runner-up.',
       source: 'ncmocktrial.org — regional & state courtroom-artist results',
     },
     {
@@ -381,7 +381,7 @@ const CARMEL_CHRISTIAN: ClubClusters = {
       oneLiner: 'No standing robotics, debate, Model UN, mock trial, quiz bowl, or DECA club',
       evidence: 'reported',
       evidenceLabel: 'Confirmed absent',
-      note: 'The handbook and the live site confirmed that none of the usual academic-competition clubs runs as a standing Upper School organization. Clubs are started by students through an application. So any such club would depend on students applying to start it in a given year. Chess appears only as an Extended-Day enrichment class.',
+      note: 'None of the usual academic-competition clubs runs as a standing Upper School organization. Clubs are started by students through an application. So any such club would depend on students applying to start it in a given year. Chess appears only as an Extended-Day enrichment class.',
       source: 'carmelchristian.org — Family Handbook (2021–22 ed.) and live site',
     },
   ],
@@ -406,7 +406,7 @@ const GASTON_DAY: ClubClusters = {
       oneLiner: 'Qualified for TSA VEX Nationals in 2023 — its first year of competing',
       evidence: 'verified',
       evidenceLabel: 'Verified — event',
-      note: 'Alongside the robotics club, Robotics (H) and Engineering (H) run as Upper School courses. A renovated makerspace supports them, with 3-D printers, laser cutters and CNC machines. On the club itself, the school\'s own profile states it plainly: "After years of operating a joint-school robotics team competing in FIRST Robotics where they placed 4th in state level competition, Gaston Day launched its own VEX Robotics Club and qualified for Technology Student Association VEX Nationals in 2023, the first year of joining the competition."',
+      note: 'Alongside the robotics club, Robotics (H) and Engineering (H) run as Upper School courses. A renovated makerspace supports them, with 3-D printers, laser cutters and CNC machines. For years Gaston Day ran a joint-school team in FIRST Robotics, which placed 4th in state level competition. It then launched its own VEX Robotics Club. That club qualified for Technology Student Association VEX Nationals in 2023, its first year in the competition.',
       source: 'gastonday.org — Academic Profile 2025-2026 (Signature Learning Experiences)',
     },
     {
@@ -414,7 +414,7 @@ const GASTON_DAY: ClubClusters = {
       oneLiner: 'Blutopia, Yearbook',
       evidence: 'verified',
       evidenceLabel: 'Verified — award',
-      note: 'Blutopia is the one publication with a documented award record. The magazine is entirely student-developed, created and published. Blutopia has taken numerous Scholastic Art and Writing Awards. It is also consistently recognized in the North Carolina Scholastic Media Association\'s Literary Magazine Contest. The school does not publish award counts or years, so the word "numerous" comes from the school itself.',
+      note: 'Blutopia is the one publication with a published award record. The magazine is entirely student-developed, created and published. The school says it has taken numerous Scholastic Art and Writing Awards. It is also consistently recognized in the North Carolina Scholastic Media Association\'s Literary Magazine Contest. The school does not publish award counts or years.',
       source: 'gastonday.org — Academic Profile 2025-2026 (Signature Learning Experiences)',
     },
     {
@@ -422,7 +422,7 @@ const GASTON_DAY: ClubClusters = {
       oneLiner: 'National Honor Society',
       evidence: 'reported',
       evidenceLabel: 'Named only',
-      note: 'The school names one honor society. NHS members carry a 40-hour annual service requirement against the school-wide 25 — the one induction-adjacent figure the school publishes. No GPA thresholds, chapter name or member count is published, and the profile does not mention the National Merit program at all.',
+      note: 'The school names one honor society. NHS members have a 40-hour annual service requirement, against the school-wide 25. The school does not publish GPA thresholds, a chapter name or a member count, and its profile does not mention the National Merit program.',
       source: 'gastonday.org — Academic Profile 2025-2026',
     },
   ],
@@ -442,10 +442,10 @@ const CHARLOTTE_CATHOLIC: ClubClusters = {
   rows: [
     {
       name: 'Speech and Debate',
-      oneLiner: 'The one club with a documented competitive record — but it is from 2017',
+      oneLiner: 'The one club with published competition results, from 2017',
       evidence: 'reported',
       evidenceLabel: 'School news — stale',
-      note: 'Diocesan coverage records a North Carolina state runner-up finish and a Program Oral Interpretation state champion. That coverage is from 2017, so no current standing can be claimed. The 2026–27 directory lists Mrs. Montague as advisor, in Room 308.',
+      note: 'The diocese reported a North Carolina state runner-up finish and a Program Oral Interpretation state champion. That was in 2017, so ask the school how the team is doing now. Mrs. Montague is the 2026–27 advisor, in Room 308.',
       source: 'catholicnewsherald.com (2017); clubs directory',
     },
     {
@@ -462,7 +462,7 @@ const CHARLOTTE_CATHOLIC: ClubClusters = {
       oneLiner: 'Robotics, Health Occupations Students of America, Science Interest, Finance',
       evidence: 'reported',
       evidenceLabel: 'Named only',
-      note: 'Robotics exists to "promote STEAM in Charlotte Catholic and allow members to get hands-on experience" under Mr. Tucker in Room 512. But no competition circuit, team number or result is published for it. Health Occupations Students of America and the Science Interest Club are new to the 2026–27 directory and publish no description yet. Finance is a career-exploration club, not a competitive team.',
+      note: 'Robotics promotes STEAM at Charlotte Catholic and gives members hands-on experience, under Mr. Tucker in Room 512. The school does not publish a competition circuit, team number or result for it. Health Occupations Students of America and the Science Interest Club are new to the 2026–27 directory and do not have a description yet. Finance is a career-exploration club, not a competitive team.',
       source: 'Clubs directory',
     },
     {
@@ -517,7 +517,7 @@ const TRINITY_EPISCOPAL: ClubClusters = {
       oneLiner: 'A 7th–8th grade elective with its own coach',
       evidence: 'reported',
       evidenceLabel: 'School-published',
-      note: 'Mock Trial is part of the Middle School schedule. 7th and 8th graders can choose "Mock Trial and Speech & Debate" as an elective. It runs "on alternating days for the entire academic year." Jennifer Bader is the Public Speaking Teacher and the Mock Trial and Speech and Debate Coach. No current competition result is published.',
+      note: 'Mock Trial is part of the Middle School schedule. 7th and 8th graders can choose Mock Trial and Speech & Debate as an elective. It runs on alternating days for the entire academic year. Jennifer Bader is the Public Speaking Teacher and the Mock Trial and Speech and Debate Coach. No current competition result is published.',
       source: 'tescharlotte.org — Middle School page (Middle School Electives); staff directory',
     },
     {
@@ -525,7 +525,7 @@ const TRINITY_EPISCOPAL: ClubClusters = {
       oneLiner: 'A 7th-grade trimester course, and part of the 7th–8th elective',
       evidence: 'reported',
       evidenceLabel: 'School-published',
-      note: 'The 7th-grade course teaches "effective communication, critical thinking, and persuasive argumentation," and it "meets every other day for one trimester." Students can continue in the Mock Trial and Speech & Debate elective in 7th and 8th grade. Jennifer Bader coaches both.',
+      note: 'The 7th-grade course teaches effective communication, critical thinking and persuasive argument, and it meets every other day for one trimester. Students can continue in the Mock Trial and Speech & Debate elective in 7th and 8th grade. Jennifer Bader coaches both.',
       source: 'tescharlotte.org — Middle School page (7th Grade Speech and Debate; Middle School Electives); 2026-27 School Profile (PDF)',
     },
     {
@@ -533,7 +533,7 @@ const TRINITY_EPISCOPAL: ClubClusters = {
       oneLiner: 'Elected by Middle School students each fall; Honor Code written by students, adopted 2003',
       evidence: 'reported',
       evidenceLabel: 'School-published',
-      note: '"Each fall, Middle School students elect their peers to serve on the Honor Council." It holds classmates "to the expectations set out in the Middle School Pledge." The Honor Code was written by a group of Middle School students and adopted in 2003. The Honor Council is the school’s only confirmed honor or leadership body. There is no National Junior Honor Society and no Student Council anywhere on the site or in the School Profile, despite third-party pages claiming both.',
+      note: 'Each fall, Middle School students elect their peers to serve on the Honor Council. It holds classmates to the expectations in the Middle School Pledge. The Honor Code was written by a group of Middle School students and adopted in 2003. The Honor Council is the one honor or leadership body the school lists. It does not list a National Junior Honor Society or a Student Council.',
       source: 'tescharlotte.org — The Honor Code (about-us/the-honor-code)',
     },
     {
@@ -543,7 +543,7 @@ const TRINITY_EPISCOPAL: ClubClusters = {
       evidenceLabel: 'Single-source',
       // Zero-hit search framing removed 2026-09-16 (apparatus); the substantive
       // points — no competitive claim, and the two dropped clubs — remain.
-      note: 'Odyssey of the Mind is a national creative problem-solving competition at other schools. But no Trinity participation or result is published, so this row claims no competitive result.',
+      note: 'Odyssey of the Mind is a national creative problem-solving competition at other schools. Trinity does not publish whether its club competes, or any results.',
       source: 'tescharlotte.org — 2026-27 School Profile (PDF)',
     },
   ],

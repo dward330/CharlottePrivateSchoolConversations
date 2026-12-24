@@ -48,16 +48,16 @@ const PROFILE_2627 =
 export const cannon: ClubsProgram = {
   affinity: {
     headline:
-      'Cannon confirms affinity groups run in the Upper School — but never names a single one.',
+      'Cannon has affinity groups in the Upper School, but it does not publish their names.',
     subhead:
-      'Everything below is what the school does publish; the roster itself is the gap, and it is the most useful thing a parent can know before a tour.',
+      'Here is what the school shares. The list of groups is not published, so it is a useful thing to ask about before a tour.',
     umbrella: undefined,
     groups: [],
     strips: [
       {
         title: 'What is published',
         hint: '· Upper School',
-        text: '"We have a rich club life, ranging from the significant such as our Affinity Groups, to fun and adventurous clubs like the Star Wars Club, and service-based clubs such as the Habitat Club." Clubs are student-led and faculty-supported, meeting during and after school. That sentence is the entire published record.',
+        text: 'The school describes a rich club life. It ranges from its Affinity Groups to fun and adventurous clubs like the Star Wars Club and service clubs such as the Habitat Club. Clubs are student-led and faculty-supported, meeting during and after school. The school does not publish more about the affinity groups.',
       },
       {
         title: 'Middle & Lower School',
@@ -85,14 +85,14 @@ export const cannon: ClubsProgram = {
     headline:
       'Service is explicitly not a graduation requirement — and Upper Schoolers still log almost 10,000 hours a year.',
     subhead:
-      'The school frames this as evidence of commitment rather than compliance. It backs that up with a capstone project that every senior completes and a week-long hands-on program.',
+      'The school sees this as a sign of commitment rather than compliance. There is also a capstone project that every senior completes and a week-long hands-on program.',
     programs: [
       {
         value: '~10,000',
         valueLabel: 'service hours a year · Upper School',
         name: 'Service without a requirement',
         detail:
-          '"Although service is not a graduation requirement at Cannon, students\' deep sense of commitment and personal responsibility is evidenced by the collective completion of almost 10,000 service hours each year through school-wide projects and individual efforts."',
+          'Service is not a graduation requirement at Cannon. The school says students together still complete almost 10,000 service hours each year, through school-wide projects and individual efforts. It sees that as a sign of their deep commitment and personal responsibility.',
         source: { label: 'Upper School', url: UPPER_SCHOOL },
       },
       {
@@ -108,7 +108,7 @@ export const cannon: ClubsProgram = {
         valueLabel: 'experience tracks · one week each January',
         name: 'Winterm',
         detail:
-          'A week-long hands-on program after winter break that "challenges students to think critically and practically, to serve others," with service options such as a Sea Island Habitat for Humanity trip and a food-bank week on hunger and food waste. The page names three tracks: the First & Second Year Experience (local community), the Junior Experience (professional skills) and Trips and Certifications. The school says the week is "broken into four experiences."',
+          'A week-long hands-on program after winter break. The school says it challenges students to think critically and practically, and to serve others. Service options include a Sea Island Habitat for Humanity trip and a food-bank week on hunger and food waste. The school describes three tracks: the First & Second Year Experience (local community), the Junior Experience (professional skills) and Trips and Certifications. The school mentions four experiences in all, so ask what the fourth one is.',
         source: { label: 'Winterm', url: WINTERM },
       },
     ],

@@ -63,3 +63,9 @@ student is named.
   not grade-specific, so it is applied to JK, K and 6th alike. No grade-level application
   deadline is published on any live page. `adm-deadline-k-split` repeats `adm-deadline-k`
   above (same value).
+
+### Re-verification 2026-12-24 (plan voicepass5, implement)
+
+Read in Claude in Chrome. https://www.davidsonday.org/enrollment-instructions still says "Once the signed enrollment
+contract is submitted, the enrollment deposit will be drafted immediately from the bank account on file." No amount is
+given. The `adm-deposit` cell now names that trigger.

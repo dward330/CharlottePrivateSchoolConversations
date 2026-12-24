@@ -85,7 +85,7 @@ export const trinityEpiscopal: ClubsProgram = {
     umbrella: {
       name: 'Belonging and Community Engagement',
       detail:
-        'led by Ayeola Elias, Assistant Head of School for Belonging and Community Engagement · "Affinity groups in Lower and Middle School are inclusive spaces for students and adults that are built around shared identities and experiences."',
+        'led by Ayeola Elias, Assistant Head of School for Belonging and Community Engagement · The school describes its Lower and Middle School affinity groups as inclusive spaces for students and adults, built around shared identities and experiences.',
     },
     groups: [
       {
@@ -113,7 +113,7 @@ export const trinityEpiscopal: ClubsProgram = {
       {
         title: 'Lower School',
         hint: '· grades K–5',
-        text: 'Young Children of Color is a Lower School group. Also in the Lower School: 12 Tribes of Trinity, co-ed groups across grades 3–5, each “led by 2 adult staculty members.”',
+        text: 'Young Children of Color is a Lower School group. Also in the Lower School: 12 Tribes of Trinity, co-ed groups across grades 3–5, each led by 2 adult faculty or staff members.',
       },
       {
         title: 'Middle School',
@@ -127,7 +127,7 @@ export const trinityEpiscopal: ClubsProgram = {
       },
       {
         title: 'In chapel',
-        text: 'K-8 chapels celebrate the community\'s diversity "through services for Hispanic Heritage Month, Black History Month, the Jewish High Holy Days, and others." The 2026-27 calendar includes a K-8 Chapel for Diwali.',
+        text: 'K-8 chapels celebrate the community\'s diversity through services for Hispanic Heritage Month, Black History Month, the Jewish High Holy Days and others. The 2026-27 calendar includes a K-8 Chapel for Diwali.',
       },
     ],
     leadershipTitle: 'Who runs it',
@@ -154,7 +154,7 @@ export const trinityEpiscopal: ClubsProgram = {
     headline:
       'Every grade from Kindergarten to 7 partners with a named community organization — 10 partners in all — and 8th grade turns it into advocacy.',
     subhead:
-      'This is part of the curriculum, not a volunteer club: "Each grade partners with a community organization whose mission and services are related to curricular goals. Our students address real community needs in ways that are connected to and informed by their classroom learning."',
+      'This is part of the curriculum, not a volunteer club. Each grade partners with a community organization whose work relates to what students are learning. The school says students address real community needs in ways that connect to their classroom learning.',
     programs: [
       {
         value: '10',
@@ -177,7 +177,7 @@ export const trinityEpiscopal: ClubsProgram = {
         valueLabel: 'advocacy trips in 2025-26 · Raleigh and Washington, D.C.',
         name: 'Advocacy and Social Action — the 8th-grade capstone',
         detail:
-          'In the Social Issues Seminar, eighth graders pick a social issue, study it, and plan how to advocate for it. Then they "implement that plan during an advocacy trip to Washington, D.C., in May." In 2025-26 the class also studied a transit referendum that Charlotte voters approved. A Dec. 17 panel, with speakers from partners Roof Above and Galilee Ministries, helped students choose topics for "upcoming class trips to Raleigh and Washington, D.C."',
+          'In the Social Issues Seminar, eighth graders pick a social issue, study it, and plan how to advocate for it. Then they carry out that plan during an advocacy trip to Washington, D.C., in May. In 2025-26 the class also studied a transit referendum that Charlotte voters approved. A Dec. 17 panel, with speakers from partners Roof Above and Galilee Ministries, helped students choose topics for their class trips to Raleigh and Washington, D.C.',
         source: { label: 'tescharlotte.org — "Panel Encourages 8th Grade to Advocate for Charlotte", 2026', url: ADVOCACY_PANEL },
       },
     ],
@@ -218,21 +218,21 @@ export const trinityEpiscopal: ClubsProgram = {
         // and ships English.
         division: 'Middle School',
         recognizes:
-          'A 7th–8th grade elective, listed as "Mock Trial and Speech & Debate", that runs "on alternating days for the entire academic year." Jennifer Bader is the Public Speaking Teacher and the Mock Trial and Speech and Debate Coach.',
+          'A 7th–8th grade elective, Mock Trial and Speech & Debate, that runs on alternating days for the entire academic year. Jennifer Bader is the Public Speaking Teacher and the Mock Trial and Speech and Debate Coach.',
         feedsFrom: 'the classroom',
       },
       {
         name: 'Speech & Debate',
         division: 'Middle School',
         recognizes:
-          'A 7th-grade course in public speaking and building and defending an argument. It "meets every other day for one trimester," and students can continue in the 7th–8th Mock Trial and Speech & Debate elective.',
+          'A 7th-grade course in public speaking and building and defending an argument. It meets every other day for one trimester, and students can continue in the 7th–8th Mock Trial and Speech & Debate elective.',
         feedsFrom: 'the classroom',
       },
       {
         name: 'Honor Council',
         division: 'Middle School',
         recognizes:
-          '"Each fall, Middle School students elect their peers to serve on the Honor Council." It encourages integrity, builds a community of trust, and holds classmates "to the expectations set out in the Middle School Pledge." Serving on it is one of the leadership roles Middle School students take on.',
+          'Each fall, Middle School students elect their peers to serve on the Honor Council. It encourages integrity, builds a community of trust, and holds classmates to the expectations in the Middle School Pledge. Serving on it is one of the leadership roles Middle School students take on.',
         feedsFrom: 'the whole school',
       },
     ],
@@ -244,7 +244,7 @@ export const trinityEpiscopal: ClubsProgram = {
       },
       {
         label: 'Taught from Kindergarten',
-        text: 'Students learn the Honor Code "starting in Kindergarten," through activities matched to their age. As the school puts it: "The Honor Code follows you everywhere."',
+        text: 'Students learn the Honor Code starting in Kindergarten, through activities matched to their age. As the school puts it: "The Honor Code follows you everywhere."',
       },
       {
         label: 'The Middle School Pledge',

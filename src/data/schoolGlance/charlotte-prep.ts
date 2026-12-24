@@ -360,7 +360,7 @@ export const charlottePrep: SchoolGlanceProgram = {
           {
             chip: { year: '1992' },
             title: 'The Sardis Road campus opens',
-            text: 'In the school’s own words, “our Sardis Road campus opened in 1992.”',
+            text: 'The school says its Sardis Road campus opened in 1992.',
           },
           {
             chip: { year: '1998' },

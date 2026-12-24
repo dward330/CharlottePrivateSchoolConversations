@@ -437,7 +437,7 @@ export const carmelChristian: AdmissionsProgram = {
             tag: 'required',
             tagKind: 'accent',
             detail:
-              'Applicants for grades 6–12 **spend a day on campus** to get "a taste of student life at Carmel Christian." The school says: "This visit is a requirement for 6th-12th grade students."',
+              'Applicants for grades 6–12 **spend a day on campus** to get a taste of student life at Carmel Christian. The visit is required for 6th-12th grade students.',
           },
           {
             title: 'The decision, by email',

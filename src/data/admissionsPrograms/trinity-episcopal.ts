@@ -194,7 +194,7 @@ export const trinityEpiscopal: AdmissionsProgram = {
             tag: 'Fri Feb 26, 2027',
             tagKind: 'accent',
             detail:
-              'Decisions are emailed on **Friday, February 26, 2027**. Under the CAIS common reply date, no CAIS school requires a contract before **Friday, March 5, 2027**. Trinity invites **every family** who completes the application process, not only admitted ones, "to meet with the Admission team to share what we have learned about their child through the process, and help the family discern how Trinity Episcopal School can best partner with the family in support of their child."',
+              'Decisions are emailed on **Friday, February 26, 2027**. Under the CAIS common reply date, no CAIS school requires a contract before **Friday, March 5, 2027**. Trinity invites **every family** who completes the application process, not only admitted ones, to meet with the admission team. The team shares what it learned about your child and helps you think through how the school can best partner with your family.',
           },
         ],
         watchOuts: [
@@ -317,7 +317,7 @@ export const trinityEpiscopal: AdmissionsProgram = {
             tag: 'Fri Apr 9, 2027',
             tagKind: 'accent',
             detail:
-              'Decisions are emailed on **Friday, April 9, 2027**, six weeks after the Kindergarten band. For Grades 1–4, no CAIS school requires a contract before **April 16, 2027**. Trinity invites **every family** who completes the application process to meet with the admission team, not only families whose child was admitted. The meeting is to share what the team learned about the child and to "help the family discern how Trinity Episcopal School can best partner with the family in support of their child."',
+              'Decisions are emailed on **Friday, April 9, 2027**, six weeks after the Kindergarten band. For Grades 1–4, no CAIS school requires a contract before **April 16, 2027**. Trinity invites **every family** who completes the application process to meet with the admission team, not only families whose child was admitted. The team shares what it learned about your child and helps you think through how the school can best partner with your family.',
           },
         ],
         watchOuts: [

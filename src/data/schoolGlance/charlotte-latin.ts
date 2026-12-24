@@ -143,7 +143,7 @@ export const charlotteLatin: SchoolGlanceProgram = {
         icon: 'globe',
         title: 'Alumni',
         value: '5,000+',
-        text: '“More than 5,000 alumni across the country,” from the school’s alumni page.',
+        text: 'The school says it has more than 5,000 alumni across the country.',
       },
     ],
     sources: [HOME, ABOUT, PROFILE, COUNSELING, MISSION, CAMPUS, ADMISSIONS, ALUMNI],
@@ -312,7 +312,7 @@ export const charlotteLatin: SchoolGlanceProgram = {
         icon: 'doc',
         title: 'What tuition covers',
         value: '83%',
-        text: 'The school says “tuition pays for only 83% of the cost of a Charlotte Latin education.” Gifts fill the gap.',
+        text: 'The school says tuition pays for only 83% of the cost of a Charlotte Latin education. Gifts fill the gap.',
       },
       {
         icon: 'bank',

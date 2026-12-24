@@ -64,11 +64,10 @@
 // rather than leaving a reader to assume. Do not "correct" this to 6–12 from
 // the school's JK–12 grade span.
 //
-// THE SCHOOL'S OWN INSTRUMENT SPELLINGS ARE REPRODUCED AS PUBLISHED. It writes
-// "Weschler" (not Wechsler), "WPPSi" (not WPPSI-IV) and "WISC V" (not WISC-V).
-// The CAIS consortium brochure itself uses the standard forms; the discrepancy
-// is the school's, and a figure or name is quoted as its source publishes it.
-// Do not normalize these.
+// TEST NAMES USE THE TEST'S OWN SPELLING (plan voicepass5, 2026-12-24). The
+// school's page writes "Weschler" and "WPPSi"; the card prints "Wechsler" and
+// "WPPSI", as Compare and every other school's guide do. The page's spellings
+// stay on file in source-material. "WISC V" is kept as the school writes it.
 //
 // NOTE FOR EDITORS: `rules[].text` is rendered RAW — `<strong>{title}</strong>
 // {text}` in AdmissionsProgram.tsx — so it is the one prose field on this card
@@ -179,7 +178,7 @@ export const covenantDay: AdmissionsProgram = {
       {
         key: 'jkk',
         label: 'JK / Kindergarten',
-        sublabel: 'WPPSi · Little Lions Assessment',
+        sublabel: 'WPPSI · Little Lions Assessment',
         title: 'Junior Kindergarten & Kindergarten',
         deadlines: [
           { value: 'Jan 2, 2027', label: 'application + $100 fee due' },
@@ -203,11 +202,11 @@ export const covenantDay: AdmissionsProgram = {
               'This deadline is two weeks earlier than every other grade\'s, and the whole JK/K calendar runs ahead with it. The fee is **non-refundable** and is charged per application. Age guidance is published: a child **should be four years old by March 1, 2027** to apply for JK, and **five years old by June 1, 2027** to apply for kindergarten. The Admissions Office decides which of the two fits your child. It weighs the birthday alongside an individual assessment of your child\'s developmental readiness: social, emotional, physical and academic.',
           },
           {
-            title: 'Book the WPPSi screening',
+            title: 'Book the WPPSI screening',
             tag: 'by Feb 1',
             tagKind: 'accent',
             detail:
-              'JK and Kindergarten applicants take the **Weschler Preschool and Primary Scale of Intelligence (WPPSi)**. This spelling is the school\'s own. A qualified psychologist gives the test. **You schedule this yourself, directly with the psychologist**. The school does not arrange it, and you pay the fee to the psychologist, not to Covenant Day. Book early: the test shares the **February 1, 2027** deadline with your supporting documents.',
+              'JK and Kindergarten applicants take the **Wechsler Preschool and Primary Scale of Intelligence (WPPSI)**. A qualified psychologist gives the test. **You schedule this yourself, directly with the psychologist**. The school does not arrange it, and you pay the fee to the psychologist, not to Covenant Day. Book early: the test shares the **February 1, 2027** deadline with your supporting documents.',
           },
           {
             title: 'Have the recommendation forms sent',
@@ -234,7 +233,7 @@ export const covenantDay: AdmissionsProgram = {
         watchOuts: [],
         checklistCallout: {
           lead: 'Your deadline is Jan 2.',
-          text: 'Junior Kindergarten and Kindergarten apply two weeks ahead of every other grade. They hear back six weeks earlier, on February 26. Supporting documents and the WPPSi screening are both due February 1. You book that test yourself with a qualified psychologist. If you apply after January 2, there is no on-campus testing, shadow visit or parent interview until priority decisions are complete on April 9.',
+          text: 'Junior Kindergarten and Kindergarten apply two weeks ahead of every other grade. They hear back six weeks earlier, on February 26. Supporting documents and the WPPSI screening are both due February 1. You book that test yourself with a qualified psychologist. If you apply after January 2, there is no on-campus testing, shadow visit or parent interview until priority decisions are complete on April 9.',
         },
         checklistRows: [
           {
@@ -253,7 +252,7 @@ export const covenantDay: AdmissionsProgram = {
             due: 'Jan 2, 2027',
           },
           {
-            action: 'Book and complete the WPPSi screening',
+            action: 'Book and complete the WPPSI screening',
             detail: 'Scheduled by you, directly with a qualified psychologist.',
             due: 'Feb 1, 2027',
           },
@@ -292,7 +291,7 @@ export const covenantDay: AdmissionsProgram = {
       {
         key: 'g15',
         label: 'Grades 1–5',
-        sublabel: 'WPPSi → WISC V → ISEE by grade',
+        sublabel: 'WPPSI → WISC V → ISEE by grade',
         title: 'Grades 1–5',
         deadlines: [
           { value: 'Jan 15, 2027', label: 'application + $100 fee due' },
@@ -320,7 +319,7 @@ export const covenantDay: AdmissionsProgram = {
             tag: 'by Feb 26',
             tagKind: 'accent',
             detail:
-              '**The test changes twice inside this band.** Grade 1 applicants take the **Weschler Preschool and Primary Scale of Intelligence (WPPSi)** with the JK/K applicants. **Grades 2–4** take the **Weschler Intelligence Scale for Children (WISC V)**. **Grade 5** takes the **Independent School Entrance Exam (ISEE)** alongside the middle and high school applicants. A qualified psychologist gives the WPPSi and WISC V, and **you schedule the appointment yourself**. For Grade 5, Covenant Day offers the ISEE on campus on **December 12, 2026**. Families may also register through the ISEE\'s own site. **All Middle and High School testing must be completed and submitted by February 26, 2027**. The spellings above are the school\'s own.',
+              '**The test changes twice inside this band.** Grade 1 applicants take the **Wechsler Preschool and Primary Scale of Intelligence (WPPSI)** with the JK/K applicants. **Grades 2–4** take the **Wechsler Intelligence Scale for Children (WISC V)**. **Grade 5** takes the **Independent School Entrance Exam (ISEE)** alongside the middle and high school applicants. A qualified psychologist gives the WPPSI and WISC V, and **you schedule the appointment yourself**. For Grade 5, Covenant Day offers the ISEE on campus on **December 12, 2026**. Families may also register through the ISEE\'s own site. **All Middle and High School testing must be completed and submitted by February 26, 2027**.',
           },
           {
             title: 'Have the recommendation forms sent',
@@ -347,7 +346,7 @@ export const covenantDay: AdmissionsProgram = {
         watchOuts: [],
         checklistCallout: {
           lead: 'Check which test your grade sits — it changes twice inside this band.',
-          text: 'Grade 1 takes the WPPSi with the JK/K applicants. Grades 2–4 take the WISC V, and Grade 5 takes the ISEE with the middle and high school applicants. Applications are due January 15, and decisions come out April 9. If you apply after January 15, there is no on-campus assessment or parent interview until priority decisions are complete on April 9.',
+          text: 'Grade 1 takes the WPPSI with the JK/K applicants. Grades 2–4 take the WISC V, and Grade 5 takes the ISEE with the middle and high school applicants. Applications are due January 15, and decisions come out April 9. If you apply after January 15, there is no on-campus assessment or parent interview until priority decisions are complete on April 9.',
         },
         checklistRows: [
           {
@@ -362,7 +361,7 @@ export const covenantDay: AdmissionsProgram = {
           },
           {
             action: 'Book and complete the screening for your grade',
-            detail: 'Grade 1 WPPSi · Grades 2–4 WISC V · Grade 5 ISEE. You book the psychologist yourself.',
+            detail: 'Grade 1 WPPSI · Grades 2–4 WISC V · Grade 5 ISEE. You book the psychologist yourself.',
             due: 'Feb 26, 2027',
           },
           {
@@ -543,8 +542,8 @@ export const covenantDay: AdmissionsProgram = {
         {
           label: 'Screening instrument',
           cells: {
-            jkk: 'WPPSi — booked with a psychologist',
-            g15: 'Grade 1 WPPSi · Grades 2–4 WISC V · Grade 5 ISEE',
+            jkk: 'WPPSI — booked with a psychologist',
+            g15: 'Grade 1 WPPSI · Grades 2–4 WISC V · Grade 5 ISEE',
             g611: 'ISEE — hosted on campus Dec 12, 2026',
           },
         },

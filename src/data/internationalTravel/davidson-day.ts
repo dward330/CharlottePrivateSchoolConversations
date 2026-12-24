@@ -202,7 +202,7 @@ export const davidsonDay: InternationalTravelProgram = {
     alsoOnRecord: [
       {
         lead: 'Middle School, Spain & France.',
-        text: "In early 2026, the school's travel page described a summer language and cultural immersion trip to Madrid, Toledo and Paris. The page listed a Flamenco evening and a Paris cooking class. The trip is gone from later copies of the page.",
+        text: "In early 2026, the school described a summer language and cultural immersion trip to Madrid, Toledo and Paris. It included a Flamenco evening and a Paris cooking class. The school no longer lists the trip.",
       },
       {
         lead: 'Greece, 2017–18.',
@@ -277,7 +277,7 @@ export const davidsonDay: InternationalTravelProgram = {
       'An Upper School distinction since 2021: Honors Anthropology, four global APs, a language, a 100-hour practicum and two years of original research, presented by every senior.',
     intro: {
       strong:
-        'The Global Studies Diploma Distinction "prepares students to understand an increasingly interconnected world through rigorous academic study, language immersion, and transformative international experiences."',
+        'The Global Studies Diploma Distinction helps students understand a world that is more and more connected. They get there through demanding classes, language immersion and international experiences.',
       muted:
         "It is one of three Diploma Distinctions: students apply at the end of sophomore year and spend two years going deep.",
     },

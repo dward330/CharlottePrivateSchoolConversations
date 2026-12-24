@@ -181,7 +181,7 @@ export const providenceDay: SchoolGlanceProgram = {
         icon: 'globe',
         title: 'Alumni',
         value: '4,000+',
-        text: '“More than 4,000 alumni,” from the school’s alumni page. Every graduate and former student belongs to the Alumni Association.',
+        text: 'The school counts more than 4,000 alumni. Every graduate and former student belongs to the Alumni Association.',
       },
     ],
     sources: [PROFILE, GUIDANCE, HOME, ADMISSIONS, LOWER, MIDDLE, UPPER, BELONGING, ALUMNI, EMPLOYMENT],
@@ -355,7 +355,7 @@ export const providenceDay: SchoolGlanceProgram = {
         icon: 'bank',
         title: 'Endowed funds',
         value: '40+',
-        text: '“More than forty endowed funds” support teaching, student awards and staff training.',
+        text: 'The school says more than forty endowed funds support teaching, student awards and staff training.',
       },
       {
         icon: 'heart',

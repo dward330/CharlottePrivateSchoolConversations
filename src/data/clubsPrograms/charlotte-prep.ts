@@ -34,14 +34,14 @@ export const charlottePrep: ClubsProgram = {
     headline:
       'Service is built into the leadership program: two annual service days, a cross-age buddy system that pairs every Lower Schooler with an older student, and student-led drives.',
     subhead:
-      'The school states five goals for it, from "nurture compassion and empathy for others" to "develop a life-long commitment to service and our society". "The leadership curriculum expounds on the idea of servant leadership and the importance of civic engagement."',
+      'The school sets five goals for it, from growing compassion and empathy for others to building a lifelong commitment to service. The leadership program also teaches servant leadership and why it matters to take part in civic life.',
     programs: [
       {
         value: '2',
         valueLabel: 'annual service days',
         name: 'The Family Day of Service and the Student Morning of Service',
         detail:
-          'On the Family Day of Service, "Prep families do service projects for local organizations" on and off campus. On the Student Morning of Service, "students engage in service work that addresses childhood literacy, child homelessness, animal welfare, homelessness, or economic inequality." Alongside both, the Parents Association’s holiday drive, Preppy’s Pantry, "collects coats and non-perishable food items", and Lower School students "routinely visit a local nursing home to read and play games with residents."',
+          'On the Family Day of Service, Prep families do service projects for local groups, on and off campus. On the Student Morning of Service, students help with childhood literacy, child homelessness, animal welfare, homelessness or economic inequality. The Parents Association’s holiday drive, Preppy’s Pantry, collects coats and food that will not spoil. Lower School students also often visit a local nursing home to read and play games with residents.',
         source: { label: 'charlotteprep.org — Service Learning', url: SERVICE },
       },
       {
@@ -49,7 +49,7 @@ export const charlottePrep: ClubsProgram = {
         valueLabel: '"Be Understanding, Dedicated, Empathetic, and Engaged"',
         name: 'A buddy for every Lower Schooler',
         detail:
-          'BUDEE "matches TK students from the Early School with 3rd Graders and each of the other Lower School students with a Middle School buddy", and the pairs "meet for community service, character education, and teamwork exercises." Eighth graders also tutor their 4th-grade BUDEEs. In 2023–24 the BUDEE groups ran programs for the International Day of Peace · Veterans Day · Hispanic Heritage Month · a Day of Service · Earth Day and more.',
+          'BUDEE matches TK students from the Early School with 3rd graders, and each of the other Lower School students with a Middle School buddy. The pairs meet for community service, character education and teamwork exercises. Eighth graders also tutor their 4th-grade BUDEEs. In 2023–24 the BUDEE groups ran programs for the International Day of Peace · Veterans Day · Hispanic Heritage Month · a Day of Service · Earth Day and more.',
         source: { label: 'charlotteprep.org — Leadership', url: LEADERSHIP },
       },
       {
@@ -57,7 +57,7 @@ export const charlottePrep: ClubsProgram = {
         valueLabel: 'registered for the 2024 Hurricane Helene benefit concert',
         name: 'Student-led relief, and a 2nd-grade tradition',
         detail:
-          'In October 2024 the student council ran a supply drive in the carpool line for Hurricane Helene relief. That month, every class made cards of hope, and the school co-hosted a benefit concert with 7th Street Concerts and the Sphinx Virtuosi. Students "filled a moving truck with essential goods" and delivered it to the YMCA. Each February, second graders host a Black History Lunch & Learn for Charlotte community leaders. The seventh annual lunch was February 12, 2026.',
+          'In October 2024 the student council ran a supply drive in the carpool line for Hurricane Helene relief. That month, every class made cards of hope, and the school co-hosted a benefit concert with 7th Street Concerts and the Sphinx Virtuosi. Students filled a moving truck with essential goods and delivered it to the YMCA. Each February, second graders host a Black History Lunch & Learn for Charlotte community leaders. The seventh annual lunch was February 12, 2026.',
         source: { label: 'charlotteprep.org — "Support for Hurricane Helene Recovery"', url: HELENE },
       },
     ],

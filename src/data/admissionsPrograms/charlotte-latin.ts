@@ -217,7 +217,7 @@ export const charlotteLatin: AdmissionsProgram = {
             tag: 'Fall 2026',
             tagKind: 'outline',
             detail:
-              'The required first step: families "first submit an inquiry and then create a profile for your family." That account then prompts you to RSVP for optional admissions events, submit materials, locate forms and meet deadlines. Every later step in this list runs through it.',
+              'The required first step: families submit an inquiry, then create a family profile. That account then prompts you to RSVP for optional admissions events, submit materials, locate forms and meet deadlines. Every later step in this list runs through it.',
           },
           {
             title: 'RSVP for the optional admissions events',
@@ -231,21 +231,21 @@ export const charlotteLatin: AdmissionsProgram = {
             tag: 'by Jan 2',
             tagKind: 'accent',
             detail:
-              'Required, and due **January 2, 2027**. That is thirteen days ahead of Grades 1–11. So this band\'s deadline falls in the first week of January, not the middle of it. **No age or birthday cutoff is published** for Transitional Kindergarten or Kindergarten. The school describes TK only in general terms, as being "designed for children that are newly five and ready for Kindergarten," and states no calendar date. Ask the admissions office where your child falls. Siblings of current students had an earlier deadline. The school\'s calendar listed **K-12 sibling applications due October 15, 2026**. If you are a sibling family applying now, ask the admissions office. The listing says K-12, so it does not say whether it covers TK.',
+              'Required, and due **January 2, 2027**. That is thirteen days ahead of Grades 1–11. So this band\'s deadline falls in the first week of January, not the middle of it. **No age or birthday cutoff is published** for Transitional Kindergarten or Kindergarten. The school says TK is designed for children who are newly five and ready for Kindergarten, but it gives no calendar date. Ask the admissions office where your child falls. Siblings of current students had an earlier deadline. The school\'s calendar listed **K-12 sibling applications due October 15, 2026**. If you are a sibling family applying now, ask the admissions office. The listing says K-12, so it does not say whether it covers TK.',
           },
           {
             title: 'Attend a Visit Day — the office schedules it',
             tag: 'scheduled for you',
             tagKind: 'outline',
             detail:
-              'Required, and **this is the one band where you do not book it**: "Attend Visit Day (our office will schedule)." Every other grade schedules its own. On the day, "your child will experience the joy of a Latin classroom for a few hours while you meet with current parents and hear from a panel of Upper School students."',
+              'Required, and **this is the one band where you do not book it**: the admissions office schedules it for you. Every other grade schedules its own. On the day, your child spends a few hours in a Latin classroom while you meet current parents and hear from a panel of Upper School students.',
           },
           {
             title: 'Complete the WPPSI assessment',
             tag: 'required',
             tagKind: 'accent',
             detail:
-              'Required. Applicants to this band take the **WPPSI**. A psychologist in the Charlotte Area Independent Schools consortium gives the test. Testing "need[s] to be scheduled in advance." You book the psychologist directly and ask that the scores be sent to Charlotte Latin. The school does not arrange the appointment. The CAIS brochure says testing must be complete by **February 1, 2027** and costs **$300**. It also says CAIS schools interview each child, though Latin’s page does not describe an interview for this band.',
+              'Required. Applicants to this band take the **WPPSI**. A psychologist in the Charlotte Area Independent Schools consortium gives the test. Testing needs to be scheduled in advance. You book the psychologist directly and ask that the scores be sent to Charlotte Latin. The school does not arrange the appointment. The CAIS brochure says testing must be complete by **February 1, 2027** and costs **$300**. It also says CAIS schools interview each child, though Latin’s page does not describe an interview for this band.',
           },
           {
             title: 'Apply for financial aid, if you need it',
@@ -259,7 +259,7 @@ export const charlotteLatin: AdmissionsProgram = {
             tag: 'Feb 26',
             tagKind: 'accent',
             detail:
-              '**February 26, 2027** is the school\'s "TK and K notification day." Financial aid award decisions are communicated the same day. The CAIS brochure says the enrollment contract is due **March 5, 2027**. Enrolling also requires the **$2,500 non-refundable deposit**.',
+              '**February 26, 2027** is the school\'s notification day for TK and Kindergarten. Financial aid award decisions are communicated the same day. The CAIS brochure says the enrollment contract is due **March 5, 2027**. Enrolling also requires the **$2,500 non-refundable deposit**.',
           },
         ],
         // EMPTY BY DECISION, 2026-08-31 — see the header. The earlier deadline,
@@ -335,7 +335,7 @@ export const charlotteLatin: AdmissionsProgram = {
             tag: 'Fall 2026',
             tagKind: 'outline',
             detail:
-              'The required first step: families "first submit an inquiry and then create a profile for your family." That account then prompts you to RSVP for optional admissions events, submit materials, locate forms and meet deadlines.',
+              'The required first step: families submit an inquiry, then create a family profile. That account then prompts you to RSVP for optional admissions events, submit materials, locate forms and meet deadlines.',
           },
           {
             title: 'Complete the application',
@@ -349,7 +349,7 @@ export const charlotteLatin: AdmissionsProgram = {
             tag: 'you book it',
             tagKind: 'outline',
             detail:
-              'Required, and **the family schedules it** from this band upward: "Schedule a Visit Day." The admissions office books only the TK and Kindergarten visits. Your child spends time in a Latin classroom while you meet the school.',
+              'Required, and **the family schedules it** from this band upward. The admissions office books only the TK and Kindergarten visits. Your child spends time in a Latin classroom while you meet the school.',
           },
           {
             title: 'Complete the standardized assessment for your child\'s grade',
@@ -370,7 +370,7 @@ export const charlotteLatin: AdmissionsProgram = {
             tag: 'Apr 9',
             tagKind: 'accent',
             detail:
-              '**April 9, 2027** is the school\'s "Grades 1-11 notification day." Financial aid award decisions are communicated the same day. The CAIS brochure says contracts for Grades 1–4 are due **April 16, 2027**. **No contract due date is published for Grade 5**, so ask the admissions office. Enrolling also requires the **$2,500 non-refundable deposit**.',
+              '**April 9, 2027** is the school\'s notification day for Grades 1-11. Financial aid award decisions are communicated the same day. The CAIS brochure says contracts for Grades 1–4 are due **April 16, 2027**. **No contract due date is published for Grade 5**, so ask the admissions office. Enrolling also requires the **$2,500 non-refundable deposit**.',
           },
         ],
         // EMPTY BY DECISION, 2026-08-31 — see the header. The twice-changing
@@ -436,28 +436,28 @@ export const charlotteLatin: AdmissionsProgram = {
             tag: 'Fall 2026',
             tagKind: 'outline',
             detail:
-              'The required first step: families "first submit an inquiry and then create a profile for your family." That account then prompts you to RSVP for optional admissions events, submit materials, locate forms and meet deadlines.',
+              'The required first step: families submit an inquiry, then create a family profile. That account then prompts you to RSVP for optional admissions events, submit materials, locate forms and meet deadlines.',
           },
           {
             title: 'Complete the application',
             tag: 'by Jan 15',
             tagKind: 'accent',
             detail:
-              'Required, and due **January 15, 2027** — the deadline shared by Grades 1–11. Sixth grade is one of the years the school "naturally expand[s]" in, alongside TK, Kindergarten and ninth grade. Siblings of current students had an earlier deadline. The school\'s calendar listed **K-12 sibling applications due October 15, 2026**. If you are a sibling family applying now, ask the admissions office.',
+              'Required, and due **January 15, 2027** — the deadline shared by Grades 1–11. The school says it naturally expands in sixth grade, as it does in TK, Kindergarten and ninth grade. Siblings of current students had an earlier deadline. The school\'s calendar listed **K-12 sibling applications due October 15, 2026**. If you are a sibling family applying now, ask the admissions office.',
           },
           {
             title: 'Schedule and attend a Visit Day — interview included',
             tag: 'you book it',
             tagKind: 'outline',
             detail:
-              'Required, and the family schedules it. This band\'s Visit Day does much more than the ones for younger grades. The school says "your prospective Middle School student will have **an interview, take an assessment, observe a class, and connect with Latin students**." Treat it as an assessment day, not a tour. The school states outright that this band\'s day includes both the interview and an on-site assessment.',
+              'Required, and the family schedules it. This band\'s Visit Day does much more than the ones for younger grades. Your child will have **an interview, take an assessment, observe a class, and connect with Latin students**. Treat it as an assessment day, not a tour. This band\'s day includes both the interview and an on-site assessment.',
           },
           {
             title: 'Complete the ISEE',
             tag: 'by Feb 26',
             tagKind: 'accent',
             detail:
-              'Required: **Grades 6–8 applicants take the ISEE**, and "all Middle School testing needs to be completed and submitted by **February 26, 2027**." The ISEE is developed and given by the **Educational Records Bureau**. You register through the ERB, not the school. Your testing plan in this band hinges on that February 26 date, so **plan your registration backward from it**. A test seat has to be booked, taken and scored before the deadline, not on it.',
+              'Required: **Grades 6–8 applicants take the ISEE**, and all Middle School testing needs to be completed and submitted by **February 26, 2027**. The ISEE is developed and given by the **Educational Records Bureau**. You register through the ERB, not the school. Your testing plan in this band hinges on that February 26 date, so **plan your registration backward from it**. A test seat has to be booked, taken and scored before the deadline, not on it.',
           },
           {
             title: 'Complete your file',
@@ -478,7 +478,7 @@ export const charlotteLatin: AdmissionsProgram = {
             tag: 'Apr 9',
             tagKind: 'accent',
             detail:
-              '**April 9, 2027** is the school\'s "Grades 1-11 notification day." Financial aid award decisions are communicated the same day. **No due date for the enrollment contract is published**, so ask the admissions office when it is due. Enrolling also requires the **$2,500 non-refundable deposit**.',
+              '**April 9, 2027** is the school\'s notification day for Grades 1-11. Financial aid award decisions are communicated the same day. **No due date for the enrollment contract is published**, so ask the admissions office when it is due. Enrolling also requires the **$2,500 non-refundable deposit**.',
           },
         ],
         // EMPTY BY DECISION, 2026-08-31 — see the header. The Feb 26
@@ -549,28 +549,28 @@ export const charlotteLatin: AdmissionsProgram = {
             tag: 'Fall 2026',
             tagKind: 'outline',
             detail:
-              'The required first step: families "first submit an inquiry and then create a profile for your family." That account then prompts you to RSVP for optional admissions events, submit materials, locate forms and meet deadlines.',
+              'The required first step: families submit an inquiry, then create a family profile. That account then prompts you to RSVP for optional admissions events, submit materials, locate forms and meet deadlines.',
           },
           {
             title: 'Complete the application',
             tag: 'by Jan 15',
             tagKind: 'accent',
             detail:
-              'Required, and due **January 15, 2027** for Grades 9–11. The school’s dates list names no deadline for Grade 12, so ask. Ninth grade is one of the years the school "naturally expand[s]" in, alongside TK, Kindergarten and sixth grade. Siblings of current students had an earlier deadline. The school\'s calendar listed **K-12 sibling applications due October 15, 2026**. If you are a sibling family applying now, ask the admissions office.',
+              'Required, and due **January 15, 2027** for Grades 9–11. The school’s dates list names no deadline for Grade 12, so ask. The school says it naturally expands in ninth grade, as it does in TK, Kindergarten and sixth grade. Siblings of current students had an earlier deadline. The school\'s calendar listed **K-12 sibling applications due October 15, 2026**. If you are a sibling family applying now, ask the admissions office.',
           },
           {
             title: 'Schedule and attend a Visit Day — interview and a shadow day',
             tag: 'you book it',
             tagKind: 'outline',
             detail:
-              'Required, and the family schedules it. This band pairs a formal interview with a shadow experience: "your prospective Upper School student will have **an interview, connect with a Latin Student Ambassador, and experience the day in the life of a Latin student**." Your child spends the day alongside a current student rather than touring the campus with you.',
+              'Required, and the family schedules it. This band pairs a formal interview with a shadow experience. Your child will have **an interview, connect with a Latin Student Ambassador, and experience the day in the life of a Latin student**. Your child spends the day alongside a current student rather than touring the campus with you.',
           },
           {
             title: 'Complete the ISEE',
             tag: 'by Feb 26',
             tagKind: 'accent',
             detail:
-              'Required for **Grades 9–11 applicants**, who "take the ISEE", and "all Upper School testing needs to be completed and submitted by **February 26, 2027**." You register through the **Educational Records Bureau**, not the school. Your testing plan in this band hinges on February 26, so **plan your registration backward from it**. A test seat has to be booked, taken and scored before the deadline. **No entrance assessment is published for Grade 12 applicants**. The published requirement covers Grades 9 through 11 only, so a Grade 12 family should ask the admissions office what applies.',
+              'Required for **Grades 9–11 applicants**, who take the ISEE. All Upper School testing needs to be completed and submitted by **February 26, 2027**. You register through the **Educational Records Bureau**, not the school. Your testing plan in this band hinges on February 26, so **plan your registration backward from it**. A test seat has to be booked, taken and scored before the deadline. **No entrance assessment is published for Grade 12 applicants**. The published requirement covers Grades 9 through 11 only, so a Grade 12 family should ask the admissions office what applies.',
           },
           {
             title: 'Complete your file',
@@ -591,7 +591,7 @@ export const charlotteLatin: AdmissionsProgram = {
             tag: 'Apr 9',
             tagKind: 'accent',
             detail:
-              '**April 9, 2027** is the school\'s "Grades 1-11 notification day." Financial aid award decisions are communicated the same day. **No due date for the enrollment contract is published**, so ask the admissions office when it is due. Enrolling also requires the **$2,500 non-refundable deposit**. That notification day covers Grades 9–11. **No notification date is published for Grade 12**, so a Grade 12 family should ask the admissions office.',
+              '**April 9, 2027** is the school\'s notification day for Grades 1-11. Financial aid award decisions are communicated the same day. **No due date for the enrollment contract is published**, so ask the admissions office when it is due. Enrolling also requires the **$2,500 non-refundable deposit**. That notification day covers Grades 9–11. **No notification date is published for Grade 12**, so a Grade 12 family should ask the admissions office.',
           },
         ],
         // EMPTY BY DECISION, 2026-08-31 — see the header. The Feb 26
@@ -650,7 +650,7 @@ export const charlotteLatin: AdmissionsProgram = {
 
     aid: {
       title: 'Running in parallel: the financial-aid clock',
-      text: 'Aid runs through **Clarity**. It opens **September 15, 2026** and is due **January 15, 2027** to be considered in the priority round. Award decisions come on notification day: **February 26, 2027** for TK and Kindergarten, and **April 9, 2027** for Grades 1–11. One application covers every child in the family and "typically takes 30 minutes or less to complete." Separately, a **$2,500 non-refundable deposit** is "required at the time of initial enrollment or reenrollment" and is "deducted from the second tuition payment". No student can be enrolled or reenrolled without it. **No aid application fee is published** for this cycle.',
+      text: 'Aid runs through **Clarity**. It opens **September 15, 2026** and is due **January 15, 2027** to be considered in the priority round. Award decisions come on notification day: **February 26, 2027** for TK and Kindergarten, and **April 9, 2027** for Grades 1–11. One application covers every child in the family and typically takes 30 minutes or less to complete. Separately, a **$2,500 non-refundable deposit** is required when a student first enrolls or reenrolls. It is deducted from the second tuition payment. No student can be enrolled or reenrolled without it. **No aid application fee is published** for this cycle.',
       button: 'Financial Aid & Tuition',
     },
 
