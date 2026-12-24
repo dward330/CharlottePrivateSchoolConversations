@@ -114,7 +114,7 @@ export const trinityEpiscopal: SportsProgram = {
     // Winter 2024 results came off with their gone pages (trinitysite plan); they
     // stay in source-material. There is no `record` card (see the block below).
     footnote:
-      'Selected results, not a record. In a post dated Oct 21, 2026, Trinity says its Middle School teams swept their Fall 2026 championships, all in QCAA play. The 7th and 8th Grade boys soccer team "capped its undefeated season with a victory in the Queen City Athletic Association championship." Volleyball earned "Trinity\'s first-ever win in the QCAA\'s volleyball championship." The 8th Grade girls team also placed runner-up in the regular season. The boys and girls cross country teams both won the QCAA\'s Championship Run-Off at McAlpine Creek Park. Each team had three runners in the top 5, and an 8th Grade runner won the boys race.',
+      'These are selected results, not a full record. On Oct 21, 2026, Trinity shared that its Middle School teams swept their Fall 2026 championships, all in QCAA play. The 7th and 8th Grade boys soccer team capped an undefeated season with a win in the QCAA championship. Volleyball earned Trinity\'s first-ever win in the QCAA\'s volleyball championship. The 8th Grade girls team also placed runner-up in the regular season. The boys and girls cross country teams both won the QCAA\'s Championship Run-Off at McAlpine Creek Park. Each team had three runners in the top 5, and an 8th Grade runner won the boys race.',
     sources: [
       { label: 'tescharlotte.org — Athletics', url: ATHLETICS },
       { label: '2026-27 School Profile (PDF) — flag football listed', url: PROFILE_2627 },

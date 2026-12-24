@@ -276,7 +276,7 @@ export const davidsonDay: SportsProgram = {
       },
       {
         program: '2025–26',
-        text: "A down year. Girls soccer's three-peat and boys soccer's two-year title run both ended, volleyball lost the final, and both cross country titles went elsewhere. Girls soccer fell from 14–2 champions to 3–11. Coaching turnover is the visible common factor: soccer changed hands after 2024–25, and girls basketball has had seven head coaches in eight documented seasons.",
+        text: "A down year. Girls soccer's three-peat and boys soccer's two-year title run both ended, volleyball lost the final, and both cross country titles went elsewhere. Girls soccer fell from 14–2 champions to 3–11. Some of these teams also had coaching changes. Soccer changed hands after 2024–25, and girls basketball has had seven head coaches in the eight seasons on record.",
       },
     ],
     sources: [
@@ -326,7 +326,7 @@ export const davidsonDay: SportsProgram = {
       },
     ],
     funnelNote:
-      'These are documented floors, not a census. The school published a seven-athlete signing list for the Class of 2025. Its 2025–26 Athletics Recap names all eight collegiate athletes in the Class of 2026. Every other row on this card is confirmed on the college’s own roster. The school published no list for the Class of 2024, so that class may still be understated. Collegiate athlete is the school’s term. This card counts collegiate athletes, with or without a scholarship. Nick Arnold joined Duke as a preferred walk-on. Division III programs such as Chicago, Roanoke, Sewanee, Emory and Berry award no athletic scholarships. The school states that more than 100 Davidson Day athletes have gone on to compete at 80 different colleges.',
+      'There may be more commitments than the ones shown here. The school published a seven-athlete signing list for the Class of 2025. Its 2025–26 Athletics Recap names all eight collegiate athletes in the Class of 2026. Every other row on this card is confirmed on the college’s own roster. The school published no list for the Class of 2024, so that class may still be understated. Collegiate athlete is the school’s term. This card counts collegiate athletes, with or without a scholarship. Nick Arnold joined Duke as a preferred walk-on. Division III programs such as Chicago, Roanoke, Sewanee, Emory and Berry award no athletic scholarships. The school states that more than 100 Davidson Day athletes have gone on to compete at 80 different colleges.',
     sportBars: [
       { sport: 'Basketball', match: ['Boys Basketball'] },
       { sport: 'Soccer', match: ['Girls Soccer', 'Boys Soccer'] },
@@ -516,7 +516,7 @@ export const davidsonDay: SportsProgram = {
           { value: '63–15–1', label: 'boys record, 2021–22 to 2024–25' },
         ],
         detail:
-          'The longest verified head-coaching tenure at the school, and the clearest example of what continuity brings. He rebuilt boys soccer from 7–13 in 2019–20 to 17–4 and a No. 9 state ranking, winning two straight titles (2023, 2024). Girls soccer won three more under him (2023–2025). Both programs collapsed in 2025–26, the season after he left. Girls soccer went from 14–2 to 3–11.',
+          'The longest verified head-coaching tenure at the school, and the clearest example of what continuity brings. He rebuilt boys soccer from 7–13 in 2019–20 to 17–4 and a No. 9 state ranking, winning two straight titles (2023, 2024). Girls soccer won three more under him (2023–2025). Both programs had a much harder year in 2025–26, the season after he left. Girls soccer went from 14–2 to 3–11.',
       },
     ],
     tenure: [
@@ -528,7 +528,7 @@ export const davidsonDay: SportsProgram = {
       { name: 'P. Letourneau', role: 'Soccer — succeeded Laatsch', width: 0.12, since: 'since 2025' },
     ],
     worthKnowing:
-      'the school publishes no coaching directory, so head coaches are documented for only three of its sports: volleyball, soccer and basketball. That is because its official athletics website is offline. Volleyball’s Catherine Glass and soccer’s Brad Laatsch have had long tenures that produced titles. Basketball is the opposite, with at least seven boys head coaches since 2008 and seven girls head coaches in eight documented seasons. The 2024 title-winning coach, James Long, left for the college ranks a season later.',
+      'we can name head coaches for only three of the school’s sports: volleyball, soccer and basketball. The school does not publish a coaching directory, and its athletics website is offline. Volleyball’s Catherine Glass and soccer’s Brad Laatsch have had long tenures that produced titles. Basketball is the opposite, with at least seven boys head coaches since 2008 and seven girls head coaches in eight documented seasons. The 2024 title-winning coach, James Long, left for the college ranks a season later.',
     sources: [
       { label: 'davidsonday.org — Athletics', url: ATHLETICS },
       {

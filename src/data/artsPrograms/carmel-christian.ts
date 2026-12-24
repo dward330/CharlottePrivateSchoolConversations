@@ -176,7 +176,7 @@ export const carmelChristian: ArtsProgram = {
       },
     ],
     venueNote:
-      'The director and the venue are not published. The arts menu has a "Main Stage" label but no room name. The Footloose "SOLD OUT!" note suggests a hall with a fixed number of seats, but the hall is not named anywhere.',
+      'The school does not publish the director or the venue. Its site mentions a "Main Stage" but does not say which hall that is, so ask on a tour.',
     ledgerTitle: 'The Blumey ledger — external judging',
     ledger: [
       {
@@ -209,11 +209,11 @@ export const carmelChristian: ArtsProgram = {
         year: 'Earlier (year not published)',
         show: "Singin' in the Rain",
         result:
-          'Two nominations per the school’s undated news page: Best Actress and Best Actor. Attributed by the school to "Singin\' in the Rain," an earlier production than Anastasia; the exact year is not published.',
+          'Two nominations: Best Actress and Best Actor. The school says they were for "Singin\' in the Rain," an earlier production than Anastasia. It does not give the year.',
       },
     ],
     honestContext:
-      'Two students placed in three straight years: one 2023–25, one 2024–26. The first was a finalist as George Banks, Dmitry and Curly McLain. The second was a finalist as Lily in 2024 and as Laurey Williams in 2025. In 2026 that student won Best Actress for Footloose and advanced to the national Jimmy Awards. The 2024 nominations belong to Anastasia, not to "Singin\' in the Rain". The school’s undated news page ties a separate, earlier pair of nominations to that production.',
+      'Two students placed in three straight years: one 2023–25, one 2024–26. The first was a finalist as George Banks, Dmitry and Curly McLain. The second was a finalist as Lily in 2024 and as Laurey Williams in 2025. In 2026 that student won Best Actress for Footloose and advanced to the national Jimmy Awards. The 2024 nominations were for Anastasia. The school says it also earned an earlier pair of nominations, for "Singin\' in the Rain".',
     sources: [
       { label: 'carmelchristian.org — Theatre Productions (2025-26 season)', url: CC_PRODUCTIONS },
       { label: 'carmelchristian.org — 2024-25 theatre season', url: CC_SEASON_2425 },
@@ -293,7 +293,7 @@ export const carmelChristian: ArtsProgram = {
       { name: 'AP 2-D Art & Design', terminal: true },
     ],
     pathNote:
-      'This sequence comes from the Course Offerings guide, not the arts page — the two disagree, and the arts page names no leveled sequence at all. Graphic design as a separate course is not published.',
+      'This sequence comes from the Course Offerings guide. The school does not list graphic design as a separate course.',
     exhibits: [
       {
         when: 'Annual',
@@ -302,7 +302,7 @@ export const carmelChristian: ArtsProgram = {
       },
     ],
     footnote:
-      'High School gallery or exhibit events beyond the Middle School Art Festival are not published. Students enter the Southeastern Regional Art Festival and the ACSI Regional Arts Festival. No Scholastic Art Awards results are published. The Honors and AP studio courses appear only in the Course Offerings guide; the arts page does not confirm them.',
+      'High School gallery or exhibit events beyond the Middle School Art Festival are not published. Students enter the Southeastern Regional Art Festival and the ACSI Regional Arts Festival. No Scholastic Art Awards results are published. You can find the Honors and AP studio courses in the Course Offerings guide.',
     sources: [
       { label: 'carmelchristian.org — Elementary (K–5) Arts', url: CC_ELEM },
       { label: 'carmelchristian.org — Middle School (6–8) Arts', url: CC_MS },
@@ -314,12 +314,12 @@ export const carmelChristian: ArtsProgram = {
 
   verdict: {
     headline:
-      'A theatre program with two verified Blumey wins, in 2024 and 2026, alongside 2026 festival awards in music and at a regional fine arts festival.',
+      'A theatre program with two Blumey wins, in 2024 and 2026, alongside 2026 festival awards in music and at a regional fine arts festival.',
     subhead:
-      'The 2026 Best Actress win and its Jimmy Awards advancement are the real, verified headline; the open questions are about the undocumented venue, director and honors circuits.',
+      'The 2026 Best Actress win and the trip to the Jimmy Awards are the big news. The school does not publish its venue, director or honors circuits, so ask about those.',
     holdsUp: [
       {
-        label: 'A verified Blumey win — not just finalists',
+        label: 'A Blumey win, not just finalists',
         text: 'a student took Best Actress for "Footloose" at the 2026 Blumey Awards, as WFAE reported. They went on to the national Jimmy Awards. It was an outright win, after that student’s finalist places in 2024 and 2025.',
       },
       {

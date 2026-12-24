@@ -101,7 +101,7 @@ export const charlotteCatholic: SportsProgram = {
       },
     ],
     footnote:
-      'The 20 sports and their names are exactly as the school lists them on its All Sports page. The school publishes no gender split for Soccer, Golf, Tennis, Basketball or Lacrosse, even though it fields both boys’ and girls’ teams in each. It also groups nothing by season. The season grouping above follows the standard NCHSAA calendar, because the school publishes one flat list. Level splits are indicative for the same reason: the individual sport pages carry menu links but no rosters or schedules. CCHS is a 9–12 school with no middle school, so no team carries an MS level.',
+      'The 20 sports and their names come from the school’s All Sports page. Soccer, Golf, Tennis, Basketball and Lacrosse each appear there once, and the school fields both boys’ and girls’ teams in each. The school keeps one list for the whole year, so the seasons above follow the standard NCHSAA calendar. Treat the level splits as a guide, because the sport pages do not include rosters or schedules. CCHS is a 9–12 school with no middle school, so no team carries an MS level.',
     sources: [
       { label: 'charlottecatholic.org — School Profile 2026-2027 (PDF)', url: PROFILE_2627 },
       { label: 'NCHSAA all-time state cup winners', url: 'https://www.nchsaa.org/all-time-list-of-wells-fargo-state-cup-winners/' },
@@ -415,9 +415,9 @@ export const charlotteCatholic: SportsProgram = {
   },
 
   coaching: {
-    headline: 'A deep baseball staff, and thin public disclosure everywhere else.',
+    headline: 'A deep baseball staff, with less posted about the coaches in other sports.',
     subhead:
-      'Baseball publishes eight coaches with full bios, start years, records and playing history. No other sport publishes anything comparable.',
+      'The school introduces eight baseball coaches with full bios, start years, records and playing history. It does not publish the same detail for its other sports.',
     featured: [
       {
         kicker: 'Athletic Director',
@@ -448,7 +448,7 @@ export const charlotteCatholic: SportsProgram = {
       { name: 'Mike Hazel, NSCA CSCS', role: 'Strength & Conditioning Coach', width: 0.6, since: 'not published', toVerify: true },
     ],
     worthKnowing:
-      'The gap in what the school publishes about its coaches is unusually sharp. Baseball’s staff page lists eight coaches with full bios, including start years, coaching records and professional or draft history. The pages for the other nineteen sports carry menu links but no named coach at all.',
+      'The school shares the most about its baseball coaches. You can read full bios for eight of them, with start years, coaching records and professional or draft history. The pages for the other nineteen sports do not name a coach, so ask the athletics office who leads your child’s team.',
     sources: [
       { label: 'charlottecatholic.org — Athletics', url: 'https://www.charlottecatholic.org/athletics/all-sports' },
       { label: 'charlottecatholic.org — School Profile 2026-2027 (PDF)', url: PROFILE_2627 },
@@ -473,7 +473,7 @@ export const charlotteCatholic: SportsProgram = {
       { label: 'Student pathway', text: 'Sports Medicine runs as both a curriculum course (851) and a student club, so an interested athlete can study the field as well as be treated by it.' },
     ],
     careNote:
-      'Atrium Health provides the athletic trainers. That is a real difference in how care is organized, because coverage and continuity come from a hospital system’s staff. The school publishes no concussion protocol, no team doctor’s name and no coverage schedule by sport. So what is available at a given practice or away game is not disclosed.',
+      'Atrium Health provides the athletic trainers. That is a real difference in how care is organized, because coverage and continuity come from a hospital system’s staff. The school does not publish a concussion protocol, a team doctor’s name or a coverage schedule by sport. Ask the athletics office what care is on hand at practices and away games.',
     sources: [
       { label: 'charlottecatholic.org — Athletics', url: 'https://www.charlottecatholic.org/athletics/all-sports' },
       { label: 'charlottecatholic.org — School Profile 2026-2027 (PDF)', url: PROFILE_2627 },
@@ -502,7 +502,7 @@ export const charlotteCatholic: SportsProgram = {
       'This is the main difference for a recruiting family: CCHS does not play in the NCISAA, the independent-school association many private schools join. A CCHS athlete’s record, rankings and championships are set against North Carolina’s public schools. That field is larger and shaped differently. So comparing CCHS results with NCISAA results is imprecise in both directions.',
     nil: [
       { date: 'July 1, 2023', text: 'The NCHSAA’s name, image and likeness policy takes effect, covering every member school including CCHS.', highlight: true },
-      { date: 'Current', text: 'No CCHS-specific NIL deal was found in any published source. The school itself publishes no NIL guidance of its own beyond the association policy it is bound by.' },
+      { date: 'Current', text: 'No NIL deal specific to CCHS is published. The school is bound by the association’s policy and does not publish NIL guidance of its own.' },
     ],
     sources: [
       { label: 'charlottecatholic.org — School Profile 2026-2027 (PDF)', url: PROFILE_2627 },

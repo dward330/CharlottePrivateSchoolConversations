@@ -84,7 +84,7 @@ export const hickoryGroveChristian: SportsProgram = {
       },
     ],
     footnote:
-      'The athletics page states "30 teams participating in 12 different sports" (Wikipedia says 14 sports / 28 teams). Tennis (boys & girls), Wrestling and Field Hockey appear in MaxPreps\' sport inventory but list no head coach on the school\'s Coaches & Teams page. So no level chip is drawn for them. Athletic Director Jim Rhodes; Assistant AD Crystal Rhodes.',
+      'The school counts 30 teams in 12 different sports (Wikipedia says 14 sports / 28 teams). MaxPreps also lists Tennis (boys & girls), Wrestling and Field Hockey. The school\'s Coaches & Teams page does not name a head coach for those, so we do not show levels for them. Athletic Director Jim Rhodes; Assistant AD Crystal Rhodes.',
     sources: [
       { label: 'hgchristian.org — Athletics Home (30 teams / 12 sports, NCISAA + MAC)', url: ATHLETICS },
       { label: 'hgchristian.org — 2026–27 High School Profile (15 varsity teams)', url: PROFILE_26 },
@@ -245,9 +245,9 @@ export const hickoryGroveChristian: SportsProgram = {
   /* ----------------------------------------------------------- 1e honors -- */
   honors: {
     headline:
-      'No professional or Power-4 alumni surfaced — the honors here are individual NCISAA state champions in golf, cross country and track.',
+      'The honors here are individual NCISAA state champions in golf, cross country and track. No professional or Power-4 alumni are listed.',
     subhead:
-      'HGCS maintains no pro-alumni tracker, and none was found; the verified individual honors are its state champions.',
+      'HGCS does not publish a list of alumni who went pro. Its individual honors are its state champions.',
     pros: [],
     honors: [
       {
@@ -284,7 +284,7 @@ export const hickoryGroveChristian: SportsProgram = {
   /* --------------------------------------------------------- 1f coaching -- */
   coaching: {
     headline:
-      'A full head-coaching roster is published by name — but no coaching bios, records or tenures are, so this is a directory rather than a pedigree.',
+      'The school names its full list of head coaches. It does not publish their bios, records or years at the school.',
     subhead: 'Athletic Director: Jim Rhodes. Assistant AD: Crystal Rhodes.',
     featured: [],
     tenure: [
@@ -298,7 +298,7 @@ export const hickoryGroveChristian: SportsProgram = {
       { name: 'Hannah Griffin', role: 'Volleyball (V & JV)', width: 1, since: 'head coach', toVerify: true },
     ],
     worthKnowing:
-      'The Coaches & Teams page names a head coach for nearly every varsity, JV and Middle School squad. Among them are Cross Country and Golf coaches Elizabeth Hamilton, Keith White and Todd Staples; Swimming coach Sam Cox; and Cheer coach Carmen Costner. The Coaches & Teams page publishes no bios, career records or tenure lengths, so this card makes no claim about the coaches’ experience or how long they have coached.',
+      'The Coaches & Teams page names a head coach for nearly every varsity, JV and Middle School squad. Among them are Cross Country and Golf coaches Elizabeth Hamilton, Keith White and Todd Staples; Swimming coach Sam Cox; and Cheer coach Carmen Costner. The school does not publish coach bios, career records or tenure lengths, so we cannot tell you about the coaches’ experience or how long they have coached.',
     sources: [
       { label: 'hgchristian.org — Fall Sports (named head coaches)', url: FALL_SPORTS },
       { label: 'hgchristian.org — Winter Sports (named head coaches)', url: WINTER_SPORTS },

@@ -179,7 +179,7 @@ export const carmelChristian: SportsProgram = {
       },
       {
         program: 'Girls Soccer',
-        text: '2026: reached the NCISAA 4A final and lost 0–2 to Providence Day (May 16, 2026), finishing 14–5. The athletics site tagged the season a "2025-26 state champions" run, but the NCISAA bracket and the Cup totals both show a runner-up finish.',
+        text: '2026: reached the NCISAA 4A final and lost 0–2 to Providence Day (May 16, 2026), finishing 14–5. The school’s athletics site celebrates a 2025-26 state champions run. The NCISAA bracket and the Cup totals have Carmel as the runner-up.',
       },
       {
         program: 'Boys Tennis',
@@ -286,7 +286,7 @@ export const carmelChristian: SportsProgram = {
   /* ----------------------------------------------------------- 1e honors -- */
   honors: {
     headline:
-      'No confirmed professional athlete — but an NC Mr. Basketball and a high-major recruiting pipeline out of the basketball program.',
+      'An NC Mr. Basketball and a high-major recruiting pipeline out of the basketball program.',
     subhead:
       'Carmel does not maintain a pro-alumni tracker, and no alumnus is a confirmed pro; the names below are recruiting and player-of-the-year honors.',
     pros: [],

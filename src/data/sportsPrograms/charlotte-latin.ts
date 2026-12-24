@@ -82,7 +82,7 @@ export const charlotteLatin: SportsProgram = {
     // own directory names. Both are the school's; the tile keeps 17. Recorded in the
     // Sports Redesign Research record, re-verification 2026-11-20.
     footnote:
-      'The school publishes "17 sports / 66 teams", but its own athletics directory lists 16 sports, as 24 boys’ and girls’ varsity programs. The school does not say what the 17th sport is. Both figures are the school’s own. JV and Middle School levels are confirmed only for the eight sports with their own team pages. Latin does not publish a level-by-level breakdown of all 66 teams. Latin competes in NCISAA 4A and the CISAA, with football in the new "Big South" conference.',
+      'The school counts 17 sports and 66 teams. Its athletics directory lists 16 sports, as 24 boys’ and girls’ varsity programs, and the school does not say what the 17th sport is. JV and Middle School levels are confirmed only for the eight sports with their own team pages. Latin does not publish a level-by-level breakdown of all 66 teams. Latin competes in NCISAA 4A and the CISAA, with football in the new "Big South" conference.',
     sources: [
       { label: 'charlottelatin.org — Athletic Teams', url: TEAMS },
       { label: 'clshawks.com — About Athletics', url: 'https://clshawks.com/sports/2024/10/16/about.aspx' },
@@ -601,7 +601,7 @@ export const charlotteLatin: SportsProgram = {
       },
       {
         label: 'Team physician',
-        text: 'Not published. No Atrium or Novant partnership was found — the model appears to be in-house, but this is an absence of evidence rather than a stated policy',
+        text: 'The school does not publish a hospital partner, such as Atrium or Novant. Care appears to be run in-house, though the school does not say so',
       },
       {
         label: 'S&C staff',
@@ -609,7 +609,7 @@ export const charlotteLatin: SportsProgram = {
       },
       {
         label: 'Concussion protocol',
-        text: 'Not published as a policy document — a genuine gap',
+        text: 'The school does not publish a policy document, so it is worth asking about',
       },
     ],
     careNote:

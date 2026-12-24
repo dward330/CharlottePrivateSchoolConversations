@@ -79,7 +79,7 @@ export const davidsonDay: ArtsProgram = {
         name: 'Middle School',
         grades: '5–8',
         items: [
-          'No Middle School arts course list is published — the catalog covers Upper School only, and the arts subpages return errors',
+          'The school does not publish a Middle School arts course list; its catalog covers Upper School only',
           'Whether a Middle School band or chorus exists, and whether it feeds anywhere, is unpublished',
         ],
       },
@@ -103,15 +103,15 @@ export const davidsonDay: ArtsProgram = {
       },
       {
         label: 'The performance venue',
-        text: 'The school names Gordon Theater as its space for performances and community events. Yates Gymnasium is the home of its sports teams. One catalog photo shows a musical on a built set in a gym, with a basketball net and gym wall in view. Another shows a keyboard recital in the art studio.',
+        text: 'Gordon Theater is the school’s space for performances and community events. Yates Gymnasium is the home of its sports teams. Catalog photos also show a musical on a built set in a gym and a keyboard recital in the art studio.',
       },
       {
         label: 'The art studio',
-        text: 'The catalog’s Visual Arts photograph shows a real, well-equipped room: flat-file drawing cabinets · wall storage · a sink and wet area · tabletop easels · a plaster bust · student work throughout. The room reads as a true studio, not a converted classroom.',
+        text: 'The Visual Arts room is well equipped, as a catalog photo shows: flat-file drawing cabinets · wall storage · a sink and wet area · tabletop easels · a plaster bust · student work throughout. It looks like a true art studio.',
       },
       {
         label: 'Not found',
-        text: 'None of these appears in any source: a visiting-artist or artist-in-residence series · a parent arts organization · an arts festival or gallery-night calendar · a named arts faculty member. Two arts teachers are pictured in the catalog, but neither is captioned.',
+        text: 'The school does not publish these: a visiting-artist or artist-in-residence series · a parent arts organization · an arts festival or gallery-night calendar · its arts teachers’ names.',
       },
     ],
     sources: [
@@ -124,9 +124,9 @@ export const davidsonDay: ArtsProgram = {
 
   theatre: {
     headline:
-      'A legitimate, program-level Blumey record from a very small school — three whole-show nominations in 2023, five finalists in each of 2024, 2025 and 2026.',
+      'A Blumey record that honors the whole program, from a very small school — three whole-show nominations in 2023, five finalists in each of 2024, 2025 and 2026.',
     subhead:
-      'The Blumeys are Blumenthal Performing Arts’ Charlotte-region high-school musical-theater awards. Davidson Day’s external theatre identity runs entirely through them — no NCTC record exists.',
+      'The Blumeys are Blumenthal Performing Arts’ Charlotte-region high-school musical-theater awards. They are the one place where Davidson Day’s theatre has published outside recognition. No NCTC record is listed.',
     seasonTitle: 'The season rhythm — one Upper School musical a year',
     season: [
       {
@@ -143,7 +143,7 @@ export const davidsonDay: ArtsProgram = {
       },
     ],
     whoRunsIt:
-      'No theatre director, musical director or drama teacher is named in any source, and the catalog does not link courses to teachers. The missing names stand out, because the school earned a Best Overall Direction nomination in 2023. Blumenthal credits that nomination to the school, not to a person. The Theatre Performance Ensemble is a select company. New students must audition, most class time is rehearsal, and there are after-school calls before performances. There is NO stagecraft or technical theatre course in the 2026-27 catalog. The nearest offering, Film Studies & Production, is video editing, not stage tech. Students clearly build large, multi-level scenery, and a Davidson Day student once won a scholarship for non-performing theater work. So backstage work exists in some form. Whether it happens through a class, a club or a crew is unpublished.',
+      'The school does not name its theatre director, musical director or drama teacher. It earned a Best Overall Direction nomination in 2023, which Blumenthal credits to the school, not to a person. The Theatre Performance Ensemble is a select company. New students must audition, most class time is rehearsal, and there are after-school calls before performances. The 2026-27 catalog does not have a stagecraft or technical theatre course. The nearest offering, Film Studies & Production, is video editing, not stage tech. Students clearly build large, multi-level scenery, and a Davidson Day student once won a scholarship for non-performing theater work. So backstage work exists in some form. Whether it happens through a class, a club or a crew is unpublished.',
     venueNote:
       'The school names Gordon Theater as its performance space. Catalog photographs also show a musical staged in a gymnasium and a recital in the art studio.',
     ledgerTitle: 'The Blumey ledger — every year found',
@@ -178,12 +178,12 @@ export const davidsonDay: ArtsProgram = {
         year: '~2015',
         show: 'Gordon Hay Scholarship',
         result:
-          'A student received the $5,000 Gordon Hay Scholarship. The scholarship goes to a Charlotte-area senior pursuing a NON-performing career in the performing arts. The award is well attested. But its year (the 4th annual Blumeys) is not confirmed on any Blumenthal page that could be checked.',
+          'A student received the $5,000 Gordon Hay Scholarship. The scholarship goes to a Charlotte-area senior pursuing a NON-performing career in the performing arts. The award appears to date from the 4th annual Blumeys.',
         win: true,
       },
     ],
     honestContext:
-      'The Blumey record is real. The 2023 nominations for Best Musical, Best Ensemble/Chorus and Best Overall Direction recognize the whole program, not just standout individuals. Small-school math also helps a student. Mounting a full musical out of a very small student body means far fewer peers competing for a role. A parent should note two things plainly. First, no NCTC participation, placement or award could be found anywhere, so the Blumeys are the whole outside picture. And earlier research credited a production of "Matilda Jr." to this school by mistake. The Davidson Community Players staged that show; they are a separate community theater company in the same town. So the show is left out here.',
+      'The 2023 nominations for Best Musical, Best Ensemble/Chorus and Best Overall Direction recognize the whole program, not just standout individuals. Small-school math also helps a student. Mounting a full musical out of a very small student body means far fewer peers competing for a role. No NCTC participation, placement or award is listed, so the Blumeys are the whole outside picture.',
     sources: [
       {
         label: 'Blumenthal Arts — 2026 nominees & finalists',
@@ -212,7 +212,7 @@ export const davidsonDay: ArtsProgram = {
     headline:
       'One performing music ensemble, and it is a rock band — open to any level with no audition, but there is no concert band, orchestra or chorus course at all.',
     subhead:
-      'A contemporary/rock-band model rather than a concert-ensemble model. Parents expecting a traditional band-and-choir ladder should read that carefully.',
+      'A contemporary/rock-band model rather than a concert-ensemble model. If you are hoping for a traditional band-and-choir ladder, this is a different kind of program.',
     tracks: [
       {
         label: 'Open enrollment — no audition',
@@ -228,7 +228,7 @@ export const davidsonDay: ArtsProgram = {
       },
     ],
     boardNote:
-      'Contemporary Ensemble is described as the school’s "very own School of Rock": pop and rock with a dash of jazz, blues and funk. The ensemble is open to all levels, all instruments and vocalists, and guitars, bass, keyboards and drums are provided in the classroom. Members must perform publicly at least once per quarter. The 2026–27 profile marks Modern Music not offered this year. Modern Music covers music history and production in GarageBand, with no performance requirement. No concert band, symphonic band, marching band, orchestra, jazz band, chorus or vocal ensemble appears as a named Upper School course in the 2026-27 catalog. No band, choral or music-department director is named anywhere.',
+      'The school calls Contemporary Ensemble its very own School of Rock: pop and rock with a dash of jazz, blues and funk. The ensemble is open to all levels, all instruments and vocalists, and guitars, bass, keyboards and drums are provided in the classroom. Members must perform publicly at least once per quarter. The 2026–27 profile marks Modern Music not offered this year. Modern Music covers music history and production in GarageBand, with no performance requirement. The 2026-27 Upper School catalog does not have a concert band, symphonic band, marching band, orchestra, jazz band, chorus or vocal ensemble. The school does not name a band, choral or music-department director.',
     ladderTitle: 'The honors ladder — where it stops',
     ladder: [
       {
@@ -241,7 +241,7 @@ export const davidsonDay: ArtsProgram = {
       },
       {
         label: 'Get selected beyond campus',
-        text: 'no all-district or all-state selections, no NCAIS honors ensembles and no adjudicated festival ratings could be found in any source. If this pipeline exists, it is unpublished.',
+        text: 'the school does not publish all-district or all-state selections, NCAIS honors ensembles or adjudicated festival ratings. It may have some, so ask.',
       },
       {
         label: 'Be honored for it',
@@ -249,7 +249,7 @@ export const davidsonDay: ArtsProgram = {
       },
     ],
     ladderNote:
-      'This is the clearest gap in what the school publishes about the arts. That gap is why the tour questions below matter. A student who plays violin or flute, or who sings classically, has no published ensemble to join in grades 9–12. Ask directly what they would join, and whether private lessons happen on campus.',
+      'The school publishes the least about this part of the arts, so the tour questions below matter. A student who plays violin or flute, or who sings classically, has no published ensemble to join in grades 9–12. Ask directly what they would join, and whether private lessons happen on campus.',
     sources: [
       { label: '2026-27 Upper School Course Catalog', url: DD_CATALOG },
       { label: 'davidsonday.org — Arts', url: DD_ARTS },
@@ -287,7 +287,7 @@ export const davidsonDay: ArtsProgram = {
       {
         when: 'Ongoing',
         name: 'Personal websites',
-        detail: 'Photography III students build and maintain their own sites — a concrete, checkable output',
+        detail: 'Photography III students build and maintain their own sites — a real piece of work they can show others',
       },
       {
         when: 'Internal',
@@ -301,7 +301,7 @@ export const davidsonDay: ArtsProgram = {
       },
     ],
     footnote:
-      'No visual arts, photography or AP Studio Art teacher is named in any source. The school states that students building AP portfolios "pursue admission" at schools such as the Savannah College of Art and Design, Rhode Island School of Design and Chapman University. Note the careful wording: it describes where students apply, not confirmed admissions. Whether the school supplies cameras is unpublished, though catalog photos show students with their own DSLR cameras. One related honor is worth knowing. A sophomore was named Photographer of the Year in the Private School Journalism Association contest, co-sponsored by Quill and Scroll, announced April 2025. But that came through the yearbook and journalism program, which the catalog places under English, not the arts department.',
+      'The school does not name its visual arts, photography or AP Studio Art teachers. It says students building AP portfolios apply to schools such as the Savannah College of Art and Design, Rhode Island School of Design and Chapman University. That is where students apply, not where they were admitted. The school does not say whether it supplies cameras, though catalog photos show students with their own DSLR cameras. One related honor is worth knowing. A sophomore was named Photographer of the Year in the Private School Journalism Association contest, co-sponsored by Quill and Scroll, announced April 2025. But that came through the yearbook and journalism program, which the catalog places under English, not the arts department.',
     sources: [
       { label: '2026-27 Upper School Course Catalog', url: DD_CATALOG },
       { label: 'davidsonday.org — Arts', url: DD_ARTS },
@@ -311,7 +311,7 @@ export const davidsonDay: ArtsProgram = {
 
   verdict: {
     headline:
-      'An accessible arts program, not a conservatory one — with a real Blumey record and a full visual ladder, but almost nothing about it published.',
+      'An accessible arts program, not a conservatory one — with a Blumey record and a full visual ladder. The school publishes very little about it, so a tour will tell you more.',
     subhead:
       'Several of the gaps below may simply be unpublished rather than absent, which is exactly why the tour questions matter.',
     holdsUp: [
@@ -324,7 +324,7 @@ export const davidsonDay: ArtsProgram = {
         text: 'the school mounts a full Upper School musical out of a very small student body. So a student who wants to be cast competes against a small pool of peers.',
       },
       {
-        label: 'The Blumey record is program-level, not just lucky individuals',
+        label: 'The Blumeys have honored the whole program, not just individuals',
         text: '2023 Mean Girls drew Best Musical, Best Ensemble/Chorus and Best Overall Direction nominations. Something Rotten! had five finalists in 2024. Once Upon a One More Time had five finalists in 2025. 2026 Big Fish produced five more: Best Actor · Best Actress · Best Supporting Actor · Best Supporting Actress · Best Featured Performer.',
       },
       {

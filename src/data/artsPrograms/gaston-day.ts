@@ -214,7 +214,7 @@ export const gastonDay: ArtsProgram = {
       },
       {
         label: 'Conservatory admission',
-        text: 'Students have gained admission to the North Carolina School of the Arts. UNC School of the Arts also appears on the school’s 2019–2025 college acceptance list, independently corroborating the pathway.',
+        text: 'Students have gained admission to the North Carolina School of the Arts. UNC School of the Arts is also on the school’s 2019–2025 college acceptance list.',
       },
       {
         label: 'Governor’s School',
@@ -277,7 +277,7 @@ export const gastonDay: ArtsProgram = {
       },
     ],
     footnote:
-      'Travis Johnson chairs the department. No other arts faculty are named publicly. The school publishes no gallery or exhibition calendar, no count of Scholastic awards by year and no named student winners. For the count, "numerous" is the school’s own word, repeated here rather than turned into a number.',
+      'Travis Johnson chairs the department. The school does not name its other arts faculty publicly. It also does not publish a gallery or exhibition calendar, a count of Scholastic awards by year or the names of student winners. The school describes its Scholastic awards as numerous.',
     sources: [
       { label: 'gastonday.org — Arts (media, portfolio development, awards)', url: ARTS },
       { label: 'gastonday.org — Academic Profile 2025-2026, September 2025 edition (Visual Art I–IV(H), Blutopia recognition, ARTS grade distribution)', url: PROFILE },
@@ -290,10 +290,10 @@ export const gastonDay: ArtsProgram = {
     headline:
       'A serious arts program — a named 550-seat center, a six-year adjudication record, and a student magazine with a national award history.',
     subhead:
-      'What is missing is detail from the school itself: it publishes almost nothing by year, by title or by name. Blumenthal’s lists supply three years of its Blumey record.',
+      'For more detail, ask the school, which publishes very little by year, by title or by name. Blumenthal’s lists supply three years of its Blumey record.',
     holdsUp: [
       {
-        label: 'The facility is real and named',
+        label: 'A dedicated, named arts center',
         text: 'The Pamela Kimbrell Warlick Visual & Performing Arts Center seats 550 with modern lighting and sound and a professional dance studio — larger than the school’s entire enrollment.',
       },
       {

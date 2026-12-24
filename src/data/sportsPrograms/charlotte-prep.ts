@@ -46,7 +46,7 @@ export const charlottePrep: SportsProgram = {
   /* ---------------------------------------------------------- 1a offered -- */
   offered: {
     headline:
-      'Ten teams: nine across three seasons, plus girls cheerleading, open from 5th grade — "one of the few schools that allow 5th Graders the opportunity to be a part of our sports program."',
+      'Ten teams: nine across three seasons, plus girls cheerleading, open from 5th grade. The school says it is one of the few that give 5th graders the chance to join the sports program.',
     subhead:
       'Every team is a single grades 5–8 squad in the Queen City Conference; no A/B or JV split is published. "Including others is sometimes more important than winning."',
     stats: [
@@ -85,7 +85,7 @@ export const charlottePrep: SportsProgram = {
       },
     ],
     footnote:
-      'Selected results, all Queen City Conference play. GIRLS’ BASKETBALL, 2023–24: "They won the regular season conference for the first time in 10 years and the QCC Tournament Championship final for the first time in 14 years." GIRLS’ VOLLEYBALL, fall 2024: the 12-player team "won the QCC tournament championship". Girls Cheerleading is also offered. For younger students, "various athletic studios are offered to students of all ages, from Pre-Primary to 8th Grade" — golf, tennis, martial arts, soccer and gymnastics among them.',
+      'Selected results, all Queen City Conference play. GIRLS’ BASKETBALL, 2023–24: the team won the regular season conference for the first time in 10 years and the QCC Tournament Championship final for the first time in 14 years. GIRLS’ VOLLEYBALL, fall 2024: the 12-player team won the QCC tournament championship. Girls Cheerleading is also offered. Younger students can join athletic studios, which are open to all ages from Pre-Primary to 8th Grade — golf, tennis, martial arts, soccer and gymnastics among them.',
     sources: [
       { label: 'charlotteprep.org — Athletics', url: ATHLETICS },
       { label: 'charlotteprep.org — Fast Facts (11 teams, 70+% participation)', url: FAST_FACTS },
@@ -107,7 +107,7 @@ export const charlottePrep: SportsProgram = {
     headline:
       'Renee Suttles leads the program as Athletic Director and P.E. teacher — at Charlotte Prep since 2018.',
     subhead:
-      'Teams are coached by faculty: the 2023–24 girls’ basketball champions were coached by "three Charlotte Prep teachers".',
+      'Teams are coached by faculty: the 2023–24 girls’ basketball champions were coached by three Charlotte Prep teachers.',
     featured: [
       {
         kicker: 'Athletic Director · P.E. teacher, at Charlotte Prep since 2018',
@@ -117,7 +117,7 @@ export const charlottePrep: SportsProgram = {
           { value: 'B.S.', label: 'PK-12 Health and Physical Education, Kennesaw State University' },
         ],
         detail:
-          'Suttles came to Charlotte Prep in 2018 to teach Middle School P.E. and now holds the Athletic Director title alongside it. Before Charlotte Prep she taught P.E. at Crowders\' Creek Elementary School and health and P.E. for grades 6–8 at Moses Middle School, where she coached softball and girls\' basketball. In summer 2025 she attended Athletic Directors Training in Charlottesville, VA, "focusing on planning and safety".',
+          'Suttles came to Charlotte Prep in 2018 to teach Middle School P.E. and now holds the Athletic Director title alongside it. Before Charlotte Prep she taught P.E. at Crowders\' Creek Elementary School and health and P.E. for grades 6–8 at Moses Middle School, where she coached softball and girls\' basketball. In summer 2025 she attended Athletic Directors Training in Charlottesville, VA, which focused on planning and safety.',
       },
     ],
     tenure: [

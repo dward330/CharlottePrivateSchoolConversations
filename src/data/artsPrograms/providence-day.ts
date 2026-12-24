@@ -83,7 +83,7 @@ export const providenceDay: ArtsProgram = {
       },
       {
         label: 'Visiting artists',
-        text: 'Master classes and visiting artists add to class work in both Middle and Upper School. The school claims over 40 masterclass opportunities in the performing arts (school-reported, no time window given).',
+        text: 'Master classes and visiting artists add to class work in both Middle and Upper School. The school counts over 40 masterclass opportunities in the performing arts, though it does not say over what period.',
       },
       {
         // VERIFY (dev note, 2026-12-03): the Friends of the Arts page was removed in
@@ -94,7 +94,7 @@ export const providenceDay: ArtsProgram = {
       },
       {
         label: 'Professional affiliations',
-        text: 'NAfME and NCMEA (music education), ACDA (choral), and the NC Theatre Conference (theatre) — the bodies whose honors circuits the pipeline in card 1c actually feeds.',
+        text: 'NAfME and NCMEA (music education), ACDA (choral), and the NC Theatre Conference (theatre) — the groups behind the honors that PD’s arts students work toward.',
       },
     ],
     sources: [
@@ -108,7 +108,7 @@ export const providenceDay: ArtsProgram = {
 
   theatre: {
     headline:
-      'A play and a musical every year in a 500-seat home theatre — with one verified Blumey win and a genuinely strong NCTC one-act record.',
+      'A play and a musical every year in a 500-seat home theatre — with one confirmed Blumey win and a strong NCTC one-act record.',
     subhead:
       'The Blumeys are Blumenthal Performing Arts’ regional high-school musical-theater awards, judged at home-venue performances; 59 schools submitted in 2026. NCTC is the NC Theatre Conference one-act festival circuit.',
     seasonTitle: 'The season rhythm — every year, on the McMahon stage',
@@ -130,7 +130,7 @@ export const providenceDay: ArtsProgram = {
       },
     ],
     whoRunsIt:
-      'Brooke Fulton directs Upper School theatre, with a dedicated technical director, Jordan Ellis. With a technical director on staff, stagecraft, set building and production tech form a real second track for students who want the theater without the spotlight. Technical theatre is offered from Middle School onward. The awards page gives "Set Builds" its own media section alongside "Productions." Sierra Key directs Middle School theatre.',
+      'Brooke Fulton directs Upper School theatre, with a dedicated technical director, Jordan Ellis. With a technical director on staff, stagecraft, set building and production tech form a real second track for students who want the theater without the spotlight. Technical theatre is offered from Middle School onward. The school gives its set builds their own media section, alongside its productions. Sierra Key directs Middle School theatre.',
     venueNote:
       'All performances are free and staged in the McMahon Fine Arts Center theatre. The 2026–27 Course of Study lists Technical Theatre and Theatrical Production and Design in the Upper School, and Middle School Stagecraft.',
     ledgerTitle: 'The Blumey ledger — a decade of external judging',
@@ -151,13 +151,13 @@ export const providenceDay: ArtsProgram = {
         year: '2024',
         show: 'Freaky Friday',
         result:
-          'Six placements per the school, incl. Best Student Set Designer — not cross-checked against a Blumenthal list; win status not found.',
+          'The school reports six placements, including Best Student Set Designer. It does not say whether any were wins.',
       },
       {
         year: '2023',
         show: 'Once Upon a Mattress',
         result:
-          'Six placements per the school (Best Actor, Actress, Supporting ×2, Featured Performer, Student Set Designer) — win status not found.',
+          'The school reports six placements (Best Actor, Actress, Supporting ×2, Featured Performer, Student Set Designer). It does not say whether any were wins.',
       },
       {
         year: '2022',
@@ -198,7 +198,7 @@ export const providenceDay: ArtsProgram = {
       },
     ],
     honestContext:
-      'The school’s awards page claims "26 BLUMEY Awards," but that figure counts nominations and finalist placements together with wins. Cross-checked against Blumenthal’s published winner lists, exactly one outright win is verifiable: Best Supporting Actor, 2022. PD competes consistently, but it is not a Blumey powerhouse. In 2025 and 2026 it placed five finalists each year, won none, and appeared in no production-level category. PD’s best years were 2016–2022. Where the program does win is NCTC: Superior ratings in 2014, 2019 and 2022 · Overall Regional Site Winner (Adjudicators’ Choice) for The Yellow Boat · Regional Site Winner (Audience Choice) for Radium Girls, which advanced to the State Festival and took state-level Lighting and Set Design honors · Excellence in Directing in both 2023 and 2024.',
+      'The school counts 26 Blumey Awards, a total that includes nominations and finalist placements as well as wins. Blumenthal’s published winner lists show one outright win: Best Supporting Actor, 2022. PD competes consistently at the Blumeys, though wins are rare. In 2025 and 2026 it placed five finalists each year, with no wins and no place in a production-level category. PD’s best Blumey years were 2016–2022. NCTC is where the program does win: Superior ratings in 2014, 2019 and 2022 · Overall Regional Site Winner (Adjudicators’ Choice) for The Yellow Boat · Regional Site Winner (Audience Choice) for Radium Girls, which advanced to the State Festival and took state-level Lighting and Set Design honors · Excellence in Directing in both 2023 and 2024.',
     sources: [
       { label: 'providenceday.org — Past Performances & Awards', url: PD_AWARDS },
       { label: 'Upper School Arts', url: PD_US },
@@ -250,11 +250,11 @@ export const providenceDay: ArtsProgram = {
       },
       {
         label: 'Audition up',
-        text: 'Jazz Ensemble requires an audition. A Cappella and the ChargHers hold their own auditions (ChargHers auditions are a discrete calendar fixture). Ensembles perform at adjudicated festivals — the school reports 50+ superior ratings, cumulative and undated.',
+        text: 'Jazz Ensemble requires an audition. A Cappella and the ChargHers hold their own auditions (ChargHers auditions are a discrete calendar fixture). Ensembles perform at adjudicated festivals — the school counts 50+ superior ratings in all, without giving dates.',
       },
       {
         label: 'Get selected beyond campus',
-        text: 'the circuit sits on the calendar as fixed dates: HS Honors Chorus auditions · NCAIS Honors Band at UNC Charlotte · NCAIS Honors Chorus at Gardner-Webb · NC-ASTA All-State Orchestra Clinic · Mars Hill Choral Clinic · NC Honors Chorus Weekend · All-District Band auditions. Verified result: five students made the 2026 ACDA Southern Region Honor Choir, prepared by Stephanie Smeltzer. One of them was in her first year in chorus.',
+        text: 'the circuit sits on the calendar as fixed dates: HS Honors Chorus auditions · NCAIS Honors Band at UNC Charlotte · NCAIS Honors Chorus at Gardner-Webb · NC-ASTA All-State Orchestra Clinic · Mars Hill Choral Clinic · NC Honors Chorus Weekend · All-District Band auditions. One recent result: five students made the 2026 ACDA Southern Region Honor Choir, prepared by Stephanie Smeltzer. One of them was in her first year in chorus.',
       },
       {
         label: 'Be honored for it',
@@ -262,7 +262,7 @@ export const providenceDay: ArtsProgram = {
       },
     ],
     ladderNote:
-      'The school’s "over 100 students selected for honors ensembles" and "50+ superior ratings" figures carry no time window and are almost certainly cumulative over many years — do not read either as annual. Per-year audition and selection counts are not published.',
+      'The school counts over 100 students selected for honors ensembles and 50+ superior ratings. Those totals almost certainly cover many years, so they are not yearly figures. The school does not publish how many students audition or are selected each year.',
     sources: [
       { label: 'providenceday.org — Upper School Arts', url: PD_US },
       { label: 'Middle School Arts', url: PD_MS },
@@ -278,15 +278,15 @@ export const providenceDay: ArtsProgram = {
     headline:
       'A working film darkroom alongside digital and unconventional-materials studio work, building to AP Art and Design and AP Art History.',
     subhead:
-      'The department calls itself process-oriented, challenging students to be "original, resourceful, and innovative."',
+      'The department describes itself as process-oriented and challenges students to be original, resourceful and innovative.',
     mediaTitle: 'Studio media',
     media: [
       { name: 'Drawing & painting', detail: 'traditional studio foundation' },
       { name: 'Film photography', detail: 'developed and printed in a working wet darkroom' },
-      { name: 'Sculpture', detail: 'corroborated by a Scholastic Gold Key in sculpture' },
+      { name: 'Sculpture', detail: 'with a Scholastic Gold Key earned in sculpture' },
       { name: 'Unconventional materials', detail: 'experimental studio work' },
       { name: 'Print & textile', detail: 'stick-and-ink drawing, printing on fabric' },
-      { name: 'Ceramics', detail: 'taught within 3D Design; no kiln is mentioned' },
+      { name: 'Ceramics', detail: 'taught within 3D Design; the school does not say whether there is a kiln' },
     ],
     path: [
       { name: 'MS foundations' },
@@ -320,7 +320,7 @@ export const providenceDay: ArtsProgram = {
       },
     ],
     footnote:
-      'Lindsay Woog chairs the department. Upper School faculty include Felipe Maldonado, Herman Nicholson and Sydney Sheaffer. Charly Gray and Sierra Key teach in Middle School, and Gabe Devereux in Lower School. Outside recognition is thinner here than in theatre or music, and leans toward writing. In the 2025 Scholastic Art & Writing Awards (Mid-Carolina region), the school took two art Gold Keys out of roughly fifteen awards overall: one for sculpture and one for photography. The Gold Key art pieces were exhibited at the Mint Museum Uptown. No national-level Scholastic medals were found. A separately named AP Art Show was not found; the Best-of-Year exhibit appears to be the capstone (the top show of the year).',
+      'Lindsay Woog chairs the department. Upper School faculty include Felipe Maldonado, Herman Nicholson and Sydney Sheaffer. Charly Gray and Sierra Key teach in Middle School, and Gabe Devereux in Lower School. Outside recognition is thinner here than in theatre or music, and leans toward writing. In the 2025 Scholastic Art & Writing Awards (Mid-Carolina region), the school took two art Gold Keys out of roughly fifteen awards overall: one for sculpture and one for photography. The Gold Key art pieces were exhibited at the Mint Museum Uptown. The school does not list any national-level Scholastic medals or a separate AP Art Show, so the Best-of-Year exhibit appears to be the capstone (the top show of the year).',
     sources: [
       { label: 'providenceday.org — Upper School Arts', url: PD_US },
       { label: 'Middle School Arts', url: PD_MS },
@@ -355,7 +355,7 @@ export const providenceDay: ArtsProgram = {
       },
       {
         label: 'A working wet darkroom',
-        text: 'corroborated by a student Scholastic Gold Key in photography.',
+        text: 'a student has earned a Scholastic Gold Key in photography.',
       },
     ],
     ask: [

@@ -153,7 +153,7 @@ export const charlotteCatholic: ArtsProgram = {
       { year: '2026', show: 'The Wizard of Oz', result: 'Finalist, Best Featured Performer — as Toto Puppeteer' },
     ],
     honestContext:
-      'CCHS did not win a Blumey in 2025 or 2026. That is verified against Blumenthal’s own 2026 winners release, where the five individual performance awards went to North Lincoln, Carmel Christian, Northwest School of the Arts and Weddington. The record is fifteen finalist places across three years. None of the 2026 five was a top-six nominee. Two students placed in two of those years. One was The Phantom in 2024 and Motel in 2025. The other was Hodel in 2025 and Dorothy in 2026. Note also that the school’s own performances calendar publishes nothing. The three productions above are pieced together from Blumey records, so the real season may well be larger than the school lets a family see.',
+      'CCHS earned fifteen finalist places across three years, but did not win a Blumey in 2025 or 2026. Blumenthal’s five individual performance awards for 2026 went to North Lincoln, Carmel Christian, Northwest School of the Arts and Weddington. None of the 2026 five was a top-six nominee. Two students placed in two of those years. One was The Phantom in 2024 and Motel in 2025. The other was Hodel in 2025 and Dorothy in 2026. The school’s performances calendar does not list any shows, so the three productions above come from Blumey records. The full season may well be larger, so ask the school what else is on stage.',
     sources: [
       { label: 'blumenthalarts.org — 2024 Blumey nominees and finalists (PDF)', url: BLUMEY24 },
       { label: 'blumenthalarts.org — 2025 Blumey nominees and finalists (PDF)', url: BLUMEY25 },
@@ -237,7 +237,7 @@ export const charlotteCatholic: ArtsProgram = {
       { name: 'AP Studio Art', terminal: true },
     ],
     pathNote:
-      'Honors Portfolio Prep (364) runs alongside the upper rungs, for students building a portfolio to apply with. AP Studio Art is the department’s ONLY AP course. There is no AP Art History and no AP Music Theory, confirmed by checking all 199 courses in the curriculum guide.',
+      'Honors Portfolio Prep (364) runs alongside the upper rungs, for students building a portfolio to apply with. AP Studio Art is the department’s only AP course. The 199 courses in the curriculum guide do not include AP Art History or AP Music Theory.',
     exhibitsTitle: 'Where the work goes public',
     exhibits: [
       { when: 'Three times a year', name: 'Fine Arts Festivals', detail: 'the department’s own showcase cycle' },
@@ -255,11 +255,11 @@ export const charlotteCatholic: ArtsProgram = {
   },
 
   verdict: {
-    headline: 'A genuinely large arts department that under-publishes itself.',
+    headline: 'A genuinely large arts department, with more to it than the website shows.',
     subhead:
-      'The course catalog and the Blumey record both say more than the school’s own website does.',
+      'For a fuller picture than the website gives, look at the course catalog and the Blumey record.',
     holdsUp: [
-      { label: 'It is the biggest department in the school', text: '39 of 199 courses — more than English, Science or Mathematics. That is a staffing commitment, not a brochure claim.' },
+      { label: 'It is the biggest department in the school', text: '39 of 199 courses — more than English, Science or Mathematics. That takes a real commitment of staff.' },
       { label: 'The honors ladder is real', text: 'Twelve Honors arts courses, each carrying the same +1 quality point as an Honors academic course, so four years in the music wing does not cost a student GPA.' },
       { label: 'Recognition in three straight years', text: 'Five Blumey finalists in each of 2024, 2025 and 2026, one in each individual performance category, from three different shows.' },
       { label: 'The facility is purpose-built and recent', text: 'A 650-seat auditorium dedicated in 2022, with a darkroom, ceramics studio, broadcast studio and dance studio among nine named spaces.' },

@@ -53,7 +53,7 @@ export const charlottePrep: ArtsProgram = {
         name: 'Early School',
         grades: 'PreK–MK',
         items: [
-          '"All early school students participate in music classes."',
+          'All Early School students take part in music classes',
           'Montessori Kindergarten adds weekly art alongside P.E., Spanish and technology',
           'An Early School Winter Concert each year',
         ],
@@ -63,7 +63,7 @@ export const charlottePrep: ArtsProgram = {
         grades: 'K–4',
         items: [
           'Music, drama and art in a 6-day rotation of specialized classes',
-          'K–2 "shine on stage annually in age-appropriate, curricular-themed costumed productions"',
+          'K–2 students perform on stage every year in age-appropriate costumed shows with themes from the curriculum',
           'Recorders and Orff instruments; a 3rd-grade recorder musical and a 4th-grade bilingual play',
           'Band begins in 4th grade',
         ],
@@ -72,8 +72,8 @@ export const charlottePrep: ArtsProgram = {
         name: 'Middle School',
         grades: '5–8',
         items: [
-          '"Students may choose between Chorus and Band as 5th graders, while they continue to take both Drama and Art."',
-          '"Once they are in 7th grade they may choose between Drama and Art."',
+          'Students may choose between Chorus and Band as 5th graders, while they keep taking both Drama and Art',
+          'Once they are in 7th grade, they may choose between Drama and Art',
           'Middle School drama runs as year-long electives',
           'The spring show is open to 3rd–8th grade artists',
         ],
@@ -87,7 +87,7 @@ export const charlottePrep: ArtsProgram = {
       },
       {
         label: 'Where the work goes public',
-        text: 'A Winter and a Spring Fine Arts Showcase each year, performances for Grandparents & Special Friends’ Day, and school assemblies. The school’s Fine Arts page says students have performed at the Biltmore Estate, at Charlotte Knights and Hornets games, "and with Distinguished Concerts International New York at Carnegie Hall".',
+        text: 'A Winter and a Spring Fine Arts Showcase each year, performances for Grandparents & Special Friends’ Day, and school assemblies. The school says students have performed at the Biltmore Estate, at Charlotte Knights and Hornets games, and with Distinguished Concerts International New York at Carnegie Hall.',
       },
     ],
     sources: [
@@ -177,7 +177,7 @@ export const charlottePrep: ArtsProgram = {
       },
       {
         label: 'Off campus',
-        text: 'The school says its musicians have performed at the Biltmore Estate, at Charlotte Knights and Hornets games, "and with Distinguished Concerts International New York at Carnegie Hall" — no date is given for that performance.',
+        text: 'The school says its musicians have performed at the Biltmore Estate, at Charlotte Knights and Hornets games, and with Distinguished Concerts International New York at Carnegie Hall. It does not say when the Carnegie Hall performance was.',
       },
     ],
     sources: [
@@ -190,7 +190,7 @@ export const charlottePrep: ArtsProgram = {
   /* ------------------------------------------------------------- 1d visual -- */
   visual: {
     headline:
-      'A spiral curriculum — "growing in complexity from year to year" — across drawing, painting, printmaking, sculpture, collage, weaving and digital photography.',
+      'A spiral curriculum, one that grows more complex from year to year, across drawing, painting, printmaking, sculpture, collage, weaving and digital photography.',
     subhead:
       'Work goes public at the Winter and Spring Fine Arts Showcases and on Grandparents & Special Friends’ Day.',
     mediaTitle: 'The media',
@@ -207,7 +207,7 @@ export const charlottePrep: ArtsProgram = {
       { name: 'Art or Drama, grades 7–8', terminal: true },
     ],
     pathNote:
-      '"Art is taught as a spiral curriculum woven around artistic principles, concepts, and habits, growing in complexity from year to year."',
+      'Art is taught as a spiral curriculum. It is built around artistic principles, concepts and habits, and it grows more complex from year to year.',
     exhibitsTitle: 'Where the work goes public',
     exhibits: [
       { when: 'December', name: 'Winter Fine Arts Showcase' },
@@ -215,7 +215,7 @@ export const charlottePrep: ArtsProgram = {
       {
         when: 'Each year',
         name: 'Grandparents & Special Friends’ Day',
-        detail: 'Guests "view student work" alongside the performances.',
+        detail: 'Guests view student work alongside the performances.',
       },
     ],
     footnote:

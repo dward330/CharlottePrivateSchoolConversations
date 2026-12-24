@@ -64,7 +64,7 @@ export const covenantDay: ArtsProgram = {
     enrichment: [
       { label: 'Support', text: 'The Covenant Arts Association funds and staffs all arts areas through four patron tiers ($100–$1,000), with early pre-sale access to the three annual productions.' },
       { label: 'Honor societies', text: 'Tri-M Music Honor Society and an International Thespian Society chapter.' },
-      { label: 'Stated mission', text: 'Arts are "a crucial part of the curriculum" built on four components: foundations, creative expression, historical and cultural relevance, and critical evaluation and response.' },
+      { label: 'Stated mission', text: 'The school calls the arts a crucial part of the curriculum, built on four components: foundations, creative expression, historical and cultural relevance, and critical evaluation and response.' },
     ],
     sources: [
       { label: 'covenantday.org — Arts', url: ARTS },
@@ -99,7 +99,7 @@ export const covenantDay: ArtsProgram = {
       { year: '2025', show: 'National Shakespeare Competition', result: 'A student named Finalist' },
     ],
     honestContext:
-      'No Blumey recognition is on record after 2019, though Covenant Day competed in 2022. The school’s own theater page has no Blumey entry after 2019. Production titles are not published, so Curtains is the only show known by name. The Shakespeare finalist shows the program is still producing results.',
+      'No Blumey recognition is listed after 2019, though Covenant Day competed in 2022. The school’s theater page does not mention one after 2019 either. The school does not publish its show titles, so Curtains is the only one known by name. The Shakespeare finalist shows the program is still producing results.',
     sources: [
       { label: 'covenantday.org — Theater (ledger, courses, categories)', url: THEATER },
       { label: 'Blumenthal Arts — 2022 winners (lists the competing schools)', url: 'https://www.blumenthalarts.org/news/detail/blumenthal-performing-arts-announced-the-9th-annual-blumey-awards-winners' },
@@ -130,7 +130,7 @@ export const covenantDay: ArtsProgram = {
       { label: 'Honor society', text: 'Tri-M Music Honor Society chapter for achievement plus service.' },
     ],
     ladderNote:
-      'No NCMEA All-State or All-District honors appear on the music page — a confirmed absence. Performance venues run from Biltmore Estates to Christmas programs, sporting events and spring concerts.',
+      'The school’s music page does not mention NCMEA All-State or All-District honors. Performance venues run from Biltmore Estates to Christmas programs, sporting events and spring concerts.',
     sources: [
       { label: 'covenantday.org — Music (ensembles, adjudications)', url: MUSIC },
       { label: 'covenantday.org — Lower School (Specials: children’s choir)', url: LOWER },
@@ -163,7 +163,7 @@ export const covenantDay: ArtsProgram = {
       { when: 'All-school', name: 'ArtWalk', detail: 'the whole-school exhibit' },
       { when: 'Spring', name: 'Art Talk', detail: 'the AP Art exhibit — portfolio presentations' },
       { when: 'Regional', name: 'Pineville Art Show · Mint Hill Arts Competition · Youth Art Month', detail: '7 YAM honorees in 2023' },
-      { when: 'National', name: 'Scholastic Art & Writing Awards', detail: '"multiple Scholastic Art Award winners"' },
+      { when: 'National', name: 'Scholastic Art & Writing Awards', detail: 'multiple Scholastic Art Award winners, the school says' },
     ],
     sources: [
       { label: 'covenantday.org — Visual Arts', url: VISUAL },
@@ -178,7 +178,7 @@ export const covenantDay: ArtsProgram = {
       'Strong for a family that wants faith-integrated arts; thinner for one hunting orchestra, dance, or a large-hall music program.',
     holdsUp: [
       {
-        label: 'The Blumey record is genuine',
+        label: 'Blumey wins and recognitions',
         text: 'Two wins and eight recognitions across seven seasons, verifiable in Blumenthal’s own archives, plus a 2025 National Shakespeare Competition finalist.',
       },
       {

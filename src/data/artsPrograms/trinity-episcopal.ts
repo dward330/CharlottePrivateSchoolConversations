@@ -98,7 +98,7 @@ export const trinityEpiscopal: ArtsProgram = {
         name: 'Lower School, before the ensemble choice',
         grades: 'K–4',
         items: [
-          'General music for every student: "All students take general music, which emphasizes creativity, music appreciation, musical literacy, and performance preparation."',
+          'General music for every student, with an emphasis on creativity, music appreciation, musical literacy and performance preparation',
           'Visual art on the Teaching Artistic Behaviors (TAB) model from the start — choice-based, teacher-facilitated, worked in centers or mini-art studios',
           'A dramatic or musical performance at every grade level, such as Fairy Tale Plays in First Grade and Shakespeare in Fifth Grade',
         ],
@@ -107,19 +107,19 @@ export const trinityEpiscopal: ArtsProgram = {
         name: 'The ensemble choice (still Lower School)',
         grades: '5',
         items: [
-          '"Beginning in 5th Grade, students may choose from one of two ensembles: chorus or band."',
+          'Beginning in 5th Grade, students may choose one of two ensembles: chorus or band',
           'Ensembles perform at chapels, commencement, and venues outside of school',
           'No audition is described — the choice is between two ensembles, not a competition for a seat',
-          'NOT offered: strings or orchestra. Neither exists at Trinity; a 2021 page that said otherwise is dead',
+          'Trinity does not offer strings or orchestra. An older page from 2021 that said otherwise is no longer up',
         ],
       },
       {
         name: 'Middle School',
         grades: '6–8',
         items: [
-          '"Sixth-grade students choose from one of two ensembles: Choir or Band."',
-          '"Seventh and 8th grade students who choose to continue in an ensemble can choose Advanced Band or Advanced Choir." In 7th and 8th grade both are year-long electives.',
-          'An "after-school fall play or winter musical"',
+          'Sixth-grade students choose one of two ensembles: Choir or Band',
+          'Seventh and 8th grade students who continue in an ensemble can choose Advanced Band or Advanced Choir. In 7th and 8th grade both are year-long electives.',
+          'An after-school fall play or winter musical',
           'Studio Art, a year-long 7th–8th elective — the course whose students exhibited at the VAPA Center in 2026',
         ],
       },
@@ -128,11 +128,11 @@ export const trinityEpiscopal: ArtsProgram = {
     enrichment: [
       {
         label: 'Where the work goes public',
-        text: 'Ensembles "may perform at chapels, commencement and various venues outside of school." The school posts full-length recordings to its own Vimeo channel instead of a photo gallery. The full concerts and plays, including the Shakespeare review, run 20 to 70 minutes each. Visual work travels further: to two off-campus Charlotte venues in 2026 alone, the Carolina Theatre and the VAPA Center.',
+        text: 'Ensembles may perform at chapels, commencement and various venues outside of school. The school posts full-length recordings to its own Vimeo channel instead of a photo gallery. The full concerts and plays, including the Shakespeare review, run 20 to 70 minutes each. Visual work travels further: to two off-campus Charlotte venues in 2026 alone, the Carolina Theatre and the VAPA Center.',
       },
       {
         label: 'The wording shift, preserved',
-        text: 'The school writes "chorus" for the 5th-grade ensemble and "choir" for the 6th, on two different pages.',
+        text: 'The 5th-grade ensemble is called chorus, and the 6th-grade one is called choir.',
       },
       // No "What is not published" row (user, 2026-09-16) — it inventoried
       // absent facility names (zero-hit searches, the non-arts STEM lab) rather
@@ -157,13 +157,13 @@ export const trinityEpiscopal: ArtsProgram = {
         season: 'Lower School',
         kind: 'Grade-level productions',
         detail:
-          '"Each grade level in Lower School features a dramatic or musical performance, such as Fairy Tale Plays in First Grade and Shakespeare in Fifth Grade." Both are on the record: Durban:Holthouser 1st Grade Fairy Tale Plays (Feb 2025, 28:37) and Shakespeare 2025 (May 2025, 45:32). A 4th Grade "Aladdin" Performance (Nov 2021, 35:02) shows the slate is not fixed year to year. Lower School students also make regular walks to the Children\'s Theatre.',
+          'Each grade level in Lower School puts on a dramatic or musical performance, such as Fairy Tale Plays in First Grade and Shakespeare in Fifth Grade. The school has posted videos of both: Durban:Holthouser 1st Grade Fairy Tale Plays (Feb 2025, 28:37) and Shakespeare 2025 (May 2025, 45:32). The lineup can change from year to year. One earlier show was a 4th Grade "Aladdin" Performance (Nov 2021, 35:02). Lower School students also make regular walks to the Children\'s Theatre.',
       },
       {
         season: 'Middle School',
         kind: 'After-school productions',
         detail:
-          '"Middle School students may also choose to participate in the after-school fall play or winter musical." Leslie Cossor is Director of Middle School Theatre Arts. The most recent named production is Emma - A Pop Musical (Feb 2025, 69:43). Earlier: Spring Arts Fest 2020: Selections from Fiddler on the Roof (May 2020, 10:48).',
+          'Middle School students may also choose to join the after-school fall play or winter musical. Leslie Cossor is Director of Middle School Theatre Arts. The most recent named production is Emma - A Pop Musical (Feb 2025, 69:43). Earlier: Spring Arts Fest 2020: Selections from Fiddler on the Roof (May 2020, 10:48).',
       },
     ],
     // No whoRunsIt, venueNote, ledgerTitle or honestContext (user, 2026-09-16).
@@ -226,15 +226,15 @@ export const trinityEpiscopal: ArtsProgram = {
     ladder: [
       {
         label: 'Join in 5th grade',
-        text: '"Beginning in 5th Grade, students may choose from one of two ensembles: chorus or band." No audition, no prerequisite and no instrument requirement is published.',
+        text: 'Beginning in 5th Grade, students may choose one of two ensembles: chorus or band. The school does not list an audition, a prerequisite or an instrument requirement.',
       },
       {
         label: 'Continue through Middle School',
-        text: '"Sixth-grade students choose from one of two ensembles: Choir or Band. Seventh and 8th grade students who choose to continue in an ensemble can choose Advanced Band or Advanced Choir." In 7th and 8th grade, both are electives that run "on alternating days for the entire academic year."',
+        text: 'Sixth-grade students choose one of two ensembles: Choir or Band. Seventh and 8th grade students who continue in an ensemble can choose Advanced Band or Advanced Choir. In 7th and 8th grade, both are electives that run on alternating days for the entire academic year.',
       },
       {
         label: 'Perform on and off campus',
-        text: '"Ensembles may perform at chapels, commencement and various venues outside of school." The outside-school venues are not named. The 2026-27 calendar lists a Grades 5-8 Choir Concert on November 10 and a Grades 5-8 Band Concert on November 19.',
+        text: 'Ensembles may perform at chapels, commencement and various venues outside of school, though the school does not name those venues. The 2026-27 calendar lists a Grades 5-8 Choir Concert on November 10 and a Grades 5-8 Band Concert on November 19.',
       },
       {
         label: 'On the record',
@@ -288,7 +288,7 @@ export const trinityEpiscopal: ArtsProgram = {
     // Trimmed to the school's own words (user, 2026-09-16); the removed opening
     // described how the rung was NAMED and what catalog is not published.
     pathNote:
-      'The Lower School page: "Trinity\'s art curriculum follows the pedagogy of Teaching Artistic Behaviors (TAB), a methodology that is student-focused, choice-based, and teacher-facilitated." The Middle School page names the same method "Teaching for Artistic Behavior (TAB)."',
+      'Trinity\'s art classes follow a method called Teaching Artistic Behaviors (TAB). The school describes it as student-focused, choice-based and teacher-facilitated. The Middle School uses the same method, which it calls Teaching for Artistic Behavior (TAB).',
     exhibitsTitle: 'Where the work goes public — and what it has won',
     exhibits: [
       {
@@ -321,7 +321,7 @@ export const trinityEpiscopal: ArtsProgram = {
     // negative, and a Lower/Middle spelling variance in the TAB passage.
     // ⚠️ The no-minor-names POLICY still applies — never name a student here.
     footnote:
-      'Faculty: Jen Rankey-Zona is Visual Art Director and an art teacher, and "a founding Trinity faculty member." Shelby Hawk is the K-4 art teacher: "I am truly so honored to teach these wonderful artists."',
+      'Faculty: Jen Rankey-Zona is Visual Art Director, an art teacher and a founding Trinity faculty member. Shelby Hawk is the K-4 art teacher: "I am truly so honored to teach these wonderful artists."',
     sources: [
       {
         label: 'tescharlotte.org — "Trinity Artists Honored in Local Exhibits", March 2026',

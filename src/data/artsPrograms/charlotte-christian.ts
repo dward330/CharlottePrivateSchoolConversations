@@ -71,7 +71,7 @@ export const charlotteChristian: ArtsProgram = {
         name: 'Lower School',
         grades: 'JK–4',
         items: [
-          'Visual art begins "at the earliest stages" — creativity, technique and media literacy',
+          'Visual art begins at the earliest stages, the school says, with creativity, technique and media literacy',
           'Mainstage musicals cast from Grade 4 — elementary students appear on the main stage',
         ],
       },
@@ -103,7 +103,7 @@ export const charlotteChristian: ArtsProgram = {
     enrichment: [
       {
         label: 'The venue, in full',
-        text: 'The Center for Worship and Performing Arts opened in Fall 2017 as Phase 1 of the master campus plan. It has two stories, roughly 20,500–20,800 sq ft, and seats 518 per the architect. Beyond the main auditorium, the contractor documents a black box theater, a scene shop for set construction and dressing rooms. None of those three appears on the school’s own pages, so confirm them on a tour. Those spaces are what set the center apart from a chapel that also does plays.',
+        text: 'The Center for Worship and Performing Arts opened in Fall 2017 as Phase 1 of the master campus plan. It has two stories, roughly 20,500–20,800 sq ft, and seats 518 per the architect. Beyond the main auditorium, the contractor describes a black box theater, a scene shop for set construction and dressing rooms. The school’s own pages do not mention those three, so ask to see them on a tour. Those spaces are what set the center apart from a chapel that also does plays.',
       },
       {
         label: 'Friends of the Arts',
@@ -115,7 +115,7 @@ export const charlotteChristian: ArtsProgram = {
       },
       {
         label: 'Apple Distinguished School',
-        text: 'The school keeps an Apple Distinguished School page, and the entry-level Digital Arts software is all Apple (Pages, Keynote, iMovie, GarageBand). The school does not state a link between the Apple designation and the Digital Arts curriculum; that link is only an inference. The years of the designation are not published.',
+        text: 'The school keeps an Apple Distinguished School page, and the entry-level Digital Arts software is all Apple (Pages, Keynote, iMovie, GarageBand). The school does not say whether the Apple designation is linked to the Digital Arts curriculum. It also does not publish the years of the designation.',
       },
     ],
     sources: [
@@ -149,7 +149,7 @@ export const charlotteChristian: ArtsProgram = {
       },
     ],
     whoRunsIt:
-      'Two audition-only competition teams do the competitive work: ACT 1 (high school) and ACT 2 (middle school). The tech track has more behind it than the school advertises. First, the seven theatre electives for grades 6–12 cover technical directing and stage management. The venue also has a scene shop and dressing rooms, per the contractor. And students place in technical categories at off-campus competitions: a CITA Technical Theatre Costume Design award, plus the 2013 Blumey win for Best Lighting Execution. A caution on staff: a 2016 news post named Angela Tomaselli (ACT 1) and Conrad Bear (ACT 2) as the team directors, and no newer page says who directs them. No faculty are named on any of the four arts branch pages. The school’s employee directory lists a Director of Fine Arts and two Theatre Teachers, but no technical director.',
+      'Two audition-only competition teams do the competitive work: ACT 1 (high school) and ACT 2 (middle school). The tech track has several parts. First, the seven theatre electives for grades 6–12 cover technical directing and stage management. The contractor says the venue also has a scene shop and dressing rooms. And students place in technical categories at off-campus competitions: a CITA Technical Theatre Costume Design award, plus the 2013 Blumey win for Best Lighting Execution. In 2016 a news post named Angela Tomaselli (ACT 1) and Conrad Bear (ACT 2) as the team directors. The school’s newer pages do not say who directs the teams, so ask who leads them now. The four arts branch pages do not name faculty. The school’s employee directory lists a Director of Fine Arts and two Theatre Teachers, but no technical director.',
     venueNote:
       'Productions are staged in the Center for Worship and Performing Arts, which also hosts weekly chapel and assemblies — a dual-purpose room by design. The black box theater gives the program a second space that does not compete with the chapel calendar.',
     ledgerTitle: 'The awards ledger — Blumeys and CITA',
@@ -194,7 +194,7 @@ export const charlotteChristian: ArtsProgram = {
       },
     ],
     honestContext:
-      'The 2013 Best Musical win is the program’s top arts achievement, and it is confirmed directly by Blumenthal Arts. The school later reported three nominations, for Shrek the Musical in 2015. Into the Woods had five finalists in 2023. The 2024 Tarzan finalist places sit one tier below nomination, in a field that had grown from 17 schools to 50. In 2026 Cinderella had five finalists, and one was a top-six nominee. The CITA record is the school’s most distinctive credential, because the circuit fits the school’s identity. But it rests on a single published year: 2016. The school describes CITA honors as earned "each year," and that wording has one data point behind it. Separately, no specific NCTC award could be found for any year.',
+      'The 2013 Best Musical win is the program’s top arts achievement, and it is confirmed directly by Blumenthal Arts. The school later reported three nominations, for Shrek the Musical in 2015. Into the Woods had five finalists in 2023. The 2024 Tarzan finalist places sit one tier below nomination, in a field that had grown from 17 schools to 50. In 2026 Cinderella had five finalists, and one was a top-six nominee. The CITA awards are the school’s most distinctive credential, because the circuit fits the school’s identity. The school says students earn CITA honors each year, and the one year of results it has published is 2016. The school does not list a specific NCTC award for any year.',
     sources: [
       { label: 'charlottechristian.com — Theatre', url: CC_THEATRE },
       { label: 'charlottechristian.com — Employee Directory (arts staff titles)', url: CC_DIRECTORY },
@@ -263,7 +263,7 @@ export const charlotteChristian: ArtsProgram = {
       },
     ],
     boardNote:
-      'No music faculty are named on the music branch page. The school’s employee directory lists a Middle and Upper School Band Director, an Orchestra Director, a Lower School Music Teacher and a Digital Music Teacher. The 2026–27 curriculum guide gives the entry rules. Honors Jazz Band, Honors Choir and uKnight Worship require an audition. Wind Ensemble and Orchestra need "departmental approval/instrument proficiency," and Chamber Ensemble needs departmental approval. A separate Choir, without the Honors label, is open to grades 9–12. Note one real gap: the music pages name no music theory course. AP Music Theory appears only on the Upper School curriculum guide’s AP roster, with no course description, so whether it runs is not published.',
+      'No music faculty are named on the music branch page. The school’s employee directory lists a Middle and Upper School Band Director, an Orchestra Director, a Lower School Music Teacher and a Digital Music Teacher. The 2026–27 curriculum guide gives the entry rules. Honors Jazz Band, Honors Choir and uKnight Worship require an audition. Wind Ensemble and Orchestra need departmental approval and instrument proficiency, and Chamber Ensemble needs departmental approval. A separate Choir, without the Honors label, is open to grades 9–12. The music pages do not mention a music theory course. AP Music Theory is on the Upper School curriculum guide’s AP roster, but it has no course description. The school does not say whether it runs, so ask.',
     ladderTitle: 'The honors ladder — how far it goes',
     ladder: [
       {
@@ -284,7 +284,7 @@ export const charlotteChristian: ArtsProgram = {
       },
     ],
     ladderNote:
-      'No named student or year could be found for any honors-ensemble placement, so no count is given.',
+      'The school does not publish student names or years for its honors-ensemble placements, so we do not give a count.',
     sources: [
       { label: 'charlottechristian.com — Music', url: CC_MUSIC },
       { label: 'charlottechristian.com — Employee Directory (arts staff titles)', url: CC_DIRECTORY },
@@ -330,7 +330,7 @@ export const charlotteChristian: ArtsProgram = {
       {
         when: 'Regional',
         name: 'Festival in the Park',
-        detail: 'plus the Patriotic Art Competition — participation confirmed',
+        detail: 'plus the Patriotic Art Competition, which the school also takes part in',
       },
       {
         when: 'National',
@@ -339,7 +339,7 @@ export const charlotteChristian: ArtsProgram = {
       },
     ],
     footnote:
-      'No visual art or digital arts faculty are named on either branch page. A dedicated Digital Media Studio is named but not described: no size, equipment or station count. And no separate broadcast studio, green screen or recording booth is documented, despite a Broadcasting course. The school calls the program "award-winning" and confirms it takes part in Scholastic Art & Writing, Festival in the Park and the Patriotic Art Competition. The 2026–27 profile counts 54 Scholastic Art and Writing awards over the last five years. It does not break out visual art or list awards by year. The page speaks in general terms of "a variety of media," and the curriculum guide names them by course. Studio facilities such as a kiln, wheel or darkroom are not published.',
+      'The visual art and digital arts pages do not name their faculty. The school has a dedicated Digital Media Studio but does not publish its size, equipment or station count. It offers a Broadcasting course but does not mention a separate broadcast studio, green screen or recording booth. The school describes the program as award-winning. It takes part in Scholastic Art & Writing, Festival in the Park and the Patriotic Art Competition. The 2026–27 profile counts 54 Scholastic Art and Writing awards over the last five years. It does not break out visual art or list awards by year. Students work in a variety of media, and the curriculum guide names them by course. The school does not publish details of studio facilities such as a kiln, wheel or darkroom.',
     sources: [
       { label: 'charlottechristian.com — Visual Art', url: CC_VISUAL },
       { label: 'Digital Arts', url: CC_DIGITAL },
@@ -351,9 +351,9 @@ export const charlotteChristian: ArtsProgram = {
 
   verdict: {
     headline:
-      'A Best Musical Blumey, a purpose-built two-venue arts facility, a transcript-level arts distinction — and arts pages that name none of the faculty.',
+      'A Best Musical Blumey, a purpose-built two-venue arts facility and a transcript-level arts distinction. The arts pages do not name the faculty, so ask who teaches.',
     subhead:
-      'The faith integration is structural rather than decorative, which is both the program’s distinctive asset and the thing a comparing parent should probe.',
+      'Faith is built into the arts program. That sets the program apart, and it is a good thing to ask about if you are comparing schools.',
     holdsUp: [
       {
         label: 'A top-prize win, plus recent finalists',
@@ -361,7 +361,7 @@ export const charlotteChristian: ArtsProgram = {
       },
       {
         label: 'Two performance spaces and a scene shop',
-        text: 'a 518-seat center opened in 2017, plus — per the contractor — a black box theater, a scene shop for set construction and dressing rooms. Better infrastructure than the school itself markets.',
+        text: 'a 518-seat center opened in 2017. The contractor says it also has a black box theater, a scene shop for set construction and dressing rooms. The school’s own pages do not mention those extra spaces.',
       },
       {
         label: 'A transcript-level arts credential',
