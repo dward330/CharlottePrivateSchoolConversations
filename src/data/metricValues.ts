@@ -2168,7 +2168,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'covenant-day': {
         kind: 'scope',
-        text: 'Covenant Day prices per 1.5-hour session ($248/month for five days a week): a JK/K child dismissed at 1:30 p.m. needs all three sessions to reach 6:00, i.e. $744/month. The yearly figure is the school’s own "for 10 Months" table ($6,696), cheaper than 10× the monthly rate because August and December bill at half. Grades 1–8 dismiss around 3:00 and need only two sessions ($496/month); before-care from 7:30 a.m. is free.',
+        text: 'Covenant Day prices per 1.5-hour session ($248/month for five days a week): a JK/K child dismissed at 1:30 p.m. needs all three sessions to reach 6:00, i.e. $744/month. The yearly figure is the school’s own price for 10 months ($6,696), cheaper than 10× the monthly rate because August and December bill at half. Grades 1–8 dismiss around 3:00 and need only two sessions ($496/month); before-care from 7:30 a.m. is free.',
       },
       'carmel-christian': {
         kind: 'scope',
@@ -2243,7 +2243,7 @@ export const VALUE_METRICS: ValueMetric[] = [
         text: 'Eight camp weeks between June 1 and July 31, not consecutive — the week of June 29 has no camps.',
       },
       'charlotte-prep': { kind: 'scope', text: 'Seven weeks, June 7 to July 30, 2027, with no camp the week of July 5. June 14–17 is a four-day week.' },
-      'trinity-episcopal': { kind: 'scope', text: 'Six weeks, June 15 to July 24, 2026. Two were four-day weeks, with no camp on June 19 or July 3. Registration for the 2027 camps opens in January 2027.' },
+      'trinity-episcopal': { kind: 'scope', text: 'Six weeks, June 15 to July 24, 2026. Two were four-day weeks, with no camp on June 19 or July 3. The school says to check back in January 2027 for 2027 camp registration.' },
       'providence-day': { kind: 'scope', text: 'Nine weeks, June 1 to July 30, 2027: the 2027 season, from the school’s 2027 brochure. Three are four-day weeks, with no camp on May 31, June 18 or July 5.' },
     },
   },

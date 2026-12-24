@@ -299,7 +299,7 @@ export const charlotteLatin: AfterSchoolProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'The school lists its enrichment classes by name, with **no day of week, no grade range and no fee** for any of the 27 classes. The page that once carried that grid now returns a 404 and appears to have moved behind the parent portal.',
+        text: 'The school lists its enrichment classes by name, with **no day of week, no grade range and no fee** for any of the 27 classes. The page that once had those details is no longer up, and they appear to have moved to the parent portal.',
       },
       {
         kind: 'gap',

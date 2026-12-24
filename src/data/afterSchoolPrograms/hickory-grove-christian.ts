@@ -140,7 +140,7 @@ export const hickoryGroveChristian: AfterSchoolProgram = {
       'The open questions are the missing staff ratio, which grades Study Hall serves, and the fact that both tracks are full-year commitments with no drop-in option.',
     strengths: [
       '**One window for TK through at least 11th grade** — TK–5 Afterschool and 6–11 Study Hall both run 2:30–5:30 p.m.',
-      '**A clearly described afternoon** — the TK–5 activity list (homework help, outdoor play, reading, computer lab) and the 6–11 Study Hall framing are published in the school\'s own words.',
+      '**A clearly described afternoon** — the school spells out the TK–5 activities (homework help, outdoor play, reading, computer lab) and what the 6–11 Study Hall is for.',
       '**An older-grade study track** — Study Hall for grades 6–11 is a genuine supervised-homework option, not just younger-child care.',
       '**A named director** — Belinda Jackson, with a direct phone line, runs the program.',
     ],

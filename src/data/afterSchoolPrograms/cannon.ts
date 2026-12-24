@@ -94,7 +94,7 @@ export const cannon: AfterSchoolProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'The school does not publish whether there is care on teacher workdays and holidays, only on early-dismissal days.',
+        text: 'The school offers care on early-dismissal days. It does not say whether there is care on teacher workdays and holidays.',
       },
       {
         kind: 'gap',
@@ -133,7 +133,7 @@ export const cannon: AfterSchoolProgram = {
     headline:
       'Cannon prices After School as a single annual contract by days per week — with a real drop-in alternative at $11.50 an hour and no contract at all.',
     subhead:
-      'These rates are 2025-26, the most recent published. They come from an older page on the school’s site, because the current fee pages do not show dollar figures.',
+      'These rates are 2025-26, the most recent published. They come from an older page on the school’s site, because its current pages do not give After School prices.',
     basis: 'annual',
     periods: 1,
     periodsLabel: 'annual contract',
@@ -169,7 +169,7 @@ export const cannon: AfterSchoolProgram = {
       },
       {
         kind: 'gap',
-        text: 'After School prices are hard to find if you are still looking at the school. The rates are on an older page of its site. They are not on the program page, the tuition page or the Non-Tuition Fees PDF. That PDF lists "After School Program" and "Beyond the Bell" as having fees, but without amounts. It does price many other items, down to a $98 AP exam.',
+        text: 'After School prices are hard to find if your child is not enrolled yet. The rates are on an older page of its site. They are not on the program page, the tuition page or the Non-Tuition Fees PDF. That PDF lists "After School Program" and "Beyond the Bell" as having fees, but without amounts. It does price many other items, down to a $98 AP exam.',
       },
       {
         kind: 'gap',

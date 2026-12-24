@@ -1,6 +1,6 @@
 # Voice batch 4: before and after
 
-220 changes. To keep an original, give its number.
+231 changes. To keep an original, give its number.
 
 ## Your call first
 
@@ -49,6 +49,14 @@ V19242 corrects a fact: our line said Gaston Day's aid money "runs out by August
 - Gaston Day School, After School: **X15** `dayInside.wordsTitle`
   - Before: In the school’s own words
   - After: What the program offers
+
+- Charlotte Latin School, Financial Aid & Tuition: **X17** `charlotte-latin:sections[6].boxes[3].tag`
+  - Before: TWO NAVIGATION HAZARDS
+  - After: TWO THINGS TO CHECK
+
+- Charlotte Christian School, Financial Aid & Tuition: **X18** `charlotte-christian:sections[2].boxes[1].tag`
+  - Before: DOCUMENTATION HAZARD
+  - After: THE INSTRUCTIONS GIVE TWO VERSIONS
 
 
 # Financial Aid & Tuition
@@ -185,6 +193,10 @@ Page: `/school/charlotte-christian/#topic-financial-aid-tuition`
   - Before: Section 4's weak point is how far aid reaches and how large awards are. The 50% ceiling is published, but no total awarded, no share of students, no average and no median. Gifts received into the assistance fund are published: $48,422 in 2020–21, falling to $23,798 in 2024–25. But money received is not money awarded, and one should not be read as the other.
   - After: Section 4 cannot show how far aid reaches or how large awards are. The school publishes its 50% ceiling, but not the total awarded, the share of students, the average or the median. It does publish the gifts its assistance fund received: $48,422 in 2020–21, falling to $23,798 in 2024–25. That is money given to the fund, not money awarded to families.
 
+- **V18661** `charlotte-christian:sections[1].componentsAside`
+  - Before: All-in estimate built: well inside the 33% threshold
+  - After: Enough is priced for an all-in estimate, well inside our 33% threshold
+
 
 ## Charlotte Country Day School
 
@@ -241,7 +253,7 @@ Page: `/school/charlotte-latin/#topic-financial-aid-tuition`
 
 - **V18583** `charlotte-latin:sections[2].boxes[2].body`
   - Before: The published financial aid questions-and-answers document states an applying family can expect "**a need-blind decision**" — the clearest available statement that applying for aid is described as not affecting the admission decision.
-  - After: The school says an applying family can expect a decision that is **need-blind** (made without looking at ability to pay). In other words, applying for aid does not affect the admission decision.
+  - After: The school says an applying family can expect a decision that is **need-blind**. In other words, applying for aid does not affect the admission decision.
 
 - **V18585** `charlotte-latin:sections[3].note`
   - Before: unusually full disclosure for a public page
@@ -269,7 +281,7 @@ Page: `/school/charlotte-latin/#topic-financial-aid-tuition`
 
 - **V18623** `charlotte-latin:sections[5].boxes[2].body`
   - Before: But the terms themselves are not on the public record. **This is the single most consequential unpublished item in this report;** read the contract carefully before signing.
-  - After: But the school does not publish the terms themselves. **This is the most important question to ask before you enroll,** so read the contract carefully before signing.
+  - After: But the school does not publish the terms themselves. **Ask what you would owe if you withdraw. It is the most important question before you enroll,** and read the contract carefully before signing.
 
 - **V18632** `charlotte-latin:sections[6].boxes[2].body`
   - Before: The school publishes an aim to meet up to 100% of demonstrated need, and a share of students receiving some funding. It publishes nothing for families above the aid threshold who would still find full tuition hard to pay. It publishes no indexed tuition (a price set by family income), no middle-income program and no guidance on where the threshold falls. This is a gap in what is published, not a statement about who the school serves.
@@ -286,6 +298,10 @@ Page: `/school/charlotte-latin/#topic-financial-aid-tuition`
 - **V18635** `charlotte-latin:sections[6].questionsNote`
   - Before: Each is unanswerable from published sources and materially affects what a family pays or receives.
   - After: The school does not publish these answers, and each one affects what a family pays or receives.
+
+- **V18540** `charlotte-latin:framing[2].body`
+  - Before: Roughly 75% of this series' questions could be answered from published sources.
+  - After: Published sources answer roughly 75% of the questions in this series.
 
 
 ## Charlotte Preparatory School
@@ -336,6 +352,10 @@ Page: `/school/covenant-day/#topic-financial-aid-tuition`
 - **V19035** `covenant-day:sections[6].questionsTitle`
   - Before: Questions the public record cannot answer
   - After: Questions to ask the school
+
+- **V19009** `covenant-day:sections[4].plans[0].detail`
+  - Before: Two-child families get nothing.
+  - After: The discount does not apply to families with two children.
 
 
 ## Davidson Day School
@@ -465,6 +485,10 @@ Page: `/school/providence-day/#topic-financial-aid-tuition`
   - Before: The school's giving history says the Charging Forward Campaign (concluded December 2018, more than $27.8 million) "doubled the school's endowment."
   - After: The school says its Charging Forward Campaign (concluded December 2018, more than $27.8 million) doubled the endowment.
 
+- **V18524a** `providence-day:sections[6].boxes[0].body`
+  - Before: No comparable figures were located after 2017–18.
+  - After: The newest comparable figures here are from 2017–18.
+
 
 ## Trinity Episcopal School
 
@@ -512,11 +536,11 @@ Page: `/school/cannon/#topic-after-school`
 
 - **V7583** `coverage.flags[0].text`
   - Before: Teacher-workday and holiday coverage is not published at all — only early-dismissal days are addressed.
-  - After: The school does not publish whether there is care on teacher workdays and holidays, only on early-dismissal days.
+  - After: The school offers care on early-dismissal days. It does not say whether there is care on teacher workdays and holidays.
 
 - **V7586** `cost.subhead`
   - Before: These rates are 2025-26, the most recent published, and they survive only on an orphaned backup page — the live fee pages carry no dollar figures whatsoever.
-  - After: These rates are 2025-26, the most recent published. They come from an older page on the school’s site, because the current fee pages do not show dollar figures.
+  - After: These rates are 2025-26, the most recent published. They come from an older page on the school’s site, because its current pages do not give After School prices.
 
 - **V7601** `cost.flags[0].text`
   - Before: No current rate card is published anywhere — the live Back-to-School Center was emptied and now simply points families to the My Cannon Portal. Treat these as a one-cycle-old floor and expect an increase.
@@ -524,7 +548,7 @@ Page: `/school/cannon/#topic-after-school`
 
 - **V7602** `cost.flags[1].text`
   - Before: The pricing is effectively hidden from families looking at the school. The rate card exists only on an orphaned backup URL inside a collapsed accordion. The program page, the tuition page and the official Non-Tuition Fees PDF all omit it. That PDF even lists "After School Program" and "Beyond the Bell" as fee-bearing, but gives them no amount. Yet the PDF prices many other items, down to a $98 AP exam.
-  - After: After School prices are hard to find if you are still looking at the school. The rates are on an older page of its site. They are not on the program page, the tuition page or the Non-Tuition Fees PDF. That PDF lists "After School Program" and "Beyond the Bell" as having fees, but without amounts. It does price many other items, down to a $98 AP exam.
+  - After: After School prices are hard to find if your child is not enrolled yet. The rates are on an older page of its site. They are not on the program page, the tuition page or the Non-Tuition Fees PDF. That PDF lists "After School Program" and "Beyond the Bell" as having fees, but without amounts. It does price many other items, down to a $98 AP exam.
 
 - **V7604** `dayInside.headline`
   - Before: cooking, nature and a garden — but never says when any of it happens.
@@ -647,7 +671,7 @@ Page: `/school/charlotte-country-day/#topic-after-school`
 
 - **V7535** `verdict.strengths[2]`
   - Before: **Built for working parents by design**, and the school says so: "more than 50 percent of our two-parent families are dual income".
-  - After: **Built for working parents by design**, the school says: more than 50 percent of its two-parent families have two incomes.
+  - After: **Built with working parents in mind.** The school says more than 50 percent of its two-parent families have two incomes.
 
 - **V7547** `verdict.watchouts[6]`
   - Before: **The enrichment catalog is invisible** to prospective families — it sits behind a registration portal.
@@ -721,6 +745,10 @@ Page: `/school/charlotte-latin/#topic-after-school`
 - **V7329** `verdict.watchouts[7]`
   - Before: **The site contradicts itself on dismissal times**, and two pricing rows break the pattern every other row follows.
   - After: **The school’s pages give different dismissal times**, so confirm yours. Two pricing rows also break the pattern every other row follows.
+
+- **V7310b** `dayInside.flags[0].text`
+  - Before: The page that once carried that grid now returns a 404 and appears to have moved behind the parent portal.
+  - After: The page that once had those details is no longer up, and they appear to have moved to the parent portal.
 
 
 ## Charlotte Preparatory School
@@ -815,7 +843,7 @@ Page: `/school/davidson-day/#topic-after-school`
 
 - **V7767** `dayInside.wordsText`
   - Before: Students are "subdivided into age- and attendance-appropriate groups as determined by Extended Care staff". They "must be signed out… by a parent or other authorized persons as listed on the Extended Care Application." The next point is unusual to see in writing. The school itself described the roughly **15:1** after-school ratio as "significantly higher than comparable Davidson Day classroom student-to-staff ratios," while noting it "complies with State of North Carolina standards." All of this comes from a saved copy of the school’s 2020 page.
-  - After: Extended Care staff group students by age and attendance. A parent, or another authorized person listed on the Extended Care Application, must sign them out. The after-school ratio was roughly **15:1**, students to staff. The school said that was significantly higher than in its comparable classrooms, and that it met State of North Carolina standards. All of this comes from a saved copy of the school’s 2020 page.
+  - After: On its 2020 page, the school said Extended Care staff grouped students by age and attendance. A parent, or another authorized person listed on the Extended Care Application, had to sign them out. The after-school ratio was roughly **15:1**, students to staff. The school said that was significantly higher than in its comparable classrooms, and that it met State of North Carolina standards. All of this comes from a saved copy of that page.
 
 - **V7768** `dayInside.flags[0].text`
   - Before: Every quotation above comes from an archived copy of the page dated **May 2020**. The live site carries no program description at all, so the school has not confirmed any of it for 2026-27, including the 15:1 ratio.
@@ -843,7 +871,7 @@ Page: `/school/davidson-day/#topic-after-school`
 
 - **V7778** `verdict.watchouts[3]`
   - Before: **The school itself flagged the ratio.** A roughly 15:1 after-school ratio was described in its own words as "significantly higher than comparable Davidson Day classroom student-to-staff ratios."
-  - After: **There are more students per adult than in class.** The school has said its after-school ratio, roughly 15:1, is significantly higher than in comparable Davidson Day classrooms.
+  - After: **There were more students per adult than in class.** On its 2020 page, the school said its after-school ratio, roughly 15:1, was significantly higher than in comparable Davidson Day classrooms. Ask what it is now.
 
 - **V7781** `verdict.watchouts[6]`
   - Before: **No enrichment catalog survives at all** — not a single class name, day or fee appears in any source, old or new.
@@ -882,6 +910,10 @@ Page: `/school/hickory-grove-christian/#topic-after-school`
 - **V7913** `dayInside.subhead`
   - Before: Both run the single 2:30–5:30 p.m. window; the two tracks are described in the school's own words below.
   - After: Both run the single 2:30–5:30 p.m. window; here is what each track offers.
+
+- **V7937** `verdict.strengths[1]`
+  - Before: the TK–5 activity list (homework help, outdoor play, reading, computer lab) and the 6–11 Study Hall framing are published in the school's own words.
+  - After: the school spells out the TK–5 activities (homework help, outdoor play, reading, computer lab) and what the 6–11 Study Hall is for.
 
 
 ## Providence Day School
@@ -944,6 +976,10 @@ Page: `/school/trinity-episcopal/#topic-after-school`
 - **V8097** `verdict.strengths[5]`
   - Before: **Conference days are covered** — a full-day rate of $72/day is "offered during conferences".
   - After: **Conference days are covered** — full-day care is offered during conferences at $72/day.
+
+- **X19** `summer.text`
+  - Before: Registration for the 2027 camps opens in January 2027.
+  - After: The school says to check back in January 2027 for 2027 camp registration.
 
 
 # Summer Programs
@@ -1018,7 +1054,7 @@ Page: `/school/trinity-episcopal/#topic-summer-programs`
 
 - **V9952** `catalog.subhead`
   - Before: Registration for 2027 opens in January: "Check back in January 2027 for Camp Registration!"
-  - After: Registration for the 2027 camps opens in January 2027.
+  - After: The school says to check back in January 2027 for 2027 camp registration.
 
 
 # Tuition-history paragraphs
@@ -1035,7 +1071,7 @@ Financial Aid & Tuition, in the tuition-history card.
 
 - Charlotte Country Day: **V22774** `sections[13]`
   - Before: This confirms the school's "5.0%" claim is accurate to rounding, and it validates using the real published figures rather than the derived ones in any year-over-year chart.
-  - After: So the school’s 5.0% figure is right once you allow for rounding. This page uses the prices the school published, not ones we worked out.
+  - After: So the school’s 5.0% figure is right once you allow for rounding. The yearly increases below use the prices the school published, not the worked-out ones in this table.
 
 - Charlotte Prep: **V22783** `sections[22]`
   - Before: by 2023–24 the page said "No additional before school care is available at this time."
@@ -1069,3 +1105,11 @@ Page: `/compare`, After School and Summer Programs.
 - **V20172** `[40].quals.cannon.text`
   - Before: The school states Camp Cannon is "open to all children ages 4 to 18".
   - After: Camp Cannon is open to all children ages 4 to 18.
+
+- **V20112** `[37].quals.covenant-day.text`
+  - Before: The yearly figure is the school’s own "for 10 Months" table ($6,696), cheaper than 10× the monthly rate because August and December bill at half.
+  - After: The yearly figure is the school’s own price for 10 months ($6,696), cheaper than 10× the monthly rate because August and December bill at half.
+
+- **X20** `quals.trinity-episcopal.text`
+  - Before: Registration for the 2027 camps opens in January 2027.
+  - After: The school says to check back in January 2027 for 2027 camp registration.

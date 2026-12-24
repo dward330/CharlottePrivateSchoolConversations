@@ -123,11 +123,26 @@ As in `voicepass.md`, plus:
   Christian, Latin, Trinity) or the box shows word chips and no text (Prep). Cannon, Carmel, Country Day, Gaston Day
   and Hickory Grove now say what the program offers, Providence Day what the Clubhouse offers. The shared default is
   used by no school and did not change, so no locale catalog changes.
-- **Beyond the 216:** V7913 and V7914 moved in from `mild.json` (now 729 lines), and X11 to X16 are new rows (five box
-  headings and Country Day's "No all-in estimate" label). `apply.mjs --batch 4` no longer runs, since the headings
+- **Beyond the 216:** V7913 and V7914 moved in from `mild.json` and X11 to X16 are new rows (five box headings and
+  Country Day's "No all-in estimate" label). The review added X17 to X20 and seven more mild rows (V7310b, V7937,
+  V18524a, V18540, V18661, V19009, V20112), so `mild.json` holds 722. `apply.mjs --batch 4` no longer runs, since the headings
   share one text.
 - **V19299 (Trinity) does not show.** Its `bullets` list has no `boxes` beside it, and the component draws bullets only
   inside a box. That predates this batch and is left for a separate fix.
 - **`check:live`** fails as expected until Phase 2, only in this batch's overlays. `check:metrics` fails on standing
   advisories, as on `main`.
 - **Browser:** every other change was found on its page and in the Compare tooltips; no overflow, no script error.
+
+### Adversarial review 2026-12-24
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|--:|--:|--:|--:|--:|
+| 1 | 16 | 16 | 0 | 16 | 0 |
+
+Pass 1, all fixed: (1) Cannon's fee pages "do not show dollar figures", though its fee PDF does; (2) Davidson Day's 2020
+ratio stated as current; (3) Providence Day's "located after 2017–18" left in a second box; (4) a "404" left at Latin;
+(5) two "HAZARD" tags above softened text (Latin, Charlotte Christian); (6) an unclear Cannon workday sentence;
+(7) Country Day's "not ones we worked out" under a worked-out column; (8) a claim of ours credited to Country Day;
+(9) Covenant Day's Compare cell still quoting "for 10 Months"; (10) an unclear Cannon phrase; (11) "need-blind"
+explained twice (Latin); (12) a "question" never named (Latin); (13) Trinity's camp registration firmer than its source,
+in three places; (14) mixed tenses (Davidson Day); (15) four approved mild rows taken early; (16) out-of-date counts.

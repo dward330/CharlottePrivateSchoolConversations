@@ -702,7 +702,7 @@ const CHARLOTTE_CHRISTIAN: FinancialAidReport = {
       // The only school of the four whose all-in estimate could be built: all 16
       // confirmed components carry a published price.
       componentsTitle: 'Sixteen confirmed components — all 16 priced',
-      componentsAside: 'All-in estimate built: well inside the 33% threshold',
+      componentsAside: 'Enough is priced for an all-in estimate, well inside our 33% threshold',
       components: [
         { label: 'Tuition — four bands, priced', status: 'priced' },
         { label: 'Enrollment fee · $1,500 per student', status: 'priced' },
@@ -766,7 +766,7 @@ const CHARLOTTE_CHRISTIAN: FinancialAidReport = {
           body: 'Every family applying for aid must **also apply to the North Carolina Opportunity Scholarship Program**. Applications for that state program open 1 Feb 2027.',
         },
         {
-          tag: 'DOCUMENTATION HAZARD',
+          tag: 'THE INSTRUCTIONS GIVE TWO VERSIONS',
           body: 'The 2026–27 instruction sheet gives the documentation requirement **twice, and the two versions differ**. One asks for the 2024 return, plus the 2025 return when available and a 2025 W-2. The other asks for the 2025 return, or the 2024 return with 2025 W-2s. Ask the school which one to follow.',
         },
         {
@@ -1047,7 +1047,7 @@ const COVENANT_DAY: FinancialAidReport = {
         {
           figure: '$1,500',
           label: 'Multi-child discount',
-          detail: 'Off tuition for the **third and each additional student** from the same household, applied to the children in the lowest grades. Two-child families get nothing.',
+          detail: 'Off tuition for the **third and each additional student** from the same household, applied to the children in the lowest grades. The discount does not apply to families with two children.',
         },
         {
           figure: '$400',
@@ -1391,7 +1391,7 @@ const CHARLOTTE_LATIN: FinancialAidReport = {
     {
       icon: 'book',
       title: 'K–12 aid only.',
-      body: 'Tuition assistance toward attending this school — not the FAFSA, CSS Profile or college merit money. Not financial advice. Roughly 75% of this series\' questions could be answered from published sources.',
+      body: 'Tuition assistance toward attending this school — not the FAFSA, CSS Profile or college merit money. Not financial advice. Published sources answer roughly 75% of the questions in this series.',
     },
   ],
   sections: [
@@ -1502,7 +1502,7 @@ const CHARLOTTE_LATIN: FinancialAidReport = {
         },
         {
           title: 'Need-blind (admission decided without looking at ability to pay)',
-          body: 'The school says an applying family can expect a decision that is **need-blind** (made without looking at ability to pay). In other words, applying for aid does not affect the admission decision.',
+          body: 'The school says an applying family can expect a decision that is **need-blind**. In other words, applying for aid does not affect the admission decision.', // plain-ok: need-blind (the box title explains it)
         },
         {
           tag: 'NOT PUBLISHED',
@@ -1613,7 +1613,7 @@ const CHARLOTTE_LATIN: FinancialAidReport = {
         },
         {
           tag: 'NOT PUBLISHED — THE WITHDRAWAL OBLIGATION',
-          body: 'The public pages do not say what a family owes if it withdraws or leaves mid-year. They give no refund schedule, and they do not say when the full year\'s tuition is owed whether or not the student attends. The optional Tuition Refund Plan, at 0.53% of tuition, suggests a family still owes something after a withdrawal, since that is what such plans exist to cover. But the school does not publish the terms themselves. **This is the most important question to ask before you enroll,** so read the contract carefully before signing.',
+          body: 'The public pages do not say what a family owes if it withdraws or leaves mid-year. They give no refund schedule, and they do not say when the full year\'s tuition is owed whether or not the student attends. The optional Tuition Refund Plan, at 0.53% of tuition, suggests a family still owes something after a withdrawal, since that is what such plans exist to cover. But the school does not publish the terms themselves. **Ask what you would owe if you withdraw. It is the most important question before you enroll,** and read the contract carefully before signing.',
         },
         {
           tag: 'NOT PUBLISHED',
@@ -1650,7 +1650,7 @@ const CHARLOTTE_LATIN: FinancialAidReport = {
           body: 'The school says it aims to meet up to 100% of demonstrated need, and it gives the share of students receiving some funding. It does not publish guidance for families above the aid threshold who would still find full tuition hard to pay. It does not mention indexed tuition (a price set by family income), a middle-income program or where the threshold falls. That is no reflection on who the school serves, so ask the financial aid office.',
         },
         {
-          tag: 'TWO NAVIGATION HAZARDS',
+          tag: 'TWO THINGS TO CHECK',
           body: '**Check the deadline on the school\'s own tuition page.** It gives the aid deadline as 15 January 2027. Search engines may still show older text from that page that says 15 January 2026. **Use the email address on the tuition page.** The one in the school\'s "How to Apply for Financial Aid" document has two letters swapped.',
         },
       ],
@@ -1954,7 +1954,7 @@ const PROVIDENCE_DAY: FinancialAidReport = {
       boxes: [
         {
           title: 'The aid trend the school does publish',
-          body: 'Total aid awarded rose from **$3,105,191 (2012–13)** to **$3,683,971 (2017–18)**, with a $3,013,928 dip in 2013–14 between. The average grant rose $12,273 → $13,695; the share of students at 16% at both ends. Enrollment grew 1,552 → 1,627 students over the window. No comparable figures were located after 2017–18. Endowment market value grew $6,486,512 (Jun 2013) → $14,029,707 (Jun 2018); the school\'s strategic framework targets $55M by 2030. The school says its Charging Forward Campaign (concluded December 2018, more than $27.8 million) doubled the endowment.',
+          body: 'Total aid awarded rose from **$3,105,191 (2012–13)** to **$3,683,971 (2017–18)**, with a $3,013,928 dip in 2013–14 between. The average grant rose $12,273 → $13,695; the share of students at 16% at both ends. Enrollment grew 1,552 → 1,627 students over the window. The newest comparable figures here are from 2017–18. Endowment market value grew $6,486,512 (Jun 2013) → $14,029,707 (Jun 2018); the school\'s strategic framework targets $55M by 2030. The school says its Charging Forward Campaign (concluded December 2018, more than $27.8 million) doubled the endowment.',
         },
       ],
       questionsNote:

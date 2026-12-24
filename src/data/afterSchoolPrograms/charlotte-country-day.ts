@@ -393,7 +393,7 @@ export const charlotteCountryDay: AfterSchoolProgram = {
     strengths: [
       '**An unusually granular pricing ladder** — 13 rows across five pickup times and five day-counts. A JK family needing 2:00 p.m. coverage twice a week pays $115/month, not a flat care fee.',
       '**A full rate card on the open web.** Contract, drop-in, late and change fees are all published — no "call for pricing".',
-      '**Built for working parents by design**, the school says: more than 50 percent of its two-parent families have two incomes.',
+      '**Built with working parents in mind.** The school says more than 50 percent of its two-parent families have two incomes.',
       '**Enrichment starts soon after dismissal**, with published per-grade ratios. JK, Kindergarten and grades 3–4 start at the bell. Grades 1–2 wait 15 minutes, Middle School 10 and Upper School 30.',
       '**Four enrichment cycles a year**, including a low-commitment 3-week mini at $225, so a child can sample without a season-long commitment.',
       '**Drop-in is a real option**, not a token one — $19/hour with a modest one-time $40 fee.',

@@ -131,7 +131,7 @@ export const davidsonDay: AfterSchoolProgram = {
     wordsTitle: 'How the school has described the program',
     words: ['safe', 'engaging', 'nurturing', 'supervised play', 'homework completion'],
     wordsText:
-      'Extended Care staff group students by age and attendance. A parent, or another authorized person listed on the Extended Care Application, must sign them out. The after-school ratio was roughly **15:1**, students to staff. The school said that was significantly higher than in its comparable classrooms, and that it met State of North Carolina standards. All of this comes from a saved copy of the school’s 2020 page.',
+      'On its 2020 page, the school said Extended Care staff grouped students by age and attendance. A parent, or another authorized person listed on the Extended Care Application, had to sign them out. The after-school ratio was roughly **15:1**, students to staff. The school said that was significantly higher than in its comparable classrooms, and that it met State of North Carolina standards. All of this comes from a saved copy of that page.',
     dayFilters: [],
     gradeFilters: [],
     classes: [],
@@ -180,7 +180,7 @@ export const davidsonDay: AfterSchoolProgram = {
       '**Prices are not published.** The school does not give a registration fee, a daily or hourly rate, a late-pickup fee or a billing method. Its 2020 page did not give them either.',
       '**The program pages are no longer online.** The Extended Care and After School Programs links both lead nowhere, so there is no current description to read.',
       '**Financial aid does not cover extended care**, so families pay for it themselves on top of $22,590–$26,910 tuition. Maximum aid still requires families to pay $3,000 a year per student.',
-      '**There are more students per adult than in class.** The school has said its after-school ratio, roughly 15:1, is significantly higher than in comparable Davidson Day classrooms.',
+      '**There were more students per adult than in class.** On its 2020 page, the school said its after-school ratio, roughly 15:1, was significantly higher than in comparable Davidson Day classrooms. Ask what it is now.',
       '**Sign-ups are not released until mid-July**, which is late for families arranging childcare around a work schedule.',
       '**No Upper School coverage**, and a 40-minute spread of staggered dismissals for families with children in more than one division.',
       '**No enrichment catalog is published** — the school does not list class names, days or fees.',
