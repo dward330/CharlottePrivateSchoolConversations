@@ -5,12 +5,12 @@
   "note": "Translate each `text` into `t`. Leave `of` and `at` untouched — they are how the overlay is rebuilt and drift-checked.",
   "strings": [
     {
-      "text": "Charlotte Christian calls itself “a Christ-centered, college preparatory school”. It is independent and non-denominational. Every student takes a Bible class each year, from junior kindergarten through grade 12. Each division has a weekly chapel.",
-      "of": "e78f96fc",
+      "text": "Charlotte Christian describes itself as a Christ-centered, college preparatory school. It is independent and non-denominational. Every student takes a Bible class each year, from junior kindergarten through grade 12. Each division has a weekly chapel.",
+      "of": "929e8d96",
       "at": [
         "charlotte-christian:lead.strong"
       ],
-      "t": "تصف Charlotte Christian نفسها بأنها «مدرسة محورها المسيح تُعِدّ للجامعة». وهي مستقلة ولا تتبع طائفة بعينها. يدرس كل طالب مادة الكتاب المقدّس كل سنة، من Junior Kindergarten حتى الصف 12. ولكل قسم اجتماع روحي أسبوعي."
+      "t": "تصف Charlotte Christian نفسها بأنها مدرسة محورها المسيح تُعِدّ للجامعة. وهي مستقلة ولا تتبع طائفة بعينها. يدرس كل طالب مادة الكتاب المقدّس كل سنة، من Junior Kindergarten حتى الصف 12. ولكل قسم اجتماع روحي أسبوعي."
     },
     {
       "text": "“The school is not under the direction, influence or support of any particular church,” it says.",
@@ -69,12 +69,12 @@
       "t": "كنيسة مسيحية، وأكثر"
     },
     {
-      "text": "“our families are members of more than 130 different Christian churches”",
-      "of": "71766cd1",
+      "text": "the school says its families are members of more than 130 different Christian churches",
+      "of": "b59b6389",
       "at": [
         "charlotte-christian:stats[2].note"
       ],
-      "t": "«أسرنا أعضاء في أكثر من 130 كنيسة مسيحية مختلفة»"
+      "t": "تقول المدرسة إن أسرها أعضاء في أكثر من 130 كنيسة مسيحية مختلفة"
     },
     {
       "text": "service hours, class of 2026",
@@ -110,12 +110,12 @@
       "t": "الاجتماع الروحي في Lower School"
     },
     {
-      "text": "Thursdays, 8:15–8:45 AM, Alkire Auditorium. “Weekly chapels led by spiritual life director.”",
-      "of": "9578beba",
+      "text": "Thursdays, 8:15–8:45 AM, Alkire Auditorium. The spiritual life director leads the weekly chapels.",
+      "of": "539060aa",
       "at": [
         "charlotte-christian:chapel.entries[0].text"
       ],
-      "t": "أيام الخميس، 8:15–8:45 صباحًا، في Alkire Auditorium. «اجتماعات روحية أسبوعية يقودها مدير الحياة الروحية»."
+      "t": "أيام الخميس، 8:15–8:45 صباحًا، في Alkire Auditorium. ويقود مدير/ة الحياة الروحية الاجتماعات الروحية الأسبوعية."
     },
     {
       "text": "Speakers listed for fall 2026 include the Lower School counselor and the Lower School principal. One week, teachers and students acted out a story from the book of Daniel.",
@@ -167,12 +167,12 @@
       "t": "أيام الأربعاء، 9:25–10:05 صباحًا، في Alkire Auditorium."
     },
     {
-      "text": "Recent chapels include a talk by the Upper School principal and “a panel of families from Charlotte Christian” on “what it means to honor God as a family.”",
-      "of": "798e1179",
+      "text": "Recent chapels include a talk by the Upper School principal and a panel of Charlotte Christian families on what it means to honor God as a family.",
+      "of": "ea64869d",
       "at": [
         "charlotte-christian:chapel.entries[2].muted"
       ],
-      "t": "من الاجتماعات الأخيرة كلمة لمدير/ة Upper School و«حلقة نقاش لأسر من Charlotte Christian» عن «معنى أن نكرم الله كأسرة»."
+      "t": "من الاجتماعات الأخيرة كلمة لمدير/ة Upper School وحلقة نقاش لأسر من Charlotte Christian عن معنى أن نكرم الله كأسرة."
     },
     {
       "text": "All-school chapels",
@@ -209,12 +209,12 @@
       "t": "KnightLight Worship"
     },
     {
-      "text": "The Lower School worship team. “Students in grades 3 and 4 are eligible to audition”. The team rehearses on Wednesdays after school and leads “worship for lower school chapel several times this semester.”",
-      "of": "800f648f",
+      "text": "The Lower School worship team. Students in grades 3 and 4 are eligible to audition. The team rehearses on Wednesdays after school. In fall 2026 it leads worship for Lower School chapel several times.",
+      "of": "49034f9f",
       "at": [
         "charlotte-christian:chapel.entries[4].text"
       ],
-      "t": "فريق العبادة في Lower School. «يحقّ لطلاب الصفين 3 و4 التقدّم لتجربة الأداء». يتدرّب الفريق أيام الأربعاء بعد المدرسة ويقود «العبادة في الاجتماع الروحي لـLower School عدة مرات هذا الفصل الدراسي»."
+      "t": "فريق العبادة في Lower School. يحقّ لطلاب الصفين 3 و4 التقدّم لتجربة الأداء. يتدرّب الفريق أيام الأربعاء بعد المدرسة. وفي خريف 2026 يقود العبادة في الاجتماع الروحي لـLower School عدة مرات."
     },
     {
       "text": "uKnight Worship",
@@ -225,12 +225,12 @@
       "t": "uKnight Worship"
     },
     {
-      "text": "A student worship team of “vocalists, instrumentalists, and student technicians in grades 9-12 who lead worship in chapels throughout the year.” It is an honors course by audition, worth .5 credit, and it can count toward the fine arts requirement.",
-      "of": "164eb926",
+      "text": "A student worship team of vocalists, instrumentalists and student technicians in grades 9-12 who lead worship in chapels throughout the year. It is an honors course by audition, worth .5 credit, and it can count toward the fine arts requirement.",
+      "of": "077e534d",
       "at": [
         "charlotte-christian:chapel.entries[5].text"
       ],
-      "t": "فريق عبادة طلابي من «مرنّمين وعازفين وطلاب فنّيين في الصفوف 9-12 يقودون العبادة في الاجتماعات الروحية على مدار السنة». وهو مقرّر بمستوى Honors يُلتحق به بتجربة أداء، وقيمته نصف رصيد، ويمكن أن يُحتسب ضمن متطلّب الفنون الجميلة."
+      "t": "فريق عبادة طلابي من مرنّمين وعازفين وطلاب فنّيين في الصفوف 9-12 يقودون العبادة في الاجتماعات الروحية على مدار السنة. وهو مقرّر بمستوى Honors يُلتحق به بتجربة أداء، وقيمته نصف رصيد، ويمكن أن يُحتسب ضمن متطلّب الفنون الجميلة."
     },
     {
       "text": "Parents hear what was taught.",
@@ -241,12 +241,12 @@
       "t": "أولياء الأمور يعرفون ما عُلِّم."
     },
     {
-      "text": "The three Spiritual Life Directors send a weekly Chapel Recap email, with a playlist of “the songs we sang in chapel this week.”",
-      "of": "e6d128ad",
+      "text": "The three Spiritual Life Directors send a weekly Chapel Recap email, with a playlist of the songs sung in chapel that week.",
+      "of": "53aebd55",
       "at": [
         "charlotte-christian:chapel.note.text"
       ],
-      "t": "يرسل مديرو الحياة الروحية الثلاثة كل أسبوع بريدًا إلكترونيًّا باسم Chapel Recap (ملخّص الاجتماع الروحي)، ومعه قائمة تشغيل لـ«الترانيم التي رنّمناها في الاجتماع الروحي هذا الأسبوع»."
+      "t": "يرسل مديرو الحياة الروحية الثلاثة كل أسبوع بريدًا إلكترونيًّا باسم Chapel Recap (ملخّص الاجتماع الروحي)، ومعه قائمة تشغيل للترانيم التي رُنّمت في الاجتماع الروحي ذلك الأسبوع."
     },
     {
       "text": "Every chapel ends with the same benediction, from Micah 6:8. Chapel days and times follow the school’s 2026–27 calendar. Some weeks have no chapel.",
@@ -265,20 +265,20 @@
       "t": "الكتاب المقدّس مادة مطلوبة كل سنة من Junior Kindergarten حتى الصف 12. إليك ما يدرسه كل صف، والأرصدة الأربعة التي يحتاجها طالب Upper School للتخرّج."
     },
     {
-      "text": "“The study of the Bible is a required part of the curriculum beginning in junior kindergarten and continuing through grade 12.”",
-      "of": "a011b44b",
+      "text": "Studying the Bible is a required part of the curriculum, beginning in junior kindergarten and continuing through grade 12.",
+      "of": "575753a8",
       "at": [
         "charlotte-christian:classes.intro.text"
       ],
-      "t": "«دراسة الكتاب المقدّس جزء مطلوب من المنهج، يبدأ في Junior Kindergarten ويستمر حتى الصف 12»."
+      "t": "دراسة الكتاب المقدّس جزء مطلوب من المنهج، يبدأ في Junior Kindergarten ويستمر حتى الصف 12."
     },
     {
-      "text": "“The English Standard Version of the Bible is used in all classes.” Families buy the Bible; it is on the school supply lists for grades 1–12.",
-      "of": "ca8c90ba",
+      "text": "All classes use the English Standard Version of the Bible. Families buy the Bible; it is on the school supply lists for grades 1–12.",
+      "of": "302f4424",
       "at": [
         "charlotte-christian:classes.intro.muted"
       ],
-      "t": "«تُستخدم ترجمة English Standard Version للكتاب المقدّس في جميع الصفوف». تشتري الأسر الكتاب المقدّس؛ وهو مدرج في قوائم المستلزمات المدرسية للصفوف 1–12."
+      "t": "تستخدم جميع الصفوف ترجمة English Standard Version للكتاب المقدّس. تشتري الأسر الكتاب المقدّس؛ وهو مدرج في قوائم المستلزمات المدرسية للصفوف 1–12."
     },
     {
       "text": "Lower School",
@@ -398,12 +398,12 @@
       "t": "الصف 4"
     },
     {
-      "text": "“Acts and the Early Church.” Fourth graders also “take an introductory course to Christian apologetics” (learning to explain and defend the faith).",
-      "of": "5497d699",
+      "text": "“Acts and the Early Church.” Fourth graders also take an introductory course in Christian apologetics (learning to explain and defend the faith).",
+      "of": "0a5d406a",
       "at": [
         "charlotte-christian:classes.groups[0].rows[5].detail"
       ],
-      "t": "«أعمال الرسل والكنيسة الأولى». ويدرس طلاب الصف الرابع أيضًا «مقرّرًا تمهيديًّا في الدفاعيات المسيحية» (أي تعلُّم شرح الإيمان والدفاع عنه)."
+      "t": "«أعمال الرسل والكنيسة الأولى». ويدرس طلاب الصف الرابع أيضًا مقرّرًا تمهيديًّا في الدفاعيات المسيحية (أي تعلُّم شرح الإيمان والدفاع عنه)."
     },
     {
       "text": "Middle School",
@@ -434,12 +434,12 @@
       "t": "Bible 5"
     },
     {
-      "text": "The Prophecy of Christ: “a study of the book of Genesis”",
-      "of": "67866b7d",
+      "text": "The Prophecy of Christ: a study of the book of Genesis",
+      "of": "d52b11ca",
       "at": [
         "charlotte-christian:classes.groups[1].rows[0].detail"
       ],
-      "t": "النبوّة عن المسيح: «دراسة لسفر التكوين»"
+      "t": "النبوّة عن المسيح: دراسة لسفر التكوين"
     },
     {
       "text": "Bible 6",
@@ -450,12 +450,12 @@
       "t": "Bible 6"
     },
     {
-      "text": "The Preparation for Christ: “a study of the Old Testament, beginning with Exodus and ending with the 400 Years of Silence.”",
-      "of": "72467c36",
+      "text": "The Preparation for Christ: a study of the Old Testament, beginning with Exodus and ending with the 400 Years of Silence.",
+      "of": "5d6c5a7d",
       "at": [
         "charlotte-christian:classes.groups[1].rows[1].detail"
       ],
-      "t": "الإعداد للمسيح: «دراسة للعهد القديم، تبدأ بسفر الخروج وتنتهي بـ400 سنة من الصمت»."
+      "t": "الإعداد للمسيح: دراسة للعهد القديم، تبدأ بسفر الخروج وتنتهي بـ400 سنة من الصمت."
     },
     {
       "text": "Bible 7",
@@ -466,12 +466,12 @@
       "t": "Bible 7"
     },
     {
-      "text": "The Plan of Christ: “an overview of the New Testament.”",
-      "of": "6acb1671",
+      "text": "The Plan of Christ: an overview of the New Testament.",
+      "of": "1885768c",
       "at": [
         "charlotte-christian:classes.groups[1].rows[2].detail"
       ],
-      "t": "خطة المسيح: «نظرة عامة على العهد الجديد»."
+      "t": "خطة المسيح: نظرة عامة على العهد الجديد."
     },
     {
       "text": "Bible 8",
@@ -482,12 +482,12 @@
       "t": "Bible 8"
     },
     {
-      "text": "The Person of Christ: the life and teaching of Jesus “as uniquely presented through the Gospel of John.”",
-      "of": "29554636",
+      "text": "The Person of Christ: the life and teaching of Jesus as presented in the Gospel of John.",
+      "of": "794824ab",
       "at": [
         "charlotte-christian:classes.groups[1].rows[3].detail"
       ],
-      "t": "شخص المسيح: حياة يسوع وتعليمه «كما يقدّمهما إنجيل يوحنا على نحو فريد»."
+      "t": "شخص المسيح: حياة يسوع وتعليمه كما يقدّمهما إنجيل يوحنا."
     },
     {
       "text": "Upper School",
@@ -550,12 +550,12 @@
       "t": "Christian Theology"
     },
     {
-      "text": "Junior requirement. “Students will learn about church history from the NT period through the Reformation.”",
-      "of": "5056d764",
+      "text": "Junior requirement. Students learn about church history from the New Testament period through the Reformation.",
+      "of": "2081f316",
       "at": [
         "charlotte-christian:classes.groups[2].rows[2].detail"
       ],
-      "t": "متطلّب السنة الثالثة. «سيتعلّم الطلاب تاريخ الكنيسة من عصر العهد الجديد حتى الإصلاح»."
+      "t": "متطلّب السنة الثالثة. يتعلّم الطلاب تاريخ الكنيسة من عصر العهد الجديد حتى الإصلاح."
     },
     {
       "text": "World Religions",
@@ -567,12 +567,12 @@
       "t": "World Religions"
     },
     {
-      "text": "Junior requirement. The course is “a critical examination of ancient religions, Eastern Religions (including Hinduism and Buddhism), Judaism and Islam.”",
-      "of": "ff42b6fe",
+      "text": "Junior requirement. The course is a critical examination of ancient religions, Eastern Religions (including Hinduism and Buddhism), Judaism and Islam.",
+      "of": "2edf73d9",
       "at": [
         "charlotte-christian:classes.groups[2].rows[3].detail"
       ],
-      "t": "متطلّب السنة الثالثة. المقرّر «دراسة نقدية للديانات القديمة، والديانات الشرقية (ومنها الهندوسية والبوذية)، واليهودية والإسلام»."
+      "t": "متطلّب السنة الثالثة. المقرّر دراسة نقدية للديانات القديمة، والديانات الشرقية (ومنها الهندوسية والبوذية)، واليهودية والإسلام."
     },
     {
       "text": "Apologetics and Cultural Engagement",
@@ -583,12 +583,12 @@
       "t": "Apologetics and Cultural Engagement"
     },
     {
-      "text": "Senior requirement. The first semester covers apologetics. The second covers “biblical and theological foundations for cultural engagement.”",
-      "of": "05c1557f",
+      "text": "Senior requirement. The first semester covers apologetics. The second covers biblical and theological foundations for cultural engagement.",
+      "of": "38987e10",
       "at": [
         "charlotte-christian:classes.groups[2].rows[4].detail"
       ],
-      "t": "متطلّب السنة الأخيرة. يتناول الفصل الدراسي الأول الدفاعيات. ويتناول الثاني «الأسس الكتابية واللاهوتية للتفاعل مع الثقافة»."
+      "t": "متطلّب السنة الأخيرة. يتناول الفصل الدراسي الأول الدفاعيات. ويتناول الثاني الأسس الكتابية واللاهوتية للتفاعل مع الثقافة."
     },
     {
       "text": "A student who joins late still takes Bible.",
@@ -631,12 +631,12 @@
       "t": "Lower School: Camp S.L.A.M."
     },
     {
-      "text": "“All lower school students will participate in a full day of Camp S.L.A.M. (Spiritual Life and Meaning) activities”. The day holds team games, “praise, worship, and study.” The speaker in fall 2026 was the Lower School Spiritual Life Director. Grade 4 has its own leadership and team-building day.",
-      "of": "d5744e60",
+      "text": "All Lower School students take part in a full day of Camp S.L.A.M. (Spiritual Life and Meaning) activities. The day holds team games, praise, worship and study. The speaker in fall 2026 was the Lower School Spiritual Life Director. Grade 4 has its own leadership and team-building day.",
+      "of": "bdb0cd60",
       "at": [
         "charlotte-christian:retreats.cells[0].text"
       ],
-      "t": "«سيشارك جميع طلاب Lower School في يوم كامل من أنشطة Camp S.L.A.M. (Spiritual Life and Meaning، أي الحياة الروحية والمعنى)». يتضمّن اليوم ألعابًا جماعية و«التسبيح والعبادة والدراسة». وكان المتحدث في خريف 2026 مدير/ة الحياة الروحية في Lower School. وللصف 4 يوم خاص به للقيادة وبناء الفريق."
+      "t": "يشارك جميع طلاب Lower School في يوم كامل من أنشطة Camp S.L.A.M. (Spiritual Life and Meaning، أي الحياة الروحية والمعنى). يتضمّن اليوم ألعابًا جماعية وتسبيحًا وعبادة ودراسة. وكان المتحدث في خريف 2026 مدير/ة الحياة الروحية في Lower School. وللصف 4 يوم خاص به للقيادة وبناء الفريق."
     },
     {
       "text": "Middle School: Carolina Point",
@@ -647,12 +647,12 @@
       "t": "Middle School: Carolina Point"
     },
     {
-      "text": "“As a vital part of the middle school experience, all students participate in the annual Carolina Point retreat,” at a Young Life retreat center “outside Brevard, N.C.” The fall 2026 theme was “The Rejoice Choice.” Each session has games, worship music and a speaker, with cabin devotions at night.",
-      "of": "1f0cbfe9",
+      "text": "All Middle School students go on the annual Carolina Point retreat. It is held at a Young Life retreat center outside Brevard, N.C., and the school calls it a vital part of middle school. The fall 2026 theme was “The Rejoice Choice.” Each session has games, worship music and a speaker, with cabin devotions at night.",
+      "of": "de31850f",
       "at": [
         "charlotte-christian:retreats.cells[1].text"
       ],
-      "t": "«يشارك جميع الطلاب في خلوة Carolina Point السنوية، بوصفها جزءًا حيويًّا من تجربة Middle School»، وتُقام في مركز خلوات تابع لـYoung Life «خارج Brevard, N.C.». وكان موضوع خريف 2026 «The Rejoice Choice» (اختيار الفرح). في كل جلسة ألعاب وموسيقى عبادة ومتحدث، مع تأمّلات روحية في الأكواخ ليلًا."
+      "t": "يذهب جميع طلاب Middle School إلى خلوة Carolina Point السنوية. وتُقام في مركز خلوات تابع لـYoung Life خارج Brevard, N.C.، وتصفها المدرسة بأنها جزء حيوي من مرحلة Middle School. وكان موضوع خريف 2026 «The Rejoice Choice» (اختيار الفرح). في كل جلسة ألعاب وموسيقى عبادة ومتحدث، مع تأمّلات روحية في الأكواخ ليلًا."
     },
     {
       "text": "Upper School: Windy Gap",
@@ -663,12 +663,12 @@
       "t": "Upper School: Windy Gap"
     },
     {
-      "text": "The school says “all students are asked to participate in the annual Windy Gap retreat,” at a Young Life retreat center “outside Asheville, N.C.” The fall 2026 theme was “Transformed by Christ.” Four worship sessions are each followed by “Cabin Time, Reflection, and Sharing.” Seniors go a day early.",
-      "of": "0b4405fb",
+      "text": "The annual Windy Gap retreat is at a Young Life retreat center outside Asheville, N.C., and the school asks all students to take part. The fall 2026 theme was “Transformed by Christ.” Four worship sessions are each followed by cabin time, reflection and sharing. Seniors go a day early.",
+      "of": "a25698f6",
       "at": [
         "charlotte-christian:retreats.cells[2].text"
       ],
-      "t": "تقول المدرسة: «يُطلب من جميع الطلاب المشاركة في خلوة Windy Gap السنوية»، وتُقام في مركز خلوات تابع لـYoung Life «خارج Asheville, N.C.». وكان موضوع خريف 2026 «Transformed by Christ» (متغيّرون بالمسيح). تُعقد أربع جلسات عبادة، ويلي كلًّا منها «Cabin Time, Reflection, and Sharing» (وقت في الأكواخ وتأمّل ومشاركة). ويذهب طلاب السنة الأخيرة قبل الآخرين بيوم."
+      "t": "تُقام خلوة Windy Gap السنوية في مركز خلوات تابع لـYoung Life خارج Asheville, N.C.، وتطلب المدرسة من جميع الطلاب المشاركة فيها. وكان موضوع خريف 2026 «Transformed by Christ» (متغيّرون بالمسيح). تُعقد أربع جلسات عبادة، ويلي كلًّا منها وقت في الأكواخ وتأمّل ومشاركة. ويذهب طلاب السنة الأخيرة قبل الآخرين بيوم."
     },
     {
       "text": "Included in tuition:",
@@ -687,12 +687,12 @@
       "t": "«خلوتا Carolina Point وWindy Gap (خلوة الحياة الروحية لـMiddle School وUpper School ومدتها يومان) والرحلات الميدانية»."
     },
     {
-      "text": "“These retreats are only possible with the support of parent volunteers.”",
-      "of": "ea0f66e6",
+      "text": "The school says these retreats are only possible with the support of parent volunteers.",
+      "of": "18d241fa",
       "at": [
         "charlotte-christian:retreats.note.muted"
       ],
-      "t": "«هذه الخلوات غير ممكنة إلا بدعم المتطوعين من أولياء الأمور»."
+      "t": "تقول المدرسة إن هذه الخلوات غير ممكنة إلا بدعم المتطوعين من أولياء الأمور."
     },
     {
       "text": "Where students talk about faith in smaller groups: before-school groups, lunch devotions, advisory, and student leaders.",
@@ -711,12 +711,12 @@
       "t": "مجموعات DIG (Discipleship In Groups، أي التلمذة في مجموعات)"
     },
     {
-      "text": "Groups “meet before school on Wednesday mornings from 7:10-7:35 a.m.” for part of each semester. “These groups will be led by upper school student volunteers with assistance from middle school faculty members.”",
-      "of": "adce9425",
+      "text": "Groups meet before school on Wednesday mornings from 7:10-7:35 a.m. for part of each semester. Upper School student volunteers lead them, with help from Middle School faculty members.",
+      "of": "58ac6970",
       "at": [
         "charlotte-christian:groups.entries[0].text"
       ],
-      "t": "المجموعات «تجتمع قبل بدء الدوام صباح كل أربعاء من 7:10-7:35 صباحًا» في جزء من كل فصل دراسي. «سيقود هذه المجموعات طلاب متطوعون من Upper School بمساعدة أعضاء من هيئة التدريس في Middle School»."
+      "t": "تجتمع المجموعات قبل بدء الدوام صباح كل أربعاء من 7:10-7:35 صباحًا في جزء من كل فصل دراسي. ويقودها طلاب متطوعون من Upper School بمساعدة أعضاء من هيئة التدريس في Middle School."
     },
     {
       "text": "Lunch and devotions",
@@ -743,12 +743,12 @@
       "t": "الممالك ومجموعات الإرشاد"
     },
     {
-      "text": "“Six kingdoms, one king.” Each Middle School student joins one of six groups “that meet routinely throughout the year.” Advisory groups hold Bible studies, and eighth graders can serve on a Kingdom Council for “spiritual and student life.”",
-      "of": "aaa1b13a",
+      "text": "“Six kingdoms, one king.” Each Middle School student joins one of six groups that meet routinely throughout the year. Advisory groups hold Bible studies, and eighth graders can serve on a Kingdom Council for spiritual and student life.",
+      "of": "c3c9d320",
       "at": [
         "charlotte-christian:groups.entries[2].text"
       ],
-      "t": "«Six kingdoms, one king» (ست ممالك وملك واحد). ينضم كل طالب في Middle School إلى واحدة من ست مجموعات «تجتمع بانتظام على مدار السنة». وتعقد مجموعات الإرشاد دراسات في الكتاب المقدّس، ويمكن لطلاب الصف الثامن أن يخدموا في Kingdom Council (مجلس الممالك) من أجل «الحياة الروحية والحياة الطلابية»."
+      "t": "«Six kingdoms, one king» (ست ممالك وملك واحد). ينضم كل طالب في Middle School إلى واحدة من ست مجموعات تجتمع بانتظام على مدار السنة. وتعقد مجموعات الإرشاد دراسات في الكتاب المقدّس، ويمكن لطلاب الصف الثامن أن يخدموا في Kingdom Council (مجلس الممالك) من أجل الحياة الروحية والحياة الطلابية."
     },
     {
       "text": "Upper School Bible studies",
@@ -759,12 +759,12 @@
       "t": "دراسات الكتاب المقدّس في Upper School"
     },
     {
-      "text": "Parents and teachers can lead “a Bible study for upper school students” through the Upper School Spiritual Life Director.",
-      "of": "7bcf1ba1",
+      "text": "Parents and teachers can lead a Bible study for Upper School students through the Upper School Spiritual Life Director.",
+      "of": "92c4ac68",
       "at": [
         "charlotte-christian:groups.entries[3].text"
       ],
-      "t": "يمكن لأولياء الأمور والمعلّمين أن يقودوا «دراسة في الكتاب المقدّس لطلاب Upper School» عن طريق مدير/ة الحياة الروحية في Upper School."
+      "t": "يمكن لأولياء الأمور والمعلّمين أن يقودوا دراسة في الكتاب المقدّس لطلاب Upper School عن طريق مدير/ة الحياة الروحية في Upper School."
     },
     {
       "text": "The school’s pages do not say when these groups meet.",
@@ -799,12 +799,12 @@
       "t": "مؤتمر الحياة الروحية"
     },
     {
-      "text": "On conference days, “special speakers are invited to campus for a time of focused teaching and discussion”.",
-      "of": "265c7d69",
+      "text": "On conference days, special speakers are invited to campus for a time of focused teaching and discussion.",
+      "of": "d10fd7c2",
       "at": [
         "charlotte-christian:groups.entries[5].text"
       ],
-      "t": "في أيام المؤتمر، «يُدعى متحدثون خاصون إلى الحرم المدرسي لوقت من التعليم والنقاش المركَّزين»."
+      "t": "في أيام المؤتمر، يُدعى متحدثون خاصون إلى الحرم المدرسي لوقت من التعليم والنقاش المركَّزين."
     },
     {
       "text": "The school’s mission, its five core values and its statement of faith, in the school’s own words.",
@@ -1009,12 +1009,12 @@
       "t": "مقابلة الأسرة"
     },
     {
-      "text": "Each family meets “a member of our leadership team” to “share goals for the next step in your student’s educational journey.”",
-      "of": "47169ee7",
+      "text": "Each family meets a member of the school’s leadership team to share goals for the next step in their student’s educational journey.",
+      "of": "4c2b9f47",
       "at": [
         "charlotte-christian:families.groups[0].rows[1].detail"
       ],
-      "t": "تلتقي كل أسرة «أحد أعضاء فريق القيادة لدينا» من أجل «مشاركة الأهداف للخطوة التالية في رحلة طالبكم التعليمية»."
+      "t": "تلتقي كل أسرة أحد أعضاء فريق القيادة في المدرسة لمشاركة الأهداف للخطوة التالية في الرحلة التعليمية لابنها/ابنتها."
     },
     {
       "text": "A parent’s own faith",
@@ -1084,12 +1084,12 @@
       "t": "Family Agreement Form"
     },
     {
-      "text": "“Both parents and students need to read and digitally sign the online Back-to-School Form including the Family Agreement Form and Responsible Use Policy in myCCS.” The form itself is not on the public site.",
-      "of": "9cdbb748",
+      "text": "Both parents and students need to read and digitally sign the online Back-to-School Form in myCCS. It includes the Family Agreement Form and Responsible Use Policy. The form itself is not on the public site.",
+      "of": "4f8f9e5a",
       "at": [
         "charlotte-christian:families.groups[1].rows[0].detail"
       ],
-      "t": "«على أولياء الأمور والطلاب معًا أن يقرؤوا ويوقّعوا رقميًّا Back-to-School Form (نموذج العودة إلى المدرسة) على الإنترنت، ومنه Family Agreement Form (نموذج اتفاق الأسرة) وResponsible Use Policy (سياسة الاستخدام المسؤول)، في myCCS». والنموذج نفسه غير موجود في الموقع العام."
+      "t": "على أولياء الأمور والطلاب معًا أن يقرؤوا ويوقّعوا رقميًّا Back-to-School Form (نموذج العودة إلى المدرسة) على الإنترنت في myCCS. ويشمل النموذج Family Agreement Form (نموذج اتفاق الأسرة) وResponsible Use Policy (سياسة الاستخدام المسؤول). والنموذج نفسه غير موجود في الموقع العام."
     },
     {
       "text": "Bible class",
@@ -1120,12 +1120,12 @@
       "t": "الخلوات"
     },
     {
-      "text": "In the Middle School, “all students participate”. In the Upper School, “all students are asked to participate”.",
-      "of": "914f06ef",
+      "text": "In the Middle School, all students take part. In the Upper School, all students are asked to take part.",
+      "of": "b3955abd",
       "at": [
         "charlotte-christian:families.groups[1].rows[2].detail"
       ],
-      "t": "في Middle School، «يشارك جميع الطلاب». وفي Upper School، «يُطلب من جميع الطلاب المشاركة»."
+      "t": "في Middle School، يشارك جميع الطلاب. وفي Upper School، يُطلب من جميع الطلاب المشاركة."
     },
     {
       "text": "Student conduct",
@@ -1223,12 +1223,12 @@
       "t": "يوم خدمة للمدرسة كلها"
     },
     {
-      "text": "In spring 2026 the school “packed 79,056 meals” with Servants with a Heart.",
-      "of": "06b1ea3b",
+      "text": "In spring 2026 the school packed 79,056 meals with Servants with a Heart.",
+      "of": "3e64fede",
       "at": [
         "charlotte-christian:service.entries[0].text"
       ],
-      "t": "في ربيع 2026 قامت المدرسة بما يلي: «عبّأت 79,056 وجبة» مع Servants with a Heart."
+      "t": "في ربيع 2026 عبّأت المدرسة 79,056 وجبة مع Servants with a Heart."
     },
     {
       "text": "Operation Christmas Child",
@@ -1239,12 +1239,12 @@
       "t": "Operation Christmas Child"
     },
     {
-      "text": "The fall 2026 goal was “to pack 1,850 shoeboxes” in time for the Thanksgiving chapel. Other named partners are The Odd Sock, Bright Blessings, Roof Above and the Harvest Center.",
-      "of": "83d1f787",
+      "text": "The fall 2026 goal was to pack 1,850 shoeboxes in time for the Thanksgiving chapel. Other named partners are The Odd Sock, Bright Blessings, Roof Above and the Harvest Center.",
+      "of": "66fbaaca",
       "at": [
         "charlotte-christian:service.entries[1].text"
       ],
-      "t": "كان هدف خريف 2026 «تعبئة 1,850 علبة أحذية» قبل موعد الاجتماع الروحي لعيد الشكر. والشركاء الآخرون المذكورون بالاسم هم The Odd Sock وBright Blessings وRoof Above وHarvest Center."
+      "t": "كان هدف خريف 2026 تعبئة 1,850 علبة أحذية قبل موعد الاجتماع الروحي لعيد الشكر. والشركاء الآخرون المذكورون بالاسم هم The Odd Sock وBright Blessings وRoof Above وHarvest Center."
     },
     {
       "text": "Kingdom Impact Day",
@@ -1255,12 +1255,12 @@
       "t": "Kingdom Impact Day"
     },
     {
-      "text": "“Six local nonprofit organizations shared about their missions” with Middle School students in spring 2026. A separate Middle School crayon drive collected “98,484 crayons”.",
-      "of": "c375240b",
+      "text": "Six local nonprofit organizations talked about their missions with Middle School students in spring 2026. A separate Middle School crayon drive collected 98,484 crayons.",
+      "of": "84ccc4f5",
       "at": [
         "charlotte-christian:service.entries[2].text"
       ],
-      "t": "«تحدثت ست منظمات غير ربحية محلية عن رسالاتها» مع طلاب Middle School في ربيع 2026. وجمعت حملة منفصلة لأقلام التلوين في Middle School «98,484 قلم تلوين»."
+      "t": "تحدثت ست منظمات غير ربحية محلية عن رسالاتها مع طلاب Middle School في ربيع 2026. وجمعت حملة منفصلة لأقلام التلوين في Middle School ما مجموعه 98,484 قلم تلوين."
     },
     {
       "text": "Winterim mission trips",
@@ -1271,12 +1271,12 @@
       "t": "الرحلات الإرسالية في Winterim"
     },
     {
-      "text": "“The upper school offers various local, regional, and international mission trip opportunities throughout the year, including during Winterim.” The 2027 list includes a Serve Charlotte week and trips with SCORE International, Rancho El Camino and Samaritan’s Feet.",
-      "of": "583ae11a",
+      "text": "The Upper School offers various local, regional and international mission trips throughout the year, including during Winterim. The 2027 list includes a Serve Charlotte week and trips with SCORE International, Rancho El Camino and Samaritan’s Feet.",
+      "of": "6736f493",
       "at": [
         "charlotte-christian:service.entries[3].text"
       ],
-      "t": "«تقدّم Upper School فرصًا متنوعة لرحلات إرسالية محلية وإقليمية ودولية على مدار السنة، ومنها خلال Winterim». وتشمل قائمة 2027 أسبوع Serve Charlotte ورحلات مع SCORE International وRancho El Camino وSamaritan’s Feet."
+      "t": "تقدّم Upper School رحلات إرسالية متنوعة محلية وإقليمية ودولية على مدار السنة، ومنها خلال Winterim. وتشمل قائمة 2027 أسبوع Serve Charlotte ورحلات مع SCORE International وRancho El Camino وSamaritan’s Feet."
     },
     {
       "text": "Service hours start in sixth grade.",
@@ -1287,12 +1287,12 @@
       "t": "ساعات الخدمة تبدأ في الصف السادس."
     },
     {
-      "text": "“Beginning in sixth grade, students are encouraged to earn service hours each year”.",
-      "of": "b080f66b",
+      "text": "The school encourages students to earn service hours each year, beginning in sixth grade.",
+      "of": "594a1a8a",
       "at": [
         "charlotte-christian:service.note.text"
       ],
-      "t": "«ابتداءً من الصف السادس، يُشجَّع الطلاب على إنجاز ساعات خدمة كل سنة»."
+      "t": "تشجّع المدرسة الطلاب على إنجاز ساعات خدمة كل سنة، ابتداءً من الصف السادس."
     },
     {
       "text": "The school’s pages do not give a number of hours per grade.",
@@ -1399,12 +1399,12 @@
       "t": "رسائل بريد إلكتروني إلى البيت"
     },
     {
-      "text": "A Chapel Recap from the Spiritual Life Directors, and a Monday note from the head of school “with a short devotional thought and a few school-wide prayer requests.”",
-      "of": "188b61b8",
+      "text": "A Chapel Recap from the Spiritual Life Directors, and a Monday note from the head of school with a short devotional thought and a few school-wide prayer requests.",
+      "of": "580241fb",
       "at": [
         "charlotte-christian:parents.entries[0].text"
       ],
-      "t": "Chapel Recap من مديري الحياة الروحية، ورسالة كل يوم اثنين من مدير/ة المدرسة «فيها تأمّل روحي قصير وبعض طلبات الصلاة التي تخصّ المدرسة كلها»."
+      "t": "رسالة Chapel Recap من مديري الحياة الروحية، ورسالة كل يوم اثنين من مدير/ة المدرسة فيها تأمّل روحي قصير وبعض طلبات الصلاة التي تخصّ المدرسة كلها."
     },
     {
       "text": "Haverim Ladies’ Bible Study",
@@ -1415,12 +1415,12 @@
       "t": "دراسة الكتاب المقدّس للسيدات Haverim"
     },
     {
-      "text": "“Wednesday from 12:15-2:15 p.m. OR Tuesday via Zoom from 7:30-8:30 p.m.” Open to “moms, grandmothers, alumni moms, and staff.” The 2026–27 study is the book of Romans.",
-      "of": "5a3d57c7",
+      "text": "Wednesday from 12:15-2:15 p.m., or Tuesday via Zoom from 7:30-8:30 p.m. Open to moms, grandmothers, alumni moms and staff. The 2026–27 study is the book of Romans.",
+      "of": "5066bd95",
       "at": [
         "charlotte-christian:parents.entries[1].text"
       ],
-      "t": "«الأربعاء من 12:15-2:15 بعد الظهر أو الثلاثاء عبر Zoom من 7:30-8:30 مساءً». مفتوحة أمام «الأمهات والجدّات وأمهات الخرّيجين وأعضاء الكادر». ودراسة 2026–27 هي رسالة رومية."
+      "t": "الأربعاء من 12:15-2:15 بعد الظهر، أو الثلاثاء عبر Zoom من 7:30-8:30 مساءً. مفتوحة أمام الأمهات والجدّات وأمهات الخرّيجين وأعضاء الكادر. ودراسة 2026–27 هي رسالة رومية."
     },
     {
       "text": "Parents in Prayer",
@@ -1431,12 +1431,12 @@
       "t": "Parents in Prayer"
     },
     {
-      "text": "Thursdays, 8:00–9:30 AM on campus, with a virtual session about once a month. “Prayer parents pray for the boys or girls in their child’s grade level on a regular basis”.",
-      "of": "839ff8ec",
+      "text": "Thursdays, 8:00–9:30 AM on campus, with a virtual session about once a month. Parents pray regularly for the boys or girls in their child’s grade level.",
+      "of": "f4ed0b4f",
       "at": [
         "charlotte-christian:parents.entries[2].text"
       ],
-      "t": "أيام الخميس، 8:00–9:30 صباحًا في الحرم المدرسي، مع جلسة عبر الإنترنت نحو مرة في الشهر. «يصلّي أولياء الأمور المصلّون بانتظام من أجل البنين أو البنات في صف طفلهم»."
+      "t": "أيام الخميس، 8:00–9:30 صباحًا في الحرم المدرسي، مع جلسة عبر الإنترنت نحو مرة في الشهر. ويصلّي أولياء الأمور بانتظام من أجل البنين أو البنات في صف طفلهم."
     },
     {
       "text": "Men’s Power Hour",
@@ -1447,12 +1447,12 @@
       "t": "Men’s Power Hour"
     },
     {
-      "text": "“For CCS Men,” a monthly morning meeting off campus.",
-      "of": "1a6be535",
+      "text": "For CCS men, a monthly morning meeting off campus.",
+      "of": "d5a7edc6",
       "at": [
         "charlotte-christian:parents.entries[3].text"
       ],
-      "t": "«لرجال CCS»، لقاء صباحي شهري خارج الحرم المدرسي."
+      "t": "لرجال CCS، لقاء صباحي شهري خارج الحرم المدرسي."
     },
     {
       "text": "Books and Fellowship",
@@ -1463,12 +1463,12 @@
       "t": "Books and Fellowship"
     },
     {
-      "text": "“For CCS Ladies,” monthly from 8-9:15 a.m. in a private home.",
-      "of": "65856cef",
+      "text": "For CCS ladies, monthly from 8-9:15 a.m. in a private home.",
+      "of": "cb1d64d0",
       "at": [
         "charlotte-christian:parents.entries[4].text"
       ],
-      "t": "«لسيدات CCS»، مرة كل شهر من 8-9:15 صباحًا في منزل خاص."
+      "t": "لسيدات CCS، مرة كل شهر من 8-9:15 صباحًا في منزل خاص."
     },
     {
       "text": "Romans 12 Gatherings",
@@ -1479,12 +1479,12 @@
       "t": "Romans 12 Gatherings"
     },
     {
-      "text": "Open to the whole school community, to talk about “diversity, belonging, and Jesus’ command to live in unity and reconciliation with one another.”",
-      "of": "28908133",
+      "text": "Open to the whole school community, to talk about diversity, belonging, and Jesus’ command to live in unity and reconciliation with one another.",
+      "of": "cae2285e",
       "at": [
         "charlotte-christian:parents.entries[5].text"
       ],
-      "t": "مفتوحة أمام مجتمع المدرسة كله، للحديث عن «التنوع والانتماء ووصية يسوع بأن نعيش في وحدة ومصالحة بعضنا مع بعض»."
+      "t": "مفتوحة أمام مجتمع المدرسة كله، للحديث عن التنوع والانتماء ووصية يسوع بأن نعيش في وحدة ومصالحة بعضنا مع بعض."
     },
     {
       "text": "Knight to Knight",
@@ -1495,12 +1495,12 @@
       "t": "Knight to Knight"
     },
     {
-      "text": "Families of Lower and Middle School students are paired with the senior class to “encourage, pray for and bless” the seniors in their last year.",
-      "of": "32740259",
+      "text": "Families of Lower and Middle School students are paired with the senior class to encourage, pray for and bless the seniors in their last year.",
+      "of": "7cba6fc6",
       "at": [
         "charlotte-christian:parents.entries[6].text"
       ],
-      "t": "تُقرَن أسر طلاب Lower School وMiddle School بدفعة السنة الأخيرة من أجل «تشجيع» طلابها «والصلاة من أجلهم ومباركتهم» في سنتهم الأخيرة."
+      "t": "تُقرَن أسر طلاب Lower School وMiddle School بدفعة السنة الأخيرة من أجل تشجيع طلابها والصلاة من أجلهم ومباركتهم في سنتهم الأخيرة."
     },
     {
       "text": "Every parent belongs to the Parent Teacher Fellowship.",
@@ -1511,12 +1511,12 @@
       "t": "كل وليّ أمر عضو في Parent Teacher Fellowship (رابطة أولياء الأمور والمعلّمين)."
     },
     {
-      "text": "One of its jobs is “critical prayer support for all aspects of the school community.”",
-      "of": "dfbbcd1a",
+      "text": "One of its jobs is critical prayer support for the whole school community.",
+      "of": "a9c4cec7",
       "at": [
         "charlotte-christian:parents.note.text"
       ],
-      "t": "من مهامّها «دعم حيوي بالصلاة لكل جوانب مجتمع المدرسة»."
+      "t": "من مهامّها تقديم دعم حيوي بالصلاة لمجتمع المدرسة كله."
     },
     {
       "text": "Ten questions to take on the tour. Each covers something the school’s public pages leave unanswered or say two ways.",
@@ -1714,20 +1714,20 @@
       "t": "قداس المدرسة كلها"
     },
     {
-      "text": "Wednesday mornings, in the Gym. The handbook says “it is required that all students attend Mass demonstrating reverence and respect.”",
-      "of": "e670c95c",
+      "text": "Wednesday mornings, in the Gym. All students are required to attend Mass and to show reverence and respect.",
+      "of": "aa06a3f5",
       "at": [
         "charlotte-catholic:chapel.entries[0].text"
       ],
-      "t": "صباح أيام الأربعاء، في الصالة الرياضية. ويقول دليل الطالب: «من المطلوب أن يحضر جميع الطلاب القداس مُظهرين الخشوع والاحترام»."
+      "t": "صباح أيام الأربعاء، في الصالة الرياضية. وعلى جميع الطلاب حضور القداس وإظهار الخشوع والاحترام."
     },
     {
-      "text": "Students wear the Mass Day uniform. Students who are not Catholic “may cross their arms over their chest and receive a blessing from the Eucharistic minister.”",
-      "of": "f524bc65",
+      "text": "Students wear the Mass Day uniform. Students who are not Catholic may cross their arms over their chest and receive a blessing from the Eucharistic minister.",
+      "of": "23187794",
       "at": [
         "charlotte-catholic:chapel.entries[0].muted"
       ],
-      "t": "يرتدي الطلاب زيّ يوم القداس. ويمكن للطلاب غير الكاثوليك أن «يضعوا أذرعهم متقاطعةً على صدورهم وينالوا بركة من خادم المناولة»."
+      "t": "يرتدي الطلاب زيّ يوم القداس. ويمكن للطلاب غير الكاثوليك أن يضعوا أذرعهم متقاطعةً على صدورهم وينالوا بركة من خادم المناولة."
     },
     {
       "text": "Daily Mass",
@@ -1746,12 +1746,12 @@
       "t": "قداس صباحي أيام الاثنين في الساعة 7:00 صباحًا، وقداس في وقت الاستراحة أيام الثلاثاء والخميس، وقداس أيام الجمعة في الساعة 3:15 بعد الظهر."
     },
     {
-      "text": "The school calls daily Mass “optional”.",
-      "of": "3f3a64b3",
+      "text": "Daily Mass is optional.",
+      "of": "7243cbd8",
       "at": [
         "charlotte-catholic:chapel.entries[1].muted"
       ],
-      "t": "تصف المدرسة القداس اليومي بأنه «اختياري»."
+      "t": "القداس اليومي اختياري."
     },
     {
       "text": "Eucharistic Adoration",
@@ -1770,12 +1770,12 @@
       "t": "أيام الجمعة، من 8:00 صباحًا إلى 2:30 بعد الظهر، قبل قداس الساعة 3:15."
     },
     {
-      "text": "“The opportunity to pray in the chapel is always available, along with Adoration.”",
-      "of": "fc24f7a2",
+      "text": "The school says there is always a chance to pray in the chapel, as well as at Adoration.",
+      "of": "808b8a22",
       "at": [
         "charlotte-catholic:chapel.entries[2].muted"
       ],
-      "t": "«فرصة الصلاة في المصلّى متاحة دائمًا، إلى جانب السجود للقربان»."
+      "t": "تقول المدرسة إن فرصة الصلاة متاحة دائمًا في المصلّى، وكذلك في السجود للقربان."
     },
     {
       "text": "Confession",
@@ -1802,12 +1802,12 @@
       "t": "صلاة الصباح"
     },
     {
-      "text": "Each day begins in homeroom with “attendance, morning prayer, and announcements.”",
-      "of": "fa002701",
+      "text": "Each day begins in homeroom with attendance, morning prayer and announcements.",
+      "of": "63cdb776",
       "at": [
         "charlotte-catholic:chapel.entries[4].text"
       ],
-      "t": "يبدأ كل يوم في حصة الصف الصباحية بـ«تسجيل الحضور، وصلاة الصباح، والإعلانات»."
+      "t": "يبدأ كل يوم في حصة الصف الصباحية بتسجيل الحضور وصلاة الصباح والإعلانات."
     },
     {
       "text": "The student handbook prints 18 prayers, from the Our Father to the Morning Offering, including the Nicene Creed. Each month, the school spotlights a virtue.",
@@ -1842,12 +1842,12 @@
       "t": "الموسيقى في القداس"
     },
     {
-      "text": "Students in the choral program sing through the year “in concert, school Masses, tours, and in mission/service projects throughout the Diocese of Charlotte.”",
-      "of": "197d7bc2",
+      "text": "Students in the choral program sing through the year in concerts, at school Masses, on tours, and in mission and service projects throughout the Diocese of Charlotte.",
+      "of": "5b09e29e",
       "at": [
         "charlotte-catholic:chapel.entries[6].text"
       ],
-      "t": "يرنّم طلاب برنامج الغناء الجماعي على مدار السنة «في الحفلات، والقداديس المدرسية، والجولات، وفي مشاريع الإرسالية/الخدمة في أنحاء Diocese of Charlotte»."
+      "t": "يرنّم طلاب برنامج الغناء الجماعي على مدار السنة في الحفلات والقداديس المدرسية والجولات، وفي مشاريع الإرسالية والخدمة في أنحاء Diocese of Charlotte."
     },
     {
       "text": "Theme of 2026–27: Love.",
@@ -1874,12 +1874,12 @@
       "t": "يدرس الطلاب مقرّرًا في اللاهوت كل فصل دراسي، ثمانية مقرّرات إجمالًا، بما مجموعه 4.0 أرصدة. ويدرس طلاب السنة الأولى الفلسفة أيضًا."
     },
     {
-      "text": "The Theology department says it teaches “the Catholic Faith by fostering an understanding of Sacred Scripture, Sacred Tradition, and the Magisterium.”",
-      "of": "00c50cfe",
+      "text": "The Theology department says it teaches the Catholic Faith by building an understanding of Sacred Scripture, Sacred Tradition and the Magisterium.",
+      "of": "93fc3434",
       "at": [
         "charlotte-catholic:classes.intro.text"
       ],
-      "t": "يقول قسم اللاهوت إنه يعلّم «الإيمان الكاثوليكي بتنمية فهم الكتاب المقدّس، والتقليد المقدّس، والسلطة التعليمية الكنسية»."
+      "t": "يقول قسم اللاهوت إنه يعلّم الإيمان الكاثوليكي ببناء فهم للكتاب المقدّس والتقليد المقدّس والسلطة التعليمية الكنسية."
     },
     {
       "text": "The Magisterium is the teaching authority of the Catholic Church.",
@@ -2163,12 +2163,12 @@
       "t": "Introduction to Philosophy: Human Person"
     },
     {
-      "text": "Required in the freshman year only. The department says its teaching is “Rooted in the teachings of the Church”.",
-      "of": "11e6b7f0",
+      "text": "Required in the freshman year only. The department says its teaching is rooted in the teachings of the Church.",
+      "of": "3d51a3a5",
       "at": [
         "charlotte-catholic:classes.groups[3].rows[0].detail"
       ],
-      "t": "مطلوب في السنة الأولى فقط. ويقول القسم إن تعليمه «متجذّر في تعاليم الكنيسة»."
+      "t": "مطلوب في السنة الأولى فقط. ويقول القسم إن تعليمه متجذّر في تعاليم الكنيسة."
     },
     {
       "text": "4.0 credits, every year.",
@@ -2179,12 +2179,12 @@
       "t": "4.0 أرصدة، كل سنة."
     },
     {
-      "text": "The curriculum guide lists theology among the “Required classes for students each year at CCHS.” Each course is 0.5 credit and lasts a semester.",
-      "of": "b5b85116",
+      "text": "Theology is one of the classes students must take each year at CCHS. Each course is 0.5 credit and lasts a semester.",
+      "of": "cd7956c1",
       "at": [
         "charlotte-catholic:classes.note.text"
       ],
-      "t": "يُدرج دليل المناهج اللاهوت ضمن «المواد المطلوبة من الطلاب كل سنة في CCHS». وكل مقرّر قيمته 0.5 رصيد ومدّته فصل دراسي واحد."
+      "t": "اللاهوت من المواد التي يجب على الطلاب دراستها كل سنة في CCHS. وكل مقرّر قيمته 0.5 رصيد ومدّته فصل دراسي واحد."
     },
     {
       "text": "Seniors choose their two theology courses on the registration worksheet.",
@@ -2195,12 +2195,12 @@
       "t": "يختار طلاب السنة الأخيرة مقرّرَي اللاهوت على ورقة التسجيل."
     },
     {
-      "text": "Every grade goes on a retreat every year, at Camp Thunderbird. The school says “Grade level retreats are mandatory and part of the CCHS curriculum.”",
-      "of": "dd3855e1",
+      "text": "Every grade goes on a retreat every year, at Camp Thunderbird. The retreats are mandatory and part of the CCHS curriculum.",
+      "of": "38e2f76b",
       "at": [
         "charlotte-catholic:retreats.headline"
       ],
-      "t": "يشارك كل صف في خلوة كل سنة، في Camp Thunderbird. وتقول المدرسة: «خلوات الصفوف إلزامية وجزء من منهج CCHS»."
+      "t": "يشارك كل صف في خلوة كل سنة، في Camp Thunderbird. والخلوات إلزامية وجزء من منهج CCHS."
     },
     {
       "text": "Freshman and sophomore retreats",
@@ -2211,12 +2211,12 @@
       "t": "خلوتا السنتين الأولى والثانية"
     },
     {
-      "text": "In fall 2026. Students leave and come back “within the school day hours”.",
-      "of": "7ff987c6",
+      "text": "In fall 2026. Students leave and come back within the school day.",
+      "of": "1a462614",
       "at": [
         "charlotte-catholic:retreats.cells[0].text"
       ],
-      "t": "في خريف 2026. يغادر الطلاب ويعودون «ضمن ساعات اليوم الدراسي»."
+      "t": "في خريف 2026. يغادر الطلاب ويعودون ضمن اليوم الدراسي."
     },
     {
       "text": "Junior retreat",
@@ -2243,12 +2243,12 @@
       "t": "خلوة السنة الأخيرة"
     },
     {
-      "text": "In spring 2027. Seniors leave from school and come back “in the evening”. The school calls it “a time for reflection, community, and spiritual growth before graduation.”",
-      "of": "103d0b56",
+      "text": "In spring 2027. Seniors leave from school and come back in the evening. The school describes it as a time for reflection, community and spiritual growth before graduation.",
+      "of": "f6b31e55",
       "at": [
         "charlotte-catholic:retreats.cells[2].text"
       ],
-      "t": "في ربيع 2027. يغادر طلاب السنة الأخيرة من المدرسة ويعودون «في المساء». وتصفها المدرسة بأنها «وقت للتأمّل والجماعة والنموّ الروحي قبل التخرّج»."
+      "t": "في ربيع 2027. يغادر طلاب السنة الأخيرة من المدرسة ويعودون في المساء. وتصفها المدرسة بأنها وقت للتأمّل والجماعة والنموّ الروحي قبل التخرّج."
     },
     {
       "text": "Getting there",
@@ -2307,12 +2307,12 @@
       "t": "Peer Ministers"
     },
     {
-      "text": "The Campus Ministry Team is the chaplain, the Campus Ministry staff, faculty and “student Peer Ministers who help coordinate opportunities for the school community to practice and explore their faith.”",
-      "of": "9c06dcb5",
+      "text": "The Campus Ministry Team is the chaplain, the Campus Ministry staff, faculty and student Peer Ministers. The Peer Ministers help plan ways for the school community to practice and explore their faith.",
+      "of": "6b176761",
       "at": [
         "charlotte-catholic:groups.entries[0].text"
       ],
-      "t": "يتكوّن فريق Campus Ministry من المرشد الروحي، وموظفي Campus Ministry، وأعضاء هيئة التدريس، و«طلاب Peer Ministers الذين يساعدون في تنسيق فرص يمارس فيها مجتمع المدرسة إيمانه ويستكشفه»."
+      "t": "يتكوّن فريق Campus Ministry من المرشد الروحي، وموظفي Campus Ministry، وأعضاء هيئة التدريس، وطلاب Peer Ministers. ويساعد هؤلاء الطلاب في التخطيط لطرق يمارس بها مجتمع المدرسة إيمانه ويستكشفه."
     },
     {
       "text": "Prayer clubs",
@@ -2323,12 +2323,12 @@
       "t": "أندية الصلاة"
     },
     {
-      "text": "The Rosary Club aims “to foster a deeper understanding and appreciation of the peaceful grace provided through the prayer of the Holy Rosary.”",
-      "of": "4dff57e8",
+      "text": "The Rosary Club aims to help students better understand and appreciate the peaceful grace that comes through praying the Holy Rosary.",
+      "of": "4d2cfd77",
       "at": [
         "charlotte-catholic:groups.entries[1].text"
       ],
-      "t": "يهدف Rosary Club إلى «تعميق فهم النعمة السلامية التي تمنحها صلاة المسبحة الوردية المقدّسة وتقديرها»."
+      "t": "يهدف Rosary Club إلى مساعدة الطلاب على فهم النعمة السلامية التي تأتي من صلاة المسبحة الوردية المقدّسة وتقديرها بشكل أفضل."
     },
     {
       "text": "Daughters of Mary and Sons of St. Joseph both meet in the Chapel.",
@@ -2347,12 +2347,12 @@
       "t": "الإيمان والأفكار"
     },
     {
-      "text": "The Apologetics Club takes on “the difficult topics of Catholicism”. Beacon of Truth looks at current events “through the lens of our Catholic faith”.",
-      "of": "539fe8ce",
+      "text": "The Apologetics Club takes on the difficult topics of Catholicism. Beacon of Truth looks at current events through the lens of the Catholic faith.",
+      "of": "824f434b",
       "at": [
         "charlotte-catholic:groups.entries[2].text"
       ],
-      "t": "يتناول Apologetics Club «المواضيع الصعبة في الكاثوليكية». وينظر Beacon of Truth إلى الأحداث الجارية «من خلال عدسة إيماننا الكاثوليكي»."
+      "t": "يتناول Apologetics Club المواضيع الصعبة في الكاثوليكية. وينظر Beacon of Truth إلى الأحداث الجارية من خلال عدسة الإيمان الكاثوليكي."
     },
     {
       "text": "Voices for Life",
@@ -2363,12 +2363,12 @@
       "t": "Voices for Life"
     },
     {
-      "text": "Educates students “on beginning and end of life issues” and works “to advocate for the voiceless through prayer, service projects, and guest speakers.”",
-      "of": "1c4b3900",
+      "text": "Educates students on beginning and end of life issues. The club works “to advocate for the voiceless” through prayer, service projects and guest speakers.",
+      "of": "6eab14ff",
       "at": [
         "charlotte-catholic:groups.entries[3].text"
       ],
-      "t": "يثقّف الطلاب «بشأن قضايا بداية الحياة ونهايتها» ويعمل «للدفاع عمّن لا صوت لهم عبر الصلاة ومشاريع الخدمة والمتحدثين الضيوف»."
+      "t": "يثقّف الطلاب بشأن قضايا بداية الحياة ونهايتها. ويعمل النادي «للدفاع عمّن لا صوت لهم» عبر الصلاة ومشاريع الخدمة والمتحدثين الضيوف."
     },
     {
       "text": "Fellowship of Christian Athletes",
@@ -2379,20 +2379,20 @@
       "t": "Fellowship of Christian Athletes"
     },
     {
-      "text": "Helps athletes “to know and grow in Christ and lead others to do the same through volunteering and evangelization.”",
-      "of": "8703dd93",
+      "text": "Helps athletes know and grow in Christ, and lead others to do the same through volunteering and evangelization.",
+      "of": "8e30eae1",
       "at": [
         "charlotte-catholic:groups.entries[4].text"
       ],
-      "t": "يساعد الرياضيين «على معرفة المسيح والنموّ فيه وقيادة غيرهم إلى الشيء نفسه عبر التطوّع والتبشير»."
+      "t": "يساعد الرياضيين على معرفة المسيح والنموّ فيه، وقيادة غيرهم إلى الشيء نفسه عبر التطوّع والتبشير."
     },
     {
-      "text": "A four-year honors pathway “focused on faith, great books, beauty, and holiness.” It began in 2025–26 with a 9th-grade class.",
-      "of": "03f1507a",
+      "text": "A four-year honors pathway focused on faith, great books, beauty and holiness. It began in 2025–26 with a 9th-grade class.",
+      "of": "cb6cfc6f",
       "at": [
         "charlotte-catholic:groups.entries[5].text"
       ],
-      "t": "مسار للمتفوّقين مدّته أربع سنوات «يركّز على الإيمان والكتب العظيمة والجمال والقداسة». وقد بدأ في 2025–26 بدفعة من الصف 9."
+      "t": "مسار للمتفوّقين مدّته أربع سنوات يركّز على الإيمان والكتب العظيمة والجمال والقداسة. وقد بدأ في 2025–26 بدفعة من الصف 9."
     },
     {
       "text": "Students complete an additional application.",
@@ -2411,12 +2411,12 @@
       "t": "تسعة أندية إيمانية."
     },
     {
-      "text": "The other two are Roamin' Catholic and The Soul Servants of Uplifting Lives, which publish no description. Every club “must be within the teachings of the Catholic Church.”",
-      "of": "0631fd60",
+      "text": "The other two are Roamin' Catholic and The Soul Servants of Uplifting Lives, which do not have a published description. Every club must be within the teachings of the Catholic Church.",
+      "of": "775d03e4",
       "at": [
         "charlotte-catholic:groups.note.text"
       ],
-      "t": "الناديان الآخران هما Roamin' Catholic وThe Soul Servants of Uplifting Lives، ولا ينشران أي وصف. ويجب أن يكون كل نادٍ «ضمن تعاليم الكنيسة الكاثوليكية»."
+      "t": "الناديان الآخران هما Roamin' Catholic وThe Soul Servants of Uplifting Lives، وليس لهما وصف منشور. ويجب أن يكون كل نادٍ ضمن تعاليم الكنيسة الكاثوليكية."
     },
     {
       "text": "Charlotte Catholic is one of the Catholic schools of the Diocese of Charlotte, in the Mecklenburg Area Catholic Schools (MACS) system. MACS handles admissions.",
@@ -2443,12 +2443,12 @@
       "t": "القبول"
     },
     {
-      "text": "“Admissions for Charlotte Catholic High School are handled by the Mecklenburg Area Catholic Schools (MACS) Office.”",
-      "of": "7f110275",
+      "text": "The Mecklenburg Area Catholic Schools (MACS) Office handles admissions for Charlotte Catholic High School.",
+      "of": "081fe0f4",
       "at": [
         "charlotte-catholic:church.rows[0].detail"
       ],
-      "t": "«يتولّى مكتب Mecklenburg Area Catholic Schools (MACS) القبول في Charlotte Catholic High School»."
+      "t": "يتولّى مكتب Mecklenburg Area Catholic Schools (MACS) القبول في Charlotte Catholic High School."
     },
     {
       "text": "MACS",
@@ -2475,12 +2475,12 @@
       "t": "أبناء الرعايا الكاثوليك"
     },
     {
-      "text": "The MACS Parish Subsidy Program “provides assistance to qualified participating Catholic parishioners with children attending MACS.”",
-      "of": "90a484cc",
+      "text": "The MACS Parish Subsidy Program gives assistance to qualified participating Catholic parishioners with children attending MACS.",
+      "of": "56916159",
       "at": [
         "charlotte-catholic:church.rows[2].detail"
       ],
-      "t": "يقدّم Parish Subsidy Program (برنامج دعم الرعايا) التابع لـMACS «المساعدة لأبناء الرعايا الكاثوليك المؤهَّلين المشارِكين الذين لديهم أطفال يدرسون في MACS»."
+      "t": "يقدّم Parish Subsidy Program (برنامج دعم الرعايا) التابع لـMACS المساعدة لأبناء الرعايا الكاثوليك المؤهَّلين المشارِكين الذين لديهم أطفال يدرسون في MACS."
     },
     {
       "text": "Advisory Council",
@@ -2491,12 +2491,12 @@
       "t": "المجلس الاستشاري"
     },
     {
-      "text": "The principal appointed the council “with approval from the CSO”, the Catholic Schools Office. Its members include a CSO representative and the chaplain.",
-      "of": "ca057bd1",
+      "text": "The principal appointed the council with approval from the Catholic Schools Office (CSO). Its members include a CSO representative and the chaplain.",
+      "of": "53c805fe",
       "at": [
         "charlotte-catholic:church.rows[3].detail"
       ],
-      "t": "عيّن مدير/ة المدرسة المجلسَ «بموافقة من CSO»، أي Catholic Schools Office (مكتب المدارس الكاثوليكية). ومن أعضائه ممثّل عن CSO والمرشد الروحي."
+      "t": "عيّن مدير/ة المدرسة المجلسَ بموافقة من Catholic Schools Office (CSO)، أي مكتب المدارس الكاثوليكية. ومن أعضائه ممثّل عن CSO والمرشد الروحي."
     },
     {
       "text": "Raising a concern",
@@ -2563,12 +2563,12 @@
       "t": "الطلاب من ديانات أخرى"
     },
     {
-      "text": "The handbook says “not all our students are Catholic”.",
-      "of": "9727baba",
+      "text": "The school says not all of its students are Catholic.",
+      "of": "a0566fc2",
       "at": [
         "charlotte-catholic:families.groups[0].rows[0].detail"
       ],
-      "t": "يقول دليل الطالب: «ليس جميع طلابنا كاثوليكًا»."
+      "t": "تقول المدرسة إن طلابها ليسوا جميعًا كاثوليكًا."
     },
     {
       "text": "A family’s faith",
@@ -2611,12 +2611,12 @@
       "t": "Family Covenant Agreement"
     },
     {
-      "text": "The handbook names a Catholic School Family Covenant Agreement. Parents acknowledge the school’s communication policy “annually through the enrollment agreement.”",
-      "of": "2e016087",
+      "text": "The handbook mentions a Catholic School Family Covenant Agreement. Parents acknowledge the school’s communication policy each year through the enrollment agreement.",
+      "of": "0cbd98f3",
       "at": [
         "charlotte-catholic:families.groups[0].rows[3].detail"
       ],
-      "t": "يذكر دليل الطالب Catholic School Family Covenant Agreement (اتفاق العهد بين الأسرة والمدرسة الكاثوليكية). ويُقرّ أولياء الأمور بسياسة التواصل في المدرسة «سنويًّا من خلال اتفاقية التسجيل»."
+      "t": "يذكر دليل الطالب Catholic School Family Covenant Agreement (اتفاق العهد بين الأسرة والمدرسة الكاثوليكية). ويُقرّ أولياء الأمور بسياسة التواصل في المدرسة كل سنة من خلال اتفاقية التسجيل."
     },
     {
       "text": "What the agreement says",
@@ -2678,12 +2678,12 @@
       "t": "مقرّر في اللاهوت كل فصل دراسي، بما مجموعه 4.0 أرصدة."
     },
     {
-      "text": "One a year for every grade, “mandatory and part of the CCHS curriculum.”",
-      "of": "26a3fa2a",
+      "text": "One a year for every grade. It is mandatory and part of the CCHS curriculum.",
+      "of": "83b1f230",
       "at": [
         "charlotte-catholic:families.groups[1].rows[2].detail"
       ],
-      "t": "خلوة واحدة في السنة لكل صف، «إلزامية وجزء من منهج CCHS»."
+      "t": "خلوة واحدة في السنة لكل صف. وهي إلزامية وجزء من منهج CCHS."
     },
     {
       "text": "Service",
@@ -2694,12 +2694,12 @@
       "t": "الخدمة"
     },
     {
-      "text": "“Service hours are a requirement of all students, Catholic or non-Catholic, to graduate from CCHS.”",
-      "of": "c1be90f8",
+      "text": "All students, Catholic or not, must complete service hours to graduate from CCHS.",
+      "of": "1b5136f4",
       "at": [
         "charlotte-catholic:families.groups[1].rows[3].detail"
       ],
-      "t": "«ساعات الخدمة شرط على جميع الطلاب، كاثوليكًا كانوا أم غير كاثوليك، للتخرّج من CCHS»."
+      "t": "يجب على جميع الطلاب، كاثوليكًا كانوا أم غير كاثوليك، إتمام ساعات الخدمة للتخرّج من CCHS."
     },
     {
       "text": "Spiritual life",
@@ -2710,12 +2710,12 @@
       "t": "الحياة الروحية"
     },
     {
-      "text": "Among a student’s responsibilities, the handbook lists: “Participate in activities relating to his/her own spiritual development and to the spirit of the school, including mass and retreats.”",
-      "of": "2484f52f",
+      "text": "Students are responsible for taking part in activities tied to their own spiritual development and to the spirit of the school, including Mass and retreats.",
+      "of": "1fa57f44",
       "at": [
         "charlotte-catholic:families.groups[1].rows[4].detail"
       ],
-      "t": "من مسؤوليات الطالب التي يذكرها دليل الطالب: «المشاركة في الأنشطة المتعلّقة بنموّه/نموّها الروحي وبروح المدرسة، ومنها القداس والخلوات»."
+      "t": "الطلاب مسؤولون عن المشاركة في الأنشطة المرتبطة بنموّهم الروحي وبروح المدرسة، ومنها القداس والخلوات."
     },
     {
       "text": "Theology for non-Catholics",
@@ -2782,12 +2782,12 @@
       "t": "التطوّع"
     },
     {
-      "text": "The school follows the Diocese of Charlotte’s volunteer policies. “All volunteers must register for a CMG Connect account and complete Safe Environment training.”",
-      "of": "98991d07",
+      "text": "The school follows the Diocese of Charlotte’s volunteer policies. All volunteers must register for a CMG Connect account and complete Safe Environment training.",
+      "of": "04a1e74c",
       "at": [
         "charlotte-catholic:families.groups[2].rows[1].detail"
       ],
-      "t": "تتبع المدرسة سياسات التطوّع في Diocese of Charlotte. «يجب على جميع المتطوعين التسجيل في حساب CMG Connect وإتمام تدريب Safe Environment»."
+      "t": "تتبع المدرسة سياسات التطوّع في Diocese of Charlotte. ويجب على جميع المتطوعين التسجيل في حساب CMG Connect وإتمام تدريب Safe Environment."
     },
     {
       "text": "For staff",
@@ -2808,12 +2808,12 @@
       "t": "المعلّمون والموظفون"
     },
     {
-      "text": "The employment page describes “an immersive, accessible and authentically Catholic environment”. It does not state a faith requirement for staff.",
-      "of": "479bbe19",
+      "text": "The school tells job seekers it is an immersive, accessible and authentically Catholic environment. It does not state a faith requirement for staff.",
+      "of": "9a39def9",
       "at": [
         "charlotte-catholic:families.groups[3].rows[0].detail"
       ],
-      "t": "تصف صفحة التوظيف «بيئة غامرة ومتاحة وكاثوليكية أصيلة». ولا تذكر أي شرط إيماني للموظفين."
+      "t": "تقول المدرسة للمتقدّمين إلى وظائفها إنها بيئة غامرة ومتاحة وكاثوليكية أصيلة. ولا تذكر أي شرط إيماني للموظفين."
     },
     {
       "text": "Every student serves 70 hours to graduate, with parish service each year. Campus Ministry also runs a Christmas drive with Catholic Charities and plans two mission trips in 2027.",
@@ -2840,12 +2840,12 @@
       "t": "يقدّم طلاب السنة الأولى 10 ساعات، وطلاب السنوات الثانية والثالثة والأخيرة 20 ساعة كل سنة: 70 إجمالًا. ومن ساعات كل سنة 5 ساعات على الأقل خدمةٌ في الرعية."
     },
     {
-      "text": "Two school pages set the yearly deadline at March 1; the 2026–27 handbook says April 1. Campus Ministry helps students find service, “including parish hours for students that do not have a home parish.”",
-      "of": "154d8211",
+      "text": "Two school pages set the yearly deadline at March 1; the 2026–27 handbook says April 1. Campus Ministry helps students find service, including parish hours for students who do not have a home parish.",
+      "of": "b0b79b2d",
       "at": [
         "charlotte-catholic:service.entries[0].muted"
       ],
-      "t": "تحدّد صفحتان من صفحات المدرسة الموعد النهائي السنوي في 1 مارس؛ ويذكر دليل الطالب لعام 2026–27 أنه 1 أبريل. ويساعد Campus Ministry الطلاب في إيجاد خدمة، «ومنها ساعات الرعية للطلاب الذين ليست لهم رعية ينتمون إليها»."
+      "t": "تحدّد صفحتان من صفحات المدرسة الموعد النهائي السنوي في 1 مارس؛ ويذكر دليل الطالب لعام 2026–27 أنه 1 أبريل. ويساعد Campus Ministry الطلاب في إيجاد خدمة، ومنها ساعات الرعية للطلاب الذين ليست لهم رعية ينتمون إليها."
     },
     {
       "text": "Christmas with Catholic Charities",
@@ -2856,12 +2856,12 @@
       "t": "عيد الميلاد مع Catholic Charities"
     },
     {
-      "text": "“For over 40 years, Charlotte Catholic has partnered with Catholic Charities to help families in need during the Christmas season!”",
-      "of": "bc501deb",
+      "text": "The school says it has partnered with Catholic Charities for over 40 years to help families in need during the Christmas season.",
+      "of": "1e6c8bea",
       "at": [
         "charlotte-catholic:service.entries[1].text"
       ],
-      "t": "«منذ أكثر من 40 عامًا، تتشارك Charlotte Catholic مع Catholic Charities لمساعدة الأسر المحتاجة في موسم عيد الميلاد!»"
+      "t": "تقول المدرسة إنها تتشارك مع Catholic Charities منذ أكثر من 40 عامًا لمساعدة الأسر المحتاجة في موسم عيد الميلاد."
     },
     {
       "text": "Families send new toys and gifts for refugee children.",
@@ -2896,12 +2896,12 @@
       "t": "أسابيع خدمة كل ربع سنة"
     },
     {
-      "text": "“Each quarter, we will dedicate a week of giving to various organizations.” Clubs help lead them.",
-      "of": "073bacc6",
+      "text": "Each quarter, the school plans to dedicate a week of giving to various organizations. Clubs help lead them.",
+      "of": "5e2b715f",
       "at": [
         "charlotte-catholic:service.entries[3].text"
       ],
-      "t": "«في كل ربع سنة، سنخصّص أسبوعًا للعطاء لمنظمات متنوعة». وتساعد الأندية في قيادتها."
+      "t": "في كل ربع سنة، تخطّط المدرسة لتخصيص أسبوع للعطاء لمنظمات متنوعة. وتساعد الأندية في قيادة هذه الأسابيع."
     },
     {
       "text": "Dominican Republic mission trip",
@@ -2912,12 +2912,12 @@
       "t": "رحلة إرسالية إلى جمهورية الدومينيكان"
     },
     {
-      "text": "Planned for spring 2027 at Hogar Immanuel, a Mustard Seed Communities home near Puerto Plata. It “provides a loving home and individualized care for children and young adults with disabilities.”",
-      "of": "4124f1dd",
+      "text": "Planned for spring 2027 at Hogar Immanuel, a Mustard Seed Communities home near Puerto Plata. The school says it provides a loving home and individualized care for children and young adults with disabilities.",
+      "of": "c2d646c7",
       "at": [
         "charlotte-catholic:service.entries[4].text"
       ],
-      "t": "مخطَّط لها في ربيع 2027 في Hogar Immanuel، وهو دار تابعة لـMustard Seed Communities قرب Puerto Plata. وهي «توفّر بيتًا محبًّا ورعاية فردية للأطفال والشباب من ذوي الإعاقة»."
+      "t": "مخطَّط لها في ربيع 2027 في Hogar Immanuel، وهو دار تابعة لـMustard Seed Communities قرب Puerto Plata. وتقول المدرسة إن الدار توفّر بيتًا محبًّا ورعاية فردية للأطفال والشباب من ذوي الإعاقة."
     },
     {
       "text": "The chaplain, the campus minister and one more adult go with the team. Priority goes to upperclassmen. Students do not have to fundraise, and financial help is available.",
@@ -3072,12 +3072,12 @@
       "t": "السجود للقربان يوم الجمعة"
     },
     {
-      "text": "“We need a minimum of two parents per 45 minute time slot to be present with our Lord to sit, pray, and reflect.” Adoration runs 8:00 a.m. to 2:30 p.m.",
-      "of": "5e4566a3",
+      "text": "The school asks for at least two parents in each 45 minute time slot, to be present with the Lord and to sit, pray and reflect. Adoration runs 8:00 a.m. to 2:30 p.m.",
+      "of": "df0b7dcd",
       "at": [
         "charlotte-catholic:parents.entries[0].text"
       ],
-      "t": "«نحتاج إلى وليَّي أمر على الأقل في كل فترة مدتها 45 دقيقة ليكونا حاضرين مع ربّنا، يجلسان ويصلّيان ويتأمّلان». ويستمر السجود للقربان من 8:00 صباحًا إلى 2:30 بعد الظهر."
+      "t": "تطلب المدرسة وليَّي أمر على الأقل في كل فترة مدتها 45 دقيقة ليكونا حاضرين مع الرب، يجلسان ويصلّيان ويتأمّلان. ويستمر السجود للقربان من 8:00 صباحًا إلى 2:30 بعد الظهر."
     },
     {
       "text": "Senior retreat chaperones",
@@ -3104,12 +3104,12 @@
       "t": "متطوّعو Campus Ministry"
     },
     {
-      "text": "Parents can help “with service, retreats, and other opportunities to support the spiritual life of the students and faculty at CCHS.”",
-      "of": "3525937e",
+      "text": "Parents can help with service, retreats and other opportunities to support the spiritual life of the students and faculty at CCHS.",
+      "of": "89f37ba5",
       "at": [
         "charlotte-catholic:parents.entries[2].text"
       ],
-      "t": "يمكن لأولياء الأمور المساعدة «في الخدمة والخلوات وغيرها من الفرص لدعم الحياة الروحية للطلاب وهيئة التدريس في CCHS»."
+      "t": "يمكن لأولياء الأمور المساعدة في الخدمة والخلوات وغيرها من الفرص لدعم الحياة الروحية للطلاب وهيئة التدريس في CCHS."
     },
     {
       "text": "Moms’ Mass",
@@ -3314,12 +3314,12 @@
       "t": "29 نوفمبر 2026"
     },
     {
-      "text": "Covenant Day School is “a ministry of Christ Covenant Church (PCA)”, a Presbyterian church in Matthews. Students take Bible in every grade, and chapel meets every week.",
-      "of": "23c2be9b",
+      "text": "Covenant Day School is a ministry of Christ Covenant Church (PCA), a Presbyterian church in Matthews. Students take Bible in every grade, and chapel meets every week.",
+      "of": "32f0eb06",
       "at": [
         "covenant-day:lead.strong"
       ],
-      "t": "مدرسة Covenant Day School هي «إحدى خدمات Christ Covenant Church (PCA)»، وهي كنيسة مشيخية في Matthews. يدرس الطلاب الكتاب المقدّس في كل صف، ويُعقد الاجتماع الروحي كل أسبوع."
+      "t": "مدرسة Covenant Day School هي إحدى خدمات Christ Covenant Church (PCA)، وهي كنيسة مشيخية في Matthews. يدرس الطلاب الكتاب المقدّس في كل صف، ويُعقد الاجتماع الروحي كل أسبوع."
     },
     {
       "text": "Its first core value: “Our foundation is built on the absolute truth of God and His word, and every aspect of our education is permeated by our faith in Christ.”",
@@ -3412,12 +3412,12 @@
       "t": "الاجتماع الروحي الأسبوعي"
     },
     {
-      "text": "“Chapels are separated by age and include praise songs, scripture reading, and a message from guest speakers, principals, or teachers.”",
-      "of": "82ac3a1f",
+      "text": "Chapels are separated by age. They include praise songs, scripture reading and a message from guest speakers, principals or teachers.",
+      "of": "5d74f5bd",
       "at": [
         "covenant-day:chapel.entries[0].text"
       ],
-      "t": "«تُعقد الاجتماعات الروحية منفصلةً حسب العمر، وتتضمّن ترانيم التسبيح وقراءة من الكتاب المقدّس ورسالة يقدّمها متحدثون ضيوف أو مديرو المراحل أو المعلّمون»."
+      "t": "تُعقد الاجتماعات الروحية منفصلةً حسب العمر. وتتضمّن ترانيم التسبيح وقراءة من الكتاب المقدّس ورسالة يقدّمها متحدثون ضيوف أو مديرو المراحل أو المعلّمون."
     },
     {
       "text": "Junior kindergarten and kindergarten students attend chapel every week.",
@@ -3437,12 +3437,12 @@
       "t": "الاجتماع الروحي في المرحلة المتوسطة"
     },
     {
-      "text": "The school lists “meaningful chapels” among what middle schoolers gain. Students in 8th grade “can participate in chapel leadership.”",
-      "of": "822fb708",
+      "text": "The school counts meaningful chapels among what middle schoolers gain. Students in 8th grade can take part in chapel leadership.",
+      "of": "f280a211",
       "at": [
         "covenant-day:chapel.entries[1].text"
       ],
-      "t": "تذكر المدرسة «اجتماعات روحية ذات معنى» ضمن ما يكسبه طلاب المرحلة المتوسطة. ويمكن لطلاب الصف 8 «المشاركة في قيادة الاجتماع الروحي»."
+      "t": "تعدّ المدرسة الاجتماعات الروحية ذات المعنى ضمن ما يكسبه طلاب المرحلة المتوسطة. ويمكن لطلاب الصف 8 المشاركة في قيادة الاجتماع الروحي."
     },
     {
       "text": "The whole school meets in the Worship Center of Christ Covenant Church for chapels and celebrations. The 2026–27 calendar has Convocation in September and an All-School Christmas Chapel in December.",
@@ -3501,20 +3501,20 @@
       "t": "المعلّمون يصلّون أيضًا."
     },
     {
-      "text": "“Several times every week, teachers gather before homeroom to pray for one another and their students.”",
-      "of": "f01045f6",
+      "text": "The school says teachers gather before homeroom several times every week to pray for one another and their students.",
+      "of": "f1ee5fba",
       "at": [
         "covenant-day:chapel.note.text"
       ],
-      "t": "«عدة مرات كل أسبوع، يجتمع المعلّمون قبل حصة الصف الصباحية ليصلّوا بعضهم لأجل بعض ولأجل طلابهم»."
+      "t": "تقول المدرسة إن المعلّمين يجتمعون قبل حصة الصف الصباحية عدة مرات كل أسبوع ليصلّوا بعضهم لأجل بعض ولأجل طلابهم."
     },
     {
-      "text": "The whole faculty and staff also “meet quarterly for worship and devotions.”",
-      "of": "0b50a801",
+      "text": "The whole faculty and staff also meet quarterly for worship and devotions.",
+      "of": "6d4bf37c",
       "at": [
         "covenant-day:chapel.note.muted"
       ],
-      "t": "كما أن جميع أعضاء هيئة التدريس والموظفين «يجتمعون كل ربع سنة للعبادة والتأمّلات الروحية»."
+      "t": "كما أن جميع أعضاء هيئة التدريس والموظفين يجتمعون كل ربع سنة للعبادة والتأمّلات الروحية."
     },
     {
       "text": "Bible is taught in every grade, from junior kindergarten through 12th grade. Here is what each grade studies, and the Bible units a high schooler needs to graduate.",
@@ -3525,12 +3525,12 @@
       "t": "يُدرَّس الكتاب المقدّس في كل صف، من Junior Kindergarten حتى الصف 12. إليك ما يدرسه كل صف، ووحدات الكتاب المقدّس التي يحتاجها طالب المرحلة الثانوية للتخرّج."
     },
     {
-      "text": "The school says “All subjects are taught from a biblical worldview”.",
-      "of": "5fa013e4",
+      "text": "The school says all subjects are taught from a biblical worldview.",
+      "of": "6ca0a4d3",
       "at": [
         "covenant-day:classes.intro.text"
       ],
-      "t": "تقول المدرسة: «تُدرَّس جميع المواد من منظور النظرة الكتابية إلى العالم»."
+      "t": "تقول المدرسة إن جميع المواد تُدرَّس من منظور النظرة الكتابية إلى العالم."
     },
     {
       "text": "It names theology among its core subjects, beside literature, math, science, history and world languages.",
@@ -3624,12 +3624,12 @@
       "t": "نظرة عامة على العهد القديم"
     },
     {
-      "text": "Students build a Christian worldview “from the study of scripture.”",
-      "of": "d3ec9bd1",
+      "text": "Students build a Christian worldview from the study of scripture.",
+      "of": "91d4e9d2",
       "at": [
         "covenant-day:classes.groups[1].rows[0].detail"
       ],
-      "t": "يبني الطلاب نظرة مسيحية إلى العالم «من خلال دراسة الكتاب المقدّس»."
+      "t": "يبني الطلاب نظرة مسيحية إلى العالم من خلال دراسة الكتاب المقدّس."
     },
     {
       "text": "The Gospels",
@@ -3640,12 +3640,12 @@
       "t": "الأناجيل"
     },
     {
-      "text": "The life of Christ, how to study the Bible, and “the habit of personal devotions.”",
-      "of": "3a533ab0",
+      "text": "The life of Christ, how to study the Bible, and the habit of personal devotions.",
+      "of": "87d5f331",
       "at": [
         "covenant-day:classes.groups[1].rows[1].detail"
       ],
-      "t": "حياة المسيح، وكيفية دراسة الكتاب المقدّس، و«عادة التأمّلات الروحية الشخصية»."
+      "t": "حياة المسيح، وكيفية دراسة الكتاب المقدّس، وعادة التأمّلات الروحية الشخصية."
     },
     {
       "text": "Acts and the letters of Paul",
@@ -3725,12 +3725,12 @@
       "t": "مقرّر في الكتاب المقدّس كل سنة."
     },
     {
-      "text": "High schoolers “must be enrolled in a Bible course each year”. 3.5 units of Bible count toward the 25 units needed to graduate.",
-      "of": "891aa0ec",
+      "text": "High schoolers must be enrolled in a Bible course each year. 3.5 units of Bible count toward the 25 units needed to graduate.",
+      "of": "c8dd3b5b",
       "at": [
         "covenant-day:classes.note.text"
       ],
-      "t": "طلاب المرحلة الثانوية «يجب أن يكونوا مسجّلين في مقرّر للكتاب المقدّس كل سنة». وتُحتسب 3.5 وحدات في الكتاب المقدّس ضمن الـ25 وحدة اللازمة للتخرّج."
+      "t": "يجب على طلاب المرحلة الثانوية أن يكونوا مسجّلين في مقرّر للكتاب المقدّس كل سنة. وتُحتسب 3.5 وحدات في الكتاب المقدّس ضمن الـ25 وحدة اللازمة للتخرّج."
     },
     {
       "text": "The school does not say which course carries the half unit.",
@@ -3758,12 +3758,12 @@
       "t": "المرحلة الثانوية: Windy Gap"
     },
     {
-      "text": "Students and teachers “step away from the busyness of life to reconnect—with one another and, most importantly, with the Lord.” The days hold games, skits, cabin time and “time in God’s Word”.",
-      "of": "6f21c994",
+      "text": "Students and teachers step away from the busyness of life to reconnect with one another and, most importantly, with the Lord. The days hold games, skits, cabin time and time in God’s Word.",
+      "of": "b79506cc",
       "at": [
         "covenant-day:retreats.cells[0].text"
       ],
-      "t": "الطلاب والمعلّمون «يبتعدون عن انشغالات الحياة ليتواصلوا من جديد، بعضهم مع بعض، والأهم من ذلك مع الرب». وتتضمّن الأيام ألعابًا ومشاهد تمثيلية قصيرة ووقتًا في الأكواخ و«وقتًا في كلمة الله»."
+      "t": "يبتعد الطلاب والمعلّمون عن انشغالات الحياة ليتواصلوا من جديد، بعضهم مع بعض، والأهم من ذلك مع الرب. وتتضمّن الأيام ألعابًا ومشاهد تمثيلية قصيرة ووقتًا في الأكواخ ووقتًا في كلمة الله."
     },
     {
       "text": "Middle school: Windy Gap",
@@ -3775,12 +3775,12 @@
       "t": "المرحلة المتوسطة: Windy Gap"
     },
     {
-      "text": "A trip in August with friends and teachers, “filled with chapels, team-building, and free time”.",
-      "of": "e1328101",
+      "text": "A trip in August with friends and teachers, filled with chapels, team-building and free time.",
+      "of": "593b747c",
       "at": [
         "covenant-day:retreats.cells[1].text"
       ],
-      "t": "رحلة في أغسطس مع الأصدقاء والمعلّمين، «مليئة بالاجتماعات الروحية وبناء روح الفريق ووقت الفراغ»."
+      "t": "رحلة في أغسطس مع الأصدقاء والمعلّمين، مليئة بالاجتماعات الروحية وبناء روح الفريق ووقت الفراغ."
     },
     {
       "text": "In tuition.",
@@ -3791,12 +3791,12 @@
       "t": "مشمولة في الرسوم الدراسية."
     },
     {
-      "text": "Tuition includes “school retreats and required field trips”.",
-      "of": "ff3dc56d",
+      "text": "Tuition includes school retreats and required field trips.",
+      "of": "b74bf054",
       "at": [
         "covenant-day:retreats.note.text"
       ],
-      "t": "تشمل الرسوم الدراسية «الخلوات المدرسية والرحلات الميدانية المطلوبة»."
+      "t": "تشمل الرسوم الدراسية الخلوات المدرسية والرحلات الميدانية المطلوبة."
     },
     {
       "text": "Fifth graders also take an overnight trip to Fort Caswell, on the North Carolina coast, in the spring.",
@@ -3823,12 +3823,12 @@
       "t": "التأمّلات الروحية في حصة الصف الصباحية"
     },
     {
-      "text": "“Each day during homeroom, teachers lead a devotional for students.” Students share prayer requests and pray for one another.",
-      "of": "20773faf",
+      "text": "Each day during homeroom, teachers lead a devotional for students. Students share prayer requests and pray for one another.",
+      "of": "09e7cd76",
       "at": [
         "covenant-day:groups.entries[0].text"
       ],
-      "t": "«كل يوم خلال حصة الصف الصباحية، يقود المعلّمون تأمّلًا روحيًّا للطلاب». ويتشارك الطلاب طلبات الصلاة ويصلّي بعضهم لأجل بعض."
+      "t": "كل يوم خلال حصة الصف الصباحية، يقود المعلّمون تأمّلًا روحيًّا للطلاب. ويتشارك الطلاب طلبات الصلاة ويصلّي بعضهم لأجل بعض."
     },
     {
       "text": "Advisory groups",
@@ -3839,20 +3839,20 @@
       "t": "مجموعات الإرشاد"
     },
     {
-      "text": "Teacher-led groups meet weekly and “stay together all year long.” Students learn about the year’s spiritual theme, report on their schoolwork and pray together.",
-      "of": "5eb8da46",
+      "text": "Teacher-led groups meet weekly and stay together all year long. Students learn about the year’s spiritual theme, report on their schoolwork and pray together.",
+      "of": "ae45d7c1",
       "at": [
         "covenant-day:groups.entries[1].text"
       ],
-      "t": "مجموعات يقودها المعلّمون تجتمع أسبوعيًّا و«تبقى معًا طوال السنة». يتعلّم الطلاب عن الموضوع الروحي للسنة، ويقدّمون تقريرًا عن عملهم الدراسي، ويصلّون معًا."
+      "t": "مجموعات يقودها المعلّمون تجتمع أسبوعيًّا وتبقى معًا طوال السنة. يتعلّم الطلاب عن الموضوع الروحي للسنة، ويقدّمون تقريرًا عن عملهم الدراسي، ويصلّون معًا."
     },
     {
-      "text": "Groups are often “guided by a book study focused on spiritual growth.”",
-      "of": "15e1cefe",
+      "text": "Groups are often guided by a book study focused on spiritual growth.",
+      "of": "5287b145",
       "at": [
         "covenant-day:groups.entries[1].muted"
       ],
-      "t": "وكثيرًا ما «يوجّه المجموعاتِ دراسةُ كتابٍ تركّز على النموّ الروحي»."
+      "t": "وكثيرًا ما تسترشد المجموعات بدراسة كتاب يركّز على النموّ الروحي."
     },
     {
       "text": "Student Bible studies",
@@ -3863,12 +3863,12 @@
       "t": "دراسات الكتاب المقدّس الطلابية"
     },
     {
-      "text": "Small discipleship groups “usually organized and led by students”. They meet before and after school.",
-      "of": "a70256dc",
+      "text": "Small discipleship groups, usually organized and led by students. They meet before and after school.",
+      "of": "d49e0ce7",
       "at": [
         "covenant-day:groups.entries[2].text"
       ],
-      "t": "مجموعات تلمذة صغيرة «ينظّمها ويقودها الطلاب عادةً». وتجتمع قبل بدء الدوام وبعده."
+      "t": "مجموعات تلمذة صغيرة ينظّمها ويقودها الطلاب عادةً. وتجتمع قبل بدء الدوام وبعده."
     },
     {
       "text": "The school’s mission, its belief summary and the six marks it hopes to see in every graduate, in the school’s own words.",
@@ -3991,20 +3991,20 @@
       "t": "إحدى خدمات Christ Covenant Church (PCA)."
     },
     {
-      "text": "The church is “a congregation in the Presbyterian Church in America”. The school says it “is guided by the same doctrinal convictions”, found in the Westminster Confession of Faith and Catechisms.",
-      "of": "f5988533",
+      "text": "The church is a congregation in the Presbyterian Church in America. The school says it is guided by the same doctrinal convictions, found in the Westminster Confession of Faith and Catechisms.",
+      "of": "1cdf8ba3",
       "at": [
         "covenant-day:beliefs.note.text"
       ],
-      "t": "الكنيسة «جماعة في Presbyterian Church in America». وتقول المدرسة إنها «تسترشد بالقناعات العقائدية نفسها»، الواردة في Westminster Confession of Faith and Catechisms."
+      "t": "الكنيسة جماعة في Presbyterian Church in America. وتقول المدرسة إنها تسترشد بالقناعات العقائدية نفسها، الواردة في Westminster Confession of Faith and Catechisms."
     },
     {
-      "text": "The school also says “many—indeed, most—of our families come from other church traditions.”",
-      "of": "2fe2787a",
+      "text": "The school also says that many of its families, and in fact most, come from other church traditions.",
+      "of": "20ed089d",
       "at": [
         "covenant-day:beliefs.note.muted"
       ],
-      "t": "وتقول المدرسة أيضًا: «كثير من أسرنا، بل معظمها، يأتي من تقاليد كنسية أخرى»."
+      "t": "وتقول المدرسة أيضًا إن كثيرًا من أسرها، بل معظمها في الواقع، يأتي من تقاليد كنسية أخرى."
     },
     {
       "text": "“We believe the Bible is the written word of God, inspired by the Holy Spirit and without error in the original manuscripts. The Bible is the revelation of God’s truth and is infallible and authoritative in all matters of faith and practice.”",
@@ -4087,12 +4087,12 @@
       "t": "وليّ أمر مسيحي"
     },
     {
-      "text": "The school partners with families where “at least one parent is a Christ-follower and is actively involved in a local Christian church.”",
-      "of": "e678adc6",
+      "text": "The school partners with families where at least one parent is a Christ-follower and is actively involved in a local Christian church.",
+      "of": "44466fdb",
       "at": [
         "covenant-day:families.groups[0].rows[0].detail"
       ],
-      "t": "تتشارك المدرسة مع الأسر التي يكون فيها «أحد الوالدين على الأقل من أتباع المسيح ومنخرطًا بفاعلية في كنيسة مسيحية محلية»."
+      "t": "تتشارك المدرسة مع الأسر التي يكون فيها أحد الوالدين على الأقل من أتباع المسيح ومنخرطًا بفاعلية في كنيسة مسيحية محلية."
     },
     {
       "text": "Your Christian testimony",
@@ -4103,12 +4103,12 @@
       "t": "شهادتكم المسيحية"
     },
     {
-      "text": "At the parent interview, “parents will be asked to discuss their Christian testimony”.",
-      "of": "77708e03",
+      "text": "At the parent interview, parents will be asked to discuss their Christian testimony.",
+      "of": "9e65d60a",
       "at": [
         "covenant-day:families.groups[0].rows[1].detail"
       ],
-      "t": "في مقابلة أولياء الأمور، «سيُطلب من الوالدين الحديث عن شهادتهما المسيحية»."
+      "t": "في مقابلة أولياء الأمور، سيُطلب من الوالدين الحديث عن شهادتهما المسيحية."
     },
     {
       "text": "Pastor’s recommendation",
@@ -4120,12 +4120,12 @@
       "t": "توصية من راعي الكنيسة"
     },
     {
-      "text": "Required for grades JK–11. If you do not know your senior pastor, the form may come from “another pastor on staff, an elder, a deacon, or a ministry leader who knows your family well”.",
-      "of": "42ca6213",
+      "text": "Required for grades JK–11. If you do not know your senior pastor, the form may come from another pastor on staff, an elder, a deacon or a ministry leader who knows your family well.",
+      "of": "f1e46100",
       "at": [
         "covenant-day:families.groups[0].rows[2].detail"
       ],
-      "t": "مطلوبة للصفوف JK–11. إذا كنتم لا تعرفون الراعي الأول لكنيستكم، فيمكن أن يأتي النموذج من «راعٍ آخر من طاقم الكنيسة، أو شيخ، أو شمّاس، أو قائد خدمة يعرف أسرتكم جيدًا»."
+      "t": "مطلوبة للصفوف JK–11. إذا كنتم لا تعرفون الراعي الأول لكنيستكم، فيمكن أن يأتي النموذج من راعٍ آخر من طاقم الكنيسة، أو شيخ، أو شمّاس، أو قائد خدمة يعرف أسرتكم جيدًا."
     },
     {
       "text": "Church involvement",
@@ -4136,12 +4136,12 @@
       "t": "الانخراط في الكنيسة"
     },
     {
-      "text": "The admission criteria include “The family’s active involvement in a local church”.",
-      "of": "216d530b",
+      "text": "The admission criteria include the family’s active involvement in a local church.",
+      "of": "66d12d62",
       "at": [
         "covenant-day:families.groups[0].rows[3].detail"
       ],
-      "t": "تشمل معايير القبول «انخراط الأسرة الفاعل في كنيسة محلية»."
+      "t": "تشمل معايير القبول انخراط الأسرة الفاعل في كنيسة محلية."
     },
     {
       "text": "The student’s own faith",
@@ -4177,12 +4177,12 @@
       "t": "لا تذكر الصفحات العامة ما إذا كان يجب على أولياء الأمور التوقيع على ملخّص المعتقدات أو تأكيده."
     },
     {
-      "text": "High schoolers “must be enrolled in a Bible course each year”.",
-      "of": "e6604454",
+      "text": "High schoolers must be enrolled in a Bible course each year.",
+      "of": "c03db205",
       "at": [
         "covenant-day:families.groups[1].rows[0].detail"
       ],
-      "t": "طلاب المرحلة الثانوية «يجب أن يكونوا مسجّلين في مقرّر للكتاب المقدّس كل سنة»."
+      "t": "يجب على طلاب المرحلة الثانوية أن يكونوا مسجّلين في مقرّر للكتاب المقدّس كل سنة."
     },
     {
       "text": "Church-member discount",
@@ -4193,12 +4193,12 @@
       "t": "خصم لأعضاء الكنيسة"
     },
     {
-      "text": "“A $400 discount is available for each student in grades JK-12 whose parents are members of Christ Covenant Church.” The family “must affirm the church membership statement that is part of the online enrollment process.”",
-      "of": "4d089fa4",
+      "text": "A $400 discount is available for each student in grades JK-12 whose parents are members of Christ Covenant Church. The family must affirm the church membership statement that is part of online enrollment.",
+      "of": "e3385812",
       "at": [
         "covenant-day:families.groups[1].rows[1].detail"
       ],
-      "t": "«يتوفّر خصم قدره $400 لكل طالب في الصفوف JK-12 يكون والداه عضوين في Christ Covenant Church». ويجب على الأسرة «تأكيد بيان العضوية في الكنيسة، وهو جزء من عملية التسجيل الإلكتروني»."
+      "t": "يتوفّر خصم قدره $400 لكل طالب في الصفوف JK-12 يكون والداه عضوين في Christ Covenant Church. ويجب على الأسرة تأكيد بيان العضوية في الكنيسة، وهو جزء من التسجيل الإلكتروني."
     },
     {
       "text": "A family agreement",
@@ -4268,12 +4268,12 @@
       "t": "«كرسي بثلاث أرجل»."
     },
     {
-      "text": "The school wants “the church, family, and school to all be on the same page.”",
-      "of": "a3082e35",
+      "text": "The school wants the church, family and school to all be on the same page.",
+      "of": "f5784fa6",
       "at": [
         "covenant-day:families.note.text"
       ],
-      "t": "تريد المدرسة أن تكون «الكنيسة والأسرة والمدرسة كلها على الصفحة نفسها»."
+      "t": "تريد المدرسة أن تكون الكنيسة والأسرة والمدرسة كلها متوافقة في التوجّه."
     },
     {
       "text": "Service grows with age, from campus jobs in lower school to a high school team that builds homes from shipping containers. Mission trips have gone to Spain, Haiti, Belize and South Dakota.",
@@ -4308,12 +4308,12 @@
       "t": "Goodness Gorillas"
     },
     {
-      "text": "Fourth graders “serve at nearly twenty different sites”. It ends their Bible unit on the fruit of the Spirit.",
-      "of": "df4da813",
+      "text": "Fourth graders serve at nearly twenty different sites. It ends their Bible unit on the fruit of the Spirit.",
+      "of": "3ef3cda6",
       "at": [
         "covenant-day:service.entries[1].text"
       ],
-      "t": "طلاب الصف الرابع «يخدمون في نحو عشرين موقعًا مختلفًا». وبها تُختتم وحدتهم في الكتاب المقدّس عن ثمر الروح."
+      "t": "يخدم طلاب الصف الرابع في نحو عشرين موقعًا مختلفًا. وبها تُختتم وحدتهم في الكتاب المقدّس عن ثمر الروح."
     },
     {
       "text": "Missions Week",
@@ -4324,12 +4324,12 @@
       "t": "أسبوع الإرساليات"
     },
     {
-      "text": "Students “hear from missionaries and learn about cultures from around the world.”",
-      "of": "ac2a7081",
+      "text": "Students hear from missionaries and learn about cultures from around the world.",
+      "of": "fb65bb44",
       "at": [
         "covenant-day:service.entries[2].text"
       ],
-      "t": "الطلاب «يستمعون إلى المرسَلين ويتعرّفون إلى ثقافات من أنحاء العالم»."
+      "t": "يستمع الطلاب إلى المرسَلين ويتعرّفون إلى ثقافات من أنحاء العالم."
     },
     {
       "text": "It falls in February on the 2026–27 calendar.",
@@ -4364,12 +4364,12 @@
       "t": "ContainIt"
     },
     {
-      "text": "Students turn used shipping containers into homes for teens on Pine Ridge Reservation in South Dakota. “Their vision is to provide housing for more than 30 teens.”",
-      "of": "37d529fc",
+      "text": "Students turn used shipping containers into homes for teens on Pine Ridge Reservation in South Dakota. The team’s vision is to provide housing for more than 30 teens.",
+      "of": "2ac47db1",
       "at": [
         "covenant-day:service.entries[4].text"
       ],
-      "t": "يحوّل الطلاب حاويات شحن مستعملة إلى منازل للمراهقين في Pine Ridge Reservation في داكوتا الجنوبية. «رؤيتهم هي توفير السكن لأكثر من 30 مراهقًا»."
+      "t": "يحوّل الطلاب حاويات شحن مستعملة إلى منازل للمراهقين في Pine Ridge Reservation في داكوتا الجنوبية. ورؤية الفريق هي توفير السكن لأكثر من 30 مراهقًا."
     },
     {
       "text": "High school service",
@@ -4396,12 +4396,12 @@
       "t": "الرحلات الإرسالية"
     },
     {
-      "text": "Students “have been on school-sponsored mission trips to Spain, Haiti, Belize, and Pine Ridge Reservation in South Dakota.”",
-      "of": "d3f89323",
+      "text": "Students have been on school-sponsored mission trips to Spain, Haiti, Belize and Pine Ridge Reservation in South Dakota.",
+      "of": "f36db1a6",
       "at": [
         "covenant-day:service.entries[6].text"
       ],
-      "t": "الطلاب «شاركوا في رحلات إرسالية ترعاها المدرسة إلى إسبانيا وهايتي وبليز وPine Ridge Reservation في داكوتا الجنوبية»."
+      "t": "شارك الطلاب في رحلات إرسالية ترعاها المدرسة إلى إسبانيا وهايتي وبليز وPine Ridge Reservation في داكوتا الجنوبية."
     },
     {
       "text": "The school does not list trip years or a 2026–27 trip.",
@@ -4535,12 +4535,12 @@
       "t": "Moms in Prayer"
     },
     {
-      "text": "“Covenant Day School’s Moms in Prayer groups meet weekly during the school year.” Moms pray together for the school community.",
-      "of": "97779ab2",
+      "text": "Covenant Day School’s Moms in Prayer groups meet weekly during the school year. Moms pray together for the school community.",
+      "of": "0148f671",
       "at": [
         "covenant-day:parents.entries[0].text"
       ],
-      "t": "«تجتمع مجموعات Moms in Prayer في Covenant Day School أسبوعيًّا خلال العام الدراسي». وتصلّي الأمهات معًا من أجل مجتمع المدرسة."
+      "t": "تجتمع مجموعات Moms in Prayer في Covenant Day School أسبوعيًّا خلال العام الدراسي. وتصلّي الأمهات معًا من أجل مجتمع المدرسة."
     },
     {
       "text": "Dads Prayer Gathering",
@@ -4551,12 +4551,12 @@
       "t": "Dads Prayer Gathering"
     },
     {
-      "text": "“Every Friday, CDS dads gather at the tennis gazebo for a time of fellowship and prayer.”",
-      "of": "02cf8ea7",
+      "text": "Every Friday, CDS dads gather at the tennis gazebo for a time of fellowship and prayer.",
+      "of": "d3870d2a",
       "at": [
         "covenant-day:parents.entries[1].text"
       ],
-      "t": "«كل يوم جمعة، يجتمع آباء CDS عند مظلّة ملعب التنس لوقت من الشركة والصلاة»."
+      "t": "كل يوم جمعة، يجتمع آباء CDS عند مظلّة ملعب التنس لوقت من الشركة والصلاة."
     },
     {
       "text": "Grandparents Prayer Walk",
@@ -4688,12 +4688,12 @@
       "t": "27 نوفمبر 2026"
     },
     {
-      "text": "Carmel Christian School is “a ministry of Carmel Baptist Church”. Its statement of faith is the Baptist Faith and Message, with the church’s own position papers. Students take Bible in every grade, and chapel meets every week.",
-      "of": "e2d7e863",
+      "text": "Carmel Christian School is a ministry of Carmel Baptist Church. Its statement of faith is the Baptist Faith and Message, with the church’s own position papers. Students take Bible in every grade, and chapel meets every week.",
+      "of": "4c03f1a6",
       "at": [
         "carmel-christian:lead.strong"
       ],
-      "t": "مدرسة Carmel Christian School هي «إحدى خدمات Carmel Baptist Church». وبيان إيمانها هو Baptist Faith and Message، مع أوراق المواقف الخاصة بالكنيسة نفسها. يدرس الطلاب الكتاب المقدّس في كل صف، ويُعقد الاجتماع الروحي كل أسبوع."
+      "t": "مدرسة Carmel Christian School هي إحدى خدمات Carmel Baptist Church. وبيان إيمانها هو Baptist Faith and Message، مع أوراق المواقف الخاصة بالكنيسة نفسها. يدرس الطلاب الكتاب المقدّس في كل صف، ويُعقد الاجتماع الروحي كل أسبوع."
     },
     {
       "text": "Parents are interviewed about their faith. The school says “Carmel serves families who are Christ-followers.”",
@@ -4778,20 +4778,20 @@
       "t": "صباح أيام الأربعاء في SC Auditorium، في ثلاث مجموعات: الصفوف K–1 في الساعة 8:30، والصفان 2–3 في الساعة 9:05، والصفان 4–5 في الساعة 9:55."
     },
     {
-      "text": "Chapel has worship, teaching and “follow-up small group discussion”. The school says “Parents are always welcome to join us each week.”",
-      "of": "2b24dea0",
+      "text": "Chapel has worship, teaching and small group discussion afterward. The school says parents are always welcome to join each week.",
+      "of": "c27a5645",
       "at": [
         "carmel-christian:chapel.entries[0].muted"
       ],
-      "t": "يتضمّن الاجتماع الروحي العبادة والتعليم و«نقاشًا لاحقًا في مجموعات صغيرة». وتقول المدرسة: «أولياء الأمور مرحَّب بهم دائمًا للانضمام إلينا كل أسبوع»."
+      "t": "يتضمّن الاجتماع الروحي العبادة والتعليم، يليهما نقاش في مجموعات صغيرة. وتقول المدرسة إن أولياء الأمور مرحَّب بهم دائمًا للانضمام كل أسبوع."
     },
     {
-      "text": "Thursdays, 9:00–9:45 a.m., in the SC Auditorium. The school calls it “a time of worship and relevant, age-appropriate teaching from God’s Word.”",
-      "of": "9d959ba0",
+      "text": "Thursdays, 9:00–9:45 a.m., in the SC Auditorium. The school describes it as a time of worship, with teaching from God’s Word that is relevant and fits students’ ages.",
+      "of": "4d7fbfcb",
       "at": [
         "carmel-christian:chapel.entries[1].text"
       ],
-      "t": "أيام الخميس، 9:00–9:45 صباحًا، في SC Auditorium. وتصفه المدرسة بأنه «وقت للعبادة وللتعليم من كلمة الله، تعليمٍ وثيق الصلة ومناسب للعمر»."
+      "t": "أيام الخميس، 9:00–9:45 صباحًا، في SC Auditorium. وتصفه المدرسة بأنه وقت للعبادة، مع تعليم من كلمة الله وثيق الصلة بالطلاب ومناسب لأعمارهم."
     },
     {
       "text": "High school chapel",
@@ -4802,12 +4802,12 @@
       "t": "الاجتماع الروحي للمرحلة الثانوية"
     },
     {
-      "text": "Thursdays, 10:45–11:30 a.m., in the SC Auditorium. Students worship together and hear “the gospel of God’s grace”.",
-      "of": "54f5eb8d",
+      "text": "Thursdays, 10:45–11:30 a.m., in the SC Auditorium. Students worship together and hear the gospel of God’s grace.",
+      "of": "14326c50",
       "at": [
         "carmel-christian:chapel.entries[2].text"
       ],
-      "t": "أيام الخميس، 10:45–11:30 صباحًا، في SC Auditorium. يتعبّد الطلاب معًا ويستمعون إلى «إنجيل نعمة الله»."
+      "t": "أيام الخميس، 10:45–11:30 صباحًا، في SC Auditorium. يتعبّد الطلاب معًا ويستمعون إلى إنجيل نعمة الله."
     },
     {
       "text": "A student-led praise band leads the worship.",
@@ -4826,20 +4826,20 @@
       "t": "فرق التسبيح Ignite"
     },
     {
-      "text": "Worship band students “have opportunities to lead worship during school chapels”. The middle school Ignite Praise Band (grades 7–8, by audition) and the high school Ignite Band lead worship for their peers.",
-      "of": "039aef7b",
+      "text": "Worship band students have chances to lead worship during school chapels. The middle school Ignite Praise Band (grades 7–8, by audition) and the high school Ignite Band lead worship for their peers.",
+      "of": "270547e2",
       "at": [
         "carmel-christian:chapel.entries[3].text"
       ],
-      "t": "طلاب فرق العبادة «تُتاح لهم فرص لقيادة العبادة خلال الاجتماعات الروحية في المدرسة». ويقود Ignite Praise Band في المرحلة المتوسطة (الصفان 7–8، بتجربة أداء) وIgnite Band في المرحلة الثانوية العبادةَ لزملائهم."
+      "t": "تُتاح لطلاب فرق العبادة فرص لقيادة العبادة خلال الاجتماعات الروحية في المدرسة. ويقود Ignite Praise Band في المرحلة المتوسطة (الصفان 7–8، بتجربة أداء) وIgnite Band في المرحلة الثانوية العبادةَ لزملائهم."
     },
     {
-      "text": "Sixth graders can take Ignite the Sound, which teaches “the basics of worship music”.",
-      "of": "5ce3ccb7",
+      "text": "Sixth graders can take Ignite the Sound, which teaches the basics of worship music.",
+      "of": "87ebff8e",
       "at": [
         "carmel-christian:chapel.entries[3].muted"
       ],
-      "t": "يمكن لطلاب الصف السادس دراسة Ignite the Sound، الذي يعلّم «أساسيات موسيقى العبادة»."
+      "t": "يمكن لطلاب الصف السادس دراسة Ignite the Sound، الذي يعلّم أساسيات موسيقى العبادة."
     },
     {
       "text": "Special services",
@@ -4874,12 +4874,12 @@
       "t": "المتحدثون في الاجتماع الروحي."
     },
     {
-      "text": "Among the steps on its Biblical Unity page, the school lists: “Invited more ethnically diverse pastors and speakers to speak in chapels, classrooms, and other student settings.”",
-      "of": "ee696468",
+      "text": "As one of its steps toward biblical unity, the school says it has invited more ethnically diverse pastors and speakers to chapels, classrooms and other student settings.",
+      "of": "fb7fedad",
       "at": [
         "carmel-christian:chapel.note.text"
       ],
-      "t": "من بين الخطوات المذكورة في صفحة Biblical Unity، تذكر المدرسة: «دعونا رعاةً ومتحدثين أكثر تنوّعًا من الناحية العرقية للحديث في الاجتماعات الروحية والفصول الدراسية وغيرها من الأوساط الطلابية»."
+      "t": "تقول المدرسة إنها، ضمن خطواتها نحو الوحدة الكتابية، دعت رعاةً ومتحدثين أكثر تنوّعًا من الناحية العرقية إلى الاجتماعات الروحية والفصول الدراسية وغيرها من الأوساط الطلابية."
     },
     {
       "text": "Bible is taught in every grade, kindergarten through 12th grade. Here is what each grade studies, and the Bible credits a high schooler needs to graduate.",
@@ -4996,12 +4996,12 @@
       "t": "Seventh Grade Bible"
     },
     {
-      "text": "The life of Christ. The goal is for students “to develop a personal relationship with Jesus.”",
-      "of": "73382b2b",
+      "text": "The life of Christ. The goal is for students to develop a personal relationship with Jesus.",
+      "of": "22dabd6a",
       "at": [
         "carmel-christian:classes.groups[1].rows[1].detail"
       ],
-      "t": "حياة المسيح. والهدف أن يتمكّن الطلاب «من تنمية علاقة شخصية مع يسوع»."
+      "t": "حياة المسيح. والهدف أن ينمّي الطلاب علاقة شخصية مع يسوع."
     },
     {
       "text": "Eighth Grade Bible",
@@ -5053,12 +5053,12 @@
       "t": "Apologetics"
     },
     {
-      "text": "How to “explain and support the Christian faith with clarity and confidence.”",
-      "of": "721ffba5",
+      "text": "How to explain and support the Christian faith with clarity and confidence.",
+      "of": "f2935852",
       "at": [
         "carmel-christian:classes.groups[2].rows[1].detail"
       ],
-      "t": "كيفية «شرح الإيمان المسيحي ودعمه بوضوح وثقة»."
+      "t": "كيفية شرح الإيمان المسيحي ودعمه بوضوح وثقة."
     },
     {
       "text": "Introduction to Worldviews",
@@ -5142,12 +5142,12 @@
       "t": "Honors Christian Thought"
     },
     {
-      "text": "For students who want to go “above & beyond the scope of their core Bible class”. It does not replace it.",
-      "of": "b87ba0cd",
+      "text": "For students who want to go above and beyond their core Bible class. It does not replace that class.",
+      "of": "8824f51d",
       "at": [
         "carmel-christian:classes.groups[3].rows[2].detail"
       ],
-      "t": "للطلاب الذين يريدون الذهاب «أبعد من نطاق مادة الكتاب المقدّس الأساسية لديهم». ولا يحلّ هذا المقرّر محلّها."
+      "t": "للطلاب الذين يريدون الذهاب أبعد من مادة الكتاب المقدّس الأساسية لديهم. ولا يحلّ هذا المقرّر محلّ تلك المادة."
     },
     {
       "text": "World Missions: History, Culture, and Future Impact",
@@ -5166,12 +5166,12 @@
       "t": "تاريخ الإرساليات المسيحية وممارستها، مع أحاديث يقدّمها مرسَلون."
     },
     {
-      "text": "High schoolers “will be required to take a Bible Course each year they are enrolled.” Biblical Studies is 4 of the 27 credits needed to graduate.",
-      "of": "6a1021dc",
+      "text": "High schoolers must take a Bible course each year they are enrolled. Biblical Studies is 4 of the 27 credits needed to graduate.",
+      "of": "7403ffed",
       "at": [
         "carmel-christian:classes.note.text"
       ],
-      "t": "طلاب المرحلة الثانوية «سيُطلب منهم دراسة مقرّر في الكتاب المقدّس عن كل سنة يكونون مسجّلين فيها». وتشكّل الدراسات الكتابية 4 أرصدة من أصل الـ27 رصيدًا اللازمة للتخرّج."
+      "t": "يجب على طلاب المرحلة الثانوية دراسة مقرّر في الكتاب المقدّس عن كل سنة يكونون مسجّلين فيها. وتشكّل الدراسات الكتابية 4 أرصدة من أصل الـ27 رصيدًا اللازمة للتخرّج."
     },
     {
       "text": "The school does not print a credit for each course.",
@@ -5190,20 +5190,20 @@
       "t": "تبدأ المرحلتان المتوسطة والثانوية العام بخلوة خريفية في Windy Gap، وهو مخيّم تابع لـYoung Life في جبال ولاية كارولاينا الشمالية. ويُتوقَّع من كل طالب أن يشارك."
     },
     {
-      "text": "A retreat that “focuses on a spiritual theme featuring teaching, discussion times and team-building activities.”",
-      "of": "81080bab",
+      "text": "A retreat built on a spiritual theme, with teaching, discussion times and team-building activities.",
+      "of": "af8ec798",
       "at": [
         "carmel-christian:retreats.cells[0].text"
       ],
-      "t": "خلوة «تركّز على موضوع روحي، وتتضمّن تعليمًا وأوقاتًا للنقاش وأنشطة لبناء روح الفريق»."
+      "t": "خلوة مبنية على موضوع روحي، تتضمّن تعليمًا وأوقاتًا للنقاش وأنشطة لبناء روح الفريق."
     },
     {
-      "text": "Students start the school year together “in the mountains of North Carolina”, with worship and small groups by grade. They “develop and grow their relationship with Christ.”",
-      "of": "a6c0baec",
+      "text": "Students start the school year together in the mountains of North Carolina, with worship and small groups by grade. The school says it is a time for them to grow in their relationship with Christ.",
+      "of": "6430af43",
       "at": [
         "carmel-christian:retreats.cells[1].text"
       ],
-      "t": "يبدأ الطلاب العام الدراسي معًا «في جبال ولاية كارولاينا الشمالية»، مع العبادة ومجموعات صغيرة حسب الصف. وهم «ينمّون علاقتهم بالمسيح ويطوّرونها»."
+      "t": "يبدأ الطلاب العام الدراسي معًا في جبال ولاية كارولاينا الشمالية، مع العبادة ومجموعات صغيرة حسب الصف. وتقول المدرسة إنه وقت لينموا في علاقتهم بالمسيح."
     },
     {
       "text": "Elementary and middle school: Connexion Week",
@@ -5214,12 +5214,12 @@
       "t": "المرحلتان الابتدائية والمتوسطة: Connexion Week"
     },
     {
-      "text": "“This is a spiritual emphasis week that serves as a catalyst for spiritual growth early in the second semester.”",
-      "of": "506d6fd5",
+      "text": "A week early in the second semester with a spiritual focus. The school says it helps students grow in their faith.",
+      "of": "84385bb9",
       "at": [
         "carmel-christian:retreats.cells[2].text"
       ],
-      "t": "«هذا أسبوع للتركيز الروحي، وهو حافز للنموّ الروحي في بداية الفصل الدراسي الثاني»."
+      "t": "أسبوع ذو تركيز روحي في بداية الفصل الدراسي الثاني. وتقول المدرسة إنه يساعد الطلاب على النموّ في إيمانهم."
     },
     {
       "text": "Expected of every student.",
@@ -5262,12 +5262,12 @@
       "t": "House"
     },
     {
-      "text": "Students meet “in small groups by same gender and grade level once a week to begin their Chapel Day”.",
-      "of": "fd0c060e",
+      "text": "Once a week, students begin their Chapel Day in small groups by grade level, with boys and girls meeting separately.",
+      "of": "3e0b7f15",
       "at": [
         "carmel-christian:groups.entries[0].text"
       ],
-      "t": "يجتمع الطلاب «في مجموعات صغيرة حسب الجنس والصف مرة في الأسبوع ليبدؤوا يوم الاجتماع الروحي»."
+      "t": "مرة في الأسبوع، يبدأ الطلاب يوم الاجتماع الروحي في مجموعات صغيرة حسب الصف، ويجتمع البنون والبنات كلٌّ على حدة."
     },
     {
       "text": "Crew",
@@ -5310,12 +5310,12 @@
       "t": "فرق الصلاة والمجموعات التي يقودها الطلاب"
     },
     {
-      "text": "Students meet “with prayer teams to pray for each other and the school”. They also study God’s Word in student-led groups planned by the Christian Leadership Crew.",
-      "of": "4c8b6982",
+      "text": "Students meet in prayer teams to pray for each other and the school. They also study God’s Word in student-led groups planned by the Christian Leadership Crew.",
+      "of": "f0249dec",
       "at": [
         "carmel-christian:groups.entries[3].text"
       ],
-      "t": "يجتمع الطلاب «مع فرق صلاة ليصلّوا بعضهم لأجل بعض ولأجل المدرسة». كما يدرسون كلمة الله في مجموعات يقودها الطلاب ويخطّط لها Christian Leadership Crew."
+      "t": "يجتمع الطلاب في فرق صلاة ليصلّوا بعضهم لأجل بعض ولأجل المدرسة. كما يدرسون كلمة الله في مجموعات يقودها الطلاب ويخطّط لها Christian Leadership Crew."
     },
     {
       "text": "ABLE",
@@ -5630,12 +5630,12 @@
       "t": "الخدمة في المجلس"
     },
     {
-      "text": "“Parents who are members of Carmel Baptist Church may be invited to serve on the School Board.” The 2026–27 board includes an Elder Liaison.",
-      "of": "189420dc",
+      "text": "Parents who are members of Carmel Baptist Church may be invited to serve on the School Board. The 2026–27 board includes an Elder Liaison.",
+      "of": "f3895881",
       "at": [
         "carmel-christian:church.rows[1].detail"
       ],
-      "t": "«يمكن دعوة أولياء الأمور الأعضاء في Carmel Baptist Church إلى الخدمة في مجلس المدرسة». ويضمّ مجلس 2026–27 ممثّلًا عن الشيوخ (Elder Liaison)."
+      "t": "يمكن دعوة أولياء الأمور الأعضاء في Carmel Baptist Church إلى الخدمة في مجلس المدرسة. ويضمّ مجلس 2026–27 ممثّلًا عن الشيوخ (Elder Liaison)."
     },
     {
       "text": "The school’s foundation",
@@ -5646,12 +5646,12 @@
       "t": "مؤسّسة المدرسة"
     },
     {
-      "text": "Gifts to the school go through the Carmel Educational Foundation (CEF). “The CEF is governed by a 7-person Committee appointed by Carmel Baptist Church and is separate from the CCS School Board.”",
-      "of": "255447ce",
+      "text": "Gifts to the school go through the Carmel Educational Foundation (CEF). Carmel Baptist Church appoints the 7-person committee that governs the CEF, which is separate from the CCS School Board.",
+      "of": "fea9b978",
       "at": [
         "carmel-christian:church.rows[2].detail"
       ],
-      "t": "تمرّ التبرّعات المقدَّمة إلى المدرسة عبر Carmel Educational Foundation (CEF). «تدير CEF لجنةٌ من 7 أشخاص تعيّنها Carmel Baptist Church، وهي منفصلة عن مجلس مدرسة CCS»."
+      "t": "تمرّ التبرّعات المقدَّمة إلى المدرسة عبر Carmel Educational Foundation (CEF). وتعيّن Carmel Baptist Church اللجنة المكوّنة من 7 أشخاص التي تدير CEF، وهي منفصلة عن مجلس مدرسة CCS."
     },
     {
       "text": "Tuition",
@@ -5678,12 +5678,12 @@
       "t": "حرم مشترك"
     },
     {
-      "text": "After-school check-in is in the Worship Center, “subject to change based on school/church events”. Parents “park and walk through the Main Church Entrance”. The 2026–27 calendar puts all-school chapel, Baccalaureate and graduation in the Worship Center.",
-      "of": "763bfebf",
+      "text": "After-school check-in is in the Worship Center, though school or church events can change that. Parents park and walk in through the Main Church Entrance. The 2026–27 calendar puts all-school chapel, Baccalaureate and graduation in the Worship Center.",
+      "of": "a3bcd957",
       "at": [
         "carmel-christian:church.rows[4].detail"
       ],
-      "t": "يكون تسجيل الحضور لبرنامج ما بعد الدوام في Worship Center، «وهو قابل للتغيير بحسب فعاليات المدرسة/الكنيسة». ويقوم أولياء الأمور «بركن السيارة والدخول سيرًا عبر المدخل الرئيسي للكنيسة». ويضع تقويم 2026–27 الاجتماع الروحي للمدرسة كلها وخدمة Baccalaureate وحفل التخرّج في Worship Center."
+      "t": "يكون تسجيل الحضور لبرنامج ما بعد الدوام في Worship Center، لكن فعاليات المدرسة أو الكنيسة قد تغيّر ذلك. ويركن أولياء الأمور سياراتهم ويدخلون سيرًا عبر المدخل الرئيسي للكنيسة. ويضع تقويم 2026–27 الاجتماع الروحي للمدرسة كلها وخدمة Baccalaureate وحفل التخرّج في Worship Center."
     },
     {
       "text": "Church events",
@@ -5782,12 +5782,12 @@
       "t": "يُجري طلاب الصفوف 6–12 مقابلة قصيرة مع مدير/ة المرحلة. ولا تذكر الصفحات العامة ما إذا كان يجب على الطالب أن يُعلن إيمانه."
     },
     {
-      "text": "High schoolers “will be required to take a Bible Course each year they are enrolled.”",
-      "of": "88c1307d",
+      "text": "High schoolers must take a Bible course each year they are enrolled.",
+      "of": "0f18f1a0",
       "at": [
         "carmel-christian:families.groups[1].rows[0].detail"
       ],
-      "t": "طلاب المرحلة الثانوية «سيُطلب منهم دراسة مقرّر في الكتاب المقدّس عن كل سنة يكونون مسجّلين فيها»."
+      "t": "يجب على طلاب المرحلة الثانوية دراسة مقرّر في الكتاب المقدّس عن كل سنة يكونون مسجّلين فيها."
     },
     {
       "text": "Windy Gap",
@@ -5814,12 +5814,12 @@
       "t": "الخدمة والإرساليات"
     },
     {
-      "text": "To graduate, high schoolers complete “20 service hours (per year that you attend CCS)”, Impact Week each year, and a mission trip.",
-      "of": "3e791d5a",
+      "text": "To graduate, high schoolers complete 20 service hours for each year they attend, Impact Week each year, and a mission trip.",
+      "of": "7b0c2d8a",
       "at": [
         "carmel-christian:families.groups[1].rows[2].detail"
       ],
-      "t": "للتخرّج، يُتمّ طلاب المرحلة الثانوية «20 ساعة خدمة (عن كل سنة تحضرها في CCS)»، وImpact Week كل سنة، ورحلة إرسالية."
+      "t": "للتخرّج، يُتمّ طلاب المرحلة الثانوية 20 ساعة خدمة عن كل سنة يدرسون فيها بالمدرسة، وImpact Week كل سنة، ورحلة إرسالية."
     },
     {
       "text": "Church membership",
@@ -5894,12 +5894,12 @@
       "t": "مشاريع إرسالية للصفوف"
     },
     {
-      "text": "“Each class participates in a mission project during the school year.” Projects include making cards, collecting donations and partnering with local schools.",
-      "of": "3e91c69a",
+      "text": "Each class takes part in a mission project during the school year. Projects include making cards, collecting donations and partnering with local schools.",
+      "of": "e0594b5f",
       "at": [
         "carmel-christian:service.entries[0].text"
       ],
-      "t": "«يشارك كل صف في مشروع إرسالي خلال العام الدراسي». ومن المشاريع صنع البطاقات، وجمع التبرّعات، والشراكة مع مدارس محلية."
+      "t": "يشارك كل صف في مشروع إرسالي خلال العام الدراسي. ومن المشاريع صنع البطاقات، وجمع التبرّعات، والشراكة مع مدارس محلية."
     },
     {
       "text": "Middle school service",
@@ -5950,12 +5950,12 @@
       "t": "The Timothy Project"
     },
     {
-      "text": "High schoolers mentor children in the after-school program one hour a week, Monday to Friday, 3:30–4:30 p.m. Its goal is “to encourage and train high school students to impact the next generation for Christ.”",
-      "of": "b4745c0c",
+      "text": "High schoolers mentor children in the after-school program for one hour a week. The program meets Monday to Friday, 3:30–4:30 p.m., and its goal is to encourage and train high school students to make a difference for Christ in the next generation.",
+      "of": "9b12bfe1",
       "at": [
         "carmel-christian:service.entries[3].text"
       ],
-      "t": "يرشد طلاب المرحلة الثانوية أطفالًا في برنامج ما بعد الدوام ساعة واحدة في الأسبوع، من الاثنين إلى الجمعة، 3:30–4:30 بعد الظهر. وهدفه «تشجيع طلاب المرحلة الثانوية وتدريبهم ليؤثّروا في الجيل القادم من أجل المسيح»."
+      "t": "يرشد طلاب المرحلة الثانوية أطفالًا في برنامج ما بعد الدوام ساعة واحدة في الأسبوع. ويجتمع البرنامج من الاثنين إلى الجمعة، 3:30–4:30 بعد الظهر، وهدفه تشجيع طلاب المرحلة الثانوية وتدريبهم على إحداث أثر للمسيح في الجيل القادم."
     },
     {
       "text": "Applications for 2026–27 are closed.",
@@ -5974,12 +5974,12 @@
       "t": "20 ساعة في السنة."
     },
     {
-      "text": "High schoolers log their hours on a Service Hours Form for the Guidance Office. The form says mission trips “typically fulfill the annual requirement”.",
-      "of": "bce14542",
+      "text": "High schoolers log their hours on a Service Hours Form for the Guidance Office. Mission trips typically meet the yearly requirement.",
+      "of": "7d6d54be",
       "at": [
         "carmel-christian:service.note.text"
       ],
-      "t": "يسجّل طلاب المرحلة الثانوية ساعاتهم في Service Hours Form (نموذج ساعات الخدمة) ويقدّمونه إلى مكتب الإرشاد. ويذكر النموذج أن الرحلات الإرسالية «تستوفي عادةً المتطلّب السنوي»."
+      "t": "يسجّل طلاب المرحلة الثانوية ساعاتهم في Service Hours Form (نموذج ساعات الخدمة) ويقدّمونه إلى مكتب الإرشاد. وتستوفي الرحلات الإرسالية عادةً المتطلّب السنوي."
     },
     {
       "text": "The people who lead spiritual life at Carmel Christian. The school directory gives a contact form for each, not an email address.",
@@ -6066,12 +6066,12 @@
       "t": "CCS Prayer Ministry"
     },
     {
-      "text": "“Parents gather monthly to pray for our students, families, faculty, staff & school.” Grandparents are welcome too.",
-      "of": "2aeb700e",
+      "text": "Parents gather monthly to pray for students, families, faculty, staff and the school. Grandparents are welcome too.",
+      "of": "6cce5b1d",
       "at": [
         "carmel-christian:parents.entries[0].text"
       ],
-      "t": "«يجتمع أولياء الأمور شهريًّا للصلاة من أجل طلابنا وأسرنا وهيئة التدريس والموظفين والمدرسة». والأجداد مرحَّب بهم أيضًا."
+      "t": "يجتمع أولياء الأمور شهريًّا للصلاة من أجل الطلاب والأسر وهيئة التدريس والموظفين والمدرسة. والأجداد مرحَّب بهم أيضًا."
     },
     {
       "text": "The 2026–27 calendar lists its meetings on Friday mornings at 8:30 in the Carmel Room.",
@@ -6170,12 +6170,12 @@
       "t": "Parent University"
     },
     {
-      "text": "The school lists Parent University: “Resources for parents to grow spiritually and to enhance parenting skills”.",
-      "of": "11c75e6b",
+      "text": "The school also has Parent University, with resources to help parents grow spiritually and build their parenting skills.",
+      "of": "f5313349",
       "at": [
         "carmel-christian:parents.entries[6].text"
       ],
-      "t": "تذكر المدرسة Parent University: «موارد لأولياء الأمور لينموا روحيًّا وليعزّزوا مهارات التربية»."
+      "t": "لدى المدرسة أيضًا Parent University، وفيها موارد تساعد أولياء الأمور على النموّ الروحي وبناء مهاراتهم في التربية."
     },
     {
       "text": "It does not publish what is offered.",
@@ -6298,12 +6298,12 @@
       "t": "28 نوفمبر 2026"
     },
     {
-      "text": "Hickory Grove Christian School is “a ministry of Hickory Grove Baptist Church”. The church started it in 1995. Students take Bible as a core class every year, and the church’s pastors teach in chapel.",
-      "of": "4b2d51ae",
+      "text": "Hickory Grove Christian School is a ministry of Hickory Grove Baptist Church. The church started it in 1995. Students take Bible as a core class every year, and the church’s pastors teach in chapel.",
+      "of": "2533002b",
       "at": [
         "hickory-grove-christian:lead.strong"
       ],
-      "t": "مدرسة Hickory Grove Christian School هي «إحدى خدمات Hickory Grove Baptist Church». وقد أسّستها الكنيسة في عام 1995. يدرس الطلاب الكتاب المقدّس مادةً أساسية كل سنة، ويعلّم رعاة الكنيسة في الاجتماع الروحي."
+      "t": "مدرسة Hickory Grove Christian School هي إحدى خدمات Hickory Grove Baptist Church. وقد أسّستها الكنيسة في عام 1995. يدرس الطلاب الكتاب المقدّس مادةً أساسية كل سنة، ويعلّم رعاة الكنيسة في الاجتماع الروحي."
     },
     {
       "text": "The school says: “Christian faith is the basis for everything we do at Hickory Grove Christian School.”",
@@ -6338,12 +6338,12 @@
       "t": "سنة من دراسة الكتاب المقدّس مادةً أساسية"
     },
     {
-      "text": "“from kindergarten through 12th grade”",
-      "of": "d492bfb3",
+      "text": "from kindergarten through 12th grade",
+      "of": "637e6182",
       "at": [
         "hickory-grove-christian:stats[1].note"
       ],
-      "t": "«من Kindergarten حتى الصف 12»"
+      "t": "من Kindergarten حتى الصف 12"
     },
     {
       "text": "one Bible course each year of high school, of 27 credits in all",
@@ -6378,12 +6378,12 @@
       "t": "يُعقد الاجتماع الروحي عشر مرات في السنة، غالبًا صباح يوم الخميس. يتعبّد طلاب المرحلة الابتدائية أولًا، ثم طلاب المرحلتين المتوسطة والثانوية. ويعلّم فيه رعاة من Hickory Grove Baptist Church، ويساعد الطلاب في قيادة الترانيم."
     },
     {
-      "text": "At 8:00 AM on chapel mornings. The 2026–27 series “follows men and women of the Bible who took a stand for God.”",
-      "of": "cdc1a198",
+      "text": "At 8:00 AM on chapel mornings. The 2026–27 series follows men and women of the Bible who took a stand for God.",
+      "of": "f6c3f7ab",
       "at": [
         "hickory-grove-christian:chapel.entries[0].text"
       ],
-      "t": "في الساعة 8:00 صباحًا في أيام الاجتماع الروحي. سلسلة 2026–27 «تتتبّع رجالًا ونساءً من الكتاب المقدّس وقفوا وقفة ثابتة من أجل الله»."
+      "t": "في الساعة 8:00 صباحًا في أيام الاجتماع الروحي. تتتبّع سلسلة 2026–27 رجالًا ونساءً من الكتاب المقدّس وقفوا وقفة ثابتة من أجل الله."
     },
     {
       "text": "Speakers in fall 2026 included the church’s Family Discipleship Pastors.",
@@ -6442,12 +6442,12 @@
       "t": "التأمّلات الروحية في المرحلة الثانوية"
     },
     {
-      "text": "Every Wednesday, high schoolers hear a devotion on one of “thirty-four witnesses who stood firm for Christ across twenty centuries.” A teacher or pastor tells each story.",
-      "of": "0d1d343a",
+      "text": "Every Wednesday, high schoolers hear a devotion on one of thirty-four witnesses who stood firm for Christ across twenty centuries. A teacher or pastor tells each story.",
+      "of": "63e2a603",
       "at": [
         "hickory-grove-christian:chapel.entries[3].text"
       ],
-      "t": "كل أربعاء، يستمع طلاب المرحلة الثانوية إلى تأمّل روحي عن واحد من «أربعة وثلاثين شاهدًا ثبتوا من أجل المسيح عبر عشرين قرنًا». ويروي معلّم أو راعٍ كل قصة."
+      "t": "كل أربعاء، يستمع طلاب المرحلة الثانوية إلى تأمّل روحي عن واحد من أربعة وثلاثين شاهدًا ثبتوا من أجل المسيح عبر عشرين قرنًا. ويروي معلّم أو راعٍ كل قصة."
     },
     {
       "text": "Middle school devotions",
@@ -6474,12 +6474,12 @@
       "t": "Chapel Band"
     },
     {
-      "text": "High school students “audition, rehearse and help our worship pastors lead student-led chapel.”",
-      "of": "581f599a",
+      "text": "High school students audition, rehearse and help the worship pastors lead student-led chapel.",
+      "of": "d457ad5e",
       "at": [
         "hickory-grove-christian:chapel.entries[5].text"
       ],
-      "t": "طلاب المرحلة الثانوية «يخضعون لتجربة أداء، ويتدرّبون، ويساعدون رعاة العبادة لدينا في قيادة الاجتماع الروحي الذي يقوده الطلاب»."
+      "t": "يخضع طلاب المرحلة الثانوية لتجربة أداء، ويتدرّبون، ويساعدون رعاة العبادة في قيادة الاجتماع الروحي الذي يقوده الطلاب."
     },
     {
       "text": "Praise Team",
@@ -6490,12 +6490,12 @@
       "t": "Praise Team"
     },
     {
-      "text": "A middle school course “designed for students who desire to use their musical talents to lead others in worship.”",
-      "of": "6c6a0331",
+      "text": "A middle school course for students who want to use their musical talents to lead others in worship.",
+      "of": "dff872d5",
       "at": [
         "hickory-grove-christian:chapel.entries[6].text"
       ],
-      "t": "مقرّر في المرحلة المتوسطة «مصمَّم للطلاب الذين يرغبون في استخدام مواهبهم الموسيقية لقيادة الآخرين في العبادة»."
+      "t": "مقرّر في المرحلة المتوسطة للطلاب الذين يريدون استخدام مواهبهم الموسيقية لقيادة الآخرين في العبادة."
     },
     {
       "text": "Families can watch or visit.",
@@ -6506,12 +6506,12 @@
       "t": "يمكن للأسر المشاهدة أو الحضور."
     },
     {
-      "text": "“Every chapel is streamed live and saved to our archive.” Visitors 18 and older can register ahead.",
-      "of": "ed0a2feb",
+      "text": "Every chapel is streamed live and saved to the school’s archive. Visitors 18 and older can register ahead.",
+      "of": "04b70c13",
       "at": [
         "hickory-grove-christian:chapel.note.text"
       ],
-      "t": "«يُبثّ كل اجتماع روحي مباشرةً ويُحفَظ في أرشيفنا». ويمكن للزوار في سن 18 فما فوق التسجيل مسبقًا."
+      "t": "يُبثّ كل اجتماع روحي مباشرةً ويُحفَظ في أرشيف المدرسة. ويمكن للزوار في سن 18 فما فوق التسجيل مسبقًا."
     },
     {
       "text": "Chapel dates and times follow the school’s 2026–27 calendar and its chapel sign-up form.",
@@ -6530,20 +6530,20 @@
       "t": "الكتاب المقدّس مادة أساسية مطلوبة كل سنة. إليك ما يدرسه كل صف، والأرصدة الأربعة في الكتاب المقدّس التي يحتاجها طالب المرحلة الثانوية للتخرّج."
     },
     {
-      "text": "“Bible classes are mandatory at the elementary, middle, and high school levels”.",
-      "of": "03c8622c",
+      "text": "Bible classes are mandatory in elementary, middle and high school.",
+      "of": "6ddb16ef",
       "at": [
         "hickory-grove-christian:classes.intro.text"
       ],
-      "t": "«مواد الكتاب المقدّس إلزامية في المراحل الابتدائية والمتوسطة والثانوية»."
+      "t": "مواد الكتاب المقدّس إلزامية في المراحل الابتدائية والمتوسطة والثانوية."
     },
     {
-      "text": "Elementary students “memorize about one Bible verse each week.”",
-      "of": "7d00f8bb",
+      "text": "Elementary students memorize about one Bible verse each week.",
+      "of": "39e97fc6",
       "at": [
         "hickory-grove-christian:classes.intro.muted"
       ],
-      "t": "طلاب المرحلة الابتدائية «يحفظون نحو آية واحدة من الكتاب المقدّس كل أسبوع»."
+      "t": "يحفظ طلاب المرحلة الابتدائية نحو آية واحدة من الكتاب المقدّس كل أسبوع."
     },
     {
       "text": "Kindergarten–Grade 5",
@@ -6554,12 +6554,12 @@
       "t": "من Kindergarten حتى الصف 5"
     },
     {
-      "text": "Building on the Rock, “a biblical worldview and Bible survey curriculum.” “Each day begins with Scripture, a teacher devotional and prayer”.",
-      "of": "0008928c",
+      "text": "Building on the Rock, a biblical worldview and Bible survey curriculum. Each day begins with Scripture, a teacher devotional and prayer.",
+      "of": "5b01da88",
       "at": [
         "hickory-grove-christian:classes.groups[0].rows[0].detail"
       ],
-      "t": "Building on the Rock (البناء على الصخر)، وهو «منهج في النظرة الكتابية إلى العالم ونظرة عامة على الكتاب المقدّس». «يبدأ كل يوم بالكتاب المقدّس، وتأمّل روحي يقدّمه المعلّم، وصلاة»."
+      "t": "منهج Building on the Rock (البناء على الصخر)، وهو منهج في النظرة الكتابية إلى العالم ونظرة عامة على الكتاب المقدّس. يبدأ كل يوم بالكتاب المقدّس، وتأمّل روحي يقدّمه المعلّم، وصلاة."
     },
     {
       "text": "Kingdom Builders",
@@ -6570,12 +6570,12 @@
       "t": "Kingdom Builders"
     },
     {
-      "text": "A special class with “Biblically based lessons about things like communication, conflict resolution, problem solving, and sportsmanship”.",
-      "of": "34246ae1",
+      "text": "A special class with biblically based lessons about things like communication, conflict resolution, problem solving and sportsmanship.",
+      "of": "4ed2236a",
       "at": [
         "hickory-grove-christian:classes.groups[0].rows[1].detail"
       ],
-      "t": "حصة خاصة فيها «دروس مبنية على الكتاب المقدّس عن أمور مثل التواصل، وحلّ النزاعات، وحلّ المشكلات، والروح الرياضية»."
+      "t": "حصة خاصة فيها دروس مبنية على الكتاب المقدّس عن أمور مثل التواصل، وحلّ النزاعات، وحلّ المشكلات، والروح الرياضية."
     },
     {
       "text": "a Bible class every year",
@@ -6626,12 +6626,12 @@
       "t": "Light Bearers"
     },
     {
-      "text": "Helps students “understand how they can live out their Christian worldview in a post-Christian culture.” From Summit Ministries.",
-      "of": "56bce3dc",
+      "text": "Helps students understand how they can live out their Christian worldview in a post-Christian culture. From Summit Ministries.",
+      "of": "e5704583",
       "at": [
         "hickory-grove-christian:classes.groups[1].rows[2].detail"
       ],
-      "t": "يساعد الطلاب على «فهم كيف يمكنهم أن يعيشوا نظرتهم المسيحية إلى العالم في ثقافة ما بعد مسيحية». من Summit Ministries."
+      "t": "يساعد الطلاب على فهم كيف يمكنهم أن يعيشوا نظرتهم المسيحية إلى العالم في ثقافة ما بعد مسيحية. من Summit Ministries."
     },
     {
       "text": "Faith and leadership electives",
@@ -6650,12 +6650,12 @@
       "t": "من المقرّرات Becoming a Young Man of God وBecoming a Young Woman of God (الصفان 7–8)، وStudent on Mission، وChristian Leadership لطلاب مختارين من الصف 8."
     },
     {
-      "text": "College prep or honors. Students “survey the entire Bible through broad themes”.",
-      "of": "f8d1174b",
+      "text": "College prep or honors. Students survey the entire Bible through broad themes.",
+      "of": "99870f58",
       "at": [
         "hickory-grove-christian:classes.groups[2].rows[0].detail"
       ],
-      "t": "بمستوى الإعداد للجامعة أو Honors. يقوم الطلاب «بنظرة عامة على الكتاب المقدّس كله من خلال موضوعات كبرى»."
+      "t": "بمستوى الإعداد للجامعة أو Honors. يأخذ الطلاب نظرة عامة على الكتاب المقدّس كله من خلال موضوعات كبرى."
     },
     {
       "text": "College prep or honors. The books of the New Testament, its world and the life of Christ.",
@@ -6674,12 +6674,12 @@
       "t": "Christian Apologetics"
     },
     {
-      "text": "College prep or honors. Students learn “the logical, philosophical, historical, and scientific evidences for the Christian faith.” Honors Introduction to Philosophy is the other choice.",
-      "of": "13dd27c3",
+      "text": "College prep or honors. The school says students learn the logical, philosophical, historical and scientific evidences for the Christian faith. Honors Introduction to Philosophy is the other choice.",
+      "of": "f27bfd23",
       "at": [
         "hickory-grove-christian:classes.groups[2].rows[2].detail"
       ],
-      "t": "بمستوى الإعداد للجامعة أو Honors. يتعلّم الطلاب «الأدلة المنطقية والفلسفية والتاريخية والعلمية على الإيمان المسيحي». والخيار الآخر هو Honors Introduction to Philosophy."
+      "t": "بمستوى الإعداد للجامعة أو Honors. تقول المدرسة إن الطلاب يتعلّمون الأدلة المنطقية والفلسفية والتاريخية والعلمية على الإيمان المسيحي. والخيار الآخر هو Honors Introduction to Philosophy."
     },
     {
       "text": "Systematic Theology",
@@ -6690,12 +6690,12 @@
       "t": "Systematic Theology"
     },
     {
-      "text": "College prep or honors. Students “solidify their understanding of doctrines essential to the orthodox Christian faith.” Honors Introduction to Ethics is the other choice.",
-      "of": "e795a1ff",
+      "text": "College prep or honors. Students solidify their understanding of doctrines essential to the orthodox Christian faith. Honors Introduction to Ethics is the other choice.",
+      "of": "b6fdf9ec",
       "at": [
         "hickory-grove-christian:classes.groups[2].rows[3].detail"
       ],
-      "t": "بمستوى الإعداد للجامعة أو Honors. يعمل الطلاب على «ترسيخ فهمهم للعقائد الجوهرية في الإيمان المسيحي القويم». والخيار الآخر هو Honors Introduction to Ethics."
+      "t": "بمستوى الإعداد للجامعة أو Honors. يرسّخ الطلاب فهمهم للعقائد الجوهرية في الإيمان المسيحي القويم. والخيار الآخر هو Honors Introduction to Ethics."
     },
     {
       "text": "Introduction to Bible",
@@ -6706,12 +6706,12 @@
       "t": "Introduction to Bible"
     },
     {
-      "text": "A course “recommended for students who have never attended a Christian school or are new to HGCS.” Enrollment is by the school’s recommendation.",
-      "of": "5fc47c09",
+      "text": "A course recommended for students who have never attended a Christian school or are new to HGCS. Enrollment is by the school’s recommendation.",
+      "of": "d3bf3026",
       "at": [
         "hickory-grove-christian:classes.groups[2].rows[4].detail"
       ],
-      "t": "مقرّر «يُوصى به للطلاب الذين لم يلتحقوا قط بمدرسة مسيحية أو الجدد في HGCS». ويكون التسجيل فيه بتوصية من المدرسة."
+      "t": "مقرّر يُوصى به للطلاب الذين لم يلتحقوا قط بمدرسة مسيحية أو الجدد في HGCS. ويكون التسجيل فيه بتوصية من المدرسة."
     },
     {
       "text": "Honors and college credit.",
@@ -6722,12 +6722,12 @@
       "t": "مستوى Honors وأرصدة جامعية."
     },
     {
-      "text": "Five honors Bible courses are dual enrollment courses through Judson College, “the undergraduate college program of Southeastern Baptist Theological Seminary (SEBTS).”",
-      "of": "aa231f5b",
+      "text": "Five honors Bible courses are dual enrollment courses through Judson College, the undergraduate college program of Southeastern Baptist Theological Seminary (SEBTS).",
+      "of": "584b2a42",
       "at": [
         "hickory-grove-christian:classes.note.text"
       ],
-      "t": "خمسة مقرّرات في الكتاب المقدّس بمستوى Honors هي مقرّرات تسجيل مزدوج عن طريق Judson College، وهي «برنامج المرحلة الجامعية الأولى في Southeastern Baptist Theological Seminary (SEBTS)»."
+      "t": "خمسة مقرّرات في الكتاب المقدّس بمستوى Honors هي مقرّرات تسجيل مزدوج عن طريق Judson College، وهي برنامج المرحلة الجامعية الأولى في Southeastern Baptist Theological Seminary (SEBTS)."
     },
     {
       "text": "Middle school Spanish Immersion students take Bible in Spanish.",
@@ -6754,12 +6754,12 @@
       "t": "Grove Groups"
     },
     {
-      "text": "“On the first Thursday of each month,” students meet by grade level to learn from “the lives of martyrs, missionaries, and mentors”, then split into small discipleship groups.",
-      "of": "8194ca24",
+      "text": "On the first Thursday of each month, students meet by grade level to learn from the lives of martyrs, missionaries and mentors, then split into small discipleship groups.",
+      "of": "73966966",
       "at": [
         "hickory-grove-christian:groups.entries[0].text"
       ],
-      "t": "«في أول خميس من كل شهر»، يجتمع الطلاب حسب الصف ليتعلّموا من «حياة الشهداء والمرسَلين والمرشدين»، ثم ينقسمون إلى مجموعات تلمذة صغيرة."
+      "t": "في أول خميس من كل شهر، يجتمع الطلاب حسب الصف ليتعلّموا من حياة الشهداء والمرسَلين والمرشدين، ثم ينقسمون إلى مجموعات تلمذة صغيرة."
     },
     {
       "text": "Discipleship groups (D-groups)",
@@ -6770,12 +6770,12 @@
       "t": "مجموعات التلمذة (D-groups)"
     },
     {
-      "text": "“Every high school student is placed in a small discipleship group led by a teacher.” Groups meet in the midday Club Flex time on most Thursdays.",
-      "of": "98ff950b",
+      "text": "Every high school student is placed in a small discipleship group led by a teacher. Groups meet in the midday Club Flex time on most Thursdays.",
+      "of": "adfa0de2",
       "at": [
         "hickory-grove-christian:groups.entries[1].text"
       ],
-      "t": "«يُوضع كل طالب في المرحلة الثانوية في مجموعة تلمذة صغيرة يقودها معلّم». وتجتمع المجموعات في وقت Club Flex في منتصف اليوم في معظم أيام الخميس."
+      "t": "يُوضع كل طالب في المرحلة الثانوية في مجموعة تلمذة صغيرة يقودها معلّم. وتجتمع المجموعات في وقت Club Flex في منتصف اليوم في معظم أيام الخميس."
     },
     {
       "text": "A student pastor on campus",
@@ -6786,20 +6786,20 @@
       "t": "راعٍ للطلاب في الحرم المدرسي"
     },
     {
-      "text": "The church’s “student discipleship pastor is on campus and available for one-on-one conversations with students.”",
-      "of": "ec0c5403",
+      "text": "The church’s student discipleship pastor is on campus and available for one-on-one conversations with students.",
+      "of": "4f59e352",
       "at": [
         "hickory-grove-christian:groups.entries[2].text"
       ],
-      "t": "«راعي التلمذة الطلابية» في الكنيسة «موجود في الحرم المدرسي ومتاح لمحادثات فردية مع الطلاب»."
+      "t": "راعي التلمذة الطلابية في الكنيسة موجود في الحرم المدرسي ومتاح لمحادثات فردية مع الطلاب."
     },
     {
-      "text": "A course for selected 8th graders, who “will be expected to commit to serving as campus leaders throughout the entire school year.”",
-      "of": "439d6477",
+      "text": "A course for selected 8th graders, who are expected to commit to serving as campus leaders throughout the entire school year.",
+      "of": "015d3e3f",
       "at": [
         "hickory-grove-christian:groups.entries[3].text"
       ],
-      "t": "مقرّر لطلاب مختارين من الصف 8، «يُتوقَّع منهم أن يلتزموا بالخدمة قادةً في الحرم المدرسي طوال السنة الدراسية كلها»."
+      "t": "مقرّر لطلاب مختارين من الصف 8، يُتوقَّع منهم أن يلتزموا بالخدمة قادةً في الحرم المدرسي طوال السنة الدراسية كلها."
     },
     {
       "text": "Teams too.",
@@ -6962,20 +6962,20 @@
       "t": "آية المدرسة هي Matthew 6:33. والمدرسة حاصلة على اعتماد مزدوج من Cognia ومن Association of Christian Schools International (ACSI)."
     },
     {
-      "text": "Every grade’s checklist lists a “Personal Recommendation form” from the family’s pastor. For middle and high school it is “from student/family’s pastor”.",
-      "of": "3492170f",
+      "text": "Every grade’s checklist includes a Personal Recommendation form from the family’s pastor. For middle and high school, it comes from the student’s or family’s pastor.",
+      "of": "82aa1f6b",
       "at": [
         "hickory-grove-christian:families.groups[0].rows[0].detail"
       ],
-      "t": "تتضمّن قائمة التحقّق لكل صف «Personal Recommendation form» (نموذج توصية شخصية) من راعي كنيسة الأسرة. وفي المرحلتين المتوسطة والثانوية تكون التوصية «من راعي كنيسة الطالب/الأسرة»."
+      "t": "تتضمّن قائمة التحقّق لكل صف نموذج توصية شخصية (Personal Recommendation form) من راعي كنيسة الأسرة. وفي المرحلتين المتوسطة والثانوية تأتي التوصية من راعي كنيسة الطالب أو الأسرة."
     },
     {
-      "text": "“Family Interview is an opportunity to share the Mission, Vision, and Statement of Faith, and to assess whether HGCS is the right fit for your family”.",
-      "of": "7e1fcf3b",
+      "text": "The school describes the interview as an opportunity to share its Mission, Vision and Statement of Faith, and to assess whether HGCS is the right fit for your family.",
+      "of": "9bbdc2ad",
       "at": [
         "hickory-grove-christian:families.groups[0].rows[1].detail"
       ],
-      "t": "«مقابلة الأسرة فرصة لمشاركة الرسالة والرؤية وبيان الإيمان، ولتقييم ما إذا كانت HGCS المكان المناسب لأسرتكم»."
+      "t": "تصف المدرسة المقابلة بأنها فرصة لمشاركة رسالتها ورؤيتها وبيان إيمانها، ولتقييم ما إذا كانت HGCS المكان المناسب لأسرتكم."
     },
     {
       "text": "Student questionnaire",
@@ -7050,12 +7050,12 @@
       "t": "Honor Code"
     },
     {
-      "text": "“Every high school student signs our Student Honor Code, a covenant organized around our three Expected Student Outcomes.”",
-      "of": "32678a3d",
+      "text": "Every high school student signs the Student Honor Code, a covenant organized around the school’s three Expected Student Outcomes.",
+      "of": "550b0ad0",
       "at": [
         "hickory-grove-christian:families.groups[1].rows[1].detail"
       ],
-      "t": "«يوقّع كل طالب في المرحلة الثانوية على Student Honor Code (ميثاق شرف الطالب)، وهو عهد منظَّم حول النتائج الثلاث المتوقَّعة من طلابنا»."
+      "t": "يوقّع كل طالب في المرحلة الثانوية على Student Honor Code (ميثاق شرف الطالب)، وهو عهد منظَّم حول النتائج الثلاث التي تتوقّعها المدرسة من طلابها."
     },
     {
       "text": "Dress for chapel",
@@ -7066,20 +7066,20 @@
       "t": "لباس الاجتماع الروحي"
     },
     {
-      "text": "“Honor Dress is required for all chapel programs in 6th-12th grades and at certain special events.”",
-      "of": "94b46255",
+      "text": "Honor Dress is required for all chapel programs in 6th-12th grades and at certain special events.",
+      "of": "7a5052a4",
       "at": [
         "hickory-grove-christian:families.groups[1].rows[2].detail"
       ],
-      "t": "«Honor Dress مطلوب في جميع برامج الاجتماع الروحي في الصفوف 6-12 وفي بعض المناسبات الخاصة»."
+      "t": "ارتداء Honor Dress مطلوب في جميع برامج الاجتماع الروحي في الصفوف 6-12 وفي بعض المناسبات الخاصة."
     },
     {
-      "text": "The job posting asks for a “Committed Christian in agreement with the school’s Statement of Faith” who is “Active in a local bible-believing church.”",
-      "of": "13cc08e6",
+      "text": "The job posting asks for a committed Christian who agrees with the school’s Statement of Faith and is active in a local Bible-believing church.",
+      "of": "a64ff787",
       "at": [
         "hickory-grove-christian:families.note.text"
       ],
-      "t": "يطلب إعلان الوظيفة «مسيحيًّا ملتزمًا يتّفق مع بيان إيمان المدرسة» و«ناشطًا في كنيسة محلية تؤمن بالكتاب المقدّس»."
+      "t": "يطلب إعلان الوظيفة مسيحيًّا ملتزمًا يتّفق مع بيان إيمان المدرسة وناشطًا في كنيسة محلية تؤمن بالكتاب المقدّس."
     },
     {
       "text": "The school keeps its Parent-Student Handbook and its online application behind a family login.",
@@ -7106,12 +7106,12 @@
       "t": "الرحلة الإرسالية لطلاب السنة الأخيرة"
     },
     {
-      "text": "“Our seniors serve together annually on a mission trip to the Dominican Republic.” The 2026–27 trip is in January 2027.",
-      "of": "e89f1c2f",
+      "text": "Seniors serve together each year on a mission trip to the Dominican Republic. The 2026–27 trip is in January 2027.",
+      "of": "3c31aa12",
       "at": [
         "hickory-grove-christian:service.entries[0].text"
       ],
-      "t": "«يخدم طلاب السنة الأخيرة لدينا معًا كل سنة في رحلة إرسالية إلى جمهورية الدومينيكان». ورحلة 2026–27 في يناير 2027."
+      "t": "يخدم طلاب السنة الأخيرة معًا كل سنة في رحلة إرسالية إلى جمهورية الدومينيكان. ورحلة 2026–27 في يناير 2027."
     },
     {
       "text": "High School Mission Week",
@@ -7122,12 +7122,12 @@
       "t": "أسبوع الإرسالية في المرحلة الثانوية"
     },
     {
-      "text": "“While the seniors are away, the rest of the high school serves the local community through Mission Week.”",
-      "of": "e298e406",
+      "text": "While the seniors are away, the rest of the high school serves the local community through Mission Week.",
+      "of": "292ab3f1",
       "at": [
         "hickory-grove-christian:service.entries[1].text"
       ],
-      "t": "«بينما يكون طلاب السنة الأخيرة في الرحلة، يخدم باقي طلاب المرحلة الثانوية المجتمع المحلي من خلال أسبوع الإرسالية»."
+      "t": "بينما يكون طلاب السنة الأخيرة في الرحلة، يخدم باقي طلاب المرحلة الثانوية المجتمع المحلي من خلال أسبوع الإرسالية."
     },
     {
       "text": "Quarterly missions collection",
@@ -7138,12 +7138,12 @@
       "t": "جمع التبرّعات الإرسالية كل ربع سنة"
     },
     {
-      "text": "“Each quarter, our school family gives to support a local ministry or cause.” Causes named include XChange, an addiction ministry of the church; Operation Christmas Child; and a Baby Bottle Drive “supporting the sanctity of human life”.",
-      "of": "421bf44c",
+      "text": "Each quarter, the school family gives to support a local ministry or cause. Causes include XChange, an addiction ministry of the church; Operation Christmas Child; and a Baby Bottle Drive, which the school says supports the sanctity of human life.",
+      "of": "f7fac7e5",
       "at": [
         "hickory-grove-christian:service.entries[2].text"
       ],
-      "t": "«في كل ربع سنة، تتبرّع أسرتنا المدرسية لدعم خدمة أو قضية محلية». ومن القضايا المذكورة XChange، وهي خدمة تابعة للكنيسة لمساعدة المدمنين؛ وOperation Christmas Child؛ وBaby Bottle Drive (حملة زجاجات الرضّع) «دعمًا لقدسية الحياة البشرية»."
+      "t": "في كل ربع سنة، تتبرّع الأسرة المدرسية لدعم خدمة أو قضية محلية. ومن القضايا XChange، وهي خدمة تابعة للكنيسة لمساعدة المدمنين؛ وOperation Christmas Child؛ وBaby Bottle Drive (حملة زجاجات الرضّع)، التي تقول المدرسة إنها تدعم قدسية الحياة البشرية."
     },
     {
       "text": "HGBC Food Pantry",
@@ -7154,12 +7154,12 @@
       "t": "HGBC Food Pantry"
     },
     {
-      "text": "Spanish Immersion students “serve as interpreters each week as our pastors share the Gospel with our community.” The high school aquaponics lab “grows food for the HG Food Pantry.”",
-      "of": "5db014a7",
+      "text": "Spanish Immersion students serve as interpreters each week as the church’s pastors share the Gospel with the community. The high school aquaponics lab grows food for the HG Food Pantry.",
+      "of": "70c7a85c",
       "at": [
         "hickory-grove-christian:service.entries[3].text"
       ],
-      "t": "يقوم طلاب Spanish Immersion «بدور المترجمين الفوريين كل أسبوع بينما يشارك رعاتنا الإنجيل مع مجتمعنا». ومختبر الزراعة المائية السمكية (aquaponics) في المرحلة الثانوية «يزرع الطعام لـHG Food Pantry»."
+      "t": "يقوم طلاب Spanish Immersion بدور المترجمين الفوريين كل أسبوع بينما يشارك رعاة الكنيسة الإنجيل مع المجتمع. ومختبر الزراعة المائية السمكية (aquaponics) في المرحلة الثانوية يزرع الطعام لـHG Food Pantry."
     },
     {
       "text": "Student on Mission",
@@ -7170,12 +7170,12 @@
       "t": "Student on Mission"
     },
     {
-      "text": "A middle school course that “studies what God is doing around the world and how students can serve Charlotte.”",
-      "of": "84aa6016",
+      "text": "A middle school course that studies what God is doing around the world and how students can serve Charlotte.",
+      "of": "b391c4ad",
       "at": [
         "hickory-grove-christian:service.entries[4].text"
       ],
-      "t": "مقرّر في المرحلة المتوسطة «يدرس ما يفعله الله حول العالم وكيف يمكن للطلاب أن يخدموا شارلوت»."
+      "t": "مقرّر في المرحلة المتوسطة يدرس ما يفعله الله حول العالم وكيف يمكن للطلاب أن يخدموا شارلوت."
     },
     {
       "text": "Global Missions & Language Certificate",
@@ -7186,12 +7186,12 @@
       "t": "Global Missions & Language Certificate"
     },
     {
-      "text": "Students earn it with three units of a foreign language, honors Bible courses, “at least one international mission trip” and a missions practicum or internship.",
-      "of": "b39f9bee",
+      "text": "Students earn it with three units of a foreign language, honors Bible courses, at least one international mission trip and a missions practicum or internship.",
+      "of": "d17b5a1b",
       "at": [
         "hickory-grove-christian:service.entries[5].text"
       ],
-      "t": "يحصل عليها الطلاب بإتمام ثلاث وحدات في لغة أجنبية، ومقرّرات في الكتاب المقدّس بمستوى Honors، و«رحلة إرسالية دولية واحدة على الأقل»، وتدريب عملي أو تدريب ميداني في العمل الإرسالي."
+      "t": "يحصل عليها الطلاب بإتمام ثلاث وحدات في لغة أجنبية، ومقرّرات في الكتاب المقدّس بمستوى Honors، ورحلة إرسالية دولية واحدة على الأقل، وتدريب عملي أو تدريب ميداني في العمل الإرسالي."
     },
     {
       "text": "The course catalog adds one more requirement: “Be an active church member of like-minded faith, verified through a positive letter of recommendation by a pastor, preferably the student’s Youth Pastor.”",
@@ -7226,12 +7226,12 @@
       "t": "عمل إرسالي خارج شارلوت."
     },
     {
-      "text": "The school names “international outreach efforts in the Dominican Republic, Ecuador, Haiti, and Kenya.”",
-      "of": "69d038ac",
+      "text": "The school also mentions international outreach efforts in the Dominican Republic, Ecuador, Haiti and Kenya.",
+      "of": "5bb05f2b",
       "at": [
         "hickory-grove-christian:service.note.text"
       ],
-      "t": "تذكر المدرسة «جهود العمل الإرسالي الدولي في جمهورية الدومينيكان والإكوادور وهايتي وكينيا»."
+      "t": "تذكر المدرسة أيضًا جهود العمل الإرسالي الدولي في جمهورية الدومينيكان والإكوادور وهايتي وكينيا."
     },
     {
       "text": "The school’s pages give no service-hour requirement.",
@@ -7324,12 +7324,12 @@
       "t": "Lions Connect"
     },
     {
-      "text": "“Lions Connect meets on chapel mornings, between Elementary Chapel and Middle and High School Chapel, so you can worship with your child and stay for both.” Church pastors lead it, at 9:00 AM.",
-      "of": "237fa7e7",
+      "text": "Lions Connect meets on chapel mornings, between Elementary Chapel and Middle and High School Chapel, so you can worship with your child and stay for both. Church pastors lead it, at 9:00 AM.",
+      "of": "146dfcc6",
       "at": [
         "hickory-grove-christian:parents.entries[0].text"
       ],
-      "t": "«يجتمع Lions Connect في أيام الاجتماع الروحي، بين الاجتماع الروحي للمرحلة الابتدائية والاجتماع الروحي للمرحلتين المتوسطة والثانوية، لكي تتعبّد مع طفلك وتبقى للاجتماعين كليهما». ويقوده رعاة الكنيسة، في الساعة 9:00 صباحًا."
+      "t": "يجتمع Lions Connect في أيام الاجتماع الروحي، بين الاجتماع الروحي للمرحلة الابتدائية والاجتماع الروحي للمرحلتين المتوسطة والثانوية، لكي تتعبّد مع طفلك وتبقى للاجتماعين كليهما. ويقوده رعاة الكنيسة، في الساعة 9:00 صباحًا."
     },
     {
       "text": "Fall 2026 topics were “Because I Told You So” and “Hard Providences.”",
@@ -7348,12 +7348,12 @@
       "t": "Chapel at Home"
     },
     {
-      "text": "After every chapel, families get a recap with the message, its Scripture and “a few questions to talk through with your child.” There is an elementary version and a middle and high school version.",
-      "of": "119beb08",
+      "text": "After every chapel, families get a recap with the message, its Scripture and a few questions to talk through with your child. There is an elementary version and a middle and high school version.",
+      "of": "67cd5927",
       "at": [
         "hickory-grove-christian:parents.entries[1].text"
       ],
-      "t": "بعد كل اجتماع روحي، تتلقّى الأسر ملخّصًا فيه الرسالة وآياتها من الكتاب المقدّس و«بعض الأسئلة للنقاش مع طفلك». وهناك نسخة للمرحلة الابتدائية ونسخة للمرحلتين المتوسطة والثانوية."
+      "t": "بعد كل اجتماع روحي، تتلقّى الأسر ملخّصًا فيه الرسالة وآياتها من الكتاب المقدّس وبعض الأسئلة للنقاش مع طفلك. وهناك نسخة للمرحلة الابتدائية ونسخة للمرحلتين المتوسطة والثانوية."
     },
     {
       "text": "Devotion recaps",
@@ -7364,12 +7364,12 @@
       "t": "ملخّصات التأمّلات الروحية"
     },
     {
-      "text": "A one-page recap of each high school Wednesday devotion, “so you can ask your student about it at dinner or in the car.”",
-      "of": "8b520ec0",
+      "text": "A one-page recap of each high school Wednesday devotion, so you can ask your student about it at dinner or in the car.",
+      "of": "571b2efb",
       "at": [
         "hickory-grove-christian:parents.entries[2].text"
       ],
-      "t": "ملخّص من صفحة واحدة لكل تأمّل روحي يُقدَّم يوم الأربعاء في المرحلة الثانوية، «لكي تسأل طالبك عنه على العشاء أو في السيارة»."
+      "t": "ملخّص من صفحة واحدة لكل تأمّل روحي يُقدَّم يوم الأربعاء في المرحلة الثانوية، لكي تسأل طالبك عنه على العشاء أو في السيارة."
     },
     {
       "text": "Lions in Prayer",
@@ -7380,12 +7380,12 @@
       "t": "Lions in Prayer"
     },
     {
-      "text": "“Parents gather once a month to pray for our students, staff and school.” Meetings are at 8:00 AM on the first Monday of the month.",
-      "of": "beaefa22",
+      "text": "Parents gather once a month to pray for the students, staff and school. Meetings are at 8:00 AM on the first Monday of the month.",
+      "of": "3c0179ae",
       "at": [
         "hickory-grove-christian:parents.entries[3].text"
       ],
-      "t": "«يجتمع أولياء الأمور مرة كل شهر للصلاة من أجل طلابنا وموظفينا ومدرستنا». وتُعقد اللقاءات في الساعة 8:00 صباحًا في أول يوم اثنين من الشهر."
+      "t": "يجتمع أولياء الأمور مرة كل شهر للصلاة من أجل الطلاب والموظفين والمدرسة. وتُعقد اللقاءات في الساعة 8:00 صباحًا في أول يوم اثنين من الشهر."
     },
     {
       "text": "The Parent Teacher Fellowship.",
@@ -7500,20 +7500,20 @@
       "t": "هل يمكننا قراءة Parent-Student Handbook قبل التسجيل؟"
     },
     {
-      "text": "Trinity Episcopal School says it “welcomes all to our community.” Every grade has Faith Studies each week, and the whole school meets for chapel on Fridays.",
-      "of": "ce235366",
+      "text": "Trinity Episcopal School says it welcomes all to its community. Every grade has Faith Studies each week, and the whole school meets for chapel on Fridays.",
+      "of": "b575f8b3",
       "at": [
         "trinity-episcopal:lead.strong"
       ],
-      "t": "تقول Trinity Episcopal School إنها «ترحّب بالجميع في مجتمعنا.» ولكل صف حصة Faith Studies كل أسبوع، وتجتمع المدرسة كلها في الاجتماع الروحي أيام الجمعة."
+      "t": "تقول Trinity Episcopal School إنها ترحّب بالجميع في مجتمعها. ولكل صف حصة Faith Studies كل أسبوع، وتجتمع المدرسة كلها في الاجتماع الروحي أيام الجمعة."
     },
     {
-      "text": "Its roots are “in the Episcopal Church”. The school says “Our mission is not to convert” and publishes no statement of faith.",
-      "of": "5bf89382",
+      "text": "Its roots are in the Episcopal Church. The school says its mission is not to convert, and it does not publish a statement of faith.",
+      "of": "b1f4343b",
       "at": [
         "trinity-episcopal:lead.muted"
       ],
-      "t": "جذورها «في الكنيسة الأسقفية». وتقول المدرسة: «رسالتنا ليست أن نغيّر دين أحد»، ولا تنشر أي بيان إيمان."
+      "t": "جذورها في الكنيسة الأسقفية. وتقول المدرسة إن رسالتها ليست أن تغيّر دين أحد، ولا تنشر أي بيان إيمان."
     },
     {
       "text": "Faith Studies in every grade",
@@ -7596,12 +7596,12 @@
       "t": "الاجتماع الروحي لمرحلة K-8"
     },
     {
-      "text": "“The entire Trinity Episcopal School community gathers in the Gym every Friday for K-8 Chapel”. It has music, Scripture and a message from the chaplains, staff or visiting clergy “from the Episcopal Church and other faiths.”",
-      "of": "93693892",
+      "text": "The whole school gathers in the Gym every Friday for K-8 Chapel. It has music, Scripture and a message from the chaplains, staff or visiting clergy from the Episcopal Church and other faiths.",
+      "of": "7304b5aa",
       "at": [
         "trinity-episcopal:chapel.entries[0].text"
       ],
-      "t": "«يجتمع مجتمع Trinity Episcopal School بأكمله في الصالة الرياضية (Gym) كل جمعة في الاجتماع الروحي لمرحلة K-8». ويتضمّن موسيقى وقراءات من الكتاب المقدّس وكلمة من القساوسة أو الموظفين أو من رجال الدين الزائرين «من الكنيسة الأسقفية ومن ديانات أخرى.»"
+      "t": "تجتمع المدرسة كلها في الصالة الرياضية (Gym) كل جمعة في الاجتماع الروحي لمرحلة K-8. ويتضمّن موسيقى وقراءات من الكتاب المقدّس وكلمة من القساوسة أو الموظفين أو من رجال الدين الزائرين من الكنيسة الأسقفية ومن ديانات أخرى."
     },
     {
       "text": "Most weeks on the 2026–27 calendar, it runs from 8:05 to 8:45 a.m.",
@@ -7612,20 +7612,20 @@
       "t": "في معظم الأسابيع بحسب تقويم 2026–27، يُعقد من 8:05 إلى 8:45 صباحًا."
     },
     {
-      "text": "Middle schoolers have chapel every Wednesday, 8:05 to 8:30 a.m., in the CCA (the Center for Community and the Arts). With Greet the Week and K-8 Chapel, they worship “three times a week”.",
-      "of": "b10ba0cf",
+      "text": "Middle schoolers have chapel every Wednesday, 8:05 to 8:30 a.m., in the CCA (the Center for Community and the Arts). With Greet the Week and K-8 Chapel, they worship three times a week.",
+      "of": "8d0818a8",
       "at": [
         "trinity-episcopal:chapel.entries[1].text"
       ],
-      "t": "لطلاب Middle School اجتماع روحي كل أربعاء، من 8:05 إلى 8:30 صباحًا، في CCA (Center for Community and the Arts، أي مركز المجتمع والفنون). ومع Greet the Week والاجتماع الروحي لمرحلة K-8، يتعبّدون «ثلاث مرات في الأسبوع»."
+      "t": "لطلاب Middle School اجتماع روحي كل أربعاء، من 8:05 إلى 8:30 صباحًا، في CCA (Center for Community and the Arts، أي مركز المجتمع والفنون). ومع Greet the Week والاجتماع الروحي لمرحلة K-8، يتعبّدون ثلاث مرات في الأسبوع."
     },
     {
-      "text": "Lower School students also have chapel “biweekly”. On the 2026–27 calendar, grades K–2 meet on Tuesdays and grades 3–5 on Thursdays, 8:05 to 8:30 a.m.",
-      "of": "6b0f3c7c",
+      "text": "The school says Lower School students also have chapel biweekly. On the 2026–27 calendar, grades K–2 meet on Tuesdays and grades 3–5 on Thursdays, 8:05 to 8:30 a.m.",
+      "of": "c07cd15c",
       "at": [
         "trinity-episcopal:chapel.entries[2].text"
       ],
-      "t": "ولطلاب Lower School أيضًا اجتماع روحي «كل أسبوعين». وبحسب تقويم 2026–27، تجتمع الصفوف K–2 أيام الثلاثاء والصفوف 3–5 أيام الخميس، من 8:05 إلى 8:30 صباحًا."
+      "t": "وتقول المدرسة إن لطلاب Lower School أيضًا اجتماعًا روحيًّا كل أسبوعين. وبحسب تقويم 2026–27، تجتمع الصفوف K–2 أيام الثلاثاء والصفوف 3–5 أيام الخميس، من 8:05 إلى 8:30 صباحًا."
     },
     {
       "text": "Greet the Week",
@@ -7636,12 +7636,12 @@
       "t": "Greet the Week"
     },
     {
-      "text": "On Monday mornings “the school gathers as a community to begin the week with songs, Bible verses, the Lord’s Prayer and announcements.”",
-      "of": "59e1df04",
+      "text": "On Monday mornings, the school gathers as a community to begin the week with songs, Bible verses, the Lord’s Prayer and announcements.",
+      "of": "03c197a9",
       "at": [
         "trinity-episcopal:chapel.entries[3].text"
       ],
-      "t": "صباح أيام الاثنين، «تجتمع المدرسة بوصفها مجتمعًا واحدًا لتبدأ الأسبوع بالترانيم وآيات من الكتاب المقدّس والصلاة الربانية والإعلانات.»"
+      "t": "صباح أيام الاثنين، تجتمع المدرسة بوصفها مجتمعًا واحدًا لتبدأ الأسبوع بالترانيم وآيات من الكتاب المقدّس والصلاة الربانية والإعلانات."
     },
     {
       "text": "The 2026–27 calendar places it in the Courtyard, 8:05 to 8:30 a.m.",
@@ -7660,12 +7660,12 @@
       "t": "السنة الكنسية والديانات الأخرى"
     },
     {
-      "text": "Special chapels follow “the Episcopal Church's liturgical calendar”. The 2026–27 calendar has two K-8 chapels with Eucharist (Holy Communion), in September and on All Saints’ Day. Others include Advent, Lessons and Carols, Ash Wednesday, Palm Sunday and Easter.",
-      "of": "7d9b4dd5",
+      "text": "Special chapels follow the Episcopal Church's liturgical calendar. The 2026–27 calendar has two K-8 chapels with Eucharist (Holy Communion), in September and on All Saints’ Day. Others include Advent, Lessons and Carols, Ash Wednesday, Palm Sunday and Easter.",
+      "of": "425544da",
       "at": [
         "trinity-episcopal:chapel.entries[4].text"
       ],
-      "t": "تتبع الاجتماعات الروحية الخاصة «التقويم الليتورجي للكنيسة الأسقفية». وفي تقويم 2026–27 اجتماعان روحيان لمرحلة K-8 يُحتفل فيهما بالإفخارستيا (العشاء الرباني)، في سبتمبر وفي عيد جميع القديسين. ومن الاجتماعات الأخرى زمن المجيء، وLessons and Carols (القراءات والترانيم الميلادية)، وأربعاء الرماد، وأحد الشعانين، وعيد القيامة."
+      "t": "تتبع الاجتماعات الروحية الخاصة التقويم الليتورجي للكنيسة الأسقفية. وفي تقويم 2026–27 اجتماعان روحيان لمرحلة K-8 يُحتفل فيهما بالإفخارستيا (العشاء الرباني)، في سبتمبر وفي عيد جميع القديسين. ومن الاجتماعات الأخرى زمن المجيء، وLessons and Carols (القراءات والترانيم الميلادية)، وأربعاء الرماد، وأحد الشعانين، وعيد القيامة."
     },
     {
       "text": "Other chapels include Hispanic Heritage Month, Black History Month, the Jewish High Holy Days and Diwali.",
@@ -7684,12 +7684,12 @@
       "t": "الطلاب يقودون"
     },
     {
-      "text": "“Students are active participants in Chapel, leading us in prayers, reading scripture, and music.” The school says students lead “grade-level and schoolwide services”.",
-      "of": "bcf01572",
+      "text": "Students take an active part in chapel, leading prayers, reading Scripture and leading music. The school says students lead grade-level and schoolwide services.",
+      "of": "1a725d38",
       "at": [
         "trinity-episcopal:chapel.entries[5].text"
       ],
-      "t": "«الطلاب مشاركون فاعلون في الاجتماع الروحي، يقودوننا في الصلوات وقراءة الكتاب المقدّس والموسيقى.» وتقول المدرسة إن الطلاب يقودون «خدمات العبادة على مستوى الصف وعلى مستوى المدرسة كلها»."
+      "t": "يشارك الطلاب بفاعلية في الاجتماع الروحي، فيقودون الصلوات ويقرؤون من الكتاب المقدّس ويقودون الموسيقى. وتقول المدرسة إن الطلاب يقودون خدمات العبادة على مستوى الصف وعلى مستوى المدرسة كلها."
     },
     {
       "text": "Prayer-book worship.",
@@ -7708,12 +7708,12 @@
       "t": "في Middle School، تسترشد العبادة بـ«كتاب الصلاة العامة» (كتاب الصلاة في الكنيسة الأسقفية) وبـRevised Common Lectionary (جدول القراءات المشترك المنقّح، وهو تقويم مشترك لقراءات الكتاب المقدّس)."
     },
     {
-      "text": "Guest preachers come from “a variety of religious traditions and expressions”.",
-      "of": "671531d7",
+      "text": "Guest preachers come from a variety of religious traditions and expressions.",
+      "of": "f6a04d9e",
       "at": [
         "trinity-episcopal:chapel.note.muted"
       ],
-      "t": "ويأتي الوعّاظ الضيوف من «مجموعة متنوعة من التقاليد والتعبيرات الدينية»."
+      "t": "ويأتي الوعّاظ الضيوف من مجموعة متنوعة من التقاليد والتعبيرات الدينية."
     },
     {
       "text": "Faith Studies is taught in every grade, every week. Lower School classes study Bible stories and other faiths, and each Middle School grade has its own course.",
@@ -7724,20 +7724,20 @@
       "t": "تُدرَّس Faith Studies في كل صف، كل أسبوع. وتدرس حصص Lower School قصص الكتاب المقدّس والديانات الأخرى، ولكل صف في Middle School مقرّره الخاص."
     },
     {
-      "text": "“All Trinity students in every grade receive instruction in Faith Studies in the classroom each week.”",
-      "of": "af97caf4",
+      "text": "Every Trinity student, in every grade, has Faith Studies in the classroom each week.",
+      "of": "3f72ea3a",
       "at": [
         "trinity-episcopal:classes.intro.text"
       ],
-      "t": "«يتلقّى جميع طلاب Trinity في كل صف تعليمًا في Faith Studies داخل الصف كل أسبوع.»"
+      "t": "لكل طالب في Trinity، في كل صف، حصة Faith Studies داخل الصف كل أسبوع."
     },
     {
-      "text": "It covers the Bible and world faiths, and also “practices, experiences, and relationships that develop and strengthen their faith in God.”",
-      "of": "31125ef7",
+      "text": "It covers the Bible and world faiths. The school says it also includes practices, experiences and relationships that develop and strengthen students’ faith in God.",
+      "of": "d4177e5f",
       "at": [
         "trinity-episcopal:classes.intro.muted"
       ],
-      "t": "وتغطّي الكتاب المقدّس وديانات العالم، وكذلك «الممارسات والتجارب والعلاقات التي تنمّي إيمانهم بالله وتقوّيه.»"
+      "t": "وتغطّي الكتاب المقدّس وديانات العالم. وتقول المدرسة إنها تشمل أيضًا الممارسات والتجارب والعلاقات التي تنمّي إيمان الطلاب بالله وتقوّيه."
     },
     {
       "text": "every grade, every week",
@@ -7756,12 +7756,12 @@
       "t": "من رياض الأطفال حتى الصف 5"
     },
     {
-      "text": "Classes “hear and discuss the stories of the Bible”. Students connect them to their own stories and to “stories from other faith traditions.” There is also time to reflect on service learning and on diversity.",
-      "of": "9c029509",
+      "text": "Classes hear and discuss the stories of the Bible. Students connect them to their own stories and to stories from other faith traditions. There is also time to reflect on service learning and on diversity.",
+      "of": "c824e113",
       "at": [
         "trinity-episcopal:classes.groups[0].rows[0].detail"
       ],
-      "t": "في الحصص، «يستمع الطلاب إلى قصص الكتاب المقدّس ويناقشونها». ويربطها الطلاب بقصصهم الشخصية وبـ«قصص من تقاليد إيمانية أخرى.» وهناك أيضًا وقت للتأمّل في التعلّم بالخدمة وفي التنوّع."
+      "t": "في الحصص، يستمع الطلاب إلى قصص الكتاب المقدّس ويناقشونها. ويربطونها بقصصهم الشخصية وبقصص من تقاليد إيمانية أخرى. وهناك أيضًا وقت للتأمّل في التعلّم بالخدمة وفي التنوّع."
     },
     {
       "text": "a course in each grade",
@@ -7820,12 +7820,12 @@
       "t": "الإيمان عبر المواد الدراسية."
     },
     {
-      "text": "“The School’s chaplains work in concert with faculty to integrate faith coursework and service to the community into other subjects.”",
-      "of": "978a3748",
+      "text": "The school’s chaplains work with faculty to bring faith coursework and community service into other subjects.",
+      "of": "e99cc1ed",
       "at": [
         "trinity-episcopal:classes.note.text"
       ],
-      "t": "«يعمل قساوسة المدرسة بالتنسيق مع هيئة التدريس لدمج مقرّرات الإيمان وخدمة المجتمع في المواد الأخرى.»"
+      "t": "يعمل قساوسة المدرسة مع هيئة التدريس لإدخال مقرّرات الإيمان وخدمة المجتمع في المواد الأخرى."
     },
     {
       "text": "Two retreats are published: a 6th-grade retreat to Camp Kanuga and a one-day Middle School Koinonia retreat. The school does not say what happens on either.",
@@ -7844,12 +7844,12 @@
       "t": "الصف 6: Camp Kanuga"
     },
     {
-      "text": "The school’s Beyond the Classroom page shows a “6th Grade retreat to Camp Kanuga in Hendersonville”.",
-      "of": "c389b826",
+      "text": "The school mentions a 6th-grade retreat to Camp Kanuga in Hendersonville.",
+      "of": "c497e20d",
       "at": [
         "trinity-episcopal:retreats.cells[0].text"
       ],
-      "t": "تعرض صفحة Beyond the Classroom لدى المدرسة «خلوة الصف 6 إلى Camp Kanuga في Hendersonville»."
+      "t": "تذكر المدرسة خلوة للصف 6 إلى Camp Kanuga في Hendersonville."
     },
     {
       "text": "Middle School: Koinonia retreat",
@@ -7900,20 +7900,12 @@
       "t": "12 Tribes of Trinity"
     },
     {
-      "text": "“Based on the Biblical 12 Tribes of Israel, Trinity Tribes are co-ed groups of students in grades 3-5”. Students from different grades get to know one another. “Each Tribe is led by 2 adult staculty members.”",
-      "of": "80ae645f",
+      "text": "Trinity Tribes are co-ed groups of students in grades 3-5, based on the Biblical 12 Tribes of Israel. Students from different grades get to know one another. Each Tribe is led by 2 adult faculty or staff members.",
+      "of": "72a0852f",
       "at": [
         "trinity-episcopal:groups.entries[0].text"
       ],
-      "t": "«استنادًا إلى أسباط إسرائيل الـ12 في الكتاب المقدّس، فإن Trinity Tribes مجموعات مختلطة من الطلاب في الصفوف 3-5». ويتعرّف الطلاب من صفوف مختلفة بعضهم إلى بعض. «يقود كل Tribe 2 من أعضاء staculty البالغين.»"
-    },
-    {
-      "text": "The school calls its faculty and staff “staculty”.",
-      "of": "1fcfdafa",
-      "at": [
-        "trinity-episcopal:groups.entries[0].muted"
-      ],
-      "t": "تسمّي المدرسة هيئة التدريس والموظفين لديها «staculty»."
+      "t": "مجموعات Trinity Tribes مختلطة وتضمّ طلابًا من الصفوف 3-5، وتستند إلى أسباط إسرائيل الـ12 في الكتاب المقدّس. ويتعرّف الطلاب من صفوف مختلفة بعضهم إلى بعض. ويقود كلَّ مجموعة 2 من البالغين من هيئة التدريس أو الموظفين."
     },
     {
       "text": "Koinonia advisory groups",
@@ -7924,12 +7916,12 @@
       "t": "مجموعات الإرشاد Koinonia"
     },
     {
-      "text": "Middle schoolers build “deeper relationships with peers and teachers in their Koinonia advisory groups.”",
-      "of": "0baf8092",
+      "text": "Middle schoolers build deeper relationships with peers and teachers in their Koinonia advisory groups.",
+      "of": "39ab862f",
       "at": [
         "trinity-episcopal:groups.entries[1].text"
       ],
-      "t": "يبني طلاب Middle School «علاقات أعمق مع الزملاء والمعلّمين في مجموعات الإرشاد Koinonia الخاصة بهم.»"
+      "t": "يبني طلاب Middle School علاقات أعمق مع الزملاء والمعلّمين في مجموعات الإرشاد Koinonia الخاصة بهم."
     },
     {
       "text": "The 2026–27 School Profile lists Koinonia Representatives among the Middle School clubs and groups.",
@@ -8100,12 +8092,12 @@
       "t": "أسر من أي دين"
     },
     {
-      "text": "The school nurtures students’ spirituality “whether they come from a certain faith tradition or no faith background”.",
-      "of": "d7336d55",
+      "text": "The school says it nurtures students’ spirituality whether they come from a certain faith tradition or no faith background.",
+      "of": "54922de7",
       "at": [
         "trinity-episcopal:families.groups[0].rows[0].detail"
       ],
-      "t": "ترعى المدرسة روحانية الطلاب «سواء أتوا من تقليد إيماني معيّن أو من خلفية بلا دين»."
+      "t": "تقول المدرسة إنها ترعى روحانية الطلاب سواء أتوا من تقليد إيماني معيّن أو من خلفية بلا دين."
     },
     {
       "text": "Not to convert",
@@ -8180,12 +8172,12 @@
       "t": "المساعدة المالية"
     },
     {
-      "text": "Awards are “based on demonstrated need”, and applying “has no bearing on admission.” No faith condition is stated.",
-      "of": "bbee21f4",
+      "text": "Awards are based on demonstrated need, and the school says applying has no bearing on admission. It does not state any faith condition.",
+      "of": "5676449b",
       "at": [
         "trinity-episcopal:families.groups[0].rows[5].detail"
       ],
-      "t": "تُمنح المساعدات «بناءً على الحاجة المُثبَتة»، والتقدّم بطلبها «لا يؤثّر في القبول.» ولا يُذكر أي شرط يتعلّق بالإيمان."
+      "t": "تُمنح المساعدات بناءً على الحاجة المُثبَتة، وتقول المدرسة إن التقدّم بطلبها لا يؤثّر في القبول. ولا تذكر أي شرط يتعلّق بالإيمان."
     },
     {
       "text": "Faith Studies",
@@ -8212,12 +8204,12 @@
       "t": "الاجتماع الروحي"
     },
     {
-      "text": "“The entire Trinity Episcopal School community gathers” for K-8 Chapel on Fridays.",
-      "of": "2a739ebb",
+      "text": "The whole school gathers for K-8 Chapel on Fridays.",
+      "of": "64ecc0a0",
       "at": [
         "trinity-episcopal:families.groups[1].rows[1].detail"
       ],
-      "t": "«يجتمع مجتمع Trinity Episcopal School بأكمله» في الاجتماع الروحي لمرحلة K-8 أيام الجمعة."
+      "t": "تجتمع المدرسة كلها في الاجتماع الروحي لمرحلة K-8 أيام الجمعة."
     },
     {
       "text": "Opting out",
@@ -8268,12 +8260,12 @@
       "t": "قيم الموظفين"
     },
     {
-      "text": "Job postings ask for “a commitment to our three primary values of scholarship, diversity, and spirituality”.",
-      "of": "a3cb2463",
+      "text": "Job postings ask for a commitment to the school’s three primary values of scholarship, diversity and spirituality.",
+      "of": "7bf07069",
       "at": [
         "trinity-episcopal:families.groups[2].rows[0].detail"
       ],
-      "t": "تطلب إعلانات الوظائف «التزامًا بقيمنا الأساسية الثلاث: التحصيل العلمي، والتنوّع، والروحانية»."
+      "t": "تطلب إعلانات الوظائف التزامًا بقيم المدرسة الأساسية الثلاث: التحصيل العلمي، والتنوّع، والروحانية."
     },
     {
       "text": "Staff faith",
@@ -8381,12 +8373,12 @@
       "t": "Roof Above"
     },
     {
-      "text": "Each month, third graders “walk a mile to the Urban Ministry Center where they work with our homeless neighbors in Charlotte.”",
-      "of": "25537e65",
+      "text": "Each month, third graders walk a mile to the Urban Ministry Center, where they work with homeless neighbors in Charlotte.",
+      "of": "7c265f72",
       "at": [
         "trinity-episcopal:service.entries[3].text"
       ],
-      "t": "كل شهر، «يمشي طلاب الصف الثالث ميلًا إلى Urban Ministry Center حيث يعملون مع جيراننا الذين لا مأوى لهم في شارلوت.»"
+      "t": "كل شهر، يمشي طلاب الصف الثالث ميلًا إلى Urban Ministry Center، حيث يعملون مع الجيران الذين لا مأوى لهم في شارلوت."
     },
     {
       "text": "Children of the World Learning Center",
@@ -8413,12 +8405,12 @@
       "t": "Galilee Ministries of East Charlotte"
     },
     {
-      "text": "It serves refugees, immigrants, migrants and neighbors in East Charlotte. The school calls it “a special mission of the Episcopal Diocese of North Carolina”.",
-      "of": "b358aac3",
+      "text": "It serves refugees, immigrants, migrants and neighbors in East Charlotte. The school describes it as a special mission of the Episcopal Diocese of North Carolina.",
+      "of": "66550c91",
       "at": [
         "trinity-episcopal:service.entries[5].text"
       ],
-      "t": "تخدم اللاجئين والمهاجرين والعمّال المتنقّلين والجيران في East Charlotte. وتصفها المدرسة بأنها «إرسالية خاصة تابعة للأبرشية الأسقفية في ولاية كارولاينا الشمالية»."
+      "t": "تخدم اللاجئين والمهاجرين والعمّال المتنقّلين والجيران في East Charlotte. وتصفها المدرسة بأنها إرسالية خاصة تابعة للأبرشية الأسقفية في ولاية كارولاينا الشمالية."
     },
     {
       "text": "Feeding Our Neighbors",
@@ -8461,12 +8453,12 @@
       "t": "المناصرة والعمل الاجتماعي"
     },
     {
-      "text": "A year of advocacy work, “culminating in a capstone advocacy trip to Washington, DC.”",
-      "of": "e2db1bd7",
+      "text": "A year of advocacy work that ends with a capstone advocacy trip to Washington, DC.",
+      "of": "6b4e5fa5",
       "at": [
         "trinity-episcopal:service.entries[8].text"
       ],
-      "t": "عام من عمل المناصرة، «يُتوَّج برحلة مناصرة ختامية إلى Washington, DC.»"
+      "t": "عام من عمل المناصرة، ينتهي برحلة مناصرة تتويجية إلى Washington, DC."
     },
     {
       "text": "The trip is in the spring.",
@@ -8589,12 +8581,12 @@
       "t": "الاجتماع الروحي في يوم Grandfriends (الأجداد والأصدقاء)"
     },
     {
-      "text": "Grandfriends visit “each May”. The 2026–27 calendar has a K-8 Chapel for Grandfriends’ Day on May 7, 2027, at 10:30 a.m. in the Gym.",
-      "of": "d30a2a60",
+      "text": "Grandfriends visit each May. The 2026–27 calendar has a K-8 Chapel for Grandfriends’ Day on May 7, 2027, at 10:30 a.m. in the Gym.",
+      "of": "2fbecf25",
       "at": [
         "trinity-episcopal:parents.entries[1].text"
       ],
-      "t": "يزور الـGrandfriends المدرسة «كل شهر مايو». وفي تقويم 2026–27 اجتماع روحي لمرحلة K-8 بمناسبة يوم Grandfriends في 7 مايو 2027، في الساعة 10:30 صباحًا في الصالة الرياضية (Gym)."
+      "t": "يزور الـGrandfriends المدرسة كل شهر مايو. وفي تقويم 2026–27 اجتماع روحي لمرحلة K-8 بمناسبة يوم Grandfriends في 7 مايو 2027، في الساعة 10:30 صباحًا في الصالة الرياضية (Gym)."
     },
     {
       "text": "Serving with first graders",
@@ -8605,12 +8597,12 @@
       "t": "الخدمة مع طلاب الصف الأول"
     },
     {
-      "text": "First graders “and their parents will have the opportunity to deliver groceries to our neighbors who are unable to obtain food because of age or infirmity.”",
-      "of": "11e2f308",
+      "text": "First graders and their parents have the chance to deliver groceries to neighbors who cannot get food because of age or infirmity.",
+      "of": "66875634",
       "at": [
         "trinity-episcopal:parents.entries[2].text"
       ],
-      "t": "سيكون لطلاب الصف الأول «ولأولياء أمورهم فرصة توصيل مواد البقالة إلى جيراننا العاجزين عن الحصول على الطعام بسبب التقدّم في السن أو المرض.»"
+      "t": "تُتاح لطلاب الصف الأول ولأولياء أمورهم فرصة توصيل مواد البقالة إلى جيران لا يستطيعون الحصول على الطعام بسبب التقدّم في السن أو المرض."
     },
     {
       "text": "Driving to service partners",
@@ -8621,12 +8613,12 @@
       "t": "توصيل الطلاب إلى شركاء الخدمة"
     },
     {
-      "text": "Parents volunteer, “including driving students to their service-learning partners.”",
-      "of": "60a988bf",
+      "text": "Parents volunteer, including by driving students to their service-learning partners.",
+      "of": "443a34d9",
       "at": [
         "trinity-episcopal:parents.entries[3].text"
       ],
-      "t": "يتطوّع أولياء الأمور، «ومن ذلك توصيل الطلاب بالسيارات إلى شركائهم في التعلّم بالخدمة.»"
+      "t": "يتطوّع أولياء الأمور، ومن ذلك توصيل الطلاب بالسيارات إلى شركائهم في التعلّم بالخدمة."
     },
     {
       "text": "Questions to ask on a tour or at the follow-up conference, from what the school’s public pages leave open.",

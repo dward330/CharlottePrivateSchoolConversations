@@ -4435,3 +4435,33 @@ After School does, with a gloss at the fare.
 **Leaks report, all KEEP:** es `PORTAL` and fr `CONTACT` (the same words); `DROP-IN` in bn, te and hi.
 
 **Soft spots for a native reviewer:** "hub"; ar `دزينة` for the school's "a dozen"; "early-dismissal day".
+
+## Speak with the school, batch 1 (`voicepass`) — Phase 2, 2026-12-24
+
+383 English strings reworded in Faith & Spiritual Life, Learning Support and the Compare cells that
+restate them (398 work-file entries per locale: 196 / 144 / 58). Every one was translated as a
+**revision of its approved predecessor**, paired by path and text, never as a fresh translation.
+
+**The rule for the four batches that follow.** Where the English dropped its quote marks and scraps of
+school wording, the translation drops them too and speaks naturally. A quote still in the English
+stays a quote. Nothing puts back a "the school says" the English removed, or removes one it kept.
+
+**One untouched string changed, bn and te only:** Charlotte Catholic's Learning Support headline used an
+older word for "executive function" (bn *নির্বাহী কার্যকারিতা*, te *కార్యనిర్వాహక నైపుణ్యాలు*) above a row label
+and body using the loanword. Both now read *এক্সিকিউটিভ ফাংশন* / *ఎగ్జిక్యూటివ్ ఫంక్షన్*, as the shared row label does.
+
+**Corrected centrally, against the English:**
+- "Not all of its students are Catholic" read as "none are" in hi and fa; now hi *हर छात्र … नहीं है*, fa *چنین نیست که همهٔ …*.
+- fr "participating Catholics" was *pratiquants* ("practicing"); now *participants*.
+- it "three units" of a language was *tre anni*; now *tre unità*.
+- ar "identified" learning differences was *مشخّصة* ("diagnosed"); now *حُدِّدت*. ar "on the same page" was word for word; now *متوافقة في التوجّه*.
+
+**`check:digits`: 3 to review, all KEEPs already approved:** `.5 credit` in words in fa and ar, `1:1` as *یک‌به‌یک* in fa.
+`i18n:leaks` lists nothing from this batch.
+
+**Soft spots for a native reviewer:**
+- **"self-advocacy":** es *autodefensa* and ar *الدفاع عن الذات* can read as self-defense. it (*far valere le proprie esigenze*), te and fa
+  now use "speaking up for one's own needs" throughout.
+- **"accommodations":** it now says *adattamenti* in every reworded line; seven untouched Learning Support lines still say *accomodamenti*.
+- **"psychoeducational":** hi, bn and ht each keep two approved forms, split by school.
+- bn "make a difference for Christ" (*ইতিবাচক পরিবর্তন*); ht "immersive"; it *conta anche funzioni significative*.

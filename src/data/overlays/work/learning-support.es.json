@@ -5,12 +5,12 @@
   "note": "Translate each `text` into `t`. Leave `of` and `at` untouched — they are how the overlay is rebuilt and drift-checked.",
   "strings": [
     {
-      "text": "Providence Day’s Student Services Department has a Learning Specialist in every division and two school counselors in each. Learning Specialist services are for students “diagnosed with learning differences as well as those undergoing psychoeducational evaluations.”",
-      "of": "d76b0dde",
+      "text": "Providence Day’s Student Services Department has a Learning Specialist in every division and two school counselors in each. Learning Specialists work with students who have a diagnosed learning difference. They also work with students going through a psychoeducational evaluation (testing of how a child learns).",
+      "of": "d2b01942",
       "at": [
         "providence-day:lead.strong"
       ],
-      "t": "El Student Services Department de Providence Day tiene un/a especialista en aprendizaje (Learning Specialist) en cada división y dos consejeros escolares en cada una. Los servicios de los especialistas en aprendizaje son para estudiantes “diagnosticados con diferencias de aprendizaje, así como para quienes están en proceso de evaluación psicoeducativa”."
+      "t": "El Student Services Department de Providence Day tiene un/a especialista en aprendizaje (Learning Specialist) en cada división y dos consejeros escolares en cada una. Los especialistas en aprendizaje trabajan con estudiantes que tienen una diferencia de aprendizaje diagnosticada. También trabajan con estudiantes que están en proceso de evaluación psicoeducativa (pruebas sobre cómo aprende un niño)."
     },
     {
       "text": "Speech and occupational therapy for Lower School students, and one-on-one tutoring at every grade, are paid to the provider. No rates are published.",
@@ -96,28 +96,28 @@
       "t": "El apoyo de aprendizaje es para estudiantes con una diferencia de aprendizaje diagnosticada o con una evaluación en curso. Las familias piden las adaptaciones a los especialistas en aprendizaje."
     },
     {
-      "text": "“Services are available to students who have been diagnosed with learning differences as well as those undergoing psychoeducational evaluations.” Teachers may also consult a Learning Specialist about a student who seems to be struggling.",
-      "of": "9379f56e",
+      "text": "Services are for students who have been diagnosed with learning differences and for those going through psychoeducational evaluations. Teachers may also consult a Learning Specialist about a student who seems to be struggling.",
+      "of": "cca5eea3",
       "at": [
         "providence-day:eligibility.eligible"
       ],
-      "t": "“Los servicios están disponibles para estudiantes diagnosticados con diferencias de aprendizaje, así como para quienes están en proceso de evaluación psicoeducativa”. Los docentes también pueden consultar a un/a especialista en aprendizaje sobre un estudiante que parece tener dificultades."
+      "t": "Los servicios son para estudiantes diagnosticados con diferencias de aprendizaje y para quienes están en proceso de evaluación psicoeducativa. Los docentes también pueden consultar a un/a especialista en aprendizaje sobre un estudiante que parece tener dificultades."
     },
     {
-      "text": "The school’s pages do not say how a 504 plan or IEP from another school is handled. Families “may seek classroom and standardized testing accommodations through the Learning Specialists.”",
-      "of": "03029b4e",
+      "text": "The school does not say how it handles a 504 plan or IEP from another school. Families may ask the Learning Specialists for accommodations in the classroom and on standardized tests.",
+      "of": "0264a38c",
       "at": [
         "providence-day:eligibility.plan"
       ],
-      "t": "Las páginas de la escuela no dicen cómo se trata un plan 504 o un IEP de otra escuela. Las familias “pueden solicitar adaptaciones para el aula y para las pruebas estandarizadas a través de los especialistas en aprendizaje”."
+      "t": "La escuela no dice cómo trata un plan 504 o un IEP de otra escuela. Las familias pueden solicitar a los especialistas en aprendizaje adaptaciones para el aula y para las pruebas estandarizadas."
     },
     {
-      "text": "“In the event students require more specialized services, the Learning Specialists will work with parents and school personnel to identify appropriate outside services when necessary.”",
-      "of": "48359947",
+      "text": "If a student needs more specialized services, the Learning Specialists will work with parents and school staff to find the right outside services when necessary.",
+      "of": "73d99952",
       "at": [
         "providence-day:eligibility.scope"
       ],
-      "t": "“En caso de que los estudiantes necesiten servicios más especializados, los especialistas en aprendizaje trabajarán con los padres y el personal escolar para identificar servicios externos adecuados cuando sea necesario”."
+      "t": "Si un estudiante necesita servicios más especializados, los especialistas en aprendizaje trabajarán con los padres y el personal escolar para encontrar los servicios externos adecuados cuando sea necesario."
     },
     {
       "text": "Every service the school’s pages describe, grouped and coded by who delivers it. Learning Specialist support has no published fee; tutoring and therapy are paid to the provider. Pick your child’s need to see what applies.",
@@ -136,12 +136,12 @@
       "t": "Especialistas en aprendizaje y tutorías individuales pagadas, pero no se nombra ninguna intervención en lectura."
     },
     {
-      "text": "Lower School literacy is built on “structured literacy principles.” The PD Tutoring Program offers “one-on-one tutoring in most subject areas and at all grade levels.”",
-      "of": "2e91a65d",
+      "text": "Lower School literacy is built on structured literacy principles. The PD Tutoring Program offers one-on-one tutoring in most subject areas and at all grade levels.",
+      "of": "2d90648b",
       "at": [
         "providence-day:services.verdicts.read.body"
       ],
-      "t": "La lectoescritura en Lower School se basa en “principios de alfabetización estructurada”. El PD Tutoring Program ofrece “tutorías individuales en la mayoría de las materias y en todos los grados”."
+      "t": "La lectoescritura en Lower School se basa en principios de alfabetización estructurada. El PD Tutoring Program ofrece tutorías individuales en la mayoría de las materias y en todos los grados."
     },
     {
       "text": "Accommodations through the Learning Specialists; no executive-function coaching is named.",
@@ -152,12 +152,12 @@
       "t": "Adaptaciones a través de los especialistas en aprendizaje; no se nombra coaching de funciones ejecutivas."
     },
     {
-      "text": "Their “primary role” is to “help students become successful learners and self-advocates.” Families can request accommodations for classroom and standardized tests through them.",
-      "of": "c9ee6c56",
+      "text": "Their main role, the school says, is to help students become successful learners and self-advocates. Families can request accommodations for classroom and standardized tests through them.",
+      "of": "f3b82d82",
       "at": [
         "providence-day:services.verdicts.attn.body"
       ],
-      "t": "Su “función principal” es “ayudar a los estudiantes a convertirse en aprendices exitosos y en defensores de sí mismos”. Las familias pueden solicitar a través de ellos adaptaciones para las pruebas del aula y las pruebas estandarizadas."
+      "t": "Según la escuela, su función principal es ayudar a los estudiantes a convertirse en aprendices exitosos y en defensores de sí mismos. Las familias pueden solicitar a través de ellos adaptaciones para las pruebas del aula y las pruebas estandarizadas."
     },
     {
       "text": "No math intervention is named.",
@@ -184,12 +184,12 @@
       "t": "Terapia del habla y el lenguaje en el campus para estudiantes de Lower School, que se paga directamente al terapeuta."
     },
     {
-      "text": "“Providence Day currently contracts with two speech and language therapists.” The pages do not say whether Middle or Upper School students can be seen.",
-      "of": "ab18f863",
+      "text": "Providence Day currently contracts with two speech and language therapists. The school does not say whether Middle or Upper School students can be seen.",
+      "of": "46232e6c",
       "at": [
         "providence-day:services.verdicts.speech.body"
       ],
-      "t": "“Providence Day actualmente tiene contratados a dos terapeutas del habla y el lenguaje”. Las páginas no dicen si pueden atender a estudiantes de Middle School o Upper School."
+      "t": "Providence Day actualmente tiene contrato con dos terapeutas del habla y el lenguaje. La escuela no dice si pueden atender a estudiantes de Middle School o Upper School."
     },
     {
       "text": "Occupational therapy on campus for Lower School students; no physical therapy is listed.",
@@ -200,12 +200,12 @@
       "t": "Terapia ocupacional en el campus para estudiantes de Lower School; no figura fisioterapia."
     },
     {
-      "text": "OT covers handwriting, sensory regulation and motor skills, “on the school campus with payment from the student’s parents directly to the therapist.”",
-      "of": "079aa117",
+      "text": "OT covers handwriting, sensory regulation and motor skills. It takes place on campus, and parents pay the therapist directly.",
+      "of": "6d6c0c85",
       "at": [
         "providence-day:services.verdicts.motor.body"
       ],
-      "t": "La terapia ocupacional abarca la escritura a mano, la regulación sensorial y las habilidades motoras, “en el campus de la escuela, con pago directo de los padres del estudiante al terapeuta”."
+      "t": "La terapia ocupacional abarca la escritura a mano, la regulación sensorial y las habilidades motoras. Se hace en el campus, y los padres le pagan directamente al terapeuta."
     },
     {
       "text": "Two school counselors in each division.",
@@ -216,12 +216,12 @@
       "t": "Dos consejeros escolares en cada división."
     },
     {
-      "text": "The counseling program has three parts: “direct counseling services, indirect support services, and creating social-emotional programming for all students.” Counselors also “partner with families, therapists, and other treatment providers.”",
-      "of": "fdc3f305",
+      "text": "The counseling program has three parts. It gives direct counseling, indirect support, and programs in social-emotional learning (handling feelings and friendships) for all students. Counselors also work with families, therapists and others who treat a child.",
+      "of": "1fc914d0",
       "at": [
         "providence-day:services.verdicts.social.body"
       ],
-      "t": "El programa de orientación tiene tres partes: “servicios de orientación directa, servicios de apoyo indirecto y la creación de programas socioemocionales para todos los estudiantes”. Los consejeros también “colaboran con las familias, los terapeutas y otros proveedores de tratamiento”."
+      "t": "El programa de orientación tiene tres partes. Ofrece orientación directa, apoyo indirecto y programas de aprendizaje socioemocional (manejar los sentimientos y las amistades) para todos los estudiantes. Los consejeros también trabajan con las familias, los terapeutas y otras personas que atienden a un niño."
     },
     {
       "text": "No gifted program is described.",
@@ -266,12 +266,12 @@
       "t": "Maestros especializados"
     },
     {
-      "text": "Four Learning Specialists: one each in the Lower and Middle School and two in the Upper School. They help students “become successful learners and self-advocates.”",
-      "of": "1963d117",
+      "text": "Four Learning Specialists: one each in the Lower and Middle School and two in the Upper School. The school says they help students become successful learners and self-advocates.",
+      "of": "4b22f915",
       "at": [
         "providence-day:services.groups[0].rows[0].detail"
       ],
-      "t": "Cuatro especialistas en aprendizaje: uno/a en Lower School, uno/a en Middle School y dos en Upper School. Ayudan a los estudiantes a “convertirse en aprendices exitosos y en defensores de sí mismos”."
+      "t": "Cuatro especialistas en aprendizaje: uno/a en Lower School, uno/a en Middle School y dos en Upper School. La escuela dice que ayudan a los estudiantes a convertirse en aprendices exitosos y en defensores de sí mismos."
     },
     {
       "text": "Reading intervention",
@@ -287,12 +287,12 @@
       "t": "Intervención en lectura"
     },
     {
-      "text": "No reading intervention is named. Lower School literacy is built on “structured literacy principles.”",
-      "of": "1022df67",
+      "text": "The school does not name a reading intervention. Lower School literacy is built on structured literacy principles.",
+      "of": "0f955711",
       "at": [
         "providence-day:services.groups[0].rows[1].detail"
       ],
-      "t": "No se nombra ninguna intervención en lectura. La lectoescritura en Lower School se basa en “principios de alfabetización estructurada”."
+      "t": "La escuela no nombra ninguna intervención en lectura. La lectoescritura en Lower School se basa en principios de alfabetización estructurada."
     },
     {
       "text": "Math intervention",
@@ -328,12 +328,12 @@
       "t": "Instrucción 1:1 / en grupos pequeños"
     },
     {
-      "text": "The PD Tutoring Program offers “one-on-one tutoring in most subject areas and at all grade levels,” before and after school. Parents pay the tutor weekly or monthly; no rate is published.",
-      "of": "731cf871",
+      "text": "The PD Tutoring Program offers one-on-one tutoring in most subject areas and at all grade levels, before and after school. Parents pay the tutor weekly or monthly; no rate is published.",
+      "of": "3a87a9e2",
       "at": [
         "providence-day:services.groups[0].rows[3].detail"
       ],
-      "t": "El PD Tutoring Program ofrece “tutorías individuales en la mayoría de las materias y en todos los grados”, antes y después del horario escolar. Los padres pagan al tutor cada semana o cada mes; no se publica ninguna tarifa."
+      "t": "El PD Tutoring Program ofrece tutorías individuales en la mayoría de las materias y en todos los grados, antes y después de clases. Los padres le pagan al tutor cada semana o cada mes; no se publica ninguna tarifa."
     },
     {
       "text": "Executive-function coaching",
@@ -397,13 +397,13 @@
       "t": "Adaptaciones y plan de aprendizaje"
     },
     {
-      "text": "Families “may seek classroom and standardized testing accommodations through the Learning Specialists.”",
-      "of": "1609e11f",
+      "text": "Families may ask the Learning Specialists for accommodations in the classroom and on standardized tests.",
+      "of": "073fb12d",
       "at": [
         "providence-day:services.groups[0].rows[6].detail",
         "providence-day:testing.entries[2].text"
       ],
-      "t": "Las familias “pueden solicitar adaptaciones para el aula y para las pruebas estandarizadas a través de los especialistas en aprendizaje”."
+      "t": "Las familias pueden solicitar a los especialistas en aprendizaje adaptaciones para el aula y para las pruebas estandarizadas."
     },
     {
       "text": "Specially designed instruction",
@@ -492,12 +492,12 @@
       "t": "Terapia del habla y lenguaje"
     },
     {
-      "text": "“Providence Day currently contracts with two speech and language therapists.” Sessions are on campus for Lower School students, and parents pay the clinician directly.",
-      "of": "76185204",
+      "text": "Providence Day currently contracts with two speech and language therapists. Sessions are on campus for Lower School students, and parents pay the clinician directly.",
+      "of": "09c58953",
       "at": [
         "providence-day:services.groups[1].rows[0].detail"
       ],
-      "t": "“Providence Day actualmente tiene contratados a dos terapeutas del habla y el lenguaje”. Las sesiones son en el campus para estudiantes de Lower School, y los padres pagan directamente al terapeuta."
+      "t": "Providence Day actualmente tiene contrato con dos terapeutas del habla y el lenguaje. Las sesiones son en el campus para los estudiantes de Lower School, y los padres le pagan directamente al terapeuta."
     },
     {
       "text": "Occupational therapy",
@@ -513,12 +513,12 @@
       "t": "Terapia ocupacional"
     },
     {
-      "text": "For Lower School students, on campus, “with payment from the student’s parents directly to the therapist.”",
-      "of": "586dbf3d",
+      "text": "For Lower School students, on campus. Parents pay the therapist directly.",
+      "of": "37b2a363",
       "at": [
         "providence-day:services.groups[1].rows[1].detail"
       ],
-      "t": "Para estudiantes de Lower School, en el campus, “con pago directo de los padres del estudiante al terapeuta”."
+      "t": "Para estudiantes de Lower School, en el campus. Los padres le pagan directamente al terapeuta."
     },
     {
       "text": "Physical therapy",
@@ -555,12 +555,12 @@
       "t": "Identificación temprana"
     },
     {
-      "text": "Teachers “may also consult with the Learning Specialist” when a learning difference may be holding a student back. Counselors work with teachers and parents on “early identification and intervention.” No screening program is described.",
-      "of": "8a07b8c5",
+      "text": "Teachers may also consult the Learning Specialist when a learning difference may be holding a student back. Counselors work with teachers and parents to spot needs early and step in. The school does not describe a screening program.",
+      "of": "44438795",
       "at": [
         "providence-day:services.groups[2].rows[0].detail"
       ],
-      "t": "Los docentes “también pueden consultar con el/la especialista en aprendizaje” cuando una posible diferencia de aprendizaje puede estar frenando a un estudiante. Los consejeros trabajan con los docentes y los padres en la “identificación e intervención tempranas”. No se describe ningún programa de evaluación inicial."
+      "t": "Los docentes también pueden consultar con el/la especialista en aprendizaje cuando una diferencia de aprendizaje puede estar frenando a un estudiante. Los consejeros trabajan con los docentes y los padres para detectar las necesidades temprano e intervenir. La escuela no describe ningún programa de evaluación inicial."
     },
     {
       "text": "Testing accommodations",
@@ -623,12 +623,12 @@
       "t": "Evaluación psicoeducativa"
     },
     {
-      "text": "The school serves students “undergoing psychoeducational evaluations” but does not say who carries them out.",
-      "of": "088aef0c",
+      "text": "The school serves students going through psychoeducational evaluations, but it does not say who carries them out.",
+      "of": "8d83e531",
       "at": [
         "providence-day:services.groups[2].rows[3].detail"
       ],
-      "t": "La escuela atiende a estudiantes “en proceso de evaluación psicoeducativa”, pero no dice quién realiza esas evaluaciones."
+      "t": "La escuela atiende a estudiantes que están en proceso de evaluación psicoeducativa, pero no dice quién realiza las evaluaciones."
     },
     {
       "text": "Wellness & health",
@@ -657,12 +657,12 @@
       "t": "Consejería y apoyo emocional"
     },
     {
-      "text": "Two school counselors in each division offer “direct counseling services,” and Middle and Upper School students meet in small Advisory groups.",
-      "of": "1d7ee7d9",
+      "text": "Two school counselors in each division offer direct counseling, and Middle and Upper School students meet in small Advisory groups.",
+      "of": "75665650",
       "at": [
         "providence-day:services.groups[3].rows[0].detail"
       ],
-      "t": "Dos consejeros escolares en cada división ofrecen “servicios de orientación directa”, y los estudiantes de Middle School y Upper School se reúnen en pequeños grupos de Advisory."
+      "t": "Dos consejeros escolares en cada división ofrecen orientación directa, y los estudiantes de Middle School y Upper School se reúnen en pequeños grupos de Advisory."
     },
     {
       "text": "Emotional & behavioral intervention",
@@ -691,12 +691,12 @@
       "t": "Recursos para crisis"
     },
     {
-      "text": "No crisis lines are listed. School counselors are trained in “crisis prevention and intervention.”",
-      "of": "dd59ef16",
+      "text": "The school does not list crisis lines. School counselors are trained in crisis prevention and intervention.",
+      "of": "387fdfde",
       "at": [
         "providence-day:services.groups[3].rows[2].detail"
       ],
-      "t": "No figuran líneas de crisis. Los consejeros escolares están formados en “prevención e intervención en crisis”."
+      "t": "La escuela no menciona líneas de crisis. Los consejeros escolares están capacitados en prevención e intervención en crisis."
     },
     {
       "text": "School psychologist",
@@ -877,12 +877,12 @@
       "t": "Consulta de los docentes"
     },
     {
-      "text": "Teachers “may also consult with the Learning Specialist when a potential learning difference may be interfering with a student’s academic progress.”",
-      "of": "a84893f8",
+      "text": "Teachers may also consult the Learning Specialist when a possible learning difference may be getting in the way of a student’s progress in class.",
+      "of": "1a23a5ab",
       "at": [
         "providence-day:testing.entries[0].text"
       ],
-      "t": "Los docentes “también pueden consultar con el/la especialista en aprendizaje cuando una posible diferencia de aprendizaje pueda estar interfiriendo con el progreso académico de un estudiante”."
+      "t": "Los docentes también pueden consultar con el/la especialista en aprendizaje cuando una posible diferencia de aprendizaje puede estar dificultando el progreso de un estudiante en clase."
     },
     {
       "text": "Counselors’ early identification",
@@ -893,12 +893,12 @@
       "t": "Identificación temprana por parte de los consejeros"
     },
     {
-      "text": "School counselors “collaborate with teachers and parents on early identification and intervention of children’s academic and social-emotional needs.”",
-      "of": "c2c34dc3",
+      "text": "School counselors work with teachers and parents to spot a child’s academic, social and emotional needs early and step in.",
+      "of": "6b98d72f",
       "at": [
         "providence-day:testing.entries[1].text"
       ],
-      "t": "Los consejeros escolares “colaboran con los docentes y los padres en la identificación e intervención tempranas de las necesidades académicas y socioemocionales de los niños”."
+      "t": "Los consejeros escolares trabajan con los docentes y los padres para detectar temprano las necesidades académicas, sociales y emocionales de un niño e intervenir."
     },
     {
       "text": "Accommodations",
@@ -917,12 +917,12 @@
       "t": "No se indica quién presenta las solicitudes ante College Board y ACT."
     },
     {
-      "text": "Services cover students “undergoing psychoeducational evaluations,” but the pages do not say who carries them out or whether the school keeps a list of evaluators.",
-      "of": "d56f3086",
+      "text": "Services cover students going through psychoeducational evaluations. The school does not say who carries them out or whether it keeps a list of evaluators.",
+      "of": "441fb715",
       "at": [
         "providence-day:testing.entries[3].text"
       ],
-      "t": "Los servicios abarcan a estudiantes “en proceso de evaluación psicoeducativa”, pero las páginas no dicen quién realiza esas evaluaciones ni si la escuela tiene una lista de evaluadores."
+      "t": "Los servicios abarcan a estudiantes en proceso de evaluación psicoeducativa. La escuela no dice quién realiza esas evaluaciones ni si tiene una lista de evaluadores."
     },
     {
       "text": "Documents for an existing plan",
@@ -1173,12 +1173,12 @@
       "t": "7 de diciembre de 2026"
     },
     {
-      "text": "Charlotte Catholic runs two programs: the Academic Achievement Program, formerly the Learning Support Program, for students with a psychologist’s DSM diagnosis, and the Options/Pathways Program, “tailored specifically for students with developmental disabilities.”",
-      "of": "4bfa9727",
+      "text": "Charlotte Catholic runs two programs. The Academic Achievement Program, formerly the Learning Support Program, is for students with a psychologist’s DSM diagnosis. The Options/Pathways Program is designed for students with developmental disabilities.",
+      "of": "eb17a6e6",
       "at": [
         "charlotte-catholic:lead.strong"
       ],
-      "t": "Charlotte Catholic tiene dos programas: el Academic Achievement Program, antes llamado Learning Support Program, para estudiantes con un diagnóstico DSM emitido por un psicólogo, y el Options/Pathways Program, “diseñado específicamente para estudiantes con discapacidades del desarrollo”."
+      "t": "Charlotte Catholic tiene dos programas. El Academic Achievement Program, antes llamado Learning Support Program, es para estudiantes con un diagnóstico DSM emitido por un psicólogo. El Options/Pathways Program está diseñado para estudiantes con discapacidades del desarrollo."
     },
     {
       "text": "Academic Achievement has no published fee. The Options Program has its own 2026-27 tuition rate.",
@@ -1261,20 +1261,20 @@
       "t": "El Academic Achievement Program atiende a estudiantes con un diagnóstico y pruebas recientes; el Options/Pathways Program atiende a estudiantes con discapacidades del desarrollo."
     },
     {
-      "text": "Students are eligible for Academic Achievement “if they have completed Psychoeducational Assessment and have received a DSM diagnosis from a psychologist,” with testing dated “within the last 3 years.” The Options/Pathways Program is “tailored specifically for students with developmental disabilities.”",
-      "of": "7868f4df",
+      "text": "Students are eligible for Academic Achievement if they have completed a Psychoeducational Assessment and have a DSM diagnosis from a psychologist. The testing must be dated within the last 3 years. The Options/Pathways Program is tailored specifically for students with developmental disabilities.",
+      "of": "497d8395",
       "at": [
         "charlotte-catholic:eligibility.eligible"
       ],
-      "t": "Los estudiantes pueden acceder a Academic Achievement “si han completado una evaluación psicoeducativa y han recibido un diagnóstico DSM de un psicólogo”, con pruebas realizadas “en los últimos 3 años”. El Options/Pathways Program está “diseñado específicamente para estudiantes con discapacidades del desarrollo”."
+      "t": "Los estudiantes pueden acceder a Academic Achievement si han completado una evaluación psicoeducativa y tienen un diagnóstico DSM de un psicólogo. Las pruebas deben ser de los últimos 3 años. El Options/Pathways Program está diseñado específicamente para estudiantes con discapacidades del desarrollo."
     },
     {
-      "text": "The school’s pages do not mention 504 plans or IEPs. Eligibility rests on a Psychoeducational or Neurological Assessment; with another type of assessment, “more documentation may be requested and required.” Approved accommodations are recorded in a “Student Accommodation Plan.”",
-      "of": "5f94b9a5",
+      "text": "The school’s pages do not mention 504 plans or IEPs. Eligibility rests on a Psychoeducational or Neurological Assessment. With another type of assessment, the school may ask for and require more documentation. Approved accommodations are recorded in a Student Accommodation Plan.",
+      "of": "4fe6987c",
       "at": [
         "charlotte-catholic:eligibility.plan"
       ],
-      "t": "Las páginas de la escuela no mencionan planes 504 ni IEP. La elegibilidad se basa en una evaluación psicoeducativa o neurológica; con otro tipo de evaluación, “se puede solicitar y exigir más documentación”. Las adaptaciones aprobadas se registran en un “Student Accommodation Plan”."
+      "t": "Las páginas de la escuela no mencionan planes 504 ni IEP. La elegibilidad se basa en una evaluación psicoeducativa o neurológica. Con otro tipo de evaluación, la escuela puede solicitar y exigir más documentación. Las adaptaciones aprobadas se registran en un Student Accommodation Plan."
     },
     {
       "text": "“Students who are disabled in any way will be accepted if the school program and educational facilities are able to effectively meet the needs of the student.” The program’s last goal is “To provide parents with information regarding other educational opportunities should we be unable to meet the needs of a student.”",
@@ -1285,12 +1285,12 @@
       "t": "“Se aceptará a los estudiantes con cualquier tipo de discapacidad si el programa y las instalaciones educativas de la escuela pueden atender eficazmente sus necesidades.” El último objetivo del programa es “brindar a los padres información sobre otras opciones educativas en caso de que no podamos atender las necesidades de un estudiante”."
     },
     {
-      "text": "College Board and ACT accommodations are “an external process”: “Decisions on these accommodations ARE NOT made by Charlotte Catholic High School staff.”",
-      "of": "4c881905",
+      "text": "College Board and ACT accommodations are decided outside the school. Charlotte Catholic High School staff do not make those decisions.",
+      "of": "3a37f9a9",
       "at": [
         "charlotte-catholic:eligibility.note"
       ],
-      "t": "Las adaptaciones del College Board y del ACT son “un proceso externo”: “Las decisiones sobre estas adaptaciones NO las toma el personal de Charlotte Catholic High School”."
+      "t": "Las adaptaciones del College Board y del ACT se deciden fuera de la escuela. El personal de Charlotte Catholic High School no toma esas decisiones."
     },
     {
       "text": "Every service the school’s pages describe, grouped and coded by who delivers it. Academic Achievement has no published fee; the Options Program has its own tuition rate. Pick your child’s need to see what applies.",
@@ -1309,12 +1309,12 @@
       "t": "Adaptaciones y apoyo en grupos pequeños, pero ningún método de lectura con nombre."
     },
     {
-      "text": "Program teachers provide “individual, small group, and/or push-in support.” No reading-intervention method is named for Academic Achievement students; Options Program students take “Specialized English and Mathematics courses.”",
-      "of": "2cb32272",
+      "text": "Program teachers provide individual, small-group or push-in support, or a mix. No reading-intervention method is named for Academic Achievement students. Options Program students take specialized English and math courses.",
+      "of": "4de4207a",
       "at": [
         "charlotte-catholic:services.verdicts.read.body"
       ],
-      "t": "Los docentes del programa brindan “apoyo individual, en grupos pequeños o dentro del aula”. No se nombra ningún método de intervención en lectura para los estudiantes de Academic Achievement; los estudiantes del Options Program cursan “cursos especializados de inglés y matemáticas”."
+      "t": "Los docentes del programa brindan apoyo individual, en grupos pequeños o dentro del aula, o una combinación. No se nombra ningún método de intervención en lectura para los estudiantes de Academic Achievement. Los estudiantes del Options Program toman cursos especializados de inglés y matemáticas."
     },
     {
       "text": "A one-semester Academic Skills course in executive function (planning, organizing and focus skills), then Guided Academic Support.",
@@ -1325,12 +1325,12 @@
       "t": "Un curso semestral de Academic Skills sobre funciones ejecutivas (habilidades de planificación, organización y concentración) y, después, Guided Academic Support."
     },
     {
-      "text": "Academic Skills (508, 509) teaches “executive function strategies and self-advocacy.” Guided Academic Support (511) follows in grades 10–12 for Academic Achievement students “with a GPA 2.9 or below.”",
-      "of": "08e8e739",
+      "text": "Academic Skills (508, 509) teaches executive function (planning, organizing and focus) strategies and self-advocacy. Guided Academic Support (511) follows in grades 10–12 for Academic Achievement students with a GPA of 2.9 or below.",
+      "of": "9ca4f9ef",
       "at": [
         "charlotte-catholic:services.verdicts.attn.body"
       ],
-      "t": "Academic Skills (508, 509) enseña “estrategias de funciones ejecutivas y autodefensa”. Guided Academic Support (511) sigue en los grados 10–12 para los estudiantes de Academic Achievement “con un GPA de 2.9 o inferior”."
+      "t": "Academic Skills (508, 509) enseña estrategias de funciones ejecutivas (planificar, organizarse y concentrarse) y autodefensa. Guided Academic Support (511) sigue en los grados 10–12 para los estudiantes de Academic Achievement con un GPA de 2.9 o inferior."
     },
     {
       "text": "No math intervention for Academic Achievement students; life-skills math in the Options Program.",
@@ -1389,12 +1389,12 @@
       "t": "Un/a Director/a de Orientación y cinco consejeros escolares, un/a consejero/a de intervención en salud mental y una página de recursos para crisis."
     },
     {
-      "text": "The Mental Health Interventionist “works with students referred by the School Counselors to assess and provide in-depth short-term counseling.” The crisis page lists the 988 Suicide & Crisis Lifeline and the North Carolina Peer Warmline.",
-      "of": "7448e8f1",
+      "text": "The Mental Health Interventionist works with students the school counselors refer, assessing them and providing in-depth short-term counseling. The crisis page lists the 988 Suicide & Crisis Lifeline and the North Carolina Peer Warmline.",
+      "of": "0d6f58ac",
       "at": [
         "charlotte-catholic:services.verdicts.social.body"
       ],
-      "t": "El/la especialista en intervención en salud mental “trabaja con los estudiantes derivados por los consejeros escolares para evaluarlos y brindarles orientación a corto plazo en profundidad”. La página de crisis incluye la 988 Suicide & Crisis Lifeline y la North Carolina Peer Warmline."
+      "t": "El/la especialista en intervención en salud mental trabaja con los estudiantes que derivan los consejeros escolares: los evalúa y les brinda orientación a corto plazo en profundidad. La página de crisis incluye la 988 Suicide & Crisis Lifeline y la North Carolina Peer Warmline."
     },
     {
       "text": "No gifted program, but an honors pathway.",
@@ -1405,12 +1405,12 @@
       "t": "No hay programa para estudiantes dotados, pero sí una vía de honores."
     },
     {
-      "text": "The St. Augustine Scholars Program is a “four-year honors pathway.” No gifted identification or services are described.",
-      "of": "657ad6d4",
+      "text": "The St. Augustine Scholars Program is a four-year honors pathway. No gifted identification or services are described.",
+      "of": "bc8ddb85",
       "at": [
         "charlotte-catholic:services.verdicts.gifted.body"
       ],
-      "t": "El St. Augustine Scholars Program es una “vía de honores de cuatro años”. No se describe ninguna identificación ni servicio para estudiantes dotados."
+      "t": "El St. Augustine Scholars Program es una vía de honores de cuatro años. No se describe ninguna identificación ni servicio para estudiantes dotados."
     },
     {
       "text": "Three Academic Achievement Program teachers, one each for 9th grade, 10th grade, and 11th and 12th grade, plus a test coordinator and a testing proctor. The Options/Pathways Program has its own co-directors and staff.",
@@ -1437,20 +1437,20 @@
       "t": "No se describe intervención en matemáticas para los estudiantes de Academic Achievement. Los estudiantes del Options Program cursan matemáticas para la vida diaria."
     },
     {
-      "text": "Program teachers provide “individual, small group, and/or push-in support” for students who need the most help.",
-      "of": "7a34c7b5",
+      "text": "Program teachers provide individual, small-group or push-in support, or a mix, for students who need the most help.",
+      "of": "1eaa76ef",
       "at": [
         "charlotte-catholic:services.groups[0].rows[3].detail"
       ],
-      "t": "Los docentes del programa brindan “apoyo individual, en grupos pequeños o dentro del aula” a los estudiantes que más ayuda necesitan."
+      "t": "Los docentes del programa brindan apoyo individual, en grupos pequeños o dentro del aula, o una combinación, a los estudiantes que más ayuda necesitan."
     },
     {
-      "text": "The Academic Skills course teaches “executive function strategies and self-advocacy alongside lessons that develop independent work habits and effective time management and organizational skills.”",
-      "of": "f75783e1",
+      "text": "The Academic Skills course teaches executive function (planning, organizing and focus) strategies and self-advocacy. Its lessons also build independent work habits, time management and organizational skills.",
+      "of": "32172fce",
       "at": [
         "charlotte-catholic:services.groups[0].rows[4].detail"
       ],
-      "t": "El curso Academic Skills enseña “estrategias de funciones ejecutivas y autodefensa junto con lecciones que desarrollan hábitos de trabajo independiente y una gestión eficaz del tiempo y habilidades de organización”."
+      "t": "El curso Academic Skills enseña estrategias de funciones ejecutivas (planificar, organizarse y concentrarse) y autodefensa. Sus lecciones también desarrollan hábitos de trabajo independiente, gestión del tiempo y habilidades de organización."
     },
     {
       "text": "Academic Skills (508 for grades 9–10, 509 for grades 11–12) is a one-semester elective, weighted A = 4. Guided Academic Support (511) follows in grades 10–12 and is not weighted into the GPA.",
@@ -1461,20 +1461,20 @@
       "t": "Academic Skills (508 para los grados 9–10, 509 para los grados 11–12) es una optativa semestral, ponderada A = 4. Guided Academic Support (511) sigue en los grados 10–12 y no cuenta en el GPA."
     },
     {
-      "text": "The program’s goals include “Identify, provide, and assess accommodations and interventions,” and approved accommodations are recorded in a “Student Accommodation Plan.”",
-      "of": "f74d7515",
+      "text": "The program aims to identify, provide and assess accommodations and interventions. Approved accommodations are recorded in a Student Accommodation Plan.",
+      "of": "fa3d6009",
       "at": [
         "charlotte-catholic:services.groups[0].rows[6].detail"
       ],
-      "t": "Entre los objetivos del programa figura “identificar, ofrecer y evaluar adaptaciones e intervenciones”, y las adaptaciones aprobadas se registran en un “Student Accommodation Plan”."
+      "t": "El programa busca identificar, ofrecer y evaluar adaptaciones e intervenciones. Las adaptaciones aprobadas se registran en un Student Accommodation Plan."
     },
     {
-      "text": "Options Program only: a “Life Skills Curriculum” of “Specialized English and Mathematics courses,” alongside classes with peers.",
-      "of": "07222197",
+      "text": "Options Program only: a life skills curriculum of specialized English and math courses, alongside classes with peers.",
+      "of": "d68e34dd",
       "at": [
         "charlotte-catholic:services.groups[0].rows[7].detail"
       ],
-      "t": "Solo en el Options Program: un “currículo de habilidades para la vida” con “cursos especializados de inglés y matemáticas”, junto con clases con sus compañeros."
+      "t": "Solo en el Options Program: un currículo de habilidades para la vida con cursos especializados de inglés y matemáticas, junto con clases con sus compañeros."
     },
     {
       "text": "Options Program only, for students with developmental disabilities. 2026-27 tuition is $24,077 at the Community rate and $18,345 at the Participating Catholic rate, in place of the standard $21,562 and $15,041. Graduates receive a Certificate of Achievement, and the Pathways Program extends support two years beyond high school.",
@@ -1485,12 +1485,12 @@
       "t": "Solo en el Options Program, para estudiantes con discapacidades del desarrollo. La matrícula 2026-27 es de $24,077 con la tarifa de comunidad y de $18,345 con la tarifa católica participante, en lugar de las tarifas estándar de $21,562 y $15,041. Los graduados reciben un Certificate of Achievement, y el Pathways Program extiende el apoyo dos años más allá de la escuela secundaria."
     },
     {
-      "text": "No gifted program is described. The St. Augustine Scholars Program is a “four-year honors pathway.”",
-      "of": "ee452c89",
+      "text": "No gifted program is described. The St. Augustine Scholars Program is a four-year honors pathway.",
+      "of": "c389620c",
       "at": [
         "charlotte-catholic:services.groups[0].rows[9].detail"
       ],
-      "t": "No se describe ningún programa para estudiantes dotados. El St. Augustine Scholars Program es una “vía de honores de cuatro años”."
+      "t": "No se describe ningún programa para estudiantes dotados. El St. Augustine Scholars Program es una vía de honores de cuatro años."
     },
     {
       "text": "A Psychoeducational or Neurological Assessment dated within the last three years, and a DSM diagnosis from a psychologist, submitted with the program application.",
@@ -1517,12 +1517,12 @@
       "t": "No se describe ningún proceso de detección."
     },
     {
-      "text": "SAT and ACT Special Testing is “directly administered through Academic Achievement.” The school is a national test center for the SAT but not the ACT.",
-      "of": "6b7967fa",
+      "text": "SAT and ACT Special Testing is given directly through Academic Achievement. The school is a national test center for the SAT but not the ACT.",
+      "of": "a84a1ae7",
       "at": [
         "charlotte-catholic:services.groups[2].rows[1].detail"
       ],
-      "t": "La Special Testing del SAT y del ACT se “administra directamente a través de Academic Achievement”. La escuela es centro nacional de examen del SAT, pero no del ACT."
+      "t": "La Special Testing del SAT y del ACT se administra directamente a través de Academic Achievement. La escuela es centro nacional de examen del SAT, pero no del ACT."
     },
     {
       "text": "Course placement for 9th graders uses High School Placement Test results, with middle school grades and records.",
@@ -1541,20 +1541,20 @@
       "t": "Se realiza fuera de la escuela. La escuela ofrece a las familias una lista de 12 evaluadores, pero no los respalda."
     },
     {
-      "text": "Five school counselors, assigned by last name and kept for all four years, help with “personal, emotional, or social concerns.” A Director of Counseling counsels new students in grades 10–12.",
-      "of": "66c341f9",
+      "text": "Five school counselors, assigned by last name and kept for all four years, help with personal, emotional or social concerns. A Director of Counseling counsels new students in grades 10–12.",
+      "of": "9c5b6cc8",
       "at": [
         "charlotte-catholic:services.groups[3].rows[0].detail"
       ],
-      "t": "Cinco consejeros escolares, asignados por apellido y que se mantienen durante los cuatro años, ayudan con “inquietudes personales, emocionales o sociales”. Un director de orientación (Director of Counseling) atiende a los estudiantes nuevos de los grados 10–12."
+      "t": "Cinco consejeros escolares, asignados por apellido y los mismos durante los cuatro años, ayudan con inquietudes personales, emocionales o sociales. Un/a director/a de orientación (Director of Counseling) atiende a los estudiantes nuevos de los grados 10–12."
     },
     {
-      "text": "A Mental Health Interventionist provides “in-depth short-term counseling” to students referred by their counselors.",
-      "of": "1fcc9f4c",
+      "text": "A Mental Health Interventionist provides in-depth short-term counseling to students referred by their counselors.",
+      "of": "ad352c0d",
       "at": [
         "charlotte-catholic:services.groups[3].rows[1].detail"
       ],
-      "t": "Un/a especialista en intervención en salud mental brinda “orientación a corto plazo en profundidad” a los estudiantes derivados por sus consejeros."
+      "t": "Un/a especialista en intervención en salud mental brinda orientación a corto plazo en profundidad a los estudiantes derivados por sus consejeros."
     },
     {
       "text": "The school’s crisis page lists the 988 Suicide & Crisis Lifeline and the North Carolina Peer Warmline (855-733-7762).",
@@ -1581,12 +1581,12 @@
       "t": "Las páginas de la escuela no incluyen terapia del habla y el lenguaje, ocupacional ni física. La terapia ocupacional y la física aparecen solo como términos en el glosario de Academic Achievement."
     },
     {
-      "text": "When necessary, school counselors “refer students to other professionals for assistance in meeting their personal and academic needs.”",
-      "of": "34e8f397",
+      "text": "When necessary, school counselors refer students to other professionals who can help with their personal and academic needs.",
+      "of": "c518b304",
       "at": [
         "charlotte-catholic:therapy.note"
       ],
-      "t": "Cuando es necesario, los consejeros escolares “derivan a los estudiantes a otros profesionales para que los ayuden a atender sus necesidades personales y académicas”."
+      "t": "Cuando es necesario, los consejeros escolares derivan a los estudiantes a otros profesionales que pueden ayudarlos con sus necesidades personales y académicas."
     },
     {
       "text": "A family applies with recent outside testing, and the Academic Achievement team reviews it for eligibility. The school publishes no screening process of its own.",
@@ -1605,28 +1605,28 @@
       "t": "Solicitud y revisión de elegibilidad"
     },
     {
-      "text": "Families start with the Academic Achievement Program Application. A Psychoeducational or Neurological Assessment “will be reviewed for eligibility” if it is dated within the last three years.",
-      "of": "3fff1680",
+      "text": "Families start with the Academic Achievement Program Application. The school reviews a Psychoeducational or Neurological Assessment for eligibility if it is dated within the last three years.",
+      "of": "3992a76b",
       "at": [
         "charlotte-catholic:testing.entries[0].text"
       ],
-      "t": "Las familias empiezan con la Academic Achievement Program Application. Una evaluación psicoeducativa o neurológica “se revisará para determinar la elegibilidad” si tiene una antigüedad máxima de tres años."
+      "t": "Las familias empiezan con la Academic Achievement Program Application. La escuela revisa una evaluación psicoeducativa o neurológica para determinar la elegibilidad si tiene una antigüedad máxima de tres años."
     },
     {
-      "text": "Who makes the final decision is not stated. The Academic Skills course lists its prerequisite as “Recommendation from an Academic Achievement teacher and grade evaluation.”",
-      "of": "460ec1ea",
+      "text": "The school does not say who makes the final decision. The Academic Skills course calls for a recommendation from an Academic Achievement teacher and a grade evaluation.",
+      "of": "6f8759ee",
       "at": [
         "charlotte-catholic:testing.entries[0].muted"
       ],
-      "t": "No se indica quién toma la decisión final. El curso Academic Skills tiene como requisito previo una “recomendación de un docente de Academic Achievement y una evaluación de calificaciones”."
+      "t": "La escuela no dice quién toma la decisión final. El curso Academic Skills pide una recomendación de un docente de Academic Achievement y una evaluación de calificaciones."
     },
     {
-      "text": "Done by outside providers. The Assessments page lists 12 psychoeducational evaluators, and the school states: “WE DO NOT ENDORSE, RECOMMEND, OR GUARANTEE” them.",
-      "of": "ab744549",
+      "text": "Done by outside providers. The school’s Assessments page lists 12 psychoeducational evaluators as a resource. The school does not endorse, recommend or guarantee them.",
+      "of": "aca96928",
       "at": [
         "charlotte-catholic:testing.entries[1].text"
       ],
-      "t": "Lo realizan proveedores externos. La página Assessments enumera 12 evaluadores psicoeducativos, y la escuela afirma: “NO RESPALDAMOS, RECOMENDAMOS NI GARANTIZAMOS” a ninguno de ellos."
+      "t": "La realizan proveedores externos. La página Assessments de la escuela enumera 12 evaluadores psicoeducativos como recurso. La escuela no los respalda, recomienda ni garantiza."
     },
     {
       "text": "The Handbook refers families to a parent support policy for testing and evaluations; that policy is not published.",
@@ -1645,12 +1645,12 @@
       "t": "Student Accommodation Plan"
     },
     {
-      "text": "Approved accommodations are recorded in a “Student Accommodation Plan.” Ending support needs a signed consent form, and “reinstatement of special needs support services is not automatic.”",
-      "of": "56bcd693",
+      "text": "Approved accommodations are recorded in a Student Accommodation Plan. Ending support needs a signed consent form, and getting special needs support services back later is not automatic.",
+      "of": "e582700e",
       "at": [
         "charlotte-catholic:testing.entries[2].text"
       ],
-      "t": "Las adaptaciones aprobadas se registran en un “Student Accommodation Plan”. Para poner fin al apoyo se necesita un formulario de consentimiento firmado, y “la reincorporación a los servicios de apoyo para necesidades especiales no es automática”."
+      "t": "Las adaptaciones aprobadas se registran en un Student Accommodation Plan. Para poner fin al apoyo se necesita un formulario de consentimiento firmado, y recuperar después los servicios de apoyo para necesidades especiales no es automático."
     },
     {
       "text": "SAT and ACT Special Testing",
@@ -1661,20 +1661,20 @@
       "t": "Special Testing del SAT y del ACT"
     },
     {
-      "text": "For students whose College Board or ACT accommodations require Special Testing, the test “will be directly administered through Academic Achievement.” A school coordinator submits SAT requests, and ACT needs the school’s consent form on file.",
-      "of": "081f254c",
+      "text": "For students whose College Board or ACT accommodations require Special Testing, the test is given directly through Academic Achievement. A school coordinator submits SAT requests, and ACT needs the school’s consent form on file.",
+      "of": "05e920f8",
       "at": [
         "charlotte-catholic:testing.entries[3].text"
       ],
-      "t": "Para los estudiantes cuyas adaptaciones del College Board o del ACT requieren Special Testing, el examen “se administrará directamente a través de Academic Achievement”. Un/a coordinador/a de la escuela presenta las solicitudes del SAT, y para el ACT se necesita el formulario de consentimiento de la escuela en el expediente."
+      "t": "Para los estudiantes cuyas adaptaciones del College Board o del ACT requieren Special Testing, el examen se administra directamente a través de Academic Achievement. Un/a coordinador/a de la escuela presenta las solicitudes del SAT, y para el ACT se necesita el formulario de consentimiento de la escuela en el expediente."
     },
     {
-      "text": "Accommodation decisions “ARE NOT made by Charlotte Catholic High School staff.” Special Testing dates for this year are listed as TBA.",
-      "of": "a03c7227",
+      "text": "Charlotte Catholic High School staff do not make the accommodation decisions. Special Testing dates for this year are listed as TBA.",
+      "of": "3f085d46",
       "at": [
         "charlotte-catholic:testing.entries[3].muted"
       ],
-      "t": "Las decisiones sobre adaptaciones “NO las toma el personal de Charlotte Catholic High School”. Las fechas de Special Testing de este año figuran como TBA."
+      "t": "El personal de Charlotte Catholic High School no toma las decisiones sobre adaptaciones. Las fechas de Special Testing de este año figuran como TBA."
     },
     {
       "text": "Screening",
@@ -1685,12 +1685,12 @@
       "t": "Detección"
     },
     {
-      "text": "No screening process is described. One program goal is “To assist the school community in identifying students needing additional educational support.”",
-      "of": "391104a8",
+      "text": "The school does not describe a screening process. One program goal is to help the school community identify students who need additional educational support.",
+      "of": "b56784df",
       "at": [
         "charlotte-catholic:testing.entries[4].text"
       ],
-      "t": "No se describe ningún proceso de detección. Uno de los objetivos del programa es “ayudar a la comunidad escolar a identificar a los estudiantes que necesitan apoyo educativo adicional”."
+      "t": "La escuela no describe ningún proceso de detección. Uno de los objetivos del programa es ayudar a la comunidad escolar a identificar a los estudiantes que necesitan apoyo educativo adicional."
     },
     {
       "text": "Twenty-one named staff. The Academic Achievement and Options/Pathways teams share one assistant principal. Counseling has a Director of Counseling and five school counselors, plus the Mental Health Intervention Counselor. Three health staff complete the list.",
@@ -1947,12 +1947,12 @@
       "t": "26 de octubre de 2026"
     },
     {
-      "text": "Country Day’s Educational Resource Program “assists students in grades junior kindergarten through grade 12,” the school says. The program gives one-on-one learning support in the Lower and Middle Schools and academic coaching in the Upper School. Students with a documented disability can get accommodations.",
-      "of": "61a2f674",
+      "text": "Country Day’s Educational Resource Program helps students from junior kindergarten through grade 12. The program gives one-on-one learning support in the Lower and Middle Schools and academic coaching in the Upper School. Students with a documented disability can get accommodations.",
+      "of": "09f08c0b",
       "at": [
         "charlotte-country-day:lead.strong"
       ],
-      "t": "El Educational Resource Program de Country Day “atiende a estudiantes desde junior kindergarten hasta 12.º grado”, según el colegio. El programa ofrece apoyo de aprendizaje individual en Lower School y Middle School y coaching académico en Upper School. Los estudiantes con una discapacidad documentada pueden recibir adaptaciones."
+      "t": "El Educational Resource Program de Country Day ayuda a estudiantes desde junior kindergarten hasta 12.º grado. El programa ofrece apoyo de aprendizaje individual en Lower School y Middle School y coaching académico en Upper School. Los estudiantes con una discapacidad documentada pueden recibir adaptaciones."
     },
     {
       "text": "Sessions are billed to the student’s account: $82 for 45 minutes in the Lower School, $85 a session in the Middle and Upper Schools.",
@@ -2027,20 +2027,20 @@
       "t": "Country Day ofrece adaptaciones escolares, de su propia lista aprobada, a estudiantes con una discapacidad documentada. Las sesiones de apoyo de aprendizaje no requieren evaluación."
     },
     {
-      "text": "Accommodations are for “students with documented disabilities,” which a licensed service provider must document “through a full psychoeducational evaluation.” Learning-support sessions are different. A psychoeducational evaluation (testing of how a child learns) “is not required for services,” the Lower School says. Middle School support is open to students “both with and without formal testing.”",
-      "of": "2f8a2197",
+      "text": "Accommodations are for students with a documented disability. A licensed service provider must document it with a full psychoeducational evaluation (testing of how a child learns). Learning-support sessions are different. The Lower School does not require an evaluation for them. Middle School support is open to students with or without formal testing.",
+      "of": "dc06a0ca",
       "at": [
         "charlotte-country-day:eligibility.eligible"
       ],
-      "t": "Las adaptaciones son para “estudiantes con discapacidades documentadas”, que un proveedor de servicios con licencia debe documentar “mediante una evaluación psicoeducativa completa”. Las sesiones de apoyo de aprendizaje son distintas. Una evaluación psicoeducativa (pruebas sobre cómo aprende un niño) “no se requiere para los servicios”, indica Lower School. El apoyo de Middle School está abierto a estudiantes “con y sin evaluación formal”."
+      "t": "Las adaptaciones son para estudiantes con una discapacidad documentada. Un proveedor de servicios con licencia debe documentarla con una evaluación psicoeducativa completa (pruebas sobre cómo aprende un niño). Las sesiones de apoyo de aprendizaje son distintas. Lower School no exige una evaluación para recibirlas. El apoyo de Middle School está abierto a estudiantes con o sin evaluación formal."
     },
     {
-      "text": "The school’s pages do not mention 504 plans or IEPs. A full psychoeducational evaluation is the only evaluation accepted for formal accommodations: “A simple doctor’s note or medical diagnosis (e.g., ADHD or anxiety) does not provide enough information to justify accommodations.” Supports an outside provider suggests “are considered recommendations and are not mandated.”",
-      "of": "fa488486",
+      "text": "The school’s pages do not mention 504 plans or IEPs. A full psychoeducational evaluation is the only evaluation accepted for formal accommodations: “A simple doctor’s note or medical diagnosis (e.g., ADHD or anxiety) does not provide enough information to justify accommodations.” If an outside provider suggests supports, the school treats them as recommendations, not requirements.",
+      "of": "a3e26cf5",
       "at": [
         "charlotte-country-day:eligibility.plan"
       ],
-      "t": "Las páginas de la escuela no mencionan planes 504 ni IEP. Una evaluación psicoeducativa completa es la única evaluación aceptada para adaptaciones formales: “Una simple nota médica o un diagnóstico médico (p. ej., TDAH o ansiedad) no aporta suficiente información para justificar adaptaciones”. Los apoyos que sugiere un proveedor externo “se consideran recomendaciones y no son obligatorios”."
+      "t": "Las páginas de la escuela no mencionan planes 504 ni IEP. Una evaluación psicoeducativa completa es la única evaluación aceptada para adaptaciones formales: “Una simple nota médica o un diagnóstico médico (p. ej., TDAH o ansiedad) no aporta suficiente información para justificar adaptaciones”. Si un proveedor externo sugiere apoyos, la escuela los trata como recomendaciones, no como requisitos."
     },
     {
       "text": "“Students are eligible only for Country Day-approved accommodations; accommodations outside this list are not granted.” The approved list covers classroom accommodations, Country Day tests and standardized-test requests.",
@@ -2051,12 +2051,12 @@
       "t": "“Los estudiantes solo pueden recibir adaptaciones aprobadas por Country Day; no se conceden adaptaciones fuera de esta lista”. La lista aprobada abarca adaptaciones en el aula, pruebas de Country Day y solicitudes para pruebas estandarizadas."
     },
     {
-      "text": "A speech-language, occupational therapy or auditory processing evaluation “may receive school approved accommodations for one year.”",
-      "of": "5c17775a",
+      "text": "A student with a speech-language, occupational therapy or auditory processing evaluation may receive school-approved accommodations for one year.",
+      "of": "230034d2",
       "at": [
         "charlotte-country-day:eligibility.note"
       ],
-      "t": "Una evaluación del habla y el lenguaje, de terapia ocupacional o de procesamiento auditivo “puede recibir adaptaciones aprobadas por la escuela durante un año”."
+      "t": "Un estudiante con una evaluación del habla y el lenguaje, de terapia ocupacional o de procesamiento auditivo puede recibir adaptaciones aprobadas por la escuela durante un año."
     },
     {
       "text": "Every service the school’s pages describe, grouped and coded by who delivers it. Learning-support sessions and coaching are billed per session; speech and occupational therapy come from independent providers on campus. Pick your child’s need to see what applies.",
@@ -2075,12 +2075,12 @@
       "t": "Apoyo individual basado en Orton-Gillingham en Lower School, y pequeños grupos de lectura en K–1."
     },
     {
-      "text": "Lower School specialists “bring advanced training, including Orton-Gillingham,” and the Hochman Method (The Writing Revolution). “For K–1 students, the Reading Specialist provides small-group literacy instruction.”",
-      "of": "bb703f58",
+      "text": "Lower School specialists have advanced training, the school says, including Orton-Gillingham and the Hochman Method (The Writing Revolution). In K–1, the Reading Specialist teaches literacy in small groups.",
+      "of": "ca9addf1",
       "at": [
         "charlotte-country-day:services.verdicts.read.body"
       ],
-      "t": "Los especialistas de Lower School “aportan formación avanzada, incluido Orton-Gillingham”, y el Hochman Method (The Writing Revolution). “Para los estudiantes de K–1, el/la Reading Specialist imparte instrucción de lectoescritura en grupos pequeños”."
+      "t": "La escuela dice que los especialistas de Lower School tienen formación avanzada, incluido Orton-Gillingham y el Hochman Method (The Writing Revolution). En K–1, el/la Reading Specialist enseña lectoescritura en grupos pequeños."
     },
     {
       "text": "Academic coaching in the Upper School, and executive-skills support in the Middle School.",
@@ -2091,12 +2091,12 @@
       "t": "Coaching académico en Upper School y apoyo en funciones ejecutivas en Middle School."
     },
     {
-      "text": "Each coaching session “uses a student’s current coursework as the practice ground.” Upper School coaching is scheduled “on a first-come, first-served basis” and “begins after the first day of school as staffing allows.”",
-      "of": "6ca26dbc",
+      "text": "In each coaching session, students practice on their current coursework. Upper School coaching is scheduled first come, first served. It begins after the first day of school, as staffing allows.",
+      "of": "5b399da1",
       "at": [
         "charlotte-country-day:services.verdicts.attn.body"
       ],
-      "t": "Cada sesión de coaching “usa el trabajo de curso actual del estudiante como campo de práctica”. El coaching de Upper School se asigna “por orden de llegada” y “comienza después del primer día de clases según lo permita el personal”."
+      "t": "En cada sesión de coaching, los estudiantes practican con el trabajo de sus cursos actuales. El coaching de Upper School se asigna por orden de llegada. Comienza después del primer día de clases, según la disponibilidad de personal."
     },
     {
       "text": "One-on-one multi-sensory math in the Lower School, and math support in the Middle School.",
@@ -2107,12 +2107,12 @@
       "t": "Matemáticas multisensoriales individuales en Lower School y apoyo en matemáticas en Middle School."
     },
     {
-      "text": "Lower School math is taught with “hands-on manipulatives, explicit language and multi-sensory engagement.” Middle School specialists help students strengthen “writing, math, and reading comprehension within the context of their coursework.”",
-      "of": "9c3cf3e9",
+      "text": "Lower School math support uses hands-on materials, clear and direct language, and multi-sensory work. Middle School specialists help students strengthen writing, math and reading comprehension through their own coursework.",
+      "of": "512affa7",
       "at": [
         "charlotte-country-day:services.verdicts.math.body"
       ],
-      "t": "En Lower School las matemáticas se enseñan con “material manipulativo, lenguaje explícito y participación multisensorial”. Los especialistas de Middle School ayudan a los estudiantes a fortalecer “la escritura, las matemáticas y la comprensión lectora en el contexto de sus cursos”."
+      "t": "El apoyo en matemáticas de Lower School usa materiales manipulativos, un lenguaje claro y directo, y trabajo multisensorial. Los especialistas de Middle School ayudan a los estudiantes a fortalecer la escritura, las matemáticas y la comprensión lectora con el trabajo de sus propios cursos."
     },
     {
       "text": "Screening and therapy on campus, through an independent provider the family pays directly.",
@@ -2123,12 +2123,12 @@
       "t": "Evaluación inicial y terapia en el campus, a través de un proveedor independiente al que la familia paga directamente."
     },
     {
-      "text": "TerrificTalkers’ speech-language pathologists screen on campus for $25.00 and “operate independently of this school and are not employees of the school.” Therapy is arranged and paid for with the provider.",
-      "of": "2e4d026e",
+      "text": "TerrificTalkers’ speech-language pathologists screen on campus for $25.00. They work independently and are not school employees. Therapy is arranged and paid for with the provider.",
+      "of": "8b112dce",
       "at": [
         "charlotte-country-day:services.verdicts.speech.body"
       ],
-      "t": "Los patólogos del habla y el lenguaje de TerrificTalkers hacen evaluaciones iniciales en el campus por $25.00 y “operan de forma independiente de esta escuela y no son empleados de la escuela”. La terapia se acuerda y se paga con el proveedor."
+      "t": "Los patólogos del habla y el lenguaje de TerrificTalkers hacen evaluaciones iniciales en el campus por $25.00. Trabajan de forma independiente y no son empleados de la escuela. La terapia se acuerda y se paga con el proveedor."
     },
     {
       "text": "Occupational therapy on campus through an independent provider. No physical therapy is listed.",
@@ -2139,12 +2139,12 @@
       "t": "Terapia ocupacional en el campus a través de un proveedor independiente. No figura fisioterapia."
     },
     {
-      "text": "Southern Piedmont Pediatric Therapy screens for $25, and “OT’s are on campus 1-2 days per week.” If you schedule therapy, “all financial arrangements will be between you and Southern Piedmont Pediatric Therapy.”",
-      "of": "563b3fd6",
+      "text": "Southern Piedmont Pediatric Therapy screens for $25, and its occupational therapists are on campus 1-2 days per week. If you schedule therapy, you arrange all payment directly with Southern Piedmont Pediatric Therapy.",
+      "of": "3ad75962",
       "at": [
         "charlotte-country-day:services.verdicts.motor.body"
       ],
-      "t": "Southern Piedmont Pediatric Therapy hace evaluaciones iniciales por $25, y “los terapeutas ocupacionales están en el campus 1-2 días por semana”. Si programa terapia, “todos los acuerdos económicos serán entre usted y Southern Piedmont Pediatric Therapy”."
+      "t": "Southern Piedmont Pediatric Therapy hace evaluaciones iniciales por $25, y sus terapeutas ocupacionales están en el campus 1-2 días por semana. Si programa terapia, usted acuerda todos los pagos directamente con Southern Piedmont Pediatric Therapy."
     },
     {
       "text": "Six school counselors, two in each division, and published crisis lines.",
@@ -2155,12 +2155,12 @@
       "t": "Seis consejeros escolares, dos en cada división, y líneas de crisis publicadas."
     },
     {
-      "text": "Lower School counselors provide “short-term individual and/or family counseling if needed, and referral to outside experts when appropriate.” The Health Services page links 988, the Crisis Text Line and the NC Peer Warmline.",
-      "of": "06f844a2",
+      "text": "Lower School counselors offer short-term counseling for a child or family if needed, and refer families to outside experts when appropriate. The school also shares 988, the Crisis Text Line and the NC Peer Warmline.",
+      "of": "a55c659f",
       "at": [
         "charlotte-country-day:services.verdicts.social.body"
       ],
-      "t": "Los consejeros de Lower School ofrecen “orientación individual y/o familiar a corto plazo si es necesario, y derivación a expertos externos cuando corresponde”. La página de Health Services enlaza a 988, la Crisis Text Line y la NC Peer Warmline."
+      "t": "Los consejeros de Lower School ofrecen orientación a corto plazo para un niño o una familia si es necesario, y derivan a las familias a expertos externos cuando corresponde. La escuela también da a conocer 988, la Crisis Text Line y la NC Peer Warmline."
     },
     {
       "text": "No gifted or advanced-learner program is described.",
@@ -2180,20 +2180,20 @@
       "t": "Las páginas de apoyo de aprendizaje de la escuela no describen ningún programa para estudiantes dotados. Pregunte qué se ofrece a los estudiantes avanzados."
     },
     {
-      "text": "Nineteen learning specialists and four Upper School academic coaches, led by a director in each division, plus a Lower School Reading Specialist and Literacy Coach. Lower School specialists “bring advanced training, including Orton-Gillingham.”",
-      "of": "634d3c80",
+      "text": "Nineteen learning specialists and four Upper School academic coaches, led by a director in each division, plus a Lower School Reading Specialist and Literacy Coach. The school says its Lower School specialists have advanced training, including Orton-Gillingham.",
+      "of": "8de097dc",
       "at": [
         "charlotte-country-day:services.groups[0].rows[0].detail"
       ],
-      "t": "Diecinueve especialistas en aprendizaje y cuatro coaches académicos de Upper School, dirigidos por un/a director/a en cada división, además de un/a Reading Specialist y Literacy Coach de Lower School. Los especialistas de Lower School “aportan formación avanzada, incluido Orton-Gillingham”."
+      "t": "Diecinueve especialistas en aprendizaje y cuatro coaches académicos de Upper School, dirigidos por un/a director/a en cada división, además de un/a Reading Specialist y Literacy Coach de Lower School. La escuela dice que sus especialistas de Lower School tienen formación avanzada, incluido Orton-Gillingham."
     },
     {
-      "text": "Lower School specialists give one-on-one support in reading and writing, “typically twice per week,” drawing on Orton-Gillingham and the Hochman Method. K–1 students may also get “small-group literacy instruction” from the Reading Specialist; the school does not say whether those groups are billed.",
-      "of": "fcada4ba",
+      "text": "Lower School specialists give one-on-one support in reading and writing, typically twice a week, drawing on Orton-Gillingham and the Hochman Method. K–1 students may also get small-group literacy lessons from the Reading Specialist; the school does not say whether those groups are billed.",
+      "of": "a223dd11",
       "at": [
         "charlotte-country-day:services.groups[0].rows[1].detail"
       ],
-      "t": "Los especialistas de Lower School dan apoyo individual en lectura y escritura, “normalmente dos veces por semana”, con base en Orton-Gillingham y el Hochman Method. Los estudiantes de K–1 también pueden recibir “instrucción de lectoescritura en grupos pequeños” del/de la Reading Specialist; la escuela no dice si esos grupos se facturan."
+      "t": "Los especialistas de Lower School dan apoyo individual en lectura y escritura, normalmente dos veces por semana, con base en Orton-Gillingham y el Hochman Method. Los estudiantes de K–1 también pueden recibir clases de lectoescritura en grupos pequeños con el/la Reading Specialist; la escuela no dice si esos grupos se facturan."
     },
     {
       "text": "One-on-one “Multi-Sensory Math” in the Lower School, and math within Middle School learning support.",
@@ -2204,44 +2204,44 @@
       "t": "“Matemáticas multisensoriales” individuales en Lower School, y matemáticas dentro del apoyo de aprendizaje de Middle School."
     },
     {
-      "text": "One-on-one in every division: Lower School sessions are “$82 per 45-minute session,” Middle School sessions “$85 per session.” Small groups are for K–1 literacy only.",
-      "of": "d2345e76",
+      "text": "One-on-one in every division: $82 for a 45-minute session in the Lower School and $85 a session in the Middle School. Small groups are for K–1 literacy only.",
+      "of": "dca789be",
       "at": [
         "charlotte-country-day:services.groups[0].rows[3].detail"
       ],
-      "t": "Individual en todas las divisiones: las sesiones de Lower School cuestan “$82 por sesión de 45 minutos” y las de Middle School “$85 por sesión”. Los grupos pequeños son solo para lectoescritura en K–1."
+      "t": "Individual en todas las divisiones: $82 por una sesión de 45 minutos en Lower School y $85 por sesión en Middle School. Los grupos pequeños son solo para lectoescritura en K–1."
     },
     {
-      "text": "Upper School academic coaching is “billed at $85 per session”: one coach across core classes in 9th grade, then Humanities or STEM coaching in grades 10–12. Middle School support covers executive skills: “organization, planning, study routines.”",
-      "of": "741dd6e2",
+      "text": "Upper School academic coaching costs $85 a session: one coach across core classes in 9th grade, then Humanities or STEM coaching in grades 10–12. Middle School support covers executive skills such as organization, planning and study routines.",
+      "of": "525d1d5f",
       "at": [
         "charlotte-country-day:services.groups[0].rows[4].detail"
       ],
-      "t": "El coaching académico de Upper School se “factura a $85 por sesión”: un coach para las materias troncales en 9.º grado y, luego, coaching de Humanidades o STEM en los grados 10–12. El apoyo de Middle School abarca las funciones ejecutivas: “organización, planificación, rutinas de estudio”."
+      "t": "El coaching académico de Upper School cuesta $85 por sesión: un coach para las materias troncales en 9.º grado y, luego, coaching de Humanidades o STEM en los grados 10–12. El apoyo de Middle School abarca habilidades ejecutivas como la organización, la planificación y las rutinas de estudio."
     },
     {
-      "text": "No learning-support class is offered, but sessions “are a permanent part of student schedules” and are “treated as class periods,” held during study halls, special-area classes or lunch.",
-      "of": "f556a324",
+      "text": "No learning-support class is offered, but sessions are a permanent part of a student’s schedule and are treated like class periods. They are held during study halls, special-area classes or lunch.",
+      "of": "738f3501",
       "at": [
         "charlotte-country-day:services.groups[0].rows[5].detail"
       ],
-      "t": "No se ofrece una clase de apoyo de aprendizaje, pero las sesiones “son una parte permanente del horario del estudiante” y “se tratan como períodos de clase”, y se realizan durante las horas de estudio, las clases de áreas especiales o el almuerzo."
+      "t": "No se ofrece una clase de apoyo de aprendizaje, pero las sesiones son una parte permanente del horario del estudiante y se tratan como períodos de clase. Se realizan durante las horas de estudio, las clases de áreas especiales o el almuerzo."
     },
     {
-      "text": "Accommodations come only from the school’s approved list and are recorded in a “Confidential Academic Plan (CAP)” that every teacher can see. Middle and Upper School students with “a documented mental health diagnosis may receive temporary accommodations” while awaiting an evaluation.",
-      "of": "2ddc2b0a",
+      "text": "Accommodations come only from the school’s approved list. They are recorded in a Confidential Academic Plan (CAP) that every teacher can see. Middle and Upper School students with a documented mental health diagnosis may get temporary accommodations while they wait for an evaluation.",
+      "of": "ab88c8a2",
       "at": [
         "charlotte-country-day:services.groups[0].rows[6].detail"
       ],
-      "t": "Las adaptaciones salen solo de la lista aprobada de la escuela y se registran en un “Confidential Academic Plan (CAP)” que todos los profesores pueden ver. Los estudiantes de Middle School y Upper School con “un diagnóstico documentado de salud mental pueden recibir adaptaciones temporales” mientras esperan una evaluación."
+      "t": "Las adaptaciones salen solo de la lista aprobada de la escuela. Se registran en un Confidential Academic Plan (CAP) que todos los docentes pueden ver. Los estudiantes de Middle School y Upper School con un diagnóstico documentado de salud mental pueden recibir adaptaciones temporales mientras esperan una evaluación."
     },
     {
-      "text": "Not described. The school says accommodations change “how a student accesses learning—not what they are expected to learn.”",
-      "of": "707e9ac0",
+      "text": "The school does not describe any. It says accommodations change how a student learns, not what the student is expected to learn.",
+      "of": "61fd95da",
       "at": [
         "charlotte-country-day:services.groups[0].rows[7].detail"
       ],
-      "t": "No se describe. La escuela dice que las adaptaciones cambian “cómo accede un estudiante al aprendizaje, no lo que se espera que aprenda”."
+      "t": "La escuela no describe ninguna. Dice que las adaptaciones cambian cómo aprende un estudiante, no lo que se espera que aprenda."
     },
     {
       "text": "No separate program described.",
@@ -2261,20 +2261,20 @@
       "t": "Las adaptaciones formales requieren una evaluación psicoeducativa completa (pruebas sobre cómo aprende un niño). La evaluación se envía mediante el formulario seguro en línea del ERP. La página de adaptaciones dice que las evaluaciones se revisan cada tres años en Lower School y Middle School y cada cuatro en Upper School. La política enlazada dice cada cuatro a partir del grado 6. Las sesiones de apoyo de aprendizaje no requieren ninguna."
     },
     {
-      "text": "TerrificTalkers screens on campus for $25.00 and can provide therapy at school; the family pays the provider directly. The school calls them “contracted” therapists “who provide additional services during the school day.”",
-      "of": "cf769c71",
+      "text": "TerrificTalkers screens on campus for $25.00 and can provide therapy at school; the family pays the provider directly. The school describes them as contracted therapists who provide extra services during the school day.",
+      "of": "e5c79c7d",
       "at": [
         "charlotte-country-day:services.groups[1].rows[0].detail"
       ],
-      "t": "TerrificTalkers hace evaluaciones iniciales en el campus por $25.00 y puede prestar terapia en la escuela; la familia paga directamente al proveedor. La escuela los llama terapeutas “contratados” “que prestan servicios adicionales durante la jornada escolar”."
+      "t": "TerrificTalkers hace evaluaciones iniciales en el campus por $25.00 y puede prestar terapia en la escuela; la familia paga directamente al proveedor. La escuela los describe como terapeutas contratados que prestan servicios adicionales durante la jornada escolar."
     },
     {
-      "text": "Southern Piedmont Pediatric Therapy screens for $25 and is “on campus 1-2 days per week”; therapy is arranged and paid for with the provider.",
-      "of": "23617032",
+      "text": "Southern Piedmont Pediatric Therapy screens for $25 and is on campus 1-2 days per week; therapy is arranged and paid for with the provider.",
+      "of": "fbd22267",
       "at": [
         "charlotte-country-day:services.groups[1].rows[1].detail"
       ],
-      "t": "Southern Piedmont Pediatric Therapy hace evaluaciones iniciales por $25 y está “en el campus 1-2 días por semana”; la terapia se acuerda y se paga con el proveedor."
+      "t": "Southern Piedmont Pediatric Therapy hace evaluaciones iniciales por $25 y está en el campus 1-2 días por semana; la terapia se acuerda y se paga con el proveedor."
     },
     {
       "text": "Early identification (JK–2)",
@@ -2287,20 +2287,20 @@
       "t": "Identificación temprana (JK–2)"
     },
     {
-      "text": "Lower School students are identified through “benchmark assessments given at the beginning, middle, and end of the school year,” and the school offers speech-language and occupational therapy screenings.",
-      "of": "4396d0b2",
+      "text": "Lower School students are identified through benchmark assessments at the beginning, middle and end of the school year. The school also offers speech-language and occupational therapy screenings.",
+      "of": "fda96e12",
       "at": [
         "charlotte-country-day:services.groups[2].rows[0].detail"
       ],
-      "t": "Los estudiantes de Lower School se identifican mediante “evaluaciones de referencia aplicadas al inicio, a mitad y al final del año escolar”, y la escuela ofrece evaluaciones iniciales del habla y el lenguaje y de terapia ocupacional."
+      "t": "Los estudiantes de Lower School se identifican mediante evaluaciones de referencia al inicio, a mitad y al final del año escolar. La escuela también ofrece evaluaciones iniciales del habla y el lenguaje y de terapia ocupacional."
     },
     {
-      "text": "Approved accommodations include “Extended time (50% more)” on Country Day tests. The ERP submits College Board, ACT and IB requests, but “Country Day accommodations do not automatically transfer.”",
-      "of": "d4de8d65",
+      "text": "Approved accommodations include extended time (50% more) on Country Day tests. The ERP submits College Board, ACT and IB requests, but Country Day accommodations do not automatically carry over to those tests.",
+      "of": "516e9ada",
       "at": [
         "charlotte-country-day:services.groups[2].rows[1].detail"
       ],
-      "t": "Las adaptaciones aprobadas incluyen “tiempo adicional (50% más)” en las pruebas de Country Day. El ERP presenta las solicitudes ante College Board, ACT e IB, pero “las adaptaciones de Country Day no se transfieren automáticamente”."
+      "t": "Las adaptaciones aprobadas incluyen tiempo adicional (50% más) en las pruebas de Country Day. El ERP presenta las solicitudes ante College Board, ACT e IB, pero las adaptaciones de Country Day no se transfieren automáticamente a esas pruebas."
     },
     {
       "text": "A psychologist’s standardized screening for younger applicants, the ISEE for grades 5–12, and the TOEFL for international applicants.",
@@ -2311,20 +2311,20 @@
       "t": "Una evaluación estandarizada a cargo de un psicólogo para los aspirantes más pequeños, el ISEE para los grados 5–12 y el TOEFL para los aspirantes internacionales."
     },
     {
-      "text": "Done by outside providers at the family’s cost. The school publishes a list of preferred providers, updated January 2026, some accepting insurance, and “financial aid options are available for qualifying families.”",
-      "of": "ee36bb6a",
+      "text": "Done by outside providers at the family’s cost. The school publishes a list of preferred providers, updated January 2026, and some accept insurance. It says financial aid options are available for families who qualify.",
+      "of": "0242e92e",
       "at": [
         "charlotte-country-day:services.groups[2].rows[3].detail"
       ],
-      "t": "La realizan proveedores externos a cargo de la familia. La escuela publica una lista de proveedores preferidos, actualizada en enero de 2026, algunos de los cuales aceptan seguro, y “hay opciones de ayuda financiera para las familias que cumplan los requisitos”."
+      "t": "La realizan proveedores externos a cargo de la familia. La escuela publica una lista de proveedores preferidos, actualizada en enero de 2026, y algunos aceptan seguro. Dice que hay opciones de ayuda financiera para las familias que cumplan los requisitos."
     },
     {
-      "text": "Six school counselors, two in each division; three hold the title Director of Counseling. Lower School counselors provide “short-term individual and/or family counseling if needed, and referral to outside experts when appropriate.”",
-      "of": "20e08860",
+      "text": "Six school counselors, two in each division; three hold the title Director of Counseling. Lower School counselors offer short-term counseling for a child or family if needed, and refer families to outside experts when appropriate.",
+      "of": "21333322",
       "at": [
         "charlotte-country-day:services.groups[3].rows[0].detail"
       ],
-      "t": "Seis consejeros escolares, dos en cada división; tres tienen el cargo de Director/a de Orientación. Los consejeros de Lower School ofrecen “orientación individual y/o familiar a corto plazo si es necesario, y derivación a expertos externos cuando corresponde”."
+      "t": "Seis consejeros escolares, dos en cada división; tres tienen el cargo de Director/a de Orientación. Los consejeros de Lower School ofrecen orientación a corto plazo para un niño o una familia si es necesario, y derivan a las familias a expertos externos cuando corresponde."
     },
     {
       "text": "No program is described beyond short-term counseling and referral.",
@@ -2351,20 +2351,20 @@
       "t": "No se nombra ninguno. La escuela describe al/a la Director/a de Salud y Bienestar, que comenzó el 1 de julio de 2026, como psicólogo/a clínico/a con licencia."
     },
     {
-      "text": "“Two full-time nurses on each campus.”",
-      "of": "275ef46e",
+      "text": "Two full-time nurses on each campus.",
+      "of": "afc40dfd",
       "at": [
         "charlotte-country-day:services.groups[3].rows[4].detail"
       ],
-      "t": "“Dos enfermeros/as a tiempo completo en cada campus”."
+      "t": "Dos enfermeros/as a tiempo completo en cada campus."
     },
     {
-      "text": "The school has “a full-time English as a Second Language program,” and the directory lists an English and ESL Teacher in the Upper School.",
-      "of": "38cb0532",
+      "text": "The school has a full-time English as a Second Language program, with an English and ESL Teacher in the Upper School.",
+      "of": "ed4468a9",
       "at": [
         "charlotte-country-day:services.groups[4].rows[0].detail"
       ],
-      "t": "La escuela tiene “un programa de inglés como segunda lengua a tiempo completo”, y el directorio incluye un/a profesor/a de inglés y ESL en Upper School."
+      "t": "La escuela tiene un programa de inglés como segunda lengua a tiempo completo, con un/a profesor/a de inglés y ESL en Upper School."
     },
     {
       "text": "Speech and occupational therapy are available on campus during the school day from independent providers, arranged and paid for directly by the family. Physical therapy is not listed.",
@@ -2415,12 +2415,12 @@
       "t": "Evaluación de referencia (K–4)"
     },
     {
-      "text": "“Students are identified for support based on benchmark assessments given at the beginning, middle, and end of the school year.”",
-      "of": "e6549c33",
+      "text": "Students are identified for support through benchmark assessments at the beginning, middle and end of the school year.",
+      "of": "146b3f74",
       "at": [
         "charlotte-country-day:testing.entries[0].text"
       ],
-      "t": "“Los estudiantes se identifican para recibir apoyo según evaluaciones de referencia aplicadas al inicio, a mitad y al final del año escolar”."
+      "t": "Los estudiantes se identifican para recibir apoyo mediante evaluaciones de referencia al inicio, a mitad y al final del año escolar."
     },
     {
       "text": "Data analysis meetings with the Literacy Leadership Team decide which of three tiers of support fits: classroom strategies, K–1 small groups, or one-on-one sessions.",
@@ -2439,12 +2439,12 @@
       "t": "Evaluación educativa inicial"
     },
     {
-      "text": "With a parent’s signed consent, the school does “an educational screening” to “identify individual educational needs in order to aid in individualizing instruction.”",
-      "of": "cf128fc1",
+      "text": "With a parent’s signed consent, the school does an educational screening. It shows what a child needs, so teaching can be fitted to that child.",
+      "of": "de76737d",
       "at": [
         "charlotte-country-day:testing.entries[1].text"
       ],
-      "t": "Con el consentimiento firmado de un padre o madre, la escuela realiza “una evaluación educativa inicial” para “identificar necesidades educativas individuales a fin de ayudar a individualizar la enseñanza”."
+      "t": "Con el consentimiento firmado de un padre o madre, la escuela realiza una evaluación educativa inicial. Muestra lo que un niño necesita, para poder adaptar la enseñanza a ese niño."
     },
     {
       "text": "Speech-language and occupational therapy screening",
@@ -2455,20 +2455,20 @@
       "t": "Evaluación inicial del habla y el lenguaje y de terapia ocupacional"
     },
     {
-      "text": "Independent providers screen on campus for $25. OT screenings are “brief 15-20 minute clinical observations to determine if an OT evaluation is needed”; the speech screening “does not serve as a comprehensive speech/language evaluation.”",
-      "of": "0f92a997",
+      "text": "Independent providers screen on campus for $25. An OT screening is a brief 15-20 minute clinical observation to see if an OT evaluation is needed. The speech screening does not take the place of a full speech and language evaluation.",
+      "of": "65292f62",
       "at": [
         "charlotte-country-day:testing.entries[2].text"
       ],
-      "t": "Proveedores independientes hacen evaluaciones iniciales en el campus por $25. Las de terapia ocupacional son “breves observaciones clínicas de 15-20 minutos para determinar si se necesita una evaluación de terapia ocupacional”; la del habla “no sirve como evaluación integral del habla y el lenguaje”."
+      "t": "Proveedores independientes hacen evaluaciones iniciales en el campus por $25. La de terapia ocupacional es una breve observación clínica de 15-20 minutos para ver si se necesita una evaluación de terapia ocupacional. La del habla no reemplaza una evaluación completa del habla y el lenguaje."
     },
     {
-      "text": "“A licensed service provider must document disabilities through a full psychoeducational evaluation,” at the family’s cost. The school publishes a preferred-provider list, updated January 2026.",
-      "of": "dba0e58a",
+      "text": "A licensed service provider must document a disability through a full psychoeducational evaluation, at the family’s cost. The school publishes a preferred-provider list, updated January 2026.",
+      "of": "c6313256",
       "at": [
         "charlotte-country-day:testing.entries[3].text"
       ],
-      "t": "“Un proveedor de servicios con licencia debe documentar las discapacidades mediante una evaluación psicoeducativa completa”, a cargo de la familia. La escuela publica una lista de proveedores preferidos, actualizada en enero de 2026."
+      "t": "Un proveedor de servicios con licencia debe documentar la discapacidad mediante una evaluación psicoeducativa completa, a cargo de la familia. La escuela publica una lista de proveedores preferidos, actualizada en enero de 2026."
     },
     {
       "text": "The accommodations page says evaluations are reviewed every three years in Lower and Middle School and every four in Upper School. But the linked policy says three years through grade 5 and four from grade 6.",
@@ -2487,12 +2487,12 @@
       "t": "Confidential Academic Plan"
     },
     {
-      "text": "“Teachers and Learning Support staff review each student’s psychoeducational profile and recommended accommodations,” and approved accommodations go into the student’s Confidential Academic Plan (CAP).",
-      "of": "4a0c07c2",
+      "text": "Teachers and Learning Support staff review each student’s psychoeducational profile and recommended accommodations. Approved accommodations go into the student’s Confidential Academic Plan (CAP).",
+      "of": "37aa87f2",
       "at": [
         "charlotte-country-day:testing.entries[4].text"
       ],
-      "t": "“Los profesores y el personal de Learning Support revisan el perfil psicoeducativo de cada estudiante y las adaptaciones recomendadas”, y las adaptaciones aprobadas se incorporan al Confidential Academic Plan (CAP) del estudiante."
+      "t": "Los docentes y el personal de Learning Support revisan el perfil psicoeducativo de cada estudiante y las adaptaciones recomendadas. Las adaptaciones aprobadas se incorporan al Confidential Academic Plan (CAP) del estudiante."
     },
     {
       "text": "Middle and Upper School students with a documented mental health diagnosis may get temporary accommodations through the school counselor while awaiting an evaluation.",
@@ -2503,12 +2503,12 @@
       "t": "Los estudiantes de Middle School y Upper School con un diagnóstico documentado de salud mental pueden recibir adaptaciones temporales a través del consejero escolar mientras esperan una evaluación."
     },
     {
-      "text": "Approved accommodations apply to daily coursework and quizzes and to “Country Day-administered exams, including midterms and finals.” Standardized-test accommodations “must be approved separately by the College Board or ACT.”",
-      "of": "2a3523cf",
+      "text": "Approved accommodations apply to daily coursework, quizzes and the exams Country Day gives, including midterms and finals. The College Board or ACT must approve standardized-test accommodations separately.",
+      "of": "62c7e5d4",
       "at": [
         "charlotte-country-day:testing.entries[5].text"
       ],
-      "t": "Las adaptaciones aprobadas se aplican a las tareas diarias y los cuestionarios y a “los exámenes administrados por Country Day, incluidos los parciales y finales”. Las adaptaciones para pruebas estandarizadas “deben ser aprobadas por separado por College Board o ACT”."
+      "t": "Las adaptaciones aprobadas se aplican a las tareas diarias, los cuestionarios y los exámenes que administra Country Day, incluidos los parciales y finales. El College Board o el ACT debe aprobar por separado las adaptaciones para pruebas estandarizadas."
     },
     {
       "text": "In grades 6–12, testing must reach the school at least seven business days before reading day to be used on exams.",
@@ -2806,12 +2806,12 @@
       "t": "25 de octubre de 2026"
     },
     {
-      "text": "Cannon’s Learning Support Program “helps students with diagnosed learning differences become successful learners and confident self-advocates,” with a learning specialist in each division from Junior Kindergarten through 12th grade.",
-      "of": "b6dea18a",
+      "text": "Cannon’s Learning Support Program is for students with diagnosed learning differences. The school says it helps them become successful learners and confident self-advocates. Each division has a learning specialist, from Junior Kindergarten through 12th grade.",
+      "of": "797ec49b",
       "at": [
         "cannon:lead.strong"
       ],
-      "t": "El Learning Support Program de Cannon “ayuda a los estudiantes con diferencias de aprendizaje diagnosticadas a convertirse en aprendices exitosos y en defensores seguros de sí mismos”, con un especialista en aprendizaje en cada división, desde Junior Kindergarten hasta 12.º grado."
+      "t": "El Learning Support Program de Cannon es para estudiantes con diferencias de aprendizaje diagnosticadas. La escuela dice que los ayuda a convertirse en aprendices exitosos y en defensores seguros de sí mismos. Cada división tiene un/a especialista en aprendizaje, desde Junior Kindergarten hasta 12.º grado."
     },
     {
       "text": "The school publishes no fee for learning support.",
@@ -2862,12 +2862,12 @@
       "t": "estudiantes de Upper School usaron el ARC"
     },
     {
-      "text": "“last year,” per the school’s story on the Hudson ARC’s Aug. 31 opening",
-      "of": "cf0d9078",
+      "text": "in the year before the Hudson ARC opened on Aug. 31, the school says",
+      "of": "0e847e41",
       "at": [
         "cannon:stats[2].note"
       ],
-      "t": "“el año pasado”, según la nota de la escuela sobre la inauguración del Hudson ARC el 31 de agosto"
+      "t": "en el año anterior a la inauguración del Hudson ARC el 31 de agosto, según la escuela"
     },
     {
       "text": "Junior Kindergarten through 12th grade, on the Student Support Team",
@@ -2886,12 +2886,12 @@
       "t": "El apoyo al aprendizaje es para estudiantes inscritos en Cannon con una diferencia de aprendizaje diagnosticada y documentada mediante una evaluación psicoeducativa reciente."
     },
     {
-      "text": "The policy requires that the student “must be a current student enrolled at Cannon School,” that parents “complete a request for Learning Support Services,” a “history of academic difficulty,” and a learning difference “diagnosed and documented by a certified professional in a recent (last 3 years) formal psycho-educational evaluation” done “by a licensed clinical psychologist.”",
-      "of": "adfe40d1",
+      "text": "The student must be currently enrolled at Cannon School and have a history of academic difficulty. Parents complete a request for Learning Support Services. A certified professional must have diagnosed and documented the learning difference in a formal psycho-educational evaluation. It must be recent (last 3 years) and done by a licensed clinical psychologist.",
+      "of": "e7910fbc",
       "at": [
         "cannon:eligibility.eligible"
       ],
-      "t": "La política exige que el estudiante “debe ser un estudiante actual inscrito en Cannon School”, que los padres “completen una solicitud de servicios de Learning Support”, un “historial de dificultades académicas” y una diferencia de aprendizaje “diagnosticada y documentada por un profesional certificado en una evaluación psicoeducativa formal reciente (de los últimos 3 años)” realizada “por un psicólogo clínico con licencia”."
+      "t": "El estudiante debe estar inscrito actualmente en Cannon School y tener un historial de dificultades académicas. Los padres completan una solicitud de servicios de Learning Support. Un profesional certificado debe haber diagnosticado y documentado la diferencia de aprendizaje en una evaluación psicoeducativa formal. Debe ser reciente (de los últimos 3 años) y estar realizada por un psicólogo clínico con licencia."
     },
     {
       "text": "The school’s pages do not mention 504 plans or IEPs. Accommodations need documentation: “No accommodation will be provided unless a disclosure with appropriate documentation has been made to the school,” and “No official Learning Plan will be constructed without a complete psychological-educational evaluation.” The request form asks what accommodations the student has had in the past.",
@@ -2910,12 +2910,12 @@
       "t": "“La admisión de un estudiante en Cannon School no implica que la escuela asumirá la responsabilidad de todas las necesidades especiales de aprendizaje del niño, especialmente cuando dichas necesidades puedan requerir una modificación/alteración del currículo de la escuela o cuando las necesidades del niño superen los recursos actuales de Cannon.”"
     },
     {
-      "text": "For a hearing, speech/language or vision impairment without a full evaluation, accommodations “will be considered on a case-by-case basis.”",
-      "of": "5a871f3d",
+      "text": "For a hearing, speech/language or vision impairment without a full evaluation, the school considers accommodations case by case.",
+      "of": "d7278762",
       "at": [
         "cannon:eligibility.note"
       ],
-      "t": "Para una discapacidad auditiva, del habla/lenguaje o visual sin una evaluación completa, las adaptaciones “se considerarán caso por caso”."
+      "t": "Para una discapacidad auditiva, del habla/lenguaje o visual sin una evaluación completa, la escuela considera las adaptaciones caso por caso."
     },
     {
       "text": "Every service the school’s pages describe, grouped and coded by who delivers it. Cannon publishes no fee for any of them. Pick your child’s need to see what applies.",
@@ -2934,12 +2934,12 @@
       "t": "Una especialista en intervención lectora en Lower School y planes de aprendizaje elaborados por especialistas. No se nombra ningún método de lectura."
     },
     {
-      "text": "The Reading Interventionist “may provide small-group instruction designed to close specific skill gaps.” Ask which reading approach is used, and what reading support looks like after 4th grade.",
-      "of": "6b94c6ee",
+      "text": "The Reading Interventionist may teach small groups designed to close specific skill gaps. Ask which reading approach is used, and what reading support looks like after 4th grade.",
+      "of": "e949a073",
       "at": [
         "cannon:services.verdicts.read.body"
       ],
-      "t": "El especialista en intervención lectora “puede impartir instrucción en grupos pequeños diseñada para cerrar brechas de habilidades específicas”. Pregunte qué enfoque de lectura se usa y cómo es el apoyo en lectura después de 4.º grado."
+      "t": "El/la especialista en intervención lectora puede enseñar a grupos pequeños pensados para cerrar brechas de habilidades específicas. Pregunte qué enfoque de lectura se usa y cómo es el apoyo en lectura después de 4.º grado."
     },
     {
       "text": "One-on-one executive-function coaching in the Middle and Upper Schools.",
@@ -2950,12 +2950,12 @@
       "t": "Coaching individual de funciones ejecutivas en Middle School y Upper School."
     },
     {
-      "text": "Upper School Academic Coaches work “in a relational 1:1 environment” on “planning, organization, task initiation, flexibility, attention, self-control, metacognition, and more.”",
-      "of": "02ee6371",
+      "text": "Upper School Academic Coaches work 1:1 with students and build a relationship with them. They help with planning, organization, getting started on tasks, flexibility, attention and self-control. They also work on metacognition (thinking about how you think) and more.",
+      "of": "2dbf3687",
       "at": [
         "cannon:services.verdicts.attn.body"
       ],
-      "t": "Los Academic Coaches de Upper School trabajan “en un entorno relacional 1:1” en “planificación, organización, inicio de tareas, flexibilidad, atención, autocontrol, metacognición y más”."
+      "t": "Los Academic Coaches de Upper School trabajan 1:1 con los estudiantes y crean una relación con ellos. Ayudan con la planificación, la organización, el inicio de las tareas, la flexibilidad, la atención y el autocontrol. También trabajan la metacognición (pensar en cómo uno piensa) y más."
     },
     {
       "text": "Peer-led Math Lab in the Upper School. No math-specific intervention is named.",
@@ -2966,12 +2966,12 @@
       "t": "Math Lab dirigido por compañeros en Upper School. No se nombra ninguna intervención específica de matemáticas."
     },
     {
-      "text": "In the Math Lab, tutors and teachers “partner with learners to break down challenging concepts.” The school does not describe math intervention below the Upper School.",
-      "of": "7e384d20",
+      "text": "In the Math Lab, tutors and teachers work with students to break down challenging concepts. The school does not describe math intervention below the Upper School.",
+      "of": "d647821e",
       "at": [
         "cannon:services.verdicts.math.body"
       ],
-      "t": "En el Math Lab, tutores y maestros “colaboran con los estudiantes para desglosar conceptos difíciles”. La escuela no describe intervención en matemáticas antes de Upper School."
+      "t": "En el Math Lab, tutores y docentes trabajan con los estudiantes para desglosar conceptos difíciles. La escuela no describe intervención en matemáticas antes de Upper School."
     },
     {
       "text": "By referral. Plan on an outside provider.",
@@ -2982,12 +2982,12 @@
       "t": "Por derivación. Cuente con un proveedor externo."
     },
     {
-      "text": "The Lower School Learning Specialist gives “guidance for families to secure external resources, such as speech therapists or tutors.”",
-      "of": "31cae7e2",
+      "text": "The Lower School Learning Specialist guides families in finding outside help, such as speech therapists or tutors.",
+      "of": "37397d2b",
       "at": [
         "cannon:services.verdicts.speech.body"
       ],
-      "t": "El especialista en aprendizaje de Lower School ofrece “orientación a las familias para conseguir recursos externos, como terapeutas del habla o tutores”."
+      "t": "El/la especialista en aprendizaje de Lower School orienta a las familias para encontrar ayuda externa, como terapeutas del habla o tutores."
     },
     {
       "text": "Not published. Plan on an outside provider.",
@@ -3017,12 +3017,12 @@
       "t": "Cinco consejeros ofrecen consejería a corto plazo y derivan a terapia a más largo plazo."
     },
     {
-      "text": "Lower School counselors provide “short-term individual counseling sessions” and “community resource referrals (including longer-term therapy services).”",
-      "of": "5ec707f7",
+      "text": "Lower School counselors offer short-term individual counseling sessions. They also refer families to community resources, including longer-term therapy services.",
+      "of": "be745659",
       "at": [
         "cannon:services.verdicts.social.body"
       ],
-      "t": "Los consejeros de Lower School ofrecen “sesiones de consejería individual a corto plazo” y “derivaciones a recursos comunitarios (incluidos servicios de terapia a más largo plazo)”."
+      "t": "Los consejeros de Lower School ofrecen sesiones de consejería individual a corto plazo. También derivan a las familias a recursos comunitarios, incluidos servicios de terapia a más largo plazo."
     },
     {
       "text": "Reading enrichment in the Lower School and an advanced course track in the Upper School.",
@@ -3033,12 +3033,12 @@
       "t": "Enriquecimiento en lectura en Lower School y una vía de cursos avanzados en Upper School."
     },
     {
-      "text": "The Reading Interventionist “may offer targeted academic enrichment”; the Upper School offers Honors Accelerated, AP and AT courses and an Independent Study Program. No formal gifted program is described.",
-      "of": "3b6931be",
+      "text": "The Reading Interventionist may offer targeted academic enrichment; the Upper School offers Honors Accelerated, AP and AT courses and an Independent Study Program. No formal gifted program is described.",
+      "of": "d7ec85b3",
       "at": [
         "cannon:services.verdicts.gifted.body"
       ],
-      "t": "El especialista en intervención lectora “puede ofrecer enriquecimiento académico focalizado”; Upper School ofrece cursos Honors Accelerated, AP y AT y un Independent Study Program. No se describe ningún programa formal para estudiantes dotados."
+      "t": "El/la especialista en intervención lectora puede ofrecer enriquecimiento académico focalizado; Upper School ofrece cursos Honors Accelerated, AP y AT y un Independent Study Program. No se describe ningún programa formal para estudiantes dotados."
     },
     {
       "text": "A dedicated learning specialist for each division: Lower, Middle and Upper School. Four are named, plus a Lower School Reading Interventionist.",
@@ -3049,12 +3049,12 @@
       "t": "Un especialista en aprendizaje dedicado para cada división: Lower School, Middle School y Upper School. Se nombran cuatro, además de un especialista en intervención lectora de Lower School."
     },
     {
-      "text": "Lower School small groups with the Reading Interventionist “designed to close specific skill gaps.” No method (e.g., Orton-Gillingham, structured literacy) is named.",
-      "of": "8dd7a217",
+      "text": "Lower School small groups with the Reading Interventionist, designed to close specific skill gaps. No method (e.g., Orton-Gillingham, structured literacy) is named.",
+      "of": "42faf816",
       "at": [
         "cannon:services.groups[0].rows[1].detail"
       ],
-      "t": "Grupos pequeños en Lower School con el especialista en intervención lectora, “diseñados para cerrar brechas de habilidades específicas”. No se nombra ningún método (p. ej., Orton-Gillingham, alfabetización estructurada)."
+      "t": "Grupos pequeños en Lower School con el/la especialista en intervención lectora, pensados para cerrar brechas de habilidades específicas. No se nombra ningún método (p. ej., Orton-Gillingham, alfabetización estructurada)."
     },
     {
       "text": "No math-specific intervention described; the Upper School Math Lab is peer tutoring.",
@@ -3081,20 +3081,20 @@
       "t": "Laboratorios académicos (9–12)"
     },
     {
-      "text": "The Upper School’s Academic Labs offer “faculty-facilitated, peer-led tutoring in writing, math, and science,” plus a World Languages Lab, open at “consistent times and locations during the school day.” In the Middle School, help from teachers: “No fee is charged.”",
-      "of": "e758576c",
+      "text": "The Upper School’s Academic Labs offer peer-led tutoring in writing, math and science, overseen by faculty, plus a World Languages Lab. They keep consistent times and locations during the school day. In the Middle School, students get help from teachers at no charge.",
+      "of": "c7bd1f95",
       "at": [
         "cannon:services.groups[0].rows[4].detail"
       ],
-      "t": "Los Academic Labs de Upper School ofrecen “tutoría entre compañeros, facilitada por el profesorado, en escritura, matemáticas y ciencias”, además de un World Languages Lab, abiertos “en horarios y lugares fijos durante la jornada escolar”. En Middle School, ayuda de los maestros: “No se cobra ninguna tarifa”."
+      "t": "Los Academic Labs de Upper School ofrecen tutoría entre compañeros en escritura, matemáticas y ciencias, supervisada por el profesorado, además de un World Languages Lab. Tienen horarios y lugares fijos durante la jornada escolar. En Middle School, los estudiantes reciben ayuda de los docentes sin costo."
     },
     {
-      "text": "One-on-one academic coaching in the Middle School and, in the Upper School, Academic Coaches who build “executive functioning (EF) skills.”",
-      "of": "b944a709",
+      "text": "One-on-one academic coaching in the Middle School and, in the Upper School, Academic Coaches who build executive functioning (EF) skills.",
+      "of": "3d0aa226",
       "at": [
         "cannon:services.groups[0].rows[5].detail"
       ],
-      "t": "Coaching académico individual en Middle School y, en Upper School, Academic Coaches que desarrollan “habilidades de funcionamiento ejecutivo (EF)”."
+      "t": "Coaching académico individual en Middle School y, en Upper School, Academic Coaches que desarrollan habilidades de funciones ejecutivas (EF)."
     },
     {
       "text": "No learning-support course appears in the 2026-2027 Upper School Course Catalog.",
@@ -3105,28 +3105,28 @@
       "t": "Ningún curso de apoyo al aprendizaje aparece en el catálogo de cursos 2026-2027 de Upper School."
     },
     {
-      "text": "The Learning Specialist writes a Learning Plan listing classroom and testing accommodations, such as “preferential seating, note-taking assistance, extended time for tests, alternate assessment location.”",
-      "of": "94accb8c",
+      "text": "The Learning Specialist writes a Learning Plan listing classroom and testing accommodations, such as preferential seating, note-taking assistance, extended time for tests or an alternate assessment location.",
+      "of": "17cea2a3",
       "at": [
         "cannon:services.groups[0].rows[7].detail"
       ],
-      "t": "El especialista en aprendizaje redacta un plan de aprendizaje con las adaptaciones en el aula y en las pruebas, como “asiento preferente, ayuda para tomar apuntes, tiempo adicional en los exámenes, lugar alternativo para la evaluación”."
+      "t": "El/la especialista en aprendizaje redacta un plan de aprendizaje con las adaptaciones en el aula y en las pruebas, como asiento preferente, ayuda para tomar apuntes, tiempo adicional en los exámenes o un lugar alternativo para la evaluación."
     },
     {
-      "text": "Not described. The policy says acceptance does not imply responsibility for needs that “may require a modification/alteration of the school’s curriculum.”",
-      "of": "4bf311f2",
+      "text": "Not described. The policy says that accepting a student does not mean the school takes on needs that may require a change to its curriculum.",
+      "of": "9af544e9",
       "at": [
         "cannon:services.groups[0].rows[8].detail"
       ],
-      "t": "No se describe. La política dice que la admisión no implica responsabilidad por necesidades que “puedan requerir una modificación/alteración del currículo de la escuela”."
+      "t": "No se describe. La política dice que aceptar a un estudiante no significa que la escuela asuma necesidades que puedan requerir un cambio en su currículo."
     },
     {
-      "text": "No separate program described; the Middle School ARC brings “neurodiverse and non-neurodiverse learners” together “side by side.”",
-      "of": "e2111c64",
+      "text": "No separate program described; the school says neurodiverse and non-neurodiverse learners work side by side in the Middle School ARC.",
+      "of": "fabfc5ba",
       "at": [
         "cannon:services.groups[0].rows[9].detail"
       ],
-      "t": "No se describe ningún programa separado; el ARC de Middle School reúne a “estudiantes neurodiversos y no neurodiversos” “lado a lado”."
+      "t": "No se describe ningún programa separado; la escuela dice que los estudiantes neurodiversos y no neurodiversos trabajan lado a lado en el ARC de Middle School."
     },
     {
       "text": "Lower School reading enrichment; Upper School Honors Accelerated, AP and AT courses and an Independent Study Program. No formal gifted program.",
@@ -3137,76 +3137,76 @@
       "t": "Enriquecimiento en lectura en Lower School; en Upper School, cursos Honors Accelerated, AP y AT y un Independent Study Program. No hay programa formal para estudiantes dotados."
     },
     {
-      "text": "A complete psychoeducational evaluation from the last 3 years, with “test results with subtest scores (standard or scaled scores)” and recommended accommodations.",
-      "of": "48d33a03",
+      "text": "A complete psychoeducational evaluation from the last 3 years, with test results, subtest scores (standard or scaled scores) and recommended accommodations.",
+      "of": "ebe07bc2",
       "at": [
         "cannon:services.groups[0].rows[11].detail"
       ],
-      "t": "Una evaluación psicoeducativa completa de los últimos 3 años, con “resultados de las pruebas con puntuaciones de subpruebas (puntuaciones estándar o escalares)” y las adaptaciones recomendadas."
+      "t": "Una evaluación psicoeducativa completa de los últimos 3 años, con los resultados de las pruebas, las puntuaciones de las subpruebas (puntuaciones estándar o escalares) y las adaptaciones recomendadas."
     },
     {
-      "text": "The Lower School Learning Specialist helps families “secure external resources, such as speech therapists.”",
-      "of": "732b1c0e",
+      "text": "The Lower School Learning Specialist helps families find outside help, such as speech therapists.",
+      "of": "db2be5e5",
       "at": [
         "cannon:services.groups[1].rows[0].detail"
       ],
-      "t": "El especialista en aprendizaje de Lower School ayuda a las familias a “conseguir recursos externos, como terapeutas del habla”."
+      "t": "El/la especialista en aprendizaje de Lower School ayuda a las familias a encontrar ayuda externa, como terapeutas del habla."
     },
     {
-      "text": "Learning support in JK–2 “focuses on early identification and classroom-based interventions”; the Learning Specialist works with teachers “to assess student needs.”",
-      "of": "b9164064",
+      "text": "Learning support in JK–2 focuses on spotting needs early and helping in the classroom; the Learning Specialist works with teachers to assess student needs.",
+      "of": "512146ca",
       "at": [
         "cannon:services.groups[2].rows[0].detail"
       ],
-      "t": "El apoyo al aprendizaje en JK–2 “se centra en la identificación temprana y en intervenciones dentro del aula”; el especialista en aprendizaje trabaja con los maestros “para evaluar las necesidades de los estudiantes”."
+      "t": "El apoyo al aprendizaje en JK–2 se centra en detectar las necesidades temprano y en ayudar dentro del aula; el/la especialista en aprendizaje trabaja con los docentes para evaluar las necesidades de los estudiantes."
     },
     {
-      "text": "Testing accommodations are part of each Learning Plan. Once a plan has been in place “for at least four months,” the Learning Specialist may help families request College Board and ACT accommodations.",
-      "of": "066d918c",
+      "text": "Testing accommodations are part of each Learning Plan. Once a plan has been in place for at least four months, the Learning Specialist may help families request College Board and ACT accommodations.",
+      "of": "a7b69d67",
       "at": [
         "cannon:services.groups[2].rows[1].detail"
       ],
-      "t": "Las adaptaciones en las pruebas forman parte de cada plan de aprendizaje. Una vez que un plan lleva vigente “al menos cuatro meses”, el especialista en aprendizaje puede ayudar a las familias a solicitar adaptaciones ante el College Board y el ACT."
+      "t": "Las adaptaciones en las pruebas forman parte de cada plan de aprendizaje. Una vez que un plan lleva vigente al menos cuatro meses, el/la especialista en aprendizaje puede ayudar a las familias a solicitar adaptaciones ante el College Board y el ACT."
     },
     {
-      "text": "The admissions checklist “may include” an Entrance Evaluation and a Readiness Evaluation.",
-      "of": "74877feb",
+      "text": "The admissions checklist may include an Entrance Evaluation and a Readiness Evaluation.",
+      "of": "eeb83abc",
       "at": [
         "cannon:services.groups[2].rows[2].detail"
       ],
-      "t": "La lista de admisión “puede incluir” una Entrance Evaluation y una Readiness Evaluation."
+      "t": "La lista de admisión puede incluir una Entrance Evaluation y una Readiness Evaluation."
     },
     {
-      "text": "Families supply it, from “a licensed clinical psychologist.” The school does not say it tests in-house or name providers.",
-      "of": "d50808ad",
+      "text": "Families supply it, from a licensed clinical psychologist. The school does not say it tests in-house or name providers.",
+      "of": "9cfda54e",
       "at": [
         "cannon:services.groups[2].rows[3].detail"
       ],
-      "t": "La aportan las familias, de “un psicólogo clínico con licencia”. La escuela no dice que realice pruebas internamente ni nombra proveedores."
+      "t": "La aportan las familias, hecha por un psicólogo clínico con licencia. La escuela no dice que haga las pruebas internamente ni nombra proveedores."
     },
     {
-      "text": "Five school counselors offer wellness lessons, check-ins, “short-term individual counseling sessions” and small groups, working “in collaboration with Learning Specialists.”",
-      "of": "8e6bc998",
+      "text": "Five school counselors offer wellness lessons, check-ins, short-term individual counseling sessions and small groups, and they work together with the Learning Specialists.",
+      "of": "1cb69316",
       "at": [
         "cannon:services.groups[3].rows[0].detail"
       ],
-      "t": "Cinco consejeros escolares ofrecen lecciones de bienestar, seguimientos, “sesiones de consejería individual a corto plazo” y grupos pequeños, trabajando “en colaboración con los especialistas en aprendizaje”."
+      "t": "Cinco consejeros escolares ofrecen lecciones de bienestar, seguimientos, sesiones de consejería individual a corto plazo y grupos pequeños, y trabajan junto con los especialistas en aprendizaje."
     },
     {
-      "text": "Longer-term help is by referral: counselors provide “community resource referrals (including longer-term therapy services).”",
-      "of": "2a783fab",
+      "text": "Longer-term help is by referral: counselors refer families to community resources, including longer-term therapy services.",
+      "of": "061ff70e",
       "at": [
         "cannon:services.groups[3].rows[1].detail"
       ],
-      "t": "La ayuda a más largo plazo es por derivación: los consejeros ofrecen “derivaciones a recursos comunitarios (incluidos servicios de terapia a más largo plazo)”."
+      "t": "La ayuda a más largo plazo es por derivación: los consejeros derivan a las familias a recursos comunitarios, incluidos servicios de terapia a más largo plazo."
     },
     {
-      "text": "A Mental Health and Crisis Resources page lists the Suicide and Crisis Lifeline (“call 988 or text HOME to 741741”) and the NC Peer Warmline; Middle School counselors provide “support to students in crisis.”",
-      "of": "e7218f6f",
+      "text": "A Mental Health and Crisis Resources page lists the Suicide and Crisis Lifeline (call 988 or text HOME to 741741) and the NC Peer Warmline. Middle School counselors support students in crisis.",
+      "of": "0ca23f66",
       "at": [
         "cannon:services.groups[3].rows[2].detail"
       ],
-      "t": "Una página de Mental Health and Crisis Resources menciona la Suicide and Crisis Lifeline (“llame al 988 o envíe HOME al 741741”) y la NC Peer Warmline; los consejeros de Middle School brindan “apoyo a los estudiantes en crisis”."
+      "t": "Una página de Mental Health and Crisis Resources menciona la Suicide and Crisis Lifeline (llame al 988 o envíe HOME al 741741) y la NC Peer Warmline. Los consejeros de Middle School apoyan a los estudiantes en crisis."
     },
     {
       "text": "A Lead School Nurse and a School Nurse are listed in the staff directory.",
@@ -3265,12 +3265,12 @@
       "t": "Una evaluación psicoeducativa reciente"
     },
     {
-      "text": "The evaluation must be from “a recent (last 3 years)” period and done “by a licensed clinical psychologist,” with “comprehensive cognitive and academic assessment.”",
-      "of": "785e47f3",
+      "text": "The evaluation must be recent (last 3 years) and done by a licensed clinical psychologist. It must include a comprehensive cognitive and academic assessment.",
+      "of": "42587381",
       "at": [
         "cannon:testing.entries[0].text"
       ],
-      "t": "La evaluación debe ser de un período “reciente (de los últimos 3 años)” y realizada “por un psicólogo clínico con licencia”, con una “evaluación cognitiva y académica integral”."
+      "t": "La evaluación debe ser reciente (de los últimos 3 años) y estar realizada por un psicólogo clínico con licencia. Debe incluir una evaluación cognitiva y académica integral."
     },
     {
       "text": "The school does not test in-house or name providers.",
@@ -3289,12 +3289,12 @@
       "t": "Identificación en el aula, JK–2"
     },
     {
-      "text": "The Learning Specialist “collaborates closely with teachers to assess student needs, differentiate instruction, and implement targeted strategies within the classroom.”",
-      "of": "888e798a",
+      "text": "The Learning Specialist works closely with teachers to assess student needs, adjust teaching to each student and use targeted strategies in the classroom.",
+      "of": "4e1f79e9",
       "at": [
         "cannon:testing.entries[1].text"
       ],
-      "t": "El especialista en aprendizaje “colabora estrechamente con los maestros para evaluar las necesidades de los estudiantes, diferenciar la instrucción e implementar estrategias focalizadas dentro del aula”."
+      "t": "El/la especialista en aprendizaje trabaja de cerca con los docentes para evaluar las necesidades de los estudiantes, adaptar la enseñanza a cada uno y usar estrategias focalizadas en el aula."
     },
     {
       "text": "College Board and ACT accommodations",
@@ -3305,12 +3305,12 @@
       "t": "Adaptaciones ante el College Board y el ACT"
     },
     {
-      "text": "For juniors and seniors, “additional guidance is offered to help navigate the process of requesting testing accommodations from the College Board and ACT,” once a Learning Plan has been in place for at least four months.",
-      "of": "8f3c3cf5",
+      "text": "Juniors and seniors get extra guidance on requesting testing accommodations from the College Board and ACT, once a Learning Plan has been in place for at least four months.",
+      "of": "66e97e56",
       "at": [
         "cannon:testing.entries[2].text"
       ],
-      "t": "Para los estudiantes de tercer y último curso, “se ofrece orientación adicional para ayudar a gestionar el proceso de solicitud de adaptaciones en las pruebas ante el College Board y el ACT”, una vez que un plan de aprendizaje lleva vigente al menos cuatro meses."
+      "t": "Los estudiantes de penúltimo y último año reciben orientación adicional para solicitar adaptaciones en las pruebas ante el College Board y el ACT, una vez que un plan de aprendizaje lleva vigente al menos cuatro meses."
     },
     {
       "text": "Twelve named staff: four learning specialists and deans, a reading interventionist, two ARC faculty and five school counselors.",
@@ -3466,12 +3466,12 @@
       "t": "24 de octubre de 2026"
     },
     {
-      "text": "Davidson Day’s Learning Enrichment Center “provides personalized, one-on-one instruction that supports students ages two through grade 12,” with tutoring, academic coaching, social skills groups, and speech and occupational therapy on campus.",
-      "of": "b395c82e",
+      "text": "Davidson Day’s Learning Enrichment Center teaches students one-on-one, from age two through grade 12, with lessons shaped to each child. On campus it offers tutoring, academic coaching, social skills groups, and speech and occupational therapy.",
+      "of": "b1b5a830",
       "at": [
         "davidson-day:lead.strong"
       ],
-      "t": "El Learning Enrichment Center de Davidson Day “ofrece instrucción personalizada e individual que apoya a estudiantes desde los dos años hasta el grado 12”, con tutorías, coaching académico, grupos de habilidades sociales y terapia del habla y ocupacional en el campus."
+      "t": "El Learning Enrichment Center de Davidson Day enseña a los estudiantes de forma individual, desde los dos años hasta el grado 12, con lecciones adaptadas a cada niño. En el campus ofrece tutorías, coaching académico, grupos de habilidades sociales y terapia del habla y ocupacional."
     },
     {
       "text": "Services are billed. The school publishes its summer rates, not its school-year rates.",
@@ -3546,12 +3546,12 @@
       "t": "El Learning Enrichment Center está abierto a estudiantes de todos los grados, previa solicitud. La escuela no publica criterios de elegibilidad y no menciona planes 504 ni IEP."
     },
     {
-      "text": "Each LEC service is “available to students at all grade levels,” and the center supports “students ages two through grade 12.” Families “submit our request form,” and the Director of Learning Services “will then call you to discuss the kind of academic support your child needs.” The 2026-2027 request form asks for no diagnosis. The form also asks for no evaluation or other documentation.",
-      "of": "6d4aec7c",
+      "text": "Each LEC service is open to students at all grade levels, and the center supports students from age two through grade 12. Families submit a request form. The Director of Learning Services then calls to talk about the kind of academic support your child needs. The 2026-2027 request form asks for no diagnosis. The form also asks for no evaluation or other documentation.",
+      "of": "fb6abaf3",
       "at": [
         "davidson-day:eligibility.eligible"
       ],
-      "t": "Cada servicio del LEC está “disponible para estudiantes de todos los grados”, y el centro apoya a “estudiantes desde los dos años hasta el grado 12”. Las familias “envían nuestro formulario de solicitud”, y el/la director/a de servicios de aprendizaje “luego le llamará para hablar del tipo de apoyo académico que su hijo necesita”. El formulario de solicitud 2026-2027 no pide diagnóstico. El formulario tampoco pide evaluación ni ninguna otra documentación."
+      "t": "Cada servicio del LEC está abierto a estudiantes de todos los grados, y el centro apoya a estudiantes desde los dos años hasta el grado 12. Las familias envían un formulario de solicitud. Luego, el/la director/a de servicios de aprendizaje llama para hablar del tipo de apoyo académico que su hijo/a necesita. El formulario de solicitud 2026-2027 no pide diagnóstico. El formulario tampoco pide evaluación ni ninguna otra documentación."
     },
     {
       "text": "The school’s pages do not mention 504 plans, IEPs or accommodations, and the LEC request form does not ask about them.",
@@ -3562,20 +3562,20 @@
       "t": "Las páginas de la escuela no mencionan planes 504, IEP ni adaptaciones, y el formulario de solicitud del LEC no pregunta por ellos."
     },
     {
-      "text": "The school’s pages do not say what the LEC does not provide. The one stated limit is on coaching: “Academic Coaching is more than ‘homework help’,” and “Students will likely have homework remaining after sessions.”",
-      "of": "75133422",
+      "text": "The school’s pages do not say what the LEC does not provide. The one limit it gives is on coaching. The school says Academic Coaching is more than homework help, and students will likely still have homework left after sessions.",
+      "of": "74996fa7",
       "at": [
         "davidson-day:eligibility.scope"
       ],
-      "t": "Las páginas de la escuela no dicen qué no ofrece el LEC. El único límite declarado se refiere al coaching: “el Academic Coaching es más que ‘ayuda con las tareas’” y “es probable que a los estudiantes les queden tareas pendientes después de las sesiones”."
+      "t": "Las páginas de la escuela no dicen qué no ofrece el LEC. El único límite que indica se refiere al coaching. La escuela dice que el Academic Coaching es más que ayuda con las tareas, y que es probable que a los estudiantes les queden tareas pendientes después de las sesiones."
     },
     {
-      "text": "Admission asks for “current transcripts and teacher recommendations,” and the school says it “does not discriminate on the basis of” disability, among other categories.",
-      "of": "23e68444",
+      "text": "Admission asks for current transcripts and teacher recommendations. The school says it does not discriminate on the basis of disability, among other categories.",
+      "of": "4d8c220f",
       "at": [
         "davidson-day:eligibility.note"
       ],
-      "t": "La admisión pide “expedientes académicos actuales y recomendaciones de los maestros”, y la escuela afirma que “no discrimina por motivos de” discapacidad, entre otras categorías."
+      "t": "La admisión pide expedientes académicos actuales y recomendaciones de los docentes. La escuela dice que no discrimina por motivos de discapacidad, entre otras categorías."
     },
     {
       "text": "Every service the school’s pages describe, grouped and coded by who delivers it. LEC services are billed; the school publishes its summer 2026 rates but not its school-year rates. Pick your child’s need to see what applies.",
@@ -3594,12 +3594,12 @@
       "t": "Tutoría individual de lectura, además de un/a coach de lectoescritura y un/a especialista en lectura de Lower School. No se nombra ningún método de lectura."
     },
     {
-      "text": "LEC tutoring can “address specific academic difficulties (reading fluency and comprehension or math skills).” Ask which reading approach the specialists use.",
-      "of": "f7bc891f",
+      "text": "LEC tutoring can help with specific academic difficulties (reading fluency and comprehension or math skills). Ask which reading approach the specialists use.",
+      "of": "a61f1231",
       "at": [
         "davidson-day:services.verdicts.read.body"
       ],
-      "t": "La tutoría del LEC puede “abordar dificultades académicas específicas (fluidez y comprensión lectora o habilidades matemáticas)”. Pregunte qué enfoque de lectura usan los especialistas."
+      "t": "La tutoría del LEC puede ayudar con dificultades académicas específicas (fluidez y comprensión lectora o habilidades matemáticas). Pregunte qué enfoque de lectura usan los especialistas."
     },
     {
       "text": "One-on-one academic coaching for executive function (planning, organizing and focus skills), at every grade.",
@@ -3610,12 +3610,12 @@
       "t": "Coaching académico individual para la función ejecutiva (habilidades de planificación, organización y concentración), en todos los grados."
     },
     {
-      "text": "Coaching helps students “develop organizational and time management skills, learning techniques, and self-advocacy,” and every Middle School student takes a study skills course each year.",
-      "of": "2512aa48",
+      "text": "Coaching helps students build organization and time management skills, learning techniques and self-advocacy, and every Middle School student takes a study skills course each year.",
+      "of": "4f530f31",
       "at": [
         "davidson-day:services.verdicts.attn.body"
       ],
-      "t": "El coaching ayuda a los estudiantes a “desarrollar habilidades de organización y gestión del tiempo, técnicas de aprendizaje y autodefensa”, y todos los estudiantes de Middle School cursan cada año un curso de técnicas de estudio."
+      "t": "El coaching ayuda a los estudiantes a desarrollar habilidades de organización y gestión del tiempo, técnicas de aprendizaje y autodefensa, y todos los estudiantes de Middle School toman cada año un curso de técnicas de estudio."
     },
     {
       "text": "One-on-one math tutoring, by request.",
@@ -3626,12 +3626,12 @@
       "t": "Tutoría individual de matemáticas, previa solicitud."
     },
     {
-      "text": "LEC instructors give “review or remedial instruction” in subjects including Math, and tutoring “is often done during the school day, often during a study hall period.”",
-      "of": "7ae94c77",
+      "text": "LEC instructors review or reteach material in subjects including Math. Tutoring often takes place during the school day, often in a study hall period.",
+      "of": "ae1ce0e6",
       "at": [
         "davidson-day:services.verdicts.math.body"
       ],
-      "t": "Los instructores del LEC imparten “instrucción de repaso o de refuerzo” en materias como matemáticas, y la tutoría “a menudo se realiza durante la jornada escolar, con frecuencia en un periodo de estudio”."
+      "t": "Los instructores del LEC repasan o vuelven a enseñar el material en materias como matemáticas. La tutoría a menudo se realiza durante la jornada escolar, con frecuencia en un periodo de estudio."
     },
     {
       "text": "On campus during the school day, through a contracted provider.",
@@ -3642,12 +3642,12 @@
       "t": "En el campus durante la jornada escolar, a través de un proveedor contratado."
     },
     {
-      "text": "“Davidson Day School has a contract with Speech Techniques to provide speech-language services on campus during the school day,” with sessions “typically lasting 30-minutes.”",
-      "of": "387bbfef",
+      "text": "Speech Techniques provides speech-language services on campus during the school day, under a contract with the school. Sessions typically last 30 minutes.",
+      "of": "d351d1bd",
       "at": [
         "davidson-day:services.verdicts.speech.body"
       ],
-      "t": "“Davidson Day School tiene un contrato con Speech Techniques para ofrecer servicios de habla y lenguaje en el campus durante la jornada escolar”, con sesiones “que suelen durar 30 minutos”."
+      "t": "Speech Techniques ofrece servicios de habla y lenguaje en el campus durante la jornada escolar, mediante un contrato con la escuela. Las sesiones suelen durar 30 minutos."
     },
     {
       "text": "Occupational therapy on campus through a contracted provider. No physical therapy is listed.",
@@ -3658,12 +3658,12 @@
       "t": "Terapia ocupacional en el campus a través de un proveedor contratado. No figura fisioterapia."
     },
     {
-      "text": "Integrative Wellness provides OT “on campus during the school day as an additional service,” for “handwriting, visual-motor integration, sensory processing, social skills, and other fine motor skills.”",
-      "of": "65f433db",
+      "text": "Integrative Wellness provides OT on campus during the school day as an additional service. It covers handwriting, visual-motor integration, sensory processing, social skills and other fine motor skills.",
+      "of": "5669caab",
       "at": [
         "davidson-day:services.verdicts.motor.body"
       ],
-      "t": "Integrative Wellness ofrece terapia ocupacional “en el campus durante la jornada escolar como servicio adicional”, para “escritura a mano, integración visomotora, procesamiento sensorial, habilidades sociales y otras habilidades de motricidad fina”."
+      "t": "Integrative Wellness ofrece terapia ocupacional en el campus durante la jornada escolar como servicio adicional. Abarca la escritura a mano, la integración visomotora, el procesamiento sensorial, las habilidades sociales y otras habilidades de motricidad fina."
     },
     {
       "text": "Social skills groups led by an occupational therapist, and two school counselors.",
@@ -3674,12 +3674,12 @@
       "t": "Grupos de habilidades sociales dirigidos por un/a terapeuta ocupacional, y dos consejeros escolares."
     },
     {
-      "text": "Groups of “3-4 students, grouped by age and goal areas” meet weekly for 30 minutes. The directory lists a Lower School Counselor and a Middle and Upper School Counselor.",
-      "of": "57c24541",
+      "text": "Groups of 3-4 students, matched by age and goals, meet weekly for 30 minutes. The school also has a Lower School Counselor and a Middle and Upper School Counselor.",
+      "of": "ddaa5694",
       "at": [
         "davidson-day:services.verdicts.social.body"
       ],
-      "t": "Grupos de “3-4 estudiantes, agrupados por edad y áreas de objetivos” se reúnen semanalmente durante 30 minutos. El directorio incluye un/a consejero/a de Lower School y un/a consejero/a de Middle School y Upper School."
+      "t": "Grupos de 3-4 estudiantes, reunidos por edad y objetivos, se juntan cada semana durante 30 minutos. La escuela también tiene un/a consejero/a de Lower School y un/a consejero/a de Middle School y Upper School."
     },
     {
       "text": "Upper School courses for ready Middle Schoolers, and an enrichment option in the LEC. No formal gifted program.",
@@ -3690,12 +3690,12 @@
       "t": "Cursos de Upper School para estudiantes de Middle School preparados, y una opción de enriquecimiento en el LEC. No hay programa formal para dotados."
     },
     {
-      "text": "Middle Schoolers “ready to learn at the next level” can take world language and mathematics in the Upper School, and the LEC request form offers “Personalized Exploration (Enrichment) focused on student's passions and curiosities.”",
-      "of": "78c314b9",
+      "text": "Middle Schoolers who are ready for the next level can take world language and mathematics in the Upper School. The LEC request form also offers Personalized Exploration (Enrichment), built around a student’s passions and curiosities.",
+      "of": "9aed4006",
       "at": [
         "davidson-day:services.verdicts.gifted.body"
       ],
-      "t": "Los estudiantes de Middle School “preparados para aprender en el siguiente nivel” pueden cursar idiomas y matemáticas en Upper School, y el formulario de solicitud del LEC ofrece “Personalized Exploration (Enrichment) centrada en las pasiones y curiosidades del estudiante”."
+      "t": "Los estudiantes de Middle School que están listos para el siguiente nivel pueden cursar idiomas y matemáticas en Upper School. El formulario de solicitud del LEC también ofrece Personalized Exploration (Enrichment), en torno a las pasiones y curiosidades del estudiante."
     },
     {
       "text": "Nine Learning Specialists, a Lower School Literacy Coach and a Director of Learning Services staff the LEC; the directory also lists a Lower School Reading Specialist.",
@@ -3706,28 +3706,28 @@
       "t": "Nueve especialistas en aprendizaje, un/a coach de lectoescritura de Lower School y un/a director/a de servicios de aprendizaje forman el personal del LEC; el directorio también incluye un/a especialista en lectura de Lower School."
     },
     {
-      "text": "One-on-one tutoring can “address specific academic difficulties (reading fluency and comprehension or math skills).” No method (e.g., Orton-Gillingham, structured literacy) is named.",
-      "of": "806b159d",
+      "text": "One-on-one tutoring can help with specific academic difficulties (reading fluency and comprehension or math skills). No method (e.g., Orton-Gillingham, structured literacy) is named.",
+      "of": "b9b6c5fb",
       "at": [
         "davidson-day:services.groups[0].rows[1].detail"
       ],
-      "t": "La tutoría individual puede “abordar dificultades académicas específicas (fluidez y comprensión lectora o habilidades matemáticas)”. No se nombra ningún método (p. ej., Orton-Gillingham, lectoescritura estructurada)."
+      "t": "La tutoría individual puede ayudar con dificultades académicas específicas (fluidez y comprensión lectora o habilidades matemáticas). No se nombra ningún método (p. ej., Orton-Gillingham, alfabetización estructurada)."
     },
     {
-      "text": "One-on-one tutoring in “math skills,” as part of LEC tutoring.",
-      "of": "a8649a28",
+      "text": "One-on-one tutoring in math skills, as part of LEC tutoring.",
+      "of": "c8e6da89",
       "at": [
         "davidson-day:services.groups[0].rows[2].detail"
       ],
-      "t": "Tutoría individual en “habilidades matemáticas”, como parte de la tutoría del LEC."
+      "t": "Tutoría individual en habilidades matemáticas, como parte de la tutoría del LEC."
     },
     {
-      "text": "LEC instructors “meet with students in a one-on-one setting for one or more sessions per week.” The only small groups are the social skills groups, of “3-4 students.”",
-      "of": "8e881b9d",
+      "text": "LEC instructors meet with students one-on-one for one or more sessions per week. The only small groups are the social skills groups, of 3-4 students.",
+      "of": "f67d0a35",
       "at": [
         "davidson-day:services.groups[0].rows[3].detail"
       ],
-      "t": "Los instructores del LEC “se reúnen con los estudiantes de forma individual en una o más sesiones por semana”. Los únicos grupos pequeños son los de habilidades sociales, de “3-4 estudiantes”."
+      "t": "Los instructores del LEC se reúnen con los estudiantes de forma individual en una o más sesiones por semana. Los únicos grupos pequeños son los de habilidades sociales, de 3-4 estudiantes."
     },
     {
       "text": "Subject tutoring",
@@ -3738,36 +3738,36 @@
       "t": "Tutoría por materias"
     },
     {
-      "text": "Sessions provide “review or remedial instruction in a specific subject area (Language Arts, Math, Science, Social Studies, and/or Foreign Language),” often “during a study hall period.”",
-      "of": "08793cd9",
+      "text": "Sessions review or reteach a specific subject (Language Arts, Math, Science, Social Studies and/or Foreign Language), often during a study hall period.",
+      "of": "ce5cd003",
       "at": [
         "davidson-day:services.groups[0].rows[4].detail"
       ],
-      "t": "Las sesiones ofrecen “instrucción de repaso o de refuerzo en una materia específica (Language Arts, Math, Science, Social Studies y/o Foreign Language)”, a menudo “durante un periodo de estudio”."
+      "t": "Las sesiones repasan o vuelven a enseñar una materia específica (Language Arts, Math, Science, Social Studies y/o Foreign Language), a menudo durante un periodo de estudio."
     },
     {
-      "text": "Academic coaching builds “organizational and time management skills, learning techniques, and self-advocacy.” It “is more than ‘homework help’.”",
-      "of": "440c6294",
+      "text": "Academic coaching builds organization and time management skills, learning techniques and self-advocacy. The school says it is more than homework help.",
+      "of": "a676f86b",
       "at": [
         "davidson-day:services.groups[0].rows[5].detail"
       ],
-      "t": "El coaching académico desarrolla “habilidades de organización y gestión del tiempo, técnicas de aprendizaje y autodefensa”. “Es más que ‘ayuda con las tareas’.”"
+      "t": "El coaching académico desarrolla habilidades de organización y gestión del tiempo, técnicas de aprendizaje y autodefensa. La escuela dice que es más que ayuda con las tareas."
     },
     {
-      "text": "No learning-support class is described, but “every Middle School student takes a study skills course each year.”",
-      "of": "0c4efb51",
+      "text": "No learning-support class is described, but every Middle School student takes a study skills course each year.",
+      "of": "f8963f82",
       "at": [
         "davidson-day:services.groups[0].rows[6].detail"
       ],
-      "t": "No se describe ninguna clase de apoyo al aprendizaje, pero “todos los estudiantes de Middle School cursan cada año un curso de técnicas de estudio”."
+      "t": "No se describe una clase de apoyo al aprendizaje, pero todos los estudiantes de Middle School toman cada año un curso de técnicas de estudio."
     },
     {
-      "text": "Not described. The LEC’s learning specialists “will have direct contact with the classroom teacher,” and families get a weekly email.",
-      "of": "12bb63a9",
+      "text": "Not described. The LEC’s learning specialists are in direct contact with the classroom teacher, and families get a weekly email.",
+      "of": "5191e00d",
       "at": [
         "davidson-day:services.groups[0].rows[7].detail"
       ],
-      "t": "No se describe. Los especialistas en aprendizaje del LEC “tendrán contacto directo con el maestro del aula”, y las familias reciben un correo electrónico semanal."
+      "t": "No se describe. Los especialistas en aprendizaje del LEC están en contacto directo con el docente de la clase, y las familias reciben un correo electrónico semanal."
     },
     {
       "text": "Not described. LEC lesson plans are individualized tutoring, not a modified curriculum.",
@@ -3786,12 +3786,12 @@
       "t": "Los estudiantes de Middle School pueden cursar idiomas y matemáticas de Upper School; el formulario de solicitud del LEC ofrece “Personalized Exploration (Enrichment)”. No hay programa formal para dotados."
     },
     {
-      "text": "None asked. The LEC request form asks for grade, services, goals and frequency; admission asks for “current transcripts and teacher recommendations.”",
-      "of": "03846ec3",
+      "text": "None asked. The LEC request form asks for grade, services, goals and frequency; admission asks for current transcripts and teacher recommendations.",
+      "of": "7285e086",
       "at": [
         "davidson-day:services.groups[0].rows[11].detail"
       ],
-      "t": "No se pide ninguna. El formulario de solicitud del LEC pregunta por el grado, los servicios, los objetivos y la frecuencia; la admisión pide “expedientes académicos actuales y recomendaciones de los maestros”."
+      "t": "No se pide ninguna. El formulario de solicitud del LEC pregunta por el grado, los servicios, los objetivos y la frecuencia; la admisión pide expedientes académicos actuales y recomendaciones de los docentes."
     },
     {
       "text": "Summer tutoring & therapy",
@@ -3802,28 +3802,28 @@
       "t": "Tutorías y terapias de verano"
     },
     {
-      "text": "June 1 to July 30, 2026: tutoring $47 for 30 minutes, $63 for 40 and $78 for 50; occupational therapy $160 for a 60-minute session; speech therapy $80 for a 30-minute session, all “billed directly to your Patriot Account.”",
-      "of": "c0be7bec",
+      "text": "June 1 to July 30, 2026: tutoring $47 for 30 minutes, $63 for 40 and $78 for 50; occupational therapy $160 for a 60-minute session; speech therapy $80 for a 30-minute session, all billed directly to your Patriot Account.",
+      "of": "d91e710b",
       "at": [
         "davidson-day:services.groups[0].rows[12].detail"
       ],
-      "t": "Del 1 de junio al 30 de julio de 2026: tutoría a $47 por 30 minutos, $63 por 40 y $78 por 50; terapia ocupacional a $160 por una sesión de 60 minutos; terapia del habla a $80 por una sesión de 30 minutos, todo “cargado directamente a su Patriot Account”."
+      "t": "Del 1 de junio al 30 de julio de 2026: tutoría a $47 por 30 minutos, $63 por 40 y $78 por 50; terapia ocupacional a $160 por una sesión de 60 minutos; terapia del habla a $80 por una sesión de 30 minutos, todo cargado directamente a su Patriot Account."
     },
     {
-      "text": "Through a contract with Speech Techniques, “on campus during the school day,” one-on-one, with sessions “typically lasting 30-minutes.”",
-      "of": "7ce6d7bc",
+      "text": "Through a contract with Speech Techniques, on campus during the school day. Sessions are one-on-one and typically last 30 minutes.",
+      "of": "31c95f56",
       "at": [
         "davidson-day:services.groups[1].rows[0].detail"
       ],
-      "t": "Mediante un contrato con Speech Techniques, “en el campus durante la jornada escolar”, de forma individual, con sesiones “que suelen durar 30 minutos”."
+      "t": "Mediante un contrato con Speech Techniques, en el campus durante la jornada escolar. Las sesiones son individuales y suelen durar 30 minutos."
     },
     {
-      "text": "Through a contract with Integrative Wellness, “on campus during the school day as an additional service,” one-on-one.",
-      "of": "9160e879",
+      "text": "Through a contract with Integrative Wellness, on campus during the school day, one-on-one, as an additional service.",
+      "of": "8114f690",
       "at": [
         "davidson-day:services.groups[1].rows[1].detail"
       ],
-      "t": "Mediante un contrato con Integrative Wellness, “en el campus durante la jornada escolar como servicio adicional”, de forma individual."
+      "t": "Mediante un contrato con Integrative Wellness, en el campus durante la jornada escolar, de forma individual, como servicio adicional."
     },
     {
       "text": "No screening is described. The Gesell Readiness Assessment is an admission test.",
@@ -3858,12 +3858,12 @@
       "t": "No se describe: ni evaluación interna ni una lista de derivación."
     },
     {
-      "text": "The directory lists a Lower School Counselor and a Middle and Upper School Counselor; “Social-emotional learning is a cornerstone of the Davidson Day Lower School experience.”",
-      "of": "435bf5f0",
+      "text": "The school has a Lower School Counselor and a Middle and Upper School Counselor. It calls social-emotional learning (handling feelings and friendships) a cornerstone of the Lower School experience.",
+      "of": "004eecaf",
       "at": [
         "davidson-day:services.groups[3].rows[0].detail"
       ],
-      "t": "El directorio incluye un/a consejero/a de Lower School y un/a consejero/a de Middle School y Upper School; “el aprendizaje socioemocional es una piedra angular de la experiencia de Lower School en Davidson Day”."
+      "t": "La escuela tiene un/a consejero/a de Lower School y un/a consejero/a de Middle School y Upper School. Considera el aprendizaje socioemocional (manejar los sentimientos y las amistades) una piedra angular de la experiencia de Lower School."
     },
     {
       "text": "Social skills groups",
@@ -3874,12 +3874,12 @@
       "t": "Grupos de habilidades sociales"
     },
     {
-      "text": "Groups are “led and directed by an occupational therapist,” for “3-4 students, grouped by age and goal areas,” meeting weekly for 30 minutes.",
-      "of": "4ebdf7b1",
+      "text": "An occupational therapist leads the groups. Each has 3-4 students, matched by age and goals, and meets weekly for 30 minutes.",
+      "of": "0d5bad7b",
       "at": [
         "davidson-day:services.groups[3].rows[1].detail"
       ],
-      "t": "Los grupos están “liderados y dirigidos por un terapeuta ocupacional”, para “3-4 estudiantes, agrupados por edad y áreas de objetivos”, y se reúnen semanalmente durante 30 minutos."
+      "t": "Un/a terapeuta ocupacional dirige los grupos. Cada uno tiene 3-4 estudiantes, reunidos por edad y objetivos, y se junta cada semana durante 30 minutos."
     },
     {
       "text": "Not described beyond the social skills groups.",
@@ -3930,12 +3930,12 @@
       "t": "Speech Techniques, en el campus; sesiones de 30 minutos por lo general. Verano de 2026: $80 por sesión."
     },
     {
-      "text": "Integrative Wellness, on campus, “an additional service.” Summer 2026: $160 for a 60-minute session.",
-      "of": "75a8818b",
+      "text": "Integrative Wellness, on campus, as an additional service. Summer 2026: $160 for a 60-minute session.",
+      "of": "60b34484",
       "at": [
         "davidson-day:therapy.items[1].detail"
       ],
-      "t": "Integrative Wellness, en el campus, “un servicio adicional”. Verano de 2026: $160 por una sesión de 60 minutos."
+      "t": "Integrative Wellness, en el campus, como servicio adicional. Verano de 2026: $160 por una sesión de 60 minutos."
     },
     {
       "text": "Speech/Language Pathologist",
@@ -3980,12 +3980,12 @@
       "t": "Solicitud y llamada inicial"
     },
     {
-      "text": "Families “submit our request form,” and the Director of Learning Services “will then call you to discuss the kind of academic support your child needs and what type of tutoring services are available.”",
-      "of": "1fbfbf01",
+      "text": "Families submit a request form. The Director of Learning Services then calls to talk about the kind of academic support your child needs and what types of tutoring are available.",
+      "of": "f47d9885",
       "at": [
         "davidson-day:testing.entries[0].text"
       ],
-      "t": "Las familias “envían nuestro formulario de solicitud”, y el/la director/a de servicios de aprendizaje “luego le llamará para hablar del tipo de apoyo académico que su hijo necesita y de qué tipo de servicios de tutoría hay disponibles”."
+      "t": "Las familias envían un formulario de solicitud. Luego, el/la director/a de servicios de aprendizaje llama para hablar del tipo de apoyo académico que su hijo/a necesita y de qué tipos de tutoría hay disponibles."
     },
     {
       "text": "The 2026-2027 request form asks for no diagnosis, evaluation or other documentation.",
@@ -4291,12 +4291,12 @@
       "t": "La elegibilidad suele ser lo que decide la cuestión para una familia, así que va primero."
     },
     {
-      "text": "Students with “identified learning differences.” Families are encouraged to share “any documents that describe their students’ learning needs or diagnoses” when they begin the admissions process. The school does not say what documentation it accepts or how recent it must be.",
-      "of": "82e5fecb",
+      "text": "Students with identified learning differences. Families are encouraged to share any documents that describe their students’ learning needs or diagnoses when they begin the admissions process. The school does not say what documentation it accepts or how recent it must be.",
+      "of": "7cf32eb3",
       "at": [
         "hickory-grove-christian:eligibility.eligible"
       ],
-      "t": "Estudiantes con “diferencias de aprendizaje identificadas”. Se anima a las familias a compartir “cualquier documento que describa las necesidades de aprendizaje de sus hijos o diagnósticos que puedan afectar el aprendizaje” cuando comienzan el proceso de admisión. La escuela no dice qué documentación acepta ni qué tan reciente debe ser."
+      "t": "Estudiantes con diferencias de aprendizaje identificadas. Se anima a las familias a compartir cualquier documento que describa las necesidades de aprendizaje o los diagnósticos de sus hijos cuando comienzan el proceso de admisión. La escuela no dice qué documentación acepta ni qué tan reciente debe ser."
     },
     {
       "text": "“All students who enroll with a [[504|Section 504 Plan]], an [[iep|Individual Education Plan (IEP)]], or an academic accommodations plan from a previous school may be enrolled under the umbrella of Educational Support Services.”",
@@ -4315,12 +4315,12 @@
       "t": "“Actualmente, nuestra especialización no abarca intervenciones emocionales y conductuales, ya que nuestro personal está mejor preparado para ofrecer intervenciones académicas.”"
     },
     {
-      "text": "That limit is on ESS’s academic services. A separate wellness team offers “biblical counsel through mentorship and discipleship, peer support groups”; the school does not describe that support as clinical or behavioral intervention.",
-      "of": "dccb05a3",
+      "text": "That limit is on ESS’s academic services. A separate wellness team offers biblical counsel through mentorship and discipleship, and peer support groups. The school does not describe that support as clinical or behavioral intervention.",
+      "of": "47eea8ce",
       "at": [
         "hickory-grove-christian:eligibility.note"
       ],
-      "t": "Ese límite se refiere a los servicios académicos de ESS. Un equipo de bienestar aparte ofrece “consejería bíblica mediante mentoría y discipulado, grupos de apoyo entre compañeros”; la escuela no describe ese apoyo como intervención clínica ni conductual."
+      "t": "Ese límite se refiere a los servicios académicos de ESS. Un equipo de bienestar aparte ofrece consejería bíblica mediante mentoría y discipulado, y grupos de apoyo entre compañeros. La escuela no describe ese apoyo como intervención clínica ni conductual."
     },
     {
       "text": "Every service the school’s pages describe, grouped and coded by who delivers it, with the published 2026–27 fee. Pick your child’s need to see what applies.",
@@ -4339,12 +4339,12 @@
       "t": "Maestros especializados e instrucción 1:1 o en grupos pequeños con costo. No se nombra ningún método de lectura."
     },
     {
-      "text": "ESS teachers “have specialized training”; K–8 pull-out or push-in instruction is billed by sessions per week. Ask which reading approach ESS teachers use.",
-      "of": "a1f34c99",
+      "text": "The school says its ESS teachers have specialized training; K–8 pull-out or push-in instruction is billed by sessions per week. Ask which reading approach ESS teachers use.",
+      "of": "6b982e17",
       "at": [
         "hickory-grove-christian:services.verdicts.read.body"
       ],
-      "t": "Los maestros de ESS “tienen formación especializada”; la instrucción fuera del aula o dentro del aula de K–8 se cobra según las sesiones por semana. Pregunte qué enfoque de lectura usan los maestros de ESS."
+      "t": "La escuela dice que sus docentes de ESS tienen formación especializada; la instrucción fuera del aula o dentro del aula de K–8 se cobra según las sesiones por semana. Pregunte qué enfoque de lectura usan los docentes de ESS."
     },
     {
       "text": "Executive-function coaching and accommodations are offered.",
@@ -4355,12 +4355,12 @@
       "t": "Se ofrecen coaching de funciones ejecutivas y adaptaciones."
     },
     {
-      "text": "ESS names organizational skills, self-advocacy and “other executive functioning skills,” and high school Academic Coaching runs up to 3 hours a week. Behavioral intervention is outside its scope.",
-      "of": "4655ce6b",
+      "text": "ESS works on organizational skills, self-advocacy and other executive functioning (planning, organizing and focus) skills. High school Academic Coaching runs up to 3 hours a week. Behavioral intervention is outside its scope.",
+      "of": "0c938a01",
       "at": [
         "hickory-grove-christian:services.verdicts.attn.body"
       ],
-      "t": "ESS menciona habilidades de organización, autodefensa y “otras habilidades de funcionamiento ejecutivo”, y el Academic Coaching de la escuela secundaria llega hasta 3 horas por semana. La intervención conductual queda fuera de su alcance."
+      "t": "ESS trabaja en habilidades de organización, autodefensa y otras habilidades de funciones ejecutivas (planificar, organizarse y concentrarse). El Academic Coaching de la secundaria llega hasta 3 horas por semana. La intervención conductual queda fuera de su alcance."
     },
     {
       "text": "Specialized teachers and tutoring. No math-specific intervention is named.",
@@ -4395,12 +4395,12 @@
       "t": "Consejería basada en la fe y apoyo entre compañeros, pero sin intervención emocional ni conductual."
     },
     {
-      "text": "The wellness team offers “biblical counsel through mentorship and discipleship, peer support groups,” while ESS says its staff “is best equipped to provide academic interventions.”",
-      "of": "f19a7f55",
+      "text": "The wellness team offers biblical counsel through mentorship and discipleship, and peer support groups. ESS says its staff is best equipped to provide academic interventions.",
+      "of": "2b0ac107",
       "at": [
         "hickory-grove-christian:services.verdicts.social.body"
       ],
-      "t": "El equipo de bienestar ofrece “consejería bíblica mediante mentoría y discipulado, grupos de apoyo entre compañeros”, mientras que ESS dice que su personal “está mejor preparado para ofrecer intervenciones académicas”."
+      "t": "El equipo de bienestar ofrece consejería bíblica mediante mentoría y discipulado, y grupos de apoyo entre compañeros. ESS dice que su personal está mejor preparado para ofrecer intervenciones académicas."
     },
     {
       "text": "Gifted students are named on the Student Services page.",
@@ -4411,20 +4411,20 @@
       "t": "La página de Student Services menciona a los estudiantes dotados."
     },
     {
-      "text": "It describes support for “academically gifted students alongside students who require specialized academic support.” No program detail is published.",
-      "of": "6b8155eb",
+      "text": "It describes support for academically gifted students alongside students who need specialized academic support. The school does not publish program details.",
+      "of": "7ad85a59",
       "at": [
         "hickory-grove-christian:services.verdicts.gifted.body"
       ],
-      "t": "Describe apoyo para “estudiantes académicamente dotados junto con estudiantes que requieren apoyo académico especializado”. No se publican detalles del programa."
+      "t": "Describe apoyo para estudiantes académicamente dotados junto con estudiantes que necesitan apoyo académico especializado. La escuela no publica detalles del programa."
     },
     {
-      "text": "“ESS teachers and academic coaches/tutors have specialized training.” Two ESS teachers and two teacher assistants are named.",
-      "of": "bdb06ce6",
+      "text": "The school says its ESS teachers and academic coaches/tutors have specialized training. Two ESS teachers and two teacher assistants are named.",
+      "of": "d3b11b46",
       "at": [
         "hickory-grove-christian:services.groups[0].rows[0].detail"
       ],
-      "t": "“Los maestros y coaches/tutores académicos de ESS tienen formación especializada.” Se nombran dos docentes de ESS y dos asistentes docentes."
+      "t": "La escuela dice que sus docentes de ESS y sus coaches/tutores académicos tienen formación especializada. Se nombran dos docentes de ESS y dos asistentes docentes."
     },
     {
       "text": "No named method (e.g., Orton-Gillingham, structured literacy).",
@@ -4475,12 +4475,12 @@
       "t": "1–2 sesiones, hasta 60 minutos por semana: $1,806 al año, o $903 por semestre."
     },
     {
-      "text": "ESS promotes “self-advocacy, organizational skills, personal responsibility, and other executive functioning skills.” High school Academic Coaching, up to 3 hours weekly: $2,227 a year, or $1,113 a semester.",
-      "of": "ce6686ad",
+      "text": "ESS promotes self-advocacy, organizational skills, personal responsibility and other executive functioning (planning, organizing and focus) skills. High school Academic Coaching, up to 3 hours weekly: $2,227 a year, or $1,113 a semester.",
+      "of": "164aedc1",
       "at": [
         "hickory-grove-christian:services.groups[0].rows[5].detail"
       ],
-      "t": "ESS promueve “la autodefensa, las habilidades de organización, la responsabilidad personal y otras habilidades de funcionamiento ejecutivo”. Academic Coaching de la escuela secundaria, hasta 3 horas por semana: $2,227 al año, o $1,113 por semestre."
+      "t": "ESS promueve la autodefensa, las habilidades de organización, la responsabilidad personal y otras habilidades de funciones ejecutivas (planificar, organizarse y concentrarse). Academic Coaching de la secundaria, hasta 3 horas por semana: $2,227 al año, o $1,113 por semestre."
     },
     {
       "text": "HS Instructional Support Class",
@@ -4515,12 +4515,12 @@
       "t": "Un HGCS Accommodations Plan elaborado a partir de pruebas educativas o de un 504/IEP previo, con una revisión anual con maestros y padres: $300 al año. Las adaptaciones se aplican en el aula principal."
     },
     {
-      "text": "“Applied Interventions/Specially Designed Instruction,” added to a plan based on “professional diagnosis, teacher feedback, specialist observations”: $1,500 to $2,000 a year.",
-      "of": "36b0de5d",
+      "text": "“Applied Interventions/Specially Designed Instruction,” added to a plan based on professional diagnosis, teacher feedback and specialist observations: $1,500 to $2,000 a year.",
+      "of": "b12b91ff",
       "at": [
         "hickory-grove-christian:services.groups[0].rows[8].detail"
       ],
-      "t": "“Applied Interventions/Specially Designed Instruction”, añadida a un plan según el “diagnóstico profesional, los comentarios de los maestros y las observaciones de especialistas”: de $1,500 a $2,000 al año."
+      "t": "“Applied Interventions/Specially Designed Instruction”, añadida a un plan según el diagnóstico profesional, los comentarios de los docentes y las observaciones de especialistas: de $1,500 a $2,000 al año."
     },
     {
       "text": "No separate classroom or program described.",
@@ -4539,12 +4539,12 @@
       "t": "Mencionado en la página de Student Services; sin detalles del programa."
     },
     {
-      "text": "Admissions checklists ask for “Educational/diagnostic testing results, current IEP/504” if applicable.",
-      "of": "2459db35",
+      "text": "Admissions checklists ask for educational or diagnostic testing results and a current IEP/504, if applicable.",
+      "of": "cf2a78ac",
       "at": [
         "hickory-grove-christian:services.groups[0].rows[11].detail"
       ],
-      "t": "Las listas de admisión piden “resultados de pruebas educativas/diagnósticas, IEP/504 vigente” si corresponde."
+      "t": "Las listas de admisión piden resultados de pruebas educativas o diagnósticas y un IEP/504 vigente, si corresponde."
     },
     {
       "text": "Approved pull-out or push-in testing: $370 a year for 1 subject, $760 for 2, $1,200 for 3 or more.",
@@ -4563,21 +4563,21 @@
       "t": "Se programan a través de la oficina de Student Services una vez que admisiones tiene todos los formularios requeridos."
     },
     {
-      "text": "“We assist families in connecting with educational testing providers, as needed.”",
-      "of": "fc7086aa",
+      "text": "The school helps families connect with educational testing providers, as needed.",
+      "of": "7ff8f2c2",
       "at": [
         "hickory-grove-christian:services.groups[2].rows[2].detail",
         "hickory-grove-christian:testing.entries[0].text"
       ],
-      "t": "“Ayudamos a las familias a contactar a proveedores de pruebas educativas, según sea necesario.”"
+      "t": "La escuela ayuda a las familias a ponerse en contacto con proveedores de pruebas educativas, según sea necesario."
     },
     {
-      "text": "The wellness team offers “biblical counsel through mentorship and discipleship, peer support groups.” The high school has a Director of Counseling. This team is separate from ESS, and the school does not describe its support as clinical or behavioral intervention.",
-      "of": "ceaad15f",
+      "text": "The wellness team offers biblical counsel through mentorship and discipleship, and peer support groups. The high school has a Director of Counseling. This team is separate from ESS, and the school does not describe its support as clinical or behavioral intervention.",
+      "of": "a46016b7",
       "at": [
         "hickory-grove-christian:services.groups[3].rows[0].detail"
       ],
-      "t": "El equipo de bienestar ofrece “consejería bíblica mediante mentoría y discipulado, grupos de apoyo entre compañeros”. La escuela secundaria tiene una dirección de consejería (Director of Counseling). Este equipo es independiente de ESS, y la escuela no describe su apoyo como intervención clínica ni conductual."
+      "t": "El equipo de bienestar ofrece consejería bíblica mediante mentoría y discipulado, y grupos de apoyo entre compañeros. La secundaria tiene una dirección de consejería (Director of Counseling). Este equipo es independiente de ESS, y la escuela no describe su apoyo como intervención clínica ni conductual."
     },
     {
       "text": "Outside ESS’s specialization, per the school.",
@@ -4652,12 +4652,12 @@
       "t": "Resultados al momento de la admisión"
     },
     {
-      "text": "Both admissions checklists ask for “Educational/diagnostic testing results, current IEP/504” if applicable, and the final decision includes a “Review of IEP/504/Psychoeducational Evaluation.”",
-      "of": "a2fb0e5c",
+      "text": "Both admissions checklists ask for educational or diagnostic testing results and a current IEP/504, if applicable. The final decision includes a review of any IEP, 504 or psychoeducational evaluation.",
+      "of": "c614966c",
       "at": [
         "hickory-grove-christian:testing.entries[1].text"
       ],
-      "t": "Ambas listas de admisión piden “resultados de pruebas educativas/diagnósticas, IEP/504 vigente” si corresponde, y la decisión final incluye una “revisión del IEP/504/evaluación psicoeducativa”."
+      "t": "Ambas listas de admisión piden resultados de pruebas educativas o diagnósticas y un IEP/504 vigente, si corresponde. La decisión final incluye una revisión de cualquier IEP, 504 o evaluación psicoeducativa."
     },
     {
       "text": "Nine named Student Services staff, led by an Administrator for Student Services and a Director of Educational Support Services.",
