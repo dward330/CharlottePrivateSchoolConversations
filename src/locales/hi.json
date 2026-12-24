@@ -216,7 +216,8 @@
     "learning-support": "लर्निंग सपोर्ट और छात्र सेवाएँ",
     "faith-spiritual-life": "आस्था और आध्यात्मिक जीवन",
     "read-reviews": "रिव्यू पढ़ें",
-    "school-at-a-glance": "स्कूल एक नज़र में"
+    "school-at-a-glance": "स्कूल एक नज़र में",
+    "transportation": "परिवहन और कारपूल"
   },
   "metrics": {
     "admissions.redesign-research": "प्रवेश पर शोध दस्तावेज़ (2026)",
@@ -269,7 +270,8 @@
     "international-travel.redesign-research": "वैश्विक अनुभव पर शोध दस्तावेज़ (2026)",
     "learning-support.redesign-research": "लर्निंग सपोर्ट शोध (2026)",
     "faith-spiritual-life.redesign-research": "आस्था और आध्यात्मिक जीवन शोध (2026)",
-    "school-at-a-glance.redesign-research": "स्कूल एक नज़र में शोध (2026)"
+    "school-at-a-glance.redesign-research": "स्कूल एक नज़र में शोध (2026)",
+    "transportation.redesign-research": "परिवहन और कारपूल शोध (2026)"
   },
   "nav": {
     "brandName": "Charlotte School Insights",
@@ -930,7 +932,13 @@
     "school-at-a-glance.faculty": "शिक्षक",
     "school-at-a-glance.governance": "मान्यता और नेतृत्व",
     "school-at-a-glance.finances": "स्कूल की वित्तीय स्थिति",
-    "school-at-a-glance.history": "इतिहास"
+    "school-at-a-glance.history": "इतिहास",
+    "transportation.routes": "बस रूट और स्टॉप",
+    "transportation.cost": "बस का ख़र्च",
+    "transportation.late": "शटल और देर वाली बस",
+    "transportation.signup": "पंजीकरण कैसे करें",
+    "transportation.carpool": "कारपूल, पार्किंग और ड्राइविंग",
+    "transportation.ask": "स्कूल से पूछें"
   },
   "cardLabels": {
     "afternoonRhythm": "दोपहर की दिनचर्या",
@@ -1155,6 +1163,21 @@
     },
     "entriesScroll_one": "{{count}} प्रविष्टि। इसे देखने के लिए सूची स्क्रॉल करें।",
     "entriesScroll_other": "{{count}} प्रविष्टियाँ। सभी को देखने के लिए सूची स्क्रॉल करें।"
+  },
+  "transportation": {
+    "code": {
+      "am": "सुबह",
+      "pm": "दोपहर बाद",
+      "notStated": "उल्लेख नहीं"
+    },
+    "legend": {
+      "am": "सुबह का रूट, कैंपस की ओर",
+      "pm": "दोपहर बाद का रूट, कैंपस से",
+      "notStated": "स्कूल की साइट पर नहीं मिला, इसका मतलब यह नहीं कि यह सच नहीं है"
+    },
+    "routes_one": "{{count}} रूट",
+    "routes_other": "{{count}} रूट",
+    "asOf": "शोध {{date}} तक अद्यतन।"
   },
   "travel": {
     "allDivisions": "सभी डिवीज़न",

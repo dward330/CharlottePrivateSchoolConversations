@@ -216,7 +216,8 @@
     "learning-support": "Apoyo al aprendizaje y servicios estudiantiles",
     "faith-spiritual-life": "Fe y vida espiritual",
     "read-reviews": "Leer reseñas",
-    "school-at-a-glance": "La escuela de un vistazo"
+    "school-at-a-glance": "La escuela de un vistazo",
+    "transportation": "Transporte y carpool"
   },
   "metrics": {
     "admissions.redesign-research": "Informe de admisiones (2026)",
@@ -269,7 +270,8 @@
     "international-travel.redesign-research": "Informe de experiencia internacional (2026)",
     "learning-support.redesign-research": "Investigación sobre apoyo al aprendizaje (2026)",
     "faith-spiritual-life.redesign-research": "Investigación sobre fe y vida espiritual (2026)",
-    "school-at-a-glance.redesign-research": "Investigación sobre la escuela de un vistazo (2026)"
+    "school-at-a-glance.redesign-research": "Investigación sobre la escuela de un vistazo (2026)",
+    "transportation.redesign-research": "Investigación sobre transporte y carpool (2026)"
   },
   "nav": {
     "brandName": "Charlotte School Insights",
@@ -926,7 +928,13 @@
     "school-at-a-glance.faculty": "El profesorado",
     "school-at-a-glance.governance": "Acreditación y dirección",
     "school-at-a-glance.finances": "Las finanzas de la escuela",
-    "school-at-a-glance.history": "Historia"
+    "school-at-a-glance.history": "Historia",
+    "transportation.routes": "Rutas y paradas de autobús",
+    "transportation.cost": "Cuánto cuesta el autobús",
+    "transportation.late": "Lanzadera y autobús tardío",
+    "transportation.signup": "Cómo inscribirse",
+    "transportation.carpool": "Carpool, estacionamiento y conducción",
+    "transportation.ask": "Pregunte a la escuela"
   },
   "cardLabels": {
     "afternoonRhythm": "El ritmo de la tarde",
@@ -1154,6 +1162,22 @@
     "entriesScroll_one": "{{count}} entrada. Desplácese por la lista para verla.",
     "entriesScroll_many": "{{count}} entradas. Desplácese por la lista para verlas todas.",
     "entriesScroll_other": "{{count}} entradas. Desplácese por la lista para verlas todas."
+  },
+  "transportation": {
+    "code": {
+      "am": "AM",
+      "pm": "PM",
+      "notStated": "NO INDICADO"
+    },
+    "legend": {
+      "am": "ruta de la mañana, hacia el campus",
+      "pm": "ruta de la tarde, desde el campus",
+      "notStated": "no aparece en el sitio de la escuela, lo que no significa que no sea cierto"
+    },
+    "routes_one": "{{count}} ruta",
+    "routes_many": "{{count}} rutas",
+    "routes_other": "{{count}} rutas",
+    "asOf": "Investigación actualizada al {{date}}."
   },
   "travel": {
     "allDivisions": "Todas las divisiones",

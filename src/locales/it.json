@@ -216,7 +216,8 @@
     "learning-support": "Supporto all’apprendimento e servizi per gli studenti",
     "faith-spiritual-life": "Fede e vita spirituale",
     "read-reviews": "Leggi le recensioni",
-    "school-at-a-glance": "La scuola in breve"
+    "school-at-a-glance": "La scuola in breve",
+    "transportation": "Trasporti e carpool"
   },
   "metrics": {
     "admissions.redesign-research": "Dossier di ricerca sulle ammissioni (2026)",
@@ -269,7 +270,8 @@
     "international-travel.redesign-research": "Dossier di ricerca sull’apertura internazionale (2026)",
     "learning-support.redesign-research": "Ricerca sul supporto all’apprendimento (2026)",
     "faith-spiritual-life.redesign-research": "Ricerca su fede e vita spirituale (2026)",
-    "school-at-a-glance.redesign-research": "Ricerca sulla scuola in breve (2026)"
+    "school-at-a-glance.redesign-research": "Ricerca sulla scuola in breve (2026)",
+    "transportation.redesign-research": "Ricerca su trasporti e carpool (2026)"
   },
   "nav": {
     "brandName": "Charlotte School Insights",
@@ -927,7 +929,13 @@
     "school-at-a-glance.faculty": "Il corpo docente",
     "school-at-a-glance.governance": "Accreditamento e direzione",
     "school-at-a-glance.finances": "Le finanze della scuola",
-    "school-at-a-glance.history": "Storia"
+    "school-at-a-glance.history": "Storia",
+    "transportation.routes": "Linee e fermate dell’autobus",
+    "transportation.cost": "Quanto costa l’autobus",
+    "transportation.late": "Navetta e autobus tardivo",
+    "transportation.signup": "Come iscriversi",
+    "transportation.carpool": "Carpool, parcheggio e guida",
+    "transportation.ask": "Domande da fare alla scuola"
   },
   "cardLabels": {
     "afternoonRhythm": "Il ritmo del pomeriggio",
@@ -1154,6 +1162,22 @@
     "entriesScroll_one": "{{count}} voce. Scorri l’elenco per vederla.",
     "entriesScroll_many": "{{count}} di voci. Scorri l’elenco per vederle tutte.",
     "entriesScroll_other": "{{count}} voci. Scorri l’elenco per vederle tutte."
+  },
+  "transportation": {
+    "code": {
+      "am": "AM",
+      "pm": "PM",
+      "notStated": "NON INDICATO"
+    },
+    "legend": {
+      "am": "linea del mattino, verso il campus",
+      "pm": "linea del pomeriggio, dal campus",
+      "notStated": "non presente sul sito della scuola, il che non significa che non sia vero"
+    },
+    "routes_one": "{{count}} linea",
+    "routes_many": "{{count}} di linee",
+    "routes_other": "{{count}} linee",
+    "asOf": "Ricerca aggiornata al {{date}}."
   },
   "travel": {
     "allDivisions": "Tutte le divisioni",
