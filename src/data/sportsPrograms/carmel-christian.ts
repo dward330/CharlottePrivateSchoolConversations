@@ -217,7 +217,7 @@ export const carmelChristian: SportsProgram = {
   /* --------------------------------------------------------- 1d pipeline -- */
   pipeline: {
     headline:
-      '20 documented college commitments across the classes of 2024–26 — six Division I and one Power 4, a South Carolina tennis signee.',
+      '20 college commitments across the classes of 2024–26 — six Division I and one Power 4, a South Carolina tennis signee.',
     subhead:
       'Built from the school’s own "Next Steps" list of college signees and its signing-day posts. This site added the division and conference labels from each college’s NCAA or NAIA status.',
     funnel: [
@@ -288,7 +288,7 @@ export const carmelChristian: SportsProgram = {
     headline:
       'An NC Mr. Basketball and a high-major recruiting pipeline out of the basketball program.',
     subhead:
-      'Carmel does not maintain a pro-alumni tracker, and no alumnus is a confirmed pro; the names below are recruiting and player-of-the-year honors.',
+      'Carmel does not publish a list of alumni who turned pro. The names below earned recruiting and player-of-the-year honors.',
     pros: [],
     honors: [
       {
@@ -299,7 +299,7 @@ export const carmelChristian: SportsProgram = {
       },
       {
         label: 'High-major recruiting',
-        text: 'Jaeden Mustaf — all-state at Carmel, led the 2022–23 team to 28–4 and the state final, and the son of ex-NBA player Jerrod Mustaf. Georgia Tech → Indiana (April 2026). He transferred in from DeMatha. No public source confirms yet whether he graduated from Carmel.',
+        text: 'Jaeden Mustaf — all-state at Carmel, led the 2022–23 team to 28–4 and the state final, and the son of ex-NBA player Jerrod Mustaf. Georgia Tech → Indiana (April 2026). He transferred in from DeMatha. It is not yet public whether he graduated from Carmel.',
         tag: 'National recruit',
         tagStyle: 'accent',
       },
@@ -324,7 +324,7 @@ export const carmelChristian: SportsProgram = {
     featured: [],
     tenure: [],
     worthKnowing:
-      'Carmel’s athletics pages reference a coaches directory but list no head-coach names, tenures or career records. The school does not publish them.',
+      'Carmel does not publish its head coaches’ names, tenures or career records, so ask the athletics office.',
     sources: [
       { label: 'carmelchristianathletics.org — Inside Athletics (AD contact)', url: INSIDE },
     ],

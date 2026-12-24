@@ -48,11 +48,11 @@ export const charlottePrep: SportsProgram = {
     headline:
       'Ten teams: nine across three seasons, plus girls cheerleading, open from 5th grade. The school says it is one of the few that give 5th graders the chance to join the sports program.',
     subhead:
-      'Every team is a single grades 5–8 squad in the Queen City Conference; no A/B or JV split is published. "Including others is sometimes more important than winning."',
+      'Every team is a single grades 5–8 squad in the Queen City Conference; the school does not list an A/B or JV split. As the school puts it, "Including others is sometimes more important than winning."',
     stats: [
-      { value: '10', label: 'teams named on the athletics page · Fast Facts says 11' },
+      { value: '10', label: 'teams the school names · its Fast Facts count 11' },
       { value: '5–8', label: 'grades eligible to play' },
-      { value: '80%+', label: 'of Middle School plays at least one season, per the athletics page' },
+      { value: '80%+', label: 'of Middle School plays at least one season, the school says' },
       { value: 'QCC', label: 'Queen City Conference' },
     ],
     seasons: [

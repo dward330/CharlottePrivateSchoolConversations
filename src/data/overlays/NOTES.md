@@ -4601,3 +4601,41 @@ te *నీడ-రోజు* for a shadow visit; fa *هیئت آموزشی* in Sc
 - es `be6b8e71` keeps *siglo 20*, not *XX*, because figures are copied as written.
 - fr writes *le Kindergarten* in Compare and *la Kindergarten* in the guides, and *maternelle* for Covenant Day, all as approved.
 - "Runner-up": fr *deuxième place*, so it does not read as a Blumey *finaliste*.
+
+## Speak with the school, batch 6 (`voicepass6`) — Phase 2, 2026-12-24
+
+320 English strings reworded in College Support, High School Placement, Sports, The Arts and the Compare cells that
+restate them (150 / 4 / 60 / 93 / 13 per locale), plus eight lines in `en.json`. These are the milder lines, part 1 of 2.
+Same method and rule as batches 1–5: each is a **revision of its approved predecessor**. No untouched translation changed.
+
+**The eight catalog lines** are `nav.footerDisclaimer`, `school.dossierKicker`, `sections.gradeTrusted` and, under
+`highSchoolPlacement`, `categoryLinked_one`, `categoryLinked_other`, `notAnAdmitRateText`,
+`acceptanceNotMatriculationText` and `noRankingsText`. es, fr and it changed all eight. The other six already said "its page"
+in `categoryLinked_*` (ar in all six plural forms), so they changed six. No check notices a stale translation of a changed
+catalog line, so a later edit to one of them must be carried to all nine by hand.
+
+**Corrected against the English:**
+- "Known" commitments (`6b83a66a`, `9f9d58ef`, `80451926`) means the ones **we know of**, never "famous": es *de los que tenemos
+  constancia*, fr *dont nous avons connaissance*, it *di cui abbiamo notizia*, ar *معروف لنا*, fa *خبر داریم*.
+- es, fr and it no longer give a Shakespeare finalist's gender, which the English does not state (`10a7d180`).
+- it "probation" (`3c94bb83`, `a4e5051b`) is *periodi di prova disciplinare*; it had been *libertà vigilata*, a criminal-law term.
+- hi *मध्यमान* is glossed "(median)" where it stands beside *औसत* (`bb9f98b2`, `93e2dcae`, `e772198f`).
+- "A placement count" for a gap year (`7af65c38`) is the number of students who take one, in es, bn, hi and ar.
+- ar football is *كرة القدم الأمريكية* in `d5f2290d`, `25683454` and `4bd6d212`. **Untouched sports lines still say *كرة القدم*,**
+  which reads as soccer.
+- fa restored three digits it had spelled out (`6a9debd3`).
+
+**One word per idea, new lines only.** Untouched neighbors may keep an older word: es *orientador* (some Carmel lines still
+*consejero*); fa *نمایه* for the School Profile; hi *profile* is feminine; bn *ভর্তি-সুযোগের তালিকা* for an acceptance list; ht
+*senkyèm* for a quintile. te writes *profile* in Latin letters everywhere, as its neighbors do, and "counselor" in Latin in
+College Support but *కౌన్సెలర్* in most Compare cells.
+
+**`check:digits`: 4 to review, all kept.** fa and fr write the "7 of 16" pair as *7/16*, the form the same line uses elsewhere
+(`3bef0931`); ar and hi write "5th/6th and 7th/8th" as *5/6* and *7/8* (`ebfa41dd`). `i18n:leaks` lists nothing from this batch.
+
+**Soft spots for a native reviewer:**
+- es `315c16c9` *cantera de honores*; `bda62c30` neutral coaches. ht `bae6a34e` *top-6* beside *top-sis* elsewhere.
+- it *adattamenti* and *accomodamenti* are both used for accommodations (`9a5a51b2`, `bd6845cc`).
+- fr *orchestre* for a band (`9ee26992`) beside Hickory Grove's *harmonie*. hi and ar write deciles in digits (`5aa9403f`).
+- fa *بخش میانی دوره* for "the middle of the class" (`944b9fa7`, `d6883da9`), since *میانه* also means median.
+- "Athletic trainers" (`f862e480`, `83997ffd`): fa *مربیان بدنسازی درمانی*; ar *المدرّبون الرياضيون* can read as "coaches".

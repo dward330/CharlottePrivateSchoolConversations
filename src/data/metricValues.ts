@@ -423,7 +423,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-country-day': {
         kind: 'scope',
-        text: 'Printed in the 2026–27 profile beneath the Class of 2027 GPA table; the school names neither the class nor the number of testers.',
+        text: 'Printed in the 2026–27 profile beneath the Class of 2027 GPA table; the school does not say which class this covers or how many students tested.',
       },
       'davidson-day': {
         kind: 'scope',
@@ -480,7 +480,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       'charlotte-country-day': {
         kind: 'scope',
-        text: 'Printed in the 2026–27 profile beneath the Class of 2027 GPA table; the school names neither the class nor the number of testers.',
+        text: 'Printed in the 2026–27 profile beneath the Class of 2027 GPA table; the school does not say which class this covers or how many students tested.',
       },
       'davidson-day': {
         kind: 'scope',
@@ -525,7 +525,7 @@ export const VALUE_METRICS: ValueMetric[] = [
         text:
           '94% of 1,184 AP exams scored 3 or above in 2026 (22 subjects, 393 students); 76% scored 4 or 5. AP exams are mandatory in every AP course at CCHS, so this rate covers every AP student, not only those who choose to test.',
       },
-      cannon: { kind: 'scope', text: 'The profile labels 90.16% “Students with Scores 3+” for May 2026. It gives both 195 students and 446 exams, so its basis is not certain. A score of 3+ is the level most colleges treat as a passing result.' },
+      cannon: { kind: 'scope', text: 'Cannon reports 90.16% as the share of students with scores of 3+ for May 2026. It gives both 195 students and 446 exams, so the figure could be a share of either. A score of 3+ is the level most colleges treat as a passing result.' },
       'covenant-day': { kind: 'scope', text: '96% of AP exams scored 3 or higher in 2026 (179 students took 401 exams; every AP student must sit the exam). A score of 3+ is the level most colleges treat as a passing result.' },
       'charlotte-christian': { kind: 'scope', text: '94% of AP exams scored 3 or higher in 2026 (435 exams, 208 students; the profile gives no pass count). A score of 3+ is the level most colleges treat as a passing result.' },
       'charlotte-latin': { kind: 'scope', text: '92% of 833 AP exams scored 3 or higher in 2026 (308 students; mean score 4.10). Latin requires every AP student to sit the exam. A score of 3+ is the level most colleges treat as a passing result.' },
@@ -716,7 +716,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': { kind: 'scope', text: '75 of the top 75 National Universities appear on Providence Day’s published acceptance list, matched against the 2027 U.S. News tables — not a figure the school reports itself.' },
       'carmel-christian': {
         kind: 'minimum',
-        text: 'A count of US News Top-75 National Universities named on the school’s acceptance lists (its College Acceptances page and its 2026–27 profile), which state no year window. Several schools sit near the current-year ranking cut.',
+        text: 'A count of US News Top-75 National Universities named on the school’s acceptance lists (its College Acceptances page and its 2026–27 profile), which do not say what years they cover. Several schools sit near the current-year ranking cut.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
@@ -816,7 +816,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': { kind: 'scope', text: '66 of the 68 Power Four universities appear on Providence Day’s published acceptance list. The Power Four are the ACC, Big Ten, Big 12 and SEC, plus Notre Dame. Matched against the 2027 U.S. News tables; not a figure the school reports itself.' },
       'carmel-christian': {
         kind: 'scope',
-        text: 'Power Four members (of 68, including Notre Dame) named on the acceptance lists. Neither list states a year window or marks where students enrolled.',
+        text: 'Power Four members (of 68, including Notre Dame) named on the acceptance lists. Neither list says what years it covers or where students enrolled.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
@@ -1118,12 +1118,12 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       'hickory-grove-christian': {
         kind: 'scope',
-        text: 'Computed, not published: 67 Class of 2025 graduates over 2 counseling staff. One of the two is not a college counselor, so against the Director alone it is 67:1.',
+        text: 'This is our own math: 67 Class of 2025 graduates over 2 counseling staff. One of the two is not a college counselor, so against the Director alone it is 67:1.',
       },
       'charlotte-catholic': {
         kind: 'official',
         text:
-          'Computed, not published: 336 seniors in the Class of 2027 divided by the six counselors named on the 2026-27 school profile, including the Director of Counseling Services. The five alphabet-band counselors carry about 67 seniors each. Across all four grades (1,330 students, 2023–24, NCES) it is roughly 222:1.',
+          'This is our own math: 336 seniors in the Class of 2027 divided by the school’s six counselors, including the Director of Counseling Services. The counselor count is from the 2026-27 school profile. The five alphabet-band counselors carry about 67 seniors each. Across all four grades (1,330 students, 2023–24, NCES) it is roughly 222:1.',
       },
       'gaston-day': {
         kind: 'scope',
@@ -1612,7 +1612,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'carmel-christian': {
         kind: 'range',
-        text: 'Arts run K–12. The arts page says every K–4 student takes music and art, with electives from grade 5 up. The 2026–27 elementary guide lists music for every grade through 5.',
+        text: 'Arts run K–12. The school says every K–4 student takes music and art, with electives from grade 5 up. The 2026–27 elementary guide lists music for every grade through 5.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
@@ -1647,7 +1647,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-catholic': {
         kind: 'scope',
         text:
-          'Fifteen Blumey finalist places across three years, five in each of 2024, 2025 and 2026. Two students placed in two of those years. The shows were Phantom of the Opera, Fiddler on the Roof and The Wizard of Oz. None of the 2026 five was a top-six nominee. CCHS did not win a Blumey in 2025 or 2026.',
+          'Fifteen Blumey finalist places across three years, five in each of 2024, 2025 and 2026. Two students placed in two of those years. The shows were Phantom of the Opera, Fiddler on the Roof and The Wizard of Oz. The 2026 five were finalists rather than top-six nominees, and there was no CCHS win in 2025 or 2026.',
       },
       'gaston-day': {
         kind: 'scope',
@@ -1655,7 +1655,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       cannon: {
         kind: 'scope',
-        text: 'Fifteen Blumey finalist placements in 2023, 2025 and 2026, with no win found. Cannon also enters the NCTC play festival each year.',
+        text: 'Cannon had fifteen Blumey finalist placements in 2023, 2025 and 2026. No win is listed. Cannon also enters the NCTC play festival each year.',
       },
       'charlotte-christian': {
         kind: 'scope',
@@ -1667,7 +1667,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-latin': {
         kind: 'scope',
-        text: 'Over 80% of students take part in the arts — a participation measure the school leads with, alongside individual Blumey wins (Best Actress, 2022).',
+        text: 'The school says over 80% of students take part in the arts. It also has individual Blumey wins (Best Actress, 2022).',
       },
       'covenant-day': {
         kind: 'scope',
@@ -1717,7 +1717,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'gaston-day': {
         kind: 'scope',
-        text: 'Visual Art IV (H) is the terminal arts course. There is no AP Studio Art or AP Art History in the profile\'s course table, so the ceiling here is an Honors course carrying +0.50 rather than an AP carrying +1.0.',
+        text: 'Visual Art IV (H) is the top arts course. The profile lists no AP Studio Art or AP Art History, so the highest level is an Honors course, which adds +0.50, rather than an AP, which adds +1.0.',
       },
       cannon: {
         kind: 'scope',
@@ -1795,7 +1795,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'carmel-christian': {
         kind: 'scope',
-        text: 'The arts page names three high school ensembles: Symphonic Band, Choir and Ignite Band. The 2027–28 Course Description Guide lists the two bands, but no choir.',
+        text: 'The high school has three ensembles on its arts page: Symphonic Band, Choir and Ignite Band. The two bands are also courses in the 2027–28 Course Description Guide; the choir is not.',
       },
       'charlotte-country-day': {
         kind: 'scope',
@@ -1815,7 +1815,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'hickory-grove-christian': {
         kind: 'scope',
-        text: 'Three named high-school ensembles — Concert Band, Chapel Band and High School Choir. No orchestra is offered at any level.',
+        text: 'Three named high-school ensembles — Concert Band, Chapel Band and High School Choir. The school does not list an orchestra at any level.',
       },
     },
   },

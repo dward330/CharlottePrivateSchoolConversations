@@ -77,7 +77,7 @@ export const cannon: SportsProgram = {
       },
     ],
     footnote:
-      'Middle School basketball splits into Maroon and Gold squads to widen participation. The "47 teams" figure is the school’s own count; enumerating the published teams list yields roughly 45–50 depending on how co-ed Middle School teams are counted. Cannon has no on-campus pool — the swim team’s home venue is not published. The school counts 13 sports, but the list below names 14, and the school does not say which two it combines.',
+      'Middle School basketball splits into Maroon and Gold squads to widen participation. The school counts 47 teams; the total can come to roughly 45–50, depending on how co-ed Middle School teams are counted. Cannon has no on-campus pool — the swim team’s home venue is not published. The school counts 13 sports, but the list below names 14, and the school does not say which two it combines.',
     sources: [
       { label: 'athletics.cannonschool.org — teams list', url: 'https://athletics.cannonschool.org/teams/teams-list' },
       { label: 'Cannon Athletics', url: ATHLETICS },
@@ -242,7 +242,7 @@ export const cannon: SportsProgram = {
     funnel: [
       {
         label: 'Committed to college athletics',
-        hint: '(all divisions, documented)',
+        hint: '(all divisions, 2024–26)',
         derive: 'all',
         width: 1,
         shade: 'pale',
@@ -268,7 +268,7 @@ export const cannon: SportsProgram = {
       { sport: 'Swimming', match: ['Swimming'] },
     ],
     realityCheck:
-      'Lacrosse, not basketball, is Cannon’s deepest pipeline. Eight of the twenty-three commitments and five of the twelve Division I places come from one sport. Most of them come from a single class that won three straight titles. The four Power 4 commits are a swimmer to Notre Dame, an offensive lineman and a lacrosse attackman to North Carolina, and one basketball player to Miami. The flagship boys’ basketball program’s other placements in this window are East Carolina, two Division III colleges and a junior college. Title-winning programs and recruiting pipelines are not the same thing.',
+      'Lacrosse, not basketball, is Cannon’s deepest pipeline. Eight of the twenty-three commitments and five of the twelve Division I places come from one sport. Most of them come from a single class that won three straight titles. The four Power 4 commits are a swimmer to Notre Dame, an offensive lineman and a lacrosse attackman to North Carolina, and one basketball player to Miami. The flagship boys’ basketball program’s other placements in this window are East Carolina, two Division III colleges and a junior college. Winning titles and sending players on to college teams are two different things.',
     rankedRecruits:
       'Cannon’s strongest recruiting signal is in girls basketball. JaKaila Gaskin (’28, 6\'3" center) is ranked No. 30 nationally by Prep Girls Hoops and No. 3 in NC for her class. Gaskin is a four-star recruit with a USA Basketball profile and offers from Ohio State, Tennessee, Alabama, Auburn, Florida and Louisville. Brooke Busby (’27), a current senior, has committed to Princeton. Earlier, Jaden Bradley was a five-star recruit, No. 18 nationally, and Reigan Richardson ’21 was a McDonald’s All-American.',
     roster: [
@@ -444,7 +444,7 @@ export const cannon: SportsProgram = {
       },
       {
         label: 'CISAA Player of the Year',
-        text: 'Four consecutive Cannon boys basketball players have won it, most recently Austin Swartz as a unanimous selection. The three prior winners are not named in public sources.',
+        text: 'Four consecutive Cannon boys basketball players have won it, most recently Austin Swartz as a unanimous selection. The names of the three earlier winners are not published.',
         tag: 'League level',
         tagStyle: 'outline',
       },
@@ -587,7 +587,7 @@ export const cannon: SportsProgram = {
       },
     ],
     careNote:
-      'Cannon is a clinical education site for UNC Charlotte’s Master’s in Athletic Training. Note the model worth asking about on a tour: Cannon outsources its athletic trainers and team doctors to Novant. Seating capacities are not published for any Cannon venue.',
+      'Cannon is a clinical education site for UNC Charlotte’s Master’s in Athletic Training. One thing to ask about on a tour: Cannon’s athletic trainers and team doctors come from Novant, not from its own staff. Seating capacities are not published for any Cannon venue.',
     sources: [
       { label: 'Cannon — Athletic facilities', url: 'https://athletics.cannonschool.org/facilities' },
       { label: 'Cannon — Athletic training', url: 'https://athletics.cannonschool.org/training/athletic-training' },

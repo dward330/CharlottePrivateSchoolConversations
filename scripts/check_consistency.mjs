@@ -34,9 +34,9 @@
  *       that cell's qual names the teaser's number too (an attributed split).
  *   R5  Ratio notation is "~N:1"; a stat value or Compare cell reading "1:N",
  *       or prose saying "roughly 1:N", fails.
- *   R6  A Where Graduates Go bucket "n / total" whose note says "absent …" names
+ *   R6  A Where Graduates Go bucket "n / total" whose note says "absent …" (or "… not on the list") names
  *       exactly total − n institutions. An Ivy Plus note may leave the Ivy
- *       absences to the Ivy row; a note qualified "at the very top" is partial
+ *       absences to the Ivy row; a note qualified "at the very top" or "near the top" is partial
  *       by its own words and skipped.
  *   R7  Sports Offered: every "N varsity" season header counts on ONE basis per
  *       school — rows, or boys' and girls' teams separately (a "B & G" row
@@ -382,8 +382,9 @@ for (const [slug, prog] of Object.entries(data.collegeSupportPrograms)) {
   const ivyMissing = ivy ? leadInt(ivy.count.split('/')[1]) - leadInt(ivy.count) : 0
   for (const b of buckets) {
     const note = b.note ?? ''
-    const m = note.match(/\babsent\s+(.+?)(?:\s+at the very top)?\s*$/i)
-    if (!m || /at the very top/i.test(note)) continue
+    // Two wordings: "absent X and Y", and "X and Y are not on the list" (plan voicepass6).
+    const m = note.match(/\babsent\s+(.+?)\s*$/i) ?? note.match(/(?:^|[;—]\s*)([^;—]+?)\s+(?:is|are) not on the list\s*$/i)
+    if (!m || /at the very top|near the top/i.test(note)) continue
     const [shown, total] = String(b.count).split('/').map((x) => leadInt(x))
     if (shown == null || total == null) continue
     const missing = total - shown

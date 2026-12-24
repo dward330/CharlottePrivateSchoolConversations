@@ -47,7 +47,7 @@ export const hickoryGroveChristian: ArtsProgram = {
     headline:
       'A TK–12 arts ladder — visual art and music for every young student, widening into band, choir, theatre, dance and a leveled studio track in the upper grades.',
     subhead:
-      'Band- and choir-centered, with no orchestra at any level. The performing-arts headline is Blumey Award recognition in 2025 and 2026.',
+      'Band- and choir-centered; the school does not list an orchestra. The performing-arts headline is Blumey Award recognition in 2025 and 2026.',
     stats: [
       { value: 'TK–12', label: 'arts program, from the Early Education Center up' },
       { value: '2026', label: 'five Blumey finalists from The Little Mermaid' },
@@ -114,7 +114,7 @@ export const hickoryGroveChristian: ArtsProgram = {
         season: 'Every fall',
         kind: 'Fall show',
         detail:
-          'Drama students stage a fall show each year. The Arts home page counts two drama productions: the fall show and the spring musical. The Performing Arts page lists two drama productions and a spring musical.',
+          'Drama students stage a fall show each year. The school’s pages differ a little on the total. One mentions two drama productions, the fall show and the spring musical; another mentions two drama productions and a spring musical.',
       },
       {
         season: 'Every spring',
@@ -124,14 +124,14 @@ export const hickoryGroveChristian: ArtsProgram = {
       },
     ],
     venueNote:
-      'The theatre director and the performance venue are not published on any HGCS arts page.',
+      'The school’s arts pages do not name the theatre director or the performance venue.',
     ledgerTitle: 'The Blumey ledger — external judging',
     ledger: [
       {
         year: '2026',
         show: "Disney's The Little Mermaid",
         result:
-          'Five finalists: Best Actor (as Triton) · Best Actress (as Ursula) · Best Supporting Actor (as Scuttle) · Best Supporting Actress (as Flounder) · Best Featured Performer (as Aquata). None was a top-six nominee, and no win is published.',
+          'Five finalists: Best Actor (as Triton) · Best Actress (as Ursula) · Best Supporting Actor (as Scuttle) · Best Supporting Actress (as Flounder) · Best Featured Performer (as Aquata). They were finalists rather than top-six nominees, and no win is listed.',
       },
       {
         year: '2025',
@@ -200,7 +200,7 @@ export const hickoryGroveChristian: ArtsProgram = {
     headline:
       'A leveled studio sequence — Art I through Art IV to AP 2D Studio Art — plus Ceramics, Fiber Crafts, Art Appreciation and a Digital Arts track.',
     subhead:
-      'The visual-arts page lays out a leveled path to a college-level AP portfolio, built from a 15-piece body of work.',
+      'Students follow a leveled path to a college-level AP portfolio, built from a 15-piece body of work.',
     mediaTitle: 'Studio & media',
     media: [
       { name: 'Art I–IV', detail: 'the core leveled studio strand' },
@@ -215,7 +215,7 @@ export const hickoryGroveChristian: ArtsProgram = {
       { name: 'AP 2D Studio Art', terminal: true },
     ],
     pathNote:
-      'This sequence is published on the visual-arts page. AP 2D Studio Art is a 15-piece body of work driven by the student’s own essential question; no National Art Honor Society is published.',
+      'AP 2D Studio Art is a 15-piece body of work driven by the student’s own essential question. The school does not list a National Art Honor Society.',
     exhibits: [
       {
         when: 'Throughout the year',
@@ -224,7 +224,7 @@ export const hickoryGroveChristian: ArtsProgram = {
       },
     ],
     footnote:
-      'None of these is published: a named gallery or exhibit event · a National Art Honor Society · external visual-arts recognition (Scholastic or otherwise). Elementary art builds from sketching and drawing to painting and other media. Middle School offers Bible Sketch (6th) and Sewing (7th–8th).',
+      'The school does not list a named gallery or exhibit event, a National Art Honor Society or outside visual-arts recognition (Scholastic or otherwise). Elementary art builds from sketching and drawing to painting and other media. Middle School offers Bible Sketch (6th) and Sewing (7th–8th).',
     sources: [
       { label: 'hgchristian.org — Visual Arts (Art I–IV, AP 2D Studio Art, Ceramics, Fiber Crafts)', url: VISUAL },
       { label: 'hgchristian.org — Digital Arts (Exodus yearbook, HG360)', url: DIGITAL },
@@ -233,7 +233,7 @@ export const hickoryGroveChristian: ArtsProgram = {
 
   verdict: {
     headline:
-      'A band-and-choir music program and a step-by-step studio track. The theatre program has drawn Blumey recognition two years running. The open questions are the unpublished venue, director and orchestra.',
+      'A band-and-choir music program and a step-by-step studio track. The theatre program has drawn Blumey recognition two years running. Good things to ask about are the venue, the director and whether there is an orchestra.',
     subhead:
       'The highlight is the Blumey finalist places for Seussical (2025) and The Little Mermaid (2026). The school does not describe its performance spaces, and it does not list an orchestra or an a cappella group.',
     holdsUp: [
@@ -243,7 +243,7 @@ export const hickoryGroveChristian: ArtsProgram = {
       },
       {
         label: 'A studio path that reaches AP',
-        text: 'the visual-arts page publishes a leveled Art I → IV → AP 2D Studio Art sequence, ending in a college-level AP portfolio.',
+        text: 'students can follow a leveled Art I → IV → AP 2D Studio Art sequence, ending in a college-level AP portfolio.',
       },
       {
         label: 'Adjudicated music',

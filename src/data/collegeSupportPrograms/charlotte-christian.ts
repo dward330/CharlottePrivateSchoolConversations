@@ -430,7 +430,7 @@ export const charlotteChristian: CollegeSupportProgram = {
   },
   transcript: {
     headline:
-      'Students in AP classes are required to sit the exam, and 94% of 2026’s 435 exams scored 3 or higher — a rate earned on a mandated rather than self-selected pool.',
+      'Students in AP classes are required to sit the exam, and 94% of 2026’s 435 exams scored 3 or higher. That rate covers every AP student, not only those who chose to test.',
     subhead:
       'Because the exams are required, the profile’s published exam, student and AP Scholar counts describe every AP student, not just the most confident testers. The transcript stands out most for its four credits of Biblical Studies.',
     stats: [
@@ -443,7 +443,7 @@ export const charlotteChristian: CollegeSupportProgram = {
       { year: '15-yr (2026–27 profile)', detail: '**12** Finalists · **46** Commended Scholars' },
       { year: '15-yr (2024–25 profile)', detail: '**14** Finalists · **48** Commended Scholars' },
       { year: '15-yr (2021–22 profile)', detail: '**16** Finalists · **45** Commended Scholars' },
-      { year: '2025', detail: '**1** Commended Scholar — press separately names a Semifinalist the school does not list', unconfirmed: true },
+      { year: '2025', detail: '**1** Commended Scholar — press coverage also names a Semifinalist who is not on the school’s list', unconfirmed: true },
       { year: '2025', detail: '**4** College Board National Recognition awards — 1 African American, 3 Hispanic (Class of 2024: 5)' },
     ],
     meritNote:
@@ -574,7 +574,7 @@ export const charlotteChristian: CollegeSupportProgram = {
       'Scholarship search',
     ],
     mechanicsNote:
-      'Test-optional strategy is an explicit counseling topic rather than an unstated assumption — notable given only about 75% of the class sat the SAT and 82% the ACT.',
+      'Test-optional strategy is part of the counseling, which is useful to know: about 75% of the class sat the SAT and 82% the ACT.',
     reach: [
       'Scoir · an annually published School Profile · CEEB **340667**',
       'NACAC · SACAC · **NACCAP** — the Christian-college counseling association',
@@ -587,7 +587,7 @@ export const charlotteChristian: CollegeSupportProgram = {
       },
       {
         kind: 'gap',
-        text: 'The school publishes no counselor’s years in the job, past employer or professional background. No bios appear on the college counseling page. It also publishes no count of visits by college reps or of campus visits by counselors.',
+        text: 'The school does not publish its counselors’ years in the job, past employers or professional backgrounds, and the college counseling page has no bios. It also does not publish a count of visits by college reps or of campus visits by counselors.',
       },
     ],
     sources: [
@@ -653,7 +653,7 @@ export const charlotteChristian: CollegeSupportProgram = {
         glyph: '◆',
         items: [
           '**Academic Conservatory** — a distinction that is **noted on the transcript**, so college admissions readers see it there and not only on a résumé. The school offers it in six areas, per the 2026–27 profile: Math and Science; Fine Arts; Bible, Philosophy & Religion; English; Social Studies; World Languages. **20% of the Class of 2026** earned at least one distinction.',
-          '**Winterim** (the transcript’s January Term credit) — a required credit every year (0.25 per year toward graduation). It offers internships, travel and job shadowing. The job-shadowing part is small: only about seven placements are published.',
+          '**Winterim** (the transcript’s January Term credit) — a required credit every year (0.25 per year toward graduation). It offers internships, travel and job shadowing. The job-shadowing part is small, with about seven placements listed.',
           '**Junior Seminar** — a required, graded half-credit course containing a mock admission committee and two mandatory college visits.',
           '**Athletic recruiting at scale** — 21 signees in the Class of 2025, roughly 22% of a 94-student class, with athletic scholarships at Florida State, Queens, Wake Forest, Kentucky and New Hampshire.',
           '**Seal of Biliteracy** — started in 2019 and awarded for passing a skills exam in two languages. The share earning it fell from 11% of the Class of 2021 to 4% of the Class of 2024. It then rose to 7% of the Class of 2026.',
@@ -666,7 +666,7 @@ export const charlotteChristian: CollegeSupportProgram = {
         items: [
           '**A Christian-college network with its own membership** — Charlotte Christian belongs to **NACCAP**, a counseling group for Christian colleges, as well as NACAC and SACAC. Its brochure lists Christian colleges as their own group, and 14% of graduates enroll at one. Class of 2026 graduates enrolled at Wheaton, Liberty, Samford, Gordon, Lipscomb and Baylor.',
           '**A named HBCU tier** — Hampton, Howard, Morehouse, NC A&T and Spelman are listed as a distinct group, with confirmed Class of 2025 enrollments at NC A&T and Johnson C. Smith.',
-          '**The School Profile as an instrument** — it publishes the AP exam, student and AP Scholar counts and a five-quintile GPA table. It gives a GPA middle 50% (3.604–4.199 for the Class of 2026). It also prints the grading scale, the weighting formula and the CEEB code 340667.',
+          '**A detailed School Profile** — it publishes the AP exam, student and AP Scholar counts and a five-quintile GPA table. It gives a GPA middle 50% (3.604–4.199 for the Class of 2026). It also prints the grading scale, the weighting formula and the CEEB code 340667.',
           '**Detailed scholarship reporting** — the school published roughly ninety named awards for a single class. That is far more specific than one total dollar figure. It lets a family see which colleges actually fund this school’s students.',
         ],
         note:
@@ -700,11 +700,11 @@ export const charlotteChristian: CollegeSupportProgram = {
         hint: '— Class of 2026 · 90 testers of 110 graduates (~82%)',
         rows: [{ label: 'ACT composite', values: ['—', '21', '—', '29', '—', '—'] }],
         note:
-          '83 SAT plus 90 ACT testers against 110 graduates means heavy overlap: many students sat both. ACT testing rose from 33 testers in the Class of 2025 to 90 in the Class of 2026; the profile gives no reason. The school publishes no combined “share who tested” figure.',
+          'With 83 SAT and 90 ACT testers among 110 graduates, many students sat both. ACT testing rose from 33 testers in the Class of 2025 to 90 in the Class of 2026; the school does not say why. It also does not publish one combined share of students who tested.',
       },
     ],
     gpaTitle: 'GPA percentiles',
-    gpaHint: '— the no-rank mechanism · Class of 2026 weighted GPA through the sixth semester',
+    gpaHint: '— used in place of a class rank · Class of 2026 weighted GPA through the sixth semester',
     quintiles: [
       { label: 'First fifth', gpa: '4.240–4.533', detail: 'a heavy AP and Honors load' },
       { label: 'Second', gpa: '4.081–4.220', detail: 'strong advanced coursework' },
@@ -720,7 +720,7 @@ export const charlotteChristian: CollegeSupportProgram = {
         text: 'Two Upper School counselors teach study skills, help with course choices and track academic progress. They also help with test anxiety and refer students to outside resources. That is general counseling, not a program for learning differences.',
       },
       {
-        label: 'Credentials are a genuine strength',
+        label: 'Credentials are a strength',
         text: 'All counselors hold master’s degrees in counseling or a related field, and several hold clinical licences — LCMHC or LCSW.',
       },
       {
@@ -761,7 +761,7 @@ export const charlotteChristian: CollegeSupportProgram = {
       'The school is very open about its academic numbers. The biggest gap is learning support, so start there on a tour.',
     points: [
       {
-        label: 'AP exams are mandatory, so the pass rate means something',
+        label: 'AP exams are mandatory, so the pass rate covers every AP student',
         text: 'Students in AP classes are required to take the AP exam. So the share scoring 3+ (94% in 2026, after 89% in 2024 and 78% in 2021) covers every AP student, not only confident testers.',
       },
       {
@@ -770,7 +770,7 @@ export const charlotteChristian: CollegeSupportProgram = {
       },
       {
         label: 'A real quintile table, published annually',
-        text: 'five quintiles through the sixth semester, so colleges can locate a student’s band without a rank — and comparing editions makes year-to-year grade movement visible rather than hidden.',
+        text: 'five quintiles through the sixth semester, so colleges can locate a student’s band without a rank. Comparing editions also shows how grades move from year to year.',
       },
       {
         label: 'Junior Seminar is a requirement, not an invitation',

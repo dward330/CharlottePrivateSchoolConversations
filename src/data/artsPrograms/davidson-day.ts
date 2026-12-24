@@ -80,7 +80,7 @@ export const davidsonDay: ArtsProgram = {
         grades: '5–8',
         items: [
           'The school does not publish a Middle School arts course list; its catalog covers Upper School only',
-          'Whether a Middle School band or chorus exists, and whether it feeds anywhere, is unpublished',
+          'The school does not say whether it has a Middle School band or chorus, or where one would lead',
         ],
       },
       {
@@ -143,9 +143,9 @@ export const davidsonDay: ArtsProgram = {
       },
     ],
     whoRunsIt:
-      'The school does not name its theatre director, musical director or drama teacher. It earned a Best Overall Direction nomination in 2023, which Blumenthal credits to the school, not to a person. The Theatre Performance Ensemble is a select company. New students must audition, most class time is rehearsal, and there are after-school calls before performances. The 2026-27 catalog does not have a stagecraft or technical theatre course. The nearest offering, Film Studies & Production, is video editing, not stage tech. Students clearly build large, multi-level scenery, and a Davidson Day student once won a scholarship for non-performing theater work. So backstage work exists in some form. Whether it happens through a class, a club or a crew is unpublished.',
+      'The school does not name its theatre director, musical director or drama teacher. It earned a Best Overall Direction nomination in 2023, which Blumenthal credits to the school, not to a person. The Theatre Performance Ensemble is a select company. New students must audition, most class time is rehearsal, and there are after-school calls before performances. The 2026-27 catalog does not have a stagecraft or technical theatre course. The nearest offering, Film Studies & Production, is video editing, not stage tech. Students clearly build large, multi-level scenery, and a Davidson Day student once won a scholarship for non-performing theater work. So students do work backstage. The school does not say whether that is through a class, a club or a crew.',
     venueNote:
-      'The school names Gordon Theater as its performance space. Catalog photographs also show a musical staged in a gymnasium and a recital in the art studio.',
+      'Gordon Theater is the school’s performance space. Catalog photos also show a musical in a gymnasium and a recital in the art studio.',
     ledgerTitle: 'The Blumey ledger — every year found',
     ledger: [
       {
@@ -210,7 +210,7 @@ export const davidsonDay: ArtsProgram = {
 
   music: {
     headline:
-      'One performing music ensemble, and it is a rock band — open to any level with no audition, but there is no concert band, orchestra or chorus course at all.',
+      'One performing music ensemble, and it is a rock band — open to any level with no audition, but there is no concert band, orchestra or chorus course.',
     subhead:
       'A contemporary/rock-band model rather than a concert-ensemble model. If you are hoping for a traditional band-and-choir ladder, this is a different kind of program.',
     tracks: [
@@ -229,11 +229,11 @@ export const davidsonDay: ArtsProgram = {
     ],
     boardNote:
       'The school calls Contemporary Ensemble its very own School of Rock: pop and rock with a dash of jazz, blues and funk. The ensemble is open to all levels, all instruments and vocalists, and guitars, bass, keyboards and drums are provided in the classroom. Members must perform publicly at least once per quarter. The 2026–27 profile marks Modern Music not offered this year. Modern Music covers music history and production in GarageBand, with no performance requirement. The 2026-27 Upper School catalog does not have a concert band, symphonic band, marching band, orchestra, jazz band, chorus or vocal ensemble. The school does not name a band, choral or music-department director.',
-    ladderTitle: 'The honors ladder — where it stops',
+    ladderTitle: 'The honors ladder — how far it goes',
     ladder: [
       {
         label: 'Join an ensemble',
-        text: 'Contemporary Ensemble takes any level with no audition and adjusts repertoire to each student — a materially lower barrier than an auditioned band or choir. Quarterly public performance is required.',
+        text: 'Contemporary Ensemble takes any level with no audition and adjusts repertoire to each student — a much easier way in than an auditioned band or choir. Quarterly public performance is required.',
       },
       {
         label: 'Audition up',
@@ -245,7 +245,7 @@ export const davidsonDay: ArtsProgram = {
       },
       {
         label: 'Be honored for it',
-        text: 'no Tri-M Music Honor Society chapter could be found.',
+        text: 'the school does not mention a Tri-M Music Honor Society chapter.',
       },
     ],
     ladderNote:
@@ -261,7 +261,7 @@ export const davidsonDay: ArtsProgram = {
     headline:
       'The strongest part of the program — two parallel tracks, Photography I–III and Studio I → Studio II Honors → AP Studio Art, with Portfolio as a second route in.',
     subhead:
-      'Photography is digital and Lightroom-based throughout; no darkroom is mentioned anywhere.',
+      'Photography is digital and Lightroom-based throughout; the school does not mention a darkroom.',
     mediaTitle: 'Studio media',
     media: [
       { name: 'Graphite & charcoal', detail: 'observational drawing in Studio I' },
@@ -269,7 +269,7 @@ export const davidsonDay: ArtsProgram = {
       { name: 'Ceramics', detail: 'hand-built forms — content inside Studio I, not a standalone course' },
       { name: 'Digital illustration', detail: 'also content inside Studio I' },
       { name: 'Digital photography', detail: 'DSLR and Adobe Lightroom across three course levels' },
-      { name: 'Film / darkroom', detail: 'not mentioned anywhere — assume none unless the school says otherwise' },
+      { name: 'Film / darkroom', detail: 'the school does not mention one, so ask' },
     ],
     path: [
       { name: 'Studio I' },
@@ -313,11 +313,11 @@ export const davidsonDay: ArtsProgram = {
     headline:
       'An accessible arts program, not a conservatory one — with a Blumey record and a full visual ladder. The school publishes very little about it, so a tour will tell you more.',
     subhead:
-      'Several of the gaps below may simply be unpublished rather than absent, which is exactly why the tour questions matter.',
+      'The school may offer several of the things missing below and simply not publish them. That is why the tour questions matter.',
     holdsUp: [
       {
         label: 'A genuine no-audition way into performing music',
-        text: 'Contemporary Ensemble takes students at any level with no audition. It adjusts the music to each player and provides guitars, bass, keyboards and drums in the classroom. For a beginner or late starter, that is a materially lower barrier than an auditioned band or choir.',
+        text: 'Contemporary Ensemble takes students at any level with no audition. It adjusts the music to each player and provides guitars, bass, keyboards and drums in the classroom. For a beginner or late starter, that is a much easier way in than an auditioned band or choir.',
       },
       {
         label: 'Small-school math means real stage time',
@@ -328,7 +328,7 @@ export const davidsonDay: ArtsProgram = {
         text: '2023 Mean Girls drew Best Musical, Best Ensemble/Chorus and Best Overall Direction nominations. Something Rotten! had five finalists in 2024. Once Upon a One More Time had five finalists in 2025. 2026 Big Fish produced five more: Best Actor · Best Actress · Best Supporting Actor · Best Supporting Actress · Best Featured Performer.',
       },
       {
-        label: 'A complete visual-arts ladder terminating in AP',
+        label: 'A complete visual-arts ladder that leads to AP',
         text: 'Photography I–III alongside Studio I → Studio II Honors → AP Studio Art is a four-to-five-year runway, with Portfolio as a second, more self-directed route in. AP Studio Art is in the catalog; the 2026–27 profile does not list it.',
       },
       {
@@ -336,7 +336,7 @@ export const davidsonDay: ArtsProgram = {
         text: 'Film Studies & Production and Modern Music (GarageBand composition, soundtrack building) let a student build media work without performing. So does Photography III, where students make a personal website. The 2026–27 profile marks Modern Music not offered this year.',
       },
       {
-        label: 'The requirements are arts-friendly at the margins',
+        label: 'The requirements are a little arts-friendly',
         text: 'only one fine-arts credit is required to graduate, so a student with little interest in the arts is not forced into a heavy commitment. A committed arts student can claim the PE credit for theater, which frees up a slot in the schedule.',
       },
     ],

@@ -104,7 +104,7 @@ export const gastonDay: ArtsProgram = {
     headline:
       'Two major productions a year, including a spring musical, staged in a 550-seat center with a professional dance studio.',
     subhead:
-      'Students work on stage, as stage managers, on crew or in design — the school states all four routes explicitly, so theatre is not only for performers.',
+      'Students work on stage, as stage managers, on crew or in design, so theatre is not only for performers.',
     seasonTitle: 'The production year',
     season: [
       {
@@ -158,7 +158,7 @@ export const gastonDay: ArtsProgram = {
       },
     ],
     honestContext:
-      'Blumenthal’s Blumey lists name Gaston Day in 2024, 2025 and 2026, with five finalists each year and three nominations in all. The school’s own site publishes no production titles, performance dates or cast sizes. It also does not say whether it has an International Thespian Society troupe.',
+      'Blumenthal’s Blumey lists name Gaston Day in 2024, 2025 and 2026, with five finalists each year and three nominations in all. The school does not publish production titles, performance dates or cast sizes. It also does not say whether it has an International Thespian Society troupe.',
     sources: [
       { label: 'Blumenthal Arts — 2026 Blumey nominees & finalists', url: 'https://www.blumenthalarts.org/news/detail/blumenthal-arts-announces-nominees-finalists-for-2026-blumey-awards' },
       { label: 'Blumenthal Arts — 2026 final nominees', url: 'https://www.blumenthalarts.org/news/detail/2026blumeyawardsnominees' },
@@ -205,7 +205,7 @@ export const gastonDay: ArtsProgram = {
       },
     ],
     boardNote:
-      'Band and Concert Choir appear in the profile’s fine-arts course table, so they count for academic credit toward the two-year requirement. The ensembles listed on the arts page sit alongside them. Private lessons are taught by professional musicians under contract.',
+      'Band and Concert Choir are fine-arts courses in the school’s profile, so they count for academic credit toward the two-year requirement. The ensembles listed on the arts page sit alongside them. Private lessons are taught by professional musicians under contract.',
     ladderTitle: 'The recognition ladder',
     ladder: [
       {
@@ -238,14 +238,14 @@ export const gastonDay: ArtsProgram = {
     headline:
       'A four-step Upper School sequence ending at Visual Art IV Honors, taught across five media including ceramics and printmaking.',
     subhead:
-      'Portfolio development is named as part of the teaching. That focus is the practical difference between an art elective and a path to art school, and the acceptance list backs it up.',
+      'Portfolio development is part of the teaching. That focus is the practical difference between an art elective and a path to art school, and the acceptance list backs it up.',
     mediaTitle: 'What students actually work in',
     media: [
       { name: 'Drawing' },
       { name: 'Painting' },
       { name: 'Ceramics' },
       { name: 'Printmaking' },
-      { name: 'Portfolio development', detail: 'Named explicitly in the Upper School visual-arts description' },
+      { name: 'Portfolio development', detail: 'Part of the Upper School visual-arts program' },
     ],
     path: [
       { name: 'Visual Art I' },
@@ -297,15 +297,15 @@ export const gastonDay: ArtsProgram = {
         text: 'The Pamela Kimbrell Warlick Visual & Performing Arts Center seats 550 with modern lighting and sound and a professional dance studio — larger than the school’s entire enrollment.',
       },
       {
-        label: 'The ladder is genuinely PS–12',
+        label: 'The arts ladder runs PS–12',
         text: 'Drama from second grade, integrated arts in the Lower School, four elective tracks in the Middle School, and a four-course visual sequence plus three ensembles in the Upper School.',
       },
       {
-        label: 'Recognition is sustained, not one-off',
+        label: 'Recognition that has lasted for years',
         text: 'The school reports six years of superior ratings in regional chorus adjudications, and admissions to UNC School of the Arts and Governor’s School.',
       },
       {
-        label: 'Blutopia is a genuine distinction',
+        label: 'Blutopia stands out',
         text: 'Entirely student-produced, with numerous Scholastic Art and Writing Awards and consistent recognition in the NC Scholastic Media Association Literary Magazine Contest.',
       },
       {
@@ -314,7 +314,7 @@ export const gastonDay: ArtsProgram = {
       },
       {
         label: 'Arts grades appear in one edition',
-        text: 'The September 2025 profile prints an ARTS grade distribution for 2024-25 (72% A+, 22% A, 5% A-). The November 2025 edition, which College Counseling now links, does not. Read it as context for how the department grades rather than as a difficulty signal.',
+        text: 'The September 2025 profile prints an ARTS grade distribution for 2024-25 (72% A+, 22% A, 5% A-). The November 2025 edition, which College Counseling now links, does not. That spread shows how the department grades, not how hard the courses are.',
       },
     ],
     ask: [

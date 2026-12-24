@@ -555,7 +555,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
     headline:
       '589 AP exams in 2026 at 96% scoring 3+ and 87% at 4 or 5 — an average score of 4.2 — and the school publishes those results discipline by discipline.',
     subhead:
-      'The school’s profile calls Country Day the first school in North Carolina to offer the IB Diploma; its history page says the first private school. So a student has two clear routes to the hardest course load, not one. The profile also names the top course in every subject.',
+      'The school says it was the first in North Carolina to offer the IB Diploma, or the first private school, as its history page puts it. So a student has two clear routes to the hardest course load, not one. The school also names the top course in every subject.',
     stats: [
       { value: '589', label: 'AP exams sat in May 2026 (230 students)' },
       { value: '96%', label: 'scored 3+ · 87% earned 4s or 5s · 4.2 average' },
@@ -580,7 +580,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
       },
       {
         label: 'Sciences',
-        text: '**Organic Chemistry** and **Physical Computational Biochemistry** are one-semester electives taken after AP. Organic Chemistry is stated to be for students who have finished AP or IB Chemistry. **AP Physics 1** replaced Honors Physics in 2026–27. It is now the course students must take before AP Physics C.',
+        text: '**Organic Chemistry** and **Physical Computational Biochemistry** are one-semester electives taken after AP. Organic Chemistry is for students who have finished AP or IB Chemistry. **AP Physics 1** replaced Honors Physics in 2026–27. It is now the course students must take before AP Physics C.',
       },
       {
         label: 'Computer science',
@@ -598,7 +598,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
     trust: [
       {
         label: 'Weighted on a flat bump',
-        text: '**+0.5 for Honors, +1.0 for AP/IB** on a 4.0 base. Every profile edition reviewed uses this same scale. The 2026–27 edition also gives the +1.0 to the post-AP Organic Chemistry and Calculus III. There is no separate quality-point table.',
+        text: '**+0.5 for Honors, +1.0 for AP/IB** on a 4.0 base. The scale has stayed the same from one school profile to the next. The 2026–27 edition also gives the +1.0 to the post-AP Organic Chemistry and Calculus III. There is no separate quality-point table.',
       },
       {
         label: 'No rank → a quintile table',
@@ -610,7 +610,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
       },
       {
         label: 'Standard means college-prep',
-        text: 'Every course that is not Honors, AP or IB is labeled **“Regular/Standard”** on transcripts and STARS forms. The profile says every course is college-prep in difficulty. AP is closed to 9th graders. 10th graders generally take only AP Human Geography and AP Computer Science Principles.',
+        text: 'Every course that is not Honors, AP or IB is labeled **“Regular/Standard”** on transcripts and STARS forms. The school says every course is college-prep in difficulty. AP is closed to 9th graders. 10th graders generally take only AP Human Geography and AP Computer Science Principles.',
       },
     ],
     flags: [
@@ -642,7 +642,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
     headline:
       'Five full-time counselors for 536 Upper Schoolers — roughly 27 seniors each — with more than 100 years of combined admissions experience between them.',
     subhead:
-      'The office changed directors in July 2026, and the 2026–27 profile is the first edition to show the new office. But the office still holds a decade of experience. Two of the five have worked there since at least 2015–16. The counseling page’s introduction says four full-time counselors, though the page and the profile both list five by name.',
+      'The office changed directors in July 2026, and the 2026–27 profile is the first edition to show the new office. But the office still holds a decade of experience. Two of the five have worked there since at least 2015–16. The school lists five counselors by name, though the introduction to its counseling page says four full-time counselors.',
     stats: [
       { value: '~27:1', label: 'seniors per counselor (computed — 137 Class of 2027 seniors ÷ 5)' },
       { value: '5', label: 'full-time college counselors, plus a registrar' },
@@ -671,7 +671,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
       {
         role: 'Assoc. Director',
         name: 'Meredith High',
-        detail: 'Listed across both recent profile editions.',
+        detail: 'On the team in both recent school profiles.',
         email: 'meredith.high@charlottecountryday.org',
       },
       {
@@ -746,7 +746,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
     headline:
       'The Class of 2026 — 141 seniors — enrolled at 70 institutions across 24 states, DC and Canada. UNC–Chapel Hill alone admitted 32 of them, up from 23 by the school’s count. The state’s Fall 2026 data shows 31.',
     subhead:
-      'The published list covers four years of acceptances at 363 colleges. Harvard, Caltech, Johns Hopkins and Northwestern were among those added in the final edition. Only the names in bold are places where a Class of 2026 student actually enrolled. The school’s own documents differ slightly: the profile says 24 states, the Class of 2026 page says 23, and the list bolds 69 colleges against the 70 both pages give.',
+      'The published list covers four years of acceptances at 363 colleges. Harvard, Caltech, Johns Hopkins and Northwestern were among those added in the final edition. Only the names in bold are places where a Class of 2026 student actually enrolled. The school’s totals vary slightly from page to page: 24 states in the profile and 23 on the Class of 2026 page. Both pages give 70 colleges, and the list has 69 in bold.',
     stats: [
       { value: '70', label: 'institutions actually enrolling a Class of 2026 student' },
       { value: '170', label: 'unique institutions admitting them · 1,107 applications sent' },
@@ -796,26 +796,26 @@ export const charlotteCountryDay: CollegeSupportProgram = {
     headline:
       'The IB Diploma is what sets the school apart: a second route to the hardest course load. And the Senior Externship turns 175+ local employers into a network.',
     subhead:
-      'What Country Day does not have is a required capstone or research thesis; its spike-building is program breadth rather than a single mandated credential.',
+      'Country Day does not require a capstone or research thesis. Students stand out through its wide range of programs instead.',
     levers: [
       {
         title: 'Lever 1 — Build the spike',
         glyph: '◆',
         items: [
-          '**IB Diploma Programme** — the school’s profile calls it the **first school in North Carolina** to offer it, and its history page the first private school. **26 seniors in the Class of 2027** take the full diploma from junior year. Its five-year pass rate is 88%. For a student whose strengths do not fit the AP model, it is a second clear path to the hardest course load. It also has an Extended Essay built in.',
+          '**IB Diploma Programme** — the school says it was the **first school in North Carolina** to offer it, or the first private school, as its history page puts it. **26 seniors in the Class of 2027** take the full diploma from junior year. Its five-year pass rate is 88%. For a student whose strengths do not fit the AP model, it is a second clear path to the hardest course load. It also has an Extended Essay built in.',
           '**Senior Externship** — a January job-shadowing program that started in 2017. The school says it works with **175+ local employers across 20+ industries**, and also gives the numbers as 100+ employers in 20 industries. In a recent year **136 seniors** were placed with 68 Charlotte-area employers. Most hosts were current and past parents and alumni.',
           '**Science Outreach Program** — rising juniors and seniors work with science professors at local institutions on primary research over the summer, then present at the annual Science Symposium.',
           '**Weddington Farm** — a **330-acre living classroom** with crops, farm animals, beekeeping, mushroom farming and a ten-mile trail system. It is used for lessons in green farming, ecology and starting a business.',
           '**Special Olympics Mecklenburg County Spring Games** — the Upper School has paused classes for two days every April **since 1984** to host them. To an admissions office, a 40-year commitment by the whole school reads very differently than a service club.',
         ],
         note:
-          'There is no required internship, capstone or independent research thesis. The Senior Externship is a single day, and the school never says it is required.',
+          'There is no required internship, capstone or independent research thesis. The Senior Externship is a single day, and the school does not say whether it is required.',
       },
       {
         title: 'Lever 2 — What the school brings',
         glyph: '▲',
         items: [
-          '**The School Profile as an instrument** — the 2026–27 edition names the top course in every subject. It states the weighting formula. It shows AP results by subject, including the low end (Fine Arts at 91%/61%). Its AP-load groups grew to four. It dropped the 2025–26 edition’s test medians for each fifth, but it brought back a whole-class SAT/ACT middle 50%. That openness itself builds trust.',
+          '**A detailed School Profile** — the 2026–27 edition names the top course in every subject. It states the weighting formula. It shows AP results by subject, including the low end (Fine Arts at 91%/61%). Its AP-load groups grew to four. It dropped the 2025–26 edition’s test medians for each fifth, but it brought back a whole-class SAT/ACT middle 50%. That openness itself builds trust.',
           '**Integrity signaling** — an Honor Code students pledge every year, a student-run Honor Council, and membership in ACCIS, NACAC and SACAC. Signs of strong teachers matter here too. The Upper School’s **83 teaching and administrative staff** include **AP exam readers**, National Board graders and Klingenstein Fellows. 82% hold advanced degrees, and 100% take part in teacher training each year.',
           '**A dominant UNC–Chapel Hill pipeline** — UNC–Chapel Hill admitted 32 Class of 2026 seniors, up from 23 by the school’s count. The state’s Fall 2026 data shows 31. The school also counts 34 Morehead-Cain recipients all-time. Add a lasting Jefferson Scholar link to UVA and a decade of service-academy appointments.',
           '**A substantial HBCU pipeline** — North Carolina A&T, Howard, Hampton and Clark Atlanta all enrolled Class of 2026 students. The list holds 20 HBCUs (historically Black colleges and universities), with Claflin new. Recent awards include a February One Scholarship and a Ron Brown Scholar.',
@@ -836,7 +836,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
 
   wholeClass: {
     headline:
-      'The quintile table gives the honest answer for the middle of the class. The fourth fifth has a 3.655 median GPA, and the bottom fifth 3.012. The whole-class middle 50% is a 1170–1400 SAT.',
+      'The quintile table shows where the middle of the class stands. The fourth fifth has a 3.655 median GPA, and the bottom fifth 3.012. The whole-class middle 50% is a 1170–1400 SAT.',
     subhead:
       'Its acceptance list shows the same spread: Harvard, Princeton and MIT at one end, and Cape Fear and Central Piedmont community colleges at the other.',
     scoreTables: [
@@ -847,7 +847,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
           { label: 'SAT total', values: ['—', '1170', '—', '1400', '—', '—'] },
         ],
         note:
-          'The middle-50% endpoints are the 25th and 75th percentiles; the 10th, 50th and 90th are shown as “—” because the school has never published them, nor a mean. Section scores were last published for the Class of 2024 (EBRW 585–700, Math 590–690); the number of testers never. The 2025–26 edition had dropped the whole-class range for per-fifth medians; the 2026–27 edition restores it without naming the class.',
+          'The middle-50% endpoints are the 25th and 75th percentiles; the 10th, 50th and 90th are shown as “—” because the school does not publish them, or a mean. Section scores were last published for the Class of 2024 (EBRW 585–700, Math 590–690). The school does not publish the number of testers. The 2025–26 edition gave medians for each fifth instead of a whole-class range. The 2026–27 edition brings the range back but does not name the class.',
       },
       {
         title: 'ACT score percentiles',
@@ -860,7 +860,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
       },
     ],
     gpaTitle: 'GPA percentiles',
-    gpaHint: '— the no-rank mechanism · Class of 2027 median weighted GPA (120 of 137 seniors with seven-plus semesters at the school)',
+    gpaHint: '— shared in place of class rank · Class of 2027 median weighted GPA (120 of 137 seniors with seven-plus semesters at the school)',
     quintiles: [
       { label: 'First fifth', gpa: '4.516' },
       { label: 'Second', gpa: '4.259' },
@@ -873,7 +873,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
     support: [
       {
         label: 'The Educational Resource Program',
-        text: 'A named JK–12 structure covering tutoring, accommodations, assessments and evaluation referrals. The public ERP page describes hourly tutors before, during or after the school day. The division pages describe scheduled sessions, 45 minutes long in Lower School.',
+        text: 'A named JK–12 structure covering tutoring, accommodations, assessments and evaluation referrals. The school describes hourly tutors before, during or after the school day. It also describes scheduled sessions in each division, 45 minutes long in Lower School.',
       },
       {
         label: 'The Upper School model',
@@ -905,7 +905,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
       },
       {
         kind: 'gap',
-        text: 'No gap-year counseling, placement count or deferral policy is published, and neither is any direct-to-work or enlistment outcome.',
+        text: 'The school does not publish gap-year counseling, a placement count or a deferral policy. It also does not say how many graduates go straight to work or enlist.',
       },
       {
         kind: 'verify',
@@ -931,12 +931,12 @@ export const charlotteCountryDay: CollegeSupportProgram = {
         text: 'a quintile table of Class of 2027 median GPAs from 4.516 down to 3.012, with a 1170–1400 SAT and 26–31 ACT middle 50% printed beside it. No rank is ever assigned, yet a reader can place any candidate precisely — though the 2025–26 edition’s per-fifth test medians are gone.',
       },
       {
-        label: 'AP performance is high, improving and candidly disclosed',
+        label: 'AP performance is high and improving, and the school shares the details',
         text: '589 exams at 96% scoring 3+ and 87% at 4–5, up from 530 at 93%/74% a year earlier. The school shares results subject by subject, including Fine Arts at 91%/61%.',
       },
       {
         label: 'The IB Diploma is a real structural differentiator',
-        text: 'the profile calls it the first in North Carolina to offer it, and the history page the first private school. It has 26 full-diploma seniors in the Class of 2027 and an 88% five-year pass rate. It is a second clear path to the hardest course load for students whose strengths do not fit the AP model.',
+        text: 'the school says it was the first in North Carolina to offer it, or the first private school, as its history page puts it. It has 26 full-diploma seniors in the Class of 2027 and an 88% five-year pass rate. It is a second clear path to the hardest course load for students whose strengths do not fit the AP model.',
       },
       {
         label: 'The office is deep and stable through a director change',

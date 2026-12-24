@@ -86,7 +86,7 @@ export const carmelChristian: ArtsProgram = {
         grades: 'K–5',
         items: [
           // VERIFY (plan consistency5, CAR-U3): the two school sources differ on grade 5 music. Pick neither.
-          'The arts page says every K–4 student takes music and art; the 2026–27 elementary guide lists music for every grade through 5',
+          'The school says every K–4 student takes music and art, and the 2026–27 elementary guide has music for every grade through 5',
           'At grade 5 visual art continues and students may join choir / creative arts',
           'A 5th-grade musical (2024-25: "Seussical KIDS")',
         ],
@@ -111,7 +111,7 @@ export const carmelChristian: ArtsProgram = {
           'Symphonic Band · Ignite Band (HS Praise Band, audition-based)',
           'Theatre',
           'Visual Arts · Digital Photography · Yearbook',
-          'On the arts page but not in the 2027–28 course guide: Choir, Technical Theater and Design, Creative Writing and Journalism',
+          'The school also mentions Choir, Technical Theater and Design, Creative Writing and Journalism, though they are not in the 2027–28 course guide',
         ],
       },
     ],
@@ -119,7 +119,7 @@ export const carmelChristian: ArtsProgram = {
     enrichment: [
       {
         label: 'Christians in Theatre Arts (CITA)',
-        text: 'Middle School theatre students attend the CITA Conference — a faith-based theatre-arts gathering that sits on the published Middle School arts calendar.',
+        text: 'Middle School theatre students attend the CITA Conference, a faith-based theatre-arts gathering on the Middle School arts calendar.',
       },
       {
         label: 'Festival calendar',
@@ -166,7 +166,7 @@ export const carmelChristian: ArtsProgram = {
         season: 'Spring',
         kind: 'Musical (Upper School)',
         detail:
-          '2026-27: Finding Neverland (Feb 18–20, 2027). Tickets go on sale about two weeks before opening night. 2025-26: Footloose — The Musical (Mar 26–28, 2026, "SOLD OUT!"), the production that took the 2026 Blumey Best Actress win. 2024-25 ran three shows across divisions: Seussical KIDS (5th grade), Disney\'s The Lion King Jr. (Middle School) and Oklahoma! (High School).',
+          '2026-27: Finding Neverland (Feb 18–20, 2027). Tickets go on sale about two weeks before opening night. 2025-26: Footloose — The Musical (Mar 26–28, 2026, sold out), the production that took the 2026 Blumey Best Actress win. 2024-25 ran three shows across divisions: Seussical KIDS (5th grade), Disney\'s The Lion King Jr. (Middle School) and Oklahoma! (High School).',
       },
       {
         season: 'Late spring',
@@ -231,7 +231,7 @@ export const carmelChristian: ArtsProgram = {
 
   music: {
     headline:
-      'Three ensembles named on the arts pages — Symphonic Band, Choir and the audition-based Ignite Band praise team.',
+      'Three ensembles — Symphonic Band, Choir and the audition-based Ignite Band praise team.',
     subhead:
       'The ensemble slate is band- and choir-centered; no orchestra, a cappella group or music honor society is published.',
     tracks: [
@@ -249,7 +249,7 @@ export const carmelChristian: ArtsProgram = {
       },
     ],
     boardNote:
-      'The arts page lists a High School Choir; the 2027–28 Course Description Guide does not. Ignite Band is the High School praise team. The band is audition-based: a video submission followed by an in-person round by invitation. No orchestra, a cappella group or Tri-M / music honor society is published.',
+      'The school mentions a High School Choir, but it is not in the 2027–28 Course Description Guide, so ask whether it runs. Ignite Band is the High School praise team. The band is audition-based: a video submission followed by an in-person round by invitation. No orchestra, a cappella group or Tri-M / music honor society is published.',
     ladderTitle: 'The honors ladder — what is published',
     ladder: [
       {
@@ -276,9 +276,9 @@ export const carmelChristian: ArtsProgram = {
 
   visual: {
     headline:
-      'A studio track that widens in High School to digital photography and yearbook. The arts page also names creative writing and journalism, which the 2027–28 course guide does not list.',
+      'A studio track that widens in High School to digital photography and yearbook. The school also mentions creative writing and journalism, though they are not in the 2027–28 course guide.',
     subhead:
-      'The arts page names no leveled studio sequence, but the Course Offerings guide does: a path from Art I/II up to AP 2-D Art & Design.',
+      'The Course Offerings guide lays out a studio path from Art I/II up to AP 2-D Art & Design.',
     mediaTitle: 'Studio & media',
     media: [
       { name: 'Visual Arts', detail: 'the core studio strand, K–12' },

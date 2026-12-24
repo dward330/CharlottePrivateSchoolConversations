@@ -179,7 +179,7 @@ export const covenantDay: ArtsProgram = {
     holdsUp: [
       {
         label: 'Blumey wins and recognitions',
-        text: 'Two wins and eight recognitions across seven seasons, verifiable in Blumenthal’s own archives, plus a 2025 National Shakespeare Competition finalist.',
+        text: 'Two wins and eight recognitions across seven seasons, all in Blumenthal’s archives, plus a 2025 National Shakespeare Competition finalist.',
       },
       {
         label: 'The visual path is complete and public',
@@ -190,7 +190,7 @@ export const covenantDay: ArtsProgram = {
         text: 'Credit-bearing Worship Leadership plus worship bands in both divisions — the school’s church-ministry identity expressed in the curriculum itself.',
       },
       {
-        label: 'A patron organization with real money in it',
+        label: 'A patron group that helps pay for the arts',
         text: 'The Covenant Arts Association’s $100–$1,000 tiers fund and staff all three arts areas.',
       },
     ],

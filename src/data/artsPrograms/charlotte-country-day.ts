@@ -120,7 +120,7 @@ export const charlotteCountryDay: ArtsProgram = {
     headline:
       'Two Blumey wins in 2022 including Best Direction, back-to-back NCTC state championships, and a director named North Carolina’s best K-12 theatre educator.',
     subhead:
-      'But the recent Blumey trend runs the other way. Country Day drew production-level nominations in 2023 and 2024. It had five finalists in 2025 and five in 2026, with no nomination in 2026.',
+      'At the Blumeys since then, Country Day drew production-level nominations in 2023 and 2024. It had five finalists in 2025 and five in 2026, with no nomination in 2026.',
     seasonTitle: 'The season rhythm — a three-show Upper School year',
     season: [
       {
@@ -164,13 +164,13 @@ export const charlotteCountryDay: ArtsProgram = {
         year: '2024',
         show: 'Bonnie and Clyde',
         result:
-          'Five nominations: Best Overall Direction · Best Ensemble/Chorus · Best Actor · Best Supporting Actress · Best Student Stage Manager. It also had a finalist in each of the five performance categories. No win located.',
+          'Five nominations: Best Overall Direction · Best Ensemble/Chorus · Best Actor · Best Supporting Actress · Best Student Stage Manager. It also had a finalist in each of the five performance categories. No win is listed.',
       },
       {
         year: '2023',
         show: 'Something Rotten',
         result:
-          'Five nominations on the first 2023 list: Best Musical (Tier 2) · Best Overall Direction · Best Choreography Execution · Best Ensemble/Chorus · Best Supporting Actor. It also had five finalists in the performance categories, and the school reports stage-manager recognition. No win located.',
+          'Five nominations on the first 2023 list: Best Musical (Tier 2) · Best Overall Direction · Best Choreography Execution · Best Ensemble/Chorus · Best Supporting Actor. It also had five finalists in the performance categories, and the school reports stage-manager recognition. No win is listed.',
       },
       {
         year: '2022',
@@ -183,7 +183,7 @@ export const charlotteCountryDay: ArtsProgram = {
         year: '~2018',
         show: 'The Drowsy Chaperone',
         result:
-          'Five nominations including Best Musical. The exact year is not stated in the school’s own coverage; a school history page notes the program earned multiple nominations and awards in 2018.',
+          'Five nominations including Best Musical. The school does not give the exact year, but it says the program earned multiple nominations and awards in 2018.',
       },
     ],
     honestContext:
@@ -306,7 +306,7 @@ export const charlotteCountryDay: ArtsProgram = {
       { name: 'AP art courses', terminal: true },
     ],
     pathNote:
-      'The Upper School course guide names AP Studio: 2D Art, AP Studio: Design/Photography and AP Studio: Sculpture, plus AP Music Theory. IB Art I & II (SL and HL) and IB Theatre Arts run in parallel',
+      'Upper School students can take AP Studio: 2D Art, AP Studio: Design/Photography and AP Studio: Sculpture, plus AP Music Theory. IB Art I & II (SL and HL) and IB Theatre Arts run in parallel',
     exhibits: [
       {
         when: 'Annual',
@@ -357,11 +357,11 @@ export const charlotteCountryDay: ArtsProgram = {
         text: 'students can top out via AP (Sculpture, Music Theory) or IB (Theatre Arts, art courses).',
       },
       {
-        label: 'Externally validated theatre at the highest level',
+        label: 'Theatre recognized at the highest level',
         text: 'two Blumey wins in 2022 including Best Direction, plus back-to-back NCTC state championships, the second with The Crane Wife, in a festival drawing 100+ schools.',
       },
       {
-        label: 'The strongest credential is about the teaching',
+        label: 'A statewide honor for the teaching',
         text: 'NCTC named Jenny Goodfellow North Carolina’s 2022 K-12 Theatre Arts Educator. A statewide body picked Country Day’s director out of every K-12 theatre teacher in the state.',
       },
       {

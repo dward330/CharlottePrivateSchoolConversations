@@ -268,7 +268,7 @@ export const trinityEpiscopal: ArtsProgram = {
   /* ------------------------------------------------------------- 1d visual -- */
   visual: {
     headline:
-      'A named, choice-based teaching method — Teaching Artistic Behaviors (TAB) — and the one area where Trinity wins things outside the building.',
+      'A named, choice-based teaching method, Teaching Artistic Behaviors (TAB), and student work that wins awards outside the building.',
     subhead:
       'Student work reached two off-campus Charlotte venues in 2026, and two students won stipend awards for their pieces. The art program\'s reach goes back to 2001, when Trinity families painted banners of hope for Ground Zero.',
     // NOTE: the no-minor-names rule still applies to this card — the sentence
