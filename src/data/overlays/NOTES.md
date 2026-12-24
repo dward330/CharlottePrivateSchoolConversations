@@ -4331,10 +4331,10 @@ verbal nouns, hi नाम + role + English title), never a gendered title from 
 comma ("Todd Ballaban, Head of School बनते हैं"), which read as the appositive title; the comma was
 removed.
 
-**Known render issue, not fixed here (render code is out of this plan's scope):** in fa and ar the
-title `#OnePrepStrong` draws as `ONEPREPSTRONG#`: `keepLatinPunctuation()` has no rule for a leading
-`#` on a whole-English string, and `audit:rtlpunct` does not look for one. Two titles on Charlotte
-Prep's page (Finances and History). Suggested as a follow-up.
+**Render issue found here, fixed in a follow-up (2026-12-24):** in fa and ar the title
+`#OnePrepStrong` drew as `ONEPREPSTRONG#`. `keepLatinPunctuation()` now has a shape D (an LRM before
+a `#` that opens a Latin word, render time only), mirrored in `check:bidi`, and `audit:rtlpunct`
+measures it. No overlay carries a mark.
 
 **Checks:** build green (`check:live`, `check:runtime` all nine, `check:dates`, `check:moneytext`);
 `check_figures.py` and `check:sepdrift` clean in all nine; `check:digits` 594 units, 0 to review;
