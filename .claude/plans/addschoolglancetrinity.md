@@ -1,7 +1,7 @@
 ---
 name: addschoolglancetrinity
 title: Add Trinity Episcopal School to School at a Glance (four tiles, five cards), the area's second K–8 school and its last roster school, English first
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-23
 branch: feat/addschoolglancetrinity
@@ -595,3 +595,29 @@ wrote the plan. Differences from the plan:
   so the color is unchanged.
 - **`audit:mobile`** widened to a full sweep by itself (`newContent.ts` has no scope rule): no
   broken card and no page overflow at any width. None of Trinity's Glance cards scrolls sideways.
+
+### Adversarial review 2026-12-24
+
+Commit reviewed: `d8f68f06`. Page dumps were made for passes 1 and 2 (the change touches `src/`).
+Pass 3 reviewed a registry-only fix, so it needed no new dump.
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|---|---|---|---|---|
+| 1 (full) | 8 | 8 | 0 | 8 | 0 |
+| 2 (pass-1 fixes, `d8f68f06..f5a5e736`) | 1 | 1 | 0 | 1 | 0 |
+| 3 (pass-2 fix, `f5a5e736..3b4c7b72`) | 0 | 0 | 0 | 0 | 0 |
+| 4 | skipped: nothing fixed or changed after pass 3 | | | | |
+
+- Pass 1 #1 (R1, must-fix): the 1997 entry said families asked the city "to buy" the land; the source says they asked to purchase it from the city — **fixed** ("ask the city to sell them the land").
+- Pass 1 #2 (R2, should-fix): Admissions prints the same Chief Enrollment Officer, unregistered — **fixed** (both directions; five groups in the header, README and schema).
+- Pass 1 #3 (R3, minor): plan deviations had no Implementation notes — **fixed**.
+- Pass 1 #4 (R4, minor): two dependents strings ran together — **fixed** ("; for Trinity Episcopal:").
+- Pass 1 #5 (R5, minor): "names four:" then listed two — **fixed**.
+- Pass 1 #6 (R6, minor): unquoted "attrition" — **fixed** ("the share of students leaving").
+- Pass 1 #7 (R7, minor): "lifers" undefined, and no live page defines it — **fixed** (a `verify` note; no page text).
+- Pass 1 #8 (R8, minor): "Paid for by" overstated "Enabled" — **fixed** ("Supported by").
+- Pass 2 #1 (R1, minor): the reverse Admissions line's `why` lacked the Trinity reason — **fixed**.
+- Pass 3: no findings.
+
+Fixed, not re-reviewed: none. Open: none (the dark-mode chip contrast above is a question for the
+user, not a review finding).
