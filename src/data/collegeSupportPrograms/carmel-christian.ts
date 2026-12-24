@@ -474,7 +474,7 @@ export const carmelChristian: CollegeSupportProgram = {
       },
       {
         kind: 'gap',
-        text: 'The school publishes AP Scholar and AP Capstone counts in its yearly profiles. The 2024–25 profile gave National Merit counts for 2023 and 2024; the 2025–26 and 2026–27 profiles list National Merit recognition with no counts or years. One profile’s counts are not a record, so this card shows no merit record.',
+        text: 'The school publishes AP Scholar and AP Capstone counts in its yearly profiles. The 2024–25 profile gave National Merit counts for 2023 and 2024; the 2025–26 and 2026–27 profiles list National Merit recognition with no counts or years. With counts from only one profile, we do not show a year-by-year merit record here.',
       },
     ],
     sources: [
@@ -561,7 +561,7 @@ export const carmelChristian: CollegeSupportProgram = {
       'Resume',
     ],
     mechanicsNote:
-      'That is the office’s own published “Anatomy of a College Application” framework, word for word, with eight named parts. The signature “College Boot Camp” pairs a Boot Camp Day with follow-up “Logins and Letters” sessions. A student essay-writing workshop with proofreading runs alongside. Berry and English teachers read the 11th-grade rough draft.',
+      'These are the eight parts of the office’s own “Anatomy of a College Application” framework. The signature “College Boot Camp” pairs a Boot Camp Day with follow-up “Logins and Letters” sessions. A student essay-writing workshop with proofreading runs alongside. Berry and English teachers read the 11th-grade rough draft.',
     reach: [
       'College rep visits during Monday/Wednesday Crew classes or lunch (5–20 minutes each)',
       'A **College Admissions Panel** — public, private and Christian-college reps, a financial-aid officer, a Marine recruiter and a campus minister',
@@ -626,9 +626,9 @@ export const carmelChristian: CollegeSupportProgram = {
   /* ------------------------------------------------------------- edge ------ */
   edge: {
     headline:
-      'The edge here is a fully published, sequenced counseling program plus a broad-participation AP record — legibility and cadence rather than national-competition credentials.',
+      'The edge here is a clear, step-by-step counseling program and an AP record many students share in, rather than national-competition credentials.',
     subhead:
-      'What the school hands a family is a documented four-year plan and a top-tier College Board recognition; what it does not publish is a research-program or Olympiad track.',
+      'The school gives families a four-year plan and has earned top-tier College Board recognition. It does not publish a research-program or Olympiad track.',
     levers: [
       {
         title: 'Lever 1 — Build the record',
@@ -649,7 +649,7 @@ export const carmelChristian: CollegeSupportProgram = {
           '**A signature program that reps see** — the College Admissions Panel puts college reps in one room with families. They come from public, private and Christian colleges. A financial-aid officer, a Marine recruiter and a campus minister join them.',
           '**A clear transcript** — a stated weighting range and a no-rank policy let a reader judge, in context, how demanding a student’s courses were. The AP Honor Roll adds an outside seal of approval.',
         ],
-        note: 'No research program, Olympiad results, or national-competition credentials are published — the differentiators are cadence and legibility, not competition results.',
+        note: 'The school does not publish a research program, Olympiad results or national-competition credentials. What sets it apart is a clear, steady counseling program.',
       },
     ],
     flags: [],
@@ -666,7 +666,7 @@ export const carmelChristian: CollegeSupportProgram = {
     headline:
       'The 2026–27 profile gives Class of 2026 test and GPA data as ranges: a middle 50% for SAT, ACT and GPA.',
     subhead:
-      'The school does not rank, so the weighted range stands in for class position. But it publishes no percentiles, quintiles or counts of test-takers. So the shape of the class behind these ranges cannot be worked out.',
+      'The school does not rank, so the weighted range stands in for class position. The school does not publish percentiles, quintiles or counts of test-takers, so these ranges are all we can show.',
     scoreTables: [
       {
         title: 'SAT & ACT middle-50% ranges',
@@ -737,7 +737,7 @@ export const carmelChristian: CollegeSupportProgram = {
       },
       {
         label: 'A single dedicated counselor',
-        text: 'One NACCAP-certified college counselor, cushioned by a separate academic advisor and personal counselor — but the senior caseload is never stated, so ask it directly.',
+        text: 'One NACCAP-certified college counselor, cushioned by a separate academic advisor and personal counselor — but the school does not publish how many seniors the counselor works with, so ask.',
       },
       {
         label: 'Outcomes show breadth',

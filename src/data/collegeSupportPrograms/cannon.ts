@@ -545,7 +545,7 @@ export const cannon: CollegeSupportProgram = {
     depth: [
       {
         label: 'Mathematics',
-        text: 'The ceiling is now **AT: Mathematics & Calculus**, which the 2026–27 Course Catalog describes as a seminar for students who have completed AP Calculus BC. AP Precalculus also appears. No multivariable calculus or linear algebra course is published by name.',
+        text: 'The top course is now **AT: Mathematics & Calculus**, a seminar for students who have completed AP Calculus BC (2026–27 Course Catalog). AP Precalculus is also offered. No multivariable calculus or linear algebra course is published by name.',
       },
       {
         label: 'Computer science',
@@ -605,7 +605,7 @@ export const cannon: CollegeSupportProgram = {
 
   counseling: {
     headline:
-      'Cannon promises something structural: a student keeps the same college counselor for all four years, rather than being handed off in junior year.',
+      'Cannon says a student keeps the same college counselor for all four years, rather than being handed off in junior year.',
     subhead:
       'Five staff, the same four directors across three published profiles, and a co-director model — plus the regional case-studies program it physically hosts.',
     stats: [
@@ -621,13 +621,13 @@ export const cannon: CollegeSupportProgram = {
       { role: 'Assoc. Director', name: 'Connie Stavrakas' },
       { role: 'Coordinator', name: 'Brittany Pasut', detail: 'Named on the 2026–27 profile, succeeding Clay Morrell.', email: 'bpasut@cannonschool.org' },
     ],
-    timelineTitle: 'The published program — parent-facing, by grade',
+    timelineTitle: 'The program for parents, by grade',
     timeline: [
       {
         grade: '9–10',
         intensity: 'Foundational',
         items: ['**ACT/PSAT Interpretations** for freshman and sophomore parents'],
-        note: 'Counseling begins in ninth grade as a stated four-year program',
+        note: 'The school describes counseling as a four-year program that begins in ninth grade',
       },
       {
         grade: '11',
@@ -675,7 +675,7 @@ export const cannon: CollegeSupportProgram = {
       { value: '7 of 8', label: 'Ivy League on the 2022–26 acceptance list' },
     ],
     buckets: [
-      { tier: 'Ivy League', count: '7 / 8', note: '— Brown, Columbia, Cornell, Dartmouth, Penn, Princeton, Yale; absent Harvard' },
+      { tier: 'Ivy League', count: '7 / 8', note: '— Brown, Columbia, Cornell, Dartmouth, Penn, Princeton, Yale; Harvard is not on the list' },
       { tier: '“Ivy Plus”', count: '16 / 17' },
       { tier: 'Top-75 National Universities', count: '75 / 75' },
       { tier: 'Top-75 Liberal Arts', count: '45 / 75' },
@@ -687,7 +687,7 @@ export const cannon: CollegeSupportProgram = {
     collegesTotal: '352 institutions · **bold** = a Class of 2023 student enrolled',
     scholarships: [
       'No merit-scholarship total published',
-      'Morehead-Cain: a 2015 recipient, nothing current',
+      'Morehead-Cain: a 2015 recipient, with no recent one published',
       'U.S. Air Force Academy enrollment (Class of 2023)',
       'National Honor Society chapter awarded in 2025',
       'U.S. Naval Academy and Coast Guard Academy acceptances (2024–26)',
@@ -705,7 +705,7 @@ export const cannon: CollegeSupportProgram = {
     headline:
       'Cannon’s differentiator is a set of course-embedded research experiences that end in a public defense — including one judged by an external committee of science professionals and business leaders.',
     subhead:
-      'The spike here is built inside the curriculum rather than bolted on: take the course, and the defensible artifact is a requirement rather than an option.',
+      'The research is built into the curriculum rather than added on. Take the course, and a project you present and defend is required, not optional.',
     levers: [
       {
         title: 'Lever 1 — Build the spike',
@@ -724,7 +724,7 @@ export const cannon: CollegeSupportProgram = {
         title: 'Lever 2 — What the school brings',
         glyph: '▲',
         items: [
-          '**The profile publishes its own ceiling** — the most AP/AT courses allowed in each grade. A footnote says math placement decides whether a student can reach that limit. Printing the cap protects students. They will not be judged against an unlimited course load they were never allowed to try.',
+          '**The profile publishes its own ceiling** — the most AP/AT courses allowed in each grade. Math placement decides whether a student can reach that limit. Printing the cap protects students. They will not be judged against an unlimited course load they were never allowed to try.',
           '**Integrity signaling** — the office reports out-of-school suspensions and expulsions, up to graduation, to any college or university that asks. That is consistent with current NACAC norms.',
           '**Institutional memberships** — **SAIS** accreditation; NAIS, NCAIS, CSEE, **ACCIS**, NACAC and SACAC; and a **National Honor Society** chapter awarded in 2025.',
           '**Hosting regional admissions traffic** — Cannon hosts the Lake Norman case-studies program and fair. That brings visiting admissions officers to its own campus for a regional event. It does not only send its students out.',
@@ -747,7 +747,7 @@ export const cannon: CollegeSupportProgram = {
 
   wholeClass: {
     headline:
-      'Cannon publishes a top-10% band and a middle-50% band for both tests and both GPAs — a genuinely useful shape, reported in a format that is not percentiles.',
+      'Cannon publishes a top-10% band and a middle-50% band for both tests and both GPAs. These are useful figures, though they are not percentiles.',
     subhead:
       'The most informative figure is the unweighted middle 50%: before any weighting, the middle half of the class has a GPA from 3.56 to 3.93.',
     scoreTables: [
@@ -787,7 +787,7 @@ export const cannon: CollegeSupportProgram = {
       },
       {
         label: 'Where it reaches the application',
-        text: 'For **juniors and seniors** the program provides guidance on **requesting College Board and ACT testing accommodations** — the specific service that converts learning support into college-application support.',
+        text: 'For **juniors and seniors** the program provides guidance on **requesting College Board and ACT testing accommodations** — help that carries over from learning support into the college application.',
       },
       {
         label: 'The surrounding structure',
@@ -828,8 +828,8 @@ export const cannon: CollegeSupportProgram = {
       'Most of what is missing here is simply not published, so a tour can answer almost every open question.',
     points: [
       {
-        label: 'Four-year counselor continuity, stated in writing',
-        text: 'students keep the same college counselor for all of Upper School, rather than being handed off in junior year. The roster also shows the same four directors across three published profiles (only the coordinator changed).',
+        label: 'The same counselor for all four years',
+        text: 'students keep the same college counselor for all of Upper School, rather than being handed off in junior year. The same four directors also appear in three of its yearly profiles (only the coordinator changed).',
       },
       {
         label: 'The school publishes its course-load limit',
@@ -841,10 +841,10 @@ export const cannon: CollegeSupportProgram = {
       },
       {
         label: 'It publishes a list of where graduates actually enrolled',
-        text: '58 institutions where a Class of 2023 graduate genuinely enrolled, including Stanford, Duke, Penn, UCLA, USC, Vanderbilt, Middlebury, Vassar, Georgia Tech, UNC, UVA, William & Mary and the Air Force Academy. That is stronger evidence than any list of acceptances. The acceptance list beside it now runs 2022–2026.',
+        text: '58 institutions where a Class of 2023 graduate genuinely enrolled, including Stanford, Duke, Penn, UCLA, USC, Vanderbilt, Middlebury, Vassar, Georgia Tech, UNC, UVA, William & Mary and the Air Force Academy. That tells a parent more than any list of acceptances. The acceptance list beside it now runs 2022–2026.',
       },
       {
-        label: 'Learning support is named and reaches the application',
+        label: 'Learning support has named staff and helps with college applications',
         text: 'two named Upper School learning-support staff, student-authored personalized learning plans, and explicit guidance for juniors and seniors on requesting College Board and ACT accommodations.',
       },
       {

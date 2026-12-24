@@ -70,7 +70,7 @@ export const charlotteLatin: ArtsProgram = {
           // https://www.charlottelatin.org/academics/middle-school lists no backstage class in any
           // grade (Grade 6: Art, Band, Concert Choir, Engineering, Strings). Not called a course
           // until the school says what it is; the Verdict asks.
-          'The arts page lists Backstage for Grades 6–12, a year before Theater (7–12). The Middle School course list names no backstage class.',
+          'The school offers Backstage for Grades 6–12, a year before Theater (7–12), though its Middle School course list does not include a backstage class.',
           'Visual arts electives by choice',
           'Grade 8 visual art is SELF-DESIGNED: students set their own course and may sculpt, paint, draw, design or photograph any subject in any genre',
         ],
@@ -83,7 +83,7 @@ export const charlotteLatin: ArtsProgram = {
           'Music Theory I → AP Music Theory — the only arts AP path',
           'Acting, Film Acting, Stagecraft I–II, Advanced Design',
           'Seniors may take on a capstone film project',
-          'Typical load is five academics plus one enrichment class — the structural reason participation runs high',
+          'Typical load is five academics plus one enrichment class, which is why participation runs high',
         ],
       },
     ],
@@ -91,7 +91,7 @@ export const charlotteLatin: ArtsProgram = {
     enrichment: [
       {
         label: 'Latin Arts Association',
-        text: 'A parent AND faculty group with five standing committees: Friends of Creative Writing, Music, Speech & Debate, Theater, and Visual Arts. Latin counts creative writing and speech & debate as part of "the arts." Volunteer jobs are concrete: ushering, ticketing, backstage and costume work, debate judging, and helping with The Blue Review. The LAA also organizes fall play and musical auditions.',
+        text: 'A parent AND faculty group with five standing committees: Friends of Creative Writing, Music, Speech & Debate, Theater, and Visual Arts. Latin counts creative writing and speech & debate among the arts. Volunteer jobs are concrete: ushering, ticketing, backstage and costume work, debate judging, and helping with The Blue Review. The LAA also organizes fall play and musical auditions.',
       },
       {
         label: 'Arts Walk',
@@ -103,7 +103,7 @@ export const charlotteLatin: ArtsProgram = {
       },
       {
         label: 'Guest artists',
-        text: 'Guest artist presentations on campus reinforce classroom concepts, though no individual visiting artists are named on the school’s pages.',
+        text: 'Guest artist presentations on campus reinforce classroom concepts, though the school does not name individual visiting artists.',
       },
     ],
     photo: {
@@ -133,7 +133,7 @@ export const charlotteLatin: ArtsProgram = {
         season: 'Fall',
         kind: 'Upper School Play',
         detail:
-          '2026-27: The Trial (Oct 9–11) — a Kafka adaptation, a notably literary choice for a fall play. The 2025-26 fall play title is no longer posted; the calendar has rolled over.',
+          '2026-27: The Trial (Oct 9–11) — a Kafka adaptation, a notably literary choice for a fall play. The school no longer posts the 2025-26 fall play title.',
       },
       {
         season: 'Spring',
@@ -262,7 +262,7 @@ export const charlotteLatin: ArtsProgram = {
       },
       {
         label: 'Audition up',
-        text: 'there is no published next rung on campus — Latin lists no auditioned or tiered ensembles, so an advanced player stays in the same ensemble rather than moving up one.',
+        text: 'Latin lists no auditioned or tiered ensembles, so an advanced player stays in the same ensemble rather than moving up one.',
       },
       {
         label: 'Get selected beyond campus',
@@ -270,7 +270,7 @@ export const charlotteLatin: ArtsProgram = {
       },
       {
         label: 'Be honored for it',
-        text: 'no Tri-M Music Honor Society chapter could be found, and no NCAIS honors ensemble participation or adjudicated festival ratings are published.',
+        text: 'the school does not list a Tri-M Music Honor Society chapter, NCAIS honors ensemble participation or adjudicated festival ratings.',
       },
     ],
     ladderNote:
@@ -288,9 +288,9 @@ export const charlotteLatin: ArtsProgram = {
 
   visual: {
     headline:
-      'Six studios and an unusual Grade 8 self-designed course — but the ladder tops out at Art Studio IV, with no AP studio option at all.',
+      'Six studios and an unusual Grade 8 self-designed course. Art Studio IV is the top studio class, and there is no AP studio option.',
     subhead:
-      'Documented Scholastic recognition across fashion, oil painting, drawing and photography, including a Gold Key.',
+      'Students have earned Scholastic recognition in fashion, oil painting, drawing and photography, including a Gold Key.',
     mediaTitle: 'Studio media',
     media: [
       { name: 'Drawing & painting', detail: 'oil painting among the Scholastic-recognized work' },
@@ -298,7 +298,7 @@ export const charlotteLatin: ArtsProgram = {
       { name: 'Photography', detail: 'its own Upper School course; a Gold Key winner' },
       { name: 'Design', detail: 'named in the Grade 8 self-designed course' },
       { name: 'Fashion & fiber', detail: 'practiced but not a named course — two Scholastic pieces plus a student fashion show' },
-      { name: 'Per-studio detail', detail: 'not published — which of the six studios holds ceramics, a kiln or a darkroom is unknown' },
+      { name: 'Per-studio detail', detail: 'the school does not say which of the six studios holds ceramics, a kiln or a darkroom' },
     ],
     path: [
       { name: 'Grade 8 self-designed' },
@@ -327,11 +327,11 @@ export const charlotteLatin: ArtsProgram = {
       {
         when: 'Standing',
         name: 'Student Art Gallery',
-        detail: 'an online exhibition organized by division, framed as a development opportunity for personal artistic voice',
+        detail: 'an online exhibition organized by division, which the school describes as a chance to develop a personal artistic voice',
       },
     ],
     footnote:
-      'Richard Fletcher chairs visual arts. Scholastic Art & Writing recognition found: a student took a GOLD KEY for "Strike" (photography), the top regional award, which advances to national judging · a student (fashion, "Silk Strength") · another student (fashion, 2023) · another student (oil painting, 2023) · another student (drawing, 2023). The school mentions the Fab Lab in connection with portfolio work, but it is part of Innovation & Design, not the arts department. The school does not describe a cross-disciplinary art course, project or equipment list, so the Fab Lab is not shown here as an arts facility. The school describes its visual arts faculty as a team of dedicated and experienced art educators, and does not name the others.',
+      'Richard Fletcher chairs visual arts. Students have earned Scholastic Art & Writing recognition: a student took a Gold Key for "Strike" (photography), the top regional award, which advances to national judging · a student (fashion, "Silk Strength") · another student (fashion, 2023) · another student (oil painting, 2023) · another student (drawing, 2023). The school mentions the Fab Lab in connection with portfolio work, but it is part of Innovation & Design, not the arts department. The school does not describe a cross-disciplinary art course, project or equipment list, so the Fab Lab is not shown here as an arts facility. The school describes its visual arts faculty as a team of dedicated and experienced art educators, and does not name the others.',
     sources: [
       { label: 'charlottelatin.org — Visual Arts', url: CL_VISUAL },
       { label: 'Upper School course offerings', url: CL_COURSES },
@@ -355,8 +355,8 @@ export const charlotteLatin: ArtsProgram = {
         text: 'a student took Best Actress at the 2022 Blumeys for Bright Star, with another student taking Best Featured Performer the same night. Best Actress is the most competitive individual honor available.',
       },
       {
-        label: 'A genuinely articulated tech-theatre track',
-        text: 'the arts page lists Backstage from Grade 6, a year before Theater, though the Middle School course list names no backstage class. The Upper School runs Stagecraft I → II → Advanced Design, plus after-school stagecraft. It produced a 2025 Blumey nomination for Best Student Stage Manager.',
+        label: 'A clear, step-by-step tech-theatre track',
+        text: 'the school offers Backstage from Grade 6, a year before Theater, though its Middle School course list does not include a backstage class. The Upper School runs Stagecraft I → II → Advanced Design, plus after-school stagecraft. It produced a 2025 Blumey nomination for Best Student Stage Manager.',
       },
       {
         label: 'An independent-study on-ramp at Grade 8',
@@ -367,7 +367,7 @@ export const charlotteLatin: ArtsProgram = {
         text: 'five productions across three divisions in 2026-27 · six-plus concerts · the Senior Art Show · Youth Art Month · Mosaic Night · Arts Walk: Create and Celebrate. The fall play is a Kafka adaptation, a sign the program is willing to stage literary work.',
       },
       {
-        label: 'Documented Scholastic recognition and real demand',
+        label: 'Scholastic recognition and strong demand',
         text: 'a Gold Key for photography plus recognized work in fashion, oil painting and drawing — and Cabaret sold out with a managed box-office waitlist.',
       },
     ],

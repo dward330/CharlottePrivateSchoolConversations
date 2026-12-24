@@ -247,7 +247,7 @@ export const providenceDay: SportsProgram = {
   /* --------------------------------------------------------- 1d pipeline -- */
   pipeline: {
     headline:
-      '39 Division I commits across the classes of 2024–26, 16 of them Power 4 — and an honest map of which sports feed which level.',
+      '39 Division I commits across the classes of 2024–26, 16 of them Power 4 — and a map of which sports feed which level.',
     subhead:
       'Built from the school’s official "Alumni at the Next Level" list. This site added the division and conference labels from each college’s NCAA status.',
     funnel: [
@@ -423,7 +423,7 @@ export const providenceDay: SportsProgram = {
   /* ----------------------------------------------------------- 1e honors -- */
   honors: {
     headline:
-      'Four verified pros — an NFL top-10 pick, two NBA players and a Team USA Olympian — atop an NC-record run of Gatorade Players of the Year.',
+      'Four pros — an NFL top-10 pick, two NBA players and a Team USA Olympian — atop an NC-record run of Gatorade Players of the Year.',
     subhead:
       'PD does not keep one single list of its pro alumni.',
     pros: [
@@ -617,7 +617,7 @@ export const providenceDay: SportsProgram = {
       },
     ],
     careNote:
-      'PD runs sports medicine fully in-house, which is worth asking about on a tour. Seating capacities are not published for any PD venue.',
+      'PD runs sports medicine fully in-house, which is worth asking about on a tour. PD does not publish seating capacities for its venues.',
     sources: [
       {
         label: 'pdschargers.com — Athletic Facilities',
@@ -639,7 +639,7 @@ export const providenceDay: SportsProgram = {
   national: {
     headline:
       'MaxPreps ranked PD #1 in North Carolina across all classifications in the 2024 preseason — and for a full year its athletes could sign NIL deals while public-school rivals legally could not.',
-    subhead: 'Grier’s stated goal: "the epicenter of high school football… and beyond."',
+    subhead: 'Grier says his goal is to be the epicenter of high school football and beyond.',
     stats: [
       { value: '#1 in NC', label: "MaxPreps '24 preseason, all classifications" },
       { value: '#65', label: 'MaxPreps national rank, 2025–26' },
@@ -657,7 +657,7 @@ export const providenceDay: SportsProgram = {
       },
     ],
     scheduleNote:
-      'Scheduling up (playing stronger opponents) shows a program is chasing national recognition. It also means a harder week-to-week schedule for your athlete. Note the tension: PD went 13–0 and won state in 2025. Yet MaxPreps still ranked it #3 in NC, because the algorithm weights strength of schedule against large public programs.',
+      'Scheduling up (playing stronger opponents) shows a program is chasing national recognition. It also means a harder week-to-week schedule for your athlete. PD went 13–0 and won state in 2025. MaxPreps still ranked it #3 in NC, because the algorithm weights strength of schedule against large public programs.',
     nil: [
       {
         date: 'May 2023',

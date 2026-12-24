@@ -498,7 +498,7 @@ export const davidsonDay: CollegeSupportProgram = {
       },
       {
         label: 'Beyond campus',
-        text: 'Independent Studies and online courses not sponsored by the school are excluded from the GPA. No dual-enrollment partnership is published — notable given Davidson College sits one mile away. The real off-campus depth is AFAR international field research.',
+        text: 'Independent Studies and online courses not sponsored by the school are excluded from the GPA. The school does not publish a dual-enrollment partnership, though Davidson College is one mile away. The real off-campus depth is AFAR international field research.',
       },
     ],
     trust: [
@@ -545,7 +545,7 @@ export const davidsonDay: CollegeSupportProgram = {
 
   counseling: {
     headline:
-      'Two counselors for 184 Upper Schoolers — about 92 Upper School students and 25 seniors (Class of 2027) per counselor — with the office’s stated start point in 9th grade rather than junior year.',
+      'Two counselors for 184 Upper Schoolers — about 92 Upper School students and 25 seniors (Class of 2027) per counselor. The office says counseling starts in 9th grade rather than junior year.',
     subhead:
       'The small caseload is a real plus. Some things are worth asking about, because the school does not publish them. They are whether applications are reviewed before they are sent, how the office views Early Decision or Early Action, and how recommendations work.',
     stats: [
@@ -574,7 +574,7 @@ export const davidsonDay: CollegeSupportProgram = {
         email: 'vnoe@davidsonday.org',
       },
     ],
-    timelineTitle: 'The published event slate — the office runs a predictable annual calendar',
+    timelineTitle: 'Events through the year — the office runs a predictable annual calendar',
     timeline: [
       {
         grade: 'Fall',
@@ -643,12 +643,12 @@ export const davidsonDay: CollegeSupportProgram = {
     stats: [
       { value: '100%', label: 'of the Class of 2025 enrolled at a four-year college' },
       { value: '258', label: 'acceptances for 53 graduates · 35 different colleges selected' },
-      { value: '3 of 8', label: 'Ivy League on the 2021–26 list — absent Columbia, Harvard, Penn, Princeton, Yale' },
+      { value: '3 of 8', label: 'Ivy League on the 2021–26 list — not Columbia, Harvard, Penn, Princeton or Yale' },
       { value: '$7.9M+', label: 'merit aid offered (not accepted) — Class of 2026' },
     ],
     buckets: [
       { tier: 'Ivy League', count: '3 / 8', note: '— Brown, Cornell, Dartmouth' },
-      { tier: '“Ivy Plus”', count: '8 / 17', note: '— absent MIT, Stanford, Johns Hopkins, Caltech' },
+      { tier: '“Ivy Plus”', count: '8 / 17', note: '— MIT, Stanford, Johns Hopkins and Caltech are not on the list' },
       { tier: 'Top-75 National Universities', count: '53 / 75' },
       { tier: 'Top-75 Liberal Arts', count: '31 / 75', note: '— includes 2 service academies' },
       { tier: 'Power Four', count: '47 / 68' },
@@ -702,7 +702,7 @@ export const davidsonDay: CollegeSupportProgram = {
         title: 'Lever 2 — What the school brings',
         glyph: '▲',
         items: [
-          '**The School Profile as an instrument** — the strongest lever here, and well done. It is four pages, current and linked in public. It gives the full grading scale and weighting, what the GPA leaves out, and the Class of 2027 GPA range. It also has a course grid, with courses not offered marked. Then come graduation requirements, the Honor Code and the five-year acceptance list. A reader who has never been to Davidson, NC, can understand a student without relying on test scores or rank. That is exactly the job the Profile has to do.',
+          '**The School Profile** — the school’s strongest tool here, and well done. It is four pages, current and linked in public. It gives the full grading scale and weighting, what the GPA leaves out, and the Class of 2027 GPA range. It also has a course grid, with courses not offered marked. Then come graduation requirements, the Honor Code and the five-year acceptance list. A reader who has never been to Davidson, NC, can understand a student without relying on test scores or rank. That is exactly the job the Profile has to do.',
           '**Integrity signaling** — the Honor Code is published word for word. The school holds the usual memberships in groups that set ethics rules for college admissions: NACAC, SACAC and ACCIS. It also belongs to SACS, SAIS, NAIS, NCAIS, NCISAA, the Educational Records Bureau (ERB) and College Board.',
           '**Regional co-hosting** — each spring Davidson Day and Cannon School co-host the Lake Norman Area College Admissions Case Studies Program and College Fair. Families act as a mock admissions committee. They read real files with the details changed.',
           '**Proximity, not partnership** — Davidson College is one mile away and appears on the acceptance list. But the school publishes no deal for dual enrollment, course access or preferred admission. So being close does not mean there is a set path from one to the other.',
@@ -734,7 +734,7 @@ export const davidsonDay: CollegeSupportProgram = {
     headline:
       'Davidson Day has not published SAT or ACT scores since its 2020–21 profile. The school says it is not sharing them for the Class of 2027 because test-optional policies are so popular.',
     subhead:
-      'What remains is a three-point GPA disclosure, a genuinely staffed Learning Enrichment Center, and an acceptance list broad enough to show the middle of the class is served.',
+      'The school does share three GPA points and an acceptance list broad enough to show the middle of the class is served. It also has a Learning Enrichment Center with its own staff.',
     // Last published scores: the 2020–21 profile. See source-material/
     // college-support/davidson-day/Davidson Day - College Support - School
     // Profile 2020-2021.md. Aggregator numbers stay excluded (user-submitted).
@@ -749,7 +749,7 @@ export const davidsonDay: CollegeSupportProgram = {
           { label: 'SAT total — Class of 2020', values: ['—', '1090', '—', '1320', '—', '1198'] },
         ],
         note:
-          'These are the last SAT scores the school has published, from its 2020–21 profile. The school says COVID-19 limited the Class of 2021’s testing: only 12 of its 53 seniors had taken the SAT, so it printed the Class of 2020 (43 testers) beside it. The middle-50% endpoints ARE the 25th and 75th percentiles; the 10th, 50th and 90th are shown as “—” because the school does not publish them.',
+          'These are the last SAT scores the school has published, from its 2020–21 profile. The school says COVID-19 limited the Class of 2021’s testing: only 12 of its 53 seniors had taken the SAT, so it printed the Class of 2020 (43 testers) beside it. The two ends of the middle-50% band are the 25th and 75th percentiles; the 10th, 50th and 90th are shown as “—” because the school does not publish them.',
       },
       {
         title: 'ACT composite percentiles',
@@ -763,18 +763,18 @@ export const davidsonDay: CollegeSupportProgram = {
       },
     ],
     gpaTitle: 'GPA distribution',
-    gpaHint: '— the no-rank mechanism · Class of 2027, transfers excluded',
+    gpaHint: '— shared in place of class rank · Class of 2027, transfers excluded',
     quintiles: [
       { label: 'Highest', gpa: '4.67', detail: 'on a scale where APs add a full point' },
       { label: 'Median', gpa: '3.93', detail: 'the midpoint — no mean is published' },
       { label: 'Lowest', gpa: '2.58', detail: 'the lowest GPA in the class' },
     ],
     gpaNote:
-      'Three summary points are all the school shares. There is no table splitting the class into fifths or tenths. So an admissions reader learns the range and the midpoint, but nothing about the shape. The reader cannot see how tightly the class bunches, how many sit above 4.0, or where the 25th percentile falls. Still, publishing a 2.58 low beside a 4.67 high is a choice to be open.',
+      'Three summary points are all the school shares. There is no table splitting the class into fifths or tenths. So an admissions reader learns the range and the midpoint, but nothing about the shape. The reader cannot see how tightly the class bunches, how many sit above 4.0, or where the 25th percentile falls. Still, the school is open about its full range, from a 2.58 low to a 4.67 high.',
     support: [
       {
         label: 'The Learning Enrichment Center',
-        text: 'This is a genuinely staffed support team, not just an accommodations desk. It offers one-on-one tutoring during or outside the school day. It offers academic coaching and help with planning, organizing and focus skills. It also runs social-skills groups. And it offers speech-language therapy and occupational therapy.',
+        text: 'This is a support team with its own staff, not just an accommodations desk. It offers one-on-one tutoring during or outside the school day. It offers academic coaching and help with planning, organizing and focus skills. It also runs social-skills groups. And it offers speech-language therapy and occupational therapy.',
       },
       {
         label: 'Continuity',
@@ -787,8 +787,8 @@ export const davidsonDay: CollegeSupportProgram = {
     ],
     middle: [
       {
-        label: 'The list is the evidence',
-        text: 'The 2021–26 list runs from Brown, Dartmouth, Cornell and Chicago down to colleges that admit most applicants. These include Belmont Abbey, Brevard, Catawba, Mars Hill, Methodist, Wingate, Gardner-Webb, Lenoir-Rhyne, UNC Pembroke and Winston-Salem State. A school placing only its top quarter would not produce that range.',
+        label: 'The list shows a wide range',
+        text: 'The 2021–26 list runs from Brown, Dartmouth, Cornell and Chicago down to colleges that admit most applicants. These include Belmont Abbey, Brevard, Catawba, Mars Hill, Methodist, Wingate, Gardner-Webb, Lenoir-Rhyne, UNC Pembroke and Winston-Salem State. That range shows the school is placing more than its top quarter.',
       },
       {
         label: 'No rank, by design',
@@ -833,25 +833,25 @@ export const davidsonDay: CollegeSupportProgram = {
       },
       {
         label: 'The Global Studies Diploma sends a second transcript',
-        text: 'This is different in kind from an honors cord. The Profile states that an extra transcript and profile go to colleges. The diploma is backed by language study, international field research and a capstone paper.',
+        text: 'This is much more than an honors cord. An extra transcript and profile go to colleges. The diploma is backed by language study, international field research and a capstone paper.',
       },
       {
         label: 'The caseload is genuinely small, and starts in 9th grade',
         text: 'There are two counselors for 184 Upper Schoolers (~92:1, ~25:1 at senior level). That fits the individualized counseling the school describes.',
       },
       {
-        label: 'The Profile does the work test scores would',
-        text: 'Full grading scale, explicit weighting and exclusions, GPA range and median, a course grid, with courses not offered marked, and a five-year acceptance list — with a disclosed 2.58 GPA floor.',
+        label: 'The Profile tells colleges a lot without test scores',
+        text: 'Full grading scale, explicit weighting and exclusions, GPA range and median, a course grid, with courses not offered marked, and a five-year acceptance list. It even gives the lowest GPA, 2.58.',
       },
       {
-        label: 'Rep-visit volume is high per student',
+        label: 'A lot of college rep visits for a small school',
         text: '80+ reps a year at a 184-student Upper School, visits running all fall, plus a spring case-studies program and fair co-hosted with Cannon School that drew nearly 70 colleges.',
       },
     ],
     checklist: [
       'You don’t publish AP exam results. What share of AP exams scored 3 or higher last year, and what share were 4s and 5s? Are students in an AP course required to take the exam?',
       'The Profile says you won’t provide testing profiles. What were the actual middle-50% SAT and ACT ranges for the last class, and how many students tested?',
-      'Has Davidson Day had any National Merit Semifinalists, Finalists or Commended Students in the last five years? (Be explicit you mean the NC school — the name collides with Davidson Academy in Nevada.)',
+      'Has Davidson Day had any National Merit Semifinalists, Finalists or Commended Students in the last five years?',
       'You publish a highest, median and lowest GPA but no quintiles. How many of the seniors are above a 4.0, and where does the 25th percentile fall?',
       'The school names the Class of 2025’s 35 colleges nowhere, and the Class of 2026’s outcome block is not yet on the counseling page. Where did each class actually enroll, and which colleges take a Davidson Day student most years?',
       'Does someone read every application before it’s submitted? What’s your stance on binding Early Decision, and how do you handle teacher recommendations?',

@@ -566,11 +566,11 @@ export const charlotteLatin: CollegeSupportProgram = {
     ],
     trust: [
       {
-        label: 'Weighted — and stated again',
+        label: 'Weighted grades',
         text: 'A weighted 4-point scale (A+ 4.33, A 4.00 for 93–97, down to F 0.00). It gives **one additional quality point** for Honors and AP. It gives **one-half point for each Advanced course**, except Advanced Functions with Trigonometry. The scale is **back in the 2026–27 profile**, for the first time since 2017–18.',
       },
       {
-        label: 'No rank — stated again',
+        label: 'No class rank',
         text: 'Charlotte Latin School **does not report class rank**. The school said so in 2017–18 and says so again in its 2026–27 profile. It has not published a quintile or decile table.',
       },
       {
@@ -606,9 +606,9 @@ export const charlotteLatin: CollegeSupportProgram = {
     subhead:
       'Counselors are assigned in freshman year, and the office says it proofreads each essay and application before submission.',
     stats: [
-      { value: '~38:1', label: 'seniors per counselor (computed — 151 ÷ 4; no ratio is published)' },
+      { value: '~38:1', label: 'seniors per counselor (151 ÷ 4; the school does not publish a ratio)' },
       { value: '9', label: 'office staff — 4 counselors, 3 essay specialists, registrar, admin' },
-      { value: '9+ yrs', label: 'documented director tenure (Jody Jennings)' },
+      { value: '9+ yrs', label: 'with the same director (Jody Jennings)' },
       { value: 'SCOIR', label: 'platform, alongside the school’s own MyLatin portal' },
     ],
     roster: [
@@ -633,7 +633,7 @@ export const charlotteLatin: CollegeSupportProgram = {
       {
         role: 'Assoc. Director',
         name: 'Alex Segura',
-        detail: 'Newer — appears in the 2025–26 and 2026–27 profiles but not in the archived editions.',
+        detail: 'Newer to the office — in the 2025–26 and 2026–27 profiles but not the earlier ones.',
         email: 'alex.segura@charlottelatin.org',
       },
       {
@@ -680,7 +680,7 @@ export const charlotteLatin: CollegeSupportProgram = {
     mechanicsNote:
       'Two things are worth asking about. The school does not describe how **teacher recommendations** are requested, assigned or capped, or whether the office manages them. It also does not list a **scholarship search** service or platform.',
     reach: [
-      '**~100** college representatives a year — published in the 2017–18 profile only',
+      '**~100** college representatives a year, from the 2017–18 profile',
       'Recurring programs on **Financial Aid**, **Collegiate Athletics** and **Arts in College**',
       'SCOIR and MyLatin · office open year-round for appointments and drop-ins',
     ],
@@ -746,26 +746,26 @@ export const charlotteLatin: CollegeSupportProgram = {
     headline:
       'Latin’s strengths run deep, and they are truly elite in two places: a top-20 national debate program and a Fab Lab that follows MIT’s model. Building a standout strength is left almost entirely to the student.',
     subhead:
-      'There is no required capstone or senior project that manufactures one, which makes the two flagship programs carry more weight.',
+      'There is no required capstone or senior project to help build one, so the two flagship programs carry more weight.',
     levers: [
       {
         title: 'Lever 1 — Build the spike',
         glyph: '◆',
         items: [
-          '**Speech & Debate — the strongest documented spike.** An NSDA **Debate School of Excellence Award**, one of the top 20 programs in the country; NSDA **charter status**; **200 Club** membership in 2025. Director Bilal Butt has earned a second Diamond award with 30,000+ NSDA points over ten years. At 2025 Nationals, 7 debaters competed and 6 earned recognition against 6,700+ students — including a **5th place in Public Forum**.',
-          '**It is curricular, not merely a club.** The courses carry a competition mandate: the intro course requires participation in two tournaments a year, and the advanced course requires six.',
+          '**Speech & Debate — the clearest standout.** An NSDA **Debate School of Excellence Award**, one of the top 20 programs in the country; NSDA **charter status**; **200 Club** membership in 2025. Director Bilal Butt has earned a second Diamond award with 30,000+ NSDA points over ten years. At 2025 Nationals, 7 debaters competed and 6 earned recognition against 6,700+ students — including a **5th place in Public Forum**.',
+          '**It is a class, not just a club.** Students in the courses also compete: the intro course requires participation in two tournaments a year, and the advanced course requires six.',
           '**Innovation & Design / Fab Lab** — an official Fab Lab school that traces back to **MIT’s Center for Bits and Atoms**. It has been an active Fab Academy site since 2016. Engineering has been taught here since 1989. The lab runs 3D printing, CNC milling, circuit production, laser and precision milling. The school says Upper School courses are taught like a professional software engineering firm. Students present to outside panels of industry experts.',
           '**Malone Scholars School** — North Carolina’s only one, endowed by the Malone Family Foundation. The foundation selects 50 independent schools nationally, partly for how well they serve gifted and talented students.',
           '**Internships are available.** A **Biomedical Internship Program** places seniors with Atrium Health as part of the Advanced Topics in Engineering course. There is also a Student Internship Program elective.',
         ],
         note:
-          'There is still no required internship, capstone, senior project, independent study or school-wide research project. To graduate, a student needs only the required course credits. There is no global-studies certificate or diploma. Help with sports recruiting and with arts in college is limited to sharing information. No named recruiting coordinator, highlight-film service, conservatory-prep track or portfolio review is published.',
+          'There is still no required internship, capstone, senior project, independent study or school-wide research project. To graduate, a student needs only the required course credits. There is no global-studies certificate or diploma. Help with sports recruiting and with arts in college is limited to sharing information. The school does not list a recruiting coordinator, highlight-film service, conservatory-prep track or portfolio review.',
       },
       {
         title: 'Lever 2 — What the school brings',
         glyph: '▲',
         items: [
-          '**The School Profile gives test results again.** It is the one document every admissions office reads. The 2026–27 edition restores the grading scale, the weighting statement and the class-rank policy. It also adds AP results and SAT and ACT averages after years without them. It still leaves out a CEEB code, the share of graduates who enrolled at four-year colleges and National Merit Finalists.',
+          '**The School Profile gives test results again.** It is the one document every admissions office reads. The 2026–27 edition restores the grading scale, the weighting statement and the class-rank policy. It also adds AP results and SAT and ACT averages after years without them. It does not list a CEEB code, the share of graduates who enrolled at four-year colleges or National Merit Finalists.',
           '**Ask how the school reports discipline to colleges.** Three earlier profiles said it reports any **probations, suspensions, and expulsions through time of graduation** to colleges that request it. They also said it follows the **NACAC Statement of Principles of Good Practice**. The 2026–27 profile does not include that policy.',
           '**The school’s scholarship history is in an older profile.** The 2017–18 edition said its students had won Morehead-Cain, Robertson, B.N. Duke, Jefferson, Belk, Bryan, Chancellor’s, Danforth and Johnson scholarships. It also showed how widely students applied and enrolled. The 2026–27 edition does not include either.',
           '**Three honors come from outside groups** — the NSDA recognition, the Fab Academy site and the Malone Family Foundation selection.',
@@ -791,7 +791,7 @@ export const charlotteLatin: CollegeSupportProgram = {
 
   wholeClass: {
     headline:
-      'As of 2026–27, Latin publishes its class-level numbers — 2026 AP results, SAT and ACT means, and junior and sophomore grade distributions — but still no percentiles, GPA distribution or rank.',
+      'As of 2026–27, Latin publishes its class-level numbers: 2026 AP results, SAT and ACT means, and junior and sophomore grade distributions. It does not publish percentiles, GPA distribution or rank.',
     subhead:
       'The figures are averages, not distributions. A reader can now compare a test score with the class average, but not with the spread. There is no middle-50% band and no share of the class above any line.',
     // The 2026–27 profile prints class MEANS only, so the table is
@@ -856,7 +856,7 @@ export const charlotteLatin: CollegeSupportProgram = {
         text: 'In the Class of 2027’s junior year, 524 of 833 course grades (63%) were in the A range. In sophomore year it was 457 of 806 (57%). These counts come from the profile’s own tables, which leave out grades below C−. Beyond grades, the 337-institution list is truly broad. It runs from Harvard, MIT and Stanford through Belhaven, Brevard, Catawba, Carson-Newman, Lenoir-Rhyne, Methodist, Saint Leo, Trevecca Nazarene, Wingate and Johnson & Wales. Many carry the asterisk showing a student enrolled.',
       },
       {
-        label: 'The regional band is real',
+        label: 'Regional campuses are part of the mix',
         text: 'Nine UNC-system campuses carry a 2024–26 enrollment asterisk: Chapel Hill, NC State, Charlotte, Greensboro, Wilmington, Asheville, the School of the Arts, East Carolina and Appalachian State. So Latin students clearly enroll across the whole range of campuses, not only at the most selective ones.',
       },
       {
@@ -889,7 +889,7 @@ export const charlotteLatin: CollegeSupportProgram = {
       'The open questions are now about spread and outcomes. The school publishes the averages, but not the range around them or where each class enrolled.',
     points: [
       {
-        label: 'Two externally validated flagship programs',
+        label: 'Two flagship programs recognized by outside groups',
         text: 'an NSDA top-20 debate program with charter and 200 Club status and a 5th-place national finish, and an MIT-lineage Fab Lab running an active Fab Academy node since 2016. Both kinds of recognition come from outside the school.',
       },
       {
@@ -898,18 +898,18 @@ export const charlotteLatin: CollegeSupportProgram = {
       },
       {
         label: 'A written commitment',
-        text: 'the office states it proofreads each essay and application before submission.',
+        text: 'the office says it proofreads each essay and application before submission.',
       },
       {
         label: 'Low turnover at the top',
-        text: 'three of the four counselors, including the director, are documented in the same office as far back as the 2017–18 profile.',
+        text: 'three of the four counselors, including the director, have been in the same office since at least 2017–18.',
       },
       {
         label: 'Placement breadth across the whole class',
         text: '337 institutions across four classes, with 62 of the 68 Power Four universities represented. Enrollment asterisks run from the Ivies down through regional colleges.',
       },
       {
-        label: 'The exam requirement is real',
+        label: 'AP students take the exam',
         text: 'students in AP classes must sit the exam, and seven APs are deliberately open-enrollment rather than faculty-gated — so access is broader than the placement gate alone suggests.',
       },
     ],

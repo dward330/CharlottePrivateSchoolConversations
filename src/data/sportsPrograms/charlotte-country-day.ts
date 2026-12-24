@@ -79,7 +79,7 @@ export const charlotteCountryDay: SportsProgram = {
       },
     ],
     footnote:
-      'Middle School splits several sports into Green and White squads. The published "72 teams / 26 sports" figure counts boys’ and girls’ programs separately. A count of the team directory gives roughly 65. Those figures count teams in different ways, and both are the school’s own. Country Day runs two campuses: Cannon (Upper/Lower School and main athletics) and Bissell (Middle School).',
+      'Middle School splits several sports into Green and White squads. The school’s figure of 72 teams in 26 sports counts boys’ and girls’ programs separately. Its team directory shows roughly 65, because the two count teams in different ways. Country Day runs two campuses: Cannon (Upper/Lower School and main athletics) and Bissell (Middle School).',
     sources: [
       { label: 'charlottecountryday.org — Athletics', url: ATHLETICS },
       {
@@ -210,7 +210,7 @@ export const charlotteCountryDay: SportsProgram = {
     seasonDetail: [
       {
         program: 'Field Hockey',
-        text: '2025–26: 20–1 with an 88–6 goal differential and a perfect 12–0 at home. The sole loss was 0–1 to Charlotte Latin on October 7, avenged 1–0 in the state final on October 25. MaxPreps ranked the team #22 nationally and #2 in NC — though MAX Field Hockey’s own final national top 25 contains no North Carolina team, so treat the national figure as MaxPreps-specific. In fall 2026 the team won again, 4–2 over Cary Christian.',
+        text: '2025–26: 20–1 with an 88–6 goal differential and a perfect 12–0 at home. The sole loss was 0–1 to Charlotte Latin on October 7, avenged 1–0 in the state final on October 25. MaxPreps ranked the team #22 nationally and #2 in NC. Rankings differ by source: MAX Field Hockey’s final national top 25 has no North Carolina team. In fall 2026 the team won again, 4–2 over Cary Christian.',
       },
       {
         program: 'Girls Swimming',
@@ -416,7 +416,7 @@ export const charlotteCountryDay: SportsProgram = {
       },
       {
         label: 'Gatorade Player of the Year',
-        text: 'Kearns Kelly won NC Boys Soccer Player of the Year in 1985–86. No recent Country Day Gatorade winner was located.',
+        text: 'Kearns Kelly won NC Boys Soccer Player of the Year in 1985–86. No more recent Country Day winner is listed.',
         tag: 'Statewide, 1 per sport',
       },
       {
@@ -461,7 +461,7 @@ export const charlotteCountryDay: SportsProgram = {
           { value: '19', label: 'conference titles, 9 state titles' },
         ],
         detail:
-          'A 1983 Country Day graduate, he helped organize North Carolina’s first high school lacrosse league in 1988. That league started with five teams and now has roughly 150. He founded the Charlotte Lacrosse Jamboree for brain-tumor research in 1996. He was inducted into the NILCA Hall of Fame in 2023, and he has produced 200+ college players and 20+ USA All-Americans. The school announced Brad Touma’s retirement after the 2026 season; its athletics directory still lists him as program head.',
+          'A 1983 Country Day graduate, he helped organize North Carolina’s first high school lacrosse league in 1988. That league started with five teams and now has roughly 150. He founded the Charlotte Lacrosse Jamboree for brain-tumor research in 1996. He was inducted into the NILCA Hall of Fame in 2023, and he has produced 200+ college players and 20+ USA All-Americans. The school has announced Brad Touma’s retirement after the 2026 season. For now, its athletics directory shows him as program head.',
       },
     ],
     tenure: [
@@ -479,7 +479,7 @@ export const charlotteCountryDay: SportsProgram = {
       { name: 'Sierra Simpson', role: 'Girls Basketball Program Head', width: 0, since: '—' },
     ],
     worthKnowing:
-      'Four Country Day head-coaching jobs turned over in the 2025–26 cycle: boys basketball, girls basketball, boys tennis and baseball. That is unusually high turnover for a department otherwise known for coaches who stay for decades. The turnover is worth asking about on a tour. Track coach Alvin Pearman is a former NFL running back who returned to teach at his old school.',
+      'Four Country Day head-coaching jobs turned over in the 2025–26 cycle: boys basketball, girls basketball, boys tennis and baseball. That is a lot of change for a department known for coaches who stay for decades, so it is worth asking about on a tour. Track coach Alvin Pearman is a former NFL running back who returned to teach at his old school.',
     sources: [
       {
         label: 'Country Day — Touma NILCA Hall of Fame',
@@ -537,7 +537,7 @@ export const charlotteCountryDay: SportsProgram = {
       { name: 'Bissell (MS) complex', detail: '4 fields, 6 tennis courts, 4-lane track' },
     ],
     broadcast:
-      'Home events stream free on Hudl Focus with no account required, via bucs.link/bucssportslive; the Klein Aquatic Center streams separately on the Bucs Sports YouTube channel. Country Day no longer carries the NFHS Network for home events. Schedules publish with RSS and iCal feeds. No Sports Information Director is named publicly.',
+      'Home events stream free on Hudl Focus with no account required, via bucs.link/bucssportslive; the Klein Aquatic Center streams separately on the Bucs Sports YouTube channel. Country Day no longer carries the NFHS Network for home events. Schedules publish with RSS and iCal feeds. The school does not name a Sports Information Director on its site.',
     care: [
       {
         label: 'Athletic trainers',
@@ -545,7 +545,7 @@ export const charlotteCountryDay: SportsProgram = {
       },
       {
         label: 'Team physician',
-        text: 'Dr. James E. Fleischli, MD, of OrthoCarolina — Country Day is listed among OrthoCarolina’s sports-medicine affiliates',
+        text: 'Dr. James E. Fleischli, MD, of OrthoCarolina — Country Day is one of OrthoCarolina’s sports-medicine affiliates',
       },
       {
         label: 'Concussions',

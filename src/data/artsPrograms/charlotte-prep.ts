@@ -105,7 +105,7 @@ export const charlottePrep: ArtsProgram = {
       'A stage show at nearly every grade: K–2 musicals, a 3rd-grade recorder musical and a 4th-grade bilingual play. There is also a 3rd–8th grade spring production, and a Middle School one-act in the fall.',
     subhead:
       'Productions run as "Prep Players" in the gym, which has a proscenium stage and $180,000 of new stage lighting, plus new sets bought in 2024–25.',
-    seasonTitle: 'The season, from the school’s own record',
+    seasonTitle: 'The season, show by show',
     season: [
       {
         season: 'November',
@@ -158,7 +158,7 @@ export const charlottePrep: ArtsProgram = {
     headline:
       'Band from 4th grade, then chorus or band from 5th — with recorders and Orff instruments underneath and a recorder musical in 3rd grade.',
     subhead:
-      'An ensemble any interested student can join; no audition is described.',
+      'An ensemble any interested student can join; the school does not mention an audition.',
     boardTitle: 'The ensemble board',
     tracks: [
       { label: 'Early School and K–3 — everyone participates', ensembles: ['General music', 'Recorders', 'Orff instruments'] },

@@ -201,7 +201,7 @@ export const hickoryGroveChristian: SportsProgram = {
   /* --------------------------------------------------------- 1d pipeline -- */
   pipeline: {
     headline:
-      'Seven documented college commitments across the classes of 2024–26 — four of them Division I, in baseball and football, and none Power 4.',
+      'Seven known college commitments across the classes of 2024–26 — four of them Division I, in baseball and football, and none Power 4.',
     subhead:
       'Built from Hickory Grove’s varsity rosters and each college’s own roster; the school publishes no list of its college signees.',
     funnel: [
@@ -298,7 +298,7 @@ export const hickoryGroveChristian: SportsProgram = {
       { name: 'Hannah Griffin', role: 'Volleyball (V & JV)', width: 1, since: 'head coach', toVerify: true },
     ],
     worthKnowing:
-      'The Coaches & Teams page names a head coach for nearly every varsity, JV and Middle School squad. Among them are Cross Country and Golf coaches Elizabeth Hamilton, Keith White and Todd Staples; Swimming coach Sam Cox; and Cheer coach Carmen Costner. The school does not publish coach bios, career records or tenure lengths, so we cannot tell you about the coaches’ experience or how long they have coached.',
+      'The school names a head coach for nearly every varsity, JV and Middle School squad. Among them are Cross Country and Golf coaches Elizabeth Hamilton, Keith White and Todd Staples; Swimming coach Sam Cox; and Cheer coach Carmen Costner. The school does not publish coach bios, career records or tenure lengths, so we cannot tell you about the coaches’ experience or how long they have coached.',
     sources: [
       { label: 'hgchristian.org — Fall Sports (named head coaches)', url: FALL_SPORTS },
       { label: 'hgchristian.org — Winter Sports (named head coaches)', url: WINTER_SPORTS },

@@ -65,7 +65,7 @@ export const trinityEpiscopal: HighSchoolPlacementProgram = {
       'Two high school counselors help each family weigh public, independent and boarding schools, and one of them leads boarding school placement.',
     // Second sentence removed 2026-09-16 (it graded the school's transparency).
     subhead:
-      'Trinity frames the K–8 model as choosing a high school at the end of 8th grade rather than at the start of Kindergarten.',
+      'Trinity says its K–8 model lets families choose a high school at the end of 8th grade rather than at the start of Kindergarten.',
     stats: [
       {
         value: '2',

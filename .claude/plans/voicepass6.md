@@ -142,3 +142,21 @@ As in `voicepass.md`, plus:
 
 - Lines the user wants kept — **default:** none; apply all and say so.
 - "School page" above a school's name — **default:** yes, shown at the top of the review file.
+
+## Implementation notes
+
+### Phase 1 (2026-12-24)
+
+- **Kept lines:** the user gave none, so all 322 rewrites went in. All 320 passages were placed.
+- **Own read:** every change was read old against new. Eight were reworded: V5888 (the page says "full-time" only of four
+  counselors), V5366 ("is limited to sharing information"), V2837 (no *published* top-100 ranking), V7014 and V3928 (a
+  sentence too long), and V5663, V5698 and V5770 ("most demanding" still held up in quotes).
+- **Three of the eight labels show nowhere today:** `categoryLinked_one`, `acceptanceNotMatriculationText` and
+  `noRankingsText`. No school meets their condition, or no component uses them. They still go into the other nine catalogs.
+- **Checks:** `tsc`, `vite build` and every English gate pass. `check:consistency --report` is identical to `main`.
+  `check:metrics` fails on standing advisories, as on `main`. `check:live` fails as expected until Phase 2 (312 per locale).
+  `plain_review.mjs` fails only guard (d), plus (h) and (n) rows that were each read and are harmless.
+- **Browser:** every change was found on its page and in the Compare tooltips; no overflow. The High School Placement class
+  picker logs one script error on Charlotte Prep and Trinity (`scrollWidth` of null). The live site does the same, so it is
+  not from this batch.
+- **Built in a separate worktree**, not the user's checkout.

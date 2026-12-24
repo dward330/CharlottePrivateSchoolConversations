@@ -223,7 +223,7 @@ export const charlotteCatholic: SportsProgram = {
       },
     ],
     didNotWin:
-      'The rows above are the programs with a documented result in this window. CCHS does not publish a season-by-season list of titles, so a blank cell means "no title found for that year", not a verified loss. The 79-title total since 2000 is the school’s own figure and spans far more sports than the nine shown here.',
+      'The rows above are the programs with published results in these years. CCHS does not publish a season-by-season list of titles. So a blank cell means no title is published for that year, not that the team lost. The 79-title total since 2000 is the school’s own figure and spans far more sports than the nine shown here.',
     // Last three complete seasons, 2023–24 to 2025–26, for every sport (user, 2026-12-06,
     // plan consistency7); ties count half. The school's own published figure wins where
     // it has one; otherwise MaxPreps. Sources per bar below; records in source-material.
@@ -242,7 +242,7 @@ export const charlotteCatholic: SportsProgram = {
       },
       {
         program: 'Girls swimming, 2002–2015',
-        text: 'Fourteen consecutive state championships — the longest title streak in the school’s history and the single strongest line in the 79-title total.',
+        text: 'Fourteen consecutive state championships — the longest title streak in the school’s history and the standout in its 79-title total.',
       },
     ],
     sources: [
@@ -260,7 +260,7 @@ export const charlotteCatholic: SportsProgram = {
   },
 
   pipeline: {
-    headline: '54 documented college athletes across three graduating classes — 39 of them Division I and 15 Power Four.',
+    headline: '54 known college athletes across three graduating classes — 39 of them Division I and 15 Power Four.',
     subhead:
       'Every athlete below is named in a signing-day article, a newspaper signing list or the college’s own roster.',
     funnel: [
@@ -286,7 +286,7 @@ export const charlotteCatholic: SportsProgram = {
       { sport: 'Field hockey', match: ['Field hockey'] },
     ],
     realityCheck:
-      'Baseball is now the school’s deepest pipeline, with 13 of 54 documented athletes. They include Power Four signees at Duke, North Carolina, Virginia Tech, Arizona and NC State across three classes. Football and lacrosse follow with 11 each, and both lacrosse programs won state titles in 2026.',
+      'Baseball is now the school’s deepest pipeline, with 13 of the 54 athletes listed here. They include Power Four signees at Duke, North Carolina, Virginia Tech, Arizona and NC State across three classes. Football and lacrosse follow with 11 each, and both lacrosse programs won state titles in 2026.',
     rankedRecruits:
       'Four football signees carry 247Sports Composite ranks. Among them, Jack Larsen (Notre Dame) was No. 15 in North Carolina in the Class of 2024. No CCHS athlete in these classes was a national top-100 recruit.',
     roster: [
@@ -458,11 +458,11 @@ export const charlotteCatholic: SportsProgram = {
   facilities: {
     headline: 'Oddo Field at Keffer Stadium, and athletic training staffed by Atrium Health.',
     subhead:
-      'The care model is outsourced to a hospital system rather than run in house.',
+      'The athletic trainers come from a hospital system rather than the school’s own staff.',
     venues: [
       { name: 'Oddo Field at Keffer Stadium', detail: 'approximately 3,500 seats; the field is named for Jim Oddo' },
       { name: 'Gymnasium', detail: 'basketball, volleyball and wrestling' },
-      { name: 'Baseball complex', detail: 'home of the program with the school’s deepest published coaching staff' },
+      { name: 'Baseball complex', detail: 'home of the program whose coaches the school writes about most' },
       { name: 'Training room', detail: 'base for the Atrium Health athletic-training staff and the student Sports Medicine club' },
       { name: 'MACS Fine Arts Center', detail: '650-seat auditorium, dedicated 2022 — shared with the arts program' },
     ],

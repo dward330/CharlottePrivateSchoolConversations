@@ -68,7 +68,7 @@ export const trinityEpiscopal: SportsProgram = {
   /* ---------------------------------------------------------- 1a offered -- */
   offered: {
     headline:
-      '7 sports across 10 season-teams, with no skill-based cuts — "If a student wants to play one of the sports we offer then we create that opportunity."',
+      '7 sports across 10 season-teams, with no skill-based cuts. The school says that if a student wants to play one of its sports, it creates that opportunity.',
     subhead:
       'A K–8 middle school program in the Queen City Athletic Association (QCAA), not the GCMSAA. Teams are fielded by grade band, such as 7th and 8th Grade boys soccer, never as varsity, JV or A/B squads. Motto: "Play Hard, Play Smart, Play Together, and Have Fun".',
     stats: [
@@ -170,17 +170,17 @@ export const trinityEpiscopal: SportsProgram = {
     headline:
       'A three-person athletics staff led by Athletic Director David Martin, with teams coached by Trinity staff and parents.',
     subhead:
-      'The Athletics page lists three staff: Athletic Director David Martin, K-8 Healthful Living Teacher Jason Martin, and Jalen Haffaney, Assistant Athletic Director & P.E. Teacher. In Fall 2026, Jason Martin coached cross country, and two staff members coached volleyball. Trinity parents and a Trinity alum coached boys soccer.',
+      'The athletics staff is three people: Athletic Director David Martin, K-8 Healthful Living Teacher Jason Martin, and Jalen Haffaney, Assistant Athletic Director & P.E. Teacher. In Fall 2026, Jason Martin coached cross country, and two staff members coached volleyball. Trinity parents and a Trinity alum coached boys soccer.',
     featured: [
       {
         kicker: 'Athletic Director',
         name: 'David Martin',
         stats: [
-          { value: '3', label: 'athletics staff on the Athletics page' },
+          { value: '3', label: 'people on the athletics staff' },
           { value: '4', label: 'QCAA titles in Fall 2026: soccer, volleyball, boys and girls cross country' },
         ],
         detail:
-          'Martin leads the athletics department, and the staff directory also lists him as a Healthful Living Teacher. He works with Assistant Athletic Director Jalen Haffaney, who also teaches P.E. The school\'s site does not say how long Martin has held the role.',
+          'Martin leads the athletics department and is also a Healthful Living Teacher. He works with Assistant Athletic Director Jalen Haffaney, who also teaches P.E. The school\'s site does not say how long Martin has held the role.',
       },
     ],
     tenure: [

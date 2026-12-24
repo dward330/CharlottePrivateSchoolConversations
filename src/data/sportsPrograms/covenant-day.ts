@@ -197,7 +197,7 @@ export const covenantDay: SportsProgram = {
   /* --------------------------------------------------------- 1d pipeline -- */
   pipeline: {
     headline:
-      '35 documented college commitments across the classes of 2024–26 — ten Division I, one to a Power 4 program.',
+      '35 known college commitments across the classes of 2024–26 — ten Division I, one to a Power 4 program.',
     subhead:
       'The signature signing is Emily Eaton ’24, who started every game as a freshman for a top-10 Louisville field hockey team.',
     funnel: [
@@ -234,7 +234,7 @@ export const covenantDay: SportsProgram = {
     realityCheck:
       'The pipeline reaches many sports, but rarely the top levels. Commitments span ten sports. But outside field hockey, the highest level is Division I mid-major (Division I programs outside the biggest conferences). Those placements: Louisiana Tech · East Carolina · UNC Charlotte in softball and football · Appalachian State in basketball and baseball · Queens · Gardner-Webb · Wofford. That also explains the absence of NIL activity and top-100 recruiting rankings, which track Power 4 football and basketball pipelines.',
     rankedRecruits:
-      'No nationally top-100-ranked recruit is documented. The two best-covered recruits are Emily Eaton ’24 and Michael Marcus Jr ’24. Eaton was 2023 NCISAA Player of the Year and NC Player of the Year per Max Field Hockey, and signed with a top-10-ranked Louisville program. Marcus, a 6′9″ forward, chose Appalachian State after NC state-level coverage.',
+      'No recruit listed here has a published national top-100 ranking. The two best-covered recruits are Emily Eaton ’24 and Michael Marcus Jr ’24. Eaton was 2023 NCISAA Player of the Year and NC Player of the Year per Max Field Hockey, and signed with a top-10-ranked Louisville program. Marcus, a 6′9″ forward, chose Appalachian State after NC state-level coverage.',
     roster: [
       { cls: "'24", name: 'Emily Eaton', sport: 'Field Hockey', college: 'Louisville', conf: 'ACC', level: 'P4' },
       { cls: "'24", name: 'Michael Marcus Jr', sport: 'Basketball', college: 'Appalachian State', conf: 'Sun Belt', level: 'D1' },
@@ -395,7 +395,7 @@ export const covenantDay: SportsProgram = {
       { name: 'Katie Johnson', role: 'Girls Soccer — dated hire', width: 0.15, since: 'announced on Lions News' },
     ],
     worthKnowing:
-      'the school publishes no coaching directory with tenure dates. The dates on record come from two head-coach announcements (Langs for football, Johnson for girls soccer) and Mills’ 22-season milestone. Program coaches named in school news include: David Houseton (baseball, father of softball signee Avery) · Vanessa Laney · Rachael Klohr · Julius Klohr · Mike Hawks · Bobby Wehane.',
+      'the school does not publish how long each coach has been there. The dates here come from two head-coach announcements (Langs for football, Johnson for girls soccer) and Mills’ 22-season milestone. Program coaches named in school news include: David Houseton (baseball, father of softball signee Avery) · Vanessa Laney · Rachael Klohr · Julius Klohr · Mike Hawks · Bobby Wehane.',
     sources: [
       { label: 'covenantday.org — Athletics staff', url: ATHLETICS },
       {

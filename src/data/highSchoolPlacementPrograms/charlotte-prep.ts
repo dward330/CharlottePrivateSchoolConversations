@@ -89,7 +89,7 @@ export const charlottePrep: HighSchoolPlacementProgram = {
       },
       {
         value: '96%',
-        caption: 'over the past 10 years, as the school states it · an earlier page said 94% since 2015',
+        caption: 'over the past 10 years, the school says · it earlier gave 94% since 2015',
       },
     ],
     classes: [],
@@ -182,7 +182,7 @@ export const charlottePrep: HighSchoolPlacementProgram = {
     headline:
       'More than 60 high schools across all of Charlotte Prep’s alumni — and, for each class from 2023 to 2026, exactly where its graduates are heading.',
     subhead:
-      'Choose a class to see where each of its named graduates is heading. Schools are grouped by what each one actually is.',
+      'Choose a class to see where each of its named graduates is heading. Schools are grouped by type.',
     /* Where each named class is heading (the class picker) — OUR count from the school's own
        class announcements (2023–2026). Names are normalised to the master's
        canonical spelling so each links: the school wrote "Charlotte Country

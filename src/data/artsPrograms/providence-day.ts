@@ -133,7 +133,7 @@ export const providenceDay: ArtsProgram = {
       'Brooke Fulton directs Upper School theatre, with a dedicated technical director, Jordan Ellis. With a technical director on staff, stagecraft, set building and production tech form a real second track for students who want the theater without the spotlight. Technical theatre is offered from Middle School onward. The school gives its set builds their own media section, alongside its productions. Sierra Key directs Middle School theatre.',
     venueNote:
       'All performances are free and staged in the McMahon Fine Arts Center theatre. The 2026–27 Course of Study lists Technical Theatre and Theatrical Production and Design in the Upper School, and Middle School Stagecraft.',
-    ledgerTitle: 'The Blumey ledger — a decade of external judging',
+    ledgerTitle: 'A decade at the Blumeys, judged from outside the school',
     ledger: [
       {
         year: '2026',
@@ -170,7 +170,7 @@ export const providenceDay: ArtsProgram = {
         year: '2021',
         show: 'Title not published',
         result:
-          'Best Actress finalist — the school lists the finalist but not the show.',
+          'Best Actress finalist. The school does not say for which show.',
       },
       {
         year: '2018',
@@ -221,7 +221,7 @@ export const providenceDay: ArtsProgram = {
 
   music: {
     headline:
-      'Three curricular ensembles plus auditioned groups, feeding an honors circuit that sits on the published arts calendar as recurring fixtures.',
+      'Three curricular ensembles plus auditioned groups, feeding an honors circuit that comes around regularly on the school’s arts calendar.',
     subhead:
       'The hardest recent result: five students selected for the 2026 ACDA Southern Region Honor Choir, chosen from over 1,500 applicants across 11 southeastern states.',
     tracks: [
@@ -320,7 +320,7 @@ export const providenceDay: ArtsProgram = {
       },
     ],
     footnote:
-      'Lindsay Woog chairs the department. Upper School faculty include Felipe Maldonado, Herman Nicholson and Sydney Sheaffer. Charly Gray and Sierra Key teach in Middle School, and Gabe Devereux in Lower School. Outside recognition is thinner here than in theatre or music, and leans toward writing. In the 2025 Scholastic Art & Writing Awards (Mid-Carolina region), the school took two art Gold Keys out of roughly fifteen awards overall: one for sculpture and one for photography. The Gold Key art pieces were exhibited at the Mint Museum Uptown. The school does not list any national-level Scholastic medals or a separate AP Art Show, so the Best-of-Year exhibit appears to be the capstone (the top show of the year).',
+      'Lindsay Woog chairs the department. Upper School faculty include Felipe Maldonado, Herman Nicholson and Sydney Sheaffer. Charly Gray and Sierra Key teach in Middle School, and Gabe Devereux in Lower School. Visual arts has less outside recognition than theatre or music, and it leans toward writing. In the 2025 Scholastic Art & Writing Awards (Mid-Carolina region), the school took two art Gold Keys out of roughly fifteen awards overall: one for sculpture and one for photography. The Gold Key art pieces were exhibited at the Mint Museum Uptown. The school does not list any national-level Scholastic medals or a separate AP Art Show, so the Best-of-Year exhibit appears to be the capstone (the top show of the year).',
     sources: [
       { label: 'providenceday.org — Upper School Arts', url: PD_US },
       { label: 'Middle School Arts', url: PD_MS },
@@ -335,7 +335,7 @@ export const providenceDay: ArtsProgram = {
     headline:
       'A genuinely competitive arts program beside the academics: AP depth in all three disciplines, a strong NCTC record, and a calendared honors pipeline.',
     subhead:
-      'The open questions are about a kiln for ceramics and about converting Blumey finalists into wins — exactly what a campus visit answers.',
+      'Two good things to ask about on a campus visit are a kiln for ceramics and what it would take to turn Blumey finalists into wins.',
     holdsUp: [
       {
         label: 'Three AP arts courses',
@@ -346,7 +346,7 @@ export const providenceDay: ArtsProgram = {
         text: 'between 2019 and 2024: Superior ratings · an Overall Regional Site Winner (Adjudicators’ Choice) · a Regional Audience Choice win · Excellence in Directing twice · a State Festival run with Radium Girls that took state-level Lighting and Set Design honors.',
       },
       {
-        label: 'The honors pipeline is infrastructure, not aspiration',
+        label: 'The honors pipeline is built into the school year',
         text: 'NCAIS Honors Band and Chorus, NC-ASTA All-State, Mars Hill, All-District and a Tri-M induction all sit as fixed dates on the published calendar. Results back up the pipeline: five students made the 2026 ACDA Southern Region Honor Choir, from a 1,500-applicant field.',
       },
       {

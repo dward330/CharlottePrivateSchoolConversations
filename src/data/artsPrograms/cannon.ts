@@ -97,7 +97,7 @@ export const cannon: ArtsProgram = {
     enrichment: [
       {
         label: 'The 7:30 a.m. Varsity ensembles',
-        text: 'Varsity Chorus, Band and Orchestra meet before school for students who want arts beyond their class schedule. That is why they appear nowhere in the course catalog. Rob Burlington founded Varsity Chorus. The chorus is auditioned and has 40 students, and its popularity led to the Orchestra and Band. This is how the program opens access: a student whose day is full of AP courses can still sing in an auditioned 40-person chorus. A 6th grader can also play alongside 12th graders. The cost is a 7:30 a.m. commitment.',
+        text: 'Varsity Chorus, Band and Orchestra meet before school for students who want arts beyond their class schedule. That is why they are not in the course catalog. Rob Burlington founded Varsity Chorus. The chorus is auditioned and has 40 students, and its popularity led to the Orchestra and Band. This is how the program opens access: a student whose day is full of AP courses can still sing in an auditioned 40-person chorus. A 6th grader can also play alongside 12th graders. The cost is a 7:30 a.m. commitment.',
       },
       {
         label: 'The gallery is the lobby',
@@ -131,7 +131,7 @@ export const cannon: ArtsProgram = {
     headline:
       'Fifteen Blumey finalist placements across 2023, 2025 and 2026, from a four-part season that runs NCTC festival play → Blumey musical → Arts Jam → Cabaret.',
     subhead:
-      'Concord’s location does not exclude Cannon — the Blumey footprint is regional, and the school competes every winter.',
+      'The Blumey Awards are regional, so Cannon can take part from Concord, and the school competes every winter.',
     seasonTitle: 'The season rhythm — a four-part year',
     season: [
       {
@@ -154,7 +154,7 @@ export const cannon: ArtsProgram = {
       },
     ],
     whoRunsIt:
-      'Andy Macdonald, Director of Theater Arts since 2012, teaches all three Upper School theater levels. He directs both the fall one-acts and the winter musical. Rob Burlington, Director of Music Arts, is music director for the winter musical. So the show that competes in the Blumeys is co-led by the theater and music directors. The website mentions acting and stagecraft, but they are not separate courses in the catalog. The courses run Honors Theater I, II and Theater in Performance. Students can also enter Theater in Performance by doing three company productions instead of the prerequisite. No technical director is named publicly. Instead, the tech side is built into the building. The catwalk above the stage lets students help rig lighting. There is also an AV control room at the back of the theater. The school says its computer systems were specifically designed so students can help with the technical side of productions.',
+      'Andy Macdonald, Director of Theater Arts since 2012, teaches all three Upper School theater levels. He directs both the fall one-acts and the winter musical. Rob Burlington, Director of Music Arts, is music director for the winter musical. So the show that competes in the Blumeys is co-led by the theater and music directors. The website mentions acting and stagecraft, but they are not separate courses in the catalog. The courses run Honors Theater I, II and Theater in Performance. Students can also enter Theater in Performance by doing three company productions instead of the prerequisite. The school does not name a technical director. But the building itself is set up for student tech work. The catwalk above the stage lets students help rig lighting. There is also an AV control room at the back of the theater. The school says its computer systems were specifically designed so students can help with the technical side of productions.',
     venueNote:
       'All of it happens in the Cindric Performing Arts Center, on the Leck Family thrust stage. The stage juts into the audience on three sides. Its hardwood floor is painted black and lets crews firmly anchor multiple sets. A built-in grid overhead handles set changes and rearranging the curtains.',
     ledgerTitle: 'The Blumey ledger — finalist placements by year',
@@ -185,7 +185,7 @@ export const cannon: ArtsProgram = {
       },
     ],
     honestContext:
-      'Cannon earned five Blumey finalist placements in each of 2023, 2025 and 2026. These are fifteen finalist placements, not fifteen awards. No Cannon win is listed. NCTC is built into the program, and Cannon takes part every year. The school does not publish its regional placements, state advancement or named awards by year, so they are not listed here. For scale, the NCTC festival draws 3,500+ students from 100+ schools across 130+ productions. Select plays advance from regionals to state. The director’s own view is notably not about trophies. He says the judges’ feedback and seeing other schools’ work is what makes the festival special. Cannon appears to have taken part in the Blumeys since at least 2019.',
+      'Cannon earned five Blumey finalist placements in each of 2023, 2025 and 2026. These are fifteen finalist placements, not fifteen awards. No Cannon win is listed. NCTC is built into the program, and Cannon takes part every year. The school does not publish its regional placements, state advancement or named awards by year, so they are not listed here. For scale, the NCTC festival draws 3,500+ students from 100+ schools across 130+ productions. Select plays advance from regionals to state. For the director, it is not about trophies. He says the judges’ feedback and seeing other schools’ work is what makes the festival special. Cannon appears to have taken part in the Blumeys since at least 2019.',
     photo: {
       src: '/arts/cannon-ctc-production.png',
       name: 'Cannon Theater Company',
@@ -251,7 +251,7 @@ export const cannon: ArtsProgram = {
       },
     ],
     boardNote:
-      'Rob Burlington directs Music Arts (since 2012) and teaches Middle and Upper School chorus. No band, strings, jazz or music-technology instructor is named publicly, and the catalog names no instructors. Modern Ensemble is unusually contemporary. It takes any mix of rhythm section, winds, strings, vocalists or Hip-Hop MCs, across rock, R&B and rap. It works heavily in multi-track recording on Soundtrap. A named Hip-Hop MC role in a for-credit honors ensemble is genuinely rare. The Jazz Combo is audition-only and requires a year of "Jazz 1," a course that does not appear in the Upper School catalog.',
+      'Rob Burlington directs Music Arts (since 2012) and teaches Middle and Upper School chorus. The school does not name its band, strings, jazz or music-technology instructors. Modern Ensemble is unusually contemporary. It takes any mix of rhythm section, winds, strings, vocalists or Hip-Hop MCs, across rock, R&B and rap. It works heavily in multi-track recording on Soundtrap. A named Hip-Hop MC role in a for-credit honors ensemble is genuinely rare. The Jazz Combo is audition-only and requires a year of "Jazz 1," a course that does not appear in the Upper School catalog.',
     ladderTitle: 'The honors ladder — and what is not published',
     ladder: [
       {
@@ -322,11 +322,11 @@ export const cannon: ArtsProgram = {
       {
         when: 'Required',
         name: 'Museum & gallery trips',
-        detail: 'named in the catalog as required extensions of the AP Studio Art course',
+        detail: 'required extensions of the AP Studio Art course',
       },
     ],
     footnote:
-      'Krista Johns is the school’s Director of Arts. She joined in 2007 as the Lower School art teacher, piloted TAB in the Lower School in 2011 and became Visual Art Director in 2022. Her view of why the choice-based approach works: "when you\'re creating work that\'s based on your own experiences and interests, and you\'re not comparing yourself to anyone next to you, you\'re more willing to try new things." The school does not name its CDE or Media Arts instructors. Two things are worth asking about on a tour. Media Arts is on the website and is an AP prerequisite, but it has no course entry in the 2026–27 catalog. AP Studio Art also asks for "Studio Arts I" and "Media Arts I," and neither is a course in the catalog. So ask which courses count for AP entry. No external visual-arts recognition (Scholastic Art & Writing or otherwise) could be found for any year.',
+      'Krista Johns is the school’s Director of Arts. She joined in 2007 as the Lower School art teacher, piloted TAB in the Lower School in 2011 and became Visual Art Director in 2022. Her view of why the choice-based approach works: "when you\'re creating work that\'s based on your own experiences and interests, and you\'re not comparing yourself to anyone next to you, you\'re more willing to try new things." The school does not name its CDE or Media Arts instructors. Two things are worth asking about on a tour. Media Arts is on the website and is an AP prerequisite, but it has no course entry in the 2026–27 catalog. AP Studio Art also asks for "Studio Arts I" and "Media Arts I," and neither is a course in the catalog. So ask which courses count for AP entry. The school does not publish outside visual-arts awards (Scholastic Art & Writing or otherwise) for any year.',
     photo: {
       src: '/arts/cannon-campbell-gallery.jpg',
       name: 'Campbell Gallery',
@@ -343,7 +343,7 @@ export const cannon: ArtsProgram = {
 
   verdict: {
     headline:
-      'An arts department that sets every arts course at an academic level — 24 courses all at honors or above, a two-year requirement, and a documented strategic mission.',
+      'This arts department sets every arts course at an academic level: all 24 are honors or above. It has a two-year requirement and a mission that students, faculty and parents helped shape.',
     subhead:
       'Theatre and music are strong in different ways. Theatre has earned outside recognition. Music’s strength lies in production, and the school does not publish outside honors for it.',
     holdsUp: [
@@ -356,7 +356,7 @@ export const cannon: ArtsProgram = {
         text: 'fifteen Blumey finalist placements, five in each of 2023, 2025 and 2026, plus an every-year NCTC festival commitment.',
       },
       {
-        label: 'Choice-based art is teacher-originated and 15 years deep',
+        label: 'Choice-based art began with a teacher 15 years ago',
         text: 'TAB was piloted in the Lower School in 2011 by the teacher who is now Director of Arts, then adopted upward once it worked. Upper School Studio-2D and 3D are choice-based classrooms too.',
       },
       {

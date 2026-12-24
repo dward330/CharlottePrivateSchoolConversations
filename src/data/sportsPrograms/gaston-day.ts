@@ -210,7 +210,7 @@ export const gastonDay: SportsProgram = {
       },
     ],
     didNotWin:
-      'every other program. The 15 titles since 2021 sit in six sports: girls tennis, volleyball, boys soccer, boys golf, boys track and girls swimming. The school publishes no championship history of its own, so this list rests on association results and local coverage.',
+      'every other program. The 15 titles since 2021 sit in six sports: girls tennis, volleyball, boys soccer, boys golf, boys track and girls swimming. The school does not publish its own championship history, so this list comes from association results and local coverage.',
     bars: [],
     seasonDetail: [
       {
@@ -260,7 +260,7 @@ export const gastonDay: SportsProgram = {
   /* ------------------------------------------------------- 1d pipeline -- */
   pipeline: {
     headline:
-      'Three documented college commitments across the classes of 2024–26 — two of them Division I volleyball players, one to a Power 4 program.',
+      'Three known college commitments across the classes of 2024–26 — two of them Division I volleyball players, one to a Power 4 program.',
     subhead:
       'Built from Gaston Day’s varsity rosters and each college’s own roster; the school publishes no list of its college signees.',
     funnel: [
@@ -350,9 +350,9 @@ export const gastonDay: SportsProgram = {
   /* ------------------------------------------------------ 1g facilities --- */
   facilities: {
     headline:
-      'A campus in Gastonia supporting 19 sports, with the athletics department run by a single named director.',
+      'A campus in Gastonia supporting 19 sports, with one director running the athletics department.',
     subhead:
-      'The school’s campus map names its gym and fields, but the school describes none of them.',
+      'The school’s campus map names its gym and fields, though the school does not describe them.',
     venues: [
       {
         name: 'Campus',
@@ -379,13 +379,13 @@ export const gastonDay: SportsProgram = {
       },
       {
         name: 'Pool and other venues',
-        detail: 'Not published. Home swim and wrestling arrangements are unstated.',
+        detail: 'The school does not say where its home swim and wrestling events take place.',
       },
     ],
     care: [
       {
         label: 'Director of Athletics',
-        text: 'Lulu Brase, named in the school’s own Academic Profile. She also co-directs the summer camp program.',
+        text: 'Lulu Brase. She also co-directs the summer camp program.',
       },
       {
         label: 'Athletic training / sports medicine',
@@ -401,7 +401,7 @@ export const gastonDay: SportsProgram = {
       },
     ],
     careNote:
-      'This card is short because Gaston Day names its athletic venues but does not describe them. The one document that would, the Athletic Handbook, is mentioned on the school’s athletics site, but not in a form this page can show.',
+      'This card is short because Gaston Day names its athletic venues but does not describe them. The school’s athletics site mentions an Athletic Handbook that would say more, but not in a form this page can show.',
     sources: [
       { label: 'gastonday.org — Academic Profile 2025-2026 (Director of Athletics, five-county draw)', url: PROFILE },
       { label: 'gastonday.org — Campus Map, September 2025 (PDF: venue names)', url: MAP },

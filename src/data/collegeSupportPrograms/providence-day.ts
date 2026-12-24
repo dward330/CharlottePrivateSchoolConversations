@@ -588,10 +588,10 @@ export const providenceDay: CollegeSupportProgram = {
       { year: '2024', detail: '**7** Finalists · **16** Commended · 8 College Board Achievement Scholars' },
       { year: '2022', detail: '**9** Semifinalists' },
       { year: '2021', detail: '**6** Semifinalists · **16** Commended · 4 National Recognition — 25 recognized in all by the school’s count (the three categories add to 26), 17% of the class' },
-      { year: '10-yr', detail: 'Over **85** Finalists and **152** Commended Scholars in the past decade (school-reported aggregate)', unconfirmed: true },
+      { year: '10-yr', detail: 'Over **85** Finalists and **152** Commended Scholars in the past decade (the school’s own total)', unconfirmed: true },
     ],
     meritNote:
-      'The 9/18 and 7/16 pairs are different class years rather than a conflict — 2026 is a genuine step up from the recent ~7/~16 baseline.',
+      'The 9/18 and 7/16 pairs come from different class years. The 2026 class is a genuine step up from the recent ~7/~16 baseline.',
     depth: [
       {
         label: 'Mathematics',
@@ -603,7 +603,7 @@ export const providenceDay: CollegeSupportProgram = {
       },
       {
         label: 'World language',
-        text: 'The 2026–27 profile lists **French 8** as post-AP, atop deep sequences — French 6–7, German 6, Latin 5–6, Spanish 6–7 and Mandarin Chinese 6–7. The 2026–27 Course of Study lists neither French 8 nor Latin 6.',
+        text: 'The 2026–27 profile lists **French 8** as post-AP, atop deep sequences — French 6–7, German 6, Latin 5–6, Spanish 6–7 and Mandarin Chinese 6–7. French 8 and Latin 6 are not in the 2026–27 Course of Study, so ask the school about them.',
       },
       {
         label: 'Science',
@@ -729,7 +729,7 @@ export const providenceDay: CollegeSupportProgram = {
       'Scholarship search',
     ],
     mechanicsNote:
-      'The school named these six workstreams on its guidance page until its 2026 site rebuild. Family programs add grade-level college coffees, “Paying for College” and “Advice on College Scholarships and Aid”. There is also a program on understanding PSAT scores, a Senior Application Workshop and a Gap Year Fair in winter. Athletic-recruiting and arts-in-college sessions run in alternating years.',
+      'These six workstreams come from the school’s guidance page before its 2026 site rebuild. Family programs add grade-level college coffees, “Paying for College” and “Advice on College Scholarships and Aid”. There is also a program on understanding PSAT scores, a Senior Application Workshop and a Gap Year Fair in winter. Athletic-recruiting and arts-in-college sessions run in alternating years.',
     reach: [
       '**~150** college reps hosted annually, especially in the fall travel season',
       '**50+** campuses visited each year; the Director says the team has almost 100 years of combined experience',
@@ -772,7 +772,7 @@ export const providenceDay: CollegeSupportProgram = {
       { tier: 'Ivy League', count: '8 / 8', note: '— no absences, all bolded' },
       { tier: '“Ivy Plus”', count: '17 / 17', note: '— adds Stanford, MIT, Chicago, Duke, Caltech and peers' },
       { tier: 'Top-75 National Universities', count: '75 / 75' },
-      { tier: 'Top-75 Liberal Arts', count: '51 / 75', note: '— absent Harvey Mudd and Grinnell at the very top' },
+      { tier: 'Top-75 Liberal Arts', count: '51 / 75', note: '— at the very top, only Harvey Mudd and Grinnell are not on the list' },
       { tier: 'Power Four', count: '66 / 68', note: '— the full ACC and SEC, plus 17 of 18 Big Ten and 15 of 16 Big 12' },
       { tier: 'HBCUs', count: '15 / 107', note: '— Historically Black Colleges & Universities' },
     ],
@@ -953,9 +953,9 @@ export const providenceDay: CollegeSupportProgram = {
         glyph: '▲',
         items: [
           '**The Academic Profile as an instrument** — its openness is what the school brings. It gives the full AP score spread for each of 29 subjects. Its quintile table shows the average SAT and ACT for each fifth of the class. It states the most APs a student may take in each grade. It also gives the weighting formula, with unweighted grades on the transcript. That turns the no-rank policy from a weakness into useful context.',
-          '**Integrity signaling** — the school states it follows the **NACAC Guide to Ethical Practice**. It also “reports all student behavioral probations, suspensions and expulsions through time of graduation” to any college that asks. A student-run Honor Council backs this up. It has eight students, two per grade, plus two elected faculty members and a third named by the Head of School. Being this open earns the trust of college readers, and every applicant gains from it.',
+          '**Integrity signaling** — the school states it follows the **NACAC Guide to Ethical Practice**. It also says it reports all student behavioral probations, suspensions and expulsions, through the time of graduation, to any college that asks. A student-run Honor Council backs this up. It has eight students, two per grade, plus two elected faculty members and a third named by the Head of School. Being this open earns the trust of college readers, and every applicant gains from it.',
           '**Repeat pipelines, numbered rather than implied** — the Class of 2025 scholar was Providence Day’s **18th Morehead-Cain**. That is a record going back decades with North Carolina’s most selective merit award. The colleges in bold, where more than one graduate from the Classes of 2023–2026 enrolled, work as a practical map of the school’s pipelines. Four of the five federal service academies appear.',
-          '**Two-way relationships and memberships** — the school belongs to NAIS, NCAIS, SAIS, ERB, NACAC, SACAC, **ACCIS** and the College Board, plus Global Online Academy. It is accredited by SAIS and SACS, and **68%** of Upper School teachers hold advanced degrees, the Upper School page says. The school hosted ~150 college reps and visited 50+ campuses, a real two-way flow. A deep international pipeline (Oxford, St Andrews, UCL, LSE, Trinity Dublin, Toronto) fits its Global Studies focus.',
+          '**Two-way relationships and memberships** — the school belongs to NAIS, NCAIS, SAIS, ERB, NACAC, SACAC, **ACCIS** and the College Board, plus Global Online Academy. It is accredited by SAIS and SACS, and the school says **68%** of Upper School teachers hold advanced degrees. The school hosted ~150 college reps and visited 50+ campuses, a real two-way flow. A deep international pipeline (Oxford, St Andrews, UCL, LSE, Trinity Dublin, Toronto) fits its Global Studies focus.',
         ],
       },
     ],
@@ -993,7 +993,7 @@ export const providenceDay: CollegeSupportProgram = {
           { label: 'SAT Math', values: ['—', '570', '—', '710', '—', '638'] },
         ],
         note:
-          'The profile publishes only the average and the middle 50%. The two ends of the middle 50% ARE the 25th and 75th percentiles, so those columns are real school figures. The 10th, 50th and 90th are shown as “—” rather than estimated, because the school does not publish them.',
+          'The school publishes only the average and the middle 50%. The two ends of the middle 50% are the 25th and 75th percentiles, so those columns are the school’s own figures. The school does not publish the 10th, 50th and 90th, so we show “—” rather than an estimate.',
       },
       {
         title: 'ACT score percentiles',
@@ -1006,7 +1006,7 @@ export const providenceDay: CollegeSupportProgram = {
           { label: 'ACT Science', values: ['—', '21', '—', '32', '—', '25'] },
         ],
         note:
-          '147 SAT and 171 ACT testers in a class of 176 (the school’s Class of 2026 count) implies near-universal testing — roughly 84% SAT and 97% ACT participation. The school publishes no formal test-optional position and no submission rate.',
+          '147 SAT and 171 ACT testers in a class of 176 (the school’s Class of 2026 count) implies near-universal testing — roughly 84% SAT and 97% ACT participation. The school does not publish a formal test-optional position or the share of students who submit scores.',
       },
     ],
     gpaTitle: 'GPA percentiles',
@@ -1019,7 +1019,7 @@ export const providenceDay: CollegeSupportProgram = {
       { label: 'Fifth', gpa: '3.204', detail: '1116 SAT · 21 ACT' },
     ],
     gpaNote:
-      'All five quintiles are the school’s own published figures — nothing here is estimated. Read the spread: 4.507 → 3.204 is a 1.303 weighted-GPA gap and 1454 → 1116 a 338-point SAT gap. Because AP adds a full point, a 4.017 middle fifth is not a straight-A unweighted transcript — part of it is honors and AP weight. Note the quintiles describe the Class of 2027 while the test scores above describe the Class of 2026 — different classes, so do not blend them.',
+      'All five quintiles are the school’s own published figures. From the top fifth to the bottom, 4.507 → 3.204 is a 1.303 weighted-GPA gap and 1454 → 1116 a 338-point SAT gap. Because AP adds a full point, a 4.017 middle fifth is not a straight-A unweighted transcript — part of it is honors and AP weight. Note the quintiles describe the Class of 2027 while the test scores above describe the Class of 2026 — different classes, so do not blend them.',
     support: [
       {
         label: 'Learning Specialists at every division',
@@ -1031,7 +1031,7 @@ export const providenceDay: CollegeSupportProgram = {
       },
       {
         label: 'Where it stops',
-        text: 'This is a **consultative** model. It is not a set program for students with learning differences. No LD track, resource room or accommodations course is published. Speech-language and occupational therapy run on campus for Lower School students, paid to the provider.',
+        text: 'This is a **consultative** model. It is not a set program for students with learning differences. The school does not mention an LD track, a resource room or an accommodations course. Speech-language and occupational therapy run on campus for Lower School students, paid to the provider.',
       },
     ],
     middle: [
@@ -1070,15 +1070,15 @@ export const providenceDay: CollegeSupportProgram = {
     headline:
       'A mature, stable, high-touch college program that places graduates at highly selective and less selective colleges alike — and hands colleges a transcript built to be trusted.',
     subhead:
-      'The open questions are about the current year and the unpublished operational details — exactly what a campus visit answers.',
+      'What is left to ask about is the current year and the day-to-day details the school does not publish. A campus visit is a good time to ask.',
     points: [
       {
         label: 'A transcript engineered to be readable',
         text: 'no rank, but a quintile table carrying mean GPA, SAT and ACT for each fifth, the exact weighting formula, and explicit AP-load norms.',
       },
       {
-        label: 'AP results strong and fully disclosed',
-        text: '1,282 exams, with 93% scoring 3+ and 76% scoring 4–5. And 94% of the 497 students who sat them earned a 3 or higher. The full score spread for each subject is printed, weak spots included. Because the exam is required, those figures count every AP student, not just the ones who chose to test.',
+        label: 'AP results strong and openly shared',
+        text: '1,282 exams, with 93% scoring 3+ and 76% scoring 4–5. And 94% of the 497 students who sat them earned a 3 or higher. The school shares the full score spread for each subject, high and low. Because the exam is required, those figures count every AP student, not just the ones who chose to test.',
       },
       {
         label: 'A deep, veteran, high-touch office',
@@ -1094,7 +1094,7 @@ export const providenceDay: CollegeSupportProgram = {
       },
       {
         label: 'Integrity stated in writing',
-        text: 'NACAC ethical-practice compliance plus a commitment to report all behavioral probations, suspensions and expulsions to any college that asks, backed by a student-run Honor Council.',
+        text: 'the school says it follows NACAC’s ethical-practice guide. It also commits to report all behavioral probations, suspensions and expulsions to any college that asks. A student-run Honor Council backs this up.',
       },
     ],
     checklist: [

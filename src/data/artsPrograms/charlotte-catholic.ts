@@ -107,7 +107,7 @@ export const charlotteCatholic: ArtsProgram = {
     enrichmentTitle: 'Beyond the timetable',
     enrichment: [
       { label: 'Charlotte Symphony partnership', text: 'Symphony orchestra members provide sectionals and private lessons to CCHS students.' },
-      { label: 'Three Fine Arts Festivals a year', text: 'Plus the annual school musical — the department’s published performance rhythm.' },
+      { label: 'Three Fine Arts Festivals a year', text: 'Plus the annual school musical, which rounds out the department’s performance year.' },
       { label: 'Dublin, every four years', text: 'The band performs quadrennially in the St. Patrick’s Day Parade in Dublin, Ireland.' },
       { label: 'National performance', text: 'The band and choral programs have performed in New York and Chicago.' },
       { label: 'Diocesan touring', text: 'The choral program tours and undertakes service projects across the Diocese of Charlotte.' },
@@ -121,7 +121,7 @@ export const charlotteCatholic: ArtsProgram = {
   },
 
   theatre: {
-    headline: 'Five Blumey finalists in each of 2024, 2025 and 2026 — and no win in 2025 or 2026.',
+    headline: 'Five Blumey finalists in each of 2024, 2025 and 2026, though none won in 2025 or 2026.',
     subhead:
       'Each year’s musical placed a finalist in each of the five individual performance categories.',
     seasonTitle: 'The documented production season',
@@ -131,7 +131,7 @@ export const charlotteCatholic: ArtsProgram = {
       { season: '2025–26', kind: 'Musical', detail: 'The Wizard of Oz — five Blumey finalists' },
     ],
     whoRunsIt:
-      'Marcus Riter has taught at CCHS for twelve years, as his faculty page puts it. The program runs acting, directing, design and tech, costume and film as separate course strands, each with an Honors rung.',
+      'Marcus Riter has taught at CCHS for twelve years, the school says. The program runs acting, directing, design and tech, costume and film as separate course strands, each with an Honors rung.',
     venueNote:
       'Performances are staged in the MACS Fine Arts Center’s 650-seat auditorium, dedicated in 2022 and shared across all Mecklenburg Area Catholic Schools.',
     ledgerTitle: 'Blumey Awards ledger',
@@ -246,7 +246,7 @@ export const charlotteCatholic: ArtsProgram = {
       { when: 'Ongoing', name: 'Fine Arts Center gallery spaces', detail: 'exhibits alongside performances in the 2022 building' },
     ],
     footnote:
-      'Faculty: Melissa Parks (visual art and AP Studio Art) · Barry Johnson (photography and graphic design) · Jacob Bohan (band) · Marcus Riter (theatre; twelve years at CCHS, per the faculty page) · Tara Ryan (dance) · Christopher Jones (guitar). The nine named Fine Arts Center spaces: the 650-seat auditorium · two art studios · the band room · the broadcast studio · the ceramics studio · the dance studio · the darkroom · the photography/digital lab. The center serves all MACS schools, not CCHS alone, so CCHS shares its use with the other MACS schools.',
+      'Faculty: Melissa Parks (visual art and AP Studio Art) · Barry Johnson (photography and graphic design) · Jacob Bohan (band) · Marcus Riter (theatre; twelve years at CCHS, the school says) · Tara Ryan (dance) · Christopher Jones (guitar). The nine named Fine Arts Center spaces: the 650-seat auditorium · two art studios · the band room · the broadcast studio · the ceramics studio · the dance studio · the darkroom · the photography/digital lab. The center serves all MACS schools, not CCHS alone, so CCHS shares its use with the other MACS schools.',
     sources: [
       { label: 'charlottecatholic.org — Meet the arts faculty', url: FACULTY },
       { label: 'charlottecatholic.org — MACS Fine Arts Center', url: FAC },
@@ -264,7 +264,7 @@ export const charlotteCatholic: ArtsProgram = {
       { label: 'Recognition in three straight years', text: 'Five Blumey finalists in each of 2024, 2025 and 2026, one in each individual performance category, from three different shows.' },
       { label: 'The facility is purpose-built and recent', text: 'A 650-seat auditorium dedicated in 2022, with a darkroom, ceramics studio, broadcast studio and dance studio among nine named spaces.' },
       { label: 'Outside expertise is wired in', text: 'A Charlotte Symphony partnership supplying sectionals and private lessons, and a band that performs quadrennially in Dublin.' },
-      { label: 'Be clear about the AP ceiling', text: 'AP Studio Art is the only AP arts course. No AP Music Theory, no AP Art History — the Honors rungs are the top of the ladder here.' },
+      { label: 'One AP course in the arts', text: 'AP Studio Art is the only AP arts course. No AP Music Theory, no AP Art History — the Honors rungs are the top of the ladder here.' },
     ],
     ask: [
       'The performances calendar shows "No showings" — where do families actually find the season, and can we see this year’s?',

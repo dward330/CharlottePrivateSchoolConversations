@@ -222,7 +222,7 @@ export const covenantDay: CollegeSupportProgram = {
     headline:
       'One dedicated college counseling director — at the school since 2003 — for 85 seniors.',
     subhead:
-      'The office is relational rather than productized: a NACCAP Professional of the Year with thirty years in guidance, meeting juniors and seniors throughout.',
+      'The office is built on relationships. A NACCAP Professional of the Year with thirty years in guidance meets with juniors and seniors throughout.',
     stats: [
       { value: '85:1', label: 'seniors per dedicated college counselor' },
       { value: '2003', label: 'the director’s tenure start at Covenant Day' },
@@ -261,7 +261,7 @@ export const covenantDay: CollegeSupportProgram = {
         grade: '9–10',
         intensity: 'Course-planning',
         items: ['Academic advising on course selection', 'Honors/AP placement via coursework, grades and teacher feedback'],
-        note: 'No formal underclass counseling curriculum is published.',
+        note: 'The school does not publish a formal counseling plan for underclassmen.',
       },
       {
         grade: '11–12',
@@ -579,7 +579,7 @@ export const covenantDay: CollegeSupportProgram = {
     headline:
       'The differentiators are depth stories: a Restoration & Sustainability department, a housing build on Pine Ridge, and college credit from the PCA’s own college.',
     subhead:
-      'No research-program or Olympiad credentials — the edge here is distinctiveness and legibility, not national competition results.',
+      'The school does not list research-program or Olympiad credentials. The edge here is a distinctive program that is easy for colleges to understand, not national competition results.',
     levers: [
       {
         title: 'Restoration & Sustainability',
@@ -588,7 +588,7 @@ export const covenantDay: CollegeSupportProgram = {
         items: [
           'A named high-school department with its own director (Dr. Rebeca Burnett) — an unusual structure',
           'Course ladder: Augustine Literacy Project, ContainIt, Intercultural Practicum, Introduction to Engineering, Restore525',
-          'The profile gives it a stand-alone descriptive block',
+          'The school gives it a section of its own in the profile',
         ],
       },
       {
@@ -699,7 +699,7 @@ export const covenantDay: CollegeSupportProgram = {
     headline:
       'A demanding, clearly documented academic program with an unusually heavy counselor caseload. The school shares excellent detail about outcomes, but not about how the counseling works.',
     subhead:
-      'The profile tells colleges nearly everything; the website tells parents much less about how the counseling actually works.',
+      'The profile tells colleges nearly everything. The website says much less about how the counseling works, so that is a good thing to ask about.',
     points: [
       {
         label: 'The AP story is genuinely strong',
@@ -711,7 +711,7 @@ export const covenantDay: CollegeSupportProgram = {
       },
       {
         label: 'You can actually see where graduates enrolled',
-        text: 'Bold marks on two overlapping multi-year lists let you verify where students enrolled, not just where they were accepted.',
+        text: 'Bold marks on two overlapping multi-year lists let you see where students enrolled, not just where they were accepted.',
       },
       {
         label: 'Top-college enrollments vary by class',

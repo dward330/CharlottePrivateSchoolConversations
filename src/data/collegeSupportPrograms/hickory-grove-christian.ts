@@ -367,7 +367,7 @@ export const hickoryGroveChristian: CollegeSupportProgram = {
       { year: '2024–2025', detail: 'AP Scholars — 18 AP Scholars, 6 with Honors, 10 with Distinction, plus 3 AP Capstone Diplomas.' },
     ],
     meritNote:
-      'Figures are cumulative windows the profile prints, not single-year counts. The Fall 2023 profile carried a smaller window (1 Finalist / 5 Commended; 11 AP Scholars), so the program is growing.',
+      'These figures add up several years rather than showing one. The Fall 2023 profile had smaller totals (1 Finalist / 5 Commended; 11 AP Scholars), so the program is growing.',
     depthTitle: 'What the AP record rests on',
     depth: [
       {
@@ -432,7 +432,7 @@ export const hickoryGroveChristian: CollegeSupportProgram = {
       {
         role: 'Director of Counseling',
         name: 'Tracey Bennett',
-        detail: 'Listed as "Guidance Counselor" on the Fall 2023 profile and "Director of Counseling" since Fall 2025 — the lead college-counseling contact.',
+        detail: 'The lead college-counseling contact. Director of Counseling since Fall 2025, and Guidance Counselor on the Fall 2023 profile.',
         email: 'traceybennett@hgchristian.org',
       },
       {
@@ -452,7 +452,7 @@ export const hickoryGroveChristian: CollegeSupportProgram = {
       'College & career planning',
     ],
     mechanicsNote:
-      'The guidance page describes these as its program. It does not publish a grade-by-grade timeline. None of the profiles or the guidance page names an application platform (Naviance / SCOIR / Common App) or an NCAA code.',
+      'This is the guidance program as the school describes it. The school does not publish a grade-by-grade timeline, an application platform (Naviance / SCOIR / Common App) or an NCAA code.',
     // No published four-year timeline — the guidance page lists a program, not a
     // grade-by-grade cadence — so the timeline block is left empty per the type's
     // "empty where a school publishes no four-year cadence" contract.
@@ -480,7 +480,7 @@ export const hickoryGroveChristian: CollegeSupportProgram = {
     headline:
       '158 different colleges appear on the school\'s three published acceptance lists (Classes of 2023, 2025 and 2026). They run from Bowdoin, Pomona, Georgia Tech and Boston University to many NC public colleges, Christian colleges and HBCUs (historically Black colleges).',
     subhead:
-      'The lists carry no markings showing where students enrolled, so they read as acceptances. No Class of 2024 list was published. Here the three lists are combined, with repeats removed, and scored against the current U.S. News tiers.',
+      'The lists do not show where students enrolled, so we read them as acceptances. The school did not publish a Class of 2024 list. Here the three lists are combined, with repeats removed, and scored against the current U.S. News tiers.',
     stats: [
       { value: '158', label: 'institutions across the 2023, 2025 and 2026 acceptance lists' },
       { value: '65%', label: 'of graduates typically attend a 4-year college (25% 2-year; 10% work, military or gap year)' },
@@ -504,7 +504,7 @@ export const hickoryGroveChristian: CollegeSupportProgram = {
       'HBCU strength: 23 HBCUs across the three lists',
     ],
     scholarshipsNote:
-      'The profiles publish acceptance lists and recognition counts, but no scholarship-offer totals or named-award ledger.',
+      'The profiles give acceptance lists and recognition counts, but not scholarship-offer totals or a list of named awards.',
     flags: [
       {
         kind: 'verify',
@@ -524,7 +524,7 @@ export const hickoryGroveChristian: CollegeSupportProgram = {
     headline:
       'The edge here is a broad-participation AP program with AP Capstone and a growing National-recognition record, set inside an explicitly biblical-worldview college-prep school.',
     subhead:
-      'What the school hands a family is a real AP catalog and seven years of College Board recognitions. What it does not publish is a research-program or national-competition track.',
+      'Families get an AP catalog and seven years of College Board recognitions to look at. The school does not publish a research-program or national-competition track.',
     levers: [
       {
         title: 'Lever 1 — Build the record',
@@ -545,7 +545,7 @@ export const hickoryGroveChristian: CollegeSupportProgram = {
           '**A past summer on-ramp** — the counseling office ran a College Admissions Boot Camp for rising juniors and seniors, with campus visits (in the Summer 2023 catalog).',
           '**A deep HBCU and NC-public pipeline** — 23 HBCUs and the full NC public system appear across the three acceptance lists, matching the school\'s applicant base.',
         ],
-        note: 'No research program, Olympiad results, or national-competition credentials are published — the differentiators are AP breadth and legibility, not competition results.',
+        note: 'The school does not publish a research program, Olympiad results or national-competition awards. What stands out here is a broad AP program and an easy-to-read transcript.',
       },
     ],
     flags: [],
@@ -560,7 +560,7 @@ export const hickoryGroveChristian: CollegeSupportProgram = {
     headline:
       'The school publishes class averages rather than percentiles, and its profile shows how many students tested (SAT n=45).',
     subhead:
-      'Test scores are the Class of 2026’s, the same class as the newest acceptance list; the counted attendance split is the Class of 2025’s. Every table below is means, so none carries a percentile header.',
+      'Test scores are the Class of 2026’s, the same class as the newest acceptance list; the counted attendance split is the Class of 2025’s. Every table below shows averages, not percentiles.',
     scoreTables: [
       {
         title: 'ACT & SAT — class means',
@@ -582,7 +582,7 @@ export const hickoryGroveChristian: CollegeSupportProgram = {
           { label: 'AP Scholars with Honors', values: ['6'] },
           { label: 'AP Capstone Diplomas', values: ['3'] },
         ],
-        note: 'Count tiers, not percentiles — the profile publishes AP Scholar awardee counts, not an AP score distribution.',
+        note: 'These are counts of students who earned AP Scholar awards. The profile does not show percentiles or how AP scores were spread.',
       },
     ],
     quintiles: [],
@@ -607,7 +607,7 @@ export const hickoryGroveChristian: CollegeSupportProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'No score percentiles, GPA quintiles or outcomes by quintile are published. There are only class averages and medians (with the number of testers shown) and AP award tiers. The shape of the class cannot be worked out from public sources.',
+        text: 'The school publishes class averages and medians (with the number of testers shown) and AP award tiers. It does not publish score percentiles, GPA quintiles or outcomes by quintile, so we cannot show how the whole class is spread.',
       },
     ],
     sources: [
@@ -625,7 +625,7 @@ export const hickoryGroveChristian: CollegeSupportProgram = {
       'The AP catalog and the three-class acceptance record are the main strengths. The school publishes averages rather than the full spread of scores, and it does not say how many seniors each counselor serves.',
     points: [
       {
-        label: 'The AP story is real and broad',
+        label: 'The AP program is broad',
         text: '17 AP courses with AP Capstone, 176 exams taken in May 2026, 14 students earning a 5 on at least one, and 3 AP Capstone Diplomas. That is a program with real depth.',
       },
       {
@@ -634,7 +634,7 @@ export const hickoryGroveChristian: CollegeSupportProgram = {
       },
       {
         label: 'A two-person counseling office',
-        text: 'A Director of Counseling and an Administrator for Student Services run the program, but the senior caseload is never published — the ≈34:1 figure here is computed, so ask it directly.',
+        text: 'A Director of Counseling and an Administrator for Student Services run the program, but the school does not publish the senior caseload. The ≈34:1 figure here is our own math, so ask the school directly.',
       },
       {
         label: 'Outcomes show breadth over three classes',

@@ -82,7 +82,7 @@ export const charlotteLatin: SportsProgram = {
     // own directory names. Both are the school's; the tile keeps 17. Recorded in the
     // Sports Redesign Research record, re-verification 2026-11-20.
     footnote:
-      'The school counts 17 sports and 66 teams. Its athletics directory lists 16 sports, as 24 boys’ and girls’ varsity programs, and the school does not say what the 17th sport is. JV and Middle School levels are confirmed only for the eight sports with their own team pages. Latin does not publish a level-by-level breakdown of all 66 teams. Latin competes in NCISAA 4A and the CISAA, with football in the new "Big South" conference.',
+      'The school counts 17 sports and 66 teams. Its athletics directory lists 16 sports, as 24 boys’ and girls’ varsity programs, and the school does not say what the 17th sport is. The school shows JV and Middle School levels only for the eight sports with their own team pages. Latin does not publish a level-by-level breakdown of all 66 teams. Latin competes in NCISAA 4A and the CISAA, with football in the new "Big South" conference.',
     sources: [
       { label: 'charlottelatin.org — Athletic Teams', url: TEAMS },
       { label: 'clshawks.com — About Athletics', url: 'https://clshawks.com/sports/2024/10/16/about.aspx' },
@@ -332,7 +332,7 @@ export const charlotteLatin: SportsProgram = {
     realityCheck:
       'Latin’s Division I pipeline runs through the pool and the girls’ lacrosse field. Swimming produced eight D1 commits and girls’ lacrosse four. Between them, swimming and girls’ lacrosse account for six of the eight Power 4 signees. Football produced two Division I commits, despite the program’s twelve state titles. For most Latin families, the realistic outcome is still a Division III place at an academically strong college. These colleges recur on the signing lists: Washington & Lee · Emory · Case Western · Denison · Hampden-Sydney.',
     rankedRecruits:
-      'Wrestling supplies the real national credential. Spear Gorelick ’26 was a 2025 National Prep All-American. He was seeded No. 6 nationally at 150 lbs before the 2026 National Prep Championships, and he reached 100 career wins before signing with Davidson. Freshman Jack Gilson also reached the national bracket at 138 lbs. In golf, Griffin Cheatwood was NCISAA medalist and Charlotte Observer Golfer of the Year. Aston Lee was CISAA Golfer of the Year. No Latin athlete currently appears in a 247Sports/On3/Rivals national top-100 for football or basketball.',
+      'Wrestling is where Latin stands out nationally. Spear Gorelick ’26 was a 2025 National Prep All-American. He was seeded No. 6 nationally at 150 lbs before the 2026 National Prep Championships, and he reached 100 career wins before signing with Davidson. Freshman Jack Gilson also reached the national bracket at 138 lbs. In golf, Griffin Cheatwood was NCISAA medalist and Charlotte Observer Golfer of the Year. Aston Lee was CISAA Golfer of the Year. No Latin athlete currently appears in a 247Sports/On3/Rivals national top-100 for football or basketball.',
     roster: [
       { cls: "'26", name: 'Aston Lee', sport: 'Golf', college: 'NC State', conf: 'ACC', level: 'P4' },
       { cls: "'26", name: 'Harrison Short', sport: 'Swimming', college: 'Villanova', conf: 'Big East', level: 'D1' },

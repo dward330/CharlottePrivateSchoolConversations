@@ -139,7 +139,7 @@ export const charlotteChristian: ArtsProgram = {
         season: '2026-27',
         kind: 'Season: "Called to Courage!"',
         detail:
-          'Matilda Jr. (October 22–24) · The Little Mermaid (February 25–27) · Frozen KIDS (April 8–10). The 2025-26 season was "Pure Imagination"; the Blumey lists name Cinderella as that year’s musical.',
+          'Matilda Jr. (October 22–24) · The Little Mermaid (February 25–27) · Frozen KIDS (April 8–10). The 2025-26 season was "Pure Imagination"; Cinderella was that year’s musical at the Blumeys.',
       },
       {
         season: 'Recent',
@@ -164,7 +164,7 @@ export const charlotteChristian: ArtsProgram = {
         year: '2024',
         show: 'Tarzan (Blumey)',
         result:
-          'FINALIST — not nominee — in all five performance categories: Best Actor (as Tarzan) · Best Actress (as Jane) · Best Supporting Actor (as Kerchak) · Best Supporting Actress (as Terk) · Best Featured Performer (as Jaquar). The school did not reach the top-6 nominee cut in any category. Field: 50 schools.',
+          'Finalist in all five performance categories: Best Actor (as Tarzan) · Best Actress (as Jane) · Best Supporting Actor (as Kerchak) · Best Supporting Actress (as Terk) · Best Featured Performer (as Jaquar). Finalist is the step before the top-6 nominees, a list the school did not reach in any category. Field: 50 schools.',
       },
       {
         year: '2023',
@@ -225,7 +225,7 @@ export const charlotteChristian: ArtsProgram = {
     headline:
       'Instrumental music from Grade 5 by instrument family, climbing to six Honors ensembles — and a Carnegie Hall Honors Performance Series placement.',
     subhead:
-      'uKnight Worship makes the faith integration structural rather than decorative: a credit-bearing Upper School worship ensemble.',
+      'Faith is part of the music program itself: uKnight Worship is an Upper School worship ensemble that earns credit.',
     tracks: [
       {
         label: 'Middle School — curricular, by instrument family (grades 5–6)',
@@ -263,7 +263,7 @@ export const charlotteChristian: ArtsProgram = {
       },
     ],
     boardNote:
-      'No music faculty are named on the music branch page. The school’s employee directory lists a Middle and Upper School Band Director, an Orchestra Director, a Lower School Music Teacher and a Digital Music Teacher. The 2026–27 curriculum guide gives the entry rules. Honors Jazz Band, Honors Choir and uKnight Worship require an audition. Wind Ensemble and Orchestra need departmental approval and instrument proficiency, and Chamber Ensemble needs departmental approval. A separate Choir, without the Honors label, is open to grades 9–12. The music pages do not mention a music theory course. AP Music Theory is on the Upper School curriculum guide’s AP roster, but it has no course description. The school does not say whether it runs, so ask.',
+      'The school’s employee directory lists a Middle and Upper School Band Director, an Orchestra Director, a Lower School Music Teacher and a Digital Music Teacher. The music branch page does not name them. The 2026–27 curriculum guide gives the entry rules. Honors Jazz Band, Honors Choir and uKnight Worship require an audition. Wind Ensemble and Orchestra need departmental approval and instrument proficiency, and Chamber Ensemble needs departmental approval. A separate Choir, without the Honors label, is open to grades 9–12. The music pages do not mention a music theory course. AP Music Theory is on the Upper School curriculum guide’s AP roster, but it has no course description. The school does not say whether it runs, so ask.',
     ladderTitle: 'The honors ladder — how far it goes',
     ladder: [
       {
@@ -276,7 +276,7 @@ export const charlotteChristian: ArtsProgram = {
       },
       {
         label: 'Get selected beyond campus',
-        text: 'students take part in: NCAIS Honor Band and Honor Chorus · state-level honors ensembles · the Winthrop and UNC Charlotte Invitationals · the Carowinds Festival · the Carnegie Hall Honors Performance Series. The Carnegie Hall series is a truly selective national placement, and the standout line on the music page.',
+        text: 'students take part in: NCAIS Honor Band and Honor Chorus · state-level honors ensembles · the Winthrop and UNC Charlotte Invitationals · the Carowinds Festival · the Carnegie Hall Honors Performance Series. The Carnegie Hall series is a truly selective national placement, and it stands out most of all of these.',
       },
       {
         label: 'Be honored for it',
@@ -368,7 +368,7 @@ export const charlotteChristian: ArtsProgram = {
         text: 'students can graduate "with distinction" in Fine Arts through the Academic Conservatory Program. Three honor societies back it up: Thespian, National Art, and Tri-M.',
       },
       {
-        label: 'Digital Arts is genuinely resourced',
+        label: 'Digital Arts is well resourced',
         text: 'nine electives on Logic Pro X, Ableton, Premiere Pro, Photoshop and Lightroom — industry tools rather than classroom apps — in a dedicated Digital Media Studio.',
       },
       {

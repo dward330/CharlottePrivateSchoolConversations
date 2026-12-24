@@ -426,7 +426,7 @@ export const charlotteCatholic: CollegeSupportProgram = {
       { year: '2025', detail: 'Army ROTC scholarship at Cornell University' },
     ],
     meritNote:
-      'The profiles publish Finalist and Commended counts, and for 2026 the number of Scholarship winners, but no Semifinalist line. Two classes are shown, each as published — two years are not a trend.',
+      'The school shares its Finalist and Commended counts, and for 2026 the number of Scholarship winners, but not its Semifinalists. Only two classes are shown here, and two years are not a trend.',
     depthTitle: 'Where the course path runs past the standard sequence',
     depth: [
       { label: 'Mathematics', text: 'Honors Calculus, AP Calculus AB, AP Calculus BC and AP Statistics sit above Honors Pre-Calculus — four post-Pre-Calc options.' },
@@ -436,11 +436,11 @@ export const charlotteCatholic: CollegeSupportProgram = {
       { label: 'World languages', text: 'French, German, Latin and Spanish each run to an AP course; Spanish continues to AP Spanish VI, a sixth-level course.' },
       { label: 'Classical pathway', text: 'The St. Augustine Scholars Program began with a 9th-grade class in 2025-26 and now runs 10th-grade courses. It adds a four-year classical track: philosophy, logic, Latin, primary texts and Socratic seminars.' },
     ],
-    trustTitle: 'How the grade is engineered to be read',
+    trustTitle: 'How to read the grades',
     trust: [
       { label: 'Weighted only', text: 'One additional quality point for AP, Honors and Dual Enrollment classes. Only the weighted GPA appears on the transcript — there is no unweighted figure to compare against.' },
       { label: 'No class rank', text: 'Charlotte Catholic does not rank its students. It publishes a 10-decile GPA chart instead, so a college can place a student without a rank.' },
-      { label: 'Load norms stated', text: '"Most demanding" is defined by the school as 2 AP courses in junior year plus 4 in senior year — the reader is told the ceiling rather than left to guess it.' },
+      { label: 'Load norms stated', text: 'The school defines its most demanding course load as 2 AP courses in junior year plus 4 in senior year. So a college reader knows what the top load looks like here.' },
       { label: 'AP entry is competitive', text: 'Students apply for each AP course; placement weighs prior coursework and grades, PSAT results and teacher feedback. AP is not open enrollment here.' },
       { label: 'Honors is rationed early', text: 'A maximum of 1 honors class in 9th grade and 5 in 10th — so an underclass transcript is capped by policy, not by ambition.' },
       { label: 'Transfer credit excluded', text: 'Transcripts reflect only classes completed at Charlotte Catholic; transfer transcripts are not added to the CCHS record.' },
@@ -448,7 +448,7 @@ export const charlotteCatholic: CollegeSupportProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'No AP Scholar tier counts are published. Instead, the profile gives results by exam (94% scoring 3+ across 1,184 exams in 2026). That tells you more. But it means no Scholar/Scholar with Distinction ledger can be shown for this school.',
+        text: 'The school does not publish how many students earned AP Scholar or Scholar with Distinction awards. Instead, it gives results by exam (94% scoring 3+ across 1,184 exams in 2026), which tells you more.',
       },
       {
         kind: 'verify',
@@ -465,7 +465,7 @@ export const charlotteCatholic: CollegeSupportProgram = {
     headline:
       'A director and five counselors for 336 seniors — about 56 seniors each.',
     subhead:
-      'The caseload is computed from the profile’s own two figures, not published as a ratio by the school.',
+      'We worked out the caseload from two figures in the school’s profile, since the school does not publish a ratio.',
     stats: [
       { value: '~56', label: 'seniors per counselor (336 seniors ÷ 6 counselors)' },
       { value: '336', label: 'seniors in the Class of 2027' },
@@ -509,9 +509,9 @@ export const charlotteCatholic: CollegeSupportProgram = {
         intensity: 'Intensive',
         items: [
           'AP courses become available for the first time; students apply per course.',
-          'Two AP courses in junior year is the school-stated "most demanding" benchmark.',
+          'Two AP courses in junior year is the first part of the school’s most demanding course load.',
           'AP exams are mandatory in each AP course taken.',
-          'College admissions representatives visit campus — NC State lists CCHS as a named recruiting venue.',
+          'College admissions representatives visit campus, and NC State names CCHS as one of its stops.',
         ],
       },
       {
@@ -539,7 +539,7 @@ export const charlotteCatholic: CollegeSupportProgram = {
       'The counseling office shares more about junior and senior year in Prezi presentations on its site, so this list is probably not everything it does.',
     reachTitle: 'Reach and tools',
     reach: [
-      'NC State University lists Charlotte Catholic as a named admissions-visit venue.',
+      'NC State University names Charlotte Catholic as a stop for its admissions visits.',
       'Graduates of the Classes of 2024–2026 enrolled at 168 different colleges and universities.',
       'Of those going on from the Class of 2026, 32% stayed in North Carolina. Of the same group, 76% enrolled at public universities and 24% at private ones.',
       'One US Naval Academy and one US Military Academy appointment in 2026, after three Naval Academy appointments in 2025.',
@@ -605,7 +605,7 @@ export const charlotteCatholic: CollegeSupportProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'No per-institution enrollment counts are published, so no college on this list can be marked as enrolling more than one graduate.',
+        text: 'The school does not publish how many graduates enrolled at each college, so this list cannot show which ones took more than one.',
       },
       {
         kind: 'verify',
@@ -647,11 +647,11 @@ export const charlotteCatholic: CollegeSupportProgram = {
         items: [
           'Athletic recruiting reach is real and unusual: 79 state championships since 2000, 10 Wells Fargo Cups, and 1000+ alumni who went on to play at NCAA, NAIA or junior-college level.',
           'CCHS is one of only four parochial (church-run) schools in the NCHSAA, the sports association for public schools. So its athletes are measured against the state’s biggest programs, not a private-school bracket.',
-          'The school profile does the interpretive work for an admissions reader: decile chart, stated load norms, explicit no-rank policy and a defined "most demanding" benchmark.',
+          'The school profile helps an admissions reader understand a transcript. It gives a decile chart, typical course loads, a no-rank policy and a definition of its most demanding load.',
           'The school’s size as a diocesan school shows up in outcomes. There were Naval Academy appointments in back-to-back classes (three in 2025, one in 2026 alongside a West Point appointment). Graduates have also enrolled at three of the five federal service academies.',
           'A 650-seat Fine Arts Center dedicated in 2022, a Charlotte Symphony partnership, and a band that performs quadrennially in Dublin give arts applicants a portfolio venue.',
         ],
-        note: 'No published Naviance/SCOIR-style scattergram exists, so a family cannot see admit rates by GPA band for this school.',
+        note: 'The school does not publish a Naviance/SCOIR-style scattergram, so a family cannot see admit rates by GPA band.',
       },
     ],
     flags: [
@@ -678,7 +678,7 @@ export const charlotteCatholic: CollegeSupportProgram = {
           { label: 'SAT total', values: ['—', '1070', '—', '1320', '—', '—'] },
           { label: 'ACT composite', values: ['—', '20', '—', '27', '—', '—'] },
         ],
-        note: 'The school publishes a mid-50% RANGE, not percentiles and not an average. The two ends of a mid-50% range are by definition the 25th and 75th percentiles, so those two columns are real. The 10th, 50th, 90th and mean are not published. They are shown as em-dashes rather than estimated. No section-level (EBRW / Math) split is published. With 336 seniors, 290 SAT takers and 322 ACT takers, most of the class took both tests.',
+        note: 'The school publishes a mid-50% range, not percentiles or an average. The two ends of a mid-50% range are by definition the 25th and 75th percentiles, so those two columns are filled in. The school does not publish the 10th, 50th, 90th or mean, so those show a dash instead of an estimate. It does not publish a section-level (EBRW / Math) split either. With 336 seniors, 290 SAT takers and 322 ACT takers, most of the class took both tests.',
       },
     ],
     gpaTitle: 'Weighted GPA distribution',
@@ -691,7 +691,7 @@ export const charlotteCatholic: CollegeSupportProgram = {
       { label: 'Bottom fifth', gpa: '2.22–3.34', detail: '9th and 10th deciles' },
     ],
     gpaNote:
-      'CCHS publishes DECILES, not quintiles; each row above pairs two adjacent published deciles, and the underlying bands are given in the detail line so nothing is hidden by the pairing. The published deciles are 1st 4.38–4.59, 2nd 4.23–4.37, 3rd 4.09–4.22, 4th 3.98–4.08, 5th 3.83–3.97, 6th 3.70–3.82, 7th 3.54–3.69, 8th 3.35–3.53, 9th 3.16–3.34, 10th 2.22–3.15. Every figure is weighted, with one quality point added for AP, Honors and Dual Enrollment.',
+      'CCHS publishes its GPA chart in deciles (tenths of the class), not quintiles. Each row above pairs two neighboring deciles, and the detail line gives both bands. The published deciles are 1st 4.38–4.59, 2nd 4.23–4.37, 3rd 4.09–4.22, 4th 3.98–4.08, 5th 3.83–3.97, 6th 3.70–3.82, 7th 3.54–3.69, 8th 3.35–3.53, 9th 3.16–3.34, 10th 2.22–3.15. Every figure is weighted, with one quality point added for AP, Honors and Dual Enrollment.',
     supportTitle: 'Academic support',
     support: [
       { label: 'Academic Skills', text: 'A one-semester course (508 for grades 9–10, 509 for 11–12) in planning, organizing and focus skills and in speaking up for yourself. It is for Academic Achievement students — the step before Guided Academic Support.' },
@@ -701,7 +701,7 @@ export const charlotteCatholic: CollegeSupportProgram = {
       { label: 'Study Hall', text: 'Timetabled (100), so a supported schedule need not sacrifice an elective slot.' },
     ],
     middle: [
-      { label: 'The middle band is published', text: 'The 5th and 6th deciles run 3.83–3.97 and 3.70–3.82 — a family can locate a median student, which a school publishing only averages would hide.' },
+      { label: 'You can see the middle of the class', text: 'The 5th and 6th deciles run 3.83–3.97 and 3.70–3.82 — so a family can see where a student in the middle of the class stands.' },
       { label: 'You can see the full range', text: 'The school shares the full 10th decile, which runs 2.22–3.15.' },
       { label: '98% continue immediately', text: 'In the Class of 2026, 98% planned to go straight on to post-secondary education. Of those, 2% were headed to two-year institutions.' },
       { label: 'Public-university weighted', text: 'Of those going on in 2026, 76% enrolled at public universities and 24% at private ones — an outcome pattern closer to a strong public high school than to an independent day school.' },
@@ -709,7 +709,7 @@ export const charlotteCatholic: CollegeSupportProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'No mean or median SAT/ACT is published, so this school cannot be placed on an averages-based comparison with schools that publish one. The mid-50% range is what exists.',
+        text: 'The school does not publish a mean or median SAT/ACT score, so you cannot compare it with other schools by average. It shares the mid-50% range instead.',
       },
     ],
     sources: [
@@ -719,13 +719,13 @@ export const charlotteCatholic: CollegeSupportProgram = {
   },
 
   verdict: {
-    headline: 'A large, transparent, athletically dominant Catholic high school.',
+    headline: 'A large, athletically dominant Catholic high school that is open about its numbers.',
     subhead:
       'The profile answers the questions a family actually asks.',
     points: [
-      { label: 'The school shares a lot of detail', text: 'A **10-decile GPA chart including the bottom decile**, stated load norms, an explicit no-rank policy and exam-level AP performance.' },
+      { label: 'The school shares a lot of detail', text: 'Families get a **10-decile GPA chart including the bottom decile**, typical course loads, a clear no-rank policy and AP results for each exam.' },
       { label: 'The AP rate covers every AP student', text: '**94% of scores at 3+** across **1,184 exams** in 2026 covers every AP student, because **the exam is mandatory in every AP course**.' },
-      { label: 'Read the college list as enrollments', text: '**199 institutions** across the Classes of 2023–2026 is where graduates actually enrolled, a smaller measure than an acceptance list by construction. CCHS looks stronger, not weaker, once that is understood.' },
+      { label: 'Read the college list as enrollments', text: '**199 institutions** across the Classes of 2023–2026 is where graduates actually enrolled, which is naturally a shorter list than every acceptance. CCHS looks stronger, not weaker, once you know that.' },
       { label: 'Athletics is the standout', text: '**79 state championships** since 2000 and **10 Wells Fargo Cups**, won inside the **NCHSAA** against public schools rather than in a private-school bracket.' },
       { label: 'Tuition turns on parish participation', text: '**$15,041** for a participating Catholic family against **$21,562** at the community rate — a ~30% difference driven by parish involvement rather than financial need, and the single biggest cost variable here.' },
       { label: 'A few figures you will not find published', text: 'No per-school aid figures (MACS publishes diocese-wide only), **no Form 990** (the diocese is exempt as a religious organization), and no published tuition history.' },

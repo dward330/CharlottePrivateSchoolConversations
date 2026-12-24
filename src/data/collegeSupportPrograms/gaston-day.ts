@@ -452,7 +452,7 @@ export const gastonDay: CollegeSupportProgram = {
         text: 'A **Capstone Project of at least 40 hours** is required of every senior — internship, research or service — beginning in the second semester of junior year and reported on throughout.',
       },
     ],
-    trustTitle: 'How the grade is engineered to be read',
+    trustTitle: 'How to read the grades',
     trust: [
       {
         label: 'Weighted, on a stated scale',
@@ -474,7 +474,7 @@ export const gastonDay: CollegeSupportProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'The profile publishes no AP score table by subject, no count of AP exams taken, and no National Merit record. So the 3+ rate is one school-wide figure per year, not a breakdown.',
+        text: 'The profile does not include AP scores by subject, a count of AP exams taken or a National Merit record. So the 3+ rate is one school-wide figure per year, not a breakdown.',
       },
       {
         kind: 'verify',
@@ -572,7 +572,7 @@ export const gastonDay: CollegeSupportProgram = {
       },
       {
         kind: 'gap',
-        text: 'The school publishes no counselor tenure, credentials or prior admissions-side experience, no count of college representatives hosted per year, and no named essay-workshop or bootcamp program.',
+        text: 'The school does not publish its counselors’ tenure, credentials or earlier admissions experience. It also does not publish how many college representatives it hosts per year, or name an essay-workshop or bootcamp program.',
       },
     ],
     sources: [
@@ -592,7 +592,7 @@ export const gastonDay: CollegeSupportProgram = {
       { value: '$3.76M', label: 'college merit scholarships, Class of 2025 (21 students)' },
       { value: '~100%', label: 'of classes historically entering four-year colleges' },
     ],
-    bucketsTitle: 'How the list scores against the selectivity tiers',
+    bucketsTitle: 'How the list lines up with the selectivity tiers',
     buckets: [
       { tier: 'Ivy League', count: '2 / 8', note: '— Yale and Dartmouth' },
       { tier: '“Ivy Plus”', count: '6 / 17', note: '— adds Stanford, Duke, Johns Hopkins, Georgetown' },
@@ -658,7 +658,7 @@ export const gastonDay: CollegeSupportProgram = {
         items: [
           '**Accreditation and memberships that a reader recognizes** — Cognia/SACS CASI, NCAIS, SAIS, NAIS, plus NACAC and ACCIS on the counseling side.',
           '**A profile built for admissions readers** — quintiles, stated AP limits and published transcript timing all make a GDS record easy to read. The September 2025 edition also shows grades by department. That is a quieter kind of advantage.',
-          '**International students and a Global Classroom Initiative** — partnerships with schools overseas for grades 10–12 and a documented homestay program. They give the applicant pool a genuinely international character.',
+          '**International students and a Global Classroom Initiative** — partnerships with schools overseas for grades 10–12 and a homestay program. They give the applicant pool an international character.',
           '**A five-county draw** — Gaston, Lincoln, Cleveland, Mecklenburg and York counties, so the school is regionally rather than locally known.',
         ],
         note:
@@ -696,7 +696,7 @@ export const gastonDay: CollegeSupportProgram = {
           { label: 'SAT total — 2022', values: ['—', '1110', '—', '1310', '—', '—'] },
           { label: 'SAT total — 2021', values: ['—', '1120', '—', '1390', '—', '—'] },
         ],
-        note: 'The school publishes only the middle 50%, so the 10th, 50th and 90th columns are shown as “—” rather than interpolated. Five years are given because the class is small enough that any single year swings hard — 2023 (1060–1290) and 2021 (1120–1390) bracket a 100-point range at the top end.',
+        note: 'The school publishes only the middle 50%, so “—” appears in the 10th, 50th and 90th columns. Five years are given because the class is small enough that any single year swings hard — 2023 (1060–1290) and 2021 (1120–1390) bracket a 100-point range at the top end.',
       },
       {
         title: 'ACT composite ranges',
@@ -721,20 +721,20 @@ export const gastonDay: CollegeSupportProgram = {
       { label: '5th Quintile', gpa: '2.5 - 3.05' },
     ],
     gpaNote:
-      'Published as ranges rather than quintile means, and the ranges are reproduced exactly as printed. Because Honors adds +0.50 and AP +1.0, a top-quintile GPA above 4.0 reflects course weighting as much as raw grades. Note the school states grades 10–12 must hold a cumulative 2.0 in core courses, so the bottom of the fifth quintile sits well clear of the academic-standing floor.',
+      'The school gives a range for each fifth of the class rather than an average, and we show the ranges exactly as printed. Because Honors adds +0.50 and AP +1.0, a top-quintile GPA above 4.0 reflects course weighting as much as raw grades. Students in grades 10–12 must hold a cumulative 2.0 in core courses, so the bottom of the fifth quintile is well above that minimum.',
     supportTitle: 'If a student learns differently',
     support: [
       { label: 'Learning Academy', text: 'A **Coordinate Program** for students with diagnosed learning disabilities, running alongside the standard curriculum.' },
       { label: 'Intervention', text: '**Early Reading and Math Intervention** in the Lower School, so support is not only a secondary-school offering.' },
       { label: 'Therapies on site', text: '**Speech and Language Therapy** and **Occupational Therapy** are provided at school.' },
       { label: 'Coaching', text: '**Academic Coaching** and tutoring, plus a paid on-site summer tutoring program open to non-students at $30/half-hour.' },
-      { label: 'World language exception', text: 'International students for whom English is a second language are **not required** to take an additional world language — a documented accommodation within the graduation requirements.' },
+      { label: 'World language exception', text: 'Under the graduation requirements, international students for whom English is a second language are **not required** to take an additional world language.' },
     ],
     middleTitle: 'If a student is in the middle',
     middle: [
       { label: 'Everyone gets an advisor', text: 'Every Upper School student gets a faculty advisor matched to their interests and needs. The advisor **stays with them through graduation**. That steady support does not depend on being a top student.' },
-      { label: 'Everyone gets the counselor', text: 'With 35 seniors and two college-counseling staff, the office reaches the whole class rather than triaging to the strongest applicants.' },
-      { label: 'A six-course load, not a race', text: 'AP access is deliberately capped (1 in grade 10, 3 in grades 11 and 12), so the transcript ceiling is defined and a moderate load is normal rather than remedial.' },
+      { label: 'Everyone gets the counselor', text: 'With 35 seniors and two college-counseling staff, the office reaches the whole class, not only the strongest applicants.' },
+      { label: 'A six-course load, not a race', text: 'The school deliberately limits AP courses (1 in grade 10, 3 in grades 11 and 12). So there is a clear maximum, and a moderate load is normal.' },
       { label: 'Demanding non-AP courses', text: 'A broad Honors tier sits below the AP courses across most departments. Dual enrollment from grade 11 adds college credit without an AP exam.' },
       { label: 'A required spike for everyone', text: 'The 40-hour Capstone and the 25-hour annual service requirement mean every graduate has something concrete to write about, not only the students who sought it out.' },
     ],
@@ -760,11 +760,11 @@ export const gastonDay: CollegeSupportProgram = {
     subhead:
       'The things to keep in mind are size and detail, not quality. With a 35-senior class, every rate can swing a lot. The public athletics and club rosters also give less detail than the academic record.',
     points: [
-      { label: 'The AP trend is real and rising', text: 'The 3+ rate went 72% → 76% → 86% → 89% → **95%** across 2021–2025. And because **every AP student must sit the exam**, that rate covers all of them.' },
-      { label: 'Rank is replaced, not merely omitted', text: 'Gaston Day publishes a **five-band GPA quintile table** and **defined AP maxima** as substitutes. Its September 2025 profile also has a **grade distribution by department**; the November 2025 edition does not.' },
+      { label: 'AP results keep rising', text: 'The 3+ rate went 72% → 76% → 86% → 89% → **95%** across 2021–2025. And because **every AP student must sit the exam**, that rate covers all of them.' },
+      { label: 'The school offers stand-ins for class rank', text: 'Gaston Day publishes a **five-band GPA quintile table** and **defined AP maxima** as substitutes. Its September 2025 profile also has a **grade distribution by department**; the November 2025 edition does not.' },
       { label: 'Counseling starts in eighth grade', text: 'Course planning begins four years before applications, and two college-counseling staff for 35 seniors is an unusually small caseload.' },
       { label: 'The spike is institutional', text: '**TSA VEX Nationals in year one** and a **required 40-hour Capstone** make distinctiveness part of the program, rather than something left to each student.' },
-      { label: 'The acceptance breadth is genuine', text: '**231 institutions** including Yale, Stanford, Dartmouth, Duke, Johns Hopkins and Georgetown, plus 24 top-75 liberal arts colleges — wide range for classes of ~35.' },
+      { label: 'The acceptance list is broad', text: '**231 institutions** including Yale, Stanford, Dartmouth, Duke, Johns Hopkins and Georgetown, plus 24 top-75 liberal arts colleges — wide range for classes of ~35.' },
       { label: 'The money is disclosed', text: 'Four years of merit-scholarship totals are published — **$3.76M for 21 students in 2025**.' },
     ],
     checklist: [

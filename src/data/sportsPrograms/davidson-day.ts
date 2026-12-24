@@ -97,7 +97,7 @@ export const davidsonDay: SportsProgram = {
       },
     ],
     footnote:
-      'Davidson Day moved up from 1A to 2A to 3A as enrollment grew, reaching 3A for 2024–25. It fields no wrestling, softball, field hockey or boys lacrosse. MaxPreps lists some of these, but the school’s own teams page does not, so this page follows the school. Eight of the campus’s fifteen acres are given to fields and a wooded park. The park has waterfront access to the Lake Davidson Nature Preserve, which supports the rowing program. Football and baseball are fielded in partnership with SouthLake Christian Academy, per the 2026–27 School Profile. The school counts 35 teams. Its list splits middle-school volleyball and boys’ and girls’ basketball into 5th/6th and 7th/8th teams, shown here as one MS chip each. Its single ‘Varsity/JV Girls Basketball’ line is shown as two chips. It also counts 13 sports, but the list below names 14, and the school does not say which two it combines.',
+      'Davidson Day moved up from 1A to 2A to 3A as enrollment grew, reaching 3A for 2024–25. It fields no wrestling, softball, field hockey or boys lacrosse. MaxPreps lists some of these, but the school does not. Eight of the campus’s fifteen acres are given to fields and a wooded park. The park has waterfront access to the Lake Davidson Nature Preserve, which supports the rowing program. Football and baseball are fielded in partnership with SouthLake Christian Academy, per the 2026–27 School Profile. The school counts 35 teams. Its list splits middle-school volleyball and boys’ and girls’ basketball into 5th/6th and 7th/8th teams, shown here as one MS chip each. Its single ‘Varsity/JV Girls Basketball’ line is shown as two chips. It also counts 13 sports, but the list below names 14, and the school does not say which two it combines.',
     sources: [
       { label: 'davidsonday.org — Patriot Teams', url: 'https://www.davidsonday.org/athletics/patriot-teams' },
       { label: 'School Profile 2026–27 (athlete count, SouthLake partnership)', url: PROFILE },
@@ -193,7 +193,7 @@ export const davidsonDay: SportsProgram = {
           { result: 'STATE', record: '14–2' },
           { result: 'NONE', record: '3–11' },
         ],
-        note: 'Three-peat broken; collapsed to a first-round exit',
+        note: 'Three-peat ended with a first-round exit',
       },
       {
         program: 'Boys Soccer',
@@ -229,7 +229,7 @@ export const davidsonDay: SportsProgram = {
           { result: 'NONE' },
           { result: 'NONE', record: '0–6' },
         ],
-        note: 'Seven different head coaches in eight documented seasons',
+        note: 'Seven different head coaches in the eight seasons on record',
       },
       // Appended 2026-12-06 (plan consistency7, X1 · DD-W1) from the Cup point sources'
       // own evidence: the NCISAA archive (sport=19, 2025-2026, Division 2 girls
@@ -304,7 +304,7 @@ export const davidsonDay: SportsProgram = {
   /* --------------------------------------------------------- 1d pipeline -- */
   pipeline: {
     headline:
-      'Twenty-one documented commitments across 2024–26, thirteen of them Division I and five Power 4 — a high conversion rate for a 565-student school.',
+      'Twenty-one known college commitments across 2024–26, thirteen of them Division I and five Power 4 — a high conversion rate for a 565-student school.',
     subhead:
       'Basketball leads with seven commits. Five signed with North Carolina, Clemson, Dayton, Furman and Wofford, and one with Division II Charleston (WV). The seventh is a preferred walk-on (promised a roster spot, without athletic aid) at Duke. Soccer has six, from NC State and Villanova to three Division III programs. The Class of 2026 also sent two lacrosse players to Division II and two track athletes to Division III.',
     funnel: [
@@ -326,7 +326,7 @@ export const davidsonDay: SportsProgram = {
       },
     ],
     funnelNote:
-      'There may be more commitments than the ones shown here. The school published a seven-athlete signing list for the Class of 2025. Its 2025–26 Athletics Recap names all eight collegiate athletes in the Class of 2026. Every other row on this card is confirmed on the college’s own roster. The school published no list for the Class of 2024, so that class may still be understated. Collegiate athlete is the school’s term. This card counts collegiate athletes, with or without a scholarship. Nick Arnold joined Duke as a preferred walk-on. Division III programs such as Chicago, Roanoke, Sewanee, Emory and Berry award no athletic scholarships. The school states that more than 100 Davidson Day athletes have gone on to compete at 80 different colleges.',
+      'There may be more commitments than the ones shown here. The school published a seven-athlete signing list for the Class of 2025. Its 2025–26 Athletics Recap names all eight collegiate athletes in the Class of 2026. Every other row on this card is confirmed on the college’s own roster. The school published no list for the Class of 2024, so that class may still be understated. Collegiate athlete is the school’s term. This card counts collegiate athletes, with or without a scholarship. Nick Arnold joined Duke as a preferred walk-on. Division III programs such as Chicago, Roanoke, Sewanee, Emory and Berry award no athletic scholarships. The school says more than 100 Davidson Day athletes have gone on to compete at 80 different colleges.',
     sportBars: [
       { sport: 'Basketball', match: ['Boys Basketball'] },
       { sport: 'Soccer', match: ['Girls Soccer', 'Boys Soccer'] },
@@ -337,7 +337,7 @@ export const davidsonDay: SportsProgram = {
       { sport: 'Equestrian', match: ['Equestrian'] },
     ],
     realityCheck:
-      'The unusual thing about this pipeline is still the ratio: thirteen of twenty-one documented commitments are Division I. Basketball remains the biggest source, with seven college commitments in three classes. Soccer is close behind with six, including a Big East defender at Villanova and an ACC signee at NC State. The Class of 2026 added two lacrosse players bound for Division II and two track athletes bound for Division III. So athletes outside basketball now have examples of their own.',
+      'The unusual thing about this pipeline is still the ratio: thirteen of the twenty-one known commitments are Division I. Basketball remains the biggest source, with seven college commitments in three classes. Soccer is close behind with six, including a Big East defender at Villanova and an ACC signee at NC State. The Class of 2026 added two lacrosse players bound for Division II and two track athletes bound for Division III. So athletes outside basketball now have examples of their own.',
     rankedRecruits:
       'Three four-star basketball recruits in back-to-back classes: Cody Peck ’26 and Isaiah Denis ’25 by 247Sports, and Will Stevens ’26 by On3. Peck is ranked No. 82 nationally in 247Sports’ own ranking (No. 120 in its Composite) and No. 99 by ESPN. He transferred in from IMG Academy for his senior year and chose Dayton over Creighton, Tennessee and Miami. Denis was No. 56 in the On3 Industry ranking, and No. 1 in North Carolina in 247Sports’ own ranking, before signing with UNC. Stevens, a 6-foot-10 center, was No. 1 in NC per On3 and committed to Clemson over Vanderbilt and South Carolina.',
     roster: [
@@ -494,7 +494,7 @@ export const davidsonDay: SportsProgram = {
     headline:
       'A 319-win, two-time state champion took over boys basketball in 2025 — and won 23 games plus a victory over Oak Hill in year one.',
     subhead:
-      'Athletic Director: Chris Turner. Coaching stability is the sharpest dividing line at this school.',
+      'Athletic Director: Chris Turner. Some teams have kept the same coach for years, and others have changed coaches often.',
     featured: [
       {
         kicker: 'The pedigree hire · Boys Basketball, since 2025',
@@ -505,7 +505,7 @@ export const davidsonDay: SportsProgram = {
           { value: '9×', label: 'conference Coach of the Year' },
         ],
         detail:
-          'A genuinely significant hire. His record: two state titles, nine conference championships, eight Sweet 16 appearances and two North Carolina Basketball Coaches Association Coach of the Year awards. In year one at Davidson Day he went 23–11, reached the state semifinal and beat Oak Hill Academy. He also serves as the Upper School Strength Teacher, the only documented strength-training role on campus.',
+          'A genuinely significant hire. His record: two state titles, nine conference championships, eight Sweet 16 appearances and two North Carolina Basketball Coaches Association Coach of the Year awards. In year one at Davidson Day he went 23–11, reached the state semifinal and beat Oak Hill Academy. He also serves as the Upper School Strength Teacher, the only strength-training role the school lists.',
       },
       {
         kicker: 'The continuity anchor · Soccer, 2017–2025',
@@ -516,7 +516,7 @@ export const davidsonDay: SportsProgram = {
           { value: '63–15–1', label: 'boys record, 2021–22 to 2024–25' },
         ],
         detail:
-          'The longest verified head-coaching tenure at the school, and the clearest example of what continuity brings. He rebuilt boys soccer from 7–13 in 2019–20 to 17–4 and a No. 9 state ranking, winning two straight titles (2023, 2024). Girls soccer won three more under him (2023–2025). Both programs had a much harder year in 2025–26, the season after he left. Girls soccer went from 14–2 to 3–11.',
+          'The longest known head-coaching run at the school, and the clearest example of what continuity brings. He rebuilt boys soccer from 7–13 in 2019–20 to 17–4 and a No. 9 state ranking, winning two straight titles (2023, 2024). Girls soccer won three more under him (2023–2025). Both programs had a much harder year in 2025–26, the season after he left. Girls soccer went from 14–2 to 3–11.',
       },
     ],
     tenure: [
@@ -528,7 +528,7 @@ export const davidsonDay: SportsProgram = {
       { name: 'P. Letourneau', role: 'Soccer — succeeded Laatsch', width: 0.12, since: 'since 2025' },
     ],
     worthKnowing:
-      'head coaches are listed here for only three of the school’s sports: volleyball, soccer and basketball. The school does not publish a coaching directory, and its athletics website is offline. Volleyball’s Catherine Glass and soccer’s Brad Laatsch have had long tenures that produced titles. Basketball is the opposite, with at least seven boys head coaches since 2008 and seven girls head coaches in eight documented seasons. The 2024 title-winning coach, James Long, left for the college ranks a season later.',
+      'head coaches are listed here for only three of the school’s sports: volleyball, soccer and basketball. The school does not publish a coaching directory, and its athletics website is offline. Volleyball’s Catherine Glass and soccer’s Brad Laatsch have had long tenures that produced titles. Basketball is the opposite, with at least seven boys head coaches since 2008 and seven girls head coaches across the eight seasons with published records. The 2024 title-winning coach, James Long, left for the college ranks a season later.',
     sources: [
       { label: 'davidsonday.org — Athletics', url: ATHLETICS },
       {
