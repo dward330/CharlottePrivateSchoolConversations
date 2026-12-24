@@ -600,3 +600,34 @@ passes 3 and 4 reviewed plan and record edits only, so they had none.
 
 Fixed, not re-reviewed: none. Open: none.
 
+
+### Phase 2 built 2026-12-23
+
+The user approved the English (2026-12-23) and Phase 2 ran in the same window.
+
+- **Splice:** School at a Glance 1103 kept, 66 added, 0 dropped per locale. Nine translators, one
+  per locale in its own scratch folder; applied centrally by stamp after a figure and bidi-mark scan
+  (594 units).
+- **Fixed after the translators:** hi wrote the History title "Todd Ballaban becomes Head of
+  School" with a stray comma that read as the appositive title; removed. Every named staff member and
+  trustee is written as a function in every locale (no gendered title from a first name).
+- **Checks:** build green (`check:live`, `check:runtime` all nine, `check:dates`, `check:moneytext`);
+  `check_figures.py` and `check:sepdrift` clean in all nine; `check:digits` 594 units, 0 to review;
+  `check:fr`, `check:fa`, `check:hi`, `check:bidi`, `check:spans` pass; `i18n:leaks` shows only the
+  documented `117 acres` / `128 acres` keeps; `check_work_integrity.mjs` counts only the splice
+  growth (one violation per file, as every earlier splice).
+- **Browser:** real Chrome, headless, every card open: es, hi, fa, fr, te, it at 1280; fa, ar, bn, ht
+  at 390 — tiles `440`, `8:1`, `614`, `1971`, five cards, translated NOT STATED chips, no verify text,
+  0 overflow; `2025–26` draws in order in fa (2× zoom; LRI…PDI present).
+- **Known render issue, out of scope:** in fa and ar the title `#OnePrepStrong` draws as
+  `ONEPREPSTRONG#` (two titles: Finances and History). `keepLatinPunctuation()` has no rule for a
+  leading `#`, and `audit:rtlpunct` (full sweep, passing) does not look for one. Fixing it is a
+  render-code change; suggested as a follow-up.
+- **Design project:** the plan named only *Home*, but *School Page (K-8)* is captured from Charlotte
+  Prep's own page, which now holds the area, so both were re-captured at `876130aa` and verified byte
+  for byte (artifact version `1798069221-4ab6`): Home 19,764 bytes (Prep at 11 areas, 613 source
+  documents), School Page (K-8) 59,537 bytes. `design-sync.md` updated to twelve schools.
+- **Audits** (full sweeps by themselves, `newContent.ts` has no scope rule): `audit:daterender` and
+  `audit:rtlpunct` pass in every locale; `audit:moneyrender` reports one `$1,000` in Charlotte
+  Catholic's live Latest News preview (never translated, by design), already on `main`, out of scope.
+
