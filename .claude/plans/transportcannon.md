@@ -1,7 +1,7 @@
 ---
 name: transportcannon
 title: Add Cannon School to Transportation & Carpool, with a places-without-times layout for Bus Routes & Stops and outlined stop pills on every school's routes card
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-24
 branch: feat/transportcannon
@@ -497,3 +497,13 @@ Phase 1 built 2026-12-24 on `feat/transportcannon`. What differs from the steps 
 - #4 minor: the 3:15 rule was not in `data_dependents.json`. **Fixed**, both ways.
 - #5 minor: the design project's Cannon page predates the fixes. Re-captured after the last pass
   (Step 14).
+
+**Pass 3** (reviewed the pass-2 fixes, `02c1421d..97aed272`): 0 found. **Pass 4** skipped: nothing was
+fixed or changed after pass 3. Fixed, not re-reviewed: none. Open: none.
+
+After pass 3 the design project's Cannon page was re-captured at `97aed272` (artifact version
+`1798121086-a4c8`, verified byte for byte).
+
+Noted by pass 3, outside this plan's scope and not changed: Cannon's After School card says a late
+Middle School student is "billed" (`src/data/afterSchoolPrograms/cannon.ts:82`, and line 305), but the
+handbook it cites states no charge.
