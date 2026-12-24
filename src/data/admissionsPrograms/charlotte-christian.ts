@@ -161,7 +161,7 @@ export const charlotteChristian: AdmissionsProgram = {
       },
       {
         title: 'The deadlines are for priority, and admissions roll after them.',
-        text: 'Every date below is the 2027–28 cycle. These are CAIS priority dates; after them the school "maintains rolling admissions where grade level space permits."',
+        text: 'Every date below is the 2027–28 cycle. These are CAIS priority dates; after them the school keeps admitting on a rolling basis where a grade has space.',
       },
     ],
 
@@ -186,7 +186,7 @@ export const charlotteChristian: AdmissionsProgram = {
             tag: 'Fall 2026',
             tagKind: 'outline',
             detail:
-              '"By completing an online inquiry form, you will be added to myCCS." The portal is where your personalized admissions checklist lives, and every later item on this list is uploaded or tracked there.',
+              'Once you complete the online inquiry form, the school adds you to myCCS. The portal is where your personalized admissions checklist lives, and every later item on this list is uploaded or tracked there.',
           },
           {
             title: 'Attend A Closer Look',
@@ -200,35 +200,35 @@ export const charlotteChristian: AdmissionsProgram = {
             tag: 'by Jan 2',
             tagKind: 'accent',
             detail:
-              'Two weeks earlier than every other grade: "on or before **January 2, 2027** for JK/K." The fee is non-refundable and is charged per child.',
+              'JK/K applications are due on or before **January 2, 2027**, two weeks earlier than every other grade. The fee is non-refundable and is charged per child.',
           },
           {
             title: 'Upload the birth certificate',
             tag: 'by Jan 15',
             tagKind: 'outline',
             detail:
-              'Uploaded to myCCS. "For families with two households, please upload a copy of your custody agreements".',
+              'Upload it to myCCS. Families with two households should also upload a copy of their custody agreements.',
           },
           {
             title: 'Request the teacher recommendation',
             tag: 'by Jan 15',
             tagKind: 'outline',
             detail:
-              'The request window is bounded at **both** ends: "**After November 1**, please request the teacher recommendation from your child\'s current teacher through the checklist in myCCS. The recommendation should be completed before **January 15, 2027**." That completion date falls **after** the Jan 2 application deadline — not a misprint.',
+              'There is a set window for this request. **After November 1**, ask your child\'s current teacher for the recommendation through the checklist in myCCS. It should be completed before **January 15, 2027**. That date falls **after** the Jan 2 application deadline, and it is not a misprint.',
           },
           {
             title: 'CAIS testing — WPPSI-IV',
             tag: 'by Feb 1',
             tagKind: 'accent',
             detail:
-              '"Contact a CAIS psychologist to schedule WPPSI-IV Test (Wechsler Preschool and Primary Scale of Intelligence - Fourth Edition). Request that scores be sent to Charlotte Christian School." You book the psychologist directly from the provider list in the CAIS booklet. The school does not arrange it. You pay the fee to the psychologist, not to the school.',
+              'Contact a CAIS psychologist to schedule the WPPSI-IV Test (Wechsler Preschool and Primary Scale of Intelligence - Fourth Edition). Ask that scores be sent to Charlotte Christian School. You book the psychologist directly from the provider list in the CAIS booklet. The school does not arrange it. You pay the fee to the psychologist, not to the school.',
           },
           {
             title: 'The on-campus playdate',
             tag: 'scheduled for you',
             tagKind: 'outline',
             detail:
-              'Unique to the youngest bands, and **the school schedules it, not you**: "After an application has been received the admissions office will schedule a **45-minute on-campus playdate**. Families will meet with a member of the admissions team and/or lower school administration." Nothing to book — apply, and the office reaches out.',
+              'This step is only for the youngest bands, and **the school schedules it, not you**. After your application is received, the admissions office will schedule a **45-minute on-campus playdate**. Families meet with a member of the admissions team and/or lower school administration. Nothing to book — apply, and the office reaches out.',
           },
           {
             title: 'Decision → contract',
@@ -309,7 +309,7 @@ export const charlotteChristian: AdmissionsProgram = {
             tag: 'Fall 2026',
             tagKind: 'outline',
             detail:
-              '"By completing an online inquiry form, you will be added to myCCS." The portal is where your personalized admissions checklist lives, and every later item on this list is uploaded or tracked there.',
+              'Once you complete the online inquiry form, the school adds you to myCCS. The portal is where your personalized admissions checklist lives, and every later item on this list is uploaded or tracked there.',
           },
           {
             title: 'Attend A Closer Look',
@@ -323,14 +323,14 @@ export const charlotteChristian: AdmissionsProgram = {
             tag: 'by Jan 15',
             tagKind: 'accent',
             detail:
-              'The Grades 1–12 deadline: "**January 15, 2027** for Grade 1." Grade 1 shares this application date with every older grade even though it shares its **assessment** with JK/K — the two boundaries do not line up.',
+              'Grade 1 applications are due **January 15, 2027**, the Grades 1–12 deadline. Grade 1 shares this application date with every older grade even though it shares its **assessment** with JK/K — the two boundaries do not line up.',
           },
           {
             title: 'Upload the birth certificate',
             tag: 'by Feb 26',
             tagKind: 'outline',
             detail:
-              'Uploaded to myCCS. "For families with two households, please upload a copy of your custody agreements."',
+              'Upload it to myCCS. Families with two households should also upload a copy of their custody agreements.',
           },
           {
             title: 'Request the teacher recommendation',
@@ -431,42 +431,42 @@ export const charlotteChristian: AdmissionsProgram = {
             tag: 'Fall 2026',
             tagKind: 'outline',
             detail:
-              '"By completing an online inquiry form, you will be added to myCCS." The portal is where your personalized admissions checklist lives, and every later item on this list is uploaded or tracked there.',
+              'Once you complete the online inquiry form, the school adds you to myCCS. The portal is where your personalized admissions checklist lives, and every later item on this list is uploaded or tracked there.',
           },
           {
             title: 'Submit the application + $100 fee',
             tag: 'by Jan 15',
             tagKind: 'accent',
             detail:
-              'The Grades 1–12 deadline: "on or before **January 15, 2027**." Non-refundable, and charged per child rather than per family.',
+              'Applications for Grades 1–12 are due on or before **January 15, 2027**. The fee is non-refundable, and it is charged per child rather than per family.',
           },
           {
             title: 'Upload the birth certificate',
             tag: 'by Feb 26',
             tagKind: 'outline',
             detail:
-              'Uploaded to myCCS. "For families with two households, please upload a copy of your custody agreements."',
+              'Upload it to myCCS. Families with two households should also upload a copy of their custody agreements.',
           },
           {
             title: 'Teacher recommendation + full school records',
             tag: 'by Feb 26',
             tagKind: 'accent',
             detail:
-              'This is where the older bands get heavier than JK–Grade 1. Alongside the recommendation, the school asks for a complete record: "School record should include **current year and two prior years report cards, standardized tests, and other educational assessments**." All of it is requested through the myCCS checklist and all of it is due Feb 26.',
+              'This is where the older bands get heavier than JK–Grade 1. Alongside the recommendation, the school asks for a complete record: **current year and two prior years of report cards, standardized tests and other educational assessments**. All of it is requested through the myCCS checklist and all of it is due Feb 26.',
           },
           {
             title: 'CAIS testing — WISC-V',
             tag: 'by Feb 26',
             tagKind: 'accent',
             detail:
-              'The instrument changes here: "Schedule **WISC-V** (Wechsler Intelligence Scale for Children – Fifth Edition) with a Charlotte Area Independent School (CAIS) psychologist (see CAIS booklet for a list of providers). Request that scores be sent to Charlotte Christian School." The booklet\'s provider list is the starting point, and you book and pay the psychologist directly.',
+              'The test changes here. Schedule the **WISC-V** (Wechsler Intelligence Scale for Children – Fifth Edition) with a Charlotte Area Independent School (CAIS) psychologist. Ask that scores be sent to Charlotte Christian School. The booklet\'s provider list is the starting point, and you book and pay the psychologist directly.',
           },
           {
             title: 'The family interview',
             tag: 'once your file is complete',
             tagKind: 'outline',
             detail:
-              'The interview is not scheduled up front. The school says: "**Once an applicant\'s file materials are complete, a family interview will be scheduled.**" Student visit days are separate and are **by invitation**, not something a family requests. So the interview date depends on how early you finish your paperwork. That is the practical reason not to wait until Feb 26.',
+              'The interview is not scheduled up front. The school schedules it **once an applicant\'s file materials are complete**. Student visit days are separate and are **by invitation**, not something a family requests. So the interview date depends on how early you finish your paperwork. That is the practical reason not to wait until Feb 26.',
           },
           {
             title: 'Decision → contract',
@@ -547,7 +547,7 @@ export const charlotteChristian: AdmissionsProgram = {
             tag: 'Fall 2026',
             tagKind: 'outline',
             detail:
-              '"By completing an online inquiry form, you will be added to myCCS." The portal is where your personalized admissions checklist lives, and every later item on this list is uploaded or tracked there.',
+              'Once you complete the online inquiry form, the school adds you to myCCS. The portal is where your personalized admissions checklist lives, and every later item on this list is uploaded or tracked there.',
           },
           {
             title: 'Attend A Closer Look',
@@ -561,14 +561,14 @@ export const charlotteChristian: AdmissionsProgram = {
             tag: 'by Jan 15',
             tagKind: 'accent',
             detail:
-              'The Grades 1–12 deadline: "on or before **January 15, 2027**." Non-refundable, and charged per child.',
+              'Applications for Grades 1–12 are due on or before **January 15, 2027**. The fee is non-refundable, and it is charged per child.',
           },
           {
             title: 'The applicant questionnaire',
             tag: 'by Feb 26',
             tagKind: 'accent',
             detail:
-              'Unique to this band, and the one item that is not a form-fill: "This form should be printed and completed **in the student\'s handwriting**. The completed form may be uploaded in myCCS on the checklist." Print it, have your child write it out, scan it back. Nothing published describes it as a faith questionnaire.',
+              'Only this band has this step, and it is the one item that is not a form-fill. Print the form and have your child complete it **in the student\'s own handwriting**. Then you may scan it and upload it to the checklist in myCCS. The school does not describe it as a faith questionnaire.',
           },
           {
             title: 'Recommendations + full school records',
@@ -582,14 +582,14 @@ export const charlotteChristian: AdmissionsProgram = {
             tag: 'by Feb 26',
             tagKind: 'accent',
             detail:
-              'The break from the younger bands: no psychologist and no CAIS appointment. "Register for the Independent School Entrance Exam (ISEE) at www.iseetest.org or with ISEE (1-800-989-3721). Request that scores be sent to Charlotte Christian School." Charlotte Christian hosts its own testing day on **Jan 23, 2027**. Six other CAIS schools host dates between Dec 2026 and Feb 2027, and a family may test at one of those instead. Book early enough that scores reach the school by Feb 26.',
+              'The break from the younger bands: no psychologist and no CAIS appointment. Register for the Independent School Entrance Exam (ISEE) at www.iseetest.org or by phone at 1-800-989-3721. Ask that scores be sent to Charlotte Christian School. Charlotte Christian hosts its own testing day on **Jan 23, 2027**. Six other CAIS schools host dates between Dec 2026 and Feb 2027, and a family may test at one of those instead. Book early enough that scores reach the school by Feb 26.',
           },
           {
             title: 'The family interview',
             tag: 'once your file is complete',
             tagKind: 'outline',
             detail:
-              'As for Grades 2–4: "once an applicant\'s file materials are complete, a family interview will be scheduled," and **student visit days are by invitation** rather than on request. Finishing the paperwork early is what moves the interview earlier.',
+              'As for Grades 2–4, the school schedules a family interview once an applicant\'s file materials are complete. **Student visit days are by invitation** rather than on request. Finishing the paperwork early is what moves the interview earlier.',
           },
           {
             title: 'Decision → contract',

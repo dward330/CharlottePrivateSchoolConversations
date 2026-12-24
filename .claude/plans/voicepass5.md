@@ -1,7 +1,7 @@
 ---
 name: voicepass5
 title: Speak with the school, batch 5 of 5 — Clubs, Admissions, Courses, the smaller areas and footer lines
-status: not-implemented
+status: in-progress
 phases: 2
 created: 2026-12-24
 branch: feat/voicepass5
@@ -89,3 +89,26 @@ All 1,265 clear rewrites have shipped. Ask the user whether to do the 721 in `mi
 ## Open questions
 
 - Kept lines — **default:** none.
+
+## Implementation notes
+
+### Phase 1 (2026-12-24)
+
+- **Kept lines:** the user gave none, so all 289 went in. Four rows were added: X21 and X22 (two Charlotte Latin
+  Compare cells that still quoted "notification day"), and V21163 and V21620 from `mild.json`, which restate changed
+  lines. `mild.json` holds 719; three of its rows were re-keyed to the new passages.
+- **Own read:** every change was read old against new. Two were reworded: V13856 (Charlotte Catholic, "its
+  accreditation seal") and V115/V147 (Providence Day: the *tuition page* does not show the aid date; the rewrite had
+  said the website).
+- **Covenant Day's test names:** "Wechsler" and "WPPSI" now read the same in the guide, its labels and Compare.
+  "WISC V" stays as the school writes it. The file's comment says so.
+- **Charlotte Prep's courses:** no row under the three notes still quotes the school, apart from "Prep 5x30", a
+  program's name.
+- **Beyond the plan, `src/lib/labels.ts`:** four data labels had never matched their footer key, so they showed raw English
+  in every language, and V22578 would have shown nowhere: the staff-background lines at Providence Day and Davidson Day
+  (a "Method:" prefix from #206) and Charlotte Prep's two verdict cards. The match now covers them; no data label changed.
+- **Checks:** `tsc`, `vite build` and every English gate pass. `check:consistency --report` is identical to `main`.
+  `check:metrics` fails on standing advisories, as on `main`. `check:live` fails as expected until Phase 2.
+  `plain_review.mjs` fails only guard (d), plus (h), (r) and (p) rows that were each read and are harmless.
+- **Browser:** every change was found on its page (behind the Admissions bands and course tabs too) and in the Compare
+  tooltips; no overflow, no script error.

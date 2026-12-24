@@ -39,11 +39,11 @@ export const charlotteCatholic: ClubsProgram = {
   affinity: {
     headline: '61 clubs in six categories, every one with a named advisor and nearly all with a room.',
     subhead:
-      'The directory is unusually transparent. Every entry names a staff advisor, nearly all say where the club meets, and 34 of the 61 already publish a written purpose.',
+      'The school makes its clubs easy to look up. Every club has a named staff advisor, nearly all say where they meet, and 34 of the 61 already have a written purpose.',
     umbrella: {
       name: 'Campus Ministry',
       detail:
-        'The clubs directory sits under Campus Ministry, not student activities, and that shapes the mix. Education is the largest block, with 16 of the 61 clubs, then Sports with 13 and Service with 12. Several clubs have a faith focus. Campus Ministry’s team includes “student Peer Ministers who help coordinate opportunities for the school community to practice and explore their faith.”',
+        'The clubs directory sits under Campus Ministry, not student activities, and that shapes the mix. Education is the largest block, with 16 of the 61 clubs, then Sports with 13 and Service with 12. Several clubs have a faith focus. Campus Ministry’s team includes student Peer Ministers, who help plan ways for the school community to practice and explore their faith.',
     },
     groups: [
       // Rebuilt from the 2026–27 directory (plan consistency7, CCHS-W1). Spanish Club,
@@ -78,7 +78,7 @@ export const charlotteCatholic: ClubsProgram = {
       },
     ],
     leadership:
-      'The school profile says CCHS "encourages all students to participate in school-sponsored clubs". The directory publishes advisors and rooms but no application process, no membership caps and no meeting schedule. So the school does not say how selective any club is, if at all.',
+      'The school says it encourages every student to take part in its clubs. The directory gives advisors and rooms, but not how to apply, any membership caps or a meeting schedule. The school does not say whether any club is selective, so ask the club’s advisor.',
     flags: [
       {
         kind: 'count',
@@ -122,7 +122,7 @@ export const charlotteCatholic: ClubsProgram = {
         valueLabel: 'participation',
         name: 'Whole-cohort by construction',
         detail:
-          'The school profile reports 100% community-service participation. Because service is a graduation requirement rather than an opt-in program, that figure is structurally true — it is not a measure of enthusiasm.',
+          'The school reports 100% community-service participation. Service is a graduation requirement here rather than an opt-in program, so every student takes part.',
         source: { label: 'School Profile 2026-2027 (PDF)', url: PROFILE_2627 },
       },
       {

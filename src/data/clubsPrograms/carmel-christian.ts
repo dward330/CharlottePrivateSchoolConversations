@@ -48,7 +48,7 @@ export const carmelChristian: ClubsProgram = {
         valueLabel: 'required per grade level · high school',
         name: 'Service-hour requirement',
         detail:
-          '"A minimum of 20 hours are the required service hours per grade level." J-Term service hours can count toward the requirement (up to 20 per J-Term course), and Beta Club adds its own 10 hours per semester. No school-wide cumulative total is published.',
+          'Students must complete at least 20 service hours per grade level. J-Term service hours can count toward the requirement (up to 20 per J-Term course), and Beta Club adds its own 10 hours per semester. No school-wide cumulative total is published.',
         source: { label: 'Family Handbook (2021–22)', url: HANDBOOK },
       },
       {

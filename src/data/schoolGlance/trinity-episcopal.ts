@@ -174,7 +174,7 @@ export const trinityEpiscopal: SchoolGlanceProgram = {
         icon: 'refresh',
         title: 'Re-enrollment rate',
         status: 'notStated',
-        text: 'The school said in February 2026 that the share of students leaving “has been cut nearly in half over the past 3 years,” but gives no rate.',
+        text: 'The school said in February 2026 that the share of students leaving had been cut nearly in half over the past 3 years. It does not publish the rate.',
       },
       {
         icon: 'users',

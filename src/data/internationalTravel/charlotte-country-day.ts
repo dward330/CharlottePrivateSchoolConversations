@@ -622,7 +622,7 @@ export const charlotteCountryDay: InternationalTravelProgram = {
       'Nearly fifty years of global firsts, from a 1977 travel-aid fund to a 2027 program of ten trips and exchanges.',
     intro: {
       strong: 'Country Day dates its global program to a 1977 endowment and its first International Studies program to 1988,',
-      muted: 'and claims a run of North Carolina firsts since — each below as the school states it.',
+      muted: 'and counts a run of North Carolina firsts since then. Each one below comes from the school.',
     },
     events: [
       {

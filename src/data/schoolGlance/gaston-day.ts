@@ -360,7 +360,7 @@ export const gastonDay: SchoolGlanceProgram = {
         title: 'Raised for new academic spaces',
         href: PROGRESS.url,
         value: '10M',
-        text: 'As the school’s strategic plan site prints it.',
+        text: 'From the school’s strategic plan site.',
       },
     ],
     note: {

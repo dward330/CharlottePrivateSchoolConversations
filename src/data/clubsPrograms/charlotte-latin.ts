@@ -59,7 +59,7 @@ export const charlotteLatin: ClubsProgram = {
     umbrella: {
       name: 'Mosaic',
       detail:
-        'the umbrella club · "Under Mosaic we have Q&A and BSA"',
+        'the umbrella club · Q&A and BSA are part of it',
     },
     groups: [
       { name: 'Q&A', detail: 'sub-group of Mosaic — the school does not expand the initialism' },
@@ -76,7 +76,7 @@ export const charlotteLatin: ClubsProgram = {
     strips: [
       {
         title: 'Faculty & parents',
-        text: 'Vernette Rucker is Associate Director of Community and Belonging. In July 2026, the school’s former diversity page listed divisional DEI Committees for faculty and staff, Parent DEI Education Learning Sessions and a Parent Cookbook Club. It said the Cookbook Club "transforms the typical book club model into an immersive cultural experience… exploring diverse cultures one delicious recipe at a time." None of those three was an identity-based affinity group.',
+        text: 'Vernette Rucker is Associate Director of Community and Belonging. In July 2026, the school’s former diversity page listed divisional DEI Committees for faculty and staff, Parent DEI Education Learning Sessions and a Parent Cookbook Club. It described the Cookbook Club as a book club turned cultural experience, exploring diverse cultures one recipe at a time. None of those three was an identity-based affinity group.',
       },
     ],
     flags: [
@@ -97,14 +97,14 @@ export const charlotteLatin: ClubsProgram = {
     headline:
       'Service is deliberately not required — and the Class of 2023 still logged 3,396 hours by the end of junior year, with a recognition society and a national first behind them.',
     subhead:
-      'The school states plainly that it has no service-hours graduation requirement; what it has instead is a reflection-based recognition model running across all four Upper School years.',
+      'The school has no service-hours graduation requirement. Instead, it has a reflection-based recognition model running across all four Upper School years.',
     programs: [
       {
         value: '150',
         valueLabel: 'hours to be inducted · since 1997-98',
         name: 'Latin Service Society',
         detail:
-          'A recognition society, not a requirement. It "recognizes students who make significant contributions to the community through service" and uses a reflection-based model across all four Upper School years. Four-year students need 150 hours, with the total reduced in proportion for transfer students. Qualifying students are inducted at the end of senior year.',
+          'A recognition society, not a requirement. It recognizes students who make significant contributions to the community through service, and it uses a reflection-based model across all four Upper School years. Four-year students need 150 hours, with the total reduced in proportion for transfer students. Qualifying students are inducted at the end of senior year.',
         source: { label: 'Service · Family Handbook', url: SERVICE },
       },
       {
@@ -112,7 +112,7 @@ export const charlotteLatin: ClubsProgram = {
         valueLabel: 'Habitat houses funded & built',
         name: 'Habitat for Humanity',
         detail:
-          'Charlotte Latin is "the first private or independent school in the country with a senior class that funded and built a Habitat for Humanity House." The community has since funded and built four, and regularly assists with builds locally and in El Salvador.',
+          'Charlotte Latin says it is the first private or independent school in the country with a senior class that funded and built a Habitat for Humanity house. The community has since funded and built four, and regularly assists with builds locally and in El Salvador.',
         source: { label: 'Service', url: SERVICE },
       },
       {

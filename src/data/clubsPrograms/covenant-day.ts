@@ -32,7 +32,7 @@ export const covenantDay: ClubsProgram = {
         valueLabel: 'community sites · 4th grade',
         name: 'Goodness Gorillas',
         detail:
-          'The Lower School signature: "fourth grade students head out into the community to serve at nearly twenty different sites" — a whole-grade deployment rather than an opt-in club.',
+          'The Lower School signature: fourth graders head out into the community to serve at nearly twenty different sites. The whole grade goes, rather than an opt-in club.',
         source: { label: 'Service', url: SERVICE },
       },
       {
@@ -40,7 +40,7 @@ export const covenantDay: ClubsProgram = {
         valueLabel: 'a year · all of Middle School',
         name: 'Doulos Day',
         detail:
-          'Twice a year the whole middle school serves "at various local nonprofits," then reflects together afterwards — doulos being the Greek for servant.',
+          'Twice a year the whole middle school serves at various local nonprofits, then reflects together afterwards. Doulos is the Greek word for servant.',
         source: { label: 'Service', url: SERVICE },
       },
       {
@@ -48,7 +48,7 @@ export const covenantDay: ClubsProgram = {
         valueLabel: 'teens to be housed · Pine Ridge',
         name: 'ContainIt',
         detail:
-          'High school students "use their different talents to transform used shipping containers" into housing for the Pine Ridge Reservation in South Dakota. The goal is housing for more than 30 teens. The project runs over several years and uses design and skilled-trades work. Restore525 is the Restoration & Sustainability department’s companion program, and it is also a course that earns credit.',
+          'High school students use their different talents to turn used shipping containers into housing for the Pine Ridge Reservation in South Dakota. The goal is housing for more than 30 teens. The project runs over several years and uses design and skilled-trades work. Restore525 is the Restoration & Sustainability department’s companion program, and it is also a course that earns credit.',
         source: { label: 'Service', url: SERVICE },
       },
     ],
@@ -89,13 +89,13 @@ export const covenantDay: ClubsProgram = {
         name: 'International Thespian Society',
         division: 'High School',
         recognizes: 'Theatre participation and achievement',
-        feedsFrom: 'School-confirmed — named on the theater page, atop the Blumey-winning program',
+        feedsFrom: 'Sits atop the Blumey-winning theater program',
       },
       {
         name: 'Tri-M Music Honor Society',
         division: 'Secondary',
         recognizes: 'Music achievement plus service',
-        feedsFrom: 'School-confirmed — named on the music page, atop the nine-ensemble program',
+        feedsFrom: 'Sits atop the nine-ensemble music program',
       },
       {
         name: 'Beta Club',

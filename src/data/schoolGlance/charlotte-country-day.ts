@@ -86,7 +86,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
         icon: 'users',
         title: 'Students enrolled',
         value: '1,745',
-        text: '“Students enrolled for 2026-27 school year,” in junior kindergarten through grade 12.',
+        text: 'Students enrolled in junior kindergarten through grade 12 for the 2026-27 school year.',
       },
       {
         icon: 'users',
@@ -104,7 +104,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
         icon: 'chart',
         title: 'Students per faculty member',
         value: '8:1',
-        text: 'The school’s “Average student/faculty ratio.” It does not say which staff count as faculty, so this is not the same as class size.',
+        text: 'The school’s average number of students for each faculty member. It does not say which staff count as faculty, so this is not the same as class size.',
       },
       {
         icon: 'chart',
@@ -122,7 +122,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
         icon: 'pin',
         title: 'Where families live',
         value: '50',
-        text: '“Mecklenburg County ZIP codes represented, with families also coming from Union, Cabarrus, Iredell, Stanly, Gaston, and York counties.”',
+        text: 'Mecklenburg County ZIP codes where students live. Families also come from Union, Cabarrus, Iredell, Stanly, Gaston and York counties.',
       },
       {
         icon: 'pin',
@@ -154,7 +154,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
         icon: 'globe',
         title: 'Alumni network',
         value: '8,027',
-        text: '“Total number of alumni network worldwide.”',
+        text: 'The school’s count of its alumni network worldwide.',
       },
     ],
     sources: [ABOUT, CAMPUSES, PROFILE, DEIB],
@@ -172,13 +172,13 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
         icon: 'users',
         title: 'Faculty and staff',
         value: '350',
-        text: '“full-time faculty and staff.” The school does not give a separate count of teachers for the whole school.',
+        text: 'Full-time faculty and staff. The school does not give a separate count of teachers for the whole school.',
       },
       {
         icon: 'users',
         title: 'Upper School staff',
         value: '83',
-        text: '“Administrative and teaching staff” in grades 9–12, from the school’s 2026–27 profile.',
+        text: 'Administrators and teachers in grades 9–12, from the school’s 2026–27 profile.',
       },
       {
         icon: 'cap',
@@ -240,7 +240,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
           {
             chip: { word: 'member' },
             title: 'National and state associations',
-            text: 'The school lists these among its “selected memberships.” Two are groups of independent schools: the National Association of Independent Schools and the North Carolina Association of Independent Schools. The others are the Council for Advancement and Support of Education (CASE), the College Board and the International Baccalaureate Diploma Program.',
+            text: 'These are some of the school’s memberships. Two are groups of independent schools: the National Association of Independent Schools and the North Carolina Association of Independent Schools. The others are the Council for Advancement and Support of Education (CASE), the College Board and the International Baccalaureate Diploma Program.',
             muted: 'Membership is not accreditation.',
           },
           {
@@ -299,7 +299,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
         icon: 'heart',
         title: 'Annual fund, 2025–26',
         value: '$3.1 million',
-        text: 'Raised “for the Country Day Fund in 2025-26, our top fundraising priority.” An annual fund collects gifts each year toward the school’s day-to-day costs.',
+        text: 'Raised for the Country Day Fund in 2025-26. The school calls this fund its top fundraising priority. An annual fund collects gifts each year toward the school’s day-to-day costs.',
       },
       {
         icon: 'bars',
@@ -311,7 +311,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
         icon: 'doc',
         title: 'What tuition covers',
         value: '80–85%',
-        text: 'The school says “tuition covers only 80–85% of the cost per student each year.”',
+        text: 'The school says tuition covers only 80–85% of the cost per student each year.',
       },
       {
         icon: 'heart',
@@ -323,7 +323,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
         icon: 'bank',
         title: 'Endowment and scholarship funds',
         value: '78',
-        text: 'The school has 78 “restricted and unrestricted endowment and scholarship funds.” A restricted fund can be spent only on the purpose its donor chose.',
+        text: 'The school has 78 endowment and scholarship funds, some restricted and some unrestricted. A restricted fund can be spent only on the purpose its donor chose.',
       },
     ],
     sources: [ABOUT, SUPPORT, ENDOWMENT, TAX],
@@ -350,7 +350,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
           {
             chip: { year: '1951' },
             title: 'A financial aid commitment',
-            text: 'The school announces plans “to offer financial aid to at least 20 percent of its students.”',
+            text: 'The school announces plans to offer financial aid to at least 20 percent of its students.',
           },
           {
             chip: { year: '1951' },
@@ -365,7 +365,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
           {
             chip: { year: '1962' },
             title: 'The first graduating class',
-            text: 'Country Day graduates its first seniors, “a class of just 15 students.”',
+            text: 'Country Day graduates its first seniors, a class of just 15 students.',
           },
           {
             chip: { year: '1968' },

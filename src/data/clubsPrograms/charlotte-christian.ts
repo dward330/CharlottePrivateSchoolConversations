@@ -53,7 +53,7 @@ export const charlotteChristian: ClubsProgram = {
     umbrella: {
       name: 'Diversity & Belonging',
       detail:
-        'directed by Jozi Walker, Director of Diversity, Belonging and Global Awareness · addresses "Biblical diversity and belonging from a developmental lens in each of our divisions"',
+        'directed by Jozi Walker, Director of Diversity, Belonging and Global Awareness · the school says the office addresses Biblical diversity and belonging from a developmental lens in each division',
     },
     groups: [
       {
@@ -79,7 +79,7 @@ export const charlotteChristian: ClubsProgram = {
       },
       {
         title: 'Middle School',
-        text: 'Students learn about other cultures in class, in heritage months and on field trips. Grade 6 visits Sudan Interior Missions. Grade 7 visits what the school calls “the Butterfly Memorial dedicated to the Holocaust Museum.” Grade 8 has activities on the Civil Rights Movement.',
+        text: 'Students learn about other cultures in class, in heritage months and on field trips. Grade 6 visits Sudan Interior Missions. Grade 7 visits the Butterfly Memorial, which the school describes as dedicated to the Holocaust Museum. Grade 8 has activities on the Civil Rights Movement.',
       },
       {
         title: 'Parents',
@@ -124,7 +124,7 @@ export const charlotteChristian: ClubsProgram = {
         valueLabel: 'where service hours begin',
         name: 'Knights Serve hours',
         detail:
-          '"Beginning in sixth grade, students are encouraged to earn service hours each year" — framed as learning "the joy of selflessly serving others in the name of Jesus Christ."',
+          'The school encourages students to earn service hours each year, beginning in sixth grade. It describes this as learning the joy of selflessly serving others in the name of Jesus Christ.',
         source: { label: 'Spiritual Life', url: SPIRITUAL_LIFE },
       },
       {

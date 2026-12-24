@@ -56,14 +56,14 @@ export const davidsonDay: ClubsProgram = {
     headline:
       'A 100-hour immersive practicum behind every diploma distinction, and a partnership with Davidson College’s Deliberative Citizenship Initiative.',
     subhead:
-      'A small school that publishes little overall — but its civic programming is specific, externally validated and genuinely unusual.',
+      'This small school publishes only a little overall. But its civic programs are specific, recognized outside the school and genuinely unusual.',
     programs: [
       {
         value: '100',
         valueLabel: 'minimum hours · per diploma distinction',
         name: 'Diploma Distinctions Practicum',
         detail:
-          'Every Diploma Distinction requires an immersive practicum (a hands-on learning experience) of at least 100 hours. It can be one of these: an internship · civic engagement · nonprofit leadership · medical shadowing · a pre-college program. Each distinction also requires Ethics Labs every quarter and a capstone at the Davidson Day Scholars Research Conference. Students apply at the end of sophomore year. Outside the distinctions, the school’s 2026–27 profile states that “Service is encouraged, but not required.”',
+          'Every Diploma Distinction requires an immersive practicum (a hands-on learning experience) of at least 100 hours. It can be one of these: an internship · civic engagement · nonprofit leadership · medical shadowing · a pre-college program. Each distinction also requires Ethics Labs every quarter and a capstone at the Davidson Day Scholars Research Conference. Students apply at the end of sophomore year. Outside the distinctions, the school encourages service but does not require it (2026–27 profile).',
         source: { label: 'Diploma Distinctions', url: DIPLOMA_DISTINCTIONS },
       },
       {
@@ -79,7 +79,7 @@ export const davidsonDay: ClubsProgram = {
         valueLabel: 'of Middle School students',
         name: 'Middle School Service Learning',
         detail:
-          '"Every Middle School student takes part in our hands-on service-learning program, partnering with local organizations," and every student participates in dedicated Service Days across the year.',
+          'Every Middle School student takes part in the school’s hands-on service-learning program with local organizations. Every student also joins dedicated Service Days across the year.',
         source: { label: 'Middle School', url: MIDDLE_SCHOOL },
       },
     ],

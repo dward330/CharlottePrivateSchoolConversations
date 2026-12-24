@@ -95,7 +95,7 @@ const VISIT_DETAIL =
   'Book a **campus tour** through the school’s website. Or come to the **Open House on Saturday, January 9, 2027**, from 10:00 a.m. to 12:00 p.m. The school says the program runs **a full two hours**, which can be hard for small children. Children who apply are **invited to campus later** for their own visit, planned for their age. The school holds open houses twice a year, and only the January date is posted.'
 
 const CHECKLIST_DETAIL =
-  'After the Admission Office gets your application, a **custom checklist** for your child appears in the **Application Portal**. The school says it "may include" a **Student Questionnaire** and an evaluation. It may also list school records, teacher recommendations, a Visit Day, a Dean Meeting or a writing sample.'
+  'After the Admission Office gets your application, a **custom checklist** for your child appears in the **Application Portal**. It may include a **Student Questionnaire** and an evaluation. It may also list school records, teacher recommendations, a Visit Day, a Dean Meeting or a writing sample.'
 
 const EVALUATION_DETAIL =
   'Your checklist may include a **Readiness Evaluation** or an **Entrance Evaluation**. Entrance testing results count in the decision. The school does not name the test, say which grades take which, or publish a testing fee.'

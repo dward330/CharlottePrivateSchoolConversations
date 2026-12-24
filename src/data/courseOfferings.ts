@@ -5931,7 +5931,7 @@ const DAVIDSON_DAY: CourseOfferings = {
               title: 'Study Skills',
               tag: 'Gr 5–8',
               description:
-                'Every Middle School student takes a study-skills course each year — "four years of building the tools for success."',
+                'Every Middle School student takes a study-skills course each year. The school describes it as four years of building the tools for success.',
             },
             {
               title: 'Upper School course access',
@@ -8600,19 +8600,19 @@ const TRINITY_EPISCOPAL: CourseOfferings = {
               title: 'Mathematics — Math in Focus 2020',
               tag: 'K–Gr 5',
               description:
-                'The school "develops mathematicians in Kindergarten through Grade 5 using the Math in Focus 2020 curriculum, which is the U.S. edition of the highly-effective Singapore Math approach."',
+                'Kindergarten through Grade 5 math uses the Math in Focus 2020 curriculum, the U.S. edition of the Singapore Math approach.',
             },
             {
               title: 'Science — Amplify Science',
               tag: 'K–Gr 5',
               description:
-                'The Lower School "utilizes the Amplify Science units of study as its core curriculum" for science.',
+                'The Lower School uses the Amplify Science units of study as its core curriculum for science.',
             },
             {
               title: 'Social Studies — Storypaths',
               tag: 'K–Gr 5',
               description:
-                'Students learn civics, economics, geography and history through problem-based units. "Many of these units, especially in the lower grades, are known as Storypaths," in which students take on roles as characters in a story.',
+                'Students learn civics, economics, geography and history through problem-based units. Many of these units, especially in the lower grades, are known as Storypaths, in which students take on roles as characters in a story.',
             },
             {
               title: 'Literacy',
@@ -8655,7 +8655,7 @@ const TRINITY_EPISCOPAL: CourseOfferings = {
                 // B (plan consistency3, TRI-S2): this tile says all students take general
                 // music, and The Arts card says 5th graders choose chorus or band. Whether
                 // 5th graders keep general music is asked on the Arts visit checklist.
-                '"All students take general music, which emphasizes creativity, music appreciation, musical literacy, and performance preparation." Each Lower School grade puts on a play or musical performance.',
+                'All students take general music, which emphasizes creativity, music appreciation, musical literacy and performance preparation. Each Lower School grade puts on a play or musical performance.',
             },
             {
               title: 'Faith Studies',
@@ -8704,7 +8704,7 @@ const TRINITY_EPISCOPAL: CourseOfferings = {
               title: 'Math 6',
               tag: 'Gr 6',
               description:
-                'The 6th-grade course, in a department whose instruction is "grounded in a problem-based core curriculum rooted in content and practice standards."',
+                'The 6th-grade course. Middle School math uses a problem-based core curriculum rooted in content and practice standards.',
             },
             {
               title: 'Pre-Algebra',
@@ -8715,7 +8715,7 @@ const TRINITY_EPISCOPAL: CourseOfferings = {
               title: 'Advanced Pre-Algebra',
               tag: 'Gr 7',
               description:
-                'The accelerated 7th-grade course, with students placed in grade-level and accelerated courses "based on specific performance criteria" that the school does not publish.',
+                'The accelerated 7th-grade course. The school places students in grade-level and accelerated courses based on specific performance criteria, which it does not publish.',
             },
             {
               title: 'Foundations in Algebra',
@@ -8753,13 +8753,13 @@ const TRINITY_EPISCOPAL: CourseOfferings = {
               title: 'Spanish I',
               tag: 'High school course',
               description:
-                '"Students will graduate from Trinity having completed Spanish I, a high school level course, and will be ready for Spanish II should they choose to continue studying the language."',
+                'Students graduate from Trinity having completed Spanish I, a high school level course. The school says they will be ready for Spanish II if they choose to continue.',
             },
             {
               title: 'Latin I',
               tag: 'High school course',
               description:
-                '"Middle School students choose between Latin and Spanish, completing Level 1, a high school course, by the end of their 8th Grade year."',
+                'Middle School students choose between Latin and Spanish, completing Level 1, a high school course, by the end of their 8th Grade year.',
             },
           ],
         },
@@ -8770,13 +8770,13 @@ const TRINITY_EPISCOPAL: CourseOfferings = {
               title: 'Geography, Civics, and Global Issues',
               tag: 'Gr 6',
               description:
-                'The 6th-grade year, in which students "use geographic tools to understand the world and its complex systems."',
+                'The 6th-grade year, in which students use geographic tools to understand the world and its complex systems.',
             },
             {
               title: 'Modern World History',
               tag: 'Gr 7',
               description:
-                'The 7th-grade year: "a thematic examination of 20th Century world events," taught through primary sources and current events.',
+                'The 7th-grade year: a look at 20th Century world events by theme, taught through primary sources and current events.',
             },
             {
               title: 'Modern United States History',
@@ -8793,13 +8793,13 @@ const TRINITY_EPISCOPAL: CourseOfferings = {
               title: 'English / Language Arts',
               tag: 'Gr 6–8',
               description:
-                'Reading and writing units across the three Middle School years. Students choose their own reading, and in writing they "focus on narrative, informational, and argumentative writing." No per-grade course names are given.',
+                'Reading and writing units across the three Middle School years. Students choose their own reading, and in writing they focus on narrative, informational and argumentative pieces. No per-grade course names are given.',
             },
             {
               title: 'Science',
               tag: 'Gr 6–8',
               description:
-                'An integrated, hands-on science program across grades 6-8, with no per-grade course names published. The tilapia in the school\'s aquaponics system "have provided hands-on lessons for 7th and 8th Grade science units."',
+                'An integrated, hands-on science program across grades 6-8, with no per-grade course names published. The tilapia in the school\'s aquaponics system have provided hands-on lessons for 7th and 8th Grade science units.',
             },
           ],
         },
@@ -8849,7 +8849,7 @@ const TRINITY_EPISCOPAL: CourseOfferings = {
               title: 'Social Issues Seminar',
               tag: 'Gr 8',
               description:
-                'Students pick a social issue, study it, plan how to advocate for it, and then "implement that plan during an advocacy trip to Washington, D.C., in May." It is tied to the 8th-grade service-learning project.',
+                'Students pick a social issue, study it, plan how to advocate for it, and then carry out that plan during an advocacy trip to Washington, D.C., in May. It is tied to the 8th-grade service-learning project.',
             },
             {
               title: 'Healthful Living',
@@ -8866,7 +8866,7 @@ const TRINITY_EPISCOPAL: CourseOfferings = {
               title: 'Choice Electives',
               tag: 'Gr 7–8',
               description:
-                '"Beginning in 7th Grade," students choose electives that run "on alternating days for the entire academic year." Options include Advanced Band, Advanced Choir, Studio Art, Mock Trial and Speech & Debate, Sports Activism, and Intro to Digital Media Literacy.',
+                'Beginning in 7th Grade, students choose electives that run on alternating days for the entire academic year. Options include Advanced Band, Advanced Choir, Studio Art, Mock Trial and Speech & Debate, Sports Activism, and Intro to Digital Media Literacy.',
             },
             {
               title: 'Art',
@@ -8878,7 +8878,7 @@ const TRINITY_EPISCOPAL: CourseOfferings = {
               title: 'PE',
               tag: 'Gr 6–8',
               description:
-                'Classes "teach lifelong exercise and fitness habits while developing skills for athletics."',
+                'Classes teach lifelong exercise and fitness habits while developing skills for athletics.',
             },
           ],
         },
@@ -8889,13 +8889,13 @@ const TRINITY_EPISCOPAL: CourseOfferings = {
               title: 'Music Ensembles — Choir or Band',
               tag: 'Gr 6',
               description:
-                '"Sixth-grade students choose from one of two ensembles: Choir or Band." "Ensembles may perform at chapels, commencement and various venues outside of school."',
+                'Sixth-grade students choose one of two ensembles: Choir or Band. Ensembles may perform at chapels, commencement and various venues outside of school.',
             },
             {
               title: 'Advanced Band / Advanced Choir',
               tag: 'Gr 7–8',
               description:
-                '"Seventh and 8th grade students who choose to continue in an ensemble can choose Advanced Band or Advanced Choir." Both are also on the 7th–8th elective list.',
+                'Seventh and 8th grade students who continue in an ensemble can choose Advanced Band or Advanced Choir. Both are also on the 7th–8th elective list.',
             },
           ],
         },
@@ -8906,13 +8906,13 @@ const TRINITY_EPISCOPAL: CourseOfferings = {
               title: 'Koinonia',
               tag: 'Gr 6–8',
               description:
-                'Middle School advisory groups, where students build "deeper relationships with peers and teachers."',
+                'Middle School advisory groups, where students build deeper relationships with peers and teachers.',
             },
             {
               title: 'Chapel',
               tag: 'Gr 6–8',
               description:
-                'Worship three times a week: "Greet the Week on Mondays, a division-level chapel on Wednesdays, and a community chapel every Friday morning where the entire school gathers together."',
+                'Worship three times a week: Greet the Week on Mondays, a Middle School chapel on Wednesdays, and a community chapel every Friday morning for the entire school.',
             },
           ],
         },
@@ -8925,7 +8925,7 @@ const TRINITY_EPISCOPAL: CourseOfferings = {
    PreK–8, three divisions. The school publishes NO course catalog, program of
    studies or curriculum guide, so — on the Trinity Episcopal precedent — each
    division lists the subjects, named programs, specials and electives the
-   school itself names, in its own words, under an honest notPublished line.
+   school itself names, under an honest notPublished line.
    Redesigned at review (user, 2026-10-19; Claude Design "Charlotte Prep Course
    Offerings"): this replaced a single prose card that also covered the school
    model, a daily schedule, testing and a curriculum-review timeline — none of
@@ -8948,7 +8948,7 @@ const CHARLOTTE_PREP: CourseOfferings = {
         'charlotteprep.org — Montessori Early School; Montessori Three-Year Cycle guide (2025); Fall 2025 Admissions Packet',
       sourceUrl: PREP_ES,
       notPublished:
-        'The Early School teaches by the Montessori method in mixed-age classrooms rather than in separate courses. The rows below are the stages, milestones and specials the school names, with its own words in quotation marks.',
+        'The Early School teaches by the Montessori method in mixed-age classrooms rather than in separate courses. The rows below are the stages, milestones and specials the school names.',
       departments: [
         {
           name: 'Montessori Stages',
@@ -8957,19 +8957,19 @@ const CHARLOTTE_PREP: CourseOfferings = {
               title: 'Younger children',
               tag: 'Ages 2–3',
               description:
-                'Younger children "focus on gaining independence, large motor control, and early language and communication skills."',
+                'Younger children focus on gaining independence, large motor control, and early language and communication skills.',
             },
             {
               title: 'Primary students',
               tag: 'Ages 3–4',
               description:
-                'Students "build concentration, coordination, organization, and independence through repeated, sequential practical life activities in preparation for future academic work."',
+                'Students build concentration, coordination, organization and independence. They do this through repeated, step-by-step practical life activities that prepare them for later academic work.',
             },
             {
               title: 'Older students',
               tag: 'Ages 5–6',
               description:
-                'Older students "begin to make connections between concrete and abstract concepts through the use of specialized didactic materials and meaningful learning experiences."',
+                'Older students begin to connect concrete and abstract ideas, using specialized teaching materials and meaningful learning experiences.',
             },
           ],
         },
@@ -8980,19 +8980,19 @@ const CHARLOTTE_PREP: CourseOfferings = {
               title: 'First Year',
               tag: 'Age 3',
               description:
-                'Beginning phonemic awareness, and "developing the concepts of grading and 1:1 correspondence, and working on numeral recognition 0-10."',
+                'Beginning phonemic awareness, the concepts of grading and 1:1 correspondence, and recognizing the numerals 0-10.',
             },
             {
               title: 'Second Year',
               tag: 'Age 4',
               description:
-                '"Connecting phonetic sounds to their alphabet symbols" and "connecting the numerals and quantities for numbers 0-20 and beyond."',
+                'Connecting phonetic sounds to their alphabet symbols, and connecting numerals and quantities for the numbers 0-20 and beyond.',
             },
             {
               title: 'Third Year',
               tag: 'Age 5',
               description:
-                'Writing with the movable alphabet and pencil, "beginning to blend sounds to decode (read) words," and "extending mathematical concepts, such as the decimal system and operations."',
+                'Writing with the movable alphabet and pencil, beginning to blend sounds to decode (read) words, and extending math concepts such as the decimal system and operations.',
             },
           ],
         },
@@ -9036,7 +9036,7 @@ const CHARLOTTE_PREP: CourseOfferings = {
       source: 'charlotteprep.org — Lower School; The Prep Fund',
       sourceUrl: PREP_LS,
       notPublished:
-        'Charlotte Prep publishes subjects and named programs for the Lower School, not individually described courses. The rows below are those, with the school’s own words in quotation marks.',
+        'Charlotte Prep publishes subjects and named programs for the Lower School, not individually described courses. The rows below are those subjects and programs.',
       departments: [
         {
           name: 'Core Subjects',
@@ -9045,19 +9045,19 @@ const CHARLOTTE_PREP: CourseOfferings = {
               title: 'Reading & Writing',
               tag: 'K–2',
               description:
-                'Daily instruction in reading, writing, speaking and listening skills, "including decoding knowledge, word attack strategies, fluency, literal and inferential comprehension skills, and essential skills in the writing process."',
+                'Daily instruction in reading, writing, speaking and listening. It includes decoding, word attack strategies, fluency, literal and inferential comprehension, and essential skills in the writing process.',
             },
             {
               title: 'Reading & Writing',
               tag: 'Gr 3–4',
               description:
-                'Students "support cross-discipline learning, develop interpretive and analytic comprehension skills, and establish their voices as writers."',
+                'Students connect their learning across subjects, build skills in interpreting and analyzing what they read, and find their voices as writers.',
             },
             {
               title: 'Mathematics',
               tag: 'K–4',
               description:
-                'Math "grounded in a global philosophy," where "a balanced approach is used to build and apply computational, conceptual, and problem-solving knowledge."',
+                'Math that the school describes as grounded in a global philosophy, with a balanced approach to building and using computation, concepts and problem-solving.',
             },
           ],
         },
@@ -9067,7 +9067,7 @@ const CHARLOTTE_PREP: CourseOfferings = {
             {
               title: 'Collaborative Classroom',
               tag: 'K–3',
-              description: 'A reading curriculum "based on the science of reading", launched with Prep Fund support.',
+              description: 'A reading curriculum based on the science of reading, launched with Prep Fund support.',
             },
             {
               title: 'SIPPS',
@@ -9107,7 +9107,7 @@ const CHARLOTTE_PREP: CourseOfferings = {
       source: 'charlotteprep.org — Middle School; Leadership; Fall 2025 Admissions Packet; "Testing at Charlotte Prep" (April 2026)',
       sourceUrl: PREP_MS,
       notPublished:
-        'Charlotte Prep publishes no course catalog or program of studies. These are the subjects, programs and electives the school itself names, with its own words in quotation marks.',
+        'Charlotte Prep does not publish a course catalog or program of studies. These are the subjects, programs and electives the school names.',
       departments: [
         {
           name: 'Core Subjects',
@@ -9115,7 +9115,7 @@ const CHARLOTTE_PREP: CourseOfferings = {
             {
               title: 'Mathematics',
               tag: 'Gr 5–8',
-              description: '"Our standard math curriculum is a full year ahead of learning at most other schools."',
+              description: 'The school says its standard math curriculum is a full year ahead of learning at most other schools.',
             },
             {
               title: 'Algebra or Geometry',
@@ -9127,18 +9127,18 @@ const CHARLOTTE_PREP: CourseOfferings = {
               title: 'Spanish',
               tag: 'Gr 5–8 · core',
               description:
-                'A core class on the Somos curriculum, developing "the confidence and skills they will need to succeed in high school Spanish"; 8th graders sit the National Spanish Exam.',
+                'A core class on the Somos curriculum that builds the confidence and skills students will need to succeed in high school Spanish; 8th graders sit the National Spanish Exam.',
             },
             {
               title: 'Reading & Writing',
               tag: 'Gr 5–8',
-              description: '"Reading and writing are emphasized throughout the curriculum."',
+              description: 'Reading and writing are emphasized throughout the curriculum.',
             },
             {
               title: 'Technology & STEM',
               tag: 'Gr 5–8',
               description:
-                'Students "become creative and responsible users of emerging technologies, leveraging tools like coding and robotics."',
+                'Students learn to use new technology creatively and responsibly, with tools like coding and robotics.',
             },
           ],
         },
@@ -9149,7 +9149,7 @@ const CHARLOTTE_PREP: CourseOfferings = {
               title: 'Leadership Class',
               tag: 'Gr 5–8',
               description:
-                'Students learn to present themselves, with "interview skills such as shaking hands properly, appropriate dress, eye contact, and asking thoughtful questions."',
+                'Students learn to present themselves, with interview skills such as shaking hands properly, dressing appropriately, making eye contact and asking thoughtful questions.',
             },
             {
               title: 'Persuasive Speech Project',
@@ -9159,7 +9159,7 @@ const CHARLOTTE_PREP: CourseOfferings = {
             {
               title: 'Ignite Talks',
               tag: 'Gr 8',
-              description: '"Prep 5x30" talks on a topic of the student’s choice — "five slides displayed for 30 seconds each."',
+              description: '"Prep 5x30" talks on a topic of the student’s choice — five slides, shown for 30 seconds each.',
             },
             {
               title: 'Capstone Project',
@@ -9179,7 +9179,7 @@ const CHARLOTTE_PREP: CourseOfferings = {
             {
               title: 'Drama and Art',
               tag: 'Gr 5–6',
-              description: 'Fifth and sixth graders "continue to take both Drama and Art."',
+              description: 'Fifth and sixth graders continue to take both Drama and Art.',
             },
             {
               title: 'Drama or Art',
@@ -9189,7 +9189,7 @@ const CHARLOTTE_PREP: CourseOfferings = {
             {
               title: 'Physical Education',
               tag: 'Gr 5–8',
-              description: 'Middle School students have Physical Education "twice a week."',
+              description: 'Middle School students have Physical Education twice a week.',
             },
           ],
         },

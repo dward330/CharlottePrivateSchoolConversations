@@ -68,7 +68,7 @@ export const gastonDay: ClubsProgram = {
     ],
     footnoteTitle: 'The recognition ladder above the requirement',
     footnote:
-      'Beyond the 25-hour floor, the President’s Service Award recognizes Upper School students who have served 100 or more hours. The Middle School runs its own Spartan Strong Volunteer Service Award at 50+ hours a year. So there is a documented ladder at three levels: 25 required · 50 recognized in the Middle School · 100 recognized in the Upper School. The 40-hour NHS threshold sits alongside it.',
+      'Beyond the required 25 hours, the President’s Service Award recognizes Upper School students who have served 100 or more hours. The Middle School runs its own Spartan Strong Volunteer Service Award at 50+ hours a year. So service is recognized at three levels: 25 required · 50 recognized in the Middle School · 100 recognized in the Upper School. National Honor Society members have their own 40-hour minimum.',
     flags: [
       {
         kind: 'not-a-club',
@@ -92,7 +92,7 @@ export const gastonDay: ClubsProgram = {
     headline:
       'The National Honor Society, and an Honor Code whose violations the college office will report to colleges when asked.',
     subhead:
-      'The Honor Code disclosure is unusually explicit — the school states in its own profile that it reports violations, including suspension, dismissal or expulsion.',
+      'The school is open about this: it says it reports Honor Code violations, including suspension, dismissal or expulsion.',
     societies: [
       {
         name: 'National Honor Society',

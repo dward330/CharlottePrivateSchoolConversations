@@ -91,14 +91,14 @@ export const charlottePrep: AdmissionsProgram = {
             tag: 'by Feb 1',
             tagKind: 'accent',
             detail:
-              '**Montessori K and Kindergarten applicants take the WPPSI-IV** through the **CAIS consortium**, booked with **one psychologist only**. "External testing is not required before Montessori Kindergarten," so **Pre-Primary, Primary and TK applicants sit no test**. CAIS also requires an **interview with each child**, typically **November–February**.',
+              '**Montessori K and Kindergarten applicants take the WPPSI-IV** through the **CAIS consortium**, booked with **one psychologist only**. No outside testing is required before Montessori Kindergarten, so **Pre-Primary, Primary and TK applicants sit no test**. CAIS also requires an **interview with each child**, typically **November–February**.',
           },
           {
             title: 'Meet and Greet, or Kindergarten Play Day',
             tag: 'Winter',
             tagKind: 'outline',
             detail:
-              'Montessori applicants come for a **Meet and Greet** of "about 20-30 minutes". Kindergarten applicants who apply by the Round 1 deadline are invited to a **Kindergarten Play Day**.',
+              'Montessori applicants come for a **Meet and Greet** of about 20-30 minutes. Kindergarten applicants who apply by the Round 1 deadline are invited to a **Kindergarten Play Day**.',
           },
           {
             title: 'Decision → contract',
@@ -196,7 +196,7 @@ export const charlottePrep: AdmissionsProgram = {
             tag: 'Winter',
             tagKind: 'outline',
             detail:
-              'Applicants "may be invited to an on-campus experience", "subject to the results of academic assessments". Out-of-town applicants visit virtually.',
+              'Applicants may be invited to an on-campus experience, depending on the results of their academic assessments. Out-of-town applicants visit virtually.',
           },
           {
             title: 'Decision → contract',
@@ -253,7 +253,7 @@ export const charlottePrep: AdmissionsProgram = {
 
     aid: {
       title: 'Running in parallel: the financial-aid clock',
-      text: 'Tuition assistance is offered for **Kindergarten through 8th grade**, through **Clarity**. It is based on "financial need, academic merit, and the student’s fit". The school’s aid page gives two deadlines: **January 2** in the main text and **January 15** in its FAQ. So **confirm the date with the Director of Enrollment** before relying on either. Pre-Primary, Primary and TK are not eligible for aid.',
+      text: 'Tuition assistance is offered for **Kindergarten through 8th grade**, through **Clarity**. It is based on financial need, academic merit and the student’s fit. The school’s aid page gives two deadlines: **January 2** in the main text and **January 15** in its FAQ. So **confirm the date with the Director of Enrollment** before relying on either. Pre-Primary, Primary and TK are not eligible for aid.',
       button: 'Financial Aid & Tuition',
     },
 

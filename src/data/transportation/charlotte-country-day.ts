@@ -298,7 +298,7 @@ export const charlotteCountryDay: TransportationProgram = {
       {
         chip: { word: 'PASS' },
         title: 'Who can ride the late bus to Cornwell',
-        text: 'Only students with an annual neighborhood pass. “Seasonal passes are NOT sold for this bus.”',
+        text: 'Only students with an annual neighborhood pass. Seasonal passes are not sold for this bus.',
       },
       {
         chip: { word: 'EXTENDED DAY' },
@@ -319,7 +319,7 @@ export const charlotteCountryDay: TransportationProgram = {
       {
         chip: { when: 'May' },
         title: 'Registration opens',
-        text: 'Online, for the next school year. The school asks families to register early, because routes “fill quickly.”',
+        text: 'Online, for the next school year. The school asks families to register early, because routes fill quickly.',
       },
       {
         chip: { when: 'June 5' },

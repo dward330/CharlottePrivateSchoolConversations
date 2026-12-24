@@ -49,9 +49,9 @@ const TRI_M_NEWS =
 export const providenceDay: ClubsProgram = {
   affinity: {
     headline:
-      'Nine Upper School affinity groups, each with a documented founding year. There are also Middle and Lower School groups, faculty and alumni networks, three parent groups and a Parents’ Association committee. All of them sit under a staffed DEI office.',
+      'Nine Upper School affinity groups, each with a founding year. There are also Middle and Lower School groups, faculty and alumni networks, three parent groups and a Parents’ Association committee. All of them sit under a staffed DEI office.',
     subhead:
-      'An unusually deep affinity structure, built out from 1995 onward and named on the school’s earlier DEI pages. The live site no longer lists it, and the 2025–26 club list names a slightly different nine.',
+      'An unusually deep set of affinity groups, built out from 1995 onward. The names here come from the school’s earlier DEI pages. They are no longer on its website, and the 2025–26 club list has a slightly different nine.',
     umbrella: {
       name: 'Office of Equity, Inclusion & Belonging (EIB)',
       detail:

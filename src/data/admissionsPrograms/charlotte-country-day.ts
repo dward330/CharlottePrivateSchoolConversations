@@ -130,7 +130,7 @@ export const charlotteCountryDay: AdmissionsProgram = {
             tag: 'by Jan 2',
             tagKind: 'accent',
             detail:
-              'Two weeks earlier than every other grade. "A $100 fee is required as part of your child\'s application."',
+              'Two weeks earlier than every other grade. The application includes a required $100 fee.',
           },
           {
             title: 'Teacher recommendation(s)',
@@ -151,7 +151,7 @@ export const charlotteCountryDay: AdmissionsProgram = {
             tag: 'by Feb 1',
             tagKind: 'outline',
             detail:
-              'Step 4 of the shared process — "each applicant meets with a grade-appropriate member of our faculty."',
+              'Step 4 of the shared process. Every applicant meets with a faculty member who fits their grade level.',
           },
           {
             title: 'Decision → contract + deposit',
@@ -265,7 +265,7 @@ export const charlotteCountryDay: AdmissionsProgram = {
             tag: 'by Jan 15',
             tagKind: 'accent',
             detail:
-              'The Grades 1–12 deadline. "A $100 fee is required as part of your child\'s application."',
+              'The Grades 1–12 deadline. The application includes a required $100 fee.',
           },
           {
             title: 'CAIS screening',
@@ -279,14 +279,14 @@ export const charlotteCountryDay: AdmissionsProgram = {
             tag: 'by Feb 26',
             tagKind: 'outline',
             detail:
-              'Step 4 of the shared process — "each applicant meets with a grade-appropriate member of our faculty."',
+              'Step 4 of the shared process. Every applicant meets with a faculty member who fits their grade level.',
           },
           {
             title: 'Provide supporting materials',
             tag: 'by Feb 26',
             tagKind: 'outline',
             detail:
-              'Teacher recommendations and academic records, as itemized by your portal checklist "based on your child\'s grade level". Unlike JK/K there is no separately published recommendation deadline — the portal is the list.',
+              'Teacher recommendations and academic records. Your portal checklist shows what is needed for your child\'s grade level. Unlike JK/K, the school gives no separate deadline for recommendations, so go by the portal.',
           },
           {
             title: 'Decision → contract + deposit',
@@ -391,21 +391,21 @@ export const charlotteCountryDay: AdmissionsProgram = {
             tag: 'by Jan 15',
             tagKind: 'accent',
             detail:
-              'The Grades 1–12 deadline. "A $100 fee is required as part of your child\'s application."',
+              'The Grades 1–12 deadline. The application includes a required $100 fee.',
           },
           {
             title: 'Sit the ISEE',
             tag: 'by Feb 26',
             tagKind: 'outline',
             detail:
-              'The break from the younger bands: no psychologist, no CAIS. The school hosts its own testing day — **Feb 6, 2027** — and you may instead sit any other ISEE date booked through the ISEE website. It "measures verbal and quantitative ability, mathematics skills, reading comprehension, and writing skills"; book early enough that scores arrive before the Feb 26 deadline.',
+              'The break from the younger bands: no psychologist, no CAIS. The school hosts its own testing day — **Feb 6, 2027** — and you may instead sit any other ISEE date booked through the ISEE website. The test covers verbal and quantitative ability, math skills, reading comprehension and writing skills. Book early enough that scores arrive before the Feb 26 deadline.',
           },
           {
             title: 'Meet with a faculty member',
             tag: 'by Feb 26',
             tagKind: 'outline',
             detail:
-              'Step 4 of the shared process — "each applicant meets with a grade-appropriate member of our faculty."',
+              'Step 4 of the shared process. Every applicant meets with a faculty member who fits their grade level.',
           },
           {
             title: 'Provide supporting materials',
@@ -429,7 +429,7 @@ export const charlotteCountryDay: AdmissionsProgram = {
           },
           {
             kicker: 'International applicants',
-            text: 'The TOEFL is an **addition to this band\'s process, not a replacement for it**: "international applicants are asked to take the TOEFL test to measure the ability to use and understand the English language," on top of the ISEE and the same deadlines. The Duolingo English Test is not mentioned. Visa, I-20 and SEVIS procedures — and whether the application fee differs — are **not published**; ask admissions directly before you start.',
+            text: 'The TOEFL is an **addition to this band\'s process, not a replacement for it**. The school asks international applicants to take it to show how well they use and understand English. The ISEE and the same deadlines still apply. The school does not mention the Duolingo English Test. Its visa, I-20 and SEVIS steps, and whether the application fee differs, are **not published**, so ask admissions before you start.',
           },
         ],
         checklistCallout: {
@@ -495,7 +495,7 @@ export const charlotteCountryDay: AdmissionsProgram = {
 
     aid: {
       title: 'Running in parallel: the financial-aid clock',
-      text: 'If you are applying as a new family, the Clarity application ($65 fee) is due **Jan 15**. The school also publishes a Nov 1 date, but that one is for families already enrolled, so it is not yours. Awards are **need-based only** (there are no merit scholarships). Both parents submit, whether or not they have custody. The school says "admission decisions are made separately from financial aid decisions," and any award arrives with the enrollment contract.',
+      text: 'If you are applying as a new family, the Clarity application ($65 fee) is due **Jan 15**. The school also publishes a Nov 1 date, but that one is for families already enrolled, so it is not yours. Awards are **need-based only** (there are no merit scholarships). Both parents submit, whether or not they have custody. The school makes admission decisions separately from financial aid decisions, and any award arrives with the enrollment contract.',
       button: 'Financial Aid & Tuition',
     },
 

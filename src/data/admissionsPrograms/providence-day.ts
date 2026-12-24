@@ -68,7 +68,7 @@ export const providenceDay: AdmissionsProgram = {
     ],
 
     spineNote:
-      'Same spine in every band — inquire → apply → materials → decision → contract. What changes is the testing and the calendar. Selection weighs "academic performance, school records, teacher recommendations, extracurricular activities, and social-emotional maturity."',
+      'Same spine in every band — inquire → apply → materials → decision → contract. What changes is the testing and the calendar. The school weighs grades and school records, teacher recommendations and activities outside class. It also looks at how mature a child is socially and emotionally.',
 
     bands: [
       {
@@ -108,7 +108,7 @@ export const providenceDay: AdmissionsProgram = {
             tag: 'by Feb 1',
             tagKind: 'outline',
             detail:
-              'The Wechsler preschool scale. Your child "must be at least 4 years old at the time of assessment administration."',
+              'The Wechsler preschool scale. Your child must be at least 4 years old when the test is given.',
           },
           {
             title: 'School Readiness Screening',
@@ -407,7 +407,7 @@ export const providenceDay: AdmissionsProgram = {
       // VERIFY (dev note, 2026-12-03): the rebuilt tuition page prints no aid
       // deadline. Last published: Sep 2026 page, Jan 22, 2027 (new families) and
       // Nov 13, 2026 (current); Jul 2026 page, Jan 23 and Nov 1.
-      text: "Families new to the school submit the Clarity application ($65) by the school's financial-aid deadline. The rebuilt tuition page no longer prints the date, so confirm it with the business office (704-887-7023). Complete both processes on time, and the aid decision arrives as part of the Enrollment Agreement. Applying for aid never affects admission. Separate committees make each decision.",
+      text: "Families new to the school submit the Clarity application ($65) by the school's financial-aid deadline. The school's tuition page doesn't show the date right now, so confirm it with the business office (704-887-7023). Complete both processes on time, and the aid decision arrives as part of the Enrollment Agreement. Applying for aid never affects admission. Separate committees make each decision.",
       button: 'Financial Aid & Tuition',
     },
 
@@ -487,7 +487,7 @@ export const providenceDay: AdmissionsProgram = {
       aidPanel: {
         kicker: 'In parallel — the financial aid clock',
         items: [
-          "Complete the Clarity financial-aid application ($65 fee) by the school's aid deadline. The tuition page no longer prints the date, so confirm it with the business office (704-887-7023). Both custodial and non-custodial parents submit documentation.",
+          "Complete the Clarity financial-aid application ($65 fee) by the school's aid deadline. The school's tuition page doesn't show the date right now, so confirm it with the business office (704-887-7023). Both custodial and non-custodial parents submit documentation.",
           'Complete both processes on time and any aid decision arrives inside the Enrollment Agreement. Applying for aid does not influence admission.',
         ],
       },

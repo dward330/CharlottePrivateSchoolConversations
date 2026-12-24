@@ -1855,11 +1855,11 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-catholic': {
         kind: 'official',
         text:
-          'Counted from the 2026–27 clubs directory across its six categories: Education 16, Service 12, Community 7, Culture 5, Sports 13 and General Interest 8. The school profile separately says \'over 50 club opportunities\', a round prose figure rather than a count.',
+          'Counted from the 2026–27 clubs directory across its six categories: Education 16, Service 12, Community 7, Culture 5, Sports 13 and General Interest 8. The school profile gives a rounder number, over 50 club opportunities.',
       },
       cannon: {
         kind: 'minimum',
-        text: 'Cannon publishes no chartered club directory, so this is a documented floor: 9 named Upper School organizations plus its 12 Upper School honor societies. A school news post also announces a Science National Honor Society chapter, which is not counted here. The live roster shifts year to year and is not fully disclosed.',
+        text: 'Cannon does not publish a full club directory, so the real number may be higher. We counted 9 named Upper School organizations plus its 12 Upper School honor societies. The school has also announced a Science National Honor Society chapter, which is not counted here. Clubs change from year to year.',
       },
       'charlotte-christian': {
         kind: 'scope',
@@ -1867,15 +1867,15 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-country-day': {
         kind: 'range',
-        text: 'The school publishes a range rather than a list. Its Upper School page cites “nearly 50 clubs.” The 2025–26 profile lists “45 different clubs and activities.” The club catalog names 11; the school also names nine affinity groups, one of them in both lists.',
+        text: 'The school gives a range rather than a full list. It mentions nearly 50 clubs on its Upper School page, and 45 different clubs and activities in its 2025–26 profile. The club catalog names 11; the school also names nine affinity groups, one of them in both lists.',
       },
       'covenant-day': {
         kind: 'minimum',
-        text: 'Covenant Day publishes no club directory of its own, so this is a documented floor. It counts the 10 Upper School groups named on the school’s own pages: Mock Trial, Student Council, Covenant Crazies, the ContainIt team, High School A Cappella and five honor societies.',
+        text: 'Covenant Day does not publish a club directory, so the real number may be higher. We counted the 10 Upper School groups the school names on its own pages: Mock Trial, Student Council, Covenant Crazies, the ContainIt team, High School A Cappella and five honor societies.',
       },
       'davidson-day': {
         kind: 'minimum',
-        text: 'Davidson Day publishes no Upper School club roster, so this is a documented floor, not a total. It counts the Upper School groups named on the school’s own pages: the Upper School Belonging Council, the Upper School Community Engagement Council and the National Honor Society.',
+        text: 'Davidson Day does not publish an Upper School club list, so the real number may be higher. We counted the Upper School groups the school names on its own pages: the Upper School Belonging Council, the Upper School Community Engagement Council and the National Honor Society.',
       },
       'providence-day': {
         kind: 'official',
@@ -1891,12 +1891,12 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'hickory-grove-christian': {
         kind: 'minimum',
-        text: 'Hickory Grove publishes no club list, so this is a documented floor. It counts the 4 high school groups the school’s own pages name: the International Thespian Society, Chapel Band, discipleship groups and the yearbook and broadcast.',
+        text: 'Hickory Grove does not publish a club list, so the real number may be higher. We counted the 4 high school groups the school names on its own pages: the International Thespian Society, Chapel Band, discipleship groups and the yearbook and broadcast.',
       },
       // Added by plan plainclubs (2026-11-10): the ≥10 floor shipped in #478 without a tip.
       'gaston-day': {
         kind: 'minimum',
-        text: 'Gaston Day publishes no full club list, so this is a documented floor. It counts the 9 organizations the school names on its own website and Academic Profiles. They are VEX Robotics, 3-D Printing Club, Blutopia, Yearbook, Upper School Student Government, Peer Mentoring, Green Team, International Council and the National Honor Society.',
+        text: 'Gaston Day does not publish a full club list, so the real number may be higher. We counted the 9 organizations it names on its website and Academic Profiles. They are VEX Robotics, 3-D Printing Club, Blutopia, Yearbook, Upper School Student Government, Peer Mentoring, Green Team, International Council and the National Honor Society.',
       },
     },
   },
@@ -1928,7 +1928,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-catholic': {
         kind: 'scope',
         text:
-          'Fifteen Blumey finalist places across three years, five in each of 2024, 2025 and 2026, with no win in 2025 or 2026. It is the strongest recent competitive result. The only alternative found is a Speech & Debate state runner-up finish from 2017 — nine years old, and older than any result shipped for another school here.',
+          'Fifteen Blumey finalist places across three years, five in each of 2024, 2025 and 2026, with no win in 2025 or 2026. It is the strongest recent competitive result on record. The Speech & Debate team was also a state runner-up in 2017.',
       },
       'gaston-day': {
         kind: 'official',
@@ -1995,7 +1995,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       cannon: {
         kind: 'scope',
-        text: 'About 10,000 service hours a year, scoped to the Upper School page that carries it. This replaces an older ~15,000 school-wide figure the school no longer publishes.',
+        text: 'About 10,000 service hours a year in the Upper School. You may have seen an older school-wide figure of ~15,000, which the school no longer uses on its site.',
       },
       'charlotte-country-day': {
         kind: 'scope',
@@ -4488,11 +4488,11 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'school',
-        text: 'Cannon’s admission calendar gives January 15, 2027 as the first-round date for every grade, Junior Kindergarten included. Later applications are reviewed on a rolling basis from March 16, “space permitting.”',
+        text: 'Cannon’s admission calendar gives January 15, 2027 as the first-round date for every grade, Junior Kindergarten included. Later applications are reviewed on a rolling basis from March 16, space permitting.',
       },
       'charlotte-christian': {
         kind: 'school',
-        text: 'This is a CAIS priority date for the JK application and its $100 fee. After it, the school “maintains rolling admissions where grade level space permits.”',
+        text: 'This is a CAIS priority date for the JK application and its $100 fee. After it, the school keeps admitting on a rolling basis where grade-level space permits.',
       },
       'charlotte-country-day': {
         kind: 'school',
@@ -4516,7 +4516,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'gaston-day': {
         kind: 'school',
-        text: 'Gaston Day reviews applications “on a rolling basis, depending on available space.” It suggests applying by February 15 each year, and Pre-K children should be 4 by August 15th.',
+        text: 'Gaston Day reviews applications on a rolling basis, depending on available space. It suggests applying by February 15 each year, and Pre-K children should be 4 by August 15th.',
       },
       'hickory-grove-christian': {
         kind: 'school',
@@ -4563,7 +4563,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'school',
-        text: 'The school’s timeline says first-round decision letters are “mailed” on March 1. Families who accept return the new-student enrollment contract online by March 15.',
+        text: 'The school mails first-round decision letters on March 1. Families who accept return the new-student enrollment contract online by March 15.',
       },
       'charlotte-christian': {
         kind: 'school',
@@ -4575,7 +4575,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-latin': {
         kind: 'school',
-        text: 'The school calls this the “TK and K notification day,” and financial aid award decisions come the same day. The CAIS brochure the school links sets the enrollment contract due Mar 5, 2027.',
+        text: 'This is the school’s notification day for TK and Kindergarten, and financial aid award decisions come the same day. The CAIS brochure the school links sets the enrollment contract due Mar 5, 2027.',
       },
       'charlotte-prep': {
         kind: 'school',
@@ -4587,11 +4587,11 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'davidson-day': {
         kind: 'school',
-        text: '“The first round of admission decisions are released at the beginning of March,” one line for every grade. The school does not give an exact date or say how decisions are sent.',
+        text: 'The first round of admission decisions comes out at the beginning of March, for every grade. The school does not give an exact date or say how decisions are sent.',
       },
       'gaston-day': {
         kind: 'school',
-        text: 'Gaston Day gives no decision date for Pre-K. After an on-campus readiness assessment and the Admissions Committee’s review, “notification of admission will be sent by mail.”',
+        text: 'Gaston Day gives no decision date for Pre-K. After an on-campus readiness assessment and the Admissions Committee’s review, the school sends notification of admission by mail.',
       },
       'hickory-grove-christian': {
         kind: 'school',
@@ -4643,7 +4643,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'carmel-christian': {
         kind: 'school',
-        text: 'Kindergarten applicants “must be five by July 31st” of the school year. After the deadline, the school still “accepts applications on a continuing basis,” as space allows.',
+        text: 'Kindergarten applicants must be five by July 31st of the school year. After the deadline, the school still accepts applications on a continuing basis, as space allows.',
       },
       'charlotte-christian': {
         kind: 'school',
@@ -4659,7 +4659,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-prep': {
         kind: 'school',
-        text: 'Apply in the FACTS portal and pay the $100 fee by this date; testing and the teacher recommendation are due February 1, 2027. Later applications “will be scheduled for a visit as slots become available.”',
+        text: 'Apply in the FACTS portal and pay the $100 fee by this date; testing and the teacher recommendation are due February 1, 2027. Later applicants will be scheduled for a visit as slots become available.',
       },
       'covenant-day': {
         kind: 'school',
@@ -4728,7 +4728,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'carmel-christian': {
         kind: 'school',
-        text: 'Decisions begin February 23, 2027 for files complete by February 2, 2027. The family is “notified by email” after the Admissions Committee’s final review.',
+        text: 'Decisions begin February 23, 2027 for files complete by February 2, 2027. The family is notified by email after the Admissions Committee’s final review.',
       },
       'charlotte-christian': {
         kind: 'school',
@@ -4752,7 +4752,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'davidson-day': {
         kind: 'school',
-        text: 'The school’s process page gives one decision line for every grade: “The first round of admission decisions are released at the beginning of March.” No exact date is printed.',
+        text: 'The first round of admission decisions comes out at the beginning of March, for every grade. The school does not give an exact date.',
       },
       'gaston-day': {
         kind: 'school',
@@ -4811,7 +4811,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'carmel-christian': {
         kind: 'school',
-        text: 'February 3, 2027 is the one deadline for grades 1–12. After it, the school “accepts applications on a continuing basis,” and acceptances depend on available space.',
+        text: 'February 3, 2027 is the one deadline for grades 1–12. After it, the school accepts applications on a continuing basis, and acceptances depend on available space.',
       },
       'charlotte-christian': {
         kind: 'school',
@@ -4823,7 +4823,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-latin': {
         kind: 'school',
-        text: 'This is the deadline for Grades 1–11. The ISEE and all file material are due Feb 26, 2027, and sixth grade is a year the school “naturally expand[s]” in.',
+        text: 'This is the deadline for Grades 1–11. The ISEE and all file material are due Feb 26, 2027, and the school says sixth grade is a year when it naturally expands.',
       },
       'charlotte-prep': {
         kind: 'school',
@@ -4895,7 +4895,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'carmel-christian': {
         kind: 'school',
-        text: 'Decisions begin on this date for files complete by March 2, 2027. The family is “notified by email” after the Admissions Committee’s final review.',
+        text: 'Decisions begin on this date for files complete by March 2, 2027. The family is notified by email after the Admissions Committee’s final review.',
       },
       'charlotte-christian': {
         kind: 'school',
@@ -4907,7 +4907,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-latin': {
         kind: 'school',
-        text: 'This is the school’s “Grades 1-11 notification day,” and financial aid award decisions come the same day. No enrollment contract due date is published, so families ask admissions.',
+        text: 'This is the school’s notification day for Grades 1-11, and financial aid award decisions come the same day. No enrollment contract due date is published, so families ask admissions.',
       },
       'charlotte-prep': {
         kind: 'school',
@@ -4923,7 +4923,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'gaston-day': {
         kind: 'school',
-        text: 'No decision date is given for Middle School. Once the file is complete, the Admissions Committee reviews it, and “notification of admission will be sent by mail.”',
+        text: 'No decision date is given for Middle School. Once the file is complete, the Admissions Committee reviews it, and the school sends notification of admission by mail.',
       },
       'hickory-grove-christian': {
         kind: 'school',
@@ -4974,11 +4974,11 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'school',
-        text: 'January 15, 2027 is the first-round date for every grade. Applications after it are processed on a rolling basis beginning March 16, “space permitting.”',
+        text: 'January 15, 2027 is the first-round date for every grade. Applications after it are processed on a rolling basis beginning March 16, space permitting.',
       },
       'carmel-christian': {
         kind: 'school',
-        text: 'February 3, 2027 is the one deadline for grades 1–12. Later applications are still taken “on a continuing basis,” and acceptances depend on available space.',
+        text: 'February 3, 2027 is the one deadline for grades 1–12. Later applications are still taken on a continuing basis, and acceptances depend on available space.',
       },
       'charlotte-catholic': {
         kind: 'school',
@@ -4986,7 +4986,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-christian': {
         kind: 'school',
-        text: 'The application and $100 fee are due by this CAIS priority date; the rest of the file is due Feb 26, 2027. Then the school “maintains rolling admissions where grade level space permits.”',
+        text: 'The application and $100 fee are due by this CAIS priority date; the rest of the file is due Feb 26, 2027. Then the school keeps admitting on a rolling basis where grade-level space permits.',
       },
       'charlotte-country-day': {
         kind: 'school',
@@ -5006,7 +5006,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'gaston-day': {
         kind: 'school',
-        text: 'Upper School applications are reviewed “on a rolling basis, depending on available space.” February 15 is a recommended date, printed the same every year, not a cutoff.',
+        text: 'Upper School applications are reviewed on a rolling basis, depending on available space. February 15 is a recommended date, the same every year, not a cutoff.',
       },
       'hickory-grove-christian': {
         kind: 'school',
@@ -5058,7 +5058,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'carmel-christian': {
         kind: 'school',
-        text: 'Decisions begin on this date for files complete by March 2, 2027. The family is “notified by email” after the Admissions Committee’s final review.',
+        text: 'Decisions begin on this date for files complete by March 2, 2027. The family is notified by email after the Admissions Committee’s final review.',
       },
       'charlotte-catholic': {
         kind: 'school',
@@ -5086,7 +5086,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'gaston-day': {
         kind: 'school',
-        text: 'Gaston Day gives no decision date for Upper School. After the Admissions Committee reviews a complete file, “notification of admission will be sent by mail.”',
+        text: 'Gaston Day gives no decision date for Upper School. After the Admissions Committee reviews a complete file, the school sends notification of admission by mail.',
       },
       'hickory-grove-christian': {
         kind: 'school',
@@ -5130,11 +5130,11 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'school',
-        text: 'The fee is “nonrefundable” and is sent with the online enrollment application. It is the same for every grade.',
+        text: 'The fee is nonrefundable and is sent with the online enrollment application. It is the same for every grade.',
       },
       'carmel-christian': {
         kind: 'school',
-        text: 'The fee is “non-refundable” and paid when the online application is submitted. It covers on-campus admissions testing; the $100 early discount is for kindergarten applications by December 2, 2026.',
+        text: 'The fee is non-refundable and paid when the online application is submitted. It covers on-campus admissions testing; the $100 early discount is for kindergarten applications by December 2, 2026.',
       },
       'charlotte-catholic': {
         kind: 'school',
@@ -5146,7 +5146,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-country-day': {
         kind: 'school',
-        text: 'The school says “A $100 fee is required as part of your child’s application,” so it is paid when applying. It is separate from the $300 CAIS testing fee for JK–Grade 4.',
+        text: 'A $100 fee is required as part of your child’s application, so it is paid when applying. It is separate from the $300 CAIS testing fee for JK–Grade 4.',
       },
       'charlotte-latin': {
         kind: 'school',
@@ -5166,7 +5166,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'gaston-day': {
         kind: 'school',
-        text: '“An application fee of $75 is required” for every division. Applying for financial aid through Clarity has its own separate $65 fee.',
+        text: 'An application fee of $75 is required for every division. Applying for financial aid through Clarity has its own separate $65 fee.',
       },
       'hickory-grove-christian': {
         kind: 'school',
@@ -5222,7 +5222,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'carmel-christian': {
         kind: 'school',
-        text: 'The $250 application fee “includes on campus admissions testing.” Testing for kindergarten through 12th grade is scheduled through the Admissions Office.',
+        text: 'The $250 application fee includes on-campus admissions testing. Testing for kindergarten through 12th grade is scheduled through the Admissions Office.',
       },
       'charlotte-catholic': {
         kind: 'school',
@@ -5246,7 +5246,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'covenant-day': {
         kind: 'school',
-        text: 'JK through Grade 4 book the WPPSi or WISC V directly with a qualified psychologist and pay that psychologist, not the school. The school does not list the amount.',
+        text: 'JK through Grade 4 book the WPPSI or WISC V directly with a qualified psychologist and pay that psychologist, not the school. The school does not list the amount.',
       },
       'davidson-day': {
         kind: 'school',
@@ -5308,15 +5308,15 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'school',
-        text: 'On the school’s 2026–27 fee schedule, a “non-refundable tuition deposit of $2,000 is required upon acceptance.” Families applying for financial aid pay $650 instead.',
+        text: 'On the school’s 2026–27 fee schedule, a non-refundable tuition deposit of $2,000 is required upon acceptance. Families applying for financial aid pay $650 instead.',
       },
       'carmel-christian': {
         kind: 'school',
-        text: 'On the school’s 2026–27 fee schedule, the $500 fee is “non-refundable” and must be paid in full at enrollment. The sheet calls it a “Re-enrollment Fee” for grades 1–12, at the same amount.',
+        text: 'On the school’s 2026–27 fee schedule, the $500 fee is non-refundable and must be paid in full at enrollment. For grades 1–12 it is called a “Re-enrollment Fee,” at the same amount.',
       },
       'charlotte-catholic': {
         kind: 'school',
-        text: 'On the school’s 2026–27 fee schedule, the $150 Continuous Enrollment Fee is “Required to reserve your student’s seat each year.” MACS says the enrollment deposit is non-refundable.',
+        text: 'On the school’s 2026–27 fee schedule, the $150 Continuous Enrollment Fee is required to reserve your student’s seat each year. MACS says the enrollment deposit is non-refundable.',
       },
       'charlotte-christian': {
         kind: 'school',
@@ -5328,7 +5328,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-latin': {
         kind: 'school',
-        text: 'The deposit is non-refundable and is “deducted from the second tuition payment.” It is required at first enrollment and at reenrollment, and no student can enroll without it.',
+        text: 'The deposit is non-refundable and is deducted from the second tuition payment. It is required at first enrollment and at reenrollment, and no student can enroll without it.',
       },
       'charlotte-prep': {
         kind: 'school',
@@ -5340,7 +5340,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'davidson-day': {
         kind: 'school',
-        text: 'The school’s enrollment instructions say “the enrollment deposit will be drafted immediately from the bank account on file.” Its pages do not give the amount.',
+        text: 'The school drafts the enrollment deposit immediately from the bank account on file. It does not publish the amount.',
       },
       'gaston-day': {
         kind: 'school',
@@ -5400,7 +5400,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'school',
-        text: 'The applicant’s checklist “may include” a readiness evaluation or an entrance evaluation, and Cannon does not name the test. Junior Kindergarten applicants must be 4 years old by the first day of school.',
+        text: 'The applicant’s checklist may include a readiness evaluation or an entrance evaluation, and Cannon does not name the test. Junior Kindergarten applicants must be 4 years old by the first day of school.',
       },
       'charlotte-christian': {
         kind: 'school',
@@ -5416,11 +5416,11 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-prep': {
         kind: 'school',
-        text: 'The school says “External testing is not required before Montessori Kindergarten,” so TK applicants sit no test. Testing starts at Montessori K and Kindergarten, with the WPPSI-IV.',
+        text: 'External testing is not required before Montessori Kindergarten, so TK applicants do not take a test. Testing starts at Montessori K and Kindergarten, with the WPPSI-IV.',
       },
       'covenant-day': {
         kind: 'school',
-        text: 'JK applicants take the Weschler Preschool and Primary Scale of Intelligence (WPPSi), the school’s own spelling, by February 1, 2027. Families book it directly with the psychologist, and the child also joins the small-group Little Lions Assessment on campus.',
+        text: 'JK applicants take the Wechsler Preschool and Primary Scale of Intelligence (WPPSI) by February 1, 2027. Families book it directly with the psychologist, and the child also joins the small-group Little Lions Assessment on campus.',
       },
       'davidson-day': {
         kind: 'school',
@@ -5428,7 +5428,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'gaston-day': {
         kind: 'school',
-        text: 'A Lower School administrator meets the child for “a 1/1, interactive evaluation” of Pre-K readiness. The school contacts the family to schedule it on campus.',
+        text: 'A Lower School administrator meets the child for a 1-on-1, interactive evaluation of Pre-K readiness. The school contacts the family to schedule it on campus.',
       },
       'hickory-grove-christian': {
         kind: 'school',
@@ -5436,7 +5436,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'providence-day': {
         kind: 'school',
-        text: 'TK uses three parts: the WPPSI-IV, a School Readiness Screening and a required Classroom Visit, all due Feb 1, 2027. A child “must be at least 4 years old at the time of assessment administration.”',
+        text: 'TK uses three parts: the WPPSI-IV, a School Readiness Screening and a required Classroom Visit, all due Feb 1, 2027. A child must be at least 4 years old when the assessment is given.',
       },
     },
   },
@@ -5481,7 +5481,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'school',
-        text: 'The applicant’s checklist “may include” a readiness evaluation or an entrance evaluation. Cannon does not name the test or say which grades take which.',
+        text: 'The applicant’s checklist may include a readiness evaluation or an entrance evaluation. Cannon does not name the test or say which grades take which.',
       },
       'carmel-christian': {
         kind: 'school',
@@ -5505,7 +5505,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'covenant-day': {
         kind: 'school',
-        text: 'The school spells it “WPPSi” and books no appointment itself: families schedule it with the psychologist, due February 1, 2027. The child also joins the small-group Little Lions Assessment on campus.',
+        text: 'The school does not book the appointment itself: families schedule it with the psychologist, due February 1, 2027. The child also joins the small-group Little Lions Assessment on campus.',
       },
       'davidson-day': {
         kind: 'school',
@@ -5513,7 +5513,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'gaston-day': {
         kind: 'school',
-        text: 'Kindergarten applicants are contacted to schedule an on-campus assessment “in order to determine Kindergarten readiness.” It is a one-on-one, interactive evaluation with a Lower School administrator.',
+        text: 'Kindergarten applicants are contacted to schedule an on-campus assessment of kindergarten readiness. It is a one-on-one, interactive evaluation with a Lower School administrator.',
       },
       'hickory-grove-christian': {
         kind: 'school',
@@ -5565,11 +5565,11 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'school',
-        text: 'The applicant’s checklist “may include” a readiness evaluation or an entrance evaluation. Cannon does not name the test or say which grades take which.',
+        text: 'The applicant’s checklist may include a readiness evaluation or an entrance evaluation. Cannon does not name the test or say which grades take which.',
       },
       'carmel-christian': {
         kind: 'school',
-        text: 'Students are “educationally assessed” on campus at no extra charge, and the test is not named. Families also send report cards, transcripts and any earlier testing.',
+        text: 'Students take an educational assessment on campus at no extra charge, and the school does not name the test. Families also send report cards, transcripts and any earlier testing.',
       },
       'charlotte-christian': {
         kind: 'school',
@@ -5585,7 +5585,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-prep': {
         kind: 'school',
-        text: 'Families register for the ISEE (Independent School Entrance Exam) themselves through ERB, outside CAIS. Results are due February 26, 2027, and an on-campus experience may follow, “subject to the results of academic assessments”.',
+        text: 'Families register for the ISEE (Independent School Entrance Exam) themselves through ERB, outside CAIS. Results are due February 26, 2027, and an on-campus experience may follow, depending on the results of the academic assessments.',
       },
       'covenant-day': {
         kind: 'school',
@@ -5597,7 +5597,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'gaston-day': {
         kind: 'school',
-        text: 'Gaston Day names no entrance test for Middle School. Applicants send school records and standardized test scores, and spend a partial day at school doing “some grade appropriate work.”',
+        text: 'Gaston Day names no entrance test for Middle School. Applicants send school records and standardized test scores, and spend a partial day at school doing some grade-appropriate work.',
       },
       'hickory-grove-christian': {
         kind: 'school',
@@ -5676,15 +5676,15 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'davidson-day': {
         kind: 'school',
-        text: '“5th through 12th Grade students will take the Independent School Entrance Exam (ISEE),” a standardized admission test. Transcripts and teacher recommendations are also requested.',
+        text: 'Applicants for 5th through 12th grade take the Independent School Entrance Exam (ISEE), a standardized admission test. Transcripts and teacher recommendations are also requested.',
       },
       'gaston-day': {
         kind: 'school',
-        text: 'Upper School applicants send scores from one test of their choice. The school says “We will accept the ISEE, PSAT, SAT,PACT,ACT or SSAT.”',
+        text: 'Upper School applicants send scores from one test of their choice. The school accepts the ISEE, PSAT, SAT, PACT, ACT or SSAT.',
       },
       'hickory-grove-christian': {
         kind: 'school',
-        text: 'Student Services schedules the entrance test once every form arrives, and for high school the test also sets grade placement. Applicants “must score at or above their grade level” to be admitted, says the 2026–27 High School Profile.',
+        text: 'Student Services schedules the entrance test once every form arrives, and for high school the test also sets grade placement. Applicants must score at or above their grade level to be admitted, according to the 2026–27 High School Profile.',
       },
       'providence-day': {
         kind: 'school',
@@ -5731,15 +5731,15 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'school',
-        text: 'Cannon says each applicant’s checklist “may include” a Visit Day, a Dean Meeting and a writing sample. The checklist is set per applicant, so a visit is not promised for every family.',
+        text: 'Cannon says each applicant’s checklist may include a Visit Day, a Dean Meeting and a writing sample. The checklist is set per applicant, so a visit is not promised for every family.',
       },
       'carmel-christian': {
         kind: 'school',
-        text: 'Applicants for grades 6–12 “spend a day on campus experiencing a taste of student life.” The school says “This visit is a requirement for 6th-12th grade students.”',
+        text: 'Applicants for grades 6–12 spend a day on campus experiencing a taste of student life. The visit is required for all 6th-12th grade applicants.',
       },
       'charlotte-catholic': {
         kind: 'school',
-        text: 'Neither the school’s nor MACS’s admissions pages describe a shadow day. The school says “We recommend scheduling a tour to visit Charlotte Catholic with your family.”',
+        text: 'Neither the school’s nor MACS’s admissions pages describe a shadow day. The school recommends scheduling a tour of Charlotte Catholic with your family.',
       },
       'charlotte-christian': {
         kind: 'school',
@@ -5751,7 +5751,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-latin': {
         kind: 'school',
-        text: 'The family books the Visit Day. The student has an interview, meets a Latin Student Ambassador and will “experience the day in the life of a Latin student.”',
+        text: 'The family books the Visit Day. The student has an interview, meets a Latin Student Ambassador and experiences a day in the life of a Latin student.',
       },
       'covenant-day': {
         kind: 'school',
@@ -5763,7 +5763,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'gaston-day': {
         kind: 'school',
-        text: 'Applicants in grades 9–12 are asked to spend part of a day at the school. They “attend class, interact with students” and talk with faculty.',
+        text: 'Applicants in grades 9–12 are asked to spend part of a day at the school. They attend class, spend time with students and talk with faculty.',
       },
       'hickory-grove-christian': {
         kind: 'school',
@@ -5809,11 +5809,11 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'school',
-        text: 'A student interview is one of the five things the decision rests on. The applicant’s checklist “may include” a separate meeting with a dean as well.',
+        text: 'A student interview is one of the five things the decision rests on. The applicant’s checklist may include a separate meeting with a dean as well.',
       },
       'carmel-christian': {
         kind: 'school',
-        text: 'Both parents have a formal interview, mainly for them “to share their personal story of their faith in Jesus.” The applicant also meets briefly with the principal.',
+        text: 'Both parents have a formal interview, mainly for them to share their personal story of their faith in Jesus. The applicant also meets briefly with the principal.',
       },
       'charlotte-catholic': {
         kind: 'school',
@@ -5825,7 +5825,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-country-day': {
         kind: 'school',
-        text: 'Each applicant “meets with a grade-appropriate member of our faculty,” step 4 of the school’s six steps. It is due by Feb 26, 2027, with testing and supporting materials.',
+        text: 'Each applicant meets with a grade-appropriate member of the faculty, step 4 of the school’s six steps. It is due by Feb 26, 2027, with testing and supporting materials.',
       },
       'charlotte-latin': {
         kind: 'school',
@@ -5894,7 +5894,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-catholic': {
         kind: 'school',
-        text: 'MACS requires “Principal and Teacher Recommendations for all 6th - 12th” applicants. They are part of the checklist that must be complete by the priority deadline.',
+        text: 'MACS requires principal and teacher recommendations for all 6th–12th grade applicants. They are part of the checklist that must be complete by the priority deadline.',
       },
       'charlotte-christian': {
         kind: 'school',
@@ -5914,7 +5914,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'davidson-day': {
         kind: 'school',
-        text: 'The school asks for “current transcripts and teacher recommendations.” It does not say how many teachers or which subjects.',
+        text: 'The school asks for current transcripts and teacher recommendations. It does not say how many teachers or which subjects.',
       },
       'gaston-day': {
         kind: 'school',
@@ -5966,7 +5966,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'carmel-christian': {
         kind: 'school',
-        text: 'Carmel’s admissions pages name no priority group. Its calendar says “Acceptances for qualified applicants are based on available space,” and for kindergarten the date an application is sent can affect admission.',
+        text: 'Carmel’s admissions pages name no priority group. The school says acceptances for qualified applicants are based on available space, and for kindergarten the date an application is sent can affect admission.',
       },
       'charlotte-catholic': {
         kind: 'school',
@@ -5986,7 +5986,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-prep': {
         kind: 'school',
-        text: 'The school’s admissions pages do not name any group of families that gets priority. Its January dates are “priority” deadlines, and later applications are scheduled for a visit “as slots become available.”',
+        text: 'The school’s admissions pages do not name any group of families that gets priority. Its January dates are priority deadlines, and later applicants are scheduled for a visit as slots become available.',
       },
       'covenant-day': {
         kind: 'school',
