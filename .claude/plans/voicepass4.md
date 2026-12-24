@@ -1,7 +1,7 @@
 ---
 name: voicepass4
 title: Speak with the school, batch 4 of 5 — Financial Aid, After School and Summer Programs
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-24
 branch: feat/voicepass4
@@ -125,7 +125,7 @@ As in `voicepass.md`, plus:
   used by no school and did not change, so no locale catalog changes.
 - **Beyond the 216:** V7913 and V7914 moved in from `mild.json` and X11 to X16 are new rows (five box headings and
   Country Day's "No all-in estimate" label). The review added X17 to X20 and seven more mild rows (V7310b, V7937,
-  V18524a, V18540, V18661, V19009, V20112), so `mild.json` holds 721 (V7429 and one more line came with pass 2). `apply.mjs --batch 4` no longer runs, since the headings
+  V18524a, V18540, V18661, V19009, V20112), so `mild.json` holds 721 (V7429 came with pass 2). `apply.mjs --batch 4` no longer runs, since the headings
   share one text.
 - **V19299 (Trinity) does not show.** Its `bullets` list has no `boxes` beside it, and the component draws bullets only
   inside a box. That predates this batch and is left for a separate fix.
@@ -139,6 +139,8 @@ As in `voicepass.md`, plus:
 |---|--:|--:|--:|--:|--:|
 | 1 | 16 | 16 | 0 | 16 | 0 |
 | 2 (on the pass-1 fixes) | 3 | 3 | 0 | 3 | 0 |
+| 3 (on the pass-2 fixes) | 0 | 0 | 0 | 0 | 0 |
+| 4 | skipped: pass 3 led to no fix | | | | |
 
 Pass 1, all fixed: (1) Cannon's fee pages "do not show dollar figures", though its fee PDF does; (2) Davidson Day's 2020
 ratio stated as current; (3) Providence Day's "located after 2017–18" left in a second box; (4) a "404" left at Latin;
@@ -149,4 +151,5 @@ explained twice (Latin); (12) a "question" never named (Latin); (13) Trinity's c
 in three places; (14) mixed tenses (Davidson Day); (15) four approved mild rows taken early; (16) out-of-date counts.
 
 Pass 2, all fixed: (1) a `plain-ok` marker the checker could not read (Latin); (2) an "its" with nothing to refer to
-(Cannon); (3) "Two-child families get nothing" still at Charlotte Christian, in two places.
+(Cannon); (3) "Two-child families get nothing" still at Charlotte Christian, in the verdict and
+in a dev-only `verify` flag, which parents never see and Phase 2 does not translate.

@@ -1,6 +1,6 @@
 # Voice batch 4: before and after
 
-233 changes. To keep an original, give its number.
+232 changes. To keep an original, give its number.
 
 ## Your call first
 
@@ -643,10 +643,6 @@ Page: `/school/charlotte-christian/#topic-after-school`
 - **V7429** `verdict.watchouts[5]`
   - Before: **The sibling discount is thin** — third child only, on the lowest rate. Two-child families get nothing.
   - After: **The sibling discount is limited** — it covers the third child only, on the lowest rate, so two-child families do not get one.
-
-- **X21** `cost.flags`
-  - Before: The sibling discount is thin — 25% for the **third** student only, applied to the lowest of the three rates. Two-child families get nothing.
-  - After: The sibling discount is limited — 25% for the **third** student only, applied to the lowest of the three rates, so two-child families do not get one.
 
 
 ## Charlotte Country Day School
