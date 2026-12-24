@@ -86,7 +86,7 @@ As in `voicepass.md`, plus:
   record says no source ties that show to the school, so a parent never needed the correction).
 - **Beyond the 204:** the review added eight rows to `rewrites.json`: X4–X6 (Gaston Day chorus ratings), X7
   (Trinity label), X8 and X9 (Davidson Day "Not published" labels), X10
-  (Country Day music subhead) and V3356, moved out of `mild.json`.
+  (Country Day music subhead) and V3356, moved out of `mild.json`. X10 also replaces the mild row V3780, so `mild.json` holds 731.
   Phase 2 translates these too. These
   were applied by hand, and `apply.mjs --batch 3` no longer runs (X8 and X9 share one text). Country Day's
   ensemble board also gained one entry, *Middle School — chamber group: Chamber Orchestra*, in its own group

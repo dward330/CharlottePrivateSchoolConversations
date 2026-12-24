@@ -253,7 +253,7 @@ export const charlotteCountryDay: ArtsProgram = {
       },
     ],
     boardNote:
-      'Chris Rydel directs Upper School instrumental music. The school does not name a choral director or arts department chair on its site. The school counts eight ensembles. The board here lists 14 groups and classes across both divisions, including Piano class and General Music, so it counts more broadly than the school does. The school does not say how students join the Middle School Chamber Orchestra. The Upper School course guide sets an audition for all four honors groups. Symphonic Band and Orchestra take students from the Middle School programs, or others by audition. Percussion Ensemble needs no musical experience.',
+      'Chris Rydel directs Upper School instrumental music. The school does not name a choral director or arts department chair on its site. The school counts eight ensembles. The board here lists 15 groups and classes across both divisions, including Piano class, General Music and AP Music Theory, so it counts more broadly than the school does. The school does not say how students join the Middle School Chamber Orchestra. The Upper School course guide sets an audition for all four honors groups. Symphonic Band and Orchestra take students from the Middle School programs, or others by audition. Percussion Ensemble needs no musical experience.',
     ladderTitle: 'The honors ladder — how far it goes',
     ladder: [
       {

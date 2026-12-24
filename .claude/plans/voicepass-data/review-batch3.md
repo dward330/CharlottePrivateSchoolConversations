@@ -258,6 +258,10 @@ Page: `/school/charlotte-christian/#topic-the-arts`
 
 Page: `/school/charlotte-country-day/#topic-the-arts`
 
+- **New row** `music.tracks[3]`
+  - Before: the ensemble board did not list this group
+  - After: *Middle School — chamber group*: Chamber Orchestra (added in review; the school named it in a March 2026 news story)
+
 - **V3752** `ladder.enrichment[2].text`
   - Before: The drama page lists the Edinburgh Festival Fringe as a program opportunity. A school post confirms a trip really happened: the theatre director shared photos and highlights from Country Day’s travels to Scotland. The year and the production performed are not published. It is worth asking how often the trip happens.
   - After: The school describes the Edinburgh Festival Fringe as one of its drama program’s opportunities. The theatre director has shared photos and highlights from Country Day’s travels to Scotland. The school does not publish the year or the production performed, so ask how often the trip happens.
@@ -284,7 +288,7 @@ Page: `/school/charlotte-country-day/#topic-the-arts`
 
 - **V3785** `music.boardNote`
   - Before: No choral director or arts department chair is named on the public pages. The school counts eight ensembles. The board lists 13 groups and classes across both divisions, including Piano class and General Music, so the school’s count uses a narrower definition it does not state.
-  - After: The school does not name a choral director or arts department chair on its site. The school counts eight ensembles. The board here lists 14 groups and classes across both divisions, including Piano class and General Music, so it counts more broadly than the school does. The school does not say how students join the Middle School Chamber Orchestra.
+  - After: The school does not name a choral director or arts department chair on its site. The school counts eight ensembles. The board here lists 15 groups and classes across both divisions, including Piano class, General Music and AP Music Theory, so it counts more broadly than the school does. The school does not say how students join the Middle School Chamber Orchestra.
 
 - **V3792** `music.ladder[2].text`
   - Before: But the school reports them as placements students reach, with no counts for each year.
