@@ -34,7 +34,7 @@ Covenant Day's Admissions guide now spells its preschool test the standard way e
 
 - Covenant Day School, Student Clubs: **V21188** `covenant-day:clusters.rows[0].note`
   - Before: The school’s flagship competitive club, named on its own high-school page. NC Mock Trial Program records show a "Covenant Day School Blue" team. The suffix implies more than one team.
-  - After: The school’s flagship competitive club. The NC Mock Trial Program lists its team as Covenant Day School Blue, so there may be more than one.
+  - After: The school’s flagship competitive club. The NC Mock Trial Program lists the school’s team as Covenant Day School Blue, so there may be more than one.
 
 - Trinity Episcopal School, Student Clubs: **V21226b** `trinity-episcopal:clusters.rows[2].note`
   - Before: The Honor Council is the school’s only confirmed honor or leadership body. There is no National Junior Honor Society and no Student Council anywhere on the site or in the School Profile, despite third-party pages claiming both.
