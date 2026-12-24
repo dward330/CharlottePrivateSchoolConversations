@@ -8,13 +8,17 @@
 import type { TransportationProgram } from './transportation.ts'
 
 /**
- * The questions the page shows, in order: every NOT STATED cell's own question
- * (cost, then carpool), then the card's other questions. A gap's question lives
- * on the gap cell alone, so it is written, and translated, once.
+ * The questions the page shows, in order: every gap's own question (the routes
+ * card's NOT STATED rows, then cost and carpool cells), then the card's other
+ * questions. A gap's question lives on the gap alone, so it is written, and
+ * translated, once.
  */
 export function askQuestions(program: TransportationProgram): string[] {
-  const gaps = [program.cost, program.carpool].flatMap((card) =>
+  const rowGaps = (program.routes?.areas ?? []).flatMap((g) =>
+    g.rows.flatMap((r) => (r.status === 'notStated' ? [r.question] : [])),
+  )
+  const cellGaps = [program.cost, program.carpool].flatMap((card) =>
     (card?.cells ?? []).flatMap((c) => (c.status === 'notStated' ? [c.question] : [])),
   )
-  return [...gaps, ...(program.ask?.questions ?? [])]
+  return [...rowGaps, ...cellGaps, ...(program.ask?.questions ?? [])]
 }

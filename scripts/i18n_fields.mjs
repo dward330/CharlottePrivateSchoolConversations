@@ -1065,6 +1065,12 @@ export const PATH_OVERRIDES = new Map([
   ['routes.groups[].direction', false],
   ['routes.groups[].rows[].stops[].stop', false],
   ['routes.groups[].name', true],
+  // Places without times (plan `transportcannon`, Cannon first): a place is a
+  // proper noun, like a stop; a gap row's question opens Ask the School.
+  ['routes.areas[].name', true],
+  ['routes.areas[].rows[].name', true],
+  ['routes.areas[].rows[].places[]', false],
+  ['routes.areas[].rows[].question', true],
   ['routes.groups[].rows[].name', true],
   ['routes.groups[].rows[].stops[].time', true],
   ['late.entries[].chip.when', true],

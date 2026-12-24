@@ -7,8 +7,8 @@
 // From the design project page "Transportation & Carpool Section" (approved by
 // the user 2026-12-23, plan `transportccd`), built first for Charlotte Country
 // Day. It reuses the Learning Support and School at a Glance card vocabulary
-// (`ls-*`, `sg-fig`, `sg-year`) and adds no class of its own. The section sits
-// directly after After School. It is off Compare (COMPARE_DEFERRED_TOPICS) until
+// (`ls-*`, `sg-fig`, `sg-year`); its only classes of its own are the `tr-*` stop
+// pills (plan `transportcannon`). The section sits directly after After School. It is off Compare (COMPARE_DEFERRED_TOPICS) until
 // its rows get their own plan, and out of the /add-school area floor
 // (FLOOR_EXCLUDED_AREAS): a school may publish nothing on getting to school.
 //
@@ -25,6 +25,8 @@
 //    clearly the specific one.
 //  - A ROUTE'S STOPS ARE AN ORDERED LIST. The component draws the arrow between
 //    them, `→` or, right to left, `←`. An arrow is never typed in the data.
+//  - A SCHOOL THAT NAMES PLACES BUT NO TIMES uses the routes card's `areas`: rows
+//    of place names, in no order, plus a gap row for what is not public.
 //  - FIGURES ARE COPIED CHAR-FOR-CHAR from the school's page, and a fare always
 //    states its school year.
 //  - NO CROSS-SCHOOL COMPARISONS, no student and no bus driver named.
@@ -75,6 +77,40 @@ export type TransportRouteGroup = {
   name: string
   direction: 'am' | 'pm'
   rows: TransportRoute[]
+}
+
+/**
+ * A row of place names with no times: towns on the routes, neighborhoods with a
+ * stop. A place is a proper noun, never translated. The order is the school's own
+ * and says nothing about the bus's order, so no arrow is drawn.
+ */
+export type TransportPlacesRow = {
+  name: string
+  places: string[]
+  text?: string
+  status?: never
+  question?: never
+}
+
+/**
+ * A routes-card row for something the school's pages do not state (stop times,
+ * say): a NOT STATED chip, and a question that opens Ask the School.
+ */
+export type TransportPlacesGapRow = {
+  name: string
+  places?: never
+  text: string
+  status: 'notStated'
+  question: string
+}
+
+/** A row of places, or a gap with its question. */
+export type TransportAreaRow = TransportPlacesRow | TransportPlacesGapRow
+
+/** A run of place rows under one heading. */
+export type TransportAreaGroup = {
+  name: string
+  rows: TransportAreaRow[]
 }
 
 /** A grid cell with a published fact. `value` is the figure, when there is one. */
@@ -131,10 +167,15 @@ export type TransportEntry = {
  * `sources` and an optional `verify` (research bookkeeping: dev server only).
  * The fields are written out on each card type, never shared through an
  * intersection: `gen_data_schema.mjs` reads `export type X = { … }` as text.
+ *
+ * The routes card holds `groups` (timed routes), `areas` (where the buses go, for
+ * a school that names places but publishes no times), or both. The check fails a
+ * card with neither.
  */
 export type TransportRoutesCard = {
   headline: string
-  groups: TransportRouteGroup[]
+  groups?: TransportRouteGroup[]
+  areas?: TransportAreaGroup[]
   note?: string
   sources: Source[]
   verify?: string[]
@@ -184,10 +225,10 @@ export type TransportBusOther = {
 
 export type TransportBusService = TransportBusYes | TransportBusOther
 
-/** A fare as printed, with its zone. */
+/** A fare as printed, with its zone when the school prices by zone. */
 export type TransportFare = {
   amount: string
-  zone: string
+  zone?: string
 }
 
 /** The lowest and, when zones differ, the highest full-year round-trip fare. */
@@ -292,7 +333,8 @@ export const WIDE_TRANSPORTATION_CARDS: ReadonlySet<TransportationCardKey> = new
 
 /**
  * Per-school entries live in ./transportation/<slug>.ts. Charlotte Country Day
- * (plan `transportccd`) is the first. A school is ABSENT until researched,
+ * (plan `transportccd`) is the first, Cannon (plan `transportcannon`) the second
+ * and the first with `areas` in place of timed routes. A school is ABSENT until researched,
  * rather than present-and-empty, and with no source-material folder the section
  * never renders on its page.
  */
@@ -304,10 +346,12 @@ import {
   hasOverlay,
   type OverlayFile,
 } from '../lib/localizeData.ts'
+import { cannon } from './transportation/cannon.ts'
 import { charlotteCountryDay } from './transportation/charlotte-country-day.ts'
 
 const PROGRAMS: Record<string, TransportationProgram> = {
   'charlotte-country-day': charlotteCountryDay,
+  cannon,
 }
 
 /* ---------------------------------------------------------- translations -- */

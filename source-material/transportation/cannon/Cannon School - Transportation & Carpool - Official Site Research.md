@@ -1,0 +1,180 @@
+# Cannon School — Transportation & Carpool — Official Site Research
+
+**Provenance.** Read by Claude (`/transportation-and-carpool`, next-school mode) on
+**2026-12-24**, in Claude in Chrome, from cannonschool.org (`textContent`, so accordions
+count) and from documents the school's own pages link to. The school is Cannon School,
+5801 Poplar Tent Road, Concord, NC 28027. Every fact below is from the school's own live
+pages or documents, except where a line is marked as a lead. Figures, times and quotes are
+copied char-for-char. **No student and no bus driver is named here.** Phone numbers are
+left out.
+
+## Sources
+
+All read 2026-12-24. "Local copy" files are in
+`source-material/transportation/_raw/cannon/` (gitignored, outside the school folder).
+
+| ID | Page or file | URL | Local copy |
+|---|---|---|---|
+| C1 | Transportation | https://www.cannonschool.org/cannon-life/transportation | — |
+| C2 | Bus Routes at a Glance (map image on C1) | https://resources.finalsite.net/images/v1784058540/cannonschoolorg/ztyiwne7jrzitgcrnzet/bus_route_image.jpg | bus-route-map.jpg |
+| C3 | Tuition & Affordability (Bus Service panel) | https://www.cannonschool.org/admission/tuition-and-fees | — |
+| C4 | Admission FAQs | https://www.cannonschool.org/admission/admission-faqs | — |
+| C5 | Homepage (fast facts) | https://www.cannonschool.org/ | — |
+| C6 | School Hours | https://www.cannonschool.org/academics/back-to-school-center/school-hours | — |
+| C7 | Morning Drop-off & Afternoon Dismissal | https://www.cannonschool.org/academics/back-to-school-center/morning-drop-off-afternoon-dismissal | — |
+| C8 | Morning drop-off map (PDF linked from C7; created 2025-08-13) | https://resources.finalsite.net/images/v1755097584/cannonschoolorg/ahtunaemjzdzcs7ba6ry/TemporaryAMDropOffUpdatedMap_REV2.pdf | am-drop-off-map.pdf |
+| C9 | Car-line placard (PDF linked from C7; printed "2025-26") | https://resources.finalsite.net/images/v1755027962/cannonschoolorg/fntcnq4r5gqyz8debjw3/carpoolplacard24-25.pdf | carpool-placard.pdf |
+| C10 | Dismissal During Severe Weather | https://www.cannonschool.org/weather | — |
+| C11 | Financial Aid (FAQs) | https://www.cannonschool.org/admission/financial-aid | — |
+| C12 | Careers | https://www.cannonschool.org/about/careers | — |
+| C13 | Contact Us | https://www.cannonschool.org/contact-us | — |
+| C14 | International Student Program | https://www.cannonschool.org/international-student-program | — |
+| C15 | News: Upper School Expansion: Construction & Parking Update for August 2025 | https://www.cannonschool.org/cannon-school-news/details/~board/cannon-news-cougar-news-internal-sources/post/upper-school-expansion-construction-parking-update-for-august-2025 | — |
+| C16 | News: Cannon School Celebrates Completion of Upper School Expansion and Renovation | https://www.cannonschool.org/cannon-school-news/details/~board/cannon-news-cougar-news-internal-sources/post/cannon-school-celebrates-completion-of-upper-school-expansion-and-renovation | — |
+| C17 | 2026-2027 Non-Tuition Fees and Expenses (PDF linked from C3) | https://resources.finalsite.net/images/v1769013407/cannonschoolorg/b5mo6ysxt5kn7i3xfxi4/AllSchool26-27Non-TuitionFeesExpenses.pdf | non-tuition-fees-2026-27.pdf |
+| C18 | Directions | https://www.cannonschool.org/directions | — |
+
+## Bus service
+
+- "Cannon School utilizes a group-stop model to create a more efficient and reliable transportation system by consolidating stops into "hubs", reducing total ride times for students, and improving on-time arrivals." (C1)
+- "Our hubs are part of a dozen bus routes that include Mooresville, Huntersville, Salisbury, Charlotte, Concord East/West, Davidson, The Peninsula, Highland Creek, River Run, Harrisburg, & Birkdale." (C1)
+- "14" "Bus routes with nearly 40 hub stops from Mooresville to South Charlotte" (C5)
+- "Yes, Cannon's buses cover four counties with convenient pick-up points in the Concord, Davidson, Cornelius, Huntersville, University City, and Salisbury areas. Buses stop at The Point, The Peninsula, River Run, Skybrook, Highland Creek, North Stone, and numerous other neighborhoods." (C4)
+- The map (C2) labels eleven areas: Salisbury, Mooresville, Davidson, Cornelius, River Run, Huntersville, Highland Creek, Concord, Charlotte/Concord, Charlotte/University Area, Harrisburg. It shows no routes, stops or times.
+- "A well-defined transportation drop-off policy is enforced for Lower and Middle School riders. All Cannon School bus drivers are CDL certified, and can communicate directly with the director of transportation with route and rider updates if the need arises." (C1)
+
+## Fares
+
+"Bus Service: 2026-2027" (C1). One price for every stop: the page prints no zones.
+
+| Item | As printed |
+|---|---|
+| Round-Trip | "$1,990 first child"; "$1,890 each sibling" |
+| One-Way | "$1,270 first child"; "$1,200 each sibling" |
+| Activity Bus | "$290 per athletic season"; "Fall, Winter, Spring" |
+| Drop-In | "$12.00 daily, one-way" |
+| Drop-In Registration | "$200 one=time annual fee" (the "=" is the page's own typing slip) |
+
+- "Beginning with the 2026-2027 school year, families who plan to use the bus service occasionally will be required to pay a non-refundable registration fee of $200, which will secure your child(ren)’s seat on the bus. This registration fee will accompany the existing $12 one-way charge (“drop-in fee”) that applies each time a student rides the bus." (C1)
+- "Fees for transportation service contracts will be billed twice a year, in September and January. Fees for drop-in charges will appear on your child’s monthly statement. Any student who rides for any reason and does not have a contract (i.e., going home with a friend on the bus) will be billed the drop-in rate." (C3)
+- "Financial Aid does not cover: Bus transportation" (C11)
+- The 2026-2027 Non-Tuition Fees sheet lists no bus fee. (C17)
+
+## Activity bus
+
+- "Round trip and one way options are available as well as an activity bus that caters to the Middle School sports team practice schedule." (C4)
+- "$290 per athletic season", "Fall, Winter, Spring". (C1)
+- No departure time, stop or grade rule is on a public page.
+
+## Signing up
+
+- "Login to the My Cannon Portal to register for bus & drop-in service, view our hub stop locations, and review our transportation policies." (C1)
+- "Bus Service is available, space permitting." (C3)
+- Contact: the Transportation page's Contact Information box reads "There are no constituents to display" (C1). The FAQ says to "contact the Admission Office" (C4); its public email is admission@cannonschool.org (C13).
+- The Careers page advertises for a "Director of Transportation to start immediately" and a "Transportation - Spare Bus Driver". (C12)
+
+## School hours
+
+From the table on C6:
+
+| | Lower School & Middle School | Upper School |
+|---|---|---|
+| Arrival | "Starts at 8:00 a.m."; "Students may arrive as early as 7:30 a.m."; Lower School "Arrivals at 8:10 a.m. or later will be marked tardy"; Middle School "Arrivals at 8:05 a.m. or later will be marked tardy" | "Advisory starts at 8:10 a.m."; "Arrivals at 8:11 a.m. or later will be marked tardy" |
+| Dismissal | "Official dismissal and pick-up begin at 3:00 p.m."; "Early dismissal pick-up: 11:45am" | the same two lines |
+
+- "School begins at 8:05 a.m. and ends at 3:00 p.m. Students may arrive as early as 7:30 a.m." (C4, with no division named)
+
+## Carpool
+
+All from C7.
+
+- Morning: "After entering the traffic circle, pull as far forward as possible as directed by staff." "Stay in your vehicle. Staff will assist students who need help exiting their vehicles." "Have children exit on the right side of the vehicle."
+- "The circulation plan for parents dropping off and picking up their children by car in the traffic circle around Bryant Central Green will remain the same as in past years."
+- Afternoon: "We kindly ask parents to arrive no earlier than 2:30 p.m."
+- "Families will receive this placard which you will fill out with your family name and children's grade levels that you will need to make visible on your dashboard while in the car line." "Once your student(s) is safely in your vehicle, you will place the green sheet on top of your placard to indicate you are all set."
+- "Lower School students will be escorted to their vehicles by staff."
+- "Parents who pick up students by car must proceed through the car line. Parents cannot park in any of the school's parking areas or King’s Crossing to wait for their children."
+- "Do not travel in the center lane, this lane is reserved for staff and faculty."
+- "Buses will not line up in the same order every day. Bus drivers will be stationed outside their buses to help students find and board the correct bus."
+- "Students walking to Kings Crossing will be supervised at the crosswalk."
+
+## Parking and student drivers
+
+- "Student parking remains unchanged at this time." (C15, August 2025)
+- The drop-off map marks a lane for "Through Traffic - Seniors, Faculty and Staff". (C8, August 2025)
+- No public page says which grades may drive, whether a permit is needed or what it costs.
+
+## Weather holds
+
+From C10:
+
+- "Cannon School utilizes a lightning prediction system called ThorGuard." On a Red Alert before or during dismissal, "Cannon will immediately suspend dismissal of students." "Upper School students will not be allowed to exit the school while a Red Alert is active."
+- "The school will utilize e-mail, phone calls, and texts to alert families of the delay and to communicate when the delay has been lifted."
+- "while we do not recommend that parents exit their vehicles to retrieve their children, we will allow parents to come inside and pick up their children and return to their vehicles."
+- If traffic backs onto Poplar Tent Road, families are asked to "utilize the Dorton Park parking area to wait until dismissal resumes."
+
+## Stated two ways
+
+- **Number of bus routes.** C5: "14". C1: "a dozen bus routes".
+- **The $200 drop-in registration.** C1 calls it a "one=time annual fee", so one page says both one-time and annual. It also does not say whether it is per child or per family ("your child(ren)’s seat").
+- **Where morning buses unload.** C7: "to support student safety and improve traffic flow during construction, morning drop-off for bus riders will follow a new route", behind the Gossage Building. C16: the project "was completed in August 2026".
+- **Earliest drop-off.** C6 and C4: "as early as 7:30 a.m." C8: "Morning Drop-Off Operational Hours: 7:00 - 8:30 a.m."
+- **Start of the day.** C4: "School begins at 8:05 a.m." C6: Lower and Middle School "Starts at 8:00 a.m."; Upper School "Advisory starts at 8:10 a.m."
+- **Service area.** C5 reaches "South Charlotte". C1 lists only "Charlotte", and the map's Charlotte labels are "Charlotte/Concord" and "Charlotte/University Area".
+
+## Not found
+
+Checked: C1–C18, the site's own search ("bus", all four result pages; "transportation", "carpool", "parking", "handbook", "driving", "activity bus", "dismissal"), the Back-to-School Center, New Family Resources, each division's student-life page and the athletics site's home page.
+
+- **Hub stop locations and times:** in the My Cannon Portal only (login).
+- **Registration dates:** no opening date, deadline or waitlist.
+- **Activity bus:** no time, stop, or rule on who may ride.
+- **Current handbooks:** none is public. The site's search for "handbook" finds only the 2025–26 backup page.
+- **Student drivers:** no grade, permit or fee.
+- **Late pickup:** no current public rule for when a waiting child moves to after-school care.
+- **Late buses:** no public word on how families learn that a bus is running late.
+- **Refunds:** none stated for a bus contract; the drop-in registration is "non-refundable".
+
+## Held, no card yet
+
+- "Visiting students can ride the Cannon School bus", and visiting international students "do not have permission to operate motor vehicles". (C14)
+- Driving directions to campus from I-85 (C18).
+- "All Cannon School bus drivers are CDL certified." (C1)
+
+## Compare values
+
+| Value | Recorded |
+|---|---|
+| Bus service | yes (route count stated two ways: 14 and "a dozen") |
+| Round-trip fare, first child | $1,990, one price with no zones, 2026–27 |
+| Activity or late bus | not stated (an activity bus runs by athletic season; no departure time is public) |
+| Registration deadline | not stated |
+
+## Leads, not to be printed
+
+- 2025–26 Back-to-School backup page, https://www.cannonschool.org/backup-copy-back-to-school-center: prior-year fares ($1,900 / $1,710; $1,215 / $1,090; activity bus $275; drop-in $10.00); families must opt in to the bus again each year; bus@cannonschool.org.
+- 2025–26 Middle School handbook (PDF): students supervised until 3:15 p.m., then sent to after-school care. After School already prints this rule and dates it.
+- August 2025 Lower School letter (PDF): bus changes go through the portal by 1:00 pm; no buses for JrK and K on the first two days of school.
+- Infographic template page, /bpas/infographic-2-grid: "75% Of Students ride the bus for 20 min or less each day". A site-builder sample dated 2017–2018.
+- The Director of Transportation "Opportunity Statement" linked from Careers returned a 404.
+- Search for local press: nothing about Cannon's buses, car line or parking.
+
+## Method
+
+### First read 2026-12-24 (/transportation-and-carpool)
+
+- Read in the main thread in Chrome. The site answers scripted fetches with a challenge, so pages were fetched same-origin inside a cannonschool.org tab.
+- The map holds eleven labels, counted by eye: Salisbury, Mooresville, Davidson, Cornelius, River Run, Huntersville, Highland Creek, Concord, Charlotte/Concord, Charlotte/University Area, Harrisburg.
+- C7 is live but was written for 2025–26: its map and placard files date from August 2025 and it speaks of construction that has ended. Nothing in the menu links to it; the site's search finds it.
+- C1 names a bus driver beside a quote. The name is left out.
+- Photos on C1 show children with no readable name.
+
+### Re-verification 2026-12-24 (/transportation-and-carpool)
+
+Re-opened C1, C3, C4, C5, C6, C7, C10 and C11 with the cache bypassed. Every fare, date, time and quote a card would print still reads as above. No value moved.
+
+### User decisions 2026-12-24
+
+- **Routes card:** the areas served and the named neighborhood stops (C1, C4) did not fit a card that needed a time at every stop. The no-times layout drawn for them on the design page "Transportation & Carpool Section - Proposal - Cannon" is approved, and plan `transportcannon` builds it.
+- **Route count:** print 14, the homepage's figure, in this section as in School at a Glance. Ask the School still quotes "a dozen".
+- **Drop-off page (C7):** print its general car-line rules, with a note that the page was written during the 2025–26 construction. Leave out the temporary bus unloading spot and ask about it.

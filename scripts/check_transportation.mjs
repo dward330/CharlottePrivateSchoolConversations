@@ -11,17 +11,20 @@
  *
  * Asserts, for every src/data/transportation/<slug>.ts:
  *   1. TILES — a stat tile's value appears char-for-char on one of the school's
- *      cards (a count of routes may instead equal the number of route rows);
+ *      cards (a count of routes instead equals the number of timed route rows);
  *   2. COMPARE — every fare amount, late-bus time and deadline date in `compare`
  *      appears char-for-char on a card, each fare's school year too, and
- *      `busService.routes` equals the number of route rows;
+ *      `busService.routes` equals the number of timed route rows. A school that
+ *      publishes places but no times (`areas`, plan `transportcannon`) has no rows
+ *      to count, so its routes card must print the count: "14 bus routes";
  *   3. TIMES — a route's stop times parse (`7:20 am`) and rise in order, and
  *      every time agrees with its group's direction (`am` / `pm`);
  *   4. FARES — a cost cell with a `$` value names its school year (`2026–27`);
- *   5. QUESTIONS — every NOT STATED cell has a question, and no question
+ *   5. QUESTIONS — every NOT STATED cell or row has a question, and no question
  *      appears twice in askQuestions(). A school with a gap has an `ask` card;
  *   6. NO ALL-GAP CARD — a grid card holds at least one published fact, and no
- *      card is empty;
+ *      card is empty: a routes card has a timed row or a row naming a place, no
+ *      place row is empty, and no place is listed twice in one row;
  *   7. FOLDERS — the data files and the source-material/transportation/<slug>/
  *      folders name the same schools (folders starting with `_` hold raw files
  *      or Compare-only records, and render nothing), and each data file is
@@ -105,6 +108,7 @@ for (const s of slugs)
 const CARD_KEYS = ['routes', 'cost', 'late', 'signup', 'carpool', 'ask']
 let routeCount = 0
 let stopCount = 0
+let placeCount = 0
 let questionCount = 0
 
 for (const slug of slugs) {
@@ -116,21 +120,37 @@ for (const slug of slugs) {
   }
   const bad = (msg) => errors.push(`${slug}: ${msg}`)
   const rows = (p.routes?.groups ?? []).flatMap((g) => g.rows)
+  const areaRows = (p.routes?.areas ?? []).flatMap((g) => g.rows)
   const cards = CARD_KEYS.filter((k) => p[k])
   // Ask the School restates figures inside questions, so it backs nothing.
   const text = cards.filter((k) => k !== 'ask').flatMap((k) => printed(p[k]))
 
+  /** Is `n` this school's route count? Timed rows are counted; with none, the
+   *  routes card must print it. Returns what is wrong, or null. */
+  const routeCountProblem = (n) => {
+    if (rows.length) return n === rows.length ? null : `the routes card holds ${rows.length} route rows`
+    const says = new RegExp(`(?<![\\d.,])${n} (?:bus )?routes\\b`)
+    return p.routes && printed(p.routes).some((s) => says.test(s))
+      ? null
+      : `the routes card has no timed rows and does not print "${n} bus routes"`
+  }
+
   /* 1. tiles */
   for (const s of p.stats) {
-    const isRouteCount = /^\d+$/.test(s.value) && Number(s.value) === rows.length && /route/i.test(s.label)
-    if (!isRouteCount && !appears(s.value, text))
+    if (/^\d+$/.test(s.value) && /\broutes?\b/i.test(s.label)) {
+      const wrong = routeCountProblem(Number(s.value))
+      if (wrong) bad(`stat tile "${s.value}" (${s.label}): ${wrong}`)
+    } else if (!appears(s.value, text)) {
       bad(`stat tile "${s.value}" (${s.label}) is not printed char-for-char on any card`)
+    }
   }
 
   /* 2. compare */
   const { busService, roundTripFare: fare, lateBus, deadline } = p.compare
-  if (busService.status === 'yes' && busService.routes !== rows.length)
-    bad(`compare.busService.routes is ${busService.routes}, but the routes card holds ${rows.length} route rows`)
+  if (busService.status === 'yes') {
+    const wrong = routeCountProblem(busService.routes)
+    if (wrong) bad(`compare.busService.routes is ${busService.routes}, but ${wrong}`)
+  }
   if (fare.status === 'year') {
     for (const [name, f] of [['low', fare.low], ['high', fare.high]])
       if (f && !appears(f.amount, text)) bad(`compare.roundTripFare.${name} "${f.amount}" is not printed on any card`)
@@ -165,9 +185,9 @@ for (const slug of slugs) {
     if (c.value?.includes('$') && !SCHOOL_YEAR.test(c.text)) bad(`cost cell "${c.title}" (${c.value}) names no school year`)
 
   /* 5. questions */
-  const gaps = [p.cost, p.carpool].flatMap((c) => c?.cells ?? []).filter((c) => c.status === 'notStated')
-  for (const c of gaps) if (!c.question?.trim()) bad(`NOT STATED cell "${c.title}" has no question for Ask the School`)
-  if (gaps.length && !p.ask) bad('has a NOT STATED cell but no Ask the School card to carry its question')
+  const gaps = [...areaRows, ...[p.cost, p.carpool].flatMap((c) => c?.cells ?? [])].filter((c) => c.status === 'notStated')
+  for (const c of gaps) if (!c.question?.trim()) bad(`NOT STATED "${c.title ?? c.name}" has no question for Ask the School`)
+  if (gaps.length && !p.ask) bad('has a NOT STATED cell or row but no Ask the School card to carry its question')
   const qs = askQuestions(p)
   for (const q of new Set(qs.filter((x, i) => qs.indexOf(x) !== i))) bad(`Ask the School shows a question twice: "${q}"`)
   questionCount += qs.length
@@ -176,7 +196,13 @@ for (const slug of slugs) {
   for (const k of ['cost', 'carpool'])
     if (p[k] && !p[k].cells.some((c) => c.status !== 'notStated')) bad(`the ${k} card holds no published fact: omit the card`)
   for (const k of ['late', 'signup']) if (p[k] && !p[k].entries.length) bad(`the ${k} card has no entries: omit the card`)
-  if (p.routes && !rows.length) bad('the routes card has no routes: omit the card')
+  if (p.routes && !rows.length && !areaRows.some((r) => r.places?.length))
+    bad('the routes card has no timed route and names no place: omit the card')
+  for (const r of areaRows) {
+    if (r.status !== 'notStated' && !r.places?.length) bad(`routes row "${r.name}" lists no place`)
+    for (const x of new Set((r.places ?? []).filter((x, i, a) => a.indexOf(x) !== i))) bad(`routes row "${r.name}" lists "${x}" twice`)
+    placeCount += r.places?.length ?? 0
+  }
   if (p.ask && !qs.length) bad('the ask card has no questions: omit the card')
 }
 
@@ -187,5 +213,5 @@ if (errors.length) {
   process.exit(1)
 }
 console.log(
-  `✓ check:transportation: ${slugs.length} school(s), ${routeCount} routes, ${stopCount} timed stops, ${questionCount} questions; tiles, Compare values and gaps all agree with the cards`,
+  `✓ check:transportation: ${slugs.length} school(s), ${routeCount} routes, ${stopCount} timed stops, ${placeCount} places without times, ${questionCount} questions; tiles, Compare values and gaps all agree with the cards`,
 )
