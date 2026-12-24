@@ -449,3 +449,22 @@ Nothing below runs until they confirm the wording. For every bug that review fin
   **Default:** build the live version at Step 1.
 - **Card length.** Ten carpool cells. **Default:** ship all. *Walking to Kings Crossing* goes first if
   the user finds it long.
+
+## Implementation notes
+
+Phase 1 built 2026-12-24 on `feat/transportcannon`. What differs from the steps above:
+
+- **Two build commits, not one.** The pills and the places-without-times layout went in first
+  (`2ca43aad`), then Cannon's data. The browser audits then ran with `--since 2ca43aad`, which covers
+  this area on both schools. The `--all` sweeps were not run: the new CSS touches only the `tr-*`
+  classes, which no other area uses.
+- **One title changed.** The `September` entry on *Signing Up* reads "The first bus bill", not "Bus
+  contracts are billed".
+- **The arrows keep a space on each side in the text**, so a copied route still reads
+  "Westminster 7:20 am → Bissell Campus 7:50 am". Country Day's page text is unchanged.
+- **Source links were not opened again in this build.** The pages behind the printed facts were
+  opened and re-verified earlier the same day (the research record, 2026-12-24).
+- **`audit:daterender` reports one string per locale**, Cannon's "December 24, 2026" as-of date. It is
+  untranslated English until Phase 2.
+- **Design project** re-captured at `afba6aab` (artifact version `1798119923-8099`). The proposal page
+  was removed, since Cannon's captured page replaced it.
