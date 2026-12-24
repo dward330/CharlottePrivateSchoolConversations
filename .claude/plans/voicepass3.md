@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2026-12-24
 branch: feat/voicepass3
-prs: []
+prs: [642]
 ---
 
 # Speak with the school, batch 3 of 5 — The Arts and Sports
