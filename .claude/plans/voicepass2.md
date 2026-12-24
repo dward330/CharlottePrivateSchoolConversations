@@ -78,7 +78,7 @@ As in `voicepass.md`, plus:
 ### Phase 1 (2026-12-24)
 
 - **Kept lines:** the user gave none, so all 175 rewrites went in; 172 of 172 passages placed.
-- **Own read:** every change was read old against new. Twenty were adjusted, in the data and in
+- **Own read:** every change was read old against new. Nineteen were adjusted, in the data and in
   `rewrites.json` together: V6072, V5862, V5867, V5358, V5363, V5368a, V5372, V5403, V5395, V6327, V6328,
   V6305, V6943, V6743, V6830, V5120, V8254, V8255, V8203 (V8254 twice).
 - **Country Day's Class of 2025 (V5862, V5867):** the old lines called every National Merit figure a low
