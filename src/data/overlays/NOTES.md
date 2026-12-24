@@ -4529,3 +4529,38 @@ for both, keep the two in Latin letters. ht and ar put them in brackets after th
   te *స్నాతకోత్సవం* may sound too formal for grade 8; hi keeps both English words.
 - **"Seventh and 8th grade"** mixes a word and a digit in it, bn and fa, because the English does (`b5a49c63`, `d58cd5e6`).
 - es "Best Stage Management" is *Mejor Regiduría Estudiantil* in `6487e679`; other Latin lines say *Regidora*.
+
+## Speak with the school, batch 4 (`voicepass4`) — Phase 2, 2026-12-24
+
+221 English strings reworded in Financial Aid, After School, Summer Programs and the Compare lines that restate them
+(105 After School / 96 Financial Aid report / 8 Summer / 7 Compare / 5 Tuition & Aid content blocks per locale). Same
+method and rule as batches 1–3: each is a **revision of its approved predecessor**. No untouched translation changed.
+
+**The five content blocks are in `financial-aid-tuition.content`,** built by `i18n_build_content_overlay.mjs`. In the
+two long tuition-history blocks (`4a6fd4d4`, `97ac78b4`) only the last sentence changed; the quotes are untouched.
+
+**Corrected centrally:** units left in English in the approved text: it `/week`, `/day`, `/month` and "lo stack
+completo", bn `/week` and `/day`, hi and fa `/month` (`ea849f22`, `ab9a5c7b`, `60b3f9b2`). Untouched lines may still carry some.
+
+**Must stay as they are:** `574c468e` (Gaston Day) says funds *may* run out by August. `2e766f31` / `15fafda1`
+(Davidson Day) say a 15:1 ratio is *higher*, meaning more students per adult, and both are about a 2020 page.
+
+**`check:digits`: 4 to review, all kept.** "3rd child" is an ordinal word in hi, fa and ar (`5858aa7e`), and "noon" is
+*दोपहर 12 बजे* in hi (`1da1f181`). `i18n:leaks` lists nothing from this batch.
+
+**Soft spots for a native reviewer:**
+- **"Adaptive experts"** (`121d7494`), a school's own phrase: es *expertos adaptativos*, ht *ekspè ki konn adapte yo*,
+  it *esperti capaci di adattarsi*, bn, hi and te "experts who adapt to the situation".
+- **"Rolling" deadline** (`574c468e`, `9af695ba`): fr *au fil de l'eau*, hi *निरंतर (rolling)*, it *scadenza continua*.
+- **"Not published"** (`bef8b198`, `37eb5440`) stays in English in fr and it, as approved. The it label elsewhere is
+  *Non pubblicato*.
+- **Award / grant / scholarship:** ar *منحة* covers all three. fa now has *کمک‌هزینهٔ اعطایی* for a grant, while untouched
+  labels say *میانگین بورس*. te grant is *గ్రాంట్*, no longer *సహాయం*.
+- **Deposits:** it *acconto* and fa *بیعانه* for a camp, *deposito* and *ودیعه* for enrollment; bn *অগ্রিম জমা* and *জামানত*.
+- **Care terms:** hi *स्कूल-पूर्व देखभाल* can read as "preschool care". fa extended care is *مراقبت تکمیلی*; one untouched
+  Davidson Day question says *مراقبت گسترده*. ar drop-in is *الحضور المباشر*; two Compare notes say *الحضور العارض*.
+- **Camp:** te is *శిబిరం* in Compare too, matching Summer Programs. fr Compare keeps *camps*, the cards say *stages*.
+- **"First responders"** (`5de62fbb`): fr *premiers intervenants*, ar *المستجيبين الأوائل*.
+- hi `b7978482` writes "three million dollars" as *मिलियन*, not lakh. te `77475e79` adds "(rounding)" after *సవరణ*.
+- **"Enrichment"** at Gaston Day (`b45428a9`, `fd8f34b3`) is the English word in bn and it, as at the other schools; untouched
+  Gaston lines may still say *সমৃদ্ধিমূলক* or *arricchimento*.

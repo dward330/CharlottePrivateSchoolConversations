@@ -45,8 +45,8 @@
       ]
     },
     {
-      "t": "“No publicado” señala una falta de transparencia — nunca un juicio de que el programa de ayuda sea escaso o poco acogedor. El colegio da a conocer más de lo que sugiere su página de matrícula: las cifras detalladas están en el Report on Philanthropy.",
-      "of": "47c6ddc6",
+      "t": "“No publicado” solo significa que el colegio no comparte ese detalle públicamente. Nunca significa que el programa de ayuda sea escaso o poco acogedor. El colegio comparte más de lo que sugiere su página de matrícula, y las cifras detalladas están en su Report on Philanthropy.",
+      "of": "bef8b198",
       "at": [
         "providence-day:framing[0].body"
       ]
@@ -198,12 +198,15 @@
         "cannon:sections[2].boxes[2].tag",
         "cannon:sections[3].boxes[1].tag",
         "covenant-day:sections[2].boxes[1].tag",
+        "covenant-day:sections[3].boxes[1].tag",
         "covenant-day:sections[4].boxes[0].tag",
         "davidson-day:sections[2].boxes[2].tag",
         "carmel-christian:sections[2].boxes[1].tag",
+        "carmel-christian:sections[3].boxes[0].tag",
         "carmel-christian:sections[4].boxes[0].tag",
         "carmel-christian:sections[5].boxes[0].tag",
         "hickory-grove-christian:sections[1].boxes[1].tag",
+        "hickory-grove-christian:sections[2].boxes[0].tag",
         "hickory-grove-christian:sections[3].boxes[0].tag",
         "hickory-grove-christian:sections[4].boxes[0].tag",
         "gaston-day:sections[2].boxes[1].tag",
@@ -279,8 +282,8 @@
       ]
     },
     {
-      "t": "No se construye una estimación total: el 52% sin precio supera el umbral del 33%",
-      "of": "e95e03b3",
+      "t": "Sin estimación total: el 52% de los costos no tiene precio publicado, y nuestro límite es del 33%",
+      "of": "e7d7b5f8",
       "at": [
         "providence-day:sections[1].componentsAside"
       ]
@@ -436,8 +439,8 @@
       ]
     },
     {
-      "t": "De veintiún conceptos de costo confirmados, diez tienen precio publicado y once no. Eso deja un 52% sin precio. Este informe solo muestra una estimación total cuando un tercio de los conceptos o menos carecen de precio. Así que aquí no muestra ninguna, en lugar de montar una horquilla con precios que faltan en su mayoría. Existen dos fondos dotados (sección 5) para pagar costes por encima de la matrícula. Su existencia confirma de forma independiente que estos gastos son reales. El colegio dice que la ayuda financiera “may be available for some of these additional costs.”",
-      "of": "4cdd1adb",
+      "t": "De estos veintiún costos, diez tienen precio publicado y once no. Eso deja un 52% sin precio. Solo damos una estimación total cuando a un tercio de los conceptos o menos les falta el precio, así que aquí no hay ninguna. Dos fondos dotados (sección 5) ayudan a pagar costos que van más allá de la matrícula. El colegio también dice que puede haber ayuda financiera disponible para algunos de estos costos adicionales.",
+      "of": "bbc93f50",
       "at": [
         "providence-day:sections[1].componentsNote"
       ]
@@ -591,8 +594,8 @@
       ]
     },
     {
-      "t": "El colegio afirma con claridad que solicitar ayuda **no** influye en que un candidato sea admitido. También indica que comisiones distintas deciden la admisión y la ayuda. El colegio no emplea los términos \"need-blind\" ni \"need-aware\", así que este informe no aplica ninguna de las dos etiquetas.",
-      "of": "d005f7ff",
+      "t": "El colegio dice que solicitar ayuda **no** influye en que un candidato sea admitido. También dice que comisiones distintas deciden la admisión y la ayuda. El colegio no usa los términos \"need-blind\" ni \"need-aware\", así que aquí tampoco los usamos.",
+      "of": "5125fb7e",
       "at": [
         "providence-day:sections[2].boxes[2].body"
       ]
@@ -636,8 +639,8 @@
       ]
     },
     {
-      "t": "de las familias recibe algún tipo de ayuda — la página de matrícula del colegio tal como se publicó por última vez, noviembre de 2026; sin año ni denominador indicados",
-      "of": "b5419073",
+      "t": "de las familias recibe algún tipo de ayuda — según la página de matrícula del colegio tal como se publicó por última vez, noviembre de 2026; no decía de qué año era ni qué familias contaba",
+      "of": "5c03f2cc",
       "at": [
         "providence-day:sections[3].stats[0].label"
       ]
@@ -671,8 +674,8 @@
       ]
     },
     {
-      "t": "La página de matrícula renovada no da ninguna cifra de ayuda; hasta noviembre de 2026 daba una, el ≈21% de las familias. Los números están en el **Report on Philanthropy** anual, en “Enrollment at a Glance”. Ediciones publicadas: **2012–13** $3,105,191 concedidos, media de $12,273, 16% de los estudiantes · **2013–14** $3,013,928, media de $12,664 · **2017–18** $3,683,971, media de $13,695, 16%. No se localizaron cifras comparables posteriores a 2017–18. Una familia que solo lea la página de matrícula nunca encontraría nada de esto — es un hallazgo sobre dónde está la información, no una falta de transparencia.",
-      "of": "1ac13f96",
+      "t": "La página de matrícula no da ahora ninguna cifra de ayuda; hasta noviembre de 2026 daba una, el ≈21% de las familias. Los números están en el **Report on Philanthropy** anual del colegio, en “Enrollment at a Glance”. Ediciones publicadas: **2012–13** $3,105,191 concedidos, media de $12,273, 16% de los estudiantes · **2013–14** $3,013,928, media de $12,664 · **2017–18** $3,683,971, media de $13,695, 16%. Las cifras comparables más recientes que tenemos aquí son de 2017–18. Es fácil pasar por alto estos números si solo se lee la página de matrícula.",
+      "of": "0dbb57b3",
       "at": [
         "providence-day:sections[3].boxes[0].body"
       ]
@@ -699,22 +702,22 @@
       ]
     },
     {
-      "t": "Las ediciones históricas cuentan **estudiantes** con ayuda (16%); la página de matrícula, tal como se publicó por última vez en noviembre de 2026, contaba **familias** que recibían ayuda (≈21%). Unidades distintas, bases distintas — el aparente paso del 16% al 21% no puede leerse como un aumento de alcance. Puede ser un artefacto del cambio de unidad, ser enteramente real, o una mezcla de ambas cosas. Este informe renuncia a conciliarlas.",
-      "of": "39d83148",
+      "t": "Los informes más antiguos cuentan **estudiantes** que reciben ayuda (16%). La página de matrícula, tal como se publicó por última vez en noviembre de 2026, contaba **familias** que recibían ayuda (≈21%). Como son grupos distintos, el paso de 16% → 21% no indica que la ayuda llegue ahora a más personas. El cambio puede venir de la nueva forma de contar, de un crecimiento real o de ambas cosas.",
+      "of": "dbb2d3c9",
       "at": [
         "providence-day:sections[3].boxes[2].body"
       ]
     },
     {
-      "t": "Una discrepancia interna, señalada y no resuelta",
-      "of": "30e85012",
+      "t": "Dos cifras de ayuda para el mismo año",
+      "of": "d4d4bd81",
       "at": [
         "providence-day:sections[3].boxes[3].title"
       ]
     },
     {
-      "t": "El Report on Philanthropy de 2012–13 da dos cifras. Su página de matriculación indica **$3,105,191** como total de ayuda concedida. Su desglose de gastos, una página después, muestra **$3,092,165** como partida de ayuda financiera. Es una diferencia de **$13,026**, y el colegio publicó las dos en el mismo documento. Este informe reproduce ambas. Lo más probable es que respondan a bases contables distintas, pero el colegio no lo dice y deducirlo sería una conjetura.",
-      "of": "db509d98",
+      "t": "El Report on Philanthropy de 2012–13 da dos cifras. Su página de matriculación muestra **$3,105,191** como total de ayuda concedida. Su desglose de gastos, una página después, muestra **$3,092,165** para ayuda financiera. Lo más probable es que la diferencia de **$13,026** se deba a dos formas de contabilizar, pero el colegio no lo dice, así que mostramos ambas.",
+      "of": "9a6ff491",
       "at": [
         "providence-day:sections[3].boxes[3].body"
       ]
@@ -806,8 +809,8 @@
       ]
     },
     {
-      "t": "La **Gilmer L. Murdock, Jr. Endowment** y **The Latchwood Endowment** existen específicamente para ayudar a estudiantes con necesidad demostrada a pagar costes por encima de la matrícula. Sus descripciones publicadas mencionan clases de refuerzo, clases de repaso, calculadoras, excursiones, equipamiento deportivo, campamentos de equipo, torneos y cuotas de comedor y actividades. Son los mismos tipos de costes que aparecen sin precio en la sección 2. La existencia de estos fondos confirma que esos costes son reales.",
-      "of": "065b362a",
+      "t": "La **Gilmer L. Murdock, Jr. Endowment** y **The Latchwood Endowment** existen específicamente para ayudar a estudiantes con necesidad demostrada a pagar costos que van más allá de la matrícula. Sus descripciones publicadas mencionan clases de refuerzo, clases de repaso, calculadoras, excursiones, equipamiento deportivo, campamentos de equipo, torneos y cuotas de comedor y actividades. Son los mismos tipos de costos que aparecen sin precio en la sección 2, así que téngalos en cuenta en su presupuesto.",
+      "of": "8d6638e6",
       "at": [
         "providence-day:sections[4].boxes[1].body"
       ]
@@ -834,8 +837,8 @@
       ]
     },
     {
-      "t": "No hay matrícula indexada ni variable · ni descuento de matrícula por hermanos (el autobús sí tiene tarifas más bajas para hermanos) · ni descuento para clero, militares o servicios de emergencia · ni programa general de méritos · ni ninguna cifra sobre cuántas ayudas concede al año cada fondo con nombre propio o cuánto vale una ayuda típica · ni indicación de si una ayuda de un fondo con nombre propio se suma a una ayuda por necesidad o la sustituye. Que un descuento no esté publicado no prueba que no exista — varios suelen tratarse caso por caso.",
-      "of": "6634ed57",
+      "t": "Sin matrícula indexada ni variable · sin descuento de matrícula por hermanos (el autobús sí tiene tarifas más bajas para hermanos) · sin descuento para clero, militares o servicios de emergencia · sin programa general de méritos · sin ninguna cifra sobre cuántas ayudas concede al año cada fondo con nombre propio o cuánto vale una ayuda típica · sin indicación de si una ayuda de un fondo con nombre propio se suma a una ayuda por necesidad o la sustituye. Aun así, es posible que el colegio ofrezca algo de esto, ya que varios de estos puntos suelen tratarse caso por caso.",
+      "of": "5de62fbb",
       "at": [
         "providence-day:sections[4].boxes[3].body"
       ]
@@ -907,8 +910,8 @@
       ]
     },
     {
-      "t": "Se publica la estructura; no las condiciones, la comisión ni el interés asociados.",
-      "of": "9ab9bc11",
+      "t": "El colegio publica cómo se estructura el plan, pero no sus condiciones, comisión ni interés.",
+      "of": "66255ed2",
       "at": [
         "providence-day:sections[5].plans[1].detail",
         "providence-day:sections[5].plans[2].detail",
@@ -955,8 +958,8 @@
       ]
     },
     {
-      "t": "El depósito de **$2,500** no es reembolsable. Reserva la plaza de un estudiante admitido y se descuenta del coste total de la matrícula. El texto publicado por el colegio deja claro que no se devuelve si una familia se da de baja tras firmar. No dice qué más debe, si es que debe algo, una familia que se da de baja más adelante en el curso.",
-      "of": "6c8f95e3",
+      "t": "El depósito de **$2,500** no es reembolsable. Reserva la plaza de un estudiante admitido y se descuenta del costo total de la matrícula. No se devuelve si una familia se da de baja tras firmar. El colegio no dice qué más debe, si es que debe algo, una familia que se da de baja más adelante en el curso.",
+      "of": "aa6fe96b",
       "at": [
         "providence-day:sections[5].boxes[0].body"
       ]
@@ -1032,8 +1035,8 @@
       ]
     },
     {
-      "t": "El total de ayuda concedida pasó de **$3,105,191 (2012–13)** a **$3,683,971 (2017–18)**, con una caída intermedia a $3,013,928 en 2013–14. La ayuda media subió de $12,273 a $13,695; el porcentaje de estudiantes se mantuvo en el 16% en ambos extremos. La matrícula creció de 1,552 a 1,627 estudiantes en ese periodo. No se localizaron cifras comparables posteriores a 2017–18. El valor de mercado de la dotación pasó de $6,486,512 (junio de 2013) a $14,029,707 (junio de 2018); el marco estratégico del colegio fija un objetivo de $55M para 2030. La historia de donaciones del colegio dice que la Charging Forward Campaign (concluida en diciembre de 2018, más de $27.8 millones) “doubled the school's endowment.”",
-      "of": "00589cfd",
+      "t": "El total de ayuda concedida pasó de **$3,105,191 (2012–13)** a **$3,683,971 (2017–18)**, con una caída intermedia a $3,013,928 en 2013–14. La ayuda media subió de $12,273 a $13,695; el porcentaje de estudiantes se mantuvo en el 16% en ambos extremos. La matrícula creció de 1,552 a 1,627 estudiantes en ese periodo. Las cifras comparables más recientes que tenemos aquí son de 2017–18. El valor de mercado de la dotación pasó de $6,486,512 (junio de 2013) a $14,029,707 (junio de 2018); el marco estratégico del colegio fija un objetivo de $55M para 2030. El colegio dice que su Charging Forward Campaign (concluida en diciembre de 2018, más de $27.8 millones) duplicó la dotación.",
+      "of": "e641f30b",
       "at": [
         "providence-day:sections[6].boxes[0].body"
       ]
@@ -1130,8 +1133,8 @@
       ]
     },
     {
-      "t": "“No publicado” señala una falta de transparencia — nunca un juicio de que el programa de ayuda sea escaso o poco acogedor.",
-      "of": "e0760093",
+      "t": "“No publicado” solo significa que el colegio no ha publicado la respuesta. Nunca es un juicio de que el programa de ayuda sea escaso o poco acogedor.",
+      "of": "37eb5440",
       "at": [
         "charlotte-latin:framing[0].body",
         "charlotte-christian:framing[0].body",
@@ -1152,8 +1155,8 @@
       ]
     },
     {
-      "t": "Ayuda a la matrícula para estudiar en este colegio — no la FAFSA, el CSS Profile ni el dinero por méritos universitarios. No es asesoramiento financiero. Alrededor del 75% de las preguntas de esta serie pudieron responderse a partir de fuentes publicadas.",
-      "of": "11f6dc28",
+      "t": "Ayuda a la matrícula para estudiar en este colegio — no la FAFSA, el CSS Profile ni el dinero por méritos universitarios. No es asesoramiento financiero. Las fuentes publicadas responden aproximadamente al 75% de las preguntas de esta serie.",
+      "of": "e39076dc",
       "at": [
         "charlotte-latin:framing[2].body"
       ]
@@ -1188,8 +1191,8 @@
       ]
     },
     {
-      "t": "Cuatro franjas cubren todo el tramo declarado, de Transitional Kindergarten a grado 12, así que ningún curso queda sin precio. El colegio encabeza la tabla con \"These fees are from the 2026-27 school year.\" La matrícula incluye la mayoría de las tasas de asignatura y laboratorio. Los libros de texto están incluidos en TK–5. En los grados 6–12 son un gasto adicional, y ese importe no se publica.",
-      "of": "7fe3ecc3",
+      "t": "Cuatro franjas de precios cubren todos los grados, de Transitional Kindergarten a grado 12. Las cuotas son para el año escolar 2026-27. La matrícula incluye la mayoría de las tasas de asignatura y laboratorio. Los libros de texto están incluidos en TK–5. En los grados 6–12 son un gasto adicional, y ese importe no se publica.",
+      "of": "930c114a",
       "at": [
         "charlotte-latin:sections[0].figureNote"
       ]
@@ -1209,8 +1212,8 @@
       ]
     },
     {
-      "t": "No se construye una estimación total: el 43% sin precio supera el umbral del 33%",
-      "of": "bebf6ea1",
+      "t": "Sin estimación total: el 43% de los costos no tiene precio publicado, y nuestro límite es del 33%",
+      "of": "83dc306e",
       "at": [
         "charlotte-latin:sections[1].componentsAside"
       ]
@@ -1300,8 +1303,8 @@
       ]
     },
     {
-      "t": "Ocho conceptos tienen precio para 2026–27. Los otros seis no tienen tarifa publicada. El propio plan estratégico del colegio confirma que estos gastos son reales: las familias “often arrive with tuition assistance but are unprepared for the additional costs … including the costs of athletics, school trips, and other activities.”",
-      "of": "472d94a6",
+      "t": "Ocho conceptos tienen precio para 2026–27. Los otros seis no tienen tarifa publicada. En su plan estratégico, el colegio dice que las familias a menudo llegan con ayuda para la matrícula, pero sin estar preparadas para los costos adicionales, como el deporte, los viajes escolares y otras actividades.",
+      "of": "d2fcc058",
       "at": [
         "charlotte-latin:sections[1].componentsNote"
       ]
@@ -1335,8 +1338,8 @@
       ]
     },
     {
-      "t": "SIN EVIDENCIA PUBLICADA — SE ASUME QUE NO SE COBRA",
-      "of": "2df6482d",
+      "t": "NO FIGURA EN LA LISTA, ASÍ QUE NO SE CUENTA COMO CARGO",
+      "of": "c391af6f",
       "at": [
         "charlotte-latin:sections[1].boxes[2].tag"
       ]
@@ -1356,8 +1359,8 @@
       ]
     },
     {
-      "t": "El objetivo 5.1 del plan estratégico publicado compromete al colegio a “conduct a comprehensive audit of the full costs of a Latin education, including tuition, trips, extracurricular programs, and out of school experiences.” Una familia que haga estas preguntas está pidiendo algo que el colegio ya ha dicho que quiere elaborar.",
-      "of": "25b5ea80",
+      "t": "El propio colegio planea estudiarlo. El objetivo 5.1 de su plan estratégico es una auditoría integral de los costos completos de una educación en Latin. Abarcaría la matrícula, los viajes, los programas extracurriculares y las experiencias fuera del colegio. Así que son preguntas que el colegio ya quiere responder.",
+      "of": "e84fd777",
       "at": [
         "charlotte-latin:sections[1].boxes[3].body"
       ]
@@ -1448,8 +1451,8 @@
       ]
     },
     {
-      "t": "El colegio define la necesidad con claridad: “the difference between tuition and the family’s ability to pay for tuition.” Afirma que “strives to cover 100% of the identified family’s need” — una aspiración, no una garantía, y aquí no se lee como la promesa de ninguna ayuda concreta. Una **Financial Aid Committee** realiza la revisión y toma la decisión.",
-      "of": "a08fc97f",
+      "t": "El colegio define la necesidad como la diferencia entre la matrícula y lo que la familia puede pagar. Dice que se esfuerza por cubrir el 100% de la necesidad que identifica. Es una meta, no una garantía de ninguna ayuda concreta. Una **Financial Aid Committee** realiza la revisión y toma la decisión.",
+      "of": "17119a82",
       "at": [
         "charlotte-latin:sections[2].boxes[1].body"
       ]
@@ -1462,8 +1465,8 @@
       ]
     },
     {
-      "t": "El documento publicado de preguntas y respuestas sobre ayuda financiera indica que una familia solicitante puede esperar “**a need-blind decision**” — la afirmación más clara disponible de que solicitar ayuda se describe como algo que no afecta a la resolución de admisión.",
-      "of": "43143091",
+      "t": "El colegio dice que una familia solicitante puede esperar una decisión **need-blind**. En otras palabras, solicitar ayuda no afecta la decisión de admisión.",
+      "of": "b606fb54",
       "at": [
         "charlotte-latin:sections[2].boxes[2].body"
       ]
@@ -1476,8 +1479,8 @@
       ]
     },
     {
-      "t": "una transparencia inusualmente amplia para una página pública",
-      "of": "f67fd99d",
+      "t": "el colegio comparte aquí una cantidad de detalles poco común",
+      "of": "c380d9e4",
       "at": [
         "charlotte-latin:sections[3].note"
       ]
@@ -1525,22 +1528,22 @@
       ]
     },
     {
-      "t": "La página de matrícula da cuatro cifras de 2024–25: total concedido **$3.25M** · la ayuda como el **6%** del presupuesto operativo · ayuda media de **$17,900** · **36 estudiantes repartidos en 17 becas dotadas**. Otras dos páginas dan otros totales: **$3.125M** ofrecidos en 2021–22 (plan estratégico) y \"over three million dollars\" sin año (página de políticas). Este informe no suma estas cifras entre sí ni las trata como una tendencia. Proceden de páginas distintas y de años distintos, y una no tiene año en absoluto.",
-      "of": "417eb14e",
+      "t": "La página de matrícula da cuatro cifras de 2024–25: total concedido **$3.25M** · la ayuda como el **6%** del presupuesto operativo · ayuda media de **$17,900** · **36 estudiantes repartidos en 17 becas dotadas**. El colegio da también otros dos totales: **$3.125M** ofrecidos en 2021–22 (plan estratégico) y más de tres millones de dólares, sin año (página de políticas). Son de años distintos, así que no los sume ni los lea como una tendencia.",
+      "of": "b7978482",
       "at": [
         "charlotte-latin:sections[3].boxes[0].body"
       ]
     },
     {
-      "t": "EL PORCENTAJE DE PARTICIPACIÓN TIENE DENOMINADOR PERO NO AÑO",
-      "of": "d7869b89",
+      "t": "EL PORCENTAJE DE ESTUDIANTES CON AYUDA NO TIENE AÑO",
+      "of": "58fb2f52",
       "at": [
         "charlotte-latin:sections[3].boxes[1].tag"
       ]
     },
     {
-      "t": "El dato que la mayoría de las familias busca primero **sí** está publicado. Aparece en el sitio del plan estratégico, un sitio web distinto del de admisiones, como \"14% of students receiving some funding.\" Está claro sobre qué grupo se calcula el porcentaje, y es el grupo correcto. Es un porcentaje de **estudiantes**, no de solicitantes ni de quienes presentan documentación. Los porcentajes de esos grupos son distintos y normalmente parecen mayores. No lleva año. Aparece junto a una cifra etiquetada como 2021–22, pero estar junto a una cifra fechada no le da ese año, y este informe no la trata así.",
-      "of": "58e87a24",
+      "t": "El dato que la mayoría de las familias busca primero **sí** está publicado. En el sitio de su plan estratégico, el colegio dice que el 14% de los estudiantes recibe algún tipo de financiación. Es un porcentaje de todos los **estudiantes**, no de los solicitantes ni de las familias que pidieron ayuda, grupos en los que el porcentaje suele parecer mayor. El colegio no indica de qué año es. La cifra de al lado es de 2021–22, pero esta podría no serlo.",
+      "of": "a9320862",
       "at": [
         "charlotte-latin:sections[3].boxes[1].body"
       ]
@@ -1623,8 +1626,8 @@
       ]
     },
     {
-      "t": "De cada fondo con nombre propio, el registro público no indica la cuantía de la ayuda ni cuántas se conceden al año. Tampoco dice si una beca puede mantenerse junto a una ayuda por necesidad. La única cifra publicada es que **36 estudiantes tenían ayudas de 17 becas dotadas en 2024–25**. Eso muestra a cuántos estudiantes llegan los fondos, no la cuantía de una ayuda. Conviene preguntar para qué becas se consideraría a un solicitante y si una beca reduce la ayuda por necesidad.",
-      "of": "b16018ec",
+      "t": "El colegio no publica la cuantía de la ayuda de cada fondo con nombre propio ni cuántas se conceden al año. Tampoco dice si una beca puede mantenerse junto a una ayuda por necesidad. Sí dice que **36 estudiantes tenían ayudas de 17 becas dotadas en 2024–25**. Eso muestra a cuántos estudiantes llegan los fondos, no la cuantía de una ayuda. Pregunte para qué becas se consideraría a un solicitante y si una beca reduce la ayuda por necesidad.",
+      "of": "e2236667",
       "at": [
         "charlotte-latin:sections[4].boxes[2].body"
       ]
@@ -1638,8 +1641,8 @@
       ]
     },
     {
-      "t": "Descuentos por hermanos · exención de matrícula para empleados · descuentos para clero, militares o servicios de emergencia · un programa de matrícula indexada o variable · si las ayudas por méritos pueden mantenerse junto a la ayuda por necesidad. Cada punto se registra como no publicado, no como no ofrecido.",
-      "of": "f522a006",
+      "t": "Descuentos por hermanos · exención de matrícula para empleados · descuentos para clero, militares o servicios de emergencia · un programa de matrícula indexada o variable · si las ayudas por méritos pueden mantenerse junto a la ayuda por necesidad. El colegio no publica estos puntos, lo que no significa que no los ofrezca.",
+      "of": "df92c30d",
       "at": [
         "charlotte-latin:sections[4].boxes[3].body"
       ]
@@ -1749,8 +1752,8 @@
       ]
     },
     {
-      "t": "Las páginas públicas no dicen qué debe una familia si se da de baja o se marcha a mitad de curso. No dan ningún calendario de reembolsos ni dicen a partir de cuándo es exigible la matrícula anual completa, asista o no el estudiante. El Tuition Refund Plan opcional, al 0.53% de la matrícula, da a entender que una familia sigue debiendo algo tras una baja, ya que para eso existen esos planes. Pero las condiciones en sí no constan públicamente. **Es el punto no publicado con más consecuencias de todo este informe;** conviene leer el contrato con atención antes de firmar.",
-      "of": "7876fe7f",
+      "t": "Las páginas públicas no dicen qué debe una familia si se da de baja o se marcha a mitad de curso. No dan ningún calendario de reembolsos ni dicen a partir de cuándo es exigible la matrícula anual completa, asista o no el estudiante. El Tuition Refund Plan opcional, al 0.53% de la matrícula, da a entender que una familia sigue debiendo algo tras una baja, ya que para eso existen esos planes. Pero el colegio no publica las condiciones en sí. **Pregunte cuánto debería si se da de baja. Es la pregunta más importante antes de matricular a su hijo o hija,** y lea el contrato con atención antes de firmar.",
+      "of": "30eaf613",
       "at": [
         "charlotte-latin:sections[5].boxes[2].body"
       ]
@@ -1817,29 +1820,29 @@
       ]
     },
     {
-      "t": "El colegio publica el objetivo de cubrir hasta el 100% de la necesidad demostrada y un porcentaje de estudiantes que reciben algún tipo de financiación. No publica nada para las familias que están por encima del umbral de ayuda y a las que aun así les costaría pagar la matrícula completa. No publica ninguna matrícula indexada (un precio fijado según los ingresos familiares), ninguna iniciativa para rentas medias ni orientación sobre dónde cae ese umbral. Es un vacío de publicación, no una declaración sobre a quién sirve el colegio.",
-      "of": "8c9d09ab",
+      "t": "El colegio dice que su meta es cubrir hasta el 100% de la necesidad demostrada, y da el porcentaje de estudiantes que reciben algún tipo de financiación. No publica orientación para las familias que están por encima del umbral de ayuda y a las que aun así les costaría pagar la matrícula completa. No menciona una matrícula indexada (un precio fijado según los ingresos familiares), un programa para ingresos medios ni dónde cae ese umbral. Eso no dice nada sobre a quién sirve el colegio, así que pregunte a la oficina de ayuda financiera.",
+      "of": "f14f4656",
       "at": [
         "charlotte-latin:sections[6].boxes[2].body"
       ]
     },
     {
-      "t": "DOS RIESGOS DE NAVEGACIÓN",
-      "of": "bc5269dc",
+      "t": "DOS COSAS QUE COMPROBAR",
+      "of": "5d5746df",
       "at": [
         "charlotte-latin:sections[6].boxes[3].tag"
       ]
     },
     {
-      "t": "**Sigue circulando una página desactualizada.** La página de matrícula activa fija la fecha límite de ayuda el 15 de enero de 2027. Pero los buscadores siguen mostrando texto guardado de esa misma dirección con el 15 de enero de 2026. Conviene abrir la página directamente en lugar de fiarse del fragmento del buscador. **La dirección de contacto está mal escrita en un documento**. El documento \"How to Apply for Financial Aid\" del colegio da una dirección de correo cuyo dominio tiene dos letras intercambiadas. La página de matrícula tiene la dirección correcta, así que conviene usar esa.",
-      "of": "b1bf3618",
+      "t": "**Compruebe la fecha límite en la propia página de matrícula del colegio.** Allí la fecha límite de ayuda es el 15 de enero de 2027. Es posible que los buscadores sigan mostrando un texto anterior de esa página que dice 15 de enero de 2026. **Use la dirección de correo de la página de matrícula.** La que aparece en el documento \"How to Apply for Financial Aid\" del colegio tiene dos letras intercambiadas.",
+      "of": "6d716e7c",
       "at": [
         "charlotte-latin:sections[6].boxes[3].body"
       ]
     },
     {
-      "t": "Ninguna puede responderse a partir de fuentes publicadas y todas afectan de forma sustancial a lo que una familia paga o recibe.",
-      "of": "ce4e6875",
+      "t": "El colegio no publica estas respuestas, y cada una afecta a lo que una familia paga o recibe.",
+      "of": "fc330814",
       "at": [
         "charlotte-latin:sections[6].questionsNote",
         "charlotte-country-day:sections[5].questionsNote",
@@ -1995,15 +1998,16 @@
       ]
     },
     {
-      "t": "Qué incluye la matrícula — dicho en positivo",
-      "of": "f0c7108c",
+      "t": "Lo que incluye la matrícula",
+      "of": "96f91808",
       "at": [
-        "charlotte-christian:sections[0].boxes[0].title"
+        "charlotte-christian:sections[0].boxes[0].title",
+        "cannon:sections[0].bullets[2]"
       ]
     },
     {
-      "t": "De forma poco habitual, el colegio lo detalla: la comida diaria a cargo de un servicio de restauración contratado · los libros de texto y las novelas de lengua · el soporte tecnológico y un dispositivo asignado (iPad en los grados 5–8, MacBook Air en Upper School) · el retiro de vida espiritual de dos días de Middle y Upper School y las excursiones · las togas y birretes de los graduados.",
-      "of": "160dafca",
+      "t": "El colegio dice que la matrícula cubre: el almuerzo diario a cargo de un servicio de alimentación contratado · los libros de texto y las novelas de lengua · el soporte tecnológico y un dispositivo asignado (iPad en los grados 5–8, MacBook Air en Upper School) · el retiro de vida espiritual de dos días de Middle y Upper School y las excursiones · las togas y birretes de los graduados.",
+      "of": "4dc68140",
       "at": [
         "charlotte-christian:sections[0].boxes[0].body"
       ]
@@ -2040,8 +2044,8 @@
       ]
     },
     {
-      "t": "Estimación total construida: muy por debajo del umbral del 33%",
-      "of": "e9f9a019",
+      "t": "Hay suficientes precios para una estimación total, muy dentro de nuestro umbral del 33%",
+      "of": "63ddd703",
       "at": [
         "charlotte-christian:sections[1].componentsAside"
       ]
@@ -2152,8 +2156,8 @@
       ]
     },
     {
-      "t": "La cuota de matriculación de $1,500 por estudiante no es reembolsable, pero se aplica al saldo de la matrícula. La cuota de fraccionamiento de $300 incluye el Tuition Protection Program obligatorio de $250, lo que deja una diferencia de $50. El colegio no publica ninguna cuota de participación deportiva ni un cuadro de tarifas de bellas artes. Eso no equivale a confirmar que esos costes no existan.",
-      "of": "e4670697",
+      "t": "La cuota de matriculación de $1,500 por estudiante no es reembolsable, pero se aplica al saldo de la matrícula. La cuota de pago a plazos de $300 incluye el Tuition Protection Program obligatorio de $250, lo que deja una diferencia de $50. El colegio no publica una cuota de participación deportiva ni un cuadro de tarifas de bellas artes, así que pregunte si hay costos por alguno de los dos.",
+      "of": "adf8d4a1",
       "at": [
         "charlotte-christian:sections[1].componentsNote"
       ]
@@ -2271,15 +2275,15 @@
       ]
     },
     {
-      "t": "RIESGO DOCUMENTAL",
-      "of": "8cdb01bb",
+      "t": "LAS INSTRUCCIONES DAN DOS VERSIONES",
+      "of": "b5bb340d",
       "at": [
         "charlotte-christian:sections[2].boxes[1].tag"
       ]
     },
     {
-      "t": "La hoja de instrucciones de 2026–27 enuncia el requisito de documentación **dos veces, y ambas versiones no coinciden**. Una pide la declaración de 2024, más la de 2025 cuando esté disponible y un W-2 de 2025. La otra pide la declaración de 2025, o la de 2024 con los W-2 de 2025. Este informe no elige ninguna; conviene confirmarlo con el colegio.",
-      "of": "dd0c9b32",
+      "t": "La hoja de instrucciones de 2026–27 da el requisito de documentación **dos veces, y las dos versiones son distintas**. Una pide la declaración de 2024, más la de 2025 cuando esté disponible y un W-2 de 2025. La otra pide la declaración de 2025, o la de 2024 con los W-2 de 2025. Pregunte al colegio cuál debe seguir.",
+      "of": "f8a48bb3",
       "at": [
         "charlotte-christian:sections[2].boxes[1].body"
       ]
@@ -2390,8 +2394,8 @@
       ]
     },
     {
-      "t": "Las familias siguen siendo responsables del resto de la matrícula y de todas las cuotas. No se publica ninguna ayuda media ni mediana, ni ningún dato de alcance — el techo es la única cifra de ayuda que consta públicamente.",
-      "of": "c4c54730",
+      "t": "Las familias siguen siendo responsables del resto de la matrícula y de todas las cuotas. El colegio no publica una ayuda media ni mediana, ni cuántas familias reciben ayuda. El techo es la única cifra de ayuda que da.",
+      "of": "1855717f",
       "at": [
         "charlotte-christian:sections[3].figureNote"
       ]
@@ -2512,8 +2516,8 @@
       ]
     },
     {
-      "t": "AVISO DE VIGENCIA — CONDICIONES CONTRACTUALES ETIQUETADAS COMO 2023–24",
-      "of": "eeb1495d",
+      "t": "POR FAVOR, COMPRUEBE — ESTAS CONDICIONES DEL CONTRATO SON DE 2023–24",
+      "of": "ebfde1a5",
       "at": [
         "charlotte-christian:sections[4].boxes[0].tag"
       ]
@@ -2568,8 +2572,8 @@
       ]
     },
     {
-      "t": "El punto débil de la sección 4 es el alcance de la ayuda y la cuantía de las ayudas. El techo del 50% está publicado, pero no el total concedido, ni el porcentaje de estudiantes, ni una media, ni una mediana. Sí se publican las donaciones recibidas en el fondo de ayuda: $48,422 en 2020–21, que bajan a $23,798 en 2024–25. Pero el dinero recibido no es el dinero concedido, y no deben leerse el uno por el otro.",
-      "of": "1a0dfbe2",
+      "t": "La sección 4 no puede mostrar a cuántas familias llega la ayuda ni de qué cuantía es. El colegio publica su techo del 50%, pero no el total concedido, el porcentaje de estudiantes, la media ni la mediana. Sí publica las donaciones que recibió su fondo de ayuda: $48,422 en 2020–21, que bajan a $23,798 en 2024–25. Ese es dinero donado al fondo, no dinero concedido a las familias.",
+      "of": "768ad4d0",
       "at": [
         "charlotte-christian:sections[5].boxes[1].body"
       ]
@@ -2939,8 +2943,8 @@
       ]
     },
     {
-      "t": "MACS publica los datos de ayuda **solo a nivel de toda la diócesis, nunca por centro**. No hay ningún porcentaje publicado de alumnado de CCHS que recibe ayuda, ni el total de ayuda concedida en CCHS, ni una ayuda media. Esto es una forma de divulgar la información, no una laguna de la investigación — las cifras no se publican en ningún sitio para este centro en concreto.",
-      "of": "7cd884da",
+      "t": "MACS publica los datos de ayuda **solo a nivel de toda la diócesis, nunca por escuela**. No hay ningún porcentaje publicado de estudiantes de CCHS que reciben ayuda, ni el total de ayuda concedida en CCHS, ni una ayuda media. MACS informa sobre la diócesis en su conjunto, así que estas cifras no se publican para esta escuela por separado.",
+      "of": "ad169673",
       "at": [
         "charlotte-catholic:sections[3].boxes[0].body"
       ]
@@ -2999,8 +3003,8 @@
       ]
     },
     {
-      "t": "CCHS y MACS no publican **ninguna beca por mérito** propia. No aparece ninguna ayuda por mérito académico, deportivo o artístico en ningún punto del material publicado. Aquí la ayuda es por necesidad (FIT), por estatus parroquial (la tarifa católica y los descuentos por varios hijos) o de financiación estatal.",
-      "of": "000593c1",
+      "t": "CCHS y MACS no publican **ninguna beca por méritos** propia. La escuela no menciona ayudas por méritos académicos, deportivos o artísticos. Aquí la ayuda es por necesidad (FIT), por estatus parroquial (la tarifa católica y los descuentos por varios hijos) o de financiación estatal.",
+      "of": "723e367a",
       "at": [
         "charlotte-catholic:sections[4].boxes[0].body"
       ]
@@ -3214,8 +3218,8 @@
       ]
     },
     {
-      "t": "Cinco franjas cubren los 14 cursos — el colegio nunca ha fijado precios por curso individual. La matrícula cubre “the core educational experience including technology”, según la formulación del propio colegio. Las tarifas de 2025–26 son cifras publicadas por el colegio, recuperadas de copias archivadas de la página de matrícula.",
-      "of": "be6cee79",
+      "t": "Cinco franjas de precios cubren los 14 grados, así que no hay un precio aparte para cada grado. El colegio dice que la matrícula cubre la experiencia educativa básica, incluida la tecnología. Las tarifas de 2025–26 son las del propio colegio, tomadas de copias archivadas de su página de matrícula.",
+      "of": "e94344e8",
       "at": [
         "charlotte-country-day:sections[0].figureNote"
       ]
@@ -3299,8 +3303,8 @@
       ]
     },
     {
-      "t": "No se elabora estimación total: 21% sin precio, más un 21% solo con un rango",
-      "of": "9f302d24",
+      "t": "Sin estimación total: el 21% de los costos no tiene precio publicado, y otro 21% solo tiene un rango",
+      "of": "10d2c905",
       "at": [
         "charlotte-country-day:sections[1].componentsAside"
       ]
@@ -3485,8 +3489,8 @@
       ]
     },
     {
-      "t": "No hay proceso de recurso · ni política ante un cambio de circunstancias a mitad de curso. **Riesgo:** una página desactualizada del portal sigue nombrando la antigua plataforma SSS — la página de admisiones activa (Clarity) es la fiable.",
-      "of": "3605a881",
+      "t": "Sin proceso de apelación · sin política ante un cambio de circunstancias a mitad de curso. **Conviene saber:** una página del portal menciona la plataforma anterior, SSS. Presente la solicitud a través de Clarity, como indica la página de admisiones.",
+      "of": "9de69db4",
       "at": [
         "charlotte-country-day:sections[2].boxes[2].body"
       ]
@@ -3626,8 +3630,8 @@
       ]
     },
     {
-      "t": "Domiciliación bancaria automática. No se indica si conlleva comisión o interés — que no haya una comisión publicada no significa que no se cobre ninguna.",
-      "of": "59a9dbbf",
+      "t": "Domiciliación bancaria automática. El colegio no dice si conlleva comisión o interés, así que pregunte antes de elegirla.",
+      "of": "2cd1bf7b",
       "at": [
         "charlotte-country-day:sections[4].plans[3].detail"
       ]
@@ -3726,15 +3730,15 @@
       ]
     },
     {
-      "t": "Ayuda a la matrícula mientras se está escolarizado — no ayuda universitaria. No es asesoramiento financiero. Alrededor del 81% de las preguntas de esta serie pudieron responderse a partir de fuentes publicadas.",
-      "of": "82baa058",
+      "t": "Ayuda a la matrícula mientras se está escolarizado — no ayuda universitaria. No es asesoramiento financiero. Las fuentes publicadas responden aproximadamente al 81% de las preguntas de esta serie.",
+      "of": "598f701e",
       "at": [
         "cannon:framing[2].body"
       ]
     },
     {
-      "t": "Cinco franjas, con precio por franja y no por curso individual. Lo que incluye la matrícula no se indica en positivo. El sitio activo publica únicamente las tarifas vigentes, pero las copias archivadas de la página de matrícula recogen de 2021–22 a 2025–26 — todas las franjas subieron alrededor del 4.5% al pasar a 2026–27.",
-      "of": "3fab0e46",
+      "t": "Cinco franjas, con precio por franja y no por grado individual. El colegio no dice qué incluye la matrícula. El sitio activo publica únicamente las tarifas vigentes, pero las copias archivadas de la página de matrícula recogen de 2021–22 a 2025–26 — todas las franjas subieron alrededor del 4.5% al pasar a 2026–27.",
+      "of": "53c5e151",
       "at": [
         "cannon:sections[0].figureNote"
       ]
@@ -3747,15 +3751,8 @@
       ]
     },
     {
-      "t": "Lo que incluye la matrícula, dicho en positivo",
-      "of": "90a0ccf4",
-      "at": [
-        "cannon:sections[0].bullets[2]"
-      ]
-    },
-    {
-      "t": "El histórico de tarifas en el sitio activo — recuperado solo de copias archivadas",
-      "of": "204aa082",
+      "t": "Las tarifas de matrícula de años anteriores (las nuestras provienen de copias archivadas de su página)",
+      "of": "948a8a30",
       "at": [
         "cannon:sections[0].bullets[3]"
       ]
@@ -3768,8 +3765,8 @@
       ]
     },
     {
-      "t": "No se elabora estimación total: 40% sin precio > umbral del 33%",
-      "of": "164f7754",
+      "t": "Sin estimación total: el 40% de los costos no tiene precio publicado, y nuestro límite es del 33%",
+      "of": "00f46f87",
       "at": [
         "cannon:sections[1].componentsAside"
       ]
@@ -3838,8 +3835,8 @@
       ]
     },
     {
-      "t": "Cuatro de los diez conceptos no tienen precio publicado. La estimación solo se construye cuando al menos dos tercios tienen precio, así que no se muestra ninguna. En Lower School la cuestión ni siquiera se plantea — el documento de tarifas de 2026–27 enumera categorías de coste sin ninguna cifra en dólares, aunque la edición de 2024–25 sí las fijaba.",
-      "of": "08c03b9c",
+      "t": "Cuatro de los diez conceptos no tienen precio publicado. La estimación solo se construye cuando al menos dos tercios tienen precio, así que no se muestra ninguna. Tampoco hay estimación para Lower School, porque la lista de cuotas de 2026–27 nombra los costos sin precios. La lista de 2024–25 sí daba precios.",
+      "of": "7ff143b8",
       "at": [
         "cannon:sections[1].componentsNote"
       ]
@@ -3936,8 +3933,8 @@
       ]
     },
     {
-      "t": "No hay proceso para recurrir o pedir una reconsideración · ni política ante un cambio en la situación de la familia a mitad de curso · ni fecha exacta de publicación de las resoluciones de ayuda (solo que las ofertas de primera ronda llegan en marzo). **Riesgo:** el total concedido aparece únicamente en el Student Profile, un documento escrito para las oficinas de admisiones universitarias. Una familia que lea la página de ayuda financiera de principio a fin nunca daría con él.",
-      "of": "8f0d5c01",
+      "t": "Sin proceso para apelar o pedir una reconsideración · sin política ante un cambio en la situación de la familia a mitad de curso · sin fecha exacta de publicación de las decisiones de ayuda (solo que las ofertas de primera ronda llegan en marzo). **Conviene saber:** el total concedido está únicamente en el Student Profile, que el colegio escribe para las oficinas de admisiones universitarias. No está en la página de ayuda financiera.",
+      "of": "8c18e609",
       "at": [
         "cannon:sections[2].boxes[2].body"
       ]
@@ -3957,22 +3954,22 @@
       ]
     },
     {
-      "t": "Escala de $0 a 26,000. Ninguna ayuda cubre la matrícula completa. El colegio afirma además que las familias con la ayuda máxima pagan $3,000 por estudiante y año — cifra que no cuadra con el techo de $26,000 frente a los $32,070 de matrícula de los grados 9–12, una diferencia de $6,070 y no de $3,000.",
-      "of": "95d9a9b8",
+      "t": "Escala de $0 a 26,000. Ninguna ayuda cubre la matrícula completa. El colegio dice además que las familias con las ayudas más altas pagan $3,000 por estudiante al año. Pero una ayuda de $26,000 para una matrícula de $32,070 en los grados 9–12 dejaría $6,070, no $3,000. Pregunte al colegio cómo encajan las dos cosas.",
+      "of": "af7fa78a",
       "at": [
         "cannon:sections[3].figureNote"
       ]
     },
     {
-      "t": "En dos páginas distintas, Cannon afirma con claridad que no ofrece becas por méritos y, en concreto, ninguna beca académica, artística ni deportiva. Todas las ayudas son estrictamente por necesidad. Una ayuda no es un préstamo: no hay que devolvérsela al colegio.",
-      "of": "147e6552",
+      "t": "Cannon no ofrece becas por méritos, y eso incluye las becas académicas, artísticas y deportivas. Todas las ayudas son estrictamente por necesidad. Una ayuda no es un préstamo: no hay que devolvérsela al colegio.",
+      "of": "f1f732f4",
       "at": [
         "cannon:sections[3].boxes[0].body"
       ]
     },
     {
-      "t": "Sin descuento de matrícula por hermanos · sin exención para empleados · sin descuento para clero, militares o servicios de emergencia · sin matrícula indexada ni variable. Las páginas guardan silencio en lugar de negarlo — y el silencio no es un “no” declarado. Sí se publica una tarifa por hermanos para el servicio de autobús ($1,890 frente a $1,990 ida y vuelta).",
-      "of": "68fd6e29",
+      "t": "Sin descuento de matrícula por hermanos · sin exención para empleados · sin descuento para clero, militares o servicios de emergencia · sin matrícula indexada ni variable. El colegio no dice ni que sí ni que no sobre estos descuentos, así que vale la pena preguntar. Sí se publica una tarifa por hermanos para el servicio de autobús ($1,890 frente a $1,990 ida y vuelta).",
+      "of": "5631f004",
       "at": [
         "cannon:sections[3].boxes[1].body"
       ]
@@ -3985,8 +3982,8 @@
       ]
     },
     {
-      "t": "La participación en el North Carolina Opportunity Scholarship concluye después de 2025–26. Los beneficiarios pasaron de 11 ($45,000) en 2020–21 a 149 ($654,168) en 2024–25; la cifra de 2025–26 no está publicada en ninguna fuente recuperada.",
-      "of": "200eb910",
+      "t": "La participación en el North Carolina Opportunity Scholarship concluye después de 2025–26. Los beneficiarios pasaron de 11 ($45,000) en 2020–21 a 149 ($654,168) en 2024–25; no hay una cifra publicada para 2025–26.",
+      "of": "d527fcef",
       "at": [
         "cannon:sections[3].boxes[2].body"
       ]
@@ -4421,8 +4418,8 @@
       ]
     },
     {
-      "t": "No aparecen en el registro público ni proceso de apelaciones ni política de tope de ayuda.",
-      "of": "292fb828",
+      "t": "El colegio no publica un proceso de apelación ni un límite para las ayudas.",
+      "of": "10a166d5",
       "at": [
         "covenant-day:sections[2].boxes[1].body"
       ]
@@ -4508,17 +4505,8 @@
       ]
     },
     {
-      "t": "NO PUBLICADO — Y NO RECUPERABLE",
-      "of": "98106920",
-      "at": [
-        "covenant-day:sections[3].boxes[1].tag",
-        "carmel-christian:sections[3].boxes[0].tag",
-        "hickory-grove-christian:sections[2].boxes[0].tag"
-      ]
-    },
-    {
-      "t": "Covenant Day es un ministerio de Christ Covenant Church (PCA), y el IRS lo designa como una **organización religiosa no obligada a presentar el Form 990** (EIN 56-1656570, exenta desde 1989). El Nonprofit Explorer de ProPublica confirma que no existe ninguna presentación. Cuando un centro presenta el Form 990, sus totales de ayuda pueden contrastarse con una declaración. Aquí no hay **ninguna presentación que comprobar**. La falta se debe a cómo está constituido el colegio, no a una página pendiente de encontrar.",
-      "of": "9d5c66b9",
+      "t": "Covenant Day es un ministerio de Christ Covenant Church (PCA), y el IRS lo designa como una **organización religiosa no obligada a presentar el Form 990** (EIN 56-1656570, exenta desde 1989). Cuando un colegio presenta un Form 990, allí se pueden comprobar sus totales de ayuda. Covenant Day no tiene **ninguna declaración que consultar**, por la forma en que está constituido el colegio. Para conocer los totales de ayuda, pregunte directamente al colegio.",
+      "of": "039ca653",
       "at": [
         "covenant-day:sections[3].boxes[1].body"
       ]
@@ -4558,8 +4546,8 @@
       ]
     },
     {
-      "t": "Sobre la matrícula del **tercer estudiante y de cada estudiante adicional** del mismo hogar, aplicado a los hijos en los grados más bajos. Las familias con dos hijos no reciben nada.",
-      "of": "cf11a53f",
+      "t": "Sobre la matrícula del **tercer estudiante y de cada estudiante adicional** del mismo hogar, aplicado a los hijos en los grados más bajos. El descuento no se aplica a las familias con dos hijos.",
+      "of": "ed28cf4b",
       "at": [
         "covenant-day:sections[4].plans[0].detail"
       ]
@@ -4608,8 +4596,8 @@
       ]
     },
     {
-      "t": "No aparecen becas por méritos en el registro público. La ayuda es solo por necesidad. No se publica ningún descuento por hermanos antes del tercer hijo, ningún descuento militar o para el clero, ni ninguna política de exención para empleados.",
-      "of": "f6a4c428",
+      "t": "El colegio no menciona becas por méritos; su ayuda es solo por necesidad. No publica un descuento por hermanos antes del tercer hijo, un descuento para militares o clero, ni una política de exención de matrícula para empleados.",
+      "of": "87189ed6",
       "at": [
         "covenant-day:sections[4].boxes[0].body"
       ]
@@ -4755,8 +4743,8 @@
       ]
     },
     {
-      "t": "Preguntas que el registro público no puede responder",
-      "of": "b608282c",
+      "t": "Preguntas para hacer al colegio",
+      "of": "15819b97",
       "at": [
         "covenant-day:sections[6].questionsTitle",
         "carmel-christian:sections[6].questionsTitle",
@@ -4808,8 +4796,8 @@
       ]
     },
     {
-      "t": "La tabla del año en curso sobrescribe la anterior. Las copias archivadas recogen tarifas desde 2022–23. Las cifras sin fecha se señalan como tales, no se adivinan.",
-      "of": "3fa52aab",
+      "t": "El colegio reemplaza su tabla de matrícula cada año. Las tarifas desde 2022–23 provienen de copias guardadas. Si una cifra no tiene fecha, lo decimos.",
+      "of": "8f9969ce",
       "at": [
         "davidson-day:framing[1].body"
       ]
@@ -4857,8 +4845,8 @@
       ]
     },
     {
-      "t": "No se construye una estimación total: hay muy pocos conceptos con precio",
-      "of": "0299698c",
+      "t": "Sin estimación total: muy pocos de los costos tienen precio publicado",
+      "of": "858e9099",
       "at": [
         "davidson-day:sections[1].componentsAside"
       ]
@@ -4948,8 +4936,8 @@
       ]
     },
     {
-      "t": "Una horquilla construida en su mayor parte con precios que faltan parecería fiable pero induciría a error, así que no la hemos construido. El cuidado extraescolar, el deporte y las artes son los principales vacíos. Los tres figuran además entre las exclusiones de la ayuda. Así que son costes reales confirmados que una familia paga por encima de su ayuda.",
-      "of": "a823dc33",
+      "t": "Faltan demasiados precios para dar un rango justo, así que no mostramos ninguno. El cuidado extendido, el deporte y las artes son lo principal que falta. La ayuda financiera no cubre ninguno de los tres, así que una familia los paga aparte, aunque reciba ayuda.",
+      "of": "da75bd68",
       "at": [
         "davidson-day:sections[1].componentsNote"
       ]
@@ -4962,8 +4950,8 @@
       ]
     },
     {
-      "t": "El depósito era de **$2,400 por estudiante en 2022–23**. El importe actual no está publicado. El colegio indica solo dos cosas sobre el depósito. Figura dentro del Enrollment Tuition Contract de cada familia, en el portal familiar. Y se cobra por transferencia bancaria en cuanto se firma el contrato. Tampoco se publica si es reembolsable.",
-      "of": "e0e236ab",
+      "t": "El depósito era de **$2,400 por estudiante en 2022–23**. El importe actual no está publicado, y tampoco si es reembolsable. El colegio dice que cada familia verá el depósito en su Enrollment Tuition Contract, dentro del portal familiar. Se cobra por transferencia bancaria en cuanto se firma el contrato.",
+      "of": "2a5c3f9c",
       "at": [
         "davidson-day:sections[1].boxes[0].body"
       ]
@@ -4976,8 +4964,8 @@
       ]
     },
     {
-      "t": "El uniforme es obligatorio (Early Preschool queda exento). Las familias lo compran en comercios generalistas y un proveedor local aplica el logotipo. Así que los precios de las prendas los fijan esos vendedores, y el colegio no los publica como una cuota. No se encontró ningún servicio de autobús escolar ni cargo por transporte. Lo más probable es que se deba a que no se ofrece, más que a que se esté ocultando un precio.",
-      "of": "1fde2e75",
+      "t": "El uniforme es obligatorio (Early Preschool queda exento). Las familias lo compran en tiendas comunes y un proveedor local añade el logotipo. Así que los precios de las prendas los fijan esos vendedores, y el colegio no los publica como una cuota. El colegio no menciona ningún cargo por autobús o transporte, muy probablemente porque no ofrece autobús.",
+      "of": "96e50616",
       "at": [
         "davidson-day:sections[1].boxes[1].body"
       ]
@@ -5039,8 +5027,8 @@
       ]
     },
     {
-      "t": "No hay proceso para recurrir o pedir una reconsideración · ni política ante un cambio en la situación de la familia a mitad de curso · ni postura pública sobre si la admisión es need-blind (se decide sin tener en cuenta la capacidad de pago) o need-aware (la capacidad de pago puede contar) · ni lista de quién forma parte de la comisión. **Riesgo:** páginas de ayuda retiradas que siguen apareciendo en los buscadores describen Acclaim como dirigida a quienes pasan a 8.º grado y Wolter a quienes pasan a 9.º en 2025–26. La página activa actual dice promoción de 2030 y solicitantes de Upper School.",
-      "of": "4fb38ab2",
+      "t": "Sin proceso para apelar o pedir una reconsideración · sin política ante un cambio en la situación de la familia a mitad de curso · sin postura pública sobre si la admisión es need-blind (se decide sin tener en cuenta la capacidad de pago) o need-aware (la capacidad de pago puede contar) · sin lista de quién forma parte de la comisión. **Conviene saber:** en los buscadores todavía aparecen páginas de ayuda anteriores. Describen Acclaim como dirigida a quienes pasan a 8.º grado y Wolter a quienes pasan a 9.º en 2025–26. La página del colegio ahora dice promoción de 2030 y solicitantes de Upper School.",
+      "of": "a0a717e8",
       "at": [
         "davidson-day:sections[2].boxes[2].body"
       ]
@@ -5123,15 +5111,15 @@
       ]
     },
     {
-      "t": "El colegio indica que ninguna ayuda cubre la matrícula completa y que las familias con la ayuda máxima pagan **$3,000 al año por estudiante** (2026–27). Frente a la matrícula publicada, eso implicaría techos de entre $19,590 (Early Childhood) y $23,910 (Upper School) — cálculo propio, no una cifra del colegio. Las dos becas con nombre propio del colegio indican importes mayores, así que pregunte si el mínimo de $3,000 se les aplica. No se publica en absoluto ningún porcentaje de estudiantes con ayuda, ni presupuesto total de ayuda, ni ayuda media o mediana.",
-      "of": "b0bd45be",
+      "t": "El colegio indica que ninguna ayuda cubre la matrícula completa y que las familias con la ayuda máxima pagan **$3,000 al año por estudiante** (2026–27). Frente a la matrícula publicada, eso implicaría techos de entre $19,590 (Early Childhood) y $23,910 (Upper School) — cálculo propio, no una cifra del colegio. Las dos becas con nombre propio del colegio indican importes mayores, así que pregunte si el mínimo de $3,000 se les aplica. El colegio no publica el porcentaje de estudiantes con ayuda, su presupuesto total de ayuda ni la ayuda media o mediana.",
+      "of": "3e4fe5c4",
       "at": [
         "davidson-day:sections[3].boxes[0].body"
       ]
     },
     {
-      "t": "No se publica ningún descuento por hermanos, para militares o para clero. Tampoco se publica matrícula indexada (un precio fijado según los ingresos familiares) ni de escala variable. Las familias de los empleados tienen un proceso de matriculación aparte. Pero el registro público no muestra si trabajar en el colegio conlleva alguna exención de matrícula (una matrícula reducida para los empleados). Cuántas becas se conceden cada año, y qué hace falta para renovarlas más allá de mantener una \"situación correcta\", tampoco están publicados.",
-      "of": "270b89f1",
+      "t": "No se publica ningún descuento por hermanos, para militares o para clero. Tampoco se publica matrícula indexada (un precio fijado según los ingresos familiares) ni de escala variable. Las familias de los empleados tienen un proceso de matriculación aparte. Pero el colegio no dice si los empleados reciben alguna exención de matrícula (una matrícula reducida para los empleados). Cuántas becas se conceden cada año, y qué hace falta para renovarlas más allá de mantener una \"situación correcta\", tampoco están publicados.",
+      "of": "85a39526",
       "at": [
         "davidson-day:sections[3].boxes[1].body"
       ]
@@ -5151,8 +5139,8 @@
       ]
     },
     {
-      "t": "De la matrícula, 2026–27 — sin indicar si es obligatoria u opcional. Sobre una matrícula de Upper School de $26,910 es una cantidad relevante que el registro público no aclara.",
-      "of": "d584b9c9",
+      "t": "De la matrícula, 2026–27. El colegio no dice si es obligatoria u opcional. Sobre una matrícula de Upper School de $26,910 es una cantidad relevante, así que vale la pena preguntar.",
+      "of": "be1da269",
       "at": [
         "davidson-day:sections[4].plans[0].detail"
       ]
@@ -5326,15 +5314,15 @@
       ]
     },
     {
-      "t": "Cuatro franjas desde kindergarten hasta el grado 12, con una diferencia de $6,250 de la más baja a la más alta. Las cifras son el propio PDF de Tuition and Enrollment Fees de 2026–27 de la escuela, con fecha del 5 de diciembre de 2025. No se publica ningún historial de tarifas, y ninguno se recuperó del archivo, así que no se traza ninguna comparación con el año anterior.",
-      "of": "29ab0fe0",
+      "t": "Cuatro franjas desde kindergarten hasta el grado 12, con una diferencia de $6,250 de la más baja a la más alta. Las cifras son las del propio PDF de Tuition and Enrollment Fees de 2026–27 de la escuela, con fecha del 5 de diciembre de 2025. La escuela no publica tarifas anteriores, así que no comparamos con otros años.",
+      "of": "7be1deab",
       "at": [
         "carmel-christian:sections[0].figureNote"
       ]
     },
     {
-      "t": "Un PDF separado de \"2026-2027 International Student Tuition\" se referencia en la página de ayuda pero no se recuperó; las tarifas internacionales no se capturan aquí.",
-      "of": "d21f84cc",
+      "t": "La escuela tiene un PDF aparte de \"2026-2027 International Student Tuition\". Esas tarifas no se muestran aquí, así que pídaselas a la escuela.",
+      "of": "e5130e22",
       "at": [
         "carmel-christian:sections[0].figureNote2"
       ]
@@ -5462,8 +5450,8 @@
       ]
     },
     {
-      "t": "No aparece en el registro público ningún cronograma de decisiones, proceso de apelación ni política de tope de premios. Cualquier cuota de solicitud de FACTS, y si la ayuda debe volver a solicitarse anualmente, tampoco se indican. No aparece ESA+ ni ninguna otra alianza nombrada en las fuentes recuperadas.",
-      "of": "4df7f94e",
+      "t": "La escuela no publica un calendario de decisiones, un proceso de apelación ni un límite para las ayudas. Tampoco dice si FACTS cobra una cuota de solicitud, ni si las familias deben volver a solicitar la ayuda cada año. No menciona ESA+ ni ninguna otra alianza con nombre propio.",
+      "of": "6ef37fa9",
       "at": [
         "carmel-christian:sections[2].boxes[1].body"
       ]
@@ -5483,8 +5471,8 @@
       ]
     },
     {
-      "t": "Carmel Christian es un ministerio de la Carmel Baptist Church. Como organización afiliada a una iglesia, **no está obligada a presentar el Form 990**, y ProPublica no devuelve ninguna declaración para la propia escuela. Cuando un centro presenta el Form 990, sus totales de ayuda pueden contrastarse con una declaración. Aquí **no hay declaración que verificar**. La brecha se debe a cómo está constituida la escuela, no a una página que espera ser encontrada.",
-      "of": "5f48510b",
+      "t": "Carmel Christian es un ministerio de la Carmel Baptist Church. Como organización afiliada a una iglesia, **no está obligada a presentar el Form 990**, la declaración anual de impuestos que muchas organizaciones sin fines de lucro hacen pública. Un Form 990 puede mostrar los totales de ayuda de una escuela, pero aquí **no hay declaración que consultar**. Es simplemente la forma en que está constituida la escuela.",
+      "of": "e22b5c4d",
       "at": [
         "carmel-christian:sections[3].boxes[0].body"
       ]
@@ -5526,8 +5514,8 @@
       ]
     },
     {
-      "t": "Por hijo, aplicado **a partir del 3.er hijo inscrito** del mismo hogar. Las familias con dos hijos no reciben nada.",
-      "of": "b1c86b29",
+      "t": "Por hijo, aplicado **a partir del 3.er hijo inscrito** del mismo hogar. No se aplica a las familias con dos hijos.",
+      "of": "5858aa7e",
       "at": [
         "carmel-christian:sections[4].plans[1].detail"
       ]
@@ -5540,8 +5528,8 @@
       ]
     },
     {
-      "t": "No aparecen becas por mérito en el registro público — la ayuda de la escuela se basa únicamente en la necesidad. No se publica ningún descuento por hermanos antes del tercer hijo, ni descuento militar o para el clero, ni política de exención para empleados. No aparece ESA+ ni ninguna otra alianza estatal nombrada en las fuentes recuperadas.",
-      "of": "d5f5458c",
+      "t": "La escuela no menciona becas por méritos; su ayuda es solo por necesidad. No publica un descuento por hermanos antes del tercer hijo, un descuento para militares o clero, ni una política de exención de matrícula para empleados. No menciona ESA+ ni ninguna otra alianza estatal con nombre propio.",
+      "of": "3b117f91",
       "at": [
         "carmel-christian:sections[4].boxes[0].body"
       ]
@@ -5582,8 +5570,8 @@
       ]
     },
     {
-      "t": "El **número de cuotas mensuales** y cualquier cuota del plan de FACTS no se indican en las páginas públicas. Se encuentran dentro del portal FACTS de la familia. En las fuentes consultadas no aparece ninguna alternativa anual o de pago total, ni descuento por pago anticipado, ni términos de pago tardío o de retiro.",
-      "of": "9b2b5d2e",
+      "t": "La escuela no publica el **número de plazos mensuales** ni si el plan de FACTS tiene alguna comisión. Las familias pueden verlos en su portal FACTS. La escuela tampoco publica una opción de pago anual o total, un descuento por pago anticipado, ni las condiciones de pago tardío y de baja.",
+      "of": "71203276",
       "at": [
         "carmel-christian:sections[5].boxes[0].body"
       ]
@@ -5732,8 +5720,8 @@
       ]
     },
     {
-      "t": "En el registro público no aparece ningún calendario de decisiones, ningún proceso de apelaciones ni ninguna política de tope de ayuda. En el plan de pago de FACTS, el número de plazos y cualquier comisión del plan se fijan dentro del portal. El colegio indica que **no ofrece descuentos automáticos**, como los descuentos por varios hijos o para pastores.",
-      "of": "081cde9c",
+      "t": "El colegio no publica un calendario de decisiones, un proceso de apelación ni un límite para las ayudas. En el plan de pago de FACTS, el número de plazos y cualquier comisión del plan se fijan dentro del portal. El colegio dice que **no ofrece descuentos automáticos**, como los descuentos por varios hijos o para pastores.",
+      "of": "5c458a4c",
       "at": [
         "hickory-grove-christian:sections[1].boxes[1].body"
       ]
@@ -5879,8 +5867,8 @@
       ]
     },
     {
-      "t": "La matrícula se “billed annually and divided into equal payments based on the plan you select,” con cargo mensual a través de **FACTS**. El número de plazos y cualquier comisión del plan se fijan dentro del portal.",
-      "of": "928efc88",
+      "t": "La matrícula se factura anualmente y se divide en pagos iguales según el plan que elija, con cargo mensual a través de **FACTS**. El número de plazos y cualquier comisión del plan se fijan dentro del portal.",
+      "of": "1333de08",
       "at": [
         "hickory-grove-christian:sections[4].plans[1].detail"
       ]
@@ -6216,8 +6204,8 @@
       ]
     },
     {
-      "t": "La fecha límite de la ayuda es **continua** — pero el colegio advierte de que los fondos \"may become limited or unavailable towards the beginning of the new school year (August)\"",
-      "of": "820bcb48",
+      "t": "La fecha límite de la ayuda es **continua** — pero el colegio advierte de que los fondos pueden ser limitados o dejar de estar disponibles hacia el comienzo del nuevo año escolar (agosto)",
+      "of": "9af695ba",
       "at": [
         "gaston-day:sections[2].timeline[5].detail"
       ]
@@ -6230,8 +6218,8 @@
       ]
     },
     {
-      "t": "Lo de \"continua\" suena permisivo y en realidad es lo contrario: no hay ninguna fecha que proteja a quien solicita tarde, y el colegio afirma sin rodeos que el dinero se agota para agosto. Solicitarla pronto es toda la estrategia. Contacto: **Kevin Napp**, Director of Admissions, 704.864.7744 ext. 414.",
-      "of": "276edd1b",
+      "t": "Un plazo continuo puede sonar relajado, pero ninguna fecha protege a quien solicita tarde, y el colegio advierte de que el dinero puede agotarse para agosto. Así que presente la solicitud pronto. Contacto: **Kevin Napp**, Director of Admissions, 704.864.7744 ext. 414.",
+      "of": "574c468e",
       "at": [
         "gaston-day:sections[2].boxes[0].body"
       ]
@@ -6644,8 +6632,8 @@
       ]
     },
     {
-      "t": "Qué incluye la matrícula en sí — no aparece en ningún sitio una declaración de lo incluido",
-      "of": "1b6420d7",
+      "t": "Qué incluye la matrícula en sí",
+      "of": "f2bedd5b",
       "at": [
         "trinity-episcopal:sections[0].bullets[1]"
       ]
@@ -6834,15 +6822,15 @@
       ]
     },
     {
-      "t": "La página de matrículas indica la matrícula y una cuota de actividades para cada grado, y ningún cargo por libros. Nunca dice que los libros estén incluidos, así que este informe tampoco. Los precios de los campamentos de verano son de la temporada 2026. La página del campamento indica que se vuelva a consultar en enero de 2027 para la próxima inscripción.",
-      "of": "7d402ff3",
+      "t": "La página de matrículas indica la matrícula y una cuota de actividades para cada grado, y ningún cargo por libros. No dice si los libros están incluidos, así que pregunte a la escuela. Los precios de los campamentos de verano son de la temporada 2026. La página del campamento pide volver a consultar en enero de 2027 sobre la próxima inscripción.",
+      "of": "d0d6c863",
       "at": [
         "trinity-episcopal:sections[1].componentsNote"
       ]
     },
     {
-      "t": "La escuela usa el **Tuition Refund Plan** de **A.W.G. Dewar, Inc.**, del que la escuela dice que es un plan \"used at more than 1,200 independent schools.\" Enlaza el folleto del plan de 2026-2027, pero no publica ningún precio del plan.",
-      "of": "260aa03b",
+      "t": "La escuela usa el **Tuition Refund Plan** de **A.W.G. Dewar, Inc.**, que según dice se usa en más de 1,200 escuelas independientes. Enlaza el folleto del plan de 2026-2027, pero no publica ningún precio del plan.",
+      "of": "d4ca508f",
       "at": [
         "trinity-episcopal:sections[1].componentsAside"
       ]
@@ -6960,8 +6948,8 @@
       ]
     },
     {
-      "t": "Esta es la fecha más trascendente de la página y es fácil equivocarse, porque los dos plazos aparecen cerca el uno del otro en la misma página de matrículas. Una familia que continúa y que se guíe por la fecha del **1 feb** para familias aspirantes llega **dos meses tarde**. La escuela expone la base con claridad: \"Financial awards are based on **demonstrated need** as assessed by Clarity,\" y \"**The application for financial support has no bearing on admission.**\"",
-      "of": "0dfa0c48",
+      "t": "Esta es la fecha más trascendente de la página y es fácil equivocarse, porque los dos plazos aparecen cerca el uno del otro en la misma página de matrículas. Una familia que continúa y que se guíe por la fecha del **1 feb** para familias aspirantes llega **dos meses tarde**. La escuela dice que las ayudas se basan en la **necesidad demostrada**, según la evalúa Clarity, y que **solicitar apoyo económico no influye en la admisión**.",
+      "of": "64f5a241",
       "at": [
         "trinity-episcopal:sections[2].boxes[0].body"
       ]
@@ -6995,8 +6983,8 @@
       ]
     },
     {
-      "t": "Estas cifras de 2026-27 proceden del School Profile de 2026-27 de la escuela. Llevan su propia salvedad, \"**(excludes Tuition Remission)**\", así que las ayudas de matrícula para empleados quedan fuera de ellas. La página Trinity At a Glance de la escuela redondea el total a \"$2.1 million\" de apoyo económico concedido para 2026-27.",
-      "of": "dd325c27",
+      "t": "Estas cifras de 2026-27 proceden del School Profile de 2026-27 de la escuela. **No incluyen Tuition Remission**, así que los beneficios de matrícula para empleados no se cuentan. La página Trinity At a Glance de la escuela redondea el total a $2.1 millones de apoyo económico concedido para 2026-27.",
+      "of": "2933e34c",
       "at": [
         "trinity-episcopal:sections[3].figureNote"
       ]
@@ -7016,8 +7004,8 @@
       ]
     },
     {
-      "t": "**NC Opportunity Scholarship** — un programa estatal. Trinity \"has accepted the Opportunity Scholarship since the program's beginning in 2014,\" y **las familias que piden apoyo económico a Trinity deben solicitarla también**. Las solicitudes para 2027-28 se abren el primer lunes de febrero de 2027, y las notificaciones de concesión empiezan en abril de 2027. La escuela no indica ningún importe ni umbral de elegibilidad.",
-      "of": "51f49108",
+      "t": "**NC Opportunity Scholarship** — un programa estatal. Trinity dice que acepta la Opportunity Scholarship desde que el programa comenzó en 2014, y **las familias que piden apoyo económico a Trinity deben solicitarla también**. Las solicitudes para 2027-28 se abren el primer lunes de febrero de 2027, y las notificaciones de concesión empiezan en abril de 2027. La escuela no indica ningún importe ni umbral de elegibilidad.",
+      "of": "536d6767",
       "at": [
         "trinity-episcopal:sections[4].ladder[0].detail"
       ]
@@ -7044,8 +7032,8 @@
       ]
     },
     {
-      "t": "Cada dólar de la ayuda propia de la escuela es por necesidad, y no aparece ninguna beca por méritos en ningún punto del sitio. Una familia que solicita apoyo a Trinity también debe solicitar una Opportunity Scholarship. La escuela no dice cómo cambia una ayuda estatal la ayuda de Trinity. Su página de donaciones nombra además la **Mayor Vi Lyles Endowed Scholarship**, creada \"to further Trinity's mission of allowing families from all socioeconomic backgrounds to experience a Trinity education.\" No indica importe, criterios ni número de becas.",
-      "of": "eed24d7c",
+      "t": "Cada dólar de la ayuda propia de la escuela es por necesidad, y no aparece ninguna beca por méritos en ningún punto del sitio. Una familia que solicita apoyo a Trinity también debe solicitar una Opportunity Scholarship. La escuela no dice cómo cambia una ayuda estatal la ayuda de Trinity. También existe la **Mayor Vi Lyles Endowed Scholarship**. La escuela dice que se creó para ayudar a familias de todos los niveles socioeconómicos a vivir la experiencia de una educación en Trinity. No publica el importe, los criterios ni el número de becas.",
+      "of": "77599afe",
       "at": [
         "trinity-episcopal:sections[4].boxes[0].body"
       ]
@@ -7128,8 +7116,8 @@
       ]
     },
     {
-      "t": "La comparación es con **2024-25**, el último año del que se conserva en el archivo la página de matrícula de la escuela —2025-26 nunca se capturó—, así que cada cambio abarca **dos años**, alrededor de un 7% al año. La escuela **incorporó a la matrícula sus cuotas de deportes, bellas artes y tecnología** en 2024-25, de modo que los dos años de esta comparación las incluyen. El objetivo declarado del consejo es mantener la matrícula \"**at or below the median of peer schools**\".",
-      "of": "95159512",
+      "t": "La comparación es con **2024-25**, el último año del que se conserva en el archivo la página de matrícula de la escuela —2025-26 nunca se capturó—, así que cada cambio abarca **dos años**, alrededor de un 7% al año. La escuela **incorporó a la matrícula sus cuotas de deportes, bellas artes y tecnología** en 2024-25, de modo que los dos años de esta comparación las incluyen. La escuela dice que su consejo busca mantener la matrícula **en la mediana de las escuelas similares o por debajo de ella**.",
+      "of": "5e3fc30e",
       "at": [
         "charlotte-prep:sections[0].figureNote"
       ]
@@ -7163,8 +7151,8 @@
       ]
     },
     {
-      "t": "Tuition Refund Plan — \"approximately 1.45%\" de la matrícula",
-      "of": "c6ccc9a1",
+      "t": "Tuition Refund Plan — aproximadamente el 1.45% de la matrícula",
+      "of": "68710155",
       "at": [
         "charlotte-prep:sections[1].components[3].label"
       ]
@@ -7212,8 +7200,8 @@
       ]
     },
     {
-      "t": "Excursiones — \"may be assessed\"",
-      "of": "c3d07028",
+      "t": "Excursiones — puede haber un cargo",
+      "of": "1f0487f6",
       "at": [
         "charlotte-prep:sections[1].components[10].label"
       ]
@@ -7240,8 +7228,8 @@
       ]
     },
     {
-      "t": "Presente la solicitud a través de **Clarity**; las ayudas tienen en cuenta \"financial need, academic merit, and the student's fit\"",
-      "of": "eb64431d",
+      "t": "Presente la solicitud a través de **Clarity**; las ayudas tienen en cuenta la necesidad económica, el mérito académico y la afinidad del estudiante con la escuela",
+      "of": "8a9dd8b5",
       "at": [
         "charlotte-prep:sections[2].timeline[1].detail"
       ]
@@ -7282,8 +7270,8 @@
       ]
     },
     {
-      "t": "La ayuda es \"offered in grades K-8th\", así que una familia que entra en **Pre-Primary, Primary o TK** paga la matrícula completa hasta Kindergarten. Cuente con pagar el precio completo durante esos años.",
-      "of": "de41d999",
+      "t": "La ayuda se ofrece en los grados K-8, así que una familia que entra en **Pre-Primary, Primary o TK** paga la matrícula completa hasta Kindergarten. Cuente con pagar el precio completo durante esos años.",
+      "of": "04c60035",
       "at": [
         "charlotte-prep:sections[2].boxes[0].body"
       ]

@@ -1,7 +1,7 @@
 ---
 name: voicepass4
 title: Speak with the school, batch 4 of 5 — Financial Aid, After School and Summer Programs
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-24
 branch: feat/voicepass4
@@ -152,4 +152,25 @@ in three places; (14) mixed tenses (Davidson Day); (15) four approved mild rows 
 
 Pass 2, all fixed: (1) a `plain-ok` marker the checker could not read (Latin); (2) an "its" with nothing to refer to
 (Cannon); (3) "Two-child families get nothing" still at Charlotte Christian, in the verdict and
-in a dev-only `verify` flag, which parents never see and Phase 2 does not translate.
+in a dev-only `verify` flag, which parents never see.
+
+### Phase 2 (2026-12-24)
+
+- **Approval:** the user approved the English as it stood.
+- **Work:** 221 distinct strings per locale (105 After School, 96 Financial Aid report, 8 Summer Programs, 7 Compare,
+  5 Tuition & Aid content blocks), equal in all nine. Each was revised from its approved predecessor by one translator
+  per locale and applied centrally by stamp. No untouched translation changed.
+- **Central fixes:** units left in English in it, bn, hi and fa. They and the soft spots are in
+  `src/data/overlays/NOTES.md`.
+- **Checks:** `npm run build` green (so `check:live` is back to 0); `check:fr`, `bidi`, `fa`, `hi`, `script`, `money`, `currency`,
+  `moneytext`, and `check_figures.py` and `check:sepdrift` per locale pass; `check:digits` 4 to review, all kept on purpose
+  (`NOTES.md`). `check_work_integrity.mjs` was replaced by a scripted comparison, as in batches 1–3.
+- **Browser:** the changed lines were found in es, hi and fa on all 13 school pages and in Compare, and in fa and ar at
+  390px on three, except two that no parent page shows: Trinity's V19299 (above) and Charlotte Christian's dev-only
+  `verify` flag (`e51270c8`), which is translated all the same. No English left, no overflow, no script error.
+  `audit:mobile`, `audit:rtlpunct`, `audit:daterender` and `audit:moneyrender` at default scope pass, run one at a time.
+- **English left as it was, for a later pass:** `5de62fbb`, `9de69db4`, `8c18e609`, `5631f004` and `a0a717e8` open with
+  bare "No X · no Y" lists that can read as "does not exist"; `723e367a` "publish no merit scholarships of their own"
+  can read the same way; `c0df7f10` is a grade list with no verb; `25c0c0f8` "enrollment" could mean the club or the
+  school; `dcf7003c` "the youngest families" could mean young parents; `4d139776` "stack"; `85a39526` still quotes
+  "good standing"; `3da746bb` "so the school does not publish" is a loose inference; `f05d168b` "every day" is unclear.

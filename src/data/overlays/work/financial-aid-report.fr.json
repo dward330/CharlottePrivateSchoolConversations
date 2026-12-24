@@ -50,12 +50,12 @@
       "t": "Non publié ≠ insuffisant."
     },
     {
-      "text": "\"Not published\" flags a transparency gap — never a judgment that the aid program is small or unwelcoming. The school discloses more than its tuition page suggests — the detailed figures live in the Report on Philanthropy.",
-      "of": "47c6ddc6",
+      "text": "\"Not published\" only means the school does not share that detail publicly. It never means the aid program is small or unwelcoming. The school shares more than its tuition page suggests, and the detailed figures are in its Report on Philanthropy.",
+      "of": "bef8b198",
       "at": [
         "providence-day:framing[0].body"
       ],
-      "t": "« Not published » signale un manque de transparence — jamais un jugement selon lequel le programme d’aide serait modeste ou peu accueillant. L’école divulgue plus que ne le laisse penser sa page des frais de scolarité — les chiffres détaillés se trouvent dans le Report on Philanthropy."
+      "t": "« Not published » veut seulement dire que l’école ne communique pas ce détail publiquement. Cela ne veut jamais dire que le programme d’aide est modeste ou peu accueillant. L’école en dit plus que ne le laisse penser sa page des frais de scolarité, et les chiffres détaillés se trouvent dans son Report on Philanthropy."
     },
     {
       "text": "Published ≠ current.",
@@ -217,12 +217,15 @@
         "cannon:sections[2].boxes[2].tag",
         "cannon:sections[3].boxes[1].tag",
         "covenant-day:sections[2].boxes[1].tag",
+        "covenant-day:sections[3].boxes[1].tag",
         "covenant-day:sections[4].boxes[0].tag",
         "davidson-day:sections[2].boxes[2].tag",
         "carmel-christian:sections[2].boxes[1].tag",
+        "carmel-christian:sections[3].boxes[0].tag",
         "carmel-christian:sections[4].boxes[0].tag",
         "carmel-christian:sections[5].boxes[0].tag",
         "hickory-grove-christian:sections[1].boxes[1].tag",
+        "hickory-grove-christian:sections[2].boxes[0].tag",
         "hickory-grove-christian:sections[3].boxes[0].tag",
         "hickory-grove-christian:sections[4].boxes[0].tag",
         "gaston-day:sections[2].boxes[1].tag",
@@ -317,12 +320,12 @@
       "t": "Vingt et une composantes confirmées pour une famille en 2026–27 — 11 sans tarif publié"
     },
     {
-      "text": "All-in estimate not built: 52% unpriced > 33% threshold",
-      "of": "e95e03b3",
+      "text": "No all-in estimate: 52% of the costs have no published price, and our limit is 33%",
+      "of": "e7d7b5f8",
       "at": [
         "providence-day:sections[1].componentsAside"
       ],
-      "t": "Estimation tout compris non établie : 52% non chiffrés > seuil de 33%"
+      "t": "Pas d’estimation tout compris : 52% des coûts n’ont pas de tarif publié, et notre limite est de 33%"
     },
     {
       "text": "Tuition — four bands, priced",
@@ -496,12 +499,12 @@
       "t": "Bus d’activités (tardif), nouveau à l’automne 2026 · aucun tarif"
     },
     {
-      "text": "Of twenty-one confirmed cost items, ten have a published price and eleven do not. That leaves 52% unpriced. This report shows an all-in estimate only when one-third of the items or fewer are unpriced. So it shows none here, rather than build a range mostly from missing prices. Two endowed funds (Section 5) exist to pay for costs above and beyond tuition. Their existence is separate evidence that these charges are real. The school says financial assistance \"may be available for some of these additional costs.\"",
-      "of": "4cdd1adb",
+      "text": "Of these twenty-one costs, ten have a published price and eleven do not. That leaves 52% without a price. We give an all-in estimate only when one-third of the items or fewer are missing a price, so there is none here. Two endowed funds (Section 5) help pay for costs above and beyond tuition. The school also says financial assistance may be available for some of these additional costs.",
+      "of": "bbc93f50",
       "at": [
         "providence-day:sections[1].componentsNote"
       ],
-      "t": "Sur vingt et une composantes de coût confirmées, dix affichent un tarif publié et onze n’en affichent pas. Cela laisse 52% sans tarif. Ce rapport ne présente une estimation tout compris que lorsqu’un tiers des composantes ou moins sont sans tarif. Il n’en présente donc aucune ici, plutôt que de construire une fourchette à partir de tarifs majoritairement manquants. Deux fonds de dotation (section 5) existent pour couvrir les coûts s’ajoutant aux frais de scolarité. Leur existence confirme de façon indépendante que ces frais sont bien réels. L’école indique qu’une aide financière « may be available for some of these additional costs. »"
+      "t": "Sur ces vingt et un coûts, dix ont un tarif publié et onze n’en ont pas. Cela laisse 52% sans tarif. Nous ne donnons une estimation tout compris que lorsqu’il manque un tarif pour un tiers des postes ou moins : il n’y en a donc pas ici. Deux fonds de dotation (section 5) aident à payer les coûts qui s’ajoutent aux frais de scolarité. L’école dit aussi qu’une aide financière peut être disponible pour certains de ces coûts supplémentaires."
     },
     {
       "text": "The deposit, 2026–27",
@@ -670,12 +673,12 @@
       "t": "L’aide et l’admission sont dissociées"
     },
     {
-      "text": "The school states plainly that applying for assistance does **not** affect whether a candidate is admitted. It also says separate committees decide admission and assistance. The school does not use the terms \"need-blind\" or \"need-aware,\" so this report applies neither label.",
-      "of": "d005f7ff",
+      "text": "The school says applying for assistance does **not** affect whether a candidate is admitted. It also says separate committees decide admission and assistance. The school does not use the terms \"need-blind\" or \"need-aware,\" so we don't use them here either.",
+      "of": "5125fb7e",
       "at": [
         "providence-day:sections[2].boxes[2].body"
       ],
-      "t": "L’école indique clairement que le dépôt d’une demande d’aide n’influence **pas** l’admission d’un candidat. Elle précise aussi que des comités distincts statuent sur l’admission et sur l’aide. L’école n’emploie ni le terme « need-blind » ni « need-aware », de sorte que ce rapport n’applique aucune de ces deux étiquettes."
+      "t": "L’école dit que le dépôt d’une demande d’aide n’influence **pas** l’admission d’un candidat. Elle précise aussi que des comités distincts statuent sur l’admission et sur l’aide. L’école n’emploie ni le terme « need-blind » ni « need-aware » : nous ne les employons donc pas ici non plus."
     },
     {
       "text": "NOT PUBLISHED — FIVE PROCESS QUESTIONS",
@@ -721,12 +724,12 @@
       "t": "LE DÉTAIL SE TROUVE DANS LE RAPPORT SUR LA PHILANTHROPIE"
     },
     {
-      "text": "of families receive some assistance — the school's tuition page as last published, Nov 2026; no year or denominator stated",
-      "of": "b5419073",
+      "text": "of families receive some assistance — from the school's tuition page as last published, Nov 2026; it did not say which year or which families it counted",
+      "of": "5c03f2cc",
       "at": [
         "providence-day:sections[3].stats[0].label"
       ],
-      "t": "des familles reçoivent une aide quelconque — page des frais de scolarité de l’école dans sa dernière version publiée, novembre 2026 ; sans année ni dénominateur indiqué"
+      "t": "des familles reçoivent une aide quelconque — d’après la page des frais de scolarité de l’école dans sa dernière version publiée, novembre 2026 ; elle ne précisait ni l’année ni les familles prises en compte"
     },
     {
       "text": "total aid awarded, 2017–18 — the most recent detailed year published",
@@ -761,12 +764,12 @@
       "t": "Où se trouvent les chiffres détaillés"
     },
     {
-      "text": "The rebuilt tuition page gives no aid figure; until Nov 2026 it gave one, the ≈21% of families. The numbers live in the annual **Report on Philanthropy**, \"Enrollment at a Glance.\" Published editions: **2012–13** $3,105,191 awarded, avg $12,273, 16% of students · **2013–14** $3,013,928, avg $12,664 · **2017–18** $3,683,971, avg $13,695, 16%. No comparable figures were located after 2017–18. A parent reading only the tuition page would never encounter any of this — a placement finding, not a disclosure gap.",
-      "of": "1ac13f96",
+      "text": "The tuition page does not give an aid figure now; until Nov 2026 it gave one, the ≈21% of families. The numbers are in the school's annual **Report on Philanthropy**, \"Enrollment at a Glance.\" Published editions: **2012–13** $3,105,191 awarded, avg $12,273, 16% of students · **2013–14** $3,013,928, avg $12,664 · **2017–18** $3,683,971, avg $13,695, 16%. The newest comparable figures here are from 2017–18. These numbers are easy to miss if you read only the tuition page.",
+      "of": "0dbb57b3",
       "at": [
         "providence-day:sections[3].boxes[0].body"
       ],
-      "t": "La nouvelle page des frais de scolarité ne donne aucun chiffre sur l’aide ; jusqu’en novembre 2026, elle en donnait un, les ≈21% des familles. Les données se trouvent dans le **Report on Philanthropy** annuel, « Enrollment at a Glance ». Éditions publiées : **2012–13** $3,105,191 attribués, moyenne $12,273, 16% des élèves · **2013–14** $3,013,928, moyenne $12,664 · **2017–18** $3,683,971, moyenne $13,695, 16%. Aucun chiffre comparable n’a été repéré après 2017–18. Un parent qui ne lirait que la page des frais de scolarité ne rencontrerait jamais ces éléments — un constat d’emplacement, non un défaut de divulgation."
+      "t": "La page des frais de scolarité ne donne pas de chiffre sur l’aide actuellement ; jusqu’en novembre 2026, elle en donnait un, les ≈21% des familles. Les chiffres se trouvent dans le **Report on Philanthropy** annuel de l’école, « Enrollment at a Glance ». Éditions publiées : **2012–13** $3,105,191 attribués, moyenne $12,273, 16% des élèves · **2013–14** $3,013,928, moyenne $12,664 · **2017–18** $3,683,971, moyenne $13,695, 16%. Les chiffres comparables les plus récents présentés ici datent de 2017–18. Ces données passent facilement inaperçues si vous ne lisez que la page des frais de scolarité."
     },
     {
       "text": "AVERAGE IS NOT MEDIAN",
@@ -793,28 +796,28 @@
       "t": "UN CHANGEMENT D’UNITÉ QUI EMPÊCHE LA COMPARAISON"
     },
     {
-      "text": "The historical editions count **students** receiving aid (16%); the tuition page, as last published in Nov 2026, counted **families** receiving assistance (≈21%). Different units, different bases — the apparent 16% → 21% movement cannot be read as growth in reach. It may be an artifact of the unit change, entirely real, or a mixture. This report declines to reconcile them.",
-      "of": "39d83148",
+      "text": "The older reports count **students** receiving aid (16%). The tuition page, as last published in Nov 2026, counted **families** receiving assistance (≈21%). Because those are different groups, 16% → 21% does not tell you that aid now reaches more people. The change may come from the new way of counting, from real growth, or from both.",
+      "of": "dbb2d3c9",
       "at": [
         "providence-day:sections[3].boxes[2].body"
       ],
-      "t": "Les éditions historiques comptabilisent les **élèves** bénéficiant d’une aide (16%) ; la page des frais de scolarité, dans sa dernière version publiée en novembre 2026, comptabilisait les **familles** bénéficiant d’une aide (≈21%). Unités différentes, bases différentes — l’évolution apparente de 16% → 21% ne peut pas être lue comme un élargissement de la portée. Il peut s’agir d’un artefact du changement d’unité, d’une progression entièrement réelle, ou d’un mélange des deux. Ce rapport refuse de les réconcilier."
+      "t": "Les anciens rapports comptent les **élèves** bénéficiant d’une aide (16%). La page des frais de scolarité, dans sa dernière version publiée en novembre 2026, comptait les **familles** bénéficiant d’une aide (≈21%). Comme il s’agit de groupes différents, 16% → 21% ne vous dit pas que l’aide touche aujourd’hui plus de monde. L’écart peut venir de la nouvelle façon de compter, d’une hausse réelle, ou des deux."
     },
     {
-      "text": "An internal discrepancy, reported not resolved",
-      "of": "30e85012",
+      "text": "Two aid figures for the same year",
+      "of": "d4d4bd81",
       "at": [
         "providence-day:sections[3].boxes[3].title"
       ],
-      "t": "Une divergence interne, signalée et non résolue"
+      "t": "Deux chiffres d’aide pour la même année"
     },
     {
-      "text": "The 2012–13 Report on Philanthropy gives two figures. Its enrollment page states **$3,105,191** as total aid awarded. Its expense breakdown, a page later, shows **$3,092,165** as the financial-aid line. That is a **$13,026** difference, and the school published both in the same document. This report shows both. The likeliest explanation is different accounting bases, but the school does not say so, and inferring it would be a guess.",
-      "of": "db509d98",
+      "text": "The 2012–13 Report on Philanthropy gives two figures. Its enrollment page shows **$3,105,191** as total aid awarded. Its expense breakdown, a page later, shows **$3,092,165** for financial aid. The likeliest reason for the **$13,026** difference is two ways of accounting, but the school does not say, so we show both.",
+      "of": "9a6ff491",
       "at": [
         "providence-day:sections[3].boxes[3].body"
       ],
-      "t": "Le Report on Philanthropy 2012–13 donne deux chiffres. Sa page consacrée aux effectifs indique **$3,105,191** au titre de l’aide totale attribuée. Sa ventilation des dépenses, une page plus loin, indique **$3,092,165** à la ligne « aide financière ». Cela représente un écart de **$13,026**, et l’école a publié les deux chiffres dans un même document. Ce rapport reproduit les deux. L’explication la plus probable tient à des bases comptables différentes, mais l’école ne le dit pas, et le déduire relèverait de la supposition."
+      "t": "Le Report on Philanthropy 2012–13 donne deux chiffres. Sa page consacrée aux effectifs indique **$3,105,191** au titre de l’aide totale attribuée. Sa ventilation des dépenses, une page plus loin, indique **$3,092,165** pour l’aide financière. L’écart de **$13,026** s’explique le plus probablement par deux méthodes comptables, mais l’école ne le dit pas : nous indiquons donc les deux."
     },
     {
       "text": "HOW AID IS FUNDED",
@@ -914,12 +917,12 @@
       "t": "Deux fonds pour les coûts hors frais de scolarité"
     },
     {
-      "text": "The **Gilmer L. Murdock, Jr. Endowment** and **The Latchwood Endowment** exist specifically to help students with demonstrated need pay for costs above and beyond tuition. Their published descriptions name tutoring, review classes, calculators, class trips, sports equipment, team camps, tournaments, dining and activity fees. These are the same kinds of costs that appear unpriced in Section 2. The funds' existence confirms those costs are real.",
-      "of": "065b362a",
+      "text": "The **Gilmer L. Murdock, Jr. Endowment** and **The Latchwood Endowment** exist specifically to help students with demonstrated need pay for costs above and beyond tuition. Their published descriptions name tutoring, review classes, calculators, class trips, sports equipment, team camps, tournaments, dining and activity fees. These are the same kinds of costs that appear without a price in Section 2, so plan for them.",
+      "of": "8d6638e6",
       "at": [
         "providence-day:sections[4].boxes[1].body"
       ],
-      "t": "La **Gilmer L. Murdock, Jr. Endowment** et **The Latchwood Endowment** existent spécifiquement pour aider les élèves ayant un besoin démontré à faire face aux coûts s’ajoutant aux frais de scolarité. Leurs descriptions publiées mentionnent le tutorat, les cours de révision, les calculatrices, les voyages de classe, l’équipement sportif, les camps d’équipe, les tournois, la restauration et les frais d’activités. Ce sont les mêmes types de coûts qui figurent sans tarif dans la section 2. L’existence de ces fonds confirme que ces coûts sont réels."
+      "t": "La **Gilmer L. Murdock, Jr. Endowment** et **The Latchwood Endowment** existent spécifiquement pour aider les élèves ayant un besoin démontré à payer les coûts s’ajoutant aux frais de scolarité. Leurs descriptions publiées mentionnent le tutorat, les cours de révision, les calculatrices, les voyages de classe, l’équipement sportif, les camps d’équipe, les tournois, la restauration et les frais d’activités. Ce sont les mêmes types de coûts qui figurent sans tarif dans la section 2 : prévoyez-les dans votre budget."
     },
     {
       "text": "Children of faculty and staff",
@@ -946,12 +949,12 @@
       "t": "NON PUBLIÉ — SIX ÉLÉMENTS"
     },
     {
-      "text": "No indexed or variable tuition · no sibling tuition discount (the bus has lower sibling fares) · no clergy, military or first-responder discount · no general merit program · no figure for how many awards any named fund makes in a year or what a typical award is worth · no statement of whether a named-fund award stacks with or substitutes for a need-based grant. Absence of a published discount is not evidence none exists — several are commonly handled case by case.",
-      "of": "6634ed57",
+      "text": "No indexed or variable tuition · no sibling tuition discount (the bus has lower sibling fares) · no clergy, military or first-responder discount · no general merit program · no figure for how many awards any named fund makes in a year or what a typical award is worth · no statement of whether a named-fund award stacks with or substitutes for a need-based grant. The school may still offer some of these, since several are commonly handled case by case.",
+      "of": "5de62fbb",
       "at": [
         "providence-day:sections[4].boxes[3].body"
       ],
-      "t": "Aucun tarif indexé ou variable · aucune réduction de scolarité pour fratrie (le bus a des tarifs réduits pour les frères et sœurs) · aucune réduction pour membres du clergé, militaires ou personnels de secours · aucun programme général au mérite · aucun chiffre indiquant combien d’attributions un fonds nominatif accorde en une année ni la valeur d’une attribution typique · aucune indication précisant si une attribution issue d’un fonds nominatif se cumule avec une aide fondée sur le besoin ou s’y substitue. L’absence de réduction publiée n’est pas la preuve qu’il n’en existe aucune — plusieurs sont couramment traitées au cas par cas."
+      "t": "Aucun tarif indexé ou variable · aucune réduction de scolarité pour fratrie (le bus a des tarifs réduits pour les frères et sœurs) · aucune réduction pour le clergé, les militaires ou les premiers intervenants · aucun programme général au mérite · aucun chiffre indiquant combien d’aides un fonds nominatif accorde en une année ni la valeur d’une aide typique · aucune indication précisant si une aide issue d’un fonds nominatif se cumule avec une aide fondée sur les besoins ou s’y substitue. L’école propose peut-être malgré tout certains de ces dispositifs, car plusieurs sont couramment traités au cas par cas."
     },
     {
       "text": "Paying the Balance",
@@ -1027,14 +1030,14 @@
       "t": "Trois versements"
     },
     {
-      "text": "Structure published; the terms, fee or interest attached are not.",
-      "of": "9ab9bc11",
+      "text": "The school publishes how the plan is set up, but not its terms, fee or interest.",
+      "of": "66255ed2",
       "at": [
         "providence-day:sections[5].plans[1].detail",
         "providence-day:sections[5].plans[2].detail",
         "providence-day:sections[5].plans[3].detail"
       ],
-      "t": "La structure est publiée ; les conditions, frais ou intérêts qui s’y rattachent ne le sont pas."
+      "t": "L’école publie l’organisation du plan, mais pas ses conditions, ses frais ni ses intérêts."
     },
     {
       "text": "10×",
@@ -1081,12 +1084,12 @@
       "t": "L’acompte comme condition contractuelle"
     },
     {
-      "text": "The **$2,500** deposit is non-refundable. It secures a place for an accepted student and is credited to the overall tuition cost. The school's published wording makes clear it is not returned if a family withdraws after signing. They do not say what more, if anything, a family owes if it withdraws later in the year.",
-      "of": "6c8f95e3",
+      "text": "The **$2,500** deposit is non-refundable. It secures a place for an accepted student and is credited to the overall tuition cost. It is not returned if a family withdraws after signing. The school does not say what more, if anything, a family owes if it withdraws later in the year.",
+      "of": "aa6fe96b",
       "at": [
         "providence-day:sections[5].boxes[0].body"
       ],
-      "t": "L’acompte de **$2,500** est non remboursable. Il réserve une place à un élève admis et est déduit du coût total des frais de scolarité. Le texte publié par l’école établit qu’il n’est pas restitué si une famille se retire après signature. Il ne précise pas quelle obligation supplémentaire, le cas échéant, incombe à une famille qui se retire plus tard dans l’année."
+      "t": "L’acompte de **$2,500** est non remboursable. Il réserve une place à un élève admis et est déduit du coût total des frais de scolarité. Il n’est pas restitué si une famille se retire après la signature. L’école ne précise pas ce qu’une famille doit en plus, le cas échéant, si elle se retire plus tard dans l’année."
     },
     {
       "text": "NOT PUBLISHED — SEVEN CONTRACT & PAYMENT QUESTIONS",
@@ -1167,12 +1170,12 @@
       "t": "La tendance de l’aide que l’école publie effectivement"
     },
     {
-      "text": "Total aid awarded rose from **$3,105,191 (2012–13)** to **$3,683,971 (2017–18)**, with a $3,013,928 dip in 2013–14 between. The average grant rose $12,273 → $13,695; the share of students at 16% at both ends. Enrollment grew 1,552 → 1,627 students over the window. No comparable figures were located after 2017–18. Endowment market value grew $6,486,512 (Jun 2013) → $14,029,707 (Jun 2018); the school's strategic framework targets $55M by 2030. The school's giving history says the Charging Forward Campaign (concluded December 2018, more than $27.8 million) \"doubled the school's endowment.\"",
-      "of": "00589cfd",
+      "text": "Total aid awarded rose from **$3,105,191 (2012–13)** to **$3,683,971 (2017–18)**, with a $3,013,928 dip in 2013–14 between. The average grant rose $12,273 → $13,695; the share of students at 16% at both ends. Enrollment grew 1,552 → 1,627 students over the window. The newest comparable figures here are from 2017–18. Endowment market value grew $6,486,512 (Jun 2013) → $14,029,707 (Jun 2018); the school's strategic framework targets $55M by 2030. The school says its Charging Forward Campaign (concluded December 2018, more than $27.8 million) doubled the endowment.",
+      "of": "e641f30b",
       "at": [
         "providence-day:sections[6].boxes[0].body"
       ],
-      "t": "L’aide totale attribuée est passée de **$3,105,191 (2012–13)** à **$3,683,971 (2017–18)**, avec entre-temps un creux à $3,013,928 en 2013–14. L’attribution moyenne est passée de $12,273 → $13,695 ; la part des élèves s’établit à 16% aux deux extrémités. Les effectifs ont progressé de 1,552 → 1,627 élèves sur la période. Aucun chiffre comparable n’a été repéré après 2017–18. La valeur de marché de la dotation est passée de $6,486,512 (juin 2013) → $14,029,707 (juin 2018) ; le cadre stratégique de l’école vise $55M d’ici 2030. L’historique des dons de l’école indique que la Charging Forward Campaign (achevée en décembre 2018, plus de $27.8 million) « doubled the school's endowment. »"
+      "t": "L’aide totale attribuée est passée de **$3,105,191 (2012–13)** à **$3,683,971 (2017–18)**, avec entre-temps un creux à $3,013,928 en 2013–14. L’aide moyenne est passée de $12,273 → $13,695 ; la part des élèves s’établit à 16% aux deux extrémités. Les effectifs ont progressé de 1,552 → 1,627 élèves sur la période. Les chiffres comparables les plus récents présentés ici datent de 2017–18. La valeur de marché de la dotation est passée de $6,486,512 (juin 2013) → $14,029,707 (juin 2018) ; le cadre stratégique de l’école vise $55M d’ici 2030. L’école dit que sa Charging Forward Campaign (achevée en décembre 2018, plus de $27.8 million) a doublé la dotation."
     },
     {
       "text": "Each corresponds to a gap in this report and is ordered by how much it is likely to move a family's total.",
@@ -1279,8 +1282,8 @@
       "t": "Année scolaire 2026–27 · chiffres au 24 juillet 2026 · frais de bus, des Talons et de tests au 22 novembre 2026"
     },
     {
-      "text": "\"Not published\" flags a transparency gap — never a judgment that the aid program is small or unwelcoming.",
-      "of": "e0760093",
+      "text": "\"Not published\" only means the school has not posted the answer. It is never a judgment that the aid program is small or unwelcoming.",
+      "of": "37eb5440",
       "at": [
         "charlotte-latin:framing[0].body",
         "charlotte-christian:framing[0].body",
@@ -1292,7 +1295,7 @@
         "hickory-grove-christian:framing[0].body",
         "gaston-day:framing[0].body"
       ],
-      "t": "« Not published » signale un manque de transparence — jamais un jugement selon lequel le programme d’aide serait modeste ou peu accueillant."
+      "t": "« Not published » veut seulement dire que l’école n’a pas mis la réponse en ligne. Ce n’est jamais un jugement selon lequel le programme d’aide serait modeste ou peu accueillant."
     },
     {
       "text": "Every dollar figure carries the school year it applies to. The Student Life Transportation page gives 2026–27 bus fees. The Admissions Transportation page still gives 2025–26 fees.",
@@ -1303,12 +1306,12 @@
       "t": "Chaque montant en dollars est accompagné de l’année scolaire à laquelle il s’applique. La page Transportation de Student Life indique les frais de bus 2026–27. La page Transportation d’Admissions indique encore les frais 2025–26."
     },
     {
-      "text": "Tuition assistance toward attending this school — not the FAFSA, CSS Profile or college merit money. Not financial advice. Roughly 75% of this series' questions could be answered from published sources.",
-      "of": "11f6dc28",
+      "text": "Tuition assistance toward attending this school — not the FAFSA, CSS Profile or college merit money. Not financial advice. Published sources answer roughly 75% of the questions in this series.",
+      "of": "e39076dc",
       "at": [
         "charlotte-latin:framing[2].body"
       ],
-      "t": "Aide aux frais de scolarité pour la fréquentation de cette école — et non le FAFSA, le CSS Profile ou les bourses au mérite universitaires. Ne constitue pas un conseil financier. Environ 75% des questions de cette série ont pu trouver réponse dans des sources publiées."
+      "t": "Aide aux frais de scolarité pour la fréquentation de cette école — et non le FAFSA, le CSS Profile ou les bourses au mérite universitaires. Ne constitue pas un conseil financier. Les sources publiées répondent à environ 75% des questions de cette série."
     },
     {
       "text": "TK & Kindergarten",
@@ -1343,12 +1346,12 @@
       "t": "Niveaux 9–12"
     },
     {
-      "text": "Four bands cover the full stated span of Transitional Kindergarten through Grade 12, so no grade is unpriced. The school labels the table \"These fees are from the 2026-27 school year.\" Tuition includes most course and laboratory fees. Textbooks are included in TK–5. In grades 6–12 they are an additional expense, and that amount is not published.",
-      "of": "7fe3ecc3",
+      "text": "Four price bands cover every grade, Transitional Kindergarten through Grade 12. The fees are for the 2026-27 school year. Tuition includes most course and laboratory fees. Textbooks are included in TK–5. In grades 6–12 they are an additional expense, and that amount is not published.",
+      "of": "930c114a",
       "at": [
         "charlotte-latin:sections[0].figureNote"
       ],
-      "t": "Quatre tranches couvrent l’intégralité de l’étendue annoncée, du Transitional Kindergarten au niveau 12 ; aucun niveau n’est donc dépourvu de tarif. L’école intitule le tableau « These fees are from the 2026-27 school year. » Les frais de scolarité comprennent la plupart des frais de cours et de laboratoire. Les manuels sont inclus en TK–5. Pour les niveaux 6–12, ils constituent une dépense supplémentaire, et ce montant n’est pas publié."
+      "t": "Quatre tranches de prix couvrent tous les niveaux, du Transitional Kindergarten au niveau 12. Les tarifs sont ceux de l’année scolaire 2026-27. Les frais de scolarité comprennent la plupart des frais de cours et de laboratoire. Les manuels sont inclus en TK–5. Pour les niveaux 6–12, ils constituent une dépense supplémentaire, et ce montant n’est pas publié."
     },
     {
       "text": "Enrollment context: 1,555 students total, 586 in the Upper School (2025–26 Upper School Profile).",
@@ -1367,12 +1370,12 @@
       "t": "Quatorze composantes confirmées pour une famille en 2026–27 — 6 sans tarif publié"
     },
     {
-      "text": "All-in estimate not built: 43% unpriced > 33% threshold",
-      "of": "bebf6ea1",
+      "text": "No all-in estimate: 43% of the costs have no published price, and our limit is 33%",
+      "of": "83dc306e",
       "at": [
         "charlotte-latin:sections[1].componentsAside"
       ],
-      "t": "Estimation tout compris non établie : 43% sans tarif > seuil de 33%"
+      "t": "Pas d’estimation tout compris : 43% des coûts n’ont pas de tarif publié, et notre limite est de 33%"
     },
     {
       "text": "Class trip advance · up to $710 (gr. 5–8, 12)",
@@ -1471,12 +1474,12 @@
       "t": "Uniformes de la Lower School · achat auprès d’un fournisseur, aucun montant"
     },
     {
-      "text": "Eight components are priced at 2026–27. The other six have no published rate. The school's own strategic plan confirms these charges are real: families \"often arrive with tuition assistance but are unprepared for the additional costs … including the costs of athletics, school trips, and other activities.\"",
-      "of": "472d94a6",
+      "text": "Eight components are priced at 2026–27. The other six have no published rate. In its strategic plan, the school says families often arrive with tuition assistance but are unprepared for extra costs, such as athletics, school trips and other activities.",
+      "of": "d2fcc058",
       "at": [
         "charlotte-latin:sections[1].componentsNote"
       ],
-      "t": "Huit composantes sont tarifées pour 2026–27. Les six autres n’ont pas de tarif publié. Le plan stratégique de l’école elle-même confirme que ces frais sont réels : les familles « often arrive with tuition assistance but are unprepared for the additional costs … including the costs of athletics, school trips, and other activities. »"
+      "t": "Huit composantes sont tarifées pour 2026–27. Les six autres n’ont pas de tarif publié. Dans son plan stratégique, l’école dit que les familles arrivent souvent avec une aide aux frais de scolarité, mais sans être préparées aux coûts supplémentaires, comme le sport, les voyages scolaires et d’autres activités."
     },
     {
       "text": "Bus service — two pages, two school years",
@@ -1511,12 +1514,12 @@
       "t": "Par semestre, TK–5, 2026–27. Trois lignes sur cinq sont exactement proportionnelles à leur propre tarif d’une journée ; deux ne le sont pas. TK/K 1:30–4:30 p.m. : $635 par semestre pour un jour par semaine implique $2,540 pour quatre jours et $3,175 pour cinq. Le tableau affiche **$2300** et **$2,540**. Niveaux 1–5 2:55–4:30 p.m. : $295 par semestre pour un jour par semaine implique $1,180 pour quatre jours. Le tableau affiche **$1,880**. Reproduit exactement tel que publié plutôt que corrigé — à confirmer dans les deux cas auprès du service comptable."
     },
     {
-      "text": "NO PUBLISHED EVIDENCE — TREATED AS NOT CHARGED",
-      "of": "2df6482d",
+      "text": "NOT LISTED, SO NOT COUNTED AS A CHARGE",
+      "of": "c391af6f",
       "at": [
         "charlotte-latin:sections[1].boxes[2].tag"
       ],
-      "t": "AUCUNE PREUVE PUBLIÉE — TRAITÉ COMME NON FACTURÉ"
+      "t": "NON MENTIONNÉ, DONC NON COMPTÉ COMME FRAIS"
     },
     {
       "text": "General activity, technology, facilities, new-family and graduation fees · arts, instrument or production fees · a required device purchase · a costed summer coursework requirement. Silence on a fee schedule most likely means the charge does not apply, but confirm rather than assume. Admissions testing is a separate charge: the CAIS brochure gives $300 for the WPPSI or WISC-V, paid to the psychologist.",
@@ -1535,12 +1538,12 @@
       "t": "L’ÉCOLE A L’INTENTION D’Y RÉPONDRE ELLE-MÊME"
     },
     {
-      "text": "Goal 5.1 of the published strategic plan commits the school to \"conduct a comprehensive audit of the full costs of a Latin education, including tuition, trips, extracurricular programs, and out of school experiences.\" A family asking these questions is asking for something the school has already said it wants to produce.",
-      "of": "25b5ea80",
+      "text": "The school plans to study this itself. Goal 5.1 of its strategic plan is a comprehensive audit of the full costs of a Latin education. It would cover tuition, trips, extracurricular programs and out-of-school experiences. So these are questions the school already wants to answer.",
+      "of": "e84fd777",
       "at": [
         "charlotte-latin:sections[1].boxes[3].body"
       ],
-      "t": "L’objectif 5.1 du plan stratégique publié engage l’école à « conduct a comprehensive audit of the full costs of a Latin education, including tuition, trips, extracurricular programs, and out of school experiences. » Une famille qui pose ces questions demande quelque chose que l’école a déjà déclaré vouloir produire."
+      "t": "L’école prévoit d’étudier elle-même la question. L’objectif 5.1 de son plan stratégique est un audit complet du coût total d’une scolarité à Latin. Il porterait sur les frais de scolarité, les voyages, les programmes extrascolaires et les expériences hors de l’école. Ce sont donc des questions auxquelles l’école souhaite déjà répondre."
     },
     {
       "text": "platform, dates, method and decision-maker are all published",
@@ -1640,12 +1643,12 @@
       "t": "Comment le besoin est déterminé, et qui décide"
     },
     {
-      "text": "The school defines need plainly: \"the difference between tuition and the family's ability to pay for tuition.\" It states it \"strives to cover 100% of the identified family's need\" — an aim, not a guarantee, and not read here as a promise of any particular award. A **Financial Aid Committee** conducts the review and decision.",
-      "of": "a08fc97f",
+      "text": "The school defines need as the difference between tuition and what the family is able to pay. It says it strives to cover 100% of the need it identifies. That is a goal, not a guarantee of any particular award. A **Financial Aid Committee** conducts the review and decision.",
+      "of": "17119a82",
       "at": [
         "charlotte-latin:sections[2].boxes[1].body"
       ],
-      "t": "L’école définit clairement le besoin : « the difference between tuition and the family's ability to pay for tuition. » Elle indique qu’elle « strives to cover 100% of the identified family's need » — un objectif, non une garantie, et qui n’est pas lu ici comme la promesse d’une attribution particulière. Un **Financial Aid Committee** procède à l’examen et à la décision."
+      "t": "L’école définit le besoin comme la différence entre les frais de scolarité et ce que la famille est en mesure de payer. Elle dit s’efforcer de couvrir 100% du besoin qu’elle identifie. C’est un objectif, et non la garantie d’une aide particulière. Un **Financial Aid Committee** procède à l’examen et à la décision."
     },
     {
       "text": "Need-blind (admission decided without looking at ability to pay)",
@@ -1656,12 +1659,12 @@
       "t": "Need-blind (admission décidée sans tenir compte de la capacité de payer)"
     },
     {
-      "text": "The published financial aid questions-and-answers document states an applying family can expect \"**a need-blind decision**\" — the clearest available statement that applying for aid is described as not affecting the admission decision.",
-      "of": "43143091",
+      "text": "The school says an applying family can expect a decision that is **need-blind**. In other words, applying for aid does not affect the admission decision.",
+      "of": "b606fb54",
       "at": [
         "charlotte-latin:sections[2].boxes[2].body"
       ],
-      "t": "Le document publié de questions-réponses sur l’aide financière indique qu’une famille qui dépose une demande peut s’attendre à « **a need-blind decision** » — la formulation la plus claire dont on dispose indiquant que le dépôt d’une demande d’aide est décrit comme sans incidence sur la décision d’admission."
+      "t": "L’école dit qu’une famille qui dépose une demande peut s’attendre à une décision **need-blind**. Autrement dit, demander une aide n’influence pas la décision d’admission."
     },
     {
       "text": "What it costs a family to apply (aid platforms often charge a fee, and the pages do not say whether one applies here) · the confidentiality policy: who inside the school sees a family's financial information, and how long it is kept.",
@@ -1672,12 +1675,12 @@
       "t": "Ce qu’il en coûte à une famille pour déposer une demande (les plateformes d’aide facturent couramment des frais, et les pages ne disent pas si tel est le cas ici) · la politique de confidentialité : qui, au sein de l’école, a accès aux informations financières d’une famille, et pendant combien de temps elles sont conservées."
     },
     {
-      "text": "unusually full disclosure for a public page",
-      "of": "f67fd99d",
+      "text": "the school shares an unusual amount of detail here",
+      "of": "c380d9e4",
       "at": [
         "charlotte-latin:sections[3].note"
       ],
-      "t": "une transparence inhabituellement complète pour une page publique"
+      "t": "l’école donne ici une quantité inhabituelle de détails"
     },
     {
       "text": "total financial aid awarded (2024–25)",
@@ -1728,28 +1731,28 @@
       "t": "Ce qui est publié, et où"
     },
     {
-      "text": "The tuition page gives four 2024–25 figures: total awarded **$3.25M** · aid as **6%** of operational budget · average award **$17,900** · **36 students across 17 endowed scholarships**. Two other pages give other totals: **$3.125M** offered in 2021–22 (strategic plan) and \"over three million dollars\" with no year (policies page). This report does not add these together or treat them as a trend. They come from different pages and different years, and one has no year at all.",
-      "of": "417eb14e",
+      "text": "The tuition page gives four 2024–25 figures: total awarded **$3.25M** · aid as **6%** of operational budget · average award **$17,900** · **36 students across 17 endowed scholarships**. The school also gives two other totals: **$3.125M** offered in 2021–22 (strategic plan) and over three million dollars, with no year (policies page). These come from different years, so do not add them together or read them as a trend.",
+      "of": "b7978482",
       "at": [
         "charlotte-latin:sections[3].boxes[0].body"
       ],
-      "t": "La page des frais de scolarité donne quatre chiffres pour 2024–25 : total attribué **$3.25M** · aide représentant **6%** du budget de fonctionnement · aide moyenne **$17,900** · **36 élèves répartis sur 17 bourses dotées**. Deux autres pages donnent d’autres totaux : **$3.125M** proposés en 2021–22 (plan stratégique) et « over three million dollars » sans année (page des politiques). Ce rapport n’additionne pas ces chiffres et ne les traite pas comme une tendance. Ils proviennent de pages différentes et d’années différentes, et l’un d’eux ne porte aucune année."
+      "t": "La page des frais de scolarité donne quatre chiffres pour 2024–25 : total attribué **$3.25M** · aide représentant **6%** du budget de fonctionnement · aide moyenne **$17,900** · **36 élèves répartis sur 17 bourses dotées**. L’école donne aussi deux autres totaux : **$3.125M** proposés en 2021–22 (plan stratégique) et plus de trois millions de dollars, sans année (page des politiques). Ils proviennent d’années différentes : ne les additionnez pas et n’y lisez pas une tendance."
     },
     {
-      "text": "THE PARTICIPATION SHARE CARRIES A DENOMINATOR BUT NO YEAR",
-      "of": "d7869b89",
+      "text": "THE SHARE OF STUDENTS WITH AID HAS NO YEAR",
+      "of": "58fb2f52",
       "at": [
         "charlotte-latin:sections[3].boxes[1].tag"
       ],
-      "t": "LA PART DE BÉNÉFICIAIRES COMPORTE UN DÉNOMINATEUR MAIS AUCUNE ANNÉE"
+      "t": "LA PART DES ÉLÈVES AIDÉS EST DONNÉE SANS ANNÉE"
     },
     {
-      "text": "The measure most families look for first **is** published. It appears on the strategic-plan site, a separate website from admissions, as \"14% of students receiving some funding.\" It is clear what the share is out of, and it is the right group. It is a share of **students**, not of applicants or aid filers. Shares of those groups are different and usually look larger. It carries no year. It sits beside a figure tagged 2021–22, but sitting beside a dated figure does not give it that year, and this report does not treat it that way.",
-      "of": "58e87a24",
+      "text": "The measure most families look for first **is** published. On its strategic-plan site, the school says 14% of students receive some funding. That is a share of all **students**, not of applicants or families who filed for aid, where the share usually looks larger. The school does not give a year for it. The figure next to it is from 2021–22, but this one may not be.",
+      "of": "a9320862",
       "at": [
         "charlotte-latin:sections[3].boxes[1].body"
       ],
-      "t": "La mesure que la plupart des familles cherchent en premier **est** publiée. Elle figure sur le site du plan stratégique, un site distinct de celui des admissions, sous la forme « 14% of students receiving some funding. » On sait clairement de quel ensemble il s’agit, et c’est le bon. C’est une part des **élèves**, et non des candidats ou des déposants de dossier d’aide. Les parts calculées sur ces ensembles sont différentes et paraissent généralement plus élevées. Le chiffre ne porte aucune année. Il figure à côté d’un chiffre étiqueté 2021–22, mais cette proximité ne lui attribue pas cette année, et ce rapport ne le traite pas ainsi."
+      "t": "La mesure que la plupart des familles cherchent en premier **est** publiée. Sur le site de son plan stratégique, l’école dit que 14% des élèves reçoivent une forme de financement. C’est une part de l’ensemble des **élèves**, et non des candidats ou des familles qui ont déposé un dossier d’aide, pour lesquels la part paraît généralement plus élevée. L’école n’indique pas d’année pour ce chiffre. Celui qui figure à côté date de 2021–22, mais ce n’est peut-être pas le cas de celui-ci."
     },
     {
       "text": "The **median** award — the published $17,900 average must not be read as a typical or middle award · the award range, smallest to largest · whether any need-based award covers full tuition · how many students or families receive need-based aid overall (the count of 36 is endowed scholarships only).",
@@ -1840,12 +1843,12 @@
       "t": "NON PUBLIÉ — MONTANTS, SÉLECTION ET CUMUL"
     },
     {
-      "text": "For each named fund, the public record does not state the award amount or how many are given in a year. Nor does it say whether a scholarship can be held alongside need-based aid. The one number published is that **36 students held awards from 17 endowed scholarships in 2024–25**. That shows how many students the funds reach, not how large an award is. Ask which scholarships an applicant would be considered for, and whether an award reduces need-based aid.",
-      "of": "b16018ec",
+      "text": "The school does not publish each named fund’s award amount or how many are given in a year. Nor does it say whether a scholarship can be held alongside need-based aid. It does say that **36 students held awards from 17 endowed scholarships in 2024–25**. That shows how many students the funds reach, not how large an award is. Ask which scholarships an applicant would be considered for, and whether an award reduces need-based aid.",
+      "of": "e2236667",
       "at": [
         "charlotte-latin:sections[4].boxes[2].body"
       ],
-      "t": "Pour chaque fonds nommé, le domaine public n’indique ni le montant de l’aide, ni le nombre attribué dans l’année. Il ne dit pas non plus si une bourse peut être cumulée avec une aide fondée sur les besoins. Le seul chiffre publié est que **36 élèves étaient titulaires d’une aide issue de 17 bourses dotées en 2024–25**. Cela montre combien d’élèves les fonds atteignent, et non le montant d’une aide. Demandez pour quelles bourses un candidat serait pris en considération, et si une bourse réduit l’aide fondée sur les besoins."
+      "t": "L’école ne publie ni le montant de l’aide de chaque fonds nommé, ni le nombre d’aides attribuées dans l’année. Elle ne dit pas non plus si une bourse peut être cumulée avec une aide fondée sur les besoins. Elle indique en revanche que **36 élèves étaient titulaires d’une aide issue de 17 bourses dotées en 2024–25**. Cela montre combien d’élèves les fonds atteignent, et non le montant d’une aide. Demandez pour quelles bourses un candidat serait pris en considération, et si une bourse réduit l’aide fondée sur les besoins."
     },
     {
       "text": "NOT PUBLISHED — DISCOUNTS",
@@ -1857,12 +1860,12 @@
       "t": "NON PUBLIÉ — RÉDUCTIONS"
     },
     {
-      "text": "Sibling discounts · employee tuition remission · clergy, military or first-responder discounts · an indexed or variable tuition program · whether merit awards may be held together with need-based aid. Each is recorded as not published rather than as not offered.",
-      "of": "f522a006",
+      "text": "Sibling discounts · employee tuition remission · clergy, military or first-responder discounts · an indexed or variable tuition program · whether merit awards may be held together with need-based aid. The school does not publish these, which does not mean it does not offer them.",
+      "of": "df92c30d",
       "at": [
         "charlotte-latin:sections[4].boxes[3].body"
       ],
-      "t": "Réductions pour fratrie · exonération des frais de scolarité pour le personnel · réductions pour le clergé, les militaires ou les premiers intervenants · un programme de frais de scolarité indexés ou variables · la possibilité de cumuler des bourses au mérite avec une aide fondée sur les besoins. Chacun de ces points est consigné comme non publié, et non comme non proposé."
+      "t": "Réductions pour fratrie · exonération des frais de scolarité pour le personnel · réductions pour le clergé, les militaires ou les premiers intervenants · un programme de frais de scolarité indexés ou variables · la possibilité de cumuler des bourses au mérite avec une aide fondée sur les besoins. L’école ne publie rien sur ces points, ce qui ne veut pas dire qu’elle ne les propose pas."
     },
     {
       "text": "$2.5K",
@@ -1983,12 +1986,12 @@
       "t": "NON PUBLIÉ — L’OBLIGATION EN CAS DE RETRAIT"
     },
     {
-      "text": "The public pages do not say what a family owes if it withdraws or leaves mid-year. They give no refund schedule, and they do not say when the full year's tuition is owed whether or not the student attends. The optional Tuition Refund Plan, at 0.53% of tuition, suggests a family still owes something after a withdrawal, since that is what such plans exist to cover. But the terms themselves are not on the public record. **This is the single most consequential unpublished item in this report;** read the contract carefully before signing.",
-      "of": "7876fe7f",
+      "text": "The public pages do not say what a family owes if it withdraws or leaves mid-year. They give no refund schedule, and they do not say when the full year's tuition is owed whether or not the student attends. The optional Tuition Refund Plan, at 0.53% of tuition, suggests a family still owes something after a withdrawal, since that is what such plans exist to cover. But the school does not publish the terms themselves. **Ask what you would owe if you withdraw. It is the most important question before you enroll,** and read the contract carefully before signing.",
+      "of": "30eaf613",
       "at": [
         "charlotte-latin:sections[5].boxes[2].body"
       ],
-      "t": "Les pages publiques n’indiquent pas ce que doit une famille en cas de retrait ou de départ en cours d’année. Elles ne donnent aucun calendrier de remboursement, et ne précisent pas à partir de quand les frais de scolarité de l’année entière sont dus, que l’élève soit présent ou non. Le Tuition Refund Plan facultatif, à 0.53% des frais de scolarité, laisse entendre qu’une famille doit encore quelque chose après un retrait, puisque c’est ce que ce type de plan existe pour couvrir. Mais les conditions elles-mêmes ne figurent pas au domaine public. **C’est l’élément non publié le plus lourd de conséquences de ce rapport ;** lisez attentivement le contrat avant de le signer."
+      "t": "Les pages publiques n’indiquent pas ce que doit une famille en cas de retrait ou de départ en cours d’année. Elles ne donnent aucun calendrier de remboursement, et ne précisent pas à partir de quand les frais de scolarité de l’année entière sont dus, que l’élève soit présent ou non. Le Tuition Refund Plan facultatif, à 0.53% des frais de scolarité, laisse entendre qu’une famille doit encore quelque chose après un retrait, puisque c’est ce que ce type de plan existe pour couvrir. Mais l’école ne publie pas les conditions elles-mêmes. **Demandez ce que vous devriez en cas de retrait. C’est la question la plus importante avant l’inscription,** et lisez attentivement le contrat avant de le signer."
     },
     {
       "text": "Third-party tuition lenders or financing partners · any prepayment or single-payment discount · any prepaid multi-year or tuition-lock program.",
@@ -2060,39 +2063,39 @@
       "t": "LA QUESTION DES REVENUS INTERMÉDIAIRES"
     },
     {
-      "text": "The school publishes an aim to meet up to 100% of demonstrated need, and a share of students receiving some funding. It publishes nothing for families above the aid threshold who would still find full tuition hard to pay. It publishes no indexed tuition (a price set by family income), no middle-income program and no guidance on where the threshold falls. This is a gap in what is published, not a statement about who the school serves.",
-      "of": "8c9d09ab",
+      "text": "The school says it aims to meet up to 100% of demonstrated need, and it gives the share of students receiving some funding. It does not publish guidance for families above the aid threshold who would still find full tuition hard to pay. It does not mention indexed tuition (a price set by family income), a middle-income program or where the threshold falls. That is no reflection on who the school serves, so ask the financial aid office.",
+      "of": "f14f4656",
       "at": [
         "charlotte-latin:sections[6].boxes[2].body"
       ],
-      "t": "L’école publie un objectif consistant à couvrir jusqu’à 100% des besoins démontrés, ainsi qu’une part d’élèves bénéficiant d’un financement quelconque. Elle ne publie rien pour les familles situées au-dessus du seuil d’aide qui auraient tout de même du mal à payer le plein tarif. Elle ne publie ni frais de scolarité indexés (un tarif fixé selon le revenu de la famille), ni programme pour les revenus intermédiaires, ni indication sur l’endroit où se situe le seuil. Il s’agit d’une lacune de publication, et non d’une déclaration sur le public que l’école dessert."
+      "t": "L’école dit viser à couvrir jusqu’à 100% des besoins démontrés, et elle donne la part des élèves qui reçoivent une forme de financement. Elle ne publie pas d’indications pour les familles situées au-dessus du seuil d’aide qui auraient tout de même du mal à payer le plein tarif. Elle ne mentionne ni frais de scolarité indexés (un tarif fixé selon le revenu de la famille), ni programme pour les revenus intermédiaires, ni l’endroit où se situe le seuil. Cela ne dit rien des familles que l’école accueille : posez la question au bureau de l’aide financière."
     },
     {
-      "text": "TWO NAVIGATION HAZARDS",
-      "of": "bc5269dc",
+      "text": "TWO THINGS TO CHECK",
+      "of": "5d5746df",
       "at": [
         "charlotte-latin:sections[6].boxes[3].tag"
       ],
-      "t": "DEUX PIÈGES DE NAVIGATION"
+      "t": "DEUX POINTS À VÉRIFIER"
     },
     {
-      "text": "**A stale page is still circulating.** The live tuition page gives the aid deadline as 15 January 2027. But search engines still show saved text from the same address that gives 15 January 2026. Open the page directly rather than trusting the search snippet. **The contact address is misspelled in one document**. The school's \"How to Apply for Financial Aid\" document gives an email address whose domain has two letters swapped. The tuition page has the correct address, so use that one.",
-      "of": "b1bf3618",
+      "text": "**Check the deadline on the school's own tuition page.** It gives the aid deadline as 15 January 2027. Search engines may still show older text from that page that says 15 January 2026. **Use the email address on the tuition page.** The one in the school's \"How to Apply for Financial Aid\" document has two letters swapped.",
+      "of": "6d716e7c",
       "at": [
         "charlotte-latin:sections[6].boxes[3].body"
       ],
-      "t": "**Une page périmée circule encore.** La page des frais de scolarité en ligne indique le 15 janvier 2027 comme date limite pour l’aide. Mais les moteurs de recherche affichent encore un texte enregistré provenant de la même adresse et indiquant le 15 janvier 2026. Ouvrez la page directement plutôt que de vous fier à l’extrait de recherche. **L’adresse de contact est mal orthographiée dans un document**. Le document « How to Apply for Financial Aid » de l’école donne une adresse e-mail dont le domaine comporte deux lettres inversées. La page des frais de scolarité donne l’adresse correcte : utilisez donc celle-ci."
+      "t": "**Vérifiez la date limite sur la page des frais de scolarité de l’école.** Elle indique le 15 janvier 2027 comme date limite pour l’aide. Les moteurs de recherche affichent peut-être encore un texte plus ancien de cette page, qui indique le 15 janvier 2026. **Utilisez l’adresse e-mail de la page des frais de scolarité.** Celle du document « How to Apply for Financial Aid » de l’école comporte deux lettres inversées."
     },
     {
-      "text": "Each is unanswerable from published sources and materially affects what a family pays or receives.",
-      "of": "ce4e6875",
+      "text": "The school does not publish these answers, and each one affects what a family pays or receives.",
+      "of": "fc330814",
       "at": [
         "charlotte-latin:sections[6].questionsNote",
         "charlotte-country-day:sections[5].questionsNote",
         "cannon:sections[5].questionsNote",
         "davidson-day:sections[5].questionsNote"
       ],
-      "t": "Aucune de ces questions ne trouve de réponse dans les sources publiées, et chacune influe matériellement sur ce qu’une famille paie ou reçoit."
+      "t": "L’école ne publie pas ces réponses, et chacune influe sur ce qu’une famille paie ou reçoit."
     },
     {
       "text": "What is the withdrawal and mid-year departure obligation, and is there a refund schedule?",
@@ -2262,20 +2265,21 @@
       "t": "Réserve : en 2023–24 l’école regroupait les niveaux 1–5 et 6–8 ; à partir de 2024–25 elle regroupe 1–4 et 5–8. Le niveau cinq a changé de tranche, de sorte que ces deux lignes ne sont pas strictement comparables de part et d’autre de cette limite."
     },
     {
-      "text": "What tuition includes — stated affirmatively",
-      "of": "f0c7108c",
+      "text": "What tuition includes",
+      "of": "96f91808",
       "at": [
-        "charlotte-christian:sections[0].boxes[0].title"
+        "charlotte-christian:sections[0].boxes[0].title",
+        "cannon:sections[0].bullets[2]"
       ],
-      "t": "Ce que les frais de scolarité comprennent — énoncé de façon affirmative"
+      "t": "Ce que les frais de scolarité comprennent"
     },
     {
-      "text": "Unusually, the school says: daily lunch by a contracted food service · textbooks and language arts novels · instructional technology support and an assigned device (iPad gr. 5–8, MacBook Air for Upper School) · the middle and upper school two-day spiritual life retreat and field trips · caps and gowns for seniors.",
-      "of": "160dafca",
+      "text": "The school says tuition covers: daily lunch by a contracted food service · textbooks and language arts novels · instructional technology support and an assigned device (iPad gr. 5–8, MacBook Air for Upper School) · the middle and upper school two-day spiritual life retreat and field trips · caps and gowns for seniors.",
+      "of": "4dc68140",
       "at": [
         "charlotte-christian:sections[0].boxes[0].body"
       ],
-      "t": "Fait inhabituel, l’école précise : le déjeuner quotidien assuré par un prestataire de restauration sous contrat · les manuels et les romans de langue et littérature · l’assistance technologique pédagogique et un appareil attribué (iPad niv. 5–8, MacBook Air pour l’Upper School) · la retraite de vie spirituelle de deux jours du middle school et de l’upper school ainsi que les sorties scolaires · les toques et toges pour les élèves de dernière année."
+      "t": "L’école dit que les frais de scolarité couvrent : le déjeuner quotidien assuré par un prestataire de restauration sous contrat · les manuels et les romans de langue et littérature · l’assistance technologique pédagogique et un appareil attribué (iPad niv. 5–8, MacBook Air pour l’Upper School) · la retraite de vie spirituelle de deux jours du middle school et de l’upper school ainsi que les sorties scolaires · les toques et toges pour les élèves de dernière année."
     },
     {
       "text": "Fees & Added Costs",
@@ -2312,12 +2316,12 @@
       "t": "Seize postes confirmés — les 16 chiffrés"
     },
     {
-      "text": "All-in estimate built: well inside the 33% threshold",
-      "of": "e9f9a019",
+      "text": "Enough is priced for an all-in estimate, well inside our 33% threshold",
+      "of": "63ddd703",
       "at": [
         "charlotte-christian:sections[1].componentsAside"
       ],
-      "t": "Estimation tout compris établie : nettement en deçà du seuil de 33%"
+      "t": "Assez de tarifs sont publiés pour une estimation tout compris, nettement en deçà de notre seuil de 33%"
     },
     {
       "text": "Enrollment fee · $1,500 per student",
@@ -2440,12 +2444,12 @@
       "t": "Frais de dossier d’aide Clarity · $65"
     },
     {
-      "text": "The enrollment fee of $1,500 per student is non-refundable but applied to the tuition balance. The $300 installment fee includes the required $250 Tuition Protection Program, which leaves a $50 difference. The school does not publish an athletics participation fee or a fine arts schedule. That is not the same as confirming no such costs exist.",
-      "of": "e4670697",
+      "text": "The enrollment fee of $1,500 per student is non-refundable but applied to the tuition balance. The $300 installment fee includes the required $250 Tuition Protection Program, which leaves a $50 difference. The school does not publish an athletics participation fee or a fine arts schedule, so ask whether there are costs for either.",
+      "of": "adf8d4a1",
       "at": [
         "charlotte-christian:sections[1].componentsNote"
       ],
-      "t": "Les frais d’inscription de $1,500 par élève sont non remboursables mais imputés sur le solde des frais de scolarité. Les frais d’échelonnement de $300 comprennent le Tuition Protection Program obligatoire de $250, ce qui laisse une différence de $50. L’école ne publie ni frais de participation sportive ni grille tarifaire pour les beaux-arts. Cela n’équivaut pas à confirmer que de tels coûts n’existent pas."
+      "t": "Les frais d’inscription de $1,500 par élève sont non remboursables mais imputés sur le solde des frais de scolarité. Les frais d’échelonnement de $300 comprennent le Tuition Protection Program obligatoire de $250, ce qui laisse une différence de $50. L’école ne publie ni frais de participation sportive ni grille tarifaire pour les beaux-arts : demandez s’il y a des coûts pour l’un ou l’autre."
     },
     {
       "text": "Early Education all-in, common case (JK–K)",
@@ -2576,20 +2580,20 @@
       "t": "Chaque famille qui demande une aide doit **également déposer une demande auprès du North Carolina Opportunity Scholarship Program**. Les candidatures à ce programme de l’État ouvrent le 1er février 2027."
     },
     {
-      "text": "DOCUMENTATION HAZARD",
-      "of": "8cdb01bb",
+      "text": "THE INSTRUCTIONS GIVE TWO VERSIONS",
+      "of": "b5bb340d",
       "at": [
         "charlotte-christian:sections[2].boxes[1].tag"
       ],
-      "t": "PIÈGE DOCUMENTAIRE"
+      "t": "LES INSTRUCTIONS DONNENT DEUX VERSIONS"
     },
     {
-      "text": "The 2026–27 instruction sheet lists the documentation requirement **twice, and the two statements do not match**. One asks for the 2024 return, plus the 2025 return when available and a 2025 W-2. The other asks for the 2025 return, or the 2024 return with 2025 W-2s. This report does not pick one; confirm with the school.",
-      "of": "dd0c9b32",
+      "text": "The 2026–27 instruction sheet gives the documentation requirement **twice, and the two versions differ**. One asks for the 2024 return, plus the 2025 return when available and a 2025 W-2. The other asks for the 2025 return, or the 2024 return with 2025 W-2s. Ask the school which one to follow.",
+      "of": "f8a48bb3",
       "at": [
         "charlotte-christian:sections[2].boxes[1].body"
       ],
-      "t": "La notice d’instructions 2026–27 énonce l’exigence documentaire **deux fois, et les deux énoncés ne concordent pas**. L’un demande la déclaration 2024, plus la déclaration 2025 lorsqu’elle est disponible et un W-2 2025. L’autre demande la déclaration 2025, ou la déclaration 2024 accompagnée des W-2 2025. Ce rapport ne tranche pas entre les deux ; confirmez auprès de l’école."
+      "t": "La notice d’instructions 2026–27 énonce l’exigence documentaire **deux fois, et les deux versions diffèrent**. L’une demande la déclaration 2024, plus la déclaration 2025 lorsqu’elle est disponible et un W-2 2025. L’autre demande la déclaration 2025, ou la déclaration 2024 accompagnée des W-2 2025. Demandez à l’école laquelle suivre."
     },
     {
       "text": "Renewal & conditions",
@@ -2712,12 +2716,12 @@
       "t": "plafond · $13,527.50/an"
     },
     {
-      "text": "Parents remain responsible for the balance of tuition and for all fees. No average or median award, and no reach data, is published — the ceiling is the only award figure on the public record.",
-      "of": "c4c54730",
+      "text": "Parents remain responsible for the balance of tuition and for all fees. The school does not publish an average or median award, or how many families receive aid. The ceiling is the only award figure it gives.",
+      "of": "1855717f",
       "at": [
         "charlotte-christian:sections[3].figureNote"
       ],
-      "t": "Les parents restent redevables du solde des frais de scolarité et de tous les frais annexes. Aucune aide moyenne ni médiane, et aucune donnée de portée, n’est publiée — le plafond est le seul chiffre d’aide figurant au domaine public."
+      "t": "Les parents restent redevables du solde des frais de scolarité et de tous les frais annexes. L’école ne publie ni aide moyenne ou médiane, ni nombre de familles aidées. Le plafond est le seul chiffre d’aide qu’elle donne."
     },
     {
       "text": "Family Fellowship — a published discount",
@@ -2851,12 +2855,12 @@
       "t": "Par élève et par an, recommandé pour les familles réglant intégralement. Il régit l’éligibilité au remboursement — et selon les conditions 2023–24, c’est la seule voie donnant droit à un quelconque remboursement."
     },
     {
-      "text": "CURRENCY WARNING — CONTRACT TERMS TAGGED 2023–24",
-      "of": "eeb1495d",
+      "text": "PLEASE CHECK — THESE CONTRACT TERMS ARE FROM 2023–24",
+      "of": "ebfde1a5",
       "at": [
         "charlotte-christian:sections[4].boxes[0].tag"
       ],
-      "t": "AVERTISSEMENT D’ACTUALITÉ — CONDITIONS CONTRACTUELLES ÉTIQUETÉES 2023–24"
+      "t": "À VÉRIFIER — CES CONDITIONS CONTRACTUELLES DATENT DE 2023–24"
     },
     {
       "text": "These terms come from the 2023–24 enrollment packet, three years behind the tuition table above. We could not confirm they are still current. As published then, the terms allow **no tuition refund for any reason** without the Tuition Protection Program. With it, 90% of unused tuition is refunded on withdrawal before 1 May, and there is **no refund after 30 April**. Withdrawal begins with written notice to the division principal.",
@@ -2915,12 +2919,12 @@
       "t": "LA LACUNE SUR LA PORTÉE"
     },
     {
-      "text": "Section 4's weak point is how far aid reaches and how large awards are. The 50% ceiling is published, but no total awarded, no share of students, no average and no median. Gifts received into the assistance fund are published: $48,422 in 2020–21, falling to $23,798 in 2024–25. But money received is not money awarded, and one should not be read as the other.",
-      "of": "1a0dfbe2",
+      "text": "Section 4 cannot show how far aid reaches or how large awards are. The school publishes its 50% ceiling, but not the total awarded, the share of students, the average or the median. It does publish the gifts its assistance fund received: $48,422 in 2020–21, falling to $23,798 in 2024–25. That is money given to the fund, not money awarded to families.",
+      "of": "768ad4d0",
       "at": [
         "charlotte-christian:sections[5].boxes[1].body"
       ],
-      "t": "Le point faible de la Section 4 est la portée de l’aide et le montant des attributions. Le plafond de 50% est publié, mais ni total attribué, ni part des élèves, ni moyenne, ni médiane. Les dons reçus par le fonds d’aide sont publiés : $48,422 en 2020–21, en baisse à $23,798 en 2024–25. Mais l’argent reçu n’est pas l’argent attribué, et l’un ne doit pas être lu pour l’autre."
+      "t": "La section 4 ne peut pas montrer combien de familles l’aide atteint, ni le montant des aides. L’école publie son plafond de 50%, mais ni le total attribué, ni la part des élèves, ni la moyenne, ni la médiane. Elle publie en revanche les dons reçus par son fonds d’aide : $48,422 en 2020–21, en baisse à $23,798 en 2024–25. Il s’agit d’argent donné au fonds, et non d’argent attribué aux familles."
     },
     {
       "text": "Ordered by how much the answer would change a family's picture.",
@@ -3339,12 +3343,12 @@
       "t": "Il n’existe aucun chiffre d’aide par école"
     },
     {
-      "text": "MACS publishes aid data **diocese-wide only, never per school**. There is no published percentage of CCHS students receiving aid, no total aid awarded at CCHS, and no average award. This is a disclosure structure, not a research gap — the figures are not published anywhere for this school specifically.",
-      "of": "7cd884da",
+      "text": "MACS publishes aid data **diocese-wide only, never per school**. There is no published percentage of CCHS students receiving aid, no total aid awarded at CCHS, and no average award. MACS reports for the diocese as a whole, so these figures are not published for this school on its own.",
+      "of": "ad169673",
       "at": [
         "charlotte-catholic:sections[3].boxes[0].body"
       ],
-      "t": "MACS publie les données d’aide **à l’échelle du diocèse uniquement, jamais par école**. Il n’existe ni pourcentage publié d’élèves de CCHS bénéficiant d’une aide, ni montant total d’aide accordée à CCHS, ni aide moyenne. Il s’agit d’un choix de communication, et non d’une lacune de recherche — ces chiffres ne sont publiés nulle part pour cette école en particulier."
+      "t": "MACS publie les données d’aide **à l’échelle du diocèse uniquement, jamais par école**. Il n’existe ni pourcentage publié d’élèves de CCHS bénéficiant d’une aide, ni montant total publié d’aide accordée à CCHS, ni aide moyenne publiée. MACS communique pour l’ensemble du diocèse : ces chiffres ne sont donc pas publiés pour cette école seule."
     },
     {
       "text": "State Funding",
@@ -3407,12 +3411,12 @@
       "t": "Il s’agit de programmes de l’**État de Caroline du Nord** administrés par la NCSEAA, et non d’aides de CCHS. Ils se cumulent avec la FIT plutôt que de s’y substituer, et le diocèse oriente activement les familles vers eux."
     },
     {
-      "text": "CCHS and MACS publish **no merit scholarships** of their own. No academic, athletic or arts merit awards appear anywhere in the published record. Aid here is need-based (FIT), based on parish status (the Catholic rate and multi-child discounts), or state-funded.",
-      "of": "000593c1",
+      "text": "CCHS and MACS publish **no merit scholarships** of their own. The school does not list academic, athletic or arts merit awards. Aid here is need-based (FIT), based on parish status (the Catholic rate and multi-child discounts), or state-funded.",
+      "of": "723e367a",
       "at": [
         "charlotte-catholic:sections[4].boxes[0].body"
       ],
-      "t": "CCHS et MACS ne publient **aucune bourse au mérite** qui leur soit propre. Aucune récompense au mérite académique, sportif ou artistique n’apparaît nulle part dans les documents publiés. L’aide repose ici sur les besoins (FIT), sur le statut paroissial (le tarif catholique et les réductions pour fratrie) ou sur des financements publics."
+      "t": "CCHS et MACS ne publient **aucune bourse au mérite** qui leur soit propre. L’école ne mentionne pas d’aide au mérite académique, sportif ou artistique. L’aide repose ici sur les besoins (FIT), sur le statut paroissial (le tarif catholique et les réductions pour fratrie) ou sur des financements publics."
     },
     {
       "text": "Payment Mechanics",
@@ -3651,12 +3655,12 @@
       "t": "Niveaux 5–8"
     },
     {
-      "text": "Five bands cover all 14 grades — the school has never priced individual grades. Tuition covers \"the core educational experience including technology,\" per the school's wording. 2025–26 rates are the school's own published figures, recovered from archived copies of the tuition page.",
-      "of": "be6cee79",
+      "text": "Five price bands cover all 14 grades, so there is no separate price for each grade. The school says tuition covers the core educational experience, including technology. The 2025–26 rates are the school's own, from archived copies of its tuition page.",
+      "of": "e94344e8",
       "at": [
         "charlotte-country-day:sections[0].figureNote"
       ],
-      "t": "Cinq tranches couvrent l’ensemble des 14 niveaux — l’école n’a jamais tarifé les niveaux individuellement. Les frais de scolarité couvrent « the core educational experience including technology, » selon la formulation de l’école. Les tarifs 2025–26 sont les chiffres publiés par l’école elle-même, récupérés à partir de copies archivées de la page des frais de scolarité."
+      "t": "Cinq tranches de prix couvrent l’ensemble des 14 niveaux : il n’y a donc pas de prix distinct pour chaque niveau. L’école dit que les frais de scolarité couvrent l’expérience éducative fondamentale, y compris la technologie. Les tarifs 2025–26 sont ceux de l’école elle-même, tirés de copies archivées de sa page des frais de scolarité."
     },
     {
       "text": "Four tuition-table specifics",
@@ -3748,12 +3752,12 @@
       "t": "Quatorze postes de coûts confirmés — 3 non chiffrés"
     },
     {
-      "text": "All-in estimate not built: 21% unpriced, plus 21% in a range only",
-      "of": "9f302d24",
+      "text": "No all-in estimate: 21% of the costs have no published price, and another 21% have only a range",
+      "of": "10d2c905",
       "at": [
         "charlotte-country-day:sections[1].componentsAside"
       ],
-      "t": "Estimation tout compris non établie : 21% sans tarif, plus 21% sous forme de fourchette seulement"
+      "t": "Pas d’estimation tout compris : 21% des coûts n’ont pas de tarif publié, et 21% de plus n’ont qu’une fourchette"
     },
     {
       "text": "Tuition — five bands, priced",
@@ -3960,12 +3964,12 @@
       "t": "Le parent gardien comme le parent non gardien doivent déposer un dossier via Clarity, quels que soient les accords juridiques ; des informations manquantes de la part de l’un ou l’autre parent peuvent empêcher l’attribution d’une aide."
     },
     {
-      "text": "No appeals process · no mid-year change-of-circumstance policy. **Hazard:** a stale portal page still names the old SSS platform — the live admissions page (Clarity) is the one to trust.",
-      "of": "3605a881",
+      "text": "No appeals process · no mid-year change-of-circumstance policy. **Good to know:** one portal page mentions the older SSS platform. Apply through Clarity, as the admissions page says.",
+      "of": "9de69db4",
       "at": [
         "charlotte-country-day:sections[2].boxes[2].body"
       ],
-      "t": "Aucune procédure de recours · aucune politique en cas de changement de situation en cours d’année. **Piège :** une page obsolète du portail mentionne encore l’ancienne plateforme SSS — c’est la page d’admission en ligne (Clarity) qu’il faut retenir."
+      "t": "Aucune procédure de recours · aucune politique en cas de changement de situation en cours d’année. **Bon à savoir :** une page du portail mentionne l’ancienne plateforme SSS. Déposez votre demande via Clarity, comme l’indique la page des admissions."
     },
     {
       "text": "What an endowed scholarship is designed to cover",
@@ -4121,12 +4125,12 @@
       "t": "Paiements égaux en juillet et en janvier. Aucun frais publié."
     },
     {
-      "text": "Automatic bank draft. Whether it carries a fee or interest is not stated — absence of a published fee is not a statement that none is charged.",
-      "of": "59a9dbbf",
+      "text": "Automatic bank draft. The school does not say whether it carries a fee or interest, so ask before you choose it.",
+      "of": "2cd1bf7b",
       "at": [
         "charlotte-country-day:sections[4].plans[3].detail"
       ],
-      "t": "Prélèvement bancaire automatique. L’existence de frais ou d’intérêts n’est pas précisée — l’absence de frais publiés ne signifie pas qu’aucun frais n’est facturé."
+      "t": "Prélèvement bancaire automatique. L’école ne dit pas s’il entraîne des frais ou des intérêts : posez la question avant de le choisir."
     },
     {
       "text": "NOT PUBLISHED — CONTRACT TERMS",
@@ -4235,20 +4239,20 @@
       "t": "année scolaire 2026–27 · chiffres au 23 juil. 2026 ; date limite de l’aide et mois des offres d’aide au 19 déc. 2026"
     },
     {
-      "text": "Tuition assistance while enrolled — not college aid. Not financial advice. Roughly 81% of this series' questions could be answered from published sources.",
-      "of": "82baa058",
+      "text": "Tuition assistance while enrolled — not college aid. Not financial advice. Published sources answer roughly 81% of the questions in this series.",
+      "of": "598f701e",
       "at": [
         "cannon:framing[2].body"
       ],
-      "t": "Aide aux frais de scolarité pendant la scolarité — et non aide aux études supérieures. Ne constitue pas un conseil financier. Environ 81% des questions de cette série ont pu être traitées à partir de sources publiées."
+      "t": "Aide aux frais de scolarité pendant la scolarité — et non aide aux études supérieures. Ne constitue pas un conseil financier. Les sources publiées répondent à environ 81% des questions de cette série."
     },
     {
-      "text": "Five bands, priced by band rather than by individual grade. What tuition includes is not stated affirmatively. The live site publishes only current rates, but archived copies of the tuition page carry 2021–22 through 2025–26 — every band rose about 4.5% into 2026–27.",
-      "of": "3fab0e46",
+      "text": "Five bands, priced by band rather than by individual grade. The school does not say what tuition includes. The live site publishes only current rates, but archived copies of the tuition page carry 2021–22 through 2025–26 — every band rose about 4.5% into 2026–27.",
+      "of": "53c5e151",
       "at": [
         "cannon:sections[0].figureNote"
       ],
-      "t": "Cinq tranches, tarifées par tranche plutôt que par niveau individuel. Ce que les frais de scolarité comprennent n’est pas indiqué de façon affirmative. Le site en ligne ne publie que les tarifs actuels, mais des copies archivées de la page des frais de scolarité couvrent 2021–22 à 2025–26 — chaque tranche a augmenté d’environ 4.5% pour 2026–27."
+      "t": "Cinq tranches, tarifées par tranche plutôt que par niveau individuel. L’école ne dit pas ce que les frais de scolarité comprennent. Le site en ligne ne publie que les tarifs actuels, mais des copies archivées de la page des frais de scolarité couvrent 2021–22 à 2025–26 — chaque tranche a augmenté d’environ 4.5% pour 2026–27."
     },
     {
       "text": "Half-day, part-week or partial-enrollment variants for JrK or K",
@@ -4259,20 +4263,12 @@
       "t": "Les formules demi-journée, semaine partielle ou inscription partielle pour JrK ou K"
     },
     {
-      "text": "What tuition includes, stated affirmatively",
-      "of": "90a0ccf4",
-      "at": [
-        "cannon:sections[0].bullets[2]"
-      ],
-      "t": "Ce que les frais de scolarité comprennent, indiqué de façon affirmative"
-    },
-    {
-      "text": "Rate history on the live site — recovered only from archived copies",
-      "of": "204aa082",
+      "text": "Past years' tuition rates (ours come from archived copies of its page)",
+      "of": "948a8a30",
       "at": [
         "cannon:sections[0].bullets[3]"
       ],
-      "t": "L’historique des tarifs sur le site en ligne — retrouvé uniquement à partir de copies archivées"
+      "t": "Les frais de scolarité des années passées (les nôtres viennent de copies archivées de sa page)"
     },
     {
       "text": "Ten confirmed components for a Grade 9 student — 4 unpriced",
@@ -4283,12 +4279,12 @@
       "t": "Dix composantes confirmées pour un élève de 9e — 4 sans tarif"
     },
     {
-      "text": "All-in estimate not built: 40% unpriced > 33% threshold",
-      "of": "164f7754",
+      "text": "No all-in estimate: 40% of the costs have no published price, and our limit is 33%",
+      "of": "00f46f87",
       "at": [
         "cannon:sections[1].componentsAside"
       ],
-      "t": "Estimation tout compris non établie : 40% sans tarif > seuil de 33%"
+      "t": "Pas d’estimation tout compris : 40% des coûts n’ont pas de tarif publié, et notre limite est de 33%"
     },
     {
       "text": "Required class trip · $400 (gr. 9)",
@@ -4363,12 +4359,12 @@
       "t": "Tuition Refund Plan · aucun tarif"
     },
     {
-      "text": "Four of the ten items have no published price. The estimate is built only where at least two-thirds can be priced, so none is shown. For the Lower School the question does not arise — the 2026–27 fee document lists cost categories with no dollar figures at all, though the 2024–25 edition did price them.",
-      "of": "08c03b9c",
+      "text": "Four of the ten items have no published price. The estimate is built only where at least two-thirds can be priced, so none is shown. There is no Lower School estimate either, because the 2026–27 fee list names the costs without prices. The 2024–25 list did give prices.",
+      "of": "7ff143b8",
       "at": [
         "cannon:sections[1].componentsNote"
       ],
-      "t": "Quatre des dix postes n’ont aucun tarif publié. L’estimation n’est établie que lorsqu’au moins deux tiers peuvent être tarifés : aucune n’est donc présentée. Pour la Lower School la question ne se pose pas — le document de frais 2026–27 énumère des catégories de coûts sans aucun montant en dollars, alors que l’édition 2024–25 les tarifait."
+      "t": "Quatre des dix postes n’ont aucun tarif publié. L’estimation n’est établie que lorsqu’au moins deux tiers peuvent être tarifés : aucune n’est donc présentée. Il n’y a pas non plus d’estimation pour la Lower School, car la liste de frais 2026–27 nomme les coûts sans donner de prix. La liste 2024–25 en donnait."
     },
     {
       "text": "Deposit, 2026–27",
@@ -4475,12 +4471,12 @@
       "t": "Le parent gardien comme le parent non gardien doivent chacun remplir un dossier Clarity. Un remariage crée une nouvelle cellule familiale. Les revenus et le patrimoine du beau-parent sont pris en compte, même si les obligations envers une nouvelle famille sont également prises en considération. Cannon ne répartira pas une aide au prorata entre deux foyers."
     },
     {
-      "text": "No process to appeal or ask for a second look · no policy for a mid-year change in a family's situation · no exact release date for aid decisions (only that first-round offers come in March). **Hazard:** the total awarded appears only in the Student Profile, a document written for college admissions offices. A family reading the financial aid page top to bottom would never see it.",
-      "of": "8f0d5c01",
+      "text": "No process to appeal or ask for a second look · no policy for a mid-year change in a family's situation · no exact release date for aid decisions (only that first-round offers come in March). **Good to know:** the total awarded is only in the Student Profile, which the school writes for college admissions offices. It is not on the financial aid page.",
+      "of": "8c18e609",
       "at": [
         "cannon:sections[2].boxes[2].body"
       ],
-      "t": "Aucune procédure de recours ou de réexamen · aucune politique en cas de changement de situation de la famille en cours d’année · aucune date exacte de communication des décisions d’aide (seulement que les offres du premier tour arrivent en mars). **Piège :** le montant total attribué n’apparaît que dans le Student Profile, un document rédigé à l’intention des services d’admission des universités. Une famille qui lirait la page de l’aide financière de bout en bout ne le verrait jamais."
+      "t": "Aucune procédure de recours ou de réexamen · aucune politique en cas de changement de situation de la famille en cours d’année · aucune date exacte de communication des décisions d’aide (seulement que les offres du premier tour arrivent en mars). **Bon à savoir :** le montant total attribué ne figure que dans le Student Profile, que l’école rédige à l’intention des services d’admission des universités. Il n’est pas sur la page de l’aide financière."
     },
     {
       "text": "Published grant ranges by band, 2026–27",
@@ -4499,28 +4495,28 @@
       "t": "JrK–niveau 4"
     },
     {
-      "text": "Scale $0–26,000. No grant covers full tuition. The school also states that maximum-grant families pay $3,000 per student per year — which does not reconcile with the $26,000 ceiling against $32,070 Grades 9–12 tuition, a difference of $6,070 rather than $3,000.",
-      "of": "95d9a9b8",
+      "text": "Scale $0–26,000. No grant covers full tuition. The school also says families with the largest grants pay $3,000 per student per year. But a $26,000 grant toward $32,070 Grades 9–12 tuition would leave $6,070, not $3,000. Ask the school how the two fit together.",
+      "of": "af7fa78a",
       "at": [
         "cannon:sections[3].figureNote"
       ],
-      "t": "Barème $0–26,000. Aucune aide ne couvre la totalité des frais de scolarité. L’école indique par ailleurs que les familles bénéficiant de l’aide maximale paient $3,000 par élève et par an — ce qui ne se concilie pas avec le plafond de $26,000 rapporté aux frais de scolarité de $32,070 des niveaux 9–12, soit une différence de $6,070 et non de $3,000."
+      "t": "Barème $0–26,000. Aucune aide ne couvre la totalité des frais de scolarité. L’école dit aussi que les familles bénéficiant des aides les plus élevées paient $3,000 par élève et par an. Mais une aide de $26,000 sur les $32,070 de frais de scolarité des niveaux 9–12 laisserait $6,070, et non $3,000. Demandez à l’école comment concilier les deux."
     },
     {
-      "text": "On two separate pages, Cannon states plainly that it offers no merit scholarships, and specifically no academic, arts or athletics scholarships. All grants are strictly need-based. A grant is not a loan: it does not have to be paid back to the school.",
-      "of": "147e6552",
+      "text": "Cannon does not offer merit scholarships, and that includes academic, arts and athletics scholarships. All grants are strictly need-based. A grant is not a loan: it does not have to be paid back to the school.",
+      "of": "f1f732f4",
       "at": [
         "cannon:sections[3].boxes[0].body"
       ],
-      "t": "Sur deux pages distinctes, Cannon indique clairement qu’elle n’offre aucune bourse au mérite, et en particulier aucune bourse académique, artistique ou sportive. Toutes les aides sont strictement fondées sur le besoin. Une aide n’est pas un prêt : elle n’est pas à rembourser à l’école."
+      "t": "Cannon ne propose pas de bourses au mérite, qu’elles soient académiques, artistiques ou sportives. Toutes les aides sont strictement fondées sur les besoins. Une aide n’est pas un prêt : elle n’est pas à rembourser à l’école."
     },
     {
-      "text": "No sibling tuition discount · no employee remission · no clergy, military or first-responder discount · no indexed or variable tuition. The pages are silent rather than negative — silence is not a stated \"no\". A sibling rate *is* published for bus service ($1,890 vs $1,990 round-trip).",
-      "of": "68fd6e29",
+      "text": "No sibling tuition discount · no employee remission · no clergy, military or first-responder discount · no indexed or variable tuition. The school does not mention these discounts either way, so it is worth asking. A sibling rate *is* published for bus service ($1,890 vs $1,990 round-trip).",
+      "of": "5631f004",
       "at": [
         "cannon:sections[3].boxes[1].body"
       ],
-      "t": "Aucune réduction de frais de scolarité pour fratrie · aucune exonération pour le personnel · aucune réduction pour le clergé, les militaires ou les premiers intervenants · aucun tarif indexé ou variable. Les pages sont silencieuses plutôt que négatives — le silence n’est pas un « no » déclaré. Un tarif fratrie *est* en revanche publié pour le service de bus ($1,890 contre $1,990 aller-retour)."
+      "t": "Aucune réduction de frais de scolarité pour fratrie · aucune exonération pour le personnel · aucune réduction pour le clergé, les militaires ou les premiers intervenants · aucun tarif indexé ou variable. L’école ne dit rien de ces réductions, ni dans un sens ni dans l’autre : il vaut donc la peine de poser la question. Un tarif fratrie *est* en revanche publié pour le service de bus ($1,890 contre $1,990 aller-retour)."
     },
     {
       "text": "State program ending",
@@ -4531,12 +4527,12 @@
       "t": "Fin du programme de l’État"
     },
     {
-      "text": "North Carolina Opportunity Scholarship participation concludes after 2025–26. Recipients ran 11 ($45,000) in 2020–21 to 149 ($654,168) in 2024–25; the 2025–26 figure is not published in a retrieved source.",
-      "of": "200eb910",
+      "text": "North Carolina Opportunity Scholarship participation concludes after 2025–26. Recipients ran 11 ($45,000) in 2020–21 to 149 ($654,168) in 2024–25; a 2025–26 figure is not published.",
+      "of": "d527fcef",
       "at": [
         "cannon:sections[3].boxes[2].body"
       ],
-      "t": "La participation au North Carolina Opportunity Scholarship prend fin après 2025–26. Les bénéficiaires sont passés de 11 ($45,000) en 2020–21 à 149 ($654,168) en 2024–25 ; le chiffre pour 2025–26 n’est publié dans aucune source retrouvée."
+      "t": "La participation au North Carolina Opportunity Scholarship prend fin après 2025–26. Les bénéficiaires sont passés de 11 ($45,000) en 2020–21 à 149 ($654,168) en 2024–25 ; aucun chiffre n’est publié pour 2025–26."
     },
     {
       "text": "Annual",
@@ -5027,12 +5023,12 @@
       "t": "**FACTS** gère l’évaluation confidentielle du besoin et facture **$45** pour la demande. L’aide est uniquement fondée sur le besoin, et seule la partie responsable du paiement des frais de scolarité peut faire la demande. Contact : Christen Marshall, Student Accounts Coordinator, 704-708-6102."
     },
     {
-      "text": "No appeals process and no award-ceiling policy appears on the public record.",
-      "of": "292fb828",
+      "text": "The school does not publish an appeals process or a limit on awards.",
+      "of": "10a166d5",
       "at": [
         "covenant-day:sections[2].boxes[1].body"
       ],
-      "t": "Aucune procédure d’appel et aucune politique de plafond d’aide n’apparaît dans le domaine public."
+      "t": "L’école ne publie ni procédure de recours ni plafond pour les aides."
     },
     {
       "text": "Aid in Numbers",
@@ -5124,22 +5120,12 @@
       "t": "L’Annual Report 2025–26 de l’école indique **$1,406,137** pour « Financial Aid & Base Discounts » (aide financière et remises de base) dans son budget de fonctionnement. Ce chiffre regroupe l’aide et les remises ; ce n’est donc pas à lui seul un total de l’aide."
     },
     {
-      "text": "NOT PUBLISHED — AND NOT RECOVERABLE",
-      "of": "98106920",
-      "at": [
-        "covenant-day:sections[3].boxes[1].tag",
-        "carmel-christian:sections[3].boxes[0].tag",
-        "hickory-grove-christian:sections[2].boxes[0].tag"
-      ],
-      "t": "NON PUBLIÉ — ET NON RÉCUPÉRABLE"
-    },
-    {
-      "text": "Covenant Day is a ministry of Christ Covenant Church (PCA), and the IRS designates it a **religious organization not required to file Form 990** (EIN 56-1656570, exempt since 1989). ProPublica’s Nonprofit Explorer confirms no filing exists. When a school files a Form 990, its aid totals can be checked against a return. Here there is **no filing to check**. The gap comes from how the school is set up, not from a page that has yet to be found.",
-      "of": "9d5c66b9",
+      "text": "Covenant Day is a ministry of Christ Covenant Church (PCA), and the IRS designates it a **religious organization not required to file Form 990** (EIN 56-1656570, exempt since 1989). When a school files a Form 990, you can check its aid totals there. Covenant Day has **no filing to check**, because of how the school is set up. For aid totals, ask the school directly.",
+      "of": "039ca653",
       "at": [
         "covenant-day:sections[3].boxes[1].body"
       ],
-      "t": "Covenant Day est un ministère de la Christ Covenant Church (PCA), et l’IRS la désigne comme **organisation religieuse non tenue de déposer un Form 990** (EIN 56-1656570, exemptée depuis 1989). Le Nonprofit Explorer de ProPublica confirme qu’aucun dépôt n’existe. Quand une école dépose un Form 990, le total de ses aides peut être recoupé avec une déclaration. Ici, il n’y a **aucun dépôt à vérifier**. La lacune tient à la structure de l’école, et non à une page qui resterait à trouver."
+      "t": "Covenant Day est un ministère de la Christ Covenant Church (PCA), et l’IRS la désigne comme **organisation religieuse non tenue de déposer un Form 990** (EIN 56-1656570, exemptée depuis 1989). Quand une école dépose un Form 990, vous pouvez y vérifier le total de ses aides. Covenant Day n’a **aucune déclaration à vérifier**, en raison de la structure de l’école. Pour le total des aides, adressez-vous directement à l’école."
     },
     {
       "text": "Discounts & State Aid",
@@ -5180,12 +5166,12 @@
       "t": "Réduction familles nombreuses"
     },
     {
-      "text": "Off tuition for the **third and each additional student** from the same household, applied to the children in the lowest grades. Two-child families get nothing.",
-      "of": "cf11a53f",
+      "text": "Off tuition for the **third and each additional student** from the same household, applied to the children in the lowest grades. The discount does not apply to families with two children.",
+      "of": "ed28cf4b",
       "at": [
         "covenant-day:sections[4].plans[0].detail"
       ],
-      "t": "Sur les frais de scolarité pour le **troisième élève et chaque élève supplémentaire** du même foyer, appliquée aux enfants des niveaux les plus bas. Les familles de deux enfants n’obtiennent rien."
+      "t": "Sur les frais de scolarité pour le **troisième élève et chaque élève supplémentaire** du même foyer, appliquée aux enfants des niveaux les plus bas. La réduction ne s’applique pas aux familles de deux enfants."
     },
     {
       "text": "$400",
@@ -5237,12 +5223,12 @@
       "t": "L’école accepte les deux programmes administrés par la NCSEAA — et la demande d’Opportunity Scholarship est un **prérequis** pour l’aide de CDS, de sorte que l’aide de l’État est la première couche prévue de chaque montage."
     },
     {
-      "text": "No merit scholarships appear on the public record. Aid is need-based only. No sibling discount before the third child, no military or clergy discount, and no employee-remission policy is published.",
-      "of": "f6a4c428",
+      "text": "The school does not list merit scholarships; its aid is need-based only. It does not publish a sibling discount before the third child, a military or clergy discount, or an employee-remission policy.",
+      "of": "87189ed6",
       "at": [
         "covenant-day:sections[4].boxes[0].body"
       ],
-      "t": "Aucune bourse au mérite n’apparaît dans le domaine public. L’aide est uniquement fondée sur le besoin. Aucune réduction pour fratrie avant le troisième enfant, aucune réduction pour militaires ou membres du clergé, et aucune politique d’exonération pour le personnel n’est publiée."
+      "t": "L’école ne mentionne pas de bourses au mérite ; son aide est uniquement fondée sur les besoins. Elle ne publie ni réduction pour fratrie avant le troisième enfant, ni réduction pour les militaires ou le clergé, ni politique d’exonération pour le personnel."
     },
     {
       "text": "Payment Plans & Contract Terms",
@@ -5404,15 +5390,15 @@
       "t": "des tarifs publiés (PDF des conditions 2025–26 et 2026–27)"
     },
     {
-      "text": "Questions the public record cannot answer",
-      "of": "b608282c",
+      "text": "Questions to ask the school",
+      "of": "15819b97",
       "at": [
         "covenant-day:sections[6].questionsTitle",
         "carmel-christian:sections[6].questionsTitle",
         "hickory-grove-christian:sections[5].questionsTitle",
         "gaston-day:sections[6].questionsTitle"
       ],
-      "t": "Questions auxquelles le domaine public ne peut répondre"
+      "t": "Questions à poser à l’école"
     },
     {
       "text": "What share of families receive aid, and what is the average award?",
@@ -5464,12 +5450,12 @@
       "t": "Année scolaire 2026–27 · chiffres au 22 juil. 2026"
     },
     {
-      "text": "The current-year table overwrites the previous one. Archived copies carry rates back to 2022–23. Undated figures are flagged, not guessed.",
-      "of": "3fa52aab",
+      "text": "The school replaces its tuition table each year. Rates back to 2022–23 come from saved copies. If a figure has no date, we say so.",
+      "of": "8f9969ce",
       "at": [
         "davidson-day:framing[1].body"
       ],
-      "t": "Le tableau de l’année en cours écrase le précédent. Des copies archivées font remonter les tarifs jusqu’à 2022–23. Les chiffres non datés sont signalés, non devinés."
+      "t": "L’école remplace son tableau des frais de scolarité chaque année. Les tarifs remontant jusqu’à 2022–23 proviennent de copies sauvegardées. Si un chiffre n’a pas de date, nous le signalons."
     },
     {
       "text": "Tuition by Division",
@@ -5520,12 +5506,12 @@
       "t": "Une douzaine de composantes environ — 6 seulement tarifées"
     },
     {
-      "text": "All-in estimate not built: too few parts priced",
-      "of": "0299698c",
+      "text": "No all-in estimate: too few of the costs have a published price",
+      "of": "858e9099",
       "at": [
         "davidson-day:sections[1].componentsAside"
       ],
-      "t": "Estimation tout compris non établie : trop peu d’éléments tarifés"
+      "t": "Pas d’estimation tout compris : trop peu de coûts ont un tarif publié"
     },
     {
       "text": "Refund Plan fee · 2.8% of tuition",
@@ -5624,12 +5610,12 @@
       "t": "Acompte d’inscription actuel · aucun montant"
     },
     {
-      "text": "A range built mostly from missing prices would look reliable but mislead, so we have not built one. Extended care, athletics and arts are the main gaps. All three are also named in the aid exclusions. So they are confirmed real costs a family pays on top of an award.",
-      "of": "a823dc33",
+      "text": "Too many prices are missing to give a fair range, so we do not show one. Extended care, athletics and arts are the main gaps. Financial aid does not cover any of the three, so a family pays for them on top of an award.",
+      "of": "da75bd68",
       "at": [
         "davidson-day:sections[1].componentsNote"
       ],
-      "t": "Une fourchette construite en majeure partie à partir de tarifs manquants paraîtrait fiable mais induirait en erreur ; nous n’en avons donc pas établi. La garde prolongée, le sport et les arts sont les principales lacunes. Ces trois postes figurent aussi parmi les exclusions de l’aide. Ce sont donc des coûts réels confirmés qu’une famille paie en plus d’une aide accordée."
+      "t": "Il manque trop de prix pour donner une fourchette juste : nous n’en présentons donc pas. L’accueil prolongé, le sport et les arts sont les principaux prix manquants. L’aide financière ne couvre aucun des trois : une famille les paie donc en plus, même avec une aide."
     },
     {
       "text": "NOT PUBLISHED — THE DEPOSIT",
@@ -5640,12 +5626,12 @@
       "t": "NON PUBLIÉ — L’ACOMPTE"
     },
     {
-      "text": "The deposit was **$2,400 per student for 2022–23**. The current amount is not published. The school says only two things about the deposit. It appears in each family's Enrollment Tuition Contract, inside the family portal. And it is drafted by bank transfer as soon as the contract is signed. Refundability is not published either.",
-      "of": "e0e236ab",
+      "text": "The deposit was **$2,400 per student for 2022–23**. The current amount is not published, and neither is whether it can be refunded. The school says each family will see the deposit in its Enrollment Tuition Contract, inside the family portal. It is drafted by bank transfer as soon as the contract is signed.",
+      "of": "2a5c3f9c",
       "at": [
         "davidson-day:sections[1].boxes[0].body"
       ],
-      "t": "L’acompte était de **$2,400 par élève pour 2022–23**. Le montant actuel n’est pas publié. L’école ne dit que deux choses au sujet de l’acompte. Il figure dans l’Enrollment Tuition Contract de chaque famille, dans le portail des familles. Et il est prélevé par virement bancaire dès la signature du contrat. Le caractère remboursable n’est pas publié non plus."
+      "t": "L’acompte était de **$2,400 par élève pour 2022–23**. Le montant actuel n’est pas publié, pas plus que la possibilité d’un remboursement. L’école dit que chaque famille trouvera l’acompte dans son Enrollment Tuition Contract, dans le portail des familles. Il est prélevé par virement bancaire dès la signature du contrat."
     },
     {
       "text": "Uniforms & transportation",
@@ -5656,12 +5642,12 @@
       "t": "Uniformes et transport"
     },
     {
-      "text": "Uniforms are required (Early Preschool exempt). Families buy them from regular stores, and a local vendor adds the logo. So clothing prices are set by those sellers, and the school does not publish them as a fee. No school bus or transportation charge was found. Most likely that is because none is offered, not because a price is being withheld.",
-      "of": "1fde2e75",
+      "text": "Uniforms are required (Early Preschool exempt). Families buy them from regular stores, and a local vendor adds the logo. So clothing prices are set by those sellers, and the school does not publish them as a fee. The school does not list a bus or transportation charge, most likely because it does not offer a bus.",
+      "of": "96e50616",
       "at": [
         "davidson-day:sections[1].boxes[1].body"
       ],
-      "t": "L’uniforme est obligatoire (Early Preschool exempté). Les familles achètent les vêtements chez des détaillants ordinaires, et un prestataire local y appose le logo. Les prix sont donc fixés par ces vendeurs, et l’école ne les publie pas comme des frais. Aucun service de bus ni frais de transport assurés par l’école n’a été trouvé. C’est très probablement parce qu’aucun n’est proposé, et non parce qu’un prix serait tenu secret."
+      "t": "L’uniforme est obligatoire (Early Preschool exempté). Les familles achètent les vêtements chez des détaillants ordinaires, et un prestataire local y appose le logo. Les prix sont donc fixés par ces vendeurs, et l’école ne les publie pas comme des frais. L’école ne mentionne pas de frais de bus ou de transport, très probablement parce qu’elle ne propose pas de bus."
     },
     {
       "text": "15 Feb",
@@ -5728,12 +5714,12 @@
       "t": "Chaque parent est tenu de remplir un dossier Clarity et de fournir ses déclarations fiscales. La seule exception mentionnée est un jugement de divorce attribuant à un seul parent la responsabilité des frais de scolarité."
     },
     {
-      "text": "No process to appeal or ask for a second look · no policy for a mid-year change in a family's situation · no public position on whether admission is need-blind (decided without looking at ability to pay) or need-aware (ability to pay can count) · no list of who sits on the committee. **Hazard:** retired aid pages still in search results describe Acclaim as being for rising 8th-graders and Wolter for rising 9th-graders in 2025–26. The current live page says Class of 2030 and Upper School applicants.",
-      "of": "4fb38ab2",
+      "text": "No process to appeal or ask for a second look · no policy for a mid-year change in a family's situation · no public position on whether admission is need-blind (decided without looking at ability to pay) or need-aware (ability to pay can count) · no list of who sits on the committee. **Good to know:** older aid pages still come up in searches. They describe Acclaim as being for rising 8th-graders and Wolter for rising 9th-graders in 2025–26. The school’s page now says Class of 2030 and Upper School applicants.",
+      "of": "a0a717e8",
       "at": [
         "davidson-day:sections[2].boxes[2].body"
       ],
-      "t": "Aucune procédure de recours ou de réexamen · aucune politique en cas de changement de situation de la famille en cours d’année · aucune position publique indiquant si l’admission est need-blind (décidée sans tenir compte de la capacité de payer) ou need-aware (la capacité de payer peut compter) · aucune liste des membres du comité. **Piège :** des pages d’aide retirées mais encore présentes dans les résultats de recherche présentent Acclaim comme destinée aux futurs élèves de 8e et Wolter aux futurs élèves de 9e en 2025–26. La page actuellement en ligne indique la promotion 2030 et les candidats à l’Upper School."
+      "t": "Aucune procédure de recours ou de réexamen · aucune politique en cas de changement de situation de la famille en cours d’année · aucune position publique indiquant si l’admission est need-blind (décidée sans tenir compte de la capacité de payer) ou need-aware (la capacité de payer peut compter) · aucune liste des membres du comité. **Bon à savoir :** d’anciennes pages sur l’aide apparaissent encore dans les recherches. Elles présentent Acclaim comme destinée aux futurs élèves de 8e et Wolter aux futurs élèves de 9e en 2025–26. La page de l’école indique désormais la promotion 2030 et les candidats à l’Upper School."
     },
     {
       "text": "Scholarships",
@@ -5824,20 +5810,20 @@
       "t": "NON PUBLIÉ — LE CALCUL DU PLAFOND D’AIDE"
     },
     {
-      "text": "The school states no award covers full tuition and that maximum-award families pay **$3,000 per year, per student** (2026–27). Against published tuition that implies ceilings of $19,590 (Early Childhood) to $23,910 (Upper School) — our arithmetic, not a school figure. The school’s two named scholarships state larger awards, so ask whether the $3,000 minimum applies to them. No share of students on aid, total aid budget, average or median award is published at all.",
-      "of": "b0bd45be",
+      "text": "The school states no award covers full tuition and that maximum-award families pay **$3,000 per year, per student** (2026–27). Against published tuition that implies ceilings of $19,590 (Early Childhood) to $23,910 (Upper School) — our arithmetic, not a school figure. The school’s two named scholarships state larger awards, so ask whether the $3,000 minimum applies to them. The school does not publish the share of students on aid, its total aid budget, or the average or median award.",
+      "of": "3e4fe5c4",
       "at": [
         "davidson-day:sections[3].boxes[0].body"
       ],
-      "t": "L’école indique qu’aucune aide ne couvre la totalité des frais de scolarité et que les familles bénéficiant de l’aide maximale paient **$3,000 par an et par élève** (2026–27). Rapporté aux frais de scolarité publiés, cela implique des plafonds allant de $19,590 (Petite enfance) à $23,910 (Upper School) — notre calcul, et non un chiffre de l’école. Les deux bourses nominatives de l’école annoncent des montants plus élevés : demandez donc si le minimum de $3,000 s’y applique. Aucune proportion d’élèves aidés, aucun budget total d’aide, aucune aide moyenne ni médiane n’est publiée."
+      "t": "L’école indique qu’aucune aide ne couvre la totalité des frais de scolarité et que les familles bénéficiant de l’aide maximale paient **$3,000 par an et par élève** (2026–27). Rapporté aux frais de scolarité publiés, cela implique des plafonds allant de $19,590 (Petite enfance) à $23,910 (Upper School) — notre calcul, et non un chiffre de l’école. Les deux bourses nominatives de l’école annoncent des montants plus élevés : demandez donc si le minimum de $3,000 s’y applique. L’école ne publie ni la part des élèves aidés, ni son budget total d’aide, ni l’aide moyenne ou médiane."
     },
     {
-      "text": "No sibling, military or clergy discount is published. No indexed tuition (a price set by family income) or sliding scale is published either. Employee parents have a separate enrollment process. But the public record does not show whether working at the school brings any tuition remission (reduced tuition for employees). How many scholarships are given each year, and what it takes to renew them beyond \"good standing,\" are also unpublished.",
-      "of": "270b89f1",
+      "text": "No sibling, military or clergy discount is published. No indexed tuition (a price set by family income) or sliding scale is published either. Employee parents have a separate enrollment process. But the school does not say whether employees get any tuition remission (reduced tuition for employees). How many scholarships are given each year, and what it takes to renew them beyond \"good standing,\" are also unpublished.",
+      "of": "85a39526",
       "at": [
         "davidson-day:sections[3].boxes[1].body"
       ],
-      "t": "Aucune réduction pour fratrie, militaires ou clergé n’est publiée. Aucun tarif indexé (un tarif fixé selon le revenu de la famille) ni à barème progressif n’est publié non plus. Les parents employés disposent d’une procédure d’inscription distincte. Mais le domaine public n’indique pas si travailler à l’école ouvre droit à une exonération de frais de scolarité (des frais réduits pour les employés). Le nombre de bourses attribuées chaque année, et ce qu’il faut pour les renouveler au-delà du « good standing », ne sont pas publiés non plus."
+      "t": "Aucune réduction pour fratrie, militaires ou clergé n’est publiée. Aucun tarif indexé (un tarif fixé selon le revenu de la famille) ni à barème progressif n’est publié non plus. Les parents employés disposent d’une procédure d’inscription distincte. Mais l’école ne dit pas si ses employés bénéficient d’une exonération de frais de scolarité (des frais réduits pour les employés). Le nombre de bourses attribuées chaque année, et ce qu’il faut pour les renouveler au-delà du « good standing », ne sont pas publiés non plus."
     },
     {
       "text": "2.8%",
@@ -5856,12 +5842,12 @@
       "t": "Frais du Refund Plan"
     },
     {
-      "text": "Of tuition, 2026–27 — without stating whether it is required or elective. On Upper School tuition of $26,910 that is a meaningful sum the public record does not resolve.",
-      "of": "d584b9c9",
+      "text": "Of tuition, 2026–27. The school does not say whether it is required or optional. On Upper School tuition of $26,910 that is a meaningful sum, so it is worth asking.",
+      "of": "be1da269",
       "at": [
         "davidson-day:sections[4].plans[0].detail"
       ],
-      "t": "Des frais de scolarité, 2026–27 — sans préciser s’il s’agit d’une obligation ou d’une option. Cela représente une somme non négligeable sur des frais de scolarité d’Upper School de $26,910 — un point que le domaine public ne permet pas de trancher."
+      "t": "Des frais de scolarité, 2026–27. L’école ne dit pas si c’est obligatoire ou facultatif. Sur des frais de scolarité d’Upper School de $26,910, la somme n’est pas négligeable : il vaut donc la peine de poser la question."
     },
     {
       "text": "2 wk",
@@ -6056,20 +6042,20 @@
       "t": "Frais de scolarité publiés par tranche de niveaux, 2026–27"
     },
     {
-      "text": "Four bands from kindergarten through grade 12, a $6,250 spread from lowest to highest. Figures are the school's own 2026–27 Tuition and Enrollment Fees PDF, dated 5 December 2025. No rate history is published, and none was recovered from the archive, so no prior-year comparison is drawn.",
-      "of": "29ab0fe0",
+      "text": "Four bands from kindergarten through grade 12, a $6,250 spread from lowest to highest. Figures are the school's own 2026–27 Tuition and Enrollment Fees PDF, dated 5 December 2025. The school does not publish past rates, so we do not compare with earlier years.",
+      "of": "7be1deab",
       "at": [
         "carmel-christian:sections[0].figureNote"
       ],
-      "t": "Quatre tranches de la maternelle à la 12e année, un écart de $6,250 entre la plus basse et la plus haute. Les chiffres proviennent du propre PDF 2026–27 Tuition and Enrollment Fees de l'école, daté du 5 décembre 2025. Aucun historique des tarifs n'est publié, et aucun n'a été retrouvé dans l'archive, si bien qu'aucune comparaison avec l'année précédente n'est établie."
+      "t": "Quatre tranches de la maternelle à la 12e année, un écart de $6,250 entre la plus basse et la plus haute. Les chiffres proviennent du propre PDF 2026–27 Tuition and Enrollment Fees de l’école, daté du 5 décembre 2025. L’école ne publie pas ses anciens tarifs : nous ne faisons donc pas de comparaison avec les années précédentes."
     },
     {
-      "text": "A separate \"2026-2027 International Student Tuition\" PDF is referenced on the aid page but was not retrieved; international rates are not captured here.",
-      "of": "d21f84cc",
+      "text": "The school has a separate \"2026-2027 International Student Tuition\" PDF. Those rates are not shown here, so ask the school for them.",
+      "of": "e5130e22",
       "at": [
         "carmel-christian:sections[0].figureNote2"
       ],
-      "t": "Un PDF distinct « 2026-2027 International Student Tuition » est référencé sur la page d'aide mais n'a pas été récupéré ; les tarifs internationaux ne sont pas repris ici."
+      "t": "L’école a un PDF distinct « 2026-2027 International Student Tuition ». Ces tarifs ne figurent pas ici : demandez-les à l’école."
     },
     {
       "text": "A short priced list, with grade-specific add-ons",
@@ -6211,12 +6197,12 @@
       "t": "**FACTS** gère l'évaluation des besoins et le prélèvement mensuel des frais de scolarité. La NC Opportunity Scholarship (un bon d'État) est activement référencée comme une couche de financement."
     },
     {
-      "text": "No decision timeline, no appeals process, and no award-ceiling policy appears on the public record. Any FACTS application fee, and whether aid must be reapplied for annually, are also unstated. No ESA+ or other named partnership appears in the retrieved sources.",
-      "of": "4df7f94e",
+      "text": "The school does not publish a decision timeline, an appeals process or a limit on awards. It also does not say whether FACTS charges an application fee, or whether families must reapply for aid each year. It does not mention an ESA+ or other named partnership.",
+      "of": "6ef37fa9",
       "at": [
         "carmel-christian:sections[2].boxes[1].body"
       ],
-      "t": "Aucun calendrier de décision, procédure d'appel ni politique de plafond d'aide n'apparaît au registre public. Tout frais de dossier FACTS, et le fait de savoir si l'aide doit être renouvelée chaque année, sont également non indiqués. Aucun ESA+ ni autre partenariat nommé n'apparaît dans les sources récupérées."
+      "t": "L’école ne publie ni calendrier de décision, ni procédure de recours, ni plafond pour les aides. Elle ne dit pas non plus si FACTS facture des frais de dossier, ni si les familles doivent refaire une demande d’aide chaque année. Elle ne mentionne pas d’ESA+ ni d’autre partenariat nommé."
     },
     {
       "text": "aid totals, averages, or aid budgets",
@@ -6235,12 +6221,12 @@
       "t": "L’école ne publie ni la part des élèves bénéficiant d’une aide, ni le total attribué, ni l’aide moyenne."
     },
     {
-      "text": "Carmel Christian is a ministry of Carmel Baptist Church. As a church-affiliated organization, it is **not required to file Form 990**, and ProPublica returns no filing for the school itself. When a school files a Form 990, its aid totals can be checked against a return. Here there is **no filing to check**. The gap comes from how the school is set up, not from a page that has yet to be found.",
-      "of": "5f48510b",
+      "text": "Carmel Christian is a ministry of Carmel Baptist Church. As a church-affiliated organization, it is **not required to file Form 990**, the yearly tax return many nonprofits make public. A Form 990 can show a school’s aid totals, but here there is **no filing to look at**. That is simply how the school is set up.",
+      "of": "e22b5c4d",
       "at": [
         "carmel-christian:sections[3].boxes[0].body"
       ],
-      "t": "Carmel Christian est un ministère de la Carmel Baptist Church. En tant qu'organisation affiliée à une église, elle **n'est pas tenue de déposer le Form 990**, et ProPublica ne renvoie aucune déclaration pour l'école elle-même. Quand une école dépose un Form 990, le total de ses aides peut être recoupé avec une déclaration. Ici, il n'y a **aucune déclaration à confronter**. Le manque tient à la structure de l'école, et non à une page qui resterait à trouver."
+      "t": "Carmel Christian est un ministère de la Carmel Baptist Church. En tant qu’organisation affiliée à une église, elle **n’est pas tenue de déposer le Form 990**, la déclaration fiscale annuelle que beaucoup d’organismes à but non lucratif rendent publique. Un Form 990 peut montrer le total des aides d’une école, mais ici il n’y a **aucune déclaration à consulter**. Cela tient simplement à la structure de l’école."
     },
     {
       "text": "A RELATED ENTITY — NOT SCHOOL AID",
@@ -6284,12 +6270,12 @@
       "t": "Par enfant, pour les membres de l'église parraine."
     },
     {
-      "text": "Per child, applied **beginning with the 3rd child enrolled** from the same household. Two-child families get nothing.",
-      "of": "b1c86b29",
+      "text": "Per child, applied **beginning with the 3rd child enrolled** from the same household. It does not apply to families with two children.",
+      "of": "5858aa7e",
       "at": [
         "carmel-christian:sections[4].plans[1].detail"
       ],
-      "t": "Par enfant, appliquée **à partir du 3e enfant inscrit** du même foyer. Les familles de deux enfants n'obtiennent rien."
+      "t": "Par enfant, appliquée **à partir du 3e enfant inscrit** du même foyer. Elle ne s’applique pas aux familles de deux enfants."
     },
     {
       "text": "The school references the state voucher, with income caps removed and eligibility expanded to currently-enrolled private-school students.",
@@ -6300,12 +6286,12 @@
       "t": "L'école fait référence au bon d'État, avec des plafonds de revenus supprimés et une éligibilité étendue aux élèves déjà inscrits dans le privé."
     },
     {
-      "text": "No merit scholarships appear on the public record — school aid is need-based only. No sibling discount before the third child, no military or clergy discount, and no employee-remission policy is published. No ESA+ or other named state partnership appears in the retrieved sources.",
-      "of": "d5f5458c",
+      "text": "The school does not list merit scholarships; its aid is need-based only. It does not publish a sibling discount before the third child, a military or clergy discount, or an employee-remission policy. It does not mention an ESA+ or other named state partnership.",
+      "of": "3b117f91",
       "at": [
         "carmel-christian:sections[4].boxes[0].body"
       ],
-      "t": "Aucune bourse au mérite n'apparaît au registre public — l'aide de l'école est fondée uniquement sur les besoins. Aucune réduction fratrie avant le troisième enfant, aucune réduction militaire ou pour le clergé, et aucune politique de remise pour le personnel n'est publiée. Aucun ESA+ ni autre partenariat d'État nommé n'apparaît dans les sources récupérées."
+      "t": "L’école ne mentionne pas de bourses au mérite ; son aide est uniquement fondée sur les besoins. Elle ne publie ni réduction pour fratrie avant le troisième enfant, ni réduction pour les militaires ou le clergé, ni politique d’exonération pour le personnel. Elle ne mentionne pas d’ESA+ ni d’autre partenariat d’État nommé."
     },
     {
       "text": "$500",
@@ -6348,12 +6334,12 @@
       "t": "Les frais de scolarité sont réglés via **FACTS** par prélèvement mensuel automatique. Le nombre de mensualités et tout frais de plan sont définis dans le portail FACTS."
     },
     {
-      "text": "The **number of monthly installments** and any FACTS plan fee are not stated on the public pages. They are found inside the family's FACTS portal. No annual or paid-in-full option, no prepayment discount, and no late-payment or withdrawal terms appear in the sources checked.",
-      "of": "9b2b5d2e",
+      "text": "The school does not publish the **number of monthly installments** or any FACTS plan fee. Families can see them in their FACTS portal. The school also does not publish an annual or paid-in-full option, a prepayment discount, or late-payment and withdrawal terms.",
+      "of": "71203276",
       "at": [
         "carmel-christian:sections[5].boxes[0].body"
       ],
-      "t": "Le **nombre de mensualités** et tout frais de plan FACTS ne sont pas indiqués sur les pages publiques. Ils se trouvent dans le portail FACTS de la famille. Aucune option annuelle ou de paiement intégral, aucune remise pour paiement anticipé, et aucune condition de retard de paiement ou de retrait n'apparaît dans les sources consultées."
+      "t": "L’école ne publie ni le **nombre de mensualités** ni les éventuels frais de plan FACTS. Les familles peuvent les voir dans leur portail FACTS. L’école ne publie pas non plus d’option annuelle ou de paiement intégral, de remise pour paiement anticipé, ni de conditions en cas de retard de paiement ou de retrait."
     },
     {
       "text": "top band (grades 9–12), 2026–27",
@@ -6519,12 +6505,12 @@
       "t": "**FACTS** gère l’évaluation des besoins de l’école (Grant & Aid) ainsi que le prélèvement mensuel des frais de scolarité. La **NCSEAA Opportunity Scholarship** (un chèque-éducation de l’État) et **ESA+** (pour les enfants en situation de handicap) sont activement mentionnés comme sources de financement complémentaires."
     },
     {
-      "text": "The public record has no decision timeline, no appeals process and no award-ceiling policy. For the FACTS payment plan, the number of payments and any plan fee are set in the portal. The school says it does **not provide automatic discounts**, such as multi-child or pastor discounts.",
-      "of": "081cde9c",
+      "text": "The school does not publish a decision timeline, an appeals process or a limit on awards. For the FACTS payment plan, the number of payments and any plan fee are set in the portal. The school says it does **not provide automatic discounts**, such as multi-child or pastor discounts.",
+      "of": "5c458a4c",
       "at": [
         "hickory-grove-christian:sections[1].boxes[1].body"
       ],
-      "t": "Les sources publiques ne comportent aucun calendrier de décision, aucune procédure de recours et aucune politique de plafonnement des aides. Pour le plan de paiement FACTS, le nombre de versements et les éventuels frais de plan sont définis dans le portail. L’école indique qu’elle **n’accorde pas de remises automatiques**, par exemple pour les fratries ou les pasteurs."
+      "t": "L’école ne publie ni calendrier de décision, ni procédure de recours, ni plafond pour les aides. Pour le plan de paiement FACTS, le nombre de versements et les éventuels frais de plan sont définis dans le portail. L’école indique qu’elle **n’accorde pas de réductions automatiques**, par exemple pour les fratries ou les pasteurs."
     },
     {
       "text": "aid totals, averages, or rates",
@@ -6687,12 +6673,12 @@
       "t": "Facturation annuelle, prélèvement mensuel"
     },
     {
-      "text": "Tuition is \"billed annually and divided into equal payments based on the plan you select,\" drafted monthly through **FACTS**. The number of installments and any plan fee are set inside the portal.",
-      "of": "928efc88",
+      "text": "Tuition is billed annually and divided into equal payments based on the plan you select, drafted monthly through **FACTS**. The number of installments and any plan fee are set inside the portal.",
+      "of": "1333de08",
       "at": [
         "hickory-grove-christian:sections[4].plans[1].detail"
       ],
-      "t": "Les frais de scolarité sont « billed annually and divided into equal payments based on the plan you select », prélevés mensuellement via **FACTS**. Le nombre de mensualités et les éventuels frais de plan sont définis à l’intérieur du portail."
+      "t": "Les frais de scolarité sont facturés à l’année et divisés en versements égaux selon le plan que vous choisissez, prélevés mensuellement via **FACTS**. Le nombre de mensualités et les éventuels frais de plan sont définis à l’intérieur du portail."
     },
     {
       "text": "The **number of monthly installments** and any FACTS plan fee are not stated on the public pages. They are found inside the family's FACTS portal. No paid-in-full option beyond the 5% early-pay discount is published, and no late fee is named.",
@@ -7072,12 +7058,12 @@
       "t": "Date limite"
     },
     {
-      "text": "The aid deadline is **rolling** — but the school warns funds \"may become limited or unavailable towards the beginning of the new school year (August)\"",
-      "of": "820bcb48",
+      "text": "The aid deadline is **rolling** — but the school warns that funds may become limited or unavailable toward the beginning of the new school year (August)",
+      "of": "9af695ba",
       "at": [
         "gaston-day:sections[2].timeline[5].detail"
       ],
-      "t": "La date limite de l’aide est **au fil de l’eau** — mais l’école avertit que les fonds \"may become limited or unavailable towards the beginning of the new school year (August)\""
+      "t": "La date limite de l’aide est **au fil de l’eau** — mais l’école avertit que les fonds peuvent devenir limités ou indisponibles vers le début de la nouvelle année scolaire (août)"
     },
     {
       "text": "A rolling deadline is a soft deadline",
@@ -7088,12 +7074,12 @@
       "t": "Une date limite au fil de l’eau est une date limite molle"
     },
     {
-      "text": "Rolling sounds permissive and is really the opposite: there is no date protecting a late applicant, and the school states outright that money runs out by August. Applying early is the whole strategy. Contact: **Kevin Napp**, Director of Admissions, 704.864.7744 ext. 414.",
-      "of": "276edd1b",
+      "text": "Rolling can sound relaxed, but no date protects a late applicant, and the school warns that money may run out by August. So apply early. Contact: **Kevin Napp**, Director of Admissions, 704.864.7744 ext. 414.",
+      "of": "574c468e",
       "at": [
         "gaston-day:sections[2].boxes[0].body"
       ],
-      "t": "« Au fil de l’eau » a l’air permissif et c’est en réalité l’inverse : aucune date ne protège un candidat tardif, et l’école indique sans détour que les fonds s’épuisent d’ici août. Postuler tôt, c’est toute la stratégie. Contact : **Kevin Napp**, Director of Admissions, 704.864.7744 ext. 414."
+      "t": "Au fil de l’eau peut paraître rassurant, mais aucune date ne protège un candidat tardif, et l’école avertit que les fonds peuvent être épuisés d’ici août. Déposez donc votre demande tôt. Contact : **Kevin Napp**, Director of Admissions, 704.864.7744 ext. 414."
     },
     {
       "text": "No decision timeline, no appeals process, no mid-year change-of-circumstance route, and no statement of whether awards renew automatically or require a fresh application each year.",
@@ -7561,12 +7547,12 @@
       "t": "Tarifs des nouveaux élèves par rapport à ceux des élèves déjà inscrits"
     },
     {
-      "text": "What tuition itself includes — no inclusions statement appears anywhere",
-      "of": "1b6420d7",
+      "text": "What tuition itself includes",
+      "of": "f2bedd5b",
       "at": [
         "trinity-episcopal:sections[0].bullets[1]"
       ],
-      "t": "Ce que couvrent les frais de scolarité eux-mêmes — aucune liste d'inclusions ne figure nulle part"
+      "t": "Ce que couvrent les frais de scolarité eux-mêmes"
     },
     {
       "text": "Any multi-child or sibling tuition discount",
@@ -7778,20 +7764,20 @@
       "t": "Demande d'aide financière Clarity · $65"
     },
     {
-      "text": "The tuition page lists tuition and an activity fee for each grade, and no charge for books. It never says books are included, so neither does this report. The summer camp prices are for the 2026 season. The camp page says to check back in January 2027 for the next registration.",
-      "of": "7d402ff3",
+      "text": "The tuition page lists tuition and an activity fee for each grade, and no charge for books. It does not say whether books are included, so ask the school. The summer camp prices are for the 2026 season. The camp page says to check back in January 2027 for the next registration.",
+      "of": "d0d6c863",
       "at": [
         "trinity-episcopal:sections[1].componentsNote"
       ],
-      "t": "La page des frais de scolarité indique les frais de scolarité et des frais d'activités pour chaque niveau, et aucun montant pour les manuels. Elle n'affirme jamais que les manuels sont inclus, et ce rapport ne l'affirme donc pas non plus. Les prix des camps d'été correspondent à la saison 2026. La page du camp invite à revenir en janvier 2027 pour les prochaines inscriptions."
+      "t": "La page des frais de scolarité indique les frais de scolarité et des frais d’activités pour chaque niveau, et aucun montant pour les manuels. Elle ne dit pas si les manuels sont inclus : demandez-le à l’école. Les prix des camps d’été correspondent à la saison 2026. La page du camp invite à revenir en janvier 2027 pour les prochaines inscriptions."
     },
     {
-      "text": "The school uses the **Tuition Refund Plan** from **A.W.G. Dewar, Inc.**, which it says is \"used at more than 1,200 independent schools.\" It links the 2026-2027 plan brochure but publishes no price for the plan.",
-      "of": "260aa03b",
+      "text": "The school uses the **Tuition Refund Plan** from **A.W.G. Dewar, Inc.**, which it says is used at more than 1,200 independent schools. It links the 2026-2027 plan brochure but publishes no price for the plan.",
+      "of": "d4ca508f",
       "at": [
         "trinity-episcopal:sections[1].componentsAside"
       ],
-      "t": "L'école utilise le **Tuition Refund Plan** d'**A.W.G. Dewar, Inc.**, qui, selon elle, est \"used at more than 1,200 independent schools.\" Elle met en lien la brochure du plan 2026-2027 mais ne publie aucun prix pour ce dispositif."
+      "t": "L’école utilise le **Tuition Refund Plan** d’**A.W.G. Dewar, Inc.**, qui, selon elle, est utilisé dans plus de 1,200 écoles indépendantes. Elle met en lien la brochure du plan 2026-2027 mais ne publie aucun prix pour ce dispositif."
     },
     {
       "text": "All qualified families apply through **Clarity** at app.clarityapp.com, which takes about 20 minutes. The school links a \"2027-28 Clarity Family Application Guide\". New families applying for support should contact the Admission Office before they submit the admission application",
@@ -7922,12 +7908,12 @@
       "t": "Les familles déjà inscrites doivent répondre deux mois plus tôt"
     },
     {
-      "text": "This is the single most consequential date on the page and it is easy to get wrong, because the two deadlines sit near each other on the same tuition page. A returning family that works from the **1 Feb** prospective-family date is **two months late**. The school states the basis plainly: \"Financial awards are based on **demonstrated need** as assessed by Clarity,\" and \"**The application for financial support has no bearing on admission.**\"",
-      "of": "0dfa0c48",
+      "text": "This is the single most consequential date on the page and it is easy to get wrong, because the two deadlines sit near each other on the same tuition page. A returning family that works from the **1 Feb** prospective-family date is **two months late**. The school says awards are based on **demonstrated need**, as assessed by Clarity, and that **applying for financial support has no bearing on admission**.",
+      "of": "64f5a241",
       "at": [
         "trinity-episcopal:sections[2].boxes[0].body"
       ],
-      "t": "C'est la date la plus lourde de conséquences de la page, et il est facile de s'y tromper, car les deux échéances se côtoient sur la même page de frais de scolarité. Une famille déjà inscrite qui se fie à la date du **1er février** réservée aux familles candidates a **deux mois de retard**. L'école énonce clairement le principe : \"Financial awards are based on **demonstrated need** as assessed by Clarity,\" et \"**The application for financial support has no bearing on admission.**\""
+      "t": "C’est la date la plus lourde de conséquences de la page, et il est facile de s’y tromper, car les deux échéances se côtoient sur la même page de frais de scolarité. Une famille déjà inscrite qui se fie à la date du **1er février** réservée aux familles candidates a **deux mois de retard**. L’école dit que les aides reposent sur le **besoin démontré**, tel qu’évalué par Clarity, et que **la demande d’aide financière n’a aucune incidence sur l’admission**."
     },
     {
       "text": "of students receive financial support, 2026-27 (excludes Tuition Remission)",
@@ -7962,12 +7948,12 @@
       "t": "de budget de fonctionnement, 2026-27"
     },
     {
-      "text": "These 2026-27 figures come from the school's 2026-27 School Profile. They carry its own qualifier, \"**(excludes Tuition Remission)**\", so employee tuition benefits sit outside them. The school's Trinity At a Glance page rounds the total to \"$2.1 million\" in financial support awarded for 2026-27.",
-      "of": "dd325c27",
+      "text": "These 2026-27 figures come from the school's 2026-27 School Profile. They **do not include Tuition Remission**, so employee tuition benefits are not counted. The school's Trinity At a Glance page rounds the total to $2.1 million in financial support awarded for 2026-27.",
+      "of": "2933e34c",
       "at": [
         "trinity-episcopal:sections[3].figureNote"
       ],
-      "t": "Ces chiffres de 2026-27 proviennent du School Profile 2026-27 de l'école. Ils portent sa propre réserve, \"**(excludes Tuition Remission)**\" : les avantages accordés aux enfants du personnel se situent donc hors de ces chiffres. La page Trinity At a Glance de l'école arrondit le total à \"$2.1 million\" d'aide financière accordée pour 2026-27."
+      "t": "Ces chiffres de 2026-27 proviennent du School Profile 2026-27 de l’école. Ils **n’incluent pas la Tuition Remission** : les avantages accordés au personnel sur les frais de scolarité ne sont donc pas comptés. La page Trinity At a Glance de l’école arrondit le total à $2.1 million d’aide financière accordée pour 2026-27."
     },
     {
       "text": "Reported aid is school-wide only — there is no split by grade band, and no separate figure for K–5 against 6–8.",
@@ -7986,12 +7972,12 @@
       "t": "Une seconde voie — la NC Opportunity Scholarship"
     },
     {
-      "text": "**NC Opportunity Scholarship** — a state program. Trinity \"has accepted the Opportunity Scholarship since the program's beginning in 2014,\" and **families seeking financial support from Trinity are required to also apply for one**. Applications for 2027-28 open on the first Monday of February 2027, and award notices begin in April 2027. The school does not state an amount or an eligibility threshold.",
-      "of": "51f49108",
+      "text": "**NC Opportunity Scholarship** — a state program. Trinity says it has accepted the Opportunity Scholarship since the program began in 2014, and **families seeking financial support from Trinity are required to also apply for one**. Applications for 2027-28 open on the first Monday of February 2027, and award notices begin in April 2027. The school does not state an amount or an eligibility threshold.",
+      "of": "536d6767",
       "at": [
         "trinity-episcopal:sections[4].ladder[0].detail"
       ],
-      "t": "**NC Opportunity Scholarship** — un programme de l'État. Trinity \"has accepted the Opportunity Scholarship since the program's beginning in 2014,\" et **les familles qui demandent une aide financière à Trinity doivent aussi en demander une**. Les candidatures pour 2027-28 ouvrent le premier lundi de février 2027, et les notifications d'attribution commencent en avril 2027. L'école n'indique ni montant ni seuil d'éligibilité."
+      "t": "**NC Opportunity Scholarship** — un programme de l’État. Trinity dit accepter l’Opportunity Scholarship depuis le début du programme en 2014, et **les familles qui demandent une aide financière à Trinity doivent aussi en demander une**. Les candidatures pour 2027-28 ouvrent le premier lundi de février 2027, et les notifications d’attribution commencent en avril 2027. L’école n’indique ni montant ni seuil d’éligibilité."
     },
     {
       "text": "Need",
@@ -8018,12 +8004,12 @@
       "t": "Deux canaux, et aucun programme au mérite"
     },
     {
-      "text": "Every dollar of the school's own aid is need-based, and no merit scholarship appears anywhere on the site. A family that applies for Trinity support must also apply for an Opportunity Scholarship. The school does not say how a state award changes a Trinity award. Its giving page also names the **Mayor Vi Lyles Endowed Scholarship**, created \"to further Trinity's mission of allowing families from all socioeconomic backgrounds to experience a Trinity education.\" It gives no amount, criteria or number of awards.",
-      "of": "eed24d7c",
+      "text": "Every dollar of the school's own aid is need-based, and no merit scholarship appears anywhere on the site. A family that applies for Trinity support must also apply for an Opportunity Scholarship. The school does not say how a state award changes a Trinity award. There is also the **Mayor Vi Lyles Endowed Scholarship**. The school says it was created to help families from all socioeconomic backgrounds experience a Trinity education. It does not publish the amount, criteria or number of awards.",
+      "of": "77599afe",
       "at": [
         "trinity-episcopal:sections[4].boxes[0].body"
       ],
-      "t": "Chaque dollar de l'aide propre à l'école est fondé sur le besoin, et aucune bourse au mérite n'apparaît où que ce soit sur le site. Une famille qui demande une aide à Trinity doit aussi demander une Opportunity Scholarship. L'école ne précise pas comment une bourse de l'État modifie une aide de Trinity. Sa page consacrée aux dons cite aussi la **Mayor Vi Lyles Endowed Scholarship**, créée \"to further Trinity's mission of allowing families from all socioeconomic backgrounds to experience a Trinity education.\" Elle n'en indique ni le montant, ni les critères, ni le nombre de bourses attribuées."
+      "t": "Chaque dollar de l’aide propre à l’école est fondé sur les besoins, et aucune bourse au mérite n’apparaît où que ce soit sur le site. Une famille qui demande une aide à Trinity doit aussi demander une Opportunity Scholarship. L’école ne précise pas comment une bourse de l’État modifie une aide de Trinity. Il existe aussi la **Mayor Vi Lyles Endowed Scholarship**. L’école dit qu’elle a été créée pour aider des familles de tous les milieux socio-économiques à vivre l’expérience d’une scolarité à Trinity. Elle n’en publie ni le montant, ni les critères, ni le nombre de bourses attribuées."
     },
     {
       "text": "2026–27 school year · figures as of 19 Oct 2026",
@@ -8114,12 +8100,12 @@
       "t": "Montessori K"
     },
     {
-      "text": "The comparison is with **2024-25**, the last year the school's tuition page survives in the archive — 2025-26 was never captured — so each change covers **two years**, about 7% a year. The school **folded its athletics, fine arts and technology fees into tuition** in 2024-25, so both years in this comparison include them. The board's stated aim is to keep tuition \"**at or below the median of peer schools**\".",
-      "of": "95159512",
+      "text": "The comparison is with **2024-25**, the last year the school's tuition page survives in the archive — 2025-26 was never captured — so each change covers **two years**, about 7% a year. The school **folded its athletics, fine arts and technology fees into tuition** in 2024-25, so both years in this comparison include them. The school says its board aims to keep tuition **at or below the median of peer schools**.",
+      "of": "5e3fc30e",
       "at": [
         "charlotte-prep:sections[0].figureNote"
       ],
-      "t": "La comparaison porte sur **2024-25**, la dernière année pour laquelle la page des frais de scolarité de l’école subsiste dans les archives — 2025-26 n’a jamais été capturée — si bien que chaque variation couvre **deux ans**, soit environ 7% par an. L’école a **intégré ses frais de sport, d’arts et de technologie aux frais de scolarité** en 2024-25, si bien que les deux années de cette comparaison les incluent. L’objectif affiché du conseil d’administration est de maintenir les frais de scolarité \"**at or below the median of peer schools**\"."
+      "t": "La comparaison porte sur **2024-25**, la dernière année pour laquelle la page des frais de scolarité de l’école subsiste dans les archives — 2025-26 n’a jamais été capturée — si bien que chaque variation couvre **deux ans**, soit environ 7% par an. L’école a **intégré ses frais de sport, d’arts et de technologie aux frais de scolarité** en 2024-25, si bien que les deux années de cette comparaison les incluent. L’école dit que son conseil d’administration vise à maintenir les frais de scolarité **au niveau de la médiane des écoles comparables ou en dessous**."
     },
     {
       "text": "A **3% discount** applies for younger siblings of current students.",
@@ -8154,12 +8140,12 @@
       "t": "Parents' Association — $150 par élève et par an"
     },
     {
-      "text": "Tuition Refund Plan — \"approximately 1.45%\" of tuition",
-      "of": "c6ccc9a1",
+      "text": "Tuition Refund Plan — approximately 1.45% of tuition",
+      "of": "68710155",
       "at": [
         "charlotte-prep:sections[1].components[3].label"
       ],
-      "t": "Tuition Refund Plan — \"approximately 1.45%\" des frais de scolarité"
+      "t": "Tuition Refund Plan — environ 1.45% des frais de scolarité"
     },
     {
       "text": "After School Program, K–8 — $4,500 a year",
@@ -8210,12 +8196,12 @@
       "t": "After School Studios — des frais pour chaque cours"
     },
     {
-      "text": "Field trips — \"may be assessed\"",
-      "of": "c3d07028",
+      "text": "Field trips — there may be a charge",
+      "of": "1f0487f6",
       "at": [
         "charlotte-prep:sections[1].components[10].label"
       ],
-      "t": "Sorties scolaires — \"may be assessed\""
+      "t": "Sorties scolaires — des frais peuvent s’appliquer"
     },
     {
       "text": "The **Tuition Refund Plan is required unless the full annual fees are paid by May 1**, in which case it is optional. At about 1.45%, it would add roughly $418 to Grades 1–4 tuition — our estimate, since the school gives a percentage and no dollar figure.",
@@ -8242,12 +8228,12 @@
       "t": "Demandez l’aide aux frais de scolarité au **Director of Enrollment**, Seher Khanna"
     },
     {
-      "text": "Apply through **Clarity**; awards consider \"financial need, academic merit, and the student's fit\"",
-      "of": "eb64431d",
+      "text": "Apply through **Clarity**; awards consider financial need, academic merit and the student's fit",
+      "of": "8a9dd8b5",
       "at": [
         "charlotte-prep:sections[2].timeline[1].detail"
       ],
-      "t": "Candidatez via **Clarity** ; les attributions tiennent compte de \"financial need, academic merit, and the student's fit\""
+      "t": "Candidatez via **Clarity** ; les aides tiennent compte du besoin financier, du mérite scolaire et de l’adéquation de l’élève avec l’école"
     },
     {
       "text": "Jan 2 or Jan 15",
@@ -8290,12 +8276,12 @@
       "t": "L’aide s’arrête avant la Kindergarten"
     },
     {
-      "text": "Assistance is \"offered in grades K-8th\", so a family entering at **Pre-Primary, Primary or TK** pays full tuition until Kindergarten. Plan to pay full price for those years.",
-      "of": "de41d999",
+      "text": "Assistance is offered in grades K-8, so a family entering at **Pre-Primary, Primary or TK** pays full tuition until Kindergarten. Plan to pay full price for those years.",
+      "of": "04c60035",
       "at": [
         "charlotte-prep:sections[2].boxes[0].body"
       ],
-      "t": "L’aide est \"offered in grades K-8th\" : une famille qui entre en **Pre-Primary, Primary ou TK** paie donc l’intégralité des frais de scolarité jusqu’à la Kindergarten. Prévoyez de payer le plein tarif pour ces années-là."
+      "t": "L’aide est proposée dans les niveaux K-8 : une famille qui entre en **Pre-Primary, Primary ou TK** paie donc l’intégralité des frais de scolarité jusqu’à la Kindergarten. Prévoyez de payer le plein tarif pour ces années-là."
     },
     {
       "text": "of families received tuition assistance, 2024-25 — the school's own figure",
