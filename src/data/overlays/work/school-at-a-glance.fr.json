@@ -19,6 +19,7 @@
         "carmel-christian:stats[0].label",
         "hickory-grove-christian:stats[0].label",
         "gaston-day:stats[0].label",
+        "trinity-episcopal:stats[0].label",
         "charlotte-prep:stats[0].label"
       ],
       "t": "élèves inscrits"
@@ -79,6 +80,7 @@
         "charlotte-latin:stats[3].label",
         "charlotte-catholic:stats[2].label",
         "cannon:stats[2].label",
+        "trinity-episcopal:stats[2].label",
         "charlotte-prep:stats[2].label"
       ],
       "t": "anciens élèves"
@@ -114,6 +116,7 @@
         "carmel-christian:size.cells[0].title",
         "hickory-grove-christian:size.cells[0].title",
         "gaston-day:size.cells[0].title",
+        "trinity-episcopal:size.cells[0].title",
         "charlotte-prep:size.cells[0].title"
       ],
       "t": "Élèves inscrits"
@@ -251,6 +254,7 @@
         "carmel-christian:size.cells[5].title",
         "hickory-grove-christian:size.cells[8].title",
         "gaston-day:size.cells[5].title",
+        "trinity-episcopal:size.cells[2].title",
         "charlotte-prep:size.cells[2].title"
       ],
       "t": "Niveaux proposés"
@@ -286,6 +290,7 @@
         "carmel-christian:size.cells[11].title",
         "hickory-grove-christian:size.cells[10].title",
         "gaston-day:size.cells[7].title",
+        "trinity-episcopal:size.cells[7].title",
         "charlotte-prep:size.cells[7].title"
       ],
       "t": "Le campus"
@@ -356,6 +361,7 @@
         "carmel-christian:size.cells[8].title",
         "hickory-grove-christian:size.cells[16].title",
         "gaston-day:size.cells[9].title",
+        "trinity-episcopal:size.cells[9].title",
         "charlotte-prep:size.cells[8].title"
       ],
       "t": "Taux de réinscription"
@@ -378,6 +384,7 @@
         "cannon:size.cells[11].title",
         "covenant-day:size.cells[14].title",
         "gaston-day:size.cells[10].title",
+        "trinity-episcopal:size.cells[10].title",
         "charlotte-prep:size.cells[9].title"
       ],
       "t": "Anciens élèves"
@@ -549,6 +556,7 @@
         "carmel-christian:faculty.cells[3].title",
         "hickory-grove-christian:faculty.cells[3].title",
         "gaston-day:faculty.cells[2].title",
+        "trinity-episcopal:faculty.cells[5].title",
         "charlotte-prep:faculty.cells[2].title"
       ],
       "t": "Combien de temps les enseignants restent"
@@ -746,6 +754,7 @@
         "carmel-christian:governance.groups[0].entries[9].title",
         "hickory-grove-christian:governance.groups[0].entries[10].title",
         "gaston-day:governance.groups[0].entries[7].title",
+        "trinity-episcopal:governance.groups[0].entries[6].title",
         "charlotte-prep:governance.groups[0].entries[7].title"
       ],
       "t": "La mission de l’école"
@@ -795,6 +804,7 @@
         "davidson-day:finances.cells[0].title",
         "carmel-christian:finances.cells[8].title",
         "gaston-day:finances.cells[0].title",
+        "trinity-episcopal:finances.cells[0].title",
         "charlotte-prep:finances.cells[0].title"
       ],
       "t": "Fonds de dotation"
@@ -1183,7 +1193,8 @@
         "davidson-day:stats[2].label",
         "carmel-christian:stats[2].label",
         "hickory-grove-christian:stats[1].label",
-        "gaston-day:stats[2].label"
+        "gaston-day:stats[2].label",
+        "trinity-episcopal:stats[3].label"
       ],
       "t": "année de fondation"
     },
@@ -1267,6 +1278,7 @@
         "davidson-day:size.cells[4].title",
         "carmel-christian:size.cells[4].title",
         "gaston-day:size.cells[4].title",
+        "trinity-episcopal:size.cells[5].title",
         "charlotte-prep:size.cells[4].title"
       ],
       "t": "Taille moyenne des classes"
@@ -2274,6 +2286,7 @@
         "carmel-christian:faculty.cells[2].title",
         "hickory-grove-christian:faculty.cells[2].title",
         "gaston-day:faculty.cells[1].title",
+        "trinity-episcopal:faculty.cells[3].title",
         "charlotte-prep:faculty.cells[0].title"
       ],
       "t": "Diplômes de troisième cycle"
@@ -2360,6 +2373,7 @@
         "davidson-day:governance.groups[0].entries[2].title",
         "carmel-christian:governance.groups[0].entries[2].title",
         "gaston-day:governance.groups[0].entries[1].title",
+        "trinity-episcopal:governance.groups[0].entries[1].title",
         "charlotte-prep:governance.groups[0].entries[2].title"
       ],
       "t": "Associations"
@@ -2430,6 +2444,7 @@
         "cannon:governance.groups[0].entries[6].title",
         "davidson-day:governance.groups[0].entries[7].title",
         "gaston-day:governance.groups[0].entries[6].title",
+        "trinity-episcopal:governance.groups[0].entries[5].title",
         "charlotte-prep:governance.groups[0].entries[6].title"
       ],
       "t": "Conseil d’administration"
@@ -2483,6 +2498,7 @@
         "cannon:finances.cells[1].title",
         "davidson-day:finances.cells[1].title",
         "gaston-day:finances.cells[1].title",
+        "trinity-episcopal:finances.cells[1].title",
         "charlotte-prep:finances.cells[1].title"
       ],
       "t": "Actif net"
@@ -3184,6 +3200,7 @@
         "carmel-christian:faculty.cells[3].text",
         "hickory-grove-christian:faculty.cells[3].text",
         "gaston-day:faculty.cells[2].text",
+        "trinity-episcopal:faculty.cells[5].text",
         "charlotte-prep:faculty.cells[2].text"
       ],
       "t": "L’école ne donne ni l’ancienneté moyenne des enseignants ni leurs années d’expérience."
@@ -7547,7 +7564,8 @@
       "of": "f7078d5f",
       "at": [
         "carmel-christian:faculty.cells[0].title",
-        "hickory-grove-christian:faculty.cells[1].title"
+        "hickory-grove-christian:faculty.cells[1].title",
+        "trinity-episcopal:faculty.cells[0].title"
       ],
       "t": "Enseignants"
     },
@@ -8612,6 +8630,7 @@
       "of": "048ed104",
       "at": [
         "gaston-day:size.cells[1].title",
+        "trinity-episcopal:size.cells[1].title",
         "charlotte-prep:size.cells[1].title"
       ],
       "t": "Élèves par division"
@@ -9131,6 +9150,737 @@
       "t": "Quatre salles de classe sont agrandies."
     },
     {
+      "text": "kindergarten through grade 8, 2026–27",
+      "of": "c83b128d",
+      "at": [
+        "trinity-episcopal:stats[0].note"
+      ],
+      "t": "du Kindergarten à la 8e année, 2026–27"
+    },
+    {
+      "text": "Middle School students per teacher",
+      "of": "fce33b81",
+      "at": [
+        "trinity-episcopal:stats[1].label",
+        "trinity-episcopal:size.cells[4].title"
+      ],
+      "t": "Élèves du Middle School par enseignant"
+    },
+    {
+      "text": "Lower School: 22:2 and 24:2",
+      "of": "d2b56345",
+      "at": [
+        "trinity-episcopal:stats[1].note"
+      ],
+      "t": "Lower School : 22:2 et 24:2"
+    },
+    {
+      "text": "graduates since the first class in 2004",
+      "of": "888302d9",
+      "at": [
+        "trinity-episcopal:stats[2].note"
+      ],
+      "t": "diplômés depuis la première promotion, en 2004"
+    },
+    {
+      "text": "in First Ward, uptown Charlotte",
+      "of": "e9e80e7b",
+      "at": [
+        "trinity-episcopal:stats[3].note"
+      ],
+      "t": "dans le quartier de First Ward, au centre-ville de Charlotte"
+    },
+    {
+      "text": "Trinity enrolls 419 students in kindergarten through grade 8, on one campus in uptown Charlotte. Its Middle School has 20 students per teacher.",
+      "of": "bd6fd8ae",
+      "at": [
+        "trinity-episcopal:size.headline"
+      ],
+      "t": "Trinity compte 419 élèves, du Kindergarten à la 8e année, sur un seul campus au centre-ville de Charlotte. Son Middle School compte 20 élèves par enseignant."
+    },
+    {
+      "text": "Kindergarten through grade 8 in 2026–27, from the school’s At a Glance page and profile.",
+      "of": "5437d752",
+      "at": [
+        "trinity-episcopal:size.cells[0].text"
+      ],
+      "t": "Du Kindergarten à la 8e année en 2026–27, d’après la page At a Glance et le profil de l’école."
+    },
+    {
+      "text": "The school does not publish enrollment for the Lower and Middle Schools.",
+      "of": "c04b798b",
+      "at": [
+        "trinity-episcopal:size.cells[1].text"
+      ],
+      "t": "L’école ne publie pas les effectifs du Lower School et du Middle School."
+    },
+    {
+      "text": "The Lower School runs from kindergarten through grade 5, and the Middle School grades 6–8.",
+      "of": "e90b5752",
+      "at": [
+        "trinity-episcopal:size.cells[2].text"
+      ],
+      "t": "Le Lower School va du Kindergarten à la 5e année, et le Middle School couvre les niveaux 6–8."
+    },
+    {
+      "text": "Lower School students per teacher",
+      "of": "3af01adb",
+      "at": [
+        "trinity-episcopal:size.cells[3].title"
+      ],
+      "t": "Élèves du Lower School par enseignant"
+    },
+    {
+      "text": "22:2 and 24:2",
+      "of": "999747b2",
+      "at": [
+        "trinity-episcopal:size.cells[3].value"
+      ],
+      "t": "22:2 et 24:2"
+    },
+    {
+      "text": "For kindergarten through grade 2, and grades 3–5, from the At a Glance page.",
+      "of": "aea83c28",
+      "at": [
+        "trinity-episcopal:size.cells[3].text"
+      ],
+      "t": "Pour les classes du Kindergarten à la 2e année, et pour les niveaux 3–5, d’après la page At a Glance."
+    },
+    {
+      "text": "Grades 6–8, from the At a Glance page. It is not the same as class size.",
+      "of": "cf1cdaec",
+      "at": [
+        "trinity-episcopal:size.cells[4].text"
+      ],
+      "t": "Niveaux 6–8, d’après la page At a Glance. Ce n’est pas la même chose que la taille des classes."
+    },
+    {
+      "text": "The school does not give a class size.",
+      "of": "690fb85b",
+      "at": [
+        "trinity-episcopal:size.cells[5].text"
+      ],
+      "t": "L’école ne donne pas de taille de classe."
+    },
+    {
+      "text": "ZIP codes represented",
+      "of": "027caa1f",
+      "at": [
+        "trinity-episcopal:size.cells[6].title"
+      ],
+      "t": "Codes postaux représentés"
+    },
+    {
+      "text": "Where families live, from the At a Glance page.",
+      "of": "c073681c",
+      "at": [
+        "trinity-episcopal:size.cells[6].text"
+      ],
+      "t": "Lieux de résidence des familles, d’après la page At a Glance."
+    },
+    {
+      "text": "One campus at 750 E. 9th Street, in First Ward. The school does not give its size.",
+      "of": "8d7e537a",
+      "at": [
+        "trinity-episcopal:size.cells[7].text"
+      ],
+      "t": "Un seul campus, au 750 E. 9th Street, dans le quartier de First Ward. L’école n’en donne pas la superficie."
+    },
+    {
+      "text": "Walks to ImaginOn",
+      "of": "62cb72d2",
+      "at": [
+        "trinity-episcopal:size.cells[8].title"
+      ],
+      "t": "Marches jusqu’à ImaginOn"
+    },
+    {
+      "text": "Steps walked to and from the ImaginOn library each year, from the At a Glance page.",
+      "of": "2b5a7356",
+      "at": [
+        "trinity-episcopal:size.cells[8].text"
+      ],
+      "t": "Pas effectués chaque année à l’aller et au retour de la bibliothèque ImaginOn, d’après la page At a Glance."
+    },
+    {
+      "text": "The school said in February 2026 that the share of students leaving “has been cut nearly in half over the past 3 years,” but gives no rate.",
+      "of": "617e35c2",
+      "at": [
+        "trinity-episcopal:size.cells[9].text"
+      ],
+      "t": "L’école a indiqué en février 2026 que la part des élèves qui partent « a été réduite de près de moitié au cours des 3 dernières années », mais ne donne pas de taux."
+    },
+    {
+      "text": "Graduates of the Classes of 2004–2026, from the school’s profile.",
+      "of": "c1c6e2d1",
+      "at": [
+        "trinity-episcopal:size.cells[10].text"
+      ],
+      "t": "Diplômés des promotions 2004–2026, d’après le profil de l’école."
+    },
+    {
+      "text": "Class of 2026 “lifers”",
+      "of": "5289ae02",
+      "at": [
+        "trinity-episcopal:size.cells[11].title"
+      ],
+      "t": "Les « élèves de toujours » (lifers) de la promotion 2026"
+    },
+    {
+      "text": "Graduates the school calls “lifers”, from its Fall 2026 magazine.",
+      "of": "5e4128ca",
+      "at": [
+        "trinity-episcopal:size.cells[11].text"
+      ],
+      "t": "Diplômés que l’école appelle ses « élèves de toujours » (lifers), d’après son magazine de l’automne 2026."
+    },
+    {
+      "text": "Race, as the school reports it.",
+      "of": "657b1197",
+      "at": [
+        "trinity-episcopal:size.note.strong"
+      ],
+      "t": "Origine ethnique, telle que l’école la déclare."
+    },
+    {
+      "text": "White 65%, Black or African American 18%, Two or More Races 8%, Latino or Hispanic 6%, Asian 1%, not reported 2%. From the 2026–27 profile.",
+      "of": "2b536414",
+      "at": [
+        "trinity-episcopal:size.note.text"
+      ],
+      "t": "Blancs 65%, Noirs ou Afro-Américains 18%, deux origines ou plus 8%, Latinos ou Hispaniques 6%, Asiatiques 1%, non déclaré 2%. D’après le profil 2026–27."
+    },
+    {
+      "text": "Trinity has 59 faculty, 28 administrative staff and 7 Extended Day and support staff. It does not say how many hold advanced degrees.",
+      "of": "0fd72592",
+      "at": [
+        "trinity-episcopal:faculty.headline"
+      ],
+      "t": "Trinity compte 59 enseignants, 28 membres du personnel administratif et 7 membres du personnel de l’Extended Day (accueil périscolaire) et de soutien. L’école ne dit pas combien sont titulaires d’un diplôme de troisième cycle."
+    },
+    {
+      "text": "Teachers in 2026–27, from the school’s profile.",
+      "of": "9f810e57",
+      "at": [
+        "trinity-episcopal:faculty.cells[0].text"
+      ],
+      "t": "Enseignants en 2026–27, d’après le profil de l’école."
+    },
+    {
+      "text": "Administrative staff",
+      "of": "99d24e09",
+      "at": [
+        "trinity-episcopal:faculty.cells[1].title"
+      ],
+      "t": "Personnel administratif"
+    },
+    {
+      "text": "From the same profile.",
+      "of": "0f850069",
+      "at": [
+        "trinity-episcopal:faculty.cells[1].text",
+        "trinity-episcopal:faculty.cells[2].text"
+      ],
+      "t": "D’après le même profil."
+    },
+    {
+      "text": "Extended Day & support staff",
+      "of": "988c53a9",
+      "at": [
+        "trinity-episcopal:faculty.cells[2].title"
+      ],
+      "t": "Personnel de l’Extended Day et de soutien"
+    },
+    {
+      "text": "The school does not say how many teachers hold an advanced degree.",
+      "of": "7667930d",
+      "at": [
+        "trinity-episcopal:faculty.cells[3].text"
+      ],
+      "t": "L’école ne dit pas combien d’enseignants ont un diplôme de troisième cycle."
+    },
+    {
+      "text": "Staff pursuing advanced degrees",
+      "of": "8604dd59",
+      "at": [
+        "trinity-episcopal:faculty.cells[4].title"
+      ],
+      "t": "Membres du personnel qui préparent un diplôme de troisième cycle"
+    },
+    {
+      "text": "Supported by the Trinity Fund in 2025–26, from the school’s Impact Report.",
+      "of": "47f86aed",
+      "at": [
+        "trinity-episcopal:faculty.cells[4].text"
+      ],
+      "t": "Avec le soutien du Trinity Fund en 2025–26, d’après l’Impact Report de l’école."
+    },
+    {
+      "text": "Professional development",
+      "of": "e821b24f",
+      "at": [
+        "trinity-episcopal:faculty.cells[6].title"
+      ],
+      "t": "Formation continue"
+    },
+    {
+      "text": "More than 2,300",
+      "of": "03f07254",
+      "at": [
+        "trinity-episcopal:faculty.cells[6].value"
+      ],
+      "t": "Plus de 2,300"
+    },
+    {
+      "text": "Hours for faculty and staff in 2025–26, paid for by the Trinity Fund.",
+      "of": "6cf62ce0",
+      "at": [
+        "trinity-episcopal:faculty.cells[6].text"
+      ],
+      "t": "Heures de formation pour les enseignants et le personnel en 2025–26, financées par le Trinity Fund."
+    },
+    {
+      "text": "Staculty.",
+      "of": "997ef98a",
+      "at": [
+        "trinity-episcopal:faculty.note.strong"
+      ],
+      "t": "Staculty."
+    },
+    {
+      "text": "The school’s own word for its faculty and staff together.",
+      "of": "78a46d5e",
+      "at": [
+        "trinity-episcopal:faculty.note.text"
+      ],
+      "t": "Le mot propre à l’école, formé de « staff » (personnel) et « faculty » (enseignants), pour désigner ensemble ses enseignants et son personnel."
+    },
+    {
+      "text": "SAIS accredits Trinity. Imana Sherrill is Head of School, and Sommers Errington chairs the Board of Trustees.",
+      "of": "a521c73a",
+      "at": [
+        "trinity-episcopal:governance.headline"
+      ],
+      "t": "La SAIS accrédite Trinity. Imana Sherrill est chef d’établissement (Head of School), et Sommers Errington préside le conseil d’administration (Board of Trustees)."
+    },
+    {
+      "text": "Southern Association of Independent Schools (SAIS)",
+      "of": "4d7937f7",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[0].title",
+        "charlotte-prep:governance.groups[0].entries[1].title"
+      ],
+      "t": "Southern Association of Independent Schools (SAIS)"
+    },
+    {
+      "text": "Named as the school’s accreditor in its profile and its magazine.",
+      "of": "7a2b7c04",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[0].text"
+      ],
+      "t": "Citée comme organisme d’accréditation de l’école dans son profil et dans son magazine."
+    },
+    {
+      "text": "NAIS, NCAIS and the National Association of Episcopal Schools.",
+      "of": "493d6a53",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[1].text"
+      ],
+      "t": "NAIS, NCAIS et la National Association of Episcopal Schools."
+    },
+    {
+      "text": "Imana Sherrill, Head of School",
+      "of": "3bf86f89",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[2].title"
+      ],
+      "t": "Imana Sherrill, chef d’établissement (Head of School)"
+    },
+    {
+      "text": "She is also the Interim Head of Lower School in 2026–27.",
+      "of": "cc4c761a",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[2].text"
+      ],
+      "t": "Elle assure aussi la direction par intérim du Lower School en 2026–27."
+    },
+    {
+      "text": "Tracy Onze, Head of Middle School",
+      "of": "ddf3f882",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[3].title"
+      ],
+      "t": "Tracy Onze, direction du Middle School (Head of Middle School)"
+    },
+    {
+      "text": "Senior Leadership Team",
+      "of": "a65321e9",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[4].title"
+      ],
+      "t": "Équipe de direction (Senior Leadership Team)"
+    },
+    {
+      "text": "Adam Coleman, Chief Financial Officer · Stephanie Griffin, Assistant Head of School for Academics · Ayeola Elias, Assistant Head of School for Belonging and Community Engagement · The Rev. Lindsey Peery, Head Chaplain · Fé Patriciu, Chief Enrollment Officer · Dallas Schwerin, Director of Facilities · Monica Johnson, Chief of Staff to the Head of School.",
+      "of": "b3d38585",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[4].text"
+      ],
+      "t": "Adam Coleman, direction financière (Chief Financial Officer) · Stephanie Griffin, direction adjointe de l’école chargée des études (Assistant Head of School for Academics) · Ayeola Elias, direction adjointe de l’école chargée de l’appartenance et de l’engagement communautaire (Assistant Head of School for Belonging and Community Engagement) · The Rev. Lindsey Peery, aumônerie principale (Head Chaplain) · Fé Patriciu, direction des inscriptions (Chief Enrollment Officer) · Dallas Schwerin, direction des installations (Director of Facilities) · Monica Johnson, direction de cabinet du chef d’établissement (Chief of Staff to the Head of School)."
+    },
+    {
+      "text": "Sommers Errington is Chair, Eugene Brown Past Chair, John Laughlin Treasurer and Sharai Lavoie Secretary. David Keesler and Angus Mcbryde are Senior Trustees.",
+      "of": "4bd38b36",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[5].text"
+      ],
+      "t": "Sommers Errington assure la présidence, Eugene Brown la présidence sortante, John Laughlin la trésorerie et Sharai Lavoie le secrétariat. David Keesler et Angus Mcbryde sont administrateurs seniors (Senior Trustees)."
+    },
+    {
+      "text": "“Trinity Episcopal School is committed to the breadth of the Episcopal tradition in both its unity and diversity. A student of Trinity Episcopal School is challenged to academic excellence while honored as an individual with unique potential. As faculty and families influence young lives, students themselves are affirmed as ambassadors of grace, and as citizens who live and teach an ethic of service and respect for others. A student of Trinity Episcopal School is trained in the example of Christ and toward stewardship of a healthy body, lively soul, and discerning mind.”",
+      "of": "929394f0",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[6].text"
+      ],
+      "t": "« Trinity Episcopal School s’engage envers toute l’ampleur de la tradition épiscopale, dans son unité comme dans sa diversité. Un élève de Trinity Episcopal School est appelé à viser l’excellence scolaire, tout en étant honoré comme une personne au potentiel unique. Tandis que les enseignants et les familles influencent de jeunes vies, les élèves eux-mêmes sont reconnus comme des ambassadeurs de la grâce, et comme des citoyens qui vivent et enseignent une éthique du service et du respect d’autrui. Un élève de Trinity Episcopal School est formé à l’exemple du Christ et à prendre soin, en bon intendant, d’un corps sain, d’une âme vivante et d’un esprit capable de discernement. »"
+    },
+    {
+      "text": "Three core values",
+      "of": "4470469c",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[7].title"
+      ],
+      "t": "Trois valeurs fondamentales"
+    },
+    {
+      "text": "Creating scholars, nurturing spirituality and embracing diversity.",
+      "of": "3611775c",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[7].text"
+      ],
+      "t": "Former des élèves studieux, nourrir la spiritualité et accueillir la diversité."
+    },
+    {
+      "text": "Trinity’s endowment is more than $25 million. Its 2026–27 operating budget is $11.09 million, and its fourth capital campaign, True North, drew $5,097,806 in pledges.",
+      "of": "46d6bdbb",
+      "at": [
+        "trinity-episcopal:finances.headline"
+      ],
+      "t": "Le fonds de dotation de Trinity dépasse $25 millions. Son budget de fonctionnement 2026–27 s’élève à $11.09 millions, et sa quatrième campagne d’investissement, True North, a recueilli $5,097,806 de promesses de dons."
+    },
+    {
+      "text": "More than $25 million",
+      "of": "9cea25a2",
+      "at": [
+        "trinity-episcopal:finances.cells[0].value"
+      ],
+      "t": "Plus de $25 millions"
+    },
+    {
+      "text": "An endowment is money the school invests and draws on each year. Reported to families in February 2026.",
+      "of": "e66133c6",
+      "at": [
+        "trinity-episcopal:finances.cells[0].text"
+      ],
+      "t": "Un fonds de dotation est de l’argent que l’école investit et dans lequel elle puise chaque année. Montant communiqué aux familles en février 2026."
+    },
+    {
+      "text": "What the school owns minus what it owes, on June 30, 2025, from its federal tax filing (Form 990).",
+      "of": "5b7ecd2b",
+      "at": [
+        "trinity-episcopal:finances.cells[1].text"
+      ],
+      "t": "Ce que l’école possède moins ce qu’elle doit, au 30 juin 2025, d’après sa déclaration fiscale fédérale (Form 990)."
+    },
+    {
+      "text": "Operating budget, 2026–27",
+      "of": "b75c0d7b",
+      "at": [
+        "trinity-episcopal:finances.cells[2].title"
+      ],
+      "t": "Budget de fonctionnement, 2026–27"
+    },
+    {
+      "text": "$11.09 million",
+      "of": "220331ea",
+      "at": [
+        "trinity-episcopal:finances.cells[2].value"
+      ],
+      "t": "$11.09 millions"
+    },
+    {
+      "text": "From the school’s profile.",
+      "of": "7b39b2db",
+      "at": [
+        "trinity-episcopal:finances.cells[2].text"
+      ],
+      "t": "D’après le profil de l’école."
+    },
+    {
+      "text": "Tuition’s share of cost",
+      "of": "0564a85a",
+      "at": [
+        "trinity-episcopal:finances.cells[3].title"
+      ],
+      "t": "Part des coûts couverte par les frais de scolarité"
+    },
+    {
+      "text": "The school says tuition covers only 70% of the cost of a Trinity education.",
+      "of": "e64dd8d8",
+      "at": [
+        "trinity-episcopal:finances.cells[3].text"
+      ],
+      "t": "L’école indique que les frais de scolarité ne couvrent que 70% du coût d’une scolarité à Trinity."
+    },
+    {
+      "text": "Trinity Fund, 2025–26",
+      "of": "72e390bd",
+      "at": [
+        "trinity-episcopal:finances.cells[4].title"
+      ],
+      "t": "Trinity Fund (fonds annuel), 2025–26"
+    },
+    {
+      "text": "Raised by the school’s yearly fund, which bridges the gap between tuition and costs.",
+      "of": "2983bb29",
+      "at": [
+        "trinity-episcopal:finances.cells[4].text"
+      ],
+      "t": "Collectés par le fonds annuel de l’école, qui comble l’écart entre les frais de scolarité et les coûts."
+    },
+    {
+      "text": "Share of the operating budget",
+      "of": "45ba91ba",
+      "at": [
+        "trinity-episcopal:finances.cells[5].title"
+      ],
+      "t": "Part du budget de fonctionnement"
+    },
+    {
+      "text": "The part of the 2025–26 budget the Trinity Fund covered.",
+      "of": "42fdfa8f",
+      "at": [
+        "trinity-episcopal:finances.cells[5].text"
+      ],
+      "t": "La part du budget 2025–26 couverte par le Trinity Fund."
+    },
+    {
+      "text": "Family participation",
+      "of": "38e8b210",
+      "at": [
+        "trinity-episcopal:finances.cells[6].title"
+      ],
+      "t": "Participation des familles"
+    },
+    {
+      "text": "Families who gave to the Trinity Fund in 2025–26.",
+      "of": "318d0661",
+      "at": [
+        "trinity-episcopal:finances.cells[6].text"
+      ],
+      "t": "Familles qui ont donné au Trinity Fund en 2025–26."
+    },
+    {
+      "text": "Donors",
+      "of": "25722600",
+      "at": [
+        "trinity-episcopal:finances.cells[7].title"
+      ],
+      "t": "Donateurs"
+    },
+    {
+      "text": "Donors to the Trinity Fund in 2025–26, from the Impact Report.",
+      "of": "6d5e2aa2",
+      "at": [
+        "trinity-episcopal:finances.cells[7].text"
+      ],
+      "t": "Donateurs du Trinity Fund en 2025–26, d’après l’Impact Report."
+    },
+    {
+      "text": "True North",
+      "of": "3c408c3e",
+      "at": [
+        "trinity-episcopal:finances.cells[8].title"
+      ],
+      "t": "True North"
+    },
+    {
+      "text": "Pledged to the school’s fourth capital campaign, completed in May 2026. The school’s page rounds it to $5.1 million.",
+      "of": "3b320138",
+      "at": [
+        "trinity-episcopal:finances.cells[8].text"
+      ],
+      "t": "Promesses de dons pour la quatrième campagne d’investissement de l’école, achevée en mai 2026. La page de l’école arrondit ce montant à $5.1 millions."
+    },
+    {
+      "text": "True North family participation",
+      "of": "e2065287",
+      "at": [
+        "trinity-episcopal:finances.cells[9].title"
+      ],
+      "t": "Participation des familles à True North"
+    },
+    {
+      "text": "Families who gave or pledged to the campaign.",
+      "of": "c3a6be66",
+      "at": [
+        "trinity-episcopal:finances.cells[9].text"
+      ],
+      "t": "Familles qui ont donné ou promis un don à la campagne."
+    },
+    {
+      "text": "True North donors",
+      "of": "3b5e56f3",
+      "at": [
+        "trinity-episcopal:finances.cells[10].title"
+      ],
+      "t": "Donateurs de True North"
+    },
+    {
+      "text": "From the Impact Report.",
+      "of": "e6110df0",
+      "at": [
+        "trinity-episcopal:finances.cells[10].text"
+      ],
+      "t": "D’après l’Impact Report."
+    },
+    {
+      "text": "Named endowed funds.",
+      "of": "8022f16a",
+      "at": [
+        "trinity-episcopal:finances.note.strong"
+      ],
+      "t": "Fonds de dotation nominatifs."
+    },
+    {
+      "text": "The school’s Ways to Give page names four funds. Two are The Trinity Endowment and the Faculty and Staff Compensation and Benefits Endowment. The other two are the Mayor Vi Lyles Endowed Scholarship and the Tom Franz Outstanding Teaching and Service Endowment.",
+      "of": "176d0c20",
+      "at": [
+        "trinity-episcopal:finances.note.text"
+      ],
+      "t": "La page Ways to Give de l’école cite quatre fonds. Deux sont The Trinity Endowment et le Faculty and Staff Compensation and Benefits Endowment. Les deux autres sont le Mayor Vi Lyles Endowed Scholarship et le Tom Franz Outstanding Teaching and Service Endowment."
+    },
+    {
+      "text": "Trinity opened in 2000 in Charlotte’s First Ward, after founding families sought the site in 1997. Its first eighth-grade class graduated in 2004.",
+      "of": "98c240e1",
+      "at": [
+        "trinity-episcopal:history.headline"
+      ],
+      "t": "Trinity a ouvert en 2000 dans le quartier de First Ward, à Charlotte, après que des familles fondatrices ont cherché le terrain en 1997. Sa première promotion de huitième année a obtenu son diplôme en 2004."
+    },
+    {
+      "text": "Founding families seek a site",
+      "of": "81d63f25",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[0].title"
+      ],
+      "t": "Des familles fondatrices cherchent un terrain"
+    },
+    {
+      "text": "Families hoping to open an Episcopal school ask the city to sell them the land at 9th and McDowell Streets. Ted Rast is the founding chair of the Board of Trustees.",
+      "of": "c1c834ed",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[0].text"
+      ],
+      "t": "Des familles qui souhaitent ouvrir une école épiscopale demandent à la ville de leur vendre le terrain situé à l’angle de 9th Street et de McDowell Street. Ted Rast assure la présidence fondatrice du conseil d’administration."
+    },
+    {
+      "text": "Trinity Episcopal School opens",
+      "of": "e6df4f79",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[1].title"
+      ],
+      "t": "Ouverture de Trinity Episcopal School"
+    },
+    {
+      "text": "Its founding head of school is Father “Smokey” Oats.",
+      "of": "d1bd39b4",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[1].text"
+      ],
+      "t": "Son premier chef d’établissement est le père « Smokey » Oats."
+    },
+    {
+      "text": "Learning cottages and a banner of hope",
+      "of": "4e205d44",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[2].title"
+      ],
+      "t": "Des cottages d’apprentissage et une bannière d’espoir"
+    },
+    {
+      "text": "In its second year, the school still works out of “learning cottages.” After 9/11, students and families paint banners for St. Paul’s Chapel near Ground Zero, where one still hangs.",
+      "of": "e71edca2",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[2].text"
+      ],
+      "t": "Pendant sa deuxième année, l’école fonctionne encore dans des « cottages d’apprentissage ». Après les attentats du 11 septembre (9/11), élèves et familles peignent des bannières pour St. Paul’s Chapel, près de Ground Zero, où l’une d’elles est toujours accrochée."
+    },
+    {
+      "text": "The Honor Code",
+      "of": "1ceee0f1",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[3].title"
+      ],
+      "t": "L’Honor Code (code d’honneur)"
+    },
+    {
+      "text": "Written by Middle School students and adopted that year.",
+      "of": "76cfc480",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[3].text"
+      ],
+      "t": "Rédigée par des élèves du Middle School et adoptée cette année-là."
+    },
+    {
+      "text": "The first eighth-grade class graduates",
+      "of": "081ae84b",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[4].title"
+      ],
+      "t": "La première promotion de huitième année obtient son diplôme"
+    },
+    {
+      "text": "In June 2004, from the school’s profile.",
+      "of": "1da5084e",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[4].text"
+      ],
+      "t": "En juin 2004, d’après le profil de l’école."
+    },
+    {
+      "text": "True North goes public",
+      "of": "4d3e20f5",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[5].title"
+      ],
+      "t": "True North est annoncée publiquement"
+    },
+    {
+      "text": "In September, on the 25th anniversary of the school’s ribbon-cutting.",
+      "of": "ab83658d",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[5].text"
+      ],
+      "t": "En septembre, pour le 25e anniversaire de l’inauguration de l’école."
+    },
+    {
+      "text": "The first Giving Day",
+      "of": "b3a58542",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[6].title"
+      ],
+      "t": "Le premier Giving Day (journée de dons)"
+    },
+    {
+      "text": "On May 1, it carries True North past its $5 million goal.",
+      "of": "bfa6955d",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[6].text"
+      ],
+      "t": "Le 1er mai, il permet à True North de dépasser son objectif de $5 millions."
+    },
+    {
       "text": "PreK through grade 8",
       "of": "fcb42021",
       "at": [
@@ -9297,14 +10047,6 @@
         "charlotte-prep:governance.groups[0].entries[0].text"
       ],
       "t": "Un organisme d’accréditation pour les écoles, cité sur la page Fast Facts."
-    },
-    {
-      "text": "Southern Association of Independent Schools (SAIS)",
-      "of": "4d7937f7",
-      "at": [
-        "charlotte-prep:governance.groups[0].entries[1].title"
-      ],
-      "t": "Southern Association of Independent Schools (SAIS)"
     },
     {
       "text": "Listed on the Fast Facts page and the Early School page.",

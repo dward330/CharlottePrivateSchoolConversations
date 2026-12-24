@@ -19,6 +19,7 @@
         "carmel-christian:stats[0].label",
         "hickory-grove-christian:stats[0].label",
         "gaston-day:stats[0].label",
+        "trinity-episcopal:stats[0].label",
         "charlotte-prep:stats[0].label"
       ],
       "t": "دانش‌آموز ثبت‌نام‌شده"
@@ -79,6 +80,7 @@
         "charlotte-latin:stats[3].label",
         "charlotte-catholic:stats[2].label",
         "cannon:stats[2].label",
+        "trinity-episcopal:stats[2].label",
         "charlotte-prep:stats[2].label"
       ],
       "t": "دانش‌آموختگان"
@@ -114,6 +116,7 @@
         "carmel-christian:size.cells[0].title",
         "hickory-grove-christian:size.cells[0].title",
         "gaston-day:size.cells[0].title",
+        "trinity-episcopal:size.cells[0].title",
         "charlotte-prep:size.cells[0].title"
       ],
       "t": "دانش‌آموزان ثبت‌نام‌شده"
@@ -251,6 +254,7 @@
         "carmel-christian:size.cells[5].title",
         "hickory-grove-christian:size.cells[8].title",
         "gaston-day:size.cells[5].title",
+        "trinity-episcopal:size.cells[2].title",
         "charlotte-prep:size.cells[2].title"
       ],
       "t": "پایه‌های تحصیلی"
@@ -286,6 +290,7 @@
         "carmel-christian:size.cells[11].title",
         "hickory-grove-christian:size.cells[10].title",
         "gaston-day:size.cells[7].title",
+        "trinity-episcopal:size.cells[7].title",
         "charlotte-prep:size.cells[7].title"
       ],
       "t": "پردیس"
@@ -356,6 +361,7 @@
         "carmel-christian:size.cells[8].title",
         "hickory-grove-christian:size.cells[16].title",
         "gaston-day:size.cells[9].title",
+        "trinity-episcopal:size.cells[9].title",
         "charlotte-prep:size.cells[8].title"
       ],
       "t": "نرخ ثبت‌نام دوباره"
@@ -378,6 +384,7 @@
         "cannon:size.cells[11].title",
         "covenant-day:size.cells[14].title",
         "gaston-day:size.cells[10].title",
+        "trinity-episcopal:size.cells[10].title",
         "charlotte-prep:size.cells[9].title"
       ],
       "t": "دانش‌آموختگان"
@@ -549,6 +556,7 @@
         "carmel-christian:faculty.cells[3].title",
         "hickory-grove-christian:faculty.cells[3].title",
         "gaston-day:faculty.cells[2].title",
+        "trinity-episcopal:faculty.cells[5].title",
         "charlotte-prep:faculty.cells[2].title"
       ],
       "t": "مدت ماندن معلمان"
@@ -746,6 +754,7 @@
         "carmel-christian:governance.groups[0].entries[9].title",
         "hickory-grove-christian:governance.groups[0].entries[10].title",
         "gaston-day:governance.groups[0].entries[7].title",
+        "trinity-episcopal:governance.groups[0].entries[6].title",
         "charlotte-prep:governance.groups[0].entries[7].title"
       ],
       "t": "مأموریت مدرسه"
@@ -795,6 +804,7 @@
         "davidson-day:finances.cells[0].title",
         "carmel-christian:finances.cells[8].title",
         "gaston-day:finances.cells[0].title",
+        "trinity-episcopal:finances.cells[0].title",
         "charlotte-prep:finances.cells[0].title"
       ],
       "t": "موقوفه"
@@ -1183,7 +1193,8 @@
         "davidson-day:stats[2].label",
         "carmel-christian:stats[2].label",
         "hickory-grove-christian:stats[1].label",
-        "gaston-day:stats[2].label"
+        "gaston-day:stats[2].label",
+        "trinity-episcopal:stats[3].label"
       ],
       "t": "سال تأسیس"
     },
@@ -1267,6 +1278,7 @@
         "davidson-day:size.cells[4].title",
         "carmel-christian:size.cells[4].title",
         "gaston-day:size.cells[4].title",
+        "trinity-episcopal:size.cells[5].title",
         "charlotte-prep:size.cells[4].title"
       ],
       "t": "میانگین اندازهٔ کلاس"
@@ -2274,6 +2286,7 @@
         "carmel-christian:faculty.cells[2].title",
         "hickory-grove-christian:faculty.cells[2].title",
         "gaston-day:faculty.cells[1].title",
+        "trinity-episcopal:faculty.cells[3].title",
         "charlotte-prep:faculty.cells[0].title"
       ],
       "t": "مدرک تحصیلات تکمیلی"
@@ -2360,6 +2373,7 @@
         "davidson-day:governance.groups[0].entries[2].title",
         "carmel-christian:governance.groups[0].entries[2].title",
         "gaston-day:governance.groups[0].entries[1].title",
+        "trinity-episcopal:governance.groups[0].entries[1].title",
         "charlotte-prep:governance.groups[0].entries[2].title"
       ],
       "t": "انجمن‌ها"
@@ -2430,6 +2444,7 @@
         "cannon:governance.groups[0].entries[6].title",
         "davidson-day:governance.groups[0].entries[7].title",
         "gaston-day:governance.groups[0].entries[6].title",
+        "trinity-episcopal:governance.groups[0].entries[5].title",
         "charlotte-prep:governance.groups[0].entries[6].title"
       ],
       "t": "هیئت امنا"
@@ -2483,6 +2498,7 @@
         "cannon:finances.cells[1].title",
         "davidson-day:finances.cells[1].title",
         "gaston-day:finances.cells[1].title",
+        "trinity-episcopal:finances.cells[1].title",
         "charlotte-prep:finances.cells[1].title"
       ],
       "t": "دارایی خالص"
@@ -3184,6 +3200,7 @@
         "carmel-christian:faculty.cells[3].text",
         "hickory-grove-christian:faculty.cells[3].text",
         "gaston-day:faculty.cells[2].text",
+        "trinity-episcopal:faculty.cells[5].text",
         "charlotte-prep:faculty.cells[2].text"
       ],
       "t": "مدرسه میانگین مدت خدمت یا سال‌های تجربهٔ معلمان را ارائه نمی‌کند."
@@ -7547,7 +7564,8 @@
       "of": "f7078d5f",
       "at": [
         "carmel-christian:faculty.cells[0].title",
-        "hickory-grove-christian:faculty.cells[1].title"
+        "hickory-grove-christian:faculty.cells[1].title",
+        "trinity-episcopal:faculty.cells[0].title"
       ],
       "t": "هیئت آموزشی"
     },
@@ -8612,6 +8630,7 @@
       "of": "048ed104",
       "at": [
         "gaston-day:size.cells[1].title",
+        "trinity-episcopal:size.cells[1].title",
         "charlotte-prep:size.cells[1].title"
       ],
       "t": "دانش‌آموزان هر بخش"
@@ -9131,6 +9150,737 @@
       "t": "چهار کلاس درس گسترش می‌یابد."
     },
     {
+      "text": "kindergarten through grade 8, 2026–27",
+      "of": "c83b128d",
+      "at": [
+        "trinity-episcopal:stats[0].note"
+      ],
+      "t": "از کودکستان تا پایهٔ 8، 2026–27"
+    },
+    {
+      "text": "Middle School students per teacher",
+      "of": "fce33b81",
+      "at": [
+        "trinity-episcopal:stats[1].label",
+        "trinity-episcopal:size.cells[4].title"
+      ],
+      "t": "دانش‌آموز Middle School به ازای هر معلم"
+    },
+    {
+      "text": "Lower School: 22:2 and 24:2",
+      "of": "d2b56345",
+      "at": [
+        "trinity-episcopal:stats[1].note"
+      ],
+      "t": "Lower School: 22:2 و 24:2"
+    },
+    {
+      "text": "graduates since the first class in 2004",
+      "of": "888302d9",
+      "at": [
+        "trinity-episcopal:stats[2].note"
+      ],
+      "t": "فارغ‌التحصیل از نخستین دوره در 2004"
+    },
+    {
+      "text": "in First Ward, uptown Charlotte",
+      "of": "e9e80e7b",
+      "at": [
+        "trinity-episcopal:stats[3].note"
+      ],
+      "t": "در First Ward، مرکز شهر Charlotte"
+    },
+    {
+      "text": "Trinity enrolls 419 students in kindergarten through grade 8, on one campus in uptown Charlotte. Its Middle School has 20 students per teacher.",
+      "of": "bd6fd8ae",
+      "at": [
+        "trinity-episcopal:size.headline"
+      ],
+      "t": "Trinity شمار 419 دانش‌آموز، از کودکستان تا پایهٔ 8، در یک پردیس در مرکز شهر Charlotte دارد. Middle School آن به ازای هر معلم 20 دانش‌آموز دارد."
+    },
+    {
+      "text": "Kindergarten through grade 8 in 2026–27, from the school’s At a Glance page and profile.",
+      "of": "5437d752",
+      "at": [
+        "trinity-episcopal:size.cells[0].text"
+      ],
+      "t": "از کودکستان تا پایهٔ 8 در 2026–27، از صفحهٔ At a Glance و نمایهٔ مدرسه."
+    },
+    {
+      "text": "The school does not publish enrollment for the Lower and Middle Schools.",
+      "of": "c04b798b",
+      "at": [
+        "trinity-episcopal:size.cells[1].text"
+      ],
+      "t": "مدرسه شمار دانش‌آموزان Lower School و Middle School را منتشر نمی‌کند."
+    },
+    {
+      "text": "The Lower School runs from kindergarten through grade 5, and the Middle School grades 6–8.",
+      "of": "e90b5752",
+      "at": [
+        "trinity-episcopal:size.cells[2].text"
+      ],
+      "t": "Lower School از کودکستان تا پایهٔ 5 است، و Middle School پایه‌های 6–8."
+    },
+    {
+      "text": "Lower School students per teacher",
+      "of": "3af01adb",
+      "at": [
+        "trinity-episcopal:size.cells[3].title"
+      ],
+      "t": "دانش‌آموز Lower School به ازای هر معلم"
+    },
+    {
+      "text": "22:2 and 24:2",
+      "of": "999747b2",
+      "at": [
+        "trinity-episcopal:size.cells[3].value"
+      ],
+      "t": "22:2 و 24:2"
+    },
+    {
+      "text": "For kindergarten through grade 2, and grades 3–5, from the At a Glance page.",
+      "of": "aea83c28",
+      "at": [
+        "trinity-episcopal:size.cells[3].text"
+      ],
+      "t": "برای کودکستان تا پایهٔ 2، و پایه‌های 3–5، از صفحهٔ At a Glance."
+    },
+    {
+      "text": "Grades 6–8, from the At a Glance page. It is not the same as class size.",
+      "of": "cf1cdaec",
+      "at": [
+        "trinity-episcopal:size.cells[4].text"
+      ],
+      "t": "پایه‌های 6–8، از صفحهٔ At a Glance. این رقم با اندازهٔ کلاس یکی نیست."
+    },
+    {
+      "text": "The school does not give a class size.",
+      "of": "690fb85b",
+      "at": [
+        "trinity-episcopal:size.cells[5].text"
+      ],
+      "t": "مدرسه اندازهٔ کلاس را اعلام نمی‌کند."
+    },
+    {
+      "text": "ZIP codes represented",
+      "of": "027caa1f",
+      "at": [
+        "trinity-episcopal:size.cells[6].title"
+      ],
+      "t": "کدپستی‌های حاضر در مدرسه"
+    },
+    {
+      "text": "Where families live, from the At a Glance page.",
+      "of": "c073681c",
+      "at": [
+        "trinity-episcopal:size.cells[6].text"
+      ],
+      "t": "محل زندگی خانواده‌ها، از صفحهٔ At a Glance."
+    },
+    {
+      "text": "One campus at 750 E. 9th Street, in First Ward. The school does not give its size.",
+      "of": "8d7e537a",
+      "at": [
+        "trinity-episcopal:size.cells[7].text"
+      ],
+      "t": "یک پردیس به نشانی 750 E. 9th Street، در First Ward. مدرسه وسعت آن را اعلام نمی‌کند."
+    },
+    {
+      "text": "Walks to ImaginOn",
+      "of": "62cb72d2",
+      "at": [
+        "trinity-episcopal:size.cells[8].title"
+      ],
+      "t": "پیاده‌روی تا ImaginOn"
+    },
+    {
+      "text": "Steps walked to and from the ImaginOn library each year, from the At a Glance page.",
+      "of": "2b5a7356",
+      "at": [
+        "trinity-episcopal:size.cells[8].text"
+      ],
+      "t": "گام‌هایی که هر سال در رفت و برگشت پیاده به کتابخانهٔ ImaginOn برداشته می‌شود، از صفحهٔ At a Glance."
+    },
+    {
+      "text": "The school said in February 2026 that the share of students leaving “has been cut nearly in half over the past 3 years,” but gives no rate.",
+      "of": "617e35c2",
+      "at": [
+        "trinity-episcopal:size.cells[9].text"
+      ],
+      "t": "مدرسه در فوریهٔ 2026 گفت که سهم دانش‌آموزانی که مدرسه را ترک می‌کنند «در 3 سال گذشته تقریباً به نصف رسیده است»، اما نرخی ارائه نمی‌کند."
+    },
+    {
+      "text": "Graduates of the Classes of 2004–2026, from the school’s profile.",
+      "of": "c1c6e2d1",
+      "at": [
+        "trinity-episcopal:size.cells[10].text"
+      ],
+      "t": "فارغ‌التحصیلان دوره‌های 2004–2026، از نمایهٔ مدرسه."
+    },
+    {
+      "text": "Class of 2026 “lifers”",
+      "of": "5289ae02",
+      "at": [
+        "trinity-episcopal:size.cells[11].title"
+      ],
+      "t": "«ماندگاران» دورهٔ 2026"
+    },
+    {
+      "text": "Graduates the school calls “lifers”, from its Fall 2026 magazine.",
+      "of": "5e4128ca",
+      "at": [
+        "trinity-episcopal:size.cells[11].text"
+      ],
+      "t": "فارغ‌التحصیلانی که مدرسه آنان را «ماندگاران» می‌نامد (کسانی که همهٔ سال‌های تحصیل را در Trinity گذرانده‌اند)، از مجلهٔ پاییز 2026 مدرسه."
+    },
+    {
+      "text": "Race, as the school reports it.",
+      "of": "657b1197",
+      "at": [
+        "trinity-episcopal:size.note.strong"
+      ],
+      "t": "نژاد، به همان صورتی که مدرسه گزارش می‌کند."
+    },
+    {
+      "text": "White 65%, Black or African American 18%, Two or More Races 8%, Latino or Hispanic 6%, Asian 1%, not reported 2%. From the 2026–27 profile.",
+      "of": "2b536414",
+      "at": [
+        "trinity-episcopal:size.note.text"
+      ],
+      "t": "سفیدپوست 65%، سیاه‌پوست یا آفریقایی-آمریکایی 18%، دو نژاد یا بیشتر 8%، لاتین‌تبار یا اسپانیایی‌تبار 6%، آسیایی 1%، گزارش‌نشده 2%. از نمایهٔ 2026–27."
+    },
+    {
+      "text": "Trinity has 59 faculty, 28 administrative staff and 7 Extended Day and support staff. It does not say how many hold advanced degrees.",
+      "of": "0fd72592",
+      "at": [
+        "trinity-episcopal:faculty.headline"
+      ],
+      "t": "Trinity شمار 59 عضو هیئت آموزشی، 28 کارمند اداری و 7 کارمند Extended Day (برنامهٔ روز تمدیدشده) و پشتیبانی دارد. مدرسه نمی‌گوید چند نفر مدرک تحصیلات تکمیلی دارند."
+    },
+    {
+      "text": "Teachers in 2026–27, from the school’s profile.",
+      "of": "9f810e57",
+      "at": [
+        "trinity-episcopal:faculty.cells[0].text"
+      ],
+      "t": "معلمان در 2026–27، از نمایهٔ مدرسه."
+    },
+    {
+      "text": "Administrative staff",
+      "of": "99d24e09",
+      "at": [
+        "trinity-episcopal:faculty.cells[1].title"
+      ],
+      "t": "کارکنان اداری"
+    },
+    {
+      "text": "From the same profile.",
+      "of": "0f850069",
+      "at": [
+        "trinity-episcopal:faculty.cells[1].text",
+        "trinity-episcopal:faculty.cells[2].text"
+      ],
+      "t": "از همان نمایه."
+    },
+    {
+      "text": "Extended Day & support staff",
+      "of": "988c53a9",
+      "at": [
+        "trinity-episcopal:faculty.cells[2].title"
+      ],
+      "t": "کارکنان Extended Day و پشتیبانی"
+    },
+    {
+      "text": "The school does not say how many teachers hold an advanced degree.",
+      "of": "7667930d",
+      "at": [
+        "trinity-episcopal:faculty.cells[3].text"
+      ],
+      "t": "مدرسه نمی‌گوید چند معلم مدرک تحصیلات تکمیلی دارند."
+    },
+    {
+      "text": "Staff pursuing advanced degrees",
+      "of": "8604dd59",
+      "at": [
+        "trinity-episcopal:faculty.cells[4].title"
+      ],
+      "t": "کارکنانی که در حال گرفتن مدرک تحصیلات تکمیلی هستند"
+    },
+    {
+      "text": "Supported by the Trinity Fund in 2025–26, from the school’s Impact Report.",
+      "of": "47f86aed",
+      "at": [
+        "trinity-episcopal:faculty.cells[4].text"
+      ],
+      "t": "با حمایت Trinity Fund در 2025–26، از Impact Report (گزارش تأثیر) مدرسه."
+    },
+    {
+      "text": "Professional development",
+      "of": "e821b24f",
+      "at": [
+        "trinity-episcopal:faculty.cells[6].title"
+      ],
+      "t": "توسعهٔ حرفه‌ای"
+    },
+    {
+      "text": "More than 2,300",
+      "of": "03f07254",
+      "at": [
+        "trinity-episcopal:faculty.cells[6].value"
+      ],
+      "t": "بیش از 2,300"
+    },
+    {
+      "text": "Hours for faculty and staff in 2025–26, paid for by the Trinity Fund.",
+      "of": "6cf62ce0",
+      "at": [
+        "trinity-episcopal:faculty.cells[6].text"
+      ],
+      "t": "ساعت برای هیئت آموزشی و کارکنان در 2025–26، با هزینهٔ Trinity Fund."
+    },
+    {
+      "text": "Staculty.",
+      "of": "997ef98a",
+      "at": [
+        "trinity-episcopal:faculty.note.strong"
+      ],
+      "t": "Staculty."
+    },
+    {
+      "text": "The school’s own word for its faculty and staff together.",
+      "of": "78a46d5e",
+      "at": [
+        "trinity-episcopal:faculty.note.text"
+      ],
+      "t": "واژه‌ای که خود مدرسه برای هیئت آموزشی و کارکنان با هم به کار می‌برد (staculty، ترکیبی از staff به معنای کارکنان و faculty به معنای هیئت آموزشی)."
+    },
+    {
+      "text": "SAIS accredits Trinity. Imana Sherrill is Head of School, and Sommers Errington chairs the Board of Trustees.",
+      "of": "a521c73a",
+      "at": [
+        "trinity-episcopal:governance.headline"
+      ],
+      "t": "SAIS مدرسهٔ Trinity را اعتباربخشی می‌کند. Imana Sherrill رئیس مدرسه است، و Sommers Errington رئیس هیئت امناست."
+    },
+    {
+      "text": "Southern Association of Independent Schools (SAIS)",
+      "of": "4d7937f7",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[0].title",
+        "charlotte-prep:governance.groups[0].entries[1].title"
+      ],
+      "t": "Southern Association of Independent Schools (SAIS)"
+    },
+    {
+      "text": "Named as the school’s accreditor in its profile and its magazine.",
+      "of": "7a2b7c04",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[0].text"
+      ],
+      "t": "در نمایه و مجلهٔ مدرسه به‌عنوان نهاد اعتباربخش آن نام برده شده است."
+    },
+    {
+      "text": "NAIS, NCAIS and the National Association of Episcopal Schools.",
+      "of": "493d6a53",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[1].text"
+      ],
+      "t": "NAIS، NCAIS و National Association of Episcopal Schools."
+    },
+    {
+      "text": "Imana Sherrill, Head of School",
+      "of": "3bf86f89",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[2].title"
+      ],
+      "t": "Imana Sherrill، رئیس مدرسه"
+    },
+    {
+      "text": "She is also the Interim Head of Lower School in 2026–27.",
+      "of": "cc4c761a",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[2].text"
+      ],
+      "t": "او در 2026–27 رئیس موقت Lower School نیز هست."
+    },
+    {
+      "text": "Tracy Onze, Head of Middle School",
+      "of": "ddf3f882",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[3].title"
+      ],
+      "t": "Tracy Onze، رئیس Middle School"
+    },
+    {
+      "text": "Senior Leadership Team",
+      "of": "a65321e9",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[4].title"
+      ],
+      "t": "تیم رهبری ارشد"
+    },
+    {
+      "text": "Adam Coleman, Chief Financial Officer · Stephanie Griffin, Assistant Head of School for Academics · Ayeola Elias, Assistant Head of School for Belonging and Community Engagement · The Rev. Lindsey Peery, Head Chaplain · Fé Patriciu, Chief Enrollment Officer · Dallas Schwerin, Director of Facilities · Monica Johnson, Chief of Staff to the Head of School.",
+      "of": "b3d38585",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[4].text"
+      ],
+      "t": "Adam Coleman، مدیر ارشد مالی · Stephanie Griffin، معاون رئیس مدرسه در امور آموزشی (Assistant Head of School for Academics) · Ayeola Elias، معاون رئیس مدرسه در امور حس تعلق و مشارکت اجتماعی (Assistant Head of School for Belonging and Community Engagement) · The Rev. Lindsey Peery، کشیش ارشد مدرسه (Head Chaplain) · Fé Patriciu، مدیر ارشد ثبت‌نام · Dallas Schwerin، مدیر تأسیسات · Monica Johnson، رئیس دفتر رئیس مدرسه."
+    },
+    {
+      "text": "Sommers Errington is Chair, Eugene Brown Past Chair, John Laughlin Treasurer and Sharai Lavoie Secretary. David Keesler and Angus Mcbryde are Senior Trustees.",
+      "of": "4bd38b36",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[5].text"
+      ],
+      "t": "Sommers Errington رئیس هیئت امناست، Eugene Brown رئیس پیشین، John Laughlin خزانه‌دار و Sharai Lavoie دبیر آن. David Keesler و Angus Mcbryde اعضای ارشد هیئت امنا (Senior Trustees) هستند."
+    },
+    {
+      "text": "“Trinity Episcopal School is committed to the breadth of the Episcopal tradition in both its unity and diversity. A student of Trinity Episcopal School is challenged to academic excellence while honored as an individual with unique potential. As faculty and families influence young lives, students themselves are affirmed as ambassadors of grace, and as citizens who live and teach an ethic of service and respect for others. A student of Trinity Episcopal School is trained in the example of Christ and toward stewardship of a healthy body, lively soul, and discerning mind.”",
+      "of": "929394f0",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[6].text"
+      ],
+      "t": "«مدرسهٔ Trinity Episcopal School به گسترهٔ کامل سنت اسقفی، هم در یگانگی و هم در گوناگونی آن، متعهد است. دانش‌آموز Trinity Episcopal School به تلاش برای برتری تحصیلی فراخوانده می‌شود و در همان حال به‌عنوان فردی با توانایی‌های یگانه ارج نهاده می‌شود. همچنان‌که معلمان و خانواده‌ها بر زندگی‌های جوان اثر می‌گذارند، خود دانش‌آموزان به‌عنوان سفیران فیض، و به‌عنوان شهروندانی که اخلاق خدمت و احترام به دیگران را زندگی می‌کنند و به دیگران می‌آموزند، تأیید می‌شوند. دانش‌آموز Trinity Episcopal School با الگوی مسیح، و برای نگهداری مسئولانه از بدنی سالم، جانی سرزنده و ذهنی بافراست، پرورش می‌یابد»."
+    },
+    {
+      "text": "Three core values",
+      "of": "4470469c",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[7].title"
+      ],
+      "t": "سه ارزش بنیادین"
+    },
+    {
+      "text": "Creating scholars, nurturing spirituality and embracing diversity.",
+      "of": "3611775c",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[7].text"
+      ],
+      "t": "پرورش دانش‌پژوهان، پروراندن معنویت و پذیرفتن تنوع."
+    },
+    {
+      "text": "Trinity’s endowment is more than $25 million. Its 2026–27 operating budget is $11.09 million, and its fourth capital campaign, True North, drew $5,097,806 in pledges.",
+      "of": "46d6bdbb",
+      "at": [
+        "trinity-episcopal:finances.headline"
+      ],
+      "t": "موقوفهٔ Trinity بیش از $25 میلیون است. بودجهٔ عملیاتی 2026–27 آن $11.09 میلیون است، و چهارمین کارزار جمع‌آوری سرمایهٔ آن، True North، $5,097,806 تعهد کمک جذب کرد."
+    },
+    {
+      "text": "More than $25 million",
+      "of": "9cea25a2",
+      "at": [
+        "trinity-episcopal:finances.cells[0].value"
+      ],
+      "t": "بیش از $25 میلیون"
+    },
+    {
+      "text": "An endowment is money the school invests and draws on each year. Reported to families in February 2026.",
+      "of": "e66133c6",
+      "at": [
+        "trinity-episcopal:finances.cells[0].text"
+      ],
+      "t": "موقوفه پولی است که مدرسه سرمایه‌گذاری می‌کند و هر سال از آن برداشت می‌کند. در فوریهٔ 2026 به خانواده‌ها اعلام شد."
+    },
+    {
+      "text": "What the school owns minus what it owes, on June 30, 2025, from its federal tax filing (Form 990).",
+      "of": "5b7ecd2b",
+      "at": [
+        "trinity-episcopal:finances.cells[1].text"
+      ],
+      "t": "آنچه مدرسه دارد منهای آنچه بدهکار است، در 30 ژوئن 2025، از اظهارنامهٔ مالیاتی فدرال آن (Form 990)."
+    },
+    {
+      "text": "Operating budget, 2026–27",
+      "of": "b75c0d7b",
+      "at": [
+        "trinity-episcopal:finances.cells[2].title"
+      ],
+      "t": "بودجهٔ عملیاتی، 2026–27"
+    },
+    {
+      "text": "$11.09 million",
+      "of": "220331ea",
+      "at": [
+        "trinity-episcopal:finances.cells[2].value"
+      ],
+      "t": "$11.09 میلیون"
+    },
+    {
+      "text": "From the school’s profile.",
+      "of": "7b39b2db",
+      "at": [
+        "trinity-episcopal:finances.cells[2].text"
+      ],
+      "t": "از نمایهٔ مدرسه."
+    },
+    {
+      "text": "Tuition’s share of cost",
+      "of": "0564a85a",
+      "at": [
+        "trinity-episcopal:finances.cells[3].title"
+      ],
+      "t": "سهم شهریه از هزینه"
+    },
+    {
+      "text": "The school says tuition covers only 70% of the cost of a Trinity education.",
+      "of": "e64dd8d8",
+      "at": [
+        "trinity-episcopal:finances.cells[3].text"
+      ],
+      "t": "مدرسه می‌گوید شهریه فقط 70% هزینهٔ تحصیل در Trinity را پوشش می‌دهد."
+    },
+    {
+      "text": "Trinity Fund, 2025–26",
+      "of": "72e390bd",
+      "at": [
+        "trinity-episcopal:finances.cells[4].title"
+      ],
+      "t": "Trinity Fund، 2025–26"
+    },
+    {
+      "text": "Raised by the school’s yearly fund, which bridges the gap between tuition and costs.",
+      "of": "2983bb29",
+      "at": [
+        "trinity-episcopal:finances.cells[4].text"
+      ],
+      "t": "جمع‌آوری‌شده از سوی صندوق سالانهٔ مدرسه، که فاصلهٔ میان شهریه و هزینه‌ها را پر می‌کند."
+    },
+    {
+      "text": "Share of the operating budget",
+      "of": "45ba91ba",
+      "at": [
+        "trinity-episcopal:finances.cells[5].title"
+      ],
+      "t": "سهم از بودجهٔ عملیاتی"
+    },
+    {
+      "text": "The part of the 2025–26 budget the Trinity Fund covered.",
+      "of": "42fdfa8f",
+      "at": [
+        "trinity-episcopal:finances.cells[5].text"
+      ],
+      "t": "بخشی از بودجهٔ 2025–26 که Trinity Fund پوشش داد."
+    },
+    {
+      "text": "Family participation",
+      "of": "38e8b210",
+      "at": [
+        "trinity-episcopal:finances.cells[6].title"
+      ],
+      "t": "مشارکت خانواده‌ها"
+    },
+    {
+      "text": "Families who gave to the Trinity Fund in 2025–26.",
+      "of": "318d0661",
+      "at": [
+        "trinity-episcopal:finances.cells[6].text"
+      ],
+      "t": "خانواده‌هایی که در 2025–26 به Trinity Fund هدیه دادند."
+    },
+    {
+      "text": "Donors",
+      "of": "25722600",
+      "at": [
+        "trinity-episcopal:finances.cells[7].title"
+      ],
+      "t": "اهداکنندگان"
+    },
+    {
+      "text": "Donors to the Trinity Fund in 2025–26, from the Impact Report.",
+      "of": "6d5e2aa2",
+      "at": [
+        "trinity-episcopal:finances.cells[7].text"
+      ],
+      "t": "اهداکنندگان به Trinity Fund در 2025–26، از Impact Report (گزارش تأثیر)."
+    },
+    {
+      "text": "True North",
+      "of": "3c408c3e",
+      "at": [
+        "trinity-episcopal:finances.cells[8].title"
+      ],
+      "t": "True North"
+    },
+    {
+      "text": "Pledged to the school’s fourth capital campaign, completed in May 2026. The school’s page rounds it to $5.1 million.",
+      "of": "3b320138",
+      "at": [
+        "trinity-episcopal:finances.cells[8].text"
+      ],
+      "t": "تعهدشده به چهارمین کارزار جمع‌آوری سرمایهٔ مدرسه، که در مه 2026 به پایان رسید. صفحهٔ مدرسه این رقم را به $5.1 میلیون گرد می‌کند."
+    },
+    {
+      "text": "True North family participation",
+      "of": "e2065287",
+      "at": [
+        "trinity-episcopal:finances.cells[9].title"
+      ],
+      "t": "مشارکت خانواده‌ها در True North"
+    },
+    {
+      "text": "Families who gave or pledged to the campaign.",
+      "of": "c3a6be66",
+      "at": [
+        "trinity-episcopal:finances.cells[9].text"
+      ],
+      "t": "خانواده‌هایی که به این کارزار هدیه دادند یا تعهد کمک سپردند."
+    },
+    {
+      "text": "True North donors",
+      "of": "3b5e56f3",
+      "at": [
+        "trinity-episcopal:finances.cells[10].title"
+      ],
+      "t": "اهداکنندگان True North"
+    },
+    {
+      "text": "From the Impact Report.",
+      "of": "e6110df0",
+      "at": [
+        "trinity-episcopal:finances.cells[10].text"
+      ],
+      "t": "از Impact Report (گزارش تأثیر)."
+    },
+    {
+      "text": "Named endowed funds.",
+      "of": "8022f16a",
+      "at": [
+        "trinity-episcopal:finances.note.strong"
+      ],
+      "t": "صندوق‌های موقوفهٔ نام‌دار."
+    },
+    {
+      "text": "The school’s Ways to Give page names four funds. Two are The Trinity Endowment and the Faculty and Staff Compensation and Benefits Endowment. The other two are the Mayor Vi Lyles Endowed Scholarship and the Tom Franz Outstanding Teaching and Service Endowment.",
+      "of": "176d0c20",
+      "at": [
+        "trinity-episcopal:finances.note.text"
+      ],
+      "t": "صفحهٔ Ways to Give مدرسه چهار صندوق را نام می‌برد. دو صندوق The Trinity Endowment و Faculty and Staff Compensation and Benefits Endowment هستند. دو صندوق دیگر Mayor Vi Lyles Endowed Scholarship و Tom Franz Outstanding Teaching and Service Endowment هستند."
+    },
+    {
+      "text": "Trinity opened in 2000 in Charlotte’s First Ward, after founding families sought the site in 1997. Its first eighth-grade class graduated in 2004.",
+      "of": "98c240e1",
+      "at": [
+        "trinity-episcopal:history.headline"
+      ],
+      "t": "Trinity در 2000 در First Ward شهر Charlotte افتتاح شد، پس از آنکه خانواده‌های بنیان‌گذار در 1997 در پی این زمین برآمدند. نخستین دورهٔ پایهٔ هشتم آن در 2004 فارغ‌التحصیل شد."
+    },
+    {
+      "text": "Founding families seek a site",
+      "of": "81d63f25",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[0].title"
+      ],
+      "t": "خانواده‌های بنیان‌گذار در پی زمین برمی‌آیند"
+    },
+    {
+      "text": "Families hoping to open an Episcopal school ask the city to sell them the land at 9th and McDowell Streets. Ted Rast is the founding chair of the Board of Trustees.",
+      "of": "c1c834ed",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[0].text"
+      ],
+      "t": "خانواده‌هایی که امید دارند یک مدرسهٔ اسقفی (Episcopal) باز کنند، از شهر می‌خواهند زمین واقع در 9th and McDowell Streets را به آنان بفروشد. Ted Rast رئیس بنیان‌گذار هیئت امناست."
+    },
+    {
+      "text": "Trinity Episcopal School opens",
+      "of": "e6df4f79",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[1].title"
+      ],
+      "t": "Trinity Episcopal School افتتاح می‌شود"
+    },
+    {
+      "text": "Its founding head of school is Father “Smokey” Oats.",
+      "of": "d1bd39b4",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[1].text"
+      ],
+      "t": "رئیس بنیان‌گذار مدرسه Father “Smokey” Oats است."
+    },
+    {
+      "text": "Learning cottages and a banner of hope",
+      "of": "4e205d44",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[2].title"
+      ],
+      "t": "کلبه‌های یادگیری و پرچمی از امید"
+    },
+    {
+      "text": "In its second year, the school still works out of “learning cottages.” After 9/11, students and families paint banners for St. Paul’s Chapel near Ground Zero, where one still hangs.",
+      "of": "e71edca2",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[2].text"
+      ],
+      "t": "مدرسه در سال دوم خود هنوز در «کلبه‌های یادگیری» کار می‌کند. پس از 9/11، دانش‌آموزان و خانواده‌ها برای St. Paul’s Chapel در نزدیکی Ground Zero پرچم‌هایی نقاشی می‌کنند، که یکی از آن‌ها هنوز آنجا آویخته است."
+    },
+    {
+      "text": "The Honor Code",
+      "of": "1ceee0f1",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[3].title"
+      ],
+      "t": "Honor Code (منشور شرافت)"
+    },
+    {
+      "text": "Written by Middle School students and adopted that year.",
+      "of": "76cfc480",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[3].text"
+      ],
+      "t": "نوشته‌شده به دست دانش‌آموزان Middle School و پذیرفته‌شده در همان سال."
+    },
+    {
+      "text": "The first eighth-grade class graduates",
+      "of": "081ae84b",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[4].title"
+      ],
+      "t": "نخستین دورهٔ پایهٔ هشتم فارغ‌التحصیل می‌شود"
+    },
+    {
+      "text": "In June 2004, from the school’s profile.",
+      "of": "1da5084e",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[4].text"
+      ],
+      "t": "در ژوئن 2004، از نمایهٔ مدرسه."
+    },
+    {
+      "text": "True North goes public",
+      "of": "4d3e20f5",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[5].title"
+      ],
+      "t": "True North علنی می‌شود"
+    },
+    {
+      "text": "In September, on the 25th anniversary of the school’s ribbon-cutting.",
+      "of": "ab83658d",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[5].text"
+      ],
+      "t": "در سپتامبر، در بیست‌وپنجمین (25مین) سالگرد افتتاح رسمی مدرسه."
+    },
+    {
+      "text": "The first Giving Day",
+      "of": "b3a58542",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[6].title"
+      ],
+      "t": "نخستین Giving Day (روز اهدا)"
+    },
+    {
+      "text": "On May 1, it carries True North past its $5 million goal.",
+      "of": "bfa6955d",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[6].text"
+      ],
+      "t": "در 1 مه، True North را از هدف $5 میلیونی‌اش فراتر می‌برد."
+    },
+    {
       "text": "PreK through grade 8",
       "of": "fcb42021",
       "at": [
@@ -9297,14 +10047,6 @@
         "charlotte-prep:governance.groups[0].entries[0].text"
       ],
       "t": "نهادی برای اعتباربخشی مدرسه‌ها، که در صفحهٔ Fast Facts فهرست شده است."
-    },
-    {
-      "text": "Southern Association of Independent Schools (SAIS)",
-      "of": "4d7937f7",
-      "at": [
-        "charlotte-prep:governance.groups[0].entries[1].title"
-      ],
-      "t": "Southern Association of Independent Schools (SAIS)"
     },
     {
       "text": "Listed on the Fast Facts page and the Early School page.",

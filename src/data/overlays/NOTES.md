@@ -4349,3 +4349,39 @@ translated NOT STATED chips, no verify text, 0 overflow; `2025–26` draws in or
 Director of Equity, Belonging, & Engagement title in every locale; "extended day" (kept English with
 a gloss in bn, hi, te, fa); "unaudited" (ht *pa odite* leans French); te "graduates" (గ్రాడ్యుయేట్లు)
 where పూర్వ విద్యార్థులు may suit a K–8 school.
+
+### Trinity Episcopal added (`addschoolglancetrinity`) — Phase 2, 2026-12-24
+
+Spliced with `i18n_splice_work.mjs`: School at a Glance 1169 kept, **90 added**, 0 dropped per
+locale. Two units share a stamp with Trinity's Faith & Spiritual Life file, the mission quote and
+the History title "The Honor Code", so each locale's shipped text was copied byte for byte. That
+keeps the mission identical across the two areas. One translator per locale wrote a stamp→translation
+map for the other 88 units in its own scratch folder. The maps were applied centrally by `of`,
+after a scan for every English figure, an empty value or a bidi mark.
+
+**Kept as published:** True North, Trinity Fund, Giving Day, ImaginOn, First Ward, St. Paul’s
+Chapel, Ground Zero, SAIS, NAIS, NCAIS, the National Association of Episcopal Schools, the four
+endowed funds' names, Form 990, every person's name and the address. `K–8` and the tile figures
+stay as written. "staculty", the school's own coined word, stays and is glossed once in the
+Faculty note. "Trinity Fund, 2025–26" keeps the fund's name in every locale; ht, te, fr and it add
+a gloss, as several locales did for Gaston Day School Fund (`i18n:leaks` flags it, a KEEP). fr, fa
+and ar quote in « », their house style.
+
+**Caught centrally before the checks:**
+- ht, te, fa and ar glossed Ground Zero with an outside fact ("where the World Trade Center
+  stood", "the site of the twin towers"). The glosses were removed, so the line states only what
+  the school states.
+- fr and it first wrote "du 9/11" / "il 9/11". Both now say "11 septembre (9/11)" / "l’11 settembre
+  (9/11)", keeping the figure. `check:digits` lists the extra `11` in es, fr and it, a deliberate
+  rewording and a KEEP.
+
+**Caught in the browser:** in fa and ar, the nickname quote in "Father “Smokey” Oats" drew on the
+wrong side. Its opening mark sat between Persian or Arabic letters and a Latin word, so it resolved
+RTL (fa showed `«Smokey «Oats`). Both now write the whole name in Latin, "Father “Smokey” Oats", so
+the marks fall between Latin words and draw in order. A data fix, with no mark added; `audit:rtlpunct`
+passes in both.
+
+**Soft spots for a native reviewer:** the race note is new wording in every locale. hi uses
+`अश्वेत` for "Black or African American", the word its "of color" cells already use. "lifers" is
+rendered or glossed differently in each locale (es "(de toda la vida)", it “studenti a vita”, ar
+«أبناء المدرسة منذ البداية»), and no live page defines the term.
