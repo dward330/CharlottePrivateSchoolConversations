@@ -1,7 +1,7 @@
 ---
 name: voicepass
 title: Speak with the school, batch 1 of 5 — Faith & Spiritual Life and Learning Support
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-24
 branch: feat/voicepass
@@ -225,3 +225,22 @@ credited to the school; (14) leftover capitals; (15) dev-only notes that said "q
 
 Pass 2, all fixed: (1) an unused source and note on Trinity's Small Groups card; (2) a stray "also";
 (3) a bookkeeping row in `rewrites.json`.
+
+### Phase 2 (2026-12-24)
+
+- **Approval:** the user approved the English as it stood, so V12612, V12614 and V12811 keep the rewrite.
+- **Work:** 383 distinct strings, 398 work-file entries per locale (196 / 144 / 58), added counts equal in
+  all nine. Each was revised from its approved predecessor by one translator per locale, applied centrally by stamp.
+- **One extra unit in bn and te:** Charlotte Catholic's `verdicts.attn.head`, so one card uses one word for
+  "executive function". No other shipped translation changed.
+- **Seven central wording fixes** after the translators finished; they and the soft spots are in
+  `src/data/overlays/NOTES.md`.
+- **Checks:** `npm run build` green (so `check:live` is back to 0); `check:fr`, `bidi`, `fa`, `hi`, `script`, and `check_figures.py` and
+  `check:sepdrift` per locale pass. `check:digits` 3 to review, all kept. `check_work_integrity.mjs` fails by
+  design when the English itself changed; a scripted comparison replaced it (same text, stamps and paths in all
+  nine, overlays equal to work files, no untouched translation moved but the two above).
+- **Browser:** every changed line found rendered in es, hi and fa on all ten school pages and in Compare, and in
+  fa and ar at 390px on three; no English left, no overflow, no script error. `audit:mobile`, `audit:rtlpunct` and
+  `audit:daterender` at their default scope: all pass, no finding.
+- **For batches 2 to 5:** the pairing, brief and self-check approach worked in one pass. Tell translators that
+  "not all" needs an unambiguous form in hi and fa.
