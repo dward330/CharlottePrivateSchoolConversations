@@ -7,7 +7,7 @@
 > materially changed gets recorded here **in the same PR that changes it** — see
 > [Maintaining this index](#maintaining) at the bottom.
 
-**24 active** · 0 retired · Last updated **2026-12-23**
+**24 active** · 0 retired · Last updated **2026-12-24**
 
 ---
 
@@ -916,10 +916,11 @@ design's cells.
 **Research how students get to one school from its own website (bus routes and stops, fares,
 shuttles and the late bus, sign-up, carpool, parking and student driving), decide whether it
 makes a healthy Transportation & Carpool section, and hand a GO to `/plan`. The area is built
-(Charlotte Country Day first, plan `transportccd`), so each run adds one school.**
+(Charlotte Country Day first, plan `transportccd`; Cannon second, plan `transportcannon`), so each
+run adds one school.**
 
-`.claude/skills/transportation-and-carpool/SKILL.md` · added 2026-12-23 · updated 2026-12-23
-(the area built; raw files moved to `_raw/`)
+`.claude/skills/transportation-and-carpool/SKILL.md` · added 2026-12-23 · updated 2026-12-24
+(what Cannon's build settled: places without times, the printed route count)
 
 Picked from `/research-area-ideas` (2026-12-14, idea #3, 7 of 13 schools), named by the user
 the same day, and designed first: the design project page *Transportation & Carpool Section*,
@@ -948,6 +949,10 @@ drawn from Charlotte Country Day. The user approved the design and asked for thi
 > tiles, dropping a card the school has nothing for, the school's own names for zones,
 > routes, codes and cells, and more or fewer routes, entries and questions. Each is listed
 > in the report.
+
+> **📍 Places without times.** A school that names its bus areas but keeps the stop times behind a
+> login still fills the routes card: place names as pills, and a NOT STATED row for the times.
+> The user approved this layout on 2026-12-24 (Cannon first), so it needs no new proposal.
 
 > **❓ NOT STATED feeds Ask the School.** Every gap a parent would expect is a dashed NOT
 > STATED cell with a sentence on what was looked for, **and** a question in Ask the School.

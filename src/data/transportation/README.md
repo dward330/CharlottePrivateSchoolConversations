@@ -3,7 +3,8 @@
 One file per school, `<slug>.ts`, exporting a `TransportationProgram` (types and the card
 registry are in [`../transportation.ts`](../transportation.ts)). Charlotte Country Day School
 is the first (2026-12-23, plan `transportccd`), built to the design project page
-*Transportation & Carpool Section*, which the user approved the same day.
+*Transportation & Carpool Section*, which the user approved the same day. Cannon School is the
+second (2026-12-24, plan `transportcannon`) and the first with place names but no stop times.
 
 The area answers one parent question: how does a child get to this school and home again?
 It sits **directly after After School**. It is **off Compare** (`COMPARE_DEFERRED_TOPICS`)
@@ -34,7 +35,7 @@ left there would ship in `src/content/`. Folders starting with `_` are skipped.
 
 | Key | Title | Shape |
 |---|---|---|
-| `routes` | Bus Routes & Stops (full row) | groups of routes, each a list of timed stops |
+| `routes` | Bus Routes & Stops (full row) | `groups` of routes, each a list of timed stops, or `areas`, rows of places without times |
 | `cost` | What the Bus Costs | grid |
 | `late` | Shuttle & Late Bus | entries |
 | `signup` | Signing Up | entries |
@@ -47,7 +48,7 @@ be gaps.
 
 ## What is data, and what needs approval
 
-Every route, group, cell, entry and question is a list, so a school may carry more or fewer.
+Every route, group, place, cell, entry and question is a list, so a school may carry more or fewer.
 Group names, route names, chips (`PASS`, `DELAYS`) and cell titles are data too, in the
 school's own terms. Only AM, PM and NOT STATED are chrome.
 
@@ -64,13 +65,21 @@ proposal page in the design project, and it waits for the user. The icons are `p
   school year.**
 - **A gap is a question.** Something the pages do not state is `status: 'notStated'`, and the
   type requires its `question`. `askQuestions()` in
-  [`../transportationAsk.ts`](../transportationAsk.ts) puts those first (cost, then carpool),
+  [`../transportationAsk.ts`](../transportationAsk.ts) puts those first (routes, cost, carpool),
   before `ask.questions`. Never type a gap's question into `ask.questions` as well.
 - **A contradiction between the school's own pages is a question**, quoting both. When neither
   page is clearly the specific one, print no figure on the card.
 - **Stops are an ordered `{ stop, time }` list.** The component draws the arrow, `→` or `←`.
   Never type an arrow. `stop` is a proper noun and is never translated. `time` is written
   `7:20 am`; a translator changes only the am/pm.
+- **Places without times go in `routes.areas`,** for a school that says where its buses go but not
+  when (Cannon keeps its stops behind a login). A row lists `places`, proper nouns that are never
+  translated, in the page's own order. They draw as pills with no arrow and no AM or PM chip,
+  because their order on the route is not public. Add a gap row for the missing times. Never
+  invent a time or put a place in `groups` without one.
+- **With no timed rows, the routes card prints the route count** ("14 bus routes"). The tile and
+  `compare.busService.routes` restate it, and the check holds both to the card.
+- **`compare.roundTripFare` takes a `zone` only when the school prices by zone.**
 - **A stat tile's value is also printed on a card**, char-for-char.
 - **`compare` is unrendered.** It holds the four values the Compare rows will use: bus service,
   round-trip fare, late bus and registration deadline. `no`, `none` and `rolling` are used only
@@ -81,9 +90,13 @@ proposal page in the design project, and it waits for the user. The icons are `p
 - **Research bookkeeping goes in `verify`**, which shows on the dev server only.
 - **A figure another area also prints must match it**, and is registered in
   `scripts/data_dependents.json`. For Country Day: the bus fares (Financial Aid & Tuition), and
-  the dismissal times and morning care (After School).
+  the dismissal times and morning care (After School). For Cannon: the bus fares, the arrival and
+  dismissal times, and the route and hub counts (School at a Glance).
 
 ## Checks
+
+The `tr-*` classes in `src/index.css` (`tr-stops`, `tr-stop`, `tr-leg`, `tr-arrow`,
+`tr-stops-list`, `tr-stops-more`) draw the stop pills. They are the area's only classes of its own.
 
 `npm run check:transportation` (in the build) holds the tiles and `compare` to the cards,
 checks that each route's times rise in order and match their group, that every fare names a

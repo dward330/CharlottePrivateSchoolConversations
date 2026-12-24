@@ -49,7 +49,7 @@ Carpool", never "Getting to School".
 
    | Key | Title | Shape |
    |---|---|---|
-   | `routes` | Bus Routes & Stops (wide) | Groups (Morning / Afternoon); each row a route name, an AM or PM code, and every stop with its time in order; a legend; a note on how to read the times |
+   | `routes` | Bus Routes & Stops (wide) | Groups (Morning / Afternoon); each row a route name, an AM or PM code, and every stop with its time in order; a legend; a note on how to read the times. A school with no public times shows rows of place names instead, and a NOT STATED row for the times |
    | `cost` | What the Bus Costs | One cell per fare zone with the round-trip figure and the one-way price, a cell for a second child, a billing note |
    | `late` | Shuttle & Late Bus | Time-coded entries for shuttles and the late activity bus, and who may ride it |
    | `signup` | Signing Up | Date-coded entries (opens, deadline, passes arrive) and word-coded entries (capacity, delay notices) |
@@ -60,7 +60,8 @@ Carpool", never "Getting to School".
 
 It is built from the Learning Support and School at a Glance classes (`ls-section`,
 `ls-stats`, `ls-groups` / `ls-row` / `ls-code`, `ls-grid` / `ls-cell`, `ls-entries` /
-`ls-entry`, `ls-questions`, `sg-fig`, `srcrow`). All of them already exist in
+`ls-entry`, `ls-questions`, `sg-fig`, `srcrow`), plus the area's own stop pills (`tr-stops`,
+`tr-stop`, `tr-leg`, `tr-arrow`, `tr-stops-list`). All of them already exist in
 `src/index.css`. **Reuse those components; never create parallel ones.**
 
 ## The rules the design sets
@@ -157,8 +158,8 @@ One strong proposal is better than five marginal ones.
    other states.
 3. **Pick the mode from the repo, never from memory:**
    - **Next-school mode is the normal case**: the area was built on 2026-12-23 (plan
-     `transportccd`, Charlotte Country Day first). Read its live contract in Step 1. Cannon is
-     the user's choice for the second school (2026-12-23).
+     `transportccd`, Charlotte Country Day first). Read its live contract in Step 1. Cannon
+     is the second school (plan `transportcannon`, 2026-12-24).
    - **First-school mode** (history) applied while `src/data/transportation.ts` did not exist: its
      plan built the area once (Part A) and added Charlotte Country Day (Part B).
 4. If the school already holds the area, ask whether this is a refresh. If
@@ -422,6 +423,23 @@ add no component or CSS unless an approved proposal drew a new shape.
 - **Another card may contradict what this run finds.** Country Day's After School card said no
   before-school care was published; the Lower School's carpool page publishes a free one. Grep
   the school's other data files for the opposite claim, not only for the same figure.
+
+### What the second build settled (plan `transportcannon`, 2026-12-24)
+
+- **Places without times have a layout.** A school that names its bus areas or neighborhoods but
+  publishes no stop times (Cannon keeps them behind a login) uses `areas` on the routes card: rows
+  of place names as pills, with no arrow and no AM or PM chip, then a NOT STATED row for the times.
+  The user approved it for any such school (2026-12-24), so it needs no new proposal. In Step 5,
+  score the card on places named, and say that no stop has a time.
+- **A NOT STATED row's question comes first** in Ask the School: routes, then cost, then carpool.
+- **The routes card prints the route count** when it has no timed rows, and `check:transportation`
+  holds the tile and `compare` to it. Two pages with two counts are still the user's call:
+  Cannon prints its homepage's 14 and quotes "a dozen" in Ask the School.
+- **A fare's `zone` is optional**, for a school with one price.
+- **An out-of-date page that is still live** (Cannon's car-line page, written for 2025–26) is put to
+  the user. If its rules are printed, the card's note says which year they come from.
+- **Every stop is an outlined pill** on every school's routes card. An arrow stays on the same line
+  as the stop it points to.
 
 ### The first-build list (done, kept as history)
 
