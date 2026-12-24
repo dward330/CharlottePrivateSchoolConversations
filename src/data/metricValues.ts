@@ -1612,7 +1612,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'carmel-christian': {
         kind: 'range',
-        text: 'Arts run K–12. Every K–4 student takes music and art, with electives from grade 5 up. The 2026–27 elementary guide lists music for every grade through 5.',
+        text: 'Arts run K–12. The school says every K–4 student takes music and art, with electives from grade 5 up. The 2026–27 elementary guide lists music for every grade through 5.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
@@ -1815,7 +1815,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'hickory-grove-christian': {
         kind: 'scope',
-        text: 'Three named high-school ensembles — Concert Band, Chapel Band and High School Choir. No orchestra is offered at any level.',
+        text: 'Three named high-school ensembles — Concert Band, Chapel Band and High School Choir. The school does not list an orchestra at any level.',
       },
     },
   },

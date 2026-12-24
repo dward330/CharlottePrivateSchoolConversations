@@ -276,7 +276,7 @@ export const charlotteChristian: ArtsProgram = {
       },
       {
         label: 'Get selected beyond campus',
-        text: 'students take part in: NCAIS Honor Band and Honor Chorus · state-level honors ensembles · the Winthrop and UNC Charlotte Invitationals · the Carowinds Festival · the Carnegie Hall Honors Performance Series. The Carnegie Hall series is a truly selective national placement, and it stands out most of all of these.',
+        text: 'students take part in: NCAIS Honor Band and Honor Chorus · state-level honors ensembles · the Winthrop and UNC Charlotte Invitationals · the Carowinds Festival · the Carnegie Hall Honors Performance Series. The Carnegie Hall series stands out most: it is a truly selective national placement.',
       },
       {
         label: 'Be honored for it',

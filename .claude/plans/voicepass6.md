@@ -147,7 +147,8 @@ As in `voicepass.md`, plus:
 
 ### Phase 1 (2026-12-24)
 
-- **Kept lines:** the user gave none, so all 322 rewrites went in. All 320 passages were placed.
+- **Kept lines:** the user gave none, so all 322 rewrites went in. All 320 passages were placed. The review added 12 rows
+  (X23 to X34), so the batch is 334.
 - **Own read:** every change was read old against new. Eight were reworded: V5888 (the page says "full-time" only of four
   counselors), V5366 ("is limited to sharing information"), V2837 (no *published* top-100 ranking), V7014 and V3928 (a
   sentence too long), and V5663, V5698 and V5770 ("most demanding" still held up in quotes).

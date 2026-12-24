@@ -772,7 +772,7 @@ export const providenceDay: CollegeSupportProgram = {
       { tier: 'Ivy League', count: '8 / 8', note: '— no absences, all bolded' },
       { tier: '“Ivy Plus”', count: '17 / 17', note: '— adds Stanford, MIT, Chicago, Duke, Caltech and peers' },
       { tier: 'Top-75 National Universities', count: '75 / 75' },
-      { tier: 'Top-75 Liberal Arts', count: '51 / 75', note: '— at the very top, only Harvey Mudd and Grinnell are not on the list' },
+      { tier: 'Top-75 Liberal Arts', count: '51 / 75', note: '— Harvey Mudd and Grinnell, both near the top, are not on the list' },
       { tier: 'Power Four', count: '66 / 68', note: '— the full ACC and SEC, plus 17 of 18 Big Ten and 15 of 16 Big 12' },
       { tier: 'HBCUs', count: '15 / 107', note: '— Historically Black Colleges & Universities' },
     ],
@@ -952,7 +952,7 @@ export const providenceDay: CollegeSupportProgram = {
         title: 'Lever 2 — What the school brings',
         glyph: '▲',
         items: [
-          '**The Academic Profile as an instrument** — its openness is what the school brings. It gives the full AP score spread for each of 29 subjects. Its quintile table shows the average SAT and ACT for each fifth of the class. It states the most APs a student may take in each grade. It also gives the weighting formula, with unweighted grades on the transcript. That turns the no-rank policy from a weakness into useful context.',
+          '**A detailed Academic Profile** — its openness is what the school brings. It gives the full AP score spread for each of 29 subjects. Its quintile table shows the average SAT and ACT for each fifth of the class. It states the most APs a student may take in each grade. It also gives the weighting formula, with unweighted grades on the transcript. That turns the no-rank policy from a weakness into useful context.',
           '**Integrity signaling** — the school states it follows the **NACAC Guide to Ethical Practice**. It also says it reports all student behavioral probations, suspensions and expulsions, through the time of graduation, to any college that asks. A student-run Honor Council backs this up. It has eight students, two per grade, plus two elected faculty members and a third named by the Head of School. Being this open earns the trust of college readers, and every applicant gains from it.',
           '**Repeat pipelines, numbered rather than implied** — the Class of 2025 scholar was Providence Day’s **18th Morehead-Cain**. That is a record going back decades with North Carolina’s most selective merit award. The colleges in bold, where more than one graduate from the Classes of 2023–2026 enrolled, work as a practical map of the school’s pipelines. Four of the five federal service academies appear.',
           '**Two-way relationships and memberships** — the school belongs to NAIS, NCAIS, SAIS, ERB, NACAC, SACAC, **ACCIS** and the College Board, plus Global Online Academy. It is accredited by SAIS and SACS, and the school says **68%** of Upper School teachers hold advanced degrees. The school hosted ~150 college reps and visited 50+ campuses, a real two-way flow. A deep international pipeline (Oxford, St Andrews, UCL, LSE, Trinity Dublin, Toronto) fits its Global Studies focus.',
@@ -1010,7 +1010,7 @@ export const providenceDay: CollegeSupportProgram = {
       },
     ],
     gpaTitle: 'GPA percentiles',
-    gpaHint: '— the no-rank mechanism · Class of 2027 weighted GPA at the start of senior year (179 seniors, August 2026)',
+    gpaHint: '— shared in place of class rank · Class of 2027 weighted GPA at the start of senior year (179 seniors, August 2026)',
     quintiles: [
       { label: 'First fifth', gpa: '4.507', detail: '1454 SAT · 34 ACT' },
       { label: 'Second', gpa: '4.224', detail: '1376 SAT · 30 ACT' },

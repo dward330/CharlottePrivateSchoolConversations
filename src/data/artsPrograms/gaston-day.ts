@@ -314,7 +314,7 @@ export const gastonDay: ArtsProgram = {
       },
       {
         label: 'Arts grades appear in one edition',
-        text: 'The September 2025 profile prints an ARTS grade distribution for 2024-25 (72% A+, 22% A, 5% A-). The November 2025 edition, which College Counseling now links, does not. It shows how the department grades, not how hard the courses are.',
+        text: 'The September 2025 profile prints an ARTS grade distribution for 2024-25 (72% A+, 22% A, 5% A-). The November 2025 edition, which College Counseling now links, does not. The grades show how the department marks, not how hard the courses are.',
       },
     ],
     ask: [

@@ -124,7 +124,7 @@ export const charlotteCatholic: ArtsProgram = {
     headline: 'Five Blumey finalists in each of 2024, 2025 and 2026, though none won in 2025 or 2026.',
     subhead:
       'Each year’s musical placed a finalist in each of the five individual performance categories.',
-    seasonTitle: 'The documented production season',
+    seasonTitle: 'The production season',
     season: [
       { season: '2023–24', kind: 'Musical', detail: 'Phantom of the Opera — five Blumey finalists, one in each individual performance category' },
       { season: '2024–25', kind: 'Musical', detail: 'Fiddler on the Roof — five Blumey finalists, one in each individual performance category' },

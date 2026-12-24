@@ -1,6 +1,6 @@
 # Voice batch 6: before and after
 
-322 changes. To keep an original, give its number.
+334 changes. To keep an original, give its number.
 
 ## Your call first
 
@@ -27,7 +27,7 @@ The second clears up a sentence about Davidson Day's coaches that the translator
 
 - Providence Day School, College Support: **V5135** `outcomes.buckets[3].note`
   - Before: — absent Harvey Mudd and Grinnell at the very top
-  - After: — at the very top, only Harvey Mudd and Grinnell are not on the list
+  - After: — Harvey Mudd and Grinnell, both near the top, are not on the list
 
 - Charlotte Catholic High School, Sports: **V2505** `facilities.venues[2].detail`
   - Before: home of the program with the school’s deepest published coaching staff
@@ -36,6 +36,10 @@ The second clears up a sentence about Davidson Day's coaches that the translator
 - Cannon School, The Arts: **V3928** `verdict.headline`
   - Before: An arts department that sets every arts course at an academic level — 24 courses all at honors or above, a two-year requirement, and a documented strategic mission.
   - After: This arts department sets every arts course at an academic level: all 24 are honors or above. It has a two-year requirement and a mission that students, faculty and parents helped shape.
+
+- Trinity Episcopal School, High School Placement: **X23** `destinations.headline`
+  - Before: their own dossier here
+  - After: their own school page here
 
 
 # College Support
@@ -328,6 +332,14 @@ Page: `/school/charlotte-country-day/#topic-college-support`
 - **V6018** `verdict.points[2].text`
   - Before: the profile calls it the first in North Carolina to offer it, and the history page the first private school.
   - After: the school says it was the first in North Carolina to offer it, or the first private school, as its history page puts it.
+
+- **X24** `edge.levers`
+  - Before: The School Profile as an instrument
+  - After: A detailed School Profile
+
+- **X25** `wholeClass.gpaHint`
+  - Before: the no-rank mechanism
+  - After: shared in place of class rank
 
 
 ## Charlotte Latin School
@@ -683,6 +695,14 @@ Page: `/school/providence-day/#topic-college-support`
   - Before: NACAC ethical-practice compliance plus a commitment to report all behavioral probations, suspensions and expulsions to any college that asks, backed by a student-run Honor Council.
   - After: the school says it follows NACAC’s ethical-practice guide. It also commits to report all behavioral probations, suspensions and expulsions to any college that asks. A student-run Honor Council backs this up.
 
+- **X26** `edge.levers`
+  - Before: The Academic Profile as an instrument
+  - After: A detailed Academic Profile
+
+- **X27** `wholeClass.gpaHint`
+  - Before: the no-rank mechanism
+  - After: shared in place of class rank
+
 
 # High School Placement
 
@@ -731,6 +751,10 @@ Page: `/school/cannon/#topic-sports`
 - **V2803** `facilities.careNote`
   - Before: Note the model worth asking about on a tour: Cannon outsources its athletic trainers and team doctors to Novant.
   - After: One thing to ask about on a tour: Cannon’s athletic trainers and team doctors come from Novant, not from its own staff.
+
+- **X31** `pipeline.funnel hint`
+  - Before: (all divisions, documented)
+  - After: (all divisions, 2024–26)
 
 
 ## Carmel Christian School
@@ -871,6 +895,10 @@ Page: `/school/covenant-day/#topic-sports`
   - Before: the school publishes no coaching directory with tenure dates. The dates on record come from two head-coach announcements
   - After: the school does not publish how long each coach has been there. The dates here come from two head-coach announcements
 
+- **X29** `pipeline.funnel hint`
+  - Before: (all divisions, documented)
+  - After: (all divisions, 2024–26)
+
 
 ## Davidson Day School
 
@@ -911,6 +939,10 @@ Page: `/school/davidson-day/#topic-sports`
 - **V3004a** `coaching.featured[1].detail`
   - Before: The longest verified head-coaching tenure at the school, and the clearest example of what continuity brings.
   - After: The longest known head-coaching run at the school, and the clearest example of what continuity brings.
+
+- **X30** `pipeline.funnel hint`
+  - Before: (all divisions, documented)
+  - After: (all divisions, 2024–26)
 
 
 ## Gaston Day School
@@ -1042,7 +1074,11 @@ Page: `/school/cannon/#topic-the-arts`
 
 - **V3934** `verdict.holdsUp[2].label`
   - Before: Choice-based art is teacher-originated and 15 years deep
-  - After: Choice-based art began with a teacher 15 years ago
+  - After: Choice-based art began with one teacher in 2011
+
+- **X28** `theatre/visual list`
+  - Before: teacher-originated, roughly 15 years deep
+  - After: an idea that started with one teacher
 
 
 ## Carmel Christian School
@@ -1051,7 +1087,7 @@ Page: `/school/carmel-christian/#topic-the-arts`
 
 - **V4152** `ladder.divisions[0].items[0]`
   - Before: The arts page says every K–4 student takes music and art; the 2026–27 elementary guide lists music for every grade through 5
-  - After: Every K–4 student takes music and art, and the 2026–27 elementary guide has music for every grade through 5
+  - After: The school says every K–4 student takes music and art, and the 2026–27 elementary guide has music for every grade through 5
 
 - **V4165** `ladder.divisions[2].items[3]`
   - Before: On the arts page but not in the 2027–28 course guide: Choir, Technical Theater and Design, Creative Writing and Journalism
@@ -1106,6 +1142,10 @@ Page: `/school/charlotte-catholic/#topic-the-arts`
   - Before: Be clear about the AP ceiling
   - After: One AP course in the arts
 
+- **X32** `theatre.seasonTitle`
+  - Before: The documented production season
+  - After: The production season
+
 
 ## Charlotte Christian School
 
@@ -1133,7 +1173,7 @@ Page: `/school/charlotte-christian/#topic-the-arts`
 
 - **V3541** `music.ladder[2].text`
   - Before: The Carnegie Hall series is a truly selective national placement, and the standout line on the music page.
-  - After: The Carnegie Hall series is a truly selective national placement, and it stands out most of all of these.
+  - After: The Carnegie Hall series stands out most: it is a truly selective national placement.
 
 - **V3572** `verdict.holdsUp[3].label`
   - Before: Digital Arts is genuinely resourced
@@ -1359,7 +1399,7 @@ Page: `/school/gaston-day/#topic-the-arts`
 
 - **V4412** `verdict.holdsUp[5].text`
   - Before: Read it as context for how the department grades rather than as a difficulty signal.
-  - After: It shows how the department grades, not how hard the courses are.
+  - After: The grades show how the department marks, not how hard the courses are.
 
 
 ## Hickory Grove Christian School
@@ -1397,6 +1437,10 @@ Page: `/school/hickory-grove-christian/#topic-the-arts`
 - **V4306** `verdict.holdsUp[1].text`
   - Before: the visual-arts page publishes a leveled Art I → IV → AP 2D Studio Art sequence, ending in a college-level AP portfolio.
   - After: students can follow a leveled Art I → IV → AP 2D Studio Art sequence, ending in a college-level AP portfolio.
+
+- **X33** `headline`
+  - Before: Band- and choir-centered, with no orchestra at any level.
+  - After: Band- and choir-centered; the school does not list an orchestra.
 
 
 ## Providence Day School
@@ -1467,7 +1511,7 @@ Page: `/compare`, College Support and The Arts.
 
 - **V19944** `[29].quals.carmel-christian.text`
   - Before: The arts page says every K–4 student takes music and art, with electives from grade 5 up.
-  - After: Every K–4 student takes music and art, with electives from grade 5 up.
+  - After: The school says every K–4 student takes music and art, with electives from grade 5 up.
 
 - **V19958** `[30].quals.charlotte-catholic.text`
   - Before: None of the 2026 five was a top-six nominee. CCHS did not win a Blumey in 2025 or 2026.
@@ -1488,6 +1532,10 @@ Page: `/compare`, College Support and The Arts.
 - **V20006** `[32].quals.carmel-christian.text`
   - Before: The arts page names three high school ensembles: Symphonic Band, Choir and Ignite Band. The 2027–28 Course Description Guide lists the two bands, but no choir.
   - After: The high school has three ensembles on its arts page: Symphonic Band, Choir and Ignite Band. The two bands are also courses in the 2027–28 Course Description Guide; the choir is not.
+
+- **X34** `the-arts ensembles tooltip`
+  - Before: No orchestra is offered at any level.
+  - After: The school does not list an orchestra at any level.
 
 
 # Other site-wide lines

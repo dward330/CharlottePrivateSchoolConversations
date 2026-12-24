@@ -47,7 +47,7 @@ export const hickoryGroveChristian: ArtsProgram = {
     headline:
       'A TK–12 arts ladder — visual art and music for every young student, widening into band, choir, theatre, dance and a leveled studio track in the upper grades.',
     subhead:
-      'Band- and choir-centered, with no orchestra at any level. The performing-arts headline is Blumey Award recognition in 2025 and 2026.',
+      'Band- and choir-centered; the school does not list an orchestra. The performing-arts headline is Blumey Award recognition in 2025 and 2026.',
     stats: [
       { value: 'TK–12', label: 'arts program, from the Early Education Center up' },
       { value: '2026', label: 'five Blumey finalists from The Little Mermaid' },

@@ -123,7 +123,7 @@ export const trinityEpiscopal: HighSchoolPlacementProgram = {
          the school's own research file documents. Ten of the 95 have a
          dossier here — counted from the data by the component, so this
          sentence is the only place the figure is written by hand. */
-      'Ninety-five named high schools across 23 graduating classes — and ten of them have their own dossier here.',
+      'Ninety-five named high schools across 23 graduating classes — and ten of them have their own school page here.',
     subhead:
       'This is the school’s own cumulative list for the Classes of 2004–2026, grouped by what each destination actually is. It is a list of names only. The school does not publish how many students went to each high school, or in which years.',
     categories: [

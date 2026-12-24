@@ -382,8 +382,9 @@ for (const [slug, prog] of Object.entries(data.collegeSupportPrograms)) {
   const ivyMissing = ivy ? leadInt(ivy.count.split('/')[1]) - leadInt(ivy.count) : 0
   for (const b of buckets) {
     const note = b.note ?? ''
-    const m = note.match(/\babsent\s+(.+?)(?:\s+at the very top)?\s*$/i)
-    if (!m || /at the very top/i.test(note)) continue
+    // Two wordings: "absent X and Y", and "X and Y are not on the list" (plan voicepass6).
+    const m = note.match(/\babsent\s+(.+?)\s*$/i) ?? note.match(/(?:^|[;—]\s*)([^;—]+?)\s+(?:is|are) not on the list\s*$/i)
+    if (!m || /at the very top|near the top/i.test(note)) continue
     const [shown, total] = String(b.count).split('/').map((x) => leadInt(x))
     if (shown == null || total == null) continue
     const missing = total - shown

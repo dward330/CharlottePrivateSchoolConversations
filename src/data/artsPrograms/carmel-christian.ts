@@ -86,7 +86,7 @@ export const carmelChristian: ArtsProgram = {
         grades: 'K–5',
         items: [
           // VERIFY (plan consistency5, CAR-U3): the two school sources differ on grade 5 music. Pick neither.
-          'Every K–4 student takes music and art, and the 2026–27 elementary guide has music for every grade through 5',
+          'The school says every K–4 student takes music and art, and the 2026–27 elementary guide has music for every grade through 5',
           'At grade 5 visual art continues and students may join choir / creative arts',
           'A 5th-grade musical (2024-25: "Seussical KIDS")',
         ],

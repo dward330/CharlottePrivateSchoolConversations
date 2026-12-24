@@ -242,7 +242,7 @@ export const cannon: SportsProgram = {
     funnel: [
       {
         label: 'Committed to college athletics',
-        hint: '(all divisions, documented)',
+        hint: '(all divisions, 2024–26)',
         derive: 'all',
         width: 1,
         shade: 'pale',
