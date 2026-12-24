@@ -91,7 +91,7 @@ export const charlotteChristian: FaithLifeProgram = {
 
   lead: {
     strong:
-      'Charlotte Christian calls itself “a Christ-centered, college preparatory school”. It is independent and non-denominational. Every student takes a Bible class each year, from junior kindergarten through grade 12. Each division has a weekly chapel.',
+      'Charlotte Christian describes itself as a Christ-centered, college preparatory school. It is independent and non-denominational. Every student takes a Bible class each year, from junior kindergarten through grade 12. Each division has a weekly chapel.',
     muted: '“The school is not under the direction, influence or support of any particular church,” it says.',
   },
 
@@ -109,7 +109,7 @@ export const charlotteChristian: FaithLifeProgram = {
     {
       value: '130',
       label: 'Christian churches, and more',
-      note: '“our families are members of more than 130 different Christian churches”',
+      note: 'the school says its families are members of more than 130 different Christian churches',
     },
     {
       value: '12,556',
@@ -125,7 +125,7 @@ export const charlotteChristian: FaithLifeProgram = {
       {
         chip: { band: 'JK–4' },
         title: 'Lower School chapel',
-        text: 'Thursdays, 8:15–8:45 AM, Alkire Auditorium. “Weekly chapels led by spiritual life director.”',
+        text: 'Thursdays, 8:15–8:45 AM, Alkire Auditorium. The spiritual life director leads the weekly chapels.',
         muted:
           'Speakers listed for fall 2026 include the Lower School counselor and the Lower School principal. One week, teachers and students acted out a story from the book of Daniel.',
       },
@@ -141,7 +141,7 @@ export const charlotteChristian: FaithLifeProgram = {
         title: 'Upper School chapel',
         text: 'Wednesdays, 9:25–10:05 AM, Alkire Auditorium.',
         muted:
-          'Recent chapels include a talk by the Upper School principal and “a panel of families from Charlotte Christian” on “what it means to honor God as a family.”',
+          'Recent chapels include a talk by the Upper School principal and a panel of Charlotte Christian families on what it means to honor God as a family.',
       },
       {
         chip: { word: 'all' },
@@ -152,17 +152,17 @@ export const charlotteChristian: FaithLifeProgram = {
       {
         chip: { band: '3–4' },
         title: 'KnightLight Worship',
-        text: 'The Lower School worship team. “Students in grades 3 and 4 are eligible to audition”. The team rehearses on Wednesdays after school and leads “worship for lower school chapel several times this semester.”',
+        text: 'The Lower School worship team. Students in grades 3 and 4 are eligible to audition. The team rehearses on Wednesdays after school and leads worship for Lower School chapel several times this semester.',
       },
       {
         chip: { band: '9–12' },
         title: 'uKnight Worship',
-        text: 'A student worship team of “vocalists, instrumentalists, and student technicians in grades 9-12 who lead worship in chapels throughout the year.” It is an honors course by audition, worth .5 credit, and it can count toward the fine arts requirement.',
+        text: 'A student worship team of vocalists, instrumentalists and student technicians in grades 9-12 who lead worship in chapels throughout the year. It is an honors course by audition, worth .5 credit, and it can count toward the fine arts requirement.',
       },
     ],
     note: {
       strong: 'Parents hear what was taught.',
-      text: 'The three Spiritual Life Directors send a weekly Chapel Recap email, with a playlist of “the songs we sang in chapel this week.”',
+      text: 'The three Spiritual Life Directors send a weekly Chapel Recap email, with a playlist of the songs sung in chapel that week.',
       muted:
         'Every chapel ends with the same benediction, from Micah 6:8. Chapel days and times follow the school’s 2026–27 calendar. Some weeks have no chapel.',
     },
@@ -179,9 +179,9 @@ export const charlotteChristian: FaithLifeProgram = {
     headline:
       'Bible is a required class every year from junior kindergarten through grade 12. Here is what each grade studies, and the four credits an Upper School student needs to graduate.',
     intro: {
-      text: '“The study of the Bible is a required part of the curriculum beginning in junior kindergarten and continuing through grade 12.”',
+      text: 'Studying the Bible is a required part of the curriculum, beginning in junior kindergarten and continuing through grade 12.',
       muted:
-        '“The English Standard Version of the Bible is used in all classes.” Families buy the Bible; it is on the school supply lists for grades 1–12.',
+        'All classes use the English Standard Version of the Bible. Families buy the Bible; it is on the school supply lists for grades 1–12.',
     },
     groups: [
       {
@@ -197,7 +197,7 @@ export const charlotteChristian: FaithLifeProgram = {
             label: 'Grade 4',
             band: '4',
             detail:
-              '“Acts and the Early Church.” Fourth graders also “take an introductory course to Christian apologetics” (learning to explain and defend the faith).',
+              '“Acts and the Early Church.” Fourth graders also take an introductory course in Christian apologetics (learning to explain and defend the faith).',
           },
         ],
       },
@@ -205,18 +205,18 @@ export const charlotteChristian: FaithLifeProgram = {
         name: 'Middle School',
         tally: 'a Bible class each year, plus daily scripture reading',
         rows: [
-          { label: 'Bible 5', band: '5', detail: 'The Prophecy of Christ: “a study of the book of Genesis”' },
+          { label: 'Bible 5', band: '5', detail: 'The Prophecy of Christ: a study of the book of Genesis' },
           {
             label: 'Bible 6',
             band: '6',
             detail:
-              'The Preparation for Christ: “a study of the Old Testament, beginning with Exodus and ending with the 400 Years of Silence.”',
+              'The Preparation for Christ: a study of the Old Testament, beginning with Exodus and ending with the 400 Years of Silence.',
           },
-          { label: 'Bible 7', band: '7', detail: 'The Plan of Christ: “an overview of the New Testament.”' },
+          { label: 'Bible 7', band: '7', detail: 'The Plan of Christ: an overview of the New Testament.' },
           {
             label: 'Bible 8',
             band: '8',
-            detail: 'The Person of Christ: the life and teaching of Jesus “as uniquely presented through the Gospel of John.”',
+            detail: 'The Person of Christ: the life and teaching of Jesus as presented in the Gospel of John.',
           },
         ],
       },
@@ -230,21 +230,21 @@ export const charlotteChristian: FaithLifeProgram = {
             label: 'Christian Theology',
             band: '11',
             credit: '.5',
-            detail: 'Junior requirement. “Students will learn about church history from the NT period through the Reformation.”',
+            detail: 'Junior requirement. Students learn about church history from the New Testament period through the Reformation.',
           },
           {
             label: 'World Religions',
             band: '11',
             credit: '.5',
             detail:
-              'Junior requirement. The course is “a critical examination of ancient religions, Eastern Religions (including Hinduism and Buddhism), Judaism and Islam.”',
+              'Junior requirement. The course is a critical examination of ancient religions, Eastern Religions (including Hinduism and Buddhism), Judaism and Islam.',
           },
           {
             label: 'Apologetics and Cultural Engagement',
             band: '12',
             credit: '1',
             detail:
-              'Senior requirement. The first semester covers apologetics. The second covers “biblical and theological foundations for cultural engagement.”',
+              'Senior requirement. The first semester covers apologetics. The second covers biblical and theological foundations for cultural engagement.',
           },
         ],
       },
@@ -270,21 +270,21 @@ export const charlotteChristian: FaithLifeProgram = {
     cells: [
       {
         title: 'Lower School: Camp S.L.A.M.',
-        text: '“All lower school students will participate in a full day of Camp S.L.A.M. (Spiritual Life and Meaning) activities”. The day holds team games, “praise, worship, and study.” The speaker in fall 2026 was the Lower School Spiritual Life Director. Grade 4 has its own leadership and team-building day.',
+        text: 'All Lower School students take part in a full day of Camp S.L.A.M. (Spiritual Life and Meaning) activities. The day holds team games, praise, worship and study. The speaker in fall 2026 was the Lower School Spiritual Life Director. Grade 4 has its own leadership and team-building day.',
       },
       {
         title: 'Middle School: Carolina Point',
-        text: '“As a vital part of the middle school experience, all students participate in the annual Carolina Point retreat,” at a Young Life retreat center “outside Brevard, N.C.” The fall 2026 theme was “The Rejoice Choice.” Each session has games, worship music and a speaker, with cabin devotions at night.',
+        text: 'All Middle School students go on the annual Carolina Point retreat. It is held at a Young Life retreat center outside Brevard, N.C., and the school calls it a vital part of middle school. The fall 2026 theme was “The Rejoice Choice.” Each session has games, worship music and a speaker, with cabin devotions at night.',
       },
       {
         title: 'Upper School: Windy Gap',
-        text: 'The school says “all students are asked to participate in the annual Windy Gap retreat,” at a Young Life retreat center “outside Asheville, N.C.” The fall 2026 theme was “Transformed by Christ.” Four worship sessions are each followed by “Cabin Time, Reflection, and Sharing.” Seniors go a day early.',
+        text: 'The annual Windy Gap retreat is at a Young Life retreat center outside Asheville, N.C., and the school asks all students to take part. The fall 2026 theme was “Transformed by Christ.” Four worship sessions are each followed by cabin time, reflection and sharing. Seniors go a day early.',
       },
     ],
     note: {
       strong: 'Included in tuition:',
       text: '“Carolina Point and Windy Gap Retreats (the middle and upper school spiritual life two-day retreat) and field trips.”',
-      muted: '“These retreats are only possible with the support of parent volunteers.”',
+      muted: 'The school says these retreats are only possible with the support of parent volunteers.',
     },
     sources: [SPIRITUAL, ARCHIVE, CAROLINA_POINT, WINDY_GAP, FAQS, CALENDAR],
     verify: [
@@ -301,7 +301,7 @@ export const charlotteChristian: FaithLifeProgram = {
       {
         chip: { band: '5–8' },
         title: 'DIG groups (Discipleship In Groups)',
-        text: 'Groups “meet before school on Wednesday mornings from 7:10-7:35 a.m.” for part of each semester. “These groups will be led by upper school student volunteers with assistance from middle school faculty members.”',
+        text: 'Groups meet before school on Wednesday mornings from 7:10-7:35 a.m. for part of each semester. Upper School student volunteers lead them, with help from Middle School faculty members.',
       },
       {
         chip: { band: '5–8' },
@@ -311,12 +311,12 @@ export const charlotteChristian: FaithLifeProgram = {
       {
         chip: { band: '5–8' },
         title: 'Kingdoms and advisory',
-        text: '“Six kingdoms, one king.” Each Middle School student joins one of six groups “that meet routinely throughout the year.” Advisory groups hold Bible studies, and eighth graders can serve on a Kingdom Council for “spiritual and student life.”',
+        text: '“Six kingdoms, one king.” Each Middle School student joins one of six groups that meet routinely throughout the year. Advisory groups hold Bible studies, and eighth graders can serve on a Kingdom Council for spiritual and student life.',
       },
       {
         chip: { band: '9–12' },
         title: 'Upper School Bible studies',
-        text: 'Parents and teachers can lead “a Bible study for upper school students” through the Upper School Spiritual Life Director.',
+        text: 'Parents and teachers can lead a Bible study for Upper School students through the Upper School Spiritual Life Director.',
         muted: 'The school’s pages do not say when these groups meet.',
       },
       {
@@ -327,7 +327,7 @@ export const charlotteChristian: FaithLifeProgram = {
       {
         chip: { band: '5–12' },
         title: 'Spiritual Life Conference',
-        text: 'On conference days, “special speakers are invited to campus for a time of focused teaching and discussion”.',
+        text: 'On conference days, special speakers are invited to campus for a time of focused teaching and discussion.',
       },
     ],
     sources: [ARCHIVE, MIDDLE, MS_GUIDE, UPPER, SPIRITUAL, RECAP_NOV12],
@@ -392,7 +392,7 @@ export const charlotteChristian: FaithLifeProgram = {
             label: 'Family interview',
             status: 'published',
             detail:
-              'Each family meets “a member of our leadership team” to “share goals for the next step in your student’s educational journey.”',
+              'Each family meets a member of the school’s leadership team to share goals for the next step in their student’s educational journey.',
           },
           {
             label: 'A parent’s own faith',
@@ -418,7 +418,7 @@ export const charlotteChristian: FaithLifeProgram = {
             label: 'Family Agreement Form',
             status: 'published',
             detail:
-              '“Both parents and students need to read and digitally sign the online Back-to-School Form including the Family Agreement Form and Responsible Use Policy in myCCS.” The form itself is not on the public site.',
+              'Both parents and students need to read and digitally sign the online Back-to-School Form in myCCS. It includes the Family Agreement Form and Responsible Use Policy. The form itself is not on the public site.',
           },
           {
             label: 'Bible class',
@@ -429,7 +429,7 @@ export const charlotteChristian: FaithLifeProgram = {
             label: 'Retreats',
             status: 'published',
             detail:
-              'In the Middle School, “all students participate”. In the Upper School, “all students are asked to participate”.',
+              'In the Middle School, all students take part. In the Upper School, all students are asked to take part.',
           },
           {
             label: 'Student conduct',
@@ -472,27 +472,27 @@ export const charlotteChristian: FaithLifeProgram = {
       {
         chip: { word: 'all' },
         title: 'All-school serve day',
-        text: 'In spring 2026 the school “packed 79,056 meals” with Servants with a Heart.',
+        text: 'In spring 2026 the school packed 79,056 meals with Servants with a Heart.',
       },
       {
         chip: { word: 'all' },
         title: 'Operation Christmas Child',
-        text: 'The fall 2026 goal was “to pack 1,850 shoeboxes” in time for the Thanksgiving chapel. Other named partners are The Odd Sock, Bright Blessings, Roof Above and the Harvest Center.',
+        text: 'The fall 2026 goal was to pack 1,850 shoeboxes in time for the Thanksgiving chapel. Other named partners are The Odd Sock, Bright Blessings, Roof Above and the Harvest Center.',
       },
       {
         chip: { band: '5–8' },
         title: 'Kingdom Impact Day',
-        text: '“Six local nonprofit organizations shared about their missions” with Middle School students in spring 2026. A separate Middle School crayon drive collected “98,484 crayons”.',
+        text: 'Six local nonprofit organizations talked about their missions with Middle School students in spring 2026. A separate Middle School crayon drive collected 98,484 crayons.',
       },
       {
         chip: { band: '9–12' },
         title: 'Winterim mission trips',
-        text: '“The upper school offers various local, regional, and international mission trip opportunities throughout the year, including during Winterim.” The 2027 list includes a Serve Charlotte week and trips with SCORE International, Rancho El Camino and Samaritan’s Feet.',
+        text: 'The Upper School offers various local, regional and international mission trips throughout the year, including during Winterim. The 2027 list includes a Serve Charlotte week and trips with SCORE International, Rancho El Camino and Samaritan’s Feet.',
       },
     ],
     note: {
       strong: 'Service hours start in sixth grade.',
-      text: '“Beginning in sixth grade, students are encouraged to earn service hours each year”.',
+      text: 'The school encourages students to earn service hours each year, beginning in sixth grade.',
       muted: 'The school’s pages do not give a number of hours per grade.',
     },
     sources: [SPIRITUAL, SERVE, RECAP_EASTER, OCC_EMAIL, IMPACT_DAY, CRAYONS, WINTERIM, SENIORS],
@@ -548,42 +548,42 @@ export const charlotteChristian: FaithLifeProgram = {
       {
         chip: { word: 'weekly' },
         title: 'Emails home',
-        text: 'A Chapel Recap from the Spiritual Life Directors, and a Monday note from the head of school “with a short devotional thought and a few school-wide prayer requests.”',
+        text: 'A Chapel Recap from the Spiritual Life Directors, and a Monday note from the head of school with a short devotional thought and a few school-wide prayer requests.',
       },
       {
         chip: { word: 'weekly' },
         title: 'Haverim Ladies’ Bible Study',
-        text: '“Wednesday from 12:15-2:15 p.m. OR Tuesday via Zoom from 7:30-8:30 p.m.” Open to “moms, grandmothers, alumni moms, and staff.” The 2026–27 study is the book of Romans.',
+        text: 'Wednesday from 12:15-2:15 p.m., or Tuesday via Zoom from 7:30-8:30 p.m. Open to moms, grandmothers, alumni moms and staff. The 2026–27 study is the book of Romans.',
       },
       {
         chip: { word: 'weekly' },
         title: 'Parents in Prayer',
-        text: 'Thursdays, 8:00–9:30 AM on campus, with a virtual session about once a month. “Prayer parents pray for the boys or girls in their child’s grade level on a regular basis”.',
+        text: 'Thursdays, 8:00–9:30 AM on campus, with a virtual session about once a month. Parents pray regularly for the boys or girls in their child’s grade level.',
       },
       {
         chip: { word: 'monthly' },
         title: 'Men’s Power Hour',
-        text: '“For CCS Men,” a monthly morning meeting off campus.',
+        text: 'For CCS men, a monthly morning meeting off campus.',
       },
       {
         chip: { word: 'monthly' },
         title: 'Books and Fellowship',
-        text: '“For CCS Ladies,” monthly from 8-9:15 a.m. in a private home.',
+        text: 'For CCS ladies, monthly from 8-9:15 a.m. in a private home.',
       },
       {
         chip: { word: 'monthly' },
         title: 'Romans 12 Gatherings',
-        text: 'Open to the whole school community, to talk about “diversity, belonging, and Jesus’ command to live in unity and reconciliation with one another.”',
+        text: 'Open to the whole school community, to talk about diversity, belonging, and Jesus’ command to live in unity and reconciliation with one another.',
       },
       {
         chip: { word: 'yearly' },
         title: 'Knight to Knight',
-        text: 'Families of Lower and Middle School students are paired with the senior class to “encourage, pray for and bless” the seniors in their last year.',
+        text: 'Families of Lower and Middle School students are paired with the senior class to encourage, pray for and bless the seniors in their last year.',
       },
     ],
     note: {
       strong: 'Every parent belongs to the Parent Teacher Fellowship.',
-      text: 'One of its jobs is “critical prayer support for all aspects of the school community.”',
+      text: 'One of its jobs is critical prayer support for the whole school community.',
     },
     sources: [PARENT_ED, HAVERIM, CALENDAR, ARCHIVE, DIVERSITY, PTF],
     verify: [

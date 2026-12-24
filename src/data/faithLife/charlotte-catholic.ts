@@ -91,21 +91,21 @@ export const charlotteCatholic: FaithLifeProgram = {
       {
         chip: { word: 'weekly' },
         title: 'All-School Mass',
-        text: 'Wednesday mornings, in the Gym. The handbook says “it is required that all students attend Mass demonstrating reverence and respect.”',
+        text: 'Wednesday mornings, in the Gym. All students are required to attend Mass and to show reverence and respect.',
         muted:
-          'Students wear the Mass Day uniform. Students who are not Catholic “may cross their arms over their chest and receive a blessing from the Eucharistic minister.”',
+          'Students wear the Mass Day uniform. Students who are not Catholic may cross their arms over their chest and receive a blessing from the Eucharistic minister.',
       },
       {
         chip: { word: 'weekly' },
         title: 'Daily Mass',
         text: 'Morning Mass on Mondays at 7:00 a.m., Mass at break on Tuesdays and Thursdays, and Mass on Fridays at 3:15 p.m.',
-        muted: 'The school calls daily Mass “optional”.',
+        muted: 'Daily Mass is optional.',
       },
       {
         chip: { word: 'weekly' },
         title: 'Eucharistic Adoration',
         text: 'Fridays, 8:00 a.m. to 2:30 p.m., before the 3:15 Mass.',
-        muted: '“The opportunity to pray in the chapel is always available, along with Adoration.”',
+        muted: 'The school says students can always pray in the chapel, along with Adoration.',
       },
       {
         chip: { word: 'weekly' },
@@ -115,7 +115,7 @@ export const charlotteCatholic: FaithLifeProgram = {
       {
         chip: { word: 'all' },
         title: 'Morning prayer',
-        text: 'Each day begins in homeroom with “attendance, morning prayer, and announcements.”',
+        text: 'Each day begins in homeroom with attendance, morning prayer and announcements.',
         muted: 'The student handbook prints 18 prayers, from the Our Father to the Morning Offering, including the Nicene Creed. Each month, the school spotlights a virtue.',
       },
       {
@@ -126,7 +126,7 @@ export const charlotteCatholic: FaithLifeProgram = {
       {
         chip: { band: '9–12' },
         title: 'Music at Mass',
-        text: 'Students in the choral program sing through the year “in concert, school Masses, tours, and in mission/service projects throughout the Diocese of Charlotte.”',
+        text: 'Students in the choral program sing through the year in concerts, at school Masses, on tours, and in mission and service projects throughout the Diocese of Charlotte.',
       },
     ],
     note: {
@@ -151,7 +151,7 @@ export const charlotteCatholic: FaithLifeProgram = {
     headline:
       'Students take a theology course every semester, eight in all, for 4.0 credits. Freshmen also take philosophy.',
     intro: {
-      text: 'The Theology department says it teaches “the Catholic Faith by fostering an understanding of Sacred Scripture, Sacred Tradition, and the Magisterium.”',
+      text: 'The Theology department says it teaches the Catholic Faith by building an understanding of Sacred Scripture, Sacred Tradition and the Magisterium.',
       muted: 'The Magisterium is the teaching authority of the Catholic Church.',
     },
     groups: [
@@ -188,13 +188,13 @@ export const charlotteCatholic: FaithLifeProgram = {
       {
         name: 'Philosophy',
         rows: [
-          { label: 'Introduction to Philosophy: Human Person', band: '9', credit: '0.5', detail: 'Required in the freshman year only. The department says its teaching is “Rooted in the teachings of the Church”.' },
+          { label: 'Introduction to Philosophy: Human Person', band: '9', credit: '0.5', detail: 'Required in the freshman year only. The department says its teaching is rooted in the teachings of the Church.' },
         ],
       },
     ],
     note: {
       strong: '4.0 credits, every year.',
-      text: 'The curriculum guide lists theology among the “Required classes for students each year at CCHS.” Each course is 0.5 credit and lasts a semester.',
+      text: 'Theology is one of the classes students must take each year at CCHS. Each course is 0.5 credit and lasts a semester.',
       muted: 'Seniors choose their two theology courses on the registration worksheet.',
     },
     sources: [THEOLOGY, GUIDE, PROFILE, HANDBOOK, PHILOSOPHY, REGISTRATION],
@@ -212,11 +212,11 @@ export const charlotteCatholic: FaithLifeProgram = {
 
   retreats: {
     headline:
-      'Every grade goes on a retreat every year, at Camp Thunderbird. The school says “Grade level retreats are mandatory and part of the CCHS curriculum.”',
+      'Every grade goes on a retreat every year, at Camp Thunderbird. The retreats are mandatory and part of the CCHS curriculum.',
     cells: [
       {
         title: 'Freshman and sophomore retreats',
-        text: 'In fall 2026. Students leave and come back “within the school day hours”.',
+        text: 'In fall 2026. Students leave and come back within the school day.',
       },
       {
         title: 'Junior retreat',
@@ -224,7 +224,7 @@ export const charlotteCatholic: FaithLifeProgram = {
       },
       {
         title: 'Senior retreat',
-        text: 'In spring 2027. Seniors leave from school and come back “in the evening”. The school calls it “a time for reflection, community, and spiritual growth before graduation.”',
+        text: 'In spring 2027. Seniors leave from school and come back in the evening. The school describes it as a time for reflection, community and spiritual growth before graduation.',
       },
       {
         title: 'Getting there',
@@ -253,39 +253,39 @@ export const charlotteCatholic: FaithLifeProgram = {
       {
         chip: { band: '9–12' },
         title: 'Peer Ministers',
-        text: 'The Campus Ministry Team is the chaplain, the Campus Ministry staff, faculty and “student Peer Ministers who help coordinate opportunities for the school community to practice and explore their faith.”',
+        text: 'The Campus Ministry Team is the chaplain, the Campus Ministry staff, faculty and student Peer Ministers. The Peer Ministers help plan ways for the school community to practice and explore their faith.',
       },
       {
         chip: { band: '9–12' },
         title: 'Prayer clubs',
-        text: 'The Rosary Club aims “to foster a deeper understanding and appreciation of the peaceful grace provided through the prayer of the Holy Rosary.”',
+        text: 'The Rosary Club aims to help students better understand and appreciate the peaceful grace that comes through praying the Holy Rosary.',
         muted: 'Daughters of Mary and Sons of St. Joseph both meet in the Chapel.',
       },
       {
         chip: { band: '9–12' },
         title: 'Faith and ideas',
-        text: 'The Apologetics Club takes on “the difficult topics of Catholicism”. Beacon of Truth looks at current events “through the lens of our Catholic faith”.',
+        text: 'The Apologetics Club takes on the difficult topics of Catholicism. Beacon of Truth looks at current events through the lens of the Catholic faith.',
       },
       {
         chip: { band: '9–12' },
         title: 'Voices for Life',
-        text: 'Educates students “on beginning and end of life issues” and works “to advocate for the voiceless through prayer, service projects, and guest speakers.”',
+        text: 'Educates students on beginning and end of life issues. The club says it works to advocate for the voiceless through prayer, service projects and guest speakers.',
       },
       {
         chip: { band: '9–12' },
         title: 'Fellowship of Christian Athletes',
-        text: 'Helps athletes “to know and grow in Christ and lead others to do the same through volunteering and evangelization.”',
+        text: 'Helps athletes know and grow in Christ, and lead others to do the same through volunteering and evangelization.',
       },
       {
         chip: { band: '9–12' },
         title: 'St. Augustine Scholars Program',
-        text: 'A four-year honors pathway “focused on faith, great books, beauty, and holiness.” It began in 2025–26 with a 9th-grade class.',
+        text: 'A four-year honors pathway focused on faith, great books, beauty and holiness. It began in 2025–26 with a 9th-grade class.',
         muted: 'Students complete an additional application.',
       },
     ],
     note: {
       strong: 'Nine faith clubs.',
-      text: 'The other two are Roamin\' Catholic and The Soul Servants of Uplifting Lives, which publish no description. Every club “must be within the teachings of the Catholic Church.”',
+      text: 'The other two are Roamin\' Catholic and The Soul Servants of Uplifting Lives, which do not have a published description. Every club must be within the teachings of the Catholic Church.',
     },
     sources: [CM, CLUBS, CLUB_FORM, SASP, PROFILE],
     verify: [
@@ -307,7 +307,7 @@ export const charlotteCatholic: FaithLifeProgram = {
     rows: [
       {
         label: 'Admissions',
-        detail: '“Admissions for Charlotte Catholic High School are handled by the Mecklenburg Area Catholic Schools (MACS) Office.”',
+        detail: 'The Mecklenburg Area Catholic Schools (MACS) Office handles admissions for Charlotte Catholic High School.',
       },
       {
         label: 'MACS',
@@ -315,11 +315,11 @@ export const charlotteCatholic: FaithLifeProgram = {
       },
       {
         label: 'Catholic parishioners',
-        detail: 'The MACS Parish Subsidy Program “provides assistance to qualified participating Catholic parishioners with children attending MACS.”',
+        detail: 'The MACS Parish Subsidy Program gives assistance to qualified participating Catholic parishioners with children attending MACS.',
       },
       {
         label: 'Advisory Council',
-        detail: 'The principal appointed the council “with approval from the CSO”, the Catholic Schools Office. Its members include a CSO representative and the chaplain.',
+        detail: 'The principal appointed the council with approval from the Catholic Schools Office (CSO). Its members include a CSO representative and the chaplain.',
       },
       {
         label: 'Raising a concern',
@@ -352,10 +352,10 @@ export const charlotteCatholic: FaithLifeProgram = {
       {
         name: 'When you apply',
         rows: [
-          { label: 'Students of other faiths', status: 'published', detail: 'The handbook says “not all our students are Catholic”.' },
+          { label: 'Students of other faiths', status: 'published', detail: 'The school says not all of its students are Catholic.' },
           { label: 'A family’s faith', status: 'published', detail: 'MACS handles admissions. In its priority round, participating Catholics come ahead of non-participating Catholic and community families, who come last.' },
           { label: 'Pastor’s letter or parish proof', status: 'published', detail: 'For priority placement and the Catholic tuition rate, MACS asks Catholic families for a Parish Participation Voucher signed by their pastor.' },
-          { label: 'Family Covenant Agreement', status: 'published', detail: 'The handbook names a Catholic School Family Covenant Agreement. Parents acknowledge the school’s communication policy “annually through the enrollment agreement.”' },
+          { label: 'Family Covenant Agreement', status: 'published', detail: 'The handbook mentions a Catholic School Family Covenant Agreement. Parents acknowledge the school’s communication policy each year through the enrollment agreement.' },
           { label: 'What the agreement says', status: 'notStated', detail: 'The agreement itself is not posted on the school’s public pages.' },
         ],
       },
@@ -364,9 +364,9 @@ export const charlotteCatholic: FaithLifeProgram = {
         rows: [
           { label: 'Mass', status: 'published', detail: 'All students attend school Mass. Juniors and seniors who miss more than two in a semester lose their exam exemptions.' },
           { label: 'Theology', status: 'published', detail: 'A theology course every semester, 4.0 credits in all.' },
-          { label: 'Retreats', status: 'published', detail: 'One a year for every grade, “mandatory and part of the CCHS curriculum.”' },
-          { label: 'Service', status: 'published', detail: '“Service hours are a requirement of all students, Catholic or non-Catholic, to graduate from CCHS.”' },
-          { label: 'Spiritual life', status: 'published', detail: 'Among a student’s responsibilities, the handbook lists: “Participate in activities relating to his/her own spiritual development and to the spirit of the school, including mass and retreats.”' },
+          { label: 'Retreats', status: 'published', detail: 'One a year for every grade. It is mandatory and part of the CCHS curriculum.' },
+          { label: 'Service', status: 'published', detail: 'All students, Catholic or not, must complete service hours to graduate from CCHS.' },
+          { label: 'Spiritual life', status: 'published', detail: 'Students are responsible for taking part in activities tied to their own spiritual development and to the spirit of the school, including Mass and retreats.' },
           { label: 'Theology for non-Catholics', status: 'notStated', detail: 'The public pages do not say whether a non-Catholic student takes the same theology courses.' },
           { label: 'Joining after 9th grade', status: 'notStated', detail: 'The public pages do not say which theology courses a student who joins in 10th–12th grade must take.' },
         ],
@@ -375,13 +375,13 @@ export const charlotteCatholic: FaithLifeProgram = {
         name: 'For parents',
         rows: [
           { label: 'Speaking about the school', status: 'published', detail: 'Under the handbook’s communication policy, families “will not disparage the Church, the school, its staff, students, or families in any public forum, including social media.”' },
-          { label: 'Volunteering', status: 'published', detail: 'The school follows the Diocese of Charlotte’s volunteer policies. “All volunteers must register for a CMG Connect account and complete Safe Environment training.”' },
+          { label: 'Volunteering', status: 'published', detail: 'The school follows the Diocese of Charlotte’s volunteer policies. All volunteers must register for a CMG Connect account and complete Safe Environment training.' },
         ],
       },
       {
         name: 'For staff',
         rows: [
-          { label: 'Teachers and staff', status: 'notStated', detail: 'The employment page describes “an immersive, accessible and authentically Catholic environment”. It does not state a faith requirement for staff.' },
+          { label: 'Teachers and staff', status: 'notStated', detail: 'The school tells job seekers it is an immersive, accessible and authentically Catholic environment. It does not state a faith requirement for staff.' },
         ],
       },
     ],
@@ -405,12 +405,12 @@ export const charlotteCatholic: FaithLifeProgram = {
         chip: { band: '9–12' },
         title: 'Service hours',
         text: 'Freshmen submit 10 hours, and sophomores, juniors and seniors 20 hours each year: 70 in all. At least 5 hours each year are parish service.',
-        muted: 'Two school pages set the yearly deadline at March 1; the 2026–27 handbook says April 1. Campus Ministry helps students find service, “including parish hours for students that do not have a home parish.”',
+        muted: 'Two school pages set the yearly deadline at March 1; the 2026–27 handbook says April 1. Campus Ministry helps students find service, including parish hours for students who do not have a home parish.',
       },
       {
         chip: { word: 'yearly' },
         title: 'Christmas with Catholic Charities',
-        text: '“For over 40 years, Charlotte Catholic has partnered with Catholic Charities to help families in need during the Christmas season!”',
+        text: 'The school says it has partnered with Catholic Charities for over 40 years to help families in need during the Christmas season.',
         muted: 'Families send new toys and gifts for refugee children.',
       },
       {
@@ -421,12 +421,12 @@ export const charlotteCatholic: FaithLifeProgram = {
       {
         chip: { band: '9–12' },
         title: 'Quarterly service weeks',
-        text: '“Each quarter, we will dedicate a week of giving to various organizations.” Clubs help lead them.',
+        text: 'Each quarter, the school plans to dedicate a week of giving to various organizations. Clubs help lead them.',
       },
       {
         chip: { band: '9–12' },
         title: 'Dominican Republic mission trip',
-        text: 'Planned for spring 2027 at Hogar Immanuel, a Mustard Seed Communities home near Puerto Plata. It “provides a loving home and individualized care for children and young adults with disabilities.”',
+        text: 'Planned for spring 2027 at Hogar Immanuel, a Mustard Seed Communities home near Puerto Plata. The school says it provides a loving home and individualized care for children and young adults with disabilities.',
         muted: 'The chaplain, the campus minister and one more adult go with the team. Priority goes to upperclassmen. Students do not have to fundraise, and financial help is available.',
       },
       {
@@ -498,7 +498,7 @@ export const charlotteCatholic: FaithLifeProgram = {
       {
         chip: { word: 'weekly' },
         title: 'Friday Adoration',
-        text: '“We need a minimum of two parents per 45 minute time slot to be present with our Lord to sit, pray, and reflect.” Adoration runs 8:00 a.m. to 2:30 p.m.',
+        text: 'The school asks for at least two parents in each 45 minute time slot, to be present with the Lord and to sit, pray and reflect. Adoration runs 8:00 a.m. to 2:30 p.m.',
       },
       {
         chip: { band: '12' },
@@ -508,7 +508,7 @@ export const charlotteCatholic: FaithLifeProgram = {
       {
         chip: { word: 'all' },
         title: 'Campus Ministry volunteers',
-        text: 'Parents can help “with service, retreats, and other opportunities to support the spiritual life of the students and faculty at CCHS.”',
+        text: 'Parents can help with service, retreats and other opportunities to support the spiritual life of the students and faculty at CCHS.',
       },
       {
         chip: { word: 'yearly' },

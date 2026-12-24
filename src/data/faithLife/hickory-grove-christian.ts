@@ -95,7 +95,7 @@ export const hickoryGroveChristian: FaithLifeProgram = {
 
   lead: {
     strong:
-      'Hickory Grove Christian School is “a ministry of Hickory Grove Baptist Church”. The church started it in 1995. Students take Bible as a core class every year, and the church’s pastors teach in chapel.',
+      'Hickory Grove Christian School is a ministry of Hickory Grove Baptist Church. The church started it in 1995. Students take Bible as a core class every year, and the church’s pastors teach in chapel.',
     muted: 'The school says: “Christian faith is the basis for everything we do at Hickory Grove Christian School.”',
   },
 
@@ -108,7 +108,7 @@ export const hickoryGroveChristian: FaithLifeProgram = {
     {
       value: '13',
       label: 'years of Bible as a core class',
-      note: '“from kindergarten through 12th grade”',
+      note: 'from kindergarten through 12th grade',
     },
     {
       value: '4',
@@ -129,7 +129,7 @@ export const hickoryGroveChristian: FaithLifeProgram = {
       {
         chip: { band: 'TK–5' },
         title: 'Elementary chapel',
-        text: 'At 8:00 AM on chapel mornings. The 2026–27 series “follows men and women of the Bible who took a stand for God.”',
+        text: 'At 8:00 AM on chapel mornings. The 2026–27 series follows men and women of the Bible who took a stand for God.',
         muted: 'Speakers in fall 2026 included the church’s Family Discipleship Pastors.',
       },
       {
@@ -148,7 +148,7 @@ export const hickoryGroveChristian: FaithLifeProgram = {
       {
         chip: { word: 'weekly' },
         title: 'High school devotions',
-        text: 'Every Wednesday, high schoolers hear a devotion on one of “thirty-four witnesses who stood firm for Christ across twenty centuries.” A teacher or pastor tells each story.',
+        text: 'Every Wednesday, high schoolers hear a devotion on one of thirty-four witnesses who stood firm for Christ across twenty centuries. A teacher or pastor tells each story.',
       },
       {
         chip: { band: '6–8' },
@@ -158,17 +158,17 @@ export const hickoryGroveChristian: FaithLifeProgram = {
       {
         chip: { band: '9–12' },
         title: 'Chapel Band',
-        text: 'High school students “audition, rehearse and help our worship pastors lead student-led chapel.”',
+        text: 'High school students audition, rehearse and help the worship pastors lead student-led chapel.',
       },
       {
         chip: { band: '7–8' },
         title: 'Praise Team',
-        text: 'A middle school course “designed for students who desire to use their musical talents to lead others in worship.”',
+        text: 'A middle school course for students who want to use their musical talents to lead others in worship.',
       },
     ],
     note: {
       strong: 'Families can watch or visit.',
-      text: '“Every chapel is streamed live and saved to our archive.” Visitors 18 and older can register ahead.',
+      text: 'Every chapel is streamed live and saved to the school’s archive. Visitors 18 and older can register ahead.',
       muted: 'Chapel dates and times follow the school’s 2026–27 calendar and its chapel sign-up form.',
     },
     sources: [
@@ -202,8 +202,8 @@ export const hickoryGroveChristian: FaithLifeProgram = {
     headline:
       'Bible is a required core class every year. Here is what each grade studies, and the four Bible credits a high school student needs to graduate.',
     intro: {
-      text: '“Bible classes are mandatory at the elementary, middle, and high school levels”.',
-      muted: 'Elementary students “memorize about one Bible verse each week.”',
+      text: 'Bible classes are mandatory in elementary, middle and high school.',
+      muted: 'Elementary students memorize about one Bible verse each week.',
     },
     groups: [
       {
@@ -214,13 +214,13 @@ export const hickoryGroveChristian: FaithLifeProgram = {
             label: 'Kindergarten–Grade 5',
             band: 'K–5',
             detail:
-              'Building on the Rock, “a biblical worldview and Bible survey curriculum.” “Each day begins with Scripture, a teacher devotional and prayer”.',
+              'Building on the Rock, a biblical worldview and Bible survey curriculum. Each day begins with Scripture, a teacher devotional and prayer.',
           },
           {
             label: 'Kingdom Builders',
             band: '4–5',
             detail:
-              'A special class with “Biblically based lessons about things like communication, conflict resolution, problem solving, and sportsmanship”.',
+              'A special class with Biblically based lessons about things like communication, conflict resolution, problem solving and sportsmanship.',
           },
         ],
       },
@@ -243,7 +243,7 @@ export const hickoryGroveChristian: FaithLifeProgram = {
             label: 'Light Bearers',
             band: '8',
             detail:
-              'Helps students “understand how they can live out their Christian worldview in a post-Christian culture.” From Summit Ministries.',
+              'Helps students understand how they can live out their Christian worldview in a post-Christian culture. From Summit Ministries.',
           },
           {
             label: 'Faith and leadership electives',
@@ -261,7 +261,7 @@ export const hickoryGroveChristian: FaithLifeProgram = {
             label: 'Old Testament Survey',
             band: '9',
             credit: '1',
-            detail: 'College prep or honors. Students “survey the entire Bible through broad themes”.',
+            detail: 'College prep or honors. Students survey the entire Bible through broad themes.',
           },
           {
             label: 'New Testament Survey',
@@ -274,27 +274,27 @@ export const hickoryGroveChristian: FaithLifeProgram = {
             band: '11',
             credit: '1',
             detail:
-              'College prep or honors. Students learn “the logical, philosophical, historical, and scientific evidences for the Christian faith.” Honors Introduction to Philosophy is the other choice.',
+              'College prep or honors. Students learn the logical, philosophical, historical and scientific evidences for the Christian faith. Honors Introduction to Philosophy is the other choice.',
           },
           {
             label: 'Systematic Theology',
             band: '12',
             credit: '1',
             detail:
-              'College prep or honors. Students “solidify their understanding of doctrines essential to the orthodox Christian faith.” Honors Introduction to Ethics is the other choice.',
+              'College prep or honors. Students solidify their understanding of doctrines essential to the orthodox Christian faith. Honors Introduction to Ethics is the other choice.',
           },
           {
             label: 'Introduction to Bible',
             band: '9–12',
             detail:
-              'A course “recommended for students who have never attended a Christian school or are new to HGCS.” Enrollment is by the school’s recommendation.',
+              'A course recommended for students who have never attended a Christian school or are new to HGCS. Enrollment is by the school’s recommendation.',
           },
         ],
       },
     ],
     note: {
       strong: 'Honors and college credit.',
-      text: 'Five honors Bible courses are dual enrollment courses through Judson College, “the undergraduate college program of Southeastern Baptist Theological Seminary (SEBTS).”',
+      text: 'Five honors Bible courses are dual enrollment courses through Judson College, the undergraduate college program of Southeastern Baptist Theological Seminary (SEBTS).',
       muted: 'Middle school Spanish Immersion students take Bible in Spanish.',
     },
     sources: [ACADEMICS, SPIRITUAL, ES, MS, HS, MS_CATALOG, HS_CATALOG, PROFILE],
@@ -316,22 +316,22 @@ export const hickoryGroveChristian: FaithLifeProgram = {
       {
         chip: { band: '6–8' },
         title: 'Grove Groups',
-        text: '“On the first Thursday of each month,” students meet by grade level to learn from “the lives of martyrs, missionaries, and mentors”, then split into small discipleship groups.',
+        text: 'On the first Thursday of each month, students meet by grade level to learn from the lives of martyrs, missionaries and mentors, then split into small discipleship groups.',
       },
       {
         chip: { band: '9–12' },
         title: 'Discipleship groups (D-groups)',
-        text: '“Every high school student is placed in a small discipleship group led by a teacher.” Groups meet in the midday Club Flex time on most Thursdays.',
+        text: 'Every high school student is placed in a small discipleship group led by a teacher. Groups meet in the midday Club Flex time on most Thursdays.',
       },
       {
         chip: { word: 'all' },
         title: 'A student pastor on campus',
-        text: 'The church’s “student discipleship pastor is on campus and available for one-on-one conversations with students.”',
+        text: 'The church’s student discipleship pastor is on campus and available for one-on-one conversations with students.',
       },
       {
         chip: { band: '8' },
         title: 'Christian Leadership',
-        text: 'A course for selected 8th graders, who “will be expected to commit to serving as campus leaders throughout the entire school year.”',
+        text: 'A course for selected 8th graders, who are expected to commit to serving as campus leaders throughout the entire school year.',
       },
     ],
     note: {
@@ -395,13 +395,13 @@ export const hickoryGroveChristian: FaithLifeProgram = {
             label: 'Pastor reference',
             status: 'published',
             detail:
-              'Every grade’s checklist lists a “Personal Recommendation form” from the family’s pastor. For middle and high school it is “from student/family’s pastor”.',
+              'Every grade’s checklist includes a Personal Recommendation form from the family’s pastor. For middle and high school, it comes from the student’s or family’s pastor.',
           },
           {
             label: 'Family interview',
             status: 'published',
             detail:
-              '“Family Interview is an opportunity to share the Mission, Vision, and Statement of Faith, and to assess whether HGCS is the right fit for your family”.',
+              'The school describes the interview as an opportunity to share its Mission, Vision and Statement of Faith, and to assess whether HGCS is the right fit for your family.',
           },
           {
             label: 'Student questionnaire',
@@ -435,13 +435,13 @@ export const hickoryGroveChristian: FaithLifeProgram = {
             label: 'Honor Code',
             status: 'published',
             detail:
-              '“Every high school student signs our Student Honor Code, a covenant organized around our three Expected Student Outcomes.”',
+              'Every high school student signs the Student Honor Code, a covenant organized around the school’s three Expected Student Outcomes.',
           },
           {
             label: 'Dress for chapel',
             status: 'published',
             detail:
-              '“Honor Dress is required for all chapel programs in 6th-12th grades and at certain special events.”',
+              'Honor Dress is required for all chapel programs in 6th-12th grades and at certain special events.',
           },
           {
             label: 'Chapel attendance',
@@ -453,7 +453,7 @@ export const hickoryGroveChristian: FaithLifeProgram = {
     ],
     note: {
       strong: 'Teachers and staff must share the faith.',
-      text: 'The job posting asks for a “Committed Christian in agreement with the school’s Statement of Faith” who is “Active in a local bible-believing church.”',
+      text: 'The job posting asks for a committed Christian who agrees with the school’s Statement of Faith and is active in a local Bible-believing church.',
       muted: 'The school keeps its Parent-Student Handbook and its online application behind a family login.',
     },
     sources: [CHECKLIST_ES, CHECKLIST_MHS, ADMISSIONS, ACADEMICS, HS, HONOR, DRESS, EMPLOYMENT, MYHGCS],
@@ -474,32 +474,32 @@ export const hickoryGroveChristian: FaithLifeProgram = {
       {
         chip: { band: '12' },
         title: 'Senior Mission Trip',
-        text: '“Our seniors serve together annually on a mission trip to the Dominican Republic.” The 2026–27 trip is in January 2027.',
+        text: 'Seniors serve together each year on a mission trip to the Dominican Republic. The 2026–27 trip is in January 2027.',
       },
       {
         chip: { band: '9–11' },
         title: 'High School Mission Week',
-        text: '“While the seniors are away, the rest of the high school serves the local community through Mission Week.”',
+        text: 'While the seniors are away, the rest of the high school serves the local community through Mission Week.',
       },
       {
         chip: { word: 'all' },
         title: 'Quarterly missions collection',
-        text: '“Each quarter, our school family gives to support a local ministry or cause.” Causes named include XChange, an addiction ministry of the church; Operation Christmas Child; and a Baby Bottle Drive “supporting the sanctity of human life”.',
+        text: 'Each quarter, the school family gives to support a local ministry or cause. Causes include XChange, an addiction ministry of the church; Operation Christmas Child; and a Baby Bottle Drive, which the school says supports the sanctity of human life.',
       },
       {
         chip: { word: 'weekly' },
         title: 'HGBC Food Pantry',
-        text: 'Spanish Immersion students “serve as interpreters each week as our pastors share the Gospel with our community.” The high school aquaponics lab “grows food for the HG Food Pantry.”',
+        text: 'Spanish Immersion students serve as interpreters each week as the church’s pastors share the Gospel with the community. The high school aquaponics lab grows food for the HG Food Pantry.',
       },
       {
         chip: { band: '7–8' },
         title: 'Student on Mission',
-        text: 'A middle school course that “studies what God is doing around the world and how students can serve Charlotte.”',
+        text: 'A middle school course that studies what God is doing around the world and how students can serve Charlotte.',
       },
       {
         chip: { band: '9–12' },
         title: 'Global Missions & Language Certificate',
-        text: 'Students earn it with three units of a foreign language, honors Bible courses, “at least one international mission trip” and a missions practicum or internship.',
+        text: 'Students earn it with three units of a foreign language, honors Bible courses, at least one international mission trip and a missions practicum or internship.',
         muted:
           'The course catalog adds one more requirement: “Be an active church member of like-minded faith, verified through a positive letter of recommendation by a pastor, preferably the student’s Youth Pastor.”',
       },
@@ -511,7 +511,7 @@ export const hickoryGroveChristian: FaithLifeProgram = {
     ],
     note: {
       strong: 'Outreach beyond Charlotte.',
-      text: 'The school names “international outreach efforts in the Dominican Republic, Ecuador, Haiti, and Kenya.”',
+      text: 'The school also mentions international outreach efforts in the Dominican Republic, Ecuador, Haiti and Kenya.',
       muted: 'The school’s pages give no service-hour requirement.',
     },
     sources: [MISSIONS, HS, ACADEMICS, MS_CATALOG, HS_CATALOG, HOST, CALENDAR],
@@ -575,23 +575,23 @@ export const hickoryGroveChristian: FaithLifeProgram = {
       {
         chip: { word: 'monthly' },
         title: 'Lions Connect',
-        text: '“Lions Connect meets on chapel mornings, between Elementary Chapel and Middle and High School Chapel, so you can worship with your child and stay for both.” Church pastors lead it, at 9:00 AM.',
+        text: 'Lions Connect meets on chapel mornings, between Elementary Chapel and Middle and High School Chapel, so you can worship with your child and stay for both. Church pastors lead it, at 9:00 AM.',
         muted: 'Fall 2026 topics were “Because I Told You So” and “Hard Providences.”',
       },
       {
         chip: { word: 'monthly' },
         title: 'Chapel at Home',
-        text: 'After every chapel, families get a recap with the message, its Scripture and “a few questions to talk through with your child.” There is an elementary version and a middle and high school version.',
+        text: 'After every chapel, families get a recap with the message, its Scripture and a few questions to talk through with your child. There is an elementary version and a middle and high school version.',
       },
       {
         chip: { word: 'weekly' },
         title: 'Devotion recaps',
-        text: 'A one-page recap of each high school Wednesday devotion, “so you can ask your student about it at dinner or in the car.”',
+        text: 'A one-page recap of each high school Wednesday devotion, so you can ask your student about it at dinner or in the car.',
       },
       {
         chip: { word: 'monthly' },
         title: 'Lions in Prayer',
-        text: '“Parents gather once a month to pray for our students, staff and school.” Meetings are at 8:00 AM on the first Monday of the month.',
+        text: 'Parents gather once a month to pray for the students, staff and school. Meetings are at 8:00 AM on the first Monday of the month.',
       },
     ],
     note: {
