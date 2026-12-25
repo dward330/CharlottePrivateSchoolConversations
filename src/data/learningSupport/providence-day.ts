@@ -90,7 +90,7 @@ export const providenceDay: LearningSupportProgram = {
 
   services: {
     headline:
-      'Every service the school describes, grouped and marked by who delivers it. Learning Specialist support has no published fee; tutoring and therapy are paid to the provider. Pick your child’s need to see what applies.',
+      'Every service the school describes, grouped by type and marked by who delivers it. Learning Specialist support has no published fee; tutoring and therapy are paid to the provider. Pick your child’s need to see what applies.',
     verdicts: {
       read: {
         head: 'Learning Specialists and paid one-on-one tutoring. The school does not name a reading intervention.',
@@ -328,7 +328,7 @@ export const providenceDay: LearningSupportProgram = {
 
   ask: {
     headline:
-      'Twelve questions to take on the tour, covering what the school’s website does not say: prior plans, evaluations, costs, therapy beyond Lower School and support during the school day.',
+      'Twelve questions to take on the tour, on prior plans, evaluations, costs, therapy beyond Lower School and support during the school day.',
     questions: [
       'How do you handle a 504 plan or IEP from a previous school, and who decides what support my child gets?',
       'What documents should we send about a diagnosis or evaluation, and should they come with the application or after enrollment?',

@@ -545,7 +545,7 @@ export const charlotteCatholic: FaithLifeProgram = {
   },
 
   ask: {
-    headline: 'Questions the school’s public pages leave open, to bring to a tour or an interview.',
+    headline: 'Good questions to bring to a tour or an interview.',
     questions: [
       'Beyond the parish voucher for Catholic priority, does the MACS application ask about a family’s faith?',
       'Does a non-Catholic student take the same theology courses?',

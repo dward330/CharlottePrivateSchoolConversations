@@ -252,7 +252,7 @@ export const charlotteLatin: AdmissionsProgram = {
             tag: 'by Jan 15',
             tagKind: 'outline',
             detail:
-              'Optional, and on its own clock: the aid application opens through **Clarity** on **September 15, 2026**. It is due **January 15, 2027** to be considered in the priority round. That is two weeks after this band\'s own application deadline. One application covers every child in the family. Award decisions come on your notification day, **February 26, 2027**.',
+              'Optional, and on its own clock: the aid application opens through **Clarity** on **September 15, 2026**. It is due **January 15, 2027** to be considered in the priority round. Almost two weeks after this band\'s own application deadline. One application covers every child in the family. Award decisions come on your notification day, **February 26, 2027**.',
           },
           {
             title: 'Decision',

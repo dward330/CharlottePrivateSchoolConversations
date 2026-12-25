@@ -355,7 +355,7 @@ export const davidsonDay: LearningSupportProgram = {
 
   ask: {
     headline:
-      'Eleven questions to take on the tour, covering what the school’s site leaves unanswered: rates, prior plans, accommodations, methods, evaluation, therapy and staff.',
+      'Eleven questions to take on the tour, on rates, prior plans, accommodations, methods, evaluation, therapy and staff.',
     questions: [
       'What are the 2026-27 rates for tutoring, academic coaching, social skills groups, speech and occupational therapy, and does financial aid cover any of them?',
       'How is a 504 plan, IEP or prior school’s accommodations plan handled when a student enrolls?',

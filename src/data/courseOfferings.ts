@@ -3333,7 +3333,7 @@ const CANNON: CourseOfferings = {
               title: 'School Counseling',
               tag: 'Gr 1–4',
               description:
-                'The School Counseling webpage helps families with typical challenges and characteristics of children by age and developmental stage.',
+                'The School Counseling webpage explains the typical challenges and characteristics of children by age and developmental stage.',
             },
           ],
         },

@@ -129,3 +129,25 @@ reported on 2026-12-24.
 ## Open questions
 
 - Lines the user wants kept — **default:** none; apply all and say so.
+
+## Implementation notes
+
+### Phase 1 (2026-12-24)
+
+- **Kept lines:** the user gave none. V21187 (Covenant Day's Mock Trial label) was dropped here: the labels beside it all
+  read "Verified — …", so the original stays.
+- **Count:** 417 planned, less V21187, plus X36 to X84, makes 465.
+- **Own read:** every change was read old against new. Reworded: W2, W3, W4 and W6 (their box is tagged NOT PUBLISHED, so the
+  text now says "Ask the school about …"), V4928, V21496, V21618, V8073, V46 and V22773. New rows: X36 (Charlotte
+  Christian's After School box no longer quotes the school), X37 (Country Day's cost label) and X38, X39 ("almost two weeks").
+- **W14 is a correction.** Gaston Day's 2025-2026 profile, opened 2026-12-24 in both copies on its site, says College
+  Counseling reports Honor Code violations "when requested by a college".
+- **V18836:** Country Day's tuition page publishes the three ranges itself (checked 2026-12-24). **V18702:** the figures are the
+  50% cap, worked out per student.
+- **Tuition history:** all three paragraphs changed in their records and were re-ingested. Files whose only change was the
+  "Rebuilt" date or the order were restored.
+- **Checks:** `tsc`, `vite build` and every English gate pass. `check:consistency --report` differs from `main` by one harmless line
+  (another "61 clubs"). `check:metrics` fails on standing advisories, as on `main`. `check:live` fails as expected until
+  Phase 2. `plain_review.mjs` fails guard (d), plus (b), (g), (h), (n), (p) and (r) rows that were each read and are harmless.
+- **Browser:** every change was found on its page, on the printable checklists or in Compare; no overflow, no script error.
+

@@ -94,7 +94,7 @@ export const hickoryGroveChristian: LearningSupportProgram = {
 
   services: {
     headline:
-      'Every service the school’s pages describe, grouped and coded by who delivers it, with the published 2026–27 fee. Pick your child’s need to see what applies.',
+      'Every service the school describes, grouped by type and marked by who delivers it, with the published 2026–27 fee. Pick your child’s need to see what applies.',
     verdicts: {
       read: {
         head: 'Specialized teachers and paid 1:1 or small-group instruction. No reading method is named.',
@@ -324,7 +324,7 @@ export const hickoryGroveChristian: LearningSupportProgram = {
   },
 
   ask: {
-    headline: 'Seven questions to take on the tour, covering what the school’s site leaves unanswered: methods, fees, documentation, grade span, therapy and health staff.',
+    headline: 'Seven questions to take on the tour, on methods, fees, documentation, grade span, therapy and health staff.',
     questions: [
       'Which reading and math methods do ESS teachers use (e.g., Orton-Gillingham, Wilson, structured literacy)?',
       'The 2026–27 fee schedule prints two figures for the HS Instructional Support Class: $4,455 a year and $2,227 “/year.” Is $2,227 the per-semester price?',

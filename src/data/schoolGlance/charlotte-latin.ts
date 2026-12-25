@@ -113,7 +113,7 @@ export const charlotteLatin: SchoolGlanceProgram = {
         icon: 'chart',
         title: 'Students per teacher',
         value: '9:1',
-        text: 'The school’s “Student/Teacher Ratio.” It is not the same as class size.',
+        text: 'The school’s student-to-teacher ratio. It is not the same as class size.',
       },
       {
         icon: 'monitor',

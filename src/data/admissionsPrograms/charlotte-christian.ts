@@ -148,7 +148,7 @@ export const charlotteChristian: AdmissionsProgram = {
     stats: [
       {
         value: 'Jan 2, 2027',
-        label: 'JK/K application deadline — two weeks ahead of everyone else',
+        label: 'JK/K application deadline — almost two weeks ahead of everyone else',
       },
       { value: 'Jan 15, 2027', label: 'Grades 1–12 application deadline' },
       { value: '$100', label: 'application fee — non-refundable, every grade' },
@@ -344,7 +344,7 @@ export const charlotteChristian: AdmissionsProgram = {
             tag: 'by Feb 26',
             tagKind: 'accent',
             detail:
-              'Still the **WPPSI-IV**, not the WISC-V: the instrument changes at **Grade 1 → Grade 2**, one grade later than the deadline changes. Booked directly with a CAIS psychologist from the consortium booklet, with scores sent to Charlotte Christian School.',
+              'Still the **WPPSI-IV**, not the WISC-V: the test changes at **Grade 1 → Grade 2**, one grade later than the deadline changes. Booked directly with a CAIS psychologist from the consortium booklet, with scores sent to Charlotte Christian School.',
           },
           {
             title: 'The on-campus playdate',
@@ -379,7 +379,7 @@ export const charlotteChristian: AdmissionsProgram = {
           },
           {
             action: 'Submit the application and pay the $100 fee',
-            detail: 'The Grades 1–12 deadline, two weeks after the JK/K one.',
+            detail: 'The Grades 1–12 deadline, almost two weeks after the JK/K one.',
             due: 'Jan 15, 2027',
           },
           {

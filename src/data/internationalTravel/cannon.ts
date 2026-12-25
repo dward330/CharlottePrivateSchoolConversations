@@ -295,7 +295,7 @@ export const cannon: InternationalTravelProgram = {
   /* --------------------------------------------- verdict & ask the school -- */
   verdict: {
     headline:
-      "Where the program stands out, and eleven questions the school's website doesn't answer yet — trip costs, aid, selection and safety.",
+      "Where the program stands out, and eleven questions to ask the school — on trip costs, aid, selection and safety.",
     standsOut: {
       summary:
         "Cannon's global program is small and centered on the Upper School. But it offers a Global Studies Certificate with published requirements. Cannon also offers global language learning from Junior Kindergarten.",

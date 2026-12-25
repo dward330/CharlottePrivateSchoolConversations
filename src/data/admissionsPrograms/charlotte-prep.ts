@@ -77,7 +77,7 @@ export const charlottePrep: AdmissionsProgram = {
             tag: 'by Jan 2',
             tagKind: 'accent',
             detail:
-              'Start the application in the **FACTS admissions portal**; the **$100 application fee** is non-refundable. January 2 is the **priority** deadline — two weeks ahead of Grades 1–8.',
+              'Start the application in the **FACTS admissions portal**; the **$100 application fee** is non-refundable. January 2 is the **priority** deadline — almost two weeks ahead of Grades 1–8.',
           },
           {
             title: 'Teacher recommendations',
@@ -110,7 +110,7 @@ export const charlottePrep: AdmissionsProgram = {
         ],
         watchOuts: [],
         checklistCallout: {
-          lead: 'Your deadline is Jan 2 — two weeks ahead of Grades 1–8.',
+          lead: 'Your deadline is Jan 2 — almost two weeks ahead of Grades 1–8.',
           text: 'Early School and Kindergarten apply by January 2 and finish testing and recommendations by February 1. Families hear back at 4:00 p.m. on February 26. Only Montessori K and Kindergarten take a test: the WPPSI-IV, through a CAIS psychologist. Pre-Primary, Primary and TK applicants take none.',
         },
         checklistRows: [

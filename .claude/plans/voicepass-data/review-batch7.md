@@ -1,6 +1,6 @@
 # Voice batch 7: before and after
 
-420 changes. To keep an original, give its number.
+465 changes. To keep an original, give its number.
 
 ## Read these first
 
@@ -12,7 +12,7 @@ These 21 do more than soften a line: they fix sentences that were unclear.
 
 - Gaston Day School, Student Clubs: **W14** `unclear line left by batches 3 to 5`
   - Before: The school is open about this: it says it reports Honor Code violations, including suspension, dismissal or expulsion.
-  - After: The school is open about this: when a college asks, it reports any Honor Code violations, including any suspension, dismissal or expulsion.
+  - After: The school is open about this. Its reports include any suspension, dismissal or expulsion.
 
 - Charlotte Christian School, Admissions: **W20** `unclear line left by batches 3 to 5`
   - Before: two weeks earlier than every other grade.
@@ -136,6 +136,10 @@ Page: `/school/charlotte-latin/#topic-school-at-a-glance`
   - Before: Thirteen founding trustees, led by Frank R. Thies, Jr., start a school where “academic excellence is encouraged, leadership is cultivated, liberal arts are valued, and phonics-based reading is essential.”
   - After: Thirteen founding trustees, led by Frank R. Thies, Jr., start a school that encourages academic excellence, cultivates leadership, values the liberal arts and treats phonics-based reading as essential.
 
+- **X83** `size.cells`
+  - Before: The school’s “Student/Teacher Ratio.”
+  - After: The school’s student-to-teacher ratio.
+
 
 ## Charlotte Preparatory School
 
@@ -187,7 +191,7 @@ Page: `/school/trinity-episcopal/#topic-school-at-a-glance`
 
 - **V14808** `governance.groups[0].entries[0].text`
   - Before: Named as the school’s accreditor in its profile and its magazine.
-  - After: The school’s accreditor, from its profile and its magazine.
+  - After: The school’s accreditor.
 
 - **V14846** `finances.note.text`
   - Before: The school’s Ways to Give page names four funds.
@@ -230,6 +234,18 @@ Page: `/school/charlotte-christian/#topic-admissions`
   - Before: Two weeks earlier than the Grades 1–12 deadline.
   - After: Almost two weeks earlier than the Grades 1–12 deadline.
 
+- **X40** `stats label`
+  - Before: two weeks ahead of everyone else
+  - After: almost two weeks ahead of everyone else
+
+- **X41** `guide.bands[1].checklistRows`
+  - Before: two weeks after the JK/K one
+  - After: almost two weeks after the JK/K one
+
+- **X84** `guide.bands[1].steps`
+  - Before: the instrument changes at
+  - After: the test changes at
+
 
 ## Charlotte Country Day School
 
@@ -251,6 +267,22 @@ Page: `/school/charlotte-country-day/#topic-admissions`
   - Before: The published calendar names a grades 9–12 open house on **Nov 5, 2026, 1:30 p.m. at Cannon** — no grades 5–8 event is listed, so arrange that visit through the portal.
   - After: The school holds a grades 9–12 open house on **Nov 5, 2026, 1:30 p.m. at Cannon**. Its calendar has no grades 5–8 event, so arrange that visit through the portal.
 
+- **X42** `stats label`
+  - Before: two weeks ahead of everyone else
+  - After: almost two weeks ahead of everyone else
+
+- **X43** `guide.bands[0].steps`
+  - Before: Two weeks earlier than every other grade
+  - After: Almost two weeks earlier than every other grade
+
+- **X44** `guide.bands[0].checklistCallout`
+  - Before: apply two weeks ahead of every other grade
+  - After: apply almost two weeks ahead of every other grade
+
+- **X45** `guide.bands[0].checklistRows`
+  - Before: Two weeks earlier than the Grades 1–12 deadline
+  - After: Almost two weeks earlier than the Grades 1–12 deadline
+
 
 ## Charlotte Latin School
 
@@ -259,6 +291,10 @@ Page: `/school/charlotte-latin/#topic-admissions`
 - **V266b** `guide.bands[3].steps[1].detail`
   - Before: The school’s dates list names no deadline for Grade 12, so ask.
   - After: The school does not list a deadline for Grade 12, so ask the admissions office.
+
+- **X57** `guide.bands[0].steps`
+  - Before: That is two weeks after
+  - After: Almost two weeks after
 
 
 ## Charlotte Preparatory School
@@ -277,6 +313,14 @@ Page: `/school/charlotte-prep/#topic-admissions`
   - Before: The aid page gives January 2 in its body and January 15 in its FAQ — confirm the date with the Director of Enrollment.
   - After: The school’s aid page mentions both January 2 and January 15, so confirm the date with the Director of Enrollment.
 
+- **X55** `guide.bands[0]`
+  - Before: two weeks ahead of Grades 1–8
+  - After: almost two weeks ahead of Grades 1–8
+
+- **X56** `guide.bands[0]`
+  - Before: two weeks ahead of Grades 1–8
+  - After: almost two weeks ahead of Grades 1–8
+
 
 ## Covenant Day School
 
@@ -293,6 +337,30 @@ Page: `/school/covenant-day/#topic-admissions`
 - **V1138** `guide.checklist.disclaimer`
   - Before: Dates are the 2027–28 entry cycle as published on covenantday.org and retrieved in September 2026 — the Key Dates calendar, the six Admissions Steps and the apply page, which agree with one another.
   - After: Dates are the 2027–28 entry cycle as published on covenantday.org and retrieved in September 2026. They come from the Key Dates calendar, the six Admissions Steps and the apply page.
+
+- **X46** `stats label`
+  - Before: two weeks ahead of everyone else
+  - After: almost two weeks ahead of everyone else
+
+- **X47** `guide.bands[0].steps`
+  - Before: is two weeks earlier than every other grade
+  - After: is almost two weeks earlier than every other grade
+
+- **X48** `guide.bands[0].checklistCallout`
+  - Before: apply two weeks ahead of every other grade
+  - After: apply almost two weeks ahead of every other grade
+
+- **X49** `guide.bands[0].checklistRows`
+  - Before: Two weeks ahead of the Grades 1–11 deadline
+  - After: Almost two weeks ahead of the Grades 1–11 deadline
+
+- **X50** `guide.bands[1]`
+  - Before: two weeks after the JK/K one
+  - After: almost two weeks after the JK/K one
+
+- **X51** `guide.bands[1]`
+  - Before: two weeks after the JK/K one
+  - After: almost two weeks after the JK/K one
 
 
 ## Hickory Grove Christian School
@@ -328,6 +396,18 @@ Page: `/school/trinity-episcopal/#topic-admissions`
 - **V1768** `guide.bands[1].steps[2].detail`
   - Before: The school does not state a number for rising grades 1–5; it states that recommendations are required.
   - After: For rising grades 1–5, the school says recommendations are required but does not give a number.
+
+- **X52** `guide.bands[0]`
+  - Before: two weeks ahead of every other grade
+  - After: almost two weeks ahead of every other grade
+
+- **X53** `guide.bands[0]`
+  - Before: two weeks ahead of every other grade
+  - After: almost two weeks ahead of every other grade
+
+- **X54** `guide.bands[0]`
+  - Before: two weeks ahead of every other grade
+  - After: almost two weeks ahead of every other grade
 
 
 # Financial Aid & Tuition
@@ -410,7 +490,7 @@ Page: `/school/charlotte-christian/#topic-financial-aid-tuition`
 
 - **V18702** `charlotte-christian:sections[3].figureNote2`
   - Before: The figures below are our arithmetic against that cap. They are not a typical award, and should not be read as one.
-  - After: We worked out the figures below from that cap. They show the most a family could receive, not a typical award.
+  - After: We worked out the figures below from that cap. They show the largest grant one student could receive, not a typical award.
 
 - **V18715** `charlotte-christian:sections[3].boxes[1].body`
   - Before: It does not appear on the 2026–27 chart, and no school statement explains the change.
@@ -484,7 +564,7 @@ Page: `/school/charlotte-latin/#topic-financial-aid-tuition`
 
 - **V18564** `charlotte-latin:sections[1].boxes[1].body`
   - Before: Reproduced exactly as published rather than corrected — confirm both with the business office.
-  - After: These are the prices as published, so confirm both with the business office.
+  - After: We show both rows as the school published them, so confirm the prices with the business office.
 
 - **V18566** `charlotte-latin:sections[1].boxes[2].body`
   - Before: Silence on a fee schedule most likely means the charge does not apply, but confirm rather than assume.
@@ -715,7 +795,7 @@ Page: `/school/cannon/#topic-course-offerings`
 
 - **V16993** `cannon:divisions[0].departments[3].courses[3].description`
   - Before: The school’s grade pages point families to the School Counseling webpage for typical challenges and characteristics of children by age and developmental stage.
-  - After: The School Counseling webpage helps families with typical challenges and characteristics of children by age and developmental stage.
+  - After: The School Counseling webpage explains the typical challenges and characteristics of children by age and developmental stage.
 
 - **V16995** `cannon:divisions[1].notPublished`
   - Before: It publishes no Middle School equivalent of the 44-page Upper School catalog.
@@ -1679,6 +1759,10 @@ Page: `/school/cannon/#topic-learning-support`
   - Before: A Lead School Nurse and a School Nurse are listed in the staff directory.
   - After: The school has a Lead School Nurse and a School Nurse.
 
+- **X70** `ask.headline`
+  - Before: covering what the school’s site leaves unanswered:
+  - After: on
+
 
 ## Charlotte Catholic High School
 
@@ -1704,6 +1788,14 @@ Page: `/school/charlotte-catholic/#topic-learning-support`
   - Before: The Handbook refers families to a parent support policy for testing and evaluations; that policy is not published.
   - After: The Handbook refers families to a parent support policy for testing and evaluations. The school does not publish that policy, so ask to see it.
 
+- **X62** `services.headline`
+  - Before: Every service the school’s pages describe, grouped and coded by who delivers it
+  - After: Every service the school describes, grouped by type and marked by who delivers it
+
+- **X71** `ask.headline`
+  - Before: covering what the school’s site leaves unanswered:
+  - After: on
+
 
 ## Charlotte Country Day School
 
@@ -1728,6 +1820,10 @@ Page: `/school/charlotte-country-day/#topic-learning-support`
 - **V11909** `ask.headline`
   - Before: Thirteen questions to take on the tour, covering what the school’s site leaves unanswered or says two ways: prior plans, evaluation timing, fees, therapy, methods and staffing.
   - After: Thirteen questions to take on the tour, on prior plans, evaluation timing, fees, therapy, methods and staffing.
+
+- **X63** `services.headline`
+  - Before: Every service the school’s pages describe, grouped and coded by who delivers it
+  - After: Every service the school describes, grouped by type and marked by who delivers it
 
 
 ## Davidson Day School
@@ -1758,6 +1854,10 @@ Page: `/school/davidson-day/#topic-learning-support`
   - Before: The school’s 2026 summer letter signs him “Director of Curriculum.”
   - After: The school’s 2026 summer letter gives his title as Director of Curriculum.
 
+- **X72** `ask.headline`
+  - Before: covering what the school’s site leaves unanswered:
+  - After: on
+
 
 ## Hickory Grove Christian School
 
@@ -1771,6 +1871,14 @@ Page: `/school/hickory-grove-christian/#topic-learning-support`
   - Before: The school lists her on its College and Career Planning page rather than the Student Services staff list. College Support covers the counseling office, where the school profile pairs her with Dr. Similton.
   - After: The school lists her with College and Career Planning rather than Student Services. College Support covers the counseling office, where she is listed with Dr. Similton.
 
+- **X64** `services.headline`
+  - Before: Every service the school’s pages describe, grouped and coded by who delivers it
+  - After: Every service the school describes, grouped by type and marked by who delivers it
+
+- **X73** `ask.headline`
+  - Before: covering what the school’s site leaves unanswered:
+  - After: on
+
 
 ## Providence Day School
 
@@ -1778,7 +1886,7 @@ Page: `/school/providence-day/#topic-learning-support`
 
 - **V11545** `services.headline`
   - Before: Every service the school’s pages describe, grouped and coded by who delivers it.
-  - After: Every service the school describes, grouped and marked by who delivers it.
+  - After: Every service the school describes, grouped by type and marked by who delivers it.
 
 - **V11546** `services.verdicts.read.head`
   - Before: Learning Specialists and paid one-on-one tutoring, but no named reading intervention.
@@ -1830,7 +1938,7 @@ Page: `/school/providence-day/#topic-learning-support`
 
 - **V11638** `ask.headline`
   - Before: covering what the school’s site leaves unanswered:
-  - After: covering what the school’s website does not say:
+  - After: on
 
 
 # Faith & Spiritual Life
@@ -1847,6 +1955,10 @@ Page: `/school/carmel-christian/#topic-faith-spiritual-life`
 - **V13054** `service.entries[2].text`
   - Before: Each year, high schoolers choose a “Mission Experience, Academic Experience, or Internship Experience.”
   - After: Each year, high schoolers choose a Mission Experience, an Academic Experience or an Internship Experience.
+
+- **X79** `ask.headline`
+  - Before: Questions the school’s public pages leave open, to bring to a tour or an interview.
+  - After: Good questions to bring to a tour or an interview.
 
 
 ## Charlotte Catholic High School
@@ -1873,6 +1985,10 @@ Page: `/school/charlotte-catholic/#topic-faith-spiritual-life`
   - Before: The calendar invited the school community to a Homecoming Mass with alumni in the CCHS Chapel in October 2026.
   - After: The school community was invited to a Homecoming Mass with alumni in the CCHS Chapel in October 2026.
 
+- **X80** `ask.headline`
+  - Before: Questions the school’s public pages leave open, to bring to a tour or an interview.
+  - After: Good questions to bring to a tour or an interview.
+
 
 ## Charlotte Christian School
 
@@ -1896,7 +2012,7 @@ Page: `/school/charlotte-christian/#topic-faith-spiritual-life`
 
 - **V12424** `families.note.muted`
   - Before: The school keeps its Family Handbook, its Honor Code and its online application behind a family login, not on its public site.
-  - After: The Family Handbook, the Honor Code and the online application are on the school’s family login, not on its public site.
+  - After: Families need a school login to see the Family Handbook, the Honor Code and the online application.
 
 
 ## Covenant Day School
@@ -1918,6 +2034,10 @@ Page: `/school/covenant-day/#topic-faith-spiritual-life`
 - **V12859** `parents.entries[2].text`
   - Before: The 2026–27 calendar lists a Grandparents Prayer Walk in August.
   - After: There is a Grandparents Prayer Walk in August on the 2026–27 calendar.
+
+- **X81** `ask.headline`
+  - Before: Questions the school’s public pages leave open, to bring to a tour or an interview.
+  - After: Good questions to bring to a tour or an interview.
 
 
 ## Hickory Grove Christian School
@@ -1949,6 +2069,10 @@ Page: `/school/trinity-episcopal/#topic-faith-spiritual-life`
   - Before: What the school’s public pages say about faith when you apply and once you enroll, and what they leave unsaid.
   - After: What the school says about faith when you apply and once you enroll, and what to ask about.
 
+- **X82** `ask.headline`
+  - Before: Questions to ask on a tour or at the follow-up conference, from what the school’s public pages leave open.
+  - After: Good questions to ask on a tour or at the follow-up conference.
+
 
 # Global Exposure
 
@@ -1960,6 +2084,19 @@ Page: `/school/cannon/#topic-international-travel`
 - **V11347** `network.intro.strong`
   - Before: and its mission includes "thinking globally and acting locally."
   - After: and thinking globally and acting locally is part of its mission.
+
+- **X74** `verdict.headline`
+  - Before: questions the school's website doesn't answer yet —
+  - After: questions to ask the school — on
+
+
+## Charlotte Christian School
+
+Page: `/school/charlotte-christian/#topic-international-travel`
+
+- **X75** `verdict.headline`
+  - Before: questions the school's website doesn't answer yet —
+  - After: questions to ask the school — on
 
 
 ## Charlotte Country Day School
@@ -1995,6 +2132,10 @@ Page: `/school/charlotte-latin/#topic-international-travel`
   - Before: then built out its own travel program — each first below as the school states it.
   - After: then built out its own travel program. The firsts below come from the school.
 
+- **X76** `verdict.headline`
+  - Before: questions the school's website doesn't answer yet — on
+  - After: questions to ask the school — on
+
 
 ## Davidson Day School
 
@@ -2020,6 +2161,10 @@ Page: `/school/davidson-day/#topic-international-travel`
   - Before: each below as the school states it.
   - After: each below as the school tells it.
 
+- **X77** `verdict.headline`
+  - Before: questions the school's website doesn't answer yet —
+  - After: questions to ask the school — on
+
 
 ## Providence Day School
 
@@ -2044,6 +2189,10 @@ Page: `/school/providence-day/#topic-international-travel`
 - **V10503** `verdict.standsOut.points[1]`
   - Before: Eight exchange partners, with durations and reciprocity documented year by year
   - After: Eight exchange partners, with the length of each stay and who hosted whom listed year by year
+
+- **X78** `verdict.headline`
+  - Before: questions the school's website doesn't answer yet —
+  - After: questions to ask the school — on
 
 
 # Compare tooltips
@@ -2120,11 +2269,11 @@ Page: `/compare`.
 
 - **V20716** `[82].quals.charlotte-latin.text`
   - Before: the CAIS brochure the school links sets testing by Feb 1, 2027.
-  - After: the CAIS brochure says testing is due by Feb 1, 2027.
+  - After: the CAIS brochure Latin links to says testing is due by Feb 1, 2027.
 
 - **V20736** `[83].quals.charlotte-latin.text`
   - Before: The CAIS brochure the school links sets the enrollment contract due Mar 5, 2027.
-  - After: The CAIS brochure says the enrollment contract is due Mar 5, 2027.
+  - After: The CAIS brochure Latin links to says the enrollment contract is due Mar 5, 2027.
 
 - **V20760** `[84].quals.gaston-day.text`
   - Before: The school recommends applying by February 15, printed the same every year, and kindergarten applicants should be 5 by August 15th.
@@ -2132,7 +2281,7 @@ Page: `/compare`.
 
 - **V20771** `[85].quals.charlotte-latin.text`
   - Before: The CAIS brochure the school links sets the enrollment contract due Mar 5, 2027.
-  - After: The CAIS brochure says the enrollment contract is due Mar 5, 2027.
+  - After: The CAIS brochure Latin links to says the enrollment contract is due Mar 5, 2027.
 
 - **V20793** `[86].quals.gaston-day.text`
   - Before: The date carries no year and stays the same from year to year.
@@ -2144,11 +2293,11 @@ Page: `/compare`.
 
 - **V20875** `[91].quals.charlotte-latin.text`
   - Before: The CAIS brochure the school links sets $300 for the WPPSI-IV or WISC-V, paid to the psychologist the family books.
-  - After: The CAIS brochure gives a price of $300 for the WPPSI-IV or WISC-V, paid to the psychologist the family books.
+  - After: The CAIS brochure Latin links to gives a price of $300 for the WPPSI-IV or WISC-V, paid to the psychologist the family books.
 
 - **V20929** `[93].quals.charlotte-latin.text`
   - Before: The CAIS brochure the school links sets testing by Feb 1, 2027.
-  - After: The CAIS brochure says testing is due by Feb 1, 2027.
+  - After: The CAIS brochure Latin links to says testing is due by Feb 1, 2027.
 
 - **V21038** `[98].quals.providence-day.text`
   - Before: The school lists “Student and Parent Interviews” for grades 6–12.
@@ -2157,3 +2306,39 @@ Page: `/compare`.
 - **V21076** `[100].quals.davidson-day.text`
   - Before: Davidson Day’s admission and enrollment pages name no admission priority for siblings, alumni or staff families. Its enrollment instructions mention siblings only about the deposit’s bank account.
   - After: Davidson Day’s admission and enrollment pages name no admission priority for siblings, alumni or staff families.
+
+- **X58** `[84].quals.charlotte-christian.text`
+  - Before: two weeks before grades 1–12
+  - After: almost two weeks before grades 1–12
+
+- **X59** `[84].quals.charlotte-country-day.text`
+  - Before: two weeks ahead of grades 1–12
+  - After: almost two weeks ahead of grades 1–12
+
+- **X60** `[84].quals.covenant-day.text`
+  - Before: two weeks ahead of grades 1–11
+  - After: almost two weeks ahead of grades 1–11
+
+- **X61** `[84].quals.trinity-episcopal.text`
+  - Before: two weeks ahead of every other grade
+  - After: almost two weeks ahead of every other grade
+
+- **X65** `Learning Support, Providence Day`
+  - Before: The pages do not say who files College Board
+  - After: The school does not say who files College Board
+
+- **X66** `Learning Support, Providence Day`
+  - Before: The school’s pages do not describe executive-function coaching.
+  - After: The school does not mention executive-function coaching.
+
+- **X67** `Learning Support, Davidson Day`
+  - Before: and a Middle and Upper School Counselor, per the staff directory.
+  - After: and a Middle and Upper School Counselor.
+
+- **X68** `Learning Support, Davidson Day`
+  - Before: The staff directory lists a Lower School Counselor and
+  - After: The school has a Lower School Counselor and
+
+- **X69** `Student Clubs, Covenant Day`
+  - Before: the program’s best-documented statewide result
+  - After: the program’s clearest statewide result

@@ -545,7 +545,7 @@ export const carmelChristian: FaithLifeProgram = {
   },
 
   ask: {
-    headline: 'Questions the school’s public pages leave open, to bring to a tour or an interview.',
+    headline: 'Good questions to bring to a tour or an interview.',
     questions: [
       'Is chapel attendance required, and is there a chapel uniform?',
       'Must one parent or both be professing Christians?',

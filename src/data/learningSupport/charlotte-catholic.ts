@@ -141,7 +141,7 @@ export const charlotteCatholic: LearningSupportProgram = {
 
   services: {
     headline:
-      'Every service the school’s pages describe, grouped and coded by who delivers it. Academic Achievement has no published fee; the Options Program has its own tuition rate. Pick your child’s need to see what applies.',
+      'Every service the school describes, grouped by type and marked by who delivers it. Academic Achievement has no published fee; the Options Program has its own tuition rate. Pick your child’s need to see what applies.',
     verdicts: {
       read: {
         head: 'Accommodations and small-group support, but no named reading method.',
@@ -409,7 +409,7 @@ export const charlotteCatholic: LearningSupportProgram = {
 
   ask: {
     headline:
-      'Thirteen questions to take on the tour, covering what the school’s site leaves unanswered: fees, prior plans, who decides, therapy, intervention methods and testing dates.',
+      'Thirteen questions to take on the tour, on fees, prior plans, who decides, therapy, intervention methods and testing dates.',
     questions: [
       'Is there a fee for the Academic Achievement Program, or is it included in tuition?',
       'Options Program tuition does not include the $1,995 family capital fee or enrollment fees. Are there other Options costs?',

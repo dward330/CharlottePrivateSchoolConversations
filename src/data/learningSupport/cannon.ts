@@ -354,7 +354,7 @@ export const cannon: LearningSupportProgram = {
   },
 
   ask: {
-    headline: 'Eight questions to take on the tour, covering what the school’s site leaves unanswered: fees, prior plans, methods, therapy, staff and timing.',
+    headline: 'Eight questions to take on the tour, on fees, prior plans, methods, therapy, staff and timing.',
     questions: [
       'Is there a fee for Learning Support, Upper School academic coaching or Middle School coaching, and does financial aid cover it?',
       'How is a 504 plan, IEP or prior school’s accommodations plan treated before the Learning Plan is written?',

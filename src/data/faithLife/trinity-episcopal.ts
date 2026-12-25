@@ -480,7 +480,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
   },
 
   ask: {
-    headline: 'Questions to ask on a tour or at the follow-up conference, from what the school’s public pages leave open.',
+    headline: 'Good questions to ask on a tour or at the follow-up conference.',
     questions: [
       'Is chapel required for every student? Can a family opt a child out of chapel or Faith Studies?',
       'Does the online application or the follow-up conference ask about our faith or church?',

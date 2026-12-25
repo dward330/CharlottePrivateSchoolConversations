@@ -751,7 +751,7 @@ export const charlotteLatin: InternationalTravelProgram = {
   /* --------------------------------------------- verdict & ask the school -- */
   verdict: {
     headline:
-      "Where the program stands out, and ten questions the school's website doesn't answer yet — on 2025–26 trips, aid, chaperones and scale.",
+      "Where the program stands out, and ten questions to ask the school — on 2025–26 trips, aid, chaperones and scale.",
     standsOut: {
       summary:
         'Latin stands out for the depth of its sister-school network. It has had seven partners since 1989, with homestays both ways and hosting in return. It also publishes how travel works: who can go, how students are chosen, a sign-up calendar and its safety provider.',

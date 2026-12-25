@@ -386,7 +386,7 @@ export const covenantDay: FaithLifeProgram = {
   },
 
   ask: {
-    headline: 'Questions the school’s public pages leave open, to bring to a tour or an interview.',
+    headline: 'Good questions to bring to a tour or an interview.',
     questions: [
       'What day and time is chapel for each division, and can parents attend?',
       'Is chapel attendance required?',

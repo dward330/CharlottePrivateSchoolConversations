@@ -785,7 +785,7 @@ const CHARLOTTE_CHRISTIAN: FinancialAidReport = {
       tag: 'AID CAPPED AT 50% OF TUITION',
       figureCaption: 'The published 50% ceiling, by band',
       figureNote2:
-        "The school states grants will not exceed 50% of tuition, so that aid reaches as many families as possible. We worked out the figures below from that cap. They show the most a family could receive, not a typical award.",
+        "The school states grants will not exceed 50% of tuition, so that aid reaches as many families as possible. We worked out the figures below from that cap. They show the largest grant one student could receive, not a typical award.",
       ladder: [
         { gift: 'Early Ed', share: 50, detail: 'ceiling · $10,650/yr' },
         { gift: 'Lower', share: 50, detail: 'ceiling · $11,647.50/yr' },
@@ -1452,7 +1452,7 @@ const CHARLOTTE_LATIN: FinancialAidReport = {
         },
         {
           title: "Hawks' Club — two rows break their own pattern",
-          body: 'Per-semester, TK–5, 2026–27. Three of five rows scale exactly with their own one-day rate; two do not. TK/K 1:30–4:30 p.m.: $635 a semester for one day a week implies $2,540 for four days and $3,175 for five. The table prints **$2300** and **$2,540**. Grades 1–5 2:55–4:30 p.m.: $295 a semester for one day a week implies $1,180 for four days. The table prints **$1,880**. These are the prices as published, so confirm both with the business office.',
+          body: 'Per-semester, TK–5, 2026–27. Three of five rows scale exactly with their own one-day rate; two do not. TK/K 1:30–4:30 p.m.: $635 a semester for one day a week implies $2,540 for four days and $3,175 for five. The table prints **$2300** and **$2,540**. Grades 1–5 2:55–4:30 p.m.: $295 a semester for one day a week implies $1,180 for four days. The table prints **$1,880**. We show both rows as the school published them, so confirm the prices with the business office.',
         },
         {
           tag: 'NOT LISTED, SO NOT COUNTED AS A CHARGE',

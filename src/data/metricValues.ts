@@ -1952,7 +1952,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'covenant-day': {
         kind: 'scope',
-        text: 'A courtroom artist on the Covenant Day Blue Mock Trial team won the NC Mock Trial courtroom-artist regional (Hickory). The same student was the 2025 State Champion Courtroom Artist runner-up, the program’s best-documented statewide result.',
+        text: 'A courtroom artist on the Covenant Day Blue Mock Trial team won the NC Mock Trial courtroom-artist regional (Hickory). The same student was the 2025 State Champion Courtroom Artist runner-up, the program’s clearest statewide result.',
       },
       'providence-day': {
         kind: 'scope',
@@ -3732,7 +3732,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'davidson-day': {
         kind: 'scope',
-        text: 'A Lower School Counselor and a Middle and Upper School Counselor, per the staff directory.',
+        text: 'A Lower School Counselor and a Middle and Upper School Counselor.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
@@ -3940,7 +3940,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'providence-day': {
         kind: 'scope',
-        text: 'The school’s pages do not describe executive-function coaching.',
+        text: 'The school does not mention executive-function coaching.',
       },
     },
   },
@@ -4140,7 +4140,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'providence-day': {
         kind: 'scope',
-        text: 'Requested through the Learning Specialists, for classroom and standardized tests. The pages do not say who files College Board and ACT requests.',
+        text: 'Requested through the Learning Specialists, for classroom and standardized tests. The school does not say who files College Board and ACT requests.',
       },
     },
   },
@@ -4331,7 +4331,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'davidson-day': {
         kind: 'scope',
-        text: 'The staff directory lists a Lower School Counselor and a Middle and Upper School Counselor.',
+        text: 'The school has a Lower School Counselor and a Middle and Upper School Counselor.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
@@ -4500,7 +4500,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-latin': {
         kind: 'school',
-        text: 'Only the application is due by this date; the CAIS brochure says testing is due by Feb 1, 2027. No age or birthday cutoff is published, so families ask admissions where their child falls.',
+        text: 'Only the application is due by this date; the CAIS brochure Latin links to says testing is due by Feb 1, 2027. No age or birthday cutoff is published, so families ask admissions where their child falls.',
       },
       'charlotte-prep': {
         kind: 'school',
@@ -4575,7 +4575,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-latin': {
         kind: 'school',
-        text: 'This is the school’s notification day for TK and Kindergarten, and financial aid award decisions come the same day. The CAIS brochure says the enrollment contract is due Mar 5, 2027.',
+        text: 'This is the school’s notification day for TK and Kindergarten, and financial aid award decisions come the same day. The CAIS brochure Latin links to says the enrollment contract is due Mar 5, 2027.',
       },
       'charlotte-prep': {
         kind: 'school',
@@ -4647,11 +4647,11 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-christian': {
         kind: 'school',
-        text: 'The application and $100 fee are due by this CAIS priority date, two weeks before grades 1–12. The teacher recommendation follows by Jan 15, 2027 and CAIS testing by Feb 1, 2027.',
+        text: 'The application and $100 fee are due by this CAIS priority date, almost two weeks before grades 1–12. The teacher recommendation follows by Jan 15, 2027 and CAIS testing by Feb 1, 2027.',
       },
       'charlotte-country-day': {
         kind: 'school',
-        text: 'The application form and $100 fee are due by this date, two weeks ahead of grades 1–12. CAIS testing and the child’s classroom visit follow by Feb 1, 2027.',
+        text: 'The application form and $100 fee are due by this date, almost two weeks ahead of grades 1–12. CAIS testing and the child’s classroom visit follow by Feb 1, 2027.',
       },
       'charlotte-latin': {
         kind: 'school',
@@ -4663,7 +4663,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'covenant-day': {
         kind: 'school',
-        text: 'The application and $100 fee are due by this priority date, two weeks ahead of grades 1–11. A child should be five by June 1, 2027 to apply for kindergarten.',
+        text: 'The application and $100 fee are due by this priority date, almost two weeks ahead of grades 1–11. A child should be five by June 1, 2027 to apply for kindergarten.',
       },
       'davidson-day': {
         kind: 'school',
@@ -4683,7 +4683,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'trinity-episcopal': {
         kind: 'school',
-        text: 'The application and $100 fee are due through the FACTS portal, two weeks ahead of every other grade. Recommendations and WPPSI-IV testing are due February 1, 2027.',
+        text: 'The application and $100 fee are due through the FACTS portal, almost two weeks ahead of every other grade. Recommendations and WPPSI-IV testing are due February 1, 2027.',
       },
     },
   },
@@ -4740,7 +4740,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-latin': {
         kind: 'school',
-        text: 'Admission and financial aid award decisions both come on this notification day. The CAIS brochure says the enrollment contract is due Mar 5, 2027.',
+        text: 'Admission and financial aid award decisions both come on this notification day. The CAIS brochure Latin links to says the enrollment contract is due Mar 5, 2027.',
       },
       'charlotte-prep': {
         kind: 'school',
@@ -5238,7 +5238,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-latin': {
         kind: 'school',
-        text: 'The CAIS brochure gives a price of $300 for the WPPSI-IV or WISC-V, paid to the psychologist the family books. From Grade 5 the test is the ISEE, registered through the Educational Records Bureau instead.',
+        text: 'The CAIS brochure Latin links to gives a price of $300 for the WPPSI-IV or WISC-V, paid to the psychologist the family books. From Grade 5 the test is the ISEE, registered through the Educational Records Bureau instead.',
       },
       'charlotte-prep': {
         kind: 'school',
@@ -5412,7 +5412,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-latin': {
         kind: 'school',
-        text: 'The family books a CAIS psychologist in advance and asks that scores go to the school. The CAIS brochure says testing is due by Feb 1, 2027.',
+        text: 'The family books a CAIS psychologist in advance and asks that scores go to the school. The CAIS brochure Latin links to says testing is due by Feb 1, 2027.',
       },
       'charlotte-prep': {
         kind: 'school',

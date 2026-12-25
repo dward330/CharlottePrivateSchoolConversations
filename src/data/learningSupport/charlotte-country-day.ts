@@ -136,7 +136,7 @@ export const charlotteCountryDay: LearningSupportProgram = {
 
   services: {
     headline:
-      'Every service the school’s pages describe, grouped and coded by who delivers it. Learning-support sessions and coaching are billed per session; speech and occupational therapy come from independent providers on campus. Pick your child’s need to see what applies.',
+      'Every service the school describes, grouped by type and marked by who delivers it. Learning-support sessions and coaching are billed per session; speech and occupational therapy come from independent providers on campus. Pick your child’s need to see what applies.',
     verdicts: {
       read: {
         head: 'One-on-one Orton-Gillingham-based support in the Lower School, and small reading groups in K–1.',

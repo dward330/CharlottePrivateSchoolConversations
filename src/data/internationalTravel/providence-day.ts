@@ -792,7 +792,7 @@ export const providenceDay: InternationalTravelProgram = {
   /* --------------------------------------------- verdict & ask the school -- */
   verdict: {
     headline:
-      "Where the program stands out, and eight questions the school's website doesn't answer yet — Middle School trips, aid, selection and safety.",
+      "Where the program stands out, and eight questions to ask the school — on Middle School trips, aid, selection and safety.",
     standsOut: {
       summary:
         'Providence Day stands out for its credential (the GSD), its Round Square network and the breadth of its reciprocal exchanges.',

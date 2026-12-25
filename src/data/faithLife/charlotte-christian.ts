@@ -455,7 +455,7 @@ export const charlotteChristian: FaithLifeProgram = {
       strong: 'Teachers and staff must share the faith.',
       text: '“All individuals applying for employment must be willing to serve Christ in the daily performance of their duties and to fully support our statement of faith.”',
       muted:
-        'The Family Handbook, the Honor Code and the online application are on the school’s family login, not on its public site.',
+        'Families need a school login to see the Family Handbook, the Honor Code and the online application.',
     },
     sources: [APPLY, QUESTIONNAIRE, FOCUS, BELIEVE, CAROLINA_POINT, WINDY_GAP, EMPLOYMENT, PARENTS_HUB],
     verify: [

@@ -272,7 +272,7 @@ export const trinityEpiscopal: SchoolGlanceProgram = {
           {
             chip: { word: 'accredited' },
             title: 'Southern Association of Independent Schools (SAIS)',
-            text: 'The school’s accreditor, from its profile and its magazine.',
+            text: 'The school’s accreditor.',
           },
           {
             chip: { word: 'member' },

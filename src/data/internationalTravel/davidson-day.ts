@@ -439,7 +439,7 @@ export const davidsonDay: InternationalTravelProgram = {
   /* --------------------------------------------- verdict & ask the school -- */
   verdict: {
     headline:
-      "Where the program stands out, and fourteen questions the school's website doesn't answer yet — trip costs, aid, grades and safety.",
+      "Where the program stands out, and fourteen questions to ask the school — on trip costs, aid, grades and safety.",
     standsOut: {
       summary:
         "Davidson Day's global program is unusual: its travel is archaeology research, not touring. Students dig with professionals in Spain, Portugal and Belize. They present their findings at university conferences. The digs and conferences are part of a two-year Upper School research distinction.",

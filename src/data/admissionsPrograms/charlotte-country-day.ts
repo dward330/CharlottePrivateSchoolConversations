@@ -71,7 +71,7 @@ export const charlotteCountryDay: AdmissionsProgram = {
       // The 'grade bands' count tile was removed by request (2026-08-31) — not a data gap.
       {
         value: 'Jan 2, 2027',
-        label: 'JK/K application deadline — two weeks ahead of everyone else',
+        label: 'JK/K application deadline — almost two weeks ahead of everyone else',
       },
       { value: 'Jan 15, 2027', label: 'Grades 1–12 application deadline' },
       { value: '10%', label: 'enrollment deposit — of tuition, credited toward it' },
@@ -130,7 +130,7 @@ export const charlotteCountryDay: AdmissionsProgram = {
             tag: 'by Jan 2',
             tagKind: 'accent',
             detail:
-              'Two weeks earlier than every other grade. The application includes a required $100 fee.',
+              'Almost two weeks earlier than every other grade. The application includes a required $100 fee.',
           },
           {
             title: 'Teacher recommendation(s)',
@@ -171,7 +171,7 @@ export const charlotteCountryDay: AdmissionsProgram = {
         checklistCallout: {
           lead: 'Your deadline is Jan 2.', // trimmed from '…, not Jan 15.' by user request, 2026-08-31
           // 'after the application, which is correct and not a misprint' aside removed by user request, 2026-08-31.
-          text: "Junior Kindergarten and Kindergarten apply two weeks ahead of every other grade, and hear back six weeks earlier. The teacher recommendation is due Jan 15.",
+          text: "Junior Kindergarten and Kindergarten apply almost two weeks ahead of every other grade, and hear back six weeks earlier. The teacher recommendation is due Jan 15.",
         },
         checklistRows: [
           {
@@ -191,7 +191,7 @@ export const charlotteCountryDay: AdmissionsProgram = {
           },
           {
             action: 'Submit the application and pay the $100 fee',
-            detail: 'Two weeks earlier than the Grades 1–12 deadline.',
+            detail: 'Almost two weeks earlier than the Grades 1–12 deadline.',
             due: 'Jan 2, 2027',
           },
           {
