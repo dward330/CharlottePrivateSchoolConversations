@@ -1,11 +1,11 @@
 ---
 name: daychart
 title: Providence Day's Bus Routes & Stops card becomes the Day chart, and /transportation-and-carpool learns it as a standard layout
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-25
 branch: feat/daychart
-prs: []
+prs: [653]
 ---
 
 # The Day chart for pickup areas with times and no stop order
