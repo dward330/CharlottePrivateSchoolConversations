@@ -1,7 +1,7 @@
 ---
 name: voicepass7
 title: Speak with the school, milder lines 2 of 2 — Financial Aid, After School, Clubs, Learning Support, Faith, Admissions and the smaller areas
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-24
 branch: feat/voicepass7
@@ -153,3 +153,23 @@ reported on 2026-12-24.
   Phase 2. `plain_review.mjs` fails guard (d), plus (b), (g), (h), (n), (p) and (r) rows that were each read and are harmless.
 - **Browser:** every change was found on its page, on the printable checklists or in Compare; no overflow, no script error.
 
+### Adversarial review 2026-12-24
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|--:|--:|--:|--:|--:|
+| 1 | 12 | 11 | 1 | 11 | 0 |
+| 2 (on the pass-1 fixes) | 3 | 3 | 0 | 3 | 0 |
+| 3 (on the pass-2 fixes) | 0 | 0 | 0 | 0 | 0 |
+
+Pass 4 was skipped: pass 3 found nothing, so nothing changed after it. Nothing is open, and every fix was re-reviewed.
+
+Pass 1, in the reviewer's numbers. Fixed: (1) Charlotte Christian's stat tile and Compare cell still said "two weeks"; (2) the
+same January 2 to January 15 gap at four more schools and in three Compare cells; (3) one Learning Support headline in three
+wordings; (4) Compare cells that kept the wording their card had lost; (6) Charlotte Christian's aid ceilings are per student, not
+per family; (7) question headlines softened at only some schools; (8) four stiff or unclear lines; (9) a Gaston Day subhead that
+repeated its headline; (10) V21187 and the count missing here; (11) five Charlotte Latin Compare cells that no longer said the
+school links to the brochure; (12) two small leftovers. Rejected: (5) retitling "The program, in the school's words" at Charlotte
+Latin and Trinity, because both boxes still quote the school (batch 4's rule).
+
+Pass 2, all fixed: (1) a Charlotte Latin aid sentence a pass-1 fix had left without a subject; (2) two Faith question headlines
+still in the old wording; (3) these notes did not say what X40 onward are.
