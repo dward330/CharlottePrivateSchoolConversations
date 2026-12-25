@@ -15,7 +15,7 @@
  *   2. COMPARE — every fare amount, late-bus time and deadline date in `compare`
  *      appears char-for-char on a card, each fare's school year too, and
  *      `busService.routes` equals the number of timed route rows. A school that
- *      publishes places but no times (`areas`, plan `transportcannon`) has no rows
+ *      publishes places but no order (`areas`, plan `transportcannon`) has no rows
  *      to count, so its routes card must print the count: "14 bus routes";
  *   3. TIMES — a route's stop times parse (`7:20 am`) and rise in order, and
  *      every time agrees with its group's direction (`am` / `pm`). A stop with
@@ -291,6 +291,6 @@ if (errors.length) {
   process.exit(1)
 }
 console.log(
-  `✓ check:transportation: ${slugs.length} school(s), ${routeCount} routes, ${stopCount} timed stops, ${placeCount} places without times, ${questionCount} questions; tiles, Compare values and gaps all agree with the cards`,
+  `✓ check:transportation: ${slugs.length} school(s), ${routeCount} routes, ${stopCount} timed stops, ${placeCount} places in no order, ${questionCount} questions; tiles, Compare values and gaps all agree with the cards`,
 )
 for (const l of layouts) console.log(`  ${l}`)

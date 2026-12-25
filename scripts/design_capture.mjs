@@ -25,7 +25,7 @@
  *          [--area <slug>] [--cards closed|open] [--extra <slug>:<card-id>,…]
  *          [--refs "<reference school(s)>"] [--parts auto|1] [--drop "<css selectors>"]
  *          [--sha <commit the build came from>] [--format dc|plain]
- *          [--fit "<css selector>" --fit-views 1280,800,390 --fit-breaks 760,561]
+ *          [--fit "<css selector>" --fit-views 1280,800,390 --fit-breaks 760,571]
  *       --format dc (the default) writes Claude Design's editable component
  *       format (<x-dc> + ./support.js + a DCLogic script); plain HTML renders
  *       in the preview but is read-only in the Claude Design editor.

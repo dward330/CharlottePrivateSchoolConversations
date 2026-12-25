@@ -32,8 +32,9 @@
 //    spelling on that route.
 //  - A STOP WITH NO PUBLISHED TIME is `status: 'notStated'`, never an estimate, and
 //    its route carries the `question`.
-//  - A SCHOOL THAT NAMES PLACES BUT NO TIMES uses the routes card's `areas`: rows
-//    of place names, in no order, plus a gap row for what is not public.
+//  - A SCHOOL THAT NAMES PLACES BUT NO ORDER uses the routes card's `areas`: rows
+//    of place names, plus a gap row for what is not public. An order with no times
+//    stays in `groups`, each stop `status: 'notStated'`.
 //  - FIGURES ARE COPIED CHAR-FOR-CHAR from the school's page, and a fare always
 //    states its school year.
 //  - NO CROSS-SCHOOL COMPARISONS, no student and no bus driver named.
@@ -131,7 +132,7 @@ export type TransportRouteGroup = {
 }
 
 /**
- * A row of place names with no times: towns on the routes, neighborhoods with a
+ * A row of place names with no published order: towns on the routes, neighborhoods with a
  * stop. A place is a proper noun, never translated. The order is the school's own
  * and says nothing about the bus's order, so no line is drawn.
  */
@@ -219,9 +220,9 @@ export type TransportEntry = {
  * The fields are written out on each card type, never shared through an
  * intersection: `gen_data_schema.mjs` reads `export type X = { … }` as text.
  *
- * The routes card holds `groups` (timed routes), `areas` (where the buses go, for
- * a school that names places but publishes no times), or both. The check fails a
- * card with neither. A card with `groups` also lists its `stops`, once each.
+ * The routes card holds `groups` (routes with their stops in order), `areas`
+ * (where the buses go, for a school that names places but publishes no order), or
+ * both. The check fails a card with neither. A card with `groups` also lists its `stops`, once each.
  */
 export type TransportRoutesCard = {
   headline: string

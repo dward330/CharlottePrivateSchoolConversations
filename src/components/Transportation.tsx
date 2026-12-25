@@ -418,8 +418,8 @@ function TimedRoutes({
   children: ReactNode
 }) {
   const { t } = useTranslation()
-  const box = useRef<HTMLDivElement>(null)
-  const layout = useRoutesLayout(box, gridMinWidth(groups))
+  const ruler = useRef<HTMLDivElement>(null)
+  const layout = useRoutesLayout(ruler, gridMinWidth(groups))
   const [picked, setPicked] = useState<string | null>(null)
   const headId = useId()
   const places = new Map((data.stops ?? []).map((s) => [s.id, s]))
@@ -430,7 +430,9 @@ function TimedRoutes({
   const place = hasPicker ? neighborhood.find((s) => s.id === picked) : undefined
   const pick = place?.id ?? null
   return (
-    <div className="rv-card" ref={box}>
+    <div className="rv-card">
+      {/* Zero height: its width is the card's, and a change of layout never resizes it. */}
+      <div ref={ruler} aria-hidden="true" />
       {hasPicker && <StopPicker stops={neighborhood} pick={pick} onPick={setPicked} />}
       <RoutesLegend data={data} />
       {layout === 'grid' && (
@@ -475,8 +477,8 @@ function TimedRoutes({
   )
 }
 
-/** Bus Routes & Stops: the timed routes as a graphic, then groups of place rows for
- *  a school that publishes no times. */
+/** Bus Routes & Stops: the routes as a graphic, then groups of place rows for a
+ *  school that publishes no stop order. */
 function RoutesBody({ data }: { data: TransportRoutesCard }) {
   const groups = data.groups ?? []
   const areas = (data.areas ?? []).map((g, gi) => (

@@ -3,8 +3,11 @@ import { flushSync } from 'react-dom'
 import { layoutFor, type RoutesLayout } from '../data/transportationRoutes.ts'
 
 /**
- * The Bus Routes & Stops layout for the box in `ref`, from the box's own width
- * (plan `routelines`). `gridMin` is gridMinWidth() for the school's groups.
+ * The Bus Routes & Stops layout, from the width of the element in `ref` (plan
+ * `routelines`). `ref` is a zero-height strip as wide as the card, never the card:
+ * a change of layout changes the card's height, and the browser reports an observer
+ * that resizes its own target as a "ResizeObserver loop" error. `gridMin` is
+ * gridMinWidth() for the school's groups.
  *
  * A closed card has no width, so it holds the route lines until it opens; the
  * observer then reports before the browser paints, and flushSync puts the right

@@ -264,7 +264,7 @@ export const charlotteCountryDay: TransportationProgram = {
     note: 'Morning times are departure times. The school asks riders to be ready at least five minutes early. Traffic can move any time by five to ten minutes either way.',
     sources: [BUS],
     verify: [
-      '“Cornwell” on Route #6 is printed as the page prints it, and read as Cornwell Center.',
+      'The page writes “Cornwell” on Route #6, and we read it as Cornwell Center. The route lines keep “Cornwell”; the stop grid shows it under Cornwell Center.',
       'The counts (12 routes, 6 morning and 6 afternoon) are ours, from the schedule on the bus page.',
     ],
   },

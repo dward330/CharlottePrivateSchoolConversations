@@ -384,7 +384,7 @@ Captured from **Charlotte Country Day** (plan `transportccd`), **unfolded** (`--
 all twelve routes, twelve carpool cells and twelve questions show. The page was the approved
 mock (artifact version `1798084136-3e05`) until 2026-12-24, when the built area replaced it.
 **Cannon** has its own page, `Transportation & Carpool Section - Cannon` (plan
-`transportcannon`), for the places-without-times form of the first card. It replaced the
+`transportcannon`), for the form of the first card that lists places in no order. It replaced the
 approved proposal page.
 
 **The routes card picks its layout in script from its own width** (plan `routelines`), so the
@@ -668,7 +668,7 @@ npm run design:capture -- '--page' '/school/charlotte-country-day/' '--area' 'sc
 npm run design:capture -- '--page' '/school/charlotte-latin/' '--area' 'school-at-a-glance' '--name' 'School at a Glance Section - Charlotte Latin' '--refs' 'Charlotte Latin' '--sha' '06b92d16' '--cap' '200000' '--out' <out>
 
 # Transportation & Carpool Section (plans transportccd, routelines; unfolded; --fit keeps all three routes layouts)
-npm run design:capture -- '--headless' '--page' '/school/charlotte-country-day/' '--area' 'transportation' '--name' 'Transportation & Carpool Section' '--refs' 'Charlotte Country Day' '--sha' 'afba6aab' '--cap' '200000' '--fit' '.rv-card' '--fit-views' '1280,800,390' '--fit-breaks' '760,561' '--out' <out>
+npm run design:capture -- '--headless' '--page' '/school/charlotte-country-day/' '--area' 'transportation' '--name' 'Transportation & Carpool Section' '--refs' 'Charlotte Country Day' '--sha' 'afba6aab' '--cap' '200000' '--fit' '.rv-card' '--fit-views' '1280,800,390' '--fit-breaks' '760,571' '--out' <out>
 
 # Transportation & Carpool Section - Cannon (plan transportcannon; places without times, unfolded)
 npm run design:capture -- '--headless' '--page' '/school/cannon/' '--area' 'transportation' '--name' 'Transportation & Carpool Section - Cannon' '--refs' 'Cannon School (places without times)' '--sha' '97aed272' '--cap' '200000' '--out' <out>

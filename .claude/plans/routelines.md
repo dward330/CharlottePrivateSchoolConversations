@@ -176,7 +176,7 @@ Approving this plan approves:
 
 4. **Layout rules, new `src/data/transportationRoutes.ts`.** Pure functions with type-only imports, so
    the component and the build check share one copy: `ROUTE_COLUMN = 132`, `STOP_COLUMN = 78`,
-   `MAX_COLUMNS = 10`, `DOWN_MAX = 560`, `LONG_ROUTE = 5`;
+   `MAX_COLUMNS = 10`, `DOWN_MAX = 560` (570 as built, see *Implementation notes*), `LONG_ROUTE = 5`;
    `gridMinWidth(groups)`, or `null` when any group has no order or more than 10 columns;
    `layoutFor(width, gridMin)`; and `orderFor(routes)`, which returns one working order or `null` (a
    topological sort), for the check.
@@ -345,7 +345,7 @@ Approving this plan approves:
 11. **Re-capture,** after the user approves the English page.
     - **The tool sees one layout.** `design:capture` copies the page at 1280px, so the section page would
       keep the grid and lose the lines, and the skill reads that page every run. Add an option to
-      `scripts/design_capture.mjs`: `--fit ".rv-card" --fit-views 1280,800,390 --fit-breaks 760,561`. It
+      `scripts/design_capture.mjs`: `--fit ".rv-card" --fit-views 1280,800,390 --fit-breaks 760,571`. It
       reloads at each width with the card open, cleans each copy like the main capture, and places all
       three in the page behind container queries in the page's own `<style>`. One copy shows at a time.
       A run without `--fit` must write the same bytes as before.
@@ -572,3 +572,21 @@ The first-build list stays as written. It is marked as history.
 
 - None block the build. The picker on the design page goes static after the re-capture, as on every other
   captured page.
+
+## Implementation notes
+
+Differences from the plan, all in Phase 1:
+
+- **The lines turn vertical at a 570px card, not 560px.** From 561 to 563px a picked stop's bold name
+  split mid-word. The capture's second break is 571 to match.
+- **The layout hook watches a zero-height strip inside the card,** not the card. Watching the card made
+  the browser log a harmless "ResizeObserver loop" error on every layout change. One
+  case remains, and it is not the card's: for 12 seconds after a card link, `scrollToSection()` watches
+  the page's height, so resizing the window before scrolling or tapping still logs it. The first
+  measurement and the observer are also two effects, not one.
+- **One extra CSS rule** keeps the site-wide table row hover off the stop grid: it tinted a route's
+  cells but not its name.
+- **`ROUTE_COLUMN`, `STOP_COLUMN` and `DOWN_MAX` are private** to `transportationRoutes.ts`; nothing else
+  needs them.
+- **`areas` is for places with no published order.** The first docs said "no times", which clashed with
+  the new NOT STATED stop.

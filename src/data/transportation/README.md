@@ -35,7 +35,7 @@ left there would ship in `src/content/`. Folders starting with `_` are skipped.
 
 | Key | Title | Shape |
 |---|---|---|
-| `routes` | Bus Routes & Stops (full row) | `stops` and `groups` of routes, drawn as a stop grid or route lines, or `areas`, rows of places without times |
+| `routes` | Bus Routes & Stops (full row) | `stops` and `groups` of routes, drawn as a stop grid or route lines, or `areas`, rows of places with no published order |
 | `cost` | What the Bus Costs | grid |
 | `late` | Shuttle & Late Bus | entries |
 | `signup` | Signing Up | entries |
@@ -82,11 +82,13 @@ proposal page in the design project, and it waits for the user. The icons are `p
   a `null` or more than 10 columns means route lines at every width.
 - **A stop with no published time** is `status: 'notStated'` in place of `time`, and its route
   carries the `question`. Never estimate a time.
-- **Places without times go in `routes.areas`,** for a school that says where its buses go but not
-  when (Cannon keeps its stops behind a login). A row lists `places`, proper nouns that are never
+- **Places with no published order go in `routes.areas`,** for a school that says where its buses
+  go but not which stop follows which (Cannon keeps its stops and times behind a login). A school
+  that gives the order but leaves out some or all times uses `groups`, with `status: 'notStated'`
+  on each untimed stop. A row lists `places`, proper nouns that are never
   translated, in the page's own order. They draw as pills with no line and no AM or PM chip,
-  because their order on the route is not public. Add a gap row for the missing times. Never
-  invent a time or put a place in `groups` without one.
+  because their order on the route is not public. Add a gap row for
+  the missing times. Never invent a time or an order.
 - **With no timed rows, the routes card prints the route count** ("14 bus routes"). The tile and
   `compare.busService.routes` restate it, and the check holds both to the card.
 - **`compare.roundTripFare` takes a `zone` only when the school prices by zone.**

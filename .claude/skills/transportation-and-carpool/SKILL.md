@@ -478,11 +478,13 @@ add no component or CSS unless an approved proposal drew a new shape.
 
 ### What the second build settled (plan `transportcannon`, 2026-12-24)
 
-- **Places without times have a layout.** A school that names its bus areas or neighborhoods but
-  publishes no stop times (Cannon keeps them behind a login) uses `areas` on the routes card: rows
-  of place names as pills, with no arrow and no AM or PM chip, then a NOT STATED row for the times.
+- **Places with no published order have a layout.** A school that names its bus areas or
+  neighborhoods but publishes no stop order (Cannon keeps its stops and times behind a login) uses
+  `areas` on the routes card: rows of place names as pills, with no line and no AM or PM chip, then a
+  NOT STATED row for the times.
   The user approved it for any such school (2026-12-24), so it needs no new proposal. In Step 5,
-  score the card on places named, and say that no stop has a time.
+  score the card on places named, and say that no stop has a time. A school that gives the
+  order but not the times is not this case: its routes go in `groups`, each untimed stop NOT STATED.
 - **A NOT STATED row's question comes first** in Ask the School: routes, then cost, then carpool.
 - **The routes card prints the route count** when it has no timed rows, and `check:transportation`
   holds the tile and `compare` to it. Two pages with two counts are still the user's call:
@@ -490,7 +492,7 @@ add no component or CSS unless an approved proposal drew a new shape.
 - **A fare's `zone` is optional**, for a school with one price.
 - **An out-of-date page that is still live** (Cannon's car-line page, written for 2025–26) is put to
   the user. If its rules are printed, the card's note says which year they come from.
-- **Places without times are outlined pills.** Timed routes were pills with arrows until
+- **Places with no published order are outlined pills.** Timed routes were pills with arrows until
   2026-12-25, when the stop grid and route lines replaced them (plan `routelines`).
 
 ### What the stop grid and route lines settled (plan `routelines`, 2026-12-25)

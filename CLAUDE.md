@@ -470,9 +470,10 @@ at a time. Country Day gets the grid from 760px. A group with more than 10 colum
 single order its routes all follow (`columns: null`), uses lines at every width. A stop with no
 published time is a NOT STATED chip, never an estimate, and its route carries the question.
 
-**A school that names its bus areas but publishes no stop times uses `areas`** on the routes card
+**A school that names its bus areas but publishes no stop order uses `areas`** on the routes card
 (user-approved 2026-12-24, Cannon first): place names as pills, no line and no AM or PM chip,
-and a NOT STATED row for the times. With no timed rows to count, the card itself prints the route
+and a NOT STATED row for the times. An order with no times is still route lines, with NOT STATED
+chips. With no timed rows to count, the card itself prints the route
 count, and the check holds the tile to it.
 
 Five rules travel with the area. **The design's figures are examples, never data.** **A gap

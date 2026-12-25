@@ -956,8 +956,9 @@ drawn from Charlotte Country Day. The user approved the design and asked for thi
 > an estimate. A loop, a split route, day-by-day schedules or door-to-door service is a design
 > change.
 
-> **📍 Places without times.** A school that names its bus areas but keeps the stop times behind a
-> login still fills the routes card: place names as pills, and a NOT STATED row for the times.
+> **📍 Places with no published order.** A school that names its bus areas but keeps the stops and
+> times behind a login still fills the routes card: place names as pills, and a NOT STATED row for
+> the times. A school that gives the order but not the times gets route lines with NOT STATED chips.
 > The user approved this layout on 2026-12-24 (Cannon first), so it needs no new proposal.
 
 > **❓ NOT STATED feeds Ask the School.** Every gap a parent would expect is a dashed NOT

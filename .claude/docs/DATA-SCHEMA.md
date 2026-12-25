@@ -2040,9 +2040,10 @@ or `null` when none works. The grid needs 132px plus 78px a column and at most 1
 both `columns` and `null`. A loop route, a split route, day-by-day schedules and door-to-door
 service fit neither layout and are design changes.
 
-**A school that names places but publishes no times uses `areas`** on the same card (Cannon
+**A school that names places but publishes no stop order uses `areas`** on the same card (Cannon
 first, plan `transportcannon`): rows of place names, drawn as pills with no line and no AM
-or PM chip, since the order of the stops is not public. What is missing is a gap row
+or PM chip. A school that gives the order but not the times stays in `groups`, each untimed
+stop `status: 'notStated'`. What is missing from `areas` is a gap row
 (`TransportPlacesGapRow`) with its `question`, which comes first in Ask the School. A place
 is a proper noun and is never translated. With no timed rows to count, the card itself must
 print the route count ("14 bus routes") that the tile and `compare` restate.

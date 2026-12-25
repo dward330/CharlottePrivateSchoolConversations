@@ -27,8 +27,9 @@ export const LONG_ROUTE = 5
 /** The width of the route column, and the least a stop column may have, in px. */
 const ROUTE_COLUMN = 132
 const STOP_COLUMN = 78
-/** At this card width or less, every route runs down the page. */
-const DOWN_MAX = 560
+/** At this card width or less, every route runs down the page. The design drew 560;
+ *  from 561 to 563 a picked stop's bold name split mid-word. */
+const DOWN_MAX = 570
 
 /**
  * The narrowest card that can hold the grid, in px, or null when this school never
