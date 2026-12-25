@@ -3757,7 +3757,7 @@ export const charlotteLatin: SummerProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'Latin publishes **ages, never grades**. There is no grade equivalent anywhere on its summer site. The bands above are age bands, and registration asks for the child’s age as of **August 1, 2027**, not their grade.',
+        text: 'Latin lists its camps by **age, not grade**, and does not give grade equivalents. The bands above are age bands, and registration asks for the child’s age as of **August 1, 2027**, not their grade.',
       },
       {
         kind: 'verify',

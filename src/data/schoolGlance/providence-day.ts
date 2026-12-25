@@ -133,7 +133,7 @@ export const providenceDay: SchoolGlanceProgram = {
         icon: 'chart',
         title: 'Students per teacher',
         value: '8:1',
-        text: 'The school’s “Student to Teacher Ratio.” It is not the same as class size.',
+        text: 'The school’s student-to-teacher ratio. It is not the same as class size.',
       },
       {
         icon: 'monitor',

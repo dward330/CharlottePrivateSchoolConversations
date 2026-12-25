@@ -306,7 +306,7 @@ export const charlotteLatin: InternationalTravelProgram = {
     alsoOnRecord: [
       {
         lead: 'Costa Rica and Yellowstone.',
-        text: 'The Global Education page also lists Middle School programs in Costa Rica (leadership and sustainability) and Yellowstone and Grand Teton (leadership and the environment), with no year attached.',
+        text: 'Latin also lists Middle School programs in Costa Rica (leadership and sustainability) and Yellowstone and Grand Teton (leadership and the environment), but does not say which year.',
       },
       {
         lead: 'Class trips.',
@@ -521,7 +521,7 @@ export const charlotteLatin: InternationalTravelProgram = {
       },
       {
         name: 'Silk Road Evening',
-        text: "An annual Middle School evening, listed among Latin's on-campus global programs.",
+        text: "An annual Middle School evening, one of Latin's on-campus global programs.",
       },
       {
         name: 'Model UN',
@@ -681,7 +681,7 @@ export const charlotteLatin: InternationalTravelProgram = {
     headline: 'From a first sister school in 1989 to eight summer programs in 2027.',
     intro: {
       strong: 'Latin dates its sister-school network to 1989 and added partners through 2008,',
-      muted: 'then built out its own travel program — each first below as the school states it.',
+      muted: 'then built out its own travel program. The firsts below come from the school.',
     },
     events: [
       {
@@ -751,7 +751,7 @@ export const charlotteLatin: InternationalTravelProgram = {
   /* --------------------------------------------- verdict & ask the school -- */
   verdict: {
     headline:
-      "Where the program stands out, and ten questions the school's website doesn't answer yet — on 2025–26 trips, aid, chaperones and scale.",
+      "Where the program stands out, and ten questions to ask the school — on 2025–26 trips, aid, chaperones and scale.",
     standsOut: {
       summary:
         'Latin stands out for the depth of its sister-school network. It has had seven partners since 1989, with homestays both ways and hosting in return. It also publishes how travel works: who can go, how students are chosen, a sign-up calendar and its safety provider.',

@@ -117,7 +117,7 @@ export const trinityEpiscopal: AdmissionsProgram = {
     stats: [
       {
         value: 'Jan 2, 2027',
-        label: 'Kindergarten application deadline — two weeks ahead of every other grade',
+        label: 'Kindergarten application deadline — almost two weeks ahead of every other grade',
       },
       { value: 'Jan 15, 2027', label: 'Grades 1–8 application deadline' },
       { value: '$300', label: 'CAIS testing fee, K–4 — paid to the psychologist, not the school' },
@@ -166,7 +166,7 @@ export const trinityEpiscopal: AdmissionsProgram = {
             tag: 'by Jan 2',
             tagKind: 'accent',
             detail:
-              'Set up your **FACTS admission account**, then submit the application from it. Once you click submit, you receive instructions for paying the **$100 application fee**. If you are applying for financial support, **contact the Admission Office before you submit**. You will get a separate email with next steps. Kindergarten applies **two weeks ahead of every other grade**, and hears back six weeks earlier.',
+              'Set up your **FACTS admission account**, then submit the application from it. Once you click submit, you receive instructions for paying the **$100 application fee**. If you are applying for financial support, **contact the Admission Office before you submit**. You will get a separate email with next steps. Kindergarten applies **almost two weeks ahead of every other grade**, and hears back six weeks earlier.',
           },
           {
             title: 'Teacher recommendation',
@@ -204,7 +204,7 @@ export const trinityEpiscopal: AdmissionsProgram = {
           },
         ],
         checklistCallout: {
-          lead: 'Your deadline is Jan 2 — two weeks ahead of every other grade.',
+          lead: 'Your deadline is Jan 2 — almost two weeks ahead of every other grade.',
           text: 'Kindergarten applies by January 2 and submits supporting materials by February 1. Families hear back on Friday, February 26, six weeks before Grades 1–8. You book the WPPSI-IV yourself with a single CAIS psychologist, for $300. Coaching, tutoring or re-testing makes your application invalid at all seven CAIS schools. The application fee is $100.',
         },
         checklistRows: [
@@ -296,10 +296,10 @@ export const trinityEpiscopal: AdmissionsProgram = {
             tag: 'by Feb 26',
             tagKind: 'outline',
             detail:
-              '**Teacher recommendations are required for all K-8 applicants**, and **transcripts are required for all 1st–8th grade applicants**. **Rising 6–8 applicants are required to submit TWO teacher recommendations — an English teacher and a math teacher recommendation.** The school does not state a number for rising grades 1–5; it states that recommendations are required. Ask the office how many your child’s grade needs.',
+              '**Teacher recommendations are required for all K-8 applicants**, and **transcripts are required for all 1st–8th grade applicants**. **Rising 6–8 applicants are required to submit TWO teacher recommendations — an English teacher and a math teacher recommendation.** For rising grades 1–5, the school says recommendations are required but does not give a number. Ask the office how many your child’s grade needs.',
           },
           {
-            title: 'Testing — and the instrument changes twice inside this band',
+            title: 'Testing — and the test changes twice inside this band',
             tag: 'by Feb 26',
             tagKind: 'accent',
             detail:

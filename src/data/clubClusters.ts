@@ -89,7 +89,7 @@ const PROVIDENCE_DAY: ClubClusters = {
       oneLiner: 'Science Olympiad, Robotics, TSA, Drone Club, Build Your Own Boat, LEGO League',
       evidence: 'reported',
       evidenceLabel: 'Official list',
-      note: 'Six STEM programs including the Technology Student Association, a LEGO League team and a build-your-own-boat team. The school says the boat team won the overall title at the Whitewater Center’s Build Your Own Boat Festival two years running (the page gives no years). Other competition results are not published.',
+      note: 'Six STEM programs including the Technology Student Association, a LEGO League team and a build-your-own-boat team. The school says the boat team won the overall title at the Whitewater Center’s Build Your Own Boat Festival two years running, though it does not say which years. It does not publish other competition results.',
       source: "Upper School Club List '25–26 · Upper School IDEAS page (Dec 2026)",
       sourceLinks: [
         { label: 'providenceday.org — Upper School IDEAS (club list)', url: 'https://www.providenceday.org/the-pd-difference/innovation-technology/upper-school-ideas' },
@@ -134,7 +134,7 @@ const CHARLOTTE_LATIN: ClubClusters = {
       oneLiner: "Top-20 NSDA program nationally; 5th in Public Forum at the 2025 Nationals",
       evidence: 'verified',
       evidenceLabel: 'Verified — NSDA',
-      note: 'A true national-level program, with outside evidence: the NSDA Debate Schools of Excellence Award (top 20 nationally), charter status, and 2025 membership in the 200 Club. Director Bilal Butt holds a second NSDA Diamond. Recent Nationals results: a 5th-place pair (Public Forum) · a 25th-place pair · a 33rd-place finish (World Schools) · an Academic All-American.',
+      note: 'A true national-level program. It has earned the NSDA Debate Schools of Excellence Award (top 20 nationally), charter status, and 2025 membership in the 200 Club. Director Bilal Butt holds a second NSDA Diamond. Recent Nationals results: a 5th-place pair (Public Forum) · a 25th-place pair · a 33rd-place finish (World Schools) · an Academic All-American.',
       source: 'charlottelatin.org — News & Speech and Debate; NSDA',
     },
     {
@@ -150,7 +150,7 @@ const CHARLOTTE_LATIN: ClubClusters = {
       oneLiner: 'Local + international conferences, incl. NAIMUN at Georgetown',
       evidence: 'reported',
       evidenceLabel: 'School-reported',
-      note: 'Delegate-award counts aren’t published consistently from year to year. So this row describes the program as a whole and gives no medal count. The school notes international travel for both Model UN and Debate.',
+      note: 'The school does not publish delegate-award counts every year, so there is no medal count here. The school notes international travel for both Model UN and Debate.',
       source: 'charlottelatin.org — Clubs; Upper School Profile',
     },
     {
@@ -216,7 +216,7 @@ const CANNON: ClubClusters = {
       oneLiner: 'Science Olympiad, Envirothon, Battle of the Books, Model UN',
       evidence: 'reported',
       evidenceLabel: 'School-reported',
-      note: 'The Middle School fields several academic-competition teams; a full multi-year results history is not centrally published.',
+      note: 'The Middle School fields several academic-competition teams; the school does not publish a full history of their results over the years.',
       source: 'cannonschool.org — Middle School Student Life',
     },
   ],
@@ -268,7 +268,7 @@ const CHARLOTTE_COUNTRY_DAY: ClubClusters = {
       oneLiner: 'Delegations of 10–20 to UNC (MUNCH) and Virginia (VAMUN), 2024–26',
       evidence: 'verified',
       evidenceLabel: 'Verified — event',
-      note: 'Country Day’s best-documented competitive program. At MUNCH (March 2025), seventeen students competed and six earned awards, including four Outstanding Delegate honors. A Virginia conference brought a Best Delegate award. Both Middle and Upper School delegations are active.',
+      note: 'The competitive program Country Day shares the most about. At MUNCH (March 2025), seventeen students competed and six earned awards, including four Outstanding Delegate honors. A Virginia conference brought a Best Delegate award. Both Middle and Upper School delegations are active.',
       source: 'charlottecountryday.org — school news (MUNCH 2025 and 2026, VAMUN 2025)',
     },
     {
@@ -303,7 +303,7 @@ const CHARLOTTE_COUNTRY_DAY: ClubClusters = {
 // first place appears on no Davidson Day page. What remains is the school's
 // honor society and diploma programs, each named on davidsonday.org.
 const DAVIDSON_DAY: ClubClusters = {
-  verdict: 'No competitive club result is published; the school’s academic distinctions are its honor society and diploma programs.',
+  verdict: 'The school’s academic distinctions are its honor society and diploma programs. It does not publish results for competitive clubs.',
   verdictHint: 'Open any row for the full research note and its source.',
   rows: [
     {
@@ -311,7 +311,7 @@ const DAVIDSON_DAY: ClubClusters = {
       oneLiner: 'National Honor Society (28 in ’25), Global Studies Diploma, Acclaim Scholars',
       evidence: 'reported',
       evidenceLabel: 'School-reported',
-      note: 'Davidson Day has a confirmed National Honor Society chapter (28 members, Class of 2025). It also has a Global Studies Diploma that recognizes research and international study, and the Acclaim Scholars program (merit and financial need). Chapter details are not published.',
+      note: 'Davidson Day has a National Honor Society chapter (28 members, Class of 2025). It also has a Global Studies Diploma that recognizes research and international study, and the Acclaim Scholars program (merit and financial need). Chapter details are not published.',
       source: 'davidsonday.org — College Counseling; Diploma Distinctions; Tuition & Affordability',
     },
     {
@@ -437,7 +437,7 @@ const GASTON_DAY: ClubClusters = {
 // reported rather than verified, with the staleness stated in the note.
 const CHARLOTTE_CATHOLIC: ClubClusters = {
   verdict:
-    'Ten honor societies and a competitive slate that mostly does not publish results.',
+    'Ten honor societies, plus competitive clubs whose results are mostly not published.',
   verdictHint: 'Open any row for the full research note and its source.',
   rows: [
     {
@@ -454,7 +454,7 @@ const CHARLOTTE_CATHOLIC: ClubClusters = {
         'NHS, Mu Alpha Theta, Science NHS, Rho Kappa, International Thespian, National Art, plus Spanish, French, German and Latin',
       evidence: 'reported',
       evidenceLabel: 'Official list',
-      note: 'Ten societies named on the school profile. Published GPA criteria exist for five: NHS 3.9, Mu Alpha Theta 4.5 in mathematics, Science NHS 4.25 science with 4.0 overall, Rho Kappa 3.75, and International Thespian 3.0 plus 60 points. The four world-language societies and the National Art Honor Society publish no threshold, and none publishes a membership count.',
+      note: 'The school has ten honor societies. Five of them have published GPA criteria: NHS 3.9, Mu Alpha Theta 4.5 in mathematics, Science NHS 4.25 science with 4.0 overall, Rho Kappa 3.75, and International Thespian 3.0 plus 60 points. The four world-language societies and the National Art Honor Society do not have a published threshold, and none shares a membership count.',
       source: 'School Profile 2025-2026 (PDF)',
     },
     {
@@ -470,7 +470,7 @@ const CHARLOTTE_CATHOLIC: ClubClusters = {
       oneLiner: 'Model United Nations, Beacon of Truth, Apologetics, Young Authors, Good Reads',
       evidence: 'reported',
       evidenceLabel: 'Named only',
-      note: 'Model UN is the only entry that competes in the usual way, and CCHS publishes no conference attendance or awards for it. The rest are discussion and faith-formation clubs. Several are explicitly framed through a Catholic lens, which is what sets this school\u2019s academic clubs apart.',
+      note: 'Model UN is the only one that competes in the usual way. CCHS does not publish which conferences it attends or its awards. The rest are discussion and faith-formation clubs. Several are explicitly framed through a Catholic lens, which is what sets this school’s academic clubs apart.',
       source: 'Clubs directory',
     },
     // New to the 2026–27 directory (plan consistency7, CCHS-W1).
@@ -479,7 +479,7 @@ const CHARLOTTE_CATHOLIC: ClubClusters = {
       oneLiner: 'New to the 2026–27 directory, both under Mr. DePalma',
       evidence: 'reported',
       evidenceLabel: 'Named only',
-      note: 'Both are listed in the Education category of the 2026–27 clubs directory, with Mr. DePalma as advisor in Room 513. Neither entry publishes a description yet, and CCHS publishes no competition circuit or result for either.',
+      note: 'Both are Education clubs for 2026–27, with Mr. DePalma as advisor in Room 513. Neither has a description yet, and CCHS does not publish a competition circuit or result for either.',
       source: 'Clubs directory (2026–27)',
     },
     {
@@ -543,7 +543,7 @@ const TRINITY_EPISCOPAL: ClubClusters = {
       evidenceLabel: 'Single-source',
       // Zero-hit search framing removed 2026-09-16 (apparatus); the substantive
       // points — no competitive claim, and the two dropped clubs — remain.
-      note: 'Odyssey of the Mind is a national creative problem-solving competition at other schools. Trinity does not publish whether its club competes, or any results.',
+      note: 'Odyssey of the Mind is also the name of a national creative problem-solving competition. Trinity does not publish whether its club competes, or any results.',
       source: 'tescharlotte.org — 2026-27 School Profile (PDF)',
     },
   ],

@@ -84,11 +84,11 @@ export const davidsonDay: AfterSchoolProgram = {
     flags: [
       {
         kind: 'stale',
-        text: 'The archived After School Care window of **2:45–6:00 p.m. for TT–8** comes from a saved copy of the page dated **18 May 2020 — six years old**. It no longer matches the current schedule: 2:45 p.m. is now only the Early Preschool–JK dismissal, while K–4 dismisses at 3:05 and grades 5–8 at 3:25. Whether older students are covered from their own dismissal is unknown.',
+        text: 'The archived After School Care window of **2:45–6:00 p.m. for TT–8** comes from a saved copy of the page dated **18 May 2020 — six years old**. It no longer matches the current schedule: 2:45 p.m. is now only the Early Preschool–JK dismissal, while K–4 dismisses at 3:05 and grades 5–8 at 3:25. Ask whether older students are covered from their own dismissal.',
       },
       {
         kind: 'gap',
-        text: 'The school’s **Extended Care and After School Programs pages are no longer online**. Both were already gone in July 2026, so the school does not publish a description of the program for 2026-27.',
+        text: 'The school’s **Extended Care and After School Programs pages are no longer online**. Both were already gone in July 2026, and the school’s website does not describe the program for 2026-27.',
       },
       {
         kind: 'gap',
@@ -174,7 +174,7 @@ export const davidsonDay: AfterSchoolProgram = {
       '**Coverage ran to 6:00 p.m.** for **Traditional Toddler through grade 8** on the school’s 2020 page. Confirm it still does.',
       '**Before School Care was teacher-staffed at 7:1** — genuinely strong for before-care, and staffed by full-time Davidson Day teachers rather than outside hires, if it still holds.',
       '**The school is clear that aid does not cover extended care.** It says so right on the tuition page.',
-      '**A long-running program with a real operating history** — the archived material describes an established operation with sign-out procedures and age-appropriate grouping.',
+      '**A long-running program** — an older school page describes an established program with sign-out procedures and age-appropriate grouping.',
     ],
     watchouts: [
       '**Prices are not published.** The school does not give a registration fee, a daily or hourly rate, a late-pickup fee or a billing method. Its 2020 page did not give them either.',

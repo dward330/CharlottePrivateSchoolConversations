@@ -161,7 +161,7 @@ export const charlotteCountryDay: AfterSchoolProgram = {
     headline:
       'Thirteen published rows across five pickup times and five day-counts — a family pays close to only what it actually uses.',
     subhead:
-      'Every cell below is published on the open web, with no "call for pricing". Note the range: the same child costs $60/month at the cheapest tier and $900/month at the fullest.',
+      'The school publishes every price below, so there is no need to call for pricing. Note the range: the same child costs $60/month at the cheapest tier and $900/month at the fullest.',
     basis: 'monthly',
     periods: 9,
     periodsLabel: '9 billing months',
@@ -270,7 +270,7 @@ export const charlotteCountryDay: AfterSchoolProgram = {
       },
       {
         kind: 'gap',
-        text: 'No Extended Day sibling discount is published, and no financial-aid policy for Extended Day is published. It is billed as an **incidental charge**, which puts it outside tuition assistance, even though about 20% of students receive tuition aid. The tuition page says $9.4M to 341 students, and Fast Facts says $10.1M to 347. Summer programs, by contrast, do have their own aid application, for current students already in the school’s aid process.',
+        text: 'The school does not publish a sibling discount or a financial-aid policy for Extended Day. It is billed as an **incidental charge**, which puts it outside tuition assistance, even though about 20% of students receive tuition aid. The school gives two aid totals: $9.4M to 341 students and $10.1M to 347. Summer programs, by contrast, do have their own aid application, for current students already in the school’s aid process.',
       },
       {
         kind: 'verify',
@@ -305,7 +305,7 @@ export const charlotteCountryDay: AfterSchoolProgram = {
     headline:
       'Extended Day is built around working families: the school says more than 50 percent of its two-parent families have two incomes.',
     subhead:
-      'The school publishes the parts of the afternoon but never puts them in order with clock times. What it does publish in detail is when enrichment starts. JK, Kindergarten and grades 3–4 classes start at dismissal. Grades 1–2 wait 15 minutes, Middle School 10 and Upper School 30.',
+      'The school describes the parts of the afternoon but does not give their order or clock times. It does say exactly when enrichment starts. JK, Kindergarten and grades 3–4 classes start at dismissal. Grades 1–2 wait 15 minutes, Middle School 10 and Upper School 30.',
     rhythmTitle: 'Enrichment after dismissal — published slots and ratios',
     rhythm: [
       {
@@ -387,12 +387,12 @@ export const charlotteCountryDay: AfterSchoolProgram = {
 
   verdict: {
     headline:
-      'An unusually flexible, transparently priced after-school program, but its enrichment offering cannot be seen before you enroll.',
+      'An unusually flexible, clearly priced after-school program. Its enrichment class list is not public, so ask to see it before you enroll.',
     subhead:
-      'Coverage stops hard at grade 8, the cost curve is steep at the top, and Extended Day appears to sit outside financial aid.',
+      'Coverage ends at grade 8, the fullest schedule costs a lot more, and Extended Day appears to sit outside financial aid.',
     strengths: [
       '**An unusually granular pricing ladder** — 13 rows across five pickup times and five day-counts. A JK family needing 2:00 p.m. coverage twice a week pays $115/month, not a flat care fee.',
-      '**A full rate card on the open web.** Contract, drop-in, late and change fees are all published — no "call for pricing".',
+      '**A full rate card on the open web.** Contract, drop-in, late and change fees are all published, so there is no need to call for pricing.',
       '**Built with working parents in mind.** The school says more than 50 percent of its two-parent families have two incomes.',
       '**Enrichment starts soon after dismissal**, with published per-grade ratios. JK, Kindergarten and grades 3–4 start at the bell. Grades 1–2 wait 15 minutes, Middle School 10 and Upper School 30.',
       '**Four enrichment cycles a year**, including a low-commitment 3-week mini at $225, so a child can sample without a season-long commitment.',
@@ -403,10 +403,10 @@ export const charlotteCountryDay: AfterSchoolProgram = {
     watchouts: [
       '**No Upper School coverage.** Extended Day stops at grade 8; grades 9–12 get an enrichment slot and nothing else.',
       '**Cost compounds steeply** — JK at 6:00 p.m. five days a week is $900/month, roughly $8,100 a year on top of $24,515 tuition, about a third again over sticker.',
-      '**Extended Day appears to sit outside financial aid.** It is billed as an incidental charge with no published aid policy, even though about 20% of students receive tuition assistance. The tuition page says $9.4M to 341 students, and Fast Facts says $10.1M to 347. Summer programs, by contrast, do have their own aid application, for current students already in the school’s aid process.',
+      '**Extended Day appears to sit outside financial aid.** It is billed as an incidental charge with no published aid policy, even though about 20% of students receive tuition assistance. The school gives two aid totals: $9.4M to 341 students and $10.1M to 347. Summer programs, by contrast, do have their own aid application, for current students already in the school’s aid process.',
       '**Contract rigidity** — one change per semester, $50 for any additional change, and no changes at all in August or December.',
       '**The 2026-27 registration deadline has already passed** (5 June 2026), so a family enrolling now may face drop-in rates or a waitlist.',
-      '**No published daily schedule.** Components are listed but never sequenced, and there is no homework-help staffing model.',
+      '**No published daily schedule.** The school lists the parts of the afternoon but not their order, and it does not say who staffs homework help.',
       '**The enrichment class list is not public.** It is inside the registration portal, so ask the school to share it.',
       '**Four portals, four logins** — Extended Day on Veracross, enrichment on SchoolDoc, summer on CampDoc, swim on Jackrabbit.',
     ],

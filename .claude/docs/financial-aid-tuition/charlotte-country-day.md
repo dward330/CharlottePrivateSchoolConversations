@@ -73,9 +73,9 @@ Per-column sourcing:
 
 ## Note on the published 5.0% increase
 
-The school states that every band rose 5.0% from 2025–26 to 2026–27. The archived
-2025–26 figures are close to, but **not identical to**, what a naive 2026–27 ÷ 1.05
-calculation would produce — the school rounds each band to a clean figure. Examples:
+The school says every band rose 5.0% from 2025–26 to 2026–27. The archived 2025–26
+figures are close to, but **not identical to**, what you get by dividing the 2026–27
+figures by 1.05. That is because the school rounds each band to a clean figure. Examples:
 
 | Band | 2026–27 ÷ 1.05 (derived) | Actual published 2025–26 | Actual increase |
 | --- | --- | --- | --- |

@@ -102,7 +102,7 @@ export const davidsonDay: InternationalTravelProgram = {
       strong:
         'Students work alongside professional archaeologists at each site, with lectures and excursions built into the day.',
       muted:
-        "The school's International Travel link now leads to its Global Studies Diploma Distinction page, so the newest trip details come from a fall 2026 school story.",
+        "The newest trip details here come from a fall 2026 school story.",
     },
     years: [
       {
@@ -210,7 +210,7 @@ export const davidsonDay: InternationalTravelProgram = {
       },
       {
         lead: 'North Carolina, November 2024.',
-        text: '13 students worked on the Adam Spach Rock House excavation in Winston-Salem. Per the school, they were the first high school students to work on a site with the North Carolina State Historic Preservation Office.',
+        text: '13 students worked on the Adam Spach Rock House excavation in Winston-Salem. The school says they were the first high school students to work on a site with the North Carolina State Historic Preservation Office.',
       },
     ],
     sources: [
@@ -317,7 +317,7 @@ export const davidsonDay: InternationalTravelProgram = {
       'AFAR, its partner projects and its own Maya conferences, with students presenting their research at university conferences from Calgary to Helsinki.',
     intro: {
       strong:
-        "AFAR is the school's partnering archaeology field school. Per the school, it has run for more than 20 years, and more than 500 students from across its program have taken part in its projects.",
+        "AFAR is the school's partnering archaeology field school. The school says it has run for more than 20 years, and more than 500 students from across its program have taken part in its projects.",
       muted:
         'Students present at academic conferences to close the scientific cycle, and AFAR hosts conferences of its own.',
     },
@@ -339,7 +339,7 @@ export const davidsonDay: InternationalTravelProgram = {
     cells: [
       {
         name: 'AFAR',
-        text: "The school's partnering international archaeological field school, listed among its community partnerships.",
+        text: "The school's partnering international archaeological field school, and one of its community partnerships.",
       },
       {
         name: "AFAR's conferences",
@@ -378,7 +378,7 @@ export const davidsonDay: InternationalTravelProgram = {
       'Twenty years of AFAR, from the first season at Cahal Pech in 2006 to a new Maya site in 2027.',
     intro: {
       strong: 'The school dates AFAR to 2006 and its Global Studies Diploma Distinction to 2021,',
-      muted: 'with a North Carolina first along the way — each below as the school states it.',
+      muted: 'with a North Carolina first along the way — each below as the school tells it.',
     },
     events: [
       {
@@ -439,7 +439,7 @@ export const davidsonDay: InternationalTravelProgram = {
   /* --------------------------------------------- verdict & ask the school -- */
   verdict: {
     headline:
-      "Where the program stands out, and fourteen questions the school's website doesn't answer yet — trip costs, aid, grades and safety.",
+      "Where the program stands out, and fourteen questions to ask the school — on trip costs, aid, grades and safety.",
     standsOut: {
       summary:
         "Davidson Day's global program is unusual: its travel is archaeology research, not touring. Students dig with professionals in Spain, Portugal and Belize. They present their findings at university conferences. The digs and conferences are part of a two-year Upper School research distinction.",

@@ -256,7 +256,7 @@ export const cannon: TransportationProgram = {
       {
         chip: { word: 'CONTACT' },
         title: 'Who to ask about the bus',
-        text: 'The Admission Office, admission@cannonschool.org. The bus page lists no contact of its own.',
+        text: 'The Admission Office, admission@cannonschool.org. The school does not list a separate contact for the bus.',
       },
     ],
     sources: [BUS, TUITION, FAQ, CONTACT],
@@ -335,7 +335,7 @@ export const cannon: TransportationProgram = {
 
   ask: {
     headline:
-      'Questions the school’s own pages leave open, to bring to a tour or an admissions call.',
+      'Good questions to bring to a tour or an admissions call.',
     questions: [
       'Your homepage says 14 bus routes, and your Transportation page says “a dozen.” How many run this year?',
       'Which hub is closest to south Charlotte? The homepage says stops reach “South Charlotte,” but the route list says only “Charlotte.”',

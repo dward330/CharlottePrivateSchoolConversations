@@ -181,10 +181,11 @@
       ]
     },
     {
-      "t": "স্কুলের “শিক্ষার্থী-শিক্ষক অনুপাত।” এটি ক্লাসের আকারের সমান নয়।",
-      "of": "1c84c316",
+      "t": "স্কুলের শিক্ষার্থী-শিক্ষক অনুপাত। এটি আর ক্লাসের আকার এক জিনিস নয়।",
+      "of": "29a03d51",
       "at": [
-        "providence-day:size.cells[4].text"
+        "providence-day:size.cells[4].text",
+        "charlotte-latin:size.cells[3].text"
       ]
     },
     {
@@ -1124,13 +1125,6 @@
       ]
     },
     {
-      "t": "স্কুলের “শিক্ষার্থী/শিক্ষক অনুপাত।” এটি ক্লাসের আকারের সমান নয়।",
-      "of": "fa5fcc0a",
-      "at": [
-        "charlotte-latin:size.cells[3].text"
-      ]
-    },
-    {
       "t": "ক্লাসের গড় আকার",
       "of": "5c99d281",
       "at": [
@@ -1146,8 +1140,8 @@
       ]
     },
     {
-      "t": "স্কুলের পাতাগুলোতে কোনো গ্রেডের ক্লাসের আকার দেওয়া নেই।",
-      "of": "7f609c17",
+      "t": "স্কুল কোনো গ্রেডের ক্লাসের আকার প্রকাশ করে না।",
+      "of": "92cf48d7",
       "at": [
         "charlotte-latin:size.cells[4].text",
         "charlotte-country-day:size.cells[5].text"
@@ -1225,8 +1219,8 @@
       ]
     },
     {
-      "t": "গ্রেড 9–12-এর “শিক্ষক ও প্রশাসনিক শিক্ষাদান কর্মী,” 2026–27 প্রোফাইল থেকে।",
-      "of": "66b06a46",
+      "t": "গ্রেড 9–12-এর শিক্ষক ও প্রশাসনিক শিক্ষাদান কর্মী, 2026–27 প্রোফাইল থেকে।",
+      "of": "25b6992d",
       "at": [
         "charlotte-latin:faculty.cells[1].text"
       ]
@@ -1381,8 +1375,8 @@
       ]
     },
     {
-      "t": "রিপোর্টে যেসব অনুদান “পরিচালন সহায়তা” হিসেবে তালিকাভুক্ত।",
-      "of": "955b9357",
+      "t": "যেসব অনুদান স্কুলের পরিচালনায় সহায়তা করে।",
+      "of": "3fcc0abb",
       "at": [
         "charlotte-latin:finances.cells[2].text"
       ]
@@ -1487,8 +1481,8 @@
       ]
     },
     {
-      "t": "Frank R. Thies, Jr.-এর নেতৃত্বে তেরোজন প্রতিষ্ঠাতা ট্রাস্টি এমন একটি স্কুল শুরু করেন, যেখানে “পড়াশোনায় উৎকর্ষকে উৎসাহ দেওয়া হয়, নেতৃত্ব গড়ে তোলা হয়, লিবারেল আর্টসকে মূল্য দেওয়া হয়, এবং ধ্বনিভিত্তিক (phonics) পাঠ অপরিহার্য।”",
-      "of": "f52f4cd4",
+      "t": "Frank R. Thies, Jr.-এর নেতৃত্বে তেরোজন প্রতিষ্ঠাতা ট্রাস্টি এমন একটি স্কুল শুরু করেন, যা পড়াশোনায় উৎকর্ষকে উৎসাহ দেয়, নেতৃত্ব গড়ে তোলে, লিবারেল আর্টসকে মূল্য দেয় এবং ধ্বনিভিত্তিক (phonics) পাঠকে অপরিহার্য মনে করে।",
+      "of": "32acb0a8",
       "at": [
         "charlotte-latin:history.groups[0].entries[0].text"
       ]
@@ -2693,8 +2687,8 @@
       ]
     },
     {
-      "t": "Charlotte Catholic গ্রেড 9–12-এর একটি ক্যাথলিক হাই স্কুল। স্কুলের 2025 সালের তহবিল সংগ্রহ অভিযানের পুস্তিকা অনুযায়ী এখানে 1270 জন শিক্ষার্থী আছে, আর প্রতি একজন শিক্ষকের বিপরীতে 14 জন শিক্ষার্থী।",
-      "of": "6ee8c86a",
+      "t": "Charlotte Catholic গ্রেড 9–12-এর একটি ক্যাথলিক হাই স্কুল। স্কুলের 2025 সালের তহবিল সংগ্রহ অভিযানের পুস্তিকা অনুযায়ী এখানে 1270 জন শিক্ষার্থী আছে, আর প্রতি শিক্ষকের বিপরীতে 14 জন শিক্ষার্থী।",
+      "of": "d62e64b8",
       "at": [
         "charlotte-catholic:size.headline"
       ]
@@ -3785,8 +3779,8 @@
       ]
     },
     {
-      "t": "এনডাওমেন্ট হলো এমন টাকা, যা স্কুল বিনিয়োগ করে এবং প্রতি বছর সেখান থেকে খরচ করে। সংখ্যাটি “6/30/26 অনুযায়ী।”",
-      "of": "bfcc57e6",
+      "t": "এনডাওমেন্ট হলো এমন টাকা, যা স্কুল বিনিয়োগ করে এবং প্রতি বছর সেখান থেকে খরচ করে। সংখ্যাটি 6/30/26 তারিখের হিসাবে।",
+      "of": "0d7bb35e",
       "at": [
         "charlotte-country-day:finances.cells[0].text"
       ]
@@ -5730,8 +5724,8 @@
       ]
     },
     {
-      "t": "লক্ষ্যের দিকে সংগৃহীত, অভিযানের পাতার তথ্য অনুযায়ী।",
-      "of": "718cf5c3",
+      "t": "লক্ষ্যের দিকে সংগৃহীত, স্কুলের তথ্য অনুযায়ী।",
+      "of": "e38f2d5e",
       "at": [
         "covenant-day:finances.cells[15].text"
       ]
@@ -7779,8 +7773,8 @@
       ]
     },
     {
-      "t": "Middle School-এর পাতায় তাঁকেই যোগাযোগের ব্যক্তি হিসেবে নাম দেওয়া আছে।",
-      "of": "f03d4870",
+      "t": "তিনি Middle School-এরও যোগাযোগের ব্যক্তি।",
+      "of": "c2746619",
       "at": [
         "gaston-day:governance.groups[0].entries[3].text"
       ]
@@ -8328,8 +8322,8 @@
       ]
     },
     {
-      "t": "স্কুলের প্রোফাইল ও ম্যাগাজিনে স্কুলের স্বীকৃতিদাতা সংস্থা হিসেবে উল্লেখ করা।",
-      "of": "7a2b7c04",
+      "t": "স্কুলের স্বীকৃতিদাতা সংস্থা।",
+      "of": "cc045ade",
       "at": [
         "trinity-episcopal:governance.groups[0].entries[0].text"
       ]
@@ -8573,8 +8567,8 @@
       ]
     },
     {
-      "t": "স্কুলের Ways to Give পাতায় চারটি তহবিলের নাম আছে। দুটি হলো The Trinity Endowment ও Faculty and Staff Compensation and Benefits Endowment। বাকি দুটি হলো Mayor Vi Lyles Endowed Scholarship ও Tom Franz Outstanding Teaching and Service Endowment।",
-      "of": "176d0c20",
+      "t": "পরিবারগুলো চারটি নামযুক্ত তহবিলে দান করতে পারে। দুটি হলো The Trinity Endowment ও Faculty and Staff Compensation and Benefits Endowment। বাকি দুটি হলো Mayor Vi Lyles Endowed Scholarship ও Tom Franz Outstanding Teaching and Service Endowment।",
+      "of": "68d41b1b",
       "at": [
         "trinity-episcopal:finances.note.text"
       ]
@@ -8622,8 +8616,8 @@
       ]
     },
     {
-      "t": "দ্বিতীয় বছরেও স্কুল চলে “learning cottages”-এ (শেখার ছোট কুটির)। 9/11-এর পর শিক্ষার্থী ও পরিবারগুলো Ground Zero-র কাছে St. Paul’s Chapel-এর জন্য ব্যানার আঁকে; তার একটি এখনো সেখানে ঝুলছে।",
-      "of": "e71edca2",
+      "t": "দ্বিতীয় বছরেও স্কুল চলে ছোট ছোট অস্থায়ী শ্রেণিকক্ষ-ঘরে। 9/11-এর পর শিক্ষার্থী ও পরিবারগুলো Ground Zero-র কাছে St. Paul’s Chapel-এর জন্য ব্যানার আঁকে; তার একটি এখনো সেখানে ঝুলছে।",
+      "of": "a328af4b",
       "at": [
         "trinity-episcopal:history.groups[0].entries[2].text"
       ]
@@ -8825,22 +8819,22 @@
       ]
     },
     {
-      "t": "স্কুলের জন্য একটি স্বীকৃতিদাতা সংস্থা, Fast Facts পাতায় তালিকাভুক্ত।",
-      "of": "94fea3ec",
+      "t": "স্কুলের জন্য একটি স্বীকৃতিদাতা সংস্থা।",
+      "of": "b7d76509",
       "at": [
         "charlotte-prep:governance.groups[0].entries[0].text"
       ]
     },
     {
-      "t": "Fast Facts পাতা ও Early School-এর পাতায় তালিকাভুক্ত।",
-      "of": "eaea40d2",
+      "t": "এটিও স্কুলকে স্বীকৃতি দেয়।",
+      "of": "3fb9027d",
       "at": [
         "charlotte-prep:governance.groups[0].entries[1].text"
       ]
     },
     {
-      "t": "NAIS, NCAIS ও American Montessori Society, Fast Facts পাতার তালিকা অনুযায়ী।",
-      "of": "d18883e2",
+      "t": "NAIS, NCAIS ও American Montessori Society।",
+      "of": "55a83ffd",
       "at": [
         "charlotte-prep:governance.groups[0].entries[2].text"
       ]

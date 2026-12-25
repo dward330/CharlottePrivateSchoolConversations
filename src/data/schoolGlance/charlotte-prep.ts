@@ -198,17 +198,17 @@ export const charlottePrep: SchoolGlanceProgram = {
           {
             chip: { word: 'accredited' },
             title: 'Cognia',
-            text: 'An accrediting body for schools, listed on the Fast Facts page.',
+            text: 'An accrediting body for schools.',
           },
           {
             chip: { word: 'accredited' },
             title: 'Southern Association of Independent Schools (SAIS)',
-            text: 'Listed on the Fast Facts page and the Early School page.',
+            text: 'Also accredits the school.',
           },
           {
             chip: { word: 'member' },
             title: 'Associations',
-            text: 'NAIS, NCAIS and the American Montessori Society, as listed on the Fast Facts page.',
+            text: 'NAIS, NCAIS and the American Montessori Society.',
           },
           {
             chip: { word: 'head' },

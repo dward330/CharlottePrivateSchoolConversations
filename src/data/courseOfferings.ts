@@ -184,7 +184,7 @@ const PROVIDENCE_DAY: CourseOfferings = {
             {
               title: 'Learning Loft',
               tag: 'TK–Gr 5',
-              description: 'A Lower School special area class; the school publishes only its name.',
+              description: 'A Lower School special area class. The school does not describe it further.',
             },
             {
               title: 'Library',
@@ -3333,7 +3333,7 @@ const CANNON: CourseOfferings = {
               title: 'School Counseling',
               tag: 'Gr 1–4',
               description:
-                'The school’s grade pages point families to the School Counseling webpage for typical challenges and characteristics of children by age and developmental stage.',
+                'The School Counseling webpage explains the typical challenges and characteristics of children by age and developmental stage.',
             },
           ],
         },
@@ -3347,7 +3347,7 @@ const CANNON: CourseOfferings = {
       source: 'Cannon Middle School per-grade curriculum pages',
       sourceUrl: 'https://www.cannonschool.org/academics/middle-school',
       notPublished:
-        'Cannon publishes Middle School curriculum as per-grade subject descriptions, not a named-course catalog. It publishes no Middle School equivalent of the 44-page Upper School catalog.',
+        'Cannon publishes Middle School curriculum as per-grade subject descriptions, not a named-course catalog. The 44-page catalog is for the Upper School only.',
       departments: [
         {
           name: 'Core Academics',
@@ -5852,7 +5852,7 @@ const DAVIDSON_DAY: CourseOfferings = {
       title: 'Lower School Courses',
       grades: 'Age 2 – Grade 4',
       teaser:
-        'No published course or subject list — Davidson Day describes Early Childhood and Lower School in prose only.',
+        'Davidson Day describes Early Childhood and Lower School in general terms and does not publish a course or subject list.',
       source: 'Davidson Day Lower School & Early Childhood pages',
       sourceUrl: 'https://www.davidsonday.org/academics/lower-school',
       notPublished:
@@ -6335,7 +6335,7 @@ const DAVIDSON_DAY: CourseOfferings = {
               title: 'AP Spanish Literature and Culture',
               tag: 'AP',
               description:
-                'Listed in the catalog contents and AP roster; the school publishes no course description for it. The 2026–27 profile marks it not offered this year.',
+                'One of the school’s AP courses, but not offered this year (2026–27 profile). The school does not publish a description of it.',
             },
           ],
         },
@@ -6504,7 +6504,7 @@ const DAVIDSON_DAY: CourseOfferings = {
               title: 'Forensics & Zoology Honors',
               tag: 'Honors',
               description:
-                'Listed as a STEMM Distinction core option and in the school profile course grid; no course description is published. The 2026–27 profile marks it not offered this year.',
+                'A core option for the STEMM Distinction, but not offered this year (2026–27 profile). The school does not publish a description of it.',
             },
             {
               title: 'Independent Study',
@@ -8672,7 +8672,7 @@ const TRINITY_EPISCOPAL: CourseOfferings = {
               title: 'K–8 Technology Program',
               tag: 'K–8',
               description:
-                'The School Profile says the program is facilitated by Digital Learning Catalysts, with 1:1 iPads for all students K-1 and 1:1 Chromebooks for all students in grades 2-8.',
+                'Digital Learning Catalysts lead the program, with 1:1 iPads for all students K-1 and 1:1 Chromebooks for all students in grades 2-8.',
             },
             {
               title: 'K–8 Service Learning',
@@ -8731,7 +8731,7 @@ const TRINITY_EPISCOPAL: CourseOfferings = {
               title: 'Algebra 1',
               tag: 'Gr 8',
               description:
-                'One of five distinct 8th-grade mathematics courses, with no credit arrangement stated by the school.',
+                'One of five distinct 8th-grade mathematics courses. The school does not say how credit works for it.',
             },
             {
               title: 'Math 2',
@@ -8742,7 +8742,7 @@ const TRINITY_EPISCOPAL: CourseOfferings = {
               title: 'Geometry',
               tag: 'Gr 8',
               description:
-                'One of five distinct 8th-grade mathematics courses, with no credit arrangement stated by the school.',
+                'One of five distinct 8th-grade mathematics courses. The school does not say how credit works for it.',
             },
           ],
         },
@@ -8895,7 +8895,7 @@ const TRINITY_EPISCOPAL: CourseOfferings = {
               title: 'Advanced Band / Advanced Choir',
               tag: 'Gr 7–8',
               description:
-                'Seventh and 8th grade students who continue in an ensemble can choose Advanced Band or Advanced Choir. Both are also on the 7th–8th elective list.',
+                'Students in grades 7 and 8 who continue in an ensemble can choose Advanced Band or Advanced Choir. Both are also on the 7th–8th elective list.',
             },
           ],
         },

@@ -1190,7 +1190,7 @@ export const trinityEpiscopal: SummerProgram = {
     headline:
       'In the 2026 season, Trinity’s 83 camp sessions fell into five price bands. Pick one, set the weeks, and add the care a working family needs.',
     subhead:
-      'These are the 2026 prices and terms. Lunch is not sold at camp in any form: campers bring their own. And a half-day morning camper cannot buy after-care at all, which is the constraint most likely to break a plan.',
+      'These are the 2026 prices and terms. Lunch is not sold at camp in any form: campers bring their own. And a half-day morning camper cannot buy after-care, so check that first when you plan.',
     maxWeeks: 6,
     defaultWeeks: 3,
     defaultTier: 'mid',
@@ -1265,12 +1265,12 @@ export const trinityEpiscopal: SummerProgram = {
       },
       {
         label:
-          '**Lunch is bring-your-own** — no FLIK option, unlike the school year. A camper stacking two half-days **stays on campus for lunch and recess** before the 1:00 session. Snacks are required, one per half day. **No nuts:** "please do not send any snacks containing nuts to camp. We will also discourage the sharing of snacks for this reason."',
+          '**Lunch is bring-your-own** — no FLIK option, unlike the school year. A camper stacking two half-days **stays on campus for lunch and recess** before the 1:00 session. Snacks are required, one per half day. **No nuts:** the school asks families not to send any snacks containing nuts, and it discourages sharing snacks for the same reason.',
         note: true,
       },
       {
         label:
-          '**Late pick-up: five-minute grace, then $5/minute** — after 12:05 (half day), 4:05 (full day), 5:35 (after-camp care). **Two or more in one week could mean non-refunded removal.**',
+          '**Late pick-up: five-minute grace, then $5/minute** — after 12:05 (half day), 4:05 (full day), 5:35 (after-camp care). **Two or more in one week could mean removal from camp without a refund.**',
         note: true,
       },
     ],

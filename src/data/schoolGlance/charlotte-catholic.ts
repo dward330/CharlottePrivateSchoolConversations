@@ -121,7 +121,7 @@ export const charlotteCatholic: SchoolGlanceProgram = {
 
   size: {
     headline:
-      'Charlotte Catholic is a Catholic high school for grades 9–12. Its 2025 capital campaign booklet counts 1270 students and 14 students per faculty member.',
+      'Charlotte Catholic is a Catholic high school for grades 9–12. It has 1270 students and 14 students per faculty member, according to its 2025 capital campaign booklet.',
     cells: [
       {
         icon: 'users',

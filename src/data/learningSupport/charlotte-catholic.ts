@@ -134,14 +134,14 @@ export const charlotteCatholic: LearningSupportProgram = {
     plan:
       'The school’s pages do not mention 504 plans or IEPs. Eligibility rests on a Psychoeducational or Neurological Assessment. With another type of assessment, the school may ask for and require more documentation. Approved accommodations are recorded in a Student Accommodation Plan.',
     scope:
-      '“Students who are disabled in any way will be accepted if the school program and educational facilities are able to effectively meet the needs of the student.” The program’s last goal is “To provide parents with information regarding other educational opportunities should we be unable to meet the needs of a student.”',
+      '“Students who are disabled in any way will be accepted if the school program and educational facilities are able to effectively meet the needs of the student.” If the school cannot meet a student’s needs, the program aims to give parents information about other educational opportunities.',
     note: 'College Board and ACT accommodations are decided outside the school. Charlotte Catholic High School staff do not make those decisions.',
     sources: [AA, FORMS, PIG, OPTIONS, HANDBOOK, CONSENT, TESTACC],
   },
 
   services: {
     headline:
-      'Every service the school’s pages describe, grouped and coded by who delivers it. Academic Achievement has no published fee; the Options Program has its own tuition rate. Pick your child’s need to see what applies.',
+      'Every service the school describes, grouped by type and marked by who delivers it. Academic Achievement has no published fee; the Options Program has its own tuition rate. Pick your child’s need to see what applies.',
     verdicts: {
       read: {
         head: 'Accommodations and small-group support, but no named reading method.',
@@ -153,7 +153,7 @@ export const charlotteCatholic: LearningSupportProgram = {
       },
       math: {
         head: 'No math intervention for Academic Achievement students; life-skills math in the Options Program.',
-        body: 'Options Program students take Math Life 1 and 2 as part of a “Life Skills Curriculum.” Academic Achievement students get accommodations and support across subjects.',
+        body: 'Options Program students take Math Life 1 and 2 as part of a life skills curriculum. Academic Achievement students get accommodations and support across subjects.',
       },
       speech: {
         head: 'No speech-language therapy is listed.',
@@ -161,7 +161,7 @@ export const charlotteCatholic: LearningSupportProgram = {
       },
       motor: {
         head: 'No occupational or physical therapy is listed.',
-        body: 'The Academic Achievement page defines occupational and physical therapy in its glossary but does not say either is offered.',
+        body: 'The school explains occupational and physical therapy in its Academic Achievement glossary but does not say it offers either.',
       },
       social: {
         head: 'A Director of Counseling and five school counselors, a Mental Health Intervention Counselor and a crisis-resources page.',
@@ -317,7 +317,7 @@ export const charlotteCatholic: LearningSupportProgram = {
           {
             service: 'ESL / English-language support',
             code: 'NS',
-            detail: 'Not described on the school’s pages.',
+            detail: 'The school does not describe this.',
             needs: [],
           },
         ],
@@ -328,7 +328,7 @@ export const charlotteCatholic: LearningSupportProgram = {
 
   therapy: {
     headline:
-      'The school’s pages list no speech-language, occupational or physical therapy. Occupational and physical therapy appear only as terms in the Academic Achievement glossary.',
+      'The school does not list speech-language, occupational or physical therapy. Its Academic Achievement glossary explains occupational and physical therapy, but only as terms.',
     items: [
       { name: 'Speech-language', code: 'NS' },
       { name: 'Occupational', code: 'NS' },
@@ -352,7 +352,7 @@ export const charlotteCatholic: LearningSupportProgram = {
         code: 'RF',
         title: 'Psychoeducational evaluation',
         text: 'Done by outside providers. The school’s Assessments page lists 12 psychoeducational evaluators as a resource. The school does not endorse, recommend or guarantee them.',
-        muted: 'The Handbook refers families to a parent support policy for testing and evaluations; that policy is not published.',
+        muted: 'The Handbook refers families to a parent support policy for testing and evaluations. The school does not publish that policy, so ask to see it.',
       },
       {
         code: 'IH',
@@ -409,7 +409,7 @@ export const charlotteCatholic: LearningSupportProgram = {
 
   ask: {
     headline:
-      'Thirteen questions to take on the tour, covering what the school’s site leaves unanswered: fees, prior plans, who decides, therapy, intervention methods and testing dates.',
+      'Thirteen questions to take on the tour, on fees, prior plans, who decides, therapy, intervention methods and testing dates.',
     questions: [
       'Is there a fee for the Academic Achievement Program, or is it included in tuition?',
       'Options Program tuition does not include the $1,995 family capital fee or enrollment fees. Are there other Options costs?',

@@ -116,7 +116,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
         icon: 'monitor',
         title: 'Average class size',
         status: 'notStated',
-        text: 'The school’s pages give no class size for any grade.',
+        text: 'The school does not publish a class size for any grade.',
       },
       {
         icon: 'pin',
@@ -287,7 +287,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
         icon: 'bank',
         title: 'Endowment',
         value: '$86.8 million',
-        text: 'An endowment is money the school invests and draws on each year. Figure “as of 6/30/26.”',
+        text: 'An endowment is money the school invests and draws on each year. The figure is as of 6/30/26.',
       },
       {
         icon: 'bank',

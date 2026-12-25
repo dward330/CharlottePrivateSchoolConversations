@@ -71,7 +71,7 @@ export const charlotteCountryDay: AdmissionsProgram = {
       // The 'grade bands' count tile was removed by request (2026-08-31) — not a data gap.
       {
         value: 'Jan 2, 2027',
-        label: 'JK/K application deadline — two weeks ahead of everyone else',
+        label: 'JK/K application deadline — almost two weeks ahead of everyone else',
       },
       { value: 'Jan 15, 2027', label: 'Grades 1–12 application deadline' },
       { value: '10%', label: 'enrollment deposit — of tuition, credited toward it' },
@@ -84,7 +84,7 @@ export const charlotteCountryDay: AdmissionsProgram = {
       },
       {
         title: 'Dates are cycle-specific.',
-        text: 'Every date below is the 2027–28 entry cycle, corroborated by the CAIS consortium brochure. Cycle dates shift year to year — verify before acting.',
+        text: 'Every date below is for the 2027–28 entry cycle, and the CAIS consortium brochure gives the same dates. Dates shift from year to year, so check with the school before you act.',
       },
     ],
 
@@ -130,14 +130,14 @@ export const charlotteCountryDay: AdmissionsProgram = {
             tag: 'by Jan 2',
             tagKind: 'accent',
             detail:
-              'Two weeks earlier than every other grade. The application includes a required $100 fee.',
+              'Almost two weeks earlier than every other grade. The application includes a required $100 fee.',
           },
           {
             title: 'Teacher recommendation(s)',
             tag: 'by Jan 15',
             tagKind: 'outline',
             detail:
-              'Listed as its own line on the school\'s timeline — and it falls **after** the Jan 2 application deadline, not before it. Not a typo: apply first, then the recommendation follows.',
+              'Listed as its own line on the school\'s timeline — and it falls **after** the Jan 2 application deadline, not before it. So apply first, and the recommendation follows.',
           },
           {
             title: 'CAIS screening + classroom visit',
@@ -171,7 +171,7 @@ export const charlotteCountryDay: AdmissionsProgram = {
         checklistCallout: {
           lead: 'Your deadline is Jan 2.', // trimmed from '…, not Jan 15.' by user request, 2026-08-31
           // 'after the application, which is correct and not a misprint' aside removed by user request, 2026-08-31.
-          text: "Junior Kindergarten and Kindergarten apply two weeks ahead of every other grade, and hear back six weeks earlier. The teacher recommendation is due Jan 15.",
+          text: "Junior Kindergarten and Kindergarten apply almost two weeks ahead of every other grade, and hear back six weeks earlier. The teacher recommendation is due Jan 15.",
         },
         checklistRows: [
           {
@@ -191,7 +191,7 @@ export const charlotteCountryDay: AdmissionsProgram = {
           },
           {
             action: 'Submit the application and pay the $100 fee',
-            detail: 'Two weeks earlier than the Grades 1–12 deadline.',
+            detail: 'Almost two weeks earlier than the Grades 1–12 deadline.',
             due: 'Jan 2, 2027',
           },
           {
@@ -258,7 +258,7 @@ export const charlotteCountryDay: AdmissionsProgram = {
             tag: 'Fall 2026',
             tagKind: 'outline',
             detail:
-              'No open house is named for grades 1–4 in the published calendar — the school names only a JK/K event and a grades 9–12 one. Book an individual visit through the portal instead.',
+              'The school’s calendar has open houses for JK/K and for grades 9–12, but none for grades 1–4. Book an individual visit through the portal instead.',
           },
           {
             title: 'Submit the application + $100 fee',
@@ -384,7 +384,7 @@ export const charlotteCountryDay: AdmissionsProgram = {
             tag: 'Fall 2026',
             tagKind: 'outline',
             detail:
-              'Grades 5–8 are at **Bissell**; grades 9–12 at **Cannon**. The published calendar names a grades 9–12 open house on **Nov 5, 2026, 1:30 p.m. at Cannon** — no grades 5–8 event is listed, so arrange that visit through the portal.',
+              'Grades 5–8 are at **Bissell**; grades 9–12 at **Cannon**. The school holds a grades 9–12 open house on **Nov 5, 2026, 1:30 p.m. at Cannon**. Its calendar has no grades 5–8 event, so arrange that visit through the portal.',
           },
           {
             title: 'Submit the application + $100 fee',

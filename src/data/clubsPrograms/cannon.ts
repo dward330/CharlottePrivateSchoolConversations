@@ -61,7 +61,7 @@ export const cannon: ClubsProgram = {
       },
       {
         title: 'Middle & Lower School',
-        text: 'No affinity groups appear in either division. Middle School Student Life lists only academic competition teams, plus Student Council. The teams are Battle of the Books · Elementary Battle of the Books · Science Olympiad · Model UN · Envirothon.',
+        text: 'The school does not mention affinity groups in either division. For Middle School student life, it lists academic competition teams, plus Student Council. The teams are Battle of the Books · Elementary Battle of the Books · Science Olympiad · Model UN · Envirothon.',
       },
       {
         title: 'Parents',
@@ -83,7 +83,7 @@ export const cannon: ClubsProgram = {
 
   service: {
     headline:
-      'Service is explicitly not a graduation requirement — and Upper Schoolers still log almost 10,000 hours a year.',
+      'Service is not a graduation requirement — and Upper Schoolers still log almost 10,000 hours a year.',
     subhead:
       'The school sees this as a sign of commitment rather than compliance. There is also a capstone project that every senior completes and a week-long hands-on program.',
     programs: [
@@ -100,7 +100,7 @@ export const cannon: ClubsProgram = {
         valueLabel: 'seniors · every one completes it',
         name: 'Senior Capstone',
         detail:
-          'A service project in which every senior works deeply on a charitable cause they care about. It ends in a presentation to faculty, staff, peers and community members, with time for reflection and questions. The school lists it among its Signature Learning Experiences.',
+          'A service project in which every senior works deeply on a charitable cause they care about. It ends in a presentation to faculty, staff, peers and community members, with time for reflection and questions. It is one of the school’s Signature Learning Experiences.',
         source: { label: 'Upper School curriculum', url: CURRICULUM },
       },
       {
@@ -134,7 +134,7 @@ export const cannon: ClubsProgram = {
 
   honors: {
     headline:
-      'Twelve honor societies on the school’s roster and profile — an unusually wide span. They reach social studies, mathematics, English, journalism, three arts and three world languages. A school news post also announces a Science National Honor Society chapter (2026).',
+      'Cannon has twelve honor societies — an unusually wide span. They reach social studies, mathematics, English, journalism, three arts and three world languages. The school has also announced a Science National Honor Society chapter (2026).',
     subhead:
       'These are outcomes of achievement elsewhere in the program — a student earns their way in; nobody signs up.',
     societies: [

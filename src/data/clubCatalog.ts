@@ -145,8 +145,8 @@ const CHARLOTTE_LATIN: ClubCatalog = {
 // rec·6, gov·4, media·3.
 const PROVIDENCE_DAY: ClubCatalog = {
   verdict:
-    '79 Upper School clubs in scope; the younger divisions run differently.',
-  verdictHint: '77 come from the official 25–26 list and two from the Upper School IDEAS page. Filter by interest; only 5 arts clubs are excluded for a clean count.',
+    '79 Upper School clubs are listed here; the younger divisions run differently.',
+  verdictHint: '77 come from the official 25–26 list and two from the Upper School IDEAS page. Filter by interest; only 5 arts clubs are left out, to keep the count clean.',
   categories: [
     { key: 'interest', short: 'Activity & interest', full: 'Activity & interest' },
     { key: 'comp', short: 'Competitive', full: 'Team-oriented / competitive' },
@@ -192,7 +192,7 @@ const PROVIDENCE_DAY: ClubCatalog = {
     { name: 'Retro Games Club', cat: 'interest', note: 'Classic and retro video games' },
     { name: 'Soccer & Service Club (Footy & Facts)', cat: 'interest', note: 'Service paired with soccer interest' },
     { name: 'Science Club', cat: 'interest', note: 'General science exploration' },
-    { name: 'SPAM', cat: 'interest', note: 'Purpose not specified on the School’s list' },
+    { name: 'SPAM', cat: 'interest', note: 'The school does not say what this club does' },
     { name: 'Spanish Language Club', cat: 'interest', note: 'Spanish language and culture' },
     { name: 'Students for Students', cat: 'interest', note: 'Peer support and student advocacy' },
     { name: 'Wing Haven', cat: 'interest', note: 'Environmental / garden-stewardship service' },
@@ -247,7 +247,7 @@ const PROVIDENCE_DAY: ClubCatalog = {
   divisions: [
     {
       label: 'Middle School',
-      text: 'The school counts 25 Middle School clubs and affinity groups in 2026–27. It names Model U.N., Science Olympiad, STEM clubs and Student Council, but posts no full list (arts and Street Soccer out of scope)',
+      text: 'The school counts 25 Middle School clubs and affinity groups in 2026–27. It names Model U.N., Science Olympiad, STEM clubs and Student Council, but does not post a full list (arts clubs and Street Soccer are not counted here)',
       tag: 'School-reported',
     },
     {
@@ -291,13 +291,13 @@ const CHARLOTTE_COUNTRY_DAY: ClubCatalog = {
     { name: 'Robotics', cat: 'acad', note: 'Upper School robotics program' },
     { name: 'Honor Council', cat: 'gov', note: 'Core governance body administering the school honor system' },
     { name: 'Student Government', cat: 'gov', note: 'Core student governance and leadership body' },
-    { name: 'Big Brothers Big Sisters', cat: 'svc', note: 'Mentorship / service organization named in the School Profile' },
+    { name: 'Big Brothers Big Sisters', cat: 'svc', note: 'Mentorship / service organization' },
     { name: 'Environmental Council', cat: 'svc', note: 'Special-interest / service group' },
-    { name: 'Interfaith Club', cat: 'aff', note: 'Affinity / special-interest group named on the DEIB page' },
-    { name: 'Interact Club', cat: 'svc', note: 'Upper School club named on the International Studies page' },
-    { name: 'International Studies Board', cat: 'aff', note: 'Upper School club named on the International Studies page' },
-    { name: 'World Quest', cat: 'acad', note: 'Upper School club named on the International Studies page' },
-    { name: 'Euro Challenge', cat: 'acad', note: 'Upper School club named on the International Studies page' },
+    { name: 'Interfaith Club', cat: 'aff', note: 'Affinity / special-interest group' },
+    { name: 'Interact Club', cat: 'svc', note: 'Upper School club, listed with International Studies' },
+    { name: 'International Studies Board', cat: 'aff', note: 'Upper School club, listed with International Studies' },
+    { name: 'World Quest', cat: 'acad', note: 'Upper School club, listed with International Studies' },
+    { name: 'Euro Challenge', cat: 'acad', note: 'Upper School club, listed with International Studies' },
   ],
   divisions: [
     {
@@ -342,7 +342,7 @@ const CANNON: ClubCatalog = {
     { name: 'DECA', cat: 'comp', note: 'Upper School business competition team; 2026 CDC finalist standing (see Signature Competitive Programs)' },
     { name: 'Cannon School Gaming (CSG)', cat: 'comp', note: 'Cross-division esports program with a dedicated lab since 2021' },
     // Academic competition teams (Middle School, named by the school)
-    { name: 'Model United Nations', cat: 'acad', note: 'Middle & Upper School; MS team named among the academic-competition teams, US team earned awards at Duke’s DUMUNC' },
+    { name: 'Model United Nations', cat: 'acad', note: 'Middle & Upper School; the MS team is one of the academic-competition teams, and the US team earned awards at Duke’s DUMUNC' },
     { name: 'Science Olympiad', cat: 'acad', note: 'Middle School faculty-facilitated academic-competition team' },
     { name: 'Battle of the Books', cat: 'acad', note: 'Middle School reading-competition team (plus an Elementary Battle of the Books)' },
     { name: 'Envirothon', cat: 'acad', note: 'Middle School environmental academic-competition team' },
@@ -355,7 +355,7 @@ const CANNON: ClubCatalog = {
     { name: 'Habitat Club', cat: 'svc', note: 'Upper School service club; Habitat for Humanity builds incl. Winterm trips' },
     { name: 'Special Olympics Team (MS)', cat: 'svc', note: 'Middle School team coordinating volunteers for the Special Olympics of Cabarrus County' },
     // Affinity
-    { name: 'Affinity Groups', cat: 'aff', note: 'Flagship category of Upper School club life under the DBE framework; no named roster published' },
+    { name: 'Affinity Groups', cat: 'aff', note: 'Flagship category of Upper School club life under the DBE framework; the school does not publish the groups’ names' },
     // Publications
     { name: 'Yearbook (The Flashback)', cat: 'media', note: 'Active Upper School publication with student editors and a dedication ceremony' },
     // Interest
@@ -364,7 +364,7 @@ const CANNON: ClubCatalog = {
   divisions: [
     {
       label: 'Student-initiated model',
-      text: 'Cannon frames club life as student-led and faculty-supported, meeting during and after school. Middle School clubs meet at lunch or at a set club time. Students may start new clubs when their interests aren’t represented, so the active roster changes every year.',
+      text: 'Cannon describes its clubs as student-led and faculty-supported, meeting during and after school. Middle School clubs meet at lunch or at a set club time. Students may start new clubs when their interests aren’t represented, so the active roster changes every year.',
       tag: 'School-reported',
     },
     {
@@ -393,7 +393,7 @@ const CANNON: ClubCatalog = {
 // Landscape").
 const CHARLOTTE_CHRISTIAN: ClubCatalog = {
   verdict:
-    '23 named Upper School organizations across four categories, part of 38 across JK–12; the younger divisions rotate, so their counts are named minimums.',
+    '23 named Upper School organizations across four categories, part of 38 across JK–12; clubs in the younger divisions rotate, so there may be more there than we can name.',
   verdictHint: 'Filter the Upper School roster by category; there is no single published directory.',
   countNoun: 'US orgs',
   categories: [
@@ -439,7 +439,7 @@ const CHARLOTTE_CHRISTIAN: ClubCatalog = {
     },
     {
       label: 'Lower School (JK–4)',
-      text: 'Named minimum: eight rotating after-school enrichment clubs. Art · Coding · Flag Football · Lacrosse · Running · Soccer · STEM · a Robotics Team (representative). Enrichment rotates weekly, and the school says its public list is partial.',
+      text: 'At least eight rotating after-school enrichment clubs. Art · Coding · Flag Football · Lacrosse · Running · Soccer · STEM · a Robotics Team (representative). Enrichment rotates weekly, and the school says its public list is partial.',
       tag: 'Named minimum',
     },
     {
@@ -521,7 +521,7 @@ const DAVIDSON_DAY: ClubCatalog = {
   clubs: [
     { name: 'Student Belonging Council', cat: 'lead', note: 'Developed by students; started hosting monthly belonging forums in 2020' },
     { name: 'Upper School Belonging Council', cat: 'lead', note: 'Upper School student leaders with a faculty sponsor' },
-    { name: 'Upper School Community Engagement Council', cat: 'svc', note: 'The school says it shows a deep commitment to service and leadership' },
+    { name: 'Upper School Community Engagement Council', cat: 'svc', note: 'The school says the council shows a deep commitment to service and leadership' },
     { name: 'National Honor Society', cat: 'honor', note: '28 members in the Class of 2025' },
   ],
   divisions: [
@@ -550,7 +550,7 @@ const DAVIDSON_DAY: ClubCatalog = {
 const CARMEL_CHRISTIAN: ClubCatalog = {
   verdict:
     'Clubs are student-initiated by application, so the standing roster is small — five named Upper School organizations, mostly honor societies, student government, and one service org.',
-  verdictHint: 'There is no published club directory; this is what the handbook and school pages confirm.',
+  verdictHint: 'The school does not publish a club directory, so this list comes from its handbook and website.',
   countNoun: 'named orgs',
   categories: [
     { key: 'honor', short: 'Honor societies', full: 'Honor society' },
@@ -560,14 +560,14 @@ const CARMEL_CHRISTIAN: ClubCatalog = {
   clubs: [
     { name: 'National Honor Society', cat: 'honor', note: 'High School; application-based (weighted GPA 3.85 → 3.75 unweighted from the Class of 2024), October inductions' },
     { name: 'National Beta Club', cat: 'honor', note: 'High School (grades 10–12); GPA 3.50 with 10 service hours per semester and 2 service projects a year; fall inductions' },
-    { name: 'Spanish Honor Society', cat: 'honor', note: 'High School — the "CCS Chapter of SHS"; last confirmed in the 2021–22 graduation-cords table' },
+    { name: 'Spanish Honor Society', cat: 'honor', note: 'High School — the "CCS Chapter of SHS"; last listed with the school’s 2021–22 graduation cords' },
     { name: 'Student Council', cat: 'gov', note: 'High School; four officers elected each spring and two representatives per grade in the fall' },
     { name: 'The Timothy Project', cat: 'svc', note: 'High School service / discipleship org — students mentor Extended-Day children; application, teacher rec, September interview, October training, one hour weekly' },
   ],
   divisions: [
     {
       label: 'Student-initiated model',
-      text: 'Carmel frames clubs as student-led. A student who wants to create a club asks the High School or Middle School office for a form and applies. The administration reviews the request and may accept or deny it. That process explains the small standing roster: the active list depends on who applies each year, and it is not published.',
+      text: 'Clubs at Carmel are student-led. A student who wants to create a club asks the High School or Middle School office for a form and applies. The administration reviews the request and may accept or deny it. That process explains the small standing roster: the active list depends on who applies each year, and it is not published.',
       tag: 'School-reported',
     },
     {
@@ -595,7 +595,7 @@ const CARMEL_CHRISTIAN: ClubCatalog = {
 // The 27-organization PrivateSchoolReview roster was removed.
 const HICKORY_GROVE_CHRISTIAN: ClubCatalog = {
   verdict:
-    'Six student groups named on the school’s own pages — the school publishes no clubs page or full list.',
+    'Here are six student groups the school mentions. It does not publish a clubs page or a full list.',
   verdictHint: 'Filter by category; each group is named on hgchristian.org.',
   countNoun: 'school-named groups',
   categories: [
@@ -652,13 +652,13 @@ const GASTON_DAY: ClubCatalog = {
   ],
   clubs: [
     { name: 'VEX Robotics', cat: 'stem', note: 'Qualified for TSA VEX Nationals in 2023, its first year competing; previously 4th at state in FIRST Robotics' },
-    { name: '3-D Printing Club', cat: 'stem', note: 'Named on the school’s Upper School page' },
+    { name: '3-D Printing Club', cat: 'stem', note: 'An Upper School club' },
     { name: 'Blutopia', cat: 'pub', note: 'Upper School literary and arts magazine — numerous Scholastic Art & Writing Awards and repeated NCSMA Literary Magazine Contest recognition' },
     { name: 'Yearbook', cat: 'pub', note: 'Runs as an Upper School course for credit' },
     { name: 'Upper School Student Government', cat: 'lead', note: 'Students discuss student issues and recommend changes on campus' },
     { name: 'Peer Mentoring', cat: 'lead', note: 'Sunship Earth — juniors and seniors mentor a fourth grader across the school year' },
-    { name: 'Green Team', cat: 'lead', note: 'Named on the school’s Upper School page — environmental group' },
-    { name: 'International Council', cat: 'cult', note: 'Named on the school’s Upper School page' },
+    { name: 'Green Team', cat: 'lead', note: 'An Upper School environmental group' },
+    { name: 'International Council', cat: 'cult', note: 'An Upper School club' },
     { name: 'National Honor Society', cat: 'honor', note: 'Members carry a 40-hour annual service requirement against the school-wide 25' },
   ],
   divisions: [
@@ -709,67 +709,67 @@ const CHARLOTTE_CATHOLIC: ClubCatalog = {
   clubs: [
     { name: 'Apologetics Club', cat: 'edu', note: 'Explores hard questions about what the Catholic faith teaches — advisor Mr. Sifuentes, 304' },
     { name: 'Beacon of Truth', cat: 'edu', note: 'Discusses current events through the lens of the Catholic faith — advisor Mr. Kennelly, 309' },
-    { name: 'Cougar Math Tutoring', cat: 'edu', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mrs. Best, Commons' },
+    { name: 'Cougar Math Tutoring', cat: 'edu', note: 'The school has not posted a description yet — advisor Mrs. Best, Commons' },
     { name: 'Finance Club', cat: 'edu', note: 'Learns about personal finance, the stock market and financial careers — advisor Mrs. Moricone, 212' },
     { name: 'Global Citizens Club', cat: 'edu', note: 'Discusses global events and supports causes through fundraising and service — advisor Ms. Cabana, 512' },
     { name: 'Good Reads Club', cat: 'edu', note: 'Fosters a love of reading, with book swaps and a yearly children’s book drive — advisor Ms. Davaz, 205' },
-    { name: 'Health Occupations Students of America', cat: 'edu', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mrs. Neider, 533' },
-    { name: 'Learning & Lattes', cat: 'edu', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mr. DePalma, 513' },
-    { name: 'Mock Trial', cat: 'edu', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mr. DePalma, 513' },
-    { name: 'Moot Court', cat: 'edu', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mr. DePalma, 513' },
+    { name: 'Health Occupations Students of America', cat: 'edu', note: 'The school has not posted a description yet — advisor Mrs. Neider, 533' },
+    { name: 'Learning & Lattes', cat: 'edu', note: 'The school has not posted a description yet — advisor Mr. DePalma, 513' },
+    { name: 'Mock Trial', cat: 'edu', note: 'The school has not posted a description yet — advisor Mr. DePalma, 513' },
+    { name: 'Moot Court', cat: 'edu', note: 'The school has not posted a description yet — advisor Mr. DePalma, 513' },
     { name: 'Robotics Club', cat: 'edu', note: 'Gives members hands-on engineering experience and promotes STEAM — advisor Mr. Tucker, 512' },
-    { name: 'Science Interest Club', cat: 'edu', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mrs. Bick' },
+    { name: 'Science Interest Club', cat: 'edu', note: 'The school has not posted a description yet — advisor Mrs. Bick' },
     { name: 'Speech and Debate', cat: 'edu', note: 'Builds speaking and debating skills by competing at tournaments — advisor Mrs. Montague, 308' },
     { name: 'Voices for All Club (ASL)', cat: 'edu', note: 'Promotes awareness of sign language and teaches beginner signing — advisor Mrs. Montione, 313' },
     { name: 'Voices for Life', cat: 'edu', note: 'Teaches about beginning- and end-of-life issues through prayer, service projects and guest speakers — advisor Mrs. Cona, 200 & 202' },
     { name: 'Young Authors Club', cat: 'edu', note: 'Builds creative-writing skills and shares writing projects — advisor Mr. Smith, 222' },
-    { name: 'Alex\'s Lemonade Stand', cat: 'svc', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mr. Kennelly, 309' },
+    { name: 'Alex\'s Lemonade Stand', cat: 'svc', note: 'The school has not posted a description yet — advisor Mr. Kennelly, 309' },
     { name: 'Best Buddies', cat: 'svc', note: 'Creates chances for one-to-one friendships — advisor Ms. Reynolds, 228' },
     { name: 'Change Lives Together Club', cat: 'svc', note: 'Supports children with special needs or serious medical conditions — advisor Mr. Goodier, 300' },
-    { name: 'Daughters of Mary', cat: 'svc', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mrs. Jerome, Chapel' },
+    { name: 'Daughters of Mary', cat: 'svc', note: 'The school has not posted a description yet — advisor Mrs. Jerome, Chapel' },
     { name: 'Environmental Club', cat: 'svc', note: 'Runs service projects that care for God’s creation — advisor Mrs. Albertson, 325' },
     { name: 'Habitat for Humanity', cat: 'svc', note: 'Helps build houses and volunteers at Habitat ReStores around Charlotte — advisor Mr. Smith, HFH Restore/Construction Site' },
-    { name: 'Holy Angels', cat: 'svc', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mr. Gbenyon, Holy Angels' },
+    { name: 'Holy Angels', cat: 'svc', note: 'The school has not posted a description yet — advisor Mr. Gbenyon, Holy Angels' },
     { name: 'Letters to Little Buddies', cat: 'svc', note: 'Members write to pen pals at a MACS elementary school and do projects with them — advisor Mrs. Fisher, 535' },
     { name: 'Live Like Bryant', cat: 'svc', note: 'Raises money for the LLB foundation to help children in need — advisor Mr. Chuttey, 400' },
-    { name: 'Random Acts of Kindness', cat: 'svc', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mr. Sifuentes, 304' },
-    { name: 'Sons of St. Joseph', cat: 'svc', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mr. Sie, Chapel' },
+    { name: 'Random Acts of Kindness', cat: 'svc', note: 'The school has not posted a description yet — advisor Mr. Sifuentes, 304' },
+    { name: 'Sons of St. Joseph', cat: 'svc', note: 'The school has not posted a description yet — advisor Mr. Sie, Chapel' },
     { name: 'U.S. Service Academy Club', cat: 'svc', note: 'Helps students apply to and prepare for the military academies — advisor Mrs. D\'Ettore, College Room' },
-    { name: 'Elderly Hearts', cat: 'comm', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mr. Goodier, 300' },
-    { name: 'Golden Paws', cat: 'comm', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mrs. McManus, 305' },
+    { name: 'Elderly Hearts', cat: 'comm', note: 'The school has not posted a description yet — advisor Mr. Goodier, 300' },
+    { name: 'Golden Paws', cat: 'comm', note: 'The school has not posted a description yet — advisor Mrs. McManus, 305' },
     { name: 'Mental Health Awareness Club', cat: 'comm', note: 'Raises awareness of mental health at school and helps others in need — advisor Mrs. Clementi, SLC' },
-    { name: 'Mums for Moms', cat: 'comm', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mrs. Simpson, 514' },
+    { name: 'Mums for Moms', cat: 'comm', note: 'The school has not posted a description yet — advisor Mrs. Simpson, 514' },
     { name: 'Photography Club', cat: 'comm', note: 'Builds a community around exploring photography — advisor Mr. Johnson, 623' },
-    { name: 'Roamin\' Catholic', cat: 'comm', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mr. Kuhn, 219' },
+    { name: 'Roamin\' Catholic', cat: 'comm', note: 'The school has not posted a description yet — advisor Mr. Kuhn, 219' },
     { name: 'Rosary Club', cat: 'comm', note: 'Deepens understanding of the prayer of the Holy Rosary — advisor Mrs. Friedman, 303' },
     { name: 'Achievers Club', cat: 'cult', note: 'Creates a space for sharing among Black students and other students — advisor Dr. Sigwald, 225' },
     { name: 'Asian American Pacific Islander Awareness Club', cat: 'cult', note: 'For students who share or are interested in an Asian-American and Pacific Islander background — advisor Mr. Pham, SLC' },
-    { name: 'Bilingual Buddies', cat: 'cult', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mrs. Garmilla, 202' },
+    { name: 'Bilingual Buddies', cat: 'cult', note: 'The school has not posted a description yet — advisor Mrs. Garmilla, 202' },
     { name: 'German Club', cat: 'cult', note: 'Promotes German language and culture through meetings, events and service — advisor Mrs. Schmid-Rankin' },
-    { name: 'Traditional Spanish Music & Culture Club', cat: 'cult', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mrs. Davaz, 205' },
-    { name: 'Collegiate Athletics Recruiting Society', cat: 'sport', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mr. Tucker, 517' },
+    { name: 'Traditional Spanish Music & Culture Club', cat: 'cult', note: 'The school has not posted a description yet — advisor Mrs. Davaz, 205' },
+    { name: 'Collegiate Athletics Recruiting Society', cat: 'sport', note: 'The school has not posted a description yet — advisor Mr. Tucker, 517' },
     // The directory heading misspells this 'Atheletes'; its own purpose text and the
     // national organization spell it 'Athletes' (plan plainclubs, 2026-11-10).
     { name: 'Fellowship of Christian Athletes', cat: 'sport', note: 'Helps athletes know and grow in Christ and lead others to do the same — advisor Mr. Christmas, Gym' },
     { name: 'Figure Skating Club', cat: 'sport', note: 'Connects students who love figure skating and helps others learn to skate — advisor Ms. El Fahsi, 208' },
-    { name: 'Fishing Club', cat: 'sport', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mr. Keese, Various Ponds' },
-    { name: 'Fueling Success in Sports', cat: 'sport', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mrs. Cusack, 310' },
-    { name: 'Gloves Up', cat: 'sport', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mr. Christmas, Dance Room' },
+    { name: 'Fishing Club', cat: 'sport', note: 'The school has not posted a description yet — advisor Mr. Keese, Various Ponds' },
+    { name: 'Fueling Success in Sports', cat: 'sport', note: 'The school has not posted a description yet — advisor Mrs. Cusack, 310' },
+    { name: 'Gloves Up', cat: 'sport', note: 'The school has not posted a description yet — advisor Mr. Christmas, Dance Room' },
     { name: 'Pickleball Club', cat: 'sport', note: 'Lets students play a fun sport and make lasting friendships — advisor Mr. Queen, Gym' },
     { name: 'Ping Pong Club', cat: 'sport', note: 'Builds a community of new and experienced ping pong players — advisor Mr. Silvey, Commons' },
     { name: 'Running for a Reason', cat: 'sport', note: 'Runs 5Ks that raise awareness for Charlotte charities — advisor Mr. Georges, 316' },
     { name: 'Sailing Club', cat: 'sport', note: 'Sails with friends and teaches sailing — advisor Mrs. Tripp, 324' },
-    { name: 'Sports Debate', cat: 'sport', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mr. Regan, 321' },
+    { name: 'Sports Debate', cat: 'sport', note: 'The school has not posted a description yet — advisor Mr. Regan, 321' },
     { name: 'Sports Medicine', cat: 'sport', note: 'Helps care for CCHS athletes and teaches sports-medicine methods — advisor Mr. Wisocki, Training Room' },
-    { name: 'Women\'s Varsity Athletics', cat: 'sport', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mrs. Bier, 312' },
+    { name: 'Women\'s Varsity Athletics', cat: 'sport', note: 'The school has not posted a description yet — advisor Mrs. Bier, 312' },
     { name: 'Art Club', cat: 'gen', note: 'Builds drawing, painting and 3D art skills in a community of artists — advisor Mrs. Melissa Parks and Mr. Joshua Cornwell, 621' },
     { name: 'Card Game Club', cat: 'gen', note: 'Plays card games such as Go Fish, Uno and Blackjack — advisor Mr. Sifuentes, 304' },
-    { name: 'Film Club', cat: 'gen', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mrs. Tesch' },
+    { name: 'Film Club', cat: 'gen', note: 'The school has not posted a description yet — advisor Mrs. Tesch' },
     { name: 'Model United Nations', cat: 'gen', note: 'Builds understanding of the United Nations and its work for peace — advisor Mr. Kalbaugh, 211' },
     { name: 'Music Appreciation Club', cat: 'gen', note: 'Explores and discusses influential albums across genres and eras — advisor Mr. Queen, 533' },
-    { name: 'The Soul Servants of Uplifting Lives', cat: 'gen', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mr. Chuttey, 400' },
-    { name: 'Table Top Games Club', cat: 'gen', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mr. Kossman' },
-    { name: 'Theatre Club', cat: 'gen', note: 'Listed in the school’s clubs directory, with no description yet — advisor Mr. Riter, Theatre' },
+    { name: 'The Soul Servants of Uplifting Lives', cat: 'gen', note: 'The school has not posted a description yet — advisor Mr. Chuttey, 400' },
+    { name: 'Table Top Games Club', cat: 'gen', note: 'The school has not posted a description yet — advisor Mr. Kossman' },
+    { name: 'Theatre Club', cat: 'gen', note: 'The school has not posted a description yet — advisor Mr. Riter, Theatre' },
   ],
   divisions: [
     {
@@ -864,17 +864,17 @@ const TRINITY_EPISCOPAL: ClubCatalog = {
     {
       name: 'Young People of Color',
       cat: 'aff',
-      note: 'Middle School — named in the 2026-27 School Profile; no description is published',
+      note: 'Middle School, listed in the 2026-27 School Profile; the school does not publish a description',
     },
     {
       name: 'Young People for Social Justice Group',
       cat: 'aff',
-      note: 'Middle School — named in the 2026-27 School Profile; no description is published',
+      note: 'Middle School, listed in the 2026-27 School Profile; the school does not publish a description',
     },
     {
       name: 'Gender Sexuality Alliance Group',
       cat: 'aff',
-      note: 'Middle School — named in the 2026-27 School Profile; no description is published',
+      note: 'Middle School, listed in the 2026-27 School Profile; the school does not publish a description',
     },
     {
       name: 'Invisible Differences',
@@ -958,8 +958,8 @@ const TRINITY_EPISCOPAL: ClubCatalog = {
 // source-material/student-clubs/charlotte-prep/. Band and Chorus are taken in
 // the school day, so they are on the Arts cards rather than here.
 const CHARLOTTE_PREP: ClubCatalog = {
-  verdict: 'Seven Middle School clubs and activities on the school’s own record.',
-  verdictHint: 'No clubs list is published — each one here appears in the school’s news.',
+  verdict: 'Seven Middle School clubs and activities that the school has written about.',
+  verdictHint: 'The school does not publish a clubs list, so these come from its news stories.',
   countNoun: 'clubs on record',
   categories: [
     { key: 'lead', short: 'Leadership', full: 'Leadership' },

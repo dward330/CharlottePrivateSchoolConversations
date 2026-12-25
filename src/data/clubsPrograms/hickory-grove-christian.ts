@@ -26,7 +26,7 @@ export const hickoryGroveChristian: ClubsProgram = {
     headline:
       'A missions-and-service program: a yearly senior mission trip, a high school Mission Week and a weekly food-pantry role.',
     subhead:
-      'Service here is built into school programs rather than a single logged club. The school’s own Missions & Service page names each program.',
+      'Service here is built into school programs rather than a single logged club.',
     programs: [
       {
         value: 'Yearly',
@@ -49,7 +49,7 @@ export const hickoryGroveChristian: ClubsProgram = {
         valueLabel: 'missions collection',
         name: 'Quarterly Missions Collection',
         detail:
-          'Each quarter, the school family gives to support a local ministry or cause. The page names XChange, Operation Christmas Child and a Baby Bottle Drive among them.',
+          'Each quarter, the school family gives to support a local ministry or cause. Examples are XChange, Operation Christmas Child and a Baby Bottle Drive.',
         source: { label: 'hgchristian.org — Missions & Service', url: MISSIONS },
       },
     ],
@@ -62,7 +62,7 @@ export const hickoryGroveChristian: ClubsProgram = {
 
   honors: {
     headline:
-      'One honor society is named on the school’s own pages: the International Thespian Society.',
+      'The school names one honor society: the International Thespian Society.',
     subhead:
       'The school publishes no honor-society page, and its site names no academic honor society.',
     societies: [

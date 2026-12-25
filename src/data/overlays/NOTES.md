@@ -4639,3 +4639,36 @@ College Support but *కౌన్సెలర్* in most Compare cells.
 - fr *orchestre* for a band (`9ee26992`) beside Hickory Grove's *harmonie*. hi and ar write deciles in digits (`5aa9403f`).
 - fa *بخش میانی دوره* for "the middle of the class" (`944b9fa7`, `d6883da9`), since *میانه* also means median.
 - "Athletic trainers" (`f862e480`, `83997ffd`): fa *مربیان بدنسازی درمانی*; ar *المدرّبون الرياضيون* can read as "coaches".
+
+## Speak with the school, batch 7 (`voicepass7`) — Phase 2, 2026-12-24
+
+457 English strings reworded in Financial Aid, After School, Student Clubs, Learning Support, Faith, Admissions, the smaller areas
+and the Compare cells that restate them, incl. three tuition-history blocks. Milder lines, part 2 of 2, and the last batch. Same
+method and rule as batches 1–6: each is a **revision of its approved predecessor**. No untouched translation changed.
+
+**Corrected against the English:**
+- "Almost two weeks" is thirteen days, so no locale says "two weeks" for the January 2 to January 15 gap: es *casi dos semanas*, fr *près
+  de deux semaines*, ar *بأسبوعين إلا قليلًا*. Only Charlotte Latin's aid line (`19f3ebf9`) says "thirteen days".
+- "Incidental charge" (`7439f09f`, `57b93a6f`) is an **extra charge billed apart from tuition**, never a "small" one (Extended Day runs to
+  $900 a month) and never "accidental": ht *frè anplis*, hi *अतिरिक्त शुल्क*, ar *رسم إضافي منفصل*.
+- A date with "by" is "no later than", where some old text had "before": es *a más tardar*, ht *pa pita pase*.
+- "Should be four / five" is a guide, not a rule: fr *devrait*, it *dovrebbe* (`ac1c7848`, `3447bc14`).
+- ar football is *كرة القدم الأمريكية* in `1ed617aa`. Untouched lines may still say *كرة القدم*, which reads as soccer.
+- hi "per rider" (`d8da50ee`) is *बस से आने-जाने वाले हर बच्चे के लिए*; *प्रति सवारी* could mean "per ride".
+- "Its reports" (`4d34b572`, Gaston Day) are the ones sent to colleges. Most locales say so; fr and ht leave it to the headline above.
+- Units left in English beside a price ("/month", "/wk", "/hr") are translated in the lines this batch touched: es, bn, ht, te, fa, it, hi.
+  **Untouched neighbors still have some,** mostly in it, fa, bn and hi.
+
+**One word per idea, new lines only.** it keeps *le grades 1–5* and *enrichment* in After School, *classi* elsewhere, as the approved
+cards do. es keeps each section's own *escuela* or *colegio*. "Cost Planner" follows each locale's card title in it and fr. "Honor
+society" stays in English in it and te.
+
+**`check:digits`: 8 to review, all kept.** es, fa and fr split "5:00/6:00" into two times; es writes "3, 10 o 12"; es, fr and it gloss 9/11 as
+11 September; fr writes freshman to senior as 9e to 12e. `i18n:leaks` lists nothing from this batch.
+
+**Soft spots for a native reviewer:**
+- "Learning cottages" (`a328af4b`) is glossed as small temporary classroom buildings; "umbrella" (`b4c497e7`) as what groups the rest.
+- it and ht "induction" into an honor society is *ammissione* / *admisyon* (`d0b56eec`, `e842fdaa`, `f6a616a6`), close to school admission.
+- fr *accueil élargi* and it *accoglienza prolungata* for wrap-around care (`492bc5cb`, `b8ecabf5`).
+- te *జోక్యం* for an intervention (`dcfe6195`, `7a4963ff`) can read as "interference"; North Carolina is spelled two ways.
+- bn *প্রায়* in "almost two weeks" can also mean "about". fa "rising" grades are *پایه‌های ورودی* (`8449082f`).

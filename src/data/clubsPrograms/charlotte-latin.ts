@@ -62,8 +62,8 @@ export const charlotteLatin: ClubsProgram = {
         'the umbrella club · Q&A and BSA are part of it',
     },
     groups: [
-      { name: 'Q&A', detail: 'sub-group of Mosaic — the school does not expand the initialism' },
-      { name: 'BSA', detail: 'sub-group of Mosaic — the school does not expand the initialism' },
+      { name: 'Q&A', detail: 'sub-group of Mosaic — the school does not say what the letters stand for' },
+      { name: 'BSA', detail: 'sub-group of Mosaic — the school does not say what the letters stand for' },
       {
         name: 'Girl Up',
         detail: 'to empower all women at CLS through education, advocacy and service',
@@ -142,9 +142,9 @@ export const charlotteLatin: ClubsProgram = {
 
   honors: {
     headline:
-      'Two recognition societies plus a theatre society — and, unusually, published induction criteria and a published induction count.',
+      'Two recognition societies plus a theatre society. The school also shares its induction criteria and an induction count.',
     subhead:
-      'Charlotte Latin recognizes subject-area and world-language achievement through named prizes rather than honor societies, so the ledger is short by design.',
+      'Charlotte Latin recognizes subject-area and world-language achievement through named prizes rather than honor societies, so this list is short.',
     societies: [
       {
         name: 'Cum Laude Society — Edward J. Fox Chapter',

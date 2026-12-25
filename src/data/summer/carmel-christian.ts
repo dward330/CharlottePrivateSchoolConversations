@@ -32,7 +32,7 @@ export const carmelChristian: SummerProgram = {
     subhead:
       'Six non-contiguous weeks run June 8 – July 23, 2026 (no camps the week of June 22–25). Weeks 2 and 3 are three-day weeks — Juneteenth and July 4 — and are priced down to $150.',
     intro:
-      'The **full 36-camp slate** is listed — this is the school’s whole published catalog, not a sample. Grades shown are **rising** grades. Per-camp price does not vary; it follows the week type ($180 four-day / $150 three-day). **Categories are inferred** from the camp names — the school prints no category labels — and are flagged below.',
+      'The **full 36-camp slate** is listed — this is the school’s whole published catalog, not a sample. Grades shown are **rising** grades. Per-camp price does not vary; it follows the week type ($180 four-day / $150 three-day). **We chose the categories** from the camp names, since the school does not use its own.',
     categoryFilters: [
       { token: 'All', label: 'All' },
       { token: 'athletics', label: 'Athletics' },
@@ -590,7 +590,7 @@ export const carmelChristian: SummerProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'The **registration fee amount is not published** — the school references a fee at sign-up but never states it. No sibling discount, early-bird or deposit is published either.',
+        text: 'The **registration fee amount is not published**, though the school does charge one at sign-up. The school also does not publish a sibling discount, early-bird price or deposit.',
       },
     ],
     sources: [

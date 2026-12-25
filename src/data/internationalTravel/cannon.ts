@@ -260,7 +260,7 @@ export const cannon: InternationalTravelProgram = {
       "Charlotte's World Affairs Council, UNC's World View and student competitions — with teachers who earn a Global Education Badge of their own.",
     intro: {
       strong:
-        'The program\'s links run through Charlotte\'s World Affairs Council, UNC\'s World View and student competitions, and its mission includes "thinking globally and acting locally."',
+        'The program\'s links run through Charlotte\'s World Affairs Council, UNC\'s World View and student competitions, and thinking globally and acting locally is part of its mission.',
       muted: 'Teachers can earn a Global Education Badge through 100 hours of global professional development, and some travel abroad on awards and grants.',
     },
     conferences: [],
@@ -295,7 +295,7 @@ export const cannon: InternationalTravelProgram = {
   /* --------------------------------------------- verdict & ask the school -- */
   verdict: {
     headline:
-      "Where the program stands out, and eleven questions the school's website doesn't answer yet — trip costs, aid, selection and safety.",
+      "Where the program stands out, and eleven questions to ask the school — on trip costs, aid, selection and safety.",
     standsOut: {
       summary:
         "Cannon's global program is small and centered on the Upper School. But it offers a Global Studies Certificate with published requirements. Cannon also offers global language learning from Junior Kindergarten.",

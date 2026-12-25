@@ -225,7 +225,7 @@ export const charlotteCatholic: AdmissionsProgram = {
             tag: 'Feb 20, 2027',
             tagKind: 'outline',
             detail:
-              'The school calendar lists the **HS Placement Test** on **February 20, 2027**, all day, with the time to be announced. It is for **course placement**: classes for 9th graders are based on **middle school grades**, these **test results** and other middle school records.',
+              'The **HS Placement Test** is set for **February 20, 2027**, all day, with the time to be announced. It is for **course placement**: classes for 9th graders are based on **middle school grades**, these **test results** and other middle school records.',
           },
           {
             title: 'Decisions by email',
@@ -248,7 +248,7 @@ export const charlotteCatholic: AdmissionsProgram = {
           },
           {
             kicker: 'Offers depend on this school year',
-            text: 'Every offer depends on your child **finishing the current school year** successfully. MACS states that **offers may be rescinded**.',
+            text: 'Every offer depends on your child **finishing the current school year** successfully. MACS says **offers may be rescinded**.',
           },
           {
             kicker: 'Options at Charlotte Catholic',

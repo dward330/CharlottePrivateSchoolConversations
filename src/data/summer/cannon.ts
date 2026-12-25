@@ -2553,7 +2553,7 @@ export const cannon: SummerProgram = {
       },
       {
         name: 'Super Girl & Spider Boy Save the Day',
-        desc: 'A superhero-themed theater camp. The brochure gives no description of its own for it.',
+        desc: 'A superhero-themed theater camp. The school does not publish a description of it.',
         category: 'performance',
         categoryLabel: 'Performance Arts',
         grades: ['a79', 'a1012'],

@@ -81,7 +81,7 @@ export const charlotteCatholic: SummerProgram = {
       },
       {
         name: 'Cougar Football Camp',
-        desc: 'Youth football fundamentals with the CCHS football staff. The published flyer is a 2024 document that has not been updated. So both the price and the dates below are what the school currently publishes, not a confirmed 2026 list.',
+        desc: 'Youth football fundamentals with the CCHS football staff. The flyer the school shares is still the one from 2024. So the price and dates below are not confirmed for 2026, and it is worth checking with the school.',
         category: 'sports',
         categoryLabel: 'Sports',
         grades: ['elementary', 'middle'],
@@ -108,7 +108,7 @@ export const charlotteCatholic: SummerProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'Three of the four camps publish no price on a school page. Eddie Hull Baseball handles fees entirely through a third-party registration site. The basketball and soccer camps publish none at all. So this page leaves out the cost planner instead of estimating prices.',
+        text: 'Three of the four camps do not list a price on a school page. Eddie Hull Baseball handles fees entirely through a third-party registration site. The basketball and soccer camps do not publish a price. So this page leaves out the cost planner instead of estimating prices.',
       },
       {
         kind: 'stale',
@@ -120,7 +120,7 @@ export const charlotteCatholic: SummerProgram = {
       },
       {
         kind: 'gap',
-        text: 'There is no wrap-around or full-day care: every camp is a half-day block of three to four hours. The MACS 8am–5pm summer camp is a different school’s program (St. Matthew and St. Patrick, age 5 to rising 6th) and is not attributed to CCHS.',
+        text: 'There is no wrap-around or full-day care: every camp is a half-day block of three to four hours. The MACS 8am–5pm summer camp belongs to other schools (St. Matthew and St. Patrick, age 5 to rising 6th), not to CCHS.',
       },
     ],
     sources: [

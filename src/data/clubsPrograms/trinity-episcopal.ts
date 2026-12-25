@@ -94,7 +94,7 @@ export const trinityEpiscopal: ClubsProgram = {
       },
       {
         name: 'Invisible Differences',
-        detail: 'Middle School · listed in the 2026-27 School Profile; no description is published',
+        detail: 'Middle School · one of the school\'s groups for 2026-27; the school does not publish a description',
       },
       {
         name: 'Young People of Color (YPC)',
@@ -240,7 +240,7 @@ export const trinityEpiscopal: ClubsProgram = {
     adjacent: [
       {
         label: 'Written by students, adopted 2003',
-        text: '"Written by a group of Middle School students and adopted in 2003, the Honor Code is the only code of conduct the Trinity community has ever known and lived by." It carries six pledges: be responsible for my actions · always do my best · respect the uniqueness and gifts of others · practice kindness and consideration · celebrate the joyful, beautiful, and enduring · not lie, cheat, or steal.',
+        text: 'A group of Middle School students wrote the Honor Code, and it was adopted in 2003. The school says it is the only code of conduct the Trinity community has ever known and lived by. It carries six pledges: be responsible for my actions · always do my best · respect the uniqueness and gifts of others · practice kindness and consideration · celebrate the joyful, beautiful, and enduring · not lie, cheat, or steal.',
       },
       {
         label: 'Taught from Kindergarten',

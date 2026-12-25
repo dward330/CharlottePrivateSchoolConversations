@@ -737,7 +737,7 @@ export const charlotteChristian: InternationalTravelProgram = {
   /* --------------------------------------------- verdict & ask the school -- */
   verdict: {
     headline:
-      "Where the program stands out, and eleven questions the school's website doesn't answer yet — trip costs, aid, which trips ran, and safety.",
+      "Where the program stands out, and eleven questions to ask the school — on trip costs, aid, which trips ran, and safety.",
     standsOut: {
       summary:
         'Charlotte Christian has no global diploma or exchange program. But every Upper School year includes Winterim, and its packets publish six to eight trips abroad a year. The packets list each trip with a grade band and group size, and most with a mission or service partner.',

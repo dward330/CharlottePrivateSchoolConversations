@@ -100,7 +100,7 @@ export const cannon: LearningSupportProgram = {
 
   services: {
     headline:
-      'Every service the school’s pages describe, grouped and coded by who delivers it. Cannon publishes no fee for any of them. Pick your child’s need to see what applies.',
+      'Every service the school describes, grouped by type and marked by who delivers it. Cannon publishes no fee for any of them. Pick your child’s need to see what applies.',
     verdicts: {
       read: {
         head: 'A Lower School reading interventionist and specialist-built learning plans. No reading method is named.',
@@ -120,7 +120,7 @@ export const cannon: LearningSupportProgram = {
       },
       motor: {
         head: 'Not published. Plan on an outside provider.',
-        body: 'Neither occupational nor physical therapy appears on the school’s site.',
+        body: 'The school does not mention occupational or physical therapy.',
       },
       social: {
         head: 'Five counselors offer short-term counseling and refer out for longer-term therapy.',
@@ -276,7 +276,7 @@ export const cannon: LearningSupportProgram = {
           {
             service: 'School nurse',
             code: 'IH',
-            detail: 'A Lead School Nurse and a School Nurse are listed in the staff directory.',
+            detail: 'The school has a Lead School Nurse and a School Nurse.',
             needs: [],
           },
         ],
@@ -354,7 +354,7 @@ export const cannon: LearningSupportProgram = {
   },
 
   ask: {
-    headline: 'Eight questions to take on the tour, covering what the school’s site leaves unanswered: fees, prior plans, methods, therapy, staff and timing.',
+    headline: 'Eight questions to take on the tour, on fees, prior plans, methods, therapy, staff and timing.',
     questions: [
       'Is there a fee for Learning Support, Upper School academic coaching or Middle School coaching, and does financial aid cover it?',
       'How is a 504 plan, IEP or prior school’s accommodations plan treated before the Learning Plan is written?',

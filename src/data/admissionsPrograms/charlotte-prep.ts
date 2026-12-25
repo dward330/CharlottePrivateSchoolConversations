@@ -77,7 +77,7 @@ export const charlottePrep: AdmissionsProgram = {
             tag: 'by Jan 2',
             tagKind: 'accent',
             detail:
-              'Start the application in the **FACTS admissions portal**; the **$100 application fee** is non-refundable. January 2 is the **priority** deadline — two weeks ahead of Grades 1–8.',
+              'Start the application in the **FACTS admissions portal**; the **$100 application fee** is non-refundable. January 2 is the **priority** deadline — almost two weeks ahead of Grades 1–8.',
           },
           {
             title: 'Teacher recommendations',
@@ -110,7 +110,7 @@ export const charlottePrep: AdmissionsProgram = {
         ],
         watchOuts: [],
         checklistCallout: {
-          lead: 'Your deadline is Jan 2 — two weeks ahead of Grades 1–8.',
+          lead: 'Your deadline is Jan 2 — almost two weeks ahead of Grades 1–8.',
           text: 'Early School and Kindergarten apply by January 2 and finish testing and recommendations by February 1. Families hear back at 4:00 p.m. on February 26. Only Montessori K and Kindergarten take a test: the WPPSI-IV, through a CAIS psychologist. Pre-Primary, Primary and TK applicants take none.',
         },
         checklistRows: [
@@ -185,7 +185,7 @@ export const charlottePrep: AdmissionsProgram = {
               'Enter your child’s teacher’s and school registrar’s emails in the portal, and the recommendation and transcript forms go to them online. The school does not state how many recommendations it needs.',
           },
           {
-            title: 'Testing — and the instrument changes twice inside this band',
+            title: 'Testing — and the test changes twice inside this band',
             tag: 'by Feb 26',
             tagKind: 'accent',
             detail:
@@ -253,7 +253,7 @@ export const charlottePrep: AdmissionsProgram = {
 
     aid: {
       title: 'Running in parallel: the financial-aid clock',
-      text: 'Tuition assistance is offered for **Kindergarten through 8th grade**, through **Clarity**. It is based on financial need, academic merit and the student’s fit. The school’s aid page gives two deadlines: **January 2** in the main text and **January 15** in its FAQ. So **confirm the date with the Director of Enrollment** before relying on either. Pre-Primary, Primary and TK are not eligible for aid.',
+      text: 'Tuition assistance is offered for **Kindergarten through 8th grade**, through **Clarity**. It is based on financial need, academic merit and the student’s fit. The school’s aid page mentions two deadlines, **January 2** and, in its FAQ, **January 15**. Please **confirm the date with the Director of Enrollment** before relying on either. Pre-Primary, Primary and TK are not eligible for aid.',
       button: 'Financial Aid & Tuition',
     },
 
@@ -320,7 +320,7 @@ export const charlottePrep: AdmissionsProgram = {
         kicker: 'In parallel — the financial aid clock',
         items: [
           'Tuition assistance covers Kindergarten through 8th grade, through Clarity, on need, merit and fit.',
-          'The aid page gives January 2 in its body and January 15 in its FAQ — confirm the date with the Director of Enrollment.',
+          'The school’s aid page mentions both January 2 and January 15, so confirm the date with the Director of Enrollment.',
           'The $300 CAIS testing fee falls due before any aid decision — budget for it separately.',
         ],
       },

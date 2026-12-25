@@ -147,7 +147,7 @@ export const gastonDay: AfterSchoolProgram = {
       { label: 'Late pickup — each further 5 minutes', value: '$5' },
       {
         label:
-          'This page assumes a 36-week school year so schools can be compared. Gaston Day does not publish that figure. Registration is free. The school states no annual aftercare total, no sibling discount and no refund terms for the program.',
+          'This page assumes a 36-week school year so schools can be compared. Gaston Day does not publish that figure. Registration is free. The school does not publish an annual aftercare total, a sibling discount or refund terms for the program.',
         note: true,
       },
     ],
@@ -206,7 +206,7 @@ export const gastonDay: AfterSchoolProgram = {
       'grade-level groups',
     ],
     wordsText:
-      'The school frames the afternoon as play first, then structure. First: students arrive to unstructured play. Then they move into a separate homework and snack time, come together for a STEAM-and-collaboration block, and return to their own choice of activity. Middle School students waiting for music lessons may work on homework at no charge. That arrangement is the one stated link with another school program.',
+      'The school frames the afternoon as play first, then structure. First: students arrive to unstructured play. Then they move into a separate homework and snack time, come together for a STEAM-and-collaboration block, and return to their own choice of activity. Middle School students waiting for music lessons may work on homework at no charge. That is the only link with another school program the school mentions.',
     catalogTitle: 'Enrichment classes',
     catalogIntro:
       'The school says enrichment programs are **coming soon**. Its 2026–27 fee schedule names planned programs: dance, art and painting, cheer, running (Speedy Spartans), sports (volleyball and basketball), and science and nature. It says details will be sent home during the year.',
@@ -242,9 +242,9 @@ export const gastonDay: AfterSchoolProgram = {
     strengthsTitle: 'What holds up',
     strengths: [
       '**The price is published.** $100/week for Lower School and $60/week for Middle School, with drop-in at $30 and $15. Registration is free.',
-      '**The afternoon is published minute by minute.** Four named blocks with times, rather than a general description of "supervision and activities".',
+      '**The afternoon is published minute by minute.** There are four named blocks, each with its times.',
       '**Homework is a scheduled block, not an afterthought** — 4:00–4:25, separated by grade level, with snack alongside.',
-      '**There is a structured group activity every day** built around STEAM and collaboration, so the afternoon is not purely custodial.',
+      '**There is a structured group activity every day** built around STEAM and collaboration, so the afternoon is more than supervision.',
       '**Coverage spans Preschool through 8th grade** in two tiers, both running to 5:30 pm.',
       '**It interlocks with music lessons**, letting Middle School students do homework free while waiting.',
     ],
@@ -255,7 +255,7 @@ export const gastonDay: AfterSchoolProgram = {
       '**Enrichment programs are still to come.** The fee schedule names planned subjects, with no days or fees.',
       '**No Upper School care.** Grades 9–12 have no published after-school program.',
       '**Late fees start fast** — $10 within the first five minutes, then $5 per five minutes.',
-      '**Nothing published on ratios or capacity**, so there is no way to know how many children one adult supervises.',
+      '**The school does not publish ratios or capacity**, so ask how many children one adult supervises.',
     ],
     checklist: [
       'Is any care offered after 5:30?',

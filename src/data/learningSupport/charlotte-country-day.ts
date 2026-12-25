@@ -136,7 +136,7 @@ export const charlotteCountryDay: LearningSupportProgram = {
 
   services: {
     headline:
-      'Every service the school’s pages describe, grouped and coded by who delivers it. Learning-support sessions and coaching are billed per session; speech and occupational therapy come from independent providers on campus. Pick your child’s need to see what applies.',
+      'Every service the school describes, grouped by type and marked by who delivers it. Learning-support sessions and coaching are billed per session; speech and occupational therapy come from independent providers on campus. Pick your child’s need to see what applies.',
     verdicts: {
       read: {
         head: 'One-on-one Orton-Gillingham-based support in the Lower School, and small reading groups in K–1.',
@@ -234,7 +234,7 @@ export const charlotteCountryDay: LearningSupportProgram = {
           {
             service: 'Eligibility documentation',
             code: 'REQUIRED',
-            detail: 'Formal accommodations need a full psychoeducational evaluation (testing of how a child learns). The evaluation is submitted through the ERP’s secure online form. The accommodations page says evaluations are reviewed every three years in Lower and Middle School and every four in Upper School. The linked policy says every four from grade 6. Learning-support sessions need none.',
+            detail: 'Formal accommodations need a full psychoeducational evaluation (testing of how a child learns). The evaluation is submitted through the ERP’s secure online form. The school gives two review schedules. One is every three years in Lower and Middle School and every four in Upper School. The other is every four from grade 6. Learning-support sessions need none.',
             needs: ['read', 'attn', 'math', 'speech', 'motor', 'social'],
           },
         ],
@@ -304,7 +304,7 @@ export const charlotteCountryDay: LearningSupportProgram = {
           {
             service: 'Crisis resources',
             code: 'RF',
-            detail: 'The Health Services page links Crisis Service Lines: the 988 Suicide & Crisis Lifeline, the Crisis Text Line (text HOME to 741741) and the NC Peer Warmline (1-855-733-7762).',
+            detail: 'The school shares these crisis lines: the 988 Suicide & Crisis Lifeline, the Crisis Text Line (text HOME to 741741) and the NC Peer Warmline (1-855-733-7762).',
             needs: ['social'],
           },
           {
@@ -339,7 +339,7 @@ export const charlotteCountryDay: LearningSupportProgram = {
       { name: 'Occupational', code: 'IH_FEE', detail: 'Southern Piedmont Pediatric Therapy, on campus 1–2 days a week. Screening $25; therapy fees are set by the provider.' },
       { name: 'Physical', code: 'NS' },
     ],
-    note: 'Both providers “operate independently” of the school. Screening forms go home through the Lower School; the school does not say whether screening is offered in the Middle or Upper School.',
+    note: 'Both providers are independent of the school. Screening forms go home through the Lower School; the school does not say whether screening is offered in the Middle or Upper School.',
     sources: [LS, OT, SPEECH],
   },
 
@@ -367,7 +367,7 @@ export const charlotteCountryDay: LearningSupportProgram = {
         code: 'RF',
         title: 'Psychoeducational evaluation',
         text: 'A licensed service provider must document a disability through a full psychoeducational evaluation, at the family’s cost. The school publishes a preferred-provider list, updated January 2026.',
-        muted: 'The accommodations page says evaluations are reviewed every three years in Lower and Middle School and every four in Upper School. But the linked policy says three years through grade 5 and four from grade 6.',
+        muted: 'The school gives two review schedules, so ask which one applies. One is every three years in Lower and Middle School and every four in Upper School. The other is every three years through grade 5 and every four from grade 6.',
       },
       {
         code: 'IH',
@@ -439,7 +439,7 @@ export const charlotteCountryDay: LearningSupportProgram = {
 
   ask: {
     headline:
-      'Thirteen questions to take on the tour, covering what the school’s site leaves unanswered or says two ways: prior plans, evaluation timing, fees, therapy, methods and staffing.',
+      'Thirteen questions to take on the tour, on prior plans, evaluation timing, fees, therapy, methods and staffing.',
     questions: [
       'How is a 504 plan, IEP or another school’s accommodations plan treated when a student enrolls? Is a new psychoeducational evaluation always required?',
       'Your accommodations page says evaluations are reviewed every three years in Lower and Middle School, but the evaluation policy says three years through grade 5 and four from grade 6. Which applies to grades 5–8?',

@@ -112,7 +112,7 @@ export const trinityEpiscopal: AfterSchoolProgram = {
       },
       {
         label: 'Staff',
-        text: '**Jocelyn Anderson**, Director of Auxiliary Services, and **Nancy Guerra**, Assistant Director, TED; the school profile records **7 Extended Day & Support Staff**',
+        text: '**Jocelyn Anderson**, Director of Auxiliary Services, and **Nancy Guerra**, Assistant Director, TED; the school has **7 Extended Day & Support Staff**, according to its profile',
       },
     ],
     // No flags on the cost card (user, 2026-09-16). Notes on what TED does not
@@ -145,7 +145,7 @@ export const trinityEpiscopal: AfterSchoolProgram = {
     headline:
       'Dedicated time for homework and reading, outdoor play, and activities such as art, board games and Fun/Film Fridays, from dismissal until 6:00 p.m.',
     subhead:
-      'Seasonal enrichments cost extra. The school names chess club, boys and girls run clubs and music lessons as examples, and prices none of them.',
+      'Seasonal enrichments cost extra. Examples are chess club, boys and girls run clubs and music lessons. The school does not publish their prices.',
     rhythm: [],
     wordsTitle: 'The program, in the school’s words',
     words: [
@@ -162,8 +162,8 @@ export const trinityEpiscopal: AfterSchoolProgram = {
     // "building character" tagline, group projects and the Honor Code line are
     // no longer on the site.
     wordsText:
-      '"When the school day ends, there is still a space for students to engage in learning, flex their activity, and get their bodies moving before heading home." TED offers "dedicated time for homework and reading, outdoor play, and activities such as art, board games, and Fun/Film Fridays."',
-    catalogTitle: 'Enrichments — named, and unpriced',
+      '"When the school day ends, there is still a space for students to engage in learning, flex their activity, and get their bodies moving before heading home." TED offers dedicated time for homework and reading, outdoor play, and activities such as art, board games and Fun/Film Fridays.',
+    catalogTitle: 'Enrichments — prices not published',
     catalogIntro:
       'In addition to TED programming, the school offers seasonal enrichments **for an additional fee**. It names three and says there is much more, so this is **not the full list**. It does not publish a fee for any of them. Note that Trinity uses "enrichments" for two different things. The ones named here are the **paid** after-school add-ons. The Lower and Middle School pages use "Enrichments" for subjects taught during the school day.',
     dayFilters: [],
@@ -171,7 +171,7 @@ export const trinityEpiscopal: AfterSchoolProgram = {
     classes: [
       {
         name: 'Chess club',
-        desc: 'Named by the school as an example of a seasonal TED enrichment; day, grade band and fee are not published.',
+        desc: 'One of the school’s examples of a seasonal TED enrichment. The day, grade band and fee are not published.',
         day: '—',
         grades: [],
         gradeLabel: '—',
@@ -181,7 +181,7 @@ export const trinityEpiscopal: AfterSchoolProgram = {
         name: 'Boys and girls run clubs',
         // The school does not say these are the profile's two programs, so the
         // desc names them as a separate listing, never as the same thing.
-        desc: 'Named by the school as an example of a seasonal TED enrichment; day, grade band and fee are not published. Separately, the 2026-27 School Profile lists Girls on the Run & Let Me Run as Lower School clubs.',
+        desc: 'One of the school’s examples of a seasonal TED enrichment. The day, grade band and fee are not published. Separately, the 2026-27 School Profile lists Girls on the Run & Let Me Run as Lower School clubs.',
         day: '—',
         grades: [],
         gradeLabel: '—',
@@ -189,7 +189,7 @@ export const trinityEpiscopal: AfterSchoolProgram = {
       },
       {
         name: 'Music lessons',
-        desc: 'Named by the school as an example of a seasonal TED enrichment; day, grade band and fee are not published.',
+        desc: 'One of the school’s examples of a seasonal TED enrichment. The day, grade band and fee are not published.',
         day: '—',
         grades: [],
         gradeLabel: '—',
@@ -229,10 +229,10 @@ export const trinityEpiscopal: AfterSchoolProgram = {
       '**The monthly rate is published on the tuition page** — $380 a month, listed with tuition under "Other Fees", so the cost of care is easy to find.',
       '**Every per-day rate is lower with financial support.** Drop-in falls from $31 to $25 and a half day from $51 to $30. A full day falls from $72 to $45 for a first sibling, or $40 for each additional sibling.',
       '**Half days are complimentary for monthly registered students.** Early-dismissal days are where care is hardest to arrange.',
-      '**A sibling rate is published** — $355 against $380 for each additional sibling — so the discount is stated rather than implied.',
+      '**Siblings cost less** — $355 instead of $380 for each additional sibling.',
       '**Coverage runs to 6:00 p.m.**, a late close, and it is one uniform program across the whole K–8 span rather than a split Lower/Middle arrangement.',
       '**Conference days are covered** — full-day care is offered during conferences at $72/day.',
-      '**The program has a stated purpose beyond supervision**: dedicated time for homework and reading, outdoor play, and activities such as art and board games.',
+      '**The program offers more than supervision**: dedicated time for homework and reading, outdoor play, and activities such as art and board games.',
     ],
     // No watch-outs (user, 2026-09-16) — notes on what TED does not publish (no
     // before-school care, no annual total, unpriced enrichments, no late-pickup

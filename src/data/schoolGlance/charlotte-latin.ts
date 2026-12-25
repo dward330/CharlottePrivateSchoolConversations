@@ -113,13 +113,13 @@ export const charlotteLatin: SchoolGlanceProgram = {
         icon: 'chart',
         title: 'Students per teacher',
         value: '9:1',
-        text: 'The school’s “Student/Teacher Ratio.” It is not the same as class size.',
+        text: 'The school’s student-to-teacher ratio. It is not the same as class size.',
       },
       {
         icon: 'monitor',
         title: 'Average class size',
         status: 'notStated',
-        text: 'The school’s pages give no class size for any grade.',
+        text: 'The school does not publish a class size for any grade.',
       },
       {
         icon: 'users',
@@ -169,7 +169,7 @@ export const charlotteLatin: SchoolGlanceProgram = {
         icon: 'users',
         title: 'Upper School faculty and staff',
         value: '100',
-        text: '“Faculty and administrative teaching staff” in grades 9–12, from the 2026–27 profile.',
+        text: 'Faculty and administrative teaching staff in grades 9–12, from the 2026–27 profile.',
       },
       {
         icon: 'cap',
@@ -276,7 +276,7 @@ export const charlotteLatin: SchoolGlanceProgram = {
         icon: 'heart',
         title: 'Operating support, 2025–26',
         value: '$886,372',
-        text: 'Gifts the report lists as “operating support.”',
+        text: 'Gifts that support the school’s operations.',
       },
       {
         icon: 'bank',
@@ -339,7 +339,7 @@ export const charlotteLatin: SchoolGlanceProgram = {
           {
             chip: { year: '1970' },
             title: 'The school opens',
-            text: 'Thirteen founding trustees, led by Frank R. Thies, Jr., start a school where “academic excellence is encouraged, leadership is cultivated, liberal arts are valued, and phonics-based reading is essential.”',
+            text: 'Thirteen founding trustees, led by Frank R. Thies, Jr., start a school that encourages academic excellence, cultivates leadership, values the liberal arts and treats phonics-based reading as essential.',
           },
           {
             chip: { year: '1970' },

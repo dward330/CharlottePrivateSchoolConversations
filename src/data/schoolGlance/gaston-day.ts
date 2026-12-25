@@ -256,7 +256,7 @@ export const gastonDay: SchoolGlanceProgram = {
           {
             chip: { word: 'head' },
             title: 'Davidson R. Hobson, Head of School',
-            text: 'The Middle School page names him as its contact.',
+            text: 'He is also the contact for the Middle School.',
           },
           {
             chip: { word: 'leader' },

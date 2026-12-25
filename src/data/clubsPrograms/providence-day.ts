@@ -92,7 +92,7 @@ export const providenceDay: ClubsProgram = {
       },
     ],
     leadership:
-      'The Student Diversity Council, established 2017, is the formal link between students and Upper School administrators. Faculty go to the NAIS People of Color Conference to train. No student attendance is published for the national Student Diversity Leadership Conference.',
+      'The Student Diversity Council, established 2017, is the formal link between students and Upper School administrators. Faculty go to the NAIS People of Color Conference to train. The school does not publish student attendance for the national Student Diversity Leadership Conference.',
     flags: [
       {
         kind: 'gap',

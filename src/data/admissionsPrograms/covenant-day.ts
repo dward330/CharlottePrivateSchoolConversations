@@ -154,7 +154,7 @@ export const covenantDay: AdmissionsProgram = {
       // The 'grade bands' count tile was removed by request (2026-08-31) — not a data gap.
       {
         value: 'Jan 2, 2027',
-        label: 'JK/K priority deadline — two weeks ahead of everyone else',
+        label: 'JK/K priority deadline — almost two weeks ahead of everyone else',
       },
       { value: 'Jan 15, 2027', label: 'Grades 1–11 priority deadline' },
       { value: '$100', label: 'application fee — non-refundable, every grade' },
@@ -199,7 +199,7 @@ export const covenantDay: AdmissionsProgram = {
             tag: 'by Jan 2',
             tagKind: 'accent',
             detail:
-              'This deadline is two weeks earlier than every other grade\'s, and the whole JK/K calendar runs ahead with it. The fee is **non-refundable** and is charged per application. Age guidance is published: a child **should be four years old by March 1, 2027** to apply for JK, and **five years old by June 1, 2027** to apply for kindergarten. The Admissions Office decides which of the two fits your child. It weighs the birthday alongside an individual assessment of your child\'s developmental readiness: social, emotional, physical and academic.',
+              'This deadline is almost two weeks earlier than every other grade\'s, and the whole JK/K calendar runs ahead with it. The fee is **non-refundable** and is charged per application. The school gives a guide on age. A child **should be four years old by March 1, 2027** to apply for JK, and **five years old by June 1, 2027** to apply for kindergarten. The Admissions Office decides which of the two fits your child. It weighs the birthday alongside an individual assessment of your child\'s developmental readiness: social, emotional, physical and academic.',
           },
           {
             title: 'Book the WPPSI screening',
@@ -233,7 +233,7 @@ export const covenantDay: AdmissionsProgram = {
         watchOuts: [],
         checklistCallout: {
           lead: 'Your deadline is Jan 2.',
-          text: 'Junior Kindergarten and Kindergarten apply two weeks ahead of every other grade. They hear back six weeks earlier, on February 26. Supporting documents and the WPPSI screening are both due February 1. You book that test yourself with a qualified psychologist. If you apply after January 2, there is no on-campus testing, shadow visit or parent interview until priority decisions are complete on April 9.',
+          text: 'Junior Kindergarten and Kindergarten apply almost two weeks ahead of every other grade. They hear back six weeks earlier, on February 26. Supporting documents and the WPPSI screening are both due February 1. You book that test yourself with a qualified psychologist. If you apply after January 2, there is no on-campus testing, shadow visit or parent interview until priority decisions are complete on April 9.',
         },
         checklistRows: [
           {
@@ -243,7 +243,7 @@ export const covenantDay: AdmissionsProgram = {
           },
           {
             action: 'Submit the online application and pay the $100 fee',
-            detail: 'Two weeks ahead of the Grades 1–11 deadline. Non-refundable, per application.',
+            detail: 'Almost two weeks ahead of the Grades 1–11 deadline. Non-refundable, per application.',
             due: 'Jan 2, 2027',
           },
           {
@@ -312,7 +312,7 @@ export const covenantDay: AdmissionsProgram = {
             tag: 'by Jan 15',
             tagKind: 'accent',
             detail:
-              'The Grades 1–11 priority deadline, two weeks after the JK/K one, with a decision that follows six weeks later. The fee is **non-refundable** and is charged per application.',
+              'The Grades 1–11 priority deadline, almost two weeks after the JK/K one, with a decision that follows six weeks later. The fee is **non-refundable** and is charged per application.',
           },
           {
             title: 'Book the screening — and check which test your grade sits',
@@ -356,7 +356,7 @@ export const covenantDay: AdmissionsProgram = {
           },
           {
             action: 'Submit the online application and pay the $100 fee',
-            detail: 'The Grades 1–11 deadline, two weeks after the JK/K one. Non-refundable.',
+            detail: 'The Grades 1–11 deadline, almost two weeks after the JK/K one. Non-refundable.',
             due: 'Jan 15, 2027',
           },
           {
@@ -583,7 +583,7 @@ export const covenantDay: AdmissionsProgram = {
           label: 'Band-only requirement',
           cells: {
             jkk: 'Four by Mar 1, 2027 for JK; five by Jun 1, 2027 for K',
-            g15: 'The instrument changes twice inside the band',
+            g15: 'The test changes twice inside the band',
             g611: 'Grade 6 adds a math and English assessment to the shadow day',
           },
         },
@@ -655,7 +655,7 @@ export const covenantDay: AdmissionsProgram = {
         ],
       },
       disclaimer:
-        'Dates are the 2027–28 entry cycle as published on covenantday.org and retrieved in September 2026 — the Key Dates calendar, the six Admissions Steps and the apply page, which agree with one another. Cycle dates shift year to year — verify against the live calendar before acting. Compiled by Charlotte School Compare; not affiliated with Covenant Day School.',
+        'Dates are the 2027–28 entry cycle as published on covenantday.org and retrieved in September 2026. They come from the Key Dates calendar, the six Admissions Steps and the apply page. Cycle dates shift year to year — verify against the live calendar before acting. Compiled by Charlotte School Compare; not affiliated with Covenant Day School.',
     },
 
     sources: [

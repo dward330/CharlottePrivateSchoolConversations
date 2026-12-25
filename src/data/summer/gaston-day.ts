@@ -36,7 +36,7 @@ export const gastonDay: SummerProgram = {
     subhead:
       'Camp Spartan runs 8:30 am–3:30 pm with lunch included, and wrap-around care extends the day from 7:45 am to 5:00 pm.',
     intro:
-      'The complete 2026 slate as published in the school’s camp catalog — 27 camps: Gaston Day’s own, four partner providers and Nike. Grade levels are “rising” grades: the child’s grade for the 2026-27 school year. Several enrichment camps show as FULL with a waitlist and one as canceled; those states are reproduced as published rather than filtered out.',
+      'The complete 2026 slate as published in the school’s camp catalog — 27 camps: Gaston Day’s own, four partner providers and Nike. Grade levels are “rising” grades: the child’s grade for the 2026-27 school year. Several enrichment camps show as FULL with a waitlist and one as canceled, just as the school lists them.',
     categoryFilters: [
       { token: 'all', label: 'All' },
       { token: 'daycamp', label: 'Day camp' },
@@ -148,7 +148,7 @@ export const gastonDay: SummerProgram = {
       },
       {
         name: 'Zoo Camp — cancelled',
-        desc: 'Wildlife, habitats and conservation through hands-on crafts and games. Published as canceled.',
+        desc: 'Wildlife, habitats and conservation through hands-on crafts and games. The school lists this camp as canceled.',
         category: 'enrichment',
         categoryLabel: 'Enrichment',
         grades: ['lower'],
@@ -226,7 +226,7 @@ export const gastonDay: SummerProgram = {
       },
       {
         name: 'Gaston Day 2-4-1 Camp',
-        desc: 'Multiple sports across the week plus teamwork skills — "life is too short for just one sport". Registered through the 2-4-1 camp site.',
+        desc: 'Multiple sports across the week plus teamwork skills, on the idea that life is too short for just one sport. Registered through the 2-4-1 camp site.',
         category: 'sports',
         categoryLabel: 'Sports',
         grades: ['lower', 'middle'],

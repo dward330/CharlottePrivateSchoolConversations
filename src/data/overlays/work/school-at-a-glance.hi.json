@@ -201,12 +201,13 @@
       "t": "हर शिक्षक पर छात्र"
     },
     {
-      "text": "The school’s “Student to Teacher Ratio.” It is not the same as class size.",
-      "of": "1c84c316",
+      "text": "The school’s student-to-teacher ratio. It is not the same as class size.",
+      "of": "29a03d51",
       "at": [
-        "providence-day:size.cells[4].text"
+        "providence-day:size.cells[4].text",
+        "charlotte-latin:size.cells[3].text"
       ],
-      "t": "स्कूल का “छात्र-शिक्षक अनुपात।” यह कक्षा के आकार जैसा नहीं है।"
+      "t": "स्कूल का छात्र-शिक्षक अनुपात। यह कक्षा के आकार जैसा नहीं है।"
     },
     {
       "text": "Average class size, Lower School",
@@ -1260,14 +1261,6 @@
       "t": "स्कूल कक्षा TK–8 के छात्रों की गिनती नहीं देता।"
     },
     {
-      "text": "The school’s “Student/Teacher Ratio.” It is not the same as class size.",
-      "of": "fa5fcc0a",
-      "at": [
-        "charlotte-latin:size.cells[3].text"
-      ],
-      "t": "स्कूल का “छात्र/शिक्षक अनुपात।” यह कक्षा के आकार जैसा नहीं है।"
-    },
-    {
       "text": "Average class size",
       "of": "5c99d281",
       "at": [
@@ -1284,13 +1277,13 @@
       "t": "कक्षा का औसत आकार"
     },
     {
-      "text": "The school’s pages give no class size for any grade.",
-      "of": "7f609c17",
+      "text": "The school does not publish a class size for any grade.",
+      "of": "92cf48d7",
       "at": [
         "charlotte-latin:size.cells[4].text",
         "charlotte-country-day:size.cells[5].text"
       ],
-      "t": "स्कूल के पेज किसी भी कक्षा का आकार नहीं बताते।"
+      "t": "स्कूल किसी भी कक्षा का आकार प्रकाशित नहीं करता।"
     },
     {
       "text": "A non-sectarian day school from transitional kindergarten through grade 12. It grows most at TK, kindergarten, grade 6 and grade 9, and takes applications for every grade.",
@@ -1373,12 +1366,12 @@
       "t": "Upper School के शिक्षक और कर्मचारी"
     },
     {
-      "text": "“Faculty and administrative teaching staff” in grades 9–12, from the 2026–27 profile.",
-      "of": "66b06a46",
+      "text": "Faculty and administrative teaching staff in grades 9–12, from the 2026–27 profile.",
+      "of": "25b6992d",
       "at": [
         "charlotte-latin:faculty.cells[1].text"
       ],
-      "t": "कक्षा 9–12 में “शिक्षक और प्रशासनिक शिक्षण कर्मचारी”, 2026–27 profile से।"
+      "t": "कक्षा 9–12 में शिक्षक और प्रशासनिक शिक्षण कर्मचारी, 2026–27 profile से।"
     },
     {
       "text": "Share of Upper School faculty who hold advanced degrees, such as a master’s.",
@@ -1551,12 +1544,12 @@
       "t": "संचालन सहायता, 2025–26"
     },
     {
-      "text": "Gifts the report lists as “operating support.”",
-      "of": "955b9357",
+      "text": "Gifts that support the school’s operations.",
+      "of": "3fcc0abb",
       "at": [
         "charlotte-latin:finances.cells[2].text"
       ],
-      "t": "वे दान जिन्हें रिपोर्ट “संचालन सहायता” के रूप में दिखाती है।"
+      "t": "वे दान जिनसे स्कूल के रोज़मर्रा के संचालन में मदद मिलती है।"
     },
     {
       "text": "Gifts to the endowment, 2025–26",
@@ -1672,12 +1665,12 @@
       "t": "Charlotte Latin 1970 में खुला। स्कूल तब से अब तक के हर Head of School और हर बोर्ड अध्यक्ष के नाम देता है।"
     },
     {
-      "text": "Thirteen founding trustees, led by Frank R. Thies, Jr., start a school where “academic excellence is encouraged, leadership is cultivated, liberal arts are valued, and phonics-based reading is essential.”",
-      "of": "f52f4cd4",
+      "text": "Thirteen founding trustees, led by Frank R. Thies, Jr., start a school that encourages academic excellence, cultivates leadership, values the liberal arts and treats phonics-based reading as essential.",
+      "of": "32acb0a8",
       "at": [
         "charlotte-latin:history.groups[0].entries[0].text"
       ],
-      "t": "Frank R. Thies, Jr. के नेतृत्व में तेरह संस्थापक ट्रस्टी एक ऐसा स्कूल शुरू करते हैं जहाँ “शैक्षणिक उत्कृष्टता को बढ़ावा मिलता है, नेतृत्व को निखारा जाता है, उदार कलाओं (liberal arts) को महत्व दिया जाता है, और phonics पर आधारित पढ़ना सिखाना ज़रूरी है।”"
+      "t": "Frank R. Thies, Jr. के नेतृत्व में तेरह संस्थापक ट्रस्टी एक ऐसा स्कूल शुरू करते हैं जो शैक्षणिक उत्कृष्टता को बढ़ावा देता है, नेतृत्व को निखारता है, उदार कलाओं (liberal arts) को महत्व देता है और phonics पर आधारित पढ़ना सिखाने को ज़रूरी मानता है।"
     },
     {
       "text": "The Hawks",
@@ -3043,12 +3036,12 @@
       "t": "1955 में Charlotte Catholic High School नाम मिला"
     },
     {
-      "text": "Charlotte Catholic is a Catholic high school for grades 9–12. Its 2025 capital campaign booklet counts 1270 students and 14 students per faculty member.",
-      "of": "6ee8c86a",
+      "text": "Charlotte Catholic is a Catholic high school for grades 9–12. It has 1270 students and 14 students per faculty member, according to its 2025 capital campaign booklet.",
+      "of": "d62e64b8",
       "at": [
         "charlotte-catholic:size.headline"
       ],
-      "t": "Charlotte Catholic, कक्षा 9–12 के लिए एक कैथोलिक हाई स्कूल है। इसकी 2025 की पूँजी अभियान पुस्तिका में 1270 छात्र और हर शिक्षक पर 14 छात्र गिने गए हैं।"
+      "t": "Charlotte Catholic, कक्षा 9–12 के लिए एक कैथोलिक हाई स्कूल है। इसकी 2025 की पूँजी अभियान पुस्तिका के अनुसार यहाँ 1270 छात्र हैं और हर शिक्षक पर 14 छात्र।"
     },
     {
       "text": "Students in grades 9–12, from the school’s 2025 capital campaign booklet.",
@@ -4287,12 +4280,12 @@
       "t": "$86.8 मिलियन"
     },
     {
-      "text": "An endowment is money the school invests and draws on each year. Figure “as of 6/30/26.”",
-      "of": "bfcc57e6",
+      "text": "An endowment is money the school invests and draws on each year. The figure is as of 6/30/26.",
+      "of": "0d7bb35e",
       "at": [
         "charlotte-country-day:finances.cells[0].text"
       ],
-      "t": "एंडोमेंट वह पैसा है जिसे स्कूल निवेश करता है और जिसमें से हर साल ख़र्च के लिए राशि निकालता है। आँकड़ा “6/30/26 तक” का है।"
+      "t": "एंडोमेंट वह पैसा है जिसे स्कूल निवेश करता है और जिसमें से हर साल ख़र्च के लिए राशि निकालता है। यह आँकड़ा 6/30/26 तक का है।"
     },
     {
       "text": "What the school owns minus what it owes, on June 30, 2026, from the school’s federal tax filing (Form 990).",
@@ -6507,12 +6500,12 @@
       "t": "$7.5 मिलियन"
     },
     {
-      "text": "Raised toward the goal, as the campaign page reports.",
-      "of": "718cf5c3",
+      "text": "Raised toward the goal, according to the school.",
+      "of": "e38f2d5e",
       "at": [
         "covenant-day:finances.cells[15].text"
       ],
-      "t": "लक्ष्य की ओर जुटाई गई राशि, जैसा कि अभियान का पेज बताता है।"
+      "t": "स्कूल के अनुसार, लक्ष्य की ओर जुटाई गई राशि।"
     },
     {
       "text": "Warner Park gifts, 2025–26",
@@ -8846,12 +8839,12 @@
       "t": "Davidson R. Hobson, Head of School"
     },
     {
-      "text": "The Middle School page names him as its contact.",
-      "of": "f03d4870",
+      "text": "He is also the contact for the Middle School.",
+      "of": "c2746619",
       "at": [
         "gaston-day:governance.groups[0].entries[3].text"
       ],
-      "t": "Middle School पेज उन्हें अपने संपर्क व्यक्ति के रूप में बताता है।"
+      "t": "वे Middle School के संपर्क व्यक्ति भी हैं।"
     },
     {
       "text": "Division leaders",
@@ -9473,12 +9466,12 @@
       "t": "Southern Association of Independent Schools (SAIS)"
     },
     {
-      "text": "Named as the school’s accreditor in its profile and its magazine.",
-      "of": "7a2b7c04",
+      "text": "The school’s accreditor.",
+      "of": "cc045ade",
       "at": [
         "trinity-episcopal:governance.groups[0].entries[0].text"
       ],
-      "t": "स्कूल के profile और उसकी पत्रिका में उसकी मान्यता संस्था के रूप में दिया गया।"
+      "t": "स्कूल की मान्यता संस्था।"
     },
     {
       "text": "NAIS, NCAIS and the National Association of Episcopal Schools.",
@@ -9753,12 +9746,12 @@
       "t": "नामित एंडोमेंट कोष।"
     },
     {
-      "text": "The school’s Ways to Give page names four funds. Two are The Trinity Endowment and the Faculty and Staff Compensation and Benefits Endowment. The other two are the Mayor Vi Lyles Endowed Scholarship and the Tom Franz Outstanding Teaching and Service Endowment.",
-      "of": "176d0c20",
+      "text": "Families can give to four named funds. Two are The Trinity Endowment and the Faculty and Staff Compensation and Benefits Endowment. The other two are the Mayor Vi Lyles Endowed Scholarship and the Tom Franz Outstanding Teaching and Service Endowment.",
+      "of": "68d41b1b",
       "at": [
         "trinity-episcopal:finances.note.text"
       ],
-      "t": "स्कूल का Ways to Give पेज चार कोषों के नाम देता है। दो हैं The Trinity Endowment और Faculty and Staff Compensation and Benefits Endowment। बाक़ी दो हैं Mayor Vi Lyles Endowed Scholarship और Tom Franz Outstanding Teaching and Service Endowment।"
+      "t": "परिवार चार नामित कोषों में दान दे सकते हैं। दो हैं The Trinity Endowment और Faculty and Staff Compensation and Benefits Endowment। बाक़ी दो हैं Mayor Vi Lyles Endowed Scholarship और Tom Franz Outstanding Teaching and Service Endowment।"
     },
     {
       "text": "Trinity opened in 2000 in Charlotte’s First Ward, after founding families sought the site in 1997. Its first eighth-grade class graduated in 2004.",
@@ -9809,12 +9802,12 @@
       "t": "“सीखने की कुटियाएँ” (learning cottages) और उम्मीद का एक बैनर"
     },
     {
-      "text": "In its second year, the school still works out of “learning cottages.” After 9/11, students and families paint banners for St. Paul’s Chapel near Ground Zero, where one still hangs.",
-      "of": "e71edca2",
+      "text": "In its second year, the school still works out of learning cottages. After 9/11, students and families paint banners for St. Paul’s Chapel near Ground Zero, where one still hangs.",
+      "of": "a328af4b",
       "at": [
         "trinity-episcopal:history.groups[0].entries[2].text"
       ],
-      "t": "अपने दूसरे साल में भी स्कूल “सीखने की कुटियाओं” (learning cottages) से चलता है। 9/11 के बाद छात्र और परिवार Ground Zero (ग्राउंड ज़ीरो) के पास St. Paul’s Chapel के लिए बैनर पेंट करते हैं, जहाँ एक बैनर आज भी टंगा है।"
+      "t": "अपने दूसरे साल में भी स्कूल छोटी अस्थायी कक्षा-इमारतों (learning cottages) से चलता है। 9/11 के बाद छात्र और परिवार Ground Zero (ग्राउंड ज़ीरो) के पास St. Paul’s Chapel के लिए बैनर पेंट करते हैं, जहाँ एक बैनर आज भी टंगा है।"
     },
     {
       "text": "The Honor Code",
@@ -10041,28 +10034,28 @@
       "t": "Cognia और SAIS, Charlotte Prep को मान्यता देते हैं। Todd Ballaban 2025 से स्कूल प्रमुख (Head of School) हैं, और Jeff Mitchell, Board of Trustees (ट्रस्टी बोर्ड) के अध्यक्ष (President) हैं।"
     },
     {
-      "text": "An accrediting body for schools, listed on the Fast Facts page.",
-      "of": "94fea3ec",
+      "text": "An accrediting body for schools.",
+      "of": "b7d76509",
       "at": [
         "charlotte-prep:governance.groups[0].entries[0].text"
       ],
-      "t": "स्कूलों के लिए एक मान्यता संस्था, Fast Facts पेज पर दी गई।"
+      "t": "स्कूलों को मान्यता देने वाली एक संस्था।"
     },
     {
-      "text": "Listed on the Fast Facts page and the Early School page.",
-      "of": "eaea40d2",
+      "text": "Also accredits the school.",
+      "of": "3fb9027d",
       "at": [
         "charlotte-prep:governance.groups[0].entries[1].text"
       ],
-      "t": "Fast Facts पेज और Early School पेज पर दी गई।"
+      "t": "यह भी स्कूल को मान्यता देती है।"
     },
     {
-      "text": "NAIS, NCAIS and the American Montessori Society, as listed on the Fast Facts page.",
-      "of": "d18883e2",
+      "text": "NAIS, NCAIS and the American Montessori Society.",
+      "of": "55a83ffd",
       "at": [
         "charlotte-prep:governance.groups[0].entries[2].text"
       ],
-      "t": "NAIS, NCAIS और American Montessori Society, जैसा Fast Facts पेज पर दिया गया है।"
+      "t": "NAIS, NCAIS और American Montessori Society।"
     },
     {
       "text": "Todd Ballaban, Head of School",
