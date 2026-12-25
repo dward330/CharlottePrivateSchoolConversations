@@ -15,6 +15,11 @@
  * skipped localization. Locales whose localized figure keeps a leading "$"
  * (en, ht, hi, te) or is isolated (bn, fa, ar) cannot be scanned this way.
  *
+ * SKIPPED ON PURPOSE. Anything under an element whose class starts with `news-`:
+ * the Latest News section shows the school's own headlines live and is never
+ * translated or localized (CLAUDE.md's one exception), so "$1,000 scholarship" in
+ * a headline is correct. audit:daterender and audit:rtlpunct skip it the same way.
+ *
  * SCOPED BY DEFAULT (plan `auditscope`). A run visits only what the branch
  * changed since `main` (scripts/audit_scope.mjs): each changed card is loaded
  * through its deep link (`/school/<slug>/#<area>/<card>`) and only that card,
@@ -98,16 +103,23 @@ const harvest = (rootSel = 'body') => page.evaluate((rootSel) => {
     }
     return chain.join(' < ')
   }
+  // The Latest News section is never localized; see the header.
+  const inNews = (el) => {
+    for (; el; el = el.parentElement) {
+      if ((el.getAttribute('class') || '').split(/\s+/).some((k) => k.startsWith('news-'))) return true
+    }
+    return false
+  }
   const out = []
   for (const root of document.querySelectorAll(rootSel)) {
     const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT)
     for (let n; (n = w.nextNode());) {
-      if (/\$\d/.test(n.nodeValue)) out.push({ cls: chainOf(n.parentElement), text: n.nodeValue.trim().slice(0, 100) })
+      if (/\$\d/.test(n.nodeValue) && !inNews(n.parentElement)) out.push({ cls: chainOf(n.parentElement), text: n.nodeValue.trim().slice(0, 100) })
     }
     for (const el of [root, ...root.querySelectorAll('[title],[aria-label]')]) {
       for (const a of ['title', 'aria-label']) {
         const v = el.getAttribute(a)
-        if (v && /\$\d/.test(v)) out.push({ cls: `@${a} ${chainOf(el)}`, text: v.slice(0, 100) })
+        if (v && /\$\d/.test(v) && !inNews(el)) out.push({ cls: `@${a} ${chainOf(el)}`, text: v.slice(0, 100) })
       }
     }
   }
