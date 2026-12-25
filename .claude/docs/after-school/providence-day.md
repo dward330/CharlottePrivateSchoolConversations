@@ -1,5 +1,5 @@
 # Providence Day School — After School
-> Distilled from 7 source document(s) in `source-material/after-school/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-19.
+> Distilled from 7 source document(s) in `source-material/after-school/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-25.
 **Documents:** Deep Research, Enrichment Classes Fall 2026, Extended Day and Clubhouse Pages 2026-12, Extended Day and Clubhouse, Pricing, Program Overview, Redesign Research 2026
 
 
@@ -1004,6 +1004,14 @@ Re-opened before typing (PD-V3).
 The fee-document line in "Sources & Where to Verify" was relabelled so it no longer starts with a digit: the site-content builder glued the URL above it to that line.
 
 Providence Day rebuilt its website in late 2026. Every URL below was probed in a browser on 2026-12-03; the full map is in `source-material/news/providence-day/Providence Day - News - Website Revamp and URL Map 2026-12.md`. The source list above was updated in place.
+
+### Correction 2026-12-25 (plan transportpd)
+
+The notes above call the 7:30–7:50 am arrival window "unsupervised drop-off". No live page says so.
+The school's Daily Schedule PDF ( https://www.providenceday.org/uploaded/Admissions/Daily_Schedule.pdf ,
+undated, read 2026-12-25) only encourages families to arrive in that window, and no page read that day
+says whether anyone watches students before class. The app now says that. The full read is in
+`source-material/transportation/providence-day/`.
 
 
 ---

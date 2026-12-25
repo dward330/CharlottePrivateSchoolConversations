@@ -7,7 +7,7 @@
 Every level and category of school data this app presents, derived from the code that
 defines it. This is the answer to "what do we hold on a school, and where does it live?"
 
-**13 schools × 16 research areas**, 629 ingested research documents.
+**13 schools × 16 research areas**, 630 ingested research documents.
 
 This file is **generated**. Adding a research area, a card, or a Compare row updates it
 on the next `npm run schema`; `npm run check:schema` fails the build if it has drifted,
@@ -69,7 +69,7 @@ exists yet and **the section does not render at all** for that school.
 | College Support | `college-support` | 12 | 4 | 3 | 13 | 11 | 13 | — | 9 | 13 | 2 | 3 | 13 | — |
 | High School Placement | `high-school-placement` | — | — | — | — | — | — | 3 | — | — | — | — | — | 3 |
 | After School | `after-school` | 5 | 1 | — | 6 | 6 | 6 | 1 | 4 | 5 | 1 | 1 | 7 | 1 |
-| Transportation & Carpool | `transportation` | 1 | — | — | — | 1 | — | — | — | — | — | — | — | — |
+| Transportation & Carpool | `transportation` | 1 | — | — | — | 1 | — | — | — | — | — | — | 1 | — |
 | Summer Programs | `summer-programs` | 1 | 1 | 1 | 2 | 1 | 1 | 2 | 1 | — | 1 | 1 | 3 | 2 |
 | Financial Aid & Tuition | `financial-aid-tuition` | 2 | 1 | 1 | 1 | 2 | 2 | 4 | 2 | 2 | 1 | 1 | 3 | 4 |
 | Read Reviews | `read-reviews` | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
@@ -206,7 +206,7 @@ research dossier folds in behind a structured card.
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `redesign-research` | Transportation & Carpool Research (2026) | 2/13 | 1 |
+| `redesign-research` | Transportation & Carpool Research (2026) | 3/13 | 1 |
 
 ### Summer Programs `summer-programs`
 
@@ -2046,7 +2046,9 @@ or PM chip. A school that gives the order but not the times stays in `groups`, e
 stop `status: 'notStated'`. What is missing from `areas` is a gap row
 (`TransportPlacesGapRow`) with its `question`, which comes first in Ask the School. A place
 is a proper noun and is never translated. With no route rows to count, the card itself must
-print the route count ("14 bus routes") that the tile and `compare` restate.
+print the route count ("14 bus routes") that the tile and `compare` restate. **A school with
+one timed stop per area and no campus time uses `areas` too** (Providence Day first, plan
+`transportpd`): one row per area, its published times in the row's `text`, which no check reads.
 
 **Group names, route names, chips and cell titles are data**, in the school's own terms, so
 a school may carry more or fewer of each with no component change. **There is no standing
@@ -2074,116 +2076,147 @@ data point.
 
 **Stat tiles**
 
-| Data point | Cannon | Charlotte Country Day |
-|---|:-:|:-:|
-| bus routes | 14 | — |
-| round trip, first child | $1,990 | — |
-| activity bus | $290 | — |
-| pickup begins | 3:00 pm | — |
-| bus routes on the schedule | — | 12 |
-| round trip from Myers Park/Cornwell | — | $1,670 |
-| late activity bus | — | 5:15 pm |
-| registration deadline | — | June 5 |
+| Data point | Cannon | Charlotte Country Day | Providence Day |
+|---|:-:|:-:|:-:|
+| bus routes | 14 | — | 8 |
+| round trip, first child | $1,990 | — | $1,830 |
+| activity bus | $290 | — | — |
+| pickup begins | 3:00 pm | — | — |
+| bus routes on the schedule | — | 12 | — |
+| round trip from Myers Park/Cornwell | — | $1,670 | — |
+| late activity bus | — | 5:15 pm | 5:30 pm |
+| registration deadline | — | June 5 | — |
+| morning drop-off begins | — | — | 7:30 am |
 
 **Bus Routes & Stops** `routes`
 
-| Data point | Cannon | Charlotte Country Day |
-|---|:-:|:-:|
-| Areas on the bus routes | 11 places | — |
-| Neighborhoods with a stop | 6 places | — |
-| Stop places and times | not stated | — |
-| *Note paragraph* | ✓ | ✓ |
-| Morning routes | — | 6 routes, 19 stops |
-| Afternoon routes | — | 6 routes, 22 stops |
+| Data point | Cannon | Charlotte Country Day | Providence Day |
+|---|:-:|:-:|:-:|
+| Areas on the bus routes | 11 places | — | — |
+| Neighborhoods with a stop | 6 places | — | — |
+| Stop places and times | not stated | — | — |
+| *Note paragraph* | ✓ | ✓ | ✓ |
+| Morning routes | — | 6 routes, 19 stops | — |
+| Afternoon routes | — | 6 routes, 22 stops | — |
+| Myers Park | — | — | 3 places |
+| Dilworth | — | — | 1 places |
+| Mint Museum | — | — | 1 places |
+| Ballantyne | — | — | 1 places |
+| Carmel | — | — | 1 places |
+| Blakeney | — | — | 1 places |
+| Stonecrest | — | — | 1 places |
+| South Park | — | — | 1 places |
+| Foxcroft | — | — | 1 places |
+| Times at school | — | — | not stated |
 
 **What the Bus Costs** `cost`
 
-| Data point | Cannon | Charlotte Country Day |
-|---|:-:|:-:|
-| Round trip, first child | $1,990 | — |
-| Round trip, each sibling | $1,890 | — |
-| One way, first child | $1,270 | — |
-| One way, each sibling | $1,200 | — |
-| Single drop-in ride | $12.00 | — |
-| Drop-in registration | $200 | — |
-| Activity bus | $290 | — |
-| Financial aid | ✓ | — |
-| Myers Park/Cornwell | — | $1,670 |
-| Charlotte Country Club | — | $1,785 |
-| Campus shuttle | — | $715 |
-| A second child | — | not stated |
-| *Note paragraph* | — | ✓ |
+| Data point | Cannon | Charlotte Country Day | Providence Day |
+|---|:-:|:-:|:-:|
+| Round trip, first child | $1,990 | — | — |
+| Round trip, each sibling | $1,890 | — | — |
+| One way, first child | $1,270 | — | — |
+| One way, each sibling | $1,200 | — | — |
+| Single drop-in ride | $12.00 | — | — |
+| Drop-in registration | $200 | — | — |
+| Activity bus | $290 | — | $450 |
+| Financial aid | ✓ | — | ✓ |
+| Myers Park/Cornwell | — | $1,670 | — |
+| Charlotte Country Club | — | $1,785 | — |
+| Campus shuttle | — | $715 | — |
+| A second child | — | not stated | — |
+| *Note paragraph* | — | ✓ | — |
+| Myers Park, Dilworth, Mint Museum, South Park and Foxcroft | — | — | $1,830 |
+| Carmel | — | — | $1,855 |
+| Ballantyne, Blakeney and Stonecrest | — | — | $1,965 |
 
 **Shuttle & Late Bus** `late`
 
-| Data point | Cannon | Charlotte Country Day |
-|---|:-:|:-:|
-| ACTIVITY BUS · Sold by the season | ✓ | — |
-| MIDDLE SCHOOL · Built around team practice | ✓ | — |
-| 7:20 am · Morning shuttles | — | ✓ |
-| 3:05 pm · Afternoon shuttles | — | ✓ |
-| 5:15 pm · Late activity bus | — | ✓ |
-| PASS · Who can ride the late bus to Cornwell | — | ✓ |
-| EXTENDED DAY · Middle School students in Extended Day | — | ✓ |
+| Data point | Cannon | Charlotte Country Day | Providence Day |
+|---|:-:|:-:|:-:|
+| ACTIVITY BUS · Sold by the season | ✓ | — | — |
+| MIDDLE SCHOOL · Built around team practice | ✓ | — | — |
+| 7:20 am · Morning shuttles | — | ✓ | — |
+| 3:05 pm · Afternoon shuttles | — | ✓ | — |
+| 5:15 pm · Late activity bus | — | ✓ | — |
+| PASS · Who can ride the late bus to Cornwell | — | ✓ | — |
+| EXTENDED DAY · Middle School students in Extended Day | — | ✓ | — |
+| 5:30 pm · Activity buses leave | — | — | ✓ |
+| 5:45 pm · Freedom Park | — | — | ✓ |
+| 6:00 pm · Stonecrest | — | — | ✓ |
+| EACH SEASON · Sign up again every season | — | — | ✓ |
+| TRYOUTS · It is fine to wait | — | — | ✓ |
 
 **Signing Up** `signup`
 
-| Data point | Cannon | Charlotte Country Day |
-|---|:-:|:-:|
-| PORTAL · Where to register | ✓ | — |
-| SPACE · Seats are limited | ✓ | — |
-| DROP-IN · For families who ride now and then | ✓ | — |
-| NO CONTRACT · Riding home with a friend | ✓ | — |
-| September · The first bus bill | ✓ | — |
-| CONTACT · Who to ask about the bus | ✓ | ✓ |
-| May · Registration opens | — | ✓ |
-| June 5 · Deadline for 2026–27 | — | ✓ |
-| August · Passes arrive | — | ✓ |
-| SHUTTLE · The campus shuttle has room for everyone | — | ✓ |
-| DELAYS · If a bus runs late | — | ✓ |
+| Data point | Cannon | Charlotte Country Day | Providence Day |
+|---|:-:|:-:|:-:|
+| PORTAL · Where to register | ✓ | — | — |
+| SPACE · Seats are limited | ✓ | — | — |
+| DROP-IN · For families who ride now and then | ✓ | — | — |
+| NO CONTRACT · Riding home with a friend | ✓ | — | — |
+| September · The first bus bill | ✓ | — | — |
+| CONTACT · Who to ask about the bus | ✓ | ✓ | ✓ |
+| May · Registration opens | — | ✓ | — |
+| June 5 · Deadline for 2026–27 | — | ✓ | — |
+| August · Passes arrive | — | ✓ | — |
+| SHUTTLE · The campus shuttle has room for everyone | — | ✓ | — |
+| DELAYS · If a bus runs late | — | ✓ | — |
+| ONLINE · Where to register | — | — | ✓ |
+| WAITLIST · Some routes are full | — | — | ✓ |
+| SAME DAY · Hearing back | — | — | ✓ |
+| BILLING · Pay once or monthly | — | — | ✓ |
+| LOWER SCHOOL · Walk your child to the bus | — | — | ✓ |
 
 **Carpool, Parking & Driving** `carpool`
 
-| Data point | Cannon | Charlotte Country Day |
-|---|:-:|:-:|
-| Earliest drop-off | 7:30 am | — |
-| When a student is late | ✓ | — |
-| Pickup | 3:00 pm | — |
-| Joining the afternoon line | 2:30 pm | — |
-| Morning car line | ✓ | — |
-| Afternoon car line | ✓ | — |
-| Finding the bus | ✓ | — |
-| Walking to Kings Crossing | ✓ | — |
-| Lightning hold | ✓ | ✓ |
-| Student drivers | not stated | $10 |
-| *Note paragraph* | ✓ | — |
-| Lower School morning drop-off | — | 7:45–8:00 am |
-| Early drop-off | — | 7:15–7:45 am |
-| Afternoon pickup at Fairview Road | — | ✓ |
-| Afternoon pickup at Carmel Road | — | ✓ |
-| Carpools with more than one grade | — | ✓ |
-| If you are running late | — | ✓ |
-| Waiting for a Middle School sibling | — | 3:30 pm |
-| Middle School drop-off and pickup | — | ✓ |
-| Middle and Upper School carpool times | — | not stated |
-| Uber and Lyft | — | ✓ |
+| Data point | Cannon | Charlotte Country Day | Providence Day |
+|---|:-:|:-:|:-:|
+| Earliest drop-off | 7:30 am | — | — |
+| When a student is late | ✓ | — | — |
+| Pickup | 3:00 pm | — | — |
+| Joining the afternoon line | 2:30 pm | — | — |
+| Morning car line | ✓ | — | — |
+| Afternoon car line | ✓ | — | — |
+| Finding the bus | ✓ | — | — |
+| Walking to Kings Crossing | ✓ | — | — |
+| Lightning hold | ✓ | ✓ | — |
+| Student drivers | not stated | $10 | not stated |
+| *Note paragraph* | ✓ | — | ✓ |
+| Lower School morning drop-off | — | 7:45–8:00 am | — |
+| Early drop-off | — | 7:15–7:45 am | — |
+| Afternoon pickup at Fairview Road | — | ✓ | — |
+| Afternoon pickup at Carmel Road | — | ✓ | — |
+| Carpools with more than one grade | — | ✓ | — |
+| If you are running late | — | ✓ | — |
+| Waiting for a Middle School sibling | — | 3:30 pm | — |
+| Middle School drop-off and pickup | — | ✓ | — |
+| Middle and Upper School carpool times | — | not stated | — |
+| Uber and Lyft | — | ✓ | — |
+| Morning drop-off | — | — | 7:30 am |
+| Lower School classrooms open | — | — | 7:50 am |
+| Transitional Kindergarten ends | — | — | 1:00 pm |
+| Kindergarten ends | — | — | 2:00 pm |
+| Grades 1–5 end | — | — | 2:50 pm |
+| Grades 6–12 end | — | — | 3:10 pm |
+| Carpool line | — | — | not stated |
 
 **Ask the School** `ask`
 
-| Data point | Cannon | Charlotte Country Day |
-|---|:-:|:-:|
-| Questions | 15 (2 from gaps) | 12 (2 from gaps) |
+| Data point | Cannon | Charlotte Country Day | Providence Day |
+|---|:-:|:-:|:-:|
+| Questions | 15 (2 from gaps) | 12 (2 from gaps) | 13 (3 from gaps) |
 
 **Compare values** `compare` (unrendered)
 
-| Data point | Cannon | Charlotte Country Day |
-|---|:-:|:-:|
-| Bus service | yes, 14 routes | yes, 12 routes |
-| Round-trip fare, first child | $1,990, 2026–27 | $1,670 to $1,785, 2026–27 |
-| Activity or late bus | not stated | 5:15 pm, Bissell Campus |
-| Registration deadline | not stated | June 5, 2026–27 |
+| Data point | Cannon | Charlotte Country Day | Providence Day |
+|---|:-:|:-:|:-:|
+| Bus service | yes, 14 routes | yes, 12 routes | yes, 8 routes |
+| Round-trip fare, first child | $1,990, 2026–27 | $1,670 to $1,785, 2026–27 | $1,830 to $1,965, 2026–27 |
+| Activity or late bus | not stated | 5:15 pm, Bissell Campus | 5:30 pm, Dining Hall exit drive |
+| Registration deadline | not stated | June 5, 2026–27 | not stated |
 
-**Schools with data:** 2/13 — absent: `carmel-christian`, `charlotte-catholic`, `charlotte-christian`, `charlotte-latin`, `charlotte-prep`, `covenant-day`, `davidson-day`, `gaston-day`, `hickory-grove-christian`, `providence-day`, `trinity-episcopal`
+**Schools with data:** 3/13 — absent: `carmel-christian`, `charlotte-catholic`, `charlotte-christian`, `charlotte-latin`, `charlotte-prep`, `covenant-day`, `davidson-day`, `gaston-day`, `hickory-grove-christian`, `trinity-episcopal`
 
 <details><summary>Types defined in <code>transportation.ts</code> (43)</summary>
 
@@ -2868,7 +2901,7 @@ date of the merge commit on `main` (day 1), and disappears in the visitor's brow
 from 00:00 UTC on day 31 with no redeploy. The pre-render and the design capture
 suppress every flag, so no static page or design file carries one.
 
-Entries today: 45. `npm run check:newcontent` (in the build) fails on a bad
+Entries today: 46. `npm run check:newcontent` (in the build) fails on a bad
 date, an unknown school, an area the school does not hold, a card key that is not
 that area's, a Compare cell that does not exist, or a duplicate; it lists expired
 entries as safe to delete and suggests school, area and Compare-cell entries for
@@ -2913,6 +2946,7 @@ additions that have none (never a card entry: add those by hand).
 | area | `trinity-episcopal` | `school-at-a-glance` | — | 2026-12-24 |
 | area | `charlotte-country-day` | `transportation` | — | 2026-12-24 |
 | area | `cannon` | `transportation` | — | 2026-12-24 |
+| area | `providence-day` | `transportation` | — | 2026-12-25 |
 | area | `carmel-christian` | `admissions` | — | 2026-12-19 |
 | area | `cannon` | `admissions` | — | 2026-12-19 |
 | area | `gaston-day` | `admissions` | — | 2026-12-19 |

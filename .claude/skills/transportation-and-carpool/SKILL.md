@@ -175,7 +175,8 @@ that splits, different schedules on different days, door-to-door service with no
 3. **Pick the mode from the repo, never from memory:**
    - **Next-school mode is the normal case**: the area was built on 2026-12-23 (plan
      `transportccd`, Charlotte Country Day first). Read its live contract in Step 1. Cannon
-     is the second school (plan `transportcannon`, 2026-12-24).
+     is the second school (plan `transportcannon`, 2026-12-24) and Providence Day the third
+     (plan `transportpd`, 2026-12-25).
    - **First-school mode** (history) applied while `src/data/transportation.ts` did not exist: its
      plan built the area once (Part A) and added Charlotte Country Day (Part B).
 4. If the school already holds the area, ask whether this is a refresh. If
@@ -328,6 +329,10 @@ Write the order in the record.
 The school uses **route lines at every width** when, in any group, no single order works or
 there are more than 10 columns. Record that with the reason: name the two routes that disagree,
 or give the column count. Never reorder a route's stops to make the grid fit.
+
+**One timed stop per pickup area and no campus time is neither a grid nor route lines** (user,
+2026-12-25). Use `areas`: one row per area, its published times in the row's `text`, and a NOT
+STATED row for the campus times. Record that as the layout, with the reason.
 
 ## Step 5 — score the coverage: the go / no-go
 
@@ -512,6 +517,21 @@ add no component or CSS unless an approved proposal drew a new shape.
   places only.
 - **`/__dev/bus-routes/`** on the dev server draws the card on invented schools with the hard
   cases (`?fixture=edge`, `no-order`, `eleven`, `single`, `small`).
+
+### What the third build settled (plan `transportpd`, 2026-12-25)
+
+- **One timed stop per area uses `areas`** (user, 2026-12-25). Providence Day prints one stop for
+  each pickup area, with a morning and an afternoon time, no campus time and no stop order. As
+  routes, each would be one stop and an untimed campus, and the check would count more routes than
+  the school does. So each area is a row, with its times in the row's `text`.
+- **No check reads a time inside `text`.** Compare those rows with the record line by line, and
+  give the plan a scripted comparison of every time and fare.
+- **A public Google Form linked from the school's own page is a source**, and it can be newer than
+  the page: Providence Day's forms held the activity bus fee, the full routes and the grades that
+  may ride. View a form only. Never type in it or submit it.
+- **A form changes by season.** A line about full routes names the month it was read.
+- **Check the school's Financial Aid card for a bus line marked "no rate".** The form may now print
+  the price, which also moves that card's priced and unpriced counts.
 
 ### The first-build list (done, kept as history)
 

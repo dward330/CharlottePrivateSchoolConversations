@@ -5,6 +5,8 @@ registry are in [`../transportation.ts`](../transportation.ts)). Charlotte Count
 is the first (2026-12-23, plan `transportccd`), built to the design project page
 *Transportation & Carpool Section*, which the user approved the same day. Cannon School is the
 second (2026-12-24, plan `transportcannon`) and the first with place names but no stop times.
+Providence Day School is the third (2026-12-25, plan `transportpd`), with one timed stop per
+pickup area.
 
 The area answers one parent question: how does a child get to this school and home again?
 It sits **directly after After School**. It is **off Compare** (`COMPARE_DEFERRED_TOPICS`)
@@ -89,6 +91,11 @@ proposal page in the design project, and it waits for the user. The icons are `p
   translated, in the page's own order. They draw as pills with no line and no AM or PM chip,
   because their order on the route is not public. Add a gap row for
   the missing times. Never invent a time or an order.
+- **One timed stop per area, and no campus time, also uses `areas`** (user, 2026-12-25, Providence
+  Day first): one row per pickup area, with its published times in the row's `text`, and a gap row
+  for the campus times. As routes, each would be a line of one stop and an untimed campus, and the
+  check would count areas where the school counts routes. **No check reads a time inside `text`**,
+  so compare each row with the research record by hand.
 - **With no route rows, the routes card prints the route count** ("14 bus routes"). The tile and
   `compare.busService.routes` restate it, and the check holds both to the card.
 - **`compare.roundTripFare` takes a `zone` only when the school prices by zone.**
@@ -103,7 +110,9 @@ proposal page in the design project, and it waits for the user. The icons are `p
 - **A figure another area also prints must match it**, and is registered in
   `scripts/data_dependents.json`. For Country Day: the bus fares (Financial Aid & Tuition), and
   the dismissal times and morning care (After School). For Cannon: the bus fares, the arrival and
-  dismissal times, and the route and hub counts (School at a Glance).
+  dismissal times, and the route and hub counts (School at a Glance). For Providence Day: the bus
+  fares and the activity bus fee (Financial Aid & Tuition), and the arrival and dismissal times
+  (After School).
 
 ## Checks
 
