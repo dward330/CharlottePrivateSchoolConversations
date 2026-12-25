@@ -595,7 +595,7 @@ export const charlotteChristian: FaithLifeProgram = {
 
   ask: {
     headline:
-      'Ten questions to take on the tour. Each covers something the school’s public pages leave unanswered or say two ways.',
+      'Ten good questions to bring to a tour or an interview.',
     questions: [
       'Does a parent need to be a Christian, or belong to a church, for a child to be admitted?',
       'What does the Family Agreement Form ask parents and students to agree to? May we read it before we apply?',

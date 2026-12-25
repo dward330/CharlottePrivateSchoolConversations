@@ -1,6 +1,6 @@
 # Voice batch 7: before and after
 
-465 changes. To keep an original, give its number.
+467 changes. To keep an original, give its number.
 
 ## Read these first
 
@@ -294,7 +294,7 @@ Page: `/school/charlotte-latin/#topic-admissions`
 
 - **X57** `guide.bands[0].steps`
   - Before: That is two weeks after
-  - After: Almost two weeks after
+  - After: That is thirteen days after
 
 
 ## Charlotte Preparatory School
@@ -2014,6 +2014,10 @@ Page: `/school/charlotte-christian/#topic-faith-spiritual-life`
   - Before: The school keeps its Family Handbook, its Honor Code and its online application behind a family login, not on its public site.
   - After: Families need a school login to see the Family Handbook, the Honor Code and the online application.
 
+- **X85** `ask.headline`
+  - Before: Ten questions to take on the tour. Each covers something the school’s public pages leave unanswered or say two ways.
+  - After: Ten good questions to bring to a tour or an interview.
+
 
 ## Covenant Day School
 
@@ -2051,6 +2055,10 @@ Page: `/school/hickory-grove-christian/#topic-faith-spiritual-life`
 - **V13236** `service.entries[5].muted`
   - Before: The course catalog adds one more requirement: “Be an active church member of like-minded faith, verified through a positive letter of recommendation by a pastor, preferably the student’s Youth Pastor.”
   - After: There is one more requirement in the course catalog. The student must be an active church member of like-minded faith, verified through a positive letter of recommendation by a pastor, preferably the student’s Youth Pastor.
+
+- **X86** `ask.headline`
+  - Before: Twelve questions to take on the tour. Each covers something the school’s public pages leave unanswered or say two ways.
+  - After: Twelve good questions to bring to a tour or an interview.
 
 
 ## Trinity Episcopal School

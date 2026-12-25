@@ -609,7 +609,7 @@ export const hickoryGroveChristian: FaithLifeProgram = {
 
   ask: {
     headline:
-      'Twelve questions to take on the tour. Each covers something the school’s public pages leave unanswered or say two ways.',
+      'Twelve good questions to bring to a tour or an interview.',
     questions: [
       'Does a parent need to be a Christian, or belong to a church, for a child to be admitted?',
       'What does the pastor’s recommendation form ask? What if our family does not have a pastor?',

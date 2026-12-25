@@ -136,7 +136,9 @@ reported on 2026-12-24.
 
 - **Kept lines:** the user gave none. V21187 (Covenant Day's Mock Trial label) was dropped here: the labels beside it all
   read "Verified — …", so the original stays.
-- **Count:** 417 planned, less V21187, plus X36 to X84, makes 465.
+- **Count:** 417 planned, less V21187, plus X36 to X86, makes 467. X40 to X86 come from the reviews: they carry a
+  changed wording to sibling schools and Compare cells. Charlotte Latin's guide keeps its exact "thirteen days"; the other
+  schools say "almost two weeks".
 - **Own read:** every change was read old against new. Reworded: W2, W3, W4 and W6 (their box is tagged NOT PUBLISHED, so the
   text now says "Ask the school about …"), V4928, V21496, V21618, V8073, V46 and V22773. New rows: X36 (Charlotte
   Christian's After School box no longer quotes the school), X37 (Country Day's cost label) and X38, X39 ("almost two weeks").
