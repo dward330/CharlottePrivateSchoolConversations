@@ -4763,3 +4763,26 @@ Words for route, stop, campus and neighborhood are the ones each locale's Transp
 
 **Soft spots for a native reviewer:** ht *kote bis la pase pi bonè an premye*; te *ముందుగా ఎక్కేవి మొదట*; ar `الأبكر صعودًا أولًا`.
 
+## Bus Routes & Stops: the service-area map (`servicemap`) — Phase 2, 2026-12-25
+
+Two new prose strings per locale, both Cannon's (`routes.places.alt`, the map's text alternative, and the Concord note), and 16 to
+20 chrome keys under `transportation.legend`, `places` and `map` (plural forms differ). The other `routes.places` strings kept
+the translations they had under the old paths.
+
+- **`places.stop` is the same words as `legend.neighborhood`** in every locale. Change both together.
+- **A marker is not a stop.** The caption's word for it is never the word for a stop: es *marcador*, fr *repère*, it *segnaposto*,
+  ht *mak*, bn *চিহ্ন*, te *గుర్తు*, hi *निशान*, fa `نشانه`, ar `علامة`.
+- **Miles stay miles.** es, fr, it and ht write `mi`: in Kreyòl *mil* also means a thousand. ar keeps `ميل` for every number, as
+  a unit does on a map. The component isolates the ring label, so `map.miles` holds no mark.
+- **`map.north` is one letter:** N, উ, ఉ, उ, `ش`.
+- **`map.sourceLine` in fa and ar isolates `{{place}}` and `{{source}}`** (U+2068…U+2069), which are Latin. `{{date}}` comes from
+  `longDate()`, which adds its own.
+- **"14 named places" is the places the school names.** bn, te and hi say "the names of 14 places", because bn *নাম করা* means
+  famous. ht says "14 places the school names". ar has six forms.
+- **Place names are never translated,** in the list, on the map or in the text alternative.
+
+**Checks:** `check:digits` 0 to review, `check:sepdrift` 0. The leaks report lists nothing new. In all nine languages no name, ring label or
+marker overlaps at 1280px, and the map is not in the page at 390px.
+
+**Soft spots for a native reviewer:** fa *مرکز شهر*, which can also mean downtown; it *segnaposto*; ht *an liy dwat* for straight-line
+distance; te *వలయాలు* and hi *घेरे* for the rings.

@@ -1444,7 +1444,7 @@
       "miles": "{{count}} ميل",
       "north": "ش",
       "sources": "مصدر المواقع على الخريطة (حدّدناها نحن، لا المدرسة)",
-      "sourceLine": "⁨{{place}}⁩: {{point}} · ⁨{{source}}⁩ · تاريخ الاطلاع ⁨{{date}}⁩",
+      "sourceLine": "⁨{{place}}⁩: {{point}} · ⁨{{source}}⁩ · تاريخ الاطلاع {{date}}",
       "point": {
         "address": "عنوان الشارع",
         "town": "مركز البلدة",

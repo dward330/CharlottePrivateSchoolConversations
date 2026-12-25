@@ -513,6 +513,21 @@ the plan with its five suggested answers.
 - **`audit:rtlpunct` fails in fa and ar until Phase 2,** with one mark each: the map caption is still English there, so its
   period draws on the wrong side. Rerun both after the caption is translated. Nothing else on any page is flagged.
 
+### Phase 2, 2026-12-25
+
+The user approved the English as built. The chrome keys and the two prose strings went into all nine languages, by English text.
+
+- **The Farsi and Arabic source line isolates only the place and the source.** `longDate()` already isolates the date.
+- **Miles are `mi` in Kreyòl** (*mil* also means a thousand), and one form of `ميل` in Arabic.
+- **All nine languages at 1280 and 390px:** the map with its list wide, the list alone narrow, no overlap, no sideways scroll,
+  15 translated position lines in the sources.
+- **Design project:** *Transportation & Carpool Section - Cannon* (both layouts, `--fit`), *Home*, `app-css/app-4.css` and
+  *As Built - Index* updated and verified byte for byte (artifact version `1798234981-2530`).
+- **Beside the design page** (1280px), also: the map is drawn larger, so the 20-mile ring runs past its edges and its label left the
+  north axis; markers are larger with the map; and the card has *Show sources*. At 390px only *Show sources* differs.
+- **`audit:daterender` and `audit:moneyrender` were not run.** The only new dates are the 15 position lines, read in every language
+  by script, and the change prints no money.
+
 ### Adversarial review 2026-12-25
 
 **Pass 1:** 5 found, 5 confirmed, 0 rejected, 5 fixed, 0 declined.
