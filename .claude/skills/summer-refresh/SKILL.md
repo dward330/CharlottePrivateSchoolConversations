@@ -568,7 +568,6 @@ standing lines.
   grammatical rewording, kept.
 - **Haitian Creole dates come from `HT_MONTHS`** in `format.ts` (Intl has no `ht` data);
   `audit:daterender -- --lang ht` proves them.
-- **`audit:moneyrender` may flag Latest News headlines**: never localized, not a finding.
 - `check:runtime` per locale is the resolution guard, then `check:live` and a full
   `npm run build`.
 
