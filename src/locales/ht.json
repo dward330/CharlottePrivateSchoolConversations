@@ -1179,6 +1179,9 @@
       "campus": "kanpis",
       "notStated": "pa sou sit lekòl la, sa pa vle di se pa vre",
       "stopTime": "yon lè bis la kanpe",
+      "onRoutes": "sou wout bis yo",
+      "withStop": "katye ki gen yon arè",
+      "both": "toulède",
       "atSchool": "nan lekòl la: lè bis la rive ak lè li pati"
     },
     "yourStop": "Arè ou a",
@@ -1207,6 +1210,25 @@
         "askSchool": "Bis la pran elèv a {{pickup}}. Lè retou aprèmidi a pa klè, mande lekòl la.",
         "pickup": "Bis la pran elèv a {{pickup}}.",
         "dropoff": "Bis la depoze elèv a {{dropoff}}."
+      }
+    },
+    "places": {
+      "tally_one": "{{count}} kote lekòl la nonmen",
+      "tally_other": "{{count}} kote lekòl la nonmen",
+      "stop": "arè nan katye a",
+      "alsoStop": "ak yon arè nan katye a",
+      "notPlaced": "pa plase sou kat la"
+    },
+    "map": {
+      "caption": "Chak mak chita nan sant yon vil oswa nan mitan yon katye, pa nan yon arè bis. Sèk yo montre distans an liy dwat depi kanpis la.",
+      "miles": "{{count}} mi",
+      "north": "N",
+      "sources": "Kote pozisyon ki sou kat la soti (se pa nou yo ye, se pa pa lekòl la)",
+      "sourceLine": "{{place}}: {{point}} · {{source}} · nou gade l {{date}}",
+      "point": {
+        "address": "adrès",
+        "town": "sant vil la",
+        "neighborhood": "mitan katye a"
       }
     },
     "asOf": "Rechèch la ajou depi {{date}}."
