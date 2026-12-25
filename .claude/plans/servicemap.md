@@ -1,11 +1,11 @@
 ---
 name: servicemap
 title: Cannon's Bus Routes & Stops card becomes a service-area map with one merged list, and /transportation-and-carpool learns it as the third standard layout
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-25
 branch: feat/servicemap
-prs: []
+prs: [654]
 ---
 
 # The service-area map for a school that publishes only place names
