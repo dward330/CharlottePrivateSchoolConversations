@@ -47,7 +47,15 @@ export function useScrollEdges(root: RefObject<HTMLElement | null>) {
     const resize = new ResizeObserver((entries) => {
       for (const en of entries) {
         const el = en.target as HTMLElement
-        update(el.matches(WRAPPERS) ? el : (el.parentElement as HTMLElement))
+        const wrapper = el.matches(WRAPPERS) ? el : el.parentElement
+        // React can swap a table out while it is still watched (a tab or filter
+        // click). The observer then reports it once more, with no parent.
+        if (!el.isConnected || !wrapper) {
+          resize.unobserve(el)
+          seen.delete(el)
+          continue
+        }
+        update(wrapper)
       }
     })
     const scan = () => {
@@ -56,8 +64,13 @@ export function useScrollEdges(root: RefObject<HTMLElement | null>) {
           seen.add(el)
           el.addEventListener('scroll', onScroll, { passive: true })
           resize.observe(el)
-          // The wrapper's own size need not change when its content widens.
-          if (el.firstElementChild) resize.observe(el.firstElementChild)
+        }
+        // The wrapper's own size need not change when its content widens. Checked
+        // on every scan, because the table inside can be replaced.
+        const content = el.firstElementChild as HTMLElement | null
+        if (content && !seen.has(content)) {
+          seen.add(content)
+          resize.observe(content)
         }
         update(el)
       })
