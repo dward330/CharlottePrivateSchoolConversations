@@ -1751,7 +1751,7 @@ const PROVIDENCE_DAY: FinancialAidReport = {
         { label: 'Tutoring services · no rate', status: 'unpriced' },
         { label: 'Extended Day registration · $80/yr', status: 'priced' },
         { label: 'Extended Day Activity Days · no rate', status: 'unpriced' },
-        { label: 'Activity (late) bus, new fall 2026 · $450 a season (2026–27)', status: 'priced' },
+        { label: 'Activity (late) bus, new fall 2026 · $450 for the fall or winter season, 2026–27', status: 'priced' },
       ],
       componentsNote:
         'Of these twenty-one costs, eleven have a published price and ten do not. That leaves 48% without a price. We give an all-in estimate only when one-third of the items or fewer are missing a price, so there is none here. Two endowed funds (Section 5) help pay for costs above and beyond tuition. The school also says financial assistance may be available for some of these additional costs.',

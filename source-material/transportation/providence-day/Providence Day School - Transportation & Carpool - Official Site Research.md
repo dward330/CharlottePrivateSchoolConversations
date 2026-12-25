@@ -109,6 +109,8 @@ All from P3 unless marked.
 - "The Freedom Park bus is centrally located for Myers Park and Dilworth families and the Stonecrest bus is centrally located for Blakeney and Ballantyne families. Two Activity Buses will depart from the Dining Hall exit drive at 5:30pm."
 - "Freedom Park arriving around 5:45pm"; "Stonecrest Regal Theater arriving around 6:00pm".
 - "Please bill our Blackbaud account for a one-time payment of $450 per student for the Fall season." (the Winter form's billing line still says Fall)
+- **No spring price is posted.** The form prices Winter, and Fall in that billing line. It says only that it will switch to Spring in February.
+- "We are responsible for the full ridership fee whether or not we choose to use the transportation services for the full season(Fall, Spring, or Winter) or whether or not our child(ren) lose their riding  privileges due to suspension or termination."
 - P2 agrees on time and grades: "the 5:30pm Activity Buses for 6th-12th graders".
 
 ## Signing up
@@ -194,9 +196,14 @@ P1, P2, P3 and P5 were reloaded and every printed time, fare and quoted sentence
 exact string: all present. P4 was re-read on screen. The fares match the Financial Aid & Tuition
 record of 2026-11-22.
 
+### Re-read 2026-12-25 (plan transportpd, implement)
+
+P3 was opened again, view only, after the adversarial review. Its price, stops, times and grades were
+unchanged. The full-season fee line and the missing spring price were added above.
+
 ### Found in our own cards
 
-- Financial Aid & Tuition lists "Activity (late) bus, new fall 2026 · no rate" and asks "What does the Fall 2026 activity bus cost?". P3 now publishes $450 a season. The card's counts (twenty-one costs, ten priced, eleven not, 52%) move with it to eleven priced, ten not, 48%.
+- Financial Aid & Tuition lists "Activity (late) bus, new fall 2026 · no rate" and asks "What does the Fall 2026 activity bus cost?". P3 now publishes $450 for the Winter season, and for Fall in its billing line. The card's counts (twenty-one costs, ten priced, eleven not, 52%) move with it to eleven priced, ten not, 48%.
 - After School calls 7:30–7:50 a.m. "unsupervised drop-off". P4 only encourages arrival in that window. No live page says whether anyone supervises.
 
 ### User decisions 2026-12-25

@@ -34,6 +34,7 @@ const src = (label: string, path: string): Source => ({
 
 const BUS = src('Transportation', '/around-campus/transportation')
 const TUITION = src('Tuition and Financial Assistance', '/admissions/tuition')
+const EXTENDED_DAY = src('Extended Day (TK–5)', '/admissions/after-school-options/extended-day-tk-5')
 const SCHEDULE = src('Daily Schedule (PDF)', '/uploaded/Admissions/Daily_Schedule.pdf')
 const BUS_FORM: Source = {
   label: 'Providence Day — 2026–27 bus registration form',
@@ -93,7 +94,7 @@ export const providenceDay: TransportationProgram = {
 
   routes: {
     headline:
-      'Providence Day offers 8 bus routes in nine areas. Each area has its own pickup spot, with a morning and an afternoon time.',
+      'Providence Day offers 8 bus routes in nine areas. Each area has its own morning pickup spot, and most have an afternoon drop-off time too.',
     areas: [
       {
         name: 'Pickup areas and times',
@@ -140,7 +141,7 @@ export const providenceDay: TransportationProgram = {
           {
             name: 'South Park',
             places: ['South Park Christian Church'],
-            text: 'Pickup 7:20 am, on Park S Dr. Ask about the afternoon: the school gives two answers.',
+            text: 'Pickup 7:20 am, on Park S Dr. The sign-up form sends afternoon riders to Carmel or Foxcroft, but the school also lists an afternoon time here, so ask which is right.',
           },
           {
             name: 'Foxcroft',
@@ -157,7 +158,7 @@ export const providenceDay: TransportationProgram = {
         ],
       },
     ],
-    note: 'The South Park and Foxcroft route is new for 2026–27. The school’s page says it is still checking that enough families want it.',
+    note: 'The South Park and Foxcroft route is new for 2026–27, and the school is still confirming that enough families want it.',
     sources: [BUS, BUS_FORM],
     verify: [
       'The page says eight route options and its table has nine areas. They agree when South Park and Foxcroft count as the one new route.',
@@ -192,7 +193,7 @@ export const providenceDay: TransportationProgram = {
         icon: 'clock',
         title: 'Activity bus',
         value: '$450',
-        text: 'For each sports season in 2026–27. Students already signed up for round trips are not charged this price.',
+        text: 'For the fall or winter season in 2026–27. The spring price is not posted yet. Students already signed up for round trips are not charged this price.',
       },
       {
         icon: 'people',
@@ -203,7 +204,7 @@ export const providenceDay: TransportationProgram = {
     sources: [BUS, ACTIVITY_FORM, TUITION],
     verify: [
       'The activity bus form says $450 “unless you are currently registered as a Round-Trip bus rider” and gives no other price, so the card does not say the bus is free for those riders.',
-      'The activity bus form is in Winter mode. Its billing line still says $450 “for the Fall season”.',
+      'The activity bus form is in Winter mode and prices Winter at $450. Its billing line still says $450 “for the Fall season”, which is where the fall price comes from. The form switches to Spring in February, so re-read the price then.',
     ],
   },
 
@@ -219,12 +220,12 @@ export const providenceDay: TransportationProgram = {
       {
         chip: { when: '5:45 pm' },
         title: 'Freedom Park',
-        text: 'About when the bus arrives. This stop is meant for Myers Park and Dilworth families.',
+        text: 'About when the bus arrives. This stop is central for Myers Park and Dilworth families.',
       },
       {
         chip: { when: '6:00 pm' },
         title: 'Stonecrest',
-        text: 'About when the bus reaches the Regal theater. This stop is meant for Blakeney and Ballantyne families.',
+        text: 'About when the bus reaches the Regal theater. This stop is central for Blakeney and Ballantyne families.',
       },
       {
         chip: { word: 'EACH SEASON' },
@@ -234,7 +235,7 @@ export const providenceDay: TransportationProgram = {
       {
         chip: { word: 'TRYOUTS' },
         title: 'It is fine to wait',
-        text: 'Families can sign up after tryouts. If a student does not make the team, tell the school and there is no charge.',
+        text: 'Families can sign up after tryouts. If a student does not make the team, tell the school and there is no charge. Otherwise you owe the full season’s fee, even if your child stops riding.',
       },
     ],
     sources: [ACTIVITY_FORM, BUS],
@@ -342,7 +343,7 @@ export const providenceDay: TransportationProgram = {
       },
     ],
     note: 'These times come from a school schedule that has no date on it, so check them before the first day.',
-    sources: [SCHEDULE, CALENDAR],
+    sources: [SCHEDULE, CALENDAR, EXTENDED_DAY],
     verify: [
       'The Daily Schedule PDF is live, but no page read on 2026-12-25 links to it.',
       'The bus form cites a Student-Parent Handbook, which is not public. The carpool and parking rules may be in it.',
@@ -352,7 +353,7 @@ export const providenceDay: TransportationProgram = {
   ask: {
     headline: 'Good questions to bring to a tour or an admissions call.',
     questions: [
-      'Does the South Park bus run in the afternoon? The Transportation page gives a 3:40 pm time, but the sign-up form says “Morning Only.”',
+      'Does the South Park bus run in the afternoon? The Transportation page gives a 3:40 pm time, but the sign-up form says “Morning Only” and sends afternoon riders to Carmel or Foxcroft.',
       'Is the new South Park and Foxcroft route running? The Transportation page says you are still checking for enough interest, but the form is taking sign-ups.',
       'Do round-trip riders pay anything for the activity bus? The form says it costs $450 “unless” a student is signed up for round trips.',
       'Can Lower School students ride the activity bus? The Transportation page says buses are for “students of all ages,” but the form says grades 6 to 12.',
