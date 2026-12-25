@@ -7,7 +7,7 @@
 Every level and category of school data this app presents, derived from the code that
 defines it. This is the answer to "what do we hold on a school, and where does it live?"
 
-**13 schools × 16 research areas**, 630 ingested research documents.
+**13 schools × 16 research areas**, 631 ingested research documents.
 
 This file is **generated**. Adding a research area, a card, or a Compare row updates it
 on the next `npm run schema`; `npm run check:schema` fails the build if it has drifted,
@@ -69,7 +69,7 @@ exists yet and **the section does not render at all** for that school.
 | College Support | `college-support` | 12 | 4 | 3 | 13 | 11 | 13 | — | 9 | 13 | 2 | 3 | 13 | — |
 | High School Placement | `high-school-placement` | — | — | — | — | — | — | 3 | — | — | — | — | — | 3 |
 | After School | `after-school` | 5 | 1 | — | 6 | 6 | 6 | 1 | 4 | 5 | 1 | 1 | 7 | 1 |
-| Transportation & Carpool | `transportation` | 1 | — | — | — | 1 | — | — | — | — | — | — | 1 | — |
+| Transportation & Carpool | `transportation` | 2 | — | — | — | 1 | — | — | — | — | — | — | 1 | — |
 | Summer Programs | `summer-programs` | 1 | 1 | 1 | 2 | 1 | 1 | 2 | 1 | — | 1 | 1 | 3 | 2 |
 | Financial Aid & Tuition | `financial-aid-tuition` | 2 | 1 | 1 | 1 | 2 | 2 | 4 | 2 | 2 | 1 | 1 | 3 | 4 |
 | Read Reviews | `read-reviews` | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
@@ -206,7 +206,7 @@ research dossier folds in behind a structured card.
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `redesign-research` | Transportation & Carpool Research (2026) | 3/13 | 1 |
+| `redesign-research` | Transportation & Carpool Research (2026) | 3/13 | 2 |
 
 ### Summer Programs `summer-programs`
 
@@ -2041,7 +2041,7 @@ both `columns` and `null`. A loop route, a split route, day-by-day schedules and
 service fit neither layout and are design changes.
 
 **What the school publishes picks the card's shape**: `groups` for stops in order, `pickups` for
-pickup points with times and no order, `areas` for place names with neither.
+pickup points with times and no order, `places` for place names with neither.
 
 **Pickup points with times but no order are the Day chart, `pickups`** (Providence Day first, plan
 `daychart`): one row per stop on one time scale, earliest pickup first, ties in alphabetical
@@ -2054,14 +2054,25 @@ derived from the times (`src/data/transportationPickups.ts`), never typed. A sil
 afternoon, an area with no time, two drop-offs too close to label, and a morning or afternoon
 window so short beside the other that its zone is under 20% of the line are design changes.
 
-**A school that names places but publishes no stop order and no times uses `areas`** on the same card (Cannon
-first, plan `transportcannon`): rows of place names, drawn as pills with no line and no AM
-or PM chip. A school that gives the order but not the times stays in `groups`, each untimed
-stop `status: 'notStated'`. What is missing from `areas` is a gap row
-(`TransportPlacesGapRow`) with its `question`, which comes first in Ask the School. A place
-is a proper noun and is never translated. With no route rows to count, the card itself must
-print the route count ("14 bus routes") that the tile and `compare` restate, and so must a
-card with a Day chart.
+**A school that names places but publishes no stop order and no times gets the service-area map,
+`places`** (Cannon first, plan `servicemap`): every place once in one alphabetical list (a leading
+"The" does not count), and beside it, on a card wider than 760px, a map of where each lies from
+campus. On a narrower card and on paper the map is not rendered, and the list stands alone. A place
+is a proper noun, exactly as the school writes it. `onRoutes` and `hasStop` say which of the
+school's lists it is on, and a place on both is one row with both. A school that gives the order
+but not the times stays in `groups`, each untimed stop `status: 'notStated'`.
+
+**A position is ours, not the school's, and is looked up, never estimated.** `at` holds the
+latitude, the longitude, what the point is (`town`, `neighborhood` or `address`), its source with
+a link to the record, and the date read; the research folder records how it was found. Towns come from
+the USGS gazetteer and neighborhoods from county GIS or OpenStreetMap. A place no source has, or
+whose name could mean two places, is `unplaced`: in the list, off the map. The sources show under
+their own heading, apart from the school's pages. The scale, the mile rings and the side each
+name sits on are derived (`src/data/transportationMap.ts`), never typed. `alt` says in words what
+pattern the map shows. The `gap` (stop places and times) opens Ask the School.
+
+**With no route rows to count, the card itself must print the route count** ("14 bus routes") that
+the tile and `compare` restate. That holds for the map and the Day chart.
 
 **Group names, route names, chips and cell titles are data**, in the school's own terms, so
 a school may carry more or fewer of each with no component change. **There is no standing
@@ -2072,8 +2083,8 @@ a grid card whose cells would all be gaps.
 **`compare` holds four values, typed and unrendered** (bus service, round-trip fare, late
 bus, registration deadline), waiting for the Compare rows. `npm run check:transportation`
 (in the build) holds them and the stat tiles to the cards, checks that every route's times
-rise in order and every route follows its `columns`, reads every time on a Day chart, and fails
-on a gap with no question.
+rise in order and every route follows its `columns`, reads every time on a Day chart, holds every
+map position to the research record, and fails on a gap with no question.
 
 **No student and no bus driver is named**, no phone number is carried, and no school is
 compared with another. A staff contact appears only in a work role, with the published work
@@ -2083,8 +2094,8 @@ route count (School at a Glance).
 
 #### Data points per school
 
-Read from each school's own file. A route group shows its routes and timed stops; a row of
-places shows how many it names; a Day chart row shows its times; a grid cell shows its figure, ✓ for a fact with no figure,
+Read from each school's own file. A route group shows its routes and timed stops; a service-area
+map shows how many places it lists; a Day chart row shows its times; a grid cell shows its figure, ✓ for a fact with no figure,
 or "not stated"; an entry shows its chip and title; — means the school does not carry that
 data point.
 
@@ -2106,8 +2117,7 @@ data point.
 
 | Data point | Cannon | Charlotte Country Day | Providence Day |
 |---|:-:|:-:|:-:|
-| Areas on the bus routes | 11 places | — | — |
-| Neighborhoods with a stop | 6 places | — | — |
+| Where the buses go | 14 places, 14 on the map | — | — |
 | Stop places and times | not stated | — | — |
 | *Note paragraph* | ✓ | ✓ | ✓ |
 | Morning routes | — | 6 routes, 19 stops | — |
@@ -2232,7 +2242,7 @@ data point.
 
 **Schools with data:** 3/13 — absent: `carmel-christian`, `charlotte-catholic`, `charlotte-christian`, `charlotte-latin`, `charlotte-prep`, `covenant-day`, `davidson-day`, `gaston-day`, `hickory-grove-christian`, `trinity-episcopal`
 
-<details><summary>Types defined in <code>transportation.ts</code> (46)</summary>
+<details><summary>Types defined in <code>transportation.ts</code> (49)</summary>
 
 `TransportIcon` *(union)* — `pin` \| `arrow` \| `people` \| `car` \| `bolt` \| `parking` \| `clock`
 
@@ -2256,13 +2266,19 @@ data point.
 
 `TransportRouteGroup` — `name`, `direction`, `columns`, `rows`
 
-`TransportPlacesRow` — `name`, `places`, `text?`, `status?`, `question?`
+`TransportPoint` — `lat`, `lon`, `is`, `source`, `lookedUp`
 
-`TransportPlacesGapRow` — `name`, `places?`, `text`, `status`, `question`
+`TransportPlacedPlace` — `name`, `onRoutes?`, `hasStop?`, `at`, `note?`, `unplaced?`
 
-`TransportAreaRow` *(one of)* — `TransportPlacesRow` \| `TransportPlacesGapRow`
+`TransportUnplacedPlace` — `name`, `onRoutes?`, `hasStop?`, `at?`, `note?`, `unplaced`
 
-`TransportAreaGroup` — `name`, `rows`
+`TransportPlace` *(one of)* — `TransportPlacedPlace` \| `TransportUnplacedPlace`
+
+`TransportPlacesGap` — `name`, `text`, `status`, `question`
+
+`TransportCampus` — `name`, `at`
+
+`TransportPlaces` — `name`, `campus`, `rows`, `alt`, `more?`, `gap`
 
 `TransportPickupRow` — `area`, `stop`, `detail?`, `pickup?`, `dropoffs?`, `afternoon?`, `note?`
 
@@ -2284,7 +2300,7 @@ data point.
 
 `TransportEntry` — `chip`, `title`, `text`
 
-`TransportRoutesCard` — `headline`, `stops?`, `groups?`, `areas?`, `pickups?`, `note?`, `sources`, `verify?`
+`TransportRoutesCard` — `headline`, `stops?`, `groups?`, `pickups?`, `places?`, `note?`, `sources`, `verify?`
 
 `TransportGridCard` — `headline`, `cells`, `note?`, `sources`, `verify?`
 

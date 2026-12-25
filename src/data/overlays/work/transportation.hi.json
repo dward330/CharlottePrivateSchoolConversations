@@ -2017,31 +2017,31 @@
       "text": "Where the buses go",
       "of": "509ac5c9",
       "at": [
-        "cannon:routes.areas[0].name"
+        "cannon:routes.places.name"
       ],
       "t": "बसें कहाँ जाती हैं"
     },
     {
-      "text": "Areas on the bus routes",
-      "of": "3cafa16f",
+      "text": "one marker, at the center of Concord",
+      "of": "e1bd3027",
       "at": [
-        "cannon:routes.areas[0].rows[0].name"
+        "cannon:routes.places.rows[2].note"
       ],
-      "t": "बस रूट वाले इलाक़े"
+      "t": ""
     },
     {
-      "text": "Neighborhoods with a stop",
-      "of": "da69c4b3",
+      "text": "Map of the places Cannon School’s bus routes reach. Most lie west and northwest of campus, toward Lake Norman. Salisbury is the farthest, to the northeast. Charlotte is to the southwest. The list with this map names every place.",
+      "of": "34f3ae02",
       "at": [
-        "cannon:routes.areas[0].rows[1].name"
+        "cannon:routes.places.alt"
       ],
-      "t": "स्टॉप वाले मोहल्ले"
+      "t": ""
     },
     {
       "text": "The school also mentions stops in numerous other neighborhoods.",
       "of": "71b2f35d",
       "at": [
-        "cannon:routes.areas[0].rows[1].text"
+        "cannon:routes.places.more"
       ],
       "t": "स्कूल कई दूसरे मोहल्लों में भी स्टॉप होने की बात बताता है।"
     },
@@ -2049,7 +2049,7 @@
       "text": "Stop places and times",
       "of": "06acf4e0",
       "at": [
-        "cannon:routes.areas[0].rows[2].name"
+        "cannon:routes.places.gap.name"
       ],
       "t": "स्टॉप की जगहें और समय"
     },
@@ -2057,7 +2057,7 @@
       "text": "Families see the hub stops after they log in to the My Cannon Portal.",
       "of": "bb9ffa57",
       "at": [
-        "cannon:routes.areas[0].rows[2].text"
+        "cannon:routes.places.gap.text"
       ],
       "t": "परिवार My Cannon Portal में लॉग इन करने के बाद hub स्टॉप देखते हैं।"
     },
@@ -2065,7 +2065,7 @@
       "text": "Where are the hub stops, and what time does the bus reach each one?",
       "of": "37e6eec0",
       "at": [
-        "cannon:routes.areas[0].rows[2].question"
+        "cannon:routes.places.gap.question"
       ],
       "t": "hub स्टॉप कहाँ हैं, और बस हर स्टॉप पर कितने बजे पहुँचती है?"
     },

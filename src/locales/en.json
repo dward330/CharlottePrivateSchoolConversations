@@ -1178,6 +1178,9 @@
       "campus": "campus",
       "notStated": "not found on the school's site — not the same as not true",
       "stopTime": "a stop time",
+      "onRoutes": "on the bus routes",
+      "withStop": "neighborhood with a stop",
+      "both": "both",
       "atSchool": "at school: arrival and departure times"
     },
     "yourStop": "Your stop",
@@ -1206,6 +1209,25 @@
         "askSchool": "Pickup {{pickup}}. Afternoon drop-off unclear, ask the school.",
         "pickup": "Pickup {{pickup}}.",
         "dropoff": "Drop-off {{dropoff}}."
+      }
+    },
+    "places": {
+      "tally_one": "{{count}} named place",
+      "tally_other": "{{count}} named places",
+      "stop": "neighborhood stop",
+      "alsoStop": "and a neighborhood stop",
+      "notPlaced": "not placed on the map"
+    },
+    "map": {
+      "caption": "Each marker sits at a town’s center or the middle of a neighborhood, not at a bus stop. Rings show straight-line distance from campus.",
+      "miles": "{{count}} mi",
+      "north": "N",
+      "sources": "Where the map positions come from (ours, not the school’s)",
+      "sourceLine": "{{place}}: {{point}} · {{source}} · looked up {{date}}",
+      "point": {
+        "address": "street address",
+        "town": "town center",
+        "neighborhood": "middle of the neighborhood"
       }
     },
     "asOf": "Research current as of {{date}}."

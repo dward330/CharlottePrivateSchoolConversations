@@ -7,7 +7,7 @@
 // REUSES the Learning Support classes (`ls-*`) and School at a Glance's `sg-fig`
 // and `sg-year`. Its only classes of its own are the `rv-*` routes graphic (plan
 // `routelines`), the `pv-*` Day chart (PickupDayChart.tsx, plan `daychart`) and the
-// `tr-*` place pills (plan `transportcannon`). Never add a parallel class, and never
+// `sa-*` service-area map (ServiceAreaCard.tsx, plan `servicemap`). Never add a parallel class, and never
 // use an `ad-` prefix, which EasyList hides.
 //
 // Six display rules are load-bearing:
@@ -22,8 +22,9 @@
 //    them, so it survives a change of form.
 //  - PICKUP POINTS WITH TIMES AND NO ORDER (`pickups`) are the Day chart. Its rows
 //    never say which stops share a bus, and it prints no time at school.
-//  - PLACES WITH NO PUBLISHED ORDER OR TIME (`areas`) are pills in a plain list: no AM
-//    or PM chip, no line and no grid.
+//  - PLACE NAMES WITH NO ORDER AND NO TIMES (`places`) are the service-area map with one
+//    list beside it, and the list alone on a card 760px wide or less. The map shows no
+//    stop, no route and no ride time.
 //  - `verify` notes are research bookkeeping: dev server only.
 //
 // Every route, cell, entry and question is data, so a school may carry more or
@@ -44,11 +45,11 @@ import {
   VerifyNotes,
 } from './GlancePrimitives.tsx'
 import { PickupDayChart } from './PickupDayChart.tsx'
-import { SourceRow } from './SourceRow.tsx'
+import { ServiceAreaCard } from './ServiceAreaCard.tsx'
+import { SourceRow, type Source } from './SourceRow.tsx'
 import { askQuestions } from '../data/transportationAsk.ts'
 import { LONG_ROUTE, gridMinWidth } from '../data/transportationRoutes.ts'
 import {
-  type TransportAreaRow,
   type TransportAskCard,
   type TransportChip,
   type TransportEntriesCard,
@@ -143,34 +144,6 @@ function Chip({ chip }: { chip: TransportChip }) {
 function CardNote({ note }: { note?: string }) {
   if (!note) return null
   return <p className="text-muted ls-note">{localizeMoneyText(note)}</p>
-}
-
-/** One `areas` row: place names as pills, or a gap with its NOT STATED chip. */
-function AreaRow({ row }: { row: TransportAreaRow }) {
-  return (
-    <div className="ls-row">
-      <div className="ls-row-service">{localizeMoneyText(row.name)}</div>
-      <div className="ls-row-code">{row.status === 'notStated' && <NotStatedChip />}</div>
-      <div className="ls-row-detail">
-        {row.status === 'notStated' ? (
-          localizeMoneyText(row.text)
-        ) : (
-          <>
-            <ul className="tr-stops tr-stops-list">
-              {row.places.map((p) => (
-                <li key={p}>
-                  <bdi className="tr-stop">{p}</bdi>
-                </li>
-              ))}
-            </ul>
-            {row.text && (
-              <div className="text-muted tr-stops-more">{localizeMoneyText(row.text)}</div>
-            )}
-          </>
-        )}
-      </div>
-    </div>
-  )
 }
 
 /* ----------------------------------------------------------------- cards -- */
@@ -363,9 +336,7 @@ function RoutesLegend({ data }: { data: TransportRoutesCard }) {
   const groups = data.groups ?? []
   const directions = (['am', 'pm'] as const).filter((d) => groups.some((g) => g.direction === d))
   const stops = groups.length ? (data.stops ?? []) : []
-  const hasGap =
-    (data.areas ?? []).some((g) => g.rows.some((r) => r.status === 'notStated')) ||
-    groups.some((g) => g.rows.some((r) => r.stops.some((s) => s.status === 'notStated')))
+  const hasGap = groups.some((g) => g.rows.some((r) => r.stops.some((s) => s.status === 'notStated')))
   if (!directions.length && !hasGap) return null
   return (
     <div className="ls-legend">
@@ -392,16 +363,13 @@ function RoutesLegend({ data }: { data: TransportRoutesCard }) {
   )
 }
 
-/** The timed routes: picker, legend, then each group as a stop grid or as route
- *  lines. `children` are the card's place groups, which follow in the same run. */
+/** The timed routes: picker, legend, then each group as a stop grid or as route lines. */
 function TimedRoutes({
   data,
   groups,
-  children,
 }: {
   data: TransportRoutesCard
   groups: TransportRouteGroup[]
-  children: ReactNode
 }) {
   const { t } = useTranslation()
   const ruler = useRef<HTMLDivElement>(null)
@@ -457,44 +425,43 @@ function TimedRoutes({
             </div>
           )
         })}
-        {children}
       </div>
     </div>
   )
 }
 
 /** Bus Routes & Stops, in the shape the school's own pages allow: the routes as a
- *  graphic, the Day chart for pickup points with times and no order, or groups of
- *  place rows for a school that names places only. */
+ *  graphic, the Day chart for pickup points with times and no order, or the
+ *  service-area map for a school that names places only. */
 function RoutesBody({ data }: { data: TransportRoutesCard }) {
-  const groups = data.groups ?? []
-  const areas = (data.areas ?? []).map((g, gi) => (
-    <div key={`area-${gi}`} className="ls-group">
-      <div className="ls-group-head">
-        <span className="ls-group-name">{localizeMoneyText(g.name)}</span>
-      </div>
-      {g.rows.map((r, ri) => (
-        <AreaRow key={ri} row={r} />
-      ))}
-    </div>
-  ))
-  return (
-    <div className="ls-body">
-      {groups.length > 0 ? (
-        <TimedRoutes data={data} groups={groups}>
-          {areas}
-        </TimedRoutes>
-      ) : data.pickups ? (
-        <PickupDayChart pickups={data.pickups} />
-      ) : (
-        <>
-          <RoutesLegend data={data} />
-          <div className="ls-groups">{areas}</div>
-        </>
-      )}
+  const { t } = useTranslation()
+  /** Under every shape. `positions` are the map's own sources, while it shows. */
+  const foot = (positions: Source[] = []) => (
+    <>
       <CardNote note={data.note} />
       <VerifyNotes notes={data.verify} />
-      <SourceRow sources={data.sources} className="ls-src" />
+      <SourceRow
+        sources={data.sources}
+        className="ls-src"
+        group={positions.length ? { heading: t('transportation.map.sources'), sources: positions } : undefined}
+      />
+    </>
+  )
+  if (data.places) {
+    return (
+      <div className="ls-body">
+        <ServiceAreaCard places={data.places}>{foot}</ServiceAreaCard>
+      </div>
+    )
+  }
+  return (
+    <div className="ls-body">
+      {data.groups?.length ? (
+        <TimedRoutes data={data} groups={data.groups} />
+      ) : (
+        data.pickups && <PickupDayChart pickups={data.pickups} />
+      )}
+      {foot()}
     </div>
   )
 }

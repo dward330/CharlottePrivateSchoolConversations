@@ -1772,49 +1772,35 @@
       "t": "Où vont les bus",
       "of": "509ac5c9",
       "at": [
-        "cannon:routes.areas[0].name"
-      ]
-    },
-    {
-      "t": "Secteurs desservis par les bus",
-      "of": "3cafa16f",
-      "at": [
-        "cannon:routes.areas[0].rows[0].name"
-      ]
-    },
-    {
-      "t": "Quartiers avec un arrêt",
-      "of": "da69c4b3",
-      "at": [
-        "cannon:routes.areas[0].rows[1].name"
+        "cannon:routes.places.name"
       ]
     },
     {
       "t": "L’école mentionne aussi des arrêts dans de nombreux autres quartiers.",
       "of": "71b2f35d",
       "at": [
-        "cannon:routes.areas[0].rows[1].text"
+        "cannon:routes.places.more"
       ]
     },
     {
       "t": "Lieux et horaires des arrêts",
       "of": "06acf4e0",
       "at": [
-        "cannon:routes.areas[0].rows[2].name"
+        "cannon:routes.places.gap.name"
       ]
     },
     {
       "t": "Les familles voient les arrêts hub après s’être connectées à My Cannon Portal.",
       "of": "bb9ffa57",
       "at": [
-        "cannon:routes.areas[0].rows[2].text"
+        "cannon:routes.places.gap.text"
       ]
     },
     {
       "t": "Où se trouvent les arrêts hub, et à quelle heure le bus passe-t-il à chacun ?",
       "of": "37e6eec0",
       "at": [
-        "cannon:routes.areas[0].rows[2].question"
+        "cannon:routes.places.gap.question"
       ]
     },
     {

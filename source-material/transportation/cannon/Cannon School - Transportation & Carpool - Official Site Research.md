@@ -180,3 +180,11 @@ Re-opened C1, C3, C4, C5, C6, C7, C10 and C11 with the cache bypassed. Every far
 - **Route count:** print 14, the homepage's figure, in this section as in School at a Glance. Ask the School still quotes "a dozen".
 - **Drop-off page (C7):** print its general car-line rules, with a note that the page was written during the 2025–26 construction. Leave out the temporary bus unloading spot and ask about it.
 - **Middle School 3:15 rule** (2025–26 handbook, a lead above): Ask the School names it, with its year, and asks whether it still holds. After School already prints it.
+
+### User decisions 2026-12-25 (plan `servicemap`)
+
+- **Routes card:** the name pills approved on 2026-12-24 are replaced by the service-area map: each place once in one list, with a map beside it when the card is wider than 760px. A place on both of the school's lists (The Peninsula, Highland Creek, River Run) is one row that keeps both facts, so 11 areas (C1) and 6 neighborhoods (C4) make 14 places.
+- **Positions:** the school gives none. Each was looked up in a public source and is recorded in *Cannon School - Transportation & Carpool - Place Locations.md*.
+- **"Concord East/West":** one marker at Concord's town center, under the school's own wording.
+- **Birkdale and The Point:** the Huntersville and Lake Norman neighborhoods, not the Cabarrus County places with similar names.
+- **Areas follow the Transportation page's list (C1).** Cornelius and University City, which only the FAQ names, are not on the map.

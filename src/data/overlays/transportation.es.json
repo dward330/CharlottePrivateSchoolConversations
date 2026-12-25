@@ -1772,49 +1772,35 @@
       "t": "Adónde van los autobuses",
       "of": "509ac5c9",
       "at": [
-        "cannon:routes.areas[0].name"
-      ]
-    },
-    {
-      "t": "Zonas en las rutas de autobús",
-      "of": "3cafa16f",
-      "at": [
-        "cannon:routes.areas[0].rows[0].name"
-      ]
-    },
-    {
-      "t": "Vecindarios con parada",
-      "of": "da69c4b3",
-      "at": [
-        "cannon:routes.areas[0].rows[1].name"
+        "cannon:routes.places.name"
       ]
     },
     {
       "t": "La escuela también menciona paradas en muchos otros vecindarios.",
       "of": "71b2f35d",
       "at": [
-        "cannon:routes.areas[0].rows[1].text"
+        "cannon:routes.places.more"
       ]
     },
     {
       "t": "Lugares y horas de las paradas",
       "of": "06acf4e0",
       "at": [
-        "cannon:routes.areas[0].rows[2].name"
+        "cannon:routes.places.gap.name"
       ]
     },
     {
       "t": "Las familias ven las paradas hub después de entrar en My Cannon Portal.",
       "of": "bb9ffa57",
       "at": [
-        "cannon:routes.areas[0].rows[2].text"
+        "cannon:routes.places.gap.text"
       ]
     },
     {
       "t": "¿Dónde están las paradas hub y a qué hora llega el autobús a cada una?",
       "of": "37e6eec0",
       "at": [
-        "cannon:routes.areas[0].rows[2].question"
+        "cannon:routes.places.gap.question"
       ]
     },
     {

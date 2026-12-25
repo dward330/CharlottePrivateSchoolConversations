@@ -1073,12 +1073,21 @@ export const PATH_OVERRIDES = new Map([
   ['routes.groups[].rows[].stops[].id', false],
   ['routes.groups[].rows[].question', true],
   ['routes.groups[].name', true],
-  // Places with no published order and no times (plan `transportcannon`, Cannon first): a place is a
-  // proper noun, like a stop; a gap row's question opens Ask the School.
-  ['routes.areas[].name', true],
-  ['routes.areas[].rows[].name', true],
-  ['routes.areas[].rows[].places[]', false],
-  ['routes.areas[].rows[].question', true],
+  // The service-area map (plan `servicemap`, Cannon first): a place is a proper noun, like
+  // a stop, and its position and that position's source never translate. `alt` is the map's
+  // text alternative; the gap's question opens Ask the School.
+  ['routes.places.name', true],
+  ['routes.places.campus.*', false],
+  ['routes.places.rows[].name', false],
+  ['routes.places.rows[].note', true],
+  ['routes.places.rows[].unplaced', false],
+  ['routes.places.rows[].at.*', false],
+  ['routes.places.alt', true],
+  ['routes.places.more', true],
+  ['routes.places.gap.status', false],
+  ['routes.places.gap.name', true],
+  ['routes.places.gap.text', true],
+  ['routes.places.gap.question', true],
   // The Day chart (plan `daychart`, Providence Day first): an area and its stop are
   // proper nouns, `afternoon` is a render code (chrome: transportation.code.*), and
   // each time is prose, like a route's.

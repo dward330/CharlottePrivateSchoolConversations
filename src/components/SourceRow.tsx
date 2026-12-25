@@ -66,6 +66,12 @@ type Props = {
    * deliberately do not, matching what each shipped.
    */
   localizeLabels?: boolean
+  /**
+   * A second list under its own heading, opened by the same button. Transportation's
+   * service-area map uses it for the positions we looked up, so a reader can tell them
+   * from the school's own pages.
+   */
+  group?: { heading: string; sources: Source[] }
   /** Locale keys for the toggle, so the two plural rows keep their own wording. */
   showKey?: string
   hideKey?: string
@@ -105,6 +111,7 @@ export function SourceRow({
   sources,
   className,
   localizeLabels = true,
+  group,
   showKey,
   hideKey,
 }: Props) {
@@ -114,6 +121,23 @@ export function SourceRow({
   // A card with no citations renders nothing at all — not an empty row with a
   // toggle that reveals nothing, which is the zero-items rule in CLAUDE.md.
   if (sources.length === 0) return null
+
+  const citation = (s: Source) =>
+    s.url ? (
+      <a
+        key={s.label}
+        className="srcrow-item"
+        href={s.url}
+        target="_blank"
+        rel="noreferrer noopener"
+      >
+        {s.label} ↗
+      </a>
+    ) : (
+      <span key={s.label} className="srcrow-item text-muted">
+        {localizeLabels ? sourceLabel(t, s.label) : s.label}
+      </span>
+    )
 
   return (
     <div className={`${className} srcrow`}>
@@ -126,24 +150,13 @@ export function SourceRow({
           t={t}
         />
       </div>
-      {!hidden &&
-        sources.map((s) =>
-          s.url ? (
-            <a
-              key={s.label}
-              className="srcrow-item"
-              href={s.url}
-              target="_blank"
-              rel="noreferrer noopener"
-            >
-              {s.label} ↗
-            </a>
-          ) : (
-            <span key={s.label} className="srcrow-item text-muted">
-              {localizeLabels ? sourceLabel(t, s.label) : s.label}
-            </span>
-          ),
-        )}
+      {!hidden && sources.map(citation)}
+      {!hidden && group && (
+        <>
+          <p className="srcrow-heading">{group.heading}</p>
+          {group.sources.map(citation)}
+        </>
+      )}
     </div>
   )
 }

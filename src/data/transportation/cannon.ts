@@ -7,9 +7,15 @@
 // source-material/transportation/cannon/
 //   Cannon School - Transportation & Carpool - Official Site Research.md
 //
-// The first school with `areas`: Cannon's public pages name the towns and some
-// neighborhoods its buses serve, but keep stop places and times behind the My
-// Cannon Portal login.
+// The first school with `places`, the service-area map (plan `servicemap`): Cannon's
+// public pages name the towns and some neighborhoods its buses serve, but keep stop
+// places and times behind the My Cannon Portal login. The school gives no location for
+// any of them, so each position is ours, from a public source. They are recorded, with
+// how each was found, in
+//   Cannon School - Transportation & Carpool - Place Locations.md
+//
+// User decisions, 2026-12-25: "Concord East/West" is one marker at Concord's town
+// center, and Birkdale and The Point are the ones on the Lake Norman side.
 //
 // User decisions, 2026-12-24: print 14 bus routes (the homepage's figure, as
 // School at a Glance does) and quote the Transportation page's "a dozen" in Ask
@@ -33,7 +39,7 @@
 // use.
 
 import type { Source } from '../../components/SourceRow.tsx'
-import type { TransportationProgram } from '../transportation.ts'
+import type { TransportPoint, TransportationProgram } from '../transportation.ts'
 
 const BASE = 'https://www.cannonschool.org'
 const src = (label: string, path: string): Source => ({
@@ -53,6 +59,35 @@ const CAR_LINE = src(
   '/academics/back-to-school-center/morning-drop-off-afternoon-dismissal',
 )
 const WEATHER = src('Dismissal During Severe Weather', '/weather')
+
+/* Where each place is: not the school's facts, so never in a card's own `sources`. */
+const usgs = (id: number): Source => ({
+  label: 'U.S. Geological Survey',
+  url: `https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/${id}`,
+})
+const meck = (name: string): Source => ({
+  label: 'Mecklenburg County GIS',
+  url: `https://meckgis.mecklenburgcountync.gov/server/rest/services/Subdivisions/MapServer/0/query?where=name%3D%27${encodeURIComponent(name)}%27&outFields=name%2Cunit_cnt&returnGeometry=false&f=html`,
+})
+const IREDELL: Source = {
+  label: 'Iredell County GIS',
+  url: 'https://maps.iredellcountync.gov/server/rest/services/Planning/Development_Activity_Countywide/MapServer/1/query?where=SD_Name%20LIKE%20%27THE%20POINT%25%27&outFields=SD_Name&returnDistinctValues=true&returnGeometry=false&f=html',
+}
+const CABARRUS: Source = {
+  label: 'Cabarrus County GIS',
+  url: 'https://location.cabarruscounty.us/arcgisservices/rest/services/opendata/MapServer/42/query?where=BusinessName%3D%27CANNON%20SCHOOL%27&outFields=con_cat_full%2CBusinessName&returnGeometry=false&f=html',
+}
+const OSM: Source = {
+  label: '© OpenStreetMap contributors',
+  url: 'https://www.openstreetmap.org/way/845811225',
+}
+const point = (lat: number, lon: number, is: TransportPoint['is'], source: Source): TransportPoint => ({
+  lat,
+  lon,
+  is,
+  source,
+  lookedUp: '2026-12-25',
+})
 
 export const cannon: TransportationProgram = {
   colors: { brand: '#87212e', gold: '#e39e25' },
@@ -99,52 +134,40 @@ export const cannon: TransportationProgram = {
   routes: {
     headline:
       'Cannon runs 14 bus routes with nearly 40 group stops, called hubs. The public pages name the areas and some neighborhoods, but not the stop times.',
-    areas: [
-      {
-        name: 'Where the buses go',
-        rows: [
-          {
-            name: 'Areas on the bus routes',
-            places: [
-              'Mooresville',
-              'Huntersville',
-              'Salisbury',
-              'Charlotte',
-              'Concord East/West',
-              'Davidson',
-              'The Peninsula',
-              'Highland Creek',
-              'River Run',
-              'Harrisburg',
-              'Birkdale',
-            ],
-          },
-          {
-            name: 'Neighborhoods with a stop',
-            places: [
-              'The Point',
-              'The Peninsula',
-              'River Run',
-              'Skybrook',
-              'Highland Creek',
-              'North Stone',
-            ],
-            text: 'The school also mentions stops in numerous other neighborhoods.',
-          },
-          {
-            name: 'Stop places and times',
-            status: 'notStated',
-            text: 'Families see the hub stops after they log in to the My Cannon Portal.',
-            question: 'Where are the hub stops, and what time does the bus reach each one?',
-          },
-        ],
+    places: {
+      name: 'Where the buses go',
+      campus: { name: 'Cannon School', at: point(35.40462, -80.67201, 'address', CABARRUS) },
+      rows: [
+        { name: 'Birkdale', onRoutes: true, at: point(35.43604, -80.88613, 'neighborhood', meck('BIRKDALE')) },
+        { name: 'Charlotte', onRoutes: true, at: point(35.22709, -80.84313, 'town', usgs(1019610)) },
+        { name: 'Concord East/West', onRoutes: true, at: point(35.40875, -80.57951, 'town', usgs(983424)), note: 'one marker, at the center of Concord' },
+        { name: 'Davidson', onRoutes: true, at: point(35.4993, -80.84868, 'town', usgs(1019914)) },
+        { name: 'Harrisburg', onRoutes: true, at: point(35.32375, -80.6559, 'town', usgs(1020631)) },
+        { name: 'Highland Creek', onRoutes: true, hasStop: true, at: point(35.38551, -80.75749, 'neighborhood', OSM) },
+        { name: 'Huntersville', onRoutes: true, at: point(35.41069, -80.84285, 'town', usgs(987260)) },
+        { name: 'Mooresville', onRoutes: true, at: point(35.58486, -80.81007, 'town', usgs(990209)) },
+        { name: 'North Stone', hasStop: true, at: point(35.43081, -80.824, 'neighborhood', meck('NORTHSTONE')) },
+        { name: 'The Peninsula', onRoutes: true, hasStop: true, at: point(35.46956, -80.92015, 'neighborhood', meck('THE PENINSULA')) },
+        { name: 'The Point', hasStop: true, at: point(35.53225, -80.92359, 'neighborhood', IREDELL) },
+        { name: 'River Run', onRoutes: true, hasStop: true, at: point(35.4664, -80.79618, 'neighborhood', meck('RIVER RUN')) },
+        { name: 'Salisbury', onRoutes: true, at: point(35.67097, -80.47423, 'town', usgs(994186)) },
+        { name: 'Skybrook', hasStop: true, at: point(35.40746, -80.76784, 'neighborhood', meck('SKYBROOK')) },
+      ],
+      alt: 'Map of the places Cannon School’s bus routes reach. Most lie west and northwest of campus, toward Lake Norman. Salisbury is the farthest, to the northeast. Charlotte is to the southwest. The list with this map names every place.',
+      more: 'The school also mentions stops in numerous other neighborhoods.',
+      gap: {
+        name: 'Stop places and times',
+        status: 'notStated',
+        text: 'Families see the hub stops after they log in to the My Cannon Portal.',
+        question: 'Where are the hub stops, and what time does the bus reach each one?',
       },
-    ],
+    },
     note: 'A hub is a group stop. The school says hubs cut ride times and improve on-time arrivals.',
     sources: [BUS, HOME, FAQ],
     verify: [
       'The homepage says 14 bus routes; the Transportation page says “a dozen”. 14 is printed (user, 2026-12-24) and Ask the School quotes both.',
       'The map image on the Transportation page has eleven labels and includes Cornelius, which the page’s own list lacks. The FAQ names Cornelius as a pick-up area too.',
+      'The FAQ also names University City as a pick-up area. The card follows the Transportation page’s list for areas, so neither is on the map.',
     ],
   },
 

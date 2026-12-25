@@ -1772,49 +1772,35 @@
       "t": "बसें कहाँ जाती हैं",
       "of": "509ac5c9",
       "at": [
-        "cannon:routes.areas[0].name"
-      ]
-    },
-    {
-      "t": "बस रूट वाले इलाक़े",
-      "of": "3cafa16f",
-      "at": [
-        "cannon:routes.areas[0].rows[0].name"
-      ]
-    },
-    {
-      "t": "स्टॉप वाले मोहल्ले",
-      "of": "da69c4b3",
-      "at": [
-        "cannon:routes.areas[0].rows[1].name"
+        "cannon:routes.places.name"
       ]
     },
     {
       "t": "स्कूल कई दूसरे मोहल्लों में भी स्टॉप होने की बात बताता है।",
       "of": "71b2f35d",
       "at": [
-        "cannon:routes.areas[0].rows[1].text"
+        "cannon:routes.places.more"
       ]
     },
     {
       "t": "स्टॉप की जगहें और समय",
       "of": "06acf4e0",
       "at": [
-        "cannon:routes.areas[0].rows[2].name"
+        "cannon:routes.places.gap.name"
       ]
     },
     {
       "t": "परिवार My Cannon Portal में लॉग इन करने के बाद hub स्टॉप देखते हैं।",
       "of": "bb9ffa57",
       "at": [
-        "cannon:routes.areas[0].rows[2].text"
+        "cannon:routes.places.gap.text"
       ]
     },
     {
       "t": "hub स्टॉप कहाँ हैं, और बस हर स्टॉप पर कितने बजे पहुँचती है?",
       "of": "37e6eec0",
       "at": [
-        "cannon:routes.areas[0].rows[2].question"
+        "cannon:routes.places.gap.question"
       ]
     },
     {
