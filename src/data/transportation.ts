@@ -136,7 +136,7 @@ export type TransportRouteGroup = {
 }
 
 /**
- * A row of place names with no published order: towns on the routes, neighborhoods with a
+ * A row of place names with no published order and no times: towns on the routes, neighborhoods with a
  * stop. A place is a proper noun, never translated. The order is the school's own
  * and says nothing about the bus's order, so no line is drawn.
  */

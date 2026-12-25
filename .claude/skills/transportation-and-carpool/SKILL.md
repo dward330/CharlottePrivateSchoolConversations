@@ -140,8 +140,12 @@ that splits, different schedules on different days, door-to-door service with no
 For the Day chart: anything it cannot show without implying something the school does not state. That
 includes a school that gives a time for only a few of its areas, an area with no time at all, a
 morning or an afternoon the school is silent about (for an afternoon: neither a time, nor "morning
-only", nor two answers), a published time at school, and two drop-off times too close to label (less
-than 10 minutes apart, or further on a long time scale: the check says so).
+only", nor two answers), a published time at school, two drop-off times too close to label (less
+than 10 minutes apart, or further on a long time scale: the check says so), and **one window much
+shorter than the other**. Both windows share one scale, so a school with pickups from 7:00 to 7:05
+and drop-offs from 3:30 to 4:15 leaves the morning too narrow for its name. The check fails a zone
+under 20% of the line. **Look for this before the go / no-go:** it happens when the shorter window
+plus 10 minutes is less than about a quarter of the two windows together plus 20 minutes.
 
 ## Hard constraints
 

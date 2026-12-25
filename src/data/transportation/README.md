@@ -108,7 +108,8 @@ proposal page in the design project, and it waits for the user. The icons are `p
 - **The Day chart's scale is derived** ([`../transportationPickups.ts`](../transportationPickups.ts)),
   never typed: zones a little wider than the school's own times, a minute the same width in both, and
   a fixed band for the time at school. A school with only morning, or only afternoon, times gets one
-  zone.
+  zone. A window so much shorter than the other that its zone falls under 20% of the line has no room
+  for its name: the check fails it, and it is a design change.
 - **Place names with no published order and no times go in `routes.areas`,** for a school that says where its buses
   go but not which stop follows which (Cannon keeps its stops and times behind a login). A school
   that gives the order but leaves out some or all times uses `groups`, with `status: 'notStated'`

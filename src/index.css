@@ -8408,7 +8408,7 @@ a.cs-college-name:focus-visible {
 }
 /* Bangla, Telugu, Farsi, Hindi and Arabic stack marks above and below the letters. */
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) :is(.pv-win-label, .pv-band-label){letter-spacing:0;line-height:1.6;padding-top:0}
-/* Places with no published order (plan `transportcannon`): each is an outlined pill
+/* Places with no published order and no times (plan `transportcannon`): each is an outlined pill
    (a school that names where its buses go but not which stop follows which). */
 .tr-stops { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .tr-stop { display: inline-block; white-space: nowrap; padding: 2px 11px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--text) 30%, var(--bg)); color: var(--text); line-height: 1.5; }

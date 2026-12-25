@@ -166,6 +166,9 @@ function PickupRow({ row, scale }: { row: TransportPickupRow; scale: DayScale })
   const { t } = useTranslation()
   const { pickup } = row
   const dropoff = row.dropoffs?.reduce((a, b) => t('transportation.pickups.or', { a, b }))
+  // A translated time can end in "p.m.", which would double the sentence's own period. In
+  // Farsi and Arabic the time already carries a direction mark after that period.
+  const once = (s: string) => s.replace(/\.(\u200e?)\./g, '.$1')
   const kind = row.afternoon ?? (pickup && dropoff ? 'both' : pickup ? 'pickup' : 'dropoff')
   return (
     <li className="pv-drow">
@@ -181,7 +184,7 @@ function PickupRow({ row, scale }: { row: TransportPickupRow; scale: DayScale })
           <span className="text-muted pv-where-sm">{localizeMoneyText(row.detail)}</span>
         )}
         <span className="rv-sr">
-          {localizeMoneyText(t(`transportation.pickups.sr.${kind}`, { pickup, dropoff }))}
+          {localizeMoneyText(once(t(`transportation.pickups.sr.${kind}`, { pickup, dropoff })))}
         </span>
       </div>
       <DayTrack row={row} scale={scale} />

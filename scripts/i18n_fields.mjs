@@ -1073,7 +1073,7 @@ export const PATH_OVERRIDES = new Map([
   ['routes.groups[].rows[].stops[].id', false],
   ['routes.groups[].rows[].question', true],
   ['routes.groups[].name', true],
-  // Places with no published order (plan `transportcannon`, Cannon first): a place is a
+  // Places with no published order and no times (plan `transportcannon`, Cannon first): a place is a
   // proper noun, like a stop; a gap row's question opens Ask the School.
   ['routes.areas[].name', true],
   ['routes.areas[].rows[].name', true],

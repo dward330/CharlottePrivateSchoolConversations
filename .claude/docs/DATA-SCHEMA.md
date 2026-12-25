@@ -2051,7 +2051,8 @@ like a route's `time`. With no plain afternoon time a row carries `afternoon`: `
 both), and a `note` that explains it. **The time at school is always NOT STATED**, with one
 question in `schoolTimes`: no arrival, departure or ride length is ever shown. The scale is
 derived from the times (`src/data/transportationPickups.ts`), never typed. A silent morning or
-afternoon, an area with no time and two drop-offs too close to label are design changes.
+afternoon, an area with no time, two drop-offs too close to label, and a morning or afternoon
+window so short beside the other that its zone is under 20% of the line are design changes.
 
 **A school that names places but publishes no stop order and no times uses `areas`** on the same card (Cannon
 first, plan `transportcannon`): rows of place names, drawn as pills with no line and no AM

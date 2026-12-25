@@ -15,7 +15,7 @@
  *   2. COMPARE — every fare amount, late-bus time and deadline date in `compare`
  *      appears char-for-char on a card, each fare's school year too, and
  *      `busService.routes` equals the number of route rows. A school that
- *      publishes places but no order (`areas`, plan `transportcannon`) has no rows
+ *      publishes places but no order and no times (`areas`, plan `transportcannon`) has no rows
  *      to count, so its routes card must print the count: "14 bus routes";
  *   3. TIMES — a route's stop times parse (`7:20 am`) and rise in order, and
  *      every time agrees with its group's direction (`am` / `pm`). A stop with
@@ -294,7 +294,8 @@ for (const slug of slugs) {
       if (!hasPm && r.afternoon) bad(`${who} has afternoon: '${r.afternoon}', but the school publishes no drop-off time, so there is no afternoon zone to print it in`)
       if (r.afternoon && !r.note?.trim()) bad(`${who} has afternoon: '${r.afternoon}' with no note to explain it`)
       if (r.afternoon === 'askSchool') {
-        if (!(p.ask?.questions ?? []).some((q) => q.includes(r.area))) bad(`${who} says ASK THE SCHOOL, but no question in ask.questions names ${r.area}`)
+        if (!(p.ask?.questions ?? []).some((q) => q.includes(r.area) && /afternoon/i.test(q)))
+          bad(`${who} says ASK THE SCHOOL, but no question in ask.questions names ${r.area} and asks about the afternoon`)
         if (/\d:\d\d/.test(r.note ?? '')) bad(`${who}: the note prints a time the school's own pages disagree about`)
       }
       const order = [minutesOf((hasAm ? r.pickup : r.dropoffs?.[0]) ?? '', hasAm ? 'am' : 'pm'), r.area, r.stop]
