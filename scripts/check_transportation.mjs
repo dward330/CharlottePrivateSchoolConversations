@@ -45,8 +45,9 @@
  *      and no area and stop pair repeats. Two drop-offs on a row run in order, with
  *      room for both labels. No row is silent about a half of the day the school
  *      publishes: it has a time, or an `afternoon` status with a note. An `askSchool`
- *      area is named in Ask the School, and its note prints neither time. Both zones
- *      give a minute the same width, and each has room for its name.
+ *      area is named in an Ask the School question about the afternoon, and its note
+ *      prints neither time. Both zones give a minute the same width, and each has room
+ *      for its name.
  *
  * Run: npm run check:transportation  (chained into `npm run build`).
  * TRANSPORT_DIR=<dir> points it at a copy of the data files and

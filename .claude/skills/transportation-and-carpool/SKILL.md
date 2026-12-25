@@ -144,8 +144,11 @@ only", nor two answers), a published time at school, two drop-off times too clos
 than 10 minutes apart, or further on a long time scale: the check says so), and **one window much
 shorter than the other**. Both windows share one scale, so a school with pickups from 7:00 to 7:05
 and drop-offs from 3:30 to 4:15 leaves the morning too narrow for its name. The check fails a zone
-under 20% of the line. **Look for this before the go / no-go:** it happens when the shorter window
-plus 10 minutes is less than about a quarter of the two windows together plus 20 minutes.
+under 20% of the line. **Look for this before the go / no-go:** it can happen when the shorter window
+plus 10 minutes is less than about a quarter of the two windows together plus 20 minutes. That test
+also flags some long windows that fit, so confirm before proposing anything: pass the rows to
+`dayScale()` (`src/data/transportationPickups.ts`, which plain Node can import) and read each zone's
+`width`.
 
 ## Hard constraints
 
