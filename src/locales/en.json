@@ -1172,10 +1172,21 @@
     "legend": {
       "am": "morning route, to campus",
       "pm": "afternoon route, from campus",
+      "neighborhood": "neighborhood stop",
+      "campus": "campus",
       "notStated": "not found on the school's site — not the same as not true"
     },
+    "yourStop": "Your stop",
     "routes_one": "{{count}} route",
     "routes_other": "{{count}} routes",
+    "stopTally_one": "{{count}} of {{total}} routes stops at {{stop}}",
+    "stopTally_other": "{{count}} of {{total}} routes stop at {{stop}}",
+    "gridHint": "Find your stop’s column and read down it to see every bus that serves it. A line crossing an empty cell only joins that route’s stops. The bus does not stop there.",
+    "grid": {
+      "route": "Route",
+      "noStop": "no stop here",
+      "notOnRoute": "not on this route"
+    },
     "asOf": "Research current as of {{date}}."
   },
   "travel": {

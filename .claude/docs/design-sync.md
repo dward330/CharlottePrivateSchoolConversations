@@ -384,18 +384,24 @@ Captured from **Charlotte Country Day** (plan `transportccd`), **unfolded** (`--
 all twelve routes, twelve carpool cells and twelve questions show. The page was the approved
 mock (artifact version `1798084136-3e05`) until 2026-12-24, when the built area replaced it.
 **Cannon** has its own page, `Transportation & Carpool Section - Cannon` (plan
-`transportcannon`), for the places-without-times form of the first card. It replaced the
+`transportcannon`), for the form of the first card that lists places in no order. It replaced the
 approved proposal page.
+
+**The routes card picks its layout in script from its own width** (plan `routelines`), so the
+capture needs `--fit`: it holds the stop grid, the lines across and the lines down in one page and
+shows one at a time by container width. The picker is static there. *Transportation & Carpool
+Section - Route States* (plan `routelines`) is drawn by hand, not captured: it shows states no
+school has yet, and `/__dev/bus-routes/` on the dev server is its built counterpart.
 
 | Card (link name) | Kind | Held by | Captured from | Deep link |
 |---|---|--:|---|---|
-| `bus-routes-and-stops` | route groups, AM / PM legend | 2 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/bus-routes-and-stops |
+| `bus-routes-and-stops` | stop grid or route lines by the card's width, with a "Your stop" picker | 1 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/bus-routes-and-stops |
 | `what-the-bus-costs` | grid, a NOT STATED cell | 2 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/what-the-bus-costs |
 | `shuttle-and-late-bus` | entries, time and word chips | 2 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/shuttle-and-late-bus |
 | `signing-up` | entries, date and word chips | 2 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/signing-up |
 | `carpool-parking-and-driving` | grid, cells with and without a figure | 2 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/carpool-parking-and-driving |
 | `ask-the-school` | questions, gap questions first | 2 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/ask-the-school |
-| `bus-routes-and-stops` | place groups, no times, a NOT STATED row | 1 | Cannon | https://charlotteschoolinsights.com/school/cannon/#transportation-and-carpool/bus-routes-and-stops |
+| `bus-routes-and-stops` | place groups, no published order, a NOT STATED row | 1 | Cannon | https://charlotteschoolinsights.com/school/cannon/#transportation-and-carpool/bus-routes-and-stops |
 
 ### Summer Programs
 
@@ -661,10 +667,10 @@ npm run design:capture -- '--page' '/school/charlotte-country-day/' '--area' 'sc
 # School at a Glance Section - Charlotte Latin (plan addschoolglancelatin; the linked grid-cell title)
 npm run design:capture -- '--page' '/school/charlotte-latin/' '--area' 'school-at-a-glance' '--name' 'School at a Glance Section - Charlotte Latin' '--refs' 'Charlotte Latin' '--sha' '06b92d16' '--cap' '200000' '--out' <out>
 
-# Transportation & Carpool Section (plan transportccd; unfolded, so every route, cell and question shows)
-npm run design:capture -- '--headless' '--page' '/school/charlotte-country-day/' '--area' 'transportation' '--name' 'Transportation & Carpool Section' '--refs' 'Charlotte Country Day' '--sha' 'afba6aab' '--cap' '200000' '--out' <out>
+# Transportation & Carpool Section (plans transportccd, routelines; unfolded; --fit keeps all three routes layouts)
+npm run design:capture -- '--headless' '--page' '/school/charlotte-country-day/' '--area' 'transportation' '--name' 'Transportation & Carpool Section' '--refs' 'Charlotte Country Day' '--sha' '4104f716' '--cap' '200000' '--fit' '.rv-card' '--fit-views' '1280,800,390' '--fit-breaks' '760,571' '--out' <out>
 
-# Transportation & Carpool Section - Cannon (plan transportcannon; places without times, unfolded)
+# Transportation & Carpool Section - Cannon (plan transportcannon; places with no published order, unfolded)
 npm run design:capture -- '--headless' '--page' '/school/cannon/' '--area' 'transportation' '--name' 'Transportation & Carpool Section - Cannon' '--refs' 'Cannon School (places without times)' '--sha' '97aed272' '--cap' '200000' '--out' <out>
 
 # Read Reviews Section (plan readreviews; the map iframe is captured as a labelled box)
@@ -841,6 +847,7 @@ The same table is in the design project as `As Built - Index.md`.
 | Canvas | empty, untouched |
 | Transportation & Carpool Section, Home | designed 2026-12-23 and approved, then replaced 2026-12-24 by a capture of Country Day's built English section at `32d952f3` (plan `transportccd`; 30,069 bytes, unfolded; its `compat.json` page entry already existed); Home shows 16 areas, 615 source documents and Charlotte Country Day at 14 research areas (19,764 bytes); both verified byte for byte (artifact version `1798112266-4008`). `app-css/` unchanged (all four chunk hashes match); `As Built - Index.md` gained a row and a refresh note |
 | Transportation & Carpool Section, Transportation & Carpool Section - Cannon, Home | re-captured 2026-12-24 at `afba6aab` (plan `transportcannon`, English phase): the outlined stop pills drawn on Country Day's page the same day are now the built ones (32,966 bytes); Cannon's page is new (26,234 bytes, unfolded; re-captured at `97aed272` after the review, with 15 questions, 26,439 bytes) and replaced the approved `… - Proposal - Cannon` page, which was removed, with its `compat.json` entry renamed; Home shows Cannon at 14 research areas and 616 source documents (19,764 bytes); all verified byte for byte (artifact versions `1798119923-8099` and `1798121086-a4c8`). `app-css/app-4.css` re-written (40,027 → 40,547 bytes) for the `tr-*` rules; chunks 1–3 unchanged; `As Built - Index.md` gained a row and a refresh note |
+| Transportation & Carpool Section, Transportation & Carpool Section - Route States, `app-css/app-4.css` | the stop grid and route lines were designed on the section page and approved 2026-12-25 (plan `routelines`), then replaced the same day by a capture of the built English section at `4104f716` with `--fit` (58,068 bytes, all three layouts, unfolded). Compared with the proposal at 1280, 800 and 390px light and 1280px dark: the same 269 or 243 visible texts, none moved; the picker is static, and five lines on other cards carry the wording `main` already had. Route States is new and drawn by hand (26,028 bytes; `compat.json` gained its entry). `app-4.css` was rewritten (44,734 bytes, with the Phase 2 stop-name font rule), chunks 1–3 identical; all verified byte for byte. `As Built - Index.md` gained a row and a refresh note |
 | Read Reviews Section | captured, replaced 2026-11-25 (plan `readreviews`; the planning mock is gone) |
 | Faith & Spiritual Life Section | captured, replaced 2026-11-26 (plan `faithlife`, English phase; the planning mock is gone); re-captured from Hickory Grove 2026-11-26 (plan `hgfaithlife`) |
 | Faith & Spiritual Life Section - Covenant Day | new 2026-11-27 (plan `cdfaithlife`): designed first with the reworded belief-list heading, then re-captured from the built app at `aad0553a` and verified byte for byte; designed again for the staff email arrow, re-captured at `866dc3c4` |

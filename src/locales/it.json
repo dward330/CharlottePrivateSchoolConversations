@@ -1172,11 +1172,23 @@
     "legend": {
       "am": "linea del mattino, verso il campus",
       "pm": "linea del pomeriggio, dal campus",
+      "neighborhood": "fermata di quartiere",
+      "campus": "campus",
       "notStated": "non presente sul sito della scuola, il che non significa che non sia vero"
     },
+    "yourStop": "La tua fermata",
     "routes_one": "{{count}} linea",
     "routes_many": "{{count}} di linee",
     "routes_other": "{{count}} linee",
+    "stopTally_one": "{{count}} linea su {{total}} ferma a {{stop}}",
+    "stopTally_many": "{{count}} di linee su {{total}} fermano a {{stop}}",
+    "stopTally_other": "{{count}} linee su {{total}} fermano a {{stop}}",
+    "gridHint": "Trova la colonna della tua fermata e leggila dall’alto in basso per vedere tutti gli autobus che la servono. Un tratto che attraversa una casella vuota unisce soltanto le fermate di quella linea. L’autobus non si ferma lì.",
+    "grid": {
+      "route": "Linea",
+      "noStop": "nessuna fermata qui",
+      "notOnRoute": "non su questa linea"
+    },
     "asOf": "Ricerca aggiornata al {{date}}."
   },
   "travel": {

@@ -115,58 +115,79 @@ export const charlotteCountryDay: TransportationProgram = {
   routes: {
     headline:
       'All 12 routes, six in the morning and six in the afternoon, with the time at every stop. Buses serve Myers Park, Charlotte Country Club and Sugar Creek, and stop at both campuses.',
+    // Each place once, in the picker's order: neighborhood stops, then the campuses.
+    stops: [
+      { id: 'sugar-creek', name: 'Sugar Creek' },
+      { id: 'charlotte-country-club', name: 'Charlotte Country Club' },
+      { id: 'little-church', name: 'Little Church' },
+      { id: 'covenant-presbyterian', name: 'Covenant Presbyterian' },
+      { id: 'westminster', name: 'Westminster' },
+      { id: 'cornwell-center', name: 'Cornwell Center', alsoWritten: ['Cornwell'] },
+      { id: 'cannon-campus', name: 'Cannon Campus', campus: true },
+      { id: 'bissell-campus', name: 'Bissell Campus', campus: true },
+    ],
     groups: [
       {
         name: 'Morning routes',
         direction: 'am',
+        columns: [
+          'sugar-creek',
+          'charlotte-country-club',
+          'little-church',
+          'covenant-presbyterian',
+          'westminster',
+          'cornwell-center',
+          'cannon-campus',
+          'bissell-campus',
+        ],
         rows: [
           {
             name: 'Route #1',
             stops: [
-              { stop: 'Westminster', time: '7:20 am' },
-              { stop: 'Bissell Campus', time: '7:50 am' },
+              { id: 'westminster', stop: 'Westminster', time: '7:20 am' },
+              { id: 'bissell-campus', stop: 'Bissell Campus', time: '7:50 am' },
             ],
           },
           {
             name: 'Route #2',
             stops: [
-              { stop: 'Covenant Presbyterian', time: '7:05 am' },
-              { stop: 'Cornwell Center', time: '7:20 am' },
-              { stop: 'Cannon Campus', time: '7:35 am' },
-              { stop: 'Bissell Campus', time: '7:50 am' },
+              { id: 'covenant-presbyterian', stop: 'Covenant Presbyterian', time: '7:05 am' },
+              { id: 'cornwell-center', stop: 'Cornwell Center', time: '7:20 am' },
+              { id: 'cannon-campus', stop: 'Cannon Campus', time: '7:35 am' },
+              { id: 'bissell-campus', stop: 'Bissell Campus', time: '7:50 am' },
             ],
           },
           {
             name: 'Route #3',
             stops: [
-              { stop: 'Covenant Presbyterian', time: '7:10 am' },
-              { stop: 'Cornwell Center', time: '7:25 am' },
-              { stop: 'Bissell Campus', time: '7:45 am' },
+              { id: 'covenant-presbyterian', stop: 'Covenant Presbyterian', time: '7:10 am' },
+              { id: 'cornwell-center', stop: 'Cornwell Center', time: '7:25 am' },
+              { id: 'bissell-campus', stop: 'Bissell Campus', time: '7:45 am' },
             ],
           },
           {
             name: 'Route #4',
             stops: [
-              { stop: 'Westminster', time: '7:25 am' },
-              { stop: 'Cannon Campus', time: '7:45 am' },
+              { id: 'westminster', stop: 'Westminster', time: '7:25 am' },
+              { id: 'cannon-campus', stop: 'Cannon Campus', time: '7:45 am' },
             ],
           },
           {
             name: 'Route #5',
             stops: [
-              { stop: 'Sugar Creek', time: '6:45 am' },
-              { stop: 'Charlotte Country Club', time: '7:00 am' },
-              { stop: 'Little Church', time: '7:20 am' },
-              { stop: 'Cannon Campus', time: '7:35 am' },
-              { stop: 'Bissell Campus', time: '7:50 am' },
+              { id: 'sugar-creek', stop: 'Sugar Creek', time: '6:45 am' },
+              { id: 'charlotte-country-club', stop: 'Charlotte Country Club', time: '7:00 am' },
+              { id: 'little-church', stop: 'Little Church', time: '7:20 am' },
+              { id: 'cannon-campus', stop: 'Cannon Campus', time: '7:35 am' },
+              { id: 'bissell-campus', stop: 'Bissell Campus', time: '7:50 am' },
             ],
           },
           {
             name: 'Route #6',
             stops: [
-              { stop: 'Cornwell', time: '7:15 am' },
-              { stop: 'Cannon Campus', time: '7:30 am' },
-              { stop: 'Bissell Campus', time: '7:45 am' },
+              { id: 'cornwell-center', stop: 'Cornwell', time: '7:15 am' },
+              { id: 'cannon-campus', stop: 'Cannon Campus', time: '7:30 am' },
+              { id: 'bissell-campus', stop: 'Bissell Campus', time: '7:45 am' },
             ],
           },
         ],
@@ -174,57 +195,67 @@ export const charlotteCountryDay: TransportationProgram = {
       {
         name: 'Afternoon routes',
         direction: 'pm',
+        // No afternoon route serves Little Church, so it has no column.
+        columns: [
+          'bissell-campus',
+          'cannon-campus',
+          'cornwell-center',
+          'westminster',
+          'covenant-presbyterian',
+          'charlotte-country-club',
+          'sugar-creek',
+        ],
         rows: [
           {
             name: 'Route #7',
             stops: [
-              { stop: 'Cannon Campus', time: '3:00 pm' },
-              { stop: 'Cornwell Center', time: '3:15 pm' },
-              { stop: 'Westminster', time: '3:25 pm' },
-              { stop: 'Covenant Presbyterian', time: '3:40 pm' },
+              { id: 'cannon-campus', stop: 'Cannon Campus', time: '3:00 pm' },
+              { id: 'cornwell-center', stop: 'Cornwell Center', time: '3:15 pm' },
+              { id: 'westminster', stop: 'Westminster', time: '3:25 pm' },
+              { id: 'covenant-presbyterian', stop: 'Covenant Presbyterian', time: '3:40 pm' },
             ],
           },
           {
             name: 'Route #8',
             stops: [
-              { stop: 'Bissell Campus', time: '3:20 pm' },
-              { stop: 'Cannon Campus', time: '3:30 pm' },
-              { stop: 'Cornwell Center', time: '3:45 pm' },
-              { stop: 'Covenant Presbyterian', time: '3:55 pm' },
+              { id: 'bissell-campus', stop: 'Bissell Campus', time: '3:20 pm' },
+              { id: 'cannon-campus', stop: 'Cannon Campus', time: '3:30 pm' },
+              { id: 'cornwell-center', stop: 'Cornwell Center', time: '3:45 pm' },
+              { id: 'covenant-presbyterian', stop: 'Covenant Presbyterian', time: '3:55 pm' },
             ],
           },
           {
             name: 'Route #9',
             stops: [
-              { stop: 'Bissell Campus', time: '3:20 pm' },
-              { stop: 'Cannon Campus', time: '3:30 pm' },
-              { stop: 'Cornwell Center', time: '3:45 pm' },
+              { id: 'bissell-campus', stop: 'Bissell Campus', time: '3:20 pm' },
+              { id: 'cannon-campus', stop: 'Cannon Campus', time: '3:30 pm' },
+              { id: 'cornwell-center', stop: 'Cornwell Center', time: '3:45 pm' },
             ],
           },
           {
             name: 'Route #10',
             stops: [
-              { stop: 'Bissell Campus', time: '3:20 pm' },
-              { stop: 'Cannon Campus', time: '3:30 pm' },
-              { stop: 'Westminster', time: '3:50 pm' },
-              { stop: 'Charlotte Country Club', time: '4:05 pm' },
-              { stop: 'Sugar Creek', time: '4:15 pm' },
+              { id: 'bissell-campus', stop: 'Bissell Campus', time: '3:20 pm' },
+              { id: 'cannon-campus', stop: 'Cannon Campus', time: '3:30 pm' },
+              { id: 'westminster', stop: 'Westminster', time: '3:50 pm' },
+              { id: 'charlotte-country-club', stop: 'Charlotte Country Club', time: '4:05 pm' },
+              { id: 'sugar-creek', stop: 'Sugar Creek', time: '4:15 pm' },
             ],
           },
           {
             name: 'Route #11',
             stops: [
-              { stop: 'Bissell Campus', time: '3:20 pm' },
-              { stop: 'Cannon Campus', time: '3:30 pm' },
-              { stop: 'Westminster', time: '3:50 pm' },
+              { id: 'bissell-campus', stop: 'Bissell Campus', time: '3:20 pm' },
+              { id: 'cannon-campus', stop: 'Cannon Campus', time: '3:30 pm' },
+              { id: 'westminster', stop: 'Westminster', time: '3:50 pm' },
             ],
           },
           {
             name: 'Route #12',
             stops: [
-              { stop: 'Bissell Campus', time: '3:20 pm' },
-              { stop: 'Cannon Campus', time: '3:30 pm' },
-              { stop: 'Cornwell Center', time: '3:45 pm' },
+              { id: 'bissell-campus', stop: 'Bissell Campus', time: '3:20 pm' },
+              { id: 'cannon-campus', stop: 'Cannon Campus', time: '3:30 pm' },
+              { id: 'cornwell-center', stop: 'Cornwell Center', time: '3:45 pm' },
             ],
           },
         ],
@@ -233,7 +264,7 @@ export const charlotteCountryDay: TransportationProgram = {
     note: 'Morning times are departure times. The school asks riders to be ready at least five minutes early. Traffic can move any time by five to ten minutes either way.',
     sources: [BUS],
     verify: [
-      '“Cornwell” on Route #6 is printed as the page prints it, and read as Cornwell Center.',
+      'The page writes “Cornwell” on Route #6, and we read it as Cornwell Center. The route lines keep “Cornwell”; the stop grid shows it under Cornwell Center.',
       'The counts (12 routes, 6 morning and 6 afternoon) are ours, from the schedule on the bus page.',
     ],
   },

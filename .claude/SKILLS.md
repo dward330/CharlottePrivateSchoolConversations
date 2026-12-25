@@ -919,8 +919,7 @@ makes a healthy Transportation & Carpool section, and hand a GO to `/plan`. The 
 (Charlotte Country Day first, plan `transportccd`; Cannon second, plan `transportcannon`), so each
 run adds one school.**
 
-`.claude/skills/transportation-and-carpool/SKILL.md` · added 2026-12-23 · updated 2026-12-24 (cards speak with the school and quote only when the exact words matter)
-(what Cannon's build settled: places without times, the printed route count)
+`.claude/skills/transportation-and-carpool/SKILL.md` · added 2026-12-23 · updated 2026-12-25 (Bus Routes & Stops is a stop grid on a wide card and route lines on a narrow one: the run captures stop order, stop ids, campuses and the grid's column order)
 
 Picked from `/research-area-ideas` (2026-12-14, idea #3, 7 of 13 schools), named by the user
 the same day, and designed first: the design project page *Transportation & Carpool Section*,
@@ -934,8 +933,9 @@ drawn from Charlotte Country Day. The user approved the design and asked for thi
 | **2** | Reads the school's site **in Claude in Chrome**, following transportation wherever it lives: bus pages, public portal pages, handbooks, fee schedules, registration forms, route PDFs, maps, parking and driver policies, carpool pages, a bus provider the school links to. Saves raw PDFs, handbooks and map images in `source-material/transportation/_raw/<school>/` (local only, never ingested). |
 | **3** | Writes `Official Site Research.md`: a sources table (URL and date read), every fact quoted with its page, stated two ways, not found, **held with no card yet**, the **four Compare values**, LEADs. |
 | **4** | Re-verifies every time, fare, date and quote the cards would print, and that each tile equals its card figure. |
+| **4b** | Works out the stop grid's column order for each group and checks every route against it. With no single order, or more than 10 columns, the school uses route lines at every width, and the report says why. |
 | **5** | Scores the six cards with counts and gives a **GO / NO-GO**. |
-| **6** | Reports, with three extra parts (found with no place in the design, marked NOT STATED, design change proposals), and asks one round of questions. |
+| **6** | Reports, with four extra parts (found with no place in the design, marked NOT STATED, design change proposals, the routes card's layout), and asks one round of questions. |
 | **7** | Only when the data clearly does not fit: draws a **design change proposal** on its own page in the design project and waits for approval on that change. |
 | **8** | Invokes `/plan` with the brief. The plan adds the school's data file and its translations; the area itself is built. |
 
@@ -950,9 +950,17 @@ drawn from Charlotte Country Day. The user approved the design and asked for thi
 > routes, codes and cells, and more or fewer routes, entries and questions. Each is listed
 > in the report.
 
-> **📍 Places without times.** A school that names its bus areas but keeps the stop times behind a
-> login still fills the routes card: place names as pills, and a NOT STATED row for the times.
-> The user approved this layout on 2026-12-24 (Cannon first), so it needs no new proposal.
+> **🚏 Bus Routes & Stops has two layouts** (user, 2026-12-25, plan `routelines`). A wide card
+> shows a stop grid, one column per stop; a narrower one shows route lines. Both print the same
+> stops and times, with a "Your stop" picker. A stop with no published time is NOT STATED, never
+> an estimate. A loop, a split route, day-by-day schedules or door-to-door service is a design
+> change.
+
+> **📍 Places with no published order.** A school that names its bus areas but keeps the stops and
+> times behind a login still fills the routes card: place names as pills, and a NOT STATED row for
+> the times. The user approved this layout on 2026-12-24 (Cannon first), so it needs no new
+> proposal. A school that gives the order but not the times gets the grid or route lines instead,
+> with NOT STATED chips.
 
 > **❓ NOT STATED feeds Ask the School.** Every gap a parent would expect is a dashed NOT
 > STATED cell with a sentence on what was looked for, **and** a question in Ask the School.

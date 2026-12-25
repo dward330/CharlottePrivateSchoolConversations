@@ -8305,14 +8305,74 @@ a.cs-college-name:focus-visible {
 .sg-fig{font-family:'Barlow Condensed',var(--font-display,sans-serif);font-weight:600;font-size:30px;line-height:1.1;color:var(--ls-ink);margin:2px 0 6px}
 .sg-year{min-width:3.4em;text-align:center}
 
-/* Transportation & Carpool, Bus Routes & Stops (plan `transportcannon`), from the
-   design project page "Transportation & Carpool Section": each stop is an outlined
-   pill, no fill. A leg keeps an arrow with the stop it leads to. `tr-stops-list`
-   is the same pills with no order and no times (a school that names only places). */
+/* Transportation & Carpool, Bus Routes & Stops (plan `routelines`), from the design
+   project pages "Transportation & Carpool Section" and "… - Route States". Timed
+   routes draw as a stop grid or as route lines; the component picks one from the
+   card's own width (lib/useRoutesLayout.ts), so there is no media query here. */
+.rv-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.rv-pick{margin-bottom:12px}
+.rv-pick .as-filter:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.rv-grid-note{margin:-6px 0 14px;font-size:12.5px;line-height:1.5}
+.rv-dot{box-sizing:border-box;display:inline-block;flex:none;width:12px;height:12px;border-radius:50%;border:2px solid var(--ink);background:var(--bg);position:relative;z-index:1}
+.rv-dot.is-campus{border-radius:0;background:var(--ink)}
+.rv-time{font-family:var(--heading);font-weight:600;font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rv-route-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.rv-route-name{font-family:var(--heading);font-weight:600;font-size:16px;line-height:1.3;min-width:0;overflow-wrap:anywhere}
+.rv-card [data-match]{transition:opacity .15s}
+.rv-card [data-match=false]{opacity:.3}
+/* route lines */
+.rv-route{display:grid;grid-template-columns:132px minmax(0,1fr);gap:6px 16px;align-items:start;padding:12px 0 10px;border-bottom:1px solid var(--border)}
+.rv-route .rv-route-head{padding-top:30px}
+.rv-line{display:grid;grid-template-columns:repeat(5,20%);grid-template-rows:auto auto auto;row-gap:5px;list-style:none;margin:0;padding:0}
+.rv-stop{position:relative;grid-row:1 / 4;display:grid;grid-template-rows:subgrid;justify-items:center;min-width:0;padding:0 6px;text-align:center}
+.rv-stop>*{grid-column:1}
+.rv-stop-name{grid-row:1;display:flex;align-items:flex-end;justify-content:center;min-height:32px;min-width:0;font-size:12.5px;line-height:1.25;overflow-wrap:anywhere}
+.rv-stop .rv-dot{grid-row:2}
+.rv-stop .rv-time{grid-row:3}
+.rv-stop::before{content:"";grid-row:2;grid-column:1;align-self:center;justify-self:start;position:relative;inset-inline-start:calc(-50% - 6px);width:calc(100% + 12px);height:2px;background:var(--ink)}
+.rv-stop:first-child::before{display:none}
+.rv-stop.is-campus .rv-stop-name{font-weight:600}
+.rv-stop.is-pick .rv-stop-name,.rv-stop.is-pick .rv-time{color:var(--ink)}
+.rv-stop.is-pick .rv-stop-name{font-weight:700}
+.rv-stop.is-pick .rv-dot{box-shadow:0 0 0 4px color-mix(in srgb, var(--ink) 25%, var(--bg))}
+/* a route drawn down the page: every route in a narrow card, and any with more than five stops */
+.rv-route.is-narrow{grid-template-columns:minmax(0,1fr)}
+.rv-route.is-down .rv-route-head{padding-top:0}
+.rv-route.is-down .rv-line{display:flex;flex-direction:column;gap:0;max-width:420px}
+.rv-route.is-narrow .rv-line{max-width:none}
+.rv-route.is-down .rv-stop{display:flex;align-items:center;gap:10px;padding:6px 0;text-align:start}
+.rv-route.is-down .rv-stop-name{order:2;flex:1;min-height:0;justify-content:flex-start}
+.rv-route.is-down .rv-dot{order:1}
+.rv-route.is-down .rv-time{order:3}
+.rv-route.is-down .rv-stop::before,.rv-route.is-down .rv-stop::after{content:"";position:absolute;inset-inline-start:5px;width:2px;height:auto;align-self:auto;background:var(--ink)}
+.rv-route.is-down .rv-stop::before{top:0;bottom:50%}
+.rv-route.is-down .rv-stop::after{top:50%;bottom:0}
+.rv-route.is-down .rv-stop:last-child::after{display:none}
+/* A stop name is Latin in every language. The bn, te, fa, hi and ar fonts draw Latin wider,
+   which split a picked name mid-word in a narrow card. */
+.rv-stop-name,.rv-grid thead th{font-family:"Barlow",var(--sans)}
+/* stop grid */
+.rv-grid{width:100%;border-collapse:collapse;table-layout:fixed}
+.rv-grid thead th{vertical-align:bottom;padding:4px 2px 8px;font-size:12.5px;font-weight:400;line-height:1.25;text-align:center;border-bottom:1px solid var(--border);overflow-wrap:anywhere}
+.rv-grid thead th.is-campus{font-weight:600}
+.rv-grid thead th:first-child,.rv-grid tbody th{width:132px;text-align:start}
+.rv-grid tbody th{padding:10px 0;font-weight:400;border-bottom:1px solid var(--border)}
+.rv-grid td{position:relative;height:54px;padding:10px 2px 6px;text-align:center;vertical-align:top;border-bottom:1px solid var(--border)}
+.rv-grid td .rv-dot{display:block;margin:0 auto 4px}
+.rv-grid td .ls-code{white-space:normal}
+.rv-grid td::before{content:"";position:absolute;top:15px;height:2px;background:var(--ink);display:none}
+.rv-grid td.is-through::before{display:block;inset-inline:0}
+.rv-grid td.is-first::before{display:block;inset-inline:50% 0}
+.rv-grid td.is-last::before{display:block;inset-inline:0 50%}
+.rv-grid .is-pick{background:color-mix(in srgb, var(--ink) 9%, var(--bg))}
+.rv-grid thead th.is-pick{color:var(--ink);font-weight:700}
+/* The site-wide row hover would tint a route's cells but not its name. */
+.rv-grid tbody tr:hover td:not(.is-pick){background:none}
+@media (prefers-reduced-motion:reduce){.rv-card [data-match]{transition:none}}
+/* Places with no published order (plan `transportcannon`): each is an outlined pill
+   (a school that names where its buses go but not which stop follows which). */
 .tr-stops { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .tr-stop { display: inline-block; white-space: nowrap; padding: 2px 11px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--text) 30%, var(--bg)); color: var(--text); line-height: 1.5; }
-.tr-leg { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; }
-.tr-arrow { color: var(--ink); font-weight: 600; }
 .tr-stops-list { list-style: none; margin: 0; padding: 0; }
 .tr-stops-more { margin-top: 6px; }
 @media (max-width: 480px) { .tr-stop { white-space: normal; border-radius: 14px; } }
