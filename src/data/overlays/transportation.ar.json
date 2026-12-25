@@ -3,6 +3,838 @@
   "lang": "ar",
   "strings": [
     {
+      "t": "الوصول إلى المدرسة في Providence Day: تصطحب الحافلات الطلاب من تسع مناطق، من Myers Park وDilworth إلى Ballantyne وBlakeney. والجديد هذا العام حافلة أنشطة متأخرة تغادر عند 5:30 مساءً لطلاب الصفوف 6–12.",
+      "of": "cc614198",
+      "at": [
+        "providence-day:lead.strong"
+      ]
+    },
+    {
+      "t": "تسجّل العائلات عبر نموذج على الإنترنت. وبعض الخطوط ممتلئة بالفعل ولها قائمة انتظار.",
+      "of": "314b9970",
+      "at": [
+        "providence-day:lead.muted"
+      ]
+    },
+    {
+      "t": "خط حافلات",
+      "of": "863cd7a1",
+      "at": [
+        "providence-day:stats[0].label",
+        "cannon:stats[0].label"
+      ]
+    },
+    {
+      "t": "في تسع مناطق؛ وخط South Park وFoxcroft جديد",
+      "of": "ab2c9e10",
+      "at": [
+        "providence-day:stats[0].note"
+      ]
+    },
+    {
+      "t": "ذهابًا وإيابًا، الطفل الأول",
+      "of": "56bc515e",
+      "at": [
+        "providence-day:stats[1].label",
+        "cannon:stats[1].label"
+      ]
+    },
+    {
+      "t": "أدنى أجرة لعام 2026–27؛ والأعلى $1,965",
+      "of": "93d29984",
+      "at": [
+        "providence-day:stats[1].note"
+      ]
+    },
+    {
+      "t": "5:30 مساءً",
+      "of": "eebd6470",
+      "at": [
+        "providence-day:stats[2].value",
+        "providence-day:late.entries[0].chip.when"
+      ]
+    },
+    {
+      "t": "حافلة الأنشطة المتأخرة",
+      "of": "b4e95720",
+      "at": [
+        "providence-day:stats[2].label",
+        "charlotte-country-day:stats[2].label"
+      ]
+    },
+    {
+      "t": "لطلاب الصفوف 6–12، بمحطتين",
+      "of": "48681f23",
+      "at": [
+        "providence-day:stats[2].note"
+      ]
+    },
+    {
+      "t": "7:30 صباحًا",
+      "of": "8f2c25ab",
+      "at": [
+        "providence-day:stats[3].value",
+        "providence-day:carpool.cells[0].value",
+        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
+        "cannon:carpool.cells[0].value"
+      ]
+    },
+    {
+      "t": "يبدأ الإنزال الصباحي",
+      "of": "35637bca",
+      "at": [
+        "providence-day:stats[3].label"
+      ]
+    },
+    {
+      "t": "يُطلب من العائلات الوصول قبل 7:50 صباحًا",
+      "of": "4ec94136",
+      "at": [
+        "providence-day:stats[3].note"
+      ]
+    },
+    {
+      "t": "تقدّم Providence Day عدد 8 خطوط حافلات في تسع مناطق. ولكل منطقة مكان صعود خاص بها في الصباح، ولمعظمها أيضًا وقت نزول بعد الظهر.",
+      "of": "560d3763",
+      "at": [
+        "providence-day:routes.headline"
+      ]
+    },
+    {
+      "t": "مناطق الصعود وأوقاته",
+      "of": "66c7a834",
+      "at": [
+        "providence-day:routes.areas[0].name"
+      ]
+    },
+    {
+      "t": "Myers Park",
+      "of": "7e99ea97",
+      "at": [
+        "providence-day:routes.areas[0].rows[0].name"
+      ]
+    },
+    {
+      "t": "الصعود صباحًا في موقف سيارات country club عند 7:20 صباحًا. والنزول بعد الظهر في Outreach Center أو Freedom Park، عند 3:30 مساءً أو 3:40 مساءً.",
+      "of": "dc77c84f",
+      "at": [
+        "providence-day:routes.areas[0].rows[0].text"
+      ]
+    },
+    {
+      "t": "Dilworth",
+      "of": "dc42167e",
+      "at": [
+        "providence-day:routes.areas[0].rows[1].name"
+      ]
+    },
+    {
+      "t": "الصعود عند 7:15 صباحًا والنزول عند 3:35 مساءً. وتتوقف الحافلة في موقف السيارات عند Dilworth Road وArosa Avenue.",
+      "of": "4df90b25",
+      "at": [
+        "providence-day:routes.areas[0].rows[1].text"
+      ]
+    },
+    {
+      "t": "Mint Museum",
+      "of": "77400957",
+      "at": [
+        "providence-day:routes.areas[0].rows[2].name"
+      ]
+    },
+    {
+      "t": "صباحًا فقط، في Randolph Road: الصعود عند 7:25 صباحًا. وبعد الظهر ينزل الركاب في Outreach Center في Myers Park.",
+      "of": "68c4f058",
+      "at": [
+        "providence-day:routes.areas[0].rows[2].text"
+      ]
+    },
+    {
+      "t": "Ballantyne",
+      "of": "b95cd961",
+      "at": [
+        "providence-day:routes.areas[0].rows[3].name"
+      ]
+    },
+    {
+      "t": "الصعود عند 7:00 صباحًا والنزول عند 3:50 مساءً.",
+      "of": "4097f118",
+      "at": [
+        "providence-day:routes.areas[0].rows[3].text"
+      ]
+    },
+    {
+      "t": "Carmel",
+      "of": "0614568d",
+      "at": [
+        "providence-day:routes.areas[0].rows[4].name",
+        "providence-day:cost.cells[1].title"
+      ]
+    },
+    {
+      "t": "الصعود عند 7:15 صباحًا والنزول عند 3:35 مساءً، في Carmel Road، رقم 5815.",
+      "of": "802bb2e3",
+      "at": [
+        "providence-day:routes.areas[0].rows[4].text"
+      ]
+    },
+    {
+      "t": "Blakeney",
+      "of": "be4e4c02",
+      "at": [
+        "providence-day:routes.areas[0].rows[5].name"
+      ]
+    },
+    {
+      "t": "الصعود عند 7:00 صباحًا والنزول عند 3:50 مساءً، في موقف السيارات.",
+      "of": "76afc829",
+      "at": [
+        "providence-day:routes.areas[0].rows[5].text"
+      ]
+    },
+    {
+      "t": "Stonecrest",
+      "of": "9f7d16dd",
+      "at": [
+        "providence-day:routes.areas[0].rows[6].name",
+        "providence-day:late.entries[2].title"
+      ]
+    },
+    {
+      "t": "الصعود عند 7:10 صباحًا والنزول عند 3:40 مساءً.",
+      "of": "c961b028",
+      "at": [
+        "providence-day:routes.areas[0].rows[6].text"
+      ]
+    },
+    {
+      "t": "South Park",
+      "of": "72ecb986",
+      "at": [
+        "providence-day:routes.areas[0].rows[7].name"
+      ]
+    },
+    {
+      "t": "الصعود عند 7:20 صباحًا، في Park S Dr. ويوجّه نموذج التسجيل ركاب بعد الظهر إلى Carmel أو Foxcroft، لكن المدرسة تذكر هنا أيضًا وقتًا لبعد الظهر، فاسأل أيهما الصحيح.",
+      "of": "95dac191",
+      "at": [
+        "providence-day:routes.areas[0].rows[7].text"
+      ]
+    },
+    {
+      "t": "Foxcroft",
+      "of": "91d03702",
+      "at": [
+        "providence-day:routes.areas[0].rows[8].name"
+      ]
+    },
+    {
+      "t": "الصعود عند 7:30 صباحًا والنزول عند 3:30 مساءً، في Sedley Road.",
+      "of": "d5a30d92",
+      "at": [
+        "providence-day:routes.areas[0].rows[8].text"
+      ]
+    },
+    {
+      "t": "الأوقات عند المدرسة",
+      "of": "46b497ea",
+      "at": [
+        "providence-day:routes.areas[0].rows[9].name"
+      ]
+    },
+    {
+      "t": "لا تذكر المدرسة متى تصل الحافلات إلى الحرم صباحًا ولا متى تغادره بعد الظهر.",
+      "of": "67dd168d",
+      "at": [
+        "providence-day:routes.areas[0].rows[9].text"
+      ]
+    },
+    {
+      "t": "متى تصل كل حافلة إلى المدرسة صباحًا، ومتى تغادر بعد الظهر؟",
+      "of": "48494e0b",
+      "at": [
+        "providence-day:routes.areas[0].rows[9].question"
+      ]
+    },
+    {
+      "t": "خط South Park وFoxcroft جديد لعام 2026–27، ولا تزال المدرسة تتأكد من أن عددًا كافيًا من العائلات يريده.",
+      "of": "0b8e89d5",
+      "at": [
+        "providence-day:routes.note"
+      ]
+    },
+    {
+      "t": "تبلغ تكلفة سنة من الذهاب والإياب من $1,830 إلى $1,965 للطفل الأول في 2026–27، بحسب المنطقة. ويدفع الأشقاء أقل.",
+      "of": "62c4a420",
+      "at": [
+        "providence-day:cost.headline"
+      ]
+    },
+    {
+      "t": "Myers Park وDilworth وMint Museum وSouth Park وFoxcroft",
+      "of": "80c33895",
+      "at": [
+        "providence-day:cost.cells[0].title"
+      ]
+    },
+    {
+      "t": "ذهابًا وإيابًا للطفل الأول في 2026–27. كل شقيق: $1,379. اتجاه واحد: $1,098، أو $827 للشقيق.",
+      "of": "3b88ac5d",
+      "at": [
+        "providence-day:cost.cells[0].text"
+      ]
+    },
+    {
+      "t": "ذهابًا وإيابًا للطفل الأول في 2026–27. كل شقيق: $1,384. اتجاه واحد: $1,113، أو $830 للشقيق.",
+      "of": "8cf0c567",
+      "at": [
+        "providence-day:cost.cells[1].text"
+      ]
+    },
+    {
+      "t": "Ballantyne وBlakeney وStonecrest",
+      "of": "db650b45",
+      "at": [
+        "providence-day:cost.cells[2].title"
+      ]
+    },
+    {
+      "t": "ذهابًا وإيابًا للطفل الأول في 2026–27. كل شقيق: $1,507. اتجاه واحد: $1,179، أو $904 للشقيق.",
+      "of": "e322e2a2",
+      "at": [
+        "providence-day:cost.cells[2].text"
+      ]
+    },
+    {
+      "t": "حافلة الأنشطة",
+      "of": "9c619c22",
+      "at": [
+        "providence-day:cost.cells[3].title",
+        "cannon:cost.cells[6].title"
+      ]
+    },
+    {
+      "t": "لموسم الخريف أو الشتاء في 2026–27. ولم يُنشر سعر الربيع بعد. ولا يُحصَّل هذا السعر من الطلاب المسجّلين أصلًا للذهاب والإياب.",
+      "of": "f8eba105",
+      "at": [
+        "providence-day:cost.cells[3].text"
+      ]
+    },
+    {
+      "t": "المساعدات المالية",
+      "of": "d9077902",
+      "at": [
+        "providence-day:cost.cells[4].title",
+        "cannon:cost.cells[7].title"
+      ]
+    },
+    {
+      "t": "قد تتوفر مساعدة لبعض التكاليف الإضافية، والحافلة إحدى التكاليف التي تذكرها المدرسة.",
+      "of": "ba058827",
+      "at": [
+        "providence-day:cost.cells[4].text"
+      ]
+    },
+    {
+      "t": "تغادر حافلتا أنشطة الحرم عند 5:30 مساءً لطلاب الصفوف 6–12. تذهب إحداهما إلى Freedom Park والأخرى إلى Stonecrest.",
+      "of": "45b717f9",
+      "at": [
+        "providence-day:late.headline"
+      ]
+    },
+    {
+      "t": "مغادرة حافلات الأنشطة",
+      "of": "153ec5e5",
+      "at": [
+        "providence-day:late.entries[0].title"
+      ]
+    },
+    {
+      "t": "تغادر الحافلتان من ممر الخروج عند Dining Hall.",
+      "of": "97d8ef0e",
+      "at": [
+        "providence-day:late.entries[0].text"
+      ]
+    },
+    {
+      "t": "5:45 مساءً",
+      "of": "32928e6c",
+      "at": [
+        "providence-day:late.entries[1].chip.when"
+      ]
+    },
+    {
+      "t": "Freedom Park",
+      "of": "72643faf",
+      "at": [
+        "providence-day:late.entries[1].title"
+      ]
+    },
+    {
+      "t": "وقت الوصول التقريبي للحافلة. وتقع هذه المحطة في موقع متوسط لعائلات Myers Park وDilworth.",
+      "of": "2fde120b",
+      "at": [
+        "providence-day:late.entries[1].text"
+      ]
+    },
+    {
+      "t": "6:00 مساءً",
+      "of": "62fb090c",
+      "at": [
+        "providence-day:late.entries[2].chip.when"
+      ]
+    },
+    {
+      "t": "الوقت التقريبي لوصول الحافلة إلى سينما Regal. وتقع هذه المحطة في موقع متوسط لعائلات Blakeney وBallantyne.",
+      "of": "e8a146d9",
+      "at": [
+        "providence-day:late.entries[2].text"
+      ]
+    },
+    {
+      "t": "كل موسم",
+      "of": "d0d81ec5",
+      "at": [
+        "providence-day:late.entries[3].chip.word"
+      ]
+    },
+    {
+      "t": "سجّل من جديد كل موسم",
+      "of": "219355bf",
+      "at": [
+        "providence-day:late.entries[3].title"
+      ]
+    },
+    {
+      "t": "يحتاج كل من الخريف والشتاء والربيع إلى تسجيل جديد، حتى للطلاب الذين يستخدمون خطًا عاديًا بالفعل.",
+      "of": "eb919a0d",
+      "at": [
+        "providence-day:late.entries[3].text"
+      ]
+    },
+    {
+      "t": "اختبارات الفرق",
+      "of": "68ceeff3",
+      "at": [
+        "providence-day:late.entries[4].chip.word"
+      ]
+    },
+    {
+      "t": "لا بأس بالانتظار",
+      "of": "f2f1e242",
+      "at": [
+        "providence-day:late.entries[4].title"
+      ]
+    },
+    {
+      "t": "يمكن للعائلات التسجيل بعد اختبارات الفرق. وإذا لم يُقبل الطالب في الفريق، فأخبر المدرسة ولن تُحتسب أي رسوم. وإذا كنت تدفع عن الموسم، فعليك الرسوم كاملة حتى لو توقف طفلك عن ركوب الحافلة.",
+      "of": "51519217",
+      "at": [
+        "providence-day:late.entries[4].text"
+      ]
+    },
+    {
+      "t": "تسجّل العائلات عبر نموذج على الإنترنت، وبعض الخطوط ممتلئة بالفعل. ولا تذكر المدرسة موعدًا نهائيًا.",
+      "of": "98895723",
+      "at": [
+        "providence-day:signup.headline"
+      ]
+    },
+    {
+      "t": "عبر الإنترنت",
+      "of": "d9867a4a",
+      "at": [
+        "providence-day:signup.entries[0].chip.word"
+      ]
+    },
+    {
+      "t": "أين تسجّل",
+      "of": "e6ebe3c6",
+      "at": [
+        "providence-day:signup.entries[0].title",
+        "cannon:signup.entries[0].title"
+      ]
+    },
+    {
+      "t": "استخدم النموذج الموجود رابطه في صفحة Transportation. وتحتاج إلى رقم الطالب الخاص بطفلك، وهو على بطاقة التواصل في Charger Commons.",
+      "of": "f45770eb",
+      "at": [
+        "providence-day:signup.entries[0].text"
+      ]
+    },
+    {
+      "t": "قائمة انتظار",
+      "of": "786cc3a8",
+      "at": [
+        "providence-day:signup.entries[1].chip.word"
+      ]
+    },
+    {
+      "t": "بعض الخطوط ممتلئة",
+      "of": "f9a63500",
+      "at": [
+        "providence-day:signup.entries[1].title"
+      ]
+    },
+    {
+      "t": "في ديسمبر 2026 أظهر النموذج أن Myers Park وDilworth ممتلئان. ويُوضع الركاب الجدد في الخط الممتلئ على قائمة انتظار.",
+      "of": "e9b3f4a4",
+      "at": [
+        "providence-day:signup.entries[1].text"
+      ]
+    },
+    {
+      "t": "في اليوم نفسه",
+      "of": "f3154c99",
+      "at": [
+        "providence-day:signup.entries[2].chip.word"
+      ]
+    },
+    {
+      "t": "ردّ المدرسة",
+      "of": "79407cae",
+      "at": [
+        "providence-day:signup.entries[2].title"
+      ]
+    },
+    {
+      "t": "تعبئة النموذج لا تحجز مقعدًا. وستتواصل المدرسة معك بشأن توفّر مكان، فبادر بالاتصال إن لم يصلك خبر في ذلك اليوم.",
+      "of": "5edce71e",
+      "at": [
+        "providence-day:signup.entries[2].text"
+      ]
+    },
+    {
+      "t": "الفوترة",
+      "of": "d1c09b3c",
+      "at": [
+        "providence-day:signup.entries[3].chip.word"
+      ]
+    },
+    {
+      "t": "ادفع مرة واحدة أو شهريًا",
+      "of": "08ef2a06",
+      "at": [
+        "providence-day:signup.entries[3].title"
+      ]
+    },
+    {
+      "t": "تُضاف الرسوم إلى حسابك في Blackbaud. وعليك رسوم السنة كاملة حتى لو توقف طفلك عن ركوب الحافلة.",
+      "of": "b1828961",
+      "at": [
+        "providence-day:signup.entries[3].text"
+      ]
+    },
+    {
+      "t": "LOWER SCHOOL",
+      "of": "137dce6a",
+      "at": [
+        "providence-day:signup.entries[4].chip.word"
+      ]
+    },
+    {
+      "t": "رافق طفلك إلى الحافلة",
+      "of": "78a16e9b",
+      "at": [
+        "providence-day:signup.entries[4].title"
+      ]
+    },
+    {
+      "t": "أحضر طفلك إلى باب الحافلة صباحًا وقابله هناك بعد الظهر. وقد يُطلب من أولياء الأمور الجدد وجليسات الأطفال إبراز هوية.",
+      "of": "aa550544",
+      "at": [
+        "providence-day:signup.entries[4].text"
+      ]
+    },
+    {
+      "t": "للتواصل",
+      "of": "d04dc443",
+      "at": [
+        "providence-day:signup.entries[5].chip.word",
+        "charlotte-country-day:signup.entries[5].chip.word",
+        "cannon:signup.entries[5].chip.word"
+      ]
+    },
+    {
+      "t": "من تسأل عن الحافلة",
+      "of": "89a0df01",
+      "at": [
+        "providence-day:signup.entries[5].title",
+        "charlotte-country-day:signup.entries[5].title",
+        "cannon:signup.entries[5].title"
+      ]
+    },
+    {
+      "t": "مكتب النقل، pds.transportation@providenceday.org.",
+      "of": "0119779a",
+      "at": [
+        "providence-day:signup.entries[5].text"
+      ]
+    },
+    {
+      "t": "يُطلب من العائلات الوصول بين 7:30 صباحًا و7:50 صباحًا. وتمتد نهاية اليوم من 1:00 مساءً إلى 3:10 مساءً، بحسب الصف.",
+      "of": "9cf7cf15",
+      "at": [
+        "providence-day:carpool.headline"
+      ]
+    },
+    {
+      "t": "الإنزال الصباحي",
+      "of": "4129b918",
+      "at": [
+        "providence-day:carpool.cells[0].title"
+      ]
+    },
+    {
+      "t": "يُطلب من العائلات الوصول بين 7:30 صباحًا و7:50 صباحًا. وتبدأ الدروس عند 8:00 صباحًا في جميع الأقسام.",
+      "of": "b1045658",
+      "at": [
+        "providence-day:carpool.cells[0].text"
+      ]
+    },
+    {
+      "t": "تُفتح فصول Lower School",
+      "of": "66c7b5d6",
+      "at": [
+        "providence-day:carpool.cells[1].title"
+      ]
+    },
+    {
+      "t": "7:50 صباحًا",
+      "of": "a9b437c9",
+      "at": [
+        "providence-day:carpool.cells[1].value",
+        "charlotte-country-day:routes.groups[0].rows[0].stops[1].time",
+        "charlotte-country-day:routes.groups[0].rows[1].stops[3].time",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[4].time"
+      ]
+    },
+    {
+      "t": "يذهب الطلاب إلى فصولهم في هذا الوقت.",
+      "of": "bb0adbdc",
+      "at": [
+        "providence-day:carpool.cells[1].text"
+      ]
+    },
+    {
+      "t": "انتهاء الروضة الانتقالية",
+      "of": "96a08009",
+      "at": [
+        "providence-day:carpool.cells[2].title"
+      ]
+    },
+    {
+      "t": "1:00 مساءً",
+      "of": "19a1fbbd",
+      "at": [
+        "providence-day:carpool.cells[2].value"
+      ]
+    },
+    {
+      "t": "يتوفر Extended Day بعد ذلك مقابل رسوم.",
+      "of": "d4d30a0d",
+      "at": [
+        "providence-day:carpool.cells[2].text",
+        "providence-day:carpool.cells[3].text"
+      ]
+    },
+    {
+      "t": "انتهاء رياض الأطفال",
+      "of": "7bfa2b91",
+      "at": [
+        "providence-day:carpool.cells[3].title"
+      ]
+    },
+    {
+      "t": "2:00 مساءً",
+      "of": "66a9ead0",
+      "at": [
+        "providence-day:carpool.cells[3].value"
+      ]
+    },
+    {
+      "t": "انتهاء الصفوف 1–5",
+      "of": "fa24de7b",
+      "at": [
+        "providence-day:carpool.cells[4].title"
+      ]
+    },
+    {
+      "t": "2:50 مساءً",
+      "of": "e2f272df",
+      "at": [
+        "providence-day:carpool.cells[4].value"
+      ]
+    },
+    {
+      "t": "في 18 ديسمبر 2026 و25 مايو 2027، ينتهي اليوم ظهرًا من TK حتى الصف 5.",
+      "of": "8852ee5d",
+      "at": [
+        "providence-day:carpool.cells[4].text"
+      ]
+    },
+    {
+      "t": "انتهاء الصفوف 6–12",
+      "of": "2f06bc56",
+      "at": [
+        "providence-day:carpool.cells[5].title"
+      ]
+    },
+    {
+      "t": "3:10 مساءً",
+      "of": "019c092c",
+      "at": [
+        "providence-day:carpool.cells[5].value"
+      ]
+    },
+    {
+      "t": "عند انتهاء آخر حصة في اليوم.",
+      "of": "8158fb5e",
+      "at": [
+        "providence-day:carpool.cells[5].text"
+      ]
+    },
+    {
+      "t": "صفّ السيارات",
+      "of": "44d38447",
+      "at": [
+        "providence-day:carpool.cells[6].title"
+      ]
+    },
+    {
+      "t": "لا تذكر الصفحات العامة أين يصعد طلاب كل قسم إلى السيارات ولا كيف يعمل الصفّ.",
+      "of": "de2bf8bc",
+      "at": [
+        "providence-day:carpool.cells[6].text"
+      ]
+    },
+    {
+      "t": "كيف يعمل صفّ السيارات، وأين يصعد طلاب كل قسم، وهل نحتاج إلى بطاقة للسيارة؟",
+      "of": "d32e37c2",
+      "at": [
+        "providence-day:carpool.cells[6].question"
+      ]
+    },
+    {
+      "t": "الطلاب السائقون",
+      "of": "a2697e17",
+      "at": [
+        "providence-day:carpool.cells[7].title",
+        "charlotte-country-day:carpool.cells[9].title",
+        "cannon:carpool.cells[9].title"
+      ]
+    },
+    {
+      "t": "لا تذكر الصفحات العامة أي الصفوف يجوز لطلابها القيادة، ولا ما إذا كان تصريح الوقوف مطلوبًا.",
+      "of": "958df961",
+      "at": [
+        "providence-day:carpool.cells[7].text",
+        "cannon:carpool.cells[9].text"
+      ]
+    },
+    {
+      "t": "أي الصفوف يجوز لطلابها القيادة إلى المدرسة، وهل يلزم تصريح وقوف؟ وإن كان كذلك، فكم يكلّف؟",
+      "of": "bc7256b8",
+      "at": [
+        "providence-day:carpool.cells[7].question",
+        "cannon:carpool.cells[9].question"
+      ]
+    },
+    {
+      "t": "هذه الأوقات من جدول للمدرسة لا يحمل تاريخًا، فتحقّق منها قبل اليوم الأول.",
+      "of": "e125f584",
+      "at": [
+        "providence-day:carpool.note"
+      ]
+    },
+    {
+      "t": "أسئلة جيدة لتطرحها في جولة أو في مكالمة مع مكتب القبول.",
+      "of": "12e85596",
+      "at": [
+        "providence-day:ask.headline",
+        "charlotte-country-day:ask.headline",
+        "cannon:ask.headline"
+      ]
+    },
+    {
+      "t": "هل تعمل حافلة South Park بعد الظهر؟ تذكر صفحة Transportation الوقت 3:40 مساءً، لكن نموذج التسجيل يقول «صباحًا فقط» ويوجّه ركاب بعد الظهر إلى Carmel أو Foxcroft.",
+      "of": "e1a57402",
+      "at": [
+        "providence-day:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "هل يعمل خط South Park وFoxcroft الجديد؟ تقول صفحة Transportation إنكم ما زلتم تتحققون من وجود اهتمام كافٍ، لكن النموذج يقبل التسجيل.",
+      "of": "877c2328",
+      "at": [
+        "providence-day:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "هل يدفع ركاب الذهاب والإياب شيئًا مقابل حافلة الأنشطة؟ يقول النموذج إنها تكلّف $450 «ما لم» يكن الطالب مسجّلًا للذهاب والإياب.",
+      "of": "74195a9f",
+      "at": [
+        "providence-day:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "هل يمكن لطلاب Lower School ركوب حافلة الأنشطة؟ تقول صفحة Transportation إن الحافلات مخصّصة «للطلاب من جميع الأعمار»، لكن النموذج يقول الصفوف من 6 إلى 12.",
+      "of": "d3f78aa1",
+      "at": [
+        "providence-day:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "في Myers Park، أي وقت بعد الظهر هو لمحطة Outreach Center وأيهما لمحطة Freedom Park؟",
+      "of": "7537f7b6",
+      "at": [
+        "providence-day:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "تنتهي الروضة الانتقالية عند 1:00 مساءً ورياض الأطفال عند 2:00 مساءً. فأين ينتظر هؤلاء الطلاب حافلة بعد الظهر، وهل توجد رسوم؟",
+      "of": "68c7d020",
+      "at": [
+        "providence-day:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "متى يُفتح التسجيل للحافلات للعام القادم، وهل يوجد موعد نهائي؟",
+      "of": "8cf44c15",
+      "at": [
+        "providence-day:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "ما طول قائمة الانتظار لخطَّي Myers Park وDilworth؟",
+      "of": "69ea81b9",
+      "at": [
+        "providence-day:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "من يشرف على الطلاب الذين يصلون عند 7:30 صباحًا، قبل فتح الفصول؟",
+      "of": "5138c248",
+      "at": [
+        "providence-day:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "كيف تعرف العائلات أن حافلة متأخرة؟",
+      "of": "c856f3d7",
+      "at": [
+        "providence-day:ask.questions[9]",
+        "cannon:ask.questions[12]"
+      ]
+    },
+    {
+      "t": "25 ديسمبر 2026",
+      "of": "bee983c5",
+      "at": [
+        "providence-day:ask.asOf"
+      ]
+    },
+    {
       "t": "الوصول إلى Charlotte Country Day: تنطلق الحافلات من Myers Park وCharlotte Country Club وSugar Creek، وتربط حافلة مكوكية بين حرمَي Cannon وBissell. وتغادر حافلة الأنشطة المتأخرة عند 5:15 مساءً.",
       "of": "2f442a4e",
       "at": [
@@ -50,13 +882,6 @@
       "at": [
         "charlotte-country-day:stats[2].value",
         "charlotte-country-day:late.entries[2].chip.when"
-      ]
-    },
-    {
-      "t": "حافلة الأنشطة المتأخرة",
-      "of": "b4e95720",
-      "at": [
-        "charlotte-country-day:stats[2].label"
       ]
     },
     {
@@ -117,15 +942,6 @@
         "charlotte-country-day:routes.groups[0].rows[1].stops[1].time",
         "charlotte-country-day:routes.groups[0].rows[4].stops[2].time",
         "charlotte-country-day:late.entries[0].chip.when"
-      ]
-    },
-    {
-      "t": "7:50 صباحًا",
-      "of": "a9b437c9",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[0].stops[1].time",
-        "charlotte-country-day:routes.groups[0].rows[1].stops[3].time",
-        "charlotte-country-day:routes.groups[0].rows[4].stops[4].time"
       ]
     },
     {
@@ -221,14 +1037,6 @@
       "of": "94db6234",
       "at": [
         "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
-      ]
-    },
-    {
-      "t": "7:30 صباحًا",
-      "of": "8f2c25ab",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
-        "cannon:carpool.cells[0].value"
       ]
     },
     {
@@ -659,22 +1467,6 @@
       ]
     },
     {
-      "t": "للتواصل",
-      "of": "d04dc443",
-      "at": [
-        "charlotte-country-day:signup.entries[5].chip.word",
-        "cannon:signup.entries[5].chip.word"
-      ]
-    },
-    {
-      "t": "من تسأل عن الحافلة",
-      "of": "89a0df01",
-      "at": [
-        "charlotte-country-day:signup.entries[5].title",
-        "cannon:signup.entries[5].title"
-      ]
-    },
-    {
       "t": "Lynette Harris في Business Office (المكتب الإداري)، lynette.harris@charlottecountryday.org",
       "of": "30066607",
       "at": [
@@ -836,14 +1628,6 @@
       ]
     },
     {
-      "t": "الطلاب السائقون",
-      "of": "a2697e17",
-      "at": [
-        "charlotte-country-day:carpool.cells[9].title",
-        "cannon:carpool.cells[9].title"
-      ]
-    },
-    {
       "t": "لملصق موقف السيارات، نقدًا فقط. ويحصل طلاب الصفوف 10–12 الحاصلون على رخصة على مكان مرقّم ومخصّص. ومخالفة قاعدة من قواعد الوقوف أو القيادة غرامتها $25.",
       "of": "ae38889c",
       "at": [
@@ -877,14 +1661,6 @@
       "of": "0c44d1ab",
       "at": [
         "charlotte-country-day:carpool.cells[11].text"
-      ]
-    },
-    {
-      "t": "أسئلة جيدة لتطرحها في جولة أو في مكالمة مع مكتب القبول.",
-      "of": "12e85596",
-      "at": [
-        "charlotte-country-day:ask.headline",
-        "cannon:ask.headline"
       ]
     },
     {
@@ -979,24 +1755,10 @@
       ]
     },
     {
-      "t": "خط حافلات",
-      "of": "863cd7a1",
-      "at": [
-        "cannon:stats[0].label"
-      ]
-    },
-    {
       "t": "مع نحو 40 محطة hub",
       "of": "4061df98",
       "at": [
         "cannon:stats[0].note"
-      ]
-    },
-    {
-      "t": "ذهابًا وإيابًا، الطفل الأول",
-      "of": "56bc515e",
-      "at": [
-        "cannon:stats[1].label"
       ]
     },
     {
@@ -1171,24 +1933,10 @@
       ]
     },
     {
-      "t": "حافلة الأنشطة",
-      "of": "9c619c22",
-      "at": [
-        "cannon:cost.cells[6].title"
-      ]
-    },
-    {
       "t": "لكل موسم رياضي في 2026–27: الخريف أو الشتاء أو الربيع.",
       "of": "44ef0912",
       "at": [
         "cannon:cost.cells[6].text"
-      ]
-    },
-    {
-      "t": "المساعدات المالية",
-      "of": "d9077902",
-      "at": [
-        "cannon:cost.cells[7].title"
       ]
     },
     {
@@ -1259,13 +2007,6 @@
       "of": "94591b4b",
       "at": [
         "cannon:signup.entries[0].chip.word"
-      ]
-    },
-    {
-      "t": "أين تسجّل",
-      "of": "e6ebe3c6",
-      "at": [
-        "cannon:signup.entries[0].title"
       ]
     },
     {
@@ -1500,20 +2241,6 @@
       ]
     },
     {
-      "t": "لا تذكر الصفحات العامة أي الصفوف يجوز لطلابها القيادة، ولا ما إذا كان تصريح الوقوف مطلوبًا.",
-      "of": "958df961",
-      "at": [
-        "cannon:carpool.cells[9].text"
-      ]
-    },
-    {
-      "t": "أي الصفوف يجوز لطلابها القيادة إلى المدرسة، وهل يلزم تصريح وقوف؟ وإن كان كذلك، فكم يكلّف؟",
-      "of": "bc7256b8",
-      "at": [
-        "cannon:carpool.cells[9].question"
-      ]
-    },
-    {
       "t": "قواعد صفّ السيارات مأخوذة من صفحة كُتبت لعام 2025–26، أثناء أعمال بناء انتهت منذ ذلك الحين. اسأل عمّا إذا تغيّر شيء.",
       "of": "6d3ac2db",
       "at": [
@@ -1602,13 +2329,6 @@
       "of": "8d977808",
       "at": [
         "cannon:ask.questions[11]"
-      ]
-    },
-    {
-      "t": "كيف تعرف العائلات أن حافلة متأخرة؟",
-      "of": "c856f3d7",
-      "at": [
-        "cannon:ask.questions[12]"
       ]
     },
     {

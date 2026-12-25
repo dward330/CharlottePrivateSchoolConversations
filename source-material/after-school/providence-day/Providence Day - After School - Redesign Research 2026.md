@@ -350,3 +350,10 @@ The fee-document line in "Sources & Where to Verify" was relabelled so it no lon
 
 Providence Day rebuilt its website in late 2026. Every URL below was probed in a browser on 2026-12-03; the full map is in `source-material/news/providence-day/Providence Day - News - Website Revamp and URL Map 2026-12.md`. The source list above was updated in place.
 
+### Correction 2026-12-25 (plan transportpd)
+
+The notes above call the 7:30–7:50 am arrival window "unsupervised drop-off". No live page says so.
+The school's Daily Schedule PDF ( https://www.providenceday.org/uploaded/Admissions/Daily_Schedule.pdf ,
+undated, read 2026-12-25) only encourages families to arrive in that window, and no page read that day
+says whether anyone watches students before class. The app now says that. The full read is in
+`source-material/transportation/providence-day/`.

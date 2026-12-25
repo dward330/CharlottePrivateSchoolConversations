@@ -396,12 +396,12 @@ school has yet, and `/__dev/bus-routes/` on the dev server is its built counterp
 | Card (link name) | Kind | Held by | Captured from | Deep link |
 |---|---|--:|---|---|
 | `bus-routes-and-stops` | stop grid or route lines by the card's width, with a "Your stop" picker | 1 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/bus-routes-and-stops |
-| `what-the-bus-costs` | grid, a NOT STATED cell | 2 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/what-the-bus-costs |
-| `shuttle-and-late-bus` | entries, time and word chips | 2 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/shuttle-and-late-bus |
-| `signing-up` | entries, date and word chips | 2 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/signing-up |
-| `carpool-parking-and-driving` | grid, cells with and without a figure | 2 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/carpool-parking-and-driving |
-| `ask-the-school` | questions, gap questions first | 2 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/ask-the-school |
-| `bus-routes-and-stops` | place groups, no published order, a NOT STATED row | 1 | Cannon | https://charlotteschoolinsights.com/school/cannon/#transportation-and-carpool/bus-routes-and-stops |
+| `what-the-bus-costs` | grid, a NOT STATED cell | 3 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/what-the-bus-costs |
+| `shuttle-and-late-bus` | entries, time and word chips | 3 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/shuttle-and-late-bus |
+| `signing-up` | entries, date and word chips | 3 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/signing-up |
+| `carpool-parking-and-driving` | grid, cells with and without a figure | 3 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/carpool-parking-and-driving |
+| `ask-the-school` | questions, gap questions first | 3 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/ask-the-school |
+| `bus-routes-and-stops` | place groups, no published order, a NOT STATED row (Providence Day: one row per area, times in the row) | 2 | Cannon | https://charlotteschoolinsights.com/school/cannon/#transportation-and-carpool/bus-routes-and-stops |
 
 ### Summer Programs
 
@@ -526,7 +526,7 @@ and needs `<out>/fonts/` from `--fonts` beside it when published.
 
 ```
 # Home
-npm run design:capture -- '--page' '/' '--name' 'Home' '--out' <out> '--refs' 'Home page' '--sha' 'afba6aab' '--card-links' 'off' '--interactive' 'the school cards and the language menu'
+npm run design:capture -- '--page' '/' '--name' 'Home' '--out' <out> '--refs' 'Home page' '--sha' '1c69873e' '--card-links' 'off' '--interactive' 'the school cards and the language menu'
 
 # Compare Schools
 npm run design:capture -- '--page' '/compare/?topic=college-support&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day' '--name' 'Compare Schools' '--out' <out> '--refs' 'every high school, College Support (the default Compare topic)' '--sha' 'de39229f' '--card-links' 'off' '--interactive' 'the topic and school pickers, row tips and the leader tint'
@@ -568,7 +568,7 @@ npm run design:capture -- '--page' '/compare/?topic=after-school&schools=cannon%
 npm run design:capture -- '--page' '/school/providence-day/admissions-checklist/' '--name' 'Admissions Checklist' '--out' <out> '--refs' 'Providence Day' '--sha' 'ff5ab214' '--interactive' 'the band switch and Print'
 
 # Providence Day School
-npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Providence Day School' '--out' <out> '--refs' 'Providence Day (K-12 school page as first seen, every card closed)' '--sha' '1817c795' '--cards' 'closed' '--interactive' 'every card opens; chips, side rail, Latest News, video and podcast players'
+npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Providence Day School' '--out' <out> '--refs' 'Providence Day (K-12 school page as first seen, every card closed)' '--sha' '1c69873e' '--cards' 'closed' '--interactive' 'every card opens; chips, side rail, Latest News, video and podcast players'
 
 # School Page (K-8)
 npm run design:capture -- '--page' '/school/charlotte-prep/' '--name' 'School Page (K-8)' '--out' <out> '--refs' 'Charlotte Prep (K-8 school page as first seen, every card closed)' '--sha' '876130aa' '--cards' 'closed' '--interactive' 'every card opens; chips, side rail, Latest News, video and podcast players'
@@ -615,7 +615,7 @@ npm run design:capture -- '--page' '/school/providence-day/' '--name' 'College S
 npm run design:capture -- '--page' '/school/charlotte-prep/' '--name' 'High School Placement Section Redesign' '--out' <out> '--refs' 'Charlotte Prep + Trinity Episcopal'\''s Where They Land card' '--sha' 'ff5ab214' '--area' 'high-school-placement' '--extra' 'trinity-episcopal:high-school-placement/where-they-land'
 
 # After School Section Redesign
-npm run design:capture -- '--page' '/school/providence-day/' '--name' 'After School Section Redesign' '--out' <out> '--refs' 'Providence Day + Charlotte Latin'\''s stat strip (tile basis line)' '--sha' '229961c8' '--area' 'after-school'
+npm run design:capture -- '--page' '/school/providence-day/' '--name' 'After School Section Redesign' '--out' <out> '--refs' 'Providence Day + Charlotte Latin'\''s stat strip (tile basis line)' '--sha' '1c69873e' '--area' 'after-school'
 # then append Charlotte Latin's built `.stat-strip` (from dist/school/charlotte-latin/index.html,
 # #topic-after-school) as a labelled `ds-extra` section: --extra takes cards by id, and a stat strip has none
 
@@ -848,6 +848,7 @@ The same table is in the design project as `As Built - Index.md`.
 | Transportation & Carpool Section, Home | designed 2026-12-23 and approved, then replaced 2026-12-24 by a capture of Country Day's built English section at `32d952f3` (plan `transportccd`; 30,069 bytes, unfolded; its `compat.json` page entry already existed); Home shows 16 areas, 615 source documents and Charlotte Country Day at 14 research areas (19,764 bytes); both verified byte for byte (artifact version `1798112266-4008`). `app-css/` unchanged (all four chunk hashes match); `As Built - Index.md` gained a row and a refresh note |
 | Transportation & Carpool Section, Transportation & Carpool Section - Cannon, Home | re-captured 2026-12-24 at `afba6aab` (plan `transportcannon`, English phase): the outlined stop pills drawn on Country Day's page the same day are now the built ones (32,966 bytes); Cannon's page is new (26,234 bytes, unfolded; re-captured at `97aed272` after the review, with 15 questions, 26,439 bytes) and replaced the approved `… - Proposal - Cannon` page, which was removed, with its `compat.json` entry renamed; Home shows Cannon at 14 research areas and 616 source documents (19,764 bytes); all verified byte for byte (artifact versions `1798119923-8099` and `1798121086-a4c8`). `app-css/app-4.css` re-written (40,027 → 40,547 bytes) for the `tr-*` rules; chunks 1–3 unchanged; `As Built - Index.md` gained a row and a refresh note |
 | Transportation & Carpool Section, Transportation & Carpool Section - Route States, `app-css/app-4.css` | the stop grid and route lines were designed on the section page and approved 2026-12-25 (plan `routelines`), then replaced the same day by a capture of the built English section at `4104f716` with `--fit` (58,068 bytes, all three layouts, unfolded). Compared with the proposal at 1280, 800 and 390px light and 1280px dark: the same 269 or 243 visible texts, none moved; the picker is static, and five lines on other cards carry the wording `main` already had. Route States is new and drawn by hand (26,028 bytes; `compat.json` gained its entry). `app-4.css` was rewritten (44,734 bytes, with the Phase 2 stop-name font rule), chunks 1–3 identical; all verified byte for byte. `As Built - Index.md` gained a row and a refresh note |
+| Home, Providence Day School, After School Section Redesign | re-captured 2026-12-25 at `1c69873e` (plan `transportpd`, English phase): Home shows Providence Day at 14 research areas and 617 source documents (19,771 bytes); the Providence Day page, cards closed, holds the Transportation & Carpool section (103,656 bytes, the largest verified write so far, past the capture script's warning line, which is a warning and not a limit); After School had not been captured since 2026-11-22, so it also catches up on the wording changes since, with Charlotte Latin's stat strip appended (37,978 bytes). No new page: Cannon's page already shows the area-row layout. `app-css/` unchanged (all four chunk hashes match); `As Built - Index.md` gained a refresh note; all verified byte for byte (artifact version `1798224465-b1cd`) |
 | Read Reviews Section | captured, replaced 2026-11-25 (plan `readreviews`; the planning mock is gone) |
 | Faith & Spiritual Life Section | captured, replaced 2026-11-26 (plan `faithlife`, English phase; the planning mock is gone); re-captured from Hickory Grove 2026-11-26 (plan `hgfaithlife`) |
 | Faith & Spiritual Life Section - Covenant Day | new 2026-11-27 (plan `cdfaithlife`): designed first with the reworded belief-list heading, then re-captured from the built app at `aad0553a` and verified byte for byte; designed again for the staff email arrow, re-captured at `866dc3c4` |

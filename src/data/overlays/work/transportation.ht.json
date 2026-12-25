@@ -5,6 +5,953 @@
   "note": "Translate each `text` into `t`. Leave `of` and `at` untouched — they are how the overlay is rebuilt and drift-checked.",
   "strings": [
     {
+      "text": "Getting to school at Providence Day: buses pick up in nine areas, from Myers Park and Dilworth to Ballantyne and Blakeney. New this year, a late activity bus leaves at 5:30 pm for grades 6–12.",
+      "of": "cc614198",
+      "at": [
+        "providence-day:lead.strong"
+      ],
+      "t": "Ki jan pou rive lekòl nan Providence Day: bis yo pran elèv nan nèf zòn, soti Myers Park ak Dilworth rive Ballantyne ak Blakeney. Sa ki nouvo ane sa a: yon bis ta pou aktivite kite a 5:30 p.m. pou klas 6–12."
+    },
+    {
+      "text": "Families register with an online form. Some routes are already full and have a waiting list.",
+      "of": "314b9970",
+      "at": [
+        "providence-day:lead.muted"
+      ],
+      "t": "Fanmi yo enskri ak yon fòm sou entènèt. Kèk wout deja plen epi yo gen yon lis datant."
+    },
+    {
+      "text": "bus routes",
+      "of": "863cd7a1",
+      "at": [
+        "providence-day:stats[0].label",
+        "cannon:stats[0].label"
+      ],
+      "t": "wout bis"
+    },
+    {
+      "text": "in nine pickup areas; the South Park and Foxcroft route is new",
+      "of": "ab2c9e10",
+      "at": [
+        "providence-day:stats[0].note"
+      ],
+      "t": "nan nèf zòn; wout South Park ak Foxcroft la nouvo"
+    },
+    {
+      "text": "round trip, first child",
+      "of": "56bc515e",
+      "at": [
+        "providence-day:stats[1].label",
+        "cannon:stats[1].label"
+      ],
+      "t": "ale-retou, premye timoun"
+    },
+    {
+      "text": "lowest 2026–27 fare; the highest is $1,965",
+      "of": "93d29984",
+      "at": [
+        "providence-day:stats[1].note"
+      ],
+      "t": "pri ki pi ba pou 2026–27; pi wo a se $1,965"
+    },
+    {
+      "text": "5:30 pm",
+      "of": "eebd6470",
+      "at": [
+        "providence-day:stats[2].value",
+        "providence-day:late.entries[0].chip.when"
+      ],
+      "t": "5:30 p.m."
+    },
+    {
+      "text": "late activity bus",
+      "of": "b4e95720",
+      "at": [
+        "providence-day:stats[2].label",
+        "charlotte-country-day:stats[2].label"
+      ],
+      "t": "bis ta pou aktivite"
+    },
+    {
+      "text": "for grades 6–12, with two stops",
+      "of": "48681f23",
+      "at": [
+        "providence-day:stats[2].note"
+      ],
+      "t": "pou klas 6–12, ak de arè"
+    },
+    {
+      "text": "7:30 am",
+      "of": "8f2c25ab",
+      "at": [
+        "providence-day:stats[3].value",
+        "providence-day:carpool.cells[0].value",
+        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
+        "cannon:carpool.cells[0].value"
+      ],
+      "t": "7:30 a.m."
+    },
+    {
+      "text": "morning drop-off begins",
+      "of": "35637bca",
+      "at": [
+        "providence-day:stats[3].label"
+      ],
+      "t": "depoze maten an kòmanse"
+    },
+    {
+      "text": "families are asked to arrive by 7:50 am",
+      "of": "4ec94136",
+      "at": [
+        "providence-day:stats[3].note"
+      ],
+      "t": "yo mande fanmi yo pou yo rive anvan 7:50 a.m."
+    },
+    {
+      "text": "Providence Day offers 8 bus routes in nine areas. Each area has its own morning pickup spot, and most have an afternoon drop-off time too.",
+      "of": "560d3763",
+      "at": [
+        "providence-day:routes.headline"
+      ],
+      "t": "Providence Day ofri 8 wout bis nan nèf zòn. Chak zòn gen pwòp kote bis la pran elèv nan maten, epi pifò gen yon lè retou nan aprèmidi tou."
+    },
+    {
+      "text": "Pickup areas and times",
+      "of": "66c7a834",
+      "at": [
+        "providence-day:routes.areas[0].name"
+      ],
+      "t": "Zòn ak lè"
+    },
+    {
+      "text": "Myers Park",
+      "of": "7e99ea97",
+      "at": [
+        "providence-day:routes.areas[0].rows[0].name"
+      ],
+      "t": "Myers Park"
+    },
+    {
+      "text": "Morning pickup is at the country club parking lot at 7:20 am. Afternoon drop-off is at the Outreach Center or Freedom Park, at 3:30 pm or 3:40 pm.",
+      "of": "dc77c84f",
+      "at": [
+        "providence-day:routes.areas[0].rows[0].text"
+      ],
+      "t": "Nan maten, bis la pran elèv nan pakin country club la a 7:20 a.m. Nan aprèmidi, li depoze yo nan Outreach Center oswa Freedom Park, a 3:30 p.m. oswa 3:40 p.m."
+    },
+    {
+      "text": "Dilworth",
+      "of": "dc42167e",
+      "at": [
+        "providence-day:routes.areas[0].rows[1].name"
+      ],
+      "t": "Dilworth"
+    },
+    {
+      "text": "Pickup 7:15 am, drop-off 3:35 pm. The bus stops in the parking lot at Dilworth Road and Arosa Avenue.",
+      "of": "4df90b25",
+      "at": [
+        "providence-day:routes.areas[0].rows[1].text"
+      ],
+      "t": "Bis la pran elèv a 7:15 a.m., li depoze yo a 3:35 p.m. Li kanpe nan pakin ki nan Dilworth Road ak Arosa Avenue."
+    },
+    {
+      "text": "Mint Museum",
+      "of": "77400957",
+      "at": [
+        "providence-day:routes.areas[0].rows[2].name"
+      ],
+      "t": "Mint Museum"
+    },
+    {
+      "text": "Morning only, on Randolph Road: pickup 7:25 am. In the afternoon, riders get off at the Myers Park Outreach Center.",
+      "of": "68c4f058",
+      "at": [
+        "providence-day:routes.areas[0].rows[2].text"
+      ],
+      "t": "Nan maten sèlman, sou Randolph Road: bis la pran elèv a 7:25 a.m. Nan aprèmidi, elèv yo desann nan Outreach Center Myers Park la."
+    },
+    {
+      "text": "Ballantyne",
+      "of": "b95cd961",
+      "at": [
+        "providence-day:routes.areas[0].rows[3].name"
+      ],
+      "t": "Ballantyne"
+    },
+    {
+      "text": "Pickup 7:00 am, drop-off 3:50 pm.",
+      "of": "4097f118",
+      "at": [
+        "providence-day:routes.areas[0].rows[3].text"
+      ],
+      "t": "Bis la pran elèv a 7:00 a.m., li depoze yo a 3:50 p.m."
+    },
+    {
+      "text": "Carmel",
+      "of": "0614568d",
+      "at": [
+        "providence-day:routes.areas[0].rows[4].name",
+        "providence-day:cost.cells[1].title"
+      ],
+      "t": "Carmel"
+    },
+    {
+      "text": "Pickup 7:15 am, drop-off 3:35 pm, at 5815 Carmel Road.",
+      "of": "802bb2e3",
+      "at": [
+        "providence-day:routes.areas[0].rows[4].text"
+      ],
+      "t": "Bis la pran elèv a 7:15 a.m., li depoze yo a 3:35 p.m., nan 5815 Carmel Road."
+    },
+    {
+      "text": "Blakeney",
+      "of": "be4e4c02",
+      "at": [
+        "providence-day:routes.areas[0].rows[5].name"
+      ],
+      "t": "Blakeney"
+    },
+    {
+      "text": "Pickup 7:00 am, drop-off 3:50 pm, in the parking lot.",
+      "of": "76afc829",
+      "at": [
+        "providence-day:routes.areas[0].rows[5].text"
+      ],
+      "t": "Bis la pran elèv a 7:00 a.m., li depoze yo a 3:50 p.m., nan pakin nan."
+    },
+    {
+      "text": "Stonecrest",
+      "of": "9f7d16dd",
+      "at": [
+        "providence-day:routes.areas[0].rows[6].name",
+        "providence-day:late.entries[2].title"
+      ],
+      "t": "Stonecrest"
+    },
+    {
+      "text": "Pickup 7:10 am, drop-off 3:40 pm.",
+      "of": "c961b028",
+      "at": [
+        "providence-day:routes.areas[0].rows[6].text"
+      ],
+      "t": "Bis la pran elèv a 7:10 a.m., li depoze yo a 3:40 p.m."
+    },
+    {
+      "text": "South Park",
+      "of": "72ecb986",
+      "at": [
+        "providence-day:routes.areas[0].rows[7].name"
+      ],
+      "t": "South Park"
+    },
+    {
+      "text": "Pickup 7:20 am, on Park S Dr. The sign-up form sends afternoon riders to Carmel or Foxcroft, but the school also lists an afternoon time here, so ask which is right.",
+      "of": "95dac191",
+      "at": [
+        "providence-day:routes.areas[0].rows[7].text"
+      ],
+      "t": "Bis la pran elèv a 7:20 a.m., sou Park S Dr. Fòm enskripsyon an voye pasaje aprèmidi yo Carmel oswa Foxcroft, men lekòl la bay yon lè aprèmidi isit la tou, kidonk mande kilès ki kòrèk."
+    },
+    {
+      "text": "Foxcroft",
+      "of": "91d03702",
+      "at": [
+        "providence-day:routes.areas[0].rows[8].name"
+      ],
+      "t": "Foxcroft"
+    },
+    {
+      "text": "Pickup 7:30 am, drop-off 3:30 pm, on Sedley Road.",
+      "of": "d5a30d92",
+      "at": [
+        "providence-day:routes.areas[0].rows[8].text"
+      ],
+      "t": "Bis la pran elèv a 7:30 a.m., li depoze yo a 3:30 p.m., sou Sedley Road."
+    },
+    {
+      "text": "Times at school",
+      "of": "46b497ea",
+      "at": [
+        "providence-day:routes.areas[0].rows[9].name"
+      ],
+      "t": "Lè nan lekòl la"
+    },
+    {
+      "text": "The school does not say when buses reach campus in the morning or leave in the afternoon.",
+      "of": "67dd168d",
+      "at": [
+        "providence-day:routes.areas[0].rows[9].text"
+      ],
+      "t": "Lekòl la pa di ki lè bis yo rive nan kanpis la nan maten ni ki lè yo kite l nan aprèmidi."
+    },
+    {
+      "text": "What time does each bus reach school in the morning, and what time does it leave in the afternoon?",
+      "of": "48494e0b",
+      "at": [
+        "providence-day:routes.areas[0].rows[9].question"
+      ],
+      "t": "A ki lè chak bis rive lekòl nan maten, epi a ki lè li kite nan aprèmidi?"
+    },
+    {
+      "text": "The South Park and Foxcroft route is new for 2026–27, and the school is still confirming that enough families want it.",
+      "of": "0b8e89d5",
+      "at": [
+        "providence-day:routes.note"
+      ],
+      "t": "Wout South Park ak Foxcroft la nouvo pou 2026–27, epi lekòl la ap verifye toujou si gen ase fanmi ki vle l."
+    },
+    {
+      "text": "A year of round trips costs $1,830 to $1,965 for a first child in 2026–27, depending on the area. Brothers and sisters pay less.",
+      "of": "62c4a420",
+      "at": [
+        "providence-day:cost.headline"
+      ],
+      "t": "Yon ane ale-retou koute $1,830 rive $1,965 pou yon premye timoun nan 2026–27, selon zòn nan. Frè ak sè yo peye mwens."
+    },
+    {
+      "text": "Myers Park, Dilworth, Mint Museum, South Park and Foxcroft",
+      "of": "80c33895",
+      "at": [
+        "providence-day:cost.cells[0].title"
+      ],
+      "t": "Myers Park, Dilworth, Mint Museum, South Park ak Foxcroft"
+    },
+    {
+      "text": "Round trip for a first child in 2026–27. Each sibling: $1,379. One way: $1,098, or $827 for a sibling.",
+      "of": "3b88ac5d",
+      "at": [
+        "providence-day:cost.cells[0].text"
+      ],
+      "t": "Ale-retou pou yon premye timoun nan 2026–27. Chak frè oswa sè: $1,379. Yon sèl sans: $1,098, oswa $827 pou yon frè oswa yon sè."
+    },
+    {
+      "text": "Round trip for a first child in 2026–27. Each sibling: $1,384. One way: $1,113, or $830 for a sibling.",
+      "of": "8cf0c567",
+      "at": [
+        "providence-day:cost.cells[1].text"
+      ],
+      "t": "Ale-retou pou yon premye timoun nan 2026–27. Chak frè oswa sè: $1,384. Yon sèl sans: $1,113, oswa $830 pou yon frè oswa yon sè."
+    },
+    {
+      "text": "Ballantyne, Blakeney and Stonecrest",
+      "of": "db650b45",
+      "at": [
+        "providence-day:cost.cells[2].title"
+      ],
+      "t": "Ballantyne, Blakeney ak Stonecrest"
+    },
+    {
+      "text": "Round trip for a first child in 2026–27. Each sibling: $1,507. One way: $1,179, or $904 for a sibling.",
+      "of": "e322e2a2",
+      "at": [
+        "providence-day:cost.cells[2].text"
+      ],
+      "t": "Ale-retou pou yon premye timoun nan 2026–27. Chak frè oswa sè: $1,507. Yon sèl sans: $1,179, oswa $904 pou yon frè oswa yon sè."
+    },
+    {
+      "text": "Activity bus",
+      "of": "9c619c22",
+      "at": [
+        "providence-day:cost.cells[3].title",
+        "cannon:cost.cells[6].title"
+      ],
+      "t": "Bis pou aktivite"
+    },
+    {
+      "text": "For the fall or winter season in 2026–27. The spring price is not posted yet. Students already signed up for round trips are not charged this price.",
+      "of": "f8eba105",
+      "at": [
+        "providence-day:cost.cells[3].text"
+      ],
+      "t": "Pou sezon otòn oswa ivè nan 2026–27. Pri prentan an poko pibliye. Elèv ki deja enskri pou ale-retou pa peye pri sa a."
+    },
+    {
+      "text": "Financial aid",
+      "of": "d9077902",
+      "at": [
+        "providence-day:cost.cells[4].title",
+        "cannon:cost.cells[7].title"
+      ],
+      "t": "Èd finansye"
+    },
+    {
+      "text": "Aid may be available for some extra costs, and the bus is one of the costs the school lists.",
+      "of": "ba058827",
+      "at": [
+        "providence-day:cost.cells[4].text"
+      ],
+      "t": "Èd ka disponib pou kèk depans anplis, epi bis la se youn nan depans lekòl la site."
+    },
+    {
+      "text": "Two activity buses leave campus at 5:30 pm for students in grades 6–12. One goes to Freedom Park and one to Stonecrest.",
+      "of": "45b717f9",
+      "at": [
+        "providence-day:late.headline"
+      ],
+      "t": "De bis pou aktivite kite kanpis la a 5:30 p.m. pou elèv nan klas 6–12. Youn ale Freedom Park epi lòt la ale Stonecrest."
+    },
+    {
+      "text": "Activity buses leave",
+      "of": "153ec5e5",
+      "at": [
+        "providence-day:late.entries[0].title"
+      ],
+      "t": "Bis pou aktivite yo kite"
+    },
+    {
+      "text": "Both leave from the Dining Hall exit drive.",
+      "of": "97d8ef0e",
+      "at": [
+        "providence-day:late.entries[0].text"
+      ],
+      "t": "Tou de kite soti nan ale sòti Dining Hall la."
+    },
+    {
+      "text": "5:45 pm",
+      "of": "32928e6c",
+      "at": [
+        "providence-day:late.entries[1].chip.when"
+      ],
+      "t": "5:45 p.m."
+    },
+    {
+      "text": "Freedom Park",
+      "of": "72643faf",
+      "at": [
+        "providence-day:late.entries[1].title"
+      ],
+      "t": "Freedom Park"
+    },
+    {
+      "text": "About when the bus arrives. This stop is central for Myers Park and Dilworth families.",
+      "of": "2fde120b",
+      "at": [
+        "providence-day:late.entries[1].text"
+      ],
+      "t": "Apeprè lè bis la rive. Arè sa a santral pou fanmi Myers Park ak Dilworth."
+    },
+    {
+      "text": "6:00 pm",
+      "of": "62fb090c",
+      "at": [
+        "providence-day:late.entries[2].chip.when"
+      ],
+      "t": "6:00 p.m."
+    },
+    {
+      "text": "About when the bus reaches the Regal theater. This stop is central for Blakeney and Ballantyne families.",
+      "of": "e8a146d9",
+      "at": [
+        "providence-day:late.entries[2].text"
+      ],
+      "t": "Apeprè lè bis la rive nan sinema Regal la. Arè sa a santral pou fanmi Blakeney ak Ballantyne."
+    },
+    {
+      "text": "EACH SEASON",
+      "of": "d0d81ec5",
+      "at": [
+        "providence-day:late.entries[3].chip.word"
+      ],
+      "t": "CHAK SEZON"
+    },
+    {
+      "text": "Sign up again every season",
+      "of": "219355bf",
+      "at": [
+        "providence-day:late.entries[3].title"
+      ],
+      "t": "Enskri ankò chak sezon"
+    },
+    {
+      "text": "Fall, winter and spring each need a new sign-up, even for students who already ride a regular route.",
+      "of": "eb919a0d",
+      "at": [
+        "providence-day:late.entries[3].text"
+      ],
+      "t": "Otòn, ivè ak prentan mande chak yon nouvo enskripsyon, menm pou elèv ki deja pran yon wout regilye."
+    },
+    {
+      "text": "TRYOUTS",
+      "of": "68ceeff3",
+      "at": [
+        "providence-day:late.entries[4].chip.word"
+      ],
+      "t": "ESÈ EKIP"
+    },
+    {
+      "text": "It is fine to wait",
+      "of": "f2f1e242",
+      "at": [
+        "providence-day:late.entries[4].title"
+      ],
+      "t": "Ou ka tann"
+    },
+    {
+      "text": "Families can sign up after tryouts. If a student does not make the team, tell the school and there is no charge. If you are paying for the season, you owe the full fee even if your child stops riding.",
+      "of": "51519217",
+      "at": [
+        "providence-day:late.entries[4].text"
+      ],
+      "t": "Fanmi yo ka enskri apre esè pou ekip yo. Si yon elèv pa antre nan ekip la, di lekòl la sa epi ou pa peye anyen. Si w ap peye pou sezon an, ou dwe tout frè a menm si pitit ou sispann pran bis la."
+    },
+    {
+      "text": "Families register with an online form, and some routes are already full. The school does not give a deadline.",
+      "of": "98895723",
+      "at": [
+        "providence-day:signup.headline"
+      ],
+      "t": "Fanmi yo enskri ak yon fòm sou entènèt, epi kèk wout deja plen. Lekòl la pa bay yon dat limit."
+    },
+    {
+      "text": "ONLINE",
+      "of": "d9867a4a",
+      "at": [
+        "providence-day:signup.entries[0].chip.word"
+      ],
+      "t": "SOU ENTÈNÈT"
+    },
+    {
+      "text": "Where to register",
+      "of": "e6ebe3c6",
+      "at": [
+        "providence-day:signup.entries[0].title",
+        "cannon:signup.entries[0].title"
+      ],
+      "t": "Ki kote pou enskri"
+    },
+    {
+      "text": "Use the form linked from the Transportation page. You need your child’s student ID number, which is on the contact card in Charger Commons.",
+      "of": "f45770eb",
+      "at": [
+        "providence-day:signup.entries[0].text"
+      ],
+      "t": "Sèvi ak fòm ki gen lyen li sou paj Transportation. W ap bezwen nimewo idantifikasyon elèv pitit ou, ki sou kat kontak la nan Charger Commons."
+    },
+    {
+      "text": "WAITLIST",
+      "of": "786cc3a8",
+      "at": [
+        "providence-day:signup.entries[1].chip.word"
+      ],
+      "t": "LIS DATANT"
+    },
+    {
+      "text": "Some routes are full",
+      "of": "f9a63500",
+      "at": [
+        "providence-day:signup.entries[1].title"
+      ],
+      "t": "Kèk wout plen"
+    },
+    {
+      "text": "In December 2026 the form listed Myers Park and Dilworth as full. New riders on a full route go on a waiting list.",
+      "of": "e9b3f4a4",
+      "at": [
+        "providence-day:signup.entries[1].text"
+      ],
+      "t": "An desanm 2026, fòm nan te endike Myers Park ak Dilworth te plen. Nouvo pasaje sou yon wout ki plen ale sou yon lis datant."
+    },
+    {
+      "text": "SAME DAY",
+      "of": "f3154c99",
+      "at": [
+        "providence-day:signup.entries[2].chip.word"
+      ],
+      "t": "MENM JOU"
+    },
+    {
+      "text": "Hearing back",
+      "of": "79407cae",
+      "at": [
+        "providence-day:signup.entries[2].title"
+      ],
+      "t": "Repons lekòl la"
+    },
+    {
+      "text": "Filling in the form does not hold a seat. The school will contact you about space, so get in touch if you hear nothing that day.",
+      "of": "5edce71e",
+      "at": [
+        "providence-day:signup.entries[2].text"
+      ],
+      "t": "Ranpli fòm nan pa rezève yon plas. Lekòl la ap kontakte w pou di w si gen plas, kidonk kontakte yo si w pa pran nouvèl jou sa a."
+    },
+    {
+      "text": "BILLING",
+      "of": "d1c09b3c",
+      "at": [
+        "providence-day:signup.entries[3].chip.word"
+      ],
+      "t": "FAKTIRASYON"
+    },
+    {
+      "text": "Pay once or monthly",
+      "of": "08ef2a06",
+      "at": [
+        "providence-day:signup.entries[3].title"
+      ],
+      "t": "Peye yon sèl fwa oswa chak mwa"
+    },
+    {
+      "text": "The fee goes on your Blackbaud account. You owe the full year even if your child stops riding.",
+      "of": "b1828961",
+      "at": [
+        "providence-day:signup.entries[3].text"
+      ],
+      "t": "Yo mete frè a sou kont Blackbaud ou. Ou dwe tout ane a menm si pitit ou sispann pran bis la."
+    },
+    {
+      "text": "LOWER SCHOOL",
+      "of": "137dce6a",
+      "at": [
+        "providence-day:signup.entries[4].chip.word"
+      ],
+      "t": "LOWER SCHOOL"
+    },
+    {
+      "text": "Walk your child to the bus",
+      "of": "78a16e9b",
+      "at": [
+        "providence-day:signup.entries[4].title"
+      ],
+      "t": "Mennen pitit ou jouk nan bis la"
+    },
+    {
+      "text": "Bring your child to the bus door in the morning and meet them there in the afternoon. New parents and babysitters may be asked for ID.",
+      "of": "aa550544",
+      "at": [
+        "providence-day:signup.entries[4].text"
+      ],
+      "t": "Mennen pitit ou nan pòt bis la nan maten epi tann li la nan aprèmidi. Yo ka mande nouvo paran ak gadò timoun yon pyès idantite."
+    },
+    {
+      "text": "CONTACT",
+      "of": "d04dc443",
+      "at": [
+        "providence-day:signup.entries[5].chip.word",
+        "charlotte-country-day:signup.entries[5].chip.word",
+        "cannon:signup.entries[5].chip.word"
+      ],
+      "t": "KONTAK"
+    },
+    {
+      "text": "Who to ask about the bus",
+      "of": "89a0df01",
+      "at": [
+        "providence-day:signup.entries[5].title",
+        "charlotte-country-day:signup.entries[5].title",
+        "cannon:signup.entries[5].title"
+      ],
+      "t": "Ki moun pou mande sou bis la"
+    },
+    {
+      "text": "The transportation office, pds.transportation@providenceday.org.",
+      "of": "0119779a",
+      "at": [
+        "providence-day:signup.entries[5].text"
+      ],
+      "t": "Biwo transpò a, pds.transportation@providenceday.org."
+    },
+    {
+      "text": "Families are asked to arrive between 7:30 am and 7:50 am. The end of the day runs from 1:00 pm to 3:10 pm, depending on the grade.",
+      "of": "9cf7cf15",
+      "at": [
+        "providence-day:carpool.headline"
+      ],
+      "t": "Yo mande fanmi yo pou yo rive ant 7:30 a.m. ak 7:50 a.m. Fen jounen an soti 1:00 p.m. rive 3:10 p.m., selon klas la."
+    },
+    {
+      "text": "Morning drop-off",
+      "of": "4129b918",
+      "at": [
+        "providence-day:carpool.cells[0].title"
+      ],
+      "t": "Depoze nan maten"
+    },
+    {
+      "text": "Families are asked to arrive between 7:30 am and 7:50 am. Class begins at 8:00 am in every division.",
+      "of": "b1045658",
+      "at": [
+        "providence-day:carpool.cells[0].text"
+      ],
+      "t": "Yo mande fanmi yo pou yo rive ant 7:30 a.m. ak 7:50 a.m. Kou yo kòmanse a 8:00 a.m. nan tout divizyon yo."
+    },
+    {
+      "text": "Lower School classrooms open",
+      "of": "66c7b5d6",
+      "at": [
+        "providence-day:carpool.cells[1].title"
+      ],
+      "t": "Saldeklas Lower School yo louvri"
+    },
+    {
+      "text": "7:50 am",
+      "of": "a9b437c9",
+      "at": [
+        "providence-day:carpool.cells[1].value",
+        "charlotte-country-day:routes.groups[0].rows[0].stops[1].time",
+        "charlotte-country-day:routes.groups[0].rows[1].stops[3].time",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[4].time"
+      ],
+      "t": "7:50 a.m."
+    },
+    {
+      "text": "Students go to their classrooms at this time.",
+      "of": "bb0adbdc",
+      "at": [
+        "providence-day:carpool.cells[1].text"
+      ],
+      "t": "Elèv yo ale nan saldeklas yo a lè sa a."
+    },
+    {
+      "text": "Transitional Kindergarten ends",
+      "of": "96a08009",
+      "at": [
+        "providence-day:carpool.cells[2].title"
+      ],
+      "t": "Transitional Kindergarten fini"
+    },
+    {
+      "text": "1:00 pm",
+      "of": "19a1fbbd",
+      "at": [
+        "providence-day:carpool.cells[2].value"
+      ],
+      "t": "1:00 p.m."
+    },
+    {
+      "text": "Extended Day is available after this for a fee.",
+      "of": "d4d30a0d",
+      "at": [
+        "providence-day:carpool.cells[2].text",
+        "providence-day:carpool.cells[3].text"
+      ],
+      "t": "Apre sa, Extended Day disponib, ak yon frè."
+    },
+    {
+      "text": "Kindergarten ends",
+      "of": "7bfa2b91",
+      "at": [
+        "providence-day:carpool.cells[3].title"
+      ],
+      "t": "Kindergarten fini"
+    },
+    {
+      "text": "2:00 pm",
+      "of": "66a9ead0",
+      "at": [
+        "providence-day:carpool.cells[3].value"
+      ],
+      "t": "2:00 p.m."
+    },
+    {
+      "text": "Grades 1–5 end",
+      "of": "fa24de7b",
+      "at": [
+        "providence-day:carpool.cells[4].title"
+      ],
+      "t": "Klas 1–5 fini"
+    },
+    {
+      "text": "2:50 pm",
+      "of": "e2f272df",
+      "at": [
+        "providence-day:carpool.cells[4].value"
+      ],
+      "t": "2:50 p.m."
+    },
+    {
+      "text": "On December 18, 2026, and May 25, 2027, TK through grade 5 ends at noon.",
+      "of": "8852ee5d",
+      "at": [
+        "providence-day:carpool.cells[4].text"
+      ],
+      "t": "18 desanm 2026 ak 25 me 2027, TK rive klas 5 fini a midi."
+    },
+    {
+      "text": "Grades 6–12 end",
+      "of": "2f06bc56",
+      "at": [
+        "providence-day:carpool.cells[5].title"
+      ],
+      "t": "Klas 6–12 fini"
+    },
+    {
+      "text": "3:10 pm",
+      "of": "019c092c",
+      "at": [
+        "providence-day:carpool.cells[5].value"
+      ],
+      "t": "3:10 p.m."
+    },
+    {
+      "text": "When the last class of the day ends.",
+      "of": "8158fb5e",
+      "at": [
+        "providence-day:carpool.cells[5].text"
+      ],
+      "t": "Lè dènye kou jounen an fini."
+    },
+    {
+      "text": "Carpool line",
+      "of": "44d38447",
+      "at": [
+        "providence-day:carpool.cells[6].title"
+      ],
+      "t": "Liy carpool"
+    },
+    {
+      "text": "The public pages do not say where each division loads or how the line works.",
+      "of": "de2bf8bc",
+      "at": [
+        "providence-day:carpool.cells[6].text"
+      ],
+      "t": "Paj piblik yo pa di ki kote elèv chak divizyon monte machin ni ki jan liy lan mache."
+    },
+    {
+      "text": "How does the carpool line work, where does each division load, and do we need a car tag?",
+      "of": "d32e37c2",
+      "at": [
+        "providence-day:carpool.cells[6].question"
+      ],
+      "t": "Ki jan liy carpool la mache, ki kote elèv chak divizyon monte machin, epi èske nou bezwen yon etikèt pou machin nan?"
+    },
+    {
+      "text": "Student drivers",
+      "of": "a2697e17",
+      "at": [
+        "providence-day:carpool.cells[7].title",
+        "charlotte-country-day:carpool.cells[9].title",
+        "cannon:carpool.cells[9].title"
+      ],
+      "t": "Elèv ki kondui"
+    },
+    {
+      "text": "The public pages do not say which grades may drive, or whether a parking permit is needed.",
+      "of": "958df961",
+      "at": [
+        "providence-day:carpool.cells[7].text",
+        "cannon:carpool.cells[9].text"
+      ],
+      "t": "Paj piblik yo pa di ki klas ki gen dwa kondwi, ni si yon pèmi pakin nesesè."
+    },
+    {
+      "text": "Which grades may drive to school, and is a parking permit needed? If so, what does it cost?",
+      "of": "bc7256b8",
+      "at": [
+        "providence-day:carpool.cells[7].question",
+        "cannon:carpool.cells[9].question"
+      ],
+      "t": "Ki klas ki gen dwa kondwi vin lekòl, epi èske yon pèmi pakin nesesè? Si wi, konbyen li koute?"
+    },
+    {
+      "text": "These times come from a school schedule that has no date on it, so check them before the first day.",
+      "of": "e125f584",
+      "at": [
+        "providence-day:carpool.note"
+      ],
+      "t": "Lè sa yo soti nan yon orè lekòl la ki pa gen dat sou li, kidonk verifye yo anvan premye jou a."
+    },
+    {
+      "text": "Good questions to bring to a tour or an admissions call.",
+      "of": "12e85596",
+      "at": [
+        "providence-day:ask.headline",
+        "charlotte-country-day:ask.headline",
+        "cannon:ask.headline"
+      ],
+      "t": "Bon kesyon pou w pote nan yon vizit oswa yon apèl ak biwo admisyon an."
+    },
+    {
+      "text": "Does the South Park bus run in the afternoon? The Transportation page gives a 3:40 pm time, but the sign-up form says “Morning Only” and sends afternoon riders to Carmel or Foxcroft.",
+      "of": "e1a57402",
+      "at": [
+        "providence-day:ask.questions[0]"
+      ],
+      "t": "Èske bis South Park la sikile nan aprèmidi? Paj Transportation la bay 3:40 p.m., men fòm enskripsyon an di “maten sèlman” epi li voye pasaje aprèmidi yo Carmel oswa Foxcroft."
+    },
+    {
+      "text": "Is the new South Park and Foxcroft route running? The Transportation page says you are still checking for enough interest, but the form is taking sign-ups.",
+      "of": "877c2328",
+      "at": [
+        "providence-day:ask.questions[1]"
+      ],
+      "t": "Èske nouvo wout South Park ak Foxcroft la ap sikile? Paj Transportation la di n ap verifye toujou si gen ase enterè, men fòm nan ap pran enskripsyon."
+    },
+    {
+      "text": "Do round-trip riders pay anything for the activity bus? The form says it costs $450 “unless” a student is signed up for round trips.",
+      "of": "74195a9f",
+      "at": [
+        "providence-day:ask.questions[2]"
+      ],
+      "t": "Èske pasaje ale-retou yo peye anyen pou bis aktivite a? Fòm nan di li koute $450 “sof si” yon elèv enskri pou ale-retou."
+    },
+    {
+      "text": "Can Lower School students ride the activity bus? The Transportation page says buses are for “students of all ages,” but the form says grades 6 to 12.",
+      "of": "d3f78aa1",
+      "at": [
+        "providence-day:ask.questions[3]"
+      ],
+      "t": "Èske elèv Lower School ka pran bis aktivite a? Paj Transportation la di bis yo se pou “elèv tout laj”, men fòm nan di klas 6 rive 12."
+    },
+    {
+      "text": "In Myers Park, which afternoon time is for the Outreach Center and which is for Freedom Park?",
+      "of": "7537f7b6",
+      "at": [
+        "providence-day:ask.questions[4]"
+      ],
+      "t": "Nan Myers Park, ki lè aprèmidi ki pou Outreach Center epi kilès ki pou Freedom Park?"
+    },
+    {
+      "text": "Transitional Kindergarten ends at 1:00 pm and Kindergarten at 2:00 pm. Where do those students wait for the afternoon bus, and is there a charge?",
+      "of": "68c7d020",
+      "at": [
+        "providence-day:ask.questions[5]"
+      ],
+      "t": "Transitional Kindergarten fini a 1:00 p.m. epi Kindergarten a 2:00 p.m. Ki kote elèv sa yo tann bis aprèmidi a, epi èske gen yon frè?"
+    },
+    {
+      "text": "When does bus registration open for next year, and is there a deadline?",
+      "of": "8cf44c15",
+      "at": [
+        "providence-day:ask.questions[6]"
+      ],
+      "t": "Ki lè enskripsyon pou bis la louvri pou ane pwochèn, epi èske gen yon dat limit?"
+    },
+    {
+      "text": "How long is the waiting list for Myers Park and Dilworth?",
+      "of": "69ea81b9",
+      "at": [
+        "providence-day:ask.questions[7]"
+      ],
+      "t": "Ki longè lis datant la pou Myers Park ak Dilworth?"
+    },
+    {
+      "text": "Who watches students who arrive at 7:30 am, before classrooms open?",
+      "of": "5138c248",
+      "at": [
+        "providence-day:ask.questions[8]"
+      ],
+      "t": "Kiyès ki veye elèv ki rive a 7:30 a.m., anvan saldeklas yo louvri?"
+    },
+    {
+      "text": "How do families find out that a bus is running late?",
+      "of": "c856f3d7",
+      "at": [
+        "providence-day:ask.questions[9]",
+        "cannon:ask.questions[12]"
+      ],
+      "t": "Ki jan fanmi yo aprann yon bis an reta?"
+    },
+    {
+      "text": "December 25, 2026",
+      "of": "bee983c5",
+      "at": [
+        "providence-day:ask.asOf"
+      ],
+      "t": "25 desanm 2026"
+    },
+    {
       "text": "Getting to school at Charlotte Country Day: buses run from Myers Park, Charlotte Country Club and Sugar Creek, and a shuttle links the Cannon and Bissell campuses. A late activity bus leaves at 5:15 pm.",
       "of": "2f442a4e",
       "at": [
@@ -60,14 +1007,6 @@
         "charlotte-country-day:late.entries[2].chip.when"
       ],
       "t": "5:15 p.m."
-    },
-    {
-      "text": "late activity bus",
-      "of": "b4e95720",
-      "at": [
-        "charlotte-country-day:stats[2].label"
-      ],
-      "t": "bis ta pou aktivite"
     },
     {
       "text": "leaves Bissell Campus, reaching Cornwell Center at 5:55 pm",
@@ -136,16 +1075,6 @@
         "charlotte-country-day:late.entries[0].chip.when"
       ],
       "t": "7:20 a.m."
-    },
-    {
-      "text": "7:50 am",
-      "of": "a9b437c9",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[0].stops[1].time",
-        "charlotte-country-day:routes.groups[0].rows[1].stops[3].time",
-        "charlotte-country-day:routes.groups[0].rows[4].stops[4].time"
-      ],
-      "t": "7:50 a.m."
     },
     {
       "text": "Route #2",
@@ -254,15 +1183,6 @@
         "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
       ],
       "t": "7:15 a.m."
-    },
-    {
-      "text": "7:30 am",
-      "of": "8f2c25ab",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
-        "cannon:carpool.cells[0].value"
-      ],
-      "t": "7:30 a.m."
     },
     {
       "text": "Afternoon routes",
@@ -751,24 +1671,6 @@
       "t": "Yo avèti fanmi yo pa imèl oswa mesaj vokal, kidonk nimewo telefòn ki nan dosye a dwe ajou."
     },
     {
-      "text": "CONTACT",
-      "of": "d04dc443",
-      "at": [
-        "charlotte-country-day:signup.entries[5].chip.word",
-        "cannon:signup.entries[5].chip.word"
-      ],
-      "t": "KONTAK"
-    },
-    {
-      "text": "Who to ask about the bus",
-      "of": "89a0df01",
-      "at": [
-        "charlotte-country-day:signup.entries[5].title",
-        "cannon:signup.entries[5].title"
-      ],
-      "t": "Ki moun pou mande sou bis la"
-    },
-    {
       "text": "Lynette Harris in the Business Office, lynette.harris@charlottecountryday.org.",
       "of": "30066607",
       "at": [
@@ -953,15 +1855,6 @@
       "t": "Apati ki lè yo ka depoze elèv Middle School ak Upper School, jiska ki lè yo ka vin chèche yo, epi ki kote liy carpool Upper School la ye?"
     },
     {
-      "text": "Student drivers",
-      "of": "a2697e17",
-      "at": [
-        "charlotte-country-day:carpool.cells[9].title",
-        "cannon:carpool.cells[9].title"
-      ],
-      "t": "Elèv ki kondui"
-    },
-    {
       "text": "For a parking sticker, cash only. Licensed students in grades 10–12 get a numbered, assigned spot. Breaking a parking or driving rule brings a $25 fine.",
       "of": "ae38889c",
       "at": [
@@ -1001,15 +1894,6 @@
         "charlotte-country-day:carpool.cells[11].text"
       ],
       "t": "Elèv ki poko gen 18 an pa gen dwa sèvi ak yo pou ale lekòl oswa soti lekòl, sof si mèt kont lan, ki dwe gen plis pase 18 an, vwayaje ansanm ak yo."
-    },
-    {
-      "text": "Good questions to bring to a tour or an admissions call.",
-      "of": "12e85596",
-      "at": [
-        "charlotte-country-day:ask.headline",
-        "cannon:ask.headline"
-      ],
-      "t": "Bon kesyon pou w pote nan yon vizit oswa yon apèl ak biwo admisyon an."
     },
     {
       "text": "What does a rider from Sugar Creek pay? The fee table lists Myers Park/Cornwell, Charlotte Country Club and the shuttle only.",
@@ -1116,28 +2000,12 @@
       "t": "Fanmi yo enskri nan My Cannon Portal, epi plas yo depann de espas ki genyen. Paj piblik yo pa bay yon dat limit."
     },
     {
-      "text": "bus routes",
-      "of": "863cd7a1",
-      "at": [
-        "cannon:stats[0].label"
-      ],
-      "t": "wout bis"
-    },
-    {
       "text": "with nearly 40 hub stops",
       "of": "4061df98",
       "at": [
         "cannon:stats[0].note"
       ],
       "t": "ak prèske 40 arè hub"
-    },
-    {
-      "text": "round trip, first child",
-      "of": "56bc515e",
-      "at": [
-        "cannon:stats[1].label"
-      ],
-      "t": "ale-retou, premye timoun"
     },
     {
       "text": "2026–27 fee; the school lists one price, with no zones",
@@ -1335,28 +2203,12 @@
       "t": "Li nouvo nan 2026–27 pou fanmi ki pran bis la detanzantan. Li kenbe yon plas epi li pa ranbousab."
     },
     {
-      "text": "Activity bus",
-      "of": "9c619c22",
-      "at": [
-        "cannon:cost.cells[6].title"
-      ],
-      "t": "Bis pou aktivite"
-    },
-    {
       "text": "Per athletic season in 2026–27: fall, winter or spring.",
       "of": "44ef0912",
       "at": [
         "cannon:cost.cells[6].text"
       ],
       "t": "Pou chak sezon espò nan 2026–27: otòn, ivè oswa prentan."
-    },
-    {
-      "text": "Financial aid",
-      "of": "d9077902",
-      "at": [
-        "cannon:cost.cells[7].title"
-      ],
-      "t": "Èd finansye"
     },
     {
       "text": "Cannon’s financial aid does not cover the bus.",
@@ -1437,14 +2289,6 @@
         "cannon:signup.entries[0].chip.word"
       ],
       "t": "PÒTAY"
-    },
-    {
-      "text": "Where to register",
-      "of": "e6ebe3c6",
-      "at": [
-        "cannon:signup.entries[0].title"
-      ],
-      "t": "Ki kote pou enskri"
     },
     {
       "text": "Log in to the My Cannon Portal to sign up, see the hub stops and read the bus policies.",
@@ -1711,22 +2555,6 @@
       "t": "Yo sispann lage elèv yo pandan yon alèt zèklè. Lekòl la avèti fanmi yo pa imèl, telefòn ak mesaj tèks. Si trafik la bloke, tann nan pakin Dorton Park la."
     },
     {
-      "text": "The public pages do not say which grades may drive, or whether a parking permit is needed.",
-      "of": "958df961",
-      "at": [
-        "cannon:carpool.cells[9].text"
-      ],
-      "t": "Paj piblik yo pa di ki klas ki gen dwa kondwi, ni si yon pèmi pakin nesesè."
-    },
-    {
-      "text": "Which grades may drive to school, and is a parking permit needed? If so, what does it cost?",
-      "of": "bc7256b8",
-      "at": [
-        "cannon:carpool.cells[9].question"
-      ],
-      "t": "Ki klas ki gen dwa kondwi vin lekòl, epi èske yon pèmi pakin nesesè? Si wi, konbyen li koute?"
-    },
-    {
       "text": "The car-line rules come from a page written for 2025–26, during construction that has since finished. Ask whether anything has changed.",
       "of": "6d3ac2db",
       "at": [
@@ -1829,14 +2657,6 @@
         "cannon:ask.questions[11]"
       ],
       "t": "Ki moun ki dirije pwogram bis la ane sa a? Paj Transportation an pa bay okenn kontak."
-    },
-    {
-      "text": "How do families find out that a bus is running late?",
-      "of": "c856f3d7",
-      "at": [
-        "cannon:ask.questions[12]"
-      ],
-      "t": "Ki jan fanmi yo aprann yon bis an reta?"
     },
     {
       "text": "December 24, 2026",

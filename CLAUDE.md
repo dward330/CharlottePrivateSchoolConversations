@@ -446,8 +446,8 @@ students get to a school: bus routes and stops, what the bus costs, shuttles and
 bus, signing up, and carpool, parking and student driving, then Ask the School. It was idea
 #3 from `/research-area-ideas` on 2026-12-14, named by the user that day, and its design is
 the design project page *Transportation & Carpool Section*, approved on 2026-12-23.
-**Charlotte Country Day is the first school** (plan `transportccd`) and **Cannon the second**
-(plan `transportcannon`). The data lives in
+**Charlotte Country Day is the first school** (plan `transportccd`), **Cannon the second**
+(plan `transportcannon`) and **Providence Day the third** (plan `transportpd`). The data lives in
 `src/data/transportation.ts` (registry `TRANSPORTATION_CARDS`, the types, the overlay loader)
 and one file per school in `src/data/transportation/<slug>.ts`; the cards render from
 `src/components/Transportation.tsx` on the Learning Support `ls-*` classes, `sg-fig` and
@@ -474,7 +474,9 @@ published time is a NOT STATED chip, never an estimate, and its route carries th
 (user-approved 2026-12-24, Cannon first): place names as pills, no line and no AM or PM chip,
 and a NOT STATED row for the times. With no route rows to count, the card itself prints the route
 count, and the check holds the tile to it. A school that gives the order but not the times uses
-`groups` instead, and gets the grid or route lines with NOT STATED chips.
+`groups` instead, and gets the grid or route lines with NOT STATED chips. **A school with one
+timed stop per pickup area and no campus time also uses `areas`** (user, 2026-12-25, Providence
+Day first): one row per area, its times in the row's sentence, which no check reads.
 
 Five rules travel with the area. **The design's figures are examples, never data.** **A gap
 is a NOT STATED cell and also a question in Ask the School** (the question is written on the

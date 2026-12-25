@@ -96,7 +96,7 @@ export const providenceDay: AfterSchoolProgram = {
       { label: 'Late pickup', text: '$1.00 per minute after 6:00 p.m.' },
       {
         label: 'Before school',
-        text: 'no program on regular days; the 7:30–7:50 a.m. arrival window is unsupervised drop-off',
+        text: 'no program on regular days; the school asks families to arrive between 7:30 and 7:50 a.m., and does not say who watches students before class',
       },
     ],
     flags: [

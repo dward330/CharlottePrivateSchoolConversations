@@ -35,6 +35,8 @@
 //  - A SCHOOL THAT NAMES PLACES BUT NO ORDER uses the routes card's `areas`: rows
 //    of place names, plus a gap row for what is not public. An order with no times
 //    stays in `groups`, each stop `status: 'notStated'`.
+//  - ONE TIMED STOP PER AREA AND NO CAMPUS TIME (Providence Day) also uses `areas`:
+//    one row per area, its published times in the row's `text`.
 //  - FIGURES ARE COPIED CHAR-FOR-CHAR from the school's page, and a fare always
 //    states its school year.
 //  - NO CROSS-SCHOOL COMPARISONS, no student and no bus driver named.
@@ -387,7 +389,8 @@ export const WIDE_TRANSPORTATION_CARDS: ReadonlySet<TransportationCardKey> = new
 /**
  * Per-school entries live in ./transportation/<slug>.ts. Charlotte Country Day
  * (plan `transportccd`) is the first, Cannon (plan `transportcannon`) the second
- * and the first with `areas` in place of timed routes. A school is ABSENT until researched,
+ * and the first with `areas` in place of timed routes, Providence Day (plan
+ * `transportpd`) the third, with `areas` rows that carry their times. A school is ABSENT until researched,
  * rather than present-and-empty, and with no source-material folder the section
  * never renders on its page.
  */
@@ -401,10 +404,12 @@ import {
 } from '../lib/localizeData.ts'
 import { cannon } from './transportation/cannon.ts'
 import { charlotteCountryDay } from './transportation/charlotte-country-day.ts'
+import { providenceDay } from './transportation/providence-day.ts'
 
 const PROGRAMS: Record<string, TransportationProgram> = {
   'charlotte-country-day': charlotteCountryDay,
   cannon,
+  'providence-day': providenceDay,
 }
 
 /* ---------------------------------------------------------- translations -- */

@@ -3,6 +3,838 @@
   "lang": "it",
   "strings": [
     {
+      "t": "Arrivare a scuola a Providence Day: gli autobus passano in nove zone, da Myers Park e Dilworth a Ballantyne e Blakeney. Novità di quest’anno: un autobus tardivo per le attività parte alle 5:30 p.m. per le classi 6–12.",
+      "of": "cc614198",
+      "at": [
+        "providence-day:lead.strong"
+      ]
+    },
+    {
+      "t": "Le famiglie si iscrivono con un modulo online. Alcune linee sono già piene e hanno una lista d’attesa.",
+      "of": "314b9970",
+      "at": [
+        "providence-day:lead.muted"
+      ]
+    },
+    {
+      "t": "linee di autobus",
+      "of": "863cd7a1",
+      "at": [
+        "providence-day:stats[0].label",
+        "cannon:stats[0].label"
+      ]
+    },
+    {
+      "t": "in nove zone di ritiro; la linea South Park e Foxcroft è nuova",
+      "of": "ab2c9e10",
+      "at": [
+        "providence-day:stats[0].note"
+      ]
+    },
+    {
+      "t": "andata e ritorno, primo figlio",
+      "of": "56bc515e",
+      "at": [
+        "providence-day:stats[1].label",
+        "cannon:stats[1].label"
+      ]
+    },
+    {
+      "t": "tariffa più bassa del 2026–27; la più alta è $1,965",
+      "of": "93d29984",
+      "at": [
+        "providence-day:stats[1].note"
+      ]
+    },
+    {
+      "t": "5:30 p.m.",
+      "of": "eebd6470",
+      "at": [
+        "providence-day:stats[2].value",
+        "providence-day:late.entries[0].chip.when"
+      ]
+    },
+    {
+      "t": "autobus tardivo per le attività",
+      "of": "b4e95720",
+      "at": [
+        "providence-day:stats[2].label",
+        "charlotte-country-day:stats[2].label"
+      ]
+    },
+    {
+      "t": "per le classi 6–12, con due fermate",
+      "of": "48681f23",
+      "at": [
+        "providence-day:stats[2].note"
+      ]
+    },
+    {
+      "t": "7:30 a.m.",
+      "of": "8f2c25ab",
+      "at": [
+        "providence-day:stats[3].value",
+        "providence-day:carpool.cells[0].value",
+        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
+        "cannon:carpool.cells[0].value"
+      ]
+    },
+    {
+      "t": "inizia l’arrivo del mattino",
+      "of": "35637bca",
+      "at": [
+        "providence-day:stats[3].label"
+      ]
+    },
+    {
+      "t": "alle famiglie si chiede di arrivare entro le 7:50 a.m.",
+      "of": "4ec94136",
+      "at": [
+        "providence-day:stats[3].note"
+      ]
+    },
+    {
+      "t": "Providence Day offre 8 linee di autobus in nove zone. Ogni zona ha il proprio punto di ritiro al mattino, e quasi tutte hanno anche un orario di ritorno al pomeriggio.",
+      "of": "560d3763",
+      "at": [
+        "providence-day:routes.headline"
+      ]
+    },
+    {
+      "t": "Zone di ritiro e orari",
+      "of": "66c7a834",
+      "at": [
+        "providence-day:routes.areas[0].name"
+      ]
+    },
+    {
+      "t": "Myers Park",
+      "of": "7e99ea97",
+      "at": [
+        "providence-day:routes.areas[0].rows[0].name"
+      ]
+    },
+    {
+      "t": "Il ritiro del mattino è nel parcheggio del country club alle 7:20 a.m. Il ritorno del pomeriggio è all’Outreach Center o a Freedom Park, alle 3:30 p.m. o alle 3:40 p.m.",
+      "of": "dc77c84f",
+      "at": [
+        "providence-day:routes.areas[0].rows[0].text"
+      ]
+    },
+    {
+      "t": "Dilworth",
+      "of": "dc42167e",
+      "at": [
+        "providence-day:routes.areas[0].rows[1].name"
+      ]
+    },
+    {
+      "t": "Ritiro alle 7:15 a.m., ritorno alle 3:35 p.m. L’autobus si ferma nel parcheggio tra Dilworth Road e Arosa Avenue.",
+      "of": "4df90b25",
+      "at": [
+        "providence-day:routes.areas[0].rows[1].text"
+      ]
+    },
+    {
+      "t": "Mint Museum",
+      "of": "77400957",
+      "at": [
+        "providence-day:routes.areas[0].rows[2].name"
+      ]
+    },
+    {
+      "t": "Solo al mattino, su Randolph Road: ritiro alle 7:25 a.m. Al pomeriggio i passeggeri scendono all’Outreach Center di Myers Park.",
+      "of": "68c4f058",
+      "at": [
+        "providence-day:routes.areas[0].rows[2].text"
+      ]
+    },
+    {
+      "t": "Ballantyne",
+      "of": "b95cd961",
+      "at": [
+        "providence-day:routes.areas[0].rows[3].name"
+      ]
+    },
+    {
+      "t": "Ritiro alle 7:00 a.m., ritorno alle 3:50 p.m.",
+      "of": "4097f118",
+      "at": [
+        "providence-day:routes.areas[0].rows[3].text"
+      ]
+    },
+    {
+      "t": "Carmel",
+      "of": "0614568d",
+      "at": [
+        "providence-day:routes.areas[0].rows[4].name",
+        "providence-day:cost.cells[1].title"
+      ]
+    },
+    {
+      "t": "Ritiro alle 7:15 a.m., ritorno alle 3:35 p.m., al 5815 di Carmel Road.",
+      "of": "802bb2e3",
+      "at": [
+        "providence-day:routes.areas[0].rows[4].text"
+      ]
+    },
+    {
+      "t": "Blakeney",
+      "of": "be4e4c02",
+      "at": [
+        "providence-day:routes.areas[0].rows[5].name"
+      ]
+    },
+    {
+      "t": "Ritiro alle 7:00 a.m., ritorno alle 3:50 p.m., nel parcheggio.",
+      "of": "76afc829",
+      "at": [
+        "providence-day:routes.areas[0].rows[5].text"
+      ]
+    },
+    {
+      "t": "Stonecrest",
+      "of": "9f7d16dd",
+      "at": [
+        "providence-day:routes.areas[0].rows[6].name",
+        "providence-day:late.entries[2].title"
+      ]
+    },
+    {
+      "t": "Ritiro alle 7:10 a.m., ritorno alle 3:40 p.m.",
+      "of": "c961b028",
+      "at": [
+        "providence-day:routes.areas[0].rows[6].text"
+      ]
+    },
+    {
+      "t": "South Park",
+      "of": "72ecb986",
+      "at": [
+        "providence-day:routes.areas[0].rows[7].name"
+      ]
+    },
+    {
+      "t": "Ritiro alle 7:20 a.m., su Park S Dr. Il modulo di iscrizione manda i passeggeri del pomeriggio a Carmel o a Foxcroft, ma la scuola indica anche qui un orario pomeridiano, quindi chiedete qual è quello giusto.",
+      "of": "95dac191",
+      "at": [
+        "providence-day:routes.areas[0].rows[7].text"
+      ]
+    },
+    {
+      "t": "Foxcroft",
+      "of": "91d03702",
+      "at": [
+        "providence-day:routes.areas[0].rows[8].name"
+      ]
+    },
+    {
+      "t": "Ritiro alle 7:30 a.m., ritorno alle 3:30 p.m., su Sedley Road.",
+      "of": "d5a30d92",
+      "at": [
+        "providence-day:routes.areas[0].rows[8].text"
+      ]
+    },
+    {
+      "t": "Orari a scuola",
+      "of": "46b497ea",
+      "at": [
+        "providence-day:routes.areas[0].rows[9].name"
+      ]
+    },
+    {
+      "t": "La scuola non dice a che ora gli autobus arrivano al campus al mattino né a che ora ripartono al pomeriggio.",
+      "of": "67dd168d",
+      "at": [
+        "providence-day:routes.areas[0].rows[9].text"
+      ]
+    },
+    {
+      "t": "A che ora arriva a scuola ogni autobus al mattino, e a che ora riparte al pomeriggio?",
+      "of": "48494e0b",
+      "at": [
+        "providence-day:routes.areas[0].rows[9].question"
+      ]
+    },
+    {
+      "t": "La linea South Park e Foxcroft è nuova per il 2026–27, e la scuola sta ancora verificando che la vogliano abbastanza famiglie.",
+      "of": "0b8e89d5",
+      "at": [
+        "providence-day:routes.note"
+      ]
+    },
+    {
+      "t": "Un anno di andata e ritorno costa da $1,830 a $1,965 per il primo figlio nel 2026–27, a seconda della zona. Fratelli e sorelle pagano meno.",
+      "of": "62c4a420",
+      "at": [
+        "providence-day:cost.headline"
+      ]
+    },
+    {
+      "t": "Myers Park, Dilworth, Mint Museum, South Park e Foxcroft",
+      "of": "80c33895",
+      "at": [
+        "providence-day:cost.cells[0].title"
+      ]
+    },
+    {
+      "t": "Andata e ritorno per il primo figlio nel 2026–27. Ogni fratello o sorella: $1,379. Sola andata: $1,098, o $827 per un fratello o una sorella.",
+      "of": "3b88ac5d",
+      "at": [
+        "providence-day:cost.cells[0].text"
+      ]
+    },
+    {
+      "t": "Andata e ritorno per il primo figlio nel 2026–27. Ogni fratello o sorella: $1,384. Sola andata: $1,113, o $830 per un fratello o una sorella.",
+      "of": "8cf0c567",
+      "at": [
+        "providence-day:cost.cells[1].text"
+      ]
+    },
+    {
+      "t": "Ballantyne, Blakeney e Stonecrest",
+      "of": "db650b45",
+      "at": [
+        "providence-day:cost.cells[2].title"
+      ]
+    },
+    {
+      "t": "Andata e ritorno per il primo figlio nel 2026–27. Ogni fratello o sorella: $1,507. Sola andata: $1,179, o $904 per un fratello o una sorella.",
+      "of": "e322e2a2",
+      "at": [
+        "providence-day:cost.cells[2].text"
+      ]
+    },
+    {
+      "t": "Autobus per le attività",
+      "of": "9c619c22",
+      "at": [
+        "providence-day:cost.cells[3].title",
+        "cannon:cost.cells[6].title"
+      ]
+    },
+    {
+      "t": "Per la stagione autunnale o invernale nel 2026–27. Il prezzo della primavera non è ancora pubblicato. Agli studenti già iscritti per andata e ritorno questo prezzo non viene addebitato.",
+      "of": "f8eba105",
+      "at": [
+        "providence-day:cost.cells[3].text"
+      ]
+    },
+    {
+      "t": "Aiuti finanziari",
+      "of": "d9077902",
+      "at": [
+        "providence-day:cost.cells[4].title",
+        "cannon:cost.cells[7].title"
+      ]
+    },
+    {
+      "t": "Un aiuto può essere disponibile per alcuni costi extra, e l’autobus è uno dei costi che la scuola elenca.",
+      "of": "ba058827",
+      "at": [
+        "providence-day:cost.cells[4].text"
+      ]
+    },
+    {
+      "t": "Due autobus per le attività lasciano il campus alle 5:30 p.m. per gli studenti delle classi 6–12. Uno va a Freedom Park e uno a Stonecrest.",
+      "of": "45b717f9",
+      "at": [
+        "providence-day:late.headline"
+      ]
+    },
+    {
+      "t": "Partono gli autobus per le attività",
+      "of": "153ec5e5",
+      "at": [
+        "providence-day:late.entries[0].title"
+      ]
+    },
+    {
+      "t": "Entrambi partono dal vialetto di uscita della Dining Hall.",
+      "of": "97d8ef0e",
+      "at": [
+        "providence-day:late.entries[0].text"
+      ]
+    },
+    {
+      "t": "5:45 p.m.",
+      "of": "32928e6c",
+      "at": [
+        "providence-day:late.entries[1].chip.when"
+      ]
+    },
+    {
+      "t": "Freedom Park",
+      "of": "72643faf",
+      "at": [
+        "providence-day:late.entries[1].title"
+      ]
+    },
+    {
+      "t": "Orario indicativo di arrivo dell’autobus. Questa fermata è centrale per le famiglie di Myers Park e Dilworth.",
+      "of": "2fde120b",
+      "at": [
+        "providence-day:late.entries[1].text"
+      ]
+    },
+    {
+      "t": "6:00 p.m.",
+      "of": "62fb090c",
+      "at": [
+        "providence-day:late.entries[2].chip.when"
+      ]
+    },
+    {
+      "t": "Orario indicativo in cui l’autobus arriva al cinema Regal. Questa fermata è centrale per le famiglie di Blakeney e Ballantyne.",
+      "of": "e8a146d9",
+      "at": [
+        "providence-day:late.entries[2].text"
+      ]
+    },
+    {
+      "t": "OGNI STAGIONE",
+      "of": "d0d81ec5",
+      "at": [
+        "providence-day:late.entries[3].chip.word"
+      ]
+    },
+    {
+      "t": "Iscriversi di nuovo a ogni stagione",
+      "of": "219355bf",
+      "at": [
+        "providence-day:late.entries[3].title"
+      ]
+    },
+    {
+      "t": "Autunno, inverno e primavera richiedono ciascuno una nuova iscrizione, anche per gli studenti che usano già una linea regolare.",
+      "of": "eb919a0d",
+      "at": [
+        "providence-day:late.entries[3].text"
+      ]
+    },
+    {
+      "t": "SELEZIONI",
+      "of": "68ceeff3",
+      "at": [
+        "providence-day:late.entries[4].chip.word"
+      ]
+    },
+    {
+      "t": "Si può aspettare",
+      "of": "f2f1e242",
+      "at": [
+        "providence-day:late.entries[4].title"
+      ]
+    },
+    {
+      "t": "Le famiglie possono iscriversi dopo le selezioni. Se uno studente non entra in squadra, avvisate la scuola e non c’è alcun addebito. Se state pagando per la stagione, dovete l’intera tariffa anche se vostro figlio smette di usare l’autobus.",
+      "of": "51519217",
+      "at": [
+        "providence-day:late.entries[4].text"
+      ]
+    },
+    {
+      "t": "Le famiglie si iscrivono con un modulo online, e alcune linee sono già piene. La scuola non indica una scadenza.",
+      "of": "98895723",
+      "at": [
+        "providence-day:signup.headline"
+      ]
+    },
+    {
+      "t": "ONLINE",
+      "of": "d9867a4a",
+      "at": [
+        "providence-day:signup.entries[0].chip.word"
+      ]
+    },
+    {
+      "t": "Dove iscriversi",
+      "of": "e6ebe3c6",
+      "at": [
+        "providence-day:signup.entries[0].title",
+        "cannon:signup.entries[0].title"
+      ]
+    },
+    {
+      "t": "Usate il modulo collegato alla pagina Transportation. Serve il numero di matricola di vostro figlio, che si trova nella scheda dei contatti in Charger Commons.",
+      "of": "f45770eb",
+      "at": [
+        "providence-day:signup.entries[0].text"
+      ]
+    },
+    {
+      "t": "LISTA D’ATTESA",
+      "of": "786cc3a8",
+      "at": [
+        "providence-day:signup.entries[1].chip.word"
+      ]
+    },
+    {
+      "t": "Alcune linee sono piene",
+      "of": "f9a63500",
+      "at": [
+        "providence-day:signup.entries[1].title"
+      ]
+    },
+    {
+      "t": "A dicembre 2026 il modulo indicava Myers Park e Dilworth come pieni. I nuovi passeggeri di una linea piena vanno in lista d’attesa.",
+      "of": "e9b3f4a4",
+      "at": [
+        "providence-day:signup.entries[1].text"
+      ]
+    },
+    {
+      "t": "IN GIORNATA",
+      "of": "f3154c99",
+      "at": [
+        "providence-day:signup.entries[2].chip.word"
+      ]
+    },
+    {
+      "t": "La risposta della scuola",
+      "of": "79407cae",
+      "at": [
+        "providence-day:signup.entries[2].title"
+      ]
+    },
+    {
+      "t": "Compilare il modulo non riserva un posto. La scuola vi contatterà per dirvi se c’è posto, quindi fatevi sentire se non avete notizie in giornata.",
+      "of": "5edce71e",
+      "at": [
+        "providence-day:signup.entries[2].text"
+      ]
+    },
+    {
+      "t": "FATTURAZIONE",
+      "of": "d1c09b3c",
+      "at": [
+        "providence-day:signup.entries[3].chip.word"
+      ]
+    },
+    {
+      "t": "Pagare una volta o ogni mese",
+      "of": "08ef2a06",
+      "at": [
+        "providence-day:signup.entries[3].title"
+      ]
+    },
+    {
+      "t": "La tariffa viene addebitata sul vostro conto Blackbaud. Dovete l’intero anno anche se vostro figlio smette di usare l’autobus.",
+      "of": "b1828961",
+      "at": [
+        "providence-day:signup.entries[3].text"
+      ]
+    },
+    {
+      "t": "LOWER SCHOOL",
+      "of": "137dce6a",
+      "at": [
+        "providence-day:signup.entries[4].chip.word"
+      ]
+    },
+    {
+      "t": "Accompagnate vostro figlio all’autobus",
+      "of": "78a16e9b",
+      "at": [
+        "providence-day:signup.entries[4].title"
+      ]
+    },
+    {
+      "t": "Portate vostro figlio alla porta dell’autobus al mattino e aspettatelo lì al pomeriggio. Ai nuovi genitori e ai babysitter può essere chiesto un documento.",
+      "of": "aa550544",
+      "at": [
+        "providence-day:signup.entries[4].text"
+      ]
+    },
+    {
+      "t": "CONTATTO",
+      "of": "d04dc443",
+      "at": [
+        "providence-day:signup.entries[5].chip.word",
+        "charlotte-country-day:signup.entries[5].chip.word",
+        "cannon:signup.entries[5].chip.word"
+      ]
+    },
+    {
+      "t": "A chi chiedere dell’autobus",
+      "of": "89a0df01",
+      "at": [
+        "providence-day:signup.entries[5].title",
+        "charlotte-country-day:signup.entries[5].title",
+        "cannon:signup.entries[5].title"
+      ]
+    },
+    {
+      "t": "L’ufficio trasporti, pds.transportation@providenceday.org.",
+      "of": "0119779a",
+      "at": [
+        "providence-day:signup.entries[5].text"
+      ]
+    },
+    {
+      "t": "Alle famiglie si chiede di arrivare tra le 7:30 a.m. e le 7:50 a.m. La fine della giornata va dalla 1:00 p.m. alle 3:10 p.m., a seconda della classe.",
+      "of": "9cf7cf15",
+      "at": [
+        "providence-day:carpool.headline"
+      ]
+    },
+    {
+      "t": "Arrivo del mattino",
+      "of": "4129b918",
+      "at": [
+        "providence-day:carpool.cells[0].title"
+      ]
+    },
+    {
+      "t": "Alle famiglie si chiede di arrivare tra le 7:30 a.m. e le 7:50 a.m. Le lezioni iniziano alle 8:00 a.m. in tutte le divisioni.",
+      "of": "b1045658",
+      "at": [
+        "providence-day:carpool.cells[0].text"
+      ]
+    },
+    {
+      "t": "Aprono le aule della Lower School",
+      "of": "66c7b5d6",
+      "at": [
+        "providence-day:carpool.cells[1].title"
+      ]
+    },
+    {
+      "t": "7:50 a.m.",
+      "of": "a9b437c9",
+      "at": [
+        "providence-day:carpool.cells[1].value",
+        "charlotte-country-day:routes.groups[0].rows[0].stops[1].time",
+        "charlotte-country-day:routes.groups[0].rows[1].stops[3].time",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[4].time"
+      ]
+    },
+    {
+      "t": "A quest’ora gli studenti vanno nelle loro aule.",
+      "of": "bb0adbdc",
+      "at": [
+        "providence-day:carpool.cells[1].text"
+      ]
+    },
+    {
+      "t": "Fine del Transitional Kindergarten",
+      "of": "96a08009",
+      "at": [
+        "providence-day:carpool.cells[2].title"
+      ]
+    },
+    {
+      "t": "1:00 p.m.",
+      "of": "19a1fbbd",
+      "at": [
+        "providence-day:carpool.cells[2].value"
+      ]
+    },
+    {
+      "t": "Dopo è disponibile l’Extended Day, a pagamento.",
+      "of": "d4d30a0d",
+      "at": [
+        "providence-day:carpool.cells[2].text",
+        "providence-day:carpool.cells[3].text"
+      ]
+    },
+    {
+      "t": "Fine del Kindergarten",
+      "of": "7bfa2b91",
+      "at": [
+        "providence-day:carpool.cells[3].title"
+      ]
+    },
+    {
+      "t": "2:00 p.m.",
+      "of": "66a9ead0",
+      "at": [
+        "providence-day:carpool.cells[3].value"
+      ]
+    },
+    {
+      "t": "Fine delle classi 1–5",
+      "of": "fa24de7b",
+      "at": [
+        "providence-day:carpool.cells[4].title"
+      ]
+    },
+    {
+      "t": "2:50 p.m.",
+      "of": "e2f272df",
+      "at": [
+        "providence-day:carpool.cells[4].value"
+      ]
+    },
+    {
+      "t": "Il 18 dicembre 2026 e il 25 maggio 2027, dal TK alla classe 5 si esce a mezzogiorno.",
+      "of": "8852ee5d",
+      "at": [
+        "providence-day:carpool.cells[4].text"
+      ]
+    },
+    {
+      "t": "Fine delle classi 6–12",
+      "of": "2f06bc56",
+      "at": [
+        "providence-day:carpool.cells[5].title"
+      ]
+    },
+    {
+      "t": "3:10 p.m.",
+      "of": "019c092c",
+      "at": [
+        "providence-day:carpool.cells[5].value"
+      ]
+    },
+    {
+      "t": "Quando finisce l’ultima lezione della giornata.",
+      "of": "8158fb5e",
+      "at": [
+        "providence-day:carpool.cells[5].text"
+      ]
+    },
+    {
+      "t": "Fila del carpool",
+      "of": "44d38447",
+      "at": [
+        "providence-day:carpool.cells[6].title"
+      ]
+    },
+    {
+      "t": "Le pagine pubbliche non dicono dove salgono in auto gli studenti di ogni divisione né come funziona la fila.",
+      "of": "de2bf8bc",
+      "at": [
+        "providence-day:carpool.cells[6].text"
+      ]
+    },
+    {
+      "t": "Come funziona la fila del carpool, dove salgono in auto gli studenti di ogni divisione, e serve un cartellino per l’auto?",
+      "of": "d32e37c2",
+      "at": [
+        "providence-day:carpool.cells[6].question"
+      ]
+    },
+    {
+      "t": "Studenti alla guida",
+      "of": "a2697e17",
+      "at": [
+        "providence-day:carpool.cells[7].title",
+        "charlotte-country-day:carpool.cells[9].title",
+        "cannon:carpool.cells[9].title"
+      ]
+    },
+    {
+      "t": "Le pagine pubbliche non dicono quali classi possono guidare, né se serve un permesso di parcheggio.",
+      "of": "958df961",
+      "at": [
+        "providence-day:carpool.cells[7].text",
+        "cannon:carpool.cells[9].text"
+      ]
+    },
+    {
+      "t": "Quali classi possono venire a scuola guidando, e serve un permesso di parcheggio? Se sì, quanto costa?",
+      "of": "bc7256b8",
+      "at": [
+        "providence-day:carpool.cells[7].question",
+        "cannon:carpool.cells[9].question"
+      ]
+    },
+    {
+      "t": "Questi orari vengono da un orario della scuola senza data, quindi verificateli prima del primo giorno.",
+      "of": "e125f584",
+      "at": [
+        "providence-day:carpool.note"
+      ]
+    },
+    {
+      "t": "Buone domande da portare a una visita o a una telefonata con le ammissioni.",
+      "of": "12e85596",
+      "at": [
+        "providence-day:ask.headline",
+        "charlotte-country-day:ask.headline",
+        "cannon:ask.headline"
+      ]
+    },
+    {
+      "t": "L’autobus di South Park circola al pomeriggio? La pagina Transportation indica le 3:40 p.m., ma il modulo di iscrizione dice “solo al mattino” e manda i passeggeri del pomeriggio a Carmel o a Foxcroft.",
+      "of": "e1a57402",
+      "at": [
+        "providence-day:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "La nuova linea South Park e Foxcroft è in funzione? La pagina Transportation dice che state ancora verificando se c’è abbastanza interesse, ma il modulo accetta già iscrizioni.",
+      "of": "877c2328",
+      "at": [
+        "providence-day:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "Chi è iscritto per andata e ritorno paga qualcosa per l’autobus per le attività? Il modulo dice che costa $450 “a meno che” lo studente non sia iscritto per andata e ritorno.",
+      "of": "74195a9f",
+      "at": [
+        "providence-day:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "Gli studenti della Lower School possono usare l’autobus per le attività? La pagina Transportation dice che gli autobus sono per “studenti di tutte le età”, ma il modulo dice classi da 6 a 12.",
+      "of": "d3f78aa1",
+      "at": [
+        "providence-day:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "A Myers Park, quale orario del pomeriggio è per l’Outreach Center e quale per Freedom Park?",
+      "of": "7537f7b6",
+      "at": [
+        "providence-day:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "Il Transitional Kindergarten finisce alla 1:00 p.m. e il Kindergarten alle 2:00 p.m. Dove aspettano quegli studenti l’autobus del pomeriggio, e c’è un costo?",
+      "of": "68c7d020",
+      "at": [
+        "providence-day:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "Quando aprono le iscrizioni all’autobus per il prossimo anno, e c’è una scadenza?",
+      "of": "8cf44c15",
+      "at": [
+        "providence-day:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "Quanto è lunga la lista d’attesa per Myers Park e Dilworth?",
+      "of": "69ea81b9",
+      "at": [
+        "providence-day:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "Chi sorveglia gli studenti che arrivano alle 7:30 a.m., prima che aprano le aule?",
+      "of": "5138c248",
+      "at": [
+        "providence-day:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "Come vengono a sapere le famiglie che un autobus è in ritardo?",
+      "of": "c856f3d7",
+      "at": [
+        "providence-day:ask.questions[9]",
+        "cannon:ask.questions[12]"
+      ]
+    },
+    {
+      "t": "25 dicembre 2026",
+      "of": "bee983c5",
+      "at": [
+        "providence-day:ask.asOf"
+      ]
+    },
+    {
       "t": "Come si arriva a Charlotte Country Day: gli autobus partono da Myers Park, Charlotte Country Club e Sugar Creek, e una navetta collega i campus Cannon e Bissell. Un autobus tardivo per le attività parte alle 5:15 p.m.",
       "of": "2f442a4e",
       "at": [
@@ -50,13 +882,6 @@
       "at": [
         "charlotte-country-day:stats[2].value",
         "charlotte-country-day:late.entries[2].chip.when"
-      ]
-    },
-    {
-      "t": "autobus tardivo per le attività",
-      "of": "b4e95720",
-      "at": [
-        "charlotte-country-day:stats[2].label"
       ]
     },
     {
@@ -117,15 +942,6 @@
         "charlotte-country-day:routes.groups[0].rows[1].stops[1].time",
         "charlotte-country-day:routes.groups[0].rows[4].stops[2].time",
         "charlotte-country-day:late.entries[0].chip.when"
-      ]
-    },
-    {
-      "t": "7:50 a.m.",
-      "of": "a9b437c9",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[0].stops[1].time",
-        "charlotte-country-day:routes.groups[0].rows[1].stops[3].time",
-        "charlotte-country-day:routes.groups[0].rows[4].stops[4].time"
       ]
     },
     {
@@ -221,14 +1037,6 @@
       "of": "94db6234",
       "at": [
         "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
-      ]
-    },
-    {
-      "t": "7:30 a.m.",
-      "of": "8f2c25ab",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
-        "cannon:carpool.cells[0].value"
       ]
     },
     {
@@ -659,22 +1467,6 @@
       ]
     },
     {
-      "t": "CONTATTO",
-      "of": "d04dc443",
-      "at": [
-        "charlotte-country-day:signup.entries[5].chip.word",
-        "cannon:signup.entries[5].chip.word"
-      ]
-    },
-    {
-      "t": "A chi chiedere dell’autobus",
-      "of": "89a0df01",
-      "at": [
-        "charlotte-country-day:signup.entries[5].title",
-        "cannon:signup.entries[5].title"
-      ]
-    },
-    {
       "t": "Lynette Harris, della Business Office (ufficio amministrativo), lynette.harris@charlottecountryday.org.",
       "of": "30066607",
       "at": [
@@ -836,14 +1628,6 @@
       ]
     },
     {
-      "t": "Studenti alla guida",
-      "of": "a2697e17",
-      "at": [
-        "charlotte-country-day:carpool.cells[9].title",
-        "cannon:carpool.cells[9].title"
-      ]
-    },
-    {
       "t": "Per un adesivo per il parcheggio, solo in contanti. Gli studenti delle classi 10–12 con la patente ricevono un posto numerato e assegnato. Chi viola una regola di parcheggio o di guida riceve una multa di $25.",
       "of": "ae38889c",
       "at": [
@@ -877,14 +1661,6 @@
       "of": "0c44d1ab",
       "at": [
         "charlotte-country-day:carpool.cells[11].text"
-      ]
-    },
-    {
-      "t": "Buone domande da portare a una visita o a una telefonata con le ammissioni.",
-      "of": "12e85596",
-      "at": [
-        "charlotte-country-day:ask.headline",
-        "cannon:ask.headline"
       ]
     },
     {
@@ -979,24 +1755,10 @@
       ]
     },
     {
-      "t": "linee di autobus",
-      "of": "863cd7a1",
-      "at": [
-        "cannon:stats[0].label"
-      ]
-    },
-    {
       "t": "con quasi 40 fermate hub",
       "of": "4061df98",
       "at": [
         "cannon:stats[0].note"
-      ]
-    },
-    {
-      "t": "andata e ritorno, primo figlio",
-      "of": "56bc515e",
-      "at": [
-        "cannon:stats[1].label"
       ]
     },
     {
@@ -1171,24 +1933,10 @@
       ]
     },
     {
-      "t": "Autobus per le attività",
-      "of": "9c619c22",
-      "at": [
-        "cannon:cost.cells[6].title"
-      ]
-    },
-    {
       "t": "Per stagione sportiva nel 2026–27: autunno, inverno o primavera.",
       "of": "44ef0912",
       "at": [
         "cannon:cost.cells[6].text"
-      ]
-    },
-    {
-      "t": "Aiuti finanziari",
-      "of": "d9077902",
-      "at": [
-        "cannon:cost.cells[7].title"
       ]
     },
     {
@@ -1259,13 +2007,6 @@
       "of": "94591b4b",
       "at": [
         "cannon:signup.entries[0].chip.word"
-      ]
-    },
-    {
-      "t": "Dove iscriversi",
-      "of": "e6ebe3c6",
-      "at": [
-        "cannon:signup.entries[0].title"
       ]
     },
     {
@@ -1500,20 +2241,6 @@
       ]
     },
     {
-      "t": "Le pagine pubbliche non dicono quali classi possono guidare, né se serve un permesso di parcheggio.",
-      "of": "958df961",
-      "at": [
-        "cannon:carpool.cells[9].text"
-      ]
-    },
-    {
-      "t": "Quali classi possono venire a scuola guidando, e serve un permesso di parcheggio? Se sì, quanto costa?",
-      "of": "bc7256b8",
-      "at": [
-        "cannon:carpool.cells[9].question"
-      ]
-    },
-    {
       "t": "Le regole della fila delle auto vengono da una pagina scritta per il 2025–26, durante lavori ormai conclusi. Chiedete se qualcosa è cambiato.",
       "of": "6d3ac2db",
       "at": [
@@ -1602,13 +2329,6 @@
       "of": "8d977808",
       "at": [
         "cannon:ask.questions[11]"
-      ]
-    },
-    {
-      "t": "Come vengono a sapere le famiglie che un autobus è in ritardo?",
-      "of": "c856f3d7",
-      "at": [
-        "cannon:ask.questions[12]"
       ]
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "description": "Charlotte private-school research manifest. Topics x schools x documents.",
   "schools": [
     {
@@ -920,6 +920,11 @@
     {
       "topic_slug": "transportation",
       "school_slug": "charlotte-country-day",
+      "doc_count": 1
+    },
+    {
+      "topic_slug": "transportation",
+      "school_slug": "providence-day",
       "doc_count": 1
     }
   ],
@@ -7212,6 +7217,16 @@
       "subtopic": "Official Site Research",
       "source_file": "source-material/transportation/charlotte-country-day/Charlotte Country Day - Transportation & Carpool - Official Site Research.md",
       "note_file": ".claude/docs/transportation/charlotte-country-day.md",
+      "type": "md"
+    },
+    {
+      "school_slug": "providence-day",
+      "school": "Providence Day School",
+      "topic_slug": "transportation",
+      "topic": "Transportation & Carpool",
+      "subtopic": "Official Site Research",
+      "source_file": "source-material/transportation/providence-day/Providence Day School - Transportation & Carpool - Official Site Research.md",
+      "note_file": ".claude/docs/transportation/providence-day.md",
       "type": "md"
     }
   ]

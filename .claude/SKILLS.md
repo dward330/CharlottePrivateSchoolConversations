@@ -916,10 +916,10 @@ design's cells.
 **Research how students get to one school from its own website (bus routes and stops, fares,
 shuttles and the late bus, sign-up, carpool, parking and student driving), decide whether it
 makes a healthy Transportation & Carpool section, and hand a GO to `/plan`. The area is built
-(Charlotte Country Day first, plan `transportccd`; Cannon second, plan `transportcannon`), so each
-run adds one school.**
+(Charlotte Country Day first, plan `transportccd`; Cannon second, plan `transportcannon`; Providence
+Day third, plan `transportpd`), so each run adds one school.**
 
-`.claude/skills/transportation-and-carpool/SKILL.md` · added 2026-12-23 · updated 2026-12-25 (Bus Routes & Stops is a stop grid on a wide card and route lines on a narrow one: the run captures stop order, stop ids, campuses and the grid's column order)
+`.claude/skills/transportation-and-carpool/SKILL.md` · added 2026-12-23 · updated 2026-12-25 (Bus Routes & Stops is a stop grid on a wide card and route lines on a narrow one: the run captures stop order, stop ids, campuses and the grid's column order; a school with one timed stop per pickup area gets one row per area instead)
 
 Picked from `/research-area-ideas` (2026-12-14, idea #3, 7 of 13 schools), named by the user
 the same day, and designed first: the design project page *Transportation & Carpool Section*,
@@ -960,7 +960,8 @@ drawn from Charlotte Country Day. The user approved the design and asked for thi
 > times behind a login still fills the routes card: place names as pills, and a NOT STATED row for
 > the times. The user approved this layout on 2026-12-24 (Cannon first), so it needs no new
 > proposal. A school that gives the order but not the times gets the grid or route lines instead,
-> with NOT STATED chips.
+> with NOT STATED chips. **One timed stop per pickup area and no campus time** also gets rows: one
+> per area, with its times in the sentence (user, 2026-12-25, Providence Day first).
 
 > **❓ NOT STATED feeds Ask the School.** Every gap a parent would expect is a dashed NOT
 > STATED cell with a sentence on what was looked for, **and** a question in Ask the School.

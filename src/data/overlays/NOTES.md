@@ -4438,6 +4438,33 @@ After School does, with a gloss at the fare.
 
 **Soft spots for a native reviewer:** "hub"; ar `دزينة` for the school's "a dozen"; "early-dismissal day".
 
+## Transportation & Carpool, Providence Day (`transportpd`) — Phase 2, 2026-12-25
+
+107 new strings per locale: 100 here, six in Financial Aid and one in After School. The seven outside this
+area are revisions of their approved predecessors. No existing translation changed and no chrome key was added.
+
+**Kept as published in every locale:** every pickup area, stop, road and building (Outreach Center, Freedom
+Park, Dining Hall, Regal), `country club`, Charger Commons, Blackbaud, Extended Day, Lower School, and
+Transportation as the page name. Transitional Kindergarten follows each locale's earlier choice: English in
+es, fr, it and ht; translated in bn, te, hi, fa and ar. The school's quoted form words (“Morning Only”,
+“unless”, “students of all ages”) are translated inside their quotation marks.
+
+**"Pickup" here is the child boarding the bus**, not a parent collecting a child, so the area rows do not
+reuse the carpool card's word: fr *Départ*, bn *ওঠা*, te *ఎక్కడం*, hi *सुबह बस*, fa `سوار شدن`, ar `الصعود`.
+
+**A street address in fa and ar puts the street first.** `5815 Carmel Road` drew as "Carmel Road 5815" after
+RTL text, which `audit:rtlpunct` does not look for. Both now say "Carmel Road, number 5815" in words.
+
+**A time inside a Farsi sentence draws the number to the right of `a.m.`**, as on Country Day and Cannon. It
+reads in the right order from right to left. Changing it would be a render change for the whole site.
+
+**Checks:** `check:digits` 0 to review; `check:sepdrift` 0; the leaks report lists only it `ONLINE` (the same
+word, KEEP). `check_work_integrity.mjs` compares by position, so it reports every plan that rewords English; a
+comparison by English text found nothing changed.
+
+**Soft spots for a native reviewer:** "tryouts" (es *pruebas*, ht *esè ekip*, te *జట్టు ఎంపిక*); "central for
+… families" about a stop; "Dining Hall exit drive".
+
 ## Speak with the school, batch 1 (`voicepass`) — Phase 2, 2026-12-24
 
 383 English strings reworded in Faith & Spiritual Life, Learning Support and the Compare cells that

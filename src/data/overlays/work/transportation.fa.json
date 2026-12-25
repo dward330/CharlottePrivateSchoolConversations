@@ -5,6 +5,953 @@
   "note": "Translate each `text` into `t`. Leave `of` and `at` untouched — they are how the overlay is rebuilt and drift-checked.",
   "strings": [
     {
+      "text": "Getting to school at Providence Day: buses pick up in nine areas, from Myers Park and Dilworth to Ballantyne and Blakeney. New this year, a late activity bus leaves at 5:30 pm for grades 6–12.",
+      "of": "cc614198",
+      "at": [
+        "providence-day:lead.strong"
+      ],
+      "t": "رفتن به مدرسه در Providence Day: اتوبوس‌ها در نه منطقه سوار می‌کنند، از Myers Park و Dilworth تا Ballantyne و Blakeney. امسال برای نخستین بار، اتوبوس دیرهنگام فعالیت‌ها ساعت 5:30 p.m. برای پایه‌های 6–12 حرکت می‌کند."
+    },
+    {
+      "text": "Families register with an online form. Some routes are already full and have a waiting list.",
+      "of": "314b9970",
+      "at": [
+        "providence-day:lead.muted"
+      ],
+      "t": "خانواده‌ها با یک فرم آنلاین ثبت‌نام می‌کنند. برخی مسیرها هم‌اکنون پر هستند و فهرست انتظار دارند."
+    },
+    {
+      "text": "bus routes",
+      "of": "863cd7a1",
+      "at": [
+        "providence-day:stats[0].label",
+        "cannon:stats[0].label"
+      ],
+      "t": "مسیر اتوبوس"
+    },
+    {
+      "text": "in nine pickup areas; the South Park and Foxcroft route is new",
+      "of": "ab2c9e10",
+      "at": [
+        "providence-day:stats[0].note"
+      ],
+      "t": "در نه منطقه؛ مسیر South Park و Foxcroft تازه است"
+    },
+    {
+      "text": "round trip, first child",
+      "of": "56bc515e",
+      "at": [
+        "providence-day:stats[1].label",
+        "cannon:stats[1].label"
+      ],
+      "t": "رفت و برگشت، فرزند اول"
+    },
+    {
+      "text": "lowest 2026–27 fare; the highest is $1,965",
+      "of": "93d29984",
+      "at": [
+        "providence-day:stats[1].note"
+      ],
+      "t": "کمترین کرایهٔ 2026–27؛ بیشترین کرایه $1,965 است"
+    },
+    {
+      "text": "5:30 pm",
+      "of": "eebd6470",
+      "at": [
+        "providence-day:stats[2].value",
+        "providence-day:late.entries[0].chip.when"
+      ],
+      "t": "5:30 p.m."
+    },
+    {
+      "text": "late activity bus",
+      "of": "b4e95720",
+      "at": [
+        "providence-day:stats[2].label",
+        "charlotte-country-day:stats[2].label"
+      ],
+      "t": "اتوبوس دیرهنگام فعالیت‌ها"
+    },
+    {
+      "text": "for grades 6–12, with two stops",
+      "of": "48681f23",
+      "at": [
+        "providence-day:stats[2].note"
+      ],
+      "t": "برای پایه‌های 6–12، با دو ایستگاه"
+    },
+    {
+      "text": "7:30 am",
+      "of": "8f2c25ab",
+      "at": [
+        "providence-day:stats[3].value",
+        "providence-day:carpool.cells[0].value",
+        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
+        "cannon:carpool.cells[0].value"
+      ],
+      "t": "7:30 a.m."
+    },
+    {
+      "text": "morning drop-off begins",
+      "of": "35637bca",
+      "at": [
+        "providence-day:stats[3].label"
+      ],
+      "t": "آغاز رساندن در صبح"
+    },
+    {
+      "text": "families are asked to arrive by 7:50 am",
+      "of": "4ec94136",
+      "at": [
+        "providence-day:stats[3].note"
+      ],
+      "t": "از خانواده‌ها خواسته می‌شود تا ساعت 7:50 a.m. برسند"
+    },
+    {
+      "text": "Providence Day offers 8 bus routes in nine areas. Each area has its own morning pickup spot, and most have an afternoon drop-off time too.",
+      "of": "560d3763",
+      "at": [
+        "providence-day:routes.headline"
+      ],
+      "t": "مدرسهٔ Providence Day در نه منطقه 8 مسیر اتوبوس دارد. هر منطقه در صبح محل سوار شدن خودش را دارد، و بیشتر آنها ساعت پیاده شدن در بعدازظهر هم دارند."
+    },
+    {
+      "text": "Pickup areas and times",
+      "of": "66c7a834",
+      "at": [
+        "providence-day:routes.areas[0].name"
+      ],
+      "t": "منطقه‌ها و ساعت‌های سوار شدن"
+    },
+    {
+      "text": "Myers Park",
+      "of": "7e99ea97",
+      "at": [
+        "providence-day:routes.areas[0].rows[0].name"
+      ],
+      "t": "Myers Park"
+    },
+    {
+      "text": "Morning pickup is at the country club parking lot at 7:20 am. Afternoon drop-off is at the Outreach Center or Freedom Park, at 3:30 pm or 3:40 pm.",
+      "of": "dc77c84f",
+      "at": [
+        "providence-day:routes.areas[0].rows[0].text"
+      ],
+      "t": "سوار شدن در صبح در پارکینگ country club ساعت 7:20 a.m. است. پیاده شدن در بعدازظهر در Outreach Center یا Freedom Park است، ساعت 3:30 p.m. یا 3:40 p.m."
+    },
+    {
+      "text": "Dilworth",
+      "of": "dc42167e",
+      "at": [
+        "providence-day:routes.areas[0].rows[1].name"
+      ],
+      "t": "Dilworth"
+    },
+    {
+      "text": "Pickup 7:15 am, drop-off 3:35 pm. The bus stops in the parking lot at Dilworth Road and Arosa Avenue.",
+      "of": "4df90b25",
+      "at": [
+        "providence-day:routes.areas[0].rows[1].text"
+      ],
+      "t": "سوار شدن ساعت 7:15 a.m.، پیاده شدن ساعت 3:35 p.m. است. اتوبوس در پارکینگ واقع در Dilworth Road و Arosa Avenue می‌ایستد."
+    },
+    {
+      "text": "Mint Museum",
+      "of": "77400957",
+      "at": [
+        "providence-day:routes.areas[0].rows[2].name"
+      ],
+      "t": "Mint Museum"
+    },
+    {
+      "text": "Morning only, on Randolph Road: pickup 7:25 am. In the afternoon, riders get off at the Myers Park Outreach Center.",
+      "of": "68c4f058",
+      "at": [
+        "providence-day:routes.areas[0].rows[2].text"
+      ],
+      "t": "فقط صبح، در Randolph Road: سوار شدن ساعت 7:25 a.m. است. بعدازظهر، مسافران در Outreach Center در Myers Park پیاده می‌شوند."
+    },
+    {
+      "text": "Ballantyne",
+      "of": "b95cd961",
+      "at": [
+        "providence-day:routes.areas[0].rows[3].name"
+      ],
+      "t": "Ballantyne"
+    },
+    {
+      "text": "Pickup 7:00 am, drop-off 3:50 pm.",
+      "of": "4097f118",
+      "at": [
+        "providence-day:routes.areas[0].rows[3].text"
+      ],
+      "t": "سوار شدن ساعت 7:00 a.m.، پیاده شدن ساعت 3:50 p.m. است."
+    },
+    {
+      "text": "Carmel",
+      "of": "0614568d",
+      "at": [
+        "providence-day:routes.areas[0].rows[4].name",
+        "providence-day:cost.cells[1].title"
+      ],
+      "t": "Carmel"
+    },
+    {
+      "text": "Pickup 7:15 am, drop-off 3:35 pm, at 5815 Carmel Road.",
+      "of": "802bb2e3",
+      "at": [
+        "providence-day:routes.areas[0].rows[4].text"
+      ],
+      "t": "سوار شدن ساعت 7:15 a.m.، پیاده شدن ساعت 3:35 p.m.، در Carmel Road، پلاک 5815."
+    },
+    {
+      "text": "Blakeney",
+      "of": "be4e4c02",
+      "at": [
+        "providence-day:routes.areas[0].rows[5].name"
+      ],
+      "t": "Blakeney"
+    },
+    {
+      "text": "Pickup 7:00 am, drop-off 3:50 pm, in the parking lot.",
+      "of": "76afc829",
+      "at": [
+        "providence-day:routes.areas[0].rows[5].text"
+      ],
+      "t": "سوار شدن ساعت 7:00 a.m.، پیاده شدن ساعت 3:50 p.m.، در پارکینگ."
+    },
+    {
+      "text": "Stonecrest",
+      "of": "9f7d16dd",
+      "at": [
+        "providence-day:routes.areas[0].rows[6].name",
+        "providence-day:late.entries[2].title"
+      ],
+      "t": "Stonecrest"
+    },
+    {
+      "text": "Pickup 7:10 am, drop-off 3:40 pm.",
+      "of": "c961b028",
+      "at": [
+        "providence-day:routes.areas[0].rows[6].text"
+      ],
+      "t": "سوار شدن ساعت 7:10 a.m.، پیاده شدن ساعت 3:40 p.m. است."
+    },
+    {
+      "text": "South Park",
+      "of": "72ecb986",
+      "at": [
+        "providence-day:routes.areas[0].rows[7].name"
+      ],
+      "t": "South Park"
+    },
+    {
+      "text": "Pickup 7:20 am, on Park S Dr. The sign-up form sends afternoon riders to Carmel or Foxcroft, but the school also lists an afternoon time here, so ask which is right.",
+      "of": "95dac191",
+      "at": [
+        "providence-day:routes.areas[0].rows[7].text"
+      ],
+      "t": "سوار شدن ساعت 7:20 a.m.، در Park S Dr است. فرم ثبت‌نام مسافران بعدازظهر را به Carmel یا Foxcroft می‌فرستد، اما مدرسه برای اینجا هم ساعتی در بعدازظهر می‌دهد، پس بپرسید کدام درست است."
+    },
+    {
+      "text": "Foxcroft",
+      "of": "91d03702",
+      "at": [
+        "providence-day:routes.areas[0].rows[8].name"
+      ],
+      "t": "Foxcroft"
+    },
+    {
+      "text": "Pickup 7:30 am, drop-off 3:30 pm, on Sedley Road.",
+      "of": "d5a30d92",
+      "at": [
+        "providence-day:routes.areas[0].rows[8].text"
+      ],
+      "t": "سوار شدن ساعت 7:30 a.m.، پیاده شدن ساعت 3:30 p.m.، در Sedley Road."
+    },
+    {
+      "text": "Times at school",
+      "of": "46b497ea",
+      "at": [
+        "providence-day:routes.areas[0].rows[9].name"
+      ],
+      "t": "ساعت‌ها در مدرسه"
+    },
+    {
+      "text": "The school does not say when buses reach campus in the morning or leave in the afternoon.",
+      "of": "67dd168d",
+      "at": [
+        "providence-day:routes.areas[0].rows[9].text"
+      ],
+      "t": "مدرسه نمی‌گوید اتوبوس‌ها صبح چه ساعتی به پردیس می‌رسند یا بعدازظهر چه ساعتی حرکت می‌کنند."
+    },
+    {
+      "text": "What time does each bus reach school in the morning, and what time does it leave in the afternoon?",
+      "of": "48494e0b",
+      "at": [
+        "providence-day:routes.areas[0].rows[9].question"
+      ],
+      "t": "هر اتوبوس صبح چه ساعتی به مدرسه می‌رسد، و بعدازظهر چه ساعتی حرکت می‌کند؟"
+    },
+    {
+      "text": "The South Park and Foxcroft route is new for 2026–27, and the school is still confirming that enough families want it.",
+      "of": "0b8e89d5",
+      "at": [
+        "providence-day:routes.note"
+      ],
+      "t": "مسیر South Park و Foxcroft برای 2026–27 تازه است، و مدرسه هنوز در حال اطمینان یافتن از این است که خانواده‌های کافی آن را بخواهند."
+    },
+    {
+      "text": "A year of round trips costs $1,830 to $1,965 for a first child in 2026–27, depending on the area. Brothers and sisters pay less.",
+      "of": "62c4a420",
+      "at": [
+        "providence-day:cost.headline"
+      ],
+      "t": "یک سال رفت و برگشت برای فرزند اول در 2026–27، بسته به منطقه، از $1,830 تا $1,965 هزینه دارد. خواهر و برادرها کمتر می‌پردازند."
+    },
+    {
+      "text": "Myers Park, Dilworth, Mint Museum, South Park and Foxcroft",
+      "of": "80c33895",
+      "at": [
+        "providence-day:cost.cells[0].title"
+      ],
+      "t": "Myers Park، Dilworth، Mint Museum، South Park و Foxcroft"
+    },
+    {
+      "text": "Round trip for a first child in 2026–27. Each sibling: $1,379. One way: $1,098, or $827 for a sibling.",
+      "of": "3b88ac5d",
+      "at": [
+        "providence-day:cost.cells[0].text"
+      ],
+      "t": "رفت و برگشت برای فرزند اول در 2026–27. هر خواهر یا برادر: $1,379. یک‌طرفه: $1,098، یا $827 برای خواهر یا برادر."
+    },
+    {
+      "text": "Round trip for a first child in 2026–27. Each sibling: $1,384. One way: $1,113, or $830 for a sibling.",
+      "of": "8cf0c567",
+      "at": [
+        "providence-day:cost.cells[1].text"
+      ],
+      "t": "رفت و برگشت برای فرزند اول در 2026–27. هر خواهر یا برادر: $1,384. یک‌طرفه: $1,113، یا $830 برای خواهر یا برادر."
+    },
+    {
+      "text": "Ballantyne, Blakeney and Stonecrest",
+      "of": "db650b45",
+      "at": [
+        "providence-day:cost.cells[2].title"
+      ],
+      "t": "Ballantyne، Blakeney و Stonecrest"
+    },
+    {
+      "text": "Round trip for a first child in 2026–27. Each sibling: $1,507. One way: $1,179, or $904 for a sibling.",
+      "of": "e322e2a2",
+      "at": [
+        "providence-day:cost.cells[2].text"
+      ],
+      "t": "رفت و برگشت برای فرزند اول در 2026–27. هر خواهر یا برادر: $1,507. یک‌طرفه: $1,179، یا $904 برای خواهر یا برادر."
+    },
+    {
+      "text": "Activity bus",
+      "of": "9c619c22",
+      "at": [
+        "providence-day:cost.cells[3].title",
+        "cannon:cost.cells[6].title"
+      ],
+      "t": "اتوبوس فعالیت‌ها"
+    },
+    {
+      "text": "For the fall or winter season in 2026–27. The spring price is not posted yet. Students already signed up for round trips are not charged this price.",
+      "of": "f8eba105",
+      "at": [
+        "providence-day:cost.cells[3].text"
+      ],
+      "t": "برای فصل پاییز یا زمستان در 2026–27. قیمت بهار هنوز منتشر نشده است. از دانش‌آموزانی که از پیش برای رفت و برگشت ثبت‌نام کرده‌اند این مبلغ گرفته نمی‌شود."
+    },
+    {
+      "text": "Financial aid",
+      "of": "d9077902",
+      "at": [
+        "providence-day:cost.cells[4].title",
+        "cannon:cost.cells[7].title"
+      ],
+      "t": "کمک‌هزینهٔ مالی"
+    },
+    {
+      "text": "Aid may be available for some extra costs, and the bus is one of the costs the school lists.",
+      "of": "ba058827",
+      "at": [
+        "providence-day:cost.cells[4].text"
+      ],
+      "t": "ممکن است برای برخی هزینه‌های اضافی کمک در دسترس باشد، و اتوبوس یکی از هزینه‌هایی است که مدرسه نام می‌برد."
+    },
+    {
+      "text": "Two activity buses leave campus at 5:30 pm for students in grades 6–12. One goes to Freedom Park and one to Stonecrest.",
+      "of": "45b717f9",
+      "at": [
+        "providence-day:late.headline"
+      ],
+      "t": "دو اتوبوس فعالیت‌ها ساعت 5:30 p.m. برای دانش‌آموزان پایه‌های 6–12 از پردیس حرکت می‌کنند. یکی به Freedom Park و دیگری به Stonecrest می‌رود."
+    },
+    {
+      "text": "Activity buses leave",
+      "of": "153ec5e5",
+      "at": [
+        "providence-day:late.entries[0].title"
+      ],
+      "t": "حرکت اتوبوس‌های فعالیت‌ها"
+    },
+    {
+      "text": "Both leave from the Dining Hall exit drive.",
+      "of": "97d8ef0e",
+      "at": [
+        "providence-day:late.entries[0].text"
+      ],
+      "t": "هر دو از راه خروجی Dining Hall حرکت می‌کنند."
+    },
+    {
+      "text": "5:45 pm",
+      "of": "32928e6c",
+      "at": [
+        "providence-day:late.entries[1].chip.when"
+      ],
+      "t": "5:45 p.m."
+    },
+    {
+      "text": "Freedom Park",
+      "of": "72643faf",
+      "at": [
+        "providence-day:late.entries[1].title"
+      ],
+      "t": "Freedom Park"
+    },
+    {
+      "text": "About when the bus arrives. This stop is central for Myers Park and Dilworth families.",
+      "of": "2fde120b",
+      "at": [
+        "providence-day:late.entries[1].text"
+      ],
+      "t": "زمان تقریبی رسیدن اتوبوس. این ایستگاه برای خانواده‌های Myers Park و Dilworth در مرکز است."
+    },
+    {
+      "text": "6:00 pm",
+      "of": "62fb090c",
+      "at": [
+        "providence-day:late.entries[2].chip.when"
+      ],
+      "t": "6:00 p.m."
+    },
+    {
+      "text": "About when the bus reaches the Regal theater. This stop is central for Blakeney and Ballantyne families.",
+      "of": "e8a146d9",
+      "at": [
+        "providence-day:late.entries[2].text"
+      ],
+      "t": "زمان تقریبی رسیدن اتوبوس به سینما Regal. این ایستگاه برای خانواده‌های Blakeney و Ballantyne در مرکز است."
+    },
+    {
+      "text": "EACH SEASON",
+      "of": "d0d81ec5",
+      "at": [
+        "providence-day:late.entries[3].chip.word"
+      ],
+      "t": "هر فصل"
+    },
+    {
+      "text": "Sign up again every season",
+      "of": "219355bf",
+      "at": [
+        "providence-day:late.entries[3].title"
+      ],
+      "t": "هر فصل دوباره ثبت‌نام کنید"
+    },
+    {
+      "text": "Fall, winter and spring each need a new sign-up, even for students who already ride a regular route.",
+      "of": "eb919a0d",
+      "at": [
+        "providence-day:late.entries[3].text"
+      ],
+      "t": "پاییز، زمستان و بهار هر کدام ثبت‌نام تازه می‌خواهند، حتی برای دانش‌آموزانی که از پیش از یک مسیر عادی استفاده می‌کنند."
+    },
+    {
+      "text": "TRYOUTS",
+      "of": "68ceeff3",
+      "at": [
+        "providence-day:late.entries[4].chip.word"
+      ],
+      "t": "گزینش تیم"
+    },
+    {
+      "text": "It is fine to wait",
+      "of": "f2f1e242",
+      "at": [
+        "providence-day:late.entries[4].title"
+      ],
+      "t": "می‌توانید صبر کنید"
+    },
+    {
+      "text": "Families can sign up after tryouts. If a student does not make the team, tell the school and there is no charge. If you are paying for the season, you owe the full fee even if your child stops riding.",
+      "of": "51519217",
+      "at": [
+        "providence-day:late.entries[4].text"
+      ],
+      "t": "خانواده‌ها می‌توانند پس از گزینش تیم ثبت‌نام کنند. اگر دانش‌آموز به تیم راه نیافت، به مدرسه خبر دهید و هزینه‌ای گرفته نمی‌شود. اگر برای فصل پول می‌پردازید، حتی اگر فرزندتان دیگر سوار اتوبوس نشود، کل هزینه را بدهکارید."
+    },
+    {
+      "text": "Families register with an online form, and some routes are already full. The school does not give a deadline.",
+      "of": "98895723",
+      "at": [
+        "providence-day:signup.headline"
+      ],
+      "t": "خانواده‌ها با یک فرم آنلاین ثبت‌نام می‌کنند، و برخی مسیرها هم‌اکنون پر هستند. مدرسه مهلتی اعلام نمی‌کند."
+    },
+    {
+      "text": "ONLINE",
+      "of": "d9867a4a",
+      "at": [
+        "providence-day:signup.entries[0].chip.word"
+      ],
+      "t": "آنلاین"
+    },
+    {
+      "text": "Where to register",
+      "of": "e6ebe3c6",
+      "at": [
+        "providence-day:signup.entries[0].title",
+        "cannon:signup.entries[0].title"
+      ],
+      "t": "کجا ثبت‌نام کنید"
+    },
+    {
+      "text": "Use the form linked from the Transportation page. You need your child’s student ID number, which is on the contact card in Charger Commons.",
+      "of": "f45770eb",
+      "at": [
+        "providence-day:signup.entries[0].text"
+      ],
+      "t": "از فرمی استفاده کنید که پیوند آن در صفحهٔ Transportation است. شمارهٔ دانش‌آموزی فرزندتان لازم است که روی کارت تماس در Charger Commons آمده است."
+    },
+    {
+      "text": "WAITLIST",
+      "of": "786cc3a8",
+      "at": [
+        "providence-day:signup.entries[1].chip.word"
+      ],
+      "t": "فهرست انتظار"
+    },
+    {
+      "text": "Some routes are full",
+      "of": "f9a63500",
+      "at": [
+        "providence-day:signup.entries[1].title"
+      ],
+      "t": "برخی مسیرها پر هستند"
+    },
+    {
+      "text": "In December 2026 the form listed Myers Park and Dilworth as full. New riders on a full route go on a waiting list.",
+      "of": "e9b3f4a4",
+      "at": [
+        "providence-day:signup.entries[1].text"
+      ],
+      "t": "در دسامبر 2026، فرم Myers Park و Dilworth را پر نشان می‌داد. مسافران تازهٔ یک مسیر پر به فهرست انتظار می‌روند."
+    },
+    {
+      "text": "SAME DAY",
+      "of": "f3154c99",
+      "at": [
+        "providence-day:signup.entries[2].chip.word"
+      ],
+      "t": "همان روز"
+    },
+    {
+      "text": "Hearing back",
+      "of": "79407cae",
+      "at": [
+        "providence-day:signup.entries[2].title"
+      ],
+      "t": "پاسخ مدرسه"
+    },
+    {
+      "text": "Filling in the form does not hold a seat. The school will contact you about space, so get in touch if you hear nothing that day.",
+      "of": "5edce71e",
+      "at": [
+        "providence-day:signup.entries[2].text"
+      ],
+      "t": "پر کردن فرم صندلی را نگه نمی‌دارد. مدرسه دربارهٔ وجود جا با شما تماس می‌گیرد، پس اگر آن روز خبری نشد، خودتان تماس بگیرید."
+    },
+    {
+      "text": "BILLING",
+      "of": "d1c09b3c",
+      "at": [
+        "providence-day:signup.entries[3].chip.word"
+      ],
+      "t": "صورت‌حساب"
+    },
+    {
+      "text": "Pay once or monthly",
+      "of": "08ef2a06",
+      "at": [
+        "providence-day:signup.entries[3].title"
+      ],
+      "t": "پرداخت یک‌جا یا ماهانه"
+    },
+    {
+      "text": "The fee goes on your Blackbaud account. You owe the full year even if your child stops riding.",
+      "of": "b1828961",
+      "at": [
+        "providence-day:signup.entries[3].text"
+      ],
+      "t": "هزینه به حساب Blackbaud شما افزوده می‌شود. حتی اگر فرزندتان دیگر سوار اتوبوس نشود، هزینهٔ کل سال را بدهکارید."
+    },
+    {
+      "text": "LOWER SCHOOL",
+      "of": "137dce6a",
+      "at": [
+        "providence-day:signup.entries[4].chip.word"
+      ],
+      "t": "LOWER SCHOOL"
+    },
+    {
+      "text": "Walk your child to the bus",
+      "of": "78a16e9b",
+      "at": [
+        "providence-day:signup.entries[4].title"
+      ],
+      "t": "فرزندتان را تا اتوبوس همراهی کنید"
+    },
+    {
+      "text": "Bring your child to the bus door in the morning and meet them there in the afternoon. New parents and babysitters may be asked for ID.",
+      "of": "aa550544",
+      "at": [
+        "providence-day:signup.entries[4].text"
+      ],
+      "t": "صبح فرزندتان را تا در اتوبوس بیاورید و بعدازظهر همان‌جا به پیشوازش بروید. ممکن است از والدین تازه و پرستاران کودک کارت شناسایی خواسته شود."
+    },
+    {
+      "text": "CONTACT",
+      "of": "d04dc443",
+      "at": [
+        "providence-day:signup.entries[5].chip.word",
+        "charlotte-country-day:signup.entries[5].chip.word",
+        "cannon:signup.entries[5].chip.word"
+      ],
+      "t": "تماس"
+    },
+    {
+      "text": "Who to ask about the bus",
+      "of": "89a0df01",
+      "at": [
+        "providence-day:signup.entries[5].title",
+        "charlotte-country-day:signup.entries[5].title",
+        "cannon:signup.entries[5].title"
+      ],
+      "t": "دربارهٔ اتوبوس از چه کسی بپرسید"
+    },
+    {
+      "text": "The transportation office, pds.transportation@providenceday.org.",
+      "of": "0119779a",
+      "at": [
+        "providence-day:signup.entries[5].text"
+      ],
+      "t": "دفتر حمل‌ونقل، pds.transportation@providenceday.org."
+    },
+    {
+      "text": "Families are asked to arrive between 7:30 am and 7:50 am. The end of the day runs from 1:00 pm to 3:10 pm, depending on the grade.",
+      "of": "9cf7cf15",
+      "at": [
+        "providence-day:carpool.headline"
+      ],
+      "t": "از خانواده‌ها خواسته می‌شود میان ساعت 7:30 a.m. و 7:50 a.m. برسند. پایان روز، بسته به پایه، از 1:00 p.m. تا 3:10 p.m. است."
+    },
+    {
+      "text": "Morning drop-off",
+      "of": "4129b918",
+      "at": [
+        "providence-day:carpool.cells[0].title"
+      ],
+      "t": "رساندن در صبح"
+    },
+    {
+      "text": "Families are asked to arrive between 7:30 am and 7:50 am. Class begins at 8:00 am in every division.",
+      "of": "b1045658",
+      "at": [
+        "providence-day:carpool.cells[0].text"
+      ],
+      "t": "از خانواده‌ها خواسته می‌شود میان ساعت 7:30 a.m. و 7:50 a.m. برسند. کلاس‌ها در همهٔ بخش‌ها ساعت 8:00 a.m. آغاز می‌شوند."
+    },
+    {
+      "text": "Lower School classrooms open",
+      "of": "66c7b5d6",
+      "at": [
+        "providence-day:carpool.cells[1].title"
+      ],
+      "t": "باز شدن کلاس‌های Lower School"
+    },
+    {
+      "text": "7:50 am",
+      "of": "a9b437c9",
+      "at": [
+        "providence-day:carpool.cells[1].value",
+        "charlotte-country-day:routes.groups[0].rows[0].stops[1].time",
+        "charlotte-country-day:routes.groups[0].rows[1].stops[3].time",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[4].time"
+      ],
+      "t": "7:50 a.m."
+    },
+    {
+      "text": "Students go to their classrooms at this time.",
+      "of": "bb0adbdc",
+      "at": [
+        "providence-day:carpool.cells[1].text"
+      ],
+      "t": "دانش‌آموزان در این ساعت به کلاس‌های خود می‌روند."
+    },
+    {
+      "text": "Transitional Kindergarten ends",
+      "of": "96a08009",
+      "at": [
+        "providence-day:carpool.cells[2].title"
+      ],
+      "t": "پایان کودکستان انتقالی"
+    },
+    {
+      "text": "1:00 pm",
+      "of": "19a1fbbd",
+      "at": [
+        "providence-day:carpool.cells[2].value"
+      ],
+      "t": "1:00 p.m."
+    },
+    {
+      "text": "Extended Day is available after this for a fee.",
+      "of": "d4d30a0d",
+      "at": [
+        "providence-day:carpool.cells[2].text",
+        "providence-day:carpool.cells[3].text"
+      ],
+      "t": "پس از آن، Extended Day با پرداخت هزینه در دسترس است."
+    },
+    {
+      "text": "Kindergarten ends",
+      "of": "7bfa2b91",
+      "at": [
+        "providence-day:carpool.cells[3].title"
+      ],
+      "t": "پایان کودکستان"
+    },
+    {
+      "text": "2:00 pm",
+      "of": "66a9ead0",
+      "at": [
+        "providence-day:carpool.cells[3].value"
+      ],
+      "t": "2:00 p.m."
+    },
+    {
+      "text": "Grades 1–5 end",
+      "of": "fa24de7b",
+      "at": [
+        "providence-day:carpool.cells[4].title"
+      ],
+      "t": "پایان پایه‌های 1–5"
+    },
+    {
+      "text": "2:50 pm",
+      "of": "e2f272df",
+      "at": [
+        "providence-day:carpool.cells[4].value"
+      ],
+      "t": "2:50 p.m."
+    },
+    {
+      "text": "On December 18, 2026, and May 25, 2027, TK through grade 5 ends at noon.",
+      "of": "8852ee5d",
+      "at": [
+        "providence-day:carpool.cells[4].text"
+      ],
+      "t": "در 18 دسامبر 2026 و 25 مهٔ 2027، از TK تا پایهٔ 5 ظهر تعطیل می‌شوند."
+    },
+    {
+      "text": "Grades 6–12 end",
+      "of": "2f06bc56",
+      "at": [
+        "providence-day:carpool.cells[5].title"
+      ],
+      "t": "پایان پایه‌های 6–12"
+    },
+    {
+      "text": "3:10 pm",
+      "of": "019c092c",
+      "at": [
+        "providence-day:carpool.cells[5].value"
+      ],
+      "t": "3:10 p.m."
+    },
+    {
+      "text": "When the last class of the day ends.",
+      "of": "8158fb5e",
+      "at": [
+        "providence-day:carpool.cells[5].text"
+      ],
+      "t": "هنگامی که آخرین کلاس روز تمام می‌شود."
+    },
+    {
+      "text": "Carpool line",
+      "of": "44d38447",
+      "at": [
+        "providence-day:carpool.cells[6].title"
+      ],
+      "t": "صف خودروها"
+    },
+    {
+      "text": "The public pages do not say where each division loads or how the line works.",
+      "of": "de2bf8bc",
+      "at": [
+        "providence-day:carpool.cells[6].text"
+      ],
+      "t": "صفحه‌های عمومی نمی‌گویند دانش‌آموزان هر بخش کجا سوار خودرو می‌شوند یا صف چگونه کار می‌کند."
+    },
+    {
+      "text": "How does the carpool line work, where does each division load, and do we need a car tag?",
+      "of": "d32e37c2",
+      "at": [
+        "providence-day:carpool.cells[6].question"
+      ],
+      "t": "صف خودروها چگونه کار می‌کند، دانش‌آموزان هر بخش کجا سوار می‌شوند، و آیا به برچسب خودرو نیاز داریم؟"
+    },
+    {
+      "text": "Student drivers",
+      "of": "a2697e17",
+      "at": [
+        "providence-day:carpool.cells[7].title",
+        "charlotte-country-day:carpool.cells[9].title",
+        "cannon:carpool.cells[9].title"
+      ],
+      "t": "دانش‌آموزان راننده"
+    },
+    {
+      "text": "The public pages do not say which grades may drive, or whether a parking permit is needed.",
+      "of": "958df961",
+      "at": [
+        "providence-day:carpool.cells[7].text",
+        "cannon:carpool.cells[9].text"
+      ],
+      "t": "صفحه‌های عمومی نمی‌گویند کدام پایه‌ها می‌توانند رانندگی کنند، یا اینکه مجوز پارکینگ لازم است یا نه."
+    },
+    {
+      "text": "Which grades may drive to school, and is a parking permit needed? If so, what does it cost?",
+      "of": "bc7256b8",
+      "at": [
+        "providence-day:carpool.cells[7].question",
+        "cannon:carpool.cells[9].question"
+      ],
+      "t": "کدام پایه‌ها می‌توانند با رانندگی به مدرسه بیایند، و آیا مجوز پارکینگ لازم است؟ اگر بله، هزینهٔ آن چقدر است؟"
+    },
+    {
+      "text": "These times come from a school schedule that has no date on it, so check them before the first day.",
+      "of": "e125f584",
+      "at": [
+        "providence-day:carpool.note"
+      ],
+      "t": "این ساعت‌ها از برنامه‌ای از مدرسه آمده که تاریخ ندارد، پس پیش از روز اول آنها را بررسی کنید."
+    },
+    {
+      "text": "Good questions to bring to a tour or an admissions call.",
+      "of": "12e85596",
+      "at": [
+        "providence-day:ask.headline",
+        "charlotte-country-day:ask.headline",
+        "cannon:ask.headline"
+      ],
+      "t": "پرسش‌های خوب برای همراه بردن به بازدید از مدرسه یا تماس با دفتر پذیرش."
+    },
+    {
+      "text": "Does the South Park bus run in the afternoon? The Transportation page gives a 3:40 pm time, but the sign-up form says “Morning Only” and sends afternoon riders to Carmel or Foxcroft.",
+      "of": "e1a57402",
+      "at": [
+        "providence-day:ask.questions[0]"
+      ],
+      "t": "آیا اتوبوس South Park بعدازظهر کار می‌کند؟ صفحهٔ Transportation ساعت 3:40 p.m. را می‌دهد، اما فرم ثبت‌نام می‌گوید «فقط صبح» و مسافران بعدازظهر را به Carmel یا Foxcroft می‌فرستد."
+    },
+    {
+      "text": "Is the new South Park and Foxcroft route running? The Transportation page says you are still checking for enough interest, but the form is taking sign-ups.",
+      "of": "877c2328",
+      "at": [
+        "providence-day:ask.questions[1]"
+      ],
+      "t": "آیا مسیر تازهٔ South Park و Foxcroft کار می‌کند؟ صفحهٔ Transportation می‌گوید شما هنوز در حال بررسی هستید که علاقهٔ کافی وجود دارد یا نه، اما فرم ثبت‌نام می‌پذیرد."
+    },
+    {
+      "text": "Do round-trip riders pay anything for the activity bus? The form says it costs $450 “unless” a student is signed up for round trips.",
+      "of": "74195a9f",
+      "at": [
+        "providence-day:ask.questions[2]"
+      ],
+      "t": "آیا مسافران رفت و برگشت برای اتوبوس فعالیت‌ها چیزی می‌پردازند؟ فرم می‌گوید هزینهٔ آن $450 است «مگر اینکه» دانش‌آموز برای رفت و برگشت ثبت‌نام کرده باشد."
+    },
+    {
+      "text": "Can Lower School students ride the activity bus? The Transportation page says buses are for “students of all ages,” but the form says grades 6 to 12.",
+      "of": "d3f78aa1",
+      "at": [
+        "providence-day:ask.questions[3]"
+      ],
+      "t": "آیا دانش‌آموزان Lower School می‌توانند سوار اتوبوس فعالیت‌ها شوند؟ صفحهٔ Transportation می‌گوید اتوبوس‌ها برای «دانش‌آموزان همهٔ سنین» هستند، اما فرم می‌گوید پایه‌های 6 تا 12."
+    },
+    {
+      "text": "In Myers Park, which afternoon time is for the Outreach Center and which is for Freedom Park?",
+      "of": "7537f7b6",
+      "at": [
+        "providence-day:ask.questions[4]"
+      ],
+      "t": "در Myers Park، کدام ساعت بعدازظهر برای Outreach Center و کدام برای Freedom Park است؟"
+    },
+    {
+      "text": "Transitional Kindergarten ends at 1:00 pm and Kindergarten at 2:00 pm. Where do those students wait for the afternoon bus, and is there a charge?",
+      "of": "68c7d020",
+      "at": [
+        "providence-day:ask.questions[5]"
+      ],
+      "t": "کودکستان انتقالی ساعت 1:00 p.m. و کودکستان ساعت 2:00 p.m. تمام می‌شود. این دانش‌آموزان کجا منتظر اتوبوس بعدازظهر می‌مانند، و آیا هزینه‌ای دارد؟"
+    },
+    {
+      "text": "When does bus registration open for next year, and is there a deadline?",
+      "of": "8cf44c15",
+      "at": [
+        "providence-day:ask.questions[6]"
+      ],
+      "t": "ثبت‌نام اتوبوس برای سال آینده چه زمانی باز می‌شود، و آیا مهلتی دارد؟"
+    },
+    {
+      "text": "How long is the waiting list for Myers Park and Dilworth?",
+      "of": "69ea81b9",
+      "at": [
+        "providence-day:ask.questions[7]"
+      ],
+      "t": "فهرست انتظار برای Myers Park و Dilworth چقدر طولانی است؟"
+    },
+    {
+      "text": "Who watches students who arrive at 7:30 am, before classrooms open?",
+      "of": "5138c248",
+      "at": [
+        "providence-day:ask.questions[8]"
+      ],
+      "t": "چه کسی مراقب دانش‌آموزانی است که ساعت 7:30 a.m.، پیش از باز شدن کلاس‌ها، می‌رسند؟"
+    },
+    {
+      "text": "How do families find out that a bus is running late?",
+      "of": "c856f3d7",
+      "at": [
+        "providence-day:ask.questions[9]",
+        "cannon:ask.questions[12]"
+      ],
+      "t": "خانواده‌ها چگونه می‌فهمند که اتوبوسی دیر کرده است؟"
+    },
+    {
+      "text": "December 25, 2026",
+      "of": "bee983c5",
+      "at": [
+        "providence-day:ask.asOf"
+      ],
+      "t": "25 دسامبر 2026"
+    },
+    {
       "text": "Getting to school at Charlotte Country Day: buses run from Myers Park, Charlotte Country Club and Sugar Creek, and a shuttle links the Cannon and Bissell campuses. A late activity bus leaves at 5:15 pm.",
       "of": "2f442a4e",
       "at": [
@@ -60,14 +1007,6 @@
         "charlotte-country-day:late.entries[2].chip.when"
       ],
       "t": "5:15 p.m."
-    },
-    {
-      "text": "late activity bus",
-      "of": "b4e95720",
-      "at": [
-        "charlotte-country-day:stats[2].label"
-      ],
-      "t": "اتوبوس دیرهنگام فعالیت‌ها"
     },
     {
       "text": "leaves Bissell Campus, reaching Cornwell Center at 5:55 pm",
@@ -136,16 +1075,6 @@
         "charlotte-country-day:late.entries[0].chip.when"
       ],
       "t": "7:20 a.m."
-    },
-    {
-      "text": "7:50 am",
-      "of": "a9b437c9",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[0].stops[1].time",
-        "charlotte-country-day:routes.groups[0].rows[1].stops[3].time",
-        "charlotte-country-day:routes.groups[0].rows[4].stops[4].time"
-      ],
-      "t": "7:50 a.m."
     },
     {
       "text": "Route #2",
@@ -254,15 +1183,6 @@
         "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
       ],
       "t": "7:15 a.m."
-    },
-    {
-      "text": "7:30 am",
-      "of": "8f2c25ab",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
-        "cannon:carpool.cells[0].value"
-      ],
-      "t": "7:30 a.m."
     },
     {
       "text": "Afternoon routes",
@@ -751,24 +1671,6 @@
       "t": "به خانواده‌ها با ایمیل یا پیام صوتی خبر می‌دهند، پس شماره‌تلفن‌های ثبت‌شده باید به‌روز باشند."
     },
     {
-      "text": "CONTACT",
-      "of": "d04dc443",
-      "at": [
-        "charlotte-country-day:signup.entries[5].chip.word",
-        "cannon:signup.entries[5].chip.word"
-      ],
-      "t": "تماس"
-    },
-    {
-      "text": "Who to ask about the bus",
-      "of": "89a0df01",
-      "at": [
-        "charlotte-country-day:signup.entries[5].title",
-        "cannon:signup.entries[5].title"
-      ],
-      "t": "دربارهٔ اتوبوس از چه کسی بپرسید"
-    },
-    {
       "text": "Lynette Harris in the Business Office, lynette.harris@charlottecountryday.org.",
       "of": "30066607",
       "at": [
@@ -953,15 +1855,6 @@
       "t": "دانش‌آموزان Middle School و Upper School را از چه ساعتی می‌توان رساند، تا چه ساعتی می‌توان تحویل گرفت، و صف خودروهای Upper School کجاست؟"
     },
     {
-      "text": "Student drivers",
-      "of": "a2697e17",
-      "at": [
-        "charlotte-country-day:carpool.cells[9].title",
-        "cannon:carpool.cells[9].title"
-      ],
-      "t": "دانش‌آموزان راننده"
-    },
-    {
       "text": "For a parking sticker, cash only. Licensed students in grades 10–12 get a numbered, assigned spot. Breaking a parking or driving rule brings a $25 fine.",
       "of": "ae38889c",
       "at": [
@@ -1001,15 +1894,6 @@
         "charlotte-country-day:carpool.cells[11].text"
       ],
       "t": "دانش‌آموزان زیر 18 سال نمی‌توانند برای رفت‌وآمد به مدرسه از آن‌ها استفاده کنند، مگر آنکه صاحب حساب، که باید بالای 18 سال باشد، همراهشان سوار شود."
-    },
-    {
-      "text": "Good questions to bring to a tour or an admissions call.",
-      "of": "12e85596",
-      "at": [
-        "charlotte-country-day:ask.headline",
-        "cannon:ask.headline"
-      ],
-      "t": "پرسش‌های خوب برای همراه بردن به بازدید از مدرسه یا تماس با دفتر پذیرش."
     },
     {
       "text": "What does a rider from Sugar Creek pay? The fee table lists Myers Park/Cornwell, Charlotte Country Club and the shuttle only.",
@@ -1116,28 +2000,12 @@
       "t": "خانواده‌ها در My Cannon Portal ثبت‌نام می‌کنند و صندلی‌ها به ظرفیت بستگی دارند. صفحه‌های عمومی مهلتی اعلام نمی‌کنند."
     },
     {
-      "text": "bus routes",
-      "of": "863cd7a1",
-      "at": [
-        "cannon:stats[0].label"
-      ],
-      "t": "مسیر اتوبوس"
-    },
-    {
       "text": "with nearly 40 hub stops",
       "of": "4061df98",
       "at": [
         "cannon:stats[0].note"
       ],
       "t": "با نزدیک به 40 ایستگاه hub"
-    },
-    {
-      "text": "round trip, first child",
-      "of": "56bc515e",
-      "at": [
-        "cannon:stats[1].label"
-      ],
-      "t": "رفت و برگشت، فرزند اول"
     },
     {
       "text": "2026–27 fee; the school lists one price, with no zones",
@@ -1335,28 +2203,12 @@
       "t": "تازه در 2026–27 برای خانواده‌هایی که گاه‌به‌گاه از اتوبوس استفاده می‌کنند. یک صندلی را نگه می‌دارد و بازگشت‌ناپذیر است."
     },
     {
-      "text": "Activity bus",
-      "of": "9c619c22",
-      "at": [
-        "cannon:cost.cells[6].title"
-      ],
-      "t": "اتوبوس فعالیت‌ها"
-    },
-    {
       "text": "Per athletic season in 2026–27: fall, winter or spring.",
       "of": "44ef0912",
       "at": [
         "cannon:cost.cells[6].text"
       ],
       "t": "برای هر فصل ورزشی در 2026–27: پاییز، زمستان یا بهار."
-    },
-    {
-      "text": "Financial aid",
-      "of": "d9077902",
-      "at": [
-        "cannon:cost.cells[7].title"
-      ],
-      "t": "کمک‌هزینهٔ مالی"
     },
     {
       "text": "Cannon’s financial aid does not cover the bus.",
@@ -1437,14 +2289,6 @@
         "cannon:signup.entries[0].chip.word"
       ],
       "t": "پورتال"
-    },
-    {
-      "text": "Where to register",
-      "of": "e6ebe3c6",
-      "at": [
-        "cannon:signup.entries[0].title"
-      ],
-      "t": "کجا ثبت‌نام کنید"
     },
     {
       "text": "Log in to the My Cannon Portal to sign up, see the hub stops and read the bus policies.",
@@ -1711,22 +2555,6 @@
       "t": "هنگام هشدار صاعقه، مرخص کردن دانش‌آموزان متوقف می‌شود. مدرسه با ایمیل، تلفن و پیامک به خانواده‌ها خبر می‌دهد. اگر ترافیک سنگین شد، در پارکینگ Dorton Park منتظر بمانید."
     },
     {
-      "text": "The public pages do not say which grades may drive, or whether a parking permit is needed.",
-      "of": "958df961",
-      "at": [
-        "cannon:carpool.cells[9].text"
-      ],
-      "t": "صفحه‌های عمومی نمی‌گویند کدام پایه‌ها می‌توانند رانندگی کنند، یا اینکه مجوز پارکینگ لازم است یا نه."
-    },
-    {
-      "text": "Which grades may drive to school, and is a parking permit needed? If so, what does it cost?",
-      "of": "bc7256b8",
-      "at": [
-        "cannon:carpool.cells[9].question"
-      ],
-      "t": "کدام پایه‌ها می‌توانند با رانندگی به مدرسه بیایند، و آیا مجوز پارکینگ لازم است؟ اگر بله، هزینهٔ آن چقدر است؟"
-    },
-    {
       "text": "The car-line rules come from a page written for 2025–26, during construction that has since finished. Ask whether anything has changed.",
       "of": "6d3ac2db",
       "at": [
@@ -1829,14 +2657,6 @@
         "cannon:ask.questions[11]"
       ],
       "t": "امسال چه کسی برنامهٔ اتوبوس را اداره می‌کند؟ صفحهٔ Transportation کسی را برای تماس معرفی نمی‌کند."
-    },
-    {
-      "text": "How do families find out that a bus is running late?",
-      "of": "c856f3d7",
-      "at": [
-        "cannon:ask.questions[12]"
-      ],
-      "t": "خانواده‌ها چگونه می‌فهمند که اتوبوسی دیر کرده است؟"
     },
     {
       "text": "December 24, 2026",

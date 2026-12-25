@@ -1674,7 +1674,7 @@ const CHARLOTTE_LATIN: FinancialAidReport = {
 
 const PROVIDENCE_DAY: FinancialAidReport = {
   title: 'Tuition & Financial Aid — Deep Dive Report',
-  meta: '2026–27 school year · figures as of 24 Jul 2026; bus fares and Extended Day registration 22 Nov, Extended Day late and adjustment fees 23 Nov 2026',
+  meta: '2026–27 school year · figures as of 24 Jul 2026; bus fares and Extended Day registration 22 Nov, Extended Day late and adjustment fees 23 Nov, activity bus fee 25 Dec 2026',
   framing: [
     {
       icon: 'info',
@@ -1728,8 +1728,8 @@ const PROVIDENCE_DAY: FinancialAidReport = {
       navTitle: 'Beyond Tuition',
       title: 'Beyond Tuition — The Real Cost of Attendance',
       confidence: 60,
-      componentsTitle: 'Twenty-one costs for a 2026–27 family to plan for — 11 without a published price',
-      componentsAside: 'No all-in estimate: 52% of the costs have no published price, and our limit is 33%',
+      componentsTitle: 'Twenty-one costs for a 2026–27 family to plan for — 10 without a published price',
+      componentsAside: 'No all-in estimate: 48% of the costs have no published price, and our limit is 33%',
       components: [
         { label: 'Tuition — four bands, priced', status: 'priced' },
         { label: 'Enrollment deposit · $2,500, non-refundable', status: 'priced' },
@@ -1751,10 +1751,10 @@ const PROVIDENCE_DAY: FinancialAidReport = {
         { label: 'Tutoring services · no rate', status: 'unpriced' },
         { label: 'Extended Day registration · $80/yr', status: 'priced' },
         { label: 'Extended Day Activity Days · no rate', status: 'unpriced' },
-        { label: 'Activity (late) bus, new fall 2026 · no rate', status: 'unpriced' },
+        { label: 'Activity (late) bus, new fall 2026 · $450 for the fall or winter season, 2026–27', status: 'priced' },
       ],
       componentsNote:
-        'Of these twenty-one costs, ten have a published price and eleven do not. That leaves 52% without a price. We give an all-in estimate only when one-third of the items or fewer are missing a price, so there is none here. Two endowed funds (Section 5) help pay for costs above and beyond tuition. The school also says financial assistance may be available for some of these additional costs.',
+        'Of these twenty-one costs, eleven have a published price and ten do not. That leaves 48% without a price. We give an all-in estimate only when one-third of the items or fewer are missing a price, so there is none here. Two endowed funds (Section 5) help pay for costs above and beyond tuition. The school also says financial assistance may be available for some of these additional costs.',
       boxes: [
         {
           title: 'The deposit, 2026–27',
@@ -1762,7 +1762,7 @@ const PROVIDENCE_DAY: FinancialAidReport = {
         },
       ],
       source:
-        'providenceday.org — [Tuition and Financial Assistance](https://www.providenceday.org/admissions/tuition); [Extended Day](https://www.providenceday.org/admissions/after-school-options/extended-day-tk-5) (Lower School); [Clubhouse](https://www.providenceday.org/admissions/after-school-options/clubhouse) (Middle School); [Transportation](https://www.providenceday.org/around-campus/transportation), all retrieved 24 Jul 2026 and re-read 3 Dec 2026 (the activity bus); 2026–27 bus fares and the [Extended Day fee document](https://docs.google.com/document/d/1_5u6M_MQtSRbLpKPYFjKqSXZB2pAV3McqIaD2TFhJWE) retrieved 22 Nov 2026 and re-read 23 Nov 2026; the enrichment withdrawal fee from the school’s Fall 2026 enrichment packet',
+        'providenceday.org — [Tuition and Financial Assistance](https://www.providenceday.org/admissions/tuition); [Extended Day](https://www.providenceday.org/admissions/after-school-options/extended-day-tk-5) (Lower School); [Clubhouse](https://www.providenceday.org/admissions/after-school-options/clubhouse) (Middle School); [Transportation](https://www.providenceday.org/around-campus/transportation), all retrieved 24 Jul 2026 and re-read 3 Dec 2026 (the activity bus); 2026–27 bus fares and the [Extended Day fee document](https://docs.google.com/document/d/1_5u6M_MQtSRbLpKPYFjKqSXZB2pAV3McqIaD2TFhJWE) retrieved 22 Nov 2026 and re-read 23 Nov 2026; the activity bus fee from the school’s [activity bus registration form](https://docs.google.com/forms/d/e/1FAIpQLSe6Uae2iq8xRQrtrC8yD3BNZp8HZ8buOYR7UgQ5FNLrvfb4vw/viewform), read 25 Dec 2026; the enrichment withdrawal fee from the school’s Fall 2026 enrichment packet',
     },
     {
       id: 'fa-engine',
@@ -1961,7 +1961,7 @@ const PROVIDENCE_DAY: FinancialAidReport = {
         'Each question covers something this report could not answer. The ones likely to change a family\'s total the most come first.',
       questions: [
         'What do the 8th and 12th grade field trips cost, and when are those charges billed?',
-        'What does the Fall 2026 activity bus cost?',
+        'Do round-trip bus riders pay anything for the activity bus?',
         'What is the current cost of FLIK Dining participation, and is it charged per meal or per term?',
         'Do the 3-, 10- or 12-installment plans carry a fee or interest, and is there a discount for paying in full?',
         'What are the current-year figures for total assistance awarded, the average grant, and the number of students or families assisted?',
