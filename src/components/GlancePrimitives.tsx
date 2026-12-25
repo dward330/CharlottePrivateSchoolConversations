@@ -1,7 +1,8 @@
 // Small pieces shared by the two areas built on the `ls-*` + `sg-*` vocabulary:
 // School at a Glance and Transportation & Carpool. Moved out of
 // SchoolGlance.tsx unchanged (plan `transportccd`), so both render them the
-// same way.
+// same way. The NOT STATED chip and the stop marker are Transportation & Carpool's
+// own, kept here because two of its files draw them (plan `daychart`).
 
 import { useTranslation } from 'react-i18next'
 import type { ReactNode } from 'react'
@@ -69,4 +70,30 @@ export function StatStrip({ stats }: { stats: { value: string; label: string; no
       ))}
     </div>
   )
+}
+
+/** The dashed NOT STATED chip. */
+export function NotStatedChip() {
+  const { t } = useTranslation()
+  return (
+    <span className="ls-code" data-tone="ns">
+      {t('transportation.code.notStated')}
+    </span>
+  )
+}
+
+/** The NOT STATED chip with its meaning, for a card's legend. */
+export function NotStatedLegendItem() {
+  const { t } = useTranslation()
+  return (
+    <span className="ls-legend-item">
+      <NotStatedChip />
+      {t('transportation.legend.notStated')}
+    </span>
+  )
+}
+
+/** A stop's marker: a circle for a neighborhood stop, a square for a campus. */
+export function StopMarker({ campus }: { campus?: boolean }) {
+  return <span className={campus ? 'rv-dot is-campus' : 'rv-dot'} aria-hidden="true" />
 }

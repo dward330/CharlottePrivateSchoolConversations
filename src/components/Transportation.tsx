@@ -6,10 +6,11 @@
 // by the user 2026-12-23, plan `transportccd`, Charlotte Country Day first). It
 // REUSES the Learning Support classes (`ls-*`) and School at a Glance's `sg-fig`
 // and `sg-year`. Its only classes of its own are the `rv-*` routes graphic (plan
-// `routelines`) and the `tr-*` place pills (plan `transportcannon`). Never add a parallel class, and never use an `ad-` prefix,
-// which EasyList hides.
+// `routelines`), the `pv-*` Day chart (PickupDayChart.tsx, plan `daychart`) and the
+// `tr-*` place pills (plan `transportcannon`). Never add a parallel class, and never
+// use an `ad-` prefix, which EasyList hides.
 //
-// Five display rules are load-bearing:
+// Six display rules are load-bearing:
 //  - A NOT STATED chip is ALWAYS rendered in place of a fact the school's pages
 //    do not state, and its legend heads EVERY card that holds one: each card
 //    opens on its own.
@@ -19,8 +20,10 @@
 //    one is rendered at a time from the card's own width (lib/useRoutesLayout.ts).
 //    Both print every stop and time from the same data. The picked stop lives above
 //    them, so it survives a change of form.
-//  - PLACES WITH NO PUBLISHED ORDER (`areas`) are pills in a plain list: no AM or PM
-//    chip, no line and no grid.
+//  - PICKUP POINTS WITH TIMES AND NO ORDER (`pickups`) are the Day chart. Its rows
+//    never say which stops share a bus, and it prints no time at school.
+//  - PLACES WITH NO PUBLISHED ORDER OR TIME (`areas`) are pills in a plain list: no AM
+//    or PM chip, no line and no grid.
 //  - `verify` notes are research bookkeeping: dev server only.
 //
 // Every route, cell, entry and question is data, so a school may carry more or
@@ -31,7 +34,16 @@ import { useId, useRef, useState, type ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
 import { localizeMoneyText } from '../lib/format.ts'
 import { useRoutesLayout } from '../lib/useRoutesLayout.ts'
-import { CellSvg, Figure, StatStrip, VerifyNotes } from './GlancePrimitives.tsx'
+import {
+  CellSvg,
+  Figure,
+  NotStatedChip,
+  NotStatedLegendItem,
+  StatStrip,
+  StopMarker,
+  VerifyNotes,
+} from './GlancePrimitives.tsx'
+import { PickupDayChart } from './PickupDayChart.tsx'
 import { SourceRow } from './SourceRow.tsx'
 import { askQuestions } from '../data/transportationAsk.ts'
 import { LONG_ROUTE, gridMinWidth } from '../data/transportationRoutes.ts'
@@ -92,27 +104,6 @@ const ICON_PATHS: Record<TransportIcon, ReactNode> = {
 }
 
 /* ------------------------------------------------------------ primitives -- */
-
-/** The dashed NOT STATED chip. */
-function NotStatedChip() {
-  const { t } = useTranslation()
-  return (
-    <span className="ls-code" data-tone="ns">
-      {t('transportation.code.notStated')}
-    </span>
-  )
-}
-
-/** The NOT STATED chip with its meaning, for a card's legend. */
-function NotStatedLegendItem() {
-  const { t } = useTranslation()
-  return (
-    <span className="ls-legend-item">
-      <NotStatedChip />
-      {t('transportation.legend.notStated')}
-    </span>
-  )
-}
 
 /** The legend for the NOT STATED chip, at the top of every grid card that holds one. */
 function NotStatedLegend() {
@@ -183,11 +174,6 @@ function AreaRow({ row }: { row: TransportAreaRow }) {
 }
 
 /* ----------------------------------------------------------------- cards -- */
-
-/** A stop's marker: a circle for a neighborhood stop, a square for a campus. */
-function StopMarker({ campus }: { campus?: boolean }) {
-  return <span className={campus ? 'rv-dot is-campus' : 'rv-dot'} aria-hidden="true" />
-}
 
 /** A stop's time, or the NOT STATED chip in the time's place. */
 function StopTime({ stop }: { stop: TransportStop }) {
@@ -477,8 +463,9 @@ function TimedRoutes({
   )
 }
 
-/** Bus Routes & Stops: the routes as a graphic, then groups of place rows for a
- *  school that publishes no stop order. */
+/** Bus Routes & Stops, in the shape the school's own pages allow: the routes as a
+ *  graphic, the Day chart for pickup points with times and no order, or groups of
+ *  place rows for a school that names places only. */
 function RoutesBody({ data }: { data: TransportRoutesCard }) {
   const groups = data.groups ?? []
   const areas = (data.areas ?? []).map((g, gi) => (
@@ -497,6 +484,8 @@ function RoutesBody({ data }: { data: TransportRoutesCard }) {
         <TimedRoutes data={data} groups={groups}>
           {areas}
         </TimedRoutes>
+      ) : data.pickups ? (
+        <PickupDayChart pickups={data.pickups} />
       ) : (
         <>
           <RoutesLegend data={data} />

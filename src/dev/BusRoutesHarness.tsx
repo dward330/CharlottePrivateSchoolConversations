@@ -12,13 +12,22 @@
 //   /__dev/bus-routes/?fixture=single    one route: no picker
 //   /__dev/bus-routes/?fixture=small     one neighborhood stop and one campus: the
 //                                        grid fits a phone, and there is no picker
+// and the Day chart (plan daychart):
+//   ?fixture=pickups            all four kinds of row, long names, and an area with
+//                               two drop-off times
+//   ?fixture=pickups-am         morning times only: one zone, the band on its right
+//   ?fixture=pickups-pm         afternoon times only: one zone, the band on its left
+//   ?fixture=pickups-long       two-hour windows: fewer times under the lines
+//   ?fixture=pickups-two-stops  an area with two stops: two rows, counted once
 // The card sits in the same containers the school page uses. `?lang=` works as on any
 // page. Every name and time is made up.
 
 import { TransportationCardBody } from '../components/Transportation.tsx'
 import type {
+  TransportPickupRow,
   TransportRoute,
   TransportRouteGroup,
+  TransportRoutesCard,
   TransportStop,
   TransportStopPlace,
   TransportationProgram,
@@ -120,7 +129,65 @@ const FIXTURES: Record<string, { stops: TransportStopPlace[]; groups: TransportR
   },
 }
 
-const program = (f: (typeof FIXTURES)[string]): TransportationProgram => ({
+const PICKUP_ROWS: Record<string, TransportPickupRow[]> = {
+  pickups: [
+    { area: 'Oak Park', stop: 'Oak Park Library', pickup: '6:40 am', dropoffs: ['4:00 pm'] },
+    {
+      area: 'North Example and Upper Long Parkway',
+      stop: 'St. Example Presbyterian Church and Community Center on Long Parkway Road',
+      detail: 'Behind the building, at the corner of Long Parkway Road and Second Example Avenue.',
+      pickup: '6:50 am',
+      dropoffs: ['3:40 pm', '3:55 pm'],
+      note: 'The first time is for the church and the second is for the community center.',
+    },
+    {
+      area: 'River Road',
+      stop: 'River Road Market',
+      pickup: '6:55 am',
+      afternoon: 'askSchool',
+      note: 'The sign-up form and the bus page give two answers.',
+    },
+    {
+      area: 'Maple',
+      stop: 'Maple Street Pool',
+      detail: 'By the gate.',
+      pickup: '7:05 am',
+      afternoon: 'morningOnly',
+      note: 'In the afternoon, riders get off at Oak Park.',
+    },
+  ],
+  'pickups-am': [
+    { area: 'Oak Park', stop: 'Oak Park Library', pickup: '6:50 am' },
+    { area: 'Maple', stop: 'Maple Street Pool', detail: 'By the gate.', pickup: '7:15 am' },
+  ],
+  'pickups-pm': [
+    { area: 'Oak Park', stop: 'Oak Park Library', dropoffs: ['3:20 pm'] },
+    { area: 'Maple', stop: 'Maple Street Pool', detail: 'By the gate.', dropoffs: ['3:30 pm', '3:45 pm'] },
+  ],
+  'pickups-long': [
+    { area: 'Oak Park', stop: 'Oak Park Library', pickup: '6:00 am', dropoffs: ['3:15 pm'] },
+    { area: 'Maple', stop: 'Maple Street Pool', pickup: '7:05 am', dropoffs: ['3:30 pm', '4:20 pm'] },
+    { area: 'River Road', stop: 'River Road Market', pickup: '8:00 am', dropoffs: ['5:15 pm'] },
+  ],
+  'pickups-two-stops': [
+    { area: 'Maple', stop: 'Maple Street Pool', pickup: '7:00 am', dropoffs: ['3:50 pm'] },
+    { area: 'Maple', stop: 'Second Maple Church', pickup: '7:10 am', dropoffs: ['3:40 pm'] },
+    { area: 'Oak Park', stop: 'Oak Park Library', pickup: '7:20 am', dropoffs: ['3:30 pm'] },
+  ],
+}
+
+const routesOf = (key: string): Partial<TransportRoutesCard> =>
+  PICKUP_ROWS[key]
+    ? {
+        pickups: {
+          name: 'Pickup areas and times',
+          rows: PICKUP_ROWS[key],
+          schoolTimes: { status: 'notStated', question: 'When does each bus reach school, and when does it leave?' },
+        },
+      }
+    : (FIXTURES[key] ?? FIXTURES.edge)
+
+const program = (routes: Partial<TransportRoutesCard>): TransportationProgram => ({
   colors: { brand: '#1d4ed8', gold: '#f59e0b' },
   lead: { strong: '' },
   stats: [],
@@ -130,13 +197,13 @@ const program = (f: (typeof FIXTURES)[string]): TransportationProgram => ({
     lateBus: { status: 'notStated' },
     deadline: { status: 'notStated' },
   },
-  routes: { headline: '', ...f, note: 'Every name and time here is an invented example.', sources: [] },
+  routes: { headline: '', ...routes, note: 'Every name and time here is an invented example.', sources: [] },
   ask: { headline: '', questions: ['An ordinary question comes after the gaps.'], asOf: 'today' },
 })
 
 export default function BusRoutesHarness() {
   const key = new URLSearchParams(window.location.search).get('fixture') ?? 'edge'
-  const p = program(FIXTURES[key] ?? FIXTURES.edge)
+  const p = program(routesOf(key))
   const vars = { '--brand': p.colors.brand, '--ls-gold': p.colors.gold } as React.CSSProperties
   return (
     <div className="app">

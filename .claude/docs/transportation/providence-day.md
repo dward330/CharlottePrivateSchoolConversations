@@ -96,6 +96,12 @@ order works (no route passes two neighborhood stops): ten columns in each group,
 count 18 routes where the school says eight. The recommended layout is place rows (`areas`), one
 per service area, with the published times in the row's sentence.
 
+**Replaced later on 2026-12-25 (plan `daychart`):** the user chose the Day chart (`routes.pickups`), a
+standard layout for pickup points with times and no stop order. It has one row per service area,
+earliest morning pickup first, on one time scale. The facts above did not change. South Park's
+afternoon is drawn as ASK THE SCHOOL, because P1 and P2 disagree, and the times at school stay NOT
+STATED.
+
 ## Fares, 2026–27
 
 Per student (P1). "1st Child" and "Siblings" are the page's labels.
@@ -221,6 +227,7 @@ unchanged. The full-season fee line and the missing spring price were added abov
 
 - **Go ahead**, and the routes card uses place rows (`areas`), one row per service area, with the published times in the row's sentence. Not the stop grid or route lines.
 - The same plan corrects the two cards under "Found in our own cards".
+- **Later the same day**, the user replaced the place rows with the Day chart (Option B of the design page *Pickup Areas Visual Options*) and made it the standard for a school that publishes pickup times but no stop order (plan `daychart`).
 
 
 ---

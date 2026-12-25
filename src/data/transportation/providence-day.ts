@@ -7,10 +7,10 @@
 // source-material/transportation/providence-day/
 //   Providence Day School - Transportation & Carpool - Official Site Research.md
 //
-// `areas`, not `groups`: each pickup area has one stop with a morning and an
-// afternoon time, and the school publishes no campus time and no stop order. One
-// row per area carries the times in its sentence (user, 2026-12-25). No check
-// reads a time inside `text`, so compare the rows with the record by hand.
+// `pickups`, the Day chart: each pickup area has one stop with a morning and an
+// afternoon time, and the school publishes no stop order and no time at school (user,
+// 2026-12-25, plan `daychart`). Rows run earliest pickup first. South Park's 3:40 pm is
+// not typed on its row, because the school's own pages disagree about it.
 //
 // Kept out on purpose: the transportation director's name and every phone number;
 // the full bus conduct rules, visitor parking and Extended Day hours, which no card
@@ -95,69 +95,80 @@ export const providenceDay: TransportationProgram = {
   routes: {
     headline:
       'Providence Day offers 8 bus routes in nine areas. Each area has its own morning pickup spot, and most have an afternoon drop-off time too.',
-    areas: [
-      {
-        name: 'Pickup areas and times',
-        rows: [
-          {
-            name: 'Myers Park',
-            places: [
-              'Myers Park Country Club',
-              'Myers Park Presbyterian Church Outreach Center',
-              'Freedom Park',
-            ],
-            text: 'Morning pickup is at the country club parking lot at 7:20 am. Afternoon drop-off is at the Outreach Center or Freedom Park, at 3:30 pm or 3:40 pm.',
-          },
-          {
-            name: 'Dilworth',
-            places: ['Covenant Presbyterian Church'],
-            text: 'Pickup 7:15 am, drop-off 3:35 pm. The bus stops in the parking lot at Dilworth Road and Arosa Avenue.',
-          },
-          {
-            name: 'Mint Museum',
-            places: ['Mint Museum'],
-            text: 'Morning only, on Randolph Road: pickup 7:25 am. In the afternoon, riders get off at the Myers Park Outreach Center.',
-          },
-          {
-            name: 'Ballantyne',
-            places: ['Ballantyne Country Club'],
-            text: 'Pickup 7:00 am, drop-off 3:50 pm.',
-          },
-          {
-            name: 'Carmel',
-            places: ['Church of Jesus Christ of Latter-day Saints'],
-            text: 'Pickup 7:15 am, drop-off 3:35 pm, at 5815 Carmel Road.',
-          },
-          {
-            name: 'Blakeney',
-            places: ['131 Main Restaurant'],
-            text: 'Pickup 7:00 am, drop-off 3:50 pm, in the parking lot.',
-          },
-          {
-            name: 'Stonecrest',
-            places: ['Regal Cinemas'],
-            text: 'Pickup 7:10 am, drop-off 3:40 pm.',
-          },
-          {
-            name: 'South Park',
-            places: ['South Park Christian Church'],
-            text: 'Pickup 7:20 am, on Park S Dr. The sign-up form sends afternoon riders to Carmel or Foxcroft, but the school also lists an afternoon time here, so ask which is right.',
-          },
-          {
-            name: 'Foxcroft',
-            places: ['Foxcroft Swim/Racquet Club'],
-            text: 'Pickup 7:30 am, drop-off 3:30 pm, on Sedley Road.',
-          },
-          {
-            name: 'Times at school',
-            status: 'notStated',
-            text: 'The school does not say when buses reach campus in the morning or leave in the afternoon.',
-            question:
-              'What time does each bus reach school in the morning, and what time does it leave in the afternoon?',
-          },
-        ],
+    pickups: {
+      name: 'Pickup areas and times',
+      rows: [
+        {
+          area: 'Ballantyne',
+          stop: 'Ballantyne Country Club',
+          pickup: '7:00 am',
+          dropoffs: ['3:50 pm'],
+        },
+        {
+          area: 'Blakeney',
+          stop: '131 Main Restaurant',
+          detail: 'In the parking lot.',
+          pickup: '7:00 am',
+          dropoffs: ['3:50 pm'],
+        },
+        {
+          area: 'Stonecrest',
+          stop: 'Regal Cinemas',
+          pickup: '7:10 am',
+          dropoffs: ['3:40 pm'],
+        },
+        {
+          area: 'Carmel',
+          stop: 'Church of Jesus Christ of Latter-day Saints',
+          detail: '5815 Carmel Road.',
+          pickup: '7:15 am',
+          dropoffs: ['3:35 pm'],
+        },
+        {
+          area: 'Dilworth',
+          stop: 'Covenant Presbyterian Church',
+          detail: 'Parking lot at Dilworth Road and Arosa Avenue.',
+          pickup: '7:15 am',
+          dropoffs: ['3:35 pm'],
+        },
+        {
+          area: 'Myers Park',
+          stop: 'Myers Park Country Club',
+          detail: 'Morning pickup in the country club parking lot.',
+          pickup: '7:20 am',
+          dropoffs: ['3:30 pm', '3:40 pm'],
+          note: 'Afternoon drop-off is at the Myers Park Presbyterian Church Outreach Center or Freedom Park.',
+        },
+        {
+          area: 'South Park',
+          stop: 'South Park Christian Church',
+          detail: 'On Park S Dr.',
+          pickup: '7:20 am',
+          afternoon: 'askSchool',
+          note: 'The sign-up form sends afternoon riders to Carmel or Foxcroft, but the school also lists an afternoon time here.',
+        },
+        {
+          area: 'Mint Museum',
+          stop: 'Mint Museum',
+          detail: 'On Randolph Road.',
+          pickup: '7:25 am',
+          afternoon: 'morningOnly',
+          note: 'In the afternoon, riders get off at the Myers Park Outreach Center.',
+        },
+        {
+          area: 'Foxcroft',
+          stop: 'Foxcroft Swim/Racquet Club',
+          detail: 'On Sedley Road.',
+          pickup: '7:30 am',
+          dropoffs: ['3:30 pm'],
+        },
+      ],
+      schoolTimes: {
+        status: 'notStated',
+        question:
+          'What time does each bus reach school in the morning, and what time does it leave in the afternoon?',
       },
-    ],
+    },
     note: 'The South Park and Foxcroft route is new for 2026–27, and the school is still confirming that enough families want it.',
     sources: [BUS, BUS_FORM],
     verify: [

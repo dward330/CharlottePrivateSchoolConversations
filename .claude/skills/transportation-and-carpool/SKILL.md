@@ -40,12 +40,21 @@ its figures were read on 2026-12-14. **Every figure on it is an example of the p
 never data to copy.** The area name was set by the user on 2026-12-14: "Transportation &
 Carpool", never "Getting to School".
 
-**The standard for Bus Routes & Stops has two layouts** (user, 2026-12-25, plan
-`routelines`), both on that page: a **stop grid** when the card is wide enough, and **route
-lines** when it is not. They share one data set and one "Your stop" picker. A circle is a
-neighborhood stop, a square is a campus. States Country Day does not have (more than five
-stops, a stop with no time, a long name) are on *Transportation & Carpool Section - Route
-States*. Read both pages every run.
+**Bus Routes & Stops has two standard layouts, and what the school publishes picks one:**
+
+- **It publishes routes** (stops in order): the **stop grid**, or **route lines** when the card
+  is narrow (user, 2026-12-25, plan `routelines`), both on that page. They share one data set
+  and one "Your stop" picker. A circle is a neighborhood stop, a square is a campus. States
+  Country Day does not have (more than five stops, a stop with no time, a long name) are on
+  *Transportation & Carpool Section - Route States*.
+- **It publishes pickup points with times, but not which stops share a bus or their order**: the
+  **Day chart** (user, 2026-12-25, plan `daychart`, Providence Day first). One row per pickup
+  point on one time scale, with a circle at the pickup and at the drop-off. Its design is **Option
+  B only** on [*Pickup Areas Visual Options*](https://claude.ai/artifact/D5AVGBQ3UNbK1AgznrDZcd#page-Pickup-Areas-Visual-Options)
+  (`project/Pickup Areas Visual Options.dc.html`). Ignore Options A and C and the "My pick" box.
+
+A school that publishes both uses the routes layout. A school that publishes place names and no
+times (Cannon) keeps name pills. Step 4b makes the choice. Read all three pages every run.
 
 ## What the design contains, in order
 
@@ -56,7 +65,7 @@ States*. Read both pages every run.
 
    | Key | Title | Shape |
    |---|---|---|
-   | `routes` | Bus Routes & Stops (wide) | **Stop grid or route lines.** A "Your stop" picker; a legend; groups (Morning / Afternoon) with every route, its AM or PM code, and its stops in driving order with their times; a note on how to read the times. A school that publishes places but no order shows place names as pills instead, with a NOT STATED row |
+   | `routes` | Bus Routes & Stops (wide) | **Stop grid or route lines**, for a school that publishes routes: a "Your stop" picker; a legend; groups (Morning / Afternoon) with every route, its AM or PM code, and its stops in driving order with their times; a note on how to read the times. **Day chart**, for pickup points with times and no order: a legend; an axis with morning, at-school and afternoon zones; one row per pickup point, earliest pickup first. Place names with no times show as pills, with a NOT STATED row |
    | `cost` | What the Bus Costs | One cell per fare zone with the round-trip figure and the one-way price, a cell for a second child, a billing note |
    | `late` | Shuttle & Late Bus | Time-coded entries for shuttles and the late activity bus, and who may ride it |
    | `signup` | Signing Up | Date-coded entries (opens, deadline, passes arrive) and word-coded entries (capacity, delay notices) |
@@ -68,8 +77,8 @@ States*. Read both pages every run.
 It is built from the Learning Support and School at a Glance classes (`ls-section`,
 `ls-stats`, `ls-groups` / `ls-row` / `ls-code`, `ls-grid` / `ls-cell`, `ls-entries` /
 `ls-entry`, `ls-questions`, `sg-fig`, `srcrow`), plus the area's own routes graphic
-(`rv-*`) and place pills (`tr-stops`, `tr-stop`, `tr-stops-list`, `tr-stops-more`). All of them already exist in
-`src/index.css`. **Reuse those components; never create parallel ones.**
+(`rv-*`), Day chart (`pv-*`) and place pills (`tr-stops`, `tr-stop`, `tr-stops-list`,
+`tr-stops-more`). All of them already exist in `src/index.css`. **Reuse those components; never create parallel ones.**
 
 ## The rules the design sets
 
@@ -109,6 +118,9 @@ report:
   one group when buses run one direction only; no picker when there is one route or one
   neighborhood stop; **route lines at every width** when a group has more than 10 stop columns
   or no single column order works (Step 4b).
+- **The Day chart:** any number of areas; time zones and the split between them derived from the
+  school's own times; one zone when the school publishes only morning or only afternoon times; an
+  area with more than one stop (one row per stop).
 - **If the school publishes nothing at all on getting to school, do not add the section.**
   Report that and stop (Step 5).
 
@@ -124,6 +136,12 @@ One strong proposal is better than five marginal ones.
 
 For the routes card, what neither layout shows well is a design change: a loop route, a route
 that splits, different schedules on different days, door-to-door service with no fixed stops.
+
+For the Day chart: anything it cannot show without implying something the school does not state. That
+includes a school that gives a time for only a few of its areas, an area with no time at all, a
+morning or an afternoon the school is silent about (for an afternoon: neither a time, nor "morning
+only", nor two answers), a published time at school, and two drop-off times too close to label (less
+than 10 minutes apart, or further on a long time scale: the check says so).
 
 ## Hard constraints
 
@@ -188,8 +206,9 @@ that splits, different schedules on different days, door-to-door service with no
 Every run, before any research:
 
 - `list_files` on the design project, then `read_file` on
-  `project/Transportation & Carpool Section.dc.html` and
-  `project/Transportation & Carpool Section - Route States.dc.html`, so the run builds from
+  `project/Transportation & Carpool Section.dc.html`,
+  `project/Transportation & Carpool Section - Route States.dc.html` and
+  `project/Pickup Areas Visual Options.dc.html` (**Option B only**), so the run builds from
   the current approved design. On the section page, read the Bus Routes & Stops card at three
   widths: the grid, lines across, and lines down. Read any `… - Proposal - <School>.dc.html` page beside it and note its
   status. **If the artifact tools cannot list or read the project, stop and ask the user to
@@ -234,7 +253,7 @@ design. Keep everything relevant, with its source, including things no card show
 | Theme | Look for |
 |---|---|
 | Bus service | whether there is one; who runs it; how many routes; which neighborhoods, towns or counties; which grades may ride; which campuses |
-| Routes and stops | every route, morning and afternoon; **every stop in the order the source gives it**, with its time and **the name exactly as that route writes it**; **which stops are campuses**; names that mean the same place; how to read the times; early-release and half-day schedules |
+| Routes and stops | every route, morning and afternoon; **every stop in the order the source gives it**, with its time and **the name exactly as that route writes it**; **which stops are campuses**; names that mean the same place; how to read the times; early-release and half-day schedules; **for pickup points with no order, per area:** the area's name, the stop's name, where exactly the bus stops, the morning pickup time, every afternoon time, and any exception in the school's words (morning only, a different afternoon place) |
 | Fares | round trip and one way per zone, and the school year; a second child; a seasonal or per-ride pass; when and how it is billed; refunds; whether financial aid applies |
 | Shuttles | between campuses or to a satellite lot; times; fare; seat limits |
 | Late and activity buses | times, stops, who may ride, any extra fee; buses for athletics or after-school programs |
@@ -269,12 +288,17 @@ Write `source-material/transportation/<slug>/<School> - Transportation & Carpool
 - per theme, every fact as a quote copied char-for-char, with its page URL;
 - **a route table**, one row per route: its group, its name, then each stop in order as name
   and time, with NOT STATED where the source prints no time;
+- **or a pickup table**, when the school gives times but no order: one row per stop with the area,
+  stop, location detail, morning pickup, every afternoon time, the afternoon status when there is no
+  plain time (`morningOnly`, or `askSchool` when the school's pages disagree, with both quotes) and a
+  note that explains it;
 - **a stop list**: each place once, with a short id, the school's own name, neighborhood or
   campus, and any other spelling its schedule uses ("Cornwell" for Cornwell Center), with the
   page that shows they are the same place. If no page shows it, keep them as two stops and ask
   the school;
 - **where the order comes from**. If the source gives no order and no times that show one, say
-  so: the card then shows place names, never a line or a grid;
+  so: the card is then the Day chart when there are times, or place names when there are none, and
+  never a route line or a grid;
 - **the grid's column order**, from Step 4b;
 - **"Stated two ways"**: every fact the school prints differently on two of its pages, with
   both quotes and URLs. Each one a parent would care about becomes an Ask the School
@@ -317,22 +341,35 @@ the live page wins and the record says what changed.
 
 For the routes card, check these against the source: the stops are in the order it gives,
 every time matches exactly, the campus markers are on the right stops, and the picker lists
-every neighborhood stop exactly once.
+every neighborhood stop exactly once. For the Day chart: every time matches the source exactly, and
+every row with a code has a note that explains it.
 
-## Step 4b — work out the grid's column order
+## Step 4b — choose the layout, then work out the grid's column order
 
-For each group, find one left-to-right order of its stops that every route follows, then check
-every route against it. When several orders work, run morning from the farthest neighborhood to
-the campuses and afternoon in reverse. A stop no route in the group serves gets no column.
-Write the order in the record.
+| The school publishes | Layout | Data |
+|---|---|---|
+| Ordered stops, with or without every time | Stop grid and route lines | `routes.groups`, `routes.stops` |
+| Pickup points with times, no order | Day chart | `routes.pickups` |
+| Both | Stop grid and route lines | `routes.groups`; the pickup points go in "Held, no card yet" |
+| Place names, no order, no times | Name pills | `routes.areas` |
+
+Write the layout and the reason in the record. **Never infer an order from the times:** two areas a
+few minutes apart may be on different buses.
+
+**For the Day chart,** list the rows earliest morning pickup first, ties in alphabetical order (a
+school with only afternoon times: earliest drop-off first). The times at school are always NOT
+STATED, with one question for Ask the School. Never record, draw or estimate an arrival, a departure
+or a ride length. When the school's pages give two answers for an afternoon, type neither: use
+`askSchool`, and quote both in Ask the School.
+
+**For the stop grid:** for each group, find one left-to-right order of its stops that every route
+follows, then check every route against it. When several orders work, run morning from the farthest
+neighborhood to the campuses and afternoon in reverse. A stop no route in the group serves gets no
+column. Write the order in the record.
 
 The school uses **route lines at every width** when, in any group, no single order works or
 there are more than 10 columns. Record that with the reason: name the two routes that disagree,
 or give the column count. Never reorder a route's stops to make the grid fit.
-
-**One timed stop per pickup area and no campus time is neither a grid nor route lines** (user,
-2026-12-25). Use `areas`: one row per area, its published times in the row's `text`, and a NOT
-STATED row for the campus times. Record that as the layout, with the reason.
 
 ## Step 5 — score the coverage: the go / no-go
 
@@ -341,7 +378,7 @@ Map the verified facts onto the cards. Print this table, **always with counts**:
 | Card | What this school can fill (verified only) | Status |
 |---|---|---|
 | Tile row | tiles: n of 4, and which facts | — |
-| Bus Routes & Stops | routes: n; stops in order: n; with a time: n; NOT STATED: m; places only: n; layout: grid and lines / lines only (reason) / places | at standard / thin / omitted |
+| Bus Routes & Stops | routes: n; stops in order: n; with a time: n; NOT STATED: m; pickup points with a time: n of n; places only: n; layout: grid and lines / lines only (reason) / Day chart / places | at standard / thin / omitted |
 | What the Bus Costs | fares: n; not stated: m | … |
 | Shuttle & Late Bus | entries: n | … |
 | Signing Up | dated entries: n; other entries: n | … |
@@ -375,8 +412,8 @@ table, and what was adapted without asking), plus four this area adds:
 - **Found, with no place in the design:** each item in "Held, no card yet", with its source.
 - **Marked NOT STATED:** each gap, what was looked for, and its Ask the School question.
 - **Design change proposals:** each one from Step 7, with its page link, or "none".
-- **The routes card's layout:** grid and lines, or route lines only, with the reason from
-  Step 4b.
+- **The routes card's layout:** grid and lines, route lines only, Day chart or place names, and
+  why, from Step 4b.
 
 Then ask, in one round: whether to proceed; and anything only the user can decide (a fact
 stated two ways where it is unclear which page is the specific one). Do not ask about
@@ -415,7 +452,8 @@ Invoke the `plan` skill with a brief carrying everything a fresh window needs:
 
 - the slug, the mode, the research record and its re-verification date;
 - the route table, stop list and column order, ready to type into `routes.groups`,
-  `routes.stops` and each group's `columns`;
+  `routes.stops` and each group's `columns`; or the pickup table, in chart order, ready to type
+  into `routes.pickups`;
 - the coverage table and the GO verdict with its counts;
 - the drafted wording: the two-sentence lead, the four tiles, and every card's teaser and
   body, each figure with its page; the questions for Ask the School in order;
@@ -449,6 +487,9 @@ Step 6.
 - the grid and the lines show identical stops and times, compared by script from the rendered
   page;
 - a stop picked in the browser stays picked when the window is narrowed;
+- on the Day chart: every time matches the source exactly; rows run in pickup order; the morning and
+  afternoon zones use the same scale per minute; no arrival time, departure time or ride length
+  appears; every row with a code has a note that explains it;
 - restated figures match the other areas that print them;
 - `npx tsc -b`, `npm run build`, the plain-language check, a name check;
 - real Chrome at 1280 light, 1280 dark and 390 with every card open;
@@ -483,7 +524,8 @@ add no component or CSS unless an approved proposal drew a new shape.
 
 ### What the second build settled (plan `transportcannon`, 2026-12-24)
 
-- **Places with no published order have a layout.** A school that names its bus areas or
+- **Places with no published order have a layout, only when the school publishes no times** (with
+  times, it is the Day chart). A school that names its bus areas or
   neighborhoods but publishes no stop order (Cannon keeps its stops and times behind a login) uses
   `areas` on the routes card: rows of place names as pills, with no line and no AM or PM chip, then a
   NOT STATED row for the times.
@@ -497,7 +539,7 @@ add no component or CSS unless an approved proposal drew a new shape.
 - **A fare's `zone` is optional**, for a school with one price.
 - **An out-of-date page that is still live** (Cannon's car-line page, written for 2025–26) is put to
   the user. If its rules are printed, the card's note says which year they come from.
-- **Places with no published order are outlined pills.** Timed routes were pills with arrows until
+- **Places with no published order and no times are outlined pills.** Timed routes were pills with arrows until
   2026-12-25, when the stop grid and route lines replaced them (plan `routelines`).
 
 ### What the stop grid and route lines settled (plan `routelines`, 2026-12-25)
@@ -520,18 +562,28 @@ add no component or CSS unless an approved proposal drew a new shape.
 
 ### What the third build settled (plan `transportpd`, 2026-12-25)
 
-- **One timed stop per area uses `areas`** (user, 2026-12-25). Providence Day prints one stop for
-  each pickup area, with a morning and an afternoon time, no campus time and no stop order. As
-  routes, each would be one stop and an untimed campus, and the check would count more routes than
-  the school does. So each area is a row, with its times in the row's `text`.
-- **No check reads a time inside `text`.** Compare those rows with the record line by line, and
-  give the plan a scripted comparison of every time and fare.
 - **A public Google Form linked from the school's own page is a source**, and it can be newer than
   the page: Providence Day's forms held the activity bus fee, the full routes and the grades that
   may ride. View a form only. Never type in it or submit it.
 - **A form changes by season.** A line about full routes names the month it was read.
 - **Check the school's Financial Aid card for a bus line marked "no rate".** The form may now print
   the price, which also moves that card's priced and unpriced counts.
+
+### What the Day chart settled (plan `daychart`, 2026-12-25)
+
+- **Providence Day uses the Day chart, never `areas`.** Its first card, one oval and one sentence
+  per area, was replaced the same day. Do not bring it back.
+- **Each time is its own field** (`pickup`, `dropoffs`), so `check:transportation` reads all of them:
+  format, order, the exception rules and the scale. It cannot see the source, so the plan still
+  carries a scripted comparison of every time and fare with the record.
+- **`schoolTimes` holds the question** the old "Times at school" row held.
+- **The scale is derived** (`src/data/transportationPickups.ts`): never type a position or a tick.
+- **The rows stack by the card's width**, at 640px or less, in CSS only.
+- **The card still prints the route count** ("8 bus routes"), because a Day chart has no route rows.
+- **Where the design page and the built card differ, the built card is right.** The page centers
+  times wrongly in Farsi and Arabic and overflows on small phones. The plan lists each difference.
+- **`/__dev/bus-routes/`** draws the chart on invented schools too (`?fixture=pickups`, `pickups-am`,
+  `pickups-pm`, `pickups-long`, `pickups-two-stops`).
 
 ### The first-build list (done, kept as history)
 

@@ -1167,14 +1167,18 @@
     "code": {
       "am": "AM",
       "pm": "PM",
-      "notStated": "NOT STATED"
+      "notStated": "NOT STATED",
+      "morningOnly": "MORNING ONLY",
+      "askSchool": "ASK THE SCHOOL"
     },
     "legend": {
       "am": "morning route, to campus",
       "pm": "afternoon route, from campus",
       "neighborhood": "neighborhood stop",
       "campus": "campus",
-      "notStated": "not found on the school's site — not the same as not true"
+      "notStated": "not found on the school's site — not the same as not true",
+      "stopTime": "a stop time",
+      "atSchool": "at school: arrival and departure times"
     },
     "yourStop": "Your stop",
     "routes_one": "{{count}} route",
@@ -1186,6 +1190,23 @@
       "route": "Route",
       "noStop": "no stop here",
       "notOnRoute": "not on this route"
+    },
+    "pickups": {
+      "morning": "Morning pickup",
+      "atSchool": "At school",
+      "afternoon": "Afternoon drop-off",
+      "tally_one": "{{count}} area",
+      "tally_other": "{{count}} areas, earliest pickup first",
+      "tallyAfternoon_one": "{{count}} area",
+      "tallyAfternoon_other": "{{count}} areas, earliest drop-off first",
+      "or": "{{a}} or {{b}}",
+      "sr": {
+        "both": "Pickup {{pickup}}, drop-off {{dropoff}}.",
+        "morningOnly": "Pickup {{pickup}}. No afternoon drop-off here.",
+        "askSchool": "Pickup {{pickup}}. Afternoon drop-off unclear, ask the school.",
+        "pickup": "Pickup {{pickup}}.",
+        "dropoff": "Drop-off {{dropoff}}."
+      }
     },
     "asOf": "Research current as of {{date}}."
   },

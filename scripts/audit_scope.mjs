@@ -121,6 +121,7 @@ const LOADERS = {
   'src/data/schoolGlance.ts': 'school-at-a-glance',
   'src/data/transportation.ts': 'transportation',
   'src/data/transportationAsk.ts': 'transportation',
+  'src/data/transportationPickups.ts': 'transportation',
 }
 
 /** Single-module accessors: path -> [export, page topic]. */

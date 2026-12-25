@@ -492,3 +492,25 @@ with times, it is the Day chart".
 ## Open questions
 
 None. The user approved stacking by the card's width (difference 2) on 2026-12-25.
+
+## Implementation notes
+
+### Phase 1 (2026-12-25, `feat/daychart`)
+
+Differences from the steps above, all additions:
+
+- **`transportation.pickups.tallyAfternoon_*`** ("earliest drop-off first") is a new key, for a school
+  that publishes afternoon times only. No shipped school uses it.
+- **`check:transportation` rule 10** also fails on a row with no pickup when others have one, an
+  `afternoon` code in a chart with no afternoon zone, an ASK THE SCHOOL note that prints a time, a zone
+  narrower than 20% of the track, drop-offs too close to label, and a `schoolTimes` question with no Ask
+  card. It prints each school's layout.
+- **Long windows:** the 5-minute pad grows until a time sits at least 5% of the track from a zone's edge,
+  marks fall back to every 60 minutes, and a mark too near a zone's edge draws its line with no label.
+- **The three shared pieces** (`NotStatedChip`, `NotStatedLegendItem`, `StopMarker`) moved to
+  `GlancePrimitives.tsx`, because the chart and the routes card both need them and would import each other.
+- **`<bdi>` around a time sits inside the positioned `<span>`.** A `<bdi>` of digits resolves
+  left-to-right, so an `inset-inline-start` on it points the wrong way in Farsi and Arabic.
+- **The nine overlays lost the 18 entries of the removed place rows,** and 13 shared entries had their
+  field paths recomputed from the live data (`check:live` fails on a dead entry). No translation text
+  changed. 11 new strings wait for Phase 2.

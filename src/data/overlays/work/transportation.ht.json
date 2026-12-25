@@ -85,6 +85,7 @@
       "of": "8f2c25ab",
       "at": [
         "providence-day:stats[3].value",
+        "providence-day:routes.pickups.rows[8].pickup",
         "providence-day:carpool.cells[0].value",
         "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
         "cannon:carpool.cells[0].value"
@@ -119,177 +120,31 @@
       "text": "Pickup areas and times",
       "of": "66c7a834",
       "at": [
-        "providence-day:routes.areas[0].name"
+        "providence-day:routes.pickups.name"
       ],
       "t": "Zòn ak lè"
-    },
-    {
-      "text": "Myers Park",
-      "of": "7e99ea97",
-      "at": [
-        "providence-day:routes.areas[0].rows[0].name"
-      ],
-      "t": "Myers Park"
-    },
-    {
-      "text": "Morning pickup is at the country club parking lot at 7:20 am. Afternoon drop-off is at the Outreach Center or Freedom Park, at 3:30 pm or 3:40 pm.",
-      "of": "dc77c84f",
-      "at": [
-        "providence-day:routes.areas[0].rows[0].text"
-      ],
-      "t": "Nan maten, bis la pran elèv nan pakin country club la a 7:20 a.m. Nan aprèmidi, li depoze yo nan Outreach Center oswa Freedom Park, a 3:30 p.m. oswa 3:40 p.m."
-    },
-    {
-      "text": "Dilworth",
-      "of": "dc42167e",
-      "at": [
-        "providence-day:routes.areas[0].rows[1].name"
-      ],
-      "t": "Dilworth"
-    },
-    {
-      "text": "Pickup 7:15 am, drop-off 3:35 pm. The bus stops in the parking lot at Dilworth Road and Arosa Avenue.",
-      "of": "4df90b25",
-      "at": [
-        "providence-day:routes.areas[0].rows[1].text"
-      ],
-      "t": "Bis la pran elèv a 7:15 a.m., li depoze yo a 3:35 p.m. Li kanpe nan pakin ki nan Dilworth Road ak Arosa Avenue."
-    },
-    {
-      "text": "Mint Museum",
-      "of": "77400957",
-      "at": [
-        "providence-day:routes.areas[0].rows[2].name"
-      ],
-      "t": "Mint Museum"
-    },
-    {
-      "text": "Morning only, on Randolph Road: pickup 7:25 am. In the afternoon, riders get off at the Myers Park Outreach Center.",
-      "of": "68c4f058",
-      "at": [
-        "providence-day:routes.areas[0].rows[2].text"
-      ],
-      "t": "Nan maten sèlman, sou Randolph Road: bis la pran elèv a 7:25 a.m. Nan aprèmidi, elèv yo desann nan Outreach Center Myers Park la."
-    },
-    {
-      "text": "Ballantyne",
-      "of": "b95cd961",
-      "at": [
-        "providence-day:routes.areas[0].rows[3].name"
-      ],
-      "t": "Ballantyne"
-    },
-    {
-      "text": "Pickup 7:00 am, drop-off 3:50 pm.",
-      "of": "4097f118",
-      "at": [
-        "providence-day:routes.areas[0].rows[3].text"
-      ],
-      "t": "Bis la pran elèv a 7:00 a.m., li depoze yo a 3:50 p.m."
     },
     {
       "text": "Carmel",
       "of": "0614568d",
       "at": [
-        "providence-day:routes.areas[0].rows[4].name",
         "providence-day:cost.cells[1].title"
       ],
       "t": "Carmel"
     },
     {
-      "text": "Pickup 7:15 am, drop-off 3:35 pm, at 5815 Carmel Road.",
-      "of": "802bb2e3",
-      "at": [
-        "providence-day:routes.areas[0].rows[4].text"
-      ],
-      "t": "Bis la pran elèv a 7:15 a.m., li depoze yo a 3:35 p.m., nan 5815 Carmel Road."
-    },
-    {
-      "text": "Blakeney",
-      "of": "be4e4c02",
-      "at": [
-        "providence-day:routes.areas[0].rows[5].name"
-      ],
-      "t": "Blakeney"
-    },
-    {
-      "text": "Pickup 7:00 am, drop-off 3:50 pm, in the parking lot.",
-      "of": "76afc829",
-      "at": [
-        "providence-day:routes.areas[0].rows[5].text"
-      ],
-      "t": "Bis la pran elèv a 7:00 a.m., li depoze yo a 3:50 p.m., nan pakin nan."
-    },
-    {
       "text": "Stonecrest",
       "of": "9f7d16dd",
       "at": [
-        "providence-day:routes.areas[0].rows[6].name",
         "providence-day:late.entries[2].title"
       ],
       "t": "Stonecrest"
     },
     {
-      "text": "Pickup 7:10 am, drop-off 3:40 pm.",
-      "of": "c961b028",
-      "at": [
-        "providence-day:routes.areas[0].rows[6].text"
-      ],
-      "t": "Bis la pran elèv a 7:10 a.m., li depoze yo a 3:40 p.m."
-    },
-    {
-      "text": "South Park",
-      "of": "72ecb986",
-      "at": [
-        "providence-day:routes.areas[0].rows[7].name"
-      ],
-      "t": "South Park"
-    },
-    {
-      "text": "Pickup 7:20 am, on Park S Dr. The sign-up form sends afternoon riders to Carmel or Foxcroft, but the school also lists an afternoon time here, so ask which is right.",
-      "of": "95dac191",
-      "at": [
-        "providence-day:routes.areas[0].rows[7].text"
-      ],
-      "t": "Bis la pran elèv a 7:20 a.m., sou Park S Dr. Fòm enskripsyon an voye pasaje aprèmidi yo Carmel oswa Foxcroft, men lekòl la bay yon lè aprèmidi isit la tou, kidonk mande kilès ki kòrèk."
-    },
-    {
-      "text": "Foxcroft",
-      "of": "91d03702",
-      "at": [
-        "providence-day:routes.areas[0].rows[8].name"
-      ],
-      "t": "Foxcroft"
-    },
-    {
-      "text": "Pickup 7:30 am, drop-off 3:30 pm, on Sedley Road.",
-      "of": "d5a30d92",
-      "at": [
-        "providence-day:routes.areas[0].rows[8].text"
-      ],
-      "t": "Bis la pran elèv a 7:30 a.m., li depoze yo a 3:30 p.m., sou Sedley Road."
-    },
-    {
-      "text": "Times at school",
-      "of": "46b497ea",
-      "at": [
-        "providence-day:routes.areas[0].rows[9].name"
-      ],
-      "t": "Lè nan lekòl la"
-    },
-    {
-      "text": "The school does not say when buses reach campus in the morning or leave in the afternoon.",
-      "of": "67dd168d",
-      "at": [
-        "providence-day:routes.areas[0].rows[9].text"
-      ],
-      "t": "Lekòl la pa di ki lè bis yo rive nan kanpis la nan maten ni ki lè yo kite l nan aprèmidi."
-    },
-    {
       "text": "What time does each bus reach school in the morning, and what time does it leave in the afternoon?",
       "of": "48494e0b",
       "at": [
-        "providence-day:routes.areas[0].rows[9].question"
+        "providence-day:routes.pickups.schoolTimes.question"
       ],
       "t": "A ki lè chak bis rive lekòl nan maten, epi a ki lè li kite nan aprèmidi?"
     },
@@ -1069,6 +924,8 @@
       "text": "7:20 am",
       "of": "d0b16d9c",
       "at": [
+        "providence-day:routes.pickups.rows[5].pickup",
+        "providence-day:routes.pickups.rows[6].pickup",
         "charlotte-country-day:routes.groups[0].rows[0].stops[0].time",
         "charlotte-country-day:routes.groups[0].rows[1].stops[1].time",
         "charlotte-country-day:routes.groups[0].rows[4].stops[2].time",
@@ -1113,6 +970,7 @@
       "text": "7:10 am",
       "of": "e0c93fdd",
       "at": [
+        "providence-day:routes.pickups.rows[2].pickup",
         "charlotte-country-day:routes.groups[0].rows[2].stops[0].time"
       ],
       "t": "7:10 a.m."
@@ -1121,6 +979,7 @@
       "text": "7:25 am",
       "of": "1f19b445",
       "at": [
+        "providence-day:routes.pickups.rows[7].pickup",
         "charlotte-country-day:routes.groups[0].rows[2].stops[1].time",
         "charlotte-country-day:routes.groups[0].rows[3].stops[0].time"
       ],
@@ -1164,6 +1023,8 @@
       "text": "7:00 am",
       "of": "0c2d6c4e",
       "at": [
+        "providence-day:routes.pickups.rows[0].pickup",
+        "providence-day:routes.pickups.rows[1].pickup",
         "charlotte-country-day:routes.groups[0].rows[4].stops[1].time"
       ],
       "t": "7:00 a.m."
@@ -1180,6 +1041,8 @@
       "text": "7:15 am",
       "of": "94db6234",
       "at": [
+        "providence-day:routes.pickups.rows[3].pickup",
+        "providence-day:routes.pickups.rows[4].pickup",
         "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
       ],
       "t": "7:15 a.m."
@@ -1230,6 +1093,8 @@
       "text": "3:40 pm",
       "of": "9030d603",
       "at": [
+        "providence-day:routes.pickups.rows[2].dropoffs[0]",
+        "providence-day:routes.pickups.rows[5].dropoffs[1]",
         "charlotte-country-day:routes.groups[1].rows[0].stops[3].time"
       ],
       "t": "3:40 p.m."
@@ -1258,6 +1123,8 @@
       "text": "3:30 pm",
       "of": "9384f832",
       "at": [
+        "providence-day:routes.pickups.rows[5].dropoffs[0]",
+        "providence-day:routes.pickups.rows[8].dropoffs[0]",
         "charlotte-country-day:routes.groups[1].rows[1].stops[1].time",
         "charlotte-country-day:routes.groups[1].rows[2].stops[1].time",
         "charlotte-country-day:routes.groups[1].rows[3].stops[1].time",
@@ -1305,6 +1172,8 @@
       "text": "3:50 pm",
       "of": "4eb19e40",
       "at": [
+        "providence-day:routes.pickups.rows[0].dropoffs[0]",
+        "providence-day:routes.pickups.rows[1].dropoffs[0]",
         "charlotte-country-day:routes.groups[1].rows[3].stops[2].time",
         "charlotte-country-day:routes.groups[1].rows[4].stops[2].time"
       ],

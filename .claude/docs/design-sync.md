@@ -396,12 +396,13 @@ school has yet, and `/__dev/bus-routes/` on the dev server is its built counterp
 | Card (link name) | Kind | Held by | Captured from | Deep link |
 |---|---|--:|---|---|
 | `bus-routes-and-stops` | stop grid or route lines by the card's width, with a "Your stop" picker | 1 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/bus-routes-and-stops |
+| `bus-routes-and-stops` | the Day chart: pickup points with times and no published order (plan `daychart`) | 1 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#transportation-and-carpool/bus-routes-and-stops |
 | `what-the-bus-costs` | grid, a NOT STATED cell | 3 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/what-the-bus-costs |
 | `shuttle-and-late-bus` | entries, time and word chips | 3 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/shuttle-and-late-bus |
 | `signing-up` | entries, date and word chips | 3 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/signing-up |
 | `carpool-parking-and-driving` | grid, cells with and without a figure | 3 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/carpool-parking-and-driving |
 | `ask-the-school` | questions, gap questions first | 3 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/ask-the-school |
-| `bus-routes-and-stops` | place groups, no published order, a NOT STATED row (Providence Day: one row per area, times in the row) | 2 | Cannon | https://charlotteschoolinsights.com/school/cannon/#transportation-and-carpool/bus-routes-and-stops |
+| `bus-routes-and-stops` | place groups, no published order, a NOT STATED row | 1 | Cannon | https://charlotteschoolinsights.com/school/cannon/#transportation-and-carpool/bus-routes-and-stops |
 
 ### Summer Programs
 

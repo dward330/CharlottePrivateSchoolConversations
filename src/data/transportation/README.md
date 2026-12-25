@@ -5,8 +5,8 @@ registry are in [`../transportation.ts`](../transportation.ts)). Charlotte Count
 is the first (2026-12-23, plan `transportccd`), built to the design project page
 *Transportation & Carpool Section*, which the user approved the same day. Cannon School is the
 second (2026-12-24, plan `transportcannon`) and the first with place names but no stop times.
-Providence Day School is the third (2026-12-25, plan `transportpd`), with one timed stop per
-pickup area.
+Providence Day School is the third (2026-12-25, plan `transportpd`) and the first with the Day chart
+(plan `daychart`), for pickup points with times and no stop order.
 
 The area answers one parent question: how does a child get to this school and home again?
 It sits **directly after After School**. It is **off Compare** (`COMPARE_DEFERRED_TOPICS`)
@@ -37,12 +37,23 @@ left there would ship in `src/content/`. Folders starting with `_` are skipped.
 
 | Key | Title | Shape |
 |---|---|---|
-| `routes` | Bus Routes & Stops (full row) | `stops` and `groups` of routes, drawn as a stop grid or route lines, or `areas`, rows of places with no published order |
+| `routes` | Bus Routes & Stops (full row) | `stops` and `groups` of routes, drawn as a stop grid or route lines; or `pickups`, the Day chart; or `areas`, rows of place names |
 | `cost` | What the Bus Costs | grid |
 | `late` | Shuttle & Late Bus | entries |
 | `signup` | Signing Up | entries |
 | `carpool` | Carpool, Parking & Driving | grid |
 | `ask` | Ask the School (full row) | questions |
+
+**What the school publishes picks the routes card's shape:**
+
+| The school publishes | Drawn as | Field | School |
+|---|---|---|---|
+| Stops in order, with or without every time | stop grid or route lines | `groups`, `stops` | Country Day |
+| Pickup points with times, no order | Day chart | `pickups` | Providence Day |
+| Place names, no order, no times | name pills | `areas` | Cannon |
+
+A school that publishes both routes and pickup points uses `groups`. `pickups` never sits beside
+`groups` or `areas`.
 
 The section opens on a two-part lead and up to four stat tiles. A card with nothing to show
 is left off the data file, never shipped empty, and so is a grid card whose cells would all
@@ -67,7 +78,7 @@ proposal page in the design project, and it waits for the user. The icons are `p
   school year.**
 - **A gap is a question.** Something the pages do not state is `status: 'notStated'`, and the
   type requires its `question`. `askQuestions()` in
-  [`../transportationAsk.ts`](../transportationAsk.ts) puts those first (routes, places, cost, carpool),
+  [`../transportationAsk.ts`](../transportationAsk.ts) puts those first (routes, places, times at school, cost, carpool),
   before `ask.questions`. Never type a gap's question into `ask.questions` as well.
 - **A contradiction between the school's own pages is a question**, quoting both. When neither
   page is clearly the specific one, print no figure on the card.
@@ -84,18 +95,27 @@ proposal page in the design project, and it waits for the user. The icons are `p
   a `null` or more than 10 columns means route lines at every width.
 - **A stop with no published time** is `status: 'notStated'` in place of `time`, and its route
   carries the `question`. Never estimate a time.
-- **Places with no published order go in `routes.areas`,** for a school that says where its buses
+- **Pickup points with times and no order go in `routes.pickups`,** the Day chart: one row per stop,
+  earliest morning pickup first, ties in alphabetical order. `area` and `stop` are proper nouns,
+  never translated. `detail` says where exactly the bus stops. `pickup` and `dropoffs` are written
+  `7:20 am`, like a route's `time`.
+- **A row with no plain afternoon time carries `afternoon` and a `note`** that explains it:
+  `morningOnly`, or `askSchool` when the school's own pages disagree. Type neither of the two times:
+  `ask.questions` quotes both.
+- **A Day chart never shows a time at school or a ride length.** `schoolTimes` is always
+  `notStated`, with one question. Never infer an order from the times: two areas a few minutes apart
+  may be on different buses.
+- **The Day chart's scale is derived** ([`../transportationPickups.ts`](../transportationPickups.ts)),
+  never typed: zones a little wider than the school's own times, a minute the same width in both, and
+  a fixed band for the time at school. A school with only morning, or only afternoon, times gets one
+  zone.
+- **Place names with no published order and no times go in `routes.areas`,** for a school that says where its buses
   go but not which stop follows which (Cannon keeps its stops and times behind a login). A school
   that gives the order but leaves out some or all times uses `groups`, with `status: 'notStated'`
   on each untimed stop. A row lists `places`, proper nouns that are never
   translated, in the page's own order. They draw as pills with no line and no AM or PM chip,
   because their order on the route is not public. Add a gap row for
   the missing times. Never invent a time or an order.
-- **One timed stop per area, and no campus time, also uses `areas`** (user, 2026-12-25, Providence
-  Day first): one row per pickup area, with its published times in the row's `text`, and a gap row
-  for the campus times. As routes, each would be a line of one stop and an untimed campus, and the
-  check would count areas where the school counts routes. **No check reads a time inside `text`**,
-  so compare each row with the research record by hand.
 - **With no route rows, the routes card prints the route count** ("14 bus routes"). The tile and
   `compare.busService.routes` restate it, and the check holds both to the card.
 - **`compare.roundTripFare` takes a `zone` only when the school prices by zone.**
@@ -116,7 +136,8 @@ proposal page in the design project, and it waits for the user. The icons are `p
 
 ## Checks
 
-The `rv-*` classes in `src/index.css` draw the stop grid and the route lines, and the `tr-*`
+The `rv-*` classes in `src/index.css` draw the stop grid and the route lines, the `pv-*` classes the
+Day chart (`src/components/PickupDayChart.tsx`), and the `tr-*`
 classes (`tr-stops`, `tr-stop`, `tr-stops-list`, `tr-stops-more`) draw the place pills. They are
 the area's only classes of its own. `/__dev/bus-routes/` on the dev server draws the routes card on
 invented schools with hard cases (`src/dev/BusRoutesHarness.tsx`; it never ships).
@@ -124,5 +145,7 @@ invented schools with hard cases (`src/dev/BusRoutesHarness.tsx`; it never ships
 `npm run check:transportation` (in the build) holds the tiles and `compare` to the cards,
 checks that each route's times rise in order and match their group, that every fare names a
 school year, that every gap has one question, that every stop is in the stop list under a listed
-spelling, and that every route follows its group's `columns`. `npm run schema` lists every data point
+spelling, and that every route follows its group's `columns`. On a Day chart it reads every time:
+its format, its half of the day, the row order, the exception rules and the scale. It cannot see the
+school's page, so compare each time with the research record too. `npm run schema` lists every data point
 each school carries in `.claude/docs/DATA-SCHEMA.md`.
