@@ -1,11 +1,11 @@
 ---
 name: transportpd
 title: Add Providence Day School to Transportation & Carpool, with one row per pickup area, and correct its activity-bus price and drop-off wording in two other areas
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-25
 branch: feat/transportpd
-prs: []
+prs: [652]
 ---
 
 # Transportation & Carpool — Providence Day School
