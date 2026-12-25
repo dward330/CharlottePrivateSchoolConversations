@@ -1,11 +1,11 @@
 ---
 name: routelines
 title: Bus Routes & Stops becomes a stop grid on a wide card and route lines on a narrow one, and the standard in /transportation-and-carpool
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-25
 branch: feat/routelines
-prs: []
+prs: [651]
 ---
 
 # Bus Routes & Stops as a stop grid and route lines
