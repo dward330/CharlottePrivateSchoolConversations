@@ -1373,14 +1373,29 @@
     "legend": {
       "am": "خط الصباح، إلى الحرم",
       "pm": "خط بعد الظهر، من الحرم",
+      "neighborhood": "محطة في الحي",
+      "campus": "حرم مدرسي",
       "notStated": "لم يُعثر عليه في موقع المدرسة، وهذا لا يعني أنه غير صحيح"
     },
+    "yourStop": "محطتك",
     "routes_zero": "{{count}} خط",
     "routes_one": "خط واحد",
     "routes_two": "خطان",
     "routes_few": "{{count}} خطوط",
     "routes_many": "{{count}} خطًا",
     "routes_other": "{{count}} خط",
+    "stopTally_zero": "لا يتوقف أي خط من أصل ⁨{{total}}⁩ في ⁨{{stop}}⁩",
+    "stopTally_one": "خط واحد من أصل ⁨{{total}}⁩ يتوقف في ⁨{{stop}}⁩",
+    "stopTally_two": "خطان من أصل ⁨{{total}}⁩ يتوقفان في ⁨{{stop}}⁩",
+    "stopTally_few": "⁨{{count}}⁩ خطوط من أصل ⁨{{total}}⁩ تتوقف في ⁨{{stop}}⁩",
+    "stopTally_many": "⁨{{count}}⁩ خطًا من أصل ⁨{{total}}⁩ يتوقف في ⁨{{stop}}⁩",
+    "stopTally_other": "⁨{{count}}⁩ خط من أصل ⁨{{total}}⁩ يتوقف في ⁨{{stop}}⁩",
+    "gridHint": "ابحث عن عمود محطتك واقرأه من أعلى إلى أسفل لترى كل حافلة تتوقف فيها. أما الوصلة التي تعبر خانة فارغة فتربط محطات ذلك الخط فقط، ولا تتوقف الحافلة هناك.",
+    "grid": {
+      "route": "الخط",
+      "noStop": "لا تتوقف هنا",
+      "notOnRoute": "ليست على هذا الخط"
+    },
     "asOf": "البحث محدَّث حتى {{date}}."
   },
   "travel": {

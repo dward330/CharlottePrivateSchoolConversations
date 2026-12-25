@@ -591,10 +591,14 @@ Differences from the plan, all in Phase 1:
 - **`areas` is for places with no published order.** The first docs said "no times", which clashed with
   the new NOT STATED stop.
 
-**Still to do, in this order, once the user approves the English page:** the re-capture (step 11: save
-the live design page first, since it is still the approved proposal, then capture, publish, verify and
-report every difference), then Phase 2. After Phase 2, re-run `audit:rtlpunct`: its one finding each in
-`fa` and `ar` is the grid hint, which is still English there.
+**The re-capture (step 11), 2026-12-25:** compared with the proposal at 1280, 800 and 390px light and
+1280px dark, every visible text is in the same place with the same size and color. Two differences: the
+picker is static on the design page, and five lines on other cards carry the wording `main` already had.
+
+**Phase 2, 2026-12-25:** the nine catalogs, `NOTES.md`, and one style rule. The bn, te, fa, hi and ar
+fonts draw Latin letters wider, which split a picked "Westminster" or "Presbyterian" mid-word on a
+narrow card, so stop names now use Barlow in every language. Checked in all ten languages at six widths
+with every stop picked.
 
 ### Adversarial review 2026-12-25
 

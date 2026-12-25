@@ -1172,11 +1172,23 @@
     "legend": {
       "am": "ruta de la mañana, hacia el campus",
       "pm": "ruta de la tarde, desde el campus",
+      "neighborhood": "parada de vecindario",
+      "campus": "campus",
       "notStated": "no aparece en el sitio de la escuela, lo que no significa que no sea cierto"
     },
+    "yourStop": "Tu parada",
     "routes_one": "{{count}} ruta",
     "routes_many": "{{count}} rutas",
     "routes_other": "{{count}} rutas",
+    "stopTally_one": "{{count}} de {{total}} rutas para en {{stop}}",
+    "stopTally_many": "{{count}} de {{total}} rutas paran en {{stop}}",
+    "stopTally_other": "{{count}} de {{total}} rutas paran en {{stop}}",
+    "gridHint": "Busca la columna de tu parada y recórrela hacia abajo para ver todos los autobuses que pasan por ella. Una línea que cruza una celda vacía solo une las paradas de esa ruta. El autobús no para allí.",
+    "grid": {
+      "route": "Ruta",
+      "noStop": "no para aquí",
+      "notOnRoute": "no está en esta ruta"
+    },
     "asOf": "Investigación actualizada al {{date}}."
   },
   "travel": {

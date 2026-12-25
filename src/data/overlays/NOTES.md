@@ -4697,3 +4697,19 @@ sport label itself read the same for both. They now say **كرة القدم ال
 - Flag football keeps each locale's own term (*flag football*, *فوتبال پرچمی*, *ফ্ল্যাগ ফুটবল*), and Gaelic football is a third sport.
 - English titles a card keeps in English stay as they are: Associate Head Football Coach, Director of Football Ops, Mr. Football.
 - **Soft spot for a native reviewer:** fr *soccer* is the North American word. It was already the site label and the majority form.
+
+## Bus Routes & Stops: stop grid and route lines (`routelines`) — Phase 2, 2026-12-25
+
+Chrome only, nine new keys under `transportation.*` in each catalog (more with plural forms). No overlay moved.
+Words for route, stop, campus and neighborhood are the ones each locale's Transportation overlay already uses.
+
+- **A drawn line is not a route.** fr *ligne*, it *linea* and ar *خط* already mean the bus route, so the hint calls the
+  drawn line fr *un trait*, it *un tratto*, ar *الوصلة*.
+- **`stopTally_*` counts routes.** ar has six forms: none is "no route stops", one and two are words (*خط واحد*, *خطان*), as in
+  `routes_*`. `_many` in es, fr and it is for millions and never shows. fr uses the singular at 0.
+- **fa and ar wrap `{{count}}`, `{{total}}` and `{{stop}}` in U+2068…U+2069,** as `categoryLinked_*` does. A stop name is Latin.
+- **Stop names use Barlow in every language.** The wider Latin letters of the bn, te, fa, hi and ar fonts split a picked
+  "Westminster" or "Presbyterian" mid-word on a narrow card.
+- **The picked stop's name is never translated,** so bn, hi, te and ht put their "at" around the Latin name.
+- **Soft spots for a native reviewer:** ar *الوصلة* for the drawn line and *محطة في الحي* for a neighborhood stop; te *గీత*; ht *kare*
+  for a table cell.

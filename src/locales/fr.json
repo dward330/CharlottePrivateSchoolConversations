@@ -1172,11 +1172,23 @@
     "legend": {
       "am": "ligne du matin, vers le campus",
       "pm": "ligne de l’après-midi, depuis le campus",
+      "neighborhood": "arrêt de quartier",
+      "campus": "campus",
       "notStated": "absent du site de l’école, ce qui ne veut pas dire faux"
     },
+    "yourStop": "Votre arrêt",
     "routes_one": "{{count}} ligne",
     "routes_many": "{{count}} de lignes",
     "routes_other": "{{count}} lignes",
+    "stopTally_one": "{{count}} ligne sur {{total}} s’arrête à {{stop}}",
+    "stopTally_many": "{{count}} de lignes sur {{total}} s’arrêtent à {{stop}}",
+    "stopTally_other": "{{count}} lignes sur {{total}} s’arrêtent à {{stop}}",
+    "gridHint": "Trouvez la colonne de votre arrêt et lisez-la de haut en bas pour voir tous les bus qui le desservent. Un trait qui traverse une case vide relie seulement les arrêts de cette ligne. Le bus ne s’y arrête pas.",
+    "grid": {
+      "route": "Ligne",
+      "noStop": "pas d’arrêt ici",
+      "notOnRoute": "pas sur cette ligne"
+    },
     "asOf": "Recherche à jour au {{date}}."
   },
   "travel": {

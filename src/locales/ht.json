@@ -1173,10 +1173,21 @@
     "legend": {
       "am": "wout maten, pou ale nan kanpis la",
       "pm": "wout aprèmidi, soti nan kanpis la",
+      "neighborhood": "arè nan katye a",
+      "campus": "kanpis",
       "notStated": "pa sou sit lekòl la, sa pa vle di se pa vre"
     },
+    "yourStop": "Arè ou a",
     "routes_one": "{{count}} wout",
     "routes_other": "{{count}} wout",
+    "stopTally_one": "{{count}} sou {{total}} wout kanpe nan {{stop}}",
+    "stopTally_other": "{{count}} sou {{total}} wout kanpe nan {{stop}}",
+    "gridHint": "Jwenn kolòn arè ou a epi li l desann pou wè tout bis ki pase la. Yon liy ki travèse yon kare vid sèlman konekte arè wout sa a. Bis la pa kanpe la.",
+    "grid": {
+      "route": "Wout",
+      "noStop": "li pa kanpe isit la",
+      "notOnRoute": "pa sou wout sa a"
+    },
     "asOf": "Rechèch la ajou depi {{date}}."
   },
   "travel": {
