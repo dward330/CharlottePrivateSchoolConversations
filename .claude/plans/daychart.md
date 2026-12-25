@@ -534,3 +534,31 @@ Differences from the steps above, all additions:
 
 **Pass 3** (on the pass-2 fixes): 0 found. **Pass 4:** not run, nothing was fixed after pass 3.
 Nothing is open, and nothing was fixed without a re-review.
+
+### Phase 2 (2026-12-25)
+
+- **All nine languages:** the new `transportation.*` keys in each catalog, and 11 strings per overlay. No existing
+  translation changed. The word choices and the soft spots for a native reviewer are in `src/data/overlays/NOTES.md`.
+- **`code.askSchool` is shorter than the Ask the School title in fr, it and ht.** That title means "questions to ask the
+  school", which reads oddly as a status and ran past its row at 320px.
+- **One CSS rule was added:** on a card 300px wide or less, the "At school" label drops its letter spacing and padding, so
+  no language splits a word there. English gets it too.
+- **Two docs notes:** the design project's stylesheet limit went from 44 to 48 KB per file, because the CSS outgrew four
+  files; `Home` was captured and matched its page, so it was not republished.
+
+### Built card against Option B
+
+Measured in Chrome at 1280 and 390px light, and 1280px dark. Same texts, fonts, sizes, colors, row heights and scale.
+What differs, all of it:
+
+1. **"At school" may wrap.** At 390px it takes two lines, and the axis is 9px taller. In Option B the words run past the band's edges.
+   The zone names can wrap too, and sit 2px lower.
+2. **ASK THE SCHOOL and MORNING ONLY sit on the row's line,** 11px lower than in Option B, and may wrap in a longer language.
+3. **The rows stack by the card's width** (640px or less), not the screen's.
+4. **In Farsi and Arabic the times are centered without a separate rule.** Option B's rule would have moved them off their circles.
+5. **Screen readers** get the axis outside the list, a hidden track, and one sentence per row. Option B left the bare times readable as well.
+6. **Bangla, Telugu, Farsi, Hindi and Arabic** labels have no letter spacing and taller lines. Place names stay in Barlow.
+7. **Printing** keeps the lines, circles and hatching, and never splits a row across pages.
+8. **On cards of 300px or less** the "At school" label is set tighter.
+9. **Around the chart,** the card has the app's own frame: Show sources, the close button, the NEW flag for 30 days and 12px
+   more width at 1280px. The NOT STATED legend keeps the app's straight apostrophe.
