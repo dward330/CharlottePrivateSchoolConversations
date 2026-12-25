@@ -3,6 +3,838 @@
   "lang": "hi",
   "strings": [
     {
+      "t": "Providence Day में स्कूल आना-जाना: बसें नौ इलाक़ों से बच्चों को लेती हैं, Myers Park और Dilworth से लेकर Ballantyne और Blakeney तक। इस साल नया: कक्षा 6–12 के लिए गतिविधियों की देर वाली बस 5:30 p.m. पर निकलती है।",
+      "of": "cc614198",
+      "at": [
+        "providence-day:lead.strong"
+      ]
+    },
+    {
+      "t": "परिवार ऑनलाइन फ़ॉर्म से पंजीकरण करते हैं। कुछ रूट पहले ही भर चुके हैं और उनकी प्रतीक्षा सूची है।",
+      "of": "314b9970",
+      "at": [
+        "providence-day:lead.muted"
+      ]
+    },
+    {
+      "t": "बस रूट",
+      "of": "863cd7a1",
+      "at": [
+        "providence-day:stats[0].label",
+        "cannon:stats[0].label"
+      ]
+    },
+    {
+      "t": "नौ इलाक़ों में; South Park और Foxcroft वाला रूट नया है",
+      "of": "ab2c9e10",
+      "at": [
+        "providence-day:stats[0].note"
+      ]
+    },
+    {
+      "t": "आना-जाना, पहला बच्चा",
+      "of": "56bc515e",
+      "at": [
+        "providence-day:stats[1].label",
+        "cannon:stats[1].label"
+      ]
+    },
+    {
+      "t": "2026–27 का सबसे कम किराया; सबसे ज़्यादा $1,965 है",
+      "of": "93d29984",
+      "at": [
+        "providence-day:stats[1].note"
+      ]
+    },
+    {
+      "t": "5:30 p.m.",
+      "of": "eebd6470",
+      "at": [
+        "providence-day:stats[2].value",
+        "providence-day:late.entries[0].chip.when"
+      ]
+    },
+    {
+      "t": "गतिविधियों के लिए देर वाली बस",
+      "of": "b4e95720",
+      "at": [
+        "providence-day:stats[2].label",
+        "charlotte-country-day:stats[2].label"
+      ]
+    },
+    {
+      "t": "कक्षा 6–12 के लिए, दो स्टॉप के साथ",
+      "of": "48681f23",
+      "at": [
+        "providence-day:stats[2].note"
+      ]
+    },
+    {
+      "t": "7:30 a.m.",
+      "of": "8f2c25ab",
+      "at": [
+        "providence-day:stats[3].value",
+        "providence-day:carpool.cells[0].value",
+        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
+        "cannon:carpool.cells[0].value"
+      ]
+    },
+    {
+      "t": "सुबह बच्चों को छोड़ना शुरू",
+      "of": "35637bca",
+      "at": [
+        "providence-day:stats[3].label"
+      ]
+    },
+    {
+      "t": "परिवारों से 7:50 a.m. तक पहुँचने को कहा जाता है",
+      "of": "4ec94136",
+      "at": [
+        "providence-day:stats[3].note"
+      ]
+    },
+    {
+      "t": "Providence Day नौ इलाक़ों में 8 बस रूट देता है। हर इलाक़े में सुबह बस पकड़ने की अपनी जगह है, और ज़्यादातर में दोपहर बाद उतरने का समय भी है।",
+      "of": "560d3763",
+      "at": [
+        "providence-day:routes.headline"
+      ]
+    },
+    {
+      "t": "बस पकड़ने के इलाक़े और समय",
+      "of": "66c7a834",
+      "at": [
+        "providence-day:routes.areas[0].name"
+      ]
+    },
+    {
+      "t": "Myers Park",
+      "of": "7e99ea97",
+      "at": [
+        "providence-day:routes.areas[0].rows[0].name"
+      ]
+    },
+    {
+      "t": "सुबह बस country club की पार्किंग से 7:20 a.m. पर मिलती है। दोपहर बाद बच्चे Outreach Center या Freedom Park पर उतरते हैं, 3:30 p.m. या 3:40 p.m. पर।",
+      "of": "dc77c84f",
+      "at": [
+        "providence-day:routes.areas[0].rows[0].text"
+      ]
+    },
+    {
+      "t": "Dilworth",
+      "of": "dc42167e",
+      "at": [
+        "providence-day:routes.areas[0].rows[1].name"
+      ]
+    },
+    {
+      "t": "सुबह बस 7:15 a.m. पर, वापसी 3:35 p.m. पर। बस Dilworth Road और Arosa Avenue की पार्किंग में रुकती है।",
+      "of": "4df90b25",
+      "at": [
+        "providence-day:routes.areas[0].rows[1].text"
+      ]
+    },
+    {
+      "t": "Mint Museum",
+      "of": "77400957",
+      "at": [
+        "providence-day:routes.areas[0].rows[2].name"
+      ]
+    },
+    {
+      "t": "केवल सुबह, Randolph Road पर: बस 7:25 a.m. पर। दोपहर बाद बच्चे Myers Park के Outreach Center पर उतरते हैं।",
+      "of": "68c4f058",
+      "at": [
+        "providence-day:routes.areas[0].rows[2].text"
+      ]
+    },
+    {
+      "t": "Ballantyne",
+      "of": "b95cd961",
+      "at": [
+        "providence-day:routes.areas[0].rows[3].name"
+      ]
+    },
+    {
+      "t": "सुबह बस 7:00 a.m. पर, वापसी 3:50 p.m. पर।",
+      "of": "4097f118",
+      "at": [
+        "providence-day:routes.areas[0].rows[3].text"
+      ]
+    },
+    {
+      "t": "Carmel",
+      "of": "0614568d",
+      "at": [
+        "providence-day:routes.areas[0].rows[4].name",
+        "providence-day:cost.cells[1].title"
+      ]
+    },
+    {
+      "t": "सुबह बस 7:15 a.m. पर, वापसी 3:35 p.m. पर, 5815 Carmel Road पर।",
+      "of": "802bb2e3",
+      "at": [
+        "providence-day:routes.areas[0].rows[4].text"
+      ]
+    },
+    {
+      "t": "Blakeney",
+      "of": "be4e4c02",
+      "at": [
+        "providence-day:routes.areas[0].rows[5].name"
+      ]
+    },
+    {
+      "t": "सुबह बस 7:00 a.m. पर, वापसी 3:50 p.m. पर, पार्किंग में।",
+      "of": "76afc829",
+      "at": [
+        "providence-day:routes.areas[0].rows[5].text"
+      ]
+    },
+    {
+      "t": "Stonecrest",
+      "of": "9f7d16dd",
+      "at": [
+        "providence-day:routes.areas[0].rows[6].name",
+        "providence-day:late.entries[2].title"
+      ]
+    },
+    {
+      "t": "सुबह बस 7:10 a.m. पर, वापसी 3:40 p.m. पर।",
+      "of": "c961b028",
+      "at": [
+        "providence-day:routes.areas[0].rows[6].text"
+      ]
+    },
+    {
+      "t": "South Park",
+      "of": "72ecb986",
+      "at": [
+        "providence-day:routes.areas[0].rows[7].name"
+      ]
+    },
+    {
+      "t": "सुबह बस 7:20 a.m. पर, Park S Dr पर। पंजीकरण फ़ॉर्म दोपहर बाद के बच्चों को Carmel या Foxcroft भेजता है, लेकिन स्कूल यहाँ भी दोपहर बाद का एक समय देता है, इसलिए पूछ लें कि कौन-सा सही है।",
+      "of": "95dac191",
+      "at": [
+        "providence-day:routes.areas[0].rows[7].text"
+      ]
+    },
+    {
+      "t": "Foxcroft",
+      "of": "91d03702",
+      "at": [
+        "providence-day:routes.areas[0].rows[8].name"
+      ]
+    },
+    {
+      "t": "सुबह बस 7:30 a.m. पर, वापसी 3:30 p.m. पर, Sedley Road पर।",
+      "of": "d5a30d92",
+      "at": [
+        "providence-day:routes.areas[0].rows[8].text"
+      ]
+    },
+    {
+      "t": "स्कूल पर बस का समय",
+      "of": "46b497ea",
+      "at": [
+        "providence-day:routes.areas[0].rows[9].name"
+      ]
+    },
+    {
+      "t": "स्कूल यह नहीं बताता कि बसें सुबह कैंपस कब पहुँचती हैं या दोपहर बाद कब निकलती हैं।",
+      "of": "67dd168d",
+      "at": [
+        "providence-day:routes.areas[0].rows[9].text"
+      ]
+    },
+    {
+      "t": "हर बस सुबह स्कूल कितने बजे पहुँचती है, और दोपहर बाद कितने बजे निकलती है?",
+      "of": "48494e0b",
+      "at": [
+        "providence-day:routes.areas[0].rows[9].question"
+      ]
+    },
+    {
+      "t": "South Park और Foxcroft वाला रूट 2026–27 के लिए नया है, और स्कूल अभी पक्का कर रहा है कि काफ़ी परिवार इसे चाहते हैं।",
+      "of": "0b8e89d5",
+      "at": [
+        "providence-day:routes.note"
+      ]
+    },
+    {
+      "t": "2026–27 में पहले बच्चे के लिए पूरे साल का आना-जाना इलाक़े के हिसाब से $1,830 से $1,965 का है। भाई-बहन कम देते हैं।",
+      "of": "62c4a420",
+      "at": [
+        "providence-day:cost.headline"
+      ]
+    },
+    {
+      "t": "Myers Park, Dilworth, Mint Museum, South Park और Foxcroft",
+      "of": "80c33895",
+      "at": [
+        "providence-day:cost.cells[0].title"
+      ]
+    },
+    {
+      "t": "2026–27 में पहले बच्चे का आना-जाना। हर भाई-बहन: $1,379. एकतरफ़ा: $1,098, या भाई-बहन के लिए $827.",
+      "of": "3b88ac5d",
+      "at": [
+        "providence-day:cost.cells[0].text"
+      ]
+    },
+    {
+      "t": "2026–27 में पहले बच्चे का आना-जाना। हर भाई-बहन: $1,384. एकतरफ़ा: $1,113, या भाई-बहन के लिए $830.",
+      "of": "8cf0c567",
+      "at": [
+        "providence-day:cost.cells[1].text"
+      ]
+    },
+    {
+      "t": "Ballantyne, Blakeney और Stonecrest",
+      "of": "db650b45",
+      "at": [
+        "providence-day:cost.cells[2].title"
+      ]
+    },
+    {
+      "t": "2026–27 में पहले बच्चे का आना-जाना। हर भाई-बहन: $1,507. एकतरफ़ा: $1,179, या भाई-बहन के लिए $904.",
+      "of": "e322e2a2",
+      "at": [
+        "providence-day:cost.cells[2].text"
+      ]
+    },
+    {
+      "t": "गतिविधियों के लिए बस",
+      "of": "9c619c22",
+      "at": [
+        "providence-day:cost.cells[3].title",
+        "cannon:cost.cells[6].title"
+      ]
+    },
+    {
+      "t": "2026–27 में पतझड़ या सर्दी के सीज़न के लिए। वसंत का दाम अभी प्रकाशित नहीं हुआ है। जो छात्र पहले से आने-जाने के लिए पंजीकृत हैं, उनसे यह दाम नहीं लिया जाता।",
+      "of": "f8eba105",
+      "at": [
+        "providence-day:cost.cells[3].text"
+      ]
+    },
+    {
+      "t": "वित्तीय सहायता",
+      "of": "d9077902",
+      "at": [
+        "providence-day:cost.cells[4].title",
+        "cannon:cost.cells[7].title"
+      ]
+    },
+    {
+      "t": "कुछ अतिरिक्त ख़र्चों के लिए सहायता मिल सकती है, और स्कूल जो ख़र्च गिनाता है, बस उनमें से एक है।",
+      "of": "ba058827",
+      "at": [
+        "providence-day:cost.cells[4].text"
+      ]
+    },
+    {
+      "t": "कक्षा 6–12 के छात्रों के लिए गतिविधियों की दो बसें 5:30 p.m. पर कैंपस से निकलती हैं। एक Freedom Park जाती है और एक Stonecrest.",
+      "of": "45b717f9",
+      "at": [
+        "providence-day:late.headline"
+      ]
+    },
+    {
+      "t": "गतिविधियों की बसें निकलती हैं",
+      "of": "153ec5e5",
+      "at": [
+        "providence-day:late.entries[0].title"
+      ]
+    },
+    {
+      "t": "दोनों Dining Hall के बाहर निकलने वाले रास्ते से चलती हैं।",
+      "of": "97d8ef0e",
+      "at": [
+        "providence-day:late.entries[0].text"
+      ]
+    },
+    {
+      "t": "5:45 p.m.",
+      "of": "32928e6c",
+      "at": [
+        "providence-day:late.entries[1].chip.when"
+      ]
+    },
+    {
+      "t": "Freedom Park",
+      "of": "72643faf",
+      "at": [
+        "providence-day:late.entries[1].title"
+      ]
+    },
+    {
+      "t": "बस लगभग इसी समय पहुँचती है। Myers Park और Dilworth के परिवारों के लिए यह स्टॉप बीच में पड़ता है।",
+      "of": "2fde120b",
+      "at": [
+        "providence-day:late.entries[1].text"
+      ]
+    },
+    {
+      "t": "6:00 p.m.",
+      "of": "62fb090c",
+      "at": [
+        "providence-day:late.entries[2].chip.when"
+      ]
+    },
+    {
+      "t": "बस लगभग इसी समय Regal सिनेमाघर पहुँचती है। Blakeney और Ballantyne के परिवारों के लिए यह स्टॉप बीच में पड़ता है।",
+      "of": "e8a146d9",
+      "at": [
+        "providence-day:late.entries[2].text"
+      ]
+    },
+    {
+      "t": "हर सीज़न",
+      "of": "d0d81ec5",
+      "at": [
+        "providence-day:late.entries[3].chip.word"
+      ]
+    },
+    {
+      "t": "हर सीज़न में फिर से पंजीकरण करें",
+      "of": "219355bf",
+      "at": [
+        "providence-day:late.entries[3].title"
+      ]
+    },
+    {
+      "t": "पतझड़, सर्दी और वसंत, हर एक के लिए नया पंजीकरण चाहिए, उन छात्रों को भी जो पहले से नियमित रूट पर चलते हैं।",
+      "of": "eb919a0d",
+      "at": [
+        "providence-day:late.entries[3].text"
+      ]
+    },
+    {
+      "t": "टीम चयन",
+      "of": "68ceeff3",
+      "at": [
+        "providence-day:late.entries[4].chip.word"
+      ]
+    },
+    {
+      "t": "इंतज़ार करना ठीक है",
+      "of": "f2f1e242",
+      "at": [
+        "providence-day:late.entries[4].title"
+      ]
+    },
+    {
+      "t": "परिवार टीम चयन के बाद भी पंजीकरण कर सकते हैं। अगर छात्र टीम में न चुना जाए, तो स्कूल को बता दें और कोई शुल्क नहीं लगेगा। अगर आप सीज़न का शुल्क दे रहे हैं, तो बच्चे के बस छोड़ देने पर भी पूरा शुल्क देना होगा।",
+      "of": "51519217",
+      "at": [
+        "providence-day:late.entries[4].text"
+      ]
+    },
+    {
+      "t": "परिवार ऑनलाइन फ़ॉर्म से पंजीकरण करते हैं, और कुछ रूट पहले ही भर चुके हैं। स्कूल कोई अंतिम तारीख़ नहीं बताता।",
+      "of": "98895723",
+      "at": [
+        "providence-day:signup.headline"
+      ]
+    },
+    {
+      "t": "ऑनलाइन",
+      "of": "d9867a4a",
+      "at": [
+        "providence-day:signup.entries[0].chip.word"
+      ]
+    },
+    {
+      "t": "पंजीकरण कहाँ करें",
+      "of": "e6ebe3c6",
+      "at": [
+        "providence-day:signup.entries[0].title",
+        "cannon:signup.entries[0].title"
+      ]
+    },
+    {
+      "t": "Transportation पेज पर दिए लिंक वाला फ़ॉर्म इस्तेमाल करें। आपको अपने बच्चे का स्टूडेंट आईडी नंबर चाहिए, जो Charger Commons में संपर्क कार्ड पर है।",
+      "of": "f45770eb",
+      "at": [
+        "providence-day:signup.entries[0].text"
+      ]
+    },
+    {
+      "t": "प्रतीक्षा सूची",
+      "of": "786cc3a8",
+      "at": [
+        "providence-day:signup.entries[1].chip.word"
+      ]
+    },
+    {
+      "t": "कुछ रूट भरे हुए हैं",
+      "of": "f9a63500",
+      "at": [
+        "providence-day:signup.entries[1].title"
+      ]
+    },
+    {
+      "t": "दिसंबर 2026 में फ़ॉर्म पर Myers Park और Dilworth भरे हुए दिखाए गए थे। भरे हुए रूट के नए बच्चे प्रतीक्षा सूची में जाते हैं।",
+      "of": "e9b3f4a4",
+      "at": [
+        "providence-day:signup.entries[1].text"
+      ]
+    },
+    {
+      "t": "उसी दिन",
+      "of": "f3154c99",
+      "at": [
+        "providence-day:signup.entries[2].chip.word"
+      ]
+    },
+    {
+      "t": "स्कूल का जवाब",
+      "of": "79407cae",
+      "at": [
+        "providence-day:signup.entries[2].title"
+      ]
+    },
+    {
+      "t": "फ़ॉर्म भरने से सीट पक्की नहीं होती। जगह है या नहीं, यह बताने के लिए स्कूल आपसे संपर्क करेगा, इसलिए उस दिन कोई ख़बर न मिले तो ख़ुद संपर्क करें।",
+      "of": "5edce71e",
+      "at": [
+        "providence-day:signup.entries[2].text"
+      ]
+    },
+    {
+      "t": "बिलिंग",
+      "of": "d1c09b3c",
+      "at": [
+        "providence-day:signup.entries[3].chip.word"
+      ]
+    },
+    {
+      "t": "एक बार में या हर महीने भुगतान करें",
+      "of": "08ef2a06",
+      "at": [
+        "providence-day:signup.entries[3].title"
+      ]
+    },
+    {
+      "t": "शुल्क आपके Blackbaud खाते में जुड़ जाता है। बच्चा बस छोड़ दे, तब भी पूरे साल का शुल्क देना होता है।",
+      "of": "b1828961",
+      "at": [
+        "providence-day:signup.entries[3].text"
+      ]
+    },
+    {
+      "t": "LOWER SCHOOL",
+      "of": "137dce6a",
+      "at": [
+        "providence-day:signup.entries[4].chip.word"
+      ]
+    },
+    {
+      "t": "बच्चे को बस तक छोड़ने जाएँ",
+      "of": "78a16e9b",
+      "at": [
+        "providence-day:signup.entries[4].title"
+      ]
+    },
+    {
+      "t": "सुबह बच्चे को बस के दरवाज़े तक लाएँ और दोपहर बाद उसे वहीं मिलें। नए माता-पिता और बच्चे की देखभाल करने वालों से पहचान-पत्र माँगा जा सकता है।",
+      "of": "aa550544",
+      "at": [
+        "providence-day:signup.entries[4].text"
+      ]
+    },
+    {
+      "t": "संपर्क",
+      "of": "d04dc443",
+      "at": [
+        "providence-day:signup.entries[5].chip.word",
+        "charlotte-country-day:signup.entries[5].chip.word",
+        "cannon:signup.entries[5].chip.word"
+      ]
+    },
+    {
+      "t": "बस के बारे में किससे पूछें",
+      "of": "89a0df01",
+      "at": [
+        "providence-day:signup.entries[5].title",
+        "charlotte-country-day:signup.entries[5].title",
+        "cannon:signup.entries[5].title"
+      ]
+    },
+    {
+      "t": "परिवहन कार्यालय, pds.transportation@providenceday.org.",
+      "of": "0119779a",
+      "at": [
+        "providence-day:signup.entries[5].text"
+      ]
+    },
+    {
+      "t": "परिवारों से 7:30 a.m. और 7:50 a.m. के बीच पहुँचने को कहा जाता है। कक्षा के हिसाब से छुट्टी 1:00 p.m. से 3:10 p.m. के बीच होती है।",
+      "of": "9cf7cf15",
+      "at": [
+        "providence-day:carpool.headline"
+      ]
+    },
+    {
+      "t": "सुबह बच्चों को छोड़ना",
+      "of": "4129b918",
+      "at": [
+        "providence-day:carpool.cells[0].title"
+      ]
+    },
+    {
+      "t": "परिवारों से 7:30 a.m. और 7:50 a.m. के बीच पहुँचने को कहा जाता है। हर डिवीज़न में पढ़ाई 8:00 a.m. पर शुरू होती है।",
+      "of": "b1045658",
+      "at": [
+        "providence-day:carpool.cells[0].text"
+      ]
+    },
+    {
+      "t": "Lower School की कक्षाएँ खुलती हैं",
+      "of": "66c7b5d6",
+      "at": [
+        "providence-day:carpool.cells[1].title"
+      ]
+    },
+    {
+      "t": "7:50 a.m.",
+      "of": "a9b437c9",
+      "at": [
+        "providence-day:carpool.cells[1].value",
+        "charlotte-country-day:routes.groups[0].rows[0].stops[1].time",
+        "charlotte-country-day:routes.groups[0].rows[1].stops[3].time",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[4].time"
+      ]
+    },
+    {
+      "t": "छात्र इस समय अपनी कक्षाओं में जाते हैं।",
+      "of": "bb0adbdc",
+      "at": [
+        "providence-day:carpool.cells[1].text"
+      ]
+    },
+    {
+      "t": "ट्रांज़िशनल किंडरगार्टन की छुट्टी",
+      "of": "96a08009",
+      "at": [
+        "providence-day:carpool.cells[2].title"
+      ]
+    },
+    {
+      "t": "1:00 p.m.",
+      "of": "19a1fbbd",
+      "at": [
+        "providence-day:carpool.cells[2].value"
+      ]
+    },
+    {
+      "t": "इसके बाद शुल्क देकर Extended Day में रुका जा सकता है।",
+      "of": "d4d30a0d",
+      "at": [
+        "providence-day:carpool.cells[2].text",
+        "providence-day:carpool.cells[3].text"
+      ]
+    },
+    {
+      "t": "किंडरगार्टन की छुट्टी",
+      "of": "7bfa2b91",
+      "at": [
+        "providence-day:carpool.cells[3].title"
+      ]
+    },
+    {
+      "t": "2:00 p.m.",
+      "of": "66a9ead0",
+      "at": [
+        "providence-day:carpool.cells[3].value"
+      ]
+    },
+    {
+      "t": "कक्षा 1–5 की छुट्टी",
+      "of": "fa24de7b",
+      "at": [
+        "providence-day:carpool.cells[4].title"
+      ]
+    },
+    {
+      "t": "2:50 p.m.",
+      "of": "e2f272df",
+      "at": [
+        "providence-day:carpool.cells[4].value"
+      ]
+    },
+    {
+      "t": "18 दिसंबर 2026 और 25 मई 2027 को TK से कक्षा 5 तक की छुट्टी दोपहर बारह बजे होती है।",
+      "of": "8852ee5d",
+      "at": [
+        "providence-day:carpool.cells[4].text"
+      ]
+    },
+    {
+      "t": "कक्षा 6–12 की छुट्टी",
+      "of": "2f06bc56",
+      "at": [
+        "providence-day:carpool.cells[5].title"
+      ]
+    },
+    {
+      "t": "3:10 p.m.",
+      "of": "019c092c",
+      "at": [
+        "providence-day:carpool.cells[5].value"
+      ]
+    },
+    {
+      "t": "जब दिन की आख़िरी क्लास ख़त्म होती है।",
+      "of": "8158fb5e",
+      "at": [
+        "providence-day:carpool.cells[5].text"
+      ]
+    },
+    {
+      "t": "कारपूल लाइन",
+      "of": "44d38447",
+      "at": [
+        "providence-day:carpool.cells[6].title"
+      ]
+    },
+    {
+      "t": "सार्वजनिक पेज यह नहीं बताते कि हर डिवीज़न के बच्चे गाड़ी में कहाँ बैठते हैं या लाइन कैसे चलती है।",
+      "of": "de2bf8bc",
+      "at": [
+        "providence-day:carpool.cells[6].text"
+      ]
+    },
+    {
+      "t": "कारपूल लाइन कैसे चलती है, हर डिवीज़न के बच्चे गाड़ी में कहाँ बैठते हैं, और क्या गाड़ी के लिए टैग चाहिए?",
+      "of": "d32e37c2",
+      "at": [
+        "providence-day:carpool.cells[6].question"
+      ]
+    },
+    {
+      "t": "गाड़ी चलाने वाले छात्र",
+      "of": "a2697e17",
+      "at": [
+        "providence-day:carpool.cells[7].title",
+        "charlotte-country-day:carpool.cells[9].title",
+        "cannon:carpool.cells[9].title"
+      ]
+    },
+    {
+      "t": "सार्वजनिक पेज यह नहीं बताते कि किन कक्षाओं के छात्र गाड़ी चला सकते हैं, या पार्किंग परमिट चाहिए या नहीं।",
+      "of": "958df961",
+      "at": [
+        "providence-day:carpool.cells[7].text",
+        "cannon:carpool.cells[9].text"
+      ]
+    },
+    {
+      "t": "किन कक्षाओं के छात्र गाड़ी चलाकर स्कूल आ सकते हैं, और क्या पार्किंग परमिट चाहिए? अगर हाँ, तो उसका शुल्क कितना है?",
+      "of": "bc7256b8",
+      "at": [
+        "providence-day:carpool.cells[7].question",
+        "cannon:carpool.cells[9].question"
+      ]
+    },
+    {
+      "t": "ये समय स्कूल की एक ऐसी समय-सारिणी से हैं जिस पर कोई तारीख़ नहीं है, इसलिए पहले दिन से पहले इन्हें जाँच लें।",
+      "of": "e125f584",
+      "at": [
+        "providence-day:carpool.note"
+      ]
+    },
+    {
+      "t": "स्कूल विज़िट या दाख़िला कॉल पर पूछने के लिए अच्छे सवाल।",
+      "of": "12e85596",
+      "at": [
+        "providence-day:ask.headline",
+        "charlotte-country-day:ask.headline",
+        "cannon:ask.headline"
+      ]
+    },
+    {
+      "t": "क्या South Park की बस दोपहर बाद चलती है? Transportation पेज 3:40 p.m. का समय देता है, लेकिन पंजीकरण फ़ॉर्म में “केवल सुबह” लिखा है और वह दोपहर बाद के बच्चों को Carmel या Foxcroft भेजता है।",
+      "of": "e1a57402",
+      "at": [
+        "providence-day:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "क्या South Park और Foxcroft वाला नया रूट चल रहा है? Transportation पेज कहता है कि आप अभी देख रहे हैं कि काफ़ी रुचि है या नहीं, लेकिन फ़ॉर्म पंजीकरण ले रहा है।",
+      "of": "877c2328",
+      "at": [
+        "providence-day:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "क्या आने-जाने वाले छात्र गतिविधियों की बस के लिए कुछ देते हैं? फ़ॉर्म कहता है कि इसका शुल्क $450 है, “जब तक कि” छात्र आने-जाने के लिए पंजीकृत न हो।",
+      "of": "74195a9f",
+      "at": [
+        "providence-day:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "क्या Lower School के छात्र गतिविधियों की बस में जा सकते हैं? Transportation पेज कहता है कि बसें “हर उम्र के छात्रों” के लिए हैं, लेकिन फ़ॉर्म कक्षा 6 से 12 कहता है।",
+      "of": "d3f78aa1",
+      "at": [
+        "providence-day:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "Myers Park में दोपहर बाद का कौन-सा समय Outreach Center का है और कौन-सा Freedom Park का?",
+      "of": "7537f7b6",
+      "at": [
+        "providence-day:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "ट्रांज़िशनल किंडरगार्टन की छुट्टी 1:00 p.m. पर और किंडरगार्टन की 2:00 p.m. पर होती है। वे बच्चे दोपहर बाद की बस का इंतज़ार कहाँ करते हैं, और क्या इसका शुल्क लगता है?",
+      "of": "68c7d020",
+      "at": [
+        "providence-day:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "अगले साल के लिए बस का पंजीकरण कब खुलता है, और क्या कोई अंतिम तारीख़ है?",
+      "of": "8cf44c15",
+      "at": [
+        "providence-day:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "Myers Park और Dilworth की प्रतीक्षा सूची कितनी लंबी है?",
+      "of": "69ea81b9",
+      "at": [
+        "providence-day:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "जो छात्र कक्षाएँ खुलने से पहले 7:30 a.m. पर पहुँचते हैं, उन पर नज़र कौन रखता है?",
+      "of": "5138c248",
+      "at": [
+        "providence-day:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "परिवारों को कैसे पता चलता है कि बस देर से चल रही है?",
+      "of": "c856f3d7",
+      "at": [
+        "providence-day:ask.questions[9]",
+        "cannon:ask.questions[12]"
+      ]
+    },
+    {
+      "t": "25 दिसंबर 2026",
+      "of": "bee983c5",
+      "at": [
+        "providence-day:ask.asOf"
+      ]
+    },
+    {
       "t": "Charlotte Country Day तक पहुँचना: बसें Myers Park, Charlotte Country Club और Sugar Creek से चलती हैं, और एक शटल Cannon और Bissell कैंपस को जोड़ती है। गतिविधियों के लिए देर वाली बस 5:15 p.m. पर निकलती है।",
       "of": "2f442a4e",
       "at": [
@@ -50,13 +882,6 @@
       "at": [
         "charlotte-country-day:stats[2].value",
         "charlotte-country-day:late.entries[2].chip.when"
-      ]
-    },
-    {
-      "t": "गतिविधियों के लिए देर वाली बस",
-      "of": "b4e95720",
-      "at": [
-        "charlotte-country-day:stats[2].label"
       ]
     },
     {
@@ -117,15 +942,6 @@
         "charlotte-country-day:routes.groups[0].rows[1].stops[1].time",
         "charlotte-country-day:routes.groups[0].rows[4].stops[2].time",
         "charlotte-country-day:late.entries[0].chip.when"
-      ]
-    },
-    {
-      "t": "7:50 a.m.",
-      "of": "a9b437c9",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[0].stops[1].time",
-        "charlotte-country-day:routes.groups[0].rows[1].stops[3].time",
-        "charlotte-country-day:routes.groups[0].rows[4].stops[4].time"
       ]
     },
     {
@@ -221,14 +1037,6 @@
       "of": "94db6234",
       "at": [
         "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
-      ]
-    },
-    {
-      "t": "7:30 a.m.",
-      "of": "8f2c25ab",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
-        "cannon:carpool.cells[0].value"
       ]
     },
     {
@@ -659,22 +1467,6 @@
       ]
     },
     {
-      "t": "संपर्क",
-      "of": "d04dc443",
-      "at": [
-        "charlotte-country-day:signup.entries[5].chip.word",
-        "cannon:signup.entries[5].chip.word"
-      ]
-    },
-    {
-      "t": "बस के बारे में किससे पूछें",
-      "of": "89a0df01",
-      "at": [
-        "charlotte-country-day:signup.entries[5].title",
-        "cannon:signup.entries[5].title"
-      ]
-    },
-    {
       "t": "Business Office (प्रशासनिक कार्यालय) में Lynette Harris, lynette.harris@charlottecountryday.org.",
       "of": "30066607",
       "at": [
@@ -836,14 +1628,6 @@
       ]
     },
     {
-      "t": "गाड़ी चलाने वाले छात्र",
-      "of": "a2697e17",
-      "at": [
-        "charlotte-country-day:carpool.cells[9].title",
-        "cannon:carpool.cells[9].title"
-      ]
-    },
-    {
       "t": "पार्किंग स्टिकर के लिए, केवल नकद। कक्षा 10–12 के लाइसेंस वाले छात्रों को नंबर वाली, तय जगह मिलती है। पार्किंग या ड्राइविंग का नियम तोड़ने पर $25 का जुर्माना लगता है।",
       "of": "ae38889c",
       "at": [
@@ -877,14 +1661,6 @@
       "of": "0c44d1ab",
       "at": [
         "charlotte-country-day:carpool.cells[11].text"
-      ]
-    },
-    {
-      "t": "स्कूल विज़िट या दाख़िला कॉल पर पूछने के लिए अच्छे सवाल।",
-      "of": "12e85596",
-      "at": [
-        "charlotte-country-day:ask.headline",
-        "cannon:ask.headline"
       ]
     },
     {
@@ -979,24 +1755,10 @@
       ]
     },
     {
-      "t": "बस रूट",
-      "of": "863cd7a1",
-      "at": [
-        "cannon:stats[0].label"
-      ]
-    },
-    {
       "t": "लगभग 40 hub स्टॉप के साथ",
       "of": "4061df98",
       "at": [
         "cannon:stats[0].note"
-      ]
-    },
-    {
-      "t": "आना-जाना, पहला बच्चा",
-      "of": "56bc515e",
-      "at": [
-        "cannon:stats[1].label"
       ]
     },
     {
@@ -1171,24 +1933,10 @@
       ]
     },
     {
-      "t": "गतिविधियों के लिए बस",
-      "of": "9c619c22",
-      "at": [
-        "cannon:cost.cells[6].title"
-      ]
-    },
-    {
       "t": "2026–27 में प्रति खेल सीज़न: पतझड़, सर्दी या वसंत।",
       "of": "44ef0912",
       "at": [
         "cannon:cost.cells[6].text"
-      ]
-    },
-    {
-      "t": "वित्तीय सहायता",
-      "of": "d9077902",
-      "at": [
-        "cannon:cost.cells[7].title"
       ]
     },
     {
@@ -1259,13 +2007,6 @@
       "of": "94591b4b",
       "at": [
         "cannon:signup.entries[0].chip.word"
-      ]
-    },
-    {
-      "t": "पंजीकरण कहाँ करें",
-      "of": "e6ebe3c6",
-      "at": [
-        "cannon:signup.entries[0].title"
       ]
     },
     {
@@ -1500,20 +2241,6 @@
       ]
     },
     {
-      "t": "सार्वजनिक पेज यह नहीं बताते कि किन कक्षाओं के छात्र गाड़ी चला सकते हैं, या पार्किंग परमिट चाहिए या नहीं।",
-      "of": "958df961",
-      "at": [
-        "cannon:carpool.cells[9].text"
-      ]
-    },
-    {
-      "t": "किन कक्षाओं के छात्र गाड़ी चलाकर स्कूल आ सकते हैं, और क्या पार्किंग परमिट चाहिए? अगर हाँ, तो उसका शुल्क कितना है?",
-      "of": "bc7256b8",
-      "at": [
-        "cannon:carpool.cells[9].question"
-      ]
-    },
-    {
       "t": "कार लाइन के नियम 2025–26 के लिए लिखे गए पेज से हैं, जब निर्माण चल रहा था। वह निर्माण अब पूरा हो चुका है। पूछें कि क्या कुछ बदला है।",
       "of": "6d3ac2db",
       "at": [
@@ -1602,13 +2329,6 @@
       "of": "8d977808",
       "at": [
         "cannon:ask.questions[11]"
-      ]
-    },
-    {
-      "t": "परिवारों को कैसे पता चलता है कि बस देर से चल रही है?",
-      "of": "c856f3d7",
-      "at": [
-        "cannon:ask.questions[12]"
       ]
     },
     {

@@ -3,6 +3,838 @@
   "lang": "bn",
   "strings": [
     {
+      "t": "Providence Day-তে স্কুলে যাতায়াত: Myers Park ও Dilworth থেকে Ballantyne ও Blakeney পর্যন্ত নয়টি এলাকা থেকে বাস শিক্ষার্থীদের নেয়। এ বছর নতুন: 6–12 শ্রেণির জন্য কার্যক্রমের দেরির বাস 5:30 p.m.-এ ছাড়ে।",
+      "of": "cc614198",
+      "at": [
+        "providence-day:lead.strong"
+      ]
+    },
+    {
+      "t": "পরিবারগুলো একটি অনলাইন ফর্মে নিবন্ধন করে। কিছু রুট এরই মধ্যে ভরে গেছে এবং সেগুলোর অপেক্ষমাণ তালিকা আছে।",
+      "of": "314b9970",
+      "at": [
+        "providence-day:lead.muted"
+      ]
+    },
+    {
+      "t": "বাস রুট",
+      "of": "863cd7a1",
+      "at": [
+        "providence-day:stats[0].label",
+        "cannon:stats[0].label"
+      ]
+    },
+    {
+      "t": "নয়টি এলাকায়; South Park ও Foxcroft রুটটি নতুন",
+      "of": "ab2c9e10",
+      "at": [
+        "providence-day:stats[0].note"
+      ]
+    },
+    {
+      "t": "যাওয়া-আসা, প্রথম সন্তান",
+      "of": "56bc515e",
+      "at": [
+        "providence-day:stats[1].label",
+        "cannon:stats[1].label"
+      ]
+    },
+    {
+      "t": "2026–27-এর সর্বনিম্ন ভাড়া; সর্বোচ্চ $1,965",
+      "of": "93d29984",
+      "at": [
+        "providence-day:stats[1].note"
+      ]
+    },
+    {
+      "t": "5:30 p.m.",
+      "of": "eebd6470",
+      "at": [
+        "providence-day:stats[2].value",
+        "providence-day:late.entries[0].chip.when"
+      ]
+    },
+    {
+      "t": "কার্যক্রমের জন্য দেরির বাস",
+      "of": "b4e95720",
+      "at": [
+        "providence-day:stats[2].label",
+        "charlotte-country-day:stats[2].label"
+      ]
+    },
+    {
+      "t": "6–12 শ্রেণির জন্য, দুটি স্টপসহ",
+      "of": "48681f23",
+      "at": [
+        "providence-day:stats[2].note"
+      ]
+    },
+    {
+      "t": "7:30 a.m.",
+      "of": "8f2c25ab",
+      "at": [
+        "providence-day:stats[3].value",
+        "providence-day:carpool.cells[0].value",
+        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
+        "cannon:carpool.cells[0].value"
+      ]
+    },
+    {
+      "t": "সকালে পৌঁছে দেওয়া শুরু",
+      "of": "35637bca",
+      "at": [
+        "providence-day:stats[3].label"
+      ]
+    },
+    {
+      "t": "পরিবারগুলোকে 7:50 a.m.-এর মধ্যে পৌঁছাতে বলা হয়",
+      "of": "4ec94136",
+      "at": [
+        "providence-day:stats[3].note"
+      ]
+    },
+    {
+      "t": "Providence Day নয়টি এলাকায় 8টি বাস রুট দেয়। প্রতিটি এলাকায় সকালে বাসে ওঠার নিজস্ব জায়গা আছে, আর বেশির ভাগ এলাকায় বিকেলে নামার সময়ও আছে।",
+      "of": "560d3763",
+      "at": [
+        "providence-day:routes.headline"
+      ]
+    },
+    {
+      "t": "বাসে ওঠার এলাকা ও সময়",
+      "of": "66c7a834",
+      "at": [
+        "providence-day:routes.areas[0].name"
+      ]
+    },
+    {
+      "t": "Myers Park",
+      "of": "7e99ea97",
+      "at": [
+        "providence-day:routes.areas[0].rows[0].name"
+      ]
+    },
+    {
+      "t": "সকালে country club-এর পার্কিং লট থেকে 7:20 a.m.-এ ওঠা। বিকেলে Outreach Center বা Freedom Park-এ নামা, 3:30 p.m. বা 3:40 p.m.-এ।",
+      "of": "dc77c84f",
+      "at": [
+        "providence-day:routes.areas[0].rows[0].text"
+      ]
+    },
+    {
+      "t": "Dilworth",
+      "of": "dc42167e",
+      "at": [
+        "providence-day:routes.areas[0].rows[1].name"
+      ]
+    },
+    {
+      "t": "ওঠা 7:15 a.m.-এ, নামা 3:35 p.m.-এ। বাস Dilworth Road ও Arosa Avenue-র পার্কিং লটে থামে।",
+      "of": "4df90b25",
+      "at": [
+        "providence-day:routes.areas[0].rows[1].text"
+      ]
+    },
+    {
+      "t": "Mint Museum",
+      "of": "77400957",
+      "at": [
+        "providence-day:routes.areas[0].rows[2].name"
+      ]
+    },
+    {
+      "t": "শুধু সকালে, Randolph Road-এ: ওঠা 7:25 a.m.-এ। বিকেলে যাত্রীরা Myers Park-এর Outreach Center-এ নামে।",
+      "of": "68c4f058",
+      "at": [
+        "providence-day:routes.areas[0].rows[2].text"
+      ]
+    },
+    {
+      "t": "Ballantyne",
+      "of": "b95cd961",
+      "at": [
+        "providence-day:routes.areas[0].rows[3].name"
+      ]
+    },
+    {
+      "t": "ওঠা 7:00 a.m.-এ, নামা 3:50 p.m.-এ।",
+      "of": "4097f118",
+      "at": [
+        "providence-day:routes.areas[0].rows[3].text"
+      ]
+    },
+    {
+      "t": "Carmel",
+      "of": "0614568d",
+      "at": [
+        "providence-day:routes.areas[0].rows[4].name",
+        "providence-day:cost.cells[1].title"
+      ]
+    },
+    {
+      "t": "ওঠা 7:15 a.m.-এ, নামা 3:35 p.m.-এ, 5815 Carmel Road-এ।",
+      "of": "802bb2e3",
+      "at": [
+        "providence-day:routes.areas[0].rows[4].text"
+      ]
+    },
+    {
+      "t": "Blakeney",
+      "of": "be4e4c02",
+      "at": [
+        "providence-day:routes.areas[0].rows[5].name"
+      ]
+    },
+    {
+      "t": "ওঠা 7:00 a.m.-এ, নামা 3:50 p.m.-এ, পার্কিং লটে।",
+      "of": "76afc829",
+      "at": [
+        "providence-day:routes.areas[0].rows[5].text"
+      ]
+    },
+    {
+      "t": "Stonecrest",
+      "of": "9f7d16dd",
+      "at": [
+        "providence-day:routes.areas[0].rows[6].name",
+        "providence-day:late.entries[2].title"
+      ]
+    },
+    {
+      "t": "ওঠা 7:10 a.m.-এ, নামা 3:40 p.m.-এ।",
+      "of": "c961b028",
+      "at": [
+        "providence-day:routes.areas[0].rows[6].text"
+      ]
+    },
+    {
+      "t": "South Park",
+      "of": "72ecb986",
+      "at": [
+        "providence-day:routes.areas[0].rows[7].name"
+      ]
+    },
+    {
+      "t": "ওঠা 7:20 a.m.-এ, Park S Dr-এ। নিবন্ধন ফর্ম বিকেলের যাত্রীদের Carmel বা Foxcroft-এ পাঠায়, কিন্তু স্কুল এখানেও বিকেলের একটি সময় দেয়, তাই কোনটি ঠিক তা জিজ্ঞেস করুন।",
+      "of": "95dac191",
+      "at": [
+        "providence-day:routes.areas[0].rows[7].text"
+      ]
+    },
+    {
+      "t": "Foxcroft",
+      "of": "91d03702",
+      "at": [
+        "providence-day:routes.areas[0].rows[8].name"
+      ]
+    },
+    {
+      "t": "ওঠা 7:30 a.m.-এ, নামা 3:30 p.m.-এ, Sedley Road-এ।",
+      "of": "d5a30d92",
+      "at": [
+        "providence-day:routes.areas[0].rows[8].text"
+      ]
+    },
+    {
+      "t": "স্কুলে পৌঁছানো ও ছাড়ার সময়",
+      "of": "46b497ea",
+      "at": [
+        "providence-day:routes.areas[0].rows[9].name"
+      ]
+    },
+    {
+      "t": "সকালে বাস কখন ক্যাম্পাসে পৌঁছায় বা বিকেলে কখন ছাড়ে, স্কুল তা বলে না।",
+      "of": "67dd168d",
+      "at": [
+        "providence-day:routes.areas[0].rows[9].text"
+      ]
+    },
+    {
+      "t": "প্রতিটি বাস সকালে কখন স্কুলে পৌঁছায়, আর বিকেলে কখন ছাড়ে?",
+      "of": "48494e0b",
+      "at": [
+        "providence-day:routes.areas[0].rows[9].question"
+      ]
+    },
+    {
+      "t": "South Park ও Foxcroft রুটটি 2026–27-এ নতুন, আর যথেষ্ট পরিবার এটি চায় কি না, স্কুল এখনো তা নিশ্চিত করছে।",
+      "of": "0b8e89d5",
+      "at": [
+        "providence-day:routes.note"
+      ]
+    },
+    {
+      "t": "2026–27-এ প্রথম সন্তানের জন্য এক বছরের যাওয়া-আসার খরচ এলাকাভেদে $1,830 থেকে $1,965। ভাইবোনেরা কম দেয়।",
+      "of": "62c4a420",
+      "at": [
+        "providence-day:cost.headline"
+      ]
+    },
+    {
+      "t": "Myers Park, Dilworth, Mint Museum, South Park ও Foxcroft",
+      "of": "80c33895",
+      "at": [
+        "providence-day:cost.cells[0].title"
+      ]
+    },
+    {
+      "t": "2026–27-এ প্রথম সন্তানের যাওয়া-আসা। প্রতিটি ভাইবোন: $1,379। একমুখী: $1,098, অথবা ভাই বা বোনের জন্য $827।",
+      "of": "3b88ac5d",
+      "at": [
+        "providence-day:cost.cells[0].text"
+      ]
+    },
+    {
+      "t": "2026–27-এ প্রথম সন্তানের যাওয়া-আসা। প্রতিটি ভাইবোন: $1,384। একমুখী: $1,113, অথবা ভাই বা বোনের জন্য $830।",
+      "of": "8cf0c567",
+      "at": [
+        "providence-day:cost.cells[1].text"
+      ]
+    },
+    {
+      "t": "Ballantyne, Blakeney ও Stonecrest",
+      "of": "db650b45",
+      "at": [
+        "providence-day:cost.cells[2].title"
+      ]
+    },
+    {
+      "t": "2026–27-এ প্রথম সন্তানের যাওয়া-আসা। প্রতিটি ভাইবোন: $1,507। একমুখী: $1,179, অথবা ভাই বা বোনের জন্য $904।",
+      "of": "e322e2a2",
+      "at": [
+        "providence-day:cost.cells[2].text"
+      ]
+    },
+    {
+      "t": "কার্যক্রমের জন্য বাস",
+      "of": "9c619c22",
+      "at": [
+        "providence-day:cost.cells[3].title",
+        "cannon:cost.cells[6].title"
+      ]
+    },
+    {
+      "t": "2026–27-এর শরৎ বা শীত মৌসুমের জন্য। বসন্তের দাম এখনো প্রকাশিত হয়নি। যে শিক্ষার্থীরা আগেই যাওয়া-আসার জন্য নিবন্ধিত, তাদের কাছ থেকে এই দাম নেওয়া হয় না।",
+      "of": "f8eba105",
+      "at": [
+        "providence-day:cost.cells[3].text"
+      ]
+    },
+    {
+      "t": "আর্থিক সহায়তা",
+      "of": "d9077902",
+      "at": [
+        "providence-day:cost.cells[4].title",
+        "cannon:cost.cells[7].title"
+      ]
+    },
+    {
+      "t": "কিছু বাড়তি খরচের জন্য সহায়তা পাওয়া যেতে পারে, আর স্কুল যেসব খরচের কথা বলে, বাস তার একটি।",
+      "of": "ba058827",
+      "at": [
+        "providence-day:cost.cells[4].text"
+      ]
+    },
+    {
+      "t": "6–12 শ্রেণির শিক্ষার্থীদের জন্য কার্যক্রমের দুটি বাস 5:30 p.m.-এ ক্যাম্পাস ছাড়ে। একটি যায় Freedom Park-এ, অন্যটি Stonecrest-এ।",
+      "of": "45b717f9",
+      "at": [
+        "providence-day:late.headline"
+      ]
+    },
+    {
+      "t": "কার্যক্রমের বাস ছাড়ে",
+      "of": "153ec5e5",
+      "at": [
+        "providence-day:late.entries[0].title"
+      ]
+    },
+    {
+      "t": "দুটিই Dining Hall-এর বেরোনোর পথ থেকে ছাড়ে।",
+      "of": "97d8ef0e",
+      "at": [
+        "providence-day:late.entries[0].text"
+      ]
+    },
+    {
+      "t": "5:45 p.m.",
+      "of": "32928e6c",
+      "at": [
+        "providence-day:late.entries[1].chip.when"
+      ]
+    },
+    {
+      "t": "Freedom Park",
+      "of": "72643faf",
+      "at": [
+        "providence-day:late.entries[1].title"
+      ]
+    },
+    {
+      "t": "মোটামুটি এই সময়ে বাস পৌঁছায়। Myers Park ও Dilworth-এর পরিবারগুলোর জন্য এই স্টপ মাঝামাঝি জায়গায়।",
+      "of": "2fde120b",
+      "at": [
+        "providence-day:late.entries[1].text"
+      ]
+    },
+    {
+      "t": "6:00 p.m.",
+      "of": "62fb090c",
+      "at": [
+        "providence-day:late.entries[2].chip.when"
+      ]
+    },
+    {
+      "t": "মোটামুটি এই সময়ে বাস Regal সিনেমা হলে পৌঁছায়। Blakeney ও Ballantyne-এর পরিবারগুলোর জন্য এই স্টপ মাঝামাঝি জায়গায়।",
+      "of": "e8a146d9",
+      "at": [
+        "providence-day:late.entries[2].text"
+      ]
+    },
+    {
+      "t": "প্রতি মৌসুমে",
+      "of": "d0d81ec5",
+      "at": [
+        "providence-day:late.entries[3].chip.word"
+      ]
+    },
+    {
+      "t": "প্রতি মৌসুমে নতুন করে নিবন্ধন করুন",
+      "of": "219355bf",
+      "at": [
+        "providence-day:late.entries[3].title"
+      ]
+    },
+    {
+      "t": "শরৎ, শীত ও বসন্ত প্রতিটির জন্য নতুন নিবন্ধন লাগে, এমনকি যে শিক্ষার্থীরা আগে থেকেই নিয়মিত রুটে যাতায়াত করে তাদেরও।",
+      "of": "eb919a0d",
+      "at": [
+        "providence-day:late.entries[3].text"
+      ]
+    },
+    {
+      "t": "দল বাছাই",
+      "of": "68ceeff3",
+      "at": [
+        "providence-day:late.entries[4].chip.word"
+      ]
+    },
+    {
+      "t": "অপেক্ষা করলে অসুবিধা নেই",
+      "of": "f2f1e242",
+      "at": [
+        "providence-day:late.entries[4].title"
+      ]
+    },
+    {
+      "t": "পরিবারগুলো দল বাছাইয়ের পরে নিবন্ধন করতে পারে। শিক্ষার্থী দলে সুযোগ না পেলে স্কুলকে জানান, তাহলে কোনো খরচ লাগবে না। আপনি মৌসুমের জন্য টাকা দিলে, আপনার সন্তান বাসে যাওয়া বন্ধ করলেও পুরো ফি দিতে হবে।",
+      "of": "51519217",
+      "at": [
+        "providence-day:late.entries[4].text"
+      ]
+    },
+    {
+      "t": "পরিবারগুলো একটি অনলাইন ফর্মে নিবন্ধন করে, আর কিছু রুট এরই মধ্যে ভরে গেছে। স্কুল কোনো শেষ তারিখ দেয় না।",
+      "of": "98895723",
+      "at": [
+        "providence-day:signup.headline"
+      ]
+    },
+    {
+      "t": "অনলাইন",
+      "of": "d9867a4a",
+      "at": [
+        "providence-day:signup.entries[0].chip.word"
+      ]
+    },
+    {
+      "t": "কোথায় নিবন্ধন করবেন",
+      "of": "e6ebe3c6",
+      "at": [
+        "providence-day:signup.entries[0].title",
+        "cannon:signup.entries[0].title"
+      ]
+    },
+    {
+      "t": "Transportation পাতায় দেওয়া লিংকের ফর্মটি ব্যবহার করুন। আপনার সন্তানের স্টুডেন্ট আইডি নম্বর লাগবে, যা Charger Commons-এর যোগাযোগ কার্ডে আছে।",
+      "of": "f45770eb",
+      "at": [
+        "providence-day:signup.entries[0].text"
+      ]
+    },
+    {
+      "t": "অপেক্ষমাণ তালিকা",
+      "of": "786cc3a8",
+      "at": [
+        "providence-day:signup.entries[1].chip.word"
+      ]
+    },
+    {
+      "t": "কিছু রুট ভরে গেছে",
+      "of": "f9a63500",
+      "at": [
+        "providence-day:signup.entries[1].title"
+      ]
+    },
+    {
+      "t": "2026 সালের ডিসেম্বরে ফর্মে Myers Park ও Dilworth ভর্তি দেখানো ছিল। ভরা রুটের নতুন যাত্রীরা অপেক্ষমাণ তালিকায় যায়।",
+      "of": "e9b3f4a4",
+      "at": [
+        "providence-day:signup.entries[1].text"
+      ]
+    },
+    {
+      "t": "একই দিন",
+      "of": "f3154c99",
+      "at": [
+        "providence-day:signup.entries[2].chip.word"
+      ]
+    },
+    {
+      "t": "স্কুলের উত্তর",
+      "of": "79407cae",
+      "at": [
+        "providence-day:signup.entries[2].title"
+      ]
+    },
+    {
+      "t": "ফর্ম পূরণ করলেই আসন নিশ্চিত হয় না। জায়গা আছে কি না জানাতে স্কুল আপনার সঙ্গে যোগাযোগ করবে, তাই সেদিন কোনো খবর না পেলে নিজে যোগাযোগ করুন।",
+      "of": "5edce71e",
+      "at": [
+        "providence-day:signup.entries[2].text"
+      ]
+    },
+    {
+      "t": "বিল",
+      "of": "d1c09b3c",
+      "at": [
+        "providence-day:signup.entries[3].chip.word"
+      ]
+    },
+    {
+      "t": "একবারে বা মাসে মাসে টাকা দিন",
+      "of": "08ef2a06",
+      "at": [
+        "providence-day:signup.entries[3].title"
+      ]
+    },
+    {
+      "t": "ফি আপনার Blackbaud অ্যাকাউন্টে যোগ হয়। আপনার সন্তান বাসে যাওয়া বন্ধ করলেও পুরো বছরের টাকা দিতে হয়।",
+      "of": "b1828961",
+      "at": [
+        "providence-day:signup.entries[3].text"
+      ]
+    },
+    {
+      "t": "LOWER SCHOOL",
+      "of": "137dce6a",
+      "at": [
+        "providence-day:signup.entries[4].chip.word"
+      ]
+    },
+    {
+      "t": "সন্তানকে বাস পর্যন্ত পৌঁছে দিন",
+      "of": "78a16e9b",
+      "at": [
+        "providence-day:signup.entries[4].title"
+      ]
+    },
+    {
+      "t": "সকালে সন্তানকে বাসের দরজা পর্যন্ত নিয়ে যান এবং বিকেলে সেখানেই তার সঙ্গে দেখা করুন। নতুন অভিভাবক ও শিশুর দেখাশোনাকারীদের কাছে পরিচয়পত্র চাওয়া হতে পারে।",
+      "of": "aa550544",
+      "at": [
+        "providence-day:signup.entries[4].text"
+      ]
+    },
+    {
+      "t": "যোগাযোগ",
+      "of": "d04dc443",
+      "at": [
+        "providence-day:signup.entries[5].chip.word",
+        "charlotte-country-day:signup.entries[5].chip.word",
+        "cannon:signup.entries[5].chip.word"
+      ]
+    },
+    {
+      "t": "বাস নিয়ে কাকে জিজ্ঞাসা করবেন",
+      "of": "89a0df01",
+      "at": [
+        "providence-day:signup.entries[5].title",
+        "charlotte-country-day:signup.entries[5].title",
+        "cannon:signup.entries[5].title"
+      ]
+    },
+    {
+      "t": "পরিবহন দপ্তর, pds.transportation@providenceday.org.",
+      "of": "0119779a",
+      "at": [
+        "providence-day:signup.entries[5].text"
+      ]
+    },
+    {
+      "t": "পরিবারগুলোকে 7:30 a.m. থেকে 7:50 a.m.-এর মধ্যে পৌঁছাতে বলা হয়। শ্রেণিভেদে ছুটি হয় 1:00 p.m. থেকে 3:10 p.m.-এর মধ্যে।",
+      "of": "9cf7cf15",
+      "at": [
+        "providence-day:carpool.headline"
+      ]
+    },
+    {
+      "t": "সকালে পৌঁছে দেওয়া",
+      "of": "4129b918",
+      "at": [
+        "providence-day:carpool.cells[0].title"
+      ]
+    },
+    {
+      "t": "পরিবারগুলোকে 7:30 a.m. থেকে 7:50 a.m.-এর মধ্যে পৌঁছাতে বলা হয়। সব বিভাগে ক্লাস শুরু হয় 8:00 a.m.-এ।",
+      "of": "b1045658",
+      "at": [
+        "providence-day:carpool.cells[0].text"
+      ]
+    },
+    {
+      "t": "Lower School-এর শ্রেণিকক্ষ খোলে",
+      "of": "66c7b5d6",
+      "at": [
+        "providence-day:carpool.cells[1].title"
+      ]
+    },
+    {
+      "t": "7:50 a.m.",
+      "of": "a9b437c9",
+      "at": [
+        "providence-day:carpool.cells[1].value",
+        "charlotte-country-day:routes.groups[0].rows[0].stops[1].time",
+        "charlotte-country-day:routes.groups[0].rows[1].stops[3].time",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[4].time"
+      ]
+    },
+    {
+      "t": "শিক্ষার্থীরা এই সময়ে নিজেদের শ্রেণিকক্ষে যায়।",
+      "of": "bb0adbdc",
+      "at": [
+        "providence-day:carpool.cells[1].text"
+      ]
+    },
+    {
+      "t": "ট্রানজিশনাল কিন্ডারগার্টেনের ছুটি",
+      "of": "96a08009",
+      "at": [
+        "providence-day:carpool.cells[2].title"
+      ]
+    },
+    {
+      "t": "1:00 p.m.",
+      "of": "19a1fbbd",
+      "at": [
+        "providence-day:carpool.cells[2].value"
+      ]
+    },
+    {
+      "t": "এরপর ফি দিয়ে Extended Day-তে থাকা যায়।",
+      "of": "d4d30a0d",
+      "at": [
+        "providence-day:carpool.cells[2].text",
+        "providence-day:carpool.cells[3].text"
+      ]
+    },
+    {
+      "t": "কিন্ডারগার্টেনের ছুটি",
+      "of": "7bfa2b91",
+      "at": [
+        "providence-day:carpool.cells[3].title"
+      ]
+    },
+    {
+      "t": "2:00 p.m.",
+      "of": "66a9ead0",
+      "at": [
+        "providence-day:carpool.cells[3].value"
+      ]
+    },
+    {
+      "t": "1–5 শ্রেণির ছুটি",
+      "of": "fa24de7b",
+      "at": [
+        "providence-day:carpool.cells[4].title"
+      ]
+    },
+    {
+      "t": "2:50 p.m.",
+      "of": "e2f272df",
+      "at": [
+        "providence-day:carpool.cells[4].value"
+      ]
+    },
+    {
+      "t": "18 ডিসেম্বর 2026 ও 25 মে 2027 তারিখে TK থেকে 5 শ্রেণি পর্যন্ত দুপুর বারোটায় ছুটি হয়।",
+      "of": "8852ee5d",
+      "at": [
+        "providence-day:carpool.cells[4].text"
+      ]
+    },
+    {
+      "t": "6–12 শ্রেণির ছুটি",
+      "of": "2f06bc56",
+      "at": [
+        "providence-day:carpool.cells[5].title"
+      ]
+    },
+    {
+      "t": "3:10 p.m.",
+      "of": "019c092c",
+      "at": [
+        "providence-day:carpool.cells[5].value"
+      ]
+    },
+    {
+      "t": "দিনের শেষ ক্লাস শেষ হওয়ার সময়।",
+      "of": "8158fb5e",
+      "at": [
+        "providence-day:carpool.cells[5].text"
+      ]
+    },
+    {
+      "t": "কারপুলের লাইন",
+      "of": "44d38447",
+      "at": [
+        "providence-day:carpool.cells[6].title"
+      ]
+    },
+    {
+      "t": "প্রতিটি বিভাগের শিক্ষার্থীরা কোথায় গাড়িতে ওঠে বা লাইনটি কীভাবে চলে, উন্মুক্ত পাতাগুলোতে তা বলা নেই।",
+      "of": "de2bf8bc",
+      "at": [
+        "providence-day:carpool.cells[6].text"
+      ]
+    },
+    {
+      "t": "কারপুলের লাইন কীভাবে চলে, প্রতিটি বিভাগের শিক্ষার্থীরা কোথায় গাড়িতে ওঠে, আর গাড়ির জন্য কি ট্যাগ লাগে?",
+      "of": "d32e37c2",
+      "at": [
+        "providence-day:carpool.cells[6].question"
+      ]
+    },
+    {
+      "t": "গাড়ি চালানো শিক্ষার্থী",
+      "of": "a2697e17",
+      "at": [
+        "providence-day:carpool.cells[7].title",
+        "charlotte-country-day:carpool.cells[9].title",
+        "cannon:carpool.cells[9].title"
+      ]
+    },
+    {
+      "t": "কোন শ্রেণির শিক্ষার্থীরা গাড়ি চালিয়ে আসতে পারে, বা পার্কিং পারমিট লাগে কি না, উন্মুক্ত পাতাগুলোতে তা বলা নেই।",
+      "of": "958df961",
+      "at": [
+        "providence-day:carpool.cells[7].text",
+        "cannon:carpool.cells[9].text"
+      ]
+    },
+    {
+      "t": "কোন শ্রেণির শিক্ষার্থীরা গাড়ি চালিয়ে স্কুলে আসতে পারে, আর পার্কিং পারমিট কি লাগে? লাগলে খরচ কত?",
+      "of": "bc7256b8",
+      "at": [
+        "providence-day:carpool.cells[7].question",
+        "cannon:carpool.cells[9].question"
+      ]
+    },
+    {
+      "t": "এই সময়গুলো স্কুলের এমন একটি সময়সূচি থেকে নেওয়া, যাতে কোনো তারিখ নেই, তাই প্রথম দিনের আগে মিলিয়ে নিন।",
+      "of": "e125f584",
+      "at": [
+        "providence-day:carpool.note"
+      ]
+    },
+    {
+      "t": "স্কুল পরিদর্শন বা ভর্তি-সংক্রান্ত ফোনালাপে জিজ্ঞেস করার মতো ভালো কিছু প্রশ্ন।",
+      "of": "12e85596",
+      "at": [
+        "providence-day:ask.headline",
+        "charlotte-country-day:ask.headline",
+        "cannon:ask.headline"
+      ]
+    },
+    {
+      "t": "South Park-এর বাস কি বিকেলে চলে? Transportation পাতায় 3:40 p.m. সময় দেওয়া আছে, কিন্তু নিবন্ধন ফর্মে লেখা আছে “শুধু সকালে” এবং বিকেলের যাত্রীদের Carmel বা Foxcroft-এ পাঠানো হয়।",
+      "of": "e1a57402",
+      "at": [
+        "providence-day:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "নতুন South Park ও Foxcroft রুটটি কি চলছে? Transportation পাতায় বলা আছে, যথেষ্ট আগ্রহ আছে কি না আপনারা এখনো দেখছেন, কিন্তু ফর্মে নিবন্ধন নেওয়া হচ্ছে।",
+      "of": "877c2328",
+      "at": [
+        "providence-day:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "যাওয়া-আসার যাত্রীদের কি কার্যক্রমের বাসের জন্য কিছু দিতে হয়? ফর্মে লেখা আছে এর খরচ $450, “যদি না” শিক্ষার্থী যাওয়া-আসার জন্য নিবন্ধিত থাকে।",
+      "of": "74195a9f",
+      "at": [
+        "providence-day:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "Lower School-এর শিক্ষার্থীরা কি কার্যক্রমের বাসে যেতে পারে? Transportation পাতায় বলা আছে বাস “সব বয়সের শিক্ষার্থীদের” জন্য, কিন্তু ফর্মে লেখা আছে 6 থেকে 12 শ্রেণি।",
+      "of": "d3f78aa1",
+      "at": [
+        "providence-day:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "Myers Park-এ বিকেলের কোন সময়টি Outreach Center-এর জন্য, আর কোনটি Freedom Park-এর জন্য?",
+      "of": "7537f7b6",
+      "at": [
+        "providence-day:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "ট্রানজিশনাল কিন্ডারগার্টেনের ছুটি 1:00 p.m.-এ আর কিন্ডারগার্টেনের 2:00 p.m.-এ। এই শিক্ষার্থীরা বিকেলের বাসের জন্য কোথায় অপেক্ষা করে, আর এর জন্য কি খরচ লাগে?",
+      "of": "68c7d020",
+      "at": [
+        "providence-day:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "আগামী বছরের জন্য বাসের নিবন্ধন কখন শুরু হয়, আর কোনো শেষ তারিখ আছে কি?",
+      "of": "8cf44c15",
+      "at": [
+        "providence-day:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "Myers Park ও Dilworth-এর অপেক্ষমাণ তালিকা কত লম্বা?",
+      "of": "69ea81b9",
+      "at": [
+        "providence-day:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "যে শিক্ষার্থীরা শ্রেণিকক্ষ খোলার আগে 7:30 a.m.-এ পৌঁছায়, তাদের কে দেখাশোনা করেন?",
+      "of": "5138c248",
+      "at": [
+        "providence-day:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "বাস দেরিতে চললে পরিবারগুলো কীভাবে জানতে পারে?",
+      "of": "c856f3d7",
+      "at": [
+        "providence-day:ask.questions[9]",
+        "cannon:ask.questions[12]"
+      ]
+    },
+    {
+      "t": "25 ডিসেম্বর 2026",
+      "of": "bee983c5",
+      "at": [
+        "providence-day:ask.asOf"
+      ]
+    },
+    {
       "t": "Charlotte Country Day-তে যাতায়াত: Myers Park, Charlotte Country Club ও Sugar Creek থেকে বাস চলে, আর একটি শাটল Cannon ও Bissell ক্যাম্পাসকে যুক্ত করে। কার্যক্রমের জন্য দেরির বাস ছাড়ে 5:15 p.m.-এ।",
       "of": "2f442a4e",
       "at": [
@@ -50,13 +882,6 @@
       "at": [
         "charlotte-country-day:stats[2].value",
         "charlotte-country-day:late.entries[2].chip.when"
-      ]
-    },
-    {
-      "t": "কার্যক্রমের জন্য দেরির বাস",
-      "of": "b4e95720",
-      "at": [
-        "charlotte-country-day:stats[2].label"
       ]
     },
     {
@@ -117,15 +942,6 @@
         "charlotte-country-day:routes.groups[0].rows[1].stops[1].time",
         "charlotte-country-day:routes.groups[0].rows[4].stops[2].time",
         "charlotte-country-day:late.entries[0].chip.when"
-      ]
-    },
-    {
-      "t": "7:50 a.m.",
-      "of": "a9b437c9",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[0].stops[1].time",
-        "charlotte-country-day:routes.groups[0].rows[1].stops[3].time",
-        "charlotte-country-day:routes.groups[0].rows[4].stops[4].time"
       ]
     },
     {
@@ -221,14 +1037,6 @@
       "of": "94db6234",
       "at": [
         "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
-      ]
-    },
-    {
-      "t": "7:30 a.m.",
-      "of": "8f2c25ab",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
-        "cannon:carpool.cells[0].value"
       ]
     },
     {
@@ -659,22 +1467,6 @@
       ]
     },
     {
-      "t": "যোগাযোগ",
-      "of": "d04dc443",
-      "at": [
-        "charlotte-country-day:signup.entries[5].chip.word",
-        "cannon:signup.entries[5].chip.word"
-      ]
-    },
-    {
-      "t": "বাস নিয়ে কাকে জিজ্ঞাসা করবেন",
-      "of": "89a0df01",
-      "at": [
-        "charlotte-country-day:signup.entries[5].title",
-        "cannon:signup.entries[5].title"
-      ]
-    },
-    {
       "t": "Business Office (প্রশাসনিক দপ্তর)-এর Lynette Harris, lynette.harris@charlottecountryday.org.",
       "of": "30066607",
       "at": [
@@ -836,14 +1628,6 @@
       ]
     },
     {
-      "t": "গাড়ি চালানো শিক্ষার্থী",
-      "of": "a2697e17",
-      "at": [
-        "charlotte-country-day:carpool.cells[9].title",
-        "cannon:carpool.cells[9].title"
-      ]
-    },
-    {
       "t": "পার্কিং স্টিকারের দাম, শুধু নগদে। 10–12 শ্রেণির লাইসেন্সধারী শিক্ষার্থীরা নম্বর দেওয়া নির্দিষ্ট জায়গা পায়। পার্কিং বা গাড়ি চালানোর নিয়ম ভাঙলে $25 জরিমানা হয়।",
       "of": "ae38889c",
       "at": [
@@ -877,14 +1661,6 @@
       "of": "0c44d1ab",
       "at": [
         "charlotte-country-day:carpool.cells[11].text"
-      ]
-    },
-    {
-      "t": "স্কুল পরিদর্শন বা ভর্তি-সংক্রান্ত ফোনালাপে জিজ্ঞেস করার মতো ভালো কিছু প্রশ্ন।",
-      "of": "12e85596",
-      "at": [
-        "charlotte-country-day:ask.headline",
-        "cannon:ask.headline"
       ]
     },
     {
@@ -979,24 +1755,10 @@
       ]
     },
     {
-      "t": "বাস রুট",
-      "of": "863cd7a1",
-      "at": [
-        "cannon:stats[0].label"
-      ]
-    },
-    {
       "t": "সঙ্গে প্রায় 40টি hub স্টপ",
       "of": "4061df98",
       "at": [
         "cannon:stats[0].note"
-      ]
-    },
-    {
-      "t": "যাওয়া-আসা, প্রথম সন্তান",
-      "of": "56bc515e",
-      "at": [
-        "cannon:stats[1].label"
       ]
     },
     {
@@ -1171,24 +1933,10 @@
       ]
     },
     {
-      "t": "কার্যক্রমের জন্য বাস",
-      "of": "9c619c22",
-      "at": [
-        "cannon:cost.cells[6].title"
-      ]
-    },
-    {
       "t": "2026–27-এ প্রতি খেলার মৌসুমে: শরৎ, শীত বা বসন্ত।",
       "of": "44ef0912",
       "at": [
         "cannon:cost.cells[6].text"
-      ]
-    },
-    {
-      "t": "আর্থিক সহায়তা",
-      "of": "d9077902",
-      "at": [
-        "cannon:cost.cells[7].title"
       ]
     },
     {
@@ -1259,13 +2007,6 @@
       "of": "94591b4b",
       "at": [
         "cannon:signup.entries[0].chip.word"
-      ]
-    },
-    {
-      "t": "কোথায় নিবন্ধন করবেন",
-      "of": "e6ebe3c6",
-      "at": [
-        "cannon:signup.entries[0].title"
       ]
     },
     {
@@ -1500,20 +2241,6 @@
       ]
     },
     {
-      "t": "কোন শ্রেণির শিক্ষার্থীরা গাড়ি চালিয়ে আসতে পারে, বা পার্কিং পারমিট লাগে কি না, উন্মুক্ত পাতাগুলোতে তা বলা নেই।",
-      "of": "958df961",
-      "at": [
-        "cannon:carpool.cells[9].text"
-      ]
-    },
-    {
-      "t": "কোন শ্রেণির শিক্ষার্থীরা গাড়ি চালিয়ে স্কুলে আসতে পারে, আর পার্কিং পারমিট কি লাগে? লাগলে খরচ কত?",
-      "of": "bc7256b8",
-      "at": [
-        "cannon:carpool.cells[9].question"
-      ]
-    },
-    {
       "t": "গাড়ির লাইনের নিয়মগুলো 2025–26-এর জন্য লেখা একটি পাতা থেকে নেওয়া, তখন নির্মাণকাজ চলছিল, যা এখন শেষ হয়েছে। কিছু বদলেছে কি না জিজ্ঞাসা করুন।",
       "of": "6d3ac2db",
       "at": [
@@ -1602,13 +2329,6 @@
       "of": "8d977808",
       "at": [
         "cannon:ask.questions[11]"
-      ]
-    },
-    {
-      "t": "বাস দেরিতে চললে পরিবারগুলো কীভাবে জানতে পারে?",
-      "of": "c856f3d7",
-      "at": [
-        "cannon:ask.questions[12]"
       ]
     },
     {

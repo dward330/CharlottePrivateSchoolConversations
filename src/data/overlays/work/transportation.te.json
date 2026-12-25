@@ -5,6 +5,953 @@
   "note": "Translate each `text` into `t`. Leave `of` and `at` untouched — they are how the overlay is rebuilt and drift-checked.",
   "strings": [
     {
+      "text": "Getting to school at Providence Day: buses pick up in nine areas, from Myers Park and Dilworth to Ballantyne and Blakeney. New this year, a late activity bus leaves at 5:30 pm for grades 6–12.",
+      "of": "cc614198",
+      "at": [
+        "providence-day:lead.strong"
+      ],
+      "t": "Providence Dayలో పాఠశాలకు రావడం: Myers Park, Dilworth నుంచి Ballantyne, Blakeney వరకు తొమ్మిది ప్రాంతాలలో బస్సులు పిల్లలను ఎక్కించుకుంటాయి. ఈ సంవత్సరం కొత్తది: 6–12 తరగతుల కోసం కార్యకలాపాల ఆలస్యపు బస్సు 5:30 p.m.కు బయలుదేరుతుంది."
+    },
+    {
+      "text": "Families register with an online form. Some routes are already full and have a waiting list.",
+      "of": "314b9970",
+      "at": [
+        "providence-day:lead.muted"
+      ],
+      "t": "కుటుంబాలు ఆన్‌లైన్ ఫారంతో నమోదు చేసుకుంటాయి. కొన్ని రూట్లు ఇప్పటికే నిండిపోయాయి, వాటికి వేచి ఉండే జాబితా ఉంది."
+    },
+    {
+      "text": "bus routes",
+      "of": "863cd7a1",
+      "at": [
+        "providence-day:stats[0].label",
+        "cannon:stats[0].label"
+      ],
+      "t": "బస్సు రూట్లు"
+    },
+    {
+      "text": "in nine pickup areas; the South Park and Foxcroft route is new",
+      "of": "ab2c9e10",
+      "at": [
+        "providence-day:stats[0].note"
+      ],
+      "t": "తొమ్మిది ప్రాంతాలలో; South Park, Foxcroft రూట్ కొత్తది"
+    },
+    {
+      "text": "round trip, first child",
+      "of": "56bc515e",
+      "at": [
+        "providence-day:stats[1].label",
+        "cannon:stats[1].label"
+      ],
+      "t": "రాను పోను, మొదటి బిడ్డ"
+    },
+    {
+      "text": "lowest 2026–27 fare; the highest is $1,965",
+      "of": "93d29984",
+      "at": [
+        "providence-day:stats[1].note"
+      ],
+      "t": "2026–27లో అతి తక్కువ ఛార్జీ; అత్యధికం $1,965"
+    },
+    {
+      "text": "5:30 pm",
+      "of": "eebd6470",
+      "at": [
+        "providence-day:stats[2].value",
+        "providence-day:late.entries[0].chip.when"
+      ],
+      "t": "5:30 p.m."
+    },
+    {
+      "text": "late activity bus",
+      "of": "b4e95720",
+      "at": [
+        "providence-day:stats[2].label",
+        "charlotte-country-day:stats[2].label"
+      ],
+      "t": "కార్యకలాపాల కోసం ఆలస్యపు బస్సు"
+    },
+    {
+      "text": "for grades 6–12, with two stops",
+      "of": "48681f23",
+      "at": [
+        "providence-day:stats[2].note"
+      ],
+      "t": "6–12 తరగతులకు, రెండు స్టాప్‌లతో"
+    },
+    {
+      "text": "7:30 am",
+      "of": "8f2c25ab",
+      "at": [
+        "providence-day:stats[3].value",
+        "providence-day:carpool.cells[0].value",
+        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
+        "cannon:carpool.cells[0].value"
+      ],
+      "t": "7:30 a.m."
+    },
+    {
+      "text": "morning drop-off begins",
+      "of": "35637bca",
+      "at": [
+        "providence-day:stats[3].label"
+      ],
+      "t": "ఉదయం దింపడం మొదలవుతుంది"
+    },
+    {
+      "text": "families are asked to arrive by 7:50 am",
+      "of": "4ec94136",
+      "at": [
+        "providence-day:stats[3].note"
+      ],
+      "t": "కుటుంబాలను 7:50 a.m. లోపు రమ్మని కోరుతారు"
+    },
+    {
+      "text": "Providence Day offers 8 bus routes in nine areas. Each area has its own morning pickup spot, and most have an afternoon drop-off time too.",
+      "of": "560d3763",
+      "at": [
+        "providence-day:routes.headline"
+      ],
+      "t": "Providence Day తొమ్మిది ప్రాంతాలలో 8 బస్సు రూట్లు అందిస్తుంది. ప్రతి ప్రాంతానికి ఉదయం బస్సు ఎక్కే చోటు వేరుగా ఉంటుంది, చాలా ప్రాంతాలకు మధ్యాహ్నం దిగే సమయం కూడా ఉంటుంది."
+    },
+    {
+      "text": "Pickup areas and times",
+      "of": "66c7a834",
+      "at": [
+        "providence-day:routes.areas[0].name"
+      ],
+      "t": "బస్సు ఎక్కే ప్రాంతాలు, సమయాలు"
+    },
+    {
+      "text": "Myers Park",
+      "of": "7e99ea97",
+      "at": [
+        "providence-day:routes.areas[0].rows[0].name"
+      ],
+      "t": "Myers Park"
+    },
+    {
+      "text": "Morning pickup is at the country club parking lot at 7:20 am. Afternoon drop-off is at the Outreach Center or Freedom Park, at 3:30 pm or 3:40 pm.",
+      "of": "dc77c84f",
+      "at": [
+        "providence-day:routes.areas[0].rows[0].text"
+      ],
+      "t": "ఉదయం country club పార్కింగ్ స్థలంలో 7:20 a.m.కు ఎక్కాలి. మధ్యాహ్నం Outreach Center వద్ద లేదా Freedom Park వద్ద, 3:30 p.m.కు లేదా 3:40 p.m.కు దిగుతారు."
+    },
+    {
+      "text": "Dilworth",
+      "of": "dc42167e",
+      "at": [
+        "providence-day:routes.areas[0].rows[1].name"
+      ],
+      "t": "Dilworth"
+    },
+    {
+      "text": "Pickup 7:15 am, drop-off 3:35 pm. The bus stops in the parking lot at Dilworth Road and Arosa Avenue.",
+      "of": "4df90b25",
+      "at": [
+        "providence-day:routes.areas[0].rows[1].text"
+      ],
+      "t": "ఎక్కడం 7:15 a.m.కు, దిగడం 3:35 p.m.కు. బస్సు Dilworth Road, Arosa Avenue వద్ద ఉన్న పార్కింగ్ స్థలంలో ఆగుతుంది."
+    },
+    {
+      "text": "Mint Museum",
+      "of": "77400957",
+      "at": [
+        "providence-day:routes.areas[0].rows[2].name"
+      ],
+      "t": "Mint Museum"
+    },
+    {
+      "text": "Morning only, on Randolph Road: pickup 7:25 am. In the afternoon, riders get off at the Myers Park Outreach Center.",
+      "of": "68c4f058",
+      "at": [
+        "providence-day:routes.areas[0].rows[2].text"
+      ],
+      "t": "ఉదయం మాత్రమే, Randolph Roadపై: ఎక్కడం 7:25 a.m.కు. మధ్యాహ్నం ప్రయాణికులు Myers Parkలోని Outreach Center వద్ద దిగుతారు."
+    },
+    {
+      "text": "Ballantyne",
+      "of": "b95cd961",
+      "at": [
+        "providence-day:routes.areas[0].rows[3].name"
+      ],
+      "t": "Ballantyne"
+    },
+    {
+      "text": "Pickup 7:00 am, drop-off 3:50 pm.",
+      "of": "4097f118",
+      "at": [
+        "providence-day:routes.areas[0].rows[3].text"
+      ],
+      "t": "ఎక్కడం 7:00 a.m.కు, దిగడం 3:50 p.m.కు."
+    },
+    {
+      "text": "Carmel",
+      "of": "0614568d",
+      "at": [
+        "providence-day:routes.areas[0].rows[4].name",
+        "providence-day:cost.cells[1].title"
+      ],
+      "t": "Carmel"
+    },
+    {
+      "text": "Pickup 7:15 am, drop-off 3:35 pm, at 5815 Carmel Road.",
+      "of": "802bb2e3",
+      "at": [
+        "providence-day:routes.areas[0].rows[4].text"
+      ],
+      "t": "ఎక్కడం 7:15 a.m.కు, దిగడం 3:35 p.m.కు, 5815 Carmel Road వద్ద."
+    },
+    {
+      "text": "Blakeney",
+      "of": "be4e4c02",
+      "at": [
+        "providence-day:routes.areas[0].rows[5].name"
+      ],
+      "t": "Blakeney"
+    },
+    {
+      "text": "Pickup 7:00 am, drop-off 3:50 pm, in the parking lot.",
+      "of": "76afc829",
+      "at": [
+        "providence-day:routes.areas[0].rows[5].text"
+      ],
+      "t": "ఎక్కడం 7:00 a.m.కు, దిగడం 3:50 p.m.కు, పార్కింగ్ స్థలంలో."
+    },
+    {
+      "text": "Stonecrest",
+      "of": "9f7d16dd",
+      "at": [
+        "providence-day:routes.areas[0].rows[6].name",
+        "providence-day:late.entries[2].title"
+      ],
+      "t": "Stonecrest"
+    },
+    {
+      "text": "Pickup 7:10 am, drop-off 3:40 pm.",
+      "of": "c961b028",
+      "at": [
+        "providence-day:routes.areas[0].rows[6].text"
+      ],
+      "t": "ఎక్కడం 7:10 a.m.కు, దిగడం 3:40 p.m.కు."
+    },
+    {
+      "text": "South Park",
+      "of": "72ecb986",
+      "at": [
+        "providence-day:routes.areas[0].rows[7].name"
+      ],
+      "t": "South Park"
+    },
+    {
+      "text": "Pickup 7:20 am, on Park S Dr. The sign-up form sends afternoon riders to Carmel or Foxcroft, but the school also lists an afternoon time here, so ask which is right.",
+      "of": "95dac191",
+      "at": [
+        "providence-day:routes.areas[0].rows[7].text"
+      ],
+      "t": "ఎక్కడం 7:20 a.m.కు, Park S Drపై. నమోదు ఫారం మధ్యాహ్నం ప్రయాణికులను Carmel లేదా Foxcroftకు పంపుతుంది, కానీ పాఠశాల ఇక్కడ కూడా ఒక మధ్యాహ్నం సమయం ఇస్తుంది, కాబట్టి ఏది సరైనదో అడగండి."
+    },
+    {
+      "text": "Foxcroft",
+      "of": "91d03702",
+      "at": [
+        "providence-day:routes.areas[0].rows[8].name"
+      ],
+      "t": "Foxcroft"
+    },
+    {
+      "text": "Pickup 7:30 am, drop-off 3:30 pm, on Sedley Road.",
+      "of": "d5a30d92",
+      "at": [
+        "providence-day:routes.areas[0].rows[8].text"
+      ],
+      "t": "ఎక్కడం 7:30 a.m.కు, దిగడం 3:30 p.m.కు, Sedley Roadపై."
+    },
+    {
+      "text": "Times at school",
+      "of": "46b497ea",
+      "at": [
+        "providence-day:routes.areas[0].rows[9].name"
+      ],
+      "t": "పాఠశాల వద్ద సమయాలు"
+    },
+    {
+      "text": "The school does not say when buses reach campus in the morning or leave in the afternoon.",
+      "of": "67dd168d",
+      "at": [
+        "providence-day:routes.areas[0].rows[9].text"
+      ],
+      "t": "ఉదయం బస్సులు క్యాంపస్‌కు ఎప్పుడు చేరుతాయో, మధ్యాహ్నం ఎప్పుడు బయలుదేరుతాయో పాఠశాల చెప్పదు."
+    },
+    {
+      "text": "What time does each bus reach school in the morning, and what time does it leave in the afternoon?",
+      "of": "48494e0b",
+      "at": [
+        "providence-day:routes.areas[0].rows[9].question"
+      ],
+      "t": "ప్రతి బస్సు ఉదయం పాఠశాలకు ఎన్ని గంటలకు చేరుతుంది, మధ్యాహ్నం ఎన్ని గంటలకు బయలుదేరుతుంది?"
+    },
+    {
+      "text": "The South Park and Foxcroft route is new for 2026–27, and the school is still confirming that enough families want it.",
+      "of": "0b8e89d5",
+      "at": [
+        "providence-day:routes.note"
+      ],
+      "t": "South Park, Foxcroft రూట్ 2026–27కు కొత్తది, తగినన్ని కుటుంబాలు దాన్ని కోరుకుంటున్నాయో లేదో పాఠశాల ఇంకా నిర్ధారించుకుంటోంది."
+    },
+    {
+      "text": "A year of round trips costs $1,830 to $1,965 for a first child in 2026–27, depending on the area. Brothers and sisters pay less.",
+      "of": "62c4a420",
+      "at": [
+        "providence-day:cost.headline"
+      ],
+      "t": "2026–27లో మొదటి బిడ్డకు ఏడాది పాటు రాను పోను ప్రయాణానికి ప్రాంతాన్ని బట్టి $1,830 నుంచి $1,965 వరకు అవుతుంది. తోబుట్టువులు తక్కువ చెల్లిస్తారు."
+    },
+    {
+      "text": "Myers Park, Dilworth, Mint Museum, South Park and Foxcroft",
+      "of": "80c33895",
+      "at": [
+        "providence-day:cost.cells[0].title"
+      ],
+      "t": "Myers Park, Dilworth, Mint Museum, South Park, Foxcroft"
+    },
+    {
+      "text": "Round trip for a first child in 2026–27. Each sibling: $1,379. One way: $1,098, or $827 for a sibling.",
+      "of": "3b88ac5d",
+      "at": [
+        "providence-day:cost.cells[0].text"
+      ],
+      "t": "2026–27లో మొదటి బిడ్డకు రాను పోను. ఒక్కో తోబుట్టువు: $1,379. ఒక వైపు: $1,098, తోబుట్టువుకు $827."
+    },
+    {
+      "text": "Round trip for a first child in 2026–27. Each sibling: $1,384. One way: $1,113, or $830 for a sibling.",
+      "of": "8cf0c567",
+      "at": [
+        "providence-day:cost.cells[1].text"
+      ],
+      "t": "2026–27లో మొదటి బిడ్డకు రాను పోను. ఒక్కో తోబుట్టువు: $1,384. ఒక వైపు: $1,113, తోబుట్టువుకు $830."
+    },
+    {
+      "text": "Ballantyne, Blakeney and Stonecrest",
+      "of": "db650b45",
+      "at": [
+        "providence-day:cost.cells[2].title"
+      ],
+      "t": "Ballantyne, Blakeney, Stonecrest"
+    },
+    {
+      "text": "Round trip for a first child in 2026–27. Each sibling: $1,507. One way: $1,179, or $904 for a sibling.",
+      "of": "e322e2a2",
+      "at": [
+        "providence-day:cost.cells[2].text"
+      ],
+      "t": "2026–27లో మొదటి బిడ్డకు రాను పోను. ఒక్కో తోబుట్టువు: $1,507. ఒక వైపు: $1,179, తోబుట్టువుకు $904."
+    },
+    {
+      "text": "Activity bus",
+      "of": "9c619c22",
+      "at": [
+        "providence-day:cost.cells[3].title",
+        "cannon:cost.cells[6].title"
+      ],
+      "t": "కార్యకలాపాల కోసం బస్సు"
+    },
+    {
+      "text": "For the fall or winter season in 2026–27. The spring price is not posted yet. Students already signed up for round trips are not charged this price.",
+      "of": "f8eba105",
+      "at": [
+        "providence-day:cost.cells[3].text"
+      ],
+      "t": "2026–27లో శరదృతువు లేదా శీతాకాలపు సీజన్‌కు. వసంతకాలపు ధర ఇంకా ప్రచురించలేదు. రాను పోను ప్రయాణానికి ఇప్పటికే నమోదైన విద్యార్థుల నుంచి ఈ ధర వసూలు చేయరు."
+    },
+    {
+      "text": "Financial aid",
+      "of": "d9077902",
+      "at": [
+        "providence-day:cost.cells[4].title",
+        "cannon:cost.cells[7].title"
+      ],
+      "t": "ఆర్థిక సహాయం"
+    },
+    {
+      "text": "Aid may be available for some extra costs, and the bus is one of the costs the school lists.",
+      "of": "ba058827",
+      "at": [
+        "providence-day:cost.cells[4].text"
+      ],
+      "t": "కొన్ని అదనపు ఖర్చులకు సహాయం అందుబాటులో ఉండవచ్చు, పాఠశాల పేర్కొన్న ఖర్చులలో బస్సు ఒకటి."
+    },
+    {
+      "text": "Two activity buses leave campus at 5:30 pm for students in grades 6–12. One goes to Freedom Park and one to Stonecrest.",
+      "of": "45b717f9",
+      "at": [
+        "providence-day:late.headline"
+      ],
+      "t": "6–12 తరగతుల విద్యార్థుల కోసం కార్యకలాపాల బస్సులు రెండు 5:30 p.m.కు క్యాంపస్ నుంచి బయలుదేరుతాయి. ఒకటి Freedom Parkకు, మరొకటి Stonecrestకు వెళ్తుంది."
+    },
+    {
+      "text": "Activity buses leave",
+      "of": "153ec5e5",
+      "at": [
+        "providence-day:late.entries[0].title"
+      ],
+      "t": "కార్యకలాపాల బస్సులు బయలుదేరుతాయి"
+    },
+    {
+      "text": "Both leave from the Dining Hall exit drive.",
+      "of": "97d8ef0e",
+      "at": [
+        "providence-day:late.entries[0].text"
+      ],
+      "t": "రెండూ Dining Hall బయటికి వెళ్లే దారి నుంచి బయలుదేరుతాయి."
+    },
+    {
+      "text": "5:45 pm",
+      "of": "32928e6c",
+      "at": [
+        "providence-day:late.entries[1].chip.when"
+      ],
+      "t": "5:45 p.m."
+    },
+    {
+      "text": "Freedom Park",
+      "of": "72643faf",
+      "at": [
+        "providence-day:late.entries[1].title"
+      ],
+      "t": "Freedom Park"
+    },
+    {
+      "text": "About when the bus arrives. This stop is central for Myers Park and Dilworth families.",
+      "of": "2fde120b",
+      "at": [
+        "providence-day:late.entries[1].text"
+      ],
+      "t": "బస్సు సుమారుగా ఈ సమయానికి చేరుతుంది. Myers Park, Dilworth కుటుంబాలకు ఈ స్టాప్ మధ్యలో ఉంటుంది."
+    },
+    {
+      "text": "6:00 pm",
+      "of": "62fb090c",
+      "at": [
+        "providence-day:late.entries[2].chip.when"
+      ],
+      "t": "6:00 p.m."
+    },
+    {
+      "text": "About when the bus reaches the Regal theater. This stop is central for Blakeney and Ballantyne families.",
+      "of": "e8a146d9",
+      "at": [
+        "providence-day:late.entries[2].text"
+      ],
+      "t": "బస్సు సుమారుగా ఈ సమయానికి Regal సినిమా థియేటర్‌కు చేరుతుంది. Blakeney, Ballantyne కుటుంబాలకు ఈ స్టాప్ మధ్యలో ఉంటుంది."
+    },
+    {
+      "text": "EACH SEASON",
+      "of": "d0d81ec5",
+      "at": [
+        "providence-day:late.entries[3].chip.word"
+      ],
+      "t": "ప్రతి సీజన్"
+    },
+    {
+      "text": "Sign up again every season",
+      "of": "219355bf",
+      "at": [
+        "providence-day:late.entries[3].title"
+      ],
+      "t": "ప్రతి సీజన్‌కు మళ్లీ నమోదు చేసుకోండి"
+    },
+    {
+      "text": "Fall, winter and spring each need a new sign-up, even for students who already ride a regular route.",
+      "of": "eb919a0d",
+      "at": [
+        "providence-day:late.entries[3].text"
+      ],
+      "t": "శరదృతువు, శీతాకాలం, వసంతకాలం ప్రతిదానికీ కొత్త నమోదు కావాలి, ఇప్పటికే సాధారణ రూట్‌లో ప్రయాణించే విద్యార్థులకు కూడా."
+    },
+    {
+      "text": "TRYOUTS",
+      "of": "68ceeff3",
+      "at": [
+        "providence-day:late.entries[4].chip.word"
+      ],
+      "t": "జట్టు ఎంపిక"
+    },
+    {
+      "text": "It is fine to wait",
+      "of": "f2f1e242",
+      "at": [
+        "providence-day:late.entries[4].title"
+      ],
+      "t": "వేచి ఉన్నా ఫర్వాలేదు"
+    },
+    {
+      "text": "Families can sign up after tryouts. If a student does not make the team, tell the school and there is no charge. If you are paying for the season, you owe the full fee even if your child stops riding.",
+      "of": "51519217",
+      "at": [
+        "providence-day:late.entries[4].text"
+      ],
+      "t": "జట్టు ఎంపికల తర్వాత కుటుంబాలు నమోదు చేసుకోవచ్చు. విద్యార్థి జట్టుకు ఎంపిక కాకపోతే పాఠశాలకు చెప్పండి, ఛార్జీ ఉండదు. మీరు సీజన్‌కు చెల్లిస్తుంటే, మీ బిడ్డ బస్సులో వెళ్లడం మానేసినా పూర్తి రుసుము చెల్లించాలి."
+    },
+    {
+      "text": "Families register with an online form, and some routes are already full. The school does not give a deadline.",
+      "of": "98895723",
+      "at": [
+        "providence-day:signup.headline"
+      ],
+      "t": "కుటుంబాలు ఆన్‌లైన్ ఫారంతో నమోదు చేసుకుంటాయి, కొన్ని రూట్లు ఇప్పటికే నిండిపోయాయి. పాఠశాల చివరి తేదీ ఇవ్వదు."
+    },
+    {
+      "text": "ONLINE",
+      "of": "d9867a4a",
+      "at": [
+        "providence-day:signup.entries[0].chip.word"
+      ],
+      "t": "ఆన్‌లైన్"
+    },
+    {
+      "text": "Where to register",
+      "of": "e6ebe3c6",
+      "at": [
+        "providence-day:signup.entries[0].title",
+        "cannon:signup.entries[0].title"
+      ],
+      "t": "ఎక్కడ నమోదు చేసుకోవాలి"
+    },
+    {
+      "text": "Use the form linked from the Transportation page. You need your child’s student ID number, which is on the contact card in Charger Commons.",
+      "of": "f45770eb",
+      "at": [
+        "providence-day:signup.entries[0].text"
+      ],
+      "t": "Transportation పేజీలో లింక్ ఉన్న ఫారం వాడండి. మీ బిడ్డ స్టూడెంట్ ఐడీ నంబర్ కావాలి, అది Charger Commonsలోని సంప్రదింపు కార్డుపై ఉంటుంది."
+    },
+    {
+      "text": "WAITLIST",
+      "of": "786cc3a8",
+      "at": [
+        "providence-day:signup.entries[1].chip.word"
+      ],
+      "t": "వేచి ఉండే జాబితా"
+    },
+    {
+      "text": "Some routes are full",
+      "of": "f9a63500",
+      "at": [
+        "providence-day:signup.entries[1].title"
+      ],
+      "t": "కొన్ని రూట్లు నిండిపోయాయి"
+    },
+    {
+      "text": "In December 2026 the form listed Myers Park and Dilworth as full. New riders on a full route go on a waiting list.",
+      "of": "e9b3f4a4",
+      "at": [
+        "providence-day:signup.entries[1].text"
+      ],
+      "t": "డిసెంబర్ 2026లో Myers Park, Dilworth నిండిపోయాయని ఫారం చూపింది. నిండిన రూట్‌లో కొత్త ప్రయాణికులు వేచి ఉండే జాబితాలోకి వెళ్తారు."
+    },
+    {
+      "text": "SAME DAY",
+      "of": "f3154c99",
+      "at": [
+        "providence-day:signup.entries[2].chip.word"
+      ],
+      "t": "అదే రోజు"
+    },
+    {
+      "text": "Hearing back",
+      "of": "79407cae",
+      "at": [
+        "providence-day:signup.entries[2].title"
+      ],
+      "t": "పాఠశాల నుంచి సమాధానం"
+    },
+    {
+      "text": "Filling in the form does not hold a seat. The school will contact you about space, so get in touch if you hear nothing that day.",
+      "of": "5edce71e",
+      "at": [
+        "providence-day:signup.entries[2].text"
+      ],
+      "t": "ఫారం నింపినంత మాత్రాన సీటు ఖాయం కాదు. చోటు ఉందో లేదో చెప్పడానికి పాఠశాల మిమ్మల్ని సంప్రదిస్తుంది, కాబట్టి ఆ రోజు ఏమీ తెలియకపోతే మీరే సంప్రదించండి."
+    },
+    {
+      "text": "BILLING",
+      "of": "d1c09b3c",
+      "at": [
+        "providence-day:signup.entries[3].chip.word"
+      ],
+      "t": "బిల్లింగ్"
+    },
+    {
+      "text": "Pay once or monthly",
+      "of": "08ef2a06",
+      "at": [
+        "providence-day:signup.entries[3].title"
+      ],
+      "t": "ఒకేసారి లేదా నెలనెలా చెల్లించండి"
+    },
+    {
+      "text": "The fee goes on your Blackbaud account. You owe the full year even if your child stops riding.",
+      "of": "b1828961",
+      "at": [
+        "providence-day:signup.entries[3].text"
+      ],
+      "t": "రుసుము మీ Blackbaud ఖాతాలో చేరుతుంది. మీ బిడ్డ బస్సులో వెళ్లడం మానేసినా పూర్తి సంవత్సరానికి చెల్లించాలి."
+    },
+    {
+      "text": "LOWER SCHOOL",
+      "of": "137dce6a",
+      "at": [
+        "providence-day:signup.entries[4].chip.word"
+      ],
+      "t": "LOWER SCHOOL"
+    },
+    {
+      "text": "Walk your child to the bus",
+      "of": "78a16e9b",
+      "at": [
+        "providence-day:signup.entries[4].title"
+      ],
+      "t": "మీ బిడ్డను బస్సు వరకు తీసుకెళ్లండి"
+    },
+    {
+      "text": "Bring your child to the bus door in the morning and meet them there in the afternoon. New parents and babysitters may be asked for ID.",
+      "of": "aa550544",
+      "at": [
+        "providence-day:signup.entries[4].text"
+      ],
+      "t": "ఉదయం మీ బిడ్డను బస్సు తలుపు వరకు తీసుకురండి, మధ్యాహ్నం అక్కడే కలవండి. కొత్త తల్లిదండ్రులను, పిల్లల సంరక్షకులను గుర్తింపు కార్డు అడగవచ్చు."
+    },
+    {
+      "text": "CONTACT",
+      "of": "d04dc443",
+      "at": [
+        "providence-day:signup.entries[5].chip.word",
+        "charlotte-country-day:signup.entries[5].chip.word",
+        "cannon:signup.entries[5].chip.word"
+      ],
+      "t": "సంప్రదింపు"
+    },
+    {
+      "text": "Who to ask about the bus",
+      "of": "89a0df01",
+      "at": [
+        "providence-day:signup.entries[5].title",
+        "charlotte-country-day:signup.entries[5].title",
+        "cannon:signup.entries[5].title"
+      ],
+      "t": "బస్సు గురించి ఎవరిని అడగాలి"
+    },
+    {
+      "text": "The transportation office, pds.transportation@providenceday.org.",
+      "of": "0119779a",
+      "at": [
+        "providence-day:signup.entries[5].text"
+      ],
+      "t": "రవాణా కార్యాలయం, pds.transportation@providenceday.org."
+    },
+    {
+      "text": "Families are asked to arrive between 7:30 am and 7:50 am. The end of the day runs from 1:00 pm to 3:10 pm, depending on the grade.",
+      "of": "9cf7cf15",
+      "at": [
+        "providence-day:carpool.headline"
+      ],
+      "t": "కుటుంబాలను 7:30 a.m., 7:50 a.m. మధ్య రమ్మని కోరుతారు. తరగతిని బట్టి రోజు 1:00 p.m. నుంచి 3:10 p.m. మధ్య ముగుస్తుంది."
+    },
+    {
+      "text": "Morning drop-off",
+      "of": "4129b918",
+      "at": [
+        "providence-day:carpool.cells[0].title"
+      ],
+      "t": "ఉదయం దింపడం"
+    },
+    {
+      "text": "Families are asked to arrive between 7:30 am and 7:50 am. Class begins at 8:00 am in every division.",
+      "of": "b1045658",
+      "at": [
+        "providence-day:carpool.cells[0].text"
+      ],
+      "t": "కుటుంబాలను 7:30 a.m., 7:50 a.m. మధ్య రమ్మని కోరుతారు. అన్ని విభాగాలలో తరగతులు 8:00 a.m.కు మొదలవుతాయి."
+    },
+    {
+      "text": "Lower School classrooms open",
+      "of": "66c7b5d6",
+      "at": [
+        "providence-day:carpool.cells[1].title"
+      ],
+      "t": "Lower School తరగతి గదులు తెరుస్తారు"
+    },
+    {
+      "text": "7:50 am",
+      "of": "a9b437c9",
+      "at": [
+        "providence-day:carpool.cells[1].value",
+        "charlotte-country-day:routes.groups[0].rows[0].stops[1].time",
+        "charlotte-country-day:routes.groups[0].rows[1].stops[3].time",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[4].time"
+      ],
+      "t": "7:50 a.m."
+    },
+    {
+      "text": "Students go to their classrooms at this time.",
+      "of": "bb0adbdc",
+      "at": [
+        "providence-day:carpool.cells[1].text"
+      ],
+      "t": "ఈ సమయానికి విద్యార్థులు తమ తరగతి గదులకు వెళ్తారు."
+    },
+    {
+      "text": "Transitional Kindergarten ends",
+      "of": "96a08009",
+      "at": [
+        "providence-day:carpool.cells[2].title"
+      ],
+      "t": "ట్రాన్సిషనల్ కిండర్‌గార్టెన్ ముగుస్తుంది"
+    },
+    {
+      "text": "1:00 pm",
+      "of": "19a1fbbd",
+      "at": [
+        "providence-day:carpool.cells[2].value"
+      ],
+      "t": "1:00 p.m."
+    },
+    {
+      "text": "Extended Day is available after this for a fee.",
+      "of": "d4d30a0d",
+      "at": [
+        "providence-day:carpool.cells[2].text",
+        "providence-day:carpool.cells[3].text"
+      ],
+      "t": "దీని తర్వాత Extended Day అందుబాటులో ఉంటుంది, దానికి రుసుము ఉంటుంది."
+    },
+    {
+      "text": "Kindergarten ends",
+      "of": "7bfa2b91",
+      "at": [
+        "providence-day:carpool.cells[3].title"
+      ],
+      "t": "కిండర్‌గార్టెన్ ముగుస్తుంది"
+    },
+    {
+      "text": "2:00 pm",
+      "of": "66a9ead0",
+      "at": [
+        "providence-day:carpool.cells[3].value"
+      ],
+      "t": "2:00 p.m."
+    },
+    {
+      "text": "Grades 1–5 end",
+      "of": "fa24de7b",
+      "at": [
+        "providence-day:carpool.cells[4].title"
+      ],
+      "t": "1–5 తరగతులు ముగుస్తాయి"
+    },
+    {
+      "text": "2:50 pm",
+      "of": "e2f272df",
+      "at": [
+        "providence-day:carpool.cells[4].value"
+      ],
+      "t": "2:50 p.m."
+    },
+    {
+      "text": "On December 18, 2026, and May 25, 2027, TK through grade 5 ends at noon.",
+      "of": "8852ee5d",
+      "at": [
+        "providence-day:carpool.cells[4].text"
+      ],
+      "t": "డిసెంబర్ 18, 2026న, మే 25, 2027న TK నుంచి 5వ తరగతి వరకు మధ్యాహ్నం పన్నెండు గంటలకు ముగుస్తాయి."
+    },
+    {
+      "text": "Grades 6–12 end",
+      "of": "2f06bc56",
+      "at": [
+        "providence-day:carpool.cells[5].title"
+      ],
+      "t": "6–12 తరగతులు ముగుస్తాయి"
+    },
+    {
+      "text": "3:10 pm",
+      "of": "019c092c",
+      "at": [
+        "providence-day:carpool.cells[5].value"
+      ],
+      "t": "3:10 p.m."
+    },
+    {
+      "text": "When the last class of the day ends.",
+      "of": "8158fb5e",
+      "at": [
+        "providence-day:carpool.cells[5].text"
+      ],
+      "t": "రోజులోని చివరి తరగతి ముగిసే సమయం."
+    },
+    {
+      "text": "Carpool line",
+      "of": "44d38447",
+      "at": [
+        "providence-day:carpool.cells[6].title"
+      ],
+      "t": "కార్‌పూల్ లైన్"
+    },
+    {
+      "text": "The public pages do not say where each division loads or how the line works.",
+      "of": "de2bf8bc",
+      "at": [
+        "providence-day:carpool.cells[6].text"
+      ],
+      "t": "ఒక్కో విభాగం పిల్లలు ఎక్కడ కారు ఎక్కుతారో, లైన్ ఎలా నడుస్తుందో అందరికీ కనిపించే పేజీలు చెప్పవు."
+    },
+    {
+      "text": "How does the carpool line work, where does each division load, and do we need a car tag?",
+      "of": "d32e37c2",
+      "at": [
+        "providence-day:carpool.cells[6].question"
+      ],
+      "t": "కార్‌పూల్ లైన్ ఎలా నడుస్తుంది, ఒక్కో విభాగం పిల్లలు ఎక్కడ కారు ఎక్కుతారు, కారుకు ట్యాగ్ కావాలా?"
+    },
+    {
+      "text": "Student drivers",
+      "of": "a2697e17",
+      "at": [
+        "providence-day:carpool.cells[7].title",
+        "charlotte-country-day:carpool.cells[9].title",
+        "cannon:carpool.cells[9].title"
+      ],
+      "t": "కారు నడిపే విద్యార్థులు"
+    },
+    {
+      "text": "The public pages do not say which grades may drive, or whether a parking permit is needed.",
+      "of": "958df961",
+      "at": [
+        "providence-day:carpool.cells[7].text",
+        "cannon:carpool.cells[9].text"
+      ],
+      "t": "ఏ తరగతుల విద్యార్థులు కారు నడపవచ్చో, పార్కింగ్ పర్మిట్ అవసరమో కాదో అందరికీ కనిపించే పేజీలు చెప్పవు."
+    },
+    {
+      "text": "Which grades may drive to school, and is a parking permit needed? If so, what does it cost?",
+      "of": "bc7256b8",
+      "at": [
+        "providence-day:carpool.cells[7].question",
+        "cannon:carpool.cells[9].question"
+      ],
+      "t": "ఏ తరగతుల విద్యార్థులు కారు నడుపుకుంటూ పాఠశాలకు రావచ్చు, పార్కింగ్ పర్మిట్ అవసరమా? అవసరమైతే దాని ధర ఎంత?"
+    },
+    {
+      "text": "These times come from a school schedule that has no date on it, so check them before the first day.",
+      "of": "e125f584",
+      "at": [
+        "providence-day:carpool.note"
+      ],
+      "t": "ఈ సమయాలు తేదీ లేని ఒక పాఠశాల షెడ్యూల్ నుంచి వచ్చాయి, కాబట్టి మొదటి రోజుకు ముందే సరిచూసుకోండి."
+    },
+    {
+      "text": "Good questions to bring to a tour or an admissions call.",
+      "of": "12e85596",
+      "at": [
+        "providence-day:ask.headline",
+        "charlotte-country-day:ask.headline",
+        "cannon:ask.headline"
+      ],
+      "t": "పాఠశాల సందర్శనలో లేదా ప్రవేశాల కాల్‌లో అడగడానికి మంచి ప్రశ్నలు."
+    },
+    {
+      "text": "Does the South Park bus run in the afternoon? The Transportation page gives a 3:40 pm time, but the sign-up form says “Morning Only” and sends afternoon riders to Carmel or Foxcroft.",
+      "of": "e1a57402",
+      "at": [
+        "providence-day:ask.questions[0]"
+      ],
+      "t": "South Park బస్సు మధ్యాహ్నం నడుస్తుందా? Transportation పేజీ 3:40 p.m. సమయం ఇస్తుంది, కానీ నమోదు ఫారం “ఉదయం మాత్రమే” అని చెప్పి మధ్యాహ్నం ప్రయాణికులను Carmel లేదా Foxcroftకు పంపుతుంది."
+    },
+    {
+      "text": "Is the new South Park and Foxcroft route running? The Transportation page says you are still checking for enough interest, but the form is taking sign-ups.",
+      "of": "877c2328",
+      "at": [
+        "providence-day:ask.questions[1]"
+      ],
+      "t": "కొత్త South Park, Foxcroft రూట్ నడుస్తోందా? తగినంత ఆసక్తి ఉందో లేదో మీరు ఇంకా చూస్తున్నారని Transportation పేజీ చెబుతుంది, కానీ ఫారం నమోదులు తీసుకుంటోంది."
+    },
+    {
+      "text": "Do round-trip riders pay anything for the activity bus? The form says it costs $450 “unless” a student is signed up for round trips.",
+      "of": "74195a9f",
+      "at": [
+        "providence-day:ask.questions[2]"
+      ],
+      "t": "రాను పోను ప్రయాణికులు కార్యకలాపాల బస్సుకు ఏమైనా చెల్లించాలా? విద్యార్థి రాను పోను ప్రయాణానికి నమోదై ఉంటే “తప్ప” దానికి $450 అవుతుందని ఫారం చెబుతుంది."
+    },
+    {
+      "text": "Can Lower School students ride the activity bus? The Transportation page says buses are for “students of all ages,” but the form says grades 6 to 12.",
+      "of": "d3f78aa1",
+      "at": [
+        "providence-day:ask.questions[3]"
+      ],
+      "t": "Lower School విద్యార్థులు కార్యకలాపాల బస్సులో వెళ్లవచ్చా? బస్సులు “అన్ని వయసుల విద్యార్థుల” కోసం అని Transportation పేజీ చెబుతుంది, కానీ ఫారం 6 నుంచి 12 తరగతులు అంటుంది."
+    },
+    {
+      "text": "In Myers Park, which afternoon time is for the Outreach Center and which is for Freedom Park?",
+      "of": "7537f7b6",
+      "at": [
+        "providence-day:ask.questions[4]"
+      ],
+      "t": "Myers Parkలో ఏ మధ్యాహ్నం సమయం Outreach Centerకు, ఏది Freedom Parkకు?"
+    },
+    {
+      "text": "Transitional Kindergarten ends at 1:00 pm and Kindergarten at 2:00 pm. Where do those students wait for the afternoon bus, and is there a charge?",
+      "of": "68c7d020",
+      "at": [
+        "providence-day:ask.questions[5]"
+      ],
+      "t": "ట్రాన్సిషనల్ కిండర్‌గార్టెన్ 1:00 p.m.కు, కిండర్‌గార్టెన్ 2:00 p.m.కు ముగుస్తాయి. ఆ పిల్లలు మధ్యాహ్నం బస్సు కోసం ఎక్కడ వేచి ఉంటారు, దానికి ఛార్జీ ఉందా?"
+    },
+    {
+      "text": "When does bus registration open for next year, and is there a deadline?",
+      "of": "8cf44c15",
+      "at": [
+        "providence-day:ask.questions[6]"
+      ],
+      "t": "వచ్చే సంవత్సరానికి బస్సు నమోదు ఎప్పుడు మొదలవుతుంది, చివరి తేదీ ఉందా?"
+    },
+    {
+      "text": "How long is the waiting list for Myers Park and Dilworth?",
+      "of": "69ea81b9",
+      "at": [
+        "providence-day:ask.questions[7]"
+      ],
+      "t": "Myers Park, Dilworth కోసం వేచి ఉండే జాబితా ఎంత పొడవుగా ఉంది?"
+    },
+    {
+      "text": "Who watches students who arrive at 7:30 am, before classrooms open?",
+      "of": "5138c248",
+      "at": [
+        "providence-day:ask.questions[8]"
+      ],
+      "t": "తరగతి గదులు తెరవక ముందే 7:30 a.m.కు వచ్చే విద్యార్థులను ఎవరు చూసుకుంటారు?"
+    },
+    {
+      "text": "How do families find out that a bus is running late?",
+      "of": "c856f3d7",
+      "at": [
+        "providence-day:ask.questions[9]",
+        "cannon:ask.questions[12]"
+      ],
+      "t": "బస్సు ఆలస్యంగా నడుస్తోందని కుటుంబాలకు ఎలా తెలుస్తుంది?"
+    },
+    {
+      "text": "December 25, 2026",
+      "of": "bee983c5",
+      "at": [
+        "providence-day:ask.asOf"
+      ],
+      "t": "డిసెంబర్ 25, 2026"
+    },
+    {
       "text": "Getting to school at Charlotte Country Day: buses run from Myers Park, Charlotte Country Club and Sugar Creek, and a shuttle links the Cannon and Bissell campuses. A late activity bus leaves at 5:15 pm.",
       "of": "2f442a4e",
       "at": [
@@ -60,14 +1007,6 @@
         "charlotte-country-day:late.entries[2].chip.when"
       ],
       "t": "5:15 p.m."
-    },
-    {
-      "text": "late activity bus",
-      "of": "b4e95720",
-      "at": [
-        "charlotte-country-day:stats[2].label"
-      ],
-      "t": "కార్యకలాపాల కోసం ఆలస్యపు బస్సు"
     },
     {
       "text": "leaves Bissell Campus, reaching Cornwell Center at 5:55 pm",
@@ -136,16 +1075,6 @@
         "charlotte-country-day:late.entries[0].chip.when"
       ],
       "t": "7:20 a.m."
-    },
-    {
-      "text": "7:50 am",
-      "of": "a9b437c9",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[0].stops[1].time",
-        "charlotte-country-day:routes.groups[0].rows[1].stops[3].time",
-        "charlotte-country-day:routes.groups[0].rows[4].stops[4].time"
-      ],
-      "t": "7:50 a.m."
     },
     {
       "text": "Route #2",
@@ -254,15 +1183,6 @@
         "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
       ],
       "t": "7:15 a.m."
-    },
-    {
-      "text": "7:30 am",
-      "of": "8f2c25ab",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
-        "cannon:carpool.cells[0].value"
-      ],
-      "t": "7:30 a.m."
     },
     {
       "text": "Afternoon routes",
@@ -751,24 +1671,6 @@
       "t": "కుటుంబాలకు ఇమెయిల్ లేదా వాయిస్ మెసేజ్ ద్వారా చెబుతారు, కాబట్టి నమోదైన ఫోన్ నంబర్లు తాజాగా ఉండాలి."
     },
     {
-      "text": "CONTACT",
-      "of": "d04dc443",
-      "at": [
-        "charlotte-country-day:signup.entries[5].chip.word",
-        "cannon:signup.entries[5].chip.word"
-      ],
-      "t": "సంప్రదింపు"
-    },
-    {
-      "text": "Who to ask about the bus",
-      "of": "89a0df01",
-      "at": [
-        "charlotte-country-day:signup.entries[5].title",
-        "cannon:signup.entries[5].title"
-      ],
-      "t": "బస్సు గురించి ఎవరిని అడగాలి"
-    },
-    {
       "text": "Lynette Harris in the Business Office, lynette.harris@charlottecountryday.org.",
       "of": "30066607",
       "at": [
@@ -953,15 +1855,6 @@
       "t": "Middle, Upper School విద్యార్థులను ఎంత ముందుగా దింపవచ్చు, ఎంత ఆలస్యంగా తీసుకెళ్లవచ్చు, Upper School కార్‌పూల్ లైన్ ఎక్కడ ఉంది?"
     },
     {
-      "text": "Student drivers",
-      "of": "a2697e17",
-      "at": [
-        "charlotte-country-day:carpool.cells[9].title",
-        "cannon:carpool.cells[9].title"
-      ],
-      "t": "కారు నడిపే విద్యార్థులు"
-    },
-    {
       "text": "For a parking sticker, cash only. Licensed students in grades 10–12 get a numbered, assigned spot. Breaking a parking or driving rule brings a $25 fine.",
       "of": "ae38889c",
       "at": [
@@ -1001,15 +1894,6 @@
         "charlotte-country-day:carpool.cells[11].text"
       ],
       "t": "18 ఏళ్లలోపు విద్యార్థులు పాఠశాలకు రావడానికి, వెళ్లడానికి వీటిని వాడకూడదు. ఖాతాదారు కూడా వెంట ప్రయాణిస్తేనే అనుమతి, వారి వయసు 18 దాటి ఉండాలి."
-    },
-    {
-      "text": "Good questions to bring to a tour or an admissions call.",
-      "of": "12e85596",
-      "at": [
-        "charlotte-country-day:ask.headline",
-        "cannon:ask.headline"
-      ],
-      "t": "పాఠశాల సందర్శనలో లేదా ప్రవేశాల కాల్‌లో అడగడానికి మంచి ప్రశ్నలు."
     },
     {
       "text": "What does a rider from Sugar Creek pay? The fee table lists Myers Park/Cornwell, Charlotte Country Club and the shuttle only.",
@@ -1116,28 +2000,12 @@
       "t": "కుటుంబాలు My Cannon Portalలో నమోదు చేసుకుంటాయి, ఖాళీ ఉంటేనే సీట్లు దొరుకుతాయి. అందరికీ కనిపించే పేజీలు గడువు తేదీ ఇవ్వవు."
     },
     {
-      "text": "bus routes",
-      "of": "863cd7a1",
-      "at": [
-        "cannon:stats[0].label"
-      ],
-      "t": "బస్సు రూట్లు"
-    },
-    {
       "text": "with nearly 40 hub stops",
       "of": "4061df98",
       "at": [
         "cannon:stats[0].note"
       ],
       "t": "దాదాపు 40 hub స్టాప్‌లతో"
-    },
-    {
-      "text": "round trip, first child",
-      "of": "56bc515e",
-      "at": [
-        "cannon:stats[1].label"
-      ],
-      "t": "రాను పోను, మొదటి బిడ్డ"
     },
     {
       "text": "2026–27 fee; the school lists one price, with no zones",
@@ -1335,28 +2203,12 @@
       "t": "అప్పుడప్పుడు బస్సు ఎక్కే కుటుంబాల కోసం 2026–27లో కొత్తది. ఇది ఒక సీటును కేటాయించి ఉంచుతుంది, రుసుము తిరిగి ఇవ్వబడదు."
     },
     {
-      "text": "Activity bus",
-      "of": "9c619c22",
-      "at": [
-        "cannon:cost.cells[6].title"
-      ],
-      "t": "కార్యకలాపాల కోసం బస్సు"
-    },
-    {
       "text": "Per athletic season in 2026–27: fall, winter or spring.",
       "of": "44ef0912",
       "at": [
         "cannon:cost.cells[6].text"
       ],
       "t": "2026–27లో ఒక్కో క్రీడా సీజన్‌కు: శరదృతువు, శీతాకాలం లేదా వసంతకాలం."
-    },
-    {
-      "text": "Financial aid",
-      "of": "d9077902",
-      "at": [
-        "cannon:cost.cells[7].title"
-      ],
-      "t": "ఆర్థిక సహాయం"
     },
     {
       "text": "Cannon’s financial aid does not cover the bus.",
@@ -1437,14 +2289,6 @@
         "cannon:signup.entries[0].chip.word"
       ],
       "t": "పోర్టల్"
-    },
-    {
-      "text": "Where to register",
-      "of": "e6ebe3c6",
-      "at": [
-        "cannon:signup.entries[0].title"
-      ],
-      "t": "ఎక్కడ నమోదు చేసుకోవాలి"
     },
     {
       "text": "Log in to the My Cannon Portal to sign up, see the hub stops and read the bus policies.",
@@ -1711,22 +2555,6 @@
       "t": "పిడుగుల హెచ్చరిక సమయంలో విద్యార్థులను పంపడం ఆపేస్తారు. పాఠశాల కుటుంబాలకు ఇమెయిల్, ఫోన్, టెక్స్ట్ ద్వారా చెబుతుంది. ట్రాఫిక్ పేరుకుపోతే Dorton Park పార్కింగ్ స్థలంలో వేచి ఉండండి."
     },
     {
-      "text": "The public pages do not say which grades may drive, or whether a parking permit is needed.",
-      "of": "958df961",
-      "at": [
-        "cannon:carpool.cells[9].text"
-      ],
-      "t": "ఏ తరగతుల విద్యార్థులు కారు నడపవచ్చో, పార్కింగ్ పర్మిట్ అవసరమో కాదో అందరికీ కనిపించే పేజీలు చెప్పవు."
-    },
-    {
-      "text": "Which grades may drive to school, and is a parking permit needed? If so, what does it cost?",
-      "of": "bc7256b8",
-      "at": [
-        "cannon:carpool.cells[9].question"
-      ],
-      "t": "ఏ తరగతుల విద్యార్థులు కారు నడుపుకుంటూ పాఠశాలకు రావచ్చు, పార్కింగ్ పర్మిట్ అవసరమా? అవసరమైతే దాని ధర ఎంత?"
-    },
-    {
       "text": "The car-line rules come from a page written for 2025–26, during construction that has since finished. Ask whether anything has changed.",
       "of": "6d3ac2db",
       "at": [
@@ -1829,14 +2657,6 @@
         "cannon:ask.questions[11]"
       ],
       "t": "ఈ సంవత్సరం బస్సు కార్యక్రమాన్ని ఎవరు నడుపుతున్నారు? Transportation పేజీలో సంప్రదింపు వివరాలు లేవు."
-    },
-    {
-      "text": "How do families find out that a bus is running late?",
-      "of": "c856f3d7",
-      "at": [
-        "cannon:ask.questions[12]"
-      ],
-      "t": "బస్సు ఆలస్యంగా నడుస్తోందని కుటుంబాలకు ఎలా తెలుస్తుంది?"
     },
     {
       "text": "December 24, 2026",

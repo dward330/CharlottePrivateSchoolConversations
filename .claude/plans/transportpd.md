@@ -383,3 +383,11 @@ None.
 **Pass 4:** skipped, since nothing was fixed or changed after pass 3.
 
 Fixed, not re-reviewed: none. Open: none.
+
+### Phase 2 (2026-12-25)
+
+- 107 strings per locale in nine locales. `npm run build` passes end to end, `check:live` included.
+- **One defect found in the browser:** in fa and ar the Carmel stop's house number drew on the wrong side of
+  the street name. Both lines were reworded, street first. No check looks for this.
+- The date audit's five English dates per locale from Phase 1 are gone. All four browser audits are clean.
+- The English page did not change, so the design project needed no re-capture.
