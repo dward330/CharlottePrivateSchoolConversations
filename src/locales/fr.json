@@ -1167,14 +1167,18 @@
     "code": {
       "am": "AM",
       "pm": "PM",
-      "notStated": "NON PRÉCISÉ"
+      "notStated": "NON PRÉCISÉ",
+      "morningOnly": "LE MATIN SEULEMENT",
+      "askSchool": "DEMANDER À L’ÉCOLE"
     },
     "legend": {
       "am": "ligne du matin, vers le campus",
       "pm": "ligne de l’après-midi, depuis le campus",
       "neighborhood": "arrêt de quartier",
       "campus": "campus",
-      "notStated": "absent du site de l’école, ce qui ne veut pas dire faux"
+      "notStated": "absent du site de l’école, ce qui ne veut pas dire faux",
+      "stopTime": "une heure de passage",
+      "atSchool": "à l’école : heures d’arrivée et de départ"
     },
     "yourStop": "Votre arrêt",
     "routes_one": "{{count}} ligne",
@@ -1188,6 +1192,25 @@
       "route": "Ligne",
       "noStop": "pas d’arrêt ici",
       "notOnRoute": "pas sur cette ligne"
+    },
+    "pickups": {
+      "morning": "Départ du matin",
+      "atSchool": "À l’école",
+      "afternoon": "Retour de l’après-midi",
+      "tally_one": "{{count}} secteur",
+      "tally_many": "{{count}} de secteurs, du premier départ au dernier",
+      "tally_other": "{{count}} secteurs, du premier départ au dernier",
+      "tallyAfternoon_one": "{{count}} secteur",
+      "tallyAfternoon_many": "{{count}} de secteurs, du premier retour au dernier",
+      "tallyAfternoon_other": "{{count}} secteurs, du premier retour au dernier",
+      "or": "{{a}} ou {{b}}",
+      "sr": {
+        "both": "Départ à {{pickup}}, retour à {{dropoff}}.",
+        "morningOnly": "Départ à {{pickup}}. Pas de retour ici l’après-midi.",
+        "askSchool": "Départ à {{pickup}}. Le retour de l’après-midi n’est pas clair, demandez à l’école.",
+        "pickup": "Départ à {{pickup}}.",
+        "dropoff": "Retour à {{dropoff}}."
+      }
     },
     "asOf": "Recherche à jour au {{date}}."
   },

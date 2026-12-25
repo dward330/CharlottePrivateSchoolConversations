@@ -8406,6 +8406,10 @@ a.cs-college-name:focus-visible {
   .pv-drow-note{grid-column:1}
   .pv-area{padding-bottom:0}
 }
+/* On the smallest phones the band is about 40px wide: "ESCUELA" and "L’ÉCOLE" must not split. */
+@container (max-width:300px){
+  .pv-band-label{letter-spacing:0;padding-inline:0}
+}
 /* Bangla, Telugu, Farsi, Hindi and Arabic stack marks above and below the letters. */
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) :is(.pv-win-label, .pv-band-label){letter-spacing:0;line-height:1.6;padding-top:0}
 /* Places with no published order and no times (plan `transportcannon`): each is an outlined pill

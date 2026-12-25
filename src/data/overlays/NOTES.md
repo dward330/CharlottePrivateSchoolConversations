@@ -4740,3 +4740,25 @@ Words for route, stop, campus and neighborhood are the ones each locale's Transp
 - **The picked stop's name is never translated,** so bn, hi, te and ht put their "at" around the Latin name.
 - **Soft spots for a native reviewer:** ar *الوصلة* for the drawn line and *محطة في الحي* for a neighborhood stop; te *గీత*; ht *kare*
   for a table cell.
+
+## Bus Routes & Stops: the Day chart (`daychart`) — Phase 2, 2026-12-25
+
+11 prose strings per locale, all Providence Day's (`routes.pickups`), and 17 to 25 chrome keys under `transportation.*`
+(plural forms differ). The 18 strings of the old place rows are gone. No other translation changed.
+
+- **Words are the ones the old rows used:** es *recogida / regreso*, fr *départ / retour*, it *ritiro / ritorno*, bn *ওঠা / নামা*,
+  te *ఎక్కడం / దిగడం*, hi *सुबह बस / वापसी*, fa `سوار شدن / پیاده شدن`, ar `الصعود / النزول`. The short ht axis labels say *monte /
+  desann* (the child gets on and off).
+- **"At school" is while the bus is at school,** not a place on the route.
+- **`code.askSchool` is a short "ask the school".** It matches the Ask the School card's title, except in fr, it and ht: that title is
+  "questions to ask the school", which reads oddly as a status and ran past its row at 320px.
+- **A time that ends in "p.m." closes its own sentence.** The component drops the doubled period, so keep the final period in every `sr`
+  string.
+- **`tally` says the order as "from the first pickup to the last"** (es, fr, it) or "earliest first" (the others). ar has six forms.
+- **`5815 Carmel Road`** stays English, except in fa and ar, which put the street first (see `transportpd` above).
+- **Labels must not split at 320px.** The band is about 40px wide there: check es *ESCUELA*, fr *L’ÉCOLE* and te *పాఠశాల* if a label changes.
+
+**Checks:** `check:digits` 0 to review, `check:sepdrift` 0. The leaks report lists only `5815 Carmel Road.`, a KEEP.
+
+**Soft spots for a native reviewer:** ht *kote bis la pase pi bonè an premye*; te *ముందుగా ఎక్కేవి మొదట*; ar `الأبكر صعودًا أولًا`.
+

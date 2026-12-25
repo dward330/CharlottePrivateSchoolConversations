@@ -109,17 +109,161 @@
       ]
     },
     {
-      "t": "Carmel",
-      "of": "0614568d",
+      "t": "7:00 a.m.",
+      "of": "0c2d6c4e",
       "at": [
-        "providence-day:cost.cells[1].title"
+        "providence-day:routes.pickups.rows[0].pickup",
+        "providence-day:routes.pickups.rows[1].pickup",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[1].time"
       ]
     },
     {
-      "t": "Stonecrest",
-      "of": "9f7d16dd",
+      "t": "3:50 p.m.",
+      "of": "4eb19e40",
       "at": [
-        "providence-day:late.entries[2].title"
+        "providence-day:routes.pickups.rows[0].dropoffs[0]",
+        "providence-day:routes.pickups.rows[1].dropoffs[0]",
+        "charlotte-country-day:routes.groups[1].rows[3].stops[2].time",
+        "charlotte-country-day:routes.groups[1].rows[4].stops[2].time"
+      ]
+    },
+    {
+      "t": "পার্কিং লটে।",
+      "of": "e0e38ea8",
+      "at": [
+        "providence-day:routes.pickups.rows[1].detail"
+      ]
+    },
+    {
+      "t": "7:10 a.m.",
+      "of": "e0c93fdd",
+      "at": [
+        "providence-day:routes.pickups.rows[2].pickup",
+        "charlotte-country-day:routes.groups[0].rows[2].stops[0].time"
+      ]
+    },
+    {
+      "t": "3:40 p.m.",
+      "of": "9030d603",
+      "at": [
+        "providence-day:routes.pickups.rows[2].dropoffs[0]",
+        "providence-day:routes.pickups.rows[5].dropoffs[1]",
+        "charlotte-country-day:routes.groups[1].rows[0].stops[3].time"
+      ]
+    },
+    {
+      "t": "5815 Carmel Road.",
+      "of": "0470c232",
+      "at": [
+        "providence-day:routes.pickups.rows[3].detail"
+      ]
+    },
+    {
+      "t": "7:15 a.m.",
+      "of": "94db6234",
+      "at": [
+        "providence-day:routes.pickups.rows[3].pickup",
+        "providence-day:routes.pickups.rows[4].pickup",
+        "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
+      ]
+    },
+    {
+      "t": "3:35 p.m.",
+      "of": "f7b619f3",
+      "at": [
+        "providence-day:routes.pickups.rows[3].dropoffs[0]",
+        "providence-day:routes.pickups.rows[4].dropoffs[0]"
+      ]
+    },
+    {
+      "t": "Dilworth Road ও Arosa Avenue-র পার্কিং লট।",
+      "of": "acd3f0ab",
+      "at": [
+        "providence-day:routes.pickups.rows[4].detail"
+      ]
+    },
+    {
+      "t": "সকালে country club-এর পার্কিং লট থেকে ওঠা।",
+      "of": "8cc79e76",
+      "at": [
+        "providence-day:routes.pickups.rows[5].detail"
+      ]
+    },
+    {
+      "t": "7:20 a.m.",
+      "of": "d0b16d9c",
+      "at": [
+        "providence-day:routes.pickups.rows[5].pickup",
+        "providence-day:routes.pickups.rows[6].pickup",
+        "charlotte-country-day:routes.groups[0].rows[0].stops[0].time",
+        "charlotte-country-day:routes.groups[0].rows[1].stops[1].time",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[2].time",
+        "charlotte-country-day:late.entries[0].chip.when"
+      ]
+    },
+    {
+      "t": "3:30 p.m.",
+      "of": "9384f832",
+      "at": [
+        "providence-day:routes.pickups.rows[5].dropoffs[0]",
+        "providence-day:routes.pickups.rows[8].dropoffs[0]",
+        "charlotte-country-day:routes.groups[1].rows[1].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[2].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[3].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[4].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[5].stops[1].time",
+        "charlotte-country-day:carpool.cells[6].value"
+      ]
+    },
+    {
+      "t": "বিকেলে Myers Park Presbyterian Church-এর Outreach Center বা Freedom Park-এ নামা।",
+      "of": "ff35f08a",
+      "at": [
+        "providence-day:routes.pickups.rows[5].note"
+      ]
+    },
+    {
+      "t": "Park S Dr-এ।",
+      "of": "cb9661a1",
+      "at": [
+        "providence-day:routes.pickups.rows[6].detail"
+      ]
+    },
+    {
+      "t": "নিবন্ধন ফর্ম বিকেলের যাত্রীদের Carmel বা Foxcroft-এ পাঠায়, কিন্তু স্কুল এখানেও বিকেলের একটি সময় দেয়।",
+      "of": "149848be",
+      "at": [
+        "providence-day:routes.pickups.rows[6].note"
+      ]
+    },
+    {
+      "t": "Randolph Road-এ।",
+      "of": "616fb1c4",
+      "at": [
+        "providence-day:routes.pickups.rows[7].detail"
+      ]
+    },
+    {
+      "t": "7:25 a.m.",
+      "of": "1f19b445",
+      "at": [
+        "providence-day:routes.pickups.rows[7].pickup",
+        "charlotte-country-day:routes.groups[0].rows[2].stops[1].time",
+        "charlotte-country-day:routes.groups[0].rows[3].stops[0].time"
+      ]
+    },
+    {
+      "t": "বিকেলে যাত্রীরা Myers Park-এর Outreach Center-এ নামে।",
+      "of": "6c13e2b5",
+      "at": [
+        "providence-day:routes.pickups.rows[7].note"
+      ]
+    },
+    {
+      "t": "Sedley Road-এ।",
+      "of": "3ff48c62",
+      "at": [
+        "providence-day:routes.pickups.rows[8].detail"
       ]
     },
     {
@@ -155,6 +299,13 @@
       "of": "3b88ac5d",
       "at": [
         "providence-day:cost.cells[0].text"
+      ]
+    },
+    {
+      "t": "Carmel",
+      "of": "0614568d",
+      "at": [
+        "providence-day:cost.cells[1].title"
       ]
     },
     {
@@ -255,6 +406,13 @@
       "of": "62fb090c",
       "at": [
         "providence-day:late.entries[2].chip.when"
+      ]
+    },
+    {
+      "t": "Stonecrest",
+      "of": "9f7d16dd",
+      "at": [
+        "providence-day:late.entries[2].title"
       ]
     },
     {
@@ -808,18 +966,6 @@
       ]
     },
     {
-      "t": "7:20 a.m.",
-      "of": "d0b16d9c",
-      "at": [
-        "providence-day:routes.pickups.rows[5].pickup",
-        "providence-day:routes.pickups.rows[6].pickup",
-        "charlotte-country-day:routes.groups[0].rows[0].stops[0].time",
-        "charlotte-country-day:routes.groups[0].rows[1].stops[1].time",
-        "charlotte-country-day:routes.groups[0].rows[4].stops[2].time",
-        "charlotte-country-day:late.entries[0].chip.when"
-      ]
-    },
-    {
       "t": "রুট #2",
       "of": "196106cb",
       "at": [
@@ -846,23 +992,6 @@
       "of": "18610538",
       "at": [
         "charlotte-country-day:routes.groups[0].rows[2].name"
-      ]
-    },
-    {
-      "t": "7:10 a.m.",
-      "of": "e0c93fdd",
-      "at": [
-        "providence-day:routes.pickups.rows[2].pickup",
-        "charlotte-country-day:routes.groups[0].rows[2].stops[0].time"
-      ]
-    },
-    {
-      "t": "7:25 a.m.",
-      "of": "1f19b445",
-      "at": [
-        "providence-day:routes.pickups.rows[7].pickup",
-        "charlotte-country-day:routes.groups[0].rows[2].stops[1].time",
-        "charlotte-country-day:routes.groups[0].rows[3].stops[0].time"
       ]
     },
     {
@@ -896,28 +1025,10 @@
       ]
     },
     {
-      "t": "7:00 a.m.",
-      "of": "0c2d6c4e",
-      "at": [
-        "providence-day:routes.pickups.rows[0].pickup",
-        "providence-day:routes.pickups.rows[1].pickup",
-        "charlotte-country-day:routes.groups[0].rows[4].stops[1].time"
-      ]
-    },
-    {
       "t": "রুট #6",
       "of": "1d610d17",
       "at": [
         "charlotte-country-day:routes.groups[0].rows[5].name"
-      ]
-    },
-    {
-      "t": "7:15 a.m.",
-      "of": "94db6234",
-      "at": [
-        "providence-day:routes.pickups.rows[3].pickup",
-        "providence-day:routes.pickups.rows[4].pickup",
-        "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
       ]
     },
     {
@@ -958,15 +1069,6 @@
       ]
     },
     {
-      "t": "3:40 p.m.",
-      "of": "9030d603",
-      "at": [
-        "providence-day:routes.pickups.rows[2].dropoffs[0]",
-        "providence-day:routes.pickups.rows[5].dropoffs[1]",
-        "charlotte-country-day:routes.groups[1].rows[0].stops[3].time"
-      ]
-    },
-    {
       "t": "রুট #8",
       "of": "1360fd59",
       "at": [
@@ -982,20 +1084,6 @@
         "charlotte-country-day:routes.groups[1].rows[3].stops[0].time",
         "charlotte-country-day:routes.groups[1].rows[4].stops[0].time",
         "charlotte-country-day:routes.groups[1].rows[5].stops[0].time"
-      ]
-    },
-    {
-      "t": "3:30 p.m.",
-      "of": "9384f832",
-      "at": [
-        "providence-day:routes.pickups.rows[5].dropoffs[0]",
-        "providence-day:routes.pickups.rows[8].dropoffs[0]",
-        "charlotte-country-day:routes.groups[1].rows[1].stops[1].time",
-        "charlotte-country-day:routes.groups[1].rows[2].stops[1].time",
-        "charlotte-country-day:routes.groups[1].rows[3].stops[1].time",
-        "charlotte-country-day:routes.groups[1].rows[4].stops[1].time",
-        "charlotte-country-day:routes.groups[1].rows[5].stops[1].time",
-        "charlotte-country-day:carpool.cells[6].value"
       ]
     },
     {
@@ -1026,16 +1114,6 @@
       "of": "f4c0452a",
       "at": [
         "charlotte-country-day:routes.groups[1].rows[3].name"
-      ]
-    },
-    {
-      "t": "3:50 p.m.",
-      "of": "4eb19e40",
-      "at": [
-        "providence-day:routes.pickups.rows[0].dropoffs[0]",
-        "providence-day:routes.pickups.rows[1].dropoffs[0]",
-        "charlotte-country-day:routes.groups[1].rows[3].stops[2].time",
-        "charlotte-country-day:routes.groups[1].rows[4].stops[2].time"
       ]
     },
     {
