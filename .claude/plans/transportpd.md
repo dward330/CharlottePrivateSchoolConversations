@@ -1,7 +1,7 @@
 ---
 name: transportpd
 title: Add Providence Day School to Transportation & Carpool, with one row per pickup area, and correct its activity-bus price and drop-off wording in two other areas
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-25
 branch: feat/transportpd
@@ -377,3 +377,9 @@ None.
 - 1 the R7 line covered round-trip riders, who are not charged: fixed.
 - 2 these notes were missing: fixed.
 - 3 the index row said "$450 a season": fixed.
+
+**Pass 3** (on `12e35740..1c69873e`): 0 found.
+
+**Pass 4:** skipped, since nothing was fixed or changed after pass 3.
+
+Fixed, not re-reviewed: none. Open: none.
