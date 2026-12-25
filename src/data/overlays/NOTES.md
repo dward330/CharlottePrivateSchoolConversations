@@ -4680,3 +4680,18 @@ sport label itself read the same for both. They now say **كرة القدم ال
 الأمريكية بالأعلام (flag football)*. This closes the "untouched lines" noted under batches 6 and 7.
 - **Cannon's "pro footballer" is a soccer player,** so that headline keeps *كرة قدم*. Read the card before changing the word "football".
 - Names stay in English: Mr. Football, NC Football News, Cougar Football.
+
+### The same fix in ht, fa, fr and bn (2026-12-24)
+
+192 more lines, now matching each locale's own site labels (`en.json` "Football" and "Soccer"):
+
+| | American football | soccer |
+|---|---|---|
+| ht | foutbòl ameriken | foutbòl |
+| fa | فوتبال آمریکایی | فوتبال (*فوتبال اروپایی* where both stand side by side) |
+| fr | football américain | soccer |
+| bn | আমেরিকান ফুটবল | সকার |
+
+- Flag football keeps each locale's own term (*flag football*, *فوتبال پرچمی*, *ফ্ল্যাগ ফুটবল*), and Gaelic football is a third sport.
+- English titles a card keeps in English stay as they are: Associate Head Football Coach, Director of Football Ops, Mr. Football.
+- **Soft spot for a native reviewer:** fr *soccer* is the North American word. It was already the site label and the majority form.
