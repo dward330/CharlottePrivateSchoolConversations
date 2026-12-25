@@ -88,7 +88,7 @@ export const charlottePrep: AfterSchoolProgram = {
       },
       {
         label: 'Staff',
-        text: '**Justen Kirchner**, Director of Auxiliary Programs, oversees after school, extended day, studios and summer camp; the staff directory lists **14** After School Program Teachers',
+        text: '**Justen Kirchner**, Director of Auxiliary Programs, oversees after school, extended day, studios and summer camp; the staff includes **14** After School Program Teachers',
       },
     ],
     flags: [],

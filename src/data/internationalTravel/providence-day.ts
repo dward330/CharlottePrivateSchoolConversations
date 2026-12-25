@@ -298,7 +298,7 @@ export const providenceDay: InternationalTravelProgram = {
       },
       {
         lead: 'Earlier years.',
-        text: 'A 2014 school news post describes one teacher\'s three summer art history trips: Italy, France, and Greece and Turkey. It also describes student trips to Southeast Asia, Cambodia, Thailand, South Africa and Morocco.',
+        text: 'In 2014 the school wrote about one teacher\'s three summer art history trips: Italy, France, and Greece and Turkey. It also wrote about student trips to Southeast Asia, Cambodia, Thailand, South Africa and Morocco.',
       },
     ],
     sources: [
@@ -395,7 +395,7 @@ export const providenceDay: InternationalTravelProgram = {
       // B (plan consistency3, PD-S2): the Upper School Global Education page says
       // "two- to four-week exchanges"; the Global Map logs Bermuda as "two separate
       // weeks in March". Both are shown; neither is picked.
-      'Eight partner schools in seven countries, with stays of two to four weeks; the school’s Global Map logs its Bermuda exchange as two separate one-week visits.',
+      'Eight partner schools in seven countries, with stays of two to four weeks. The school’s Global Map shows its Bermuda exchange as two separate one-week visits.',
     intro: {
       strong: 'Individual Round Square exchanges, logged on the Global Map from 2022–23 to 2024–25.',
       muted:
@@ -571,7 +571,7 @@ export const providenceDay: InternationalTravelProgram = {
       strong:
         'Registration for global trips opened October 16, 2026, and closed November 2, when the nonrefundable deposit and any financial aid application were also due.',
       muted:
-        'The first two trip events were on the school\'s Global Education calendar; the other deadlines come from the 2027 trip pages, which the school took down after registration closed. Global trips are for Middle and Upper School students; the GSD events are for Upper School students in the program, who typically begin it in 9th grade. Of the four published 2027 trips, Japan, Iceland and France are for students in grades 9–11 when they register, and Switzerland is for grades 6–8. A nonrefundable deposit is due at registration, and the balance can be paid in full or in two installments. Japan and Iceland take 10 to 16 students, Switzerland 10 to 14 and France 8 to 14, with a waitlist after that. Limited financial aid is available toward one global trip during a student\'s time at Providence Day.',
+        'The first two trip events were on the school\'s Global Education calendar; the other deadlines come from the 2027 trip pages, which were online until registration closed. Global trips are for Middle and Upper School students; the GSD events are for Upper School students in the program, who typically begin it in 9th grade. Of the four published 2027 trips, Japan, Iceland and France are for students in grades 9–11 when they register, and Switzerland is for grades 6–8. A nonrefundable deposit is due at registration, and the balance can be paid in full or in two installments. Japan and Iceland take 10 to 16 students, Switzerland 10 to 14 and France 8 to 14, with a waitlist after that. Limited financial aid is available toward one global trip during a student\'s time at Providence Day.',
     },
     groups: [
       {
@@ -722,7 +722,7 @@ export const providenceDay: InternationalTravelProgram = {
       'Two decades of global firsts, from 2004\'s first signature programs to a 2026 endorsement shared by 11 schools worldwide.',
     intro: {
       strong: 'Providence Day dates its global programs to 2004 and its Global Studies Diploma to 2007,',
-      muted: 'which the school calls the first in the nation — each milestone below as the school states it.',
+      muted: 'which the school calls the first in the nation. The milestones below come from the school.',
     },
     events: [
       {
@@ -798,7 +798,7 @@ export const providenceDay: InternationalTravelProgram = {
         'Providence Day stands out for its credential (the GSD), its Round Square network and the breadth of its reciprocal exchanges.',
       points: [
         'A named second diploma, running since the mid-2000s, with published requirements',
-        'Eight exchange partners, with durations and reciprocity documented year by year',
+        'Eight exchange partners, with the length of each stay and who hosted whom listed year by year',
         'Round Square conferences on four continents abroad in four years',
         'Global learning in every division, TK to 12, with an 11-year language path',
       ],

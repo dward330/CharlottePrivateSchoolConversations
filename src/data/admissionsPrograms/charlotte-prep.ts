@@ -185,7 +185,7 @@ export const charlottePrep: AdmissionsProgram = {
               'Enter your child’s teacher’s and school registrar’s emails in the portal, and the recommendation and transcript forms go to them online. The school does not state how many recommendations it needs.',
           },
           {
-            title: 'Testing — and the instrument changes twice inside this band',
+            title: 'Testing — and the test changes twice inside this band',
             tag: 'by Feb 26',
             tagKind: 'accent',
             detail:
@@ -253,7 +253,7 @@ export const charlottePrep: AdmissionsProgram = {
 
     aid: {
       title: 'Running in parallel: the financial-aid clock',
-      text: 'Tuition assistance is offered for **Kindergarten through 8th grade**, through **Clarity**. It is based on financial need, academic merit and the student’s fit. The school’s aid page gives two deadlines: **January 2** in the main text and **January 15** in its FAQ. So **confirm the date with the Director of Enrollment** before relying on either. Pre-Primary, Primary and TK are not eligible for aid.',
+      text: 'Tuition assistance is offered for **Kindergarten through 8th grade**, through **Clarity**. It is based on financial need, academic merit and the student’s fit. The school’s aid page mentions two deadlines, **January 2** and, in its FAQ, **January 15**. Please **confirm the date with the Director of Enrollment** before relying on either. Pre-Primary, Primary and TK are not eligible for aid.',
       button: 'Financial Aid & Tuition',
     },
 
@@ -320,7 +320,7 @@ export const charlottePrep: AdmissionsProgram = {
         kicker: 'In parallel — the financial aid clock',
         items: [
           'Tuition assistance covers Kindergarten through 8th grade, through Clarity, on need, merit and fit.',
-          'The aid page gives January 2 in its body and January 15 in its FAQ — confirm the date with the Director of Enrollment.',
+          'The school’s aid page mentions both January 2 and January 15, so confirm the date with the Director of Enrollment.',
           'The $300 CAIS testing fee falls due before any aid decision — budget for it separately.',
         ],
       },

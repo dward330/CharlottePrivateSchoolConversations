@@ -336,7 +336,7 @@ export const hickoryGroveChristian: FaithLifeProgram = {
     ],
     note: {
       strong: 'Teams too.',
-      text: 'One goal of the athletics program is to “Disciple Athletes”: “We will strive to have great discipleship on our teams.”',
+      text: 'One goal of the athletics program is to disciple athletes. The school says it will strive to have great discipleship on its teams.',
     },
     sources: [SPIRITUAL, MS, HS, MS_CATALOG, ATHLETICS],
     verify: [
@@ -386,7 +386,7 @@ export const hickoryGroveChristian: FaithLifeProgram = {
 
   families: {
     headline:
-      'What the school’s public pages say about faith when you apply and once you enroll, and what they leave unsaid.',
+      'What the school says about faith when you apply and once you enroll, and what to ask about.',
     groups: [
       {
         name: 'When you apply',
@@ -501,7 +501,7 @@ export const hickoryGroveChristian: FaithLifeProgram = {
         title: 'Global Missions & Language Certificate',
         text: 'Students earn it with three units of a foreign language, honors Bible courses, at least one international mission trip and a missions practicum or internship.',
         muted:
-          'The course catalog adds one more requirement: “Be an active church member of like-minded faith, verified through a positive letter of recommendation by a pastor, preferably the student’s Youth Pastor.”',
+          'There is one more requirement in the course catalog. The student must be an active church member of like-minded faith, verified through a positive letter of recommendation by a pastor, preferably the student’s Youth Pastor.',
       },
       {
         chip: { word: 'all' },

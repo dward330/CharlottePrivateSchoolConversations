@@ -96,7 +96,7 @@ export const covenantDay: AfterSchoolProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'No enrichment-class catalog is public. Registration runs through LionsWeb, which needs a login, so class names, days, grades and fees are not published. Third-party listings name piano/guitar/voice lessons, painting, and an After School Children’s Choir (grades 3–5).',
+        text: 'Families sign up for enrichment classes through LionsWeb, which needs a login. The school does not publish the class names, days, grades or fees. Third-party listings name piano/guitar/voice lessons, painting, and an After School Children’s Choir (grades 3–5).',
       },
     ],
     sources: [
@@ -140,7 +140,7 @@ export const covenantDay: AfterSchoolProgram = {
     ],
     aside: {
       title: 'The school’s own annual table is the cheaper way to buy it.',
-      text: 'Priced for 10 months, one session five days a week is **$2,232** (vs. $2,480 at 10× monthly) and the full three-session, five-day JK/K stack is **$6,696** — the half-rate August and December are baked in. Before-school care from 7:30 a.m. is free either way.',
+      text: 'Priced for 10 months, one session five days a week is **$2,232** (vs. $2,480 at 10× monthly) and all three JK/K sessions, five days a week, are **$6,696**. Both prices already include the half-rate August and December. Before-school care from 7:30 a.m. is free either way.',
     },
     fees: [
       { label: 'Drop-in', value: '$20 / session' },
@@ -155,7 +155,7 @@ export const covenantDay: AfterSchoolProgram = {
     flags: [
       {
         kind: 'estimate',
-        text: 'Multi-session monthly totals (e.g. **$744/mo** for JK/K to 6:00) are derived by adding together the school’s published per-session rates. The school’s own published figure for that arrangement is the annual **$6,696**. The single-session prices are the school’s own published figures.',
+        text: 'We added up the school’s per-session rates to get the multi-session monthly totals (e.g. **$744/mo** for JK/K to 6:00). The figure the school publishes for that arrangement is the annual **$6,696**. The single-session prices come straight from the school.',
       },
       {
         kind: 'verify',
@@ -172,7 +172,7 @@ export const covenantDay: AfterSchoolProgram = {
 
   verdict: {
     headline:
-      'An unusually parent-friendly entry price — free morning care, $20 drop-ins — with a session system that triples the cost for the youngest families.',
+      'An unusually parent-friendly entry price — free morning care, $20 drop-ins — with a session system that triples the cost for families with the youngest children.',
     subhead:
       'Care runs until 6:00 p.m. The one real gap is that you need a login to see the enrichment classes.',
     strengths: [

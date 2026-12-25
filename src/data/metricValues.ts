@@ -272,7 +272,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'hickory-grove-christian': {
         kind: 'scope',
-        text: 'Counted from the school’s own 92-page 2026-2027 Course Selection Catalog. A subject taught at College Preparatory, Honors and AP counts once per level, matching how the catalog lists them and how the other schools here are counted. The catalog holds 177 course records and 117 distinct title strings, but its Comprehensive List of Electives re-lists courses already filed under their home departments, and five of those re-listings differ only in spelling — so 112 is the count of real courses.',
+        text: 'Counted from the school’s own 92-page 2026-2027 Course Selection Catalog. A subject taught at College Preparatory, Honors and AP counts once per level, matching how the catalog lists them and how the other schools here are counted. The catalog holds 177 course records and 117 titles. Its Comprehensive List of Electives repeats courses from their home departments, five of them spelled a little differently. We count each course once, for 112.',
       },
     },
   },
@@ -311,7 +311,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       cannon: {
         kind: 'scope',
-        text: 'From the 2026–27 catalog. The 2026–27 School Profile gives the same total of 27 but splits it 15 AP + 12 AT. It labels the business course AP, omits AT: English Seminar and Inquiry and adds AT: Design Thinking for Entrepreneurship. It also calls AT: English Language and Composition “American Language and Composition”. The AT courses carry the same weight as an AP.',
+        text: 'From the 2026–27 catalog. The 2026–27 School Profile gives the same total of 27 but splits it 15 AP + 12 AT. In the profile the business course is an AP, and AT: Design Thinking for Entrepreneurship takes the place of AT: English Seminar and Inquiry. AT: English Language and Composition appears there as “American Language and Composition”. The AT courses carry the same weight as an AP.',
       },
       'charlotte-country-day': {
         kind: 'scope',
@@ -330,7 +330,7 @@ export const VALUE_METRICS: ValueMetric[] = [
         // VERIFY (dev note, 2026-12-03): the rebuilt site's own tiles disagree —
         // "30+" (/academics), "31" (/academics/upper-school), "29" (electives page);
         // the department tallies sum to 30, as does the Course of Study.
-        text: '30 AP courses are described in the 2026–27 catalog. The school’s web pages give 29, 30+ and 31 in different places.',
+        text: '30 AP courses are described in the 2026–27 catalog. You may also see 29, 30+ or 31 on the school’s web pages.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
@@ -1511,7 +1511,7 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: '$3,683,971 — the most recent figure the school publishes, from 2017–18, so it is older than the others shown here.',
       },
-      'charlotte-prep': { kind: 'scope', text: '$476,679 in tuition assistance to 49 students in the fiscal year ending June 2025. It comes from the school’s IRS Form 990, which calls it “Reduction in tuition base.” The school’s own pages publish no total.' },
+      'charlotte-prep': { kind: 'scope', text: '$476,679 in tuition assistance to 49 students in the fiscal year ending June 2025. It comes from the school’s IRS Form 990, where it is listed as a reduction in tuition. The school’s own pages publish no total.' },
       'trinity-episcopal': { kind: 'scope', text: '$2,139,114 in financial support awarded in 2026–27, per the school’s 2026–27 School Profile. It leaves out tuition remission, a tuition benefit for employees.' },
     },
   },
@@ -1904,7 +1904,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     topic: 'student-clubs',
     key: 'flagship-result',
     label: 'Flagship result',
-    note: 'The single most notable competitive club achievement documented in each school’s note.',
+    note: 'The single most notable competitive club achievement we know of for each school.',
     // Prose, with no orderable quantity in it: "Battle of Books 1st" and
     // "DECA → ICDC ’26" are different competitions, not two scores on one
     // scale. The default reading ranked whichever achievement happened to
@@ -1940,7 +1940,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-christian': {
         kind: 'scope',
-        text: 'The Middle School Chess team placed 2nd at a tournament — the most notable competitive club result the school’s note documents.',
+        text: 'The Middle School Chess team placed 2nd at a tournament, the most notable competitive club result published for the school.',
       },
       'charlotte-country-day': {
         kind: 'scope',
@@ -2224,7 +2224,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-catholic': {
         kind: 'scope',
         text:
-          'Four distinct camp windows across June and July, every one a half-day block. CCHS runs no continuous multi-week summer season and no academic summer school — its handbook states a failing student retakes the course externally, at their own expense.',
+          'Four distinct camp windows across June and July, every one a half-day block. CCHS does not run a continuous multi-week summer season or an academic summer school. A student who fails a course retakes it elsewhere, at their own expense.',
       },
       'charlotte-country-day': {
         kind: 'scope',
@@ -2232,7 +2232,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'hickory-grove-christian': {
         kind: 'scope',
-        text: 'Six camp weeks in the Summer 2023 catalog, from late May to late July, not summer 2026. The school’s live pages name camp types only. They say the 2027 schedule arrives in spring 2027.',
+        text: 'Six camp weeks in the Summer 2023 catalog, from late May to late July, not summer 2026. For now the school lists camp types only, and says the 2027 schedule arrives in spring 2027.',
       },
       'charlotte-christian': {
         kind: 'scope',
@@ -2352,7 +2352,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-country-day': {
         kind: 'scope',
-        text: 'Most camps run from age 4 to rising grade 8. One field hockey camp takes grades 1–9, and a college-essay program serves rising 12th graders. Summer at Our Farm takes rising grades 2–10. The after-school page says camps serve ages 3–18.',
+        text: 'Most camps run from age 4 to rising grade 8. One field hockey camp takes grades 1–9, and a college-essay program serves rising 12th graders. Summer at Our Farm takes rising grades 2–10. The school also describes its camps as serving ages 3–18.',
       },
       'charlotte-christian': {
         kind: 'scope',
@@ -2740,7 +2740,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'davidson-day': {
         kind: 'scope',
-        text: 'Every trip on record is an AFAR archaeology dig listed under the Upper School. AFAR opens its Spain dig to 8th–12th graders, per AFAR.',
+        text: 'Every trip on record is an AFAR archaeology dig listed under the Upper School. AFAR says its Spain dig is open to 8th–12th graders.',
       },
       'providence-day': {
         kind: 'scope',
@@ -3193,7 +3193,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       'carmel-christian': {
         kind: 'scope',
-        text: '“Carmel serves families who are Christ-followers.” Both parents are interviewed about their faith, and the pages do not say whether one parent or both must be Christian.',
+        text: 'The school says it serves families who are Christ-followers. Both parents are interviewed about their faith, and the school does not say whether one parent or both must be Christian.',
       },
       'charlotte-catholic': {
         kind: 'scope',
@@ -3240,7 +3240,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       'carmel-christian': {
         kind: 'scope',
-        text: '“Recommendations from your family\'s pastor and student\'s teacher(s) are a required part of the admissions process.”',
+        text: 'The school requires recommendations from your family’s pastor and the student’s teacher(s) as part of admissions.',
       },
       'charlotte-catholic': {
         kind: 'scope',
@@ -3298,7 +3298,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'covenant-day': {
         kind: 'scope',
-        text: 'All staff “must subscribe to the Reformed faith and that doctrine as set forth in the Westminster Confession of Faith”.',
+        text: 'All staff must subscribe to the Reformed faith and its doctrine as set forth in the Westminster Confession of Faith.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
@@ -3675,27 +3675,27 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'scope',
-        text: 'The team the school names includes learning specialists, deans of academic support, Academic Resource Center faculty and five school counselors.',
+        text: 'The team includes learning specialists, deans of academic support, Academic Resource Center faculty and five school counselors.',
       },
       'charlotte-catholic': {
         kind: 'scope',
-        text: 'The team the school names includes Academic Achievement staff, the Options and Pathways staff, the counseling team and health staff.',
+        text: 'The team includes Academic Achievement staff, the Options and Pathways staff, the counseling team and health staff.',
       },
       'charlotte-country-day': {
         kind: 'scope',
-        text: 'The team the school names includes learning specialists, academic coaches, school counselors and school nurses.',
+        text: 'The team includes learning specialists, academic coaches, school counselors and school nurses.',
       },
       'davidson-day': {
         kind: 'scope',
-        text: 'The team the school names includes learning specialists, a speech-language pathologist, an occupational therapist, two school counselors and a school nurse.',
+        text: 'The team includes learning specialists, a speech-language pathologist, an occupational therapist, two school counselors and a school nurse.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
-        text: 'The team the school names includes Student Services leaders, Educational Support Services teachers and assistants, and academic coaches.',
+        text: 'The team includes Student Services leaders, Educational Support Services teachers and assistants, and academic coaches.',
       },
       'providence-day': {
         kind: 'scope',
-        text: 'The team the school names includes learning specialists, school counselors, a tutoring coordinator and nurses.',
+        text: 'The team includes learning specialists, school counselors, a tutoring coordinator and nurses.',
       },
     },
   },
@@ -4239,7 +4239,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'providence-day': {
         kind: 'scope',
-        text: 'Services are for students with a diagnosis or an evaluation under way, but the pages do not say what to submit or when.',
+        text: 'Services are for students with a diagnosis or an evaluation under way, but the school does not say what to submit or when.',
       },
     },
   },
@@ -4416,7 +4416,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'scope',
-        text: 'A Lead School Nurse and a School Nurse are listed in the staff directory.',
+        text: 'The school has a Lead School Nurse and a School Nurse.',
       },
       'charlotte-catholic': {
         kind: 'scope',
@@ -4428,7 +4428,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'davidson-day': {
         kind: 'scope',
-        text: 'A School Nurse is listed in the staff directory.',
+        text: 'The school has a School Nurse.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
@@ -4500,7 +4500,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-latin': {
         kind: 'school',
-        text: 'Only the application is due by this date; the CAIS brochure the school links sets testing by Feb 1, 2027. No age or birthday cutoff is published, so families ask admissions where their child falls.',
+        text: 'Only the application is due by this date; the CAIS brochure says testing is due by Feb 1, 2027. No age or birthday cutoff is published, so families ask admissions where their child falls.',
       },
       'charlotte-prep': {
         kind: 'school',
@@ -4575,7 +4575,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-latin': {
         kind: 'school',
-        text: 'This is the school’s notification day for TK and Kindergarten, and financial aid award decisions come the same day. The CAIS brochure the school links sets the enrollment contract due Mar 5, 2027.',
+        text: 'This is the school’s notification day for TK and Kindergarten, and financial aid award decisions come the same day. The CAIS brochure says the enrollment contract is due Mar 5, 2027.',
       },
       'charlotte-prep': {
         kind: 'school',
@@ -4671,7 +4671,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'gaston-day': {
         kind: 'school',
-        text: 'Applications are reviewed as they arrive, while space lasts. The school recommends applying by February 15, printed the same every year, and kindergarten applicants should be 5 by August 15th.',
+        text: 'Applications are reviewed as they arrive, while space lasts. The school recommends applying by February 15, the same date every year, and kindergarten applicants should be 5 by August 15th.',
       },
       'hickory-grove-christian': {
         kind: 'school',
@@ -4740,7 +4740,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-latin': {
         kind: 'school',
-        text: 'Admission and financial aid award decisions both come on this notification day. The CAIS brochure the school links sets the enrollment contract due Mar 5, 2027.',
+        text: 'Admission and financial aid award decisions both come on this notification day. The CAIS brochure says the enrollment contract is due Mar 5, 2027.',
       },
       'charlotte-prep': {
         kind: 'school',
@@ -4839,7 +4839,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'gaston-day': {
         kind: 'school',
-        text: 'The same rolling review and February 15 recommendation cover every division. The date carries no year and stays the same from year to year.',
+        text: 'The same rolling review and February 15 recommendation cover every division. The date stays the same from year to year.',
       },
       'hickory-grove-christian': {
         kind: 'school',
@@ -5218,7 +5218,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'school',
-        text: 'Cannon’s application, timeline, FAQ and tuition pages list the $95 application fee and an entrance evaluation, but name no separate testing fee.',
+        text: 'Cannon lists a $95 application fee and an entrance evaluation, but no separate testing fee.',
       },
       'carmel-christian': {
         kind: 'school',
@@ -5238,7 +5238,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-latin': {
         kind: 'school',
-        text: 'The CAIS brochure the school links sets $300 for the WPPSI-IV or WISC-V, paid to the psychologist the family books. From Grade 5 the test is the ISEE, registered through the Educational Records Bureau instead.',
+        text: 'The CAIS brochure gives a price of $300 for the WPPSI-IV or WISC-V, paid to the psychologist the family books. From Grade 5 the test is the ISEE, registered through the Educational Records Bureau instead.',
       },
       'charlotte-prep': {
         kind: 'school',
@@ -5412,7 +5412,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-latin': {
         kind: 'school',
-        text: 'The family books a CAIS psychologist in advance and asks that scores go to the school. The CAIS brochure the school links sets testing by Feb 1, 2027.',
+        text: 'The family books a CAIS psychologist in advance and asks that scores go to the school. The CAIS brochure says testing is due by Feb 1, 2027.',
       },
       'charlotte-prep': {
         kind: 'school',
@@ -5849,7 +5849,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'providence-day': {
         kind: 'school',
-        text: 'The school lists “Student and Parent Interviews” for grades 6–12. They are due with the other materials by Feb 26, 2027 and are tracked in the portal checklist.',
+        text: 'The school lists student and parent interviews for grades 6–12. They are due with the other materials by Feb 26, 2027 and are tracked in the portal checklist.',
       },
     },
   },
@@ -5994,7 +5994,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'davidson-day': {
         kind: 'school',
-        text: 'Davidson Day’s admission and enrollment pages name no admission priority for siblings, alumni or staff families. Its enrollment instructions mention siblings only about the deposit’s bank account.',
+        text: 'Davidson Day’s admission and enrollment pages name no admission priority for siblings, alumni or staff families.',
       },
       'gaston-day': {
         kind: 'school',

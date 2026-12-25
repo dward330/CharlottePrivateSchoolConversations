@@ -50,9 +50,9 @@ export const charlotteCatholic: ClubsProgram = {
       // Legacy Club, Morgan’s Message, Alopecia and Food and Friends are not on it.
       { name: 'Achievers Club', detail: 'Creates an intentional space for sharing among Black students. Advisor Dr. Sigwald, Room 225.' },
       { name: 'Asian American Pacific Islander Awareness Club', detail: 'For students who share or are interested in an Asian-American and Pacific Islander background. Advisor Mr. Pham, SLC.' },
-      { name: 'Bilingual Buddies', detail: 'Listed in the Culture category, with no description yet. Advisor Mrs. Garmilla, Room 202.' },
+      { name: 'Bilingual Buddies', detail: 'One of the school’s Culture clubs, with no description yet. Advisor Mrs. Garmilla, Room 202.' },
       { name: 'German Club', detail: 'Promotes German language and culture. Advisor Mrs. Schmid-Rankin.' },
-      { name: 'Traditional Spanish Music & Culture Club', detail: 'Listed in the Culture category, with no description yet. Advisor Mrs. Davaz, Room 205.' },
+      { name: 'Traditional Spanish Music & Culture Club', detail: 'One of the school’s Culture clubs, with no description yet. Advisor Mrs. Davaz, Room 205.' },
       { name: 'Voices for All Club (ASL)', detail: 'Promotes awareness and understanding of sign language. Advisor Mrs. Montione, Room 313.' },
       { name: 'Mental Health Awareness Club', detail: 'Raises awareness of mental health in the school community. Advisor Mrs. Clementi, SLC.' },
     ],
@@ -74,7 +74,7 @@ export const charlotteCatholic: ClubsProgram = {
       },
       {
         title: 'Advisors are named, rooms are published',
-        text: 'Every one of the 61 entries lists a staff advisor, and all but four list a meeting room. That is an unusual amount of published detail about how clubs run. The list also gives a family a practical way to ask who actually runs a group.',
+        text: 'Every one of the 61 clubs has a named staff advisor, and all but four list a meeting room. So a family can easily find out who runs a group and ask them about it.',
       },
     ],
     leadership:
@@ -106,7 +106,7 @@ export const charlotteCatholic: ClubsProgram = {
         valueLabel: 'hours to graduate',
         name: 'The four-year requirement',
         detail:
-          'Freshmen submit 10 hours; sophomores, juniors and seniors submit 20 each year. The total is adjusted where a student is enrolled fewer than four years. Service hours are a stated condition of graduation from CCHS.',
+          'Freshmen submit 10 hours; sophomores, juniors and seniors submit 20 each year. The total is adjusted where a student is enrolled fewer than four years. Students need their service hours to graduate from CCHS.',
         source: { label: 'New Family Resources', url: NEW_FAMILY },
       },
       {

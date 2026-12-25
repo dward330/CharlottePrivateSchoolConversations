@@ -32,7 +32,7 @@ export const hickoryGroveChristian: AfterSchoolProgram = {
     headline:
       'One 2:30–5:30 p.m. window covers TK through at least 11th grade. It holds an Afterschool program for TK–5 and a supervised Study Hall for grades 6–11. The latest pickup is 5:30.',
     subhead:
-      'Both are full-year programs (no single-day drop-ins), billed annually in equal payments. The tuition page prices after-school childcare at $2,600 a year for TK–5 and $1,300 for grades 6–12; the Afterschool page describes Study Hall for grades 6–11.',
+      'Both are full-year programs (no single-day drop-ins), billed annually in equal payments. After-school childcare is $2,600 a year for TK–5 and $1,300 for grades 6–12, though the school describes Study Hall as being for grades 6–11.',
     hours: ['2 pm', '3 pm', '4 pm', '5 pm', '6 pm'],
     rows: [
       {
@@ -96,7 +96,7 @@ export const hickoryGroveChristian: AfterSchoolProgram = {
       'Friday Choice Time',
     ],
     wordsText:
-      'The Afterschool Program (TK–5) offers Homework Help with teacher support and Outdoor Play on the playground every day. Reading Adventures has creative activities meant to build a love of reading, and Computer Lab Time has educational games and interactive digital learning. There is also Arts & Crafts and Games Galore. The school describes Study Hall (grades 6–11) as a calm, focused space to finish homework, stay organized and manage the workload. It has a Snack Break, Homework Completion, Quiet Reading and Friday Choice Time.',
+      'The Afterschool Program (TK–5) offers Homework Help with teacher support. It also has Outdoor Play, with time on the playground every day. Reading Adventures has creative activities meant to build a love of reading, and Computer Lab Time has educational games and interactive digital learning. There is also Arts & Crafts and Games Galore. The school describes Study Hall (grades 6–11) as a calm, focused space to finish homework, stay organized and manage the workload. It has a Snack Break, Homework Completion, Quiet Reading and Friday Choice Time.',
     rhythm: [
       {
         time: '2:30',
@@ -137,7 +137,7 @@ export const hickoryGroveChristian: AfterSchoolProgram = {
     headline:
       'A single, age-split afternoon program that covers TK through at least 11th grade to 5:30 p.m. — with published activities and annual prices, but no summer coverage.',
     subhead:
-      'The open questions are the missing staff ratio, which grades Study Hall serves, and the fact that both tracks are full-year commitments with no drop-in option.',
+      'Good things to ask about are the staff ratio and which grades Study Hall serves. Keep in mind that both tracks are full-year commitments with no drop-in option.',
     strengths: [
       '**One window for TK through at least 11th grade** — TK–5 Afterschool and 6–11 Study Hall both run 2:30–5:30 p.m.',
       '**A clearly described afternoon** — the school spells out the TK–5 activities (homework help, outdoor play, reading, computer lab) and what the 6–11 Study Hall is for.',

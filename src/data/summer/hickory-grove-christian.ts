@@ -259,7 +259,7 @@ export const hickoryGroveChristian: SummerProgram = {
       },
       {
         kind: 'gap',
-        text: 'No per-camp price is published on any live or archived page. So this page has no cost planner for these camps, and the summer-cost figures show N/A. There is also no summer wrap-around care. Camps are half-day, and the after-school program is closed in summer.',
+        text: 'The school does not publish a price for each camp. So this page has no cost planner for these camps, and the summer-cost figures show N/A. There is also no summer wrap-around care. Camps are half-day, and the after-school program is closed in summer.',
       },
     ],
     sources: [

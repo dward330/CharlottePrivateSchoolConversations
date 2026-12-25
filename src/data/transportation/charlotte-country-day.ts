@@ -264,7 +264,7 @@ export const charlotteCountryDay: TransportationProgram = {
         icon: 'people',
         title: 'A second child',
         status: 'notStated',
-        text: 'The fee table gives one price per rider. It does not list a sibling price.',
+        text: 'The school gives one price per rider and does not publish a sibling price.',
         question: 'Is there a lower bus fee for a second child?',
       },
     ],
@@ -314,7 +314,7 @@ export const charlotteCountryDay: TransportationProgram = {
 
   signup: {
     headline:
-      'Registration opens online in May. The deadline for 2026–27 was June 5, and the school’s form now says registration is closed. Seats on neighborhood routes are limited and go first come, first served.',
+      'Registration opens online in May. The deadline for 2026–27 was June 5, and registration is now closed. Seats on neighborhood routes are limited and go first come, first served.',
     entries: [
       {
         chip: { when: 'May' },
@@ -324,7 +324,7 @@ export const charlotteCountryDay: TransportationProgram = {
       {
         chip: { when: 'June 5' },
         title: 'Deadline for 2026–27',
-        text: 'A bus contract received after June 5 waits until the first week of September. No changes are made between June 5 and then. The online form now reads “Registration Closed.”',
+        text: 'A bus contract received after June 5 waits until the first week of September. No changes are made between June 5 and then. Online registration is now closed.',
       },
       {
         chip: { when: 'August' },
@@ -405,7 +405,7 @@ export const charlotteCountryDay: TransportationProgram = {
         icon: 'clock',
         title: 'Middle and Upper School carpool times',
         status: 'notStated',
-        text: 'The school’s pages and handbooks give no carpool window for these grades. Middle School runs 8 am–3:10 pm, and Upper School runs 8 am–3:15 pm.',
+        text: 'The school does not publish a carpool window for these grades. Middle School runs 8 am–3:10 pm, and Upper School runs 8 am–3:15 pm.',
         question:
           'How early can Middle and Upper School students be dropped off, how late can they be picked up, and where is the Upper School carpool line?',
       },
@@ -446,7 +446,7 @@ export const charlotteCountryDay: TransportationProgram = {
 
   ask: {
     headline:
-      'Questions the school’s own pages leave open, to bring to a tour or an admissions call.',
+      'Good questions to bring to a tour or an admissions call.',
     // The two NOT STATED cells' own questions come first (askQuestions()).
     questions: [
       'What does a rider from Sugar Creek pay? The fee table lists Myers Park/Cornwell, Charlotte Country Club and the shuttle only.',

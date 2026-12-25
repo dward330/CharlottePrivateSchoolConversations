@@ -272,7 +272,7 @@ export const trinityEpiscopal: SchoolGlanceProgram = {
           {
             chip: { word: 'accredited' },
             title: 'Southern Association of Independent Schools (SAIS)',
-            text: 'Named as the school’s accreditor in its profile and its magazine.',
+            text: 'The school’s accreditor, from its profile and its magazine.',
           },
           {
             chip: { word: 'member' },
@@ -399,7 +399,7 @@ export const trinityEpiscopal: SchoolGlanceProgram = {
     ],
     note: {
       strong: 'Named endowed funds.',
-      text: 'The school’s Ways to Give page names four funds. Two are The Trinity Endowment and the Faculty and Staff Compensation and Benefits Endowment. The other two are the Mayor Vi Lyles Endowed Scholarship and the Tom Franz Outstanding Teaching and Service Endowment.',
+      text: 'Families can give to four named funds. Two are The Trinity Endowment and the Faculty and Staff Compensation and Benefits Endowment. The other two are the Mayor Vi Lyles Endowed Scholarship and the Tom Franz Outstanding Teaching and Service Endowment.',
     },
     sources: [STATE, TAX, PROFILE, FUND, IMPACT, TRUE_NORTH, GIVING_DAY, WAYS],
     verify: [
@@ -434,7 +434,7 @@ export const trinityEpiscopal: SchoolGlanceProgram = {
             chip: { year: '2001' },
             title: 'Learning cottages and a banner of hope',
             href: NINE_ELEVEN.url,
-            text: 'In its second year, the school still works out of “learning cottages.” After 9/11, students and families paint banners for St. Paul’s Chapel near Ground Zero, where one still hangs.',
+            text: 'In its second year, the school still works out of learning cottages. After 9/11, students and families paint banners for St. Paul’s Chapel near Ground Zero, where one still hangs.',
           },
           {
             chip: { year: '2003' },

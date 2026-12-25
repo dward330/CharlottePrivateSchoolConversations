@@ -118,7 +118,7 @@ export const trinityEpiscopal: ArtsProgram = {
         grades: '6–8',
         items: [
           'Sixth-grade students choose one of two ensembles: Choir or Band',
-          'Seventh and 8th grade students who continue in an ensemble can choose Advanced Band or Advanced Choir. In 7th and 8th grade both are year-long electives.',
+          'Students in grades 7 and 8 who continue in an ensemble can choose Advanced Band or Advanced Choir. In 7th and 8th grade both are year-long electives.',
           'An after-school fall play or winter musical',
           'Studio Art, a year-long 7th–8th elective — the course whose students exhibited at the VAPA Center in 2026',
         ],
@@ -230,7 +230,7 @@ export const trinityEpiscopal: ArtsProgram = {
       },
       {
         label: 'Continue through Middle School',
-        text: 'Sixth-grade students choose one of two ensembles: Choir or Band. Seventh and 8th grade students who continue in an ensemble can choose Advanced Band or Advanced Choir. In 7th and 8th grade, both are electives that run on alternating days for the entire academic year.',
+        text: 'Sixth-grade students choose one of two ensembles: Choir or Band. Students in grades 7 and 8 who continue in an ensemble can choose Advanced Band or Advanced Choir. In 7th and 8th grade, both are electives that run on alternating days for the entire academic year.',
       },
       {
         label: 'Perform on and off campus',

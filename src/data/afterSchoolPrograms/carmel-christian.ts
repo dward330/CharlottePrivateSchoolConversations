@@ -107,7 +107,7 @@ export const carmelChristian: AfterSchoolProgram = {
     headline:
       'Every session is priced as a flat monthly rate by days per week — 5-day, 3-day, or drop-in — billed monthly over 9 months through FACTS.',
     subhead:
-      'All rates below are published in the school’s 2026-2027 Extended Day Handbook, so nothing here is projected. The rate does not scale linearly with days, so a 3-day schedule is its own published figure rather than a fraction of the 5-day price.',
+      'All rates below come from the school’s 2026-2027 Extended Day Handbook. The 3-day rate is its own price, not a fraction of the 5-day price.',
     basis: 'monthly',
     periods: 9,
     periodsLabel: '9 billing months',
@@ -161,7 +161,7 @@ export const carmelChristian: AfterSchoolProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'No annual dollar total is published. The handbook gives monthly rates billed over **9 months** but never states a school-year figure, so the totals here are the monthly rate × 9.',
+        text: 'The school does not publish a yearly total. The handbook gives monthly rates billed over **9 months**, so the totals here are the monthly rate × 9.',
       },
       {
         kind: 'gap',
@@ -302,7 +302,7 @@ export const carmelChristian: AfterSchoolProgram = {
       },
       {
         kind: 'gap',
-        text: 'No staff-to-child ratio or group size is published for YCC or After School care, and no hour-by-hour schedule is given for the grades 1–8 afternoon beyond “homework space.”',
+        text: 'The school does not publish a staff-to-child ratio or group size for YCC or After School care. It says grades 1–8 have homework space, but it gives no hour-by-hour schedule for the afternoon.',
       },
     ],
     sources: [
@@ -362,7 +362,7 @@ export const carmelChristian: AfterSchoolProgram = {
       '**The 2026-2027 year is already listed as full.** A family applying now may face a waitlist rather than open enrollment.',
       '**Confirm the music semester total** — the school’s 2026–27 music price sheet shows last year’s semester dates, and two of its yearly totals do not match its number of lessons.',
       '**No registration fee or sibling discount is published**, so the true cost for a multi-child family cannot be computed from the handbook alone.',
-      '**No annual dollar total is stated** — only monthly rates billed over 9 months, so the year figure must be derived.',
+      '**The school does not publish a yearly total** — only monthly rates billed over 9 months, so you will need to add up the year yourself.',
       '**Only 5-day and 3-day contracts are offered**, with no 2- or 4-day rate; anything in between goes through the flat drop-in rate.',
       '**No staff-to-child ratio is published** for either YCC or After School care.',
       '**Late pickup compounds** at $10 per 10 minutes, with no stated cap.',

@@ -556,7 +556,7 @@ export const charlotteLatin: AdmissionsProgram = {
             tag: 'by Jan 15',
             tagKind: 'accent',
             detail:
-              'Required, and due **January 15, 2027** for Grades 9–11. The school’s dates list names no deadline for Grade 12, so ask. The school says it naturally expands in ninth grade, as it does in TK, Kindergarten and sixth grade. Siblings of current students had an earlier deadline. The school\'s calendar listed **K-12 sibling applications due October 15, 2026**. If you are a sibling family applying now, ask the admissions office.',
+              'Required, and due **January 15, 2027** for Grades 9–11. The school does not list a deadline for Grade 12, so ask the admissions office. The school says it naturally expands in ninth grade, as it does in TK, Kindergarten and sixth grade. Siblings of current students had an earlier deadline. The school\'s calendar listed **K-12 sibling applications due October 15, 2026**. If you are a sibling family applying now, ask the admissions office.',
           },
           {
             title: 'Schedule and attend a Visit Day — interview and a shadow day',

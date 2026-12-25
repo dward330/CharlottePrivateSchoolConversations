@@ -142,7 +142,7 @@ import type { AdmissionsProgram } from '../admissionsPrograms.ts'
 export const charlotteChristian: AdmissionsProgram = {
   guide: {
     headline:
-      "Pick your child's entry point and the guide personalizes: the steps in order, the 2027–28 deadlines, and the testing for that band — plus a printable checklist to take with you. The school publishes three documents, but there are really four processes. The application deadline changes at Kindergarten→1, while the testing changes a grade later, at 1→2.",
+      "Pick your child's entry point and the guide personalizes: the steps in order, the 2027–28 deadlines, and the testing for that band — plus a printable checklist to take with you. The school's three documents cover what are really four processes. The application deadline changes at Kindergarten→1, while the testing changes a grade later, at 1→2.",
     cycle: '2027–28 entry cycle',
 
     stats: [
@@ -200,7 +200,7 @@ export const charlotteChristian: AdmissionsProgram = {
             tag: 'by Jan 2',
             tagKind: 'accent',
             detail:
-              'JK/K applications are due on or before **January 2, 2027**, two weeks earlier than every other grade. The fee is non-refundable and is charged per child.',
+              'JK/K applications are due on or before **January 2, 2027**, almost two weeks earlier than every other grade. The fee is non-refundable and is charged per child.',
           },
           {
             title: 'Upload the birth certificate',
@@ -242,7 +242,7 @@ export const charlotteChristian: AdmissionsProgram = {
         checklistCallout: {
           lead: 'Your deadline is Jan 2.', // trimmed from '…, not Jan 15.' by user request, 2026-08-31
           // 'after the application, which is correct and not a misprint' aside removed by user request, 2026-08-31.
-          text: 'Junior Kindergarten and Kindergarten apply two weeks ahead of every other grade and hear back six weeks earlier. The teacher recommendation is due Jan 15 and cannot be requested before November 1. The playdate is scheduled by the admissions office once your application arrives.',
+          text: 'Junior Kindergarten and Kindergarten apply almost two weeks ahead of every other grade and hear back six weeks earlier. The teacher recommendation is due Jan 15 and cannot be requested before November 1. The playdate is scheduled by the admissions office once your application arrives.',
         },
         checklistRows: [
           {
@@ -257,7 +257,7 @@ export const charlotteChristian: AdmissionsProgram = {
           },
           {
             action: 'Submit the application and pay the $100 fee',
-            detail: 'Two weeks earlier than the Grades 1–12 deadline. Non-refundable, per child.',
+            detail: 'Almost two weeks earlier than the Grades 1–12 deadline. Non-refundable, per child.',
             due: 'Jan 2, 2027',
           },
           {
@@ -568,7 +568,7 @@ export const charlotteChristian: AdmissionsProgram = {
             tag: 'by Feb 26',
             tagKind: 'accent',
             detail:
-              'Only this band has this step, and it is the one item that is not a form-fill. Print the form and have your child complete it **in the student\'s own handwriting**. Then you may scan it and upload it to the checklist in myCCS. The school does not describe it as a faith questionnaire.',
+              'Only this band has this step, and it is done on paper. Print the form and have your child complete it **in the student\'s own handwriting**. Then you may scan it and upload it to the checklist in myCCS. The school does not describe it as a faith questionnaire.',
           },
           {
             title: 'Recommendations + full school records',

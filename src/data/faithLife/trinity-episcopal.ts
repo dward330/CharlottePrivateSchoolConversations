@@ -172,7 +172,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
 
   retreats: {
     headline:
-      'Two retreats are published: a 6th-grade retreat to Camp Kanuga and a one-day Middle School Koinonia retreat. The school does not say what happens on either.',
+      'The school lists two retreats: a 6th-grade retreat to Camp Kanuga and a one-day Middle School Koinonia retreat. The school does not say what happens on either.',
     cells: [
       {
         title: '6th grade: Camp Kanuga',
@@ -214,7 +214,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
       {
         chip: { band: '6–8' },
         title: 'Spirituality and Chapel Music',
-        text: 'A Middle School club on the 2026–27 School Profile’s list. No 2026–27 page describes it.',
+        text: 'A Middle School club in the 2026–27 School Profile. The school has not published a description for 2026–27.',
       },
     ],
     sources: [LS, MS, PROFILE],
@@ -262,7 +262,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
 
   families: {
     headline:
-      'What the school’s public pages say about faith when you apply and once you enroll, and what they leave unsaid.',
+      'What the school says about faith when you apply and once you enroll, and what to ask about.',
     groups: [
       {
         name: 'When you apply',

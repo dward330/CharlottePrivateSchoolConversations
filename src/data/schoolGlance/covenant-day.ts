@@ -429,7 +429,7 @@ export const covenantDay: SchoolGlanceProgram = {
         title: 'Raised so far',
         href: FOREVER.url,
         value: '$7.5 million',
-        text: 'Raised toward the goal, as the campaign page reports.',
+        text: 'Raised toward the goal, according to the school.',
       },
       {
         icon: 'heart',

@@ -303,7 +303,7 @@ export const charlotteCatholic: FaithLifeProgram = {
     headline:
       'Charlotte Catholic is one of the Catholic schools of the Diocese of Charlotte, in the Mecklenburg Area Catholic Schools (MACS) system. MACS handles admissions.',
     church: 'Diocese of Charlotte',
-    relationship: '“These endowments directly aid Charlotte Catholic High School and our other 18 schools in the Diocese.”',
+    relationship: 'The school says its endowments directly aid Charlotte Catholic High School and the other 18 schools in the Diocese.',
     rows: [
       {
         label: 'Admissions',
@@ -332,7 +332,7 @@ export const charlotteCatholic: FaithLifeProgram = {
     ],
     note: {
       strong: 'A diocese, not one parish.',
-      text: 'The school’s pages tie it to the Diocese of Charlotte and to MACS. They name no single sponsoring parish.',
+      text: 'The school is part of the Diocese of Charlotte and of MACS. It does not name a single sponsoring parish.',
     },
     sources: [ENDOWMENT, ADMISSIONS, TRADITION, ADVISORY, LEADERSHIP, HANDBOOK, ABOUT],
     verify: [
@@ -347,7 +347,7 @@ export const charlotteCatholic: FaithLifeProgram = {
   },
 
   families: {
-    headline: 'What the school’s pages, and the MACS admissions pages it sends families to, say about faith when you apply and once you enroll, and what they leave unsaid.',
+    headline: 'What the school and MACS say about faith when you apply and once you enroll, and what they do not say, so you know what to ask.',
     groups: [
       {
         name: 'When you apply',
@@ -518,7 +518,7 @@ export const charlotteCatholic: FaithLifeProgram = {
       {
         chip: { word: 'yearly' },
         title: 'Dads Mass',
-        text: 'The PTO calendar lists a Dads Mass in March.',
+        text: 'The PTO has a Dads Mass on its calendar for March.',
       },
       {
         chip: { word: 'yearly' },
@@ -528,7 +528,7 @@ export const charlotteCatholic: FaithLifeProgram = {
       {
         chip: { word: 'yearly' },
         title: 'Homecoming Mass',
-        text: 'The calendar invited the school community to a Homecoming Mass with alumni in the CCHS Chapel in October 2026.',
+        text: 'The school community was invited to a Homecoming Mass with alumni in the CCHS Chapel in October 2026.',
       },
     ],
     sources: [PARENT_INVOLVEMENT, PIG_VOLUNTEER, CALENDAR, PTO_CALENDAR, PTO_SENIORS],

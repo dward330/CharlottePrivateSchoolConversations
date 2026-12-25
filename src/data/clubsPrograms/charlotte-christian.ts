@@ -49,7 +49,7 @@ export const charlotteChristian: ClubsProgram = {
     headline:
       'A Diversity & Belonging office coordinating two global-awareness student groups, a monthly parent group, and a dedicated student prefect — framed around global cultures rather than identity.',
     subhead:
-      'Charlotte Christian publishes no identity-based affinity groups; its diversity framing is denominational and global, with families drawn from more than 130 different churches.',
+      'Charlotte Christian does not publish any identity-based affinity groups. It approaches diversity through denominations and global cultures, with families drawn from more than 130 different churches.',
     umbrella: {
       name: 'Diversity & Belonging',
       detail:
@@ -109,7 +109,7 @@ export const charlotteChristian: ClubsProgram = {
     headline:
       'Service is a graduation requirement here — every Upper Schooler earns 1.0 Winterim credit across four years, a quarter-credit at a time.',
     subhead:
-      'Knights Serve, anchored in Micah 6:8, is the umbrella; Winterim is the structural commitment that makes service unavoidable rather than optional.',
+      'Knights Serve, anchored in Micah 6:8, is the umbrella, and Winterim is what makes service a requirement rather than an option.',
     programs: [
       {
         value: '1.0',

@@ -378,14 +378,14 @@ export const carmelChristian: FaithLifeProgram = {
   },
 
   families: {
-    headline: 'What the school’s public pages say about faith when you apply and once you enroll, and what they leave unsaid.',
+    headline: 'What the school says about faith when you apply and once you enroll, and what to ask about.',
     groups: [
       {
         name: 'When you apply',
         rows: [
           { label: 'Christ-following families', status: 'published', detail: '“Carmel serves families who are Christ-followers.”' },
           { label: 'Your faith story', status: 'published', detail: 'A formal interview with both parents is scheduled. “The primary purpose of this interview is for the parents to share their personal story of their faith in Jesus.”' },
-          { label: 'Pastor’s recommendation', status: 'published', detail: '“Recommendations from your family\'s pastor and student\'s teacher(s) are a required part of the admissions process.”' },
+          { label: 'Pastor’s recommendation', status: 'published', detail: 'The school requires recommendations from your family’s pastor and the student’s teacher(s) as part of admissions.' },
           { label: 'One parent or both', status: 'notStated', detail: 'The public pages do not say whether one parent or both must be a professing Christian.' },
           { label: 'Who writes the pastor’s letter', status: 'notStated', detail: 'The public pages do not say which pastor or church may write it, or what it asks.' },
           { label: 'The student’s own faith', status: 'notStated', detail: 'Students in grades 6–12 have a brief interview with the principal. The public pages do not say whether a student must profess faith.' },
@@ -440,7 +440,7 @@ export const carmelChristian: FaithLifeProgram = {
       {
         chip: { band: '9–12' },
         title: 'Impact Week',
-        text: 'Each year, high schoolers choose a “Mission Experience, Academic Experience, or Internship Experience.” Mission trips can be local, national or international.',
+        text: 'Each year, high schoolers choose a Mission Experience, an Academic Experience or an Internship Experience. Mission trips can be local, national or international.',
         muted: 'The tuition sheet lists Impact Week among the costs high school families may pay beyond tuition.',
       },
       {

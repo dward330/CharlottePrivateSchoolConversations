@@ -91,7 +91,7 @@ export const covenantDay: FaithLifeProgram = {
       {
         chip: { band: '6–12' },
         title: 'Worship bands',
-        text: 'The music program lists a Middle School Worship Band and a High School Worship Band.',
+        text: 'The music program has a Middle School Worship Band and a High School Worship Band.',
       },
       {
         chip: { band: '9–12' },
@@ -272,7 +272,7 @@ export const covenantDay: FaithLifeProgram = {
   },
 
   families: {
-    headline: 'What the school’s public pages say about faith when you apply and once you enroll, and what they leave unsaid.',
+    headline: 'What the school says about faith when you apply and once you enroll, and what to ask about.',
     groups: [
       {
         name: 'When you apply',
@@ -291,13 +291,13 @@ export const covenantDay: FaithLifeProgram = {
           { label: 'Bible class', status: 'published', detail: 'High schoolers must be enrolled in a Bible course each year.' },
           { label: 'Church-member discount', status: 'published', detail: 'A $400 discount is available for each student in grades JK-12 whose parents are members of Christ Covenant Church. The family must affirm the church membership statement that is part of online enrollment.' },
           { label: 'Chapel attendance', status: 'notStated', detail: 'The public pages do not say whether chapel is required.' },
-          { label: 'A family agreement', status: 'notStated', detail: 'No family agreement, handbook or conduct code is on the school’s public pages.' },
+          { label: 'A family agreement', status: 'notStated', detail: 'The school does not post a family agreement, handbook or conduct code on its public pages.' },
         ],
       },
       {
         name: 'For staff and trustees',
         rows: [
-          { label: 'Staff', status: 'published', detail: 'All staff “must subscribe to the Reformed faith and that doctrine as set forth in the Westminster Confession of Faith”.' },
+          { label: 'Staff', status: 'published', detail: 'All staff must subscribe to the Reformed faith and its doctrine as set forth in the Westminster Confession of Faith.' },
           { label: 'Trustees', status: 'published', detail: 'The Session (the elders) of Christ Covenant Church appoints the Board of Trustees.' },
         ],
       },
@@ -373,7 +373,7 @@ export const covenantDay: FaithLifeProgram = {
     entries: [
       { chip: { word: 'weekly' }, title: 'Moms in Prayer', text: 'Covenant Day School’s Moms in Prayer groups meet weekly during the school year. Moms pray together for the school community.' },
       { chip: { word: 'weekly' }, title: 'Dads Prayer Gathering', text: 'Every Friday, CDS dads gather at the tennis gazebo for a time of fellowship and prayer.' },
-      { chip: { word: 'yearly' }, title: 'Grandparents Prayer Walk', text: 'The 2026–27 calendar lists a Grandparents Prayer Walk in August.' },
+      { chip: { word: 'yearly' }, title: 'Grandparents Prayer Walk', text: 'There is a Grandparents Prayer Walk in August on the 2026–27 calendar.' },
       { chip: { word: 'all' }, title: 'Booster Club prayer partners', text: 'Booster Club members can sign up for a “Prayer partnership”: a coach and an athlete to pray for all year.' },
     ],
     sources: [DISCIPLESHIP, CAMPUS_LIFE, FAQS, CALENDAR, BOOSTER],

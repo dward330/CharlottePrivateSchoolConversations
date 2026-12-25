@@ -92,7 +92,7 @@ export const gastonDay: ClubsProgram = {
     headline:
       'The National Honor Society, and an Honor Code whose violations the college office will report to colleges when asked.',
     subhead:
-      'The school is open about this: it says it reports Honor Code violations, including suspension, dismissal or expulsion.',
+      'The school is open about this: when a college asks, it reports any Honor Code violations, including any suspension, dismissal or expulsion.',
     societies: [
       {
         name: 'National Honor Society',

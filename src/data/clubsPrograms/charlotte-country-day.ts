@@ -38,7 +38,7 @@ const ARTS_INDUCTION = 'https://www.charlottecountryday.org/cf_news/view.cfm?new
 export const charlotteCountryDay: ClubsProgram = {
   affinity: {
     headline:
-      'Fifteen affinity groups enumerated across all three divisions — every one open to all students — under a single umbrella forum, with a student leadership corps behind it.',
+      'Fifteen affinity groups across all three divisions — every one open to all students — under a single umbrella forum, with a student leadership corps behind it.',
     subhead:
       'A developed structure, running from first grade through twelfth and extending to parents.',
     umbrella: {
@@ -121,7 +121,7 @@ export const charlotteCountryDay: ClubsProgram = {
       },
       {
         value: '175+',
-        valueLabel: 'partner employers · 20+ industries (the school also gives the number as 100+)',
+        valueLabel: 'partner employers · 20+ industries (the school also gives the number of employers as 100+)',
         name: 'Senior Externship Program',
         detail:
           'Seniors are offered a one-day immersion in professional life through job shadowing and mentorship — many hosts are Country Day parents and alumni — connecting interests to careers since 2017.',
@@ -134,7 +134,7 @@ export const charlotteCountryDay: ClubsProgram = {
     flags: [
       {
         kind: 'not-a-club',
-        text: 'Of the three signature programs, only Big Brothers Big Sisters is an organized student group. The Spring Games are a whole-division event. The Externship is a one-day placement for a single student. Community Service Day, the Parents’ Association Run for Good and the IB Creativity, Activity, Service requirement are events or program requirements. The catalog card lists only confirmed organizations.',
+        text: 'Of the three signature programs, only Big Brothers Big Sisters is an organized student group. The Spring Games are a whole-division event. The Externship is a one-day placement for a single student. Community Service Day, the Parents’ Association Run for Good and the IB Creativity, Activity, Service requirement are events or program requirements. The catalog card lists only organized student groups.',
       },
       {
         kind: 'gap',

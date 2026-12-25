@@ -114,14 +114,14 @@ export const hickoryGroveChristian: LearningSupportProgram = {
       },
       motor: {
         head: 'Not published. Plan on an outside provider.',
-        body: 'Neither occupational nor physical therapy appears on the school’s site.',
+        body: 'The school does not mention occupational or physical therapy.',
       },
       social: {
         head: 'Faith-based counsel and peer support, but no emotional or behavioral intervention.',
         body: 'The wellness team offers biblical counsel through mentorship and discipleship, and peer support groups. ESS says its staff is best equipped to provide academic interventions.',
       },
       gifted: {
-        head: 'Gifted students are named on the Student Services page.',
+        head: 'The school says Student Services supports gifted students too.',
         body: 'It describes support for academically gifted students alongside students who need specialized academic support. The school does not publish program details.',
       },
     },
@@ -318,7 +318,7 @@ export const hickoryGroveChristian: LearningSupportProgram = {
     ],
     note: {
       strong: 'Tracey Bennett, the high school’s Director of Counseling, is not on this list.',
-      muted: 'The school lists her on its College and Career Planning page rather than the Student Services staff list. College Support covers the counseling office, where the school profile pairs her with Dr. Similton.',
+      muted: 'The school lists her with College and Career Planning rather than Student Services. College Support covers the counseling office, where she is listed with Dr. Similton.',
     },
     sources: [ESS, COUNSELING, STAFF_DIR],
   },

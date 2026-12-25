@@ -296,10 +296,10 @@ export const trinityEpiscopal: AdmissionsProgram = {
             tag: 'by Feb 26',
             tagKind: 'outline',
             detail:
-              '**Teacher recommendations are required for all K-8 applicants**, and **transcripts are required for all 1st–8th grade applicants**. **Rising 6–8 applicants are required to submit TWO teacher recommendations — an English teacher and a math teacher recommendation.** The school does not state a number for rising grades 1–5; it states that recommendations are required. Ask the office how many your child’s grade needs.',
+              '**Teacher recommendations are required for all K-8 applicants**, and **transcripts are required for all 1st–8th grade applicants**. **Rising 6–8 applicants are required to submit TWO teacher recommendations — an English teacher and a math teacher recommendation.** For rising grades 1–5, the school says recommendations are required but does not give a number. Ask the office how many your child’s grade needs.',
           },
           {
-            title: 'Testing — and the instrument changes twice inside this band',
+            title: 'Testing — and the test changes twice inside this band',
             tag: 'by Feb 26',
             tagKind: 'accent',
             detail:

@@ -92,7 +92,7 @@ export const charlotteChristian: FaithLifeProgram = {
   lead: {
     strong:
       'Charlotte Christian describes itself as a Christ-centered, college preparatory school. It is independent and non-denominational. Every student takes a Bible class each year, from junior kindergarten through grade 12. Each division has a weekly chapel.',
-    muted: '“The school is not under the direction, influence or support of any particular church,” it says.',
+    muted: 'The school says it is not under the direction, influence or support of any particular church.',
   },
 
   stats: [
@@ -251,7 +251,7 @@ export const charlotteChristian: FaithLifeProgram = {
     ],
     note: {
       strong: 'A student who joins late still takes Bible.',
-      text: '“Students must complete a Bible class each year they are enrolled at Charlotte Christian School. If a student is admitted as a senior, they will be required to complete both junior and senior Bible classes.”',
+      text: 'Students must complete a Bible class each year they are enrolled at Charlotte Christian School. A student admitted as a senior will be required to complete both junior and senior Bible classes.',
       muted:
         'Students can also graduate with distinction in Bible, Philosophy & Religion. Its requirements include a 3.89 Bible GPA, active participation in a local church and an interview with the Bible department.',
     },
@@ -377,7 +377,7 @@ export const charlotteChristian: FaithLifeProgram = {
 
   families: {
     headline:
-      'What the school’s public pages say about faith when you apply and once you enroll, and what they leave unsaid.',
+      'What the school says about faith when you apply and once you enroll, and what to ask about.',
     groups: [
       {
         name: 'When you apply',
@@ -386,7 +386,7 @@ export const charlotteChristian: FaithLifeProgram = {
             label: 'Student faith questions',
             status: 'published',
             detail:
-              'Applicants to grades 5–12 fill in a questionnaire by hand. It asks about “Spiritual and/or church related activities” and says: “Describe your relationship with Jesus Christ.”',
+              'Applicants to grades 5–12 fill in a questionnaire by hand. It asks about spiritual and/or church-related activities and says: “Describe your relationship with Jesus Christ.”',
           },
           {
             label: 'Family interview',
@@ -441,7 +441,7 @@ export const charlotteChristian: FaithLifeProgram = {
             label: 'Partnership with parents',
             status: 'published',
             detail:
-              'The statement of faith calls Christian education “a partnership between students, faculty and parents”.',
+              'The statement of faith describes Christian education as a partnership between students, faculty and parents.',
           },
           {
             label: 'Chapel attendance',
@@ -455,7 +455,7 @@ export const charlotteChristian: FaithLifeProgram = {
       strong: 'Teachers and staff must share the faith.',
       text: '“All individuals applying for employment must be willing to serve Christ in the daily performance of their duties and to fully support our statement of faith.”',
       muted:
-        'The school keeps its Family Handbook, its Honor Code and its online application behind a family login, not on its public site.',
+        'The Family Handbook, the Honor Code and the online application are on the school’s family login, not on its public site.',
     },
     sources: [APPLY, QUESTIONNAIRE, FOCUS, BELIEVE, CAROLINA_POINT, WINDY_GAP, EMPLOYMENT, PARENTS_HUB],
     verify: [

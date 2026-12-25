@@ -82,9 +82,9 @@ export const carmelChristian: ClubsProgram = {
 
   honors: {
     headline:
-      'Four documented societies — three high-school chapters plus a middle-school junior society — three of them with published GPA thresholds and induction windows.',
+      'Four honor societies — three high-school chapters plus a middle-school junior society — three of them with set GPA thresholds and induction windows.',
     subhead:
-      'Entered by achievement and application: the school publishes GPA thresholds and induction windows for its academic societies rather than a standing directory page.',
+      'Students get in by achievement and application. The school publishes GPA thresholds and induction windows for its academic societies.',
     societies: [
       {
         name: 'National Honor Society',

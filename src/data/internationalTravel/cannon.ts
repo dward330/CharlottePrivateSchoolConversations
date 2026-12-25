@@ -260,7 +260,7 @@ export const cannon: InternationalTravelProgram = {
       "Charlotte's World Affairs Council, UNC's World View and student competitions — with teachers who earn a Global Education Badge of their own.",
     intro: {
       strong:
-        'The program\'s links run through Charlotte\'s World Affairs Council, UNC\'s World View and student competitions, and its mission includes "thinking globally and acting locally."',
+        'The program\'s links run through Charlotte\'s World Affairs Council, UNC\'s World View and student competitions, and thinking globally and acting locally is part of its mission.',
       muted: 'Teachers can earn a Global Education Badge through 100 hours of global professional development, and some travel abroad on awards and grants.',
     },
     conferences: [],

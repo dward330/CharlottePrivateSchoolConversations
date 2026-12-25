@@ -25,7 +25,7 @@ export const covenantDay: ClubsProgram = {
     headline:
       'A service ladder that scales with age — fourth graders at nearly twenty community sites, middle schoolers twice a year, and high schoolers building housing for Pine Ridge.',
     subhead:
-      'Program-based rather than hours-logged: the school publishes no service-hour requirement and no annual totals.',
+      'Service here runs through programs rather than logged hours. The school does not publish a service-hour requirement or annual totals.',
     programs: [
       {
         value: '~20',
@@ -69,21 +69,21 @@ export const covenantDay: ClubsProgram = {
 
   honors: {
     headline:
-      'Five honor societies, each named on the school’s own pages, including three arts chapters.',
+      'Five honor societies, including three arts chapters.',
     subhead:
-      'The school publishes no honor-society page, so induction criteria and sponsors are unstated for most chapters.',
+      'The school does not have an honor-society page. For most chapters, ask how students are chosen and who the sponsor is.',
     societies: [
       {
         name: 'National Honor Society',
         division: 'Upper School',
         recognizes: 'Scholarship, service, leadership, character',
-        feedsFrom: 'School news — juniors and seniors, chosen on its four pillars',
+        feedsFrom: 'Juniors and seniors, chosen on its four pillars',
       },
       {
         name: 'National Art Honor Society',
         division: 'Upper School',
         recognizes: 'Visual-arts achievement',
-        feedsFrom: 'Named as a co-curricular on the visual-arts page',
+        feedsFrom: 'A co-curricular in visual arts',
       },
       {
         name: 'International Thespian Society',
@@ -101,7 +101,7 @@ export const covenantDay: ClubsProgram = {
         name: 'Beta Club',
         division: 'High School',
         recognizes: 'Academic achievement and service (national organization)',
-        feedsFrom: 'Named on the service page — members start school-wide service projects',
+        feedsFrom: 'Members start school-wide service projects',
       },
     ],
     adjacent: [
@@ -111,7 +111,7 @@ export const covenantDay: ClubsProgram = {
       },
       {
         label: 'Mock Trial',
-        text: 'A courtroom artist on the Covenant Day Blue team won her regional and finished 2025 state runner-up — the best-documented statewide result in this area.',
+        text: 'A courtroom artist on the Covenant Day Blue team won her regional and finished 2025 state runner-up — the clearest statewide result in this area.',
       },
     ],
     flags: [],

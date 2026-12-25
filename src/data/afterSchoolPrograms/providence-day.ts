@@ -134,7 +134,7 @@ export const providenceDay: AfterSchoolProgram = {
     headline:
       'Extended Day is priced as a monthly contract by grade, pickup time, and days per week — billed via Blackbaud, with no drop-in option at all.',
     subhead:
-      'All 40 cells below are published by the school in its official 2026-27 fee document, so nothing here is projected. Pick a row and a days-per-week column to see what your schedule actually costs.',
+      'All 40 prices below come from the school\'s official 2026-27 fee document. Pick a row and a days-per-week column to see what your schedule actually costs.',
     basis: 'monthly',
     periods: 9,
     periodsLabel: '9 billing months',
@@ -202,7 +202,7 @@ export const providenceDay: AfterSchoolProgram = {
       { label: 'Unplanned schedule change', value: '$30 / hr' },
       { label: 'Enrichment withdrawal, after 1 class', value: '$25' },
       {
-        label: 'Schedule changes by email, by the 1st of the month. Billed monthly via Blackbaud Tuition Management. The $30/hr adjustment rate is explicitly **not** drop-in pricing — the school offers no drop-in for Extended Day.',
+        label: 'Schedule changes by email, by the 1st of the month. Billed monthly via Blackbaud Tuition Management. The $30/hr adjustment rate is **not** drop-in pricing, because the school offers no drop-in for Extended Day.',
         note: true,
       },
     ],
@@ -248,7 +248,7 @@ export const providenceDay: AfterSchoolProgram = {
     headline:
       'Extended Day is a child-development program, not a waiting room. The school says it is built on nurturing relationships, flexible scheduling and child-led choice.',
     subhead:
-      'The school publishes the enrichment afternoon step by step, and it changes by division. TK and K are picked up from their classrooms. Grades 1–2 are walked to the Dining Hall, and grades 3–5 make their own way there.',
+      'The enrichment afternoon follows clear steps, and they change by division. TK and K are picked up from their classrooms. Grades 1–2 are walked to the Dining Hall, and grades 3–5 make their own way there.',
     rhythmTitle: 'The enrichment afternoon, division by division',
     rhythm: [
       {
@@ -277,10 +277,10 @@ export const providenceDay: AfterSchoolProgram = {
     wordsTitle: 'What the Clubhouse offers',
     words: ['study', 'catch up with friends', 'unwind', 'play', 'eat', 'safe & supervised'],
     wordsText:
-      'A drop-in spot for every registered Middle Schooler, every school day, with no daily sign-up. Once registered, students may **sign themselves in and out** for practices, games, music lessons and rehearsals. So Middle Schoolers get much more freedom than younger students. In Lower School, study hall runs for grades 3–5 only, Monday–Thursday, 3:15–4:00 p.m., and is explicitly independent study with no one-on-one academic help.',
+      'A drop-in spot for every registered Middle Schooler, every school day, with no daily sign-up. Once registered, students may **sign themselves in and out** for practices, games, music lessons and rehearsals. So Middle Schoolers get much more freedom than younger students. In Lower School, study hall runs for grades 3–5 only, Monday–Thursday, 3:15–4:00 p.m., and is independent study, with no one-on-one academic help.',
     catalogTitle: 'Fall 2026 enrichment classes',
     catalogIntro:
-      'The school’s own Fall 2026 packet — real fees, days and grade bands. All classes run **10 sessions**. Most TK/K classes are $200 and most grades 1–5 classes are $220. Karate is $220 and YoLa is $200 for every grade they take. Students may take only **one** enrichment program per day, and enrollment in Extended Day is required to attend any of them.',
+      'These classes come from the school’s Fall 2026 packet, with real fees, days and grade bands. All classes run **10 sessions**. Most TK/K classes are $200 and most grades 1–5 classes are $220. Karate is $220 and YoLa is $200 for every grade they take. Students may take only **one** enrichment program per day, and enrollment in Extended Day is required to attend any of them.',
     dayFilters: ['All', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri'],
     gradeFilters: ['All', 'TK', 'K', '1', '2', '3', '4', '5'],
     classes: [
@@ -440,26 +440,26 @@ export const providenceDay: AfterSchoolProgram = {
     headline:
       'A strong TK–8 story. The school describes a Lower School program built on nurturing relationships and flexible scheduling, and its pricing is unusually transparent. Middle School has its own drop-in model.',
     subhead:
-      'The open questions are ratios, the Upper School gap, and the unpublished Activity Day fee — exactly what a visit answers.',
+      'On a visit, ask about ratios, what Upper School students can do after dismissal, and the Activity Day fee, which the school does not publish.',
     strengths: [
-      '**Fully published prices** — a complete published 40-cell grade × tier × days matrix, so a family can compute its exact monthly cost before applying.',
+      '**Fully published prices** — a full table of 40 prices by grade, tier and days, so a family can compute its exact monthly cost before applying.',
       '**Three tiers for the youngest students**, explicitly designed around sibling-pickup logistics. The 1:00 p.m. TK dismissal is a real burden and the school priced an answer to it.',
       '**A real enrichment catalog with real prices** — 15 Fall 2026 classes at $200–$220 across 10 sessions, taught by named outside professionals and PDS faculty.',
-      '**A published, division-specific enrichment rhythm** with escorted transitions and a school-provided nut-free snack — unusually concrete operational detail.',
+      '**A clear enrichment routine for each division**, with escorted transitions and a school-provided nut-free snack.',
       '**Serious health and safety infrastructure** — an RN on duty daily, Magnus records integration, full CPR/AED/First Aid training, a nut-free protocol and a locked medication log.',
       '**Financial assistance may extend to Extended Day and Clubhouse**, the school says.',
       '**Strong Activity Day coverage** — 7:45 a.m.–6:00 p.m. on teacher workdays and most holidays, opening at 7:00 a.m. on conference days.',
-      '**Clubhouse is cheap and frictionless** — $100/year flat, unlimited drop-in, with self-sign-out to practices and rehearsals.',
+      '**Clubhouse is low-cost and easy to use** — $100/year flat, unlimited drop-in, with self-sign-out to practices and rehearsals.',
     ],
     watchouts: [
-      '**Upper School isn’t covered.** Grades 9–12 dismiss at 3:10 p.m. with no published program of any kind.',
+      '**Upper School isn’t covered.** Grades 9–12 dismiss at 3:10 p.m., and the school does not publish an after-school program for them.',
       '**No before-school care on regular days** at any division. On Activity Days, care does start at 7:45 a.m., or 7:00 a.m. on conference days.',
       '**No drop-in for Extended Day.** Families who need care only now and then would use the $30/hour adjustment rate, which the school says is not drop-in pricing.',
-      '**Enrichment is gated behind Extended Day enrollment**, so a single class always carries a monthly Extended Day charge with it.',
+      '**Enrichment requires Extended Day enrollment**, so a single class always carries a monthly Extended Day charge with it.',
       '**The school does not publish the Activity Day fee**, so ask what to budget for the days that most often break childcare.',
       '**Study hall is limited** — grades 3–5 only, Monday–Thursday, 45 minutes, and it is independent study with no one-on-one help. Grades 1–2 do not have one.',
-      '**Cost stacks on already-high tuition** — grades 1–5 full-time is $470/month on top of $32,960; TK full-time is $750/month on top of $25,510.',
-      '**Late pickup is $1.00 per minute** and unbounded.',
+      '**The cost comes on top of tuition** — grades 1–5 full-time is $470/month on top of $32,960; TK full-time is $750/month on top of $25,510.',
+      '**Late pickup is $1.00 per minute**, with no cap given.',
     ],
     checklist: [
       'What is the Activity Day fee, and is it per-day or bundled for monthly-enrolled families?',

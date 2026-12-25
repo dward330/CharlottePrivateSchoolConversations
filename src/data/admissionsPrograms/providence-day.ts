@@ -143,7 +143,7 @@ export const providenceDay: AdmissionsProgram = {
           },
           {
             kicker: 'Age eligibility',
-            text: 'The school publishes one rule: applicants must be **at least 4 at the time of assessment**. A specific "turn 4/5 by September 1" cutoff isn\'t published — confirm your child\'s eligibility with admissions before applying.',
+            text: 'Applicants must be **at least 4 at the time of assessment**. The school doesn\'t publish a specific cutoff, such as turning 4 or 5 by September 1, so confirm your child\'s eligibility with admissions before applying.',
           },
         ],
         checklistCallout: {
@@ -252,7 +252,7 @@ export const providenceDay: AdmissionsProgram = {
             text: 'Grades 1–5 shares the Grades 1–12 calendar, but the requirements split inside it. **Rising Grade 1** is treated like the youngest applicants — WPPSI-IV, a Teacher Information Form, a PD Teacher Evaluation and a report card. **Rising Grades 2–5** take the WISC-V (Grades 2–4) or the ISEE (Grade 5), and add a Transcript Release Form and a Day Visit. Your Charger Commons checklist shows exactly which items apply to your child.',
           },
           {
-            kicker: 'There IS a visit step — for Grades 2–5',
+            kicker: 'Grades 2–5 do have a visit step',
             text: 'Rising Grades 2–5 include a **Day Visit and Teacher Evaluation**, so your child spends a day in a PD classroom and is observed there. Rising Grade 1 has no published day-visit step. Ask on your tour how the visit is scheduled.',
           },
         ],
@@ -350,7 +350,7 @@ export const providenceDay: AdmissionsProgram = {
         watchOuts: [
           {
             kicker: 'The test is the ISEE',
-            text: 'The school names the **Independent School Entrance Exam (ISEE)** as the required test for this band. The exam comes in levels by grade. Confirm with admissions which level your child takes. Then book a test date early enough that scores arrive before the February 26 materials deadline.',
+            text: 'The **Independent School Entrance Exam (ISEE)** is the required test for this band. The exam comes in levels by grade. Confirm with admissions which level your child takes. Then book a test date early enough that scores arrive before the February 26 materials deadline.',
           },
           {
             kicker: 'International applicants',

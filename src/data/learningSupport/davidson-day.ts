@@ -69,7 +69,7 @@ export const davidsonDay: LearningSupportProgram = {
     { value: '5', label: 'LEC services', note: 'tutoring, academic coaching, social skills groups, speech-language therapy and occupational therapy' },
     { value: '13', label: 'Learning Enrichment Center staff', note: 'nine learning specialists, a director, a coordinator, a speech-language pathologist and a literacy coach' },
     { value: '$47', label: 'a 30-minute summer tutoring session', note: 'summer 2026, billed to the family’s Patriot Account; school-year rates are not published' },
-    { value: '2', label: 'school counselors', note: 'a Lower School Counselor and a Middle and Upper School Counselor, per the staff directory' },
+    { value: '2', label: 'school counselors', note: 'a Lower School Counselor and a Middle and Upper School Counselor' },
   ],
 
   eligibility: {
@@ -87,7 +87,7 @@ export const davidsonDay: LearningSupportProgram = {
 
   services: {
     headline:
-      'Every service the school’s pages describe, grouped and coded by who delivers it. LEC services are billed; the school publishes its summer 2026 rates but not its school-year rates. Pick your child’s need to see what applies.',
+      'Every service the school describes, grouped by type and marked by who delivers it. LEC services are billed; the school publishes its summer 2026 rates but not its school-year rates. Pick your child’s need to see what applies.',
     verdicts: {
       read: {
         head: 'One-on-one tutoring for reading, plus a Lower School literacy coach and reading specialist. No reading method is named.',
@@ -125,7 +125,7 @@ export const davidsonDay: LearningSupportProgram = {
           {
             service: 'Specialized teachers',
             code: 'IH',
-            detail: 'Nine Learning Specialists, a Lower School Literacy Coach and a Director of Learning Services staff the LEC; the directory also lists a Lower School Reading Specialist.',
+            detail: 'Nine Learning Specialists, a Lower School Literacy Coach and a Director of Learning Services staff the LEC; the school also has a Lower School Reading Specialist.',
             needs: ['read', 'attn', 'math'],
           },
           {
@@ -272,7 +272,7 @@ export const davidsonDay: LearningSupportProgram = {
           },
           { service: 'Crisis resources', code: 'NS', detail: 'No crisis resources are published.', needs: ['social'] },
           { service: 'School psychologist', code: 'NS', detail: 'None named.', needs: ['social'] },
-          { service: 'School nurse', code: 'IH', detail: 'A School Nurse is listed in the staff directory.', needs: [] },
+          { service: 'School nurse', code: 'IH', detail: 'The school has a School Nurse.', needs: [] },
         ],
       },
       {
@@ -295,7 +295,7 @@ export const davidsonDay: LearningSupportProgram = {
       { name: 'Rebecca Miller', role: 'Speech/Language Pathologist', email: 'rmiller@davidsonday.org' },
       { name: 'Samantha Lasker', role: 'Occupational Therapist', email: 'slasker@davidsonday.org' },
     ],
-    note: 'The speech-language pathologist is on the LEC staff list. The occupational therapist is in the staff directory, not on the LEC staff list. The school does not say whether either one works for Speech Techniques or Integrative Wellness. School-year therapy rates are shared with families before school starts and are not published.',
+    note: 'The speech-language pathologist is on the LEC staff. The occupational therapist is on the school’s staff, but is not listed with the LEC. The school does not say whether either one works for Speech Techniques or Integrative Wellness. School-year therapy rates are shared with families before school starts and are not published.',
     sources: [LEC, SUMMER, DIRECTORY],
   },
 
@@ -348,7 +348,7 @@ export const davidsonDay: LearningSupportProgram = {
     ],
     note: {
       strong: 'Requests go to Dr. Chuck LaRusso, Director of Learning Services.',
-      muted: 'The school’s 2026 summer letter signs him “Director of Curriculum.”',
+      muted: 'The school’s 2026 summer letter gives his title as Director of Curriculum.',
     },
     sources: [LEC, DIRECTORY, LEADERSHIP],
   },

@@ -200,7 +200,7 @@ export const cannon: AfterSchoolProgram = {
     headline:
       'The school describes homework help, sports, art, cooking, nature and a garden. It does not publish a daily schedule.',
     subhead:
-      'What Cannon does publish in real detail is Beyond the Bell, with three 10-week enrichment sessions a year. Every class has a day, a grade band, a provider or role, and a fee.',
+      'Cannon shares the most detail about Beyond the Bell, with three 10-week enrichment sessions a year. Every class has a day, a grade band, a provider or role, and a fee.',
     rhythm: [],
     wordsTitle: 'What the program offers',
     words: [
@@ -304,7 +304,7 @@ export const cannon: AfterSchoolProgram = {
       '**Enrichment and care are separate purchases.** A 3:00–4:00 Beyond the Bell class does not cover you to 6:00, so the costs stack.',
       '**The Middle School 3:15 rule can bill you in without an opt-in** — a parent 20 minutes late for a 3:00 pickup may find their child moved into paid care.',
       '**No published daily rhythm and no staff-to-child ratios**, so you cannot tell how much of the three hours is homework versus free play.',
-      '**Teacher workdays and holidays are unaddressed**, and there is no paid before-school care — only free arrival from 7:30 a.m.',
+      '**The school does not say whether there is care on teacher workdays and holidays**, and there is no paid before-school care — only free arrival from 7:30 a.m.',
     ],
     checklist: [
       'What are the 2026-27 rates, and where are they published for prospective families? The only card I could find is 2025-26 and lives on a backup page.',

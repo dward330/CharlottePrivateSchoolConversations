@@ -90,18 +90,18 @@ export const providenceDay: LearningSupportProgram = {
 
   services: {
     headline:
-      'Every service the school’s pages describe, grouped and coded by who delivers it. Learning Specialist support has no published fee; tutoring and therapy are paid to the provider. Pick your child’s need to see what applies.',
+      'Every service the school describes, grouped and marked by who delivers it. Learning Specialist support has no published fee; tutoring and therapy are paid to the provider. Pick your child’s need to see what applies.',
     verdicts: {
       read: {
-        head: 'Learning Specialists and paid one-on-one tutoring, but no named reading intervention.',
+        head: 'Learning Specialists and paid one-on-one tutoring. The school does not name a reading intervention.',
         body: 'Lower School literacy is built on structured literacy principles. The PD Tutoring Program offers one-on-one tutoring in most subject areas and at all grade levels.',
       },
       attn: {
-        head: 'Accommodations through the Learning Specialists; no executive-function coaching is named.',
+        head: 'Accommodations through the Learning Specialists; the school does not mention executive-function coaching.',
         body: 'Their main role, the school says, is to help students become successful learners and self-advocates. Families can request accommodations for classroom and standardized tests through them.',
       },
       math: {
-        head: 'No math intervention is named.',
+        head: 'The school does not name a math intervention.',
         body: 'Kindergarten through fifth grade use Singapore Math. One-on-one tutoring is available at every grade, paid to the tutor.',
       },
       speech: {
@@ -117,8 +117,8 @@ export const providenceDay: LearningSupportProgram = {
         body: 'The counseling program has three parts. It gives direct counseling, indirect support, and programs in social-emotional learning (handling feelings and friendships) for all students. Counselors also work with families, therapists and others who treat a child.',
       },
       gifted: {
-        head: 'No gifted program is described.',
-        body: 'The school’s pages describe no gifted identification or services.',
+        head: 'The school does not describe a gifted program.',
+        body: 'The school does not mention gifted identification or services.',
       },
     },
     groups: [
@@ -140,7 +140,7 @@ export const providenceDay: LearningSupportProgram = {
           {
             service: 'Math intervention',
             code: 'NS',
-            detail: 'No math intervention is named. Kindergarten through fifth grade use Singapore Math.',
+            detail: 'The school does not name a math intervention. Kindergarten through fifth grade use Singapore Math.',
             needs: ['math'],
           },
           {
@@ -163,7 +163,7 @@ export const providenceDay: LearningSupportProgram = {
           {
             service: 'Eligibility documentation',
             code: 'NS',
-            detail: 'Services are for students with a diagnosis or an evaluation under way, but the pages do not say what to submit or when.',
+            detail: 'Services are for students with a diagnosis or an evaluation under way, but the school does not say what to submit or when.',
             needs: ['read', 'attn', 'math'],
           },
         ],
@@ -198,7 +198,7 @@ export const providenceDay: LearningSupportProgram = {
           {
             service: 'Testing accommodations',
             code: 'IH',
-            detail: 'Requested through the Learning Specialists, for classroom tests and standardized tests. Who files College Board and ACT requests is not stated.',
+            detail: 'Requested through the Learning Specialists, for classroom tests and standardized tests. The school does not say who files College Board and ACT requests.',
             needs: ['read', 'attn'],
           },
           {
@@ -243,7 +243,7 @@ export const providenceDay: LearningSupportProgram = {
       {
         name: 'Language',
         rows: [
-          { service: 'ESL / English-language support', code: 'NS', detail: 'Not described on the school’s pages.', needs: [] },
+          { service: 'ESL / English-language support', code: 'NS', detail: 'The school does not describe this.', needs: [] },
         ],
       },
     ],
@@ -261,7 +261,7 @@ export const providenceDay: LearningSupportProgram = {
     people: [
       { name: 'Joyce Harris', role: 'Tutoring and Related Services Coordinator', email: 'joyce.harris@providenceday.org' },
     ],
-    note: 'The therapists are not named. When a student needs more specialized help, the Learning Specialists work with parents to find outside services.',
+    note: 'The school does not name the therapists. When a student needs more specialized help, the Learning Specialists work with parents to find outside services.',
     sources: [SS],
   },
 
@@ -283,7 +283,7 @@ export const providenceDay: LearningSupportProgram = {
         code: 'IH',
         title: 'Accommodations',
         text: 'Families may ask the Learning Specialists for accommodations in the classroom and on standardized tests.',
-        muted: 'Who files College Board and ACT requests is not stated.',
+        muted: 'The school does not say who files College Board and ACT requests.',
       },
       {
         code: 'NS',
@@ -293,7 +293,7 @@ export const providenceDay: LearningSupportProgram = {
       {
         code: 'NS',
         title: 'Documents for an existing plan',
-        text: 'The pages do not say what a family should send about an earlier diagnosis, 504 plan or IEP, or when.',
+        text: 'The school does not say what a family should send about an earlier diagnosis, 504 plan or IEP, or when.',
       },
     ],
     sources: [SS],
@@ -328,7 +328,7 @@ export const providenceDay: LearningSupportProgram = {
 
   ask: {
     headline:
-      'Twelve questions to take on the tour, covering what the school’s site leaves unanswered: prior plans, evaluations, costs, therapy beyond Lower School and support during the school day.',
+      'Twelve questions to take on the tour, covering what the school’s website does not say: prior plans, evaluations, costs, therapy beyond Lower School and support during the school day.',
     questions: [
       'How do you handle a 504 plan or IEP from a previous school, and who decides what support my child gets?',
       'What documents should we send about a diagnosis or evaluation, and should they come with the application or after enrollment?',

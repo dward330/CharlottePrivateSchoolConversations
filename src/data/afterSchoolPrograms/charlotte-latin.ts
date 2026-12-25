@@ -100,7 +100,7 @@ export const charlotteLatin: AfterSchoolProgram = {
       },
       {
         kind: 'gap',
-        text: 'The cost of the full-day non-school-day program is never stated — it is not said whether those days are included in the semester rate or billed on top.',
+        text: 'The school does not publish the cost of the full-day non-school-day program. Ask whether those days are included in the semester rate or billed on top.',
       },
       {
         kind: 'gap',
@@ -260,11 +260,11 @@ export const charlotteLatin: AfterSchoolProgram = {
       'mentorship',
     ],
     wordsText:
-      '"A GREAT DAY DOESN’T NEED TO END" is the Hawks’ Club headline; the program is "a vibrant and engaging environment where students can build friendships, explore new interests, and be part of a connected after-school community" and "a welcoming space for children to transition from the school day to their home routines." In student voice, from the Lower School page: "Hawks’ Club gives us the space to transition from school to home each day. With plenty of activity and enrichment class options, we learn new skills, compete in sports, make friends, study, and play."',
+      '"A GREAT DAY DOESN’T NEED TO END" is the Hawks’ Club headline. The school describes a vibrant, engaging place where students build friendships, explore new interests and belong to a connected after-school community. It also calls the club a welcoming space to move from the school day to home routines. In student voice, from the Lower School page: "Hawks’ Club gives us the space to transition from school to home each day. With plenty of activity and enrichment class options, we learn new skills, compete in sports, make friends, study, and play."',
     catalogTitle: 'The enrichment catalog — 27 classes',
     catalogEstimated: false,
     catalogIntro:
-      'Latin offers six-, eight- and ten-week enrichment classes, open to all Lower School students and taught by professional instructors. The **class names below are exactly as published**. But the school publishes no day, no grade range and no fee for any of them, so those columns say not published.',
+      'Latin offers six-, eight- and ten-week enrichment classes, open to all Lower School students and taught by professional instructors. The **class names below are the school’s own**. It does not publish a day, grade range or fee for any of them, so those columns say not published.',
     dayFilters: [],
     gradeFilters: [],
     classes: [
@@ -332,13 +332,13 @@ export const charlotteLatin: AfterSchoolProgram = {
 
   verdict: {
     headline:
-      'An unusually well-housed and well-staffed Lower School program with mostly linear pricing — that stops completely at grade 5.',
+      'An unusually well-housed and well-staffed Lower School program with mostly linear pricing. It runs through grade 5.',
     subhead:
       'Two things are worth asking about: the extra cost for TK and K, and the fees the school does not publish. Middle School families should ask what happens after dismissal.',
     strengths: [
-      '**A dedicated after-school building**, not a repurposed cafeteria or gym — materially better for a child spending three-plus hours a day there.',
+      '**A dedicated after-school building**, not a repurposed cafeteria or gym. That makes a difference for a child spending three-plus hours a day there.',
       '**Two credentialed adults per room** — the school says each classroom has a dedicated lead teacher and an assistant teacher.',
-      '**Mostly linear pricing with real granularity** — three genuine pickup times and 1–5 day choice, so a family needing exactly two days to 4:30 pays for exactly that.',
+      '**Mostly linear pricing with plenty of choice** — three pickup times and 1–5 days a week, so a family needing exactly two days to 4:30 pays for exactly that.',
       '**Grades 1–5 pricing** — $295 a semester for one day a week to 4:30, and $2,950 a year for five-day coverage to 4:30.',
       '**Full-day coverage on teacher workdays and conference days**, 7:30 a.m.–4:45 p.m., with real field trips — solving the days that most often break childcare.',
       '**A deep 27-class enrichment catalog** with credible outside vendors, spanning STEM, arts and eight-plus sports.',
@@ -350,7 +350,7 @@ export const charlotteLatin: AfterSchoolProgram = {
       '**TK and K families pay more**, because their day ends earlier. Care from 1:30 to 2:55 is $1,725 a semester, and five-day coverage to 6:00 p.m. is $9,300 a year.',
       '**No published daily schedule** for a program a child may spend three hours a day in.',
       '**Enrichment classes are listed by name only.** The school does not publish days, grade ranges or fees, and the page that once had them is no longer up.',
-      '**No drop-in option is published.** The model appears to be pre-registered fixed days billed by semester, with no published way to change mid-semester.',
+      '**No drop-in option is published.** Families appear to sign up ahead for fixed days, billed by semester. The school does not say how to change days mid-semester.',
       '**Some fees are not published**: registration, late pickup, schedule changes, refunds and the non-school-day rate. The summer camp does publish its version of each, so ask Hawks’ Club for theirs.',
       '**The school does not say whether financial aid applies.** It lists after-school with its other optional costs, alongside transportation.',
       '**The school’s pages give different dismissal times**, so confirm yours. Two pricing rows also break the pattern every other row follows.',

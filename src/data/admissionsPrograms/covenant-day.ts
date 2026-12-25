@@ -199,7 +199,7 @@ export const covenantDay: AdmissionsProgram = {
             tag: 'by Jan 2',
             tagKind: 'accent',
             detail:
-              'This deadline is two weeks earlier than every other grade\'s, and the whole JK/K calendar runs ahead with it. The fee is **non-refundable** and is charged per application. Age guidance is published: a child **should be four years old by March 1, 2027** to apply for JK, and **five years old by June 1, 2027** to apply for kindergarten. The Admissions Office decides which of the two fits your child. It weighs the birthday alongside an individual assessment of your child\'s developmental readiness: social, emotional, physical and academic.',
+              'This deadline is two weeks earlier than every other grade\'s, and the whole JK/K calendar runs ahead with it. The fee is **non-refundable** and is charged per application. The school gives a guide on age. A child **should be four years old by March 1, 2027** to apply for JK, and **five years old by June 1, 2027** to apply for kindergarten. The Admissions Office decides which of the two fits your child. It weighs the birthday alongside an individual assessment of your child\'s developmental readiness: social, emotional, physical and academic.',
           },
           {
             title: 'Book the WPPSI screening',
@@ -583,7 +583,7 @@ export const covenantDay: AdmissionsProgram = {
           label: 'Band-only requirement',
           cells: {
             jkk: 'Four by Mar 1, 2027 for JK; five by Jun 1, 2027 for K',
-            g15: 'The instrument changes twice inside the band',
+            g15: 'The test changes twice inside the band',
             g611: 'Grade 6 adds a math and English assessment to the shadow day',
           },
         },
@@ -655,7 +655,7 @@ export const covenantDay: AdmissionsProgram = {
         ],
       },
       disclaimer:
-        'Dates are the 2027–28 entry cycle as published on covenantday.org and retrieved in September 2026 — the Key Dates calendar, the six Admissions Steps and the apply page, which agree with one another. Cycle dates shift year to year — verify against the live calendar before acting. Compiled by Charlotte School Compare; not affiliated with Covenant Day School.',
+        'Dates are the 2027–28 entry cycle as published on covenantday.org and retrieved in September 2026. They come from the Key Dates calendar, the six Admissions Steps and the apply page. Cycle dates shift year to year — verify against the live calendar before acting. Compiled by Charlotte School Compare; not affiliated with Covenant Day School.',
     },
 
     sources: [

@@ -514,7 +514,7 @@ export const charlotteCountryDay: InternationalTravelProgram = {
   /* ----------------------- model un, worldquest & charlotte's global partners -- */
   network: {
     headline:
-      'No global-schools network membership is published; instead, Model UN, Academic WorldQuest and Charlotte\'s own global institutions — "Global starts Local."',
+      'Model UN, Academic WorldQuest and Charlotte\'s own global institutions — "Global starts Local." The school does not publish a global-schools network membership.',
     intro: {
       strong:
         'The program leans on competitions and on Charlotte\'s international community, under the Office of International Studies\' motto, "Global starts Local."',
@@ -711,14 +711,14 @@ export const charlotteCountryDay: InternationalTravelProgram = {
   /* --------------------------------------------- verdict & ask the school -- */
   verdict: {
     headline:
-      "Where the program stands out, and eleven questions the school's website doesn't answer yet — Upper School prices, aid, selection and safety.",
+      "Where the program stands out, and eleven questions to ask the school — on Upper School prices, aid, selection and safety.",
     standsOut: {
       summary:
         'Country Day publishes an unusually full Middle School travel program: six experiences from 6th grade. Its Southampton exchange has run since 1991.',
       points: [
         'A 6th-grade start, with grade, group size and selection published for every Middle School trip',
         'Three sister schools, with homestays both ways',
-        'A run of state firsts the school claims: 1988, 1992, 2007, 2015',
+        'A run of state firsts, the school says: 1988, 1992, 2007, 2015',
         'A global community on campus: 57 parent nationalities and full-time ESL',
       ],
     },

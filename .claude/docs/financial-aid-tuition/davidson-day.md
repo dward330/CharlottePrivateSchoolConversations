@@ -529,8 +529,8 @@ Archive):
 
 ## Reduced-day early-childhood options (discontinued from the published table)
 
-These are preserved for completeness; they are **not** comparable to the main
-Early Childhood series above and should not be charted against it.
+These are here for the record. They are **not** comparable to the main Early Childhood
+series above.
 
 | Option (as labeled that year) | 2022–23 | 2023–24 | 2024–25 | 2025–26 |
 | --- | --- | --- | --- | --- |
