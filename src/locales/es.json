@@ -1167,14 +1167,18 @@
     "code": {
       "am": "AM",
       "pm": "PM",
-      "notStated": "NO INDICADO"
+      "notStated": "NO INDICADO",
+      "morningOnly": "SOLO POR LA MAÑANA",
+      "askSchool": "PREGUNTE A LA ESCUELA"
     },
     "legend": {
       "am": "ruta de la mañana, hacia el campus",
       "pm": "ruta de la tarde, desde el campus",
       "neighborhood": "parada de vecindario",
       "campus": "campus",
-      "notStated": "no aparece en el sitio de la escuela, lo que no significa que no sea cierto"
+      "notStated": "no aparece en el sitio de la escuela, lo que no significa que no sea cierto",
+      "stopTime": "una hora de parada",
+      "atSchool": "en la escuela: horas de llegada y de salida"
     },
     "yourStop": "Tu parada",
     "routes_one": "{{count}} ruta",
@@ -1188,6 +1192,25 @@
       "route": "Ruta",
       "noStop": "no para aquí",
       "notOnRoute": "no está en esta ruta"
+    },
+    "pickups": {
+      "morning": "Recogida de la mañana",
+      "atSchool": "En la escuela",
+      "afternoon": "Regreso de la tarde",
+      "tally_one": "{{count}} zona",
+      "tally_many": "{{count}} de zonas, de la primera recogida a la última",
+      "tally_other": "{{count}} zonas, de la primera recogida a la última",
+      "tallyAfternoon_one": "{{count}} zona",
+      "tallyAfternoon_many": "{{count}} de zonas, del primer regreso al último",
+      "tallyAfternoon_other": "{{count}} zonas, del primer regreso al último",
+      "or": "{{a}} o {{b}}",
+      "sr": {
+        "both": "Recogida a las {{pickup}}, regreso a las {{dropoff}}.",
+        "morningOnly": "Recogida a las {{pickup}}. Por la tarde no hay regreso aquí.",
+        "askSchool": "Recogida a las {{pickup}}. El regreso de la tarde no está claro, pregunte a la escuela.",
+        "pickup": "Recogida a las {{pickup}}.",
+        "dropoff": "Regreso a las {{dropoff}}."
+      }
     },
     "asOf": "Investigación actualizada al {{date}}."
   },

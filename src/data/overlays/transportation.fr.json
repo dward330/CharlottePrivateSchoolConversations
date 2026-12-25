@@ -74,6 +74,7 @@
       "of": "8f2c25ab",
       "at": [
         "providence-day:stats[3].value",
+        "providence-day:routes.pickups.rows[8].pickup",
         "providence-day:carpool.cells[0].value",
         "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
         "cannon:carpool.cells[0].value"
@@ -104,156 +105,172 @@
       "t": "Secteurs et horaires",
       "of": "66c7a834",
       "at": [
-        "providence-day:routes.areas[0].name"
+        "providence-day:routes.pickups.name"
       ]
     },
     {
-      "t": "Myers Park",
-      "of": "7e99ea97",
+      "t": "7:00 a.m.",
+      "of": "0c2d6c4e",
       "at": [
-        "providence-day:routes.areas[0].rows[0].name"
+        "providence-day:routes.pickups.rows[0].pickup",
+        "providence-day:routes.pickups.rows[1].pickup",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[1].time"
       ]
     },
     {
-      "t": "Le matin, le bus passe au parking du country club à 7:20 a.m. L’après-midi, il dépose les élèves à l’Outreach Center ou à Freedom Park, à 3:30 p.m. ou 3:40 p.m.",
-      "of": "dc77c84f",
+      "t": "3:50 p.m.",
+      "of": "4eb19e40",
       "at": [
-        "providence-day:routes.areas[0].rows[0].text"
+        "providence-day:routes.pickups.rows[0].dropoffs[0]",
+        "providence-day:routes.pickups.rows[1].dropoffs[0]",
+        "charlotte-country-day:routes.groups[1].rows[3].stops[2].time",
+        "charlotte-country-day:routes.groups[1].rows[4].stops[2].time"
       ]
     },
     {
-      "t": "Dilworth",
-      "of": "dc42167e",
+      "t": "Sur le parking.",
+      "of": "e0e38ea8",
       "at": [
-        "providence-day:routes.areas[0].rows[1].name"
+        "providence-day:routes.pickups.rows[1].detail"
       ]
     },
     {
-      "t": "Départ à 7:15 a.m., retour à 3:35 p.m. Le bus s’arrête au parking situé à l’angle de Dilworth Road et d’Arosa Avenue.",
-      "of": "4df90b25",
+      "t": "7:10 a.m.",
+      "of": "e0c93fdd",
       "at": [
-        "providence-day:routes.areas[0].rows[1].text"
+        "providence-day:routes.pickups.rows[2].pickup",
+        "charlotte-country-day:routes.groups[0].rows[2].stops[0].time"
       ]
     },
     {
-      "t": "Mint Museum",
-      "of": "77400957",
+      "t": "3:40 p.m.",
+      "of": "9030d603",
       "at": [
-        "providence-day:routes.areas[0].rows[2].name"
+        "providence-day:routes.pickups.rows[2].dropoffs[0]",
+        "providence-day:routes.pickups.rows[5].dropoffs[1]",
+        "charlotte-country-day:routes.groups[1].rows[0].stops[3].time"
       ]
     },
     {
-      "t": "Le matin seulement, sur Randolph Road : départ à 7:25 a.m. L’après-midi, les élèves descendent à l’Outreach Center, à Myers Park.",
-      "of": "68c4f058",
+      "t": "5815 Carmel Road.",
+      "of": "0470c232",
       "at": [
-        "providence-day:routes.areas[0].rows[2].text"
+        "providence-day:routes.pickups.rows[3].detail"
       ]
     },
     {
-      "t": "Ballantyne",
-      "of": "b95cd961",
+      "t": "7:15 a.m.",
+      "of": "94db6234",
       "at": [
-        "providence-day:routes.areas[0].rows[3].name"
+        "providence-day:routes.pickups.rows[3].pickup",
+        "providence-day:routes.pickups.rows[4].pickup",
+        "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
       ]
     },
     {
-      "t": "Départ à 7:00 a.m., retour à 3:50 p.m.",
-      "of": "4097f118",
+      "t": "3:35 p.m.",
+      "of": "f7b619f3",
       "at": [
-        "providence-day:routes.areas[0].rows[3].text"
+        "providence-day:routes.pickups.rows[3].dropoffs[0]",
+        "providence-day:routes.pickups.rows[4].dropoffs[0]"
       ]
     },
     {
-      "t": "Carmel",
-      "of": "0614568d",
+      "t": "Parking à l’angle de Dilworth Road et d’Arosa Avenue.",
+      "of": "acd3f0ab",
       "at": [
-        "providence-day:routes.areas[0].rows[4].name",
-        "providence-day:cost.cells[1].title"
+        "providence-day:routes.pickups.rows[4].detail"
       ]
     },
     {
-      "t": "Départ à 7:15 a.m., retour à 3:35 p.m., au 5815 Carmel Road.",
-      "of": "802bb2e3",
+      "t": "Le matin, le bus passe au parking du country club.",
+      "of": "8cc79e76",
       "at": [
-        "providence-day:routes.areas[0].rows[4].text"
+        "providence-day:routes.pickups.rows[5].detail"
       ]
     },
     {
-      "t": "Blakeney",
-      "of": "be4e4c02",
+      "t": "7:20 a.m.",
+      "of": "d0b16d9c",
       "at": [
-        "providence-day:routes.areas[0].rows[5].name"
+        "providence-day:routes.pickups.rows[5].pickup",
+        "providence-day:routes.pickups.rows[6].pickup",
+        "charlotte-country-day:routes.groups[0].rows[0].stops[0].time",
+        "charlotte-country-day:routes.groups[0].rows[1].stops[1].time",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[2].time",
+        "charlotte-country-day:late.entries[0].chip.when"
       ]
     },
     {
-      "t": "Départ à 7:00 a.m., retour à 3:50 p.m., sur le parking.",
-      "of": "76afc829",
+      "t": "3:30 p.m.",
+      "of": "9384f832",
       "at": [
-        "providence-day:routes.areas[0].rows[5].text"
+        "providence-day:routes.pickups.rows[5].dropoffs[0]",
+        "providence-day:routes.pickups.rows[8].dropoffs[0]",
+        "charlotte-country-day:routes.groups[1].rows[1].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[2].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[3].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[4].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[5].stops[1].time",
+        "charlotte-country-day:carpool.cells[6].value"
       ]
     },
     {
-      "t": "Stonecrest",
-      "of": "9f7d16dd",
+      "t": "L’après-midi, le bus dépose les élèves à l’Outreach Center de Myers Park Presbyterian Church ou à Freedom Park.",
+      "of": "ff35f08a",
       "at": [
-        "providence-day:routes.areas[0].rows[6].name",
-        "providence-day:late.entries[2].title"
+        "providence-day:routes.pickups.rows[5].note"
       ]
     },
     {
-      "t": "Départ à 7:10 a.m., retour à 3:40 p.m.",
-      "of": "c961b028",
+      "t": "Sur Park S Dr.",
+      "of": "cb9661a1",
       "at": [
-        "providence-day:routes.areas[0].rows[6].text"
+        "providence-day:routes.pickups.rows[6].detail"
       ]
     },
     {
-      "t": "South Park",
-      "of": "72ecb986",
+      "t": "Le formulaire d’inscription envoie les passagers de l’après-midi à Carmel ou à Foxcroft, mais l’école indique aussi une heure l’après-midi ici.",
+      "of": "149848be",
       "at": [
-        "providence-day:routes.areas[0].rows[7].name"
+        "providence-day:routes.pickups.rows[6].note"
       ]
     },
     {
-      "t": "Départ à 7:20 a.m., sur Park S Dr. Le formulaire d’inscription envoie les passagers de l’après-midi à Carmel ou à Foxcroft, mais l’école indique aussi une heure l’après-midi ici : demandez laquelle est la bonne.",
-      "of": "95dac191",
+      "t": "Sur Randolph Road.",
+      "of": "616fb1c4",
       "at": [
-        "providence-day:routes.areas[0].rows[7].text"
+        "providence-day:routes.pickups.rows[7].detail"
       ]
     },
     {
-      "t": "Foxcroft",
-      "of": "91d03702",
+      "t": "7:25 a.m.",
+      "of": "1f19b445",
       "at": [
-        "providence-day:routes.areas[0].rows[8].name"
+        "providence-day:routes.pickups.rows[7].pickup",
+        "charlotte-country-day:routes.groups[0].rows[2].stops[1].time",
+        "charlotte-country-day:routes.groups[0].rows[3].stops[0].time"
       ]
     },
     {
-      "t": "Départ à 7:30 a.m., retour à 3:30 p.m., sur Sedley Road.",
-      "of": "d5a30d92",
+      "t": "L’après-midi, les élèves descendent à l’Outreach Center, à Myers Park.",
+      "of": "6c13e2b5",
       "at": [
-        "providence-day:routes.areas[0].rows[8].text"
+        "providence-day:routes.pickups.rows[7].note"
       ]
     },
     {
-      "t": "Horaires à l’école",
-      "of": "46b497ea",
+      "t": "Sur Sedley Road.",
+      "of": "3ff48c62",
       "at": [
-        "providence-day:routes.areas[0].rows[9].name"
-      ]
-    },
-    {
-      "t": "L’école ne dit pas à quelle heure les bus arrivent sur le campus le matin ni à quelle heure ils en repartent l’après-midi.",
-      "of": "67dd168d",
-      "at": [
-        "providence-day:routes.areas[0].rows[9].text"
+        "providence-day:routes.pickups.rows[8].detail"
       ]
     },
     {
       "t": "À quelle heure chaque bus arrive-t-il à l’école le matin, et à quelle heure repart-il l’après-midi ?",
       "of": "48494e0b",
       "at": [
-        "providence-day:routes.areas[0].rows[9].question"
+        "providence-day:routes.pickups.schoolTimes.question"
       ]
     },
     {
@@ -282,6 +299,13 @@
       "of": "3b88ac5d",
       "at": [
         "providence-day:cost.cells[0].text"
+      ]
+    },
+    {
+      "t": "Carmel",
+      "of": "0614568d",
+      "at": [
+        "providence-day:cost.cells[1].title"
       ]
     },
     {
@@ -382,6 +406,13 @@
       "of": "62fb090c",
       "at": [
         "providence-day:late.entries[2].chip.when"
+      ]
+    },
+    {
+      "t": "Stonecrest",
+      "of": "9f7d16dd",
+      "at": [
+        "providence-day:late.entries[2].title"
       ]
     },
     {
@@ -935,16 +966,6 @@
       ]
     },
     {
-      "t": "7:20 a.m.",
-      "of": "d0b16d9c",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[0].stops[0].time",
-        "charlotte-country-day:routes.groups[0].rows[1].stops[1].time",
-        "charlotte-country-day:routes.groups[0].rows[4].stops[2].time",
-        "charlotte-country-day:late.entries[0].chip.when"
-      ]
-    },
-    {
       "t": "Ligne #2",
       "of": "196106cb",
       "at": [
@@ -971,21 +992,6 @@
       "of": "18610538",
       "at": [
         "charlotte-country-day:routes.groups[0].rows[2].name"
-      ]
-    },
-    {
-      "t": "7:10 a.m.",
-      "of": "e0c93fdd",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[2].stops[0].time"
-      ]
-    },
-    {
-      "t": "7:25 a.m.",
-      "of": "1f19b445",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[2].stops[1].time",
-        "charlotte-country-day:routes.groups[0].rows[3].stops[0].time"
       ]
     },
     {
@@ -1019,24 +1025,10 @@
       ]
     },
     {
-      "t": "7:00 a.m.",
-      "of": "0c2d6c4e",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[4].stops[1].time"
-      ]
-    },
-    {
       "t": "Ligne #6",
       "of": "1d610d17",
       "at": [
         "charlotte-country-day:routes.groups[0].rows[5].name"
-      ]
-    },
-    {
-      "t": "7:15 a.m.",
-      "of": "94db6234",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
       ]
     },
     {
@@ -1077,13 +1069,6 @@
       ]
     },
     {
-      "t": "3:40 p.m.",
-      "of": "9030d603",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[0].stops[3].time"
-      ]
-    },
-    {
       "t": "Ligne #8",
       "of": "1360fd59",
       "at": [
@@ -1099,18 +1084,6 @@
         "charlotte-country-day:routes.groups[1].rows[3].stops[0].time",
         "charlotte-country-day:routes.groups[1].rows[4].stops[0].time",
         "charlotte-country-day:routes.groups[1].rows[5].stops[0].time"
-      ]
-    },
-    {
-      "t": "3:30 p.m.",
-      "of": "9384f832",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[1].stops[1].time",
-        "charlotte-country-day:routes.groups[1].rows[2].stops[1].time",
-        "charlotte-country-day:routes.groups[1].rows[3].stops[1].time",
-        "charlotte-country-day:routes.groups[1].rows[4].stops[1].time",
-        "charlotte-country-day:routes.groups[1].rows[5].stops[1].time",
-        "charlotte-country-day:carpool.cells[6].value"
       ]
     },
     {
@@ -1141,14 +1114,6 @@
       "of": "f4c0452a",
       "at": [
         "charlotte-country-day:routes.groups[1].rows[3].name"
-      ]
-    },
-    {
-      "t": "3:50 p.m.",
-      "of": "4eb19e40",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[3].stops[2].time",
-        "charlotte-country-day:routes.groups[1].rows[4].stops[2].time"
       ]
     },
     {

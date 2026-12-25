@@ -1073,12 +1073,25 @@ export const PATH_OVERRIDES = new Map([
   ['routes.groups[].rows[].stops[].id', false],
   ['routes.groups[].rows[].question', true],
   ['routes.groups[].name', true],
-  // Places with no published order (plan `transportcannon`, Cannon first): a place is a
+  // Places with no published order and no times (plan `transportcannon`, Cannon first): a place is a
   // proper noun, like a stop; a gap row's question opens Ask the School.
   ['routes.areas[].name', true],
   ['routes.areas[].rows[].name', true],
   ['routes.areas[].rows[].places[]', false],
   ['routes.areas[].rows[].question', true],
+  // The Day chart (plan `daychart`, Providence Day first): an area and its stop are
+  // proper nouns, `afternoon` is a render code (chrome: transportation.code.*), and
+  // each time is prose, like a route's.
+  ['routes.pickups.name', true],
+  ['routes.pickups.rows[].area', false],
+  ['routes.pickups.rows[].stop', false],
+  ['routes.pickups.rows[].detail', true],
+  ['routes.pickups.rows[].pickup', true],
+  ['routes.pickups.rows[].dropoffs[]', true],
+  ['routes.pickups.rows[].afternoon', false],
+  ['routes.pickups.rows[].note', true],
+  ['routes.pickups.schoolTimes.status', false],
+  ['routes.pickups.schoolTimes.question', true],
   ['routes.groups[].rows[].name', true],
   ['routes.groups[].rows[].stops[].time', true],
   ['late.entries[].chip.when', true],

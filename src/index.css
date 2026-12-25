@@ -8369,7 +8369,50 @@ a.cs-college-name:focus-visible {
 /* The site-wide row hover would tint a route's cells but not its name. */
 .rv-grid tbody tr:hover td:not(.is-pick){background:none}
 @media (prefers-reduced-motion:reduce){.rv-card [data-match]{transition:none}}
-/* Places with no published order (plan `transportcannon`): each is an outlined pill
+/* The Day chart (plan `daychart`), Option B of the design project page "Pickup Areas
+   Visual Options": one row per pickup point on one time scale. Every position is an
+   inline percentage (data/transportationPickups.ts). The rows stack by the card's own
+   width, not the screen's: just above a 640px screen the name column would leave the
+   line less room than it has on a phone. */
+.pv-day{container-type:inline-size;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pv-rows{list-style:none;margin:0;padding:0}
+.pv-drow{display:grid;grid-template-columns:220px minmax(0,1fr);gap:0 16px;align-items:center;border-bottom:1px solid var(--border);break-inside:avoid}
+.pv-area{position:relative;display:flex;flex-direction:column;align-items:flex-start;min-width:0;padding:6px 0}
+.pv-area-name{font-family:"Barlow Condensed",var(--heading);font-weight:600;font-size:16px;line-height:1.3}
+.pv-place-sm{font-family:"Barlow",var(--sans);font-size:12.5px;line-height:1.3}
+.pv-where-sm{font-size:12px;line-height:1.3}
+.pv-drow-note{grid-column:2;margin:-2px 0 8px;font-size:12.5px;line-height:1.45}
+.pv-track{position:relative;height:58px}
+.pv-band{position:absolute;top:0;bottom:0;background:repeating-linear-gradient(135deg, transparent 0 6px, color-mix(in srgb, var(--text) 8%, transparent) 6px 7px);border-inline:1px solid var(--border)}
+.pv-band-key{flex:none;display:inline-block;width:22px;height:12px;border:1px solid var(--border);background:repeating-linear-gradient(135deg, transparent 0 4px, color-mix(in srgb, var(--text) 14%, transparent) 4px 5px);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+/* The axis: its labels are a row of columns as wide as their zones, so a long one
+   wraps inside its own zone and never runs into the next. */
+.pv-axis .pv-track{box-sizing:border-box;display:grid;align-items:start;height:auto;min-height:44px;padding:6px 0 21px}
+.pv-win-label,.pv-band-label{position:relative;min-width:0;font-family:var(--heading);font-weight:600;font-size:11px;line-height:1.2;letter-spacing:.08em;text-transform:uppercase;overflow-wrap:anywhere}
+.pv-win-label{padding-inline:8px 2px}
+.pv-band-label{padding-inline:2px;text-align:center;color:var(--muted)}
+.pv-tick{position:absolute;top:0;bottom:0;width:1px;background:var(--border)}
+/* A time is centered on its line or circle with a physical `translate`, so the point it
+   hangs from has no width and one rule is right in both directions. */
+.pv-tick-label{position:absolute;bottom:3px;width:0;display:flex;justify-content:center;font-family:var(--heading);font-weight:600;font-size:11px;letter-spacing:.04em;color:var(--muted);white-space:nowrap}
+.pv-seg{position:absolute;top:36px;height:2px;background:var(--ink)}
+.pv-seg.is-dash{background:repeating-linear-gradient(90deg, var(--ink) 0 5px, transparent 5px 9px)}
+.pv-pt{position:absolute;top:31px;width:0;display:flex;justify-content:center}
+.pv-pt-time{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);font-family:var(--heading);font-weight:600;font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap;background:var(--bg);padding:0 3px;line-height:1.1}
+.pv-pt-code{position:absolute;top:37px;inset-inline-end:0;transform:translateY(-50%)}
+.pv-pt-code .ls-code{background:var(--bg);white-space:normal;line-height:1.3}
+@container (max-width:640px){
+  .pv-drow{grid-template-columns:minmax(0,1fr)}
+  .pv-drow-note{grid-column:1}
+  .pv-area{padding-bottom:0}
+}
+/* On the smallest phones the band is about 40px wide: "ESCUELA" and "L’ÉCOLE" must not split. */
+@container (max-width:300px){
+  .pv-band-label{letter-spacing:0;padding-inline:0}
+}
+/* Bangla, Telugu, Farsi, Hindi and Arabic stack marks above and below the letters. */
+:root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) :is(.pv-win-label, .pv-band-label){letter-spacing:0;line-height:1.6;padding-top:0}
+/* Places with no published order and no times (plan `transportcannon`): each is an outlined pill
    (a school that names where its buses go but not which stop follows which). */
 .tr-stops { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .tr-stop { display: inline-block; white-space: nowrap; padding: 2px 11px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--text) 30%, var(--bg)); color: var(--text); line-height: 1.5; }

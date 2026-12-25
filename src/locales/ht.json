@@ -1168,14 +1168,18 @@
     "code": {
       "am": "AM",
       "pm": "PM",
-      "notStated": "PA ENDIKE"
+      "notStated": "PA ENDIKE",
+      "morningOnly": "MATEN SÈLMAN",
+      "askSchool": "MANDE LEKÒL LA"
     },
     "legend": {
       "am": "wout maten, pou ale nan kanpis la",
       "pm": "wout aprèmidi, soti nan kanpis la",
       "neighborhood": "arè nan katye a",
       "campus": "kanpis",
-      "notStated": "pa sou sit lekòl la, sa pa vle di se pa vre"
+      "notStated": "pa sou sit lekòl la, sa pa vle di se pa vre",
+      "stopTime": "yon lè bis la kanpe",
+      "atSchool": "nan lekòl la: lè bis la rive ak lè li pati"
     },
     "yourStop": "Arè ou a",
     "routes_one": "{{count}} wout",
@@ -1187,6 +1191,23 @@
       "route": "Wout",
       "noStop": "li pa kanpe isit la",
       "notOnRoute": "pa sou wout sa a"
+    },
+    "pickups": {
+      "morning": "Monte nan maten",
+      "atSchool": "Nan lekòl la",
+      "afternoon": "Desann nan aprèmidi",
+      "tally_one": "{{count}} zòn",
+      "tally_other": "{{count}} zòn, kote bis la pase pi bonè an premye",
+      "tallyAfternoon_one": "{{count}} zòn",
+      "tallyAfternoon_other": "{{count}} zòn, kote elèv yo desann pi bonè an premye",
+      "or": "{{a}} oswa {{b}}",
+      "sr": {
+        "both": "Bis la pran elèv a {{pickup}}, li depoze yo a {{dropoff}}.",
+        "morningOnly": "Bis la pran elèv a {{pickup}}. Li pa depoze elèv isit la nan aprèmidi.",
+        "askSchool": "Bis la pran elèv a {{pickup}}. Lè retou aprèmidi a pa klè, mande lekòl la.",
+        "pickup": "Bis la pran elèv a {{pickup}}.",
+        "dropoff": "Bis la depoze elèv a {{dropoff}}."
+      }
     },
     "asOf": "Rechèch la ajou depi {{date}}."
   },

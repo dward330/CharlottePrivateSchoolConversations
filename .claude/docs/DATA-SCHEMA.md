@@ -2018,7 +2018,7 @@ reads every file there, and a handbook would ship in `src/content/`.
 **A gap is also a question.** A `notStated` cell renders the dashed NOT STATED chip, and
 its type requires the `question` a parent would ask (`TransportGapCell`). Ask the School is
 composed by `askQuestions()` (`src/data/transportationAsk.ts`): the gaps' questions
-first (routes, places, cost, carpool), then `ask.questions`. Never type a gap's question twice. The NOT
+first (routes, places, times at school, cost, carpool), then `ask.questions`. Never type a gap's question twice. The NOT
 STATED legend renders on every card that holds a gap.
 
 **A contradiction between the school's own pages is a question, never ours to resolve.**
@@ -2040,15 +2040,28 @@ or `null` when none works. The grid needs 132px plus 78px a column and at most 1
 both `columns` and `null`. A loop route, a split route, day-by-day schedules and door-to-door
 service fit neither layout and are design changes.
 
-**A school that names places but publishes no stop order uses `areas`** on the same card (Cannon
+**What the school publishes picks the card's shape**: `groups` for stops in order, `pickups` for
+pickup points with times and no order, `areas` for place names with neither.
+
+**Pickup points with times but no order are the Day chart, `pickups`** (Providence Day first, plan
+`daychart`): one row per stop on one time scale, earliest pickup first, ties in alphabetical
+order. `area` and `stop` are proper nouns, never translated; `pickup` and `dropoffs` are prose,
+like a route's `time`. With no plain afternoon time a row carries `afternoon`: `morningOnly`, or
+`askSchool` when the school's own pages disagree (neither time is typed; Ask the School quotes
+both), and a `note` that explains it. **The time at school is always NOT STATED**, with one
+question in `schoolTimes`: no arrival, departure or ride length is ever shown. The scale is
+derived from the times (`src/data/transportationPickups.ts`), never typed. A silent morning or
+afternoon, an area with no time, two drop-offs too close to label, and a morning or afternoon
+window so short beside the other that its zone is under 20% of the line are design changes.
+
+**A school that names places but publishes no stop order and no times uses `areas`** on the same card (Cannon
 first, plan `transportcannon`): rows of place names, drawn as pills with no line and no AM
 or PM chip. A school that gives the order but not the times stays in `groups`, each untimed
 stop `status: 'notStated'`. What is missing from `areas` is a gap row
 (`TransportPlacesGapRow`) with its `question`, which comes first in Ask the School. A place
 is a proper noun and is never translated. With no route rows to count, the card itself must
-print the route count ("14 bus routes") that the tile and `compare` restate. **A school with
-one timed stop per area and no campus time uses `areas` too** (Providence Day first, plan
-`transportpd`): one row per area, its published times in the row's `text`, which no check reads.
+print the route count ("14 bus routes") that the tile and `compare` restate, and so must a
+card with a Day chart.
 
 **Group names, route names, chips and cell titles are data**, in the school's own terms, so
 a school may carry more or fewer of each with no component change. **There is no standing
@@ -2059,7 +2072,8 @@ a grid card whose cells would all be gaps.
 **`compare` holds four values, typed and unrendered** (bus service, round-trip fare, late
 bus, registration deadline), waiting for the Compare rows. `npm run check:transportation`
 (in the build) holds them and the stat tiles to the cards, checks that every route's times
-rise in order and every route follows its `columns`, and fails on a gap with no question.
+rise in order and every route follows its `columns`, reads every time on a Day chart, and fails
+on a gap with no question.
 
 **No student and no bus driver is named**, no phone number is carried, and no school is
 compared with another. A staff contact appears only in a work role, with the published work
@@ -2070,7 +2084,7 @@ route count (School at a Glance).
 #### Data points per school
 
 Read from each school's own file. A route group shows its routes and timed stops; a row of
-places shows how many it names; a grid cell shows its figure, ✓ for a fact with no figure,
+places shows how many it names; a Day chart row shows its times; a grid cell shows its figure, ✓ for a fact with no figure,
 or "not stated"; an entry shows its chip and title; — means the school does not carry that
 data point.
 
@@ -2098,15 +2112,15 @@ data point.
 | *Note paragraph* | ✓ | ✓ | ✓ |
 | Morning routes | — | 6 routes, 19 stops | — |
 | Afternoon routes | — | 6 routes, 22 stops | — |
-| Myers Park | — | — | 3 places |
-| Dilworth | — | — | 1 places |
-| Mint Museum | — | — | 1 places |
-| Ballantyne | — | — | 1 places |
-| Carmel | — | — | 1 places |
-| Blakeney | — | — | 1 places |
-| Stonecrest | — | — | 1 places |
-| South Park | — | — | 1 places |
-| Foxcroft | — | — | 1 places |
+| Ballantyne · Ballantyne Country Club | — | — | 7:00 am / 3:50 pm |
+| Blakeney · 131 Main Restaurant | — | — | 7:00 am / 3:50 pm |
+| Stonecrest · Regal Cinemas | — | — | 7:10 am / 3:40 pm |
+| Carmel · Church of Jesus Christ of Latter-day Saints | — | — | 7:15 am / 3:35 pm |
+| Dilworth · Covenant Presbyterian Church | — | — | 7:15 am / 3:35 pm |
+| Myers Park · Myers Park Country Club | — | — | 7:20 am / 3:30 pm or 3:40 pm |
+| South Park · South Park Christian Church | — | — | 7:20 am / ask the school |
+| Mint Museum | — | — | 7:25 am / morning only |
+| Foxcroft · Foxcroft Swim/Racquet Club | — | — | 7:30 am / 3:30 pm |
 | Times at school | — | — | not stated |
 
 **What the Bus Costs** `cost`
@@ -2218,7 +2232,7 @@ data point.
 
 **Schools with data:** 3/13 — absent: `carmel-christian`, `charlotte-catholic`, `charlotte-christian`, `charlotte-latin`, `charlotte-prep`, `covenant-day`, `davidson-day`, `gaston-day`, `hickory-grove-christian`, `trinity-episcopal`
 
-<details><summary>Types defined in <code>transportation.ts</code> (43)</summary>
+<details><summary>Types defined in <code>transportation.ts</code> (46)</summary>
 
 `TransportIcon` *(union)* — `pin` \| `arrow` \| `people` \| `car` \| `bolt` \| `parking` \| `clock`
 
@@ -2250,6 +2264,12 @@ data point.
 
 `TransportAreaGroup` — `name`, `rows`
 
+`TransportPickupRow` — `area`, `stop`, `detail?`, `pickup?`, `dropoffs?`, `afternoon?`, `note?`
+
+`TransportSchoolTimes` — `status`, `question`
+
+`TransportPickups` — `name`, `rows`, `schoolTimes`
+
 `TransportFactCell` — `icon`, `title`, `value?`, `text`, `status?`, `question?`
 
 `TransportGapCell` — `icon`, `title`, `value?`, `text`, `status`, `question`
@@ -2264,7 +2284,7 @@ data point.
 
 `TransportEntry` — `chip`, `title`, `text`
 
-`TransportRoutesCard` — `headline`, `stops?`, `groups?`, `areas?`, `note?`, `sources`, `verify?`
+`TransportRoutesCard` — `headline`, `stops?`, `groups?`, `areas?`, `pickups?`, `note?`, `sources`, `verify?`
 
 `TransportGridCard` — `headline`, `cells`, `note?`, `sources`, `verify?`
 

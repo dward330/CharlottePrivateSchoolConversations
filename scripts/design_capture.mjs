@@ -15,7 +15,7 @@
  *   --css --out <dir>
  *       Split dist/assets/index-*.css at top-level rule boundaries (never
  *       inside an @media/@supports block) into app-1.css … app-N.css, each
- *       ≤ 44 KB before line breaks. Prints each chunk's size and sha256.
+ *       ≤ 48 KB before line breaks. Prints each chunk's size and sha256.
  *       Every written file gets newlines only where they are whitespace to
  *       the browser (after a CSS `}`, after a selector-list comma on a very
  *       long line, inside a start tag after its name), so no line is too long
@@ -119,12 +119,13 @@ const BASE = val('--base', 'http://localhost:4173').replace(/\/$/, '')
 const LIVE = 'https://charlotteschoolinsights.com'
 const OUT = val('--out', null)
 const HEADLESS = has('--headless')
-// 44 KB since 2026-12-14 (plan `addschoolglanceccd`): at 38 KB the stylesheet
+// 48 KB since 2026-12-25 (plan `daychart`), when 44 KB spilled into a fifth chunk too.
+// 44 KB came on 2026-12-14 (plan `addschoolglanceccd`): at 38 KB the stylesheet
 // spilled into a fifth chunk, and every project page links only app-1 … app-4,
 // so the spilled tail (Read Reviews' phone rules) would have vanished from them.
 // 38 KB dated from Claude Design's write API; the artifact takes 88 KB files.
 // Raise it again, rather than add a chunk, while the stylesheet still fits.
-const CSS_CHUNK_MAX = 44 * 1024
+const CSS_CHUNK_MAX = 48 * 1024
 const FILE_CAP = Number(val('--cap', String(40 * 1024)))
 // The largest single file proven to write to the design project and verify
 // byte for byte: Providence Day School, 97,882 bytes, written with

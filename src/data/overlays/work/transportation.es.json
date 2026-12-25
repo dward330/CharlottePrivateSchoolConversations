@@ -85,6 +85,7 @@
       "of": "8f2c25ab",
       "at": [
         "providence-day:stats[3].value",
+        "providence-day:routes.pickups.rows[8].pickup",
         "providence-day:carpool.cells[0].value",
         "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
         "cannon:carpool.cells[0].value"
@@ -119,177 +120,192 @@
       "text": "Pickup areas and times",
       "of": "66c7a834",
       "at": [
-        "providence-day:routes.areas[0].name"
+        "providence-day:routes.pickups.name"
       ],
       "t": "Zonas de recogida y horas"
     },
     {
-      "text": "Myers Park",
-      "of": "7e99ea97",
+      "text": "7:00 am",
+      "of": "0c2d6c4e",
       "at": [
-        "providence-day:routes.areas[0].rows[0].name"
+        "providence-day:routes.pickups.rows[0].pickup",
+        "providence-day:routes.pickups.rows[1].pickup",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[1].time"
       ],
-      "t": "Myers Park"
+      "t": "7:00 a.m."
     },
     {
-      "text": "Morning pickup is at the country club parking lot at 7:20 am. Afternoon drop-off is at the Outreach Center or Freedom Park, at 3:30 pm or 3:40 pm.",
-      "of": "dc77c84f",
+      "text": "3:50 pm",
+      "of": "4eb19e40",
       "at": [
-        "providence-day:routes.areas[0].rows[0].text"
+        "providence-day:routes.pickups.rows[0].dropoffs[0]",
+        "providence-day:routes.pickups.rows[1].dropoffs[0]",
+        "charlotte-country-day:routes.groups[1].rows[3].stops[2].time",
+        "charlotte-country-day:routes.groups[1].rows[4].stops[2].time"
       ],
-      "t": "La recogida de la mañana es en el estacionamiento del country club a las 7:20 a.m. El regreso de la tarde es en Outreach Center o en Freedom Park, a las 3:30 p.m. o a las 3:40 p.m."
+      "t": "3:50 p.m."
     },
     {
-      "text": "Dilworth",
-      "of": "dc42167e",
+      "text": "In the parking lot.",
+      "of": "e0e38ea8",
       "at": [
-        "providence-day:routes.areas[0].rows[1].name"
+        "providence-day:routes.pickups.rows[1].detail"
       ],
-      "t": "Dilworth"
+      "t": "En el estacionamiento."
     },
     {
-      "text": "Pickup 7:15 am, drop-off 3:35 pm. The bus stops in the parking lot at Dilworth Road and Arosa Avenue.",
-      "of": "4df90b25",
+      "text": "7:10 am",
+      "of": "e0c93fdd",
       "at": [
-        "providence-day:routes.areas[0].rows[1].text"
+        "providence-day:routes.pickups.rows[2].pickup",
+        "charlotte-country-day:routes.groups[0].rows[2].stops[0].time"
       ],
-      "t": "Recogida a las 7:15 a.m., regreso a las 3:35 p.m. El autobús para en el estacionamiento de Dilworth Road y Arosa Avenue."
+      "t": "7:10 a.m."
     },
     {
-      "text": "Mint Museum",
-      "of": "77400957",
+      "text": "3:40 pm",
+      "of": "9030d603",
       "at": [
-        "providence-day:routes.areas[0].rows[2].name"
+        "providence-day:routes.pickups.rows[2].dropoffs[0]",
+        "providence-day:routes.pickups.rows[5].dropoffs[1]",
+        "charlotte-country-day:routes.groups[1].rows[0].stops[3].time"
       ],
-      "t": "Mint Museum"
+      "t": "3:40 p.m."
     },
     {
-      "text": "Morning only, on Randolph Road: pickup 7:25 am. In the afternoon, riders get off at the Myers Park Outreach Center.",
-      "of": "68c4f058",
+      "text": "5815 Carmel Road.",
+      "of": "0470c232",
       "at": [
-        "providence-day:routes.areas[0].rows[2].text"
+        "providence-day:routes.pickups.rows[3].detail"
       ],
-      "t": "Solo por la mañana, en Randolph Road: recogida a las 7:25 a.m. Por la tarde, los pasajeros bajan en Outreach Center, en Myers Park."
+      "t": "5815 Carmel Road."
     },
     {
-      "text": "Ballantyne",
-      "of": "b95cd961",
+      "text": "7:15 am",
+      "of": "94db6234",
       "at": [
-        "providence-day:routes.areas[0].rows[3].name"
+        "providence-day:routes.pickups.rows[3].pickup",
+        "providence-day:routes.pickups.rows[4].pickup",
+        "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
       ],
-      "t": "Ballantyne"
+      "t": "7:15 a.m."
     },
     {
-      "text": "Pickup 7:00 am, drop-off 3:50 pm.",
-      "of": "4097f118",
+      "text": "3:35 pm",
+      "of": "f7b619f3",
       "at": [
-        "providence-day:routes.areas[0].rows[3].text"
+        "providence-day:routes.pickups.rows[3].dropoffs[0]",
+        "providence-day:routes.pickups.rows[4].dropoffs[0]"
       ],
-      "t": "Recogida a las 7:00 a.m., regreso a las 3:50 p.m."
+      "t": "3:35 p.m."
     },
     {
-      "text": "Carmel",
-      "of": "0614568d",
+      "text": "Parking lot at Dilworth Road and Arosa Avenue.",
+      "of": "acd3f0ab",
       "at": [
-        "providence-day:routes.areas[0].rows[4].name",
-        "providence-day:cost.cells[1].title"
+        "providence-day:routes.pickups.rows[4].detail"
       ],
-      "t": "Carmel"
+      "t": "Estacionamiento de Dilworth Road y Arosa Avenue."
     },
     {
-      "text": "Pickup 7:15 am, drop-off 3:35 pm, at 5815 Carmel Road.",
-      "of": "802bb2e3",
+      "text": "Morning pickup in the country club parking lot.",
+      "of": "8cc79e76",
       "at": [
-        "providence-day:routes.areas[0].rows[4].text"
+        "providence-day:routes.pickups.rows[5].detail"
       ],
-      "t": "Recogida a las 7:15 a.m., regreso a las 3:35 p.m., en 5815 Carmel Road."
+      "t": "Recogida de la mañana en el estacionamiento del country club."
     },
     {
-      "text": "Blakeney",
-      "of": "be4e4c02",
+      "text": "7:20 am",
+      "of": "d0b16d9c",
       "at": [
-        "providence-day:routes.areas[0].rows[5].name"
+        "providence-day:routes.pickups.rows[5].pickup",
+        "providence-day:routes.pickups.rows[6].pickup",
+        "charlotte-country-day:routes.groups[0].rows[0].stops[0].time",
+        "charlotte-country-day:routes.groups[0].rows[1].stops[1].time",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[2].time",
+        "charlotte-country-day:late.entries[0].chip.when"
       ],
-      "t": "Blakeney"
+      "t": "7:20 a.m."
     },
     {
-      "text": "Pickup 7:00 am, drop-off 3:50 pm, in the parking lot.",
-      "of": "76afc829",
+      "text": "3:30 pm",
+      "of": "9384f832",
       "at": [
-        "providence-day:routes.areas[0].rows[5].text"
+        "providence-day:routes.pickups.rows[5].dropoffs[0]",
+        "providence-day:routes.pickups.rows[8].dropoffs[0]",
+        "charlotte-country-day:routes.groups[1].rows[1].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[2].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[3].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[4].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[5].stops[1].time",
+        "charlotte-country-day:carpool.cells[6].value"
       ],
-      "t": "Recogida a las 7:00 a.m., regreso a las 3:50 p.m., en el estacionamiento."
+      "t": "3:30 p.m."
     },
     {
-      "text": "Stonecrest",
-      "of": "9f7d16dd",
+      "text": "Afternoon drop-off is at the Myers Park Presbyterian Church Outreach Center or Freedom Park.",
+      "of": "ff35f08a",
       "at": [
-        "providence-day:routes.areas[0].rows[6].name",
-        "providence-day:late.entries[2].title"
+        "providence-day:routes.pickups.rows[5].note"
       ],
-      "t": "Stonecrest"
+      "t": "El regreso de la tarde es en Outreach Center de Myers Park Presbyterian Church o en Freedom Park."
     },
     {
-      "text": "Pickup 7:10 am, drop-off 3:40 pm.",
-      "of": "c961b028",
+      "text": "On Park S Dr.",
+      "of": "cb9661a1",
       "at": [
-        "providence-day:routes.areas[0].rows[6].text"
+        "providence-day:routes.pickups.rows[6].detail"
       ],
-      "t": "Recogida a las 7:10 a.m., regreso a las 3:40 p.m."
+      "t": "En Park S Dr."
     },
     {
-      "text": "South Park",
-      "of": "72ecb986",
+      "text": "The sign-up form sends afternoon riders to Carmel or Foxcroft, but the school also lists an afternoon time here.",
+      "of": "149848be",
       "at": [
-        "providence-day:routes.areas[0].rows[7].name"
+        "providence-day:routes.pickups.rows[6].note"
       ],
-      "t": "South Park"
+      "t": "El formulario de inscripción envía a los pasajeros de la tarde a Carmel o Foxcroft, pero la escuela también indica aquí una hora de la tarde."
     },
     {
-      "text": "Pickup 7:20 am, on Park S Dr. The sign-up form sends afternoon riders to Carmel or Foxcroft, but the school also lists an afternoon time here, so ask which is right.",
-      "of": "95dac191",
+      "text": "On Randolph Road.",
+      "of": "616fb1c4",
       "at": [
-        "providence-day:routes.areas[0].rows[7].text"
+        "providence-day:routes.pickups.rows[7].detail"
       ],
-      "t": "Recogida a las 7:20 a.m., en Park S Dr. El formulario de inscripción envía a los pasajeros de la tarde a Carmel o Foxcroft, pero la escuela también indica aquí una hora de la tarde, así que pregunte cuál es la correcta."
+      "t": "En Randolph Road."
     },
     {
-      "text": "Foxcroft",
-      "of": "91d03702",
+      "text": "7:25 am",
+      "of": "1f19b445",
       "at": [
-        "providence-day:routes.areas[0].rows[8].name"
+        "providence-day:routes.pickups.rows[7].pickup",
+        "charlotte-country-day:routes.groups[0].rows[2].stops[1].time",
+        "charlotte-country-day:routes.groups[0].rows[3].stops[0].time"
       ],
-      "t": "Foxcroft"
+      "t": "7:25 a.m."
     },
     {
-      "text": "Pickup 7:30 am, drop-off 3:30 pm, on Sedley Road.",
-      "of": "d5a30d92",
+      "text": "In the afternoon, riders get off at the Myers Park Outreach Center.",
+      "of": "6c13e2b5",
       "at": [
-        "providence-day:routes.areas[0].rows[8].text"
+        "providence-day:routes.pickups.rows[7].note"
       ],
-      "t": "Recogida a las 7:30 a.m., regreso a las 3:30 p.m., en Sedley Road."
+      "t": "Por la tarde, los pasajeros bajan en Outreach Center, en Myers Park."
     },
     {
-      "text": "Times at school",
-      "of": "46b497ea",
+      "text": "On Sedley Road.",
+      "of": "3ff48c62",
       "at": [
-        "providence-day:routes.areas[0].rows[9].name"
+        "providence-day:routes.pickups.rows[8].detail"
       ],
-      "t": "Horas en la escuela"
-    },
-    {
-      "text": "The school does not say when buses reach campus in the morning or leave in the afternoon.",
-      "of": "67dd168d",
-      "at": [
-        "providence-day:routes.areas[0].rows[9].text"
-      ],
-      "t": "La escuela no dice a qué hora llegan los autobuses al campus por la mañana ni a qué hora salen por la tarde."
+      "t": "En Sedley Road."
     },
     {
       "text": "What time does each bus reach school in the morning, and what time does it leave in the afternoon?",
       "of": "48494e0b",
       "at": [
-        "providence-day:routes.areas[0].rows[9].question"
+        "providence-day:routes.pickups.schoolTimes.question"
       ],
       "t": "¿A qué hora llega cada autobús a la escuela por la mañana, y a qué hora sale por la tarde?"
     },
@@ -324,6 +340,14 @@
         "providence-day:cost.cells[0].text"
       ],
       "t": "Ida y vuelta para el primer hijo en 2026–27. Cada hermano: $1,379. Solo ida: $1,098, o $827 para un hermano."
+    },
+    {
+      "text": "Carmel",
+      "of": "0614568d",
+      "at": [
+        "providence-day:cost.cells[1].title"
+      ],
+      "t": "Carmel"
     },
     {
       "text": "Round trip for a first child in 2026–27. Each sibling: $1,384. One way: $1,113, or $830 for a sibling.",
@@ -438,6 +462,14 @@
         "providence-day:late.entries[2].chip.when"
       ],
       "t": "6:00 p.m."
+    },
+    {
+      "text": "Stonecrest",
+      "of": "9f7d16dd",
+      "at": [
+        "providence-day:late.entries[2].title"
+      ],
+      "t": "Stonecrest"
     },
     {
       "text": "About when the bus reaches the Regal theater. This stop is central for Blakeney and Ballantyne families.",
@@ -1066,17 +1098,6 @@
       "t": "Ruta #1"
     },
     {
-      "text": "7:20 am",
-      "of": "d0b16d9c",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[0].stops[0].time",
-        "charlotte-country-day:routes.groups[0].rows[1].stops[1].time",
-        "charlotte-country-day:routes.groups[0].rows[4].stops[2].time",
-        "charlotte-country-day:late.entries[0].chip.when"
-      ],
-      "t": "7:20 a.m."
-    },
-    {
       "text": "Route #2",
       "of": "196106cb",
       "at": [
@@ -1108,23 +1129,6 @@
         "charlotte-country-day:routes.groups[0].rows[2].name"
       ],
       "t": "Ruta #3"
-    },
-    {
-      "text": "7:10 am",
-      "of": "e0c93fdd",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[2].stops[0].time"
-      ],
-      "t": "7:10 a.m."
-    },
-    {
-      "text": "7:25 am",
-      "of": "1f19b445",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[2].stops[1].time",
-        "charlotte-country-day:routes.groups[0].rows[3].stops[0].time"
-      ],
-      "t": "7:25 a.m."
     },
     {
       "text": "7:45 am",
@@ -1161,28 +1165,12 @@
       "t": "6:45 a.m."
     },
     {
-      "text": "7:00 am",
-      "of": "0c2d6c4e",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[4].stops[1].time"
-      ],
-      "t": "7:00 a.m."
-    },
-    {
       "text": "Route #6",
       "of": "1d610d17",
       "at": [
         "charlotte-country-day:routes.groups[0].rows[5].name"
       ],
       "t": "Ruta #6"
-    },
-    {
-      "text": "7:15 am",
-      "of": "94db6234",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
-      ],
-      "t": "7:15 a.m."
     },
     {
       "text": "Afternoon routes",
@@ -1227,14 +1215,6 @@
       "t": "3:25 p.m."
     },
     {
-      "text": "3:40 pm",
-      "of": "9030d603",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[0].stops[3].time"
-      ],
-      "t": "3:40 p.m."
-    },
-    {
       "text": "Route #8",
       "of": "1360fd59",
       "at": [
@@ -1253,19 +1233,6 @@
         "charlotte-country-day:routes.groups[1].rows[5].stops[0].time"
       ],
       "t": "3:20 p.m."
-    },
-    {
-      "text": "3:30 pm",
-      "of": "9384f832",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[1].stops[1].time",
-        "charlotte-country-day:routes.groups[1].rows[2].stops[1].time",
-        "charlotte-country-day:routes.groups[1].rows[3].stops[1].time",
-        "charlotte-country-day:routes.groups[1].rows[4].stops[1].time",
-        "charlotte-country-day:routes.groups[1].rows[5].stops[1].time",
-        "charlotte-country-day:carpool.cells[6].value"
-      ],
-      "t": "3:30 p.m."
     },
     {
       "text": "3:45 pm",
@@ -1300,15 +1267,6 @@
         "charlotte-country-day:routes.groups[1].rows[3].name"
       ],
       "t": "Ruta #10"
-    },
-    {
-      "text": "3:50 pm",
-      "of": "4eb19e40",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[3].stops[2].time",
-        "charlotte-country-day:routes.groups[1].rows[4].stops[2].time"
-      ],
-      "t": "3:50 p.m."
     },
     {
       "text": "4:05 pm",

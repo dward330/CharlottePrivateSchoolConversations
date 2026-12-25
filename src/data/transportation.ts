@@ -8,7 +8,8 @@
 // the user 2026-12-23, plan `transportccd`), built first for Charlotte Country
 // Day. It reuses the Learning Support and School at a Glance card vocabulary
 // (`ls-*`, `sg-fig`, `sg-year`); its only classes of its own are the `rv-*` routes
-// graphic (plan `routelines`) and the `tr-*` place pills (plan `transportcannon`).
+// graphic (plan `routelines`), the `pv-*` Day chart (plan `daychart`) and the `tr-*`
+// place pills (plan `transportcannon`).
 // The section sits directly after After School. It is off Compare
 // (COMPARE_DEFERRED_TOPICS) until its rows get their own plan, and out of the
 // /add-school area floor (FLOOR_EXCLUDED_AREAS): a school may publish nothing on
@@ -32,11 +33,12 @@
 //    spelling on that route.
 //  - A STOP WITH NO PUBLISHED TIME is `status: 'notStated'`, never an estimate, and
 //    its route carries the `question`.
-//  - A SCHOOL THAT NAMES PLACES BUT NO ORDER uses the routes card's `areas`: rows
-//    of place names, plus a gap row for what is not public. An order with no times
-//    stays in `groups`, each stop `status: 'notStated'`.
-//  - ONE TIMED STOP PER AREA AND NO CAMPUS TIME (Providence Day) also uses `areas`:
-//    one row per area, its published times in the row's `text`.
+//  - WHAT THE SCHOOL PUBLISHES PICKS THE ROUTES CARD'S SHAPE. Stops in order use
+//    `groups`, each untimed stop `status: 'notStated'`. Pickup points with times but
+//    no order use `pickups`, the Day chart (Providence Day). Place names with no
+//    order and no times use `areas`, name pills plus a gap row (Cannon).
+//  - THE DAY CHART NEVER SHOWS A TIME AT SCHOOL OR A RIDE LENGTH, and its rows say
+//    nothing about which stops share a bus.
 //  - FIGURES ARE COPIED CHAR-FOR-CHAR from the school's page, and a fare always
 //    states its school year.
 //  - NO CROSS-SCHOOL COMPARISONS, no student and no bus driver named.
@@ -134,7 +136,7 @@ export type TransportRouteGroup = {
 }
 
 /**
- * A row of place names with no published order: towns on the routes, neighborhoods with a
+ * A row of place names with no published order and no times: towns on the routes, neighborhoods with a
  * stop. A place is a proper noun, never translated. The order is the school's own
  * and says nothing about the bus's order, so no line is drawn.
  */
@@ -165,6 +167,41 @@ export type TransportAreaRow = TransportPlacesRow | TransportPlacesGapRow
 export type TransportAreaGroup = {
   name: string
   rows: TransportAreaRow[]
+}
+
+/**
+ * One pickup point on the Day chart: when the bus stops there, never which bus or in
+ * what order. `area` and `stop` are proper nouns, never translated; `detail` says
+ * where exactly the bus stops. `pickup` is a morning time and `dropoffs` the afternoon
+ * times, earliest first. `afternoon` replaces `dropoffs` when there is no plain
+ * afternoon time: the stop is `morningOnly`, or the school's own pages disagree
+ * (`askSchool`: type neither answer here, quote both in Ask the School). A row with
+ * `afternoon` has a `note` that explains it.
+ */
+export type TransportPickupRow = {
+  area: string
+  stop: string
+  detail?: string
+  pickup?: string
+  dropoffs?: string[]
+  afternoon?: 'morningOnly' | 'askSchool'
+  note?: string
+}
+
+/**
+ * When buses reach the school and leave it. No school with this layout says so: the
+ * chart's middle band is NOT STATED, and the question opens Ask the School.
+ */
+export type TransportSchoolTimes = {
+  status: 'notStated'
+  question: string
+}
+
+/** The Day chart: one row per pickup point, earliest pickup first. */
+export type TransportPickups = {
+  name: string
+  rows: TransportPickupRow[]
+  schoolTimes: TransportSchoolTimes
 }
 
 /** A grid cell with a published fact. `value` is the figure, when there is one. */
@@ -222,15 +259,17 @@ export type TransportEntry = {
  * The fields are written out on each card type, never shared through an
  * intersection: `gen_data_schema.mjs` reads `export type X = { … }` as text.
  *
- * The routes card holds `groups` (routes with their stops in order), `areas`
- * (where the buses go, for a school that names places but publishes no order), or
- * both. The check fails a card with neither. A card with `groups` also lists its `stops`, once each.
+ * The routes card holds `groups` (routes with their stops in order), `areas` (place
+ * names, for a school that publishes no order and no times), or both; or `pickups`
+ * alone (the Day chart, for pickup points with times and no order). The check fails a
+ * card with none of them. A card with `groups` also lists its `stops`, once each.
  */
 export type TransportRoutesCard = {
   headline: string
   stops?: TransportStopPlace[]
   groups?: TransportRouteGroup[]
   areas?: TransportAreaGroup[]
+  pickups?: TransportPickups
   note?: string
   sources: Source[]
   verify?: string[]
@@ -390,8 +429,8 @@ export const WIDE_TRANSPORTATION_CARDS: ReadonlySet<TransportationCardKey> = new
  * Per-school entries live in ./transportation/<slug>.ts. Charlotte Country Day
  * (plan `transportccd`) is the first, Cannon (plan `transportcannon`) the second
  * and the first with `areas` in place of timed routes, Providence Day (plan
- * `transportpd`) the third, with `areas` rows that carry their times. A school is ABSENT until researched,
- * rather than present-and-empty, and with no source-material folder the section
+ * `transportpd`) the third and the first with `pickups`, the Day chart (plan
+ * `daychart`). A school is ABSENT until researched, rather than present-and-empty, and with no source-material folder the section
  * never renders on its page.
  */
 import {

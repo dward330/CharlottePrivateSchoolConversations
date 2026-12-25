@@ -15,7 +15,7 @@
  *   2. COMPARE — every fare amount, late-bus time and deadline date in `compare`
  *      appears char-for-char on a card, each fare's school year too, and
  *      `busService.routes` equals the number of route rows. A school that
- *      publishes places but no order (`areas`, plan `transportcannon`) has no rows
+ *      publishes places but no order and no times (`areas`, plan `transportcannon`) has no rows
  *      to count, so its routes card must print the count: "14 bus routes";
  *   3. TIMES — a route's stop times parse (`7:20 am`) and rise in order, and
  *      every time agrees with its group's direction (`am` / `pm`). A stop with
@@ -25,7 +25,7 @@
  *      stop, has a question; a route with no gap has none; and no question
  *      appears twice in askQuestions(). A school with a gap has an `ask` card;
  *   6. NO ALL-GAP CARD — a grid card holds at least one published fact, and no
- *      card is empty: a routes card has a route row or a row naming a place, no
+ *      card is empty: a routes card has a route row, a pickup point or a row naming a place, no
  *      place row is empty, and no place is listed twice in one row;
  *   7. FOLDERS — the data files and the source-material/transportation/<slug>/
  *      folders name the same schools (folders starting with `_` hold raw files
@@ -38,7 +38,16 @@
  *      route ends at a campus while an afternoon route starts at one, as the
  *      card's legend says (plan `routelines`);
  *   9. COLUMNS — a group's `columns` holds the stops it serves, once each, in an
- *      order every route follows; `null` only when no such order exists.
+ *      order every route follows; `null` only when no such order exists;
+ *  10. DAY CHART — a card with `pickups` (pickup points with times and no order, plan
+ *      `daychart`) has no `groups` and no `areas`. Every time parses and sits in its
+ *      half of the day. Rows run earliest pickup first, ties in alphabetical order,
+ *      and no area and stop pair repeats. Two drop-offs on a row run in order, with
+ *      room for both labels. No row is silent about a half of the day the school
+ *      publishes: it has a time, or an `afternoon` status with a note. An `askSchool`
+ *      area is named in an Ask the School question about the afternoon, and its note
+ *      prints neither time. Both zones give a minute the same width, and each has room
+ *      for its name.
  *
  * Run: npm run check:transportation  (chained into `npm run build`).
  * TRANSPORT_DIR=<dir> points it at a copy of the data files and
@@ -48,11 +57,14 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { askQuestions } from '../src/data/transportationAsk.ts'
+import { MIN_LABEL_GAP, areaCount, dayScale, minutesOf } from '../src/data/transportationPickups.ts'
 import { MAX_COLUMNS, gridMinWidth, orderFor } from '../src/data/transportationRoutes.ts'
 
 const DIR = process.env.TRANSPORT_DIR || 'src/data/transportation'
 const SOURCE_DIR = process.env.TRANSPORT_SOURCE_DIR || 'source-material/transportation'
 const REGISTRY = 'src/data/transportation.ts'
+/** The narrowest Day chart zone, in percent: under this its name breaks mid-word on a phone. */
+const MIN_ZONE = 20
 const SCHOOL_YEAR = /\b20\d\d–\d\d\b/
 
 const errors = []
@@ -121,6 +133,7 @@ let routeCount = 0
 let stopCount = 0
 let placeCount = 0
 let questionCount = 0
+let pickupTimeCount = 0
 const layouts = []
 
 for (const slug of slugs) {
@@ -255,6 +268,68 @@ for (const slug of slugs) {
     layouts.push(`${slug}: ${min ? `stop grid from ${min}px` : `route lines only (${why})`}`)
   }
 
+  /* 10. day chart */
+  const chart = p.routes?.pickups
+  const points = chart?.rows ?? []
+  if (chart) {
+    if (groups.length || p.routes.areas) bad('the routes card has `pickups` together with `groups` or `areas`: the school\'s pages pick one shape')
+    const hasAm = points.some((r) => r.pickup)
+    const hasPm = points.some((r) => r.dropoffs?.length)
+    const seen = new Set()
+    let before = null
+    for (const r of points) {
+      const who = `Day chart, ${r.area} (${r.stop})`
+      const key = `${r.area}|${r.stop}`
+      if (seen.has(key)) bad(`${who} appears twice`)
+      seen.add(key)
+      const timed = [...(r.pickup ? [[r.pickup, 'am']] : []), ...(r.dropoffs ?? []).map((d) => [d, 'pm'])]
+      pickupTimeCount += timed.length
+      if (!timed.length) bad(`${who} has no time at all: an area with no time is a design change`)
+      for (const [time, half] of timed) {
+        if (minutes(time) === null) bad(`${who}: "${time}" is not a clock time like "7:20 am"`)
+        else if (!time.endsWith(half)) bad(`${who}: "${time}" is ${half === 'am' ? 'a morning pickup' : 'an afternoon drop-off'}, so it must be ${half}`)
+      }
+      if (hasAm && timed.length && !r.pickup) bad(`${who} has no morning pickup, but the school publishes them for other areas: a silent morning is a design change`)
+      if (hasPm && r.dropoffs?.length && r.afternoon) bad(`${who} has both a drop-off time and afternoon: '${r.afternoon}'`)
+      if (hasPm && !r.dropoffs?.length && !r.afternoon) bad(`${who} says nothing about the afternoon: give a drop-off time, or an \`afternoon\` status with a note`)
+      if (!hasPm && r.afternoon) bad(`${who} has afternoon: '${r.afternoon}', but the school publishes no drop-off time, so there is no afternoon zone to print it in`)
+      if (r.afternoon && !r.note?.trim()) bad(`${who} has afternoon: '${r.afternoon}' with no note to explain it`)
+      if (r.afternoon === 'askSchool') {
+        if (!(p.ask?.questions ?? []).some((q) => q.includes(r.area) && /afternoon/i.test(q)))
+          bad(`${who} says ASK THE SCHOOL, but no question in ask.questions names ${r.area} and asks about the afternoon`)
+        if (/\d:\d\d/.test(r.note ?? '')) bad(`${who}: the note prints a time the school's own pages disagree about`)
+      }
+      const order = [minutesOf((hasAm ? r.pickup : r.dropoffs?.[0]) ?? '', hasAm ? 'am' : 'pm'), r.area, r.stop]
+      if (before && order[0] !== null && before[0] !== null) {
+        const byName = before[1].localeCompare(r.area, 'en') || before[2].localeCompare(r.stop, 'en')
+        if (order[0] < before[0]) bad(`${who} is out of order: rows run earliest ${hasAm ? 'pickup' : 'drop-off'} first`)
+        else if (order[0] === before[0] && byName > 0) bad(`${who} is out of order: two rows with the same time run in alphabetical order`)
+      }
+      before = order
+    }
+    const scale = dayScale(points)
+    for (const r of points) {
+      const at = (r.dropoffs ?? []).map((d) => minutesOf(d, 'pm'))
+      at.forEach((m, i) => {
+        if (i === 0 || m === null || at[i - 1] === null) return
+        const gap = m - at[i - 1]
+        if (gap <= 0) bad(`Day chart, ${r.area} (${r.stop}): "${r.dropoffs[i]}" is not later than the drop-off before it`)
+        else if (gap < 10 || gap * scale.perMinute < MIN_LABEL_GAP - 0.01)
+          bad(`Day chart, ${r.area} (${r.stop}): "${r.dropoffs[i - 1]}" and "${r.dropoffs[i]}" are too close for both labels to fit: a design change`)
+      })
+    }
+    for (const z of scale.zones) {
+      if (Math.abs(z.width / (z.to - z.from) - scale.perMinute) > 0.001) bad(`Day chart: a minute in the ${z.half} zone is not as wide as in the other zone`)
+      if (z.width < MIN_ZONE) bad(`Day chart: the ${z.half} zone is ${z.width.toFixed(0)}% of the line, too narrow for its name (at least ${MIN_ZONE}%): a design change`)
+    }
+    if (chart.schoolTimes?.status !== 'notStated' || !chart.schoolTimes.question?.trim())
+      bad('Day chart: schoolTimes must be notStated, with a question for Ask the School')
+    if (!p.ask) bad('has a Day chart but no Ask the School card to carry its question about times at school')
+    layouts.push(`${slug}: Day chart, ${areaCount(points)} areas`)
+  } else if (!groups.length && areaRows.length) {
+    layouts.push(`${slug}: place names, no order and no times`)
+  }
+
   /* 4. fares */
   for (const c of p.cost?.cells ?? [])
     if (c.value?.includes('$') && !SCHOOL_YEAR.test(c.text)) bad(`cost cell "${c.title}" (${c.value}) names no school year`)
@@ -274,8 +349,8 @@ for (const slug of slugs) {
   for (const k of ['cost', 'carpool'])
     if (p[k] && !p[k].cells.some((c) => c.status !== 'notStated')) bad(`the ${k} card holds no published fact: omit the card`)
   for (const k of ['late', 'signup']) if (p[k] && !p[k].entries.length) bad(`the ${k} card has no entries: omit the card`)
-  if (p.routes && !rows.length && !areaRows.some((r) => r.places?.length))
-    bad('the routes card has no route row and names no place: omit the card')
+  if (p.routes && !rows.length && !points.length && !areaRows.some((r) => r.places?.length))
+    bad('the routes card has no route row, no pickup point and names no place: omit the card')
   for (const r of areaRows) {
     if (r.status !== 'notStated' && !r.places?.length) bad(`routes row "${r.name}" lists no place`)
     for (const x of new Set((r.places ?? []).filter((x, i, a) => a.indexOf(x) !== i))) bad(`routes row "${r.name}" lists "${x}" twice`)
@@ -291,6 +366,6 @@ if (errors.length) {
   process.exit(1)
 }
 console.log(
-  `✓ check:transportation: ${slugs.length} school(s), ${routeCount} routes, ${stopCount} timed stops, ${placeCount} places in no order, ${questionCount} questions; tiles, Compare values and gaps all agree with the cards`,
+  `✓ check:transportation: ${slugs.length} school(s), ${routeCount} routes, ${stopCount} timed stops, ${pickupTimeCount} pickup and drop-off times, ${placeCount} places in no order, ${questionCount} questions; tiles, Compare values and gaps all agree with the cards`,
 )
 for (const l of layouts) console.log(`  ${l}`)

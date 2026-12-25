@@ -1167,14 +1167,18 @@
     "code": {
       "am": "AM",
       "pm": "PM",
-      "notStated": "NON INDICATO"
+      "notStated": "NON INDICATO",
+      "morningOnly": "SOLO AL MATTINO",
+      "askSchool": "CHIEDERE ALLA SCUOLA"
     },
     "legend": {
       "am": "linea del mattino, verso il campus",
       "pm": "linea del pomeriggio, dal campus",
       "neighborhood": "fermata di quartiere",
       "campus": "campus",
-      "notStated": "non presente sul sito della scuola, il che non significa che non sia vero"
+      "notStated": "non presente sul sito della scuola, il che non significa che non sia vero",
+      "stopTime": "un orario di fermata",
+      "atSchool": "a scuola: orari di arrivo e di partenza"
     },
     "yourStop": "La tua fermata",
     "routes_one": "{{count}} linea",
@@ -1188,6 +1192,25 @@
       "route": "Linea",
       "noStop": "nessuna fermata qui",
       "notOnRoute": "non su questa linea"
+    },
+    "pickups": {
+      "morning": "Ritiro del mattino",
+      "atSchool": "A scuola",
+      "afternoon": "Ritorno del pomeriggio",
+      "tally_one": "{{count}} zona",
+      "tally_many": "{{count}} di zone, dal primo ritiro all’ultimo",
+      "tally_other": "{{count}} zone, dal primo ritiro all’ultimo",
+      "tallyAfternoon_one": "{{count}} zona",
+      "tallyAfternoon_many": "{{count}} di zone, dal primo ritorno all’ultimo",
+      "tallyAfternoon_other": "{{count}} zone, dal primo ritorno all’ultimo",
+      "or": "{{a}} o {{b}}",
+      "sr": {
+        "both": "Ritiro alle {{pickup}}, ritorno alle {{dropoff}}.",
+        "morningOnly": "Ritiro alle {{pickup}}. Al pomeriggio qui non c’è ritorno.",
+        "askSchool": "Ritiro alle {{pickup}}. Il ritorno del pomeriggio non è chiaro, chiedete alla scuola.",
+        "pickup": "Ritiro alle {{pickup}}.",
+        "dropoff": "Ritorno alle {{dropoff}}."
+      }
     },
     "asOf": "Ricerca aggiornata al {{date}}."
   },
