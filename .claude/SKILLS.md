@@ -958,8 +958,9 @@ drawn from Charlotte Country Day. The user approved the design and asked for thi
 
 > **📍 Places with no published order.** A school that names its bus areas but keeps the stops and
 > times behind a login still fills the routes card: place names as pills, and a NOT STATED row for
-> the times. A school that gives the order but not the times gets route lines with NOT STATED chips.
-> The user approved this layout on 2026-12-24 (Cannon first), so it needs no new proposal.
+> the times. The user approved this layout on 2026-12-24 (Cannon first), so it needs no new
+> proposal. A school that gives the order but not the times gets the grid or route lines instead,
+> with NOT STATED chips.
 
 > **❓ NOT STATED feeds Ask the School.** Every gap a parent would expect is a dashed NOT
 > STATED cell with a sentence on what was looked for, **and** a question in Ask the School.

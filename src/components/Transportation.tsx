@@ -19,8 +19,8 @@
 //    one is rendered at a time from the card's own width (lib/useRoutesLayout.ts).
 //    Both print every stop and time from the same data. The picked stop lives above
 //    them, so it survives a change of form.
-//  - PLACES WITHOUT TIMES (`areas`) are pills in a plain list: no AM or PM chip, no
-//    line and no grid, because their order on the route is not published.
+//  - PLACES WITH NO PUBLISHED ORDER (`areas`) are pills in a plain list: no AM or PM
+//    chip, no line and no grid.
 //  - `verify` notes are research bookkeeping: dev server only.
 //
 // Every route, cell, entry and question is data, so a school may carry more or

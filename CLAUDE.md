@@ -472,9 +472,9 @@ published time is a NOT STATED chip, never an estimate, and its route carries th
 
 **A school that names its bus areas but publishes no stop order uses `areas`** on the routes card
 (user-approved 2026-12-24, Cannon first): place names as pills, no line and no AM or PM chip,
-and a NOT STATED row for the times. An order with no times is still route lines, with NOT STATED
-chips. With no timed rows to count, the card itself prints the route
-count, and the check holds the tile to it.
+and a NOT STATED row for the times. With no route rows to count, the card itself prints the route
+count, and the check holds the tile to it. A school that gives the order but not the times uses
+`groups` instead, and gets the grid or route lines with NOT STATED chips.
 
 Five rules travel with the area. **The design's figures are examples, never data.** **A gap
 is a NOT STATED cell and also a question in Ask the School** (the question is written on the

@@ -401,7 +401,7 @@ school has yet, and `/__dev/bus-routes/` on the dev server is its built counterp
 | `signing-up` | entries, date and word chips | 2 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/signing-up |
 | `carpool-parking-and-driving` | grid, cells with and without a figure | 2 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/carpool-parking-and-driving |
 | `ask-the-school` | questions, gap questions first | 2 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/ask-the-school |
-| `bus-routes-and-stops` | place groups, no times, a NOT STATED row | 1 | Cannon | https://charlotteschoolinsights.com/school/cannon/#transportation-and-carpool/bus-routes-and-stops |
+| `bus-routes-and-stops` | place groups, no published order, a NOT STATED row | 1 | Cannon | https://charlotteschoolinsights.com/school/cannon/#transportation-and-carpool/bus-routes-and-stops |
 
 ### Summer Programs
 
@@ -670,7 +670,7 @@ npm run design:capture -- '--page' '/school/charlotte-latin/' '--area' 'school-a
 # Transportation & Carpool Section (plans transportccd, routelines; unfolded; --fit keeps all three routes layouts)
 npm run design:capture -- '--headless' '--page' '/school/charlotte-country-day/' '--area' 'transportation' '--name' 'Transportation & Carpool Section' '--refs' 'Charlotte Country Day' '--sha' 'afba6aab' '--cap' '200000' '--fit' '.rv-card' '--fit-views' '1280,800,390' '--fit-breaks' '760,571' '--out' <out>
 
-# Transportation & Carpool Section - Cannon (plan transportcannon; places without times, unfolded)
+# Transportation & Carpool Section - Cannon (plan transportcannon; places with no published order, unfolded)
 npm run design:capture -- '--headless' '--page' '/school/cannon/' '--area' 'transportation' '--name' 'Transportation & Carpool Section - Cannon' '--refs' 'Cannon School (places without times)' '--sha' '97aed272' '--cap' '200000' '--out' <out>
 
 # Read Reviews Section (plan readreviews; the map iframe is captured as a labelled box)

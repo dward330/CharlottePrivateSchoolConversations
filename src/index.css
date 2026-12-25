@@ -8366,8 +8366,8 @@ a.cs-college-name:focus-visible {
 /* The site-wide row hover would tint a route's cells but not its name. */
 .rv-grid tbody tr:hover td:not(.is-pick){background:none}
 @media (prefers-reduced-motion:reduce){.rv-card [data-match]{transition:none}}
-/* Places without times (plan `transportcannon`): each is an outlined pill, in a list
-   with no order (a school that names where its buses go but not when). */
+/* Places with no published order (plan `transportcannon`): each is an outlined pill
+   (a school that names where its buses go but not which stop follows which). */
 .tr-stops { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .tr-stop { display: inline-block; white-space: nowrap; padding: 2px 11px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--text) 30%, var(--bg)); color: var(--text); line-height: 1.5; }
 .tr-stops-list { list-style: none; margin: 0; padding: 0; }
