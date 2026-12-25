@@ -35,7 +35,7 @@ left there would ship in `src/content/`. Folders starting with `_` are skipped.
 
 | Key | Title | Shape |
 |---|---|---|
-| `routes` | Bus Routes & Stops (full row) | `groups` of routes, each a list of timed stops, or `areas`, rows of places without times |
+| `routes` | Bus Routes & Stops (full row) | `stops` and `groups` of routes, drawn as a stop grid or route lines, or `areas`, rows of places without times |
 | `cost` | What the Bus Costs | grid |
 | `late` | Shuttle & Late Bus | entries |
 | `signup` | Signing Up | entries |
@@ -65,16 +65,26 @@ proposal page in the design project, and it waits for the user. The icons are `p
   school year.**
 - **A gap is a question.** Something the pages do not state is `status: 'notStated'`, and the
   type requires its `question`. `askQuestions()` in
-  [`../transportationAsk.ts`](../transportationAsk.ts) puts those first (routes, cost, carpool),
+  [`../transportationAsk.ts`](../transportationAsk.ts) puts those first (routes, places, cost, carpool),
   before `ask.questions`. Never type a gap's question into `ask.questions` as well.
 - **A contradiction between the school's own pages is a question**, quoting both. When neither
   page is clearly the specific one, print no figure on the card.
-- **Stops are an ordered `{ stop, time }` list.** The component draws the arrow, `→` or `←`.
-  Never type an arrow. `stop` is a proper noun and is never translated. `time` is written
-  `7:20 am`; a translator changes only the am/pm.
+- **Stops are an ordered `{ id, stop, time }` list,** in the order the school's schedule gives
+  them. `id` points to a place in `routes.stops`. `stop` is the name as that route writes it, a
+  proper noun that is never translated. `time` is written `7:20 am`; a translator changes only
+  the am/pm.
+- **`routes.stops` lists each place once,** and its order is the "Your stop" picker's order.
+  `campus: true` makes a square marker and keeps it out of the picker. `alsoWritten` holds any
+  other spelling a route uses (`Cornwell` for Cornwell Center).
+- **Each group's `columns` is the stop grid's column order:** the ids of the stops it serves, in
+  an order every route follows left to right, or `null` when none works. The card picks the grid
+  or the route lines from its own width ([`../transportationRoutes.ts`](../transportationRoutes.ts));
+  a `null` or more than 10 columns means route lines at every width.
+- **A stop with no published time** is `status: 'notStated'` in place of `time`, and its route
+  carries the `question`. Never estimate a time.
 - **Places without times go in `routes.areas`,** for a school that says where its buses go but not
   when (Cannon keeps its stops behind a login). A row lists `places`, proper nouns that are never
-  translated, in the page's own order. They draw as pills with no arrow and no AM or PM chip,
+  translated, in the page's own order. They draw as pills with no line and no AM or PM chip,
   because their order on the route is not public. Add a gap row for the missing times. Never
   invent a time or put a place in `groups` without one.
 - **With no timed rows, the routes card prints the route count** ("14 bus routes"). The tile and
@@ -95,10 +105,13 @@ proposal page in the design project, and it waits for the user. The icons are `p
 
 ## Checks
 
-The `tr-*` classes in `src/index.css` (`tr-stops`, `tr-stop`, `tr-leg`, `tr-arrow`,
-`tr-stops-list`, `tr-stops-more`) draw the stop pills. They are the area's only classes of its own.
+The `rv-*` classes in `src/index.css` draw the stop grid and the route lines, and the `tr-*`
+classes (`tr-stops`, `tr-stop`, `tr-stops-list`, `tr-stops-more`) draw the place pills. They are
+the area's only classes of its own. `/__dev/bus-routes/` on the dev server draws the routes card on
+invented schools with hard cases (`src/dev/BusRoutesHarness.tsx`; it never ships).
 
 `npm run check:transportation` (in the build) holds the tiles and `compare` to the cards,
 checks that each route's times rise in order and match their group, that every fare names a
-school year, and that every gap has one question. `npm run schema` lists every data point
+school year, that every gap has one question, that every stop is in the stop list under a listed
+spelling, and that every route follows its group's `columns`. `npm run schema` lists every data point
 each school carries in `.claude/docs/DATA-SCHEMA.md`.

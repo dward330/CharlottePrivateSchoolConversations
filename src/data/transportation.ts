@@ -7,10 +7,12 @@
 // From the design project page "Transportation & Carpool Section" (approved by
 // the user 2026-12-23, plan `transportccd`), built first for Charlotte Country
 // Day. It reuses the Learning Support and School at a Glance card vocabulary
-// (`ls-*`, `sg-fig`, `sg-year`); its only classes of its own are the `tr-*` stop
-// pills (plan `transportcannon`). The section sits directly after After School. It is off Compare (COMPARE_DEFERRED_TOPICS) until
-// its rows get their own plan, and out of the /add-school area floor
-// (FLOOR_EXCLUDED_AREAS): a school may publish nothing on getting to school.
+// (`ls-*`, `sg-fig`, `sg-year`); its only classes of its own are the `rv-*` routes
+// graphic (plan `routelines`) and the `tr-*` place pills (plan `transportcannon`).
+// The section sits directly after After School. It is off Compare
+// (COMPARE_DEFERRED_TOPICS) until its rows get their own plan, and out of the
+// /add-school area floor (FLOOR_EXCLUDED_AREAS): a school may publish nothing on
+// getting to school.
 //
 // The rules that shape every type below (see ./transportation/README.md):
 //
@@ -23,8 +25,13 @@
 //  - A CONTRADICTION BETWEEN THE SCHOOL'S OWN PAGES IS A QUESTION, never ours
 //    to resolve. No figure is printed when two pages give two and neither is
 //    clearly the specific one.
-//  - A ROUTE'S STOPS ARE AN ORDERED LIST. The component draws the arrow between
-//    them, `→` or, right to left, `←`. An arrow is never typed in the data.
+//  - A ROUTE'S STOPS ARE AN ORDERED LIST, in the order the school's schedule gives
+//    them. The component draws them as a stop grid or as route lines, from the
+//    card's own width (./transportationRoutes.ts). `stops` on the card lists each
+//    place once; a route's stop points to it by `id` and keeps the school's own
+//    spelling on that route.
+//  - A STOP WITH NO PUBLISHED TIME is `status: 'notStated'`, never an estimate, and
+//    its route carries the `question`.
 //  - A SCHOOL THAT NAMES PLACES BUT NO TIMES uses the routes card's `areas`: rows
 //    of place names, in no order, plus a gap row for what is not public.
 //  - FIGURES ARE COPIED CHAR-FOR-CHAR from the school's page, and a fare always
@@ -60,29 +67,73 @@ export type TransportStat = {
   note?: string
 }
 
-/** One stop. `stop` is a proper noun, never translated; `time` is prose. */
-export type TransportStop = {
+/**
+ * A place buses stop. The list on the routes card holds each place once, and its
+ * order is the order of the "Your stop" picker. `name` is the picker's chip and the
+ * grid's column header: a proper noun, never translated. `alsoWritten` holds any
+ * other spelling a route's schedule uses ("Cornwell" for Cornwell Center).
+ */
+export type TransportStopPlace = {
+  id: string
+  name: string
+  campus?: true
+  alsoWritten?: string[]
+}
+
+/**
+ * One stop on a route. `id` is the place's id and `stop` the name as this route's
+ * schedule writes it, never translated; `time` is prose.
+ */
+export type TransportTimedStop = {
+  id: string
   stop: string
   time: string
+  status?: never
 }
+
+/** A stop the school names with no time: a NOT STATED chip where the time goes. */
+export type TransportUntimedStop = {
+  id: string
+  stop: string
+  time?: never
+  status: 'notStated'
+}
+
+export type TransportStop = TransportTimedStop | TransportUntimedStop
 
 /** One route: its name and its stops, in the order the bus makes them. */
-export type TransportRoute = {
+export type TransportTimedRoute = {
   name: string
-  stops: TransportStop[]
+  stops: TransportTimedStop[]
+  question?: never
 }
 
-/** A run of routes in one direction. The group name is the school's own term. */
+/** A route with a stop that has no time. Its question opens Ask the School. */
+export type TransportGapRoute = {
+  name: string
+  stops: TransportStop[]
+  question: string
+}
+
+export type TransportRoute = TransportTimedRoute | TransportGapRoute
+
+/**
+ * A run of routes in one direction. The group name is the school's own term.
+ * `columns` is the stop grid's column order: the ids of the stops this group
+ * serves, in an order every route follows left to right, or null when no order
+ * works for every route. check:transportation proves both.
+ */
 export type TransportRouteGroup = {
   name: string
   direction: 'am' | 'pm'
+  columns: string[] | null
   rows: TransportRoute[]
 }
 
 /**
  * A row of place names with no times: towns on the routes, neighborhoods with a
  * stop. A place is a proper noun, never translated. The order is the school's own
- * and says nothing about the bus's order, so no arrow is drawn.
+ * and says nothing about the bus's order, so no line is drawn.
  */
 export type TransportPlacesRow = {
   name: string
@@ -170,10 +221,11 @@ export type TransportEntry = {
  *
  * The routes card holds `groups` (timed routes), `areas` (where the buses go, for
  * a school that names places but publishes no times), or both. The check fails a
- * card with neither.
+ * card with neither. A card with `groups` also lists its `stops`, once each.
  */
 export type TransportRoutesCard = {
   headline: string
+  stops?: TransportStopPlace[]
   groups?: TransportRouteGroup[]
   areas?: TransportAreaGroup[]
   note?: string

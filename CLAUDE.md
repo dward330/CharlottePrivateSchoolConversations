@@ -451,7 +451,7 @@ the design project page *Transportation & Carpool Section*, approved on 2026-12-
 `src/data/transportation.ts` (registry `TRANSPORTATION_CARDS`, the types, the overlay loader)
 and one file per school in `src/data/transportation/<slug>.ts`; the cards render from
 `src/components/Transportation.tsx` on the Learning Support `ls-*` classes, `sg-fig` and
-`sg-year`, plus the area's own `tr-*` stop pills, with the small pieces it shares with School at a Glance in
+`sg-year`, plus the area's own `rv-*` routes graphic and `tr-*` place pills, with the small pieces it shares with School at a Glance in
 `src/components/GlancePrimitives.tsx`.
 
 It sits **directly after After School**, off Compare (`COMPARE_DEFERRED_TOPICS`) and out of
@@ -459,11 +459,19 @@ the `/add-school` area floor (`FLOOR_EXCLUDED_AREAS`: a school may publish nothi
 to school). `/transportation-and-carpool <school>` adds each later school: it reads the design
 page every run, researches the school's own site in Claude in Chrome, scores a go / no-go and
 hands off to `/plan`. `npm run check:transportation` (in the build) holds the stat tiles and
-the Compare values to the cards, checks that every route's times rise in order, and fails on a
-gap with no question.
+the Compare values to the cards, checks that every route's times rise in order and every route follows its grid's column order,
+and fails on a gap with no question.
+
+**Bus Routes & Stops has two layouts** (user, 2026-12-25, plan `routelines`): a **stop grid** (a
+column per stop, a row per route) when the card is wide enough, and **route lines** when it is not,
+with one "Your stop" picker. The card measures its own width
+(`src/lib/useRoutesLayout.ts`; the rules are in `src/data/transportationRoutes.ts`) and renders one
+at a time. Country Day gets the grid from 760px. A group with more than 10 columns, or with no
+single order its routes all follow (`columns: null`), uses lines at every width. A stop with no
+published time is a NOT STATED chip, never an estimate, and its route carries the question.
 
 **A school that names its bus areas but publishes no stop times uses `areas`** on the routes card
-(user-approved 2026-12-24, Cannon first): place names as pills, no arrow and no AM or PM chip,
+(user-approved 2026-12-24, Cannon first): place names as pills, no line and no AM or PM chip,
 and a NOT STATED row for the times. With no timed rows to count, the card itself prints the route
 count, and the check holds the tile to it.
 

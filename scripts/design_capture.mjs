@@ -25,6 +25,7 @@
  *          [--area <slug>] [--cards closed|open] [--extra <slug>:<card-id>,…]
  *          [--refs "<reference school(s)>"] [--parts auto|1] [--drop "<css selectors>"]
  *          [--sha <commit the build came from>] [--format dc|plain]
+ *          [--fit "<css selector>" --fit-views 1280,800,390 --fit-breaks 760,561]
  *       --format dc (the default) writes Claude Design's editable component
  *       format (<x-dc> + ./support.js + a DCLogic script); plain HTML renders
  *       in the preview but is read-only in the Claude Design editor.
@@ -41,6 +42,13 @@
  *       With --format plain, over the cap, a capture splits at card / section /
  *       row-group boundaries into "<name> (k of N).dc.html". --drop removes matching elements from the
  *       capture first (the Shared Components file drops the research sections).
+ *
+ *       --fit is for one element whose LAYOUT the app picks in script from its
+ *       own width (Bus Routes & Stops, plan `routelines`), which a copy taken at
+ *       one width would freeze. It captures the element at each --fit-views
+ *       window width and puts every copy in the page behind container queries,
+ *       so one shows at a time. --fit-breaks lists the least width in px each
+ *       view but the last needs, so it holds one number fewer than the views.
  *
  *   --fonts --out <dir>
  *       Download Barlow 400/500/600/700 and Barlow Condensed 500/600 (latin
@@ -548,6 +556,14 @@ const EXTRAS = (val('--extra', '') || '').split(',').filter(Boolean).map((s) => 
 const REFS = val('--refs', '')
 const DROP = val('--drop', '')
 const PARTS = val('--parts', 'auto')
+const FIT = val('--fit', null)
+const FIT_VIEWS = (val('--fit-views', '') || '').split(',').filter(Boolean).map(Number)
+const FIT_BREAKS = (val('--fit-breaks', '') || '').split(',').filter(Boolean).map(Number)
+if (FIT) {
+  if (![...FIT_VIEWS, ...FIT_BREAKS].every((n) => n > 0)) die('--fit-views and --fit-breaks take widths in px')
+  if (FIT_VIEWS.length < 2 || FIT_BREAKS.length !== FIT_VIEWS.length - 1) die('--fit needs two or more --fit-views and one fewer --fit-breaks')
+  if (FIT_BREAKS.some((b, i) => i && b >= FIT_BREAKS[i - 1])) die('--fit-breaks go from widest to narrowest')
+}
 if (!(await reachable(`${BASE}/`))) die(`${BASE} is unreachable — run npm run build && npx vite preview first`)
 // The commit the served build came from. Pass --sha when HEAD has moved since
 // `npm run build` (a branch commit that touched no src/ still names the wrong build).
@@ -562,7 +578,7 @@ const DATE = (() => { const d = new Date(); return `${d.getFullYear()}-${String(
  * passed in because a page function cannot reach module scope.
  * `cards` is set for an area capture so the caller can split at card edges.
  */
-function pageCapture({ areaSel, cards, live, cardSel, drop, keepAttrs, trimRuns, ourHosts, classifySrc, boxSrc }) {
+function pageCapture({ areaSel, cards, live, cardSel, drop, keepAttrs, trimRuns, ourHosts, classifySrc, boxSrc, fit }) {
   const classifyAsset = new Function(`return (${classifySrc})`)()
   const imageBoxHtml = new Function(`return (${boxSrc})`)()
   const KEEP_DATA = new Set(['data-card', 'data-theme', ...keepAttrs])
@@ -778,6 +794,13 @@ function pageCapture({ areaSel, cards, live, cardSel, drop, keepAttrs, trimRuns,
   // parts: an area's cards, or a page's research sections. A page also tokens
   // what comes before its first section (Welcome Video, Latest News) and its
   // tail (More Schools, footer), which go only in the first and last part.
+  let fitHtml = null
+  if (fit) {
+    const els = rootClone.querySelectorAll(fit)
+    if (els.length !== 1) return { error: `--fit ${fit} matches ${els.length} elements; it needs exactly one` }
+    fitHtml = els[0].outerHTML
+    els[0].replaceWith(document.createTextNode('@@DSFIT@@'))
+  }
   const tok = (el, t) => { const h = el.outerHTML; el.replaceWith(document.createTextNode(`@@DS${t}@@`)); return h }
   let units = null, pre = [], post = []
   if (areaSel && !cardSel) {
@@ -799,7 +822,7 @@ function pageCapture({ areaSel, cards, live, cardSel, drop, keepAttrs, trimRuns,
       if (groups.length > 1) units = groups.map((c, k) => tok(c, `U${k}`))
     }
   }
-  return { html: rootClone.outerHTML, units, pre, post, trimmed, embeds, brand, assets }
+  return { html: rootClone.outerHTML, units, pre, post, trimmed, embeds, brand, assets, fitHtml }
 }
 
 // aria-* / data-* attributes the app's CSS selects on (scroll fades, chip
@@ -816,11 +839,33 @@ await load(page, routeUrl)
 const scopeSel = AREA ? `#topic-${AREA}` : 'body'
 await setCards(page, scopeSel, CARDS)
 const SHARED = { ourHosts: OUR_HOSTS, classifySrc: classifyAsset.toString(), boxSrc: imageBoxHtml.toString() }
-const capArgs = { areaSel: AREA ? `#topic-${AREA}` : null, cards: CARDS, live: LIVE, cardSel: null, drop: DROP, keepAttrs: KEEP_ATTRS, ...SHARED }
+const capArgs = { areaSel: AREA ? `#topic-${AREA}` : null, cards: CARDS, live: LIVE, cardSel: null, drop: DROP, keepAttrs: KEEP_ATTRS, fit: FIT, ...SHARED }
 const mainFull = await page.evaluate(pageCapture, { ...capArgs, trimRuns: false })
 const mainTrim = await page.evaluate(pageCapture, { ...capArgs, trimRuns: true })
 if (mainFull.error) die(`${routeUrl}: ${mainFull.error}`, 1)
 let main = mainFull
+
+if (FIT) {
+  // One fresh load per width, so each copy is what a reader at that width gets.
+  const views = await Promise.all(FIT_VIEWS.map(async (width) => {
+    const v = await newPage(browser, { width, theme: 'light' })
+    await load(v.page, routeUrl)
+    await setCards(v.page, scopeSel, CARDS)
+    const full = await v.page.evaluate(pageCapture, { ...capArgs, trimRuns: false })
+    const trim = await v.page.evaluate(pageCapture, { ...capArgs, trimRuns: true })
+    await v.ctx.close()
+    if (full.error) die(`${routeUrl} at ${width}px: ${full.error}`, 1)
+    return { full: full.fitHtml, trim: trim.fitHtml }
+  }))
+  if (new Set(views.map((v) => v.full)).size < views.length) die('--fit: two of the --fit-views gave the same copy, so their widths do not show different layouts', 1)
+  for (const [cap, k] of [[mainFull, 'full'], [mainTrim, 'trim']]) {
+    const box = `<div class="ds-fit">${views.map((v, i) => `<div class="ds-fit-${i + 1}">${v[k]}</div>`).join('')}</div>`
+    const put = (h) => h.replaceAll('@@DSFIT@@', () => box)
+    cap.html = put(cap.html)
+    for (const list of ['units', 'pre', 'post']) if (cap[list]) cap[list] = cap[list].map(put)
+  }
+  console.log(`  fit: ${FIT} at ${FIT_VIEWS.join(', ')}px windows, switching at ${FIT_BREAKS.join(' and ')}px of its own width`)
+}
 
 let extras = []
 const extrasTrim = []
@@ -856,6 +901,15 @@ span.ds-trim{display:inline-block}
 // The last rule: Claude Design injects html,body{background:transparent} into
 // every page it shows, which drops the app's body background and lets its dark
 // editor canvas show through. The app wrapper carries the page colours instead.
+
+// Copy i shows from its own least width up to just under the copy before it.
+const FIT_CSS = !FIT ? '' : `
+.ds-fit{container-type:inline-size}.ds-fit>div{display:none}
+${FIT_VIEWS.map((_, i) => {
+  const least = i < FIT_BREAKS.length ? `(width >= ${FIT_BREAKS[i]}px)` : ''
+  const under = i ? `(width < ${FIT_BREAKS[i - 1]}px)` : ''
+  return `@container ${[least, under].filter(Boolean).join(' and ')}{.ds-fit>.ds-fit-${i + 1}{display:block}}`
+}).join('\n')}`
 
 const THEME_JS = `(function(){var b=document.getElementById('ds-theme');function s(){b.textContent=document.documentElement.dataset.theme==='dark'?'Light':'Dark'}b.addEventListener('click',function(){var r=document.documentElement;r.dataset.theme=r.dataset.theme==='dark'?'light':'dark';s()});s()})()`
 
@@ -1012,7 +1066,7 @@ function skeleton(title, body, { part = null, trimmed, embeds, extrasNote }) {
 <title>${esc(title)}${part ? ` (${part})` : ''}</title>
 <link rel="stylesheet" href="fonts/barlow.css">
 ${cssLinks}
-<style>${CHROME_CSS}</style>
+<style>${CHROME_CSS}${FIT_CSS}</style>
 </head>
 <body>
 <div class="ds-capture-head">${head}</div>

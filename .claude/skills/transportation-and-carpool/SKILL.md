@@ -40,6 +40,13 @@ its figures were read on 2026-12-14. **Every figure on it is an example of the p
 never data to copy.** The area name was set by the user on 2026-12-14: "Transportation &
 Carpool", never "Getting to School".
 
+**The standard for Bus Routes & Stops has two layouts** (user, 2026-12-25, plan
+`routelines`), both on that page: a **stop grid** when the card is wide enough, and **route
+lines** when it is not. They share one data set and one "Your stop" picker. A circle is a
+neighborhood stop, a square is a campus. States Country Day does not have (more than five
+stops, a stop with no time, a long name) are on *Transportation & Carpool Section - Route
+States*. Read both pages every run.
+
 ## What the design contains, in order
 
 1. The section head, then a **two-sentence lead**: a bold sentence on how students get to
@@ -49,7 +56,7 @@ Carpool", never "Getting to School".
 
    | Key | Title | Shape |
    |---|---|---|
-   | `routes` | Bus Routes & Stops (wide) | Groups (Morning / Afternoon); each row a route name, an AM or PM code, and every stop with its time in order; a legend; a note on how to read the times. A school with no public times shows rows of place names instead, and a NOT STATED row for the times |
+   | `routes` | Bus Routes & Stops (wide) | **Stop grid or route lines.** A "Your stop" picker; a legend; groups (Morning / Afternoon) with every route, its AM or PM code, and its stops in driving order with their times; a note on how to read the times. A school that publishes places but no order shows place names as pills instead, with a NOT STATED row |
    | `cost` | What the Bus Costs | One cell per fare zone with the round-trip figure and the one-way price, a cell for a second child, a billing note |
    | `late` | Shuttle & Late Bus | Time-coded entries for shuttles and the late activity bus, and who may ride it |
    | `signup` | Signing Up | Date-coded entries (opens, deadline, passes arrive) and word-coded entries (capacity, delay notices) |
@@ -60,8 +67,8 @@ Carpool", never "Getting to School".
 
 It is built from the Learning Support and School at a Glance classes (`ls-section`,
 `ls-stats`, `ls-groups` / `ls-row` / `ls-code`, `ls-grid` / `ls-cell`, `ls-entries` /
-`ls-entry`, `ls-questions`, `sg-fig`, `srcrow`), plus the area's own stop pills (`tr-stops`,
-`tr-stop`, `tr-leg`, `tr-arrow`, `tr-stops-list`). All of them already exist in
+`ls-entry`, `ls-questions`, `sg-fig`, `srcrow`), plus the area's own routes graphic
+(`rv-*`) and place pills (`tr-stops`, `tr-stop`, `tr-stops-list`, `tr-stops-more`). All of them already exist in
 `src/index.css`. **Reuse those components; never create parallel ones.**
 
 ## The rules the design sets
@@ -98,6 +105,10 @@ report:
 - **Rename groups, codes and cell titles to the school's own terms** (zones, route names,
   campuses, divisions). They are data, never fixed chrome.
 - **More or fewer routes, zones, entries and questions** than the reference.
+- **The routes card:** any number of routes and stops; group names in the school's own terms;
+  one group when buses run one direction only; no picker when there is one route or one
+  neighborhood stop; **route lines at every width** when a group has more than 10 stop columns
+  or no single column order works (Step 4b).
 - **If the school publishes nothing at all on getting to school, do not add the section.**
   Report that and stop (Step 5).
 
@@ -110,6 +121,9 @@ carpool timetable, a new stat pattern), do not build it and do not squeeze the d
 card that does not fit. Step 7 holds the procedure. **Keep the bar high:** propose a change
 only when the data clearly does not fit, never for a difference the adapting rules cover.
 One strong proposal is better than five marginal ones.
+
+For the routes card, what neither layout shows well is a design change: a loop route, a route
+that splits, different schedules on different days, door-to-door service with no fixed stops.
 
 ## Hard constraints
 
@@ -173,8 +187,10 @@ One strong proposal is better than five marginal ones.
 Every run, before any research:
 
 - `list_files` on the design project, then `read_file` on
-  `project/Transportation & Carpool Section.dc.html`, so the run builds from the current
-  approved design. Read any `… - Proposal - <School>.dc.html` page beside it and note its
+  `project/Transportation & Carpool Section.dc.html` and
+  `project/Transportation & Carpool Section - Route States.dc.html`, so the run builds from
+  the current approved design. On the section page, read the Bus Routes & Stops card at three
+  widths: the grid, lines across, and lines down. Read any `… - Proposal - <School>.dc.html` page beside it and note its
   status. **If the artifact tools cannot list or read the project, stop and ask the user to
   reconnect the Claude artifacts connector.** Never work from this file's summary instead.
 - In next-school mode: `src/data/transportation.ts` (registry, types, icon vocabulary),
@@ -217,7 +233,7 @@ design. Keep everything relevant, with its source, including things no card show
 | Theme | Look for |
 |---|---|
 | Bus service | whether there is one; who runs it; how many routes; which neighborhoods, towns or counties; which grades may ride; which campuses |
-| Routes and stops | every route, every stop and its time, morning and afternoon; how to read the times; early-release and half-day schedules |
+| Routes and stops | every route, morning and afternoon; **every stop in the order the source gives it**, with its time and **the name exactly as that route writes it**; **which stops are campuses**; names that mean the same place; how to read the times; early-release and half-day schedules |
 | Fares | round trip and one way per zone, and the school year; a second child; a seasonal or per-ride pass; when and how it is billed; refunds; whether financial aid applies |
 | Shuttles | between campuses or to a satellite lot; times; fare; seat limits |
 | Late and activity buses | times, stops, who may ride, any extra fee; buses for athletics or after-school programs |
@@ -250,6 +266,15 @@ Write `source-material/transportation/<slug>/<School> - Transportation & Carpool
 - **a sources table**: every page and file read, its URL, the date read, and the local
   filename when a raw copy was saved in `_raw/<slug>/`;
 - per theme, every fact as a quote copied char-for-char, with its page URL;
+- **a route table**, one row per route: its group, its name, then each stop in order as name
+  and time, with NOT STATED where the source prints no time;
+- **a stop list**: each place once, with a short id, the school's own name, neighborhood or
+  campus, and any other spelling its schedule uses ("Cornwell" for Cornwell Center), with the
+  page that shows they are the same place. If no page shows it, keep them as two stops and ask
+  the school;
+- **where the order comes from**. If the source gives no order and no times that show one, say
+  so: the card then shows place names, never a line or a grid;
+- **the grid's column order**, from Step 4b;
 - **"Stated two ways"**: every fact the school prints differently on two of its pages, with
   both quotes and URLs. Each one a parent would care about becomes an Ask the School
   question;
@@ -289,6 +314,21 @@ stat tile's figure equals the card figure it restates, char-for-char. Record it 
 `## Method` as `### Re-verification <date> (/transportation-and-carpool)`. If a value moved,
 the live page wins and the record says what changed.
 
+For the routes card, check these against the source: the stops are in the order it gives,
+every time matches exactly, the campus markers are on the right stops, and the picker lists
+every neighborhood stop exactly once.
+
+## Step 4b — work out the grid's column order
+
+For each group, find one left-to-right order of its stops that every route follows, then check
+every route against it. When several orders work, run morning from the farthest neighborhood to
+the campuses and afternoon in reverse. A stop no route in the group serves gets no column.
+Write the order in the record.
+
+The school uses **route lines at every width** when, in any group, no single order works or
+there are more than 10 columns. Record that with the reason: name the two routes that disagree,
+or give the column count. Never reorder a route's stops to make the grid fit.
+
 ## Step 5 — score the coverage: the go / no-go
 
 Map the verified facts onto the cards. Print this table, **always with counts**:
@@ -296,7 +336,7 @@ Map the verified facts onto the cards. Print this table, **always with counts**:
 | Card | What this school can fill (verified only) | Status |
 |---|---|---|
 | Tile row | tiles: n of 4, and which facts | — |
-| Bus Routes & Stops | routes: n; stops with a time: n | at standard / thin / omitted |
+| Bus Routes & Stops | routes: n; stops in order: n; with a time: n; NOT STATED: m; places only: n; layout: grid and lines / lines only (reason) / places | at standard / thin / omitted |
 | What the Bus Costs | fares: n; not stated: m | … |
 | Shuttle & Late Bus | entries: n | … |
 | Signing Up | dated entries: n; other entries: n | … |
@@ -325,11 +365,13 @@ report, and stop: no section, no plan. Never soften a no-go.
 ## Step 6 — report, and ask only what is the user's to decide (one round)
 
 The report has the same parts as School at a Glance's (the GO / NO-GO with the coverage
-table, and what was adapted without asking), plus three this area adds:
+table, and what was adapted without asking), plus four this area adds:
 
 - **Found, with no place in the design:** each item in "Held, no card yet", with its source.
 - **Marked NOT STATED:** each gap, what was looked for, and its Ask the School question.
 - **Design change proposals:** each one from Step 7, with its page link, or "none".
+- **The routes card's layout:** grid and lines, or route lines only, with the reason from
+  Step 4b.
 
 Then ask, in one round: whether to proceed; and anything only the user can decide (a fact
 stated two ways where it is unclear which page is the specific one). Do not ask about
@@ -367,6 +409,8 @@ anything the adapting rules cover.
 Invoke the `plan` skill with a brief carrying everything a fresh window needs:
 
 - the slug, the mode, the research record and its re-verification date;
+- the route table, stop list and column order, ready to type into `routes.groups`,
+  `routes.stops` and each group's `columns`;
 - the coverage table and the GO verdict with its counts;
 - the drafted wording: the two-sentence lead, the four tiles, and every card's teaser and
   body, each figure with its page; the questions for Ask the School in order;
@@ -385,7 +429,7 @@ Invoke the `plan` skill with a brief carrying everything a fresh window needs:
 `DATA-SCHEMA.md` current through `npm run schema` and `check:schema`, adds the school's
 `area` entry to `src/data/newContent.ts` dated to the merge day in UTC, and ends by
 re-capturing the design project's *Transportation & Carpool Section* page and *Home* (whose
-area counts move). `/implement`'s closing report repeats the three extra report parts from
+area counts move). `/implement`'s closing report repeats the four extra report parts from
 Step 6.
 
 **Verification every plan carries:**
@@ -394,6 +438,12 @@ Step 6.
   char-for-char; every fare states its school year;
 - every source link resolves, opened in Chrome;
 - the stat tiles agree with the cards; every NOT STATED cell has its question;
+- on the routes card: stops in the source's order, every time matching the source exactly,
+  campus markers on the right stops, every neighborhood stop in the picker exactly once;
+- every route reads left to right in the grid without doubling back;
+- the grid and the lines show identical stops and times, compared by script from the rendered
+  page;
+- a stop picked in the browser stays picked when the window is narrowed;
 - restated figures match the other areas that print them;
 - `npx tsc -b`, `npm run build`, the plain-language check, a name check;
 - real Chrome at 1280 light, 1280 dark and 390 with every card open;
@@ -440,8 +490,26 @@ add no component or CSS unless an approved proposal drew a new shape.
 - **A fare's `zone` is optional**, for a school with one price.
 - **An out-of-date page that is still live** (Cannon's car-line page, written for 2025–26) is put to
   the user. If its rules are printed, the card's note says which year they come from.
-- **Every stop is an outlined pill** on every school's routes card. An arrow stays on the same line
-  as the stop it points to.
+- **Places without times are outlined pills.** Timed routes were pills with arrows until
+  2026-12-25, when the stop grid and route lines replaced them (plan `routelines`).
+
+### What the stop grid and route lines settled (plan `routelines`, 2026-12-25)
+
+- **A stop has an `id`, a name as written, and a time.** `routes.stops` lists each place once;
+  its order is the picker's order. `campus: true` and `alsoWritten` live there only.
+- **Each group has `columns`**, or `null` when no order works. The card picks its layout from
+  its own width: the grid needs 132px plus 78px per column, rounded up to the next 10, and at
+  most 10 columns. If one group fails, both use lines.
+- **A stop with no published time** is `status: 'notStated'`, and its route carries the
+  `question`. Never estimate a time.
+- **`check:transportation`** fails on an id or spelling not in the list, a place no route uses,
+  a stop visited twice, a morning route that does not end at a campus, an afternoon route that
+  does not start at one, a route that doubles back in `columns`, and a `null` when an order
+  exists. Its last lines name each school's layout.
+- **Country Day has the grid from 760px. Cannon has neither layout**: its public pages give
+  places only.
+- **`/__dev/bus-routes/`** on the dev server draws the card on invented schools with the hard
+  cases (`?fixture=edge`, `no-order`, `eleven`, `single`, `small`).
 
 ### The first-build list (done, kept as history)
 

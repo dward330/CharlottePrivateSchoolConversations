@@ -74,12 +74,16 @@ if (typeof window !== 'undefined' && window.location.hash.startsWith('#/')) {
 // affects routing. See src/lib/analytics.ts.
 initAnalytics()
 
-// Dev-only Summer Schedule Builder harness (plan buildershape); never ships:
-// `import.meta.env.DEV` is false in `vite build`, so the import is dropped.
-const Harness =
-  import.meta.env.DEV && window.location.pathname.startsWith('/__dev/summer-builder')
+// Dev-only harnesses: the Summer Schedule Builder (plan buildershape) and the bus
+// routes card (plan routelines). They never ship: `import.meta.env.DEV` is false in
+// `vite build`, so the imports are dropped.
+const Harness = !import.meta.env.DEV
+  ? null
+  : window.location.pathname.startsWith('/__dev/summer-builder')
     ? (await import('./dev/SummerBuilderHarness.tsx')).default
-    : null
+    : window.location.pathname.startsWith('/__dev/bus-routes')
+      ? (await import('./dev/BusRoutesHarness.tsx')).default
+      : null
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

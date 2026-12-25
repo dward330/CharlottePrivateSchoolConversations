@@ -2018,7 +2018,7 @@ reads every file there, and a handbook would ship in `src/content/`.
 **A gap is also a question.** A `notStated` cell renders the dashed NOT STATED chip, and
 its type requires the `question` a parent would ask (`TransportGapCell`). Ask the School is
 composed by `askQuestions()` (`src/data/transportationAsk.ts`): the gaps' questions
-first (routes, cost, carpool), then `ask.questions`. Never type a gap's question twice. The NOT
+first (routes, places, cost, carpool), then `ask.questions`. Never type a gap's question twice. The NOT
 STATED legend renders on every card that holds a gap.
 
 **A contradiction between the school's own pages is a question, never ours to resolve.**
@@ -2026,13 +2026,22 @@ When two pages give two figures and neither is clearly the specific one, no figu
 printed: Country Day's bus billing dates (three versions) and the time of its morning
 shuttle from Bissell (two) are quoted in Ask the School only.
 
-**A route's stops are an ordered `{ stop, time }` list.** The component draws the arrow
-between them, `→` or, right to left, `←`; an arrow is never typed. A stop name is a proper
-noun and is never translated. Its time is prose, so each locale writes its own am/pm and
-keeps the digits.
+**A route's stops are an ordered `{ id, stop, time }` list** (plan `routelines`). `id` points
+to `routes.stops`, which lists each place once, in the "Your stop" picker's order, with
+`campus: true` on a campus and `alsoWritten` for a second spelling. `stop` is the name as that
+route writes it: a proper noun, never translated. `time` is prose, so each locale writes its
+own am/pm and keeps the digits. **A stop with no published time is `status: 'notStated'`,
+never an estimate**, and its route carries the `question` (`TransportGapRoute`).
+
+**The card draws a stop grid or route lines from its own width.** Each group's `columns` is
+the grid's column order: the stops it serves, in an order every route follows left to right,
+or `null` when none works. The grid needs 132px plus 78px a column and at most 10 columns
+(`src/data/transportationRoutes.ts`); otherwise the card draws route lines. The check proves
+both `columns` and `null`. A loop route, a split route, day-by-day schedules and door-to-door
+service fit neither layout and are design changes.
 
 **A school that names places but publishes no times uses `areas`** on the same card (Cannon
-first, plan `transportcannon`): rows of place names, drawn as pills with no arrow and no AM
+first, plan `transportcannon`): rows of place names, drawn as pills with no line and no AM
 or PM chip, since the order of the stops is not public. What is missing is a gap row
 (`TransportPlacesGapRow`) with its `question`, which comes first in Ask the School. A place
 is a proper noun and is never translated. With no timed rows to count, the card itself must
@@ -2047,7 +2056,7 @@ a grid card whose cells would all be gaps.
 **`compare` holds four values, typed and unrendered** (bus service, round-trip fare, late
 bus, registration deadline), waiting for the Compare rows. `npm run check:transportation`
 (in the build) holds them and the stat tiles to the cards, checks that every route's times
-rise in order, and fails on a gap with no question.
+rise in order and every route follows its `columns`, and fails on a gap with no question.
 
 **No student and no bus driver is named**, no phone number is carried, and no school is
 compared with another. A staff contact appears only in a work role, with the published work
@@ -2175,7 +2184,7 @@ data point.
 
 **Schools with data:** 2/13 — absent: `carmel-christian`, `charlotte-catholic`, `charlotte-christian`, `charlotte-latin`, `charlotte-prep`, `covenant-day`, `davidson-day`, `gaston-day`, `hickory-grove-christian`, `providence-day`, `trinity-episcopal`
 
-<details><summary>Types defined in <code>transportation.ts</code> (38)</summary>
+<details><summary>Types defined in <code>transportation.ts</code> (43)</summary>
 
 `TransportIcon` *(union)* — `pin` \| `arrow` \| `people` \| `car` \| `bolt` \| `parking` \| `clock`
 
@@ -2183,11 +2192,21 @@ data point.
 
 `TransportStat` — `value`, `label`, `note?`
 
-`TransportStop` — `stop`, `time`
+`TransportStopPlace` — `id`, `name`, `campus?`, `alsoWritten?`
 
-`TransportRoute` — `name`, `stops`
+`TransportTimedStop` — `id`, `stop`, `time`, `status?`
 
-`TransportRouteGroup` — `name`, `direction`, `rows`
+`TransportUntimedStop` — `id`, `stop`, `time?`, `status`
+
+`TransportStop` *(one of)* — `TransportTimedStop` \| `TransportUntimedStop`
+
+`TransportTimedRoute` — `name`, `stops`, `question?`
+
+`TransportGapRoute` — `name`, `stops`, `question`
+
+`TransportRoute` *(one of)* — `TransportTimedRoute` \| `TransportGapRoute`
+
+`TransportRouteGroup` — `name`, `direction`, `columns`, `rows`
 
 `TransportPlacesRow` — `name`, `places`, `text?`, `status?`, `question?`
 
@@ -2211,7 +2230,7 @@ data point.
 
 `TransportEntry` — `chip`, `title`, `text`
 
-`TransportRoutesCard` — `headline`, `groups?`, `areas?`, `note?`, `sources`, `verify?`
+`TransportRoutesCard` — `headline`, `stops?`, `groups?`, `areas?`, `note?`, `sources`, `verify?`
 
 `TransportGridCard` — `headline`, `cells`, `note?`, `sources`, `verify?`
 

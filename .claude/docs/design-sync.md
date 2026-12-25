@@ -387,9 +387,15 @@ mock (artifact version `1798084136-3e05`) until 2026-12-24, when the built area 
 `transportcannon`), for the places-without-times form of the first card. It replaced the
 approved proposal page.
 
+**The routes card picks its layout in script from its own width** (plan `routelines`), so the
+capture needs `--fit`: it holds the stop grid, the lines across and the lines down in one page and
+shows one at a time by container width. The picker is static there. *Transportation & Carpool
+Section - Route States* (plan `routelines`) is drawn by hand, not captured: it shows states no
+school has yet, and `/__dev/bus-routes/` on the dev server is its built counterpart.
+
 | Card (link name) | Kind | Held by | Captured from | Deep link |
 |---|---|--:|---|---|
-| `bus-routes-and-stops` | route groups, AM / PM legend | 2 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/bus-routes-and-stops |
+| `bus-routes-and-stops` | stop grid or route lines by the card's width, with a "Your stop" picker | 1 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/bus-routes-and-stops |
 | `what-the-bus-costs` | grid, a NOT STATED cell | 2 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/what-the-bus-costs |
 | `shuttle-and-late-bus` | entries, time and word chips | 2 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/shuttle-and-late-bus |
 | `signing-up` | entries, date and word chips | 2 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/signing-up |
@@ -661,8 +667,8 @@ npm run design:capture -- '--page' '/school/charlotte-country-day/' '--area' 'sc
 # School at a Glance Section - Charlotte Latin (plan addschoolglancelatin; the linked grid-cell title)
 npm run design:capture -- '--page' '/school/charlotte-latin/' '--area' 'school-at-a-glance' '--name' 'School at a Glance Section - Charlotte Latin' '--refs' 'Charlotte Latin' '--sha' '06b92d16' '--cap' '200000' '--out' <out>
 
-# Transportation & Carpool Section (plan transportccd; unfolded, so every route, cell and question shows)
-npm run design:capture -- '--headless' '--page' '/school/charlotte-country-day/' '--area' 'transportation' '--name' 'Transportation & Carpool Section' '--refs' 'Charlotte Country Day' '--sha' 'afba6aab' '--cap' '200000' '--out' <out>
+# Transportation & Carpool Section (plans transportccd, routelines; unfolded; --fit keeps all three routes layouts)
+npm run design:capture -- '--headless' '--page' '/school/charlotte-country-day/' '--area' 'transportation' '--name' 'Transportation & Carpool Section' '--refs' 'Charlotte Country Day' '--sha' 'afba6aab' '--cap' '200000' '--fit' '.rv-card' '--fit-views' '1280,800,390' '--fit-breaks' '760,561' '--out' <out>
 
 # Transportation & Carpool Section - Cannon (plan transportcannon; places without times, unfolded)
 npm run design:capture -- '--headless' '--page' '/school/cannon/' '--area' 'transportation' '--name' 'Transportation & Carpool Section - Cannon' '--refs' 'Cannon School (places without times)' '--sha' '97aed272' '--cap' '200000' '--out' <out>
