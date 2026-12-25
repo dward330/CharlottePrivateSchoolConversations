@@ -1,7 +1,7 @@
 ---
 name: routelines
 title: Bus Routes & Stops becomes a stop grid on a wide card and route lines on a narrow one, and the standard in /transportation-and-carpool
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-25
 branch: feat/routelines
@@ -590,3 +590,29 @@ Differences from the plan, all in Phase 1:
   needs them.
 - **`areas` is for places with no published order.** The first docs said "no times", which clashed with
   the new NOT STATED stop.
+
+**Still to do, in this order, once the user approves the English page:** the re-capture (step 11: save
+the live design page first, since it is still the approved proposal, then capture, publish, verify and
+report every difference), then Phase 2. After Phase 2, re-run `audit:rtlpunct`: its one finding each in
+`fa` and `ar` is the grid hint, which is still English there.
+
+### Adversarial review 2026-12-25
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|--:|--:|--:|--:|--:|
+| 1 | 6 | 6 | 0 | 6 | 0 |
+| 2 (pass-1 fixes) | 2 | 2 | 0 | 2 | 0 |
+| 3 (pass-2 fixes) | 1 | 1 | 0 | 1 | 0 |
+| 4 (pass-3 fix) | 0 | 0 | 0 | 0 | 0 |
+
+- 1.1 The docs disagreed on a school with a stop order but no times: fixed (`areas` means no published order).
+- 1.2 "ResizeObserver loop" error on a layout change: fixed for the card; the scroll helper's case is noted above.
+- 1.3 A picked stop's name split on a 561–563px card: fixed (570px).
+- 1.4 The dev-only "Cornwell" note was wrong for the grid: fixed.
+- 1.5 Two stale lines about the old arrows: fixed.
+- 1.6 Differences from the plan were not recorded: fixed (this section).
+- 2.1 Two sentences said "route lines" where a wide card gets the grid: fixed.
+- 2.2 Four leftover "no times" mentions: fixed, the Skills Guide artifact included.
+- 3.1 "Timed rows" where the check counts every route row: fixed.
+
+Nothing is open, and nothing was fixed without a later pass reading it.
