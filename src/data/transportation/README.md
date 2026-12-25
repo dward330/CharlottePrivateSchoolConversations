@@ -89,7 +89,7 @@ proposal page in the design project, and it waits for the user. The icons are `p
   translated, in the page's own order. They draw as pills with no line and no AM or PM chip,
   because their order on the route is not public. Add a gap row for
   the missing times. Never invent a time or an order.
-- **With no timed rows, the routes card prints the route count** ("14 bus routes"). The tile and
+- **With no route rows, the routes card prints the route count** ("14 bus routes"). The tile and
   `compare.busService.routes` restate it, and the check holds both to the card.
 - **`compare.roundTripFare` takes a `zone` only when the school prices by zone.**
 - **A stat tile's value is also printed on a card**, char-for-char.

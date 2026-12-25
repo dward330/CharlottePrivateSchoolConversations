@@ -486,7 +486,7 @@ add no component or CSS unless an approved proposal drew a new shape.
   score the card on places named, and say that no stop has a time. A school that gives the
   order but not the times is not this case: its routes go in `groups`, each untimed stop NOT STATED.
 - **A NOT STATED row's question comes first** in Ask the School: routes, then cost, then carpool.
-- **The routes card prints the route count** when it has no timed rows, and `check:transportation`
+- **The routes card prints the route count** when it has no route rows, and `check:transportation`
   holds the tile and `compare` to it. Two pages with two counts are still the user's call:
   Cannon prints its homepage's 14 and quotes "a dozen" in Ask the School.
 - **A fare's `zone` is optional**, for a school with one price.

@@ -1235,7 +1235,7 @@ for (const s of STRUCTURED) {
     w('or PM chip. A school that gives the order but not the times stays in `groups`, each untimed')
     w('stop `status: \'notStated\'`. What is missing from `areas` is a gap row')
     w('(`TransportPlacesGapRow`) with its `question`, which comes first in Ask the School. A place')
-    w('is a proper noun and is never translated. With no timed rows to count, the card itself must')
+    w('is a proper noun and is never translated. With no route rows to count, the card itself must')
     w('print the route count ("14 bus routes") that the tile and `compare` restate.')
     w()
     w('**Group names, route names, chips and cell titles are data**, in the school\'s own terms, so')

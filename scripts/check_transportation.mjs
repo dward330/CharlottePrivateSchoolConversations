@@ -11,10 +11,10 @@
  *
  * Asserts, for every src/data/transportation/<slug>.ts:
  *   1. TILES — a stat tile's value appears char-for-char on one of the school's
- *      cards (a count of routes instead equals the number of timed route rows);
+ *      cards (a count of routes instead equals the number of route rows);
  *   2. COMPARE — every fare amount, late-bus time and deadline date in `compare`
  *      appears char-for-char on a card, each fare's school year too, and
- *      `busService.routes` equals the number of timed route rows. A school that
+ *      `busService.routes` equals the number of route rows. A school that
  *      publishes places but no order (`areas`, plan `transportcannon`) has no rows
  *      to count, so its routes card must print the count: "14 bus routes";
  *   3. TIMES — a route's stop times parse (`7:20 am`) and rise in order, and
@@ -25,13 +25,13 @@
  *      stop, has a question; a route with no gap has none; and no question
  *      appears twice in askQuestions(). A school with a gap has an `ask` card;
  *   6. NO ALL-GAP CARD — a grid card holds at least one published fact, and no
- *      card is empty: a routes card has a timed row or a row naming a place, no
+ *      card is empty: a routes card has a route row or a row naming a place, no
  *      place row is empty, and no place is listed twice in one row;
  *   7. FOLDERS — the data files and the source-material/transportation/<slug>/
  *      folders name the same schools (folders starting with `_` hold raw files
  *      or Compare-only records, and render nothing), and each data file is
  *      registered in PROGRAMS;
- *   8. STOPS — a card with timed routes lists each place once in `routes.stops`,
+ *   8. STOPS — a card with route rows lists each place once in `routes.stops`,
  *      every route stop points to one by id and spells it as listed (or as one of
  *      its `alsoWritten`), nothing listed goes unused, a route has two or more
  *      stops and passes none twice (a loop is a design change), and a morning
@@ -137,14 +137,14 @@ for (const slug of slugs) {
   // Ask the School restates figures inside questions, so it backs nothing.
   const text = cards.filter((k) => k !== 'ask').flatMap((k) => printed(p[k]))
 
-  /** Is `n` this school's route count? Timed rows are counted; with none, the
+  /** Is `n` this school's route count? Route rows are counted; with none, the
    *  routes card must print it. Returns what is wrong, or null. */
   const routeCountProblem = (n) => {
     if (rows.length) return n === rows.length ? null : `the routes card holds ${rows.length} route rows`
     const says = new RegExp(`(?<![\\d.,])${n} (?:bus )?routes\\b`)
     return p.routes && printed(p.routes).some((s) => says.test(s))
       ? null
-      : `the routes card has no timed rows and does not print "${n} bus routes"`
+      : `the routes card has no route rows and does not print "${n} bus routes"`
   }
 
   /* 1. tiles */
@@ -196,8 +196,8 @@ for (const slug of slugs) {
   /* 8. stops */
   const groups = p.routes?.groups ?? []
   const places = p.routes?.stops ?? []
-  if (groups.length && !places.length) bad('the routes card has timed routes but no `stops` list')
-  if (!groups.length && places.length) bad('the routes card lists `stops` but has no timed route to use them')
+  if (groups.length && !places.length) bad('the routes card has route rows but no `stops` list')
+  if (!groups.length && places.length) bad('the routes card lists `stops` but has no route row to use them')
   const byId = new Map(places.map((s) => [s.id, s]))
   if (byId.size !== places.length) bad('two places in routes.stops share an id')
   const spellings = places.flatMap((s) => [s.name, ...(s.alsoWritten ?? [])])
@@ -275,7 +275,7 @@ for (const slug of slugs) {
     if (p[k] && !p[k].cells.some((c) => c.status !== 'notStated')) bad(`the ${k} card holds no published fact: omit the card`)
   for (const k of ['late', 'signup']) if (p[k] && !p[k].entries.length) bad(`the ${k} card has no entries: omit the card`)
   if (p.routes && !rows.length && !areaRows.some((r) => r.places?.length))
-    bad('the routes card has no timed route and names no place: omit the card')
+    bad('the routes card has no route row and names no place: omit the card')
   for (const r of areaRows) {
     if (r.status !== 'notStated' && !r.places?.length) bad(`routes row "${r.name}" lists no place`)
     for (const x of new Set((r.places ?? []).filter((x, i, a) => a.indexOf(x) !== i))) bad(`routes row "${r.name}" lists "${x}" twice`)
