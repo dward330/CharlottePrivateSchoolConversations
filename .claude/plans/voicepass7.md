@@ -153,6 +153,31 @@ reported on 2026-12-24.
   Phase 2. `plain_review.mjs` fails guard (d), plus (b), (g), (h), (n), (p) and (r) rows that were each read and are harmless.
 - **Browser:** every change was found on its page, on the printable checklists or in Compare; no overflow, no script error.
 
+### Phase 2 (2026-12-24)
+
+- **Approval:** the user approved the English as it stood.
+- **Work:** 457 distinct strings per locale (93 Student Clubs, 81 Financial Aid report, 66 After School, 42 Learning Support, 41
+  Compare, 40 Admissions, 25 Faith, 22 Global Exposure, 17 Summer Programs, 15 School at a Glance, 9 Course Offerings, 6
+  Transportation, 2 The Arts, 3 tuition-history blocks; 462 counts the repeats), equal in all nine. Above the plan's estimate because
+  the reviews carried wording to sibling schools. Each was revised from its approved predecessor by one translator per locale and
+  applied centrally by stamp. No untouched translation changed.
+- **Central fixes:** "incidental charge" as a "small" fee in ht, hi and ar (a slip in the translators' brief); price units left in
+  English in seven locales; one Hindi and one Haitian Creole phrase. They and the soft spots are in `src/data/overlays/NOTES.md`.
+- **Splice one locale at a time.** `i18n_splice_work.mjs` shares a temporary work file, so parallel runs collide. The collided files were
+  restored and spliced again in sequence.
+- **Checks:** `npm run build` green (so `check:live` is back to 0); `check:fr`, `bidi`, `fa`, `hi`, `script`, `dates`, `money`,
+  `currency`, `moneytext`, and `check_figures.py` and `check:sepdrift` per locale pass; `check:digits` 8 to review, all kept
+  (`NOTES.md`); `i18n:leaks` lists nothing from this batch. `check_work_integrity.mjs` was replaced by a scripted
+  comparison, as in batches 1–6.
+- **Browser:** every changed line was found in es, hi and fa on all 13 school pages, their checklists and in Compare (41 of 41),
+  and in fa and ar at 390px on Charlotte Latin, Charlotte Prep and Trinity. No English left, no overflow. One harmless
+  script error shows on the four Summer Schedule Builder pages: `useScrollEdges.ts` measures a table that was just removed. The
+  live site has it too. `audit:mobile`, `audit:rtlpunct`, `audit:daterender` and `audit:moneyrender` pass at their default scope.
+- **The voice cleanup is finished.** `npm run check:plain` counts 5 quoted fragments, down from 8 on 2026-12-24.
+- **English left as it was, for a later pass:** `5f01b76c` gives Country Day's second review schedule only from grade 6, while
+  `3476b5c8` gives it in full; `142d377a` "State Champion Courtroom Artist runner-up"; `3bd9f54f` "who hosted whom listed year by
+  year"; `4d34b572` "Its reports" does not say to whom.
+
 ### Adversarial review 2026-12-24
 
 | Pass | Found | Confirmed | Rejected | Fixed | Declined |
