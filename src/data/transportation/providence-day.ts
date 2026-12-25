@@ -235,7 +235,7 @@ export const providenceDay: TransportationProgram = {
       {
         chip: { word: 'TRYOUTS' },
         title: 'It is fine to wait',
-        text: 'Families can sign up after tryouts. If a student does not make the team, tell the school and there is no charge. Otherwise you owe the full season’s fee, even if your child stops riding.',
+        text: 'Families can sign up after tryouts. If a student does not make the team, tell the school and there is no charge. If you are paying for the season, you owe the full fee even if your child stops riding.',
       },
     ],
     sources: [ACTIVITY_FORM, BUS],

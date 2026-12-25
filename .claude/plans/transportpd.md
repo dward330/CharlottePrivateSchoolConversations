@@ -342,3 +342,38 @@ Nothing below runs until they confirm the wording. For every bug that review fin
 ## Open questions
 
 None.
+
+## Implementation notes
+
+- **`npm run build` stops at `check:live` until Phase 2**, as in earlier two-phase plans. Seven existing
+  strings were reworded (six in Financial Aid, one in After School), and each locale's old translation no
+  longer matches. Every other step of the build passes, with the ones after `check:live` run on their own.
+- **`audit:daterender` reports five English dates per locale** until Phase 2, all in untranslated prose.
+- **The money, date and phone audits were scoped from a scratch copy without the `newContent.ts` change.**
+  That file has no scope rule, so one NEW-flag entry would have forced full sweeps it cannot affect.
+- **Wording that differs from Step 3 and Step 4**, changed in the build or by the review: the routes
+  headline (most areas have an afternoon time, not all), the South Park row and its question (the form
+  sends afternoon riders to Carmel or Foxcroft), the new-route note, the activity bus price (fall or
+  winter; no spring price is posted), the two activity bus stops ("central for", not "meant for"), the
+  tryouts row (the full-season fee rule) and the season sign-up row. The carpool card also cites the
+  Extended Day page.
+
+### Adversarial review 2026-12-25
+
+**Pass 1** (on `eba1027f`): 9 found, 7 confirmed, 2 rejected, 7 fixed, 0 declined.
+
+- R1 (must-fix) routes headline said every area has an afternoon time: fixed.
+- R2 $450 stated for every season: fixed.
+- R3 South Park row left out Carmel or Foxcroft: fixed.
+- R4 Extended Day line had no source on its card: fixed.
+- R5 "meant for" sounded like reserved stops: fixed.
+- R6 the new-route note reported on the page: fixed.
+- R7 full-season fee rule missing: fixed.
+- R8 design re-capture and index not done: rejected, they run after the review.
+- R9 `check:live` red: rejected as a defect, expected until Phase 2.
+
+**Pass 2** (on `eba1027f..12e35740`): 3 found, 3 confirmed, 0 rejected, 3 fixed, 0 declined.
+
+- 1 the R7 line covered round-trip riders, who are not charged: fixed.
+- 2 these notes were missing: fixed.
+- 3 the index row said "$450 a season": fixed.
