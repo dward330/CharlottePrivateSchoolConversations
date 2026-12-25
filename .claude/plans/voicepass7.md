@@ -1,11 +1,11 @@
 ---
 name: voicepass7
 title: Speak with the school, milder lines 2 of 2 — Financial Aid, After School, Clubs, Learning Support, Faith, Admissions and the smaller areas
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-24
 branch: feat/voicepass7
-prs: []
+prs: [646]
 ---
 
 # Speak with the school, milder lines 2 of 2 — Financial Aid, After School, Clubs, Learning Support, Faith, Admissions and the smaller areas
