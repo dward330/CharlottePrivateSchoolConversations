@@ -509,3 +509,16 @@ the plan with its five suggested answers.
 - **Beside the design page** (1280px): markers and rings moved, as expected; names sit to a marker's left or right, where the
   design puts some above or below; the north arrow is at the top left, clear of Salisbury; map names are 13px; Concord
   East/West carries its note; the caption names both kinds of point; each place in the sources has its own line.
+- **The Point moved 0.01 mile** from the table above, to 35.53233, -80.92345: the first parcel download missed 4 of 1,030.
+- **`audit:rtlpunct` fails in fa and ar until Phase 2,** with one mark each: the map caption is still English there, so its
+  period draws on the wrong side. Rerun both after the caption is translated. Nothing else on any page is flagged.
+
+### Adversarial review 2026-12-25
+
+**Pass 1:** 5 found, 5 confirmed, 0 rejected, 5 fixed, 0 declined.
+
+1. must-fix: the live Skills Guide page had not been updated. Fixed.
+2. minor: `audit:rtlpunct` fails in fa and ar on the English caption, and the notes did not say so. Fixed (noted above).
+3. minor: `src/data/overlays/NOTES.md` said the place pills were unchanged. Fixed.
+4. minor: the location record missed "RIVER RUN II" and "THE POINTE". Fixed.
+5. minor: The Point's parcel count was short by four. Fixed, with the center.

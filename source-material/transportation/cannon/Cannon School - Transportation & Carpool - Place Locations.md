@@ -41,7 +41,7 @@ Distance and bearing are computed from the campus point (great circle; bearing c
 | Mooresville | 35.58486 | -80.81007 | town center | L1, 990209 | 14.7 | 328° |
 | North Stone | 35.43081 | -80.82400 | neighborhood center | L2, `NORTHSTONE` (999 units) | 8.7 | 282° |
 | The Peninsula | 35.46956 | -80.92015 | neighborhood center | L2, `THE PENINSULA` (764 units) | 14.7 | 288° |
-| The Point | 35.53225 | -80.92359 | neighborhood center | L3, 1,026 parcels whose subdivision begins `THE POINT` | 16.7 | 302° |
+| The Point | 35.53233 | -80.92345 | neighborhood center | L3, 1,030 parcels whose subdivision begins `THE POINT` | 16.7 | 302° |
 | River Run | 35.46640 | -80.79618 | neighborhood center | L2, `RIVER RUN` (893 units) | 8.2 | 301° |
 | Salisbury | 35.67097 | -80.47423 | town center | L1, 994186 | 21.5 | 31° |
 | Skybrook | 35.40746 | -80.76784 | neighborhood center | L2, `SKYBROOK` (564 units) | 5.4 | 272° |
@@ -56,9 +56,12 @@ Distance and bearing are computed from the campus point (great circle; bearing c
   and names nowhere in eastern Cabarrus County.
 - **The Point**: Iredell County records one, on Lake Norman near Mooresville. Cabarrus County has "The
   Point @ St Andrews" and "The Pointe at Riverwalk", both under longer names. The FAQ lists The Point first,
-  followed by The Peninsula and River Run, which are also toward Lake Norman.
+  followed by The Peninsula and River Run, which are also toward Lake Norman. Mecklenburg County also has "THE
+  POINTE" (340 units), spelled differently and about 21 miles southwest of campus.
 - **River Run** and **Highland Creek** are on the school's own route map image (C2), in the same
   direction from campus as here. The image is a drawing, not to scale, so it is not a source of positions.
+  Iredell County also has a "RIVER RUN II" (57 parcels), about 37 miles north-northwest of campus and far past every place
+  the school names.
 - **North Stone** is written "NorthStone" by the county and OpenStreetMap.
 - The FAQ (C4) also names **Cornelius** and **University City** as pick-up areas. The Transportation
   page's list (C1) has neither, and the card follows C1 for areas.
@@ -70,9 +73,10 @@ Distance and bearing are computed from the campus point (great circle; bearing c
   USGS point here. In Davidson it lands 2.0 miles from the town center, toward River Run.
 - **Neighborhoods** use the area-weighted center of the named outline, computed from the layer's own
   coordinates in WGS 84 and rounded to five decimals.
-- **The Point** covers both halves of the neighborhood as the county records it: 587 lots under `THE POINT`, 436 beside
-  them under `THE POINT ON NORMAN`, and 3 under close spellings. It is the center of those parcels, which leave out streets and the golf course, so the center falls
-  in a gap between lots. It is 0.1 mile from the middle of the golf course and 0.3 mile from the center of the
+- **The Point** covers both halves of the neighborhood as the county records it: 589 parcels under
+  `THE POINT`, 438 beside them under `THE POINT ON NORMAN`, and 3 under close spellings. It is the center of those
+  1,030 parcels, which leave out streets and part of the golf course. (The first download that day missed four parcels,
+  one of them 37 acres of the golf course. The full set moved the center 0.01 mile.) It is 0.1 mile from the middle of the golf course and 0.3 mile from the center of the
   county's three "The Pointe" appraisal areas.
 - **Highland Creek** crosses the Mecklenburg and Cabarrus county line, and Mecklenburg's layer splits it into 44
   named villages. The center of both counties' pieces together is 0.2 mile from the OpenStreetMap center.

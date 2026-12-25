@@ -4411,7 +4411,8 @@ the act; fa and ar say "by car" (`رفت‌وآمد با خودرو`, `التو�
 right and Arabic drew `صباحًا` ahead of the stop. `Transportation.tsx` now sets the unit right to left
 in fa and ar and isolates the time inside it. No mark is stored. *(Replaced 2026-12-25, plan
 `routelines`: the stop grid and route lines keep the name and the time in separate boxes, so that code
-is gone. The place pills are unchanged.)*
+is gone. The place pills went the same day, plan `servicemap`: the service-area map and its list
+replaced them.)*
 
 **Checks:** `i18n:leaks` lists only fr `CONTACT`, the same word, a KEEP. `check:digits` 2 to review, both
 KEEPs: fr writes ninth graders as `9e` and third grade as `3e année`.

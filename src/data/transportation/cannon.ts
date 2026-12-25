@@ -148,7 +148,7 @@ export const cannon: TransportationProgram = {
         { name: 'Mooresville', onRoutes: true, at: point(35.58486, -80.81007, 'town', usgs(990209)) },
         { name: 'North Stone', hasStop: true, at: point(35.43081, -80.824, 'neighborhood', meck('NORTHSTONE')) },
         { name: 'The Peninsula', onRoutes: true, hasStop: true, at: point(35.46956, -80.92015, 'neighborhood', meck('THE PENINSULA')) },
-        { name: 'The Point', hasStop: true, at: point(35.53225, -80.92359, 'neighborhood', IREDELL) },
+        { name: 'The Point', hasStop: true, at: point(35.53233, -80.92345, 'neighborhood', IREDELL) },
         { name: 'River Run', onRoutes: true, hasStop: true, at: point(35.4664, -80.79618, 'neighborhood', meck('RIVER RUN')) },
         { name: 'Salisbury', onRoutes: true, at: point(35.67097, -80.47423, 'town', usgs(994186)) },
         { name: 'Skybrook', hasStop: true, at: point(35.40746, -80.76784, 'neighborhood', meck('SKYBROOK')) },
