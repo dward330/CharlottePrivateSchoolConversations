@@ -4672,3 +4672,11 @@ society" stays in English in it and te.
 - fr *accueil élargi* and it *accoglienza prolungata* for wrap-around care (`492bc5cb`, `b8ecabf5`).
 - te *జోక్యం* for an intervention (`dcfe6195`, `7a4963ff`) can read as "interference"; North Carolina is spelled two ways.
 - bn *প্রায়* in "almost two weeks" can also mean "about". fa "rising" grades are *پایه‌های ورودی* (`8449082f`).
+
+## Arabic: football is not soccer (2026-12-24)
+
+46 lines in Sports, After School, Summer Programs and Compare called American football *كرة القدم*, the everyday word for soccer. The
+sport label itself read the same for both. They now say **كرة القدم الأمريكية**, and soccer stays *كرة القدم*. Flag football is *كرة القدم
+الأمريكية بالأعلام (flag football)*. This closes the "untouched lines" noted under batches 6 and 7.
+- **Cannon's "pro footballer" is a soccer player,** so that headline keeps *كرة قدم*. Read the card before changing the word "football".
+- Names stay in English: Mr. Football, NC Football News, Cougar Football.
