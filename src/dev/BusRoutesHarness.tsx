@@ -19,12 +19,21 @@
 //   ?fixture=pickups-pm         afternoon times only: one zone, the band on its left
 //   ?fixture=pickups-long       two-hour windows: fewer times under the lines
 //   ?fixture=pickups-two-stops  an area with two stops: two rows, counted once
+// and the service-area map (plan servicemap):
+//   ?fixture=places           all three marker kinds, long names, a place no source has
+//                             and a name that could mean two places
+//   ?fixture=places-one-kind  areas only: the legend has one marker
+//   ?fixture=places-near      every place within 3 miles
+//   ?fixture=places-far       one place 60 miles out
+//   ?fixture=places-crowded   places too close for one scale: the list alone
 // The card sits in the same containers the school page uses. `?lang=` works as on any
 // page. Every name and time is made up.
 
 import { TransportationCardBody } from '../components/Transportation.tsx'
 import type {
   TransportPickupRow,
+  TransportPlace,
+  TransportPoint,
   TransportRoute,
   TransportRouteGroup,
   TransportRoutesCard,
@@ -176,8 +185,53 @@ const PICKUP_ROWS: Record<string, TransportPickupRow[]> = {
   ],
 }
 
-const routesOf = (key: string): Partial<TransportRoutesCard> =>
-  PICKUP_ROWS[key]
+const CAMPUS = { lat: 35.2, lon: -80.8 }
+/** A point so many miles east and north of the invented campus. */
+const at = (east: number, north: number, is: TransportPoint['is'] = 'town'): TransportPoint => ({
+  lat: CAMPUS.lat + north / 69.09,
+  lon: CAMPUS.lon + east / (69.09 * Math.cos((CAMPUS.lat * Math.PI) / 180)),
+  is,
+  source: { label: 'An invented gazetteer', url: 'https://example.com/' },
+  lookedUp: '2026-12-01',
+})
+const PLACE_ROWS: Record<string, TransportPlace[]> = {
+  places: [
+    { name: 'Alder Creek', onRoutes: true, hasStop: true, at: at(-6, 2, 'neighborhood') },
+    { name: 'Birch', onRoutes: true, at: at(-9, 7), note: 'one marker, at the center of Birch' },
+    { name: 'Cedar and Upper Example Crossing', onRoutes: true, at: at(7, 9) },
+    { name: 'The Dogwoods', hasStop: true, unplaced: 'notFound' },
+    { name: 'Elm Park', onRoutes: true, hasStop: true, unplaced: 'ambiguous' },
+    { name: 'Fir', onRoutes: true, at: at(3, -5) },
+    { name: 'The Glen at Example Lake', hasStop: true, at: at(-7, -8, 'neighborhood') },
+    { name: 'Hazel', hasStop: true, at: at(-5, 4.4, 'neighborhood') },
+  ],
+  'places-one-kind': [
+    { name: 'Alder Creek', onRoutes: true, at: at(-6, 2) },
+    { name: 'Birch', onRoutes: true, at: at(4, 7) },
+    { name: 'Cedar', onRoutes: true, at: at(5, -6) },
+  ],
+  'places-near': [
+    { name: 'Alder Creek', onRoutes: true, at: at(-2, 0.6) },
+    { name: 'Birch', onRoutes: true, at: at(1.4, 2.6) },
+    { name: 'Cedar', hasStop: true, at: at(0.7, -1.9, 'neighborhood') },
+    { name: 'Dogwood Hills', onRoutes: true, hasStop: true, at: at(-1.2, 1.6, 'neighborhood') },
+  ],
+  'places-far': [
+    { name: 'Alder Creek', onRoutes: true, at: at(-9, 3) },
+    { name: 'Birch', onRoutes: true, at: at(12, 58.8) },
+    { name: 'Cedar', hasStop: true, at: at(8, -9, 'neighborhood') },
+    { name: 'Dogwood Hills', onRoutes: true, hasStop: true, at: at(-11, 14, 'neighborhood') },
+  ],
+  'places-crowded': [
+    { name: 'Alder Creek', onRoutes: true, at: at(-9, 3) },
+    { name: 'Birch', onRoutes: true, at: at(12, 58.8) },
+    { name: 'Cedar', onRoutes: true, at: at(-9.2, 3) },
+  ],
+}
+
+const routesOf = (key: string): Partial<TransportRoutesCard> => {
+  if (PLACE_ROWS[key]) return placesOf(PLACE_ROWS[key])
+  return PICKUP_ROWS[key]
     ? {
         pickups: {
           name: 'Pickup areas and times',
@@ -186,6 +240,23 @@ const routesOf = (key: string): Partial<TransportRoutesCard> =>
         },
       }
     : (FIXTURES[key] ?? FIXTURES.edge)
+}
+
+const placesOf = (rows: TransportPlace[]): Partial<TransportRoutesCard> => ({
+  places: {
+    name: 'Where the buses go',
+    campus: { name: 'Example Preparatory School', at: { ...at(0, 0), is: 'address' } },
+    rows,
+    alt: 'Map of invented places around an invented campus. The list with this map names every place.',
+    more: 'The school also mentions stops in other neighborhoods.',
+    gap: {
+      name: 'Stop places and times',
+      status: 'notStated',
+      text: 'Families see the stops after they log in.',
+      question: 'Where are the stops, and what time does the bus reach each one?',
+    },
+  },
+})
 
 const program = (routes: Partial<TransportRoutesCard>): TransportationProgram => ({
   colors: { brand: '#1d4ed8', gold: '#f59e0b' },
@@ -197,7 +268,7 @@ const program = (routes: Partial<TransportRoutesCard>): TransportationProgram =>
     lateBus: { status: 'notStated' },
     deadline: { status: 'notStated' },
   },
-  routes: { headline: '', ...routes, note: 'Every name and time here is an invented example.', sources: [] },
+  routes: { headline: '', ...routes, note: 'Every name and time here is an invented example.', sources: [{ label: 'An invented school page', url: 'https://example.com/school' }] },
   ask: { headline: '', questions: ['An ordinary question comes after the gaps.'], asOf: 'today' },
 })
 

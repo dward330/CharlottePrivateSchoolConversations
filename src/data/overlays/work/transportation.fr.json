@@ -2017,31 +2017,31 @@
       "text": "Where the buses go",
       "of": "509ac5c9",
       "at": [
-        "cannon:routes.areas[0].name"
+        "cannon:routes.places.name"
       ],
       "t": "Où vont les bus"
     },
     {
-      "text": "Areas on the bus routes",
-      "of": "3cafa16f",
+      "text": "one marker, at the center of Concord",
+      "of": "e1bd3027",
       "at": [
-        "cannon:routes.areas[0].rows[0].name"
+        "cannon:routes.places.rows[2].note"
       ],
-      "t": "Secteurs desservis par les bus"
+      "t": "un seul repère, au centre de Concord"
     },
     {
-      "text": "Neighborhoods with a stop",
-      "of": "da69c4b3",
+      "text": "Map of the places Cannon School’s bus routes reach. Most lie west and northwest of campus, toward Lake Norman. Salisbury is the farthest, to the northeast. Charlotte is to the southwest. The list with this map names every place.",
+      "of": "34f3ae02",
       "at": [
-        "cannon:routes.areas[0].rows[1].name"
+        "cannon:routes.places.alt"
       ],
-      "t": "Quartiers avec un arrêt"
+      "t": "Carte des lieux desservis par les lignes de bus de Cannon School. La plupart se trouvent à l’ouest et au nord-ouest du campus, vers le Lake Norman. Salisbury est le plus éloigné, au nord-est. Charlotte est au sud-ouest. La liste qui accompagne la carte nomme tous les lieux."
     },
     {
       "text": "The school also mentions stops in numerous other neighborhoods.",
       "of": "71b2f35d",
       "at": [
-        "cannon:routes.areas[0].rows[1].text"
+        "cannon:routes.places.more"
       ],
       "t": "L’école mentionne aussi des arrêts dans de nombreux autres quartiers."
     },
@@ -2049,7 +2049,7 @@
       "text": "Stop places and times",
       "of": "06acf4e0",
       "at": [
-        "cannon:routes.areas[0].rows[2].name"
+        "cannon:routes.places.gap.name"
       ],
       "t": "Lieux et horaires des arrêts"
     },
@@ -2057,7 +2057,7 @@
       "text": "Families see the hub stops after they log in to the My Cannon Portal.",
       "of": "bb9ffa57",
       "at": [
-        "cannon:routes.areas[0].rows[2].text"
+        "cannon:routes.places.gap.text"
       ],
       "t": "Les familles voient les arrêts hub après s’être connectées à My Cannon Portal."
     },
@@ -2065,7 +2065,7 @@
       "text": "Where are the hub stops, and what time does the bus reach each one?",
       "of": "37e6eec0",
       "at": [
-        "cannon:routes.areas[0].rows[2].question"
+        "cannon:routes.places.gap.question"
       ],
       "t": "Où se trouvent les arrêts hub, et à quelle heure le bus passe-t-il à chacun ?"
     },

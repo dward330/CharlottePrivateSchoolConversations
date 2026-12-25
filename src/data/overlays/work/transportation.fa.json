@@ -2017,31 +2017,31 @@
       "text": "Where the buses go",
       "of": "509ac5c9",
       "at": [
-        "cannon:routes.areas[0].name"
+        "cannon:routes.places.name"
       ],
       "t": "اتوبوس‌ها کجا می‌روند"
     },
     {
-      "text": "Areas on the bus routes",
-      "of": "3cafa16f",
+      "text": "one marker, at the center of Concord",
+      "of": "e1bd3027",
       "at": [
-        "cannon:routes.areas[0].rows[0].name"
+        "cannon:routes.places.rows[2].note"
       ],
-      "t": "منطقه‌های روی مسیر اتوبوس‌ها"
+      "t": "یک نشانه، در مرکز Concord"
     },
     {
-      "text": "Neighborhoods with a stop",
-      "of": "da69c4b3",
+      "text": "Map of the places Cannon School’s bus routes reach. Most lie west and northwest of campus, toward Lake Norman. Salisbury is the farthest, to the northeast. Charlotte is to the southwest. The list with this map names every place.",
+      "of": "34f3ae02",
       "at": [
-        "cannon:routes.areas[0].rows[1].name"
+        "cannon:routes.places.alt"
       ],
-      "t": "محله‌های دارای ایستگاه"
+      "t": "نقشهٔ مکان‌هایی که مسیرهای اتوبوس Cannon School به آن‌ها می‌رسد. بیشتر آن‌ها در غرب و شمال غربی پردیس، به سوی Lake Norman، هستند. Salisbury دورترین است، در شمال شرقی. Charlotte در جنوب غربی است. فهرست همراه نقشه نام همهٔ مکان‌ها را دارد."
     },
     {
       "text": "The school also mentions stops in numerous other neighborhoods.",
       "of": "71b2f35d",
       "at": [
-        "cannon:routes.areas[0].rows[1].text"
+        "cannon:routes.places.more"
       ],
       "t": "مدرسه از ایستگاه‌هایی در محله‌های بسیار دیگر هم نام می‌برد."
     },
@@ -2049,7 +2049,7 @@
       "text": "Stop places and times",
       "of": "06acf4e0",
       "at": [
-        "cannon:routes.areas[0].rows[2].name"
+        "cannon:routes.places.gap.name"
       ],
       "t": "محل و ساعت ایستگاه‌ها"
     },
@@ -2057,7 +2057,7 @@
       "text": "Families see the hub stops after they log in to the My Cannon Portal.",
       "of": "bb9ffa57",
       "at": [
-        "cannon:routes.areas[0].rows[2].text"
+        "cannon:routes.places.gap.text"
       ],
       "t": "خانواده‌ها پس از ورود به My Cannon Portal ایستگاه‌های hub را می‌بینند."
     },
@@ -2065,7 +2065,7 @@
       "text": "Where are the hub stops, and what time does the bus reach each one?",
       "of": "37e6eec0",
       "at": [
-        "cannon:routes.areas[0].rows[2].question"
+        "cannon:routes.places.gap.question"
       ],
       "t": "ایستگاه‌های hub کجا هستند و اتوبوس چه ساعتی به هر کدام می‌رسد؟"
     },

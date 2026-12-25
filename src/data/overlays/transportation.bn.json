@@ -1772,49 +1772,49 @@
       "t": "বাস কোথায় যায়",
       "of": "509ac5c9",
       "at": [
-        "cannon:routes.areas[0].name"
+        "cannon:routes.places.name"
       ]
     },
     {
-      "t": "বাস রুটের এলাকাগুলো",
-      "of": "3cafa16f",
+      "t": "একটিই চিহ্ন, Concord-এর কেন্দ্রে",
+      "of": "e1bd3027",
       "at": [
-        "cannon:routes.areas[0].rows[0].name"
+        "cannon:routes.places.rows[2].note"
       ]
     },
     {
-      "t": "যেসব পাড়ায় স্টপ আছে",
-      "of": "da69c4b3",
+      "t": "Cannon School-এর বাস রুট যেসব জায়গায় পৌঁছায় তার মানচিত্র। বেশির ভাগ জায়গা ক্যাম্পাসের পশ্চিমে ও উত্তর-পশ্চিমে, Lake Norman-এর দিকে। সবচেয়ে দূরে Salisbury, উত্তর-পূর্বে। Charlotte দক্ষিণ-পশ্চিমে। মানচিত্রের সঙ্গের তালিকায় সব জায়গার নাম আছে।",
+      "of": "34f3ae02",
       "at": [
-        "cannon:routes.areas[0].rows[1].name"
+        "cannon:routes.places.alt"
       ]
     },
     {
       "t": "স্কুল আরও অনেক পাড়ায় স্টপ থাকার কথাও জানায়।",
       "of": "71b2f35d",
       "at": [
-        "cannon:routes.areas[0].rows[1].text"
+        "cannon:routes.places.more"
       ]
     },
     {
       "t": "স্টপের জায়গা ও সময়",
       "of": "06acf4e0",
       "at": [
-        "cannon:routes.areas[0].rows[2].name"
+        "cannon:routes.places.gap.name"
       ]
     },
     {
       "t": "পরিবারগুলো My Cannon Portal-এ লগ ইন করার পর hub স্টপগুলো দেখতে পায়।",
       "of": "bb9ffa57",
       "at": [
-        "cannon:routes.areas[0].rows[2].text"
+        "cannon:routes.places.gap.text"
       ]
     },
     {
       "t": "hub স্টপগুলো কোথায়, আর প্রতিটিতে বাস কখন পৌঁছায়?",
       "of": "37e6eec0",
       "at": [
-        "cannon:routes.areas[0].rows[2].question"
+        "cannon:routes.places.gap.question"
       ]
     },
     {

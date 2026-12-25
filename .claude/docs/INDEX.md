@@ -210,10 +210,10 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 
 ### Transportation & Carpool (`transportation/`)
 
-- [Cannon School](transportation/cannon.md) — 1 docs
+- [Cannon School](transportation/cannon.md) — 2 docs
 - [Charlotte Country Day School](transportation/charlotte-country-day.md) — 1 docs
 - [Providence Day School](transportation/providence-day.md) — 1 docs
 
 
 ## Data layer
-- `src/data/schools.json` — 630 documents across 16 topics and 13 schools.
+- `src/data/schools.json` — 631 documents across 16 topics and 13 schools.

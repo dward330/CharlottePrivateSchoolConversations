@@ -15,7 +15,7 @@
  *   2. COMPARE — every fare amount, late-bus time and deadline date in `compare`
  *      appears char-for-char on a card, each fare's school year too, and
  *      `busService.routes` equals the number of route rows. A school that
- *      publishes places but no order and no times (`areas`, plan `transportcannon`) has no rows
+ *      publishes place names alone (`places`, plan `servicemap`) has no rows
  *      to count, so its routes card must print the count: "14 bus routes";
  *   3. TIMES — a route's stop times parse (`7:20 am`) and rise in order, and
  *      every time agrees with its group's direction (`am` / `pm`). A stop with
@@ -25,8 +25,7 @@
  *      stop, has a question; a route with no gap has none; and no question
  *      appears twice in askQuestions(). A school with a gap has an `ask` card;
  *   6. NO ALL-GAP CARD — a grid card holds at least one published fact, and no
- *      card is empty: a routes card has a route row, a pickup point or a row naming a place, no
- *      place row is empty, and no place is listed twice in one row;
+ *      card is empty: a routes card has a route row, a pickup point or a place;
  *   7. FOLDERS — the data files and the source-material/transportation/<slug>/
  *      folders name the same schools (folders starting with `_` hold raw files
  *      or Compare-only records, and render nothing), and each data file is
@@ -40,14 +39,24 @@
  *   9. COLUMNS — a group's `columns` holds the stops it serves, once each, in an
  *      order every route follows; `null` only when no such order exists;
  *  10. DAY CHART — a card with `pickups` (pickup points with times and no order, plan
- *      `daychart`) has no `groups` and no `areas`. Every time parses and sits in its
+ *      `daychart`) has no `groups` and no `places`. Every time parses and sits in its
  *      half of the day. Rows run earliest pickup first, ties in alphabetical order,
  *      and no area and stop pair repeats. Two drop-offs on a row run in order, with
  *      room for both labels. No row is silent about a half of the day the school
  *      publishes: it has a time, or an `afternoon` status with a note. An `askSchool`
  *      area is named in an Ask the School question about the afternoon, and its note
  *      prints neither time. Both zones give a minute the same width, and each has room
- *      for its name.
+ *      for its name;
+ *  11. SERVICE-AREA MAP — a card with `places` (plan `servicemap`) has no `groups`. Each
+ *      place appears once, in alphabetical order ignoring "The", and is on at least one of
+ *      the school's lists. Every point has a source URL and a date, and its latitude and
+ *      longitude are in the school's research record beside that name; a place with no
+ *      point says why. The map can be drawn at every width a card can give it: at least
+ *      three places, every marker back at its own latitude and longitude to half a pixel
+ *      when worked back from its drawn position, no name over another name, a marker, the
+ *      campus or the north arrow, none outside the frame, and two ring labels showing. The
+ *      text alternative names the farthest place and its direction, and the direction that
+ *      holds the most places.
  *
  * Run: npm run check:transportation  (chained into `npm run build`).
  * TRANSPORT_DIR=<dir> points it at a copy of the data files and
@@ -59,6 +68,7 @@ import { pathToFileURL } from 'node:url'
 import { askQuestions } from '../src/data/transportationAsk.ts'
 import { MIN_LABEL_GAP, areaCount, dayScale, minutesOf } from '../src/data/transportationPickups.ts'
 import { MAX_COLUMNS, gridMinWidth, orderFor } from '../src/data/transportationRoutes.ts'
+import { MAX_MAP, MIN_MAP, MIN_PLACES, distanceAndBearing, mapLayout, placeOrder, placedRows } from '../src/data/transportationMap.ts'
 
 const DIR = process.env.TRANSPORT_DIR || 'src/data/transportation'
 const SOURCE_DIR = process.env.TRANSPORT_SOURCE_DIR || 'source-material/transportation'
@@ -68,6 +78,26 @@ const MIN_ZONE = 20
 const SCHOOL_YEAR = /\b20\d\d–\d\d\b/
 
 const errors = []
+
+const COMPASS = ['north', 'northeast', 'east', 'southeast', 'south', 'southwest', 'west', 'northwest']
+const compass = (bearing) => COMPASS[Math.round(bearing / 45) % 8]
+
+/** The point `miles` from `from` on `bearing`: the reverse of distanceAndBearing(), written
+ *  apart from it so one wrong formula cannot prove itself. */
+function destination(from, miles, bearing) {
+  const [d, b, lat, lon] = [miles / 3958.7613, ...[bearing, from.lat, from.lon].map((x) => (x * Math.PI) / 180)]
+  const toLat = Math.asin(Math.sin(lat) * Math.cos(d) + Math.cos(lat) * Math.sin(d) * Math.cos(b))
+  const toLon = lon + Math.atan2(Math.sin(b) * Math.sin(d) * Math.cos(lat), Math.cos(d) - Math.sin(lat) * Math.sin(toLat))
+  return { lat: (toLat * 180) / Math.PI, lon: (toLon * 180) / Math.PI }
+}
+
+/** Every `| name | lat | lon |` row in a school's research record, as `name|lat|lon`. */
+function recordedPoints(slug) {
+  const dir = path.join(SOURCE_DIR, slug)
+  if (!fs.existsSync(dir)) return new Set()
+  const text = fs.readdirSync(dir).filter((f) => f.endsWith('.md')).map((f) => fs.readFileSync(path.join(dir, f), 'utf8')).join('\n')
+  return new Set([...text.matchAll(/^\| *([^|]+?) *\| *(-?\d+\.\d+) *\| *(-?\d+\.\d+) *\|/gm)].map((m) => `${m[1]}|${Number(m[2])}|${Number(m[3])}`))
+}
 
 /** '7:20 am' → minutes after midnight, or null when it is not a clock time. */
 function minutes(time) {
@@ -145,7 +175,7 @@ for (const slug of slugs) {
   }
   const bad = (msg) => errors.push(`${slug}: ${msg}`)
   const rows = (p.routes?.groups ?? []).flatMap((g) => g.rows)
-  const areaRows = (p.routes?.areas ?? []).flatMap((g) => g.rows)
+  const map = p.routes?.places
   const cards = CARD_KEYS.filter((k) => p[k])
   // Ask the School restates figures inside questions, so it backs nothing.
   const text = cards.filter((k) => k !== 'ask').flatMap((k) => printed(p[k]))
@@ -272,7 +302,7 @@ for (const slug of slugs) {
   const chart = p.routes?.pickups
   const points = chart?.rows ?? []
   if (chart) {
-    if (groups.length || p.routes.areas) bad('the routes card has `pickups` together with `groups` or `areas`: the school\'s pages pick one shape')
+    if (groups.length || map) bad('the routes card has `pickups` together with `groups` or `places`: the school\'s pages pick one shape')
     const hasAm = points.some((r) => r.pickup)
     const hasPm = points.some((r) => r.dropoffs?.length)
     const seen = new Set()
@@ -326,8 +356,69 @@ for (const slug of slugs) {
       bad('Day chart: schoolTimes must be notStated, with a question for Ask the School')
     if (!p.ask) bad('has a Day chart but no Ask the School card to carry its question about times at school')
     layouts.push(`${slug}: Day chart, ${areaCount(points)} areas`)
-  } else if (!groups.length && areaRows.length) {
-    layouts.push(`${slug}: place names, no order and no times`)
+  }
+
+  /* 11. service-area map */
+  if (map) {
+    if (groups.length) bad('the routes card has `places` together with `groups`: the school\'s pages pick one shape')
+    placeCount += map.rows.length
+    const recorded = recordedPoints(slug)
+    const names = map.rows.map((r) => r.name)
+    for (const n of new Set(names.filter((x, i) => names.indexOf(x) !== i))) bad(`service-area map: "${n}" is listed twice`)
+    map.rows.forEach((r, i) => {
+      if (i && placeOrder(map.rows[i - 1], r) > 0) bad(`service-area map: "${r.name}" is out of alphabetical order (a leading "The" does not count)`)
+      if (!r.onRoutes && !r.hasStop) bad(`service-area map: "${r.name}" is on neither of the school's lists`)
+      if (!r.at && !r.unplaced) bad(`service-area map: "${r.name}" has no position and does not say why (\`unplaced\`)`)
+    })
+    for (const { name, at } of [map.campus, ...placedRows(map)]) {
+      if (!/^https:\/\//.test(at.source?.url ?? '')) bad(`service-area map: the position of "${name}" has no source URL`)
+      if (!/^20\d\d-\d\d-\d\d$/.test(at.lookedUp ?? '')) bad(`service-area map: the position of "${name}" has no date looked up`)
+      if (!recorded.has(`${name}|${at.lat}|${at.lon}`)) bad(`service-area map: ${at.lat}, ${at.lon} is not in the research record beside "${name}"`)
+    }
+    if (!map.gap?.question?.trim() || map.gap.status !== 'notStated') bad('service-area map: the gap must be notStated, with a question for Ask the School')
+    if (!p.ask) bad('has a service-area map but no Ask the School card to carry its question')
+    const points = placedRows(map).map((r) => ({ ...r, ...distanceAndBearing(map.campus.at, r.at) }))
+    if (points.length < MIN_PLACES) {
+      bad(`service-area map: only ${points.length} place(s) on the map, and it needs ${MIN_PLACES}: a design change`)
+    } else {
+      const far = points.reduce((a, b) => (b.miles > a.miles ? b : a))
+      const says = (word) => new RegExp(`(?<![\\p{L}])${word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}])`, 'u').test(map.alt ?? '')
+      if (!says(far.name)) bad(`service-area map: \`alt\` does not name the farthest place, ${far.name}`)
+      if (!says(compass(far.bearing))) bad(`service-area map: \`alt\` does not say ${far.name} is ${compass(far.bearing)}`)
+      const tally = COMPASS.map((c) => points.filter((x) => compass(x.bearing) === c).length)
+      if (!COMPASS.some((c, i) => tally[i] === Math.max(...tally) && says(c)))
+        bad(`service-area map: \`alt\` does not name the direction with the most places, ${COMPASS[tally.indexOf(Math.max(...tally))]}`)
+      const wrong = new Map()
+      const at = (what, width) => wrong.set(what, [...(wrong.get(what) ?? []), width])
+      for (let width = MIN_MAP; width <= MAX_MAP; width++) {
+        const m = mapLayout(map, width)
+        if (!m) {
+          at('no scale shows every name clearly, so the card would draw the list alone: a design change', width)
+          continue
+        }
+        for (const mark of m.marks) {
+          const [dx, dy] = [mark.x - m.campus.x, mark.y - m.campus.y]
+          const back = destination(map.campus.at, Math.hypot(dx, dy) / m.scale, (Math.atan2(dx, -dy) * 180) / Math.PI)
+          const off = distanceAndBearing(back, points.find((x) => x.name === mark.name).at).miles * m.scale
+          if (off > 0.5) at(`the marker for "${mark.name}" is not at its own latitude and longitude`, width)
+        }
+        const reach = { route: 5.5, stop: 6, both: 9 }
+        const solid = [
+          ['the campus', { x0: m.campus.x - 7, y0: m.campus.y - 7, x1: m.campus.x + 7, y1: m.campus.y + 7 }],
+          ['the north arrow', { x0: m.north.x, y0: m.north.y, x1: m.north.x + 24, y1: m.north.y + 40 }],
+          ...m.marks.map((k) => [`the marker for "${k.name}"`, { x0: k.x - reach[k.kind], y0: k.y - reach[k.kind], x1: k.x + reach[k.kind], y1: k.y + reach[k.kind] }]),
+        ]
+        const texts = [[map.campus.name, m.campus.label.box], ...m.marks.map((k) => [k.name, k.label.box])]
+        const all = [...solid, ...texts.map(([n, b]) => [`the name "${n}"`, b])]
+        all.forEach(([n, b], i) => {
+          if (b.x0 < 0 || b.y0 < 0 || b.x1 > m.width || b.y1 > m.height) at(`${n} leaves the frame`, width)
+          for (const [o, c] of all.slice(0, i)) if (b.x0 < c.x1 && c.x0 < b.x1 && b.y0 < c.y1 && c.y0 < b.y1) at(`${n} overlaps ${o}`, width)
+        })
+        if (m.rings.filter((r) => r.label).length < 2) at('fewer than two ring labels show', width)
+      }
+      for (const [what, widths] of wrong) bad(`service-area map: ${what} (at ${widths.length} of ${MAX_MAP - MIN_MAP + 1} widths, first ${widths[0]}px)`)
+    }
+    layouts.push(`${slug}: service-area map, ${points.length} of ${map.rows.length} places on it`)
   }
 
   /* 4. fares */
@@ -335,7 +426,7 @@ for (const slug of slugs) {
     if (c.value?.includes('$') && !SCHOOL_YEAR.test(c.text)) bad(`cost cell "${c.title}" (${c.value}) names no school year`)
 
   /* 5. questions */
-  const gaps = [...areaRows, ...[p.cost, p.carpool].flatMap((c) => c?.cells ?? [])].filter((c) => c.status === 'notStated')
+  const gaps = [p.cost, p.carpool].flatMap((c) => c?.cells ?? []).filter((c) => c.status === 'notStated')
   for (const c of gaps) if (!c.question?.trim()) bad(`NOT STATED "${c.title ?? c.name}" has no question for Ask the School`)
   const untimed = rows.filter((r) => r.stops.some((s) => s.status === 'notStated'))
   for (const r of untimed) if (!r.question?.trim()) bad(`${r.name} has a stop with no time but no question for Ask the School`)
@@ -349,13 +440,8 @@ for (const slug of slugs) {
   for (const k of ['cost', 'carpool'])
     if (p[k] && !p[k].cells.some((c) => c.status !== 'notStated')) bad(`the ${k} card holds no published fact: omit the card`)
   for (const k of ['late', 'signup']) if (p[k] && !p[k].entries.length) bad(`the ${k} card has no entries: omit the card`)
-  if (p.routes && !rows.length && !points.length && !areaRows.some((r) => r.places?.length))
+  if (p.routes && !rows.length && !points.length && !map?.rows.length)
     bad('the routes card has no route row, no pickup point and names no place: omit the card')
-  for (const r of areaRows) {
-    if (r.status !== 'notStated' && !r.places?.length) bad(`routes row "${r.name}" lists no place`)
-    for (const x of new Set((r.places ?? []).filter((x, i, a) => a.indexOf(x) !== i))) bad(`routes row "${r.name}" lists "${x}" twice`)
-    placeCount += r.places?.length ?? 0
-  }
   if (p.ask && !qs.length) bad('the ask card has no questions: omit the card')
 }
 
@@ -366,6 +452,6 @@ if (errors.length) {
   process.exit(1)
 }
 console.log(
-  `✓ check:transportation: ${slugs.length} school(s), ${routeCount} routes, ${stopCount} timed stops, ${pickupTimeCount} pickup and drop-off times, ${placeCount} places in no order, ${questionCount} questions; tiles, Compare values and gaps all agree with the cards`,
+  `✓ check:transportation: ${slugs.length} school(s), ${routeCount} routes, ${stopCount} timed stops, ${pickupTimeCount} pickup and drop-off times, ${placeCount} places on or beside a map, ${questionCount} questions; tiles, Compare values and gaps all agree with the cards`,
 )
 for (const l of layouts) console.log(`  ${l}`)

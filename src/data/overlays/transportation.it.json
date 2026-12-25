@@ -1772,49 +1772,49 @@
       "t": "Dove vanno gli autobus",
       "of": "509ac5c9",
       "at": [
-        "cannon:routes.areas[0].name"
+        "cannon:routes.places.name"
       ]
     },
     {
-      "t": "Zone servite dalle linee",
-      "of": "3cafa16f",
+      "t": "un solo segnaposto, al centro di Concord",
+      "of": "e1bd3027",
       "at": [
-        "cannon:routes.areas[0].rows[0].name"
+        "cannon:routes.places.rows[2].note"
       ]
     },
     {
-      "t": "Quartieri con una fermata",
-      "of": "da69c4b3",
+      "t": "Mappa dei luoghi raggiunti dalle linee di autobus di Cannon School. La maggior parte si trova a ovest e a nord-ovest del campus, verso Lake Norman. Salisbury è il più lontano, a nord-est. Charlotte è a sud-ovest. L’elenco accanto alla mappa nomina tutti i luoghi.",
+      "of": "34f3ae02",
       "at": [
-        "cannon:routes.areas[0].rows[1].name"
+        "cannon:routes.places.alt"
       ]
     },
     {
       "t": "La scuola parla anche di fermate in numerosi altri quartieri.",
       "of": "71b2f35d",
       "at": [
-        "cannon:routes.areas[0].rows[1].text"
+        "cannon:routes.places.more"
       ]
     },
     {
       "t": "Luoghi e orari delle fermate",
       "of": "06acf4e0",
       "at": [
-        "cannon:routes.areas[0].rows[2].name"
+        "cannon:routes.places.gap.name"
       ]
     },
     {
       "t": "Le famiglie vedono le fermate hub dopo l’accesso a My Cannon Portal.",
       "of": "bb9ffa57",
       "at": [
-        "cannon:routes.areas[0].rows[2].text"
+        "cannon:routes.places.gap.text"
       ]
     },
     {
       "t": "Dove sono le fermate hub, e a che ora l’autobus arriva a ciascuna?",
       "of": "37e6eec0",
       "at": [
-        "cannon:routes.areas[0].rows[2].question"
+        "cannon:routes.places.gap.question"
       ]
     },
     {

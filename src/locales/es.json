@@ -1178,6 +1178,9 @@
       "campus": "campus",
       "notStated": "no aparece en el sitio de la escuela, lo que no significa que no sea cierto",
       "stopTime": "una hora de parada",
+      "onRoutes": "en las rutas de autobús",
+      "withStop": "vecindario con parada",
+      "both": "ambos",
       "atSchool": "en la escuela: horas de llegada y de salida"
     },
     "yourStop": "Tu parada",
@@ -1210,6 +1213,26 @@
         "askSchool": "Recogida a las {{pickup}}. El regreso de la tarde no está claro, pregunte a la escuela.",
         "pickup": "Recogida a las {{pickup}}.",
         "dropoff": "Regreso a las {{dropoff}}."
+      }
+    },
+    "places": {
+      "tally_one": "{{count}} lugar nombrado",
+      "tally_many": "{{count}} de lugares nombrados",
+      "tally_other": "{{count}} lugares nombrados",
+      "stop": "parada de vecindario",
+      "alsoStop": "y una parada de vecindario",
+      "notPlaced": "no está ubicado en el mapa"
+    },
+    "map": {
+      "caption": "Cada marcador está en el centro de una localidad o en medio de un vecindario, no en una parada de autobús. Los círculos muestran la distancia en línea recta desde el campus.",
+      "miles": "{{count}} mi",
+      "north": "N",
+      "sources": "De dónde salen las posiciones del mapa (son nuestras, no de la escuela)",
+      "sourceLine": "{{place}}: {{point}} · {{source}} · consultado el {{date}}",
+      "point": {
+        "address": "dirección",
+        "town": "centro de la localidad",
+        "neighborhood": "punto medio del vecindario"
       }
     },
     "asOf": "Investigación actualizada al {{date}}."

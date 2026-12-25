@@ -7996,6 +7996,8 @@ a.cs-college-name:focus-visible {
   text-decoration: none;
 }
 
+/* The heading over a second list of citations (SourceRow's `group`). */
+.srcrow-heading { margin: 8px 0 0; font-weight: 600; }
 /* Each citation takes a full line. */
 .srcrow-item { display: block; width: 100%; }
 
@@ -8412,13 +8414,40 @@ a.cs-college-name:focus-visible {
 }
 /* Bangla, Telugu, Farsi, Hindi and Arabic stack marks above and below the letters. */
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) :is(.pv-win-label, .pv-band-label){letter-spacing:0;line-height:1.6;padding-top:0}
-/* Places with no published order and no times (plan `transportcannon`): each is an outlined pill
-   (a school that names where its buses go but not which stop follows which). */
-.tr-stops { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
-.tr-stop { display: inline-block; white-space: nowrap; padding: 2px 11px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--text) 30%, var(--bg)); color: var(--text); line-height: 1.5; }
-.tr-stops-list { list-style: none; margin: 0; padding: 0; }
-.tr-stops-more { margin-top: 6px; }
-@media (max-width: 480px) { .tr-stop { white-space: normal; border-radius: 14px; } }
+/* The service-area map (plan `servicemap`), from the design project page "Service Area Map
+   Draft": the places a school says its buses reach, around campus, with one list of them
+   beside it. The component leaves the map out of the page on a card 760px wide or less
+   (components/ServiceAreaCard.tsx), so there is no media query here. The svg is drawn at its
+   real size, never scaled, and reads left to right in every language: it is geography. */
+.sa-wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;align-items:start;margin-top:14px}
+.sa-figure{--sa-ground:color-mix(in srgb, var(--text) 2.5%, var(--bg));margin:0;min-width:0;border:1px solid var(--border);background:var(--sa-ground)}
+.sa-figure figcaption{padding:8px 12px 10px;border-top:1px solid var(--border);font-size:12px;line-height:1.45}
+.sa-map{display:block;direction:ltr}
+.sa-axis{stroke:var(--border);stroke-width:1}
+.sa-ring{fill:none;stroke:color-mix(in srgb, var(--text) 22%, var(--bg));stroke-width:1;stroke-dasharray:3 5}
+.sa-ring-label{font-family:var(--heading);font-weight:600;font-size:12px;letter-spacing:.06em;fill:var(--muted);text-transform:uppercase}
+.sa-north path{fill:var(--muted)}
+.sa-north text{font-family:var(--heading);font-weight:600;font-size:13px;fill:var(--muted)}
+.sa-area{fill:var(--ink)}
+.sa-stop{fill:var(--bg);stroke:var(--ink);stroke-width:2}
+.sa-school{fill:var(--text)}
+/* A place name is Latin in every language, and the map measures it in Barlow. */
+.sa-label{font-family:"Barlow",var(--sans);font-size:13px;fill:var(--text);paint-order:stroke;stroke:var(--sa-ground);stroke-width:4px;stroke-linejoin:round}
+.sa-school-label{font-family:"Barlow Condensed",var(--heading);font-weight:600;font-size:15px}
+.sa-key{width:22px;height:22px;flex:none}
+.sa-school-key{display:inline-block;flex:none;width:11px;height:11px;background:var(--text);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sa-side{min-width:0}
+.sa-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--border)}
+.sa-list li{display:flex;align-items:center;gap:6px;padding:5px 0;border-bottom:1px solid var(--border);font-size:14px;line-height:1.3;break-inside:avoid}
+.sa-name{font-family:"Barlow",var(--sans)}
+.sa-notes{flex:0 100 auto;margin-inline-start:auto;min-width:0;font-size:12px;text-align:end}
+.sa-notes>span{display:block}
+.sa-more{margin:10px 0 0;font-size:12.5px;line-height:1.45}
+.sa-ns{margin-top:14px;border:1px solid var(--border);padding:10px 12px}
+.sa-ns-head{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.sa-ns-name{font-family:var(--heading);font-weight:600;font-size:16px;line-height:1.3}
+.sa-ns p{margin:6px 0 0;font-size:12.5px;line-height:1.45}
+:root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .sa-ring-label{letter-spacing:0}
 /* A long Accreditation & Leadership or History card scrolls in Learning
    Support's box (.ls-staff-scroll, which also handles focus, scroll shadows and
    printing in full), in a window 30% shorter than that box's min(32rem, 70vh)

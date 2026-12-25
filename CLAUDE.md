@@ -451,7 +451,7 @@ the design project page *Transportation & Carpool Section*, approved on 2026-12-
 `src/data/transportation.ts` (registry `TRANSPORTATION_CARDS`, the types, the overlay loader)
 and one file per school in `src/data/transportation/<slug>.ts`; the cards render from
 `src/components/Transportation.tsx` on the Learning Support `ls-*` classes, `sg-fig` and
-`sg-year`, plus the area's own `rv-*` routes graphic, `pv-*` Day chart and `tr-*` place pills, with the small pieces it shares with School at a Glance in
+`sg-year`, plus the area's own `rv-*` routes graphic, `pv-*` Day chart and `sa-*` service-area map, with the small pieces it shares with School at a Glance in
 `src/components/GlancePrimitives.tsx`.
 
 It sits **directly after After School**, off Compare (`COMPARE_DEFERRED_TOPICS`) and out of
@@ -460,11 +460,11 @@ to school). `/transportation-and-carpool <school>` adds each later school: it re
 page every run, researches the school's own site in Claude in Chrome, scores a go / no-go and
 hands off to `/plan`. `npm run check:transportation` (in the build) holds the stat tiles and
 the Compare values to the cards, checks that every route's times rise in order and every route follows its grid's column order,
-reads every time on a Day chart, and fails on a gap with no question.
+reads every time on a Day chart, holds every map position to the research record, and fails on a gap with no question.
 
 **What the school publishes picks the shape of Bus Routes & Stops:** stops in order draw as a
 stop grid or route lines (`groups`), pickup points with times but no order as the Day chart
-(`pickups`), and place names with neither as name pills (`areas`).
+(`pickups`), and place names with neither as the service-area map (`places`).
 
 **Routes** (user, 2026-12-25, plan `routelines`) are a **stop grid** (a column per stop, a row per
 route) when the card is wide enough, and **route lines** when it is not, with one "Your stop" picker. The card measures its own width
@@ -479,11 +479,20 @@ pickup first. It is Option B of the design page *Pickup Areas Visual Options*. I
 at school or a ride length: that band is NOT STATED, and its question is in `schoolTimes`. The scale
 is derived from the times (`src/data/transportationPickups.ts`), and the check reads every time.
 
-**A school that names its bus areas but publishes no stop order and no times uses `areas`** on the
-routes card (user-approved 2026-12-24, Cannon first): place names as pills, no line and no AM or PM chip,
-and a NOT STATED row for the times. With no route rows to count, the card itself prints the route
-count, and the check holds the tile to it. A school that gives the order but not the times uses
-`groups` instead, and gets the grid or route lines with NOT STATED chips.
+**The service-area map** (user, 2026-12-25, plan `servicemap`, Cannon first) is for a school that names its
+bus areas but publishes no stop order and no times: every place once in one alphabetical list, with a map
+beside it of where each lies from campus, and a NOT STATED box for stop places and times. **On a card 760px
+wide or less the map is not rendered at all** and the list stands alone. It replaced the name pills
+(`areas`), which are gone. The school gives no locations, so **each position is ours: looked up in a public
+gazetteer or map dataset, never estimated**, recorded in a *Place Locations* file beside the research
+record, and listed apart from the school's own sources. A name that is not found or could mean two places
+stays in the list and off the map. The map shows no stop, route or ride time, and its scale, rings and
+labels are derived (`src/data/transportationMap.ts`). Its design is the look of *Service Area Map Draft*,
+never that page's hand-placed markers.
+
+With no route rows to count, the routes card itself prints the route count, and the check holds the tile
+to it. A school that gives the order but not the times uses `groups`, and gets the grid or route lines
+with NOT STATED chips.
 
 Five rules travel with the area. **The design's figures are examples, never data.** **A gap
 is a NOT STATED cell and also a question in Ask the School** (the question is written on the
@@ -491,8 +500,8 @@ cell, and `askQuestions()` puts it first), and so is a contradiction between the
 pages, which we never resolve: when two pages give two figures and neither is clearly the
 specific one, the card prints none. **There is no standing approval**: a
 card, layout or stat pattern the design lacks is a proposal page in the design project, and
-it waits for the user. **Official live pages only**: press is a lead, the skill never signs
-in, and no student or bus driver is named. **Four Compare values are captured per school**
+it waits for the user. **Official live pages only** (a map position is the one
+exception): press is a lead, the skill never signs in, and no student or bus driver is named. **Four Compare values are captured per school**
 (bus service, round-trip fare for a first child, activity or late bus, registration
 deadline) and held unrendered until the Compare rows get their own plan. Data beyond the
 design stays in the research record, never unrendered in `src/data`. **Raw handbooks and route

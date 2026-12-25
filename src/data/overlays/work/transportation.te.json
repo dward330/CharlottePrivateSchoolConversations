@@ -2017,31 +2017,31 @@
       "text": "Where the buses go",
       "of": "509ac5c9",
       "at": [
-        "cannon:routes.areas[0].name"
+        "cannon:routes.places.name"
       ],
       "t": "బస్సులు ఎక్కడికి వెళ్తాయి"
     },
     {
-      "text": "Areas on the bus routes",
-      "of": "3cafa16f",
+      "text": "one marker, at the center of Concord",
+      "of": "e1bd3027",
       "at": [
-        "cannon:routes.areas[0].rows[0].name"
+        "cannon:routes.places.rows[2].note"
       ],
-      "t": "బస్సు రూట్లలోని ప్రాంతాలు"
+      "t": "ఒకే గుర్తు, Concord కేంద్రంలో"
     },
     {
-      "text": "Neighborhoods with a stop",
-      "of": "da69c4b3",
+      "text": "Map of the places Cannon School’s bus routes reach. Most lie west and northwest of campus, toward Lake Norman. Salisbury is the farthest, to the northeast. Charlotte is to the southwest. The list with this map names every place.",
+      "of": "34f3ae02",
       "at": [
-        "cannon:routes.areas[0].rows[1].name"
+        "cannon:routes.places.alt"
       ],
-      "t": "స్టాప్ ఉన్న నివాస ప్రాంతాలు"
+      "t": "Cannon School బస్సు రూట్లు చేరే ప్రాంతాల మ్యాప్. ఎక్కువ ప్రాంతాలు క్యాంపస్‌కు పశ్చిమాన, వాయవ్యాన, Lake Norman వైపు ఉన్నాయి. అన్నిటికంటే దూరంగా ఉన్నది Salisbury, ఈశాన్యాన. Charlotte నైరుతిలో ఉంది. మ్యాప్‌తో ఉన్న జాబితాలో ప్రతి ప్రాంతం పేరు ఉంది."
     },
     {
       "text": "The school also mentions stops in numerous other neighborhoods.",
       "of": "71b2f35d",
       "at": [
-        "cannon:routes.areas[0].rows[1].text"
+        "cannon:routes.places.more"
       ],
       "t": "ఇంకా ఎన్నో నివాస ప్రాంతాల్లో స్టాప్‌లు ఉన్నాయని కూడా పాఠశాల చెబుతుంది."
     },
@@ -2049,7 +2049,7 @@
       "text": "Stop places and times",
       "of": "06acf4e0",
       "at": [
-        "cannon:routes.areas[0].rows[2].name"
+        "cannon:routes.places.gap.name"
       ],
       "t": "స్టాప్ స్థలాలు, సమయాలు"
     },
@@ -2057,7 +2057,7 @@
       "text": "Families see the hub stops after they log in to the My Cannon Portal.",
       "of": "bb9ffa57",
       "at": [
-        "cannon:routes.areas[0].rows[2].text"
+        "cannon:routes.places.gap.text"
       ],
       "t": "కుటుంబాలు My Cannon Portalలో లాగిన్ అయిన తర్వాత hub స్టాప్‌లను చూస్తాయి."
     },
@@ -2065,7 +2065,7 @@
       "text": "Where are the hub stops, and what time does the bus reach each one?",
       "of": "37e6eec0",
       "at": [
-        "cannon:routes.areas[0].rows[2].question"
+        "cannon:routes.places.gap.question"
       ],
       "t": "hub స్టాప్‌లు ఎక్కడ ఉన్నాయి, బస్సు ఒక్కో స్టాప్‌కు ఎన్ని గంటలకు చేరుతుంది?"
     },
