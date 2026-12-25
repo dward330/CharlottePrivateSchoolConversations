@@ -1,7 +1,7 @@
 ---
 name: daychart
 title: Providence Day's Bus Routes & Stops card becomes the Day chart, and /transportation-and-carpool learns it as a standard layout
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-25
 branch: feat/daychart
@@ -514,3 +514,23 @@ Differences from the steps above, all additions:
 - **The nine overlays lost the 18 entries of the removed place rows,** and 13 shared entries had their
   field paths recomputed from the live data (`check:live` fails on a dead entry). No translation text
   changed. 11 new strings wait for Phase 2.
+
+### Adversarial review 2026-12-25
+
+**Pass 1** (at `46526754`): 6 found, 6 confirmed, 0 rejected, 6 fixed, 0 declined.
+
+- 1.1 must-fix, the Skills Guide artifact was not updated: fixed (version `1798227727-84e3`).
+- 1.2 should-fix, screen-reader sentences doubled the period after a translated "p.m.": fixed in
+  `PickupRow`, including the direction mark Farsi times carry. Phase 2 needs no wording workaround.
+- 1.3 should-fix, the narrow-window case was in the check only: fixed in the skill, README and schema doc.
+- 1.4 minor, the ASK THE SCHOOL check accepted any question naming the area: fixed, it must mention the afternoon.
+- 1.5 minor, the scale helper was not in `data_dependents.json`: fixed, with `transportationRoutes.ts`.
+- 1.6 minor, `areas` described without "and no times": fixed wherever it appeared.
+
+**Pass 2** (on the pass-1 fixes): 2 found, 2 confirmed, 0 rejected, 2 fixed, 0 declined.
+
+- 2.1 minor, the skill's rule of thumb over-flags long windows: fixed, it now says to confirm with `dayScale()`.
+- 2.2 minor, the check's header comment kept the old question rule: fixed.
+
+**Pass 3** (on the pass-2 fixes): 0 found. **Pass 4:** not run, nothing was fixed after pass 3.
+Nothing is open, and nothing was fixed without a re-review.
