@@ -1,7 +1,7 @@
 ---
 name: servicemap
 title: Cannon's Bus Routes & Stops card becomes a service-area map with one merged list, and /transportation-and-carpool learns it as the third standard layout
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-25
 branch: feat/servicemap
@@ -522,3 +522,5 @@ the plan with its five suggested answers.
 3. minor: `src/data/overlays/NOTES.md` said the place pills were unchanged. Fixed.
 4. minor: the location record missed "RIVER RUN II" and "THE POINTE". Fixed.
 5. minor: The Point's parcel count was short by four. Fixed, with the center.
+
+**Pass 2, on the pass-1 fixes:** no findings. **Passes 3 and 4:** skipped, nothing was fixed or changed after pass 2.
