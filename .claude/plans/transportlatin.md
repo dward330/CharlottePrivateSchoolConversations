@@ -731,4 +731,8 @@ proposal page was removed (artifact version `1798245530-37bb`). See `.claude/doc
   text found no existing translation changed.
 - `app-css/app-4.css` in the design project was updated for the new CSS. No page was re-captured: the English did not
   change.
+- **Checks, all passing:** `npm run build`; `check_figures.py` for both topics; `check:sepdrift`; `check:digits` (0 to
+  review); `check:runtime` and `check:live`; the money, currency, bidi, dates, fa, hi and fr checks. Full sweeps of
+  `audit:daterender` (nine locales), `audit:moneyrender` (es, fr), `audit:rtlpunct` (fa, ar) and `audit:mobile` (320, 360
+  and 390px, run again after the CSS fix).
 - Phase 2 gets no adversarial review.
