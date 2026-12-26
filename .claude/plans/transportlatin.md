@@ -1,7 +1,7 @@
 ---
 name: transportlatin
 title: Add Charlotte Latin to Transportation & Carpool with a new Bus Routes & Stops layout, the departure board, teach the skill that layout, and correct Latin's After School dismissal times
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-25
 branch: feat/transportlatin
@@ -710,3 +710,10 @@ Built as planned. Where the build went beyond the plan's text or differs from it
 - #1 (R1, minor) After School's new sentence said the 3:05 bus for TK–5 leaves ten minutes after classes end, but TK and Kindergarten
   end at 1:30 and only their Hawks' Club children take that bus. **Fixed**: the ten minutes now cover grades 1–5 and Middle and Upper
   School, and the Hawks' Club riders have their own sentence.
+
+**Pass 3** (on the pass-2 fix, `1aa9b78a`): 0 found. No pass 4: nothing changed after it.
+
+### Design project (2026-12-25)
+
+`Transportation & Carpool Section - Charlotte Latin` and `Home` were captured at `1aa9b78a`, `app-4.css` was updated, and the
+proposal page was removed (artifact version `1798245530-37bb`). See `.claude/docs/design-sync.md`.
