@@ -233,6 +233,6 @@ H10 were read once.
 
 ### User decisions 2026-12-26
 
-- Show all 9 buses that stop at Charlotte Catholic, Buses 9 and A-16 included, though MACS heads those two "Holy Trinity" only. Ask the School asks whether Charlotte Catholic students may ride them.
+- Show all 9 buses that carry students to and from Charlotte Catholic, Buses 9 and A-16 included, though MACS heads those two "Holy Trinity" only. Ask the School asks whether Charlotte Catholic students may ride them.
 - Add the bus fare to the Financial Aid card "What Else a Family Pays" in the same plan.
 - A new design was allowed if this data needed one. It did not: the approved route lines fit.

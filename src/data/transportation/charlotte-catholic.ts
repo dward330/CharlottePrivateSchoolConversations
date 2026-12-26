@@ -420,7 +420,7 @@ export const charlotteCatholic: TransportationProgram = {
 
   late: {
     headline:
-      'Bus 8-A stops at Harris YMCA on its way to and from school, and that ride has its own lower fare. The school does not list a late bus for its own students.',
+      'Bus 8-A stops at Harris YMCA on its way to and from school, and the short ride between the two has its own lower fare. The school does not list a late bus for its own students.',
     entries: [
       {
         chip: { when: '6:50 am' },

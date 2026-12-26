@@ -13,7 +13,7 @@ prs: []
 ## Goal
 
 Charlotte Catholic (slug `charlotte-catholic`, grades 9–12, one campus) becomes the fifth school in
-the Transportation & Carpool area. A parent sees all nine buses that stop at the school with a time
+the Transportation & Carpool area. A parent sees all nine buses that carry students to and from school with a time
 at every stop, what a seat costs, how to register, and how carpool and student parking work. The
 bus fare also joins the school's Financial Aid card. It worked when the page shows all six cards,
 every figure traces to the research record, and no other school's page changes.
@@ -52,7 +52,7 @@ every figure traces to the research record, and no other school's page changes.
 
 From the user, 2026-12-26:
 
-- **Show all 9 buses that stop at the school**, Buses 9 and A-16 included, though MACS heads those two
+- **Show all 9 buses that carry students to and from school**, Buses 9 and A-16 included, though MACS heads those two
   "Holy Trinity" only. Ask the School asks whether Charlotte Catholic students may ride them.
 - **Add the bus fare to the Financial Aid card** "What Else a Family Pays" in this plan.
 - **A new design was allowed if the data needed one.** It did not, so there is no proposal page.
