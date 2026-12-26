@@ -1601,7 +1601,9 @@ How to update it:
 
 1. Edit the page source, [`.claude/docs/skills-guide.html`](docs/skills-guide.html), which is
    committed so any session can republish it. Keep the entry's shape: command, job line, then
-   *Run it when* / *It produces* / *It never*. Put a new skill in the group its purpose fits,
+   *Run it when* / *It produces* / *It never*. Put a new skill in the group its purpose fits
+   (one that serves two groups gets its full entry in one and a short pointer entry in the other,
+   as `/episode-ideas` and `/transportation-and-carpool` do),
    and keep the count in the lede and the footer and the footer's date current.
 2. Republish through the Claude artifacts connector (`mcp__claude-artifacts__*`).
    `get_artifact` on the link above gives the slug and the live version. The live page is
