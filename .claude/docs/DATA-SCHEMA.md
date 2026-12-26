@@ -2041,9 +2041,6 @@ both `columns` and `null`. A loop route, a split route, day-by-day schedules and
 service fit neither layout and are design changes. **A bus shared with other schools is cut at
 this school's campus** (Charlotte Catholic, plan `transportcatholic`): the morning run ends there
 and the afternoon run starts there, and another school on the way is an ordinary stop.
-**More than 12 routes drawn as lines scroll in place** in a card wider than 570px (user,
-2026-12-26), counting every group together. A phone and a printed page show them all, and no
-data is typed for it.
 
 **What the school publishes picks the card's shape**: `groups` for stops in order, `pickups` for
 pickup points with times and no order, `departures` for times buses leave with no arrival times,

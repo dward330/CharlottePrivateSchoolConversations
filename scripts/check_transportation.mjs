@@ -78,7 +78,7 @@ import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { askQuestions } from '../src/data/transportationAsk.ts'
 import { MIN_LABEL_GAP, areaCount, dayScale, minutesOf } from '../src/data/transportationPickups.ts'
-import { MAX_COLUMNS, gridMinWidth, orderFor, scrollsInPlace } from '../src/data/transportationRoutes.ts'
+import { MAX_COLUMNS, gridMinWidth, orderFor } from '../src/data/transportationRoutes.ts'
 import { MAX_HALF, boardColumns, boardMinWidth, routeNumbers } from '../src/data/transportationDepartures.ts'
 import { MAX_MAP, MIN_MAP, MIN_PLACES, distanceAndBearing, mapLayout, placeOrder, placedRows } from '../src/data/transportationMap.ts'
 
@@ -312,8 +312,7 @@ for (const slug of slugs) {
   if (groups.length) {
     const min = gridMinWidth(groups)
     const why = groups.some((g) => !g.columns) ? 'no single column order' : `more than ${MAX_COLUMNS} columns`
-    const scrolls = !min && scrollsInPlace('across', groups.reduce((n, g) => n + g.rows.length, 0))
-    layouts.push(`${slug}: ${min ? `stop grid from ${min}px` : `route lines only (${why})`}${scrolls ? ', scrolling in place in a wide card' : ''}`)
+    layouts.push(`${slug}: ${min ? `stop grid from ${min}px` : `route lines only (${why})`}`)
   }
 
   /* 10. day chart */
