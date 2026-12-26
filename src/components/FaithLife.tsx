@@ -209,7 +209,9 @@ function RetreatsBody({ data }: { data: RetreatsCard }) {
             <div className="ls-cell-head">
               <span className="ls-cell-title">{c.title}</span>
             </div>
-            <p className="ls-cell-text">{localizeMoneyText(c.text)}</p>
+            <div className="ls-cell-body">
+              <p className="ls-cell-text">{localizeMoneyText(c.text)}</p>
+            </div>
           </div>
         ))}
       </div>

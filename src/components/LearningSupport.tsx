@@ -187,7 +187,9 @@ function EligibilityBody({ data }: { data: EligibilityCard }) {
               <span className="ls-icon">{c.icon}</span>
               <span className="ls-cell-title">{t(`learning.${c.key}`)}</span>
             </div>
-            <p className="ls-cell-text"><RichText text={c.text} /></p>
+            <div className="ls-cell-body">
+              <p className="ls-cell-text"><RichText text={c.text} /></p>
+            </div>
           </div>
         ))}
       </div>

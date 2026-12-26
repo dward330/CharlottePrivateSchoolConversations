@@ -8216,6 +8216,16 @@ a.cs-college-name:focus-visible {
   text-transform: uppercase;
 }
 .ls-cell-text { margin: 0; font-size: 13px; line-height: 1.55; }
+/* One title height per row, so the underlines line up when a title wraps: each cell spans two
+   shared rows, its title and its body, and a title sits at the bottom, on its underline.
+   The icon's box is one title line (24px) tall, so it centers on the title's last line. */
+.ls-cell-body { min-width: 0; }
+@supports (grid-template-rows: subgrid) {
+  .ls-grid-eligibility > .ls-cell { display: grid; grid-template-rows: subgrid; grid-row: span 2; row-gap: 0; }
+  .ls-grid-eligibility > .ls-cell > .ls-cell-head { align-items: flex-end; }
+  .ls-grid-eligibility .ls-cell-head > .ls-icon { height: 24px; align-items: center; }
+  .ls-cell-body > .sg-fig:first-child { margin-top: 0; }
+}
 .ls-therapy-cell { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; }
 .ls-therapy-name { font-family: var(--heading); font-weight: 600; font-size: 17px; }
 
