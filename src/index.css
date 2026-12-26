@@ -8546,6 +8546,11 @@ a.cs-college-name:focus-visible {
 :root[data-theme='dark'] .dp-table{--dp-am:color-mix(in srgb, var(--ls-gold) 30%, var(--bg))}
 /* Bangla, Telugu, Farsi, Hindi and Arabic stack marks above and below the letters. */
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) :is(.dp-zi b, .dp-zi i, .dp-table .zh-sch b, .dp-table .dp-times .dp-corner){letter-spacing:0;line-height:1.5}
+/* The AM and PM codes are whole words in these languages, too wide for the 36px column: each sits above its band. */
+:root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .dp-lane{grid-template-rows:auto minmax(62px,auto);row-gap:5px;min-height:0}
+:root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .dp-lane.is-am{grid-template-columns:repeat(var(--dp-cols),minmax(0,1fr)) 24px}
+:root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .dp-lane.is-pm{grid-template-columns:24px repeat(var(--dp-cols),minmax(0,1fr))}
+:root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .dp-lane>.ls-code{grid-column:1/-1;margin-top:0}
 /* A long Accreditation & Leadership or History card scrolls in Learning
    Support's box (.ls-staff-scroll, which also handles focus, scroll shadows and
    printing in full), in a window 30% shorter than that box's min(32rem, 70vh)

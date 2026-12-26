@@ -21,6 +21,7 @@
       "of": "863cd7a1",
       "at": [
         "providence-day:stats[0].label",
+        "charlotte-latin:stats[0].label",
         "cannon:stats[0].label"
       ]
     },
@@ -51,7 +52,10 @@
       "of": "eebd6470",
       "at": [
         "providence-day:stats[2].value",
-        "providence-day:late.entries[0].chip.when"
+        "providence-day:late.entries[0].chip.when",
+        "charlotte-latin:stats[2].value",
+        "charlotte-latin:routes.departures.leavesSchool[4].time",
+        "charlotte-latin:late.entries[1].chip.when"
       ]
     },
     {
@@ -76,6 +80,7 @@
         "providence-day:stats[3].value",
         "providence-day:routes.pickups.rows[8].pickup",
         "providence-day:carpool.cells[0].value",
+        "charlotte-latin:carpool.cells[0].value",
         "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
         "cannon:carpool.cells[0].value"
       ]
@@ -139,6 +144,8 @@
       "of": "e0c93fdd",
       "at": [
         "providence-day:routes.pickups.rows[2].pickup",
+        "charlotte-latin:routes.departures.groups[0].rows[4].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[5].mornings[0].time",
         "charlotte-country-day:routes.groups[0].rows[2].stops[0].time"
       ]
     },
@@ -164,6 +171,8 @@
       "at": [
         "providence-day:routes.pickups.rows[3].pickup",
         "providence-day:routes.pickups.rows[4].pickup",
+        "charlotte-latin:routes.departures.groups[0].rows[6].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[7].mornings[0].time",
         "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
       ]
     },
@@ -195,6 +204,8 @@
       "at": [
         "providence-day:routes.pickups.rows[5].pickup",
         "providence-day:routes.pickups.rows[6].pickup",
+        "charlotte-latin:routes.departures.groups[0].rows[8].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[9].mornings[0].time",
         "charlotte-country-day:routes.groups[0].rows[0].stops[0].time",
         "charlotte-country-day:routes.groups[0].rows[1].stops[1].time",
         "charlotte-country-day:routes.groups[0].rows[4].stops[2].time",
@@ -248,6 +259,13 @@
       "of": "1f19b445",
       "at": [
         "providence-day:routes.pickups.rows[7].pickup",
+        "charlotte-latin:routes.departures.groups[0].rows[3].mornings[1].time",
+        "charlotte-latin:routes.departures.groups[0].rows[5].mornings[1].time",
+        "charlotte-latin:routes.departures.groups[0].rows[8].mornings[1].time",
+        "charlotte-latin:routes.departures.groups[0].rows[9].mornings[1].time",
+        "charlotte-latin:routes.departures.groups[0].rows[10].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[11].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[12].mornings[0].time",
         "charlotte-country-day:routes.groups[0].rows[2].stops[1].time",
         "charlotte-country-day:routes.groups[0].rows[3].stops[0].time"
       ]
@@ -349,6 +367,7 @@
       "of": "d9077902",
       "at": [
         "providence-day:cost.cells[4].title",
+        "charlotte-latin:cost.cells[6].title",
         "cannon:cost.cells[7].title"
       ]
     },
@@ -405,7 +424,9 @@
       "t": "6:00 p.m.",
       "of": "62fb090c",
       "at": [
-        "providence-day:late.entries[2].chip.when"
+        "providence-day:late.entries[2].chip.when",
+        "charlotte-latin:routes.departures.leavesSchool[5].time",
+        "charlotte-latin:late.entries[2].chip.when"
       ]
     },
     {
@@ -497,7 +518,8 @@
       "t": "LISTE D’ATTENTE",
       "of": "786cc3a8",
       "at": [
-        "providence-day:signup.entries[1].chip.word"
+        "providence-day:signup.entries[1].chip.word",
+        "charlotte-latin:signup.entries[3].chip.word"
       ]
     },
     {
@@ -582,6 +604,7 @@
       "of": "d04dc443",
       "at": [
         "providence-day:signup.entries[5].chip.word",
+        "charlotte-latin:signup.entries[6].chip.word",
         "charlotte-country-day:signup.entries[5].chip.word",
         "cannon:signup.entries[5].chip.word"
       ]
@@ -591,6 +614,7 @@
       "of": "89a0df01",
       "at": [
         "providence-day:signup.entries[5].title",
+        "charlotte-latin:signup.entries[6].title",
         "charlotte-country-day:signup.entries[5].title",
         "cannon:signup.entries[5].title"
       ]
@@ -687,7 +711,8 @@
       "t": "Fin des niveaux 1–5",
       "of": "fa24de7b",
       "at": [
-        "providence-day:carpool.cells[4].title"
+        "providence-day:carpool.cells[4].title",
+        "charlotte-latin:carpool.cells[4].title"
       ]
     },
     {
@@ -715,7 +740,8 @@
       "t": "3:10 p.m.",
       "of": "019c092c",
       "at": [
-        "providence-day:carpool.cells[5].value"
+        "providence-day:carpool.cells[5].value",
+        "charlotte-latin:carpool.cells[5].value"
       ]
     },
     {
@@ -729,7 +755,8 @@
       "t": "File de voitures",
       "of": "44d38447",
       "at": [
-        "providence-day:carpool.cells[6].title"
+        "providence-day:carpool.cells[6].title",
+        "charlotte-latin:carpool.cells[10].title"
       ]
     },
     {
@@ -751,6 +778,7 @@
       "of": "a2697e17",
       "at": [
         "providence-day:carpool.cells[7].title",
+        "charlotte-latin:carpool.cells[11].title",
         "charlotte-country-day:carpool.cells[9].title",
         "cannon:carpool.cells[9].title"
       ]
@@ -783,6 +811,7 @@
       "of": "12e85596",
       "at": [
         "providence-day:ask.headline",
+        "charlotte-latin:ask.headline",
         "charlotte-country-day:ask.headline",
         "cannon:ask.headline"
       ]
@@ -862,7 +891,856 @@
       "t": "25 décembre 2026",
       "of": "bee983c5",
       "at": [
-        "providence-day:ask.asOf"
+        "providence-day:ask.asOf",
+        "charlotte-latin:ask.asOf"
+      ]
+    },
+    {
+      "t": "Se rendre à Charlotte Latin : 21 lignes de bus desservent des arrêts de Charlotte Country Club à Ballantyne et Waxhaw. Les bus d’activités partent de l’école à 4:30 p.m., 5:30 p.m. et 6:00 p.m.",
+      "of": "bd60a340",
+      "at": [
+        "charlotte-latin:lead.strong"
+      ]
+    },
+    {
+      "t": "Les familles s’inscrivent en ligne chaque année, par ordre d’inscription. Les inscriptions pour 2026–27 ont fermé le 5 juin.",
+      "of": "abe50609",
+      "at": [
+        "charlotte-latin:lead.muted"
+      ]
+    },
+    {
+      "t": "20 circulent au début ou à la fin de la journée d’école ; une est réservée aux bus d’activités",
+      "of": "6e57acaf",
+      "at": [
+        "charlotte-latin:stats[0].note"
+      ]
+    },
+    {
+      "t": "aller-retour, par passager",
+      "of": "a2f3862f",
+      "at": [
+        "charlotte-latin:stats[1].label"
+      ]
+    },
+    {
+      "t": "2026–27, le même à chaque arrêt ; l’aller simple coûte $950",
+      "of": "c9da6cd6",
+      "at": [
+        "charlotte-latin:stats[1].note"
+      ]
+    },
+    {
+      "t": "bus d’activités, niveaux 6–12",
+      "of": "bb31a732",
+      "at": [
+        "charlotte-latin:stats[2].label"
+      ]
+    },
+    {
+      "t": "un autre part à 6:00 p.m. ; celui de la Lower School part à 4:30 p.m.",
+      "of": "8175f30e",
+      "at": [
+        "charlotte-latin:stats[2].note"
+      ]
+    },
+    {
+      "t": "5 juin",
+      "of": "8cd3e13e",
+      "at": [
+        "charlotte-latin:stats[3].value",
+        "charlotte-latin:signup.entries[1].chip.when",
+        "charlotte-country-day:stats[3].value",
+        "charlotte-country-day:signup.entries[1].chip.when"
+      ]
+    },
+    {
+      "t": "date limite d’inscription pour 2026–27",
+      "of": "0b09085c",
+      "at": [
+        "charlotte-latin:stats[3].label"
+      ]
+    },
+    {
+      "t": "ouverture des inscriptions le 18 mai",
+      "of": "f55bc4b9",
+      "at": [
+        "charlotte-latin:stats[3].note"
+      ]
+    },
+    {
+      "t": "Charlotte Latin a 21 lignes de bus. Trouvez votre arrêt pour voir à quelle heure le bus en part le matin et à quelle heure les bus qui le desservent partent de l’école l’après-midi.",
+      "of": "a9e61e00",
+      "at": [
+        "charlotte-latin:routes.headline"
+      ]
+    },
+    {
+      "t": "Lower School, TK–5",
+      "of": "8efaf99b",
+      "at": [
+        "charlotte-latin:routes.departures.riders[0].name"
+      ]
+    },
+    {
+      "t": "Middle et Upper School, 6–12",
+      "of": "b916373b",
+      "at": [
+        "charlotte-latin:routes.departures.riders[1].name"
+      ]
+    },
+    {
+      "t": "1:30 p.m.",
+      "of": "066685d4",
+      "at": [
+        "charlotte-latin:routes.departures.leavesSchool[0].time",
+        "charlotte-latin:carpool.cells[3].value"
+      ]
+    },
+    {
+      "t": "3:05 p.m.",
+      "of": "0268d446",
+      "at": [
+        "charlotte-latin:routes.departures.leavesSchool[1].time",
+        "charlotte-country-day:late.entries[1].chip.when"
+      ]
+    },
+    {
+      "t": "3:20 p.m.",
+      "of": "041d3c75",
+      "at": [
+        "charlotte-latin:routes.departures.leavesSchool[2].time",
+        "charlotte-country-day:routes.groups[1].rows[1].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[2].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[3].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[4].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[5].stops[0].time"
+      ]
+    },
+    {
+      "t": "4:30 p.m.",
+      "of": "d0bd8abf",
+      "at": [
+        "charlotte-latin:routes.departures.leavesSchool[3].time",
+        "charlotte-latin:late.entries[0].chip.when"
+      ]
+    },
+    {
+      "t": "Arrêts avec un bus le matin",
+      "of": "caec231b",
+      "at": [
+        "charlotte-latin:routes.departures.groups[0].name"
+      ]
+    },
+    {
+      "t": "6:45 a.m.",
+      "of": "08435fbc",
+      "at": [
+        "charlotte-latin:routes.departures.groups[0].rows[0].mornings[0].time",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[0].time"
+      ]
+    },
+    {
+      "t": "7:05 a.m.",
+      "of": "dae0fe87",
+      "at": [
+        "charlotte-latin:routes.departures.groups[0].rows[1].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[2].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[3].mornings[0].time",
+        "charlotte-country-day:routes.groups[0].rows[1].stops[0].time"
+      ]
+    },
+    {
+      "t": "Arrêt du matin. Demandez l’adresse exacte à l’école.",
+      "of": "de4e71d6",
+      "at": [
+        "charlotte-latin:routes.departures.groups[0].rows[2].detail"
+      ]
+    },
+    {
+      "t": "Arrêts de l’après-midi seulement",
+      "of": "3c4b8859",
+      "at": [
+        "charlotte-latin:routes.departures.groups[1].name"
+      ]
+    },
+    {
+      "t": "Arrêt de l’après-midi",
+      "of": "00767eb5",
+      "at": [
+        "charlotte-latin:routes.departures.groups[1].rows[0].detail"
+      ]
+    },
+    {
+      "t": "À côté du Mint Museum, près de Hempstead Pl.",
+      "of": "157054f6",
+      "at": [
+        "charlotte-latin:routes.departures.groups[1].rows[2].detail"
+      ]
+    },
+    {
+      "t": "Arrêts Walk-Up Only (à pied seulement)",
+      "of": "f06dc351",
+      "at": [
+        "charlotte-latin:routes.departures.groups[2].name"
+      ]
+    },
+    {
+      "t": "On ne peut pas venir en voiture à ces arrêts chercher un passager, et un adulte doit raccompagner à pied les passagers de la Lower School.",
+      "of": "297a4020",
+      "at": [
+        "charlotte-latin:routes.departures.groups[2].note"
+      ]
+    },
+    {
+      "t": "Sur Arbor Way, à l’angle de Silver Bell Dr.",
+      "of": "a552aef0",
+      "at": [
+        "charlotte-latin:routes.departures.groups[2].rows[4].detail"
+      ]
+    },
+    {
+      "t": "* Les bus de 3:20 p.m. prennent aussi les passagers de la Lower School qui attendent un grand frère ou une grande sœur à la Fly Zone. La Fly Zone est gratuite, et des enseignants de la Lower School la surveillent.",
+      "of": "2cc851bd",
+      "at": [
+        "charlotte-latin:routes.departures.starNote"
+      ]
+    },
+    {
+      "t": "À quelle heure chaque bus arrive-t-il à l’école le matin, et à quelle heure arrive-t-il à chaque arrêt l’après-midi ?",
+      "of": "0d3891b4",
+      "at": [
+        "charlotte-latin:routes.departures.arrivals.question"
+      ]
+    },
+    {
+      "t": "Les lignes et les horaires peuvent changer. Chaque ligne a besoin d’au moins 14 passagers, et certaines peuvent être regroupées ou annulées. Les passagers du matin doivent être à leur place cinq minutes avant le départ du bus. L’école dit qu’elle ne peut pas garantir les heures d’arrivée de l’après-midi.",
+      "of": "b4d91c03",
+      "at": [
+        "charlotte-latin:routes.note"
+      ]
+    },
+    {
+      "t": "Une année d’allers-retours coûte $1,900 en 2026–27, quel que soit l’arrêt. L’aller simple coûte $950.",
+      "of": "3a121ac3",
+      "at": [
+        "charlotte-latin:cost.headline"
+      ]
+    },
+    {
+      "t": "Aller-retour",
+      "of": "7ea0552e",
+      "at": [
+        "charlotte-latin:cost.cells[0].title"
+      ]
+    },
+    {
+      "t": "Par passager en 2026–27. Le prix est le même à chaque arrêt.",
+      "of": "101fb801",
+      "at": [
+        "charlotte-latin:cost.cells[0].text"
+      ]
+    },
+    {
+      "t": "Aller simple",
+      "of": "e84abc9c",
+      "at": [
+        "charlotte-latin:cost.cells[1].title"
+      ]
+    },
+    {
+      "t": "Par passager en 2026–27.",
+      "of": "4e96af46",
+      "at": [
+        "charlotte-latin:cost.cells[1].text"
+      ]
+    },
+    {
+      "t": "Bus d’activités sportives",
+      "of": "f930f00d",
+      "at": [
+        "charlotte-latin:cost.cells[2].title"
+      ]
+    },
+    {
+      "t": "Par saison sportive en 2026–27, pour les élèves de Middle et d’Upper School qui n’ont pas de place aller-retour. L’école donne deux réponses pour ceux qui ne prennent le bus que l’après-midi : posez la question.",
+      "of": "d9af0579",
+      "at": [
+        "charlotte-latin:cost.cells[2].text"
+      ]
+    },
+    {
+      "t": "Bus Talons ou enrichissement",
+      "of": "bfb42b18",
+      "at": [
+        "charlotte-latin:cost.cells[3].title"
+      ]
+    },
+    {
+      "t": "Par session en 2026–27, pour les élèves qui n’ont pas de place aller-retour.",
+      "of": "c50bd3f6",
+      "at": [
+        "charlotte-latin:cost.cells[3].text"
+      ]
+    },
+    {
+      "t": "Bus des répétitions de théâtre",
+      "of": "b336eb9a",
+      "at": [
+        "charlotte-latin:cost.cells[4].title"
+      ]
+    },
+    {
+      "t": "Par pièce de l’Upper School ou de la Lower School en 2026–27, pour les élèves qui n’ont pas de place aller-retour. Une pièce de la Middle School coûte $160.",
+      "of": "2cfe297f",
+      "at": [
+        "charlotte-latin:cost.cells[4].text"
+      ]
+    },
+    {
+      "t": "Frères et sœurs",
+      "of": "7f3fce6e",
+      "at": [
+        "charlotte-latin:cost.cells[5].title"
+      ]
+    },
+    {
+      "t": "Les pages sur le bus donnent un seul prix par passager et n’en mentionnent pas de plus bas pour un deuxième enfant.",
+      "of": "620a3b41",
+      "at": [
+        "charlotte-latin:cost.cells[5].text"
+      ]
+    },
+    {
+      "t": "Le tarif du bus est-il réduit pour un deuxième enfant ?",
+      "of": "96aa818e",
+      "at": [
+        "charlotte-latin:cost.cells[5].question"
+      ]
+    },
+    {
+      "t": "L’école classe le bus parmi ses frais facultatifs. Elle ne dit pas si l’aide financière peut aider à le payer.",
+      "of": "86729487",
+      "at": [
+        "charlotte-latin:cost.cells[6].text"
+      ]
+    },
+    {
+      "t": "L’aide financière peut-elle aider à payer le bus ?",
+      "of": "b97df2b8",
+      "at": [
+        "charlotte-latin:cost.cells[6].question"
+      ]
+    },
+    {
+      "t": "Le prix complet du bus se paie par carte de crédit à l’inscription. Si votre élève d’Upper School doit obtenir son permis de conduire avant janvier 2027, inscrivez-le pour l’année complète. Vous pourrez ensuite demander le remboursement d’une demi-année.",
+      "of": "96766bfd",
+      "at": [
+        "charlotte-latin:cost.note"
+      ]
+    },
+    {
+      "t": "Les bus d’activités partent de l’école à 4:30 p.m. pour la Lower School, et à 5:30 p.m. et 6:00 p.m. pour les niveaux 6–12.",
+      "of": "408811e0",
+      "at": [
+        "charlotte-latin:late.headline"
+      ]
+    },
+    {
+      "t": "Bus d’activités de la Lower School",
+      "of": "2f9513dd",
+      "at": [
+        "charlotte-latin:late.entries[0].title"
+      ]
+    },
+    {
+      "t": "Du TK au niveau 5. Il s’arrête à Trinity Presbyterian, au Cornwell Center et à Museum Place, à côté du Mint Museum.",
+      "of": "06e7aebf",
+      "at": [
+        "charlotte-latin:late.entries[0].text"
+      ]
+    },
+    {
+      "t": "Middle et Upper School",
+      "of": "2ca1711b",
+      "at": [
+        "charlotte-latin:late.entries[1].title"
+      ]
+    },
+    {
+      "t": "Trois bus partent à cette heure-là, un pour chacun de ces trois arrêts. Les places peuvent être limitées : certains passagers devront peut-être prendre le bus de 6:00 p.m.",
+      "of": "cf7b9449",
+      "at": [
+        "charlotte-latin:late.entries[1].text"
+      ]
+    },
+    {
+      "t": "Middle et Upper School, dernier bus",
+      "of": "15950281",
+      "at": [
+        "charlotte-latin:late.entries[2].title"
+      ]
+    },
+    {
+      "t": "Un seul bus s’arrête d’abord à Trinity Presbyterian, puis au Cornwell Center. Il ne va pas à Museum Place.",
+      "of": "1297f2e3",
+      "at": [
+        "charlotte-latin:late.entries[2].text"
+      ]
+    },
+    {
+      "t": "QUI LE PREND",
+      "of": "e5795e8c",
+      "at": [
+        "charlotte-latin:late.entries[3].chip.word"
+      ]
+    },
+    {
+      "t": "Tout élève inscrit à une activité après les cours",
+      "of": "e51053ee",
+      "at": [
+        "charlotte-latin:late.entries[3].title"
+      ]
+    },
+    {
+      "t": "Les élèves peuvent s’inscrire même s’ils ne prennent pas de ligne régulière. Le Hawks’ Club compte.",
+      "of": "b558cd5b",
+      "at": [
+        "charlotte-latin:late.entries[3].text"
+      ]
+    },
+    {
+      "t": "SPORT",
+      "of": "bb714a3a",
+      "at": [
+        "charlotte-latin:late.entries[4].chip.word"
+      ]
+    },
+    {
+      "t": "S’inscrire à chaque saison",
+      "of": "2b0ad697",
+      "at": [
+        "charlotte-latin:late.entries[4].title"
+      ]
+    },
+    {
+      "t": "Les sportifs de Middle et d’Upper School se réinscrivent à chaque saison sportive. Les inscriptions aux bus d’automne ont commencé le 1er août.",
+      "of": "9e4d7d71",
+      "at": [
+        "charlotte-latin:late.entries[4].text"
+      ]
+    },
+    {
+      "t": "PRIORITÉ",
+      "of": "2b99c2c9",
+      "at": [
+        "charlotte-latin:late.entries[5].chip.word"
+      ]
+    },
+    {
+      "t": "Les passagers réguliers de l’après-midi choisissent d’abord",
+      "of": "6fb2208b",
+      "at": [
+        "charlotte-latin:late.entries[5].title"
+      ]
+    },
+    {
+      "t": "Les élèves qui ont déjà payé une ligne de l’après-midi choisissent en premier la ligne et l’heure du bus d’activités.",
+      "of": "b3cbac28",
+      "at": [
+        "charlotte-latin:late.entries[5].text"
+      ]
+    },
+    {
+      "t": "Les inscriptions pour 2026–27 ont fermé le 5 juin. Les places ont été attribuées par ordre d’inscription, et les familles se réinscrivent chaque année.",
+      "of": "0431aedf",
+      "at": [
+        "charlotte-latin:signup.headline"
+      ]
+    },
+    {
+      "t": "18 mai",
+      "of": "30289853",
+      "at": [
+        "charlotte-latin:signup.entries[0].chip.when"
+      ]
+    },
+    {
+      "t": "Ouverture des inscriptions",
+      "of": "0f706571",
+      "at": [
+        "charlotte-latin:signup.entries[0].title"
+      ]
+    },
+    {
+      "t": "En ligne, à 8:00 p.m.",
+      "of": "5bfac284",
+      "at": [
+        "charlotte-latin:signup.entries[0].text"
+      ]
+    },
+    {
+      "t": "Clôture des inscriptions",
+      "of": "a60e3028",
+      "at": [
+        "charlotte-latin:signup.entries[1].title"
+      ]
+    },
+    {
+      "t": "À 5:00 p.m., pour l’année scolaire 2026–27.",
+      "of": "c64c57df",
+      "at": [
+        "charlotte-latin:signup.entries[1].text"
+      ]
+    },
+    {
+      "t": "ANNÉE COMPLÈTE",
+      "of": "01a45c05",
+      "at": [
+        "charlotte-latin:signup.entries[2].chip.word"
+      ]
+    },
+    {
+      "t": "Cinq jours par semaine, toute l’année",
+      "of": "5980176d",
+      "at": [
+        "charlotte-latin:signup.entries[2].title"
+      ]
+    },
+    {
+      "t": "Pour 2026–27, on ne pouvait s’inscrire que du lundi au vendredi et pour l’année complète.",
+      "of": "0ca7609a",
+      "at": [
+        "charlotte-latin:signup.entries[2].text"
+      ]
+    },
+    {
+      "t": "Si votre ligne est complète",
+      "of": "e1bf5d29",
+      "at": [
+        "charlotte-latin:signup.entries[3].title"
+      ]
+    },
+    {
+      "t": "Inscrivez-vous à votre deuxième choix, et mettez-vous sur la liste d’attente du premier.",
+      "of": "9ebb36bc",
+      "at": [
+        "charlotte-latin:signup.entries[3].text"
+      ]
+    },
+    {
+      "t": "ALERTES",
+      "of": "96c8083e",
+      "at": [
+        "charlotte-latin:signup.entries[4].chip.word"
+      ]
+    },
+    {
+      "t": "Rejoindre l’application Remind",
+      "of": "6b802204",
+      "at": [
+        "charlotte-latin:signup.entries[4].title"
+      ]
+    },
+    {
+      "t": "Les parents des passagers doivent s’inscrire sur Remind, l’application que l’école utilise pour envoyer les alertes sur les bus.",
+      "of": "0150d574",
+      "at": [
+        "charlotte-latin:signup.entries[4].text"
+      ]
+    },
+    {
+      "t": "BUS EN RETARD",
+      "of": "fbdcb023",
+      "at": [
+        "charlotte-latin:signup.entries[5].chip.word"
+      ]
+    },
+    {
+      "t": "Le retard du bus est excusé",
+      "of": "b758efa9",
+      "at": [
+        "charlotte-latin:signup.entries[5].title"
+      ]
+    },
+    {
+      "t": "Un élève qui arrive en retard à l’école parce que le bus était en retard est excusé.",
+      "of": "72e87510",
+      "at": [
+        "charlotte-latin:signup.entries[5].text"
+      ]
+    },
+    {
+      "t": "CLS Transportation, transportation@charlottelatin.org.",
+      "of": "2f731115",
+      "at": [
+        "charlotte-latin:signup.entries[6].text"
+      ]
+    },
+    {
+      "t": "La Lower School commence à 7:55 a.m., la Middle et l’Upper School à 8:15 a.m. La journée se termine entre 1:30 p.m. et 3:10 p.m., selon le niveau.",
+      "of": "a3092dc8",
+      "at": [
+        "charlotte-latin:carpool.headline"
+      ]
+    },
+    {
+      "t": "Ouverture de la bibliothèque",
+      "of": "308ca1d1",
+      "at": [
+        "charlotte-latin:carpool.cells[0].title"
+      ]
+    },
+    {
+      "t": "Elle est ouverte aux élèves de toutes les divisions.",
+      "of": "6d150b6a",
+      "at": [
+        "charlotte-latin:carpool.cells[0].text"
+      ]
+    },
+    {
+      "t": "Début de la Lower School",
+      "of": "255fefa7",
+      "at": [
+        "charlotte-latin:carpool.cells[1].title"
+      ]
+    },
+    {
+      "t": "7:55 a.m.",
+      "of": "b3006698",
+      "at": [
+        "charlotte-latin:carpool.cells[1].value"
+      ]
+    },
+    {
+      "t": "Du TK au niveau 5.",
+      "of": "041f7999",
+      "at": [
+        "charlotte-latin:carpool.cells[1].text"
+      ]
+    },
+    {
+      "t": "Début de la Middle et de l’Upper School",
+      "of": "91273c13",
+      "at": [
+        "charlotte-latin:carpool.cells[2].title"
+      ]
+    },
+    {
+      "t": "8:15 a.m.",
+      "of": "d8fb61e5",
+      "at": [
+        "charlotte-latin:carpool.cells[2].value"
+      ]
+    },
+    {
+      "t": "Niveaux 6–12.",
+      "of": "3c409c1f",
+      "at": [
+        "charlotte-latin:carpool.cells[2].text"
+      ]
+    },
+    {
+      "t": "Fin du TK et du Kindergarten",
+      "of": "b979f67a",
+      "at": [
+        "charlotte-latin:carpool.cells[3].title"
+      ]
+    },
+    {
+      "t": "Les premiers bus de l’après-midi partent à la même heure.",
+      "of": "26af4186",
+      "at": [
+        "charlotte-latin:carpool.cells[3].text"
+      ]
+    },
+    {
+      "t": "2:55 p.m.",
+      "of": "e1f0b916",
+      "at": [
+        "charlotte-latin:carpool.cells[4].value"
+      ]
+    },
+    {
+      "t": "Leurs bus partent à 3:05 p.m.",
+      "of": "94b5f03c",
+      "at": [
+        "charlotte-latin:carpool.cells[4].text"
+      ]
+    },
+    {
+      "t": "Fin de la Middle et de l’Upper School",
+      "of": "dd836346",
+      "at": [
+        "charlotte-latin:carpool.cells[5].title"
+      ]
+    },
+    {
+      "t": "Leurs bus partent à 3:20 p.m.",
+      "of": "1abeddbd",
+      "at": [
+        "charlotte-latin:carpool.cells[5].text"
+      ]
+    },
+    {
+      "t": "Attendre un grand frère ou une grande sœur",
+      "of": "923350c5",
+      "at": [
+        "charlotte-latin:carpool.cells[6].title"
+      ]
+    },
+    {
+      "t": "Les passagers de la Lower School peuvent attendre gratuitement à la Fly Zone et rentrer ensemble par le bus de 3:20 p.m.",
+      "of": "e6babd97",
+      "at": [
+        "charlotte-latin:carpool.cells[6].text"
+      ]
+    },
+    {
+      "t": "Trouver un covoiturage",
+      "of": "813f48e9",
+      "at": [
+        "charlotte-latin:carpool.cells[7].title"
+      ]
+    },
+    {
+      "t": "Le Family Directory, sur le Parent Portal, montre quelles familles habitent près de chez vous.",
+      "of": "5daaaa01",
+      "at": [
+        "charlotte-latin:carpool.cells[7].text"
+      ]
+    },
+    {
+      "t": "Stationnement des élèves",
+      "of": "3b726470",
+      "at": [
+        "charlotte-latin:carpool.cells[8].title"
+      ]
+    },
+    {
+      "t": "Le plan du campus réserve les parkings P3–P4 aux élèves de dernière année, P5–P6 à ceux d’avant-dernière année et P7 à ceux de dixième année. Les élèves de dernière année partagent les leurs avec le personnel et les visiteurs.",
+      "of": "bf81c765",
+      "at": [
+        "charlotte-latin:carpool.cells[8].text"
+      ]
+    },
+    {
+      "t": "Stationnement des visiteurs",
+      "of": "683e15b9",
+      "at": [
+        "charlotte-latin:carpool.cells[9].title"
+      ]
+    },
+    {
+      "t": "Le plan du campus réserve le parking P4 aux visites d’admission et aux autres visiteurs.",
+      "of": "ac2720cd",
+      "at": [
+        "charlotte-latin:carpool.cells[9].text"
+      ]
+    },
+    {
+      "t": "Les pages publiques mentionnent un covoiturage à l’avant, mais ne disent pas où chaque division fait monter les élèves ni comment fonctionne la file.",
+      "of": "472d2f21",
+      "at": [
+        "charlotte-latin:carpool.cells[10].text"
+      ]
+    },
+    {
+      "t": "Où chaque division fait-elle monter les élèves en voiture, comment fonctionne la file, et nous faut-il une étiquette pour la voiture ?",
+      "of": "6f90b625",
+      "at": [
+        "charlotte-latin:carpool.cells[10].question"
+      ]
+    },
+    {
+      "t": "Les pages publiques ne disent pas si les élèves de neuvième année peuvent conduire, ni si les élèves ont besoin d’un permis de stationnement.",
+      "of": "7af297d1",
+      "at": [
+        "charlotte-latin:carpool.cells[11].text"
+      ]
+    },
+    {
+      "t": "Les élèves de neuvième année peuvent-ils venir à l’école en conduisant ? Les élèves conducteurs ont-ils besoin d’un permis de stationnement, et combien coûte-t-il ?",
+      "of": "6e42313d",
+      "at": [
+        "charlotte-latin:carpool.cells[11].question"
+      ]
+    },
+    {
+      "t": "L’école dit que les heures de sortie peuvent changer.",
+      "of": "17fcddeb",
+      "at": [
+        "charlotte-latin:carpool.note"
+      ]
+    },
+    {
+      "t": "Quand les inscriptions au bus ouvrent-elles et ferment-elles ? La FAQ du bus indique du 18 mai au 5 juin, mais le site d’inscription indique du 28 mai au 20 juin.",
+      "of": "53f7de92",
+      "at": [
+        "charlotte-latin:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "Le bus d’activités de la Lower School part-il à 4:30 p.m. ou à 4:45 p.m. ? La FAQ du bus indique 4:30, et la page Transportation indique 4:45.",
+      "of": "be3b7c51",
+      "at": [
+        "charlotte-latin:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "Y a-t-il encore un bus à 2:55 p.m. ? La page du Hawks’ Club en mentionne un, mais la FAQ du bus indique 3:05.",
+      "of": "871ecb22",
+      "at": [
+        "charlotte-latin:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "Où se trouve l’arrêt du matin de Freedom Park ? La FAQ du bus indique 1332 Maryland Ave, et la page Transportation indique 1600 East Blvd.",
+      "of": "444343a9",
+      "at": [
+        "charlotte-latin:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "Les passagers qui ne prennent le bus que l’après-midi paient-ils le bus d’activités ? La FAQ du bus dit que non, mais la page Transportation indique un tarif pour toute personne sans aller-retour.",
+      "of": "b1660e45",
+      "at": [
+        "charlotte-latin:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "Quels niveaux peuvent prendre chaque bus du matin ? L’école réserve certains horaires à certains niveaux.",
+      "of": "39e5c9ca",
+      "at": [
+        "charlotte-latin:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "Une nouvelle famille peut-elle encore s’inscrire au bus après la clôture des inscriptions ?",
+      "of": "74df4263",
+      "at": [
+        "charlotte-latin:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "Quand les inscriptions au bus ouvrent-elles pour 2027–28 ?",
+      "of": "7db19819",
+      "at": [
+        "charlotte-latin:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "Si notre ligne n’atteint pas 14 passagers, quels sont nos choix, et sommes-nous remboursés ?",
+      "of": "abdaaeac",
+      "at": [
+        "charlotte-latin:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "Où attendent les passagers de la Middle School s’ils arrivent avant l’ouverture de leur bâtiment ?",
+      "of": "a586aec9",
+      "at": [
+        "charlotte-latin:ask.questions[9]"
       ]
     },
     {
@@ -923,14 +1801,6 @@
       ]
     },
     {
-      "t": "5 juin",
-      "of": "8cd3e13e",
-      "at": [
-        "charlotte-country-day:stats[3].value",
-        "charlotte-country-day:signup.entries[1].chip.when"
-      ]
-    },
-    {
       "t": "date limite d’inscription",
       "of": "d7c325fc",
       "at": [
@@ -973,13 +1843,6 @@
       ]
     },
     {
-      "t": "7:05 a.m.",
-      "of": "dae0fe87",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[1].stops[0].time"
-      ]
-    },
-    {
       "t": "7:35 a.m.",
       "of": "105516da",
       "at": [
@@ -1015,13 +1878,6 @@
       "of": "1e610eaa",
       "at": [
         "charlotte-country-day:routes.groups[0].rows[4].name"
-      ]
-    },
-    {
-      "t": "6:45 a.m.",
-      "of": "08435fbc",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[4].stops[0].time"
       ]
     },
     {
@@ -1073,17 +1929,6 @@
       "of": "1360fd59",
       "at": [
         "charlotte-country-day:routes.groups[1].rows[1].name"
-      ]
-    },
-    {
-      "t": "3:20 p.m.",
-      "of": "041d3c75",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[1].stops[0].time",
-        "charlotte-country-day:routes.groups[1].rows[2].stops[0].time",
-        "charlotte-country-day:routes.groups[1].rows[3].stops[0].time",
-        "charlotte-country-day:routes.groups[1].rows[4].stops[0].time",
-        "charlotte-country-day:routes.groups[1].rows[5].stops[0].time"
       ]
     },
     {
@@ -1247,13 +2092,6 @@
       "of": "87371ca1",
       "at": [
         "charlotte-country-day:late.entries[0].text"
-      ]
-    },
-    {
-      "t": "3:05 p.m.",
-      "of": "0268d446",
-      "at": [
-        "charlotte-country-day:late.entries[1].chip.when"
       ]
     },
     {

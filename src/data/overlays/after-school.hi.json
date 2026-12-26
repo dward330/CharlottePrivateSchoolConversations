@@ -51,6 +51,8 @@
       "at": [
         "providence-day:coverage.rows[3].dismissal",
         "providence-day:coverage.rows[4].dismissal",
+        "charlotte-latin:coverage.rows[2].dismissal",
+        "charlotte-latin:coverage.rows[3].dismissal",
         "charlotte-country-day:coverage.rows[3].dismissal",
         "covenant-day:coverage.rows[2].dismissal"
       ]
@@ -1018,18 +1020,10 @@
       ]
     },
     {
-      "t": "छुट्टी 2:55 या 3:05",
-      "of": "2b4e5d6d",
+      "t": "छुट्टी 2:55",
+      "of": "32ef5284",
       "at": [
         "charlotte-latin:coverage.rows[1].dismissal"
-      ]
-    },
-    {
-      "t": "छुट्टी 3:20 या 3:30",
-      "of": "14f6a2b4",
-      "at": [
-        "charlotte-latin:coverage.rows[2].dismissal",
-        "charlotte-latin:coverage.rows[3].dismissal"
       ]
     },
     {
@@ -1089,8 +1083,8 @@
       ]
     },
     {
-      "t": "Lower School के लिए Hawks’ Club और Admissions पृष्ठों पर 4:30 p.m., और Student Life पृष्ठ पर 4:45 p.m.। 5:30 और 6:00 p.m. की बसें Middle और Upper School के लिए हैं",
-      "of": "65187986",
+      "t": "Lower School के लिए 4:30 p.m.। 5:30 और 6:00 p.m. की बसें Middle और Upper School के लिए हैं",
+      "of": "e6875275",
       "at": [
         "charlotte-latin:coverage.facts[2].text"
       ]
@@ -1110,22 +1104,22 @@
       ]
     },
     {
-      "t": "दो Transportation पृष्ठ",
-      "of": "025194ad",
+      "t": "दोपहर बाद की बसें",
+      "of": "f0963455",
       "at": [
         "charlotte-latin:coverage.facts[4].label"
       ]
     },
     {
-      "t": "Student Life पृष्ठ सुबह की बसों का समय 7:00–7:25 a.m. देता है। दोपहर का समय कक्षा 1–5 के लिए 3:05 p.m. और Middle और Upper School के लिए 3:20 p.m. है। Admissions पृष्ठ 7:00–7:20 a.m., 2:55 p.m. और 3:30 p.m. देता है।",
-      "of": "6989102f",
+      "t": "TK और Kindergarten की बस 1:30 p.m. पर निकलती है, जब उनका दिन ख़त्म होता है। बसें कक्षा 1–5 के लिए 3:05 p.m. पर और Middle और Upper School के लिए 3:20 p.m. पर निकलती हैं, उनकी कक्षाएँ ख़त्म होने के दस मिनट बाद। Hawks’ Club में रहने वाले TK और Kindergarten के बच्चे 3:05 की बस ले सकते हैं",
+      "of": "1c570600",
       "at": [
         "charlotte-latin:coverage.facts[4].text"
       ]
     },
     {
-      "t": "स्कूल के दोनों Transportation पृष्ठ आपस में मेल नहीं खाते; 2026-11-22 को पढ़े गए (plan consistency4 LAT-T2)। /student-life/transportation: सुबह 7:00–7:25; \"TK-K Hawks Club students and Grades 1-5\" के लिए **3:05**; Flyzone, Middle और Upper School के लिए 3:20; Lower School की activity bus 4:45। /admissions/transportation: 7:00–7:20; **2:55**; 3:30; 4:30। दोनों पर बसों के छूटने का समय छपा है। Hawks’ Club 2:55 (वही संख्या जिस पर कीमत तालिका बनी है) और 4:30 की बस का उपयोग करता है। बार 2:55 और 3:20 से बनाए गए हैं; इनमें से किसी को सही नहीं चुना गया। जुलाई के अभिलेख के 3:10 (खोज का एक अंश) और 3:25 दोनों में से किसी पृष्ठ पर नहीं हैं।",
-      "of": "7e6ff722",
+      "t": "छुट्टी के समय 2026–27 के Bus Transportation FAQ से हैं (2026-12-25 को पढ़ा गया, plan transportlatin): कक्षा 1–5 **2:55** पर, Middle और Upper School **3:10** पर। उसमें बसों के समय 3:05 और 3:20 हैं, इसलिए पुराने \"2:55 or 3:05\" में दोनों मिल गए थे। Hawks’ Club का पृष्ठ भी 2:55 कहता है। Student Life का Transportation पृष्ठ अब भी Lower School की activity bus के लिए 4:45 देता है, जबकि FAQ और Hawks’ Club 4:30 देते हैं; उपयोगकर्ता ने 4:30 चुना। Admissions का Transportation पृष्ठ पिछले साल का है (2025-26 के शुल्क, 2:55 और 3:30), इसलिए अब उसका हवाला नहीं दिया जाता।",
+      "of": "ebe589fe",
       "at": [
         "charlotte-latin:coverage.flags[0].text"
       ]
@@ -1138,8 +1132,8 @@
       ]
     },
     {
-      "t": "स्कूल किसी स्कूल-पूर्व देखभाल का ज़िक्र नहीं करता। सुबह पुस्तकालय 7:30 a.m. पर खुलता है। सुबह की बस-अवधि Student Life के Transportation पृष्ठ के अनुसार 7:25 पर ख़त्म होती है और Admissions वाले पृष्ठ के अनुसार 7:20 पर।",
-      "of": "af79ce8d",
+      "t": "स्कूल किसी स्कूल-पूर्व देखभाल का ज़िक्र नहीं करता। सुबह पुस्तकालय 7:30 a.m. पर खुलता है। सुबह की आख़िरी बसें अपने स्टॉप से 7:25 पर निकलती हैं।",
+      "of": "bc8fab3f",
       "at": [
         "charlotte-latin:coverage.flags[2].text"
       ]
@@ -1438,8 +1432,8 @@
       ]
     },
     {
-      "t": "सामने से carpool, वापस Hawks’ Club, या Lower School की बस। Hawks’ Club और Admissions के पृष्ठ इस बस का समय 4:30 बताते हैं; Student Life का पृष्ठ 4:45 कहता है",
-      "of": "ae4a264e",
+      "t": "आगे वाला कारपूल, वापस Hawks’ Club, या 4:30 पर Lower School की activity bus",
+      "of": "49dd1e05",
       "at": [
         "charlotte-latin:dayInside.rhythm[3].detail"
       ]
@@ -1823,8 +1817,8 @@
       ]
     },
     {
-      "t": "**activity bus का तालमेल**, जिससे after-school में भाग लेने के लिए pickup पर कार होना अनिवार्य नहीं रह जाता। बाद की बसें 5:30 और 6:00 पर हैं। Lower School की बस का समय Hawks’ Club और Admissions के पृष्ठों पर 4:30 है, और Student Life के पृष्ठ पर 4:45।",
-      "of": "2df8234b",
+      "t": "**Activity bus से तालमेल**, इसलिए स्कूल के बाद की गतिविधियों में हिस्सा लेने के लिए बच्चे को लेने के समय गाड़ी होना ज़रूरी नहीं है। Lower School की बस 4:30 पर निकलती है, और बाद की बसें 5:30 और 6:00 पर।",
+      "of": "7069f0d2",
       "at": [
         "charlotte-latin:verdict.strengths[7]"
       ]
@@ -1879,22 +1873,22 @@
       ]
     },
     {
-      "t": "**स्कूल के पृष्ठ छुट्टी के अलग-अलग समय बताते हैं**, इसलिए अपने बच्चे का समय पक्का कर लें। कीमत की दो पंक्तियाँ भी उस पैटर्न से हटकर हैं जिस पर बाकी हर पंक्ति चलती है।",
-      "of": "32a454de",
+      "t": "**कीमत की दो पंक्तियाँ उस पैटर्न से हटकर हैं** जिस पर बाकी हर पंक्ति चलती है, इसलिए वे कीमतें पक्की कर लें।",
+      "of": "2980b14e",
       "at": [
         "charlotte-latin:verdict.watchouts[7]"
       ]
     },
     {
-      "t": "बच्चा Middle School पहुँच जाने के बाद स्कूल के बाद पर्यवेक्षण के हमारे पास क्या विकल्प हैं? छुट्टी (3:20 या 3:30) और 5:30 की activity bus के बीच कुछ है भी?",
-      "of": "fc2df58e",
+      "t": "बच्चा Middle School पहुँच जाने के बाद स्कूल के बाद पर्यवेक्षण के हमारे पास क्या विकल्प हैं? 3:10 की छुट्टी और 5:30 की activity bus के बीच कुछ है भी?",
+      "of": "1c378bb6",
       "at": [
         "charlotte-latin:verdict.checklist[0]"
       ]
     },
     {
-      "t": "कृपया कक्षा 1–5 की असली छुट्टी का समय बताएँ — 2:55 या 3:05? Lower School की activity bus 4:30 पर है या 4:45 पर? आपके दोनों Transportation पृष्ठ आपस में मेल नहीं खाते।",
-      "of": "710281ac",
+      "t": "Lower School की activity bus 4:30 पर निकलती है या 4:45 पर? बस का FAQ 4:30 कहता है, और Transportation पेज 4:45।",
+      "of": "f464885b",
       "at": [
         "charlotte-latin:verdict.checklist[1]"
       ]

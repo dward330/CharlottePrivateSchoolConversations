@@ -1169,6 +1169,7 @@
       "pm": "PM",
       "notStated": "NO INDICADO",
       "morningOnly": "SOLO POR LA MAÑANA",
+      "afternoonOnly": "SOLO POR LA TARDE",
       "askSchool": "PREGUNTE A LA ESCUELA"
     },
     "legend": {
@@ -1181,7 +1182,11 @@
       "onRoutes": "en las rutas de autobús",
       "withStop": "vecindario con parada",
       "both": "ambos",
-      "atSchool": "en la escuela: horas de llegada y de salida"
+      "atSchool": "en la escuela: horas de llegada y de salida",
+      "leavesStop": "el autobús sale de su parada",
+      "leavesSchool": "el autobús sale de la escuela",
+      "reachesSchool": "hora en que el autobús de la mañana llega a la escuela",
+      "reachesStop": "hora en que el autobús llega a su parada"
     },
     "yourStop": "Tu parada",
     "routes_one": "{{count}} ruta",
@@ -1213,6 +1218,35 @@
         "askSchool": "Recogida a las {{pickup}}. El regreso de la tarde no está claro, pregunte a la escuela.",
         "pickup": "Recogida a las {{pickup}}.",
         "dropoff": "Regreso a las {{dropoff}}."
+      }
+    },
+    "departures": {
+      "yourRider": "Su pasajero",
+      "allGrades": "Todos los grados",
+      "routeAndStop": "Ruta y parada",
+      "atSchool": "En la escuela",
+      "morning": "Mañana",
+      "morningSub": "sale de su parada, a.m.",
+      "dismissal": "Fin del día",
+      "dismissalSub": "sale de la escuela, p.m.",
+      "activity": "Actividades",
+      "activitySub": "sale de la escuela, p.m.",
+      "tally_one": "{{count}} parada",
+      "tally_many": "{{count}} de paradas",
+      "tally_other": "{{count}} paradas",
+      "tallyMorning_one": "{{count}} parada",
+      "tallyMorning_many": "{{count}} de paradas, del primer autobús al último",
+      "tallyMorning_other": "{{count}} paradas, del primer autobús al último",
+      "shared_one": "{{count}} parada",
+      "shared_many": "Las {{count}} de paradas",
+      "shared_other": "Las {{count}} paradas",
+      "sharedSub": "Los mismos autobuses todos los días",
+      "hint": "Una línea que cruza una columna vacía indica que no hay autobús a esa hora.",
+      "sr": {
+        "stop": "Ruta {{route}}, {{stop}}.",
+        "leavesStop": "Sale de esta parada: {{times}}.",
+        "leavesSchool": "Sale de la escuela: {{times}}.",
+        "timeFor": "{{time}} para {{grades}}"
       }
     },
     "places": {

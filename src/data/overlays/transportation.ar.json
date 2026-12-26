@@ -21,6 +21,7 @@
       "of": "863cd7a1",
       "at": [
         "providence-day:stats[0].label",
+        "charlotte-latin:stats[0].label",
         "cannon:stats[0].label"
       ]
     },
@@ -51,7 +52,10 @@
       "of": "eebd6470",
       "at": [
         "providence-day:stats[2].value",
-        "providence-day:late.entries[0].chip.when"
+        "providence-day:late.entries[0].chip.when",
+        "charlotte-latin:stats[2].value",
+        "charlotte-latin:routes.departures.leavesSchool[4].time",
+        "charlotte-latin:late.entries[1].chip.when"
       ]
     },
     {
@@ -76,6 +80,7 @@
         "providence-day:stats[3].value",
         "providence-day:routes.pickups.rows[8].pickup",
         "providence-day:carpool.cells[0].value",
+        "charlotte-latin:carpool.cells[0].value",
         "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
         "cannon:carpool.cells[0].value"
       ]
@@ -139,6 +144,8 @@
       "of": "e0c93fdd",
       "at": [
         "providence-day:routes.pickups.rows[2].pickup",
+        "charlotte-latin:routes.departures.groups[0].rows[4].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[5].mornings[0].time",
         "charlotte-country-day:routes.groups[0].rows[2].stops[0].time"
       ]
     },
@@ -164,6 +171,8 @@
       "at": [
         "providence-day:routes.pickups.rows[3].pickup",
         "providence-day:routes.pickups.rows[4].pickup",
+        "charlotte-latin:routes.departures.groups[0].rows[6].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[7].mornings[0].time",
         "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
       ]
     },
@@ -195,6 +204,8 @@
       "at": [
         "providence-day:routes.pickups.rows[5].pickup",
         "providence-day:routes.pickups.rows[6].pickup",
+        "charlotte-latin:routes.departures.groups[0].rows[8].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[9].mornings[0].time",
         "charlotte-country-day:routes.groups[0].rows[0].stops[0].time",
         "charlotte-country-day:routes.groups[0].rows[1].stops[1].time",
         "charlotte-country-day:routes.groups[0].rows[4].stops[2].time",
@@ -248,6 +259,13 @@
       "of": "1f19b445",
       "at": [
         "providence-day:routes.pickups.rows[7].pickup",
+        "charlotte-latin:routes.departures.groups[0].rows[3].mornings[1].time",
+        "charlotte-latin:routes.departures.groups[0].rows[5].mornings[1].time",
+        "charlotte-latin:routes.departures.groups[0].rows[8].mornings[1].time",
+        "charlotte-latin:routes.departures.groups[0].rows[9].mornings[1].time",
+        "charlotte-latin:routes.departures.groups[0].rows[10].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[11].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[12].mornings[0].time",
         "charlotte-country-day:routes.groups[0].rows[2].stops[1].time",
         "charlotte-country-day:routes.groups[0].rows[3].stops[0].time"
       ]
@@ -349,6 +367,7 @@
       "of": "d9077902",
       "at": [
         "providence-day:cost.cells[4].title",
+        "charlotte-latin:cost.cells[6].title",
         "cannon:cost.cells[7].title"
       ]
     },
@@ -405,7 +424,9 @@
       "t": "6:00 مساءً",
       "of": "62fb090c",
       "at": [
-        "providence-day:late.entries[2].chip.when"
+        "providence-day:late.entries[2].chip.when",
+        "charlotte-latin:routes.departures.leavesSchool[5].time",
+        "charlotte-latin:late.entries[2].chip.when"
       ]
     },
     {
@@ -497,7 +518,8 @@
       "t": "قائمة انتظار",
       "of": "786cc3a8",
       "at": [
-        "providence-day:signup.entries[1].chip.word"
+        "providence-day:signup.entries[1].chip.word",
+        "charlotte-latin:signup.entries[3].chip.word"
       ]
     },
     {
@@ -582,6 +604,7 @@
       "of": "d04dc443",
       "at": [
         "providence-day:signup.entries[5].chip.word",
+        "charlotte-latin:signup.entries[6].chip.word",
         "charlotte-country-day:signup.entries[5].chip.word",
         "cannon:signup.entries[5].chip.word"
       ]
@@ -591,6 +614,7 @@
       "of": "89a0df01",
       "at": [
         "providence-day:signup.entries[5].title",
+        "charlotte-latin:signup.entries[6].title",
         "charlotte-country-day:signup.entries[5].title",
         "cannon:signup.entries[5].title"
       ]
@@ -687,7 +711,8 @@
       "t": "انتهاء الصفوف 1–5",
       "of": "fa24de7b",
       "at": [
-        "providence-day:carpool.cells[4].title"
+        "providence-day:carpool.cells[4].title",
+        "charlotte-latin:carpool.cells[4].title"
       ]
     },
     {
@@ -715,7 +740,8 @@
       "t": "3:10 مساءً",
       "of": "019c092c",
       "at": [
-        "providence-day:carpool.cells[5].value"
+        "providence-day:carpool.cells[5].value",
+        "charlotte-latin:carpool.cells[5].value"
       ]
     },
     {
@@ -729,7 +755,8 @@
       "t": "صفّ السيارات",
       "of": "44d38447",
       "at": [
-        "providence-day:carpool.cells[6].title"
+        "providence-day:carpool.cells[6].title",
+        "charlotte-latin:carpool.cells[10].title"
       ]
     },
     {
@@ -751,6 +778,7 @@
       "of": "a2697e17",
       "at": [
         "providence-day:carpool.cells[7].title",
+        "charlotte-latin:carpool.cells[11].title",
         "charlotte-country-day:carpool.cells[9].title",
         "cannon:carpool.cells[9].title"
       ]
@@ -783,6 +811,7 @@
       "of": "12e85596",
       "at": [
         "providence-day:ask.headline",
+        "charlotte-latin:ask.headline",
         "charlotte-country-day:ask.headline",
         "cannon:ask.headline"
       ]
@@ -862,7 +891,856 @@
       "t": "25 ديسمبر 2026",
       "of": "bee983c5",
       "at": [
-        "providence-day:ask.asOf"
+        "providence-day:ask.asOf",
+        "charlotte-latin:ask.asOf"
+      ]
+    },
+    {
+      "t": "الوصول إلى Charlotte Latin: يخدم 21 خط حافلات محطاتٍ تمتد من Charlotte Country Club إلى Ballantyne وWaxhaw. وتغادر حافلات الأنشطة المدرسة عند 4:30 مساءً و5:30 مساءً و6:00 مساءً.",
+      "of": "bd60a340",
+      "at": [
+        "charlotte-latin:lead.strong"
+      ]
+    },
+    {
+      "t": "تسجّل العائلات عبر الإنترنت كل عام، بحسب أسبقية التسجيل. وقد أُغلق التسجيل لعام 2026–27 في 5 يونيو.",
+      "of": "abe50609",
+      "at": [
+        "charlotte-latin:lead.muted"
+      ]
+    },
+    {
+      "t": "يعمل 20 منها في بداية اليوم الدراسي أو نهايته؛ وواحد لحافلات الأنشطة فقط",
+      "of": "6e57acaf",
+      "at": [
+        "charlotte-latin:stats[0].note"
+      ]
+    },
+    {
+      "t": "ذهابًا وإيابًا، لكل راكب",
+      "of": "a2f3862f",
+      "at": [
+        "charlotte-latin:stats[1].label"
+      ]
+    },
+    {
+      "t": "لعام 2026–27، والسعر نفسه في كل محطة؛ ولاتّجاه واحد $950",
+      "of": "c9da6cd6",
+      "at": [
+        "charlotte-latin:stats[1].note"
+      ]
+    },
+    {
+      "t": "حافلة الأنشطة، الصفوف 6–12",
+      "of": "bb31a732",
+      "at": [
+        "charlotte-latin:stats[2].label"
+      ]
+    },
+    {
+      "t": "تغادر أخرى عند 6:00 مساءً؛ وتغادر حافلة Lower School عند 4:30 مساءً",
+      "of": "8175f30e",
+      "at": [
+        "charlotte-latin:stats[2].note"
+      ]
+    },
+    {
+      "t": "5 يونيو",
+      "of": "8cd3e13e",
+      "at": [
+        "charlotte-latin:stats[3].value",
+        "charlotte-latin:signup.entries[1].chip.when",
+        "charlotte-country-day:stats[3].value",
+        "charlotte-country-day:signup.entries[1].chip.when"
+      ]
+    },
+    {
+      "t": "الموعد النهائي للتسجيل لعام 2026–27",
+      "of": "0b09085c",
+      "at": [
+        "charlotte-latin:stats[3].label"
+      ]
+    },
+    {
+      "t": "فُتح التسجيل في 18 مايو",
+      "of": "f55bc4b9",
+      "at": [
+        "charlotte-latin:stats[3].note"
+      ]
+    },
+    {
+      "t": "لدى Charlotte Latin عدد 21 خط حافلات. ابحث عن محطتك لترى متى تغادرها الحافلة صباحًا، ومتى تغادر الحافلات المتجهة إليها المدرسة بعد الظهر.",
+      "of": "a9e61e00",
+      "at": [
+        "charlotte-latin:routes.headline"
+      ]
+    },
+    {
+      "t": "Lower School، TK–5",
+      "of": "8efaf99b",
+      "at": [
+        "charlotte-latin:routes.departures.riders[0].name"
+      ]
+    },
+    {
+      "t": "Middle School وUpper School، 6–12",
+      "of": "b916373b",
+      "at": [
+        "charlotte-latin:routes.departures.riders[1].name"
+      ]
+    },
+    {
+      "t": "1:30 مساءً",
+      "of": "066685d4",
+      "at": [
+        "charlotte-latin:routes.departures.leavesSchool[0].time",
+        "charlotte-latin:carpool.cells[3].value"
+      ]
+    },
+    {
+      "t": "3:05 مساءً",
+      "of": "0268d446",
+      "at": [
+        "charlotte-latin:routes.departures.leavesSchool[1].time",
+        "charlotte-country-day:late.entries[1].chip.when"
+      ]
+    },
+    {
+      "t": "3:20 مساءً",
+      "of": "041d3c75",
+      "at": [
+        "charlotte-latin:routes.departures.leavesSchool[2].time",
+        "charlotte-country-day:routes.groups[1].rows[1].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[2].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[3].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[4].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[5].stops[0].time"
+      ]
+    },
+    {
+      "t": "4:30 مساءً",
+      "of": "d0bd8abf",
+      "at": [
+        "charlotte-latin:routes.departures.leavesSchool[3].time",
+        "charlotte-latin:late.entries[0].chip.when"
+      ]
+    },
+    {
+      "t": "محطات لها حافلة صباحية",
+      "of": "caec231b",
+      "at": [
+        "charlotte-latin:routes.departures.groups[0].name"
+      ]
+    },
+    {
+      "t": "6:45 صباحًا",
+      "of": "08435fbc",
+      "at": [
+        "charlotte-latin:routes.departures.groups[0].rows[0].mornings[0].time",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[0].time"
+      ]
+    },
+    {
+      "t": "7:05 صباحًا",
+      "of": "dae0fe87",
+      "at": [
+        "charlotte-latin:routes.departures.groups[0].rows[1].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[2].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[3].mornings[0].time",
+        "charlotte-country-day:routes.groups[0].rows[1].stops[0].time"
+      ]
+    },
+    {
+      "t": "محطة صباحية. اسأل المدرسة عن العنوان الصحيح.",
+      "of": "de4e71d6",
+      "at": [
+        "charlotte-latin:routes.departures.groups[0].rows[2].detail"
+      ]
+    },
+    {
+      "t": "محطات بعد الظهر فقط",
+      "of": "3c4b8859",
+      "at": [
+        "charlotte-latin:routes.departures.groups[1].name"
+      ]
+    },
+    {
+      "t": "محطة بعد الظهر",
+      "of": "00767eb5",
+      "at": [
+        "charlotte-latin:routes.departures.groups[1].rows[0].detail"
+      ]
+    },
+    {
+      "t": "بجانب Mint Museum، بالقرب من Hempstead Pl.",
+      "of": "157054f6",
+      "at": [
+        "charlotte-latin:routes.departures.groups[1].rows[2].detail"
+      ]
+    },
+    {
+      "t": "محطات Walk-Up Only (سيرًا على الأقدام فقط)",
+      "of": "f06dc351",
+      "at": [
+        "charlotte-latin:routes.departures.groups[2].name"
+      ]
+    },
+    {
+      "t": "لا يجوز القدوم بالسيارة إلى هذه المحطات لاصطحاب راكب، ويجب أن يرافق شخص بالغ ركاب Lower School سيرًا إلى المنزل.",
+      "of": "297a4020",
+      "at": [
+        "charlotte-latin:routes.departures.groups[2].note"
+      ]
+    },
+    {
+      "t": "في Arbor Way عند تقاطع Silver Bell Dr.",
+      "of": "a552aef0",
+      "at": [
+        "charlotte-latin:routes.departures.groups[2].rows[4].detail"
+      ]
+    },
+    {
+      "t": "* تنقل حافلات 3:20 مساءً أيضًا ركاب Lower School الذين ينتظرون أخًا أو أختًا أكبر في Fly Zone. وFly Zone مجانية، ويشرف عليها معلّمو Lower School.",
+      "of": "2cc851bd",
+      "at": [
+        "charlotte-latin:routes.departures.starNote"
+      ]
+    },
+    {
+      "t": "متى تصل كل حافلة إلى المدرسة صباحًا، ومتى تصل إلى كل محطة بعد الظهر؟",
+      "of": "0d3891b4",
+      "at": [
+        "charlotte-latin:routes.departures.arrivals.question"
+      ]
+    },
+    {
+      "t": "قد تتغيّر الخطوط والأوقات. ويحتاج كل خط إلى 14 راكبًا على الأقل، وقد تُدمج بعض الخطوط أو تُلغى. ويجب أن يكون ركاب الصباح في مقاعدهم قبل مغادرة الحافلة بخمس دقائق. وتقول المدرسة إنها لا تستطيع ضمان أوقات الوصول بعد الظهر.",
+      "of": "b4d91c03",
+      "at": [
+        "charlotte-latin:routes.note"
+      ]
+    },
+    {
+      "t": "تكلّف سنة كاملة من الذهاب والإياب $1,900 في 2026–27، أيًّا كانت المحطة التي تستخدمها. ويكلّف الاتّجاه الواحد $950.",
+      "of": "3a121ac3",
+      "at": [
+        "charlotte-latin:cost.headline"
+      ]
+    },
+    {
+      "t": "ذهابًا وإيابًا",
+      "of": "7ea0552e",
+      "at": [
+        "charlotte-latin:cost.cells[0].title"
+      ]
+    },
+    {
+      "t": "لكل راكب في 2026–27. والسعر هو نفسه في كل محطة.",
+      "of": "101fb801",
+      "at": [
+        "charlotte-latin:cost.cells[0].text"
+      ]
+    },
+    {
+      "t": "اتّجاه واحد",
+      "of": "e84abc9c",
+      "at": [
+        "charlotte-latin:cost.cells[1].title"
+      ]
+    },
+    {
+      "t": "لكل راكب في 2026–27.",
+      "of": "4e96af46",
+      "at": [
+        "charlotte-latin:cost.cells[1].text"
+      ]
+    },
+    {
+      "t": "حافلة الأنشطة الرياضية",
+      "of": "f930f00d",
+      "at": [
+        "charlotte-latin:cost.cells[2].title"
+      ]
+    },
+    {
+      "t": "لكل موسم رياضي في 2026–27، لطلاب Middle School وUpper School الذين ليس لديهم مقعد ذهاب وإياب. وتعطي المدرسة إجابتين بشأن ركاب بعد الظهر في اتّجاه واحد، فاسأل.",
+      "of": "d9af0579",
+      "at": [
+        "charlotte-latin:cost.cells[2].text"
+      ]
+    },
+    {
+      "t": "حافلة Talons أو الأنشطة الإثرائية",
+      "of": "bfb42b18",
+      "at": [
+        "charlotte-latin:cost.cells[3].title"
+      ]
+    },
+    {
+      "t": "لكل دورة في 2026–27، للطلاب الذين ليس لديهم مقعد ذهاب وإياب.",
+      "of": "c50bd3f6",
+      "at": [
+        "charlotte-latin:cost.cells[3].text"
+      ]
+    },
+    {
+      "t": "حافلة التدريب على المسرحيات",
+      "of": "b336eb9a",
+      "at": [
+        "charlotte-latin:cost.cells[4].title"
+      ]
+    },
+    {
+      "t": "لكل مسرحية في Upper School أو Lower School في 2026–27، للطلاب الذين ليس لديهم مقعد ذهاب وإياب. ورسم مسرحية Middle School هو $160.",
+      "of": "2cfe297f",
+      "at": [
+        "charlotte-latin:cost.cells[4].text"
+      ]
+    },
+    {
+      "t": "الإخوة والأخوات",
+      "of": "7f3fce6e",
+      "at": [
+        "charlotte-latin:cost.cells[5].title"
+      ]
+    },
+    {
+      "t": "تذكر صفحات الحافلات سعرًا واحدًا لكل راكب، ولا تذكر سعرًا أقل للطفل الثاني.",
+      "of": "620a3b41",
+      "at": [
+        "charlotte-latin:cost.cells[5].text"
+      ]
+    },
+    {
+      "t": "هل أجرة الحافلة أقل للطفل الثاني؟",
+      "of": "96aa818e",
+      "at": [
+        "charlotte-latin:cost.cells[5].question"
+      ]
+    },
+    {
+      "t": "تدرج المدرسة الحافلة ضمن تكاليفها الاختيارية. ولا تذكر ما إذا كان يمكن أن تساعد المساعدات المالية في دفعها.",
+      "of": "86729487",
+      "at": [
+        "charlotte-latin:cost.cells[6].text"
+      ]
+    },
+    {
+      "t": "هل يمكن أن تساعد المساعدات المالية في دفع تكلفة الحافلة؟",
+      "of": "b97df2b8",
+      "at": [
+        "charlotte-latin:cost.cells[6].question"
+      ]
+    },
+    {
+      "t": "يُدفع رسم الحافلة كاملًا ببطاقة ائتمان عند التسجيل. وإذا كان طفلك في Upper School سيحصل على رخصة القيادة قبل يناير 2027، فسجّله للسنة كاملة. ويمكنك بعدها طلب استرداد رسم نصف سنة.",
+      "of": "96766bfd",
+      "at": [
+        "charlotte-latin:cost.note"
+      ]
+    },
+    {
+      "t": "تغادر حافلات الأنشطة المدرسة عند 4:30 مساءً لـ Lower School، وعند 5:30 مساءً و6:00 مساءً للصفوف 6–12.",
+      "of": "408811e0",
+      "at": [
+        "charlotte-latin:late.headline"
+      ]
+    },
+    {
+      "t": "حافلة أنشطة Lower School",
+      "of": "2f9513dd",
+      "at": [
+        "charlotte-latin:late.entries[0].title"
+      ]
+    },
+    {
+      "t": "من TK إلى الصف 5. وتتوقف في Trinity Presbyterian وCornwell Center وMuseum Place بجانب Mint Museum.",
+      "of": "06e7aebf",
+      "at": [
+        "charlotte-latin:late.entries[0].text"
+      ]
+    },
+    {
+      "t": "Middle School وUpper School",
+      "of": "2ca1711b",
+      "at": [
+        "charlotte-latin:late.entries[1].title"
+      ]
+    },
+    {
+      "t": "تغادر ثلاث حافلات في هذا الوقت، واحدة لكل من تلك المحطات الثلاث. وقد تكون المقاعد محدودة، فقد يحتاج بعض الركاب إلى حافلة 6:00 مساءً.",
+      "of": "cf7b9449",
+      "at": [
+        "charlotte-latin:late.entries[1].text"
+      ]
+    },
+    {
+      "t": "Middle School وUpper School، آخر حافلة",
+      "of": "15950281",
+      "at": [
+        "charlotte-latin:late.entries[2].title"
+      ]
+    },
+    {
+      "t": "تتوقف حافلة واحدة في Trinity Presbyterian أولًا ثم في Cornwell Center. ولا تذهب إلى Museum Place.",
+      "of": "1297f2e3",
+      "at": [
+        "charlotte-latin:late.entries[2].text"
+      ]
+    },
+    {
+      "t": "من يركب",
+      "of": "e5795e8c",
+      "at": [
+        "charlotte-latin:late.entries[3].chip.word"
+      ]
+    },
+    {
+      "t": "أي طالب في نشاط بعد الدوام",
+      "of": "e51053ee",
+      "at": [
+        "charlotte-latin:late.entries[3].title"
+      ]
+    },
+    {
+      "t": "يمكن للطلاب التسجيل حتى إن لم يستخدموا خطًا عاديًا. ويُحتسب Hawks’ Club.",
+      "of": "b558cd5b",
+      "at": [
+        "charlotte-latin:late.entries[3].text"
+      ]
+    },
+    {
+      "t": "الرياضة",
+      "of": "bb714a3a",
+      "at": [
+        "charlotte-latin:late.entries[4].chip.word"
+      ]
+    },
+    {
+      "t": "سجّل كل موسم",
+      "of": "2b0ad697",
+      "at": [
+        "charlotte-latin:late.entries[4].title"
+      ]
+    },
+    {
+      "t": "يسجّل رياضيو Middle School وUpper School من جديد لكل موسم رياضي. وقد بدأ التسجيل لحافلات الخريف في 1 أغسطس.",
+      "of": "9e4d7d71",
+      "at": [
+        "charlotte-latin:late.entries[4].text"
+      ]
+    },
+    {
+      "t": "الأولوية",
+      "of": "2b99c2c9",
+      "at": [
+        "charlotte-latin:late.entries[5].chip.word"
+      ]
+    },
+    {
+      "t": "ركاب بعد الظهر المنتظمون يختارون أولًا",
+      "of": "6fb2208b",
+      "at": [
+        "charlotte-latin:late.entries[5].title"
+      ]
+    },
+    {
+      "t": "الطلاب الذين دفعوا بالفعل رسم خط بعد الظهر يختارون أولًا خط حافلة الأنشطة ووقتها.",
+      "of": "b3cbac28",
+      "at": [
+        "charlotte-latin:late.entries[5].text"
+      ]
+    },
+    {
+      "t": "أُغلق التسجيل لعام 2026–27 في 5 يونيو. ومُنحت المقاعد بحسب أسبقية التسجيل، وتسجّل العائلات من جديد كل عام.",
+      "of": "0431aedf",
+      "at": [
+        "charlotte-latin:signup.headline"
+      ]
+    },
+    {
+      "t": "18 مايو",
+      "of": "30289853",
+      "at": [
+        "charlotte-latin:signup.entries[0].chip.when"
+      ]
+    },
+    {
+      "t": "فُتح التسجيل",
+      "of": "0f706571",
+      "at": [
+        "charlotte-latin:signup.entries[0].title"
+      ]
+    },
+    {
+      "t": "عبر الإنترنت، عند 8:00 مساءً.",
+      "of": "5bfac284",
+      "at": [
+        "charlotte-latin:signup.entries[0].text"
+      ]
+    },
+    {
+      "t": "أُغلق التسجيل",
+      "of": "a60e3028",
+      "at": [
+        "charlotte-latin:signup.entries[1].title"
+      ]
+    },
+    {
+      "t": "عند 5:00 مساءً، للعام الدراسي 2026–27.",
+      "of": "c64c57df",
+      "at": [
+        "charlotte-latin:signup.entries[1].text"
+      ]
+    },
+    {
+      "t": "سنة كاملة",
+      "of": "01a45c05",
+      "at": [
+        "charlotte-latin:signup.entries[2].chip.word"
+      ]
+    },
+    {
+      "t": "خمسة أيام في الأسبوع، طوال العام",
+      "of": "5980176d",
+      "at": [
+        "charlotte-latin:signup.entries[2].title"
+      ]
+    },
+    {
+      "t": "كان التسجيل لعام 2026–27 من الاثنين إلى الجمعة فقط، وللسنة كاملة.",
+      "of": "0ca7609a",
+      "at": [
+        "charlotte-latin:signup.entries[2].text"
+      ]
+    },
+    {
+      "t": "إذا كان خطك ممتلئًا",
+      "of": "e1bf5d29",
+      "at": [
+        "charlotte-latin:signup.entries[3].title"
+      ]
+    },
+    {
+      "t": "سجّل في خيارك الثاني، وانضم إلى قائمة الانتظار لخيارك الأول.",
+      "of": "9ebb36bc",
+      "at": [
+        "charlotte-latin:signup.entries[3].text"
+      ]
+    },
+    {
+      "t": "التنبيهات",
+      "of": "96c8083e",
+      "at": [
+        "charlotte-latin:signup.entries[4].chip.word"
+      ]
+    },
+    {
+      "t": "انضم إلى تطبيق Remind",
+      "of": "6b802204",
+      "at": [
+        "charlotte-latin:signup.entries[4].title"
+      ]
+    },
+    {
+      "t": "يجب على أولياء أمور ركاب الحافلات التسجيل في Remind، وهو التطبيق الذي ترسل المدرسة عبره تنبيهات الحافلات.",
+      "of": "0150d574",
+      "at": [
+        "charlotte-latin:signup.entries[4].text"
+      ]
+    },
+    {
+      "t": "تأخّر الحافلة",
+      "of": "fbdcb023",
+      "at": [
+        "charlotte-latin:signup.entries[5].chip.word"
+      ]
+    },
+    {
+      "t": "تأخّر الحافلة عذر مقبول",
+      "of": "b758efa9",
+      "at": [
+        "charlotte-latin:signup.entries[5].title"
+      ]
+    },
+    {
+      "t": "يُعذر الطالب الذي يصل إلى المدرسة متأخرًا بسبب تأخّر الحافلة.",
+      "of": "72e87510",
+      "at": [
+        "charlotte-latin:signup.entries[5].text"
+      ]
+    },
+    {
+      "t": "CLS Transportation، transportation@charlottelatin.org.",
+      "of": "2f731115",
+      "at": [
+        "charlotte-latin:signup.entries[6].text"
+      ]
+    },
+    {
+      "t": "يبدأ Lower School عند 7:55 صباحًا، ويبدأ Middle School وUpper School عند 8:15 صباحًا. وينتهي اليوم بين 1:30 مساءً و3:10 مساءً، بحسب الصف.",
+      "of": "a3092dc8",
+      "at": [
+        "charlotte-latin:carpool.headline"
+      ]
+    },
+    {
+      "t": "فتح المكتبة",
+      "of": "308ca1d1",
+      "at": [
+        "charlotte-latin:carpool.cells[0].title"
+      ]
+    },
+    {
+      "t": "وهي مفتوحة لطلاب جميع الأقسام.",
+      "of": "6d150b6a",
+      "at": [
+        "charlotte-latin:carpool.cells[0].text"
+      ]
+    },
+    {
+      "t": "بداية Lower School",
+      "of": "255fefa7",
+      "at": [
+        "charlotte-latin:carpool.cells[1].title"
+      ]
+    },
+    {
+      "t": "7:55 صباحًا",
+      "of": "b3006698",
+      "at": [
+        "charlotte-latin:carpool.cells[1].value"
+      ]
+    },
+    {
+      "t": "من TK إلى الصف 5.",
+      "of": "041f7999",
+      "at": [
+        "charlotte-latin:carpool.cells[1].text"
+      ]
+    },
+    {
+      "t": "بداية Middle School وUpper School",
+      "of": "91273c13",
+      "at": [
+        "charlotte-latin:carpool.cells[2].title"
+      ]
+    },
+    {
+      "t": "8:15 صباحًا",
+      "of": "d8fb61e5",
+      "at": [
+        "charlotte-latin:carpool.cells[2].value"
+      ]
+    },
+    {
+      "t": "الصفوف 6–12.",
+      "of": "3c409c1f",
+      "at": [
+        "charlotte-latin:carpool.cells[2].text"
+      ]
+    },
+    {
+      "t": "انتهاء TK ورياض الأطفال",
+      "of": "b979f67a",
+      "at": [
+        "charlotte-latin:carpool.cells[3].title"
+      ]
+    },
+    {
+      "t": "تغادر أولى حافلات بعد الظهر في الوقت نفسه.",
+      "of": "26af4186",
+      "at": [
+        "charlotte-latin:carpool.cells[3].text"
+      ]
+    },
+    {
+      "t": "2:55 مساءً",
+      "of": "e1f0b916",
+      "at": [
+        "charlotte-latin:carpool.cells[4].value"
+      ]
+    },
+    {
+      "t": "تغادر حافلاتهم عند 3:05 مساءً.",
+      "of": "94b5f03c",
+      "at": [
+        "charlotte-latin:carpool.cells[4].text"
+      ]
+    },
+    {
+      "t": "انتهاء Middle School وUpper School",
+      "of": "dd836346",
+      "at": [
+        "charlotte-latin:carpool.cells[5].title"
+      ]
+    },
+    {
+      "t": "تغادر حافلاتهم عند 3:20 مساءً.",
+      "of": "1abeddbd",
+      "at": [
+        "charlotte-latin:carpool.cells[5].text"
+      ]
+    },
+    {
+      "t": "انتظار أخ أو أخت أكبر",
+      "of": "923350c5",
+      "at": [
+        "charlotte-latin:carpool.cells[6].title"
+      ]
+    },
+    {
+      "t": "يمكن لركاب حافلات Lower School الانتظار مجانًا في Fly Zone، والعودة إلى المنزل معًا في حافلة 3:20 مساءً.",
+      "of": "e6babd97",
+      "at": [
+        "charlotte-latin:carpool.cells[6].text"
+      ]
+    },
+    {
+      "t": "إيجاد من يشاركك التوصيل بالسيارة",
+      "of": "813f48e9",
+      "at": [
+        "charlotte-latin:carpool.cells[7].title"
+      ]
+    },
+    {
+      "t": "يعرض Family Directory في Parent Portal العائلات التي تسكن بالقرب منك.",
+      "of": "5daaaa01",
+      "at": [
+        "charlotte-latin:carpool.cells[7].text"
+      ]
+    },
+    {
+      "t": "موقف سيارات الطلاب",
+      "of": "3b726470",
+      "at": [
+        "charlotte-latin:carpool.cells[8].title"
+      ]
+    },
+    {
+      "t": "تخصّص خريطة الحرم المواقف P3–P4 لطلاب السنة الأخيرة، وP5–P6 لطلاب السنة قبل الأخيرة، وP7 لطلاب الصف العاشر. ويتشارك طلاب السنة الأخيرة مواقفهم مع الموظفين والزوار.",
+      "of": "bf81c765",
+      "at": [
+        "charlotte-latin:carpool.cells[8].text"
+      ]
+    },
+    {
+      "t": "موقف سيارات الزوار",
+      "of": "683e15b9",
+      "at": [
+        "charlotte-latin:carpool.cells[9].title"
+      ]
+    },
+    {
+      "t": "تخصّص خريطة الحرم الموقف P4 لزوار القبول وغيرهم من الزوار.",
+      "of": "ac2720cd",
+      "at": [
+        "charlotte-latin:carpool.cells[9].text"
+      ]
+    },
+    {
+      "t": "تشير الصفحات العامة إلى الاصطحاب بالسيارات من الأمام، لكنها لا تذكر أين يصعد طلاب كل قسم ولا كيف يعمل الصفّ.",
+      "of": "472d2f21",
+      "at": [
+        "charlotte-latin:carpool.cells[10].text"
+      ]
+    },
+    {
+      "t": "أين يصعد طلاب كل قسم إلى السيارات، وكيف يعمل الصفّ، وهل نحتاج إلى بطاقة للسيارة؟",
+      "of": "6f90b625",
+      "at": [
+        "charlotte-latin:carpool.cells[10].question"
+      ]
+    },
+    {
+      "t": "لا تذكر الصفحات العامة ما إذا كان يجوز لطلاب الصف التاسع القيادة، ولا ما إذا كان الطلاب يحتاجون إلى تصريح.",
+      "of": "7af297d1",
+      "at": [
+        "charlotte-latin:carpool.cells[11].text"
+      ]
+    },
+    {
+      "t": "هل يجوز لطلاب الصف التاسع القيادة إلى المدرسة؟ وهل يحتاج الطلاب السائقون إلى تصريح وقوف، وكم يكلّف؟",
+      "of": "6e42313d",
+      "at": [
+        "charlotte-latin:carpool.cells[11].question"
+      ]
+    },
+    {
+      "t": "تقول المدرسة إن أوقات انتهاء الدوام قد تتغيّر.",
+      "of": "17fcddeb",
+      "at": [
+        "charlotte-latin:carpool.note"
+      ]
+    },
+    {
+      "t": "متى يُفتح التسجيل للحافلات ومتى يُغلق؟ تذكر الأسئلة الشائعة عن الحافلات من 18 مايو إلى 5 يونيو، لكن موقع التسجيل يذكر من 28 مايو إلى 20 يونيو.",
+      "of": "53f7de92",
+      "at": [
+        "charlotte-latin:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "هل تغادر حافلة أنشطة Lower School عند 4:30 مساءً أم 4:45 مساءً؟ تذكر الأسئلة الشائعة عن الحافلات 4:30، وتذكر صفحة Transportation 4:45.",
+      "of": "be3b7c51",
+      "at": [
+        "charlotte-latin:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "هل ما زالت هناك حافلة عند 2:55 مساءً؟ تشير صفحة Hawks’ Club إلى واحدة، لكن الأسئلة الشائعة عن الحافلات تذكر 3:05.",
+      "of": "871ecb22",
+      "at": [
+        "charlotte-latin:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "أين محطة Freedom Park الصباحية؟ تذكر الأسئلة الشائعة عن الحافلات شارع Maryland Ave، رقم 1332، وتذكر صفحة Transportation شارع East Blvd، رقم 1600.",
+      "of": "444343a9",
+      "at": [
+        "charlotte-latin:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "هل يدفع ركاب بعد الظهر في اتّجاه واحد مقابل حافلة الأنشطة؟ تقول الأسئلة الشائعة عن الحافلات إنهم لا يدفعون، لكن صفحة Transportation تذكر رسمًا لكل من ليس لديه ذهاب وإياب.",
+      "of": "b1660e45",
+      "at": [
+        "charlotte-latin:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "أي الصفوف يمكنها ركوب كل حافلة صباحية؟ فالمدرسة تقصر بعض الأوقات على صفوف معيّنة.",
+      "of": "39e5c9ca",
+      "at": [
+        "charlotte-latin:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "هل يمكن لعائلة جديدة التسجيل للحافلة بعد إغلاق التسجيل؟",
+      "of": "74df4263",
+      "at": [
+        "charlotte-latin:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "متى يُفتح التسجيل للحافلات لعام 2027–28؟",
+      "of": "7db19819",
+      "at": [
+        "charlotte-latin:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "إذا لم يصل خطنا إلى 14 راكبًا، فما خياراتنا، وهل نستردّ أموالنا؟",
+      "of": "abdaaeac",
+      "at": [
+        "charlotte-latin:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "أين ينتظر ركاب حافلات Middle School إذا وصلوا قبل فتح مبناهم؟",
+      "of": "a586aec9",
+      "at": [
+        "charlotte-latin:ask.questions[9]"
       ]
     },
     {
@@ -923,14 +1801,6 @@
       ]
     },
     {
-      "t": "5 يونيو",
-      "of": "8cd3e13e",
-      "at": [
-        "charlotte-country-day:stats[3].value",
-        "charlotte-country-day:signup.entries[1].chip.when"
-      ]
-    },
-    {
       "t": "الموعد النهائي للتسجيل",
       "of": "d7c325fc",
       "at": [
@@ -973,13 +1843,6 @@
       ]
     },
     {
-      "t": "7:05 صباحًا",
-      "of": "dae0fe87",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[1].stops[0].time"
-      ]
-    },
-    {
       "t": "7:35 صباحًا",
       "of": "105516da",
       "at": [
@@ -1015,13 +1878,6 @@
       "of": "1e610eaa",
       "at": [
         "charlotte-country-day:routes.groups[0].rows[4].name"
-      ]
-    },
-    {
-      "t": "6:45 صباحًا",
-      "of": "08435fbc",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[4].stops[0].time"
       ]
     },
     {
@@ -1073,17 +1929,6 @@
       "of": "1360fd59",
       "at": [
         "charlotte-country-day:routes.groups[1].rows[1].name"
-      ]
-    },
-    {
-      "t": "3:20 مساءً",
-      "of": "041d3c75",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[1].stops[0].time",
-        "charlotte-country-day:routes.groups[1].rows[2].stops[0].time",
-        "charlotte-country-day:routes.groups[1].rows[3].stops[0].time",
-        "charlotte-country-day:routes.groups[1].rows[4].stops[0].time",
-        "charlotte-country-day:routes.groups[1].rows[5].stops[0].time"
       ]
     },
     {
@@ -1247,13 +2092,6 @@
       "of": "87371ca1",
       "at": [
         "charlotte-country-day:late.entries[0].text"
-      ]
-    },
-    {
-      "t": "3:05 مساءً",
-      "of": "0268d446",
-      "at": [
-        "charlotte-country-day:late.entries[1].chip.when"
       ]
     },
     {

@@ -51,6 +51,8 @@
       "at": [
         "providence-day:coverage.rows[3].dismissal",
         "providence-day:coverage.rows[4].dismissal",
+        "charlotte-latin:coverage.rows[2].dismissal",
+        "charlotte-latin:coverage.rows[3].dismissal",
         "charlotte-country-day:coverage.rows[3].dismissal",
         "covenant-day:coverage.rows[2].dismissal"
       ]
@@ -1018,18 +1020,10 @@
       ]
     },
     {
-      "t": "ছুটি 2:55 বা 3:05",
-      "of": "2b4e5d6d",
+      "t": "ছুটি 2:55",
+      "of": "32ef5284",
       "at": [
         "charlotte-latin:coverage.rows[1].dismissal"
-      ]
-    },
-    {
-      "t": "ছুটি 3:20 বা 3:30",
-      "of": "14f6a2b4",
-      "at": [
-        "charlotte-latin:coverage.rows[2].dismissal",
-        "charlotte-latin:coverage.rows[3].dismissal"
       ]
     },
     {
@@ -1089,8 +1083,8 @@
       ]
     },
     {
-      "t": "Hawks’ Club ও Admissions পাতায় Lower School-এর জন্য বিকেল 4:30, আর Student Life পাতায় বিকেল 4:45। 5:30 ও সন্ধ্যা 6:00-এর বাস দুটি Middle ও Upper School-এর জন্য",
-      "of": "65187986",
+      "t": "Lower School-এর জন্য বিকেল 4:30। 5:30 ও সন্ধ্যা 6:00-এর বাস দুটি Middle ও Upper School-এর জন্য",
+      "of": "e6875275",
       "at": [
         "charlotte-latin:coverage.facts[2].text"
       ]
@@ -1110,22 +1104,22 @@
       ]
     },
     {
-      "t": "Transportation-এর দুটি পাতা",
-      "of": "025194ad",
+      "t": "বিকেলের বাস",
+      "of": "f0963455",
       "at": [
         "charlotte-latin:coverage.facts[4].label"
       ]
     },
     {
-      "t": "Student Life পাতায় সকালের বাসের সময় 7:00–7:25। এতে বিকেলের সময় গ্রেড 1–5-এর জন্য 3:05 এবং Middle ও Upper School-এর জন্য 3:20। Admissions পাতায় দেওয়া সকাল 7:00–7:20, দুপুর 2:55 ও বিকেল 3:30।",
-      "of": "6989102f",
+      "t": "TK ও Kindergarten-এর বাস ছাড়ে দুপুর 1:30-এ, যখন তাদের দিন শেষ হয়। গ্রেড 1–5-এর বাস ছাড়ে বিকেল 3:05-এ আর Middle ও Upper School-এর বাস বিকেল 3:20-এ, তাদের ক্লাস শেষ হওয়ার দশ মিনিট পরে। Hawks’ Club-এ থাকা TK ও Kindergarten-এর শিক্ষার্থীরা 3:05-এর বাসে যেতে পারে",
+      "of": "1c570600",
       "at": [
         "charlotte-latin:coverage.facts[4].text"
       ]
     },
     {
-      "t": "স্কুলের দুটি Transportation পাতার তথ্যে মিল নেই; পড়া হয়েছে 2026-11-22 (পরিকল্পনা consistency4 LAT-T2)। /student-life/transportation: সকাল 7:00–7:25; \"TK-K Hawks Club students and Grades 1-5\"-এর জন্য **3:05**; Flyzone, Middle ও Upper School-এর জন্য 3:20; Lower School-এর কার্যক্রম বাস 4:45। /admissions/transportation: 7:00–7:20; **2:55**; 3:30; 4:30। দুটিতেই বাস ছাড়ার সময় ছাপা। Hawks’ Club ব্যবহার করে 2:55 (যে সংখ্যার ওপর দামের তালিকাটি গড়া) এবং 4:30-এর একটি বাস। বারগুলো আঁকা হয়েছে 2:55 ও 3:20 ধরে; কোনোটিকে সঠিক বলে বেছে নেওয়া হয়নি। জুলাইয়ের নথিতে থাকা 3:10 (অনুসন্ধান ফলাফলের একটি অংশ থেকে) ও 3:25 দুই পাতার কোনোটিতেই নেই।",
-      "of": "7e6ff722",
+      "t": "ছুটির সময়গুলো 2026–27-এর Bus Transportation FAQ থেকে নেওয়া (পড়া হয়েছে 2026-12-25, পরিকল্পনা transportlatin): গ্রেড 1–5 **2:55**-এ, Middle ও Upper School **3:10**-এ। এতে বাসের সময় 3:05 ও 3:20, তাই পুরোনো \"2:55 or 3:05\" দুটিকে মিশিয়ে ফেলেছিল। Hawks’ Club-এর পাতাও বলে 2:55। Student Life-এর Transportation পাতা এখনো Lower School-এর কার্যক্রম বাসের সময় দেয় 4:45, যেখানে FAQ ও Hawks’ Club বলে 4:30; ব্যবহারকারী 4:30 বেছে নিয়েছেন। Admissions-এর Transportation পাতাটি গত বছরের (2025-26-এর ফি, 2:55 ও 3:30), তাই সেটি আর সূত্র হিসেবে দেওয়া হয় না।",
+      "of": "ebe589fe",
       "at": [
         "charlotte-latin:coverage.flags[0].text"
       ]
@@ -1138,8 +1132,8 @@
       ]
     },
     {
-      "t": "স্কুলের আগে দেখাশোনার কোনো ব্যবস্থা স্কুল তালিকায় দেখায় না। সকালে লাইব্রেরি খোলে 7:30-এ। সকালের বাসের সময়সীমা Student Life-এর Transportation পাতায় শেষ হয় 7:25-এ, আর Admissions-এর পাতায় 7:20-এ।",
-      "of": "af79ce8d",
+      "t": "স্কুলের আগে দেখাশোনার কোনো ব্যবস্থা স্কুল তালিকায় দেখায় না। সকালে লাইব্রেরি খোলে 7:30-এ। সকালের শেষ বাসগুলো তাদের স্টপ ছাড়ে 7:25-এ।",
+      "of": "bc8fab3f",
       "at": [
         "charlotte-latin:coverage.flags[2].text"
       ]
@@ -1438,8 +1432,8 @@
       ]
     },
     {
-      "t": "সামনের carpool, আবার Hawks’ Club-এ ফেরা, বা Lower School বাস। Hawks’ Club ও Admissions পাতায় সেই বাসের সময় 4:30; Student Life পাতায় বলা 4:45",
-      "of": "ae4a264e",
+      "t": "সামনের কারপুল, আবার Hawks’ Club-এ ফেরা, অথবা 4:30-এ Lower School-এর কার্যক্রম বাস",
+      "of": "49dd1e05",
       "at": [
         "charlotte-latin:dayInside.rhythm[3].detail"
       ]
@@ -1823,8 +1817,8 @@
       ]
     },
     {
-      "t": "**কার্যক্রম বাসের সংযোগ**, ফলে after-school-এ অংশ নিতে হলে নিতে আসার সময় গাড়ি থাকা অপরিহার্য নয়। পরের বাসগুলো 5:30 ও 6:00-এ। Lower School-এর বাস Hawks’ Club ও Admissions পাতা অনুযায়ী 4:30-এ, আর Student Life পাতা অনুযায়ী 4:45-এ।",
-      "of": "2df8234b",
+      "t": "**কার্যক্রম বাসের সঙ্গে সমন্বয়**, তাই স্কুল-পরবর্তী কার্যক্রমে অংশ নিতে সন্তানকে নেওয়ার সময় গাড়ি থাকা একেবারে আবশ্যক নয়। Lower School-এর বাস ছাড়ে 4:30-এ, আর পরের বাসগুলো 5:30 ও 6:00-এ।",
+      "of": "7069f0d2",
       "at": [
         "charlotte-latin:verdict.strengths[7]"
       ]
@@ -1879,22 +1873,22 @@
       ]
     },
     {
-      "t": "**স্কুলের বিভিন্ন পাতায় ছুটির সময় ভিন্ন ভিন্ন দেওয়া**, তাই আপনারটি নিশ্চিত করে নিন। দামের দুটি সারিও বাকি প্রতিটি সারির ধারা মেনে চলে না।",
-      "of": "32a454de",
+      "t": "**দামের দুটি সারি বাকি প্রতিটি সারির ধারা মেনে চলে না**, তাই ওই দামগুলো নিশ্চিত করে নিন।",
+      "of": "2980b14e",
       "at": [
         "charlotte-latin:verdict.watchouts[7]"
       ]
     },
     {
-      "t": "আমাদের সন্তান Middle School-এ ওঠার পর ছুটির পরে তত্ত্বাবধানের কী কী ব্যবস্থা আছে? ছুটি (3:20 বা 3:30) আর 5:30-এর কার্যক্রম বাসের মাঝে কি কিছু আছে?",
-      "of": "fc2df58e",
+      "t": "আমাদের সন্তান Middle School-এ ওঠার পর ছুটির পরে তত্ত্বাবধানের কী কী ব্যবস্থা আছে? 3:10-এর ছুটি আর 5:30-এর কার্যক্রম বাসের মাঝে কি কিছু আছে?",
+      "of": "1c378bb6",
       "at": [
         "charlotte-latin:verdict.checklist[0]"
       ]
     },
     {
-      "t": "অনুগ্রহ করে গ্রেড 1–5-এর প্রকৃত ছুটির সময়টি নিশ্চিত করুন — 2:55, নাকি 3:05? Lower School-এর কার্যক্রম বাস 4:30-এ, নাকি 4:45-এ? আপনাদের দুটি Transportation পাতার তথ্য মেলে না।",
-      "of": "710281ac",
+      "t": "Lower School-এর কার্যক্রম বাস কি 4:30-এ ছাড়ে, নাকি 4:45-এ? বাসের FAQ বলে 4:30, আর Transportation পাতা বলে 4:45।",
+      "of": "f464885b",
       "at": [
         "charlotte-latin:verdict.checklist[1]"
       ]

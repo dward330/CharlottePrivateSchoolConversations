@@ -1169,6 +1169,7 @@
       "pm": "PM",
       "notStated": "NON INDICATO",
       "morningOnly": "SOLO AL MATTINO",
+      "afternoonOnly": "SOLO AL POMERIGGIO",
       "askSchool": "CHIEDERE ALLA SCUOLA"
     },
     "legend": {
@@ -1181,7 +1182,11 @@
       "onRoutes": "sulle linee di autobus",
       "withStop": "quartiere con una fermata",
       "both": "entrambi",
-      "atSchool": "a scuola: orari di arrivo e di partenza"
+      "atSchool": "a scuola: orari di arrivo e di partenza",
+      "leavesStop": "l’autobus parte dalla vostra fermata",
+      "leavesSchool": "l’autobus parte dalla scuola",
+      "reachesSchool": "ora in cui l’autobus del mattino arriva a scuola",
+      "reachesStop": "ora in cui l’autobus arriva alla vostra fermata"
     },
     "yourStop": "La tua fermata",
     "routes_one": "{{count}} linea",
@@ -1213,6 +1218,35 @@
         "askSchool": "Ritiro alle {{pickup}}. Il ritorno del pomeriggio non è chiaro, chiedete alla scuola.",
         "pickup": "Ritiro alle {{pickup}}.",
         "dropoff": "Ritorno alle {{dropoff}}."
+      }
+    },
+    "departures": {
+      "yourRider": "Il vostro passeggero",
+      "allGrades": "Tutte le classi",
+      "routeAndStop": "Linea e fermata",
+      "atSchool": "A scuola",
+      "morning": "Mattino",
+      "morningSub": "parte dalla fermata, a.m.",
+      "dismissal": "Fine lezioni",
+      "dismissalSub": "parte da scuola, p.m.",
+      "activity": "Attività",
+      "activitySub": "parte da scuola, p.m.",
+      "tally_one": "{{count}} fermata",
+      "tally_many": "{{count}} di fermate",
+      "tally_other": "{{count}} fermate",
+      "tallyMorning_one": "{{count}} fermata",
+      "tallyMorning_many": "{{count}} di fermate, dal primo autobus all’ultimo",
+      "tallyMorning_other": "{{count}} fermate, dal primo autobus all’ultimo",
+      "shared_one": "{{count}} fermata",
+      "shared_many": "Tutte e {{count}} di fermate",
+      "shared_other": "Tutte e {{count}} le fermate",
+      "sharedSub": "Gli stessi autobus ogni giorno",
+      "hint": "Un tratto che attraversa una colonna vuota indica che a quell’ora non c’è autobus.",
+      "sr": {
+        "stop": "Linea {{route}}, {{stop}}.",
+        "leavesStop": "Partenza da questa fermata: {{times}}.",
+        "leavesSchool": "Partenza dalla scuola: {{times}}.",
+        "timeFor": "{{time}} per {{grades}}"
       }
     },
     "places": {

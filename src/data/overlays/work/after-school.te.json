@@ -59,6 +59,8 @@
       "at": [
         "providence-day:coverage.rows[3].dismissal",
         "providence-day:coverage.rows[4].dismissal",
+        "charlotte-latin:coverage.rows[2].dismissal",
+        "charlotte-latin:coverage.rows[3].dismissal",
         "charlotte-country-day:coverage.rows[3].dismissal",
         "covenant-day:coverage.rows[2].dismissal"
       ],
@@ -1160,21 +1162,12 @@
       "t": "దిగ్విరమణ 1:30"
     },
     {
-      "text": "dismissal 2:55 or 3:05",
-      "of": "2b4e5d6d",
+      "text": "dismissal 2:55",
+      "of": "32ef5284",
       "at": [
         "charlotte-latin:coverage.rows[1].dismissal"
       ],
-      "t": "దిగ్విరమణ 2:55 లేదా 3:05"
-    },
-    {
-      "text": "dismissal 3:20 or 3:30",
-      "of": "14f6a2b4",
-      "at": [
-        "charlotte-latin:coverage.rows[2].dismissal",
-        "charlotte-latin:coverage.rows[3].dismissal"
-      ],
-      "t": "దిగ్విరమణ 3:20 లేదా 3:30"
+      "t": "దిగ్విరమణ 2:55"
     },
     {
       "text": "No care program — LS/MS library closes at dismissal",
@@ -1241,12 +1234,12 @@
       "t": "యాక్టివిటీ బస్సులు"
     },
     {
-      "text": "4:30 p.m. for Lower School on the Hawks’ Club and Admissions pages, and 4:45 p.m. on the Student Life page. The 5:30 and 6:00 p.m. buses are for Middle and Upper School",
-      "of": "65187986",
+      "text": "4:30 p.m. for Lower School. The 5:30 and 6:00 p.m. buses are for Middle and Upper School",
+      "of": "e6875275",
       "at": [
         "charlotte-latin:coverage.facts[2].text"
       ],
-      "t": "Hawks’ Club మరియు Admissions పేజీల ప్రకారం Lower Schoolకు సాయంత్రం 4:30, Student Life పేజీ ప్రకారం సాయంత్రం 4:45. సాయంత్రం 5:30 మరియు 6:00 బస్సులు Middle మరియు Upper School కోసం"
+      "t": "Lower Schoolకు సాయంత్రం 4:30. సాయంత్రం 5:30 మరియు 6:00 బస్సులు Middle మరియు Upper School కోసం"
     },
     {
       "text": "Fly Zone",
@@ -1265,28 +1258,28 @@
       "t": "ఇది చెల్లింపు కార్యక్రమం కాదు — ఆలస్యంగా దిగ్విరమణ అయ్యే పెద్ద తోబుట్టువుల కోసం వేచి ఉండే చిన్న పిల్లల గది"
     },
     {
-      "text": "Two Transportation pages",
-      "of": "025194ad",
+      "text": "Afternoon buses",
+      "of": "f0963455",
       "at": [
         "charlotte-latin:coverage.facts[4].label"
       ],
-      "t": "రెండు Transportation పేజీలు"
+      "t": "మధ్యాహ్నపు బస్సులు"
     },
     {
-      "text": "The Student Life page gives morning buses 7:00–7:25 a.m. Its afternoon times are 3:05 p.m. for grades 1–5 and 3:20 p.m. for Middle and Upper School. The Admissions page gives 7:00–7:20 a.m., 2:55 p.m. and 3:30 p.m.",
-      "of": "6989102f",
+      "text": "The TK and Kindergarten bus leaves at 1:30 p.m., when their day ends. Buses leave at 3:05 p.m. for grades 1–5 and 3:20 p.m. for Middle and Upper School, ten minutes after their classes end. TK and Kindergarten students in Hawks’ Club can take the 3:05 bus",
+      "of": "1c570600",
       "at": [
         "charlotte-latin:coverage.facts[4].text"
       ],
-      "t": "Student Life పేజీ ఉదయం బస్సులకు ఉదయం 7:00–7:25 ఇస్తుంది. దాని మధ్యాహ్నపు సమయాలు 1–5 తరగతులకు మధ్యాహ్నం 3:05, Middle మరియు Upper Schoolకు మధ్యాహ్నం 3:20. Admissions పేజీ ఉదయం 7:00–7:20, మధ్యాహ్నం 2:55 మరియు 3:30 ఇస్తుంది."
+      "t": "TK, Kindergarten బస్సు మధ్యాహ్నం 1:30కు, వారి రోజు ముగిసినప్పుడు బయలుదేరుతుంది. 1–5 తరగతులకు మధ్యాహ్నం 3:05కు, Middle మరియు Upper Schoolకు మధ్యాహ్నం 3:20కు, వారి తరగతులు ముగిసిన పది నిమిషాల తర్వాత బస్సులు బయలుదేరుతాయి. Hawks’ Clubలోని TK, Kindergarten విద్యార్థులు 3:05 బస్సు ఎక్కవచ్చు"
     },
     {
-      "text": "The school’s two Transportation pages disagree, read 2026-11-22 (plan consistency4 LAT-T2). /student-life/transportation: morning 7:00–7:25; **3:05** for \"TK-K Hawks Club students and Grades 1-5\"; 3:20 for Flyzone, Middle and Upper School; Lower School activity bus 4:45. /admissions/transportation: 7:00–7:20; **2:55**; 3:30; 4:30. Both print bus departure times. Hawks’ Club uses 2:55 (the number the pricing table is built on) and a 4:30 bus. The bars are drawn from 2:55 and 3:20; no winner is picked. The 3:10 (a search snippet) and 3:25 in the July record are on neither page.",
-      "of": "7e6ff722",
+      "text": "Dismissal times come from the 2026–27 Bus Transportation FAQ (read 2026-12-25, plan transportlatin): Grades 1–5 at **2:55**, Middle and Upper School at **3:10**. Its bus times are 3:05 and 3:20, so the old \"2:55 or 3:05\" mixed the two. The Hawks’ Club page also says 2:55. The Student Life Transportation page still gives 4:45 for the Lower School activity bus, against 4:30 on the FAQ and Hawks’ Club; the user chose 4:30. The Admissions Transportation page is last year’s (2025-26 fees, 2:55 and 3:30), so it is no longer cited.",
+      "of": "ebe589fe",
       "at": [
         "charlotte-latin:coverage.flags[0].text"
       ],
-      "t": "పాఠశాల రెండు Transportation పేజీలు విభేదిస్తున్నాయి, 2026-11-22న చదివినవి (plan consistency4 LAT-T2). /student-life/transportation: ఉదయం 7:00–7:25; \"TK-K Hawks Club students and Grades 1-5\"కు **3:05**; Flyzone, Middle మరియు Upper Schoolకు 3:20; Lower School activity bus 4:45. /admissions/transportation: 7:00–7:20; **2:55**; 3:30; 4:30. రెండూ బస్సు బయలుదేరే సమయాలనే ముద్రిస్తాయి. Hawks’ Club 2:55 (ధరల పట్టిక దీని ఆధారంగానే రూపొందింది) మరియు 4:30 బస్సును వాడుతుంది. గీతలను 2:55 మరియు 3:20 నుంచి గీశాం; ఏది సరైనదో ఎంచుకోలేదు. జూలై రికార్డులోని 3:10 (ఒక శోధన సారాంశం) మరియు 3:25 ఏ పేజీలోనూ లేవు."
+      "t": "దిగ్విరమణ సమయాలు 2026–27 Bus Transportation FAQ నుంచి తీసుకున్నవి (2026-12-25న చదివినది, plan transportlatin): 1–5 తరగతులు **2:55**కు, Middle మరియు Upper School **3:10**కు. అందులో బస్సు సమయాలు 3:05, 3:20, కాబట్టి పాత \"2:55 or 3:05\" రెండింటినీ కలిపేసింది. Hawks’ Club పేజీ కూడా 2:55 అంటుంది. Student Life Transportation పేజీ ఇప్పటికీ Lower School activity busకు 4:45 ఇస్తుంది, FAQ, Hawks’ Club మాత్రం 4:30 ఇస్తాయి; వినియోగదారు 4:30ను ఎంచుకున్నారు. Admissions Transportation పేజీ గత ఏడాదిది (2025-26 రుసుములు, 2:55, 3:30), కాబట్టి ఇకపై దాన్ని ఉదహరించడం లేదు."
     },
     {
       "text": "The school does not publish the cost of the full-day non-school-day program. Ask whether those days are included in the semester rate or billed on top.",
@@ -1297,12 +1290,12 @@
       "t": "పాఠశాల లేని రోజుల్లో నడిచే పూర్తి రోజు కార్యక్రమం ఖర్చును పాఠశాల ప్రచురించదు. ఆ రోజులు సెమిస్టర్ రేటులో కలిసి ఉన్నాయా లేక అదనంగా బిల్లు వేస్తారా అని అడగండి."
     },
     {
-      "text": "The school does not list any before-school care. In the morning, the library opens at 7:30 a.m. The morning bus window ends at 7:25 on the Student Life Transportation page and 7:20 on the Admissions one.",
-      "of": "af79ce8d",
+      "text": "The school does not list any before-school care. In the morning, the library opens at 7:30 a.m. The last morning buses leave their stops at 7:25.",
+      "of": "bc8fab3f",
       "at": [
         "charlotte-latin:coverage.flags[2].text"
       ],
-      "t": "పాఠశాలకు ముందు సంరక్షణ ఏదీ పాఠశాల పేర్కొనలేదు. ఉదయం గ్రంథాలయం 7:30కి తెరుచుకుంటుంది. ఉదయపు బస్సు సమయం Student Life Transportation పేజీలో 7:25కి, Admissions పేజీలో 7:20కి ముగుస్తుంది."
+      "t": "పాఠశాలకు ముందు సంరక్షణ ఏదీ పాఠశాల పేర్కొనలేదు. ఉదయం గ్రంథాలయం 7:30కి తెరుచుకుంటుంది. ఉదయం చివరి బస్సులు తమ స్టాప్‌ల నుంచి 7:25కి బయలుదేరుతాయి."
     },
     {
       "text": "Hawks’ Club bills PER SEMESTER, not per month — two charges a year, on 23 September and 20 January.",
@@ -1638,12 +1631,12 @@
       "t": "మూడు మార్గాలు"
     },
     {
-      "text": "Front carpool, back to Hawks’ Club, or the Lower School bus. The Hawks’ Club and Admissions pages put that bus at 4:30; the Student Life page says 4:45",
-      "of": "ae4a264e",
+      "text": "Front carpool, back to Hawks’ Club, or the Lower School activity bus at 4:30",
+      "of": "49dd1e05",
       "at": [
         "charlotte-latin:dayInside.rhythm[3].detail"
       ],
-      "t": "ముందు carpool, తిరిగి Hawks’ Clubకు, లేదా Lower School బస్సు. Hawks’ Club మరియు Admissions పేజీల ప్రకారం ఆ బస్సు 4:30కి; Student Life పేజీ 4:45 అంటుంది"
+      "t": "ముందు carpool, తిరిగి Hawks’ Clubకు, లేదా 4:30కి Lower School activity bus"
     },
     {
       "text": "The program, in the school’s words",
@@ -2074,12 +2067,12 @@
       "t": "**Talons నిజమైన క్రీడా ప్రవేశ మార్గం**, Hawks varsity జట్లకు దారితీసేదిగా స్పష్టంగా రూపొందించబడింది."
     },
     {
-      "text": "**Activity-bus integration**, so after-school participation doesn’t strictly require a car at pickup. The later buses are at 5:30 and 6:00. The Lower School bus is at 4:30 on the Hawks’ Club and Admissions pages, and 4:45 on the Student Life page.",
-      "of": "2df8234b",
+      "text": "**Activity-bus integration**, so after-school participation doesn’t strictly require a car at pickup. The Lower School bus leaves at 4:30, and the later buses at 5:30 and 6:00.",
+      "of": "7069f0d2",
       "at": [
         "charlotte-latin:verdict.strengths[7]"
       ],
-      "t": "**Activity-bus అనుసంధానం**, కాబట్టి పాఠశాల అనంతర కార్యక్రమాలలో పాల్గొనడానికి తీసుకెళ్లే సమయంలో కారు తప్పనిసరి కాదు. తర్వాతి బస్సులు 5:30 మరియు 6:00కి. Lower School బస్సు Hawks’ Club మరియు Admissions పేజీల ప్రకారం 4:30కి, Student Life పేజీ ప్రకారం 4:45కి."
+      "t": "**Activity-bus అనుసంధానం**, కాబట్టి పాఠశాల అనంతర కార్యక్రమాలలో పాల్గొనడానికి తీసుకెళ్లే సమయంలో కారు తప్పనిసరి కాదు. Lower School బస్సు 4:30కి, తర్వాతి బస్సులు 5:30 మరియు 6:00కి బయలుదేరుతాయి."
     },
     {
       "text": "**After-school care ends at grade 5.** There is no Middle or Upper School after-school care. The Middle School library closes at dismissal, which leaves athletics as the option after school.",
@@ -2138,28 +2131,28 @@
       "t": "**ఆర్థిక సహాయం వర్తిస్తుందో లేదో పాఠశాల చెప్పలేదు.** పాఠశాల అనంతర కార్యక్రమాలను రవాణాతో పాటు ఇతర ఐచ్ఛిక ఖర్చులలో పేర్కొంటుంది."
     },
     {
-      "text": "**The school’s pages give different dismissal times**, so confirm yours. Two pricing rows also break the pattern every other row follows.",
-      "of": "32a454de",
+      "text": "**Two pricing rows break the pattern** every other row follows, so confirm those prices.",
+      "of": "2980b14e",
       "at": [
         "charlotte-latin:verdict.watchouts[7]"
       ],
-      "t": "**పాఠశాల పేజీలు వేర్వేరు దిగ్విరమణ సమయాలను ఇస్తున్నాయి**, కాబట్టి మీ సమయాన్ని నిర్ధారించుకోండి. అలాగే రెండు ధరల వరుసలు మిగతా అన్ని వరుసలూ అనుసరించే నమూనాకు భిన్నంగా ఉన్నాయి."
+      "t": "**రెండు ధరల వరుసలు మిగతా అన్ని వరుసలూ అనుసరించే నమూనాకు భిన్నంగా ఉన్నాయి**, కాబట్టి ఆ ధరలను నిర్ధారించుకోండి."
     },
     {
-      "text": "What are our options for after-school supervision once our child reaches Middle School? Is there anything between dismissal (3:20 or 3:30) and the 5:30 activity bus?",
-      "of": "fc2df58e",
+      "text": "What are our options for after-school supervision once our child reaches Middle School? Is there anything between dismissal at 3:10 and the 5:30 activity bus?",
+      "of": "1c378bb6",
       "at": [
         "charlotte-latin:verdict.checklist[0]"
       ],
-      "t": "మా పిల్లలు Middle Schoolకు చేరాక పాఠశాల అనంతర పర్యవేక్షణకు మా ఎంపికలు ఏమిటి? దిగ్విరమణకు (3:20 లేదా 3:30) మరియు 5:30 activity busకు మధ్య ఏదైనా ఉందా?"
+      "t": "మా పిల్లలు Middle Schoolకు చేరాక పాఠశాల అనంతర పర్యవేక్షణకు మా ఎంపికలు ఏమిటి? 3:10 దిగ్విరమణకు మరియు 5:30 activity busకు మధ్య ఏదైనా ఉందా?"
     },
     {
-      "text": "Please confirm the actual Grades 1–5 dismissal time — 2:55 or 3:05? Is the Lower School activity bus at 4:30 or 4:45? Your two Transportation pages disagree.",
-      "of": "710281ac",
+      "text": "Does the Lower School activity bus leave at 4:30 or 4:45? The bus FAQ says 4:30, and the Transportation page says 4:45.",
+      "of": "f464885b",
       "at": [
         "charlotte-latin:verdict.checklist[1]"
       ],
-      "t": "1–5 తరగతుల నిజమైన దిగ్విరమణ సమయాన్ని ధ్రువీకరించండి — 2:55 లేక 3:05? Lower School activity bus 4:30కా, 4:45కా? మీ రెండు Transportation పేజీలు విభేదిస్తున్నాయి."
+      "t": "Lower School activity bus 4:30కి బయలుదేరుతుందా, 4:45కా? బస్సు FAQ 4:30 అని, Transportation పేజీ 4:45 అని చెబుతున్నాయి."
     },
     {
       "text": "Please confirm two pricing rows. For TK/K 1:30–4:30, is five days really $2,540 and four days $2,300? For Grades 1–5 2:55–4:30, is four days really $1,880, more than the $1,475 for five?",

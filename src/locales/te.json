@@ -1166,6 +1166,7 @@
       "pm": "మధ్యాహ్నం",
       "notStated": "పేర్కొనలేదు",
       "morningOnly": "ఉదయం మాత్రమే",
+      "afternoonOnly": "మధ్యాహ్నం మాత్రమే",
       "askSchool": "పాఠశాలను అడగండి"
     },
     "legend": {
@@ -1178,7 +1179,11 @@
       "onRoutes": "బస్సు రూట్లలో ఉన్నవి",
       "withStop": "స్టాప్ ఉన్న నివాస ప్రాంతం",
       "both": "రెండూ",
-      "atSchool": "పాఠశాల వద్ద: చేరే, బయలుదేరే సమయాలు"
+      "atSchool": "పాఠశాల వద్ద: చేరే, బయలుదేరే సమయాలు",
+      "leavesStop": "బస్సు మీ స్టాప్ నుంచి బయలుదేరుతుంది",
+      "leavesSchool": "బస్సు పాఠశాల నుంచి బయలుదేరుతుంది",
+      "reachesSchool": "ఉదయం బస్సు పాఠశాలకు చేరే సమయం",
+      "reachesStop": "బస్సు మీ స్టాప్‌కు చేరే సమయం"
     },
     "yourStop": "మీ స్టాప్",
     "routes_one": "{{count}} రూట్",
@@ -1206,6 +1211,32 @@
         "askSchool": "ఎక్కడం {{pickup}}కు. మధ్యాహ్నం దిగే సమయం స్పష్టంగా లేదు, పాఠశాలను అడగండి.",
         "pickup": "ఎక్కడం {{pickup}}కు.",
         "dropoff": "దిగడం {{dropoff}}కు."
+      }
+    },
+    "departures": {
+      "yourRider": "మీ ప్రయాణికుడు",
+      "allGrades": "అన్ని తరగతులు",
+      "routeAndStop": "రూట్, స్టాప్",
+      "atSchool": "పాఠశాల వద్ద",
+      "morning": "ఉదయం",
+      "morningSub": "స్టాప్ నుంచి, a.m.",
+      "dismissal": "రోజు ముగింపు",
+      "dismissalSub": "పాఠశాల నుంచి, p.m.",
+      "activity": "కార్యకలాపాలు",
+      "activitySub": "పాఠశాల నుంచి, p.m.",
+      "tally_one": "{{count}} స్టాప్",
+      "tally_other": "{{count}} స్టాప్‌లు",
+      "tallyMorning_one": "{{count}} స్టాప్",
+      "tallyMorning_other": "{{count}} స్టాప్‌లు, ముందుగా బయలుదేరే బస్సు మొదట",
+      "shared_one": "{{count}} స్టాప్",
+      "shared_other": "మొత్తం {{count}} స్టాప్‌లు",
+      "sharedSub": "ప్రతి రోజూ అవే బస్సులు",
+      "hint": "గీత ఖాళీ నిలువు వరుసను దాటితే, ఆ సమయంలో బస్సు లేదని అర్థం.",
+      "sr": {
+        "stop": "రూట్ {{route}}, {{stop}}.",
+        "leavesStop": "ఈ స్టాప్ నుంచి బయలుదేరే సమయం: {{times}}.",
+        "leavesSchool": "పాఠశాల నుంచి బయలుదేరే సమయం: {{times}}.",
+        "timeFor": "{{grades}}కు {{time}}"
       }
     },
     "places": {

@@ -1166,6 +1166,7 @@
       "pm": "بعدازظهر",
       "notStated": "ذکر نشده",
       "morningOnly": "فقط صبح",
+      "afternoonOnly": "فقط بعدازظهر",
       "askSchool": "از مدرسه بپرسید"
     },
     "legend": {
@@ -1178,7 +1179,11 @@
       "onRoutes": "در مسیرهای اتوبوس",
       "withStop": "محلهٔ دارای ایستگاه",
       "both": "هر دو",
-      "atSchool": "در مدرسه: ساعت رسیدن و حرکت"
+      "atSchool": "در مدرسه: ساعت رسیدن و حرکت",
+      "leavesStop": "حرکت اتوبوس از ایستگاه شما",
+      "leavesSchool": "حرکت اتوبوس از مدرسه",
+      "reachesSchool": "ساعت رسیدن اتوبوس صبح به مدرسه",
+      "reachesStop": "ساعت رسیدن اتوبوس به ایستگاه شما"
     },
     "yourStop": "ایستگاه شما",
     "routes_one": "{{count}} مسیر",
@@ -1206,6 +1211,32 @@
         "askSchool": "سوار شدن ساعت {{pickup}} است. ساعت پیاده شدن در بعدازظهر روشن نیست، از مدرسه بپرسید.",
         "pickup": "سوار شدن ساعت {{pickup}} است.",
         "dropoff": "پیاده شدن ساعت {{dropoff}} است."
+      }
+    },
+    "departures": {
+      "yourRider": "مسافر شما",
+      "allGrades": "همهٔ پایه‌ها",
+      "routeAndStop": "مسیر و ایستگاه",
+      "atSchool": "در مدرسه",
+      "morning": "صبح",
+      "morningSub": "حرکت از ایستگاه، صبح",
+      "dismissal": "پایان روز",
+      "dismissalSub": "حرکت از مدرسه، عصر",
+      "activity": "اتوبوس فعالیت‌ها",
+      "activitySub": "حرکت از مدرسه، عصر",
+      "tally_one": "⁨{{count}}⁩ ایستگاه",
+      "tally_other": "⁨{{count}}⁩ ایستگاه",
+      "tallyMorning_one": "⁨{{count}}⁩ ایستگاه",
+      "tallyMorning_other": "⁨{{count}}⁩ ایستگاه، از زودترین اتوبوس",
+      "shared_one": "⁨{{count}}⁩ ایستگاه",
+      "shared_other": "هر ⁨{{count}}⁩ ایستگاه",
+      "sharedSub": "هر روز همان اتوبوس‌ها",
+      "hint": "خطی که از ستونی خالی می‌گذرد یعنی در آن ساعت اتوبوسی نیست.",
+      "sr": {
+        "stop": "مسیر {{route}}، {{stop}}.",
+        "leavesStop": "ساعت حرکت از این ایستگاه: {{times}}.",
+        "leavesSchool": "ساعت حرکت از مدرسه: {{times}}.",
+        "timeFor": "{{time}} برای {{grades}}"
       }
     },
     "places": {

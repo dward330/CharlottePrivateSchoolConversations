@@ -1,7 +1,7 @@
 ---
 name: transportlatin
 title: Add Charlotte Latin to Transportation & Carpool with a new Bus Routes & Stops layout, the departure board, teach the skill that layout, and correct Latin's After School dismissal times
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-25
 branch: feat/transportlatin
@@ -717,3 +717,18 @@ Built as planned. Where the build went beyond the plan's text or differs from it
 
 `Transportation & Carpool Section - Charlotte Latin` and `Home` were captured at `1aa9b78a`, `app-4.css` was updated, and the
 proposal page was removed (artifact version `1798245530-37bb`). See `.claude/docs/design-sync.md`.
+
+### Phase 2 — Every other locale (2026-12-26)
+
+- 125 new strings per locale (114 in `transportation`, 11 in `after-school`) and 27 chrome keys in nine catalogs, with
+  the `_many` form in es, fr and it and all six Arabic forms. Matched to their English by stamp, never by position.
+- **One layout fix, found by eye in Chrome.** On phones the AM and PM codes ran over the band in bn, te, hi, fa and ar,
+  where they are whole words. Those five languages now put the code on its own line above the band (CSS only). English,
+  es, fr, it and ht are unchanged. A script measured it: 13 or 26 of 26 bands were hit before the fix in each of the
+  five, and 0 after it in all ten languages at 320, 390 and 800px.
+- `audit:scope` widened every browser audit to the full sweep, because the branch changes `format.ts`, components and CSS.
+- `check:work` exits 1 on any plan that adds strings (it compares counts with the last commit). A comparison by English
+  text found no existing translation changed.
+- `app-css/app-4.css` in the design project was updated for the new CSS. No page was re-captured: the English did not
+  change.
+- Phase 2 gets no adversarial review.
