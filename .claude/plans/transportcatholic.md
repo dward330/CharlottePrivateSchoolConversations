@@ -1,7 +1,7 @@
 ---
 name: transportcatholic
 title: Add Charlotte Catholic to Transportation & Carpool (the area's fifth school), and its bus fare to Financial Aid
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-26
 branch: feat/transportcatholic
@@ -384,3 +384,43 @@ Nothing below runs until they confirm the wording. For every bug that review fin
 ## Open questions
 
 None.
+
+## Implementation notes
+
+### Phase 1 — English (2026-12-26)
+
+Built as planned, on the approved route lines, with no component, CSS or design change. Where the build differs from the plan's text:
+
+- **The bus count is worded differently.** Step 3 drafted "nine buses stop at the school". Ten do: Bus 8-B also stops there on its
+  way to St. Gabriel. The page says nine buses take students to and from school (review pass 1, #1).
+- **"Tuition assistance does not cover bus fees" is the cost card's note,** not a cell. As a cell it left a gap in the grid.
+- **The AT THE STOP entry** has its own title and carries one more fact from the MACS form, that a parent must stay at the stop.
+  The fact is in the research record.
+- **Providence Day's note and content chunk were re-ingested too.** PR #660 edited its record without running the ingest.
+- **`check:live` stops the build until Phase 2,** on two reworded Financial Aid strings per locale (`meta` and `componentsAside`).
+  Every step after it was run on its own and passes. `audit:daterender` also fails until Phase 2, on untranslated dates only.
+- **The browser audits were scoped from a scratch worktree** without the `newContent.ts` change, as `transportpd` did, so they
+  covered the area's five sections and Charlotte Catholic's Financial Aid.
+
+### Adversarial review 2026-12-26
+
+**Pass 1** (on `7565d2b2`): 10 found, 7 confirmed, 3 rejected, 7 fixed, 0 declined.
+
+- #1 (R1, must-fix) "Nine buses stop at the school", when ten do. **Fixed** in the lead, the tile and the routes headline.
+- #2 (R2) The schedule note left out that MACS planned to settle routes and times after counting riders. **Fixed.**
+- #3 (R3) The registration fee cell seemed to cover Harris YMCA riders, which the form does not settle. **Fixed**: it names the two
+  fares it is added to.
+- #4 (R4) Bus 8-A "makes a short run" to Harris YMCA, but that is one stop on a longer run. **Fixed.**
+- #5 (R8) The freshman parking question dropped "if spots are available". **Fixed.**
+- #6 (R9) The lead promised a parking pass to any licensed driver. **Fixed**: "while spots last, seniors first".
+- #7 (R10) "Due by 8:00 am" where the Daily Schedule page says before. **Fixed.**
+- R5 Skills Guide not republished, R6 design project not re-captured. **Rejected**: both steps run after the review.
+- R7 No implementation notes. **Rejected**: they are written after the reviews.
+
+**Pass 2** (on the pass-1 fixes, `6b31cbbd`): 2 found, 2 confirmed, 0 rejected, 2 fixed, 0 declined.
+
+- #1 (R1, minor) "That ride has its own lower fare" could mean Bus 8-A's whole run. **Fixed**: "the short ride between the two".
+- #2 (R2, minor) The record and this plan still said nine buses "stop at" the school. **Fixed.** Step 3's draft wording stays as
+  written, since it records what was planned.
+
+**Pass 3** (on the pass-2 fixes, `1c948626`): 0 found. **Pass 4** skipped: nothing was fixed after pass 3.
