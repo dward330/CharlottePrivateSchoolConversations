@@ -2007,7 +2007,7 @@ shuttle and late bus, signing up, carpool, parking and driving, then Ask the Sch
 sits directly after After School. It is **off Compare** (`COMPARE_DEFERRED_TOPICS`) until
 its rows get their own plan, and **out of the `/add-school` area floor**
 (`FLOOR_EXCLUDED_AREAS`): a school may publish nothing on getting to school. A school is
-added with `/transportation-and-carpool`.
+added with `/transportation-and-carpool`, and refreshed with it once it has the area.
 
 **Only the school's own live pages, and documents those pages link to, are evidence.**
 Local press is a lead. Figures are copied char-for-char, and **a fare always states its

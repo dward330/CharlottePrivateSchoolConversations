@@ -21,6 +21,10 @@ Carpool*. It is **out of the `/add-school` area floor** (`FLOOR_EXCLUDED_AREAS` 
 in Claude in Chrome, scores a go / no-go and hands off to `/plan`. A later school needs only
 its data file, its research record and its translations: no component change.
 
+**Refresh a school with the same command.** When `<slug>.ts` exists, the skill reads the school's
+site afresh, compares every route, time, fare, date and question with this file, and plans only what
+changed. The research record is updated in place: one record per school, holding today's facts.
+
 ## Two gates
 
 The section renders on a school's page only when **both** exist:

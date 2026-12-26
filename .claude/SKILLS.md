@@ -7,7 +7,7 @@
 > materially changed gets recorded here **in the same PR that changes it** — see
 > [Maintaining this index](#maintaining) at the bottom.
 
-**24 active** · 0 retired · Last updated **2026-12-24**
+**24 active** · 0 retired · Last updated **2026-12-26**
 
 ---
 
@@ -32,7 +32,7 @@
 | 🎧 | [`learning-support-episode`](#learning-support-episode) | One school's Learning Support → podcast | ❌ Generates files | Single |
 | ✝️ | [`faith-life`](#faith-life) | A faith-based school's own site → two research passes → go/no-go → Faith & Spiritual Life plan | ❌ Never | — |
 | 🏛️ | [`school-at-a-glance`](#school-at-a-glance) | The school's own live site → every basic fact (size, faculty, who stays, governance, finances, history) → go/no-go → School at a Glance plan | ❌ Never | — |
-| 🚌 | [`transportation-and-carpool`](#transportation-and-carpool) | The school's own live site → bus routes, fares, shuttle and late bus, sign-up, carpool and parking → four Compare values → go/no-go → Transportation & Carpool plan | ❌ Never | — |
+| 🚌 | [`transportation-and-carpool`](#transportation-and-carpool) | Adds the area to a school, or refreshes it when the school has it: the school's own live site → bus routes, fares, shuttle and late bus, sign-up, carpool and parking → go/no-go and a build plan, or every fact against the app and a refresh plan | ❌ Never | — |
 | 🏆 | [`wells-fargo-cup`](#wells-fargo-cup) | Official Cup tables → go/no-go → next school's Cup card plan | ❌ Never | — |
 | 🗓️ | [`summer-schedule-builder`](#summer-schedule-builder) | The school's live summer pages + brochure → shape fit → go/no-go → Summer Schedule Builder plan | ❌ Never | — |
 | 📣 | [`cup-episode`](#cup-episode) | One Cup division → podcast | ❌ Generates files | Single |
@@ -62,7 +62,8 @@ school's Faith & Spiritual Life area, researched the same way and ending the sam
 `school-at-a-glance` (a school's basic facts, researched from its own live site and ending
 in a go/no-go and then a `/plan` handoff), `transportation-and-carpool` (how students get
 to a school, researched the same way and ending the same way, with any design change put to
-the user first), `wells-fargo-cup` (the next school's Cup card,
+the user first; a school that already has the area is refreshed instead, against a fresh read of
+its site), `wells-fargo-cup` (the next school's Cup card,
 ending the same way), `athlete-commits` (a roster school's College Pipeline refresh, ending
 the same way), `consistency-self-scan` (a whole-app scan for self-contradictions, ending the
 same way), `site-recheck` (one school's own website against everything the app cites and
@@ -915,11 +916,13 @@ design's cells.
 
 **Research how students get to one school from its own website (bus routes and stops, fares,
 shuttles and the late bus, sign-up, carpool, parking and student driving), decide whether it
-makes a healthy Transportation & Carpool section, and hand a GO to `/plan`. The area is built
+makes a healthy Transportation & Carpool section, and hand a GO to `/plan`. For a school that
+already has the section, read the site afresh and plan only what changed. The area is built
 (Charlotte Country Day first, plan `transportccd`; Cannon second, plan `transportcannon`; Providence
-Day third, plan `transportpd`; Charlotte Latin fourth, plan `transportlatin`), so each run adds one school.**
+Day third, plan `transportpd`; Charlotte Latin fourth, plan `transportlatin`), so each run adds or
+refreshes one school.**
 
-`.claude/skills/transportation-and-carpool/SKILL.md` · added 2026-12-23 · updated 2026-12-25 (Bus Routes & Stops takes one of four standard layouts from what the school publishes: a stop grid or route lines for ordered stops, the departure board for times buses leave with no arrival times, the Day chart for pickup points with times and no order, or the service-area map for place names alone)
+`.claude/skills/transportation-and-carpool/SKILL.md` · added 2026-12-23 · updated 2026-12-26 (refresh mode: a school with a data file is refreshed from a fresh read of its site, and the skill picks the mode itself; 2026-12-25: Bus Routes & Stops takes one of four standard layouts from what the school publishes: a stop grid or route lines for ordered stops, the departure board for times buses leave with no arrival times, the Day chart for pickup points with times and no order, or the service-area map for place names alone)
 
 Picked from `/research-area-ideas` (2026-12-14, idea #3, 7 of 13 schools), named by the user
 the same day, and designed first: the design project page *Transportation & Carpool Section*,
@@ -928,7 +931,7 @@ drawn from Charlotte Country Day. The user approved the design and asked for thi
 
 | Step | What it does |
 |---|---|
-| **0** | Resolves the school from the argument; with none, or no exact match, it asks first. Next-school mode is the normal case since the area was built; first-school mode is history. |
+| **0** | Resolves the school from the argument; with none, or no exact match, it asks first. Then it picks the mode from the repo: no `src/data/transportation/<slug>.ts` means **add**, a file means **refresh**. It says which and why, and never asks. |
 | **1** | Reads the approved design page from the design project **every run**, and stops if the artifact connector cannot read it. It also reads the live data contract and every shipped school's file. |
 | **2** | Reads the school's site **in Claude in Chrome**, following transportation wherever it lives: bus pages, public portal pages, handbooks, fee schedules, registration forms, route PDFs, maps, parking and driver policies, carpool pages, a bus provider the school links to. Saves raw PDFs, handbooks and map images in `source-material/transportation/_raw/<school>/` (local only, never ingested). |
 | **3** | Writes `Official Site Research.md`: a sources table (URL and date read), every fact quoted with its page, stated two ways, not found, **held with no card yet**, the **four Compare values**, LEADs. |
@@ -939,6 +942,19 @@ drawn from Charlotte Country Day. The user approved the design and asked for thi
 | **6** | Reports, with four extra parts (found with no place in the design, marked NOT STATED, design change proposals, the routes card's layout), and asks one round of questions. |
 | **7** | Only when the data clearly does not fit: draws a **design change proposal** on its own page in the design project and waits for approval on that change. |
 | **8** | Invokes `/plan` with the brief. The plan adds the school's data file and its translations; the area itself is built. |
+
+> **🔄 Refresh mode** (user, 2026-12-26), for a school that already has the area. It uses the same
+> steps, with no go / no-go:
+>
+> | Step | What it does |
+> |---|---|
+> | **R1** | Reads the data file, the record, the user's earlier decisions (never asked again while the pages read the same) and every other card that restates the area. |
+> | **R2** | A fresh pull: classes every cited URL (live, redirected, moved, reduced, gone), then reads the whole site again, since a new bus page does not change the pages already cited. |
+> | **R3** | Classes every fact: same, changed, new, answered (a NOT STATED gap now published), settled by the school, dropped or disagreeing. Routes, stops and times are compared by script. |
+> | **R4** | Chooses the layout again. A school that now publishes more, or less, may move to another of the four standard layouts without approval. |
+> | **R5** | Asks, in one round: a new school year while the current one is still live, and each dropped fact. When only the new year is live, it updates without asking. |
+> | **R6** | Updates the one research record in place with a dated Refresh entry. A second file would publish two sets of fares. |
+> | **R7–R8** | Reports old → new with counts and hands `/plan` a `<school>transportrefresh` brief that changes only what moved. With no differences it says so and stops. |
 
 > **⛔ No standing approval.** School at a Glance may add a card without asking; this area
 > may not. A new card, a different card layout, a route map, a fare calculator or a new stat
@@ -1022,8 +1038,9 @@ drawn from Charlotte Country Day. The user approved the design and asked for thi
 **Deliberately cannot:** edit app code, work from a summary when the design page cannot be
 read, sign in, use press or third-party pages as evidence, guess or borrow a figure, resolve
 a school's own contradiction, name a student or a driver, compare schools, build an
-unapproved shape, add a section for a school that publishes nothing, or build the Compare
-rows.
+unapproved shape, add a section for a school that publishes nothing, build the Compare
+rows, or, in a refresh, drop a fact, remove the section or move to a new year while the current one
+is still live without asking.
 
 ---
 
