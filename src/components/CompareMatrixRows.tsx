@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import type { TFunction } from 'i18next'
 import { brandOf } from '../lib/manifest.ts'
-import { isolateFigures } from '../lib/format.ts'
+import { isolateFigures, listText } from '../lib/format.ts'
 import { TopLayerTip } from './TopLayerTip.tsx'
 import { DivisionChip, DivisionLegend } from './DepthChip.tsx'
 import {
@@ -36,18 +36,17 @@ export const DIV_NAME_KEY: Record<Division, string> = {
   US: 'compare.matrix.divName_US',
 }
 
-function divisionsText(t: TFunction, lang: string, divs: Division[]): string {
-  const list = new Intl.ListFormat(lang, { type: 'conjunction' })
-  return list.format(divs.map((d) => t(DIV_NAME_KEY[d])))
+function divisionsText(t: TFunction, divs: Division[]): string {
+  return listText(divs.map((d) => t(DIV_NAME_KEY[d])))
 }
 
 /** The tooltip body lines shared by every matrix for a cell's state. */
-export function stateTip(t: TFunction, lang: string, cell: MatrixCell, item: string, school: string, topic: string): string[] {
+export function stateTip(t: TFunction, cell: MatrixCell, item: string, school: string, topic: string): string[] {
   if (cell.state === 'na') return [t('compare.matrix.tipNa', { school, topic })]
   if (cell.state === 'yes') {
     return [
       cell.divs?.length
-        ? t('compare.matrix.tipYesDivs', { school, item, divisions: divisionsText(t, lang, cell.divs) })
+        ? t('compare.matrix.tipYesDivs', { school, item, divisions: divisionsText(t, cell.divs) })
         : t('compare.matrix.tipYes', { school, item }),
     ]
   }

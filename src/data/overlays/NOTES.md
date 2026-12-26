@@ -4498,6 +4498,12 @@ line, both KEEP.
 **Soft spots for a native reviewer:** "enrichment" (es *enriquecimiento*, hi *एनरिचमेंट*, ar *الأنشطة الإثرائية*);
 "your rider" as the picker's label; "riders can walk up only".
 
+## Joined lists in Kreyòl — 2026-12-26
+
+`Intl` has no Kreyòl data, so a bare `new Intl.ListFormat('ht')` joins with the English "and" ("Middle School and
+Upper School"). Every list a component joins goes through `listText()` in `src/lib/format.ts`, which writes "ak"
+with no comma before it. An "and" inside a school's own category name ("Science, STEM, and Discovery") stays.
+
 ## Speak with the school, batch 1 (`voicepass`) — Phase 2, 2026-12-24
 
 383 English strings reworded in Faith & Spiritual Life, Learning Support and the Compare cells that

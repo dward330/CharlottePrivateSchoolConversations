@@ -1,5 +1,6 @@
 import { useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
+import { listText } from '../lib/format.ts'
 import { compareSchoolsFor } from '../lib/manifest.ts'
 import { sortRowsByLabel, type MatrixCell, type MatrixDisplayGroup } from '../lib/compareMatrix.ts'
 import { CompareMatrixRows, stateTip, useLang } from './CompareMatrixRows.tsx'
@@ -21,7 +22,6 @@ export function CompareSummerRows({ cols }: { cols: Col[] }) {
   const lang = useLang()
   const topic = t('compare.summer.topic')
   const groups = useMemo<MatrixDisplayGroup[]>(() => {
-    const list = new Intl.ListFormat(lang, { type: 'conjunction' })
     // One plain caveat per school, written for a parent (see SUMMER_CATALOG_NOTES).
     const note = (slug: string) => t(`compare.summer.note_${SUMMER_CATALOG_NOTES[slug] ?? 'default'}`)
     const rows = sortRowsByLabel(
@@ -38,18 +38,18 @@ export function CompareSummerRows({ cols }: { cols: Col[] }) {
             const cell: MatrixCell = { state: 'yes', sub, tip: [] }
             cell.tip = [
               t('compare.summer.tipYes', { school: s.name, item: label }),
-              ...(subLabels.length ? [t('compare.summer.tipFiledUnder', { labels: list.format(subLabels) })] : []),
-              ...(c.camps?.length ? [t('compare.summer.tipExamples', { camps: list.format(c.camps) })] : []),
+              ...(subLabels.length ? [t('compare.summer.tipFiledUnder', { labels: listText(subLabels) })] : []),
+              ...(c.camps?.length ? [t('compare.summer.tipExamples', { camps: listText(c.camps) })] : []),
               note(s.slug),
             ]
             cells[s.slug] = cell
           } else if (c.state === 'notListed') {
             const cell: MatrixCell = { state: 'notListed', tip: [] }
-            cell.tip = [t('compare.summer.tipNone', { school: s.name, item: label, labels: list.format(own) }), note(s.slug)]
+            cell.tip = [t('compare.summer.tipNone', { school: s.name, item: label, labels: listText(own) }), note(s.slug)]
             cells[s.slug] = cell
           } else {
             const cell: MatrixCell = { state: 'na', tip: [] }
-            cell.tip = stateTip(t, lang, cell, label, s.name, topic)
+            cell.tip = stateTip(t, cell, label, s.name, topic)
             cells[s.slug] = cell
           }
         }

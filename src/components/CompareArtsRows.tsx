@@ -33,7 +33,7 @@ export function CompareArtsRows({ cols }: { cols: Col[] }) {
               const c: ArtsCell = row.cells[s.slug] ?? { state: 'na' }
               const base: MatrixCell =
                 c.state === 'yes' ? { state: 'yes', divs: c.divs, tip: [] } : { state: c.state, tip: [] }
-              base.tip = [...stateTip(t, lang, base, label, s.name, topic), ...unknownDivTips(t, s.name, c.state === 'na' ? undefined : c.unknownDivs)]
+              base.tip = [...stateTip(t, base, label, s.name, topic), ...unknownDivTips(t, s.name, c.state === 'na' ? undefined : c.unknownDivs)]
               cells[s.slug] = base
             }
             return { key: row.key, label, cells }
