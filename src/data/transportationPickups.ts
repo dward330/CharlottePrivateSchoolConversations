@@ -70,7 +70,8 @@ export function minutesOf(text: string, half: HalfDay): number | null {
 
 const isMinute = (n: number | null): n is number => n !== null
 
-const clockOf = (minute: number) =>
+/** Minutes after midnight as clock digits: 440 → '7:20'. */
+export const clockOf = (minute: number) =>
   `${Math.floor(minute / 60) % 12 || 12}:${String(minute % 60).padStart(2, '0')}`
 
 /** The scale for these rows. A half of the day with no published time has no zone. */

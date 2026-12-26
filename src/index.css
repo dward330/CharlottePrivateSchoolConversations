@@ -8448,6 +8448,104 @@ a.cs-college-name:focus-visible {
 .sa-ns-name{font-family:var(--heading);font-weight:600;font-size:16px;line-height:1.3}
 .sa-ns p{margin:6px 0 0;font-size:12.5px;line-height:1.45}
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .sa-ring-label{letter-spacing:0}
+/* The departure board (plan `transportlatin`), from the design project page "Transportation &
+   Carpool Section - Charlotte Latin": when each bus leaves its stop and when buses leave
+   school, one row per stop. The component picks the table or the blocks from the card's own
+   width (components/DepartureBoard.tsx), so there is no media query here. Every rule sits
+   under a dp- class. */
+.dp-card{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.dp-key{flex:none;display:inline-block;width:34px;height:2px;background:linear-gradient(to right, var(--ink), transparent);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.dp-table{--dp-am:var(--ls-300);width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed}
+.dp-table :is(th,td){padding:0;text-align:center;vertical-align:top;font-weight:400;background:none;text-transform:none;letter-spacing:0;border:0;color:var(--text)}
+.dp-table .dp-corner{width:216px;text-align:start}
+.dp-table .dp-zones th{height:70px;padding:9px 8px 8px;vertical-align:middle;line-height:1.2}
+.dp-table .zh-morning{background:var(--dp-am)}
+.dp-table .zh-dismissal{background:var(--ink);color:var(--bg)}
+.dp-table .zh-activity{background:color-mix(in srgb, var(--ink) 80%, var(--bg));color:var(--bg)}
+.dp-table .dp-zones .zh-sch{width:74px;padding-inline:2px;color:var(--ink);border-bottom:2px solid var(--ink)}
+.dp-table .zh-sch b{display:block;margin-top:3px;font-family:var(--heading);font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.dp-ic{width:22px;height:22px;flex:none}
+.dp-table .zh-sch .dp-ic{width:26px;height:26px}
+.dp-zi{display:inline-flex;align-items:center;gap:9px;text-align:start}
+.dp-zi b{display:block;font-family:var(--heading);font-weight:600;font-size:16px;line-height:1.1;letter-spacing:.02em}
+.dp-zi i{display:block;font-style:normal;font-size:12px;line-height:1.25;margin-top:2px}
+/* A zone of one or two columns puts its icon above its name. */
+.dp-table .dp-zones .is-slim{padding-inline:3px}
+.is-slim .dp-zi{flex-direction:column;gap:3px;text-align:center}
+.is-slim .dp-zi b{font-size:14px;letter-spacing:0}
+.is-slim .dp-zi i{font-size:11px}
+.dp-table .dp-times th{padding:9px 0 8px;font-family:var(--heading);font-weight:600;font-size:18px;line-height:1.1;font-variant-numeric:tabular-nums;border-bottom:2px solid var(--ink)}
+.dp-table .dp-times .dp-corner{vertical-align:bottom;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+:is(.dp-table,.dp-lane) .z-am{background:color-mix(in srgb, var(--ls-gold) 13%, var(--bg))}
+:is(.dp-table,.dp-lane) .z-act{background:color-mix(in srgb, var(--ink) 7%, var(--bg))}
+.dp-table .dp-row>*{border-bottom:1px solid var(--border)}
+.dp-table .dp-row th{text-align:start;padding:10px 10px 10px 0;vertical-align:middle}
+.dp-table .dp-row td{position:relative;height:70px}
+.dp-table .dp-edge{border-inline-start:1px solid var(--border)}
+.dp-table .dp-row:hover :is(th,td:not(.dp-school)){background:color-mix(in srgb, var(--ls-gold) 26%, var(--bg))}
+.dp-table .dp-group th{padding:24px 0 6px;border-bottom:1px solid var(--text)}
+.dp-table .dp-foot td{text-align:start}
+/* The site-wide row hover tints cells; only a stop's own row should answer. */
+.dp-table tbody tr:is(.dp-group,.dp-foot):hover :is(th,td){background:none}
+.dp-gh{display:flex;align-items:baseline;gap:10px}
+.dp-stop{position:relative;display:flex;align-items:center;gap:11px;min-width:0}
+.dp-txt{min-width:0}
+.dp-badge{flex:none;display:grid;place-items:center;min-width:34px;height:34px;background:var(--ink);color:var(--bg);font-family:var(--heading);font-weight:600;font-size:19px;line-height:1;font-variant-numeric:tabular-nums;box-shadow:inset 0 -4px 0 var(--dp-rule,var(--ls-gold))}
+.dp-badge>span{padding:0 4px 3px}
+.dp-badge.is-walk{background:var(--ls-100);color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+/* A stop's name is Latin in every language, like the grid's and the Day chart's. */
+.dp-name{display:block;font-family:"Barlow Condensed",var(--heading);font-weight:600;font-size:17px;line-height:1.2;overflow-wrap:anywhere}
+.dp-addr{display:block;font-size:12.5px;line-height:1.3;margin-top:1px}
+.dp-mk{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;padding-top:12px}
+.dp-mk .rv-dot{width:16px;height:16px;border-width:3px}
+.dp-mk .rv-time{margin-top:4px;font-size:15px;line-height:1.1}
+.dp-grade{display:block;font-family:"Barlow",var(--sans);font-size:11.5px;font-weight:400;line-height:1.2;letter-spacing:0;color:color-mix(in srgb, currentColor 82%, var(--bg));white-space:nowrap}
+/* The line. It fades after the last square, because no page says when the bus gets there. */
+:is(.dp-table,.dp-lane) :is(.is-through,.is-first,.is-tail)::before,:is(.dp-table,.dp-lane) .is-tail::after,:is(.dp-table,.dp-lane) .dp-school:is(.in,.out)::before{content:"";position:absolute;top:18.5px;height:3px;background:var(--ink)}
+:is(.dp-table,.dp-lane) .is-through::before{inset-inline:0}
+:is(.dp-table,.dp-lane) .is-first::before{inset-inline:50% 0}
+:is(.dp-table,.dp-lane) .is-tail::before{inset-inline:0 50%}
+:is(.dp-table,.dp-lane) .is-tail::after{inset-inline:50% 0;background:linear-gradient(to right, var(--ink) 25%, transparent)}
+:root[dir='rtl'] .dp-key{background:linear-gradient(to left, var(--ink), transparent)}
+:root[dir='rtl'] :is(.dp-table,.dp-lane) .is-tail::after{background:linear-gradient(to left, var(--ink) 25%, transparent)}
+/* At school: hatched, and crossed by dashes, because no page says when the bus gets there. */
+:is(.dp-table .dp-row,.dp-lane) .dp-school{position:relative;background:repeating-linear-gradient(135deg, transparent 0 6px, color-mix(in srgb, var(--text) 9%, transparent) 6px 7px);border-inline:1px solid var(--border)}
+:is(.dp-table,.dp-lane) .dp-school:is(.in,.out)::before{background:repeating-linear-gradient(90deg, var(--ink) 0 6px, transparent 6px 11px)}
+:is(.dp-table,.dp-lane) .dp-school.in::before{inset-inline:0 50%}
+:is(.dp-table,.dp-lane) .dp-school.out::before{inset-inline:50% 0}
+:is(.dp-table,.dp-lane) .dp-school.in.out::before{inset-inline:0}
+.dp-table .dp-row .dp-none{vertical-align:middle}
+.dp-none .ls-code{background:var(--bg)}
+.dp-tiles{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,212px),1fr));border-block-start:1px solid var(--border);border-inline-start:1px solid var(--border)}
+.dp-tiles li{padding:11px 12px;border-block-end:1px solid var(--border);border-inline-end:1px solid var(--border);break-inside:avoid}
+.dp-gnote{margin:12px 0 0;font-size:13.5px;line-height:1.5}
+/* The picked rider cannot take this bus: faded, never hidden. */
+.dp-mk>*,.dp-times bdi,.dp-times .dp-grade{transition:opacity .15s,background .15s,border-color .15s}
+.dp-card [data-off] :is(.rv-time,.dp-grade),.dp-times [data-off]>bdi{opacity:.3}
+.dp-card [data-off] .rv-dot{border-color:color-mix(in srgb, var(--ink) 28%, var(--bg))}
+.dp-card [data-off] .rv-dot.is-campus{background:color-mix(in srgb, var(--ink) 28%, var(--bg))}
+@media (prefers-reduced-motion:reduce){.dp-mk>*,.dp-times bdi,.dp-times .dp-grade{transition:none}}
+/* the narrow form: a block per stop, with every column in its place so blocks line up */
+.dp-blocks{list-style:none;margin:0;padding:0}
+.dp-block{padding:14px 0 10px;border-bottom:1px solid var(--border);break-inside:avoid}
+.dp-lane{display:grid;align-items:stretch;margin-top:9px;min-height:62px}
+.dp-lane.is-am{grid-template-columns:36px repeat(var(--dp-cols),minmax(0,1fr)) 24px}
+.dp-lane.is-pm{grid-template-columns:36px 24px repeat(var(--dp-cols),minmax(0,1fr))}
+.dp-lane>.ls-code{align-self:start;justify-self:start;margin-top:9px;padding-inline:5px}
+.dp-lane>span:not(.ls-code){position:relative;min-width:0}
+.dp-lane .dp-mk{padding-top:10px}
+.dp-lane .rv-time{font-size:14px}
+.dp-lane .dp-grade{font-size:11px}
+.dp-lane :is(.is-through,.is-first,.is-tail)::before,.dp-lane .is-tail::after,.dp-lane .dp-school:is(.in,.out)::before{top:16.5px}
+/* The dark theme, listed twice like the palette. The gold rule under a badge has no contrast there. */
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme='light']) .dp-card{--dp-rule:transparent}
+  :root:not([data-theme='light']) .dp-table{--dp-am:color-mix(in srgb, var(--ls-gold) 30%, var(--bg))}
+}
+:root[data-theme='dark'] .dp-card{--dp-rule:transparent}
+:root[data-theme='dark'] .dp-table{--dp-am:color-mix(in srgb, var(--ls-gold) 30%, var(--bg))}
+/* Bangla, Telugu, Farsi, Hindi and Arabic stack marks above and below the letters. */
+:root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) :is(.dp-zi b, .dp-zi i, .dp-table .zh-sch b, .dp-table .dp-times .dp-corner){letter-spacing:0;line-height:1.5}
 /* A long Accreditation & Leadership or History card scrolls in Learning
    Support's box (.ls-staff-scroll, which also handles focus, scroll shadows and
    printing in full), in a window 30% shorter than that box's min(32rem, 70vh)

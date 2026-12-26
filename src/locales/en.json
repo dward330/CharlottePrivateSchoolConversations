@@ -1169,6 +1169,7 @@
       "pm": "PM",
       "notStated": "NOT STATED",
       "morningOnly": "MORNING ONLY",
+      "afternoonOnly": "AFTERNOON ONLY",
       "askSchool": "ASK THE SCHOOL"
     },
     "legend": {
@@ -1181,7 +1182,11 @@
       "onRoutes": "on the bus routes",
       "withStop": "neighborhood with a stop",
       "both": "both",
-      "atSchool": "at school: arrival and departure times"
+      "atSchool": "at school: arrival and departure times",
+      "leavesStop": "bus leaves your stop",
+      "leavesSchool": "bus leaves school",
+      "reachesSchool": "time the morning bus reaches school",
+      "reachesStop": "time the bus reaches your stop"
     },
     "yourStop": "Your stop",
     "routes_one": "{{count}} route",
@@ -1209,6 +1214,32 @@
         "askSchool": "Pickup {{pickup}}. Afternoon drop-off unclear, ask the school.",
         "pickup": "Pickup {{pickup}}.",
         "dropoff": "Drop-off {{dropoff}}."
+      }
+    },
+    "departures": {
+      "yourRider": "Your rider",
+      "allGrades": "All grades",
+      "routeAndStop": "Route and stop",
+      "atSchool": "At school",
+      "morning": "Morning",
+      "morningSub": "leaves your stop, am",
+      "dismissal": "End of day",
+      "dismissalSub": "leaves school, pm",
+      "activity": "Activity buses",
+      "activitySub": "leave school, pm",
+      "tally_one": "{{count}} stop",
+      "tally_other": "{{count}} stops",
+      "tallyMorning_one": "{{count}} stop",
+      "tallyMorning_other": "{{count}} stops, earliest bus first",
+      "shared_one": "{{count}} stop",
+      "shared_other": "All {{count}} stops",
+      "sharedSub": "The same buses each day",
+      "hint": "A line crossing an empty column means no bus at that time.",
+      "sr": {
+        "stop": "Route {{route}}, {{stop}}.",
+        "leavesStop": "Leaves this stop at {{times}}.",
+        "leavesSchool": "Leaves school at {{times}}.",
+        "timeFor": "{{time}} for {{grades}}"
       }
     },
     "places": {

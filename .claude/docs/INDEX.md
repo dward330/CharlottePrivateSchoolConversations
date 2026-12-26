@@ -212,8 +212,9 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 
 - [Cannon School](transportation/cannon.md) — 2 docs
 - [Charlotte Country Day School](transportation/charlotte-country-day.md) — 1 docs
+- [Charlotte Latin School](transportation/charlotte-latin.md) — 1 docs
 - [Providence Day School](transportation/providence-day.md) — 1 docs
 
 
 ## Data layer
-- `src/data/schools.json` — 631 documents across 16 topics and 13 schools.
+- `src/data/schools.json` — 632 documents across 16 topics and 13 schools.

@@ -417,3 +417,21 @@ Re-opened 2026-11-22, each HTTP 200: both Transportation pages, /after-school, /
   hockey, winter tennis, basketball and swimming.
 - The Transportation times are bus "departure" times. The Middle School, Upper School and Library
   pages print no dismissal time.
+
+### Correction 2026-12-25 (plan transportlatin)
+
+The dismissal times are settled. The lines above that give two times for each grade are kept as they
+were read, and this note replaces them.
+
+- https://docs.google.com/document/d/1DLx7g_B7DqGH-lMyDokHUxp1h72Oq861/edit (the school's 2026-27 Bus
+  Transportation FAQ, read 2026-12-25): "TK/K dismiss at 1:30 p.m.", "Grades 1–5 dismiss at 2:55 p.m.",
+  Middle and Upper School "Dismiss at 3:10 p.m." Its afternoon buses leave campus at 1:30, 3:05 and 3:20,
+  and its activity buses at "4:30 p.m. (Lower School only), 5:30 p.m. and 6:00 p.m. (Middle and Upper School)".
+- So 2:55 and 3:10 are when classes end, and 3:05 and 3:20 are when the buses leave. The card had
+  printed both as dismissal times.
+- https://www.charlottelatin.org/admissions/transportation still shows 2025-26 fees. Its 2:55 and 3:30
+  are last year's bus times, so the card no longer cites it.
+- https://www.charlottelatin.org/student-life/transportation still says 4:45 p.m. for the Lower School
+  activity bus. The bus FAQ and the Hawks' Club page say 4:30. The user chose 4:30 on 2026-12-25.
+
+The full record is in `source-material/transportation/charlotte-latin/`.

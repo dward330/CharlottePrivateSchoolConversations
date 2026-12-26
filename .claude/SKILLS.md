@@ -917,9 +917,9 @@ design's cells.
 shuttles and the late bus, sign-up, carpool, parking and student driving), decide whether it
 makes a healthy Transportation & Carpool section, and hand a GO to `/plan`. The area is built
 (Charlotte Country Day first, plan `transportccd`; Cannon second, plan `transportcannon`; Providence
-Day third, plan `transportpd`), so each run adds one school.**
+Day third, plan `transportpd`; Charlotte Latin fourth, plan `transportlatin`), so each run adds one school.**
 
-`.claude/skills/transportation-and-carpool/SKILL.md` · added 2026-12-23 · updated 2026-12-25 (Bus Routes & Stops takes one of three standard layouts from what the school publishes: a stop grid or route lines for ordered stops, the Day chart for pickup points with times and no order, or the service-area map for place names alone)
+`.claude/skills/transportation-and-carpool/SKILL.md` · added 2026-12-23 · updated 2026-12-25 (Bus Routes & Stops takes one of four standard layouts from what the school publishes: a stop grid or route lines for ordered stops, the departure board for times buses leave with no arrival times, the Day chart for pickup points with times and no order, or the service-area map for place names alone)
 
 Picked from `/research-area-ideas` (2026-12-14, idea #3, 7 of 13 schools), named by the user
 the same day, and designed first: the design project page *Transportation & Carpool Section*,
@@ -933,7 +933,7 @@ drawn from Charlotte Country Day. The user approved the design and asked for thi
 | **2** | Reads the school's site **in Claude in Chrome**, following transportation wherever it lives: bus pages, public portal pages, handbooks, fee schedules, registration forms, route PDFs, maps, parking and driver policies, carpool pages, a bus provider the school links to. Saves raw PDFs, handbooks and map images in `source-material/transportation/_raw/<school>/` (local only, never ingested). |
 | **3** | Writes `Official Site Research.md`: a sources table (URL and date read), every fact quoted with its page, stated two ways, not found, **held with no card yet**, the **four Compare values**, LEADs. |
 | **4** | Re-verifies every time, fare, date and quote the cards would print, and that each tile equals its card figure. |
-| **4b** | Chooses the layout from what the school publishes: grid and lines, Day chart, service-area map, or none. For the Day chart it lists the rows in pickup order. For the grid it works out the column order for each group and checks every route against it. With no single order, or more than 10 columns, the school uses route lines at every width, and the report says why. |
+| **4b** | Chooses the layout from what the school publishes: grid and lines, departure board, Day chart, service-area map, or none. For the Day chart it lists the rows in pickup order. For the grid it works out the column order for each group and checks every route against it. With no single order, or more than 10 columns, the school uses route lines at every width, and the report says why. |
 | **4c** | Service-area map only: looks up where the campus and each place are, in a public gazetteer (towns) or county GIS and OpenStreetMap (neighborhoods), checks each name for a twin, and records the source and date. A place it cannot find, or whose name could mean two places, stays off the map. It never estimates. |
 | **5** | Scores the six cards with counts and gives a **GO / NO-GO**. |
 | **6** | Reports, with four extra parts (found with no place in the design, marked NOT STATED, design change proposals, the routes card's layout), and asks one round of questions. |
@@ -951,13 +951,20 @@ drawn from Charlotte Country Day. The user approved the design and asked for thi
 > routes, codes and cells, and more or fewer routes, entries and questions. Each is listed
 > in the report.
 
-> **🚏 Bus Routes & Stops has three standard layouts, and what the school publishes picks one, in this order.**
+> **🚏 Bus Routes & Stops has four standard layouts, and what the school publishes picks one, in this order.**
 >
 > **Ordered stops: the stop grid or route lines** (user, 2026-12-25, plan `routelines`). A wide card
 > shows a stop grid, one column per stop; a narrower one shows route lines. Both print the same
 > stops and times, with a "Your stop" picker. A stop with no published time is NOT STATED, never
 > an estimate. A loop, a split route, day-by-day schedules or door-to-door service is a design
 > change.
+>
+> **Times the buses leave, and no arrival times: the departure board** (user, 2026-12-25, plan
+> `transportlatin`, Charlotte Latin first). One row per stop, with a circle when the bus leaves the stop
+> and a square when a bus leaves school, and a "Your rider" picker by grade. A narrow card shows one
+> block per stop. When a bus reaches school or a stop is NOT STATED and is asked in Ask the School. More
+> than six times in a half, different times on different days, or arrival times for some stops is a
+> design change.
 >
 > **Pickup points with times, but no order: the Day chart** (user, 2026-12-25, plan `daychart`,
 > Providence Day first). One row per pickup point on one time scale, with a circle at the pickup and

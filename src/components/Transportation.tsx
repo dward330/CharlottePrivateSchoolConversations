@@ -6,11 +6,12 @@
 // by the user 2026-12-23, plan `transportccd`, Charlotte Country Day first). It
 // REUSES the Learning Support classes (`ls-*`) and School at a Glance's `sg-fig`
 // and `sg-year`. Its only classes of its own are the `rv-*` routes graphic (plan
-// `routelines`), the `pv-*` Day chart (PickupDayChart.tsx, plan `daychart`) and the
-// `sa-*` service-area map (ServiceAreaCard.tsx, plan `servicemap`). Never add a parallel class, and never
+// `routelines`), the `pv-*` Day chart (PickupDayChart.tsx, plan `daychart`), the
+// `sa-*` service-area map (ServiceAreaCard.tsx, plan `servicemap`) and the `dp-*`
+// departure board (DepartureBoard.tsx, plan `transportlatin`). Never add a parallel class, and never
 // use an `ad-` prefix, which EasyList hides.
 //
-// Six display rules are load-bearing:
+// Seven display rules are load-bearing:
 //  - A NOT STATED chip is ALWAYS rendered in place of a fact the school's pages
 //    do not state, and its legend heads EVERY card that holds one: each card
 //    opens on its own.
@@ -25,6 +26,8 @@
 //  - PLACE NAMES WITH NO ORDER AND NO TIMES (`places`) are the service-area map with one
 //    list beside it, and the list alone on a card 760px wide or less. The map shows no
 //    stop, no route and no ride time.
+//  - TIMES A BUS LEAVES A STOP OR LEAVES SCHOOL (`departures`) are the departure board. It
+//    prints no arrival time: both arrivals are NOT STATED in its legend.
 //  - `verify` notes are research bookkeeping: dev server only.
 //
 // Every route, cell, entry and question is data, so a school may carry more or
@@ -37,6 +40,7 @@ import { localizeMoneyText } from '../lib/format.ts'
 import { useRoutesLayout } from '../lib/useRoutesLayout.ts'
 import {
   CellSvg,
+  ChipPicker,
   Figure,
   NotStatedChip,
   NotStatedLegendItem,
@@ -44,6 +48,7 @@ import {
   StopMarker,
   VerifyNotes,
 } from './GlancePrimitives.tsx'
+import { DepartureBoard } from './DepartureBoard.tsx'
 import { PickupDayChart } from './PickupDayChart.tsx'
 import { ServiceAreaCard } from './ServiceAreaCard.tsx'
 import { SourceRow, type Source } from './SourceRow.tsx'
@@ -296,40 +301,6 @@ function RouteLines({ group, places, pick, down }: RoutesViewProps & { down: boo
   )
 }
 
-/** The "Your stop" chips: All, then each neighborhood stop once. */
-function StopPicker({
-  stops,
-  pick,
-  onPick,
-}: {
-  stops: TransportStopPlace[]
-  pick: string | null
-  onPick: (id: string | null) => void
-}) {
-  const { t } = useTranslation()
-  const labelId = useId()
-  const chip = (id: string | null, label: ReactNode) => (
-    <button
-      key={id ?? 'all'}
-      type="button"
-      className={pick === id ? 'as-filter is-active' : 'as-filter'}
-      aria-pressed={pick === id}
-      onClick={() => onPick(id)}
-    >
-      {label}
-    </button>
-  )
-  return (
-    <div className="as-filters rv-pick" role="group" aria-labelledby={labelId}>
-      <span id={labelId} className="as-filters-label text-muted">
-        {t('transportation.yourStop')}
-      </span>
-      {chip(null, t('cardLabels.filterAll'))}
-      {stops.map((s) => chip(s.id, <bdi>{s.name}</bdi>))}
-    </div>
-  )
-}
-
 /** The legend: only the codes and markers this card holds. */
 function RoutesLegend({ data }: { data: TransportRoutesCard }) {
   const { t } = useTranslation()
@@ -387,7 +358,15 @@ function TimedRoutes({
     <div className="rv-card">
       {/* Zero height: its width is the card's, and a change of layout never resizes it. */}
       <div ref={ruler} aria-hidden="true" />
-      {hasPicker && <StopPicker stops={neighborhood} pick={pick} onPick={setPicked} />}
+      {hasPicker && (
+        <ChipPicker
+          label={t('transportation.yourStop')}
+          all={t('cardLabels.filterAll')}
+          options={neighborhood.map((s) => ({ id: s.id, name: <bdi>{s.name}</bdi> }))}
+          pick={pick}
+          onPick={setPicked}
+        />
+      )}
       <RoutesLegend data={data} />
       {layout === 'grid' && (
         <p className="text-muted rv-grid-note">{t('transportation.gridHint')}</p>
@@ -431,8 +410,8 @@ function TimedRoutes({
 }
 
 /** Bus Routes & Stops, in the shape the school's own pages allow: the routes as a
- *  graphic, the Day chart for pickup points with times and no order, or the
- *  service-area map for a school that names places only. */
+ *  graphic, the Day chart for pickup points with times and no order, the departure board
+ *  for times buses leave, or the service-area map for a school that names places only. */
 function RoutesBody({ data }: { data: TransportRoutesCard }) {
   const { t } = useTranslation()
   /** Under every shape. `positions` are the map's own sources, while it shows. */
@@ -451,6 +430,14 @@ function RoutesBody({ data }: { data: TransportRoutesCard }) {
     return (
       <div className="ls-body">
         <ServiceAreaCard places={data.places}>{foot}</ServiceAreaCard>
+      </div>
+    )
+  }
+  if (data.departures) {
+    return (
+      <div className="ls-body">
+        <DepartureBoard departures={data.departures} />
+        {foot()}
       </div>
     )
   }

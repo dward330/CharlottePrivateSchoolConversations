@@ -6,10 +6,11 @@
 //
 // Latin is the only school here that bills PER SEMESTER rather than monthly, so
 // the Cost Planner runs on `basis: 'semester'` and its estimate panel multiplies
-// by 2 rather than by 9. Two published anomalies are surfaced rather than
-// smoothed over: the school's two Transportation pages disagree on times, and
-// two rows (TK/K 1:30–4:30 and Grades 1–5 2:55–4:30) break the linear pricing
-// pattern every other row follows.
+// by 2 rather than by 9. One published anomaly is surfaced rather than
+// smoothed over: two rows (TK/K 1:30–4:30 and Grades 1–5 2:55–4:30) break the
+// linear pricing pattern every other row follows. The dismissal times are settled
+// (plan transportlatin, 2026-12-25): the 2026–27 bus FAQ gives 2:55 and 3:10 as the
+// end of classes, and 3:05 and 3:20 as when the buses leave.
 //
 // Note this entry supersedes the "Grades 1-5 REFUTED" finding in the older
 // pricing note — that table is live and was returned identically on two
@@ -43,7 +44,7 @@ export const charlotteLatin: AfterSchoolProgram = {
       },
       {
         division: 'Grades 1–5',
-        dismissal: 'dismissal 2:55 or 3:05',
+        dismissal: 'dismissal 2:55',
         startFrac: frac(14, 55),
         endFrac: frac(18),
         tiers: [
@@ -53,8 +54,8 @@ export const charlotteLatin: AfterSchoolProgram = {
       },
       {
         division: 'Middle School',
-        dismissal: 'dismissal 3:20 or 3:30',
-        startFrac: frac(15, 20),
+        dismissal: 'dismissal 3:10',
+        startFrac: frac(15, 10),
         endFrac: frac(18),
         tiers: [],
         uncovered: true,
@@ -62,8 +63,8 @@ export const charlotteLatin: AfterSchoolProgram = {
       },
       {
         division: 'Upper School',
-        dismissal: 'dismissal 3:20 or 3:30',
-        startFrac: frac(15, 20),
+        dismissal: 'dismissal 3:10',
+        startFrac: frac(15, 10),
         endFrac: frac(17, 30),
         tiers: [],
         uncovered: true,
@@ -82,21 +83,21 @@ export const charlotteLatin: AfterSchoolProgram = {
       { label: 'Runs', text: 'from the first day of school through the last' },
       {
         label: 'Activity buses',
-        text: '4:30 p.m. for Lower School on the Hawks’ Club and Admissions pages, and 4:45 p.m. on the Student Life page. The 5:30 and 6:00 p.m. buses are for Middle and Upper School',
+        text: '4:30 p.m. for Lower School. The 5:30 and 6:00 p.m. buses are for Middle and Upper School',
       },
       {
         label: 'Fly Zone',
         text: 'not a paid program — the sibling-wait room for younger students whose older siblings dismiss later',
       },
       {
-        label: 'Two Transportation pages',
-        text: 'The Student Life page gives morning buses 7:00–7:25 a.m. Its afternoon times are 3:05 p.m. for grades 1–5 and 3:20 p.m. for Middle and Upper School. The Admissions page gives 7:00–7:20 a.m., 2:55 p.m. and 3:30 p.m.',
+        label: 'Afternoon buses',
+        text: 'Buses leave a little after classes end: 1:30 p.m. for TK and Kindergarten, 3:05 p.m. for TK–5 and 3:20 p.m. for Middle and Upper School',
       },
     ],
     flags: [
       {
         kind: 'verify',
-        text: 'The school’s two Transportation pages disagree, read 2026-11-22 (plan consistency4 LAT-T2). /student-life/transportation: morning 7:00–7:25; **3:05** for "TK-K Hawks Club students and Grades 1-5"; 3:20 for Flyzone, Middle and Upper School; Lower School activity bus 4:45. /admissions/transportation: 7:00–7:20; **2:55**; 3:30; 4:30. Both print bus departure times. Hawks’ Club uses 2:55 (the number the pricing table is built on) and a 4:30 bus. The bars are drawn from 2:55 and 3:20; no winner is picked. The 3:10 (a search snippet) and 3:25 in the July record are on neither page.',
+        text: 'Dismissal times come from the 2026–27 Bus Transportation FAQ (read 2026-12-25, plan transportlatin): Grades 1–5 at **2:55**, Middle and Upper School at **3:10**. Its bus times are 3:05 and 3:20, so the old "2:55 or 3:05" mixed the two. The Hawks’ Club page also says 2:55. The Student Life Transportation page still gives 4:45 for the Lower School activity bus, against 4:30 on the FAQ and Hawks’ Club; the user chose 4:30. The Admissions Transportation page is last year’s (2025-26 fees, 2:55 and 3:30), so it is no longer cited.',
       },
       {
         kind: 'gap',
@@ -104,7 +105,7 @@ export const charlotteLatin: AfterSchoolProgram = {
       },
       {
         kind: 'gap',
-        text: 'The school does not list any before-school care. In the morning, the library opens at 7:30 a.m. The morning bus window ends at 7:25 on the Student Life Transportation page and 7:20 on the Admissions one.',
+        text: 'The school does not list any before-school care. In the morning, the library opens at 7:30 a.m. The last morning buses leave their stops at 7:25.',
       },
     ],
     sources: [
@@ -126,8 +127,8 @@ export const charlotteLatin: AfterSchoolProgram = {
       },
       { label: 'charlottelatinsummer.com — Latin Camps', url: 'https://www.charlottelatinsummer.com/' },
       {
-        label: 'charlottelatin.org — Transportation, Admissions page (departure times, activity buses)',
-        url: 'https://www.charlottelatin.org/admissions/transportation',
+        label: 'Charlotte Latin — 2026–27 Bus Transportation FAQ',
+        url: 'https://docs.google.com/document/d/1DLx7g_B7DqGH-lMyDokHUxp1h72Oq861/edit',
       },
     ],
   },
@@ -247,7 +248,7 @@ export const charlotteLatin: AfterSchoolProgram = {
       {
         time: 'After class',
         name: 'Three ways out',
-        detail: 'Front carpool, back to Hawks’ Club, or the Lower School bus. The Hawks’ Club and Admissions pages put that bus at 4:30; the Student Life page says 4:45',
+        detail: 'Front carpool, back to Hawks’ Club, or the Lower School activity bus at 4:30',
       },
     ],
     wordsTitle: 'The program, in the school’s words',
@@ -343,7 +344,7 @@ export const charlotteLatin: AfterSchoolProgram = {
       '**Full-day coverage on teacher workdays and conference days**, 7:30 a.m.–4:45 p.m., with real field trips — solving the days that most often break childcare.',
       '**A deep 27-class enrichment catalog** with credible outside vendors, spanning STEM, arts and eight-plus sports.',
       '**Talons is a real athletic on-ramp**, explicitly designed as the feeder into Hawks varsity teams.',
-      '**Activity-bus integration**, so after-school participation doesn’t strictly require a car at pickup. The later buses are at 5:30 and 6:00. The Lower School bus is at 4:30 on the Hawks’ Club and Admissions pages, and 4:45 on the Student Life page.',
+      '**Activity-bus integration**, so after-school participation doesn’t strictly require a car at pickup. The Lower School bus leaves at 4:30, and the later buses at 5:30 and 6:00.',
     ],
     watchouts: [
       '**After-school care ends at grade 5.** There is no Middle or Upper School after-school care. The Middle School library closes at dismissal, which leaves athletics as the option after school.',
@@ -353,11 +354,11 @@ export const charlotteLatin: AfterSchoolProgram = {
       '**No drop-in option is published.** Families appear to sign up ahead for fixed days, billed by semester. The school does not say how to change days mid-semester.',
       '**Some fees are not published**: registration, late pickup, schedule changes, refunds and the non-school-day rate. The summer camp does publish its version of each, so ask Hawks’ Club for theirs.',
       '**The school does not say whether financial aid applies.** It lists after-school with its other optional costs, alongside transportation.',
-      '**The school’s pages give different dismissal times**, so confirm yours. Two pricing rows also break the pattern every other row follows.',
+      '**Two pricing rows break the pattern** every other row follows, so confirm those prices.',
     ],
     checklist: [
-      'What are our options for after-school supervision once our child reaches Middle School? Is there anything between dismissal (3:20 or 3:30) and the 5:30 activity bus?',
-      'Please confirm the actual Grades 1–5 dismissal time — 2:55 or 3:05? Is the Lower School activity bus at 4:30 or 4:45? Your two Transportation pages disagree.',
+      'What are our options for after-school supervision once our child reaches Middle School? Is there anything between dismissal at 3:10 and the 5:30 activity bus?',
+      'Does the Lower School activity bus leave at 4:30 or 4:45? The bus FAQ says 4:30, and the Transportation page says 4:45.',
       'Please confirm two pricing rows. For TK/K 1:30–4:30, is five days really $2,540 and four days $2,300? For Grades 1–5 2:55–4:30, is four days really $1,880, more than the $1,475 for five?',
       'Is there a Hawks’ Club registration fee, and is it per child or per family?',
       'What is the late-pickup fee after 6:00 p.m., and how is it assessed?',

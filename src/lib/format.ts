@@ -650,3 +650,9 @@ export function longDate(d: Date): string {
   }
   return textIsolate(out)
 }
+
+/** "a, b, and c" in the page's language. Intl has no Kreyòl, and would write the English "and". */
+export function listText(items: string[]): string {
+  if (isKreyol()) return items.length < 2 ? items.join('') : `${items.slice(0, -1).join(', ')} ak ${items[items.length - 1]}`
+  return new Intl.ListFormat(lang(), { style: 'long', type: 'conjunction' }).format(items)
+}

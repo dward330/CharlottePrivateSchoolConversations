@@ -25,7 +25,7 @@
  *      stop, has a question; a route with no gap has none; and no question
  *      appears twice in askQuestions(). A school with a gap has an `ask` card;
  *   6. NO ALL-GAP CARD — a grid card holds at least one published fact, and no
- *      card is empty: a routes card has a route row, a pickup point or a place;
+ *      card is empty: a routes card has a route row, a pickup point, a stop on a board or a place;
  *   7. FOLDERS — the data files and the source-material/transportation/<slug>/
  *      folders name the same schools (folders starting with `_` hold raw files
  *      or Compare-only records, and render nothing), and each data file is
@@ -56,7 +56,18 @@
  *      when worked back from its drawn position, no name over another name, a marker, the
  *      campus or the north arrow, none outside the frame, and two ring labels showing. The
  *      text alternative names the farthest place and its direction, and the direction that
- *      holds the most places.
+ *      holds the most places;
+ *  12. DEPARTURE BOARD — a card with `departures` (when buses leave a stop and leave
+ *      school, plan `transportlatin`) has no other shape. Every time parses and sits in
+ *      its half of the day. The columns of buses leaving school run in clock order within
+ *      dismissal, then activity; each has a stop that uses it, and a stop names them in
+ *      that order. No stop repeats, is without a bus, or has nowhere under its name. Two
+ *      morning times on a stop rise, and both give their grades. Grades and picker riders
+ *      come together, and every rider in the picker has a bus. Stops run earliest bus
+ *      first, then by name; a shared group runs by route number and its stops have the
+ *      same buses. A starred column has its note. Neither half holds more than six
+ *      times. The route count is the number of distinct routes on the board, and the card
+ *      prints it. The arrivals are NOT STATED, with a question.
  *
  * Run: npm run check:transportation  (chained into `npm run build`).
  * TRANSPORT_DIR=<dir> points it at a copy of the data files and
@@ -68,6 +79,7 @@ import { pathToFileURL } from 'node:url'
 import { askQuestions } from '../src/data/transportationAsk.ts'
 import { MIN_LABEL_GAP, areaCount, dayScale, minutesOf } from '../src/data/transportationPickups.ts'
 import { MAX_COLUMNS, gridMinWidth, orderFor } from '../src/data/transportationRoutes.ts'
+import { MAX_HALF, boardColumns, boardMinWidth, routeNumbers } from '../src/data/transportationDepartures.ts'
 import { MAX_MAP, MIN_MAP, MIN_PLACES, distanceAndBearing, mapLayout, placeOrder, placedRows } from '../src/data/transportationMap.ts'
 
 const DIR = process.env.TRANSPORT_DIR || 'src/data/transportation'
@@ -164,6 +176,7 @@ let stopCount = 0
 let placeCount = 0
 let questionCount = 0
 let pickupTimeCount = 0
+let departureCount = 0
 const layouts = []
 
 for (const slug of slugs) {
@@ -176,13 +189,17 @@ for (const slug of slugs) {
   const bad = (msg) => errors.push(`${slug}: ${msg}`)
   const rows = (p.routes?.groups ?? []).flatMap((g) => g.rows)
   const map = p.routes?.places
+  const board = p.routes?.departures
+  const boardRows = (board?.groups ?? []).flatMap((g) => g.rows)
   const cards = CARD_KEYS.filter((k) => p[k])
   // Ask the School restates figures inside questions, so it backs nothing.
   const text = cards.filter((k) => k !== 'ask').flatMap((k) => printed(p[k]))
 
-  /** Is `n` this school's route count? Route rows are counted; with none, the
-   *  routes card must print it. Returns what is wrong, or null. */
+  /** Is `n` this school's route count? Route rows are counted, and so are the distinct
+   *  routes on a departure board; with no route rows, the routes card must also print it.
+   *  Returns what is wrong, or null. */
   const routeCountProblem = (n) => {
+    if (board && routeNumbers(board).length !== n) return `the departure board holds ${routeNumbers(board).length} distinct routes`
     if (rows.length) return n === rows.length ? null : `the routes card holds ${rows.length} route rows`
     const says = new RegExp(`(?<![\\d.,])${n} (?:bus )?routes\\b`)
     return p.routes && printed(p.routes).some((s) => says.test(s))
@@ -421,6 +438,84 @@ for (const slug of slugs) {
     layouts.push(`${slug}: service-area map, ${points.length} of ${map.rows.length} places on it`)
   }
 
+  /* 12. departure board */
+  if (board) {
+    if (groups.length || chart || map) bad('the routes card has `departures` together with another shape: the school\'s pages pick one')
+    const columns = board.leavesSchool
+    const { mornings, dismissals, activities } = boardColumns(board)
+    const riderIds = (board.riders ?? []).map((r) => r.id)
+    const used = new Set(boardRows.flatMap((r) => r.afternoons))
+    const timed = (who, time, half) => {
+      if (minutes(time) === null) bad(`${who}: "${time}" is not a clock time like "7:20 am"`)
+      else if (!time.endsWith(half)) bad(`${who}: "${time}" is a ${half === 'am' ? 'morning bus' : 'bus leaving school'}, so it must be ${half}`)
+    }
+    /** Grades and riders come together, and each rider is one the picker offers. */
+    const graded = (who, x) => {
+      if (Boolean(x.grades) !== Boolean(x.riders?.length)) bad(`${who} has ${x.grades ? 'grades but no riders' : 'riders but no grades'}: the picker would not match what it prints`)
+      for (const id of x.riders ?? []) if (!riderIds.includes(id)) bad(`${who}: rider "${id}" is not in the picker`)
+    }
+    if (new Set(columns.map((c) => c.id)).size !== columns.length) bad('departure board: two columns in leavesSchool share an id')
+    if (new Set(riderIds).size !== riderIds.length) bad('departure board: two riders share an id')
+    columns.forEach((c, i) => {
+      const who = `departure board, the ${c.time} column`
+      timed(who, c.time, 'pm')
+      graded(who, c)
+      if (!used.has(c.id)) bad(`${who} is used by no stop`)
+      const before = columns[i - 1]
+      if (before?.kind === 'activity' && c.kind === 'dismissal') bad(`${who} is a dismissal bus after an activity bus: dismissal columns come first`)
+      if (before?.kind === c.kind && minutes(before.time) >= minutes(c.time)) bad(`${who} is not later than the ${before.time} column before it`)
+      if (c.starred && !board.starNote?.trim()) bad(`${who} is starred, but there is no starNote`)
+    })
+    if (board.starNote && !columns.some((c) => c.starred)) bad('departure board: there is a starNote, but no column is starred')
+    if (board.starNote && !board.starNote.startsWith('* ')) bad('departure board: starNote does not start with "* ", so nothing ties it to its column')
+    for (const id of riderIds)
+      if (![...columns, ...boardRows.flatMap((r) => r.mornings)].some((x) => x.riders?.includes(id))) bad(`departure board: the picker offers "${id}", but no time is for that rider`)
+    const seen = new Set()
+    for (const g of board.groups) {
+      let before = null
+      for (const r of g.rows) {
+        const who = `departure board, Route ${r.route} ${r.stop}`
+        const key = `${r.route}|${r.stop}|${r.address ?? ''}`
+        if (seen.has(key)) bad(`${who} appears twice`)
+        seen.add(key)
+        departureCount += r.mornings.length + r.afternoons.length
+        if (!r.address && !r.detail) bad(`${who} has neither an address nor a detail`)
+        if (!r.mornings.length && !r.afternoons.length) bad(`${who} has no bus at all`)
+        r.mornings.forEach((m, i) => {
+          timed(who, m.time, 'am')
+          graded(`${who}, ${m.time}`, m)
+          if (i && minutes(r.mornings[i - 1].time) >= minutes(m.time)) bad(`${who}: "${m.time}" is not later than the morning bus before it`)
+        })
+        if (r.mornings.length > 1 && r.mornings.some((m) => !m.grades)) bad(`${who} has ${r.mornings.length} morning times but does not give the grades for each`)
+        const at = r.afternoons.map((id) => columns.findIndex((c) => c.id === id))
+        r.afternoons.forEach((id, i) => {
+          if (at[i] < 0) bad(`${who}: "${id}" is not a column in leavesSchool`)
+          else if (i && at[i] === at[i - 1]) bad(`${who} names the column "${id}" twice`)
+          else if (i && at[i - 1] >= 0 && at[i] < at[i - 1]) bad(`${who}: "${id}" is out of column order`)
+        })
+        const first = r.mornings.length ? minutes(r.mornings[0].time) : minutes(columns[at[0]]?.time ?? '')
+        if (before) {
+          if (g.shared) {
+            if (Number(before.r.route) >= Number(r.route)) bad(`${who} is out of order: a shared group runs by route number`)
+            const buses = (x) => JSON.stringify([x.mornings, x.afternoons])
+            if (buses(before.r) !== buses(r)) bad(`${who} does not have the same buses as the rest of "${g.name}", which draws one line for them all`)
+          } else if (first !== null && before.first !== null) {
+            if (first < before.first) bad(`${who} is out of order: stops run earliest bus first`)
+            else if (first === before.first && before.r.stop.localeCompare(r.stop, 'en') > 0) bad(`${who} is out of order: two stops with the same first bus run in alphabetical order`)
+          }
+        }
+        before = { r, first }
+      }
+      if (g.shared && g.rows.length < 2) bad(`departure board: "${g.name}" is shared but has ${g.rows.length} stop(s)`)
+      if (!g.rows.length) bad(`departure board: "${g.name}" has no stops`)
+    }
+    for (const [half, n] of [['morning', mornings.length], ['afternoon', dismissals.length + activities.length]])
+      if (n > MAX_HALF) bad(`departure board: ${n} ${half} columns, and a phone can show ${MAX_HALF}: a design change`)
+    if (board.arrivals?.status !== 'notStated' || !board.arrivals.question?.trim()) bad('departure board: arrivals must be notStated, with a question for Ask the School')
+    if (!p.ask) bad('has a departure board but no Ask the School card to carry its question about arrival times')
+    layouts.push(`${slug}: departure board from ${boardMinWidth(board)}px, ${boardRows.length} stops`)
+  }
+
   /* 4. fares */
   for (const c of p.cost?.cells ?? [])
     if (c.value?.includes('$') && !SCHOOL_YEAR.test(c.text)) bad(`cost cell "${c.title}" (${c.value}) names no school year`)
@@ -440,8 +535,8 @@ for (const slug of slugs) {
   for (const k of ['cost', 'carpool'])
     if (p[k] && !p[k].cells.some((c) => c.status !== 'notStated')) bad(`the ${k} card holds no published fact: omit the card`)
   for (const k of ['late', 'signup']) if (p[k] && !p[k].entries.length) bad(`the ${k} card has no entries: omit the card`)
-  if (p.routes && !rows.length && !points.length && !map?.rows.length)
-    bad('the routes card has no route row, no pickup point and names no place: omit the card')
+  if (p.routes && !rows.length && !points.length && !map?.rows.length && !boardRows.length)
+    bad('the routes card has no route row, no pickup point, no stop on a board and names no place: omit the card')
   if (p.ask && !qs.length) bad('the ask card has no questions: omit the card')
 }
 
@@ -452,6 +547,6 @@ if (errors.length) {
   process.exit(1)
 }
 console.log(
-  `✓ check:transportation: ${slugs.length} school(s), ${routeCount} routes, ${stopCount} timed stops, ${pickupTimeCount} pickup and drop-off times, ${placeCount} places on or beside a map, ${questionCount} questions; tiles, Compare values and gaps all agree with the cards`,
+  `✓ check:transportation: ${slugs.length} school(s), ${routeCount} routes, ${stopCount} timed stops, ${pickupTimeCount} pickup and drop-off times, ${departureCount} departures on a board, ${placeCount} places on or beside a map, ${questionCount} questions; tiles, Compare values and gaps all agree with the cards`,
 )
 for (const l of layouts) console.log(`  ${l}`)

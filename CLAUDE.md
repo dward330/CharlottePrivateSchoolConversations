@@ -447,11 +447,12 @@ bus, signing up, and carpool, parking and student driving, then Ask the School. 
 #3 from `/research-area-ideas` on 2026-12-14, named by the user that day, and its design is
 the design project page *Transportation & Carpool Section*, approved on 2026-12-23.
 **Charlotte Country Day is the first school** (plan `transportccd`), **Cannon the second**
-(plan `transportcannon`) and **Providence Day the third** (plan `transportpd`). The data lives in
+(plan `transportcannon`), **Providence Day the third** (plan `transportpd`) and **Charlotte Latin the
+fourth** (plan `transportlatin`). The data lives in
 `src/data/transportation.ts` (registry `TRANSPORTATION_CARDS`, the types, the overlay loader)
 and one file per school in `src/data/transportation/<slug>.ts`; the cards render from
 `src/components/Transportation.tsx` on the Learning Support `ls-*` classes, `sg-fig` and
-`sg-year`, plus the area's own `rv-*` routes graphic, `pv-*` Day chart and `sa-*` service-area map, with the small pieces it shares with School at a Glance in
+`sg-year`, plus the area's own `rv-*` routes graphic, `dp-*` departure board, `pv-*` Day chart and `sa-*` service-area map, with the small pieces it shares with School at a Glance in
 `src/components/GlancePrimitives.tsx`.
 
 It sits **directly after After School**, off Compare (`COMPARE_DEFERRED_TOPICS`) and out of
@@ -460,10 +461,11 @@ to school). `/transportation-and-carpool <school>` adds each later school: it re
 page every run, researches the school's own site in Claude in Chrome, scores a go / no-go and
 hands off to `/plan`. `npm run check:transportation` (in the build) holds the stat tiles and
 the Compare values to the cards, checks that every route's times rise in order and every route follows its grid's column order,
-reads every time on a Day chart, holds every map position to the research record, and fails on a gap with no question.
+reads every time on a departure board and a Day chart, holds every map position to the research record, and fails on a gap with no question.
 
 **What the school publishes picks the shape of Bus Routes & Stops:** stops in order draw as a
-stop grid or route lines (`groups`), pickup points with times but no order as the Day chart
+stop grid or route lines (`groups`), times the buses leave a stop or leave school, with no arrival times, as
+the departure board (`departures`), pickup points with times but no order as the Day chart
 (`pickups`), and place names with neither as the service-area map (`places`).
 
 **Routes** (user, 2026-12-25, plan `routelines`) are a **stop grid** (a column per stop, a row per
@@ -472,6 +474,14 @@ route) when the card is wide enough, and **route lines** when it is not, with on
 at a time. Country Day gets the grid from 760px. A group with more than 10 columns, or with no
 single order its routes all follow (`columns: null`), uses lines at every width. A stop with no
 published time is a NOT STATED chip, never an estimate, and its route carries the question.
+
+**The departure board** (user, 2026-12-25, plan `transportlatin`, Charlotte Latin first) is for a school whose
+published times are all departures and whose routes are mostly one stop: one row per stop, a circle when the
+bus leaves the stop, a square when a bus leaves school, and a "Your rider" picker by grade that fades and
+never hides. When a bus reaches school or a stop is NOT STATED, with its question in `arrivals`. A card under
+800px (Charlotte Latin's width) shows one block per stop. The columns are in order, not to scale, and are
+derived (`src/data/transportationDepartures.ts`). Its design is the page *Transportation & Carpool Section -
+Charlotte Latin*.
 
 **The Day chart** (user, 2026-12-25, plan `daychart`, Providence Day first) is one row per pickup
 point on one time scale: a circle at the morning pickup and at each afternoon drop-off, earliest

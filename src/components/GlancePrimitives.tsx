@@ -2,8 +2,10 @@
 // School at a Glance and Transportation & Carpool. Moved out of
 // SchoolGlance.tsx unchanged (plan `transportccd`), so both render them the
 // same way. The NOT STATED chip and the stop marker are Transportation & Carpool's
-// own, kept here because two of its files draw them (plan `daychart`).
+// own, kept here because two of its files draw them (plan `daychart`). So is the picker, which the
+// stop grid and the departure board share (plan `transportlatin`).
 
+import { useId } from 'react'
 import { useTranslation } from 'react-i18next'
 import type { ReactNode } from 'react'
 import { localizeMoneyText } from '../lib/format.ts'
@@ -96,4 +98,42 @@ export function NotStatedLegendItem() {
 /** A stop's marker: a circle for a neighborhood stop, a square for a campus. */
 export function StopMarker({ campus }: { campus?: boolean }) {
   return <span className={campus ? 'rv-dot is-campus' : 'rv-dot'} aria-hidden="true" />
+}
+
+/** A labelled row of chips that picks one thing: "All" first, then each option once. */
+export function ChipPicker({
+  label,
+  all,
+  options,
+  pick,
+  onPick,
+}: {
+  label: string
+  all: string
+  options: { id: string; name: ReactNode }[]
+  /** The picked option's id, or null for All. */
+  pick: string | null
+  onPick: (id: string | null) => void
+}) {
+  const labelId = useId()
+  const chip = (id: string | null, text: ReactNode) => (
+    <button
+      key={id ?? 'all'}
+      type="button"
+      className={pick === id ? 'as-filter is-active' : 'as-filter'}
+      aria-pressed={pick === id}
+      onClick={() => onPick(id)}
+    >
+      {text}
+    </button>
+  )
+  return (
+    <div className="as-filters rv-pick" role="group" aria-labelledby={labelId}>
+      <span id={labelId} className="as-filters-label text-muted">
+        {label}
+      </span>
+      {chip(null, all)}
+      {options.map((o) => chip(o.id, o.name))}
+    </div>
+  )
 }
