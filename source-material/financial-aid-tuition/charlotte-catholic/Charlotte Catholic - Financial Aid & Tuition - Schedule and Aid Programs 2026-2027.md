@@ -126,3 +126,8 @@ Fetched https://www.discovermacs.org/admissions/tuitionandaffordability (HTTP 20
 
 - https://www.discovermacs.org/admissions/tuitionandaffordability (fetched): the 2026-2027 rate table has an Options block after the High block, with "Options – CCHS $24,077 $18,345".
 - Same page: "$150 per new student", "$150 per returning student", "$75 per PK student". Opportunity Scholarship: "There is no income cap to apply for this program."
+
+### Re-verification 2026-12-26 (plan transportcatholic)
+
+- MACS bus registration form for 2026-2027, linked from https://www.discovermacs.org/admissions/transportation: https://resources.finalsite.net/images/v1776092495/discovermacsorg/ulx7sto3xhhdrckbcwfn/BusPackage2026-27.pdf (PDF, read 2026-12-26). "RATES ARE PER CHILD": Two-Way Rider $2,146.00; One-Way Rider $1,452.00. "$75 per child registration fee", non-refundable. The rides to and from Harris YMCA ($823.00 and $485.00) are on the Transportation & Carpool card only.
+- https://www.charlottecatholic.org/about-us/admissions (read 2026-12-26): tuition assistance funds "do not include bus, activity or graduation fees".

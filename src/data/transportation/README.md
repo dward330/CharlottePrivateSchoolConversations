@@ -9,7 +9,8 @@ which draw as the service-area map (plan `servicemap`).
 Providence Day School is the third (2026-12-25, plan `transportpd`) and the first with the Day chart
 (plan `daychart`), for pickup points with times and no stop order. Charlotte Latin School is the fourth
 (2026-12-25, plan `transportlatin`) and the first with the departure board, for a school that gives the
-times its buses leave and no arrival times.
+times its buses leave and no arrival times. Charlotte Catholic High School is the fifth (2026-12-26, plan
+`transportcatholic`) and the first that draws route lines at every width: its routes need 18 and 19 columns.
 
 The area answers one parent question: how does a child get to this school and home again?
 It sits **directly after After School**. It is **off Compare** (`COMPARE_DEFERRED_TOPICS`)
@@ -55,7 +56,7 @@ left there would ship in `src/content/`. Folders starting with `_` are skipped.
 
 | The school publishes | Drawn as | Field | School |
 |---|---|---|---|
-| Stops in order, with or without every time | stop grid or route lines | `groups`, `stops` | Country Day |
+| Stops in order, with or without every time | stop grid or route lines | `groups`, `stops` | Country Day; Charlotte Catholic (lines only) |
 | When buses leave each stop or leave school, no arrival times, mostly one stop a route | departure board; one block per stop on a narrow card | `departures` | Charlotte Latin |
 | Pickup points with times, no order | Day chart | `pickups` | Providence Day |
 | Place names, no order, no times | service-area map with one list; the list alone on a card 760px wide or less | `places` | Cannon |
@@ -102,6 +103,9 @@ proposal page in the design project, and it waits for the user. The icons are `p
   an order every route follows left to right, or `null` when none works. The card picks the grid
   or the route lines from its own width ([`../transportationRoutes.ts`](../transportationRoutes.ts));
   a `null` or more than 10 columns means route lines at every width.
+- **A bus shared with other schools is cut at this school's campus:** the morning run ends there and the
+  afternoon run starts there. The stops beyond it are for other schools' riders, so they stay in the research
+  record. Another school that a student does ride past is an ordinary stop, never a campus.
 - **A stop with no published time** is `status: 'notStated'` in place of `time`, and its route
   carries the `question`. Never estimate a time.
 - **Times that are all departures go in `routes.departures`,** the departure board. `leavesSchool` lists
