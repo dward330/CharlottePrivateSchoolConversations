@@ -103,6 +103,10 @@ proposal page in the design project, and it waits for the user. The icons are `p
   an order every route follows left to right, or `null` when none works. The card picks the grid
   or the route lines from its own width ([`../transportationRoutes.ts`](../transportationRoutes.ts));
   a `null` or more than 10 columns means route lines at every width.
+- **More than 12 routes drawn as lines scroll in place** in a card wider than 570px, in Learning
+  Support's scroll box, under a count caption (user, 2026-12-26, Charlotte Catholic first). The picker and
+  legend stay above the box, and picking a stop brings its first bus to the top. A narrow card, a phone
+  held sideways and a printed page show every route. Nothing is typed in the data for it.
 - **A bus shared with other schools is cut at this school's campus:** the morning run ends there and the
   afternoon run starts there. The stops beyond it are for other schools' riders, so they stay in the research
   record. Another school that a student does ride past is an ordinary stop, never a campus.

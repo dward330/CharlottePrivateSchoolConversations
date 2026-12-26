@@ -24,6 +24,8 @@ export type RoutesLayout = 'grid' | 'across' | 'down'
 export const MAX_COLUMNS = 10
 /** A route with more stops than this runs down the page at every width. */
 export const LONG_ROUTE = 5
+/** Route lines longer than this many routes, all groups together, scroll in place. */
+export const SCROLL_MIN = 12
 /** The width of the route column, and the least a stop column may have, in px. */
 const ROUTE_COLUMN = 132
 const STOP_COLUMN = 78
@@ -45,6 +47,15 @@ export function gridMinWidth(groups: TransportRouteGroup[]): number | null {
 export function layoutFor(width: number, gridMin: number | null): RoutesLayout {
   if (gridMin !== null && width >= gridMin) return 'grid'
   return width <= DOWN_MAX ? 'down' : 'across'
+}
+
+/**
+ * Does the list of routes scroll in place? Only route lines in a wide card do (user,
+ * 2026-12-26): a phone shows every route in full, and a grid's column names have to stay
+ * above its rows.
+ */
+export function scrollsInPlace(layout: RoutesLayout, routeCount: number): boolean {
+  return layout === 'across' && routeCount > SCROLL_MIN
 }
 
 /**

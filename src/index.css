@@ -8320,7 +8320,8 @@ a.cs-college-name:focus-visible {
 /* Transportation & Carpool, Bus Routes & Stops (plan `routelines`), from the design
    project pages "Transportation & Carpool Section" and "… - Route States". Timed
    routes draw as a stop grid or as route lines; the component picks one from the
-   card's own width (lib/useRoutesLayout.ts), so there is no media query here. */
+   card's own width (lib/useRoutesLayout.ts), so no layout is a media query. More than 12
+   route lines in a wide card scroll in Learning Support's box (`ls-staff-scroll`). */
 .rv-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .rv-pick{margin-bottom:12px}
 .rv-pick .as-filter:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
@@ -8381,6 +8382,11 @@ a.cs-college-name:focus-visible {
 /* The site-wide row hover would tint a route's cells but not its name. */
 .rv-grid tbody tr:hover td:not(.is-pick){background:none}
 @media (prefers-reduced-motion:reduce){.rv-card [data-match]{transition:none}}
+/* A phone held sideways is wide enough for the scroll box but too short for it. */
+@media (max-height:500px){
+  .rv-card .ls-staff-scroll{max-height:none;overflow:visible;border-block:0;background:none}
+  .rv-card .ls-staff-count{display:none}
+}
 /* The Day chart (plan `daychart`), Option B of the design project page "Pickup Areas
    Visual Options": one row per pickup point on one time scale. Every position is an
    inline percentage (data/transportationPickups.ts). The rows stack by the card's own

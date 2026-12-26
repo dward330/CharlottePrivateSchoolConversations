@@ -34,7 +34,7 @@
 // fewer with no change here. A new icon, card or layout is a design change, and
 // this area has no standing approval for one.
 
-import { useId, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useId, useRef, useState, type ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
 import { localizeMoneyText } from '../lib/format.ts'
 import { useRoutesLayout } from '../lib/useRoutesLayout.ts'
@@ -53,7 +53,7 @@ import { PickupDayChart } from './PickupDayChart.tsx'
 import { ServiceAreaCard } from './ServiceAreaCard.tsx'
 import { SourceRow, type Source } from './SourceRow.tsx'
 import { askQuestions } from '../data/transportationAsk.ts'
-import { LONG_ROUTE, gridMinWidth } from '../data/transportationRoutes.ts'
+import { LONG_ROUTE, gridMinWidth, scrollsInPlace } from '../data/transportationRoutes.ts'
 import {
   type TransportAskCard,
   type TransportChip,
@@ -354,6 +354,21 @@ function TimedRoutes({
   // This component outlives a move between schools, so a pick must be one of ours.
   const place = hasPicker ? neighborhood.find((s) => s.id === picked) : undefined
   const pick = place?.id ?? null
+  const scrolls = scrollsInPlace(layout, routeCount)
+  const box = useRef<HTMLDivElement>(null)
+  // A picked stop's first bus may sit below the scroll box's edge, so bring it to the top.
+  // Only the box moves, never the page. A group's first route brings its heading with it.
+  useEffect(() => {
+    const el = box.current
+    if (!el || !scrolls) return
+    const row = pick === null ? null : el.querySelector('.rv-route[data-match="true"]')
+    const target = row?.previousElementSibling?.matches('.rv-route') ? row : row?.parentElement
+    const top = target
+      ? target.getBoundingClientRect().top - el.getBoundingClientRect().top - el.clientTop + el.scrollTop
+      : 0
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    el.scrollTo({ top, behavior: still ? 'auto' : 'smooth' })
+  }, [pick, scrolls])
   return (
     <div className="rv-card">
       {/* Zero height: its width is the card's, and a change of layout never resizes it. */}
@@ -371,7 +386,16 @@ function TimedRoutes({
       {layout === 'grid' && (
         <p className="text-muted rv-grid-note">{t('transportation.gridHint')}</p>
       )}
-      <div className="ls-groups">
+      {scrolls && (
+        <p className="text-muted ls-staff-count" id={`${headId}-scroll`}>
+          {t('transportation.routesScroll', { count: routeCount })}
+        </p>
+      )}
+      <div
+        ref={box}
+        className={scrolls ? 'ls-groups ls-staff-scroll' : 'ls-groups'}
+        {...(scrolls && { role: 'region', tabIndex: 0, 'aria-labelledby': `${headId}-scroll` })}
+      >
         {groups.map((g, gi) => {
           const total = g.rows.length
           return (

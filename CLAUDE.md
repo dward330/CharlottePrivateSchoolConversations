@@ -476,7 +476,8 @@ route) when the card is wide enough, and **route lines** when it is not, with on
 (`src/lib/useRoutesLayout.ts`; the rules are in `src/data/transportationRoutes.ts`) and renders one
 at a time. Country Day gets the grid from 760px. A group with more than 10 columns, or with no
 single order its routes all follow (`columns: null`), uses lines at every width, as Charlotte Catholic
-does. A bus shared with other schools is cut at this school's campus. A stop with no
+does. **More than 12 routes drawn as lines scroll in place** in a wide card, never on a phone (user,
+2026-12-26), and picking a stop brings its first bus into view. A bus shared with other schools is cut at this school's campus. A stop with no
 published time is a NOT STATED chip, never an estimate, and its route carries the question.
 
 **The departure board** (user, 2026-12-25, plan `transportlatin`, Charlotte Latin first) is for a school whose

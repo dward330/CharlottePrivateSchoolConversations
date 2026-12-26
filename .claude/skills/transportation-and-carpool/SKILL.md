@@ -725,6 +725,9 @@ add no component or CSS unless an approved proposal drew a new shape.
   compare with the rows.
 - **More than 10 columns means route lines at every width,** even when one order works. `columns` is still
   typed, because the check fails a `null` when an order exists.
+- **More than 12 routes drawn as lines scroll in place** in a wide card (user, 2026-12-26). A phone shows
+  them all. The component does it from the row count, so it needs no data and no design approval. The
+  design page is *Transportation & Carpool Section - Charlotte Catholic*.
 - **Generate the rows from the record's route table by script,** then compare the rendered page with the
   record by script.
 - **charlottecatholic.org limits bulk reads** (HTTP 429). Open its pages one at a time.

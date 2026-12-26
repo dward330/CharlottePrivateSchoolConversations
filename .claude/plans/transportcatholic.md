@@ -304,7 +304,9 @@ Nothing below runs until they confirm the wording. For every bug that review fin
 
 ### Phase 2 — Every other locale
 
-1. **No chrome work.** No key is added.
+1. **Chrome:** two keys, `transportation.routesScroll_one` and `transportation.routesScroll_other`, in the
+   nine catalogs besides `en.json` (added after the English build, for the scrolling route list). Use each
+   locale's own plural forms, and match its wording for `glance.entriesScroll` and `transportation.routes`.
 2. **Prose**, for each `PROSE_TRANSLATED` locale (`es bn ht te fr fa it hi ar`), by stamp from a fresh
    extract: `transportation`, plus the changed units of `financial-aid-report`. Method:
    `.claude/docs/prose-translation-architecture.md` and `src/data/overlays/NOTES.md`.
@@ -401,6 +403,15 @@ Built as planned, on the approved route lines, with no component, CSS or design 
   Every step after it was run on its own and passes. `audit:daterender` also fails until Phase 2, on untranslated dates only.
 - **The browser audits were scoped from a scratch worktree** without the `newContent.ts` change, as `transportpd` did, so they
   covered the area's five sections and Charlotte Catholic's Financial Aid.
+
+**Added after review pass 3** (user, 2026-12-26: "we can do the scroll just for the non-mobile views, and you have my approval now"):
+the routes card was 2,210px tall on a computer, so its bus rows now scroll in place.
+
+- Route lines of more than 12 routes (`SCROLL_MIN`, `scrollsInPlace()` in `src/data/transportationRoutes.ts`) sit in Learning
+  Support's scroll box under a count caption, in a card wider than 570px. The card is 884px tall. Only Charlotte Catholic changes.
+- The picker and legend stay above the box. Picking a stop brings its first bus to the top of the box, and the page does not move.
+- A phone, a phone held sideways (500px tall or less) and a printed page show every route.
+- Designed first on a new page, *Transportation & Carpool Section - Charlotte Catholic*, then built to it.
 
 ### Adversarial review 2026-12-26
 
