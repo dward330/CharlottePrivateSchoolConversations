@@ -404,6 +404,8 @@ error state on the live site.
 - `/consistency-self-scan` — the app against itself; run it after the refresh ships.
 - `/admissions-refresh` — the Admissions-only pass, with the entry-cycle question and the
   school's nineteen `adm-*` Compare cells. Use it when only admissions dates may have moved.
+- `/transportation-and-carpool` — refreshes the Transportation & Carpool area alone, for a school
+  that has it. Use it when only bus routes, fares or carpool rules may have moved.
 - `/athlete-commits`, `/wells-fargo-cup`, `/nc-admissions-refresh` — the derived cards this
   skill leaves alone.
 - `.claude/plans/pdrevamp.md` — the run this skill was distilled from, with its

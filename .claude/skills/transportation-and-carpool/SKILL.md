@@ -1,32 +1,37 @@
 ---
 name: transportation-and-carpool
 description: >
-  Build a school's Transportation & Carpool research area (slug `transportation`) from the
-  school's OWN live website: bus routes and stops, what the bus costs, shuttles and the late
-  bus, how to sign up, carpool, parking and student driving. Takes the school as its
-  argument (`/transportation-and-carpool charlotte-country-day`); with no argument, or one
-  that does not match exactly one school in the app, it asks before doing anything else.
-  Reads the approved design page at the start of every run, reads every page that says how
-  students get to school (in Claude in Chrome, since most roster sites block scripted
-  fetches), records every fact with its URL and read date, re-verifies what the cards would
-  print, captures the four Compare values, scores a go / no-go and hands off to /plan. The
-  area is built (Charlotte Country Day first, plan transportccd, 2026-12-23), so each run adds
-  one school to it. A
-  school that needs a card or layout the design does not have gets a design-change proposal
-  page and waits for the user's approval; there is NO standing approval here. Use when the
-  user types /transportation-and-carpool, or asks to "add Transportation & Carpool for
-  <school>", "do the bus and carpool section for <school>", "add the next school to
-  Transportation & Carpool". This skill writes ONLY source-material, a design proposal page
-  when one is needed, and the plan (via /plan), never app code.
+  Add a school's Transportation & Carpool research area (slug `transportation`), or refresh it
+  when the school already has one, from the school's OWN live website: bus routes and stops,
+  what the bus costs, shuttles and the late bus, how to sign up, carpool, parking and student
+  driving. Takes the school as its argument (`/transportation-and-carpool
+  charlotte-country-day`) and picks the mode itself: no data file for the school means ADD (full
+  research, a go / no-go, a build plan); a data file means REFRESH (the same full read of the
+  live site, then every route, time, fare, date, rule, question and citation compared with what
+  the app shows, and a plan that changes only what moved). With no argument, or one that does
+  not match exactly one school in the app, it asks first. Reads the approved design page every
+  run and the site in Claude in Chrome, records every fact with its URL and read date, and hands
+  off to /plan. A new card or layout needs the user's approval; there is NO standing approval
+  here. Use when the user types /transportation-and-carpool, or asks to "add Transportation &
+  Carpool for <school>", "add the next school to Transportation & Carpool", "refresh <school>'s
+  bus routes", "are <school>'s bus fares still right", "has <school> posted next year's bus
+  schedule". This skill writes ONLY source-material, a design proposal page when one is needed,
+  and the plan (via /plan), never app code.
 ---
 
 # /transportation-and-carpool — from a school's own website to a Transportation & Carpool plan
 
 How a child gets to this school and home again: the bus routes and every stop, the fare, the
 shuttle and the late bus, how and when to sign up, and what the school says about carpool,
-parking and student drivers. The flow is **resolve the school → read the design page → read
-the school's own site → record every fact → re-verify → score → go / no-go → propose any
-design change → `/plan` → `/implement`**.
+parking and student drivers. **One command, two modes** (user, 2026-12-26), and Step 0 picks the
+mode from the repo:
+
+- **Add**, for a school without the area: **resolve the school → read the design page → read
+  the school's own site → record every fact → re-verify → score → go / no-go → propose any
+  design change → `/plan` → `/implement`**.
+- **Refresh**, for a school that has it: **read what the app holds → the same full read of the
+  school's own site → compare every fact → re-check the layout → the user's calls → update the
+  record → `/plan` → `/implement`**. The *Refresh mode* section says how it uses the steps below.
 
 It is modeled on [`/school-at-a-glance`](../school-at-a-glance/SKILL.md) (user, 2026-12-23)
 and keeps that skill's phases, file locations and conventions. Where the two differ, the
@@ -194,7 +199,8 @@ fewer than three places on the map, where the list alone is used at every width.
   recorded as a lead, marked as not from the school, and nothing from it is printed. A gap
   press seems to fill stays NOT STATED with its question. Niche, Private School Review,
   forums and search snippets are never evidence either.
-- **Live pages only.** A Wayback copy or a prior-year route sheet is a LEAD.
+- **Live pages only.** A Wayback copy or a prior-year route sheet is a LEAD. The one way a printed
+  fact outlives its page is the user's call in a refresh (R5).
 - **Copy every figure char-for-char,** with its page: every time, fare, date and count.
   Never round, total, annualize or convert a fare. Write the clock as the design does
   (`7:20 am`, `5:15 pm`) with the school's own digits.
@@ -226,16 +232,22 @@ fewer than three places on the map, where the list alone is used at every width.
    stop.
 2. **Confirm the school by name and city** on its own pages. Same-name schools exist in
    other states.
-3. **Pick the mode from the repo, never from memory:**
-   - **Next-school mode is the normal case**: the area was built on 2026-12-23 (plan
-     `transportccd`, Charlotte Country Day first). Read its live contract in Step 1. Cannon
-     is the second school (plan `transportcannon`, 2026-12-24), Providence Day the third
-     (plan `transportpd`, 2026-12-25) and Charlotte Latin the fourth (plan `transportlatin`,
-     2026-12-25).
-   - **First-school mode** (history) applied while `src/data/transportation.ts` did not exist: its
-     plan built the area once (Part A) and added Charlotte Country Day (Part B).
-4. If the school already holds the area, ask whether this is a refresh. If
-   `.claude/plans/INDEX.md` already has a plan for it, say so.
+3. **Pick the mode from the repo, every run, never from memory or a list in this file:**
+
+   ```bash
+   ls src/data/transportation/<slug>.ts     # exists → refresh mode; missing → add mode
+   ```
+
+   - **The file exists → refresh mode.** Do Step 1, then follow the *Refresh mode* section.
+   - **It does not → add mode**, Steps 1–9 in order. That includes a school with only a
+     `source-material/transportation/_compare/` record from an earlier NO-GO: read the record
+     first as a list of leads, research the site afresh and score it again.
+
+   Say which mode and why in one line ("Cannon has a data file, so this is a refresh"). **Do not
+   ask which mode.** (First-school mode is history: it built the area once, with Charlotte Country
+   Day, plan `transportccd`, 2026-12-23. Cannon, Providence Day and Charlotte Latin followed.)
+4. Read `.claude/plans/INDEX.md`. If a plan that adds or refreshes this school's area is not yet
+   implemented, say so and ask whether to go on: the data file does not show that work yet.
 5. Tell the developer to turn on the Claude in Chrome extension, and confirm it is connected.
 
 ## Step 1 — read the design page and the live contract
@@ -252,7 +264,7 @@ Every run, before any research:
   widths: the grid, lines across, and lines down. Read any `… - Proposal - <School>.dc.html` page beside it and note its
   status. **If the artifact tools cannot list or read the project, stop and ask the user to
   reconnect the Claude artifacts connector.** Never work from this file's summary instead.
-- In next-school mode: `src/data/transportation.ts` (registry, types, icon vocabulary),
+- `src/data/transportation.ts` (registry, types, icon vocabulary),
   `src/data/transportation/README.md`, **every shipped school's data file** (card and cell
   counts, for Step 5), the area's chrome keys in `src/locales/en.json`, and the area's
   section of `.claude/docs/DATA-SCHEMA.md`, including the data points each school carries.
@@ -373,6 +385,9 @@ the record and in the school's data file (a typed, unrendered `compare` block).
 never in a `<slug>/` folder: a topic folder for a school makes the section render (the
 Admissions `_compare/` precedent).
 
+**A school that had only a `_compare/` record and now gets a section** keeps that record, with a
+dated line under `## Method` saying the new record supersedes it.
+
 If a gap is worth one more look, do one targeted pass and record it as
 `### Second pass <date>` under `## Method`.
 
@@ -470,7 +485,7 @@ Its gaps still become Ask the School questions when a sibling card remains.
 2. at least **two of the five** content cards (Ask the School excluded) hold a published
    fact;
 3. at least **four published facts** in all, so the tile row can be filled from real figures;
-4. **next-school mode only:** the school fills at least **60% of the thinnest shipped
+4. the school fills at least **60% of the thinnest shipped
    school's content-card count**, rounded up. Count it from the data files every run; never
    carry a number forward.
 
@@ -544,11 +559,11 @@ Invoke the `plan` skill with a brief carrying everything a fresh window needs:
 - the user's decisions from Step 6, quoted with their date;
 - the hard constraints above.
 
-**Every plan is two-phase** (English first, then every locale in `PROSE_TRANSLATED`), keeps
-`DATA-SCHEMA.md` current through `npm run schema` and `check:schema`, adds the school's
-`area` entry to `src/data/newContent.ts` dated to the merge day in UTC, and ends by
+**Every plan is two-phase** (English first, then every locale in `PROSE_TRANSLATED`) and keeps
+`DATA-SCHEMA.md` current through `npm run schema` and `check:schema`. **An add plan** also adds the
+school's `area` entry to `src/data/newContent.ts`, dated to the merge day in UTC, and ends by
 re-capturing the design project's *Transportation & Carpool Section* page and *Home* (whose
-area counts move). `/implement`'s closing report repeats the four extra report parts from
+area counts move). **A refresh plan** follows R8 on both. `/implement`'s closing report repeats the four extra report parts from
 Step 6.
 
 **Verification every plan carries:**
@@ -582,7 +597,7 @@ Step 6.
   `audit:cardlink` for the new card links;
 - the built page read against the design page, card by card.
 
-**Next-school plans** add the school's data file and register it, ingest the record, and
+**Add plans** add the school's data file and register it, ingest the record, and
 add no component or CSS unless an approved proposal drew a new shape.
 
 ### What the first build settled (plan `transportccd`, 2026-12-23)
@@ -749,6 +764,196 @@ commit** the research records; `/implement` commits them on its branch.
 The normal flow, with its adversarial review at the end of Phase 1 and its stop for the
 user's English review. **Never deploy** unless the user asks at that moment.
 
+## Refresh mode — a school that already has the area
+
+The user asked for this on 2026-12-26: add the area when it is missing, and update the school's
+data from a fresh pull when it exists. A refresh is **the same research as an add, compared with
+what the app shows**. Every hard constraint, the design rules and the approval rule above apply
+unchanged. There is no go / no-go: the school already has its section.
+
+| Shared step | In a refresh |
+|---|---|
+| 0, 1 | as written, then R1 |
+| 2 (read the site) | R2: in full, never only the pages already cited |
+| 3 (the record) | R6: the same record, updated in place |
+| 4 (re-verify) | as written, on every value the plan would change |
+| 4b, 4c (layout, positions) | R4 |
+| 5 (score) | replaced by the before / after table in R7 |
+| 6 (report) | R7 |
+| 7 (design proposal) | as written, only when the data no longer fits |
+| 8, 9 (`/plan`, `/implement`) | as written, plus the R8 lines |
+
+### R1 — read what the app holds
+
+- **The data file**, `src/data/transportation/<slug>.ts`, all of it: the lead, the tiles, every
+  card with its teaser, note and `sources`, every `notStated` and its question, `ask.questions`,
+  `ask.asOf`, the `verify` notes, and the unrendered `compare` block.
+- **The research record**, and the *Place Locations* record when there is one. Look hardest at
+  "Stated two ways", "Not found", "Held, no card yet" and `## Method`.
+- **The user's earlier decisions for this school.** They sit in the record (often under *User
+  decisions*) and in the school's plans (find them in `INDEX.md`). List them. **Never ask a settled
+  question again while the pages behind it still read the same**: Cannon prints the homepage's 14
+  routes, and Charlotte Latin prints the June 5 deadline, because the user chose so.
+- **Everything that restates the area**: `scripts/data_dependents.json`, the `transportation`
+  entry and every entry that names `src/data/transportation/`. Then grep the school's other data
+  files for `bus`, `shuttle` and `carpool`, as the hard constraints say.
+
+### R2 — a fresh pull
+
+1. **Census the citations.** Open every URL in the data file's `sources` and in the record's
+   sources table, and class each one with `/site-recheck` Step 3's five classes: **live,
+   redirected, moved, reduced, gone**. Its traps apply: a 200 proves nothing without the page title
+   and a sentence of content, and a redirect to the homepage is **gone**. Print the count.
+2. **Run Step 2 in full**, from the school's own menu and site search, with its whole checklist. A
+   school that adds a bus page or a new form does not change the pages we already cite, so a
+   refresh that opens only those misses it.
+3. **Bypass the browser cache**, and download every PDF and form again into `_raw/<slug>/` under a
+   name that carries its school year. Keep the old file: two route sheets are easiest to compare
+   side by side. `_raw/` is local only, so an empty folder means nothing was kept on this machine,
+   not that nothing was read. Compare with the record then.
+4. **Write down what each page says before looking at our figure for it.** Reading a page to
+   confirm a number is how a changed number gets missed.
+
+### R3 — compare every fact
+
+Go through the data file top to bottom, then through the new notes for anything the file lacks.
+Give each fact one class:
+
+| Class | Meaning | What happens |
+|---|---|---|
+| **SAME** | the page still says it | counted, not listed |
+| **CHANGED** | the page says it differently now, "we no longer offer this" included | old → new, char-for-char, with the URL |
+| **NEW** | a route, stop, fare, date or rule the app does not show | goes on its card, by the adapting rules |
+| **ANSWERED** | a NOT STATED item the school now publishes | the cell gets the fact and **its question goes** |
+| **SETTLED BY THE SCHOOL** | pages that disagreed now agree | print the agreed fact; its Ask the School question goes |
+| **DROPPED** | no page says it any more | R5 |
+| **DISAGREEING** | the pages newly give two answers | an Ask the School question, never resolved by us |
+
+- **Compare every route, stop and time by script,** from the new table against the data file, both
+  ways. One moved time in a long timetable is not visible by eye. Print the counts: routes, stops
+  and times, before and after.
+- **For every CHANGED value, grep the data file for the old one.** The lead, a tile, a teaser, a
+  note, a question and `compare` all restate the cards, and `check:transportation` holds only the
+  tiles and `compare`. Each hit goes in the brief.
+- **A stop keeps its `id`** when it is the same place, even if the school respells it. A new
+  spelling is a new `stop` name, not a new stop, when a page shows it is the same place.
+- **A figure's year is part of the figure.** The same fare under a new school year is CHANGED.
+
+### R4 — check that the layout still fits
+
+Run Step 4b again on the new data. **The school may now publish more, or less, than it did**, and
+then the routes card moves to another of the four standard layouts: place names that gained stops in
+order become the stop grid; a school that took its timetable behind a login may fall back to the
+service-area map. That needs no approval, because all four are approved. Say it plainly at the top
+of the report, with the reason. A school that fits none of the four is a Step 7 proposal, as in an
+add.
+
+- **Stop grid:** work out each group's `columns` again. One new route can break the order (then
+  `null`) or take a group past 10 columns.
+- **Day chart and service-area map:** test the new times with `dayScale()` or the new positions with
+  `mapLayout()` before the report, as *Design changes need the user's approval* says.
+- **Service-area map:** keep every recorded position whose place has not changed. Run Step 4c only
+  for a new name, or for the campus if the school moved. **Delete the row of a place that left the
+  list** from *Place Locations*: the check reads every row there, so an old one would let a stale
+  position pass.
+- **Leaving a layout that only this school uses** (count the data files) changes the documents that
+  name the school as its example. R8 lists them.
+
+### R5 — the user's calls, one round
+
+Ask with `AskUserQuestion`, in one round with anything else R7 needs. Ask only these:
+
+1. **A new school year, when both years are live at once.** Schools post next year's fares and
+   sign-up dates in spring, while this year's buses still run. Offer two answers and say what each
+   does:
+   - **Move to the new year now.** Each fact the school has posted for it moves. A fact it has not
+     posted yet keeps this year's figure, with its year on the card, while its page is still live.
+   - **Wait.** Only corrections to the current year ship. The new year's facts go in the record
+     under "Held, no card yet".
+
+   **When the pages show only the new year, do not ask:** update to it and say so in the report.
+2. **Each DROPPED fact**, one question each, never one answer for the lot. Say whether the page is
+   gone or is live and silent, and whether a Wayback capture exists. The answers:
+   - **NOT STATED, with its Ask the School question.** Recommend this for anything a parent would
+     expect to find. It is the area's normal rule for a gap.
+   - **Keep it, with its year on the card and a dev-only `verify` note.** Only for a fact whose year
+     is known. Never for a stop time or a fare: a parent would act on it.
+   - **Remove it**, when a parent would not miss it.
+3. **A fact newly stated two ways** where it is unclear which page is the specific one.
+
+**If the school's site now says nothing at all on getting to school,** do not empty the cards and do
+not remove the section. Report it and ask. Removing a section is its own plan.
+
+### R6 — update the record in place
+
+There is one research record per school, and it holds today's facts. **Do not add a second file:**
+the ingest publishes every record in the folder, and two would ship two sets of fares.
+
+- Replace the changed tables and quotes, and give every row in the sources table its new read date.
+- Under `## Method`, add `### Refresh <YYYY-MM-DD> (/transportation-and-carpool)`: the census counts,
+  one old → new line per change with its URL, what was ANSWERED, SETTLED or DROPPED, the layout
+  verdict, the user's calls, and the commit that holds the previous tables (`git log -1 --format=%h
+  -- <record>`).
+- **Keep every earlier `## Method` entry and every user decision.** When new pages overtake a
+  decision, say so beside it.
+- Update "Compare values", "Stated two ways", "Not found" and "Held, no card yet". An item that
+  gained a card leaves "Held".
+- When another area's card must move too (R1), add a dated `### Re-verification <YYYY-MM-DD>
+  (/transportation-and-carpool)` entry to that area's record with what was read.
+
+### R7 — report
+
+1. **The verdict in one line**: how many facts were checked, and how many changed.
+2. **The layout**: unchanged, or old → new with the reason.
+3. **The census**: cited N · live · redirected · moved · reduced · gone.
+4. **Per card, before and after**: a table with counts (routes, stops, times, fares, entries,
+   cells, NOT STATED, questions), then each change as old → new with its `file:line` and URL.
+5. **The four Compare values**, old → new.
+6. **Other cards that must move** (Financial Aid, After School, School at a Glance), old → new.
+7. **The four extra parts from Step 6**: found with no place in the design, marked NOT STATED,
+   design change proposals, and the routes card's layout.
+
+**With no differences, say so in one line and stop:** "No differences: <School>'s Transportation &
+Carpool data matches its live pages as of <date>." The record still gets its R6 entry; name it as
+uncommitted. Then say that the section's "Research current as of" line still shows the old date, and
+offer a small plan that moves it. Do not start that plan unasked.
+
+### R8 — hand off to `/plan`
+
+Name it `<short slug>transportrefresh` (`ccdtransportrefresh`, `latintransportrefresh`). If `INDEX.md`
+already has that name, add the next number (`ccdtransportrefresh2`). The brief is Step 8's, except
+that it carries the **differences** (R3's list, each with its `file:line`, which `/implement` finds
+again by grep), the full new route, departure, pickup or place table when any of it changed, and the
+user's calls. It also carries these lines:
+
+- **Change only what moved.** Wording that is still true stays as it is, because each changed
+  sentence is nine translations.
+- **`ask.asOf` moves to the read date** in every refresh plan, and only when the whole area was read.
+- **No NEW flag.** The area is not new. The one exception is a card this school did not have before:
+  it gets its own `card` entry in `src/data/newContent.ts`.
+- **A card left with nothing to show leaves the data file.** Its links then land on the section.
+- **Generate a changed timetable from the record by script,** then compare the two again after the
+  edit. After the edit, a grep of the data file for each old value finds nothing.
+- **The figures written into `scripts/data_dependents.json`** for this school move with the data, and
+  so do the cards it points to, in the same plan.
+- **Phase 2 re-splices every topic the English diff touched** (`transportation`, and as applicable
+  After School, Financial Aid and School at a Glance): `node scripts/i18n_splice_work.mjs --lang <L>
+  --topic <topic>`, then translate only the blank units and rebuild each overlay. **Do it for all
+  nine locales even when no sentence changed:** an overlay entry points to its place in a list, so
+  one added or removed row moves every entry after it. Never re-extract a real work file. In Phase 1
+  `npm run build` is expected to stop at `check:live`: run the later checks one by one and record
+  each result.
+- **A layout change** also carries: the school's design page re-captured
+  (`.claude/docs/design-sync.md`); a look at 390px in bn, te, hi, fa and ar; and every document that
+  names the school as that layout's example (`CLAUDE.md`, this file, `.claude/SKILLS.md`, the Skills
+  Guide, `src/data/transportation/README.md` and `scripts/gen_data_schema.mjs`). When no school uses
+  the old layout any more, its code stays: it is still a standard layout, and `/__dev/bus-routes/`
+  still draws it.
+- **A refresh that changes figures only** draws nothing new, so it needs no design step. It
+  re-captures the school's design page at the end only if the plan also changed what the card shows
+  (a card gained or lost, a new kind of cell).
+- **The verification list in Step 8 applies in full** to every card that changed.
+
 ## What differs from School at a Glance
 
 | | School at a Glance | Here |
@@ -775,6 +980,15 @@ user's English review. **Never deploy** unless the user asks at that moment.
 - Resolve a contradiction between the school's own pages.
 - Name a student or a bus driver.
 - Compare the school with another school on its own page.
+- In a refresh: move a school to a new year while the old one is still live, drop a fact, or remove
+  the section, without asking; or settle for re-reading only the pages already cited.
 - Build a card, layout or stat pattern the design does not have without the user's approval.
 - Add a section for a school that publishes nothing on getting to school.
 - Build the Compare rows.
+
+## Related
+
+- `/site-recheck` — the school's whole site against the whole app. Its Step 3 classes are used in R2.
+  When only the buses and carpool may have moved, run this skill instead.
+- `/admissions-refresh`, `/summer-refresh` — the same idea for Admissions and Summer Programs.
+- `/consistency-self-scan` — the app against itself; run it after a refresh ships.

@@ -459,7 +459,10 @@ It sits **directly after After School**, off Compare (`COMPARE_DEFERRED_TOPICS`)
 the `/add-school` area floor (`FLOOR_EXCLUDED_AREAS`: a school may publish nothing on getting
 to school). `/transportation-and-carpool <school>` adds each later school: it reads the design
 page every run, researches the school's own site in Claude in Chrome, scores a go / no-go and
-hands off to `/plan`. `npm run check:transportation` (in the build) holds the stat tiles and
+hands off to `/plan`. **For a school that already has the area, the same command refreshes it**
+(user, 2026-12-26): it picks the mode from the repo, reads the whole site afresh, compares every
+fact, and plans only what changed. A dropped fact, and a new school year while the current one is
+still live, are the user's call. The research record is updated in place, never doubled. `npm run check:transportation` (in the build) holds the stat tiles and
 the Compare values to the cards, checks that every route's times rise in order and every route follows its grid's column order,
 reads every time on a departure board and a Day chart, holds every map position to the research record, and fails on a gap with no question.
 

@@ -1197,7 +1197,7 @@ for (const s of STRUCTURED) {
     w('sits directly after After School. It is **off Compare** (`COMPARE_DEFERRED_TOPICS`) until')
     w('its rows get their own plan, and **out of the `/add-school` area floor**')
     w('(`FLOOR_EXCLUDED_AREAS`): a school may publish nothing on getting to school. A school is')
-    w('added with `/transportation-and-carpool`.')
+    w('added with `/transportation-and-carpool`, and refreshed with it once it has the area.')
     w()
     w('**Only the school\'s own live pages, and documents those pages link to, are evidence.**')
     w('Local press is a lead. Figures are copied char-for-char, and **a fare always states its')
