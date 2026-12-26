@@ -91,7 +91,7 @@ export const charlotteLatin: AfterSchoolProgram = {
       },
       {
         label: 'Afternoon buses',
-        text: 'Buses leave a little after classes end: 1:30 p.m. for TK and Kindergarten, 3:05 p.m. for TK–5 and 3:20 p.m. for Middle and Upper School',
+        text: 'The TK and Kindergarten bus leaves at 1:30 p.m., when their day ends. Later buses leave ten minutes after classes end: 3:05 p.m. for TK–5 and 3:20 p.m. for Middle and Upper School',
       },
     ],
     flags: [

@@ -21,7 +21,7 @@ import { useCallback, useMemo, useRef, useState, type CSSProperties, type ReactN
 import { useTranslation } from 'react-i18next'
 import { listText, localizeMoneyText } from '../lib/format.ts'
 import { useCardWidth } from '../lib/useCardWidth.ts'
-import { ChipPicker, NotStatedChip, StopMarker } from './GlancePrimitives.tsx'
+import { ChipPicker, NotStatedChip, NotStatedLegendItem, StopMarker } from './GlancePrimitives.tsx'
 import {
   SLIM_ZONE,
   boardColumns,
@@ -130,7 +130,7 @@ function useTimesSentence(columns: BoardColumns) {
     const leaves = [...columns.dismissals, ...columns.activities].filter((c) => row.afternoons.includes(c.id))
     return [
       row.mornings.length > 0 && t('transportation.departures.sr.leavesStop', { times: times(row.mornings) }),
-      leaves.length > 0 && t('transportation.departures.sr.leavesSchool', { times: times(leaves) }),
+      leaves.length > 0 && t('transportation.departures.sr.leavesSchool', { times: times(leaves.map((c) => ({ time: c.time, grades: gradesOf(c) }))) }),
     ]
       .filter((s) => s !== false)
       .map((s) => localizeMoneyText(once(s)))
@@ -433,6 +433,7 @@ function BoardLegend({ morning, afternoon }: { morning: boolean; afternoon: bool
   const { t } = useTranslation()
   return (
     <div className="ls-legend">
+      <NotStatedLegendItem />
       {morning && (
         <span className="ls-legend-item">
           <StopMarker />

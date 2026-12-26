@@ -2066,7 +2066,8 @@ once, dismissal before activity, and a stop's `afternoons` names them by id; mor
 derived. `grades` and `riders` come together, and a time with neither stays lit for every rider.
 Stops run earliest bus first, ties by name. A `shared` group is walk-up stops with the same buses:
 one line, then a tile per stop. **Neither arrival is ever shown**: `arrivals` is NOT STATED with one
-question. The table needs 216 + 74 + 42px a column (`src/data/transportationDepartures.ts`); a
+question. The table needs 216 + 74 + 42px a column, or 63px a column when a zone has only one or two
+(`src/data/transportationDepartures.ts`); a
 narrower card and paper get a block per stop. More than six times in a half, different times on
 different days, arrival times for some stops, and a shared group that is not walk-up are design
 changes. The route count is the distinct routes on the board.
@@ -2300,7 +2301,7 @@ data point.
 
 | Data point | Cannon | Charlotte Country Day | Charlotte Latin | Providence Day |
 |---|:-:|:-:|:-:|:-:|
-| Questions | 15 (2 from gaps) | 12 (2 from gaps) | 14 (5 from gaps) | 13 (3 from gaps) |
+| Questions | 15 (2 from gaps) | 12 (2 from gaps) | 15 (5 from gaps) | 13 (3 from gaps) |
 
 **Compare values** `compare` (unrendered)
 

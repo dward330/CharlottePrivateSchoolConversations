@@ -668,3 +668,39 @@ only dated history.
 ## Open questions
 
 None.
+
+## Implementation notes
+
+### Phase 1 — English (2026-12-25)
+
+Built as planned. Where the build went beyond the plan's text or differs from it:
+
+- **`grades` and `riders` are optional** on a bus leaving school, and `riders` is optional on the board, so a school that
+  publishes no grades gets the board with no picker. The plan listed that case under *Adapting without asking*, but its types
+  did not allow it.
+- **A zone with one or two columns** uses 63px columns and puts its icon above its name, so a short zone still fits its name.
+  Charlotte Latin has no such zone.
+- **The walk-up tiles sit inside the table** as a full-width row, so the list stays with its group for a screen reader.
+- **The "Your stop" picker became a shared `ChipPicker`** (`src/components/GlancePrimitives.tsx`), used by the stop grid and the
+  board. Country Day's card is unchanged: the same text, element positions and computed styles as `main` at 1280 and 390px.
+- **`listText()` in `src/lib/format.ts`** joins the times in the screen-reader sentence, because the browser has no Haitian
+  Creole list words and would print an English "and".
+- **Rule 12 checks more than the plan listed:** the star note must open with "* ", a group may not be empty, a rider may not be
+  listed twice, and the 21 routes must also be printed on the card.
+- **The 21 routes are in the card's opening line**, not repeated in its note as on the design page.
+
+### Adversarial review 2026-12-25
+
+**Pass 1** (on `bb84ec25`): 9 found, 8 confirmed, 1 rejected, 8 fixed, 0 declined.
+
+- #1 (R1, must-fix) After School said every bus leaves "a little after classes end"; the 1:30 bus leaves as TK and Kindergarten end.
+  This plan's step 9 dictated the wording. **Fixed.**
+- #2 (R3) The play practice fee lost its condition (students without a round-trip seat). **Fixed.**
+- #3 (R4) The routes card showed NOT STATED chips without the line that explains them. **Fixed**: the standard legend line opens the
+  board's legend, a fifth difference from the design page, which leaves it out.
+- #4 (R5) Two school pages still mention a 2:55 bus and Ask the School did not ask. **Fixed**: one question added, 15 in all.
+- #5 (R6) The schema doc's width rule left out the 63px columns. **Fixed.**
+- #6 (R7) Signing Up said registration closed, then "is only taking sign-ups". **Fixed.**
+- #7 (R8) "should be in their seats" where the school says "must". **Fixed.**
+- #8 (R9) The screen-reader sentence dropped the star from "6–12*". **Fixed.**
+- R2 The design re-capture and the index status had not landed. **Rejected**: that step was still running when the review began.

@@ -269,7 +269,7 @@ export const charlotteLatin: TransportationProgram = {
           'What time does each bus reach school in the morning, and what time does it reach each stop in the afternoon?',
       },
     },
-    note: 'Routes and times can change. Each one needs at least 14 riders, and some may be combined or canceled. Morning riders should be in their seats five minutes before the bus leaves. The school says it cannot guarantee afternoon arrival times.',
+    note: 'Routes and times can change. Each one needs at least 14 riders, and some may be combined or canceled. Morning riders must be in their seats five minutes before the bus leaves. The school says it cannot guarantee afternoon arrival times.',
     sources: [FAQ, BUS],
     verify: [
       '23 rows and 21 route numbers: Route 3 has a different stop each way, and Route 10 has two stops.',
@@ -312,7 +312,7 @@ export const charlotteLatin: TransportationProgram = {
         icon: 'clock',
         title: 'Play practice bus',
         value: '$80',
-        text: 'Each Upper School or Lower School play in 2026–27. A Middle School play is $160.',
+        text: 'Each Upper School or Lower School play in 2026–27, for students without a round-trip seat. A Middle School play is $160.',
       },
       {
         icon: 'people',
@@ -394,7 +394,7 @@ export const charlotteLatin: TransportationProgram = {
       {
         chip: { word: 'FULL YEAR' },
         title: 'Five days a week, all year',
-        text: 'The school is only taking sign-ups for Monday to Friday, for the full year.',
+        text: 'Sign-ups for 2026–27 were only for Monday to Friday, for the full year.',
       },
       {
         chip: { word: 'WAITLIST' },
@@ -514,6 +514,7 @@ export const charlotteLatin: TransportationProgram = {
     questions: [
       'When does bus registration open and close? The bus FAQ says May 18 to June 5, but the sign-up site says May 28 to June 20.',
       'Does the Lower School activity bus leave at 4:30 pm or 4:45 pm? The bus FAQ says 4:30, and the Transportation page says 4:45.',
+      'Is there still a 2:55 pm bus? The Hawks’ Club page mentions one, but the bus FAQ says 3:05.',
       'Where is the Freedom Park morning stop? The bus FAQ says 1332 Maryland Ave, and the Transportation page says 1600 East Blvd.',
       'Do one-way afternoon riders pay for the activity bus? The bus FAQ says they do not, but the Transportation page lists a fee for anyone without a round-trip ride.',
       'Which grades can take each morning bus? The school limits some times by grade.',
