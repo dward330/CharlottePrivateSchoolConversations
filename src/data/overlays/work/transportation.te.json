@@ -25,6 +25,7 @@
       "of": "863cd7a1",
       "at": [
         "providence-day:stats[0].label",
+        "charlotte-latin:stats[0].label",
         "cannon:stats[0].label"
       ],
       "t": "బస్సు రూట్లు"
@@ -59,7 +60,10 @@
       "of": "eebd6470",
       "at": [
         "providence-day:stats[2].value",
-        "providence-day:late.entries[0].chip.when"
+        "providence-day:late.entries[0].chip.when",
+        "charlotte-latin:stats[2].value",
+        "charlotte-latin:routes.departures.leavesSchool[4].time",
+        "charlotte-latin:late.entries[1].chip.when"
       ],
       "t": "5:30 p.m."
     },
@@ -87,6 +91,7 @@
         "providence-day:stats[3].value",
         "providence-day:routes.pickups.rows[8].pickup",
         "providence-day:carpool.cells[0].value",
+        "charlotte-latin:carpool.cells[0].value",
         "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
         "cannon:carpool.cells[0].value"
       ],
@@ -158,6 +163,8 @@
       "of": "e0c93fdd",
       "at": [
         "providence-day:routes.pickups.rows[2].pickup",
+        "charlotte-latin:routes.departures.groups[0].rows[4].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[5].mornings[0].time",
         "charlotte-country-day:routes.groups[0].rows[2].stops[0].time"
       ],
       "t": "7:10 a.m."
@@ -186,6 +193,8 @@
       "at": [
         "providence-day:routes.pickups.rows[3].pickup",
         "providence-day:routes.pickups.rows[4].pickup",
+        "charlotte-latin:routes.departures.groups[0].rows[6].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[7].mornings[0].time",
         "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
       ],
       "t": "7:15 a.m."
@@ -221,6 +230,8 @@
       "at": [
         "providence-day:routes.pickups.rows[5].pickup",
         "providence-day:routes.pickups.rows[6].pickup",
+        "charlotte-latin:routes.departures.groups[0].rows[8].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[9].mornings[0].time",
         "charlotte-country-day:routes.groups[0].rows[0].stops[0].time",
         "charlotte-country-day:routes.groups[0].rows[1].stops[1].time",
         "charlotte-country-day:routes.groups[0].rows[4].stops[2].time",
@@ -280,6 +291,13 @@
       "of": "1f19b445",
       "at": [
         "providence-day:routes.pickups.rows[7].pickup",
+        "charlotte-latin:routes.departures.groups[0].rows[3].mornings[1].time",
+        "charlotte-latin:routes.departures.groups[0].rows[5].mornings[1].time",
+        "charlotte-latin:routes.departures.groups[0].rows[8].mornings[1].time",
+        "charlotte-latin:routes.departures.groups[0].rows[9].mornings[1].time",
+        "charlotte-latin:routes.departures.groups[0].rows[10].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[11].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[12].mornings[0].time",
         "charlotte-country-day:routes.groups[0].rows[2].stops[1].time",
         "charlotte-country-day:routes.groups[0].rows[3].stops[0].time"
       ],
@@ -395,6 +413,7 @@
       "of": "d9077902",
       "at": [
         "providence-day:cost.cells[4].title",
+        "charlotte-latin:cost.cells[6].title",
         "cannon:cost.cells[7].title"
       ],
       "t": "ఆర్థిక సహాయం"
@@ -459,7 +478,9 @@
       "text": "6:00 pm",
       "of": "62fb090c",
       "at": [
-        "providence-day:late.entries[2].chip.when"
+        "providence-day:late.entries[2].chip.when",
+        "charlotte-latin:routes.departures.leavesSchool[5].time",
+        "charlotte-latin:late.entries[2].chip.when"
       ],
       "t": "6:00 p.m."
     },
@@ -564,7 +585,8 @@
       "text": "WAITLIST",
       "of": "786cc3a8",
       "at": [
-        "providence-day:signup.entries[1].chip.word"
+        "providence-day:signup.entries[1].chip.word",
+        "charlotte-latin:signup.entries[3].chip.word"
       ],
       "t": "వేచి ఉండే జాబితా"
     },
@@ -661,6 +683,7 @@
       "of": "d04dc443",
       "at": [
         "providence-day:signup.entries[5].chip.word",
+        "charlotte-latin:signup.entries[6].chip.word",
         "charlotte-country-day:signup.entries[5].chip.word",
         "cannon:signup.entries[5].chip.word"
       ],
@@ -671,6 +694,7 @@
       "of": "89a0df01",
       "at": [
         "providence-day:signup.entries[5].title",
+        "charlotte-latin:signup.entries[6].title",
         "charlotte-country-day:signup.entries[5].title",
         "cannon:signup.entries[5].title"
       ],
@@ -780,7 +804,8 @@
       "text": "Grades 1–5 end",
       "of": "fa24de7b",
       "at": [
-        "providence-day:carpool.cells[4].title"
+        "providence-day:carpool.cells[4].title",
+        "charlotte-latin:carpool.cells[4].title"
       ],
       "t": "1–5 తరగతులు ముగుస్తాయి"
     },
@@ -812,7 +837,8 @@
       "text": "3:10 pm",
       "of": "019c092c",
       "at": [
-        "providence-day:carpool.cells[5].value"
+        "providence-day:carpool.cells[5].value",
+        "charlotte-latin:carpool.cells[5].value"
       ],
       "t": "3:10 p.m."
     },
@@ -828,7 +854,8 @@
       "text": "Carpool line",
       "of": "44d38447",
       "at": [
-        "providence-day:carpool.cells[6].title"
+        "providence-day:carpool.cells[6].title",
+        "charlotte-latin:carpool.cells[10].title"
       ],
       "t": "కార్‌పూల్ లైన్"
     },
@@ -853,6 +880,7 @@
       "of": "a2697e17",
       "at": [
         "providence-day:carpool.cells[7].title",
+        "charlotte-latin:carpool.cells[11].title",
         "charlotte-country-day:carpool.cells[9].title",
         "cannon:carpool.cells[9].title"
       ],
@@ -889,6 +917,7 @@
       "of": "12e85596",
       "at": [
         "providence-day:ask.headline",
+        "charlotte-latin:ask.headline",
         "charlotte-country-day:ask.headline",
         "cannon:ask.headline"
       ],
@@ -979,9 +1008,977 @@
       "text": "December 25, 2026",
       "of": "bee983c5",
       "at": [
-        "providence-day:ask.asOf"
+        "providence-day:ask.asOf",
+        "charlotte-latin:ask.asOf"
       ],
       "t": "డిసెంబర్ 25, 2026"
+    },
+    {
+      "text": "Getting to school at Charlotte Latin: 21 bus routes serve stops from Charlotte Country Club to Ballantyne and Waxhaw. Activity buses leave school at 4:30 pm, 5:30 pm and 6:00 pm.",
+      "of": "bd60a340",
+      "at": [
+        "charlotte-latin:lead.strong"
+      ],
+      "t": "Charlotte Latinకు చేరుకోవడం: Charlotte Country Club నుంచి Ballantyne, Waxhaw వరకు ఉన్న స్టాప్‌లకు 21 బస్సు రూట్లు నడుస్తాయి. కార్యకలాపాల బస్సులు పాఠశాల నుంచి 4:30 p.m., 5:30 p.m., 6:00 p.m.కు బయలుదేరుతాయి."
+    },
+    {
+      "text": "Families sign up online every year, first come, first served. Registration for 2026–27 closed on June 5.",
+      "of": "abe50609",
+      "at": [
+        "charlotte-latin:lead.muted"
+      ],
+      "t": "కుటుంబాలు ప్రతి సంవత్సరం ఆన్‌లైన్‌లో నమోదు చేసుకుంటాయి, ముందు వచ్చినవారికి ముందు అన్న పద్ధతిలో. 2026–27 నమోదు జూన్ 5న ముగిసింది."
+    },
+    {
+      "text": "20 run at the start or end of the school day; one is for activity buses only",
+      "of": "6e57acaf",
+      "at": [
+        "charlotte-latin:stats[0].note"
+      ],
+      "t": "20 రూట్లు పాఠశాల రోజు మొదలయ్యే లేదా ముగిసే సమయంలో నడుస్తాయి; ఒకటి కార్యకలాపాల బస్సులకు మాత్రమే"
+    },
+    {
+      "text": "round trip, each rider",
+      "of": "a2f3862f",
+      "at": [
+        "charlotte-latin:stats[1].label"
+      ],
+      "t": "రాను పోను, ఒక్కో ప్రయాణికుడికి"
+    },
+    {
+      "text": "2026–27, the same at every stop; one way is $950",
+      "of": "c9da6cd6",
+      "at": [
+        "charlotte-latin:stats[1].note"
+      ],
+      "t": "2026–27, ప్రతి స్టాప్‌లో ఒకటే; ఒక వైపు $950"
+    },
+    {
+      "text": "activity bus, grades 6–12",
+      "of": "bb31a732",
+      "at": [
+        "charlotte-latin:stats[2].label"
+      ],
+      "t": "కార్యకలాపాల బస్సు, 6–12 తరగతులు"
+    },
+    {
+      "text": "another leaves at 6:00 pm; the Lower School one leaves at 4:30 pm",
+      "of": "8175f30e",
+      "at": [
+        "charlotte-latin:stats[2].note"
+      ],
+      "t": "మరొకటి 6:00 p.m.కు బయలుదేరుతుంది; Lower School బస్సు 4:30 p.m.కు బయలుదేరుతుంది"
+    },
+    {
+      "text": "June 5",
+      "of": "8cd3e13e",
+      "at": [
+        "charlotte-latin:stats[3].value",
+        "charlotte-latin:signup.entries[1].chip.when",
+        "charlotte-country-day:stats[3].value",
+        "charlotte-country-day:signup.entries[1].chip.when"
+      ],
+      "t": "జూన్ 5"
+    },
+    {
+      "text": "deadline to register for 2026–27",
+      "of": "0b09085c",
+      "at": [
+        "charlotte-latin:stats[3].label"
+      ],
+      "t": "2026–27 నమోదు గడువు"
+    },
+    {
+      "text": "registration opened May 18",
+      "of": "f55bc4b9",
+      "at": [
+        "charlotte-latin:stats[3].note"
+      ],
+      "t": "నమోదు మే 18న మొదలైంది"
+    },
+    {
+      "text": "Charlotte Latin runs 21 bus routes. Find your stop to see when the bus leaves it in the morning and when buses leave school for it in the afternoon.",
+      "of": "a9e61e00",
+      "at": [
+        "charlotte-latin:routes.headline"
+      ],
+      "t": "Charlotte Latin 21 బస్సు రూట్లు నడుపుతుంది. మీ స్టాప్‌ను కనుక్కుని, ఉదయం బస్సు అక్కడి నుంచి ఎప్పుడు బయలుదేరుతుందో, మధ్యాహ్నం ఆ స్టాప్‌కు బస్సులు పాఠశాల నుంచి ఎప్పుడు బయలుదేరుతాయో చూడండి."
+    },
+    {
+      "text": "Lower School, TK–5",
+      "of": "8efaf99b",
+      "at": [
+        "charlotte-latin:routes.departures.riders[0].name"
+      ],
+      "t": "Lower School, TK–5"
+    },
+    {
+      "text": "Middle and Upper School, 6–12",
+      "of": "b916373b",
+      "at": [
+        "charlotte-latin:routes.departures.riders[1].name"
+      ],
+      "t": "Middle, Upper School, 6–12"
+    },
+    {
+      "text": "1:30 pm",
+      "of": "066685d4",
+      "at": [
+        "charlotte-latin:routes.departures.leavesSchool[0].time",
+        "charlotte-latin:carpool.cells[3].value"
+      ],
+      "t": "1:30 p.m."
+    },
+    {
+      "text": "3:05 pm",
+      "of": "0268d446",
+      "at": [
+        "charlotte-latin:routes.departures.leavesSchool[1].time",
+        "charlotte-country-day:late.entries[1].chip.when"
+      ],
+      "t": "3:05 p.m."
+    },
+    {
+      "text": "3:20 pm",
+      "of": "041d3c75",
+      "at": [
+        "charlotte-latin:routes.departures.leavesSchool[2].time",
+        "charlotte-country-day:routes.groups[1].rows[1].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[2].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[3].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[4].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[5].stops[0].time"
+      ],
+      "t": "3:20 p.m."
+    },
+    {
+      "text": "4:30 pm",
+      "of": "d0bd8abf",
+      "at": [
+        "charlotte-latin:routes.departures.leavesSchool[3].time",
+        "charlotte-latin:late.entries[0].chip.when"
+      ],
+      "t": "4:30 p.m."
+    },
+    {
+      "text": "Stops with a morning bus",
+      "of": "caec231b",
+      "at": [
+        "charlotte-latin:routes.departures.groups[0].name"
+      ],
+      "t": "ఉదయం బస్సు ఉన్న స్టాప్‌లు"
+    },
+    {
+      "text": "6:45 am",
+      "of": "08435fbc",
+      "at": [
+        "charlotte-latin:routes.departures.groups[0].rows[0].mornings[0].time",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[0].time"
+      ],
+      "t": "6:45 a.m."
+    },
+    {
+      "text": "7:05 am",
+      "of": "dae0fe87",
+      "at": [
+        "charlotte-latin:routes.departures.groups[0].rows[1].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[2].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[3].mornings[0].time",
+        "charlotte-country-day:routes.groups[0].rows[1].stops[0].time"
+      ],
+      "t": "7:05 a.m."
+    },
+    {
+      "text": "Morning stop. Ask the school which address.",
+      "of": "de4e71d6",
+      "at": [
+        "charlotte-latin:routes.departures.groups[0].rows[2].detail"
+      ],
+      "t": "ఉదయపు స్టాప్. చిరునామా ఏదో పాఠశాలను అడగండి."
+    },
+    {
+      "text": "Afternoon-only stops",
+      "of": "3c4b8859",
+      "at": [
+        "charlotte-latin:routes.departures.groups[1].name"
+      ],
+      "t": "మధ్యాహ్నం మాత్రమే ఉన్న స్టాప్‌లు"
+    },
+    {
+      "text": "Afternoon stop",
+      "of": "00767eb5",
+      "at": [
+        "charlotte-latin:routes.departures.groups[1].rows[0].detail"
+      ],
+      "t": "మధ్యాహ్నపు స్టాప్"
+    },
+    {
+      "text": "Beside the Mint Museum, off Hempstead Pl.",
+      "of": "157054f6",
+      "at": [
+        "charlotte-latin:routes.departures.groups[1].rows[2].detail"
+      ],
+      "t": "Mint Museum పక్కన, Hempstead Pl. దగ్గర."
+    },
+    {
+      "text": "Walk-Up Only stops",
+      "of": "f06dc351",
+      "at": [
+        "charlotte-latin:routes.departures.groups[2].name"
+      ],
+      "t": "Walk-Up Only స్టాప్‌లు (నడిచి మాత్రమే)"
+    },
+    {
+      "text": "You may not drive to these stops to pick up a rider, and an adult must walk Lower School riders home.",
+      "of": "297a4020",
+      "at": [
+        "charlotte-latin:routes.departures.groups[2].note"
+      ],
+      "t": "ప్రయాణికుడిని తీసుకెళ్లడానికి ఈ స్టాప్‌లకు కారులో రాకూడదు, Lower School ప్రయాణికులను ఒక పెద్దవారు నడిపించుకుంటూ ఇంటికి తీసుకెళ్లాలి."
+    },
+    {
+      "text": "On Arbor Way at Silver Bell Dr.",
+      "of": "a552aef0",
+      "at": [
+        "charlotte-latin:routes.departures.groups[2].rows[4].detail"
+      ],
+      "t": "Arbor Wayలో, Silver Bell Dr. కూడలి వద్ద."
+    },
+    {
+      "text": "* The 3:20 pm buses also take Lower School riders who wait in Fly Zone for an older brother or sister. Fly Zone is free, and Lower School teachers supervise it.",
+      "of": "2cc851bd",
+      "at": [
+        "charlotte-latin:routes.departures.starNote"
+      ],
+      "t": "* Fly Zoneలో అన్న, అక్క కోసం వేచి ఉండే Lower School ప్రయాణికులను కూడా 3:20 p.m. బస్సులు తీసుకెళ్తాయి. Fly Zone ఉచితం, Lower School ఉపాధ్యాయులు దాన్ని పర్యవేక్షిస్తారు."
+    },
+    {
+      "text": "What time does each bus reach school in the morning, and what time does it reach each stop in the afternoon?",
+      "of": "0d3891b4",
+      "at": [
+        "charlotte-latin:routes.departures.arrivals.question"
+      ],
+      "t": "ప్రతి బస్సు ఉదయం పాఠశాలకు ఎన్ని గంటలకు చేరుతుంది, మధ్యాహ్నం ప్రతి స్టాప్‌కు ఎన్ని గంటలకు చేరుతుంది?"
+    },
+    {
+      "text": "Routes and times can change. Each one needs at least 14 riders, and some may be combined or canceled. Morning riders must be in their seats five minutes before the bus leaves. The school says it cannot guarantee afternoon arrival times.",
+      "of": "b4d91c03",
+      "at": [
+        "charlotte-latin:routes.note"
+      ],
+      "t": "రూట్లు, సమయాలు మారవచ్చు. ప్రతి రూట్‌కు కనీసం 14 మంది ప్రయాణికులు కావాలి, కొన్ని రూట్లను కలపవచ్చు లేదా రద్దు చేయవచ్చు. ఉదయం ప్రయాణికులు బస్సు బయలుదేరడానికి ఐదు నిమిషాల ముందే తప్పనిసరిగా తమ సీట్లలో ఉండాలి. మధ్యాహ్నం చేరే సమయాలకు హామీ ఇవ్వలేమని పాఠశాల చెబుతుంది."
+    },
+    {
+      "text": "A year of round trips costs $1,900 in 2026–27, whichever stop you use. One way costs $950.",
+      "of": "3a121ac3",
+      "at": [
+        "charlotte-latin:cost.headline"
+      ],
+      "t": "మీరు ఏ స్టాప్ వాడినా, 2026–27లో ఏడాది పాటు రాను పోను ప్రయాణాలకు $1,900 అవుతుంది. ఒక వైపు ధర $950."
+    },
+    {
+      "text": "Round trip",
+      "of": "7ea0552e",
+      "at": [
+        "charlotte-latin:cost.cells[0].title"
+      ],
+      "t": "రాను పోను"
+    },
+    {
+      "text": "For each rider in 2026–27. The price is the same at every stop.",
+      "of": "101fb801",
+      "at": [
+        "charlotte-latin:cost.cells[0].text"
+      ],
+      "t": "2026–27లో ఒక్కో ప్రయాణికుడికి. ప్రతి స్టాప్‌లో ధర ఒకటే."
+    },
+    {
+      "text": "One way",
+      "of": "e84abc9c",
+      "at": [
+        "charlotte-latin:cost.cells[1].title"
+      ],
+      "t": "ఒక వైపు"
+    },
+    {
+      "text": "For each rider in 2026–27.",
+      "of": "4e96af46",
+      "at": [
+        "charlotte-latin:cost.cells[1].text"
+      ],
+      "t": "2026–27లో ఒక్కో ప్రయాణికుడికి."
+    },
+    {
+      "text": "Sports activity bus",
+      "of": "f930f00d",
+      "at": [
+        "charlotte-latin:cost.cells[2].title"
+      ],
+      "t": "క్రీడా కార్యకలాపాల బస్సు"
+    },
+    {
+      "text": "Each sports season in 2026–27, for Middle and Upper School students without a round-trip seat. The school gives two answers for one-way afternoon riders, so ask.",
+      "of": "d9af0579",
+      "at": [
+        "charlotte-latin:cost.cells[2].text"
+      ],
+      "t": "2026–27లో ఒక్కో క్రీడా సీజన్‌కు, రాను పోను సీటు లేని Middle, Upper School విద్యార్థులకు. మధ్యాహ్నం ఒక వైపు మాత్రమే ప్రయాణించేవారి గురించి పాఠశాల రెండు సమాధానాలు ఇస్తుంది, కాబట్టి అడగండి."
+    },
+    {
+      "text": "Talons or enrichment bus",
+      "of": "bfb42b18",
+      "at": [
+        "charlotte-latin:cost.cells[3].title"
+      ],
+      "t": "Talons లేదా ఎన్‌రిచ్‌మెంట్ బస్సు"
+    },
+    {
+      "text": "Each session in 2026–27, for students without a round-trip seat.",
+      "of": "c50bd3f6",
+      "at": [
+        "charlotte-latin:cost.cells[3].text"
+      ],
+      "t": "2026–27లో ఒక్కో సెషన్‌కు, రాను పోను సీటు లేని విద్యార్థులకు."
+    },
+    {
+      "text": "Play practice bus",
+      "of": "b336eb9a",
+      "at": [
+        "charlotte-latin:cost.cells[4].title"
+      ],
+      "t": "నాటక సాధన బస్సు"
+    },
+    {
+      "text": "Each Upper School or Lower School play in 2026–27, for students without a round-trip seat. A Middle School play is $160.",
+      "of": "2cfe297f",
+      "at": [
+        "charlotte-latin:cost.cells[4].text"
+      ],
+      "t": "2026–27లో ఒక్కో Upper School లేదా Lower School నాటకానికి, రాను పోను సీటు లేని విద్యార్థులకు. Middle School నాటకానికి $160."
+    },
+    {
+      "text": "Brothers and sisters",
+      "of": "7f3fce6e",
+      "at": [
+        "charlotte-latin:cost.cells[5].title"
+      ],
+      "t": "సోదరులు, సోదరీమణులు"
+    },
+    {
+      "text": "The bus pages give one price for each rider and do not mention a lower one for a second child.",
+      "of": "620a3b41",
+      "at": [
+        "charlotte-latin:cost.cells[5].text"
+      ],
+      "t": "బస్సు పేజీలు ఒక్కో ప్రయాణికుడికి ఒకే ధర ఇస్తాయి, రెండో బిడ్డకు తక్కువ ధర గురించి చెప్పవు."
+    },
+    {
+      "text": "Is there a lower bus fare for a second child?",
+      "of": "96aa818e",
+      "at": [
+        "charlotte-latin:cost.cells[5].question"
+      ],
+      "t": "రెండో బిడ్డకు బస్సు ఛార్జీ తక్కువగా ఉంటుందా?"
+    },
+    {
+      "text": "The school lists the bus with its optional costs. It does not say whether financial aid can help pay for it.",
+      "of": "86729487",
+      "at": [
+        "charlotte-latin:cost.cells[6].text"
+      ],
+      "t": "పాఠశాల బస్సును తన ఐచ్ఛిక ఖర్చులలో చేర్చింది. ఆర్థిక సహాయంతో దాన్ని చెల్లించవచ్చో లేదో చెప్పదు."
+    },
+    {
+      "text": "Can financial aid help pay for the bus?",
+      "of": "b97df2b8",
+      "at": [
+        "charlotte-latin:cost.cells[6].question"
+      ],
+      "t": "బస్సు ఖర్చు చెల్లించడానికి ఆర్థిక సహాయం ఉపయోగపడుతుందా?"
+    },
+    {
+      "text": "The full bus fee is due by credit card when you register. If your Upper School student will get a driver’s license before January 2027, register for the full year. You can then ask for a half-year refund.",
+      "of": "96766bfd",
+      "at": [
+        "charlotte-latin:cost.note"
+      ],
+      "t": "నమోదు చేసుకునేటప్పుడే బస్సు రుసుము మొత్తాన్ని క్రెడిట్ కార్డుతో చెల్లించాలి. మీ Upper School విద్యార్థికి జనవరి 2027లోపు డ్రైవింగ్ లైసెన్స్ వచ్చేటట్లయితే, పూర్తి సంవత్సరానికి నమోదు చేయండి. తర్వాత సగం సంవత్సరం డబ్బు తిరిగి ఇవ్వమని అడగవచ్చు."
+    },
+    {
+      "text": "Activity buses leave school at 4:30 pm for Lower School, and at 5:30 pm and 6:00 pm for grades 6–12.",
+      "of": "408811e0",
+      "at": [
+        "charlotte-latin:late.headline"
+      ],
+      "t": "కార్యకలాపాల బస్సులు పాఠశాల నుంచి Lower Schoolకు 4:30 p.m.కు, 6–12 తరగతులకు 5:30 p.m., 6:00 p.m.కు బయలుదేరుతాయి."
+    },
+    {
+      "text": "Lower School activity bus",
+      "of": "2f9513dd",
+      "at": [
+        "charlotte-latin:late.entries[0].title"
+      ],
+      "t": "Lower School కార్యకలాపాల బస్సు"
+    },
+    {
+      "text": "For TK through grade 5. It stops at Trinity Presbyterian, the Cornwell Center and Museum Place, beside the Mint Museum.",
+      "of": "06e7aebf",
+      "at": [
+        "charlotte-latin:late.entries[0].text"
+      ],
+      "t": "TK నుంచి 5వ తరగతి వరకు. ఇది Trinity Presbyterian, Cornwell Center, Mint Museum పక్కనున్న Museum Place వద్ద ఆగుతుంది."
+    },
+    {
+      "text": "Middle and Upper School",
+      "of": "2ca1711b",
+      "at": [
+        "charlotte-latin:late.entries[1].title"
+      ],
+      "t": "Middle, Upper School"
+    },
+    {
+      "text": "Three buses leave at this time, one for each of those three stops. Seats may be limited, so some riders may need the 6:00 pm bus.",
+      "of": "cf7b9449",
+      "at": [
+        "charlotte-latin:late.entries[1].text"
+      ],
+      "t": "ఈ సమయంలో మూడు బస్సులు బయలుదేరుతాయి, ఆ మూడు స్టాప్‌లలో ఒక్కోదానికి ఒకటి. సీట్లు పరిమితంగా ఉండవచ్చు, కాబట్టి కొందరు ప్రయాణికులు 6:00 p.m. బస్సు ఎక్కాల్సి రావచ్చు."
+    },
+    {
+      "text": "Middle and Upper School, last bus",
+      "of": "15950281",
+      "at": [
+        "charlotte-latin:late.entries[2].title"
+      ],
+      "t": "Middle, Upper School, చివరి బస్సు"
+    },
+    {
+      "text": "One bus stops at Trinity Presbyterian first and then the Cornwell Center. It does not go to Museum Place.",
+      "of": "1297f2e3",
+      "at": [
+        "charlotte-latin:late.entries[2].text"
+      ],
+      "t": "ఒకే బస్సు మొదట Trinity Presbyterian వద్ద, తర్వాత Cornwell Center వద్ద ఆగుతుంది. అది Museum Placeకు వెళ్లదు."
+    },
+    {
+      "text": "WHO RIDES",
+      "of": "e5795e8c",
+      "at": [
+        "charlotte-latin:late.entries[3].chip.word"
+      ],
+      "t": "ఎవరు ఎక్కవచ్చు"
+    },
+    {
+      "text": "Any student in an after-school activity",
+      "of": "e51053ee",
+      "at": [
+        "charlotte-latin:late.entries[3].title"
+      ],
+      "t": "పాఠశాల తర్వాతి కార్యకలాపంలో ఉన్న ఏ విద్యార్థి అయినా"
+    },
+    {
+      "text": "Students can sign up even if they do not ride a regular route. Hawks’ Club counts.",
+      "of": "b558cd5b",
+      "at": [
+        "charlotte-latin:late.entries[3].text"
+      ],
+      "t": "సాధారణ రూట్‌లో ప్రయాణించకపోయినా విద్యార్థులు నమోదు చేసుకోవచ్చు. Hawks’ Club కూడా లెక్కలోకి వస్తుంది."
+    },
+    {
+      "text": "SPORTS",
+      "of": "bb714a3a",
+      "at": [
+        "charlotte-latin:late.entries[4].chip.word"
+      ],
+      "t": "క్రీడలు"
+    },
+    {
+      "text": "Sign up every season",
+      "of": "2b0ad697",
+      "at": [
+        "charlotte-latin:late.entries[4].title"
+      ],
+      "t": "ప్రతి సీజన్‌కు నమోదు చేసుకోండి"
+    },
+    {
+      "text": "Middle and Upper School athletes register again for each sports season. Sign-up for the fall buses began August 1.",
+      "of": "9e4d7d71",
+      "at": [
+        "charlotte-latin:late.entries[4].text"
+      ],
+      "t": "Middle, Upper School క్రీడాకారులు ప్రతి క్రీడా సీజన్‌కు మళ్లీ నమోదు చేసుకుంటారు. శరదృతువు బస్సుల నమోదు ఆగస్టు 1న మొదలైంది."
+    },
+    {
+      "text": "PRIORITY",
+      "of": "2b99c2c9",
+      "at": [
+        "charlotte-latin:late.entries[5].chip.word"
+      ],
+      "t": "ప్రాధాన్యత"
+    },
+    {
+      "text": "Regular afternoon riders choose first",
+      "of": "6fb2208b",
+      "at": [
+        "charlotte-latin:late.entries[5].title"
+      ],
+      "t": "మధ్యాహ్నం క్రమం తప్పక ప్రయాణించేవారు ముందుగా ఎంచుకుంటారు"
+    },
+    {
+      "text": "Students who have already paid for an afternoon route get first choice of activity bus route and time.",
+      "of": "b3cbac28",
+      "at": [
+        "charlotte-latin:late.entries[5].text"
+      ],
+      "t": "మధ్యాహ్నపు రూట్‌కు ఇప్పటికే డబ్బు చెల్లించిన విద్యార్థులు కార్యకలాపాల బస్సు రూట్, సమయాన్ని ముందుగా ఎంచుకుంటారు."
+    },
+    {
+      "text": "Registration for 2026–27 closed on June 5. Seats went first come, first served, and families sign up again every year.",
+      "of": "0431aedf",
+      "at": [
+        "charlotte-latin:signup.headline"
+      ],
+      "t": "2026–27 నమోదు జూన్ 5న ముగిసింది. సీట్లు ముందు వచ్చినవారికి ముందు అన్న పద్ధతిలో ఇచ్చారు, కుటుంబాలు ప్రతి సంవత్సరం మళ్లీ నమోదు చేసుకుంటాయి."
+    },
+    {
+      "text": "May 18",
+      "of": "30289853",
+      "at": [
+        "charlotte-latin:signup.entries[0].chip.when"
+      ],
+      "t": "మే 18"
+    },
+    {
+      "text": "Registration opened",
+      "of": "0f706571",
+      "at": [
+        "charlotte-latin:signup.entries[0].title"
+      ],
+      "t": "నమోదు మొదలైంది"
+    },
+    {
+      "text": "Online, at 8:00 pm.",
+      "of": "5bfac284",
+      "at": [
+        "charlotte-latin:signup.entries[0].text"
+      ],
+      "t": "ఆన్‌లైన్‌లో, 8:00 p.m.కు."
+    },
+    {
+      "text": "Registration closed",
+      "of": "a60e3028",
+      "at": [
+        "charlotte-latin:signup.entries[1].title"
+      ],
+      "t": "నమోదు ముగిసింది"
+    },
+    {
+      "text": "At 5:00 pm, for the 2026–27 school year.",
+      "of": "c64c57df",
+      "at": [
+        "charlotte-latin:signup.entries[1].text"
+      ],
+      "t": "5:00 p.m.కు, 2026–27 విద్యా సంవత్సరానికి."
+    },
+    {
+      "text": "FULL YEAR",
+      "of": "01a45c05",
+      "at": [
+        "charlotte-latin:signup.entries[2].chip.word"
+      ],
+      "t": "పూర్తి సంవత్సరం"
+    },
+    {
+      "text": "Five days a week, all year",
+      "of": "5980176d",
+      "at": [
+        "charlotte-latin:signup.entries[2].title"
+      ],
+      "t": "వారానికి ఐదు రోజులు, ఏడాది పొడవునా"
+    },
+    {
+      "text": "Sign-ups for 2026–27 were only for Monday to Friday, for the full year.",
+      "of": "0ca7609a",
+      "at": [
+        "charlotte-latin:signup.entries[2].text"
+      ],
+      "t": "2026–27 నమోదులు సోమవారం నుంచి శుక్రవారం వరకు, పూర్తి సంవత్సరానికి మాత్రమే."
+    },
+    {
+      "text": "If your route is full",
+      "of": "e1bf5d29",
+      "at": [
+        "charlotte-latin:signup.entries[3].title"
+      ],
+      "t": "మీ రూట్ నిండిపోతే"
+    },
+    {
+      "text": "Register for your second choice, and join the waiting list for your first.",
+      "of": "9ebb36bc",
+      "at": [
+        "charlotte-latin:signup.entries[3].text"
+      ],
+      "t": "మీ రెండో ఎంపికకు నమోదు చేసుకుని, మొదటి ఎంపిక కోసం వేచి ఉండే జాబితాలో చేరండి."
+    },
+    {
+      "text": "ALERTS",
+      "of": "96c8083e",
+      "at": [
+        "charlotte-latin:signup.entries[4].chip.word"
+      ],
+      "t": "హెచ్చరికలు"
+    },
+    {
+      "text": "Join the Remind app",
+      "of": "6b802204",
+      "at": [
+        "charlotte-latin:signup.entries[4].title"
+      ],
+      "t": "Remind యాప్‌లో చేరండి"
+    },
+    {
+      "text": "Bus parents must sign up for Remind, the app the school uses to send bus alerts.",
+      "of": "0150d574",
+      "at": [
+        "charlotte-latin:signup.entries[4].text"
+      ],
+      "t": "బస్సులో వెళ్లే పిల్లల తల్లిదండ్రులు తప్పనిసరిగా Remindలో నమోదు చేసుకోవాలి. బస్సు హెచ్చరికలు పంపడానికి పాఠశాల వాడే యాప్ ఇది."
+    },
+    {
+      "text": "LATE BUS",
+      "of": "fbdcb023",
+      "at": [
+        "charlotte-latin:signup.entries[5].chip.word"
+      ],
+      "t": "బస్సు ఆలస్యం"
+    },
+    {
+      "text": "A late bus is excused",
+      "of": "b758efa9",
+      "at": [
+        "charlotte-latin:signup.entries[5].title"
+      ],
+      "t": "బస్సు ఆలస్యాన్ని మన్నిస్తారు"
+    },
+    {
+      "text": "A student who gets to school late because the bus was late is excused.",
+      "of": "72e87510",
+      "at": [
+        "charlotte-latin:signup.entries[5].text"
+      ],
+      "t": "బస్సు ఆలస్యం వల్ల పాఠశాలకు ఆలస్యంగా వచ్చిన విద్యార్థిని మన్నిస్తారు."
+    },
+    {
+      "text": "CLS Transportation, transportation@charlottelatin.org.",
+      "of": "2f731115",
+      "at": [
+        "charlotte-latin:signup.entries[6].text"
+      ],
+      "t": "CLS Transportation, transportation@charlottelatin.org."
+    },
+    {
+      "text": "Lower School starts at 7:55 am, and Middle and Upper School at 8:15 am. The day ends between 1:30 pm and 3:10 pm, depending on the grade.",
+      "of": "a3092dc8",
+      "at": [
+        "charlotte-latin:carpool.headline"
+      ],
+      "t": "Lower School 7:55 a.m.కు, Middle, Upper School 8:15 a.m.కు మొదలవుతాయి. తరగతిని బట్టి రోజు 1:30 p.m., 3:10 p.m. మధ్య ముగుస్తుంది."
+    },
+    {
+      "text": "Library opens",
+      "of": "308ca1d1",
+      "at": [
+        "charlotte-latin:carpool.cells[0].title"
+      ],
+      "t": "గ్రంథాలయం తెరుస్తారు"
+    },
+    {
+      "text": "It is open to students in every division.",
+      "of": "6d150b6a",
+      "at": [
+        "charlotte-latin:carpool.cells[0].text"
+      ],
+      "t": "ఇది అన్ని విభాగాల విద్యార్థులకు తెరిచి ఉంటుంది."
+    },
+    {
+      "text": "Lower School starts",
+      "of": "255fefa7",
+      "at": [
+        "charlotte-latin:carpool.cells[1].title"
+      ],
+      "t": "Lower School మొదలవుతుంది"
+    },
+    {
+      "text": "7:55 am",
+      "of": "b3006698",
+      "at": [
+        "charlotte-latin:carpool.cells[1].value"
+      ],
+      "t": "7:55 a.m."
+    },
+    {
+      "text": "TK through grade 5.",
+      "of": "041f7999",
+      "at": [
+        "charlotte-latin:carpool.cells[1].text"
+      ],
+      "t": "TK నుంచి 5వ తరగతి వరకు."
+    },
+    {
+      "text": "Middle and Upper School start",
+      "of": "91273c13",
+      "at": [
+        "charlotte-latin:carpool.cells[2].title"
+      ],
+      "t": "Middle, Upper School మొదలవుతాయి"
+    },
+    {
+      "text": "8:15 am",
+      "of": "d8fb61e5",
+      "at": [
+        "charlotte-latin:carpool.cells[2].value"
+      ],
+      "t": "8:15 a.m."
+    },
+    {
+      "text": "Grades 6–12.",
+      "of": "3c409c1f",
+      "at": [
+        "charlotte-latin:carpool.cells[2].text"
+      ],
+      "t": "6–12 తరగతులు."
+    },
+    {
+      "text": "TK and Kindergarten end",
+      "of": "b979f67a",
+      "at": [
+        "charlotte-latin:carpool.cells[3].title"
+      ],
+      "t": "TK, కిండర్‌గార్టెన్ ముగుస్తాయి"
+    },
+    {
+      "text": "The first afternoon buses leave at the same time.",
+      "of": "26af4186",
+      "at": [
+        "charlotte-latin:carpool.cells[3].text"
+      ],
+      "t": "మధ్యాహ్నం మొదటి బస్సులు ఇదే సమయానికి బయలుదేరుతాయి."
+    },
+    {
+      "text": "2:55 pm",
+      "of": "e1f0b916",
+      "at": [
+        "charlotte-latin:carpool.cells[4].value"
+      ],
+      "t": "2:55 p.m."
+    },
+    {
+      "text": "Their buses leave at 3:05 pm.",
+      "of": "94b5f03c",
+      "at": [
+        "charlotte-latin:carpool.cells[4].text"
+      ],
+      "t": "వారి బస్సులు 3:05 p.m.కు బయలుదేరుతాయి."
+    },
+    {
+      "text": "Middle and Upper School end",
+      "of": "dd836346",
+      "at": [
+        "charlotte-latin:carpool.cells[5].title"
+      ],
+      "t": "Middle, Upper School ముగుస్తాయి"
+    },
+    {
+      "text": "Their buses leave at 3:20 pm.",
+      "of": "1abeddbd",
+      "at": [
+        "charlotte-latin:carpool.cells[5].text"
+      ],
+      "t": "వారి బస్సులు 3:20 p.m.కు బయలుదేరుతాయి."
+    },
+    {
+      "text": "Waiting for an older brother or sister",
+      "of": "923350c5",
+      "at": [
+        "charlotte-latin:carpool.cells[6].title"
+      ],
+      "t": "అన్న లేదా అక్క కోసం వేచి ఉండటం"
+    },
+    {
+      "text": "Lower School bus riders can wait in Fly Zone, free of charge, and ride home together on the 3:20 pm bus.",
+      "of": "e6babd97",
+      "at": [
+        "charlotte-latin:carpool.cells[6].text"
+      ],
+      "t": "Lower School బస్సు ప్రయాణికులు Fly Zoneలో ఉచితంగా వేచి ఉండి, 3:20 p.m. బస్సులో కలిసి ఇంటికి వెళ్లవచ్చు."
+    },
+    {
+      "text": "Finding a carpool",
+      "of": "813f48e9",
+      "at": [
+        "charlotte-latin:carpool.cells[7].title"
+      ],
+      "t": "కార్‌పూల్ కనుక్కోవడం"
+    },
+    {
+      "text": "The Family Directory on the Parent Portal shows which families live near you.",
+      "of": "5daaaa01",
+      "at": [
+        "charlotte-latin:carpool.cells[7].text"
+      ],
+      "t": "Parent Portalలోని Family Directory మీ దగ్గర ఏ కుటుంబాలు నివసిస్తున్నాయో చూపుతుంది."
+    },
+    {
+      "text": "Student parking",
+      "of": "3b726470",
+      "at": [
+        "charlotte-latin:carpool.cells[8].title"
+      ],
+      "t": "విద్యార్థుల పార్కింగ్"
+    },
+    {
+      "text": "The campus map marks lots P3–P4 for seniors, P5–P6 for juniors and P7 for sophomores. Seniors share theirs with staff and visitors.",
+      "of": "bf81c765",
+      "at": [
+        "charlotte-latin:carpool.cells[8].text"
+      ],
+      "t": "క్యాంపస్ మ్యాప్ P3–P4 లాట్‌లను చివరి సంవత్సరం విద్యార్థులకు, P5–P6ను మూడో సంవత్సరం విద్యార్థులకు, P7ను పదో తరగతి విద్యార్థులకు చూపుతుంది. చివరి సంవత్సరం విద్యార్థులు తమ లాట్‌లను సిబ్బంది, సందర్శకులతో పంచుకుంటారు."
+    },
+    {
+      "text": "Visitor parking",
+      "of": "683e15b9",
+      "at": [
+        "charlotte-latin:carpool.cells[9].title"
+      ],
+      "t": "సందర్శకుల పార్కింగ్"
+    },
+    {
+      "text": "The campus map marks lot P4 for admissions and other visitors.",
+      "of": "ac2720cd",
+      "at": [
+        "charlotte-latin:carpool.cells[9].text"
+      ],
+      "t": "క్యాంపస్ మ్యాప్ P4 లాట్‌ను ప్రవేశాల కోసం వచ్చేవారికి, ఇతర సందర్శకులకు చూపుతుంది."
+    },
+    {
+      "text": "The public pages mention a front carpool, but not where each division loads or how the line works.",
+      "of": "472d2f21",
+      "at": [
+        "charlotte-latin:carpool.cells[10].text"
+      ],
+      "t": "అందరికీ కనిపించే పేజీలు ముందువైపు కార్‌పూల్‌ను ప్రస్తావిస్తాయి, కానీ ఒక్కో విభాగం పిల్లలు ఎక్కడ కారు ఎక్కుతారో, లైన్ ఎలా నడుస్తుందో చెప్పవు."
+    },
+    {
+      "text": "Where does each division load for carpool, how does the line work, and do we need a car tag?",
+      "of": "6f90b625",
+      "at": [
+        "charlotte-latin:carpool.cells[10].question"
+      ],
+      "t": "కార్‌పూల్‌లో ఒక్కో విభాగం పిల్లలు ఎక్కడ కారు ఎక్కుతారు, లైన్ ఎలా నడుస్తుంది, కారుకు ట్యాగ్ కావాలా?"
+    },
+    {
+      "text": "The public pages do not say whether ninth graders may drive, or whether students need a permit.",
+      "of": "7af297d1",
+      "at": [
+        "charlotte-latin:carpool.cells[11].text"
+      ],
+      "t": "తొమ్మిదో తరగతి విద్యార్థులు కారు నడపవచ్చో లేదో, విద్యార్థులకు పర్మిట్ కావాలో లేదో అందరికీ కనిపించే పేజీలు చెప్పవు."
+    },
+    {
+      "text": "May ninth graders drive to school? Do student drivers need a parking permit, and what does it cost?",
+      "of": "6e42313d",
+      "at": [
+        "charlotte-latin:carpool.cells[11].question"
+      ],
+      "t": "తొమ్మిదో తరగతి విద్యార్థులు కారు నడుపుకుంటూ పాఠశాలకు రావచ్చా? కారు నడిపే విద్యార్థులకు పార్కింగ్ పర్మిట్ కావాలా, దాని ధర ఎంత?"
+    },
+    {
+      "text": "The school says dismissal times can change.",
+      "of": "17fcddeb",
+      "at": [
+        "charlotte-latin:carpool.note"
+      ],
+      "t": "దిగ్విరమణ సమయాలు మారవచ్చని పాఠశాల చెబుతుంది."
+    },
+    {
+      "text": "When does bus registration open and close? The bus FAQ says May 18 to June 5, but the sign-up site says May 28 to June 20.",
+      "of": "53f7de92",
+      "at": [
+        "charlotte-latin:ask.questions[0]"
+      ],
+      "t": "బస్సు నమోదు ఎప్పుడు మొదలై ఎప్పుడు ముగుస్తుంది? బస్సు FAQ మే 18 నుంచి జూన్ 5 అని, నమోదు సైట్ మే 28 నుంచి జూన్ 20 అని చెబుతున్నాయి."
+    },
+    {
+      "text": "Does the Lower School activity bus leave at 4:30 pm or 4:45 pm? The bus FAQ says 4:30, and the Transportation page says 4:45.",
+      "of": "be3b7c51",
+      "at": [
+        "charlotte-latin:ask.questions[1]"
+      ],
+      "t": "Lower School కార్యకలాపాల బస్సు 4:30 p.m.కు బయలుదేరుతుందా, 4:45 p.m.కా? బస్సు FAQ 4:30 అని, Transportation పేజీ 4:45 అని చెబుతున్నాయి."
+    },
+    {
+      "text": "Is there still a 2:55 pm bus? The Hawks’ Club page mentions one, but the bus FAQ says 3:05.",
+      "of": "871ecb22",
+      "at": [
+        "charlotte-latin:ask.questions[2]"
+      ],
+      "t": "2:55 p.m. బస్సు ఇంకా ఉందా? Hawks’ Club పేజీ ఒకదాన్ని ప్రస్తావిస్తుంది, కానీ బస్సు FAQ 3:05 అని చెబుతుంది."
+    },
+    {
+      "text": "Where is the Freedom Park morning stop? The bus FAQ says 1332 Maryland Ave, and the Transportation page says 1600 East Blvd.",
+      "of": "444343a9",
+      "at": [
+        "charlotte-latin:ask.questions[3]"
+      ],
+      "t": "Freedom Park ఉదయపు స్టాప్ ఎక్కడ ఉంది? బస్సు FAQ 1332 Maryland Ave అని, Transportation పేజీ 1600 East Blvd అని చెబుతున్నాయి."
+    },
+    {
+      "text": "Do one-way afternoon riders pay for the activity bus? The bus FAQ says they do not, but the Transportation page lists a fee for anyone without a round-trip ride.",
+      "of": "b1660e45",
+      "at": [
+        "charlotte-latin:ask.questions[4]"
+      ],
+      "t": "మధ్యాహ్నం ఒక వైపు మాత్రమే ప్రయాణించేవారు కార్యకలాపాల బస్సుకు డబ్బు చెల్లించాలా? అవసరం లేదని బస్సు FAQ చెబుతుంది, కానీ రాను పోను సీటు లేని ఎవరికైనా రుసుము ఉందని Transportation పేజీ చూపుతుంది."
+    },
+    {
+      "text": "Which grades can take each morning bus? The school limits some times by grade.",
+      "of": "39e5c9ca",
+      "at": [
+        "charlotte-latin:ask.questions[5]"
+      ],
+      "t": "ఉదయం ఏ బస్సును ఏ తరగతులవారు ఎక్కవచ్చు? పాఠశాల కొన్ని సమయాలను తరగతిని బట్టి పరిమితం చేస్తుంది."
+    },
+    {
+      "text": "Can a new family still sign up for the bus after registration closes?",
+      "of": "74df4263",
+      "at": [
+        "charlotte-latin:ask.questions[6]"
+      ],
+      "t": "నమోదు ముగిసిన తర్వాత కూడా కొత్త కుటుంబం బస్సుకు నమోదు చేసుకోవచ్చా?"
+    },
+    {
+      "text": "When does bus registration open for 2027–28?",
+      "of": "7db19819",
+      "at": [
+        "charlotte-latin:ask.questions[7]"
+      ],
+      "t": "2027–28కు బస్సు నమోదు ఎప్పుడు మొదలవుతుంది?"
+    },
+    {
+      "text": "If our route does not reach 14 riders, what are our choices, and do we get our money back?",
+      "of": "abdaaeac",
+      "at": [
+        "charlotte-latin:ask.questions[8]"
+      ],
+      "t": "మా రూట్‌కు 14 మంది ప్రయాణికులు రాకపోతే మాకు ఏ ఎంపికలు ఉంటాయి, మా డబ్బు తిరిగి వస్తుందా?"
+    },
+    {
+      "text": "Where do Middle School bus riders wait if they arrive before their building opens?",
+      "of": "a586aec9",
+      "at": [
+        "charlotte-latin:ask.questions[9]"
+      ],
+      "t": "Middle School బస్సు ప్రయాణికులు తమ భవనం తెరవకముందే వస్తే ఎక్కడ వేచి ఉంటారు?"
     },
     {
       "text": "Getting to school at Charlotte Country Day: buses run from Myers Park, Charlotte Country Club and Sugar Creek, and a shuttle links the Cannon and Bissell campuses. A late activity bus leaves at 5:15 pm.",
@@ -1049,15 +2046,6 @@
       "t": "Bissell Campus నుంచి బయలుదేరి 5:55 p.m.కు Cornwell Center చేరుతుంది"
     },
     {
-      "text": "June 5",
-      "of": "8cd3e13e",
-      "at": [
-        "charlotte-country-day:stats[3].value",
-        "charlotte-country-day:signup.entries[1].chip.when"
-      ],
-      "t": "జూన్ 5"
-    },
-    {
       "text": "registration deadline",
       "of": "d7c325fc",
       "at": [
@@ -1106,14 +2094,6 @@
       "t": "రూట్ #2"
     },
     {
-      "text": "7:05 am",
-      "of": "dae0fe87",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[1].stops[0].time"
-      ],
-      "t": "7:05 a.m."
-    },
-    {
       "text": "7:35 am",
       "of": "105516da",
       "at": [
@@ -1155,14 +2135,6 @@
         "charlotte-country-day:routes.groups[0].rows[4].name"
       ],
       "t": "రూట్ #5"
-    },
-    {
-      "text": "6:45 am",
-      "of": "08435fbc",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[4].stops[0].time"
-      ],
-      "t": "6:45 a.m."
     },
     {
       "text": "Route #6",
@@ -1221,18 +2193,6 @@
         "charlotte-country-day:routes.groups[1].rows[1].name"
       ],
       "t": "రూట్ #8"
-    },
-    {
-      "text": "3:20 pm",
-      "of": "041d3c75",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[1].stops[0].time",
-        "charlotte-country-day:routes.groups[1].rows[2].stops[0].time",
-        "charlotte-country-day:routes.groups[1].rows[3].stops[0].time",
-        "charlotte-country-day:routes.groups[1].rows[4].stops[0].time",
-        "charlotte-country-day:routes.groups[1].rows[5].stops[0].time"
-      ],
-      "t": "3:20 p.m."
     },
     {
       "text": "3:45 pm",
@@ -1419,14 +2379,6 @@
         "charlotte-country-day:late.entries[0].text"
       ],
       "t": "7:20 a.m. నుంచి షటిల్‌లు నిండిన కొద్దీ Cannon Campus నుంచి బయలుదేరుతాయి. చివరిది 7:40 a.m.కు బయలుదేరుతుంది. ఉదయం Bissell Campus నుంచి కూడా ఒక షటిల్ బయలుదేరుతుంది."
-    },
-    {
-      "text": "3:05 pm",
-      "of": "0268d446",
-      "at": [
-        "charlotte-country-day:late.entries[1].chip.when"
-      ],
-      "t": "3:05 p.m."
     },
     {
       "text": "Afternoon shuttles",

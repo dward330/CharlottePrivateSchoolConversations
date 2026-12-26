@@ -390,6 +390,9 @@ mock (artifact version `1798084136-3e05`) until 2026-12-24, when the built area 
 approved proposal page. **Providence Day** has its own page too, `Transportation & Carpool Section -
 Providence Day` (plan `daychart`), for the Day chart. Its design, Option B, stays on *Pickup Areas
 Visual Options*. The chart follows the card's width in CSS alone, so it needs no `--fit`.
+**Charlotte Latin** has its own page, `Transportation & Carpool Section - Charlotte Latin` (plan
+`transportlatin`), for the departure board and its narrow form of one block per stop, held with `--fit`.
+It replaced the approved proposal page.
 
 **The routes card picks its layout in script from its own width** (plan `routelines`), so the
 capture needs `--fit`: it holds the stop grid, the lines across and the lines down in one page and
@@ -401,11 +404,12 @@ school has yet, and `/__dev/bus-routes/` on the dev server is its built counterp
 |---|---|--:|---|---|
 | `bus-routes-and-stops` | stop grid or route lines by the card's width, with a "Your stop" picker | 1 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/bus-routes-and-stops |
 | `bus-routes-and-stops` | the Day chart: pickup points with times and no published order (plan `daychart`) | 1 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#transportation-and-carpool/bus-routes-and-stops |
-| `what-the-bus-costs` | grid, a NOT STATED cell | 3 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/what-the-bus-costs |
-| `shuttle-and-late-bus` | entries, time and word chips | 3 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/shuttle-and-late-bus |
-| `signing-up` | entries, date and word chips | 3 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/signing-up |
-| `carpool-parking-and-driving` | grid, cells with and without a figure | 3 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/carpool-parking-and-driving |
-| `ask-the-school` | questions, gap questions first | 3 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/ask-the-school |
+| `bus-routes-and-stops` | the departure board: when buses leave each stop and leave school, no arrival times, with a "Your rider" picker (plan `transportlatin`) | 1 | Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#transportation-and-carpool/bus-routes-and-stops |
+| `what-the-bus-costs` | grid, a NOT STATED cell | 4 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/what-the-bus-costs |
+| `shuttle-and-late-bus` | entries, time and word chips | 4 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/shuttle-and-late-bus |
+| `signing-up` | entries, date and word chips | 4 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/signing-up |
+| `carpool-parking-and-driving` | grid, cells with and without a figure | 4 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/carpool-parking-and-driving |
+| `ask-the-school` | questions, gap questions first | 4 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/ask-the-school |
 | `bus-routes-and-stops` | place groups, no published order and no times, a NOT STATED row | 1 | Cannon | https://charlotteschoolinsights.com/school/cannon/#transportation-and-carpool/bus-routes-and-stops |
 
 ### Summer Programs
@@ -531,7 +535,7 @@ and needs `<out>/fonts/` from `--fonts` beside it when published.
 
 ```
 # Home
-npm run design:capture -- '--page' '/' '--name' 'Home' '--out' <out> '--refs' 'Home page' '--sha' '9658fb62' '--card-links' 'off' '--interactive' 'the school cards and the language menu'
+npm run design:capture -- '--page' '/' '--name' 'Home' '--out' <out> '--refs' 'Home page' '--sha' '1aa9b78a' '--card-links' 'off' '--interactive' 'the school cards and the language menu'
 
 # Compare Schools
 npm run design:capture -- '--page' '/compare/?topic=college-support&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day' '--name' 'Compare Schools' '--out' <out> '--refs' 'every high school, College Support (the default Compare topic)' '--sha' 'de39229f' '--card-links' 'off' '--interactive' 'the topic and school pickers, row tips and the leader tint'
@@ -680,6 +684,9 @@ npm run design:capture -- '--headless' '--page' '/school/cannon/' '--area' 'tran
 
 # Transportation & Carpool Section - Providence Day (plan daychart; the Day chart, unfolded)
 npm run design:capture -- '--headless' '--page' '/school/providence-day/' '--area' 'transportation' '--name' 'Transportation & Carpool Section - Providence Day' '--refs' 'Providence Day (the Day chart: pickup areas with times and no stop order)' '--sha' 'c3eebad2' '--cap' '200000' '--out' <out>
+
+# Transportation & Carpool Section - Charlotte Latin (plan transportlatin; the departure board and its blocks, unfolded; --fit keeps both, and the board needs 800px inside)
+npm run design:capture -- '--headless' '--page' '/school/charlotte-latin/' '--area' 'transportation' '--name' 'Transportation & Carpool Section - Charlotte Latin' '--refs' 'Charlotte Latin (the departure board: when buses leave each stop and leave school, with no arrival times)' '--sha' '1aa9b78a' '--cap' '200000' '--fit' '.dp-card' '--fit-views' '1280,390' '--fit-breaks' '799' '--out' <out>
 
 # Read Reviews Section (plan readreviews; the map iframe is captured as a labelled box)
 npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Read Reviews Section' '--out' <out> '--refs' 'Providence Day' '--sha' '7bec6bae' '--area' 'read-reviews'
@@ -859,6 +866,7 @@ The same table is in the design project as `As Built - Index.md`.
 | Home, Providence Day School, After School Section Redesign | re-captured 2026-12-25 at `1c69873e` (plan `transportpd`, English phase): Home shows Providence Day at 14 research areas and 617 source documents (19,771 bytes); the Providence Day page, cards closed, holds the Transportation & Carpool section (103,656 bytes, the largest verified write so far, past the capture script's warning line, which is a warning and not a limit); After School had not been captured since 2026-11-22, so it also catches up on the wording changes since, with Charlotte Latin's stat strip appended (37,978 bytes). No new page: Cannon's page already shows the area-row layout. `app-css/` unchanged (all four chunk hashes match); `As Built - Index.md` gained a refresh note; all verified byte for byte (artifact version `1798224465-b1cd`) |
 | Transportation & Carpool Section - Providence Day, Providence Day School, `app-css/` | captured 2026-12-25 at `c3eebad2` (plan `daychart`): the first page is new (36,752 bytes, unfolded; `compat.json` gained its entry) and holds the built Day chart. Compared with Option B on `Pickup Areas Visual Options` at 1280 and 390px light and 1280px dark: the same 65 visible texts, fonts and colors; the differences are listed in the plan. The school page (cards closed, 103,656 bytes) moved only its commit line. All four chunks were rewritten at the 48 KB limit (49,646, 49,729, 49,594 and 35,461 bytes) and reassemble to the built stylesheet. `Home` was captured and is unchanged, so it was not republished. `As Built - Index.md` gained a row and a refresh note; all verified byte for byte (artifact version `1798229624-16df`) |
 | Transportation & Carpool Section - Cannon, Home, `app-css/app-4.css` | re-captured 2026-12-25 at `9658fb62` (plan `servicemap`): the Cannon page holds both layouts of the routes card through `--fit`, the service-area map with its list and the list alone (36,773 bytes, unfolded). The page's visible text equals the live card's at 1280 and 390px, except the NEW tab, which a capture never carries. Compared with `Service Area Map Draft`: the same text at 390px, and at 1280px the differences listed in the plan. Home shows 618 source documents (19,771 bytes). `app-4.css` gained the `sa-*` rules (37,361 bytes); chunks 1 to 3 are unchanged. `As Built - Index.md` gained a refresh note; all verified byte for byte (artifact version `1798234981-2530`) |
+| Transportation & Carpool Section - Charlotte Latin, Home, `app-css/app-4.css` | captured 2026-12-25 at `1aa9b78a` (plan `transportlatin`, English phase): the Charlotte Latin page is new (79,801 bytes, unfolded) and holds both layouts of the routes card through `--fit`, the departure board and one block per stop. It replaced the approved `… - Proposal - Charlotte Latin` page, which was removed, and its `compat.json` entry was renamed. The page's visible text equals the live card's at 1280px in light and dark and at 390px, except the NEW tab. The differences from the proposal are listed in the plan. Home shows Charlotte Latin at 13 research areas and 619 source documents (19,771 bytes). `app-4.css` gained the `dp-*` rules (44,842 bytes); chunks 1 to 3 are unchanged. `As Built - Index.md` gained a row and a refresh note; all verified byte for byte (artifact version `1798245530-37bb`). **2026-12-26, Phase 2:** `app-4.css` was updated again (45,368 bytes, verified byte for byte, artifact version `1798251919-f7b7`) for the AM and PM codes that sit above the band in bn, te, hi, fa and ar; the English pages are unchanged, so none was re-captured |
 | Read Reviews Section | captured, replaced 2026-11-25 (plan `readreviews`; the planning mock is gone) |
 | Faith & Spiritual Life Section | captured, replaced 2026-11-26 (plan `faithlife`, English phase; the planning mock is gone); re-captured from Hickory Grove 2026-11-26 (plan `hgfaithlife`) |
 | Faith & Spiritual Life Section - Covenant Day | new 2026-11-27 (plan `cdfaithlife`): designed first with the reworded belief-list heading, then re-captured from the built app at `aad0553a` and verified byte for byte; designed again for the staff email arrow, re-captured at `866dc3c4` |

@@ -21,6 +21,7 @@
       "of": "863cd7a1",
       "at": [
         "providence-day:stats[0].label",
+        "charlotte-latin:stats[0].label",
         "cannon:stats[0].label"
       ]
     },
@@ -51,7 +52,10 @@
       "of": "eebd6470",
       "at": [
         "providence-day:stats[2].value",
-        "providence-day:late.entries[0].chip.when"
+        "providence-day:late.entries[0].chip.when",
+        "charlotte-latin:stats[2].value",
+        "charlotte-latin:routes.departures.leavesSchool[4].time",
+        "charlotte-latin:late.entries[1].chip.when"
       ]
     },
     {
@@ -76,6 +80,7 @@
         "providence-day:stats[3].value",
         "providence-day:routes.pickups.rows[8].pickup",
         "providence-day:carpool.cells[0].value",
+        "charlotte-latin:carpool.cells[0].value",
         "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
         "cannon:carpool.cells[0].value"
       ]
@@ -139,6 +144,8 @@
       "of": "e0c93fdd",
       "at": [
         "providence-day:routes.pickups.rows[2].pickup",
+        "charlotte-latin:routes.departures.groups[0].rows[4].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[5].mornings[0].time",
         "charlotte-country-day:routes.groups[0].rows[2].stops[0].time"
       ]
     },
@@ -164,6 +171,8 @@
       "at": [
         "providence-day:routes.pickups.rows[3].pickup",
         "providence-day:routes.pickups.rows[4].pickup",
+        "charlotte-latin:routes.departures.groups[0].rows[6].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[7].mornings[0].time",
         "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
       ]
     },
@@ -195,6 +204,8 @@
       "at": [
         "providence-day:routes.pickups.rows[5].pickup",
         "providence-day:routes.pickups.rows[6].pickup",
+        "charlotte-latin:routes.departures.groups[0].rows[8].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[9].mornings[0].time",
         "charlotte-country-day:routes.groups[0].rows[0].stops[0].time",
         "charlotte-country-day:routes.groups[0].rows[1].stops[1].time",
         "charlotte-country-day:routes.groups[0].rows[4].stops[2].time",
@@ -248,6 +259,13 @@
       "of": "1f19b445",
       "at": [
         "providence-day:routes.pickups.rows[7].pickup",
+        "charlotte-latin:routes.departures.groups[0].rows[3].mornings[1].time",
+        "charlotte-latin:routes.departures.groups[0].rows[5].mornings[1].time",
+        "charlotte-latin:routes.departures.groups[0].rows[8].mornings[1].time",
+        "charlotte-latin:routes.departures.groups[0].rows[9].mornings[1].time",
+        "charlotte-latin:routes.departures.groups[0].rows[10].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[11].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[12].mornings[0].time",
         "charlotte-country-day:routes.groups[0].rows[2].stops[1].time",
         "charlotte-country-day:routes.groups[0].rows[3].stops[0].time"
       ]
@@ -349,6 +367,7 @@
       "of": "d9077902",
       "at": [
         "providence-day:cost.cells[4].title",
+        "charlotte-latin:cost.cells[6].title",
         "cannon:cost.cells[7].title"
       ]
     },
@@ -405,7 +424,9 @@
       "t": "6:00 p.m.",
       "of": "62fb090c",
       "at": [
-        "providence-day:late.entries[2].chip.when"
+        "providence-day:late.entries[2].chip.when",
+        "charlotte-latin:routes.departures.leavesSchool[5].time",
+        "charlotte-latin:late.entries[2].chip.when"
       ]
     },
     {
@@ -497,7 +518,8 @@
       "t": "LIS DATANT",
       "of": "786cc3a8",
       "at": [
-        "providence-day:signup.entries[1].chip.word"
+        "providence-day:signup.entries[1].chip.word",
+        "charlotte-latin:signup.entries[3].chip.word"
       ]
     },
     {
@@ -582,6 +604,7 @@
       "of": "d04dc443",
       "at": [
         "providence-day:signup.entries[5].chip.word",
+        "charlotte-latin:signup.entries[6].chip.word",
         "charlotte-country-day:signup.entries[5].chip.word",
         "cannon:signup.entries[5].chip.word"
       ]
@@ -591,6 +614,7 @@
       "of": "89a0df01",
       "at": [
         "providence-day:signup.entries[5].title",
+        "charlotte-latin:signup.entries[6].title",
         "charlotte-country-day:signup.entries[5].title",
         "cannon:signup.entries[5].title"
       ]
@@ -687,7 +711,8 @@
       "t": "Klas 1–5 fini",
       "of": "fa24de7b",
       "at": [
-        "providence-day:carpool.cells[4].title"
+        "providence-day:carpool.cells[4].title",
+        "charlotte-latin:carpool.cells[4].title"
       ]
     },
     {
@@ -715,7 +740,8 @@
       "t": "3:10 p.m.",
       "of": "019c092c",
       "at": [
-        "providence-day:carpool.cells[5].value"
+        "providence-day:carpool.cells[5].value",
+        "charlotte-latin:carpool.cells[5].value"
       ]
     },
     {
@@ -729,7 +755,8 @@
       "t": "Liy carpool",
       "of": "44d38447",
       "at": [
-        "providence-day:carpool.cells[6].title"
+        "providence-day:carpool.cells[6].title",
+        "charlotte-latin:carpool.cells[10].title"
       ]
     },
     {
@@ -751,6 +778,7 @@
       "of": "a2697e17",
       "at": [
         "providence-day:carpool.cells[7].title",
+        "charlotte-latin:carpool.cells[11].title",
         "charlotte-country-day:carpool.cells[9].title",
         "cannon:carpool.cells[9].title"
       ]
@@ -783,6 +811,7 @@
       "of": "12e85596",
       "at": [
         "providence-day:ask.headline",
+        "charlotte-latin:ask.headline",
         "charlotte-country-day:ask.headline",
         "cannon:ask.headline"
       ]
@@ -862,7 +891,856 @@
       "t": "25 desanm 2026",
       "of": "bee983c5",
       "at": [
-        "providence-day:ask.asOf"
+        "providence-day:ask.asOf",
+        "charlotte-latin:ask.asOf"
+      ]
+    },
+    {
+      "t": "Ki jan pou rive lekòl Charlotte Latin: 21 wout bis sèvi arè ki soti Charlotte Country Club rive Ballantyne ak Waxhaw. Bis pou aktivite yo kite lekòl la a 4:30 p.m., 5:30 p.m. ak 6:00 p.m.",
+      "of": "bd60a340",
+      "at": [
+        "charlotte-latin:lead.strong"
+      ]
+    },
+    {
+      "t": "Fanmi yo enskri sou entènèt chak ane, selon lòd enskripsyon. Enskripsyon pou 2026–27 te fèmen 5 jen.",
+      "of": "abe50609",
+      "at": [
+        "charlotte-latin:lead.muted"
+      ]
+    },
+    {
+      "t": "20 sikile nan kòmansman oswa nan fen jounen lekòl la; youn se pou bis aktivite sèlman",
+      "of": "6e57acaf",
+      "at": [
+        "charlotte-latin:stats[0].note"
+      ]
+    },
+    {
+      "t": "ale-retou, chak pasaje",
+      "of": "a2f3862f",
+      "at": [
+        "charlotte-latin:stats[1].label"
+      ]
+    },
+    {
+      "t": "2026–27, menm pri nan tout arè; yon sèl sans se $950",
+      "of": "c9da6cd6",
+      "at": [
+        "charlotte-latin:stats[1].note"
+      ]
+    },
+    {
+      "t": "bis pou aktivite, klas 6–12",
+      "of": "bb31a732",
+      "at": [
+        "charlotte-latin:stats[2].label"
+      ]
+    },
+    {
+      "t": "yon lòt pati a 6:00 p.m.; pa Lower School la pati a 4:30 p.m.",
+      "of": "8175f30e",
+      "at": [
+        "charlotte-latin:stats[2].note"
+      ]
+    },
+    {
+      "t": "5 jen",
+      "of": "8cd3e13e",
+      "at": [
+        "charlotte-latin:stats[3].value",
+        "charlotte-latin:signup.entries[1].chip.when",
+        "charlotte-country-day:stats[3].value",
+        "charlotte-country-day:signup.entries[1].chip.when"
+      ]
+    },
+    {
+      "t": "dat limit pou enskri pou 2026–27",
+      "of": "0b09085c",
+      "at": [
+        "charlotte-latin:stats[3].label"
+      ]
+    },
+    {
+      "t": "enskripsyon te louvri 18 me",
+      "of": "f55bc4b9",
+      "at": [
+        "charlotte-latin:stats[3].note"
+      ]
+    },
+    {
+      "t": "Charlotte Latin gen 21 wout bis. Chèche arè ou a pou wè ki lè bis la kite l nan maten, epi ki lè bis ki ale la yo kite lekòl la nan aprèmidi.",
+      "of": "a9e61e00",
+      "at": [
+        "charlotte-latin:routes.headline"
+      ]
+    },
+    {
+      "t": "Lower School, TK–5",
+      "of": "8efaf99b",
+      "at": [
+        "charlotte-latin:routes.departures.riders[0].name"
+      ]
+    },
+    {
+      "t": "Middle ak Upper School, 6–12",
+      "of": "b916373b",
+      "at": [
+        "charlotte-latin:routes.departures.riders[1].name"
+      ]
+    },
+    {
+      "t": "1:30 p.m.",
+      "of": "066685d4",
+      "at": [
+        "charlotte-latin:routes.departures.leavesSchool[0].time",
+        "charlotte-latin:carpool.cells[3].value"
+      ]
+    },
+    {
+      "t": "3:05 p.m.",
+      "of": "0268d446",
+      "at": [
+        "charlotte-latin:routes.departures.leavesSchool[1].time",
+        "charlotte-country-day:late.entries[1].chip.when"
+      ]
+    },
+    {
+      "t": "3:20 p.m.",
+      "of": "041d3c75",
+      "at": [
+        "charlotte-latin:routes.departures.leavesSchool[2].time",
+        "charlotte-country-day:routes.groups[1].rows[1].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[2].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[3].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[4].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[5].stops[0].time"
+      ]
+    },
+    {
+      "t": "4:30 p.m.",
+      "of": "d0bd8abf",
+      "at": [
+        "charlotte-latin:routes.departures.leavesSchool[3].time",
+        "charlotte-latin:late.entries[0].chip.when"
+      ]
+    },
+    {
+      "t": "Arè ki gen yon bis nan maten",
+      "of": "caec231b",
+      "at": [
+        "charlotte-latin:routes.departures.groups[0].name"
+      ]
+    },
+    {
+      "t": "6:45 a.m.",
+      "of": "08435fbc",
+      "at": [
+        "charlotte-latin:routes.departures.groups[0].rows[0].mornings[0].time",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[0].time"
+      ]
+    },
+    {
+      "t": "7:05 a.m.",
+      "of": "dae0fe87",
+      "at": [
+        "charlotte-latin:routes.departures.groups[0].rows[1].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[2].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[3].mornings[0].time",
+        "charlotte-country-day:routes.groups[0].rows[1].stops[0].time"
+      ]
+    },
+    {
+      "t": "Arè maten. Mande lekòl la ki adrès li ye.",
+      "of": "de4e71d6",
+      "at": [
+        "charlotte-latin:routes.departures.groups[0].rows[2].detail"
+      ]
+    },
+    {
+      "t": "Arè aprèmidi sèlman",
+      "of": "3c4b8859",
+      "at": [
+        "charlotte-latin:routes.departures.groups[1].name"
+      ]
+    },
+    {
+      "t": "Arè aprèmidi",
+      "of": "00767eb5",
+      "at": [
+        "charlotte-latin:routes.departures.groups[1].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Bò kote Mint Museum, tou pre Hempstead Pl.",
+      "of": "157054f6",
+      "at": [
+        "charlotte-latin:routes.departures.groups[1].rows[2].detail"
+      ]
+    },
+    {
+      "t": "Arè Walk-Up Only (apye sèlman)",
+      "of": "f06dc351",
+      "at": [
+        "charlotte-latin:routes.departures.groups[2].name"
+      ]
+    },
+    {
+      "t": "Ou pa gen dwa vin nan arè sa yo ak machin pou pran yon pasaje, epi yon granmoun dwe mache ak pasaje Lower School yo lakay yo.",
+      "of": "297a4020",
+      "at": [
+        "charlotte-latin:routes.departures.groups[2].note"
+      ]
+    },
+    {
+      "t": "Sou Arbor Way, nan kwen Silver Bell Dr.",
+      "of": "a552aef0",
+      "at": [
+        "charlotte-latin:routes.departures.groups[2].rows[4].detail"
+      ]
+    },
+    {
+      "t": "* Bis 3:20 p.m. yo pran tou pasaje Lower School k ap tann yon gran frè oswa yon gran sè nan Fly Zone. Fly Zone gratis, epi pwofesè Lower School sipèvize li.",
+      "of": "2cc851bd",
+      "at": [
+        "charlotte-latin:routes.departures.starNote"
+      ]
+    },
+    {
+      "t": "A ki lè chak bis rive lekòl nan maten, epi a ki lè li rive nan chak arè nan aprèmidi?",
+      "of": "0d3891b4",
+      "at": [
+        "charlotte-latin:routes.departures.arrivals.question"
+      ]
+    },
+    {
+      "t": "Wout ak lè yo ka chanje. Chak wout bezwen omwen 14 pasaje, epi yo ka mete kèk wout ansanm oswa anile yo. Pasaje maten yo dwe chita nan plas yo senk minit anvan bis la pati. Lekòl la di li pa ka garanti lè bis yo rive nan aprèmidi.",
+      "of": "b4d91c03",
+      "at": [
+        "charlotte-latin:routes.note"
+      ]
+    },
+    {
+      "t": "Yon ane ale-retou koute $1,900 nan 2026–27, kèlkeswa arè ou sèvi. Yon sèl sans koute $950.",
+      "of": "3a121ac3",
+      "at": [
+        "charlotte-latin:cost.headline"
+      ]
+    },
+    {
+      "t": "Ale-retou",
+      "of": "7ea0552e",
+      "at": [
+        "charlotte-latin:cost.cells[0].title"
+      ]
+    },
+    {
+      "t": "Pou chak pasaje nan 2026–27. Pri a se menm bagay nan tout arè.",
+      "of": "101fb801",
+      "at": [
+        "charlotte-latin:cost.cells[0].text"
+      ]
+    },
+    {
+      "t": "Yon sèl sans",
+      "of": "e84abc9c",
+      "at": [
+        "charlotte-latin:cost.cells[1].title"
+      ]
+    },
+    {
+      "t": "Pou chak pasaje nan 2026–27.",
+      "of": "4e96af46",
+      "at": [
+        "charlotte-latin:cost.cells[1].text"
+      ]
+    },
+    {
+      "t": "Bis pou aktivite espò",
+      "of": "f930f00d",
+      "at": [
+        "charlotte-latin:cost.cells[2].title"
+      ]
+    },
+    {
+      "t": "Pou chak sezon espò nan 2026–27, pou elèv Middle ak Upper School ki pa gen yon plas ale-retou. Lekòl la bay de repons pou pasaje ki pran bis aprèmidi sèlman, kidonk mande.",
+      "of": "d9af0579",
+      "at": [
+        "charlotte-latin:cost.cells[2].text"
+      ]
+    },
+    {
+      "t": "Bis Talons oswa anrichisman",
+      "of": "bfb42b18",
+      "at": [
+        "charlotte-latin:cost.cells[3].title"
+      ]
+    },
+    {
+      "t": "Pou chak sesyon nan 2026–27, pou elèv ki pa gen yon plas ale-retou.",
+      "of": "c50bd3f6",
+      "at": [
+        "charlotte-latin:cost.cells[3].text"
+      ]
+    },
+    {
+      "t": "Bis repetisyon teyat",
+      "of": "b336eb9a",
+      "at": [
+        "charlotte-latin:cost.cells[4].title"
+      ]
+    },
+    {
+      "t": "Pou chak pyès teyat Upper School oswa Lower School nan 2026–27, pou elèv ki pa gen yon plas ale-retou. Yon pyès Middle School se $160.",
+      "of": "2cfe297f",
+      "at": [
+        "charlotte-latin:cost.cells[4].text"
+      ]
+    },
+    {
+      "t": "Frè ak sè",
+      "of": "7f3fce6e",
+      "at": [
+        "charlotte-latin:cost.cells[5].title"
+      ]
+    },
+    {
+      "t": "Paj bis yo bay yon sèl pri pou chak pasaje epi yo pa mansyone yon pri ki pi ba pou yon dezyèm timoun.",
+      "of": "620a3b41",
+      "at": [
+        "charlotte-latin:cost.cells[5].text"
+      ]
+    },
+    {
+      "t": "Èske gen yon pri bis ki pi ba pou yon dezyèm timoun?",
+      "of": "96aa818e",
+      "at": [
+        "charlotte-latin:cost.cells[5].question"
+      ]
+    },
+    {
+      "t": "Lekòl la mete bis la nan depans ki pa obligatwa yo. Li pa di si èd finansye ka ede peye li.",
+      "of": "86729487",
+      "at": [
+        "charlotte-latin:cost.cells[6].text"
+      ]
+    },
+    {
+      "t": "Èske èd finansye ka ede peye bis la?",
+      "of": "b97df2b8",
+      "at": [
+        "charlotte-latin:cost.cells[6].question"
+      ]
+    },
+    {
+      "t": "Ou peye tout pri bis la ak kat kredi lè w enskri. Si elèv Upper School ou a pral jwenn lisans li anvan janvye 2027, enskri li pou tout ane a. Apre sa, ou ka mande ranbousman pou mwatye ane a.",
+      "of": "96766bfd",
+      "at": [
+        "charlotte-latin:cost.note"
+      ]
+    },
+    {
+      "t": "Bis pou aktivite yo kite lekòl la a 4:30 p.m. pou Lower School, epi a 5:30 p.m. ak 6:00 p.m. pou klas 6–12.",
+      "of": "408811e0",
+      "at": [
+        "charlotte-latin:late.headline"
+      ]
+    },
+    {
+      "t": "Bis pou aktivite Lower School",
+      "of": "2f9513dd",
+      "at": [
+        "charlotte-latin:late.entries[0].title"
+      ]
+    },
+    {
+      "t": "Pou TK rive klas 5. Li kanpe nan Trinity Presbyterian, nan Cornwell Center ak nan Museum Place, bò kote Mint Museum.",
+      "of": "06e7aebf",
+      "at": [
+        "charlotte-latin:late.entries[0].text"
+      ]
+    },
+    {
+      "t": "Middle ak Upper School",
+      "of": "2ca1711b",
+      "at": [
+        "charlotte-latin:late.entries[1].title"
+      ]
+    },
+    {
+      "t": "Twa bis pati a lè sa a, youn pou chak nan twa arè sa yo. Plas yo ka limite, kidonk kèk pasaje ka oblije pran bis 6:00 p.m. lan.",
+      "of": "cf7b9449",
+      "at": [
+        "charlotte-latin:late.entries[1].text"
+      ]
+    },
+    {
+      "t": "Middle ak Upper School, dènye bis",
+      "of": "15950281",
+      "at": [
+        "charlotte-latin:late.entries[2].title"
+      ]
+    },
+    {
+      "t": "Yon sèl bis kanpe nan Trinity Presbyterian an premye, epi nan Cornwell Center. Li pa ale Museum Place.",
+      "of": "1297f2e3",
+      "at": [
+        "charlotte-latin:late.entries[2].text"
+      ]
+    },
+    {
+      "t": "KI MOUN KI KA MONTE",
+      "of": "e5795e8c",
+      "at": [
+        "charlotte-latin:late.entries[3].chip.word"
+      ]
+    },
+    {
+      "t": "Nenpòt elèv ki nan yon aktivite apre lekòl",
+      "of": "e51053ee",
+      "at": [
+        "charlotte-latin:late.entries[3].title"
+      ]
+    },
+    {
+      "t": "Elèv yo ka enskri menm si yo pa pran yon wout regilye. Hawks’ Club konte.",
+      "of": "b558cd5b",
+      "at": [
+        "charlotte-latin:late.entries[3].text"
+      ]
+    },
+    {
+      "t": "ESPÒ",
+      "of": "bb714a3a",
+      "at": [
+        "charlotte-latin:late.entries[4].chip.word"
+      ]
+    },
+    {
+      "t": "Enskri chak sezon",
+      "of": "2b0ad697",
+      "at": [
+        "charlotte-latin:late.entries[4].title"
+      ]
+    },
+    {
+      "t": "Atlèt Middle ak Upper School yo enskri ankò pou chak sezon espò. Enskripsyon pou bis otòn yo te kòmanse 1ye out.",
+      "of": "9e4d7d71",
+      "at": [
+        "charlotte-latin:late.entries[4].text"
+      ]
+    },
+    {
+      "t": "PRIYORITE",
+      "of": "2b99c2c9",
+      "at": [
+        "charlotte-latin:late.entries[5].chip.word"
+      ]
+    },
+    {
+      "t": "Pasaje regilye aprèmidi yo chwazi an premye",
+      "of": "6fb2208b",
+      "at": [
+        "charlotte-latin:late.entries[5].title"
+      ]
+    },
+    {
+      "t": "Elèv ki deja peye pou yon wout aprèmidi chwazi an premye wout ak lè bis aktivite a.",
+      "of": "b3cbac28",
+      "at": [
+        "charlotte-latin:late.entries[5].text"
+      ]
+    },
+    {
+      "t": "Enskripsyon pou 2026–27 te fèmen 5 jen. Yo te bay plas yo selon lòd enskripsyon, epi fanmi yo enskri ankò chak ane.",
+      "of": "0431aedf",
+      "at": [
+        "charlotte-latin:signup.headline"
+      ]
+    },
+    {
+      "t": "18 me",
+      "of": "30289853",
+      "at": [
+        "charlotte-latin:signup.entries[0].chip.when"
+      ]
+    },
+    {
+      "t": "Enskripsyon te louvri",
+      "of": "0f706571",
+      "at": [
+        "charlotte-latin:signup.entries[0].title"
+      ]
+    },
+    {
+      "t": "Sou entènèt, a 8:00 p.m.",
+      "of": "5bfac284",
+      "at": [
+        "charlotte-latin:signup.entries[0].text"
+      ]
+    },
+    {
+      "t": "Enskripsyon te fèmen",
+      "of": "a60e3028",
+      "at": [
+        "charlotte-latin:signup.entries[1].title"
+      ]
+    },
+    {
+      "t": "A 5:00 p.m., pou ane lekòl 2026–27 la.",
+      "of": "c64c57df",
+      "at": [
+        "charlotte-latin:signup.entries[1].text"
+      ]
+    },
+    {
+      "t": "TOUT ANE A",
+      "of": "01a45c05",
+      "at": [
+        "charlotte-latin:signup.entries[2].chip.word"
+      ]
+    },
+    {
+      "t": "Senk jou pa semèn, tout ane a",
+      "of": "5980176d",
+      "at": [
+        "charlotte-latin:signup.entries[2].title"
+      ]
+    },
+    {
+      "t": "Enskripsyon pou 2026–27 te sèlman pou lendi rive vandredi, pou tout ane a.",
+      "of": "0ca7609a",
+      "at": [
+        "charlotte-latin:signup.entries[2].text"
+      ]
+    },
+    {
+      "t": "Si wout ou a plen",
+      "of": "e1bf5d29",
+      "at": [
+        "charlotte-latin:signup.entries[3].title"
+      ]
+    },
+    {
+      "t": "Enskri pou dezyèm chwa ou, epi mete non w sou lis datant pou premye a.",
+      "of": "9ebb36bc",
+      "at": [
+        "charlotte-latin:signup.entries[3].text"
+      ]
+    },
+    {
+      "t": "AVÈTISMAN",
+      "of": "96c8083e",
+      "at": [
+        "charlotte-latin:signup.entries[4].chip.word"
+      ]
+    },
+    {
+      "t": "Antre nan aplikasyon Remind",
+      "of": "6b802204",
+      "at": [
+        "charlotte-latin:signup.entries[4].title"
+      ]
+    },
+    {
+      "t": "Paran pasaje yo dwe enskri nan Remind, aplikasyon lekòl la sèvi pou voye avètisman sou bis yo.",
+      "of": "0150d574",
+      "at": [
+        "charlotte-latin:signup.entries[4].text"
+      ]
+    },
+    {
+      "t": "BIS AN RETA",
+      "of": "fbdcb023",
+      "at": [
+        "charlotte-latin:signup.entries[5].chip.word"
+      ]
+    },
+    {
+      "t": "Lè bis la an reta, elèv la eskize",
+      "of": "b758efa9",
+      "at": [
+        "charlotte-latin:signup.entries[5].title"
+      ]
+    },
+    {
+      "t": "Yon elèv ki rive lekòl an reta paske bis la te an reta eskize.",
+      "of": "72e87510",
+      "at": [
+        "charlotte-latin:signup.entries[5].text"
+      ]
+    },
+    {
+      "t": "CLS Transportation, transportation@charlottelatin.org.",
+      "of": "2f731115",
+      "at": [
+        "charlotte-latin:signup.entries[6].text"
+      ]
+    },
+    {
+      "t": "Lower School kòmanse a 7:55 a.m., epi Middle ak Upper School a 8:15 a.m. Jounen an fini ant 1:30 p.m. ak 3:10 p.m., selon klas la.",
+      "of": "a3092dc8",
+      "at": [
+        "charlotte-latin:carpool.headline"
+      ]
+    },
+    {
+      "t": "Bibliyotèk la louvri",
+      "of": "308ca1d1",
+      "at": [
+        "charlotte-latin:carpool.cells[0].title"
+      ]
+    },
+    {
+      "t": "Li louvri pou elèv nan tout divizyon yo.",
+      "of": "6d150b6a",
+      "at": [
+        "charlotte-latin:carpool.cells[0].text"
+      ]
+    },
+    {
+      "t": "Lower School kòmanse",
+      "of": "255fefa7",
+      "at": [
+        "charlotte-latin:carpool.cells[1].title"
+      ]
+    },
+    {
+      "t": "7:55 a.m.",
+      "of": "b3006698",
+      "at": [
+        "charlotte-latin:carpool.cells[1].value"
+      ]
+    },
+    {
+      "t": "TK rive klas 5.",
+      "of": "041f7999",
+      "at": [
+        "charlotte-latin:carpool.cells[1].text"
+      ]
+    },
+    {
+      "t": "Middle ak Upper School kòmanse",
+      "of": "91273c13",
+      "at": [
+        "charlotte-latin:carpool.cells[2].title"
+      ]
+    },
+    {
+      "t": "8:15 a.m.",
+      "of": "d8fb61e5",
+      "at": [
+        "charlotte-latin:carpool.cells[2].value"
+      ]
+    },
+    {
+      "t": "Klas 6–12.",
+      "of": "3c409c1f",
+      "at": [
+        "charlotte-latin:carpool.cells[2].text"
+      ]
+    },
+    {
+      "t": "TK ak Kindergarten fini",
+      "of": "b979f67a",
+      "at": [
+        "charlotte-latin:carpool.cells[3].title"
+      ]
+    },
+    {
+      "t": "Premye bis aprèmidi yo pati nan menm lè a.",
+      "of": "26af4186",
+      "at": [
+        "charlotte-latin:carpool.cells[3].text"
+      ]
+    },
+    {
+      "t": "2:55 p.m.",
+      "of": "e1f0b916",
+      "at": [
+        "charlotte-latin:carpool.cells[4].value"
+      ]
+    },
+    {
+      "t": "Bis yo pati a 3:05 p.m.",
+      "of": "94b5f03c",
+      "at": [
+        "charlotte-latin:carpool.cells[4].text"
+      ]
+    },
+    {
+      "t": "Middle ak Upper School fini",
+      "of": "dd836346",
+      "at": [
+        "charlotte-latin:carpool.cells[5].title"
+      ]
+    },
+    {
+      "t": "Bis yo pati a 3:20 p.m.",
+      "of": "1abeddbd",
+      "at": [
+        "charlotte-latin:carpool.cells[5].text"
+      ]
+    },
+    {
+      "t": "Tann yon gran frè oswa yon gran sè",
+      "of": "923350c5",
+      "at": [
+        "charlotte-latin:carpool.cells[6].title"
+      ]
+    },
+    {
+      "t": "Pasaje Lower School yo ka tann nan Fly Zone gratis, epi yo ka rantre lakay yo ansanm nan bis 3:20 p.m. lan.",
+      "of": "e6babd97",
+      "at": [
+        "charlotte-latin:carpool.cells[6].text"
+      ]
+    },
+    {
+      "t": "Jwenn yon carpool",
+      "of": "813f48e9",
+      "at": [
+        "charlotte-latin:carpool.cells[7].title"
+      ]
+    },
+    {
+      "t": "Family Directory a, nan Parent Portal la, montre ki fanmi ki rete toupre w.",
+      "of": "5daaaa01",
+      "at": [
+        "charlotte-latin:carpool.cells[7].text"
+      ]
+    },
+    {
+      "t": "Pakin pou elèv",
+      "of": "3b726470",
+      "at": [
+        "charlotte-latin:carpool.cells[8].title"
+      ]
+    },
+    {
+      "t": "Kat kanpis la make pakin P3–P4 pou elèv dènye ane, P5–P6 pou elèv twazyèm ane, ak P7 pou elèv dizyèm klas. Elèv dènye ane yo pataje pa yo ak anplwaye ak vizitè.",
+      "of": "bf81c765",
+      "at": [
+        "charlotte-latin:carpool.cells[8].text"
+      ]
+    },
+    {
+      "t": "Pakin pou vizitè",
+      "of": "683e15b9",
+      "at": [
+        "charlotte-latin:carpool.cells[9].title"
+      ]
+    },
+    {
+      "t": "Kat kanpis la make pakin P4 pou vizit admisyon ak lòt vizitè.",
+      "of": "ac2720cd",
+      "at": [
+        "charlotte-latin:carpool.cells[9].text"
+      ]
+    },
+    {
+      "t": "Paj piblik yo mansyone yon carpool devan, men yo pa di ki kote elèv chak divizyon monte machin ni ki jan liy lan mache.",
+      "of": "472d2f21",
+      "at": [
+        "charlotte-latin:carpool.cells[10].text"
+      ]
+    },
+    {
+      "t": "Ki kote elèv chak divizyon monte machin nan carpool la, ki jan liy lan mache, epi èske nou bezwen yon etikèt pou machin nan?",
+      "of": "6f90b625",
+      "at": [
+        "charlotte-latin:carpool.cells[10].question"
+      ]
+    },
+    {
+      "t": "Paj piblik yo pa di si elèv nevyèm ane gen dwa kondwi, ni si elèv yo bezwen yon pèmi.",
+      "of": "7af297d1",
+      "at": [
+        "charlotte-latin:carpool.cells[11].text"
+      ]
+    },
+    {
+      "t": "Èske elèv nevyèm ane gen dwa kondwi vin lekòl? Èske elèv ki kondui bezwen yon pèmi pakin, epi konbyen li koute?",
+      "of": "6e42313d",
+      "at": [
+        "charlotte-latin:carpool.cells[11].question"
+      ]
+    },
+    {
+      "t": "Lekòl la di lè lekòl kase ka chanje.",
+      "of": "17fcddeb",
+      "at": [
+        "charlotte-latin:carpool.note"
+      ]
+    },
+    {
+      "t": "Ki lè enskripsyon pou bis la louvri ak fèmen? FAQ bis la di 18 me rive 5 jen, men sit enskripsyon an di 28 me rive 20 jen.",
+      "of": "53f7de92",
+      "at": [
+        "charlotte-latin:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "Èske bis pou aktivite Lower School la pati a 4:30 p.m. oswa 4:45 p.m.? FAQ bis la di 4:30, epi paj Transportation la di 4:45.",
+      "of": "be3b7c51",
+      "at": [
+        "charlotte-latin:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "Èske toujou gen yon bis a 2:55 p.m.? Paj Hawks’ Club la mansyone youn, men FAQ bis la di 3:05.",
+      "of": "871ecb22",
+      "at": [
+        "charlotte-latin:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "Ki kote arè maten Freedom Park la ye? FAQ bis la di 1332 Maryland Ave, epi paj Transportation la di 1600 East Blvd.",
+      "of": "444343a9",
+      "at": [
+        "charlotte-latin:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "Èske pasaje ki pran bis aprèmidi sèlman peye pou bis aktivite a? FAQ bis la di non, men paj Transportation la bay yon pri pou nenpòt moun ki pa gen ale-retou.",
+      "of": "b1660e45",
+      "at": [
+        "charlotte-latin:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "Ki klas ki ka pran chak bis maten? Lekòl la limite kèk lè selon klas la.",
+      "of": "39e5c9ca",
+      "at": [
+        "charlotte-latin:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "Èske yon nouvo fanmi ka toujou enskri pou bis la apre enskripsyon fèmen?",
+      "of": "74df4263",
+      "at": [
+        "charlotte-latin:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "Ki lè enskripsyon pou bis la louvri pou 2027–28?",
+      "of": "7db19819",
+      "at": [
+        "charlotte-latin:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "Si wout nou an pa rive gen 14 pasaje, ki chwa nou genyen, epi èske yo remèt nou lajan nou?",
+      "of": "abdaaeac",
+      "at": [
+        "charlotte-latin:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "Ki kote pasaje Middle School yo tann si yo rive anvan batiman yo louvri?",
+      "of": "a586aec9",
+      "at": [
+        "charlotte-latin:ask.questions[9]"
       ]
     },
     {
@@ -923,14 +1801,6 @@
       ]
     },
     {
-      "t": "5 jen",
-      "of": "8cd3e13e",
-      "at": [
-        "charlotte-country-day:stats[3].value",
-        "charlotte-country-day:signup.entries[1].chip.when"
-      ]
-    },
-    {
       "t": "dat limit enskripsyon",
       "of": "d7c325fc",
       "at": [
@@ -973,13 +1843,6 @@
       ]
     },
     {
-      "t": "7:05 a.m.",
-      "of": "dae0fe87",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[1].stops[0].time"
-      ]
-    },
-    {
       "t": "7:35 a.m.",
       "of": "105516da",
       "at": [
@@ -1015,13 +1878,6 @@
       "of": "1e610eaa",
       "at": [
         "charlotte-country-day:routes.groups[0].rows[4].name"
-      ]
-    },
-    {
-      "t": "6:45 a.m.",
-      "of": "08435fbc",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[4].stops[0].time"
       ]
     },
     {
@@ -1073,17 +1929,6 @@
       "of": "1360fd59",
       "at": [
         "charlotte-country-day:routes.groups[1].rows[1].name"
-      ]
-    },
-    {
-      "t": "3:20 p.m.",
-      "of": "041d3c75",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[1].stops[0].time",
-        "charlotte-country-day:routes.groups[1].rows[2].stops[0].time",
-        "charlotte-country-day:routes.groups[1].rows[3].stops[0].time",
-        "charlotte-country-day:routes.groups[1].rows[4].stops[0].time",
-        "charlotte-country-day:routes.groups[1].rows[5].stops[0].time"
       ]
     },
     {
@@ -1247,13 +2092,6 @@
       "of": "87371ca1",
       "at": [
         "charlotte-country-day:late.entries[0].text"
-      ]
-    },
-    {
-      "t": "3:05 p.m.",
-      "of": "0268d446",
-      "at": [
-        "charlotte-country-day:late.entries[1].chip.when"
       ]
     },
     {

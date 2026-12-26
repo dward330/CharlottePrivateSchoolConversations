@@ -1169,6 +1169,7 @@
       "pm": "PM",
       "notStated": "NON PRÉCISÉ",
       "morningOnly": "LE MATIN SEULEMENT",
+      "afternoonOnly": "L’APRÈS-MIDI SEULEMENT",
       "askSchool": "DEMANDER À L’ÉCOLE"
     },
     "legend": {
@@ -1181,7 +1182,11 @@
       "onRoutes": "sur les lignes de bus",
       "withStop": "quartier avec un arrêt",
       "both": "les deux",
-      "atSchool": "à l’école : heures d’arrivée et de départ"
+      "atSchool": "à l’école : heures d’arrivée et de départ",
+      "leavesStop": "le bus part de votre arrêt",
+      "leavesSchool": "le bus part de l’école",
+      "reachesSchool": "heure d’arrivée du bus du matin à l’école",
+      "reachesStop": "heure d’arrivée du bus à votre arrêt"
     },
     "yourStop": "Votre arrêt",
     "routes_one": "{{count}} ligne",
@@ -1213,6 +1218,35 @@
         "askSchool": "Départ à {{pickup}}. Le retour de l’après-midi n’est pas clair, demandez à l’école.",
         "pickup": "Départ à {{pickup}}.",
         "dropoff": "Retour à {{dropoff}}."
+      }
+    },
+    "departures": {
+      "yourRider": "Votre passager",
+      "allGrades": "Tous les niveaux",
+      "routeAndStop": "Ligne et arrêt",
+      "atSchool": "À l’école",
+      "morning": "Matin",
+      "morningSub": "part de votre arrêt, a.m.",
+      "dismissal": "Fin des cours",
+      "dismissalSub": "part de l’école, p.m.",
+      "activity": "Activités",
+      "activitySub": "part de l’école, p.m.",
+      "tally_one": "{{count}} arrêt",
+      "tally_many": "{{count}} d’arrêts",
+      "tally_other": "{{count}} arrêts",
+      "tallyMorning_one": "{{count}} arrêt",
+      "tallyMorning_many": "{{count}} d’arrêts, du premier bus au dernier",
+      "tallyMorning_other": "{{count}} arrêts, du premier bus au dernier",
+      "shared_one": "{{count}} arrêt",
+      "shared_many": "Les {{count}} d’arrêts",
+      "shared_other": "Les {{count}} arrêts",
+      "sharedSub": "Les mêmes bus chaque jour",
+      "hint": "Un trait qui traverse une colonne vide indique qu’il n’y a pas de bus à cette heure-là.",
+      "sr": {
+        "stop": "Ligne {{route}}, {{stop}}.",
+        "leavesStop": "Départ de cet arrêt : {{times}}.",
+        "leavesSchool": "Départ de l’école : {{times}}.",
+        "timeFor": "{{time}} pour {{grades}}"
       }
     },
     "places": {

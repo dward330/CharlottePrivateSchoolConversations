@@ -59,6 +59,8 @@
       "at": [
         "providence-day:coverage.rows[3].dismissal",
         "providence-day:coverage.rows[4].dismissal",
+        "charlotte-latin:coverage.rows[2].dismissal",
+        "charlotte-latin:coverage.rows[3].dismissal",
         "charlotte-country-day:coverage.rows[3].dismissal",
         "covenant-day:coverage.rows[2].dismissal"
       ],
@@ -1160,21 +1162,12 @@
       "t": "lekòl kase 1:30"
     },
     {
-      "text": "dismissal 2:55 or 3:05",
-      "of": "2b4e5d6d",
+      "text": "dismissal 2:55",
+      "of": "32ef5284",
       "at": [
         "charlotte-latin:coverage.rows[1].dismissal"
       ],
-      "t": "lekòl kase 2:55 oswa 3:05"
-    },
-    {
-      "text": "dismissal 3:20 or 3:30",
-      "of": "14f6a2b4",
-      "at": [
-        "charlotte-latin:coverage.rows[2].dismissal",
-        "charlotte-latin:coverage.rows[3].dismissal"
-      ],
-      "t": "lekòl kase 3:20 oswa 3:30"
+      "t": "lekòl kase 2:55"
     },
     {
       "text": "No care program — LS/MS library closes at dismissal",
@@ -1241,12 +1234,12 @@
       "t": "Bis aktivite"
     },
     {
-      "text": "4:30 p.m. for Lower School on the Hawks’ Club and Admissions pages, and 4:45 p.m. on the Student Life page. The 5:30 and 6:00 p.m. buses are for Middle and Upper School",
-      "of": "65187986",
+      "text": "4:30 p.m. for Lower School. The 5:30 and 6:00 p.m. buses are for Middle and Upper School",
+      "of": "e6875275",
       "at": [
         "charlotte-latin:coverage.facts[2].text"
       ],
-      "t": "4:30 p.m. pou Lower School sou paj Hawks’ Club ak paj Admissions, epi 4:45 p.m. sou paj Student Life la. Bis 5:30 ak 6:00 p.m. yo se pou Middle ak Upper School"
+      "t": "4:30 p.m. pou Lower School. Bis 5:30 ak 6:00 p.m. yo se pou Middle ak Upper School"
     },
     {
       "text": "Fly Zone",
@@ -1265,28 +1258,28 @@
       "t": "se pa yon pwogram ki peye — sal datant pou frè ak sè pi jèn ki gen gran frè ak sè ki kase pi ta"
     },
     {
-      "text": "Two Transportation pages",
-      "of": "025194ad",
+      "text": "Afternoon buses",
+      "of": "f0963455",
       "at": [
         "charlotte-latin:coverage.facts[4].label"
       ],
-      "t": "De paj Transportation"
+      "t": "Bis aprèmidi yo"
     },
     {
-      "text": "The Student Life page gives morning buses 7:00–7:25 a.m. Its afternoon times are 3:05 p.m. for grades 1–5 and 3:20 p.m. for Middle and Upper School. The Admissions page gives 7:00–7:20 a.m., 2:55 p.m. and 3:30 p.m.",
-      "of": "6989102f",
+      "text": "The TK and Kindergarten bus leaves at 1:30 p.m., when their day ends. Buses leave at 3:05 p.m. for grades 1–5 and 3:20 p.m. for Middle and Upper School, ten minutes after their classes end. TK and Kindergarten students in Hawks’ Club can take the 3:05 bus",
+      "of": "1c570600",
       "at": [
         "charlotte-latin:coverage.facts[4].text"
       ],
-      "t": "Paj Student Life la bay bis maten 7:00–7:25 a.m. Lè aprèmidi li yo se 3:05 p.m. pou grad 1–5 ak 3:20 p.m. pou Middle ak Upper School. Paj Admissions lan bay 7:00–7:20 a.m., 2:55 p.m. ak 3:30 p.m."
+      "t": "Bis TK ak Kindergarten la pati a 1:30 p.m., lè jounen yo fini. Bis yo pati a 3:05 p.m. pou grad 1–5 epi a 3:20 p.m. pou Middle ak Upper School, dis minit apre klas yo fini. Elèv TK ak Kindergarten ki nan Hawks’ Club ka pran bis 3:05 la"
     },
     {
-      "text": "The school’s two Transportation pages disagree, read 2026-11-22 (plan consistency4 LAT-T2). /student-life/transportation: morning 7:00–7:25; **3:05** for \"TK-K Hawks Club students and Grades 1-5\"; 3:20 for Flyzone, Middle and Upper School; Lower School activity bus 4:45. /admissions/transportation: 7:00–7:20; **2:55**; 3:30; 4:30. Both print bus departure times. Hawks’ Club uses 2:55 (the number the pricing table is built on) and a 4:30 bus. The bars are drawn from 2:55 and 3:20; no winner is picked. The 3:10 (a search snippet) and 3:25 in the July record are on neither page.",
-      "of": "7e6ff722",
+      "text": "Dismissal times come from the 2026–27 Bus Transportation FAQ (read 2026-12-25, plan transportlatin): Grades 1–5 at **2:55**, Middle and Upper School at **3:10**. Its bus times are 3:05 and 3:20, so the old \"2:55 or 3:05\" mixed the two. The Hawks’ Club page also says 2:55. The Student Life Transportation page still gives 4:45 for the Lower School activity bus, against 4:30 on the FAQ and Hawks’ Club; the user chose 4:30. The Admissions Transportation page is last year’s (2025-26 fees, 2:55 and 3:30), so it is no longer cited.",
+      "of": "ebe589fe",
       "at": [
         "charlotte-latin:coverage.flags[0].text"
       ],
-      "t": "De paj Transportation lekòl la pa dakò, nou li yo 2026-11-22 (plan consistency4 LAT-T2). /student-life/transportation: maten 7:00–7:25; **3:05** pou \"TK-K Hawks Club students and Grades 1-5\"; 3:20 pou Flyzone, Middle ak Upper School; bis aktivite Lower School 4:45. /admissions/transportation: 7:00–7:20; **2:55**; 3:30; 4:30. Tou de bay lè bis yo pati. Hawks’ Club sèvi ak 2:55 (chif tab pri a bati sou li a) ak yon bis 4:30. Ba yo trase apati 2:55 ak 3:20; nou pa chwazi okenn ganyan. 3:10 la (yon moso rezilta rechèch) ak 3:25 ki nan dosye jiyè a pa sou ni youn ni lòt paj."
+      "t": "Lè lekòl kase yo soti nan FAQ Bus Transportation 2026–27 la (nou li l 2026-12-25, plan transportlatin): Grad 1–5 a **2:55**, Middle ak Upper School a **3:10**. Lè bis li yo se 3:05 ak 3:20, kidonk ansyen \"2:55 or 3:05\" la te melanje de bagay. Paj Hawks’ Club la di 2:55 tou. Paj Transportation Student Life la toujou bay 4:45 pou bis aktivite Lower School la, kont 4:30 nan FAQ a ak Hawks’ Club; itilizatè a chwazi 4:30. Paj Transportation Admissions lan se pa ane pase (pri 2025-26, 2:55 ak 3:30), kidonk nou pa site l ankò."
     },
     {
       "text": "The school does not publish the cost of the full-day non-school-day program. Ask whether those days are included in the semester rate or billed on top.",
@@ -1297,12 +1290,12 @@
       "t": "Lekòl la pa pibliye konbyen pwogram tout jounen an pou jou ki pa jou lekòl la koute. Mande si jou sa yo enkli nan to semès la oswa si yo faktire yo anplis."
     },
     {
-      "text": "The school does not list any before-school care. In the morning, the library opens at 7:30 a.m. The morning bus window ends at 7:25 on the Student Life Transportation page and 7:20 on the Admissions one.",
-      "of": "af79ce8d",
+      "text": "The school does not list any before-school care. In the morning, the library opens at 7:30 a.m. The last morning buses leave their stops at 7:25.",
+      "of": "bc8fab3f",
       "at": [
         "charlotte-latin:coverage.flags[2].text"
       ],
-      "t": "Lekòl la pa mansyone okenn gadri anvan lekòl. Nan maten, bibliyotèk la louvri a 7:30 a.m. Fenèt bis maten an fini a 7:25 sou paj Student Life Transportation la epi a 7:20 sou paj Admissions lan."
+      "t": "Lekòl la pa mansyone okenn gadri anvan lekòl. Nan maten, bibliyotèk la louvri a 7:30 a.m. Dènye bis maten yo kite arè yo a 7:25."
     },
     {
       "text": "Hawks’ Club bills PER SEMESTER, not per month — two charges a year, on 23 September and 20 January.",
@@ -1638,12 +1631,12 @@
       "t": "Twa fason pou sòti"
     },
     {
-      "text": "Front carpool, back to Hawks’ Club, or the Lower School bus. The Hawks’ Club and Admissions pages put that bus at 4:30; the Student Life page says 4:45",
-      "of": "ae4a264e",
+      "text": "Front carpool, back to Hawks’ Club, or the Lower School activity bus at 4:30",
+      "of": "49dd1e05",
       "at": [
         "charlotte-latin:dayInside.rhythm[3].detail"
       ],
-      "t": "Kovwatiraj devan, retounen nan Hawks’ Club, oswa bis Lower School la. Paj Hawks’ Club ak paj Admissions mete bis sa a a 4:30; paj Student Life la di 4:45"
+      "t": "Kovwatiraj devan, retounen nan Hawks’ Club, oswa bis aktivite Lower School la a 4:30"
     },
     {
       "text": "The program, in the school’s words",
@@ -2074,12 +2067,12 @@
       "t": "**Talons se yon vrè ranp antre atletik**, eksplisitman konsevwa kòm sa k ap alimante ekip varsity Hawks yo."
     },
     {
-      "text": "**Activity-bus integration**, so after-school participation doesn’t strictly require a car at pickup. The later buses are at 5:30 and 6:00. The Lower School bus is at 4:30 on the Hawks’ Club and Admissions pages, and 4:45 on the Student Life page.",
-      "of": "2df8234b",
+      "text": "**Activity-bus integration**, so after-school participation doesn’t strictly require a car at pickup. The Lower School bus leaves at 4:30, and the later buses at 5:30 and 6:00.",
+      "of": "7069f0d2",
       "at": [
         "charlotte-latin:verdict.strengths[7]"
       ],
-      "t": "**Entegrasyon bis aktivite**, kidonk patisipasyon aprè-lekòl pa egzije yon machin estrikteman lè yo vin chèche timoun nan. Bis ki pita yo se a 5:30 ak 6:00. Bis Lower School la se a 4:30 sou paj Hawks’ Club ak paj Admissions, epi a 4:45 sou paj Student Life la."
+      "t": "**Entegrasyon bis aktivite**, kidonk patisipasyon aprè-lekòl pa egzije yon machin estrikteman lè yo vin chèche timoun nan. Bis Lower School la pati a 4:30, epi bis ki pita yo pati a 5:30 ak 6:00."
     },
     {
       "text": "**After-school care ends at grade 5.** There is no Middle or Upper School after-school care. The Middle School library closes at dismissal, which leaves athletics as the option after school.",
@@ -2138,28 +2131,28 @@
       "t": "**Lekòl la pa di si èd finansye aplike.** Li mete aprè-lekòl ansanm ak lòt depans opsyonèl li yo, bò kote transpò."
     },
     {
-      "text": "**The school’s pages give different dismissal times**, so confirm yours. Two pricing rows also break the pattern every other row follows.",
-      "of": "32a454de",
+      "text": "**Two pricing rows break the pattern** every other row follows, so confirm those prices.",
+      "of": "2980b14e",
       "at": [
         "charlotte-latin:verdict.watchouts[7]"
       ],
-      "t": "**Paj lekòl la bay lè diferan pou lè lekòl kase**, kidonk konfime pa w la. De liy pri tou pa swiv modèl tout lòt liy yo swiv la."
+      "t": "**De liy pri pa swiv modèl** tout lòt liy yo swiv la, kidonk konfime pri sa yo."
     },
     {
-      "text": "What are our options for after-school supervision once our child reaches Middle School? Is there anything between dismissal (3:20 or 3:30) and the 5:30 activity bus?",
-      "of": "fc2df58e",
+      "text": "What are our options for after-school supervision once our child reaches Middle School? Is there anything between dismissal at 3:10 and the 5:30 activity bus?",
+      "of": "1c378bb6",
       "at": [
         "charlotte-latin:verdict.checklist[0]"
       ],
-      "t": "Ki opsyon nou genyen pou sipèvizyon aprè-lekòl lè pitit nou rive nan Middle School? Èske gen anyen ant lè lekòl kase (3:20 oswa 3:30) ak bis aktivite 5:30 la?"
+      "t": "Ki opsyon nou genyen pou sipèvizyon aprè-lekòl lè pitit nou rive nan Middle School? Èske gen anyen ant lè lekòl kase a 3:10 ak bis aktivite 5:30 la?"
     },
     {
-      "text": "Please confirm the actual Grades 1–5 dismissal time — 2:55 or 3:05? Is the Lower School activity bus at 4:30 or 4:45? Your two Transportation pages disagree.",
-      "of": "710281ac",
+      "text": "Does the Lower School activity bus leave at 4:30 or 4:45? The bus FAQ says 4:30, and the Transportation page says 4:45.",
+      "of": "f464885b",
       "at": [
         "charlotte-latin:verdict.checklist[1]"
       ],
-      "t": "Tanpri konfime vrè lè Grad 1–5 kase a — 2:55 oswa 3:05? Èske bis aktivite Lower School la se a 4:30 oswa 4:45? De paj Transportation nou yo pa dakò."
+      "t": "Èske bis aktivite Lower School la pati a 4:30 oswa 4:45? FAQ bis la di 4:30, epi paj Transportation la di 4:45."
     },
     {
       "text": "Please confirm two pricing rows. For TK/K 1:30–4:30, is five days really $2,540 and four days $2,300? For Grades 1–5 2:55–4:30, is four days really $1,880, more than the $1,475 for five?",

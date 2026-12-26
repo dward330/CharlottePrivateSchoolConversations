@@ -4466,6 +4466,38 @@ comparison by English text found nothing changed.
 **Soft spots for a native reviewer:** "tryouts" (es *pruebas*, ht *esè ekip*, te *జట్టు ఎంపిక*); "central for
 … families" about a stop; "Dining Hall exit drive".
 
+## Transportation & Carpool, Charlotte Latin (`transportlatin`) — Phase 2, 2026-12-26
+
+125 new strings per locale (114 here, 11 in After School, which are revisions of their approved predecessors) and
+27 chrome keys for the departure board. No existing translation changed.
+
+**Kept as published in every locale:** every stop, street, lot and building, Fly Zone, Hawks’ Club, Talons, Remind,
+Parent Portal, Family Directory, the division names, and Transportation as the page name. "Walk-Up Only" is the
+school's own term, so it stays in English with "on foot only" in brackets. "CLS Transportation, <email>" is the same
+in the Latin-script and Indic locales and takes `،` in fa and ar.
+
+**Seniors and juniors are named by year, never by a grade number the English does not have:** es *último / penúltimo
+curso*, fr *dernière / avant-dernière année*, te చివరి / మూడో సంవత్సరం, hi `seniors` / `juniors`. "Sophomores" is
+"tenth grade" in words, for the same reason.
+
+**The drawn line on the board is never called by the word for a bus route:** fr *trait* (not *ligne*), it *tratto*
+(not *linea*), ar `الوصلة` (not `خط`), te `గీత`.
+
+**The AM and PM codes are whole words in bn, te, hi, fa and ar** (te `మధ్యాహ్నం`, "afternoon", is wider than a 36px column), so the
+phone layout ran them over the band. No check saw it: nothing was clipped and the page did not overflow. The five
+languages now put the code on its own line above the band (`src/index.css`, after the `dp-*` rules). Look at the
+phone layout by eye when a locale is added.
+
+**In fa and ar the two morning addresses for Freedom Park say the street first**, then "number 1332" in words, as for
+Providence Day.
+
+**Checks:** `check:digits` 0 to review; `check:sepdrift` 0; `check:live` passes again (Phase 1 left it waiting on the
+11 reworded After School strings). The leaks report lists only the rider chip `Lower School, TK–5` and the contact
+line, both KEEP.
+
+**Soft spots for a native reviewer:** "enrichment" (es *enriquecimiento*, hi *एनरिचमेंट*, ar *الأنشطة الإثرائية*);
+"your rider" as the picker's label; "riders can walk up only".
+
 ## Speak with the school, batch 1 (`voicepass`) — Phase 2, 2026-12-24
 
 383 English strings reworded in Faith & Spiritual Life, Learning Support and the Compare cells that

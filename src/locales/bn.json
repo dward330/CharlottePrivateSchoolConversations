@@ -1170,6 +1170,7 @@
       "pm": "বিকেল",
       "notStated": "উল্লেখ নেই",
       "morningOnly": "শুধু সকালে",
+      "afternoonOnly": "শুধু বিকেলে",
       "askSchool": "স্কুলকে জিজ্ঞাসা করুন"
     },
     "legend": {
@@ -1182,7 +1183,11 @@
       "onRoutes": "বাসের রুটে আছে",
       "withStop": "যে পাড়ায় স্টপ আছে",
       "both": "দুটোই",
-      "atSchool": "স্কুলে: পৌঁছানো ও ছাড়ার সময়"
+      "atSchool": "স্কুলে: পৌঁছানো ও ছাড়ার সময়",
+      "leavesStop": "বাস আপনার স্টপ ছাড়ে",
+      "leavesSchool": "বাস স্কুল ছাড়ে",
+      "reachesSchool": "সকালের বাস স্কুলে পৌঁছানোর সময়",
+      "reachesStop": "আপনার স্টপে বাস পৌঁছানোর সময়"
     },
     "yourStop": "আপনার স্টপ",
     "routes_one": "{{count}}টি রুট",
@@ -1210,6 +1215,32 @@
         "askSchool": "ওঠা {{pickup}}-এ। বিকেলে নামার সময় স্পষ্ট নয়, স্কুলকে জিজ্ঞাসা করুন।",
         "pickup": "ওঠা {{pickup}}-এ।",
         "dropoff": "নামা {{dropoff}}-এ।"
+      }
+    },
+    "departures": {
+      "yourRider": "আপনার যাত্রী",
+      "allGrades": "সব শ্রেণি",
+      "routeAndStop": "রুট ও স্টপ",
+      "atSchool": "স্কুলে",
+      "morning": "সকাল",
+      "morningSub": "স্টপ ছাড়ে, a.m.",
+      "dismissal": "ছুটির সময়",
+      "dismissalSub": "স্কুল ছাড়ে, p.m.",
+      "activity": "কার্যক্রমের বাস",
+      "activitySub": "স্কুল ছাড়ে, p.m.",
+      "tally_one": "{{count}}টি স্টপ",
+      "tally_other": "{{count}}টি স্টপ",
+      "tallyMorning_one": "{{count}}টি স্টপ",
+      "tallyMorning_other": "{{count}}টি স্টপ, যেখানে আগে বাস সেটি প্রথমে",
+      "shared_one": "{{count}}টি স্টপ",
+      "shared_other": "{{count}}টি স্টপের সব কটি",
+      "sharedSub": "প্রতিদিন একই বাস",
+      "hint": "কোনো রেখা খালি কলাম পেরিয়ে গেলে বুঝতে হবে, ওই সময়ে বাস নেই।",
+      "sr": {
+        "stop": "রুট {{route}}, {{stop}}।",
+        "leavesStop": "এই স্টপ ছাড়ে {{times}}-এ।",
+        "leavesSchool": "স্কুল ছাড়ে {{times}}-এ।",
+        "timeFor": "{{grades}}-এর জন্য {{time}}"
       }
     },
     "places": {

@@ -21,6 +21,7 @@
       "of": "863cd7a1",
       "at": [
         "providence-day:stats[0].label",
+        "charlotte-latin:stats[0].label",
         "cannon:stats[0].label"
       ]
     },
@@ -51,7 +52,10 @@
       "of": "eebd6470",
       "at": [
         "providence-day:stats[2].value",
-        "providence-day:late.entries[0].chip.when"
+        "providence-day:late.entries[0].chip.when",
+        "charlotte-latin:stats[2].value",
+        "charlotte-latin:routes.departures.leavesSchool[4].time",
+        "charlotte-latin:late.entries[1].chip.when"
       ]
     },
     {
@@ -76,6 +80,7 @@
         "providence-day:stats[3].value",
         "providence-day:routes.pickups.rows[8].pickup",
         "providence-day:carpool.cells[0].value",
+        "charlotte-latin:carpool.cells[0].value",
         "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
         "cannon:carpool.cells[0].value"
       ]
@@ -139,6 +144,8 @@
       "of": "e0c93fdd",
       "at": [
         "providence-day:routes.pickups.rows[2].pickup",
+        "charlotte-latin:routes.departures.groups[0].rows[4].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[5].mornings[0].time",
         "charlotte-country-day:routes.groups[0].rows[2].stops[0].time"
       ]
     },
@@ -164,6 +171,8 @@
       "at": [
         "providence-day:routes.pickups.rows[3].pickup",
         "providence-day:routes.pickups.rows[4].pickup",
+        "charlotte-latin:routes.departures.groups[0].rows[6].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[7].mornings[0].time",
         "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
       ]
     },
@@ -195,6 +204,8 @@
       "at": [
         "providence-day:routes.pickups.rows[5].pickup",
         "providence-day:routes.pickups.rows[6].pickup",
+        "charlotte-latin:routes.departures.groups[0].rows[8].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[9].mornings[0].time",
         "charlotte-country-day:routes.groups[0].rows[0].stops[0].time",
         "charlotte-country-day:routes.groups[0].rows[1].stops[1].time",
         "charlotte-country-day:routes.groups[0].rows[4].stops[2].time",
@@ -248,6 +259,13 @@
       "of": "1f19b445",
       "at": [
         "providence-day:routes.pickups.rows[7].pickup",
+        "charlotte-latin:routes.departures.groups[0].rows[3].mornings[1].time",
+        "charlotte-latin:routes.departures.groups[0].rows[5].mornings[1].time",
+        "charlotte-latin:routes.departures.groups[0].rows[8].mornings[1].time",
+        "charlotte-latin:routes.departures.groups[0].rows[9].mornings[1].time",
+        "charlotte-latin:routes.departures.groups[0].rows[10].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[11].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[12].mornings[0].time",
         "charlotte-country-day:routes.groups[0].rows[2].stops[1].time",
         "charlotte-country-day:routes.groups[0].rows[3].stops[0].time"
       ]
@@ -349,6 +367,7 @@
       "of": "d9077902",
       "at": [
         "providence-day:cost.cells[4].title",
+        "charlotte-latin:cost.cells[6].title",
         "cannon:cost.cells[7].title"
       ]
     },
@@ -405,7 +424,9 @@
       "t": "6:00 p.m.",
       "of": "62fb090c",
       "at": [
-        "providence-day:late.entries[2].chip.when"
+        "providence-day:late.entries[2].chip.when",
+        "charlotte-latin:routes.departures.leavesSchool[5].time",
+        "charlotte-latin:late.entries[2].chip.when"
       ]
     },
     {
@@ -497,7 +518,8 @@
       "t": "অপেক্ষমাণ তালিকা",
       "of": "786cc3a8",
       "at": [
-        "providence-day:signup.entries[1].chip.word"
+        "providence-day:signup.entries[1].chip.word",
+        "charlotte-latin:signup.entries[3].chip.word"
       ]
     },
     {
@@ -582,6 +604,7 @@
       "of": "d04dc443",
       "at": [
         "providence-day:signup.entries[5].chip.word",
+        "charlotte-latin:signup.entries[6].chip.word",
         "charlotte-country-day:signup.entries[5].chip.word",
         "cannon:signup.entries[5].chip.word"
       ]
@@ -591,6 +614,7 @@
       "of": "89a0df01",
       "at": [
         "providence-day:signup.entries[5].title",
+        "charlotte-latin:signup.entries[6].title",
         "charlotte-country-day:signup.entries[5].title",
         "cannon:signup.entries[5].title"
       ]
@@ -687,7 +711,8 @@
       "t": "1–5 শ্রেণির ছুটি",
       "of": "fa24de7b",
       "at": [
-        "providence-day:carpool.cells[4].title"
+        "providence-day:carpool.cells[4].title",
+        "charlotte-latin:carpool.cells[4].title"
       ]
     },
     {
@@ -715,7 +740,8 @@
       "t": "3:10 p.m.",
       "of": "019c092c",
       "at": [
-        "providence-day:carpool.cells[5].value"
+        "providence-day:carpool.cells[5].value",
+        "charlotte-latin:carpool.cells[5].value"
       ]
     },
     {
@@ -729,7 +755,8 @@
       "t": "কারপুলের লাইন",
       "of": "44d38447",
       "at": [
-        "providence-day:carpool.cells[6].title"
+        "providence-day:carpool.cells[6].title",
+        "charlotte-latin:carpool.cells[10].title"
       ]
     },
     {
@@ -751,6 +778,7 @@
       "of": "a2697e17",
       "at": [
         "providence-day:carpool.cells[7].title",
+        "charlotte-latin:carpool.cells[11].title",
         "charlotte-country-day:carpool.cells[9].title",
         "cannon:carpool.cells[9].title"
       ]
@@ -783,6 +811,7 @@
       "of": "12e85596",
       "at": [
         "providence-day:ask.headline",
+        "charlotte-latin:ask.headline",
         "charlotte-country-day:ask.headline",
         "cannon:ask.headline"
       ]
@@ -862,7 +891,856 @@
       "t": "25 ডিসেম্বর 2026",
       "of": "bee983c5",
       "at": [
-        "providence-day:ask.asOf"
+        "providence-day:ask.asOf",
+        "charlotte-latin:ask.asOf"
+      ]
+    },
+    {
+      "t": "Charlotte Latin-এ যাতায়াত: Charlotte Country Club থেকে Ballantyne ও Waxhaw পর্যন্ত নানা স্টপে 21টি বাস রুট চলে। কার্যক্রমের বাস স্কুল ছাড়ে 4:30 p.m., 5:30 p.m. ও 6:00 p.m.-এ।",
+      "of": "bd60a340",
+      "at": [
+        "charlotte-latin:lead.strong"
+      ]
+    },
+    {
+      "t": "পরিবারগুলো প্রতি বছর অনলাইনে নিবন্ধন করে, আগে এলে আগে পাবেন ভিত্তিতে। 2026–27-এর নিবন্ধন 5 জুন বন্ধ হয়েছে।",
+      "of": "abe50609",
+      "at": [
+        "charlotte-latin:lead.muted"
+      ]
+    },
+    {
+      "t": "20টি স্কুলের দিনের শুরুতে বা শেষে চলে; একটি শুধু কার্যক্রমের বাসের জন্য",
+      "of": "6e57acaf",
+      "at": [
+        "charlotte-latin:stats[0].note"
+      ]
+    },
+    {
+      "t": "যাওয়া-আসা, প্রতি যাত্রী",
+      "of": "a2f3862f",
+      "at": [
+        "charlotte-latin:stats[1].label"
+      ]
+    },
+    {
+      "t": "2026–27, সব স্টপে একই; একমুখী $950",
+      "of": "c9da6cd6",
+      "at": [
+        "charlotte-latin:stats[1].note"
+      ]
+    },
+    {
+      "t": "কার্যক্রমের বাস, 6–12 শ্রেণি",
+      "of": "bb31a732",
+      "at": [
+        "charlotte-latin:stats[2].label"
+      ]
+    },
+    {
+      "t": "আরেকটি ছাড়ে 6:00 p.m.-এ; Lower School-এরটি ছাড়ে 4:30 p.m.-এ",
+      "of": "8175f30e",
+      "at": [
+        "charlotte-latin:stats[2].note"
+      ]
+    },
+    {
+      "t": "5 জুন",
+      "of": "8cd3e13e",
+      "at": [
+        "charlotte-latin:stats[3].value",
+        "charlotte-latin:signup.entries[1].chip.when",
+        "charlotte-country-day:stats[3].value",
+        "charlotte-country-day:signup.entries[1].chip.when"
+      ]
+    },
+    {
+      "t": "2026–27-এর নিবন্ধনের শেষ তারিখ",
+      "of": "0b09085c",
+      "at": [
+        "charlotte-latin:stats[3].label"
+      ]
+    },
+    {
+      "t": "নিবন্ধন শুরু হয়েছিল 18 মে",
+      "of": "f55bc4b9",
+      "at": [
+        "charlotte-latin:stats[3].note"
+      ]
+    },
+    {
+      "t": "Charlotte Latin 21টি বাস রুট চালায়। আপনার স্টপ খুঁজে দেখুন সকালে বাস সেখান থেকে কখন ছাড়ে, আর বিকেলে সেই স্টপের বাসগুলো স্কুল থেকে কখন ছাড়ে।",
+      "of": "a9e61e00",
+      "at": [
+        "charlotte-latin:routes.headline"
+      ]
+    },
+    {
+      "t": "Lower School, TK–5",
+      "of": "8efaf99b",
+      "at": [
+        "charlotte-latin:routes.departures.riders[0].name"
+      ]
+    },
+    {
+      "t": "Middle ও Upper School, 6–12",
+      "of": "b916373b",
+      "at": [
+        "charlotte-latin:routes.departures.riders[1].name"
+      ]
+    },
+    {
+      "t": "1:30 p.m.",
+      "of": "066685d4",
+      "at": [
+        "charlotte-latin:routes.departures.leavesSchool[0].time",
+        "charlotte-latin:carpool.cells[3].value"
+      ]
+    },
+    {
+      "t": "3:05 p.m.",
+      "of": "0268d446",
+      "at": [
+        "charlotte-latin:routes.departures.leavesSchool[1].time",
+        "charlotte-country-day:late.entries[1].chip.when"
+      ]
+    },
+    {
+      "t": "3:20 p.m.",
+      "of": "041d3c75",
+      "at": [
+        "charlotte-latin:routes.departures.leavesSchool[2].time",
+        "charlotte-country-day:routes.groups[1].rows[1].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[2].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[3].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[4].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[5].stops[0].time"
+      ]
+    },
+    {
+      "t": "4:30 p.m.",
+      "of": "d0bd8abf",
+      "at": [
+        "charlotte-latin:routes.departures.leavesSchool[3].time",
+        "charlotte-latin:late.entries[0].chip.when"
+      ]
+    },
+    {
+      "t": "যেসব স্টপে সকালের বাস আছে",
+      "of": "caec231b",
+      "at": [
+        "charlotte-latin:routes.departures.groups[0].name"
+      ]
+    },
+    {
+      "t": "6:45 a.m.",
+      "of": "08435fbc",
+      "at": [
+        "charlotte-latin:routes.departures.groups[0].rows[0].mornings[0].time",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[0].time"
+      ]
+    },
+    {
+      "t": "7:05 a.m.",
+      "of": "dae0fe87",
+      "at": [
+        "charlotte-latin:routes.departures.groups[0].rows[1].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[2].mornings[0].time",
+        "charlotte-latin:routes.departures.groups[0].rows[3].mornings[0].time",
+        "charlotte-country-day:routes.groups[0].rows[1].stops[0].time"
+      ]
+    },
+    {
+      "t": "সকালের স্টপ। ঠিকানা কোনটি, স্কুলকে জিজ্ঞাসা করুন।",
+      "of": "de4e71d6",
+      "at": [
+        "charlotte-latin:routes.departures.groups[0].rows[2].detail"
+      ]
+    },
+    {
+      "t": "শুধু বিকেলের স্টপ",
+      "of": "3c4b8859",
+      "at": [
+        "charlotte-latin:routes.departures.groups[1].name"
+      ]
+    },
+    {
+      "t": "বিকেলের স্টপ",
+      "of": "00767eb5",
+      "at": [
+        "charlotte-latin:routes.departures.groups[1].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Mint Museum-এর পাশে, Hempstead Pl.-এর কাছে।",
+      "of": "157054f6",
+      "at": [
+        "charlotte-latin:routes.departures.groups[1].rows[2].detail"
+      ]
+    },
+    {
+      "t": "Walk-Up Only স্টপ (শুধু হেঁটে)",
+      "of": "f06dc351",
+      "at": [
+        "charlotte-latin:routes.departures.groups[2].name"
+      ]
+    },
+    {
+      "t": "যাত্রীকে নিতে এসব স্টপে গাড়ি চালিয়ে আসা যায় না, আর Lower School-এর যাত্রীদের একজন প্রাপ্তবয়স্ককে হেঁটে বাড়ি নিয়ে যেতে হবে।",
+      "of": "297a4020",
+      "at": [
+        "charlotte-latin:routes.departures.groups[2].note"
+      ]
+    },
+    {
+      "t": "Arbor Way-তে, Silver Bell Dr.-এর মোড়ে।",
+      "of": "a552aef0",
+      "at": [
+        "charlotte-latin:routes.departures.groups[2].rows[4].detail"
+      ]
+    },
+    {
+      "t": "* 3:20 p.m.-এর বাসগুলো Lower School-এর সেই যাত্রীদেরও নেয়, যারা বড় ভাই বা বোনের জন্য Fly Zone-এ অপেক্ষা করে। Fly Zone বিনামূল্যে, আর Lower School-এর শিক্ষকেরা এর তত্ত্বাবধান করেন।",
+      "of": "2cc851bd",
+      "at": [
+        "charlotte-latin:routes.departures.starNote"
+      ]
+    },
+    {
+      "t": "প্রতিটি বাস সকালে কখন স্কুলে পৌঁছায়, আর বিকেলে প্রতিটি স্টপে কখন পৌঁছায়?",
+      "of": "0d3891b4",
+      "at": [
+        "charlotte-latin:routes.departures.arrivals.question"
+      ]
+    },
+    {
+      "t": "রুট ও সময় বদলাতে পারে। প্রতিটি রুটে অন্তত 14 জন যাত্রী লাগে, আর কিছু রুট একসঙ্গে করা বা বাতিল করা হতে পারে। সকালের যাত্রীদের বাস ছাড়ার পাঁচ মিনিট আগে অবশ্যই নিজের আসনে থাকতে হবে। স্কুল বলে, বিকেলে পৌঁছানোর সময়ের নিশ্চয়তা তারা দিতে পারে না।",
+      "of": "b4d91c03",
+      "at": [
+        "charlotte-latin:routes.note"
+      ]
+    },
+    {
+      "t": "2026–27-এ পুরো বছরের যাওয়া-আসার খরচ $1,900, আপনি যে স্টপই ব্যবহার করুন। একমুখী খরচ $950।",
+      "of": "3a121ac3",
+      "at": [
+        "charlotte-latin:cost.headline"
+      ]
+    },
+    {
+      "t": "যাওয়া-আসা",
+      "of": "7ea0552e",
+      "at": [
+        "charlotte-latin:cost.cells[0].title"
+      ]
+    },
+    {
+      "t": "2026–27-এ প্রতি যাত্রীর জন্য। সব স্টপে দাম একই।",
+      "of": "101fb801",
+      "at": [
+        "charlotte-latin:cost.cells[0].text"
+      ]
+    },
+    {
+      "t": "একমুখী",
+      "of": "e84abc9c",
+      "at": [
+        "charlotte-latin:cost.cells[1].title"
+      ]
+    },
+    {
+      "t": "2026–27-এ প্রতি যাত্রীর জন্য।",
+      "of": "4e96af46",
+      "at": [
+        "charlotte-latin:cost.cells[1].text"
+      ]
+    },
+    {
+      "t": "খেলাধুলার কার্যক্রমের বাস",
+      "of": "f930f00d",
+      "at": [
+        "charlotte-latin:cost.cells[2].title"
+      ]
+    },
+    {
+      "t": "2026–27-এ প্রতি খেলার মৌসুমে, Middle ও Upper School-এর যে শিক্ষার্থীদের যাওয়া-আসার আসন নেই তাদের জন্য। শুধু বিকেলের একমুখী যাত্রীদের বিষয়ে স্কুল দুই রকম উত্তর দেয়, তাই জিজ্ঞাসা করুন।",
+      "of": "d9af0579",
+      "at": [
+        "charlotte-latin:cost.cells[2].text"
+      ]
+    },
+    {
+      "t": "Talons বা এনরিচমেন্টের বাস",
+      "of": "bfb42b18",
+      "at": [
+        "charlotte-latin:cost.cells[3].title"
+      ]
+    },
+    {
+      "t": "2026–27-এ প্রতি সেশনে, যে শিক্ষার্থীদের যাওয়া-আসার আসন নেই তাদের জন্য।",
+      "of": "c50bd3f6",
+      "at": [
+        "charlotte-latin:cost.cells[3].text"
+      ]
+    },
+    {
+      "t": "নাটকের মহড়ার বাস",
+      "of": "b336eb9a",
+      "at": [
+        "charlotte-latin:cost.cells[4].title"
+      ]
+    },
+    {
+      "t": "2026–27-এ Upper School বা Lower School-এর প্রতিটি নাটকের জন্য, যে শিক্ষার্থীদের যাওয়া-আসার আসন নেই তাদের জন্য। Middle School-এর নাটকে খরচ $160।",
+      "of": "2cfe297f",
+      "at": [
+        "charlotte-latin:cost.cells[4].text"
+      ]
+    },
+    {
+      "t": "ভাই ও বোন",
+      "of": "7f3fce6e",
+      "at": [
+        "charlotte-latin:cost.cells[5].title"
+      ]
+    },
+    {
+      "t": "বাসের পাতাগুলো যাত্রীপ্রতি একটিই দাম দেয়, আর দ্বিতীয় সন্তানের জন্য কম কোনো দামের কথা বলে না।",
+      "of": "620a3b41",
+      "at": [
+        "charlotte-latin:cost.cells[5].text"
+      ]
+    },
+    {
+      "t": "দ্বিতীয় সন্তানের জন্য বাসের ভাড়া কি কম?",
+      "of": "96aa818e",
+      "at": [
+        "charlotte-latin:cost.cells[5].question"
+      ]
+    },
+    {
+      "t": "স্কুল বাসকে ঐচ্ছিক খরচের মধ্যে রাখে। আর্থিক সহায়তা দিয়ে এর খরচ মেটানো যায় কি না, তা বলে না।",
+      "of": "86729487",
+      "at": [
+        "charlotte-latin:cost.cells[6].text"
+      ]
+    },
+    {
+      "t": "বাসের খরচ মেটাতে কি আর্থিক সহায়তা পাওয়া যায়?",
+      "of": "b97df2b8",
+      "at": [
+        "charlotte-latin:cost.cells[6].question"
+      ]
+    },
+    {
+      "t": "নিবন্ধনের সময় ক্রেডিট কার্ডে বাসের পুরো ফি দিতে হয়। আপনার Upper School-এর সন্তান যদি জানুয়ারি 2027-এর আগে গাড়ি চালানোর লাইসেন্স পায়, পুরো বছরের জন্যই নিবন্ধন করুন। পরে আপনি অর্ধেক বছরের টাকা ফেরত চাইতে পারবেন।",
+      "of": "96766bfd",
+      "at": [
+        "charlotte-latin:cost.note"
+      ]
+    },
+    {
+      "t": "কার্যক্রমের বাস Lower School-এর জন্য স্কুল ছাড়ে 4:30 p.m.-এ, আর 6–12 শ্রেণির জন্য 5:30 p.m. ও 6:00 p.m.-এ।",
+      "of": "408811e0",
+      "at": [
+        "charlotte-latin:late.headline"
+      ]
+    },
+    {
+      "t": "Lower School-এর কার্যক্রমের বাস",
+      "of": "2f9513dd",
+      "at": [
+        "charlotte-latin:late.entries[0].title"
+      ]
+    },
+    {
+      "t": "TK থেকে 5 শ্রেণি পর্যন্ত। এটি থামে Trinity Presbyterian, Cornwell Center এবং Mint Museum-এর পাশে Museum Place-এ।",
+      "of": "06e7aebf",
+      "at": [
+        "charlotte-latin:late.entries[0].text"
+      ]
+    },
+    {
+      "t": "Middle ও Upper School",
+      "of": "2ca1711b",
+      "at": [
+        "charlotte-latin:late.entries[1].title"
+      ]
+    },
+    {
+      "t": "এই সময়ে তিনটি বাস ছাড়ে, ওই তিনটি স্টপের প্রতিটির জন্য একটি। আসন সীমিত হতে পারে, তাই কিছু যাত্রীকে 6:00 p.m.-এর বাস নিতে হতে পারে।",
+      "of": "cf7b9449",
+      "at": [
+        "charlotte-latin:late.entries[1].text"
+      ]
+    },
+    {
+      "t": "Middle ও Upper School, শেষ বাস",
+      "of": "15950281",
+      "at": [
+        "charlotte-latin:late.entries[2].title"
+      ]
+    },
+    {
+      "t": "একটি বাস আগে Trinity Presbyterian-এ, তারপর Cornwell Center-এ থামে। এটি Museum Place-এ যায় না।",
+      "of": "1297f2e3",
+      "at": [
+        "charlotte-latin:late.entries[2].text"
+      ]
+    },
+    {
+      "t": "কারা চড়ে",
+      "of": "e5795e8c",
+      "at": [
+        "charlotte-latin:late.entries[3].chip.word"
+      ]
+    },
+    {
+      "t": "স্কুল-পরবর্তী কার্যক্রমে থাকা যেকোনো শিক্ষার্থী",
+      "of": "e51053ee",
+      "at": [
+        "charlotte-latin:late.entries[3].title"
+      ]
+    },
+    {
+      "t": "নিয়মিত রুটে না চড়লেও শিক্ষার্থীরা নিবন্ধন করতে পারে। Hawks’ Club-ও এর মধ্যে পড়ে।",
+      "of": "b558cd5b",
+      "at": [
+        "charlotte-latin:late.entries[3].text"
+      ]
+    },
+    {
+      "t": "খেলাধুলা",
+      "of": "bb714a3a",
+      "at": [
+        "charlotte-latin:late.entries[4].chip.word"
+      ]
+    },
+    {
+      "t": "প্রতি মৌসুমে নিবন্ধন করুন",
+      "of": "2b0ad697",
+      "at": [
+        "charlotte-latin:late.entries[4].title"
+      ]
+    },
+    {
+      "t": "Middle ও Upper School-এর খেলোয়াড়েরা প্রতিটি খেলার মৌসুমের জন্য নতুন করে নিবন্ধন করে। শরতের বাসের নিবন্ধন শুরু হয়েছিল 1 আগস্ট।",
+      "of": "9e4d7d71",
+      "at": [
+        "charlotte-latin:late.entries[4].text"
+      ]
+    },
+    {
+      "t": "অগ্রাধিকার",
+      "of": "2b99c2c9",
+      "at": [
+        "charlotte-latin:late.entries[5].chip.word"
+      ]
+    },
+    {
+      "t": "বিকেলের নিয়মিত যাত্রীরা আগে বেছে নেয়",
+      "of": "6fb2208b",
+      "at": [
+        "charlotte-latin:late.entries[5].title"
+      ]
+    },
+    {
+      "t": "যে শিক্ষার্থীরা বিকেলের কোনো রুটের জন্য আগেই টাকা দিয়েছে, তারা কার্যক্রমের বাসের রুট ও সময় আগে বেছে নিতে পারে।",
+      "of": "b3cbac28",
+      "at": [
+        "charlotte-latin:late.entries[5].text"
+      ]
+    },
+    {
+      "t": "2026–27-এর নিবন্ধন 5 জুন বন্ধ হয়েছে। আসন আগে এলে আগে পাবেন ভিত্তিতে দেওয়া হয়েছে, আর পরিবারগুলো প্রতি বছর নতুন করে নিবন্ধন করে।",
+      "of": "0431aedf",
+      "at": [
+        "charlotte-latin:signup.headline"
+      ]
+    },
+    {
+      "t": "18 মে",
+      "of": "30289853",
+      "at": [
+        "charlotte-latin:signup.entries[0].chip.when"
+      ]
+    },
+    {
+      "t": "নিবন্ধন শুরু হয়েছিল",
+      "of": "0f706571",
+      "at": [
+        "charlotte-latin:signup.entries[0].title"
+      ]
+    },
+    {
+      "t": "অনলাইনে, 8:00 p.m.-এ।",
+      "of": "5bfac284",
+      "at": [
+        "charlotte-latin:signup.entries[0].text"
+      ]
+    },
+    {
+      "t": "নিবন্ধন বন্ধ হয়েছে",
+      "of": "a60e3028",
+      "at": [
+        "charlotte-latin:signup.entries[1].title"
+      ]
+    },
+    {
+      "t": "5:00 p.m.-এ, 2026–27 শিক্ষাবর্ষের জন্য।",
+      "of": "c64c57df",
+      "at": [
+        "charlotte-latin:signup.entries[1].text"
+      ]
+    },
+    {
+      "t": "পুরো বছর",
+      "of": "01a45c05",
+      "at": [
+        "charlotte-latin:signup.entries[2].chip.word"
+      ]
+    },
+    {
+      "t": "সপ্তাহে পাঁচ দিন, সারা বছর",
+      "of": "5980176d",
+      "at": [
+        "charlotte-latin:signup.entries[2].title"
+      ]
+    },
+    {
+      "t": "2026–27-এর নিবন্ধন ছিল শুধু সোমবার থেকে শুক্রবার, পুরো বছরের জন্য।",
+      "of": "0ca7609a",
+      "at": [
+        "charlotte-latin:signup.entries[2].text"
+      ]
+    },
+    {
+      "t": "আপনার রুট ভরে গেলে",
+      "of": "e1bf5d29",
+      "at": [
+        "charlotte-latin:signup.entries[3].title"
+      ]
+    },
+    {
+      "t": "দ্বিতীয় পছন্দের রুটে নিবন্ধন করুন, আর প্রথমটির অপেক্ষমাণ তালিকায় নাম লেখান।",
+      "of": "9ebb36bc",
+      "at": [
+        "charlotte-latin:signup.entries[3].text"
+      ]
+    },
+    {
+      "t": "সতর্কবার্তা",
+      "of": "96c8083e",
+      "at": [
+        "charlotte-latin:signup.entries[4].chip.word"
+      ]
+    },
+    {
+      "t": "Remind অ্যাপে যোগ দিন",
+      "of": "6b802204",
+      "at": [
+        "charlotte-latin:signup.entries[4].title"
+      ]
+    },
+    {
+      "t": "বাসের যাত্রীদের অভিভাবকদের অবশ্যই Remind-এ নিবন্ধন করতে হবে। বাসের সতর্কবার্তা পাঠাতে স্কুল এই অ্যাপ ব্যবহার করে।",
+      "of": "0150d574",
+      "at": [
+        "charlotte-latin:signup.entries[4].text"
+      ]
+    },
+    {
+      "t": "বাস দেরি করলে",
+      "of": "fbdcb023",
+      "at": [
+        "charlotte-latin:signup.entries[5].chip.word"
+      ]
+    },
+    {
+      "t": "বাসের দেরি মাফ করা হয়",
+      "of": "b758efa9",
+      "at": [
+        "charlotte-latin:signup.entries[5].title"
+      ]
+    },
+    {
+      "t": "বাস দেরি করায় কোনো শিক্ষার্থী স্কুলে দেরিতে পৌঁছালে সেই দেরি মাফ করা হয়।",
+      "of": "72e87510",
+      "at": [
+        "charlotte-latin:signup.entries[5].text"
+      ]
+    },
+    {
+      "t": "CLS Transportation, transportation@charlottelatin.org.",
+      "of": "2f731115",
+      "at": [
+        "charlotte-latin:signup.entries[6].text"
+      ]
+    },
+    {
+      "t": "Lower School শুরু হয় 7:55 a.m.-এ, আর Middle ও Upper School 8:15 a.m.-এ। শ্রেণিভেদে দিন শেষ হয় 1:30 p.m. থেকে 3:10 p.m.-এর মধ্যে।",
+      "of": "a3092dc8",
+      "at": [
+        "charlotte-latin:carpool.headline"
+      ]
+    },
+    {
+      "t": "লাইব্রেরি খোলে",
+      "of": "308ca1d1",
+      "at": [
+        "charlotte-latin:carpool.cells[0].title"
+      ]
+    },
+    {
+      "t": "সব বিভাগের শিক্ষার্থীদের জন্য খোলা।",
+      "of": "6d150b6a",
+      "at": [
+        "charlotte-latin:carpool.cells[0].text"
+      ]
+    },
+    {
+      "t": "Lower School শুরু",
+      "of": "255fefa7",
+      "at": [
+        "charlotte-latin:carpool.cells[1].title"
+      ]
+    },
+    {
+      "t": "7:55 a.m.",
+      "of": "b3006698",
+      "at": [
+        "charlotte-latin:carpool.cells[1].value"
+      ]
+    },
+    {
+      "t": "TK থেকে 5 শ্রেণি পর্যন্ত।",
+      "of": "041f7999",
+      "at": [
+        "charlotte-latin:carpool.cells[1].text"
+      ]
+    },
+    {
+      "t": "Middle ও Upper School শুরু",
+      "of": "91273c13",
+      "at": [
+        "charlotte-latin:carpool.cells[2].title"
+      ]
+    },
+    {
+      "t": "8:15 a.m.",
+      "of": "d8fb61e5",
+      "at": [
+        "charlotte-latin:carpool.cells[2].value"
+      ]
+    },
+    {
+      "t": "6–12 শ্রেণি।",
+      "of": "3c409c1f",
+      "at": [
+        "charlotte-latin:carpool.cells[2].text"
+      ]
+    },
+    {
+      "t": "TK ও কিন্ডারগার্টেনের ছুটি",
+      "of": "b979f67a",
+      "at": [
+        "charlotte-latin:carpool.cells[3].title"
+      ]
+    },
+    {
+      "t": "বিকেলের প্রথম বাসগুলো একই সময়ে ছাড়ে।",
+      "of": "26af4186",
+      "at": [
+        "charlotte-latin:carpool.cells[3].text"
+      ]
+    },
+    {
+      "t": "2:55 p.m.",
+      "of": "e1f0b916",
+      "at": [
+        "charlotte-latin:carpool.cells[4].value"
+      ]
+    },
+    {
+      "t": "তাদের বাস ছাড়ে 3:05 p.m.-এ।",
+      "of": "94b5f03c",
+      "at": [
+        "charlotte-latin:carpool.cells[4].text"
+      ]
+    },
+    {
+      "t": "Middle ও Upper School-এর ছুটি",
+      "of": "dd836346",
+      "at": [
+        "charlotte-latin:carpool.cells[5].title"
+      ]
+    },
+    {
+      "t": "তাদের বাস ছাড়ে 3:20 p.m.-এ।",
+      "of": "1abeddbd",
+      "at": [
+        "charlotte-latin:carpool.cells[5].text"
+      ]
+    },
+    {
+      "t": "বড় ভাই বা বোনের জন্য অপেক্ষা",
+      "of": "923350c5",
+      "at": [
+        "charlotte-latin:carpool.cells[6].title"
+      ]
+    },
+    {
+      "t": "Lower School-এর বাসযাত্রীরা বিনামূল্যে Fly Zone-এ অপেক্ষা করে 3:20 p.m.-এর বাসে একসঙ্গে বাড়ি ফিরতে পারে।",
+      "of": "e6babd97",
+      "at": [
+        "charlotte-latin:carpool.cells[6].text"
+      ]
+    },
+    {
+      "t": "কারপুল খোঁজা",
+      "of": "813f48e9",
+      "at": [
+        "charlotte-latin:carpool.cells[7].title"
+      ]
+    },
+    {
+      "t": "Parent Portal-এর Family Directory দেখায় কোন পরিবারগুলো আপনার কাছাকাছি থাকে।",
+      "of": "5daaaa01",
+      "at": [
+        "charlotte-latin:carpool.cells[7].text"
+      ]
+    },
+    {
+      "t": "শিক্ষার্থীদের পার্কিং",
+      "of": "3b726470",
+      "at": [
+        "charlotte-latin:carpool.cells[8].title"
+      ]
+    },
+    {
+      "t": "ক্যাম্পাসের মানচিত্রে P3–P4 লট সিনিয়রদের, P5–P6 জুনিয়রদের আর P7 দশম শ্রেণির শিক্ষার্থীদের জন্য দেখানো আছে। সিনিয়ররা তাদের লট কর্মী ও দর্শনার্থীদের সঙ্গে ভাগ করে ব্যবহার করে।",
+      "of": "bf81c765",
+      "at": [
+        "charlotte-latin:carpool.cells[8].text"
+      ]
+    },
+    {
+      "t": "দর্শনার্থীদের পার্কিং",
+      "of": "683e15b9",
+      "at": [
+        "charlotte-latin:carpool.cells[9].title"
+      ]
+    },
+    {
+      "t": "ক্যাম্পাসের মানচিত্রে P4 লট ভর্তি-সংক্রান্ত ও অন্যান্য দর্শনার্থীদের জন্য দেখানো আছে।",
+      "of": "ac2720cd",
+      "at": [
+        "charlotte-latin:carpool.cells[9].text"
+      ]
+    },
+    {
+      "t": "উন্মুক্ত পাতাগুলোতে সামনের কারপুলের কথা আছে, কিন্তু প্রতিটি বিভাগের শিক্ষার্থীরা কোথায় গাড়িতে ওঠে বা লাইনটি কীভাবে চলে, তা বলা নেই।",
+      "of": "472d2f21",
+      "at": [
+        "charlotte-latin:carpool.cells[10].text"
+      ]
+    },
+    {
+      "t": "কারপুলে প্রতিটি বিভাগের শিক্ষার্থীরা কোথায় গাড়িতে ওঠে, লাইনটি কীভাবে চলে, আর গাড়ির জন্য কি ট্যাগ লাগে?",
+      "of": "6f90b625",
+      "at": [
+        "charlotte-latin:carpool.cells[10].question"
+      ]
+    },
+    {
+      "t": "নবম শ্রেণির শিক্ষার্থীরা গাড়ি চালাতে পারে কি না, বা শিক্ষার্থীদের পারমিট লাগে কি না, উন্মুক্ত পাতাগুলোতে তা বলা নেই।",
+      "of": "7af297d1",
+      "at": [
+        "charlotte-latin:carpool.cells[11].text"
+      ]
+    },
+    {
+      "t": "নবম শ্রেণির শিক্ষার্থীরা কি গাড়ি চালিয়ে স্কুলে আসতে পারে? যে শিক্ষার্থীরা গাড়ি চালায় তাদের কি পার্কিং পারমিট লাগে, আর তার খরচ কত?",
+      "of": "6e42313d",
+      "at": [
+        "charlotte-latin:carpool.cells[11].question"
+      ]
+    },
+    {
+      "t": "স্কুল বলে, ছুটির সময় বদলাতে পারে।",
+      "of": "17fcddeb",
+      "at": [
+        "charlotte-latin:carpool.note"
+      ]
+    },
+    {
+      "t": "বাসের নিবন্ধন কখন শুরু ও শেষ হয়? বাসের FAQ বলে 18 মে থেকে 5 জুন, কিন্তু নিবন্ধনের সাইট বলে 28 মে থেকে 20 জুন।",
+      "of": "53f7de92",
+      "at": [
+        "charlotte-latin:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "Lower School-এর কার্যক্রমের বাস কি 4:30 p.m.-এ ছাড়ে, নাকি 4:45 p.m.-এ? বাসের FAQ বলে 4:30, আর Transportation পাতা বলে 4:45।",
+      "of": "be3b7c51",
+      "at": [
+        "charlotte-latin:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "2:55 p.m.-এর কোনো বাস কি এখনো আছে? Hawks’ Club-এর পাতায় একটির কথা আছে, কিন্তু বাসের FAQ বলে 3:05।",
+      "of": "871ecb22",
+      "at": [
+        "charlotte-latin:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "Freedom Park-এর সকালের স্টপটি কোথায়? বাসের FAQ বলে 1332 Maryland Ave, আর Transportation পাতা বলে 1600 East Blvd।",
+      "of": "444343a9",
+      "at": [
+        "charlotte-latin:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "শুধু বিকেলের একমুখী যাত্রীদের কি কার্যক্রমের বাসের জন্য টাকা দিতে হয়? বাসের FAQ বলে দিতে হয় না, কিন্তু Transportation পাতায় যাওয়া-আসার আসন নেই এমন সবার জন্য একটি ফি দেওয়া আছে।",
+      "of": "b1660e45",
+      "at": [
+        "charlotte-latin:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "সকালের কোন বাসে কোন শ্রেণির শিক্ষার্থীরা চড়তে পারে? স্কুল কিছু সময় শ্রেণি অনুযায়ী সীমিত রাখে।",
+      "of": "39e5c9ca",
+      "at": [
+        "charlotte-latin:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "নিবন্ধন বন্ধ হওয়ার পরও কি নতুন পরিবার বাসের জন্য নিবন্ধন করতে পারে?",
+      "of": "74df4263",
+      "at": [
+        "charlotte-latin:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "2027–28-এর জন্য বাসের নিবন্ধন কখন শুরু হয়?",
+      "of": "7db19819",
+      "at": [
+        "charlotte-latin:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "আমাদের রুটে 14 জন যাত্রী না হলে আমাদের কী কী উপায় থাকে, আর আমরা কি টাকা ফেরত পাই?",
+      "of": "abdaaeac",
+      "at": [
+        "charlotte-latin:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "Middle School-এর বাসযাত্রীরা তাদের ভবন খোলার আগে পৌঁছালে কোথায় অপেক্ষা করে?",
+      "of": "a586aec9",
+      "at": [
+        "charlotte-latin:ask.questions[9]"
       ]
     },
     {
@@ -923,14 +1801,6 @@
       ]
     },
     {
-      "t": "5 জুন",
-      "of": "8cd3e13e",
-      "at": [
-        "charlotte-country-day:stats[3].value",
-        "charlotte-country-day:signup.entries[1].chip.when"
-      ]
-    },
-    {
       "t": "নিবন্ধনের শেষ তারিখ",
       "of": "d7c325fc",
       "at": [
@@ -973,13 +1843,6 @@
       ]
     },
     {
-      "t": "7:05 a.m.",
-      "of": "dae0fe87",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[1].stops[0].time"
-      ]
-    },
-    {
       "t": "7:35 a.m.",
       "of": "105516da",
       "at": [
@@ -1015,13 +1878,6 @@
       "of": "1e610eaa",
       "at": [
         "charlotte-country-day:routes.groups[0].rows[4].name"
-      ]
-    },
-    {
-      "t": "6:45 a.m.",
-      "of": "08435fbc",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[4].stops[0].time"
       ]
     },
     {
@@ -1073,17 +1929,6 @@
       "of": "1360fd59",
       "at": [
         "charlotte-country-day:routes.groups[1].rows[1].name"
-      ]
-    },
-    {
-      "t": "3:20 p.m.",
-      "of": "041d3c75",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[1].stops[0].time",
-        "charlotte-country-day:routes.groups[1].rows[2].stops[0].time",
-        "charlotte-country-day:routes.groups[1].rows[3].stops[0].time",
-        "charlotte-country-day:routes.groups[1].rows[4].stops[0].time",
-        "charlotte-country-day:routes.groups[1].rows[5].stops[0].time"
       ]
     },
     {
@@ -1247,13 +2092,6 @@
       "of": "87371ca1",
       "at": [
         "charlotte-country-day:late.entries[0].text"
-      ]
-    },
-    {
-      "t": "3:05 p.m.",
-      "of": "0268d446",
-      "at": [
-        "charlotte-country-day:late.entries[1].chip.when"
       ]
     },
     {

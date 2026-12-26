@@ -123,6 +123,7 @@ const LOADERS = {
   'src/data/transportationAsk.ts': 'transportation',
   'src/data/transportationPickups.ts': 'transportation',
   'src/data/transportationMap.ts': 'transportation',
+  'src/data/transportationDepartures.ts': 'transportation',
 }
 
 /** Single-module accessors: path -> [export, page topic]. */

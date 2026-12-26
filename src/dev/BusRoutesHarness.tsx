@@ -26,11 +26,20 @@
 //   ?fixture=places-near      every place within 3 miles
 //   ?fixture=places-far       one place 60 miles out
 //   ?fixture=places-crowded   places too close for one scale: the list alone
+// and the departure board (plan transportlatin):
+//   ?fixture=departures            all row kinds, a shared group, a starred column, long
+//                                  names, and an address in no form
+//   ?fixture=departures-am         morning buses only: no line out of school
+//   ?fixture=departures-pm         afternoon buses only: no line into school
+//   ?fixture=departures-full       six times in each half, with 40-character stop names
+//   ?fixture=departures-no-riders  no grades published: no picker
+//   ?fixture=departures-few        two times in each half: the board fits a narrower card
 // The card sits in the same containers the school page uses. `?lang=` works as on any
 // page. Every name and time is made up.
 
 import { TransportationCardBody } from '../components/Transportation.tsx'
 import type {
+  TransportDepartures,
   TransportPickupRow,
   TransportPlace,
   TransportPoint,
@@ -229,7 +238,158 @@ const PLACE_ROWS: Record<string, TransportPlace[]> = {
   ],
 }
 
+const ARRIVALS: TransportDepartures['arrivals'] = {
+  status: 'notStated',
+  question: 'What time does each bus reach school, and what time does it reach each stop?',
+}
+const RIDERS = [
+  { id: 'lower', name: 'Lower School, K–5' },
+  { id: 'upper', name: 'Upper School, 6–12' },
+]
+const FULL_AM = ['6:30 am', '6:40 am', '6:50 am', '7:00 am', '7:10 am', '7:20 am']
+const FULL_PM = ['1:30 pm', '3:05 pm', '3:20 pm', '4:30 pm', '5:30 pm', '6:00 pm']
+const DEPARTURES: Record<string, TransportDepartures> = {
+  departures: {
+    riders: RIDERS,
+    leavesSchool: [
+      { id: 'd1', time: '2:50 pm', grades: 'K–5', kind: 'dismissal', riders: ['lower'] },
+      { id: 'd2', time: '3:10 pm', grades: 'K–5', kind: 'dismissal', riders: ['lower'] },
+      { id: 'd3', time: '3:25 pm', grades: '6–12', kind: 'dismissal', riders: ['lower', 'upper'], starred: true },
+      { id: 'a1', time: '4:40 pm', grades: 'K–5', kind: 'activity', riders: ['lower'] },
+      { id: 'a2', time: '5:40 pm', grades: '6–12', kind: 'activity', riders: ['upper'] },
+      { id: 'a3', time: '6:10 pm', grades: '6–12', kind: 'activity', riders: ['upper'] },
+    ],
+    groups: [
+      {
+        name: 'Stops with a morning bus',
+        note: 'A note can sit under any group.',
+        rows: [
+          { route: '7', stop: 'Oak Park', address: '100 Oak Park Dr.', mornings: [{ time: '6:50 am' }], afternoons: ['d1', 'd2', 'd3', 'a1', 'a2', 'a3'] },
+          {
+            route: '112',
+            stop: 'St. Example Presbyterian Church and Community Center on Long Parkway',
+            address: '12345 Long Example Parkway Road Extension, Suite 200, Exampleville',
+            mornings: [
+              { time: '7:00 am', grades: 'K–5', riders: ['lower'] },
+              { time: '7:20 am', grades: '6–12', riders: ['upper'] },
+            ],
+            afternoons: ['d3'],
+          },
+          { route: '3', stop: 'River Road', detail: 'Morning stop. The school gives no address.', mornings: [{ time: '7:10 am' }], afternoons: [] },
+        ],
+      },
+      {
+        name: 'Afternoon-only stops',
+        rows: [{ route: '3', stop: 'River Road', address: '20 River Rd.', detail: 'Afternoon stop', mornings: [], afternoons: ['a1', 'a2'] }],
+      },
+      {
+        name: 'Walk-up stops',
+        shared: true,
+        note: 'Drivers may not stop here.',
+        rows: [
+          { route: '8', stop: 'Maple', address: '1 Maple St.', mornings: [], afternoons: ['d2', 'd3'] },
+          { route: '9', stop: 'Birch', address: '2 Birch St.', mornings: [], afternoons: ['d2', 'd3'] },
+        ],
+      },
+    ],
+    starNote: '* The 3:25 pm buses also take Lower School riders who wait for a sibling.',
+    arrivals: ARRIVALS,
+  },
+  'departures-am': {
+    riders: RIDERS,
+    leavesSchool: [],
+    groups: [
+      {
+        name: 'Morning stops',
+        rows: [
+          { route: '1', stop: 'Oak Park', address: '100 Oak Park Dr.', mornings: [{ time: '6:50 am', grades: 'K–5', riders: ['lower'] }], afternoons: [] },
+          { route: '2', stop: 'Maple', address: '1 Maple St.', mornings: [{ time: '7:05 am', grades: '6–12', riders: ['upper'] }], afternoons: [] },
+          { route: '3', stop: 'River Road', address: '20 River Rd.', mornings: [{ time: '7:20 am' }], afternoons: [] },
+        ],
+      },
+    ],
+    arrivals: ARRIVALS,
+  },
+  'departures-pm': {
+    riders: RIDERS,
+    leavesSchool: [
+      { id: 'd1', time: '2:50 pm', grades: 'K–5', kind: 'dismissal', riders: ['lower'] },
+      { id: 'd2', time: '3:10 pm', kind: 'dismissal' },
+      { id: 'd3', time: '3:25 pm', grades: '6–12', kind: 'dismissal', riders: ['upper'] },
+    ],
+    groups: [
+      {
+        name: 'Afternoon stops',
+        rows: [
+          { route: '1', stop: 'Oak Park', address: '100 Oak Park Dr.', mornings: [], afternoons: ['d1', 'd2'] },
+          { route: '2', stop: 'Maple', address: '1 Maple St.', mornings: [], afternoons: ['d2', 'd3'] },
+        ],
+      },
+    ],
+    arrivals: ARRIVALS,
+  },
+  'departures-full': {
+    riders: RIDERS,
+    leavesSchool: FULL_PM.map((time, i) => ({
+      id: `p${i}`,
+      time,
+      grades: i % 2 ? '6–12' : 'K–5',
+      kind: i < 3 ? 'dismissal' : 'activity',
+      riders: [i % 2 ? 'upper' : 'lower'],
+    })),
+    groups: [
+      {
+        name: 'Every bus',
+        rows: ['Aaaaa Example Methodist Church on Oak St.', 'Bbbbb Example Community Center Pool Gate'].map((stop, r) => ({
+          route: String(r + 1),
+          stop,
+          address: `${r + 1} Example Rd.`,
+          mornings: FULL_AM.map((time, i) => ({ time, grades: i % 2 ? '6–12' : 'K–5', riders: [i % 2 ? 'upper' : 'lower'] })),
+          afternoons: FULL_PM.map((_, i) => `p${i}`),
+        })),
+      },
+    ],
+    arrivals: ARRIVALS,
+  },
+  'departures-no-riders': {
+    leavesSchool: [
+      { id: 'd1', time: '3:10 pm', kind: 'dismissal' },
+      { id: 'd2', time: '3:25 pm', kind: 'dismissal' },
+      { id: 'd3', time: '3:40 pm', kind: 'dismissal' },
+    ],
+    groups: [
+      {
+        name: 'Stops',
+        rows: [
+          { route: '1', stop: 'Oak Park', address: '100 Oak Park Dr.', mornings: [{ time: '6:50 am' }], afternoons: ['d1'] },
+          { route: '2', stop: 'Maple', address: '1 Maple St.', mornings: [{ time: '7:05 am' }], afternoons: ['d2'] },
+          { route: '3', stop: 'River Road', address: '20 River Rd.', mornings: [{ time: '7:20 am' }], afternoons: ['d3'] },
+        ],
+      },
+    ],
+    arrivals: ARRIVALS,
+  },
+  'departures-few': {
+    riders: RIDERS,
+    leavesSchool: [
+      { id: 'd1', time: '3:10 pm', grades: 'K–12', kind: 'dismissal', riders: ['lower', 'upper'] },
+      { id: 'a1', time: '5:30 pm', grades: '6–12', kind: 'activity', riders: ['upper'] },
+    ],
+    groups: [
+      {
+        name: 'Stops',
+        rows: [
+          { route: '1', stop: 'Oak Park', address: '100 Oak Park Dr.', mornings: [{ time: '6:50 am' }], afternoons: ['d1', 'a1'] },
+          { route: '2', stop: 'Maple', address: '1 Maple St.', mornings: [{ time: '7:05 am' }], afternoons: ['d1'] },
+        ],
+      },
+    ],
+    arrivals: ARRIVALS,
+  },
+}
+
 const routesOf = (key: string): Partial<TransportRoutesCard> => {
+  if (DEPARTURES[key]) return { departures: DEPARTURES[key] }
   if (PLACE_ROWS[key]) return placesOf(PLACE_ROWS[key])
   return PICKUP_ROWS[key]
     ? {

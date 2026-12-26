@@ -8,8 +8,8 @@
 // the user 2026-12-23, plan `transportccd`), built first for Charlotte Country
 // Day. It reuses the Learning Support and School at a Glance card vocabulary
 // (`ls-*`, `sg-fig`, `sg-year`); its only classes of its own are the `rv-*` routes
-// graphic (plan `routelines`), the `pv-*` Day chart (plan `daychart`) and the `sa-*`
-// service-area map (plan `servicemap`).
+// graphic (plan `routelines`), the `pv-*` Day chart (plan `daychart`), the `sa-*`
+// service-area map (plan `servicemap`) and the `dp-*` departure board (plan `transportlatin`).
 // The section sits directly after After School. It is off Compare
 // (COMPARE_DEFERRED_TOPICS) until its rows get their own plan, and out of the
 // /add-school area floor (FLOOR_EXCLUDED_AREAS): a school may publish nothing on
@@ -38,9 +38,13 @@
 //  - WHAT THE SCHOOL PUBLISHES PICKS THE ROUTES CARD'S SHAPE. Stops in order use
 //    `groups`, each untimed stop `status: 'notStated'`. Pickup points with times but
 //    no order use `pickups`, the Day chart (Providence Day). Place names with no
-//    order and no times use `places`, the service-area map and its list (Cannon).
+//    order and no times use `places`, the service-area map and its list (Cannon). Times
+//    a bus LEAVES a stop or LEAVES school, with no arrival times and mostly one stop a
+//    route, use `departures`, the departure board (Charlotte Latin).
 //  - THE DAY CHART NEVER SHOWS A TIME AT SCHOOL OR A RIDE LENGTH, and its rows say
 //    nothing about which stops share a bus.
+//  - THE DEPARTURE BOARD NEVER SHOWS AN ARRIVAL: not when a morning bus reaches school,
+//    not when an afternoon bus reaches a stop. Both are NOT STATED on it.
 //  - A PLACE'S POSITION IS LOOKED UP, NEVER ESTIMATED. One that cannot be found, or
 //    whose name could mean two places, is `unplaced`: in the list, off the map. The map
 //    shows no stop, no route and no ride time.
@@ -244,6 +248,78 @@ export type TransportPickups = {
   schoolTimes: TransportSchoolTimes
 }
 
+/** A group of grades the "Your rider" picker offers. `name` is the button: 'Lower School, TK–5'. */
+export type TransportRider = {
+  id: string
+  name: string
+}
+
+/**
+ * One column of buses leaving school. `riders` are the picker ids that may take it, given
+ * with `grades` or not at all: a column with neither stays lit for every rider. `starred`
+ * puts a * by the grades, and `starNote` explains it. `grades` is never translated.
+ */
+export type TransportSchoolDeparture = {
+  id: string
+  time: string
+  grades?: string
+  kind: 'dismissal' | 'activity'
+  riders?: string[]
+  starred?: true
+}
+
+/** When a bus leaves a stop in the morning. `grades` and `riders` only when the school limits it. */
+export type TransportStopDeparture = {
+  time: string
+  grades?: string
+  riders?: string[]
+}
+
+/**
+ * One stop on the departure board. `route`, `stop` and `address` are the school's own,
+ * never translated. `detail` is ours: which stop it is, or where, when an address alone
+ * does not say. `afternoons` holds ids from `leavesSchool`, in column order.
+ */
+export type TransportDepartureStop = {
+  route: string
+  stop: string
+  address?: string
+  detail?: string
+  mornings: TransportStopDeparture[]
+  afternoons: string[]
+}
+
+/**
+ * A run of stops under one heading. `shared`: every stop has the same buses, so the board
+ * draws one line and lists the stops as tiles. Its badge is a walking figure, so `shared`
+ * is for walk-up stops alone; any other shared group is a design change.
+ */
+export type TransportDepartureGroup = {
+  name: string
+  shared?: true
+  note?: string
+  rows: TransportDepartureStop[]
+}
+
+/** When a bus reaches school, or reaches a stop. This layout exists because no page says. */
+export type TransportArrivals = {
+  status: 'notStated'
+  question: string
+}
+
+/**
+ * The departure board: when a bus leaves each stop in the morning, and when buses leave
+ * school for it. `leavesSchool` runs in column order, dismissal columns first. `riders`
+ * is left out by a school that publishes no grades.
+ */
+export type TransportDepartures = {
+  riders?: TransportRider[]
+  leavesSchool: TransportSchoolDeparture[]
+  groups: TransportDepartureGroup[]
+  starNote?: string
+  arrivals: TransportArrivals
+}
+
 /** A grid cell with a published fact. `value` is the figure, when there is one. */
 export type TransportFactCell = {
   icon: TransportIcon
@@ -299,10 +375,11 @@ export type TransportEntry = {
  * The fields are written out on each card type, never shared through an
  * intersection: `gen_data_schema.mjs` reads `export type X = { … }` as text.
  *
- * The routes card holds one of three: `groups` (routes with their stops in order),
- * `pickups` (the Day chart, for pickup points with times and no order) or `places` (the
- * service-area map, for place names alone). The check fails a card with none of them, or
- * with two. A card with `groups` also lists its `stops`, once each.
+ * The routes card holds one of four: `groups` (routes with their stops in order),
+ * `pickups` (the Day chart, for pickup points with times and no order), `places` (the
+ * service-area map, for place names alone) or `departures` (the departure board, for times
+ * buses leave a stop or leave school). The check fails a card with none of them, or with
+ * two. A card with `groups` also lists its `stops`, once each.
  */
 export type TransportRoutesCard = {
   headline: string
@@ -310,6 +387,7 @@ export type TransportRoutesCard = {
   groups?: TransportRouteGroup[]
   pickups?: TransportPickups
   places?: TransportPlaces
+  departures?: TransportDepartures
   note?: string
   sources: Source[]
   verify?: string[]
@@ -470,7 +548,8 @@ export const WIDE_TRANSPORTATION_CARDS: ReadonlySet<TransportationCardKey> = new
  * (plan `transportccd`) is the first, Cannon (plan `transportcannon`) the second
  * and the first with `places`, the service-area map (plan `servicemap`), Providence Day (plan
  * `transportpd`) the third and the first with `pickups`, the Day chart (plan
- * `daychart`). A school is ABSENT until researched, rather than present-and-empty, and with no source-material folder the section
+ * `daychart`), Charlotte Latin (plan `transportlatin`) the fourth and the first with
+ * `departures`, the departure board. A school is ABSENT until researched, rather than present-and-empty, and with no source-material folder the section
  * never renders on its page.
  */
 import {
@@ -483,12 +562,14 @@ import {
 } from '../lib/localizeData.ts'
 import { cannon } from './transportation/cannon.ts'
 import { charlotteCountryDay } from './transportation/charlotte-country-day.ts'
+import { charlotteLatin } from './transportation/charlotte-latin.ts'
 import { providenceDay } from './transportation/providence-day.ts'
 
 const PROGRAMS: Record<string, TransportationProgram> = {
   'charlotte-country-day': charlotteCountryDay,
   cannon,
   'providence-day': providenceDay,
+  'charlotte-latin': charlotteLatin,
 }
 
 /* ---------------------------------------------------------- translations -- */

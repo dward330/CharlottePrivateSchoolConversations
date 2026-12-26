@@ -59,6 +59,8 @@
       "at": [
         "providence-day:coverage.rows[3].dismissal",
         "providence-day:coverage.rows[4].dismissal",
+        "charlotte-latin:coverage.rows[2].dismissal",
+        "charlotte-latin:coverage.rows[3].dismissal",
         "charlotte-country-day:coverage.rows[3].dismissal",
         "covenant-day:coverage.rows[2].dismissal"
       ],
@@ -1160,21 +1162,12 @@
       "t": "uscita 1:30"
     },
     {
-      "text": "dismissal 2:55 or 3:05",
-      "of": "2b4e5d6d",
+      "text": "dismissal 2:55",
+      "of": "32ef5284",
       "at": [
         "charlotte-latin:coverage.rows[1].dismissal"
       ],
-      "t": "uscita 2:55 o 3:05"
-    },
-    {
-      "text": "dismissal 3:20 or 3:30",
-      "of": "14f6a2b4",
-      "at": [
-        "charlotte-latin:coverage.rows[2].dismissal",
-        "charlotte-latin:coverage.rows[3].dismissal"
-      ],
-      "t": "uscita 3:20 o 3:30"
+      "t": "uscita 2:55"
     },
     {
       "text": "No care program — LS/MS library closes at dismissal",
@@ -1241,12 +1234,12 @@
       "t": "Bus per le attività"
     },
     {
-      "text": "4:30 p.m. for Lower School on the Hawks’ Club and Admissions pages, and 4:45 p.m. on the Student Life page. The 5:30 and 6:00 p.m. buses are for Middle and Upper School",
-      "of": "65187986",
+      "text": "4:30 p.m. for Lower School. The 5:30 and 6:00 p.m. buses are for Middle and Upper School",
+      "of": "e6875275",
       "at": [
         "charlotte-latin:coverage.facts[2].text"
       ],
-      "t": "4:30 p.m. per la Lower School sulle pagine Hawks' Club e Admissions, e 4:45 p.m. sulla pagina Student Life. I bus delle 5:30 e 6:00 p.m. sono per la Middle e l'Upper School"
+      "t": "4:30 p.m. per la Lower School. I bus delle 5:30 e 6:00 p.m. sono per la Middle e l'Upper School"
     },
     {
       "text": "Fly Zone",
@@ -1265,28 +1258,28 @@
       "t": "non è un programma a pagamento — la sala d'attesa per i fratelli più piccoli i cui fratelli maggiori escono più tardi"
     },
     {
-      "text": "Two Transportation pages",
-      "of": "025194ad",
+      "text": "Afternoon buses",
+      "of": "f0963455",
       "at": [
         "charlotte-latin:coverage.facts[4].label"
       ],
-      "t": "Due pagine Transportation"
+      "t": "Bus del pomeriggio"
     },
     {
-      "text": "The Student Life page gives morning buses 7:00–7:25 a.m. Its afternoon times are 3:05 p.m. for grades 1–5 and 3:20 p.m. for Middle and Upper School. The Admissions page gives 7:00–7:20 a.m., 2:55 p.m. and 3:30 p.m.",
-      "of": "6989102f",
+      "text": "The TK and Kindergarten bus leaves at 1:30 p.m., when their day ends. Buses leave at 3:05 p.m. for grades 1–5 and 3:20 p.m. for Middle and Upper School, ten minutes after their classes end. TK and Kindergarten students in Hawks’ Club can take the 3:05 bus",
+      "of": "1c570600",
       "at": [
         "charlotte-latin:coverage.facts[4].text"
       ],
-      "t": "La pagina Student Life indica i bus del mattino alle 7:00–7:25 a.m. I suoi orari pomeridiani sono le 3:05 p.m. per le grades 1–5 e le 3:20 p.m. per la Middle e l'Upper School. La pagina Admissions indica 7:00–7:20 a.m., 2:55 p.m. e 3:30 p.m."
+      "t": "Il bus di TK e Kindergarten parte alla 1:30 p.m., quando finisce la loro giornata. I bus partono alle 3:05 p.m. per le grades 1–5 e alle 3:20 p.m. per la Middle e l'Upper School, dieci minuti dopo la fine delle lezioni. Gli studenti di TK e Kindergarten nell'Hawks' Club possono prendere il bus delle 3:05"
     },
     {
-      "text": "The school’s two Transportation pages disagree, read 2026-11-22 (plan consistency4 LAT-T2). /student-life/transportation: morning 7:00–7:25; **3:05** for \"TK-K Hawks Club students and Grades 1-5\"; 3:20 for Flyzone, Middle and Upper School; Lower School activity bus 4:45. /admissions/transportation: 7:00–7:20; **2:55**; 3:30; 4:30. Both print bus departure times. Hawks’ Club uses 2:55 (the number the pricing table is built on) and a 4:30 bus. The bars are drawn from 2:55 and 3:20; no winner is picked. The 3:10 (a search snippet) and 3:25 in the July record are on neither page.",
-      "of": "7e6ff722",
+      "text": "Dismissal times come from the 2026–27 Bus Transportation FAQ (read 2026-12-25, plan transportlatin): Grades 1–5 at **2:55**, Middle and Upper School at **3:10**. Its bus times are 3:05 and 3:20, so the old \"2:55 or 3:05\" mixed the two. The Hawks’ Club page also says 2:55. The Student Life Transportation page still gives 4:45 for the Lower School activity bus, against 4:30 on the FAQ and Hawks’ Club; the user chose 4:30. The Admissions Transportation page is last year’s (2025-26 fees, 2:55 and 3:30), so it is no longer cited.",
+      "of": "ebe589fe",
       "at": [
         "charlotte-latin:coverage.flags[0].text"
       ],
-      "t": "Le due pagine Transportation della scuola non concordano, lette il 2026-11-22 (plan consistency4 LAT-T2). /student-life/transportation: mattina 7:00–7:25; **3:05** per \"TK-K Hawks Club students and Grades 1-5\"; 3:20 per Flyzone, Middle e Upper School; bus delle attività della Lower School 4:45. /admissions/transportation: 7:00–7:20; **2:55**; 3:30; 4:30. Entrambe riportano orari di partenza dei bus. Hawks' Club usa le 2:55 (il numero su cui è costruita la tabella dei prezzi) e un bus alle 4:30. Le barre sono tracciate a partire dalle 2:55 e dalle 3:20; non viene scelto quale sia quello giusto. Le 3:10 (da un estratto di ricerca) e le 3:25 della scheda di luglio non compaiono su nessuna delle due pagine."
+      "t": "Gli orari di uscita vengono dalle FAQ Bus Transportation 2026–27 (lette il 2026-12-25, plan transportlatin): Grades 1–5 alle **2:55**, Middle e Upper School alle **3:10**. Gli orari dei bus sono 3:05 e 3:20, quindi il vecchio \"2:55 or 3:05\" mescolava i due. Anche la pagina Hawks' Club dice 2:55. La pagina Transportation di Student Life indica ancora le 4:45 per il bus delle attività della Lower School, contro le 4:30 delle FAQ e di Hawks' Club; l'utente ha scelto le 4:30. La pagina Transportation di Admissions è dell'anno scorso (tariffe 2025-26, 2:55 e 3:30), quindi non è più citata."
     },
     {
       "text": "The school does not publish the cost of the full-day non-school-day program. Ask whether those days are included in the semester rate or billed on top.",
@@ -1297,12 +1290,12 @@
       "t": "La scuola non pubblica il costo del programma a giornata intera nei giorni di chiusura della scuola. Chiedi se quei giorni sono inclusi nella tariffa semestrale o addebitati in aggiunta."
     },
     {
-      "text": "The school does not list any before-school care. In the morning, the library opens at 7:30 a.m. The morning bus window ends at 7:25 on the Student Life Transportation page and 7:20 on the Admissions one.",
-      "of": "af79ce8d",
+      "text": "The school does not list any before-school care. In the morning, the library opens at 7:30 a.m. The last morning buses leave their stops at 7:25.",
+      "of": "bc8fab3f",
       "at": [
         "charlotte-latin:coverage.flags[2].text"
       ],
-      "t": "La scuola non indica alcuna assistenza prima della scuola. Al mattino la biblioteca apre alle 7:30 a.m. La finestra mattutina dei bus termina alle 7:25 sulla pagina Transportation di Student Life e alle 7:20 su quella di Admissions."
+      "t": "La scuola non indica alcuna assistenza prima della scuola. Al mattino la biblioteca apre alle 7:30 a.m. Gli ultimi bus del mattino lasciano le loro fermate alle 7:25."
     },
     {
       "text": "Hawks’ Club bills PER SEMESTER, not per month — two charges a year, on 23 September and 20 January.",
@@ -1638,12 +1631,12 @@
       "t": "Tre modi per uscire"
     },
     {
-      "text": "Front carpool, back to Hawks’ Club, or the Lower School bus. The Hawks’ Club and Admissions pages put that bus at 4:30; the Student Life page says 4:45",
-      "of": "ae4a264e",
+      "text": "Front carpool, back to Hawks’ Club, or the Lower School activity bus at 4:30",
+      "of": "49dd1e05",
       "at": [
         "charlotte-latin:dayInside.rhythm[3].detail"
       ],
-      "t": "Carpool all'ingresso, ritorno all'Hawks' Club o il bus della Lower School. Le pagine Hawks' Club e Admissions indicano quel bus alle 4:30; la pagina Student Life dice 4:45"
+      "t": "Carpool all'ingresso, ritorno all'Hawks' Club o il bus delle attività della Lower School alle 4:30"
     },
     {
       "text": "The program, in the school’s words",
@@ -2074,12 +2067,12 @@
       "t": "**Talons è una vera rampa d'accesso allo sport**, concepito espressamente come vivaio per le squadre varsity Hawks."
     },
     {
-      "text": "**Activity-bus integration**, so after-school participation doesn’t strictly require a car at pickup. The later buses are at 5:30 and 6:00. The Lower School bus is at 4:30 on the Hawks’ Club and Admissions pages, and 4:45 on the Student Life page.",
-      "of": "2df8234b",
+      "text": "**Activity-bus integration**, so after-school participation doesn’t strictly require a car at pickup. The Lower School bus leaves at 4:30, and the later buses at 5:30 and 6:00.",
+      "of": "7069f0d2",
       "at": [
         "charlotte-latin:verdict.strengths[7]"
       ],
-      "t": "**Integrazione con i bus per le attività**, così la partecipazione al doposcuola non richiede necessariamente un'auto al ritiro. I bus successivi sono alle 5:30 e alle 6:00. Il bus della Lower School è alle 4:30 sulle pagine Hawks' Club e Admissions, e alle 4:45 sulla pagina Student Life."
+      "t": "**Integrazione con i bus per le attività**, così la partecipazione al doposcuola non richiede necessariamente un'auto al ritiro. Il bus della Lower School parte alle 4:30, e i successivi alle 5:30 e alle 6:00."
     },
     {
       "text": "**After-school care ends at grade 5.** There is no Middle or Upper School after-school care. The Middle School library closes at dismissal, which leaves athletics as the option after school.",
@@ -2138,28 +2131,28 @@
       "t": "**La scuola non dice se l'aiuto finanziario si applichi.** Elenca il doposcuola tra gli altri costi facoltativi, insieme al trasporto."
     },
     {
-      "text": "**The school’s pages give different dismissal times**, so confirm yours. Two pricing rows also break the pattern every other row follows.",
-      "of": "32a454de",
+      "text": "**Two pricing rows break the pattern** every other row follows, so confirm those prices.",
+      "of": "2980b14e",
       "at": [
         "charlotte-latin:verdict.watchouts[7]"
       ],
-      "t": "**Le pagine della scuola riportano orari di uscita diversi**, quindi verifica il tuo. Inoltre, due righe dei prezzi non seguono lo schema di tutte le altre."
+      "t": "**Due righe dei prezzi non seguono lo schema** di tutte le altre, quindi verifica quei prezzi."
     },
     {
-      "text": "What are our options for after-school supervision once our child reaches Middle School? Is there anything between dismissal (3:20 or 3:30) and the 5:30 activity bus?",
-      "of": "fc2df58e",
+      "text": "What are our options for after-school supervision once our child reaches Middle School? Is there anything between dismissal at 3:10 and the 5:30 activity bus?",
+      "of": "1c378bb6",
       "at": [
         "charlotte-latin:verdict.checklist[0]"
       ],
-      "t": "Quali opzioni abbiamo per la sorveglianza doposcuola quando nostro figlio arriva alla Middle School? C'è qualcosa tra l'uscita (3:20 o 3:30) e il bus delle attività delle 5:30?"
+      "t": "Quali opzioni abbiamo per la sorveglianza doposcuola quando nostro figlio arriva alla Middle School? C'è qualcosa tra l'uscita delle 3:10 e il bus delle attività delle 5:30?"
     },
     {
-      "text": "Please confirm the actual Grades 1–5 dismissal time — 2:55 or 3:05? Is the Lower School activity bus at 4:30 or 4:45? Your two Transportation pages disagree.",
-      "of": "710281ac",
+      "text": "Does the Lower School activity bus leave at 4:30 or 4:45? The bus FAQ says 4:30, and the Transportation page says 4:45.",
+      "of": "f464885b",
       "at": [
         "charlotte-latin:verdict.checklist[1]"
       ],
-      "t": "Confermate per favore l'effettivo orario di uscita delle Grades 1–5 — 2:55 o 3:05? Il bus delle attività della Lower School è alle 4:30 o alle 4:45? Le vostre due pagine Transportation non concordano."
+      "t": "Il bus delle attività della Lower School parte alle 4:30 o alle 4:45? Le FAQ dell'autobus indicano le 4:30, e la pagina Transportation le 4:45."
     },
     {
       "text": "Please confirm two pricing rows. For TK/K 1:30–4:30, is five days really $2,540 and four days $2,300? For Grades 1–5 2:55–4:30, is four days really $1,880, more than the $1,475 for five?",

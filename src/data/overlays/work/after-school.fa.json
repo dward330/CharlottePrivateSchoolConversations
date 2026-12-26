@@ -59,6 +59,8 @@
       "at": [
         "providence-day:coverage.rows[3].dismissal",
         "providence-day:coverage.rows[4].dismissal",
+        "charlotte-latin:coverage.rows[2].dismissal",
+        "charlotte-latin:coverage.rows[3].dismissal",
         "charlotte-country-day:coverage.rows[3].dismissal",
         "covenant-day:coverage.rows[2].dismissal"
       ],
@@ -1160,21 +1162,12 @@
       "t": "تعطیلی 1:30"
     },
     {
-      "text": "dismissal 2:55 or 3:05",
-      "of": "2b4e5d6d",
+      "text": "dismissal 2:55",
+      "of": "32ef5284",
       "at": [
         "charlotte-latin:coverage.rows[1].dismissal"
       ],
-      "t": "تعطیلی 2:55 یا 3:05"
-    },
-    {
-      "text": "dismissal 3:20 or 3:30",
-      "of": "14f6a2b4",
-      "at": [
-        "charlotte-latin:coverage.rows[2].dismissal",
-        "charlotte-latin:coverage.rows[3].dismissal"
-      ],
-      "t": "تعطیلی 3:20 یا 3:30"
+      "t": "تعطیلی 2:55"
     },
     {
       "text": "No care program — LS/MS library closes at dismissal",
@@ -1241,12 +1234,12 @@
       "t": "اتوبوس‌های فعالیت"
     },
     {
-      "text": "4:30 p.m. for Lower School on the Hawks’ Club and Admissions pages, and 4:45 p.m. on the Student Life page. The 5:30 and 6:00 p.m. buses are for Middle and Upper School",
-      "of": "65187986",
+      "text": "4:30 p.m. for Lower School. The 5:30 and 6:00 p.m. buses are for Middle and Upper School",
+      "of": "e6875275",
       "at": [
         "charlotte-latin:coverage.facts[2].text"
       ],
-      "t": "ساعت 4:30 p.m. برای Lower School در صفحه‌های Hawks’ Club و پذیرش، و 4:45 p.m. در صفحهٔ Student Life. اتوبوس‌های 5:30 و 6:00 p.m. برای Middle و Upper School هستند"
+      "t": "ساعت 4:30 p.m. برای Lower School. اتوبوس‌های 5:30 و 6:00 p.m. برای Middle و Upper School هستند"
     },
     {
       "text": "Fly Zone",
@@ -1265,28 +1258,28 @@
       "t": "یک برنامهٔ پولی نیست — اتاق انتظار خواهر و برادرها برای دانش‌آموزان کوچک‌تری که خواهر یا برادر بزرگ‌ترشان دیرتر تعطیل می‌شود"
     },
     {
-      "text": "Two Transportation pages",
-      "of": "025194ad",
+      "text": "Afternoon buses",
+      "of": "f0963455",
       "at": [
         "charlotte-latin:coverage.facts[4].label"
       ],
-      "t": "دو صفحهٔ حمل‌ونقل"
+      "t": "اتوبوس‌های بعدازظهر"
     },
     {
-      "text": "The Student Life page gives morning buses 7:00–7:25 a.m. Its afternoon times are 3:05 p.m. for grades 1–5 and 3:20 p.m. for Middle and Upper School. The Admissions page gives 7:00–7:20 a.m., 2:55 p.m. and 3:30 p.m.",
-      "of": "6989102f",
+      "text": "The TK and Kindergarten bus leaves at 1:30 p.m., when their day ends. Buses leave at 3:05 p.m. for grades 1–5 and 3:20 p.m. for Middle and Upper School, ten minutes after their classes end. TK and Kindergarten students in Hawks’ Club can take the 3:05 bus",
+      "of": "1c570600",
       "at": [
         "charlotte-latin:coverage.facts[4].text"
       ],
-      "t": "صفحهٔ Student Life ساعت اتوبوس‌های صبح را از 7:00 تا 7:25 a.m. می‌گوید. ساعت‌های بعدازظهر در آن 3:05 p.m. برای پایه‌های 1–5 و 3:20 p.m. برای Middle و Upper School است. صفحهٔ پذیرش این ساعت‌ها را می‌گوید: از 7:00 تا 7:20 a.m.، سپس 2:55 p.m. و 3:30 p.m."
+      "t": "اتوبوس TK و Kindergarten ساعت 1:30 p.m.، هنگام پایان روزشان، حرکت می‌کند. اتوبوس‌ها برای پایه‌های 1–5 ساعت 3:05 p.m. و برای Middle و Upper School ساعت 3:20 p.m. حرکت می‌کنند، ده دقیقه پس از پایان کلاس‌هایشان. دانش‌آموزان TK و Kindergarten که در Hawks’ Club هستند می‌توانند سوار اتوبوس 3:05 شوند"
     },
     {
-      "text": "The school’s two Transportation pages disagree, read 2026-11-22 (plan consistency4 LAT-T2). /student-life/transportation: morning 7:00–7:25; **3:05** for \"TK-K Hawks Club students and Grades 1-5\"; 3:20 for Flyzone, Middle and Upper School; Lower School activity bus 4:45. /admissions/transportation: 7:00–7:20; **2:55**; 3:30; 4:30. Both print bus departure times. Hawks’ Club uses 2:55 (the number the pricing table is built on) and a 4:30 bus. The bars are drawn from 2:55 and 3:20; no winner is picked. The 3:10 (a search snippet) and 3:25 in the July record are on neither page.",
-      "of": "7e6ff722",
+      "text": "Dismissal times come from the 2026–27 Bus Transportation FAQ (read 2026-12-25, plan transportlatin): Grades 1–5 at **2:55**, Middle and Upper School at **3:10**. Its bus times are 3:05 and 3:20, so the old \"2:55 or 3:05\" mixed the two. The Hawks’ Club page also says 2:55. The Student Life Transportation page still gives 4:45 for the Lower School activity bus, against 4:30 on the FAQ and Hawks’ Club; the user chose 4:30. The Admissions Transportation page is last year’s (2025-26 fees, 2:55 and 3:30), so it is no longer cited.",
+      "of": "ebe589fe",
       "at": [
         "charlotte-latin:coverage.flags[0].text"
       ],
-      "t": "دو صفحهٔ حمل‌ونقل مدرسه با هم ناسازگارند؛ بازخوانی در 2026-11-22 (plan consistency4 LAT-T2). نشانی /student-life/transportation این‌ها را می‌گوید: صبح از 7:00 تا 7:25؛ ساعت **3:05** برای \"TK-K Hawks Club students and Grades 1-5\"؛ ساعت 3:20 برای Flyzone و Middle و Upper School؛ اتوبوس فعالیت Lower School در 4:45. نشانی /admissions/transportation این‌ها را می‌گوید: از 7:00 تا 7:20؛ ساعت **2:55**؛ ساعت 3:30؛ ساعت 4:30. هر دو زمان حرکت اتوبوس را درج می‌کنند. Hawks’ Club از 2:55 (عددی که جدول قیمت بر پایهٔ آن ساخته شده) و اتوبوس 4:30 استفاده می‌کند. نمودارها بر پایهٔ 2:55 و 3:20 رسم شده‌اند؛ هیچ‌یک برگزیده نشده است. ساعت 3:10 (از گزیدهٔ نتایج جست‌وجو) و 3:25 در سابقهٔ ژوئیه در هیچ‌یک از دو صفحه نیست."
+      "t": "ساعت‌های تعطیلی از بخش پرسش‌های متداول Bus Transportation برای 2026–27 آمده‌اند (بازخوانی در 2026-12-25، plan transportlatin): پایه‌های 1–5 ساعت **2:55**، و Middle و Upper School ساعت **3:10**. ساعت اتوبوس‌ها در آن 3:05 و 3:20 است، پس عبارت قدیمی \"2:55 or 3:05\" این دو را با هم آمیخته بود. صفحهٔ Hawks’ Club هم می‌گوید 2:55. صفحهٔ حمل‌ونقل Student Life هنوز برای اتوبوس فعالیت Lower School ساعت 4:45 را می‌دهد، در برابر 4:30 در پرسش‌های متداول و Hawks’ Club؛ کاربر 4:30 را برگزید. صفحهٔ حمل‌ونقل پذیرش مربوط به سال گذشته است (هزینه‌های 2025-26، ساعت 2:55 و 3:30)، پس دیگر به آن استناد نمی‌شود."
     },
     {
       "text": "The school does not publish the cost of the full-day non-school-day program. Ask whether those days are included in the semester rate or billed on top.",
@@ -1297,12 +1290,12 @@
       "t": "مدرسه هزینهٔ برنامهٔ تمام‌روز در روزهای غیرتحصیلی را منتشر نمی‌کند. بپرسید که آیا آن روزها در نرخ نیم‌سالی گنجانده شده‌اند یا جداگانه صورت‌حساب می‌شوند."
     },
     {
-      "text": "The school does not list any before-school care. In the morning, the library opens at 7:30 a.m. The morning bus window ends at 7:25 on the Student Life Transportation page and 7:20 on the Admissions one.",
-      "of": "af79ce8d",
+      "text": "The school does not list any before-school care. In the morning, the library opens at 7:30 a.m. The last morning buses leave their stops at 7:25.",
+      "of": "bc8fab3f",
       "at": [
         "charlotte-latin:coverage.flags[2].text"
       ],
-      "t": "مدرسه از هیچ مراقبت پیش از مدرسه‌ای نام نمی‌برد. صبح‌ها کتابخانه در 7:30 a.m. باز می‌شود. پایان بازهٔ صبحگاهی اتوبوس در صفحهٔ حمل‌ونقل Student Life ساعت 7:25 و در صفحهٔ پذیرش ساعت 7:20 است."
+      "t": "مدرسه از هیچ مراقبت پیش از مدرسه‌ای نام نمی‌برد. صبح‌ها کتابخانه در 7:30 a.m. باز می‌شود. آخرین اتوبوس‌های صبح ساعت 7:25 از ایستگاه‌هایشان حرکت می‌کنند."
     },
     {
       "text": "Hawks’ Club bills PER SEMESTER, not per month — two charges a year, on 23 September and 20 January.",
@@ -1638,12 +1631,12 @@
       "t": "سه راه خروج"
     },
     {
-      "text": "Front carpool, back to Hawks’ Club, or the Lower School bus. The Hawks’ Club and Admissions pages put that bus at 4:30; the Student Life page says 4:45",
-      "of": "ae4a264e",
+      "text": "Front carpool, back to Hawks’ Club, or the Lower School activity bus at 4:30",
+      "of": "49dd1e05",
       "at": [
         "charlotte-latin:dayInside.rhythm[3].detail"
       ],
-      "t": "صف خودروی جلو، بازگشت به Hawks’ Club، یا اتوبوس Lower School. صفحه‌های Hawks’ Club و پذیرش ساعت این اتوبوس را 4:30 می‌گویند؛ صفحهٔ Student Life ساعت 4:45 را"
+      "t": "صف خودروی جلو، بازگشت به Hawks’ Club، یا اتوبوس فعالیت Lower School در ساعت 4:30"
     },
     {
       "text": "The program, in the school’s words",
@@ -2074,12 +2067,12 @@
       "t": "**Talons یک مسیر ورودی واقعی به ورزش است**، که صراحتاً به‌عنوان خوراک‌دهنده به تیم‌های varsity مدرسهٔ Hawks طراحی شده است."
     },
     {
-      "text": "**Activity-bus integration**, so after-school participation doesn’t strictly require a car at pickup. The later buses are at 5:30 and 6:00. The Lower School bus is at 4:30 on the Hawks’ Club and Admissions pages, and 4:45 on the Student Life page.",
-      "of": "2df8234b",
+      "text": "**Activity-bus integration**, so after-school participation doesn’t strictly require a car at pickup. The Lower School bus leaves at 4:30, and the later buses at 5:30 and 6:00.",
+      "of": "7069f0d2",
       "at": [
         "charlotte-latin:verdict.strengths[7]"
       ],
-      "t": "**یکپارچگی با اتوبوس فعالیت**، پس مشارکت در برنامهٔ پس از مدرسه لزوماً به داشتن خودرو در زمان تحویل نیاز ندارد. اتوبوس‌های دیرتر در 5:30 و 6:00 هستند. اتوبوس Lower School در صفحه‌های Hawks’ Club و پذیرش ساعت 4:30 و در صفحهٔ Student Life ساعت 4:45 است."
+      "t": "**یکپارچگی با اتوبوس فعالیت**، پس مشارکت در برنامهٔ پس از مدرسه لزوماً به داشتن خودرو در زمان تحویل نیاز ندارد. اتوبوس Lower School ساعت 4:30 و اتوبوس‌های دیرتر ساعت 5:30 و 6:00 حرکت می‌کنند."
     },
     {
       "text": "**After-school care ends at grade 5.** There is no Middle or Upper School after-school care. The Middle School library closes at dismissal, which leaves athletics as the option after school.",
@@ -2138,28 +2131,28 @@
       "t": "**مدرسه نمی‌گوید که آیا کمک‌هزینهٔ مالی شامل آن می‌شود یا نه.** برنامهٔ پس از مدرسه را در کنار دیگر هزینه‌های اختیاری خود، همراه با حمل‌ونقل، می‌آورد."
     },
     {
-      "text": "**The school’s pages give different dismissal times**, so confirm yours. Two pricing rows also break the pattern every other row follows.",
-      "of": "32a454de",
+      "text": "**Two pricing rows break the pattern** every other row follows, so confirm those prices.",
+      "of": "2980b14e",
       "at": [
         "charlotte-latin:verdict.watchouts[7]"
       ],
-      "t": "**صفحه‌های مدرسه زمان‌های تعطیلی متفاوتی می‌دهند**، پس زمان مربوط به خودتان را تأیید کنید. دو سطر قیمت نیز از الگویی که همهٔ سطرهای دیگر دارند پیروی نمی‌کنند."
+      "t": "**دو سطر قیمت از الگویی که همهٔ سطرهای دیگر دارند پیروی نمی‌کنند**، پس آن قیمت‌ها را تأیید کنید."
     },
     {
-      "text": "What are our options for after-school supervision once our child reaches Middle School? Is there anything between dismissal (3:20 or 3:30) and the 5:30 activity bus?",
-      "of": "fc2df58e",
+      "text": "What are our options for after-school supervision once our child reaches Middle School? Is there anything between dismissal at 3:10 and the 5:30 activity bus?",
+      "of": "1c378bb6",
       "at": [
         "charlotte-latin:verdict.checklist[0]"
       ],
-      "t": "گزینه‌های ما برای نظارت پس از مدرسه پس از رسیدن فرزندمان به Middle School چیست؟ آیا میان تعطیلی (3:20 یا 3:30) و اتوبوس فعالیت 5:30 چیزی هست؟"
+      "t": "گزینه‌های ما برای نظارت پس از مدرسه پس از رسیدن فرزندمان به Middle School چیست؟ آیا میان تعطیلی ساعت 3:10 و اتوبوس فعالیت 5:30 چیزی هست؟"
     },
     {
-      "text": "Please confirm the actual Grades 1–5 dismissal time — 2:55 or 3:05? Is the Lower School activity bus at 4:30 or 4:45? Your two Transportation pages disagree.",
-      "of": "710281ac",
+      "text": "Does the Lower School activity bus leave at 4:30 or 4:45? The bus FAQ says 4:30, and the Transportation page says 4:45.",
+      "of": "f464885b",
       "at": [
         "charlotte-latin:verdict.checklist[1]"
       ],
-      "t": "لطفاً زمان واقعی تعطیلی پایه‌های 1–5 را تأیید کنید — 2:55 یا 3:05؟ اتوبوس فعالیت Lower School در 4:30 است یا 4:45؟ دو صفحهٔ حمل‌ونقل شما با هم ناسازگارند."
+      "t": "آیا اتوبوس فعالیت Lower School ساعت 4:30 حرکت می‌کند یا 4:45؟ بخش پرسش‌های متداول اتوبوس می‌گوید 4:30، و صفحهٔ Transportation می‌گوید 4:45."
     },
     {
       "text": "Please confirm two pricing rows. For TK/K 1:30–4:30, is five days really $2,540 and four days $2,300? For Grades 1–5 2:55–4:30, is four days really $1,880, more than the $1,475 for five?",

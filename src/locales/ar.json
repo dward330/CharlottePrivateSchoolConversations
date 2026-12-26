@@ -1370,6 +1370,7 @@
       "pm": "مساءً",
       "notStated": "غير مذكور",
       "morningOnly": "صباحًا فقط",
+      "afternoonOnly": "بعد الظهر فقط",
       "askSchool": "اسأل المدرسة"
     },
     "legend": {
@@ -1382,7 +1383,11 @@
       "onRoutes": "على خطوط الحافلات",
       "withStop": "حي فيه محطة",
       "both": "كلاهما",
-      "atSchool": "في المدرسة: وقتا الوصول والمغادرة"
+      "atSchool": "في المدرسة: وقتا الوصول والمغادرة",
+      "leavesStop": "مغادرة الحافلة محطتك",
+      "leavesSchool": "مغادرة الحافلة المدرسة",
+      "reachesSchool": "وقت وصول حافلة الصباح إلى المدرسة",
+      "reachesStop": "وقت وصول الحافلة إلى محطتك"
     },
     "yourStop": "محطتك",
     "routes_zero": "{{count}} خط",
@@ -1426,6 +1431,44 @@
         "askSchool": "الصعود عند {{pickup}}. ووقت النزول بعد الظهر غير واضح، فاسأل المدرسة.",
         "pickup": "الصعود عند {{pickup}}.",
         "dropoff": "النزول عند {{dropoff}}."
+      }
+    },
+    "departures": {
+      "yourRider": "الراكب",
+      "allGrades": "جميع الصفوف",
+      "routeAndStop": "الخط والمحطة",
+      "atSchool": "في المدرسة",
+      "morning": "الصباح",
+      "morningSub": "تغادر المحطة صباحًا",
+      "dismissal": "نهاية الدوام",
+      "dismissalSub": "تغادر المدرسة مساءً",
+      "activity": "حافلات الأنشطة",
+      "activitySub": "تغادر المدرسة مساءً",
+      "tally_zero": "لا محطات",
+      "tally_one": "محطة واحدة",
+      "tally_two": "محطتان",
+      "tally_few": "⁨{{count}}⁩ محطات",
+      "tally_many": "⁨{{count}}⁩ محطة",
+      "tally_other": "⁨{{count}}⁩ محطة",
+      "tallyMorning_zero": "لا محطات",
+      "tallyMorning_one": "محطة واحدة",
+      "tallyMorning_two": "محطتان، الحافلة الأبكر أولًا",
+      "tallyMorning_few": "⁨{{count}}⁩ محطات، الحافلة الأبكر أولًا",
+      "tallyMorning_many": "⁨{{count}}⁩ محطة، الحافلة الأبكر أولًا",
+      "tallyMorning_other": "⁨{{count}}⁩ محطة، الحافلة الأبكر أولًا",
+      "shared_zero": "لا محطات",
+      "shared_one": "محطة واحدة",
+      "shared_two": "المحطتان كلتاهما",
+      "shared_few": "جميع المحطات وعددها ⁨{{count}}⁩",
+      "shared_many": "جميع المحطات وعددها ⁨{{count}}⁩",
+      "shared_other": "جميع المحطات وعددها ⁨{{count}}⁩",
+      "sharedSub": "الحافلات نفسها كل يوم",
+      "hint": "الوصلة التي تعبر عمودًا فارغًا تعني أنه لا توجد حافلة في ذلك الوقت.",
+      "sr": {
+        "stop": "الخط {{route}}، {{stop}}.",
+        "leavesStop": "وقت مغادرة هذه المحطة: {{times}}.",
+        "leavesSchool": "وقت مغادرة المدرسة: {{times}}.",
+        "timeFor": "{{time}} لـ {{grades}}"
       }
     },
     "places": {

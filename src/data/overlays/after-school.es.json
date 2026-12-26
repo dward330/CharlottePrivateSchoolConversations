@@ -51,6 +51,8 @@
       "at": [
         "providence-day:coverage.rows[3].dismissal",
         "providence-day:coverage.rows[4].dismissal",
+        "charlotte-latin:coverage.rows[2].dismissal",
+        "charlotte-latin:coverage.rows[3].dismissal",
         "charlotte-country-day:coverage.rows[3].dismissal",
         "covenant-day:coverage.rows[2].dismissal"
       ]
@@ -1018,18 +1020,10 @@
       ]
     },
     {
-      "t": "salida 2:55 o 3:05",
-      "of": "2b4e5d6d",
+      "t": "salida 2:55",
+      "of": "32ef5284",
       "at": [
         "charlotte-latin:coverage.rows[1].dismissal"
-      ]
-    },
-    {
-      "t": "salida 3:20 o 3:30",
-      "of": "14f6a2b4",
-      "at": [
-        "charlotte-latin:coverage.rows[2].dismissal",
-        "charlotte-latin:coverage.rows[3].dismissal"
       ]
     },
     {
@@ -1089,8 +1083,8 @@
       ]
     },
     {
-      "t": "4:30 p.m. para Lower School en las páginas de Hawks’ Club y de Admissions, y 4:45 p.m. en la página de Student Life. Los autobuses de las 5:30 y las 6:00 p.m. son para Middle y Upper School",
-      "of": "65187986",
+      "t": "4:30 p.m. para Lower School. Los autobuses de las 5:30 y las 6:00 p.m. son para Middle y Upper School",
+      "of": "e6875275",
       "at": [
         "charlotte-latin:coverage.facts[2].text"
       ]
@@ -1110,22 +1104,22 @@
       ]
     },
     {
-      "t": "Dos páginas de Transportation",
-      "of": "025194ad",
+      "t": "Autobuses de la tarde",
+      "of": "f0963455",
       "at": [
         "charlotte-latin:coverage.facts[4].label"
       ]
     },
     {
-      "t": "La página de Student Life da autobuses matutinos de 7:00–7:25 a.m. Sus horas de la tarde son las 3:05 p.m. para los grados 1–5 y las 3:20 p.m. para Middle y Upper School. La página de Admissions da 7:00–7:20 a.m., 2:55 p.m. y 3:30 p.m.",
-      "of": "6989102f",
+      "t": "El autobús de TK y Kindergarten sale a la 1:30 p.m., cuando termina su día. Los autobuses salen a las 3:05 p.m. para los grados 1–5 y a las 3:20 p.m. para Middle y Upper School, diez minutos después de que terminan sus clases. Los estudiantes de TK y Kindergarten en Hawks’ Club pueden tomar el autobús de las 3:05",
+      "of": "1c570600",
       "at": [
         "charlotte-latin:coverage.facts[4].text"
       ]
     },
     {
-      "t": "Las dos páginas de Transportation del colegio no coinciden (consultadas el 2026-11-22, plan consistency4 LAT-T2). /student-life/transportation: mañana 7:00–7:25; **3:05** para \"TK-K Hawks Club students and Grades 1-5\"; 3:20 para Flyzone, Middle y Upper School; autobús de actividades de Lower School a las 4:45. /admissions/transportation: 7:00–7:20; **2:55**; 3:30; 4:30. Ambas imprimen horas de salida de los autobuses. Hawks’ Club usa las 2:55 (la cifra sobre la que está construida la tabla de precios) y un autobús a las 4:30. Las barras se trazan a partir de las 2:55 y las 3:20; no se elige ninguna de las dos versiones. Las 3:10 (de un fragmento de búsqueda) y las 3:25 del registro de julio no figuran en ninguna de las dos páginas.",
-      "of": "7e6ff722",
+      "t": "Las horas de salida vienen de las preguntas frecuentes de Bus Transportation 2026–27 (consultadas el 2026-12-25, plan transportlatin): grados 1–5 a las **2:55**, Middle y Upper School a las **3:10**. Sus horas de autobús son 3:05 y 3:20, así que el antiguo \"2:55 or 3:05\" mezclaba las dos. La página de Hawks’ Club también dice 2:55. La página de Transportation de Student Life todavía da 4:45 para el autobús de actividades de Lower School, frente a las 4:30 de las preguntas frecuentes y de Hawks’ Club; el usuario eligió 4:30. La página de Transportation de Admissions es del año pasado (tarifas de 2025-26, 2:55 y 3:30), así que ya no se cita.",
+      "of": "ebe589fe",
       "at": [
         "charlotte-latin:coverage.flags[0].text"
       ]
@@ -1138,8 +1132,8 @@
       ]
     },
     {
-      "t": "El colegio no menciona ningún cuidado antes de clases. Por la mañana, la biblioteca abre a las 7:30 a.m. La franja matutina de los autobuses termina a las 7:25 en la página de Transportation de Student Life y a las 7:20 en la de Admissions.",
-      "of": "af79ce8d",
+      "t": "El colegio no menciona ningún cuidado antes de clases. Por la mañana, la biblioteca abre a las 7:30 a.m. Los últimos autobuses de la mañana salen de sus paradas a las 7:25.",
+      "of": "bc8fab3f",
       "at": [
         "charlotte-latin:coverage.flags[2].text"
       ]
@@ -1438,8 +1432,8 @@
       ]
     },
     {
-      "t": "Carpool delantero, vuelta a Hawks’ Club o el autobús de Lower School. Las páginas de Hawks’ Club y de Admissions sitúan ese autobús a las 4:30; la página de Student Life dice 4:45",
-      "of": "ae4a264e",
+      "t": "Carpool delantero, vuelta a Hawks’ Club o el autobús de actividades de Lower School a las 4:30",
+      "of": "49dd1e05",
       "at": [
         "charlotte-latin:dayInside.rhythm[3].detail"
       ]
@@ -1823,8 +1817,8 @@
       ]
     },
     {
-      "t": "**Integración con los autobuses de actividades**, de modo que participar en el programa extraescolar no exige estrictamente tener coche a la hora de recoger. Los autobuses más tardíos salen a las 5:30 y las 6:00. El autobús de Lower School es a las 4:30 en las páginas de Hawks’ Club y de Admissions, y a las 4:45 en la página de Student Life.",
-      "of": "2df8234b",
+      "t": "**Integración con los autobuses de actividades**, de modo que participar en el programa extraescolar no exige estrictamente tener coche a la hora de recoger. El autobús de Lower School sale a las 4:30, y los más tardíos a las 5:30 y las 6:00.",
+      "of": "7069f0d2",
       "at": [
         "charlotte-latin:verdict.strengths[7]"
       ]
@@ -1879,22 +1873,22 @@
       ]
     },
     {
-      "t": "**Las páginas del colegio dan horas de salida distintas**, así que confirme la suya. Además, dos filas de precios rompen el patrón que siguen todas las demás.",
-      "of": "32a454de",
+      "t": "**Dos filas de precios rompen el patrón** que siguen todas las demás, así que confirme esos precios.",
+      "of": "2980b14e",
       "at": [
         "charlotte-latin:verdict.watchouts[7]"
       ]
     },
     {
-      "t": "¿Qué opciones tenemos para la supervisión extraescolar cuando nuestro hijo llegue a Middle School? ¿Hay algo entre la salida (3:20 o 3:30) y el autobús de actividades de las 5:30?",
-      "of": "fc2df58e",
+      "t": "¿Qué opciones tenemos para la supervisión extraescolar cuando nuestro hijo llegue a Middle School? ¿Hay algo entre la salida a las 3:10 y el autobús de actividades de las 5:30?",
+      "of": "1c378bb6",
       "at": [
         "charlotte-latin:verdict.checklist[0]"
       ]
     },
     {
-      "t": "Por favor confirmen la hora real de salida de los grados 1–5 — ¿2:55 o 3:05? ¿El autobús de actividades de Lower School es a las 4:30 o a las 4:45? Sus dos páginas de Transportation no coinciden.",
-      "of": "710281ac",
+      "t": "¿El autobús de actividades de Lower School sale a las 4:30 o a las 4:45? Las preguntas frecuentes del autobús dicen 4:30, y la página Transportation dice 4:45.",
+      "of": "f464885b",
       "at": [
         "charlotte-latin:verdict.checklist[1]"
       ]

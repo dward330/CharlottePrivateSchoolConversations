@@ -1170,6 +1170,7 @@
       "pm": "दोपहर बाद",
       "notStated": "उल्लेख नहीं",
       "morningOnly": "केवल सुबह",
+      "afternoonOnly": "केवल दोपहर बाद",
       "askSchool": "स्कूल से पूछें"
     },
     "legend": {
@@ -1182,7 +1183,11 @@
       "onRoutes": "बस रूट पर",
       "withStop": "मोहल्ला जहाँ स्टॉप है",
       "both": "दोनों",
-      "atSchool": "स्कूल में: पहुँचने और निकलने का समय"
+      "atSchool": "स्कूल में: पहुँचने और निकलने का समय",
+      "leavesStop": "बस आपके स्टॉप से निकलती है",
+      "leavesSchool": "बस स्कूल से निकलती है",
+      "reachesSchool": "सुबह की बस के स्कूल पहुँचने का समय",
+      "reachesStop": "बस के आपके स्टॉप पर पहुँचने का समय"
     },
     "yourStop": "आपका स्टॉप",
     "routes_one": "{{count}} रूट",
@@ -1210,6 +1215,32 @@
         "askSchool": "सुबह बस {{pickup}} पर। दोपहर बाद की वापसी साफ़ नहीं है, स्कूल से पूछें।",
         "pickup": "सुबह बस {{pickup}} पर।",
         "dropoff": "वापसी {{dropoff}} पर।"
+      }
+    },
+    "departures": {
+      "yourRider": "आपकी सवारी",
+      "allGrades": "सभी कक्षाएँ",
+      "routeAndStop": "रूट और स्टॉप",
+      "atSchool": "स्कूल में",
+      "morning": "सुबह",
+      "morningSub": "स्टॉप से निकलती है, a.m.",
+      "dismissal": "छुट्टी के समय",
+      "dismissalSub": "स्कूल से, p.m.",
+      "activity": "गतिविधि बसें",
+      "activitySub": "स्कूल से, p.m.",
+      "tally_one": "{{count}} स्टॉप",
+      "tally_other": "{{count}} स्टॉप",
+      "tallyMorning_one": "{{count}} स्टॉप",
+      "tallyMorning_other": "{{count}} स्टॉप, जहाँ बस पहले निकलती है वह ऊपर",
+      "shared_one": "{{count}} स्टॉप",
+      "shared_other": "सभी {{count}} स्टॉप",
+      "sharedSub": "हर दिन वही बसें",
+      "hint": "खाली कॉलम से गुज़रती रेखा का मतलब है कि उस समय कोई बस नहीं है।",
+      "sr": {
+        "stop": "रूट {{route}}, {{stop}}।",
+        "leavesStop": "इस स्टॉप से निकलने का समय: {{times}}।",
+        "leavesSchool": "स्कूल से निकलने का समय: {{times}}।",
+        "timeFor": "{{grades}} के लिए {{time}}"
       }
     },
     "places": {

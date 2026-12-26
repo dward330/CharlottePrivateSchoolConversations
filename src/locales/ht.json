@@ -1170,6 +1170,7 @@
       "pm": "PM",
       "notStated": "PA ENDIKE",
       "morningOnly": "MATEN SÈLMAN",
+      "afternoonOnly": "APRÈMIDI SÈLMAN",
       "askSchool": "MANDE LEKÒL LA"
     },
     "legend": {
@@ -1182,7 +1183,11 @@
       "onRoutes": "sou wout bis yo",
       "withStop": "katye ki gen yon arè",
       "both": "toulède",
-      "atSchool": "nan lekòl la: lè bis la rive ak lè li pati"
+      "atSchool": "nan lekòl la: lè bis la rive ak lè li pati",
+      "leavesStop": "bis la kite arè ou a",
+      "leavesSchool": "bis la kite lekòl la",
+      "reachesSchool": "lè bis maten an rive lekòl la",
+      "reachesStop": "lè bis la rive nan arè ou a"
     },
     "yourStop": "Arè ou a",
     "routes_one": "{{count}} wout",
@@ -1210,6 +1215,32 @@
         "askSchool": "Bis la pran elèv a {{pickup}}. Lè retou aprèmidi a pa klè, mande lekòl la.",
         "pickup": "Bis la pran elèv a {{pickup}}.",
         "dropoff": "Bis la depoze elèv a {{dropoff}}."
+      }
+    },
+    "departures": {
+      "yourRider": "Pasaje ou a",
+      "allGrades": "Tout klas yo",
+      "routeAndStop": "Wout ak arè",
+      "atSchool": "Nan lekòl la",
+      "morning": "Maten",
+      "morningSub": "kite arè ou a, a.m.",
+      "dismissal": "Fen jounen an",
+      "dismissalSub": "kite lekòl la, p.m.",
+      "activity": "Aktivite",
+      "activitySub": "kite lekòl la, p.m.",
+      "tally_one": "{{count}} arè",
+      "tally_other": "{{count}} arè",
+      "tallyMorning_one": "{{count}} arè",
+      "tallyMorning_other": "{{count}} arè, bis ki pi bonè a an premye",
+      "shared_one": "{{count}} arè",
+      "shared_other": "Tout {{count}} arè yo",
+      "sharedSub": "Menm bis yo chak jou",
+      "hint": "Yon liy ki travèse yon kolòn vid vle di pa gen bis a lè sa a.",
+      "sr": {
+        "stop": "Wout {{route}}, {{stop}}.",
+        "leavesStop": "Li kite arè sa a a {{times}}.",
+        "leavesSchool": "Li kite lekòl la a {{times}}.",
+        "timeFor": "{{time}} pou {{grades}}"
       }
     },
     "places": {
