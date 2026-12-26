@@ -184,8 +184,10 @@ function GridBody({ data }: { data: GlanceGridCard }) {
                 )}
               </span>
             </div>
-            <div className="sg-fig">{c.status === 'notStated' ? <NotStatedChip /> : <Figure value={c.value} />}</div>
-            <p className="ls-cell-text">{localizeMoneyText(c.text)}</p>
+            <div className="ls-cell-body">
+              <div className="sg-fig">{c.status === 'notStated' ? <NotStatedChip /> : <Figure value={c.value} />}</div>
+              <p className="ls-cell-text">{localizeMoneyText(c.text)}</p>
+            </div>
           </div>
         ))}
       </div>

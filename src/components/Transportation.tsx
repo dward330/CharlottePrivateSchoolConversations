@@ -467,18 +467,20 @@ function GridBody({ data }: { data: TransportGridCard }) {
               </span>
               <span className="ls-cell-title">{localizeMoneyText(c.title)}</span>
             </div>
-            {c.status === 'notStated' ? (
-              <div className="sg-fig">
-                <NotStatedChip />
-              </div>
-            ) : (
-              c.value !== undefined && (
+            <div className="ls-cell-body">
+              {c.status === 'notStated' ? (
                 <div className="sg-fig">
-                  <Figure value={c.value} />
+                  <NotStatedChip />
                 </div>
-              )
-            )}
-            <p className="ls-cell-text">{localizeMoneyText(c.text)}</p>
+              ) : (
+                c.value !== undefined && (
+                  <div className="sg-fig">
+                    <Figure value={c.value} />
+                  </div>
+                )
+              )}
+              <p className="ls-cell-text">{localizeMoneyText(c.text)}</p>
+            </div>
           </div>
         ))}
       </div>
