@@ -29,7 +29,7 @@ export function CompareCourseRows({ cols }: { cols: Col[] }) {
               c.state === 'yes' ? { state: 'yes', divs: c.divs, tip: [] } : { state: c.state, tip: [] }
             const flags = c.state === 'na' ? undefined : c
             base.tip = [
-              ...stateTip(t, lang, base, label, s.name, topic),
+              ...stateTip(t, base, label, s.name, topic),
               ...unknownDivTips(t, s.name, flags?.unknownDivs),
               ...(flags?.notPublishedDivs ?? []).map((d) =>
                 t('compare.courses.tipNotPublished', { school: s.name, division: t(DIV_NAME_KEY[d]) }),

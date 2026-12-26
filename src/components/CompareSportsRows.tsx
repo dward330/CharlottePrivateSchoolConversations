@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import type { TFunction } from 'i18next'
+import { listText } from '../lib/format.ts'
 import { comparableSchools, brandOf } from '../lib/manifest.ts'
 import { sportsProgram, type Level } from '../data/sportsProgram.ts'
 import { buildSportsMatrix, type GenderMark, type SportCell } from '../lib/sportsMatrix.ts'
@@ -24,8 +25,7 @@ const LEVELS: Level[] = ['V', 'JV', 'MS']
 const MARK_KEY: Record<GenderMark, string> = { B: 'boysShort', G: 'girlsShort', CO: 'coed' }
 const WHO_KEY: Record<GenderMark, string> = { B: 'tipWho_boys', G: 'tipWho_girls', CO: 'tipWho_coed' }
 
-function YesTip({ cell, sport, school, t, lang }: { cell: SportCell; sport: string; school: string; t: TFunction; lang: string }) {
-  const list = new Intl.ListFormat(lang, { type: 'conjunction' })
+function YesTip({ cell, sport, school, t }: { cell: SportCell; sport: string; school: string; t: TFunction }) {
   const present = LEVELS.filter((l) => cell[l])
   const unstated = present.some((l) => cell[l]!.unstated)
   return (
@@ -40,7 +40,7 @@ function YesTip({ cell, sport, school, t, lang }: { cell: SportCell; sport: stri
             {marks.length
               ? t('compare.sportsMatrix.tipLevel', {
                   level,
-                  who: list.format(marks.map((m) => t(`compare.sportsMatrix.${WHO_KEY[m]}`))),
+                  who: listText(marks.map((m) => t(`compare.sportsMatrix.${WHO_KEY[m]}`))),
                 })
               : t('compare.sportsMatrix.tipLevelOnly', { level })}
           </span>
@@ -134,7 +134,7 @@ export function CompareSportsRows({ cols }: { cols: { slug: string; name: string
                         <span className="tip-body">{t('compare.sportsMatrix.tipNa', { school: s.name })}</span>
                       </>
                     ) : cell ? (
-                      <YesTip cell={cell} sport={sport} school={s.name} t={t} lang={lang} />
+                      <YesTip cell={cell} sport={sport} school={s.name} t={t} />
                     ) : (
                       <>
                         <span className="tip-kind">{t('compare.sportsMatrix.tipKindNo')}</span>

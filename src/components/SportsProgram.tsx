@@ -12,12 +12,11 @@
 // silently guessed at.
 
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { number, winPct, localizeMoneyText, isolateFigures, keepSeasonsWhole, stripBidiMarks, findMatches } from '../lib/format.ts'
+import { listText, number, winPct, localizeMoneyText, isolateFigures, keepSeasonsWhole, stripBidiMarks, findMatches } from '../lib/format.ts'
 import { SHOW_TO_VERIFY } from '../lib/toVerify.ts'
 import type { PipelineCounts } from '../lib/pipeline.ts'
 import { assetUrl } from '../lib/asset.ts'
 import { useTranslation } from 'react-i18next'
-import i18n from '../lib/i18n.ts'
 import { SourceRow } from './SourceRow.tsx'
 import { DepthChip, DepthLegend } from './DepthChip.tsx'
 import { PhotoViewer, PhotoZoomButton, type ViewerPhoto } from './PhotoViewer.tsx'
@@ -162,9 +161,8 @@ function barPeriodText(period: WinBar['period'], t: ReturnType<typeof useTransla
   const seasons = all.filter((s) => !skip.has(s)).map(keepSeasonsWhole)
   if (seasons.length === 1) return t('sports.barPeriodOne', { season: seasons[0] })
   if (!skip.size) return t('sports.barPeriodSpan', { from: seasons[0], to: seasons.at(-1), count: seasons.length })
-  const lang = i18n.resolvedLanguage ?? i18n.language ?? 'en'
   return t('sports.barPeriodList', {
-    seasons: new Intl.ListFormat(lang, { type: 'conjunction' }).format(seasons),
+    seasons: listText(seasons),
     count: seasons.length,
   })
 }
@@ -200,12 +198,11 @@ function cupHeadlineText(stats: CupHeadline, t: ReturnType<typeof useTranslation
   // The same best place in more than one season names every one of them, joined
   // in the reader's language (a separate key, so each locale phrases a list).
   if (bestFinishSeasons.length > 1) {
-    const lang = i18n.resolvedLanguage ?? i18n.language ?? 'en'
     return t('sports.cup.headlineNeverTied', {
       place,
       association: bestFinish.association,
       classification: bestFinish.classification,
-      seasons: new Intl.ListFormat(lang, { type: 'conjunction' }).format(bestFinishSeasons),
+      seasons: listText(bestFinishSeasons),
     })
   }
   return t('sports.cup.headlineNever', {

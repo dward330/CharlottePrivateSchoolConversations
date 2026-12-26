@@ -1,5 +1,6 @@
 import { useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
+import { listText } from '../lib/format.ts'
 import { comparableSchools } from '../lib/manifest.ts'
 import { sortRowsByLabel, type MatrixCell, type MatrixDisplayGroup } from '../lib/compareMatrix.ts'
 import { CompareMatrixRows, stateTip, useLang } from './CompareMatrixRows.tsx'
@@ -20,7 +21,6 @@ export function CompareClubsRows({ cols }: { cols: Col[] }) {
   const groups = useMemo<MatrixDisplayGroup[]>(() => {
     // The school's own labels, localized, by category index.
     const labelsOf = (slug: string) => clubCatalog(slug, lang)?.categories.map((c) => c.full) ?? []
-    const list = new Intl.ListFormat(lang, { type: 'conjunction' })
     const rows = sortRowsByLabel(
       CLUBS.rows.map((row) => {
         const label = t(`compare.clubs.row_${row.key}`)
@@ -36,16 +36,16 @@ export function CompareClubsRows({ cols }: { cols: Col[] }) {
             const sub = [...new Set(subLabels)].join(' · ')
             const cell: MatrixCell = { state: 'yes', sub, tip: [] }
             cell.tip = [
-              ...stateTip(t, lang, cell, label, s.name, topic),
-              ...(c.clubs?.length ? [t('compare.clubs.tipClubs', { clubs: list.format(c.clubs) })] : []),
+              ...stateTip(t, cell, label, s.name, topic),
+              ...(c.clubs?.length ? [t('compare.clubs.tipClubs', { clubs: listText(c.clubs) })] : []),
               ...(c.quotes ?? []).map((q) => t('compare.clubs.tipQuoted', { quote: q })),
-              t('compare.clubs.tipGroupsAs', { school: s.name, labels: list.format(own) }),
+              t('compare.clubs.tipGroupsAs', { school: s.name, labels: listText(own) }),
             ]
             cells[s.slug] = cell
           } else {
             const cell: MatrixCell = { state: c.state, tip: [] }
-            cell.tip = stateTip(t, lang, cell, label, s.name, topic)
-            if (c.state === 'notListed') cell.tip.push(t('compare.clubs.tipGroupsAs', { school: s.name, labels: list.format(own) }))
+            cell.tip = stateTip(t, cell, label, s.name, topic)
+            if (c.state === 'notListed') cell.tip.push(t('compare.clubs.tipGroupsAs', { school: s.name, labels: listText(own) }))
             cells[s.slug] = cell
           }
         }

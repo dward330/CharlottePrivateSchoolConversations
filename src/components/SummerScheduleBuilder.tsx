@@ -31,6 +31,7 @@ import {
   dayOfMonth,
   hourLabel,
   hourRange,
+  listText,
   localizeMoneyText,
   longDate,
   money,
@@ -180,15 +181,6 @@ type LunchWords = {
   label: (id: string | null) => string
 }
 
-/** The listed weekdays of a plan, joined the locale's way: "Monday, May 31". */
-function listJoin(lang: string, items: string[]): string {
-  try {
-    return new Intl.ListFormat(lang, { style: 'long', type: 'conjunction' }).format(items)
-  } catch {
-    return items.join(', ')
-  }
-}
-
 /**
  * The also-offered count badge (plan othersessions): `+N`, N being how many
  * other sessions offer the same camp. Its button's aria-label carries the tip.
@@ -209,7 +201,7 @@ export function ScheduleBuilderBody({
   slug?: string
   schoolName?: string
 }) {
-  const { t, i18n } = useTranslation()
+  const { t } = useTranslation()
   const sb = program.scheduleBuilder!
   const catalog = program.catalog!
   const basis = sb.basis ?? 'grade'
@@ -341,7 +333,7 @@ export function ScheduleBuilderBody({
       case 'bridgeCare':
         return t(`${B}note_bridgeCare`, { hours: hourRange(h.lunchStart, h.lunchEnd) })
       case 'shortWeek':
-        return t(`${B}note_shortWeek`, { count: issue.days, days: listJoin(i18n.language, issue.offDates.map(dayDateLabel)) })
+        return t(`${B}note_shortWeek`, { count: issue.days, days: listText(issue.offDates.map(dayDateLabel)) })
       case 'audition':
         return t(`${B}note_audition`, { camp: short(issue.id) })
       case 'girlsOnly':
@@ -617,7 +609,7 @@ function SessionPicker({
   short: (id: number) => string
   sesDates: (n: number) => string
 }) {
-  const { t, i18n } = useTranslation()
+  const { t } = useTranslation()
   const w = st.session
   const ses = sb.season.sessions.find((s) => s.n === w)!
   const norm = (s: string) => stripBidiMarks(s).toLowerCase()
@@ -755,7 +747,7 @@ function SessionPicker({
                 }
                 const other = also.get(c.id) ?? []
                 const tip = other.length
-                  ? t(`${B}alsoTip`, { count: other.length, sessions: listJoin(i18n.language, other.map(String)) })
+                  ? t(`${B}alsoTip`, { count: other.length, sessions: listText(other.map(String)) })
                   : ''
                 return (
                   <tr key={c.id} role="row" className={mine ? 'is-selected' : undefined}>
