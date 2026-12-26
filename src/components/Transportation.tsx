@@ -37,6 +37,7 @@
 import { useEffect, useId, useRef, useState, type ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
 import { localizeMoneyText } from '../lib/format.ts'
+import { useMediaQuery } from '../lib/useMediaQuery.ts'
 import { useRoutesLayout } from '../lib/useRoutesLayout.ts'
 import {
   CellSvg,
@@ -354,7 +355,9 @@ function TimedRoutes({
   // This component outlives a move between schools, so a pick must be one of ours.
   const place = hasPicker ? neighborhood.find((s) => s.id === picked) : undefined
   const pick = place?.id ?? null
-  const scrolls = scrollsInPlace(layout, routeCount)
+  // A phone held sideways is wide enough for the scroll box but too short for it.
+  const tallEnough = useMediaQuery('(min-height: 501px)')
+  const scrolls = tallEnough && scrollsInPlace(layout, routeCount)
   const box = useRef<HTMLDivElement>(null)
   // A picked stop's first bus may sit below the scroll box's edge, so bring it to the top.
   // Only the box moves, never the page. A group's first route brings its heading with it.
@@ -388,7 +391,13 @@ function TimedRoutes({
       )}
       {scrolls && (
         <p className="text-muted ls-staff-count" id={`${headId}-scroll`}>
-          {t('transportation.routesScroll', { count: routeCount })}
+          {place
+            ? t('transportation.routesScrollPick', {
+                count: groups.reduce((n, g) => n + g.rows.filter((r) => serves(r, pick)).length, 0),
+                total: routeCount,
+                stop: place.name,
+              })
+            : t('transportation.routesScroll', { count: routeCount })}
         </p>
       )}
       <div

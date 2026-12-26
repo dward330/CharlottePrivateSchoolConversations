@@ -258,6 +258,8 @@ Every run, before any research:
   `project/Transportation & Carpool Section.dc.html`,
   `project/Transportation & Carpool Section - Route States.dc.html`,
   `project/Transportation & Carpool Section - Charlotte Latin.dc.html` (wide and narrow),
+  `project/Transportation & Carpool Section - Charlotte Catholic.dc.html` (route lines that scroll in
+  place on a wide card),
   `project/Pickup Areas Visual Options.dc.html` (**Option B only**) and
   `project/Service Area Map Draft.dc.html` (**look and layout, never positions**; read it wide and
   narrow), so the run builds from the current approved design. On the section page, read the Bus Routes & Stops card at three

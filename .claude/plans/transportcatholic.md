@@ -304,9 +304,9 @@ Nothing below runs until they confirm the wording. For every bug that review fin
 
 ### Phase 2 — Every other locale
 
-1. **Chrome:** two keys, `transportation.routesScroll_one` and `transportation.routesScroll_other`, in the
+1. **Chrome:** four keys, `transportation.routesScroll_one` / `_other` and `routesScrollPick_one` / `_other`, in the
    nine catalogs besides `en.json` (added after the English build, for the scrolling route list). Use each
-   locale's own plural forms, and match its wording for `glance.entriesScroll` and `transportation.routes`.
+   locale's own plural forms, and match its wording for `glance.entriesScroll`, `transportation.routes` and `transportation.stopTally`.
 2. **Prose**, for each `PROSE_TRANSLATED` locale (`es bn ht te fr fa it hi ar`), by stamp from a fresh
    extract: `transportation`, plus the changed units of `financial-aid-report`. Method:
    `.claude/docs/prose-translation-architecture.md` and `src/data/overlays/NOTES.md`.
@@ -391,7 +391,7 @@ None.
 
 ### Phase 1 — English (2026-12-26)
 
-Built as planned, on the approved route lines, with no component, CSS or design change. Where the build differs from the plan's text:
+Built as planned, on the approved route lines. The first build changed no component, CSS or design; the scrolling list below came later. Where the build differs from the plan's text:
 
 - **The bus count is worded differently.** Step 3 drafted "nine buses stop at the school". Ten do: Bus 8-B also stops there on its
   way to St. Gabriel. The page says nine buses take students to and from school (review pass 1, #1).
@@ -410,6 +410,7 @@ the routes card was 2,210px tall on a computer, so its bus rows now scroll in pl
 - Route lines of more than 12 routes (`SCROLL_MIN`, `scrollsInPlace()` in `src/data/transportationRoutes.ts`) sit in Learning
   Support's scroll box under a count caption, in a card wider than 570px. The card is 884px tall. Only Charlotte Catholic changes.
 - The picker and legend stay above the box. Picking a stop brings its first bus to the top of the box, and the page does not move.
+  The line above the box then gives the count for that stop, because its afternoon bus can sit further down.
 - A phone, a phone held sideways (500px tall or less) and a printed page show every route.
 - Designed first on a new page, *Transportation & Carpool Section - Charlotte Catholic*, then built to it.
 
@@ -434,4 +435,15 @@ the routes card was 2,210px tall on a computer, so its bus rows now scroll in pl
 - #2 (R2, minor) The record and this plan still said nine buses "stop at" the school. **Fixed.** Step 3's draft wording stays as
   written, since it records what was planned.
 
-**Pass 3** (on the pass-2 fixes, `1c948626`): 0 found. **Pass 4** skipped: nothing was fixed after pass 3.
+**Pass 3** (on the pass-2 fixes, `1c948626`): 0 found.
+
+**Pass 4** (on the scrolling list, `4e1e7afd`): 5 found, 4 confirmed, 1 rejected, 4 fixed, 0 declined.
+
+- #1 (R1) A picked stop's afternoon bus could sit out of view with no hint. **Fixed**: the line above the box counts its routes.
+- #2 (R3, minor) The skill's list of design pages left out the new page. **Fixed.**
+- #3 (R4, minor) This plan and its INDEX row still said no component change. **Fixed.**
+- #4 (R5, minor) On a phone held sideways the full list was still a keyboard stop named as a scroll area. **Fixed**: the component,
+  not the CSS, now turns the box off (`src/lib/useMediaQuery.ts`).
+- R2 The design records said the school has no page of its own. **Rejected**: the re-capture runs after the review.
+
+**Fixed, not re-reviewed:** the four pass-4 fixes. There is no fifth pass.

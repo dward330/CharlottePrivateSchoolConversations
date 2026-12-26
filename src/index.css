@@ -8382,11 +8382,6 @@ a.cs-college-name:focus-visible {
 /* The site-wide row hover would tint a route's cells but not its name. */
 .rv-grid tbody tr:hover td:not(.is-pick){background:none}
 @media (prefers-reduced-motion:reduce){.rv-card [data-match]{transition:none}}
-/* A phone held sideways is wide enough for the scroll box but too short for it. */
-@media (max-height:500px){
-  .rv-card .ls-staff-scroll{max-height:none;overflow:visible;border-block:0;background:none}
-  .rv-card .ls-staff-count{display:none}
-}
 /* The Day chart (plan `daychart`), Option B of the design project page "Pickup Areas
    Visual Options": one row per pickup point on one time scale. Every position is an
    inline percentage (data/transportationPickups.ts). The rows stack by the card's own
