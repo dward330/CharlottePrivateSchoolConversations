@@ -2127,7 +2127,7 @@ data point.
 | round trip, first child | $1,990 | — | — | — | $1,830 |
 | activity bus | $290 | — | — | — | — |
 | pickup begins | 3:00 pm | — | — | — | — |
-| buses stop at the school | — | 9 | — | — | — |
+| buses to and from school | — | 9 | — | — | — |
 | two-way bus rider | — | $2,146.00 | — | — | — |
 | when most buses leave school | — | 3:25 pm | — | — | — |
 | student parking pass | — | $90 | — | — | — |

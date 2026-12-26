@@ -75,14 +75,14 @@ export const charlotteCatholic: TransportationProgram = {
   colors: { brand: '#3a759e', gold: '#d7102a' },
   lead: {
     strong:
-      'Getting to school at Charlotte Catholic: nine buses stop at the school each morning and afternoon, from Ballantyne, Matthews, Dilworth and east Charlotte. Students with a driver’s license can buy a parking pass.',
+      'Getting to school at Charlotte Catholic: nine buses take students to and from school, serving Ballantyne, Matthews, Dilworth and east Charlotte. Students with a driver’s license can buy a parking pass while spots last, seniors first.',
     muted:
       'Mecklenburg Area Catholic Schools (MACS) runs the buses, and families register in its portal. For 2026–27, registration opened April 15, and a late fee applied after May 15.',
   },
   stats: [
     {
       value: '9',
-      label: 'buses stop at the school',
+      label: 'buses to and from school',
       note: 'each with a morning and an afternoon run, and a time at every stop',
     },
     {
@@ -118,7 +118,7 @@ export const charlotteCatholic: TransportationProgram = {
 
   routes: {
     headline:
-      '9 buses stop at Charlotte Catholic, with a time at every stop. Seven leave school at 3:25 pm and two at 3:00 pm.',
+      '9 buses take students to and from Charlotte Catholic, with a time at every stop. Seven leave school at 3:25 pm and two at 3:00 pm.',
     // Each place once, in the picker’s order: alphabetical, then the campus.
     stops: [
       { id: 'arboretum', name: 'Arboretum' },
@@ -349,7 +349,7 @@ export const charlotteCatholic: TransportationProgram = {
         ],
       },
     ],
-    note: 'Many of these buses also serve Holy Trinity and other MACS (Mecklenburg Area Catholic Schools) campuses, so this shows only the part of each run a Charlotte Catholic student rides. MACS made this schedule in March 2026. It says stops can change once it knows who is riding.',
+    note: 'Many of these buses also serve Holy Trinity and other MACS (Mecklenburg Area Catholic Schools) campuses, so this shows only the part of each run a Charlotte Catholic student rides. MACS made this schedule in March 2026, before it knew who would ride. It planned to settle routes and times after counting riders, and a stop may move to a safer spot nearby.',
     sources: [ROUTES, MACS_BUS, FORM, TRANSPORT],
     verify: [
       'The schedule misprints two stops in its morning columns, “Arborteum” (Bus 5) and “Balllantyne Country Club” (Bus A-16). The same bus’s afternoon column spells each one right, so the card does too.',
@@ -391,7 +391,7 @@ export const charlotteCatholic: TransportationProgram = {
         icon: 'people',
         title: 'Registration fee',
         value: '$75',
-        text: 'For each one-way or two-way rider in 2026–27, on top of the fare. It is not refunded.',
+        text: 'Added to the $2,146.00 and $1,452.00 fares for 2026–27, for each child. It is not refunded.',
       },
       {
         icon: 'clock',
@@ -420,7 +420,7 @@ export const charlotteCatholic: TransportationProgram = {
 
   late: {
     headline:
-      'Bus 8-A makes a short run between Harris YMCA and school each morning and afternoon. The school does not list a late bus for its own students.',
+      'Bus 8-A stops at Harris YMCA on its way to and from school, and that ride has its own lower fare. The school does not list a late bus for its own students.',
     entries: [
       {
         chip: { when: '6:50 am' },
@@ -567,9 +567,9 @@ export const charlotteCatholic: TransportationProgram = {
       'How do families find out that a bus is late, or that weather has changed the schedule?',
       'Is there a waiting list when a bus is full?',
       'Does the $75 registration fee also apply to the Harris YMCA ride?',
-      'Can a freshman get a parking spot? The Transportation page says freshmen “may apply,” but the parking application lists only seniors, juniors and sophomores.',
+      'Can a freshman get a parking spot? The Transportation page says freshmen may apply if spots are available, but the parking application lists only seniors, juniors and sophomores.',
       'Which lane should we leave open at dismissal? The Transportation page says the left lane is “for buses,” but the traffic map says it is “for leaving.”',
-      'Is a note for an early pickup due by 8:00 am, as the Daily Schedule page says, or by 9:00 am, as the handbook says?',
+      'Is a note for an early pickup due before 8:00 am, as the Daily Schedule page says, or by 9:00 am, as the handbook says?',
     ],
     asOf: 'December 26, 2026',
   },
