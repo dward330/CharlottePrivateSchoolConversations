@@ -2048,8 +2048,8 @@ pickup points with times and no order, `departures` for times buses leave with n
 `daychart`): one row per stop on one time scale, earliest pickup first, ties in alphabetical
 order. `area` and `stop` are proper nouns, never translated; `pickup` and `dropoffs` are prose,
 like a route's `time`. With no plain afternoon time a row carries `afternoon`: `morningOnly`, or
-`askSchool` when the school's own pages disagree (neither time is typed; Ask the School quotes
-both), and a `note` that explains it. **The time at school is always NOT STATED**, with one
+`askSchool` when the school's own pages disagree (the disputed time is never charted: only the
+note may give it, and Ask the School quotes both), and a `note` that explains it. **The time at school is always NOT STATED**, with one
 question in `schoolTimes`: no arrival, departure or ride length is ever shown. The scale is
 derived from the times (`src/data/transportationPickups.ts`), never typed. A silent morning or
 afternoon, an area with no time, two drop-offs too close to label, and a morning or afternoon

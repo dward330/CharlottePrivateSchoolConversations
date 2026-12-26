@@ -44,8 +44,8 @@
  *      and no area and stop pair repeats. Two drop-offs on a row run in order, with
  *      room for both labels. No row is silent about a half of the day the school
  *      publishes: it has a time, or an `afternoon` status with a note. An `askSchool`
- *      area is named in an Ask the School question about the afternoon, and its note
- *      prints neither time. Both zones give a minute the same width, and each has room
+ *      area is named in an Ask the School question about the afternoon, and any time its
+ *      note gives is in that question too. Both zones give a minute the same width, and each has room
  *      for its name;
  *  11. SERVICE-AREA MAP — a card with `places` (plan `servicemap`) has no `groups`. Each
  *      place appears once, in alphabetical order ignoring "The", and is on at least one of
@@ -342,9 +342,11 @@ for (const slug of slugs) {
       if (!hasPm && r.afternoon) bad(`${who} has afternoon: '${r.afternoon}', but the school publishes no drop-off time, so there is no afternoon zone to print it in`)
       if (r.afternoon && !r.note?.trim()) bad(`${who} has afternoon: '${r.afternoon}' with no note to explain it`)
       if (r.afternoon === 'askSchool') {
-        if (!(p.ask?.questions ?? []).some((q) => q.includes(r.area) && /afternoon/i.test(q)))
+        const asked = (p.ask?.questions ?? []).filter((q) => q.includes(r.area) && /afternoon/i.test(q))
+        if (!asked.length)
           bad(`${who} says ASK THE SCHOOL, but no question in ask.questions names ${r.area} and asks about the afternoon`)
-        if (/\d:\d\d/.test(r.note ?? '')) bad(`${who}: the note prints a time the school's own pages disagree about`)
+        for (const t of (r.note ?? '').match(/\d{1,2}:\d\d [ap]m/g) ?? [])
+          if (!asked.some((q) => q.includes(t))) bad(`${who}: the note gives ${t}, a time the school's own pages disagree about, but the Ask the School question about ${r.area} does not quote it`)
       }
       const order = [minutesOf((hasAm ? r.pickup : r.dropoffs?.[0]) ?? '', hasAm ? 'am' : 'pm'), r.area, r.stop]
       if (before && order[0] !== null && before[0] !== null) {

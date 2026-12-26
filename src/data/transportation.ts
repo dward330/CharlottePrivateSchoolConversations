@@ -219,7 +219,8 @@ export type TransportPlaces = {
  * where exactly the bus stops. `pickup` is a morning time and `dropoffs` the afternoon
  * times, earliest first. `afternoon` replaces `dropoffs` when there is no plain
  * afternoon time: the stop is `morningOnly`, or the school's own pages disagree
- * (`askSchool`: type neither answer here, quote both in Ask the School). A row with
+ * (`askSchool`: type no `dropoffs`; the `note` may give the disputed time beside the
+ * page that contradicts it, and Ask the School quotes both). A row with
  * `afternoon` has a `note` that explains it.
  */
 export type TransportPickupRow = {

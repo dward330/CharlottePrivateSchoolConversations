@@ -118,8 +118,9 @@ proposal page in the design project, and it waits for the user. The icons are `p
   never translated. `detail` says where exactly the bus stops. `pickup` and `dropoffs` are written
   `7:20 am`, like a route's `time`.
 - **A row with no plain afternoon time carries `afternoon` and a `note`** that explains it:
-  `morningOnly`, or `askSchool` when the school's own pages disagree. Type neither of the two times:
-  `ask.questions` quotes both.
+  `morningOnly`, or `askSchool` when the school's own pages disagree. Never type a disputed time as a
+  `dropoffs` time, which would draw it as firm. The `note` may give it, with what contradicts it, and
+  `ask.questions` quotes both (user, 2026-12-26).
 - **A Day chart never shows a time at school or a ride length.** `schoolTimes` is always
   `notStated`, with one question. Never infer an order from the times: two areas a few minutes apart
   may be on different buses.

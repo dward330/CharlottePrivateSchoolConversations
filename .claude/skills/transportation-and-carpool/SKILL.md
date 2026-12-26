@@ -427,8 +427,9 @@ few minutes apart may be on different buses.
 **For the Day chart,** list the rows earliest morning pickup first, ties in alphabetical order (a
 school with only afternoon times: earliest drop-off first). The times at school are always NOT
 STATED, with one question for Ask the School. Never record, draw or estimate an arrival, a departure
-or a ride length. When the school's pages give two answers for an afternoon, type neither: use
-`askSchool`, and quote both in Ask the School.
+or a ride length. When the school's pages give two answers for an afternoon, use
+`askSchool` and never chart the disputed time: the row's note may give it beside what contradicts it,
+and Ask the School quotes both.
 
 **For the stop grid:** for each group, find one left-to-right order of its stops that every route
 follows, then check every route against it. When several orders work, run morning from the farthest
