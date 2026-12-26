@@ -13,8 +13,8 @@
 //  - NO TIME AT SCHOOL AND NO RIDE LENGTH is drawn, printed or implied. The band is
 //    not to scale, and the line across it is dashed.
 //  - A `morningOnly` or `askSchool` row prints its code in place of an afternoon time,
-//    and its note says why. An `askSchool` row never prints either of the times the
-//    school's pages disagree about.
+//    and its note says why. An `askSchool` row never draws a time the school's
+//    pages disagree about: only its note may give it, beside what contradicts it.
 //  - THE TRACK IS HIDDEN FROM SCREEN READERS. Each row carries one sentence that says
 //    the same thing, so nobody hears a bare "7:00" and then hears it again.
 

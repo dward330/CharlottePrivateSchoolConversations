@@ -10,7 +10,8 @@
 // `pickups`, the Day chart: each pickup area has one stop with a morning and an
 // afternoon time, and the school publishes no stop order and no time at school (user,
 // 2026-12-25, plan `daychart`). Rows run earliest pickup first. South Park's 3:40 pm is
-// not typed on its row, because the school's own pages disagree about it.
+// in its row's note, never charted, because the school's own pages disagree about it (user,
+// 2026-12-26).
 //
 // Kept out on purpose: the transportation director's name and every phone number;
 // the full bus conduct rules, visitor parking and Extended Day hours, which no card
@@ -145,7 +146,7 @@ export const providenceDay: TransportationProgram = {
           detail: 'On Park S Dr.',
           pickup: '7:20 am',
           afternoon: 'askSchool',
-          note: 'The sign-up form sends afternoon riders to Carmel or Foxcroft, but the school also lists an afternoon time here.',
+          note: 'The school’s Transportation page lists a 3:40 pm drop-off here, but its sign-up form says morning only and sends afternoon riders to Carmel or Foxcroft.',
         },
         {
           area: 'Mint Museum',
@@ -173,7 +174,7 @@ export const providenceDay: TransportationProgram = {
     sources: [BUS, BUS_FORM],
     verify: [
       'The page says eight route options and its table has nine areas. They agree when South Park and Foxcroft count as the one new route.',
-      'South Park’s afternoon time is 3:40 p.m. on the Transportation page and “Morning Only” on the registration form. No afternoon time is printed, and Ask the School quotes both.',
+      'South Park’s afternoon time is 3:40 p.m. on the Transportation page and “Morning Only” on the registration form. The row’s note gives both and the chart draws no afternoon time. Ask the School quotes both.',
       'The page lists two afternoon times and two places for Myers Park without matching them.',
     ],
   },
