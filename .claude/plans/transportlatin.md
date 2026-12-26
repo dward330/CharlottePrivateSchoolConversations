@@ -704,3 +704,9 @@ Built as planned. Where the build went beyond the plan's text or differs from it
 - #7 (R8) "should be in their seats" where the school says "must". **Fixed.**
 - #8 (R9) The screen-reader sentence dropped the star from "6–12*". **Fixed.**
 - R2 The design re-capture and the index status had not landed. **Rejected**: that step was still running when the review began.
+
+**Pass 2** (on the pass-1 fixes, `24891fd9`): 1 found, 1 confirmed, 0 rejected, 1 fixed, 0 declined.
+
+- #1 (R1, minor) After School's new sentence said the 3:05 bus for TK–5 leaves ten minutes after classes end, but TK and Kindergarten
+  end at 1:30 and only their Hawks' Club children take that bus. **Fixed**: the ten minutes now cover grades 1–5 and Middle and Upper
+  School, and the Hawks' Club riders have their own sentence.
