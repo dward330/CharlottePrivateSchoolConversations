@@ -12,6 +12,8 @@ Providence Day School is the third (2026-12-25, plan `transportpd`) and the firs
 times its buses leave and no arrival times. Charlotte Catholic High School is the fifth (2026-12-26, plan
 `transportcatholic`) and the first that draws route lines at every width: its routes need 18 and 19 columns.
 Gaston Day School is the sixth (2026-12-26, plan `transportgaston`), with Country Day's stop grid.
+SouthLake Christian Academy is the seventh (2026-12-27, plan `transportsouthlake`), with route lines at every
+width (20 and 22 columns). It is the first whose every route has a NOT STATED stop: no row gives a time at school.
 
 The area answers one parent question: how does a child get to this school and home again?
 It sits **directly after After School**. It is **off Compare** (`COMPARE_DEFERRED_TOPICS`)
@@ -57,7 +59,7 @@ left there would ship in `src/content/`. Folders starting with `_` are skipped.
 
 | The school publishes | Drawn as | Field | School |
 |---|---|---|---|
-| Stops in order, with or without every time | stop grid or route lines | `groups`, `stops` | Country Day; Gaston Day; Charlotte Catholic (lines only) |
+| Stops in order, with or without every time | stop grid or route lines | `groups`, `stops` | Country Day; Gaston Day; Charlotte Catholic (lines only); SouthLake Christian (lines only) |
 | When buses leave each stop or leave school, no arrival times, mostly one stop a route | departure board; one block per stop on a narrow card | `departures` | Charlotte Latin |
 | Pickup points with times, no order | Day chart | `pickups` | Providence Day |
 | Place names, no order, no times | service-area map with one list; the list alone on a card 760px wide or less | `places` | Cannon |
@@ -174,7 +176,8 @@ proposal page in the design project, and it waits for the user. The icons are `p
   fares and the activity bus fee (Financial Aid & Tuition), and the arrival and dismissal times
   (After School). For Charlotte Latin: the bus fares (Financial Aid & Tuition), and the dismissal, bus and
   activity bus times (After School). For Gaston Day: the bus fares (Financial Aid & Tuition), and the two places
-  to pick up from after-school care (After School).
+  to pick up from after-school care (After School). For SouthLake Christian: the bus fares and the two figures for
+  the bus (Financial Aid & Tuition), and the dismissal times and the 3:25 pm rule (After School).
 
 ## Checks
 
