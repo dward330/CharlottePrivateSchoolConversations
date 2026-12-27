@@ -122,6 +122,16 @@ A new card, row, tile pattern or component; other schools' cards; a deploy.
 - Phase 2: `check:digits`, `check:sepdrift`, `check_figures.py`, `i18n:leaks`, the four scoped browser audits, and
   quote-then-period endings and grade ranges read in fa and ar.
 
+## Implementation notes
+
+- **Build:** English by a Fable agent, everything else in the planning session, in one run (user, 2026-12-27).
+- **The Middle School chapel day is not printed.** Only the superseded 2024-2025 guide gives it, so the Arts line lost its day too, and Ask the School asks.
+- **Chapel attendance is NOT STATED.** The school says every grade attends, never that chapel is required. The Compare cell says the same.
+- **The credits tile note** leaves out "a half credit each year", because no page says it that way.
+- **The day-trips cell** gives no grade range, because the page still counts grades 5 and 6 in the Lower School.
+- **`scripts/data_dependents.json`** was updated outside the steps, to name this file.
+- **The Clubs subhead** no longer says sophomores go on a mission trip. Only the 2025-26 profile lists that trip, and the footnote and Ask the School carry it.
+
 ## Risks
 
 - A quote's opening or closing mark claiming more of the sentence than was quoted.
