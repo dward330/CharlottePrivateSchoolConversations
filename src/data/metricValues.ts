@@ -2148,7 +2148,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'gaston-day': {
         kind: 'scope',
-        text: '$100/week is the Lower School (PS–4th) rate on the 2026–27 fee schedule, for care from 3:00 to 5:30. Middle School (5th–8th) is $60/week from 3:15. Drop-in is $30/day and $15/day. The school bills monthly but publishes no number of weeks, so the cell shows its weekly rate.',
+        text: '$100/week is the Lower School (PS–4th) rate on the 2026–27 fee schedule, for care from 3:00 to 5:30. Middle School (5th–8th) is $60/week from 3:15. Drop-in is $30/day and $15/day. The school publishes no number of weeks, so the cell shows its weekly rate.',
       },
       cannon: {
         kind: 'scope',

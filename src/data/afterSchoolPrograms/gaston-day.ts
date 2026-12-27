@@ -162,7 +162,7 @@ export const gastonDay: AfterSchoolProgram = {
     flags: [
       {
         kind: 'verify',
-        text: 'Re-read 2026-11-22: the page and the 2026-27 schedule both give $100 and $60 a week. The 36-week multiplier is our assumption. The Lower School care sheet says a full week of drop-in costs $130, but its own $30 a day makes $150; the card prints neither weekly total as a price, and the checklist asks.',
+        text: 'Re-read 2026-11-22: the page and the 2026-27 schedule both give $100 and $60 a week. The 36-week multiplier is our assumption. The Lower School care sheet says a full week of drop-in costs $130, but five days at its own $30 a day is $150. The Cost Planner shows the $150; the $130 is not shown as a price, and the checklist asks.',
       },
       {
         kind: 'gap',
@@ -269,7 +269,7 @@ export const gastonDay: AfterSchoolProgram = {
     checklist: [
       'Is any care offered after 5:30?',
       'Do we sign up and pay each week in Popsicle, or does the Finance Office bill us monthly?',
-      'What does a full week of Lower School drop-in cost? The care sheet gives $30 a day but $130 for the whole week.',
+      'What does a full week of Lower School drop-in cost? Five days at $30 is $150, but the care sheet says $130.',
       'How many weeks are billed in a school year, and what is the annual cost for five days?',
       'What is the staff-to-child ratio, and how many children are typically in the room by 5 pm?',
       'When will enrichment classes start, what will they cost, and are they inside the base rate?',
