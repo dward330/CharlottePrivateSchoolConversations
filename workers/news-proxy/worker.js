@@ -114,6 +114,12 @@ const ALLOWED_HOSTS = [
   // 1 board + up to 4 article fetches.
   'www.tescharlotte.org',
   'tescharlotte.org',
+  // SouthLake Christian Academy. Both forms are listed by convention. Like the
+  // other Finalsite schools it challenges this relay intermittently, and the KV
+  // last-good copy covers that. The board has no summaries and shows three posts
+  // a page, so an uncached visitor costs 4 board + up to 10 story fetches.
+  'www.southlakechristian.org',
+  'southlakechristian.org',
   // Gaston Day School's news board is on its OWN ATHLETICS DOMAIN, not on
   // gastonday.org. Ownership was verified from the site itself, not assumed
   // from the domain name: it serves `<title>News - Gaston Day School</title>`

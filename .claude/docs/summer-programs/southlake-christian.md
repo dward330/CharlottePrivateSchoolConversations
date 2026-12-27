@@ -133,6 +133,26 @@ for that reason.
 The Internet Archive was offline on 2026-12-27, so no saved copy of the registration
 listing was looked for. A saved copy would have been a lead, not a printed price.
 
+### Summer Schedule Builder assessment 2026-12-27 (/summer-schedule-builder): NO-GO
+
+The builder adds up real prices, and this school publishes none it could use.
+
+- **Camps with a price: 0 of 53 rows.** The page sends families to the camp listings, the
+ calendar prints no price, and the registration site it links shows "There is no site
+ configured at this address".
+- **Care rates: none.** The two extra hours of care have times and no price.
+- **Lunch and registration fee: neither is published.** Nor are the All Day Kid's Camp's
+ grades, hours and price.
+- **What does fit:** the 60 half-day sessions are all Monday-to-Friday weeks, and 52 of 53 rows
+ have grades, dates and half-day hours. The other row, the All Day Kid's Camp, has one four-day
+ week (May 26 to 29).
+- **Season:** the newest published slate is summer 2026. The After the Academics page says
+ 2027 camp information comes at the "beginning of the year".
+
+It becomes possible when the school posts its 2027 camps with prices. `/summer-refresh` then
+moves this school to the new season. The Cost Planner has to be built first, because the builder
+reads it, and then `/summer-schedule-builder` can score the school again.
+
 
 ---
 
