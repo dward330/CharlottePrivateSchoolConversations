@@ -144,6 +144,14 @@ reported as a pass is worse than no check. If the change touches rendering, the 
 should have asked for a browser check; this repo's record is that render-layer defects
 survive every automated check, so do it rather than reasoning that it's fine.
 
+**If the work adds or changes a research area, a card, a Compare row, a skill or a data
+module, reread `/add-school`** ([`SKILL.md`](../add-school/SKILL.md)): its sweep row for that
+area (step 3), the follow-up list (step 5c) and the brief (step 6). A new school is judged and
+built from that text. `npm run check:addschool` (in the build) proves a new area, skill or
+data module is *named* there or in `DATA-SCHEMA.md`, and that the quoted bar is current. It
+cannot tell whether the advice is still right, so that part is yours. Fix it in this PR, or
+say in the report that nothing needed to change.
+
 ### 5b. Adversarial review — every plan
 
 **When:** Phase 1 only, after step 5 passes. For a two-phase plan it runs before the step 6

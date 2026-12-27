@@ -161,9 +161,9 @@ For each research area, probe the sources that area actually lives on:
 | Summer Programs | a summer camp catalog with sessions and prices |
 | Financial Aid & Tuition | published tuition table, aid percentages, and (if it exists) a Form 990 |
 
-These rows were checked against the schema on 2026-12-27. **If §1 lists an area with no row
-here, sweep it anyway**: read its cards in §3 and look for what they need. Then say in the
-report that this table is missing a row.
+`npm run check:addschool` (in the build) fails when an area that counts toward the floor
+has no row here, or any other area has no row here or in step 5c. **If §1 still lists one with no row, sweep it anyway**: read its cards in §3 and
+look for what they need. Then say in the report that this table is missing a row.
 
 Three things distinguish a real hit from a false one, and all matter more than volume:
 
@@ -334,7 +334,7 @@ research gap.
 - **School-wide (go / no-go), K–12 SCHOOLS:** **≥34 of 46 Compare rows, and one area
   below what `coverage:floor` derives.** (A K–8 school is never gated on Compare rows — see
   the K–8 gate below.)
-  The comparison is **inclusive** — exactly 34/46 passes, 33/46 (72%) does not. Count in
+  The comparison is **inclusive** — exactly 34/46 passes, 33/46 (71%) does not. Count in
   **rows, not rounded percentages**: each row moves the figure ~2.2 points, so "73%" means
   "at least 34 of 46." Do not round to a neater number in either direction.
 
@@ -606,6 +606,9 @@ at a Glance and Read Reviews (step 6).
 
 Do not run any of these here, and do not add them to the new school's plan as build steps.
 They go in the brief as a list, so the plan can hand it back when the school ships.
+
+A new skill that adds a section or card to a school gets a row here in the same PR.
+`npm run check:addschool` fails until this file names it.
 
 ### 6. Hand off to /plan
 

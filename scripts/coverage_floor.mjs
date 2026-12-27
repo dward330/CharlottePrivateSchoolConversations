@@ -168,7 +168,7 @@ const floor = comparable.reduce((a, b) => (b.value < a.value ? b : a))
 const excluded = report.filter((r) => !r.comparable)
 
 if (asJson) {
-  console.log(JSON.stringify({ rows: rows.length, topics: topics.length, schools: report, floor }, null, 2))
+  console.log(JSON.stringify({ rows: rows.length, topics: topics.length, areaSlugs: topics, schools: report, floor }, null, 2))
 } else {
   const w = Math.max(...report.map((r) => r.name.length))
   console.log(`\n${rows.length} Compare rows · ${topics.length} research areas · ${schools.length} schools\n`)
