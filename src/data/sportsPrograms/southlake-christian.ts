@@ -344,6 +344,7 @@ export const southlakeChristian: SportsProgram = {
       },
     ],
     sources: [
+      { label: 'southlakechristian.org — 2026–27 New Family Guide (2010 volleyball title)', url: FAMILY_GUIDE },
       { label: 'NCISAA All-State teams, 2025–26 (football)', url: `${ARCHIVE}31&years=2025-2026&all_state=1` },
       { label: 'NCISAA All-State teams, 2025–26 (boys lacrosse)', url: `${ARCHIVE}18&years=2025-2026&all_state=1` },
       { label: 'NCISAA All-State teams, 2025–26 (baseball)', url: `${ARCHIVE}1&years=2025-2026&all_state=1` },
@@ -440,7 +441,7 @@ export const southlakeChristian: SportsProgram = {
       },
       {
         name: 'Turf field',
-        detail: 'On campus, for soccer, lacrosse and football. The school’s 2026–27 New Family Guide calls it recently new.',
+        detail: 'On campus, for soccer, lacrosse and football. The field is fairly new, though the school does not say when it opened.',
       },
       {
         name: 'Eagles Stadium',

@@ -523,3 +523,8 @@ a tuition question missed the school's own 2025-26 heading; the age of the cours
 not stated; the college list was called colleges only; three claims were wider than their source;
 the 2026 camp refund rule was left out; and Glance cells read as citations. Six were minor.
 Added while checking: the first senior class had graduated by 2003 (New Family Guide).
+
+**Pass 2** (reviewed the pass-1 fixes, `b7324afc`): 5 found, 5 confirmed, 5 fixed, 0 declined,
+0 rejected. Two were research records the fixes left behind (first graduates and tenure; the
+$17,900 heading). The others: a missing source for the 2010 title on the Honors card, a stiff
+turf-field line, and a vague counties cell. The 2003 and 2010 lines were re-read in the live guide.

@@ -153,11 +153,12 @@ class for accounts more than 90 days overdue."
 3. **Returning-student enrollment fee.** F1: $600 "from March 1 – March 31"; F2: the fee "will increase March 16". Both agree on $500 first and $700 from April 1.
 4. **Aid deadline.** F3: January 20, 2027. F6: "August 1". F1: first-round decisions by March 15.
 5. **Share on aid.** F7: "nearly 10% of students are receiving" aid (2025–26). F6: "approximately 20% of SouthLake families qualify" (on average). They count different things. F13: "14% of students received financial assistance", under a 25-26 heading. F7 and F13 describe the same year and do not agree. The Compare cell shows the profile's figure, and the report and the cell's note name all three.
-6. **After-school care.** F1: "$0-$420" with no period. F10: $10 an hour or $20 a day.
+6. **Tuition under a 2025–26 heading.** F13 prints "Tuition is $17,900" under "25-26 TUITION AND FINANCIAL ASSISTANCE". F1 and F2 give the same figure for grades 9–12 in 2026–27. The report asks the school which year it belongs to and does not print it as a 2025–26 rate.
+7. **After-school care.** F1: "$0-$420" with no period. F10: $10 an hour or $20 a day.
 
 ## Method
 
-- **F13 was added on 2026-12-27 at integration.** The Upper School Quick Facts sheet was found by the College Support research, after this record was written. It was read from the saved copy with `pdftotext -layout`. Its 25-26 heading also prints "Tuition is $17,900", the same figure F1 and F2 give for grades 9–12 in 2026–27. That is not used: the sheet may carry the new rate under an old heading. It is a lead for a tuition-history line, never a printed figure.
+- **F13 was added on 2026-12-27 at integration.** The Upper School Quick Facts sheet was found by the College Support research, after this record was written. It was read from the saved copy with `pdftotext -layout`. Its 25-26 heading also prints "Tuition is $17,900", the same figure F1 and F2 give for grades 9–12 in 2026–27. It is not printed as a 2025–26 rate, since the sheet may carry the new rate under an old heading. The report's question list names it and asks the school.
 
 The two tuition sources (F1 and F2) were compared line by line. F9 is cited for its lowest and highest program price only; the saved copy in
 `source-material/_raw/southlake-christian/adc.pdf` is byte-identical to the file its page

@@ -79,8 +79,8 @@ So there is no Finances card.
 ## History
 
 - G2: "Established in 1994". "The founders of the school were members of SouthLake Presbyterian Church who intended for SouthLake to prepare students for college and to proclaim Christ while welcoming students of all faiths. With rented facilities from Huntersville First Baptist Church, the school opened in the fall of 1994 with 23 students, three teachers in combined classes that included kindergarten through fourth grade and a voluntary principal, Debbie Hix."
-- G11 (p. 8): Debbie Hix and her late husband Stephen "launched the vision for a Christian school that would serve families in the Lake Norman area." "As enrollment expanded rapidly, temporary classrooms were brought in, and parents camped out to secure kindergarten spots". "The school's development accelerated through the late 1990's and early 2000's with the addition of new grade levels, programs, and facilities. Highlights included the construction of the Wilcox Center, expansion of athletics (including the launch of football, volleyball, and cheerleading), and the formation of a strong Parent-Teacher Fellowship". "By 2003, SouthLake Christian graduated its first senior class and continued to add facilities, transportation, and academic programs. The school's commitment to missions extended from local community outreach projects to international work in Peru." It also dates the school's first state title, in volleyball, to 2010 (left to the Sports area).
-- **Not a source, a lead only:** "Class of 2003, 10 students, became the first to graduate from SouthLake Christian!" The line sits only in a block the Upper School page never displays (see Method). On 2026-12-27 it was on no page a visitor sees (About, Fast Facts, Alumni, the Upper School page, the Admissions FAQ) and in none of the saved documents, so the section does not print a first graduating class.
+- G11 (p. 8): Debbie Hix and her late husband Stephen "launched the vision for a Christian school that would serve families in the Lake Norman area." "As enrollment expanded rapidly, temporary classrooms were brought in, and parents camped out to secure kindergarten spots". "The school's development accelerated through the late 1990's and early 2000's with the addition of new grade levels, programs, and facilities. Highlights included the construction of the Wilcox Center, expansion of athletics (including the launch of football, volleyball, and cheerleading), and the formation of a strong Parent-Teacher Fellowship". "By 2003, SouthLake Christian graduated its first senior class and continued to add facilities, transportation, and academic programs. The school's commitment to missions extended from local community outreach projects to international work in Peru." "Athletics also flourished, culminating in SouthLake Christian's first state title in volleyball in 2010" (re-read in Chrome 2026-12-27; printed by Sports as the school's own claim).
+- **Not a source, a lead only:** "Class of 2003, 10 students, became the first to graduate from SouthLake Christian!" The line sits only in a block the Upper School page never displays (see Method). On 2026-12-27 it was on no page a visitor sees (About, Fast Facts, Alumni, the Upper School page, the Admissions FAQ) and in none of the saved documents, so the class size of ten is not printed. The year is: it rests on G11 (p. 8), quoted above.
 
 ## Stated two ways
 
@@ -145,10 +145,10 @@ figure was read as printed. The two PDFs (G12, G13) were read from saved copies 
 |---|---|---|
 | Tile row | 4 of 4: enrollment (705), ratio (9:1), students who return (93%), year founded (1994). No alumni count | — |
 | Students & Campus | figures: 14; not stated: 1 (alumni) | at standard |
-| The Faculty | figures: 2 (150 faculty and staff; ACSI certification); not stated: 3 | thin |
+| The Faculty | figures: 3 (150 faculty and staff; ACSI certification; 12+ years average tenure); not stated: 2 | thin |
 | Accreditation & Leadership | accreditors: 2; leaders with a published role: 5, plus ten department leaders and ten trustees | at standard |
 | The School's Finances | figures: 0 | omitted |
-| History | dated milestones: 2 (1994, late 1990s–early 2000s growth) plus undated ones | thin |
+| History | dated milestones: 3 (1994, late 1990s–early 2000s growth, first graduates by 2003) plus undated ones | thin |
 
 GO: an enrollment and a ratio are on a live page, two accreditors are named, and four of
 the five cards hold a figure or an entry.
@@ -183,7 +183,8 @@ or a tab (those open on a click and do count as published).
 Two facts in the first version of the section came only from these blocks and were taken
 out: an Upper School average class of 18 with math classes of 12, and a first graduating
 class of ten students in 2003. The Upper School class-size cell now rests on the two live FAQ
-panels and the Quick Facts sheet. The first-graduating-class milestone is gone from History.
+panels and the Quick Facts sheet. History keeps the milestone itself, dated "by 2003" from
+the New Family Guide, without the class size.
 The distinctive phrases of both hidden blocks were searched for in every SouthLake record and
 data file; no other printed fact rests on them.
 

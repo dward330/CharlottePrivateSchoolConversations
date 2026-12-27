@@ -173,7 +173,7 @@ export const southlakeChristian: SchoolGlanceProgram = {
         icon: 'pin',
         title: 'Counties',
         value: '7',
-        text: 'Families come from seven counties around the area.',
+        text: 'Students come from seven counties in the Lake Norman, Denver and Charlotte area.',
       },
       {
         icon: 'refresh',
