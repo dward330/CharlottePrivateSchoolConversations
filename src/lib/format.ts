@@ -498,7 +498,11 @@ function magnitudePattern(code: string): RegExp | undefined {
  * outside both. One isolate around the whole run would lay it out left to right and
  * reverse it for an Arabic reader. The "+" goes inside the symbol's isolate, or RTL
  * draws it on the far side. An English "million" (a string not yet translated) gets
- * no joining word.
+ * no joining word, except in French, where it is also the French singular ("1,5
+ * million de $US": French counts below 2 as singular).
+ *
+ * Two figures sharing one word print one symbol only when the first is the smaller
+ * ("$14.7 o $14.8 millones"). "$500 o $1 millón" is five hundred dollars, so it keeps both.
  */
 function localizeMagnitudes(text: string): string {
   const code = lang().split('-')[0]
@@ -509,9 +513,10 @@ function localizeMagnitudes(text: string): string {
   return text.replace(re, (_whole, approx: string | undefined, d1: string | undefined, pair: string | undefined,
     d2: string, gap: string, word: string, genitive: string | undefined, plus: string | undefined) => {
     const near = approx ?? ''
-    const first = d1 ? `${bidiIsolate(`${near}${fig(d1)}`)}${pair}` : ''
+    const shared = !!d1 && Number(d1) < Number(d2.replace(/,/g, ''))
+    const first = d1 ? `${bidiIsolate(`${near}${fig(d1)}${shared ? '' : `\u00A0${currencySymbol()}`}`)}${pair}` : ''
     const second = bidiIsolate(`${d1 ? '' : near}${fig(d2)}`)
-    const join = word === 'million' ? '' : MAGNITUDE[code].join
+    const join = word === 'million' && code !== 'fr' ? '' : MAGNITUDE[code].join
     const symbol = bidiIsolate(`${currencySymbol()}${plus ?? ''}`)
     return `${first}${second}${gap}${word}${join}\u00A0${symbol}${genitive ? '-এর' : ''}`
   })

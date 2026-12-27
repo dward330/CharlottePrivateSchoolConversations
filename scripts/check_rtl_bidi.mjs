@@ -353,6 +353,7 @@ for (const [name, f, input, want] of [
   ['ar plain', ar, 'نص $55 مليون نص', 'نص {LRI}55{PDI} مليون\u00A0{LRI}US${PDI} نص'],
   ['ar +', ar, '$27.8 مليون+', '{LRI}27.8{PDI} مليون\u00A0{LRI}US$+{PDI}'],
   ['ar two figures', ar, '$14.7 أو $14.8 مليون', '{LRI}14.7{PDI} أو {LRI}14.8{PDI} مليون\u00A0{LRI}US${PDI}'],
+  ['ar smaller word figure', ar, '$500 أو $1 مليون', '{LRI}500\u00A0US${PDI} أو {LRI}1{PDI} مليون\u00A0{LRI}US${PDI}'],
   ['ar estimate', ar, '≈$5 مليون', '{LRI}≈5{PDI} مليون\u00A0{LRI}US${PDI}'],
   ['fa unchanged', fa, 'متن $55 میلیون متن', 'متن {LRI}\u200E$55{PDI} میلیون متن'],
 ]) {

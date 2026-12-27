@@ -218,3 +218,15 @@ Single-phase — changes no English text.
 
 - Does the user prefer another form, such as `US$55 millones`, common in Latin American papers?
   **Default:** the forms above, which keep the symbol last everywhere on the page.
+
+## Implementation notes
+
+- **`check_rtl_bidi.mjs` runs the live code, not a mirror.** Step 5 asked for a hand copy. It reads `MAGNITUDE`,
+  `magnitudePattern()` and `localizeMagnitudes()` out of `format.ts` instead, as it already did for
+  `keepLatinPunctuation()`, so there is no second copy to drift.
+- **Two figures share one symbol only when the first is under 1,000 and smaller than the second.** The prototype dropped the first
+  symbol always, which would have turned `$250,000 o $1 millón` into 250,000 millions.
+- **`audit:mobile` was also run in es, fr, it, bn and ar** at 320px. Its default is English, where nothing changed.
+- **French singular (outside the original scope, picked by the developer at review):** Carmel Christian's `$1.5 millions` is now
+  `$1.5 million`, and French "million" takes "de". The plan had assumed no French figure uses the singular.
+

@@ -4906,13 +4906,18 @@ file still holds `$55 millones`, US-style, and nothing here is ever typed by han
 | ar | مليون | a space | `55 مليون US$` |
 
 - **A `+` stays last:** `27,8 millones de US$+`.
-- **Two figures sharing one word print one symbol:** `$14.7 o $14.8 millones` → `14,7 o 14,8 millones de US$`.
+- **Two figures sharing one word print one symbol** when the first is the smaller: `$14.7 o $14.8 millones` → `14,7 o 14,8 millones de US$`.
+  `$500 o $1 millón` keeps both.
+- **French uses the singular below 2:** `$1.5 million` → `1,5 million de $US`. In the other four languages a leftover English "million"
+  gets no joining word.
 - **The Bangla genitive moves onto the symbol:** `$3 মিলিয়নের বেশি` → `3 মিলিয়ন US$-এর বেশি`.
 - **Arabic isolates the figure and the symbol separately,** with مليون outside both.
-- **Another form fails the build.** `check:moneytext` has its own, wider word list ("billion" and "thousand" included). A new form,
-  or a new locale that writes its symbol last, needs a row in `MAGNITUDE`.
+- **Another form fails the build.** `check:moneytext` has its own, wider word list ("billion" and "thousand" included). A new form
+  goes in `MAGNITUDE` (`format.ts`). A new locale that writes its symbol last needs three rows: `MAGNITUDE`, and `MAGNITUDE_WORDS` and
+  `EXPECTED` in `scripts/check_money_text.mjs`.
 
 **Stray English fixed:** "million" left in translated sentences became *millions* (fr, six strings in `college-support` and two in
-`financial-aid-report`), *milioni* (it, two) and মিলিয়ন (bn, two).
+`financial-aid-report`), *milioni* (it, two) and মিলিয়ন (bn, two). Carmel Christian's `$1.5 millions` became the singular (fr).
 
-**Soft spot for a native reviewer:** the joined forms themselves, above all bn `মিলিয়ন US$-এর`. Each is one table cell.
+**Soft spot for a native reviewer:** the joined forms themselves, above all bn `মিলিয়ন US$-এর`. Each joining word is one
+table cell; the Bangla ending `-এর` is in `localizeMagnitudes()` itself.

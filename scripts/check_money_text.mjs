@@ -116,21 +116,43 @@ function trailingSymbol(lang) {
   return cur > parts.findIndex((p) => p.type === 'integer') ? parts[cur].value : undefined
 }
 
-/** Two shapes: symbol then word; and one figure's symbol, a joiner, a figure, the word. */
-function magnitudePattern(lang) {
+// "dollars" straight after the symbol says the currency twice ("55 millones de US$ de dólares").
+const DOLLARS = '(?:d[oó]lar(?:es)?|dollars?|dollar[oi]|ডলার|دولار)'
+
+/**
+ * Is a symbol misplaced in this rendered text? Three shapes: symbol then magnitude word;
+ * symbol then "dollars"; and a figure with its symbol, a joiner, a LARGER figure and the
+ * word. Bold marks (**) between the parts do not hide any of them.
+ */
+function misplacedTest(lang) {
   const symbol = trailingSymbol(lang)
   if (!symbol || !MAGNITUDE_WORDS[lang]) return undefined
   const sym = symbol.replace(/\$/g, '\\$')
-  const gap = '[\\s\\u200E\\u200F\\u2066-\\u2069]*'
+  const gap = '[\\s*\\u200E\\u200F\\u2066-\\u2069]*'
   const word = `(?:${MAGNITUDE_WORDS[lang]}|${EN_WORDS})`
   // The two-figure shape needs a small first figure right before the symbol, so
-  // "250.000 US$ o 1 millón" and "5 millones de US$ y 6 millones" are left alone.
-  const small = '(?<![\\d.,\\u00A0\\u202F])\\d{1,3}(?:[.,]\\d{1,2})?'
-  return new RegExp(
-    `${sym}\\+?${gap}-?${gap}${word}`
-    + `|${small}${gap}${sym}${gap}(?:\\p{L}{1,6}|[–-])${gap}\\d[\\d.,]*${gap}${word}`, 'iu')
+  // "250.000 US$ o 1 millón" and "5 millones de US$ y 6 millones" are left alone. The
+  // first must also be the smaller: "500 US$ o 1 millón" is five hundred dollars.
+  const small = '(?<![\\d.,\\u00A0\\u202F])(\\d{1,3}(?:[.,]\\d{1,2})?)'
+  const one = new RegExp(`${sym}\\+?${gap}(?:-?${gap}${word}|(?:d[ei]\\s)?${gap}${DOLLARS})`, 'iu')
+  const two = new RegExp(`${small}${gap}${sym}${gap}(?:\\p{L}{1,6}|[–-])${gap}(\\d+(?:[.,]\\d+)?)${gap}${word}`, 'giu')
+  const value = (s) => Number(s.replace(',', '.'))
+  return (out) => one.test(out) || [...out.matchAll(two)].some((m) => value(m[1]) < value(m[2]))
 }
-const MISPLACED = Object.fromEntries(LOCALES.map((l) => [l, magnitudePattern(l)]))
+const MISPLACED = Object.fromEntries(LOCALES.map((l) => [l, misplacedTest(l)]))
+
+// The rule itself, tried on shapes the data does not hold. [locale, rendered text, flagged?]
+for (const [lang, text, want] of [
+  ['es', '55 US$ millones', true], ['es', '**14,7 US$** o **14,8 US$** millones', true],
+  ['es', '14,7 US$ o 14,8 millones de US$', true], ['es', '55 millones de US$ de dólares', true],
+  ['ar', '55 مليون US$ دولار', true], ['fr', '2 $US milliards', true],
+  ['es', '500 US$ o 1 millón de US$', false], ['es', '5 millones de US$ y 6 millones de US$', false],
+  ['bn', '275,000 US$ লক্ষ্যের', false], ['it', '27,8 milioni di USD+', false],
+]) {
+  if (MISPLACED[lang]?.(text) === want) continue
+  console.error(`✗ the magnitude rule ${want ? 'misses' : 'wrongly flags'} ${lang} ${JSON.stringify(text)}. Fix this check.`)
+  process.exit(1)
+}
 
 function findings(lang, input) {
   if (!/\$\d/.test(input) && !UNIT.test(input)) return []
@@ -141,7 +163,7 @@ function findings(lang, input) {
     if (!out.includes(`.${m[1]}`) && !out.includes(`,${m[1]}`)) { f.push(['cents', input, out]); break }
   }
   if ((out.match(DOUBLE) || []).length > (input.match(DOUBLE) || []).length) f.push(['period', input, out])
-  if (MISPLACED[lang]?.test(out)) f.push(['magnitude', input, out])
+  if (MISPLACED[lang]?.(out)) f.push(['magnitude', input, out])
   return f
 }
 
@@ -164,11 +186,12 @@ const EXPECTED = {
     ['$14.7 o $14.8 millones en becas', '14,7 o 14,8 millones de_US$ en becas'],
     ['≈$1 millón.', '≈1 millón de_US$.'], ['$55 million', '55 million_US$'],
     ['$250,000 o $1 millón', '250.000_US$ o 1 millón de_US$'],
+    ['$500 o $1 millón', '500_US$ o 1 millón de_US$'],
   ],
   fr: [
     ['$55 millions', '55 millions de_$US'], ['$27.8 millions+', '27,8 millions de_$US+'],
     ['$14.7 ou $14.8 millions de bourses', '14,7 ou 14,8 millions de_$US de bourses'],
-    ['$55 million', '55 million_$US'],
+    ['$1.5 million', '1,5 million de_$US'], // the French singular, not stray English
   ],
   it: [
     ['$55 milioni', '55 milioni di_USD'], ['$27.8 milioni+', '27,8 milioni di_USD+'],
