@@ -408,14 +408,16 @@ Built 2026-12-26, in the planning window rather than a new one.
 | 1 | should-fix | "Only through the regular carpool line" left out parking and meeting a child on the sidewalk | fixed |
 | 2 | minor | "One ride in 2026–27" could read as one ride for the year | fixed |
 
-**Pass 3** (on `f8f4a240..3a3a000c`): 0 found. **Pass 4** (on `3a3a000c..07efa8cc`, the change below): 3 found, 3 confirmed, 0 rejected, 3 fixed, 0 declined. These
-fixes are **fixed, not re-reviewed** (four passes is the cap).
+**Pass 3** (on `f8f4a240..3a3a000c`): 0 found. **Pass 4** (on `3a3a000c..07efa8cc`, the change below): 3 found, 3 confirmed, 0 rejected, 3 fixed, 0 declined.
 
 | # | severity | finding | outcome |
 |---|---|---|---|
 | 1 | must-fix | The Compare after-care note still said "The school bills monthly" as fact | fixed (outside the plan's scope; user picked it) |
 | 2 | should-fix | The Cost Planner shows $150 for five drop-in days; the question gave only $130, and the verify note was wrong | fixed |
 | 3 | minor | The Phase 2 list left out the changed cost `verify` note | fixed |
+
+**Pass 5** (on `07efa8cc..1e9d29a1`, the pass 4 fixes): 0 found. The user asked for it on 2026-12-26 as a one-off past
+the four-pass cap; the standing rule is unchanged. Nothing is left un-reviewed or open.
 
 **After pass 3,** at the English review, the user had the After School card give both billing answers and ask about
 the $130 drop-in week (see *Open questions*).
