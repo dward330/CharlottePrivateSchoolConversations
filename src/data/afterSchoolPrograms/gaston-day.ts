@@ -231,12 +231,13 @@ export const gastonDay: AfterSchoolProgram = {
       },
       {
         kind: 'gap',
-        text: 'No staff-to-child ratio, capacity, or policy for early-dismissal and teacher-workday coverage is published.',
+        text: 'Lower School care is not offered on days that end at noon. The school does not publish the rule for Middle School care or for teacher workdays, and it gives no staff-to-child ratio or capacity.',
       },
     ],
     sources: [
       { label: 'gastonday.org — After School Program (the full afternoon schedule, snack, homework, tech Fridays)', url: PAGE },
       { label: 'gastonday.org — Schedule of Tuition and Fees 2026-2027 (music lessons, care windows, planned enrichment)', url: FEES },
+      { label: 'gastonday.org — Lower School After School Program 2026-2027 (PDF; no care after noon dismissal)', url: LS_SHEET },
     ],
   },
 
@@ -269,7 +270,7 @@ export const gastonDay: AfterSchoolProgram = {
       'How many weeks are billed in a school year, and what is the annual cost for five days?',
       'What is the staff-to-child ratio, and how many children are typically in the room by 5 pm?',
       'When will enrichment classes start, what will they cost, and are they inside the base rate?',
-      'Does aftercare run on early-dismissal days, teacher workdays and exam days?',
+      'Does Middle School aftercare run on noon-dismissal days, and is there any care on teacher workdays and exam days?',
       'Is there any financial aid for aftercare, as there is for tuition, or a sibling discount?',
       'How is the 5th–8th grade tier supervised differently from the Preschool–4th tier?',
     ],

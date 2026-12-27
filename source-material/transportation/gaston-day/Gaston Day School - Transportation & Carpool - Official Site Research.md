@@ -108,14 +108,15 @@ One price for every stop: G3 has no zones.
 
 - "Students: May enter campus after 7:30 a.m." School starts for everyone at 8:00 a.m. (G6)
 - End of day (G6, School Hours): half-day preschool and pre-K 12:15 p.m.; full-day preschool and pre-K 3:00 p.m.; "K - 4th grade: 8:00 a.m. - 3:05 p.m."; "Grades 5th - 8th: 8:00 a.m. - 3:10 p.m."; "Grades 9th - 12th: 8:00 a.m. - 3:15 p.m."
-- **Lower School:** drop-off and pickup are "at the awning in front of The William S. Henry Family Academic Building." "Morning drop-off begins at 7:30 a.m." "Please stay in your vehicle during afternoon pick-up." (G4)
+- **Lower School:** drop-off and pickup are "at the awning in front of The William S. Henry Family Academic Building." "Morning drop-off begins at 7:30 a.m." "Please stay in your vehicle during afternoon pick-up." (G4) A parent who needs to enter the building at arrival parks "in the Pamela Kimbrell Warlick Center parking lot"; "Parents may park and walk their child to the front door, but are not permitted to walk their child to their classroom." (G6)
 - Lower School pickup: "Please have your child’s identification placard visible so staff can notify teachers during this time." (G6)
 - **Middle School:** drop-off is on the side of the Pamela Kimbrell Warlick Visual and Performing Arts Center (PKW), entering at J. B. Davis Drive in the left lane; pickup is in the right lane, "around towards the back of the Henry Center". (G6; G5 agrees)
 - **Upper School:** drop-off is at "the side entrance of the Pamela Kimbrell Warlick Visual and Performing Arts Center"; "Afternoon pick-up will be conducted at the same location as drop-off." (G6; G5 agrees)
+- Middle School drop-off and Upper School drop-off and pickup are one spot: G5 marks them with one star, "MS DROP-OFF" and "US DROP-OFF & PICK-UP".
 - "If multiple children carpool together, they should be dropped off in the designated area of the youngest child in the morning and picked up in their designated grade level area in the afternoon." (G4)
 - "Students will not be released for early pick-up after 2:00 p.m." This is the Lower School rule. (G4; the same in G6)
 - "The speed limit on campus is 10 mph." "Cell phone use is not permitted during carpool." (G6)
-- After school: "All Lower School students who remain on campus after 3:05 p.m. will be required to enroll in the Lower School after-school program." Middle School students "remaining on campus after 3:15 p.m. are required to report to after-school care". "Upper School students are permitted to be on campus until 5:30 p.m." but "they are not supervised during this time." (G6)
+- After school: "All Lower School students who remain on campus after 3:05 p.m. will be required to enroll in the Lower School after-school program." Middle School students "remaining on campus after 3:15 p.m. are required to report to after-school care". "Upper School students are permitted to be on campus until 5:30 p.m." but "they are not supervised during this time." (G6) Care has a fee: $30 a day or $100 a week in Lower School, where "families must register in advance", and $15 a day or $60 a week in Middle School. (G6)
 
 ## Parking and student drivers
 

@@ -2245,7 +2245,7 @@ data point.
 | WHO RIDES · Any student in an after-school activity | — | — | — | ✓ | — | — |
 | SPORTS · Sign up every season | — | — | — | ✓ | — | — |
 | PRIORITY · Regular afternoon riders choose first | — | — | — | ✓ | — | — |
-| 3:25 pm · The only time on the afternoon schedule | — | — | — | — | ✓ | — |
+| 3:25 pm · When the afternoon buses leave school | — | — | — | — | ✓ | — |
 | PM SHUTTLE · August 15 through November 15 | — | — | — | — | ✓ | — |
 | 5:30 pm · Activity buses leave | — | — | — | — | — | ✓ |
 | 5:45 pm · Freedom Park | — | — | — | — | — | ✓ |

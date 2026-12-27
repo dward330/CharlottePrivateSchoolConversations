@@ -366,3 +366,37 @@ the card's billing and drop-in lines alone** unless they say otherwise. The Afte
    say families sign up weekly and pay in Popsicle.
 2. **Five drop-in days.** The Lower School sheet says a full week of drop-in costs $130, but its own $30 a day makes
    $150, which is what the card's daily rate gives.
+
+## Implementation notes
+
+Built 2026-12-26, in the planning window rather than a new one.
+
+**Wording that differs from Step 3**
+
+- Lead and tile: "the afternoon buses leave school at 3:25 pm", not "every bus leaves". The school also sells a
+  PM Shuttle and does not say when it leaves.
+- Fare tile: "round-trip bus fee … one price for every stop". The fee schedule does not say "per year".
+- The question about staff help says "in the morning": in the afternoon the guide has parents load their own child.
+- `carpool` cites G4, G6 and G5. G9 (student lots P2 and P3) is not cited, because the card names no lot.
+  `signup` does not cite G6, because G1, G3, G7 and G8 hold every fact on it.
+
+**Other notes**
+
+- The README gained a rule for a stop with a published arrival and departure.
+- `newContent.ts` alone forces a full audit sweep, so the audits were scoped from a scratch worktree without it.
+- `npm run build` stops at `check:live` in Phase 1 on the reworded After School strings, as planned.
+
+### Adversarial review 2026-12-26
+
+**Pass 1** (at `d3d81705`): 8 found, 8 confirmed, 0 rejected, 8 fixed, 0 declined.
+
+| # | Severity | Finding | Outcome |
+|---|---|---|---|
+| R1 | must-fix | The Carpool headline gave each division its own spot; Middle and Upper School share one in the morning | fixed |
+| R2 | must-fix | After School said no early-dismissal policy is published; the Lower School care sheet has one. Outside the plan's scope | fixed, picked by the user |
+| R3 | should-fix | "Leave only through the regular carpool line" was wrong for bus riders | fixed |
+| R4 | should-fix | "Go to after-school care" left out the fee | fixed |
+| R5 | should-fix | "The only time on the afternoon schedule" was untrue | fixed |
+| R6 | should-fix | The park-and-walk option was missing from the card and the record | fixed |
+| R7 | should-fix | Two lines described the fee schedule instead of the fact | fixed |
+| R8 | minor | The plan had no implementation notes | fixed |

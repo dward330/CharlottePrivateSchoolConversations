@@ -97,8 +97,11 @@ this pass.
 
 ## Not published
 
-Staff-to-child ratios, capacity or enrolment caps, whether care runs on early-dismissal or
-teacher-workday dates, and summer-vs-term-time distinctions. Recorded as absences. (Summer
+Staff-to-child ratios, capacity or enrolment caps, whether Middle School care runs on
+noon-dismissal days, whether any care runs on teacher workdays, and summer-vs-term-time
+distinctions. Recorded as absences. The Lower School rule **is** published: "The After School
+Program will NOT be available following noon dismissal school days"
+(https://www.gastonday.org/wp-content/uploads/2026/08/2026-27-LS-After-School-Info-1.pdf). (Summer
 wrap-around care **is** published separately and is documented in the summer-programs file.)
 
 ## Method

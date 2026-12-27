@@ -223,7 +223,7 @@ export const gastonDay: TransportationProgram = {
         icon: 'clock',
         title: 'Per trip',
         value: '$18',
-        text: 'The fee schedule for 2026–27 also lists a price for a single trip.',
+        text: 'One ride in 2026–27.',
       },
       {
         icon: 'clock',
@@ -257,13 +257,13 @@ export const gastonDay: TransportationProgram = {
     entries: [
       {
         chip: { when: '3:25 pm' },
-        title: 'The only time on the afternoon schedule',
+        title: 'When the afternoon buses leave school',
         text: 'The 2026–27 schedule lists no later bus for students who stay for sports or after-school care.',
       },
       {
         chip: { word: 'PM SHUTTLE' },
         title: 'August 15 through November 15',
-        text: 'It costs $600 for 2026–27. The fee schedule gives its dates and price only.',
+        text: 'It costs $600 for 2026–27. Ask the school where it goes and who may ride.',
       },
     ],
     sources: [BUS, FEES],
@@ -312,7 +312,7 @@ export const gastonDay: TransportationProgram = {
 
   carpool: {
     headline:
-      'Drop-off opens at 7:30 am and school starts at 8:00 am. Each division has its own carpool spot, and students in grades 10–12 may drive.',
+      'Drop-off opens at 7:30 am and school starts at 8:00 am. Middle and Upper School share a morning drop-off spot, and each division has its own afternoon pickup spot. Students in grades 10–12 may drive.',
     cells: [
       {
         icon: 'clock',
@@ -334,12 +334,12 @@ export const gastonDay: TransportationProgram = {
       {
         icon: 'car',
         title: 'Lower School carpool',
-        text: 'Drop off and pick up at the awning in front of the Academic Building. Stay in your car, and show your child’s name placard in the afternoon.',
+        text: 'Drop off and pick up at the awning in front of the Academic Building. Stay in your car while you are in line, and show your child’s name placard in the afternoon. In the morning, you may also park at the Visual and Performing Arts Center and walk your child to the front door.',
       },
       {
         icon: 'car',
         title: 'Middle School carpool',
-        text: 'In the morning, use the left lane from J.B. Davis Drive and stop beside the Visual and Performing Arts Center. In the afternoon, use the right lane and pick up behind the Henry Center.',
+        text: 'In the morning, use the left lane from J.B. Davis Drive and drop off at the side of the Visual and Performing Arts Center, the spot Upper School also uses. In the afternoon, use the right lane and pick up behind the Henry Center.',
       },
       {
         icon: 'car',
@@ -355,12 +355,12 @@ export const gastonDay: TransportationProgram = {
         icon: 'clock',
         title: 'Early pickup ends',
         value: '2:00 pm',
-        text: 'After this time, Lower School students leave only through the regular carpool line.',
+        text: 'After this time, you can pick up a Lower School student only through the regular carpool line.',
       },
       {
         icon: 'clock',
         title: 'Staying after school',
-        text: 'Lower School students still on campus after 3:05 pm, and Middle School students after 3:15 pm, go to after-school care. Upper School students may stay until 5:30 pm, but they are not supervised.',
+        text: 'Lower School students still on campus after 3:05 pm, and Middle School students after 3:15 pm, must go to after-school care, which has a fee. Upper School students may stay until 5:30 pm, but they are not supervised.',
       },
       {
         icon: 'car',
