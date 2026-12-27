@@ -104,7 +104,7 @@ export const southlakeChristian: LearningSupportProgram = {
   },
   stats: [
     { value: '8', label: 'programs with a published price', note: 'on the center’s 2026–27 fee schedule' },
-    { value: '$2,700 to $5,800', label: 'what a program costs in 2026–27', note: 'by program, and not covered by tuition' },
+    { value: '$2,700–$5,800', label: 'what a program costs in 2026–27', note: 'by program, and not covered by tuition' },
     { value: '4', label: 'Academic Development Center staff', note: 'a director and three teachers' },
     { value: '1', label: 'licensed school counselor', note: 'school counseling covers junior kindergarten through grade 12' },
   ],

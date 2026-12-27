@@ -109,3 +109,7 @@ area. Every cell restates a card in this folder:
 **No fee amount ever reaches Compare**, in a cell, sub-line or tooltip. Amounts stay on the
 school page. A new school needs its sixteen cells, and `npm run check:lsrows` (in the
 build) fails until they exist and match the cards.
+
+A stats tile's `value` is never translated, so it holds a figure and no words: write
+`$2,700–$5,800`, never `$2,700 to $5,800`. The tile draws left to right in every language, so
+the dash is safe there. In prose, a money range is still written with "to".

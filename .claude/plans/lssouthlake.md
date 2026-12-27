@@ -1,7 +1,7 @@
 ---
 name: lssouthlake
 title: Learning Support & Student Services for SouthLake Christian Academy
-status: in-progress
+status: implemented
 phases: 2
 created: 2026-12-27
 branch: feat/southlake-learning-support
@@ -139,3 +139,12 @@ Any new card, row, tile pattern or component; the state scholarship; other schoo
 
 - **The range "$2,700 to $5,800"** must stay in words: a dash range reverses in Farsi and Arabic.
 - **An overlay path shift** if a row is inserted mid-array. Add keys to existing rows only.
+
+## Implementation notes
+
+- **Build:** English by a Fable agent, translations and checks in the planning session, one continuous run approved by the user (2026-12-27), so there was no stop between the phases.
+- **Review:** pass 1, 11 findings; pass 2, 4; pass 3, none. All fixed. Pass 4 was not needed.
+- **Contracted speech and occupational therapy are coded as an extra fee.** The center says its programs are not covered by tuition. No price is published.
+- **School counseling is coded as included.** The center also lists mental health counseling among its services, without saying who gives it or what it costs. That became a question.
+- **`check:lsrows` accepts a singular "school counselor" label,** because this school lists one.
+- **Found in the browser, after the reviews:** the cost tile read "$2,700 to $5,800", and `stats[].value` is never extracted, so every language showed an English "to". It is now "$2,700–$5,800". The README says a tile value holds no words.
