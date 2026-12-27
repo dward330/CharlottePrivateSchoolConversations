@@ -1,11 +1,11 @@
 ---
 name: moneywords
 title: Put the currency symbol after the word "million", not before it, in the five languages that write it last
-status: in-progress
+status: implemented
 phases: 1
 created: 2026-12-26
 branch: fix/moneywords
-prs: []
+prs: [664]
 ---
 
 # Put the currency symbol after "million" in Spanish, Bangla, French, Italian and Arabic
