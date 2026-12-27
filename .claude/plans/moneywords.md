@@ -230,3 +230,24 @@ Single-phase — changes no English text.
 - **French singular (outside the original scope, picked by the developer at review):** Carmel Christian's `$1.5 millions` is now
   `$1.5 million`, and French "million" takes "de". The plan had assumed no French figure uses the singular.
 
+
+### Adversarial review 2026-12-26
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|---|---|---|---|---|
+| 1 | 7 | 7 | 0 | 7 | 0 |
+| 2 | 3 | 3 | 0 | 3 | 0 |
+| 3 | 2 | 2 | 0 | 2 | 0 |
+| 4 | 0 | – | – | – | – |
+
+No must-fix in any pass. Nothing is open, and nothing is fixed but not re-reviewed.
+
+- **1.1** (should-fix) French singular below 2 on Carmel Christian's tile, and "de" missing from it: fixed.
+- **1.2–1.4** `NOTES.md` and `CLAUDE.md` wording (French row, where the Bangla ending lives, the three rows a new locale needs): fixed.
+- **1.5** `$500 o $1 millón` lost its first symbol: fixed.
+- **1.6** The check missed bold marks and "millones de dólares": fixed; the check now tests itself on both.
+- **1.7** Departures from the plan not recorded: fixed (above).
+- **2.1** Falling ranges (`$15 a $12 millones`) read as plain dollars after 1.5: fixed with the 10-times rule.
+- **2.2** The two-figure check could not see Bangla joining words: fixed.
+- **2.3, 3.2** Two comments in `format.ts` named one row of three: fixed.
+- **3.1** The 10-times rule cannot separate every case (`$100 a $55 millones`): stated in `NOTES.md`. No such text exists.
