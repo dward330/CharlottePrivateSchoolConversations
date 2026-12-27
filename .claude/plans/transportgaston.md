@@ -1,11 +1,11 @@
 ---
 name: transportgaston
 title: Add Gaston Day School to Transportation & Carpool (the area's sixth school), and correct its After School pickup place
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-26
 branch: feat/transportgaston
-prs: []
+prs: [662]
 ---
 
 # Transportation & Carpool — Gaston Day School
