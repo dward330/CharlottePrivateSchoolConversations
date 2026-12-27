@@ -41,7 +41,8 @@ constant is the only app change**, since all parsing is isolated behind
 ## Cost
 
 Workers free tier: **100,000 requests/day**, no credit card. The section costs
-~11 requests per scrolling visitor (1 board + 10 article previews), and the
+~11 requests per scrolling visitor (1 board + 10 article previews; up to 14 at
+SouthLake Christian, whose board takes 4 pages), and the
 app's 30-minute `sessionStorage` cache makes a repeat visit free — roughly
 **9,000 visitors/day** before the cap. Over-cap requests on the free plan are
 **rejected, never billed**; overage requires an explicit upgrade.

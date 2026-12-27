@@ -164,8 +164,8 @@ export function TheatreBody({ data }: { data: Theatre }) {
             className="arts-season"
             style={{ gridTemplateColumns: `repeat(${data.season.length}, 1fr)` }}
           >
-            {data.season.map((slot) => (
-              <div key={slot.season} className="arts-season-slot">
+            {data.season.map((slot, i) => (
+              <div key={`${slot.season}-${i}`} className="arts-season-slot">
                 <div className="arts-season-kicker text-muted">{slot.season}</div>
                 <div className="arts-season-kind">{slot.kind}</div>
                 <div className="arts-season-detail">{slot.detail}</div>

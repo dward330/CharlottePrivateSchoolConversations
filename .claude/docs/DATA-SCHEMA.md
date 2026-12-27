@@ -3095,7 +3095,7 @@ Added with `/add-school-news`, which asks the user for the board URL and redeplo
 with their Cloudflare token. `npm run check:news` (in the build) fails on a board whose host
 the relay does not allow.
 
-**Schools with a board:** 12/14 — absent: `hickory-grove-christian`, `southlake-christian`
+**Schools with a board:** 13/14 — absent: `hickory-grove-christian`
 
 | School | Board read |
 |---|---|
@@ -3110,6 +3110,7 @@ the relay does not allow.
 | `davidson-day` | https://www.davidsonday.org/about/news-media/news |
 | `gaston-day` | https://gastondayathletics.com/News |
 | `providence-day` | https://www.providenceday.org/pd-communications/news-media |
+| `southlake-christian` | https://www.southlakechristian.org/athletics |
 | `trinity-episcopal` | https://www.tescharlotte.org/about-us/news |
 
 ### College homepage links

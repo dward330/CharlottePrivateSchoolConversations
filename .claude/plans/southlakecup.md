@@ -54,7 +54,7 @@ Any ledger row, Compare row, prose, component or CSS change; a deploy.
 - **`pointSources` is empty, not one entry.** Review pass 1 showed that the shared card text calls its listed sports the school's
   "main point sources". Baseball's 2022 runner-up earned 45 of SouthLake's 717.5 points; boys lacrosse's six semifinals earned 225. An
   empty list is a supported state: the panel and the "Outlined" sentence go, and nothing false is said. The runner-up is still on the
-  Winning Record card. The shared wording ("main point sources") is a question for the user, because it is on twelve schools' cards.
+  Winning Record card. The shared wording ("main point sources") is a question for the user, because it is on eleven schools' cards.
 - The baseball bracket source line went with it.
 - The skill gained the rule this taught.
 - **`gen_cup_episode.mjs`** leaves the points heading out of the report and the prompt for a school with an empty list.
