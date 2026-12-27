@@ -20,14 +20,16 @@
       "t": "Chak semèn",
       "of": "417cc4ce",
       "at": [
-        "charlotte-christian:stats[0].value"
+        "charlotte-christian:stats[0].value",
+        "southlake-christian:stats[0].value"
       ]
     },
     {
       "t": "chapèl nan chak divizyon",
       "of": "bd8a9141",
       "at": [
-        "charlotte-christian:stats[0].label"
+        "charlotte-christian:stats[0].label",
+        "southlake-christian:stats[0].label"
       ]
     },
     {
@@ -91,6 +93,7 @@
       "of": "00c05305",
       "at": [
         "charlotte-christian:chapel.entries[0].title",
+        "southlake-christian:parents.entries[2].title",
         "trinity-episcopal:chapel.entries[2].title"
       ]
     },
@@ -113,6 +116,7 @@
       "of": "16378e57",
       "at": [
         "charlotte-christian:chapel.entries[1].title",
+        "southlake-christian:chapel.entries[2].title",
         "trinity-episcopal:chapel.entries[1].title"
       ]
     },
@@ -134,7 +138,8 @@
       "t": "Chapèl Upper School",
       "of": "c9d9a258",
       "at": [
-        "charlotte-christian:chapel.entries[2].title"
+        "charlotte-christian:chapel.entries[2].title",
+        "southlake-christian:chapel.entries[3].title"
       ]
     },
     {
@@ -250,6 +255,7 @@
       "at": [
         "charlotte-christian:classes.groups[0].name",
         "covenant-day:classes.groups[0].name",
+        "southlake-christian:classes.groups[0].name",
         "trinity-episcopal:classes.groups[0].name"
       ]
     },
@@ -257,7 +263,8 @@
       "t": "leson Bib chak jou",
       "of": "733a59bd",
       "at": [
-        "charlotte-christian:classes.groups[0].tally"
+        "charlotte-christian:classes.groups[0].tally",
+        "southlake-christian:classes.groups[0].tally"
       ]
     },
     {
@@ -265,7 +272,8 @@
       "of": "5ee6535c",
       "at": [
         "charlotte-christian:classes.groups[0].rows[0].label",
-        "covenant-day:classes.groups[0].rows[0].label"
+        "covenant-day:classes.groups[0].rows[0].label",
+        "southlake-christian:classes.groups[0].rows[0].label"
       ]
     },
     {
@@ -281,7 +289,8 @@
       "at": [
         "charlotte-christian:classes.groups[0].rows[1].label",
         "covenant-day:classes.groups[0].rows[1].label",
-        "carmel-christian:classes.groups[0].rows[0].label"
+        "carmel-christian:classes.groups[0].rows[0].label",
+        "southlake-christian:classes.groups[0].rows[1].label"
       ]
     },
     {
@@ -297,7 +306,8 @@
       "at": [
         "charlotte-christian:classes.groups[0].rows[2].label",
         "covenant-day:classes.groups[0].rows[2].label",
-        "carmel-christian:classes.groups[0].rows[1].label"
+        "carmel-christian:classes.groups[0].rows[1].label",
+        "southlake-christian:classes.groups[0].rows[2].label"
       ]
     },
     {
@@ -313,7 +323,8 @@
       "at": [
         "charlotte-christian:classes.groups[0].rows[3].label",
         "covenant-day:classes.groups[0].rows[3].label",
-        "carmel-christian:classes.groups[0].rows[2].label"
+        "carmel-christian:classes.groups[0].rows[2].label",
+        "southlake-christian:classes.groups[0].rows[3].label"
       ]
     },
     {
@@ -329,7 +340,8 @@
       "at": [
         "charlotte-christian:classes.groups[0].rows[4].label",
         "covenant-day:classes.groups[0].rows[4].label",
-        "carmel-christian:classes.groups[0].rows[3].label"
+        "carmel-christian:classes.groups[0].rows[3].label",
+        "southlake-christian:classes.groups[0].rows[4].label"
       ]
     },
     {
@@ -345,7 +357,8 @@
       "at": [
         "charlotte-christian:classes.groups[0].rows[5].label",
         "covenant-day:classes.groups[0].rows[5].label",
-        "carmel-christian:classes.groups[0].rows[4].label"
+        "carmel-christian:classes.groups[0].rows[4].label",
+        "southlake-christian:classes.groups[0].rows[5].label"
       ]
     },
     {
@@ -363,6 +376,7 @@
         "covenant-day:classes.groups[1].name",
         "carmel-christian:classes.groups[1].name",
         "hickory-grove-christian:classes.groups[1].name",
+        "southlake-christian:classes.groups[1].name",
         "trinity-episcopal:classes.groups[1].name"
       ]
     },
@@ -433,7 +447,8 @@
       "t": "Upper School",
       "of": "bfabeb69",
       "at": [
-        "charlotte-christian:classes.groups[2].name"
+        "charlotte-christian:classes.groups[2].name",
+        "southlake-christian:classes.groups[2].name"
       ]
     },
     {
@@ -449,7 +464,8 @@
       "at": [
         "charlotte-christian:classes.groups[2].rows[0].label",
         "covenant-day:classes.groups[2].rows[0].label",
-        "hickory-grove-christian:classes.groups[2].rows[0].label"
+        "hickory-grove-christian:classes.groups[2].rows[0].label",
+        "southlake-christian:classes.groups[2].rows[1].label"
       ]
     },
     {
@@ -465,7 +481,8 @@
       "at": [
         "charlotte-christian:classes.groups[2].rows[1].label",
         "covenant-day:classes.groups[2].rows[1].label",
-        "hickory-grove-christian:classes.groups[2].rows[1].label"
+        "hickory-grove-christian:classes.groups[2].rows[1].label",
+        "southlake-christian:classes.groups[2].rows[0].label"
       ]
     },
     {
@@ -848,6 +865,7 @@
         "covenant-day:families.headline",
         "carmel-christian:families.headline",
         "hickory-grove-christian:families.headline",
+        "southlake-christian:families.headline",
         "trinity-episcopal:families.headline"
       ]
     },
@@ -860,6 +878,7 @@
         "covenant-day:families.groups[0].name",
         "carmel-christian:families.groups[0].name",
         "hickory-grove-christian:families.groups[0].name",
+        "southlake-christian:families.groups[0].name",
         "trinity-episcopal:families.groups[0].name"
       ]
     },
@@ -897,7 +916,8 @@
       "of": "df592ad8",
       "at": [
         "charlotte-christian:families.groups[0].rows[2].label",
-        "hickory-grove-christian:families.groups[0].rows[4].label"
+        "hickory-grove-christian:families.groups[0].rows[4].label",
+        "southlake-christian:families.groups[0].rows[1].label"
       ]
     },
     {
@@ -912,7 +932,8 @@
       "of": "cd83f059",
       "at": [
         "charlotte-christian:families.groups[0].rows[3].label",
-        "hickory-grove-christian:families.groups[0].rows[0].label"
+        "hickory-grove-christian:families.groups[0].rows[0].label",
+        "southlake-christian:families.groups[0].rows[2].label"
       ]
     },
     {
@@ -965,7 +986,8 @@
         "charlotte-christian:families.groups[1].rows[1].label",
         "covenant-day:families.groups[1].rows[0].label",
         "carmel-christian:families.groups[1].rows[0].label",
-        "hickory-grove-christian:families.groups[1].rows[0].label"
+        "hickory-grove-christian:families.groups[1].rows[0].label",
+        "southlake-christian:families.groups[1].rows[1].label"
       ]
     },
     {
@@ -1025,7 +1047,8 @@
         "charlotte-christian:families.groups[1].rows[5].label",
         "covenant-day:families.groups[1].rows[2].label",
         "carmel-christian:families.groups[1].rows[5].label",
-        "hickory-grove-christian:families.groups[1].rows[3].label"
+        "hickory-grove-christian:families.groups[1].rows[3].label",
+        "southlake-christian:families.groups[1].rows[0].label"
       ]
     },
     {
@@ -2317,6 +2340,7 @@
         "charlotte-catholic:families.groups[1].name",
         "covenant-day:families.groups[1].name",
         "carmel-christian:families.groups[1].name",
+        "southlake-christian:families.groups[1].name",
         "trinity-episcopal:families.groups[1].name"
       ]
     },
@@ -2451,7 +2475,8 @@
       "of": "7abf615e",
       "at": [
         "charlotte-catholic:families.groups[3].name",
-        "carmel-christian:families.groups[2].name"
+        "carmel-christian:families.groups[2].name",
+        "southlake-christian:families.groups[2].name"
       ]
     },
     {
@@ -2459,7 +2484,8 @@
       "of": "0f813aa9",
       "at": [
         "charlotte-catholic:families.groups[3].rows[0].label",
-        "carmel-christian:families.groups[2].rows[0].label"
+        "carmel-christian:families.groups[2].rows[0].label",
+        "southlake-christian:families.groups[2].rows[0].label"
       ]
     },
     {
@@ -2791,7 +2817,8 @@
       "at": [
         "charlotte-catholic:ask.headline",
         "covenant-day:ask.headline",
-        "carmel-christian:ask.headline"
+        "carmel-christian:ask.headline",
+        "southlake-christian:ask.headline"
       ]
     },
     {
@@ -3789,7 +3816,8 @@
       "t": "Semèn Misyon",
       "of": "63913b46",
       "at": [
-        "covenant-day:service.entries[2].title"
+        "covenant-day:service.entries[2].title",
+        "southlake-christian:service.entries[2].title"
       ]
     },
     {
@@ -4137,7 +4165,8 @@
       "of": "0462af41",
       "at": [
         "carmel-christian:stats[1].label",
-        "hickory-grove-christian:stats[2].label"
+        "hickory-grove-christian:stats[2].label",
+        "southlake-christian:stats[1].label"
       ]
     },
     {
@@ -4428,7 +4457,8 @@
       "t": "Apologetics",
       "of": "93858c8d",
       "at": [
-        "carmel-christian:classes.groups[2].rows[1].label"
+        "carmel-christian:classes.groups[2].rows[1].label",
+        "southlake-christian:classes.groups[2].rows[3].label"
       ]
     },
     {
@@ -5672,7 +5702,8 @@
       "t": "Chapel Band",
       "of": "bbdc6ef1",
       "at": [
-        "hickory-grove-christian:chapel.entries[5].title"
+        "hickory-grove-christian:chapel.entries[5].title",
+        "southlake-christian:chapel.entries[4].title"
       ]
     },
     {
@@ -5861,7 +5892,8 @@
       "t": "Systematic Theology",
       "of": "2723738e",
       "at": [
-        "hickory-grove-christian:classes.groups[2].rows[3].label"
+        "hickory-grove-christian:classes.groups[2].rows[3].label",
+        "southlake-christian:classes.groups[2].rows[2].label"
       ]
     },
     {
@@ -6574,6 +6606,1278 @@
       ]
     },
     {
+      "t": "SouthLake Christian Academy afilye ak SouthLake Presbyterian Church, e se manm legliz sa a ki te fonde lekòl la. Chak elèv pran yon kou Bib chak ane, epi chak divizyon gen yon chapèl chak semèn.",
+      "of": "b0fc8ca2",
+      "at": [
+        "southlake-christian:lead.strong"
+      ]
+    },
+    {
+      "t": "Lekòl la di fondatè li yo te vle l pwoklame Kris, pandan l ap akeyi elèv tout relijyon.",
+      "of": "6794cec8",
+      "at": [
+        "southlake-christian:lead.muted"
+      ]
+    },
+    {
+      "t": "Mèkredi maten nan Lower School, ak chak mèkredi nan Upper School",
+      "of": "a5f88b19",
+      "at": [
+        "southlake-christian:stats[0].note"
+      ]
+    },
+    {
+      "t": "sou toule twa diplòm yo; chak kou Bib vo 0.5 kredi",
+      "of": "2088cfb8",
+      "at": [
+        "southlake-christian:stats[1].note"
+      ]
+    },
+    {
+      "t": "klas ki ale Windy Gap chak otòn",
+      "of": "d1d1feb2",
+      "at": [
+        "southlake-christian:stats[2].label"
+      ]
+    },
+    {
+      "t": "de jou ak de nwit nan yon sant retrèt nan mòn North Carolina yo",
+      "of": "82f169ba",
+      "at": [
+        "southlake-christian:stats[2].note"
+      ]
+    },
+    {
+      "t": "èdtan volontè pa semès",
+      "of": "723c0845",
+      "at": [
+        "southlake-christian:stats[3].label"
+      ]
+    },
+    {
+      "t": "pou chak manm Student Mission Fellowship",
+      "of": "6b8556e1",
+      "at": [
+        "southlake-christian:stats[3].note"
+      ]
+    },
+    {
+      "t": "Chak divizyon gen chapèl chak semèn. Chapèl Lower School la fèt mèkredi maten, epi Upper School la rezève mèkredi pou chapèl. Yo envite paran yo nan chapèl Lower School la.",
+      "of": "f5ef75a5",
+      "at": [
+        "southlake-christian:chapel.headline"
+      ]
+    },
+    {
+      "t": "Chapèl pou Junior Kindergarten rive klas 2",
+      "of": "5eee24e2",
+      "at": [
+        "southlake-christian:chapel.entries[0].title"
+      ]
+    },
+    {
+      "t": "Mèkredi maten. Elèv ki pi piti yo gen pwòp sesyon pa yo chak semèn. Chapèl la anseye istwa Bib la atravè chante, lekti Ekriti yo, videyo ak ansèyman.",
+      "of": "967e42b6",
+      "at": [
+        "southlake-christian:chapel.entries[0].text"
+      ]
+    },
+    {
+      "t": "Chapèl pou klas 3–6",
+      "of": "8b79dc27",
+      "at": [
+        "southlake-christian:chapel.entries[1].title"
+      ]
+    },
+    {
+      "t": "Paj Lower School la dekri yon sesyon apa chak semèn pou klas 3–6.",
+      "of": "d7115bc6",
+      "at": [
+        "southlake-christian:chapel.entries[1].text"
+      ]
+    },
+    {
+      "t": "Klas 5 ak 6 fè pati Middle School la. Paj lekòl la pa di si elèv sa yo toujou patisipe nan sesyon sa a.",
+      "of": "dfeb1cf1",
+      "at": [
+        "southlake-christian:chapel.entries[1].muted"
+      ]
+    },
+    {
+      "t": "Elèv Middle School yo gen yon sèvis chapèl chak semèn.",
+      "of": "67d9937a",
+      "at": [
+        "southlake-christian:chapel.entries[2].text"
+      ]
+    },
+    {
+      "t": "Paj lekòl la pa bay jou a.",
+      "of": "ae9da40e",
+      "at": [
+        "southlake-christian:chapel.entries[2].muted"
+      ]
+    },
+    {
+      "t": "Chak mèkredi. Lekòl la rele chapèl chak semèn nan pi bèl moman kominotè nan semèn Upper School la. Li reyini oratè chapèl yo, gwoup mizik adorasyon elèv yo, ak yon tan pou lapriyè ak chante.",
+      "of": "9b9d0f2b",
+      "at": [
+        "southlake-christian:chapel.entries[3].text"
+      ]
+    },
+    {
+      "t": "Pwofil 2025-26 lekòl la mete mèkredi apa pou chapèl. Lòt jou yo, kou yo fèt an blòk 90 minit.",
+      "of": "40fb56b0",
+      "at": [
+        "southlake-christian:chapel.entries[3].muted"
+      ]
+    },
+    {
+      "t": "Yon kou Upper School ki vo 0.5 kredi, sou lis kou 2026-2027 la pou tout klas yo. Gwoup mizik adorasyon elèv yo fè pati chapèl Upper School la chak semèn.",
+      "of": "2d97f1ce",
+      "at": [
+        "southlake-christian:chapel.entries[4].text"
+      ]
+    },
+    {
+      "t": "Paj mizik la nonmen yon Worship Band (gwoup mizik adorasyon) tou.",
+      "of": "52aa9b4f",
+      "at": [
+        "southlake-christian:chapel.entries[4].muted"
+      ]
+    },
+    {
+      "t": "Kiyès ki pale",
+      "of": "3b5bdad6",
+      "at": [
+        "southlake-christian:chapel.entries[5].title"
+      ]
+    },
+    {
+      "t": "Nan Lower School, yon oratè diferan chak semèn bay yon kout mesaj sou tèm ane a. Pami oratè yo gen pwofesè, manm administrasyon an, pastè, lidè kominote a ak misyonè.",
+      "of": "413a1ee6",
+      "at": [
+        "southlake-christian:chapel.entries[5].text"
+      ]
+    },
+    {
+      "t": "Klas yo dirije angajman yo (pledges), lapriyè ak adorasyon youn apre lòt. Chapèl Upper School la resevwa divès oratè tou.",
+      "of": "d4f2cf74",
+      "at": [
+        "southlake-christian:chapel.entries[5].muted"
+      ]
+    },
+    {
+      "t": "Paran yo byenveni",
+      "of": "e8753b3c",
+      "at": [
+        "southlake-christian:chapel.entries[6].title"
+      ]
+    },
+    {
+      "t": "Yo envite paran yo vin asiste chapèl Lower School la. Lekòl la di se youn nan moman elèv yo ak pwofesè yo pi renmen nan semèn nan.",
+      "of": "dd6f44e4",
+      "at": [
+        "southlake-christian:chapel.entries[6].text"
+      ]
+    },
+    {
+      "t": "Chapèl espesyal",
+      "of": "471f9698",
+      "at": [
+        "southlake-christian:chapel.entries[7].title"
+      ]
+    },
+    {
+      "t": "Chak prentan, Semèn Misyon an pote sèvis chapèl ki konsantre sou travay misyon atravè lemonn. Kalandriye 2026–27 la gen yon Christmas Mission Focus Chapel (chapèl Nwèl sou misyon) tou nan mwa novanm.",
+      "of": "361a37c5",
+      "at": [
+        "southlake-christian:chapel.entries[7].text"
+      ]
+    },
+    {
+      "t": "Yon chemen kat an atravè Bib la.",
+      "of": "4a276041",
+      "at": [
+        "southlake-christian:chapel.note.strong"
+      ]
+    },
+    {
+      "t": "Chapèl Lower School la swiv The Gospel Project. Elèv yo fè yon sik kat an atravè tout Bib la, ak aksan sou gwo istwa plan Bondye a.",
+      "of": "1ea4cf57",
+      "at": [
+        "southlake-christian:chapel.note.text"
+      ]
+    },
+    {
+      "t": "Manyèl la mete sèvis chapèl chak semèn, lekti Ekriti yo, sesyon lapriyè ak kou Bib nan lis sa ki fè pati pwogram lekòl la.",
+      "of": "73fd6b57",
+      "at": [
+        "southlake-christian:chapel.note.muted"
+      ]
+    },
+    {
+      "t": "Chak elèv pran yon kou Bib chak ane, depi Junior Kindergarten rive nan 12yèm ane. Men sa klas ki pi piti yo etidye ak ki kou Upper School la ofri. Yon elèv Upper School bezwen de kredi Bib pou gradye.",
+      "of": "d8d770f8",
+      "at": [
+        "southlake-christian:classes.headline"
+      ]
+    },
+    {
+      "t": "Nan seksyon Upper School li a, manyèl la di: “Tout elèv dwe pran yon kou Bib chak ane.” Lekòl la konte kou Bib chak jou kòm yon pati nan lavi lekòl la.",
+      "of": "ae0f7dbd",
+      "at": [
+        "southlake-christian:classes.intro.text"
+      ]
+    },
+    {
+      "t": "Klas Lower School ak Middle School yo sèvi ak pwogram Deep Roots. Lekòl la di li gide elèv yo pou yo gade tout lavi a nan yon pèspektiv biblik.",
+      "of": "594232a7",
+      "at": [
+        "southlake-christian:classes.intro.muted"
+      ]
+    },
+    {
+      "t": "Leson Bib chak jou yo bay yon apèsi sou istwa Ansyen ak Nouvo Testaman yo.",
+      "of": "7376ec7c",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Yon apèsi sou Bib la: istwa Ansyen Testaman, lavi Kris ak kalite karaktè biblik.",
+      "of": "bf2a9698",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[1].detail"
+      ]
+    },
+    {
+      "t": "Leson nan Ansyen Testaman an, depi kreyasyon an rive nan Moyiz.",
+      "of": "b38df9f9",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[2].detail"
+      ]
+    },
+    {
+      "t": "Leson ki soti nan lavi Kris.",
+      "of": "911ff5fb",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[3].detail"
+      ]
+    },
+    {
+      "t": "Leson nan Ansyen Testaman an.",
+      "of": "c7f2215e",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[4].detail"
+      ]
+    },
+    {
+      "t": "Leson nan Nouvo Testaman an, ak aksan sou premye legliz la.",
+      "of": "fd4c88ae",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[5].detail"
+      ]
+    },
+    {
+      "t": "Pwogram Deep Roots",
+      "of": "41138e81",
+      "at": [
+        "southlake-christian:classes.groups[1].tally"
+      ]
+    },
+    {
+      "t": "Bib, klas 5 ak 6",
+      "of": "67fac921",
+      "at": [
+        "southlake-christian:classes.groups[1].rows[0].label"
+      ]
+    },
+    {
+      "t": "Elèv yo eksplore Ansyen ak Nouvo Testaman yo: kontèks istorik la, pèsonaj kle yo ak leson moral yo. Yo aprann nan diskisyon, nan pwojè ak lè yo aprann vèsè pa kè.",
+      "of": "2f212704",
+      "at": [
+        "southlake-christian:classes.groups[1].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Bib, klas 7 ak 8",
+      "of": "6f982bc5",
+      "at": [
+        "southlake-christian:classes.groups[1].rows[1].label"
+      ]
+    },
+    {
+      "t": "Menm etid Deep Roots la sou Ansyen ak Nouvo Testaman yo. Elèv yo travay tou sou yon pwogram espesyal prensipal anseyan Bib lekòl la ekri.",
+      "of": "76f09f08",
+      "at": [
+        "southlake-christian:classes.groups[1].rows[1].detail"
+      ]
+    },
+    {
+      "t": "2 kredi Bib pou gradye",
+      "of": "49f46bff",
+      "at": [
+        "southlake-christian:classes.groups[2].tally"
+      ]
+    },
+    {
+      "t": "Sou lis kou 2026-2027 la pou klas 9 ak 10.",
+      "of": "5064572e",
+      "at": [
+        "southlake-christian:classes.groups[2].rows[0].detail",
+        "southlake-christian:classes.groups[2].rows[1].detail"
+      ]
+    },
+    {
+      "t": "Sou lis kou 2026-2027 la pou klas 11 ak 12.",
+      "of": "caac71bb",
+      "at": [
+        "southlake-christian:classes.groups[2].rows[2].detail",
+        "southlake-christian:classes.groups[2].rows[4].detail"
+      ]
+    },
+    {
+      "t": "Sou lis kou 2026-2027 la pou klas 11 ak 12. Apolojetik se agiman pou defann lafwa kretyen an.",
+      "of": "33e050f7",
+      "at": [
+        "southlake-christian:classes.groups[2].rows[3].detail"
+      ]
+    },
+    {
+      "t": "Theology of Religions",
+      "of": "f6df81d9",
+      "at": [
+        "southlake-christian:classes.groups[2].rows[4].label"
+      ]
+    },
+    {
+      "t": "De kredi, yon demi kredi alafwa.",
+      "of": "3798265b",
+      "at": [
+        "southlake-christian:classes.note.strong"
+      ]
+    },
+    {
+      "t": "Chak kou Bib Upper School vo 0.5 kredi. Toule twa diplòm yo (Honors, Academic ak General) mande 2 kredi Bib. Seksyon Kou yo Ofri a di sa pifò nan kou sa yo kouvri.",
+      "of": "a0acdebf",
+      "at": [
+        "southlake-christian:classes.note.text"
+      ]
+    },
+    {
+      "t": "Paj lekòl la pa di ki tradiksyon Bib klas yo itilize. Yo pa di non plis sa yon elèv ki antre nan nivo lekòl segondè dwe pran.",
+      "of": "f5baf9ac",
+      "at": [
+        "southlake-christian:classes.note.muted"
+      ]
+    },
+    {
+      "t": "Klas 7–12 yo pase de jou ak de nwit nan Windy Gap chak otòn. Klas ki pi piti yo gen yon retrèt yon sèl jou oswa sòti yon jounen. Lekòl la planifye jou sa yo pou renouvèlman espirityèl ak pou bati relasyon.",
+      "of": "791d0b5e",
+      "at": [
+        "southlake-christian:retreats.headline"
+      ]
+    },
+    {
+      "t": "Klas 7–12: Windy Gap",
+      "of": "f7d4d645",
+      "at": [
+        "southlake-christian:retreats.cells[0].title"
+      ]
+    },
+    {
+      "t": "Chak otòn, elèv yo ale Windy Gap, yon sant retrèt ki pou Young Life, nan mòn North Carolina yo. Yo pase de jou ak de nwit la. Chak jou gen chapèl maten ak aswè, konpetisyon zanmitay ant klas yo ak tan lib nan aprèmidi. Kalandriye 2026–27 la gen vwayaj apa pou klas 7–8 ak pou klas 9–12, toude nan otòn 2026.",
+      "of": "b5d68ac1",
+      "at": [
+        "southlake-christian:retreats.cells[0].text"
+      ]
+    },
+    {
+      "t": "Klas 6: yon retrèt yon sèl jou",
+      "of": "0111f4a7",
+      "at": [
+        "southlake-christian:retreats.cells[1].title"
+      ]
+    },
+    {
+      "t": "Elèv sizyèm ane yo ale nan yon zòn retrèt toupre pou yon aktivite yon sèl jou ki dire pi lontan.",
+      "of": "7a1550ae",
+      "at": [
+        "southlake-christian:retreats.cells[1].text"
+      ]
+    },
+    {
+      "t": "Klas 5: yon jounen deyò lekòl la",
+      "of": "e0c29524",
+      "at": [
+        "southlake-christian:retreats.cells[2].title"
+      ]
+    },
+    {
+      "t": "Elèv senkyèm ane yo pase yon jounen lekòl nan yon kote nan zòn nan.",
+      "of": "9173a4b9",
+      "at": [
+        "southlake-christian:retreats.cells[2].text"
+      ]
+    },
+    {
+      "t": "Lower School: sòti yon jounen",
+      "of": "885fca32",
+      "at": [
+        "southlake-christian:retreats.cells[3].title"
+      ]
+    },
+    {
+      "t": "Elèv Lower School yo fè plizyè sòti yon jounen. Lekòl la nonmen Billy Graham Library, Duke Energy Exploratorium ak Rural Hill Amazing Maize Maze, ki fèt chak ane.",
+      "of": "a5e3035a",
+      "at": [
+        "southlake-christian:retreats.cells[3].text"
+      ]
+    },
+    {
+      "t": "Yon wòl lidèchip pou elèv.",
+      "of": "5ef06794",
+      "at": [
+        "southlake-christian:retreats.note.strong"
+      ]
+    },
+    {
+      "t": "Yon Windy Gap Leadership Committee se youn nan wòl lidèchip elèv ka genyen nan Upper School la.",
+      "of": "cab935de",
+      "at": [
+        "southlake-christian:retreats.note.text"
+      ]
+    },
+    {
+      "t": "Paj lekòl la pa di si Windy Gap obligatwa, ni si frè eskolè a kouvri l.",
+      "of": "ad23f033",
+      "at": [
+        "southlake-christian:retreats.note.muted"
+      ]
+    },
+    {
+      "t": "Kote elèv Upper School yo pale sou lafwa nan pi piti gwoup: advisory chak semèn, etid biblik pwofesè ak elèv dirije, yon klib fòmasyon disip ak yon gwoup kretyen ki reyini vandredi maten.",
+      "of": "6ed1f45e",
+      "at": [
+        "southlake-christian:groups.headline"
+      ]
+    },
+    {
+      "t": "Advisory",
+      "of": "1597c5ce",
+      "at": [
+        "southlake-christian:groups.entries[0].title"
+      ]
+    },
+    {
+      "t": "Chak pwofesè nan nivo lekòl segondè a sèvi kòm mantò pou yon ti gwoup elèv nan sesyon Advisory chak semèn. Lekòl la di sesyon yo bati relasyon ki pwofon epi yo ankouraje kwasans espirityèl.",
+      "of": "1a669c00",
+      "at": [
+        "southlake-christian:groups.entries[0].text"
+      ]
+    },
+    {
+      "t": "Etid biblik pa nivo klas",
+      "of": "e53eb688",
+      "at": [
+        "southlake-christian:groups.entries[1].title"
+      ]
+    },
+    {
+      "t": "Upper School la gen etid biblik pou chak nivo klas, pwofesè dirije.",
+      "of": "fd7dd301",
+      "at": [
+        "southlake-christian:groups.entries[1].text"
+      ]
+    },
+    {
+      "t": "Klib Bible Study (etid biblik)",
+      "of": "ac2ac464",
+      "at": [
+        "southlake-christian:groups.entries[2].title"
+      ]
+    },
+    {
+      "t": "Yon klib elèv yo dirije.",
+      "of": "4428d2e1",
+      "at": [
+        "southlake-christian:groups.entries[2].text"
+      ]
+    },
+    {
+      "t": "Crown & Anchor Discipleship Club",
+      "of": "cc2e0e3c",
+      "at": [
+        "southlake-christian:groups.entries[3].title"
+      ]
+    },
+    {
+      "t": "Pou tifi Upper School ki gen pasyon pou swiv Kris. Manm yo diskite sijè biblik, yo grandi kòm disip Kris epi yo aprann sèvi kòm mantò pou lòt moun. Klib la reyini chak semèn pandan lè manje midi.",
+      "of": "0ffb4619",
+      "at": [
+        "southlake-christian:groups.entries[3].text"
+      ]
+    },
+    {
+      "t": "Student Mission Fellowship",
+      "of": "c0de3c33",
+      "at": [
+        "southlake-christian:groups.entries[4].title",
+        "southlake-christian:service.entries[1].title"
+      ]
+    },
+    {
+      "t": "Elèv Upper School yo reyini chak vandredi a 7:15 a.m. nan Mezzanine lan. Gwoup la dirije travay lekòl la ak Caterpillar Ministries, ki dekri sou kat Sèvis ak misyon an.",
+      "of": "b3200de0",
+      "at": [
+        "southlake-christian:groups.entries[4].text"
+      ]
+    },
+    {
+      "t": "Tout gwoup ki sou kat sa a nan Upper School.",
+      "of": "79c58db8",
+      "at": [
+        "southlake-christian:groups.note.text"
+      ]
+    },
+    {
+      "t": "Paj lekòl la pa dekri okenn ti gwoup lafwa pou elèv Lower School oswa Middle School. Lekòl la nonmen Bible Journaling tou kòm yon pwogram apre lekòl, men paj piblik li yo pa di pou ki klas li ye.",
+      "of": "6bb1c7c6",
+      "at": [
+        "southlake-christian:groups.note.muted"
+      ]
+    },
+    {
+      "t": "Misyon lekòl la, sa li espere elèv li yo vin ye, vizyon li ak valè fondamantal li yo, ansanm ak deklarasyon lafwa li, nan pwòp mo lekòl la.",
+      "of": "7303ab5f",
+      "at": [
+        "southlake-christian:beliefs.headline"
+      ]
+    },
+    {
+      "t": "“SouthLake Christian Academy egziste pou glwa Bondye ak pou misyon Bondye pou pwoklame levanjil la, pandan l ap edike epi fòme moun nan antye kòm disip nan tout aspè reyalite Bondye a.”",
+      "of": "4603290f",
+      "at": [
+        "southlake-christian:beliefs.mission"
+      ]
+    },
+    {
+      "t": "Disip Kris ki fidèl",
+      "of": "142381c8",
+      "at": [
+        "southlake-christian:beliefs.outcomes[0].name"
+      ]
+    },
+    {
+      "t": "Yo montre, nan pawòl ak nan aksyon, yo konnen Kris pèsonèlman kòm Sovè. Yo pouswiv yon fòmasyon espirityèl ki pa janm sispann. Yo gen yon konesans Bib la k ap grandi. Yo bay egzanp valè kretyen biblik, sitou valè Beyatitid yo ak fwi Lespri a. Yo montre yon angajman nan disiplin espirityèl yo. Yo montre yon angajman pou patisipe nan yon legliz lokal.",
+      "of": "706656d6",
+      "at": [
+        "southlake-christian:beliefs.outcomes[0].text"
+      ]
+    },
+    {
+      "t": "Lidè ki gen enfliyans",
+      "of": "bfd291f4",
+      "at": [
+        "southlake-christian:beliefs.outcomes[1].name"
+      ]
+    },
+    {
+      "t": "Yo bay egzanp lidèchip kote yo gen enfliyans. Yo ranpli responsablite pèsonèl ak pwofesyonèl yo. Yo pratike lidèchip kòm sèvitè. Yo montre konpetans mondyal ak konsyans kiltirèl.",
+      "of": "8f02bd64",
+      "at": [
+        "southlake-christian:beliefs.outcomes[1].text"
+      ]
+    },
+    {
+      "t": "Moun k ap aprann pandan tout lavi yo",
+      "of": "44571066",
+      "at": [
+        "southlake-christian:beliefs.outcomes[2].name"
+      ]
+    },
+    {
+      "t": "Yo pouswiv yon kwasans entèlektyèl ki pa janm sispann. Yo montre konpetans akademik yo bezwen pou sa yo pral fè pita. Yo kominike byen nan fòm vèbal, ekri ak dijital. Yo pèsevere nan difikilte. Yo fò nan rezoud pwoblèm.",
+      "of": "325b9d2b",
+      "at": [
+        "southlake-christian:beliefs.outcomes[2].text"
+      ]
+    },
+    {
+      "t": "Sitwayen ki bay bon egzanp",
+      "of": "ec0997f1",
+      "at": [
+        "southlake-christian:beliefs.outcomes[3].name"
+      ]
+    },
+    {
+      "t": "Yo viv sa Micah 6:8 mande: fè sa ki jis, renmen mizèrikòd, epi mache avèk imilite ansanm ak Bondye. Yo montre entegrite moral ak espirityèl. Yo bay egzanp bon jesyon biblik sou sa Bondye konfye yo. Yo aji ak responsablite nan kominote lokal yo ak nan pi gwo kontèks mondyal. Yo montre yo kapab gen relasyon ak anpati avèk moun ki soti nan lòt kilti, epi respekte imaj Bondye nan chak moun. Yo chèche amelyore lavi lòt moun kote yo gen enfliyans.",
+      "of": "9a332560",
+      "at": [
+        "southlake-christian:beliefs.outcomes[3].text"
+      ]
+    },
+    {
+      "t": "Kat kalite gradye, kat valè fondamantal.",
+      "of": "b2bba553",
+      "at": [
+        "southlake-christian:beliefs.note.strong"
+      ]
+    },
+    {
+      "t": "Lekòl la rele kat gwoup ki anwo yo Expected Student Outcomes (rezilta yo atann pou elèv yo). Valè fondamantal yo se Respè, Entegrite, Bonte ak Lajwa.",
+      "of": "7eb7c900",
+      "at": [
+        "southlake-christian:beliefs.note.text"
+      ]
+    },
+    {
+      "t": "Vizyon lekòl la: “Pou Kris ka gen premye plas nan tout bagay (Kolosyen 1:18).”",
+      "of": "7a9f07e6",
+      "at": [
+        "southlake-christian:beliefs.note.muted"
+      ]
+    },
+    {
+      "t": "“Nou kwè Ekriti Ansyen ak Nouvo Testaman yo enspire pa Bondye mo pou mo; nan yo, Li revele tèt Li bay limanite, epi Li revele volonte Li ak chemen Li pou tout gason ak tout fanm; epi yo gen otorite siprèm ak final nan zafè lafwa, lavi ak estanda edikasyon. Ekriti yo anseye: Gen yon sèl Bondye, Kreyatè syèl la ak tè a ak tout sa ki ladan yo, ki egziste pou tout tan nan twa pèsòn: Papa a, Pitit la ak Sentespri a, ki gen menm esans e ki egal nan chak pèfeksyon diven.”",
+      "of": "1bd56c30",
+      "at": [
+        "southlake-christian:beliefs.articles[0]"
+      ]
+    },
+    {
+      "t": "“Bondye gen yon konesans pafè sou tout zèv Li yo, sou rezilta final chak evènman, ak sou kondisyon chak kreyati entèlijan nan fen lavi li; kidonk Li gen yon plan byen ranje konsènan kreyasyon, pwovidans ak lagras, depi nan letènite.”",
+      "of": "10ca590f",
+      "at": [
+        "southlake-christian:beliefs.articles[1]"
+      ]
+    },
+    {
+      "t": "“Bondye te kreye lòm dapre pwòp imaj Li, sen e dwat, epi Li te etabli l, konsènan eta moral desandan li yo, kòm chèf piblik yo ak reprezantan yo.”",
+      "of": "1cd64276",
+      "at": [
+        "southlake-christian:beliefs.articles[2]"
+      ]
+    },
+    {
+      "t": "“Lòm te tonbe soti nan eta inosans ak sentete li a, paske li te dezobeyi kòmandman Bondye. Kòm konsekans chit lòm ak jan li te vire do bay Bondye, lòm te pèdi lavi espirityèl li; li te vin mouri nan peche e li te vin anba pouvwa dyab la. Lanmò espirityèl sa a pase bay tout ras moun nan nèt, konsa chak moun vin egziste ak yon kè ki twonpe plis pase tout bagay e nan yon eta depravasyon moral konplè, anba kòlè ak jijman Bondye, epi li bezwen rejenerasyon nanm, kò ak lespri.”",
+      "of": "4f4c579b",
+      "at": [
+        "southlake-christian:beliefs.articles[3]"
+      ]
+    },
+    {
+      "t": "“Jezikri, Pitit inik Bondye a, se Pawòl etènèl la ki te parèt nan lachè; Li te konsevwa pa Sentespri a, epi Li te fèt nan Vyèj Mari; Li se vrè Bondye e vrè moun. Pou fè travay redanmsyon lòm nan avanse, Senyè Jezikri te soufri epi Li te mouri pou peche nou yo, dapre Ekriti a, kòm yon sakrifis ki reprezante nou e ki pran plas nou. Li te leve soti vivan nan lanmò nan kò glorifye Li, Li te monte nan syèl la, epi, kòm gwo Granprèt nou ak Avoka nou, Li vivan pou tout tan pou L entèsede pou nou. Li vivan anwo nan syèl la kòm Tèt Legliz la, epi L ap tounen sou latè pou L jije lemonn epi gouvènen sou tout bagay.”",
+      "of": "94d84750",
+      "at": [
+        "southlake-christian:beliefs.articles[4]"
+      ]
+    },
+    {
+      "t": "“Tout moun ki mete tout lafwa yo nan non Kris la jistifye sou baz san Li ki te koule a, epi yo resevwa kado lavi etènèl la pa lagras Bondye; konsa yo vin pitit Bondye.”",
+      "of": "c4a0dfd3",
+      "at": [
+        "southlake-christian:beliefs.articles[5]"
+      ]
+    },
+    {
+      "t": "“Sentespri a, twazyèm pèsòn Divinite a, konvenk lòm de peche yo, epi Li rejenere kwayan yo pou yo viv yon lavi sen; Li se Pwofesè Pawòl Bondye a; Li se Limyè lespri nou, santiman nou ak moral nou. Sanktifikasyon se yon travay diven e pwogresif Sentespri a fè; se konsa Bondye mete kwayan an apa epi, pa mwayen yon volonte ki soumèt, Li akonpli nan li ak atravè li sa ki fè L plezi anpil, grasa Jezikri. Travay sa a rive nan bout li nan redanmsyon kò a. Moun ki renouvle nan Kris la vin kapab adore Bondye, sèvi L epi jwi L pou tout tan.”",
+      "of": "b22c17ff",
+      "at": [
+        "southlake-christian:beliefs.articles[6]"
+      ]
+    },
+    {
+      "t": "Lekòl la afilye ak SouthLake Presbyterian Church. Se manm legliz la ki te fonde l, epi li kenbe doktrin legliz la.",
+      "of": "0c94d683",
+      "at": [
+        "southlake-christian:church.headline"
+      ]
+    },
+    {
+      "t": "“Kòm yon lekòl ki afilye ak SouthLake Presbyterian Church, nou afime epi nou anbrase ekspresyon pi konplè pozisyon doktrinal legliz la, jan li ye nan Konfesyon Lafwa Westminster la (Westminster Confession of Faith), Gran Katechis la (Larger Catechism) ak Ti Katechis la (Shorter Catechism), ki ansanm se yon abit moun ka fè konfyans lè gen dezakò sou doktrin.”",
+      "of": "6ad41fdd",
+      "at": [
+        "southlake-christian:church.relationship"
+      ]
+    },
+    {
+      "t": "Doktrin",
+      "of": "54c8aabf",
+      "at": [
+        "southlake-christian:church.rows[0].label"
+      ]
+    },
+    {
+      "t": "Lekòl la afime pozisyon doktrinal legliz la. Li nan Konfesyon Lafwa Westminster la, Gran Katechis la ak Ti Katechis la. Manyèl la rele twa dokiman yo ansanm yon gid moun ka fè konfyans lè yo pa dakò sou doktrin.",
+      "of": "5433e180",
+      "at": [
+        "southlake-christian:church.rows[0].detail"
+      ]
+    },
+    {
+      "t": "Fondatè yo",
+      "of": "8b072f65",
+      "at": [
+        "southlake-christian:church.rows[1].label"
+      ]
+    },
+    {
+      "t": "Se manm SouthLake Presbyterian Church ki te fonde lekòl la. Yo te vle l prepare elèv pou inivèsite epi pwoklame Kris, pandan l ap akeyi elèv tout relijyon.",
+      "of": "139998d9",
+      "at": [
+        "southlake-christian:church.rows[1].detail"
+      ]
+    },
+    {
+      "t": "Premye lokal",
+      "of": "5bff4cc0",
+      "at": [
+        "southlake-christian:church.rows[2].label"
+      ]
+    },
+    {
+      "t": "Lekòl la te louvri nan otòn 1994 nan sal li te lwe nan Huntersville First Baptist Church, ak 23 elèv ak twa pwofesè.",
+      "of": "0d6c4d70",
+      "at": [
+        "southlake-christian:church.rows[2].detail"
+      ]
+    },
+    {
+      "t": "Sa paj yo pa di.",
+      "of": "137294df",
+      "at": [
+        "southlake-christian:church.note.strong"
+      ]
+    },
+    {
+      "t": "Paj lekòl la pa bay legliz la okenn wòl nan Konsèy Administrasyon an, ni yon rabè sou frè eskolè pou manm li yo.",
+      "of": "8abf64cd",
+      "at": [
+        "southlake-christian:church.note.text"
+      ]
+    },
+    {
+      "t": "Yo pa di non plis si legliz la ak lekòl la pataje yon kanpis.",
+      "of": "ce1ec059",
+      "at": [
+        "southlake-christian:church.note.muted"
+      ]
+    },
+    {
+      "t": "Elèv tout relijyon",
+      "of": "84cea63a",
+      "at": [
+        "southlake-christian:families.groups[0].rows[0].label"
+      ]
+    },
+    {
+      "t": "Lekòl la di fondatè li yo te vle l pwoklame Kris, pandan l ap akeyi elèv tout relijyon. Manyèl la di lekòl la admèt elèv kèlkeswa kwayans relijye yo.",
+      "of": "5147390e",
+      "at": [
+        "southlake-christian:families.groups[0].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Paj piblik yo pa di si yon paran dwe kretyen.",
+      "of": "5d01598a",
+      "at": [
+        "southlake-christian:families.groups[0].rows[1].detail"
+      ]
+    },
+    {
+      "t": "Etap aplikasyon ki pibliye yo mande yon sondaj oswa yon rekòmandasyon yon pwofesè ranpli. Yo pa mansyone yon pastè.",
+      "of": "8178af86",
+      "at": [
+        "southlake-christian:families.groups[0].rows[2].detail"
+      ]
+    },
+    {
+      "t": "Prezans nan legliz",
+      "of": "043c85ed",
+      "at": [
+        "southlake-christian:families.groups[0].rows[3].label"
+      ]
+    },
+    {
+      "t": "Paj piblik yo pa di si yon fanmi dwe ale nan yon legliz. Lekòl la espere, li menm, elèv li yo ap angaje yo pou patisipe nan yon legliz lokal.",
+      "of": "4ec8b0ba",
+      "at": [
+        "southlake-christian:families.groups[0].rows[3].detail"
+      ]
+    },
+    {
+      "t": "Siyen yon deklarasyon lafwa",
+      "of": "c7fdacc3",
+      "at": [
+        "southlake-christian:families.groups[0].rows[4].label"
+      ]
+    },
+    {
+      "t": "Etap aplikasyon ki pibliye yo pa gen okenn deklarasyon pou siyen. Aplikasyon sou entènèt la ak kontra enskripsyon an dèyè yon koneksyon.",
+      "of": "2eea0329",
+      "at": [
+        "southlake-christian:families.groups[0].rows[4].detail"
+      ]
+    },
+    {
+      "t": "Lekòl la di tout klas yo, depi Junior Kindergarten rive nan 12yèm ane, asiste chapèl. Li pa di si chapèl obligatwa.",
+      "of": "de091beb",
+      "at": [
+        "southlake-christian:families.groups[1].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Nan seksyon Upper School manyèl la: “Tout elèv dwe pran yon kou Bib chak ane.”",
+      "of": "b8d40fe6",
+      "at": [
+        "southlake-christian:families.groups[1].rows[1].detail"
+      ]
+    },
+    {
+      "t": "Valè kretyen, sou kanpis la ak andeyò l",
+      "of": "95af962c",
+      "at": [
+        "southlake-christian:families.groups[1].rows[2].label"
+      ]
+    },
+    {
+      "t": "“Yo atann pou elèv ak paran yo se manm pozitif ki pote kontribisyon yo nan SLCA, lè yo respekte règ ak pwosedi SLCA yo epi lè yo reflete valè kretyen yo ni sou kanpis la ni andeyò l.”",
+      "of": "5e3e0d90",
+      "at": [
+        "southlake-christian:families.groups[1].rows[2].detail"
+      ]
+    },
+    {
+      "t": "Dispans",
+      "of": "1f951b06",
+      "at": [
+        "southlake-christian:families.groups[1].rows[3].label",
+        "trinity-episcopal:families.groups[1].rows[2].label"
+      ]
+    },
+    {
+      "t": "Paj piblik yo pa di si yon fanmi ka mande pou pitit li pa patisipe nan chapèl oswa nan kou Bib.",
+      "of": "52342d80",
+      "at": [
+        "southlake-christian:families.groups[1].rows[3].detail"
+      ]
+    },
+    {
+      "t": "“SouthLake Christian chèche anboche pwofesyonèl ki kalifye, ki renmen Jezikri epi ki anseye yon vizyon biblik sou lemonn.”",
+      "of": "74966593",
+      "at": [
+        "southlake-christian:families.groups[2].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Lafwa fè pati pwogram nan.",
+      "of": "130f412a",
+      "at": [
+        "southlake-christian:families.note.strong"
+      ]
+    },
+    {
+      "t": "Manyèl la di: “Nan kad pwogram edikasyon nou an, elèv yo patisipe nan sèvis chapèl chak semèn, lekti Ekriti yo, sesyon lapriyè ak kou Bib.”",
+      "of": "d9ddfa74",
+      "at": [
+        "southlake-christian:families.note.text"
+      ]
+    },
+    {
+      "t": "Elèv yo sèvi atravè kanpay chak ane, yon gwoup kretyen ki reyini vandredi maten, Semèn Misyon ak Learn and Serve Week. Elèv dènye ane yo fè yon vwayaj misyonè nan Pòtoriko chak ane.",
+      "of": "07cdd098",
+      "at": [
+        "southlake-christian:service.headline"
+      ]
+    },
+    {
+      "t": "Patnè chak ane",
+      "of": "4dc94922",
+      "at": [
+        "southlake-christian:service.entries[0].title"
+      ]
+    },
+    {
+      "t": "Chak ane, lekòl la patisipe nan Operation Christmas Child atravè Samaritan’s Purse epi li travay ansanm ak Caterpillar Ministries. Li sipòte Love Brave House ak misyon li tou.",
+      "of": "10f2af59",
+      "at": [
+        "southlake-christian:service.entries[0].text"
+      ]
+    },
+    {
+      "t": "Gwoup la dirije travay ak Caterpillar Ministries: yon koleksyon jwèt pou Caterpillar Christmas Store la, sache kado Happy Birthday Jesus, yon kanpay Giving Tree pou ranmase lajan, titora ak yon koleksyon manje. Chak manm fè senk èdtan volontè pa semès.",
+      "of": "32d47311",
+      "at": [
+        "southlake-christian:service.entries[1].text"
+      ]
+    },
+    {
+      "t": "Chak prentan, kominote lekòl la reyini pou sèvis chapèl ki konsantre sou travay misyon atravè lemonn. Lekòl la di semèn nan enspire elèv yo pou yo priye, bay epi ale.",
+      "of": "c8ee2b83",
+      "at": [
+        "southlake-christian:service.entries[2].text"
+      ]
+    },
+    {
+      "t": "Li tonbe nan prentan 2027 sou kalandriye 2026–27 la.",
+      "of": "9926d57f",
+      "at": [
+        "southlake-christian:service.entries[2].muted"
+      ]
+    },
+    {
+      "t": "Learn and Serve Week (semèn pou aprann ak sèvi)",
+      "of": "965180e9",
+      "at": [
+        "southlake-christian:service.entries[3].title"
+      ]
+    },
+    {
+      "t": "Elèv yo soti nan saldeklas la pou yo travay dirèkteman sou pwojè nan kominote a. Elèv nevyèm ane yo sèvi pandan twa jou ak patnè misyon lekòl la, an ti gwoup ak pwofesè ki dirije yo. Elèv dizyèm ane yo travay ak òganizasyon lokal, pou ede nan sekou pou viktim Siklòn Helene.",
+      "of": "2eab3020",
+      "at": [
+        "southlake-christian:service.entries[3].text"
+      ]
+    },
+    {
+      "t": "Vwayaj misyonè elèv dènye ane yo",
+      "of": "75352f72",
+      "at": [
+        "southlake-christian:service.entries[4].title"
+      ]
+    },
+    {
+      "t": "Chak ane, lekòl la voye elèv dènye ane yo nan yon vwayaj misyonè nan Pòtoriko. Yo sèvi timoun ak fanmi ki la yo atravè ministè pratik, travay nan kominote a ak pwojè nan lekòl.",
+      "of": "f7da2629",
+      "at": [
+        "southlake-christian:service.entries[4].text"
+      ]
+    },
+    {
+      "t": "Kalandriye 2026–27 la mete vwayaj la nan ivè 2027. Pwofil 2025-26 lekòl la bay tou yon Sophomore Missions Trip (vwayaj misyonè elèv dizyèm ane) nan Appalachia.",
+      "of": "5f36a079",
+      "at": [
+        "southlake-christian:service.entries[4].muted"
+      ]
+    },
+    {
+      "t": "Pa gen kantite èdtan pou chak elèv.",
+      "of": "2ac1e438",
+      "at": [
+        "southlake-christian:service.note.strong"
+      ]
+    },
+    {
+      "t": "Lekòl la pa pibliye okenn règ èdtan sèvis ki aplike pou tout elèv. Student Mission Fellowship, National Honor Society ak Beta Club chak fikse èdtan pou pwòp manm pa yo.",
+      "of": "5993a692",
+      "at": [
+        "southlake-christian:service.note.text"
+      ]
+    },
+    {
+      "t": "Paj lekòl la pa di si vwayaj dènye ane a obligatwa.",
+      "of": "baf437cb",
+      "at": [
+        "southlake-christian:service.note.muted"
+      ]
+    },
+    {
+      "t": "Yon chaplen, chèf depatman Bib la, twa pwofesè Bib Middle School, Dirijan Adorasyon an ak Direktè Lavi Elèv la. Chak imel ki parèt se sa ki nan anyè lekòl la.",
+      "of": "594560ce",
+      "at": [
+        "southlake-christian:staff.headline"
+      ]
+    },
+    {
+      "t": "Pwofesè Bib Upper School, Chaplen",
+      "of": "049d0b33",
+      "at": [
+        "southlake-christian:staff.people[0].role"
+      ]
+    },
+    {
+      "t": "Pwofesè Bib Upper School, Chèf Depatman",
+      "of": "03196056",
+      "at": [
+        "southlake-christian:staff.people[1].role"
+      ]
+    },
+    {
+      "t": "Pwofesè Bib Middle School",
+      "of": "34fdd534",
+      "at": [
+        "southlake-christian:staff.people[2].role"
+      ]
+    },
+    {
+      "t": "Pwofesè Bib ak Istwa Middle School",
+      "of": "98192fb1",
+      "at": [
+        "southlake-christian:staff.people[3].role",
+        "southlake-christian:staff.people[4].role"
+      ]
+    },
+    {
+      "t": "Dirijan Adorasyon",
+      "of": "6a3a7e3e",
+      "at": [
+        "southlake-christian:staff.people[5].role"
+      ]
+    },
+    {
+      "t": "Direktè Lavi Elèv",
+      "of": "c506f1f1",
+      "at": [
+        "southlake-christian:staff.people[6].role"
+      ]
+    },
+    {
+      "t": "Fòmasyon nan seminè pami pwofesè Bib yo.",
+      "of": "bdc1cf21",
+      "at": [
+        "southlake-christian:staff.note.strong"
+      ]
+    },
+    {
+      "t": "Chaplen an gen yon Master of Divinity (metriz nan teyoloji) nan Reformed Theological Seminary ak 15 ane nan ministè pastoral. Chèf depatman an gen yon M.A. nan Filozofi nan Southern Evangelical Seminary ak yon Ph.D. nan Misyoloji (etid misyon kretyen yo) nan North-West University.",
+      "of": "da21a1c3",
+      "at": [
+        "southlake-christian:staff.note.muted"
+      ]
+    },
+    {
+      "t": "Yon rankont maten chak mwa pou papa yo, yon Mach Lapriyè nan otòn pou fanmi yo, ak yon envitasyon ki toujou louvri pou chapèl Lower School la.",
+      "of": "3747d954",
+      "at": [
+        "southlake-christian:parents.headline"
+      ]
+    },
+    {
+      "t": "Walking With Dads",
+      "of": "6b6201ae",
+      "at": [
+        "southlake-christian:parents.entries[0].title"
+      ]
+    },
+    {
+      "t": "Ministè lekòl la pou papa yo. Papa yo reyini nan Worship Center soti 8:00 rive 9:00 a.m., yon fwa pa mwa, depi septanm rive me sou kalandriye 2026–27 la. Tout papa SouthLake Christian yo ak zanmi yo byenveni.",
+      "of": "a9c9aa9d",
+      "at": [
+        "southlake-christian:parents.entries[0].text"
+      ]
+    },
+    {
+      "t": "Moun pou kontakte a se Jason Piteo, chaplen lekòl la.",
+      "of": "db89da1b",
+      "at": [
+        "southlake-christian:parents.entries[0].muted"
+      ]
+    },
+    {
+      "t": "Mach Lapriyè",
+      "of": "80d72107",
+      "at": [
+        "southlake-christian:parents.entries[1].title"
+      ]
+    },
+    {
+      "t": "Yon maten nan mwa novanm 2026 nan Wilcox Building, louvri pou fanmi yo.",
+      "of": "c44edcd1",
+      "at": [
+        "southlake-christian:parents.entries[1].text"
+      ]
+    },
+    {
+      "t": "Yo envite paran yo vin asiste chapèl Lower School la chak mèkredi maten.",
+      "of": "144f3c68",
+      "at": [
+        "southlake-christian:parents.entries[2].text"
+      ]
+    },
+    {
+      "t": "Parent Teacher Fellowship (PTF, asosyasyon paran ak pwofesè)",
+      "of": "7f81cca1",
+      "at": [
+        "southlake-christian:parents.entries[3].title"
+      ]
+    },
+    {
+      "t": "Gwoup paran an fè aktivite, li òganize volontè yo epi li dirije sa y ap fè pou di anplwaye yo mèsi.",
+      "of": "ec310f52",
+      "at": [
+        "southlake-christian:parents.entries[3].text"
+      ]
+    },
+    {
+      "t": "Paj li a pa dekri okenn etid biblik ni gwoup lapriyè.",
+      "of": "36f191f5",
+      "at": [
+        "southlake-christian:parents.entries[3].muted"
+      ]
+    },
+    {
+      "t": "Yon demann pou priye.",
+      "of": "ca238f70",
+      "at": [
+        "southlake-christian:parents.note.strong"
+      ]
+    },
+    {
+      "t": "Nan manyèl la, Direktè Jeneral Lekòl la mande fanmi yo pou yo priye avèk fidelite pou elèv yo ak youn pou lòt.",
+      "of": "b58a4ffb",
+      "at": [
+        "southlake-christian:parents.note.text"
+      ]
+    },
+    {
+      "t": "Paj lekòl la pa bay okenn gwoup pou manman ni okenn etid biblik pou paran.",
+      "of": "7e00d64c",
+      "at": [
+        "southlake-christian:parents.note.muted"
+      ]
+    },
+    {
+      "t": "Ki jou chapèl Middle School la fèt? A ki lè chapèl fèt nan chak divizyon, epi ki kote chak reyini?",
+      "of": "dd8144bd",
+      "at": [
+        "southlake-christian:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "Èske elèv senkyèm ak sizyèm ane yo ale nan chapèl ak Lower School la oswa ak Middle School la?",
+      "of": "93c3847c",
+      "at": [
+        "southlake-christian:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "Ki tèm chapèl ane sa a?",
+      "of": "6ba38a77",
+      "at": [
+        "southlake-christian:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "Èske chapèl obligatwa, epi èske yon fanmi ka mande pou pitit li pa patisipe nan chapèl oswa nan kou Bib?",
+      "of": "1782c570",
+      "at": [
+        "southlake-christian:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "Èske yon paran dwe kretyen, oswa ale nan yon legliz, pou yo admèt yon timoun?",
+      "of": "fa66d981",
+      "at": [
+        "southlake-christian:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "Èske aplikasyon an oswa kontra enskripsyon an mande referans yon pastè oswa yon deklarasyon lafwa ki siyen?",
+      "of": "0a604d13",
+      "at": [
+        "southlake-christian:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "Ki kou Bib yon elèv ki antre nan nivo lekòl segondè dwe pran, epi ki tradiksyon Bib klas yo itilize?",
+      "of": "60b8c446",
+      "at": [
+        "southlake-christian:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "Èske Windy Gap obligatwa, epi èske frè eskolè a kouvri l?",
+      "of": "1b9ab73e",
+      "at": [
+        "southlake-christian:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "Èske elèv senkyèm ak sizyèm ane yo ale Windy Gap? Yon paj di elèv Middle School ak Upper School yo ale, epi New Family Guide la bay klas 5 ak 6 pwòp jou pa yo.",
+      "of": "69f54a0d",
+      "at": [
+        "southlake-christian:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "Èske gen ti gwoup oswa etid biblik pou elèv Lower School ak Middle School?",
+      "of": "1b96dc7b",
+      "at": [
+        "southlake-christian:ask.questions[9]"
+      ]
+    },
+    {
+      "t": "Èske vwayaj misyonè dènye ane a nan Pòtoriko obligatwa?",
+      "of": "ad9e8bb6",
+      "at": [
+        "southlake-christian:ask.questions[10]"
+      ]
+    },
+    {
+      "t": "Kisa elèv twazyèm ane Upper School yo (juniors) fè pandan Learn and Serve Week?",
+      "of": "0a0908ad",
+      "at": [
+        "southlake-christian:ask.questions[11]"
+      ]
+    },
+    {
+      "t": "Èske elèv dizyèm ane yo toujou fè yon vwayaj misyonè nan Appalachia? Pwofil 2025-26 lekòl la bay youn, epi New Family Guide la dekri elèv dizyèm ane k ap sèvi ak òganizasyon lokal.",
+      "of": "7b5fa543",
+      "at": [
+        "southlake-christian:ask.questions[12]"
+      ]
+    },
+    {
+      "t": "Ki wòl SouthLake Presbyterian Church jwe nan lekòl la jodi a? Èske li nonmen manm konsèy administrasyon an oswa pataje yon kanpis ak lekòl la, epi èske manm li yo jwenn yon rabè sou frè eskolè?",
+      "of": "9ce2dc48",
+      "at": [
+        "southlake-christian:ask.questions[13]"
+      ]
+    },
+    {
+      "t": "Pastè ki nan Konsèy Administrasyon 2026–27 la, nan ki legliz li sèvi?",
+      "of": "20224796",
+      "at": [
+        "southlake-christian:ask.questions[14]"
+      ]
+    },
+    {
+      "t": "Kiyès ki dirije lavi espirityèl pou tout lekòl la? Anyè a bay yon Direktè Lavi Elèv, epi paj Upper School la rele menm moun nan Direktè Lavi Espirityèl.",
+      "of": "6f9da5f9",
+      "at": [
+        "southlake-christian:ask.questions[15]"
+      ]
+    },
+    {
+      "t": "Deklarasyon misyon an ak deklarasyon lafwa a pa ekri egzakteman menm jan sou sitwèb la ak nan manyèl la. Ki tèks ki valab kounye a?",
+      "of": "a4ab2465",
+      "at": [
+        "southlake-christian:ask.questions[16]"
+      ]
+    },
+    {
+      "t": "Èske Worship Band ki sou paj mizik la se menm gwoup ak kou Chapel Band lan?",
+      "of": "41653e84",
+      "at": [
+        "southlake-christian:ask.questions[17]"
+      ]
+    },
+    {
+      "t": "Èske gen yon gwoup lapriyè oswa yon etid biblik pou manman yo, oswa pou tout paran?",
+      "of": "4f2c62ea",
+      "at": [
+        "southlake-christian:ask.questions[18]"
+      ]
+    },
+    {
+      "t": "27 desanm 2026",
+      "of": "31e9a27f",
+      "at": [
+        "southlake-christian:ask.asOf"
+      ]
+    },
+    {
       "t": "Trinity Episcopal School di li akeyi tout moun nan kominote li. Chak klas gen Faith Studies chak semèn, epi tout lekòl la reyini pou chapèl chak vandredi.",
       "of": "b575f8b3",
       "at": [
@@ -7194,13 +8498,6 @@
       "of": "64ecc0a0",
       "at": [
         "trinity-episcopal:families.groups[1].rows[1].detail"
-      ]
-    },
-    {
-      "t": "Dispans",
-      "of": "1f951b06",
-      "at": [
-        "trinity-episcopal:families.groups[1].rows[2].label"
       ]
     },
     {

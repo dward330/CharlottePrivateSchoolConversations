@@ -133,6 +133,7 @@ A new card, row, tile pattern or component; other schools' cards; a deploy.
 - **`scripts/data_dependents.json`** was updated outside the steps, to name this file.
 - **The Clubs subhead** no longer says sophomores go on a mission trip. Only the 2025-26 profile lists that trip, and the footnote and Ask the School carry it.
 - **Review:** pass 1, 17 findings; pass 2, 5; pass 3, 2; pass 4, none. All fixed.
+- **Phase 2:** 201 distinct strings in nine locales, notes in `src/data/overlays/NOTES.md`. Puerto Rico on the Clubs footnote now matches the Faith card's spelling in te, hi and ar.
 
 ## Risks
 
