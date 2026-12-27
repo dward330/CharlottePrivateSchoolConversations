@@ -6,10 +6,13 @@ first school (2026-11-26, plan `faithlife`). Hickory Grove Christian School is t
 second (2026-11-26, plan `hgfaithlife`), Covenant Day School the third (2026-11-27,
 plan `cdfaithlife`), Carmel Christian School the fourth (2026-11-28, plan
 `cmfaithlife`), Charlotte Catholic High School the fifth (2026-11-29, plan
-`cchsfaithlife`) and Trinity Episcopal School the sixth (2026-11-30, plan
-`tesfaithlife`). Trinity is the first Episcopal and the first K–8 school in the area.
+`cchsfaithlife`), Trinity Episcopal School the sixth (2026-11-30, plan
+`tesfaithlife`) and SouthLake Christian Academy the seventh (2026-12-28, plan
+`faithsouthlake`). Trinity is the first Episcopal and the first K–8 school in the area.
 It has no Sponsoring Church card, because no school page names a sponsoring parish or
-diocese, and no statement of faith, because the school publishes none. The area is for
+diocese, and no statement of faith, because the school publishes none. SouthLake is the
+first school whose church tie is an affiliation rather than a ministry: its Sponsoring
+Church card carries the school's own word, "affiliated". The area is for
 faith-based schools only. It
 is on Compare (plan `faithcompare`, 2026-11-30) through eleven `faith-*` rows in
 `src/data/metricValues.ts`, and Compare opens that topic on the schools that hold the
@@ -30,8 +33,8 @@ The section renders on a school's page only when **both** exist:
 
 `chapel`, `classes`, `retreats`, `groups`, `beliefs`, `church`, `families`, `service`,
 `staff`, `parents`, `ask`. Every card is optional. `church` (Sponsoring Church) was added
-with Carmel Christian (plan `cmfaithlife`, 2026-11-28); Charlotte Catholic (a diocese) has it
-too, and the other schools do not. **A card with zero items is left off entirely**,
+with Carmel Christian (plan `cmfaithlife`, 2026-11-28); Charlotte Catholic (a diocese) and
+SouthLake Christian (an affiliated church) have it too, and the other schools do not. **A card with zero items is left off entirely**,
 never shipped empty.
 
 ## Rules

@@ -76,6 +76,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Charlotte Christian School](faith-spiritual-life/charlotte-christian.md) — 2 docs
 - [Covenant Day School](faith-spiritual-life/covenant-day.md) — 2 docs
 - [Hickory Grove Christian School](faith-spiritual-life/hickory-grove-christian.md) — 2 docs
+- [SouthLake Christian Academy](faith-spiritual-life/southlake-christian.md) — 2 docs
 - [Trinity Episcopal School](faith-spiritual-life/trinity-episcopal.md) — 2 docs
 
 ### Financial Aid & Tuition (`financial-aid-tuition/`)
@@ -231,4 +232,4 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 
 
 ## Data layer
-- `src/data/schools.json` — 650 documents across 16 topics and 14 schools.
+- `src/data/schools.json` — 652 documents across 16 topics and 14 schools.
