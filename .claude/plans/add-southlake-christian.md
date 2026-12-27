@@ -528,3 +528,7 @@ Added while checking: the first senior class had graduated by 2003 (New Family G
 0 rejected. Two were research records the fixes left behind (first graduates and tenure; the
 $17,900 heading). The others: a missing source for the 2010 title on the Honors card, a stiff
 turf-field line, and a vague counties cell. The 2003 and 2010 lines were re-read in the live guide.
+
+**Pass 3** (reviewed the pass-2 fixes, `8f8fbb70`): 1 found, 1 confirmed, 1 fixed, 0 declined,
+0 rejected. Minor, and no page change: the Glance record did not hold the Quick Facts sentence
+that names the counties' area. The implementer then read the whole English page and changed nothing.
