@@ -4890,3 +4890,37 @@ marker overlaps at 1280px, and the map is not in the page at 390px.
 
 **Soft spots for a native reviewer:** fa *مرکز شهر*, which can also mean downtown; it *segnaposto*; ht *an liy dwat* for straight-line
 distance; te *వలయాలు* and hi *घेरे* for the rings.
+
+## The currency symbol goes after the word "million" (`moneywords`, 2026-12-26)
+
+Five locales write the currency symbol last, and an amount written with the word "million" rendered with the symbol in the middle
+(`55 US$ millones`). `localizeMagnitudes()` in `src/lib/format.ts` now puts it after the word. **The data does not change:** a work
+file still holds `$55 millones`, US-style, and nothing here is ever typed by hand.
+
+| Locale | Word forms known | Joined as | Example |
+|---|---|---|---|
+| es | millón, millones | `de` | `55 millones de US$` |
+| fr | million, millions | `de` | `55 millions de $US` |
+| it | milione, milioni | `di` | `55 milioni di USD` |
+| bn | মিলিয়ন | a space | `55 মিলিয়ন US$` |
+| ar | مليون | a space | `55 مليون US$` |
+
+- **A `+` stays last:** `27,8 millones de US$+`.
+- **Two figures sharing one word print one symbol:** `$14.7 o $14.8 millones` → `14,7 o 14,8 millones de US$`.
+  When the first is 10 times the second or more it is plain dollars, so `$500 o $1 millón` keeps both.
+  Below that it is read as millions, and no ratio gets every case right: `$100 a $55 millones` would lose the symbol on the 100. For
+  a plain-dollar first figure, put two or more words between the two (`$100 y hasta $55 millones`).
+- **French uses the singular below 2:** `$1.5 million` → `1,5 million de $US`. In the other four languages a leftover English "million"
+  gets no joining word.
+- **The Bangla genitive moves onto the symbol:** `$3 মিলিয়নের বেশি` → `3 মিলিয়ন US$-এর বেশি`.
+- **Arabic isolates the figure and the symbol separately,** with مليون outside both.
+- **Another form of the word fails the build.** `check:moneytext` has its own, wider word list ("billion" and "thousand" included). It
+  cannot see two figures joined by more than one word (`$14.7 y casi $14.8 millones`), so write those with the word twice. A new form
+  goes in `MAGNITUDE` (`format.ts`). A new locale that writes its symbol last needs three rows: `MAGNITUDE`, and `MAGNITUDE_WORDS` and
+  `EXPECTED` in `scripts/check_money_text.mjs`.
+
+**Stray English fixed:** "million" left in translated sentences became *millions* (fr, six strings in `college-support` and two in
+`financial-aid-report`), *milioni* (it, two) and মিলিয়ন (bn, two). Carmel Christian's `$1.5 millions` became the singular (fr).
+
+**Soft spot for a native reviewer:** the joined forms themselves, above all bn `মিলিয়ন US$-এর`. Each joining word is one
+table cell; the Bangla ending `-এর` is in `localizeMagnitudes()` itself.
