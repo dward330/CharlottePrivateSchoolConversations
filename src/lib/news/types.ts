@@ -22,9 +22,10 @@ export type NewsSource = {
    * OPTIONAL extra boards, fetched and merged with `boardUrl`.
    *
    * Exists for Gaston Day, whose board paginates 7 + 1, so page 2 is needed to
-   * reach its eighth article, and for Covenant Day, whose current athletics
-   * posts appear only on a separate Lions News page. Every other school has one
-   * board and leaves this undefined.
+   * reach its eighth article; for Covenant Day, whose current athletics posts
+   * appear only on a separate Lions News page; and for SouthLake Christian,
+   * whose page shows three posts and loads the rest three at a time. Every other
+   * school has one board and leaves this undefined.
    *
    * Each URL is fetched with the SAME `parse`, and the results concatenated
    * before `normalizeItems`, which de-duplicates by URL and enforces the
