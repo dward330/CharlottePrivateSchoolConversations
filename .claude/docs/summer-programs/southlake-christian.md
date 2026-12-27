@@ -143,8 +143,9 @@ The builder adds up real prices, and this school publishes none it could use.
 - **Care rates: none.** The two extra hours of care have times and no price.
 - **Lunch and registration fee: neither is published.** Nor are the All Day Kid's Camp's
  grades, hours and price.
-- **What does fit:** every session is one Monday-to-Friday week, and 52 of 53 rows have
- grades, dates and half-day hours.
+- **What does fit:** the 60 half-day sessions are all Monday-to-Friday weeks, and 52 of 53 rows
+ have grades, dates and half-day hours. The other row, the All Day Kid's Camp, has one four-day
+ week (May 26 to 29).
 - **Season:** the newest published slate is summer 2026. The After the Academics page says
  2027 camp information comes at the "beginning of the year".
 

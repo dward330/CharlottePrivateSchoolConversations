@@ -20,8 +20,9 @@ import { truncatePreview, type NewsItem } from '../types'
  * (`athletic-news/post/<slug>`), and the site's own story page,
  * `/news/details/~board/<data-slug>`, opens each one in full (10 of 10 checked).
  *
- * Do not use `/athletics/~board/<data-slug>`, although the site calls it
- * canonical: it opens the Athletics page without showing the story.
+ * Do not use `/athletics/~board/<data-slug>`: it opens the Athletics page without
+ * showing the story. (Each address names itself canonical, so that tag does not
+ * help to choose.)
  *
  * TRAP 2 — the photo is on a <div>, not an <img>.
  *
@@ -82,7 +83,7 @@ function clean(text: string | null | undefined): string {
     elsewhere keeps its own address. See TRAP 1. */
 function storyUrl(link: Element | null): string | undefined {
   const href = link?.getAttribute('href')?.trim()
-  if (href && !href.startsWith('#')) return href
+  if (href && !href.endsWith('#') && !/^(#|javascript:)/i.test(href)) return href
   const slug = link?.getAttribute('data-slug')?.trim().replace(/^\/+/, '')
   return slug ? `${STORY_PATH}${slug}` : undefined
 }

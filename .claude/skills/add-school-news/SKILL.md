@@ -329,6 +329,17 @@ fetch per article. Render the list as soon as the board parse resolves and let p
 fill in; an article whose body fetch fails shows **no preview line** — never an empty
 element, never a stalled section.
 
+### Trap 6 — a pop-up board has no links, and shows only its first few posts
+
+SouthLake Christian's Finalsite board (2026-12-27) prints `href="#"` on every post, because each
+one opens in a pop-up. Every row then resolves to the board page and `normalizeItems` keeps **one**.
+The path is in `data-slug`; open a story's candidate addresses in a browser and use the one that
+shows the story.
+
+The same board renders 3 posts and a "Load More" button. The rest come from
+`/fs/elements/<element id>?start_row=<n>` in the same markup, so list those addresses in
+`extraBoardUrls`. Count the rows against the live board after pressing the button.
+
 ### Reference: the verified Providence Day parser (Finalsite)
 
 Captured 2026-08-27; all 10 articles server-rendered, HTTP 200, ~62KB.

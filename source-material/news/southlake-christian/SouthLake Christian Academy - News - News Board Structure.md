@@ -48,8 +48,8 @@ dates. It is not needed.
 1. **Every link is `href="#"`.** Posts open in a pop-up. Taken literally, all ten rows become one.
    The path is in `data-slug` (`athletic-news/post/<slug>`). `/news/details/~board/` plus that path
    is the page the school's own news page uses for its stories, and it opens every athletic story in
-   full. `/athletics/~board/` plus the path is what the site calls canonical, and it opens the
-   Athletics page **without** showing the story.
+   full. `/athletics/~board/` plus the path opens the Athletics page **without** showing the
+   story. Each address names itself in `rel=canonical`, so that tag does not help to choose.
 2. **The photo is on a `<div>`,** so `img[data-image-sizes]` finds none.
 3. **Three posts to a page.** "Load More" fetches `/fs/elements/9687?start_row=<n>` in steps of three.
 4. **Boilerplate `og:description`,** the page template's own title, on every story page.

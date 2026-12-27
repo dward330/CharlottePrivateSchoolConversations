@@ -279,7 +279,7 @@ metrics.ts · metricValues.ts · financialAidReports.ts · locales/*.json
 
 **Wire a school's live "Latest News" section.**
 
-`.claude/skills/add-school-news/SKILL.md` · added 2026-08-27 · updated 2026-12-04 (the design reference files are in the design project's artifact, plan `designmove`)
+`.claude/skills/add-school-news/SKILL.md` · added 2026-08-27 · updated 2026-12-27 (Trap 6, a pop-up board with "Load More" pages) · 2026-12-04 (the design reference files are in the design project's artifact, plan `designmove`)
 
 Every school's news board runs on a different CMS with different markup. **There is no
 universal parser.** This skill is the per-school procedure plus the traps that silently

@@ -24,8 +24,8 @@ SouthLake's page shows the school's own athletic headlines, live, like the other
 ## Decisions
 
 - **Single-phase.** Headlines are never translated, and the section's own labels already exist in every language.
-- **Story links use `/news/details/~board/<data-slug>`.** The board prints `href="#"`, and the address the site
-  calls canonical opens the Athletics page without the story.
+- **Story links use `/news/details/~board/<data-slug>`.** The board prints `href="#"`, and the other
+  address, `/athletics/~board/<data-slug>`, opens the Athletics page without the story.
 - **Four board addresses:** the Athletics page plus "Load More" rows 4, 7 and 10. That covers the section's ten.
 - **No `publishedAt`:** the board dates every post. **No `alsoAllowedHosts`:** every story is on the school's site.
 - **Auto-run terms** (user, 2026-12-27, SouthLake only): confirmed review findings are fixed and the PR is merged.
