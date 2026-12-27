@@ -6470,6 +6470,7 @@
         "providence-day:[43].values.carmel-christian",
         "providence-day:[45].values.cannon",
         "providence-day:[51].values.charlotte-country-day",
+        "providence-day:[66].values.southlake-christian",
         "providence-day:[67].values.charlotte-catholic",
         "providence-day:[67].values.charlotte-country-day",
         "providence-day:[67].values.providence-day"
@@ -7163,7 +7164,8 @@
         "providence-day:[53].values.charlotte-catholic",
         "providence-day:[53].values.charlotte-country-day",
         "providence-day:[53].values.davidson-day",
-        "providence-day:[53].values.gaston-day"
+        "providence-day:[53].values.gaston-day",
+        "providence-day:[67].values.southlake-christian"
       ],
       "t": "1"
     },
@@ -8762,12 +8764,14 @@
         "providence-day:[75].values.davidson-day",
         "providence-day:[76].values.davidson-day",
         "providence-day:[76].values.providence-day",
+        "providence-day:[76].values.southlake-christian",
         "providence-day:[77].values.davidson-day",
         "providence-day:[77].values.providence-day",
         "providence-day:[78].values.charlotte-catholic",
         "providence-day:[78].values.hickory-grove-christian",
         "providence-day:[80].values.davidson-day",
         "providence-day:[80].values.providence-day",
+        "providence-day:[80].values.southlake-christian",
         "providence-day:[81].values.hickory-grove-christian",
         "providence-day:[82].values.davidson-day",
         "providence-day:[83].values.gaston-day",
@@ -9973,6 +9977,14 @@
       "t": "El equipo incluye especialistas en aprendizaje, consejeros escolares, un/a coordinador/a de tutorías y enfermeros."
     },
     {
+      "text": "The team is the Academic Development Center’s director and three teachers, the school counselor and the school nurse.",
+      "of": "ccf0c0bf",
+      "at": [
+        "providence-day:[66].quals.southlake-christian.text"
+      ],
+      "t": "El equipo lo forman el/la director/a y tres docentes del Academic Development Center, el/la consejero/a escolar y el/la enfermero/a escolar."
+    },
+    {
       "text": "School counselors",
       "of": "3f6b0344",
       "at": [
@@ -10003,6 +10015,14 @@
         "providence-day:[67].subs.providence-day"
       ],
       "t": "dos en cada división"
+    },
+    {
+      "text": "a licensed school counselor",
+      "of": "6a54084d",
+      "at": [
+        "providence-day:[67].subs.southlake-christian"
+      ],
+      "t": "un/a consejero/a escolar con licencia"
     },
     {
       "text": "Five school counselors on the Student Support Team, Junior Kindergarten through 12th grade.",
@@ -10053,6 +10073,14 @@
       "t": "Dos consejeros escolares en cada división."
     },
     {
+      "text": "The school lists one licensed school counselor. School counseling covers junior kindergarten through grade 12.",
+      "of": "10d4232f",
+      "at": [
+        "providence-day:[67].quals.southlake-christian.text"
+      ],
+      "t": "La escuela menciona un/a consejero/a escolar con licencia. La orientación escolar abarca desde junior kindergarten hasta el grado 12."
+    },
+    {
       "text": "Any service billed beyond tuition",
       "of": "c3729ee9",
       "at": [
@@ -10084,7 +10112,8 @@
         "providence-day:[68].values.charlotte-country-day",
         "providence-day:[68].values.davidson-day",
         "providence-day:[68].values.hickory-grove-christian",
-        "providence-day:[68].values.providence-day"
+        "providence-day:[68].values.providence-day",
+        "providence-day:[68].values.southlake-christian"
       ],
       "t": "Sí"
     },
@@ -10137,6 +10166,14 @@
       "t": "tutorías, terapia del habla y terapia ocupacional"
     },
     {
+      "text": "center programs and therapy",
+      "of": "efb1a9bd",
+      "at": [
+        "providence-day:[68].subs.southlake-christian"
+      ],
+      "t": "programas del centro y terapia"
+    },
+    {
       "text": "No support service on the school’s pages is billed beyond tuition.",
       "of": "490e79f3",
       "at": [
@@ -10185,6 +10222,14 @@
       "t": "El PD Tutoring Program y la terapia del habla y ocupacional en el campus se pagan al proveedor. No se publican tarifas."
     },
     {
+      "text": "Academic Development Center programs are not covered by tuition. Their prices are on the school’s Learning Support page. No price is published for speech or occupational therapy.",
+      "of": "06e86146",
+      "at": [
+        "providence-day:[68].quals.southlake-christian.text"
+      ],
+      "t": "La matrícula no cubre los programas del Academic Development Center. Sus precios están en la página de apoyo al aprendizaje de la escuela. No se publica ningún precio para la terapia del habla ni la ocupacional."
+    },
+    {
       "text": "Specialized teachers",
       "of": "04298f91",
       "at": [
@@ -10218,25 +10263,55 @@
         "providence-day:[72].values.charlotte-catholic",
         "providence-day:[72].values.charlotte-country-day",
         "providence-day:[72].values.providence-day",
+        "providence-day:[72].values.southlake-christian",
         "providence-day:[73].values.charlotte-catholic",
         "providence-day:[73].values.davidson-day",
         "providence-day:[75].values.cannon",
         "providence-day:[75].values.charlotte-catholic",
         "providence-day:[75].values.charlotte-country-day",
         "providence-day:[75].values.providence-day",
+        "providence-day:[75].values.southlake-christian",
         "providence-day:[79].values.cannon",
         "providence-day:[79].values.charlotte-catholic",
         "providence-day:[79].values.charlotte-country-day",
         "providence-day:[79].values.davidson-day",
         "providence-day:[79].values.hickory-grove-christian",
         "providence-day:[79].values.providence-day",
+        "providence-day:[79].values.southlake-christian",
         "providence-day:[81].values.cannon",
         "providence-day:[81].values.charlotte-catholic",
         "providence-day:[81].values.charlotte-country-day",
         "providence-day:[81].values.davidson-day",
-        "providence-day:[81].values.providence-day"
+        "providence-day:[81].values.providence-day",
+        "providence-day:[81].values.southlake-christian"
       ],
       "t": "Incluido"
+    },
+    {
+      "text": "Extra fee",
+      "of": "df3b8869",
+      "at": [
+        "providence-day:[69].values.southlake-christian",
+        "providence-day:[70].values.charlotte-country-day",
+        "providence-day:[70].values.davidson-day",
+        "providence-day:[70].values.hickory-grove-christian",
+        "providence-day:[70].values.providence-day",
+        "providence-day:[70].values.southlake-christian",
+        "providence-day:[71].values.charlotte-country-day",
+        "providence-day:[71].values.davidson-day",
+        "providence-day:[71].values.hickory-grove-christian",
+        "providence-day:[71].values.southlake-christian",
+        "providence-day:[72].values.hickory-grove-christian",
+        "providence-day:[73].values.charlotte-country-day",
+        "providence-day:[73].values.hickory-grove-christian",
+        "providence-day:[73].values.southlake-christian",
+        "providence-day:[75].values.hickory-grove-christian",
+        "providence-day:[78].values.charlotte-country-day",
+        "providence-day:[78].values.davidson-day",
+        "providence-day:[78].values.providence-day",
+        "providence-day:[78].values.southlake-christian"
+      ],
+      "t": "Costo adicional"
     },
     {
       "text": "a learning specialist in each division",
@@ -10287,6 +10362,14 @@
       "t": "cuatro especialistas en aprendizaje"
     },
     {
+      "text": "Academic Development Center teachers",
+      "of": "689cac8b",
+      "at": [
+        "providence-day:[69].subs.southlake-christian"
+      ],
+      "t": "docentes del Academic Development Center"
+    },
+    {
       "text": "A learning specialist for each division, with four named, plus a Lower School Reading Interventionist.",
       "of": "dce8e604",
       "at": [
@@ -10335,6 +10418,14 @@
       "t": "Cuatro especialistas en aprendizaje: uno en Lower School, uno en Middle School y dos en Upper School."
     },
     {
+      "text": "A director and three Academic Development Center teachers. The school says its learning specialists come at an additional cost.",
+      "of": "ccbe5cf0",
+      "at": [
+        "providence-day:[69].quals.southlake-christian.text"
+      ],
+      "t": "Un/a director/a y tres docentes del Academic Development Center. La escuela dice que sus especialistas en aprendizaje tienen un costo adicional."
+    },
+    {
       "text": "1:1 or small-group help",
       "of": "1fbd4d0e",
       "at": [
@@ -10351,27 +10442,6 @@
       "t": "Instrucción individual o en grupos pequeños con un especialista."
     },
     {
-      "text": "Extra fee",
-      "of": "df3b8869",
-      "at": [
-        "providence-day:[70].values.charlotte-country-day",
-        "providence-day:[70].values.davidson-day",
-        "providence-day:[70].values.hickory-grove-christian",
-        "providence-day:[70].values.providence-day",
-        "providence-day:[71].values.charlotte-country-day",
-        "providence-day:[71].values.davidson-day",
-        "providence-day:[71].values.hickory-grove-christian",
-        "providence-day:[72].values.hickory-grove-christian",
-        "providence-day:[73].values.charlotte-country-day",
-        "providence-day:[73].values.hickory-grove-christian",
-        "providence-day:[75].values.hickory-grove-christian",
-        "providence-day:[78].values.charlotte-country-day",
-        "providence-day:[78].values.davidson-day",
-        "providence-day:[78].values.providence-day"
-      ],
-      "t": "Costo adicional"
-    },
-    {
       "text": "grades K–8",
       "of": "4dab017f",
       "at": [
@@ -10386,6 +10456,14 @@
         "providence-day:[70].subs.providence-day"
       ],
       "t": "PD Tutoring Program"
+    },
+    {
+      "text": "center programs",
+      "of": "448c9741",
+      "at": [
+        "providence-day:[70].subs.southlake-christian"
+      ],
+      "t": "programas del centro"
     },
     {
       "text": "Small-group reading in the Lower School, and one-on-one coaching with the Middle and Upper School learning specialists.",
@@ -10436,6 +10514,14 @@
       "t": "El PD Tutoring Program ofrece tutorías individuales en la mayoría de las materias y en todos los grados, antes y después de clases. Los padres le pagan al tutor, y no se publica ninguna tarifa."
     },
     {
+      "text": "On the Academic Development Center’s 2026–27 fee schedule, most programs are one-on-one, and three also have a group option. Tuition does not cover them.",
+      "of": "fb84b1ca",
+      "at": [
+        "providence-day:[70].quals.southlake-christian.text"
+      ],
+      "t": "En el calendario de cuotas 2026–27 del Academic Development Center, la mayoría de los programas son individuales, y tres también tienen una opción en grupo. La matrícula no los cubre."
+    },
+    {
       "text": "Executive-function coaching",
       "of": "7e3c07fa",
       "at": [
@@ -10474,6 +10560,15 @@
         "providence-day:[71].subs.hickory-grove-christian"
       ],
       "t": "Academic Coaching de la secundaria"
+    },
+    {
+      "text": "Tutorial Study Hall",
+      "of": "df6eca7d",
+      "at": [
+        "providence-day:[71].subs.southlake-christian",
+        "providence-day:[73].subs.southlake-christian"
+      ],
+      "t": "Tutorial Study Hall"
     },
     {
       "text": "One-on-one academic coaching in the Middle School, and Upper School Academic Coaches who build executive functioning (EF) skills.",
@@ -10522,6 +10617,14 @@
         "providence-day:[71].quals.providence-day.text"
       ],
       "t": "La escuela no menciona coaching de funciones ejecutivas."
+    },
+    {
+      "text": "Tutorial Study Hall teaches study skills, time management, test-taking strategies and organization to middle and upper school students. It costs extra.",
+      "of": "904dbff9",
+      "at": [
+        "providence-day:[71].quals.southlake-christian.text"
+      ],
+      "t": "Tutorial Study Hall enseña técnicas de estudio, gestión del tiempo, estrategias para hacer exámenes y organización a estudiantes de Middle School y Upper School. Tiene un costo adicional."
     },
     {
       "text": "Accommodations plan",
@@ -10580,6 +10683,14 @@
       "t": "a través de los especialistas en aprendizaje"
     },
     {
+      "text": "Educational Plan of Action",
+      "of": "e773a126",
+      "at": [
+        "providence-day:[72].subs.southlake-christian"
+      ],
+      "t": "Educational Plan of Action"
+    },
+    {
       "text": "The Learning Specialist writes a Learning Plan listing classroom and testing accommodations, such as extended time for tests.",
       "of": "f46278df",
       "at": [
@@ -10626,6 +10737,14 @@
         "providence-day:[72].quals.providence-day.text"
       ],
       "t": "Las familias pueden solicitar a los especialistas en aprendizaje adaptaciones para el aula y para las pruebas estandarizadas."
+    },
+    {
+      "text": "With documentation, the school can write an Educational Plan of Action (EPA) for a student who qualifies for accommodations. No fee is listed for the plan.",
+      "of": "2517f3e9",
+      "at": [
+        "providence-day:[72].quals.southlake-christian.text"
+      ],
+      "t": "Con documentación, la escuela puede redactar un Educational Plan of Action (EPA) para un estudiante que cumpla los requisitos para recibir adaptaciones. No se indica ninguna tarifa por el plan."
     },
     {
       "text": "Support class in the schedule",
@@ -10724,6 +10843,14 @@
       "t": "Las páginas de la escuela no describen una clase de apoyo al aprendizaje."
     },
     {
+      "text": "Tutorial Study Hall meets twice a week for 45 minutes with a trained educational coach. It costs extra.",
+      "of": "12463c71",
+      "at": [
+        "providence-day:[73].quals.southlake-christian.text"
+      ],
+      "t": "Tutorial Study Hall se reúne dos veces por semana durante 45 minutos con un/a coach educativo/a con capacitación. Tiene un costo adicional."
+    },
+    {
       "text": "Entrance testing",
       "of": "3e1537ff",
       "at": [
@@ -10748,7 +10875,8 @@
         "providence-day:[74].values.charlotte-country-day",
         "providence-day:[74].values.davidson-day",
         "providence-day:[74].values.hickory-grove-christian",
-        "providence-day:[74].values.providence-day"
+        "providence-day:[74].values.providence-day",
+        "providence-day:[74].values.southlake-christian"
       ],
       "t": "Parte de la admisión"
     },
@@ -10831,6 +10959,14 @@
         "providence-day:[74].quals.providence-day.text"
       ],
       "t": "El WPPSI-IV desde TK hasta quienes pasan a 1.er grado, el WISC-V para los grados 2–4 y el ISEE desde el grado 5."
+    },
+    {
+      "text": "The school says entrance testing may be required for any grade. It names no test.",
+      "of": "c04670f9",
+      "at": [
+        "providence-day:[74].quals.southlake-christian.text"
+      ],
+      "t": "La escuela dice que pueden exigirse pruebas de ingreso para cualquier grado. No nombra ninguna prueba."
     },
     {
       "text": "Testing accommodations",
@@ -10921,6 +11057,14 @@
       "t": "Se solicitan a través de los especialistas en aprendizaje, para las pruebas de clase y las estandarizadas. La escuela no dice quién presenta las solicitudes ante College Board y ACT."
     },
     {
+      "text": "The school gives reasonable accommodations in the classroom and during testing. It does not say who files College Board and ACT requests.",
+      "of": "7fed7ea1",
+      "at": [
+        "providence-day:[75].quals.southlake-christian.text"
+      ],
+      "t": "La escuela ofrece adaptaciones razonables en el aula y durante las pruebas. No dice quién presenta las solicitudes ante College Board y ACT."
+    },
+    {
       "text": "Psychoeducational evaluation",
       "of": "69f00356",
       "at": [
@@ -10944,7 +11088,8 @@
         "providence-day:[77].values.cannon",
         "providence-day:[77].values.charlotte-catholic",
         "providence-day:[77].values.charlotte-country-day",
-        "providence-day:[77].values.hickory-grove-christian"
+        "providence-day:[77].values.hickory-grove-christian",
+        "providence-day:[77].values.southlake-christian"
       ],
       "t": "La familia lo aporta"
     },
@@ -11036,6 +11181,14 @@
       "t": "La escuela atiende a estudiantes que están en proceso de evaluación psicoeducativa, pero no dice quién realiza las evaluaciones."
     },
     {
+      "text": "Center programs use evaluation results, but the school does not say who does the testing.",
+      "of": "7fc440a9",
+      "at": [
+        "providence-day:[76].quals.southlake-christian.text"
+      ],
+      "t": "Los programas del centro usan resultados de evaluaciones, pero la escuela no dice quién hace las pruebas."
+    },
+    {
       "text": "Documents needed for support",
       "of": "40ad1582",
       "at": [
@@ -11082,6 +11235,14 @@
         "providence-day:[77].subs.hickory-grove-christian"
       ],
       "t": "resultados de pruebas o un IEP/504 vigente"
+    },
+    {
+      "text": "documentation for an accommodations plan",
+      "of": "2faf34d1",
+      "at": [
+        "providence-day:[77].subs.southlake-christian"
+      ],
+      "t": "documentación para un plan de adaptaciones"
     },
     {
       "text": "A complete psychoeducational evaluation from the last 3 years, with subtest scores and recommended accommodations.",
@@ -11132,6 +11293,14 @@
       "t": "Los servicios son para estudiantes con un diagnóstico o con una evaluación en curso, pero la escuela no dice qué entregar ni cuándo."
     },
     {
+      "text": "The school asks for documentation before it writes an Educational Plan of Action, and does not say what kind. Center programs weigh evaluation results and teacher recommendations.",
+      "of": "b20da6ba",
+      "at": [
+        "providence-day:[77].quals.southlake-christian.text"
+      ],
+      "t": "La escuela pide documentación antes de redactar un Educational Plan of Action, y no dice de qué tipo. Los programas del centro tienen en cuenta los resultados de evaluaciones y las recomendaciones de los docentes."
+    },
+    {
       "text": "Speech-language therapy",
       "of": "b37d3705",
       "at": [
@@ -11170,6 +11339,14 @@
         "providence-day:[78].subs.providence-day"
       ],
       "t": "dos terapeutas contratados; Lower School"
+    },
+    {
+      "text": "a contracted pathologist; no price published",
+      "of": "28f531be",
+      "at": [
+        "providence-day:[78].subs.southlake-christian"
+      ],
+      "t": "un/a patólogo/a por contrato; sin precio publicado"
     },
     {
       "text": "The Lower School Learning Specialist helps families find outside help, such as speech therapists.",
@@ -11211,6 +11388,14 @@
         "providence-day:[78].quals.providence-day.text"
       ],
       "t": "Providence Day actualmente tiene contrato con dos terapeutas del habla y el lenguaje. Las sesiones son en el campus para los estudiantes de Lower School, y los padres le pagan directamente al terapeuta."
+    },
+    {
+      "text": "The school has a contracted speech-language pathologist. The center lists speech therapy among its services, and tuition does not cover its programs. No price is published.",
+      "of": "b9e1379e",
+      "at": [
+        "providence-day:[78].quals.southlake-christian.text"
+      ],
+      "t": "La escuela tiene un/a patólogo/a del habla y lenguaje por contrato. El centro incluye la terapia del habla entre sus servicios, y la matrícula no cubre sus programas. No se publica ningún precio."
     },
     {
       "text": "Counseling and emotional support",
@@ -11262,6 +11447,14 @@
       "t": "equipo de bienestar basado en la fe"
     },
     {
+      "text": "one licensed school counselor",
+      "of": "d75a594a",
+      "at": [
+        "providence-day:[79].subs.southlake-christian"
+      ],
+      "t": "un/a consejero/a escolar con licencia"
+    },
+    {
       "text": "Five school counselors offer wellness lessons, check-ins, short-term individual counseling sessions and small groups.",
       "of": "ddbd6625",
       "at": [
@@ -11308,6 +11501,14 @@
         "providence-day:[79].quals.providence-day.text"
       ],
       "t": "Dos consejeros escolares en cada división ofrecen servicios de orientación directa."
+    },
+    {
+      "text": "The school lists one licensed school counselor. Lower School counseling is one-on-one, in small groups and in the classroom. The Academic Development Center also lists mental health counseling, but no provider or price.",
+      "of": "643e4936",
+      "at": [
+        "providence-day:[79].quals.southlake-christian.text"
+      ],
+      "t": "La escuela menciona un/a consejero/a escolar con licencia. La orientación en Lower School es individual, en grupos pequeños y en el aula. El Academic Development Center también menciona consejería en salud mental, pero sin proveedor ni precio."
     },
     {
       "text": "Crisis resources",
@@ -11399,6 +11600,14 @@
       "t": "Las páginas de la escuela no mencionan líneas de crisis. Los consejeros escolares están capacitados en prevención e intervención en crisis."
     },
     {
+      "text": "The school’s counseling page lists books for parents and no crisis line.",
+      "of": "6b08a550",
+      "at": [
+        "providence-day:[80].quals.southlake-christian.text"
+      ],
+      "t": "La página de orientación escolar de la escuela ofrece una lista de libros para padres y no menciona ninguna línea de crisis."
+    },
+    {
       "text": "School nurse",
       "of": "cf02f710",
       "at": [
@@ -11421,6 +11630,14 @@
         "providence-day:[81].subs.charlotte-country-day"
       ],
       "t": "dos enfermeros a tiempo completo en cada campus"
+    },
+    {
+      "text": "the Eagle Clinic, one nurse",
+      "of": "28760fe1",
+      "at": [
+        "providence-day:[81].subs.southlake-christian"
+      ],
+      "t": "la Eagle Clinic, un/a enfermero/a"
     },
     {
       "text": "The school has a Lead School Nurse and a School Nurse.",
@@ -11469,6 +11686,14 @@
         "providence-day:[81].quals.providence-day.text"
       ],
       "t": "Los enfermeros del Health Room atienden de 7:45 a.m. a 3:45 p.m., de lunes a viernes. Extended Day tiene su propio enfermero."
+    },
+    {
+      "text": "The Eagle Clinic has one nurse.",
+      "of": "f793bb51",
+      "at": [
+        "providence-day:[81].quals.southlake-christian.text"
+      ],
+      "t": "La Eagle Clinic tiene un/a enfermero/a."
     },
     {
       "text": "TK or JK application deadline",

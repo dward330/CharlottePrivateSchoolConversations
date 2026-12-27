@@ -88,7 +88,7 @@ Rates the school prints elsewhere for the same items:
 
 - **Bus (F8).** "2026-27 Roundtrip: $1,200 · One-way: $900 · Daily Bus Service · Daily rate: $20 per day · Deposit: A $200 deposit is required to be added to the daily bus service list."
 - **After-school care (F10, p. 37).** "Choose between an hourly rate of $10 per student or a daily rate of $20, with a 10% discount for siblings." F11 prints no rate; it gives a $25 late pick-up fee per student after 6:00 pm, rising to $50 from the third late pick-up.
-- **Academic Development Center (F9).** Programs run from $2,700 (Tutorial Study Hall, group) to $5,800 (NILD Educational Therapy, NILD 1) a year on the 2026–27 fee schedule.
+- **Academic Development Center (F9).** Programs run from $2,700 (Tutorial Study Hall, group) to $5,800 (NILD Educational Therapy, NILD 1) on the 2026–27 fee schedule.
 - **Summer camps.** "Camp fees are specific to each camp." No camp price was on a live page on 2026-12-27.
 
 ### Fees

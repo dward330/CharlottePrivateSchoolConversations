@@ -7,7 +7,7 @@
 Every level and category of school data this app presents, derived from the code that
 defines it. This is the answer to "what do we hold on a school, and where does it live?"
 
-**14 schools × 16 research areas**, 650 ingested research documents.
+**14 schools × 16 research areas**, 651 ingested research documents.
 
 This file is **generated**. Adding a research area, a card, or a Compare row updates it
 on the next `npm run schema`; `npm run check:schema` fails the build if it has drifted,
@@ -62,7 +62,7 @@ exists yet and **the section does not render at all** for that school.
 | Admissions | `admissions` | 1 | 1 | 1 | 2 | 3 | 2 | 2 | 2 | — | 1 | 4 | 3 | 1 | 2 |
 | Course Offerings | `course-offerings` | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 4 | 2 | 1 | 3 | 4 | 1 | 2 |
 | Global Exposure | `international-travel` | 2 | — | — | 2 | 2 | 2 | — | — | 2 | — | — | 7 | — | — |
-| Learning Support & Student Services | `learning-support` | 2 | — | 2 | — | 2 | — | — | — | 2 | — | 1 | 2 | — | — |
+| Learning Support & Student Services | `learning-support` | 2 | — | 2 | — | 2 | — | — | — | 2 | — | 1 | 2 | 1 | — |
 | Faith & Spiritual Life | `faith-spiritual-life` | — | 2 | 2 | 2 | — | — | — | 2 | — | — | 2 | — | — | 2 |
 | Student Clubs | `student-clubs` | 11 | 2 | 2 | 10 | 12 | 9 | 3 | 6 | 11 | 2 | 1 | 10 | 1 | 4 |
 | The Arts | `the-arts` | 9 | 2 | 1 | 9 | 9 | 7 | 2 | 8 | 7 | 1 | 3 | 8 | 1 | 2 |
@@ -114,7 +114,7 @@ research dossier folds in behind a structured card.
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `redesign-research` | Learning Support Research (2026) | 6/14 | 2 |
+| `redesign-research` | Learning Support Research (2026) | 7/14 | 2 |
 
 ### Faith & Spiritual Life `faith-spiritual-life`
 
@@ -1202,7 +1202,7 @@ headings (Key stats, then the `group` values `academicSupport`, `testingEvaluati
 code as a word (IH `Included`, IH_FEE `Extra fee`, RF `Referred out`, REQUIRED
 `Family provides`, NS `Not stated`, EXCLUDED `Not offered`, ADM `Part of
 admissions`), Named staff is
-`staff.people.length`, School counselors is the `/counselors/i` stat tile, and the fee
+`staff.people.length`, School counselors is the `/counselors?/i` stat tile, and the fee
 row is `Yes` iff any service, therapy item or testing entry is IH_FEE. **No fee amount
 ever reaches a Compare cell, sub-line or tooltip**: amounts stay on the school page.
 The two count rows tint the highest value; the service rows (`compareAs: 'included'`)
@@ -1211,7 +1211,7 @@ cells, and `npm run check:lsrows` (in the build) fails until they exist. The row
 of the `/add-school` row floor (`FLOOR_EXCLUDED_TOPICS`); the area still counts. The
 area's "this school only" rule governs the school page, which never compares.
 
-**Schools with data:** 6/14 — absent: `carmel-christian`, `charlotte-christian`, `charlotte-latin`, `charlotte-prep`, `covenant-day`, `gaston-day`, `southlake-christian`, `trinity-episcopal`
+**Schools with data:** 7/14 — absent: `carmel-christian`, `charlotte-christian`, `charlotte-latin`, `charlotte-prep`, `covenant-day`, `gaston-day`, `trinity-episcopal`
 
 <details><summary>Types defined in <code>learningSupport.ts</code> (14)</summary>
 
@@ -2570,22 +2570,22 @@ the brand flag; `check:tuition` holds both flags to the school's tuition bands.
 
 | Row key | Label | Coverage | Flags |
 |---|---|--:|---|
-| `ls-named-staff` | Named staff | 6/14 | Q C |
-| `ls-counselors` | School counselors | 6/14 | Q C sub |
-| `ls-extra-fee` | Any service billed beyond tuition | 6/14 | Q C sub |
-| `ls-specialized-teachers` | Specialized teachers | 6/14 | Q C sub |
-| `ls-one-on-one` | 1:1 or small-group help | 6/14 | Q C sub |
-| `ls-ef-coaching` | Executive-function coaching | 6/14 | Q C sub |
-| `ls-accommodations-plan` | Accommodations plan | 6/14 | Q C sub |
-| `ls-support-class` | Support class in the schedule | 6/14 | Q C sub |
-| `ls-entrance-testing` | Entrance testing | 6/14 | Q C sub |
-| `ls-testing-accommodations` | Testing accommodations | 6/14 | Q C sub |
-| `ls-psychoed` | Psychoeducational evaluation | 6/14 | Q C sub |
-| `ls-documents` | Documents needed for support | 6/14 | Q C sub |
-| `ls-speech` | Speech-language therapy | 6/14 | Q C sub |
-| `ls-counseling` | Counseling and emotional support | 6/14 | Q C sub |
-| `ls-crisis` | Crisis resources | 6/14 | Q C sub |
-| `ls-nurse` | School nurse | 6/14 | Q C sub |
+| `ls-named-staff` | Named staff | 7/14 | Q C |
+| `ls-counselors` | School counselors | 7/14 | Q C sub |
+| `ls-extra-fee` | Any service billed beyond tuition | 7/14 | Q C sub |
+| `ls-specialized-teachers` | Specialized teachers | 7/14 | Q C sub |
+| `ls-one-on-one` | 1:1 or small-group help | 7/14 | Q C sub |
+| `ls-ef-coaching` | Executive-function coaching | 7/14 | Q C sub |
+| `ls-accommodations-plan` | Accommodations plan | 7/14 | Q C sub |
+| `ls-support-class` | Support class in the schedule | 7/14 | Q C sub |
+| `ls-entrance-testing` | Entrance testing | 7/14 | Q C sub |
+| `ls-testing-accommodations` | Testing accommodations | 7/14 | Q C sub |
+| `ls-psychoed` | Psychoeducational evaluation | 7/14 | Q C sub |
+| `ls-documents` | Documents needed for support | 7/14 | Q C sub |
+| `ls-speech` | Speech-language therapy | 7/14 | Q C sub |
+| `ls-counseling` | Counseling and emotional support | 7/14 | Q C sub |
+| `ls-crisis` | Crisis resources | 7/14 | Q C sub |
+| `ls-nurse` | School nurse | 7/14 | Q C sub |
 
 ### Faith & Spiritual Life `faith-spiritual-life`
 
@@ -3140,7 +3140,7 @@ date of the merge commit on `main` (day 1), and disappears in the visitor's brow
 from 00:00 UTC on day 31 with no redeploy. The pre-render and the design capture
 suppress every flag, so no static page or design file carries one.
 
-Entries today: 51. `npm run check:newcontent` (in the build) fails on a bad
+Entries today: 52. `npm run check:newcontent` (in the build) fails on a bad
 date, an unknown school, an area the school does not hold, a card key that is not
 that area's, a Compare cell that does not exist, or a duplicate; it lists expired
 entries as safe to delete and suggests school, area and Compare-cell entries for
@@ -3197,7 +3197,8 @@ additions that have none (never a card entry: add those by hand).
 | card | `cannon` | `summer-programs` | `scheduleBuilder` | 2026-12-20 |
 | card | `charlotte-christian` | `summer-programs` | `scheduleBuilder` | 2026-12-20 |
 | card | `charlotte-latin` | `summer-programs` | `scheduleBuilder` | 2026-12-21 |
-| card | `southlake-christian` | `sports` | `cup` | 2026-12-28 |
+| area | `southlake-christian` | `learning-support` | — | 2026-12-27 |
+| card | `southlake-christian` | `sports` | `cup` | 2026-12-27 |
 | school | `southlake-christian` | — | — | 2026-12-27 |
 
 ## 6. Adding to the schema

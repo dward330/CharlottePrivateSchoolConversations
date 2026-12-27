@@ -188,7 +188,8 @@ export const WIDE_LEARNING_CARDS: ReadonlySet<LearningSupportCardKey> = new Set(
 
 /**
  * Per-school entries live in ./learningSupport/<slug>.ts. Hickory Grove
- * Christian, Cannon, Charlotte Country Day and Davidson Day are researched;
+ * Christian, Cannon, Charlotte Country Day, Davidson Day, Charlotte Catholic,
+ * Providence Day and SouthLake Christian are researched;
  * every other school is ABSENT rather than present-and-empty, and with no source-material folder the
  * section never renders on its page.
  */
@@ -206,6 +207,7 @@ import { charlotteCountryDay } from './learningSupport/charlotte-country-day.ts'
 import { davidsonDay } from './learningSupport/davidson-day.ts'
 import { hickoryGroveChristian } from './learningSupport/hickory-grove-christian.ts'
 import { providenceDay } from './learningSupport/providence-day.ts'
+import { southlakeChristian } from './learningSupport/southlake-christian.ts'
 
 const PROGRAMS: Record<string, LearningSupportProgram> = {
   cannon,
@@ -214,6 +216,7 @@ const PROGRAMS: Record<string, LearningSupportProgram> = {
   'davidson-day': davidsonDay,
   'hickory-grove-christian': hickoryGroveChristian,
   'providence-day': providenceDay,
+  'southlake-christian': southlakeChristian,
 }
 
 /* ---------------------------------------------------------- translations -- */

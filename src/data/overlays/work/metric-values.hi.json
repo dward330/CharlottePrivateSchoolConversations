@@ -6470,6 +6470,7 @@
         "providence-day:[43].values.carmel-christian",
         "providence-day:[45].values.cannon",
         "providence-day:[51].values.charlotte-country-day",
+        "providence-day:[66].values.southlake-christian",
         "providence-day:[67].values.charlotte-catholic",
         "providence-day:[67].values.charlotte-country-day",
         "providence-day:[67].values.providence-day"
@@ -7163,7 +7164,8 @@
         "providence-day:[53].values.charlotte-catholic",
         "providence-day:[53].values.charlotte-country-day",
         "providence-day:[53].values.davidson-day",
-        "providence-day:[53].values.gaston-day"
+        "providence-day:[53].values.gaston-day",
+        "providence-day:[67].values.southlake-christian"
       ],
       "t": "1"
     },
@@ -8762,12 +8764,14 @@
         "providence-day:[75].values.davidson-day",
         "providence-day:[76].values.davidson-day",
         "providence-day:[76].values.providence-day",
+        "providence-day:[76].values.southlake-christian",
         "providence-day:[77].values.davidson-day",
         "providence-day:[77].values.providence-day",
         "providence-day:[78].values.charlotte-catholic",
         "providence-day:[78].values.hickory-grove-christian",
         "providence-day:[80].values.davidson-day",
         "providence-day:[80].values.providence-day",
+        "providence-day:[80].values.southlake-christian",
         "providence-day:[81].values.hickory-grove-christian",
         "providence-day:[82].values.davidson-day",
         "providence-day:[83].values.gaston-day",
@@ -9973,6 +9977,14 @@
       "t": "टीम में अधिगम विशेषज्ञ, स्कूल काउंसलर, एक ट्यूशन कोऑर्डिनेटर और नर्सें शामिल हैं।"
     },
     {
+      "text": "The team is the Academic Development Center’s director and three teachers, the school counselor and the school nurse.",
+      "of": "ccf0c0bf",
+      "at": [
+        "providence-day:[66].quals.southlake-christian.text"
+      ],
+      "t": "टीम में Academic Development Center के निदेशक और तीन शिक्षक, स्कूल काउंसलर और स्कूल नर्स शामिल हैं।"
+    },
+    {
       "text": "School counselors",
       "of": "3f6b0344",
       "at": [
@@ -10003,6 +10015,14 @@
         "providence-day:[67].subs.providence-day"
       ],
       "t": "हर डिवीज़न में दो"
+    },
+    {
+      "text": "a licensed school counselor",
+      "of": "6a54084d",
+      "at": [
+        "providence-day:[67].subs.southlake-christian"
+      ],
+      "t": "लाइसेंस प्राप्त एक स्कूल काउंसलर"
     },
     {
       "text": "Five school counselors on the Student Support Team, Junior Kindergarten through 12th grade.",
@@ -10053,6 +10073,14 @@
       "t": "हर डिवीज़न में दो स्कूल काउंसलर।"
     },
     {
+      "text": "The school lists one licensed school counselor. School counseling covers junior kindergarten through grade 12.",
+      "of": "10d4232f",
+      "at": [
+        "providence-day:[67].quals.southlake-christian.text"
+      ],
+      "t": "स्कूल लाइसेंस प्राप्त एक स्कूल काउंसलर सूचीबद्ध करता है। स्कूल काउंसलिंग junior kindergarten से कक्षा 12 तक मिलती है।"
+    },
+    {
       "text": "Any service billed beyond tuition",
       "of": "c3729ee9",
       "at": [
@@ -10084,7 +10112,8 @@
         "providence-day:[68].values.charlotte-country-day",
         "providence-day:[68].values.davidson-day",
         "providence-day:[68].values.hickory-grove-christian",
-        "providence-day:[68].values.providence-day"
+        "providence-day:[68].values.providence-day",
+        "providence-day:[68].values.southlake-christian"
       ],
       "t": "हाँ"
     },
@@ -10137,6 +10166,14 @@
       "t": "ट्यूशन, स्पीच और ऑक्यूपेशनल थेरेपी"
     },
     {
+      "text": "center programs and therapy",
+      "of": "efb1a9bd",
+      "at": [
+        "providence-day:[68].subs.southlake-christian"
+      ],
+      "t": "केंद्र के कार्यक्रम और थेरेपी"
+    },
+    {
       "text": "No support service on the school’s pages is billed beyond tuition.",
       "of": "490e79f3",
       "at": [
@@ -10185,6 +10222,14 @@
       "t": "PD Tutoring Program और कैंपस पर स्पीच और ऑक्यूपेशनल थेरेपी का भुगतान प्रदाता को किया जाता है। कोई दर प्रकाशित नहीं है।"
     },
     {
+      "text": "Academic Development Center programs are not covered by tuition. Their prices are on the school’s Learning Support page. No price is published for speech or occupational therapy.",
+      "of": "06e86146",
+      "at": [
+        "providence-day:[68].quals.southlake-christian.text"
+      ],
+      "t": "Academic Development Center के कार्यक्रम ट्यूशन फ़ीस में शामिल नहीं हैं। उनकी क़ीमतें स्कूल के Learning Support पेज पर हैं। स्पीच या ऑक्यूपेशनल थेरेपी की कोई क़ीमत प्रकाशित नहीं है।"
+    },
+    {
       "text": "Specialized teachers",
       "of": "04298f91",
       "at": [
@@ -10218,25 +10263,55 @@
         "providence-day:[72].values.charlotte-catholic",
         "providence-day:[72].values.charlotte-country-day",
         "providence-day:[72].values.providence-day",
+        "providence-day:[72].values.southlake-christian",
         "providence-day:[73].values.charlotte-catholic",
         "providence-day:[73].values.davidson-day",
         "providence-day:[75].values.cannon",
         "providence-day:[75].values.charlotte-catholic",
         "providence-day:[75].values.charlotte-country-day",
         "providence-day:[75].values.providence-day",
+        "providence-day:[75].values.southlake-christian",
         "providence-day:[79].values.cannon",
         "providence-day:[79].values.charlotte-catholic",
         "providence-day:[79].values.charlotte-country-day",
         "providence-day:[79].values.davidson-day",
         "providence-day:[79].values.hickory-grove-christian",
         "providence-day:[79].values.providence-day",
+        "providence-day:[79].values.southlake-christian",
         "providence-day:[81].values.cannon",
         "providence-day:[81].values.charlotte-catholic",
         "providence-day:[81].values.charlotte-country-day",
         "providence-day:[81].values.davidson-day",
-        "providence-day:[81].values.providence-day"
+        "providence-day:[81].values.providence-day",
+        "providence-day:[81].values.southlake-christian"
       ],
       "t": "शामिल"
+    },
+    {
+      "text": "Extra fee",
+      "of": "df3b8869",
+      "at": [
+        "providence-day:[69].values.southlake-christian",
+        "providence-day:[70].values.charlotte-country-day",
+        "providence-day:[70].values.davidson-day",
+        "providence-day:[70].values.hickory-grove-christian",
+        "providence-day:[70].values.providence-day",
+        "providence-day:[70].values.southlake-christian",
+        "providence-day:[71].values.charlotte-country-day",
+        "providence-day:[71].values.davidson-day",
+        "providence-day:[71].values.hickory-grove-christian",
+        "providence-day:[71].values.southlake-christian",
+        "providence-day:[72].values.hickory-grove-christian",
+        "providence-day:[73].values.charlotte-country-day",
+        "providence-day:[73].values.hickory-grove-christian",
+        "providence-day:[73].values.southlake-christian",
+        "providence-day:[75].values.hickory-grove-christian",
+        "providence-day:[78].values.charlotte-country-day",
+        "providence-day:[78].values.davidson-day",
+        "providence-day:[78].values.providence-day",
+        "providence-day:[78].values.southlake-christian"
+      ],
+      "t": "अतिरिक्त शुल्क"
     },
     {
       "text": "a learning specialist in each division",
@@ -10287,6 +10362,14 @@
       "t": "चार अधिगम विशेषज्ञ"
     },
     {
+      "text": "Academic Development Center teachers",
+      "of": "689cac8b",
+      "at": [
+        "providence-day:[69].subs.southlake-christian"
+      ],
+      "t": "Academic Development Center के शिक्षक"
+    },
+    {
       "text": "A learning specialist for each division, with four named, plus a Lower School Reading Interventionist.",
       "of": "dce8e604",
       "at": [
@@ -10335,6 +10418,14 @@
       "t": "चार अधिगम विशेषज्ञ: Lower School और Middle School में एक-एक, और Upper School में दो।"
     },
     {
+      "text": "A director and three Academic Development Center teachers. The school says its learning specialists come at an additional cost.",
+      "of": "ccbe5cf0",
+      "at": [
+        "providence-day:[69].quals.southlake-christian.text"
+      ],
+      "t": "Academic Development Center के एक निदेशक और तीन शिक्षक। स्कूल का कहना है कि उसके अधिगम विशेषज्ञों की सेवा का शुल्क अलग से लगता है।"
+    },
+    {
       "text": "1:1 or small-group help",
       "of": "1fbd4d0e",
       "at": [
@@ -10351,27 +10442,6 @@
       "t": "किसी विशेषज्ञ के साथ व्यक्तिगत (वन-ऑन-वन) या छोटे समूह में पढ़ाई।"
     },
     {
-      "text": "Extra fee",
-      "of": "df3b8869",
-      "at": [
-        "providence-day:[70].values.charlotte-country-day",
-        "providence-day:[70].values.davidson-day",
-        "providence-day:[70].values.hickory-grove-christian",
-        "providence-day:[70].values.providence-day",
-        "providence-day:[71].values.charlotte-country-day",
-        "providence-day:[71].values.davidson-day",
-        "providence-day:[71].values.hickory-grove-christian",
-        "providence-day:[72].values.hickory-grove-christian",
-        "providence-day:[73].values.charlotte-country-day",
-        "providence-day:[73].values.hickory-grove-christian",
-        "providence-day:[75].values.hickory-grove-christian",
-        "providence-day:[78].values.charlotte-country-day",
-        "providence-day:[78].values.davidson-day",
-        "providence-day:[78].values.providence-day"
-      ],
-      "t": "अतिरिक्त शुल्क"
-    },
-    {
       "text": "grades K–8",
       "of": "4dab017f",
       "at": [
@@ -10386,6 +10456,14 @@
         "providence-day:[70].subs.providence-day"
       ],
       "t": "PD Tutoring Program"
+    },
+    {
+      "text": "center programs",
+      "of": "448c9741",
+      "at": [
+        "providence-day:[70].subs.southlake-christian"
+      ],
+      "t": "केंद्र के कार्यक्रम"
     },
     {
       "text": "Small-group reading in the Lower School, and one-on-one coaching with the Middle and Upper School learning specialists.",
@@ -10436,6 +10514,14 @@
       "t": "PD Tutoring Program स्कूल से पहले और बाद में ज़्यादातर विषयों में और सभी कक्षाओं में व्यक्तिगत (वन-ऑन-वन) ट्यूशन देता है। माता-पिता ट्यूटर को भुगतान करते हैं, और कोई दर प्रकाशित नहीं है।"
     },
     {
+      "text": "On the Academic Development Center’s 2026–27 fee schedule, most programs are one-on-one, and three also have a group option. Tuition does not cover them.",
+      "of": "fb84b1ca",
+      "at": [
+        "providence-day:[70].quals.southlake-christian.text"
+      ],
+      "t": "Academic Development Center की 2026–27 की शुल्क सूची के अनुसार ज़्यादातर कार्यक्रम एक-पर-एक हैं, और तीन में समूह का विकल्प भी है। ये ट्यूशन फ़ीस में शामिल नहीं हैं।"
+    },
+    {
       "text": "Executive-function coaching",
       "of": "7e3c07fa",
       "at": [
@@ -10474,6 +10560,15 @@
         "providence-day:[71].subs.hickory-grove-christian"
       ],
       "t": "हाई स्कूल की Academic Coaching"
+    },
+    {
+      "text": "Tutorial Study Hall",
+      "of": "df6eca7d",
+      "at": [
+        "providence-day:[71].subs.southlake-christian",
+        "providence-day:[73].subs.southlake-christian"
+      ],
+      "t": "Tutorial Study Hall"
     },
     {
       "text": "One-on-one academic coaching in the Middle School, and Upper School Academic Coaches who build executive functioning (EF) skills.",
@@ -10522,6 +10617,14 @@
         "providence-day:[71].quals.providence-day.text"
       ],
       "t": "स्कूल एग्ज़ीक्यूटिव फ़ंक्शन कोचिंग का ज़िक्र नहीं करता।"
+    },
+    {
+      "text": "Tutorial Study Hall teaches study skills, time management, test-taking strategies and organization to middle and upper school students. It costs extra.",
+      "of": "904dbff9",
+      "at": [
+        "providence-day:[71].quals.southlake-christian.text"
+      ],
+      "t": "Tutorial Study Hall में Middle School और Upper School के छात्र अध्ययन-कौशल, समय-प्रबंधन, परीक्षा देने की रणनीतियाँ और व्यवस्थित रहना सीखते हैं। इसका शुल्क अलग से लगता है।"
     },
     {
       "text": "Accommodations plan",
@@ -10580,6 +10683,14 @@
       "t": "अधिगम विशेषज्ञों के ज़रिए"
     },
     {
+      "text": "Educational Plan of Action",
+      "of": "e773a126",
+      "at": [
+        "providence-day:[72].subs.southlake-christian"
+      ],
+      "t": "Educational Plan of Action"
+    },
+    {
       "text": "The Learning Specialist writes a Learning Plan listing classroom and testing accommodations, such as extended time for tests.",
       "of": "f46278df",
       "at": [
@@ -10626,6 +10737,14 @@
         "providence-day:[72].quals.providence-day.text"
       ],
       "t": "परिवार कक्षा में और मानकीकृत परीक्षाओं में सुविधाओं के लिए अधिगम विशेषज्ञों से कह सकते हैं।"
+    },
+    {
+      "text": "With documentation, the school can write an Educational Plan of Action (EPA) for a student who qualifies for accommodations. No fee is listed for the plan.",
+      "of": "2517f3e9",
+      "at": [
+        "providence-day:[72].quals.southlake-christian.text"
+      ],
+      "t": "दस्तावेज़ होने पर, स्कूल सुविधाओं के पात्र छात्र के लिए Educational Plan of Action (EPA) लिख सकता है। इस योजना के लिए कोई शुल्क नहीं बताया गया है।"
     },
     {
       "text": "Support class in the schedule",
@@ -10724,6 +10843,14 @@
       "t": "स्कूल के पेज अधिगम सहायता की किसी कक्षा का वर्णन नहीं करते।"
     },
     {
+      "text": "Tutorial Study Hall meets twice a week for 45 minutes with a trained educational coach. It costs extra.",
+      "of": "12463c71",
+      "at": [
+        "providence-day:[73].quals.southlake-christian.text"
+      ],
+      "t": "Tutorial Study Hall हफ़्ते में दो बार 45 मिनट के लिए एक प्रशिक्षित शैक्षणिक कोच के साथ होता है। इसका शुल्क अलग से लगता है।"
+    },
+    {
       "text": "Entrance testing",
       "of": "3e1537ff",
       "at": [
@@ -10748,7 +10875,8 @@
         "providence-day:[74].values.charlotte-country-day",
         "providence-day:[74].values.davidson-day",
         "providence-day:[74].values.hickory-grove-christian",
-        "providence-day:[74].values.providence-day"
+        "providence-day:[74].values.providence-day",
+        "providence-day:[74].values.southlake-christian"
       ],
       "t": "प्रवेश का हिस्सा"
     },
@@ -10831,6 +10959,14 @@
         "providence-day:[74].quals.providence-day.text"
       ],
       "t": "TK से कक्षा 1 में जाने वाले छात्रों तक WPPSI-IV, कक्षा 2–4 के लिए WISC-V, और कक्षा 5 से ISEE।"
+    },
+    {
+      "text": "The school says entrance testing may be required for any grade. It names no test.",
+      "of": "c04670f9",
+      "at": [
+        "providence-day:[74].quals.southlake-christian.text"
+      ],
+      "t": "स्कूल का कहना है कि किसी भी कक्षा के लिए प्रवेश टेस्टिंग ज़रूरी हो सकती है। वह किसी टेस्ट का नाम नहीं बताता।"
     },
     {
       "text": "Testing accommodations",
@@ -10921,6 +11057,14 @@
       "t": "कक्षा की परीक्षाओं और मानकीकृत परीक्षाओं के लिए, अधिगम विशेषज्ञों के ज़रिए अनुरोध किया जाता है। स्कूल यह नहीं बताता कि College Board और ACT के अनुरोध कौन भेजता है।"
     },
     {
+      "text": "The school gives reasonable accommodations in the classroom and during testing. It does not say who files College Board and ACT requests.",
+      "of": "7fed7ea1",
+      "at": [
+        "providence-day:[75].quals.southlake-christian.text"
+      ],
+      "t": "स्कूल कक्षा में और टेस्ट के दौरान उचित सुविधाएँ देता है। वह यह नहीं बताता कि College Board और ACT के अनुरोध कौन भेजता है।"
+    },
+    {
       "text": "Psychoeducational evaluation",
       "of": "69f00356",
       "at": [
@@ -10944,7 +11088,8 @@
         "providence-day:[77].values.cannon",
         "providence-day:[77].values.charlotte-catholic",
         "providence-day:[77].values.charlotte-country-day",
-        "providence-day:[77].values.hickory-grove-christian"
+        "providence-day:[77].values.hickory-grove-christian",
+        "providence-day:[77].values.southlake-christian"
       ],
       "t": "परिवार देता है"
     },
@@ -11036,6 +11181,14 @@
       "t": "स्कूल उन छात्रों को सेवा देता है जिनका साइकोएजुकेशनल मूल्यांकन चल रहा है, लेकिन यह नहीं बताता कि मूल्यांकन कौन करता है।"
     },
     {
+      "text": "Center programs use evaluation results, but the school does not say who does the testing.",
+      "of": "7fc440a9",
+      "at": [
+        "providence-day:[76].quals.southlake-christian.text"
+      ],
+      "t": "केंद्र के कार्यक्रम मूल्यांकन के परिणामों का इस्तेमाल करते हैं, लेकिन स्कूल यह नहीं बताता कि टेस्टिंग कौन करता है।"
+    },
+    {
       "text": "Documents needed for support",
       "of": "40ad1582",
       "at": [
@@ -11082,6 +11235,14 @@
         "providence-day:[77].subs.hickory-grove-christian"
       ],
       "t": "टेस्टिंग के नतीजे या मौजूदा IEP/504"
+    },
+    {
+      "text": "documentation for an accommodations plan",
+      "of": "2faf34d1",
+      "at": [
+        "providence-day:[77].subs.southlake-christian"
+      ],
+      "t": "सुविधा-योजना के लिए दस्तावेज़"
     },
     {
       "text": "A complete psychoeducational evaluation from the last 3 years, with subtest scores and recommended accommodations.",
@@ -11132,6 +11293,14 @@
       "t": "सेवाएँ उन छात्रों के लिए हैं जिनका निदान हुआ है या मूल्यांकन चल रहा है, लेकिन स्कूल यह नहीं बताता कि क्या और कब जमा करना है।"
     },
     {
+      "text": "The school asks for documentation before it writes an Educational Plan of Action, and does not say what kind. Center programs weigh evaluation results and teacher recommendations.",
+      "of": "b20da6ba",
+      "at": [
+        "providence-day:[77].quals.southlake-christian.text"
+      ],
+      "t": "Educational Plan of Action लिखने से पहले स्कूल दस्तावेज़ माँगता है, और यह नहीं बताता कि किस तरह के। केंद्र के कार्यक्रम मूल्यांकन के परिणामों और शिक्षकों की सिफ़ारिशों को ध्यान में रखते हैं।"
+    },
+    {
       "text": "Speech-language therapy",
       "of": "b37d3705",
       "at": [
@@ -11170,6 +11339,14 @@
         "providence-day:[78].subs.providence-day"
       ],
       "t": "दो अनुबंधित थेरेपिस्ट; Lower School"
+    },
+    {
+      "text": "a contracted pathologist; no price published",
+      "of": "28f531be",
+      "at": [
+        "providence-day:[78].subs.southlake-christian"
+      ],
+      "t": "एक अनुबंधित पैथोलॉजिस्ट; कोई क़ीमत प्रकाशित नहीं"
     },
     {
       "text": "The Lower School Learning Specialist helps families find outside help, such as speech therapists.",
@@ -11211,6 +11388,14 @@
         "providence-day:[78].quals.providence-day.text"
       ],
       "t": "Providence Day फ़िलहाल दो स्पीच और लैंग्वेज थेरेपिस्ट के साथ अनुबंध रखता है। सत्र Lower School के छात्रों के लिए कैंपस पर होते हैं, और माता-पिता थेरेपिस्ट को सीधे भुगतान करते हैं।"
+    },
+    {
+      "text": "The school has a contracted speech-language pathologist. The center lists speech therapy among its services, and tuition does not cover its programs. No price is published.",
+      "of": "b9e1379e",
+      "at": [
+        "providence-day:[78].quals.southlake-christian.text"
+      ],
+      "t": "स्कूल में एक अनुबंधित स्पीच-लैंग्वेज पैथोलॉजिस्ट हैं। केंद्र अपनी सेवाओं में स्पीच थेरेपी को गिनाता है, और उसके कार्यक्रम ट्यूशन फ़ीस में शामिल नहीं हैं। कोई क़ीमत प्रकाशित नहीं है।"
     },
     {
       "text": "Counseling and emotional support",
@@ -11262,6 +11447,14 @@
       "t": "आस्था पर आधारित वेलनेस टीम"
     },
     {
+      "text": "one licensed school counselor",
+      "of": "d75a594a",
+      "at": [
+        "providence-day:[79].subs.southlake-christian"
+      ],
+      "t": "लाइसेंस प्राप्त एक स्कूल काउंसलर"
+    },
+    {
       "text": "Five school counselors offer wellness lessons, check-ins, short-term individual counseling sessions and small groups.",
       "of": "ddbd6625",
       "at": [
@@ -11308,6 +11501,14 @@
         "providence-day:[79].quals.providence-day.text"
       ],
       "t": "हर डिवीज़न में दो स्कूल काउंसलर सीधी काउंसलिंग सेवाएँ देते हैं।"
+    },
+    {
+      "text": "The school lists one licensed school counselor. Lower School counseling is one-on-one, in small groups and in the classroom. The Academic Development Center also lists mental health counseling, but no provider or price.",
+      "of": "643e4936",
+      "at": [
+        "providence-day:[79].quals.southlake-christian.text"
+      ],
+      "t": "स्कूल लाइसेंस प्राप्त एक स्कूल काउंसलर सूचीबद्ध करता है। Lower School में काउंसलिंग एक-पर-एक, छोटे समूहों में और कक्षा में होती है। Academic Development Center मानसिक स्वास्थ्य काउंसलिंग को भी अपनी सेवाओं में गिनाता है, लेकिन न प्रदाता बताता है, न क़ीमत।"
     },
     {
       "text": "Crisis resources",
@@ -11399,6 +11600,14 @@
       "t": "स्कूल के पेज कोई संकट हेल्पलाइन सूचीबद्ध नहीं करते। स्कूल काउंसलर संकट की रोकथाम और हस्तक्षेप में प्रशिक्षित हैं।"
     },
     {
+      "text": "The school’s counseling page lists books for parents and no crisis line.",
+      "of": "6b08a550",
+      "at": [
+        "providence-day:[80].quals.southlake-christian.text"
+      ],
+      "t": "स्कूल के काउंसलिंग वाले पेज पर माता-पिता के लिए किताबों की सूची है, लेकिन कोई संकट हेल्पलाइन नहीं।"
+    },
+    {
       "text": "School nurse",
       "of": "cf02f710",
       "at": [
@@ -11421,6 +11630,14 @@
         "providence-day:[81].subs.charlotte-country-day"
       ],
       "t": "हर कैंपस पर दो फ़ुल-टाइम नर्सें"
+    },
+    {
+      "text": "the Eagle Clinic, one nurse",
+      "of": "28760fe1",
+      "at": [
+        "providence-day:[81].subs.southlake-christian"
+      ],
+      "t": "Eagle Clinic, एक नर्स"
     },
     {
       "text": "The school has a Lead School Nurse and a School Nurse.",
@@ -11469,6 +11686,14 @@
         "providence-day:[81].quals.providence-day.text"
       ],
       "t": "हेल्थ रूम की नर्सें सोमवार से शुक्रवार, सुबह 7:45 बजे से दोपहर 3:45 बजे तक ड्यूटी पर रहती हैं। Extended Day की अपनी अलग नर्स है।"
+    },
+    {
+      "text": "The Eagle Clinic has one nurse.",
+      "of": "f793bb51",
+      "at": [
+        "providence-day:[81].quals.southlake-christian.text"
+      ],
+      "t": "Eagle Clinic में एक नर्स हैं।"
     },
     {
       "text": "TK or JK application deadline",

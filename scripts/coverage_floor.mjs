@@ -57,7 +57,7 @@ function readManifest() {
  * FLOOR_EXCLUDED_AREAS.
  *
  * Learning Support & Student Services joined 2026-12-07 (plan `lscompare`):
- * only 6 of 14 schools hold the area, so its sixteen rows are not counted.
+ * only 7 of 14 schools hold the area, so its sixteen rows are not counted.
  * The AREA still counts toward the area floor (it is not in
  * FLOOR_EXCLUDED_AREAS).
  *

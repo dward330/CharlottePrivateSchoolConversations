@@ -127,7 +127,7 @@ Global Exposure research. The three Wells Fargo Cup Compare rows (2026-11-01, `c
 `FLOOR_EXCLUDED_KEYS`, because only schools in these NC associations can hold them.
 The eleven Faith & Spiritual Life Compare rows (2026-11-30, plan `faithcompare`) are
 excluded by `FLOOR_EXCLUDED_TOPICS` too, because only a faith-based school can hold them.
-So are the sixteen Learning Support rows (2026-12-07, plan `lscompare`): only 6 of 14
+So are the sixteen Learning Support rows (2026-12-07, plan `lscompare`): only 7 of 14
 schools hold that area. So are the nineteen Admissions rows (2026-12-08, plan
 `admissionscompare`): one of 14 schools holds no Admissions area. Each area itself still
 counts toward the area floor. **A new high school still owes its nineteen Admissions

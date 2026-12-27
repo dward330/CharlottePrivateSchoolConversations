@@ -97,6 +97,8 @@ export const NEW_CONTENT: readonly NewContentEntry[] = [
   { kind: 'card', school: 'charlotte-christian', area: 'summer-programs', card: 'scheduleBuilder', addedOn: '2026-12-20' }, // plan charlottechristianschedulebuilder; date set at merge
   { kind: 'card', school: 'charlotte-latin', area: 'summer-programs', card: 'scheduleBuilder', addedOn: '2026-12-21' }, // plan charlottelatinschedulebuilder; date set at merge
 
+  // Learning Support
+  { kind: 'area', school: 'southlake-christian', area: 'learning-support', addedOn: '2026-12-27' }, // plan lssouthlake; date set at merge
   // Sports
   { kind: 'card', school: 'southlake-christian', area: 'sports', card: 'cup', addedOn: '2026-12-27' }, // plan southlakecup; date set at merge
 

@@ -3275,7 +3275,7 @@ const SOUTHLAKE_CHRISTIAN: FinancialAidReport = {
         { label: 'After School Care (JK–6) · $10 an hour or $20 a day', status: 'priced' },
         { label: 'Lunch · $0 to $8.00 a day', status: 'range' },
         { label: 'School events · $5 to $75 each', status: 'range' },
-        { label: 'Academic Development Center · $2,700 to $5,800 a year, by program', status: 'range' },
+        { label: 'Academic Development Center · $2,700 to $5,800 in 2026–27, by program', status: 'range' },
         { label: 'Returned payment · $35', status: 'priced' },
         { label: 'Tutoring · based on needs', status: 'unpriced' },
         { label: 'Uniforms (required) · Lands’ End, the school store or the uniform exchange', status: 'unpriced' },
