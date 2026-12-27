@@ -19,6 +19,7 @@
         "carmel-christian:title",
         "hickory-grove-christian:title",
         "gaston-day:title",
+        "southlake-christian:title",
         "trinity-episcopal:title",
         "charlotte-prep:title"
       ],
@@ -45,7 +46,8 @@
         "davidson-day:framing[0].title",
         "carmel-christian:framing[0].title",
         "hickory-grove-christian:framing[0].title",
-        "gaston-day:framing[0].title"
+        "gaston-day:framing[0].title",
+        "southlake-christian:framing[0].title"
       ],
       "t": "منتشرنشده ≠ ناکافی."
     },
@@ -69,7 +71,8 @@
         "covenant-day:framing[1].title",
         "davidson-day:framing[1].title",
         "carmel-christian:framing[1].title",
-        "hickory-grove-christian:framing[1].title"
+        "hickory-grove-christian:framing[1].title",
+        "southlake-christian:framing[1].title"
       ],
       "t": "منتشرشده ≠ به‌روز."
     },
@@ -95,7 +98,8 @@
         "davidson-day:framing[2].title",
         "carmel-christian:framing[2].title",
         "hickory-grove-christian:framing[2].title",
-        "gaston-day:framing[2].title"
+        "gaston-day:framing[2].title",
+        "southlake-christian:framing[2].title"
       ],
       "t": "تنها کمک‌هزینهٔ K–12."
     },
@@ -157,6 +161,7 @@
         "charlotte-country-day:sections[0].bands[1].label",
         "cannon:sections[0].bands[1].label",
         "carmel-christian:sections[0].bands[0].label",
+        "southlake-christian:sections[0].bands[1].label",
         "trinity-episcopal:sections[1].bands[0].label",
         "charlotte-prep:sections[0].bands[4].label"
       ],
@@ -231,7 +236,10 @@
         "gaston-day:sections[2].boxes[1].tag",
         "gaston-day:sections[3].boxes[1].tag",
         "gaston-day:sections[4].boxes[1].tag",
-        "gaston-day:sections[5].boxes[0].tag"
+        "gaston-day:sections[5].boxes[0].tag",
+        "southlake-christian:sections[2].boxes[2].tag",
+        "southlake-christian:sections[3].boxes[0].tag",
+        "southlake-christian:sections[4].boxes[0].tag"
       ],
       "t": "منتشر نشده"
     },
@@ -536,6 +544,7 @@
         "carmel-christian:sections[2].navTitle",
         "hickory-grove-christian:sections[1].navTitle",
         "gaston-day:sections[2].navTitle",
+        "southlake-christian:sections[2].navTitle",
         "trinity-episcopal:sections[2].navTitle",
         "charlotte-prep:sections[2].navTitle"
       ],
@@ -617,7 +626,8 @@
         "cannon:sections[2].timeline[3].when",
         "covenant-day:sections[2].timeline[3].when",
         "davidson-day:sections[2].timeline[3].when",
-        "hickory-grove-christian:sections[1].timeline[2].when"
+        "hickory-grove-christian:sections[1].timeline[2].when",
+        "southlake-christian:sections[2].timeline[6].when"
       ],
       "t": "هر سال"
     },
@@ -969,7 +979,8 @@
         "davidson-day:sections[4].navTitle",
         "carmel-christian:sections[5].navTitle",
         "hickory-grove-christian:sections[4].navTitle",
-        "gaston-day:sections[5].navTitle"
+        "gaston-day:sections[5].navTitle",
+        "southlake-christian:sections[5].navTitle"
       ],
       "t": "پرداخت مانده"
     },
@@ -993,7 +1004,8 @@
         "charlotte-country-day:sections[4].plans[1].figure",
         "cannon:sections[4].plans[0].figure",
         "covenant-day:sections[5].plans[0].figure",
-        "gaston-day:sections[5].plans[0].figure"
+        "gaston-day:sections[5].plans[0].figure",
+        "southlake-christian:sections[5].plans[0].figure"
       ],
       "t": "1×"
     },
@@ -1063,7 +1075,8 @@
       "text": "12×",
       "of": "d6390087",
       "at": [
-        "providence-day:sections[5].plans[3].figure"
+        "providence-day:sections[5].plans[3].figure",
+        "southlake-christian:sections[5].plans[2].figure"
       ],
       "t": "12×"
     },
@@ -1120,7 +1133,8 @@
         "davidson-day:sections[5].navTitle",
         "carmel-christian:sections[6].navTitle",
         "hickory-grove-christian:sections[5].navTitle",
-        "gaston-day:sections[6].navTitle"
+        "gaston-day:sections[6].navTitle",
+        "southlake-christian:sections[6].navTitle"
       ],
       "t": "روند و پرسش‌ها"
     },
@@ -1293,7 +1307,8 @@
         "davidson-day:framing[0].body",
         "carmel-christian:framing[0].body",
         "hickory-grove-christian:framing[0].body",
-        "gaston-day:framing[0].body"
+        "gaston-day:framing[0].body",
+        "southlake-christian:framing[0].body"
       ],
       "t": "«منتشر نشده» تنها یعنی مدرسه پاسخ را اعلام نکرده است. هرگز داوری‌ای دربارهٔ کوچک یا ناخوشایند بودن برنامهٔ کمک‌هزینه نیست."
     },
@@ -1341,7 +1356,8 @@
         "cannon:sections[0].bands[4].label",
         "cannon:sections[3].ranges[2].label",
         "covenant-day:sections[0].bands[3].label",
-        "carmel-christian:sections[0].bands[3].label"
+        "carmel-christian:sections[0].bands[3].label",
+        "southlake-christian:sections[0].bands[5].label"
       ],
       "t": "پایه‌های 9–12"
     },
@@ -1901,7 +1917,8 @@
         "charlotte-latin:sections[5].plans[1].figure",
         "charlotte-country-day:sections[4].plans[2].figure",
         "cannon:sections[4].plans[1].figure",
-        "gaston-day:sections[5].plans[1].figure"
+        "gaston-day:sections[5].plans[1].figure",
+        "southlake-christian:sections[5].plans[1].figure"
       ],
       "t": "2×"
     },
@@ -2193,7 +2210,8 @@
         "covenant-day:sections[0].navTitle",
         "carmel-christian:sections[0].navTitle",
         "hickory-grove-christian:sections[0].navTitle",
-        "gaston-day:sections[0].navTitle"
+        "gaston-day:sections[0].navTitle",
+        "southlake-christian:sections[0].navTitle"
       ],
       "t": "شهریه بر حسب طیف"
     },
@@ -2290,6 +2308,7 @@
         "davidson-day:sections[1].navTitle",
         "carmel-christian:sections[1].navTitle",
         "gaston-day:sections[1].navTitle",
+        "southlake-christian:sections[1].navTitle",
         "trinity-episcopal:sections[1].navTitle",
         "charlotte-prep:sections[1].navTitle"
       ],
@@ -2303,7 +2322,8 @@
         "covenant-day:sections[1].title",
         "davidson-day:sections[1].title",
         "carmel-christian:sections[1].title",
-        "gaston-day:sections[1].title"
+        "gaston-day:sections[1].title",
+        "southlake-christian:sections[1].title"
       ],
       "t": "هزینه‌ها و مخارج افزوده"
     },
@@ -3647,6 +3667,7 @@
       "at": [
         "charlotte-country-day:sections[0].bands[2].label",
         "cannon:sections[0].bands[2].label",
+        "southlake-christian:sections[0].bands[2].label",
         "charlotte-prep:sections[0].bands[5].label"
       ],
       "t": "پایه‌های 1–4"
@@ -4096,7 +4117,8 @@
       "text": "10%",
       "of": "5433b6b3",
       "at": [
-        "charlotte-country-day:sections[4].plans[0].figure"
+        "charlotte-country-day:sections[4].plans[0].figure",
+        "southlake-christian:sections[4].plans[1].figure"
       ],
       "t": "10%"
     },
@@ -4766,7 +4788,8 @@
         "davidson-day:framing[2].body",
         "carmel-christian:framing[2].body",
         "hickory-grove-christian:framing[2].body",
-        "gaston-day:framing[2].body"
+        "gaston-day:framing[2].body",
+        "southlake-christian:framing[2].body"
       ],
       "t": "کمک‌هزینهٔ شهریه در طول تحصیل — نه کمک‌هزینهٔ دانشگاه. این مشاورهٔ مالی نیست."
     },
@@ -4778,7 +4801,8 @@
         "davidson-day:sections[0].title",
         "carmel-christian:sections[0].title",
         "hickory-grove-christian:sections[0].title",
-        "gaston-day:sections[0].title"
+        "gaston-day:sections[0].title",
+        "southlake-christian:sections[0].title"
       ],
       "t": "شهریه بر حسب پایه"
     },
@@ -4920,6 +4944,7 @@
         "carmel-christian:sections[2].title",
         "hickory-grove-christian:sections[1].title",
         "gaston-day:sections[2].title",
+        "southlake-christian:sections[2].title",
         "trinity-episcopal:sections[2].title",
         "charlotte-prep:sections[2].title"
       ],
@@ -4946,7 +4971,8 @@
       "of": "30a573d3",
       "at": [
         "covenant-day:sections[2].timeline[1].when",
-        "carmel-christian:sections[2].timeline[1].when"
+        "carmel-christian:sections[2].timeline[1].when",
+        "southlake-christian:sections[2].timeline[1].when"
       ],
       "t": "پیش‌نیاز"
     },
@@ -5018,7 +5044,8 @@
       "text": "Platform & scope",
       "of": "736758b4",
       "at": [
-        "covenant-day:sections[2].boxes[0].title"
+        "covenant-day:sections[2].boxes[0].title",
+        "southlake-christian:sections[2].boxes[0].title"
       ],
       "t": "بستر و دامنه"
     },
@@ -5046,6 +5073,7 @@
         "carmel-christian:sections[3].navTitle",
         "hickory-grove-christian:sections[2].navTitle",
         "gaston-day:sections[3].navTitle",
+        "southlake-christian:sections[3].navTitle",
         "trinity-episcopal:sections[3].navTitle",
         "charlotte-prep:sections[3].navTitle"
       ],
@@ -5059,6 +5087,7 @@
         "carmel-christian:sections[3].title",
         "hickory-grove-christian:sections[2].title",
         "gaston-day:sections[3].title",
+        "southlake-christian:sections[3].title",
         "trinity-episcopal:sections[3].title",
         "charlotte-prep:sections[3].title"
       ],
@@ -5070,7 +5099,8 @@
       "at": [
         "covenant-day:sections[3].stats[0].value",
         "carmel-christian:sections[3].stats[0].value",
-        "hickory-grove-christian:sections[2].stats[0].value"
+        "hickory-grove-christian:sections[2].stats[0].value",
+        "southlake-christian:sections[3].stats[3].value"
       ],
       "t": "بدون 990"
     },
@@ -5141,7 +5171,8 @@
       "at": [
         "covenant-day:sections[4].navTitle",
         "carmel-christian:sections[4].navTitle",
-        "hickory-grove-christian:sections[3].navTitle"
+        "hickory-grove-christian:sections[3].navTitle",
+        "southlake-christian:sections[4].navTitle"
       ],
       "t": "تخفیف‌ها و کمک‌هزینهٔ ایالتی"
     },
@@ -5151,7 +5182,8 @@
       "at": [
         "covenant-day:sections[4].title",
         "carmel-christian:sections[4].title",
-        "hickory-grove-christian:sections[3].title"
+        "hickory-grove-christian:sections[3].title",
+        "southlake-christian:sections[4].title"
       ],
       "t": "شایستگی، تخفیف‌ها و بورس‌های ایالتی"
     },
@@ -5160,7 +5192,8 @@
       "of": "6b98e954",
       "at": [
         "covenant-day:sections[4].tag",
-        "carmel-christian:sections[4].tag"
+        "carmel-christian:sections[4].tag",
+        "southlake-christian:sections[4].tag"
       ],
       "t": "همهٔ کمک‌هزینه‌های مدرسه بر پایهٔ نیاز است"
     },
@@ -5210,7 +5243,8 @@
       "of": "35e678d6",
       "at": [
         "covenant-day:sections[4].plans[2].figure",
-        "carmel-christian:sections[4].plans[2].figure"
+        "carmel-christian:sections[4].plans[2].figure",
+        "southlake-christian:sections[4].plans[2].figure"
       ],
       "t": "NC"
     },
@@ -5218,7 +5252,8 @@
       "text": "Opportunity Scholarship + ESA+",
       "of": "755390d9",
       "at": [
-        "covenant-day:sections[4].plans[2].label"
+        "covenant-day:sections[4].plans[2].label",
+        "southlake-christian:sections[4].plans[2].label"
       ],
       "t": "Opportunity Scholarship + ESA+"
     },
@@ -5245,7 +5280,8 @@
         "covenant-day:sections[5].title",
         "davidson-day:sections[4].title",
         "carmel-christian:sections[5].title",
-        "hickory-grove-christian:sections[4].title"
+        "hickory-grove-christian:sections[4].title",
+        "southlake-christian:sections[5].title"
       ],
       "t": "طرح‌های پرداخت و شرایط قرارداد"
     },
@@ -5361,7 +5397,8 @@
         "covenant-day:sections[6].title",
         "carmel-christian:sections[6].title",
         "hickory-grove-christian:sections[5].title",
-        "gaston-day:sections[6].title"
+        "gaston-day:sections[6].title",
+        "southlake-christian:sections[6].title"
       ],
       "t": "روند، و آنچه باید پرسید"
     },
@@ -5404,7 +5441,8 @@
         "covenant-day:sections[6].questionsTitle",
         "carmel-christian:sections[6].questionsTitle",
         "hickory-grove-christian:sections[5].questionsTitle",
-        "gaston-day:sections[6].questionsTitle"
+        "gaston-day:sections[6].questionsTitle",
+        "southlake-christian:sections[6].questionsTitle"
       ],
       "t": "پرسش‌هایی که باید از مدرسه بپرسید"
     },
@@ -6045,7 +6083,8 @@
       "text": "Published tuition by grade band, 2026–27",
       "of": "87f63d8c",
       "at": [
-        "carmel-christian:sections[0].figureCaption"
+        "carmel-christian:sections[0].figureCaption",
+        "southlake-christian:sections[0].figureCaption"
       ],
       "t": "شهریهٔ منتشرشده به‌تفکیک ردهٔ مقطع، 2026–27"
     },
@@ -6362,7 +6401,8 @@
       "of": "238bfedf",
       "at": [
         "carmel-christian:sections[6].stats[1].value",
-        "hickory-grove-christian:sections[5].stats[1].value"
+        "hickory-grove-christian:sections[5].stats[1].value",
+        "southlake-christian:sections[6].stats[1].value"
       ],
       "t": "1 سال"
     },
@@ -7467,6 +7507,744 @@
       "t": "با توجه به مهلت پیوسته و هشدار پایان بودجه در اوت، خانواده واقع‌بینانه باید تا چه تاریخی درخواست بدهد؟"
     },
     {
+      "text": "2026–27 school year · figures as of 27 Dec 2026",
+      "of": "b27ee72c",
+      "at": [
+        "southlake-christian:meta"
+      ],
+      "t": "سال تحصیلی 2026–27 · ارقام تا 27 دسامبر 2026"
+    },
+    {
+      "text": "Tuition and payment terms are for 2026–27. The school says it shares the next year’s tuition in January. The aid dates are for the 2027–28 school year.",
+      "of": "64c119bb",
+      "at": [
+        "southlake-christian:framing[1].body"
+      ],
+      "t": "شهریه و شرایط پرداخت مربوط به 2026–27 است. مدرسه می‌گوید شهریهٔ سال بعد را در ژانویه اعلام می‌کند. تاریخ‌های کمک‌هزینه مربوط به سال تحصیلی 2027–28 است."
+    },
+    {
+      "text": "Junior Kindergarten",
+      "of": "5ee6535c",
+      "at": [
+        "southlake-christian:sections[0].bands[0].label"
+      ],
+      "t": "Junior Kindergarten"
+    },
+    {
+      "text": "Grades 5–6",
+      "of": "fdea2953",
+      "at": [
+        "southlake-christian:sections[0].bands[3].label"
+      ],
+      "t": "پایه‌های 5–6"
+    },
+    {
+      "text": "Grades 7–8",
+      "of": "2626c26b",
+      "at": [
+        "southlake-christian:sections[0].bands[4].label"
+      ],
+      "t": "پایه‌های 7–8"
+    },
+    {
+      "text": "Six bands run from junior kindergarten through grade 12, a $6,000 spread. The Middle School is grades 5–8, so it crosses two bands: grades 5–6 and grades 7–8.",
+      "of": "712fce26",
+      "at": [
+        "southlake-christian:sections[0].figureNote"
+      ],
+      "t": "شش بازه از Junior Kindergarten تا پایهٔ 12، با فاصلهٔ $6,000 میان کمترین و بیشترین. Middle School پایه‌های 5–8 است، پس دو بازه را در بر می‌گیرد: پایه‌های 5–6 و پایه‌های 7–8."
+    },
+    {
+      "text": "The school says tuition does not cover uniforms, lunch, bus transportation, after-school care, athletic team fees, certain school supplies or trips.",
+      "of": "dd74ddc8",
+      "at": [
+        "southlake-christian:sections[0].figureNote2"
+      ],
+      "t": "مدرسه می‌گوید شهریه لباس فرم، ناهار، حمل‌ونقل اتوبوس، مراقبت پس از مدرسه، هزینه‌های تیم‌های ورزشی، برخی ملزومات مدرسه یا سفرها را پوشش نمی‌دهد."
+    },
+    {
+      "text": "What sits outside tuition",
+      "of": "bc1a331f",
+      "at": [
+        "southlake-christian:sections[1].componentsTitle",
+        "trinity-episcopal:sections[1].componentsTitle",
+        "charlotte-prep:sections[1].componentsTitle"
+      ],
+      "t": "آنچه بیرون از شهریه قرار دارد"
+    },
+    {
+      "text": "Application fee · $100, not refundable",
+      "of": "53c95782",
+      "at": [
+        "southlake-christian:sections[1].components[0].label"
+      ],
+      "t": "هزینهٔ درخواست · $100، بازگشت‌ناپذیر"
+    },
+    {
+      "text": "Enrollment fee, new student · $500, not refundable",
+      "of": "066681cf",
+      "at": [
+        "southlake-christian:sections[1].components[1].label"
+      ],
+      "t": "هزینهٔ ثبت‌نام، دانش‌آموز تازه · $500، بازگشت‌ناپذیر"
+    },
+    {
+      "text": "Enrollment fee, returning student · $500, then $600, then $700",
+      "of": "4dfe9767",
+      "at": [
+        "southlake-christian:sections[1].components[2].label"
+      ],
+      "t": "هزینهٔ ثبت‌نام، دانش‌آموز کنونی · $500، سپس $600، سپس $700"
+    },
+    {
+      "text": "Bus · $1,200 round trip, $900 one way or $20 a day",
+      "of": "1f282522",
+      "at": [
+        "southlake-christian:sections[1].components[3].label"
+      ],
+      "t": "اتوبوس · $1,200 رفت و برگشت، $900 یک‌طرفه یا $20 در روز"
+    },
+    {
+      "text": "After School Care (JK–6) · $10 an hour or $20 a day",
+      "of": "59fc1a58",
+      "at": [
+        "southlake-christian:sections[1].components[4].label"
+      ],
+      "t": "After School Care (JK–6) · $10 در ساعت یا $20 در روز"
+    },
+    {
+      "text": "Lunch · $0 to $8.00 a day",
+      "of": "cb76da84",
+      "at": [
+        "southlake-christian:sections[1].components[5].label"
+      ],
+      "t": "ناهار · $0 تا $8.00 در روز"
+    },
+    {
+      "text": "School events · $5 to $75 each",
+      "of": "0497f7b8",
+      "at": [
+        "southlake-christian:sections[1].components[6].label"
+      ],
+      "t": "رویدادهای مدرسه · هر کدام $5 تا $75"
+    },
+    {
+      "text": "Academic Development Center · $2,700 to $5,800 a year, by program",
+      "of": "5ff7e0bd",
+      "at": [
+        "southlake-christian:sections[1].components[7].label"
+      ],
+      "t": "Academic Development Center · $2,700 تا $5,800 در سال، بسته به برنامه"
+    },
+    {
+      "text": "Returned payment · $35",
+      "of": "acdb78e9",
+      "at": [
+        "southlake-christian:sections[1].components[8].label"
+      ],
+      "t": "پرداخت برگشت‌خورده · $35"
+    },
+    {
+      "text": "Tutoring · based on needs",
+      "of": "ec1a86c5",
+      "at": [
+        "southlake-christian:sections[1].components[9].label"
+      ],
+      "t": "تدریس خصوصی · بر پایهٔ نیاز"
+    },
+    {
+      "text": "Uniforms (required) · Lands’ End, the school store or the uniform exchange",
+      "of": "22d8c020",
+      "at": [
+        "southlake-christian:sections[1].components[10].label"
+      ],
+      "t": "لباس فرم (الزامی) · Lands’ End، فروشگاه مدرسه یا تبادل لباس فرم"
+    },
+    {
+      "text": "School supplies · vary by grade",
+      "of": "ff297f8f",
+      "at": [
+        "southlake-christian:sections[1].components[11].label"
+      ],
+      "t": "ملزومات مدرسه · بسته به پایه فرق می‌کند"
+    },
+    {
+      "text": "Middle and Upper School athletics · team fees and accessories",
+      "of": "c5d02f22",
+      "at": [
+        "southlake-christian:sections[1].components[12].label"
+      ],
+      "t": "ورزش Middle School و Upper School · هزینه‌های تیم و لوازم جانبی"
+    },
+    {
+      "text": "Trips · by destination",
+      "of": "8e65d137",
+      "at": [
+        "southlake-christian:sections[1].components[13].label"
+      ],
+      "t": "سفرها · بر حسب مقصد"
+    },
+    {
+      "text": "Summer camps · priced per camp",
+      "of": "7969e942",
+      "at": [
+        "southlake-christian:sections[1].components[14].label"
+      ],
+      "t": "اردوهای تابستانی · قیمت جداگانه برای هر اردو"
+    },
+    {
+      "text": "FACTS aid application · a small fee",
+      "of": "62ccb951",
+      "at": [
+        "southlake-christian:sections[1].components[15].label"
+      ],
+      "t": "درخواست کمک‌هزینهٔ FACTS · هزینه‌ای اندک"
+    },
+    {
+      "text": "The school’s tuition page lists these costs and gives a range for some. The bus fares are from its Transportation page, and the after-school rates are from its 2026–27 New Family Guide. The Academic Development Center’s range is from that center’s own 2026–27 fee schedule. Optional trips for competitions are extra.",
+      "of": "99fa511b",
+      "at": [
+        "southlake-christian:sections[1].componentsNote"
+      ],
+      "t": "صفحهٔ شهریهٔ مدرسه این هزینه‌ها را فهرست می‌کند و برای برخی یک بازه می‌دهد. کرایه‌های اتوبوس از صفحهٔ Transportation آن و نرخ‌های پس از مدرسه از New Family Guide سال 2026–27 آن است. بازهٔ Academic Development Center از جدول هزینه‌های 2026–27 خودِ آن مرکز است. سفرهای اختیاری برای مسابقات هزینهٔ جداگانه دارد."
+    },
+    {
+      "text": "Two figures for the bus",
+      "of": "396336b2",
+      "at": [
+        "southlake-christian:sections[1].boxes[0].title"
+      ],
+      "t": "دو رقم برای اتوبوس"
+    },
+    {
+      "text": "The tuition page lists Bus Service at $0 to $1,100. The Transportation page gives 2026–27 fares of **$1,200** for a round trip and **$900** one way. Daily riders pay $20 a day, after a $200 deposit. Ask the Business Office which figure applies to your family.",
+      "of": "b8daafc3",
+      "at": [
+        "southlake-christian:sections[1].boxes[0].body"
+      ],
+      "t": "صفحهٔ شهریه Bus Service را از $0 تا $1,100 فهرست می‌کند. صفحهٔ Transportation کرایهٔ 2026–27 را **$1,200** برای رفت و برگشت و **$900** برای یک‌طرفه اعلام می‌کند. مسافران روزانه، پس از یک ودیعهٔ $200، روزی $20 می‌پردازند. از Business Office بپرسید کدام رقم برای خانوادهٔ شما صدق می‌کند."
+    },
+    {
+      "text": "The returning-family fee rises in the spring",
+      "of": "af25b61e",
+      "at": [
+        "southlake-christian:sections[1].boxes[1].title"
+      ],
+      "t": "هزینهٔ خانواده‌های کنونی در بهار بالا می‌رود"
+    },
+    {
+      "text": "A returning family pays **$500** at first, then $600, then **$700 from April 1**. The tuition page raises it to $600 on March 1, and the tuition contract says March 16. If the fee is not paid by March 2, the school may cancel a child’s continuous enrollment and offer the seat to a wait-listed student.",
+      "of": "21cc9697",
+      "at": [
+        "southlake-christian:sections[1].boxes[1].body"
+      ],
+      "t": "خانوادهٔ کنونی نخست **$500** می‌پردازد، سپس $600، و سپس **از 1 آوریل $700**. صفحهٔ شهریه آن را در 1 مارس به $600 می‌رساند، و قرارداد شهریه می‌گوید 16 مارس. اگر این هزینه تا 2 مارس پرداخت نشود، مدرسه ممکن است ثبت‌نام پیوستهٔ کودک را لغو کند و جای او را به دانش‌آموزی در فهرست انتظار پیشنهاد دهد."
+    },
+    {
+      "text": "After-school care has a second figure too",
+      "of": "17f41f30",
+      "at": [
+        "southlake-christian:sections[1].boxes[2].title"
+      ],
+      "t": "مراقبت پس از مدرسه هم رقم دومی دارد"
+    },
+    {
+      "text": "The tuition page lists the After School Program at $0 to $420 and does not say what period that covers. The care program’s own page prices it by enrollment plan, on a form in the Family Portal.",
+      "of": "3232a38f",
+      "at": [
+        "southlake-christian:sections[1].boxes[2].body"
+      ],
+      "t": "صفحهٔ شهریه After School Program را از $0 تا $420 فهرست می‌کند و نمی‌گوید این مبلغ مربوط به چه دوره‌ای است. صفحهٔ خودِ برنامهٔ مراقبت قیمت را بر حسب طرح ثبت‌نام، در فرمی در Family Portal، می‌دهد."
+    },
+    {
+      "text": "Dec 4, 2026",
+      "of": "f52816b5",
+      "at": [
+        "southlake-christian:sections[2].timeline[0].when"
+      ],
+      "t": "4 دسامبر 2026"
+    },
+    {
+      "text": "Financial aid opens for currently enrolled families, for the 2027–28 school year",
+      "of": "8f693bbe",
+      "at": [
+        "southlake-christian:sections[2].timeline[0].detail"
+      ],
+      "t": "کمک‌هزینهٔ مالی برای خانواده‌هایی که اکنون ثبت‌نام‌اند، برای سال تحصیلی 2027–28، باز می‌شود"
+    },
+    {
+      "text": "Every family must **apply for the NC Opportunity Scholarship** to be considered for the school’s aid",
+      "of": "60199dbf",
+      "at": [
+        "southlake-christian:sections[2].timeline[1].detail"
+      ],
+      "t": "هر خانواده باید **برای NC Opportunity Scholarship درخواست دهد** تا برای کمک‌هزینهٔ مدرسه بررسی شود"
+    },
+    {
+      "text": "After applying",
+      "of": "4070c1b3",
+      "at": [
+        "southlake-christian:sections[2].timeline[2].when"
+      ],
+      "t": "پس از درخواست"
+    },
+    {
+      "text": "A new family can send an aid application only once its SouthLake Christian application is complete",
+      "of": "68b5b7a0",
+      "at": [
+        "southlake-christian:sections[2].timeline[2].detail"
+      ],
+      "t": "خانوادهٔ تازه تنها هنگامی می‌تواند درخواست کمک‌هزینه بفرستد که درخواست پذیرش SouthLake Christian آن کامل شده باشد"
+    },
+    {
+      "text": "By Jan 20, 2027",
+      "of": "17a7e434",
+      "at": [
+        "southlake-christian:sections[2].timeline[3].when"
+      ],
+      "t": "تا 20 ژانویه 2027"
+    },
+    {
+      "text": "The school asks for aid applications, through **FACTS**, by this date",
+      "of": "fc669039",
+      "at": [
+        "southlake-christian:sections[2].timeline[3].detail"
+      ],
+      "t": "مدرسه می‌خواهد درخواست‌های کمک‌هزینه تا این تاریخ از راه **FACTS** فرستاده شود"
+    },
+    {
+      "text": "Feb 1, 2027",
+      "of": "ae987fd4",
+      "at": [
+        "southlake-christian:sections[2].timeline[4].when"
+      ],
+      "t": "1 فوریهٔ 2027"
+    },
+    {
+      "text": "The state’s Opportunity Scholarship application opens for 2027–28",
+      "of": "53803374",
+      "at": [
+        "southlake-christian:sections[2].timeline[4].detail"
+      ],
+      "t": "درخواست Opportunity Scholarship ایالت برای 2027–28 باز می‌شود"
+    },
+    {
+      "text": "By Mar 15",
+      "of": "fe179b7e",
+      "at": [
+        "southlake-christian:sections[2].timeline[5].when"
+      ],
+      "t": "تا 15 مارس"
+    },
+    {
+      "text": "The first round of aid decisions is released. Later applications are reviewed as funds remain",
+      "of": "ff5f842d",
+      "at": [
+        "southlake-christian:sections[2].timeline[5].detail"
+      ],
+      "t": "دور نخست تصمیم‌های کمک‌هزینه اعلام می‌شود. درخواست‌های بعدی تا زمانی که بودجه باقی باشد بررسی می‌شوند"
+    },
+    {
+      "text": "A family that received aid before must apply again",
+      "of": "e2b67716",
+      "at": [
+        "southlake-christian:sections[2].timeline[6].detail"
+      ],
+      "t": "خانواده‌ای که پیش‌تر کمک‌هزینه گرفته است باید دوباره درخواست دهد"
+    },
+    {
+      "text": "Aid is **need-based**. **FACTS** reviews each family’s income and expenses and sends a recommendation to the school’s Financial Aid Committee. The handbook says there is a small fee to apply, paid to FACTS. The largest award a family may receive is **70%**. Awards may shrink as classes fill, and once a grade is full the school gives no more aid for it. Contact: the Business Office, 704-949-2221, businessoffice@southlakechristian.org.",
+      "of": "7d84aaeb",
+      "at": [
+        "southlake-christian:sections[2].boxes[0].body"
+      ],
+      "t": "کمک‌هزینه **مبتنی بر نیاز** است. **FACTS** درآمد و هزینه‌های هر خانواده را بررسی می‌کند و توصیه‌ای به Financial Aid Committee مدرسه می‌فرستد. کتابچهٔ راهنما می‌گوید درخواست هزینه‌ای اندک دارد که به FACTS پرداخت می‌شود. بیشترین کمک‌هزینه‌ای که یک خانواده می‌تواند بگیرد **70%** است. با پر شدن کلاس‌ها ممکن است مبلغ کمک‌هزینه‌ها کمتر شود، و پس از پر شدن یک پایه، مدرسه دیگر برای آن کمک‌هزینه‌ای نمی‌دهد. تماس: Business Office، 704-949-2221، businessoffice@southlakechristian.org."
+    },
+    {
+      "text": "TWO DEADLINES",
+      "of": "9d80fdb4",
+      "at": [
+        "southlake-christian:sections[2].boxes[1].tag"
+      ],
+      "t": "دو مهلت"
+    },
+    {
+      "text": "The school’s aid page asks for applications by **January 20, 2027**. Its 2026–27 handbook says the deadline to apply and send every document is **August 1**. Ask the Business Office which date applies to you. Either way, the handbook says it helps to apply early.",
+      "of": "d7561147",
+      "at": [
+        "southlake-christian:sections[2].boxes[1].body"
+      ],
+      "t": "صفحهٔ کمک‌هزینهٔ مدرسه می‌خواهد درخواست‌ها تا **20 ژانویه 2027** فرستاده شود. کتابچهٔ راهنمای 2026–27 آن می‌گوید مهلت درخواست و فرستادن همهٔ مدارک **1 اوت** است. از Business Office بپرسید کدام تاریخ برای شما صدق می‌کند. در هر دو حالت، کتابچهٔ راهنما می‌گوید زود درخواست دادن کمک می‌کند."
+    },
+    {
+      "text": "The school does not publish an appeals process or the amount of the FACTS fee.",
+      "of": "9118658c",
+      "at": [
+        "southlake-christian:sections[2].boxes[2].body"
+      ],
+      "t": "مدرسه فرایند تجدیدنظر یا مبلغ هزینهٔ FACTS را منتشر نمی‌کند."
+    },
+    {
+      "text": "nearly 10%",
+      "of": "ae1924e4",
+      "at": [
+        "southlake-christian:sections[3].stats[0].value"
+      ],
+      "t": "نزدیک به 10%"
+    },
+    {
+      "text": "of students receiving aid, 2025–26",
+      "of": "b9b96894",
+      "at": [
+        "southlake-christian:sections[3].stats[0].label"
+      ],
+      "t": "از دانش‌آموزان کمک‌هزینه می‌گرفتند، 2025–26"
+    },
+    {
+      "text": "of families qualify for aid, on average",
+      "of": "64c815c8",
+      "at": [
+        "southlake-christian:sections[3].stats[1].label"
+      ],
+      "t": "از خانواده‌ها به‌طور میانگین واجد شرایط کمک‌هزینه‌اند"
+    },
+    {
+      "text": "the largest award a family may receive",
+      "of": "4f821b36",
+      "at": [
+        "southlake-christian:sections[3].stats[2].label"
+      ],
+      "t": "بیشترین کمک‌هزینه‌ای که یک خانواده می‌تواند بگیرد"
+    },
+    {
+      "text": "a religious organization, not required to file",
+      "of": "9a180c5d",
+      "at": [
+        "southlake-christian:sections[3].stats[3].label"
+      ],
+      "t": "یک سازمان مذهبی، که ملزم به ارائهٔ آن نیست"
+    },
+    {
+      "text": "The two shares count different things. The school’s 2025–26 profile says nearly 10% of students were receiving aid that year. Its 2026–27 handbook says about 20% of families qualify, on average. A third document, the Upper School Quick Facts sheet, says 14% of students received financial assistance in 2025–26.",
+      "of": "fbcd06a5",
+      "at": [
+        "southlake-christian:sections[3].figureNote"
+      ],
+      "t": "این دو سهم چیزهای متفاوتی را می‌شمارند. نمایهٔ 2025–26 مدرسه می‌گوید در آن سال نزدیک به 10% از دانش‌آموزان کمک‌هزینه می‌گرفتند. کتابچهٔ راهنمای 2026–27 آن می‌گوید به‌طور میانگین حدود 20% از خانواده‌ها واجد شرایط‌اند. سند سوم، برگهٔ Upper School Quick Facts، می‌گوید 14% از دانش‌آموزان در 2025–26 کمک مالی دریافت کردند."
+    },
+    {
+      "text": "The school does not publish its total aid budget, an average award or a median award.",
+      "of": "3a5f9b34",
+      "at": [
+        "southlake-christian:sections[3].boxes[0].body"
+      ],
+      "t": "مدرسه بودجهٔ کل کمک‌هزینه، میانگین کمک‌هزینهٔ اعطاشده یا میانهٔ آن را منتشر نمی‌کند."
+    },
+    {
+      "text": "NO TAX FILING TO CHECK",
+      "of": "39422bb9",
+      "at": [
+        "southlake-christian:sections[3].boxes[1].tag"
+      ],
+      "t": "هیچ اظهارنامهٔ مالیاتی برای بررسی نیست"
+    },
+    {
+      "text": "When a school files a Form 990, a parent can check its aid totals there. The IRS lists SouthLake Christian Academy as a **religious organization that is not required to file** one (EIN 37-2081154). So there is no filing to check. For aid totals, ask the school.",
+      "of": "bc940850",
+      "at": [
+        "southlake-christian:sections[3].boxes[1].body"
+      ],
+      "t": "وقتی مدرسه‌ای Form 990 ارائه می‌کند، والدین می‌توانند مجموع کمک‌هزینه‌اش را در آن بررسی کنند. IRS نام SouthLake Christian Academy را به‌عنوان یک **سازمان مذهبی که ملزم به ارائهٔ آن نیست** فهرست می‌کند (EIN 37-2081154). پس اظهارنامه‌ای برای بررسی وجود ندارد. برای مجموع کمک‌هزینه، از مدرسه بپرسید."
+    },
+    {
+      "text": "2%",
+      "of": "98f2aad0",
+      "at": [
+        "southlake-christian:sections[4].plans[0].figure"
+      ],
+      "t": "2%"
+    },
+    {
+      "text": "Paid-in-full discount",
+      "of": "0d78b6bc",
+      "at": [
+        "southlake-christian:sections[4].plans[0].label"
+      ],
+      "t": "تخفیف پرداخت یک‌جا"
+    },
+    {
+      "text": "Off **tuition only**, when the year’s tuition is paid in full by May 15.",
+      "of": "d0ca1d8a",
+      "at": [
+        "southlake-christian:sections[4].plans[0].detail"
+      ],
+      "t": "تنها از **شهریه**، در صورتی که شهریهٔ سال تا 15 مه به‌طور کامل پرداخت شود."
+    },
+    {
+      "text": "Sibling discount on after-school care",
+      "of": "dd21cbf7",
+      "at": [
+        "southlake-christian:sections[4].plans[1].label"
+      ],
+      "t": "تخفیف خواهر و برادر برای مراقبت پس از مدرسه"
+    },
+    {
+      "text": "For all after care programs. The school publishes no sibling discount on tuition.",
+      "of": "e2e31186",
+      "at": [
+        "southlake-christian:sections[4].plans[1].detail"
+      ],
+      "t": "برای همهٔ برنامه‌های مراقبت پس از مدرسه. مدرسه هیچ تخفیف خواهر و برادری برای شهریه منتشر نمی‌کند."
+    },
+    {
+      "text": "The school takes part in both state programs. Applying for the Opportunity Scholarship is a **required first step** for the school’s own aid. ESA+ helps families of students with disabilities pay qualified expenses.",
+      "of": "a189a8b4",
+      "at": [
+        "southlake-christian:sections[4].plans[2].detail"
+      ],
+      "t": "مدرسه در هر دو برنامهٔ ایالتی شرکت دارد. درخواست برای Opportunity Scholarship **نخستین گام الزامی** برای کمک‌هزینهٔ خود مدرسه است. ESA+ به خانواده‌های دانش‌آموزان دارای معلولیت کمک می‌کند هزینه‌های واجد شرایط را بپردازند."
+    },
+    {
+      "text": "$1,700",
+      "of": "98188b23",
+      "at": [
+        "southlake-christian:sections[4].plans[3].figure"
+      ],
+      "t": "$1,700"
+    },
+    {
+      "text": "Federal tax-credit scholarships",
+      "of": "a67675d4",
+      "at": [
+        "southlake-christian:sections[4].plans[3].label"
+      ],
+      "t": "بورس‌های اعتبار مالیاتی فدرال"
+    },
+    {
+      "text": "New in 2027. The school says a federal program lets a taxpayer redirect up to $1,700 of federal taxes owed toward K–12 scholarships, or $3,400 for a married couple filing jointly. It says families may be eligible to receive them.",
+      "of": "0036b616",
+      "at": [
+        "southlake-christian:sections[4].plans[3].detail"
+      ],
+      "t": "تازه در 2027. مدرسه می‌گوید یک برنامهٔ فدرال به مالیات‌دهنده اجازه می‌دهد تا $1,700 از مالیات فدرالی را که بدهکار است به بورس‌های K–12 اختصاص دهد، یا $3,400 برای زوج متأهلی که اظهارنامهٔ مشترک می‌دهند. می‌گوید خانواده‌ها ممکن است واجد شرایط دریافت این بورس‌ها باشند."
+    },
+    {
+      "text": "The school lists no merit scholarship for enrolled students. It publishes no multi-child, church-member or employee discount on tuition.",
+      "of": "d5ed7971",
+      "at": [
+        "southlake-christian:sections[4].boxes[0].body"
+      ],
+      "t": "مدرسه هیچ بورس شایستگی برای دانش‌آموزان ثبت‌نام‌شده فهرست نمی‌کند. هیچ تخفیف شهریه‌ای هم برای چند فرزند، اعضای کلیسا یا کارکنان منتشر نمی‌کند."
+    },
+    {
+      "text": "One payment",
+      "of": "fd79a629",
+      "at": [
+        "southlake-christian:sections[5].plans[0].label"
+      ],
+      "t": "یک پرداخت"
+    },
+    {
+      "text": "Billed in April and paid in full by **May 15**, with **2% off tuition**. For 2026–27 that date was May 15, 2026.",
+      "of": "8a40669b",
+      "at": [
+        "southlake-christian:sections[5].plans[0].detail"
+      ],
+      "t": "صورت‌حساب در آوریل فرستاده می‌شود و کل مبلغ تا **15 مه** پرداخت می‌شود، با **2% تخفیف شهریه**. برای 2026–27 این تاریخ 15 مه 2026 بود."
+    },
+    {
+      "text": "Two payments",
+      "of": "930fb304",
+      "at": [
+        "southlake-christian:sections[5].plans[1].label"
+      ],
+      "t": "دو پرداخت"
+    },
+    {
+      "text": "Half is due by **June** and half by **December**.",
+      "of": "4ab7219d",
+      "at": [
+        "southlake-christian:sections[5].plans[1].detail"
+      ],
+      "t": "نیمی تا **ژوئن** و نیمی تا **دسامبر** سررسید می‌شود."
+    },
+    {
+      "text": "Twelve payments",
+      "of": "75bea0c3",
+      "at": [
+        "southlake-christian:sections[5].plans[2].label"
+      ],
+      "t": "دوازده پرداخت"
+    },
+    {
+      "text": "Automatic monthly payments through FACTS, from **June through May**.",
+      "of": "f5e99760",
+      "at": [
+        "southlake-christian:sections[5].plans[2].detail"
+      ],
+      "t": "پرداخت‌های ماهانهٔ خودکار از راه FACTS، از **ژوئن تا مه**."
+    },
+    {
+      "text": "Apr 1",
+      "of": "686369e5",
+      "at": [
+        "southlake-christian:sections[5].plans[3].figure"
+      ],
+      "t": "1 آوریل"
+    },
+    {
+      "text": "Commitment date",
+      "of": "75ac98d4",
+      "at": [
+        "southlake-christian:sections[5].plans[3].label"
+      ],
+      "t": "تاریخ تعهد"
+    },
+    {
+      "text": "From April 1 a family owes tuition even if the child leaves. The share owed starts at **20%** and rises 10 points on the first of each month. It reaches **100% on December 1**, and there is no adjustment after that.",
+      "of": "2a96460f",
+      "at": [
+        "southlake-christian:sections[5].plans[3].detail"
+      ],
+      "t": "از 1 آوریل، خانواده حتی اگر کودک مدرسه را ترک کند شهریه بدهکار است. سهم بدهی از **20%** آغاز می‌شود و در روز اول هر ماه 10 واحد درصد بالا می‌رود. در **1 دسامبر به 100%** می‌رسد، و پس از آن هیچ تعدیلی نیست."
+    },
+    {
+      "text": "Late accounts",
+      "of": "15781eff",
+      "at": [
+        "southlake-christian:sections[5].boxes[0].title"
+      ],
+      "t": "حساب‌های عقب‌افتاده"
+    },
+    {
+      "text": "When an account is behind, the school suspends re-enrollment, report cards and transcripts. It may block FACTS access after 60 days and remove a student from class after 90 days. All tuition owed is due in full when a family gives notice of withdrawal. A returned check or payment costs $35.",
+      "of": "d04cb654",
+      "at": [
+        "southlake-christian:sections[5].boxes[0].body"
+      ],
+      "t": "وقتی حسابی عقب بیفتد، مدرسه ثبت‌نام دوباره، کارنامه‌ها و ریزنمرات را متوقف می‌کند. ممکن است پس از 60 روز دسترسی به FACTS را ببندد و پس از 90 روز دانش‌آموز را از کلاس کنار بگذارد. وقتی خانواده انصراف خود را اعلام کند، همهٔ شهریهٔ بدهکار یک‌جا سررسید می‌شود. هزینهٔ چک یا پرداخت برگشت‌خورده $35 است."
+    },
+    {
+      "text": "Enrollment fees stand apart",
+      "of": "7eb278cc",
+      "at": [
+        "southlake-christian:sections[5].boxes[1].title"
+      ],
+      "t": "هزینه‌های ثبت‌نام جداست"
+    },
+    {
+      "text": "The tuition contract says enrollment fees must be paid in full and cannot be rolled into a payment plan. The tuition page says qualifying families may pay them in installments. Ask the Business Office which applies to you.",
+      "of": "5bfc434e",
+      "at": [
+        "southlake-christian:sections[5].boxes[1].body"
+      ],
+      "t": "قرارداد شهریه می‌گوید هزینه‌های ثبت‌نام باید به‌طور کامل پرداخت شود و نمی‌توان آن‌ها را در طرح پرداخت گنجاند. صفحهٔ شهریه می‌گوید خانواده‌های واجد شرایط می‌توانند آن‌ها را قسطی بپردازند. از Business Office بپرسید کدام برای شما صدق می‌کند."
+    },
+    {
+      "text": "top band, grades 9–12",
+      "of": "c032e79e",
+      "at": [
+        "southlake-christian:sections[6].stats[0].label"
+      ],
+      "t": "بالاترین بازه، پایه‌های 9–12"
+    },
+    {
+      "text": "of published rates (2026–27)",
+      "of": "b932e3ee",
+      "at": [
+        "southlake-christian:sections[6].stats[1].label"
+      ],
+      "t": "از نرخ‌های منتشرشده (2026–27)"
+    },
+    {
+      "text": "January",
+      "of": "9d2cfb7d",
+      "at": [
+        "southlake-christian:sections[6].stats[2].value"
+      ],
+      "t": "ژانویه"
+    },
+    {
+      "text": "when the school shares the next year’s tuition",
+      "of": "868457fb",
+      "at": [
+        "southlake-christian:sections[6].stats[2].label"
+      ],
+      "t": "زمانی که مدرسه شهریهٔ سال بعد را اعلام می‌کند"
+    },
+    {
+      "text": "What will 2027–28 tuition and the enrollment fee be?",
+      "of": "a710a56b",
+      "at": [
+        "southlake-christian:sections[6].questions[0]"
+      ],
+      "t": "شهریه و هزینهٔ ثبت‌نام 2027–28 چقدر خواهد بود؟"
+    },
+    {
+      "text": "The Quick Facts sheet lists $17,900 under 2025–26, the same as this year’s rate for grades 9–12. Was that last year’s rate, and did tuition rise this year?",
+      "of": "53f41fab",
+      "at": [
+        "southlake-christian:sections[6].questions[1]"
+      ],
+      "t": "برگهٔ Quick Facts رقم $17,900 را زیر 2025–26 فهرست می‌کند، برابر با نرخ امسال برای پایه‌های 9–12. آیا این نرخ سال گذشته بود، و آیا شهریه امسال بالا رفت؟"
+    },
+    {
+      "text": "Is the aid deadline for a new family January 20, 2027, or August 1?",
+      "of": "5d9b5c3d",
+      "at": [
+        "southlake-christian:sections[6].questions[2]"
+      ],
+      "t": "مهلت کمک‌هزینه برای یک خانوادهٔ تازه 20 ژانویه 2027 است یا 1 اوت؟"
+    },
+    {
+      "text": "What share of students receive aid, and what is the average award?",
+      "of": "a0da6bef",
+      "at": [
+        "southlake-christian:sections[6].questions[3]"
+      ],
+      "t": "چه سهمی از دانش‌آموزان کمک‌هزینه دریافت می‌کنند، و میانگین کمک‌هزینهٔ اعطاشده چقدر است؟"
+    },
+    {
+      "text": "Is the 70% ceiling a share of tuition, and does a state Opportunity Scholarship count toward it?",
+      "of": "924665ab",
+      "at": [
+        "southlake-christian:sections[6].questions[4]"
+      ],
+      "t": "آیا سقف 70% سهمی از شهریه است، و آیا Opportunity Scholarship ایالتی در آن حساب می‌شود؟"
+    },
+    {
+      "text": "Is the bus $1,200 for a round trip, as the Transportation page says, or up to $1,100, as the tuition page says?",
+      "of": "4cd47292",
+      "at": [
+        "southlake-christian:sections[6].questions[5]"
+      ],
+      "t": "آیا اتوبوس، چنان‌که صفحهٔ Transportation می‌گوید، $1,200 برای رفت و برگشت است، یا، چنان‌که صفحهٔ شهریه می‌گوید، تا $1,100؟"
+    },
+    {
+      "text": "What do the after-school enrollment plans cost, and what period does the $0 to $420 on the tuition page cover?",
+      "of": "4e38093d",
+      "at": [
+        "southlake-christian:sections[6].questions[6]"
+      ],
+      "t": "طرح‌های ثبت‌نام پس از مدرسه چقدر هزینه دارند، و مبلغ $0 تا $420 در صفحهٔ شهریه چه دوره‌ای را پوشش می‌دهد؟"
+    },
+    {
+      "text": "May a family pay the enrollment fee in installments?",
+      "of": "06637ddc",
+      "at": [
+        "southlake-christian:sections[6].questions[7]"
+      ],
+      "t": "آیا خانواده می‌تواند هزینهٔ ثبت‌نام را قسطی بپردازد؟"
+    },
+    {
+      "text": "Is there an appeals process if our finances change during the year?",
+      "of": "23dea01f",
+      "at": [
+        "southlake-christian:sections[6].questions[8]"
+      ],
+      "t": "آیا اگر وضع مالی ما در طول سال تغییر کند فرایند تجدیدنظری هست؟"
+    },
+    {
       "text": "2026–27 school year · figures as of 14 Nov 2026",
       "of": "c570d97f",
       "at": [
@@ -7649,15 +8427,6 @@
         "trinity-episcopal:sections[1].figureNote"
       ],
       "t": "مدرسهٔ Trinity هزینهٔ فعالیت را **به تفکیک پایه** تعیین می‌کند. این هزینه از **$215** در Kindergarten تا **$1,045** در پایهٔ 8 است، و تنها از پایهٔ 1 تا پایهٔ 2 (**$225**) و از پایهٔ 6 تا پایهٔ 7 (**$965**) ثابت می‌ماند. مدرسه نمی‌گوید این هزینه چه چیزی را پوشش می‌دهد."
-    },
-    {
-      "text": "What sits outside tuition",
-      "of": "bc1a331f",
-      "at": [
-        "trinity-episcopal:sections[1].componentsTitle",
-        "charlotte-prep:sections[1].componentsTitle"
-      ],
-      "t": "آنچه بیرون از شهریه قرار دارد"
     },
     {
       "text": "Activity fee — per grade · $215 to $1,045",

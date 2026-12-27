@@ -3203,6 +3203,292 @@ const CHARLOTTE_PREP: FinancialAidReport = {
     'charlotteprep.org — [Tuition & Fees 2026-27](https://charlotteprep.org/admissions/tuition-fees) · [Tuition Assistance](https://charlotteprep.org/admissions/tuition-fees#financial) · [Strategic Plan 2022-2027](https://charlotteprep.org/about/strategic-plan-2022-2027) · [Tuition Refund Plan pamphlet 2026-2027](https://charlotteprep.org/uploads/files/Admissions/Tuition-Assistance/trp_20pamphlet_202026-2027.pdf) · archived tuition pages via the Wayback Machine (2015 to 2024) · IRS Form 990 filings, EIN 45-2588411 (FY2018–FY2025) · [ProPublica Nonprofit Explorer](https://projects.propublica.org/nonprofits/organizations/452588411) — retrieved 19 Oct 2026 · [Summer Camp 2027](https://charlotteprep.org/community/summer-camp) — retrieved 22 Dec 2026',
 }
 
+// SouthLake Christian Academy (Huntersville, NC; JK–12). Transcribed from
+// source-material/financial-aid-tuition/southlake-christian/SouthLake Christian
+// Academy - Financial Aid & Tuition - Deep Dive Report.md (pages F1–F13, read
+// 2026-12-27 in Claude in Chrome; the site answers a scripted fetch with 403).
+// Official sources only. ONE year of rates is on the live site, so there is no
+// prior-year bar and no tuition-history card. Three things the school states
+// two ways are printed as it states them, each with a question: the bus (the
+// tuition page's "$0-$1,100" against the Transportation page's $1,200 round
+// trip), the aid deadline (January 20, 2027 on the aid page; August 1 in the
+// handbook) and the share on aid (nearly 10% of students receiving it in
+// 2025–26; about 20% of families qualifying, on average; and a third figure,
+// 14% of students in 2025–26, on the Upper School Quick Facts sheet). A "$a–$b" range
+// reverses in the right-to-left locales, so ranges are written "$a to $b".
+// The Academic Development Center's 2026–27 fee schedule (the "2026-27 FEES"
+// link on its page) supplies that row's range only; its programs and their
+// individual prices belong to the Learning Support follow-up.
+const SOUTHLAKE_CHRISTIAN: FinancialAidReport = {
+  title: 'Tuition & Financial Aid — Deep Dive Report',
+  meta: '2026–27 school year · figures as of 27 Dec 2026',
+  framing: [
+    {
+      icon: 'info',
+      title: 'Unpublished ≠ deficient.',
+      body: '"Not published" only means the school has not posted the answer. It is never a judgment that the aid program is small or unwelcoming.',
+    },
+    {
+      icon: 'clock',
+      title: 'Published ≠ current.',
+      body: 'Tuition and payment terms are for 2026–27. The school says it shares the next year’s tuition in January. The aid dates are for the 2027–28 school year.',
+    },
+    {
+      icon: 'book',
+      title: 'K–12 aid only.',
+      body: 'Tuition assistance while enrolled — not college aid. Not financial advice.',
+    },
+  ],
+  sections: [
+    {
+      id: 'fa-tuition',
+      navTitle: 'Tuition by Band',
+      title: 'Tuition by Grade Level',
+      confidence: 92,
+      figureCaption: 'Published tuition by grade band, 2026–27',
+      bands: [
+        { label: 'Junior Kindergarten', amount: 11900 },
+        { label: 'Kindergarten', amount: 13800 },
+        { label: 'Grades 1–4', amount: 15000 },
+        { label: 'Grades 5–6', amount: 15750 },
+        { label: 'Grades 7–8', amount: 16500 },
+        { label: 'Grades 9–12', amount: 17900 },
+      ],
+      figureNote:
+        'Six bands run from junior kindergarten through grade 12, a $6,000 spread. The Middle School is grades 5–8, so it crosses two bands: grades 5–6 and grades 7–8.',
+      figureNote2:
+        'The school says tuition does not cover uniforms, lunch, bus transportation, after-school care, athletic team fees, certain school supplies or trips.',
+      source:
+        'southlakechristian.org — [Tuition and Fees](https://www.southlakechristian.org/admissions/tuition-fees) (2026-2027 table); [2026-27 Tuition Schedule & Financial Contract](https://www.southlakechristian.org/fs/resource-manager/view/4a3f37b3-23f8-46a8-933c-0e12c94638ac) (PDF), retrieved 27 Dec 2026',
+    },
+    {
+      id: 'fa-beyond',
+      navTitle: 'Fees & Added Costs',
+      title: 'Fees and Additional Costs',
+      confidence: 78,
+      componentsTitle: 'What sits outside tuition',
+      components: [
+        { label: 'Application fee · $100, not refundable', status: 'priced' },
+        { label: 'Enrollment fee, new student · $500, not refundable', status: 'priced' },
+        { label: 'Enrollment fee, returning student · $500, then $600, then $700', status: 'priced' },
+        { label: 'Bus · $1,200 round trip, $900 one way or $20 a day', status: 'priced' },
+        { label: 'After School Care (JK–6) · $10 an hour or $20 a day', status: 'priced' },
+        { label: 'Lunch · $0 to $8.00 a day', status: 'range' },
+        { label: 'School events · $5 to $75 each', status: 'range' },
+        { label: 'Academic Development Center · $2,700 to $5,800 a year, by program', status: 'range' },
+        { label: 'Returned payment · $35', status: 'priced' },
+        { label: 'Tutoring · based on needs', status: 'unpriced' },
+        { label: 'Uniforms (required) · Lands’ End, the school store or the uniform exchange', status: 'unpriced' },
+        { label: 'School supplies · vary by grade', status: 'unpriced' },
+        { label: 'Middle and Upper School athletics · team fees and accessories', status: 'unpriced' },
+        { label: 'Trips · by destination', status: 'unpriced' },
+        { label: 'Summer camps · priced per camp', status: 'unpriced' },
+        { label: 'FACTS aid application · a small fee', status: 'unpriced' },
+      ],
+      componentsNote:
+        'The school’s tuition page lists these costs and gives a range for some. The bus fares are from its Transportation page, and the after-school rates are from its 2026–27 New Family Guide. The Academic Development Center’s range is from that center’s own 2026–27 fee schedule. Optional trips for competitions are extra.',
+      boxes: [
+        {
+          title: 'Two figures for the bus',
+          body: 'The tuition page lists Bus Service at $0 to $1,100. The Transportation page gives 2026–27 fares of **$1,200** for a round trip and **$900** one way. Daily riders pay $20 a day, after a $200 deposit. Ask the Business Office which figure applies to your family.',
+        },
+        {
+          title: 'The returning-family fee rises in the spring',
+          body: 'A returning family pays **$500** at first, then $600, then **$700 from April 1**. The tuition page raises it to $600 on March 1, and the tuition contract says March 16. If the fee is not paid by March 2, the school may cancel a child’s continuous enrollment and offer the seat to a wait-listed student.',
+        },
+        {
+          title: 'After-school care has a second figure too',
+          body: 'The tuition page lists the After School Program at $0 to $420 and does not say what period that covers. The care program’s own page prices it by enrollment plan, on a form in the Family Portal.',
+        },
+      ],
+      source:
+        'southlakechristian.org — [Tuition and Fees](https://www.southlakechristian.org/admissions/tuition-fees) (Estimated Non-Tuition Expenses, fees); [2026-27 Tuition Schedule & Financial Contract](https://www.southlakechristian.org/fs/resource-manager/view/4a3f37b3-23f8-46a8-933c-0e12c94638ac) (PDF); [Transportation](https://www.southlakechristian.org/campus-life/transportation); [2026–27 New Family Guide](https://www.southlakechristian.org/admissions/new-family-guide); [After the Academics](https://www.southlakechristian.org/campus-life/after-the-academics); [Academic Development Center 2026–27 Fee Schedule](https://www.southlakechristian.org/fs/resource-manager/view/ff90c3b5-833c-44dd-a353-eb183c5e77c3) (PDF); [Parent-Student Handbook 2026–2027](https://www.southlakechristian.org/fs/resource-manager/view/65868c0d-58cc-4c11-86c3-aa4a24da8950) (PDF), retrieved 27 Dec 2026',
+    },
+    {
+      id: 'fa-engine',
+      navTitle: 'The Aid Engine',
+      title: 'Aid Process and Timeline',
+      confidence: 80,
+      timeline: [
+        {
+          when: 'Dec 4, 2026',
+          detail: 'Financial aid opens for currently enrolled families, for the 2027–28 school year',
+        },
+        {
+          when: 'Prerequisite',
+          detail: 'Every family must **apply for the NC Opportunity Scholarship** to be considered for the school’s aid',
+          emphasis: true,
+        },
+        {
+          when: 'After applying',
+          detail: 'A new family can send an aid application only once its SouthLake Christian application is complete',
+        },
+        {
+          when: 'By Jan 20, 2027',
+          detail: 'The school asks for aid applications, through **FACTS**, by this date',
+        },
+        {
+          when: 'Feb 1, 2027',
+          detail: 'The state’s Opportunity Scholarship application opens for 2027–28',
+        },
+        {
+          when: 'By Mar 15',
+          detail: 'The first round of aid decisions is released. Later applications are reviewed as funds remain',
+        },
+        {
+          when: 'Every year',
+          detail: 'A family that received aid before must apply again',
+        },
+      ],
+      boxes: [
+        {
+          title: 'Platform & scope',
+          body: 'Aid is **need-based**. **FACTS** reviews each family’s income and expenses and sends a recommendation to the school’s Financial Aid Committee. The handbook says there is a small fee to apply, paid to FACTS. The largest award a family may receive is **70%**. Awards may shrink as classes fill, and once a grade is full the school gives no more aid for it. Contact: the Business Office, 704-949-2221, businessoffice@southlakechristian.org.',
+        },
+        {
+          tag: 'TWO DEADLINES',
+          body: 'The school’s aid page asks for applications by **January 20, 2027**. Its 2026–27 handbook says the deadline to apply and send every document is **August 1**. Ask the Business Office which date applies to you. Either way, the handbook says it helps to apply early.',
+        },
+        {
+          tag: 'NOT PUBLISHED',
+          body: 'The school does not publish an appeals process or the amount of the FACTS fee.',
+        },
+      ],
+      source:
+        'southlakechristian.org — [Scholarships & Financial Aid](https://www.southlakechristian.org/admissions/scholarships-financial-aid); [NC Scholarship Opportunities](https://www.southlakechristian.org/admissions/scholarships-financial-aid/nc-state-scholarships); [Tuition and Fees](https://www.southlakechristian.org/admissions/tuition-fees); [Admissions FAQ](https://www.southlakechristian.org/admissions/frequently-asked-questions); [Parent-Student Handbook 2026–2027](https://www.southlakechristian.org/fs/resource-manager/view/65868c0d-58cc-4c11-86c3-aa4a24da8950) (PDF), retrieved 27 Dec 2026',
+    },
+    {
+      id: 'fa-numbers',
+      navTitle: 'Aid in Numbers',
+      title: 'What the Numbers Disclose',
+      confidence: 35,
+      stats: [
+        { value: 'nearly 10%', label: 'of students receiving aid, 2025–26' },
+        { value: '~20%', label: 'of families qualify for aid, on average' },
+        { value: '70%', label: 'the largest award a family may receive' },
+        { value: 'No 990', label: 'a religious organization, not required to file' },
+      ],
+      figureNote:
+        'The two shares count different things. The school’s 2025–26 profile says nearly 10% of students were receiving aid that year. Its 2026–27 handbook says about 20% of families qualify, on average. A third document, the Upper School Quick Facts sheet, says 14% of students received financial assistance in 2025–26.',
+      boxes: [
+        {
+          tag: 'NOT PUBLISHED',
+          body: 'The school does not publish its total aid budget, an average award or a median award.',
+        },
+        {
+          tag: 'NO TAX FILING TO CHECK',
+          body: 'When a school files a Form 990, a parent can check its aid totals there. The IRS lists SouthLake Christian Academy as a **religious organization that is not required to file** one (EIN 37-2081154). So there is no filing to check. For aid totals, ask the school.',
+        },
+      ],
+      source:
+        'southlakechristian.org — [2025-26 School Profile](https://www.southlakechristian.org/fs/resource-manager/view/ea5adcc7-d366-41d7-bbcb-82b83731c16e) (PDF, linked from [Fast Facts](https://www.southlakechristian.org/about-us/fast-facts)); [Parent-Student Handbook 2026–2027](https://www.southlakechristian.org/fs/resource-manager/view/65868c0d-58cc-4c11-86c3-aa4a24da8950) (PDF); [Upper School Quick Facts](https://www.southlakechristian.org/fs/resource-manager/view/8bf0f52a-c6b9-4a7d-854c-47503468bd19) (PDF); projects.propublica.org — [Nonprofit Explorer](https://projects.propublica.org/nonprofits/organizations/372081154), EIN 37-2081154, retrieved 27 Dec 2026',
+    },
+    {
+      id: 'fa-merit',
+      navTitle: 'Discounts & State Aid',
+      title: 'Merit, Discounts & State Scholarships',
+      confidence: 80,
+      tag: 'ALL SCHOOL AID IS NEED-BASED',
+      plans: [
+        {
+          figure: '2%',
+          label: 'Paid-in-full discount',
+          detail: 'Off **tuition only**, when the year’s tuition is paid in full by May 15.',
+        },
+        {
+          figure: '10%',
+          label: 'Sibling discount on after-school care',
+          detail: 'For all after care programs. The school publishes no sibling discount on tuition.',
+        },
+        {
+          figure: 'NC',
+          label: 'Opportunity Scholarship + ESA+',
+          detail: 'The school takes part in both state programs. Applying for the Opportunity Scholarship is a **required first step** for the school’s own aid. ESA+ helps families of students with disabilities pay qualified expenses.',
+        },
+        {
+          figure: '$1,700',
+          label: 'Federal tax-credit scholarships',
+          detail: 'New in 2027. The school says a federal program lets a taxpayer redirect up to $1,700 of federal taxes owed toward K–12 scholarships, or $3,400 for a married couple filing jointly. It says families may be eligible to receive them.',
+        },
+      ],
+      boxes: [
+        {
+          tag: 'NOT PUBLISHED',
+          body: 'The school lists no merit scholarship for enrolled students. It publishes no multi-child, church-member or employee discount on tuition.',
+        },
+      ],
+      source:
+        'southlakechristian.org — [Tuition and Fees](https://www.southlakechristian.org/admissions/tuition-fees); [Scholarships & Financial Aid](https://www.southlakechristian.org/admissions/scholarships-financial-aid); [NC Scholarship Opportunities](https://www.southlakechristian.org/admissions/scholarships-financial-aid/nc-state-scholarships); [After the Academics](https://www.southlakechristian.org/campus-life/after-the-academics), retrieved 27 Dec 2026',
+    },
+    {
+      id: 'fa-paying',
+      navTitle: 'Paying the Balance',
+      title: 'Payment Plans & Contract Terms',
+      confidence: 90,
+      plans: [
+        {
+          figure: '1×',
+          label: 'One payment',
+          detail: 'Billed in April and paid in full by **May 15**, with **2% off tuition**. For 2026–27 that date was May 15, 2026.',
+        },
+        {
+          figure: '2×',
+          label: 'Two payments',
+          detail: 'Half is due by **June** and half by **December**.',
+        },
+        {
+          figure: '12×',
+          label: 'Twelve payments',
+          detail: 'Automatic monthly payments through FACTS, from **June through May**.',
+        },
+        {
+          figure: 'Apr 1',
+          label: 'Commitment date',
+          detail: 'From April 1 a family owes tuition even if the child leaves. The share owed starts at **20%** and rises 10 points on the first of each month. It reaches **100% on December 1**, and there is no adjustment after that.',
+        },
+      ],
+      boxes: [
+        {
+          title: 'Late accounts',
+          body: 'When an account is behind, the school suspends re-enrollment, report cards and transcripts. It may block FACTS access after 60 days and remove a student from class after 90 days. All tuition owed is due in full when a family gives notice of withdrawal. A returned check or payment costs $35.',
+        },
+        {
+          title: 'Enrollment fees stand apart',
+          body: 'The tuition contract says enrollment fees must be paid in full and cannot be rolled into a payment plan. The tuition page says qualifying families may pay them in installments. Ask the Business Office which applies to you.',
+        },
+      ],
+      source:
+        'southlakechristian.org — [Tuition and Fees](https://www.southlakechristian.org/admissions/tuition-fees) (FACTS Payment Plans); [2026-27 Tuition Schedule & Financial Contract](https://www.southlakechristian.org/fs/resource-manager/view/4a3f37b3-23f8-46a8-933c-0e12c94638ac) (PDF), retrieved 27 Dec 2026',
+    },
+    {
+      id: 'fa-trend',
+      navTitle: 'Trend & Questions',
+      title: 'The Trend, and What to Ask',
+      confidence: 45,
+      stats: [
+        { value: '$17,900', label: 'top band, grades 9–12' },
+        { value: '1 yr', label: 'of published rates (2026–27)' },
+        { value: 'January', label: 'when the school shares the next year’s tuition' },
+      ],
+      questionsTitle: 'Questions to ask the school',
+      questions: [
+        'What will 2027–28 tuition and the enrollment fee be?',
+        'The Quick Facts sheet lists $17,900 under 2025–26, the same as this year’s rate for grades 9–12. Was that last year’s rate, and did tuition rise this year?',
+        'Is the aid deadline for a new family January 20, 2027, or August 1?',
+        'What share of students receive aid, and what is the average award?',
+        'Is the 70% ceiling a share of tuition, and does a state Opportunity Scholarship count toward it?',
+        'Is the bus $1,200 for a round trip, as the Transportation page says, or up to $1,100, as the tuition page says?',
+        'What do the after-school enrollment plans cost, and what period does the $0 to $420 on the tuition page cover?',
+        'May a family pay the enrollment fee in installments?',
+        'Is there an appeals process if our finances change during the year?',
+      ],
+      source: 'Synthesis of the sources cited on the sections above',
+    },
+  ],
+  sources:
+    'southlakechristian.org — [Tuition and Fees](https://www.southlakechristian.org/admissions/tuition-fees) · [2026-27 Tuition Schedule & Financial Contract](https://www.southlakechristian.org/fs/resource-manager/view/4a3f37b3-23f8-46a8-933c-0e12c94638ac) (PDF) · [Scholarships & Financial Aid](https://www.southlakechristian.org/admissions/scholarships-financial-aid) · [NC Scholarship Opportunities](https://www.southlakechristian.org/admissions/scholarships-financial-aid/nc-state-scholarships) · [Admissions FAQ](https://www.southlakechristian.org/admissions/frequently-asked-questions) · [Parent-Student Handbook 2026–2027](https://www.southlakechristian.org/fs/resource-manager/view/65868c0d-58cc-4c11-86c3-aa4a24da8950) (PDF) · [2025-26 School Profile](https://www.southlakechristian.org/fs/resource-manager/view/ea5adcc7-d366-41d7-bbcb-82b83731c16e) (PDF) · [Transportation](https://www.southlakechristian.org/campus-life/transportation) · [2026–27 New Family Guide](https://www.southlakechristian.org/admissions/new-family-guide) · [After the Academics](https://www.southlakechristian.org/campus-life/after-the-academics) · [Upper School Quick Facts](https://www.southlakechristian.org/fs/resource-manager/view/8bf0f52a-c6b9-4a7d-854c-47503468bd19) (PDF) · [Academic Development Center 2026–27 Fee Schedule](https://www.southlakechristian.org/fs/resource-manager/view/ff90c3b5-833c-44dd-a353-eb183c5e77c3) (PDF) · [ProPublica Nonprofit Explorer](https://projects.propublica.org/nonprofits/organizations/372081154) (EIN 37-2081154) — retrieved 27 Dec 2026',
+}
+
 const REPORTS: Record<string, FinancialAidReport> = {
   'charlotte-catholic': CHARLOTTE_CATHOLIC,
   'charlotte-country-day': COUNTRY_DAY,
@@ -3217,6 +3503,7 @@ const REPORTS: Record<string, FinancialAidReport> = {
   'gaston-day': GASTON_DAY,
   'trinity-episcopal': TRINITY_EPISCOPAL,
   'charlotte-prep': CHARLOTTE_PREP,
+  'southlake-christian': SOUTHLAKE_CHRISTIAN,
 }
 
 /* ---------------------------------------------------------- translations -- */

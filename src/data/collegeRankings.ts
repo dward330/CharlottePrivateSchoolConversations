@@ -31,6 +31,7 @@ export const COLLEGE_RANKINGS: Record<string, string> = {
   "Auburn University": "National Rank #100",
   "Augusta University": "National Rank #317",
   "Augustana College": "Liberal Rank #91",
+  "Azusa Pacific University": "National Rank #299",
   "Ball State University": "National Rank #227",
   "Bard College": "Liberal Rank #72",
   "Barnard College": "Liberal Rank #19",
@@ -41,6 +42,7 @@ export const COLLEGE_RANKINGS: Record<string, string> = {
   "Belmont University": "National Rank #208",
   "Beloit College": "Liberal Rank #100",
   "Bennington College": "Liberal Rank #132",
+  "Bethune-Cookman University": "Liberal Rank #181",
   "Binghamton University": "National Rank #73",
   "Biola University": "National Rank #288",
   "Boise State University": "National Rank #299",
@@ -58,6 +60,7 @@ export const COLLEGE_RANKINGS: Record<string, string> = {
   "Bryn Mawr College": "Liberal Rank #31",
   "Bucknell University": "Liberal Rank #29",
   "California Institute of Technology": "National Rank #5",
+  "California State University, Los Angeles": "National Rank #148",
   "California State University Long Beach": "National Rank #137",
   "California State University–Fresno": "National Rank #208",
   "Campbell University": "National Rank #342",
@@ -140,6 +143,7 @@ export const COLLEGE_RANKINGS: Record<string, string> = {
   "Hobart and William Smith Colleges": "Liberal Rank #60",
   "Hofstra University": "National Rank #191",
   "Houghton University": "Liberal Rank #142",
+  "Hope College": "Liberal Rank #78",
   "Howard University": "National Rank #73",
   "Illinois Institute of Technology": "National Rank #121",
   "Indiana University": "National Rank #73",
@@ -237,6 +241,7 @@ export const COLLEGE_RANKINGS: Record<string, string> = {
   "Rutgers University (New Brunswick)": "National Rank #44",
   "Rutgers University (Newark)": "National Rank #73",
   "Sacred Heart University": "National Rank #202",
+  "Saint Anselm College": "Liberal Rank #72",
   "Saint Louis University": "National Rank #100",
   "Saint Mary's College (Indiana)": "Liberal Rank #78",
   "Salem College": "Liberal Rank #160",
@@ -373,6 +378,8 @@ export const COLLEGE_RANKINGS: Record<string, string> = {
   "University of Nevada, Reno": "National Rank #219",
   "University of New Hampshire": "National Rank #109",
   "University of New Hampshire (Main Campus)": "National Rank #109",
+  "University of New Haven": "National Rank #276",
+  "University of New Mexico": "National Rank #236",
   "University of North Carolina (Asheville)": "Liberal Rank #154",
   "University of North Carolina (Chapel Hill)": "National Rank #27",
   "University of North Carolina (Charlotte)": "National Rank #169",
@@ -412,6 +419,7 @@ export const COLLEGE_RANKINGS: Record<string, string> = {
   "The University of Texas at Austin": "National Rank #34",
   "University of Texas–San Antonio": "National Rank #227",
   "University of the Pacific": "National Rank #121",
+  "University of Toledo": "National Rank #299",
   "University of Tulsa": "National Rank #148",
   "University of Utah": "National Rank #179",
   "University of Vermont": "National Rank #133",
@@ -540,6 +548,19 @@ export const RANK_ALIAS: Record<string, string> = {
   // Providence Day writes Miami of Ohio as "Miami University–OH" (plan consistency5, PD-U4).
   'miami univ oh': 'Miami University',
   'univ of hawaii manoa': 'University of Hawaii at Manoa',
+  // SouthLake Christian's undated list (plan add-southlake-christian, 2026-12-27) writes
+  // these in forms that normalize away from the canonical keys. Each is the same
+  // institution, never a branch campus. "Hampton-Sydney" is the list's own spelling of
+  // Hampden-Sydney, kept verbatim on the card and resolved here.
+  'nc state univ': 'North Carolina State University',
+  'nc agriculture & technical state univ': 'NC A&T State University',
+  'univ of texas austin': 'The University of Texas at Austin',
+  'state univ of new york suny at buffalo': 'SUNY University at Buffalo',
+  'univ of south florida tampa': 'University of South Florida',
+  'univ of new hampshire at durham': 'University of New Hampshire',
+  'sewanee univ of south': 'Sewanee: The University of the South',
+  'california state univ at los angeles': 'California State University, Los Angeles',
+  'hampton sydney coll': 'Hampden-Sydney College',
 }
 for (const [variant, canon] of Object.entries(RANK_ALIAS)) {
   const label = BY_NORM.get(normName(canon))

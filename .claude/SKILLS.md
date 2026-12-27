@@ -25,7 +25,7 @@
 | 🎓 | [`nc-admissions-data`](#nc-admissions-data) | Government admit rates per school | ✅ Data only | — |
 | 🔄 | [`nc-admissions-refresh`](#nc-admissions-refresh) | Roll the Top 6 NC admit-rate card to the newest fall term | ❌ Never | — |
 | 🎙️ | [`admissions-episode`](#admissions-episode) | One school's admissions → podcast | ❌ Generates files | Single |
-| 🗓️ | [`admissions-refresh`](#admissions-refresh) | One school's admissions (or all 13) → live-site check → refresh plan; no section yet → go/no-go → build plan | ❌ Never | — |
+| 🗓️ | [`admissions-refresh`](#admissions-refresh) | One school's admissions (or all 14) → live-site check → refresh plan; no section yet → go/no-go → build plan | ❌ Never | — |
 | ☀️ | [`summer-refresh`](#summer-refresh) | One school's summer area (or a sweep of all) → live summer pages → season roll or same-season correction across ten surfaces, or the builder for a school without it → refresh plan | ❌ Never | — |
 | 🌍 | [`global-exposure`](#global-exposure) | Deep-research prompt → verified Global Exposure plan | ❌ Never | — |
 | 🧩 | [`learning-support`](#learning-support) | The school's own live site → two research passes → go/no-go → Learning Support plan | ❌ Never | — |
@@ -398,7 +398,7 @@ rate is `sum(admitted)/sum(applied)` — never the mean of five annual rates.
 > **⛔ No hand arithmetic.** Every card figure and templated sentence is derived from the
 > records by `scripts/nc_admissions.mjs`: `npm run nc:write` writes them in `/implement`,
 > and `npm run check:ncsource` (in the build) holds them to the records byte for byte. A
-> wording change goes into the script's template, which moves all 11 schools at once.
+> wording change goes into the script's template, which moves all 12 schools at once.
 
 > **⚠️ Click the checkbox, not the label.** Proven live 2026-12-01: the extension drives
 > the whole protocol, but a click on a menu row's text was ignored, the school menu opens
@@ -886,7 +886,7 @@ there is no deep-research prompt: the skill reads the school's pages itself.
 > legend that explains it. The layout, scroll and legend rules are built in; the cell order
 > is drafted in each plan.
 
-> **🔑 Most roster sites need Chrome.** Nine of thirteen (every Finalsite school) answer a
+> **🔑 Most roster sites need Chrome.** Ten of fourteen (every Finalsite school) answer a
 > scripted fetch with a Cloudflare challenge, so fetch agents come back empty. Read
 > `textContent` (Country Day's enrollment sits in a hidden "By the Numbers" tab).
 > `charlottecatholic.org` is not allowed in the extension; its own PDFs fetch.

@@ -169,6 +169,11 @@ export const CLUB_OVERRIDES: Record<string, Partial<Record<ClubRowKey, ClubOverr
     honorSocieties: ['National Honor Society', 'Computer Science Honors Society'],
     stem: ['Robotics Team', 'Science Olympiad', 'Women in STEM'],
   },
+  // Its STEM Club sits in the school's "Interest / academic club" category, which maps to
+  // special interest and academic competition, so the STEM row needs the club by name.
+  'southlake-christian': {
+    stem: ['STEM Club'],
+  },
 }
 
 /** A Yes carries the indexes of the school's categories that map to the row, override club names, and/or source quotes. */

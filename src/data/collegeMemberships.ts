@@ -177,6 +177,10 @@ export const HBCUS: readonly string[] = [
   // reads so that the next omission of this kind fails the build.
   'University of the District of Columbia', // Providence Day's list drops the "the"
   'University of Maryland Eastern Shore',
+  // Added 2026-12-27 for SouthLake Christian's undated list (plan add-southlake-christian),
+  // the first list to name either. Both are on the saved 107-school federal roster.
+  'Bethune-Cookman University',
+  'Shaw University',
 ]
 
 /**
@@ -236,6 +240,14 @@ const ALIAS: Record<string, string> = {
   'deleware state univ': 'Delaware State University',
   'clafin univ': 'Claflin University',
   'johnson c smith univ': 'Johnson C. Smith University',
+
+  // SouthLake Christian's list (2026-12-27) spells four members its own way. The
+  // list is a transcription, so the spellings stay and resolve here. "Winston-Salem
+  // University" drops the word "State"; no other institution carries that name.
+  'nc state univ': 'North Carolina State University',
+  'univ of texas austin': 'The University of Texas at Austin',
+  'nc agriculture & technical state univ': 'North Carolina A&T State University',
+  'winston salem univ': 'Winston-Salem State University',
 }
 
 /**

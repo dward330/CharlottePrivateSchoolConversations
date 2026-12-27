@@ -144,7 +144,7 @@ export const trinityEpiscopal: HighSchoolPlacementProgram = {
           { name: 'Grace Academy' },
           { name: 'Northside Christian Academy' },
           { name: 'Resurrection Christian School' },
-          { name: 'Southlake Christian Academy' },
+          { name: 'Southlake Christian Academy', slug: 'southlake-christian' },
           { name: 'The Fletcher School' },
           { name: 'Christ the King Catholic High School' },
         ],

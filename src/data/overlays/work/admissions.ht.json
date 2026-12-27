@@ -26,6 +26,7 @@
         "carmel-christian:guide.cycle",
         "hickory-grove-christian:guide.cycle",
         "gaston-day:guide.cycle",
+        "southlake-christian:guide.cycle",
         "trinity-episcopal:guide.cycle",
         "charlotte-prep:guide.cycle"
       ],
@@ -276,6 +277,9 @@
         "covenant-day:guide.bands[0].checklistRows[3].due",
         "covenant-day:guide.bands[0].checklistRows[4].due",
         "covenant-day:guide.bands[0].checklistRows[5].due",
+        "southlake-christian:guide.bands[1].deadlines[2].value",
+        "southlake-christian:guide.bands[1].checklistRows[4].due",
+        "southlake-christian:guide.bands[1].checklistRows[5].due",
         "trinity-episcopal:guide.bands[0].deadlines[1].value",
         "trinity-episcopal:guide.bands[0].checklistRows[3].due",
         "trinity-episcopal:guide.bands[0].checklistRows[4].due",
@@ -565,6 +569,7 @@
         "charlotte-country-day:guide.bands[0].steps[6].tag",
         "covenant-day:guide.bands[0].steps[2].tag",
         "covenant-day:guide.bands[0].steps[3].tag",
+        "southlake-christian:guide.bands[1].steps[3].tag",
         "trinity-episcopal:guide.bands[0].steps[2].tag",
         "trinity-episcopal:guide.bands[0].steps[3].tag",
         "charlotte-prep:guide.bands[0].steps[2].tag",
@@ -849,7 +854,9 @@
         "charlotte-catholic:guide.bands[1].checklistRows[4].action",
         "charlotte-country-day:guide.bands[0].checklistRows[8].action",
         "charlotte-country-day:guide.bands[1].checklistRows[7].action",
-        "charlotte-country-day:guide.bands[2].checklistRows[8].action"
+        "charlotte-country-day:guide.bands[2].checklistRows[8].action",
+        "southlake-christian:guide.bands[0].checklistRows[7].action",
+        "southlake-christian:guide.bands[1].checklistRows[7].action"
       ],
       "t": "Rete tann desizyon an"
     },
@@ -1398,6 +1405,7 @@
         "carmel-christian:guide.aid.title",
         "hickory-grove-christian:guide.aid.title",
         "gaston-day:guide.aid.title",
+        "southlake-christian:guide.aid.title",
         "trinity-episcopal:guide.aid.title",
         "charlotte-prep:guide.aid.title"
       ],
@@ -1425,6 +1433,7 @@
         "carmel-christian:guide.aid.button",
         "hickory-grove-christian:guide.aid.button",
         "gaston-day:guide.aid.button",
+        "southlake-christian:guide.aid.button",
         "trinity-episcopal:guide.aid.button",
         "charlotte-prep:guide.aid.button"
       ],
@@ -1444,6 +1453,7 @@
         "carmel-christian:guide.comparison.kicker",
         "hickory-grove-christian:guide.comparison.kicker",
         "gaston-day:guide.comparison.kicker",
+        "southlake-christian:guide.comparison.kicker",
         "trinity-episcopal:guide.comparison.kicker",
         "charlotte-prep:guide.comparison.kicker"
       ],
@@ -1463,6 +1473,7 @@
         "carmel-christian:guide.comparison.title",
         "hickory-grove-christian:guide.comparison.title",
         "gaston-day:guide.comparison.title",
+        "southlake-christian:guide.comparison.title",
         "trinity-episcopal:guide.comparison.title",
         "charlotte-prep:guide.comparison.title"
       ],
@@ -1603,6 +1614,7 @@
         "carmel-christian:guide.contacts.kicker",
         "hickory-grove-christian:guide.contacts.kicker",
         "gaston-day:guide.contacts.kicker",
+        "southlake-christian:guide.contacts.kicker",
         "trinity-episcopal:guide.contacts.kicker",
         "charlotte-prep:guide.contacts.kicker"
       ],
@@ -1622,6 +1634,7 @@
         "carmel-christian:guide.contacts.title",
         "hickory-grove-christian:guide.contacts.title",
         "gaston-day:guide.contacts.title",
+        "southlake-christian:guide.contacts.title",
         "charlotte-prep:guide.contacts.title"
       ],
       "t": "Biwo admisyon an"
@@ -1728,6 +1741,7 @@
         "carmel-christian:guide.checklist.aidPanel.kicker",
         "hickory-grove-christian:guide.checklist.aidPanel.kicker",
         "gaston-day:guide.checklist.aidPanel.kicker",
+        "southlake-christian:guide.checklist.aidPanel.kicker",
         "trinity-episcopal:guide.checklist.aidPanel.kicker",
         "charlotte-prep:guide.checklist.aidPanel.kicker"
       ],
@@ -1762,6 +1776,7 @@
         "carmel-christian:guide.checklist.contactPanel.kicker",
         "hickory-grove-christian:guide.checklist.contactPanel.kicker",
         "gaston-day:guide.checklist.contactPanel.kicker",
+        "southlake-christian:guide.checklist.contactPanel.kicker",
         "charlotte-prep:guide.checklist.contactPanel.kicker"
       ],
       "t": "Kesyon — biwo admisyon"
@@ -3164,6 +3179,7 @@
       "at": [
         "charlotte-christian:guide.stats[2].value",
         "covenant-day:guide.stats[2].value",
+        "southlake-christian:guide.stats[3].value",
         "charlotte-prep:guide.stats[2].value"
       ],
       "t": "$100"
@@ -3215,7 +3231,8 @@
       "at": [
         "charlotte-christian:guide.bands[0].label",
         "charlotte-country-day:guide.bands[0].label",
-        "covenant-day:guide.bands[0].label"
+        "covenant-day:guide.bands[0].label",
+        "southlake-christian:guide.bands[0].label"
       ],
       "t": "JK / Kindergarten"
     },
@@ -4851,7 +4868,9 @@
         "gaston-day:guide.bands[0].steps[0].tag",
         "gaston-day:guide.bands[1].steps[0].tag",
         "gaston-day:guide.bands[2].steps[0].tag",
-        "gaston-day:guide.bands[3].steps[0].tag"
+        "gaston-day:guide.bands[3].steps[0].tag",
+        "southlake-christian:guide.bands[0].steps[1].tag",
+        "southlake-christian:guide.bands[1].steps[1].tag"
       ],
       "t": "nenpòt ki lè"
     },
@@ -4956,7 +4975,8 @@
       "of": "be73799d",
       "at": [
         "charlotte-catholic:guide.bands[0].steps[6].tag",
-        "charlotte-catholic:guide.bands[0].checklistRows[5].due"
+        "charlotte-catholic:guide.bands[0].checklistRows[5].due",
+        "southlake-christian:guide.bands[0].deadlines[3].value"
       ],
       "t": "20 fevriye 2027"
     },
@@ -5088,7 +5108,9 @@
         "gaston-day:guide.bands[0].checklistRows[0].due",
         "gaston-day:guide.bands[1].checklistRows[0].due",
         "gaston-day:guide.bands[2].checklistRows[0].due",
-        "gaston-day:guide.bands[3].checklistRows[0].due"
+        "gaston-day:guide.bands[3].checklistRows[0].due",
+        "southlake-christian:guide.bands[0].checklistRows[2].due",
+        "southlake-christian:guide.bands[1].checklistRows[2].due"
       ],
       "t": "Nenpòt ki lè"
     },
@@ -5627,7 +5649,8 @@
       "of": "593ef94d",
       "at": [
         "charlotte-catholic:guide.comparison.rows[4].label",
-        "carmel-christian:guide.comparison.rows[3].label"
+        "carmel-christian:guide.comparison.rows[3].label",
+        "southlake-christian:guide.comparison.rows[5].label"
       ],
       "t": "Dosye"
     },
@@ -6031,7 +6054,9 @@
         "charlotte-country-day:guide.bands[1].steps[1].title",
         "charlotte-country-day:guide.bands[1].checklistRows[1].action",
         "charlotte-country-day:guide.bands[2].steps[1].title",
-        "charlotte-country-day:guide.bands[2].checklistRows[1].action"
+        "charlotte-country-day:guide.bands[2].checklistRows[1].action",
+        "southlake-christian:guide.bands[0].checklistRows[1].action",
+        "southlake-christian:guide.bands[1].checklistRows[1].action"
       ],
       "t": "Kreye kont pòtal admisyon w la"
     },
@@ -7017,7 +7042,8 @@
       "text": "Junior Kindergarten and Kindergarten",
       "of": "cf2cb82b",
       "at": [
-        "cannon:guide.bands[0].title"
+        "cannon:guide.bands[0].title",
+        "southlake-christian:guide.bands[0].title"
       ],
       "t": "Junior Kindergarten ak Kindergarten"
     },
@@ -7530,7 +7556,9 @@
       "of": "b43288a4",
       "at": [
         "cannon:guide.bands[1].label",
-        "cannon:guide.bands[1].title"
+        "cannon:guide.bands[1].title",
+        "southlake-christian:guide.bands[1].label",
+        "southlake-christian:guide.bands[1].title"
       ],
       "t": "Klas 1–12"
     },
@@ -7693,7 +7721,8 @@
       "text": "Fees",
       "of": "3461c070",
       "at": [
-        "cannon:guide.comparison.rows[8].label"
+        "cannon:guide.comparison.rows[8].label",
+        "southlake-christian:guide.comparison.rows[7].label"
       ],
       "t": "Frè"
     },
@@ -9275,7 +9304,9 @@
       "at": [
         "carmel-christian:guide.bands[0].steps[8].title",
         "carmel-christian:guide.bands[1].steps[8].title",
-        "carmel-christian:guide.bands[2].steps[8].title"
+        "carmel-christian:guide.bands[2].steps[8].title",
+        "southlake-christian:guide.bands[0].steps[6].title",
+        "southlake-christian:guide.bands[1].steps[6].title"
       ],
       "t": "Enskri epi peye frè enskripsyon an"
     },
@@ -13092,6 +13123,844 @@
       "t": "Sa a se sik antre 2027–28 la, jan yo pibliye l sou gastonday.org, nou pran l 19 desanm 2026, nan paj admisyon, evènman, vizit, frè ak èd finansye, bous ak elèv entènasyonal lekòl la, ak nan lis frè 2026–2027 li a. Gaston Day egzamine aplikasyon yo youn apre lòt epi li rekòmande pou w aplike anvan 15 fevriye; li pa pibliye okenn dat limit fiks. Verifye sit la an dirèk anvan w aji. Charlotte School Compare konpile enfòmasyon sa yo; nou pa afilye ak Gaston Day School."
     },
     {
+      "text": "Pick your child's entry point and the guide personalizes: the steps in order, the 2027–28 deadlines, and a printable checklist to take with you. SouthLake Christian runs two priority calendars. JK and Kindergarten apply by December 31, 2026, and Grades 1–12 by January 31, 2027.",
+      "of": "64d83237",
+      "at": [
+        "southlake-christian:guide.headline"
+      ],
+      "t": "Chwazi nivo kote pitit ou ap antre a epi gid la ap adapte tèt li: etap yo nan lòd, dat limit 2027–28 yo, ak yon lis kontwòl ou ka enprime pou pote avè w. SouthLake Christian gen de kalandriye priyorite. Pou JK ak Kindergarten, aplike pa pita pase 31 desanm 2026, epi pou klas 1–12, pa pita pase 31 janvye 2027."
+    },
+    {
+      "text": "Dec 31, 2026",
+      "of": "9b879caf",
+      "at": [
+        "southlake-christian:guide.stats[0].value",
+        "southlake-christian:guide.bands[0].deadlines[1].value",
+        "southlake-christian:guide.bands[0].checklistRows[3].due",
+        "southlake-christian:guide.comparison.rows[0].cells.jkk"
+      ],
+      "t": "31 desanm 2026"
+    },
+    {
+      "text": "JK and Kindergarten priority application deadline",
+      "of": "34c23fcf",
+      "at": [
+        "southlake-christian:guide.stats[0].label"
+      ],
+      "t": "Dat limit priyorite pou aplike, JK ak Kindergarten"
+    },
+    {
+      "text": "Jan 31, 2027",
+      "of": "bd3c7eb3",
+      "at": [
+        "southlake-christian:guide.stats[1].value",
+        "southlake-christian:guide.bands[0].deadlines[2].value",
+        "southlake-christian:guide.bands[0].checklistRows[7].due",
+        "southlake-christian:guide.bands[1].deadlines[1].value",
+        "southlake-christian:guide.bands[1].checklistRows[3].due",
+        "southlake-christian:guide.comparison.rows[0].cells.g112",
+        "southlake-christian:guide.comparison.rows[1].cells.jkk"
+      ],
+      "t": "31 janvye 2027"
+    },
+    {
+      "text": "Grades 1–12 priority application deadline",
+      "of": "0e35f5d6",
+      "at": [
+        "southlake-christian:guide.stats[1].label"
+      ],
+      "t": "Dat limit priyorite pou aplike, klas 1–12"
+    },
+    {
+      "text": "Feb 19, 2027",
+      "of": "44ed21dd",
+      "at": [
+        "southlake-christian:guide.stats[2].value",
+        "southlake-christian:guide.bands[1].deadlines[3].value",
+        "southlake-christian:guide.bands[1].checklistRows[7].due",
+        "southlake-christian:guide.comparison.rows[1].cells.g112"
+      ],
+      "t": "19 fevriye 2027"
+    },
+    {
+      "text": "Grades 1–12 priority decisions made",
+      "of": "54dbb874",
+      "at": [
+        "southlake-christian:guide.stats[2].label"
+      ],
+      "t": "Yo pran desizyon priyorite pou klas 1–12"
+    },
+    {
+      "text": "application fee — not refundable",
+      "of": "5b6ed2d2",
+      "at": [
+        "southlake-christian:guide.stats[3].label"
+      ],
+      "t": "frè aplikasyon — pa ranbousab"
+    },
+    {
+      "text": "Two priority calendars.",
+      "of": "ecd942aa",
+      "at": [
+        "southlake-christian:guide.rules[0].title"
+      ],
+      "t": "De kalandriye priyorite."
+    },
+    {
+      "text": "Every date below is the 2027–28 cycle. JK and Kindergarten run a month ahead: they apply by December 31, 2026 and hear by January 31, 2027. Grades 1–12 apply by January 31, 2027 and hear by February 19, 2027.",
+      "of": "b42973bc",
+      "at": [
+        "southlake-christian:guide.rules[0].text"
+      ],
+      "t": "Tout dat ki anba yo se pou sik 2027–28 la. JK ak Kindergarten fèt yon mwa pi bonè: fanmi yo aplike pa pita pase 31 desanm 2026 epi yo resevwa repons pa pita pase 31 janvye 2027. Pou klas 1–12, yo aplike pa pita pase 31 janvye 2027 epi yo resevwa repons pa pita pase 19 fevriye 2027."
+    },
+    {
+      "text": "After the priority dates, rolling admission.",
+      "of": "a03842c1",
+      "at": [
+        "southlake-christian:guide.rules[1].title"
+      ],
+      "t": "Apre dat priyorite yo, admisyon kontinyèl."
+    },
+    {
+      "text": "From February 20 to August 31, 2027, the school takes applications on a rolling basis, as space allows. Applications opened on September 28, 2026.",
+      "of": "90eaa519",
+      "at": [
+        "southlake-christian:guide.rules[1].text"
+      ],
+      "t": "Depi 20 fevriye rive 31 out 2027, lekòl la pran aplikasyon youn apre lòt, si gen plas. Aplikasyon yo te louvri 28 septanm 2026."
+    },
+    {
+      "text": "Both bands follow the same steps. First: send an inquiry and open your Admissions Portal → tour the campus → apply online with the $100 fee. Next: send your child’s records and a teacher survey or recommendation → an interview and entrance testing, if the school asks. Last: the decision → the enrollment fee. Only the dates differ.",
+      "of": "f6093d35",
+      "at": [
+        "southlake-christian:guide.spineNote"
+      ],
+      "t": "Tou de nivo yo swiv menm etap yo. Premye: voye yon demann enfòmasyon epi louvri Admissions Portal ou → vizite kanpis la → aplike sou entènèt ak frè $100 la. Apre: voye dosye pitit ou a ak yon sondaj oswa rekòmandasyon pwofesè → yon entèvyou ak tès antre, si lekòl la mande sa. Dènye: desizyon an → frè enskripsyon an. Se sèlman dat yo ki diferan."
+    },
+    {
+      "text": "Earlier calendar · decisions Jan 31",
+      "of": "506e81e4",
+      "at": [
+        "southlake-christian:guide.bands[0].sublabel"
+      ],
+      "t": "Kalandriye pi bonè · desizyon 31 janvye"
+    },
+    {
+      "text": "Sep 28, 2026",
+      "of": "ba1dd6bd",
+      "at": [
+        "southlake-christian:guide.bands[0].deadlines[0].value",
+        "southlake-christian:guide.bands[1].deadlines[0].value"
+      ],
+      "t": "28 septanm 2026"
+    },
+    {
+      "text": "applications opened for 2027–28",
+      "of": "33603f18",
+      "at": [
+        "southlake-christian:guide.bands[0].deadlines[0].label",
+        "southlake-christian:guide.bands[1].deadlines[0].label"
+      ],
+      "t": "aplikasyon yo te louvri pou 2027–28"
+    },
+    {
+      "text": "priority application deadline",
+      "of": "f50462e1",
+      "at": [
+        "southlake-christian:guide.bands[0].deadlines[1].label",
+        "southlake-christian:guide.bands[1].deadlines[1].label",
+        "charlotte-prep:guide.bands[0].deadlines[0].label",
+        "charlotte-prep:guide.bands[1].deadlines[0].label"
+      ],
+      "t": "dat limit aplikasyon prioritè"
+    },
+    {
+      "text": "priority decisions made",
+      "of": "fdac7def",
+      "at": [
+        "southlake-christian:guide.bands[0].deadlines[2].label",
+        "southlake-christian:guide.bands[1].deadlines[3].label"
+      ],
+      "t": "yo pran desizyon priyorite yo"
+    },
+    {
+      "text": "rolling admission begins, to August 31, 2027",
+      "of": "45cd8c98",
+      "at": [
+        "southlake-christian:guide.bands[0].deadlines[3].label"
+      ],
+      "t": "admisyon kontinyèl kòmanse, jiska 31 out 2027"
+    },
+    {
+      "text": "Inquire and open your Admissions Portal",
+      "of": "3f5176a0",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[0].title",
+        "southlake-christian:guide.bands[1].steps[0].title"
+      ],
+      "t": "Mande enfòmasyon epi louvri Admissions Portal ou"
+    },
+    {
+      "text": "first step",
+      "of": "e849e211",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[0].tag",
+        "southlake-christian:guide.bands[1].steps[0].tag"
+      ],
+      "t": "premye etap"
+    },
+    {
+      "text": "Send the school’s **Inquiry Form** to say you are interested. Then create your **Admissions Portal** account. It holds a checklist made for your child, with the forms and documents the school needs.",
+      "of": "43608cfa",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[0].detail",
+        "southlake-christian:guide.bands[1].steps[0].detail"
+      ],
+      "t": "Voye **Inquiry Form** (fòm demann enfòmasyon) lekòl la pou di ou enterese. Apre sa, kreye kont **Admissions Portal** ou. Ladan l gen yon lis kontwòl ki fèt pou pitit ou a, ak fòm ak dokiman lekòl la bezwen yo."
+    },
+    {
+      "text": "Tour the campus",
+      "of": "212e6ce9",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[1].title",
+        "southlake-christian:guide.bands[0].checklistRows[2].action",
+        "southlake-christian:guide.bands[1].steps[1].title",
+        "southlake-christian:guide.bands[1].checklistRows[2].action"
+      ],
+      "t": "Vizite kanpis la"
+    },
+    {
+      "text": "Book a **personal campus tour** through the inquiry form. A member of the school’s team walks you through the classrooms, gym, cafeteria, worship center and weight room, and talks about classes, schedules and chapel. A tour lasts **about 30 to 45 minutes**. The Admissions Office is at the back of the Wilcox Building.",
+      "of": "dcebb9d4",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[1].detail",
+        "southlake-christian:guide.bands[1].steps[1].detail"
+      ],
+      "t": "Rezève yon **vizit pèsonèl sou kanpis la** atravè fòm demann enfòmasyon an. Yon manm ekip lekòl la ap mennen w wè sal klas yo, jimnazyòm nan, kafeterya a, sant adorasyon an ak sal pwa a, epi l ap pale sou klas yo, orè yo ak chapèl la. Yon vizit dire **anviwon 30 a 45 minit**. Biwo Admisyon an nan do Wilcox Building la."
+    },
+    {
+      "text": "Apply online and pay the $100 fee",
+      "of": "04a110e5",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[2].title",
+        "southlake-christian:guide.bands[1].steps[2].title"
+      ],
+      "t": "Aplike sou entènèt epi peye frè $100 la"
+    },
+    {
+      "text": "by Dec 31",
+      "of": "b926845c",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[2].tag"
+      ],
+      "t": "pa pita pase 31 desanm"
+    },
+    {
+      "text": "Complete the **online application** in your Admissions Portal, with the **$100 application fee**. The fee is not refundable. For **priority consideration**, JK and Kindergarten families apply by **December 31, 2026**. The school’s admissions pages give no birthday cutoff for either grade, so ask if your child is young for the year.",
+      "of": "0a828d3f",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[2].detail"
+      ],
+      "t": "Ranpli **aplikasyon sou entènèt la** nan Admissions Portal ou, ak **frè aplikasyon $100 la**. Frè a pa ranbousab. Pou yo **konsidere aplikasyon an an priyorite**, fanmi JK ak Kindergarten yo aplike pa pita pase **31 desanm 2026**. Paj admisyon lekòl la pa bay okenn dat limit laj pou ni youn ni lòt nan klas sa yo, kidonk mande si pitit ou a jèn pou ane a."
+    },
+    {
+      "text": "Send records and a teacher survey",
+      "of": "41a48781",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[3].title",
+        "southlake-christian:guide.bands[1].steps[3].title"
+      ],
+      "t": "Voye dosye yo ak yon sondaj pwofesè"
+    },
+    {
+      "text": "after you apply",
+      "of": "bf0e5526",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[3].tag"
+      ],
+      "t": "apre ou fin aplike"
+    },
+    {
+      "text": "The school asks for an **unofficial report card**, last year’s **standardized test results** if your child has any, and a **teacher survey or recommendation**. Your portal checklist shows where each one goes. The school’s calendar lists **February 1, 2027** for priority applicants’ documents and assessments. That is the day after JK and Kindergarten decisions, so ask the Admissions Office when your child’s file is due.",
+      "of": "297f0990",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[3].detail"
+      ],
+      "t": "Lekòl la mande yon **kanè ki pa ofisyèl**, **rezilta tès estandadize** ane pase a si pitit ou a genyen, ak yon **sondaj oswa rekòmandasyon pwofesè**. Lis kontwòl nan pòtay ou a montre ki kote chak ladan yo ale. Kalandriye lekòl la bay **1ye fevriye 2027** pou dokiman ak evalyasyon aplikan prioritè yo. Sa se jou apre desizyon JK ak Kindergarten yo, kidonk mande Biwo Admisyon an ki lè dosye pitit ou a dwe rive."
+    },
+    {
+      "text": "Interview and entrance testing",
+      "of": "586d1dad",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[4].title",
+        "southlake-christian:guide.bands[0].checklistRows[6].action",
+        "southlake-christian:guide.bands[1].steps[4].title",
+        "southlake-christian:guide.bands[1].checklistRows[6].action"
+      ],
+      "t": "Entèvyou ak tès antre"
+    },
+    {
+      "text": "if required",
+      "of": "78211e8b",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[4].tag",
+        "southlake-christian:guide.bands[1].steps[4].tag"
+      ],
+      "t": "si yo mande l"
+    },
+    {
+      "text": "The school says an **interview may be required**. **Entrance testing may be required** too, at any grade. The Admissions Office schedules both with you. The school does not name the test, say who is interviewed or list a testing fee.",
+      "of": "b0ae3881",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[4].detail",
+        "southlake-christian:guide.bands[1].steps[4].detail"
+      ],
+      "t": "Lekòl la di yo **ka mande yon entèvyou**. Yo **ka mande tès antre** tou, nan nenpòt klas. Biwo Admisyon an fikse tou de avè w. Lekòl la pa nonmen tès la, li pa di ki moun yo fè entèvyou avè l, epi li pa bay okenn frè tès."
+    },
+    {
+      "text": "Priority decisions",
+      "of": "048ad0f6",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[5].title",
+        "southlake-christian:guide.bands[1].steps[5].title"
+      ],
+      "t": "Desizyon priyorite"
+    },
+    {
+      "text": "Jan 31",
+      "of": "5097f9be",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[5].tag"
+      ],
+      "t": "31 janvye"
+    },
+    {
+      "text": "Priority decisions for JK and Kindergarten are made by **January 31, 2027**. The school says these two grades follow a separate enrollment process that begins December 31, and the Admissions Office emails families the details.",
+      "of": "42a97dda",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[5].detail"
+      ],
+      "t": "Yo pran desizyon priyorite pou JK ak Kindergarten pa pita pase **31 janvye 2027**. Lekòl la di de klas sa yo swiv yon pwosesis enskripsyon apa ki kòmanse 31 desanm, epi Biwo Admisyon an voye detay yo bay fanmi yo pa imèl."
+    },
+    {
+      "text": "after acceptance",
+      "of": "ecc493a8",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[6].tag",
+        "southlake-christian:guide.bands[1].steps[6].tag"
+      ],
+      "t": "apre akseptasyon"
+    },
+    {
+      "text": "To take the place, a new family pays the **enrollment fee**. On the school’s **2026–27** tuition schedule it is **$500** for a new student, and it is not refundable. It must be paid in full and cannot be added to a tuition payment plan. The school shares 2027–28 tuition and fees early in the new year. It does not say how soon after a decision the fee is due.",
+      "of": "01fc1018",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[6].detail",
+        "southlake-christian:guide.bands[1].steps[6].detail"
+      ],
+      "t": "Pou pran plas la, yon nouvo fanmi peye **frè enskripsyon an**. Nan lis frè eskolè **2026–27** lekòl la, li se **$500** pou yon nouvo elèv, epi li pa ranbousab. Fòk yo peye l nèt an yon sèl fwa, epi yo pa ka mete l nan yon plan peman frè eskolè. Lekòl la bay frè eskolè ak lòt frè 2027–28 yo nan kòmansman nouvo ane a. Li pa di konbyen tan apre yon desizyon frè a dwe peye."
+    },
+    {
+      "text": "Your priority deadline is Dec 31, 2026.",
+      "of": "64f9ddc6",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistCallout.lead"
+      ],
+      "t": "Dat limit priyorite ou se 31 desanm 2026."
+    },
+    {
+      "text": "JK and Kindergarten priority decisions are made by Jan 31, 2027. After the priority round, the school takes applications on a rolling basis from Feb 20 to Aug 31, 2027, as space allows.",
+      "of": "97b160e6",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistCallout.text"
+      ],
+      "t": "Yo pran desizyon priyorite pou JK ak Kindergarten pa pita pase 31 janvye 2027. Apre tou priyorite a, lekòl la pran aplikasyon youn apre lòt depi 20 fevriye rive 31 out 2027, si gen plas."
+    },
+    {
+      "text": "Send the Inquiry Form",
+      "of": "da5a3f0d",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[0].action",
+        "southlake-christian:guide.bands[1].checklistRows[0].action"
+      ],
+      "t": "Voye fòm demann enfòmasyon an"
+    },
+    {
+      "text": "It tells the school you are interested.",
+      "of": "45f2368b",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[0].detail",
+        "southlake-christian:guide.bands[1].checklistRows[0].detail"
+      ],
+      "t": "Li fè lekòl la konnen ou enterese."
+    },
+    {
+      "text": "First step",
+      "of": "d2c74831",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[0].due",
+        "southlake-christian:guide.bands[0].checklistRows[1].due",
+        "southlake-christian:guide.bands[1].checklistRows[0].due",
+        "southlake-christian:guide.bands[1].checklistRows[1].due"
+      ],
+      "t": "Premye etap"
+    },
+    {
+      "text": "Your child’s checklist appears there.",
+      "of": "ba7384a2",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[1].detail",
+        "southlake-christian:guide.bands[1].checklistRows[1].detail"
+      ],
+      "t": "Lis kontwòl pitit ou a parèt la."
+    },
+    {
+      "text": "A personal tour of about 30 to 45 minutes, booked through the inquiry form.",
+      "of": "a2d9c1db",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[2].detail",
+        "southlake-christian:guide.bands[1].checklistRows[2].detail"
+      ],
+      "t": "Yon vizit pèsonèl anviwon 30 a 45 minit, ou rezève l atravè fòm demann enfòmasyon an."
+    },
+    {
+      "text": "Apply online and pay the $100 application fee",
+      "of": "a67e937b",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[3].action",
+        "southlake-christian:guide.bands[1].checklistRows[3].action"
+      ],
+      "t": "Aplike sou entènèt epi peye frè aplikasyon $100 la"
+    },
+    {
+      "text": "Not refundable. On time for priority consideration.",
+      "of": "d9a99169",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[3].detail",
+        "southlake-christian:guide.bands[1].checklistRows[3].detail"
+      ],
+      "t": "Pa ranbousab. Alè pou yo konsidere l an priyorite."
+    },
+    {
+      "text": "Send an unofficial report card",
+      "of": "d93173c0",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[4].action"
+      ],
+      "t": "Voye yon kanè ki pa ofisyèl"
+    },
+    {
+      "text": "And last year’s standardized test results, if your child has any.",
+      "of": "137264a8",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[4].detail",
+        "southlake-christian:guide.bands[1].checklistRows[4].detail"
+      ],
+      "t": "Ak rezilta tès estandadize ane pase a, si pitit ou a genyen."
+    },
+    {
+      "text": "Ask the office",
+      "of": "e0088bab",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[4].due",
+        "southlake-christian:guide.bands[0].checklistRows[5].due"
+      ],
+      "t": "Mande biwo a"
+    },
+    {
+      "text": "Ask a teacher for the survey or recommendation",
+      "of": "a1cec87f",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[5].action",
+        "southlake-christian:guide.bands[1].checklistRows[5].action"
+      ],
+      "t": "Mande yon pwofesè sondaj la oswa rekòmandasyon an"
+    },
+    {
+      "text": "The school does not say how many it needs.",
+      "of": "654eb69e",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[5].detail",
+        "southlake-christian:guide.bands[1].checklistRows[5].detail"
+      ],
+      "t": "Lekòl la pa di konbyen li bezwen."
+    },
+    {
+      "text": "If the school asks. The Admissions Office schedules both. The test is not named.",
+      "of": "b01826a6",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[6].detail",
+        "southlake-christian:guide.bands[1].checklistRows[6].detail"
+      ],
+      "t": "Si lekòl la mande sa. Biwo Admisyon an fikse tou de. Tès la pa nonmen."
+    },
+    {
+      "text": "If required",
+      "of": "7aa7a52b",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[6].due",
+        "southlake-christian:guide.bands[1].checklistRows[6].due"
+      ],
+      "t": "Si yo mande l"
+    },
+    {
+      "text": "Priority decisions for JK and Kindergarten.",
+      "of": "de180d83",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[7].detail"
+      ],
+      "t": "Desizyon priyorite pou JK ak Kindergarten."
+    },
+    {
+      "text": "Pay the enrollment fee",
+      "of": "99825e96",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[8].action",
+        "southlake-christian:guide.bands[1].checklistRows[8].action"
+      ],
+      "t": "Peye frè enskripsyon an"
+    },
+    {
+      "text": "$500 for a new student, not refundable (2026–27 figure).",
+      "of": "79b78c39",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[8].detail",
+        "southlake-christian:guide.bands[1].checklistRows[8].detail"
+      ],
+      "t": "$500 pou yon nouvo elèv, pa ranbousab (chif 2026–27)."
+    },
+    {
+      "text": "After acceptance",
+      "of": "eb9055c8",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[8].due",
+        "southlake-christian:guide.bands[1].checklistRows[8].due"
+      ],
+      "t": "Apre akseptasyon"
+    },
+    {
+      "text": "Later calendar · decisions Feb 19",
+      "of": "22c0c568",
+      "at": [
+        "southlake-christian:guide.bands[1].sublabel"
+      ],
+      "t": "Kalandriye ki pi ta · desizyon 19 fevriye"
+    },
+    {
+      "text": "supporting documents and assessments complete",
+      "of": "f5b06207",
+      "at": [
+        "southlake-christian:guide.bands[1].deadlines[2].label"
+      ],
+      "t": "dokiman sipò ak evalyasyon yo konplè"
+    },
+    {
+      "text": "by Jan 31",
+      "of": "d9fd831f",
+      "at": [
+        "southlake-christian:guide.bands[1].steps[2].tag"
+      ],
+      "t": "pa pita pase 31 janvye"
+    },
+    {
+      "text": "Complete the **online application** in your Admissions Portal, with the **$100 application fee**. The fee is not refundable. For **priority consideration**, Grades 1–12 apply by **January 31, 2027**. After the priority round, the school takes applications from February 20 to August 31, 2027, as space allows.",
+      "of": "91fda518",
+      "at": [
+        "southlake-christian:guide.bands[1].steps[2].detail"
+      ],
+      "t": "Ranpli **aplikasyon sou entènèt la** nan Admissions Portal ou, ak **frè aplikasyon $100 la**. Frè a pa ranbousab. Pou yo **konsidere aplikasyon an an priyorite**, klas 1–12 yo aplike pa pita pase **31 janvye 2027**. Apre tou priyorite a, lekòl la pran aplikasyon depi 20 fevriye rive 31 out 2027, si gen plas."
+    },
+    {
+      "text": "The school asks for an **unofficial report card or transcript**, last year’s **standardized test results** if your child has any, and a **teacher survey or recommendation**. For priority applicants, supporting documents and assessments are to be complete by **February 1, 2027**. The school does not say how many teachers must write.",
+      "of": "11220050",
+      "at": [
+        "southlake-christian:guide.bands[1].steps[3].detail"
+      ],
+      "t": "Lekòl la mande yon **kanè oswa relve nòt ki pa ofisyèl**, **rezilta tès estandadize** ane pase a si pitit ou a genyen, ak yon **sondaj oswa rekòmandasyon pwofesè**. Pou aplikan prioritè yo, dokiman sipò ak evalyasyon yo dwe konplè pa pita pase **1ye fevriye 2027**. Lekòl la pa di konbyen pwofesè ki dwe ekri."
+    },
+    {
+      "text": "Feb 19",
+      "of": "ef4d00c4",
+      "at": [
+        "southlake-christian:guide.bands[1].steps[5].tag"
+      ],
+      "t": "19 fevriye"
+    },
+    {
+      "text": "Priority decisions for Grades 1–12 are made by **February 19, 2027**. The school says enrollment for these grades begins January 31, and the Admissions Office emails families with next steps.",
+      "of": "ab8c1441",
+      "at": [
+        "southlake-christian:guide.bands[1].steps[5].detail"
+      ],
+      "t": "Yo pran desizyon priyorite pou klas 1–12 pa pita pase **19 fevriye 2027**. Lekòl la di enskripsyon pou klas sa yo kòmanse 31 janvye, epi Biwo Admisyon an voye pwochen etap yo bay fanmi yo pa imèl."
+    },
+    {
+      "text": "Your priority deadline is Jan 31, 2027.",
+      "of": "86819cca",
+      "at": [
+        "southlake-christian:guide.bands[1].checklistCallout.lead"
+      ],
+      "t": "Dat limit priyorite ou se 31 janvye 2027."
+    },
+    {
+      "text": "Supporting documents and assessments are to be complete by Feb 1, 2027, and priority decisions are made by Feb 19, 2027. From Feb 20 to Aug 31, 2027, the school takes applications on a rolling basis, as space allows.",
+      "of": "954f6ae0",
+      "at": [
+        "southlake-christian:guide.bands[1].checklistCallout.text"
+      ],
+      "t": "Dokiman sipò ak evalyasyon yo dwe konplè pa pita pase 1ye fevriye 2027, epi yo pran desizyon priyorite yo pa pita pase 19 fevriye 2027. Depi 20 fevriye rive 31 out 2027, lekòl la pran aplikasyon youn apre lòt, si gen plas."
+    },
+    {
+      "text": "Send an unofficial report card or transcript",
+      "of": "6acfa7e1",
+      "at": [
+        "southlake-christian:guide.bands[1].checklistRows[4].action"
+      ],
+      "t": "Voye yon kanè oswa relve nòt ki pa ofisyèl"
+    },
+    {
+      "text": "Priority decisions for Grades 1–12.",
+      "of": "b3739764",
+      "at": [
+        "southlake-christian:guide.bands[1].checklistRows[7].detail"
+      ],
+      "t": "Desizyon priyorite pou klas 1–12."
+    },
+    {
+      "text": "Aid is **need-based** and runs through **FACTS**. You can send an aid application only **after you finish your SouthLake Christian application**, and the school asks for it by **January 20, 2027**. The **first round of aid decisions is released by March 15**. Later applications are reviewed as funds remain. One step comes first: every family must **apply for the NC Opportunity Scholarship** to be considered for the school’s aid.",
+      "of": "fac9202f",
+      "at": [
+        "southlake-christian:guide.aid.text"
+      ],
+      "t": "Èd la **baze sou bezwen** epi li pase pa **FACTS**. Ou ka voye yon aplikasyon pou èd sèlman **apre ou fin fè aplikasyon SouthLake Christian ou**, epi lekòl la mande l pa pita pase **20 janvye 2027**. **Premye tou desizyon èd yo soti pa pita pase 15 mas**. Yo revize aplikasyon ki vin pita yo toutotan gen fon ki rete. Gen yon etap ki vini an premye: chak fanmi dwe **aplike pou NC Opportunity Scholarship la** pou yo konsidere l pou èd lekòl la."
+    },
+    {
+      "text": "Priority application deadline",
+      "of": "7b264681",
+      "at": [
+        "southlake-christian:guide.comparison.rows[0].label",
+        "charlotte-prep:guide.comparison.rows[0].label"
+      ],
+      "t": "Dat limit aplikasyon prioritè"
+    },
+    {
+      "text": "Priority decisions made",
+      "of": "dbcb578f",
+      "at": [
+        "southlake-christian:guide.comparison.rows[1].label"
+      ],
+      "t": "Yo pran desizyon priyorite yo"
+    },
+    {
+      "text": "Supporting documents and assessments",
+      "of": "f898c050",
+      "at": [
+        "southlake-christian:guide.comparison.rows[2].label"
+      ],
+      "t": "Dokiman sipò ak evalyasyon"
+    },
+    {
+      "text": "Feb 1, 2027 on the school’s calendar, the day after decisions · ask when your file is due",
+      "of": "11b6643f",
+      "at": [
+        "southlake-christian:guide.comparison.rows[2].cells.jkk"
+      ],
+      "t": "1ye fevriye 2027 sou kalandriye lekòl la, jou apre desizyon yo · mande ki lè dosye w la dwe rive"
+    },
+    {
+      "text": "Feb 1, 2027, for priority applicants",
+      "of": "1eb80d68",
+      "at": [
+        "southlake-christian:guide.comparison.rows[2].cells.g112"
+      ],
+      "t": "1ye fevriye 2027, pou aplikan prioritè yo"
+    },
+    {
+      "text": "Enrolling after a decision",
+      "of": "b81dbb04",
+      "at": [
+        "southlake-christian:guide.comparison.rows[3].label"
+      ],
+      "t": "Enskri apre yon desizyon"
+    },
+    {
+      "text": "A separate JK/K process that begins December 31 · details by email",
+      "of": "d075fcbd",
+      "at": [
+        "southlake-christian:guide.comparison.rows[3].cells.jkk"
+      ],
+      "t": "Yon pwosesis JK/K apa ki kòmanse 31 desanm · detay pa imèl"
+    },
+    {
+      "text": "Begins January 31 · details by email",
+      "of": "baa4ae85",
+      "at": [
+        "southlake-christian:guide.comparison.rows[3].cells.g112"
+      ],
+      "t": "Kòmanse 31 janvye · detay pa imèl"
+    },
+    {
+      "text": "Rolling admission",
+      "of": "c1c463f3",
+      "at": [
+        "southlake-christian:guide.comparison.rows[4].label"
+      ],
+      "t": "Admisyon kontinyèl"
+    },
+    {
+      "text": "Feb 20 to Aug 31, 2027, as space allows",
+      "of": "4b57cbed",
+      "at": [
+        "southlake-christian:guide.comparison.rows[4].cells.all"
+      ],
+      "t": "20 fevriye rive 31 out 2027, si gen plas"
+    },
+    {
+      "text": "Unofficial report card or transcript · last year’s standardized test results, if any · a teacher survey or recommendation",
+      "of": "d3ff329e",
+      "at": [
+        "southlake-christian:guide.comparison.rows[5].cells.all"
+      ],
+      "t": "Kanè oswa relve nòt ki pa ofisyèl · rezilta tès estandadize ane pase a, si genyen · yon sondaj oswa rekòmandasyon pwofesè"
+    },
+    {
+      "text": "Interview and testing",
+      "of": "9819c3a5",
+      "at": [
+        "southlake-christian:guide.comparison.rows[6].label"
+      ],
+      "t": "Entèvyou ak tès"
+    },
+    {
+      "text": "An interview may be required · testing may be required at any grade · the test is not named",
+      "of": "71ee777e",
+      "at": [
+        "southlake-christian:guide.comparison.rows[6].cells.all"
+      ],
+      "t": "Yo ka mande yon entèvyou · yo ka mande tès nan nenpòt klas · tès la pa nonmen"
+    },
+    {
+      "text": "$100 application fee, not refundable · no testing fee published · $500 enrollment fee for a new student (2026–27)",
+      "of": "dfa2e1bf",
+      "at": [
+        "southlake-christian:guide.comparison.rows[7].cells.all"
+      ],
+      "t": "Frè aplikasyon $100, pa ranbousab · pa gen frè tès ki pibliye · frè enskripsyon $500 pou yon nouvo elèv (2026–27)"
+    },
+    {
+      "text": "Current families",
+      "of": "e77ab66a",
+      "at": [
+        "southlake-christian:guide.comparison.rows[8].label"
+      ],
+      "t": "Fanmi ki deja nan lekòl la"
+    },
+    {
+      "text": "Priority re-enrollment period January 1–31, 2027",
+      "of": "30207ec5",
+      "at": [
+        "southlake-christian:guide.comparison.rows[8].cells.all"
+      ],
+      "t": "Peryòd priyorite pou reyenskripsyon 1ye–31 janvye 2027"
+    },
+    {
+      "text": "13820 Hagers Ferry Road, Huntersville, NC 28078 · admissions@southlakechristian.org · 704-949-2216",
+      "of": "3de2f34d",
+      "at": [
+        "southlake-christian:guide.contacts.address"
+      ],
+      "t": "13820 Hagers Ferry Road, Huntersville, NC 28078 · admissions@southlakechristian.org · 704-949-2216"
+    },
+    {
+      "text": "704-949-2216 · admissions@southlakechristian.org · at the back of the Wilcox Building",
+      "of": "7884a7e1",
+      "at": [
+        "southlake-christian:guide.contacts.people[0].detail"
+      ],
+      "t": "704-949-2216 · admissions@southlakechristian.org · nan do Wilcox Building la"
+    },
+    {
+      "text": "Admissions Director",
+      "of": "597e2239",
+      "at": [
+        "southlake-christian:guide.contacts.people[1].detail"
+      ],
+      "t": "Direktè Admisyon"
+    },
+    {
+      "text": "Financial aid and tuition · 704-949-2221 · businessoffice@southlakechristian.org",
+      "of": "57b19a02",
+      "at": [
+        "southlake-christian:guide.contacts.people[2].detail"
+      ],
+      "t": "Èd finansye ak frè eskolè · 704-949-2221 · businessoffice@southlakechristian.org"
+    },
+    {
+      "text": "Apply: the online application in your Admissions Portal, reached from southlakechristian.org · your checklist appears in the portal",
+      "of": "056990ca",
+      "at": [
+        "southlake-christian:guide.checklist.portalNote"
+      ],
+      "t": "Aplike: aplikasyon sou entènèt la nan Admissions Portal ou, ou jwenn li sou southlakechristian.org · lis kontwòl ou a parèt nan pòtay la"
+    },
+    {
+      "text": "Apply for financial aid through FACTS, after your SouthLake Christian application is complete.",
+      "of": "2f885e58",
+      "at": [
+        "southlake-christian:guide.checklist.aidPanel.items[0]"
+      ],
+      "t": "Mande èd finansye atravè FACTS, apre aplikasyon SouthLake Christian ou fin konplè."
+    },
+    {
+      "text": "The school asks for aid applications by January 20, 2027. First-round decisions are released by March 15.",
+      "of": "e2b8275f",
+      "at": [
+        "southlake-christian:guide.checklist.aidPanel.items[1]"
+      ],
+      "t": "Lekòl la mande aplikasyon èd yo pa pita pase 20 janvye 2027. Desizyon premye tou yo soti pa pita pase 15 mas."
+    },
+    {
+      "text": "Apply for the NC Opportunity Scholarship too. The school requires it before it considers a family for aid.",
+      "of": "f6a0e5d9",
+      "at": [
+        "southlake-christian:guide.checklist.aidPanel.items[2]"
+      ],
+      "t": "Aplike pou NC Opportunity Scholarship la tou. Lekòl la egzije sa anvan li konsidere yon fanmi pou èd."
+    },
+    {
+      "text": "Admissions — 704-949-2216 · admissions@southlakechristian.org",
+      "of": "58c6d42b",
+      "at": [
+        "southlake-christian:guide.checklist.contactPanel.lines[0]"
+      ],
+      "t": "Admisyon — 704-949-2216 · admissions@southlakechristian.org"
+    },
+    {
+      "text": "13820 Hagers Ferry Road, Huntersville, NC 28078",
+      "of": "be19e848",
+      "at": [
+        "southlake-christian:guide.checklist.contactPanel.lines[1]"
+      ],
+      "t": "13820 Hagers Ferry Road, Huntersville, NC 28078"
+    },
+    {
+      "text": "Lorie Lee, Admissions Director",
+      "of": "e703a84c",
+      "at": [
+        "southlake-christian:guide.checklist.contactPanel.lines[2]"
+      ],
+      "t": "Lorie Lee, Direktè Admisyon"
+    },
+    {
+      "text": "Dates are the 2027–28 entry cycle as published on southlakechristian.org, retrieved December 27, 2026, from the school’s Application Process page. The $500 enrollment fee is from the 2026–27 tuition schedule. Cycle dates shift year to year, so check the live site before acting. Compiled by Charlotte School Compare; not affiliated with SouthLake Christian Academy.",
+      "of": "e274f0fe",
+      "at": [
+        "southlake-christian:guide.checklist.disclaimer"
+      ],
+      "t": "Dat yo se sik antre 2027–28 la jan yo pibliye l sou southlakechristian.org, nou pran yo 27 desanm 2026, nan paj Application Process lekòl la. Frè enskripsyon $500 la soti nan lis frè eskolè 2026–27 la. Dat sik yo chanje chak ane, kidonk verifye sit la an dirèk anvan w aji. Se Charlotte School Compare ki konpile l; li pa afilye ak SouthLake Christian Academy."
+    },
+    {
       "text": "Pick your child's entry point and the guide personalizes: the steps in order, the 2027–28 deadlines, and the testing for that band — plus a printable checklist to take with you. The calendar breaks once, at Kindergarten→1; the test changes twice more inside the Grades 1–8 band.",
       "of": "dba916a3",
       "at": [
@@ -14074,15 +14943,6 @@
       "t": "Kalandriye pi bonè · WPPSI-IV depi Montessori K"
     },
     {
-      "text": "priority application deadline",
-      "of": "f50462e1",
-      "at": [
-        "charlotte-prep:guide.bands[0].deadlines[0].label",
-        "charlotte-prep:guide.bands[1].deadlines[0].label"
-      ],
-      "t": "dat limit aplikasyon prioritè"
-    },
-    {
       "text": "CAIS testing (Kindergarten) and teacher recommendations",
       "of": "f1191683",
       "at": [
@@ -14466,14 +15326,6 @@
         "charlotte-prep:guide.aid.text"
       ],
       "t": "Yo ofri asistans pou frè eskolè depi **Kindergarten rive 8yèm ane**, atravè **Clarity**. Li baze sou bezwen finansye, merit akademik ak jan elèv la koresponn ak lekòl la. Paj èd lekòl la mansyone de dat limit, **2 janvye** epi, nan FAQ li, **15 janvye**. Tanpri **verifye dat la ak Direktè Enskripsyon an** anvan ou konte sou youn nan yo. Pre-Primary, Primary ak TK pa kalifye pou èd."
-    },
-    {
-      "text": "Priority application deadline",
-      "of": "7b264681",
-      "at": [
-        "charlotte-prep:guide.comparison.rows[0].label"
-      ],
-      "t": "Dat limit aplikasyon prioritè"
     },
     {
       "text": "Feb 1, 2027 — testing and recommendations",

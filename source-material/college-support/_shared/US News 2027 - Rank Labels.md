@@ -29,9 +29,9 @@ wrong-but-plausible number does not stand out. Every figure below was joined by
 
 | Channel | Rows |
 |---|---|
-| User's 2026-09-22 PDF print-out | 228 |
+| User's 2026-09-22 PDF print-out | 232 |
 | Route B — Liberal Arts list page | 110 |
-| Route A — profile page, verbatim "In the 2027 edition…" | 37 |
+| Route A — profile page, verbatim "In the 2027 edition…" | 41 |
 | User's 2026-09-22 PDF print-out (via alias) | 24 |
 | Route B — National list page (via alias) | 21 |
 | Route B — Liberal Arts list page (via alias) | 5 |
@@ -121,9 +121,74 @@ Source: profile-page screenshots taken by the user on a phone, 2026-11-04
 | University of Dallas | verbatim "In the 2027 edition of Best Colleges, University of Dallas is ranked No. 10 in Regional Universities West." (tie; Irving, TX) |
 | University of Tennessee at Chattanooga | verbatim "In the 2027 edition of Best Colleges, University of Tennessee at Chattanooga is ranked No. 35 in Regional Universities South." (tie; Chattanooga, TN) |
 
+### Checked 2026-12-27 for SouthLake Christian’s list
+
+SouthLake Christian’s undated college list (300 entries) named 72 institutions no earlier
+list had. Each one that could plausibly hold a National or Liberal Arts rank was opened on
+its own usnews.com profile page **in Claude in Chrome** on 2026-12-27, one page at a time.
+The profile id came from a DuckDuckGo search, and the school's own name was read from the
+"In the 2027 edition of Best Colleges, …" sentence before the rank was accepted. Four
+profiles gave a National or Liberal Arts rank and are in the table below (Bethune-Cookman,
+Cal State Los Angeles, Hope and Saint Anselm). Four more came from the 2026-09-22 PDF
+harvest (Azusa Pacific, New Haven, New Mexico and Toledo). The rest hold a Regional rank
+only, so they have no row in the master:
+
+| Institution | 2027 finding |
+|---|---|
+| Bemidji State University | #49 in Regional Colleges Midwest |
+| Brewton-Parker College | #87-95 in Regional Colleges South |
+| Calvin University (listed as Calvin College) | #3 in Regional Universities Midwest |
+| Carthage College | #42 in Regional Universities Midwest |
+| Central College | #13 in Regional Colleges Midwest |
+| Converse University (listed as Converse College) | #48 in Regional Universities South |
+| Davis and Elkins College | #26 in Regional Colleges South |
+| Dordt University (listed as Dordt College) | #6 in Regional Universities Midwest |
+| Ferrum College | #52 in Regional Colleges South |
+| Greenville University (listed as Greenville College) | #122 in Regional Universities Midwest |
+| King University (listed as King College) | #94 in Regional Universities South |
+| Lander University | #54 in Regional Universities South |
+| Manchester University | #96 in Regional Universities Midwest |
+| Manhattan University (listed as Manhattan College) | #22 in Regional Universities North |
+| Marietta College | #16 in Regional Colleges Midwest |
+| Mars Hill University (listed as Mars Hill College) | #13 in Regional Colleges South |
+| Massachusetts Maritime Academy | #10 in Regional Universities North |
+| Milligan University (listed as Milligan College) | #37 in Regional Universities South |
+| Molloy University (listed as Molloy College) | #39 in Regional Universities North |
+| Moravian University (listed as Moravian College) | #29 in Regional Universities North |
+| Mount Mercy University (listed as Mount Mercy College) | #96 in Regional Universities Midwest |
+| North Carolina Wesleyan University (listed as NC Wesleyan College) | #94 in Regional Universities South |
+| Northwood University | #58 in Regional Universities Midwest |
+| Shaw University | #82 in Regional Colleges South |
+| Shorter University | #133 in Regional Universities South |
+| Southeastern Louisiana University | #91 in Regional Universities South |
+| Tusculum University (listed as Tusculum College) | #134 in Regional Universities South |
+| United States Merchant Marine Academy | #5 in Regional Colleges North |
+| University of Mobile | #59 in Regional Universities South |
+| University of Mount Union | #36 in Regional Universities Midwest |
+| University of West Florida | #18 in Regional Universities South |
+| Webber International University (listed as Webber International College) | #68 in Regional Colleges South |
+| Western Illinois University | #74 in Regional Universities Midwest |
+
+Not looked up, because each is a two-year college, a non-degree program, a closed or merged
+college, or a name that could mean two institutions: Alderson-Broaddus College, Aquinas
+College, Armstrong State University, Broward College, Cabarrus College of Health Sciences,
+Caldwell Community College (both spellings), Capernwray Bible College, Christ for the
+Nations Institute, Columbia College Hollywood, Connecticut School of Broadcasting, Ellsworth
+Community College, Louisburg College, Naval Academy Preparatory School, Oxford College at
+Emory University, Rivendell Sanctuary, Saint Joseph University, Saint Katherine College,
+St. Andrews Presbyterian College and Torchbearers International.
+
+Nine of the list's spellings resolve through `RANK_ALIAS` to a row the master already
+held: NC State University, NC Agriculture & Technical State University, The University of
+Texas, Austin, State University of New York (SUNY) at Buffalo, University of South Florida,
+Tampa, University of New Hampshire at Durham, Sewanee-The University of the South,
+California State University at Los Angeles, and Hampton-Sydney College (the list's own
+spelling of Hampden-Sydney). The usnews.com ranking-list pages would not run in the browser
+extension that day, and a scripted browser was not used.
+
 ## The table
 
-426 institution rows, alphabetical, matching the master exactly.
+435 institution rows, alphabetical (eight added 2026-12-27 for SouthLake Christian’s list).
 
 | Institution | Rank label | Channel |
 |---|---|---|
@@ -139,6 +204,7 @@ Source: profile-page screenshots taken by the user on a phone, 2026-11-04
 | Auburn University | National Rank #100 | User's 2026-09-22 PDF print-out |
 | Augusta University | National Rank #317 | Route A — profile page, verbatim "In the 2027 edition…" |
 | Augustana College | Liberal Rank #91 | Route B — Liberal Arts list page |
+| Azusa Pacific University | National Rank #299 | User's 2026-09-22 PDF print-out (added 2026-12-27 for SouthLake Christian’s list) |
 | Ball State University | National Rank #227 | User's 2026-09-22 PDF print-out |
 | Bard College | Liberal Rank #72 | Route B — Liberal Arts list page |
 | Barnard College | Liberal Rank #19 | Route B — Liberal Arts list page |
@@ -149,6 +215,7 @@ Source: profile-page screenshots taken by the user on a phone, 2026-11-04
 | Belmont University | National Rank #208 | User's 2026-09-22 PDF print-out |
 | Beloit College | Liberal Rank #100 | Route B — Liberal Arts list page |
 | Bennington College | Liberal Rank #132 | Route B — Liberal Arts list page |
+| Bethune-Cookman University | Liberal Rank #181 | Route A — profile page bethunecookman-university-1467, verbatim "In the 2027 edition…", read in Chrome 2026-12-27 (added 2026-12-27 for SouthLake Christian’s list) |
 | Binghamton University | National Rank #73 | User's 2026-09-22 PDF print-out |
 | Biola University | National Rank #288 | User's 2026-09-22 PDF print-out |
 | Boise State University | National Rank #299 | User's 2026-09-22 PDF print-out |
@@ -167,6 +234,7 @@ Source: profile-page screenshots taken by the user on a phone, 2026-11-04
 | Bucknell University | Liberal Rank #29 | Route B — Liberal Arts list page |
 | California Institute of Technology | National Rank #5 | User's 2026-09-22 PDF print-out |
 | California State University Long Beach | National Rank #137 | User's 2026-09-22 PDF print-out |
+| California State University, Los Angeles | National Rank #148 | Route A — profile page california-state-university-los-angeles-1140, verbatim "In the 2027 edition…", read in Chrome 2026-12-27; absent from the PDF harvest (added 2026-12-27 for SouthLake Christian’s list) |
 | California State University–Fresno | National Rank #208 | User's 2026-09-22 PDF print-out |
 | Campbell University | National Rank #342 | Route A — profile page, verbatim "In the 2027 edition…" |
 | Carleton College | Liberal Rank #16 | Route B — Liberal Arts list page |
@@ -247,6 +315,7 @@ Source: profile-page screenshots taken by the user on a phone, 2026-11-04
 | Hillsdale College | Liberal Rank #47 | Route B — Liberal Arts list page |
 | Hobart and William Smith Colleges | Liberal Rank #60 | Route B — Liberal Arts list page |
 | Hofstra University | National Rank #191 | User's 2026-09-22 PDF print-out |
+| Hope College | Liberal Rank #78 | Route A — profile page hope-college-2273, verbatim "In the 2027 edition…", read in Chrome 2026-12-27 (added 2026-12-27 for SouthLake Christian’s list) |
 | Houghton University | Liberal Rank #142 | Route B — Liberal Arts list page |
 | Howard University | National Rank #73 | User's 2026-09-22 PDF print-out |
 | Indiana University | National Rank #73 | User's 2026-09-22 PDF print-out |
@@ -341,6 +410,7 @@ Source: profile-page screenshots taken by the user on a phone, 2026-11-04
 | Rutgers University (Camden) | National Rank #95 | User's 2026-09-22 PDF print-out |
 | Rutgers University (New Brunswick) | National Rank #44 | User's 2026-09-22 PDF print-out |
 | Sacred Heart University | National Rank #202 | User's 2026-09-22 PDF print-out (added 2026-11-05 for Charlotte Catholic) |
+| Saint Anselm College | Liberal Rank #72 | Route A — profile page st-anselm-college-2587, verbatim "In the 2027 edition…", read in Chrome 2026-12-27 (added 2026-12-27 for SouthLake Christian’s list) |
 | Saint Louis University | National Rank #100 | User's 2026-09-22 PDF print-out |
 | Saint Mary's College (Indiana) | Liberal Rank #78 | Route B — Liberal Arts list page |
 | Salem College | Liberal Rank #160 | Route B — Liberal Arts list page |
@@ -474,6 +544,8 @@ Source: profile-page screenshots taken by the user on a phone, 2026-11-04
 | University of Nevada, Reno | National Rank #219 | User's 2026-09-22 PDF print-out |
 | University of New Hampshire | National Rank #109 | User's 2026-09-22 PDF print-out |
 | University of New Hampshire (Main Campus) | National Rank #109 | User's 2026-09-22 PDF print-out |
+| University of New Haven | National Rank #276 | User's 2026-09-22 PDF print-out (added 2026-12-27 for SouthLake Christian’s list) |
+| University of New Mexico | National Rank #236 | User's 2026-09-22 PDF print-out (added 2026-12-27 for SouthLake Christian’s list) |
 | University of North Carolina (Asheville) | Liberal Rank #154 | Route B — Liberal Arts list page |
 | University of North Carolina (Chapel Hill) | National Rank #27 | User's 2026-09-22 PDF print-out |
 | University of North Carolina (Charlotte) | National Rank #169 | Route B — National list page (via alias) |
@@ -509,6 +581,7 @@ Source: profile-page screenshots taken by the user on a phone, 2026-11-04
 | University of Tennessee | National Rank #109 | User's 2026-09-22 PDF print-out |
 | University of Texas | National Rank #34 | Route B — National list page (via alias) |
 | University of Texas–San Antonio | National Rank #227 | User's 2026-09-22 PDF print-out |
+| University of Toledo | National Rank #299 | User's 2026-09-22 PDF print-out, printed there as "The University of Toledo" (added 2026-12-27 for SouthLake Christian’s list) |
 | University of Tulsa | National Rank #148 | User's 2026-09-22 PDF print-out |
 | University of Utah | National Rank #179 | User's 2026-09-22 PDF print-out |
 | University of Vermont | National Rank #133 | User's 2026-09-22 PDF print-out |

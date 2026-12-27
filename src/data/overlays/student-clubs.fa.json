@@ -316,6 +316,7 @@
         "carmel-christian:honors.societies[0].feedsFrom",
         "carmel-christian:honors.societies[3].feedsFrom",
         "gaston-day:honors.societies[0].feedsFrom",
+        "southlake-christian:honors.societies[0].feedsFrom",
         "trinity-episcopal:honors.societies[0].feedsFrom",
         "trinity-episcopal:honors.societies[1].feedsFrom",
         "charlotte-prep:honors.societies[0].feedsFrom"
@@ -1299,6 +1300,8 @@
         "hickory-grove-christian:catalog.divisions[1].tag",
         "gaston-day:catalog.divisions[0].tag",
         "gaston-day:catalog.divisions[1].tag",
+        "southlake-christian:catalog.divisions[0].tag",
+        "southlake-christian:catalog.divisions[1].tag",
         "charlotte-prep:catalog.divisions[0].tag"
       ]
     },
@@ -1783,6 +1786,7 @@
       "at": [
         "charlotte-latin:catalog.categories[2].short",
         "davidson-day:catalog.categories[0].short",
+        "southlake-christian:catalog.categories[1].short",
         "trinity-episcopal:catalog.categories[2].short",
         "charlotte-prep:catalog.categories[0].short",
         "charlotte-prep:catalog.categories[0].full"
@@ -2430,7 +2434,8 @@
         "charlotte-christian:catalog.categories[1].short",
         "covenant-day:catalog.categories[1].full",
         "carmel-christian:catalog.categories[0].short",
-        "gaston-day:catalog.categories[4].short"
+        "gaston-day:catalog.categories[4].short",
+        "southlake-christian:catalog.categories[3].short"
       ]
     },
     {
@@ -2442,7 +2447,8 @@
         "carmel-christian:catalog.categories[0].full",
         "hickory-grove-christian:catalog.categories[3].short",
         "hickory-grove-christian:catalog.categories[3].full",
-        "gaston-day:catalog.categories[4].full"
+        "gaston-day:catalog.categories[4].full",
+        "southlake-christian:catalog.categories[3].full"
       ]
     },
     {
@@ -2621,7 +2627,8 @@
       "of": "6b3bf75b",
       "at": [
         "charlotte-christian:catalog.divisions[0].label",
-        "gaston-day:catalog.divisions[2].label"
+        "gaston-day:catalog.divisions[2].label",
+        "southlake-christian:catalog.divisions[2].label"
       ]
     },
     {
@@ -3831,7 +3838,8 @@
       "of": "d945d814",
       "at": [
         "charlotte-catholic:catalog.divisions[2].tag",
-        "hickory-grove-christian:catalog.divisions[0].tag"
+        "hickory-grove-christian:catalog.divisions[0].tag",
+        "southlake-christian:catalog.divisions[2].tag"
       ]
     },
     {
@@ -4763,7 +4771,8 @@
       "at": [
         "cannon:catalog.categories[2].full",
         "covenant-day:catalog.clubs[9].note",
-        "davidson-day:catalog.categories[0].full"
+        "davidson-day:catalog.categories[0].full",
+        "southlake-christian:catalog.categories[1].full"
       ]
     },
     {
@@ -5240,14 +5249,16 @@
       "t": "روحیه",
       "of": "38825d08",
       "at": [
-        "covenant-day:catalog.categories[4].short"
+        "covenant-day:catalog.categories[4].short",
+        "southlake-christian:catalog.categories[4].short"
       ]
     },
     {
       "t": "روحیه / رهبری",
       "of": "2aa31f10",
       "at": [
-        "covenant-day:catalog.categories[4].full"
+        "covenant-day:catalog.categories[4].full",
+        "southlake-christian:catalog.categories[4].full"
       ]
     },
     {
@@ -5493,7 +5504,8 @@
       "of": "df4a6673",
       "at": [
         "davidson-day:catalog.countNoun",
-        "hickory-grove-christian:catalog.countNoun"
+        "hickory-grove-christian:catalog.countNoun",
+        "southlake-christian:catalog.countNoun"
       ]
     },
     {
@@ -5775,7 +5787,8 @@
       "of": "9088343a",
       "at": [
         "carmel-christian:catalog.categories[2].full",
-        "hickory-grove-christian:catalog.categories[0].full"
+        "hickory-grove-christian:catalog.categories[0].full",
+        "southlake-christian:catalog.categories[0].full"
       ]
     },
     {
@@ -5978,7 +5991,8 @@
       "t": "ایمان و خدمت",
       "of": "620bd4ae",
       "at": [
-        "hickory-grove-christian:catalog.categories[0].short"
+        "hickory-grove-christian:catalog.categories[0].short",
+        "southlake-christian:catalog.categories[0].short"
       ]
     },
     {
@@ -6133,7 +6147,8 @@
       "t": "25 ساعت",
       "of": "94cee977",
       "at": [
-        "gaston-day:service.programs[2].value"
+        "gaston-day:service.programs[2].value",
+        "southlake-christian:service.programs[1].value"
       ]
     },
     {
@@ -6485,6 +6500,373 @@
       "of": "bdd8c2c2",
       "at": [
         "gaston-day:catalog.divisions[2].text"
+      ]
+    },
+    {
+      "t": "خدمت در اینجا از راه سه گروه دانش‌آموزی انجام می‌شود، و هر گروه قاعدهٔ ساعت خدمت خود را تعیین می‌کند.",
+      "of": "3e857ba1",
+      "at": [
+        "southlake-christian:service.headline"
+      ]
+    },
+    {
+      "t": "Student Mission Fellowship کارزارهای کمک‌رسانی مدرسه را رهبری می‌کند. دانش‌آموزان پایهٔ دهم و سال آخر به سفرهای بشارتی نیز می‌روند.",
+      "of": "5474e343",
+      "at": [
+        "southlake-christian:service.subhead"
+      ]
+    },
+    {
+      "t": "5 ساعت",
+      "of": "ab8d2367",
+      "at": [
+        "southlake-christian:service.programs[0].value"
+      ]
+    },
+    {
+      "t": "در هر نیم‌سال، هر عضو",
+      "of": "7ea2b587",
+      "at": [
+        "southlake-christian:service.programs[0].valueLabel",
+        "southlake-christian:service.programs[2].valueLabel"
+      ]
+    },
+    {
+      "t": "SMF همکاری مدرسه با Caterpillar Ministries در Huntersville را رهبری می‌کند. این همکاری جمع‌آوری اسباب‌بازی برای فروشگاه کریسمس آن، کیسه‌های هدیهٔ تولد، جمع‌آوری کمک با Giving Tree، تدریس خصوصی و جمع‌آوری غذا را در بر می‌گیرد. این گروه از Operation Christmas Child هم پشتیبانی می‌کند. اعضای Upper School صبح‌های جمعه گرد هم می‌آیند.",
+      "of": "447e2b75",
+      "at": [
+        "southlake-christian:service.programs[0].detail"
+      ]
+    },
+    {
+      "t": "در سال، هر عضو",
+      "of": "b438c52e",
+      "at": [
+        "southlake-christian:service.programs[1].valueLabel"
+      ]
+    },
+    {
+      "t": "این شعبه به مدرسه و جامعه خدمت می‌کند. اعضا معدل 3.30 را حفظ می‌کنند و هر سال 25 ساعت خدمت انجام می‌دهند. باشگاه جلسهٔ منظمی ندارد؛ مسئولان آن برای برنامه‌ریزی پروژه‌های خدماتی جلسه می‌گذارند.",
+      "of": "14eee54b",
+      "at": [
+        "southlake-christian:service.programs[1].detail"
+      ]
+    },
+    {
+      "t": "6 ساعت",
+      "of": "a58354e6",
+      "at": [
+        "southlake-christian:service.programs[2].value"
+      ]
+    },
+    {
+      "t": "اعضا هر نیم‌سال دست‌کم شش ساعت خدمت انجام می‌دهند. خدمت یکی از چهار رکنی است که دانش‌آموز هنگام درخواست عضویت دربارهٔ آن می‌نویسد.",
+      "of": "bfeca851",
+      "at": [
+        "southlake-christian:service.programs[2].detail"
+      ]
+    },
+    {
+      "t": "سفرهای بشارتی و دانش‌آموزان کوچک‌تر",
+      "of": "08201229",
+      "at": [
+        "southlake-christian:service.footnoteTitle"
+      ]
+    },
+    {
+      "t": "نمایهٔ 2025-26 مدرسه یک سفر بشارتی به Appalachia برای پایهٔ دهم و یک سفر بشارتی به Puerto Rico برای سال آخر فهرست می‌کند. دانش‌آموزان Middle School می‌توانند در پروژه‌های خدماتی که مدرسه پشتیبانی می‌کند داوطلب شوند.",
+      "of": "947b587f",
+      "at": [
+        "southlake-christian:service.footnote"
+      ]
+    },
+    {
+      "t": "مدرسه مجموع ساعت‌های خدمت انجام‌شده، یا قاعده‌ای برای ساعت خدمت که شامل همهٔ دانش‌آموزان شود، منتشر نمی‌کند.",
+      "of": "94c40283",
+      "at": [
+        "southlake-christian:service.flags[0].text"
+      ]
+    },
+    {
+      "t": "دو گروه افتخاری ملی در اینجا شعبه دارند، و مدرسه شرایط ورود به هر دو را منتشر می‌کند.",
+      "of": "3b2100be",
+      "at": [
+        "southlake-christian:honors.headline"
+      ]
+    },
+    {
+      "t": "National Honor Society و National Beta Club هر یک حداقل معدل و قاعده‌ای برای ساعت خدمت تعیین می‌کنند.",
+      "of": "d57bb5b8",
+      "at": [
+        "southlake-christian:honors.subhead"
+      ]
+    },
+    {
+      "t": "موفقیت تحصیلی، منش، خدمت و رهبری. دانش‌آموزان سال سوم و سال آخر با معدل وزنی 3.94 و دو نیم‌سال پیاپی در مدرسه می‌توانند درخواست دهند. آنان فرم درخواست، رزومه، یک مقاله و یک توصیه‌نامه می‌فرستند.",
+      "of": "58ee8c27",
+      "at": [
+        "southlake-christian:honors.societies[0].recognizes"
+      ]
+    },
+    {
+      "t": "دستاورد تحصیلی، منش، رهبری و خدمت. دانش‌آموز می‌تواند پس از یک سال در Upper School با معدل 3.30 عضو شود.",
+      "of": "4c7dbb82",
+      "at": [
+        "southlake-christian:honors.societies[1].recognizes"
+      ]
+    },
+    {
+      "t": "کلاس درس و خدمت",
+      "of": "d4d15b99",
+      "at": [
+        "southlake-christian:honors.societies[1].feedsFrom"
+      ]
+    },
+    {
+      "t": "Junior Marshals",
+      "of": "3e709fcf",
+      "at": [
+        "southlake-christian:honors.adjacent[0].label"
+      ]
+    },
+    {
+      "t": "هر بهار ده دانش‌آموز سال سوم برای راهنمایی مراسم فارغ‌التحصیلی برگزیده می‌شوند. دانش‌آموز سال سوم باید پنج نیم‌سال دبیرستان را در این مدرسه گذرانده باشد و معدل وزنی دست‌کم 3.75 داشته باشد. درخواست شامل یک مقالهٔ کوتاه، رزومه‌ای از خدمت و رهبری و یک توصیه‌نامه است.",
+      "of": "d9de3b9c",
+      "at": [
+        "southlake-christian:honors.adjacent[0].text"
+      ]
+    },
+    {
+      "t": "شاگرد اول و شاگرد دوم (Valedictorian و Salutatorian)",
+      "of": "0d60d4ba",
+      "at": [
+        "southlake-christian:honors.adjacent[1].label"
+      ]
+    },
+    {
+      "t": "مدرسه دانش‌آموزان را برای پذیرش کالج رتبه‌بندی نمی‌کند. اما در مراسم فارغ‌التحصیلی از میان دانش‌آموزان سال آخری که Honors Diploma می‌گیرند، شاگرد اول و شاگرد دوم را معرفی می‌کند.",
+      "of": "1e8edaa8",
+      "at": [
+        "southlake-christian:honors.adjacent[1].text"
+      ]
+    },
+    {
+      "t": "فارغ‌التحصیلی با تمایز (Distinction)",
+      "of": "c60ca549",
+      "at": [
+        "southlake-christian:honors.adjacent[2].label"
+      ]
+    },
+    {
+      "t": "دارندگان Honors Diploma می‌توانند Distinction (معدل 3.60 تا 3.99)، High Distinction (4.00 تا 4.39) یا Highest Distinction (4.40 و بالاتر) بگیرند.",
+      "of": "2be34024",
+      "at": [
+        "southlake-christian:honors.adjacent[2].text"
+      ]
+    },
+    {
+      "t": "جوایز AP Scholar",
+      "of": "130ae598",
+      "at": [
+        "southlake-christian:honors.adjacent[3].label"
+      ]
+    },
+    {
+      "t": "37 دانش‌آموز در مه 2025 عنوان AP Scholar گرفتند.",
+      "of": "de88ad36",
+      "at": [
+        "southlake-christian:honors.adjacent[3].text"
+      ]
+    },
+    {
+      "t": "مدرسه منتشر نمی‌کند که چند دانش‌آموز عضو هر یک از این دو انجمن‌اند، یا اعضای تازه چه زمانی پذیرفته می‌شوند.",
+      "of": "aee14ce9",
+      "at": [
+        "southlake-christian:honors.flags[0].text"
+      ]
+    },
+    {
+      "t": "14 گروه Upper School که خود مدرسه نام می‌برد، از Student Mission Fellowship و دو انجمن افتخاری ملی تا Speech & Debate و یک باشگاه شطرنج.",
+      "of": "0d34d935",
+      "at": [
+        "southlake-christian:catalog.verdict"
+      ]
+    },
+    {
+      "t": "مدرسه می‌گوید باشگاه‌هایش را دانش‌آموزان رهبری می‌کنند و سال به سال تغییر می‌کنند. بر پایهٔ دسته فیلتر کنید؛ هر گروه هدف یک‌خطی خود را دارد.",
+      "of": "12119223",
+      "at": [
+        "southlake-christian:catalog.verdictHint"
+      ]
+    },
+    {
+      "t": "تحصیلی و علاقه",
+      "of": "f4d96702",
+      "at": [
+        "southlake-christian:catalog.categories[2].short"
+      ]
+    },
+    {
+      "t": "باشگاه علاقه / تحصیلی",
+      "of": "1f1fb7b3",
+      "at": [
+        "southlake-christian:catalog.categories[2].full"
+      ]
+    },
+    {
+      "t": "خدمت مدرسه با Caterpillar Ministries و Operation Christmas Child را رهبری می‌کند؛ جمعه‌ها ساعت 7:15 a.m. گرد هم می‌آید؛ پنج ساعت داوطلبی در هر نیم‌سال",
+      "of": "1dcfaf14",
+      "at": [
+        "southlake-christian:catalog.clubs[0].note"
+      ]
+    },
+    {
+      "t": "برای دختران Upper School: جلسه‌های هفتگی هنگام ناهار دربارهٔ موضوع‌های کتاب‌مقدسی، شاگردسازی و راهنمایی؛ ساعت خدمت لازم نیست",
+      "of": "32c7801d",
+      "at": [
+        "southlake-christian:catalog.clubs[1].note"
+      ]
+    },
+    {
+      "t": "به رهبری دانش‌آموزان",
+      "of": "fc2f7938",
+      "at": [
+        "southlake-christian:catalog.clubs[2].note"
+      ]
+    },
+    {
+      "t": "نمایندگان کلاس که از هر پایهٔ Upper School انتخاب می‌شوند",
+      "of": "113f8c81",
+      "at": [
+        "southlake-christian:catalog.clubs[3].note"
+      ]
+    },
+    {
+      "t": "یک نقش رهبری گزینشی؛ دانش‌آموزان با مقاله و مصاحبه درخواست می‌دهند",
+      "of": "e8b3fe9f",
+      "at": [
+        "southlake-christian:catalog.clubs[4].note",
+        "southlake-christian:catalog.clubs[5].note"
+      ]
+    },
+    {
+      "t": "در نمایهٔ 2025-26 مدرسه در میان فعالیت‌های هم‌برنامه فهرست شده است",
+      "of": "72912be3",
+      "at": [
+        "southlake-christian:catalog.clubs[6].note",
+        "southlake-christian:catalog.clubs[8].note"
+      ]
+    },
+    {
+      "t": "مناظرهٔ رسمی را آموزش می‌دهد، با هدف رقابت در سطح ایالتی و ملی؛ یک هفته در میان، دوشنبه‌ها ساعت 7:00 a.m. گرد هم می‌آید",
+      "of": "30121eda",
+      "at": [
+        "southlake-christian:catalog.clubs[7].note"
+      ]
+    },
+    {
+      "t": "ارائه‌ها و فعالیت‌هایی دربارهٔ شغل‌ها و رشته‌های دانشگاهی STEM؛ یک هفته در میان، چهارشنبه‌ها هنگام ناهار گرد هم می‌آید",
+      "of": "183f8503",
+      "at": [
+        "southlake-christian:catalog.clubs[9].note"
+      ]
+    },
+    {
+      "t": "باشگاهی اجتماعی و آموزشی که تفکر انتقادی و روحیهٔ جوانمردی را پرورش می‌دهد؛ سه‌شنبه‌ها ساعت 3:15 p.m. گرد هم می‌آید",
+      "of": "03ee0979",
+      "at": [
+        "southlake-christian:catalog.clubs[10].note"
+      ]
+    },
+    {
+      "t": "دانش‌آموزان سال سوم و سال آخر با معدل وزنی 3.94 می‌توانند درخواست دهند؛ شش ساعت خدمت در هر نیم‌سال",
+      "of": "deb4a4fe",
+      "at": [
+        "southlake-christian:catalog.clubs[11].note"
+      ]
+    },
+    {
+      "t": "باز پس از یک سال در Upper School با معدل 3.30؛ 25 ساعت خدمت در سال",
+      "of": "e19d4ccc",
+      "at": [
+        "southlake-christian:catalog.clubs[12].note"
+      ]
+    },
+    {
+      "t": "گروه تشویق‌کنندگان به رهبری دانش‌آموزان در رویدادهای ورزشی",
+      "of": "d8ed9283",
+      "at": [
+        "southlake-christian:catalog.clubs[13].note"
+      ]
+    },
+    {
+      "t": "فهرستی که تغییر می‌کند",
+      "of": "0ba6d120",
+      "at": [
+        "southlake-christian:catalog.divisions[0].label"
+      ]
+    },
+    {
+      "t": "مدرسه می‌گوید باشگاه‌های Upper School را دانش‌آموزان رهبری می‌کنند و با عوض شدن رهبران دانش‌آموز سال به سال فرق می‌کنند. برخی هر سال برقرارند. برگهٔ Quick Facts آن بیش از 10 باشگاه را می‌شمارد که اعضای هیئت آموزشی و دانش‌آموزان رهبری می‌کنند.",
+      "of": "14cdce5f",
+      "at": [
+        "southlake-christian:catalog.divisions[0].text"
+      ]
+    },
+    {
+      "t": "پایه‌های 7 و 8",
+      "of": "d5ed6bd1",
+      "at": [
+        "southlake-christian:catalog.divisions[1].label"
+      ]
+    },
+    {
+      "t": "مدرسه فعالیت‌های هم‌برنامهٔ خود را برای دانش‌آموزان پایه‌های 7–12 باز توصیف می‌کند. موزیکال بهاره برای همهٔ پایه‌های Upper School و برخی پایه‌های Middle School باز است.",
+      "of": "e6799f84",
+      "at": [
+        "southlake-christian:catalog.divisions[1].text"
+      ]
+    },
+    {
+      "t": "مدرسه فهرستی از باشگاه‌های Middle School منتشر نمی‌کند. می‌گوید دانش‌آموزان Middle School می‌توانند در مسابقه‌های مدرسه‌ای، منطقه‌ای و ایالتی در املا، ریاضی، سخنرانی و هنر شرکت کنند، و می‌توانند به اجراهای موسیقی و تئاتر بپیوندند.",
+      "of": "57697595",
+      "at": [
+        "southlake-christian:catalog.divisions[2].text"
+      ]
+    },
+    {
+      "t": "southlakechristian.org — Upper School Co-curriculars",
+      "of": "38ee278c",
+      "at": [
+        "southlake-christian:catalog.sourceLinks[0].label"
+      ]
+    },
+    {
+      "t": "southlakechristian.org — Upper School (باشگاه‌ها و پرسش‌های متداول)",
+      "of": "8a89abeb",
+      "at": [
+        "southlake-christian:catalog.sourceLinks[1].label"
+      ]
+    },
+    {
+      "t": "southlakechristian.org — نمایهٔ مدرسه 2025-26",
+      "of": "c6d0d107",
+      "at": [
+        "southlake-christian:catalog.sourceLinks[2].label"
+      ]
+    },
+    {
+      "t": "southlakechristian.org — Upper School Quick Facts",
+      "of": "595feb1c",
+      "at": [
+        "southlake-christian:catalog.sourceLinks[3].label"
+      ]
+    },
+    {
+      "t": "southlakechristian.org — Middle School",
+      "of": "ab4b723b",
+      "at": [
+        "southlake-christian:catalog.sourceLinks[4].label"
       ]
     },
     {

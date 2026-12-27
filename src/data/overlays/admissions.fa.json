@@ -23,6 +23,7 @@
         "carmel-christian:guide.cycle",
         "hickory-grove-christian:guide.cycle",
         "gaston-day:guide.cycle",
+        "southlake-christian:guide.cycle",
         "trinity-episcopal:guide.cycle",
         "charlotte-prep:guide.cycle"
       ]
@@ -257,6 +258,9 @@
         "covenant-day:guide.bands[0].checklistRows[3].due",
         "covenant-day:guide.bands[0].checklistRows[4].due",
         "covenant-day:guide.bands[0].checklistRows[5].due",
+        "southlake-christian:guide.bands[1].deadlines[2].value",
+        "southlake-christian:guide.bands[1].checklistRows[4].due",
+        "southlake-christian:guide.bands[1].checklistRows[5].due",
         "trinity-episcopal:guide.bands[0].deadlines[1].value",
         "trinity-episcopal:guide.bands[0].checklistRows[3].due",
         "trinity-episcopal:guide.bands[0].checklistRows[4].due",
@@ -533,6 +537,7 @@
         "charlotte-country-day:guide.bands[0].steps[6].tag",
         "covenant-day:guide.bands[0].steps[2].tag",
         "covenant-day:guide.bands[0].steps[3].tag",
+        "southlake-christian:guide.bands[1].steps[3].tag",
         "trinity-episcopal:guide.bands[0].steps[2].tag",
         "trinity-episcopal:guide.bands[0].steps[3].tag",
         "charlotte-prep:guide.bands[0].steps[2].tag",
@@ -785,7 +790,9 @@
         "charlotte-catholic:guide.bands[1].checklistRows[4].action",
         "charlotte-country-day:guide.bands[0].checklistRows[8].action",
         "charlotte-country-day:guide.bands[1].checklistRows[7].action",
-        "charlotte-country-day:guide.bands[2].checklistRows[8].action"
+        "charlotte-country-day:guide.bands[2].checklistRows[8].action",
+        "southlake-christian:guide.bands[0].checklistRows[7].action",
+        "southlake-christian:guide.bands[1].checklistRows[7].action"
       ]
     },
     {
@@ -1283,6 +1290,7 @@
         "carmel-christian:guide.aid.title",
         "hickory-grove-christian:guide.aid.title",
         "gaston-day:guide.aid.title",
+        "southlake-christian:guide.aid.title",
         "trinity-episcopal:guide.aid.title",
         "charlotte-prep:guide.aid.title"
       ]
@@ -1308,6 +1316,7 @@
         "carmel-christian:guide.aid.button",
         "hickory-grove-christian:guide.aid.button",
         "gaston-day:guide.aid.button",
+        "southlake-christian:guide.aid.button",
         "trinity-episcopal:guide.aid.button",
         "charlotte-prep:guide.aid.button"
       ]
@@ -1326,6 +1335,7 @@
         "carmel-christian:guide.comparison.kicker",
         "hickory-grove-christian:guide.comparison.kicker",
         "gaston-day:guide.comparison.kicker",
+        "southlake-christian:guide.comparison.kicker",
         "trinity-episcopal:guide.comparison.kicker",
         "charlotte-prep:guide.comparison.kicker"
       ]
@@ -1344,6 +1354,7 @@
         "carmel-christian:guide.comparison.title",
         "hickory-grove-christian:guide.comparison.title",
         "gaston-day:guide.comparison.title",
+        "southlake-christian:guide.comparison.title",
         "trinity-episcopal:guide.comparison.title",
         "charlotte-prep:guide.comparison.title"
       ]
@@ -1469,6 +1480,7 @@
         "carmel-christian:guide.contacts.kicker",
         "hickory-grove-christian:guide.contacts.kicker",
         "gaston-day:guide.contacts.kicker",
+        "southlake-christian:guide.contacts.kicker",
         "trinity-episcopal:guide.contacts.kicker",
         "charlotte-prep:guide.contacts.kicker"
       ]
@@ -1487,6 +1499,7 @@
         "carmel-christian:guide.contacts.title",
         "hickory-grove-christian:guide.contacts.title",
         "gaston-day:guide.contacts.title",
+        "southlake-christian:guide.contacts.title",
         "charlotte-prep:guide.contacts.title"
       ]
     },
@@ -1581,6 +1594,7 @@
         "carmel-christian:guide.checklist.aidPanel.kicker",
         "hickory-grove-christian:guide.checklist.aidPanel.kicker",
         "gaston-day:guide.checklist.aidPanel.kicker",
+        "southlake-christian:guide.checklist.aidPanel.kicker",
         "trinity-episcopal:guide.checklist.aidPanel.kicker",
         "charlotte-prep:guide.checklist.aidPanel.kicker"
       ]
@@ -1612,6 +1626,7 @@
         "carmel-christian:guide.checklist.contactPanel.kicker",
         "hickory-grove-christian:guide.checklist.contactPanel.kicker",
         "gaston-day:guide.checklist.contactPanel.kicker",
+        "southlake-christian:guide.checklist.contactPanel.kicker",
         "charlotte-prep:guide.checklist.contactPanel.kicker"
       ]
     },
@@ -2849,6 +2864,7 @@
       "at": [
         "charlotte-christian:guide.stats[2].value",
         "covenant-day:guide.stats[2].value",
+        "southlake-christian:guide.stats[3].value",
         "charlotte-prep:guide.stats[2].value"
       ]
     },
@@ -2894,7 +2910,8 @@
       "at": [
         "charlotte-christian:guide.bands[0].label",
         "charlotte-country-day:guide.bands[0].label",
-        "covenant-day:guide.bands[0].label"
+        "covenant-day:guide.bands[0].label",
+        "southlake-christian:guide.bands[0].label"
       ]
     },
     {
@@ -4352,7 +4369,9 @@
         "gaston-day:guide.bands[0].steps[0].tag",
         "gaston-day:guide.bands[1].steps[0].tag",
         "gaston-day:guide.bands[2].steps[0].tag",
-        "gaston-day:guide.bands[3].steps[0].tag"
+        "gaston-day:guide.bands[3].steps[0].tag",
+        "southlake-christian:guide.bands[0].steps[1].tag",
+        "southlake-christian:guide.bands[1].steps[1].tag"
       ]
     },
     {
@@ -4444,7 +4463,8 @@
       "of": "be73799d",
       "at": [
         "charlotte-catholic:guide.bands[0].steps[6].tag",
-        "charlotte-catholic:guide.bands[0].checklistRows[5].due"
+        "charlotte-catholic:guide.bands[0].checklistRows[5].due",
+        "southlake-christian:guide.bands[0].deadlines[3].value"
       ]
     },
     {
@@ -4560,7 +4580,9 @@
         "gaston-day:guide.bands[0].checklistRows[0].due",
         "gaston-day:guide.bands[1].checklistRows[0].due",
         "gaston-day:guide.bands[2].checklistRows[0].due",
-        "gaston-day:guide.bands[3].checklistRows[0].due"
+        "gaston-day:guide.bands[3].checklistRows[0].due",
+        "southlake-christian:guide.bands[0].checklistRows[2].due",
+        "southlake-christian:guide.bands[1].checklistRows[2].due"
       ]
     },
     {
@@ -5036,7 +5058,8 @@
       "of": "593ef94d",
       "at": [
         "charlotte-catholic:guide.comparison.rows[4].label",
-        "carmel-christian:guide.comparison.rows[3].label"
+        "carmel-christian:guide.comparison.rows[3].label",
+        "southlake-christian:guide.comparison.rows[5].label"
       ]
     },
     {
@@ -5392,7 +5415,9 @@
         "charlotte-country-day:guide.bands[1].steps[1].title",
         "charlotte-country-day:guide.bands[1].checklistRows[1].action",
         "charlotte-country-day:guide.bands[2].steps[1].title",
-        "charlotte-country-day:guide.bands[2].checklistRows[1].action"
+        "charlotte-country-day:guide.bands[2].checklistRows[1].action",
+        "southlake-christian:guide.bands[0].checklistRows[1].action",
+        "southlake-christian:guide.bands[1].checklistRows[1].action"
       ]
     },
     {
@@ -6260,7 +6285,8 @@
       "t": "Junior Kindergarten و Kindergarten",
       "of": "cf2cb82b",
       "at": [
-        "cannon:guide.bands[0].title"
+        "cannon:guide.bands[0].title",
+        "southlake-christian:guide.bands[0].title"
       ]
     },
     {
@@ -6720,7 +6746,9 @@
       "of": "b43288a4",
       "at": [
         "cannon:guide.bands[1].label",
-        "cannon:guide.bands[1].title"
+        "cannon:guide.bands[1].title",
+        "southlake-christian:guide.bands[1].label",
+        "southlake-christian:guide.bands[1].title"
       ]
     },
     {
@@ -6863,7 +6891,8 @@
       "t": "هزینه‌ها",
       "of": "3461c070",
       "at": [
-        "cannon:guide.comparison.rows[8].label"
+        "cannon:guide.comparison.rows[8].label",
+        "southlake-christian:guide.comparison.rows[7].label"
       ]
     },
     {
@@ -8259,7 +8288,9 @@
       "at": [
         "carmel-christian:guide.bands[0].steps[8].title",
         "carmel-christian:guide.bands[1].steps[8].title",
-        "carmel-christian:guide.bands[2].steps[8].title"
+        "carmel-christian:guide.bands[2].steps[8].title",
+        "southlake-christian:guide.bands[0].steps[6].title",
+        "southlake-christian:guide.bands[1].steps[6].title"
       ]
     },
     {
@@ -11634,6 +11665,746 @@
       ]
     },
     {
+      "t": "پایهٔ ورود فرزندتان را انتخاب کنید تا راهنما متناسب با آن تنظیم شود: مراحل به‌ترتیب، مهلت‌های 2027–28 و سیاهه‌ای قابل‌چاپ که می‌توانید با خود ببرید. SouthLake Christian دو تقویم اولویت‌دار دارد. متقاضیان JK و کودکستان تا 31 دسامبر 2026 و متقاضیان پایه‌های 1–12 تا 31 ژانویه 2027 درخواست می‌دهند.",
+      "of": "64d83237",
+      "at": [
+        "southlake-christian:guide.headline"
+      ]
+    },
+    {
+      "t": "31 دسامبر 2026",
+      "of": "9b879caf",
+      "at": [
+        "southlake-christian:guide.stats[0].value",
+        "southlake-christian:guide.bands[0].deadlines[1].value",
+        "southlake-christian:guide.bands[0].checklistRows[3].due",
+        "southlake-christian:guide.comparison.rows[0].cells.jkk"
+      ]
+    },
+    {
+      "t": "مهلت اولویت درخواست برای JK و کودکستان",
+      "of": "34c23fcf",
+      "at": [
+        "southlake-christian:guide.stats[0].label"
+      ]
+    },
+    {
+      "t": "31 ژانویه 2027",
+      "of": "bd3c7eb3",
+      "at": [
+        "southlake-christian:guide.stats[1].value",
+        "southlake-christian:guide.bands[0].deadlines[2].value",
+        "southlake-christian:guide.bands[0].checklistRows[7].due",
+        "southlake-christian:guide.bands[1].deadlines[1].value",
+        "southlake-christian:guide.bands[1].checklistRows[3].due",
+        "southlake-christian:guide.comparison.rows[0].cells.g112",
+        "southlake-christian:guide.comparison.rows[1].cells.jkk"
+      ]
+    },
+    {
+      "t": "مهلت اولویت درخواست برای پایه‌های 1–12",
+      "of": "0e35f5d6",
+      "at": [
+        "southlake-christian:guide.stats[1].label"
+      ]
+    },
+    {
+      "t": "19 فوریه 2027",
+      "of": "44ed21dd",
+      "at": [
+        "southlake-christian:guide.stats[2].value",
+        "southlake-christian:guide.bands[1].deadlines[3].value",
+        "southlake-christian:guide.bands[1].checklistRows[7].due",
+        "southlake-christian:guide.comparison.rows[1].cells.g112"
+      ]
+    },
+    {
+      "t": "تصمیم‌های دور اولویت‌دار پایه‌های 1–12 گرفته می‌شود",
+      "of": "54dbb874",
+      "at": [
+        "southlake-christian:guide.stats[2].label"
+      ]
+    },
+    {
+      "t": "هزینهٔ درخواست — بازگشت‌ناپذیر",
+      "of": "5b6ed2d2",
+      "at": [
+        "southlake-christian:guide.stats[3].label"
+      ]
+    },
+    {
+      "t": "دو تقویم اولویت‌دار.",
+      "of": "ecd942aa",
+      "at": [
+        "southlake-christian:guide.rules[0].title"
+      ]
+    },
+    {
+      "t": "هر تاریخ زیر مربوط به دورهٔ 2027–28 است. JK و کودکستان یک ماه جلوترند: تا 31 دسامبر 2026 درخواست می‌دهند و تا 31 ژانویه 2027 پاسخ می‌گیرند. پایه‌های 1–12 تا 31 ژانویه 2027 درخواست می‌دهند و تا 19 فوریه 2027 پاسخ می‌گیرند.",
+      "of": "b42973bc",
+      "at": [
+        "southlake-christian:guide.rules[0].text"
+      ]
+    },
+    {
+      "t": "پس از تاریخ‌های اولویت، پذیرش پیوسته.",
+      "of": "a03842c1",
+      "at": [
+        "southlake-christian:guide.rules[1].title"
+      ]
+    },
+    {
+      "t": "از 20 فوریه تا 31 اوت 2027، مدرسه درخواست‌ها را به‌صورت پیوسته و تا جایی که ظرفیت اجازه دهد می‌پذیرد. ثبت درخواست از 28 سپتامبر 2026 آغاز شد.",
+      "of": "90eaa519",
+      "at": [
+        "southlake-christian:guide.rules[1].text"
+      ]
+    },
+    {
+      "t": "هر دو گروه مراحل یکسانی دارند. نخست: فرم درخواست اطلاعات را بفرستید و Admissions Portal خود را باز کنید ← از مدرسه بازدید کنید ← با هزینهٔ $100 آنلاین درخواست دهید. سپس: سوابق فرزندتان و نظرسنجی یا توصیه‌نامهٔ معلم را بفرستید ← مصاحبه و آزمون ورودی، اگر مدرسه بخواهد. در پایان: تصمیم ← هزینهٔ ثبت‌نام. تنها تاریخ‌ها فرق می‌کند.",
+      "of": "f6093d35",
+      "at": [
+        "southlake-christian:guide.spineNote"
+      ]
+    },
+    {
+      "t": "تقویم زودتر · تصمیم‌ها 31 ژانویه",
+      "of": "506e81e4",
+      "at": [
+        "southlake-christian:guide.bands[0].sublabel"
+      ]
+    },
+    {
+      "t": "28 سپتامبر 2026",
+      "of": "ba1dd6bd",
+      "at": [
+        "southlake-christian:guide.bands[0].deadlines[0].value",
+        "southlake-christian:guide.bands[1].deadlines[0].value"
+      ]
+    },
+    {
+      "t": "آغاز ثبت درخواست برای 2027–28",
+      "of": "33603f18",
+      "at": [
+        "southlake-christian:guide.bands[0].deadlines[0].label",
+        "southlake-christian:guide.bands[1].deadlines[0].label"
+      ]
+    },
+    {
+      "t": "مهلت اولویت درخواست",
+      "of": "f50462e1",
+      "at": [
+        "southlake-christian:guide.bands[0].deadlines[1].label",
+        "southlake-christian:guide.bands[1].deadlines[1].label",
+        "charlotte-prep:guide.bands[0].deadlines[0].label",
+        "charlotte-prep:guide.bands[1].deadlines[0].label"
+      ]
+    },
+    {
+      "t": "تصمیم‌های دور اولویت‌دار گرفته می‌شود",
+      "of": "fdac7def",
+      "at": [
+        "southlake-christian:guide.bands[0].deadlines[2].label",
+        "southlake-christian:guide.bands[1].deadlines[3].label"
+      ]
+    },
+    {
+      "t": "پذیرش پیوسته آغاز می‌شود، تا 31 اوت 2027",
+      "of": "45cd8c98",
+      "at": [
+        "southlake-christian:guide.bands[0].deadlines[3].label"
+      ]
+    },
+    {
+      "t": "فرم درخواست اطلاعات را بفرستید و Admissions Portal خود را باز کنید",
+      "of": "3f5176a0",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[0].title",
+        "southlake-christian:guide.bands[1].steps[0].title"
+      ]
+    },
+    {
+      "t": "گام نخست",
+      "of": "e849e211",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[0].tag",
+        "southlake-christian:guide.bands[1].steps[0].tag"
+      ]
+    },
+    {
+      "t": "**فرم درخواست اطلاعات** (Inquiry Form) مدرسه را بفرستید تا بدانند علاقه‌مندید. سپس حساب **Admissions Portal** (پورتال پذیرش) خود را بسازید. در آن سیاهه‌ای ویژهٔ فرزند شما هست، با فرم‌ها و مدارکی که مدرسه لازم دارد.",
+      "of": "43608cfa",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[0].detail",
+        "southlake-christian:guide.bands[1].steps[0].detail"
+      ]
+    },
+    {
+      "t": "از مدرسه بازدید کنید",
+      "of": "212e6ce9",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[1].title",
+        "southlake-christian:guide.bands[0].checklistRows[2].action",
+        "southlake-christian:guide.bands[1].steps[1].title",
+        "southlake-christian:guide.bands[1].checklistRows[2].action"
+      ]
+    },
+    {
+      "t": "یک **بازدید اختصاصی از پردیس** را از راه فرم درخواست اطلاعات رزرو کنید. یکی از اعضای تیم مدرسه کلاس‌های درس، سالن ورزش، غذاخوری، تالار عبادت و سالن بدنسازی را به شما نشان می‌دهد و دربارهٔ درس‌ها، برنامهٔ زمانی و مراسم عبادی (chapel) صحبت می‌کند. بازدید **حدود 30 تا 45 دقیقه** طول می‌کشد. دفتر پذیرش در پشت Wilcox Building است.",
+      "of": "dcebb9d4",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[1].detail",
+        "southlake-christian:guide.bands[1].steps[1].detail"
+      ]
+    },
+    {
+      "t": "آنلاین درخواست دهید و هزینهٔ $100 را بپردازید",
+      "of": "04a110e5",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[2].title",
+        "southlake-christian:guide.bands[1].steps[2].title"
+      ]
+    },
+    {
+      "t": "تا 31 دسامبر",
+      "of": "b926845c",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[2].tag"
+      ]
+    },
+    {
+      "t": "**درخواست آنلاین** را در Admissions Portal خود، همراه با **هزینهٔ درخواست $100**، کامل کنید. این هزینه بازگشت‌ناپذیر است. برای **بررسی در دور اولویت‌دار**، خانواده‌های JK و کودکستان تا **31 دسامبر 2026** درخواست می‌دهند. صفحه‌های پذیرش مدرسه برای هیچ‌یک از این دو پایه حد تاریخ تولدی اعلام نمی‌کنند، پس اگر فرزندتان برای پایهٔ خود کم‌سن است، بپرسید.",
+      "of": "0a828d3f",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[2].detail"
+      ]
+    },
+    {
+      "t": "سوابق و نظرسنجی معلم را بفرستید",
+      "of": "41a48781",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[3].title",
+        "southlake-christian:guide.bands[1].steps[3].title"
+      ]
+    },
+    {
+      "t": "پس از درخواست",
+      "of": "bf0e5526",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[3].tag"
+      ]
+    },
+    {
+      "t": "مدرسه یک **کارنامهٔ غیررسمی**، **نتایج آزمون‌های استاندارد** سال گذشته، اگر فرزندتان نتیجه‌ای دارد، و یک **نظرسنجی یا توصیه‌نامهٔ معلم** می‌خواهد. سیاههٔ شما در پورتال نشان می‌دهد هر کدام به کجا می‌رود. تقویم مدرسه **1 فوریه 2027** را برای مدارک و ارزیابی‌های متقاضیان دور اولویت‌دار ذکر می‌کند. این تاریخ یک روز پس از تصمیم‌های JK و کودکستان است، پس از دفتر پذیرش بپرسید پروندهٔ فرزندتان تا چه زمانی باید کامل باشد.",
+      "of": "297f0990",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[3].detail"
+      ]
+    },
+    {
+      "t": "مصاحبه و آزمون ورودی",
+      "of": "586d1dad",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[4].title",
+        "southlake-christian:guide.bands[0].checklistRows[6].action",
+        "southlake-christian:guide.bands[1].steps[4].title",
+        "southlake-christian:guide.bands[1].checklistRows[6].action"
+      ]
+    },
+    {
+      "t": "در صورت لزوم",
+      "of": "78211e8b",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[4].tag",
+        "southlake-christian:guide.bands[1].steps[4].tag"
+      ]
+    },
+    {
+      "t": "مدرسه می‌گوید **ممکن است مصاحبه لازم باشد**. **ممکن است آزمون ورودی هم لازم باشد**، در هر پایه‌ای. دفتر پذیرش زمان هر دو را با شما هماهنگ می‌کند. مدرسه نام آزمون را ذکر نمی‌کند، نمی‌گوید با چه کسی مصاحبه می‌شود و هزینه‌ای برای آزمون اعلام نمی‌کند.",
+      "of": "b0ae3881",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[4].detail",
+        "southlake-christian:guide.bands[1].steps[4].detail"
+      ]
+    },
+    {
+      "t": "تصمیم‌های دور اولویت‌دار",
+      "of": "048ad0f6",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[5].title",
+        "southlake-christian:guide.bands[1].steps[5].title"
+      ]
+    },
+    {
+      "t": "31 ژانویه",
+      "of": "5097f9be",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[5].tag"
+      ]
+    },
+    {
+      "t": "تصمیم‌های دور اولویت‌دار برای JK و کودکستان تا **31 ژانویه 2027** گرفته می‌شود. مدرسه می‌گوید این دو پایه روند ثبت‌نام جداگانه‌ای دارند که 31 دسامبر آغاز می‌شود، و دفتر پذیرش جزئیات را با ایمیل برای خانواده‌ها می‌فرستد.",
+      "of": "42a97dda",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[5].detail"
+      ]
+    },
+    {
+      "t": "پس از پذیرش",
+      "of": "ecc493a8",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[6].tag",
+        "southlake-christian:guide.bands[1].steps[6].tag"
+      ]
+    },
+    {
+      "t": "خانوادهٔ تازه‌وارد برای قطعی کردن جای فرزندش **هزینهٔ ثبت‌نام** را می‌پردازد. این هزینه در جدول شهریهٔ **2026–27** مدرسه برای دانش‌آموز تازه **$500** است و بازگشت‌ناپذیر است. باید به‌طور کامل پرداخت شود و نمی‌توان آن را به طرح پرداخت شهریه افزود. مدرسه شهریه و هزینه‌های 2027–28 را در اوایل سال نو اعلام می‌کند. نمی‌گوید این هزینه چه مدت پس از تصمیم باید پرداخت شود.",
+      "of": "01fc1018",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[6].detail",
+        "southlake-christian:guide.bands[1].steps[6].detail"
+      ]
+    },
+    {
+      "t": "مهلت اولویت شما 31 دسامبر 2026 است.",
+      "of": "64f9ddc6",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistCallout.lead"
+      ]
+    },
+    {
+      "t": "تصمیم‌های دور اولویت‌دار JK و کودکستان تا 31 ژانویه 2027 گرفته می‌شود. پس از دور اولویت‌دار، مدرسه از 20 فوریه تا 31 اوت 2027 درخواست‌ها را به‌صورت پیوسته و تا جایی که ظرفیت اجازه دهد می‌پذیرد.",
+      "of": "97b160e6",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "فرم درخواست اطلاعات را بفرستید",
+      "of": "da5a3f0d",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[0].action",
+        "southlake-christian:guide.bands[1].checklistRows[0].action"
+      ]
+    },
+    {
+      "t": "به مدرسه می‌گوید که علاقه‌مندید.",
+      "of": "45f2368b",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[0].detail",
+        "southlake-christian:guide.bands[1].checklistRows[0].detail"
+      ]
+    },
+    {
+      "t": "گام نخست",
+      "of": "d2c74831",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[0].due",
+        "southlake-christian:guide.bands[0].checklistRows[1].due",
+        "southlake-christian:guide.bands[1].checklistRows[0].due",
+        "southlake-christian:guide.bands[1].checklistRows[1].due"
+      ]
+    },
+    {
+      "t": "سیاههٔ فرزندتان آنجا ظاهر می‌شود.",
+      "of": "ba7384a2",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[1].detail",
+        "southlake-christian:guide.bands[1].checklistRows[1].detail"
+      ]
+    },
+    {
+      "t": "بازدیدی اختصاصی، حدود 30 تا 45 دقیقه، که از راه فرم درخواست اطلاعات رزرو می‌شود.",
+      "of": "a2d9c1db",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[2].detail",
+        "southlake-christian:guide.bands[1].checklistRows[2].detail"
+      ]
+    },
+    {
+      "t": "آنلاین درخواست دهید و هزینهٔ درخواست $100 را بپردازید",
+      "of": "a67e937b",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[3].action",
+        "southlake-christian:guide.bands[1].checklistRows[3].action"
+      ]
+    },
+    {
+      "t": "بازگشت‌ناپذیر. به‌موقع برای بررسی در دور اولویت‌دار.",
+      "of": "d9a99169",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[3].detail",
+        "southlake-christian:guide.bands[1].checklistRows[3].detail"
+      ]
+    },
+    {
+      "t": "یک کارنامهٔ غیررسمی بفرستید",
+      "of": "d93173c0",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[4].action"
+      ]
+    },
+    {
+      "t": "و نتایج آزمون‌های استاندارد سال گذشته، اگر فرزندتان نتیجه‌ای دارد.",
+      "of": "137264a8",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[4].detail",
+        "southlake-christian:guide.bands[1].checklistRows[4].detail"
+      ]
+    },
+    {
+      "t": "از دفتر پذیرش بپرسید",
+      "of": "e0088bab",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[4].due",
+        "southlake-christian:guide.bands[0].checklistRows[5].due"
+      ]
+    },
+    {
+      "t": "از یک معلم نظرسنجی یا توصیه‌نامه بخواهید",
+      "of": "a1cec87f",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[5].action",
+        "southlake-christian:guide.bands[1].checklistRows[5].action"
+      ]
+    },
+    {
+      "t": "مدرسه نمی‌گوید چند مورد لازم دارد.",
+      "of": "654eb69e",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[5].detail",
+        "southlake-christian:guide.bands[1].checklistRows[5].detail"
+      ]
+    },
+    {
+      "t": "اگر مدرسه بخواهد. دفتر پذیرش زمان هر دو را هماهنگ می‌کند. نام آزمون ذکر نشده است.",
+      "of": "b01826a6",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[6].detail",
+        "southlake-christian:guide.bands[1].checklistRows[6].detail"
+      ]
+    },
+    {
+      "t": "در صورت لزوم",
+      "of": "7aa7a52b",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[6].due",
+        "southlake-christian:guide.bands[1].checklistRows[6].due"
+      ]
+    },
+    {
+      "t": "تصمیم‌های دور اولویت‌دار برای JK و کودکستان.",
+      "of": "de180d83",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[7].detail"
+      ]
+    },
+    {
+      "t": "هزینهٔ ثبت‌نام را بپردازید",
+      "of": "99825e96",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[8].action",
+        "southlake-christian:guide.bands[1].checklistRows[8].action"
+      ]
+    },
+    {
+      "t": "$500 برای دانش‌آموز تازه، بازگشت‌ناپذیر (رقم 2026–27).",
+      "of": "79b78c39",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[8].detail",
+        "southlake-christian:guide.bands[1].checklistRows[8].detail"
+      ]
+    },
+    {
+      "t": "پس از پذیرش",
+      "of": "eb9055c8",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[8].due",
+        "southlake-christian:guide.bands[1].checklistRows[8].due"
+      ]
+    },
+    {
+      "t": "تقویم دیرتر · تصمیم‌ها 19 فوریه",
+      "of": "22c0c568",
+      "at": [
+        "southlake-christian:guide.bands[1].sublabel"
+      ]
+    },
+    {
+      "t": "تکمیل مدارک پشتیبان و ارزیابی‌ها",
+      "of": "f5b06207",
+      "at": [
+        "southlake-christian:guide.bands[1].deadlines[2].label"
+      ]
+    },
+    {
+      "t": "تا 31 ژانویه",
+      "of": "d9fd831f",
+      "at": [
+        "southlake-christian:guide.bands[1].steps[2].tag"
+      ]
+    },
+    {
+      "t": "**درخواست آنلاین** را در Admissions Portal خود، همراه با **هزینهٔ درخواست $100**، کامل کنید. این هزینه بازگشت‌ناپذیر است. برای **بررسی در دور اولویت‌دار**، متقاضیان پایه‌های 1–12 تا **31 ژانویه 2027** درخواست می‌دهند. پس از دور اولویت‌دار، مدرسه از 20 فوریه تا 31 اوت 2027 درخواست‌ها را تا جایی که ظرفیت اجازه دهد می‌پذیرد.",
+      "of": "91fda518",
+      "at": [
+        "southlake-christian:guide.bands[1].steps[2].detail"
+      ]
+    },
+    {
+      "t": "مدرسه یک **کارنامهٔ غیررسمی یا ریزنمرات**، **نتایج آزمون‌های استاندارد** سال گذشته، اگر فرزندتان نتیجه‌ای دارد، و یک **نظرسنجی یا توصیه‌نامهٔ معلم** می‌خواهد. برای متقاضیان دور اولویت‌دار، مدارک پشتیبان و ارزیابی‌ها باید تا **1 فوریه 2027** کامل شود. مدرسه نمی‌گوید چند معلم باید بنویسند.",
+      "of": "11220050",
+      "at": [
+        "southlake-christian:guide.bands[1].steps[3].detail"
+      ]
+    },
+    {
+      "t": "19 فوریه",
+      "of": "ef4d00c4",
+      "at": [
+        "southlake-christian:guide.bands[1].steps[5].tag"
+      ]
+    },
+    {
+      "t": "تصمیم‌های دور اولویت‌دار برای پایه‌های 1–12 تا **19 فوریه 2027** گرفته می‌شود. مدرسه می‌گوید ثبت‌نام این پایه‌ها 31 ژانویه آغاز می‌شود، و دفتر پذیرش گام‌های بعدی را با ایمیل برای خانواده‌ها می‌فرستد.",
+      "of": "ab8c1441",
+      "at": [
+        "southlake-christian:guide.bands[1].steps[5].detail"
+      ]
+    },
+    {
+      "t": "مهلت اولویت شما 31 ژانویه 2027 است.",
+      "of": "86819cca",
+      "at": [
+        "southlake-christian:guide.bands[1].checklistCallout.lead"
+      ]
+    },
+    {
+      "t": "مدارک پشتیبان و ارزیابی‌ها باید تا 1 فوریه 2027 کامل شود، و تصمیم‌های دور اولویت‌دار تا 19 فوریه 2027 گرفته می‌شود. از 20 فوریه تا 31 اوت 2027، مدرسه درخواست‌ها را به‌صورت پیوسته و تا جایی که ظرفیت اجازه دهد می‌پذیرد.",
+      "of": "954f6ae0",
+      "at": [
+        "southlake-christian:guide.bands[1].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "یک کارنامهٔ غیررسمی یا ریزنمرات بفرستید",
+      "of": "6acfa7e1",
+      "at": [
+        "southlake-christian:guide.bands[1].checklistRows[4].action"
+      ]
+    },
+    {
+      "t": "تصمیم‌های دور اولویت‌دار برای پایه‌های 1–12.",
+      "of": "b3739764",
+      "at": [
+        "southlake-christian:guide.bands[1].checklistRows[7].detail"
+      ]
+    },
+    {
+      "t": "کمک‌هزینه **بر پایهٔ نیاز** است و از طریق **FACTS** بررسی می‌شود. تنها **پس از کامل کردن درخواست پذیرش SouthLake Christian** می‌توانید درخواست کمک‌هزینه بفرستید، و مدرسه آن را تا **20 ژانویه 2027** می‌خواهد. **دور اول تصمیم‌های کمک‌هزینه تا 15 مارس اعلام می‌شود**. درخواست‌های دیرتر تا وقتی بودجه باقی باشد بررسی می‌شوند. یک گام پیش از همه می‌آید: هر خانواده باید **برای NC Opportunity Scholarship درخواست دهد** تا مدرسه درخواست کمک‌هزینه‌اش را بررسی کند.",
+      "of": "fac9202f",
+      "at": [
+        "southlake-christian:guide.aid.text"
+      ]
+    },
+    {
+      "t": "مهلت اولویت درخواست",
+      "of": "7b264681",
+      "at": [
+        "southlake-christian:guide.comparison.rows[0].label",
+        "charlotte-prep:guide.comparison.rows[0].label"
+      ]
+    },
+    {
+      "t": "تاریخ تصمیم‌های دور اولویت‌دار",
+      "of": "dbcb578f",
+      "at": [
+        "southlake-christian:guide.comparison.rows[1].label"
+      ]
+    },
+    {
+      "t": "مدارک پشتیبان و ارزیابی‌ها",
+      "of": "f898c050",
+      "at": [
+        "southlake-christian:guide.comparison.rows[2].label"
+      ]
+    },
+    {
+      "t": "1 فوریه 2027 در تقویم مدرسه، یک روز پس از تصمیم‌ها · بپرسید پروندهٔ شما تا چه زمانی باید کامل باشد",
+      "of": "11b6643f",
+      "at": [
+        "southlake-christian:guide.comparison.rows[2].cells.jkk"
+      ]
+    },
+    {
+      "t": "1 فوریه 2027، برای متقاضیان دور اولویت‌دار",
+      "of": "1eb80d68",
+      "at": [
+        "southlake-christian:guide.comparison.rows[2].cells.g112"
+      ]
+    },
+    {
+      "t": "ثبت‌نام پس از تصمیم",
+      "of": "b81dbb04",
+      "at": [
+        "southlake-christian:guide.comparison.rows[3].label"
+      ]
+    },
+    {
+      "t": "روندی جداگانه برای JK/K که 31 دسامبر آغاز می‌شود · جزئیات با ایمیل",
+      "of": "d075fcbd",
+      "at": [
+        "southlake-christian:guide.comparison.rows[3].cells.jkk"
+      ]
+    },
+    {
+      "t": "31 ژانویه آغاز می‌شود · جزئیات با ایمیل",
+      "of": "baa4ae85",
+      "at": [
+        "southlake-christian:guide.comparison.rows[3].cells.g112"
+      ]
+    },
+    {
+      "t": "پذیرش پیوسته",
+      "of": "c1c463f3",
+      "at": [
+        "southlake-christian:guide.comparison.rows[4].label"
+      ]
+    },
+    {
+      "t": "20 فوریه تا 31 اوت 2027، تا جایی که ظرفیت اجازه دهد",
+      "of": "4b57cbed",
+      "at": [
+        "southlake-christian:guide.comparison.rows[4].cells.all"
+      ]
+    },
+    {
+      "t": "کارنامهٔ غیررسمی یا ریزنمرات · نتایج آزمون‌های استاندارد سال گذشته، در صورت وجود · یک نظرسنجی یا توصیه‌نامهٔ معلم",
+      "of": "d3ff329e",
+      "at": [
+        "southlake-christian:guide.comparison.rows[5].cells.all"
+      ]
+    },
+    {
+      "t": "مصاحبه و آزمون",
+      "of": "9819c3a5",
+      "at": [
+        "southlake-christian:guide.comparison.rows[6].label"
+      ]
+    },
+    {
+      "t": "ممکن است مصاحبه لازم باشد · ممکن است آزمون در هر پایه‌ای لازم باشد · نام آزمون ذکر نشده",
+      "of": "71ee777e",
+      "at": [
+        "southlake-christian:guide.comparison.rows[6].cells.all"
+      ]
+    },
+    {
+      "t": "هزینهٔ درخواست $100، بازگشت‌ناپذیر · هزینهٔ آزمونی منتشر نشده · هزینهٔ ثبت‌نام $500 برای دانش‌آموز تازه (2026–27)",
+      "of": "dfa2e1bf",
+      "at": [
+        "southlake-christian:guide.comparison.rows[7].cells.all"
+      ]
+    },
+    {
+      "t": "خانواده‌های کنونی",
+      "of": "e77ab66a",
+      "at": [
+        "southlake-christian:guide.comparison.rows[8].label"
+      ]
+    },
+    {
+      "t": "دورهٔ اولویت‌دار ثبت‌نام دوباره، 1–31 ژانویه 2027",
+      "of": "30207ec5",
+      "at": [
+        "southlake-christian:guide.comparison.rows[8].cells.all"
+      ]
+    },
+    {
+      "t": "13820 Hagers Ferry Road, Huntersville, NC 28078 · admissions@southlakechristian.org · 704-949-2216",
+      "of": "3de2f34d",
+      "at": [
+        "southlake-christian:guide.contacts.address"
+      ]
+    },
+    {
+      "t": "704-949-2216 · admissions@southlakechristian.org · در پشت Wilcox Building",
+      "of": "7884a7e1",
+      "at": [
+        "southlake-christian:guide.contacts.people[0].detail"
+      ]
+    },
+    {
+      "t": "مدیر پذیرش",
+      "of": "597e2239",
+      "at": [
+        "southlake-christian:guide.contacts.people[1].detail"
+      ]
+    },
+    {
+      "t": "کمک‌هزینهٔ مالی و شهریه · 704-949-2221 · businessoffice@southlakechristian.org",
+      "of": "57b19a02",
+      "at": [
+        "southlake-christian:guide.contacts.people[2].detail"
+      ]
+    },
+    {
+      "t": "درخواست: درخواست آنلاین در Admissions Portal شما، که از southlakechristian.org به آن می‌رسید · سیاههٔ شما در پورتال ظاهر می‌شود",
+      "of": "056990ca",
+      "at": [
+        "southlake-christian:guide.checklist.portalNote"
+      ]
+    },
+    {
+      "t": "پس از کامل کردن درخواست پذیرش SouthLake Christian، از طریق FACTS برای کمک‌هزینهٔ مالی درخواست دهید.",
+      "of": "2f885e58",
+      "at": [
+        "southlake-christian:guide.checklist.aidPanel.items[0]"
+      ]
+    },
+    {
+      "t": "مدرسه درخواست‌های کمک‌هزینه را تا 20 ژانویه 2027 می‌خواهد. تصمیم‌های دور اول تا 15 مارس اعلام می‌شود.",
+      "of": "e2b8275f",
+      "at": [
+        "southlake-christian:guide.checklist.aidPanel.items[1]"
+      ]
+    },
+    {
+      "t": "برای NC Opportunity Scholarship هم درخواست دهید. مدرسه پیش از بررسی کمک‌هزینهٔ هر خانواده آن را لازم می‌داند.",
+      "of": "f6a0e5d9",
+      "at": [
+        "southlake-christian:guide.checklist.aidPanel.items[2]"
+      ]
+    },
+    {
+      "t": "پذیرش — 704-949-2216 · admissions@southlakechristian.org",
+      "of": "58c6d42b",
+      "at": [
+        "southlake-christian:guide.checklist.contactPanel.lines[0]"
+      ]
+    },
+    {
+      "t": "13820 Hagers Ferry Road, Huntersville, NC 28078",
+      "of": "be19e848",
+      "at": [
+        "southlake-christian:guide.checklist.contactPanel.lines[1]"
+      ]
+    },
+    {
+      "t": "Lorie Lee، مدیر پذیرش",
+      "of": "e703a84c",
+      "at": [
+        "southlake-christian:guide.checklist.contactPanel.lines[2]"
+      ]
+    },
+    {
+      "t": "تاریخ‌ها مربوط به دورهٔ ورود 2027–28 است، همان‌گونه که در southlakechristian.org منتشر شده و در 27 دسامبر 2026 از صفحهٔ Application Process مدرسه بازیابی شده است. هزینهٔ ثبت‌نام $500 از جدول شهریهٔ 2026–27 است. تاریخ‌های هر دوره سال‌به‌سال تغییر می‌کند، پس پیش از هر اقدامی سایت به‌روز را بررسی کنید. گردآوری از Charlotte School Compare؛ وابسته به SouthLake Christian Academy نیست.",
+      "of": "e274f0fe",
+      "at": [
+        "southlake-christian:guide.checklist.disclaimer"
+      ]
+    },
+    {
       "t": "نقطهٔ ورود فرزندتان را انتخاب کنید تا راهنما شخصی‌سازی شود: مراحل به ترتیب، مهلت‌های 2027–28، و آزمون مربوط به آن گروه — به‌همراه سیاهه‌ای قابل‌چاپ که با خود ببرید. تقویم یک بار می‌شکند، در مرز Kindergarten←1؛ آزمون دو بار دیگر در درون گروه پایه‌های 1–8 تغییر می‌کند.",
       "of": "dba916a3",
       "at": [
@@ -12498,14 +13269,6 @@
       ]
     },
     {
-      "t": "مهلت اولویت درخواست",
-      "of": "f50462e1",
-      "at": [
-        "charlotte-prep:guide.bands[0].deadlines[0].label",
-        "charlotte-prep:guide.bands[1].deadlines[0].label"
-      ]
-    },
-    {
       "t": "آزمون CAIS (کودکستان) و توصیه‌نامه‌های معلم",
       "of": "f1191683",
       "at": [
@@ -12841,13 +13604,6 @@
       "of": "ee6fcca7",
       "at": [
         "charlotte-prep:guide.aid.text"
-      ]
-    },
-    {
-      "t": "مهلت اولویت درخواست",
-      "of": "7b264681",
-      "at": [
-        "charlotte-prep:guide.comparison.rows[0].label"
       ]
     },
     {

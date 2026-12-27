@@ -232,6 +232,22 @@ export const ARTS_MATRIX: ArtsTable = {
     technicalTheatre: { US: 'Theatre: Design and Tech' },
     dance: { US: 'Dance I → Dance II → Honors Dance III' },
   },
+  // SouthLake Christian: course titles from its Lower, Middle and Upper School lists in
+  // courseOfferings.ts, and fragments of artsPrograms/southlake-christian.ts. No orchestra,
+  // play or technical-theatre claim: Symphonic Band includes strings but is one band course,
+  // the school names no play, and set work is not taught as a course.
+  'southlake-christian': {
+    visualArt: { LS: { course: 'Arts' }, MS: { course: 'Art' }, US: { course: 'Art Foundations' } },
+    drawingPainting: { LS: 'Art every week: drawing, painting and sculpture', MS: 'Art in grades 5–8: drawing, painting, sculpture and digital art', US: { course: 'Basic Drawing' } },
+    sculpture: { LS: 'Art every week: drawing, painting and sculpture', MS: 'Art in grades 5–8: drawing, painting, sculpture and digital art' },
+    photography: { US: { course: 'Photography I-IV' } },
+    graphicDesign: { US: { course: 'GD - Illustrator' } },
+    generalMusic: { LS: { course: 'Music' } },
+    band: { MS: { course: 'Band' }, US: { course: 'Symphonic Band I-IV' } },
+    choir: { MS: { course: 'Choir' }, US: { course: 'Concert Choir I-IV' } },
+    worshipBand: { US: { course: 'Chapel Band I-IV' } },
+    musicals: { MS: 'Grades 7 and 8 may audition for the spring musical', US: 'A full spring musical with cast, crew and orchestra' },
+  },
 }
 
 /** A division a school publishes no arts list for — no chips, and the tooltip says why. */

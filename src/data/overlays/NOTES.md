@@ -4924,3 +4924,25 @@ file still holds `$55 millones`, US-style, and nothing here is ever typed by han
 
 **Soft spot for a native reviewer:** the joined forms themselves, above all bn `মিলিয়ন US$-এর`. Each joining word is one
 table cell; the Bangla ending `-এর` is in `localizeMagnitudes()` itself.
+
+## SouthLake Christian Academy (`add-southlake-christian`) — Phase 2, 2026-12-27
+
+The 14th school: 1,085 new prose units per locale, three school-specific card titles in the nine catalogs, and four shared Compare row
+notes re-translated because they now name SouthLake (`tuition-middle`, `run-ms12`, `aid-awarded`, `aftercare-cost`).
+
+**Kept in English everywhere:** course titles, program names (`After the Academics`, `Academic Development Center`, `Eagle Club`), team
+names, college names and the school's document titles (`Athletic Handbook`, `Quick Facts`, `New Family Guide`).
+
+**Decided centrally, after the translators finished:**
+
+- **Course department headings translate** (`Health / PE`, `Arts Appreciation`, `Writing / Math Foundations`). It, ar and te had left some
+  of them in English.
+- **`$3+ million` is worded, not copied.** The money formatter cannot join `$3+` to a translated "million", so bn is `$3 মিলিয়ন+`, it is
+  `più di $3 milioni`, and fr, es and ar say "more than $3 million".
+- **"Latest pickup" is a deadline.** In ar it is آخر موعد للاصطحاب. Older Arabic strings use أحدث, which reads as "most recent". They were
+  not changed here.
+- **A date in the AP results `year` column** (`May 2025`) stayed in English in all nine, because the extractor skips that field. The column
+  now holds the bare year, like every other school's.
+
+**Soft spots for a native reviewer:** the mission and vision quotes, "rising" grades, the by-date enrollment-fee wording, sports terms
+(faceoff, kills, redshirt), the glosses on valedictorian and salutatorian, "transcript", and in te the rolling-admission wording.

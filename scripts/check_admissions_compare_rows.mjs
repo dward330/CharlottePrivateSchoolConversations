@@ -3,13 +3,13 @@
  * check:admrows — the Admissions Compare rows (plan `admissionscompare`,
  * 2026-12-08) keep their shape and agree with the sources they restate.
  *
- * Every cell is typed in src/data/metricValues.ts. For the twelve schools with an
+ * Every cell is typed in src/data/metricValues.ts. For every school with an
  * Admissions guide it restates src/data/admissionsPrograms/<slug>.ts; for the
  * one with no Admissions area it restates the live-page record in
  * source-material/admissions/_compare/<School> - Admissions - Compare Row
  * Research.md. That folder's `_` prefix keeps the ingest pipeline out of it, so
  * that one never grows an Admissions section. A refreshed guide, a new entry
- * cycle or a fourteenth school would leave the cells silently stale; this check
+ * cycle or a new school would leave the cells silently stale; this check
  * fails the build until Compare follows.
  *
  * Asserts:

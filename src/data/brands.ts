@@ -233,6 +233,35 @@ export const BRANDS: Record<string, Brand> = {
     homepageUrl: 'https://www.providenceday.org/',
     welcomeVideoUrl: 'https://www.youtube.com/embed/EfrQPAWsqv8',
   },
+  'southlake-christian': {
+    // Eagles — navy & gold (the crest also carries red). The school's own
+    // stylesheet declares `--primary-color: #25205a`, a violet-leaning navy
+    // (hue 245°), with gold #c2972f and red #b61f26 beside it (read 2026-12-27).
+    // That raw navy sits 23.7 RGB units from Charlotte Latin #12294f and 25.1
+    // from Carmel #13294b, inside the crowded navy group. So, as with Trinity
+    // and Charlotte Prep, it is graded along the school's OWN hue and
+    // saturation. Darker never clears the navies. Lighter, #443ba6 is the first
+    // step at least 35 units from every school: 37.4 from Charlotte Prep
+    // #2b458c and 39.4 from Charlotte Christian #1e40af, at 8.67:1
+    // white-on-badge. The gold fails white-text contrast (2.7:1) and the red is
+    // a near-twin of Providence Day's #be123c, so neither is the badge color.
+    // Recorded in source-material/branding/southlake-christian/.
+    color: '#443ba6',
+    // No other badge uses SL. The school's own short name is SLCA.
+    initials: 'SL',
+    city: 'Huntersville',
+    homepageUrl: 'https://www.southlakechristian.org/',
+    // The school's homepage video (user, 2026-12-27), a 1:40 file on the
+    // school's own Finalsite host, not YouTube or Vimeo. WelcomeVideo passes it
+    // straight into <iframe src>, where it loads paused with controls (tested
+    // in Chrome, 2026-12-27). It streams from the school's server and is never
+    // copied here. If the school replaces the file the frame goes blank: run
+    // /site-recheck southlake-christian. scripts/prerender.mjs blocks this path,
+    // because the file keeps the network busy and the build would time out.
+    welcomeVideoUrl:
+      'https://resources.finalsite.net/videos/t_video_mp4_480/v1778782017/southlake/sr1hal8a4jb4tvglffw7/Timeline1.mp4',
+    // JK is the youngest grade, so no `hasTk: false`.
+  },
   'trinity-episcopal': {
     // Wildcats. The school's own stylesheet declares one primary, #002d56, and
     // the logo corroborates it exactly (465,595 px of it, two orders of

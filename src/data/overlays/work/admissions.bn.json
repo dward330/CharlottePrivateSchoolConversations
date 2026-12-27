@@ -26,6 +26,7 @@
         "carmel-christian:guide.cycle",
         "hickory-grove-christian:guide.cycle",
         "gaston-day:guide.cycle",
+        "southlake-christian:guide.cycle",
         "trinity-episcopal:guide.cycle",
         "charlotte-prep:guide.cycle"
       ],
@@ -276,6 +277,9 @@
         "covenant-day:guide.bands[0].checklistRows[3].due",
         "covenant-day:guide.bands[0].checklistRows[4].due",
         "covenant-day:guide.bands[0].checklistRows[5].due",
+        "southlake-christian:guide.bands[1].deadlines[2].value",
+        "southlake-christian:guide.bands[1].checklistRows[4].due",
+        "southlake-christian:guide.bands[1].checklistRows[5].due",
         "trinity-episcopal:guide.bands[0].deadlines[1].value",
         "trinity-episcopal:guide.bands[0].checklistRows[3].due",
         "trinity-episcopal:guide.bands[0].checklistRows[4].due",
@@ -565,6 +569,7 @@
         "charlotte-country-day:guide.bands[0].steps[6].tag",
         "covenant-day:guide.bands[0].steps[2].tag",
         "covenant-day:guide.bands[0].steps[3].tag",
+        "southlake-christian:guide.bands[1].steps[3].tag",
         "trinity-episcopal:guide.bands[0].steps[2].tag",
         "trinity-episcopal:guide.bands[0].steps[3].tag",
         "charlotte-prep:guide.bands[0].steps[2].tag",
@@ -849,7 +854,9 @@
         "charlotte-catholic:guide.bands[1].checklistRows[4].action",
         "charlotte-country-day:guide.bands[0].checklistRows[8].action",
         "charlotte-country-day:guide.bands[1].checklistRows[7].action",
-        "charlotte-country-day:guide.bands[2].checklistRows[8].action"
+        "charlotte-country-day:guide.bands[2].checklistRows[8].action",
+        "southlake-christian:guide.bands[0].checklistRows[7].action",
+        "southlake-christian:guide.bands[1].checklistRows[7].action"
       ],
       "t": "সিদ্ধান্তের অপেক্ষায় থাকুন"
     },
@@ -1398,6 +1405,7 @@
         "carmel-christian:guide.aid.title",
         "hickory-grove-christian:guide.aid.title",
         "gaston-day:guide.aid.title",
+        "southlake-christian:guide.aid.title",
         "trinity-episcopal:guide.aid.title",
         "charlotte-prep:guide.aid.title"
       ],
@@ -1425,6 +1433,7 @@
         "carmel-christian:guide.aid.button",
         "hickory-grove-christian:guide.aid.button",
         "gaston-day:guide.aid.button",
+        "southlake-christian:guide.aid.button",
         "trinity-episcopal:guide.aid.button",
         "charlotte-prep:guide.aid.button"
       ],
@@ -1444,6 +1453,7 @@
         "carmel-christian:guide.comparison.kicker",
         "hickory-grove-christian:guide.comparison.kicker",
         "gaston-day:guide.comparison.kicker",
+        "southlake-christian:guide.comparison.kicker",
         "trinity-episcopal:guide.comparison.kicker",
         "charlotte-prep:guide.comparison.kicker"
       ],
@@ -1463,6 +1473,7 @@
         "carmel-christian:guide.comparison.title",
         "hickory-grove-christian:guide.comparison.title",
         "gaston-day:guide.comparison.title",
+        "southlake-christian:guide.comparison.title",
         "trinity-episcopal:guide.comparison.title",
         "charlotte-prep:guide.comparison.title"
       ],
@@ -1603,6 +1614,7 @@
         "carmel-christian:guide.contacts.kicker",
         "hickory-grove-christian:guide.contacts.kicker",
         "gaston-day:guide.contacts.kicker",
+        "southlake-christian:guide.contacts.kicker",
         "trinity-episcopal:guide.contacts.kicker",
         "charlotte-prep:guide.contacts.kicker"
       ],
@@ -1622,6 +1634,7 @@
         "carmel-christian:guide.contacts.title",
         "hickory-grove-christian:guide.contacts.title",
         "gaston-day:guide.contacts.title",
+        "southlake-christian:guide.contacts.title",
         "charlotte-prep:guide.contacts.title"
       ],
       "t": "ভর্তি দপ্তর"
@@ -1728,6 +1741,7 @@
         "carmel-christian:guide.checklist.aidPanel.kicker",
         "hickory-grove-christian:guide.checklist.aidPanel.kicker",
         "gaston-day:guide.checklist.aidPanel.kicker",
+        "southlake-christian:guide.checklist.aidPanel.kicker",
         "trinity-episcopal:guide.checklist.aidPanel.kicker",
         "charlotte-prep:guide.checklist.aidPanel.kicker"
       ],
@@ -1762,6 +1776,7 @@
         "carmel-christian:guide.checklist.contactPanel.kicker",
         "hickory-grove-christian:guide.checklist.contactPanel.kicker",
         "gaston-day:guide.checklist.contactPanel.kicker",
+        "southlake-christian:guide.checklist.contactPanel.kicker",
         "charlotte-prep:guide.checklist.contactPanel.kicker"
       ],
       "t": "প্রশ্ন — ভর্তি দপ্তর"
@@ -3164,6 +3179,7 @@
       "at": [
         "charlotte-christian:guide.stats[2].value",
         "covenant-day:guide.stats[2].value",
+        "southlake-christian:guide.stats[3].value",
         "charlotte-prep:guide.stats[2].value"
       ],
       "t": "$100"
@@ -3215,7 +3231,8 @@
       "at": [
         "charlotte-christian:guide.bands[0].label",
         "charlotte-country-day:guide.bands[0].label",
-        "covenant-day:guide.bands[0].label"
+        "covenant-day:guide.bands[0].label",
+        "southlake-christian:guide.bands[0].label"
       ],
       "t": "JK / Kindergarten"
     },
@@ -4851,7 +4868,9 @@
         "gaston-day:guide.bands[0].steps[0].tag",
         "gaston-day:guide.bands[1].steps[0].tag",
         "gaston-day:guide.bands[2].steps[0].tag",
-        "gaston-day:guide.bands[3].steps[0].tag"
+        "gaston-day:guide.bands[3].steps[0].tag",
+        "southlake-christian:guide.bands[0].steps[1].tag",
+        "southlake-christian:guide.bands[1].steps[1].tag"
       ],
       "t": "যেকোনো সময়"
     },
@@ -4956,7 +4975,8 @@
       "of": "be73799d",
       "at": [
         "charlotte-catholic:guide.bands[0].steps[6].tag",
-        "charlotte-catholic:guide.bands[0].checklistRows[5].due"
+        "charlotte-catholic:guide.bands[0].checklistRows[5].due",
+        "southlake-christian:guide.bands[0].deadlines[3].value"
       ],
       "t": "20 ফেব্রুয়ারি 2027"
     },
@@ -5088,7 +5108,9 @@
         "gaston-day:guide.bands[0].checklistRows[0].due",
         "gaston-day:guide.bands[1].checklistRows[0].due",
         "gaston-day:guide.bands[2].checklistRows[0].due",
-        "gaston-day:guide.bands[3].checklistRows[0].due"
+        "gaston-day:guide.bands[3].checklistRows[0].due",
+        "southlake-christian:guide.bands[0].checklistRows[2].due",
+        "southlake-christian:guide.bands[1].checklistRows[2].due"
       ],
       "t": "যেকোনো সময়"
     },
@@ -5627,7 +5649,8 @@
       "of": "593ef94d",
       "at": [
         "charlotte-catholic:guide.comparison.rows[4].label",
-        "carmel-christian:guide.comparison.rows[3].label"
+        "carmel-christian:guide.comparison.rows[3].label",
+        "southlake-christian:guide.comparison.rows[5].label"
       ],
       "t": "নথি"
     },
@@ -6031,7 +6054,9 @@
         "charlotte-country-day:guide.bands[1].steps[1].title",
         "charlotte-country-day:guide.bands[1].checklistRows[1].action",
         "charlotte-country-day:guide.bands[2].steps[1].title",
-        "charlotte-country-day:guide.bands[2].checklistRows[1].action"
+        "charlotte-country-day:guide.bands[2].checklistRows[1].action",
+        "southlake-christian:guide.bands[0].checklistRows[1].action",
+        "southlake-christian:guide.bands[1].checklistRows[1].action"
       ],
       "t": "ভর্তি পোর্টালে আপনার অ্যাকাউন্ট খুলুন"
     },
@@ -7017,7 +7042,8 @@
       "text": "Junior Kindergarten and Kindergarten",
       "of": "cf2cb82b",
       "at": [
-        "cannon:guide.bands[0].title"
+        "cannon:guide.bands[0].title",
+        "southlake-christian:guide.bands[0].title"
       ],
       "t": "Junior Kindergarten ও Kindergarten"
     },
@@ -7530,7 +7556,9 @@
       "of": "b43288a4",
       "at": [
         "cannon:guide.bands[1].label",
-        "cannon:guide.bands[1].title"
+        "cannon:guide.bands[1].title",
+        "southlake-christian:guide.bands[1].label",
+        "southlake-christian:guide.bands[1].title"
       ],
       "t": "1–12 শ্রেণি"
     },
@@ -7693,7 +7721,8 @@
       "text": "Fees",
       "of": "3461c070",
       "at": [
-        "cannon:guide.comparison.rows[8].label"
+        "cannon:guide.comparison.rows[8].label",
+        "southlake-christian:guide.comparison.rows[7].label"
       ],
       "t": "ফি"
     },
@@ -9275,7 +9304,9 @@
       "at": [
         "carmel-christian:guide.bands[0].steps[8].title",
         "carmel-christian:guide.bands[1].steps[8].title",
-        "carmel-christian:guide.bands[2].steps[8].title"
+        "carmel-christian:guide.bands[2].steps[8].title",
+        "southlake-christian:guide.bands[0].steps[6].title",
+        "southlake-christian:guide.bands[1].steps[6].title"
       ],
       "t": "ভর্তি নিশ্চিত করুন ও ভর্তি ফি দিন"
     },
@@ -13092,6 +13123,844 @@
       "t": "এটি 2027–28 ভর্তি চক্র, যেমনটি gastonday.org-এ প্রকাশিত, 19 ডিসেম্বর 2026-এ সংগৃহীত। তথ্য নেওয়া হয়েছে স্কুলের ভর্তি, অনুষ্ঠান, পরিদর্শন, খরচ ও আর্থিক সহায়তা, বৃত্তি এবং আন্তর্জাতিক পাতাগুলো থেকে, আর এর 2026–2027 ফি তালিকা থেকে। Gaston Day চলমান ভিত্তিতে আবেদন পর্যালোচনা করে এবং 15 ফেব্রুয়ারির মধ্যে আবেদন করার পরামর্শ দেয়; কোনো তারিখসহ শেষ সময়সীমা প্রকাশ করে না। পদক্ষেপ নেওয়ার আগে সরাসরি সাইটটি যাচাই করে নিন। Charlotte School Compare সংকলিত; Gaston Day School-এর সঙ্গে সম্পর্কিত নয়।"
     },
     {
+      "text": "Pick your child's entry point and the guide personalizes: the steps in order, the 2027–28 deadlines, and a printable checklist to take with you. SouthLake Christian runs two priority calendars. JK and Kindergarten apply by December 31, 2026, and Grades 1–12 by January 31, 2027.",
+      "of": "64d83237",
+      "at": [
+        "southlake-christian:guide.headline"
+      ],
+      "t": "আপনার সন্তানের ভর্তির স্তরটি বেছে নিন, আর নির্দেশিকাটি সেই অনুযায়ী সাজিয়ে নেবে: ধাপগুলো ক্রম অনুসারে, 2027–28 সালের সময়সীমা এবং সঙ্গে নিয়ে যাওয়ার মতো একটি ছাপযোগ্য চেকলিস্ট। SouthLake Christian দুটি অগ্রাধিকার সময়সূচি চালায়। JK ও Kindergarten-এর আবেদন করতে হয় 31 ডিসেম্বর 2026-এর মধ্যে, আর 1–12 শ্রেণির আবেদন 31 জানুয়ারি 2027-এর মধ্যে।"
+    },
+    {
+      "text": "Dec 31, 2026",
+      "of": "9b879caf",
+      "at": [
+        "southlake-christian:guide.stats[0].value",
+        "southlake-christian:guide.bands[0].deadlines[1].value",
+        "southlake-christian:guide.bands[0].checklistRows[3].due",
+        "southlake-christian:guide.comparison.rows[0].cells.jkk"
+      ],
+      "t": "31 ডিসেম্বর 2026"
+    },
+    {
+      "text": "JK and Kindergarten priority application deadline",
+      "of": "34c23fcf",
+      "at": [
+        "southlake-christian:guide.stats[0].label"
+      ],
+      "t": "JK ও Kindergarten-এর অগ্রাধিকার আবেদনের সময়সীমা"
+    },
+    {
+      "text": "Jan 31, 2027",
+      "of": "bd3c7eb3",
+      "at": [
+        "southlake-christian:guide.stats[1].value",
+        "southlake-christian:guide.bands[0].deadlines[2].value",
+        "southlake-christian:guide.bands[0].checklistRows[7].due",
+        "southlake-christian:guide.bands[1].deadlines[1].value",
+        "southlake-christian:guide.bands[1].checklistRows[3].due",
+        "southlake-christian:guide.comparison.rows[0].cells.g112",
+        "southlake-christian:guide.comparison.rows[1].cells.jkk"
+      ],
+      "t": "31 জানুয়ারি 2027"
+    },
+    {
+      "text": "Grades 1–12 priority application deadline",
+      "of": "0e35f5d6",
+      "at": [
+        "southlake-christian:guide.stats[1].label"
+      ],
+      "t": "1–12 শ্রেণির অগ্রাধিকার আবেদনের সময়সীমা"
+    },
+    {
+      "text": "Feb 19, 2027",
+      "of": "44ed21dd",
+      "at": [
+        "southlake-christian:guide.stats[2].value",
+        "southlake-christian:guide.bands[1].deadlines[3].value",
+        "southlake-christian:guide.bands[1].checklistRows[7].due",
+        "southlake-christian:guide.comparison.rows[1].cells.g112"
+      ],
+      "t": "19 ফেব্রুয়ারি 2027"
+    },
+    {
+      "text": "Grades 1–12 priority decisions made",
+      "of": "54dbb874",
+      "at": [
+        "southlake-christian:guide.stats[2].label"
+      ],
+      "t": "1–12 শ্রেণির অগ্রাধিকার সিদ্ধান্ত হয়ে যায়"
+    },
+    {
+      "text": "application fee — not refundable",
+      "of": "5b6ed2d2",
+      "at": [
+        "southlake-christian:guide.stats[3].label"
+      ],
+      "t": "আবেদন ফি — অফেরতযোগ্য"
+    },
+    {
+      "text": "Two priority calendars.",
+      "of": "ecd942aa",
+      "at": [
+        "southlake-christian:guide.rules[0].title"
+      ],
+      "t": "দুটি অগ্রাধিকার সময়সূচি।"
+    },
+    {
+      "text": "Every date below is the 2027–28 cycle. JK and Kindergarten run a month ahead: they apply by December 31, 2026 and hear by January 31, 2027. Grades 1–12 apply by January 31, 2027 and hear by February 19, 2027.",
+      "of": "b42973bc",
+      "at": [
+        "southlake-christian:guide.rules[0].text"
+      ],
+      "t": "নিচের প্রতিটি তারিখ 2027–28 চক্রের। JK ও Kindergarten-এর সময়সূচি এক মাস আগে চলে: আবেদন 31 ডিসেম্বর 2026-এর মধ্যে, আর সিদ্ধান্ত জানা যায় 31 জানুয়ারি 2027-এর মধ্যে। 1–12 শ্রেণির আবেদন 31 জানুয়ারি 2027-এর মধ্যে, আর সিদ্ধান্ত জানা যায় 19 ফেব্রুয়ারি 2027-এর মধ্যে।"
+    },
+    {
+      "text": "After the priority dates, rolling admission.",
+      "of": "a03842c1",
+      "at": [
+        "southlake-christian:guide.rules[1].title"
+      ],
+      "t": "অগ্রাধিকার তারিখগুলোর পরে চলমান ভর্তি।"
+    },
+    {
+      "text": "From February 20 to August 31, 2027, the school takes applications on a rolling basis, as space allows. Applications opened on September 28, 2026.",
+      "of": "90eaa519",
+      "at": [
+        "southlake-christian:guide.rules[1].text"
+      ],
+      "t": "20 ফেব্রুয়ারি থেকে 31 আগস্ট 2027 পর্যন্ত স্কুল আসন থাকা সাপেক্ষে চলমান ভিত্তিতে আবেদন নেয়। আবেদন শুরু হয়েছে 28 সেপ্টেম্বর 2026-এ।"
+    },
+    {
+      "text": "Both bands follow the same steps. First: send an inquiry and open your Admissions Portal → tour the campus → apply online with the $100 fee. Next: send your child’s records and a teacher survey or recommendation → an interview and entrance testing, if the school asks. Last: the decision → the enrollment fee. Only the dates differ.",
+      "of": "f6093d35",
+      "at": [
+        "southlake-christian:guide.spineNote"
+      ],
+      "t": "দুটি স্তরই একই ধাপ অনুসরণ করে। প্রথমে: অনুসন্ধান ফর্ম পাঠিয়ে আপনার ভর্তি পোর্টাল খুলুন → ক্যাম্পাস ঘুরে দেখুন → $100 ফি দিয়ে অনলাইনে আবেদন করুন। এরপর: সন্তানের নথি এবং শিক্ষকের জরিপ বা সুপারিশ পাঠান → স্কুল চাইলে সাক্ষাৎকার ও ভর্তি পরীক্ষা। শেষে: সিদ্ধান্ত → ভর্তি ফি। কেবল তারিখগুলো আলাদা।"
+    },
+    {
+      "text": "Earlier calendar · decisions Jan 31",
+      "of": "506e81e4",
+      "at": [
+        "southlake-christian:guide.bands[0].sublabel"
+      ],
+      "t": "আগের সময়সূচি · সিদ্ধান্ত 31 জানুয়ারি"
+    },
+    {
+      "text": "Sep 28, 2026",
+      "of": "ba1dd6bd",
+      "at": [
+        "southlake-christian:guide.bands[0].deadlines[0].value",
+        "southlake-christian:guide.bands[1].deadlines[0].value"
+      ],
+      "t": "28 সেপ্টেম্বর 2026"
+    },
+    {
+      "text": "applications opened for 2027–28",
+      "of": "33603f18",
+      "at": [
+        "southlake-christian:guide.bands[0].deadlines[0].label",
+        "southlake-christian:guide.bands[1].deadlines[0].label"
+      ],
+      "t": "2027–28-এর আবেদন শুরু হয়েছে"
+    },
+    {
+      "text": "priority application deadline",
+      "of": "f50462e1",
+      "at": [
+        "southlake-christian:guide.bands[0].deadlines[1].label",
+        "southlake-christian:guide.bands[1].deadlines[1].label",
+        "charlotte-prep:guide.bands[0].deadlines[0].label",
+        "charlotte-prep:guide.bands[1].deadlines[0].label"
+      ],
+      "t": "অগ্রাধিকার আবেদনের সময়সীমা"
+    },
+    {
+      "text": "priority decisions made",
+      "of": "fdac7def",
+      "at": [
+        "southlake-christian:guide.bands[0].deadlines[2].label",
+        "southlake-christian:guide.bands[1].deadlines[3].label"
+      ],
+      "t": "অগ্রাধিকার সিদ্ধান্ত হয়ে যায়"
+    },
+    {
+      "text": "rolling admission begins, to August 31, 2027",
+      "of": "45cd8c98",
+      "at": [
+        "southlake-christian:guide.bands[0].deadlines[3].label"
+      ],
+      "t": "চলমান ভর্তি শুরু, 31 আগস্ট 2027 পর্যন্ত"
+    },
+    {
+      "text": "Inquire and open your Admissions Portal",
+      "of": "3f5176a0",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[0].title",
+        "southlake-christian:guide.bands[1].steps[0].title"
+      ],
+      "t": "অনুসন্ধান ফর্ম পাঠান ও আপনার ভর্তি পোর্টাল খুলুন"
+    },
+    {
+      "text": "first step",
+      "of": "e849e211",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[0].tag",
+        "southlake-christian:guide.bands[1].steps[0].tag"
+      ],
+      "t": "প্রথম ধাপ"
+    },
+    {
+      "text": "Send the school’s **Inquiry Form** to say you are interested. Then create your **Admissions Portal** account. It holds a checklist made for your child, with the forms and documents the school needs.",
+      "of": "43608cfa",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[0].detail",
+        "southlake-christian:guide.bands[1].steps[0].detail"
+      ],
+      "t": "আপনি আগ্রহী তা জানাতে স্কুলের **অনুসন্ধান ফর্ম** পাঠান। এরপর আপনার **ভর্তি পোর্টাল** অ্যাকাউন্ট খুলুন। সেখানে আপনার সন্তানের জন্য তৈরি একটি চেকলিস্ট থাকে, স্কুলের যেসব ফর্ম ও কাগজপত্র দরকার সেগুলোসহ।"
+    },
+    {
+      "text": "Tour the campus",
+      "of": "212e6ce9",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[1].title",
+        "southlake-christian:guide.bands[0].checklistRows[2].action",
+        "southlake-christian:guide.bands[1].steps[1].title",
+        "southlake-christian:guide.bands[1].checklistRows[2].action"
+      ],
+      "t": "ক্যাম্পাস ঘুরে দেখুন"
+    },
+    {
+      "text": "Book a **personal campus tour** through the inquiry form. A member of the school’s team walks you through the classrooms, gym, cafeteria, worship center and weight room, and talks about classes, schedules and chapel. A tour lasts **about 30 to 45 minutes**. The Admissions Office is at the back of the Wilcox Building.",
+      "of": "dcebb9d4",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[1].detail",
+        "southlake-christian:guide.bands[1].steps[1].detail"
+      ],
+      "t": "অনুসন্ধান ফর্মের মাধ্যমে একটি **ব্যক্তিগত ক্যাম্পাস পরিদর্শন** বুক করুন। স্কুলের দলের একজন সদস্য আপনাকে ক্লাসরুম, জিম, ক্যাফেটেরিয়া, উপাসনা কেন্দ্র ও ওয়েট রুম ঘুরিয়ে দেখান, আর ক্লাস, সময়সূচি ও চ্যাপেল নিয়ে কথা বলেন। একটি পরিদর্শনে সময় লাগে **প্রায় 30 থেকে 45 মিনিট**। ভর্তি দপ্তর Wilcox Building-এর পেছন দিকে।"
+    },
+    {
+      "text": "Apply online and pay the $100 fee",
+      "of": "04a110e5",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[2].title",
+        "southlake-christian:guide.bands[1].steps[2].title"
+      ],
+      "t": "অনলাইনে আবেদন করুন ও $100 ফি দিন"
+    },
+    {
+      "text": "by Dec 31",
+      "of": "b926845c",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[2].tag"
+      ],
+      "t": "31 ডিসেম্বরের মধ্যে"
+    },
+    {
+      "text": "Complete the **online application** in your Admissions Portal, with the **$100 application fee**. The fee is not refundable. For **priority consideration**, JK and Kindergarten families apply by **December 31, 2026**. The school’s admissions pages give no birthday cutoff for either grade, so ask if your child is young for the year.",
+      "of": "0a828d3f",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[2].detail"
+      ],
+      "t": "আপনার ভর্তি পোর্টালে **অনলাইন আবেদন** পূরণ করুন, **$100 আবেদন ফি** সহ। এই ফি ফেরতযোগ্য নয়। **অগ্রাধিকার বিবেচনার** জন্য JK ও Kindergarten-এর পরিবারগুলো **31 ডিসেম্বর 2026**-এর মধ্যে আবেদন করে। স্কুলের ভর্তির পাতাগুলোতে এই দুই শ্রেণির কোনোটির জন্যই জন্মদিনের সীমা দেওয়া নেই, তাই আপনার সন্তান বয়সে একটু ছোট হলে জিজ্ঞেস করে নিন।"
+    },
+    {
+      "text": "Send records and a teacher survey",
+      "of": "41a48781",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[3].title",
+        "southlake-christian:guide.bands[1].steps[3].title"
+      ],
+      "t": "নথি ও শিক্ষকের জরিপ পাঠান"
+    },
+    {
+      "text": "after you apply",
+      "of": "bf0e5526",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[3].tag"
+      ],
+      "t": "আবেদন করার পর"
+    },
+    {
+      "text": "The school asks for an **unofficial report card**, last year’s **standardized test results** if your child has any, and a **teacher survey or recommendation**. Your portal checklist shows where each one goes. The school’s calendar lists **February 1, 2027** for priority applicants’ documents and assessments. That is the day after JK and Kindergarten decisions, so ask the Admissions Office when your child’s file is due.",
+      "of": "297f0990",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[3].detail"
+      ],
+      "t": "স্কুল চায় একটি **অনানুষ্ঠানিক রিপোর্ট কার্ড**, সন্তানের থাকলে গত বছরের **প্রমিত পরীক্ষার ফলাফল**, এবং একজন **শিক্ষকের জরিপ বা সুপারিশ**। কোনটি কোথায় জমা দিতে হবে, আপনার পোর্টালের চেকলিস্টে তা দেখানো থাকে। স্কুলের ক্যালেন্ডারে অগ্রাধিকার আবেদনকারীদের কাগজপত্র ও মূল্যায়নের তারিখ দেওয়া আছে **1 ফেব্রুয়ারি 2027**। সেটি JK ও Kindergarten-এর সিদ্ধান্তের পরের দিন, তাই আপনার সন্তানের ফাইল কবে জমা দিতে হবে, ভর্তি দপ্তরকে জিজ্ঞেস করুন।"
+    },
+    {
+      "text": "Interview and entrance testing",
+      "of": "586d1dad",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[4].title",
+        "southlake-christian:guide.bands[0].checklistRows[6].action",
+        "southlake-christian:guide.bands[1].steps[4].title",
+        "southlake-christian:guide.bands[1].checklistRows[6].action"
+      ],
+      "t": "সাক্ষাৎকার ও ভর্তি পরীক্ষা"
+    },
+    {
+      "text": "if required",
+      "of": "78211e8b",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[4].tag",
+        "southlake-christian:guide.bands[1].steps[4].tag"
+      ],
+      "t": "প্রয়োজন হলে"
+    },
+    {
+      "text": "The school says an **interview may be required**. **Entrance testing may be required** too, at any grade. The Admissions Office schedules both with you. The school does not name the test, say who is interviewed or list a testing fee.",
+      "of": "b0ae3881",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[4].detail",
+        "southlake-christian:guide.bands[1].steps[4].detail"
+      ],
+      "t": "স্কুল বলে, **সাক্ষাৎকার লাগতে পারে**। যেকোনো শ্রেণিতে **ভর্তি পরীক্ষাও লাগতে পারে**। দুটির সময়ই ভর্তি দপ্তর আপনার সঙ্গে ঠিক করে। স্কুল পরীক্ষার নাম দেয় না, কার সাক্ষাৎকার নেওয়া হয় তা বলে না, আর কোনো পরীক্ষা ফি-ও উল্লেখ করে না।"
+    },
+    {
+      "text": "Priority decisions",
+      "of": "048ad0f6",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[5].title",
+        "southlake-christian:guide.bands[1].steps[5].title"
+      ],
+      "t": "অগ্রাধিকার সিদ্ধান্ত"
+    },
+    {
+      "text": "Jan 31",
+      "of": "5097f9be",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[5].tag"
+      ],
+      "t": "31 জানুয়ারি"
+    },
+    {
+      "text": "Priority decisions for JK and Kindergarten are made by **January 31, 2027**. The school says these two grades follow a separate enrollment process that begins December 31, and the Admissions Office emails families the details.",
+      "of": "42a97dda",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[5].detail"
+      ],
+      "t": "JK ও Kindergarten-এর অগ্রাধিকার সিদ্ধান্ত হয় **31 জানুয়ারি 2027**-এর মধ্যে। স্কুল বলে, এই দুই শ্রেণি আলাদা একটি ভর্তি নিশ্চিতকরণ প্রক্রিয়া অনুসরণ করে, যা 31 ডিসেম্বরে শুরু হয়, আর ভর্তি দপ্তর পরিবারগুলোকে বিস্তারিত ইমেইলে জানায়।"
+    },
+    {
+      "text": "after acceptance",
+      "of": "ecc493a8",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[6].tag",
+        "southlake-christian:guide.bands[1].steps[6].tag"
+      ],
+      "t": "নির্বাচিত হওয়ার পর"
+    },
+    {
+      "text": "To take the place, a new family pays the **enrollment fee**. On the school’s **2026–27** tuition schedule it is **$500** for a new student, and it is not refundable. It must be paid in full and cannot be added to a tuition payment plan. The school shares 2027–28 tuition and fees early in the new year. It does not say how soon after a decision the fee is due.",
+      "of": "01fc1018",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[6].detail",
+        "southlake-christian:guide.bands[1].steps[6].detail"
+      ],
+      "t": "আসনটি নিতে নতুন পরিবারকে **ভর্তি ফি** দিতে হয়। স্কুলের **2026–27** টিউশন তালিকায় নতুন শিক্ষার্থীর জন্য এটি **$500**, আর তা ফেরতযোগ্য নয়। এটি একবারে পুরোটা দিতে হয়, টিউশনের কিস্তির পরিকল্পনায় যোগ করা যায় না। স্কুল 2027–28-এর টিউশন ও ফি জানায় নতুন বছরের শুরুর দিকে। সিদ্ধান্তের কত দিনের মধ্যে ফি দিতে হবে, স্কুল তা বলে না।"
+    },
+    {
+      "text": "Your priority deadline is Dec 31, 2026.",
+      "of": "64f9ddc6",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistCallout.lead"
+      ],
+      "t": "আপনার অগ্রাধিকার সময়সীমা 31 ডিসেম্বর 2026।"
+    },
+    {
+      "text": "JK and Kindergarten priority decisions are made by Jan 31, 2027. After the priority round, the school takes applications on a rolling basis from Feb 20 to Aug 31, 2027, as space allows.",
+      "of": "97b160e6",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistCallout.text"
+      ],
+      "t": "JK ও Kindergarten-এর অগ্রাধিকার সিদ্ধান্ত হয় 31 জানুয়ারি 2027-এর মধ্যে। অগ্রাধিকার রাউন্ডের পর স্কুল 20 ফেব্রুয়ারি থেকে 31 আগস্ট 2027 পর্যন্ত আসন থাকা সাপেক্ষে চলমান ভিত্তিতে আবেদন নেয়।"
+    },
+    {
+      "text": "Send the Inquiry Form",
+      "of": "da5a3f0d",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[0].action",
+        "southlake-christian:guide.bands[1].checklistRows[0].action"
+      ],
+      "t": "অনুসন্ধান ফর্ম পাঠান"
+    },
+    {
+      "text": "It tells the school you are interested.",
+      "of": "45f2368b",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[0].detail",
+        "southlake-christian:guide.bands[1].checklistRows[0].detail"
+      ],
+      "t": "আপনি যে আগ্রহী, এটি স্কুলকে তা জানায়।"
+    },
+    {
+      "text": "First step",
+      "of": "d2c74831",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[0].due",
+        "southlake-christian:guide.bands[0].checklistRows[1].due",
+        "southlake-christian:guide.bands[1].checklistRows[0].due",
+        "southlake-christian:guide.bands[1].checklistRows[1].due"
+      ],
+      "t": "প্রথম ধাপ"
+    },
+    {
+      "text": "Your child’s checklist appears there.",
+      "of": "ba7384a2",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[1].detail",
+        "southlake-christian:guide.bands[1].checklistRows[1].detail"
+      ],
+      "t": "আপনার সন্তানের চেকলিস্ট সেখানে দেখা যায়।"
+    },
+    {
+      "text": "A personal tour of about 30 to 45 minutes, booked through the inquiry form.",
+      "of": "a2d9c1db",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[2].detail",
+        "southlake-christian:guide.bands[1].checklistRows[2].detail"
+      ],
+      "t": "প্রায় 30 থেকে 45 মিনিটের একটি ব্যক্তিগত পরিদর্শন, অনুসন্ধান ফর্মের মাধ্যমে বুক করতে হয়।"
+    },
+    {
+      "text": "Apply online and pay the $100 application fee",
+      "of": "a67e937b",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[3].action",
+        "southlake-christian:guide.bands[1].checklistRows[3].action"
+      ],
+      "t": "অনলাইনে আবেদন করুন ও $100 আবেদন ফি দিন"
+    },
+    {
+      "text": "Not refundable. On time for priority consideration.",
+      "of": "d9a99169",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[3].detail",
+        "southlake-christian:guide.bands[1].checklistRows[3].detail"
+      ],
+      "t": "ফেরতযোগ্য নয়। অগ্রাধিকার বিবেচনার জন্য সময়মতো।"
+    },
+    {
+      "text": "Send an unofficial report card",
+      "of": "d93173c0",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[4].action"
+      ],
+      "t": "একটি অনানুষ্ঠানিক রিপোর্ট কার্ড পাঠান"
+    },
+    {
+      "text": "And last year’s standardized test results, if your child has any.",
+      "of": "137264a8",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[4].detail",
+        "southlake-christian:guide.bands[1].checklistRows[4].detail"
+      ],
+      "t": "আর সন্তানের থাকলে গত বছরের প্রমিত পরীক্ষার ফলাফল।"
+    },
+    {
+      "text": "Ask the office",
+      "of": "e0088bab",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[4].due",
+        "southlake-christian:guide.bands[0].checklistRows[5].due"
+      ],
+      "t": "দপ্তরকে জিজ্ঞেস করুন"
+    },
+    {
+      "text": "Ask a teacher for the survey or recommendation",
+      "of": "a1cec87f",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[5].action",
+        "southlake-christian:guide.bands[1].checklistRows[5].action"
+      ],
+      "t": "একজন শিক্ষককে জরিপ বা সুপারিশের জন্য বলুন"
+    },
+    {
+      "text": "The school does not say how many it needs.",
+      "of": "654eb69e",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[5].detail",
+        "southlake-christian:guide.bands[1].checklistRows[5].detail"
+      ],
+      "t": "কয়টি লাগবে, স্কুল তা বলে না।"
+    },
+    {
+      "text": "If the school asks. The Admissions Office schedules both. The test is not named.",
+      "of": "b01826a6",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[6].detail",
+        "southlake-christian:guide.bands[1].checklistRows[6].detail"
+      ],
+      "t": "যদি স্কুল চায়। দুটির সময়ই ভর্তি দপ্তর ঠিক করে। টেস্টের নাম দেওয়া নেই।"
+    },
+    {
+      "text": "If required",
+      "of": "7aa7a52b",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[6].due",
+        "southlake-christian:guide.bands[1].checklistRows[6].due"
+      ],
+      "t": "প্রয়োজন হলে"
+    },
+    {
+      "text": "Priority decisions for JK and Kindergarten.",
+      "of": "de180d83",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[7].detail"
+      ],
+      "t": "JK ও Kindergarten-এর অগ্রাধিকার সিদ্ধান্ত।"
+    },
+    {
+      "text": "Pay the enrollment fee",
+      "of": "99825e96",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[8].action",
+        "southlake-christian:guide.bands[1].checklistRows[8].action"
+      ],
+      "t": "ভর্তি ফি দিন"
+    },
+    {
+      "text": "$500 for a new student, not refundable (2026–27 figure).",
+      "of": "79b78c39",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[8].detail",
+        "southlake-christian:guide.bands[1].checklistRows[8].detail"
+      ],
+      "t": "নতুন শিক্ষার্থীর জন্য $500, ফেরতযোগ্য নয় (2026–27-এর অঙ্ক)।"
+    },
+    {
+      "text": "After acceptance",
+      "of": "eb9055c8",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[8].due",
+        "southlake-christian:guide.bands[1].checklistRows[8].due"
+      ],
+      "t": "নির্বাচিত হওয়ার পর"
+    },
+    {
+      "text": "Later calendar · decisions Feb 19",
+      "of": "22c0c568",
+      "at": [
+        "southlake-christian:guide.bands[1].sublabel"
+      ],
+      "t": "পরের সময়সূচি · সিদ্ধান্ত 19 ফেব্রুয়ারি"
+    },
+    {
+      "text": "supporting documents and assessments complete",
+      "of": "f5b06207",
+      "at": [
+        "southlake-christian:guide.bands[1].deadlines[2].label"
+      ],
+      "t": "সহায়ক নথি ও মূল্যায়ন সম্পূর্ণ"
+    },
+    {
+      "text": "by Jan 31",
+      "of": "d9fd831f",
+      "at": [
+        "southlake-christian:guide.bands[1].steps[2].tag"
+      ],
+      "t": "31 জানুয়ারির মধ্যে"
+    },
+    {
+      "text": "Complete the **online application** in your Admissions Portal, with the **$100 application fee**. The fee is not refundable. For **priority consideration**, Grades 1–12 apply by **January 31, 2027**. After the priority round, the school takes applications from February 20 to August 31, 2027, as space allows.",
+      "of": "91fda518",
+      "at": [
+        "southlake-christian:guide.bands[1].steps[2].detail"
+      ],
+      "t": "আপনার ভর্তি পোর্টালে **অনলাইন আবেদন** পূরণ করুন, **$100 আবেদন ফি** সহ। এই ফি ফেরতযোগ্য নয়। **অগ্রাধিকার বিবেচনার** জন্য 1–12 শ্রেণির আবেদন করতে হয় **31 জানুয়ারি 2027**-এর মধ্যে। অগ্রাধিকার রাউন্ডের পর স্কুল 20 ফেব্রুয়ারি থেকে 31 আগস্ট 2027 পর্যন্ত আসন থাকা সাপেক্ষে আবেদন নেয়।"
+    },
+    {
+      "text": "The school asks for an **unofficial report card or transcript**, last year’s **standardized test results** if your child has any, and a **teacher survey or recommendation**. For priority applicants, supporting documents and assessments are to be complete by **February 1, 2027**. The school does not say how many teachers must write.",
+      "of": "11220050",
+      "at": [
+        "southlake-christian:guide.bands[1].steps[3].detail"
+      ],
+      "t": "স্কুল চায় একটি **অনানুষ্ঠানিক রিপোর্ট কার্ড বা ট্রান্সক্রিপ্ট**, সন্তানের থাকলে গত বছরের **প্রমিত পরীক্ষার ফলাফল**, এবং একজন **শিক্ষকের জরিপ বা সুপারিশ**। অগ্রাধিকার আবেদনকারীদের সহায়ক নথি ও মূল্যায়ন **1 ফেব্রুয়ারি 2027**-এর মধ্যে সম্পূর্ণ হতে হবে। কতজন শিক্ষককে লিখতে হবে, স্কুল তা বলে না।"
+    },
+    {
+      "text": "Feb 19",
+      "of": "ef4d00c4",
+      "at": [
+        "southlake-christian:guide.bands[1].steps[5].tag"
+      ],
+      "t": "19 ফেব্রুয়ারি"
+    },
+    {
+      "text": "Priority decisions for Grades 1–12 are made by **February 19, 2027**. The school says enrollment for these grades begins January 31, and the Admissions Office emails families with next steps.",
+      "of": "ab8c1441",
+      "at": [
+        "southlake-christian:guide.bands[1].steps[5].detail"
+      ],
+      "t": "1–12 শ্রেণির অগ্রাধিকার সিদ্ধান্ত হয় **19 ফেব্রুয়ারি 2027**-এর মধ্যে। স্কুল বলে, এই শ্রেণিগুলোর ভর্তি নিশ্চিত করা শুরু হয় 31 জানুয়ারি, আর ভর্তি দপ্তর পরিবারগুলোকে পরের ধাপগুলো ইমেইলে জানায়।"
+    },
+    {
+      "text": "Your priority deadline is Jan 31, 2027.",
+      "of": "86819cca",
+      "at": [
+        "southlake-christian:guide.bands[1].checklistCallout.lead"
+      ],
+      "t": "আপনার অগ্রাধিকার সময়সীমা 31 জানুয়ারি 2027।"
+    },
+    {
+      "text": "Supporting documents and assessments are to be complete by Feb 1, 2027, and priority decisions are made by Feb 19, 2027. From Feb 20 to Aug 31, 2027, the school takes applications on a rolling basis, as space allows.",
+      "of": "954f6ae0",
+      "at": [
+        "southlake-christian:guide.bands[1].checklistCallout.text"
+      ],
+      "t": "সহায়ক নথি ও মূল্যায়ন 1 ফেব্রুয়ারি 2027-এর মধ্যে সম্পূর্ণ হতে হবে, আর অগ্রাধিকার সিদ্ধান্ত হয় 19 ফেব্রুয়ারি 2027-এর মধ্যে। 20 ফেব্রুয়ারি থেকে 31 আগস্ট 2027 পর্যন্ত স্কুল আসন থাকা সাপেক্ষে চলমান ভিত্তিতে আবেদন নেয়।"
+    },
+    {
+      "text": "Send an unofficial report card or transcript",
+      "of": "6acfa7e1",
+      "at": [
+        "southlake-christian:guide.bands[1].checklistRows[4].action"
+      ],
+      "t": "একটি অনানুষ্ঠানিক রিপোর্ট কার্ড বা ট্রান্সক্রিপ্ট পাঠান"
+    },
+    {
+      "text": "Priority decisions for Grades 1–12.",
+      "of": "b3739764",
+      "at": [
+        "southlake-christian:guide.bands[1].checklistRows[7].detail"
+      ],
+      "t": "1–12 শ্রেণির অগ্রাধিকার সিদ্ধান্ত।"
+    },
+    {
+      "text": "Aid is **need-based** and runs through **FACTS**. You can send an aid application only **after you finish your SouthLake Christian application**, and the school asks for it by **January 20, 2027**. The **first round of aid decisions is released by March 15**. Later applications are reviewed as funds remain. One step comes first: every family must **apply for the NC Opportunity Scholarship** to be considered for the school’s aid.",
+      "of": "fac9202f",
+      "at": [
+        "southlake-christian:guide.aid.text"
+      ],
+      "t": "সহায়তা **প্রয়োজনভিত্তিক** এবং চলে **FACTS**-এর মাধ্যমে। **SouthLake Christian-এ আপনার ভর্তির আবেদন শেষ করার পরই** কেবল সহায়তার আবেদন পাঠানো যায়, আর স্কুল তা চায় **20 জানুয়ারি 2027**-এর মধ্যে। **সহায়তার সিদ্ধান্তের প্রথম রাউন্ড প্রকাশ করা হয় 15 মার্চের মধ্যে**। এর পরের আবেদনগুলো তহবিল থাকা সাপেক্ষে পর্যালোচনা করা হয়। একটি ধাপ সবার আগে: স্কুলের সহায়তার জন্য বিবেচিত হতে প্রতিটি পরিবারকে অবশ্যই **NC Opportunity Scholarship-এর জন্য আবেদন করতে হবে**।"
+    },
+    {
+      "text": "Priority application deadline",
+      "of": "7b264681",
+      "at": [
+        "southlake-christian:guide.comparison.rows[0].label",
+        "charlotte-prep:guide.comparison.rows[0].label"
+      ],
+      "t": "অগ্রাধিকার আবেদনের সময়সীমা"
+    },
+    {
+      "text": "Priority decisions made",
+      "of": "dbcb578f",
+      "at": [
+        "southlake-christian:guide.comparison.rows[1].label"
+      ],
+      "t": "অগ্রাধিকার সিদ্ধান্ত হয়ে যায়"
+    },
+    {
+      "text": "Supporting documents and assessments",
+      "of": "f898c050",
+      "at": [
+        "southlake-christian:guide.comparison.rows[2].label"
+      ],
+      "t": "সহায়ক নথি ও মূল্যায়ন"
+    },
+    {
+      "text": "Feb 1, 2027 on the school’s calendar, the day after decisions · ask when your file is due",
+      "of": "11b6643f",
+      "at": [
+        "southlake-christian:guide.comparison.rows[2].cells.jkk"
+      ],
+      "t": "স্কুলের ক্যালেন্ডারে 1 ফেব্রুয়ারি 2027, সিদ্ধান্তের পরের দিন · আপনার ফাইল কবে জমা দিতে হবে জিজ্ঞেস করুন"
+    },
+    {
+      "text": "Feb 1, 2027, for priority applicants",
+      "of": "1eb80d68",
+      "at": [
+        "southlake-christian:guide.comparison.rows[2].cells.g112"
+      ],
+      "t": "1 ফেব্রুয়ারি 2027, অগ্রাধিকার আবেদনকারীদের জন্য"
+    },
+    {
+      "text": "Enrolling after a decision",
+      "of": "b81dbb04",
+      "at": [
+        "southlake-christian:guide.comparison.rows[3].label"
+      ],
+      "t": "সিদ্ধান্তের পর ভর্তি নিশ্চিত করা"
+    },
+    {
+      "text": "A separate JK/K process that begins December 31 · details by email",
+      "of": "d075fcbd",
+      "at": [
+        "southlake-christian:guide.comparison.rows[3].cells.jkk"
+      ],
+      "t": "JK/K-এর আলাদা একটি প্রক্রিয়া, যা 31 ডিসেম্বরে শুরু হয় · বিস্তারিত ইমেইলে"
+    },
+    {
+      "text": "Begins January 31 · details by email",
+      "of": "baa4ae85",
+      "at": [
+        "southlake-christian:guide.comparison.rows[3].cells.g112"
+      ],
+      "t": "31 জানুয়ারি শুরু হয় · বিস্তারিত ইমেইলে"
+    },
+    {
+      "text": "Rolling admission",
+      "of": "c1c463f3",
+      "at": [
+        "southlake-christian:guide.comparison.rows[4].label"
+      ],
+      "t": "চলমান ভর্তি"
+    },
+    {
+      "text": "Feb 20 to Aug 31, 2027, as space allows",
+      "of": "4b57cbed",
+      "at": [
+        "southlake-christian:guide.comparison.rows[4].cells.all"
+      ],
+      "t": "20 ফেব্রুয়ারি থেকে 31 আগস্ট 2027, আসন থাকা সাপেক্ষে"
+    },
+    {
+      "text": "Unofficial report card or transcript · last year’s standardized test results, if any · a teacher survey or recommendation",
+      "of": "d3ff329e",
+      "at": [
+        "southlake-christian:guide.comparison.rows[5].cells.all"
+      ],
+      "t": "অনানুষ্ঠানিক রিপোর্ট কার্ড বা ট্রান্সক্রিপ্ট · থাকলে গত বছরের প্রমিত পরীক্ষার ফলাফল · একজন শিক্ষকের জরিপ বা সুপারিশ"
+    },
+    {
+      "text": "Interview and testing",
+      "of": "9819c3a5",
+      "at": [
+        "southlake-christian:guide.comparison.rows[6].label"
+      ],
+      "t": "সাক্ষাৎকার ও পরীক্ষা"
+    },
+    {
+      "text": "An interview may be required · testing may be required at any grade · the test is not named",
+      "of": "71ee777e",
+      "at": [
+        "southlake-christian:guide.comparison.rows[6].cells.all"
+      ],
+      "t": "সাক্ষাৎকার লাগতে পারে · যেকোনো শ্রেণিতে পরীক্ষা লাগতে পারে · টেস্টের নাম দেওয়া নেই"
+    },
+    {
+      "text": "$100 application fee, not refundable · no testing fee published · $500 enrollment fee for a new student (2026–27)",
+      "of": "dfa2e1bf",
+      "at": [
+        "southlake-christian:guide.comparison.rows[7].cells.all"
+      ],
+      "t": "$100 আবেদন ফি, ফেরতযোগ্য নয় · কোনো পরীক্ষা ফি প্রকাশিত নয় · নতুন শিক্ষার্থীর জন্য $500 ভর্তি ফি (2026–27)"
+    },
+    {
+      "text": "Current families",
+      "of": "e77ab66a",
+      "at": [
+        "southlake-christian:guide.comparison.rows[8].label"
+      ],
+      "t": "বর্তমান পরিবার"
+    },
+    {
+      "text": "Priority re-enrollment period January 1–31, 2027",
+      "of": "30207ec5",
+      "at": [
+        "southlake-christian:guide.comparison.rows[8].cells.all"
+      ],
+      "t": "অগ্রাধিকার পুনঃভর্তির সময়কাল 1–31 জানুয়ারি 2027"
+    },
+    {
+      "text": "13820 Hagers Ferry Road, Huntersville, NC 28078 · admissions@southlakechristian.org · 704-949-2216",
+      "of": "3de2f34d",
+      "at": [
+        "southlake-christian:guide.contacts.address"
+      ],
+      "t": "13820 Hagers Ferry Road, Huntersville, NC 28078 · admissions@southlakechristian.org · 704-949-2216"
+    },
+    {
+      "text": "704-949-2216 · admissions@southlakechristian.org · at the back of the Wilcox Building",
+      "of": "7884a7e1",
+      "at": [
+        "southlake-christian:guide.contacts.people[0].detail"
+      ],
+      "t": "704-949-2216 · admissions@southlakechristian.org · Wilcox Building-এর পেছন দিকে"
+    },
+    {
+      "text": "Admissions Director",
+      "of": "597e2239",
+      "at": [
+        "southlake-christian:guide.contacts.people[1].detail"
+      ],
+      "t": "ভর্তি পরিচালক"
+    },
+    {
+      "text": "Financial aid and tuition · 704-949-2221 · businessoffice@southlakechristian.org",
+      "of": "57b19a02",
+      "at": [
+        "southlake-christian:guide.contacts.people[2].detail"
+      ],
+      "t": "আর্থিক সহায়তা ও টিউশন · 704-949-2221 · businessoffice@southlakechristian.org"
+    },
+    {
+      "text": "Apply: the online application in your Admissions Portal, reached from southlakechristian.org · your checklist appears in the portal",
+      "of": "056990ca",
+      "at": [
+        "southlake-christian:guide.checklist.portalNote"
+      ],
+      "t": "আবেদন: আপনার ভর্তি পোর্টালে অনলাইন আবেদন, southlakechristian.org থেকে সেখানে যাওয়া যায় · আপনার চেকলিস্ট পোর্টালেই দেখা যায়"
+    },
+    {
+      "text": "Apply for financial aid through FACTS, after your SouthLake Christian application is complete.",
+      "of": "2f885e58",
+      "at": [
+        "southlake-christian:guide.checklist.aidPanel.items[0]"
+      ],
+      "t": "SouthLake Christian-এ আপনার ভর্তির আবেদন সম্পূর্ণ হওয়ার পর FACTS-এর মাধ্যমে আর্থিক সহায়তার জন্য আবেদন করুন।"
+    },
+    {
+      "text": "The school asks for aid applications by January 20, 2027. First-round decisions are released by March 15.",
+      "of": "e2b8275f",
+      "at": [
+        "southlake-christian:guide.checklist.aidPanel.items[1]"
+      ],
+      "t": "স্কুল সহায়তার আবেদন চায় 20 জানুয়ারি 2027-এর মধ্যে। প্রথম রাউন্ডের সিদ্ধান্ত প্রকাশ করা হয় 15 মার্চের মধ্যে।"
+    },
+    {
+      "text": "Apply for the NC Opportunity Scholarship too. The school requires it before it considers a family for aid.",
+      "of": "f6a0e5d9",
+      "at": [
+        "southlake-christian:guide.checklist.aidPanel.items[2]"
+      ],
+      "t": "NC Opportunity Scholarship-এর জন্যও আবেদন করুন। কোনো পরিবারকে সহায়তার জন্য বিবেচনা করার আগে স্কুল এটি আবশ্যিক করে।"
+    },
+    {
+      "text": "Admissions — 704-949-2216 · admissions@southlakechristian.org",
+      "of": "58c6d42b",
+      "at": [
+        "southlake-christian:guide.checklist.contactPanel.lines[0]"
+      ],
+      "t": "ভর্তি — 704-949-2216 · admissions@southlakechristian.org"
+    },
+    {
+      "text": "13820 Hagers Ferry Road, Huntersville, NC 28078",
+      "of": "be19e848",
+      "at": [
+        "southlake-christian:guide.checklist.contactPanel.lines[1]"
+      ],
+      "t": "13820 Hagers Ferry Road, Huntersville, NC 28078"
+    },
+    {
+      "text": "Lorie Lee, Admissions Director",
+      "of": "e703a84c",
+      "at": [
+        "southlake-christian:guide.checklist.contactPanel.lines[2]"
+      ],
+      "t": "Lorie Lee, ভর্তি পরিচালক"
+    },
+    {
+      "text": "Dates are the 2027–28 entry cycle as published on southlakechristian.org, retrieved December 27, 2026, from the school’s Application Process page. The $500 enrollment fee is from the 2026–27 tuition schedule. Cycle dates shift year to year, so check the live site before acting. Compiled by Charlotte School Compare; not affiliated with SouthLake Christian Academy.",
+      "of": "e274f0fe",
+      "at": [
+        "southlake-christian:guide.checklist.disclaimer"
+      ],
+      "t": "তারিখগুলো 2027–28 ভর্তি চক্রের, যেমনটি southlakechristian.org-এ প্রকাশিত; 27 ডিসেম্বর 2026-এ স্কুলের Application Process পাতা থেকে সংগৃহীত। $500 ভর্তি ফি 2026–27 টিউশন তালিকা থেকে নেওয়া। চক্রের তারিখ বছরে বছরে বদলায়, তাই পদক্ষেপ নেওয়ার আগে সরাসরি সাইটে যাচাই করুন। Charlotte School Compare কর্তৃক সংকলিত; SouthLake Christian Academy-র সঙ্গে সংযুক্ত নয়।"
+    },
+    {
       "text": "Pick your child's entry point and the guide personalizes: the steps in order, the 2027–28 deadlines, and the testing for that band — plus a printable checklist to take with you. The calendar breaks once, at Kindergarten→1; the test changes twice more inside the Grades 1–8 band.",
       "of": "dba916a3",
       "at": [
@@ -14074,15 +14943,6 @@
       "t": "আগের সময়সূচি · Montessori K থেকে WPPSI-IV"
     },
     {
-      "text": "priority application deadline",
-      "of": "f50462e1",
-      "at": [
-        "charlotte-prep:guide.bands[0].deadlines[0].label",
-        "charlotte-prep:guide.bands[1].deadlines[0].label"
-      ],
-      "t": "অগ্রাধিকার আবেদনের সময়সীমা"
-    },
-    {
       "text": "CAIS testing (Kindergarten) and teacher recommendations",
       "of": "f1191683",
       "at": [
@@ -14466,14 +15326,6 @@
         "charlotte-prep:guide.aid.text"
       ],
       "t": "টিউশন সহায়তা দেওয়া হয় **Kindergarten থেকে 8th grade পর্যন্ত**, **Clarity**-র মাধ্যমে। এটি দেওয়া হয় আর্থিক প্রয়োজন, পড়াশোনায় মেধা এবং শিক্ষার্থী স্কুলের সঙ্গে কতটা মানানসই, তার ভিত্তিতে। স্কুলের সহায়তার পাতায় দুটি সময়সীমার উল্লেখ আছে: **2 জানুয়ারি**, আর তার FAQ-তে **15 জানুয়ারি**। কোনোটির ওপর নির্ভর করার আগে **Director of Enrollment-এর কাছ থেকে তারিখটি নিশ্চিত করে নিন**। Pre-Primary, Primary ও TK সহায়তার যোগ্য নয়।"
-    },
-    {
-      "text": "Priority application deadline",
-      "of": "7b264681",
-      "at": [
-        "charlotte-prep:guide.comparison.rows[0].label"
-      ],
-      "t": "অগ্রাধিকার আবেদনের সময়সীমা"
     },
     {
       "text": "Feb 1, 2027 — testing and recommendations",

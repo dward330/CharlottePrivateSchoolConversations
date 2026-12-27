@@ -62,7 +62,9 @@
         "charlotte-latin:coverage.rows[2].dismissal",
         "charlotte-latin:coverage.rows[3].dismissal",
         "charlotte-country-day:coverage.rows[3].dismissal",
-        "covenant-day:coverage.rows[2].dismissal"
+        "covenant-day:coverage.rows[2].dismissal",
+        "southlake-christian:coverage.rows[2].dismissal",
+        "southlake-christian:coverage.rows[3].dismissal"
       ],
       "t": "uscita 3:10"
     },
@@ -91,6 +93,7 @@
         "charlotte-christian:coverage.summer.season",
         "cannon:coverage.summer.season",
         "gaston-day:coverage.summer.season",
+        "southlake-christian:coverage.summer.season",
         "trinity-episcopal:coverage.summer.season",
         "charlotte-prep:coverage.summer.season"
       ],
@@ -145,7 +148,8 @@
         "cannon:cost.fees[3].label",
         "carmel-christian:coverage.facts[4].label",
         "carmel-christian:cost.fees[4].label",
-        "gaston-day:coverage.facts[1].label"
+        "gaston-day:coverage.facts[1].label",
+        "southlake-christian:coverage.facts[2].label"
       ],
       "t": "Ritiro in ritardo"
     },
@@ -443,7 +447,8 @@
       "at": [
         "providence-day:cost.fees[4].value",
         "cannon:cost.fees[0].value",
-        "gaston-day:cost.fees[4].value"
+        "gaston-day:cost.fees[4].value",
+        "southlake-christian:cost.fees[3].value"
       ],
       "t": "$25"
     },
@@ -3519,7 +3524,8 @@
       "text": "$50",
       "of": "4d7cc3e6",
       "at": [
-        "charlotte-country-day:cost.fees[4].value"
+        "charlotte-country-day:cost.fees[4].value",
+        "southlake-christian:cost.fees[4].value"
       ],
       "t": "$50"
     },
@@ -3688,6 +3694,7 @@
       "of": "a3f22180",
       "at": [
         "charlotte-country-day:dayInside.words[0]",
+        "southlake-christian:dayInside.words[1]",
         "charlotte-prep:dayInside.words[1]"
       ],
       "t": "tempo per i compiti"
@@ -5390,7 +5397,8 @@
       "text": "dismissal 2:45",
       "of": "26ed0109",
       "at": [
-        "davidson-day:coverage.rows[0].dismissal"
+        "davidson-day:coverage.rows[0].dismissal",
+        "southlake-christian:coverage.rows[1].dismissal"
       ],
       "t": "uscita 2:45"
     },
@@ -7097,7 +7105,8 @@
       "text": "Registration",
       "of": "83988d98",
       "at": [
-        "gaston-day:coverage.facts[2].label"
+        "gaston-day:coverage.facts[2].label",
+        "southlake-christian:coverage.facts[3].label"
       ],
       "t": "Iscrizione"
     },
@@ -7177,7 +7186,8 @@
       "text": "36 school weeks",
       "of": "6584e6c5",
       "at": [
-        "gaston-day:cost.periodsLabel"
+        "gaston-day:cost.periodsLabel",
+        "southlake-christian:cost.periodsLabel"
       ],
       "t": "36 settimane scolastiche"
     },
@@ -7547,7 +7557,8 @@
       "text": "snack",
       "of": "ae0af9ed",
       "at": [
-        "gaston-day:dayInside.words[4]"
+        "gaston-day:dayInside.words[4]",
+        "southlake-christian:dayInside.words[0]"
       ],
       "t": "merenda"
     },
@@ -7806,6 +7817,601 @@
         "gaston-day:verdict.checklist[8]"
       ],
       "t": "In che modo la fascia 5th–8th è sorvegliata diversamente dalla fascia Preschool–4th?"
+    },
+    {
+      "text": "After School Care covers junior kindergarten through 6th grade. It runs until 6:00 p.m. Monday to Thursday and 5:30 p.m. on Friday.",
+      "of": "142aae2a",
+      "at": [
+        "southlake-christian:coverage.headline"
+      ],
+      "t": "L’After School Care copre dalla junior kindergarten alla 6ª classe. Resta aperto fino alle 6:00 p.m. dal lunedì al giovedì e fino alle 5:30 p.m. il venerdì."
+    },
+    {
+      "text": "Children join at their own dismissal: 2:30 for JK–2, 2:45 for grades 3–5 and 3:10 for grade 6.",
+      "of": "2a39a022",
+      "at": [
+        "southlake-christian:coverage.subhead"
+      ],
+      "t": "I bambini entrano all’orario di uscita della propria classe: 2:30 per JK–2, 2:45 per le classi 3–5 e 3:10 per la classe 6."
+    },
+    {
+      "text": "The rates shown are from the school’s 2026–27 New Family Guide. The program’s own page prices care by enrollment plan and prints no figure.",
+      "of": "f163c10c",
+      "at": [
+        "southlake-christian:coverage.basisNote"
+      ],
+      "t": "Le tariffe mostrate vengono dalla New Family Guide 2026–27 della scuola. La pagina del programma stesso fa dipendere il prezzo dal piano di iscrizione e non riporta alcuna cifra."
+    },
+    {
+      "text": "dismissal 2:30",
+      "of": "3bf3dddd",
+      "at": [
+        "southlake-christian:coverage.rows[0].dismissal",
+        "charlotte-prep:coverage.rows[1].dismissal"
+      ],
+      "t": "uscita alle 2:30"
+    },
+    {
+      "text": "After School Care · $10 an hour or $20 a day",
+      "of": "b8babe27",
+      "at": [
+        "southlake-christian:coverage.rows[0].flatLabel",
+        "southlake-christian:coverage.rows[1].flatLabel",
+        "southlake-christian:coverage.rows[2].flatLabel"
+      ],
+      "t": "After School Care · $10 all’ora o $20 al giorno"
+    },
+    {
+      "text": "Summer is a separate program: half-day camps for eight weeks, with two extra hours of care, from 8 to 9 a.m. and from 4 to 5 p.m. See the Summer Programs area.",
+      "of": "6b11ae6b",
+      "at": [
+        "southlake-christian:coverage.summer.text"
+      ],
+      "t": "L’estate è un programma separato: campi di mezza giornata per otto settimane, con due ore aggiuntive di assistenza, dalle 8 alle 9 a.m. e dalle 4 alle 5 p.m. Si veda l’area Programmi estivi."
+    },
+    {
+      "text": "Fridays",
+      "of": "247110f3",
+      "at": [
+        "southlake-christian:coverage.facts[0].label"
+      ],
+      "t": "Il venerdì"
+    },
+    {
+      "text": "Care ends at **5:30 p.m. on Friday**, half an hour earlier than the other four days.",
+      "of": "1cc065fd",
+      "at": [
+        "southlake-christian:coverage.facts[0].text"
+      ],
+      "t": "L’assistenza finisce alle **5:30 p.m. il venerdì**, mezz’ora prima rispetto agli altri quattro giorni."
+    },
+    {
+      "text": "Where",
+      "of": "91dad0f8",
+      "at": [
+        "southlake-christian:coverage.facts[1].label"
+      ],
+      "t": "Dove"
+    },
+    {
+      "text": "Children check in between 2:30 and 3:10 p.m., by grade, in the **lower level of Hampton Hall**. A color card outside the hall shows where to pick up: the Hampton Hall basement, the playground, the Wilcox gym or the athletic field.",
+      "of": "8b17b74b",
+      "at": [
+        "southlake-christian:coverage.facts[1].text"
+      ],
+      "t": "I bambini si registrano tra le 2:30 e le 3:10 p.m., a seconda della classe, al **piano inferiore di Hampton Hall**. Un cartellino colorato fuori dall’edificio indica dove ritirarli: il seminterrato di Hampton Hall, il parco giochi, la palestra Wilcox o il campo sportivo."
+    },
+    {
+      "text": "**$25 per student** for a pickup after the 6:00 p.m. close. From the **third** late pickup, the fee is **$50** each time.",
+      "of": "1dc77af6",
+      "at": [
+        "southlake-christian:coverage.facts[2].text"
+      ],
+      "t": "**$25 per studente** per un ritiro dopo la chiusura delle 6:00 p.m. Dal **terzo** ritiro in ritardo, la tariffa è di **$50** ogni volta."
+    },
+    {
+      "text": "Through the After School Care form in the **FACTS Family Portal**. Families pick an enrollment plan and the days they expect to use. Registration stays open all year, and enrollment continues until a family sends in the withdrawal form.",
+      "of": "0e29bbb9",
+      "at": [
+        "southlake-christian:coverage.facts[3].text"
+      ],
+      "t": "Tramite il modulo After School Care nel **FACTS Family Portal**. Le famiglie scelgono un piano di iscrizione e i giorni che prevedono di usare. Le iscrizioni restano aperte tutto l’anno, e l’iscrizione continua finché la famiglia non invia il modulo di ritiro."
+    },
+    {
+      "text": "Changing days",
+      "of": "9c86e719",
+      "at": [
+        "southlake-christian:coverage.facts[4].label"
+      ],
+      "t": "Cambiare i giorni"
+    },
+    {
+      "text": "Email the director **at least 5 days ahead**. Changes depend on space. Chosen days cannot be traded, and the school gives no refund or credit for a missed day, sick days included.",
+      "of": "a873fdaf",
+      "at": [
+        "southlake-christian:coverage.facts[4].text"
+      ],
+      "t": "Scrivi un’e-mail alla direzione del programma **almeno 5 giorni prima**. I cambi dipendono dai posti. I giorni scelti non si possono scambiare, e la scuola non dà rimborsi o crediti per un giorno saltato, compresi i giorni di malattia."
+    },
+    {
+      "text": "School breaks",
+      "of": "8c46a937",
+      "at": [
+        "southlake-christian:coverage.facts[5].label"
+      ],
+      "t": "Vacanze scolastiche"
+    },
+    {
+      "text": "Care runs on school days only. It is closed on teacher workdays and during fall, Christmas and Easter breaks. Child care for a teacher workday is offered through the school calendar when it is scheduled.",
+      "of": "8b721ff7",
+      "at": [
+        "southlake-christian:coverage.facts[5].text"
+      ],
+      "t": "L’assistenza c’è solo nei giorni di scuola. È chiusa nei giorni di lavoro dei docenti e durante le vacanze d’autunno, di Natale e di Pasqua. L’assistenza ai bambini per un giorno di lavoro dei docenti viene offerta tramite il calendario della scuola quando è in programma."
+    },
+    {
+      "text": "Not picked up at carline",
+      "of": "15e99eec",
+      "at": [
+        "southlake-christian:coverage.facts[6].label"
+      ],
+      "t": "Non ritirato alla fila delle auto (carline)"
+    },
+    {
+      "text": "A JK–6 student still waiting at **3:25 p.m.** is taken to After School Care. Students in grades 7–12 may wait in the pavilion.",
+      "of": "cc47d439",
+      "at": [
+        "southlake-christian:coverage.facts[6].text"
+      ],
+      "t": "Uno studente di JK–6 che aspetta ancora alle **3:25 p.m.** viene accompagnato all’After School Care. Gli studenti delle classi 7–12 possono aspettare nel padiglione."
+    },
+    {
+      "text": "Contact",
+      "of": "73ac94c3",
+      "at": [
+        "southlake-christian:coverage.facts[7].label"
+      ],
+      "t": "Contatto"
+    },
+    {
+      "text": "**Katy Manson**, Director of After-School & Enrichment Programs: (704) 200-5745, kmanson@southlakechristian.org.",
+      "of": "1db2d148",
+      "at": [
+        "southlake-christian:coverage.facts[7].text"
+      ],
+      "t": "**Katy Manson**, Director of After-School & Enrichment Programs (responsabile dei programmi doposcuola e di arricchimento): (704) 200-5745, kmanson@southlakechristian.org."
+    },
+    {
+      "text": "No care for grades 7–12",
+      "of": "cf59d5b5",
+      "at": [
+        "southlake-christian:coverage.facts[8].label"
+      ],
+      "t": "Nessuna assistenza per le classi 7–12"
+    },
+    {
+      "text": "The program covers **junior kindergarten through 6th grade only**. The school publishes no after-school care for grades 7–12.",
+      "of": "c347313c",
+      "at": [
+        "southlake-christian:coverage.facts[8].text"
+      ],
+      "t": "Il programma copre **solo dalla junior kindergarten alla 6ª classe**. La scuola non pubblica alcuna assistenza doposcuola per le classi 7–12."
+    },
+    {
+      "text": "After School Care costs $10 an hour or $20 a day, with 10% off for siblings.",
+      "of": "5ea76343",
+      "at": [
+        "southlake-christian:cost.headline"
+      ],
+      "t": "L’After School Care costa $10 all’ora o $20 al giorno, con il 10% di sconto per i fratelli."
+    },
+    {
+      "text": "Five afternoons at the daily rate come to $100 a week. The school publishes no weekly, monthly or yearly price.",
+      "of": "1a4262f7",
+      "at": [
+        "southlake-christian:cost.subhead"
+      ],
+      "t": "Cinque pomeriggi alla tariffa giornaliera fanno $100 alla settimana. La scuola non pubblica un prezzo settimanale, mensile o annuale."
+    },
+    {
+      "text": "Daily rate · JK–6",
+      "of": "466d3749",
+      "at": [
+        "southlake-christian:cost.rows[0].label"
+      ],
+      "t": "Tariffa giornaliera · JK–6"
+    },
+    {
+      "text": "Daily rate · JK–6 · $20 a day",
+      "of": "97a016a3",
+      "at": [
+        "southlake-christian:cost.rows[0].panelLabel"
+      ],
+      "t": "Tariffa giornaliera · JK–6 · $20 al giorno"
+    },
+    {
+      "text": "Hourly rate · one hour a day",
+      "of": "e37b6392",
+      "at": [
+        "southlake-christian:cost.rows[1].label"
+      ],
+      "t": "Tariffa oraria · un’ora al giorno"
+    },
+    {
+      "text": "Hourly rate · JK–6 · one hour a day at $10",
+      "of": "27673973",
+      "at": [
+        "southlake-christian:cost.rows[1].panelLabel"
+      ],
+      "t": "Tariffa oraria · JK–6 · un’ora al giorno a $10"
+    },
+    {
+      "text": "Which rate costs less depends on pickup time",
+      "of": "f13664a4",
+      "at": [
+        "southlake-christian:cost.aside.title"
+      ],
+      "t": "La tariffa più conveniente dipende dall’orario di ritiro"
+    },
+    {
+      "text": "At $10 an hour, two hours cost the same as the $20 daily rate. A child picked up within the first hour pays less by the hour. A child who stays longer than two hours pays less by the day. The school does not say how part of an hour is billed.",
+      "of": "be3db804",
+      "at": [
+        "southlake-christian:cost.aside.text"
+      ],
+      "t": "A $10 all’ora, due ore costano quanto la tariffa giornaliera di $20. Per un bambino ritirato entro la prima ora si paga meno a ore. Per un bambino che resta più di due ore si paga meno a giornata. La scuola non dice come viene addebitata una frazione di ora."
+    },
+    {
+      "text": "Daily rate",
+      "of": "9efab828",
+      "at": [
+        "southlake-christian:cost.fees[0].label"
+      ],
+      "t": "Tariffa giornaliera"
+    },
+    {
+      "text": "$20/day",
+      "of": "963ce750",
+      "at": [
+        "southlake-christian:cost.fees[0].value"
+      ],
+      "t": "$20/giorno"
+    },
+    {
+      "text": "Hourly rate, per student",
+      "of": "945273de",
+      "at": [
+        "southlake-christian:cost.fees[1].label"
+      ],
+      "t": "Tariffa oraria, per studente"
+    },
+    {
+      "text": "$10/hour",
+      "of": "be31b121",
+      "at": [
+        "southlake-christian:cost.fees[1].value"
+      ],
+      "t": "$10/ora"
+    },
+    {
+      "text": "Sibling discount, all after care programs",
+      "of": "0f54808b",
+      "at": [
+        "southlake-christian:cost.fees[2].label"
+      ],
+      "t": "Sconto per fratelli, tutti i programmi di assistenza doposcuola"
+    },
+    {
+      "text": "10%",
+      "of": "5433b6b3",
+      "at": [
+        "southlake-christian:cost.fees[2].value"
+      ],
+      "t": "10%"
+    },
+    {
+      "text": "Late pickup after 6:00 p.m., per student",
+      "of": "3fbebecc",
+      "at": [
+        "southlake-christian:cost.fees[3].label"
+      ],
+      "t": "Ritiro in ritardo dopo le 6:00 p.m., per studente"
+    },
+    {
+      "text": "Late pickup, from the third time",
+      "of": "dcc855fa",
+      "at": [
+        "southlake-christian:cost.fees[4].label"
+      ],
+      "t": "Ritiro in ritardo, dalla terza volta"
+    },
+    {
+      "text": "This page assumes a 36-week school year so schools can be compared. SouthLake does not publish that figure. Its tuition page lists the After School Program at $0 to $420 and does not say what period that covers. The program’s page names a Flexible Plan and a Semester Commitment Plan, and their prices are on the registration form in the Family Portal. Registration is not eligible for a refund.",
+      "of": "02460ab1",
+      "at": [
+        "southlake-christian:cost.fees[5].label"
+      ],
+      "t": "Questa pagina presuppone un anno scolastico di 36 settimane per poter confrontare le scuole. SouthLake non pubblica questa cifra. La sua pagina delle rette indica l’After School Program da $0 a $420 e non dice quale periodo copra. La pagina del programma nomina un Flexible Plan e un Semester Commitment Plan, i cui prezzi sono sul modulo di iscrizione nel Family Portal. L’iscrizione non è rimborsabile."
+    },
+    {
+      "text": "Read 2026-12-27. $10 an hour and $20 a day are from the 2026–27 New Family Guide (published Aug 10, 2026), p. 37; the live After the Academics page prints no rate. The 36-week multiplier is our assumption. The tuition page’s $420 has no period.",
+      "of": "53aa2c93",
+      "at": [
+        "southlake-christian:cost.flags[0].text"
+      ],
+      "t": "Letto il 2026-12-27. I $10 all’ora e i $20 al giorno vengono dalla New Family Guide 2026–27 (pubblicata il 10 agosto 2026), p. 37; la pagina attiva After the Academics non riporta alcuna tariffa. Il moltiplicatore di 36 settimane è una nostra ipotesi. I $420 della pagina delle rette non hanno un periodo."
+    },
+    {
+      "text": "The school does not publish the price of its Flexible Plan or its Semester Commitment Plan, a weekly or yearly total, or how part of an hour is billed.",
+      "of": "074fac98",
+      "at": [
+        "southlake-christian:cost.flags[1].text"
+      ],
+      "t": "La scuola non pubblica il prezzo del suo Flexible Plan o del suo Semester Commitment Plan, un totale settimanale o annuale, né come viene addebitata una frazione di ora."
+    },
+    {
+      "text": "A snack, homework time on some days, then games, activities and free play until pickup.",
+      "of": "a5e3d917",
+      "at": [
+        "southlake-christian:dayInside.headline"
+      ],
+      "t": "Una merenda, tempo per i compiti in alcuni giorni, poi giochi, attività e gioco libero fino al ritiro."
+    },
+    {
+      "text": "The school describes the afternoon and publishes no clock schedule for it.",
+      "of": "dcf99ae7",
+      "at": [
+        "southlake-christian:dayInside.subhead"
+      ],
+      "t": "La scuola descrive il pomeriggio e non pubblica un programma con gli orari."
+    },
+    {
+      "text": "games and activities",
+      "of": "3714c2b6",
+      "at": [
+        "southlake-christian:dayInside.words[2]"
+      ],
+      "t": "giochi e attività"
+    },
+    {
+      "text": "free play",
+      "of": "87ffb257",
+      "at": [
+        "southlake-christian:dayInside.words[3]"
+      ],
+      "t": "gioco libero"
+    },
+    {
+      "text": "sports",
+      "of": "209a72ba",
+      "at": [
+        "southlake-christian:dayInside.words[4]"
+      ],
+      "t": "sport"
+    },
+    {
+      "text": "home-like atmosphere",
+      "of": "e65ec322",
+      "at": [
+        "southlake-christian:dayInside.words[5]"
+      ],
+      "t": "atmosfera di casa"
+    },
+    {
+      "text": "Part-time and full-time staff supervise the children. Every child gets a snack, and there is a set time for homework on designated days, with materials and a place to focus. The rest of the afternoon is games, sports, activities and free play. The school says its goal is a warm, home-like place for every child.",
+      "of": "9a958080",
+      "at": [
+        "southlake-christian:dayInside.wordsText"
+      ],
+      "t": "Personale a tempo parziale e a tempo pieno sorveglia i bambini. Ogni bambino riceve una merenda, e nei giorni designati c’è un tempo fisso per i compiti, con i materiali e un posto per concentrarsi. Il resto del pomeriggio è fatto di giochi, sport, attività e gioco libero. La scuola dice che il suo obiettivo è un luogo accogliente, come a casa, per ogni bambino."
+    },
+    {
+      "text": "The school also runs **Student Enrichment Programs** after school, led by its own faculty and staff. Unless a program says otherwise, each meets from **3:30 to 5:00 p.m.** on its own day. The school’s examples include Jr. Eagle Flag Football, Bible Journaling, SouthLake Christian Sisterhood and Musical Theatre. Families sign up on a separate form in the FACTS Family Portal, during sign-up periods through the year. That form lists each program’s grades, days, instructor and fee. Program fees are not refunded once a family registers.",
+      "of": "5698505c",
+      "at": [
+        "southlake-christian:dayInside.catalogIntro"
+      ],
+      "t": "La scuola organizza anche **Student Enrichment Programs** (programmi di arricchimento) dopo la scuola, guidati dai propri docenti e dal proprio personale. Salvo diversa indicazione, ciascuno si tiene dalle **3:30 alle 5:00 p.m.** nel proprio giorno. Gli esempi della scuola comprendono Jr. Eagle Flag Football, Bible Journaling, SouthLake Christian Sisterhood e Musical Theatre. Le famiglie si iscrivono con un modulo separato nel FACTS Family Portal, nei periodi di iscrizione durante l’anno. Quel modulo elenca classi, giorni, istruttore e quota di ogni programma. Le quote dei programmi non vengono rimborsate una volta che la famiglia si è iscritta."
+    },
+    {
+      "text": "The school names a few enrichment programs but posts no public list of them, with their days, grades or fees. That list is on the registration form in the Family Portal, so there is no catalog here.",
+      "of": "af0116dd",
+      "at": [
+        "southlake-christian:dayInside.flags[0].text"
+      ],
+      "t": "La scuola nomina alcuni programmi di arricchimento ma non ne pubblica un elenco con giorni, classi o quote. Quell’elenco è sul modulo di iscrizione nel Family Portal, quindi qui non c’è un catalogo."
+    },
+    {
+      "text": "The school does not publish a clock schedule for the afternoon, a staff-to-child ratio or how many children the program takes.",
+      "of": "b1e5de3a",
+      "at": [
+        "southlake-christian:dayInside.flags[1].text"
+      ],
+      "t": "La scuola non pubblica un programma del pomeriggio con gli orari, un rapporto personale-bambini o quanti bambini accoglie il programma."
+    },
+    {
+      "text": "Care to 6:00 p.m. for JK through 6th grade, with simple hourly and daily rates.",
+      "of": "24df64ec",
+      "at": [
+        "southlake-christian:verdict.headline"
+      ],
+      "t": "Assistenza fino alle 6:00 p.m. dalla JK alla 6ª classe, con semplici tariffe orarie e giornaliere."
+    },
+    {
+      "text": "Ask what each enrollment plan costs, and plan for the earlier Friday close.",
+      "of": "a44bdfeb",
+      "at": [
+        "southlake-christian:verdict.subhead"
+      ],
+      "t": "Chiedi quanto costa ciascun piano di iscrizione, e tieni conto della chiusura anticipata del venerdì."
+    },
+    {
+      "text": "**Care runs to 6:00 p.m.** Monday to Thursday, for junior kindergarten through 6th grade.",
+      "of": "ff4e6249",
+      "at": [
+        "southlake-christian:verdict.strengths[0]"
+      ],
+      "t": "**L’assistenza dura fino alle 6:00 p.m.** dal lunedì al giovedì, dalla junior kindergarten alla 6ª classe."
+    },
+    {
+      "text": "**It starts at each grade’s own dismissal**, from 2:30 p.m. for JK–2, so there is no gap to cover.",
+      "of": "f1eeb6df",
+      "at": [
+        "southlake-christian:verdict.strengths[1]"
+      ],
+      "t": "**Inizia all’uscita di ogni classe**, dalle 2:30 p.m. per JK–2, quindi non c’è un intervallo da coprire."
+    },
+    {
+      "text": "**The school gives two simple rates**: $10 an hour or $20 a day, with 10% off for siblings.",
+      "of": "de65829a",
+      "at": [
+        "southlake-christian:verdict.strengths[2]"
+      ],
+      "t": "**La scuola indica due tariffe semplici**: $10 all’ora o $20 al giorno, con il 10% di sconto per i fratelli."
+    },
+    {
+      "text": "**Registration stays open all year.** A family can join at any point in the year.",
+      "of": "0881dcbf",
+      "at": [
+        "southlake-christian:verdict.strengths[3]"
+      ],
+      "t": "**Le iscrizioni restano aperte tutto l’anno.** Una famiglia può entrare in qualsiasi momento dell’anno."
+    },
+    {
+      "text": "**Homework has a set time** on designated days, and every child gets a snack.",
+      "of": "e4760963",
+      "at": [
+        "southlake-christian:verdict.strengths[4]"
+      ],
+      "t": "**I compiti hanno un tempo fisso** nei giorni designati, e ogni bambino riceve una merenda."
+    },
+    {
+      "text": "**Enrichment programs run beside care**, led by the school’s own faculty and staff.",
+      "of": "4d4211dd",
+      "at": [
+        "southlake-christian:verdict.strengths[5]"
+      ],
+      "t": "**I programmi di arricchimento si affiancano all’assistenza**, guidati dai docenti e dal personale della scuola."
+    },
+    {
+      "text": "**Friday pickup is by 5:30 p.m.**, half an hour earlier than the other days.",
+      "of": "610e28e1",
+      "at": [
+        "southlake-christian:verdict.watchouts[0]"
+      ],
+      "t": "**Il venerdì il ritiro è entro le 5:30 p.m.**, mezz’ora prima rispetto agli altri giorni."
+    },
+    {
+      "text": "**The plan prices are not public.** The program page names a Flexible Plan and a Semester Commitment Plan, with prices on the Family Portal form.",
+      "of": "9fb6a9f6",
+      "at": [
+        "southlake-christian:verdict.watchouts[1]"
+      ],
+      "t": "**I prezzi dei piani non sono pubblici.** La pagina del programma nomina un Flexible Plan e un Semester Commitment Plan, con i prezzi sul modulo del Family Portal."
+    },
+    {
+      "text": "**Late fees climb.** $25 per student after closing, then $50 each time from the third late pickup.",
+      "of": "753d3387",
+      "at": [
+        "southlake-christian:verdict.watchouts[2]"
+      ],
+      "t": "**Le tariffe per il ritardo aumentano.** $25 per studente dopo la chiusura, poi $50 ogni volta dal terzo ritiro in ritardo."
+    },
+    {
+      "text": "**No refunds or credits for missed days**, sick days included, and chosen days cannot be traded.",
+      "of": "caf305f4",
+      "at": [
+        "southlake-christian:verdict.watchouts[3]"
+      ],
+      "t": "**Nessun rimborso o credito per i giorni saltati**, compresi i giorni di malattia, e i giorni scelti non si possono scambiare."
+    },
+    {
+      "text": "**No care on school breaks or teacher workdays**, unless the school schedules a child care day.",
+      "of": "fd3d579e",
+      "at": [
+        "southlake-christian:verdict.watchouts[4]"
+      ],
+      "t": "**Nessuna assistenza durante le vacanze scolastiche o nei giorni di lavoro dei docenti**, a meno che la scuola non programmi un giorno di assistenza ai bambini."
+    },
+    {
+      "text": "**No care for grades 7–12.** The program ends at 6th grade.",
+      "of": "a758fae6",
+      "at": [
+        "southlake-christian:verdict.watchouts[5]"
+      ],
+      "t": "**Nessuna assistenza per le classi 7–12.** Il programma finisce con la 6ª classe."
+    },
+    {
+      "text": "What do the Flexible Plan and the Semester Commitment Plan each cost?",
+      "of": "7e8ad53a",
+      "at": [
+        "southlake-christian:verdict.checklist[0]"
+      ],
+      "t": "Quanto costano il Flexible Plan e il Semester Commitment Plan?"
+    },
+    {
+      "text": "Are $10 an hour and $20 a day still the rates, and how do you bill part of an hour?",
+      "of": "ee52951d",
+      "at": [
+        "southlake-christian:verdict.checklist[1]"
+      ],
+      "t": "Le tariffe sono ancora $10 all’ora e $20 al giorno, e come addebitate una frazione di ora?"
+    },
+    {
+      "text": "Your tuition page lists the After School Program at $0 to $420. Is that per month, per semester or per year?",
+      "of": "bb49ec5e",
+      "at": [
+        "southlake-christian:verdict.checklist[2]"
+      ],
+      "t": "La vostra pagina delle rette indica l’After School Program da $0 a $420. È al mese, a semestre o all’anno?"
+    },
+    {
+      "text": "Does care end at 5:30 p.m. every Friday? Your admissions FAQ says 6:00 p.m. Monday through Friday.",
+      "of": "d9821119",
+      "at": [
+        "southlake-christian:verdict.checklist[3]"
+      ],
+      "t": "L’assistenza finisce alle 5:30 p.m. ogni venerdì? Le vostre FAQ sulle ammissioni dicono 6:00 p.m. dal lunedì al venerdì."
+    },
+    {
+      "text": "Does the late fee start at 5:30 p.m. on a Friday?",
+      "of": "2803bb4b",
+      "at": [
+        "southlake-christian:verdict.checklist[4]"
+      ],
+      "t": "Il venerdì la tariffa per il ritardo parte dalle 5:30 p.m.?"
+    },
+    {
+      "text": "How many children does one adult supervise, and how many children are usually there at 5:30?",
+      "of": "562042b2",
+      "at": [
+        "southlake-christian:verdict.checklist[5]"
+      ],
+      "t": "Quanti bambini sorveglia un adulto, e quanti bambini ci sono di solito alle 5:30?"
+    },
+    {
+      "text": "Which enrichment programs run this semester, on which days, and what does each cost?",
+      "of": "84d8606b",
+      "at": [
+        "southlake-christian:verdict.checklist[6]"
+      ],
+      "t": "Quali programmi di arricchimento sono attivi in questo semestre, in quali giorni, e quanto costa ciascuno?"
+    },
+    {
+      "text": "Can a child move between After School Care and an enrichment program on the same afternoon?",
+      "of": "49f6793c",
+      "at": [
+        "southlake-christian:verdict.checklist[7]"
+      ],
+      "t": "Un bambino può passare dall’After School Care a un programma di arricchimento, o viceversa, nello stesso pomeriggio?"
+    },
+    {
+      "text": "On which teacher workdays will you offer child care, and what does it cost?",
+      "of": "872b93a2",
+      "at": [
+        "southlake-christian:verdict.checklist[8]"
+      ],
+      "t": "In quali giorni di lavoro dei docenti offrirete assistenza ai bambini, e quanto costa?"
     },
     {
       "text": "One K–8 program, Trinity Extended Day, runs from dismissal to 6:00 p.m. at one monthly rate: $380, or $355 for each additional sibling.",
@@ -8292,14 +8898,6 @@
         "charlotte-prep:coverage.rows[0].flatLabel"
       ],
       "t": "Extended Day · 12:00–5:30 · $5,900/yr"
-    },
-    {
-      "text": "dismissal 2:30",
-      "of": "3bf3dddd",
-      "at": [
-        "charlotte-prep:coverage.rows[1].dismissal"
-      ],
-      "t": "uscita alle 2:30"
     },
     {
       "text": "TK Extended Day · 2:30–5:30 · $2,700/yr",

@@ -54,7 +54,9 @@
         "charlotte-latin:coverage.rows[2].dismissal",
         "charlotte-latin:coverage.rows[3].dismissal",
         "charlotte-country-day:coverage.rows[3].dismissal",
-        "covenant-day:coverage.rows[2].dismissal"
+        "covenant-day:coverage.rows[2].dismissal",
+        "southlake-christian:coverage.rows[2].dismissal",
+        "southlake-christian:coverage.rows[3].dismissal"
       ]
     },
     {
@@ -80,6 +82,7 @@
         "charlotte-christian:coverage.summer.season",
         "cannon:coverage.summer.season",
         "gaston-day:coverage.summer.season",
+        "southlake-christian:coverage.summer.season",
         "trinity-episcopal:coverage.summer.season",
         "charlotte-prep:coverage.summer.season"
       ]
@@ -128,7 +131,8 @@
         "cannon:cost.fees[3].label",
         "carmel-christian:coverage.facts[4].label",
         "carmel-christian:cost.fees[4].label",
-        "gaston-day:coverage.facts[1].label"
+        "gaston-day:coverage.facts[1].label",
+        "southlake-christian:coverage.facts[2].label"
       ]
     },
     {
@@ -390,7 +394,8 @@
       "at": [
         "providence-day:cost.fees[4].value",
         "cannon:cost.fees[0].value",
-        "gaston-day:cost.fees[4].value"
+        "gaston-day:cost.fees[4].value",
+        "southlake-christian:cost.fees[3].value"
       ]
     },
     {
@@ -3090,7 +3095,8 @@
       "t": "$50",
       "of": "4d7cc3e6",
       "at": [
-        "charlotte-country-day:cost.fees[4].value"
+        "charlotte-country-day:cost.fees[4].value",
+        "southlake-christian:cost.fees[4].value"
       ]
     },
     {
@@ -3238,6 +3244,7 @@
       "of": "a3f22180",
       "at": [
         "charlotte-country-day:dayInside.words[0]",
+        "southlake-christian:dayInside.words[1]",
         "charlotte-prep:dayInside.words[1]"
       ]
     },
@@ -4730,7 +4737,8 @@
       "t": "lekòl kase 2:45",
       "of": "26ed0109",
       "at": [
-        "davidson-day:coverage.rows[0].dismissal"
+        "davidson-day:coverage.rows[0].dismissal",
+        "southlake-christian:coverage.rows[1].dismissal"
       ]
     },
     {
@@ -6225,7 +6233,8 @@
       "t": "Enskripsyon",
       "of": "83988d98",
       "at": [
-        "gaston-day:coverage.facts[2].label"
+        "gaston-day:coverage.facts[2].label",
+        "southlake-christian:coverage.facts[3].label"
       ]
     },
     {
@@ -6295,7 +6304,8 @@
       "t": "36 semèn eskolè",
       "of": "6584e6c5",
       "at": [
-        "gaston-day:cost.periodsLabel"
+        "gaston-day:cost.periodsLabel",
+        "southlake-christian:cost.periodsLabel"
       ]
     },
     {
@@ -6619,7 +6629,8 @@
       "t": "goute",
       "of": "ae0af9ed",
       "at": [
-        "gaston-day:dayInside.words[4]"
+        "gaston-day:dayInside.words[4]",
+        "southlake-christian:dayInside.words[0]"
       ]
     },
     {
@@ -6844,6 +6855,527 @@
       "of": "88b837f1",
       "at": [
         "gaston-day:verdict.checklist[8]"
+      ]
+    },
+    {
+      "t": "After School Care kouvri depi Junior Kindergarten rive nan 6yèm ane. Li mache jiska 6:00 p.m. lendi rive jedi ak 5:30 p.m. vandredi.",
+      "of": "142aae2a",
+      "at": [
+        "southlake-christian:coverage.headline"
+      ]
+    },
+    {
+      "t": "Timoun yo antre lè klas pa yo lage: 2:30 pou JK–2, 2:45 pou klas 3–5 ak 3:10 pou klas 6.",
+      "of": "2a39a022",
+      "at": [
+        "southlake-christian:coverage.subhead"
+      ]
+    },
+    {
+      "t": "Tarif ki parèt yo soti nan New Family Guide 2026–27 lekòl la. Pwòp paj pwogram nan fikse pri swen an pa plan enskripsyon epi li pa enprime okenn chif.",
+      "of": "f163c10c",
+      "at": [
+        "southlake-christian:coverage.basisNote"
+      ]
+    },
+    {
+      "t": "lekòl lage a 2:30",
+      "of": "3bf3dddd",
+      "at": [
+        "southlake-christian:coverage.rows[0].dismissal",
+        "charlotte-prep:coverage.rows[1].dismissal"
+      ]
+    },
+    {
+      "t": "After School Care · $10 pa èdtan oswa $20 pa jou",
+      "of": "b8babe27",
+      "at": [
+        "southlake-christian:coverage.rows[0].flatLabel",
+        "southlake-christian:coverage.rows[1].flatLabel",
+        "southlake-christian:coverage.rows[2].flatLabel"
+      ]
+    },
+    {
+      "t": "Ete a se yon pwogram apa: kan demi jounen pandan uit semèn, ak de èdtan swen anplis, 8 a 9 a.m. ak 4 a 5 p.m. Gade zòn Pwogram Ete a.",
+      "of": "6b11ae6b",
+      "at": [
+        "southlake-christian:coverage.summer.text"
+      ]
+    },
+    {
+      "t": "Vandredi",
+      "of": "247110f3",
+      "at": [
+        "southlake-christian:coverage.facts[0].label"
+      ]
+    },
+    {
+      "t": "Swen an fini a **5:30 p.m. lè vandredi**, demi èdtan pi bonè pase kat lòt jou yo.",
+      "of": "1cc065fd",
+      "at": [
+        "southlake-christian:coverage.facts[0].text"
+      ]
+    },
+    {
+      "t": "Ki kote",
+      "of": "91dad0f8",
+      "at": [
+        "southlake-christian:coverage.facts[1].label"
+      ]
+    },
+    {
+      "t": "Timoun yo anrejistre ant 2:30 ak 3:10 p.m., pa klas, nan **nivo anba Hampton Hall**. Yon kat koulè deyò sal la montre ki kote pou vin chèche yo: sousòl Hampton Hall, lakou rekreyasyon an, jimnaz Wilcox la oswa teren espò a.",
+      "of": "8b17b74b",
+      "at": [
+        "southlake-christian:coverage.facts[1].text"
+      ]
+    },
+    {
+      "t": "**$25 pou chak elèv** si ou vin chèche l apre lè fèmti a, 6:00 p.m. Apati **twazyèm** fwa ou an reta, frè a se **$50** chak fwa.",
+      "of": "1dc77af6",
+      "at": [
+        "southlake-christian:coverage.facts[2].text"
+      ]
+    },
+    {
+      "t": "Atravè fòm After School Care la nan **FACTS Family Portal**. Fanmi yo chwazi yon plan enskripsyon ak jou yo panse y ap sèvi. Enskripsyon rete louvri tout ane a, epi li kontinye jiskaske yon fanmi voye fòm pou retire timoun nan.",
+      "of": "0e29bbb9",
+      "at": [
+        "southlake-christian:coverage.facts[3].text"
+      ]
+    },
+    {
+      "t": "Chanje jou",
+      "of": "9c86e719",
+      "at": [
+        "southlake-christian:coverage.facts[4].label"
+      ]
+    },
+    {
+      "t": "Voye yon imèl bay direktè a **omwen 5 jou davans**. Chanjman yo depann de plas ki genyen. Ou pa ka twoke jou ou chwazi yo, epi lekòl la pa bay ranbousman ni kredi pou yon jou ki rate, menm jou maladi.",
+      "of": "a873fdaf",
+      "at": [
+        "southlake-christian:coverage.facts[4].text"
+      ]
+    },
+    {
+      "t": "Vakans lekòl",
+      "of": "8c46a937",
+      "at": [
+        "southlake-christian:coverage.facts[5].label"
+      ]
+    },
+    {
+      "t": "Swen an fèt jou lekòl sèlman. Li fèmen jou travay pwofesè ak pandan vakans otòn, Nwèl ak Pak. Gadri pou yon jou travay pwofesè ofri atravè kalandriye lekòl la lè li pwograme.",
+      "of": "8b721ff7",
+      "at": [
+        "southlake-christian:coverage.facts[5].text"
+      ]
+    },
+    {
+      "t": "Si yo pa vin chèche timoun nan nan liy machin nan",
+      "of": "15e99eec",
+      "at": [
+        "southlake-christian:coverage.facts[6].label"
+      ]
+    },
+    {
+      "t": "Yo mennen nan After School Care nenpòt elèv JK–6 k ap tann toujou a **3:25 p.m.** Elèv nan klas 7–12 ka tann nan pavyon an.",
+      "of": "cc47d439",
+      "at": [
+        "southlake-christian:coverage.facts[6].text"
+      ]
+    },
+    {
+      "t": "Kontak",
+      "of": "73ac94c3",
+      "at": [
+        "southlake-christian:coverage.facts[7].label"
+      ]
+    },
+    {
+      "t": "**Katy Manson**, Direktè After-School & Enrichment Programs: (704) 200-5745, kmanson@southlakechristian.org.",
+      "of": "1db2d148",
+      "at": [
+        "southlake-christian:coverage.facts[7].text"
+      ]
+    },
+    {
+      "t": "Pa gen swen pou klas 7–12",
+      "of": "cf59d5b5",
+      "at": [
+        "southlake-christian:coverage.facts[8].label"
+      ]
+    },
+    {
+      "t": "Pwogram nan kouvri **depi Junior Kindergarten rive nan 6yèm ane sèlman**. Lekòl la pa pibliye okenn swen apre lekòl pou klas 7–12.",
+      "of": "c347313c",
+      "at": [
+        "southlake-christian:coverage.facts[8].text"
+      ]
+    },
+    {
+      "t": "After School Care koute $10 pa èdtan oswa $20 pa jou, ak 10% rabè pou frè ak sè.",
+      "of": "5ea76343",
+      "at": [
+        "southlake-christian:cost.headline"
+      ]
+    },
+    {
+      "t": "Senk apremidi nan tarif pa jou a fè $100 pa semèn. Lekòl la pa pibliye okenn pri pa semèn, pa mwa ni pa ane.",
+      "of": "1a4262f7",
+      "at": [
+        "southlake-christian:cost.subhead"
+      ]
+    },
+    {
+      "t": "Tarif pa jou · JK–6",
+      "of": "466d3749",
+      "at": [
+        "southlake-christian:cost.rows[0].label"
+      ]
+    },
+    {
+      "t": "Tarif pa jou · JK–6 · $20 pa jou",
+      "of": "97a016a3",
+      "at": [
+        "southlake-christian:cost.rows[0].panelLabel"
+      ]
+    },
+    {
+      "t": "Tarif pa èdtan · yon èdtan pa jou",
+      "of": "e37b6392",
+      "at": [
+        "southlake-christian:cost.rows[1].label"
+      ]
+    },
+    {
+      "t": "Tarif pa èdtan · JK–6 · yon èdtan pa jou a $10",
+      "of": "27673973",
+      "at": [
+        "southlake-christian:cost.rows[1].panelLabel"
+      ]
+    },
+    {
+      "t": "Tarif ki koute mwens lan depann de lè ou vin chèche timoun nan",
+      "of": "f13664a4",
+      "at": [
+        "southlake-christian:cost.aside.title"
+      ]
+    },
+    {
+      "t": "Ak $10 pa èdtan, de èdtan koute menm pri ak tarif $20 pa jou a. Si yo vin chèche yon timoun nan premye èdtan an, li peye mwens pa èdtan. Yon timoun ki rete plis pase de èdtan peye mwens pa jou. Lekòl la pa di kijan yo faktire yon pati nan yon èdtan.",
+      "of": "be3db804",
+      "at": [
+        "southlake-christian:cost.aside.text"
+      ]
+    },
+    {
+      "t": "Tarif pa jou",
+      "of": "9efab828",
+      "at": [
+        "southlake-christian:cost.fees[0].label"
+      ]
+    },
+    {
+      "t": "$20/jou",
+      "of": "963ce750",
+      "at": [
+        "southlake-christian:cost.fees[0].value"
+      ]
+    },
+    {
+      "t": "Tarif pa èdtan, pou chak elèv",
+      "of": "945273de",
+      "at": [
+        "southlake-christian:cost.fees[1].label"
+      ]
+    },
+    {
+      "t": "$10/èdtan",
+      "of": "be31b121",
+      "at": [
+        "southlake-christian:cost.fees[1].value"
+      ]
+    },
+    {
+      "t": "Rabè pou frè ak sè, tout pwogram swen apre lekòl yo",
+      "of": "0f54808b",
+      "at": [
+        "southlake-christian:cost.fees[2].label"
+      ]
+    },
+    {
+      "t": "10%",
+      "of": "5433b6b3",
+      "at": [
+        "southlake-christian:cost.fees[2].value"
+      ]
+    },
+    {
+      "t": "Vin chèche an reta apre 6:00 p.m., pou chak elèv",
+      "of": "3fbebecc",
+      "at": [
+        "southlake-christian:cost.fees[3].label"
+      ]
+    },
+    {
+      "t": "Vin chèche an reta, apati twazyèm fwa a",
+      "of": "dcc855fa",
+      "at": [
+        "southlake-christian:cost.fees[4].label"
+      ]
+    },
+    {
+      "t": "Paj sa a sipoze yon ane lekòl 36 semèn pou nou ka konpare lekòl yo. SouthLake pa pibliye chif sa a. Paj frè eskolè li a bay After School Program nan $0 rive $420 epi li pa di pou ki peryòd sa ye. Paj pwogram nan nonmen yon Flexible Plan ak yon Semester Commitment Plan, epi pri yo sou fòm enskripsyon an nan Family Portal la. Enskripsyon an pa gen dwa ranbouse.",
+      "of": "02460ab1",
+      "at": [
+        "southlake-christian:cost.fees[5].label"
+      ]
+    },
+    {
+      "t": "Li jou 2026-12-27. $10 pa èdtan ak $20 pa jou soti nan New Family Guide 2026–27 la (pibliye 10 out 2026), p. 37; paj After the Academics an dirèk la pa enprime okenn tarif. Miltiplikatè 36 semèn nan se sipozisyon pa nou. $420 ki sou paj frè eskolè a pa gen peryòd.",
+      "of": "53aa2c93",
+      "at": [
+        "southlake-christian:cost.flags[0].text"
+      ]
+    },
+    {
+      "t": "Lekòl la pa pibliye pri Flexible Plan li a ni Semester Commitment Plan li a, yon total pa semèn oswa pa ane, ni kijan yo faktire yon pati nan yon èdtan.",
+      "of": "074fac98",
+      "at": [
+        "southlake-christian:cost.flags[1].text"
+      ]
+    },
+    {
+      "t": "Yon goute, tan pou devwa kèk jou, apre sa jwèt, aktivite ak jwèt lib jiskaske yo vin chèche timoun yo.",
+      "of": "a5e3d917",
+      "at": [
+        "southlake-christian:dayInside.headline"
+      ]
+    },
+    {
+      "t": "Lekòl la dekri apremidi a epi li pa pibliye okenn orè ak lè pou li.",
+      "of": "dcf99ae7",
+      "at": [
+        "southlake-christian:dayInside.subhead"
+      ]
+    },
+    {
+      "t": "jwèt ak aktivite",
+      "of": "3714c2b6",
+      "at": [
+        "southlake-christian:dayInside.words[2]"
+      ]
+    },
+    {
+      "t": "jwèt lib",
+      "of": "87ffb257",
+      "at": [
+        "southlake-christian:dayInside.words[3]"
+      ]
+    },
+    {
+      "t": "espò",
+      "of": "209a72ba",
+      "at": [
+        "southlake-christian:dayInside.words[4]"
+      ]
+    },
+    {
+      "t": "anbyans tankou lakay",
+      "of": "e65ec322",
+      "at": [
+        "southlake-christian:dayInside.words[5]"
+      ]
+    },
+    {
+      "t": "Anplwaye tan pasyèl ak tan plen siveye timoun yo. Chak timoun jwenn yon goute, epi gen yon lè fiks pou devwa nan jou yo chwazi yo, ak materyèl ak yon kote pou konsantre. Rès apremidi a se jwèt, espò, aktivite ak jwèt lib. Lekòl la di objektif li se yon kote ki cho, tankou lakay, pou chak timoun.",
+      "of": "9a958080",
+      "at": [
+        "southlake-christian:dayInside.wordsText"
+      ]
+    },
+    {
+      "t": "Lekòl la fè **Student Enrichment Programs** apre lekòl tou, pwòp pwofesè ak anplwaye li yo ki dirije yo. Sof si yon pwogram di yon lòt bagay, chak reyini **3:30 rive 5:00 p.m.** nan pwòp jou pa l. Egzanp lekòl la bay yo gen ladan Jr. Eagle Flag Football, Bible Journaling, SouthLake Christian Sisterhood ak Musical Theatre. Fanmi yo enskri sou yon fòm apa nan FACTS Family Portal, nan peryòd enskripsyon pandan ane a. Fòm sa a bay klas, jou, enstriktè ak frè chak pwogram. Yo pa ranbouse frè pwogram yo depi yon fanmi enskri.",
+      "of": "5698505c",
+      "at": [
+        "southlake-christian:dayInside.catalogIntro"
+      ]
+    },
+    {
+      "t": "Lekòl la nonmen kèk pwogram anrichisman men li pa mete okenn lis piblik ak jou, klas oswa frè yo. Lis sa a sou fòm enskripsyon an nan Family Portal la, kidonk pa gen katalòg isit la.",
+      "of": "af0116dd",
+      "at": [
+        "southlake-christian:dayInside.flags[0].text"
+      ]
+    },
+    {
+      "t": "Lekòl la pa pibliye yon orè ak lè pou apremidi a, yon rapò anplwaye pou chak timoun, ni konbyen timoun pwogram nan pran.",
+      "of": "b1e5de3a",
+      "at": [
+        "southlake-christian:dayInside.flags[1].text"
+      ]
+    },
+    {
+      "t": "Swen jiska 6:00 p.m. pou JK rive nan 6yèm ane, ak tarif senp pa èdtan ak pa jou.",
+      "of": "24df64ec",
+      "at": [
+        "southlake-christian:verdict.headline"
+      ]
+    },
+    {
+      "t": "Mande konbyen chak plan enskripsyon koute, epi prevwa fèmti ki pi bonè lè vandredi a.",
+      "of": "a44bdfeb",
+      "at": [
+        "southlake-christian:verdict.subhead"
+      ]
+    },
+    {
+      "t": "**Swen an mache jiska 6:00 p.m.** lendi rive jedi, depi Junior Kindergarten rive nan 6yèm ane.",
+      "of": "ff4e6249",
+      "at": [
+        "southlake-christian:verdict.strengths[0]"
+      ]
+    },
+    {
+      "t": "**Li kòmanse lè chak klas lage**, apati 2:30 p.m. pou JK–2, kidonk pa gen tan vid pou kouvri.",
+      "of": "f1eeb6df",
+      "at": [
+        "southlake-christian:verdict.strengths[1]"
+      ]
+    },
+    {
+      "t": "**Lekòl la bay de tarif senp**: $10 pa èdtan oswa $20 pa jou, ak 10% rabè pou frè ak sè.",
+      "of": "de65829a",
+      "at": [
+        "southlake-christian:verdict.strengths[2]"
+      ]
+    },
+    {
+      "t": "**Enskripsyon rete louvri tout ane a.** Yon fanmi ka antre nenpòt ki lè nan ane a.",
+      "of": "0881dcbf",
+      "at": [
+        "southlake-christian:verdict.strengths[3]"
+      ]
+    },
+    {
+      "t": "**Devwa gen yon lè fiks** nan jou yo chwazi yo, epi chak timoun jwenn yon goute.",
+      "of": "e4760963",
+      "at": [
+        "southlake-christian:verdict.strengths[4]"
+      ]
+    },
+    {
+      "t": "**Pwogram anrichisman yo fèt bò kote swen an**, pwòp pwofesè ak anplwaye lekòl la ki dirije yo.",
+      "of": "4d4211dd",
+      "at": [
+        "southlake-christian:verdict.strengths[5]"
+      ]
+    },
+    {
+      "t": "**Lè vandredi, fòk ou vin chèche timoun nan pa pita pase 5:30 p.m.**, demi èdtan pi bonè pase lòt jou yo.",
+      "of": "610e28e1",
+      "at": [
+        "southlake-christian:verdict.watchouts[0]"
+      ]
+    },
+    {
+      "t": "**Pri plan yo pa piblik.** Paj pwogram nan nonmen yon Flexible Plan ak yon Semester Commitment Plan, ak pri yo sou fòm Family Portal la.",
+      "of": "9fb6a9f6",
+      "at": [
+        "southlake-christian:verdict.watchouts[1]"
+      ]
+    },
+    {
+      "t": "**Frè reta yo monte.** $25 pou chak elèv apre lè fèmti a, apre sa $50 chak fwa apati twazyèm reta a.",
+      "of": "753d3387",
+      "at": [
+        "southlake-christian:verdict.watchouts[2]"
+      ]
+    },
+    {
+      "t": "**Pa gen ranbousman ni kredi pou jou ki rate**, menm jou maladi, epi ou pa ka twoke jou ou chwazi yo.",
+      "of": "caf305f4",
+      "at": [
+        "southlake-christian:verdict.watchouts[3]"
+      ]
+    },
+    {
+      "t": "**Pa gen swen pandan vakans lekòl oswa jou travay pwofesè**, sof si lekòl la pwograme yon jou gadri.",
+      "of": "fd3d579e",
+      "at": [
+        "southlake-christian:verdict.watchouts[4]"
+      ]
+    },
+    {
+      "t": "**Pa gen swen pou klas 7–12.** Pwogram nan fini nan 6yèm ane.",
+      "of": "a758fae6",
+      "at": [
+        "southlake-christian:verdict.watchouts[5]"
+      ]
+    },
+    {
+      "t": "Konbyen Flexible Plan la ak Semester Commitment Plan la chak koute?",
+      "of": "7e8ad53a",
+      "at": [
+        "southlake-christian:verdict.checklist[0]"
+      ]
+    },
+    {
+      "t": "Èske $10 pa èdtan ak $20 pa jou se tarif yo toujou, epi kijan ou faktire yon pati nan yon èdtan?",
+      "of": "ee52951d",
+      "at": [
+        "southlake-christian:verdict.checklist[1]"
+      ]
+    },
+    {
+      "t": "Paj frè eskolè ou a bay After School Program nan $0 rive $420. Èske se pa mwa, pa semès oswa pa ane?",
+      "of": "bb49ec5e",
+      "at": [
+        "southlake-christian:verdict.checklist[2]"
+      ]
+    },
+    {
+      "t": "Èske swen an fini a 5:30 p.m. chak vandredi? FAQ admisyon ou a di 6:00 p.m. lendi rive vandredi.",
+      "of": "d9821119",
+      "at": [
+        "southlake-christian:verdict.checklist[3]"
+      ]
+    },
+    {
+      "t": "Èske frè reta a kòmanse a 5:30 p.m. lè vandredi?",
+      "of": "2803bb4b",
+      "at": [
+        "southlake-christian:verdict.checklist[4]"
+      ]
+    },
+    {
+      "t": "Konbyen timoun yon sèl granmoun siveye, epi konbyen timoun ki la abityèlman a 5:30?",
+      "of": "562042b2",
+      "at": [
+        "southlake-christian:verdict.checklist[5]"
+      ]
+    },
+    {
+      "t": "Ki pwogram anrichisman ki ap fèt semès sa a, nan ki jou, epi konbyen chak koute?",
+      "of": "84d8606b",
+      "at": [
+        "southlake-christian:verdict.checklist[6]"
+      ]
+    },
+    {
+      "t": "Èske yon timoun ka pase soti nan After School Care pou l ale nan yon pwogram anrichisman menm apremidi a?",
+      "of": "49f6793c",
+      "at": [
+        "southlake-christian:verdict.checklist[7]"
+      ]
+    },
+    {
+      "t": "Nan ki jou travay pwofesè ou pral ofri gadri, epi konbyen sa koute?",
+      "of": "872b93a2",
+      "at": [
+        "southlake-christian:verdict.checklist[8]"
       ]
     },
     {
@@ -7270,13 +7802,6 @@
       "of": "1e712fe6",
       "at": [
         "charlotte-prep:coverage.rows[0].flatLabel"
-      ]
-    },
-    {
-      "t": "lekòl lage a 2:30",
-      "of": "3bf3dddd",
-      "at": [
-        "charlotte-prep:coverage.rows[1].dismissal"
       ]
     },
     {

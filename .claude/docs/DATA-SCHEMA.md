@@ -7,7 +7,7 @@
 Every level and category of school data this app presents, derived from the code that
 defines it. This is the answer to "what do we hold on a school, and where does it live?"
 
-**13 schools × 16 research areas**, 634 ingested research documents.
+**14 schools × 16 research areas**, 649 ingested research documents.
 
 This file is **generated**. Adding a research area, a card, or a Compare row updates it
 on the next `npm run schema`; `npm run check:schema` fails the build if it has drifted,
@@ -47,6 +47,7 @@ automatically — and automatically gains a pre-rendered SEO page.
 | `gaston-day` | Gaston Day School |
 | `hickory-grove-christian` | Hickory Grove Christian School |
 | `providence-day` | Providence Day School |
+| `southlake-christian` | SouthLake Christian Academy |
 | `trinity-episcopal` | Trinity Episcopal School |
 
 ### Research areas (topics)
@@ -55,24 +56,24 @@ Listed in the order they appear on a school page (`TOPIC_ORDER` in `src/lib/metr
 the count is ingested documents for that school × topic. A blank cell means no research
 exists yet and **the section does not render at all** for that school.
 
-| Research area | Slug | Cannon | Carmel Christian | Charlotte Catholic High | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Charlotte Preparatory | Covenant Day | Davidson Day | Gaston Day | Hickory Grove Christian | Providence Day | Trinity Episcopal |
-|---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| School at a Glance | `school-at-a-glance` | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| Admissions | `admissions` | 1 | 1 | 1 | 2 | 3 | 2 | 2 | 2 | — | 1 | 4 | 3 | 2 |
-| Course Offerings | `course-offerings` | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 4 | 2 | 1 | 3 | 4 | 2 |
-| Global Exposure | `international-travel` | 2 | — | — | 2 | 2 | 2 | — | — | 2 | — | — | 7 | — |
-| Learning Support & Student Services | `learning-support` | 2 | — | 2 | — | 2 | — | — | — | 2 | — | 1 | 2 | — |
-| Faith & Spiritual Life | `faith-spiritual-life` | — | 2 | 2 | 2 | — | — | — | 2 | — | — | 2 | — | 2 |
-| Student Clubs | `student-clubs` | 11 | 2 | 2 | 10 | 12 | 9 | 3 | 6 | 11 | 2 | 1 | 10 | 4 |
-| The Arts | `the-arts` | 9 | 2 | 1 | 9 | 9 | 7 | 2 | 8 | 7 | 1 | 3 | 8 | 2 |
-| Sports | `sports` | 19 | 6 | 6 | 20 | 20 | 20 | 2 | 19 | 21 | 5 | 6 | 22 | 2 |
-| College Support | `college-support` | 12 | 4 | 3 | 13 | 11 | 13 | — | 9 | 13 | 2 | 3 | 13 | — |
-| High School Placement | `high-school-placement` | — | — | — | — | — | — | 3 | — | — | — | — | — | 3 |
-| After School | `after-school` | 5 | 1 | — | 6 | 6 | 6 | 1 | 4 | 5 | 1 | 1 | 7 | 1 |
-| Transportation & Carpool | `transportation` | 2 | — | 1 | — | 1 | 1 | — | — | — | 1 | — | 1 | — |
-| Summer Programs | `summer-programs` | 1 | 1 | 1 | 2 | 1 | 1 | 2 | 1 | — | 1 | 1 | 3 | 2 |
-| Financial Aid & Tuition | `financial-aid-tuition` | 2 | 1 | 1 | 1 | 2 | 2 | 4 | 2 | 2 | 1 | 1 | 3 | 4 |
-| Read Reviews | `read-reviews` | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| Research area | Slug | Cannon | Carmel Christian | Charlotte Catholic High | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Charlotte Preparatory | Covenant Day | Davidson Day | Gaston Day | Hickory Grove Christian | Providence Day | SouthLake Christian Academy | Trinity Episcopal |
+|---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| School at a Glance | `school-at-a-glance` | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| Admissions | `admissions` | 1 | 1 | 1 | 2 | 3 | 2 | 2 | 2 | — | 1 | 4 | 3 | 1 | 2 |
+| Course Offerings | `course-offerings` | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 4 | 2 | 1 | 3 | 4 | 1 | 2 |
+| Global Exposure | `international-travel` | 2 | — | — | 2 | 2 | 2 | — | — | 2 | — | — | 7 | — | — |
+| Learning Support & Student Services | `learning-support` | 2 | — | 2 | — | 2 | — | — | — | 2 | — | 1 | 2 | — | — |
+| Faith & Spiritual Life | `faith-spiritual-life` | — | 2 | 2 | 2 | — | — | — | 2 | — | — | 2 | — | — | 2 |
+| Student Clubs | `student-clubs` | 11 | 2 | 2 | 10 | 12 | 9 | 3 | 6 | 11 | 2 | 1 | 10 | 1 | 4 |
+| The Arts | `the-arts` | 9 | 2 | 1 | 9 | 9 | 7 | 2 | 8 | 7 | 1 | 3 | 8 | 1 | 2 |
+| Sports | `sports` | 19 | 6 | 6 | 20 | 20 | 20 | 2 | 19 | 21 | 5 | 6 | 22 | 4 | 2 |
+| College Support | `college-support` | 12 | 4 | 3 | 13 | 11 | 13 | — | 9 | 13 | 2 | 3 | 13 | 2 | — |
+| High School Placement | `high-school-placement` | — | — | — | — | — | — | 3 | — | — | — | — | — | — | 3 |
+| After School | `after-school` | 5 | 1 | — | 6 | 6 | 6 | 1 | 4 | 5 | 1 | 1 | 7 | 1 | 1 |
+| Transportation & Carpool | `transportation` | 2 | — | 1 | — | 1 | 1 | — | — | — | 1 | — | 1 | — | — |
+| Summer Programs | `summer-programs` | 1 | 1 | 1 | 2 | 1 | 1 | 2 | 1 | — | 1 | 1 | 3 | 1 | 2 |
+| Financial Aid & Tuition | `financial-aid-tuition` | 2 | 1 | 1 | 1 | 2 | 2 | 4 | 2 | 2 | 1 | 1 | 3 | 1 | 4 |
+| Read Reviews | `read-reviews` | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 
 ## 2. Research-area sections (prose layer)
 
@@ -89,143 +90,143 @@ research dossier folds in behind a structured card.
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `redesign-research` | School at a Glance Research (2026) | 13/13 | 1 |
+| `redesign-research` | School at a Glance Research (2026) | 14/14 | 1 |
 
 ### Admissions `admissions`
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `redesign-research` | Admissions Research Dossier (2026) | 12/13 | 14 |
+| `redesign-research` | Admissions Research Dossier (2026) | 13/14 | 14 |
 
 ### Course Offerings `course-offerings`
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `curriculum` | Course Offerings | 13/13 | 15 |
+| `curriculum` | Course Offerings | 14/14 | 15 |
 
 ### Global Exposure `international-travel`
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `redesign-research` | Global Exposure Research Dossier (2026) | 6/13 | 7 |
+| `redesign-research` | Global Exposure Research Dossier (2026) | 6/14 | 7 |
 
 ### Learning Support & Student Services `learning-support`
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `redesign-research` | Learning Support Research (2026) | 6/13 | 2 |
+| `redesign-research` | Learning Support Research (2026) | 6/14 | 2 |
 
 ### Faith & Spiritual Life `faith-spiritual-life`
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `redesign-research` | Faith & Spiritual Life Research (2026) | 6/13 | 2 |
+| `redesign-research` | Faith & Spiritual Life Research (2026) | 6/14 | 2 |
 
 ### Student Clubs `student-clubs`
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `catalog` | Club Catalog & Overview | 13/13 | 10 |
-| `academic-clubs` | Academic & Competitive Clubs | 9/13 | 5 |
-| `honor-societies` | Honor Societies | 5/13 | 2 |
-| `signature` | Signature Programs & Traditions | 7/13 | 7 |
-| `media` | Publications & Media | 2/13 | 3 |
-| `affinity` | Affinity & Identity Groups | 5/13 | 3 |
-| `service` | Service & Civic Engagement | 7/13 | 5 |
-| `lower-middle` | Lower / Middle School Activities | 4/13 | 4 |
+| `catalog` | Club Catalog & Overview | 14/14 | 10 |
+| `academic-clubs` | Academic & Competitive Clubs | 9/14 | 5 |
+| `honor-societies` | Honor Societies | 5/14 | 2 |
+| `signature` | Signature Programs & Traditions | 7/14 | 7 |
+| `media` | Publications & Media | 2/14 | 3 |
+| `affinity` | Affinity & Identity Groups | 5/14 | 3 |
+| `service` | Service & Civic Engagement | 7/14 | 5 |
+| `lower-middle` | Lower / Middle School Activities | 4/14 | 4 |
 
 ### The Arts `the-arts`
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `overview` | Program Overview | 10/13 | 3 |
-| `awards` | Awards & Recognition | 6/13 | 2 |
-| `performing-arts` | Performing Arts | 2/13 | 1 |
-| `visual-arts` | Visual Arts | 9/13 | 5 |
-| `facilities` | Facilities | 6/13 | 2 |
-| `in-depth-report` | In-Depth Report | 9/13 | 4 |
-| `courses` | Course Offerings | 1/13 | 1 |
-| `music` | Music | 6/13 | 3 |
-| `theatre` | Theatre & Drama | 6/13 | 6 |
-| `digital-arts` | Digital Arts | 1/13 | 1 |
+| `overview` | Program Overview | 10/14 | 3 |
+| `awards` | Awards & Recognition | 6/14 | 2 |
+| `performing-arts` | Performing Arts | 2/14 | 1 |
+| `visual-arts` | Visual Arts | 9/14 | 5 |
+| `facilities` | Facilities | 7/14 | 2 |
+| `in-depth-report` | In-Depth Report | 9/14 | 4 |
+| `courses` | Course Offerings | 1/14 | 1 |
+| `music` | Music | 6/14 | 3 |
+| `theatre` | Theatre & Drama | 6/14 | 6 |
+| `digital-arts` | Digital Arts | 1/14 | 1 |
 
 ### Sports `sports`
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `recruiting` | Top-100 Recruiting Rankings | 9/13 | 2 |
-| `awards` | Awards & Honors | 7/13 | 1 |
-| `championships` | Championships | 8/13 | 2 |
-| `coaches` | Coaches: Pedigree & Continuity | 9/13 | 3 |
-| `matriculation` | D1 / Top-College Matriculation | 11/13 | 4 |
-| `facilities` | Facilities & Infrastructure | 7/13 | 1 |
-| `nil` | NIL Landscape | 7/13 | 1 |
-| `national-profile` | National Profile | 7/13 | 4 |
-| `power-4` | Power 4 Offers | 7/13 | 1 |
-| `pros` | Professional Athletes | 7/13 | 1 |
-| `redesign-research` | Sports Research Dossier (2026) | 11/13 | 9 |
-| `sports-medicine` | Sports Medicine & Performance | 7/13 | 1 |
-| `sports-offered` | Sports Offered | 9/13 | 3 |
-| `win-loss` | Win–Loss Records | 7/13 | 2 |
-| `podcast-episode-33-saleh-athletic-center` ⚠️ | Podcast Episode 33 Saleh Athletic Center | 1/13 | 1 |
+| `recruiting` | Top-100 Recruiting Rankings | 9/14 | 2 |
+| `awards` | Awards & Honors | 7/14 | 1 |
+| `championships` | Championships | 8/14 | 2 |
+| `coaches` | Coaches: Pedigree & Continuity | 9/14 | 3 |
+| `matriculation` | D1 / Top-College Matriculation | 12/14 | 4 |
+| `facilities` | Facilities & Infrastructure | 7/14 | 1 |
+| `nil` | NIL Landscape | 7/14 | 1 |
+| `national-profile` | National Profile | 7/14 | 4 |
+| `power-4` | Power 4 Offers | 7/14 | 1 |
+| `pros` | Professional Athletes | 7/14 | 1 |
+| `redesign-research` | Sports Research Dossier (2026) | 12/14 | 9 |
+| `sports-medicine` | Sports Medicine & Performance | 7/14 | 1 |
+| `sports-offered` | Sports Offered | 9/14 | 3 |
+| `win-loss` | Win–Loss Records | 7/14 | 2 |
+| `podcast-episode-33-saleh-athletic-center` ⚠️ | Podcast Episode 33 Saleh Athletic Center | 1/14 | 1 |
 
 ### College Support `college-support`
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `academic-case` | Academic Case | 7/13 | 1 |
-| `outcomes` | Placement Outcomes | 11/13 | 10 |
-| `application-support` | Application Support | 7/13 | 1 |
-| `counseling-engine` | Counseling Engine | 7/13 | 1 |
-| `fit-rank` | Fit & Rank | 7/13 | 2 |
-| `institutional-leverage` | Institutional Leverage | 7/13 | 1 |
-| `redesign-research` | College Support Research Dossier (2026) | 8/13 | 2 |
-| `standing-out` | Standing Out | 7/13 | 1 |
-| `in-depth-report` | In-Depth Report | 3/13 | 1 |
+| `academic-case` | Academic Case | 7/14 | 1 |
+| `outcomes` | Placement Outcomes | 12/14 | 10 |
+| `application-support` | Application Support | 7/14 | 1 |
+| `counseling-engine` | Counseling Engine | 7/14 | 1 |
+| `fit-rank` | Fit & Rank | 7/14 | 2 |
+| `institutional-leverage` | Institutional Leverage | 7/14 | 1 |
+| `redesign-research` | College Support Research Dossier (2026) | 8/14 | 2 |
+| `standing-out` | Standing Out | 7/14 | 1 |
+| `in-depth-report` | In-Depth Report | 3/14 | 1 |
 
 ### High School Placement `high-school-placement`
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `outcomes` | Placement Outcomes | 2/13 | 1 |
-| `placement` | The Placement Program | 2/13 | 1 |
-| `destinations` | Destinations | 2/13 | 1 |
+| `outcomes` | Placement Outcomes | 2/14 | 1 |
+| `placement` | The Placement Program | 2/14 | 1 |
+| `destinations` | Destinations | 2/14 | 1 |
 
 ### After School `after-school`
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `overview` | Program Overview | 8/13 | 2 |
-| `details` | Program Details | 1/13 | 1 |
-| `enrichment` | Enrichment & Activities | 4/13 | 4 |
-| `aftercare` | Extended Day / Aftercare | 9/13 | 6 |
-| `in-depth-report` | In-Depth Report | 7/13 | 3 |
-| `redesign-research` | After School Research Dossier (2026) | 7/13 | 3 |
+| `overview` | Program Overview | 8/14 | 2 |
+| `details` | Program Details | 1/14 | 1 |
+| `enrichment` | Enrichment & Activities | 4/14 | 4 |
+| `aftercare` | Extended Day / Aftercare | 9/14 | 6 |
+| `in-depth-report` | In-Depth Report | 7/14 | 3 |
+| `redesign-research` | After School Research Dossier (2026) | 8/14 | 3 |
 
 ### Transportation & Carpool `transportation`
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `redesign-research` | Transportation & Carpool Research (2026) | 6/13 | 2 |
+| `redesign-research` | Transportation & Carpool Research (2026) | 6/14 | 2 |
 
 ### Summer Programs `summer-programs`
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `redesign-research` | Summer Programs Research Dossier (2026) | 12/13 | 8 |
+| `redesign-research` | Summer Programs Research Dossier (2026) | 13/14 | 8 |
 
 ### Financial Aid & Tuition `financial-aid-tuition`
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `in-depth-report` | In-Depth Report | 13/13 | 11 |
-| `tuition-history` | Tuition History & Sources | 5/13 | 1 |
+| `in-depth-report` | In-Depth Report | 14/14 | 11 |
+| `tuition-history` | Tuition History & Sources | 5/14 | 1 |
 
 ### Read Reviews `read-reviews`
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `review-sites` | Review Sites | 13/13 | 1 |
+| `review-sites` | Review Sites | 14/14 | 1 |
 
 > ⚠️ **Unmatched subtopics.** These keys were not produced by a `RULES` entry — they
 > were slugified from a raw subtopic that matched no rule, so each is effectively an
@@ -233,7 +234,7 @@ research dossier folds in behind a structured card.
 > `src/lib/metrics.ts`, or get the new card approved. `npm run check:metrics` reports
 > the same finding.
 >
-> - `sports` :: `podcast-episode-33-saleh-athletic-center` — "Podcast Episode 33 Saleh Athletic Center" (1/13 schools)
+> - `sports` :: `podcast-episode-33-saleh-athletic-center` — "Podcast Episode 33 Saleh Athletic Center" (1/14 schools)
 
 ## 3. Structured cards (typed layer)
 
@@ -364,7 +365,7 @@ An `Other` row needs the school to field that sport at varsity, so the signee is
 who may be named. A signee in a sport the school does not field is recorded in the source
 file with the name withheld, and is neither listed nor counted (Carmel Christian's dance signee).
 
-**Schools with data:** 13/13
+**Schools with data:** 14/14
 
 <details><summary>Types defined in <code>sportsProgram.ts</code> (33)</summary>
 
@@ -446,7 +447,7 @@ Root type `ArtsProgram` · registry `ARTS_CARDS` · `src/data/artsProgram.ts` ·
 | `visual` | Studio to Gallery | Topic 04 of 05 |
 | `verdict` | Verdict & Visit Checklist | Topic 05 of 05 |
 
-**Schools with data:** 13/13
+**Schools with data:** 14/14
 
 <details><summary>Types defined in <code>artsProgram.ts</code> (18)</summary>
 
@@ -521,7 +522,7 @@ a single file whose name matches an earlier `RULES` pattern (e.g. `/honor societ
 silently claims the whole topic and leaves the area rendering "No readable notes for
 this area yet". `check:metrics` cannot catch this: every subtopic DID match a rule.
 
-**Schools with data:** 13/13
+**Schools with data:** 14/14
 
 <details><summary>Types defined in <code>clubsProgram.ts</code> (12)</summary>
 
@@ -842,7 +843,7 @@ distributions sets `noPercentiles: true` on that `ScoreTable` — otherwise the
 a wrong low score. Card rule set 2026-08-16; the six-value percentile shape keeps the
 header, everything else suppresses it.
 
-**Schools with data:** 11/13 — absent: `charlotte-prep`, `trinity-episcopal`
+**Schools with data:** 12/14 — absent: `charlotte-prep`, `trinity-episcopal`
 
 <details><summary>Types defined in <code>collegeSupport.ts</code> (25)</summary>
 
@@ -909,7 +910,7 @@ Root type `AfterSchoolProgram` · registry `AFTER_SCHOOL_CARDS` · `src/data/aft
 | `dayInside` | A Day Inside + Enrichment | What does my kid actually do until pickup? |
 | `verdict` | Verdict & Visit Checklist | What do I probe on the tour? |
 
-**Schools with data:** 12/13 — absent: `charlotte-catholic`
+**Schools with data:** 13/14 — absent: `charlotte-catholic`
 
 <details><summary>Types defined in <code>afterSchool.ts</code> (15)</summary>
 
@@ -953,7 +954,7 @@ Root type `SummerProgram` · registry `SUMMER_CARDS` · `src/data/summerPrograms
 | `costPlanner` | The Summer Cost Planner | What does a whole summer actually cost? |
 | `scheduleBuilder` | The Summer Schedule Builder | Which camps fit together, week by week, and what does that summer cost? |
 
-**Schools with data:** 12/13 — absent: `davidson-day`
+**Schools with data:** 13/14 — absent: `davidson-day`
 
 <details><summary>Types defined in <code>summerPrograms.ts</code> (21)</summary>
 
@@ -1007,9 +1008,9 @@ Root type `AdmissionsProgram` · registry `ADMISSIONS_CARDS` · `src/data/admiss
 |---|---|---|
 | `guide` | Grade-by-Grade Application Guide — TK/K · 1–5 · 6–12 | Which steps, which deadlines, and which test for my child? |
 
-**On Compare (plan `admissionscompare`, 2026-12-08), the topic has cells for all 13 schools**
+**On Compare (plan `admissionscompare`, 2026-12-08), the topic has cells for all 14 schools**
 and opens on the six default schools, like College Support (user, 2026-12-08). The picker
-offers all 13, K-8 schools included (`COMPARE_K8_TOPICS`). Its nineteen `adm-*` rows are `compareOnly`, `textValues` and
+offers all 14, K-8 schools included (`COMPARE_K8_TOPICS`). Its nineteen `adm-*` rows are `compareOnly`, `textValues` and
 `noLead`, and sit under five headings with no Key stats heading: Key dates · <cycle> entry
 (`keyDates`: deadline and decision for TK/JK, K, 6th and 9th grade), What it costs to apply
 (`applyCosts`), Testing (`admTesting`), Visit, interview and references (`visitReferences`)
@@ -1030,7 +1031,7 @@ ties every date and fee in a cell, sub-line or tooltip to the source above, so a
 guide or a new cycle fails until Compare follows. The rows are out of the `/add-school` row
 floor (`FLOOR_EXCLUDED_TOPICS`); the area still counts.
 
-**Schools with data:** 12/13 — absent: `davidson-day`
+**Schools with data:** 13/14 — absent: `davidson-day`
 
 <details><summary>Types defined in <code>admissionsPrograms.ts</code> (11)</summary>
 
@@ -1067,7 +1068,7 @@ Root type `HighSchoolPlacementProgram` · registry `HIGH_SCHOOL_PLACEMENT_CARDS`
 | `destinations` | Where They Land | Which specific high schools do kids go to? |
 | `verdict` | Visit Checklist | What should I probe on the tour? |
 
-**Schools with data:** 2/13 — absent: `cannon`, `carmel-christian`, `charlotte-catholic`, `charlotte-christian`, `charlotte-country-day`, `charlotte-latin`, `covenant-day`, `davidson-day`, `gaston-day`, `hickory-grove-christian`, `providence-day`
+**Schools with data:** 2/14 — absent: `cannon`, `carmel-christian`, `charlotte-catholic`, `charlotte-christian`, `charlotte-country-day`, `charlotte-latin`, `covenant-day`, `davidson-day`, `gaston-day`, `hickory-grove-christian`, `providence-day`, `southlake-christian`
 
 <details><summary>Types defined in <code>highSchoolPlacement.ts</code> (12)</summary>
 
@@ -1113,7 +1114,7 @@ Root type `InternationalTravelProgram` · registry `INTERNATIONAL_TRAVEL_CARDS` 
 | `milestones` | Firsts & Milestones | — |
 | `verdict` | Verdict & Ask the School | — |
 
-**Schools with data:** 6/13 — absent: `carmel-christian`, `charlotte-catholic`, `charlotte-prep`, `covenant-day`, `gaston-day`, `hickory-grove-christian`, `trinity-episcopal`
+**Schools with data:** 6/14 — absent: `carmel-christian`, `charlotte-catholic`, `charlotte-prep`, `covenant-day`, `gaston-day`, `hickory-grove-christian`, `southlake-christian`, `trinity-episcopal`
 
 <details><summary>Types defined in <code>internationalTravel.ts</code> (18)</summary>
 
@@ -1210,7 +1211,7 @@ cells, and `npm run check:lsrows` (in the build) fails until they exist. The row
 of the `/add-school` row floor (`FLOOR_EXCLUDED_TOPICS`); the area still counts. The
 area's "this school only" rule governs the school page, which never compares.
 
-**Schools with data:** 6/13 — absent: `carmel-christian`, `charlotte-christian`, `charlotte-latin`, `charlotte-prep`, `covenant-day`, `gaston-day`, `trinity-episcopal`
+**Schools with data:** 6/14 — absent: `carmel-christian`, `charlotte-christian`, `charlotte-latin`, `charlotte-prep`, `covenant-day`, `gaston-day`, `southlake-christian`, `trinity-episcopal`
 
 <details><summary>Types defined in <code>learningSupport.ts</code> (14)</summary>
 
@@ -1306,7 +1307,7 @@ spoke in chapel is "an Upper School student leader". `staff.people[].email` come
 only from the school's own directory. Trip prices and exact travel dates stay out
 (season and year only), and a dated or third-hand document is a lead, never a fact.
 
-**Schools with data:** 6/13 — absent: `cannon`, `charlotte-country-day`, `charlotte-latin`, `charlotte-prep`, `davidson-day`, `gaston-day`, `providence-day`
+**Schools with data:** 6/14 — absent: `cannon`, `charlotte-country-day`, `charlotte-latin`, `charlotte-prep`, `davidson-day`, `gaston-day`, `providence-day`, `southlake-christian`
 
 <details><summary>Types defined in <code>faithLife.ts</code> (20)</summary>
 
@@ -1477,483 +1478,497 @@ its entry count; — means the school does not carry that data point.
 
 **Stat tiles**
 
-| Data point | Cannon | Carmel Christian | Charlotte Catholic High | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Charlotte Preparatory | Covenant Day | Davidson Day | Gaston Day | Hickory Grove Christian | Providence Day | Trinity Episcopal |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| students enrolled | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| students per instructor | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| alumni | ✓ | — | ✓ | — | — | ✓ | ✓ | — | — | — | — | ✓ | ✓ |
-| year founded | ✓ | ✓ | — | ✓ | — | ✓ | — | ✓ | ✓ | ✓ | ✓ | — | ✓ |
-| students per teacher | — | ✓ | — | — | — | ✓ | ✓ | ✓ | ✓ | — | — | ✓ | — |
-| average class size | — | ✓ | — | — | — | — | — | ✓ | ✓ | ✓ | — | — | — |
-| students per faculty member | — | — | ✓ | — | ✓ | — | — | — | — | ✓ | — | — | — |
-| year its roots began | — | — | ✓ | — | — | — | ✓ | — | — | — | — | — | — |
-| retention | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| students per class | — | — | — | ✓ | — | — | — | — | — | — | ✓ | — | — |
-| re-enrollment rate | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| alumni worldwide | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| percentile in MAP math | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
-| re-enrollment | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| Middle School students per teacher | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| Data point | Cannon | Carmel Christian | Charlotte Catholic High | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Charlotte Preparatory | Covenant Day | Davidson Day | Gaston Day | Hickory Grove Christian | Providence Day | SouthLake Christian Academy | Trinity Episcopal |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| students enrolled | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| students per instructor | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| alumni | ✓ | — | ✓ | — | — | ✓ | ✓ | — | — | — | — | ✓ | — | ✓ |
+| year founded | ✓ | ✓ | — | ✓ | — | ✓ | — | ✓ | ✓ | ✓ | ✓ | — | ✓ | ✓ |
+| students per teacher | — | ✓ | — | — | — | ✓ | ✓ | ✓ | ✓ | — | — | ✓ | ✓ | — |
+| average class size | — | ✓ | — | — | — | — | — | ✓ | ✓ | ✓ | — | — | — | — |
+| students per faculty member | — | — | ✓ | — | ✓ | — | — | — | — | ✓ | — | — | — | — |
+| year its roots began | — | — | ✓ | — | — | — | ✓ | — | — | — | — | — | — | — |
+| retention | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| students per class | — | — | — | ✓ | — | — | — | — | — | — | ✓ | — | — | — |
+| re-enrollment rate | — | — | — | — | ✓ | — | — | — | — | — | — | — | ✓ | — |
+| alumni worldwide | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| percentile in MAP math | — | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
+| re-enrollment | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| Middle School students per teacher | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
 
 **Students & Campus** `size`
 
-| Data point | Cannon | Carmel Christian | Charlotte Catholic High | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Charlotte Preparatory | Covenant Day | Davidson Day | Gaston Day | Hickory Grove Christian | Providence Day | Trinity Episcopal |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Students enrolled | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Upper School students | ✓ | — | — | ✓ | ✓ | ✓ | — | — | ✓ | — | — | ✓ | — |
-| Lower and Middle School students | not stated | — | — | — | not stated | not stated | — | not stated | not stated | — | — | — | — |
-| Students per instructor | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| Average class size | not stated | ✓ | not stated | — | not stated | not stated | ✓ | — | ✓ | ✓ | — | — | not stated |
-| Grades served | ✓ | ✓ | ✓ | ✓ | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Campus | ✓ | not stated | — | ✓ | — | ✓ | not stated | not stated | ✓ | not stated | not stated | ✓ | not stated |
-| ZIP codes | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| Students of color | ✓ | — | — | — | ✓ | — | ✓ | — | — | — | ✓ | ✓ | — |
-| Bus routes | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| Re-enrollment rate | not stated | not stated | not stated | — | ✓ | not stated | not stated | not stated | not stated | not stated | not stated | ✓ | not stated |
-| Alumni | ✓ | — | ✓ | — | — | ✓ | ✓ | not stated | — | not stated | — | ✓ | ✓ |
-| *Note paragraph* | ✓ | — | — | ✓ | — | — | — | ✓ | — | ✓ | — | — | ✓ |
-| High School students | — | ✓ | — | — | — | — | — | ✓ | — | — | ✓ | — | — |
-| Elementary and Middle School students | — | not stated | — | — | — | — | — | — | — | — | — | — | — |
-| Students per teacher | — | ✓ | — | not stated | — | ✓ | ✓ | ✓ | ✓ | — | not stated | ✓ | — |
-| Families | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| Hours of school | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| Seniors who started in kindergarten | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| Graduating classes | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| Students per faculty member | — | — | ✓ | — | ✓ | — | — | — | — | ✓ | — | — | — |
-| Seniors | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| On this campus since | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| A laptop for every student | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| Lower School students | — | — | — | ✓ | — | — | — | — | — | — | — | ✓ | — |
-| Middle School students | — | — | — | ✓ | — | — | — | — | — | — | ✓ | ✓ | — |
-| Class size | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| Churches | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| Retention rate | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| Students per faculty member, Upper School | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| Where families live | — | — | — | — | ✓ | — | — | — | ✓ | ✓ | — | — | — |
-| Campuses | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| International students | — | — | — | — | ✓ | — | — | — | — | — | ✓ | — | — |
-| Alumni network | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| Students in each division | — | — | — | — | — | — | not stated | — | — | not stated | — | — | not stated |
-| Countries represented | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
-| Average class size, junior kindergarten | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| Average class size, kindergarten | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| Average class size, grades 1–3 | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| Average class size, grades 4–5 | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| Average class size, middle and high school | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| High school building | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| Warner Park | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| Average class size, Upper School | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
-| Gateway Campus | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
-| Seniors, Class of 2026 | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
-| Rankin Hall | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
-| Elementary School students | — | — | — | — | — | — | — | — | — | — | not stated | — | — |
-| Middle School class size | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
-| Elementary and High School class size | — | — | — | — | — | — | — | — | — | — | not stated | — | — |
-| MAP math percentile | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
-| Early Education Center | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
-| Bilingual students | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
-| Elementary bilingual students | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
-| Middle School bilingual students | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
-| Average class size, Lower School | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| Average class size, Middle and Upper School | — | — | — | — | — | — | — | — | — | — | — | not stated | — |
-| Countries of origin | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| Lower School students per teacher | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
-| Middle School students per teacher | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
-| ZIP codes represented | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
-| Walks to ImaginOn | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
-| Class of 2026 “lifers” | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| Data point | Cannon | Carmel Christian | Charlotte Catholic High | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Charlotte Preparatory | Covenant Day | Davidson Day | Gaston Day | Hickory Grove Christian | Providence Day | SouthLake Christian Academy | Trinity Episcopal |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Students enrolled | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Upper School students | ✓ | — | — | ✓ | ✓ | ✓ | — | — | ✓ | — | — | ✓ | ✓ | — |
+| Lower and Middle School students | not stated | — | — | — | not stated | not stated | — | not stated | not stated | — | — | — | — | — |
+| Students per instructor | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Average class size | not stated | ✓ | not stated | — | not stated | not stated | ✓ | — | ✓ | ✓ | — | — | — | not stated |
+| Grades served | ✓ | ✓ | ✓ | ✓ | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Campus | ✓ | not stated | — | ✓ | — | ✓ | not stated | not stated | ✓ | not stated | not stated | ✓ | ✓ | not stated |
+| ZIP codes | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Students of color | ✓ | — | — | — | ✓ | — | ✓ | — | — | — | ✓ | ✓ | — | — |
+| Bus routes | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Re-enrollment rate | not stated | not stated | not stated | — | ✓ | not stated | not stated | not stated | not stated | not stated | not stated | ✓ | ✓ | not stated |
+| Alumni | ✓ | — | ✓ | — | — | ✓ | ✓ | not stated | — | not stated | — | ✓ | not stated | ✓ |
+| *Note paragraph* | ✓ | — | — | ✓ | — | — | — | ✓ | — | ✓ | — | — | ✓ | ✓ |
+| High School students | — | ✓ | — | — | — | — | — | ✓ | — | — | ✓ | — | — | — |
+| Elementary and Middle School students | — | not stated | — | — | — | — | — | — | — | — | — | — | — | — |
+| Students per teacher | — | ✓ | — | not stated | — | ✓ | ✓ | ✓ | ✓ | — | not stated | ✓ | ✓ | — |
+| Families | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| Hours of school | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| Seniors who started in kindergarten | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| Graduating classes | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| Students per faculty member | — | — | ✓ | — | ✓ | — | — | — | — | ✓ | — | — | — | — |
+| Seniors | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| On this campus since | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| A laptop for every student | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| Lower School students | — | — | — | ✓ | — | — | — | — | — | — | — | ✓ | ✓ | — |
+| Middle School students | — | — | — | ✓ | — | — | — | — | — | — | ✓ | ✓ | ✓ | — |
+| Class size | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| Churches | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| Retention rate | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| Students per faculty member, Upper School | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| Where families live | — | — | — | — | ✓ | — | — | — | ✓ | ✓ | — | — | — | — |
+| Campuses | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| International students | — | — | — | — | ✓ | — | — | — | — | — | ✓ | — | — | — |
+| Alumni network | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| Students in each division | — | — | — | — | — | — | not stated | — | — | not stated | — | — | — | not stated |
+| Countries represented | — | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
+| Average class size, junior kindergarten | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| Average class size, kindergarten | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| Average class size, grades 1–3 | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| Average class size, grades 4–5 | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| Average class size, middle and high school | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| High school building | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| Warner Park | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| Average class size, Upper School | — | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
+| Gateway Campus | — | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
+| Seniors, Class of 2026 | — | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
+| Rankin Hall | — | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
+| Elementary School students | — | — | — | — | — | — | — | — | — | — | not stated | — | — | — |
+| Middle School class size | — | — | — | — | — | — | — | — | — | — | ✓ | — | ✓ | — |
+| Elementary and High School class size | — | — | — | — | — | — | — | — | — | — | not stated | — | — | — |
+| MAP math percentile | — | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
+| Early Education Center | — | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
+| Bilingual students | — | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
+| Elementary bilingual students | — | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
+| Middle School bilingual students | — | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
+| Average class size, Lower School | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| Average class size, Middle and Upper School | — | — | — | — | — | — | — | — | — | — | — | not stated | — | — |
+| Countries of origin | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| Junior kindergarten class size | — | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
+| Kindergarten–grade 4 class size | — | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
+| Upper School class size | — | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
+| School day | — | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
+| Counties | — | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
+| Lower School students per teacher | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| Middle School students per teacher | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| ZIP codes represented | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| Walks to ImaginOn | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| Class of 2026 “lifers” | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
 
 **The Faculty** `faculty`
 
-| Data point | Cannon | Carmel Christian | Charlotte Catholic High | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Charlotte Preparatory | Covenant Day | Davidson Day | Gaston Day | Hickory Grove Christian | Providence Day | Trinity Episcopal |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Advanced degrees | ✓ | not stated | ✓ | ✓ | — | — | ✓ | — | not stated | not stated | not stated | — | not stated |
-| Full-time faculty, Upper School | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| Advanced degrees, Upper School | ✓ | — | — | — | ✓ | ✓ | — | — | — | — | — | ✓ | — |
-| Teachers | not stated | — | not stated | not stated | — | — | not stated | not stated | not stated | — | — | — | — |
-| How long teachers stay | not stated | not stated | not stated | ✓ | not stated | not stated | not stated | not stated | not stated | not stated | not stated | not stated | not stated |
-| *Note paragraph* | ✓ | — | ✓ | ✓ | ✓ | ✓ | ✓ | — | ✓ | ✓ | — | ✓ | ✓ |
-| Faculty | — | ✓ | — | — | — | — | — | — | — | — | not stated | — | ✓ |
-| Teaching assistants | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| Faculty and staff | — | — | ✓ | — | ✓ | — | — | — | — | — | — | — | — |
-| Employees | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| Upper School staff | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| Advanced degrees, Lower and Middle School | — | — | — | — | not stated | not stated | — | — | — | — | — | not stated | — |
-| Professional development, Upper School | — | — | — | — | ✓ | ✓ | — | — | — | — | — | — | — |
-| Faculty of color | — | — | — | — | ✓ | — | — | — | — | — | — | ✓ | — |
-| Faculty and staff, whole school | — | — | — | — | — | not stated | — | — | — | — | — | — | — |
-| Upper School faculty and staff | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
-| Full-time employees | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| High school teachers with advanced degrees | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| Lower and Middle School advanced degrees | — | — | — | — | — | — | — | not stated | — | — | — | — | — |
-| High school teachers’ degrees | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| Teaching licenses | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| Teaching faculty, Upper School | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
-| Full-time faculty | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
-| Middle School teachers | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
-| Lower School faculty | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| Middle School faculty | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| Upper School faculty | — | — | — | — | — | — | — | — | — | — | — | not stated | — |
-| Master’s degrees | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| Doctorates | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| Administrative staff | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
-| Extended Day & support staff | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
-| Staff pursuing advanced degrees | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
-| Professional development | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| Data point | Cannon | Carmel Christian | Charlotte Catholic High | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Charlotte Preparatory | Covenant Day | Davidson Day | Gaston Day | Hickory Grove Christian | Providence Day | SouthLake Christian Academy | Trinity Episcopal |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Advanced degrees | ✓ | not stated | ✓ | ✓ | — | — | ✓ | — | not stated | not stated | not stated | — | not stated | not stated |
+| Full-time faculty, Upper School | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Advanced degrees, Upper School | ✓ | — | — | — | ✓ | ✓ | — | — | — | — | — | ✓ | — | — |
+| Teachers | not stated | — | not stated | not stated | — | — | not stated | not stated | not stated | — | — | — | not stated | — |
+| How long teachers stay | not stated | not stated | not stated | ✓ | not stated | not stated | not stated | not stated | not stated | not stated | not stated | not stated | ✓ | not stated |
+| *Note paragraph* | ✓ | — | ✓ | ✓ | ✓ | ✓ | ✓ | — | ✓ | ✓ | — | ✓ | — | ✓ |
+| Faculty | — | ✓ | — | — | — | — | — | — | — | — | not stated | — | — | ✓ |
+| Teaching assistants | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| Faculty and staff | — | — | ✓ | — | ✓ | — | — | — | — | — | — | — | ✓ | — |
+| Employees | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| Upper School staff | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| Advanced degrees, Lower and Middle School | — | — | — | — | not stated | not stated | — | — | — | — | — | not stated | — | — |
+| Professional development, Upper School | — | — | — | — | ✓ | ✓ | — | — | — | — | — | — | — | — |
+| Faculty of color | — | — | — | — | ✓ | — | — | — | — | — | — | ✓ | — | — |
+| Faculty and staff, whole school | — | — | — | — | — | not stated | — | — | — | — | — | — | — | — |
+| Upper School faculty and staff | — | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
+| Full-time employees | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| High school teachers with advanced degrees | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| Lower and Middle School advanced degrees | — | — | — | — | — | — | — | not stated | — | — | — | — | — | — |
+| High school teachers’ degrees | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| Teaching licenses | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| Teaching faculty, Upper School | — | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
+| Full-time faculty | — | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
+| Middle School teachers | — | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
+| Lower School faculty | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| Middle School faculty | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| Upper School faculty | — | — | — | — | — | — | — | — | — | — | — | not stated | — | — |
+| Master’s degrees | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| Doctorates | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| Teacher certification | — | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
+| Administrative staff | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| Extended Day & support staff | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| Staff pursuing advanced degrees | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| Professional development | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
 
 **Accreditation & Leadership** `governance`
 
-| Data point | Cannon | Carmel Christian | Charlotte Catholic High | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Charlotte Preparatory | Covenant Day | Davidson Day | Gaston Day | Hickory Grove Christian | Providence Day | Trinity Episcopal |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| ACCREDITED · Southern Association of Independent Schools | ✓ | — | — | ✓ | ✓ | ✓ | — | — | ✓ | — | — | ✓ | — |
-| MEMBER · Associations | ✓ | ✓ | — | ✓ | — | — | ✓ | ✓ | ✓ | ✓ | — | — | ✓ |
-| HEAD · Mike Drew, Head of School | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| LEADER · Dr. Regina Nixon, Assistant Head of School | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| LEADER · Division heads | ✓ | — | — | — | ✓ | ✓ | ✓ | — | ✓ | — | — | ✓ | — |
-| LEADER · Leadership Team | ✓ | — | — | — | — | — | — | — | ✓ | — | — | — | — |
-| BOARD · Board of Trustees | ✓ | — | — | ✓ | — | — | ✓ | — | ✓ | ✓ | — | — | ✓ |
-| MISSION · The school’s mission | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| MISSION · The school’s vision | ✓ | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| ACCREDITED · Cognia | — | ✓ | — | — | — | — | ✓ | — | — | ✓ | ✓ | — | — |
-| ACCREDITED · Association of Christian Schools International | — | ✓ | — | — | — | — | — | — | — | — | ✓ | — | — |
-| HEAD · Dr. Jay Hancock, Head of School | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| LEADER · Dr. Chris Fryar, Associate Head of School | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| LEADER · Division principals | — | ✓ | — | ✓ | — | — | — | — | — | — | ✓ | — | — |
-| LEADER · Executive directors | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| BOARD · School Board, 2026–27 | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| BOARD · Carmel Educational Foundation | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| MISSION · Core values | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| PLAN · Five-Year Strategic Plan, 2022–2027 | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| MOTTO · Scientia et Sapientia in Christo | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| ACCREDITED · Lumen Accreditation | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| HEAD · Michael Seeley, President | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| LEADER · Kurt Telford, Principal | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| LEADER · Assistant principals and deans | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| LEADER · Leadership team | — | — | ✓ | — | — | — | ✓ | — | — | ✓ | — | — | — |
-| BOARD · Advisory Council | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| BOARD · Mecklenburg Area Catholic Schools | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| BOARD · CCHS Foundation | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| PLAN · Strategic Framework | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| ACCREDITED · Southern Association of Colleges and Schools | — | — | — | ✓ | ✓ | — | — | ✓ | ✓ | — | — | ✓ | — |
-| ACCREDITED · North Carolina Department of Public Instruction | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| HEAD · Barry Giller, Head of School | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| LEADER · Associate Heads of School | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| PLAN · The Master Campus Plan | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| MEMBER · National and state associations | — | — | — | — | ✓ | — | — | — | — | — | — | ✓ | — |
-| HEAD · Dr. Tara Christie Kinsey, Head of School | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| BOARD · Board of Trustees, 2026–27 | — | — | — | — | ✓ | ✓ | — | — | — | — | — | ✓ | — |
-| PLAN · The Bold Visionary Plan | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| HEAD · Chuck Baldecchi, Head of School | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
-| PLAN · Latin Leads: The Five Goals | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
-| ACCREDITED · Southern Association of Independent Schools (SAIS) | — | — | — | — | — | — | ✓ | — | — | — | — | — | ✓ |
-| HEAD · Todd Ballaban, Head of School | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
-| MISSION · Four pillars | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
-| PLAN · Writing Our Next Chapter | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
-| PLAN · Campus master plan | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
-| ACCREDITED · Christian Schools International | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| ACCREDITED · National Council for Private School Accreditation | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| MEMBER · Council on Educational Standards and Accountability | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| HEAD · Mark Helmer, Head of School | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| LEADER · Jason Klohr, Associate Head of School | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| LEADER · Britton Goodling, High School Interim Principal | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| LEADER · Donna Deans, Middle School Principal | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| BOARD · Board of Trustees, 2026–2027 | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| MOTTO · Every thought captive | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| COLORS · Navy blue | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| HEAD · Andrew R. Bishop, Head of School | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
-| LEADER · Assistant division heads | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
-| PLAN · Moving Forward, Together | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
-| MEMBER · North Carolina Department of Education | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
-| HEAD · Davidson R. Hobson, Head of School | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
-| LEADER · Division leaders | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
-| MISSION · Community values | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
-| MISSION · Core beliefs | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
-| PLAN · Lead the Way | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
-| MEMBER · NCISAA and the Metrolina Athletic Conference | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
-| LEADER · Clint Pressley, Senior Pastor, Hickory Grove Baptist Church | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
-| HEAD · Dr. Jimmie Quesinberry, Head of School | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
-| BOARD · Advisory Board | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
-| LEADER · Directors | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
-| LEADER · Early Education Center | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
-| MISSION · Vision | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
-| MISSION · Expected Student Outcomes | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
-| HEAD · Dr. Glyn Cowlishaw, Head of School | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| LEADER · Dr. Michael Magno, incoming Head of School | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| BOARD · Alumni Association | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| PLAN · The Strategic Framework | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| HEAD · Imana Sherrill, Head of School | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
-| LEADER · Tracy Onze, Head of Middle School | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
-| LEADER · Senior Leadership Team | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
-| MISSION · Three core values | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| Data point | Cannon | Carmel Christian | Charlotte Catholic High | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Charlotte Preparatory | Covenant Day | Davidson Day | Gaston Day | Hickory Grove Christian | Providence Day | SouthLake Christian Academy | Trinity Episcopal |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| ACCREDITED · Southern Association of Independent Schools | ✓ | — | — | ✓ | ✓ | ✓ | — | — | ✓ | — | — | ✓ | — | — |
+| MEMBER · Associations | ✓ | ✓ | — | ✓ | — | — | ✓ | ✓ | ✓ | ✓ | — | — | ✓ | ✓ |
+| HEAD · Mike Drew, Head of School | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| LEADER · Dr. Regina Nixon, Assistant Head of School | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| LEADER · Division heads | ✓ | — | — | — | ✓ | ✓ | ✓ | — | ✓ | — | — | ✓ | — | — |
+| LEADER · Leadership Team | ✓ | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
+| BOARD · Board of Trustees | ✓ | — | — | ✓ | — | — | ✓ | — | ✓ | ✓ | — | — | — | ✓ |
+| MISSION · The school’s mission | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| MISSION · The school’s vision | ✓ | — | ✓ | — | — | — | — | — | — | — | — | — | ✓ | — |
+| ACCREDITED · Cognia | — | ✓ | — | — | — | — | ✓ | — | — | ✓ | ✓ | — | ✓ | — |
+| ACCREDITED · Association of Christian Schools International | — | ✓ | — | — | — | — | — | — | — | — | ✓ | — | ✓ | — |
+| HEAD · Dr. Jay Hancock, Head of School | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| LEADER · Dr. Chris Fryar, Associate Head of School | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| LEADER · Division principals | — | ✓ | — | ✓ | — | — | — | — | — | — | ✓ | — | — | — |
+| LEADER · Executive directors | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| BOARD · School Board, 2026–27 | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| BOARD · Carmel Educational Foundation | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| MISSION · Core values | — | ✓ | — | — | — | — | — | — | — | — | — | — | ✓ | — |
+| PLAN · Five-Year Strategic Plan, 2022–2027 | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| MOTTO · Scientia et Sapientia in Christo | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| ACCREDITED · Lumen Accreditation | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| HEAD · Michael Seeley, President | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| LEADER · Kurt Telford, Principal | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| LEADER · Assistant principals and deans | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| LEADER · Leadership team | — | — | ✓ | — | — | — | ✓ | — | — | ✓ | — | — | — | — |
+| BOARD · Advisory Council | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| BOARD · Mecklenburg Area Catholic Schools | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| BOARD · CCHS Foundation | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| PLAN · Strategic Framework | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| ACCREDITED · Southern Association of Colleges and Schools | — | — | — | ✓ | ✓ | — | — | ✓ | ✓ | — | — | ✓ | — | — |
+| ACCREDITED · North Carolina Department of Public Instruction | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| HEAD · Barry Giller, Head of School | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| LEADER · Associate Heads of School | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| PLAN · The Master Campus Plan | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| MEMBER · National and state associations | — | — | — | — | ✓ | — | — | — | — | — | — | ✓ | — | — |
+| HEAD · Dr. Tara Christie Kinsey, Head of School | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| BOARD · Board of Trustees, 2026–27 | — | — | — | — | ✓ | ✓ | — | — | — | — | — | ✓ | ✓ | — |
+| PLAN · The Bold Visionary Plan | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| HEAD · Chuck Baldecchi, Head of School | — | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
+| PLAN · Latin Leads: The Five Goals | — | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
+| ACCREDITED · Southern Association of Independent Schools (SAIS) | — | — | — | — | — | — | ✓ | — | — | — | — | — | — | ✓ |
+| HEAD · Todd Ballaban, Head of School | — | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
+| MISSION · Four pillars | — | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
+| PLAN · Writing Our Next Chapter | — | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
+| PLAN · Campus master plan | — | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
+| ACCREDITED · Christian Schools International | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| ACCREDITED · National Council for Private School Accreditation | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| MEMBER · Council on Educational Standards and Accountability | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| HEAD · Mark Helmer, Head of School | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| LEADER · Jason Klohr, Associate Head of School | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| LEADER · Britton Goodling, High School Interim Principal | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| LEADER · Donna Deans, Middle School Principal | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| BOARD · Board of Trustees, 2026–2027 | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| MOTTO · Every thought captive | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| COLORS · Navy blue | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| HEAD · Andrew R. Bishop, Head of School | — | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
+| LEADER · Assistant division heads | — | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
+| PLAN · Moving Forward, Together | — | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
+| MEMBER · North Carolina Department of Education | — | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
+| HEAD · Davidson R. Hobson, Head of School | — | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
+| LEADER · Division leaders | — | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
+| MISSION · Community values | — | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
+| MISSION · Core beliefs | — | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
+| PLAN · Lead the Way | — | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
+| MEMBER · NCISAA and the Metrolina Athletic Conference | — | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
+| LEADER · Clint Pressley, Senior Pastor, Hickory Grove Baptist Church | — | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
+| HEAD · Dr. Jimmie Quesinberry, Head of School | — | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
+| BOARD · Advisory Board | — | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
+| LEADER · Directors | — | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
+| LEADER · Early Education Center | — | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
+| MISSION · Vision | — | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
+| MISSION · Expected Student Outcomes | — | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
+| HEAD · Dr. Glyn Cowlishaw, Head of School | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| LEADER · Dr. Michael Magno, incoming Head of School | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| BOARD · Alumni Association | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| PLAN · The Strategic Framework | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| *Note paragraph* | — | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
+| HEAD · Scott Dillon, Head of School | — | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
+| LEADER · Chris Jones, Associate Head of School | — | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
+| LEADER · Principals | — | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
+| LEADER · Department leadership | — | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
+| HEAD · Imana Sherrill, Head of School | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| LEADER · Tracy Onze, Head of Middle School | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| LEADER · Senior Leadership Team | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| MISSION · Three core values | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
 
 **The School’s Finances** `finances`
 
-| Data point | Cannon | Carmel Christian | Charlotte Catholic High | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Charlotte Preparatory | Covenant Day | Davidson Day | Gaston Day | Hickory Grove Christian | Providence Day | Trinity Episcopal |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Endowment | ✓ | ✓ | not stated | ✓ | ✓ | ✓ | ✓ | — | ✓ | ✓ | — | ✓ | ✓ |
-| Net assets | ✓ | — | — | ✓ | ✓ | ✓ | ✓ | — | ✓ | ✓ | — | ✓ | ✓ |
-| Total giving, 2025–26 | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| Cannon Fund, 2025–26 | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| Unrestricted gifts | ✓ | — | — | — | — | — | — | — | — | ✓ | — | — | — |
-| Families who gave | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| Board giving | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| A Flourishing Future | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| Building Bright Futures | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| *Note paragraph* | ✓ | — | — | ✓ | — | — | ✓ | — | ✓ | ✓ | — | — | ✓ |
-| Yearly budget | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| Tuition’s share of income | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| Salaries and benefits | — | ✓ | — | ✓ | — | — | ✓ | ✓ | — | — | — | — | — |
-| Operations | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| Gifts, 2025–26 | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| Carmel Fund campaign | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| Set aside for classrooms | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| Set aside for campus | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| Legacy Fund goal | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| Grounded in Tradition, Focused on the Future | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| Raised so far | — | — | ✓ | — | — | — | — | ✓ | — | — | — | — | — |
-| Campaign goal | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| First phase | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| Second phase | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| Annual fund | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| Gala | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| Tuition’s share of revenue | — | — | — | ✓ | — | — | ✓ | — | — | — | — | — | — |
-| Gifts’ share of revenue | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| Annual Fund, 2024–25 | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| Annual Fund goal | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| Capital gifts, 2024–25 | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| Giving Day | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| Annual fund, 2025–26 | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| Annual fund’s share of the budget | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| What tuition covers | — | — | — | — | ✓ | ✓ | — | — | — | — | — | not stated | — |
-| Average gift | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| Endowment and scholarship funds | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| Total raised, 2025–26 | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
-| Latin Fund, 2025–26 | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
-| Operating support, 2025–26 | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
-| Gifts to the endowment, 2025–26 | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
-| Latin Fund donors | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
-| Parent participation | — | — | — | — | — | ✓ | ✓ | — | — | — | — | — | — |
-| Alumni donors | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
-| Vision2020 campaign | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
-| #OnePrepStrong | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
-| The Prep Fund | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
-| Giving by trustees, faculty and staff | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
-| 2026–27 Prep Fund goal | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
-| Operating budget | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| Tuition and fees | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| Paid by tuition and school revenue | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| Interest and endowment draw | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| Support from the church | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| Gifts to the budget | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| Classroom and operating costs | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| Buildings and facilities | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| Athletics and Warner Park | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| Endowments | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| Lions Fund | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| All cash gifts, 2025–26 | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| Donors, 2025–26 | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| Forever Covenant campaign goal | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| Warner Park gifts, 2025–26 | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| Davidson Day Fund | — | — | — | — | — | — | — | — | not stated | — | — | — | — |
-| Gaston Day School Fund | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
-| Giving by faculty, staff and trustees | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
-| Raised for new academic spaces | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
-| Endowment goal | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| Endowed funds | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| Annual fund raised | — | — | — | — | — | — | — | — | — | — | — | not stated | — |
-| Charging Forward Campaign | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| Cornerstone Society | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| Operating budget, 2026–27 | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
-| Tuition’s share of cost | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
-| Trinity Fund, 2025–26 | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
-| Share of the operating budget | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
-| Family participation | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
-| Donors | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
-| True North | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
-| True North family participation | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
-| True North donors | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| Data point | Cannon | Carmel Christian | Charlotte Catholic High | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Charlotte Preparatory | Covenant Day | Davidson Day | Gaston Day | Hickory Grove Christian | Providence Day | SouthLake Christian Academy | Trinity Episcopal |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Endowment | ✓ | ✓ | not stated | ✓ | ✓ | ✓ | ✓ | — | ✓ | ✓ | — | ✓ | — | ✓ |
+| Net assets | ✓ | — | — | ✓ | ✓ | ✓ | ✓ | — | ✓ | ✓ | — | ✓ | — | ✓ |
+| Total giving, 2025–26 | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Cannon Fund, 2025–26 | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Unrestricted gifts | ✓ | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
+| Families who gave | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Board giving | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| A Flourishing Future | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Building Bright Futures | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| *Note paragraph* | ✓ | — | — | ✓ | — | — | ✓ | — | ✓ | ✓ | — | — | — | ✓ |
+| Yearly budget | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| Tuition’s share of income | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| Salaries and benefits | — | ✓ | — | ✓ | — | — | ✓ | ✓ | — | — | — | — | — | — |
+| Operations | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| Gifts, 2025–26 | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| Carmel Fund campaign | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| Set aside for classrooms | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| Set aside for campus | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| Legacy Fund goal | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| Grounded in Tradition, Focused on the Future | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| Raised so far | — | — | ✓ | — | — | — | — | ✓ | — | — | — | — | — | — |
+| Campaign goal | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| First phase | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| Second phase | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| Annual fund | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| Gala | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| Tuition’s share of revenue | — | — | — | ✓ | — | — | ✓ | — | — | — | — | — | — | — |
+| Gifts’ share of revenue | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| Annual Fund, 2024–25 | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| Annual Fund goal | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| Capital gifts, 2024–25 | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| Giving Day | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| Annual fund, 2025–26 | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| Annual fund’s share of the budget | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| What tuition covers | — | — | — | — | ✓ | ✓ | — | — | — | — | — | not stated | — | — |
+| Average gift | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| Endowment and scholarship funds | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| Total raised, 2025–26 | — | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
+| Latin Fund, 2025–26 | — | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
+| Operating support, 2025–26 | — | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
+| Gifts to the endowment, 2025–26 | — | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
+| Latin Fund donors | — | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
+| Parent participation | — | — | — | — | — | ✓ | ✓ | — | — | — | — | — | — | — |
+| Alumni donors | — | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
+| Vision2020 campaign | — | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
+| #OnePrepStrong | — | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
+| The Prep Fund | — | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
+| Giving by trustees, faculty and staff | — | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
+| 2026–27 Prep Fund goal | — | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
+| Operating budget | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| Tuition and fees | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| Paid by tuition and school revenue | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| Interest and endowment draw | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| Support from the church | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| Gifts to the budget | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| Classroom and operating costs | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| Buildings and facilities | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| Athletics and Warner Park | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| Endowments | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| Lions Fund | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| All cash gifts, 2025–26 | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| Donors, 2025–26 | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| Forever Covenant campaign goal | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| Warner Park gifts, 2025–26 | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| Davidson Day Fund | — | — | — | — | — | — | — | — | not stated | — | — | — | — | — |
+| Gaston Day School Fund | — | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
+| Giving by faculty, staff and trustees | — | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
+| Raised for new academic spaces | — | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
+| Endowment goal | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| Endowed funds | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| Annual fund raised | — | — | — | — | — | — | — | — | — | — | — | not stated | — | — |
+| Charging Forward Campaign | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| Cornerstone Society | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| Operating budget, 2026–27 | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| Tuition’s share of cost | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| Trinity Fund, 2025–26 | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| Share of the operating budget | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| Family participation | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| Donors | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| True North | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| True North family participation | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| True North donors | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
 
 **History** `history`
 
-| Data point | Cannon | Carmel Christian | Charlotte Catholic High | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Charlotte Preparatory | Covenant Day | Davidson Day | Gaston Day | Hickory Grove Christian | Providence Day | Trinity Episcopal |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| 1969 · Cabarrus Academy opens | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| 1972 · The first graduating class | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| 1975 · The Upper School closes | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| 1976 · Kindergarten is added | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| 1984 · First accreditation | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| 1986 · The Middle School closes | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| 1994 · The move to Poplar Tent Road | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| 1997 · The upper grades return | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| 1998 · A new name | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| 2002 · The first Cannon School graduates | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| 2005 · The Outback | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| 2007 · Adaptive Expertise | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| 2008 · An Upper School addition | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| 2011 · A new front entrance | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| 2014 · Building Bright Futures | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| 2015 · Randy Marion Field and a bigger dining hall | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| 2018 · The Mill | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| 2019 · Fifty years | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| 2019 · Hill Grimmett Multipurpose Athletic Center | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| 2024 · 1050 students | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| 2024 · The Texas Grace Audio Lab | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| 2025 · Breaking ground | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| 2026 · The Upper School expansion opens | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
-| Group: Heads of School | 8 entries | — | — | — | 16 entries | 6 entries | — | — | — | — | — | — | — |
-| Group: Motto and core values | 1 entries | — | — | — | — | 1 entries | — | — | — | — | — | — | — |
-| 1993 · The school is founded | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| 1998 · Carmel Educational Foundation | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| 2000 · The Cougar | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| 2010 · The high school opens | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| 2017 · Student Center and gym | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| 2021 · Mission Forward | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| 2022–2027 · Five-Year Strategic Plan | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| 2024 · The Legacy Fund | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| 2025–26 · A graduate’s child enrolls | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| 2026 · Thirteen graduating classes | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
-| 1887 · St. Mary’s Seminary | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| 1955 · Charlotte Catholic High School | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| 1961 · Our Lady of Mercy | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| 1968 · One school again | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| 1974 · The CCHS Foundation | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| 1980–2000 · Sister Paulette Williams, RSM | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| 1989 · The Alumni Association | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| 1992 · MACS | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| 1994 · Building Faith through Education | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| 1995 · Pineville-Matthews Road | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| 2001–03 · Sixteen classrooms and a chapel | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| 2014 · A parking deck | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| 2015 · Stadium improvements | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| 2016 · The Teacher Impact Fund | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| 2021–22 · The CCHS Annual Fund | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| 2022 · MACS Fine Arts Center | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| 2022–23 · The Advisory Council | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| 2024 · A building for engineering and technology | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| 2025–26 · St. Augustine Scholars Program | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| 2026 · Michael Seeley, President | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| 2026 · Campus renovation | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
-| 1950 · The school opens | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| 1960 · Christian High School is founded | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| 1964 · The first graduating class | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| 1969 · The two schools merge | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| 1972 · The move to Sardis Road | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| 1976 · A new name | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| 1982 · SACS accreditation | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| 1997 · The Early Education Building | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| 2010 · A new Head of School | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| 2012 · Warner Field House and the Guy Gym | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| 2013–14 · All-inclusive dining | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| 2014 · The Hendrick Center for Arts and Science | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| 2015 · A new media center, field and track | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| 2017 · The Center for Worship and Performing Arts | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| 2022 · The Middle School Building | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| 2022 · A new athletic complex | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| 2022–2026 · Apple Distinguished School | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| 2023 · The Upper School Building | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| 2024 · A renovated dining hall | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| 2025 · The Efird Administration Building | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| 2026 · The 75th year | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| 2027 · The Saleh Athletic Center | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
-| 1941 · The school opens | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| 1951 · A financial aid commitment | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| 1951 · French from preschool | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| 1960 · The Cannon Campus opens | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| 1962 · The first graduating class | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| 1968 · The campus doubles | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| 1980 · Merger with Carmel Academy | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| 1980 · The Buccaneers | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| 1980 · Before- and after-school care begins | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| 1982 · English as a Second Language | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| 1987 · Sports medicine on campus | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| 1988 · The International Studies Program begins | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| 1992 · The IB Diploma Program begins | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| 2009 · A new Head of School | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| 2018 · Two new buildings | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| 2020 · The Belk Upper School Learning Center opens | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| 2022 · Our Farm becomes an outdoor learning lab | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| 2025 · A new Head of School | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| 2026 · The Bold Visionary Plan | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
-| Group: Seal, motto and colors | — | — | — | — | 3 entries | — | — | — | — | — | — | — | — |
-| 1970 · The school opens | — | — | — | — | — | ✓ | — | — | — | — | — | ✓ | — |
-| 1970 · The Hawks | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
-| 1986 · Thies Auditorium | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
-| 2019 · A new Head of School | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
-| 2021 · Vision2020 ends | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
-| 2021–22 · A new strategic plan | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
-| 2024 · Thies Auditorium renovated | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
-| Group: Board Chairs | — | — | — | — | — | 21 entries | — | — | — | — | — | — | — |
-| 1971 · A Montessori school opens | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
-| 1992 · The Sardis Road campus opens | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
-| 1998 · Charlotte Preparatory School | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
-| 2022 · Writing Our Next Chapter | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
-| 2023 · Campus master plan | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
-| 2024–25 · #OnePrepStrong | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
-| 2025 · The new Lower School building opens | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
-| 2025 · Todd Ballaban becomes Head of School | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
-| 1989 · Covenant Day opens | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| 1991 · Wilcox C Building | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| 1999 · Warner Park | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| 2000 · Lions Theater | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| 2004 · Tennis courts | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| 2005 · The first high school opens | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| 2006 · First graduating class | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| 2011 · New space and fields | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| 2013 · Butterfly Garden | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| 2016 · The current high school building | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| 2024 · Covenant Field/Davis Track | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| 2025 · Worship and choir room | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| 2025 · Forever Covenant | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| 2026 · The 1989 Society | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| 2027 · Warner Park’s new facilities | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
-| 1999 · Acclaim Academy of Davidson opens | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
-| 2000 · A new name | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
-| 2001 · Davidson Day School | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
-| 2003 · The Upper School opens | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
-| 2004 · Breaking ground on Jetton Street | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
-| 2007 · The move to Jetton Street | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
-| 2008 · A gym and an auditorium | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
-| 2009 · The first graduates | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
-| 2011 · The first team state championship | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
-| 2020 · Learning from home | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
-| 2024 · The 2A Wells Fargo Cup | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
-| 2024 · Andrew R. Bishop arrives | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
-| 2025 · A new mission and CORE values | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
-| 2025–26 · Moving Forward, Together | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
-| 2026 · A new leadership structure | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
-| 2028 · Gateway Campus | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
-| Group: Colors and mascot | — | — | — | — | — | — | — | — | 1 entries | — | — | — | — |
-| 1967 · Gaston Day opens | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
-| 2019 · Gaston Day School Shanghai Shangde | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
-| 2024–25 · A strategic plan begins | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
-| 2025 · Together We Build Tomorrow | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
-| 2025 · Rankin Hall opens | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
-| 2025–26 · New Lower School classrooms | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
-| 2026–27 · Larger Middle School classrooms | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
-| 1995 · The school opens | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
-| 2013 · International Student Program | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
-| 1987 · Soaring to the Future | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| 1995–1997 · The Campaign for Providence Day School | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| 1998–2003 · Tomorrow Begins Today | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| 2005 · Building the Foundations for Life | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| 2007 · The Global Studies Diploma | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| 2011 · A new Head of School | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| 2013–2018 · Charging Forward | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| 2018 · The Levine Academic Center opens | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| 2023–24 · Brewster Field opens | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| 2024 · The 50th Commencement | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| 2025–26 · Auerbach Hall opens | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| 2026 · The next Head of School is named | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| 2027 · A new Head of School | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
-| 1997 · Founding families seek a site | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
-| 2000 · Trinity Episcopal School opens | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
-| 2001 · Learning cottages and a banner of hope | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
-| 2003 · The Honor Code | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
-| 2004 · The first eighth-grade class graduates | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
-| 2025 · True North goes public | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
-| 2026 · The first Giving Day | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| Data point | Cannon | Carmel Christian | Charlotte Catholic High | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Charlotte Preparatory | Covenant Day | Davidson Day | Gaston Day | Hickory Grove Christian | Providence Day | SouthLake Christian Academy | Trinity Episcopal |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| 1969 · Cabarrus Academy opens | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 1972 · The first graduating class | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 1975 · The Upper School closes | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 1976 · Kindergarten is added | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 1984 · First accreditation | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 1986 · The Middle School closes | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 1994 · The move to Poplar Tent Road | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 1997 · The upper grades return | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 1998 · A new name | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2002 · The first Cannon School graduates | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2005 · The Outback | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2007 · Adaptive Expertise | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2008 · An Upper School addition | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2011 · A new front entrance | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2014 · Building Bright Futures | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2015 · Randy Marion Field and a bigger dining hall | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2018 · The Mill | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2019 · Fifty years | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2019 · Hill Grimmett Multipurpose Athletic Center | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2024 · 1050 students | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2024 · The Texas Grace Audio Lab | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2025 · Breaking ground | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2026 · The Upper School expansion opens | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Group: Heads of School | 8 entries | — | — | — | 16 entries | 6 entries | — | — | — | — | — | — | — | — |
+| Group: Motto and core values | 1 entries | — | — | — | — | 1 entries | — | — | — | — | — | — | — | — |
+| 1993 · The school is founded | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| 1998 · Carmel Educational Foundation | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2000 · The Cougar | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2010 · The high school opens | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2017 · Student Center and gym | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2021 · Mission Forward | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2022–2027 · Five-Year Strategic Plan | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2024 · The Legacy Fund | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2025–26 · A graduate’s child enrolls | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2026 · Thirteen graduating classes | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
+| 1887 · St. Mary’s Seminary | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| 1955 · Charlotte Catholic High School | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| 1961 · Our Lady of Mercy | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| 1968 · One school again | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| 1974 · The CCHS Foundation | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| 1980–2000 · Sister Paulette Williams, RSM | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| 1989 · The Alumni Association | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| 1992 · MACS | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| 1994 · Building Faith through Education | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| 1995 · Pineville-Matthews Road | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| 2001–03 · Sixteen classrooms and a chapel | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| 2014 · A parking deck | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| 2015 · Stadium improvements | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| 2016 · The Teacher Impact Fund | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| 2021–22 · The CCHS Annual Fund | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| 2022 · MACS Fine Arts Center | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| 2022–23 · The Advisory Council | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| 2024 · A building for engineering and technology | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| 2025–26 · St. Augustine Scholars Program | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| 2026 · Michael Seeley, President | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| 2026 · Campus renovation | — | — | ✓ | — | — | — | — | — | — | — | — | — | — | — |
+| 1950 · The school opens | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| 1960 · Christian High School is founded | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| 1964 · The first graduating class | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| 1969 · The two schools merge | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| 1972 · The move to Sardis Road | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| 1976 · A new name | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| 1982 · SACS accreditation | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| 1997 · The Early Education Building | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| 2010 · A new Head of School | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| 2012 · Warner Field House and the Guy Gym | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| 2013–14 · All-inclusive dining | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| 2014 · The Hendrick Center for Arts and Science | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| 2015 · A new media center, field and track | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| 2017 · The Center for Worship and Performing Arts | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| 2022 · The Middle School Building | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| 2022 · A new athletic complex | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| 2022–2026 · Apple Distinguished School | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| 2023 · The Upper School Building | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| 2024 · A renovated dining hall | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| 2025 · The Efird Administration Building | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| 2026 · The 75th year | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| 2027 · The Saleh Athletic Center | — | — | — | ✓ | — | — | — | — | — | — | — | — | — | — |
+| 1941 · The school opens | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| 1951 · A financial aid commitment | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| 1951 · French from preschool | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| 1960 · The Cannon Campus opens | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| 1962 · The first graduating class | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| 1968 · The campus doubles | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| 1980 · Merger with Carmel Academy | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| 1980 · The Buccaneers | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| 1980 · Before- and after-school care begins | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| 1982 · English as a Second Language | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| 1987 · Sports medicine on campus | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| 1988 · The International Studies Program begins | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| 1992 · The IB Diploma Program begins | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| 2009 · A new Head of School | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| 2018 · Two new buildings | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| 2020 · The Belk Upper School Learning Center opens | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| 2022 · Our Farm becomes an outdoor learning lab | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| 2025 · A new Head of School | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| 2026 · The Bold Visionary Plan | — | — | — | — | ✓ | — | — | — | — | — | — | — | — | — |
+| Group: Seal, motto and colors | — | — | — | — | 3 entries | — | — | — | — | — | — | — | — | — |
+| 1970 · The school opens | — | — | — | — | — | ✓ | — | — | — | — | — | ✓ | — | — |
+| 1970 · The Hawks | — | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
+| 1986 · Thies Auditorium | — | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
+| 2019 · A new Head of School | — | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
+| 2021 · Vision2020 ends | — | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
+| 2021–22 · A new strategic plan | — | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
+| 2024 · Thies Auditorium renovated | — | — | — | — | — | ✓ | — | — | — | — | — | — | — | — |
+| Group: Board Chairs | — | — | — | — | — | 21 entries | — | — | — | — | — | — | — | — |
+| 1971 · A Montessori school opens | — | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
+| 1992 · The Sardis Road campus opens | — | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
+| 1998 · Charlotte Preparatory School | — | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
+| 2022 · Writing Our Next Chapter | — | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
+| 2023 · Campus master plan | — | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
+| 2024–25 · #OnePrepStrong | — | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
+| 2025 · The new Lower School building opens | — | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
+| 2025 · Todd Ballaban becomes Head of School | — | — | — | — | — | — | ✓ | — | — | — | — | — | — | — |
+| 1989 · Covenant Day opens | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| 1991 · Wilcox C Building | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| 1999 · Warner Park | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| 2000 · Lions Theater | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| 2004 · Tennis courts | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| 2005 · The first high school opens | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| 2006 · First graduating class | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| 2011 · New space and fields | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| 2013 · Butterfly Garden | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| 2016 · The current high school building | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| 2024 · Covenant Field/Davis Track | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| 2025 · Worship and choir room | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| 2025 · Forever Covenant | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| 2026 · The 1989 Society | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| 2027 · Warner Park’s new facilities | — | — | — | — | — | — | — | ✓ | — | — | — | — | — | — |
+| 1999 · Acclaim Academy of Davidson opens | — | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
+| 2000 · A new name | — | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
+| 2001 · Davidson Day School | — | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
+| 2003 · The Upper School opens | — | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
+| 2004 · Breaking ground on Jetton Street | — | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
+| 2007 · The move to Jetton Street | — | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
+| 2008 · A gym and an auditorium | — | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
+| 2009 · The first graduates | — | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
+| 2011 · The first team state championship | — | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
+| 2020 · Learning from home | — | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
+| 2024 · The 2A Wells Fargo Cup | — | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
+| 2024 · Andrew R. Bishop arrives | — | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
+| 2025 · A new mission and CORE values | — | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
+| 2025–26 · Moving Forward, Together | — | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
+| 2026 · A new leadership structure | — | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
+| 2028 · Gateway Campus | — | — | — | — | — | — | — | — | ✓ | — | — | — | — | — |
+| Group: Colors and mascot | — | — | — | — | — | — | — | — | 1 entries | — | — | — | 1 entries | — |
+| 1967 · Gaston Day opens | — | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
+| 2019 · Gaston Day School Shanghai Shangde | — | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
+| 2024–25 · A strategic plan begins | — | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
+| 2025 · Together We Build Tomorrow | — | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
+| 2025 · Rankin Hall opens | — | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
+| 2025–26 · New Lower School classrooms | — | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
+| 2026–27 · Larger Middle School classrooms | — | — | — | — | — | — | — | — | — | ✓ | — | — | — | — |
+| 1995 · The school opens | — | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
+| 2013 · International Student Program | — | — | — | — | — | — | — | — | — | — | ✓ | — | — | — |
+| 1987 · Soaring to the Future | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| 1995–1997 · The Campaign for Providence Day School | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| 1998–2003 · Tomorrow Begins Today | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| 2005 · Building the Foundations for Life | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| 2007 · The Global Studies Diploma | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| 2011 · A new Head of School | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| 2013–2018 · Charging Forward | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| 2018 · The Levine Academic Center opens | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| 2023–24 · Brewster Field opens | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| 2024 · The 50th Commencement | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| 2025–26 · Auerbach Hall opens | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| 2026 · The next Head of School is named | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| 2027 · A new Head of School | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
+| *Note paragraph* | — | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
+| 1994 · The school opens | — | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
+| 2003 · The first graduates | — | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
+| 1997 · Founding families seek a site | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| 2000 · Trinity Episcopal School opens | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| 2001 · Learning cottages and a banner of hope | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| 2003 · The Honor Code | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| 2004 · The first eighth-grade class graduates | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| 2025 · True North goes public | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
+| 2026 · The first Giving Day | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
 
-**Schools with data:** 13/13
+**Schools with data:** 14/14
 
 <details><summary>Types defined in <code>schoolGlance.ts</code> (16)</summary>
 
@@ -2368,7 +2383,7 @@ data point.
 | Activity or late bus | not stated | not stated | 5:15 pm, Bissell Campus | 5:30 pm, campus | not stated | 5:30 pm, Dining Hall exit drive |
 | Registration deadline | not stated | May 15, 2026–27 | June 5, 2026–27 | June 5, 2026–27 | not stated | not stated |
 
-**Schools with data:** 6/13 — absent: `carmel-christian`, `charlotte-christian`, `charlotte-prep`, `covenant-day`, `davidson-day`, `hickory-grove-christian`, `trinity-episcopal`
+**Schools with data:** 6/14 — absent: `carmel-christian`, `charlotte-christian`, `charlotte-prep`, `covenant-day`, `davidson-day`, `hickory-grove-christian`, `southlake-christian`, `trinity-episcopal`
 
 <details><summary>Types defined in <code>transportation.ts</code> (56)</summary>
 
@@ -2512,162 +2527,162 @@ the brand flag; `check:tuition` holds both flags to the school's tuition bands.
 
 | Row key | Label | Coverage | Flags |
 |---|---|--:|---|
-| `adm-deadline-tk` | TK or JK application deadline | 10/13 | – Q C sub D |
-| `adm-decision-tk` | TK or JK decisions released | 10/13 | – Q C sub D |
-| `adm-deadline-k` | Kindergarten application deadline | 12/13 | – Q C sub D |
-| `adm-decision-k` | Kindergarten decisions released | 12/13 | – Q C sub D |
-| `adm-deadline-6` | 6th-grade application deadline | 12/13 | – Q C sub D |
-| `adm-decision-6` | 6th-grade decisions released | 12/13 | – Q C sub D |
-| `adm-deadline-9` | 9th-grade application deadline | 11/13 | – Q C sub D |
-| `adm-decision-9` | 9th-grade decisions released | 11/13 | – Q C sub D |
-| `adm-app-fee` | Application fee | 13/13 | – Q C sub |
-| `adm-testing-fee` | Testing fee | 13/13 | – Q C sub |
-| `adm-deposit` | Deposit to hold a seat | 13/13 | – Q C sub |
-| `adm-test-tk` | TK or JK assessment | 10/13 | – Q C sub D |
-| `adm-test-k` | Kindergarten assessment | 12/13 | – Q C sub D |
-| `adm-test-6` | 6th-grade entrance test | 12/13 | – Q C sub D |
-| `adm-test-9` | 9th-grade entrance test | 11/13 | – Q C sub D |
-| `adm-visit-9` | Student visit or shadow day | 11/13 | – Q C sub D |
-| `adm-interview-9` | Interview | 11/13 | – Q C sub D |
-| `adm-recs-9` | Recommendations | 11/13 | – Q C sub D |
-| `adm-priority` | Who gets priority | 13/13 | – Q C sub |
+| `adm-deadline-tk` | TK or JK application deadline | 11/14 | – Q C sub D |
+| `adm-decision-tk` | TK or JK decisions released | 11/14 | – Q C sub D |
+| `adm-deadline-k` | Kindergarten application deadline | 13/14 | – Q C sub D |
+| `adm-decision-k` | Kindergarten decisions released | 13/14 | – Q C sub D |
+| `adm-deadline-6` | 6th-grade application deadline | 13/14 | – Q C sub D |
+| `adm-decision-6` | 6th-grade decisions released | 13/14 | – Q C sub D |
+| `adm-deadline-9` | 9th-grade application deadline | 12/14 | – Q C sub D |
+| `adm-decision-9` | 9th-grade decisions released | 12/14 | – Q C sub D |
+| `adm-app-fee` | Application fee | 14/14 | – Q C sub |
+| `adm-testing-fee` | Testing fee | 14/14 | – Q C sub |
+| `adm-deposit` | Deposit to hold a seat | 14/14 | – Q C sub |
+| `adm-test-tk` | TK or JK assessment | 11/14 | – Q C sub D |
+| `adm-test-k` | Kindergarten assessment | 13/14 | – Q C sub D |
+| `adm-test-6` | 6th-grade entrance test | 13/14 | – Q C sub D |
+| `adm-test-9` | 9th-grade entrance test | 12/14 | – Q C sub D |
+| `adm-visit-9` | Student visit or shadow day | 12/14 | – Q C sub D |
+| `adm-interview-9` | Interview | 12/14 | – Q C sub D |
+| `adm-recs-9` | Recommendations | 12/14 | – Q C sub D |
+| `adm-priority` | Who gets priority | 14/14 | – Q C sub |
 
 ### Course Offerings `course-offerings`
 
 | Row key | Label | Coverage | Flags |
 |---|---|--:|---|
-| `us-courses` | Upper School courses catalogued | 11/13 | Q |
-| `advanced-courses` | AP / advanced courses | 11/13 | Q |
-| `us-departments` | Upper School departments | 11/13 | Q |
+| `us-courses` | Upper School courses catalogued | 12/14 | Q |
+| `advanced-courses` | AP / advanced courses | 12/14 | Q |
+| `us-departments` | Upper School departments | 12/14 | Q |
 
 ### Global Exposure `international-travel`
 
 | Row key | Label | Coverage | Flags |
 |---|---|--:|---|
-| `travel-trips` | Trips abroad, 2026–27 | 5/13 | Q C sub |
-| `travel-youngest-division` | Youngest division that travels abroad | 6/13 | – Q C sub |
-| `travel-homestays` | Trips with a host-family stay | 6/13 | Q C sub |
-| `travel-credential` | Global diploma or certificate | 3/13 | – Q C sub |
-| `travel-countries` | Countries reached by trips | 6/13 | Q C sub |
-| `travel-continents` | Continents reached by trips | 6/13 | Q C sub |
+| `travel-trips` | Trips abroad, 2026–27 | 5/14 | Q C sub |
+| `travel-youngest-division` | Youngest division that travels abroad | 6/14 | – Q C sub |
+| `travel-homestays` | Trips with a host-family stay | 6/14 | Q C sub |
+| `travel-credential` | Global diploma or certificate | 3/14 | – Q C sub |
+| `travel-countries` | Countries reached by trips | 6/14 | Q C sub |
+| `travel-continents` | Continents reached by trips | 6/14 | Q C sub |
 
 ### Learning Support & Student Services `learning-support`
 
 | Row key | Label | Coverage | Flags |
 |---|---|--:|---|
-| `ls-named-staff` | Named staff | 6/13 | Q C |
-| `ls-counselors` | School counselors | 6/13 | Q C sub |
-| `ls-extra-fee` | Any service billed beyond tuition | 6/13 | Q C sub |
-| `ls-specialized-teachers` | Specialized teachers | 6/13 | Q C sub |
-| `ls-one-on-one` | 1:1 or small-group help | 6/13 | Q C sub |
-| `ls-ef-coaching` | Executive-function coaching | 6/13 | Q C sub |
-| `ls-accommodations-plan` | Accommodations plan | 6/13 | Q C sub |
-| `ls-support-class` | Support class in the schedule | 6/13 | Q C sub |
-| `ls-entrance-testing` | Entrance testing | 6/13 | Q C sub |
-| `ls-testing-accommodations` | Testing accommodations | 6/13 | Q C sub |
-| `ls-psychoed` | Psychoeducational evaluation | 6/13 | Q C sub |
-| `ls-documents` | Documents needed for support | 6/13 | Q C sub |
-| `ls-speech` | Speech-language therapy | 6/13 | Q C sub |
-| `ls-counseling` | Counseling and emotional support | 6/13 | Q C sub |
-| `ls-crisis` | Crisis resources | 6/13 | Q C sub |
-| `ls-nurse` | School nurse | 6/13 | Q C sub |
+| `ls-named-staff` | Named staff | 6/14 | Q C |
+| `ls-counselors` | School counselors | 6/14 | Q C sub |
+| `ls-extra-fee` | Any service billed beyond tuition | 6/14 | Q C sub |
+| `ls-specialized-teachers` | Specialized teachers | 6/14 | Q C sub |
+| `ls-one-on-one` | 1:1 or small-group help | 6/14 | Q C sub |
+| `ls-ef-coaching` | Executive-function coaching | 6/14 | Q C sub |
+| `ls-accommodations-plan` | Accommodations plan | 6/14 | Q C sub |
+| `ls-support-class` | Support class in the schedule | 6/14 | Q C sub |
+| `ls-entrance-testing` | Entrance testing | 6/14 | Q C sub |
+| `ls-testing-accommodations` | Testing accommodations | 6/14 | Q C sub |
+| `ls-psychoed` | Psychoeducational evaluation | 6/14 | Q C sub |
+| `ls-documents` | Documents needed for support | 6/14 | Q C sub |
+| `ls-speech` | Speech-language therapy | 6/14 | Q C sub |
+| `ls-counseling` | Counseling and emotional support | 6/14 | Q C sub |
+| `ls-crisis` | Crisis resources | 6/14 | Q C sub |
+| `ls-nurse` | School nurse | 6/14 | Q C sub |
 
 ### Faith & Spiritual Life `faith-spiritual-life`
 
 | Row key | Label | Coverage | Flags |
 |---|---|--:|---|
-| `faith-tradition` | Church tradition | 6/13 | – Q C sub |
-| `faith-family-faith` | A family’s faith at admission | 6/13 | – Q C sub |
-| `faith-pastor-reference` | Pastor’s reference to apply | 6/13 | – Q C sub |
-| `faith-staff-faith` | Teachers must share the faith | 6/13 | – Q C sub |
-| `faith-worship-required` | Is chapel or Mass required? | 6/13 | – Q C sub |
-| `faith-worship` | Chapel or Mass | 6/13 | – Q C sub |
-| `faith-classes` | Bible or theology class | 6/13 | – Q C sub |
-| `faith-retreats` | Retreats | 6/13 | – Q C sub |
-| `faith-service-hours` | Service hours required | 6/13 | – Q C sub |
-| `faith-mission-trips` | Mission trips | 6/13 | – Q C sub |
-| `faith-church-members` | For members of the school’s church | 6/13 | – Q C sub |
+| `faith-tradition` | Church tradition | 6/14 | – Q C sub |
+| `faith-family-faith` | A family’s faith at admission | 6/14 | – Q C sub |
+| `faith-pastor-reference` | Pastor’s reference to apply | 6/14 | – Q C sub |
+| `faith-staff-faith` | Teachers must share the faith | 6/14 | – Q C sub |
+| `faith-worship-required` | Is chapel or Mass required? | 6/14 | – Q C sub |
+| `faith-worship` | Chapel or Mass | 6/14 | – Q C sub |
+| `faith-classes` | Bible or theology class | 6/14 | – Q C sub |
+| `faith-retreats` | Retreats | 6/14 | – Q C sub |
+| `faith-service-hours` | Service hours required | 6/14 | – Q C sub |
+| `faith-mission-trips` | Mission trips | 6/14 | – Q C sub |
+| `faith-church-members` | For members of the school’s church | 6/14 | – Q C sub |
 
 ### Student Clubs `student-clubs`
 
 | Row key | Label | Coverage | Flags |
 |---|---|--:|---|
-| `us-organizations` | Upper School student organizations | 11/13 | Q |
-| `flagship-result` | Flagship result | 9/13 | – Q |
-| `participation` | Participation signal | 5/13 | Q |
+| `us-organizations` | Upper School student organizations | 12/14 | Q |
+| `flagship-result` | Flagship result | 9/14 | – Q |
+| `participation` | Participation signal | 5/14 | Q |
 
 ### The Arts `the-arts`
 
 | Row key | Label | Coverage | Flags |
 |---|---|--:|---|
-| `program-span` | Program span | 11/13 | Q |
-| `signature-recognition` | Signature recognition | 11/13 | – Q |
-| `advanced-arts-coursework` | Advanced coursework | 11/13 | Q |
-| `ensembles` | Ensembles / offerings | 11/13 | Q |
+| `program-span` | Program span | 12/14 | Q |
+| `signature-recognition` | Signature recognition | 12/14 | – Q |
+| `advanced-arts-coursework` | Advanced coursework | 11/14 | Q |
+| `ensembles` | Ensembles / offerings | 12/14 | Q |
 
 ### Sports `sports`
 
 | Row key | Label | Coverage | Flags |
 |---|---|--:|---|
-| `p4-commits-2426` | Power 4 commits | 11/13 | Q |
-| `d1-commits-2426` | Division I commits | 11/13 | Q |
-| `all-commits-2426` | College commits (all levels) | 11/13 |  |
-| `seniors-committed` | Current seniors committed | 11/13 | Q |
-| `cup-finish` | Wells Fargo Cup finish, 2025–26 | 11/13 | – Q C sub |
-| `cup-titles` | Wells Fargo Cup titles, 2020–21 to 2025–26 | 11/13 | – Q C sub |
-| `cup-best` | Best Wells Fargo Cup finish, 2020–21 to 2025–26 | 11/13 | – Q C sub |
+| `p4-commits-2426` | Power 4 commits | 12/14 | Q |
+| `d1-commits-2426` | Division I commits | 12/14 | Q |
+| `all-commits-2426` | College commits (all levels) | 12/14 |  |
+| `seniors-committed` | Current seniors committed | 12/14 | Q |
+| `cup-finish` | Wells Fargo Cup finish, 2025–26 | 12/14 | – Q C sub |
+| `cup-titles` | Wells Fargo Cup titles, 2020–21 to 2025–26 | 12/14 | – Q C sub |
+| `cup-best` | Best Wells Fargo Cup finish, 2020–21 to 2025–26 | 12/14 | – Q C sub |
 
 ### College Support `college-support`
 
 | Row key | Label | Coverage | Flags |
 |---|---|--:|---|
-| `sat-scores` | SAT total | 11/13 | – Q C sub S |
-| `act-scores` | ACT composite | 11/13 | – Q C sub S |
-| `ap-performance` | AP scoring 3+ | 10/13 | Q sub |
-| `ap-top-scores` | AP scoring 4 or 5 | 5/13 | Q sub |
-| `bucket-ivy` | Ivy League | 11/13 | Q sub |
-| `bucket-ivyplus` | “Ivy Plus” | 11/13 | Q sub |
-| `bucket-nu75` | Top-75 National Universities | 11/13 | Q sub |
-| `bucket-lac75` | Top-75 Liberal Arts | 11/13 | Q sub |
-| `bucket-p4` | Power Four | 11/13 | Q sub |
-| `bucket-hbcu` | HBCUs | 11/13 | Q sub |
-| `nc-admit-unc-chapel-hill` | Admit rate — UNC-Chapel Hill | 11/13 | C sub |
-| `nc-admit-nc-state-university` | Admit rate — NC State University | 11/13 | C sub |
-| `nc-admit-unc-charlotte` | Admit rate — UNC Charlotte | 11/13 | C sub |
-| `nc-admit-east-carolina-university` | Admit rate — East Carolina University | 11/13 | C sub |
-| `nc-admit-unc-wilmington` | Admit rate — UNC Wilmington | 11/13 | C sub |
-| `nc-admit-unc-greensboro` | Admit rate — UNC Greensboro | 11/13 | C sub |
-| `counselor-caseload` | Seniors per counselor | 10/13 | ↓ Q |
+| `sat-scores` | SAT total | 12/14 | – Q C sub S |
+| `act-scores` | ACT composite | 12/14 | – Q C sub S |
+| `ap-performance` | AP scoring 3+ | 11/14 | Q sub |
+| `ap-top-scores` | AP scoring 4 or 5 | 5/14 | Q sub |
+| `bucket-ivy` | Ivy League | 12/14 | Q sub |
+| `bucket-ivyplus` | “Ivy Plus” | 12/14 | Q sub |
+| `bucket-nu75` | Top-75 National Universities | 12/14 | Q sub |
+| `bucket-lac75` | Top-75 Liberal Arts | 12/14 | Q sub |
+| `bucket-p4` | Power Four | 12/14 | Q sub |
+| `bucket-hbcu` | HBCUs | 12/14 | Q sub |
+| `nc-admit-unc-chapel-hill` | Admit rate — UNC-Chapel Hill | 12/14 | C sub |
+| `nc-admit-nc-state-university` | Admit rate — NC State University | 12/14 | C sub |
+| `nc-admit-unc-charlotte` | Admit rate — UNC Charlotte | 12/14 | C sub |
+| `nc-admit-east-carolina-university` | Admit rate — East Carolina University | 12/14 | C sub |
+| `nc-admit-unc-wilmington` | Admit rate — UNC Wilmington | 12/14 | C sub |
+| `nc-admit-unc-greensboro` | Admit rate — UNC Greensboro | 12/14 | C sub |
+| `counselor-caseload` | Seniors per counselor | 11/14 | ↓ Q |
 
 ### After School `after-school`
 
 | Row key | Label | Coverage | Flags |
 |---|---|--:|---|
-| `latest-pickup` | Latest pickup time | 12/13 | Q |
-| `aftercare-cost` | Cost of after-school care | 11/13 | – Q sub |
+| `latest-pickup` | Latest pickup time | 13/14 | Q |
+| `aftercare-cost` | Cost of after-school care | 12/14 | – Q sub |
 
 ### Summer Programs `summer-programs`
 
 | Row key | Label | Coverage | Flags |
 |---|---|--:|---|
-| `summer-weeks` | Weeks of summer camp | 12/13 | Q |
-| `summer-camps` | Camps published | 12/13 | Q |
-| `summer-ages` | Ages served | 12/13 | Q |
-| `summer-care-span` | Wrap-around care | 9/13 | Q |
+| `summer-weeks` | Weeks of summer camp | 13/14 | Q |
+| `summer-camps` | Camps published | 13/14 | Q |
+| `summer-ages` | Ages served | 13/14 | Q |
+| `summer-care-span` | Wrap-around care | 10/14 | Q |
 
 ### Financial Aid & Tuition `financial-aid-tuition`
 
 | Row key | Label | Coverage | Flags |
 |---|---|--:|---|
-| `tuition-lower` | Lower School tuition | 12/13 | – Q C sub D |
-| `tuition-middle` | Middle School tuition | 12/13 | – Q C sub D |
-| `tuition-upper` | Upper School tuition | 11/13 | – Q sub D |
-| `run-prek12` | Pre-K through grade 12, at today’s rates | 10/13 | – Q C sub D |
-| `run-ms12` | Middle School through grade 12, at today’s rates | 10/13 | – Q C sub D |
-| `run-912` | Grades 9–12, at today’s rates | 11/13 | – Q C sub D |
-| `pct-aid` | % receiving aid | 7/13 | Q |
-| `aid-awarded` | Aid awarded / year | 6/13 | Q |
-| `avg-award` | Average award | 2/13 | Q |
+| `tuition-lower` | Lower School tuition | 13/14 | – Q C sub D |
+| `tuition-middle` | Middle School tuition | 13/14 | – Q C sub D |
+| `tuition-upper` | Upper School tuition | 12/14 | – Q sub D |
+| `run-prek12` | Pre-K through grade 12, at today’s rates | 11/14 | – Q C sub D |
+| `run-ms12` | Middle School through grade 12, at today’s rates | 11/14 | – Q C sub D |
+| `run-912` | Grades 9–12, at today’s rates | 12/14 | – Q C sub D |
+| `pct-aid` | % receiving aid | 8/14 | Q |
+| `aid-awarded` | Aid awarded / year | 6/14 | Q |
+| `avg-award` | Average award | 2/14 | Q |
 
 **Total:** 101 Compare rows across 12 research areas.
 
@@ -2711,33 +2726,33 @@ They have no overlay entries, no school-page stat tiles, and **no effect on
 `coverage:floor`** or the Compare-row totals above.
 
 **Sports offered** (Sports topic, `src/lib/sportsMatrix.ts` → `CompareSportsRows.tsx`):
-21 rows, one per sport recorded for any of the 11 comparable schools,
+21 rows, one per sport recorded for any of the 12 comparable schools,
 computed from each school's `offered.seasons[].sports[]`. A cell is Yes (with its V / JV / MS
 levels and B / G / Co-ed only where the school states the gender), No, or N/A (no `offered`).
 
 | Sport key | Schools | Seasons |
 |---|--:|---|
-| `baseball` | 11/11 | spring |
-| `basketball` | 11/11 | winter |
-| `cheerleading` | 11/11 | fall · winter |
-| `crossCountry` | 11/11 | fall |
-| `dance` | 4/11 | fall · winter |
-| `fieldHockey` | 6/11 | fall |
-| `football` | 9/11 | fall |
-| `golf` | 11/11 | fall · spring |
-| `hockey` | 1/11 | winter |
-| `indoorTrack` | 5/11 | winter |
-| `lacrosse` | 8/11 | spring |
-| `mountainBiking` | 1/11 | spring |
-| `rowing` | 1/11 | spring |
-| `rugby` | 1/11 | spring |
-| `soccer` | 11/11 | fall · spring |
-| `softball` | 9/11 | spring |
-| `swimming` | 11/11 | winter |
-| `tennis` | 10/11 | fall · spring |
-| `trackField` | 10/11 | spring |
-| `volleyball` | 11/11 | fall |
-| `wrestling` | 7/11 | winter |
+| `baseball` | 12/12 | spring |
+| `basketball` | 12/12 | winter |
+| `cheerleading` | 12/12 | fall · winter |
+| `crossCountry` | 12/12 | fall |
+| `dance` | 4/12 | fall · winter |
+| `fieldHockey` | 6/12 | fall |
+| `football` | 10/12 | fall |
+| `golf` | 12/12 | fall · spring |
+| `hockey` | 1/12 | winter |
+| `indoorTrack` | 5/12 | winter |
+| `lacrosse` | 9/12 | spring |
+| `mountainBiking` | 1/12 | spring |
+| `rowing` | 1/12 | spring |
+| `rugby` | 1/12 | spring |
+| `soccer` | 12/12 | fall · spring |
+| `softball` | 10/12 | spring |
+| `swimming` | 12/12 | winter |
+| `tennis` | 11/12 | fall · spring |
+| `trackField` | 11/12 | spring |
+| `volleyball` | 12/12 | fall |
+| `wrestling` | 8/12 | winter |
 
 **Rule for a new school:** every raw sport name on its Sports Offered card must be in
 `SPORT_ALIASES` (`src/lib/sportsMatrix.ts`), or the sport silently drops from Compare —
@@ -2764,41 +2779,41 @@ school publishes nothing for (`ARTS_UNKNOWN_DIVISIONS`) gets no chips and says s
 
 | Arts row (visual) | Schools |
 |---|--:|
-| `visualArt` | 11/11 |
-| `drawingPainting` | 11/11 |
-| `ceramics` | 10/11 |
-| `sculpture` | 7/11 |
-| `printmaking` | 6/11 |
-| `photography` | 10/11 |
-| `darkroom` | 3/11 |
-| `graphicDesign` | 8/11 |
-| `filmVideo` | 7/11 |
-| `fiberFashion` | 5/11 |
-| `designFabrication` | 1/11 |
+| `visualArt` | 12/12 |
+| `drawingPainting` | 12/12 |
+| `ceramics` | 10/12 |
+| `sculpture` | 8/12 |
+| `printmaking` | 6/12 |
+| `photography` | 11/12 |
+| `darkroom` | 3/12 |
+| `graphicDesign` | 9/12 |
+| `filmVideo` | 7/12 |
+| `fiberFashion` | 5/12 |
+| `designFabrication` | 1/12 |
 
 | Arts row (music) | Schools |
 |---|--:|
-| `generalMusic` | 10/11 |
-| `band` | 11/11 |
-| `orchestra` | 5/11 |
-| `choir` | 10/11 |
-| `jazz` | 4/11 |
-| `aCappella` | 3/11 |
-| `percussion` | 3/11 |
-| `marchingBand` | 1/11 |
-| `guitar` | 3/11 |
-| `piano` | 2/11 |
-| `worshipBand` | 4/11 |
-| `contemporaryEnsemble` | 2/11 |
-| `musicTechnology` | 3/11 |
-| `musicTheory` | 4/11 |
+| `generalMusic` | 11/12 |
+| `band` | 12/12 |
+| `orchestra` | 5/12 |
+| `choir` | 11/12 |
+| `jazz` | 4/12 |
+| `aCappella` | 3/12 |
+| `percussion` | 3/12 |
+| `marchingBand` | 1/12 |
+| `guitar` | 3/12 |
+| `piano` | 2/12 |
+| `worshipBand` | 5/12 |
+| `contemporaryEnsemble` | 2/12 |
+| `musicTechnology` | 3/12 |
+| `musicTheory` | 4/12 |
 
 | Arts row (theatre) | Schools |
 |---|--:|
-| `plays` | 11/11 |
-| `musicals` | 11/11 |
-| `technicalTheatre` | 9/11 |
-| `dance` | 4/11 |
+| `plays` | 11/12 |
+| `musicals` | 12/12 |
+| `technicalTheatre` | 9/12 |
+| `dance` | 4/12 |
 
 **Subjects by division** and **World languages** (Course Offerings topic, `src/lib/courseMatrix.ts` →
 `CompareCourseRows.tsx`): 12 subject rows and 7 language rows. Department names map through
@@ -2809,28 +2824,28 @@ division with `notPublished` adds a line to every tooltip, so an absent chip rea
 
 | Subject row | Schools |
 |---|--:|
-| `english` | 11/11 |
-| `mathematics` | 11/11 |
-| `science` | 11/11 |
-| `socialStudies` | 11/11 |
-| `worldLanguages` | 11/11 |
-| `computerScience` | 11/11 |
-| `innovationDesign` | 10/11 |
-| `visualArts` | 11/11 |
-| `performingArts` | 11/11 |
-| `physicalEducation` | 11/11 |
-| `bible` | 5/11 |
-| `journalismMedia` | 11/11 |
+| `english` | 12/12 |
+| `mathematics` | 12/12 |
+| `science` | 12/12 |
+| `socialStudies` | 12/12 |
+| `worldLanguages` | 12/12 |
+| `computerScience` | 12/12 |
+| `innovationDesign` | 11/12 |
+| `visualArts` | 12/12 |
+| `performingArts` | 12/12 |
+| `physicalEducation` | 12/12 |
+| `bible` | 6/12 |
+| `journalismMedia` | 11/12 |
 
 | Language row | Schools |
 |---|--:|
-| `spanish` | 11/11 |
-| `french` | 8/11 |
-| `latin` | 6/11 |
-| `mandarin` | 3/11 |
-| `german` | 2/11 |
-| `greek` | 1/11 |
-| `asl` | 1/11 |
+| `spanish` | 12/12 |
+| `french` | 8/12 |
+| `latin` | 6/12 |
+| `mandarin` | 3/12 |
+| `german` | 2/12 |
+| `greek` | 1/12 |
+| `asl` | 1/12 |
 
 **Club categories** (Student Clubs topic, `src/lib/clubsMatrix.ts` → `CompareClubsRows.tsx`):
 12 rows. Each school's `categories[].full` label maps through `CLUB_CATEGORY_ALIASES` to one or
@@ -2839,18 +2854,18 @@ counts (a label mapping to two rows cannot attribute its clubs; `us-organization
 
 | Club row | Schools |
 |---|--:|
-| `service` | 11/11 |
-| `academicCompetition` | 8/11 |
-| `leadership` | 10/11 |
-| `publicationsMedia` | 7/11 |
-| `affinity` | 5/11 |
-| `cultureLanguage` | 5/11 |
-| `artsPerformance` | 8/11 |
-| `faith` | 6/11 |
-| `honorSocieties` | 10/11 |
-| `specialInterest` | 7/11 |
-| `recreationSports` | 4/11 |
-| `stem` | 7/11 |
+| `service` | 12/12 |
+| `academicCompetition` | 9/12 |
+| `leadership` | 11/12 |
+| `publicationsMedia` | 7/12 |
+| `affinity` | 5/12 |
+| `cultureLanguage` | 5/12 |
+| `artsPerformance` | 8/12 |
+| `faith` | 7/12 |
+| `honorSocieties` | 11/12 |
+| `specialInterest` | 8/12 |
+| `recreationSports` | 4/12 |
+| `stem` | 8/12 |
 
 **Camp categories** (Summer Programs topic, `src/lib/summerMatrix.ts` → `CompareSummerRows.tsx`):
 10 rows. Each school's `catalog.categoryFilters[].label` maps through `SUMMER_CATEGORY_ALIASES`
@@ -2862,16 +2877,16 @@ counts are over the high schools plus those schools.
 
 | Camp row | Schools |
 |---|--:|
-| `dayCamp` | 9/13 |
-| `sports` | 12/13 |
-| `stem` | 10/13 |
-| `visualArts` | 11/13 |
-| `performingArts` | 9/13 |
-| `culinary` | 10/13 |
-| `academic` | 10/13 |
-| `nature` | 6/13 |
-| `games` | 8/13 |
-| `faith` | 2/13 |
+| `dayCamp` | 10/14 |
+| `sports` | 13/14 |
+| `stem` | 11/14 |
+| `visualArts` | 12/14 |
+| `performingArts` | 10/14 |
+| `culinary` | 11/14 |
+| `academic` | 11/14 |
+| `nature` | 6/14 |
+| `games` | 9/14 |
+| `faith` | 3/14 |
 
 **Rule for a new school:** every department name, club category label and summer filter label
 must be in its alias table or `check:matrices` fails; its arts claims are typed into
@@ -3045,7 +3060,7 @@ no cards and no research prose: one box per review site, each opening **that sch
 page** on the site in a new tab, then a decorative Google map (Google's keyless embed,
 mounted only when the section nears the viewport).
 
-Sites: Niche, GreatSchools, SchoolDigger. Today: 39 links across 13 schools, 13 maps.
+Sites: Niche, GreatSchools, SchoolDigger. Today: 42 links across 14 schools, 14 maps.
 
 - **Links only.** The page shows nothing from the sites but their names, and the repo
   stores no rating, grade, review text or reviewer name.
@@ -3080,7 +3095,7 @@ Added with `/add-school-news`, which asks the user for the board URL and redeplo
 with their Cloudflare token. `npm run check:news` (in the build) fails on a board whose host
 the relay does not allow.
 
-**Schools with a board:** 12/13 — absent: `hickory-grove-christian`
+**Schools with a board:** 12/14 — absent: `hickory-grove-christian`, `southlake-christian`
 
 | School | Board read |
 |---|---|
@@ -3101,7 +3116,7 @@ the relay does not allow.
 
 `src/data/collegeUrls.ts` · `COLLEGE_URLS` · looked up with `urlFor(name)`
 
-The one list of college homepages: 982 names today. Every college on a Where Graduates Go
+The one list of college homepages: 1038 names today. Every college on a Where Graduates Go
 list, and each university on the Top NC Public Universities card, links through it. A
 school's own file carries only the name, never a URL.
 
@@ -3124,7 +3139,7 @@ date of the merge commit on `main` (day 1), and disappears in the visitor's brow
 from 00:00 UTC on day 31 with no redeploy. The pre-render and the design capture
 suppress every flag, so no static page or design file carries one.
 
-Entries today: 49. `npm run check:newcontent` (in the build) fails on a bad
+Entries today: 50. `npm run check:newcontent` (in the build) fails on a bad
 date, an unknown school, an area the school does not hold, a card key that is not
 that area's, a Compare cell that does not exist, or a duplicate; it lists expired
 entries as safe to delete and suggests school, area and Compare-cell entries for
@@ -3181,6 +3196,7 @@ additions that have none (never a card entry: add those by hand).
 | card | `cannon` | `summer-programs` | `scheduleBuilder` | 2026-12-20 |
 | card | `charlotte-christian` | `summer-programs` | `scheduleBuilder` | 2026-12-20 |
 | card | `charlotte-latin` | `summer-programs` | `scheduleBuilder` | 2026-12-21 |
+| school | `southlake-christian` | — | — | 2026-12-27 |
 
 ## 6. Adding to the schema
 

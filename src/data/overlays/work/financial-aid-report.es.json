@@ -19,6 +19,7 @@
         "carmel-christian:title",
         "hickory-grove-christian:title",
         "gaston-day:title",
+        "southlake-christian:title",
         "trinity-episcopal:title",
         "charlotte-prep:title"
       ],
@@ -45,7 +46,8 @@
         "davidson-day:framing[0].title",
         "carmel-christian:framing[0].title",
         "hickory-grove-christian:framing[0].title",
-        "gaston-day:framing[0].title"
+        "gaston-day:framing[0].title",
+        "southlake-christian:framing[0].title"
       ],
       "t": "No publicado ≠ deficiente."
     },
@@ -69,7 +71,8 @@
         "covenant-day:framing[1].title",
         "davidson-day:framing[1].title",
         "carmel-christian:framing[1].title",
-        "hickory-grove-christian:framing[1].title"
+        "hickory-grove-christian:framing[1].title",
+        "southlake-christian:framing[1].title"
       ],
       "t": "Publicado ≠ vigente."
     },
@@ -95,7 +98,8 @@
         "davidson-day:framing[2].title",
         "carmel-christian:framing[2].title",
         "hickory-grove-christian:framing[2].title",
-        "gaston-day:framing[2].title"
+        "gaston-day:framing[2].title",
+        "southlake-christian:framing[2].title"
       ],
       "t": "Solo ayuda de K–12."
     },
@@ -157,6 +161,7 @@
         "charlotte-country-day:sections[0].bands[1].label",
         "cannon:sections[0].bands[1].label",
         "carmel-christian:sections[0].bands[0].label",
+        "southlake-christian:sections[0].bands[1].label",
         "trinity-episcopal:sections[1].bands[0].label",
         "charlotte-prep:sections[0].bands[4].label"
       ],
@@ -231,7 +236,10 @@
         "gaston-day:sections[2].boxes[1].tag",
         "gaston-day:sections[3].boxes[1].tag",
         "gaston-day:sections[4].boxes[1].tag",
-        "gaston-day:sections[5].boxes[0].tag"
+        "gaston-day:sections[5].boxes[0].tag",
+        "southlake-christian:sections[2].boxes[2].tag",
+        "southlake-christian:sections[3].boxes[0].tag",
+        "southlake-christian:sections[4].boxes[0].tag"
       ],
       "t": "NO PUBLICADO"
     },
@@ -536,6 +544,7 @@
         "carmel-christian:sections[2].navTitle",
         "hickory-grove-christian:sections[1].navTitle",
         "gaston-day:sections[2].navTitle",
+        "southlake-christian:sections[2].navTitle",
         "trinity-episcopal:sections[2].navTitle",
         "charlotte-prep:sections[2].navTitle"
       ],
@@ -617,7 +626,8 @@
         "cannon:sections[2].timeline[3].when",
         "covenant-day:sections[2].timeline[3].when",
         "davidson-day:sections[2].timeline[3].when",
-        "hickory-grove-christian:sections[1].timeline[2].when"
+        "hickory-grove-christian:sections[1].timeline[2].when",
+        "southlake-christian:sections[2].timeline[6].when"
       ],
       "t": "Cada año"
     },
@@ -969,7 +979,8 @@
         "davidson-day:sections[4].navTitle",
         "carmel-christian:sections[5].navTitle",
         "hickory-grove-christian:sections[4].navTitle",
-        "gaston-day:sections[5].navTitle"
+        "gaston-day:sections[5].navTitle",
+        "southlake-christian:sections[5].navTitle"
       ],
       "t": "Pagar el saldo"
     },
@@ -993,7 +1004,8 @@
         "charlotte-country-day:sections[4].plans[1].figure",
         "cannon:sections[4].plans[0].figure",
         "covenant-day:sections[5].plans[0].figure",
-        "gaston-day:sections[5].plans[0].figure"
+        "gaston-day:sections[5].plans[0].figure",
+        "southlake-christian:sections[5].plans[0].figure"
       ],
       "t": "1×"
     },
@@ -1063,7 +1075,8 @@
       "text": "12×",
       "of": "d6390087",
       "at": [
-        "providence-day:sections[5].plans[3].figure"
+        "providence-day:sections[5].plans[3].figure",
+        "southlake-christian:sections[5].plans[2].figure"
       ],
       "t": "12×"
     },
@@ -1120,7 +1133,8 @@
         "davidson-day:sections[5].navTitle",
         "carmel-christian:sections[6].navTitle",
         "hickory-grove-christian:sections[5].navTitle",
-        "gaston-day:sections[6].navTitle"
+        "gaston-day:sections[6].navTitle",
+        "southlake-christian:sections[6].navTitle"
       ],
       "t": "Tendencia y preguntas"
     },
@@ -1293,7 +1307,8 @@
         "davidson-day:framing[0].body",
         "carmel-christian:framing[0].body",
         "hickory-grove-christian:framing[0].body",
-        "gaston-day:framing[0].body"
+        "gaston-day:framing[0].body",
+        "southlake-christian:framing[0].body"
       ],
       "t": "“No publicado” solo significa que el colegio no ha publicado la respuesta. Nunca es un juicio de que el programa de ayuda sea escaso o poco acogedor."
     },
@@ -1341,7 +1356,8 @@
         "cannon:sections[0].bands[4].label",
         "cannon:sections[3].ranges[2].label",
         "covenant-day:sections[0].bands[3].label",
-        "carmel-christian:sections[0].bands[3].label"
+        "carmel-christian:sections[0].bands[3].label",
+        "southlake-christian:sections[0].bands[5].label"
       ],
       "t": "Grados 9–12"
     },
@@ -1901,7 +1917,8 @@
         "charlotte-latin:sections[5].plans[1].figure",
         "charlotte-country-day:sections[4].plans[2].figure",
         "cannon:sections[4].plans[1].figure",
-        "gaston-day:sections[5].plans[1].figure"
+        "gaston-day:sections[5].plans[1].figure",
+        "southlake-christian:sections[5].plans[1].figure"
       ],
       "t": "2×"
     },
@@ -2193,7 +2210,8 @@
         "covenant-day:sections[0].navTitle",
         "carmel-christian:sections[0].navTitle",
         "hickory-grove-christian:sections[0].navTitle",
-        "gaston-day:sections[0].navTitle"
+        "gaston-day:sections[0].navTitle",
+        "southlake-christian:sections[0].navTitle"
       ],
       "t": "Matrícula por franja"
     },
@@ -2290,6 +2308,7 @@
         "davidson-day:sections[1].navTitle",
         "carmel-christian:sections[1].navTitle",
         "gaston-day:sections[1].navTitle",
+        "southlake-christian:sections[1].navTitle",
         "trinity-episcopal:sections[1].navTitle",
         "charlotte-prep:sections[1].navTitle"
       ],
@@ -2303,7 +2322,8 @@
         "covenant-day:sections[1].title",
         "davidson-day:sections[1].title",
         "carmel-christian:sections[1].title",
-        "gaston-day:sections[1].title"
+        "gaston-day:sections[1].title",
+        "southlake-christian:sections[1].title"
       ],
       "t": "Cuotas y costes adicionales"
     },
@@ -3647,6 +3667,7 @@
       "at": [
         "charlotte-country-day:sections[0].bands[2].label",
         "cannon:sections[0].bands[2].label",
+        "southlake-christian:sections[0].bands[2].label",
         "charlotte-prep:sections[0].bands[5].label"
       ],
       "t": "Grados 1–4"
@@ -4096,7 +4117,8 @@
       "text": "10%",
       "of": "5433b6b3",
       "at": [
-        "charlotte-country-day:sections[4].plans[0].figure"
+        "charlotte-country-day:sections[4].plans[0].figure",
+        "southlake-christian:sections[4].plans[1].figure"
       ],
       "t": "10%"
     },
@@ -4766,7 +4788,8 @@
         "davidson-day:framing[2].body",
         "carmel-christian:framing[2].body",
         "hickory-grove-christian:framing[2].body",
-        "gaston-day:framing[2].body"
+        "gaston-day:framing[2].body",
+        "southlake-christian:framing[2].body"
       ],
       "t": "Ayuda a la matrícula mientras se está escolarizado — no ayuda universitaria. No es asesoramiento financiero."
     },
@@ -4778,7 +4801,8 @@
         "davidson-day:sections[0].title",
         "carmel-christian:sections[0].title",
         "hickory-grove-christian:sections[0].title",
-        "gaston-day:sections[0].title"
+        "gaston-day:sections[0].title",
+        "southlake-christian:sections[0].title"
       ],
       "t": "Matrícula por curso"
     },
@@ -4920,6 +4944,7 @@
         "carmel-christian:sections[2].title",
         "hickory-grove-christian:sections[1].title",
         "gaston-day:sections[2].title",
+        "southlake-christian:sections[2].title",
         "trinity-episcopal:sections[2].title",
         "charlotte-prep:sections[2].title"
       ],
@@ -4946,7 +4971,8 @@
       "of": "30a573d3",
       "at": [
         "covenant-day:sections[2].timeline[1].when",
-        "carmel-christian:sections[2].timeline[1].when"
+        "carmel-christian:sections[2].timeline[1].when",
+        "southlake-christian:sections[2].timeline[1].when"
       ],
       "t": "Requisito previo"
     },
@@ -5018,7 +5044,8 @@
       "text": "Platform & scope",
       "of": "736758b4",
       "at": [
-        "covenant-day:sections[2].boxes[0].title"
+        "covenant-day:sections[2].boxes[0].title",
+        "southlake-christian:sections[2].boxes[0].title"
       ],
       "t": "Plataforma y alcance"
     },
@@ -5046,6 +5073,7 @@
         "carmel-christian:sections[3].navTitle",
         "hickory-grove-christian:sections[2].navTitle",
         "gaston-day:sections[3].navTitle",
+        "southlake-christian:sections[3].navTitle",
         "trinity-episcopal:sections[3].navTitle",
         "charlotte-prep:sections[3].navTitle"
       ],
@@ -5059,6 +5087,7 @@
         "carmel-christian:sections[3].title",
         "hickory-grove-christian:sections[2].title",
         "gaston-day:sections[3].title",
+        "southlake-christian:sections[3].title",
         "trinity-episcopal:sections[3].title",
         "charlotte-prep:sections[3].title"
       ],
@@ -5070,7 +5099,8 @@
       "at": [
         "covenant-day:sections[3].stats[0].value",
         "carmel-christian:sections[3].stats[0].value",
-        "hickory-grove-christian:sections[2].stats[0].value"
+        "hickory-grove-christian:sections[2].stats[0].value",
+        "southlake-christian:sections[3].stats[3].value"
       ],
       "t": "Sin 990"
     },
@@ -5141,7 +5171,8 @@
       "at": [
         "covenant-day:sections[4].navTitle",
         "carmel-christian:sections[4].navTitle",
-        "hickory-grove-christian:sections[3].navTitle"
+        "hickory-grove-christian:sections[3].navTitle",
+        "southlake-christian:sections[4].navTitle"
       ],
       "t": "Descuentos y ayuda estatal"
     },
@@ -5151,7 +5182,8 @@
       "at": [
         "covenant-day:sections[4].title",
         "carmel-christian:sections[4].title",
-        "hickory-grove-christian:sections[3].title"
+        "hickory-grove-christian:sections[3].title",
+        "southlake-christian:sections[4].title"
       ],
       "t": "Méritos, descuentos y becas estatales"
     },
@@ -5160,7 +5192,8 @@
       "of": "6b98e954",
       "at": [
         "covenant-day:sections[4].tag",
-        "carmel-christian:sections[4].tag"
+        "carmel-christian:sections[4].tag",
+        "southlake-christian:sections[4].tag"
       ],
       "t": "TODA LA AYUDA DEL COLEGIO ES POR NECESIDAD"
     },
@@ -5210,7 +5243,8 @@
       "of": "35e678d6",
       "at": [
         "covenant-day:sections[4].plans[2].figure",
-        "carmel-christian:sections[4].plans[2].figure"
+        "carmel-christian:sections[4].plans[2].figure",
+        "southlake-christian:sections[4].plans[2].figure"
       ],
       "t": "NC"
     },
@@ -5218,7 +5252,8 @@
       "text": "Opportunity Scholarship + ESA+",
       "of": "755390d9",
       "at": [
-        "covenant-day:sections[4].plans[2].label"
+        "covenant-day:sections[4].plans[2].label",
+        "southlake-christian:sections[4].plans[2].label"
       ],
       "t": "Opportunity Scholarship + ESA+"
     },
@@ -5245,7 +5280,8 @@
         "covenant-day:sections[5].title",
         "davidson-day:sections[4].title",
         "carmel-christian:sections[5].title",
-        "hickory-grove-christian:sections[4].title"
+        "hickory-grove-christian:sections[4].title",
+        "southlake-christian:sections[5].title"
       ],
       "t": "Planes de pago y condiciones del contrato"
     },
@@ -5361,7 +5397,8 @@
         "covenant-day:sections[6].title",
         "carmel-christian:sections[6].title",
         "hickory-grove-christian:sections[5].title",
-        "gaston-day:sections[6].title"
+        "gaston-day:sections[6].title",
+        "southlake-christian:sections[6].title"
       ],
       "t": "La tendencia, y qué preguntar"
     },
@@ -5404,7 +5441,8 @@
         "covenant-day:sections[6].questionsTitle",
         "carmel-christian:sections[6].questionsTitle",
         "hickory-grove-christian:sections[5].questionsTitle",
-        "gaston-day:sections[6].questionsTitle"
+        "gaston-day:sections[6].questionsTitle",
+        "southlake-christian:sections[6].questionsTitle"
       ],
       "t": "Preguntas para hacer al colegio"
     },
@@ -6045,7 +6083,8 @@
       "text": "Published tuition by grade band, 2026–27",
       "of": "87f63d8c",
       "at": [
-        "carmel-christian:sections[0].figureCaption"
+        "carmel-christian:sections[0].figureCaption",
+        "southlake-christian:sections[0].figureCaption"
       ],
       "t": "Matrícula publicada por franja de grados, 2026–27"
     },
@@ -6362,7 +6401,8 @@
       "of": "238bfedf",
       "at": [
         "carmel-christian:sections[6].stats[1].value",
-        "hickory-grove-christian:sections[5].stats[1].value"
+        "hickory-grove-christian:sections[5].stats[1].value",
+        "southlake-christian:sections[6].stats[1].value"
       ],
       "t": "1 año"
     },
@@ -7467,6 +7507,744 @@
       "t": "Dada la fecha límite continua y el aviso sobre los fondos en agosto, ¿para qué fecha debería solicitarla realistamente una familia?"
     },
     {
+      "text": "2026–27 school year · figures as of 27 Dec 2026",
+      "of": "b27ee72c",
+      "at": [
+        "southlake-christian:meta"
+      ],
+      "t": "año escolar 2026–27 · cifras al 27 de diciembre de 2026"
+    },
+    {
+      "text": "Tuition and payment terms are for 2026–27. The school says it shares the next year’s tuition in January. The aid dates are for the 2027–28 school year.",
+      "of": "64c119bb",
+      "at": [
+        "southlake-christian:framing[1].body"
+      ],
+      "t": "La matrícula y las condiciones de pago corresponden a 2026–27. La escuela dice que comunica la matrícula del año siguiente en enero. Las fechas de ayuda son del año escolar 2027–28."
+    },
+    {
+      "text": "Junior Kindergarten",
+      "of": "5ee6535c",
+      "at": [
+        "southlake-christian:sections[0].bands[0].label"
+      ],
+      "t": "Junior Kindergarten"
+    },
+    {
+      "text": "Grades 5–6",
+      "of": "fdea2953",
+      "at": [
+        "southlake-christian:sections[0].bands[3].label"
+      ],
+      "t": "Grados 5–6"
+    },
+    {
+      "text": "Grades 7–8",
+      "of": "2626c26b",
+      "at": [
+        "southlake-christian:sections[0].bands[4].label"
+      ],
+      "t": "Grados 7–8"
+    },
+    {
+      "text": "Six bands run from junior kindergarten through grade 12, a $6,000 spread. The Middle School is grades 5–8, so it crosses two bands: grades 5–6 and grades 7–8.",
+      "of": "712fce26",
+      "at": [
+        "southlake-christian:sections[0].figureNote"
+      ],
+      "t": "Hay seis franjas, desde junior kindergarten hasta el grado 12, con una diferencia de $6,000. Middle School abarca los grados 5–8, así que cruza dos franjas: grados 5–6 y grados 7–8."
+    },
+    {
+      "text": "The school says tuition does not cover uniforms, lunch, bus transportation, after-school care, athletic team fees, certain school supplies or trips.",
+      "of": "dd74ddc8",
+      "at": [
+        "southlake-christian:sections[0].figureNote2"
+      ],
+      "t": "La escuela dice que la matrícula no cubre uniformes, almuerzo, autobús, cuidado extraescolar, cuotas de los equipos deportivos, ciertos útiles escolares ni viajes."
+    },
+    {
+      "text": "What sits outside tuition",
+      "of": "bc1a331f",
+      "at": [
+        "southlake-christian:sections[1].componentsTitle",
+        "trinity-episcopal:sections[1].componentsTitle",
+        "charlotte-prep:sections[1].componentsTitle"
+      ],
+      "t": "Lo que queda fuera de la matrícula"
+    },
+    {
+      "text": "Application fee · $100, not refundable",
+      "of": "53c95782",
+      "at": [
+        "southlake-christian:sections[1].components[0].label"
+      ],
+      "t": "Cuota de solicitud · $100, no reembolsable"
+    },
+    {
+      "text": "Enrollment fee, new student · $500, not refundable",
+      "of": "066681cf",
+      "at": [
+        "southlake-christian:sections[1].components[1].label"
+      ],
+      "t": "Cuota de matriculación, estudiante nuevo · $500, no reembolsable"
+    },
+    {
+      "text": "Enrollment fee, returning student · $500, then $600, then $700",
+      "of": "4dfe9767",
+      "at": [
+        "southlake-christian:sections[1].components[2].label"
+      ],
+      "t": "Cuota de matriculación, estudiante que continúa · $500, luego $600, luego $700"
+    },
+    {
+      "text": "Bus · $1,200 round trip, $900 one way or $20 a day",
+      "of": "1f282522",
+      "at": [
+        "southlake-christian:sections[1].components[3].label"
+      ],
+      "t": "Autobús · $1,200 ida y vuelta, $900 solo ida o $20 por día"
+    },
+    {
+      "text": "After School Care (JK–6) · $10 an hour or $20 a day",
+      "of": "59fc1a58",
+      "at": [
+        "southlake-christian:sections[1].components[4].label"
+      ],
+      "t": "After School Care (JK–6) · $10 por hora o $20 por día"
+    },
+    {
+      "text": "Lunch · $0 to $8.00 a day",
+      "of": "cb76da84",
+      "at": [
+        "southlake-christian:sections[1].components[5].label"
+      ],
+      "t": "Almuerzo · de $0 a $8.00 por día"
+    },
+    {
+      "text": "School events · $5 to $75 each",
+      "of": "0497f7b8",
+      "at": [
+        "southlake-christian:sections[1].components[6].label"
+      ],
+      "t": "Eventos escolares · de $5 a $75 cada uno"
+    },
+    {
+      "text": "Academic Development Center · $2,700 to $5,800 a year, by program",
+      "of": "5ff7e0bd",
+      "at": [
+        "southlake-christian:sections[1].components[7].label"
+      ],
+      "t": "Academic Development Center · de $2,700 a $5,800 al año, según el programa"
+    },
+    {
+      "text": "Returned payment · $35",
+      "of": "acdb78e9",
+      "at": [
+        "southlake-christian:sections[1].components[8].label"
+      ],
+      "t": "Pago devuelto · $35"
+    },
+    {
+      "text": "Tutoring · based on needs",
+      "of": "ec1a86c5",
+      "at": [
+        "southlake-christian:sections[1].components[9].label"
+      ],
+      "t": "Tutorías · según las necesidades"
+    },
+    {
+      "text": "Uniforms (required) · Lands’ End, the school store or the uniform exchange",
+      "of": "22d8c020",
+      "at": [
+        "southlake-christian:sections[1].components[10].label"
+      ],
+      "t": "Uniformes (obligatorios) · Lands’ End, la tienda escolar o el intercambio de uniformes"
+    },
+    {
+      "text": "School supplies · vary by grade",
+      "of": "ff297f8f",
+      "at": [
+        "southlake-christian:sections[1].components[11].label"
+      ],
+      "t": "Útiles escolares · varían según el grado"
+    },
+    {
+      "text": "Middle and Upper School athletics · team fees and accessories",
+      "of": "c5d02f22",
+      "at": [
+        "southlake-christian:sections[1].components[12].label"
+      ],
+      "t": "Deportes de Middle School y Upper School · cuotas de equipo y accesorios"
+    },
+    {
+      "text": "Trips · by destination",
+      "of": "8e65d137",
+      "at": [
+        "southlake-christian:sections[1].components[13].label"
+      ],
+      "t": "Viajes · según el destino"
+    },
+    {
+      "text": "Summer camps · priced per camp",
+      "of": "7969e942",
+      "at": [
+        "southlake-christian:sections[1].components[14].label"
+      ],
+      "t": "Campamentos de verano · precio por campamento"
+    },
+    {
+      "text": "FACTS aid application · a small fee",
+      "of": "62ccb951",
+      "at": [
+        "southlake-christian:sections[1].components[15].label"
+      ],
+      "t": "Solicitud de ayuda en FACTS · una pequeña cuota"
+    },
+    {
+      "text": "The school’s tuition page lists these costs and gives a range for some. The bus fares are from its Transportation page, and the after-school rates are from its 2026–27 New Family Guide. The Academic Development Center’s range is from that center’s own 2026–27 fee schedule. Optional trips for competitions are extra.",
+      "of": "99fa511b",
+      "at": [
+        "southlake-christian:sections[1].componentsNote"
+      ],
+      "t": "La página de matrícula de la escuela enumera estos costos y da un rango para algunos. Las tarifas del autobús son de su página Transportation, y las del cuidado extraescolar son de su New Family Guide 2026–27. El rango del Academic Development Center es del calendario de cuotas 2026–27 del propio centro. Los viajes opcionales para competencias son aparte."
+    },
+    {
+      "text": "Two figures for the bus",
+      "of": "396336b2",
+      "at": [
+        "southlake-christian:sections[1].boxes[0].title"
+      ],
+      "t": "Dos cifras para el autobús"
+    },
+    {
+      "text": "The tuition page lists Bus Service at $0 to $1,100. The Transportation page gives 2026–27 fares of **$1,200** for a round trip and **$900** one way. Daily riders pay $20 a day, after a $200 deposit. Ask the Business Office which figure applies to your family.",
+      "of": "b8daafc3",
+      "at": [
+        "southlake-christian:sections[1].boxes[0].body"
+      ],
+      "t": "La página de matrícula indica Bus Service de $0 a $1,100. La página Transportation da tarifas de 2026–27 de **$1,200** por ida y vuelta y **$900** solo ida. Quienes lo usan por día pagan $20 al día, después de un depósito de $200. Pregunte a la Business Office qué cifra se aplica a su familia."
+    },
+    {
+      "text": "The returning-family fee rises in the spring",
+      "of": "af25b61e",
+      "at": [
+        "southlake-christian:sections[1].boxes[1].title"
+      ],
+      "t": "La cuota de las familias que continúan sube en primavera"
+    },
+    {
+      "text": "A returning family pays **$500** at first, then $600, then **$700 from April 1**. The tuition page raises it to $600 on March 1, and the tuition contract says March 16. If the fee is not paid by March 2, the school may cancel a child’s continuous enrollment and offer the seat to a wait-listed student.",
+      "of": "21cc9697",
+      "at": [
+        "southlake-christian:sections[1].boxes[1].body"
+      ],
+      "t": "Una familia que continúa paga **$500** al principio, luego $600 y luego **$700 desde el 1 de abril**. La página de matrícula la sube a $600 el 1 de marzo, y el contrato de matrícula dice el 16 de marzo. Si la cuota no se paga a más tardar el 2 de marzo, la escuela puede cancelar la matriculación continua de un niño y ofrecer la plaza a un estudiante en lista de espera."
+    },
+    {
+      "text": "After-school care has a second figure too",
+      "of": "17f41f30",
+      "at": [
+        "southlake-christian:sections[1].boxes[2].title"
+      ],
+      "t": "El cuidado extraescolar también tiene una segunda cifra"
+    },
+    {
+      "text": "The tuition page lists the After School Program at $0 to $420 and does not say what period that covers. The care program’s own page prices it by enrollment plan, on a form in the Family Portal.",
+      "of": "3232a38f",
+      "at": [
+        "southlake-christian:sections[1].boxes[2].body"
+      ],
+      "t": "La página de matrícula indica After School Program de $0 a $420 y no dice qué período cubre. La propia página del programa de cuidado fija el precio por plan de inscripción, en un formulario del Family Portal."
+    },
+    {
+      "text": "Dec 4, 2026",
+      "of": "f52816b5",
+      "at": [
+        "southlake-christian:sections[2].timeline[0].when"
+      ],
+      "t": "4 de diciembre de 2026"
+    },
+    {
+      "text": "Financial aid opens for currently enrolled families, for the 2027–28 school year",
+      "of": "8f693bbe",
+      "at": [
+        "southlake-christian:sections[2].timeline[0].detail"
+      ],
+      "t": "Se abre la ayuda financiera para las familias ya matriculadas, para el año escolar 2027–28"
+    },
+    {
+      "text": "Every family must **apply for the NC Opportunity Scholarship** to be considered for the school’s aid",
+      "of": "60199dbf",
+      "at": [
+        "southlake-christian:sections[2].timeline[1].detail"
+      ],
+      "t": "Todas las familias deben **solicitar la NC Opportunity Scholarship** para que se les tenga en cuenta para la ayuda de la escuela"
+    },
+    {
+      "text": "After applying",
+      "of": "4070c1b3",
+      "at": [
+        "southlake-christian:sections[2].timeline[2].when"
+      ],
+      "t": "Después de solicitar la admisión"
+    },
+    {
+      "text": "A new family can send an aid application only once its SouthLake Christian application is complete",
+      "of": "68b5b7a0",
+      "at": [
+        "southlake-christian:sections[2].timeline[2].detail"
+      ],
+      "t": "Una familia nueva puede enviar una solicitud de ayuda solo cuando su solicitud a SouthLake Christian está completa"
+    },
+    {
+      "text": "By Jan 20, 2027",
+      "of": "17a7e434",
+      "at": [
+        "southlake-christian:sections[2].timeline[3].when"
+      ],
+      "t": "A más tardar el 20 de enero de 2027"
+    },
+    {
+      "text": "The school asks for aid applications, through **FACTS**, by this date",
+      "of": "fc669039",
+      "at": [
+        "southlake-christian:sections[2].timeline[3].detail"
+      ],
+      "t": "La escuela pide las solicitudes de ayuda, a través de **FACTS**, a más tardar en esta fecha"
+    },
+    {
+      "text": "Feb 1, 2027",
+      "of": "ae987fd4",
+      "at": [
+        "southlake-christian:sections[2].timeline[4].when"
+      ],
+      "t": "1 de febrero de 2027"
+    },
+    {
+      "text": "The state’s Opportunity Scholarship application opens for 2027–28",
+      "of": "53803374",
+      "at": [
+        "southlake-christian:sections[2].timeline[4].detail"
+      ],
+      "t": "Se abre la solicitud estatal de la Opportunity Scholarship para 2027–28"
+    },
+    {
+      "text": "By Mar 15",
+      "of": "fe179b7e",
+      "at": [
+        "southlake-christian:sections[2].timeline[5].when"
+      ],
+      "t": "A más tardar el 15 de marzo"
+    },
+    {
+      "text": "The first round of aid decisions is released. Later applications are reviewed as funds remain",
+      "of": "ff5f842d",
+      "at": [
+        "southlake-christian:sections[2].timeline[5].detail"
+      ],
+      "t": "Se publica la primera ronda de decisiones de ayuda. Las solicitudes posteriores se revisan mientras queden fondos"
+    },
+    {
+      "text": "A family that received aid before must apply again",
+      "of": "e2b67716",
+      "at": [
+        "southlake-christian:sections[2].timeline[6].detail"
+      ],
+      "t": "Una familia que ya recibió ayuda debe volver a solicitarla"
+    },
+    {
+      "text": "Aid is **need-based**. **FACTS** reviews each family’s income and expenses and sends a recommendation to the school’s Financial Aid Committee. The handbook says there is a small fee to apply, paid to FACTS. The largest award a family may receive is **70%**. Awards may shrink as classes fill, and once a grade is full the school gives no more aid for it. Contact: the Business Office, 704-949-2221, businessoffice@southlakechristian.org.",
+      "of": "7d84aaeb",
+      "at": [
+        "southlake-christian:sections[2].boxes[0].body"
+      ],
+      "t": "La ayuda es **por necesidad**. **FACTS** revisa los ingresos y los gastos de cada familia y envía una recomendación al Comité de Ayuda Financiera de la escuela. El manual dice que hay una pequeña cuota de solicitud, que se paga a FACTS. La ayuda más alta que puede recibir una familia es del **70%**. Las ayudas pueden reducirse a medida que se llenan las clases, y cuando un grado está completo la escuela ya no da más ayuda para él. Contacto: la Business Office, 704-949-2221, businessoffice@southlakechristian.org."
+    },
+    {
+      "text": "TWO DEADLINES",
+      "of": "9d80fdb4",
+      "at": [
+        "southlake-christian:sections[2].boxes[1].tag"
+      ],
+      "t": "DOS PLAZOS"
+    },
+    {
+      "text": "The school’s aid page asks for applications by **January 20, 2027**. Its 2026–27 handbook says the deadline to apply and send every document is **August 1**. Ask the Business Office which date applies to you. Either way, the handbook says it helps to apply early.",
+      "of": "d7561147",
+      "at": [
+        "southlake-christian:sections[2].boxes[1].body"
+      ],
+      "t": "La página de ayuda de la escuela pide las solicitudes a más tardar el **20 de enero de 2027**. Su manual 2026–27 dice que el plazo para solicitar y enviar todos los documentos es el **1 de agosto**. Pregunte a la Business Office qué fecha se le aplica. En cualquier caso, el manual dice que conviene solicitar pronto."
+    },
+    {
+      "text": "The school does not publish an appeals process or the amount of the FACTS fee.",
+      "of": "9118658c",
+      "at": [
+        "southlake-christian:sections[2].boxes[2].body"
+      ],
+      "t": "La escuela no publica un proceso de apelación ni el importe de la cuota de FACTS."
+    },
+    {
+      "text": "nearly 10%",
+      "of": "ae1924e4",
+      "at": [
+        "southlake-christian:sections[3].stats[0].value"
+      ],
+      "t": "casi el 10%"
+    },
+    {
+      "text": "of students receiving aid, 2025–26",
+      "of": "b9b96894",
+      "at": [
+        "southlake-christian:sections[3].stats[0].label"
+      ],
+      "t": "de los estudiantes recibía ayuda, 2025–26"
+    },
+    {
+      "text": "of families qualify for aid, on average",
+      "of": "64c815c8",
+      "at": [
+        "southlake-christian:sections[3].stats[1].label"
+      ],
+      "t": "de las familias cumplen los requisitos para recibir ayuda, en promedio"
+    },
+    {
+      "text": "the largest award a family may receive",
+      "of": "4f821b36",
+      "at": [
+        "southlake-christian:sections[3].stats[2].label"
+      ],
+      "t": "la ayuda más alta que puede recibir una familia"
+    },
+    {
+      "text": "a religious organization, not required to file",
+      "of": "9a180c5d",
+      "at": [
+        "southlake-christian:sections[3].stats[3].label"
+      ],
+      "t": "una organización religiosa, no obligada a presentarlo"
+    },
+    {
+      "text": "The two shares count different things. The school’s 2025–26 profile says nearly 10% of students were receiving aid that year. Its 2026–27 handbook says about 20% of families qualify, on average. A third document, the Upper School Quick Facts sheet, says 14% of students received financial assistance in 2025–26.",
+      "of": "fbcd06a5",
+      "at": [
+        "southlake-christian:sections[3].figureNote"
+      ],
+      "t": "Los dos porcentajes cuentan cosas distintas. El perfil 2025–26 de la escuela dice que casi el 10% de los estudiantes recibía ayuda ese año. Su manual 2026–27 dice que alrededor del 20% de las familias cumplen los requisitos, en promedio. Un tercer documento, la hoja Quick Facts de Upper School, dice que el 14% de los estudiantes recibió ayuda económica en 2025–26."
+    },
+    {
+      "text": "The school does not publish its total aid budget, an average award or a median award.",
+      "of": "3a5f9b34",
+      "at": [
+        "southlake-christian:sections[3].boxes[0].body"
+      ],
+      "t": "La escuela no publica su presupuesto total de ayuda, una ayuda media ni una ayuda mediana."
+    },
+    {
+      "text": "NO TAX FILING TO CHECK",
+      "of": "39422bb9",
+      "at": [
+        "southlake-christian:sections[3].boxes[1].tag"
+      ],
+      "t": "SIN DECLARACIÓN FISCAL QUE CONSULTAR"
+    },
+    {
+      "text": "When a school files a Form 990, a parent can check its aid totals there. The IRS lists SouthLake Christian Academy as a **religious organization that is not required to file** one (EIN 37-2081154). So there is no filing to check. For aid totals, ask the school.",
+      "of": "bc940850",
+      "at": [
+        "southlake-christian:sections[3].boxes[1].body"
+      ],
+      "t": "Cuando una escuela presenta un Form 990, los padres pueden comprobar allí sus totales de ayuda. El IRS registra a SouthLake Christian Academy como una **organización religiosa no obligada a presentar** uno (EIN 37-2081154). Así que no hay ninguna declaración que consultar. Para conocer los totales de ayuda, pregunte a la escuela."
+    },
+    {
+      "text": "2%",
+      "of": "98f2aad0",
+      "at": [
+        "southlake-christian:sections[4].plans[0].figure"
+      ],
+      "t": "2%"
+    },
+    {
+      "text": "Paid-in-full discount",
+      "of": "0d78b6bc",
+      "at": [
+        "southlake-christian:sections[4].plans[0].label"
+      ],
+      "t": "Descuento por pago total"
+    },
+    {
+      "text": "Off **tuition only**, when the year’s tuition is paid in full by May 15.",
+      "of": "d0ca1d8a",
+      "at": [
+        "southlake-christian:sections[4].plans[0].detail"
+      ],
+      "t": "**Solo sobre la matrícula**, cuando la matrícula del año se paga completa a más tardar el 15 de mayo."
+    },
+    {
+      "text": "Sibling discount on after-school care",
+      "of": "dd21cbf7",
+      "at": [
+        "southlake-christian:sections[4].plans[1].label"
+      ],
+      "t": "Descuento por hermanos en el cuidado extraescolar"
+    },
+    {
+      "text": "For all after care programs. The school publishes no sibling discount on tuition.",
+      "of": "e2e31186",
+      "at": [
+        "southlake-christian:sections[4].plans[1].detail"
+      ],
+      "t": "Para todos los programas de cuidado extraescolar. La escuela no publica ningún descuento por hermanos en la matrícula."
+    },
+    {
+      "text": "The school takes part in both state programs. Applying for the Opportunity Scholarship is a **required first step** for the school’s own aid. ESA+ helps families of students with disabilities pay qualified expenses.",
+      "of": "a189a8b4",
+      "at": [
+        "southlake-christian:sections[4].plans[2].detail"
+      ],
+      "t": "La escuela participa en ambos programas estatales. Solicitar la Opportunity Scholarship es un **primer paso obligatorio** para la ayuda de la propia escuela. ESA+ ayuda a las familias de estudiantes con discapacidades a pagar gastos que cumplen los requisitos."
+    },
+    {
+      "text": "$1,700",
+      "of": "98188b23",
+      "at": [
+        "southlake-christian:sections[4].plans[3].figure"
+      ],
+      "t": "$1,700"
+    },
+    {
+      "text": "Federal tax-credit scholarships",
+      "of": "a67675d4",
+      "at": [
+        "southlake-christian:sections[4].plans[3].label"
+      ],
+      "t": "Becas con crédito fiscal federal"
+    },
+    {
+      "text": "New in 2027. The school says a federal program lets a taxpayer redirect up to $1,700 of federal taxes owed toward K–12 scholarships, or $3,400 for a married couple filing jointly. It says families may be eligible to receive them.",
+      "of": "0036b616",
+      "at": [
+        "southlake-christian:sections[4].plans[3].detail"
+      ],
+      "t": "Novedad en 2027. La escuela dice que un programa federal permite a un contribuyente destinar hasta $1,700 de los impuestos federales que debe a becas K–12, o $3,400 en el caso de un matrimonio que declara en conjunto. Dice que las familias pueden ser elegibles para recibirlas."
+    },
+    {
+      "text": "The school lists no merit scholarship for enrolled students. It publishes no multi-child, church-member or employee discount on tuition.",
+      "of": "d5ed7971",
+      "at": [
+        "southlake-christian:sections[4].boxes[0].body"
+      ],
+      "t": "La escuela no menciona ninguna beca por méritos para estudiantes matriculados. No publica ningún descuento de matrícula por varios hijos, por ser miembro de la iglesia ni para empleados."
+    },
+    {
+      "text": "One payment",
+      "of": "fd79a629",
+      "at": [
+        "southlake-christian:sections[5].plans[0].label"
+      ],
+      "t": "Un solo pago"
+    },
+    {
+      "text": "Billed in April and paid in full by **May 15**, with **2% off tuition**. For 2026–27 that date was May 15, 2026.",
+      "of": "8a40669b",
+      "at": [
+        "southlake-christian:sections[5].plans[0].detail"
+      ],
+      "t": "Se factura en abril y se paga completa a más tardar el **15 de mayo**, con un **2% de descuento en la matrícula**. Para 2026–27, esa fecha fue el 15 de mayo de 2026."
+    },
+    {
+      "text": "Two payments",
+      "of": "930fb304",
+      "at": [
+        "southlake-christian:sections[5].plans[1].label"
+      ],
+      "t": "Dos pagos"
+    },
+    {
+      "text": "Half is due by **June** and half by **December**.",
+      "of": "4ab7219d",
+      "at": [
+        "southlake-christian:sections[5].plans[1].detail"
+      ],
+      "t": "La mitad vence en **junio** y la otra mitad en **diciembre**."
+    },
+    {
+      "text": "Twelve payments",
+      "of": "75bea0c3",
+      "at": [
+        "southlake-christian:sections[5].plans[2].label"
+      ],
+      "t": "Doce pagos"
+    },
+    {
+      "text": "Automatic monthly payments through FACTS, from **June through May**.",
+      "of": "f5e99760",
+      "at": [
+        "southlake-christian:sections[5].plans[2].detail"
+      ],
+      "t": "Pagos mensuales automáticos a través de FACTS, de **junio a mayo**."
+    },
+    {
+      "text": "Apr 1",
+      "of": "686369e5",
+      "at": [
+        "southlake-christian:sections[5].plans[3].figure"
+      ],
+      "t": "1 de abril"
+    },
+    {
+      "text": "Commitment date",
+      "of": "75ac98d4",
+      "at": [
+        "southlake-christian:sections[5].plans[3].label"
+      ],
+      "t": "Fecha de compromiso"
+    },
+    {
+      "text": "From April 1 a family owes tuition even if the child leaves. The share owed starts at **20%** and rises 10 points on the first of each month. It reaches **100% on December 1**, and there is no adjustment after that.",
+      "of": "2a96460f",
+      "at": [
+        "southlake-christian:sections[5].plans[3].detail"
+      ],
+      "t": "Desde el 1 de abril, una familia debe la matrícula aunque el niño se vaya. La parte que debe empieza en el **20%** y sube 10 puntos el primer día de cada mes. Llega al **100% el 1 de diciembre**, y después no hay ningún ajuste."
+    },
+    {
+      "text": "Late accounts",
+      "of": "15781eff",
+      "at": [
+        "southlake-christian:sections[5].boxes[0].title"
+      ],
+      "t": "Cuentas atrasadas"
+    },
+    {
+      "text": "When an account is behind, the school suspends re-enrollment, report cards and transcripts. It may block FACTS access after 60 days and remove a student from class after 90 days. All tuition owed is due in full when a family gives notice of withdrawal. A returned check or payment costs $35.",
+      "of": "d04cb654",
+      "at": [
+        "southlake-christian:sections[5].boxes[0].body"
+      ],
+      "t": "Cuando una cuenta está atrasada, la escuela suspende la reinscripción, las boletas de calificaciones y los expedientes académicos. Puede bloquear el acceso a FACTS después de 60 días y retirar a un estudiante de clase después de 90 días. Toda la matrícula adeudada vence por completo cuando una familia avisa de la baja. Un cheque o pago devuelto cuesta $35."
+    },
+    {
+      "text": "Enrollment fees stand apart",
+      "of": "7eb278cc",
+      "at": [
+        "southlake-christian:sections[5].boxes[1].title"
+      ],
+      "t": "Las cuotas de matriculación van aparte"
+    },
+    {
+      "text": "The tuition contract says enrollment fees must be paid in full and cannot be rolled into a payment plan. The tuition page says qualifying families may pay them in installments. Ask the Business Office which applies to you.",
+      "of": "5bfc434e",
+      "at": [
+        "southlake-christian:sections[5].boxes[1].body"
+      ],
+      "t": "El contrato de matrícula dice que las cuotas de matriculación deben pagarse completas y no pueden incluirse en un plan de pago. La página de matrícula dice que las familias que cumplen los requisitos pueden pagarlas a plazos. Pregunte a la Business Office qué se le aplica."
+    },
+    {
+      "text": "top band, grades 9–12",
+      "of": "c032e79e",
+      "at": [
+        "southlake-christian:sections[6].stats[0].label"
+      ],
+      "t": "franja superior, grados 9–12"
+    },
+    {
+      "text": "of published rates (2026–27)",
+      "of": "b932e3ee",
+      "at": [
+        "southlake-christian:sections[6].stats[1].label"
+      ],
+      "t": "de tarifas publicadas (2026–27)"
+    },
+    {
+      "text": "January",
+      "of": "9d2cfb7d",
+      "at": [
+        "southlake-christian:sections[6].stats[2].value"
+      ],
+      "t": "Enero"
+    },
+    {
+      "text": "when the school shares the next year’s tuition",
+      "of": "868457fb",
+      "at": [
+        "southlake-christian:sections[6].stats[2].label"
+      ],
+      "t": "cuando la escuela comunica la matrícula del año siguiente"
+    },
+    {
+      "text": "What will 2027–28 tuition and the enrollment fee be?",
+      "of": "a710a56b",
+      "at": [
+        "southlake-christian:sections[6].questions[0]"
+      ],
+      "t": "¿Cuánto serán la matrícula y la cuota de matriculación de 2027–28?"
+    },
+    {
+      "text": "The Quick Facts sheet lists $17,900 under 2025–26, the same as this year’s rate for grades 9–12. Was that last year’s rate, and did tuition rise this year?",
+      "of": "53f41fab",
+      "at": [
+        "southlake-christian:sections[6].questions[1]"
+      ],
+      "t": "La hoja Quick Facts indica $17,900 en 2025–26, lo mismo que la tarifa de este año para los grados 9–12. ¿Era esa la tarifa del año pasado, y subió la matrícula este año?"
+    },
+    {
+      "text": "Is the aid deadline for a new family January 20, 2027, or August 1?",
+      "of": "5d9b5c3d",
+      "at": [
+        "southlake-christian:sections[6].questions[2]"
+      ],
+      "t": "¿El plazo de ayuda para una familia nueva es el 20 de enero de 2027 o el 1 de agosto?"
+    },
+    {
+      "text": "What share of students receive aid, and what is the average award?",
+      "of": "a0da6bef",
+      "at": [
+        "southlake-christian:sections[6].questions[3]"
+      ],
+      "t": "¿Qué porcentaje de estudiantes recibe ayuda, y cuál es la ayuda media?"
+    },
+    {
+      "text": "Is the 70% ceiling a share of tuition, and does a state Opportunity Scholarship count toward it?",
+      "of": "924665ab",
+      "at": [
+        "southlake-christian:sections[6].questions[4]"
+      ],
+      "t": "¿El techo del 70% es una parte de la matrícula, y cuenta para él una Opportunity Scholarship estatal?"
+    },
+    {
+      "text": "Is the bus $1,200 for a round trip, as the Transportation page says, or up to $1,100, as the tuition page says?",
+      "of": "4cd47292",
+      "at": [
+        "southlake-christian:sections[6].questions[5]"
+      ],
+      "t": "¿El autobús cuesta $1,200 por ida y vuelta, como dice la página Transportation, o hasta $1,100, como dice la página de matrícula?"
+    },
+    {
+      "text": "What do the after-school enrollment plans cost, and what period does the $0 to $420 on the tuition page cover?",
+      "of": "4e38093d",
+      "at": [
+        "southlake-christian:sections[6].questions[6]"
+      ],
+      "t": "¿Cuánto cuestan los planes de inscripción del cuidado extraescolar, y qué período cubren los $0 a $420 de la página de matrícula?"
+    },
+    {
+      "text": "May a family pay the enrollment fee in installments?",
+      "of": "06637ddc",
+      "at": [
+        "southlake-christian:sections[6].questions[7]"
+      ],
+      "t": "¿Puede una familia pagar la cuota de matriculación a plazos?"
+    },
+    {
+      "text": "Is there an appeals process if our finances change during the year?",
+      "of": "23dea01f",
+      "at": [
+        "southlake-christian:sections[6].questions[8]"
+      ],
+      "t": "¿Hay un proceso de apelación si nuestra situación económica cambia durante el año?"
+    },
+    {
       "text": "2026–27 school year · figures as of 14 Nov 2026",
       "of": "c570d97f",
       "at": [
@@ -7649,15 +8427,6 @@
         "trinity-episcopal:sections[1].figureNote"
       ],
       "t": "Trinity fija la cuota de actividades **por grado**. Va de **$215** en Kindergarten a **$1,045** en 8.º grado, y solo se mantiene igual del grado 1 al grado 2 (**$225**) y del grado 6 al grado 7 (**$965**). La escuela no dice qué cubre la cuota."
-    },
-    {
-      "text": "What sits outside tuition",
-      "of": "bc1a331f",
-      "at": [
-        "trinity-episcopal:sections[1].componentsTitle",
-        "charlotte-prep:sections[1].componentsTitle"
-      ],
-      "t": "Lo que queda fuera de la matrícula"
     },
     {
       "text": "Activity fee — per grade · $215 to $1,045",

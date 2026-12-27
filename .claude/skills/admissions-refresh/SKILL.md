@@ -215,7 +215,7 @@ If that matches the guide's `cycle` and `ADMISSIONS_COMPARE_CYCLE`, say so in on
 go on.
 
 **If the school has posted the next cycle, stop and ask** with `AskUserQuestion`. First
-count how many of the 13 schools are on the new cycle (the guides, the `_compare/` records
+count how many of the 14 schools are on the new cycle (the guides, the `_compare/` records
 and what this run read), and put that count in the question. Offer these three options,
 with their consequences written out:
 
@@ -227,7 +227,7 @@ with their consequences written out:
    heading (`ADMISSIONS_COMPARE_CYCLE`) would then sit over mixed cycles. Say so plainly.
    Keeping the old dates on Compare while the page moves needs a change to `check:admrows`,
    which the brief must then carry as its own plan step.
-3. **Roll Compare for every school.** `ADMISSIONS_COMPARE_CYCLE` and all 13 schools' cells
+3. **Roll Compare for every school.** `ADMISSIONS_COMPARE_CYCLE` and all 14 schools' cells
    move together. That first needs a full run for every school still on the old cycle (an
    `--all` sweep shows which).
 
@@ -428,7 +428,7 @@ Cycle Check <YYYY-MM>.md`, with the per-school table and the pages read. End by 
 schools due a full run and the count already on the next cycle.
 
 It asks nothing and plans nothing, with one exception: when every school it read has posted
-the new cycle, put the Step 5 question to the user, since rolling Compare for all 13 may
+the new cycle, put the Step 5 question to the user, since rolling Compare for all 14 may
 now be due. It does not refresh the `_compare/` records' dates; a full run per school does.
 
 ## Traps, each from a real run

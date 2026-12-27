@@ -154,7 +154,8 @@
         "davidson-day:ladder.divisions[2].grades",
         "carmel-christian:ladder.divisions[2].grades",
         "hickory-grove-christian:ladder.divisions[2].grades",
-        "gaston-day:ladder.divisions[2].grades"
+        "gaston-day:ladder.divisions[2].grades",
+        "southlake-christian:ladder.divisions[2].grades"
       ]
     },
     {
@@ -306,7 +307,9 @@
         "charlotte-country-day:theatre.season[2].season",
         "covenant-day:visual.exhibits[1].when",
         "carmel-christian:theatre.season[2].season",
-        "gaston-day:theatre.season[1].season"
+        "gaston-day:theatre.season[1].season",
+        "southlake-christian:theatre.season[0].season",
+        "southlake-christian:theatre.season[1].season"
       ]
     },
     {
@@ -318,7 +321,8 @@
         "charlotte-catholic:theatre.season[1].kind",
         "charlotte-catholic:theatre.season[2].kind",
         "charlotte-country-day:theatre.season[1].kind",
-        "gaston-day:theatre.season[1].kind"
+        "gaston-day:theatre.season[1].kind",
+        "southlake-christian:theatre.season[0].kind"
       ]
     },
     {
@@ -1354,6 +1358,7 @@
       "at": [
         "charlotte-latin:visual.exhibits[2].when",
         "covenant-day:theatre.season[2].season",
+        "southlake-christian:visual.exhibits[1].when",
         "charlotte-prep:theatre.season[3].season"
       ]
     },
@@ -1572,7 +1577,8 @@
       "of": "e110cc75",
       "at": [
         "charlotte-christian:ladder.divisions[0].grades",
-        "charlotte-country-day:ladder.divisions[0].grades"
+        "charlotte-country-day:ladder.divisions[0].grades",
+        "southlake-christian:ladder.divisions[0].grades"
       ]
     },
     {
@@ -1597,6 +1603,7 @@
         "cannon:ladder.divisions[1].grades",
         "davidson-day:ladder.divisions[1].grades",
         "gaston-day:ladder.divisions[1].grades",
+        "southlake-christian:ladder.divisions[1].grades",
         "charlotte-prep:ladder.divisions[2].grades"
       ]
     },
@@ -6687,6 +6694,7 @@
       "at": [
         "hickory-grove-christian:music.tracks[1].label",
         "gaston-day:music.tracks[0].label",
+        "southlake-christian:music.tracks[1].label",
         "trinity-episcopal:theatre.season[1].season"
       ]
     },
@@ -7594,6 +7602,639 @@
       ]
     },
     {
+      "t": "L’art et la musique commencent par des cours hebdomadaires en JK et mènent, au Upper School, à des ensembles crédités, à des cours d’atelier et à une comédie musicale chaque année.",
+      "of": "bf927a98",
+      "at": [
+        "southlake-christian:ladder.headline"
+      ]
+    },
+    {
+      "t": "Chaque élève du Upper School doit obtenir deux crédits d’arts pour le diplôme, et les élèves de première année doivent suivre un cours d’arts.",
+      "of": "6846a7bb",
+      "at": [
+        "southlake-christian:ladder.subhead"
+      ]
+    },
+    {
+      "t": "les arts sont enseignés dans les trois divisions",
+      "of": "7175aaae",
+      "at": [
+        "southlake-christian:ladder.stats[0].label"
+      ]
+    },
+    {
+      "t": "cours d’arts du Upper School sur la liste 2026-27",
+      "of": "5c2dccd3",
+      "at": [
+        "southlake-christian:ladder.stats[1].label"
+      ]
+    },
+    {
+      "t": "ensembles du Upper School suivis pour des crédits",
+      "of": "b11c6532",
+      "at": [
+        "southlake-christian:ladder.stats[2].label"
+      ]
+    },
+    {
+      "t": "crédits d’arts nécessaires pour le diplôme",
+      "of": "769c63fc",
+      "at": [
+        "southlake-christian:ladder.stats[3].label"
+      ]
+    },
+    {
+      "t": "L’art chaque semaine : dessin, peinture et sculpture",
+      "of": "91c6bf03",
+      "at": [
+        "southlake-christian:ladder.divisions[0].items[0]"
+      ]
+    },
+    {
+      "t": "La musique chaque semaine : rythme, mélodie et premiers essais d’instruments",
+      "of": "1f4c5d45",
+      "at": [
+        "southlake-christian:ladder.divisions[0].items[1]"
+      ]
+    },
+    {
+      "t": "Des spectacles de Noël sur scène chaque mois de décembre",
+      "of": "dba7e487",
+      "at": [
+        "southlake-christian:ladder.divisions[0].items[2]"
+      ]
+    },
+    {
+      "t": "L’art aux niveaux 5–8 : dessin, peinture, sculpture et art numérique",
+      "of": "d1133028",
+      "at": [
+        "southlake-christian:ladder.divisions[1].items[0]"
+      ]
+    },
+    {
+      "t": "Choir et Band, avec des concerts d’hiver et de printemps",
+      "of": "d17f8980",
+      "at": [
+        "southlake-christian:ladder.divisions[1].items[1]"
+      ]
+    },
+    {
+      "t": "Les niveaux 7 et 8 peuvent auditionner pour la comédie musicale de printemps",
+      "of": "3692c322",
+      "at": [
+        "southlake-christian:ladder.divisions[1].items[2]"
+      ]
+    },
+    {
+      "t": "Sept cours d’arts visuels, dont la photographie et le graphisme",
+      "of": "60ede2d7",
+      "at": [
+        "southlake-christian:ladder.divisions[2].items[0]"
+      ]
+    },
+    {
+      "t": "Chapel Band, Concert Choir, Symphonic Band et un cours nommé Theater",
+      "of": "43930f5d",
+      "at": [
+        "southlake-christian:ladder.divisions[2].items[1]"
+      ]
+    },
+    {
+      "t": "Une vraie comédie musicale de printemps, avec distribution, équipe technique et orchestre",
+      "of": "4d3b2e30",
+      "at": [
+        "southlake-christian:ladder.divisions[2].items[2]"
+      ]
+    },
+    {
+      "t": "Au-delà de l’emploi du temps",
+      "of": "51b77fbe",
+      "at": [
+        "southlake-christian:ladder.enrichmentTitle"
+      ]
+    },
+    {
+      "t": "Celebration of the Arts Week",
+      "of": "81c7af25",
+      "at": [
+        "southlake-christian:ladder.enrichment[0].label"
+      ]
+    },
+    {
+      "t": "Du 20 au 23 avril 2027 dans le Worship Center : une galerie d’art avec évaluation par un jury, un concert d’harmonie, un concert de chorale et un spectacle de talents de toute l’école.",
+      "of": "00afcc3c",
+      "at": [
+        "southlake-christian:ladder.enrichment[0].text"
+      ]
+    },
+    {
+      "t": "Chapelle",
+      "of": "2b5c68ee",
+      "at": [
+        "southlake-christian:ladder.enrichment[1].label"
+      ]
+    },
+    {
+      "t": "Les élèves du Chapel Band conduisent la musique à la chapelle du Middle School et du Upper School le mercredi.",
+      "of": "aedd86c9",
+      "at": [
+        "southlake-christian:ladder.enrichment[1].text"
+      ]
+    },
+    {
+      "t": "Représentations hors campus",
+      "of": "df6b064f",
+      "at": [
+        "southlake-christian:ladder.enrichment[2].label"
+      ]
+    },
+    {
+      "t": "Le calendrier 2026-27 annonce le Concert Choir, qui chantera au Biltmore en novembre, et le week-end du NC State Honors Chorus à Winston-Salem.",
+      "of": "8389a9b7",
+      "at": [
+        "southlake-christian:ladder.enrichment[2].text"
+      ]
+    },
+    {
+      "t": "Friends of Fine Arts",
+      "of": "fce9e2b5",
+      "at": [
+        "southlake-christian:ladder.enrichment[3].label"
+      ]
+    },
+    {
+      "t": "Un groupe de parents, de grands-parents et d’anciens élèves qui soutient le théâtre, la musique et les arts visuels, avec des rôles de bénévoles et un dîner d’automne.",
+      "of": "0c0bfce5",
+      "at": [
+        "southlake-christian:ladder.enrichment[3].text"
+      ]
+    },
+    {
+      "t": "Une grande comédie musicale chaque printemps est au centre du programme de théâtre. Mary Poppins est le spectacle du printemps 2027.",
+      "of": "f932c882",
+      "at": [
+        "southlake-christian:theatre.headline"
+      ]
+    },
+    {
+      "t": "L’école monte aussi chaque année un spectacle de talents de toute l’école et des spectacles de Noël du Lower School.",
+      "of": "940b2235",
+      "at": [
+        "southlake-christian:theatre.subhead"
+      ]
+    },
+    {
+      "t": "Mary Poppins se joue du 11 au 13 mars 2027 dans le Worship Center, avec des auditions en octobre pour les niveaux 7–12. Cinderella a été joué du 12 au 14 mars 2026. La page Performing Arts montre aussi Hello Dolly et Willy Wonka.",
+      "of": "3475dcfe",
+      "at": [
+        "southlake-christian:theatre.season[0].detail"
+      ]
+    },
+    {
+      "t": "Spectacle de talents",
+      "of": "315664d8",
+      "at": [
+        "southlake-christian:theatre.season[1].kind"
+      ]
+    },
+    {
+      "t": "Un spectacle de talents de toute l’école clôt la Celebration of the Arts Week le 23 avril 2027. Les auditions ont lieu début avril.",
+      "of": "d4d967a5",
+      "at": [
+        "southlake-christian:theatre.season[1].detail"
+      ]
+    },
+    {
+      "t": "Décembre",
+      "of": "662dcc9e",
+      "at": [
+        "southlake-christian:theatre.season[2].season",
+        "charlotte-prep:theatre.season[1].season",
+        "charlotte-prep:visual.exhibits[0].when"
+      ]
+    },
+    {
+      "t": "Spectacles de Noël",
+      "of": "5da886dc",
+      "at": [
+        "southlake-christian:theatre.season[2].kind"
+      ]
+    },
+    {
+      "t": "Les classes du Lower School présentent des spectacles de Noël dans le Worship Center.",
+      "of": "e6446b4f",
+      "at": [
+        "southlake-christian:theatre.season[2].detail"
+      ]
+    },
+    {
+      "t": "MaryAnn Foltz dirige les arts (Director of Fine Arts). La comédie musicale est ouverte à tous les niveaux du Upper School et à certains niveaux du Middle School. Les élèves en art du Upper School travaillent sur les décors, et le profil de l’école cite des rôles sur scène, dans l’équipe technique et dans l’orchestre.",
+      "of": "b55da7bd",
+      "at": [
+        "southlake-christian:theatre.whoRunsIt"
+      ]
+    },
+    {
+      "t": "Les spectacles sont donnés dans le Worship Center de l’école. La veille de la première, la répétition générale est donnée en représentation pour les personnes âgées. Un cours du Upper School nommé Theater figure sur la liste 2026-27 pour les quatre niveaux.",
+      "of": "456d8d97",
+      "at": [
+        "southlake-christian:theatre.venueNote"
+      ]
+    },
+    {
+      "t": "Blumey Awards recensés",
+      "of": "ad2e4481",
+      "at": [
+        "southlake-christian:theatre.ledgerTitle"
+      ]
+    },
+    {
+      "t": "Deux nominations aux Blumey Awards : Best Actor (dans le rôle du Scarecrow) et Best Supporting Actress (dans le rôle du Lion)",
+      "of": "d9d4b38a",
+      "at": [
+        "southlake-christian:theatre.ledger[0].result"
+      ]
+    },
+    {
+      "t": "Les Blumey Awards sont les prix de théâtre musical des high schools de la région de Charlotte, organisés par Blumenthal Arts. SouthLake Christian ne figure pas sur la liste de Blumenthal Arts des écoles participantes en 2026, et ses listes de nominations pour 2024 et 2025 ne mentionnent pas l’école. Les pages de l’école elle-même ne citent aucun prix de théâtre.",
+      "of": "dbe3d6f8",
+      "at": [
+        "southlake-christian:theatre.honestContext"
+      ]
+    },
+    {
+      "t": "Trois ensembles du Upper School sont enseignés comme des cours crédités : Chapel Band, Concert Choir et Symphonic Band.",
+      "of": "28cdb9bd",
+      "at": [
+        "southlake-christian:music.headline"
+      ]
+    },
+    {
+      "t": "Un élève peut suivre chacun d’eux tous les ans, du niveau I en 9e année au niveau IV en 12e année. Aucune audition n’est publiée pour l’un ou l’autre.",
+      "of": "8f481258",
+      "at": [
+        "southlake-christian:music.subhead"
+      ]
+    },
+    {
+      "t": "Les ensembles, par division",
+      "of": "06bccd1c",
+      "at": [
+        "southlake-christian:music.boardTitle"
+      ]
+    },
+    {
+      "t": "Upper School — on y entre en s’inscrivant",
+      "of": "eeb8c848",
+      "at": [
+        "southlake-christian:music.tracks[0].label"
+      ]
+    },
+    {
+      "t": "L’annuaire du personnel cite quatre enseignants de musique, d’harmonie et de chorale (Stacy Brown, Krista Krueger, Marcus Mims et Maren Stager). Il cite aussi Derek Smith, qui enseigne l’harmonie au Middle School, et Meridith Matson, responsable de la louange (worship leader).",
+      "of": "8a793d18",
+      "at": [
+        "southlake-christian:music.boardNote"
+      ]
+    },
+    {
+      "t": "Comment un élève progresse",
+      "of": "cc48b630",
+      "at": [
+        "southlake-christian:music.ladderTitle"
+      ]
+    },
+    {
+      "t": "Commencer au Lower School",
+      "of": "1f78f271",
+      "at": [
+        "southlake-christian:music.ladder[0].label"
+      ]
+    },
+    {
+      "t": "La musique est un cours hebdomadaire : bases de la théorie, du rythme et de la mélodie, essai de différents instruments et concerts de l’école.",
+      "of": "928ef732",
+      "at": [
+        "southlake-christian:music.ladder[0].text"
+      ]
+    },
+    {
+      "t": "Rejoindre Choir ou Band au Middle School",
+      "of": "c3f7d74e",
+      "at": [
+        "southlake-christian:music.ladder[1].label"
+      ]
+    },
+    {
+      "t": "Choir couvre la technique vocale, la théorie musicale et la musique chorale de nombreux styles. Les niveaux 5–8 se produisent lors de concerts d’hiver et de printemps.",
+      "of": "ec60570b",
+      "at": [
+        "southlake-christian:music.ladder[1].text"
+      ]
+    },
+    {
+      "t": "S’inscrire à un ensemble du Upper School",
+      "of": "fe98e968",
+      "at": [
+        "southlake-christian:music.ladder[2].label"
+      ]
+    },
+    {
+      "t": "Symphonic Band réunit des instrumentistes à vent, à percussion et à cordes. Concert Choir et Symphonic Band participent tous deux à des concerts et à des concours. Les élèves du Chapel Band conduisent la louange et gèrent le son en direct.",
+      "of": "89a1d4d9",
+      "at": [
+        "southlake-christian:music.ladder[2].text"
+      ]
+    },
+    {
+      "t": "Se produire au-delà du campus",
+      "of": "31333f46",
+      "at": [
+        "southlake-christian:music.ladder[3].label"
+      ]
+    },
+    {
+      "t": "Le calendrier 2026-27 annonce le week-end du NC State Honors Chorus à Winston-Salem, le Concert Choir au Biltmore et un voyage de printemps avec évaluation par un jury.",
+      "of": "df03646f",
+      "at": [
+        "southlake-christian:music.ladder[3].text"
+      ]
+    },
+    {
+      "t": "L’école ne publie ni mentions obtenues devant un jury, ni sélections en ensemble d’honneur, ni société d’honneur de musique. Sa page Music cite aussi Music Appreciation, qui ne figure pas sur la liste des cours 2026-27.",
+      "of": "55cce35c",
+      "at": [
+        "southlake-christian:music.ladderNote"
+      ]
+    },
+    {
+      "t": "L’art au Upper School compte sept cours d’un demi-crédit, d’Art Foundations et de la peinture à la photographie, au graphisme et au yearbook.",
+      "of": "56ab7103",
+      "at": [
+        "southlake-christian:visual.headline"
+      ]
+    },
+    {
+      "t": "Les travaux des élèves sont accrochés dans les bâtiments de l’école et lors des Gallery Crawls que le département d’art organise au fil de l’année.",
+      "of": "c889270d",
+      "at": [
+        "southlake-christian:visual.subhead"
+      ]
+    },
+    {
+      "t": "Les techniques que les élèves pratiquent",
+      "of": "b0633b65",
+      "at": [
+        "southlake-christian:visual.mediaTitle"
+      ]
+    },
+    {
+      "t": "Basic Drawing : ombrage et dessin d’après observation",
+      "of": "eff7b440",
+      "at": [
+        "southlake-christian:visual.media[0].detail"
+      ]
+    },
+    {
+      "t": "Basic Acrylic Painting : théorie des couleurs et nature morte",
+      "of": "80a54873",
+      "at": [
+        "southlake-christian:visual.media[1].detail"
+      ]
+    },
+    {
+      "t": "Art Foundations, avec un premier portfolio",
+      "of": "8d8866f1",
+      "at": [
+        "southlake-christian:visual.media[2].detail"
+      ]
+    },
+    {
+      "t": "Photography I à IV",
+      "of": "63355e1f",
+      "at": [
+        "southlake-christian:visual.media[3].detail"
+      ]
+    },
+    {
+      "t": "des cours distincts sur Adobe Illustrator et Photoshop",
+      "of": "62445ec6",
+      "at": [
+        "southlake-christian:visual.media[4].detail"
+      ]
+    },
+    {
+      "t": "mise en page, rédaction et photographie",
+      "of": "04d7a65a",
+      "at": [
+        "southlake-christian:visual.media[5].detail"
+      ]
+    },
+    {
+      "t": "Art au Lower School et au Middle School",
+      "of": "bf9e4fd1",
+      "at": [
+        "southlake-christian:visual.media[6].detail"
+      ]
+    },
+    {
+      "t": "Art au Middle School",
+      "of": "ee3d75e1",
+      "at": [
+        "southlake-christian:visual.media[7].detail"
+      ]
+    },
+    {
+      "t": "Yearbook va lui aussi du niveau I au niveau IV. Les autres cours d’art sont des cours uniques d’un demi-crédit. La liste des cours 2026-27 ne comporte aucun cours d’art AP ou Honors.",
+      "of": "20768870",
+      "at": [
+        "southlake-christian:visual.pathNote"
+      ]
+    },
+    {
+      "t": "Où les travaux sont montrés",
+      "of": "3b9a18c1",
+      "at": [
+        "southlake-christian:visual.exhibitsTitle"
+      ]
+    },
+    {
+      "t": "Tout au long de l’année",
+      "of": "47c9c27a",
+      "at": [
+        "southlake-christian:visual.exhibits[0].when"
+      ]
+    },
+    {
+      "t": "Organisés par le département d’art. Des travaux d’élèves sont aussi accrochés aux murs des bâtiments de l’école.",
+      "of": "574a9a41",
+      "at": [
+        "southlake-christian:visual.exhibits[0].detail"
+      ]
+    },
+    {
+      "t": "Le 20 avril 2027 dans le Worship Center, pendant la Celebration of the Arts Week.",
+      "of": "8f71ed62",
+      "at": [
+        "southlake-christian:visual.exhibits[1].detail"
+      ]
+    },
+    {
+      "t": "Novembre",
+      "of": "3ea53a3f",
+      "at": [
+        "southlake-christian:visual.exhibits[2].when",
+        "charlotte-prep:theatre.season[0].season"
+      ]
+    },
+    {
+      "t": "Les œuvres sont à remettre avant le 11 novembre.",
+      "of": "b4c4966b",
+      "at": [
+        "southlake-christian:visual.exhibits[2].detail"
+      ]
+    },
+    {
+      "t": "L’annuaire du personnel cite Natalie Pearce pour l’enseignement du graphisme au Upper School et Karen Liebner-Proce pour l’enseignement de l’art au Middle School. La page Visual Arts dit que des élèves participent à des concours, mais n’en nomme aucun.",
+      "of": "aafb92ca",
+      "at": [
+        "southlake-christian:visual.footnote"
+      ]
+    },
+    {
+      "t": "Un petit programme qui touche toutes les divisions : art et musique chaque semaine dès le JK, trois ensembles crédités et une grande comédie musicale par an.",
+      "of": "164dd951",
+      "at": [
+        "southlake-christian:verdict.headline"
+      ]
+    },
+    {
+      "t": "L’école publie ses cours et son calendrier. Elle publie peu de résultats : mieux vaut donc poser certaines questions sur place.",
+      "of": "bf0bcfdf",
+      "at": [
+        "southlake-christian:verdict.subhead"
+      ]
+    },
+    {
+      "t": "Les arts sont obligatoires",
+      "of": "25de0395",
+      "at": [
+        "southlake-christian:verdict.holdsUp[0].label"
+      ]
+    },
+    {
+      "t": "Les élèves de première année doivent suivre un cours d’arts, et chaque diplômé a besoin de deux crédits d’arts.",
+      "of": "33a92eb5",
+      "at": [
+        "southlake-christian:verdict.holdsUp[0].text"
+      ]
+    },
+    {
+      "t": "Les ensembles sont de vrais cours",
+      "of": "f47f7bf1",
+      "at": [
+        "southlake-christian:verdict.holdsUp[1].label"
+      ]
+    },
+    {
+      "t": "Chapel Band, Concert Choir et Symphonic Band donnent chacun des crédits et se suivent sur les quatre années.",
+      "of": "6a989e92",
+      "at": [
+        "southlake-christian:verdict.holdsUp[1].text"
+      ]
+    },
+    {
+      "t": "Le calendrier est bien rempli",
+      "of": "7bd31f8d",
+      "at": [
+        "southlake-christian:verdict.holdsUp[2].label"
+      ]
+    },
+    {
+      "t": "Le calendrier des arts 2026-27 annonce une comédie musicale, deux saisons de concerts, une galerie d’art avec évaluation par un jury et un spectacle de talents de toute l’école.",
+      "of": "6dcd7a4a",
+      "at": [
+        "southlake-christian:verdict.holdsUp[2].text"
+      ]
+    },
+    {
+      "t": "Les plus jeunes élèves y ont leur place",
+      "of": "ccaed4b6",
+      "at": [
+        "southlake-christian:verdict.holdsUp[3].label"
+      ]
+    },
+    {
+      "t": "L’art et la musique sont des cours hebdomadaires dès le JK, et les niveaux 7 et 8 peuvent auditionner pour la comédie musicale.",
+      "of": "8d966399",
+      "at": [
+        "southlake-christian:verdict.holdsUp[3].text"
+      ]
+    },
+    {
+      "t": "Les parents soutiennent le programme",
+      "of": "30fdd356",
+      "at": [
+        "southlake-christian:verdict.holdsUp[4].label"
+      ]
+    },
+    {
+      "t": "Friends of Fine Arts réunit des soutiens et fournit des bénévoles pour le théâtre, la musique et les arts visuels.",
+      "of": "a64c58ae",
+      "at": [
+        "southlake-christian:verdict.holdsUp[4].text"
+      ]
+    },
+    {
+      "t": "À quels concours les élèves en art participent-ils, et avec quels résultats ? La page Visual Arts dit que des élèves participent à des concours, mais n’en nomme aucun.",
+      "of": "fdfbd00b",
+      "at": [
+        "southlake-christian:verdict.ask[0]"
+      ]
+    },
+    {
+      "t": "Quelles mentions l’harmonie et la chorale ont-elles obtenues lors de leur dernière évaluation par un jury ?",
+      "of": "f795a2fb",
+      "at": [
+        "southlake-christian:verdict.ask[1]"
+      ]
+    },
+    {
+      "t": "L’école prévoit-elle de présenter sa comédie musicale aux Blumey Awards ?",
+      "of": "9424fe7d",
+      "at": [
+        "southlake-christian:verdict.ask[2]"
+      ]
+    },
+    {
+      "t": "Que couvre le cours Theater ?",
+      "of": "66150a1d",
+      "at": [
+        "southlake-christian:verdict.ask[3]"
+      ]
+    },
+    {
+      "t": "Combien d’élèves faisaient partie de la distribution, de l’équipe technique et de l’orchestre de la dernière comédie musicale ?",
+      "of": "6c69d4d2",
+      "at": [
+        "southlake-christian:verdict.ask[4]"
+      ]
+    },
+    {
+      "t": "Existe-t-il un cours avancé ou de portfolio pour un élève qui veut étudier l’art à l’université ?",
+      "of": "91796e0c",
+      "at": [
+        "southlake-christian:verdict.ask[5]"
+      ]
+    },
+    {
+      "t": "Comment les élèves sont-ils choisis pour le Chapel Band, et quand le groupe répète-t-il ?",
+      "of": "40077c8f",
+      "at": [
+        "southlake-christian:verdict.ask[6]"
+      ]
+    },
+    {
       "t": "De l'éducation musicale générale pour chaque enfant jusqu'à la 4th grade, puis un choix unique — chorale ou harmonie — qui mène l'élève à l'Advanced Band ou à l'Advanced Choir en 8th.",
       "of": "7313c60e",
       "at": [
@@ -8220,13 +8861,6 @@
       ]
     },
     {
-      "t": "Novembre",
-      "of": "3ea53a3f",
-      "at": [
-        "charlotte-prep:theatre.season[0].season"
-      ]
-    },
-    {
       "t": "Pièce en un acte du Middle School",
       "of": "d1342265",
       "at": [
@@ -8238,14 +8872,6 @@
       "of": "8e7d4c4c",
       "at": [
         "charlotte-prep:theatre.season[0].detail"
-      ]
-    },
-    {
-      "t": "Décembre",
-      "of": "662dcc9e",
-      "at": [
-        "charlotte-prep:theatre.season[1].season",
-        "charlotte-prep:visual.exhibits[0].when"
       ]
     },
     {

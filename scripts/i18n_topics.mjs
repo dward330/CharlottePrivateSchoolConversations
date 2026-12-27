@@ -28,6 +28,7 @@ export const SLUGS = [
   'charlotte-country-day', 'cannon', 'covenant-day', 'davidson-day',
   'carmel-christian', 'hickory-grove-christian',
   'gaston-day',
+  'southlake-christian',
   'trinity-episcopal',
   'charlotte-prep',
 ]
@@ -109,6 +110,7 @@ export const EXPORTS = {
   'carmel-christian': 'carmelChristian',
   'hickory-grove-christian': 'hickoryGroveChristian',
   'gaston-day': 'gastonDay',
+  'southlake-christian': 'southlakeChristian',
   'trinity-episcopal': 'trinityEpiscopal',
   'charlotte-prep': 'charlottePrep',
 }

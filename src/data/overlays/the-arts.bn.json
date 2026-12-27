@@ -154,7 +154,8 @@
         "davidson-day:ladder.divisions[2].grades",
         "carmel-christian:ladder.divisions[2].grades",
         "hickory-grove-christian:ladder.divisions[2].grades",
-        "gaston-day:ladder.divisions[2].grades"
+        "gaston-day:ladder.divisions[2].grades",
+        "southlake-christian:ladder.divisions[2].grades"
       ]
     },
     {
@@ -306,7 +307,9 @@
         "charlotte-country-day:theatre.season[2].season",
         "covenant-day:visual.exhibits[1].when",
         "carmel-christian:theatre.season[2].season",
-        "gaston-day:theatre.season[1].season"
+        "gaston-day:theatre.season[1].season",
+        "southlake-christian:theatre.season[0].season",
+        "southlake-christian:theatre.season[1].season"
       ]
     },
     {
@@ -318,7 +321,8 @@
         "charlotte-catholic:theatre.season[1].kind",
         "charlotte-catholic:theatre.season[2].kind",
         "charlotte-country-day:theatre.season[1].kind",
-        "gaston-day:theatre.season[1].kind"
+        "gaston-day:theatre.season[1].kind",
+        "southlake-christian:theatre.season[0].kind"
       ]
     },
     {
@@ -1354,6 +1358,7 @@
       "at": [
         "charlotte-latin:visual.exhibits[2].when",
         "covenant-day:theatre.season[2].season",
+        "southlake-christian:visual.exhibits[1].when",
         "charlotte-prep:theatre.season[3].season"
       ]
     },
@@ -1572,7 +1577,8 @@
       "of": "e110cc75",
       "at": [
         "charlotte-christian:ladder.divisions[0].grades",
-        "charlotte-country-day:ladder.divisions[0].grades"
+        "charlotte-country-day:ladder.divisions[0].grades",
+        "southlake-christian:ladder.divisions[0].grades"
       ]
     },
     {
@@ -1597,6 +1603,7 @@
         "cannon:ladder.divisions[1].grades",
         "davidson-day:ladder.divisions[1].grades",
         "gaston-day:ladder.divisions[1].grades",
+        "southlake-christian:ladder.divisions[1].grades",
         "charlotte-prep:ladder.divisions[2].grades"
       ]
     },
@@ -6687,6 +6694,7 @@
       "at": [
         "hickory-grove-christian:music.tracks[1].label",
         "gaston-day:music.tracks[0].label",
+        "southlake-christian:music.tracks[1].label",
         "trinity-episcopal:theatre.season[1].season"
       ]
     },
@@ -7594,6 +7602,639 @@
       ]
     },
     {
+      "t": "চারুকলা ও সংগীত শুরু হয় JK-তে সাপ্তাহিক ক্লাস হিসেবে, আর ধাপে ধাপে পৌঁছায় Upper School-এর ক্রেডিটসহ এনসেম্বল, স্টুডিও কোর্স ও বছরে একটি মিউজিক্যালে।",
+      "of": "bf927a98",
+      "at": [
+        "southlake-christian:ladder.headline"
+      ]
+    },
+    {
+      "t": "স্নাতক হতে Upper School-এর প্রত্যেক শিক্ষার্থীর আর্টসে দুটি ক্রেডিট লাগে, আর ফ্রেশম্যানদের একটি আর্টস কোর্স নিতেই হয়।",
+      "of": "6846a7bb",
+      "at": [
+        "southlake-christian:ladder.subhead"
+      ]
+    },
+    {
+      "t": "তিনটি ডিভিশনেই আর্টস পড়ানো হয়",
+      "of": "7175aaae",
+      "at": [
+        "southlake-christian:ladder.stats[0].label"
+      ]
+    },
+    {
+      "t": "2026-27 তালিকায় Upper School-এর আর্টস কোর্স",
+      "of": "5c2dccd3",
+      "at": [
+        "southlake-christian:ladder.stats[1].label"
+      ]
+    },
+    {
+      "t": "ক্রেডিটসহ নেওয়া Upper School-এর এনসেম্বল",
+      "of": "b11c6532",
+      "at": [
+        "southlake-christian:ladder.stats[2].label"
+      ]
+    },
+    {
+      "t": "স্নাতক হতে আর্টসের ক্রেডিট",
+      "of": "769c63fc",
+      "at": [
+        "southlake-christian:ladder.stats[3].label"
+      ]
+    },
+    {
+      "t": "প্রতি সপ্তাহে চারুকলা: অঙ্কন, চিত্রকর্ম ও ভাস্কর্য",
+      "of": "91c6bf03",
+      "at": [
+        "southlake-christian:ladder.divisions[0].items[0]"
+      ]
+    },
+    {
+      "t": "প্রতি সপ্তাহে সংগীত: তাল, সুর ও বাদ্যযন্ত্রে প্রথম হাতেখড়ি",
+      "of": "1f4c5d45",
+      "at": [
+        "southlake-christian:ladder.divisions[0].items[1]"
+      ]
+    },
+    {
+      "t": "প্রতি ডিসেম্বরে মঞ্চে ক্রিসমাসের অনুষ্ঠান",
+      "of": "dba7e487",
+      "at": [
+        "southlake-christian:ladder.divisions[0].items[2]"
+      ]
+    },
+    {
+      "t": "গ্রেড 5–8-এ চারুকলা: অঙ্কন, চিত্রকর্ম, ভাস্কর্য ও ডিজিটাল আর্ট",
+      "of": "d1133028",
+      "at": [
+        "southlake-christian:ladder.divisions[1].items[0]"
+      ]
+    },
+    {
+      "t": "Choir ও Band, শীত ও বসন্তের কনসার্টসহ",
+      "of": "d17f8980",
+      "at": [
+        "southlake-christian:ladder.divisions[1].items[1]"
+      ]
+    },
+    {
+      "t": "গ্রেড 7 ও 8-এর শিক্ষার্থীরা বসন্তের মিউজিক্যালের জন্য অডিশন দিতে পারে",
+      "of": "3692c322",
+      "at": [
+        "southlake-christian:ladder.divisions[1].items[2]"
+      ]
+    },
+    {
+      "t": "দৃশ্যকলার সাতটি কোর্স, ফটোগ্রাফি ও গ্রাফিক ডিজাইনসহ",
+      "of": "60ede2d7",
+      "at": [
+        "southlake-christian:ladder.divisions[2].items[0]"
+      ]
+    },
+    {
+      "t": "Chapel Band, Concert Choir, Symphonic Band এবং একটি Theater কোর্স",
+      "of": "43930f5d",
+      "at": [
+        "southlake-christian:ladder.divisions[2].items[1]"
+      ]
+    },
+    {
+      "t": "অভিনয়শিল্পী, ক্রু ও অর্কেস্ট্রা নিয়ে বসন্তের একটি পূর্ণাঙ্গ মিউজিক্যাল",
+      "of": "4d3b2e30",
+      "at": [
+        "southlake-christian:ladder.divisions[2].items[2]"
+      ]
+    },
+    {
+      "t": "ক্লাস রুটিনের বাইরে",
+      "of": "51b77fbe",
+      "at": [
+        "southlake-christian:ladder.enrichmentTitle"
+      ]
+    },
+    {
+      "t": "Celebration of the Arts Week",
+      "of": "81c7af25",
+      "at": [
+        "southlake-christian:ladder.enrichment[0].label"
+      ]
+    },
+    {
+      "t": "20–23 এপ্রিল 2027, Worship Center-এ: একটি আর্ট গ্যালারি ও বিচারকদের মূল্যায়ন, একটি ব্যান্ড কনসার্ট, একটি কয়্যার কনসার্ট এবং পুরো স্কুলের একটি প্রতিভা প্রদর্শনী।",
+      "of": "00afcc3c",
+      "at": [
+        "southlake-christian:ladder.enrichment[0].text"
+      ]
+    },
+    {
+      "t": "চ্যাপেল",
+      "of": "2b5c68ee",
+      "at": [
+        "southlake-christian:ladder.enrichment[1].label"
+      ]
+    },
+    {
+      "t": "বুধবারে Middle School ও Upper School-এর চ্যাপেলে সংগীত পরিচালনা করে Chapel Band-এর শিক্ষার্থীরা।",
+      "of": "aedd86c9",
+      "at": [
+        "southlake-christian:ladder.enrichment[1].text"
+      ]
+    },
+    {
+      "t": "ক্যাম্পাসের বাইরে পরিবেশনা",
+      "of": "df6b064f",
+      "at": [
+        "southlake-christian:ladder.enrichment[2].label"
+      ]
+    },
+    {
+      "t": "2026-27 ক্যালেন্ডারে আছে নভেম্বরে Biltmore-এ Concert Choir-এর গান এবং Winston-Salem-এ NC State Honors Chorus-এর সপ্তাহান্ত।",
+      "of": "8389a9b7",
+      "at": [
+        "southlake-christian:ladder.enrichment[2].text"
+      ]
+    },
+    {
+      "t": "Friends of Fine Arts",
+      "of": "fce9e2b5",
+      "at": [
+        "southlake-christian:ladder.enrichment[3].label"
+      ]
+    },
+    {
+      "t": "অভিভাবক, দাদা-দাদি, নানা-নানি ও প্রাক্তন শিক্ষার্থীদের একটি দল, যা থিয়েটার, সংগীত ও দৃশ্যকলাকে সহায়তা করে; এতে আছে স্বেচ্ছাসেবার নানা দায়িত্ব ও শরতের একটি নৈশভোজ।",
+      "of": "0c0bfce5",
+      "at": [
+        "southlake-christian:ladder.enrichment[3].text"
+      ]
+    },
+    {
+      "t": "প্রতি বসন্তে একটি পূর্ণাঙ্গ মিউজিক্যালই থিয়েটার কর্মসূচির কেন্দ্র। 2027 সালের বসন্তের প্রযোজনা Mary Poppins।",
+      "of": "f932c882",
+      "at": [
+        "southlake-christian:theatre.headline"
+      ]
+    },
+    {
+      "t": "স্কুল প্রতি বছর পুরো স্কুলের একটি প্রতিভা প্রদর্শনী এবং Lower School-এর ক্রিসমাসের অনুষ্ঠানও মঞ্চস্থ করে।",
+      "of": "940b2235",
+      "at": [
+        "southlake-christian:theatre.subhead"
+      ]
+    },
+    {
+      "t": "Mary Poppins চলবে 11–13 মার্চ 2027, Worship Center-এ; গ্রেড 7–12-এর অডিশন অক্টোবরে। Cinderella চলেছিল 12–14 মার্চ 2026। Performing Arts পাতায় Hello Dolly ও Willy Wonka-ও দেখানো আছে।",
+      "of": "3475dcfe",
+      "at": [
+        "southlake-christian:theatre.season[0].detail"
+      ]
+    },
+    {
+      "t": "প্রতিভা প্রদর্শনী",
+      "of": "315664d8",
+      "at": [
+        "southlake-christian:theatre.season[1].kind"
+      ]
+    },
+    {
+      "t": "23 এপ্রিল 2027-এ পুরো স্কুলের একটি প্রতিভা প্রদর্শনী দিয়ে Celebration of the Arts Week শেষ হয়। অডিশন হয় এপ্রিলের শুরুতে।",
+      "of": "d4d967a5",
+      "at": [
+        "southlake-christian:theatre.season[1].detail"
+      ]
+    },
+    {
+      "t": "ডিসেম্বর",
+      "of": "662dcc9e",
+      "at": [
+        "southlake-christian:theatre.season[2].season",
+        "charlotte-prep:theatre.season[1].season",
+        "charlotte-prep:visual.exhibits[0].when"
+      ]
+    },
+    {
+      "t": "ক্রিসমাসের অনুষ্ঠান",
+      "of": "5da886dc",
+      "at": [
+        "southlake-christian:theatre.season[2].kind"
+      ]
+    },
+    {
+      "t": "Lower School-এর ক্লাসগুলো Worship Center-এ ক্রিসমাসের অনুষ্ঠান পরিবেশন করে।",
+      "of": "e6446b4f",
+      "at": [
+        "southlake-christian:theatre.season[2].detail"
+      ]
+    },
+    {
+      "t": "MaryAnn Foltz ফাইন আর্টস পরিচালক। মিউজিক্যালটি Upper School-এর প্রতিটি গ্রেড এবং Middle School-এর কিছু গ্রেডের জন্য খোলা। Upper School-এর চারুকলার শিক্ষার্থীরা সেট তৈরির কাজ করে, আর স্কুলের প্রোফাইলে অভিনয়, ক্রু ও অর্কেস্ট্রার দায়িত্বের উল্লেখ আছে।",
+      "of": "b55da7bd",
+      "at": [
+        "southlake-christian:theatre.whoRunsIt"
+      ]
+    },
+    {
+      "t": "প্রযোজনাগুলো মঞ্চস্থ হয় স্কুলের Worship Center-এ। উদ্বোধনের আগের দিন ড্রেস রিহার্সালটি প্রবীণদের জন্য একটি পরিবেশনা হিসেবে দেখানো হয়। Upper School-এর Theater নামের একটি কোর্স 2026-27 তালিকায় চার গ্রেডের সবার জন্য আছে।",
+      "of": "456d8d97",
+      "at": [
+        "southlake-christian:theatre.venueNote"
+      ]
+    },
+    {
+      "t": "নথিভুক্ত Blumey Awards",
+      "of": "ad2e4481",
+      "at": [
+        "southlake-christian:theatre.ledgerTitle"
+      ]
+    },
+    {
+      "t": "দুটি Blumey Award মনোনয়ন: Best Actor (Scarecrow চরিত্রে) ও Best Supporting Actress (Lion চরিত্রে)",
+      "of": "d9d4b38a",
+      "at": [
+        "southlake-christian:theatre.ledger[0].result"
+      ]
+    },
+    {
+      "t": "Blumey Awards হলো Charlotte এলাকার হাই স্কুল মিউজিক্যাল থিয়েটারের পুরস্কার, যা পরিচালনা করে Blumenthal Arts। 2026 সালে অংশ নেওয়া স্কুলগুলোর যে তালিকা Blumenthal Arts দিয়েছে, তাতে SouthLake Christian নেই, আর 2024 ও 2025 সালের মনোনীতদের তালিকাতেও স্কুলটির নাম নেই। স্কুলের নিজের পাতায় থিয়েটারের কোনো পুরস্কারের নাম নেই।",
+      "of": "dbe3d6f8",
+      "at": [
+        "southlake-christian:theatre.honestContext"
+      ]
+    },
+    {
+      "t": "Upper School-এর তিনটি এনসেম্বল ক্রেডিটসহ কোর্স হিসেবে পড়ানো হয়: Chapel Band, Concert Choir ও Symphonic Band।",
+      "of": "28cdb9bd",
+      "at": [
+        "southlake-christian:music.headline"
+      ]
+    },
+    {
+      "t": "শিক্ষার্থী প্রতিটিই প্রতি বছর নিতে পারে, গ্রেড 9-এ level I থেকে গ্রেড 12-এ level IV পর্যন্ত। এগুলোর কোনোটির জন্যই অডিশনের কথা প্রকাশ করা নেই।",
+      "of": "8f481258",
+      "at": [
+        "southlake-christian:music.subhead"
+      ]
+    },
+    {
+      "t": "এনসেম্বলগুলো, ডিভিশন অনুযায়ী",
+      "of": "06bccd1c",
+      "at": [
+        "southlake-christian:music.boardTitle"
+      ]
+    },
+    {
+      "t": "Upper School — কোর্সে নাম লেখালেই যোগ দেওয়া যায়",
+      "of": "eeb8c848",
+      "at": [
+        "southlake-christian:music.tracks[0].label"
+      ]
+    },
+    {
+      "t": "কর্মীদের তালিকায় সংগীত, ব্যান্ড ও কয়্যারের চারজন শিক্ষকের নাম আছে (Stacy Brown, Krista Krueger, Marcus Mims ও Maren Stager)। সেখানে Middle School-এর ব্যান্ড শিক্ষক Derek Smith এবং আরাধনা পরিচালক Meridith Matson-এর নামও আছে।",
+      "of": "8a793d18",
+      "at": [
+        "southlake-christian:music.boardNote"
+      ]
+    },
+    {
+      "t": "শিক্ষার্থী যেভাবে ধাপে ধাপে এগোয়",
+      "of": "cc48b630",
+      "at": [
+        "southlake-christian:music.ladderTitle"
+      ]
+    },
+    {
+      "t": "শুরু Lower School-এ",
+      "of": "1f78f271",
+      "at": [
+        "southlake-christian:music.ladder[0].label"
+      ]
+    },
+    {
+      "t": "সংগীত একটি সাপ্তাহিক ক্লাস: প্রাথমিক তত্ত্ব, তাল ও সুর, নানা বাদ্যযন্ত্র বাজিয়ে দেখা এবং স্কুলের কনসার্ট।",
+      "of": "928ef732",
+      "at": [
+        "southlake-christian:music.ladder[0].text"
+      ]
+    },
+    {
+      "t": "Middle School-এ Choir বা Band-এ যোগ দিন",
+      "of": "c3f7d74e",
+      "at": [
+        "southlake-christian:music.ladder[1].label"
+      ]
+    },
+    {
+      "t": "Choir-এ শেখানো হয় কণ্ঠ-কৌশল, সংগীত-তত্ত্ব ও নানা ধারার কোরাল সংগীত। গ্রেড 5–8-এর শিক্ষার্থীরা শীত ও বসন্তের কনসার্টে পরিবেশন করে।",
+      "of": "ec60570b",
+      "at": [
+        "southlake-christian:music.ladder[1].text"
+      ]
+    },
+    {
+      "t": "Upper School-এর একটি এনসেম্বলে নাম লেখান",
+      "of": "fe98e968",
+      "at": [
+        "southlake-christian:music.ladder[2].label"
+      ]
+    },
+    {
+      "t": "Symphonic Band বায়ুচালিত, তাল ও তারের বাদ্যযন্ত্রের শিল্পীদের একসঙ্গে আনে। Concert Choir ও Symphonic Band দুটিই কনসার্ট ও প্রতিযোগিতায় অংশ নেয়। Chapel Band-এর শিক্ষার্থীরা আরাধনা পরিচালনা করে ও সরাসরি অনুষ্ঠানের সাউন্ড চালায়।",
+      "of": "89a1d4d9",
+      "at": [
+        "southlake-christian:music.ladder[2].text"
+      ]
+    },
+    {
+      "t": "ক্যাম্পাসের বাইরে পরিবেশন করুন",
+      "of": "31333f46",
+      "at": [
+        "southlake-christian:music.ladder[3].label"
+      ]
+    },
+    {
+      "t": "2026-27 ক্যালেন্ডারে আছে Winston-Salem-এ NC State Honors Chorus-এর সপ্তাহান্ত, Biltmore-এ Concert Choir এবং বিচারকদের মূল্যায়নসহ বসন্তের একটি ভ্রমণ।",
+      "of": "df03646f",
+      "at": [
+        "southlake-christian:music.ladder[3].text"
+      ]
+    },
+    {
+      "t": "বিচারকদের মূল্যায়নের রেটিং, honors এনসেম্বলে নির্বাচন বা সংগীতের কোনো honor society-র কথা স্কুল প্রকাশ করে না। এর Music পাতায় Music Appreciation-এর উল্লেখও আছে, যা 2026-27 কোর্সের তালিকায় নেই।",
+      "of": "55cce35c",
+      "at": [
+        "southlake-christian:music.ladderNote"
+      ]
+    },
+    {
+      "t": "Upper School-এর চারুকলায় আছে অর্ধ-ক্রেডিটের সাতটি কোর্স, Art Foundations ও চিত্রকর্ম থেকে ফটোগ্রাফি, গ্রাফিক ডিজাইন ও ইয়ারবুক পর্যন্ত।",
+      "of": "56ab7103",
+      "at": [
+        "southlake-christian:visual.headline"
+      ]
+    },
+    {
+      "t": "শিক্ষার্থীদের কাজ টাঙানো থাকে স্কুলের ভবনগুলোতে এবং চারুকলা বিভাগের সারা বছরের Gallery Crawl আয়োজনগুলোতে।",
+      "of": "c889270d",
+      "at": [
+        "southlake-christian:visual.subhead"
+      ]
+    },
+    {
+      "t": "শিক্ষার্থীরা যেসব মাধ্যমে কাজ করে",
+      "of": "b0633b65",
+      "at": [
+        "southlake-christian:visual.mediaTitle"
+      ]
+    },
+    {
+      "t": "Basic Drawing: ছায়া দেওয়া ও দেখে দেখে আঁকা",
+      "of": "eff7b440",
+      "at": [
+        "southlake-christian:visual.media[0].detail"
+      ]
+    },
+    {
+      "t": "Basic Acrylic Painting: রঙের তত্ত্ব ও স্থিরচিত্র",
+      "of": "80a54873",
+      "at": [
+        "southlake-christian:visual.media[1].detail"
+      ]
+    },
+    {
+      "t": "Art Foundations, সঙ্গে প্রথম পোর্টফোলিও",
+      "of": "8d8866f1",
+      "at": [
+        "southlake-christian:visual.media[2].detail"
+      ]
+    },
+    {
+      "t": "Photography I থেকে IV",
+      "of": "63355e1f",
+      "at": [
+        "southlake-christian:visual.media[3].detail"
+      ]
+    },
+    {
+      "t": "Adobe Illustrator ও Photoshop-এর আলাদা আলাদা কোর্স",
+      "of": "62445ec6",
+      "at": [
+        "southlake-christian:visual.media[4].detail"
+      ]
+    },
+    {
+      "t": "পাতার নকশা, লেখা ও ফটোগ্রাফি",
+      "of": "04d7a65a",
+      "at": [
+        "southlake-christian:visual.media[5].detail"
+      ]
+    },
+    {
+      "t": "Lower School ও Middle School-এর চারুকলা",
+      "of": "bf9e4fd1",
+      "at": [
+        "southlake-christian:visual.media[6].detail"
+      ]
+    },
+    {
+      "t": "Middle School-এর চারুকলা",
+      "of": "ee3d75e1",
+      "at": [
+        "southlake-christian:visual.media[7].detail"
+      ]
+    },
+    {
+      "t": "Yearbook-ও level I থেকে level IV পর্যন্ত চলে। চারুকলার অন্য কোর্সগুলো অর্ধ-ক্রেডিটের একক ক্লাস। 2026-27 কোর্সের তালিকায় AP বা Honors পর্যায়ের কোনো চারুকলার কোর্স নেই।",
+      "of": "20768870",
+      "at": [
+        "southlake-christian:visual.pathNote"
+      ]
+    },
+    {
+      "t": "কাজগুলো যেখানে দেখানো হয়",
+      "of": "3b9a18c1",
+      "at": [
+        "southlake-christian:visual.exhibitsTitle"
+      ]
+    },
+    {
+      "t": "সারা বছর জুড়ে",
+      "of": "47c9c27a",
+      "at": [
+        "southlake-christian:visual.exhibits[0].when"
+      ]
+    },
+    {
+      "t": "আয়োজন করে চারুকলা বিভাগ। শিক্ষার্থীদের কাজ স্কুলের ভবনগুলোর দেয়ালেও টাঙানো থাকে।",
+      "of": "574a9a41",
+      "at": [
+        "southlake-christian:visual.exhibits[0].detail"
+      ]
+    },
+    {
+      "t": "20 এপ্রিল 2027, Worship Center-এ, Celebration of the Arts Week চলাকালে।",
+      "of": "8f71ed62",
+      "at": [
+        "southlake-christian:visual.exhibits[1].detail"
+      ]
+    },
+    {
+      "t": "নভেম্বর",
+      "of": "3ea53a3f",
+      "at": [
+        "southlake-christian:visual.exhibits[2].when",
+        "charlotte-prep:theatre.season[0].season"
+      ]
+    },
+    {
+      "t": "কাজ জমা দেওয়ার শেষ দিন 11 নভেম্বর।",
+      "of": "b4c4966b",
+      "at": [
+        "southlake-christian:visual.exhibits[2].detail"
+      ]
+    },
+    {
+      "t": "কর্মীদের তালিকায় Upper School-এর গ্রাফিক ডিজাইন শিক্ষক হিসেবে Natalie Pearce এবং Middle School-এর চারুকলা শিক্ষক হিসেবে Karen Liebner-Proce-এর নাম আছে। Visual Arts পাতা বলে, শিক্ষার্থীরা প্রতিযোগিতায় অংশ নেয়, তবে কোনোটির নাম দেয় না।",
+      "of": "aafb92ca",
+      "at": [
+        "southlake-christian:visual.footnote"
+      ]
+    },
+    {
+      "t": "ছোট একটি কর্মসূচি, যা প্রতিটি ডিভিশনে পৌঁছায়: JK থেকেই সাপ্তাহিক চারুকলা ও সংগীত, ক্রেডিটসহ তিনটি এনসেম্বল এবং বছরে একটি বড় মিউজিক্যাল।",
+      "of": "164dd951",
+      "at": [
+        "southlake-christian:verdict.headline"
+      ]
+    },
+    {
+      "t": "স্কুল তার কোর্স ও ক্যালেন্ডার প্রকাশ করে। ফলাফল প্রকাশ করে অল্পই, তাই কিছু প্রশ্ন সরাসরি গিয়ে জিজ্ঞেস করাই ভালো।",
+      "of": "bf0bcfdf",
+      "at": [
+        "southlake-christian:verdict.subhead"
+      ]
+    },
+    {
+      "t": "আর্টস বাধ্যতামূলক",
+      "of": "25de0395",
+      "at": [
+        "southlake-christian:verdict.holdsUp[0].label"
+      ]
+    },
+    {
+      "t": "ফ্রেশম্যানদের একটি আর্টস কোর্স নিতেই হয়, আর প্রত্যেক স্নাতকের আর্টসে দুটি ক্রেডিট লাগে।",
+      "of": "33a92eb5",
+      "at": [
+        "southlake-christian:verdict.holdsUp[0].text"
+      ]
+    },
+    {
+      "t": "এনসেম্বলগুলো সত্যিকারের কোর্স",
+      "of": "f47f7bf1",
+      "at": [
+        "southlake-christian:verdict.holdsUp[1].label"
+      ]
+    },
+    {
+      "t": "Chapel Band, Concert Choir ও Symphonic Band প্রতিটিতেই ক্রেডিট পাওয়া যায় এবং চার বছর ধরেই নেওয়া যায়।",
+      "of": "6a989e92",
+      "at": [
+        "southlake-christian:verdict.holdsUp[1].text"
+      ]
+    },
+    {
+      "t": "ভরপুর একটি ক্যালেন্ডার আছে",
+      "of": "7bd31f8d",
+      "at": [
+        "southlake-christian:verdict.holdsUp[2].label"
+      ]
+    },
+    {
+      "t": "2026-27 আর্টস ক্যালেন্ডারে আছে একটি মিউজিক্যাল, দুটি কনসার্ট মৌসুম, বিচারকদের মূল্যায়নসহ একটি আর্ট গ্যালারি এবং পুরো স্কুলের একটি প্রতিভা প্রদর্শনী।",
+      "of": "6dcd7a4a",
+      "at": [
+        "southlake-christian:verdict.holdsUp[2].text"
+      ]
+    },
+    {
+      "t": "ছোট শিক্ষার্থীরাও অন্তর্ভুক্ত",
+      "of": "ccaed4b6",
+      "at": [
+        "southlake-christian:verdict.holdsUp[3].label"
+      ]
+    },
+    {
+      "t": "JK থেকেই চারুকলা ও সংগীত সাপ্তাহিক ক্লাস, আর গ্রেড 7 ও 8-এর শিক্ষার্থীরা মিউজিক্যালের জন্য অডিশন দিতে পারে।",
+      "of": "8d966399",
+      "at": [
+        "southlake-christian:verdict.holdsUp[3].text"
+      ]
+    },
+    {
+      "t": "অভিভাবকেরা কর্মসূচির পাশে আছেন",
+      "of": "30fdd356",
+      "at": [
+        "southlake-christian:verdict.holdsUp[4].label"
+      ]
+    },
+    {
+      "t": "Friends of Fine Arts থিয়েটার, সংগীত ও দৃশ্যকলার জন্য সহায়তা জোগাড় করে এবং স্বেচ্ছাসেবক দেয়।",
+      "of": "a64c58ae",
+      "at": [
+        "southlake-christian:verdict.holdsUp[4].text"
+      ]
+    },
+    {
+      "t": "চারুকলার শিক্ষার্থীরা কোন কোন প্রতিযোগিতায় অংশ নেয়, আর কেমন করেছে? Visual Arts পাতা বলে শিক্ষার্থীরা প্রতিযোগিতা করে, কিন্তু কোনো প্রতিযোগিতার নাম দেয় না।",
+      "of": "fdfbd00b",
+      "at": [
+        "southlake-christian:verdict.ask[0]"
+      ]
+    },
+    {
+      "t": "সর্বশেষ বিচারকদের মূল্যায়নে ব্যান্ড ও কয়্যার কী রেটিং পেয়েছে?",
+      "of": "f795a2fb",
+      "at": [
+        "southlake-christian:verdict.ask[1]"
+      ]
+    },
+    {
+      "t": "স্কুল কি তার মিউজিক্যাল নিয়ে Blumey Awards-এ অংশ নেওয়ার পরিকল্পনা করছে?",
+      "of": "9424fe7d",
+      "at": [
+        "southlake-christian:verdict.ask[2]"
+      ]
+    },
+    {
+      "t": "Theater কোর্সে কী কী পড়ানো হয়?",
+      "of": "66150a1d",
+      "at": [
+        "southlake-christian:verdict.ask[3]"
+      ]
+    },
+    {
+      "t": "সর্বশেষ মিউজিক্যালের অভিনয়, ক্রু ও অর্কেস্ট্রায় কতজন শিক্ষার্থী ছিল?",
+      "of": "6c69d4d2",
+      "at": [
+        "southlake-christian:verdict.ask[4]"
+      ]
+    },
+    {
+      "t": "যে শিক্ষার্থী কলেজে চারুকলা পড়তে চায়, তার জন্য কি উচ্চতর বা পোর্টফোলিওভিত্তিক কোনো কোর্স আছে?",
+      "of": "91796e0c",
+      "at": [
+        "southlake-christian:verdict.ask[5]"
+      ]
+    },
+    {
+      "t": "Chapel Band-এর জন্য শিক্ষার্থীদের কীভাবে বেছে নেওয়া হয়, আর এর মহড়া কখন হয়?",
+      "of": "40077c8f",
+      "at": [
+        "southlake-christian:verdict.ask[6]"
+      ]
+    },
+    {
       "t": "4th grade পর্যন্ত প্রত্যেক শিশুর জন্য সাধারণ সংগীত, তারপর একটিই পছন্দ — কোরাস অথবা ব্যান্ড — যা একজন শিক্ষার্থীকে 8th-এ পৌঁছে Advanced Band বা Advanced Choir পর্যন্ত নিয়ে যায়।",
       "of": "7313c60e",
       "at": [
@@ -8220,13 +8861,6 @@
       ]
     },
     {
-      "t": "নভেম্বর",
-      "of": "3ea53a3f",
-      "at": [
-        "charlotte-prep:theatre.season[0].season"
-      ]
-    },
-    {
       "t": "Middle School-এর এক-অঙ্ক নাটক",
       "of": "d1342265",
       "at": [
@@ -8238,14 +8872,6 @@
       "of": "8e7d4c4c",
       "at": [
         "charlotte-prep:theatre.season[0].detail"
-      ]
-    },
-    {
-      "t": "ডিসেম্বর",
-      "of": "662dcc9e",
-      "at": [
-        "charlotte-prep:theatre.season[1].season",
-        "charlotte-prep:visual.exhibits[0].when"
       ]
     },
     {

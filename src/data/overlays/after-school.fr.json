@@ -54,7 +54,9 @@
         "charlotte-latin:coverage.rows[2].dismissal",
         "charlotte-latin:coverage.rows[3].dismissal",
         "charlotte-country-day:coverage.rows[3].dismissal",
-        "covenant-day:coverage.rows[2].dismissal"
+        "covenant-day:coverage.rows[2].dismissal",
+        "southlake-christian:coverage.rows[2].dismissal",
+        "southlake-christian:coverage.rows[3].dismissal"
       ]
     },
     {
@@ -80,6 +82,7 @@
         "charlotte-christian:coverage.summer.season",
         "cannon:coverage.summer.season",
         "gaston-day:coverage.summer.season",
+        "southlake-christian:coverage.summer.season",
         "trinity-episcopal:coverage.summer.season",
         "charlotte-prep:coverage.summer.season"
       ]
@@ -128,7 +131,8 @@
         "cannon:cost.fees[3].label",
         "carmel-christian:coverage.facts[4].label",
         "carmel-christian:cost.fees[4].label",
-        "gaston-day:coverage.facts[1].label"
+        "gaston-day:coverage.facts[1].label",
+        "southlake-christian:coverage.facts[2].label"
       ]
     },
     {
@@ -390,7 +394,8 @@
       "at": [
         "providence-day:cost.fees[4].value",
         "cannon:cost.fees[0].value",
-        "gaston-day:cost.fees[4].value"
+        "gaston-day:cost.fees[4].value",
+        "southlake-christian:cost.fees[3].value"
       ]
     },
     {
@@ -3090,7 +3095,8 @@
       "t": "$50",
       "of": "4d7cc3e6",
       "at": [
-        "charlotte-country-day:cost.fees[4].value"
+        "charlotte-country-day:cost.fees[4].value",
+        "southlake-christian:cost.fees[4].value"
       ]
     },
     {
@@ -3238,6 +3244,7 @@
       "of": "a3f22180",
       "at": [
         "charlotte-country-day:dayInside.words[0]",
+        "southlake-christian:dayInside.words[1]",
         "charlotte-prep:dayInside.words[1]"
       ]
     },
@@ -4730,7 +4737,8 @@
       "t": "sortie 2:45",
       "of": "26ed0109",
       "at": [
-        "davidson-day:coverage.rows[0].dismissal"
+        "davidson-day:coverage.rows[0].dismissal",
+        "southlake-christian:coverage.rows[1].dismissal"
       ]
     },
     {
@@ -6225,7 +6233,8 @@
       "t": "Inscription",
       "of": "83988d98",
       "at": [
-        "gaston-day:coverage.facts[2].label"
+        "gaston-day:coverage.facts[2].label",
+        "southlake-christian:coverage.facts[3].label"
       ]
     },
     {
@@ -6295,7 +6304,8 @@
       "t": "36 semaines scolaires",
       "of": "6584e6c5",
       "at": [
-        "gaston-day:cost.periodsLabel"
+        "gaston-day:cost.periodsLabel",
+        "southlake-christian:cost.periodsLabel"
       ]
     },
     {
@@ -6619,7 +6629,8 @@
       "t": "goûter",
       "of": "ae0af9ed",
       "at": [
-        "gaston-day:dayInside.words[4]"
+        "gaston-day:dayInside.words[4]",
+        "southlake-christian:dayInside.words[0]"
       ]
     },
     {
@@ -6844,6 +6855,527 @@
       "of": "88b837f1",
       "at": [
         "gaston-day:verdict.checklist[8]"
+      ]
+    },
+    {
+      "t": "After School Care accueille les élèves du Junior Kindergarten à la 6e année. L’accueil dure jusqu’à 6:00 p.m. du lundi au jeudi et 5:30 p.m. le vendredi.",
+      "of": "142aae2a",
+      "at": [
+        "southlake-christian:coverage.headline"
+      ]
+    },
+    {
+      "t": "Les enfants arrivent à l’heure de sortie de leur niveau : 2:30 pour JK–2, 2:45 pour les niveaux 3–5 et 3:10 pour le niveau 6.",
+      "of": "2a39a022",
+      "at": [
+        "southlake-christian:coverage.subhead"
+      ]
+    },
+    {
+      "t": "Les tarifs indiqués viennent du New Family Guide 2026–27 de l’école. La page du programme lui-même fixe le prix de l’accueil selon la formule d’inscription et n’affiche aucun chiffre.",
+      "of": "f163c10c",
+      "at": [
+        "southlake-christian:coverage.basisNote"
+      ]
+    },
+    {
+      "t": "sortie à 2:30",
+      "of": "3bf3dddd",
+      "at": [
+        "southlake-christian:coverage.rows[0].dismissal",
+        "charlotte-prep:coverage.rows[1].dismissal"
+      ]
+    },
+    {
+      "t": "After School Care · $10 l’heure ou $20 la journée",
+      "of": "b8babe27",
+      "at": [
+        "southlake-christian:coverage.rows[0].flatLabel",
+        "southlake-christian:coverage.rows[1].flatLabel",
+        "southlake-christian:coverage.rows[2].flatLabel"
+      ]
+    },
+    {
+      "t": "L’été est un programme distinct : des stages en demi-journée pendant huit semaines, avec deux heures d’accueil en plus, de 8 à 9 a.m. et de 4 à 5 p.m. Voir la rubrique Programmes d’été.",
+      "of": "6b11ae6b",
+      "at": [
+        "southlake-christian:coverage.summer.text"
+      ]
+    },
+    {
+      "t": "Le vendredi",
+      "of": "247110f3",
+      "at": [
+        "southlake-christian:coverage.facts[0].label"
+      ]
+    },
+    {
+      "t": "L’accueil se termine à **5:30 p.m. le vendredi**, une demi-heure plus tôt que les quatre autres jours.",
+      "of": "1cc065fd",
+      "at": [
+        "southlake-christian:coverage.facts[0].text"
+      ]
+    },
+    {
+      "t": "Où",
+      "of": "91dad0f8",
+      "at": [
+        "southlake-christian:coverage.facts[1].label"
+      ]
+    },
+    {
+      "t": "Les enfants se présentent entre 2:30 et 3:10 p.m., selon leur niveau, au **niveau inférieur de Hampton Hall**. Une carte de couleur à l’extérieur du hall indique où venir les chercher : le sous-sol de Hampton Hall, l’aire de jeux, le Wilcox gym ou le terrain de sport.",
+      "of": "8b17b74b",
+      "at": [
+        "southlake-christian:coverage.facts[1].text"
+      ]
+    },
+    {
+      "t": "**$25 par élève** pour une récupération après la fermeture de 6:00 p.m. À partir de la **troisième** récupération tardive, les frais sont de **$50** à chaque fois.",
+      "of": "1dc77af6",
+      "at": [
+        "southlake-christian:coverage.facts[2].text"
+      ]
+    },
+    {
+      "t": "Au moyen du formulaire After School Care dans le **FACTS Family Portal**. Les familles choisissent une formule d’inscription et les jours qu’elles pensent utiliser. Les inscriptions restent ouvertes toute l’année, et l’inscription se poursuit jusqu’à ce que la famille envoie le formulaire de retrait.",
+      "of": "0e29bbb9",
+      "at": [
+        "southlake-christian:coverage.facts[3].text"
+      ]
+    },
+    {
+      "t": "Changer de jours",
+      "of": "9c86e719",
+      "at": [
+        "southlake-christian:coverage.facts[4].label"
+      ]
+    },
+    {
+      "t": "Envoyez un e-mail à la direction du programme **au moins 5 jours à l’avance**. Les changements dépendent des places disponibles. Les jours choisis ne peuvent pas être échangés, et l’école n’accorde ni remboursement ni avoir pour un jour manqué, jours de maladie compris.",
+      "of": "a873fdaf",
+      "at": [
+        "southlake-christian:coverage.facts[4].text"
+      ]
+    },
+    {
+      "t": "Vacances scolaires",
+      "of": "8c46a937",
+      "at": [
+        "southlake-christian:coverage.facts[5].label"
+      ]
+    },
+    {
+      "t": "L’accueil fonctionne uniquement les jours d’école. Il est fermé les journées pédagogiques et pendant les vacances d’automne, de Noël et de Pâques. Une garde d’enfants pour une journée pédagogique est proposée via le calendrier de l’école quand elle est prévue.",
+      "of": "8b721ff7",
+      "at": [
+        "southlake-christian:coverage.facts[5].text"
+      ]
+    },
+    {
+      "t": "Enfant non récupéré à la file de voitures",
+      "of": "15e99eec",
+      "at": [
+        "southlake-christian:coverage.facts[6].label"
+      ]
+    },
+    {
+      "t": "Un élève de JK–6 qui attend encore à **3:25 p.m.** est conduit à After School Care. Les élèves des niveaux 7–12 peuvent attendre dans le pavillon.",
+      "of": "cc47d439",
+      "at": [
+        "southlake-christian:coverage.facts[6].text"
+      ]
+    },
+    {
+      "t": "Contact",
+      "of": "73ac94c3",
+      "at": [
+        "southlake-christian:coverage.facts[7].label"
+      ]
+    },
+    {
+      "t": "**Katy Manson**, direction des programmes périscolaires et d’enrichissement (Director of After-School & Enrichment Programs) : (704) 200-5745, kmanson@southlakechristian.org.",
+      "of": "1db2d148",
+      "at": [
+        "southlake-christian:coverage.facts[7].text"
+      ]
+    },
+    {
+      "t": "Aucun accueil pour les niveaux 7–12",
+      "of": "cf59d5b5",
+      "at": [
+        "southlake-christian:coverage.facts[8].label"
+      ]
+    },
+    {
+      "t": "Le programme couvre **uniquement du Junior Kindergarten à la 6e année**. L’école ne publie aucun accueil périscolaire pour les niveaux 7–12.",
+      "of": "c347313c",
+      "at": [
+        "southlake-christian:coverage.facts[8].text"
+      ]
+    },
+    {
+      "t": "After School Care coûte $10 l’heure ou $20 la journée, avec 10% de réduction pour les frères et sœurs.",
+      "of": "5ea76343",
+      "at": [
+        "southlake-christian:cost.headline"
+      ]
+    },
+    {
+      "t": "Cinq après-midis au tarif journalier reviennent à $100 par semaine. L’école ne publie aucun prix hebdomadaire, mensuel ou annuel.",
+      "of": "1a4262f7",
+      "at": [
+        "southlake-christian:cost.subhead"
+      ]
+    },
+    {
+      "t": "Tarif journalier · JK–6",
+      "of": "466d3749",
+      "at": [
+        "southlake-christian:cost.rows[0].label"
+      ]
+    },
+    {
+      "t": "Tarif journalier · JK–6 · $20 par jour",
+      "of": "97a016a3",
+      "at": [
+        "southlake-christian:cost.rows[0].panelLabel"
+      ]
+    },
+    {
+      "t": "Tarif horaire · une heure par jour",
+      "of": "e37b6392",
+      "at": [
+        "southlake-christian:cost.rows[1].label"
+      ]
+    },
+    {
+      "t": "Tarif horaire · JK–6 · une heure par jour à $10",
+      "of": "27673973",
+      "at": [
+        "southlake-christian:cost.rows[1].panelLabel"
+      ]
+    },
+    {
+      "t": "Le tarif le moins cher dépend de l’heure de récupération",
+      "of": "f13664a4",
+      "at": [
+        "southlake-christian:cost.aside.title"
+      ]
+    },
+    {
+      "t": "À $10 l’heure, deux heures coûtent autant que le tarif journalier de $20. Pour un enfant récupéré dans la première heure, le tarif horaire revient moins cher. Pour un enfant qui reste plus de deux heures, c’est le tarif journalier. L’école ne dit pas comment une heure entamée est facturée.",
+      "of": "be3db804",
+      "at": [
+        "southlake-christian:cost.aside.text"
+      ]
+    },
+    {
+      "t": "Tarif journalier",
+      "of": "9efab828",
+      "at": [
+        "southlake-christian:cost.fees[0].label"
+      ]
+    },
+    {
+      "t": "$20/jour",
+      "of": "963ce750",
+      "at": [
+        "southlake-christian:cost.fees[0].value"
+      ]
+    },
+    {
+      "t": "Tarif horaire, par élève",
+      "of": "945273de",
+      "at": [
+        "southlake-christian:cost.fees[1].label"
+      ]
+    },
+    {
+      "t": "$10/heure",
+      "of": "be31b121",
+      "at": [
+        "southlake-christian:cost.fees[1].value"
+      ]
+    },
+    {
+      "t": "Réduction fratrie, tous les programmes d’accueil après l’école",
+      "of": "0f54808b",
+      "at": [
+        "southlake-christian:cost.fees[2].label"
+      ]
+    },
+    {
+      "t": "10%",
+      "of": "5433b6b3",
+      "at": [
+        "southlake-christian:cost.fees[2].value"
+      ]
+    },
+    {
+      "t": "Récupération tardive après 6:00 p.m., par élève",
+      "of": "3fbebecc",
+      "at": [
+        "southlake-christian:cost.fees[3].label"
+      ]
+    },
+    {
+      "t": "Récupération tardive, à partir de la troisième fois",
+      "of": "dcc855fa",
+      "at": [
+        "southlake-christian:cost.fees[4].label"
+      ]
+    },
+    {
+      "t": "Cette page suppose une année scolaire de 36 semaines pour permettre la comparaison entre écoles. SouthLake ne publie pas ce chiffre. Sa page des frais de scolarité indique l’After School Program de $0 à $420 et ne dit pas quelle période cela couvre. La page du programme nomme un Flexible Plan et un Semester Commitment Plan, dont les prix figurent sur le formulaire d’inscription du Family Portal. L’inscription n’est pas remboursable.",
+      "of": "02460ab1",
+      "at": [
+        "southlake-christian:cost.fees[5].label"
+      ]
+    },
+    {
+      "t": "Lu le 2026-12-27. $10 l’heure et $20 la journée viennent du New Family Guide 2026–27 (publié le 10 août 2026), p. 37 ; la page en ligne After the Academics n’affiche aucun tarif. Le multiplicateur de 36 semaines est notre hypothèse. Les $420 de la page des frais de scolarité n’ont pas de période.",
+      "of": "53aa2c93",
+      "at": [
+        "southlake-christian:cost.flags[0].text"
+      ]
+    },
+    {
+      "t": "L’école ne publie ni le prix de son Flexible Plan ou de son Semester Commitment Plan, ni un total hebdomadaire ou annuel, ni la façon dont une heure entamée est facturée.",
+      "of": "074fac98",
+      "at": [
+        "southlake-christian:cost.flags[1].text"
+      ]
+    },
+    {
+      "t": "Un goûter, un temps de devoirs certains jours, puis des jeux, des activités et du jeu libre jusqu’à la récupération.",
+      "of": "a5e3d917",
+      "at": [
+        "southlake-christian:dayInside.headline"
+      ]
+    },
+    {
+      "t": "L’école décrit l’après-midi et n’en publie pas d’emploi du temps horaire.",
+      "of": "dcf99ae7",
+      "at": [
+        "southlake-christian:dayInside.subhead"
+      ]
+    },
+    {
+      "t": "jeux et activités",
+      "of": "3714c2b6",
+      "at": [
+        "southlake-christian:dayInside.words[2]"
+      ]
+    },
+    {
+      "t": "jeu libre",
+      "of": "87ffb257",
+      "at": [
+        "southlake-christian:dayInside.words[3]"
+      ]
+    },
+    {
+      "t": "sport",
+      "of": "209a72ba",
+      "at": [
+        "southlake-christian:dayInside.words[4]"
+      ]
+    },
+    {
+      "t": "atmosphère familiale",
+      "of": "e65ec322",
+      "at": [
+        "southlake-christian:dayInside.words[5]"
+      ]
+    },
+    {
+      "t": "Du personnel à temps partiel et à temps plein surveille les enfants. Chaque enfant reçoit un goûter, et un temps fixe est réservé aux devoirs certains jours désignés, avec du matériel et un endroit pour se concentrer. Le reste de l’après-midi se passe en jeux, sport, activités et jeu libre. L’école dit que son but est d’offrir à chaque enfant un lieu chaleureux, comme à la maison.",
+      "of": "9a958080",
+      "at": [
+        "southlake-christian:dayInside.wordsText"
+      ]
+    },
+    {
+      "t": "L’école propose aussi des **Student Enrichment Programs** après les cours, animés par ses propres enseignants et son personnel. Sauf indication contraire, chacun a lieu de **3:30 à 5:00 p.m.**, le jour qui lui est propre. Parmi les exemples de l’école : Jr. Eagle Flag Football, Bible Journaling, SouthLake Christian Sisterhood et Musical Theatre. Les familles s’inscrivent sur un formulaire distinct dans le FACTS Family Portal, pendant des périodes d’inscription réparties sur l’année. Ce formulaire indique pour chaque programme les niveaux, les jours, l’intervenant et le tarif. Les frais de programme ne sont pas remboursés une fois la famille inscrite.",
+      "of": "5698505c",
+      "at": [
+        "southlake-christian:dayInside.catalogIntro"
+      ]
+    },
+    {
+      "t": "L’école nomme quelques programmes d’enrichissement mais n’en publie pas de liste publique, avec leurs jours, leurs niveaux ou leurs tarifs. Cette liste se trouve sur le formulaire d’inscription du Family Portal : il n’y a donc pas de catalogue ici.",
+      "of": "af0116dd",
+      "at": [
+        "southlake-christian:dayInside.flags[0].text"
+      ]
+    },
+    {
+      "t": "L’école ne publie ni emploi du temps horaire de l’après-midi, ni taux d’encadrement, ni le nombre d’enfants que le programme accueille.",
+      "of": "b1e5de3a",
+      "at": [
+        "southlake-christian:dayInside.flags[1].text"
+      ]
+    },
+    {
+      "t": "Un accueil jusqu’à 6:00 p.m. du JK à la 6e année, avec des tarifs horaires et journaliers simples.",
+      "of": "24df64ec",
+      "at": [
+        "southlake-christian:verdict.headline"
+      ]
+    },
+    {
+      "t": "Demandez le prix de chaque formule d’inscription, et prévoyez la fermeture plus tôt le vendredi.",
+      "of": "a44bdfeb",
+      "at": [
+        "southlake-christian:verdict.subhead"
+      ]
+    },
+    {
+      "t": "**L’accueil dure jusqu’à 6:00 p.m.** du lundi au jeudi, du Junior Kindergarten à la 6e année.",
+      "of": "ff4e6249",
+      "at": [
+        "southlake-christian:verdict.strengths[0]"
+      ]
+    },
+    {
+      "t": "**Il commence à l’heure de sortie de chaque niveau**, dès 2:30 p.m. pour JK–2 : il n’y a donc pas de temps mort à combler.",
+      "of": "f1eeb6df",
+      "at": [
+        "southlake-christian:verdict.strengths[1]"
+      ]
+    },
+    {
+      "t": "**L’école donne deux tarifs simples** : $10 l’heure ou $20 la journée, avec 10% de réduction pour les frères et sœurs.",
+      "of": "de65829a",
+      "at": [
+        "southlake-christian:verdict.strengths[2]"
+      ]
+    },
+    {
+      "t": "**Les inscriptions restent ouvertes toute l’année.** Une famille peut s’inscrire à tout moment de l’année.",
+      "of": "0881dcbf",
+      "at": [
+        "southlake-christian:verdict.strengths[3]"
+      ]
+    },
+    {
+      "t": "**Les devoirs ont un temps fixe** certains jours désignés, et chaque enfant reçoit un goûter.",
+      "of": "e4760963",
+      "at": [
+        "southlake-christian:verdict.strengths[4]"
+      ]
+    },
+    {
+      "t": "**Des programmes d’enrichissement existent en parallèle de l’accueil**, animés par les enseignants et le personnel de l’école.",
+      "of": "4d4211dd",
+      "at": [
+        "southlake-christian:verdict.strengths[5]"
+      ]
+    },
+    {
+      "t": "**Le vendredi, il faut récupérer l’enfant avant 5:30 p.m.**, une demi-heure plus tôt que les autres jours.",
+      "of": "610e28e1",
+      "at": [
+        "southlake-christian:verdict.watchouts[0]"
+      ]
+    },
+    {
+      "t": "**Les prix des formules ne sont pas publics.** La page du programme nomme un Flexible Plan et un Semester Commitment Plan, avec les prix sur le formulaire du Family Portal.",
+      "of": "9fb6a9f6",
+      "at": [
+        "southlake-christian:verdict.watchouts[1]"
+      ]
+    },
+    {
+      "t": "**Les frais de retard augmentent.** $25 par élève après la fermeture, puis $50 à chaque fois à partir de la troisième récupération tardive.",
+      "of": "753d3387",
+      "at": [
+        "southlake-christian:verdict.watchouts[2]"
+      ]
+    },
+    {
+      "t": "**Ni remboursement ni avoir pour les jours manqués**, jours de maladie compris, et les jours choisis ne peuvent pas être échangés.",
+      "of": "caf305f4",
+      "at": [
+        "southlake-christian:verdict.watchouts[3]"
+      ]
+    },
+    {
+      "t": "**Aucun accueil pendant les vacances scolaires ni les journées pédagogiques**, sauf si l’école prévoit une journée de garde d’enfants.",
+      "of": "fd3d579e",
+      "at": [
+        "southlake-christian:verdict.watchouts[4]"
+      ]
+    },
+    {
+      "t": "**Aucun accueil pour les niveaux 7–12.** Le programme s’arrête à la 6e année.",
+      "of": "a758fae6",
+      "at": [
+        "southlake-christian:verdict.watchouts[5]"
+      ]
+    },
+    {
+      "t": "Combien coûtent le Flexible Plan et le Semester Commitment Plan ?",
+      "of": "7e8ad53a",
+      "at": [
+        "southlake-christian:verdict.checklist[0]"
+      ]
+    },
+    {
+      "t": "Les tarifs sont-ils toujours de $10 l’heure et $20 la journée, et comment facturez-vous une heure entamée ?",
+      "of": "ee52951d",
+      "at": [
+        "southlake-christian:verdict.checklist[1]"
+      ]
+    },
+    {
+      "t": "Votre page des frais de scolarité indique l’After School Program de $0 à $420. Est-ce par mois, par semestre ou par an ?",
+      "of": "bb49ec5e",
+      "at": [
+        "southlake-christian:verdict.checklist[2]"
+      ]
+    },
+    {
+      "t": "L’accueil se termine-t-il à 5:30 p.m. tous les vendredis ? Votre FAQ des admissions indique 6:00 p.m. du lundi au vendredi.",
+      "of": "d9821119",
+      "at": [
+        "southlake-christian:verdict.checklist[3]"
+      ]
+    },
+    {
+      "t": "Les frais de retard commencent-ils à 5:30 p.m. le vendredi ?",
+      "of": "2803bb4b",
+      "at": [
+        "southlake-christian:verdict.checklist[4]"
+      ]
+    },
+    {
+      "t": "Combien d’enfants un adulte surveille-t-il, et combien d’enfants sont habituellement présents à 5:30 ?",
+      "of": "562042b2",
+      "at": [
+        "southlake-christian:verdict.checklist[5]"
+      ]
+    },
+    {
+      "t": "Quels programmes d’enrichissement ont lieu ce semestre, quels jours, et combien coûte chacun ?",
+      "of": "84d8606b",
+      "at": [
+        "southlake-christian:verdict.checklist[6]"
+      ]
+    },
+    {
+      "t": "Un enfant peut-il passer d’After School Care à un programme d’enrichissement au cours du même après-midi ?",
+      "of": "49f6793c",
+      "at": [
+        "southlake-christian:verdict.checklist[7]"
+      ]
+    },
+    {
+      "t": "Pour quelles journées pédagogiques proposerez-vous une garde d’enfants, et combien coûte-t-elle ?",
+      "of": "872b93a2",
+      "at": [
+        "southlake-christian:verdict.checklist[8]"
       ]
     },
     {
@@ -7270,13 +7802,6 @@
       "of": "1e712fe6",
       "at": [
         "charlotte-prep:coverage.rows[0].flatLabel"
-      ]
-    },
-    {
-      "t": "sortie à 2:30",
-      "of": "3bf3dddd",
-      "at": [
-        "charlotte-prep:coverage.rows[1].dismissal"
       ]
     },
     {

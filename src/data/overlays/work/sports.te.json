@@ -74,6 +74,7 @@
         "carmel-christian:offered.seasons[0].name",
         "hickory-grove-christian:offered.seasons[0].name",
         "gaston-day:offered.seasons[0].name",
+        "southlake-christian:offered.seasons[0].name",
         "trinity-episcopal:offered.seasons[0].name",
         "charlotte-prep:offered.seasons[0].name"
       ],
@@ -87,7 +88,8 @@
         "providence-day:offered.seasons[1].note",
         "providence-day:offered.seasons[2].note",
         "charlotte-latin:offered.seasons[0].note",
-        "charlotte-latin:offered.seasons[2].note"
+        "charlotte-latin:offered.seasons[2].note",
+        "southlake-christian:offered.seasons[2].note"
       ],
       "t": "9 varsity"
     },
@@ -106,6 +108,7 @@
         "carmel-christian:offered.seasons[1].name",
         "hickory-grove-christian:offered.seasons[1].name",
         "gaston-day:offered.seasons[1].name",
+        "southlake-christian:offered.seasons[1].name",
         "trinity-episcopal:offered.seasons[1].name",
         "charlotte-prep:offered.seasons[1].name"
       ],
@@ -126,6 +129,7 @@
         "carmel-christian:offered.seasons[2].name",
         "hickory-grove-christian:offered.seasons[2].name",
         "gaston-day:offered.seasons[2].name",
+        "southlake-christian:offered.seasons[2].name",
         "trinity-episcopal:offered.seasons[2].name",
         "charlotte-prep:offered.seasons[2].name"
       ],
@@ -272,7 +276,8 @@
         "davidson-day:pipeline.funnel[0].label",
         "carmel-christian:pipeline.funnel[0].label",
         "hickory-grove-christian:pipeline.funnel[0].label",
-        "gaston-day:pipeline.funnel[0].label"
+        "gaston-day:pipeline.funnel[0].label",
+        "southlake-christian:pipeline.funnel[0].label"
       ],
       "t": "కళాశాల క్రీడలకు commit అయినవారు"
     },
@@ -299,7 +304,8 @@
         "davidson-day:pipeline.funnel[1].label",
         "carmel-christian:pipeline.funnel[1].label",
         "hickory-grove-christian:pipeline.funnel[1].label",
-        "gaston-day:pipeline.funnel[1].label"
+        "gaston-day:pipeline.funnel[1].label",
+        "southlake-christian:pipeline.funnel[1].label"
       ],
       "t": "NCAA Division I"
     },
@@ -314,7 +320,8 @@
         "cannon:pipeline.funnel[1].hint",
         "covenant-day:pipeline.funnel[1].hint",
         "davidson-day:pipeline.funnel[1].hint",
-        "gaston-day:pipeline.funnel[1].hint"
+        "gaston-day:pipeline.funnel[1].hint",
+        "southlake-christian:pipeline.funnel[1].hint"
       ],
       "t": "(ఏ conference అయినా)"
     },
@@ -331,7 +338,8 @@
         "davidson-day:pipeline.funnel[2].label",
         "carmel-christian:pipeline.funnel[2].label",
         "hickory-grove-christian:pipeline.funnel[2].label",
-        "gaston-day:pipeline.funnel[2].label"
+        "gaston-day:pipeline.funnel[2].label",
+        "southlake-christian:pipeline.funnel[2].label"
       ],
       "t": "Power 4"
     },
@@ -346,7 +354,8 @@
         "davidson-day:pipeline.funnel[2].hint",
         "carmel-christian:pipeline.funnel[2].hint",
         "hickory-grove-christian:pipeline.funnel[2].hint",
-        "gaston-day:pipeline.funnel[2].hint"
+        "gaston-day:pipeline.funnel[2].hint",
+        "southlake-christian:pipeline.funnel[2].hint"
       ],
       "t": "(SEC · Big Ten · ACC · Big 12)"
     },
@@ -456,7 +465,9 @@
         "covenant-day:pipeline.roster[13].sport",
         "covenant-day:pipeline.roster[14].sport",
         "hickory-grove-christian:pipeline.roster[5].sport",
-        "hickory-grove-christian:coaching.tenure[0].role"
+        "hickory-grove-christian:coaching.tenure[0].role",
+        "southlake-christian:pipeline.roster[0].sport",
+        "southlake-christian:coaching.tenure[3].role"
       ],
       "t": "Football"
     },
@@ -477,7 +488,8 @@
         "charlotte-country-day:pipeline.roster[16].sport",
         "charlotte-country-day:pipeline.roster[42].sport",
         "davidson-day:pipeline.roster[2].sport",
-        "davidson-day:pipeline.roster[13].sport"
+        "davidson-day:pipeline.roster[13].sport",
+        "southlake-christian:coaching.tenure[4].role"
       ],
       "t": "Girls Soccer"
     },
@@ -519,7 +531,8 @@
         "cannon:pipeline.roster[2].sport",
         "cannon:pipeline.roster[27].sport",
         "davidson-day:pipeline.roster[10].sport",
-        "gaston-day:pipeline.roster[3].sport"
+        "gaston-day:pipeline.roster[3].sport",
+        "southlake-christian:coaching.tenure[10].role"
       ],
       "t": "Swimming"
     },
@@ -547,7 +560,8 @@
         "cannon:pipeline.roster[23].sport",
         "cannon:pipeline.roster[24].sport",
         "cannon:coaching.tenure[2].role",
-        "hickory-grove-christian:coaching.tenure[2].role"
+        "hickory-grove-christian:coaching.tenure[2].role",
+        "southlake-christian:coaching.tenure[6].role"
       ],
       "t": "బాలికల బాస్కెట్‌బాల్"
     },
@@ -610,7 +624,8 @@
         "cannon:pipeline.roster[17].sport",
         "cannon:pipeline.roster[21].sport",
         "cannon:pipeline.roster[22].sport",
-        "cannon:pipeline.roster[28].sport"
+        "cannon:pipeline.roster[28].sport",
+        "southlake-christian:pipeline.roster[1].sport"
       ],
       "t": "Boys Lacrosse"
     },
@@ -646,7 +661,9 @@
         "davidson-day:pipeline.roster[17].sport",
         "davidson-day:pipeline.roster[18].sport",
         "hickory-grove-christian:coaching.tenure[1].role",
-        "gaston-day:pipeline.roster[0].sport"
+        "gaston-day:pipeline.roster[0].sport",
+        "southlake-christian:pipeline.roster[4].sport",
+        "southlake-christian:coaching.tenure[0].role"
       ],
       "t": "బాలుర బాస్కెట్‌బాల్"
     },
@@ -670,7 +687,8 @@
         "davidson-day:pipeline.roster[12].sport",
         "carmel-christian:pipeline.roster[17].sport",
         "gaston-day:pipeline.roster[1].sport",
-        "gaston-day:pipeline.roster[2].sport"
+        "gaston-day:pipeline.roster[2].sport",
+        "southlake-christian:coaching.tenure[7].role"
       ],
       "t": "వాలీబాల్"
     },
@@ -730,7 +748,10 @@
         "hickory-grove-christian:pipeline.roster[2].sport",
         "hickory-grove-christian:pipeline.roster[3].sport",
         "hickory-grove-christian:pipeline.roster[4].sport",
-        "hickory-grove-christian:pipeline.roster[6].sport"
+        "hickory-grove-christian:pipeline.roster[6].sport",
+        "southlake-christian:pipeline.roster[2].sport",
+        "southlake-christian:pipeline.roster[3].sport",
+        "southlake-christian:coaching.tenure[1].role"
       ],
       "t": "బేస్‌బాల్"
     },
@@ -770,7 +791,8 @@
         "davidson-day:pipeline.roster[16].sport",
         "davidson-day:pipeline.roster[19].sport",
         "davidson-day:pipeline.roster[20].sport",
-        "hickory-grove-christian:coaching.tenure[6].role"
+        "hickory-grove-christian:coaching.tenure[6].role",
+        "southlake-christian:coaching.tenure[5].role"
       ],
       "t": "Boys Soccer"
     },
@@ -822,7 +844,8 @@
       "at": [
         "providence-day:pipeline.roster[57].sport",
         "providence-day:pipeline.roster[58].sport",
-        "providence-day:pipeline.roster[73].sport"
+        "providence-day:pipeline.roster[73].sport",
+        "southlake-christian:coaching.tenure[11].role"
       ],
       "t": "Boys Tennis"
     },
@@ -840,7 +863,8 @@
       "of": "ac0f4957",
       "at": [
         "providence-day:pipeline.roster[85].sport",
-        "charlotte-country-day:coaching.tenure[1].role"
+        "charlotte-country-day:coaching.tenure[1].role",
+        "southlake-christian:coaching.tenure[12].role"
       ],
       "t": "బాలికల టెన్నిస్"
     },
@@ -2028,7 +2052,8 @@
         "charlotte-latin:pipeline.roster[4].sport",
         "charlotte-latin:pipeline.roster[8].sport",
         "charlotte-christian:pipeline.roster[33].sport",
-        "charlotte-country-day:pipeline.roster[12].sport"
+        "charlotte-country-day:pipeline.roster[12].sport",
+        "southlake-christian:coaching.tenure[13].role"
       ],
       "t": "Wrestling"
     },
@@ -2214,7 +2239,10 @@
         "covenant-day:honors.honors[1].tag",
         "covenant-day:honors.honors[3].tag",
         "davidson-day:honors.honors[1].tag",
-        "davidson-day:honors.honors[3].tag"
+        "davidson-day:honors.honors[3].tag",
+        "southlake-christian:honors.honors[0].tag",
+        "southlake-christian:honors.honors[1].tag",
+        "southlake-christian:honors.honors[2].tag"
       ],
       "t": "రాష్ట్ర స్థాయి"
     },
@@ -2834,7 +2862,8 @@
         "charlotte-christian:offered.seasons[2].note",
         "charlotte-country-day:offered.seasons[0].note",
         "charlotte-country-day:offered.seasons[2].note",
-        "cannon:offered.seasons[2].note"
+        "cannon:offered.seasons[2].note",
+        "southlake-christian:offered.seasons[0].note"
       ],
       "t": "8 varsity"
     },
@@ -2968,7 +2997,8 @@
         "davidson-day:pipeline.funnel[0].hint",
         "carmel-christian:pipeline.funnel[0].hint",
         "hickory-grove-christian:pipeline.funnel[0].hint",
-        "gaston-day:pipeline.funnel[0].hint"
+        "gaston-day:pipeline.funnel[0].hint",
+        "southlake-christian:pipeline.funnel[0].hint"
       ],
       "t": "(అన్ని విభాగాలు, 2024–26)"
     },
@@ -5528,7 +5558,8 @@
       "of": "75c581c6",
       "at": [
         "cannon:offered.seasons[1].note",
-        "davidson-day:offered.seasons[1].note"
+        "davidson-day:offered.seasons[1].note",
+        "southlake-christian:offered.seasons[1].note"
       ],
       "t": "5 varsity"
     },
@@ -7937,7 +7968,8 @@
       "text": "Metrolina Athletic Conference",
       "of": "c7aa424a",
       "at": [
-        "hickory-grove-christian:offered.stats[3].label"
+        "hickory-grove-christian:offered.stats[3].label",
+        "southlake-christian:offered.stats[3].label"
       ],
       "t": "Metrolina Athletic Conference"
     },
@@ -8115,7 +8147,8 @@
       "at": [
         "hickory-grove-christian:honors.honors[0].tag",
         "hickory-grove-christian:honors.honors[1].tag",
-        "hickory-grove-christian:honors.honors[2].tag"
+        "hickory-grove-christian:honors.honors[2].tag",
+        "southlake-christian:honors.honors[3].tag"
       ],
       "t": "NCISAA, వ్యక్తిగతం"
     },
@@ -8202,7 +8235,21 @@
         "hickory-grove-christian:coaching.tenure[4].since",
         "hickory-grove-christian:coaching.tenure[5].since",
         "hickory-grove-christian:coaching.tenure[6].since",
-        "hickory-grove-christian:coaching.tenure[7].since"
+        "hickory-grove-christian:coaching.tenure[7].since",
+        "southlake-christian:coaching.tenure[1].since",
+        "southlake-christian:coaching.tenure[2].since",
+        "southlake-christian:coaching.tenure[3].since",
+        "southlake-christian:coaching.tenure[4].since",
+        "southlake-christian:coaching.tenure[5].since",
+        "southlake-christian:coaching.tenure[6].since",
+        "southlake-christian:coaching.tenure[7].since",
+        "southlake-christian:coaching.tenure[8].since",
+        "southlake-christian:coaching.tenure[9].since",
+        "southlake-christian:coaching.tenure[10].since",
+        "southlake-christian:coaching.tenure[11].since",
+        "southlake-christian:coaching.tenure[12].since",
+        "southlake-christian:coaching.tenure[13].since",
+        "southlake-christian:coaching.tenure[14].since"
       ],
       "t": "ప్రధాన కోచ్"
     },
@@ -8675,7 +8722,8 @@
       "text": "Eligibility",
       "of": "6febc86e",
       "at": [
-        "gaston-day:facilities.care[2].label"
+        "gaston-day:facilities.care[2].label",
+        "southlake-christian:facilities.care[4].label"
       ],
       "t": "అర్హత"
     },
@@ -8710,6 +8758,742 @@
         "gaston-day:facilities.careNote"
       ],
       "t": "Gaston Day తన క్రీడా వేదికల పేర్లు చెబుతుంది కానీ వాటిని వివరించదు, అందుకే ఈ కార్డు చిన్నదిగా ఉంది. ఇంకా ఎక్కువ చెప్పగల Athletic Handbook గురించి పాఠశాల అథ్లెటిక్స్ సైట్ ప్రస్తావిస్తుంది, కానీ అది ఈ పేజీ చూపగలిగే రూపంలో లేదు."
+    },
+    {
+      "text": "22 varsity teams in 14 sports, with JV and Middle School teams beneath them: 40 teams in all.",
+      "of": "c760d325",
+      "at": [
+        "southlake-christian:offered.headline"
+      ],
+      "t": "14 క్రీడల్లో 22 varsity జట్లు, వాటి కింద JV, Middle School జట్లు: మొత్తం 40 జట్లు."
+    },
+    {
+      "text": "The Eagles play in the NCISAA, the state’s private-school association, and in the Metrolina Athletic Conference. Students in grades 7–12 may play, and sixth graders may join some teams.",
+      "of": "5a252ae4",
+      "at": [
+        "southlake-christian:offered.subhead"
+      ],
+      "t": "Eagles రాష్ట్ర ప్రైవేట్ పాఠశాలల సంఘమైన NCISAAలో, Metrolina Athletic Conferenceలో ఆడతాయి. 7–12 తరగతుల విద్యార్థులు ఆడవచ్చు, ఆరో తరగతి విద్యార్థులు కొన్ని జట్లలో చేరవచ్చు."
+    },
+    {
+      "text": "varsity teams",
+      "of": "dbf92883",
+      "at": [
+        "southlake-christian:offered.stats[0].label"
+      ],
+      "t": "varsity జట్లు"
+    },
+    {
+      "text": "teams across varsity, JV and Middle School",
+      "of": "319cdd0e",
+      "at": [
+        "southlake-christian:offered.stats[1].label"
+      ],
+      "t": "varsity, JV, Middle School అంతటా జట్లు"
+    },
+    {
+      "text": "grades that may play, with 6th graders in some sports",
+      "of": "56eac05b",
+      "at": [
+        "southlake-christian:offered.stats[2].label"
+      ],
+      "t": "ఆడగల తరగతులు, కొన్ని క్రీడల్లో 6వ తరగతి విద్యార్థులు కూడా"
+    },
+    {
+      "text": "The teams and levels come from the 2026–27 Athletic Handbook. The handbook adds that each team depends on enough students signing up. A row marked B & G is two teams at each level shown, one for boys and one for girls. The cheer team is listed once here, and the school’s site shows it in both fall and winter. The Middle School fields two boys basketball teams, Blue and Gold. The varsity baseball roster includes players from Davidson Day School, and that team plays in the NCISAA 4A bracket. Football and lacrosse play in Division II.",
+      "of": "8b79379c",
+      "at": [
+        "southlake-christian:offered.footnote"
+      ],
+      "t": "జట్లు, స్థాయిలు 2026–27 Athletic Handbook నుంచి తీసుకున్నవి. తగినంత మంది విద్యార్థులు నమోదు చేసుకోవడంపైనే ప్రతి జట్టు ఆధారపడి ఉంటుందని హ్యాండ్‌బుక్ చెబుతుంది. B & G అని గుర్తించిన వరుస అంటే చూపిన ప్రతి స్థాయిలో రెండు జట్లు, ఒకటి బాలురకు, ఒకటి బాలికలకు. cheer జట్టును ఇక్కడ ఒకసారి మాత్రమే చూపాం, పాఠశాల సైట్ దాన్ని శరదృతువు, శీతాకాలం రెండింటిలోనూ చూపిస్తుంది. Middle Schoolకు Blue, Gold అనే రెండు బాలుర బాస్కెట్‌బాల్ జట్లు ఉన్నాయి. varsity బేస్‌బాల్ రోస్టర్‌లో Davidson Day School ఆటగాళ్లు కూడా ఉన్నారు, ఆ జట్టు NCISAA 4A విభాగంలో ఆడుతుంది. Football, lacrosse Division IIలో ఆడతాయి."
+    },
+    {
+      "text": "NCISAA state champions in football in 2017 and in boys lacrosse in 2018 and 2019.",
+      "of": "a36f3af2",
+      "at": [
+        "southlake-christian:record.headline"
+      ],
+      "t": "2017లో footballలో, 2018, 2019లో బాలుర lacrosseలో NCISAA రాష్ట్ర ఛాంపియన్లు."
+    },
+    {
+      "text": "These come from the NCISAA’s online results, which start in 2015–16. The school also counts a 2010 volleyball title as its first. Since 2019 the Eagles have finished second three times: football in 2019, girls swimming in 2020 and baseball in 2022. Boys lacrosse has reached the state semifinals six seasons in a row. “State” means the NCISAA, the private-school association.",
+      "of": "2b754b38",
+      "at": [
+        "southlake-christian:record.subhead"
+      ],
+      "t": "ఇవి 2015–16 నుంచి మొదలయ్యే NCISAA ఆన్‌లైన్ ఫలితాల నుంచి తీసుకున్నవి. పాఠశాల 2010 వాలీబాల్ టైటిల్‌ను తన మొదటిదిగా కూడా లెక్కిస్తుంది. 2019 నుంచి Eagles మూడుసార్లు రెండో స్థానంలో నిలిచాయి: 2019లో football, 2020లో బాలికల స్విమ్మింగ్, 2022లో బేస్‌బాల్. బాలుర lacrosse వరుసగా ఆరు సీజన్లలో రాష్ట్ర సెమీఫైనల్స్‌కు చేరింది. “State” అంటే ప్రైవేట్ పాఠశాలల సంఘమైన NCISAA."
+    },
+    {
+      "text": "Division II semifinals in all six seasons played from 2021 to 2026; state champions in 2018 and 2019",
+      "of": "ef691ba1",
+      "at": [
+        "southlake-christian:record.rows[0].note"
+      ],
+      "t": "2021 నుంచి 2026 వరకు ఆడిన ఆరు సీజన్లలోనూ Division II సెమీఫైనల్స్; 2018, 2019లో రాష్ట్ర ఛాంపియన్లు"
+    },
+    {
+      "text": "Unbeaten in conference play all three seasons; lost in the 3A quarterfinals each year",
+      "of": "bb7464f7",
+      "at": [
+        "southlake-christian:record.rows[1].note"
+      ],
+      "t": "మూడు సీజన్లలోనూ కాన్ఫరెన్స్ మ్యాచ్‌ల్లో ఓటమి లేదు; ప్రతి ఏడాది 3A క్వార్టర్ ఫైనల్స్‌లో ఓటమి"
+    },
+    {
+      "text": "Won a 3A playoff game in 2024 and in 2025",
+      "of": "2f0680a1",
+      "at": [
+        "southlake-christian:record.rows[2].note"
+      ],
+      "t": "2024లో, 2025లో ఒక్కో 3A playoff మ్యాచ్ గెలిచింది"
+    },
+    {
+      "text": "3A runner-up in 2022; now plays in the 4A bracket as a combined team with Davidson Day",
+      "of": "bf3937a6",
+      "at": [
+        "southlake-christian:record.rows[3].note"
+      ],
+      "t": "2022లో 3A ద్వితీయ స్థానం; ఇప్పుడు Davidson Dayతో కలిసి ఉమ్మడి జట్టుగా 4A విభాగంలో ఆడుతుంది"
+    },
+    {
+      "text": "Division II quarterfinals in 2024 and 2025, then a semifinal in fall 2026; Division III champions in 2017",
+      "of": "0287e96a",
+      "at": [
+        "southlake-christian:record.rows[4].note"
+      ],
+      "t": "2024, 2025లో Division II క్వార్టర్ ఫైనల్స్, ఆపై 2026 శరదృతువులో సెమీఫైనల్; 2017లో Division III ఛాంపియన్లు"
+    },
+    {
+      "text": "a state title in any of these three school years. In boys lacrosse the semifinal losses were to Cape Fear Academy in 2024 (18–10), Greensboro Day in 2025 (10–9) and Forsyth Country Day in 2026 (12–9). Girls soccer lost its quarterfinals to Cape Fear Academy (4–1), Gaston Christian (2–0) and Grace Christian of Raleigh (1–0 in overtime).",
+      "of": "4c1acbd6",
+      "at": [
+        "southlake-christian:record.didNotWin"
+      ],
+      "t": "ఈ మూడు విద్యా సంవత్సరాల్లో దేనిలోనూ రాష్ట్ర టైటిల్. బాలుర lacrosseలో సెమీఫైనల్ ఓటములు 2024లో Cape Fear Academy చేతిలో (18–10), 2025లో Greensboro Day చేతిలో (10–9), 2026లో Forsyth Country Day చేతిలో (12–9). బాలికల సాకర్ తన క్వార్టర్ ఫైనల్స్‌ను Cape Fear Academy (4–1), Gaston Christian (2–0), Raleighకు చెందిన Grace Christian (ఓవర్‌టైమ్‌లో 1–0) చేతిలో కోల్పోయింది."
+    },
+    {
+      "text": "NCISAA Division II champions in 2018 and 2019, beating Cape Fear Academy in both finals, 17–14 and 15–12. The Eagles were the top seed each year. They have reached the Division II semifinals in every season played since: 2021, 2022, 2023, 2024, 2025 and 2026. The last three ended 8–9, 12–6 and 8–7.",
+      "of": "90c316a8",
+      "at": [
+        "southlake-christian:record.seasonDetail[0].text"
+      ],
+      "t": "2018, 2019లో NCISAA Division II ఛాంపియన్లు; రెండు ఫైనల్స్‌లోనూ Cape Fear Academyని 17–14, 15–12తో ఓడించారు. రెండు సంవత్సరాల్లోనూ Eagles టాప్ సీడ్. ఆ తర్వాత ఆడిన ప్రతి సీజన్‌లోనూ Division II సెమీఫైనల్స్‌కు చేరారు: 2021, 2022, 2023, 2024, 2025, 2026. చివరి మూడు సీజన్లు 8–9, 12–6, 8–7తో ముగిశాయి."
+    },
+    {
+      "text": "NCISAA Division III champions in 2017 as the third seed. The Eagles beat Rabun Gap 30–17, Concord Academy 16–9 in overtime and Village Christian Academy 20–16 in the final. They reached the Division III final again in 2019 and lost to Trinity Christian. In fall 2026 the team went 6–6, won a Division II playoff game at Harrells Christian 42–29 and lost the semifinal to Asheville School.",
+      "of": "38b91b46",
+      "at": [
+        "southlake-christian:record.seasonDetail[1].text"
+      ],
+      "t": "2017లో మూడో సీడ్‌గా NCISAA Division III ఛాంపియన్లు. Eagles Rabun Gapను 30–17తో, Concord Academyని ఓవర్‌టైమ్‌లో 16–9తో, ఫైనల్‌లో Village Christian Academyని 20–16తో ఓడించారు. 2019లో మళ్లీ Division III ఫైనల్‌కు చేరి Trinity Christian చేతిలో ఓడిపోయారు. 2026 శరదృతువులో జట్టు 6–6తో నిలిచింది, Harrells Christianలో జరిగిన Division II playoff మ్యాచ్‌ను 42–29తో గెలిచింది, సెమీఫైనల్‌లో Asheville School చేతిలో ఓడిపోయింది."
+    },
+    {
+      "text": "The 2022 team was the top seed in 3A and reached the best-of-three final against High Point Christian. It won the first game 12–1, then lost 2–1 and 8–4. The 2026 team went 14–11 and lost its first 4A playoff game to Rabun Gap, 11–7.",
+      "of": "a8db2003",
+      "at": [
+        "southlake-christian:record.seasonDetail[2].text"
+      ],
+      "t": "2022 జట్టు 3Aలో టాప్ సీడ్, High Point Christianతో మూడు మ్యాచ్‌ల (best-of-three) ఫైనల్‌కు చేరింది. మొదటి మ్యాచ్‌ను 12–1తో గెలిచి, తర్వాత 2–1, 8–4తో ఓడిపోయింది. 2026 జట్టు 14–11తో నిలిచింది, తన మొదటి 4A playoff మ్యాచ్‌ను Rabun Gap చేతిలో 11–7తో కోల్పోయింది."
+    },
+    {
+      "text": "The strongest record in the school over the last three years: 14–4, 15–2 and 15–1. The 2026 team was 15–0 and seeded third when it lost its 3A quarterfinal to Grace Christian of Raleigh, 1–0 in overtime.",
+      "of": "740a4801",
+      "at": [
+        "southlake-christian:record.seasonDetail[3].text"
+      ],
+      "t": "గత మూడేళ్లలో పాఠశాలలోనే అత్యుత్తమ రికార్డు: 14–4, 15–2, 15–1. 2026 జట్టు 15–0తో, మూడో సీడ్‌గా ఉన్నప్పుడు, Raleighకు చెందిన Grace Christian చేతిలో తన 3A క్వార్టర్ ఫైనల్‌ను ఓవర్‌టైమ్‌లో 1–0తో కోల్పోయింది."
+    },
+    {
+      "text": "Records of 18–16, 13–16 and 17–15 over the last three seasons. The Eagles won a first-round 3A game in 2024 (97–48 over Thales Academy of Apex) and in 2025 (75–58 over Carolina Day). They lost their 2026 first-round game to Asheville School by one point, 53–52.",
+      "of": "f9045632",
+      "at": [
+        "southlake-christian:record.seasonDetail[4].text"
+      ],
+      "t": "గత మూడు సీజన్లలో రికార్డులు 18–16, 13–16, 17–15. Eagles 2024లో మొదటి రౌండ్ 3A మ్యాచ్‌ను (Apexకు చెందిన Thales Academyపై 97–48), 2025లోనూ (Carolina Dayపై 75–58) గెలిచారు. 2026 మొదటి రౌండ్ మ్యాచ్‌ను Asheville School చేతిలో ఒక్క పాయింట్ తేడాతో, 53–52తో కోల్పోయారు."
+    },
+    {
+      "text": "Runners-up at the 2020 NCISAA Division II meet, behind Forsyth Country Day.",
+      "of": "23f7a1b0",
+      "at": [
+        "southlake-christian:record.seasonDetail[5].text"
+      ],
+      "t": "2020 NCISAA Division II పోటీల్లో Forsyth Country Day తర్వాత ద్వితీయ స్థానం."
+    },
+    {
+      "text": "The fall 2026 team went 9–8, won two 3A playoff games and lost its quarterfinal 2–1 to the top seed, Concord Academy.",
+      "of": "fd5dccbf",
+      "at": [
+        "southlake-christian:record.seasonDetail[6].text"
+      ],
+      "t": "2026 శరదృతువు జట్టు 9–8తో నిలిచింది, రెండు 3A playoff మ్యాచ్‌లు గెలిచింది, తన క్వార్టర్ ఫైనల్‌ను టాప్ సీడ్ Concord Academy చేతిలో 2–1తో కోల్పోయింది."
+    },
+    {
+      "text": "The fall 2026 team went 11–7 and lost a five-set first-round match at home to Concord Academy.",
+      "of": "24d0d8f2",
+      "at": [
+        "southlake-christian:record.seasonDetail[7].text"
+      ],
+      "t": "2026 శరదృతువు జట్టు 11–7తో నిలిచింది, సొంత కోర్టులో ఐదు సెట్ల మొదటి రౌండ్ మ్యాచ్‌ను Concord Academy చేతిలో కోల్పోయింది."
+    },
+    {
+      "text": "Five known college commitments across the classes of 2024–26 — two of them Division I, in baseball and boys lacrosse, and none Power 4.",
+      "of": "0d08abf5",
+      "at": [
+        "southlake-christian:pipeline.headline"
+      ],
+      "t": "2024–26 బ్యాచ్‌లలో మాకు తెలిసిన ఐదు కళాశాల commitments — వాటిలో రెండు Division I, బేస్‌బాల్, బాలుర lacrosseలో, ఏదీ Power 4 కాదు."
+    },
+    {
+      "text": "Built from SouthLake’s varsity rosters and each college’s own roster; the school publishes no list of its college signees.",
+      "of": "139fa90b",
+      "at": [
+        "southlake-christian:pipeline.subhead"
+      ],
+      "t": "SouthLake varsity రోస్టర్లు, ఒక్కో కళాశాల సొంత రోస్టర్ ఆధారంగా రూపొందించబడింది; పాఠశాల తన కళాశాల signees జాబితాను ప్రచురించదు."
+    },
+    {
+      "text": "The two Division I commits are Nick Coggins (’24), a baseball outfielder at UNC Wilmington in the CAA, and Alex Ordoqui (’25), a lacrosse faceoff specialist at VMI in the Northeast Conference. There are no Power 4 commits in this window.",
+      "of": "0a289382",
+      "at": [
+        "southlake-christian:pipeline.funnelNote"
+      ],
+      "t": "రెండు Division I commitments: CAAలోని UNC Wilmingtonలో బేస్‌బాల్ అవుట్‌ఫీల్డర్ Nick Coggins (’24), Northeast Conferenceలోని VMIలో lacrosse ఫేస్‌ఆఫ్ స్పెషలిస్ట్ Alex Ordoqui (’25). ఈ కాలంలో Power 4 commitments ఏవీ లేవు."
+    },
+    {
+      "text": "The other three went to Division II programs. Seth Moon (’24) went to Belmont Abbey for baseball, Andrija Brzovic (’24) to Southeastern Oklahoma State for basketball, and Hunter Tedder (’26) to Catawba for football. Wake Forest also lists Maddox Watson (’24) on its 2026–27 basketball roster, as a junior. He first appears on that roster two seasons after graduating, so he is not counted here. The school publishes no signing list, so the real count may be higher.",
+      "of": "877ee5ac",
+      "at": [
+        "southlake-christian:pipeline.realityCheck"
+      ],
+      "t": "మిగతా ముగ్గురు Division II కార్యక్రమాలకు వెళ్లారు. Seth Moon (’24) బేస్‌బాల్ కోసం Belmont Abbeyకి, Andrija Brzovic (’24) బాస్కెట్‌బాల్ కోసం Southeastern Oklahoma Stateకు, Hunter Tedder (’26) football కోసం Catawbaకు వెళ్లారు. Wake Forest కూడా తన 2026–27 బాస్కెట్‌బాల్ రోస్టర్‌లో Maddox Watson (’24)ను మూడో సంవత్సరం విద్యార్థిగా చూపిస్తుంది. గ్రాడ్యుయేట్ అయిన రెండు సీజన్ల తర్వాతే ఆ రోస్టర్‌లో మొదటిసారి కనిపించారు, కాబట్టి ఇక్కడ లెక్కించలేదు. పాఠశాల signing జాబితాను ప్రచురించదు, కాబట్టి అసలు సంఖ్య ఇంకా ఎక్కువగా ఉండవచ్చు."
+    },
+    {
+      "text": "Each row is the college the athlete went to out of SouthLake, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12.",
+      "of": "32e86915",
+      "at": [
+        "southlake-christian:pipeline.rosterNote"
+      ],
+      "t": "ప్రతి వరుస SouthLake నుంచి క్రీడాకారుడు వెళ్లిన కళాశాలను, ఆ కళాశాల సొంత రోస్టర్‌లో ఉన్నట్లుగా చూపుతుంది. P4 = SEC · Big Ten · ACC · Big 12."
+    },
+    {
+      "text": "Seven Eagles made the NCISAA All-State teams in 2025–26, and the school’s Athletic Hall of Fame added six members in 2026.",
+      "of": "0a190723",
+      "at": [
+        "southlake-christian:honors.headline"
+      ],
+      "t": "2025–26లో ఏడుగురు Eagles NCISAA All-State జట్లలో చోటు సంపాదించారు, 2026లో పాఠశాల Athletic Hall of Fameలో ఆరుగురు సభ్యులు చేరారు."
+    },
+    {
+      "text": "The school does not publish a list of alumni who went on to play professionally. Its honors are All-State picks, state champions and its own Hall of Fame.",
+      "of": "62773a14",
+      "at": [
+        "southlake-christian:honors.subhead"
+      ],
+      "t": "వృత్తిపరమైన క్రీడాకారులైన పూర్వ విద్యార్థుల జాబితాను పాఠశాల ప్రచురించదు. దాని గౌరవాలు All-State ఎంపికలు, రాష్ట్ర ఛాంపియన్లు, సొంత Hall of Fame."
+    },
+    {
+      "text": "NCISAA All-State, 2025–26",
+      "of": "2c300419",
+      "at": [
+        "southlake-christian:honors.honors[0].label"
+      ],
+      "t": "NCISAA All-State, 2025–26"
+    },
+    {
+      "text": "Evan Hogg in baseball, Kaeden Eddie in football, Anthony Alexanian and River Lewis in boys lacrosse, and Georgia Anderson in girls soccer. In track and field, Peyton Morrison made the team in the 300-meter hurdles (40.40) and Nolan Boovy in the high jump (6-02).",
+      "of": "56934e70",
+      "at": [
+        "southlake-christian:honors.honors[0].text"
+      ],
+      "t": "బేస్‌బాల్‌లో Evan Hogg, footballలో Kaeden Eddie, బాలుర lacrosseలో Anthony Alexanian, River Lewis, బాలికల సాకర్‌లో Georgia Anderson. ట్రాక్ అండ్ ఫీల్డ్‌లో 300 మీటర్ల హర్డిల్స్‌లో (40.40) Peyton Morrison, హై జంప్‌లో (6-02) Nolan Boovy జట్టులో చోటు సంపాదించారు."
+    },
+    {
+      "text": "NCISAA All-State, fall 2026",
+      "of": "9522f49c",
+      "at": [
+        "southlake-christian:honors.honors[1].label"
+      ],
+      "t": "NCISAA All-State, 2026 శరదృతువు"
+    },
+    {
+      "text": "Carter Eberhart, Riley Falk and Preston Pruitt in football, Josias Stein in boys soccer and Belle Whalen in girls tennis.",
+      "of": "17a95fc2",
+      "at": [
+        "southlake-christian:honors.honors[1].text"
+      ],
+      "t": "footballలో Carter Eberhart, Riley Falk, Preston Pruitt, బాలుర సాకర్‌లో Josias Stein, బాలికల టెన్నిస్‌లో Belle Whalen."
+    },
+    {
+      "text": "NCISAA All-State, 2023–24 and 2024–25",
+      "of": "317971ec",
+      "at": [
+        "southlake-christian:honors.honors[2].label"
+      ],
+      "t": "NCISAA All-State, 2023–24, 2024–25"
+    },
+    {
+      "text": "Boys lacrosse had six picks over the two years: Alex Ordoqui and Anthony Alexanian in 2024, then Ordoqui, Christian McConnell, Jacob Hondros and Quentin Pugh in 2025. Hunter Tedder and Power Mba made the 2024 football team. Girls soccer had Myla Roberts in 2024 and Bella Stone in 2025. The other picks were Braxton Hill in golf, Kaden Simpson in wrestling, Nolan Boovy in the high jump and Lucy Brown in swimming.",
+      "of": "4952fe43",
+      "at": [
+        "southlake-christian:honors.honors[2].text"
+      ],
+      "t": "రెండేళ్లలో బాలుర lacrosseకు ఆరు ఎంపికలు: 2024లో Alex Ordoqui, Anthony Alexanian, ఆపై 2025లో Ordoqui, Christian McConnell, Jacob Hondros, Quentin Pugh. 2024 football జట్టులో Hunter Tedder, Power Mba చోటు సంపాదించారు. బాలికల సాకర్‌లో 2024లో Myla Roberts, 2025లో Bella Stone ఉన్నారు. మిగతా ఎంపికలు గోల్ఫ్‌లో Braxton Hill, రెజ్లింగ్‌లో Kaden Simpson, హై జంప్‌లో Nolan Boovy, స్విమ్మింగ్‌లో Lucy Brown."
+    },
+    {
+      "text": "Individual state champions in wrestling",
+      "of": "78e87531",
+      "at": [
+        "southlake-christian:honors.honors[3].label"
+      ],
+      "t": "రెజ్లింగ్‌లో వ్యక్తిగత రాష్ట్ర ఛాంపియన్లు"
+    },
+    {
+      "text": "Hamilton Hewitt (’15) won four state titles in a row from 2012 to 2015, the first SouthLake wrestler to do so. The NCISAA’s results also show Harrison Helms and Hunter Allen as champions in 2016, and Tristan Black, Gideon Nelson and Roman Rubrecht in 2017.",
+      "of": "8a7d86e3",
+      "at": [
+        "southlake-christian:honors.honors[3].text"
+      ],
+      "t": "Hamilton Hewitt (’15) 2012 నుంచి 2015 వరకు వరుసగా నాలుగు రాష్ట్ర టైటిళ్లు గెలిచారు, ఇలా చేసిన మొదటి SouthLake రెజ్లర్. NCISAA ఫలితాలు 2016లో Harrison Helms, Hunter Allenను, 2017లో Tristan Black, Gideon Nelson, Roman Rubrechtను కూడా ఛాంపియన్లుగా చూపిస్తాయి."
+    },
+    {
+      "text": "Athletic Hall of Fame, Class of 2026",
+      "of": "506ec68d",
+      "at": [
+        "southlake-christian:honors.honors[4].label"
+      ],
+      "t": "Athletic Hall of Fame, Class of 2026"
+    },
+    {
+      "text": "Six inductees. Hamilton Hewitt (’15) is the four-time wrestling champion. Josh Haney (’18) is the school’s all-time leader in base hits and played baseball at UNC Charlotte and Liberty. Kennedy (Smith) Dorta (’19) had more than 1,600 kills in volleyball and played at Wofford. Madison Monroe is the boys basketball program’s all-time leading scorer. John Baker (’14) ran cross country, swam and signed with Gardner-Webb. Rich Davis coached the first Middle School basketball team in 2001 and kept the scorebook from 2006 to 2020.",
+      "of": "ba04b5fd",
+      "at": [
+        "southlake-christian:honors.honors[4].text"
+      ],
+      "t": "ఆరుగురు కొత్త సభ్యులు. Hamilton Hewitt (’15) నాలుగుసార్లు రెజ్లింగ్ ఛాంపియన్. Josh Haney (’18) బేస్ హిట్స్‌లో పాఠశాల సర్వకాల అగ్రగామి, UNC Charlotte, Libertyలో బేస్‌బాల్ ఆడారు. Kennedy (Smith) Dorta (’19) వాలీబాల్‌లో 1,600కు పైగా కిల్స్ సాధించి Woffordలో ఆడారు. Madison Monroe బాలుర బాస్కెట్‌బాల్ కార్యక్రమ సర్వకాల అత్యధిక స్కోరర్. John Baker (’14) cross countryలో పరుగెత్తారు, ఈత పోటీల్లో పాల్గొన్నారు, Gardner-Webbతో ఒప్పందం చేసుకున్నారు. Rich Davis 2001లో మొదటి Middle School బాస్కెట్‌బాల్ జట్టుకు కోచ్‌గా ఉన్నారు, 2006 నుంచి 2020 వరకు స్కోర్‌బుక్ రాశారు."
+    },
+    {
+      "text": "School honor",
+      "of": "511c2519",
+      "at": [
+        "southlake-christian:honors.honors[4].tag"
+      ],
+      "t": "పాఠశాల గౌరవం"
+    },
+    {
+      "text": "Alumni in college basketball",
+      "of": "d41db806",
+      "at": [
+        "southlake-christian:honors.honors[5].label"
+      ],
+      "t": "కళాశాల బాస్కెట్‌బాల్‌లో పూర్వ విద్యార్థులు"
+    },
+    {
+      "text": "Micah Handlogten (’22), a 7-foot-1 center, played at Marshall and then Florida. Florida’s player page says he gave up a redshirt year in 2025 to help the team on its run to the national title.",
+      "of": "bf67895b",
+      "at": [
+        "southlake-christian:honors.honors[5].text"
+      ],
+      "t": "7-foot-1 సెంటర్ Micah Handlogten (’22) Marshallలో, ఆపై Floridaలో ఆడారు. జాతీయ టైటిల్ దిశగా సాగిన జట్టుకు సహాయం చేయడానికి 2025లో redshirt సంవత్సరాన్ని (పోటీలకు దూరంగా ఉండి అర్హతను కాపాడుకునే ఏడాది) వదులుకున్నారని Florida ఆటగాడి పేజీ చెబుతుంది."
+    },
+    {
+      "text": "Class of 2022",
+      "of": "35fd3fd6",
+      "at": [
+        "southlake-christian:honors.honors[5].tag"
+      ],
+      "t": "Class of 2022"
+    },
+    {
+      "text": "Team titles and finals",
+      "of": "5cd6ba73",
+      "at": [
+        "southlake-christian:honors.honors[6].label"
+      ],
+      "t": "జట్టు టైటిళ్లు, ఫైనల్స్"
+    },
+    {
+      "text": "State champions in football (2017) and boys lacrosse (2018, 2019). State runners-up in football (2019), girls swimming (2020) and baseball (2022). The school dates its first state title, in volleyball, to 2010.",
+      "of": "b0535549",
+      "at": [
+        "southlake-christian:honors.honors[6].text"
+      ],
+      "t": "football (2017), బాలుర lacrosse (2018, 2019)లో రాష్ట్ర ఛాంపియన్లు. football (2019), బాలికల స్విమ్మింగ్ (2020), బేస్‌బాల్ (2022)లో రాష్ట్ర ద్వితీయ స్థానం. తన మొదటి రాష్ట్ర టైటిల్ 2010లో వాలీబాల్‌లో వచ్చిందని పాఠశాల చెబుతుంది."
+    },
+    {
+      "text": "NCISAA, team",
+      "of": "552d985d",
+      "at": [
+        "southlake-christian:honors.honors[6].tag"
+      ],
+      "t": "NCISAA, జట్టు"
+    },
+    {
+      "text": "Rodney Monroe, the 1991 ACC Player of the Year at NC State, was hired to coach boys basketball in 2011 and is the head coach today.",
+      "of": "1f8fed3d",
+      "at": [
+        "southlake-christian:coaching.headline"
+      ],
+      "t": "NC Stateలో 1991 ACC Player of the Year అయిన Rodney Monroeను 2011లో బాలుర బాస్కెట్‌బాల్ కోచ్‌గా నియమించారు, నేడు కూడా ప్రధాన కోచ్‌గా ఉన్నారు."
+    },
+    {
+      "text": "Athletic Director: Joe Haney. Associate Athletic Director: Nathaniel McBride. Assistant Athletic Director: Lisa Stegall. The school names a head coach for nearly every team.",
+      "of": "362a3c79",
+      "at": [
+        "southlake-christian:coaching.subhead"
+      ],
+      "t": "Athletic Director: Joe Haney. Associate Athletic Director: Nathaniel McBride. Assistant Athletic Director: Lisa Stegall. పాఠశాల దాదాపు ప్రతి జట్టుకూ ప్రధాన కోచ్ పేరు ఇస్తుంది."
+    },
+    {
+      "text": "The pedigree hire · Boys Basketball, hired 2011",
+      "of": "39f1523a",
+      "at": [
+        "southlake-christian:coaching.featured[0].kicker"
+      ],
+      "t": "అనుభవం ఆధారిత నియామకం · బాలుర బాస్కెట్‌బాల్, 2011లో నియమితులు"
+    },
+    {
+      "text": "1991",
+      "of": "94444b79",
+      "at": [
+        "southlake-christian:coaching.featured[0].stats[0].value"
+      ],
+      "t": "1991"
+    },
+    {
+      "text": "ACC Player of the Year at NC State",
+      "of": "1a6c813d",
+      "at": [
+        "southlake-christian:coaching.featured[0].stats[0].label"
+      ],
+      "t": "NC Stateలో ACC Player of the Year"
+    },
+    {
+      "text": "2,551",
+      "of": "e3eb6b54",
+      "at": [
+        "southlake-christian:coaching.featured[0].stats[1].value"
+      ],
+      "t": "2,551"
+    },
+    {
+      "text": "career points at NC State",
+      "of": "0c213273",
+      "at": [
+        "southlake-christian:coaching.featured[0].stats[1].label"
+      ],
+      "t": "NC Stateలో మొత్తం కెరీర్ పాయింట్లు"
+    },
+    {
+      "text": "48–47",
+      "of": "ac4875a3",
+      "at": [
+        "southlake-christian:coaching.featured[0].stats[2].value"
+      ],
+      "t": "48–47"
+    },
+    {
+      "text": "SouthLake’s record, 2023–24 to 2025–26",
+      "of": "e9cc3633",
+      "at": [
+        "southlake-christian:coaching.featured[0].stats[2].label"
+      ],
+      "t": "SouthLake రికార్డు, 2023–24 నుంచి 2025–26 వరకు"
+    },
+    {
+      "text": "Monroe averaged 27 points a game as a senior at NC State and broke David Thompson’s school scoring record. The Charlotte Observer reported his hiring here in May 2011, and the school lists him as varsity head coach today. Wake Forest’s and Florida’s player pages for two SouthLake graduates both name him as their high school coach.",
+      "of": "a9c37aaf",
+      "at": [
+        "southlake-christian:coaching.featured[0].detail"
+      ],
+      "t": "Monroe NC Stateలో చివరి సంవత్సరంలో మ్యాచ్‌కు సగటున 27 పాయింట్లు సాధించి, David Thompson పాఠశాల స్కోరింగ్ రికార్డును బద్దలుకొట్టారు. ఇక్కడ నియామకాన్ని The Charlotte Observer మే 2011లో ప్రచురించింది, పాఠశాల నేడు కూడా ఈ పేరునే varsity ప్రధాన కోచ్‌గా జాబితా చేస్తుంది. ఇద్దరు SouthLake గ్రాడ్యుయేట్ల గురించిన Wake Forest, Florida ఆటగాళ్ల పేజీలు రెండూ Monroeను వారి హైస్కూల్ కోచ్‌గా పేర్కొంటాయి."
+    },
+    {
+      "text": "hired 2011",
+      "of": "c97d2c93",
+      "at": [
+        "southlake-christian:coaching.tenure[0].since"
+      ],
+      "t": "2011లో నియమితులు"
+    },
+    {
+      "text": "Boys Lacrosse · Girls Lacrosse",
+      "of": "1e7bd7d4",
+      "at": [
+        "southlake-christian:coaching.tenure[2].role"
+      ],
+      "t": "బాలుర lacrosse · బాలికల lacrosse"
+    },
+    {
+      "text": "Cross Country · Track & Field",
+      "of": "437b260d",
+      "at": [
+        "southlake-christian:coaching.tenure[8].role"
+      ],
+      "t": "Cross country · ట్రాక్ అండ్ ఫీల్డ్"
+    },
+    {
+      "text": "Boys Golf · Girls Golf",
+      "of": "cc81755c",
+      "at": [
+        "southlake-christian:coaching.tenure[9].role"
+      ],
+      "t": "బాలుర గోల్ఫ్ · బాలికల గోల్ఫ్"
+    },
+    {
+      "text": "Cheerleading",
+      "of": "9f6af880",
+      "at": [
+        "southlake-christian:coaching.tenure[14].role"
+      ],
+      "t": "చీర్‌లీడింగ్"
+    },
+    {
+      "text": "Three coaches lead two varsity teams each: Brian McCarthy in boys and girls lacrosse, Jeff Metzler in cross country and track, and John Gary in boys and girls golf. Michael Causey, now the baseball coach, also coached Middle School wrestling in the years of four-time state champion Hamilton Hewitt (’15). The school’s softball page names no head coach. The school does not publish coach bios, career records or years of service, so ask the athletic office about a coach’s background.",
+      "of": "8e05c311",
+      "at": [
+        "southlake-christian:coaching.worthKnowing"
+      ],
+      "t": "ముగ్గురు కోచ్‌లు ఒక్కొక్కరు రెండు varsity జట్లకు నాయకత్వం వహిస్తారు: బాలుర, బాలికల lacrosseకు Brian McCarthy, cross country, ట్రాక్‌కు Jeff Metzler, బాలుర, బాలికల గోల్ఫ్‌కు John Gary. ఇప్పుడు బేస్‌బాల్ కోచ్‌గా ఉన్న Michael Causey, నాలుగుసార్లు రాష్ట్ర ఛాంపియన్ Hamilton Hewitt (’15) ఉన్న సంవత్సరాల్లో Middle School రెజ్లింగ్‌కు కూడా కోచ్‌గా ఉన్నారు. పాఠశాల సాఫ్ట్‌బాల్ పేజీ ప్రధాన కోచ్ పేరు ఇవ్వదు. కోచ్‌ల పరిచయాలను, కెరీర్ రికార్డులను, పనిచేసిన సంవత్సరాలను పాఠశాల ప్రచురించదు, కాబట్టి కోచ్ నేపథ్యం గురించి క్రీడా కార్యాలయాన్ని అడగండి."
+    },
+    {
+      "text": "Most teams play on campus, at Wilcox Gym, Eagles Stadium and Eagle Park. Golf, swimming, tennis and softball use venues nearby.",
+      "of": "5fb11ac3",
+      "at": [
+        "southlake-christian:facilities.headline"
+      ],
+      "t": "చాలా జట్లు క్యాంపస్‌లోనే, Wilcox Gym, Eagles Stadium, Eagle Parkలో ఆడతాయి. గోల్ఫ్, స్విమ్మింగ్, టెన్నిస్, సాఫ్ట్‌బాల్ సమీపంలోని వేదికలను వాడతాయి."
+    },
+    {
+      "text": "The campus also has a field house with a weight room and training rooms, a turf field and a cross-country course. The school does not give sizes, seating or build dates.",
+      "of": "5c857d03",
+      "at": [
+        "southlake-christian:facilities.subhead"
+      ],
+      "t": "క్యాంపస్‌లో వెయిట్ రూమ్, శిక్షణ గదులున్న ఫీల్డ్ హౌస్, టర్ఫ్ మైదానం, cross-country మార్గం కూడా ఉన్నాయి. పరిమాణాలు, సీట్ల సంఖ్య, నిర్మించిన తేదీలను పాఠశాల ఇవ్వదు."
+    },
+    {
+      "text": "13820 Hagers Ferry Road, Huntersville. Home to basketball, baseball, lacrosse, soccer, volleyball, wrestling, cross country and track & field.",
+      "of": "f983797f",
+      "at": [
+        "southlake-christian:facilities.venues[0].detail"
+      ],
+      "t": "13820 Hagers Ferry Road, Huntersville. బాస్కెట్‌బాల్, బేస్‌బాల్, lacrosse, సాకర్, వాలీబాల్, రెజ్లింగ్, cross country, ట్రాక్ అండ్ ఫీల్డ్‌కు సొంత వేదిక."
+    },
+    {
+      "text": "Home court for basketball and volleyball. Schedules also call the building the SouthLake Wilcox Center.",
+      "of": "f582b696",
+      "at": [
+        "southlake-christian:facilities.venues[1].detail"
+      ],
+      "t": "బాస్కెట్‌బాల్, వాలీబాల్‌కు సొంత కోర్టు. షెడ్యూళ్లు ఈ భవనాన్ని SouthLake Wilcox Center అని కూడా పిలుస్తాయి."
+    },
+    {
+      "text": "On campus, with weightlifting, classroom and training rooms.",
+      "of": "fc17308c",
+      "at": [
+        "southlake-christian:facilities.venues[2].detail"
+      ],
+      "t": "క్యాంపస్‌లోనే; బరువులెత్తే గది, తరగతి గది, శిక్షణ గదులు ఉన్నాయి."
+    },
+    {
+      "text": "On campus, for soccer, lacrosse and football. The field is fairly new, though the school does not say when it opened.",
+      "of": "4f6493c4",
+      "at": [
+        "southlake-christian:facilities.venues[3].detail"
+      ],
+      "t": "క్యాంపస్‌లోనే; సాకర్, lacrosse, football కోసం. మైదానం చాలావరకు కొత్తదే, కానీ ఎప్పుడు ప్రారంభమైందో పాఠశాల చెప్పదు."
+    },
+    {
+      "text": "Home football games.",
+      "of": "5cd1b392",
+      "at": [
+        "southlake-christian:facilities.venues[4].detail"
+      ],
+      "t": "సొంత మైదానంలో football మ్యాచ్‌లు."
+    },
+    {
+      "text": "Home baseball games.",
+      "of": "f046d9f1",
+      "at": [
+        "southlake-christian:facilities.venues[5].detail"
+      ],
+      "t": "సొంత మైదానంలో బేస్‌బాల్ మ్యాచ్‌లు."
+    },
+    {
+      "text": "Stanley. Home course for varsity golf.",
+      "of": "3334d342",
+      "at": [
+        "southlake-christian:facilities.venues[6].detail"
+      ],
+      "t": "Stanley. varsity గోల్ఫ్ సొంత కోర్స్."
+    },
+    {
+      "text": "Huntersville. The swim team’s home pool, where it hosts the SLCA Invitational.",
+      "of": "d0ebd4b6",
+      "at": [
+        "southlake-christian:facilities.venues[7].detail"
+      ],
+      "t": "Huntersville. స్విమ్మింగ్ జట్టు సొంత పూల్; SLCA Invitationalను ఇక్కడే నిర్వహిస్తుంది."
+    },
+    {
+      "text": "Charlotte. Home courts for varsity tennis.",
+      "of": "3d84a568",
+      "at": [
+        "southlake-christian:facilities.venues[8].detail"
+      ],
+      "t": "Charlotte. varsity టెన్నిస్ సొంత కోర్టులు."
+    },
+    {
+      "text": "Cornelius. Home field for varsity softball.",
+      "of": "f1593f50",
+      "at": [
+        "southlake-christian:facilities.venues[9].detail"
+      ],
+      "t": "Cornelius. varsity సాఫ్ట్‌బాల్ సొంత మైదానం."
+    },
+    {
+      "text": "Athletic trainer",
+      "of": "992cfbfc",
+      "at": [
+        "southlake-christian:facilities.care[0].label"
+      ],
+      "t": "క్రీడా వైద్య శిక్షకులు"
+    },
+    {
+      "text": "Sarah (Brown) Whitt is the school’s athletic trainer. The school does not name a team physician.",
+      "of": "26f1f947",
+      "at": [
+        "southlake-christian:facilities.care[0].text"
+      ],
+      "t": "Sarah (Brown) Whitt పాఠశాల athletic trainer (క్రీడా వైద్య శిక్షకులు). పాఠశాల జట్టు వైద్యుడి పేరు చెప్పదు."
+    },
+    {
+      "text": "Forms before the first practice",
+      "of": "520ab903",
+      "at": [
+        "southlake-christian:facilities.care[1].label"
+      ],
+      "t": "మొదటి ప్రాక్టీస్‌కు ముందు ఇవ్వాల్సిన ఫారాలు"
+    },
+    {
+      "text": "A sports physical, a consent-to-treat form, a concussion form and the NCISAA consent form. Parents file them online through DragonFly Max. An athlete held out for an illness or injury needs a doctor’s release to return.",
+      "of": "35b1e273",
+      "at": [
+        "southlake-christian:facilities.care[1].text"
+      ],
+      "t": "క్రీడలకు ముందు వైద్య పరీక్ష ఫారం, చికిత్సకు సమ్మతి ఫారం, తల గాయం (concussion) ఫారం, NCISAA సమ్మతి ఫారం. తల్లిదండ్రులు వీటిని DragonFly Max ద్వారా ఆన్‌లైన్‌లో సమర్పిస్తారు. అనారోగ్యం లేదా గాయం వల్ల ఆటకు దూరంగా ఉంచిన క్రీడాకారులు తిరిగి రావడానికి వైద్యుడి అనుమతి పత్రం అవసరం."
+    },
+    {
+      "text": "Health insurance",
+      "of": "3e4feedf",
+      "at": [
+        "southlake-christian:facilities.care[2].label"
+      ],
+      "t": "ఆరోగ్య బీమా"
+    },
+    {
+      "text": "Every athlete must be covered by health insurance. The handbook says the school takes on no financial responsibility for injuries.",
+      "of": "a9ebb6c3",
+      "at": [
+        "southlake-christian:facilities.care[2].text"
+      ],
+      "t": "ప్రతి క్రీడాకారుడికీ ఆరోగ్య బీమా ఉండాలి. గాయాలకు పాఠశాల ఎలాంటి ఆర్థిక బాధ్యతా తీసుకోదని హ్యాండ్‌బుక్ చెబుతుంది."
+    },
+    {
+      "text": "Participation fee",
+      "of": "7ffbde5a",
+      "at": [
+        "southlake-christian:facilities.care[3].label"
+      ],
+      "t": "పాల్గొనే రుసుము"
+    },
+    {
+      "text": "Athletes pay one athletic participation fee per school year, however many sports they play. The handbook does not give the amount.",
+      "of": "82c539c1",
+      "at": [
+        "southlake-christian:facilities.care[3].text"
+      ],
+      "t": "ఎన్ని క్రీడలు ఆడినా, క్రీడాకారులు విద్యా సంవత్సరానికి ఒకే క్రీడా భాగస్వామ్య రుసుము చెల్లిస్తారు. ఆ మొత్తం ఎంతో హ్యాండ్‌బుక్ చెప్పదు."
+    },
+    {
+      "text": "Athletes need a 75% average across their courses and no failing grade. Grades are checked at 6, 12 and 18 weeks. A student on probation may practice but may not play or travel.",
+      "of": "ca5177e1",
+      "at": [
+        "southlake-christian:facilities.care[4].text"
+      ],
+      "t": "క్రీడాకారులకు తమ కోర్సులన్నింటిలో 75% సగటు ఉండాలి, ఫెయిల్ గ్రేడ్ ఏదీ ఉండకూడదు. 6, 12, 18 వారాలకు గ్రేడ్‌లను పరిశీలిస్తారు. ప్రొబేషన్‌లో (షరతులపై పరిశీలనలో) ఉన్న విద్యార్థి ప్రాక్టీస్ చేయవచ్చు, కానీ ఆడకూడదు, జట్టుతో ప్రయాణించకూడదు."
+    },
+    {
+      "text": "Attendance",
+      "of": "b54acc62",
+      "at": [
+        "southlake-christian:facilities.care[5].label"
+      ],
+      "t": "హాజరు"
+    },
+    {
+      "text": "An athlete must be in class by 11:30 a.m. to practice or play that day.",
+      "of": "7d7eb374",
+      "at": [
+        "southlake-christian:facilities.care[5].text"
+      ],
+      "t": "ఆ రోజు ప్రాక్టీస్ చేయాలన్నా, ఆడాలన్నా క్రీడాకారులు ఉదయం 11:30 లోపు తరగతిలో ఉండాలి."
+    },
+    {
+      "text": "Playing time",
+      "of": "a692d8de",
+      "at": [
+        "southlake-christian:facilities.care[6].label"
+      ],
+      "t": "ఆడే సమయం"
+    },
+    {
+      "text": "Middle School coaches try to play every athlete in every game. JV coaches substitute as much as they can. On varsity, playing time is the head coach’s call.",
+      "of": "f743748c",
+      "at": [
+        "southlake-christian:facilities.care[6].text"
+      ],
+      "t": "Middle School కోచ్‌లు ప్రతి మ్యాచ్‌లో ప్రతి క్రీడాకారుడినీ ఆడించడానికి ప్రయత్నిస్తారు. JV కోచ్‌లు వీలైనంత ఎక్కువగా ఆటగాళ్లను మారుస్తారు. varsityలో ఆడే సమయాన్ని ప్రధాన కోచ్ నిర్ణయిస్తారు."
+    },
+    {
+      "text": "Homeschool students",
+      "of": "02e8b832",
+      "at": [
+        "southlake-christian:facilities.care[7].label"
+      ],
+      "t": "హోమ్‌స్కూల్ విద్యార్థులు"
+    },
+    {
+      "text": "The NCISAA lets homeschool students play varsity football only, and the Metrolina Athletic Conference does not allow them. Homeschool students in grades 6–8 may join Middle School teams that play outside that conference.",
+      "of": "ea33b181",
+      "at": [
+        "southlake-christian:facilities.care[7].text"
+      ],
+      "t": "NCISAA హోమ్‌స్కూల్ విద్యార్థులను varsity football మాత్రమే ఆడనిస్తుంది, Metrolina Athletic Conference వారిని అనుమతించదు. 6–8 తరగతుల హోమ్‌స్కూల్ విద్యార్థులు ఆ కాన్ఫరెన్స్ వెలుపల ఆడే Middle School జట్లలో చేరవచ్చు."
+    },
+    {
+      "text": "Eagle Club",
+      "of": "e2c300d5",
+      "at": [
+        "southlake-christian:facilities.care[8].label"
+      ],
+      "t": "Eagle Club"
+    },
+    {
+      "text": "The parent booster club. Memberships for 2026–27 run from $50 for young alumni to $750, and most include season passes to home games.",
+      "of": "aed65373",
+      "at": [
+        "southlake-christian:facilities.care[8].text"
+      ],
+      "t": "తల్లిదండ్రుల బూస్టర్ క్లబ్ (జట్లకు మద్దతిచ్చే సంఘం). 2026–27 సభ్యత్వాలు యువ పూర్వ విద్యార్థులకు $50 నుంచి $750 వరకు ఉన్నాయి, చాలా వాటిలో సొంత మైదానంలో జరిగే మ్యాచ్‌లకు సీజన్ పాస్‌లు ఉంటాయి."
+    },
+    {
+      "text": "Ask the athletic office about practice space, seating and the trainer’s hours.",
+      "of": "171d89e4",
+      "at": [
+        "southlake-christian:facilities.careNote"
+      ],
+      "t": "ప్రాక్టీస్ స్థలం, సీట్ల సంఖ్య, athletic trainer అందుబాటులో ఉండే సమయాల గురించి క్రీడా కార్యాలయాన్ని అడగండి."
     },
     {
       "text": "7 sports across 10 season-teams, with no skill-based cuts. The school says that if a student wants to play one of its sports, it creates that opportunity.",

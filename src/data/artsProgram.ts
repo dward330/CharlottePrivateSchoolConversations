@@ -364,6 +364,13 @@ const TITLE_OVERRIDES: Record<string, Partial<Record<keyof ArtsProgram, string>>
     ladder: 'The PreK–8 Arts Ladder',
     theatre: 'Theatre & Grade-Level Productions',
   },
+  // SouthLake Christian starts at JK. Its theatre card is titled for the spring
+  // musical: the school is not on Blumenthal Arts' list of schools taking part in
+  // the 2026 Blumeys, and its last nominations on that body's lists are from 2014.
+  'southlake-christian': {
+    ladder: 'The JK–12 Arts Ladder',
+    theatre: 'Theatre & the Spring Musical',
+  },
 }
 
 /**
@@ -414,6 +421,7 @@ import { hickoryGroveChristian } from './artsPrograms/hickory-grove-christian.ts
 import { gastonDay } from './artsPrograms/gaston-day.ts'
 import { trinityEpiscopal } from './artsPrograms/trinity-episcopal.ts'
 import { charlottePrep } from './artsPrograms/charlotte-prep.ts'
+import { southlakeChristian } from './artsPrograms/southlake-christian.ts'
 
 const PROGRAMS: Record<string, ArtsProgram> = {
   'providence-day': providenceDay,
@@ -429,6 +437,7 @@ const PROGRAMS: Record<string, ArtsProgram> = {
   'gaston-day': gastonDay,
   'trinity-episcopal': trinityEpiscopal,
   'charlotte-prep': charlottePrep,
+  'southlake-christian': southlakeChristian,
 }
 
 /* ---------------------------------------------------------- translations -- */

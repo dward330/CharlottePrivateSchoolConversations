@@ -9198,6 +9198,262 @@ const CHARLOTTE_PREP: CourseOfferings = {
   ],
 }
 
+/* ── SouthLake Christian Academy ────────────────────────────────────────────
+   Upper School: the school's own two-page "2026-2027 Courses Offered" sheet
+   (linked from the Upper School page). 91 entries in the sheet's own 12 subject
+   rows, counted row by row, one entry per course level: "CP or H English I" is
+   two entries, and a sequence the sheet prints on one line ("Chapel Band I-IV")
+   is one. The sheet shows 13 AP courses. The Upper School page says 15 and names
+   14, the same 14 the 2025-26 profile lists; the 14th is AP Calculus AB, which
+   the 2026-27 sheet does not carry. Rows here follow the sheet.
+
+   The sheet carries no descriptions. Where a course also appears in the school's
+   2024-2025 Upper School Curriculum Guide (still linked from the Upper School
+   page), the description condenses that guide's own prose. Ten courses appear
+   only on the sheet, and their descriptions state only what the sheet shows.
+
+   Middle School: the Middle School page lists subjects by grade with the
+   curriculum each uses; the Visual Arts and Music pages name Art, Choir and Band.
+   Lower School: the Lower School page describes the core subjects by grade band
+   and lists five Specials. Neither division has a course guide. */
+const SOUTHLAKE_CHRISTIAN: CourseOfferings = {
+  guideYear: '2026-27',
+  divisions: [
+    {
+      title: 'Lower School Courses',
+      grades: 'JK – Grade 4',
+      teaser:
+        'Three core subjects described by grade band, plus five Specials that every class has each week: art, library, music, PE and STEM.',
+      source: 'southlakechristian.org — Lower School (JK-4)',
+      sourceUrl: 'https://www.southlakechristian.org/academics/lower-school',
+      notPublished:
+        'SouthLake Christian describes its Lower School curriculum by grade band and lists five Specials. It does not publish a course guide for JK–4.',
+      departments: [
+        {
+          name: 'Core Curriculum',
+          courses: [
+            { title: 'Reading', tag: 'JK–Gr 4', description: 'Phonics and shared reading in JK, then a reading program built on the science of reading. Grades 3 and 4 focus more on comprehension and vocabulary.' },
+            { title: 'Math', tag: 'JK–Gr 4', description: 'Hands-on work that builds number sense and problem-solving from JK upward.' },
+            { title: 'Bible', tag: 'JK–Gr 4', description: 'Bible lessons at every grade: Old Testament stories in grades 1 and 3, the life of Christ in grade 2 and the early church in grade 4.' },
+          ],
+        },
+        {
+          name: 'Specials',
+          courses: [
+            { title: 'Arts', tag: 'JK–Gr 4', description: 'Drawing, painting, sculpture and more, with basic art techniques and a look at famous artists and styles.' },
+            { title: 'Library', tag: 'JK–Gr 4', description: 'Story times, a wide choice of books, and lessons on how to find and use information.' },
+            { title: 'Music', tag: 'JK–Gr 4', description: 'Basic music theory, rhythm and melody, a chance to try different instruments, and school concerts.' },
+            { title: 'PE', tag: 'JK–Gr 4', description: 'Regular physical activity that teaches basic movement skills, teamwork and sportsmanship.' },
+            { title: 'STEM', tag: 'JK–Gr 4', description: 'A weekly lab visit for the Engineering Design Process, coding and robotics, and LEGO Education kits.' },
+          ],
+        },
+      ],
+    },
+    {
+      title: 'Middle School Courses',
+      grades: 'Grades 5 – 8',
+      teaser:
+        '16 core subjects listed by grade, each with the curriculum it uses, plus art, choir and band. Algebra 1 in grade 8 can earn high school credit.',
+      source: 'southlakechristian.org — Middle School (5-8)',
+      sourceUrl: 'https://www.southlakechristian.org/academics/middle-school',
+      notPublished:
+        'SouthLake Christian lists Middle School subjects by grade, with the curriculum each one uses. It does not publish a course guide for grades 5–8. Art, Choir and Band are named on the school’s Visual Arts and Music pages.',
+      departments: [
+        {
+          name: 'Core Curriculum',
+          courses: [
+            { title: 'Bible', tag: 'Gr 5–8', description: 'Old and New Testament study using the Deep Roots curriculum, with discussion, projects and verse memory.' },
+            { title: 'Grammar', tag: 'Gr 5–8', description: 'Parts of speech, sentence structure, punctuation and usage, taught with IEW Fix-It Grammar.' },
+            { title: 'Writing', tag: 'Gr 5–8', description: 'Narrative, expository, persuasive and descriptive writing with the Institute for Excellence in Writing program.' },
+            { title: 'Vocabulary', tag: 'Gr 5–6', description: 'Latin and Greek roots, prefixes and suffixes, and how they shape English words.' },
+            { title: 'Reading (Into Reading)', tag: 'Gr 5', description: 'Fiction, non-fiction, poetry and drama, with novels added to the Into Reading program.' },
+            { title: 'Reading (Mirrors & Windows)', tag: 'Gr 6–8', description: 'Literature chosen to reflect students’ own lives and to show them other points of view, with several novels each year.' },
+            { title: 'Math', tag: 'Gr 5–8', description: 'The Big Ideas Math program, from arithmetic to early algebra and geometry.' },
+            { title: 'Pre-Algebra', tag: 'Gr 7', description: 'Integers, fractions, decimals, ratios, percentages and basic equations, as the bridge to Algebra 1.' },
+            { title: 'Algebra 1', tag: 'Gr 8', description: 'Linear equations, inequalities, functions, polynomials and quadratic equations. High school credit may be earned.' },
+            { title: 'Science (Mystery Science)', tag: 'Gr 5', description: 'Hands-on life, physical, earth and environmental science, with experiments, projects and field trips.' },
+            { title: 'Science (Elevate)', tag: 'Gr 6–8', description: 'Science taught through experiments and questions, using the Elevate curriculum.' },
+            { title: 'Social Studies', tag: 'Gr 5–8', description: 'History, government, economics and citizenship, using Discovery Education and lessons written by the school’s lead teacher.' },
+            { title: 'Geography', tag: 'Gr 6', description: 'Map skills, continents and oceans, climate, natural resources and human geography.' },
+            { title: 'Spanish Language', tag: 'Gr 7–8', description: 'Basic Spanish vocabulary, grammar and conversation, with an introduction to Hispanic cultures.' },
+            { title: 'Technology', tag: 'Gr 7–8', description: 'Digital skills and safe, responsible behavior online.' },
+            { title: 'Study Hall', tag: 'Gr 7–8', description: 'A quiet period for homework and test study, with a teacher on hand to help.' },
+          ],
+        },
+        {
+          name: 'Fine Arts',
+          courses: [
+            { title: 'Art', tag: 'Gr 5–8', description: 'Drawing, painting, sculpture and digital art, with art history and chances to show work in school exhibitions and contests.' },
+            { title: 'Choir', tag: 'Gr 5–8', description: 'Vocal technique, music theory and choral music from many styles, performed at school concerts and community events.' },
+            { title: 'Band', tag: 'Gr 5–8', description: 'Listed with Choir as a Middle School music course. Students play in band concerts.' },
+          ],
+        },
+      ],
+    },
+    {
+      title: 'Upper School Courses',
+      grades: 'Grades 9 – 12',
+      teaser:
+        '91 courses in 12 subject areas on the school’s 2026-27 list, taught at College Prep, Honors and AP levels. They include 13 AP courses. A Bible course is required every year, and so is a half-credit writing or data course. Most descriptions come from the school’s 2024-25 curriculum guide, its newest.',
+      source: 'SouthLake Christian Academy — 2026-2027 Courses Offered',
+      sourceUrl: 'https://www.southlakechristian.org/fs/resource-manager/view/9b9c134a-1e9c-434c-8424-a576dd2628e6',
+      departments: [
+        {
+          name: 'Bible',
+          courses: [
+            { title: 'New Testament Survey', tag: 'Gr 9–10', description: 'Uses the book of Acts as the bridge from the Gospels to the letters, then gives a short overview of the rest of the New Testament.' },
+            { title: 'Old Testament Survey', tag: 'Gr 9–10', description: 'The story, history and main themes of the Old Testament, and how they point to the coming of Jesus Christ.' },
+            { title: 'Systematic Theology', tag: 'Gr 11–12', description: 'An introduction to the main Bible doctrines, drawing on Scripture, the creeds and the Heidelberg Catechism.' },
+            { title: 'Apologetics', tag: 'Gr 11–12', description: 'How to give reasons for the Christian faith and answer common objections to it.' },
+            { title: 'Theology of Religions', tag: 'Gr 11–12', description: 'A half-credit Bible course on the 2026-27 list for grades 11 and 12.' },
+          ],
+        },
+        {
+          name: 'English',
+          courses: [
+            { title: 'CP English I', tag: 'CP', description: 'Classic world literature, read in the light of a Christian worldview.' },
+            { title: 'H English I', tag: 'Honors', description: 'The honors world literature course, with more analysis of each author’s purpose and what the work means today.' },
+            { title: 'CP English II', tag: 'CP', description: 'A novels-based course in world literature from 1500 to the present, with writing for different audiences.' },
+            { title: 'H English II', tag: 'Honors', description: 'The honors version, with close reading and process writing in several styles.' },
+            { title: 'CP English III', tag: 'CP', description: 'American literature read in time order alongside American history, with vocabulary drawn from the texts.' },
+            { title: 'H English III', tag: 'Honors', description: 'American literature from the Colonial era to today, with analytical writing that prepares students for AP Literature.' },
+            { title: 'CP English IV', tag: 'CP', description: 'British literature, with close reading of how writers use language, structure and theme.' },
+            { title: 'H English IV', tag: 'Honors', description: 'The honors British literature course, built on careful reading and critical analysis.' },
+            { title: 'AP Language and Comp', tag: 'AP', description: 'A college-level course in rhetoric and writing for grade 11, built on analytical and argument essays that use evidence.' },
+            { title: 'AP Literature and Comp', tag: 'AP', description: 'College-level reading and analysis for grade 12, covering American and British works from the 16th to the 21st century.' },
+          ],
+        },
+        {
+          name: 'Writing / Math Foundations',
+          courses: [
+            { title: 'Composition I', tag: 'Gr 9', description: 'A required ninth-grade course in grammar and the basics of clear writing.' },
+            { title: 'Intro to Data Analysis', tag: 'Gr 10', description: 'An introduction to regression, probability and statistics.' },
+            { title: 'Expository Writing', tag: 'Gr 11', description: 'A required eleventh-grade writing course. AP Language students cover it in that course’s lab.' },
+            { title: 'Adv Comp and Public Speaking', tag: 'Gr 12', description: 'A required senior course in advanced writing and speaking, with a research project that uses academic databases.' },
+          ],
+        },
+        {
+          name: 'History',
+          courses: [
+            { title: 'CP World History I', tag: 'CP', description: 'World history taught in the context of a Biblical worldview.' },
+            { title: 'H World History I', tag: 'Honors', description: 'The honors course, using primary and secondary sources to build historical thinking skills.' },
+            { title: 'CP World History II', tag: 'CP', description: 'World history from the Enlightenment and the French Revolution to the 21st century.' },
+            { title: 'H World History II', tag: 'Honors', description: 'The honors course, with primary and secondary sources and a full overview of world history.' },
+            { title: 'CP US History', tag: 'CP', description: 'American history from European discovery through the Civil Rights Movement and the 1970s and 1980s.' },
+            { title: 'H US History', tag: 'Honors', description: 'American history from the age of exploration through the 2020 election, read against the Constitution.' },
+            { title: 'AP US History', tag: 'AP', description: 'A college-level course on the United States from the first European arrivals to the present.' },
+            { title: 'CP Government/Economics', tag: 'CP', description: 'United States government in the first half of the course and economics in the second.' },
+            { title: 'H Government/Economics', tag: 'Honors', description: 'The honors version of the government and economics course.' },
+            { title: 'AP Microeconomics', tag: 'AP', description: 'College-level economics on how consumers and producers make decisions and how product markets work.' },
+            { title: 'AP US Government/Politics', tag: 'AP', description: 'A college-level, non-partisan introduction to the ideas, institutions and policies of the U.S. political system.' },
+          ],
+        },
+        {
+          name: 'Math',
+          courses: [
+            { title: 'CP Algebra I', tag: 'CP', description: 'A first-year algebra course in writing, solving and graphing linear and quadratic equations.' },
+            { title: 'H Algebra I', tag: 'Honors', description: 'The Honors level of first-year algebra, on the 2026-27 list for grade 9.' },
+            { title: 'CP Geometry', tag: 'CP', description: 'Euclidean geometry: angles, parallel lines, triangles, polygons, circles and the Pythagorean Theorem.' },
+            { title: 'H Geometry', tag: 'Honors', description: 'The honors geometry course, open to ninth graders who meet the Algebra I grade requirement.' },
+            { title: 'CP Algebra II', tag: 'CP', description: 'Builds on Algebra I with quadratic, polynomial, rational, exponential and logarithmic functions.' },
+            { title: 'H Algebra II', tag: 'Honors', description: 'The honors version of Algebra II, covering the same families of functions.' },
+            { title: 'CP Algebra III with Trig', tag: 'CP', description: 'Goes deeper into Algebra II topics and introduces some precalculus ideas.' },
+            { title: 'H Algebra III with Trig', tag: 'Honors', description: 'The honors version of Algebra III with Trigonometry.' },
+            { title: 'CP Precalculus', tag: 'CP', description: 'A College Prep precalculus course on the 2026-27 list for grade 12.' },
+            { title: 'H Precalculus', tag: 'Honors', description: 'An Honors precalculus course on the 2026-27 list for grade 11.' },
+            { title: 'AP Precalculus', tag: 'AP', description: 'Prepares students for calculus, with problems worked in graphs, numbers, equations and words.' },
+            { title: 'AP Statistics', tag: 'AP', description: 'A college-level introduction to collecting, analyzing and drawing conclusions from data.' },
+            { title: 'AP Calculus BC', tag: 'AP', description: 'College-level calculus for grade 12, built around change, limits and the analysis of functions.' },
+            { title: 'H Calculus', tag: 'Honors', description: 'An Honors calculus course on the 2026-27 list for grade 12.' },
+          ],
+        },
+        {
+          name: 'Science',
+          courses: [
+            { title: 'CP Biology', tag: 'CP', description: 'The study of living things, from cells and genetics to body systems and ecosystems.' },
+            { title: 'H Biology', tag: 'Honors', description: 'The honors biology course, which adds photosynthesis and cellular respiration.' },
+            { title: 'CP Physical Science', tag: 'CP', description: 'An introduction to physics and chemistry that pairs theory with lab work.' },
+            { title: 'H Physical Science', tag: 'Honors', description: 'The honors version of the introduction to physics and chemistry.' },
+            { title: 'CP Chemistry', tag: 'CP', description: 'The makeup, structure and properties of matter, with lab experiments.' },
+            { title: 'H Chemistry', tag: 'Honors', description: 'The honors chemistry course. Tenth graders may take it while enrolled in Algebra II.' },
+            { title: 'CP Anatomy', tag: 'CP', description: 'The human body, from terms and tissues through eight body systems.' },
+            { title: 'H Anatomy and Physiology', tag: 'Honors', description: 'Human anatomy plus the physical and chemical processes that make the body work.' },
+            { title: 'CP Microbiology', tag: 'CP', description: 'The study of microorganisms and how they interact with their surroundings.' },
+            { title: 'H Microbiology', tag: 'Honors', description: 'The honors version of the microbiology course.' },
+            { title: 'AP Biology', tag: 'AP', description: 'Designed to match an introductory college biology course, with more depth than high school biology.' },
+            { title: 'AP Chemistry', tag: 'AP', description: 'Designed to match the general chemistry course usually taken in the first year of college.' },
+            { title: 'AP Physics', tag: 'AP', description: 'An algebra-based, college-level physics course built on hands-on investigations.' },
+          ],
+        },
+        {
+          name: 'World Language',
+          courses: [
+            { title: 'CP Spanish I', tag: 'CP', description: 'An introduction to Spanish: everyday vocabulary, basic grammar and culture.' },
+            { title: 'H Spanish I', tag: 'Honors', description: 'A faster introduction for students who plan to take advanced Spanish.' },
+            { title: 'CP Spanish II', tag: 'CP', description: 'Builds on Spanish I with new vocabulary and grammar such as the preterite tense.' },
+            { title: 'H Spanish II', tag: 'Honors', description: 'The honors second-year course for students who have shown strong skill in Spanish.' },
+            { title: 'CP Spanish III', tag: 'CP', description: 'Adds grammar such as preterite versus imperfect, with a look at Spanish-speaking countries.' },
+            { title: 'H Spanish III', tag: 'Honors', description: 'An advanced course that prepares students for Honors Spanish IV.' },
+            { title: 'H Spanish IV', tag: 'Honors', description: 'Advanced vocabulary and grammar, with an emphasis on culture.' },
+          ],
+        },
+        {
+          name: 'Health / PE',
+          courses: [
+            { title: 'Online Health', tag: 'Gr 9–10', description: 'A half-credit online course, usually taken in the summer before or during the sophomore year.' },
+            { title: 'PE-Athletics', tag: 'Gr 9–12', description: 'Physical Education credit earned by playing on a SouthLake Christian sports team.' },
+            { title: 'Weight Training I-III', tag: 'Gr 9–12', description: 'Sport-specific workouts in the weight room, with teaching on proper form.' },
+          ],
+        },
+        {
+          name: 'Electives',
+          courses: [
+            { title: 'Sports Medicine', tag: 'Gr 9–12', description: 'A half-credit elective open to all four grades. The school profile lists it as Sports Medicine with CPR.' },
+            { title: 'Contemporary Issues', tag: 'Gr 9–12', description: 'Current events in politics, society and culture, and how to judge news sources and spot bias.' },
+            { title: 'Cybersecurity', tag: 'Gr 9–12', description: 'How the Internet works, basic cryptography, common cyberattack methods and digital citizenship.' },
+            { title: 'Forensics', tag: 'Gr 9–12', description: 'Scientific investigation through fingerprints, fibers, ballistics and trace evidence.' },
+            { title: 'Intro to Engineering', tag: 'Gr 9–12', description: 'A first look at the major engineering fields, from energy and power to materials and structures.' },
+            { title: 'Money Management', tag: 'Gr 9–12', description: 'Taxes and pay stubs, saving, credit, budgeting and the basics of investing.' },
+            { title: 'Academic Test Prep', tag: 'Gr 9–12', description: 'A half-credit elective on the 2026-27 list, open to all four grades.' },
+            { title: 'Intro to AI', tag: 'Gr 9–12', description: 'A half-credit elective on the 2026-27 list, open to all four grades.' },
+            { title: 'AP Psychology', tag: 'AP', description: 'A college-level introduction to the scientific study of behavior and mental processes, for grades 11 and 12.' },
+            { title: 'AP Human Geography', tag: 'AP', description: 'A full-credit AP course on the 2026-27 list for grades 11 and 12.' },
+            { title: 'Intro to Robotics', tag: 'Gr 11', description: 'A project-based course in mechanical design, electronics and programming for robots.' },
+            { title: 'Intro to Statistics', tag: 'Gr 11–12', description: 'Tools for analyzing real-world data, including surveys, simulations and predictions from samples.' },
+          ],
+        },
+        {
+          name: 'Performing Arts',
+          courses: [
+            { title: 'Chapel Band I-IV', tag: 'Gr 9–12', description: 'Students learn to lead worship music: singing, playing, running live sound and leading chapel services.' },
+            { title: 'Concert Choir I-IV', tag: 'Gr 9–12', description: 'Sight-reading, music theory, healthy singing and choral performance, with concerts and competitions.' },
+            { title: 'Symphonic Band I-IV', tag: 'Gr 9–12', description: 'Combines concert band and orchestra instruments. Students read music and play in concerts and competitions.' },
+            { title: 'Theater', tag: 'Gr 9–12', description: 'A half-credit performing arts course open to all four grades.' },
+          ],
+        },
+        {
+          name: 'Visual Arts',
+          courses: [
+            { title: 'Art Foundations', tag: 'Gr 9–12', description: 'The principles and elements of art in mixed media, with a first portfolio and school art exhibits.' },
+            { title: 'Basic Acrylic Painting', tag: 'Gr 9–12', description: 'Basic painting skills in acrylic, with color theory, composition and still-life work.' },
+            { title: 'Basic Drawing', tag: 'Gr 9–12', description: 'Drawing and shading from observation, with color theory and composition.' },
+            { title: 'GD - Illustrator', tag: 'Gr 9–12', description: 'Digital design in Adobe Illustrator: illustrations, logos and other custom artwork.' },
+            { title: 'GD - Photoshop', tag: 'Gr 9–12', description: 'Graphic design and photo editing in Adobe Photoshop, taught from the beginning.' },
+            { title: 'Photography I-IV', tag: 'Gr 9–12', description: 'Camera operation, composition and lighting, with work shown in school art exhibits.' },
+            { title: 'Yearbook I-IV', tag: 'Gr 9–12', description: 'Students design pages, write copy, take photographs and produce the school yearbook.' },
+          ],
+        },
+        {
+          name: 'Arts Appreciation',
+          courses: [
+            { title: 'Philosophy of Film', tag: 'Gr 9–12', description: 'Students watch and discuss films to explore philosophy from a Christian point of view.' },
+          ],
+        },
+      ],
+    },
+  ],
+}
+
 const OFFERINGS: Record<string, CourseOfferings> = {
   'providence-day': PROVIDENCE_DAY,
   'carmel-christian': CARMEL_CHRISTIAN,
@@ -9212,6 +9468,7 @@ const OFFERINGS: Record<string, CourseOfferings> = {
   'gaston-day': GASTON_DAY,
   'trinity-episcopal': TRINITY_EPISCOPAL,
   'charlotte-prep': CHARLOTTE_PREP,
+  'southlake-christian': SOUTHLAKE_CHRISTIAN,
 }
 
 /* ---------------------------------------------------------- translations -- */

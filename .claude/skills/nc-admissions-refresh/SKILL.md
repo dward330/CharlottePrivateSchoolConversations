@@ -177,7 +177,7 @@ see METHOD §1b.)
 
 ## Step 4 — Sweep every school in scope × 6
 
-All 11 schools by default (66 pairs); 6 for one named school.
+All 12 schools by default (72 pairs); 6 for one named school.
 
 - Use the exact strings: METHOD §3.1 for the institutions, §3.2 for the schools
   (use the exact string from the live list: `Carmel Christian School` as of 2026-12-01; it

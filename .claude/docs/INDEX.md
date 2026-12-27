@@ -18,6 +18,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Gaston Day School](admissions/gaston-day.md) — 1 docs
 - [Hickory Grove Christian School](admissions/hickory-grove-christian.md) — 4 docs
 - [Providence Day School](admissions/providence-day.md) — 3 docs
+- [SouthLake Christian Academy](admissions/southlake-christian.md) — 1 docs
 - [Trinity Episcopal School](admissions/trinity-episcopal.md) — 2 docs
 
 ### After School (`after-school/`)
@@ -33,6 +34,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Gaston Day School](after-school/gaston-day.md) — 1 docs
 - [Hickory Grove Christian School](after-school/hickory-grove-christian.md) — 1 docs
 - [Providence Day School](after-school/providence-day.md) — 7 docs
+- [SouthLake Christian Academy](after-school/southlake-christian.md) — 1 docs
 - [Trinity Episcopal School](after-school/trinity-episcopal.md) — 1 docs
 
 ### College Support (`college-support/`)
@@ -48,6 +50,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Gaston Day School](college-support/gaston-day.md) — 2 docs
 - [Hickory Grove Christian School](college-support/hickory-grove-christian.md) — 3 docs
 - [Providence Day School](college-support/providence-day.md) — 13 docs
+- [SouthLake Christian Academy](college-support/southlake-christian.md) — 2 docs
 
 ### Course Offerings (`course-offerings/`)
 
@@ -63,6 +66,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Gaston Day School](course-offerings/gaston-day.md) — 1 docs
 - [Hickory Grove Christian School](course-offerings/hickory-grove-christian.md) — 3 docs
 - [Providence Day School](course-offerings/providence-day.md) — 4 docs
+- [SouthLake Christian Academy](course-offerings/southlake-christian.md) — 1 docs
 - [Trinity Episcopal School](course-offerings/trinity-episcopal.md) — 2 docs
 
 ### Faith & Spiritual Life (`faith-spiritual-life/`)
@@ -88,6 +92,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Gaston Day School](financial-aid-tuition/gaston-day.md) — 1 docs
 - [Hickory Grove Christian School](financial-aid-tuition/hickory-grove-christian.md) — 1 docs
 - [Providence Day School](financial-aid-tuition/providence-day.md) — 3 docs
+- [SouthLake Christian Academy](financial-aid-tuition/southlake-christian.md) — 1 docs
 - [Trinity Episcopal School](financial-aid-tuition/trinity-episcopal.md) — 4 docs
 
 ### High School Placement (`high-school-placement/`)
@@ -127,6 +132,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Gaston Day School](read-reviews/gaston-day.md) — 1 docs
 - [Hickory Grove Christian School](read-reviews/hickory-grove-christian.md) — 1 docs
 - [Providence Day School](read-reviews/providence-day.md) — 1 docs
+- [SouthLake Christian Academy](read-reviews/southlake-christian.md) — 1 docs
 - [Trinity Episcopal School](read-reviews/trinity-episcopal.md) — 1 docs
 
 ### School at a Glance (`school-at-a-glance/`)
@@ -143,6 +149,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Gaston Day School](school-at-a-glance/gaston-day.md) — 1 docs
 - [Hickory Grove Christian School](school-at-a-glance/hickory-grove-christian.md) — 1 docs
 - [Providence Day School](school-at-a-glance/providence-day.md) — 1 docs
+- [SouthLake Christian Academy](school-at-a-glance/southlake-christian.md) — 1 docs
 - [Trinity Episcopal School](school-at-a-glance/trinity-episcopal.md) — 1 docs
 
 ### Sports (`sports/`)
@@ -159,6 +166,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Gaston Day School](sports/gaston-day.md) — 5 docs
 - [Hickory Grove Christian School](sports/hickory-grove-christian.md) — 6 docs
 - [Providence Day School](sports/providence-day.md) — 22 docs
+- [SouthLake Christian Academy](sports/southlake-christian.md) — 4 docs
 - [Trinity Episcopal School](sports/trinity-episcopal.md) — 2 docs
 
 ### Student Clubs (`student-clubs/`)
@@ -175,6 +183,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Gaston Day School](student-clubs/gaston-day.md) — 2 docs
 - [Hickory Grove Christian School](student-clubs/hickory-grove-christian.md) — 1 docs
 - [Providence Day School](student-clubs/providence-day.md) — 10 docs
+- [SouthLake Christian Academy](student-clubs/southlake-christian.md) — 1 docs
 - [Trinity Episcopal School](student-clubs/trinity-episcopal.md) — 4 docs
 
 ### Summer Programs (`summer-programs/`)
@@ -190,6 +199,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Gaston Day School](summer-programs/gaston-day.md) — 1 docs
 - [Hickory Grove Christian School](summer-programs/hickory-grove-christian.md) — 1 docs
 - [Providence Day School](summer-programs/providence-day.md) — 3 docs
+- [SouthLake Christian Academy](summer-programs/southlake-christian.md) — 1 docs
 - [Trinity Episcopal School](summer-programs/trinity-episcopal.md) — 2 docs
 
 ### The Arts (`the-arts/`)
@@ -206,6 +216,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Gaston Day School](the-arts/gaston-day.md) — 1 docs
 - [Hickory Grove Christian School](the-arts/hickory-grove-christian.md) — 3 docs
 - [Providence Day School](the-arts/providence-day.md) — 8 docs
+- [SouthLake Christian Academy](the-arts/southlake-christian.md) — 1 docs
 - [Trinity Episcopal School](the-arts/trinity-episcopal.md) — 2 docs
 
 ### Transportation & Carpool (`transportation/`)
@@ -219,4 +230,4 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 
 
 ## Data layer
-- `src/data/schools.json` — 634 documents across 16 topics and 13 schools.
+- `src/data/schools.json` — 649 documents across 16 topics and 14 schools.

@@ -13,6 +13,7 @@
         "covenant-day:guideYear",
         "davidson-day:guideYear",
         "carmel-christian:guideYear",
+        "southlake-christian:guideYear",
         "trinity-episcopal:guideYear",
         "charlotte-prep:guideYear"
       ]
@@ -29,6 +30,7 @@
         "covenant-day:divisions[2].title",
         "davidson-day:divisions[0].title",
         "carmel-christian:divisions[2].title",
+        "southlake-christian:divisions[0].title",
         "trinity-episcopal:divisions[0].title",
         "charlotte-prep:divisions[1].title"
       ]
@@ -61,6 +63,8 @@
       "at": [
         "providence-day:divisions[0].departments[0].name",
         "carmel-christian:divisions[2].departments[0].name",
+        "southlake-christian:divisions[0].departments[0].name",
+        "southlake-christian:divisions[1].departments[0].name",
         "trinity-episcopal:divisions[0].departments[0].name"
       ]
     },
@@ -83,7 +87,10 @@
         "carmel-christian:divisions[1].departments[2].name",
         "carmel-christian:divisions[2].departments[0].courses[1].title",
         "hickory-grove-christian:divisions[0].departments[2].name",
-        "hickory-grove-christian:divisions[1].departments[3].name"
+        "hickory-grove-christian:divisions[1].departments[3].name",
+        "southlake-christian:divisions[0].departments[0].courses[1].title",
+        "southlake-christian:divisions[1].departments[0].courses[6].title",
+        "southlake-christian:divisions[2].departments[4].name"
       ]
     },
     {
@@ -188,6 +195,7 @@
         "hickory-grove-christian:divisions[1].departments[4].name",
         "gaston-day:divisions[0].departments[0].courses[1].title",
         "gaston-day:divisions[1].departments[2].name",
+        "southlake-christian:divisions[2].departments[5].name",
         "trinity-episcopal:divisions[1].departments[3].courses[1].title"
       ]
     },
@@ -229,6 +237,7 @@
         "hickory-grove-christian:divisions[0].departments[4].name",
         "gaston-day:divisions[0].departments[0].courses[3].title",
         "gaston-day:divisions[1].departments[3].name",
+        "southlake-christian:divisions[1].departments[0].courses[11].title",
         "trinity-episcopal:divisions[1].departments[2].name"
       ]
     },
@@ -250,6 +259,7 @@
         "cannon:divisions[0].departments[1].name",
         "covenant-day:divisions[0].departments[5].name",
         "gaston-day:divisions[1].departments[4].name",
+        "southlake-christian:divisions[2].departments[6].name",
         "trinity-episcopal:divisions[1].departments[1].name"
       ]
     },
@@ -316,6 +326,7 @@
         "carmel-christian:divisions[2].departments[1].courses[0].title",
         "hickory-grove-christian:divisions[1].departments[6].name",
         "gaston-day:divisions[0].departments[1].courses[1].title",
+        "southlake-christian:divisions[1].departments[1].courses[0].title",
         "trinity-episcopal:divisions[1].departments[4].courses[11].title",
         "charlotte-prep:divisions[0].departments[2].courses[1].title",
         "charlotte-prep:divisions[1].departments[2].courses[2].title"
@@ -338,6 +349,7 @@
         "cannon:divisions[0].departments[2].courses[1].title",
         "covenant-day:divisions[2].departments[7].courses[1].title",
         "carmel-christian:divisions[2].departments[1].courses[3].title",
+        "southlake-christian:divisions[0].departments[1].courses[2].title",
         "trinity-episcopal:divisions[0].departments[1].courses[4].title",
         "charlotte-prep:divisions[0].departments[2].courses[0].title",
         "charlotte-prep:divisions[1].departments[2].courses[0].title"
@@ -480,7 +492,8 @@
         "providence-day:divisions[0].departments[2].courses[9].title",
         "charlotte-latin:divisions[0].departments[2].courses[4].title",
         "cannon:divisions[0].departments[3].courses[2].title",
-        "covenant-day:divisions[2].departments[7].courses[5].title"
+        "covenant-day:divisions[2].departments[7].courses[5].title",
+        "southlake-christian:divisions[0].departments[1].courses[1].title"
       ]
     },
     {
@@ -504,6 +517,7 @@
         "carmel-christian:divisions[1].title",
         "hickory-grove-christian:divisions[1].title",
         "gaston-day:divisions[0].title",
+        "southlake-christian:divisions[1].title",
         "trinity-episcopal:divisions[1].title",
         "charlotte-prep:divisions[2].title"
       ]
@@ -546,7 +560,8 @@
         "hickory-grove-christian:divisions[0].departments[1].name",
         "hickory-grove-christian:divisions[1].departments[1].name",
         "gaston-day:divisions[0].departments[0].courses[0].title",
-        "gaston-day:divisions[1].departments[0].name"
+        "gaston-day:divisions[1].departments[0].name",
+        "southlake-christian:divisions[2].departments[1].name"
       ]
     },
     {
@@ -615,6 +630,7 @@
         "hickory-grove-christian:divisions[1].departments[6].courses[0].tag",
         "hickory-grove-christian:divisions[1].departments[6].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[8].courses[0].tag",
+        "southlake-christian:divisions[1].departments[0].courses[12].tag",
         "trinity-episcopal:divisions[1].departments[0].courses[0].tag",
         "trinity-episcopal:divisions[1].departments[2].courses[0].tag",
         "trinity-episcopal:divisions[1].departments[4].courses[0].tag",
@@ -683,6 +699,7 @@
         "hickory-grove-christian:divisions[1].departments[2].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[3].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[4].courses[1].tag",
+        "southlake-christian:divisions[1].departments[0].courses[7].tag",
         "trinity-episcopal:divisions[1].departments[0].courses[1].tag",
         "trinity-episcopal:divisions[1].departments[0].courses[2].tag",
         "trinity-episcopal:divisions[1].departments[2].courses[1].tag",
@@ -760,6 +777,7 @@
         "hickory-grove-christian:divisions[1].departments[3].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[4].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[8].courses[4].tag",
+        "southlake-christian:divisions[1].departments[0].courses[8].tag",
         "trinity-episcopal:divisions[1].departments[0].courses[3].tag",
         "trinity-episcopal:divisions[1].departments[0].courses[4].tag",
         "trinity-episcopal:divisions[1].departments[0].courses[5].tag",
@@ -1007,6 +1025,9 @@
         "hickory-grove-christian:divisions[1].departments[8].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[8].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[8].courses[3].tag",
+        "southlake-christian:divisions[1].departments[0].courses[13].tag",
+        "southlake-christian:divisions[1].departments[0].courses[14].tag",
+        "southlake-christian:divisions[1].departments[0].courses[15].tag",
         "trinity-episcopal:divisions[1].departments[4].courses[10].tag",
         "trinity-episcopal:divisions[1].departments[5].courses[1].tag",
         "charlotte-prep:divisions[2].departments[2].courses[2].tag"
@@ -1291,7 +1312,8 @@
         "providence-day:divisions[2].departments[1].name",
         "charlotte-latin:divisions[1].departments[1].name",
         "charlotte-latin:divisions[2].departments[1].name",
-        "hickory-grove-christian:divisions[1].departments[2].name"
+        "hickory-grove-christian:divisions[1].departments[2].name",
+        "southlake-christian:divisions[2].departments[3].name"
       ]
     },
     {
@@ -1477,6 +1499,8 @@
         "carmel-christian:divisions[1].departments[8].courses[4].tag",
         "carmel-christian:divisions[1].departments[8].courses[11].tag",
         "hickory-grove-christian:divisions[1].departments[7].courses[0].tag",
+        "southlake-christian:divisions[1].departments[0].courses[5].tag",
+        "southlake-christian:divisions[1].departments[0].courses[10].tag",
         "trinity-episcopal:divisions[1].departments[3].courses[0].tag",
         "trinity-episcopal:divisions[1].departments[3].courses[1].tag",
         "trinity-episcopal:divisions[1].departments[4].courses[9].tag",
@@ -1985,7 +2009,8 @@
         "cannon:divisions[2].title",
         "davidson-day:divisions[2].title",
         "hickory-grove-christian:divisions[0].title",
-        "gaston-day:divisions[1].title"
+        "gaston-day:divisions[1].title",
+        "southlake-christian:divisions[2].title"
       ]
     },
     {
@@ -1999,7 +2024,8 @@
         "cannon:divisions[2].grades",
         "davidson-day:divisions[2].grades",
         "hickory-grove-christian:divisions[0].grades",
-        "gaston-day:divisions[1].grades"
+        "gaston-day:divisions[1].grades",
+        "southlake-christian:divisions[2].grades"
       ]
     },
     {
@@ -2037,7 +2063,8 @@
         "davidson-day:divisions[2].departments[2].courses[0].tag",
         "davidson-day:divisions[2].departments[3].courses[0].tag",
         "carmel-christian:divisions[0].departments[0].courses[0].tag",
-        "hickory-grove-christian:divisions[0].departments[2].courses[0].tag"
+        "hickory-grove-christian:divisions[0].departments[2].courses[0].tag",
+        "southlake-christian:divisions[2].departments[2].courses[0].tag"
       ]
     },
     {
@@ -2072,7 +2099,8 @@
         "davidson-day:divisions[2].departments[0].courses[2].tag",
         "davidson-day:divisions[2].departments[2].courses[2].tag",
         "davidson-day:divisions[2].departments[3].courses[4].tag",
-        "carmel-christian:divisions[0].departments[0].courses[1].tag"
+        "carmel-christian:divisions[0].departments[0].courses[1].tag",
+        "southlake-christian:divisions[2].departments[2].courses[1].tag"
       ]
     },
     {
@@ -2484,7 +2512,20 @@
         "gaston-day:divisions[1].departments[1].courses[7].tag",
         "gaston-day:divisions[1].departments[1].courses[8].tag",
         "gaston-day:divisions[1].departments[2].courses[4].tag",
-        "gaston-day:divisions[1].departments[7].courses[0].tag"
+        "gaston-day:divisions[1].departments[7].courses[0].tag",
+        "southlake-christian:divisions[2].departments[1].courses[8].tag",
+        "southlake-christian:divisions[2].departments[1].courses[9].tag",
+        "southlake-christian:divisions[2].departments[3].courses[6].tag",
+        "southlake-christian:divisions[2].departments[3].courses[9].tag",
+        "southlake-christian:divisions[2].departments[3].courses[10].tag",
+        "southlake-christian:divisions[2].departments[4].courses[10].tag",
+        "southlake-christian:divisions[2].departments[4].courses[11].tag",
+        "southlake-christian:divisions[2].departments[4].courses[12].tag",
+        "southlake-christian:divisions[2].departments[5].courses[10].tag",
+        "southlake-christian:divisions[2].departments[5].courses[11].tag",
+        "southlake-christian:divisions[2].departments[5].courses[12].tag",
+        "southlake-christian:divisions[2].departments[8].courses[8].tag",
+        "southlake-christian:divisions[2].departments[8].courses[9].tag"
       ]
     },
     {
@@ -2642,7 +2683,8 @@
       "at": [
         "providence-day:divisions[2].departments[1].courses[7].title",
         "charlotte-country-day:divisions[2].departments[3].courses[9].title",
-        "carmel-christian:divisions[0].departments[4].courses[10].title"
+        "carmel-christian:divisions[0].departments[4].courses[10].title",
+        "southlake-christian:divisions[2].departments[8].courses[9].title"
       ]
     },
     {
@@ -2657,7 +2699,8 @@
       "of": "c31432f6",
       "at": [
         "providence-day:divisions[2].departments[1].courses[8].title",
-        "davidson-day:divisions[2].departments[2].courses[7].title"
+        "davidson-day:divisions[2].departments[2].courses[7].title",
+        "southlake-christian:divisions[2].departments[3].courses[9].title"
       ]
     },
     {
@@ -2690,7 +2733,8 @@
         "charlotte-country-day:divisions[2].departments[3].courses[7].title",
         "covenant-day:divisions[0].departments[3].courses[10].title",
         "davidson-day:divisions[2].departments[2].courses[9].title",
-        "carmel-christian:divisions[0].departments[4].courses[11].title"
+        "carmel-christian:divisions[0].departments[4].courses[11].title",
+        "southlake-christian:divisions[2].departments[8].courses[8].title"
       ]
     },
     {
@@ -3100,7 +3144,8 @@
         "providence-day:divisions[2].departments[2].courses[14].title",
         "charlotte-country-day:divisions[2].departments[1].courses[14].title",
         "covenant-day:divisions[0].departments[1].courses[11].title",
-        "davidson-day:divisions[2].departments[1].courses[10].title"
+        "davidson-day:divisions[2].departments[1].courses[10].title",
+        "southlake-christian:divisions[2].departments[4].courses[12].title"
       ]
     },
     {
@@ -3118,7 +3163,8 @@
         "charlotte-country-day:divisions[2].departments[1].courses[11].title",
         "covenant-day:divisions[0].departments[1].courses[12].title",
         "davidson-day:divisions[2].departments[1].courses[12].title",
-        "carmel-christian:divisions[0].departments[2].courses[14].title"
+        "carmel-christian:divisions[0].departments[2].courses[14].title",
+        "southlake-christian:divisions[2].departments[4].courses[11].title"
       ]
     },
     {
@@ -3446,7 +3492,8 @@
         "charlotte-country-day:divisions[2].departments[2].courses[2].title",
         "covenant-day:divisions[0].departments[2].courses[8].title",
         "davidson-day:divisions[2].departments[3].courses[9].title",
-        "carmel-christian:divisions[0].departments[3].courses[11].title"
+        "carmel-christian:divisions[0].departments[3].courses[11].title",
+        "southlake-christian:divisions[2].departments[5].courses[10].title"
       ]
     },
     {
@@ -3463,7 +3510,8 @@
         "providence-day:divisions[2].departments[3].courses[16].title",
         "charlotte-country-day:divisions[2].departments[2].courses[12].title",
         "covenant-day:divisions[0].departments[2].courses[9].title",
-        "davidson-day:divisions[2].departments[3].courses[6].title"
+        "davidson-day:divisions[2].departments[3].courses[6].title",
+        "southlake-christian:divisions[2].departments[5].courses[11].title"
       ]
     },
     {
@@ -3786,7 +3834,8 @@
         "carmel-christian:divisions[0].departments[0].courses[3].tag",
         "hickory-grove-christian:divisions[0].departments[0].courses[8].tag",
         "hickory-grove-christian:divisions[0].departments[6].courses[3].tag",
-        "hickory-grove-christian:divisions[0].departments[11].courses[11].tag"
+        "hickory-grove-christian:divisions[0].departments[11].courses[11].tag",
+        "southlake-christian:divisions[2].departments[2].courses[3].tag"
       ]
     },
     {
@@ -4071,6 +4120,7 @@
         "providence-day:divisions[2].departments[7].name",
         "charlotte-latin:divisions[2].departments[9].name",
         "hickory-grove-christian:divisions[0].departments[6].name",
+        "southlake-christian:divisions[2].departments[10].name",
         "trinity-episcopal:divisions[0].departments[1].courses[3].title"
       ]
     },
@@ -4251,7 +4301,8 @@
       "at": [
         "providence-day:divisions[2].departments[8].name",
         "charlotte-latin:divisions[2].departments[8].name",
-        "hickory-grove-christian:divisions[0].departments[7].name"
+        "hickory-grove-christian:divisions[0].departments[7].name",
+        "southlake-christian:divisions[2].departments[9].name"
       ]
     },
     {
@@ -4263,7 +4314,8 @@
         "charlotte-country-day:divisions[1].departments[4].courses[1].title",
         "covenant-day:divisions[1].departments[3].courses[2].title",
         "gaston-day:divisions[0].departments[1].courses[4].title",
-        "gaston-day:divisions[1].departments[5].courses[0].title"
+        "gaston-day:divisions[1].departments[5].courses[0].title",
+        "southlake-christian:divisions[1].departments[1].courses[2].title"
       ]
     },
     {
@@ -4725,7 +4777,30 @@
         "gaston-day:divisions[1].departments[5].courses[4].tag",
         "gaston-day:divisions[1].departments[7].courses[1].tag",
         "gaston-day:divisions[1].departments[7].courses[2].tag",
-        "gaston-day:divisions[1].departments[7].courses[4].tag"
+        "gaston-day:divisions[1].departments[7].courses[4].tag",
+        "southlake-christian:divisions[2].departments[1].courses[1].tag",
+        "southlake-christian:divisions[2].departments[1].courses[3].tag",
+        "southlake-christian:divisions[2].departments[1].courses[5].tag",
+        "southlake-christian:divisions[2].departments[1].courses[7].tag",
+        "southlake-christian:divisions[2].departments[3].courses[1].tag",
+        "southlake-christian:divisions[2].departments[3].courses[3].tag",
+        "southlake-christian:divisions[2].departments[3].courses[5].tag",
+        "southlake-christian:divisions[2].departments[3].courses[8].tag",
+        "southlake-christian:divisions[2].departments[4].courses[1].tag",
+        "southlake-christian:divisions[2].departments[4].courses[3].tag",
+        "southlake-christian:divisions[2].departments[4].courses[5].tag",
+        "southlake-christian:divisions[2].departments[4].courses[7].tag",
+        "southlake-christian:divisions[2].departments[4].courses[9].tag",
+        "southlake-christian:divisions[2].departments[4].courses[13].tag",
+        "southlake-christian:divisions[2].departments[5].courses[1].tag",
+        "southlake-christian:divisions[2].departments[5].courses[3].tag",
+        "southlake-christian:divisions[2].departments[5].courses[5].tag",
+        "southlake-christian:divisions[2].departments[5].courses[7].tag",
+        "southlake-christian:divisions[2].departments[5].courses[9].tag",
+        "southlake-christian:divisions[2].departments[6].courses[1].tag",
+        "southlake-christian:divisions[2].departments[6].courses[3].tag",
+        "southlake-christian:divisions[2].departments[6].courses[5].tag",
+        "southlake-christian:divisions[2].departments[6].courses[6].tag"
       ]
     },
     {
@@ -4942,7 +5017,11 @@
         "hickory-grove-christian:divisions[0].departments[6].courses[6].tag",
         "hickory-grove-christian:divisions[0].departments[7].courses[6].tag",
         "hickory-grove-christian:divisions[0].departments[8].courses[5].tag",
-        "hickory-grove-christian:divisions[0].departments[8].courses[6].tag"
+        "hickory-grove-christian:divisions[0].departments[8].courses[6].tag",
+        "southlake-christian:divisions[2].departments[0].courses[2].tag",
+        "southlake-christian:divisions[2].departments[0].courses[3].tag",
+        "southlake-christian:divisions[2].departments[0].courses[4].tag",
+        "southlake-christian:divisions[2].departments[8].courses[11].tag"
       ]
     },
     {
@@ -5122,6 +5201,8 @@
         "covenant-day:divisions[2].departments[6].courses[3].tag",
         "covenant-day:divisions[2].departments[6].courses[4].tag",
         "davidson-day:divisions[1].departments[0].courses[0].tag",
+        "southlake-christian:divisions[1].departments[0].courses[4].tag",
+        "southlake-christian:divisions[1].departments[0].courses[9].tag",
         "trinity-episcopal:divisions[0].departments[2].courses[2].tag"
       ]
     },
@@ -5240,6 +5321,7 @@
         "charlotte-country-day:divisions[1].departments[0].courses[3].title",
         "cannon:divisions[1].departments[1].courses[1].title",
         "carmel-christian:divisions[1].departments[2].courses[3].title",
+        "southlake-christian:divisions[1].departments[0].courses[7].title",
         "trinity-episcopal:divisions[1].departments[0].courses[1].title"
       ]
     },
@@ -5454,7 +5536,8 @@
         "covenant-day:divisions[1].departments[3].name",
         "carmel-christian:divisions[0].departments[8].name",
         "hickory-grove-christian:divisions[0].departments[11].name",
-        "gaston-day:divisions[1].departments[7].name"
+        "gaston-day:divisions[1].departments[7].name",
+        "southlake-christian:divisions[2].departments[8].name"
       ]
     },
     {
@@ -5594,7 +5677,9 @@
         "cannon:divisions[2].departments[0].courses[3].tag",
         "davidson-day:divisions[2].departments[3].courses[7].tag",
         "davidson-day:divisions[2].departments[8].courses[5].tag",
-        "carmel-christian:divisions[0].departments[0].courses[2].tag"
+        "carmel-christian:divisions[0].departments[0].courses[2].tag",
+        "southlake-christian:divisions[2].departments[2].courses[2].tag",
+        "southlake-christian:divisions[2].departments[8].courses[10].tag"
       ]
     },
     {
@@ -7083,7 +7168,8 @@
       "of": "1a6fcf80",
       "at": [
         "charlotte-christian:divisions[0].grades",
-        "charlotte-country-day:divisions[0].grades"
+        "charlotte-country-day:divisions[0].grades",
+        "southlake-christian:divisions[0].grades"
       ]
     },
     {
@@ -7122,7 +7208,10 @@
         "carmel-christian:divisions[1].departments[0].name",
         "carmel-christian:divisions[2].departments[0].courses[0].title",
         "hickory-grove-christian:divisions[0].departments[0].name",
-        "hickory-grove-christian:divisions[1].departments[0].name"
+        "hickory-grove-christian:divisions[1].departments[0].name",
+        "southlake-christian:divisions[0].departments[0].courses[2].title",
+        "southlake-christian:divisions[1].departments[0].courses[0].title",
+        "southlake-christian:divisions[2].departments[0].name"
       ]
     },
     {
@@ -7194,7 +7283,15 @@
         "charlotte-country-day:divisions[0].departments[0].courses[4].tag",
         "charlotte-country-day:divisions[0].departments[1].courses[0].tag",
         "charlotte-country-day:divisions[0].departments[2].courses[2].tag",
-        "charlotte-country-day:divisions[0].departments[2].courses[3].tag"
+        "charlotte-country-day:divisions[0].departments[2].courses[3].tag",
+        "southlake-christian:divisions[0].departments[0].courses[0].tag",
+        "southlake-christian:divisions[0].departments[0].courses[1].tag",
+        "southlake-christian:divisions[0].departments[0].courses[2].tag",
+        "southlake-christian:divisions[0].departments[1].courses[0].tag",
+        "southlake-christian:divisions[0].departments[1].courses[1].tag",
+        "southlake-christian:divisions[0].departments[1].courses[2].tag",
+        "southlake-christian:divisions[0].departments[1].courses[3].tag",
+        "southlake-christian:divisions[0].departments[1].courses[4].tag"
       ]
     },
     {
@@ -7208,7 +7305,8 @@
       "t": "Writing",
       "of": "3c4e7def",
       "at": [
-        "charlotte-christian:divisions[0].departments[1].courses[1].title"
+        "charlotte-christian:divisions[0].departments[1].courses[1].title",
+        "southlake-christian:divisions[1].departments[0].courses[2].title"
       ]
     },
     {
@@ -7295,6 +7393,7 @@
         "charlotte-christian:divisions[0].departments[2].courses[5].title",
         "cannon:divisions[0].departments[3].courses[0].title",
         "hickory-grove-christian:divisions[0].departments[9].name",
+        "southlake-christian:divisions[1].departments[0].courses[14].title",
         "charlotte-prep:divisions[0].departments[2].courses[4].title"
       ]
     },
@@ -7314,6 +7413,7 @@
         "cannon:divisions[1].grades",
         "davidson-day:divisions[1].grades",
         "gaston-day:divisions[0].grades",
+        "southlake-christian:divisions[1].grades",
         "charlotte-prep:divisions[2].grades"
       ]
     },
@@ -7653,6 +7753,14 @@
         "gaston-day:divisions[0].departments[0].courses[2].tag",
         "gaston-day:divisions[0].departments[0].courses[3].tag",
         "gaston-day:divisions[0].departments[0].courses[4].tag",
+        "southlake-christian:divisions[1].departments[0].courses[0].tag",
+        "southlake-christian:divisions[1].departments[0].courses[1].tag",
+        "southlake-christian:divisions[1].departments[0].courses[2].tag",
+        "southlake-christian:divisions[1].departments[0].courses[6].tag",
+        "southlake-christian:divisions[1].departments[0].courses[11].tag",
+        "southlake-christian:divisions[1].departments[1].courses[0].tag",
+        "southlake-christian:divisions[1].departments[1].courses[1].tag",
+        "southlake-christian:divisions[1].departments[1].courses[2].tag",
         "charlotte-prep:divisions[2].departments[0].courses[0].tag",
         "charlotte-prep:divisions[2].departments[0].courses[3].tag",
         "charlotte-prep:divisions[2].departments[0].courses[4].tag",
@@ -7728,7 +7836,8 @@
       "of": "6b2cd411",
       "at": [
         "charlotte-christian:divisions[2].departments[0].courses[0].title",
-        "covenant-day:divisions[0].departments[4].courses[0].title"
+        "covenant-day:divisions[0].departments[4].courses[0].title",
+        "southlake-christian:divisions[2].departments[0].courses[1].title"
       ]
     },
     {
@@ -7743,7 +7852,8 @@
       "of": "15a0fcf0",
       "at": [
         "charlotte-christian:divisions[2].departments[0].courses[1].title",
-        "covenant-day:divisions[0].departments[4].courses[1].title"
+        "covenant-day:divisions[0].departments[4].courses[1].title",
+        "southlake-christian:divisions[2].departments[0].courses[0].title"
       ]
     },
     {
@@ -8929,7 +9039,8 @@
         "charlotte-country-day:divisions[1].departments[4].name",
         "charlotte-country-day:divisions[2].departments[5].name",
         "covenant-day:divisions[0].departments[6].name",
-        "gaston-day:divisions[1].departments[5].name"
+        "gaston-day:divisions[1].departments[5].name",
+        "southlake-christian:divisions[1].departments[1].name"
       ]
     },
     {
@@ -9136,7 +9247,8 @@
         "charlotte-country-day:divisions[1].departments[4].courses[2].title",
         "covenant-day:divisions[0].departments[6].courses[0].title",
         "covenant-day:divisions[1].departments[3].courses[5].title",
-        "hickory-grove-christian:divisions[1].departments[6].courses[5].title"
+        "hickory-grove-christian:divisions[1].departments[6].courses[5].title",
+        "southlake-christian:divisions[1].departments[1].courses[1].title"
       ]
     },
     {
@@ -9862,7 +9974,8 @@
       "of": "7e263085",
       "at": [
         "charlotte-catholic:divisions[0].departments[1].courses[3].title",
-        "carmel-christian:divisions[1].departments[8].courses[11].title"
+        "carmel-christian:divisions[1].departments[8].courses[11].title",
+        "southlake-christian:divisions[1].departments[0].courses[15].title"
       ]
     },
     {
@@ -10848,7 +10961,8 @@
       "t": "Sports Medicine",
       "of": "d821a326",
       "at": [
-        "charlotte-catholic:divisions[0].departments[6].courses[15].title"
+        "charlotte-catholic:divisions[0].departments[6].courses[15].title",
+        "southlake-christian:divisions[2].departments[8].courses[0].title"
       ]
     },
     {
@@ -12544,6 +12658,7 @@
       "at": [
         "charlotte-country-day:divisions[1].departments[0].courses[7].title",
         "covenant-day:divisions[0].departments[1].courses[0].title",
+        "southlake-christian:divisions[1].departments[0].courses[8].title",
         "trinity-episcopal:divisions[1].departments[0].courses[5].title"
       ]
     },
@@ -14662,6 +14777,7 @@
         "cannon:divisions[1].departments[3].courses[0].tag",
         "cannon:divisions[1].departments[3].courses[1].tag",
         "davidson-day:divisions[1].departments[0].courses[1].tag",
+        "southlake-christian:divisions[1].departments[0].courses[3].tag",
         "charlotte-prep:divisions[2].departments[2].courses[0].tag",
         "charlotte-prep:divisions[2].departments[2].courses[1].tag"
       ]
@@ -15819,7 +15935,8 @@
       "of": "278c981b",
       "at": [
         "cannon:divisions[2].departments[5].name",
-        "carmel-christian:divisions[0].departments[7].name"
+        "carmel-christian:divisions[0].departments[7].name",
+        "southlake-christian:divisions[0].departments[1].courses[0].title"
       ]
     },
     {
@@ -16336,7 +16453,28 @@
         "hickory-grove-christian:divisions[0].departments[4].courses[0].tag",
         "hickory-grove-christian:divisions[0].departments[4].courses[2].tag",
         "hickory-grove-christian:divisions[0].departments[4].courses[4].tag",
-        "hickory-grove-christian:divisions[0].departments[4].courses[6].tag"
+        "hickory-grove-christian:divisions[0].departments[4].courses[6].tag",
+        "southlake-christian:divisions[2].departments[1].courses[0].tag",
+        "southlake-christian:divisions[2].departments[1].courses[2].tag",
+        "southlake-christian:divisions[2].departments[1].courses[4].tag",
+        "southlake-christian:divisions[2].departments[1].courses[6].tag",
+        "southlake-christian:divisions[2].departments[3].courses[0].tag",
+        "southlake-christian:divisions[2].departments[3].courses[2].tag",
+        "southlake-christian:divisions[2].departments[3].courses[4].tag",
+        "southlake-christian:divisions[2].departments[3].courses[7].tag",
+        "southlake-christian:divisions[2].departments[4].courses[0].tag",
+        "southlake-christian:divisions[2].departments[4].courses[2].tag",
+        "southlake-christian:divisions[2].departments[4].courses[4].tag",
+        "southlake-christian:divisions[2].departments[4].courses[6].tag",
+        "southlake-christian:divisions[2].departments[4].courses[8].tag",
+        "southlake-christian:divisions[2].departments[5].courses[0].tag",
+        "southlake-christian:divisions[2].departments[5].courses[2].tag",
+        "southlake-christian:divisions[2].departments[5].courses[4].tag",
+        "southlake-christian:divisions[2].departments[5].courses[6].tag",
+        "southlake-christian:divisions[2].departments[5].courses[8].tag",
+        "southlake-christian:divisions[2].departments[6].courses[0].tag",
+        "southlake-christian:divisions[2].departments[6].courses[2].tag",
+        "southlake-christian:divisions[2].departments[6].courses[4].tag"
       ]
     },
     {
@@ -16678,7 +16816,8 @@
       "t": "AP Physics",
       "of": "80b48e95",
       "at": [
-        "covenant-day:divisions[0].departments[2].courses[11].title"
+        "covenant-day:divisions[0].departments[2].courses[11].title",
+        "southlake-christian:divisions[2].departments[5].courses[12].title"
       ]
     },
     {
@@ -17305,7 +17444,8 @@
       "of": "ee1a97f1",
       "at": [
         "covenant-day:divisions[0].departments[7].courses[3].title",
-        "carmel-christian:divisions[0].departments[3].courses[9].title"
+        "carmel-christian:divisions[0].departments[3].courses[9].title",
+        "southlake-christian:divisions[2].departments[8].courses[4].title"
       ]
     },
     {
@@ -18023,6 +18163,7 @@
       "of": "244e8099",
       "at": [
         "covenant-day:divisions[2].departments[7].name",
+        "southlake-christian:divisions[0].departments[1].name",
         "charlotte-prep:divisions[0].departments[2].name"
       ]
     },
@@ -18489,7 +18630,29 @@
         "hickory-grove-christian:divisions[0].departments[11].courses[5].tag",
         "hickory-grove-christian:divisions[0].departments[11].courses[6].tag",
         "hickory-grove-christian:divisions[0].departments[11].courses[9].tag",
-        "hickory-grove-christian:divisions[0].departments[11].courses[10].tag"
+        "hickory-grove-christian:divisions[0].departments[11].courses[10].tag",
+        "southlake-christian:divisions[2].departments[7].courses[1].tag",
+        "southlake-christian:divisions[2].departments[7].courses[2].tag",
+        "southlake-christian:divisions[2].departments[8].courses[0].tag",
+        "southlake-christian:divisions[2].departments[8].courses[1].tag",
+        "southlake-christian:divisions[2].departments[8].courses[2].tag",
+        "southlake-christian:divisions[2].departments[8].courses[3].tag",
+        "southlake-christian:divisions[2].departments[8].courses[4].tag",
+        "southlake-christian:divisions[2].departments[8].courses[5].tag",
+        "southlake-christian:divisions[2].departments[8].courses[6].tag",
+        "southlake-christian:divisions[2].departments[8].courses[7].tag",
+        "southlake-christian:divisions[2].departments[9].courses[0].tag",
+        "southlake-christian:divisions[2].departments[9].courses[1].tag",
+        "southlake-christian:divisions[2].departments[9].courses[2].tag",
+        "southlake-christian:divisions[2].departments[9].courses[3].tag",
+        "southlake-christian:divisions[2].departments[10].courses[0].tag",
+        "southlake-christian:divisions[2].departments[10].courses[1].tag",
+        "southlake-christian:divisions[2].departments[10].courses[2].tag",
+        "southlake-christian:divisions[2].departments[10].courses[3].tag",
+        "southlake-christian:divisions[2].departments[10].courses[4].tag",
+        "southlake-christian:divisions[2].departments[10].courses[5].tag",
+        "southlake-christian:divisions[2].departments[10].courses[6].tag",
+        "southlake-christian:divisions[2].departments[11].courses[0].tag"
       ]
     },
     {
@@ -18561,7 +18724,8 @@
       "of": "747f14c1",
       "at": [
         "davidson-day:divisions[2].departments[1].courses[7].title",
-        "carmel-christian:divisions[0].departments[2].courses[12].title"
+        "carmel-christian:divisions[0].departments[2].courses[12].title",
+        "southlake-christian:divisions[2].departments[4].courses[10].title"
       ]
     },
     {
@@ -19373,7 +19537,8 @@
       "t": "Apologetics",
       "of": "93858c8d",
       "at": [
-        "carmel-christian:divisions[0].departments[0].courses[1].title"
+        "carmel-christian:divisions[0].departments[0].courses[1].title",
+        "southlake-christian:divisions[2].departments[0].courses[3].title"
       ]
     },
     {
@@ -19698,7 +19863,8 @@
       "t": "Forensics",
       "of": "f49980d1",
       "at": [
-        "carmel-christian:divisions[0].departments[3].courses[4].title"
+        "carmel-christian:divisions[0].departments[3].courses[4].title",
+        "southlake-christian:divisions[2].departments[8].courses[3].title"
       ]
     },
     {
@@ -19856,7 +20022,8 @@
       "t": "AP US History",
       "of": "6ac84760",
       "at": [
-        "carmel-christian:divisions[0].departments[4].courses[8].title"
+        "carmel-christian:divisions[0].departments[4].courses[8].title",
+        "southlake-christian:divisions[2].departments[3].courses[6].title"
       ]
     },
     {
@@ -20560,7 +20727,8 @@
       "t": "Art Foundations",
       "of": "cefe9968",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[0].title"
+        "carmel-christian:divisions[1].departments[7].courses[0].title",
+        "southlake-christian:divisions[2].departments[10].courses[0].title"
       ]
     },
     {
@@ -20989,7 +21157,8 @@
       "t": "STEM",
       "of": "b79768d8",
       "at": [
-        "carmel-christian:divisions[2].departments[1].courses[5].title"
+        "carmel-christian:divisions[2].departments[1].courses[5].title",
+        "southlake-christian:divisions[0].departments[1].courses[4].title"
       ]
     },
     {
@@ -21129,7 +21298,8 @@
       "t": "Systematic Theology",
       "of": "2723738e",
       "at": [
-        "hickory-grove-christian:divisions[0].departments[0].courses[8].title"
+        "hickory-grove-christian:divisions[0].departments[0].courses[8].title",
+        "southlake-christian:divisions[2].departments[0].courses[2].title"
       ]
     },
     {
@@ -22200,7 +22370,10 @@
       "t": "कक्षा 9–10",
       "of": "8c72b095",
       "at": [
-        "hickory-grove-christian:divisions[0].departments[10].courses[0].tag"
+        "hickory-grove-christian:divisions[0].departments[10].courses[0].tag",
+        "southlake-christian:divisions[2].departments[0].courses[0].tag",
+        "southlake-christian:divisions[2].departments[0].courses[1].tag",
+        "southlake-christian:divisions[2].departments[7].courses[0].tag"
       ]
     },
     {
@@ -23557,6 +23730,1464 @@
       ]
     },
     {
+      "t": "कक्षा-बैंड के अनुसार बताए गए तीन मुख्य विषय, साथ में पाँच Specials जो हर कक्षा को हर सप्ताह मिलते हैं: कला, लाइब्रेरी, संगीत, PE और STEM।",
+      "of": "e3a25678",
+      "at": [
+        "southlake-christian:divisions[0].teaser"
+      ]
+    },
+    {
+      "t": "SouthLake Christian अपने Lower School का पाठ्यक्रम कक्षा-बैंड के अनुसार बताता है और पाँच Specials सूचीबद्ध करता है। वह JK–4 के लिए कोर्स गाइड प्रकाशित नहीं करता।",
+      "of": "180e3d72",
+      "at": [
+        "southlake-christian:divisions[0].notPublished"
+      ]
+    },
+    {
+      "t": "पढ़ना",
+      "of": "5ee7339b",
+      "at": [
+        "southlake-christian:divisions[0].departments[0].courses[0].title"
+      ]
+    },
+    {
+      "t": "JK में फ़ोनिक्स और मिलकर पढ़ना, फिर पढ़ने का एक कार्यक्रम जो science of reading (पढ़ना सीखने पर हुए वैज्ञानिक शोध) पर बना है। कक्षा 3 और 4 में समझकर पढ़ने और शब्दावली पर ज़्यादा ध्यान रहता है।",
+      "of": "befffe39",
+      "at": [
+        "southlake-christian:divisions[0].departments[0].courses[0].description"
+      ]
+    },
+    {
+      "t": "JK से आगे व्यावहारिक गतिविधियाँ, जो संख्या-बोध और समस्या-समाधान विकसित करती हैं।",
+      "of": "fb992354",
+      "at": [
+        "southlake-christian:divisions[0].departments[0].courses[1].description"
+      ]
+    },
+    {
+      "t": "हर कक्षा में बाइबल के पाठ: कक्षा 1 और 3 में पुराने नियम की कहानियाँ, कक्षा 2 में मसीह का जीवन और कक्षा 4 में आरंभिक कलीसिया।",
+      "of": "e37cd4e5",
+      "at": [
+        "southlake-christian:divisions[0].departments[0].courses[2].description"
+      ]
+    },
+    {
+      "t": "चित्र बनाना, पेंटिंग, मूर्तिकला और बहुत कुछ, कला की बुनियादी तकनीकों और प्रसिद्ध कलाकारों व शैलियों की झलक के साथ।",
+      "of": "8997de5a",
+      "at": [
+        "southlake-christian:divisions[0].departments[1].courses[0].description"
+      ]
+    },
+    {
+      "t": "कहानी का समय, चुनने के लिए ढेरों किताबें, और जानकारी ढूँढ़ने और उसका उपयोग करने के पाठ।",
+      "of": "77ae71b3",
+      "at": [
+        "southlake-christian:divisions[0].departments[1].courses[1].description"
+      ]
+    },
+    {
+      "t": "संगीत के बुनियादी सिद्धांत, लय और धुन, अलग-अलग वाद्ययंत्र आज़माने का मौक़ा, और स्कूल के कॉन्सर्ट।",
+      "of": "ef5fb896",
+      "at": [
+        "southlake-christian:divisions[0].departments[1].courses[2].description"
+      ]
+    },
+    {
+      "t": "PE",
+      "of": "2c0000fe",
+      "at": [
+        "southlake-christian:divisions[0].departments[1].courses[3].title",
+        "trinity-episcopal:divisions[1].departments[4].courses[12].title"
+      ]
+    },
+    {
+      "t": "नियमित शारीरिक गतिविधि, जो चलने-फिरने के बुनियादी कौशल, टीमवर्क और खेल भावना सिखाती है।",
+      "of": "a4d21320",
+      "at": [
+        "southlake-christian:divisions[0].departments[1].courses[3].description"
+      ]
+    },
+    {
+      "t": "हर सप्ताह लैब में एक बार, जहाँ Engineering Design Process, coding और robotics, और LEGO Education किट पर काम होता है।",
+      "of": "465e2bf0",
+      "at": [
+        "southlake-christian:divisions[0].departments[1].courses[4].description"
+      ]
+    },
+    {
+      "t": "कक्षा के अनुसार सूचीबद्ध 16 मुख्य विषय, हर एक के साथ उसमें इस्तेमाल होने वाला पाठ्यक्रम, साथ में कला, choir और band। कक्षा 8 का Algebra 1 हाई स्कूल का क्रेडिट दिला सकता है।",
+      "of": "2f814ed1",
+      "at": [
+        "southlake-christian:divisions[1].teaser"
+      ]
+    },
+    {
+      "t": "SouthLake Christian Middle School के विषय कक्षा के अनुसार सूचीबद्ध करता है, हर एक में इस्तेमाल होने वाले पाठ्यक्रम के साथ। वह कक्षा 5–8 के लिए कोर्स गाइड प्रकाशित नहीं करता। Art, Choir और Band के नाम स्कूल के Visual Arts और Music पेजों पर हैं।",
+      "of": "f94aa302",
+      "at": [
+        "southlake-christian:divisions[1].notPublished"
+      ]
+    },
+    {
+      "t": "Deep Roots पाठ्यक्रम से पुराने और नए नियम का अध्ययन, चर्चा, परियोजनाओं और पद याद करने के साथ।",
+      "of": "f65121e3",
+      "at": [
+        "southlake-christian:divisions[1].departments[0].courses[0].description"
+      ]
+    },
+    {
+      "t": "व्याकरण",
+      "of": "7bfc4b9e",
+      "at": [
+        "southlake-christian:divisions[1].departments[0].courses[1].title"
+      ]
+    },
+    {
+      "t": "शब्द-भेद, वाक्य-रचना, विराम चिह्न और भाषा का प्रयोग, IEW Fix-It Grammar से पढ़ाए जाते हैं।",
+      "of": "8ab1b8c0",
+      "at": [
+        "southlake-christian:divisions[1].departments[0].courses[1].description"
+      ]
+    },
+    {
+      "t": "Institute for Excellence in Writing कार्यक्रम से कथात्मक, व्याख्यात्मक, प्रेरक और वर्णनात्मक लेखन।",
+      "of": "f8203165",
+      "at": [
+        "southlake-christian:divisions[1].departments[0].courses[2].description"
+      ]
+    },
+    {
+      "t": "शब्दावली",
+      "of": "1c43b1a9",
+      "at": [
+        "southlake-christian:divisions[1].departments[0].courses[3].title"
+      ]
+    },
+    {
+      "t": "लैटिन और ग्रीक मूल शब्द, उपसर्ग और प्रत्यय, और वे अंग्रेज़ी शब्दों को कैसे आकार देते हैं।",
+      "of": "81860b00",
+      "at": [
+        "southlake-christian:divisions[1].departments[0].courses[3].description"
+      ]
+    },
+    {
+      "t": "पढ़ना (Into Reading)",
+      "of": "eb3094b8",
+      "at": [
+        "southlake-christian:divisions[1].departments[0].courses[4].title"
+      ]
+    },
+    {
+      "t": "कथा-साहित्य, कथेतर साहित्य, कविता और नाटक; Into Reading कार्यक्रम के साथ उपन्यास भी जोड़े जाते हैं।",
+      "of": "e0e08881",
+      "at": [
+        "southlake-christian:divisions[1].departments[0].courses[4].description"
+      ]
+    },
+    {
+      "t": "पढ़ना (Mirrors & Windows)",
+      "of": "2b014031",
+      "at": [
+        "southlake-christian:divisions[1].departments[0].courses[5].title"
+      ]
+    },
+    {
+      "t": "ऐसा साहित्य जो छात्रों के अपने जीवन को दिखाए और उन्हें दूसरों के नज़रिए से भी परिचित कराए, हर साल कई उपन्यासों के साथ।",
+      "of": "fb16c7eb",
+      "at": [
+        "southlake-christian:divisions[1].departments[0].courses[5].description"
+      ]
+    },
+    {
+      "t": "Big Ideas Math कार्यक्रम, अंकगणित से शुरुआती बीजगणित और ज्यामिति तक।",
+      "of": "f302f65d",
+      "at": [
+        "southlake-christian:divisions[1].departments[0].courses[6].description"
+      ]
+    },
+    {
+      "t": "पूर्णांक, भिन्न, दशमलव, अनुपात, प्रतिशत और बुनियादी समीकरण, Algebra 1 तक पहुँचने के पुल के रूप में।",
+      "of": "fdcd03ba",
+      "at": [
+        "southlake-christian:divisions[1].departments[0].courses[7].description"
+      ]
+    },
+    {
+      "t": "रैखिक समीकरण, असमिकाएँ, फलन, बहुपद और द्विघात समीकरण। हाई स्कूल का क्रेडिट मिल सकता है।",
+      "of": "4e8b9760",
+      "at": [
+        "southlake-christian:divisions[1].departments[0].courses[8].description"
+      ]
+    },
+    {
+      "t": "विज्ञान (Mystery Science)",
+      "of": "2e4d496b",
+      "at": [
+        "southlake-christian:divisions[1].departments[0].courses[9].title"
+      ]
+    },
+    {
+      "t": "जीव, भौतिक, पृथ्वी और पर्यावरण विज्ञान की व्यावहारिक पढ़ाई, प्रयोगों, परियोजनाओं और field trips के साथ।",
+      "of": "1187834e",
+      "at": [
+        "southlake-christian:divisions[1].departments[0].courses[9].description"
+      ]
+    },
+    {
+      "t": "विज्ञान (Elevate)",
+      "of": "ade07474",
+      "at": [
+        "southlake-christian:divisions[1].departments[0].courses[10].title"
+      ]
+    },
+    {
+      "t": "Elevate पाठ्यक्रम के साथ, प्रयोगों और सवालों के ज़रिए पढ़ाया जाने वाला विज्ञान।",
+      "of": "400e9e3d",
+      "at": [
+        "southlake-christian:divisions[1].departments[0].courses[10].description"
+      ]
+    },
+    {
+      "t": "इतिहास, शासन, अर्थशास्त्र और नागरिकता, Discovery Education और स्कूल के मुख्य शिक्षक (lead teacher) के लिखे पाठों के साथ।",
+      "of": "8c029adc",
+      "at": [
+        "southlake-christian:divisions[1].departments[0].courses[11].description"
+      ]
+    },
+    {
+      "t": "भूगोल",
+      "of": "bbfb3039",
+      "at": [
+        "southlake-christian:divisions[1].departments[0].courses[12].title"
+      ]
+    },
+    {
+      "t": "नक़्शा पढ़ने के कौशल, महाद्वीप और महासागर, जलवायु, प्राकृतिक संसाधन और मानव भूगोल।",
+      "of": "e8cc7677",
+      "at": [
+        "southlake-christian:divisions[1].departments[0].courses[12].description"
+      ]
+    },
+    {
+      "t": "स्पेनिश भाषा",
+      "of": "37104157",
+      "at": [
+        "southlake-christian:divisions[1].departments[0].courses[13].title"
+      ]
+    },
+    {
+      "t": "स्पेनिश की बुनियादी शब्दावली, व्याकरण और बातचीत, हिस्पैनिक संस्कृतियों के परिचय के साथ।",
+      "of": "9f6fede6",
+      "at": [
+        "southlake-christian:divisions[1].departments[0].courses[13].description"
+      ]
+    },
+    {
+      "t": "डिजिटल कौशल और ऑनलाइन सुरक्षित, ज़िम्मेदार व्यवहार।",
+      "of": "92682efa",
+      "at": [
+        "southlake-christian:divisions[1].departments[0].courses[14].description"
+      ]
+    },
+    {
+      "t": "होमवर्क और टेस्ट की तैयारी के लिए एक शांत पीरियड, जिसमें मदद के लिए एक शिक्षक मौजूद रहते हैं।",
+      "of": "55efa205",
+      "at": [
+        "southlake-christian:divisions[1].departments[0].courses[15].description"
+      ]
+    },
+    {
+      "t": "चित्र बनाना, पेंटिंग, मूर्तिकला और डिजिटल कला, कला के इतिहास के साथ, और स्कूल की प्रदर्शनियों और प्रतियोगिताओं में काम दिखाने के मौक़े।",
+      "of": "75722867",
+      "at": [
+        "southlake-christian:divisions[1].departments[1].courses[0].description"
+      ]
+    },
+    {
+      "t": "गायन की तकनीक, संगीत के सिद्धांत और कई शैलियों का choral संगीत, जिसे स्कूल के कॉन्सर्ट और सामुदायिक कार्यक्रमों में प्रस्तुत किया जाता है।",
+      "of": "5ef61215",
+      "at": [
+        "southlake-christian:divisions[1].departments[1].courses[1].description"
+      ]
+    },
+    {
+      "t": "Choir के साथ Middle School के संगीत कोर्स के रूप में सूचीबद्ध। छात्र band के कॉन्सर्ट में बजाते हैं।",
+      "of": "2e68ca70",
+      "at": [
+        "southlake-christian:divisions[1].departments[1].courses[2].description"
+      ]
+    },
+    {
+      "t": "स्कूल की 2026-27 की सूची में 12 विषय-क्षेत्रों के 91 कोर्स, जो College Prep, Honors और AP स्तर पर पढ़ाए जाते हैं। इनमें 13 AP कोर्स शामिल हैं। हर साल एक Bible कोर्स अनिवार्य है, और आधे क्रेडिट का लेखन या डेटा का एक कोर्स भी। ज़्यादातर विवरण स्कूल की 2024-25 की curriculum guide से हैं, जो उसकी सबसे नई गाइड है।",
+      "of": "c32d66bc",
+      "at": [
+        "southlake-christian:divisions[2].teaser"
+      ]
+    },
+    {
+      "t": "प्रेरितों के काम की पुस्तक को सुसमाचार की पुस्तकों से पत्रियों तक के पुल की तरह लेता है, फिर बाकी नए नियम का एक छोटा परिचय देता है।",
+      "of": "48922a08",
+      "at": [
+        "southlake-christian:divisions[2].departments[0].courses[0].description"
+      ]
+    },
+    {
+      "t": "पुराने नियम की कहानी, इतिहास और मुख्य विषय, और वे यीशु मसीह के आने की ओर कैसे इशारा करते हैं।",
+      "of": "3f8fdf9d",
+      "at": [
+        "southlake-christian:divisions[2].departments[0].courses[1].description"
+      ]
+    },
+    {
+      "t": "बाइबल के मुख्य सिद्धांतों का परिचय, जो पवित्रशास्त्र, विश्वास-कथनों (creeds) और Heidelberg Catechism पर आधारित है।",
+      "of": "aa52c6a5",
+      "at": [
+        "southlake-christian:divisions[2].departments[0].courses[2].description"
+      ]
+    },
+    {
+      "t": "मसीही विश्वास के पक्ष में कारण कैसे दें और उस पर उठने वाली आम आपत्तियों का जवाब कैसे दें।",
+      "of": "0342d7eb",
+      "at": [
+        "southlake-christian:divisions[2].departments[0].courses[3].description"
+      ]
+    },
+    {
+      "t": "Theology of Religions",
+      "of": "f6df81d9",
+      "at": [
+        "southlake-christian:divisions[2].departments[0].courses[4].title"
+      ]
+    },
+    {
+      "t": "कक्षा 11 और 12 के लिए 2026-27 की सूची में आधे क्रेडिट का एक Bible कोर्स।",
+      "of": "a74315e7",
+      "at": [
+        "southlake-christian:divisions[2].departments[0].courses[4].description"
+      ]
+    },
+    {
+      "t": "CP English I",
+      "of": "5d9db66d",
+      "at": [
+        "southlake-christian:divisions[2].departments[1].courses[0].title"
+      ]
+    },
+    {
+      "t": "विश्व साहित्य की कालजयी रचनाएँ, मसीही विश्वदृष्टि की रोशनी में पढ़ी जाती हैं।",
+      "of": "4642d524",
+      "at": [
+        "southlake-christian:divisions[2].departments[1].courses[0].description"
+      ]
+    },
+    {
+      "t": "H English I",
+      "of": "ac86ed48",
+      "at": [
+        "southlake-christian:divisions[2].departments[1].courses[1].title"
+      ]
+    },
+    {
+      "t": "विश्व साहित्य का honors कोर्स, जिसमें हर लेखक के उद्देश्य और आज के लिए रचना के अर्थ का ज़्यादा विश्लेषण होता है।",
+      "of": "00f33b6b",
+      "at": [
+        "southlake-christian:divisions[2].departments[1].courses[1].description"
+      ]
+    },
+    {
+      "t": "CP English II",
+      "of": "8345baac",
+      "at": [
+        "southlake-christian:divisions[2].departments[1].courses[2].title"
+      ]
+    },
+    {
+      "t": "1500 से आज तक के विश्व साहित्य का उपन्यासों पर आधारित कोर्स, जिसमें अलग-अलग पाठकों के लिए लेखन होता है।",
+      "of": "250501f8",
+      "at": [
+        "southlake-christian:divisions[2].departments[1].courses[2].description"
+      ]
+    },
+    {
+      "t": "H English II",
+      "of": "99671893",
+      "at": [
+        "southlake-christian:divisions[2].departments[1].courses[3].title"
+      ]
+    },
+    {
+      "t": "honors संस्करण, जिसमें गहन पठन और कई शैलियों में चरण-दर-चरण लेखन (process writing) होता है।",
+      "of": "0e5486b0",
+      "at": [
+        "southlake-christian:divisions[2].departments[1].courses[3].description"
+      ]
+    },
+    {
+      "t": "CP English III",
+      "of": "8bc5367f",
+      "at": [
+        "southlake-christian:divisions[2].departments[1].courses[4].title"
+      ]
+    },
+    {
+      "t": "अमेरिकी साहित्य, जो अमेरिकी इतिहास के साथ-साथ कालक्रम में पढ़ा जाता है, और शब्दावली इन्हीं पाठों से ली जाती है।",
+      "of": "3958f499",
+      "at": [
+        "southlake-christian:divisions[2].departments[1].courses[4].description"
+      ]
+    },
+    {
+      "t": "H English III",
+      "of": "574c1f2e",
+      "at": [
+        "southlake-christian:divisions[2].departments[1].courses[5].title"
+      ]
+    },
+    {
+      "t": "औपनिवेशिक काल से आज तक का अमेरिकी साहित्य, विश्लेषणात्मक लेखन के साथ जो छात्रों को AP Literature के लिए तैयार करता है।",
+      "of": "5d24b2e8",
+      "at": [
+        "southlake-christian:divisions[2].departments[1].courses[5].description"
+      ]
+    },
+    {
+      "t": "CP English IV",
+      "of": "9a45dee1",
+      "at": [
+        "southlake-christian:divisions[2].departments[1].courses[6].title"
+      ]
+    },
+    {
+      "t": "ब्रिटिश साहित्य, जिसमें लेखक भाषा, संरचना और विषयवस्तु का उपयोग कैसे करते हैं, इसका गहन पठन होता है।",
+      "of": "8ecc244c",
+      "at": [
+        "southlake-christian:divisions[2].departments[1].courses[6].description"
+      ]
+    },
+    {
+      "t": "H English IV",
+      "of": "b667463a",
+      "at": [
+        "southlake-christian:divisions[2].departments[1].courses[7].title"
+      ]
+    },
+    {
+      "t": "ब्रिटिश साहित्य का honors कोर्स, जो ध्यान से पढ़ने और आलोचनात्मक विश्लेषण पर बना है।",
+      "of": "d77b70f3",
+      "at": [
+        "southlake-christian:divisions[2].departments[1].courses[7].description"
+      ]
+    },
+    {
+      "t": "AP Language and Comp",
+      "of": "cd46ccce",
+      "at": [
+        "southlake-christian:divisions[2].departments[1].courses[8].title"
+      ]
+    },
+    {
+      "t": "कक्षा 11 के लिए rhetoric और लेखन का कॉलेज-स्तर का कोर्स, जो साक्ष्यों का उपयोग करने वाले विश्लेषणात्मक और तर्कपूर्ण निबंधों पर बना है।",
+      "of": "492cd48d",
+      "at": [
+        "southlake-christian:divisions[2].departments[1].courses[8].description"
+      ]
+    },
+    {
+      "t": "AP Literature and Comp",
+      "of": "192df261",
+      "at": [
+        "southlake-christian:divisions[2].departments[1].courses[9].title"
+      ]
+    },
+    {
+      "t": "कक्षा 12 के लिए कॉलेज-स्तर का पठन और विश्लेषण, जिसमें 16वीं से 21वीं सदी तक की अमेरिकी और ब्रिटिश रचनाएँ शामिल हैं।",
+      "of": "19d6f45e",
+      "at": [
+        "southlake-christian:divisions[2].departments[1].courses[9].description"
+      ]
+    },
+    {
+      "t": "लेखन / गणित की बुनियाद",
+      "of": "f17633ce",
+      "at": [
+        "southlake-christian:divisions[2].departments[2].name"
+      ]
+    },
+    {
+      "t": "Composition I",
+      "of": "3fcec176",
+      "at": [
+        "southlake-christian:divisions[2].departments[2].courses[0].title"
+      ]
+    },
+    {
+      "t": "नौवीं कक्षा का एक अनिवार्य कोर्स, जिसमें व्याकरण और साफ़ लेखन की बुनियादी बातें सिखाई जाती हैं।",
+      "of": "756c371a",
+      "at": [
+        "southlake-christian:divisions[2].departments[2].courses[0].description"
+      ]
+    },
+    {
+      "t": "Intro to Data Analysis",
+      "of": "f273e4ac",
+      "at": [
+        "southlake-christian:divisions[2].departments[2].courses[1].title"
+      ]
+    },
+    {
+      "t": "प्रतिगमन (regression), प्रायिकता और सांख्यिकी का परिचय।",
+      "of": "fba519d5",
+      "at": [
+        "southlake-christian:divisions[2].departments[2].courses[1].description"
+      ]
+    },
+    {
+      "t": "Expository Writing",
+      "of": "44fd76dd",
+      "at": [
+        "southlake-christian:divisions[2].departments[2].courses[2].title"
+      ]
+    },
+    {
+      "t": "ग्यारहवीं कक्षा का एक अनिवार्य लेखन कोर्स। AP Language के छात्र इसे उसी कोर्स की लैब में पूरा करते हैं।",
+      "of": "a4df6fec",
+      "at": [
+        "southlake-christian:divisions[2].departments[2].courses[2].description"
+      ]
+    },
+    {
+      "t": "Adv Comp and Public Speaking",
+      "of": "2028e315",
+      "at": [
+        "southlake-christian:divisions[2].departments[2].courses[3].title"
+      ]
+    },
+    {
+      "t": "अंतिम वर्ष का एक अनिवार्य कोर्स, जिसमें उन्नत लेखन और वक्तृत्व सिखाया जाता है, साथ में एक शोध परियोजना जो अकादमिक डेटाबेस का उपयोग करती है।",
+      "of": "0fdf8f27",
+      "at": [
+        "southlake-christian:divisions[2].departments[2].courses[3].description"
+      ]
+    },
+    {
+      "t": "CP World History I",
+      "of": "c5ab8265",
+      "at": [
+        "southlake-christian:divisions[2].departments[3].courses[0].title"
+      ]
+    },
+    {
+      "t": "विश्व इतिहास, जो बाइबल-आधारित विश्वदृष्टि के संदर्भ में पढ़ाया जाता है।",
+      "of": "9fb85206",
+      "at": [
+        "southlake-christian:divisions[2].departments[3].courses[0].description"
+      ]
+    },
+    {
+      "t": "H World History I",
+      "of": "b79115e8",
+      "at": [
+        "southlake-christian:divisions[2].departments[3].courses[1].title"
+      ]
+    },
+    {
+      "t": "honors कोर्स, जिसमें प्राथमिक और द्वितीयक स्रोतों से ऐतिहासिक सोच के कौशल विकसित किए जाते हैं।",
+      "of": "73d77cfa",
+      "at": [
+        "southlake-christian:divisions[2].departments[3].courses[1].description"
+      ]
+    },
+    {
+      "t": "CP World History II",
+      "of": "58fdeb44",
+      "at": [
+        "southlake-christian:divisions[2].departments[3].courses[2].title"
+      ]
+    },
+    {
+      "t": "ज्ञानोदय (Enlightenment) और फ़्रांसीसी क्रांति से 21वीं सदी तक का विश्व इतिहास।",
+      "of": "eeadcabd",
+      "at": [
+        "southlake-christian:divisions[2].departments[3].courses[2].description"
+      ]
+    },
+    {
+      "t": "H World History II",
+      "of": "9a650c73",
+      "at": [
+        "southlake-christian:divisions[2].departments[3].courses[3].title"
+      ]
+    },
+    {
+      "t": "honors कोर्स, प्राथमिक और द्वितीयक स्रोतों और विश्व इतिहास के पूरे अवलोकन के साथ।",
+      "of": "3711d246",
+      "at": [
+        "southlake-christian:divisions[2].departments[3].courses[3].description"
+      ]
+    },
+    {
+      "t": "CP US History",
+      "of": "0d47bcee",
+      "at": [
+        "southlake-christian:divisions[2].departments[3].courses[4].title"
+      ]
+    },
+    {
+      "t": "यूरोपीय लोगों की खोज से लेकर नागरिक अधिकार आंदोलन और 1970 और 1980 के दशकों तक का अमेरिकी इतिहास।",
+      "of": "299695e3",
+      "at": [
+        "southlake-christian:divisions[2].departments[3].courses[4].description"
+      ]
+    },
+    {
+      "t": "H US History",
+      "of": "c6801d55",
+      "at": [
+        "southlake-christian:divisions[2].departments[3].courses[5].title"
+      ]
+    },
+    {
+      "t": "खोज-यात्राओं के युग से 2020 के चुनाव तक का अमेरिकी इतिहास, जो संविधान को सामने रखकर पढ़ा जाता है।",
+      "of": "4d685279",
+      "at": [
+        "southlake-christian:divisions[2].departments[3].courses[5].description"
+      ]
+    },
+    {
+      "t": "पहले यूरोपीय लोगों के आने से आज तक के अमेरिका पर कॉलेज-स्तर का कोर्स।",
+      "of": "15150c39",
+      "at": [
+        "southlake-christian:divisions[2].departments[3].courses[6].description"
+      ]
+    },
+    {
+      "t": "CP Government/Economics",
+      "of": "46f459fc",
+      "at": [
+        "southlake-christian:divisions[2].departments[3].courses[7].title"
+      ]
+    },
+    {
+      "t": "कोर्स के पहले आधे भाग में अमेरिका की शासन-व्यवस्था और दूसरे में अर्थशास्त्र।",
+      "of": "41739fce",
+      "at": [
+        "southlake-christian:divisions[2].departments[3].courses[7].description"
+      ]
+    },
+    {
+      "t": "H Government/Economics",
+      "of": "3f601bef",
+      "at": [
+        "southlake-christian:divisions[2].departments[3].courses[8].title"
+      ]
+    },
+    {
+      "t": "शासन और अर्थशास्त्र के कोर्स का honors संस्करण।",
+      "of": "d13c22ee",
+      "at": [
+        "southlake-christian:divisions[2].departments[3].courses[8].description"
+      ]
+    },
+    {
+      "t": "कॉलेज-स्तर का अर्थशास्त्र: उपभोक्ता और उत्पादक फ़ैसले कैसे लेते हैं और उत्पादों के बाज़ार कैसे काम करते हैं।",
+      "of": "d1ce5f86",
+      "at": [
+        "southlake-christian:divisions[2].departments[3].courses[9].description"
+      ]
+    },
+    {
+      "t": "AP US Government/Politics",
+      "of": "9e9493f3",
+      "at": [
+        "southlake-christian:divisions[2].departments[3].courses[10].title"
+      ]
+    },
+    {
+      "t": "अमेरिकी राजनीतिक व्यवस्था के विचारों, संस्थाओं और नीतियों का कॉलेज-स्तर का निष्पक्ष (non-partisan) परिचय।",
+      "of": "85e8443a",
+      "at": [
+        "southlake-christian:divisions[2].departments[3].courses[10].description"
+      ]
+    },
+    {
+      "t": "CP Algebra I",
+      "of": "a63e5ced",
+      "at": [
+        "southlake-christian:divisions[2].departments[4].courses[0].title"
+      ]
+    },
+    {
+      "t": "पहले वर्ष का algebra कोर्स, जिसमें रैखिक और द्विघात समीकरण लिखना, हल करना और उनके ग्राफ़ बनाना सिखाया जाता है।",
+      "of": "4901590e",
+      "at": [
+        "southlake-christian:divisions[2].departments[4].courses[0].description"
+      ]
+    },
+    {
+      "t": "H Algebra I",
+      "of": "73d20414",
+      "at": [
+        "southlake-christian:divisions[2].departments[4].courses[1].title"
+      ]
+    },
+    {
+      "t": "पहले वर्ष के algebra का Honors स्तर, कक्षा 9 के लिए 2026-27 की सूची में।",
+      "of": "2a01fea7",
+      "at": [
+        "southlake-christian:divisions[2].departments[4].courses[1].description"
+      ]
+    },
+    {
+      "t": "CP Geometry",
+      "of": "60945546",
+      "at": [
+        "southlake-christian:divisions[2].departments[4].courses[2].title"
+      ]
+    },
+    {
+      "t": "यूक्लिडीय ज्यामिति: कोण, समांतर रेखाएँ, त्रिभुज, बहुभुज, वृत्त और पाइथागोरस प्रमेय।",
+      "of": "ebe0dab6",
+      "at": [
+        "southlake-christian:divisions[2].departments[4].courses[2].description"
+      ]
+    },
+    {
+      "t": "H Geometry",
+      "of": "c7121501",
+      "at": [
+        "southlake-christian:divisions[2].departments[4].courses[3].title"
+      ]
+    },
+    {
+      "t": "geometry का honors कोर्स, जो नौवीं कक्षा के उन छात्रों के लिए खुला है जो Algebra I की ग्रेड-शर्त पूरी करते हैं।",
+      "of": "a7fe33eb",
+      "at": [
+        "southlake-christian:divisions[2].departments[4].courses[3].description"
+      ]
+    },
+    {
+      "t": "CP Algebra II",
+      "of": "582bd62c",
+      "at": [
+        "southlake-christian:divisions[2].departments[4].courses[4].title"
+      ]
+    },
+    {
+      "t": "Algebra I को आगे बढ़ाता है, द्विघात, बहुपद, परिमेय, चरघातांकी और लघुगणकीय फलनों के साथ।",
+      "of": "88616856",
+      "at": [
+        "southlake-christian:divisions[2].departments[4].courses[4].description"
+      ]
+    },
+    {
+      "t": "H Algebra II",
+      "of": "b09cde67",
+      "at": [
+        "southlake-christian:divisions[2].departments[4].courses[5].title"
+      ]
+    },
+    {
+      "t": "Algebra II का honors संस्करण, जिसमें फलनों के वही समूह पढ़ाए जाते हैं।",
+      "of": "e89d4f5e",
+      "at": [
+        "southlake-christian:divisions[2].departments[4].courses[5].description"
+      ]
+    },
+    {
+      "t": "CP Algebra III with Trig",
+      "of": "7d7cf059",
+      "at": [
+        "southlake-christian:divisions[2].departments[4].courses[6].title"
+      ]
+    },
+    {
+      "t": "Algebra II के विषयों में और गहराई तक जाता है और precalculus के कुछ विचारों का परिचय देता है।",
+      "of": "a7117ed4",
+      "at": [
+        "southlake-christian:divisions[2].departments[4].courses[6].description"
+      ]
+    },
+    {
+      "t": "H Algebra III with Trig",
+      "of": "d8123360",
+      "at": [
+        "southlake-christian:divisions[2].departments[4].courses[7].title"
+      ]
+    },
+    {
+      "t": "Algebra III with Trigonometry का honors संस्करण।",
+      "of": "2d229e36",
+      "at": [
+        "southlake-christian:divisions[2].departments[4].courses[7].description"
+      ]
+    },
+    {
+      "t": "CP Precalculus",
+      "of": "5d463aab",
+      "at": [
+        "southlake-christian:divisions[2].departments[4].courses[8].title"
+      ]
+    },
+    {
+      "t": "कक्षा 12 के लिए 2026-27 की सूची में College Prep स्तर का precalculus कोर्स।",
+      "of": "efde4b49",
+      "at": [
+        "southlake-christian:divisions[2].departments[4].courses[8].description"
+      ]
+    },
+    {
+      "t": "H Precalculus",
+      "of": "69dcdeba",
+      "at": [
+        "southlake-christian:divisions[2].departments[4].courses[9].title"
+      ]
+    },
+    {
+      "t": "कक्षा 11 के लिए 2026-27 की सूची में Honors स्तर का precalculus कोर्स।",
+      "of": "72393fbb",
+      "at": [
+        "southlake-christian:divisions[2].departments[4].courses[9].description"
+      ]
+    },
+    {
+      "t": "छात्रों को calculus के लिए तैयार करता है, जिसमें सवाल ग्राफ़, संख्याओं, समीकरणों और शब्दों में हल किए जाते हैं।",
+      "of": "609e916d",
+      "at": [
+        "southlake-christian:divisions[2].departments[4].courses[10].description"
+      ]
+    },
+    {
+      "t": "डेटा एकत्र करने, उसका विश्लेषण करने और उससे निष्कर्ष निकालने का कॉलेज-स्तर का परिचय।",
+      "of": "ebbc4fb9",
+      "at": [
+        "southlake-christian:divisions[2].departments[4].courses[11].description"
+      ]
+    },
+    {
+      "t": "कक्षा 12 के लिए कॉलेज-स्तर का calculus, जो परिवर्तन, सीमाओं (limits) और फलनों के विश्लेषण पर बना है।",
+      "of": "35c54441",
+      "at": [
+        "southlake-christian:divisions[2].departments[4].courses[12].description"
+      ]
+    },
+    {
+      "t": "H Calculus",
+      "of": "cf9c26f1",
+      "at": [
+        "southlake-christian:divisions[2].departments[4].courses[13].title"
+      ]
+    },
+    {
+      "t": "कक्षा 12 के लिए 2026-27 की सूची में Honors स्तर का calculus कोर्स।",
+      "of": "e55dc845",
+      "at": [
+        "southlake-christian:divisions[2].departments[4].courses[13].description"
+      ]
+    },
+    {
+      "t": "CP Biology",
+      "of": "30b7f605",
+      "at": [
+        "southlake-christian:divisions[2].departments[5].courses[0].title"
+      ]
+    },
+    {
+      "t": "सजीवों का अध्ययन, कोशिकाओं और आनुवंशिकी से लेकर शरीर-तंत्रों और पारिस्थितिक तंत्रों तक।",
+      "of": "b4185709",
+      "at": [
+        "southlake-christian:divisions[2].departments[5].courses[0].description"
+      ]
+    },
+    {
+      "t": "H Biology",
+      "of": "223140ac",
+      "at": [
+        "southlake-christian:divisions[2].departments[5].courses[1].title"
+      ]
+    },
+    {
+      "t": "जीव विज्ञान का honors कोर्स, जिसमें प्रकाश-संश्लेषण और कोशिकीय श्वसन भी जोड़े जाते हैं।",
+      "of": "32141669",
+      "at": [
+        "southlake-christian:divisions[2].departments[5].courses[1].description"
+      ]
+    },
+    {
+      "t": "CP Physical Science",
+      "of": "ae2fde35",
+      "at": [
+        "southlake-christian:divisions[2].departments[5].courses[2].title"
+      ]
+    },
+    {
+      "t": "भौतिकी और रसायन विज्ञान का परिचय, जिसमें सिद्धांत के साथ लैब का काम भी होता है।",
+      "of": "3b63f7f6",
+      "at": [
+        "southlake-christian:divisions[2].departments[5].courses[2].description"
+      ]
+    },
+    {
+      "t": "H Physical Science",
+      "of": "7fa28b6a",
+      "at": [
+        "southlake-christian:divisions[2].departments[5].courses[3].title"
+      ]
+    },
+    {
+      "t": "भौतिकी और रसायन विज्ञान के परिचय का honors संस्करण।",
+      "of": "55d348d0",
+      "at": [
+        "southlake-christian:divisions[2].departments[5].courses[3].description"
+      ]
+    },
+    {
+      "t": "CP Chemistry",
+      "of": "843c2998",
+      "at": [
+        "southlake-christian:divisions[2].departments[5].courses[4].title"
+      ]
+    },
+    {
+      "t": "पदार्थ की बनावट, संरचना और गुण, लैब के प्रयोगों के साथ।",
+      "of": "026abaff",
+      "at": [
+        "southlake-christian:divisions[2].departments[5].courses[4].description"
+      ]
+    },
+    {
+      "t": "H Chemistry",
+      "of": "8f93b5f5",
+      "at": [
+        "southlake-christian:divisions[2].departments[5].courses[5].title"
+      ]
+    },
+    {
+      "t": "रसायन विज्ञान का honors कोर्स। दसवीं कक्षा के छात्र इसे Algebra II के साथ-साथ ले सकते हैं।",
+      "of": "7f340c75",
+      "at": [
+        "southlake-christian:divisions[2].departments[5].courses[5].description"
+      ]
+    },
+    {
+      "t": "CP Anatomy",
+      "of": "8a5457b3",
+      "at": [
+        "southlake-christian:divisions[2].departments[5].courses[6].title"
+      ]
+    },
+    {
+      "t": "मानव शरीर, शब्दावली और ऊतकों से लेकर शरीर के आठ तंत्रों तक।",
+      "of": "aef21393",
+      "at": [
+        "southlake-christian:divisions[2].departments[5].courses[6].description"
+      ]
+    },
+    {
+      "t": "H Anatomy and Physiology",
+      "of": "5218e830",
+      "at": [
+        "southlake-christian:divisions[2].departments[5].courses[7].title"
+      ]
+    },
+    {
+      "t": "मानव शरीर की रचना, साथ में वे भौतिक और रासायनिक प्रक्रियाएँ जिनसे शरीर काम करता है।",
+      "of": "062f1cbe",
+      "at": [
+        "southlake-christian:divisions[2].departments[5].courses[7].description"
+      ]
+    },
+    {
+      "t": "CP Microbiology",
+      "of": "444b6841",
+      "at": [
+        "southlake-christian:divisions[2].departments[5].courses[8].title"
+      ]
+    },
+    {
+      "t": "सूक्ष्मजीवों का अध्ययन, और वे अपने आसपास के वातावरण के साथ कैसे क्रिया करते हैं।",
+      "of": "8c2eaa1f",
+      "at": [
+        "southlake-christian:divisions[2].departments[5].courses[8].description"
+      ]
+    },
+    {
+      "t": "H Microbiology",
+      "of": "da3d4946",
+      "at": [
+        "southlake-christian:divisions[2].departments[5].courses[9].title"
+      ]
+    },
+    {
+      "t": "microbiology कोर्स का honors संस्करण।",
+      "of": "05fe9c89",
+      "at": [
+        "southlake-christian:divisions[2].departments[5].courses[9].description"
+      ]
+    },
+    {
+      "t": "कॉलेज के शुरुआती जीव विज्ञान कोर्स के बराबर बनाया गया, हाई स्कूल के जीव विज्ञान से ज़्यादा गहराई के साथ।",
+      "of": "0bc27e32",
+      "at": [
+        "southlake-christian:divisions[2].departments[5].courses[10].description"
+      ]
+    },
+    {
+      "t": "उस सामान्य रसायन विज्ञान कोर्स के बराबर बनाया गया जो आम तौर पर कॉलेज के पहले वर्ष में लिया जाता है।",
+      "of": "e4e4d95f",
+      "at": [
+        "southlake-christian:divisions[2].departments[5].courses[11].description"
+      ]
+    },
+    {
+      "t": "algebra पर आधारित, कॉलेज-स्तर का भौतिकी कोर्स, जो व्यावहारिक जाँच-पड़ताल पर बना है।",
+      "of": "d53edd34",
+      "at": [
+        "southlake-christian:divisions[2].departments[5].courses[12].description"
+      ]
+    },
+    {
+      "t": "CP Spanish I",
+      "of": "30c3af25",
+      "at": [
+        "southlake-christian:divisions[2].departments[6].courses[0].title"
+      ]
+    },
+    {
+      "t": "स्पेनिश का परिचय: रोज़मर्रा की शब्दावली, बुनियादी व्याकरण और संस्कृति।",
+      "of": "74e3ced0",
+      "at": [
+        "southlake-christian:divisions[2].departments[6].courses[0].description"
+      ]
+    },
+    {
+      "t": "H Spanish I",
+      "of": "02d38328",
+      "at": [
+        "southlake-christian:divisions[2].departments[6].courses[1].title"
+      ]
+    },
+    {
+      "t": "उन छात्रों के लिए तेज़ गति वाला परिचय जो आगे उन्नत स्पेनिश पढ़ना चाहते हैं।",
+      "of": "7a0020fb",
+      "at": [
+        "southlake-christian:divisions[2].departments[6].courses[1].description"
+      ]
+    },
+    {
+      "t": "CP Spanish II",
+      "of": "300d2704",
+      "at": [
+        "southlake-christian:divisions[2].departments[6].courses[2].title"
+      ]
+    },
+    {
+      "t": "Spanish I को आगे बढ़ाता है, नई शब्दावली और preterite काल जैसे व्याकरण के साथ।",
+      "of": "e7846b19",
+      "at": [
+        "southlake-christian:divisions[2].departments[6].courses[2].description"
+      ]
+    },
+    {
+      "t": "H Spanish II",
+      "of": "d3f7d1b3",
+      "at": [
+        "southlake-christian:divisions[2].departments[6].courses[3].title"
+      ]
+    },
+    {
+      "t": "दूसरे वर्ष का honors कोर्स, उन छात्रों के लिए जिन्होंने स्पेनिश में मज़बूत कौशल दिखाया है।",
+      "of": "0aa8c2f9",
+      "at": [
+        "southlake-christian:divisions[2].departments[6].courses[3].description"
+      ]
+    },
+    {
+      "t": "CP Spanish III",
+      "of": "f1b4de37",
+      "at": [
+        "southlake-christian:divisions[2].departments[6].courses[4].title"
+      ]
+    },
+    {
+      "t": "preterite और imperfect के अंतर जैसा व्याकरण जोड़ता है, और स्पेनिश-भाषी देशों की झलक देता है।",
+      "of": "c7a2d15e",
+      "at": [
+        "southlake-christian:divisions[2].departments[6].courses[4].description"
+      ]
+    },
+    {
+      "t": "H Spanish III",
+      "of": "a91f8c8e",
+      "at": [
+        "southlake-christian:divisions[2].departments[6].courses[5].title"
+      ]
+    },
+    {
+      "t": "एक उन्नत कोर्स, जो छात्रों को Honors Spanish IV के लिए तैयार करता है।",
+      "of": "4e5632ad",
+      "at": [
+        "southlake-christian:divisions[2].departments[6].courses[5].description"
+      ]
+    },
+    {
+      "t": "H Spanish IV",
+      "of": "f0f7ff5a",
+      "at": [
+        "southlake-christian:divisions[2].departments[6].courses[6].title"
+      ]
+    },
+    {
+      "t": "उन्नत शब्दावली और व्याकरण, संस्कृति पर ज़ोर के साथ।",
+      "of": "805398b1",
+      "at": [
+        "southlake-christian:divisions[2].departments[6].courses[6].description"
+      ]
+    },
+    {
+      "t": "स्वास्थ्य / PE",
+      "of": "db3c3f49",
+      "at": [
+        "southlake-christian:divisions[2].departments[7].name"
+      ]
+    },
+    {
+      "t": "Online Health",
+      "of": "2f4472fc",
+      "at": [
+        "southlake-christian:divisions[2].departments[7].courses[0].title"
+      ]
+    },
+    {
+      "t": "आधे क्रेडिट का एक ऑनलाइन कोर्स, जो आम तौर पर दसवीं कक्षा से पहले की गर्मियों में या दसवीं के दौरान लिया जाता है।",
+      "of": "1ab73af9",
+      "at": [
+        "southlake-christian:divisions[2].departments[7].courses[0].description"
+      ]
+    },
+    {
+      "t": "PE-Athletics",
+      "of": "2c95613e",
+      "at": [
+        "southlake-christian:divisions[2].departments[7].courses[1].title"
+      ]
+    },
+    {
+      "t": "SouthLake Christian की किसी खेल टीम में खेलने पर मिलने वाला शारीरिक शिक्षा का क्रेडिट।",
+      "of": "4f526d72",
+      "at": [
+        "southlake-christian:divisions[2].departments[7].courses[1].description"
+      ]
+    },
+    {
+      "t": "Weight Training I-III",
+      "of": "2f21f96a",
+      "at": [
+        "southlake-christian:divisions[2].departments[7].courses[2].title"
+      ]
+    },
+    {
+      "t": "weight room में खेल के हिसाब से कसरत, सही तरीके की सीख के साथ।",
+      "of": "1f3521d7",
+      "at": [
+        "southlake-christian:divisions[2].departments[7].courses[2].description"
+      ]
+    },
+    {
+      "t": "आधे क्रेडिट का वैकल्पिक कोर्स, जो चारों कक्षाओं के लिए खुला है। स्कूल का profile इसे Sports Medicine with CPR के नाम से सूचीबद्ध करता है।",
+      "of": "82b741a4",
+      "at": [
+        "southlake-christian:divisions[2].departments[8].courses[0].description"
+      ]
+    },
+    {
+      "t": "Contemporary Issues",
+      "of": "d069926a",
+      "at": [
+        "southlake-christian:divisions[2].departments[8].courses[1].title"
+      ]
+    },
+    {
+      "t": "राजनीति, समाज और संस्कृति की ताज़ा घटनाएँ, और समाचार स्रोतों को कैसे परखें और पक्षपात कैसे पहचानें।",
+      "of": "0e912524",
+      "at": [
+        "southlake-christian:divisions[2].departments[8].courses[1].description"
+      ]
+    },
+    {
+      "t": "Cybersecurity",
+      "of": "1f0230ac",
+      "at": [
+        "southlake-christian:divisions[2].departments[8].courses[2].title"
+      ]
+    },
+    {
+      "t": "इंटरनेट कैसे काम करता है, बुनियादी क्रिप्टोग्राफ़ी, साइबर हमलों के आम तरीके और डिजिटल नागरिकता।",
+      "of": "03eed4b2",
+      "at": [
+        "southlake-christian:divisions[2].departments[8].courses[2].description"
+      ]
+    },
+    {
+      "t": "उँगलियों के निशान, रेशों, बैलिस्टिक्स और सूक्ष्म साक्ष्यों (trace evidence) के ज़रिए वैज्ञानिक जाँच।",
+      "of": "952b74c6",
+      "at": [
+        "southlake-christian:divisions[2].departments[8].courses[3].description"
+      ]
+    },
+    {
+      "t": "इंजीनियरिंग के प्रमुख क्षेत्रों की पहली झलक, ऊर्जा और पावर से लेकर सामग्री और संरचनाओं तक।",
+      "of": "ecd69f66",
+      "at": [
+        "southlake-christian:divisions[2].departments[8].courses[4].description"
+      ]
+    },
+    {
+      "t": "Money Management",
+      "of": "a63beb8e",
+      "at": [
+        "southlake-christian:divisions[2].departments[8].courses[5].title"
+      ]
+    },
+    {
+      "t": "कर और वेतन पर्चियाँ, बचत, क्रेडिट, बजट बनाना और निवेश की बुनियादी बातें।",
+      "of": "7f12ce57",
+      "at": [
+        "southlake-christian:divisions[2].departments[8].courses[5].description"
+      ]
+    },
+    {
+      "t": "Academic Test Prep",
+      "of": "305e72e1",
+      "at": [
+        "southlake-christian:divisions[2].departments[8].courses[6].title"
+      ]
+    },
+    {
+      "t": "2026-27 की सूची में आधे क्रेडिट का एक वैकल्पिक कोर्स, जो चारों कक्षाओं के लिए खुला है।",
+      "of": "ce5b6628",
+      "at": [
+        "southlake-christian:divisions[2].departments[8].courses[6].description",
+        "southlake-christian:divisions[2].departments[8].courses[7].description"
+      ]
+    },
+    {
+      "t": "Intro to AI",
+      "of": "279a5188",
+      "at": [
+        "southlake-christian:divisions[2].departments[8].courses[7].title"
+      ]
+    },
+    {
+      "t": "व्यवहार और मानसिक प्रक्रियाओं के वैज्ञानिक अध्ययन का कॉलेज-स्तर का परिचय, कक्षा 11 और 12 के लिए।",
+      "of": "ef957527",
+      "at": [
+        "southlake-christian:divisions[2].departments[8].courses[8].description"
+      ]
+    },
+    {
+      "t": "कक्षा 11 और 12 के लिए 2026-27 की सूची में पूरे क्रेडिट का एक AP कोर्स।",
+      "of": "5a2a568c",
+      "at": [
+        "southlake-christian:divisions[2].departments[8].courses[9].description"
+      ]
+    },
+    {
+      "t": "Intro to Robotics",
+      "of": "9f921ea3",
+      "at": [
+        "southlake-christian:divisions[2].departments[8].courses[10].title"
+      ]
+    },
+    {
+      "t": "रोबोट के लिए यांत्रिक डिज़ाइन, इलेक्ट्रॉनिक्स और प्रोग्रामिंग का परियोजना-आधारित कोर्स।",
+      "of": "755c4e31",
+      "at": [
+        "southlake-christian:divisions[2].departments[8].courses[10].description"
+      ]
+    },
+    {
+      "t": "Intro to Statistics",
+      "of": "327a0bad",
+      "at": [
+        "southlake-christian:divisions[2].departments[8].courses[11].title"
+      ]
+    },
+    {
+      "t": "वास्तविक दुनिया के डेटा का विश्लेषण करने के साधन, जिनमें सर्वेक्षण, सिमुलेशन और नमूनों से अनुमान लगाना शामिल हैं।",
+      "of": "cfdf315f",
+      "at": [
+        "southlake-christian:divisions[2].departments[8].courses[11].description"
+      ]
+    },
+    {
+      "t": "Chapel Band I-IV",
+      "of": "d8099442",
+      "at": [
+        "southlake-christian:divisions[2].departments[9].courses[0].title"
+      ]
+    },
+    {
+      "t": "छात्र आराधना संगीत का नेतृत्व करना सीखते हैं: गाना, बजाना, लाइव साउंड चलाना और चैपल सभाओं का नेतृत्व करना।",
+      "of": "022f6ee0",
+      "at": [
+        "southlake-christian:divisions[2].departments[9].courses[0].description"
+      ]
+    },
+    {
+      "t": "Concert Choir I-IV",
+      "of": "20a86937",
+      "at": [
+        "southlake-christian:divisions[2].departments[9].courses[1].title"
+      ]
+    },
+    {
+      "t": "sight-reading, संगीत के सिद्धांत, स्वस्थ गायन और choral प्रस्तुति, कॉन्सर्ट और प्रतियोगिताओं के साथ।",
+      "of": "2cdb073b",
+      "at": [
+        "southlake-christian:divisions[2].departments[9].courses[1].description"
+      ]
+    },
+    {
+      "t": "Symphonic Band I-IV",
+      "of": "3b337f25",
+      "at": [
+        "southlake-christian:divisions[2].departments[9].courses[2].title"
+      ]
+    },
+    {
+      "t": "concert band और orchestra के वाद्ययंत्रों को मिलाता है। छात्र संगीत-लिपि पढ़ते हैं और कॉन्सर्ट और प्रतियोगिताओं में बजाते हैं।",
+      "of": "4ec9400f",
+      "at": [
+        "southlake-christian:divisions[2].departments[9].courses[2].description"
+      ]
+    },
+    {
+      "t": "Theater",
+      "of": "3abd8322",
+      "at": [
+        "southlake-christian:divisions[2].departments[9].courses[3].title"
+      ]
+    },
+    {
+      "t": "आधे क्रेडिट का प्रदर्शनकारी कला कोर्स, जो चारों कक्षाओं के लिए खुला है।",
+      "of": "a26e01c5",
+      "at": [
+        "southlake-christian:divisions[2].departments[9].courses[3].description"
+      ]
+    },
+    {
+      "t": "मिश्रित माध्यमों में कला के सिद्धांत और तत्व, पहले portfolio और स्कूल की कला प्रदर्शनियों के साथ।",
+      "of": "91fc911e",
+      "at": [
+        "southlake-christian:divisions[2].departments[10].courses[0].description"
+      ]
+    },
+    {
+      "t": "Basic Acrylic Painting",
+      "of": "dc34be3e",
+      "at": [
+        "southlake-christian:divisions[2].departments[10].courses[1].title"
+      ]
+    },
+    {
+      "t": "acrylic में पेंटिंग के बुनियादी कौशल, रंग सिद्धांत, composition और still-life के काम के साथ।",
+      "of": "eee41650",
+      "at": [
+        "southlake-christian:divisions[2].departments[10].courses[1].description"
+      ]
+    },
+    {
+      "t": "Basic Drawing",
+      "of": "c4a0189b",
+      "at": [
+        "southlake-christian:divisions[2].departments[10].courses[2].title"
+      ]
+    },
+    {
+      "t": "देखकर चित्र और शेडिंग बनाना, रंग सिद्धांत और composition के साथ।",
+      "of": "6b3a1c23",
+      "at": [
+        "southlake-christian:divisions[2].departments[10].courses[2].description"
+      ]
+    },
+    {
+      "t": "GD - Illustrator",
+      "of": "735ebf7c",
+      "at": [
+        "southlake-christian:divisions[2].departments[10].courses[3].title"
+      ]
+    },
+    {
+      "t": "Adobe Illustrator में डिजिटल डिज़ाइन: चित्र, लोगो और दूसरी ख़ास बनाई गई कलाकृतियाँ।",
+      "of": "431ed397",
+      "at": [
+        "southlake-christian:divisions[2].departments[10].courses[3].description"
+      ]
+    },
+    {
+      "t": "GD - Photoshop",
+      "of": "cbf793ad",
+      "at": [
+        "southlake-christian:divisions[2].departments[10].courses[4].title"
+      ]
+    },
+    {
+      "t": "Adobe Photoshop में ग्राफ़िक डिज़ाइन और फ़ोटो एडिटिंग, जो शुरुआत से सिखाई जाती है।",
+      "of": "5cee64b7",
+      "at": [
+        "southlake-christian:divisions[2].departments[10].courses[4].description"
+      ]
+    },
+    {
+      "t": "Photography I-IV",
+      "of": "83ad8bed",
+      "at": [
+        "southlake-christian:divisions[2].departments[10].courses[5].title"
+      ]
+    },
+    {
+      "t": "कैमरा चलाना, composition और रोशनी, और स्कूल की कला प्रदर्शनियों में दिखाया जाने वाला काम।",
+      "of": "48711606",
+      "at": [
+        "southlake-christian:divisions[2].departments[10].courses[5].description"
+      ]
+    },
+    {
+      "t": "Yearbook I-IV",
+      "of": "21750522",
+      "at": [
+        "southlake-christian:divisions[2].departments[10].courses[6].title"
+      ]
+    },
+    {
+      "t": "छात्र पन्ने डिज़ाइन करते हैं, लेख लिखते हैं, तस्वीरें लेते हैं और स्कूल की yearbook तैयार करते हैं।",
+      "of": "12384d11",
+      "at": [
+        "southlake-christian:divisions[2].departments[10].courses[6].description"
+      ]
+    },
+    {
+      "t": "कला की समझ",
+      "of": "dfc581fe",
+      "at": [
+        "southlake-christian:divisions[2].departments[11].name"
+      ]
+    },
+    {
+      "t": "Philosophy of Film",
+      "of": "4f178d63",
+      "at": [
+        "southlake-christian:divisions[2].departments[11].courses[0].title"
+      ]
+    },
+    {
+      "t": "छात्र फ़िल्में देखते हैं और उन पर चर्चा करते हैं, ताकि मसीही नज़रिए से दर्शनशास्त्र को समझ सकें।",
+      "of": "6ca5818d",
+      "at": [
+        "southlake-christian:divisions[2].departments[11].courses[0].description"
+      ]
+    },
+    {
       "t": "K – कक्षा 5",
       "of": "db1442db",
       "at": [
@@ -24030,13 +25661,6 @@
       "of": "0ed0a82c",
       "at": [
         "trinity-episcopal:divisions[1].departments[4].courses[11].description"
-      ]
-    },
-    {
-      "t": "PE",
-      "of": "2c0000fe",
-      "at": [
-        "trinity-episcopal:divisions[1].departments[4].courses[12].title"
       ]
     },
     {

@@ -23,7 +23,7 @@
  *     "computed figures are never typed" on the Wells Fargo Cup card.
  *   - --check compares BYTE FOR BYTE, prose included. A hand edit to a
  *     templated sentence therefore fails the build, on purpose: a wording
- *     change goes into the template below, which moves all 11 schools at once.
+ *     change goes into the template below, which moves every school at once.
  *     Fields outside the templates (`flags`, `ledgerTitle`, the other cards,
  *     each note's institutional prefix) are not checked.
  *

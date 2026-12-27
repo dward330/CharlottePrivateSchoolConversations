@@ -128,6 +128,23 @@ https://hbculifestyle.com/hbcu-colleges-list/, which lists "Tuskegee University 
 |---|---|
 | Tuskegee University | Tuskegee, AL — added 2026-11-04 (hgprofile) |
 
+### Roster additions, 2026-12-27
+
+Added for SouthLake Christian Academy’s undated college list (plan `add-southlake-christian`),
+the first list to name either. Both are on the 107-school federal roster saved below
+("Bethune-Cookman University / Private, 4 Year / Daytona Beach, FL" and "Shaw University /
+Private, 4 Year / Raleigh, NC"). 107 is unchanged.
+
+| Institution | Notes |
+|---|---|
+| Bethune-Cookman University | Daytona Beach, FL — added 2026-12-27 (add-southlake-christian) |
+| Shaw University | Raleigh, NC — added 2026-12-27 (add-southlake-christian) |
+
+The same list writes two members its own way, and both resolve through `ALIAS` in
+`src/data/collegeMemberships.ts`: "NC Agriculture & Technical State University" (North
+Carolina A&T State University) and "Winston-Salem University" (Winston-Salem State
+University; the list drops the word "State", and no other institution has that name).
+
 ### Explicitly NOT HBCUs (guard against substring false-positives)
 
 These appear on the lists and superficially resemble an HBCU name but are **not**

@@ -150,15 +150,17 @@ function CupSigned({ value }: { value: number }) {
  * "2025–26 season", "2023–24 to 2025–26 · 3 seasons", or, when a season inside
  * the run is left out, the seasons themselves: "2023–24 and 2025–26 · 2 seasons".
  * Season labels are school years ("2023–24"); the count is derived, never typed.
+ * In fa and ar the labels arrive with render-time bidi marks around them, so they are
+ * read without the marks, or the year is NaN and the line prints "0 seasons".
  */
 function barPeriodText(period: WinBar['period'], t: ReturnType<typeof useTranslation>['t']) {
-  const start = (label: string) => Number(label.slice(0, 4))
+  const start = (label: string) => Number(stripBidiMarks(label).slice(0, 4))
   const label = (y: number) => `${y}–${String(y + 1).slice(2)}`
   const to = period.to ?? period.from
   const all: string[] = []
   for (let y = start(period.from); y <= start(to); y++) all.push(label(y))
-  const skip = new Set(period.skip ?? [])
-  const seasons = all.filter((s) => !skip.has(s)).map(keepSeasonsWhole)
+  const skip = new Set((period.skip ?? []).map(stripBidiMarks))
+  const seasons = all.filter((s) => !skip.has(s)).map((s) => keepSeasonsWhole(isolateFigures(s)))
   if (seasons.length === 1) return t('sports.barPeriodOne', { season: seasons[0] })
   if (!skip.size) return t('sports.barPeriodSpan', { from: seasons[0], to: seasons.at(-1), count: seasons.length })
   return t('sports.barPeriodList', {
@@ -1210,7 +1212,7 @@ export function FacilitiesBody({ data }: { data: Facilities }) {
               {data.care.map((c) => (
                 <div key={c.label} className="sports-care-row">
                   <span className="sports-care-label">{c.label}</span>
-                  <span>{c.text}</span>
+                  <span>{localizeMoneyText(c.text)}</span>
                 </div>
               ))}
             </div>
