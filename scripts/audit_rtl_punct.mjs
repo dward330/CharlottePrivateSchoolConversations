@@ -28,6 +28,8 @@
  *      right of the text (the guillemets themselves mirror correctly either way).
  *   D. a "#" that opens a Latin word ("#OnePrepStrong") must draw left of the
  *      letter after it (plan addschoolglanceprep's follow-up, 2026-12-24).
+ *   E. in a digit-hyphen-letter label ("8-A", "2-D") the number must draw left of the
+ *      letter (plan transportcatholic, 2026-12-27).
  * Each mark is compared with the letter or digit next to it ON THE SAME LINE: a
  * long quote wraps, and a glyph on the line above says nothing.
  * The patterns are read out of format.ts at startup, never copied, so the audit
@@ -137,6 +139,8 @@ const PATTERNS = {
   // Shape D, measured rather than skipped: HASHTAG's lookbehind refuses a "#" that
   // already has its LRM, so the census takes the "#" with or without one.
   hashtag: live('HASHTAG').replace(/\(\?<!\[\^(.*?)\]\)/, (_, cls) => `(?<=^|[${cls}\\u200E])`),
+  // Shape E, the same way: drop the LRM from the lookbehind so a fixed label is measured.
+  digitLabel: live('DIGIT_LABEL').replace('\\u200E', ''),
 }
 
 const slugs = JSON.parse(readFileSync(join(ROOT, 'src/data/schools.json'), 'utf8')).schools.map((s) => s.slug)
@@ -222,6 +226,12 @@ const harvest = (rootSel = 'body') => page.evaluate(([P, rootSel]) => {
         if (ADDRESS.test(tokenAt(v, m.index))) continue
         const hash = box(n, m.index), letter = box(n, m.index + 1)
         if (hash && letter && sameLine(hash, letter) && hash.left > letter.left + 1) push(out, n, 'D', '"#" drawn right of its word')
+      }
+      // E: the number of a digit-hyphen-letter label draws left of its letter.
+      for (const m of v.matchAll(new RegExp(P.digitLabel, 'g'))) {
+        if (ADDRESS.test(tokenAt(v, m.index))) continue
+        const digit = box(n, m.index), letter = box(n, m.index + m[0].length + 1)
+        if (digit && letter && sameLine(digit, letter) && digit.left > letter.left + 1) push(out, n, 'E', `label drawn as letter-number: "${v.slice(m.index, m.index + m[0].length + 2)}"`)
       }
       // C: an English quote's opening mark left of its first letter, closing mark
       // right of its last.

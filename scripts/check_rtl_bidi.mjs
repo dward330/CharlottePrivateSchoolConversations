@@ -87,6 +87,8 @@ const LATIN_PUNCT_REGEXES = {
   /^["'“‘«(]/,
   HASHTAG:
   /(?<![^\s"'“‘«(\u2066])#(?=[A-Za-z])/g,
+  DIGIT_LABEL:
+  /(?<![A-Za-z\d.,:/_$≈\u2066\u200E\-–])\d+(?=-[A-Z](?![A-Za-z\d]))/g,
   ADDRESS:
   /:\/\/|www\.|@/,
 }
@@ -349,6 +351,11 @@ const PUNCT_CASES = [
   ['ببینید https://x.org/page#top متن', 'ببینید https://x.org/page#top متن', 'URL fragment: no mark'],
   ['کلاس #3 متن', 'کلاس #3 متن', 'hashtag on a digit: untouched'],
   ['a@b.org #tag', 'a@b.org {LRM}#tag', 'hashtag beside an email: email untouched'],
+  ['اتوبوس 8-A', 'اتوبوس {LRM}8-A', 'digit label: a bus name after a Farsi word'],
+  ['مقرر 2-D Art في', 'مقرر {LRM}2-D Art في', 'digit label: English words follow'],
+  ['8-A', '{LRM}8-A', 'digit label: on its own'],
+  ['الحافلة A-15 و4A', 'الحافلة A-15 و4A', 'letter first, or no hyphen: untouched'],
+  ['ببینید https://x.org/8-A متن', 'ببینید https://x.org/8-A متن', 'digit label in a URL: no mark'],
 ]
 const rtlKeep = makeKeepLatin(true)
 const ltrKeep = makeKeepLatin(false)

@@ -174,6 +174,10 @@ const LEADING_NEUTRAL =
 const HASHTAG =
   /(?<![^\s"'“‘«(\u2066])#(?=[A-Za-z])/g
 
+/** Shape E: the number that opens a digit-hyphen-letter label (8-A, 2-D), not yet after an LRM. */
+const DIGIT_LABEL =
+  /(?<![A-Za-z\d.,:/_$≈\u2066\u200E\-–])\d+(?=-[A-Z](?![A-Za-z\d]))/g
+
 /** A web address or an email. An autolink takes everything up to whitespace
     (`\S+`), so a mark touching one would end up inside its href. */
 const ADDRESS =
@@ -230,7 +234,7 @@ function tokenAt(text: string, at: number): string {
  *     "… 4:00 p.m." in Farsi         ->  ".p.m"
  *     "تقول “Lake Normal High School”" ->  the curly quotes face the wrong way
  *
- * Four shapes are fixed, each closed and narrow:
+ * Five shapes are fixed, each closed and narrow:
  *   A. An abbreviation's final period (a closed word list, or dotted segments of
  *      1–2 letters: "p.m.", "D.C.", "Ph.D.") gets an LRM after it.
  *   B. A string with a Latin letter and no Arabic-script letter gets an LRM after a
@@ -252,6 +256,13 @@ function tokenAt(text: string, at: number): string {
  *      addschoolglanceprep, 2026-12-23). With the strong-L LRM before it and a Latin
  *      letter after it, it resolves left to right (rule N1). Only a "#" at the start
  *      of a token, so a URL fragment ("/page#top") and "#3" are left alone.
+ *   E. A number joined by a hyphen to one capital letter ("8-A", "2-D Art") gets an LRM
+ *      before it. The hyphen is neutral, and after an Arabic letter the digit is an
+ *      Arabic number, so the label drew turned round: Charlotte Catholic's Bus 8-A
+ *      read "A-8", a different bus, and "2-D" read "D-2" (plan transportcatholic,
+ *      2026-12-27). An LRM rather than an isolate, so the English words that follow
+ *      ("2-D Art") stay in the same left-to-right run. "4A" and "A-15" draw correctly
+ *      without it, and a number range is isolateFigures()'s job.
  *
  * WHY AN LRM WORKS HERE when the money comment above says it is "not sufficient".
  * Money is a "$"-digit cluster positioned as a unit; an LRM beside it does not move
@@ -275,7 +286,7 @@ export function keepLatinPunctuation(text: string): string {
   if (!isRtl()) return text
   let out = text
   const hasArabic = ARABIC_SCRIPT.test(out)
-  // C, then A, then D, then B.
+  // C, then A, then D, then E, then B.
   if (hasArabic) {
     out = out.replace(QUOTED_SPAN, (span, at: number, whole: string) =>
       whole[at - 1] === LRI || !/[A-Za-z]/.test(span) || ARABIC_SCRIPT.test(span) || ADDRESS.test(span)
@@ -286,6 +297,8 @@ export function keepLatinPunctuation(text: string): string {
   out = out.replace(ABBREVIATION_PERIOD, (m, at: number, whole: string) =>
     ADDRESS.test(tokenAt(whole, at)) ? m : `${m}${LRM}`)
   out = out.replace(HASHTAG, (m, at: number, whole: string) =>
+    ADDRESS.test(tokenAt(whole, at)) ? m : `${LRM}${m}`)
+  out = out.replace(DIGIT_LABEL, (m, at: number, whole: string) =>
     ADDRESS.test(tokenAt(whole, at)) ? m : `${LRM}${m}`)
   if (!hasArabic && /[A-Za-z]/.test(out)) {
     const lastToken = out.slice(out.search(/\S*$/))

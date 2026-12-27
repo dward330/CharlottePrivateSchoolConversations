@@ -119,6 +119,8 @@
       "at": [
         "providence-day:routes.pickups.rows[0].pickup",
         "providence-day:routes.pickups.rows[1].pickup",
+        "charlotte-catholic:routes.groups[0].rows[0].stops[1].time",
+        "charlotte-catholic:carpool.cells[2].value",
         "charlotte-country-day:routes.groups[0].rows[4].stops[1].time"
       ]
     },
@@ -128,6 +130,8 @@
       "at": [
         "providence-day:routes.pickups.rows[0].dropoffs[0]",
         "providence-day:routes.pickups.rows[1].dropoffs[0]",
+        "charlotte-catholic:routes.groups[1].rows[1].stops[2].time",
+        "charlotte-catholic:routes.groups[1].rows[6].stops[4].time",
         "charlotte-country-day:routes.groups[1].rows[3].stops[2].time",
         "charlotte-country-day:routes.groups[1].rows[4].stops[2].time"
       ]
@@ -146,6 +150,12 @@
         "providence-day:routes.pickups.rows[2].pickup",
         "charlotte-latin:routes.departures.groups[0].rows[4].mornings[0].time",
         "charlotte-latin:routes.departures.groups[0].rows[5].mornings[0].time",
+        "charlotte-catholic:routes.groups[0].rows[0].stops[2].time",
+        "charlotte-catholic:routes.groups[0].rows[1].stops[3].time",
+        "charlotte-catholic:routes.groups[0].rows[2].stops[1].time",
+        "charlotte-catholic:routes.groups[0].rows[4].stops[1].time",
+        "charlotte-catholic:routes.groups[0].rows[5].stops[3].time",
+        "charlotte-catholic:routes.groups[0].rows[7].stops[3].time",
         "charlotte-country-day:routes.groups[0].rows[2].stops[0].time"
       ]
     },
@@ -155,6 +165,11 @@
       "at": [
         "providence-day:routes.pickups.rows[2].dropoffs[0]",
         "providence-day:routes.pickups.rows[5].dropoffs[1]",
+        "charlotte-catholic:routes.groups[1].rows[0].stops[1].time",
+        "charlotte-catholic:routes.groups[1].rows[1].stops[1].time",
+        "charlotte-catholic:routes.groups[1].rows[2].stops[1].time",
+        "charlotte-catholic:routes.groups[1].rows[3].stops[1].time",
+        "charlotte-catholic:routes.groups[1].rows[6].stops[3].time",
         "charlotte-country-day:routes.groups[1].rows[0].stops[3].time"
       ]
     },
@@ -173,6 +188,7 @@
         "providence-day:routes.pickups.rows[4].pickup",
         "charlotte-latin:routes.departures.groups[0].rows[6].mornings[0].time",
         "charlotte-latin:routes.departures.groups[0].rows[7].mornings[0].time",
+        "charlotte-catholic:routes.groups[0].rows[8].stops[3].time",
         "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
       ]
     },
@@ -181,7 +197,8 @@
       "of": "f7b619f3",
       "at": [
         "providence-day:routes.pickups.rows[3].dropoffs[0]",
-        "providence-day:routes.pickups.rows[4].dropoffs[0]"
+        "providence-day:routes.pickups.rows[4].dropoffs[0]",
+        "charlotte-catholic:routes.groups[1].rows[5].stops[1].time"
       ]
     },
     {
@@ -218,6 +235,8 @@
       "at": [
         "providence-day:routes.pickups.rows[5].dropoffs[0]",
         "providence-day:routes.pickups.rows[8].dropoffs[0]",
+        "charlotte-catholic:routes.groups[1].rows[6].stops[2].time",
+        "charlotte-catholic:routes.groups[1].rows[8].stops[2].time",
         "charlotte-country-day:routes.groups[1].rows[1].stops[1].time",
         "charlotte-country-day:routes.groups[1].rows[2].stops[1].time",
         "charlotte-country-day:routes.groups[1].rows[3].stops[1].time",
@@ -637,7 +656,8 @@
       "t": "Dépose du matin",
       "of": "4129b918",
       "at": [
-        "providence-day:carpool.cells[0].title"
+        "providence-day:carpool.cells[0].title",
+        "charlotte-catholic:carpool.cells[4].title"
       ]
     },
     {
@@ -812,6 +832,7 @@
       "at": [
         "providence-day:ask.headline",
         "charlotte-latin:ask.headline",
+        "charlotte-catholic:ask.headline",
         "charlotte-country-day:ask.headline",
         "cannon:ask.headline"
       ]
@@ -1037,6 +1058,7 @@
       "of": "08435fbc",
       "at": [
         "charlotte-latin:routes.departures.groups[0].rows[0].mornings[0].time",
+        "charlotte-catholic:routes.groups[0].rows[1].stops[1].time",
         "charlotte-country-day:routes.groups[0].rows[4].stops[0].time"
       ]
     },
@@ -1047,6 +1069,8 @@
         "charlotte-latin:routes.departures.groups[0].rows[1].mornings[0].time",
         "charlotte-latin:routes.departures.groups[0].rows[2].mornings[0].time",
         "charlotte-latin:routes.departures.groups[0].rows[3].mornings[0].time",
+        "charlotte-catholic:routes.groups[0].rows[3].stops[3].time",
+        "charlotte-catholic:routes.groups[0].rows[6].stops[3].time",
         "charlotte-country-day:routes.groups[0].rows[1].stops[0].time"
       ]
     },
@@ -1744,6 +1768,951 @@
       ]
     },
     {
+      "t": "Se rendre à Charlotte Catholic : neuf bus conduisent les élèves à l’école et les ramènent, et desservent Ballantyne, Matthews, Dilworth et l’est de Charlotte. Les élèves titulaires du permis de conduire peuvent acheter un permis de stationnement tant qu’il reste des places, en commençant par ceux de dernière année.",
+      "of": "af19e448",
+      "at": [
+        "charlotte-catholic:lead.strong"
+      ]
+    },
+    {
+      "t": "Les Mecklenburg Area Catholic Schools (MACS) gèrent les bus, et les familles s’inscrivent sur leur portail. Pour 2026–27, les inscriptions ont ouvert le 15 avril, et des frais de retard s’appliquaient après le 15 mai.",
+      "of": "6809eac7",
+      "at": [
+        "charlotte-catholic:lead.muted"
+      ]
+    },
+    {
+      "t": "bus vers l’école et au retour",
+      "of": "997877ab",
+      "at": [
+        "charlotte-catholic:stats[0].label"
+      ]
+    },
+    {
+      "t": "chacun avec un trajet le matin et un l’après-midi, et une heure à chaque arrêt",
+      "of": "68f38b45",
+      "at": [
+        "charlotte-catholic:stats[0].note"
+      ]
+    },
+    {
+      "t": "passager du bus, aller-retour",
+      "of": "bfada07d",
+      "at": [
+        "charlotte-catholic:stats[1].label"
+      ]
+    },
+    {
+      "t": "par enfant pour 2026–27, plus $75 de frais d’inscription",
+      "of": "931a6a4b",
+      "at": [
+        "charlotte-catholic:stats[1].note"
+      ]
+    },
+    {
+      "t": "3:25 p.m.",
+      "of": "0af601bc",
+      "at": [
+        "charlotte-catholic:stats[2].value",
+        "charlotte-catholic:routes.groups[1].rows[0].stops[0].time",
+        "charlotte-catholic:routes.groups[1].rows[1].stops[0].time",
+        "charlotte-catholic:routes.groups[1].rows[2].stops[0].time",
+        "charlotte-catholic:routes.groups[1].rows[3].stops[0].time",
+        "charlotte-catholic:routes.groups[1].rows[4].stops[0].time",
+        "charlotte-catholic:routes.groups[1].rows[5].stops[0].time",
+        "charlotte-catholic:routes.groups[1].rows[7].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[0].stops[2].time"
+      ]
+    },
+    {
+      "t": "heure à laquelle la plupart des bus quittent l’école",
+      "of": "86292747",
+      "at": [
+        "charlotte-catholic:stats[2].label"
+      ]
+    },
+    {
+      "t": "7 sur 9 ; les deux autres partent à 3:00 p.m.",
+      "of": "54ca9399",
+      "at": [
+        "charlotte-catholic:stats[2].note"
+      ]
+    },
+    {
+      "t": "permis de stationnement pour élève",
+      "of": "48609f29",
+      "at": [
+        "charlotte-catholic:stats[3].label"
+      ]
+    },
+    {
+      "t": "pour 2026–27 ; les élèves de dernière année achètent en premier",
+      "of": "d7b60c62",
+      "at": [
+        "charlotte-catholic:stats[3].note"
+      ]
+    },
+    {
+      "t": "9 bus conduisent les élèves à Charlotte Catholic et les ramènent, avec une heure à chaque arrêt. Sept quittent l’école à 3:25 p.m. et deux à 3:00 p.m.",
+      "of": "c430ac1c",
+      "at": [
+        "charlotte-catholic:routes.headline"
+      ]
+    },
+    {
+      "t": "Lignes du matin",
+      "of": "be147ebf",
+      "at": [
+        "charlotte-catholic:routes.groups[0].name",
+        "charlotte-country-day:routes.groups[0].name"
+      ]
+    },
+    {
+      "t": "Bus 21",
+      "of": "3223c7ee",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[0].name",
+        "charlotte-catholic:routes.groups[1].rows[0].name"
+      ]
+    },
+    {
+      "t": "6:53 a.m.",
+      "of": "234ab635",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[0].stops[0].time"
+      ]
+    },
+    {
+      "t": "Bus 9",
+      "of": "f0cd3a26",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[1].name",
+        "charlotte-catholic:routes.groups[1].rows[1].name"
+      ]
+    },
+    {
+      "t": "6:35 a.m.",
+      "of": "133fbbc1",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[1].stops[0].time",
+        "charlotte-catholic:routes.groups[0].rows[7].stops[0].time",
+        "charlotte-catholic:routes.groups[0].rows[8].stops[1].time"
+      ]
+    },
+    {
+      "t": "6:55 a.m.",
+      "of": "c1a2a18f",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[1].stops[2].time",
+        "charlotte-catholic:routes.groups[0].rows[4].stops[0].time",
+        "charlotte-catholic:routes.groups[0].rows[5].stops[2].time",
+        "charlotte-catholic:routes.groups[0].rows[7].stops[2].time",
+        "charlotte-catholic:routes.groups[0].rows[8].stops[2].time"
+      ]
+    },
+    {
+      "t": "Bus 11",
+      "of": "3a26131d",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[2].name",
+        "charlotte-catholic:routes.groups[1].rows[2].name"
+      ]
+    },
+    {
+      "t": "6:40 a.m.",
+      "of": "ca054be5",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[2].stops[0].time",
+        "charlotte-catholic:routes.groups[0].rows[5].stops[1].time",
+        "charlotte-catholic:routes.groups[0].rows[6].stops[1].time"
+      ]
+    },
+    {
+      "t": "Bus 5",
+      "of": "fccd4d0a",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[3].name",
+        "charlotte-catholic:routes.groups[1].rows[3].name"
+      ]
+    },
+    {
+      "t": "6:20 a.m.",
+      "of": "f108c29f",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[3].stops[0].time"
+      ]
+    },
+    {
+      "t": "6:32 a.m.",
+      "of": "ae0ebd3e",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[3].stops[1].time"
+      ]
+    },
+    {
+      "t": "6:50 a.m.",
+      "of": "f5697856",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[3].stops[2].time",
+        "charlotte-catholic:routes.groups[0].rows[6].stops[2].time",
+        "charlotte-catholic:late.entries[0].chip.when"
+      ]
+    },
+    {
+      "t": "Bus A-15",
+      "of": "4abbc8b7",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[4].name",
+        "charlotte-catholic:routes.groups[1].rows[4].name"
+      ]
+    },
+    {
+      "t": "Bus A-16",
+      "of": "4bbbca4a",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[5].name",
+        "charlotte-catholic:routes.groups[1].rows[5].name"
+      ]
+    },
+    {
+      "t": "6:30 a.m.",
+      "of": "77755ab0",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[5].stops[0].time",
+        "charlotte-catholic:routes.groups[0].rows[6].stops[0].time"
+      ]
+    },
+    {
+      "t": "Bus 8-A",
+      "of": "2bb99487",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[6].name",
+        "charlotte-catholic:routes.groups[1].rows[6].name"
+      ]
+    },
+    {
+      "t": "Bus 10",
+      "of": "3926118a",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[7].name",
+        "charlotte-catholic:routes.groups[1].rows[7].name"
+      ]
+    },
+    {
+      "t": "6:46 a.m.",
+      "of": "2e11ca3f",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[7].stops[1].time"
+      ]
+    },
+    {
+      "t": "Bus 3",
+      "of": "f6cd4398",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[8].name",
+        "charlotte-catholic:routes.groups[1].rows[8].name"
+      ]
+    },
+    {
+      "t": "6:15 a.m.",
+      "of": "ec434753",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[8].stops[0].time"
+      ]
+    },
+    {
+      "t": "Lignes de l’après-midi",
+      "of": "bd4efd87",
+      "at": [
+        "charlotte-catholic:routes.groups[1].name",
+        "charlotte-country-day:routes.groups[1].name"
+      ]
+    },
+    {
+      "t": "3:45 p.m.",
+      "of": "646e8902",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[0].stops[2].time",
+        "charlotte-catholic:routes.groups[1].rows[4].stops[1].time",
+        "charlotte-catholic:routes.groups[1].rows[5].stops[2].time",
+        "charlotte-catholic:routes.groups[1].rows[7].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[1].stops[2].time",
+        "charlotte-country-day:routes.groups[1].rows[2].stops[2].time",
+        "charlotte-country-day:routes.groups[1].rows[5].stops[2].time"
+      ]
+    },
+    {
+      "t": "4:05 p.m.",
+      "of": "8f14aae3",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[1].stops[3].time",
+        "charlotte-country-day:routes.groups[1].rows[3].stops[3].time"
+      ]
+    },
+    {
+      "t": "4:00 p.m.",
+      "of": "63525de2",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[3].stops[2].time",
+        "charlotte-catholic:routes.groups[1].rows[8].stops[3].time",
+        "charlotte-catholic:carpool.cells[3].value"
+      ]
+    },
+    {
+      "t": "4:25 p.m.",
+      "of": "192099d5",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[3].stops[3].time"
+      ]
+    },
+    {
+      "t": "3:52 p.m.",
+      "of": "3855592e",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[5].stops[3].time"
+      ]
+    },
+    {
+      "t": "3:00 p.m.",
+      "of": "436af2cf",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[6].stops[0].time",
+        "charlotte-catholic:routes.groups[1].rows[8].stops[0].time",
+        "charlotte-catholic:late.entries[1].chip.when",
+        "charlotte-country-day:routes.groups[1].rows[0].stops[0].time",
+        "cannon:stats[3].value",
+        "cannon:carpool.cells[2].value"
+      ]
+    },
+    {
+      "t": "3:07 p.m.",
+      "of": "38c54bb8",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[6].stops[1].time"
+      ]
+    },
+    {
+      "t": "3:55 p.m.",
+      "of": "0abdbd01",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[7].stops[2].time",
+        "charlotte-country-day:routes.groups[1].rows[1].stops[3].time"
+      ]
+    },
+    {
+      "t": "4:10 p.m.",
+      "of": "6f208825",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[7].stops[3].time"
+      ]
+    },
+    {
+      "t": "3:15 p.m.",
+      "of": "3333aba5",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[8].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[0].stops[1].time"
+      ]
+    },
+    {
+      "t": "Beaucoup de ces bus desservent aussi Holy Trinity et d’autres campus de MACS (Mecklenburg Area Catholic Schools) : on ne montre donc ici que la partie de chaque trajet qu’emprunte un élève de Charlotte Catholic. MACS a établi cet horaire en mars 2026, avant de savoir qui prendrait le bus. MACS prévoyait de fixer les lignes et les heures après avoir compté les passagers, et un arrêt peut être déplacé vers un endroit plus sûr à proximité.",
+      "of": "241574e3",
+      "at": [
+        "charlotte-catholic:routes.note"
+      ]
+    },
+    {
+      "t": "Une place aller-retour coûte $2,146.00 par enfant pour 2026–27. Le court trajet depuis Harris YMCA coûte moins cher.",
+      "of": "a989095f",
+      "at": [
+        "charlotte-catholic:cost.headline"
+      ]
+    },
+    {
+      "t": "Passager aller-retour",
+      "of": "9d887c1b",
+      "at": [
+        "charlotte-catholic:cost.cells[0].title"
+      ]
+    },
+    {
+      "t": "Trajets du matin et de l’après-midi pour un enfant en 2026–27.",
+      "of": "4d7e1bf7",
+      "at": [
+        "charlotte-catholic:cost.cells[0].text"
+      ]
+    },
+    {
+      "t": "Passager aller simple",
+      "of": "ae246945",
+      "at": [
+        "charlotte-catholic:cost.cells[1].title"
+      ]
+    },
+    {
+      "t": "Trajets du matin ou de l’après-midi pour un enfant en 2026–27.",
+      "of": "8a8b1b25",
+      "at": [
+        "charlotte-catholic:cost.cells[1].text"
+      ]
+    },
+    {
+      "t": "Harris YMCA, aller-retour",
+      "of": "9191b530",
+      "at": [
+        "charlotte-catholic:cost.cells[2].title"
+      ]
+    },
+    {
+      "t": "Les deux trajets entre Harris YMCA et l’école en 2026–27.",
+      "of": "82101226",
+      "at": [
+        "charlotte-catholic:cost.cells[2].text"
+      ]
+    },
+    {
+      "t": "Harris YMCA, aller simple",
+      "of": "b4ff982e",
+      "at": [
+        "charlotte-catholic:cost.cells[3].title"
+      ]
+    },
+    {
+      "t": "Le matin ou l’après-midi seulement, en 2026–27.",
+      "of": "273aa889",
+      "at": [
+        "charlotte-catholic:cost.cells[3].text"
+      ]
+    },
+    {
+      "t": "Frais d’inscription",
+      "of": "129cc648",
+      "at": [
+        "charlotte-catholic:cost.cells[4].title"
+      ]
+    },
+    {
+      "t": "S’ajoutent aux tarifs de $2,146.00 et $1,452.00 pour 2026–27, pour chaque enfant. Ils ne sont pas remboursés.",
+      "of": "37026cd8",
+      "at": [
+        "charlotte-catholic:cost.cells[4].text"
+      ]
+    },
+    {
+      "t": "Frais d’inscription tardive",
+      "of": "259d4122",
+      "at": [
+        "charlotte-catholic:cost.cells[5].title"
+      ]
+    },
+    {
+      "t": "Le formulaire prévoit des frais de retard après le 15 mai 2026, mais n’en donne pas le montant.",
+      "of": "ce421100",
+      "at": [
+        "charlotte-catholic:cost.cells[5].text"
+      ]
+    },
+    {
+      "t": "À combien s’élèvent les frais de retard si l’on s’inscrit au bus après la date limite ?",
+      "of": "6e236efd",
+      "at": [
+        "charlotte-catholic:cost.cells[5].question"
+      ]
+    },
+    {
+      "t": "Plus d’un enfant",
+      "of": "e2fbd031",
+      "at": [
+        "charlotte-catholic:cost.cells[6].title"
+      ]
+    },
+    {
+      "t": "Les tarifs sont par enfant. Le formulaire n’indique pas de prix plus bas pour un deuxième enfant.",
+      "of": "d661b870",
+      "at": [
+        "charlotte-catholic:cost.cells[6].text"
+      ]
+    },
+    {
+      "t": "Comment c’est facturé",
+      "of": "4bc940ee",
+      "at": [
+        "charlotte-catholic:cost.cells[7].title"
+      ]
+    },
+    {
+      "t": "Le bus figure sur une ligne à part du relevé de scolarité et est prélevé avec les frais de scolarité. Les familles qui s’inscrivent après le début de la facturation en juin paient le solde dû avant la rentrée.",
+      "of": "40e65595",
+      "at": [
+        "charlotte-catholic:cost.cells[7].text"
+      ]
+    },
+    {
+      "t": "L’aide aux frais de scolarité ne couvre pas les frais de bus.",
+      "of": "90d3b6bb",
+      "at": [
+        "charlotte-catholic:cost.note"
+      ]
+    },
+    {
+      "t": "Le bus 8-A s’arrête à Harris YMCA à l’aller comme au retour, et le court trajet entre les deux a son propre tarif, plus bas. L’école n’indique pas de bus tardif pour ses propres élèves.",
+      "of": "9b50b6ed",
+      "at": [
+        "charlotte-catholic:late.headline"
+      ]
+    },
+    {
+      "t": "De Harris YMCA à l’école",
+      "of": "b7e906df",
+      "at": [
+        "charlotte-catholic:late.entries[0].title"
+      ]
+    },
+    {
+      "t": "Le bus 8-A s’arrête à Harris YMCA et arrive à l’école à 7:05 a.m.",
+      "of": "83659483",
+      "at": [
+        "charlotte-catholic:late.entries[0].text"
+      ]
+    },
+    {
+      "t": "De l’école à Harris YMCA",
+      "of": "f2af6579",
+      "at": [
+        "charlotte-catholic:late.entries[1].title"
+      ]
+    },
+    {
+      "t": "Le bus 8-A quitte l’école et arrive à Harris YMCA à 3:07 p.m.",
+      "of": "76fb398a",
+      "at": [
+        "charlotte-catholic:late.entries[1].text"
+      ]
+    },
+    {
+      "t": "Les familles s’inscrivent sur le portail de MACS (Mecklenburg Area Catholic Schools). Pour 2026–27, les inscriptions ont ouvert le 15 avril, et des frais de retard s’appliquaient après le 15 mai.",
+      "of": "992a3a16",
+      "at": [
+        "charlotte-catholic:signup.headline"
+      ]
+    },
+    {
+      "t": "15 avril",
+      "of": "07ae9cdb",
+      "at": [
+        "charlotte-catholic:signup.entries[0].chip.when"
+      ]
+    },
+    {
+      "t": "Ouverture des inscriptions",
+      "of": "57db52b9",
+      "at": [
+        "charlotte-catholic:signup.entries[0].title",
+        "charlotte-country-day:signup.entries[0].title"
+      ]
+    },
+    {
+      "t": "Pour 2026–27, les élèves déjà inscrits à l’école pouvaient s’inscrire au bus sur le portail de MACS à partir du 15 avril 2026.",
+      "of": "6472de27",
+      "at": [
+        "charlotte-catholic:signup.entries[0].text"
+      ]
+    },
+    {
+      "t": "15 mai",
+      "of": "3b28a9a4",
+      "at": [
+        "charlotte-catholic:signup.entries[1].chip.when"
+      ]
+    },
+    {
+      "t": "Dernier jour avant les frais de retard",
+      "of": "89321523",
+      "at": [
+        "charlotte-catholic:signup.entries[1].title"
+      ]
+    },
+    {
+      "t": "Les familles inscrites après le 15 mai 2026 devaient des frais de retard pour 2026–27.",
+      "of": "a0b8e8db",
+      "at": [
+        "charlotte-catholic:signup.entries[1].text"
+      ]
+    },
+    {
+      "t": "10 août",
+      "of": "6a5c6afd",
+      "at": [
+        "charlotte-catholic:signup.entries[2].chip.when"
+      ]
+    },
+    {
+      "t": "Les cartes de bus sont envoyées par la poste",
+      "of": "84031eca",
+      "at": [
+        "charlotte-catholic:signup.entries[2].title"
+      ]
+    },
+    {
+      "t": "La date d’envoi des cartes 2026–27 était le 10 août 2026. Les élèves ont besoin d’une carte pour monter.",
+      "of": "3d1a4ec3",
+      "at": [
+        "charlotte-catholic:signup.entries[2].text"
+      ]
+    },
+    {
+      "t": "PLACES",
+      "of": "ca8d67a1",
+      "at": [
+        "charlotte-catholic:signup.entries[3].chip.word"
+      ]
+    },
+    {
+      "t": "Une place n’est pas garantie",
+      "of": "c71f43a0",
+      "at": [
+        "charlotte-catholic:signup.entries[3].title"
+      ]
+    },
+    {
+      "t": "Être inscrit dans une école MACS ne garantit pas une place dans le bus.",
+      "of": "f886f775",
+      "at": [
+        "charlotte-catholic:signup.entries[3].text"
+      ]
+    },
+    {
+      "t": "ATTRIBUÉ",
+      "of": "d4cfc03d",
+      "at": [
+        "charlotte-catholic:signup.entries[4].chip.word"
+      ]
+    },
+    {
+      "t": "Un bus et une place",
+      "of": "1b6d2561",
+      "at": [
+        "charlotte-catholic:signup.entries[4].title"
+      ]
+    },
+    {
+      "t": "Chaque élève se voit attribuer un bus du matin, un bus de l’après-midi et une place. Les élèves ne peuvent pas rentrer avec un ami dans son bus.",
+      "of": "53b38f32",
+      "at": [
+        "charlotte-catholic:signup.entries[4].text"
+      ]
+    },
+    {
+      "t": "RÈGLES",
+      "of": "3f846580",
+      "at": [
+        "charlotte-catholic:signup.entries[5].chip.word"
+      ]
+    },
+    {
+      "t": "Signez les règles du bus",
+      "of": "123affaa",
+      "at": [
+        "charlotte-catholic:signup.entries[5].title"
+      ]
+    },
+    {
+      "t": "Un exemplaire signé des règles du bus est à renvoyer avec le formulaire d’inscription.",
+      "of": "b6f4f9b1",
+      "at": [
+        "charlotte-catholic:signup.entries[5].text"
+      ]
+    },
+    {
+      "t": "À L’ARRÊT",
+      "of": "fc4d2e19",
+      "at": [
+        "charlotte-catholic:signup.entries[6].chip.word"
+      ]
+    },
+    {
+      "t": "MACS ne surveille pas les arrêts",
+      "of": "28f2f5ff",
+      "at": [
+        "charlotte-catholic:signup.entries[6].title"
+      ]
+    },
+    {
+      "t": "Les parents doivent rester avec leurs enfants jusqu’à l’arrivée du bus, et venir les chercher sans tarder à son retour.",
+      "of": "89116d28",
+      "at": [
+        "charlotte-catholic:signup.entries[6].text"
+      ]
+    },
+    {
+      "t": "La première sonnerie retentit à 7:35 a.m. et la journée se termine à 2:35 p.m. Un permis de stationnement pour élève coûte $90 pour 2026–27.",
+      "of": "43c0c21f",
+      "at": [
+        "charlotte-catholic:carpool.headline"
+      ]
+    },
+    {
+      "t": "Première sonnerie",
+      "of": "732144a2",
+      "at": [
+        "charlotte-catholic:carpool.cells[0].title"
+      ]
+    },
+    {
+      "t": "7:35 a.m.",
+      "of": "105516da",
+      "at": [
+        "charlotte-catholic:carpool.cells[0].value",
+        "charlotte-country-day:routes.groups[0].rows[1].stops[2].time",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[3].time"
+      ]
+    },
+    {
+      "t": "La classe de référence commence à 7:40 a.m., et les élèves sont notés en retard après cette heure.",
+      "of": "b5467169",
+      "at": [
+        "charlotte-catholic:carpool.cells[0].text"
+      ]
+    },
+    {
+      "t": "Fin de la journée",
+      "of": "ed434dc5",
+      "at": [
+        "charlotte-catholic:carpool.cells[1].title"
+      ]
+    },
+    {
+      "t": "2:35 p.m.",
+      "of": "a5195ab8",
+      "at": [
+        "charlotte-catholic:carpool.cells[1].value"
+      ]
+    },
+    {
+      "t": "Les demi-journées, l’école se termine à 12:00 p.m.",
+      "of": "4462fe03",
+      "at": [
+        "charlotte-catholic:carpool.cells[1].text"
+      ]
+    },
+    {
+      "t": "Arrivée en avance",
+      "of": "baec0d01",
+      "at": [
+        "charlotte-catholic:carpool.cells[2].title"
+      ]
+    },
+    {
+      "t": "À cette heure-là, la cafétéria sert le petit déjeuner et le Student Center ouvre. La sécurité est présente sur le campus dès 5:30 a.m.",
+      "of": "df8a1c90",
+      "at": [
+        "charlotte-catholic:carpool.cells[2].text"
+      ]
+    },
+    {
+      "t": "Après les cours",
+      "of": "203b34ff",
+      "at": [
+        "charlotte-catholic:carpool.cells[3].title"
+      ]
+    },
+    {
+      "t": "Le Student Center reste ouvert jusqu’à cette heure le lundi, le mercredi, le jeudi et le vendredi.",
+      "of": "cb61e4b4",
+      "at": [
+        "charlotte-catholic:carpool.cells[3].text"
+      ]
+    },
+    {
+      "t": "Les voitures entrent par Pineville-Matthews Road et forment deux files. Les élèves descendent près de la chapelle et de l’entrée principale.",
+      "of": "6374ee54",
+      "at": [
+        "charlotte-catholic:carpool.cells[4].text"
+      ]
+    },
+    {
+      "t": "Reprise de l’après-midi",
+      "of": "52b10ad5",
+      "at": [
+        "charlotte-catholic:carpool.cells[5].title"
+      ]
+    },
+    {
+      "t": "Les voitures font la file uniquement du côté droit de l’allée de devant. Elles sortent derrière le stade, sur Walsh Avenue.",
+      "of": "fe623952",
+      "at": [
+        "charlotte-catholic:carpool.cells[5].text"
+      ]
+    },
+    {
+      "t": "Où ne pas déposer les élèves",
+      "of": "70349a6a",
+      "at": [
+        "charlotte-catholic:carpool.cells[6].title"
+      ]
+    },
+    {
+      "t": "Utilisez uniquement les files de voitures. L’école demande aux familles de ne pas utiliser le parking à étages ni les commerces voisins.",
+      "of": "8640b47f",
+      "at": [
+        "charlotte-catholic:carpool.cells[6].text"
+      ]
+    },
+    {
+      "t": "Permis de stationnement pour élève",
+      "of": "f55313c9",
+      "at": [
+        "charlotte-catholic:carpool.cells[7].title"
+      ]
+    },
+    {
+      "t": "Pour 2026–27. Les élèves de dernière année achètent en premier, puis ceux d’avant-dernière année, puis ceux de dixième année, tant qu’il reste des places.",
+      "of": "1283b5b4",
+      "at": [
+        "charlotte-catholic:carpool.cells[7].text"
+      ]
+    },
+    {
+      "t": "Qui peut acheter un permis de stationnement",
+      "of": "871a351f",
+      "at": [
+        "charlotte-catholic:carpool.cells[8].title"
+      ]
+    },
+    {
+      "t": "L’élève doit avoir un permis de conduire valide. Un permis d’apprenti conducteur ne suffit pas.",
+      "of": "6fd0be4e",
+      "at": [
+        "charlotte-catholic:carpool.cells[8].text"
+      ]
+    },
+    {
+      "t": "Parking Deck B",
+      "of": "0da59c2e",
+      "at": [
+        "charlotte-catholic:carpool.cells[9].title"
+      ]
+    },
+    {
+      "t": "Les élèves affectés au Deck B entrent et sortent par Walsh Avenue, et doivent tourner à gauche en sortant.",
+      "of": "f9772663",
+      "at": [
+        "charlotte-catholic:carpool.cells[9].text"
+      ]
+    },
+    {
+      "t": "Little Avenue",
+      "of": "67d87905",
+      "at": [
+        "charlotte-catholic:carpool.cells[10].title"
+      ]
+    },
+    {
+      "t": "En novembre 2026, l’école a averti que la police verbalise les voitures garées là dans les zones interdites.",
+      "of": "082a6d2b",
+      "at": [
+        "charlotte-catholic:carpool.cells[10].text"
+      ]
+    },
+    {
+      "t": "Y a-t-il un bus tardif ou d’activités pour les sportifs de Charlotte Catholic ? Le formulaire n’en indique un que pour Holy Trinity.",
+      "of": "b80e611d",
+      "at": [
+        "charlotte-catholic:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "Notre enfant peut-il prendre le bus 9 ou le bus A-16 ? Les deux s’arrêtent à Charlotte Catholic, mais l’horaire les classe sous Holy Trinity.",
+      "of": "b8035347",
+      "at": [
+        "charlotte-catholic:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "L’école se termine à 2:35 p.m. et la plupart des bus partent à 3:25 p.m. Où les passagers attendent-ils, et où vont-ils le mardi, quand le Student Center n’ouvre pas après les cours ?",
+      "of": "2f01d04f",
+      "at": [
+        "charlotte-catholic:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "Quand une nouvelle famille peut-elle s’inscrire au bus ? L’ouverture du 15 avril concernait les élèves déjà inscrits à l’école.",
+      "of": "bed05eb4",
+      "at": [
+        "charlotte-catholic:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "Les heures de bus de l’horaire de mars 2026 sont-elles toujours exactes ?",
+      "of": "d5f2d91e",
+      "at": [
+        "charlotte-catholic:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "Où exactement le bus s’arrête-t-il à chaque endroit ?",
+      "of": "d115aefa",
+      "at": [
+        "charlotte-catholic:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "À quelle heure les bus circulent-ils les jours de sortie anticipée ?",
+      "of": "f40856e5",
+      "at": [
+        "charlotte-catholic:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "Comment les familles apprennent-elles qu’un bus a du retard, ou que la météo a modifié l’horaire ?",
+      "of": "84ef1656",
+      "at": [
+        "charlotte-catholic:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "Y a-t-il une liste d’attente quand un bus est complet ?",
+      "of": "b92064f4",
+      "at": [
+        "charlotte-catholic:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "Les frais d’inscription de $75 s’appliquent-ils aussi au trajet de Harris YMCA ?",
+      "of": "5883e1e3",
+      "at": [
+        "charlotte-catholic:ask.questions[9]"
+      ]
+    },
+    {
+      "t": "Un élève de neuvième année peut-il obtenir une place de stationnement ? La page Transportation dit que les élèves de neuvième année peuvent en demander une s’il reste des places, mais le formulaire de demande de stationnement ne cite que ceux de dernière année, d’avant-dernière année et de dixième année.",
+      "of": "fe1b0c84",
+      "at": [
+        "charlotte-catholic:ask.questions[10]"
+      ]
+    },
+    {
+      "t": "Quelle voie devons-nous laisser libre à la sortie des cours ? La page Transportation dit que la voie de gauche est « pour les bus », mais le plan de circulation dit qu’elle est « pour sortir ».",
+      "of": "48ed6037",
+      "at": [
+        "charlotte-catholic:ask.questions[11]"
+      ]
+    },
+    {
+      "t": "Le mot pour venir chercher un élève plus tôt doit-il être remis avant 8:00 a.m., comme le dit la page Daily Schedule, ou au plus tard à 9:00 a.m., comme le dit le règlement ?",
+      "of": "845b22d3",
+      "at": [
+        "charlotte-catholic:ask.questions[12]"
+      ]
+    },
+    {
+      "t": "26 décembre 2026",
+      "of": "7e44e80c",
+      "at": [
+        "charlotte-catholic:ask.asOf"
+      ]
+    },
+    {
       "t": "Se rendre à Charlotte Country Day : des bus partent de Myers Park, de Charlotte Country Club et de Sugar Creek, et une navette relie les campus Cannon et Bissell. Un bus tardif d’activités part à 5:15 p.m.",
       "of": "2f442a4e",
       "at": [
@@ -1822,13 +2791,6 @@
       ]
     },
     {
-      "t": "Lignes du matin",
-      "of": "be147ebf",
-      "at": [
-        "charlotte-country-day:routes.groups[0].name"
-      ]
-    },
-    {
       "t": "Ligne #1",
       "of": "1a61085e",
       "at": [
@@ -1840,14 +2802,6 @@
       "of": "196106cb",
       "at": [
         "charlotte-country-day:routes.groups[0].rows[1].name"
-      ]
-    },
-    {
-      "t": "7:35 a.m.",
-      "of": "105516da",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[1].stops[2].time",
-        "charlotte-country-day:routes.groups[0].rows[4].stops[3].time"
       ]
     },
     {
@@ -1888,13 +2842,6 @@
       ]
     },
     {
-      "t": "Lignes de l’après-midi",
-      "of": "bd4efd87",
-      "at": [
-        "charlotte-country-day:routes.groups[1].name"
-      ]
-    },
-    {
       "t": "Ligne #7",
       "of": "1c610b84",
       "at": [
@@ -1902,49 +2849,10 @@
       ]
     },
     {
-      "t": "3:00 p.m.",
-      "of": "436af2cf",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[0].stops[0].time",
-        "cannon:stats[3].value",
-        "cannon:carpool.cells[2].value"
-      ]
-    },
-    {
-      "t": "3:15 p.m.",
-      "of": "3333aba5",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[0].stops[1].time"
-      ]
-    },
-    {
-      "t": "3:25 p.m.",
-      "of": "0af601bc",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[0].stops[2].time"
-      ]
-    },
-    {
       "t": "Ligne #8",
       "of": "1360fd59",
       "at": [
         "charlotte-country-day:routes.groups[1].rows[1].name"
-      ]
-    },
-    {
-      "t": "3:45 p.m.",
-      "of": "646e8902",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[1].stops[2].time",
-        "charlotte-country-day:routes.groups[1].rows[2].stops[2].time",
-        "charlotte-country-day:routes.groups[1].rows[5].stops[2].time"
-      ]
-    },
-    {
-      "t": "3:55 p.m.",
-      "of": "0abdbd01",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[1].stops[3].time"
       ]
     },
     {
@@ -1959,13 +2867,6 @@
       "of": "f4c0452a",
       "at": [
         "charlotte-country-day:routes.groups[1].rows[3].name"
-      ]
-    },
-    {
-      "t": "4:05 p.m.",
-      "of": "8f14aae3",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[3].stops[3].time"
       ]
     },
     {
@@ -2176,13 +3077,6 @@
       "of": "3ba7e226",
       "at": [
         "charlotte-country-day:signup.entries[0].chip.when"
-      ]
-    },
-    {
-      "t": "Ouverture des inscriptions",
-      "of": "57db52b9",
-      "at": [
-        "charlotte-country-day:signup.entries[0].title"
       ]
     },
     {

@@ -1,7 +1,7 @@
 ---
 name: transportcatholic
 title: Add Charlotte Catholic to Transportation & Carpool (the area's fifth school), and its bus fare to Financial Aid
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-26
 branch: feat/transportcatholic
@@ -405,6 +405,18 @@ Built as planned, on the approved route lines, with no component, CSS or design 
 **Tried and taken out (user, 2026-12-26):** the routes card is 2,210px tall on a computer, so its 18 bus rows were made to scroll in
 place on a wide card (`4e1e7afd`, `188c1009`). The user saw it and chose the full list: "I like the non-scrollable view we had
 better". Every file went back to `54587d61`, and the design project's Charlotte Catholic page was removed. Do not add it again.
+
+### Phase 2 — Every other locale (2026-12-27)
+
+- 121 strings in each of the nine prose locales: 118 in this area, three in Financial Aid. No chrome key was added and no
+  existing translation changed. The record is in `src/data/overlays/NOTES.md`.
+- `check:live` and the full build pass again. `audit:daterender` (all nine), `audit:moneyrender`, `audit:rtlpunct` and
+  `audit:mobile` pass at the plan's scope. The rendered page has the same 63 times in the same order in all ten languages.
+- **One render fix, not in the plan.** Looking at fa and ar showed "Bus 8-A" drawn as "A-8". The same fault turned "2-D" and
+  "3-D" round in Arts, course, club and summer cards at five other schools. `keepLatinPunctuation()` in `src/lib/format.ts` gained shape E, and
+  `check:bidi` and `audit:rtlpunct` now test it. The audit fails on the old build and passes its full fa and ar sweep on the new
+  one. It changes nothing outside fa and ar. It was written after the review passes, so it is "fixed, not re-reviewed".
+- The NEW entry is dated 2026-12-27, the merge day in UTC.
 
 ### Adversarial review 2026-12-26
 

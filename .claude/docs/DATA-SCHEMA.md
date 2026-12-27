@@ -3103,7 +3103,7 @@ additions that have none (never a card entry: add those by hand).
 | area | `cannon` | `transportation` | — | 2026-12-24 |
 | area | `providence-day` | `transportation` | — | 2026-12-25 |
 | area | `charlotte-latin` | `transportation` | — | 2026-12-26 |
-| area | `charlotte-catholic` | `transportation` | — | 2026-12-26 |
+| area | `charlotte-catholic` | `transportation` | — | 2026-12-27 |
 | area | `carmel-christian` | `admissions` | — | 2026-12-19 |
 | area | `cannon` | `admissions` | — | 2026-12-19 |
 | area | `gaston-day` | `admissions` | — | 2026-12-19 |
