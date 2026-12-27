@@ -1,11 +1,11 @@
 ---
 name: faithsouthlake
 title: Faith & Spiritual Life for SouthLake Christian Academy
-status: in-progress
+status: implemented
 phases: 2
 created: 2026-12-27
 branch: feat/southlake-faith-life
-prs: []
+prs: [671]
 ---
 
 # Faith & Spiritual Life for SouthLake Christian Academy
