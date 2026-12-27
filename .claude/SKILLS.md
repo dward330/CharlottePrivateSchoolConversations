@@ -279,7 +279,7 @@ metrics.ts · metricValues.ts · financialAidReports.ts · locales/*.json
 
 **Wire a school's live "Latest News" section.**
 
-`.claude/skills/add-school-news/SKILL.md` · added 2026-08-27 · updated 2026-12-04 (the design reference files are in the design project's artifact, plan `designmove`)
+`.claude/skills/add-school-news/SKILL.md` · added 2026-08-27 · updated 2026-12-27 (Trap 6, a pop-up board with "Load More" pages) · 2026-12-04 (the design reference files are in the design project's artifact, plan `designmove`)
 
 Every school's news board runs on a different CMS with different markup. **There is no
 universal parser.** This skill is the per-school procedure plus the traps that silently
@@ -299,9 +299,10 @@ Then: inspect the real HTML → write the parser → persist provenance → regi
 > `403 Host not allowed` — which renders as the error state and **looks exactly like a
 > parser bug**. Ask for the credential early, not after the parser is written.
 
-**Five documented traps:** the photo may not be in `src` · `og:description` may be
+**Six documented traps:** the photo may not be in `src` · `og:description` may be
 boilerplate · a photo caption can outrank the opening paragraph · a post may link to
-**another host** (most such rows are dropped) · the board may carry no summary at all.
+**another host** (most such rows are dropped) · the board may carry no summary at all ·
+a pop-up board prints no links and shows only its first few posts.
 
 A school's site rebuild can **move the board without changing its markup** (Providence Day,
 2026-12-03): when a working section goes to its error state or stops showing new headlines, check the board URL in a
@@ -1058,7 +1059,7 @@ is still live without asking.
 **Add the next school to the Sports area's Wells Fargo Cup card: re-verify its ledger rows
 against the association's own tables, confirm its point sources, and hand a GO to `/plan`.**
 
-`.claude/skills/wells-fargo-cup/SKILL.md` · added 2026-10-31 · updated 2026-11-02
+`.claude/skills/wells-fargo-cup/SKILL.md` · added 2026-10-31 · updated 2026-12-28 (check the point-source list against the points)
 
 The card is data-driven, with a shared ledger in `src/data/wellsFargoCup.ts` and everything
 computed in `src/lib/wellsFargoCup.ts`. So a new school normally needs a `cup` block and no
@@ -1066,8 +1067,8 @@ component change. Providence Day is the shipped model. The ledger also feeds thr
 rows, `cup-finish`, `cup-titles` and `cup-best`, so a new season or a ledger correction moves those typed
 cells, and `check:cup` fails until they match.
 
-With Hickory Grove (plan hickorygrovecup), every roster high school has the card, so the skill
-next runs for a newly added high school.
+With SouthLake Christian (plan southlakecup), the twelfth card, every roster high school has
+the card again, so the skill next runs for a newly added high school.
 
 **Use it when** a school should get the Cup card: `/wells-fargo-cup`, "add the Wells Fargo
 Cup for <school>", "add the next school to the Cup card".

@@ -3852,6 +3852,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': '18',
       'hickory-grove-christian': '9',
       'providence-day': '15',
+      'southlake-christian': '6',
     },
     quals: {
       cannon: {
@@ -3878,6 +3879,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'The team includes learning specialists, school counselors, a tutoring coordinator and nurses.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'The team is the Academic Development Center’s director and three teachers, the school counselor and the school nurse.',
+      },
     },
   },
   {
@@ -3893,10 +3898,12 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': '2',
       'hickory-grove-christian': 'Not stated',
       'providence-day': '6',
+      'southlake-christian': '1',
     },
     subs: {
       'hickory-grove-christian': 'a separate wellness team; the high school has a Director of Counseling',
       'providence-day': 'two in each division',
+      'southlake-christian': 'a licensed school counselor',
     },
     quals: {
       cannon: {
@@ -3923,6 +3930,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'Two school counselors in each division.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'The school lists one licensed school counselor. School counseling covers junior kindergarten through grade 12.',
+      },
     },
   },
   {
@@ -3940,6 +3951,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': 'Yes',
       'hickory-grove-christian': 'Yes',
       'providence-day': 'Yes',
+      'southlake-christian': 'Yes',
     },
     subs: {
       cannon: 'no service on its pages is billed beyond tuition',
@@ -3948,6 +3960,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': 'LEC sessions, coaching and therapy',
       'hickory-grove-christian': 'ESS services and accommodation plans',
       'providence-day': 'tutoring, speech and occupational therapy',
+      'southlake-christian': 'center programs and therapy',
     },
     quals: {
       cannon: {
@@ -3974,6 +3987,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'The PD Tutoring Program and on-campus speech and occupational therapy are paid to the provider. No rates are published.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'Academic Development Center programs are not covered by tuition. Their prices are on the school’s Learning Support page. No price is published for speech or occupational therapy.',
+      },
     },
   },
   {
@@ -3992,6 +4009,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': 'Included',
       'hickory-grove-christian': 'Included',
       'providence-day': 'Included',
+      'southlake-christian': 'Extra fee',
     },
     subs: {
       cannon: 'a learning specialist in each division',
@@ -4000,6 +4018,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': 'Learning Enrichment Center staff',
       'hickory-grove-christian': 'ESS teachers and academic coaches',
       'providence-day': 'four Learning Specialists',
+      'southlake-christian': 'Academic Development Center teachers',
     },
     quals: {
       cannon: {
@@ -4026,6 +4045,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'Four Learning Specialists: one each in the Lower and Middle School and two in the Upper School.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'A director and three Academic Development Center teachers. The school says its learning specialists come at an additional cost.',
+      },
     },
   },
   {
@@ -4044,10 +4067,12 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': 'Extra fee',
       'hickory-grove-christian': 'Extra fee',
       'providence-day': 'Extra fee',
+      'southlake-christian': 'Extra fee',
     },
     subs: {
       'hickory-grove-christian': 'grades K–8',
       'providence-day': 'PD Tutoring Program',
+      'southlake-christian': 'center programs',
     },
     quals: {
       cannon: {
@@ -4074,6 +4099,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'The PD Tutoring Program offers one-on-one tutoring in most subject areas and at all grade levels, before and after school. Parents pay the tutor, and no rate is published.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'On the Academic Development Center’s 2026–27 fee schedule, most programs are one-on-one, and three also have a group option. Tuition does not cover them.',
+      },
     },
   },
   {
@@ -4092,11 +4121,13 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': 'Extra fee',
       'hickory-grove-christian': 'Extra fee',
       'providence-day': 'Not stated',
+      'southlake-christian': 'Extra fee',
     },
     subs: {
       'charlotte-catholic': 'taught in the Academic Skills course',
       'charlotte-country-day': 'Upper School academic coaching',
       'hickory-grove-christian': 'high school Academic Coaching',
+      'southlake-christian': 'Tutorial Study Hall',
     },
     quals: {
       cannon: {
@@ -4123,6 +4154,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'The school does not mention executive-function coaching.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'Tutorial Study Hall teaches study skills, time management, test-taking strategies and organization to middle and upper school students. It costs extra.',
+      },
     },
   },
   {
@@ -4141,6 +4176,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': 'Not stated',
       'hickory-grove-christian': 'Extra fee',
       'providence-day': 'Included',
+      'southlake-christian': 'Included',
     },
     subs: {
       cannon: 'Learning Plan',
@@ -4148,6 +4184,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-country-day': 'Confidential Academic Plan',
       'hickory-grove-christian': 'HGCS Accommodations Plan',
       'providence-day': 'through the Learning Specialists',
+      'southlake-christian': 'Educational Plan of Action',
     },
     quals: {
       cannon: {
@@ -4174,6 +4211,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'Families may ask the Learning Specialists for accommodations in the classroom and on standardized tests.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'With documentation, the school can write an Educational Plan of Action (EPA) for a student who qualifies for accommodations. No fee is listed for the plan.',
+      },
     },
   },
   {
@@ -4192,12 +4233,14 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': 'Included',
       'hickory-grove-christian': 'Extra fee',
       'providence-day': 'Not stated',
+      'southlake-christian': 'Extra fee',
     },
     subs: {
       'charlotte-catholic': 'Academic Skills elective',
       'charlotte-country-day': 'sessions held as class periods',
       'davidson-day': 'Middle School study skills course',
       'hickory-grove-christian': 'HS Instructional Support Class',
+      'southlake-christian': 'Tutorial Study Hall',
     },
     quals: {
       cannon: {
@@ -4224,6 +4267,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'The school’s pages do not describe a learning-support class.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'Tutorial Study Hall meets twice a week for 45 minutes with a trained educational coach. It costs extra.',
+      },
     },
   },
   {
@@ -4242,6 +4289,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': 'Part of admissions',
       'hickory-grove-christian': 'Part of admissions',
       'providence-day': 'Part of admissions',
+      'southlake-christian': 'Part of admissions',
     },
     subs: {
       'charlotte-catholic': 'High School Placement Test',
@@ -4274,6 +4322,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'The WPPSI-IV for TK through rising 1st grade, the WISC-V for grades 2–4, and the ISEE from grade 5.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'The school says entrance testing may be required for any grade. It names no test.',
+      },
     },
   },
   {
@@ -4292,6 +4344,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': 'Not stated',
       'hickory-grove-christian': 'Extra fee',
       'providence-day': 'Included',
+      'southlake-christian': 'Included',
     },
     subs: {
       cannon: 'College Board and ACT help',
@@ -4323,6 +4376,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'Requested through the Learning Specialists, for classroom and standardized tests. The school does not say who files College Board and ACT requests.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'The school gives reasonable accommodations in the classroom and during testing. It does not say who files College Board and ACT requests.',
+      },
     },
   },
   {
@@ -4341,6 +4398,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': 'Not stated',
       'hickory-grove-christian': 'Referred out',
       'providence-day': 'Not stated',
+      'southlake-christian': 'Not stated',
     },
     subs: {
       cannon: 'from a licensed psychologist',
@@ -4372,6 +4430,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'The school serves students going through psychoeducational evaluations, but it does not say who carries them out.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'Center programs use evaluation results, but the school does not say who does the testing.',
+      },
     },
   },
   {
@@ -4390,12 +4452,14 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': 'Not stated',
       'hickory-grove-christian': 'Family provides',
       'providence-day': 'Not stated',
+      'southlake-christian': 'Family provides',
     },
     subs: {
       cannon: 'an evaluation from the last 3 years',
       'charlotte-catholic': 'an evaluation from the last 3 years and a diagnosis',
       'charlotte-country-day': 'a full psychoeducational evaluation',
       'hickory-grove-christian': 'testing results or a current IEP/504',
+      'southlake-christian': 'documentation for an accommodations plan',
     },
     quals: {
       cannon: {
@@ -4422,6 +4486,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'Services are for students with a diagnosis or an evaluation under way, but the school does not say what to submit or when.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'The school asks for documentation before it writes an Educational Plan of Action, and does not say what kind. Center programs weigh evaluation results and teacher recommendations.',
+      },
     },
   },
   {
@@ -4440,11 +4508,13 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': 'Extra fee',
       'hickory-grove-christian': 'Not stated',
       'providence-day': 'Extra fee',
+      'southlake-christian': 'Extra fee',
     },
     subs: {
       'charlotte-country-day': 'contracted therapists on campus; family pays the provider',
       'davidson-day': 'on campus, through a contract',
       'providence-day': 'two contracted therapists; Lower School',
+      'southlake-christian': 'a contracted pathologist; no price published',
     },
     quals: {
       cannon: {
@@ -4471,6 +4541,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'Providence Day currently contracts with two speech and language therapists. Sessions are on campus for Lower School students, and parents pay the clinician directly.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'The school has a contracted speech-language pathologist. The center lists speech therapy among its services, and tuition does not cover its programs. No price is published.',
+      },
     },
   },
   {
@@ -4489,6 +4563,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': 'Included',
       'hickory-grove-christian': 'Included',
       'providence-day': 'Included',
+      'southlake-christian': 'Included',
     },
     subs: {
       cannon: 'short-term counseling and small groups',
@@ -4496,6 +4571,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-country-day': 'two counselors in each division',
       'hickory-grove-christian': 'faith-based wellness team',
       'providence-day': 'two counselors in each division',
+      'southlake-christian': 'one licensed school counselor',
     },
     quals: {
       cannon: {
@@ -4522,6 +4598,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'Two school counselors in each division offer direct counseling services.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'The school lists one licensed school counselor. Lower School counseling is one-on-one, in small groups and in the classroom. The Academic Development Center also lists mental health counseling, but no provider or price.',
+      },
     },
   },
   {
@@ -4540,6 +4620,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': 'Not stated',
       'hickory-grove-christian': 'Referred out',
       'providence-day': 'Not stated',
+      'southlake-christian': 'Not stated',
     },
     subs: {
       cannon: 'a crisis resources page',
@@ -4572,6 +4653,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'The school’s pages list no crisis lines. School counselors are trained in crisis prevention and intervention.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'The school’s counseling page lists books for parents and no crisis line.',
+      },
     },
   },
   {
@@ -4590,9 +4675,11 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': 'Included',
       'hickory-grove-christian': 'Not stated',
       'providence-day': 'Included',
+      'southlake-christian': 'Included',
     },
     subs: {
       'charlotte-country-day': 'two full-time nurses on each campus',
+      'southlake-christian': 'the Eagle Clinic, one nurse',
     },
     quals: {
       cannon: {
@@ -4618,6 +4705,10 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': {
         kind: 'scope',
         text: 'Health Room nurses are on duty 7:45 a.m. to 3:45 p.m., Monday through Friday. Extended Day has its own nurse.',
+      },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'The Eagle Clinic has one nurse.',
       },
     },
   },

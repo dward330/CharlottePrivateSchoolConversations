@@ -4,7 +4,8 @@ One file per school, `<slug>.ts`, exporting a `LearningSupportProgram` (types an
 card registry are in [`../learningSupport.ts`](../learningSupport.ts)). Hickory Grove
 Christian was the first school; Cannon followed (2026-10-24), then Davidson Day
 (2026-10-25) and Charlotte Country Day (2026-10-25), then Charlotte Catholic
-(2026-10-26), then Providence Day (2026-12-07).
+(2026-10-26), then Providence Day (2026-12-07), then SouthLake Christian
+(2026-12-27).
 
 ## Two gates
 
@@ -101,10 +102,14 @@ area. Every cell restates a card in this folder:
   `Referred out`, REQUIRED `Family provides`, NS `Not stated` (the dashed chip), EXCLUDED
   `Not offered`, ADM `Part of admissions` (Entrance testing only);
 - Named staff is `staff.people.length`, and School counselors is the stats tile whose label
-  says "counselors" (`Not stated` without one);
+  says "counselor" or "counselors" (`Not stated` without one);
 - the fee row is `Yes` when any service, therapy item or testing entry is IH_FEE, otherwise
   `None listed`.
 
 **No fee amount ever reaches Compare**, in a cell, sub-line or tooltip. Amounts stay on the
 school page. A new school needs its sixteen cells, and `npm run check:lsrows` (in the
 build) fails until they exist and match the cards.
+
+A stats tile's `value` is never translated, so it holds a figure and no words: write
+`$2,700–$5,800`, never `$2,700 to $5,800`. The tile draws left to right in every language, so
+the dash is safe there. In prose, a money range is still written with "to".

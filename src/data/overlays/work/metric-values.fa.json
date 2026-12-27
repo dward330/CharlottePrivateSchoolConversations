@@ -6470,6 +6470,7 @@
         "providence-day:[43].values.carmel-christian",
         "providence-day:[45].values.cannon",
         "providence-day:[51].values.charlotte-country-day",
+        "providence-day:[66].values.southlake-christian",
         "providence-day:[67].values.charlotte-catholic",
         "providence-day:[67].values.charlotte-country-day",
         "providence-day:[67].values.providence-day"
@@ -7163,7 +7164,8 @@
         "providence-day:[53].values.charlotte-catholic",
         "providence-day:[53].values.charlotte-country-day",
         "providence-day:[53].values.davidson-day",
-        "providence-day:[53].values.gaston-day"
+        "providence-day:[53].values.gaston-day",
+        "providence-day:[67].values.southlake-christian"
       ],
       "t": "1"
     },
@@ -8762,12 +8764,14 @@
         "providence-day:[75].values.davidson-day",
         "providence-day:[76].values.davidson-day",
         "providence-day:[76].values.providence-day",
+        "providence-day:[76].values.southlake-christian",
         "providence-day:[77].values.davidson-day",
         "providence-day:[77].values.providence-day",
         "providence-day:[78].values.charlotte-catholic",
         "providence-day:[78].values.hickory-grove-christian",
         "providence-day:[80].values.davidson-day",
         "providence-day:[80].values.providence-day",
+        "providence-day:[80].values.southlake-christian",
         "providence-day:[81].values.hickory-grove-christian",
         "providence-day:[82].values.davidson-day",
         "providence-day:[83].values.gaston-day",
@@ -9973,6 +9977,14 @@
       "t": "این تیم شامل متخصصان یادگیری، مشاوران مدرسه، یک هماهنگ‌کنندهٔ تدریس خصوصی و پرستاران است."
     },
     {
+      "text": "The team is the Academic Development Center’s director and three teachers, the school counselor and the school nurse.",
+      "of": "ccf0c0bf",
+      "at": [
+        "providence-day:[66].quals.southlake-christian.text"
+      ],
+      "t": "این تیم شامل مدیر و سه معلم Academic Development Center، مشاور مدرسه و پرستار مدرسه است."
+    },
+    {
       "text": "School counselors",
       "of": "3f6b0344",
       "at": [
@@ -10003,6 +10015,14 @@
         "providence-day:[67].subs.providence-day"
       ],
       "t": "دو نفر در هر بخش"
+    },
+    {
+      "text": "a licensed school counselor",
+      "of": "6a54084d",
+      "at": [
+        "providence-day:[67].subs.southlake-christian"
+      ],
+      "t": "یک مشاور مدرسه، دارای مجوز"
     },
     {
       "text": "Five school counselors on the Student Support Team, Junior Kindergarten through 12th grade.",
@@ -10053,6 +10073,14 @@
       "t": "دو مشاور مدرسه در هر بخش."
     },
     {
+      "text": "The school lists one licensed school counselor. School counseling covers junior kindergarten through grade 12.",
+      "of": "10d4232f",
+      "at": [
+        "providence-day:[67].quals.southlake-christian.text"
+      ],
+      "t": "مدرسه از یک مشاور مدرسه نام می‌برد که مجوز دارد. مشاورهٔ مدرسه از Junior Kindergarten تا پایهٔ 12 را در بر می‌گیرد."
+    },
+    {
       "text": "Any service billed beyond tuition",
       "of": "c3729ee9",
       "at": [
@@ -10084,7 +10112,8 @@
         "providence-day:[68].values.charlotte-country-day",
         "providence-day:[68].values.davidson-day",
         "providence-day:[68].values.hickory-grove-christian",
-        "providence-day:[68].values.providence-day"
+        "providence-day:[68].values.providence-day",
+        "providence-day:[68].values.southlake-christian"
       ],
       "t": "بله"
     },
@@ -10137,6 +10166,14 @@
       "t": "تدریس خصوصی، گفتاردرمانی و کاردرمانی"
     },
     {
+      "text": "center programs and therapy",
+      "of": "efb1a9bd",
+      "at": [
+        "providence-day:[68].subs.southlake-christian"
+      ],
+      "t": "برنامه‌های مرکز و درمان"
+    },
+    {
       "text": "No support service on the school’s pages is billed beyond tuition.",
       "of": "490e79f3",
       "at": [
@@ -10185,6 +10222,14 @@
       "t": "هزینهٔ PD Tutoring Program و گفتاردرمانی و کاردرمانی در محوطهٔ مدرسه به خودِ ارائه‌دهنده پرداخت می‌شود. هیچ نرخی منتشر نشده است."
     },
     {
+      "text": "Academic Development Center programs are not covered by tuition. Their prices are on the school’s Learning Support page. No price is published for speech or occupational therapy.",
+      "of": "06e86146",
+      "at": [
+        "providence-day:[68].quals.southlake-christian.text"
+      ],
+      "t": "هزینهٔ برنامه‌های Academic Development Center جزو شهریه نیست. قیمت‌های آن‌ها در صفحهٔ Learning Support مدرسه است. برای گفتاردرمانی یا کاردرمانی قیمتی منتشر نشده است."
+    },
+    {
       "text": "Specialized teachers",
       "of": "04298f91",
       "at": [
@@ -10218,25 +10263,55 @@
         "providence-day:[72].values.charlotte-catholic",
         "providence-day:[72].values.charlotte-country-day",
         "providence-day:[72].values.providence-day",
+        "providence-day:[72].values.southlake-christian",
         "providence-day:[73].values.charlotte-catholic",
         "providence-day:[73].values.davidson-day",
         "providence-day:[75].values.cannon",
         "providence-day:[75].values.charlotte-catholic",
         "providence-day:[75].values.charlotte-country-day",
         "providence-day:[75].values.providence-day",
+        "providence-day:[75].values.southlake-christian",
         "providence-day:[79].values.cannon",
         "providence-day:[79].values.charlotte-catholic",
         "providence-day:[79].values.charlotte-country-day",
         "providence-day:[79].values.davidson-day",
         "providence-day:[79].values.hickory-grove-christian",
         "providence-day:[79].values.providence-day",
+        "providence-day:[79].values.southlake-christian",
         "providence-day:[81].values.cannon",
         "providence-day:[81].values.charlotte-catholic",
         "providence-day:[81].values.charlotte-country-day",
         "providence-day:[81].values.davidson-day",
-        "providence-day:[81].values.providence-day"
+        "providence-day:[81].values.providence-day",
+        "providence-day:[81].values.southlake-christian"
       ],
       "t": "در شهریه"
+    },
+    {
+      "text": "Extra fee",
+      "of": "df3b8869",
+      "at": [
+        "providence-day:[69].values.southlake-christian",
+        "providence-day:[70].values.charlotte-country-day",
+        "providence-day:[70].values.davidson-day",
+        "providence-day:[70].values.hickory-grove-christian",
+        "providence-day:[70].values.providence-day",
+        "providence-day:[70].values.southlake-christian",
+        "providence-day:[71].values.charlotte-country-day",
+        "providence-day:[71].values.davidson-day",
+        "providence-day:[71].values.hickory-grove-christian",
+        "providence-day:[71].values.southlake-christian",
+        "providence-day:[72].values.hickory-grove-christian",
+        "providence-day:[73].values.charlotte-country-day",
+        "providence-day:[73].values.hickory-grove-christian",
+        "providence-day:[73].values.southlake-christian",
+        "providence-day:[75].values.hickory-grove-christian",
+        "providence-day:[78].values.charlotte-country-day",
+        "providence-day:[78].values.davidson-day",
+        "providence-day:[78].values.providence-day",
+        "providence-day:[78].values.southlake-christian"
+      ],
+      "t": "هزینهٔ جدا"
     },
     {
       "text": "a learning specialist in each division",
@@ -10287,6 +10362,14 @@
       "t": "چهار متخصص یادگیری"
     },
     {
+      "text": "Academic Development Center teachers",
+      "of": "689cac8b",
+      "at": [
+        "providence-day:[69].subs.southlake-christian"
+      ],
+      "t": "معلمان Academic Development Center"
+    },
+    {
       "text": "A learning specialist for each division, with four named, plus a Lower School Reading Interventionist.",
       "of": "dce8e604",
       "at": [
@@ -10335,6 +10418,14 @@
       "t": "چهار متخصص یادگیری: یکی در Lower School، یکی در Middle School و دو نفر در Upper School."
     },
     {
+      "text": "A director and three Academic Development Center teachers. The school says its learning specialists come at an additional cost.",
+      "of": "ccbe5cf0",
+      "at": [
+        "providence-day:[69].quals.southlake-christian.text"
+      ],
+      "t": "یک مدیر و سه معلم Academic Development Center. مدرسه می‌گوید کار با متخصصان یادگیری آن هزینهٔ اضافی دارد."
+    },
+    {
       "text": "1:1 or small-group help",
       "of": "1fbd4d0e",
       "at": [
@@ -10351,27 +10442,6 @@
       "t": "آموزش فردی یا در گروه کوچک با یک متخصص."
     },
     {
-      "text": "Extra fee",
-      "of": "df3b8869",
-      "at": [
-        "providence-day:[70].values.charlotte-country-day",
-        "providence-day:[70].values.davidson-day",
-        "providence-day:[70].values.hickory-grove-christian",
-        "providence-day:[70].values.providence-day",
-        "providence-day:[71].values.charlotte-country-day",
-        "providence-day:[71].values.davidson-day",
-        "providence-day:[71].values.hickory-grove-christian",
-        "providence-day:[72].values.hickory-grove-christian",
-        "providence-day:[73].values.charlotte-country-day",
-        "providence-day:[73].values.hickory-grove-christian",
-        "providence-day:[75].values.hickory-grove-christian",
-        "providence-day:[78].values.charlotte-country-day",
-        "providence-day:[78].values.davidson-day",
-        "providence-day:[78].values.providence-day"
-      ],
-      "t": "هزینهٔ جدا"
-    },
-    {
       "text": "grades K–8",
       "of": "4dab017f",
       "at": [
@@ -10386,6 +10456,14 @@
         "providence-day:[70].subs.providence-day"
       ],
       "t": "PD Tutoring Program"
+    },
+    {
+      "text": "center programs",
+      "of": "448c9741",
+      "at": [
+        "providence-day:[70].subs.southlake-christian"
+      ],
+      "t": "برنامه‌های مرکز"
     },
     {
       "text": "Small-group reading in the Lower School, and one-on-one coaching with the Middle and Upper School learning specialists.",
@@ -10436,6 +10514,14 @@
       "t": "برنامهٔ PD Tutoring Program پیش و پس از ساعت مدرسه تدریس خصوصی فردی در بیشتر موضوع‌های درسی و در همهٔ پایه‌ها ارائه می‌دهد. والدین هزینه را به معلم خصوصی می‌پردازند و هیچ نرخی منتشر نشده است."
     },
     {
+      "text": "On the Academic Development Center’s 2026–27 fee schedule, most programs are one-on-one, and three also have a group option. Tuition does not cover them.",
+      "of": "fb84b1ca",
+      "at": [
+        "providence-day:[70].quals.southlake-christian.text"
+      ],
+      "t": "در جدول هزینه‌های 2026–27 مربوط به Academic Development Center، بیشتر برنامه‌ها فردی هستند، و سه برنامه گزینهٔ گروهی هم دارند. هزینهٔ آن‌ها جزو شهریه نیست."
+    },
+    {
       "text": "Executive-function coaching",
       "of": "7e3c07fa",
       "at": [
@@ -10474,6 +10560,15 @@
         "providence-day:[71].subs.hickory-grove-christian"
       ],
       "t": "Academic Coaching دبیرستان"
+    },
+    {
+      "text": "Tutorial Study Hall",
+      "of": "df6eca7d",
+      "at": [
+        "providence-day:[71].subs.southlake-christian",
+        "providence-day:[73].subs.southlake-christian"
+      ],
+      "t": "Tutorial Study Hall"
     },
     {
       "text": "One-on-one academic coaching in the Middle School, and Upper School Academic Coaches who build executive functioning (EF) skills.",
@@ -10522,6 +10617,14 @@
         "providence-day:[71].quals.providence-day.text"
       ],
       "t": "مدرسه به مربی‌گری کارکردهای اجرایی اشاره نمی‌کند."
+    },
+    {
+      "text": "Tutorial Study Hall teaches study skills, time management, test-taking strategies and organization to middle and upper school students. It costs extra.",
+      "of": "904dbff9",
+      "at": [
+        "providence-day:[71].quals.southlake-christian.text"
+      ],
+      "t": "Tutorial Study Hall به دانش‌آموزان Middle School و Upper School مهارت‌های مطالعه، مدیریت زمان، راهبردهای آزمون دادن و سازمان‌دهی را آموزش می‌دهد. این برنامه هزینهٔ جدا دارد."
     },
     {
       "text": "Accommodations plan",
@@ -10580,6 +10683,14 @@
       "t": "از طریق متخصصان یادگیری"
     },
     {
+      "text": "Educational Plan of Action",
+      "of": "e773a126",
+      "at": [
+        "providence-day:[72].subs.southlake-christian"
+      ],
+      "t": "Educational Plan of Action"
+    },
+    {
       "text": "The Learning Specialist writes a Learning Plan listing classroom and testing accommodations, such as extended time for tests.",
       "of": "f46278df",
       "at": [
@@ -10626,6 +10737,14 @@
         "providence-day:[72].quals.providence-day.text"
       ],
       "t": "خانواده‌ها می‌توانند تسهیلات کلاس و آزمون‌های استاندارد را از متخصصان یادگیری درخواست کنند."
+    },
+    {
+      "text": "With documentation, the school can write an Educational Plan of Action (EPA) for a student who qualifies for accommodations. No fee is listed for the plan.",
+      "of": "2517f3e9",
+      "at": [
+        "providence-day:[72].quals.southlake-christian.text"
+      ],
+      "t": "مدرسه می‌تواند، با ارائهٔ مدارک، برای دانش‌آموزی که واجد شرایط تسهیلات است یک Educational Plan of Action (EPA) بنویسد. برای این برنامه هزینه‌ای ذکر نشده است."
     },
     {
       "text": "Support class in the schedule",
@@ -10724,6 +10843,14 @@
       "t": "صفحه‌های مدرسه کلاس پشتیبانی یادگیری را شرح نمی‌دهند."
     },
     {
+      "text": "Tutorial Study Hall meets twice a week for 45 minutes with a trained educational coach. It costs extra.",
+      "of": "12463c71",
+      "at": [
+        "providence-day:[73].quals.southlake-christian.text"
+      ],
+      "t": "Tutorial Study Hall دو بار در هفته و هر بار 45 دقیقه با یک مربی آموزشیِ دوره‌دیده برگزار می‌شود. این برنامه هزینهٔ جدا دارد."
+    },
+    {
       "text": "Entrance testing",
       "of": "3e1537ff",
       "at": [
@@ -10748,7 +10875,8 @@
         "providence-day:[74].values.charlotte-country-day",
         "providence-day:[74].values.davidson-day",
         "providence-day:[74].values.hickory-grove-christian",
-        "providence-day:[74].values.providence-day"
+        "providence-day:[74].values.providence-day",
+        "providence-day:[74].values.southlake-christian"
       ],
       "t": "بخشی از پذیرش"
     },
@@ -10831,6 +10959,14 @@
         "providence-day:[74].quals.providence-day.text"
       ],
       "t": "WPPSI-IV برای TK تا دانش‌آموزان در آستانهٔ پایهٔ 1، WISC-V برای پایه‌های 2–4، و ISEE از پایهٔ 5."
+    },
+    {
+      "text": "The school says entrance testing may be required for any grade. It names no test.",
+      "of": "c04670f9",
+      "at": [
+        "providence-day:[74].quals.southlake-christian.text"
+      ],
+      "t": "مدرسه می‌گوید ممکن است آزمون ورودی برای هر پایه‌ای لازم باشد. از هیچ آزمونی نام نمی‌برد."
     },
     {
       "text": "Testing accommodations",
@@ -10921,6 +11057,14 @@
       "t": "از طریق متخصصان یادگیری، برای آزمون‌های کلاسی و استاندارد درخواست می‌شود. مدرسه نمی‌گوید چه کسی درخواست‌های College Board و ACT را ثبت می‌کند."
     },
     {
+      "text": "The school gives reasonable accommodations in the classroom and during testing. It does not say who files College Board and ACT requests.",
+      "of": "7fed7ea1",
+      "at": [
+        "providence-day:[75].quals.southlake-christian.text"
+      ],
+      "t": "مدرسه در کلاس و هنگام آزمون تسهیلات معقول ارائه می‌دهد. مدرسه نمی‌گوید چه کسی درخواست‌های College Board و ACT را ثبت می‌کند."
+    },
+    {
       "text": "Psychoeducational evaluation",
       "of": "69f00356",
       "at": [
@@ -10944,7 +11088,8 @@
         "providence-day:[77].values.cannon",
         "providence-day:[77].values.charlotte-catholic",
         "providence-day:[77].values.charlotte-country-day",
-        "providence-day:[77].values.hickory-grove-christian"
+        "providence-day:[77].values.hickory-grove-christian",
+        "providence-day:[77].values.southlake-christian"
       ],
       "t": "خانواده تهیه می‌کند"
     },
@@ -11036,6 +11181,14 @@
       "t": "مدرسه به دانش‌آموزانی که در حال گذراندن ارزیابی روانی‌آموزشی هستند خدمات می‌دهد، اما نمی‌گوید چه کسی این ارزیابی‌ها را انجام می‌دهد."
     },
     {
+      "text": "Center programs use evaluation results, but the school does not say who does the testing.",
+      "of": "7fc440a9",
+      "at": [
+        "providence-day:[76].quals.southlake-christian.text"
+      ],
+      "t": "برنامه‌های مرکز از نتایج ارزیابی استفاده می‌کنند، اما مدرسه نمی‌گوید چه کسی آزمون‌ها را انجام می‌دهد."
+    },
+    {
       "text": "Documents needed for support",
       "of": "40ad1582",
       "at": [
@@ -11082,6 +11235,14 @@
         "providence-day:[77].subs.hickory-grove-christian"
       ],
       "t": "نتایج آزمون یا یک IEP/504 فعلی"
+    },
+    {
+      "text": "documentation for an accommodations plan",
+      "of": "2faf34d1",
+      "at": [
+        "providence-day:[77].subs.southlake-christian"
+      ],
+      "t": "مدارک برای برنامهٔ تسهیلات"
     },
     {
       "text": "A complete psychoeducational evaluation from the last 3 years, with subtest scores and recommended accommodations.",
@@ -11132,6 +11293,14 @@
       "t": "خدمات برای دانش‌آموزانی است که تشخیص دارند یا ارزیابی‌شان در جریان است، اما مدرسه نمی‌گوید چه چیزی و چه زمانی باید تحویل داده شود."
     },
     {
+      "text": "The school asks for documentation before it writes an Educational Plan of Action, and does not say what kind. Center programs weigh evaluation results and teacher recommendations.",
+      "of": "b20da6ba",
+      "at": [
+        "providence-day:[77].quals.southlake-christian.text"
+      ],
+      "t": "مدرسه پیش از نوشتن Educational Plan of Action مدارک می‌خواهد، و نمی‌گوید چه نوع مدارکی. برنامه‌های مرکز نتایج ارزیابی و توصیهٔ معلمان را در نظر می‌گیرند."
+    },
+    {
       "text": "Speech-language therapy",
       "of": "b37d3705",
       "at": [
@@ -11170,6 +11339,14 @@
         "providence-day:[78].subs.providence-day"
       ],
       "t": "دو درمانگر قراردادی؛ Lower School"
+    },
+    {
+      "text": "a contracted pathologist; no price published",
+      "of": "28f531be",
+      "at": [
+        "providence-day:[78].subs.southlake-christian"
+      ],
+      "t": "یک گفتاردرمانگر طرف قرارداد؛ قیمتی منتشر نشده است"
     },
     {
       "text": "The Lower School Learning Specialist helps families find outside help, such as speech therapists.",
@@ -11211,6 +11388,14 @@
         "providence-day:[78].quals.providence-day.text"
       ],
       "t": "مدرسهٔ Providence Day در حال حاضر با دو گفتاردرمانگر قرارداد دارد. جلسه‌ها برای دانش‌آموزان Lower School در مدرسه برگزار می‌شوند و والدین مستقیماً به درمانگر پرداخت می‌کنند."
+    },
+    {
+      "text": "The school has a contracted speech-language pathologist. The center lists speech therapy among its services, and tuition does not cover its programs. No price is published.",
+      "of": "b9e1379e",
+      "at": [
+        "providence-day:[78].quals.southlake-christian.text"
+      ],
+      "t": "مدرسه یک گفتاردرمانگر طرف قرارداد دارد. گفتاردرمانی در فهرست خدمات این مرکز است، و هزینهٔ برنامه‌های مرکز جزو شهریه نیست. قیمتی منتشر نشده است."
     },
     {
       "text": "Counseling and emotional support",
@@ -11262,6 +11447,14 @@
       "t": "تیم تندرستی ایمان‌محور"
     },
     {
+      "text": "one licensed school counselor",
+      "of": "d75a594a",
+      "at": [
+        "providence-day:[79].subs.southlake-christian"
+      ],
+      "t": "یک مشاور مدرسه، دارای مجوز"
+    },
+    {
       "text": "Five school counselors offer wellness lessons, check-ins, short-term individual counseling sessions and small groups.",
       "of": "ddbd6625",
       "at": [
@@ -11308,6 +11501,14 @@
         "providence-day:[79].quals.providence-day.text"
       ],
       "t": "دو مشاور مدرسه در هر بخش مشاورهٔ مستقیم ارائه می‌دهند."
+    },
+    {
+      "text": "The school lists one licensed school counselor. Lower School counseling is one-on-one, in small groups and in the classroom. The Academic Development Center also lists mental health counseling, but no provider or price.",
+      "of": "643e4936",
+      "at": [
+        "providence-day:[79].quals.southlake-christian.text"
+      ],
+      "t": "مدرسه از یک مشاور مدرسه نام می‌برد که مجوز دارد. مشاوره در Lower School به‌صورت فردی، در گروه‌های کوچک و در کلاس انجام می‌شود. Academic Development Center مشاورهٔ سلامت روان را هم فهرست می‌کند، اما ارائه‌دهنده یا قیمتی ذکر نمی‌کند."
     },
     {
       "text": "Crisis resources",
@@ -11399,6 +11600,14 @@
       "t": "صفحه‌های مدرسه هیچ خط تلفن بحرانی را فهرست نمی‌کنند. مشاوران مدرسه در پیشگیری از بحران و مداخله در آن آموزش دیده‌اند."
     },
     {
+      "text": "The school’s counseling page lists books for parents and no crisis line.",
+      "of": "6b08a550",
+      "at": [
+        "providence-day:[80].quals.southlake-christian.text"
+      ],
+      "t": "صفحهٔ مشاورهٔ مدرسه کتاب‌هایی به والدین معرفی می‌کند و هیچ خط تلفن بحرانی را فهرست نمی‌کند."
+    },
+    {
       "text": "School nurse",
       "of": "cf02f710",
       "at": [
@@ -11421,6 +11630,14 @@
         "providence-day:[81].subs.charlotte-country-day"
       ],
       "t": "دو پرستار تمام‌وقت در هر پردیس"
+    },
+    {
+      "text": "the Eagle Clinic, one nurse",
+      "of": "28760fe1",
+      "at": [
+        "providence-day:[81].subs.southlake-christian"
+      ],
+      "t": "Eagle Clinic، با یک پرستار"
     },
     {
       "text": "The school has a Lead School Nurse and a School Nurse.",
@@ -11469,6 +11686,14 @@
         "providence-day:[81].quals.providence-day.text"
       ],
       "t": "پرستاران Health Room از دوشنبه تا جمعه، از 7:45 صبح تا 3:45 بعدازظهر حضور دارند. Extended Day پرستار جداگانهٔ خود را دارد."
+    },
+    {
+      "text": "The Eagle Clinic has one nurse.",
+      "of": "f793bb51",
+      "at": [
+        "providence-day:[81].quals.southlake-christian.text"
+      ],
+      "t": "Eagle Clinic یک پرستار دارد."
     },
     {
       "text": "TK or JK application deadline",

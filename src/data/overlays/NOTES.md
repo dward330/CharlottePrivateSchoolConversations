@@ -4946,3 +4946,21 @@ names, college names and the school's document titles (`Athletic Handbook`, `Qui
 
 **Soft spots for a native reviewer:** the mission and vision quotes, "rising" grades, the by-date enrollment-fee wording, sports terms
 (faceoff, kills, redshirt), the glosses on valedictorian and salutatorian, "transcript", and in te the rolling-admission wording.
+
+## SouthLake Christian Academy, Learning Support (`lssouthlake`) — Phase 2, 2026-12-28
+
+115 distinct new strings per locale: the new section, its sixteen Compare cells and one Financial Aid line.
+
+**Kept in English everywhere:** the program names (`Academic Development Center`, `Wilson Reading System`, `Language Enrichment`,
+`Math Enrichment`, `NILD`, `Search and Teach`, `Eagle Clinic`, `Educational Plan of Action`, `Tutorial Study Hall`) and the grade
+division names, as in the six earlier sections.
+
+**Decided centrally, after the translators finished:** "the school's Learning Support page" in the fee row keeps `Learning Support` in
+English in bn, ht, te and fr, like the two notes already in that row. Es translates it, as its two notes do.
+
+**Read the same way in all nine:** "NILD follows a set of tests" means the tests come first.
+
+**Soft spots for a native reviewer:** "documented learning disability" beside "learning difference" (fr and it use one phrase for both);
+"trained educational coach / therapist"; "readiness skills"; "benchmarks"; "school counseling" beside the center's own "mental health
+counseling" (fr `accompagnement des élèves`); "bullying prevention" in te and ht; and "accommodations" (ht `akomodasyon`, it
+`adattamenti`), where earlier schools' cards use two words.
