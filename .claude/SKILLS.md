@@ -299,9 +299,10 @@ Then: inspect the real HTML → write the parser → persist provenance → regi
 > `403 Host not allowed` — which renders as the error state and **looks exactly like a
 > parser bug**. Ask for the credential early, not after the parser is written.
 
-**Five documented traps:** the photo may not be in `src` · `og:description` may be
+**Six documented traps:** the photo may not be in `src` · `og:description` may be
 boilerplate · a photo caption can outrank the opening paragraph · a post may link to
-**another host** (most such rows are dropped) · the board may carry no summary at all.
+**another host** (most such rows are dropped) · the board may carry no summary at all ·
+a pop-up board prints no links and shows only its first few posts.
 
 A school's site rebuild can **move the board without changing its markup** (Providence Day,
 2026-12-03): when a working section goes to its error state or stops showing new headlines, check the board URL in a

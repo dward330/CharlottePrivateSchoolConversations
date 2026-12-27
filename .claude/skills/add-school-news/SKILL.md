@@ -398,6 +398,7 @@ Add the slug → `NewsSource` entry in `src/lib/news/sources.ts` (`boardUrl`, `i
 **A board that publishes no date holds its skeleton until the date pass ends.** Its first
 list has no order, so `fetchNews` neither renders nor caches it. Anything with an undated
 row is cached for 2 minutes rather than 30, and a list with no dates at all is not cached.
+On any board, a list missing an extra board page is cached for 2 minutes too.
 This needs nothing from the parser; `publishedAt` is what switches it on.
 
 **Set `boardIsChronological` only after measuring.** It keeps an undated row where the
@@ -501,7 +502,8 @@ every non-browser client while browsers passed cleanly.
   signature, not your Worker**. A real browser is the only trustworthy test in
   that window. This only affects a first-ever deploy, not a redeploy.
 - **The free tier is 100k requests/day PER ACCOUNT**, not per Worker. The section
-  costs ~11 requests per scrolling visitor (1 board + 10 previews), so roughly
+  costs ~11 requests per scrolling visitor (1 board + 10 previews; up to 14 at
+  SouthLake Christian, whose board takes 4 pages), so roughly
   9,000 visitors/day — and a 6-hour edge cache plus a 14-day last-good copy in
   Workers KV (served only when a fresh fetch fails, usually the Cloudflare bot challenge), and the
   app's 30-minute `sessionStorage` cache, all sit in front of that. Over-cap requests are

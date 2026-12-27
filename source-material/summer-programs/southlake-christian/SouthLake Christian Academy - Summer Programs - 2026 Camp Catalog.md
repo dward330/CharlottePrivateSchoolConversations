@@ -138,5 +138,6 @@ The builder adds up real prices, and this school publishes none it could use.
 - **Season:** the newest published slate is summer 2026. The After the Academics page says
   2027 camp information comes at the "beginning of the year".
 
-It becomes possible when the school posts its 2027 camps with prices. `/summer-refresh` offers
-the builder again when it moves this school to a new season.
+It becomes possible when the school posts its 2027 camps with prices. `/summer-refresh` then
+moves this school to the new season. The Cost Planner has to be built first, because the builder
+reads it, and then `/summer-schedule-builder` can score the school again.
