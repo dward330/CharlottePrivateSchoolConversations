@@ -48,3 +48,12 @@ Any ledger row, Compare row, prose, component or CSS change; a deploy.
 - `npm run build` (with `check:cup`, `check:schema`, `check:newcontent`, `check:cardlink`) is green.
 - Browser, Cup card open: second in Sports, headline `Best finish: 11th in NCISAA 3A, 2021–22.`; tiles 0 Cups won, peak 165 (2021–22), −342.5 behind Cape Fear Academy, 82.5 spring points; 27 rows with SouthLake in view, newest first 19th, 17th, 18th, 18th, 11th, 17th; summary row 5, 15, 15, 35, 17.5 and an empty 2020–21, when it was last of 17; one point-source row with no stray separator, outlined on the sports grid.
 - The other eleven Cup cards are unchanged. `es`, `fa`, `ar`, `hi` read correctly. `audit:mobile`, `audit:rtlpunct`, `audit:cardlink --headless`.
+
+## Implementation notes
+
+- **`pointSources` is empty, not one entry.** Review pass 1 showed that the shared card text calls its listed sports the school's
+  "main point sources". Baseball's 2022 runner-up earned 45 of SouthLake's 717.5 points; boys lacrosse's six semifinals earned 225. An
+  empty list is a supported state: the panel and the "Outlined" sentence go, and nothing false is said. The runner-up is still on the
+  Winning Record card. The shared wording ("main point sources") is a question for the user, because it is on twelve schools' cards.
+- The baseball bracket source line went with it.
+- The skill gained the rule this taught.

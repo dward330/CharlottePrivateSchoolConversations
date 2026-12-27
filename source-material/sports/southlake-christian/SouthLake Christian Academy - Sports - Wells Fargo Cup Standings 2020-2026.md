@@ -22,7 +22,7 @@ Retrieved 2026-12-27 by the `/wells-fargo-cup` skill, for the planned SouthLake 
 | 2021–22 | Spring | 105 | Baseball 2nd 45, boys lacrosse semifinal 37.5; the other 22.5 is under 45 |
 | 2022–23 | Fall | 0 | No scored finish |
 | 2022–23 | Winter | 0 | No scored finish |
-| 2022–23 | Spring | 80 | Boys lacrosse semifinal 37.5; the other 42.5 is under 45 |
+| 2022–23 | Spring | 80 | Boys lacrosse semifinal 37.5; girls soccer quarterfinal 22.5; the other 20 is under the 42.5 of a shared second place |
 | 2023–24 | Fall | 0 | No scored finish |
 | 2023–24 | Winter | 35 | under 45, so no final |
 | 2023–24 | Spring | 85 | Boys lacrosse semifinal 37.5, girls soccer quarterfinal 22.5, girls lacrosse quarterfinal in a seven-team bracket 25 |

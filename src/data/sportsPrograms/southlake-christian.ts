@@ -12,8 +12,11 @@
 //  - 1h National Stage & NIL — no national schedule, national ranking or NIL
 //    story exists for this regional NCISAA 3A program. Nothing to render.
 //
-// The Wells Fargo Cup card's one point source (baseball, runner-up 2022) traces
-// to "… - Sports - Wells Fargo Cup Standings 2020-2026.md" (plan southlakecup).
+// The Wells Fargo Cup card's `pointSources` is empty on purpose (plan southlakecup).
+// The one confirmed final is baseball, runner-up 2022, worth 45 of the school's
+// 717.5 points; boys lacrosse's six semifinals earned 225. The card calls its
+// listed sports the "main point sources", which would be wrong here. The runner-up
+// is on the Winning Record card.
 //
 // State results come from the NCISAA's own archive, never from a school list.
 // A 2017 boys soccer title noted at planning time is NOT in the NCISAA brackets
@@ -112,9 +115,7 @@ export const southlakeChristian: SportsProgram = {
 
   /* -------------------------------------------------------------- 1b cup -- */
   cup: {
-    pointSources: [
-      { sport: 'baseball', gender: 'boys', season: 'spring', titleYears: [], runnerUpYears: [2022] },
-    ],
+    pointSources: [],
     sources: [
       { label: 'NCISAA Wells Fargo Cup standings, 2025–26', url: `${CUP_BASE}current-champions/` },
       { label: 'NCISAA Wells Fargo Cup standings, 2024–25', url: `${CUP_BASE}past-champions-2024-2025/` },
@@ -125,7 +126,6 @@ export const southlakeChristian: SportsProgram = {
       { label: 'NCISAA Wells Fargo Cup scoring and history', url: `${CUP_BASE}history/` },
       { label: 'NCISAA sport list', url: 'https://www.ncisaa.org/sports/' },
       { label: 'NCISAA playoff results archive', url: 'https://archives.ncisaa.org/' },
-      { label: 'NCISAA baseball bracket, 2021–22', url: `${ARCHIVE}1&years=2021-2022` },
     ],
   },
 
