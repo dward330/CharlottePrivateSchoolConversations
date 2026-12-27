@@ -821,10 +821,38 @@
       "t": "Yon dotasyon se lajan lekòl la envesti epi li tire ladan l chak ane. Sa se valè li 30 jen 2025, dapre deklarasyon taks federal lekòl la (Form 990)."
     },
     {
+      "text": "Net assets",
+      "of": "1c1e4da1",
+      "at": [
+        "providence-day:finances.cells[1].title",
+        "charlotte-latin:finances.cells[5].title",
+        "charlotte-christian:finances.cells[1].title",
+        "charlotte-country-day:finances.cells[1].title",
+        "cannon:finances.cells[1].title",
+        "davidson-day:finances.cells[1].title",
+        "gaston-day:finances.cells[1].title",
+        "trinity-episcopal:finances.cells[1].title",
+        "charlotte-prep:finances.cells[1].title"
+      ],
+      "t": "Avwa nèt"
+    },
+    {
+      "text": "What the school owns minus what it owes, on June 30, 2025, from the same filing.",
+      "of": "2e2aa161",
+      "at": [
+        "providence-day:finances.cells[1].text",
+        "charlotte-latin:finances.cells[5].text",
+        "cannon:finances.cells[1].text",
+        "davidson-day:finances.cells[1].text",
+        "gaston-day:finances.cells[1].text"
+      ],
+      "t": "Sa lekòl la posede mwens sa li dwe, nan dat 30 jen 2025, dapre menm deklarasyon an."
+    },
+    {
       "text": "Endowment goal",
       "of": "22077b6f",
       "at": [
-        "providence-day:finances.cells[1].title"
+        "providence-day:finances.cells[2].title"
       ],
       "t": "Objektif dotasyon"
     },
@@ -832,7 +860,7 @@
       "text": "$55 million",
       "of": "21a19315",
       "at": [
-        "providence-day:finances.cells[1].value"
+        "providence-day:finances.cells[2].value"
       ],
       "t": "$55 milyon"
     },
@@ -840,7 +868,7 @@
       "text": "The school’s strategic framework sets a goal of $55 million by 2030.",
       "of": "f67193aa",
       "at": [
-        "providence-day:finances.cells[1].text"
+        "providence-day:finances.cells[2].text"
       ],
       "t": "Strategic Framework (kad estratejik) lekòl la fikse yon objektif $55 milyon anvan 2030."
     },
@@ -848,7 +876,7 @@
       "text": "Endowed funds",
       "of": "dd414335",
       "at": [
-        "providence-day:finances.cells[2].title"
+        "providence-day:finances.cells[3].title"
       ],
       "t": "Fon dotasyon"
     },
@@ -856,7 +884,7 @@
       "text": "The school says more than forty endowed funds support teaching, student awards and staff training.",
       "of": "a64f13a8",
       "at": [
-        "providence-day:finances.cells[2].text"
+        "providence-day:finances.cells[3].text"
       ],
       "t": "Lekòl la di plis pase karant fon dotasyon sipòte ansèyman, prim pou elèv ak fòmasyon anplwaye."
     },
@@ -864,7 +892,7 @@
       "text": "Annual fund raised",
       "of": "ffde46df",
       "at": [
-        "providence-day:finances.cells[3].title"
+        "providence-day:finances.cells[4].title"
       ],
       "t": "Kantite Annual Fund ranmase"
     },
@@ -872,7 +900,7 @@
       "text": "The Annual Fund pays for part of each year’s budget. The school does not publish how much it raises.",
       "of": "6c7d2432",
       "at": [
-        "providence-day:finances.cells[3].text"
+        "providence-day:finances.cells[4].text"
       ],
       "t": "Annual Fund (fon anyèl) la peye yon pati nan bidjè chak ane. Lekòl la pa pibliye konbyen lajan li ranmase."
     },
@@ -880,8 +908,8 @@
       "text": "What tuition covers",
       "of": "651fc405",
       "at": [
-        "providence-day:finances.cells[4].title",
-        "charlotte-latin:finances.cells[8].title",
+        "providence-day:finances.cells[5].title",
+        "charlotte-latin:finances.cells[9].title",
         "charlotte-country-day:finances.cells[4].title"
       ],
       "t": "Sa frè eskolè yo kouvri"
@@ -890,7 +918,7 @@
       "text": "The school does not say what share of its costs tuition pays.",
       "of": "cd9b1c8a",
       "at": [
-        "providence-day:finances.cells[4].text"
+        "providence-day:finances.cells[5].text"
       ],
       "t": "Lekòl la pa di ki pati nan depans li yo frè eskolè yo kouvri."
     },
@@ -898,7 +926,7 @@
       "text": "Charging Forward Campaign",
       "of": "6c3fbde7",
       "at": [
-        "providence-day:finances.cells[5].title"
+        "providence-day:finances.cells[6].title"
       ],
       "t": "Kanpay Charging Forward"
     },
@@ -906,7 +934,7 @@
       "text": "$27.8 million+",
       "of": "e51169df",
       "at": [
-        "providence-day:finances.cells[5].value"
+        "providence-day:finances.cells[6].value"
       ],
       "t": "$27.8 milyon+"
     },
@@ -914,7 +942,7 @@
       "text": "A capital campaign raises money for buildings and other long-term projects. This one ran from 2013 to 2018. It built the DeMayo Gateway Center, the Levine Academic Center and a parking deck, and doubled the endowment.",
       "of": "76bcb431",
       "at": [
-        "providence-day:finances.cells[5].text"
+        "providence-day:finances.cells[6].text"
       ],
       "t": "Yon kanpay kapital ranmase lajan pou batiman ak lòt pwojè alontèm. Kanpay sa a te dire soti 2013 rive 2018. Li te bati DeMayo Gateway Center, Levine Academic Center ak yon garaj pakin, epi li te double dotasyon an."
     },
@@ -922,7 +950,7 @@
       "text": "Cornerstone Society",
       "of": "beb76137",
       "at": [
-        "providence-day:finances.cells[6].title"
+        "providence-day:finances.cells[7].title"
       ],
       "t": "Cornerstone Society"
     },
@@ -930,7 +958,7 @@
       "text": "$40 million+",
       "of": "d03d3b8c",
       "at": [
-        "providence-day:finances.cells[6].value"
+        "providence-day:finances.cells[7].value"
       ],
       "t": "$40 milyon+"
     },
@@ -938,7 +966,7 @@
       "text": "What donors who have each given $100,000 or more over their lifetimes have given together.",
       "of": "f4c85c8a",
       "at": [
-        "providence-day:finances.cells[6].text"
+        "providence-day:finances.cells[7].text"
       ],
       "t": "Sa donatè ki chak te bay $100,000 oswa plis pandan tout lavi yo te bay ansanm."
     },
@@ -1579,7 +1607,7 @@
       "text": "Latin Fund donors",
       "of": "fc721109",
       "at": [
-        "charlotte-latin:finances.cells[5].title"
+        "charlotte-latin:finances.cells[6].title"
       ],
       "t": "Donatè Latin Fund"
     },
@@ -1587,7 +1615,7 @@
       "text": "People who gave to the Latin Fund in 2025–26.",
       "of": "66ef3bb7",
       "at": [
-        "charlotte-latin:finances.cells[5].text"
+        "charlotte-latin:finances.cells[6].text"
       ],
       "t": "Moun ki te bay Latin Fund lajan an 2025–26."
     },
@@ -1595,7 +1623,7 @@
       "text": "Parent participation",
       "of": "7cce24e4",
       "at": [
-        "charlotte-latin:finances.cells[6].title",
+        "charlotte-latin:finances.cells[7].title",
         "charlotte-prep:finances.cells[6].title"
       ],
       "t": "Patisipasyon paran yo"
@@ -1604,7 +1632,7 @@
       "text": "The share of parents who gave in 2025–26.",
       "of": "1ce00bc5",
       "at": [
-        "charlotte-latin:finances.cells[6].text"
+        "charlotte-latin:finances.cells[7].text"
       ],
       "t": "Pousantaj paran ki te bay don an 2025–26."
     },
@@ -1612,7 +1640,7 @@
       "text": "Alumni donors",
       "of": "404a0544",
       "at": [
-        "charlotte-latin:finances.cells[7].title"
+        "charlotte-latin:finances.cells[8].title"
       ],
       "t": "Donatè ki se ansyen elèv"
     },
@@ -1620,7 +1648,7 @@
       "text": "Alumni who gave in 2025–26.",
       "of": "002325c7",
       "at": [
-        "charlotte-latin:finances.cells[7].text"
+        "charlotte-latin:finances.cells[8].text"
       ],
       "t": "Ansyen elèv ki te bay don an 2025–26."
     },
@@ -1628,7 +1656,7 @@
       "text": "The school says tuition pays for only 83% of the cost of a Charlotte Latin education. Gifts fill the gap.",
       "of": "2f527a46",
       "at": [
-        "charlotte-latin:finances.cells[8].text"
+        "charlotte-latin:finances.cells[9].text"
       ],
       "t": "Lekòl la di frè eskolè yo kouvri sèlman 83% nan sa yon edikasyon Charlotte Latin koute. Don yo ranpli diferans lan."
     },
@@ -1636,7 +1664,7 @@
       "text": "Vision2020 campaign",
       "of": "86948f45",
       "at": [
-        "charlotte-latin:finances.cells[9].title"
+        "charlotte-latin:finances.cells[10].title"
       ],
       "t": "Kanpay Vision2020"
     },
@@ -1644,7 +1672,7 @@
       "text": "$31.8 million",
       "of": "31e5c65d",
       "at": [
-        "charlotte-latin:finances.cells[9].value"
+        "charlotte-latin:finances.cells[10].value"
       ],
       "t": "$31.8 milyon"
     },
@@ -1652,7 +1680,7 @@
       "text": "A capital campaign raises money for buildings and other long-term projects. Vision2020, the school’s largest, ended in June 2021. It paid for the Inlustrate Orbem Building and the Howard Levine Athletic Campus, among others, plus financial aid and a fund for faculty.",
       "of": "48f4838c",
       "at": [
-        "charlotte-latin:finances.cells[9].text"
+        "charlotte-latin:finances.cells[10].text"
       ],
       "t": "Yon kanpay kapital ranmase lajan pou batiman ak lòt pwojè alontèm. Vision2020, pi gwo kanpay lekòl la, te fini an jen 2021. Li te peye pou Inlustrate Orbem Building ak Howard Levine Athletic Campus, pami lòt pwojè, plis èd finansye ak yon fon pou pwofesè yo."
     },
@@ -2481,20 +2509,6 @@
         "charlotte-christian:finances.headline"
       ],
       "t": "Rapò anyèl Charlotte Christian mete avwa nèt li a $63.6 milyon nan dat 30 jen 2025. Deklarasyon taks federal li mete dotasyon li a $1,217,140. Frè eskolè yo te pote 92.1% nan revni fonksyònman 2024–25."
-    },
-    {
-      "text": "Net assets",
-      "of": "1c1e4da1",
-      "at": [
-        "charlotte-christian:finances.cells[1].title",
-        "charlotte-country-day:finances.cells[1].title",
-        "cannon:finances.cells[1].title",
-        "davidson-day:finances.cells[1].title",
-        "gaston-day:finances.cells[1].title",
-        "trinity-episcopal:finances.cells[1].title",
-        "charlotte-prep:finances.cells[1].title"
-      ],
-      "t": "Avwa nèt"
     },
     {
       "text": "$63.6 million",
@@ -5163,16 +5177,6 @@
         "cannon:finances.headline"
       ],
       "t": "Dapre deklarasyon taks federal Cannon, dotasyon li te $18,020,542 nan dat 30 jen 2025. Kominote li te bay $1,429,056 an 2025–26."
-    },
-    {
-      "text": "What the school owns minus what it owes, on June 30, 2025, from the same filing.",
-      "of": "2e2aa161",
-      "at": [
-        "cannon:finances.cells[1].text",
-        "davidson-day:finances.cells[1].text",
-        "gaston-day:finances.cells[1].text"
-      ],
-      "t": "Sa lekòl la posede mwens sa li dwe, nan dat 30 jen 2025, dapre menm deklarasyon an."
     },
     {
       "text": "Total giving, 2025–26",

@@ -821,10 +821,38 @@
       "t": "এনডাওমেন্ট হলো এমন টাকা, যা স্কুল বিনিয়োগ করে এবং প্রতি বছর সেখান থেকে খরচ করে। এটি 30 জুন 2025-এ এর আকার, স্কুলের ফেডারেল কর-বিবরণী (Form 990) থেকে।"
     },
     {
+      "text": "Net assets",
+      "of": "1c1e4da1",
+      "at": [
+        "providence-day:finances.cells[1].title",
+        "charlotte-latin:finances.cells[5].title",
+        "charlotte-christian:finances.cells[1].title",
+        "charlotte-country-day:finances.cells[1].title",
+        "cannon:finances.cells[1].title",
+        "davidson-day:finances.cells[1].title",
+        "gaston-day:finances.cells[1].title",
+        "trinity-episcopal:finances.cells[1].title",
+        "charlotte-prep:finances.cells[1].title"
+      ],
+      "t": "নিট সম্পদ"
+    },
+    {
+      "text": "What the school owns minus what it owes, on June 30, 2025, from the same filing.",
+      "of": "2e2aa161",
+      "at": [
+        "providence-day:finances.cells[1].text",
+        "charlotte-latin:finances.cells[5].text",
+        "cannon:finances.cells[1].text",
+        "davidson-day:finances.cells[1].text",
+        "gaston-day:finances.cells[1].text"
+      ],
+      "t": "স্কুলের যা আছে, তা থেকে তার দায় বাদ দিলে যা থাকে, 30 জুন 2025-এ, একই কর-বিবরণী থেকে।"
+    },
+    {
       "text": "Endowment goal",
       "of": "22077b6f",
       "at": [
-        "providence-day:finances.cells[1].title"
+        "providence-day:finances.cells[2].title"
       ],
       "t": "এনডাওমেন্টের লক্ষ্য"
     },
@@ -832,7 +860,7 @@
       "text": "$55 million",
       "of": "21a19315",
       "at": [
-        "providence-day:finances.cells[1].value"
+        "providence-day:finances.cells[2].value"
       ],
       "t": "$55 মিলিয়ন"
     },
@@ -840,7 +868,7 @@
       "text": "The school’s strategic framework sets a goal of $55 million by 2030.",
       "of": "f67193aa",
       "at": [
-        "providence-day:finances.cells[1].text"
+        "providence-day:finances.cells[2].text"
       ],
       "t": "স্কুলের কৌশলগত কাঠামো 2030 সালের মধ্যে $55 মিলিয়নের লক্ষ্য ঠিক করেছে।"
     },
@@ -848,7 +876,7 @@
       "text": "Endowed funds",
       "of": "dd414335",
       "at": [
-        "providence-day:finances.cells[2].title"
+        "providence-day:finances.cells[3].title"
       ],
       "t": "এনডাওমেন্ট তহবিল"
     },
@@ -856,7 +884,7 @@
       "text": "The school says more than forty endowed funds support teaching, student awards and staff training.",
       "of": "a64f13a8",
       "at": [
-        "providence-day:finances.cells[2].text"
+        "providence-day:finances.cells[3].text"
       ],
       "t": "স্কুল বলে, চল্লিশটিরও বেশি এনডাওমেন্ট তহবিল শিক্ষাদান, শিক্ষার্থীদের পুরস্কার ও কর্মীদের প্রশিক্ষণে সহায়তা করে।"
     },
@@ -864,7 +892,7 @@
       "text": "Annual fund raised",
       "of": "ffde46df",
       "at": [
-        "providence-day:finances.cells[3].title"
+        "providence-day:finances.cells[4].title"
       ],
       "t": "বার্ষিক তহবিলে সংগ্রহ"
     },
@@ -872,7 +900,7 @@
       "text": "The Annual Fund pays for part of each year’s budget. The school does not publish how much it raises.",
       "of": "6c7d2432",
       "at": [
-        "providence-day:finances.cells[3].text"
+        "providence-day:finances.cells[4].text"
       ],
       "t": "Annual Fund (বার্ষিক তহবিল) প্রতি বছরের বাজেটের একাংশ মেটায়। এতে কত টাকা ওঠে, স্কুল তা প্রকাশ করে না।"
     },
@@ -880,8 +908,8 @@
       "text": "What tuition covers",
       "of": "651fc405",
       "at": [
-        "providence-day:finances.cells[4].title",
-        "charlotte-latin:finances.cells[8].title",
+        "providence-day:finances.cells[5].title",
+        "charlotte-latin:finances.cells[9].title",
         "charlotte-country-day:finances.cells[4].title"
       ],
       "t": "টিউশন কতটা মেটায়"
@@ -890,7 +918,7 @@
       "text": "The school does not say what share of its costs tuition pays.",
       "of": "cd9b1c8a",
       "at": [
-        "providence-day:finances.cells[4].text"
+        "providence-day:finances.cells[5].text"
       ],
       "t": "স্কুলের খরচের কত শতাংশ টিউশন মেটায়, স্কুল তা বলে না।"
     },
@@ -898,7 +926,7 @@
       "text": "Charging Forward Campaign",
       "of": "6c3fbde7",
       "at": [
-        "providence-day:finances.cells[5].title"
+        "providence-day:finances.cells[6].title"
       ],
       "t": "Charging Forward তহবিল সংগ্রহ অভিযান"
     },
@@ -906,7 +934,7 @@
       "text": "$27.8 million+",
       "of": "e51169df",
       "at": [
-        "providence-day:finances.cells[5].value"
+        "providence-day:finances.cells[6].value"
       ],
       "t": "$27.8 মিলিয়ন+"
     },
@@ -914,7 +942,7 @@
       "text": "A capital campaign raises money for buildings and other long-term projects. This one ran from 2013 to 2018. It built the DeMayo Gateway Center, the Levine Academic Center and a parking deck, and doubled the endowment.",
       "of": "76bcb431",
       "at": [
-        "providence-day:finances.cells[5].text"
+        "providence-day:finances.cells[6].text"
       ],
       "t": "ক্যাপিটাল ক্যাম্পেইন (বড় তহবিল সংগ্রহ অভিযান) ভবন ও অন্যান্য দীর্ঘমেয়াদি প্রকল্পের জন্য টাকা তোলে। এই অভিযানটি চলে 2013 থেকে 2018 পর্যন্ত। এর টাকায় তৈরি হয় DeMayo Gateway Center, Levine Academic Center এবং একটি পার্কিং ভবন, আর এনডাওমেন্ট দ্বিগুণ হয়।"
     },
@@ -922,7 +950,7 @@
       "text": "Cornerstone Society",
       "of": "beb76137",
       "at": [
-        "providence-day:finances.cells[6].title"
+        "providence-day:finances.cells[7].title"
       ],
       "t": "Cornerstone Society"
     },
@@ -930,7 +958,7 @@
       "text": "$40 million+",
       "of": "d03d3b8c",
       "at": [
-        "providence-day:finances.cells[6].value"
+        "providence-day:finances.cells[7].value"
       ],
       "t": "$40 মিলিয়ন+"
     },
@@ -938,7 +966,7 @@
       "text": "What donors who have each given $100,000 or more over their lifetimes have given together.",
       "of": "f4c85c8a",
       "at": [
-        "providence-day:finances.cells[6].text"
+        "providence-day:finances.cells[7].text"
       ],
       "t": "যে দাতারা প্রত্যেকে সারা জীবনে $100,000 বা তার বেশি দিয়েছেন, তাঁদের সবার মিলিত দান।"
     },
@@ -1579,7 +1607,7 @@
       "text": "Latin Fund donors",
       "of": "fc721109",
       "at": [
-        "charlotte-latin:finances.cells[5].title"
+        "charlotte-latin:finances.cells[6].title"
       ],
       "t": "Latin Fund-এর দাতা"
     },
@@ -1587,7 +1615,7 @@
       "text": "People who gave to the Latin Fund in 2025–26.",
       "of": "66ef3bb7",
       "at": [
-        "charlotte-latin:finances.cells[5].text"
+        "charlotte-latin:finances.cells[6].text"
       ],
       "t": "যাঁরা 2025–26-এ Latin Fund-এ অনুদান দিয়েছেন।"
     },
@@ -1595,7 +1623,7 @@
       "text": "Parent participation",
       "of": "7cce24e4",
       "at": [
-        "charlotte-latin:finances.cells[6].title",
+        "charlotte-latin:finances.cells[7].title",
         "charlotte-prep:finances.cells[6].title"
       ],
       "t": "অভিভাবকদের অংশগ্রহণ"
@@ -1604,7 +1632,7 @@
       "text": "The share of parents who gave in 2025–26.",
       "of": "1ce00bc5",
       "at": [
-        "charlotte-latin:finances.cells[6].text"
+        "charlotte-latin:finances.cells[7].text"
       ],
       "t": "2025–26-এ যত শতাংশ অভিভাবক অনুদান দিয়েছেন।"
     },
@@ -1612,7 +1640,7 @@
       "text": "Alumni donors",
       "of": "404a0544",
       "at": [
-        "charlotte-latin:finances.cells[7].title"
+        "charlotte-latin:finances.cells[8].title"
       ],
       "t": "প্রাক্তন শিক্ষার্থী দাতা"
     },
@@ -1620,7 +1648,7 @@
       "text": "Alumni who gave in 2025–26.",
       "of": "002325c7",
       "at": [
-        "charlotte-latin:finances.cells[7].text"
+        "charlotte-latin:finances.cells[8].text"
       ],
       "t": "যে প্রাক্তন শিক্ষার্থীরা 2025–26-এ অনুদান দিয়েছেন।"
     },
@@ -1628,7 +1656,7 @@
       "text": "The school says tuition pays for only 83% of the cost of a Charlotte Latin education. Gifts fill the gap.",
       "of": "2f527a46",
       "at": [
-        "charlotte-latin:finances.cells[8].text"
+        "charlotte-latin:finances.cells[9].text"
       ],
       "t": "স্কুল বলে, টিউশন Charlotte Latin-এর শিক্ষার খরচের মাত্র 83% মেটায়। বাকিটা পূরণ করে অনুদান।"
     },
@@ -1636,7 +1664,7 @@
       "text": "Vision2020 campaign",
       "of": "86948f45",
       "at": [
-        "charlotte-latin:finances.cells[9].title"
+        "charlotte-latin:finances.cells[10].title"
       ],
       "t": "Vision2020 তহবিল সংগ্রহ অভিযান"
     },
@@ -1644,7 +1672,7 @@
       "text": "$31.8 million",
       "of": "31e5c65d",
       "at": [
-        "charlotte-latin:finances.cells[9].value"
+        "charlotte-latin:finances.cells[10].value"
       ],
       "t": "$31.8 মিলিয়ন"
     },
@@ -1652,7 +1680,7 @@
       "text": "A capital campaign raises money for buildings and other long-term projects. Vision2020, the school’s largest, ended in June 2021. It paid for the Inlustrate Orbem Building and the Howard Levine Athletic Campus, among others, plus financial aid and a fund for faculty.",
       "of": "48f4838c",
       "at": [
-        "charlotte-latin:finances.cells[9].text"
+        "charlotte-latin:finances.cells[10].text"
       ],
       "t": "ক্যাপিটাল ক্যাম্পেইন (বড় তহবিল সংগ্রহ অভিযান) ভবন ও অন্যান্য দীর্ঘমেয়াদি প্রকল্পের জন্য টাকা তোলে। স্কুলের সবচেয়ে বড় অভিযান Vision2020 শেষ হয় জুন 2021-এ। এর টাকায় অন্যান্য প্রকল্পের পাশাপাশি তৈরি হয় Inlustrate Orbem Building ও Howard Levine Athletic Campus। এ ছাড়া এটি আর্থিক সহায়তা ও শিক্ষকদের জন্য একটি তহবিলেও টাকা দেয়।"
     },
@@ -2481,20 +2509,6 @@
         "charlotte-christian:finances.headline"
       ],
       "t": "Charlotte Christian-এর বার্ষিক প্রতিবেদন অনুযায়ী 30 জুন 2025-এ এর নিট সম্পদ ছিল $63.6 মিলিয়ন। এর ফেডারেল কর-বিবরণী অনুযায়ী এনডাওমেন্ট $1,217,140। 2024–25-এর পরিচালন আয়ের 92.1% এসেছে টিউশন থেকে।"
-    },
-    {
-      "text": "Net assets",
-      "of": "1c1e4da1",
-      "at": [
-        "charlotte-christian:finances.cells[1].title",
-        "charlotte-country-day:finances.cells[1].title",
-        "cannon:finances.cells[1].title",
-        "davidson-day:finances.cells[1].title",
-        "gaston-day:finances.cells[1].title",
-        "trinity-episcopal:finances.cells[1].title",
-        "charlotte-prep:finances.cells[1].title"
-      ],
-      "t": "নিট সম্পদ"
     },
     {
       "text": "$63.6 million",
@@ -5163,16 +5177,6 @@
         "cannon:finances.headline"
       ],
       "t": "Cannon-এর ফেডারেল কর-বিবরণী অনুযায়ী 30 জুন 2025-এ এর এনডাওমেন্ট ছিল $18,020,542। 2025–26-এ এর কমিউনিটি $1,429,056 অনুদান দেয়।"
-    },
-    {
-      "text": "What the school owns minus what it owes, on June 30, 2025, from the same filing.",
-      "of": "2e2aa161",
-      "at": [
-        "cannon:finances.cells[1].text",
-        "davidson-day:finances.cells[1].text",
-        "gaston-day:finances.cells[1].text"
-      ],
-      "t": "স্কুলের যা আছে, তা থেকে তার দায় বাদ দিলে যা থাকে, 30 জুন 2025-এ, একই কর-বিবরণী থেকে।"
     },
     {
       "text": "Total giving, 2025–26",
