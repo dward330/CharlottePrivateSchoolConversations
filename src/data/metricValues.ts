@@ -4101,7 +4101,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'southlake-christian': {
         kind: 'scope',
-        text: 'On the center’s 2026–27 fee schedule, most programs are one-on-one, and three also have a group option. Tuition does not cover them.',
+        text: 'On the Academic Development Center’s 2026–27 fee schedule, most programs are one-on-one, and three also have a group option. Tuition does not cover them.',
       },
     },
   },

@@ -14,7 +14,9 @@
 // contracted provider the family pays is IH_FEE (README rule). No page gives a
 // therapy price, says who bills or says where sessions happen, so the cards
 // say that and Ask the School asks. Accommodations, testing accommodations,
-// counseling and the nurse are IH: no page attaches a fee to them.
+// the school counselor and the nurse are IH: no page attaches a fee to them.
+// The center also lists mental health counseling, with no provider or price
+// stated, so the counseling row says so and Ask the School asks.
 //
 // The school names both the IEP and the 504 plan, so the eligibility card
 // carries the `[[iep|…]]` and `[[504|…]]` glossary markers (Hickory Grove is
@@ -178,7 +180,7 @@ export const southlakeChristian: LearningSupportProgram = {
           {
             service: '1:1 / small-group instruction',
             code: 'IH_FEE',
-            detail: 'Most programs are one-on-one, and six of the eight meet twice a week for 45 minutes. Rx for Discovery Reading, Rx 4 Discovery Math and Tutorial Study Hall also have a group price. The two Rx groups take 2 to 4 students. The tuition page adds that tutoring costs extra.',
+            detail: 'On the fee schedule, most programs are one-on-one, and six of the eight meet twice a week for 45 minutes. Rx for Discovery Reading, Rx 4 Discovery Math and Tutorial Study Hall also have a group price. The two Rx groups take 2 to 4 students. The tuition page adds that tutoring costs extra.',
             needs: ['read', 'attn', 'math'],
           },
           {
@@ -284,7 +286,7 @@ export const southlakeChristian: LearningSupportProgram = {
           {
             service: 'Emotional & behavioral intervention',
             code: 'NS',
-            detail: 'No program is described beyond school counseling and referral.',
+            detail: 'No program is described beyond counseling and referral.',
             needs: ['social'],
           },
           {
