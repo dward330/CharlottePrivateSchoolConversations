@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2026-12-27
 branch: feat/southlake-learning-support
-prs: []
+prs: [670]
 ---
 
 # Learning Support & Student Services for SouthLake Christian Academy
