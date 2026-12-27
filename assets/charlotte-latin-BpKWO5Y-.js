@@ -46,6 +46,7 @@ memorial endowment carry student or former-student names, and none is recorded.`
  https://projects.propublica.org/nonprofits/organizations/560944449/202631259349302363/full
  (organization page: https://projects.propublica.org/nonprofits/organizations/560944449).
  The user named this site a reputable source for the schools' tax filings (2026-12-15).
+ Schedule D was read 2026-12-15; Part I and Part X 2026-12-26.
 - Also read, no basic facts found: Admissions (https://www.charlottelatin.org/admissions),
  Application Process, Academics, Lower School, Middle School, Upper School, Community,
  Belonging, and Global Education, Portrait of a Latin Leader, Meet Our Team, Leading
@@ -99,7 +100,7 @@ From the live pages:
 - Vision2020 (pop-up post): "Charlotte Latin’s largest capital campaign to date, Vision2020 ended in June 2021 with $31.8 million raised. Thanks to our Vision2020 donors, the Latin community now benefits from the Howard Levine Athletic Campus, the Inlustrate Orbem Building, the McIntosh Leadership Center, Hawks’ Club, and the Anderson-Middendorf Strength Center. In addition, Vision2020 allowed for greater access and affordability for our community, with investment in financial aid and a newly-created faculty investment fund." — P10
 - The Honor and Glory Campaign (pop-up post): "The Honor Glory Campaign was established to invest in our student-athletes, our coaches, and our facilities. … facility upgrades include field lighting, new turf fields, and two indoor/covered spaces for year-round use." — P10 (no goal or total published)
 - Thies Campaign (pop-up post): "Since 1986, Thies Auditorium has hosted big moments for every Latin family … Through the generosity of the Latin community, Thies underwent its first major renovation in Summer 2024, reopening for the 2024–25 school year reflecting Latin’s excellence." — P10 (the post's arts-endowment sentence names a former student: not carried)
-- Endowment value: **not found on the school's site**; given by its Form 990 (below). A financial report with revenue, spending, net assets or debt: **not found on the school's site** (P13 reports gifts only). Annual fund's share of the budget: **not found**.
+- Endowment value and net assets: **not found on the school's site**; given by its Form 990 (below). A financial report with revenue, spending, net assets or debt: **not found on the school's site** (P13 reports gifts only). Annual fund's share of the budget: **not found**.
 
 From P18, the school's **Form 990 for the year ending June 30, 2025**, Schedule D, Part V "Endowment Funds" (columns: current year, prior year, two, three and four years back):
 
@@ -114,9 +115,12 @@ From P18, the school's **Form 990 for the year ending June 30, 2025**, Schedule 
 
 Printed: the end-of-year balance, **$60,947,874 as of June 30, 2025**. The 990 runs a year behind the
 Gratitude Report: its endowment contributions (2,220,856) are for 2024–25, while the report's $700,959 is
-2025–26 gifts, so the two are different years and are not compared on the page. ProPublica's summary for
-the same filing gives revenue $64,437,871, expenses $56,664,705 and net assets $116,650,864; those were
-not read from the return itself and are not printed.`},{subtopic:`History`,source_file:null,preview:`- "Since 1970, Latin has educated thousands of students in the importance of learning, citizenship, service to others, hard work, and Honor Above All." "The founders of Charlotte Latin School shared a vision of a school where academic excellence is encouraged, leadership is cultivated, liberal arts are valued, and…`,text:`- "Since 1970, Latin has educated thousands of students in the importance of learning, citizenship, service to others, hard work, and Honor Above All." "The founders of Charlotte Latin School shared a vision of a school where academic excellence is encouraged, leadership is cultivated, liberal arts are valued, and phonics-based reading is essential." — P12
+2025–26 gifts, so the two are different years and are not compared on the page.
+
+From the same return, Part I, line 22 "Net assets or fund balances", end of year: **116,650,864**
+(beginning of year 102,053,606). Part X, line 32 gives the same two figures. Printed:
+**$116,650,864 on June 30, 2025**. ProPublica's summary for the same filing also gives revenue
+$64,437,871 and expenses $56,664,705; those are not printed.`},{subtopic:`History`,source_file:null,preview:`- "Since 1970, Latin has educated thousands of students in the importance of learning, citizenship, service to others, hard work, and Honor Above All." "The founders of Charlotte Latin School shared a vision of a school where academic excellence is encouraged, leadership is cultivated, liberal arts are valued, and…`,text:`- "Since 1970, Latin has educated thousands of students in the importance of learning, citizenship, service to others, hard work, and Honor Above All." "The founders of Charlotte Latin School shared a vision of a school where academic excellence is encouraged, leadership is cultivated, liberal arts are valued, and phonics-based reading is essential." — P12
 - "For over fifty years, WE HAVE DEVELOPED LEADERS …" — https://www.charlottelatin.org/admissions
 - "Charlotte Latin School’s teams have been known as the Hawks since the school’s founding in 1970 — when construction began on its first buildings, workers noticed an abundance of hawks, especially red-tailed hawks, in the neighborhood." — P15 (the post is about a 2025 logo redesign; no logo is described or shown in the app)
 - Founding Board of Trustees (13): Frank R. Thies, Jr., Chair; Carol G. Belk, Vice-Chair; Cameron Faison, Secretary; Robert V. Knight, Jr., Treasurer; Patrick N. Calhoun; Thomas C. Creasy, Jr.; Alan T. Dickson; Catherine S. Faison; Betsy K. Knight; Dr. John R. Pender, III; W. Howard Pitt, Jr.; John B. Stedman; Janet R. Thies — P3

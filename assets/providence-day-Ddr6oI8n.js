@@ -8,8 +8,8 @@ the rendered text. One school document was used: the **2026–2027 school profil
 linked as "Academic School Profile" from the live College Guidance page; the link still
 resolved on 2026-12-16 to the same asset transcribed in
 \`source-material/college-support/providence-day/Providence Day - College Support - School Profile 2026-2027.md\`
-(2026-11-05), so its figures are taken from that transcription. One figure, the endowment,
-is from the school's own **Form 990** (federal tax return), read on ProPublica Nonprofit
+(2026-11-05), so its figures are taken from that transcription. Two figures, the endowment
+and the net assets (added 2026-12-26), are from the school's own **Form 990** (federal tax return), read on ProPublica Nonprofit
 Explorer: the secondary source for financials the school's site does not publish (user,
 2026-12-15). Nothing else here is from a third party. Figures are copied char-for-char.
 
@@ -52,7 +52,8 @@ trustee's children's class years, which this record leaves out as family detail.
  Nonprofit Explorer: https://projects.propublica.org/nonprofits/organizations/560952382/202621269349301242/full
  (organization page: https://projects.propublica.org/nonprofits/organizations/560952382;
  Schedule D read at \`/nonprofits/full_text/202621269349301242/IRS990ScheduleD\`, title
- "TY 2024 Form 990 Schedule D").
+ "TY 2024 Form 990 Schedule D"; Part I and Part X read at
+ \`/nonprofits/full_text/202621269349301242/IRS990\` on 2026-12-26).
 - Also read, no basic facts found: Campus Map (https://www.providenceday.org/about/campus-map,
  a building list only), What's Special About Providence Day, Admissions Process, Academics,
  Around Campus, Transportation (bus routes are After School / Financial Aid & Tuition
@@ -164,8 +165,11 @@ trustee's children's class years, which this record leaves out as family detail.
 - **Report on Philanthropy** — P19: gifts are "acknowledged in the Report on Philanthropy
  published annually in the fall." No current edition is linked from the live pages (not a
  data point: the Finances card carries no annual-report cell, user 2026-12-15).
-- Revenue, expenses and net assets from the 990 are already printed by Financial Aid &
- Tuition (FY ending June 2025: $72,890,636 / $63,592,024 / $94,927,416); not restated here.`},{subtopic:`History`,source_file:null,preview:`- 1970 — P20: "In 1970, a group of 12 founders went from an idea to opening Providence Day School in just 30 days. Parents contributed money and their time and talents, painting classrooms, mowing the lawn, serving lunch, and even turning a carport into an additional classroom." P19: "Providence Day was founded in…`,text:`- **1970** — P20: "In 1970, a group of 12 founders went from an idea to opening Providence Day
+- **Net assets (Form 990)** — P26, Part I, line 22 "Net assets or fund balances", end of
+ year: **94,927,416** (beginning of year 82,601,688). Part X, line 32 gives the same two
+ figures. Printed as $94,927,416 on June 30, 2025.
+- Revenue and expenses for the same year are in Financial Aid & Tuition's research record
+ ($72,890,636 / $63,592,024) and on no card; not printed here.`},{subtopic:`History`,source_file:null,preview:`- 1970 — P20: "In 1970, a group of 12 founders went from an idea to opening Providence Day School in just 30 days. Parents contributed money and their time and talents, painting classrooms, mowing the lawn, serving lunch, and even turning a carport into an additional classroom." P19: "Providence Day was founded in…`,text:`- **1970** — P20: "In 1970, a group of 12 founders went from an idea to opening Providence Day
  School in just 30 days. Parents contributed money and their time and talents, painting
  classrooms, mowing the lawn, serving lunch, and even turning a carport into an additional
  classroom." P19: "Providence Day was founded in 1970, beginning with 12 families and growing
