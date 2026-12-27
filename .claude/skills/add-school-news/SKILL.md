@@ -398,8 +398,10 @@ Add the slug → `NewsSource` entry in `src/lib/news/sources.ts` (`boardUrl`, `i
 **A board that publishes no date holds its skeleton until the date pass ends.** Its first
 list has no order, so `fetchNews` neither renders nor caches it. Anything with an undated
 row is cached for 2 minutes rather than 30, and a list with no dates at all is not cached.
-On any board, a list missing an extra board page is cached for 2 minutes too.
 This needs nothing from the parser; `publishedAt` is what switches it on.
+
+On any board, dated or not, a list missing one of its `extraBoardUrls` pages is cached for 2
+minutes too, so the short list heals on the next visit.
 
 **Set `boardIsChronological` only after measuring.** It keeps an undated row where the
 board placed it, rather than sinking it, and lets the pass stop early. Compare the

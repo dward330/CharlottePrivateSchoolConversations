@@ -1,7 +1,7 @@
 ---
 name: newssouthlake
 title: Latest News for SouthLake Christian Academy
-status: in-progress
+status: implemented
 phases: 1
 created: 2026-12-27
 branch: feat/southlake-news
@@ -51,3 +51,14 @@ The school's wider news page, a news filter for student names (the section's sta
   until the Worker is deployed: ten rows, newest first, photos, previews, each link opening its story.
 - With no relay: the error state, with a working link to the board.
 - After the user's Worker deploy: `curl` the relay for the board and confirm it is not `Host not allowed`.
+
+## Implementation notes
+
+- **The relay is not redeployed yet.** `workers/news-proxy/worker.js` allows the two hosts in this PR. Until the user deploys the
+  Worker, SouthLake's section shows its error state, so the Worker goes out before the site.
+- **A shared cache rule changed.** A list missing an extra board page is now cached for 2 minutes on every board, not only on boards
+  that publish no date (review pass 1).
+- **The Summer Schedule Builder was scored in the same PR: NO-GO.** 0 of 53 camps have a published price. It is in the summer record.
+- **`ArtsProgram.tsx`** got a unique React key per season entry, because SouthLake has two spring entries.
+- **Held for the user:** the shared section labels say "News & Media", and this board is athletics only.
+- **Review:** pass 1, 9 findings (8 fixed, 1 held); pass 2, 4 (all fixed); pass 3, 1 (fixed).
