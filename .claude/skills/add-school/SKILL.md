@@ -9,7 +9,9 @@ description: >
   reports a coverage table — how much of each research area, structured card, and Compare
   row we could actually populate, measured against the thinnest school already shipped. If
   the user proceeds, it walks the thin research areas one at a time, asks which Welcome
-  Video the page should feature, then invokes /plan to
+  Video the page should feature, lists the sections that their own skills add once the
+  school ships (Learning Support, Global Exposure, Faith & Spiritual Life, Transportation,
+  Wells Fargo Cup, Summer Schedule Builder, Latest News), then invokes /plan to
   write the implementation plan. Use when the user types /add-school, or asks to "add a
   school", "can we add <school>", "what would it take to cover <school>". This skill
   RESEARCHES AND PLANS ONLY — it never edits app code or writes source-material.
@@ -95,28 +97,33 @@ generated from live modules and grows; a hardcoded list of research areas in thi
 would be wrong the first time someone adds one. Take from it:
 
 - **§1** the research areas (`TOPIC_ORDER`) — the columns of the report.
-- **§2** the prose card keys within each area, and how many of the 6 existing schools have
-  each. A key that only 1 of 6 schools has is not evidence the new school needs it.
+- **§2** the prose card keys within each area, and how many schools have each. A key that
+  only one or two schools have is not evidence the new school needs it.
 - **§3** the structured cards per area, and the fields their root types require.
 - **§4** the Compare rows — these are the most demanding, because they need a specific
   published number, not prose.
-- **§5** the standalone catalogs (course offerings, club catalog, financial-aid report).
+- **§5** the standalone catalogs (course offerings, club catalog, financial-aid report), plus
+  the review links, Latest News boards, college links and NEW flags a new school touches.
 - **⚑ §7 — THE K–8 SHAPE, if step 1 said the school ends at grade 8.** Read it in full
   before building any column. It is the difference between assessing the right page and
   scoring a K–8 school against a K–12 one. What it changes for this step:
 
   | | K–12 | **K–8** |
   |---|---|---|
-  | Areas to score | the 9 that exclude High School Placement | **the 9 that exclude College Support** |
+  | Areas to score | every area in §1 but High School Placement | **every area in §1 but College Support** |
   | College Support | a column | **not a column — do not sweep it** |
   | High School Placement | not a column | **a column, and the headline one** |
-  | Compare rows (§4) | 30 rows to score | **none scored** — a column only on the five `COMPARE_K8_TOPICS` it holds; those cells are owed work for `/plan`, never gate criteria |
+  | Compare rows (§4) | all of an area's rows for its percentage; only the ones `coverage:floor` counts for the go / no-go | **none scored** — a column only on the five `COMPARE_K8_TOPICS` it holds; those cells are owed work for `/plan`, never gate criteria |
   | Sports cards (§3) | up to 8 | **up to 3**; `cup`/`pipeline`/`honors`/`facilities`/`national` do not apply |
 
   §7 also carries what the first K–8 school ACTUALLY shipped per area, read live from its
   data files. **That table is the realistic target**, not the registry maxima beside it —
-  four of its areas shipped at 100% and Sports at 2 of 7, which is what a healthy K–8 page
+  four of its areas shipped every card and Sports 2 of 8, which is what a healthy K–8 page
   looks like rather than a thin one.
+
+Two areas in §1 are never scored: **Read Reviews** (every school gets it) and
+**Transportation & Carpool** (step 5c). **Faith & Spiritual Life** is scored only for a
+faith-based school. For any other school, leave its row out.
 
 Run `npm run check:schema` first. If it fails the doc has drifted from the live modules —
 run `npm run schema` so the sweep is measured against reality rather than a stale catalog.
@@ -139,8 +146,12 @@ For each research area, probe the sources that area actually lives on:
 
 | Research area | Where coverage lives or dies |
 |---|---|
+| School at a Glance | the About, Fast Facts, Accreditation, Leadership and History pages, plus the school profile. Look for enrollment by division, student–teacher ratio, average class size, faculty degrees, campus acres, accreditors, head of school, founding year. Nearly every school publishes some of these, so a low score usually means a page was missed. |
 | Admissions | the **admissions process / how-to-apply** page and its dated deadline calendar — this area needs *dates*, not narrative. Look for: an application deadline, a decision-notification date, a response deadline, the entrance test named per grade band, the application fee, and the portal's name. A page that says "rolling admissions, contact us" populates nothing. Check the **school year label against the dates themselves** — the two disagree more often than you would expect (see the Charlotte Country Day note below). |
 | Course Offerings | a published curriculum guide / course catalog (PDF or page). Without one this area is near-zero. |
+| Global Exposure | travel, exchange and global-studies pages: named trips with a season and year, partner schools, homestays, a global diploma or certificate, a network such as Round Square. "We value global citizenship" populates nothing. The school's own pages only. |
+| Learning Support & Student Services | the learning-support, counseling and health pages, and the staff directory. Look for who is eligible, how a 504 or IEP is handled, named services, a published fee, and named staff. Official, **live** pages only: a Wayback copy or an old handbook is a lead and never counts. |
+| **Faith & Spiritual Life** *(faith-based schools only)* | confirm from the school's own Home or About page that it is faith-based. Then the chapel, Bible or theology course, retreat, statement of faith, service and campus-ministry pages, and what admissions asks of families. The school's own pages only, never a church's site. |
 | Student Clubs | a clubs/activities list; honor-society pages; student-life section |
 | The Arts | fine-arts department pages, performance calendar, Blumey-style award records |
 | Sports | athletics site, team rosters, state-association records, recruiting DBs for commits |
@@ -149,6 +160,10 @@ For each research area, probe the sources that area actually lives on:
 | After School | extended-day / aftercare page with **published hours and prices** |
 | Summer Programs | a summer camp catalog with sessions and prices |
 | Financial Aid & Tuition | published tuition table, aid percentages, and (if it exists) a Form 990 |
+
+These rows were checked against the schema on 2026-12-27. **If §1 lists an area with no row
+here, sweep it anyway**: read its cards in §3 and look for what they need. Then say in the
+report that this table is missing a row.
 
 Three things distinguish a real hit from a false one, and all matter more than volume:
 
@@ -173,9 +188,9 @@ repeating the search.
 
 Give the user, in this order:
 
-**A one-line verdict first** — "Strong candidate: 8 of the 9 areas this school can have
+**A one-line verdict first** — "Strong candidate: N of the M areas this school can have
 are viable" or "Thin: only Sports and Tuition are populatable." Lead with the answer, not
-the methodology. Take the denominator from `coverage:floor`, never from this example —
+the methodology. Take M from `coverage:floor`, never from memory —
 and remember the ceiling is one below the raw topic count, since a K–12 school has no
 High School Placement area and a K–8 school has no College Support.
 
@@ -198,45 +213,43 @@ Rules for the table:
 
 - **Give every area a single coverage percentage.** Compute it as **items found ÷ items
   applicable**, pooling the three columns — for After School above, (2 + 1 + 0) ÷
-  (6 + 4 + 2) = 25%. Pool rather than averaging the three columns, so an area with 6 prose
+  (4 + 4 + 2) = 30%. Pool rather than averaging the three columns, so an area with 6 prose
   cards and 1 Compare row is not distorted by a single missing number. An `—` column (no
   structured card, no Compare rows for that area) drops out of both sides rather than
   counting as zero.
 - **Always print the counts beside the percentage, because the denominators are small and
-  wildly uneven.** Measured against the live schema on 2026-08-15 (College Support +6 on
-  2026-10-05, for the six Top 6 NC admit-rate Compare rows):
+  wildly uneven.** Count them fresh from the schema doc each run: the area's cards in §3,
+  its Compare rows in §4, and its core prose keys in §2. Skip the `redesign-research` and
+  `in-depth-report` keys, which are our own dossiers and not something a school publishes.
+  The exception is Financial Aid, where the In-Depth Report is the card itself. **Never type
+  a table of denominators here**: the last one went stale as cards and rows were added.
 
-  | Area | Denominator | One item swings |
-  |---|--:|--:|
-  | College Support | 28 | 4 pts |
-  | Sports | 23 | 4 pts |
-  | The Arts | 12 | 8 pts |
-  | After School | 10 | 10 pts |
-  | Student Clubs | 9 | 11 pts |
-  | Summer Programs | 7 | 14 pts |
-  | Financial Aid & Tuition | 5 | 20 pts |
-  | Course Offerings | 4 | **25 pts** |
-  | Admissions | 2 | **50 pts** |
+  The spread is what matters. On 2026-12-27 College Support had 7 cards and 17 Compare rows,
+  so one item moves it about 4 points. **Course Offerings can only ever read 0 / 25 / 50 /
+  75 / 100%** (one prose card and 3 rows): there is no such thing as a 73% there, and a
+  single curriculum-guide PDF is the difference between 25% and 75%. Treat the first as a
+  measurement and the second as a rough signal; never compare the two as if they carried
+  equal weight.
 
-  A 14× spread. **Course Offerings can only ever read 0 / 25 / 50 / 75 / 100%** — there
-  is no such thing as a 73% there, and a single curriculum-guide PDF is the difference
-  between 25% and 75%. **Admissions is worse: 0 / 50 / 100 only**, because it holds one
-  prose card key, one structured card and **zero Compare rows**. Treat a Sports percentage
-  as a measurement and an Admissions percentage as barely more than a yes/no; never compare
-  the two as if they carried equal weight. Recompute these denominators from the schema doc
-  rather than trusting the table — they move whenever a card or Compare row is added.
-
-  **Admissions contributes no Compare rows at all**, so it cannot move the ≥34/46 figure in
-  either direction. A school can be perfect on Admissions and still fail the Compare bar,
-  or vice versa — do not let a strong Admissions sweep read as progress toward it.
+  **An area's percentage uses all of its own Compare rows, even those the school-wide floor
+  leaves out.** Admissions has nineteen, Learning Support sixteen, Faith eleven and Global
+  Exposure six. They measure that area well, but **none of them moves the school-wide
+  Compare figure**: a school can be perfect on Admissions and still fail the Compare bar.
+  The three Wells Fargo Cup rows are the exception. Leave them out of the Sports percentage
+  too, since the ledger fills them and no school's site does.
+- **Learning Support and Faith & Spiritual Life are judged by their own skill's bar, not by
+  the ~50% line.** Read "Step 5" of [`/learning-support`](../learning-support/SKILL.md) and
+  of [`/faith-life`](../faith-life/SKILL.md), and report **likely GO**, **likely NO-GO** or
+  **unclear** beside the percentage. This sweep only predicts that verdict; the skill's own
+  run decides it.
 - **Score against the cards the existing schools actually have, not every card that
-  exists.** §2 of the schema doc gives a `Schools` count per card key. Judge a candidate on
-  the keys **5 or 6 of 6** schools hold; a key only 1 of 6 holds (`the-arts :: courses`,
-  `digital-arts`) is not a gap when a new school lacks it. Comparing like with like is what
-  makes the number mean something — measuring against all possible cards understates every
-  school, including the ones already shipped. **The denominator is the core-card count, not
-  the full one**, so state it (`2/4 core cards`, not `2/6`) rather than leaving it
-  ambiguous — the two denominators differ in every area but Sports and Course Offerings.
+  exists.** §2 of the schema doc gives a `Schools` count per card key. A **core** key is one
+  that about 5 in 6 of the schools that can hold the area have. Judge a candidate on those; a
+  key only one or two hold (`the-arts :: courses`, `digital-arts`) is not a gap when a new
+  school lacks it. Comparing like with like is what makes the number mean something —
+  measuring against all possible cards understates every school, including the ones already
+  shipped. **The denominator is the core-card count, not the full one**, so state it
+  (`2/4 core cards`, not `2/6`) rather than leaving it ambiguous.
 - **Any figure is an estimate and must be labelled** (`~`). They come from a scoped sweep;
   presenting them as precise is a number the user would reasonably act on. The area
   percentages especially: they rest on small denominators, where one found PDF can move an
@@ -271,21 +284,25 @@ a figure they doubt.
 #### The bar
 
 Two gates, both calibrated to **the thinnest school the project has judged worth
-shipping** — as of 2026-11-23 that is Davidson Day, at 34/46 Compare rows (73%) and 9 of
-the areas the script counts, with **no Summer Programs material at all**. That was an acceptable
-outcome, so the floor is "at least as good as our thinnest shipped school," not an invented
-round number. `npm run coverage:floor` recomputes it — **run it, do not transcribe these
-numbers.** The area denominator moved from 8 to 9 when Admissions shipped, and it will move
-again; the script reads the live data, this paragraph does not. The Compare-row total
-moves the same way (30 → 36 on 2026-10-05, 37 with `ap-top-scores`, 39 when the SAT and
-ACT rows shipped on 2026-11-07, 46 with `all-commits-2426` on 2026-11-23). The five Global Exposure Compare rows
-(2026-10-26) are excluded from the floor by `FLOOR_EXCLUDED_TOPICS` in
-`coverage_floor.mjs`. A candidate is never gated on Global Exposure research. The two Wells
-Fargo Cup Compare rows (2026-11-01) are excluded by `FLOOR_EXCLUDED_KEYS`, because only
-schools in these NC associations can hold them. The eleven Faith & Spiritual Life Compare
-rows (2026-11-30, plan `faithcompare`) are excluded by `FLOOR_EXCLUDED_TOPICS`, because
-only a faith-based school can hold them: never mark a candidate down for lacking them, and
-never count them from `DATA-SCHEMA.md`'s Compare total by hand.
+shipping** — on 2026-12-27 that is Davidson Day, at 34/46 Compare rows (73%) and 10 of the
+13 areas the script counts, with **no Summer Programs material at all**. That was an
+acceptable outcome, so the floor is "at least as good as our thinnest shipped school," not
+an invented round number. `npm run coverage:floor` recomputes it — **run it, do not
+transcribe these numbers.** Both totals grow whenever an area or a Compare row ships; the
+script reads the live data, this paragraph does not.
+
+**The script also prints the Compare rows it does not count** ("Not counted"): Global
+Exposure, Learning Support, Faith & Spiritual Life, Admissions and the three Wells Fargo Cup
+rows. Many schools cannot hold them, or they are owed work for any new school. Never mark a
+candidate down on the school-wide figure for lacking them, and never count that total by
+hand from `DATA-SCHEMA.md`, which lists every row. Three **areas** are left out of the area
+count as well (`FLOOR_EXCLUDED_AREAS`): Read Reviews, Faith & Spiritual Life and
+Transportation & Carpool.
+
+**Learning Support and Global Exposure do count as areas**, although each is built by its own
+skill after the school ships (step 5c). So sweep both, and count a viable one toward the
+candidate's area total. Skipping them would mark every candidate two areas short. Say in the
+report which areas in the total rest on a follow-up.
 
 **The six Top 6 NC admit-rate rows exist only for NC high schools.** They come from the UNC
 System dashboard, which covers NC schools alone, so an out-of-state candidate (Fort Mill,
@@ -294,14 +311,14 @@ the other 40 rows as well, and say so, rather than letting six structural zeros 
 research gap.
 
 - **Per area (include / omit / dig deeper):** **under ~50%, take the area to the step-5
-  walk.** Judge the numerator on the card keys 5–6 of 6 existing schools hold — missing a
+  walk.** Judge the numerator on the core card keys (above) — missing a
   near-universal card is the signal, missing a rare one is not.
 
   **This is a trigger for a conversation, not a pass/fail gate — and it is deliberately
   NOT the school-wide 73%.** Three reasons, each of which bit an earlier draft of this
   skill:
 
-  1. **73% is a rate over 46 Compare rows.** An area's denominator is 2–28, so the two
+  1. **73% is a rate over 46 Compare rows.** An area's denominator runs from 4 to about 25, so the two
      numbers are not the same kind of measurement and a shared threshold implies a
      precision that is not there.
   2. **The calibration school fails it.** Davidson Day — the shipped floor this whole bar
@@ -324,24 +341,23 @@ research gap.
   **Do not confuse this 73% with an area percentage.** They measure different things and
   are not comparable: this one is Compare rows only, across the whole school, against a
   denominator of 46; an area percentage pools prose cards and structured-card fields too,
-  against a denominator of 2–28. A school can sit at 90% on most areas and still miss this
+  against a denominator of 4 to about 25. A school can sit at 90% on most areas and still miss this
   bar, because published *numbers* are scarcer than published *prose* — that asymmetry is
   a finding worth reporting, not an inconsistency to reconcile. When both figures appear in
   one report, label them (`Compare rows: 34/46` vs `Sports area: ~83%`).
 
   On the area count, the stated bar is **one area below whatever the script derives from
-  Davidson Day** — deliberately more permissive. Davidson Day's two gaps are
-  **Summer Programs** (it genuinely runs none — a confirmed absence) and **Admissions**
-  (simply not researched yet, like nine of the eleven schools). A candidate that is merely
-  *unresearched* in two areas can still be worth adding. Tighten to match the script's
-  derived figure exactly if the roster grows and the extra latitude stops being useful;
-  the script reports both so the gap stays visible rather than silently forgotten.
+  Davidson Day** — deliberately more permissive. Beyond High School Placement, which no
+  K–12 school has, Davidson Day's two gaps are **Summer Programs** (it genuinely runs none —
+  a confirmed absence) and **Admissions** (no section of its own yet). A candidate that is
+  merely *unresearched* in one more area can still be worth adding. Tighten to match the
+  script's derived figure exactly if the roster grows and the extra latitude stops being
+  useful; the script reports both so the gap stays visible rather than silently forgotten.
 
-  **NEVER TYPE THE AREA DENOMINATOR — read it from the script.** It has moved twice:
-  Admissions made it 9 on 2026-08-31, High School Placement made it 10 on 2026-09-16. Both
-  times a hardcoded figure in this skill went quietly wrong, which is why every area count
-  quoted in a report must be re-read from `npm run coverage:floor` rather than carried
-  forward from a prior run. The script prints the floor school and its `N/<total>`.
+  **NEVER TYPE THE AREA DENOMINATOR — read it from the script.** It moves every time a
+  counted area ships (it was 8, and 13 by 2026-12-14), and a hardcoded figure in this skill
+  went quietly wrong each time. Every area count quoted in a report must be re-read from
+  `npm run coverage:floor`. The script prints the floor school and its `N/<total>`.
 
   Note that NO school can reach the raw total: a K–12 school has no High School Placement
   area and a K–8 school has no College Support, so `total − 1` is the real ceiling for
@@ -366,8 +382,7 @@ For a K–8 candidate the gate is the **area axis alone**, at the same latitude 
 gate allows: **one area below what `coverage:floor` derives.**
 
 **Read the denominator from the script, never from this page.** `npm run coverage:floor`
-counts topics live, and that count has moved twice — Admissions made it 9 on 2026-08-31,
-High School Placement made it 10 on 2026-09-16. The script prints each school's areas as
+counts topics live, and that count moves whenever a counted area ships. The script prints each school's areas as
 `N/<total>` and names the floor; a K–8 school appears in its "Excluded from the floor"
 line with its own area count, because the script already knows a K–8 school's row count
 is not a floor.
@@ -406,7 +421,8 @@ If they decline: stop. Report the URLs you found so the sweep is not wasted if t
 to it later. Write nothing.
 
 If they proceed: **walk the research areas that came back under ~50%, one at a time**, in
-schema order. For each, give the percentage and the counts behind it, what is missing, and
+schema order, along with any Learning Support or Faith area marked *unclear* or *likely
+NO-GO*. For each, give the percentage and the counts behind it, what is missing, and
 what including it would actually look like on the page — then offer **three** options, not
 two. One question per area, not a single bundled list, because the decisions are
 independent and the reasoning differs per area.
@@ -459,6 +475,10 @@ When the user picks it, run a **focused deep research pass on that one area only
   step: it converts a *not-found* into a **confirmed `null`**, which is exactly what a deep
   pass is for. Note it is UNC-system campuses only, so it complements a matriculation list
   rather than replacing one.
+- **For Learning Support and Faith & Spiritual Life, the deep pass stays on the school's own
+  live pages.** The third-party and archived sources above do not count for either area: use
+  them only to find where a fact lives now. The likely places are the staff directory, the
+  course catalog, the family handbook and the careers page.
 - **For Admissions, the deep pass is mostly the archive and the consortium.** A school's
   own calendar page is often the *only* place its dates appear, and it is rewritten each
   cycle — so an archived copy is what distinguishes "not published" from "published, then
@@ -472,7 +492,7 @@ When the user picks it, run a **focused deep research pass on that one area only
   School: ~30% → ~60%, i.e. 3 of 10 items to 6 of 10 (core cards 2/4 → 3/4, Compare rows
   0/2 → 2/2); found the 2025–26 rate sheet as a PDF the site never links."
 - Then ask the same question again with the new number. Say what moved in **counts**, not
-  just the percentage — on a 10-item denominator "25% → 58%" is three found items, and the
+  just the percentage — on a 10-item denominator "30% → 60%" is three found items, and the
   user should be told that rather than left to infer a bigger change than occurred.
 
 Two honesty rules on this, because the failure mode is talking yourself into a school:
@@ -564,6 +584,29 @@ Rules for this question:
 - **Carry it into the `/plan` brief** (step 6), where it lands in the plan's `brands.ts`
   step so `/implement` wires `welcomeVideoUrl` alongside the color and initials.
 
+### 5c. List the sections their own skills add
+
+Some sections and cards are not built by the new school's own plan. Each has a skill with its
+own research method and its own go / no-go, and **each of those skills stops on a school that
+is not in the app yet**. So they run **after the new school's PR is merged**, one plan each.
+Tell the user which ones look worth running, from what the sweep saw:
+
+| Section or card | Run after the school ships | List it when |
+|---|---|---|
+| Latest News | [`/add-school-news`](../add-school-news/SKILL.md) | always. It asks the user for the news board URL (never work it out yourself) and needs a Cloudflare token from them |
+| Learning Support & Student Services | [`/learning-support`](../learning-support/SKILL.md) | the area was scored likely GO, or unclear and the user kept it |
+| Global Exposure | [`/global-exposure`](../global-exposure/SKILL.md) | the area was kept in step 5. It starts from a deep-research PDF the user runs |
+| Faith & Spiritual Life | [`/faith-life`](../faith-life/SKILL.md) | the school is faith-based and the area was scored likely GO, or unclear and kept |
+| Transportation & Carpool | [`/transportation-and-carpool`](../transportation-and-carpool/SKILL.md) | the school's site mentions buses, a carpool line or student parking |
+| Wells Fargo Cup card (Sports) | [`/wells-fargo-cup`](../wells-fargo-cup/SKILL.md) | an NC high school in the NCISAA or NCHSAA. Never a K–8 school |
+| Summer Schedule Builder card | [`/summer-schedule-builder`](../summer-schedule-builder/SKILL.md) | the school publishes its full summer slate with sessions and prices. The Camp Catalog and Cost Planner come first, in the new school's own plan |
+
+Two sections are **not** on this list, because the new school's own plan builds them: School
+at a Glance and Read Reviews (step 6).
+
+Do not run any of these here, and do not add them to the new school's plan as build steps.
+They go in the brief as a list, so the plan can hand it back when the school ships.
+
 ### 6. Hand off to /plan
 
 Invoke the **`plan` skill** and let it run its normal flow. Do not write the plan document
@@ -622,6 +665,16 @@ The brief must carry, explicitly:
   fails the build until all nineteen exist. A grade it does not teach is `null`, never
   typed (`hasTk: false` in `brands.ts` if its youngest grade is kindergarten). Never a gate
   criterion: the rows are out of the floor.
+- **The follow-up sections from step 5c**, in the order to run them, each with its command and
+  the URLs the sweep found for it. Ask `/plan` to record them under a *Follow-up sections*
+  heading that says they are **not** steps of this plan, and to have `/implement` print the
+  list when the school's PR is merged. Without that heading a fresh window either builds
+  them early or forgets them.
+- **Its NEW flag.** `/implement` adds one `{ kind: 'school', … }` entry to `NEW_CONTENT` in
+  `src/data/newContent.ts`, dated the UTC date of the merge. It puts the "New school" tab on
+  the home page card. Areas that arrive with the school need no entry of their own. Each follow-up
+  section adds its own `area` or `card` entry later. `npm run check:newcontent` suggests a
+  missing school or area entry but never fails on one, and never suggests a card entry.
 - **Every source URL found**, per area. This is the plan's head start.
 - **Its three Read Reviews links** (GreatSchools, Niche, SchoolDigger), as leads. Every
   school gets the Read Reviews area, which is not part of the coverage floor. The plan must
@@ -647,9 +700,6 @@ The brief must carry, explicitly:
 
   Whether the area counts toward the floor is whatever its first build decided; read
   `FLOOR_EXCLUDED_AREAS` in `scripts/coverage_floor.mjs`, never this line.
-- **Not Transportation & Carpool.** That area is added later by its own skill,
-  [`/transportation-and-carpool`](../transportation-and-carpool/SKILL.md), and is not counted
-  toward the area floor, so never score a candidate on it.
 
 Then make sure the plan `/plan` writes carries these, since they are the parts a fresh
 implementing window would otherwise get wrong:
@@ -663,10 +713,9 @@ implementing window would otherwise get wrong:
   `src/data/schools.json` and `src/content/`. Nothing goes into the app that is not
   traceable to one of those files.
 - **Omitted areas are omitted by having no data, not by code.** Verified: `topicsForSchool()`
-  (`src/lib/manifest.ts:47`) filters to topics with `docCount > 0`, and `SchoolDetail.tsx:362`
-  renders only those. A topic with no `source-material/` folder is absent from the page
-  entirely — Davidson Day's missing Summer Programs is the live precedent, commented at
-  `SchoolDetail.tsx:664`. **No conditional belongs in a component.** Same for a structured
+  (`src/lib/manifest.ts`) keeps only topics with a document for that school, and
+  `SchoolDetail.tsx` renders only those. A topic with no `source-material/` folder is absent from the page
+  entirely — Davidson Day's missing Summer Programs is the live precedent. **No conditional belongs in a component.** Same for a structured
   card: leave the optional field off `src/data/<dir>/<slug>.ts` and it does not render.
 - **Sparse is worse than absent.** Better to omit a card than ship one padded with
   "not published". Where a real gap must be shown, the topic's existing flag types
@@ -697,21 +746,29 @@ implementing window would otherwise get wrong:
   browser check should compare the new page side-by-side with a data-rich school to confirm
   the rich areas reached full depth. (User-set, 2026-08-16, after a plan defaulted to
   mirroring Covenant Day — then a 56%-fill school — throughout.)
-- **The six structured-card modules need a hand-added import.** Nothing auto-discovers
-  `src/data/sportsPrograms/<slug>.ts` — the `PROGRAMS` map in each topic root
-  (`sportsProgram.ts:429`, `artsProgram.ts:362`, `clubsProgram.ts:280`,
-  `collegeSupport.ts:423`, `afterSchool.ts:391`, `summerPrograms.ts:313`) is a static
-  `Record` of explicit imports. **Adding the per-school file without wiring the import is a
-  silent no-op** — the school renders prose instead of cards, and no check catches it.
-  Only needed for topics where structured cards are in scope.
+- **Every structured-card module needs a hand-added import.** Nothing auto-discovers
+  `src/data/sportsPrograms/<slug>.ts` — the `PROGRAMS` map in each topic root is a static
+  `Record` of explicit imports. The roots a new school's own plan can touch are
+  `sportsProgram.ts`, `artsProgram.ts`, `clubsProgram.ts`, `collegeSupport.ts`,
+  `highSchoolPlacement.ts`, `afterSchool.ts`, `summerPrograms.ts`, `admissionsPrograms.ts`
+  and `schoolGlance.ts`. **Adding the per-school file without wiring the import is a silent
+  no-op** — the school renders without its cards, and no check catches it. Only needed for
+  topics where structured cards are in scope.
 - **The hand-maintained layers the ingest never writes**, each an explicit step:
   `src/lib/metrics.ts` (map every new subtopic phrasing onto an **existing** key — an
   unmatched subtopic silently becomes a new card, which is an unapproved UX change),
   `src/data/metricValues.ts` (a value or a deliberate `null` for the new school on **every**
   Compare row — a missing key is an oversight, and `npm run check:metrics` tells them
   apart), `src/data/financialAidReports.ts`, `src/data/clubClusters.ts`,
-  `src/data/courseOfferings.ts` (`OFFERINGS`), `src/data/clubCatalog.ts` (`CATALOG`), and
-  `SCHOOL_NAMES` in the ingest script's `build_docs.py`.
+  `src/data/courseOfferings.ts` (`OFFERINGS`), `src/data/clubCatalog.ts` (`CATALOG`),
+  `src/data/artsMatrix.ts` and the Compare alias tables (the "Rule for a new school" under
+  *Computed Compare groups* in §4; `check:matrices` fails without them), the school's
+  `GRADE_BANDS` entry in `scripts/check_tuition_rows.mjs`, and `SCHOOL_NAMES` in the ingest
+  script's `build_docs.py`.
+- **College homepage links come from one file too, `src/data/collegeUrls.ts`** (§5). A
+  college with no row there renders as plain text, so add a row for each new college name on
+  the acceptance list, spelled the way the list spells it, and the same row in its companion
+  record. Never guess a URL.
 - **College rank labels come from ONE master file — the acceptance list carries no ranks.**
   Each college in `outcomes.colleges` (`src/data/collegeSupportPrograms/<slug>.ts`) is just
   `{ name, cats }`. Its US News rank renders from the single-source master
@@ -757,22 +814,22 @@ implementing window would otherwise get wrong:
   so labeling a ranked non-bucketed college is a research obligation, not something the check
   flags for you.
 - **`src/data/brands.ts` degrades gracefully** — `brandFor()` falls back to slate
-  `#5b6472` plus initials derived from the name (`brands.ts:70`). So a missing entry is not
+  `#5b6472` plus initials derived from the name. So a missing entry is not
   a breakage, but the school ships with a generic slate badge (the app shows no school logos at all;
   see CLAUDE.md). Add color + initials
   deliberately; do not let the fallback ship by omission. The same entry carries the
-  **`welcomeVideoUrl` from step 1b** (embed form) — or omits it per the user's explicit
+  **`welcomeVideoUrl` from step 5b** (embed form) — or omits it per the user's explicit
   "none".
-- **`SCHOOL_SECTION_ORDER`** (`src/pages/SchoolDetail.tsx:116`) is an optional per-school
+- **`SCHOOL_SECTION_ORDER`** (`src/pages/SchoolDetail.tsx`) is an optional per-school
   card-order override, `?.`-guarded. Unlisted schools use the shared order — fine to skip.
 - **The podcast-episode table** in `src/data/podcastEpisodes.ts` is per school × topic; a
   new school has no episodes, and that is fine — do not invent entries.
   `check:podcast` validates one-directionally and passes silently on a school with none.
-- **SEO generates from `schools.json`, but `check:seo` is NOT in the build** — `npm run
-  build` runs `seo:files`, not `check:seo`. Run it explicitly. Watch its `MIN_BYTES =
-  20_000` floor (`check_seo.mjs:34`): **a thin new school can plausibly pre-render under
-  20 KB and fail**, which is a real possible outcome here, not a hypothetical. It also
-  requires a meta description ≥70 chars and the school name present in the markup.
+- **SEO generates from `schools.json`, and `check:seo` gates the build.** Watch its
+  `MIN_BYTES = 20_000` floor (`scripts/check_seo.mjs`): **a thin new school can plausibly
+  pre-render under 20 KB and fail the build**, which is a real possible outcome here, not a
+  hypothetical. It also requires a meta description ≥70 chars and the school name present in
+  the markup.
 - **Regenerate the schema doc** — `npm run schema`. `check:schema` **is** chained into
   `npm run build` and **will** fail until you do, since a new school changes the schools
   table and the coverage matrix.
@@ -780,26 +837,20 @@ implementing window would otherwise get wrong:
   then the overlay layer for every locale in `PROSE_TRANSLATED`, with the user's review in
   between. `/plan` decides and writes this; make sure its brief says the school brings new
   prose so it does not mistake this for a data-only change.
-- **⚠️ The i18n scripts hold hardcoded school lists, and will SILENTLY SKIP a new
+- **⚠️ The translation scripts keep a hand-typed school list, and will SILENTLY SKIP a new
   school.** This is the highest-risk step in the whole plan, because the failure mode is
-  not a red check — it is a clean run that never looked. Each of these has a literal
-  `SLUGS` array and/or a slug→export map that must gain the new school **before Phase 2
-  runs**, or its prose is simply never extracted and every locale reads as complete:
+  not a red check — it is a clean run that never looked. Two files must gain the new school
+  **before Phase 2 runs**, or its prose is never extracted and every locale reads as
+  complete:
 
-  | Script | What to add |
+  | File | What to add |
   |---|---|
-  | `scripts/i18n_extract.mjs:45,87` | `SLUGS` + `EXPORTS` map |
-  | `scripts/check_translations.mjs:35,76` | `SLUGS` + `EXPORTS` map |
-  | `scripts/check_chrome_keys.mjs:36,49` | `SLUGS` + `EXPORTS` map |
-  | `scripts/i18n_audit_skips.mjs:36,49` | `SLUGS` + `EXPORTS` map |
-  | `scripts/check_live_resolution.mjs:51` | `EXPORTS` map |
-  | `scripts/i18n_fields.mjs:334` | per-slug `values.<slug>` / `subs.<slug>` / `quals.<slug>.kind` paths |
+  | `scripts/i18n_topics.mjs` | the slug in `SLUGS` **and** its export name in `EXPORTS`. The extractor and the translation checks all import from here; never re-declare either list in another script |
+  | `scripts/i18n_fields.mjs` | the per-slug paths: `values.<slug>`, `subs.<slug>` and `tileBasis.<slug>` as prose, `quals.<slug>.kind` and, for a high school, `scores.<slug>.median` / `.mean` / `.mid50` as skips. Copy an existing school's lines |
 
-  The repo has been bitten by exactly this shape before — `check_translations.mjs:53`
-  records that Summer Programs "was invisible here until it was added, at 0% coverage."
-  Treat a 100% coverage report on the new school as **suspect until you confirm its slug
-  is in every list above**. Verify by checking that the new school's strings actually
-  appear in the extracted work files, not by trusting a green run.
+  Treat a 100% coverage report on the new school as **suspect until you confirm its slug is
+  in both files**. Verify by checking that the new school's strings actually appear in the
+  extracted work files, not by trusting a green run.
 
   **A data-rich school surfaces NEW field paths the extractor cannot classify — expect
   a round of `i18n_fields.mjs` edits, and one specific trap.** `i18n_extract.mjs` reports
@@ -816,17 +867,10 @@ implementing window would otherwise get wrong:
   the heading genuinely varies per school. See the "App-layer checklist" in the
   `ingest-source-material` skill for the same rule stated for ingest.
 
-  **`check:live` is a KNOWN-INCOMPLETE check — do not treat its failures as a Phase-2
-  regression, and do not expect adding the slug to make it authoritative.** It fails on
-  `main` itself (≈2,900 entries) because it can only walk the **six per-school-directory
-  topics** in its own `TOPICS` map; it structurally cannot see `course-offerings`,
-  `metric-values`, `financial-aid-report`, or the standalone club **catalog/cluster**
-  modules, so overlay entries for those always read "unresolvable" for *every* school.
-  Adding the slug to its `EXPORTS` only helps the six topics it does cover. **`npm run
-  check:runtime` is the authoritative resolution guard** — it uses the real runtime
-  accessors and must pass for every locale; run it per locale and trust it over
-  `check:live`. (Confirming `check:live`'s delta is entirely pre-existing cost a full
-  investigation cycle on the Covenant Day rollout — this note is that cycle, banked.)
+  **`check:live` and `check:runtime` are both build gates, and both must pass.** `check:live`
+  passes on `main`, so a failure on the branch is a real one: English in `src/data` changed
+  after it was extracted, or a new topic is not wired. Neither check notices a school missing
+  from `SLUGS`, which is why the step above comes first.
 - **The UX gate.** Adding a school needs **no** UX approval — per §6 of the schema doc it
   is automatic everywhere. But if the sweep found material that fits **no existing card**,
   that is a new card and needs the user's approval *before* `/implement` runs. Surface it

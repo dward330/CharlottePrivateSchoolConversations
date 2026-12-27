@@ -17,7 +17,8 @@
  *   2. Prose metrics src/lib/metrics.ts    — the subtopic -> card key rules
  *   3. Structured    src/data/<topic>Program.ts — the typed cards per topic
  *   4. Compare       src/data/metricValues.ts   — the quantitative rows
- *   5. Standalone    course offerings, financial-aid reports, catalogs, podcast
+ *   5. Standalone    course offerings, financial-aid reports, catalogs, podcast,
+ *                    review links, news boards, college links, NEW flags
  *
  * WHAT IT CANNOT SEE
  *
@@ -1681,6 +1682,66 @@ for (const s of STANDALONE) {
   w()
 }
 
+// Latest News boards: fetched live, never stored, so this lists the wiring and
+// not the articles. sources.ts imports its parsers without extensions, which plain
+// Node cannot resolve, so the slugs are parsed out of source (as check:news does).
+{
+  const src = read('../src/lib/news/sources.ts')
+  const start = src.indexOf('export const NEWS_SOURCES')
+  const slugs = new Set(schools.map((x) => x.slug))
+  const boards = start === -1 ? [] : src.slice(start).split(/\n(?=  (?:'[a-z0-9-]+'|[a-z0-9]+): \{\n)/).slice(1).map((b) => {
+    const at = b.replace(/^\s*\/\/.*$/gm, '')
+    return { slug: at.match(/^\s*'?([a-z0-9-]+)'?:/)?.[1], url: at.match(/\n\s*boardUrl:\s*'([^']+)'/)?.[1] }
+  })
+  const bad = boards.filter((b) => !slugs.has(b.slug) || !b.url)
+  if (!boards.length || bad.length) {
+    console.error(`error: could not read NEWS_SOURCES from sources.ts (${boards.length} boards, unreadable: ${bad.map((b) => b.slug).join(', ') || 'none'}) — has its shape changed?`)
+    process.exit(2)
+  }
+  const bySlug = new Map(boards.map((b) => [b.slug, b.url]))
+  const without = schools.filter((x) => !bySlug.has(x.slug))
+  w('### Latest News boards')
+  w()
+  w('`src/lib/news/sources.ts` · `NEWS_SOURCES` · one parser per school in `src/lib/news/parsers/<slug>.ts` · relay allow-list `ALLOWED_HOSTS` in `workers/news-proxy/worker.js`')
+  w()
+  w("The Latest News section shows a school's own headlines, **fetched live** from its news")
+  w('board when the page loads. It is not a research area: no headline is stored here, none is')
+  w('ever translated, and it is not on Compare or in the `/add-school` area count. The research')
+  w("folder `source-material/news/<school>/` records only the board's structure. A school with no")
+  w('entry shows no section.')
+  w()
+  w('Added with `/add-school-news`, which asks the user for the board URL and redeploys the relay')
+  w('with their Cloudflare token. `npm run check:news` (in the build) fails on a board whose host')
+  w('the relay does not allow.')
+  w()
+  w(`**Schools with a board:** ${boards.length}/${schools.length}${without.length ? ` — absent: ${without.map((x) => `\`${x.slug}\``).join(', ')}` : ''}`)
+  w()
+  w('| School | Board read |')
+  w('|---|---|')
+  for (const x of schools) if (bySlug.has(x.slug)) w(`| \`${x.slug}\` | ${bySlug.get(x.slug)} |`)
+  w()
+}
+
+// College homepage links: a lookup table with no root type, so STANDALONE's
+// field table does not fit it.
+{
+  const { COLLEGE_URLS } = await import('../src/data/collegeUrls.ts')
+  w('### College homepage links')
+  w()
+  w('`src/data/collegeUrls.ts` · `COLLEGE_URLS` · looked up with `urlFor(name)`')
+  w()
+  w(`The one list of college homepages: ${Object.keys(COLLEGE_URLS).length} names today. Every college on a Where Graduates Go`)
+  w('list, and each university on the Top NC Public Universities card, links through it. A')
+  w("school's own file carries only the name, never a URL.")
+  w()
+  w('- **Keys are the names as the school lists spell them**, so one college can have several rows.')
+  w('- **A college with no row renders as plain text.** Never guess a URL to fill one.')
+  w('- The companion record is `source-material/college-support/_shared/College Homepages 2026.md`;')
+  w('  `npm run check:collegeurls` (in the build) keeps the two in step. It reports how many names')
+  w('  have no link and does not fail on them.')
+  w()
+}
+
 // New-content flags (plan `newflags`): the NEW tabs on school pages and the home
 // page. Lists every registry entry with no live/expired status, so this doc
 // stays deterministic; `npm run check:newcontent` reports which are live.
@@ -1722,7 +1783,7 @@ w('everything in the second column that adds a card, section, row, or research a
 w()
 w('| You are adding | Touch | Approval needed |')
 w('|---|---|---|')
-w('| A **school** | drop files in `source-material/<topic>/<school>/`, re-ingest | no — automatic everywhere |')
+w('| A **school** | drop files in `source-material/<topic>/<school>/`, re-ingest, then the hand-kept layers `/add-school` lists | no — automatic everywhere |')
 w('| **Documents** for an existing school × area | `source-material/…`, re-ingest | no |')
 w('| A **subtopic phrasing** onto an existing card | a `RULES` entry in `src/lib/metrics.ts` | no — this is the preferred fix |')
 w('| A **new prose card** | a new `RULES` key + `SECTION_ORDER` | **yes** — it is a new card |')
@@ -1732,6 +1793,7 @@ w('| A **structured card** | the topic\'s root type + `*_CARDS` registry | **yes
 w('| A **school\'s structured data** | `src/data/<dir>/<slug>.ts` | no — backfilling an existing card |')
 w('| A school\'s **review links** (Read Reviews) | `REVIEW_LINKS`, `REVIEW_AUDIENCE` (and `SCHOOL_MAPS`) in `src/data/reviewSites.ts`, plus `source-material/read-reviews/<school>/` recording each link and its reviewer roles, checked by name and city (Niche and SchoolDigger in a browser, GreatSchools by fetch) | no — every new school needs them; `npm run check:reviewlinks` |')
 w('| A **school**, a **research area for a school**, a **card** in an area the school already has, or a **Compare cell** — its NEW flag | a `NEW_CONTENT` entry in `src/data/newContent.ts` dated the UTC date of the merge (cards of a new area need none: they are flagged with it) | no — `npm run check:newcontent` suggests missing school, area and Compare-cell entries on every build (never a card entry: add those by hand) |')
+w('| A school\'s **Latest News** board | `NEWS_SOURCES` in `src/lib/news/sources.ts`, a parser, and the relay\'s `ALLOWED_HOSTS`, through `/add-school-news` | no — but the board URL and the Cloudflare token come from the user |')
 w('| A school\'s **acceptance list** (College Support) | `outcomes.colleges` (name + cats only); ranks resolve from the master `src/data/collegeRankings.ts` | no — but every ranked college needs a row in the master (see §3, `npm run check:ranks`) |')
 w()
 w('After any of these, run `npm run schema` to refresh this doc (and `npm run check:metrics`,')

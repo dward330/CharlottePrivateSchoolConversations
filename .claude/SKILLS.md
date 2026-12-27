@@ -7,7 +7,7 @@
 > materially changed gets recorded here **in the same PR that changes it** — see
 > [Maintaining this index](#maintaining) at the bottom.
 
-**24 active** · 0 retired · Last updated **2026-12-26**
+**24 active** · 0 retired · Last updated **2026-12-27**
 
 ---
 
@@ -88,7 +88,7 @@ choice, the design and the `/plan` to the user).
 
 **Assess a candidate school, then hand off to `/plan`.**
 
-`.claude/skills/add-school/SKILL.md` · added 2026-08-15 · updated 2026-12-14 (every new school also gets School at a Glance, built 2026-12-14 with Charlotte Country Day first, researched with `/school-at-a-glance`'s method; previously updated 2026-12-08) (every new high school, and a K–8 school that holds Admissions, owes its nineteen Admissions Compare cells in the brief, from its own pages, recorded in `source-material/admissions/_compare/` when it has no Admissions area; `check:admrows` fails the build until they exist; the rows are out of the floor; Admissions is the fifth `COMPARE_K8_TOPICS`; plan `admissionscompare`; 2026-12-06: a K–8 school is also a Compare column on Summer Programs, After School and Financial Aid & Tuition and owes those cells in the brief, never as gate criteria; a 9–12 school sets `hasLowerGrades: false`; plan `k8compare`; 2026-11-30: the eleven Faith & Spiritual Life Compare rows are out of the floor, and a K–8 faith school is a Compare column on that topic; plan `faithcompare`; earlier, 2026-11-25: brief carries the three Read Reviews links, says how each site is checked, and asks for each box's reviewer audience)
+`.claude/skills/add-school/SKILL.md` · added 2026-08-15 · updated 2026-12-27 (caught up with every section shipped since the fall: the sweep now covers School at a Glance, Global Exposure, Learning Support and, for a faith-based school, Faith & Spiritual Life; a new step 5c lists the sections their own skills add after the school ships; the brief carries the school's NEW flag; hand-typed denominators, the old five-script translation list and the notes on `check:live` and `check:seo` are corrected; previously updated 2026-12-14) (every new school also gets School at a Glance, built 2026-12-14 with Charlotte Country Day first, researched with `/school-at-a-glance`'s method; previously updated 2026-12-08) (every new high school, and a K–8 school that holds Admissions, owes its nineteen Admissions Compare cells in the brief, from its own pages, recorded in `source-material/admissions/_compare/` when it has no Admissions area; `check:admrows` fails the build until they exist; the rows are out of the floor; Admissions is the fifth `COMPARE_K8_TOPICS`; plan `admissionscompare`; 2026-12-06: a K–8 school is also a Compare column on Summer Programs, After School and Financial Aid & Tuition and owes those cells in the brief, never as gate criteria; a 9–12 school sets `hasLowerGrades: false`; plan `k8compare`; 2026-11-30: the eleven Faith & Spiritual Life Compare rows are out of the floor, and a K–8 faith school is a Compare column on that topic; plan `faithcompare`; earlier, 2026-11-25: brief carries the three Read Reviews links, says how each site is checked, and asks for each box's reviewer audience)
 
 Answers one question before any work starts: **can this school actually be populated
 against the schema the app already has?** A school with a thin public footprint yields a
@@ -104,17 +104,23 @@ expensive to discover at ingest time.
 4. Reports a **coverage table** — % of each research area, structured card and Compare row
 5. Walks each thin area: **dig deeper / include as-is / omit**
 6. Asks which Welcome Video the page features
-7. Invokes `/plan` with the brief, including the school's three Read Reviews links as
+7. Lists the **follow-up sections**, each added by its own skill once the school ships:
+   Latest News, Learning Support, Global Exposure, Faith & Spiritual Life, Transportation &
+   Carpool, the Wells Fargo Cup card and the Summer Schedule Builder. Those skills stop on a
+   school that is not in the app, so they cannot run first
+8. Invokes `/plan` with the brief, including the school's three Read Reviews links as
    leads for `/implement` to verify by name and city (Niche and SchoolDigger in a browser,
    GreatSchools by fetch)
 
 > **🎯 The bar is computed, not transcribed.** `npm run coverage:floor` derives it from the
-> thinnest school already shipped — Davidson Day, **23/36 Compare rows**. The K–12 gate is
-> **≥23/36 rows, and one area below the script's derived count**, compared inclusively.
-> The row total moved 30 → 36 on 2026-10-05 (six Top 6 NC admit-rate rows, which an
-> out-of-state candidate scores 0/6 on by construction).
-> **Never type the area denominator** — it has moved twice (Admissions 2026-08-31, High
-> School Placement 2026-09-16) and a hardcoded figure went quietly wrong both times.
+> thinnest school already shipped — Davidson Day, **34/46 Compare rows** on 2026-12-27. The
+> K–12 gate is **at least that many rows, and one area below the script's derived count**,
+> compared inclusively. An out-of-state candidate scores 0/6 on the six Top 6 NC admit-rate
+> rows by construction. **Never type either total** — both move as areas and rows ship.
+
+> **🧩 Learning Support and Global Exposure count toward the area total** although their own
+> skills build them later. The sweep scores both, so a candidate is not marked two areas
+> short.
 
 > **⚑ A K–8 school is gated differently — it has ZERO Compare rows counted toward the floor, by design.**
 > It is excluded from the Compare page except as a column on the five `COMPARE_K8_TOPICS` it
@@ -128,7 +134,7 @@ expensive to discover at ingest time.
 > `DATA-SCHEMA.md` for the full shape.
 
 > **⚠️ The per-area line is ~50%, deliberately NOT the school-wide 73%** — and it triggers
-> a *conversation*, not a rejection. An area's denominator is 2–28, not 45; Davidson Day
+> a *conversation*, not a rejection. An area's denominator runs from 4 to about 25, not 46; Davidson Day
 > ships with **zero** Summer Programs material; and Course Offerings quantizes to
 > 0/25/50/75/100, where 73% is unreachable. **Always print counts beside a percentage.**
 
