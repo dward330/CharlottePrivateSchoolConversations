@@ -17,6 +17,7 @@
         "carmel-christian:stats[0].label",
         "hickory-grove-christian:stats[0].label",
         "gaston-day:stats[0].label",
+        "southlake-christian:stats[0].label",
         "trinity-episcopal:stats[0].label",
         "charlotte-prep:stats[0].label"
       ]
@@ -38,6 +39,7 @@
         "covenant-day:stats[1].label",
         "davidson-day:stats[1].label",
         "carmel-christian:stats[1].label",
+        "southlake-christian:stats[1].label",
         "charlotte-prep:stats[1].label"
       ]
     },
@@ -105,6 +107,7 @@
         "carmel-christian:size.cells[0].title",
         "hickory-grove-christian:size.cells[0].title",
         "gaston-day:size.cells[0].title",
+        "southlake-christian:size.cells[0].title",
         "trinity-episcopal:size.cells[0].title",
         "charlotte-prep:size.cells[0].title"
       ]
@@ -121,7 +124,8 @@
       "of": "86fca4b2",
       "at": [
         "providence-day:size.cells[1].title",
-        "charlotte-christian:size.cells[1].title"
+        "charlotte-christian:size.cells[1].title",
+        "southlake-christian:size.cells[1].title"
       ]
     },
     {
@@ -137,7 +141,8 @@
       "at": [
         "providence-day:size.cells[2].title",
         "charlotte-christian:size.cells[2].title",
-        "hickory-grove-christian:size.cells[2].title"
+        "hickory-grove-christian:size.cells[2].title",
+        "southlake-christian:size.cells[2].title"
       ]
     },
     {
@@ -156,7 +161,8 @@
         "charlotte-christian:size.cells[3].title",
         "charlotte-country-day:size.cells[1].title",
         "cannon:size.cells[1].title",
-        "davidson-day:size.cells[1].title"
+        "davidson-day:size.cells[1].title",
+        "southlake-christian:size.cells[3].title"
       ]
     },
     {
@@ -177,6 +183,7 @@
         "davidson-day:size.cells[3].title",
         "carmel-christian:size.cells[3].title",
         "hickory-grove-christian:size.cells[4].title",
+        "southlake-christian:size.cells[4].title",
         "charlotte-prep:size.cells[3].title"
       ]
     },
@@ -230,6 +237,7 @@
         "carmel-christian:size.cells[5].title",
         "hickory-grove-christian:size.cells[8].title",
         "gaston-day:size.cells[5].title",
+        "southlake-christian:size.cells[9].title",
         "trinity-episcopal:size.cells[2].title",
         "charlotte-prep:size.cells[2].title"
       ]
@@ -263,6 +271,7 @@
         "carmel-christian:size.cells[11].title",
         "hickory-grove-christian:size.cells[10].title",
         "gaston-day:size.cells[7].title",
+        "southlake-christian:size.cells[11].title",
         "trinity-episcopal:size.cells[7].title",
         "charlotte-prep:size.cells[7].title"
       ]
@@ -327,6 +336,7 @@
         "carmel-christian:size.cells[8].title",
         "hickory-grove-christian:size.cells[16].title",
         "gaston-day:size.cells[9].title",
+        "southlake-christian:size.cells[13].title",
         "trinity-episcopal:size.cells[9].title",
         "charlotte-prep:size.cells[8].title"
       ]
@@ -348,6 +358,7 @@
         "cannon:size.cells[11].title",
         "covenant-day:size.cells[14].title",
         "gaston-day:size.cells[10].title",
+        "southlake-christian:size.cells[14].title",
         "trinity-episcopal:size.cells[10].title",
         "charlotte-prep:size.cells[9].title"
       ]
@@ -501,6 +512,7 @@
         "carmel-christian:faculty.cells[3].title",
         "hickory-grove-christian:faculty.cells[3].title",
         "gaston-day:faculty.cells[2].title",
+        "southlake-christian:faculty.cells[4].title",
         "trinity-episcopal:faculty.cells[5].title",
         "charlotte-prep:faculty.cells[2].title"
       ]
@@ -639,7 +651,8 @@
       "at": [
         "providence-day:governance.groups[0].entries[6].title",
         "charlotte-latin:governance.groups[0].entries[3].title",
-        "charlotte-country-day:governance.groups[0].entries[5].title"
+        "charlotte-country-day:governance.groups[0].entries[5].title",
+        "southlake-christian:governance.groups[0].entries[7].title"
       ]
     },
     {
@@ -678,6 +691,7 @@
         "carmel-christian:governance.groups[0].entries[9].title",
         "hickory-grove-christian:governance.groups[0].entries[10].title",
         "gaston-day:governance.groups[0].entries[7].title",
+        "southlake-christian:governance.groups[0].entries[8].title",
         "trinity-episcopal:governance.groups[0].entries[6].title",
         "charlotte-prep:governance.groups[0].entries[7].title"
       ]
@@ -884,7 +898,8 @@
         "charlotte-latin:history.groups[0].entries[0].title",
         "charlotte-christian:history.groups[0].entries[0].title",
         "charlotte-country-day:history.groups[0].entries[0].title",
-        "hickory-grove-christian:history.groups[0].entries[0].title"
+        "hickory-grove-christian:history.groups[0].entries[0].title",
+        "southlake-christian:history.groups[0].entries[0].title"
       ]
     },
     {
@@ -1093,6 +1108,7 @@
         "carmel-christian:stats[2].label",
         "hickory-grove-christian:stats[1].label",
         "gaston-day:stats[2].label",
+        "southlake-christian:stats[3].label",
         "trinity-episcopal:stats[3].label"
       ]
     },
@@ -1893,14 +1909,16 @@
       "t": "دانش‌آموزان پایه‌های 5–8.",
       "of": "f599bafa",
       "at": [
-        "charlotte-christian:size.cells[2].text"
+        "charlotte-christian:size.cells[2].text",
+        "southlake-christian:size.cells[2].text"
       ]
     },
     {
       "t": "دانش‌آموزان پایه‌های 9–12.",
       "of": "539773cb",
       "at": [
-        "charlotte-christian:size.cells[3].text"
+        "charlotte-christian:size.cells[3].text",
+        "southlake-christian:size.cells[3].text"
       ]
     },
     {
@@ -1929,7 +1947,8 @@
       "of": "12658e2c",
       "at": [
         "charlotte-christian:size.cells[6].value",
-        "covenant-day:size.cells[9].value"
+        "covenant-day:size.cells[9].value",
+        "southlake-christian:size.cells[9].value"
       ]
     },
     {
@@ -2025,6 +2044,7 @@
         "cannon:faculty.cells[3].title",
         "covenant-day:faculty.cells[1].title",
         "davidson-day:faculty.cells[1].title",
+        "southlake-christian:faculty.cells[1].title",
         "charlotte-prep:faculty.cells[1].title"
       ]
     },
@@ -2047,6 +2067,7 @@
         "carmel-christian:faculty.cells[2].title",
         "hickory-grove-christian:faculty.cells[2].title",
         "gaston-day:faculty.cells[1].title",
+        "southlake-christian:faculty.cells[3].title",
         "trinity-episcopal:faculty.cells[3].title",
         "charlotte-prep:faculty.cells[0].title"
       ]
@@ -2124,6 +2145,7 @@
         "davidson-day:governance.groups[0].entries[2].title",
         "carmel-christian:governance.groups[0].entries[2].title",
         "gaston-day:governance.groups[0].entries[1].title",
+        "southlake-christian:governance.groups[0].entries[2].title",
         "trinity-episcopal:governance.groups[0].entries[1].title",
         "charlotte-prep:governance.groups[0].entries[2].title"
       ]
@@ -2804,7 +2826,8 @@
       "of": "c7978ad0",
       "at": [
         "charlotte-catholic:faculty.cells[0].title",
-        "charlotte-country-day:faculty.cells[0].title"
+        "charlotte-country-day:faculty.cells[0].title",
+        "southlake-christian:faculty.cells[0].title"
       ]
     },
     {
@@ -2991,7 +3014,8 @@
       "of": "abc9d818",
       "at": [
         "charlotte-catholic:governance.groups[0].entries[9].title",
-        "cannon:governance.groups[0].entries[8].title"
+        "cannon:governance.groups[0].entries[8].title",
+        "southlake-christian:governance.groups[0].entries[9].title"
       ]
     },
     {
@@ -3476,7 +3500,8 @@
       "t": "نرخ ثبت‌نام دوباره",
       "of": "909ffcc7",
       "at": [
-        "charlotte-country-day:stats[2].label"
+        "charlotte-country-day:stats[2].label",
+        "southlake-christian:stats[2].label"
       ]
     },
     {
@@ -4260,7 +4285,8 @@
       "t": "از Junior Kindergarten تا پایهٔ 12",
       "of": "0e43b17d",
       "at": [
-        "cannon:stats[0].note"
+        "cannon:stats[0].note",
+        "southlake-christian:stats[0].note"
       ]
     },
     {
@@ -5076,7 +5102,8 @@
       "t": "میانگین نسبت دانش‌آموز به معلم در مدرسه",
       "of": "5eff4d32",
       "at": [
-        "covenant-day:stats[1].note"
+        "covenant-day:stats[1].note",
+        "southlake-christian:stats[1].note"
       ]
     },
     {
@@ -5261,7 +5288,8 @@
       "of": "bad4b107",
       "at": [
         "covenant-day:size.cells[14].text",
-        "gaston-day:size.cells[10].text"
+        "gaston-day:size.cells[10].text",
+        "southlake-christian:size.cells[14].text"
       ]
     },
     {
@@ -6394,7 +6422,8 @@
       "t": "نخستین فارغ‌التحصیلان",
       "of": "24e67038",
       "at": [
-        "davidson-day:history.groups[0].entries[7].title"
+        "davidson-day:history.groups[0].entries[7].title",
+        "southlake-christian:history.groups[1].entries[0].title"
       ]
     },
     {
@@ -6506,7 +6535,8 @@
       "t": "رنگ‌ها و نماد",
       "of": "5623a23f",
       "at": [
-        "davidson-day:history.groups[1].heading"
+        "davidson-day:history.groups[1].heading",
+        "southlake-christian:history.groups[2].heading"
       ]
     },
     {
@@ -6701,6 +6731,7 @@
         "carmel-christian:governance.groups[0].entries[0].title",
         "hickory-grove-christian:governance.groups[0].entries[0].title",
         "gaston-day:governance.groups[0].entries[0].title",
+        "southlake-christian:governance.groups[0].entries[0].title",
         "charlotte-prep:governance.groups[0].entries[0].title"
       ]
     },
@@ -6716,7 +6747,8 @@
       "of": "09aa33a3",
       "at": [
         "carmel-christian:governance.groups[0].entries[1].title",
-        "hickory-grove-christian:governance.groups[0].entries[1].title"
+        "hickory-grove-christian:governance.groups[0].entries[1].title",
+        "southlake-christian:governance.groups[0].entries[1].title"
       ]
     },
     {
@@ -6822,7 +6854,8 @@
       "t": "ارزش‌های بنیادین",
       "of": "d6e4b1b0",
       "at": [
-        "carmel-christian:governance.groups[0].entries[10].title"
+        "carmel-christian:governance.groups[0].entries[10].title",
+        "southlake-christian:governance.groups[0].entries[10].title"
       ]
     },
     {
@@ -7222,7 +7255,8 @@
       "t": "اندازهٔ کلاس در Middle School",
       "of": "9925ba65",
       "at": [
-        "hickory-grove-christian:size.cells[5].title"
+        "hickory-grove-christian:size.cells[5].title",
+        "southlake-christian:size.cells[7].title"
       ]
     },
     {
@@ -8040,6 +8074,398 @@
       "of": "8ed773f8",
       "at": [
         "gaston-day:history.groups[0].entries[6].text"
+      ]
+    },
+    {
+      "t": "دانش‌آموزان واجد شرایطی که هر سال بازمی‌گردند",
+      "of": "d4db7c2c",
+      "at": [
+        "southlake-christian:stats[2].note"
+      ]
+    },
+    {
+      "t": "با 23 دانش‌آموز افتتاح شد",
+      "of": "2fb1ae89",
+      "at": [
+        "southlake-christian:stats[3].note"
+      ]
+    },
+    {
+      "t": "SouthLake Christian شمار 705 دانش‌آموز، از Junior Kindergarten تا پایهٔ 12، در پردیسی 30 جریبی در Huntersville دارد. مدرسه میانگین 9 دانش‌آموز به ازای هر معلم را اعلام می‌کند.",
+      "of": "abf63beb",
+      "at": [
+        "southlake-christian:size.headline"
+      ]
+    },
+    {
+      "t": "از Junior Kindergarten تا پایهٔ 12.",
+      "of": "4ef8929b",
+      "at": [
+        "southlake-christian:size.cells[0].text"
+      ]
+    },
+    {
+      "t": "دانش‌آموزان Junior Kindergarten تا پایهٔ 4.",
+      "of": "c8ebac79",
+      "at": [
+        "southlake-christian:size.cells[1].text"
+      ]
+    },
+    {
+      "t": "میانگین مدرسه، از صفحهٔ Fast Facts آن. صفحهٔ اصلی سایت مدرسه 8:1 می‌گوید و نمایهٔ 2025–26 آن 15:1.",
+      "of": "0f4740fb",
+      "at": [
+        "southlake-christian:size.cells[4].text"
+      ]
+    },
+    {
+      "t": "اندازهٔ کلاس Junior Kindergarten",
+      "of": "c463d48d",
+      "at": [
+        "southlake-christian:size.cells[5].title"
+      ]
+    },
+    {
+      "t": "دو کلاس، هر یک حداکثر با 16 کودک. بخش پرسش‌های متداول پذیرش مدرسه 14 می‌گوید.",
+      "of": "8c588cdd",
+      "at": [
+        "southlake-christian:size.cells[5].text"
+      ]
+    },
+    {
+      "t": "اندازهٔ کلاس از کودکستان تا پایهٔ 4",
+      "of": "f3b9a132",
+      "at": [
+        "southlake-christian:size.cells[6].title"
+      ]
+    },
+    {
+      "t": "در کودکستان حداکثر 18 نفر، و در پایه‌های 1–4 هدف 18 نفر است. بخش پرسش‌های متداول پذیرش 21 نفر در هر کلاس می‌گوید.",
+      "of": "1b791c7e",
+      "at": [
+        "southlake-christian:size.cells[6].text"
+      ]
+    },
+    {
+      "t": "میانگین بیشتر کلاس‌ها 18-20 دانش‌آموز است.",
+      "of": "c704cb75",
+      "at": [
+        "southlake-christian:size.cells[7].text"
+      ]
+    },
+    {
+      "t": "اندازهٔ کلاس Upper School",
+      "of": "34887b7e",
+      "at": [
+        "southlake-christian:size.cells[8].title"
+      ]
+    },
+    {
+      "t": "بیشترین شمار دانش‌آموز در یک گروه کلاسی، از صفحهٔ Upper School. بخش پرسش‌های متداول پذیرش مدرسه 24 می‌گوید. هر دو صفحه می‌گویند بیشتر کلاس‌ها کوچک‌ترند، و برگهٔ Quick Facts مربوط به Upper School میانگین 14 را ارائه می‌کند.",
+      "of": "24141713",
+      "at": [
+        "southlake-christian:size.cells[8].text"
+      ]
+    },
+    {
+      "t": "یک Lower School (JK–4)، یک Middle School (5–8) و یک Upper School (9–12).",
+      "of": "861fcc95",
+      "at": [
+        "southlake-christian:size.cells[9].text"
+      ]
+    },
+    {
+      "t": "ساعات مدرسه",
+      "of": "c5d918b7",
+      "at": [
+        "southlake-christian:size.cells[10].title"
+      ]
+    },
+    {
+      "t": "پایه‌های 6–12. کلاس‌های پایه‌های 3–5 ساعت 2:45 p.m. تمام می‌شود، و Junior Kindergarten تا پایهٔ 2 ساعت 2:30 p.m.",
+      "of": "54e96ed3",
+      "at": [
+        "southlake-christian:size.cells[10].text"
+      ]
+    },
+    {
+      "t": "30 جریب",
+      "of": "26855870",
+      "at": [
+        "southlake-christian:size.cells[11].value"
+      ]
+    },
+    {
+      "t": "یک پردیس به نشانی 13820 Hagers Ferry Road در Huntersville، با سه ساختمان آموزشی، یک سالن ورزش، یک ساختمان ورزشی کنار زمین (field house) و یک زمین چمن مصنوعی.",
+      "of": "5f2dc16f",
+      "at": [
+        "southlake-christian:size.cells[11].text"
+      ]
+    },
+    {
+      "t": "شهرستان‌ها",
+      "of": "9f2f16af",
+      "at": [
+        "southlake-christian:size.cells[12].title"
+      ]
+    },
+    {
+      "t": "دانش‌آموزان از هفت شهرستان در محدودهٔ Lake Norman، Denver و Charlotte می‌آیند.",
+      "of": "7a9f698a",
+      "at": [
+        "southlake-christian:size.cells[12].text"
+      ]
+    },
+    {
+      "t": "دانش‌آموزان واجد شرایطی که هر سال بازمی‌گردند.",
+      "of": "1452c181",
+      "at": [
+        "southlake-christian:size.cells[13].text"
+      ]
+    },
+    {
+      "t": "دو بزرگسال در پایه‌های نخستین.",
+      "of": "8be4bf9f",
+      "at": [
+        "southlake-christian:size.note.strong"
+      ]
+    },
+    {
+      "t": "در Junior Kindergarten، کودکستان و پایه‌های 1–2 هر کلاس درس یک معلم و یک دستیار دارد.",
+      "of": "2027f7d7",
+      "at": [
+        "southlake-christian:size.note.text"
+      ]
+    },
+    {
+      "t": "SouthLake Christian شمار 150 عضو هیئت آموزشی و کارکنان دارد. صفحهٔ Lower School آن می‌گوید همهٔ معلمان از طریق Association of Christian Schools International گواهی‌نامه دارند.",
+      "of": "fefbb9f4",
+      "at": [
+        "southlake-christian:faculty.headline"
+      ]
+    },
+    {
+      "t": "معلمان و کارکنان روی هم.",
+      "of": "a927f5a5",
+      "at": [
+        "southlake-christian:faculty.cells[0].text"
+      ]
+    },
+    {
+      "t": "مدرسه نمی‌گوید چند نفر از این 150 نفر معلم‌اند.",
+      "of": "2aa3a335",
+      "at": [
+        "southlake-christian:faculty.cells[1].text"
+      ]
+    },
+    {
+      "t": "گواهی‌نامهٔ معلمان",
+      "of": "21b8ca4b",
+      "at": [
+        "southlake-christian:faculty.cells[2].title"
+      ]
+    },
+    {
+      "t": "ACSI",
+      "of": "f2da3739",
+      "at": [
+        "southlake-christian:faculty.cells[2].value"
+      ]
+    },
+    {
+      "t": "صفحهٔ Lower School می‌گوید همهٔ معلمان از طریق Association of Christian Schools International (ACSI) گواهی‌نامه دارند.",
+      "of": "c68556a6",
+      "at": [
+        "southlake-christian:faculty.cells[2].text"
+      ]
+    },
+    {
+      "t": "مدرسه سهم معلمانی را که مدرک تحصیلات تکمیلی دارند منتشر نمی‌کند.",
+      "of": "31d8f04c",
+      "at": [
+        "southlake-christian:faculty.cells[3].text"
+      ]
+    },
+    {
+      "t": "بیش از 12 سال",
+      "of": "ca762301",
+      "at": [
+        "southlake-christian:faculty.cells[4].value"
+      ]
+    },
+    {
+      "t": "میانگین هیئت آموزشی و کارکنان. این رقم از راهنمای درسی 2024–25 دورهٔ Upper School (Upper School Curriculum Guide) گرفته شده است.",
+      "of": "1df6c073",
+      "at": [
+        "southlake-christian:faculty.cells[4].text"
+      ]
+    },
+    {
+      "t": "Cognia و Association of Christian Schools International مدرسهٔ SouthLake Christian را اعتباربخشی می‌کنند. Scott Dillon رئیس مدرسه است، و مدرسه یک هیئت امنای ده‌نفره را فهرست می‌کند.",
+      "of": "e48e6b30",
+      "at": [
+        "southlake-christian:governance.headline"
+      ]
+    },
+    {
+      "t": "راهنمای 2026–27 مدرسه برای خانواده‌های جدید (New Family Guide)، Cognia را یکی از بخش‌های K–12 نهاد Southern Association of Colleges and Schools توصیف می‌کند.",
+      "of": "b400913a",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[0].text"
+      ]
+    },
+    {
+      "t": "نهاد اعتباربخش دوم (ACSI)، که در همان راهنما نام برده شده است.",
+      "of": "d77269ac",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[1].text"
+      ]
+    },
+    {
+      "t": "مدرسه عضو North Carolina Association of Independent Schools است. همچنین عضو NACAC و SACAC است، دو گروه برای مشاوران پذیرش کالج.",
+      "of": "31335823",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[2].text"
+      ]
+    },
+    {
+      "t": "Scott Dillon، رئیس مدرسه",
+      "of": "97c3b663",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[3].title"
+      ]
+    },
+    {
+      "t": "او بیش از 11 سال رئیس Westminster Catawba Christian School بود. پیش از آن 19 سال در Covenant Day School کار کرد، در سمت مدیر Upper School و مدیر بنیان‌گذار دبیرستان.",
+      "of": "3d51f628",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[3].text"
+      ]
+    },
+    {
+      "t": "Chris Jones، معاون رئیس مدرسه (Associate Head of School)",
+      "of": "393bc644",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[4].title"
+      ]
+    },
+    {
+      "t": "مدیران بخش‌ها",
+      "of": "68d6b4ce",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[5].title"
+      ]
+    },
+    {
+      "t": "Dr. Mark Apgar مدیر Lower School، Kristin Vance مدیر Middle School و Becky Makla مدیر Upper School است.",
+      "of": "9669ecd3",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[5].text"
+      ]
+    },
+    {
+      "t": "مدیران واحدها",
+      "of": "8e87c68e",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[6].title"
+      ]
+    },
+    {
+      "t": "Farrell Boone، مدیر امور تحصیلی و برنامهٔ درسی · Katy Manson، مدیر After the Academics · Joe Haney، مدیر ورزشی · Danielle Handlogten، مدیر توسعه (Development) · MaryAnn Foltz، مدیر هنرهای زیبا · Jennifer Ramos، مدیر منابع انسانی · Lisa McConnell، مدیر بازاریابی و ارتباطات · David Bullock، مدیر فناوری · Brelend Wiggins، مدیر حمل‌ونقل.",
+      "of": "64d080c6",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[6].text"
+      ]
+    },
+    {
+      "t": "Tadd Morganti رئیس هیئت امناست و Ashley Neal نایب‌رئیس آن. مدرسه نام هشت عضو دیگر هیئت امنا را هم فهرست می‌کند.",
+      "of": "88ebcdbc",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[7].text"
+      ]
+    },
+    {
+      "t": "«SouthLake Christian Academy برای جلال خدا و مأموریت او وجود دارد، تا انجیل را اعلام کند و تمامیت وجود انسان را در همهٔ جنبه‌های واقعیت خدا آموزش دهد و شاگرد سازد.»",
+      "of": "4603290f",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[8].text"
+      ]
+    },
+    {
+      "t": "«تا مسیح در همه چیز برتری داشته باشد (کولسیان 1:18).»",
+      "of": "b17c7a51",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[9].text"
+      ]
+    },
+    {
+      "t": "احترام، درستکاری، مهربانی و شادی.",
+      "of": "27096608",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[10].text"
+      ]
+    },
+    {
+      "t": "پیوند با کلیسا.",
+      "of": "daad746d",
+      "at": [
+        "southlake-christian:governance.note.strong"
+      ]
+    },
+    {
+      "t": "اعضای SouthLake Presbyterian Church مدرسه را بنیان گذاشتند، و کتابچهٔ راهنمای مدرسه آن را وابسته به همان کلیسا توصیف می‌کند.",
+      "of": "9250ef3f",
+      "at": [
+        "southlake-christian:governance.note.text"
+      ]
+    },
+    {
+      "t": "SouthLake Christian در پاییز 1994 با 23 دانش‌آموز و سه معلم، در اتاق‌های اجاره‌ای کلیسایی در Huntersville افتتاح شد. در اواخر دههٔ 1990 و اوایل دههٔ 2000 پایه‌های بیشتری به آن افزوده شد.",
+      "of": "8e8e9114",
+      "at": [
+        "southlake-christian:history.headline"
+      ]
+    },
+    {
+      "t": "اعضای SouthLake Presbyterian Church مدرسه را بنیان می‌گذارند. مدرسه در پاییز در اتاق‌های اجاره‌ای Huntersville First Baptist Church، با 23 دانش‌آموز و سه معلم افتتاح می‌شود. کلاس‌ها از کودکستان تا پایهٔ چهارم ترکیبی‌اند، و Debbie Hix داوطلبانه مدیر مدرسه است.",
+      "of": "52649807",
+      "at": [
+        "southlake-christian:history.groups[0].entries[0].text"
+      ]
+    },
+    {
+      "t": "تا سال 2003 نخستین دورهٔ سال آخر مدرسه فارغ‌التحصیل شده است.",
+      "of": "3d0d7165",
+      "at": [
+        "southlake-christian:history.groups[1].entries[0].text"
+      ]
+    },
+    {
+      "t": "سرمه‌ای و طلایی",
+      "of": "355d3cc2",
+      "at": [
+        "southlake-christian:history.groups[2].entries[0].title"
+      ]
+    },
+    {
+      "t": "نماد مدرسه Eddie the Eagle است.",
+      "of": "4a84d877",
+      "at": [
+        "southlake-christian:history.groups[2].entries[0].text"
+      ]
+    },
+    {
+      "t": "سال‌های رشد.",
+      "of": "7c884d5d",
+      "at": [
+        "southlake-christian:history.note.strong"
+      ]
+    },
+    {
+      "t": "مدرسه در اواخر دههٔ 1990 و اوایل دههٔ 2000 پایه‌های بیشتری افزود و Wilcox Center را ساخت. همچنین فوتبال آمریکایی، والیبال و تشویق‌گری را آغاز کرد و Parent-Teacher Fellowship (انجمن والدین و معلمان) خود را تشکیل داد.",
+      "of": "0a25154e",
+      "at": [
+        "southlake-christian:history.note.text"
       ]
     },
     {

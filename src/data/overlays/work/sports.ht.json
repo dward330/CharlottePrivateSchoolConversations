@@ -74,6 +74,7 @@
         "carmel-christian:offered.seasons[0].name",
         "hickory-grove-christian:offered.seasons[0].name",
         "gaston-day:offered.seasons[0].name",
+        "southlake-christian:offered.seasons[0].name",
         "trinity-episcopal:offered.seasons[0].name",
         "charlotte-prep:offered.seasons[0].name"
       ],
@@ -87,7 +88,8 @@
         "providence-day:offered.seasons[1].note",
         "providence-day:offered.seasons[2].note",
         "charlotte-latin:offered.seasons[0].note",
-        "charlotte-latin:offered.seasons[2].note"
+        "charlotte-latin:offered.seasons[2].note",
+        "southlake-christian:offered.seasons[2].note"
       ],
       "t": "9 varsity"
     },
@@ -106,6 +108,7 @@
         "carmel-christian:offered.seasons[1].name",
         "hickory-grove-christian:offered.seasons[1].name",
         "gaston-day:offered.seasons[1].name",
+        "southlake-christian:offered.seasons[1].name",
         "trinity-episcopal:offered.seasons[1].name",
         "charlotte-prep:offered.seasons[1].name"
       ],
@@ -126,6 +129,7 @@
         "carmel-christian:offered.seasons[2].name",
         "hickory-grove-christian:offered.seasons[2].name",
         "gaston-day:offered.seasons[2].name",
+        "southlake-christian:offered.seasons[2].name",
         "trinity-episcopal:offered.seasons[2].name",
         "charlotte-prep:offered.seasons[2].name"
       ],
@@ -272,7 +276,8 @@
         "davidson-day:pipeline.funnel[0].label",
         "carmel-christian:pipeline.funnel[0].label",
         "hickory-grove-christian:pipeline.funnel[0].label",
-        "gaston-day:pipeline.funnel[0].label"
+        "gaston-day:pipeline.funnel[0].label",
+        "southlake-christian:pipeline.funnel[0].label"
       ],
       "t": "Angaje nan atletism inivèsitè"
     },
@@ -299,7 +304,8 @@
         "davidson-day:pipeline.funnel[1].label",
         "carmel-christian:pipeline.funnel[1].label",
         "hickory-grove-christian:pipeline.funnel[1].label",
-        "gaston-day:pipeline.funnel[1].label"
+        "gaston-day:pipeline.funnel[1].label",
+        "southlake-christian:pipeline.funnel[1].label"
       ],
       "t": "NCAA Division I"
     },
@@ -314,7 +320,8 @@
         "cannon:pipeline.funnel[1].hint",
         "covenant-day:pipeline.funnel[1].hint",
         "davidson-day:pipeline.funnel[1].hint",
-        "gaston-day:pipeline.funnel[1].hint"
+        "gaston-day:pipeline.funnel[1].hint",
+        "southlake-christian:pipeline.funnel[1].hint"
       ],
       "t": "(nenpòt konferans)"
     },
@@ -331,7 +338,8 @@
         "davidson-day:pipeline.funnel[2].label",
         "carmel-christian:pipeline.funnel[2].label",
         "hickory-grove-christian:pipeline.funnel[2].label",
-        "gaston-day:pipeline.funnel[2].label"
+        "gaston-day:pipeline.funnel[2].label",
+        "southlake-christian:pipeline.funnel[2].label"
       ],
       "t": "Power 4"
     },
@@ -346,7 +354,8 @@
         "davidson-day:pipeline.funnel[2].hint",
         "carmel-christian:pipeline.funnel[2].hint",
         "hickory-grove-christian:pipeline.funnel[2].hint",
-        "gaston-day:pipeline.funnel[2].hint"
+        "gaston-day:pipeline.funnel[2].hint",
+        "southlake-christian:pipeline.funnel[2].hint"
       ],
       "t": "(SEC · Big Ten · ACC · Big 12)"
     },
@@ -456,7 +465,9 @@
         "covenant-day:pipeline.roster[13].sport",
         "covenant-day:pipeline.roster[14].sport",
         "hickory-grove-christian:pipeline.roster[5].sport",
-        "hickory-grove-christian:coaching.tenure[0].role"
+        "hickory-grove-christian:coaching.tenure[0].role",
+        "southlake-christian:pipeline.roster[0].sport",
+        "southlake-christian:coaching.tenure[3].role"
       ],
       "t": "Foutbòl ameriken"
     },
@@ -477,7 +488,8 @@
         "charlotte-country-day:pipeline.roster[16].sport",
         "charlotte-country-day:pipeline.roster[42].sport",
         "davidson-day:pipeline.roster[2].sport",
-        "davidson-day:pipeline.roster[13].sport"
+        "davidson-day:pipeline.roster[13].sport",
+        "southlake-christian:coaching.tenure[4].role"
       ],
       "t": "Girls Soccer"
     },
@@ -519,7 +531,8 @@
         "cannon:pipeline.roster[2].sport",
         "cannon:pipeline.roster[27].sport",
         "davidson-day:pipeline.roster[10].sport",
-        "gaston-day:pipeline.roster[3].sport"
+        "gaston-day:pipeline.roster[3].sport",
+        "southlake-christian:coaching.tenure[10].role"
       ],
       "t": "Swimming"
     },
@@ -547,7 +560,8 @@
         "cannon:pipeline.roster[23].sport",
         "cannon:pipeline.roster[24].sport",
         "cannon:coaching.tenure[2].role",
-        "hickory-grove-christian:coaching.tenure[2].role"
+        "hickory-grove-christian:coaching.tenure[2].role",
+        "southlake-christian:coaching.tenure[6].role"
       ],
       "t": "Baskètbòl Fi"
     },
@@ -610,7 +624,8 @@
         "cannon:pipeline.roster[17].sport",
         "cannon:pipeline.roster[21].sport",
         "cannon:pipeline.roster[22].sport",
-        "cannon:pipeline.roster[28].sport"
+        "cannon:pipeline.roster[28].sport",
+        "southlake-christian:pipeline.roster[1].sport"
       ],
       "t": "Boys Lacrosse"
     },
@@ -646,7 +661,9 @@
         "davidson-day:pipeline.roster[17].sport",
         "davidson-day:pipeline.roster[18].sport",
         "hickory-grove-christian:coaching.tenure[1].role",
-        "gaston-day:pipeline.roster[0].sport"
+        "gaston-day:pipeline.roster[0].sport",
+        "southlake-christian:pipeline.roster[4].sport",
+        "southlake-christian:coaching.tenure[0].role"
       ],
       "t": "Baskètbòl Gason"
     },
@@ -670,7 +687,8 @@
         "davidson-day:pipeline.roster[12].sport",
         "carmel-christian:pipeline.roster[17].sport",
         "gaston-day:pipeline.roster[1].sport",
-        "gaston-day:pipeline.roster[2].sport"
+        "gaston-day:pipeline.roster[2].sport",
+        "southlake-christian:coaching.tenure[7].role"
       ],
       "t": "Volebòl"
     },
@@ -730,7 +748,10 @@
         "hickory-grove-christian:pipeline.roster[2].sport",
         "hickory-grove-christian:pipeline.roster[3].sport",
         "hickory-grove-christian:pipeline.roster[4].sport",
-        "hickory-grove-christian:pipeline.roster[6].sport"
+        "hickory-grove-christian:pipeline.roster[6].sport",
+        "southlake-christian:pipeline.roster[2].sport",
+        "southlake-christian:pipeline.roster[3].sport",
+        "southlake-christian:coaching.tenure[1].role"
       ],
       "t": "Bezbòl"
     },
@@ -770,7 +791,8 @@
         "davidson-day:pipeline.roster[16].sport",
         "davidson-day:pipeline.roster[19].sport",
         "davidson-day:pipeline.roster[20].sport",
-        "hickory-grove-christian:coaching.tenure[6].role"
+        "hickory-grove-christian:coaching.tenure[6].role",
+        "southlake-christian:coaching.tenure[5].role"
       ],
       "t": "Boys Soccer"
     },
@@ -822,7 +844,8 @@
       "at": [
         "providence-day:pipeline.roster[57].sport",
         "providence-day:pipeline.roster[58].sport",
-        "providence-day:pipeline.roster[73].sport"
+        "providence-day:pipeline.roster[73].sport",
+        "southlake-christian:coaching.tenure[11].role"
       ],
       "t": "Boys Tennis"
     },
@@ -840,7 +863,8 @@
       "of": "ac0f4957",
       "at": [
         "providence-day:pipeline.roster[85].sport",
-        "charlotte-country-day:coaching.tenure[1].role"
+        "charlotte-country-day:coaching.tenure[1].role",
+        "southlake-christian:coaching.tenure[12].role"
       ],
       "t": "Tenis Fi"
     },
@@ -2028,7 +2052,8 @@
         "charlotte-latin:pipeline.roster[4].sport",
         "charlotte-latin:pipeline.roster[8].sport",
         "charlotte-christian:pipeline.roster[33].sport",
-        "charlotte-country-day:pipeline.roster[12].sport"
+        "charlotte-country-day:pipeline.roster[12].sport",
+        "southlake-christian:coaching.tenure[13].role"
       ],
       "t": "Wrestling"
     },
@@ -2214,7 +2239,10 @@
         "covenant-day:honors.honors[1].tag",
         "covenant-day:honors.honors[3].tag",
         "davidson-day:honors.honors[1].tag",
-        "davidson-day:honors.honors[3].tag"
+        "davidson-day:honors.honors[3].tag",
+        "southlake-christian:honors.honors[0].tag",
+        "southlake-christian:honors.honors[1].tag",
+        "southlake-christian:honors.honors[2].tag"
       ],
       "t": "Nan tout eta a"
     },
@@ -2834,7 +2862,8 @@
         "charlotte-christian:offered.seasons[2].note",
         "charlotte-country-day:offered.seasons[0].note",
         "charlotte-country-day:offered.seasons[2].note",
-        "cannon:offered.seasons[2].note"
+        "cannon:offered.seasons[2].note",
+        "southlake-christian:offered.seasons[0].note"
       ],
       "t": "8 varsity"
     },
@@ -2968,7 +2997,8 @@
         "davidson-day:pipeline.funnel[0].hint",
         "carmel-christian:pipeline.funnel[0].hint",
         "hickory-grove-christian:pipeline.funnel[0].hint",
-        "gaston-day:pipeline.funnel[0].hint"
+        "gaston-day:pipeline.funnel[0].hint",
+        "southlake-christian:pipeline.funnel[0].hint"
       ],
       "t": "(tout divizyon, 2024–26)"
     },
@@ -5528,7 +5558,8 @@
       "of": "75c581c6",
       "at": [
         "cannon:offered.seasons[1].note",
-        "davidson-day:offered.seasons[1].note"
+        "davidson-day:offered.seasons[1].note",
+        "southlake-christian:offered.seasons[1].note"
       ],
       "t": "5 varsity"
     },
@@ -7937,7 +7968,8 @@
       "text": "Metrolina Athletic Conference",
       "of": "c7aa424a",
       "at": [
-        "hickory-grove-christian:offered.stats[3].label"
+        "hickory-grove-christian:offered.stats[3].label",
+        "southlake-christian:offered.stats[3].label"
       ],
       "t": "Metrolina Athletic Conference"
     },
@@ -8115,7 +8147,8 @@
       "at": [
         "hickory-grove-christian:honors.honors[0].tag",
         "hickory-grove-christian:honors.honors[1].tag",
-        "hickory-grove-christian:honors.honors[2].tag"
+        "hickory-grove-christian:honors.honors[2].tag",
+        "southlake-christian:honors.honors[3].tag"
       ],
       "t": "NCISAA, endividyèl"
     },
@@ -8202,7 +8235,21 @@
         "hickory-grove-christian:coaching.tenure[4].since",
         "hickory-grove-christian:coaching.tenure[5].since",
         "hickory-grove-christian:coaching.tenure[6].since",
-        "hickory-grove-christian:coaching.tenure[7].since"
+        "hickory-grove-christian:coaching.tenure[7].since",
+        "southlake-christian:coaching.tenure[1].since",
+        "southlake-christian:coaching.tenure[2].since",
+        "southlake-christian:coaching.tenure[3].since",
+        "southlake-christian:coaching.tenure[4].since",
+        "southlake-christian:coaching.tenure[5].since",
+        "southlake-christian:coaching.tenure[6].since",
+        "southlake-christian:coaching.tenure[7].since",
+        "southlake-christian:coaching.tenure[8].since",
+        "southlake-christian:coaching.tenure[9].since",
+        "southlake-christian:coaching.tenure[10].since",
+        "southlake-christian:coaching.tenure[11].since",
+        "southlake-christian:coaching.tenure[12].since",
+        "southlake-christian:coaching.tenure[13].since",
+        "southlake-christian:coaching.tenure[14].since"
       ],
       "t": "antrenè prensipal"
     },
@@ -8675,7 +8722,8 @@
       "text": "Eligibility",
       "of": "6febc86e",
       "at": [
-        "gaston-day:facilities.care[2].label"
+        "gaston-day:facilities.care[2].label",
+        "southlake-christian:facilities.care[4].label"
       ],
       "t": "Kalifikasyon"
     },
@@ -8710,6 +8758,742 @@
         "gaston-day:facilities.careNote"
       ],
       "t": "Kat sa a kout paske Gaston Day bay non kote li fè espò yo, men li pa dekri yo. Sit atletik lekòl la mansyone yon Athletic Handbook ki ta di plis, men pa nan yon fòm paj sa a ka montre."
+    },
+    {
+      "text": "22 varsity teams in 14 sports, with JV and Middle School teams beneath them: 40 teams in all.",
+      "of": "c760d325",
+      "at": [
+        "southlake-christian:offered.headline"
+      ],
+      "t": "22 ekip varsity nan 14 espò, ak ekip JV ak Middle School anba yo: 40 ekip antou."
+    },
+    {
+      "text": "The Eagles play in the NCISAA, the state’s private-school association, and in the Metrolina Athletic Conference. Students in grades 7–12 may play, and sixth graders may join some teams.",
+      "of": "5a252ae4",
+      "at": [
+        "southlake-christian:offered.subhead"
+      ],
+      "t": "Eagles yo jwe nan NCISAA, asosyasyon lekòl prive eta a, ak nan Metrolina Athletic Conference. Elèv nan klas 7–12 ka jwe, epi elèv sizyèm ane yo ka antre nan kèk ekip."
+    },
+    {
+      "text": "varsity teams",
+      "of": "dbf92883",
+      "at": [
+        "southlake-christian:offered.stats[0].label"
+      ],
+      "t": "ekip varsity"
+    },
+    {
+      "text": "teams across varsity, JV and Middle School",
+      "of": "319cdd0e",
+      "at": [
+        "southlake-christian:offered.stats[1].label"
+      ],
+      "t": "ekip atravè varsity, JV ak Middle School"
+    },
+    {
+      "text": "grades that may play, with 6th graders in some sports",
+      "of": "56eac05b",
+      "at": [
+        "southlake-christian:offered.stats[2].label"
+      ],
+      "t": "klas ki ka jwe, ak elèv 6yèm ane nan kèk espò"
+    },
+    {
+      "text": "The teams and levels come from the 2026–27 Athletic Handbook. The handbook adds that each team depends on enough students signing up. A row marked B & G is two teams at each level shown, one for boys and one for girls. The cheer team is listed once here, and the school’s site shows it in both fall and winter. The Middle School fields two boys basketball teams, Blue and Gold. The varsity baseball roster includes players from Davidson Day School, and that team plays in the NCISAA 4A bracket. Football and lacrosse play in Division II.",
+      "of": "8b79379c",
+      "at": [
+        "southlake-christian:offered.footnote"
+      ],
+      "t": "Ekip ak nivo yo soti nan Athletic Handbook 2026–27 la. Manyèl la ajoute ke chak ekip depann de kantite elèv ki enskri. Yon liy ki make B & G se de ekip nan chak nivo yo montre a, youn pou gason ak youn pou fi. Ekip cheer la parèt yon sèl fwa isit la, epi sit lekòl la montre l ni nan otòn ni nan ivè. Middle School la gen de ekip baskètbòl gason, Blue ak Gold. Lis jwè bezbòl varsity a gen ladan jwè ki soti Davidson Day School, epi ekip sa a jwe nan tablo NCISAA 4A a. Foutbòl ameriken ak kwòs jwe nan Division II."
+    },
+    {
+      "text": "NCISAA state champions in football in 2017 and in boys lacrosse in 2018 and 2019.",
+      "of": "a36f3af2",
+      "at": [
+        "southlake-christian:record.headline"
+      ],
+      "t": "Chanpyon eta NCISAA nan foutbòl ameriken an 2017 ak nan kwòs gason an 2018 ak 2019."
+    },
+    {
+      "text": "These come from the NCISAA’s online results, which start in 2015–16. The school also counts a 2010 volleyball title as its first. Since 2019 the Eagles have finished second three times: football in 2019, girls swimming in 2020 and baseball in 2022. Boys lacrosse has reached the state semifinals six seasons in a row. “State” means the NCISAA, the private-school association.",
+      "of": "2b754b38",
+      "at": [
+        "southlake-christian:record.subhead"
+      ],
+      "t": "Sa yo soti nan rezilta NCISAA sou entènèt, ki kòmanse an 2015–16. Lekòl la konte tou yon tit volebòl 2010 kòm premye li. Depi 2019, Eagles yo fini dezyèm twa fwa: foutbòl ameriken an 2019, natasyon fi an 2020 ak bezbòl an 2022. Kwòs gason rive nan demifinal eta a sis sezon youn dèyè lòt. “Eta” vle di NCISAA, asosyasyon lekòl prive yo."
+    },
+    {
+      "text": "Division II semifinals in all six seasons played from 2021 to 2026; state champions in 2018 and 2019",
+      "of": "ef691ba1",
+      "at": [
+        "southlake-christian:record.rows[0].note"
+      ],
+      "t": "Demifinal Division II nan tout sis sezon ki jwe depi 2021 rive 2026; chanpyon eta an 2018 ak 2019"
+    },
+    {
+      "text": "Unbeaten in conference play all three seasons; lost in the 3A quarterfinals each year",
+      "of": "bb7464f7",
+      "at": [
+        "southlake-christian:record.rows[1].note"
+      ],
+      "t": "San defèt nan match konferans tout twa sezon yo; te pèdi nan ka final 3A chak ane"
+    },
+    {
+      "text": "Won a 3A playoff game in 2024 and in 2025",
+      "of": "2f0680a1",
+      "at": [
+        "southlake-christian:record.rows[2].note"
+      ],
+      "t": "Te genyen yon match playoff 3A an 2024 ak an 2025"
+    },
+    {
+      "text": "3A runner-up in 2022; now plays in the 4A bracket as a combined team with Davidson Day",
+      "of": "bf3937a6",
+      "at": [
+        "southlake-christian:record.rows[3].note"
+      ],
+      "t": "Dezyèm plas 3A an 2022; kounye a li jwe nan tablo 4A a kòm yon ekip konbine ak Davidson Day"
+    },
+    {
+      "text": "Division II quarterfinals in 2024 and 2025, then a semifinal in fall 2026; Division III champions in 2017",
+      "of": "0287e96a",
+      "at": [
+        "southlake-christian:record.rows[4].note"
+      ],
+      "t": "Ka final Division II an 2024 ak 2025, apre sa yon demifinal nan otòn 2026; chanpyon Division III an 2017"
+    },
+    {
+      "text": "a state title in any of these three school years. In boys lacrosse the semifinal losses were to Cape Fear Academy in 2024 (18–10), Greensboro Day in 2025 (10–9) and Forsyth Country Day in 2026 (12–9). Girls soccer lost its quarterfinals to Cape Fear Academy (4–1), Gaston Christian (2–0) and Grace Christian of Raleigh (1–0 in overtime).",
+      "of": "4c1acbd6",
+      "at": [
+        "southlake-christian:record.didNotWin"
+      ],
+      "t": "yon tit eta nan youn nan twa ane lekòl sa yo. Nan kwòs gason, defèt nan demifinal yo te devan Cape Fear Academy an 2024 (18–10), Greensboro Day an 2025 (10–9) ak Forsyth Country Day an 2026 (12–9). Ekip foutbòl fi a te pèdi ka final li yo devan Cape Fear Academy (4–1), Gaston Christian (2–0) ak Grace Christian nan Raleigh (1–0 nan pwolongasyon)."
+    },
+    {
+      "text": "NCISAA Division II champions in 2018 and 2019, beating Cape Fear Academy in both finals, 17–14 and 15–12. The Eagles were the top seed each year. They have reached the Division II semifinals in every season played since: 2021, 2022, 2023, 2024, 2025 and 2026. The last three ended 8–9, 12–6 and 8–7.",
+      "of": "90c316a8",
+      "at": [
+        "southlake-christian:record.seasonDetail[0].text"
+      ],
+      "t": "Chanpyon NCISAA Division II an 2018 ak 2019, kote yo te bat Cape Fear Academy nan tou de final yo, 17–14 ak 15–12. Eagles yo te premye tèt de seri chak ane. Yo rive nan demifinal Division II nan chak sezon ki jwe depi lè sa a: 2021, 2022, 2023, 2024, 2025 ak 2026. Twa dènye yo te fini 8–9, 12–6 ak 8–7."
+    },
+    {
+      "text": "NCISAA Division III champions in 2017 as the third seed. The Eagles beat Rabun Gap 30–17, Concord Academy 16–9 in overtime and Village Christian Academy 20–16 in the final. They reached the Division III final again in 2019 and lost to Trinity Christian. In fall 2026 the team went 6–6, won a Division II playoff game at Harrells Christian 42–29 and lost the semifinal to Asheville School.",
+      "of": "38b91b46",
+      "at": [
+        "southlake-christian:record.seasonDetail[1].text"
+      ],
+      "t": "Chanpyon NCISAA Division III an 2017 kòm twazyèm tèt de seri. Eagles yo te bat Rabun Gap 30–17, Concord Academy 16–9 nan pwolongasyon ak Village Christian Academy 20–16 nan final la. Yo te rive nan final Division III a ankò an 2019 epi yo te pèdi devan Trinity Christian. Nan otòn 2026, ekip la te fè 6–6, li te genyen yon match playoff Division II nan Harrells Christian 42–29 epi li te pèdi demifinal la devan Asheville School."
+    },
+    {
+      "text": "The 2022 team was the top seed in 3A and reached the best-of-three final against High Point Christian. It won the first game 12–1, then lost 2–1 and 8–4. The 2026 team went 14–11 and lost its first 4A playoff game to Rabun Gap, 11–7.",
+      "of": "a8db2003",
+      "at": [
+        "southlake-christian:record.seasonDetail[2].text"
+      ],
+      "t": "Ekip 2022 a te premye tèt de seri nan 3A epi li te rive nan final de viktwa sou twa a kont High Point Christian. Li te genyen premye match la 12–1, apre sa li te pèdi 2–1 ak 8–4. Ekip 2026 la te fè 14–11 epi li te pèdi premye match playoff 4A li devan Rabun Gap, 11–7."
+    },
+    {
+      "text": "The strongest record in the school over the last three years: 14–4, 15–2 and 15–1. The 2026 team was 15–0 and seeded third when it lost its 3A quarterfinal to Grace Christian of Raleigh, 1–0 in overtime.",
+      "of": "740a4801",
+      "at": [
+        "southlake-christian:record.seasonDetail[3].text"
+      ],
+      "t": "Pi bon fich nan lekòl la pandan twa dènye ane yo: 14–4, 15–2 ak 15–1. Ekip 2026 la te 15–0 epi li te twazyèm tèt de seri lè li te pèdi ka final 3A li devan Grace Christian nan Raleigh, 1–0 nan pwolongasyon."
+    },
+    {
+      "text": "Records of 18–16, 13–16 and 17–15 over the last three seasons. The Eagles won a first-round 3A game in 2024 (97–48 over Thales Academy of Apex) and in 2025 (75–58 over Carolina Day). They lost their 2026 first-round game to Asheville School by one point, 53–52.",
+      "of": "f9045632",
+      "at": [
+        "southlake-christian:record.seasonDetail[4].text"
+      ],
+      "t": "Fich 18–16, 13–16 ak 17–15 pandan twa dènye sezon yo. Eagles yo te genyen yon match premye tou 3A an 2024 (97–48 kont Thales Academy nan Apex) ak an 2025 (75–58 kont Carolina Day). Yo te pèdi match premye tou 2026 yo devan Asheville School ak yon sèl pwen, 53–52."
+    },
+    {
+      "text": "Runners-up at the 2020 NCISAA Division II meet, behind Forsyth Country Day.",
+      "of": "23f7a1b0",
+      "at": [
+        "southlake-christian:record.seasonDetail[5].text"
+      ],
+      "t": "Dezyèm plas nan konpetisyon NCISAA Division II 2020 a, dèyè Forsyth Country Day."
+    },
+    {
+      "text": "The fall 2026 team went 9–8, won two 3A playoff games and lost its quarterfinal 2–1 to the top seed, Concord Academy.",
+      "of": "fd5dccbf",
+      "at": [
+        "southlake-christian:record.seasonDetail[6].text"
+      ],
+      "t": "Ekip otòn 2026 la te fè 9–8, li te genyen de match playoff 3A epi li te pèdi ka final li 2–1 devan premye tèt de seri a, Concord Academy."
+    },
+    {
+      "text": "The fall 2026 team went 11–7 and lost a five-set first-round match at home to Concord Academy.",
+      "of": "24d0d8f2",
+      "at": [
+        "southlake-christian:record.seasonDetail[7].text"
+      ],
+      "t": "Ekip otòn 2026 la te fè 11–7 epi li te pèdi yon match premye tou senk sèt lakay li devan Concord Academy."
+    },
+    {
+      "text": "Five known college commitments across the classes of 2024–26 — two of them Division I, in baseball and boys lacrosse, and none Power 4.",
+      "of": "0d08abf5",
+      "at": [
+        "southlake-christian:pipeline.headline"
+      ],
+      "t": "Senk angajman inivèsitè nou konnen atravè klas 2024–26 yo — de ladan yo nan Division I, nan bezbòl ak kwòs gason, epi okenn Power 4."
+    },
+    {
+      "text": "Built from SouthLake’s varsity rosters and each college’s own roster; the school publishes no list of its college signees.",
+      "of": "139fa90b",
+      "at": [
+        "southlake-christian:pipeline.subhead"
+      ],
+      "t": "Bati apati lis jwè varsity SouthLake yo ak pwòp lis jwè chak kolèj; lekòl la pa pibliye okenn lis atlèt li ki siyen ak kolèj."
+    },
+    {
+      "text": "The two Division I commits are Nick Coggins (’24), a baseball outfielder at UNC Wilmington in the CAA, and Alex Ordoqui (’25), a lacrosse faceoff specialist at VMI in the Northeast Conference. There are no Power 4 commits in this window.",
+      "of": "0a289382",
+      "at": [
+        "southlake-christian:pipeline.funnelNote"
+      ],
+      "t": "De angajman Division I yo se Nick Coggins (’24), yon voltijè (outfielder) bezbòl nan UNC Wilmington nan CAA, ak Alex Ordoqui (’25), yon espesyalis faceoff nan kwòs nan VMI nan Northeast Conference. Pa gen angajman Power 4 nan peryòd sa a."
+    },
+    {
+      "text": "The other three went to Division II programs. Seth Moon (’24) went to Belmont Abbey for baseball, Andrija Brzovic (’24) to Southeastern Oklahoma State for basketball, and Hunter Tedder (’26) to Catawba for football. Wake Forest also lists Maddox Watson (’24) on its 2026–27 basketball roster, as a junior. He first appears on that roster two seasons after graduating, so he is not counted here. The school publishes no signing list, so the real count may be higher.",
+      "of": "877ee5ac",
+      "at": [
+        "southlake-christian:pipeline.realityCheck"
+      ],
+      "t": "Twa lòt yo ale nan pwogram Division II. Seth Moon (’24) ale nan Belmont Abbey pou bezbòl, Andrija Brzovic (’24) nan Southeastern Oklahoma State pou baskètbòl, epi Hunter Tedder (’26) nan Catawba pou foutbòl ameriken. Wake Forest bay Maddox Watson (’24) tou sou lis jwè baskètbòl 2026–27 li, kòm yon elèv twazyèm ane inivèsite. Li parèt sou lis sa a pou premye fwa de sezon apre li fin gradye, kidonk nou pa konte l isit la. Lekòl la pa pibliye okenn lis atlèt ki siyen, kidonk vrè kantite a ka pi wo."
+    },
+    {
+      "text": "Each row is the college the athlete went to out of SouthLake, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12.",
+      "of": "32e86915",
+      "at": [
+        "southlake-christian:pipeline.rosterNote"
+      ],
+      "t": "Chak liy se kolèj atlèt la te ale apre SouthLake, jan li parèt sou pwòp lis jwè kolèj sa a. P4 = SEC · Big Ten · ACC · Big 12."
+    },
+    {
+      "text": "Seven Eagles made the NCISAA All-State teams in 2025–26, and the school’s Athletic Hall of Fame added six members in 2026.",
+      "of": "0a190723",
+      "at": [
+        "southlake-christian:honors.headline"
+      ],
+      "t": "Sèt Eagles te antre nan ekip NCISAA All-State yo an 2025–26, epi Athletic Hall of Fame lekòl la te ajoute sis manm an 2026."
+    },
+    {
+      "text": "The school does not publish a list of alumni who went on to play professionally. Its honors are All-State picks, state champions and its own Hall of Fame.",
+      "of": "62773a14",
+      "at": [
+        "southlake-christian:honors.subhead"
+      ],
+      "t": "Lekòl la pa pibliye yon lis ansyen elèv ki vin jwe pwofesyonèl. Onè li yo se atlèt All-State, chanpyon eta ak pwòp Hall of Fame li."
+    },
+    {
+      "text": "NCISAA All-State, 2025–26",
+      "of": "2c300419",
+      "at": [
+        "southlake-christian:honors.honors[0].label"
+      ],
+      "t": "NCISAA All-State, 2025–26"
+    },
+    {
+      "text": "Evan Hogg in baseball, Kaeden Eddie in football, Anthony Alexanian and River Lewis in boys lacrosse, and Georgia Anderson in girls soccer. In track and field, Peyton Morrison made the team in the 300-meter hurdles (40.40) and Nolan Boovy in the high jump (6-02).",
+      "of": "56934e70",
+      "at": [
+        "southlake-christian:honors.honors[0].text"
+      ],
+      "t": "Evan Hogg nan bezbòl, Kaeden Eddie nan foutbòl ameriken, Anthony Alexanian ak River Lewis nan kwòs gason, ak Georgia Anderson nan foutbòl fi. Nan atletism, Peyton Morrison te antre nan ekip la nan kous 300 mèt obstak (40.40) ak Nolan Boovy nan so an wotè (6-02)."
+    },
+    {
+      "text": "NCISAA All-State, fall 2026",
+      "of": "9522f49c",
+      "at": [
+        "southlake-christian:honors.honors[1].label"
+      ],
+      "t": "NCISAA All-State, otòn 2026"
+    },
+    {
+      "text": "Carter Eberhart, Riley Falk and Preston Pruitt in football, Josias Stein in boys soccer and Belle Whalen in girls tennis.",
+      "of": "17a95fc2",
+      "at": [
+        "southlake-christian:honors.honors[1].text"
+      ],
+      "t": "Carter Eberhart, Riley Falk ak Preston Pruitt nan foutbòl ameriken, Josias Stein nan foutbòl gason ak Belle Whalen nan tenis fi."
+    },
+    {
+      "text": "NCISAA All-State, 2023–24 and 2024–25",
+      "of": "317971ec",
+      "at": [
+        "southlake-christian:honors.honors[2].label"
+      ],
+      "t": "NCISAA All-State, 2023–24 ak 2024–25"
+    },
+    {
+      "text": "Boys lacrosse had six picks over the two years: Alex Ordoqui and Anthony Alexanian in 2024, then Ordoqui, Christian McConnell, Jacob Hondros and Quentin Pugh in 2025. Hunter Tedder and Power Mba made the 2024 football team. Girls soccer had Myla Roberts in 2024 and Bella Stone in 2025. The other picks were Braxton Hill in golf, Kaden Simpson in wrestling, Nolan Boovy in the high jump and Lucy Brown in swimming.",
+      "of": "4952fe43",
+      "at": [
+        "southlake-christian:honors.honors[2].text"
+      ],
+      "t": "Kwòs gason te gen sis atlèt chwazi pandan de ane yo: Alex Ordoqui ak Anthony Alexanian an 2024, apre sa Ordoqui, Christian McConnell, Jacob Hondros ak Quentin Pugh an 2025. Hunter Tedder ak Power Mba te antre nan ekip foutbòl ameriken 2024 la. Foutbòl fi te gen Myla Roberts an 2024 ak Bella Stone an 2025. Lòt atlèt yo chwazi yo se te Braxton Hill nan gòlf, Kaden Simpson nan lit, Nolan Boovy nan so an wotè ak Lucy Brown nan natasyon."
+    },
+    {
+      "text": "Individual state champions in wrestling",
+      "of": "78e87531",
+      "at": [
+        "southlake-christian:honors.honors[3].label"
+      ],
+      "t": "Chanpyon eta endividyèl nan lit"
+    },
+    {
+      "text": "Hamilton Hewitt (’15) won four state titles in a row from 2012 to 2015, the first SouthLake wrestler to do so. The NCISAA’s results also show Harrison Helms and Hunter Allen as champions in 2016, and Tristan Black, Gideon Nelson and Roman Rubrecht in 2017.",
+      "of": "8a7d86e3",
+      "at": [
+        "southlake-christian:honors.honors[3].text"
+      ],
+      "t": "Hamilton Hewitt (’15) te genyen kat tit eta youn dèyè lòt depi 2012 rive 2015, premye litè SouthLake ki fè sa. Rezilta NCISAA yo montre tou Harrison Helms ak Hunter Allen kòm chanpyon an 2016, epi Tristan Black, Gideon Nelson ak Roman Rubrecht an 2017."
+    },
+    {
+      "text": "Athletic Hall of Fame, Class of 2026",
+      "of": "506ec68d",
+      "at": [
+        "southlake-christian:honors.honors[4].label"
+      ],
+      "t": "Athletic Hall of Fame, Klas 2026"
+    },
+    {
+      "text": "Six inductees. Hamilton Hewitt (’15) is the four-time wrestling champion. Josh Haney (’18) is the school’s all-time leader in base hits and played baseball at UNC Charlotte and Liberty. Kennedy (Smith) Dorta (’19) had more than 1,600 kills in volleyball and played at Wofford. Madison Monroe is the boys basketball program’s all-time leading scorer. John Baker (’14) ran cross country, swam and signed with Gardner-Webb. Rich Davis coached the first Middle School basketball team in 2001 and kept the scorebook from 2006 to 2020.",
+      "of": "ba04b5fd",
+      "at": [
+        "southlake-christian:honors.honors[4].text"
+      ],
+      "t": "Sis nouvo manm. Hamilton Hewitt (’15) se kat fwa chanpyon nan lit. Josh Haney (’18) se moun ki gen plis kou reyisi (hits) nan istwa bezbòl lekòl la, epi li te jwe bezbòl nan UNC Charlotte ak Liberty. Kennedy (Smith) Dorta (’19) te fè plis pase 1,600 kou ki make pwen (kills) nan volebòl epi li te jwe nan Wofford. Madison Monroe se moun ki make plis pwen nan istwa pwogram baskètbòl gason an. John Baker (’14) te fè kous kwaze ak natasyon epi li te siyen ak Gardner-Webb. Rich Davis te antrene premye ekip baskètbòl Middle School la an 2001 epi li te kenbe kaye pwen yo depi 2006 rive 2020."
+    },
+    {
+      "text": "School honor",
+      "of": "511c2519",
+      "at": [
+        "southlake-christian:honors.honors[4].tag"
+      ],
+      "t": "Onè lekòl la"
+    },
+    {
+      "text": "Alumni in college basketball",
+      "of": "d41db806",
+      "at": [
+        "southlake-christian:honors.honors[5].label"
+      ],
+      "t": "Ansyen elèv nan baskètbòl inivèsitè"
+    },
+    {
+      "text": "Micah Handlogten (’22), a 7-foot-1 center, played at Marshall and then Florida. Florida’s player page says he gave up a redshirt year in 2025 to help the team on its run to the national title.",
+      "of": "bf67895b",
+      "at": [
+        "southlake-christian:honors.honors[5].text"
+      ],
+      "t": "Micah Handlogten (’22), yon sant 7-foot-1, te jwe nan Marshall epi apre sa nan Florida. Paj jwè Florida a di li te bay legen yon ane redshirt an 2025 pou ede ekip la sou chemen li nan direksyon tit nasyonal la."
+    },
+    {
+      "text": "Class of 2022",
+      "of": "35fd3fd6",
+      "at": [
+        "southlake-christian:honors.honors[5].tag"
+      ],
+      "t": "Klas 2022"
+    },
+    {
+      "text": "Team titles and finals",
+      "of": "5cd6ba73",
+      "at": [
+        "southlake-christian:honors.honors[6].label"
+      ],
+      "t": "Tit ak final an ekip"
+    },
+    {
+      "text": "State champions in football (2017) and boys lacrosse (2018, 2019). State runners-up in football (2019), girls swimming (2020) and baseball (2022). The school dates its first state title, in volleyball, to 2010.",
+      "of": "b0535549",
+      "at": [
+        "southlake-christian:honors.honors[6].text"
+      ],
+      "t": "Chanpyon eta nan foutbòl ameriken (2017) ak kwòs gason (2018, 2019). Dezyèm plas eta nan foutbòl ameriken (2019), natasyon fi (2020) ak bezbòl (2022). Lekòl la bay 2010 kòm dat premye tit eta li, nan volebòl."
+    },
+    {
+      "text": "NCISAA, team",
+      "of": "552d985d",
+      "at": [
+        "southlake-christian:honors.honors[6].tag"
+      ],
+      "t": "NCISAA, ekip"
+    },
+    {
+      "text": "Rodney Monroe, the 1991 ACC Player of the Year at NC State, was hired to coach boys basketball in 2011 and is the head coach today.",
+      "of": "1f8fed3d",
+      "at": [
+        "southlake-christian:coaching.headline"
+      ],
+      "t": "Yo te anboche Rodney Monroe, ACC Player of the Year 1991 nan NC State, pou antrene baskètbòl gason an 2011, epi se li ki antrenè prensipal jodi a."
+    },
+    {
+      "text": "Athletic Director: Joe Haney. Associate Athletic Director: Nathaniel McBride. Assistant Athletic Director: Lisa Stegall. The school names a head coach for nearly every team.",
+      "of": "362a3c79",
+      "at": [
+        "southlake-christian:coaching.subhead"
+      ],
+      "t": "Direktè Atletik: Joe Haney. Direktè Atletik Asosye: Nathaniel McBride. Direktè Atletik Adjwen: Lisa Stegall. Lekòl la nonmen yon antrenè prensipal pou prèske chak ekip."
+    },
+    {
+      "text": "The pedigree hire · Boys Basketball, hired 2011",
+      "of": "39f1523a",
+      "at": [
+        "southlake-christian:coaching.featured[0].kicker"
+      ],
+      "t": "Anbochaj ak pedigri a · Baskètbòl Gason, anboche 2011"
+    },
+    {
+      "text": "1991",
+      "of": "94444b79",
+      "at": [
+        "southlake-christian:coaching.featured[0].stats[0].value"
+      ],
+      "t": "1991"
+    },
+    {
+      "text": "ACC Player of the Year at NC State",
+      "of": "1a6c813d",
+      "at": [
+        "southlake-christian:coaching.featured[0].stats[0].label"
+      ],
+      "t": "ACC Player of the Year nan NC State"
+    },
+    {
+      "text": "2,551",
+      "of": "e3eb6b54",
+      "at": [
+        "southlake-christian:coaching.featured[0].stats[1].value"
+      ],
+      "t": "2,551"
+    },
+    {
+      "text": "career points at NC State",
+      "of": "0c213273",
+      "at": [
+        "southlake-christian:coaching.featured[0].stats[1].label"
+      ],
+      "t": "pwen nan karyè li nan NC State"
+    },
+    {
+      "text": "48–47",
+      "of": "ac4875a3",
+      "at": [
+        "southlake-christian:coaching.featured[0].stats[2].value"
+      ],
+      "t": "48–47"
+    },
+    {
+      "text": "SouthLake’s record, 2023–24 to 2025–26",
+      "of": "e9cc3633",
+      "at": [
+        "southlake-christian:coaching.featured[0].stats[2].label"
+      ],
+      "t": "fich SouthLake, 2023–24 rive 2025–26"
+    },
+    {
+      "text": "Monroe averaged 27 points a game as a senior at NC State and broke David Thompson’s school scoring record. The Charlotte Observer reported his hiring here in May 2011, and the school lists him as varsity head coach today. Wake Forest’s and Florida’s player pages for two SouthLake graduates both name him as their high school coach.",
+      "of": "a9c37aaf",
+      "at": [
+        "southlake-christian:coaching.featured[0].detail"
+      ],
+      "t": "Monroe te fè yon mwayèn 27 pwen pa match nan dènye ane li nan NC State epi li te kraze rekò pwen David Thompson nan lekòl la. The Charlotte Observer te rapòte anbochaj li isit la an me 2011, epi lekòl la bay li kòm antrenè prensipal varsity jodi a. Paj jwè Wake Forest ak Florida pou de ansyen elèv SouthLake toude nonmen l kòm antrenè yo nan lekòl segondè."
+    },
+    {
+      "text": "hired 2011",
+      "of": "c97d2c93",
+      "at": [
+        "southlake-christian:coaching.tenure[0].since"
+      ],
+      "t": "anboche 2011"
+    },
+    {
+      "text": "Boys Lacrosse · Girls Lacrosse",
+      "of": "1e7bd7d4",
+      "at": [
+        "southlake-christian:coaching.tenure[2].role"
+      ],
+      "t": "Kwòs Gason · Kwòs Fi"
+    },
+    {
+      "text": "Cross Country · Track & Field",
+      "of": "437b260d",
+      "at": [
+        "southlake-christian:coaching.tenure[8].role"
+      ],
+      "t": "Kous Kwaze · Atletism"
+    },
+    {
+      "text": "Boys Golf · Girls Golf",
+      "of": "cc81755c",
+      "at": [
+        "southlake-christian:coaching.tenure[9].role"
+      ],
+      "t": "Gòlf Gason · Gòlf Fi"
+    },
+    {
+      "text": "Cheerleading",
+      "of": "9f6af880",
+      "at": [
+        "southlake-christian:coaching.tenure[14].role"
+      ],
+      "t": "Cheerleading"
+    },
+    {
+      "text": "Three coaches lead two varsity teams each: Brian McCarthy in boys and girls lacrosse, Jeff Metzler in cross country and track, and John Gary in boys and girls golf. Michael Causey, now the baseball coach, also coached Middle School wrestling in the years of four-time state champion Hamilton Hewitt (’15). The school’s softball page names no head coach. The school does not publish coach bios, career records or years of service, so ask the athletic office about a coach’s background.",
+      "of": "8e05c311",
+      "at": [
+        "southlake-christian:coaching.worthKnowing"
+      ],
+      "t": "Twa antrenè chak dirije de ekip varsity: Brian McCarthy nan kwòs gason ak fi, Jeff Metzler nan kous kwaze ak atletism, epi John Gary nan gòlf gason ak fi. Michael Causey, ki se antrenè bezbòl la kounye a, te antrene lit Middle School tou nan ane Hamilton Hewitt (’15), ki te kat fwa chanpyon eta. Paj softball lekòl la pa nonmen okenn antrenè prensipal. Lekòl la pa pibliye byografi antrenè yo, fich karyè yo ni konbyen ane yo gen nan sèvis, kidonk mande biwo atletik la sou eksperyans yon antrenè."
+    },
+    {
+      "text": "Most teams play on campus, at Wilcox Gym, Eagles Stadium and Eagle Park. Golf, swimming, tennis and softball use venues nearby.",
+      "of": "5fb11ac3",
+      "at": [
+        "southlake-christian:facilities.headline"
+      ],
+      "t": "Pifò ekip yo jwe sou kanpis la, nan Wilcox Gym, Eagles Stadium ak Eagle Park. Gòlf, natasyon, tenis ak softball sèvi ak lòt kote ki toupre."
+    },
+    {
+      "text": "The campus also has a field house with a weight room and training rooms, a turf field and a cross-country course. The school does not give sizes, seating or build dates.",
+      "of": "5c857d03",
+      "at": [
+        "southlake-christian:facilities.subhead"
+      ],
+      "t": "Kanpis la gen tou yon field house (batiman espò) ak yon sal pwa epi sal antrènman, yon teren gazon sentetik ak yon wout pou kous kwaze. Lekòl la pa bay gwosè, kantite plas chita ni dat konstriksyon."
+    },
+    {
+      "text": "13820 Hagers Ferry Road, Huntersville. Home to basketball, baseball, lacrosse, soccer, volleyball, wrestling, cross country and track & field.",
+      "of": "f983797f",
+      "at": [
+        "southlake-christian:facilities.venues[0].detail"
+      ],
+      "t": "13820 Hagers Ferry Road, Huntersville. Se la yo jwe baskètbòl, bezbòl, kwòs, foutbòl, volebòl, lit, kous kwaze ak atletism."
+    },
+    {
+      "text": "Home court for basketball and volleyball. Schedules also call the building the SouthLake Wilcox Center.",
+      "of": "f582b696",
+      "at": [
+        "southlake-christian:facilities.venues[1].detail"
+      ],
+      "t": "Teren lakay pou baskètbòl ak volebòl. Orè yo rele batiman an SouthLake Wilcox Center tou."
+    },
+    {
+      "text": "On campus, with weightlifting, classroom and training rooms.",
+      "of": "fc17308c",
+      "at": [
+        "southlake-christian:facilities.venues[2].detail"
+      ],
+      "t": "Sou kanpis la, ak sal pou leve pwa, sal klas ak sal antrènman."
+    },
+    {
+      "text": "On campus, for soccer, lacrosse and football. The field is fairly new, though the school does not say when it opened.",
+      "of": "4f6493c4",
+      "at": [
+        "southlake-christian:facilities.venues[3].detail"
+      ],
+      "t": "Sou kanpis la, pou foutbòl, kwòs ak foutbòl ameriken. Teren an ase nèf, men lekòl la pa di ki lè li te louvri."
+    },
+    {
+      "text": "Home football games.",
+      "of": "5cd1b392",
+      "at": [
+        "southlake-christian:facilities.venues[4].detail"
+      ],
+      "t": "Match foutbòl ameriken lakay."
+    },
+    {
+      "text": "Home baseball games.",
+      "of": "f046d9f1",
+      "at": [
+        "southlake-christian:facilities.venues[5].detail"
+      ],
+      "t": "Match bezbòl lakay."
+    },
+    {
+      "text": "Stanley. Home course for varsity golf.",
+      "of": "3334d342",
+      "at": [
+        "southlake-christian:facilities.venues[6].detail"
+      ],
+      "t": "Stanley. Teren lakay pou gòlf varsity."
+    },
+    {
+      "text": "Huntersville. The swim team’s home pool, where it hosts the SLCA Invitational.",
+      "of": "d0ebd4b6",
+      "at": [
+        "southlake-christian:facilities.venues[7].detail"
+      ],
+      "t": "Huntersville. Pisin lakay ekip natasyon an, kote li resevwa SLCA Invitational la."
+    },
+    {
+      "text": "Charlotte. Home courts for varsity tennis.",
+      "of": "3d84a568",
+      "at": [
+        "southlake-christian:facilities.venues[8].detail"
+      ],
+      "t": "Charlotte. Teren lakay pou tenis varsity."
+    },
+    {
+      "text": "Cornelius. Home field for varsity softball.",
+      "of": "f1593f50",
+      "at": [
+        "southlake-christian:facilities.venues[9].detail"
+      ],
+      "t": "Cornelius. Teren lakay pou softball varsity."
+    },
+    {
+      "text": "Athletic trainer",
+      "of": "992cfbfc",
+      "at": [
+        "southlake-christian:facilities.care[0].label"
+      ],
+      "t": "Antrenè Swen Atletik"
+    },
+    {
+      "text": "Sarah (Brown) Whitt is the school’s athletic trainer. The school does not name a team physician.",
+      "of": "26f1f947",
+      "at": [
+        "southlake-christian:facilities.care[0].text"
+      ],
+      "t": "Sarah (Brown) Whitt se antrenè swen atletik lekòl la. Lekòl la pa nonmen yon doktè ekip."
+    },
+    {
+      "text": "Forms before the first practice",
+      "of": "520ab903",
+      "at": [
+        "southlake-christian:facilities.care[1].label"
+      ],
+      "t": "Fòm anvan premye antrènman an"
+    },
+    {
+      "text": "A sports physical, a consent-to-treat form, a concussion form and the NCISAA consent form. Parents file them online through DragonFly Max. An athlete held out for an illness or injury needs a doctor’s release to return.",
+      "of": "35b1e273",
+      "at": [
+        "southlake-christian:facilities.care[1].text"
+      ],
+      "t": "Yon egzamen medikal pou espò, yon fòm konsantman pou tretman, yon fòm sou konmosyon serebral ak fòm konsantman NCISAA a. Paran yo depoze yo sou entènèt atravè DragonFly Max. Yon atlèt yo mete sou kote poutèt yon maladi oswa yon blesi bezwen yon otorizasyon doktè pou l retounen."
+    },
+    {
+      "text": "Health insurance",
+      "of": "3e4feedf",
+      "at": [
+        "southlake-christian:facilities.care[2].label"
+      ],
+      "t": "Asirans sante"
+    },
+    {
+      "text": "Every athlete must be covered by health insurance. The handbook says the school takes on no financial responsibility for injuries.",
+      "of": "a9ebb6c3",
+      "at": [
+        "southlake-christian:facilities.care[2].text"
+      ],
+      "t": "Chak atlèt dwe gen yon asirans sante ki kouvri l. Manyèl la di lekòl la pa pran okenn responsablite finansye pou blesi."
+    },
+    {
+      "text": "Participation fee",
+      "of": "7ffbde5a",
+      "at": [
+        "southlake-christian:facilities.care[3].label"
+      ],
+      "t": "Frè patisipasyon"
+    },
+    {
+      "text": "Athletes pay one athletic participation fee per school year, however many sports they play. The handbook does not give the amount.",
+      "of": "82c539c1",
+      "at": [
+        "southlake-christian:facilities.care[3].text"
+      ],
+      "t": "Atlèt yo peye yon sèl frè patisipasyon atletik pou chak ane lekòl, kèlkeswa kantite espò yo jwe. Manyèl la pa bay montan an."
+    },
+    {
+      "text": "Athletes need a 75% average across their courses and no failing grade. Grades are checked at 6, 12 and 18 weeks. A student on probation may practice but may not play or travel.",
+      "of": "ca5177e1",
+      "at": [
+        "southlake-christian:facilities.care[4].text"
+      ],
+      "t": "Atlèt yo bezwen yon mwayèn 75% nan tout kou yo epi okenn nòt echèk. Yo verifye nòt yo nan 6, 12 ak 18 semèn. Yon elèv ki an pwobasyon ka fè antrènman men li pa ka jwe ni vwayaje."
+    },
+    {
+      "text": "Attendance",
+      "of": "b54acc62",
+      "at": [
+        "southlake-christian:facilities.care[5].label"
+      ],
+      "t": "Prezans"
+    },
+    {
+      "text": "An athlete must be in class by 11:30 a.m. to practice or play that day.",
+      "of": "7d7eb374",
+      "at": [
+        "southlake-christian:facilities.care[5].text"
+      ],
+      "t": "Yon atlèt dwe nan klas pa pita pase 11:30 a.m. pou l fè antrènman oswa jwe jou sa a."
+    },
+    {
+      "text": "Playing time",
+      "of": "a692d8de",
+      "at": [
+        "southlake-christian:facilities.care[6].label"
+      ],
+      "t": "Tan jwe"
+    },
+    {
+      "text": "Middle School coaches try to play every athlete in every game. JV coaches substitute as much as they can. On varsity, playing time is the head coach’s call.",
+      "of": "f743748c",
+      "at": [
+        "southlake-christian:facilities.care[6].text"
+      ],
+      "t": "Antrenè Middle School yo eseye fè chak atlèt jwe nan chak match. Antrenè JV yo fè chanjman jwè otan yo kapab. Nan varsity, se antrenè prensipal la ki deside sou tan jwe."
+    },
+    {
+      "text": "Homeschool students",
+      "of": "02e8b832",
+      "at": [
+        "southlake-christian:facilities.care[7].label"
+      ],
+      "t": "Elèv ki fè lekòl lakay"
+    },
+    {
+      "text": "The NCISAA lets homeschool students play varsity football only, and the Metrolina Athletic Conference does not allow them. Homeschool students in grades 6–8 may join Middle School teams that play outside that conference.",
+      "of": "ea33b181",
+      "at": [
+        "southlake-christian:facilities.care[7].text"
+      ],
+      "t": "NCISAA kite elèv ki fè lekòl lakay jwe foutbòl ameriken varsity sèlman, epi Metrolina Athletic Conference pa aksepte yo. Elèv ki fè lekòl lakay nan klas 6–8 ka antre nan ekip Middle School ki jwe andeyò konferans sa a."
+    },
+    {
+      "text": "Eagle Club",
+      "of": "e2c300d5",
+      "at": [
+        "southlake-christian:facilities.care[8].label"
+      ],
+      "t": "Eagle Club"
+    },
+    {
+      "text": "The parent booster club. Memberships for 2026–27 run from $50 for young alumni to $750, and most include season passes to home games.",
+      "of": "aed65373",
+      "at": [
+        "southlake-christian:facilities.care[8].text"
+      ],
+      "t": "Klib paran ki sipòte espò yo. Manm yo peye depi $50 pou jèn ansyen elèv rive nan $750 pou 2026–27, epi pifò abònman yo gen ladan kat sezon pou match lakay yo."
+    },
+    {
+      "text": "Ask the athletic office about practice space, seating and the trainer’s hours.",
+      "of": "171d89e4",
+      "at": [
+        "southlake-christian:facilities.careNote"
+      ],
+      "t": "Mande biwo atletik la sou espas antrènman, plas chita ak orè antrenè swen atletik la."
     },
     {
       "text": "7 sports across 10 season-teams, with no skill-based cuts. The school says that if a student wants to play one of its sports, it creates that opportunity.",

@@ -66,6 +66,7 @@
         "carmel-christian:offered.seasons[0].name",
         "hickory-grove-christian:offered.seasons[0].name",
         "gaston-day:offered.seasons[0].name",
+        "southlake-christian:offered.seasons[0].name",
         "trinity-episcopal:offered.seasons[0].name",
         "charlotte-prep:offered.seasons[0].name"
       ]
@@ -78,7 +79,8 @@
         "providence-day:offered.seasons[1].note",
         "providence-day:offered.seasons[2].note",
         "charlotte-latin:offered.seasons[0].note",
-        "charlotte-latin:offered.seasons[2].note"
+        "charlotte-latin:offered.seasons[2].note",
+        "southlake-christian:offered.seasons[2].note"
       ]
     },
     {
@@ -96,6 +98,7 @@
         "carmel-christian:offered.seasons[1].name",
         "hickory-grove-christian:offered.seasons[1].name",
         "gaston-day:offered.seasons[1].name",
+        "southlake-christian:offered.seasons[1].name",
         "trinity-episcopal:offered.seasons[1].name",
         "charlotte-prep:offered.seasons[1].name"
       ]
@@ -115,6 +118,7 @@
         "carmel-christian:offered.seasons[2].name",
         "hickory-grove-christian:offered.seasons[2].name",
         "gaston-day:offered.seasons[2].name",
+        "southlake-christian:offered.seasons[2].name",
         "trinity-episcopal:offered.seasons[2].name",
         "charlotte-prep:offered.seasons[2].name"
       ]
@@ -244,7 +248,8 @@
         "davidson-day:pipeline.funnel[0].label",
         "carmel-christian:pipeline.funnel[0].label",
         "hickory-grove-christian:pipeline.funnel[0].label",
-        "gaston-day:pipeline.funnel[0].label"
+        "gaston-day:pipeline.funnel[0].label",
+        "southlake-christian:pipeline.funnel[0].label"
       ]
     },
     {
@@ -269,7 +274,8 @@
         "davidson-day:pipeline.funnel[1].label",
         "carmel-christian:pipeline.funnel[1].label",
         "hickory-grove-christian:pipeline.funnel[1].label",
-        "gaston-day:pipeline.funnel[1].label"
+        "gaston-day:pipeline.funnel[1].label",
+        "southlake-christian:pipeline.funnel[1].label"
       ]
     },
     {
@@ -283,7 +289,8 @@
         "cannon:pipeline.funnel[1].hint",
         "covenant-day:pipeline.funnel[1].hint",
         "davidson-day:pipeline.funnel[1].hint",
-        "gaston-day:pipeline.funnel[1].hint"
+        "gaston-day:pipeline.funnel[1].hint",
+        "southlake-christian:pipeline.funnel[1].hint"
       ]
     },
     {
@@ -299,7 +306,8 @@
         "davidson-day:pipeline.funnel[2].label",
         "carmel-christian:pipeline.funnel[2].label",
         "hickory-grove-christian:pipeline.funnel[2].label",
-        "gaston-day:pipeline.funnel[2].label"
+        "gaston-day:pipeline.funnel[2].label",
+        "southlake-christian:pipeline.funnel[2].label"
       ]
     },
     {
@@ -313,7 +321,8 @@
         "davidson-day:pipeline.funnel[2].hint",
         "carmel-christian:pipeline.funnel[2].hint",
         "hickory-grove-christian:pipeline.funnel[2].hint",
-        "gaston-day:pipeline.funnel[2].hint"
+        "gaston-day:pipeline.funnel[2].hint",
+        "southlake-christian:pipeline.funnel[2].hint"
       ]
     },
     {
@@ -419,7 +428,9 @@
         "covenant-day:pipeline.roster[13].sport",
         "covenant-day:pipeline.roster[14].sport",
         "hickory-grove-christian:pipeline.roster[5].sport",
-        "hickory-grove-christian:coaching.tenure[0].role"
+        "hickory-grove-christian:coaching.tenure[0].role",
+        "southlake-christian:pipeline.roster[0].sport",
+        "southlake-christian:coaching.tenure[3].role"
       ]
     },
     {
@@ -439,7 +450,8 @@
         "charlotte-country-day:pipeline.roster[16].sport",
         "charlotte-country-day:pipeline.roster[42].sport",
         "davidson-day:pipeline.roster[2].sport",
-        "davidson-day:pipeline.roster[13].sport"
+        "davidson-day:pipeline.roster[13].sport",
+        "southlake-christian:coaching.tenure[4].role"
       ]
     },
     {
@@ -480,7 +492,8 @@
         "cannon:pipeline.roster[2].sport",
         "cannon:pipeline.roster[27].sport",
         "davidson-day:pipeline.roster[10].sport",
-        "gaston-day:pipeline.roster[3].sport"
+        "gaston-day:pipeline.roster[3].sport",
+        "southlake-christian:coaching.tenure[10].role"
       ]
     },
     {
@@ -507,7 +520,8 @@
         "cannon:pipeline.roster[23].sport",
         "cannon:pipeline.roster[24].sport",
         "cannon:coaching.tenure[2].role",
-        "hickory-grove-christian:coaching.tenure[2].role"
+        "hickory-grove-christian:coaching.tenure[2].role",
+        "southlake-christian:coaching.tenure[6].role"
       ]
     },
     {
@@ -567,7 +581,8 @@
         "cannon:pipeline.roster[17].sport",
         "cannon:pipeline.roster[21].sport",
         "cannon:pipeline.roster[22].sport",
-        "cannon:pipeline.roster[28].sport"
+        "cannon:pipeline.roster[28].sport",
+        "southlake-christian:pipeline.roster[1].sport"
       ]
     },
     {
@@ -602,7 +617,9 @@
         "davidson-day:pipeline.roster[17].sport",
         "davidson-day:pipeline.roster[18].sport",
         "hickory-grove-christian:coaching.tenure[1].role",
-        "gaston-day:pipeline.roster[0].sport"
+        "gaston-day:pipeline.roster[0].sport",
+        "southlake-christian:pipeline.roster[4].sport",
+        "southlake-christian:coaching.tenure[0].role"
       ]
     },
     {
@@ -625,7 +642,8 @@
         "davidson-day:pipeline.roster[12].sport",
         "carmel-christian:pipeline.roster[17].sport",
         "gaston-day:pipeline.roster[1].sport",
-        "gaston-day:pipeline.roster[2].sport"
+        "gaston-day:pipeline.roster[2].sport",
+        "southlake-christian:coaching.tenure[7].role"
       ]
     },
     {
@@ -684,7 +702,10 @@
         "hickory-grove-christian:pipeline.roster[2].sport",
         "hickory-grove-christian:pipeline.roster[3].sport",
         "hickory-grove-christian:pipeline.roster[4].sport",
-        "hickory-grove-christian:pipeline.roster[6].sport"
+        "hickory-grove-christian:pipeline.roster[6].sport",
+        "southlake-christian:pipeline.roster[2].sport",
+        "southlake-christian:pipeline.roster[3].sport",
+        "southlake-christian:coaching.tenure[1].role"
       ]
     },
     {
@@ -722,7 +743,8 @@
         "davidson-day:pipeline.roster[16].sport",
         "davidson-day:pipeline.roster[19].sport",
         "davidson-day:pipeline.roster[20].sport",
-        "hickory-grove-christian:coaching.tenure[6].role"
+        "hickory-grove-christian:coaching.tenure[6].role",
+        "southlake-christian:coaching.tenure[5].role"
       ]
     },
     {
@@ -771,7 +793,8 @@
       "at": [
         "providence-day:pipeline.roster[57].sport",
         "providence-day:pipeline.roster[58].sport",
-        "providence-day:pipeline.roster[73].sport"
+        "providence-day:pipeline.roster[73].sport",
+        "southlake-christian:coaching.tenure[11].role"
       ]
     },
     {
@@ -787,7 +810,8 @@
       "of": "ac0f4957",
       "at": [
         "providence-day:pipeline.roster[85].sport",
-        "charlotte-country-day:coaching.tenure[1].role"
+        "charlotte-country-day:coaching.tenure[1].role",
+        "southlake-christian:coaching.tenure[12].role"
       ]
     },
     {
@@ -1833,7 +1857,8 @@
         "charlotte-latin:pipeline.roster[4].sport",
         "charlotte-latin:pipeline.roster[8].sport",
         "charlotte-christian:pipeline.roster[33].sport",
-        "charlotte-country-day:pipeline.roster[12].sport"
+        "charlotte-country-day:pipeline.roster[12].sport",
+        "southlake-christian:coaching.tenure[13].role"
       ]
     },
     {
@@ -2000,7 +2025,10 @@
         "covenant-day:honors.honors[1].tag",
         "covenant-day:honors.honors[3].tag",
         "davidson-day:honors.honors[1].tag",
-        "davidson-day:honors.honors[3].tag"
+        "davidson-day:honors.honors[3].tag",
+        "southlake-christian:honors.honors[0].tag",
+        "southlake-christian:honors.honors[1].tag",
+        "southlake-christian:honors.honors[2].tag"
       ]
     },
     {
@@ -2545,7 +2573,8 @@
         "charlotte-christian:offered.seasons[2].note",
         "charlotte-country-day:offered.seasons[0].note",
         "charlotte-country-day:offered.seasons[2].note",
-        "cannon:offered.seasons[2].note"
+        "cannon:offered.seasons[2].note",
+        "southlake-christian:offered.seasons[0].note"
       ]
     },
     {
@@ -2663,7 +2692,8 @@
         "davidson-day:pipeline.funnel[0].hint",
         "carmel-christian:pipeline.funnel[0].hint",
         "hickory-grove-christian:pipeline.funnel[0].hint",
-        "gaston-day:pipeline.funnel[0].hint"
+        "gaston-day:pipeline.funnel[0].hint",
+        "southlake-christian:pipeline.funnel[0].hint"
       ]
     },
     {
@@ -4913,7 +4943,8 @@
       "of": "75c581c6",
       "at": [
         "cannon:offered.seasons[1].note",
-        "davidson-day:offered.seasons[1].note"
+        "davidson-day:offered.seasons[1].note",
+        "southlake-christian:offered.seasons[1].note"
       ]
     },
     {
@@ -7022,7 +7053,8 @@
       "t": "Metrolina Athletic Conference",
       "of": "c7aa424a",
       "at": [
-        "hickory-grove-christian:offered.stats[3].label"
+        "hickory-grove-christian:offered.stats[3].label",
+        "southlake-christian:offered.stats[3].label"
       ]
     },
     {
@@ -7178,7 +7210,8 @@
       "at": [
         "hickory-grove-christian:honors.honors[0].tag",
         "hickory-grove-christian:honors.honors[1].tag",
-        "hickory-grove-christian:honors.honors[2].tag"
+        "hickory-grove-christian:honors.honors[2].tag",
+        "southlake-christian:honors.honors[3].tag"
       ]
     },
     {
@@ -7255,7 +7288,21 @@
         "hickory-grove-christian:coaching.tenure[4].since",
         "hickory-grove-christian:coaching.tenure[5].since",
         "hickory-grove-christian:coaching.tenure[6].since",
-        "hickory-grove-christian:coaching.tenure[7].since"
+        "hickory-grove-christian:coaching.tenure[7].since",
+        "southlake-christian:coaching.tenure[1].since",
+        "southlake-christian:coaching.tenure[2].since",
+        "southlake-christian:coaching.tenure[3].since",
+        "southlake-christian:coaching.tenure[4].since",
+        "southlake-christian:coaching.tenure[5].since",
+        "southlake-christian:coaching.tenure[6].since",
+        "southlake-christian:coaching.tenure[7].since",
+        "southlake-christian:coaching.tenure[8].since",
+        "southlake-christian:coaching.tenure[9].since",
+        "southlake-christian:coaching.tenure[10].since",
+        "southlake-christian:coaching.tenure[11].since",
+        "southlake-christian:coaching.tenure[12].since",
+        "southlake-christian:coaching.tenure[13].since",
+        "southlake-christian:coaching.tenure[14].since"
       ]
     },
     {
@@ -7669,7 +7716,8 @@
       "t": "Requisitos de participación",
       "of": "6febc86e",
       "at": [
-        "gaston-day:facilities.care[2].label"
+        "gaston-day:facilities.care[2].label",
+        "southlake-christian:facilities.care[4].label"
       ]
     },
     {
@@ -7698,6 +7746,650 @@
       "of": "156fc766",
       "at": [
         "gaston-day:facilities.careNote"
+      ]
+    },
+    {
+      "t": "22 equipos varsity en 14 deportes, con equipos de JV y Middle School por debajo: 40 equipos en total.",
+      "of": "c760d325",
+      "at": [
+        "southlake-christian:offered.headline"
+      ]
+    },
+    {
+      "t": "Los Eagles juegan en la NCISAA, la asociación de escuelas privadas del estado, y en la Metrolina Athletic Conference. Pueden jugar los estudiantes de los grados 7–12, y los de sexto grado pueden entrar en algunos equipos.",
+      "of": "5a252ae4",
+      "at": [
+        "southlake-christian:offered.subhead"
+      ]
+    },
+    {
+      "t": "equipos varsity",
+      "of": "dbf92883",
+      "at": [
+        "southlake-christian:offered.stats[0].label"
+      ]
+    },
+    {
+      "t": "equipos entre varsity, JV y Middle School",
+      "of": "319cdd0e",
+      "at": [
+        "southlake-christian:offered.stats[1].label"
+      ]
+    },
+    {
+      "t": "grados que pueden jugar, con alumnos de 6.º grado en algunos deportes",
+      "of": "56eac05b",
+      "at": [
+        "southlake-christian:offered.stats[2].label"
+      ]
+    },
+    {
+      "t": "Los equipos y niveles proceden del Athletic Handbook 2026–27. El manual añade que cada equipo depende de que se apunten suficientes estudiantes. Una fila marcada B & G son dos equipos en cada nivel indicado, uno masculino y uno femenino. El equipo de cheer aparece aquí una sola vez, y el sitio de la escuela lo muestra tanto en otoño como en invierno. Middle School tiene dos equipos de baloncesto masculino, Blue y Gold. La plantilla varsity de béisbol incluye jugadores de Davidson Day School, y ese equipo juega en el cuadro 4A de la NCISAA. El fútbol americano y el lacrosse juegan en División II.",
+      "of": "8b79379c",
+      "at": [
+        "southlake-christian:offered.footnote"
+      ]
+    },
+    {
+      "t": "Campeones estatales de la NCISAA en fútbol americano en 2017 y en lacrosse masculino en 2018 y 2019.",
+      "of": "a36f3af2",
+      "at": [
+        "southlake-christian:record.headline"
+      ]
+    },
+    {
+      "t": "Estos datos proceden de los resultados en línea de la NCISAA, que empiezan en 2015–16. La escuela también cuenta un título de voleibol de 2010 como el primero. Desde 2019, los Eagles han terminado segundos tres veces: en fútbol americano en 2019, en natación femenina en 2020 y en béisbol en 2022. El lacrosse masculino ha llegado a las semifinales estatales seis temporadas seguidas. “Estatal” significa la NCISAA, la asociación de escuelas privadas.",
+      "of": "2b754b38",
+      "at": [
+        "southlake-christian:record.subhead"
+      ]
+    },
+    {
+      "t": "Semifinales de División II en las seis temporadas jugadas de 2021 a 2026; campeones estatales en 2018 y 2019",
+      "of": "ef691ba1",
+      "at": [
+        "southlake-christian:record.rows[0].note"
+      ]
+    },
+    {
+      "t": "Invictas en conferencia las tres temporadas; perdieron en los cuartos de final de 3A cada año",
+      "of": "bb7464f7",
+      "at": [
+        "southlake-christian:record.rows[1].note"
+      ]
+    },
+    {
+      "t": "Ganaron un partido de playoffs de 3A en 2024 y otro en 2025",
+      "of": "2f0680a1",
+      "at": [
+        "southlake-christian:record.rows[2].note"
+      ]
+    },
+    {
+      "t": "Subcampeones de 3A en 2022; ahora juegan en el cuadro 4A como equipo combinado con Davidson Day",
+      "of": "bf3937a6",
+      "at": [
+        "southlake-christian:record.rows[3].note"
+      ]
+    },
+    {
+      "t": "Cuartos de final de División II en 2024 y 2025, y después una semifinal en otoño de 2026; campeones de División III en 2017",
+      "of": "0287e96a",
+      "at": [
+        "southlake-christian:record.rows[4].note"
+      ]
+    },
+    {
+      "t": "un título estatal, en ninguno de estos tres años escolares. En lacrosse masculino, las derrotas en semifinales fueron ante Cape Fear Academy en 2024 (18–10), Greensboro Day en 2025 (10–9) y Forsyth Country Day en 2026 (12–9). El fútbol femenino perdió sus cuartos de final ante Cape Fear Academy (4–1), Gaston Christian (2–0) y Grace Christian de Raleigh (1–0 en la prórroga).",
+      "of": "4c1acbd6",
+      "at": [
+        "southlake-christian:record.didNotWin"
+      ]
+    },
+    {
+      "t": "Campeones de División II de la NCISAA en 2018 y 2019, tras vencer a Cape Fear Academy en ambas finales, 17–14 y 15–12. Los Eagles fueron primeros cabezas de serie los dos años. Han llegado a las semifinales de División II en todas las temporadas jugadas desde entonces: 2021, 2022, 2023, 2024, 2025 y 2026. Las tres últimas terminaron 8–9, 12–6 y 8–7.",
+      "of": "90c316a8",
+      "at": [
+        "southlake-christian:record.seasonDetail[0].text"
+      ]
+    },
+    {
+      "t": "Campeones de División III de la NCISAA en 2017 como terceros cabezas de serie. Los Eagles vencieron a Rabun Gap 30–17, a Concord Academy 16–9 en la prórroga y a Village Christian Academy 20–16 en la final. Volvieron a la final de División III en 2019 y perdieron ante Trinity Christian. En otoño de 2026, el equipo terminó 6–6, ganó un partido de playoffs de División II en el campo de Harrells Christian 42–29 y perdió la semifinal ante Asheville School.",
+      "of": "38b91b46",
+      "at": [
+        "southlake-christian:record.seasonDetail[1].text"
+      ]
+    },
+    {
+      "t": "El equipo de 2022 fue primer cabeza de serie en 3A y llegó a la final al mejor de tres contra High Point Christian. Ganó el primer partido 12–1 y después perdió 2–1 y 8–4. El equipo de 2026 terminó 14–11 y perdió su primer partido de playoffs de 4A ante Rabun Gap, 11–7.",
+      "of": "a8db2003",
+      "at": [
+        "southlake-christian:record.seasonDetail[2].text"
+      ]
+    },
+    {
+      "t": "El mejor balance de la escuela en los últimos tres años: 14–4, 15–2 y 15–1. El equipo de 2026 iba 15–0 y era tercer cabeza de serie cuando perdió sus cuartos de final de 3A ante Grace Christian de Raleigh, 1–0 en la prórroga.",
+      "of": "740a4801",
+      "at": [
+        "southlake-christian:record.seasonDetail[3].text"
+      ]
+    },
+    {
+      "t": "Balances de 18–16, 13–16 y 17–15 en las últimas tres temporadas. Los Eagles ganaron un partido de primera ronda de 3A en 2024 (97–48 sobre Thales Academy of Apex) y otro en 2025 (75–58 sobre Carolina Day). Perdieron su partido de primera ronda de 2026 ante Asheville School por un punto, 53–52.",
+      "of": "f9045632",
+      "at": [
+        "southlake-christian:record.seasonDetail[4].text"
+      ]
+    },
+    {
+      "t": "Subcampeonas en la competición de División II de la NCISAA de 2020, por detrás de Forsyth Country Day.",
+      "of": "23f7a1b0",
+      "at": [
+        "southlake-christian:record.seasonDetail[5].text"
+      ]
+    },
+    {
+      "t": "El equipo de otoño de 2026 terminó 9–8, ganó dos partidos de playoffs de 3A y perdió sus cuartos de final 2–1 ante el primer cabeza de serie, Concord Academy.",
+      "of": "fd5dccbf",
+      "at": [
+        "southlake-christian:record.seasonDetail[6].text"
+      ]
+    },
+    {
+      "t": "El equipo de otoño de 2026 terminó 11–7 y perdió en casa un partido de primera ronda a cinco sets ante Concord Academy.",
+      "of": "24d0d8f2",
+      "at": [
+        "southlake-christian:record.seasonDetail[7].text"
+      ]
+    },
+    {
+      "t": "Cinco compromisos universitarios conocidos en las promociones de 2024–26 — dos de ellos de División I, en béisbol y lacrosse masculino, y ninguno de la Power 4.",
+      "of": "0d08abf5",
+      "at": [
+        "southlake-christian:pipeline.headline"
+      ]
+    },
+    {
+      "t": "Elaborado a partir de las plantillas varsity de SouthLake y de la plantilla de cada universidad; la escuela no publica ninguna lista de sus firmantes universitarios.",
+      "of": "139fa90b",
+      "at": [
+        "southlake-christian:pipeline.subhead"
+      ]
+    },
+    {
+      "t": "Los dos compromisos de División I son Nick Coggins (’24), jardinero (outfielder) de béisbol en UNC Wilmington, en la CAA, y Alex Ordoqui (’25), especialista en faceoffs (saques) de lacrosse en VMI, en la Northeast Conference. No hay compromisos de la Power 4 en este período.",
+      "of": "0a289382",
+      "at": [
+        "southlake-christian:pipeline.funnelNote"
+      ]
+    },
+    {
+      "t": "Los otros tres fueron a programas de División II. Seth Moon (’24) fue a Belmont Abbey en béisbol, Andrija Brzovic (’24) a Southeastern Oklahoma State en baloncesto y Hunter Tedder (’26) a Catawba en fútbol americano. Wake Forest también incluye a Maddox Watson (’24) en su plantilla de baloncesto 2026–27, como estudiante de tercer año. Aparece por primera vez en esa plantilla dos temporadas después de graduarse, así que aquí no se cuenta. La escuela no publica una lista de firmas, así que el número real puede ser mayor.",
+      "of": "877ee5ac",
+      "at": [
+        "southlake-christian:pipeline.realityCheck"
+      ]
+    },
+    {
+      "t": "Cada fila es la universidad a la que fue el deportista al salir de SouthLake, tal como figura en la plantilla de esa universidad. P4 = SEC · Big Ten · ACC · Big 12.",
+      "of": "32e86915",
+      "at": [
+        "southlake-christian:pipeline.rosterNote"
+      ]
+    },
+    {
+      "t": "Siete Eagles entraron en los equipos All-State de la NCISAA en 2025–26, y el Salón de la Fama Deportivo de la escuela sumó seis miembros en 2026.",
+      "of": "0a190723",
+      "at": [
+        "southlake-christian:honors.headline"
+      ]
+    },
+    {
+      "t": "La escuela no publica una lista de exalumnos que llegaron a jugar como profesionales. Sus honores son las selecciones All-State, los campeones estatales y su propio Salón de la Fama.",
+      "of": "62773a14",
+      "at": [
+        "southlake-christian:honors.subhead"
+      ]
+    },
+    {
+      "t": "All-State de la NCISAA, 2025–26",
+      "of": "2c300419",
+      "at": [
+        "southlake-christian:honors.honors[0].label"
+      ]
+    },
+    {
+      "t": "Evan Hogg en béisbol, Kaeden Eddie en fútbol americano, Anthony Alexanian y River Lewis en lacrosse masculino, y Georgia Anderson en fútbol femenino. En atletismo, Peyton Morrison entró en el equipo en los 300 metros vallas (40.40) y Nolan Boovy en salto de altura (6-02).",
+      "of": "56934e70",
+      "at": [
+        "southlake-christian:honors.honors[0].text"
+      ]
+    },
+    {
+      "t": "All-State de la NCISAA, otoño de 2026",
+      "of": "9522f49c",
+      "at": [
+        "southlake-christian:honors.honors[1].label"
+      ]
+    },
+    {
+      "t": "Carter Eberhart, Riley Falk y Preston Pruitt en fútbol americano, Josias Stein en fútbol masculino y Belle Whalen en tenis femenino.",
+      "of": "17a95fc2",
+      "at": [
+        "southlake-christian:honors.honors[1].text"
+      ]
+    },
+    {
+      "t": "All-State de la NCISAA, 2023–24 y 2024–25",
+      "of": "317971ec",
+      "at": [
+        "southlake-christian:honors.honors[2].label"
+      ]
+    },
+    {
+      "t": "El lacrosse masculino tuvo seis selecciones en los dos años: Alex Ordoqui y Anthony Alexanian en 2024, y después Ordoqui, Christian McConnell, Jacob Hondros y Quentin Pugh en 2025. Hunter Tedder y Power Mba entraron en el equipo de fútbol americano de 2024. En fútbol femenino estuvieron Myla Roberts en 2024 y Bella Stone en 2025. Las demás selecciones fueron Braxton Hill en golf, Kaden Simpson en lucha, Nolan Boovy en salto de altura y Lucy Brown en natación.",
+      "of": "4952fe43",
+      "at": [
+        "southlake-christian:honors.honors[2].text"
+      ]
+    },
+    {
+      "t": "Campeones estatales individuales de lucha",
+      "of": "78e87531",
+      "at": [
+        "southlake-christian:honors.honors[3].label"
+      ]
+    },
+    {
+      "t": "Hamilton Hewitt (’15) ganó cuatro títulos estatales seguidos de 2012 a 2015, el primer luchador de SouthLake en lograrlo. Los resultados de la NCISAA también muestran como campeones a Harrison Helms y Hunter Allen en 2016, y a Tristan Black, Gideon Nelson y Roman Rubrecht en 2017.",
+      "of": "8a7d86e3",
+      "at": [
+        "southlake-christian:honors.honors[3].text"
+      ]
+    },
+    {
+      "t": "Salón de la Fama Deportivo, promoción de 2026",
+      "of": "506ec68d",
+      "at": [
+        "southlake-christian:honors.honors[4].label"
+      ]
+    },
+    {
+      "t": "Seis nuevos miembros. Hamilton Hewitt (’15) es el cuatro veces campeón de lucha. Josh Haney (’18) es el líder histórico de la escuela en hits (bateos de base) y jugó al béisbol en UNC Charlotte y Liberty. Kennedy (Smith) Dorta (’19) sumó más de 1,600 remates ganadores (kills) en voleibol y jugó en Wofford. Madison Monroe tiene la mayor anotación histórica del programa de baloncesto masculino. John Baker (’14) compitió en campo a través y natación y firmó con Gardner-Webb. Rich Davis entrenó al primer equipo de baloncesto de Middle School en 2001 y llevó el libro de anotaciones de 2006 a 2020.",
+      "of": "ba04b5fd",
+      "at": [
+        "southlake-christian:honors.honors[4].text"
+      ]
+    },
+    {
+      "t": "Honor de la escuela",
+      "of": "511c2519",
+      "at": [
+        "southlake-christian:honors.honors[4].tag"
+      ]
+    },
+    {
+      "t": "Exalumnos en el baloncesto universitario",
+      "of": "d41db806",
+      "at": [
+        "southlake-christian:honors.honors[5].label"
+      ]
+    },
+    {
+      "t": "Micah Handlogten (’22), pívot de 7-foot-1, jugó en Marshall y después en Florida. La página del jugador en Florida dice que renunció a un año de redshirt (un año sin competir) en 2025 para ayudar al equipo en su camino al título nacional.",
+      "of": "bf67895b",
+      "at": [
+        "southlake-christian:honors.honors[5].text"
+      ]
+    },
+    {
+      "t": "Promoción de 2022",
+      "of": "35fd3fd6",
+      "at": [
+        "southlake-christian:honors.honors[5].tag"
+      ]
+    },
+    {
+      "t": "Títulos y finales por equipos",
+      "of": "5cd6ba73",
+      "at": [
+        "southlake-christian:honors.honors[6].label"
+      ]
+    },
+    {
+      "t": "Campeones estatales en fútbol americano (2017) y lacrosse masculino (2018, 2019). Subcampeones estatales en fútbol americano (2019), natación femenina (2020) y béisbol (2022). La escuela sitúa su primer título estatal, en voleibol, en 2010.",
+      "of": "b0535549",
+      "at": [
+        "southlake-christian:honors.honors[6].text"
+      ]
+    },
+    {
+      "t": "NCISAA, por equipos",
+      "of": "552d985d",
+      "at": [
+        "southlake-christian:honors.honors[6].tag"
+      ]
+    },
+    {
+      "t": "Rodney Monroe, Jugador del Año de la ACC en 1991 con NC State, fue contratado para entrenar baloncesto masculino en 2011 y hoy es el entrenador principal.",
+      "of": "1f8fed3d",
+      "at": [
+        "southlake-christian:coaching.headline"
+      ]
+    },
+    {
+      "t": "Dirección deportiva: Joe Haney. Dirección deportiva asociada: Nathaniel McBride. Subdirección deportiva: Lisa Stegall. La escuela nombra a un entrenador principal para casi todos los equipos.",
+      "of": "362a3c79",
+      "at": [
+        "southlake-christian:coaching.subhead"
+      ]
+    },
+    {
+      "t": "El fichaje de prestigio · Baloncesto masculino, contratado en 2011",
+      "of": "39f1523a",
+      "at": [
+        "southlake-christian:coaching.featured[0].kicker"
+      ]
+    },
+    {
+      "t": "1991",
+      "of": "94444b79",
+      "at": [
+        "southlake-christian:coaching.featured[0].stats[0].value"
+      ]
+    },
+    {
+      "t": "Jugador del Año de la ACC con NC State",
+      "of": "1a6c813d",
+      "at": [
+        "southlake-christian:coaching.featured[0].stats[0].label"
+      ]
+    },
+    {
+      "t": "2,551",
+      "of": "e3eb6b54",
+      "at": [
+        "southlake-christian:coaching.featured[0].stats[1].value"
+      ]
+    },
+    {
+      "t": "puntos en su carrera con NC State",
+      "of": "0c213273",
+      "at": [
+        "southlake-christian:coaching.featured[0].stats[1].label"
+      ]
+    },
+    {
+      "t": "48–47",
+      "of": "ac4875a3",
+      "at": [
+        "southlake-christian:coaching.featured[0].stats[2].value"
+      ]
+    },
+    {
+      "t": "balance de SouthLake, de 2023–24 a 2025–26",
+      "of": "e9cc3633",
+      "at": [
+        "southlake-christian:coaching.featured[0].stats[2].label"
+      ]
+    },
+    {
+      "t": "Monroe promedió 27 puntos por partido en su último año en NC State y superó el récord de anotación de la universidad, que era de David Thompson. The Charlotte Observer informó de su contratación aquí en mayo de 2011, y la escuela lo presenta hoy como entrenador principal varsity. Las páginas de jugador de Wake Forest y Florida de dos graduados de SouthLake lo nombran como su entrenador de escuela secundaria.",
+      "of": "a9c37aaf",
+      "at": [
+        "southlake-christian:coaching.featured[0].detail"
+      ]
+    },
+    {
+      "t": "contratado en 2011",
+      "of": "c97d2c93",
+      "at": [
+        "southlake-christian:coaching.tenure[0].since"
+      ]
+    },
+    {
+      "t": "Lacrosse masculino · lacrosse femenino",
+      "of": "1e7bd7d4",
+      "at": [
+        "southlake-christian:coaching.tenure[2].role"
+      ]
+    },
+    {
+      "t": "Campo a través · atletismo",
+      "of": "437b260d",
+      "at": [
+        "southlake-christian:coaching.tenure[8].role"
+      ]
+    },
+    {
+      "t": "Golf masculino · golf femenino",
+      "of": "cc81755c",
+      "at": [
+        "southlake-christian:coaching.tenure[9].role"
+      ]
+    },
+    {
+      "t": "Cheerleading",
+      "of": "9f6af880",
+      "at": [
+        "southlake-christian:coaching.tenure[14].role"
+      ]
+    },
+    {
+      "t": "Tres entrenadores dirigen dos equipos varsity cada uno: Brian McCarthy en lacrosse masculino y femenino, Jeff Metzler en campo a través y atletismo, y John Gary en golf masculino y femenino. Michael Causey, hoy entrenador de béisbol, también entrenó lucha en Middle School en los años del cuatro veces campeón estatal Hamilton Hewitt (’15). La página de softball de la escuela no nombra entrenador principal. La escuela no publica biografías de los entrenadores, balances de carrera ni años de servicio, así que pregunte en la oficina de deportes por la trayectoria de un entrenador.",
+      "of": "8e05c311",
+      "at": [
+        "southlake-christian:coaching.worthKnowing"
+      ]
+    },
+    {
+      "t": "La mayoría de los equipos juegan en el campus, en Wilcox Gym, Eagles Stadium y Eagle Park. Golf, natación, tenis y softball usan instalaciones cercanas.",
+      "of": "5fb11ac3",
+      "at": [
+        "southlake-christian:facilities.headline"
+      ]
+    },
+    {
+      "t": "El campus también tiene un pabellón deportivo (field house) con sala de pesas y salas de entrenamiento, un campo de césped artificial y un recorrido de campo a través. La escuela no da dimensiones, número de asientos ni fechas de construcción.",
+      "of": "5c857d03",
+      "at": [
+        "southlake-christian:facilities.subhead"
+      ]
+    },
+    {
+      "t": "13820 Hagers Ferry Road, Huntersville. Sede de baloncesto, béisbol, lacrosse, fútbol, voleibol, lucha, campo a través y atletismo.",
+      "of": "f983797f",
+      "at": [
+        "southlake-christian:facilities.venues[0].detail"
+      ]
+    },
+    {
+      "t": "Cancha local del baloncesto y el voleibol. Los calendarios también llaman al edificio SouthLake Wilcox Center.",
+      "of": "f582b696",
+      "at": [
+        "southlake-christian:facilities.venues[1].detail"
+      ]
+    },
+    {
+      "t": "En el campus, con salas de levantamiento de pesas, de clase y de entrenamiento.",
+      "of": "fc17308c",
+      "at": [
+        "southlake-christian:facilities.venues[2].detail"
+      ]
+    },
+    {
+      "t": "En el campus, para fútbol, lacrosse y fútbol americano. El campo es bastante nuevo, aunque la escuela no dice cuándo se inauguró.",
+      "of": "4f6493c4",
+      "at": [
+        "southlake-christian:facilities.venues[3].detail"
+      ]
+    },
+    {
+      "t": "Partidos de fútbol americano en casa.",
+      "of": "5cd1b392",
+      "at": [
+        "southlake-christian:facilities.venues[4].detail"
+      ]
+    },
+    {
+      "t": "Partidos de béisbol en casa.",
+      "of": "f046d9f1",
+      "at": [
+        "southlake-christian:facilities.venues[5].detail"
+      ]
+    },
+    {
+      "t": "Stanley. Campo local del golf varsity.",
+      "of": "3334d342",
+      "at": [
+        "southlake-christian:facilities.venues[6].detail"
+      ]
+    },
+    {
+      "t": "Huntersville. La piscina local del equipo de natación, donde organiza el SLCA Invitational.",
+      "of": "d0ebd4b6",
+      "at": [
+        "southlake-christian:facilities.venues[7].detail"
+      ]
+    },
+    {
+      "t": "Charlotte. Canchas locales del tenis varsity.",
+      "of": "3d84a568",
+      "at": [
+        "southlake-christian:facilities.venues[8].detail"
+      ]
+    },
+    {
+      "t": "Cornelius. Campo local del softball varsity.",
+      "of": "f1593f50",
+      "at": [
+        "southlake-christian:facilities.venues[9].detail"
+      ]
+    },
+    {
+      "t": "Fisioterapeuta deportivo",
+      "of": "992cfbfc",
+      "at": [
+        "southlake-christian:facilities.care[0].label"
+      ]
+    },
+    {
+      "t": "Sarah (Brown) Whitt está a cargo de la fisioterapia deportiva de la escuela (athletic trainer). La escuela no nombra a un médico de equipo.",
+      "of": "26f1f947",
+      "at": [
+        "southlake-christian:facilities.care[0].text"
+      ]
+    },
+    {
+      "t": "Formularios antes del primer entrenamiento",
+      "of": "520ab903",
+      "at": [
+        "southlake-christian:facilities.care[1].label"
+      ]
+    },
+    {
+      "t": "Un examen médico deportivo, un formulario de consentimiento para recibir tratamiento, un formulario sobre conmociones cerebrales y el formulario de consentimiento de la NCISAA. Los padres los presentan en línea a través de DragonFly Max. Un deportista apartado por enfermedad o lesión necesita el alta de un médico para volver.",
+      "of": "35b1e273",
+      "at": [
+        "southlake-christian:facilities.care[1].text"
+      ]
+    },
+    {
+      "t": "Seguro médico",
+      "of": "3e4feedf",
+      "at": [
+        "southlake-christian:facilities.care[2].label"
+      ]
+    },
+    {
+      "t": "Todos los deportistas deben tener seguro médico. El manual dice que la escuela no asume ninguna responsabilidad económica por las lesiones.",
+      "of": "a9ebb6c3",
+      "at": [
+        "southlake-christian:facilities.care[2].text"
+      ]
+    },
+    {
+      "t": "Cuota de participación",
+      "of": "7ffbde5a",
+      "at": [
+        "southlake-christian:facilities.care[3].label"
+      ]
+    },
+    {
+      "t": "Los deportistas pagan una sola cuota de participación deportiva por año escolar, sin importar cuántos deportes practiquen. El manual no indica el importe.",
+      "of": "82c539c1",
+      "at": [
+        "southlake-christian:facilities.care[3].text"
+      ]
+    },
+    {
+      "t": "Los deportistas necesitan un promedio del 75% en sus cursos y ninguna calificación reprobatoria. Las calificaciones se revisan a las 6, 12 y 18 semanas. Un estudiante en período de prueba puede entrenar, pero no puede jugar ni viajar.",
+      "of": "ca5177e1",
+      "at": [
+        "southlake-christian:facilities.care[4].text"
+      ]
+    },
+    {
+      "t": "Asistencia",
+      "of": "b54acc62",
+      "at": [
+        "southlake-christian:facilities.care[5].label"
+      ]
+    },
+    {
+      "t": "Un deportista debe estar en clase a más tardar a las 11:30 a.m. para entrenar o jugar ese día.",
+      "of": "7d7eb374",
+      "at": [
+        "southlake-christian:facilities.care[5].text"
+      ]
+    },
+    {
+      "t": "Tiempo de juego",
+      "of": "a692d8de",
+      "at": [
+        "southlake-christian:facilities.care[6].label"
+      ]
+    },
+    {
+      "t": "Los entrenadores de Middle School procuran que todos los deportistas jueguen en todos los partidos. Los de JV hacen tantos cambios como pueden. En varsity, el tiempo de juego lo decide el entrenador principal.",
+      "of": "f743748c",
+      "at": [
+        "southlake-christian:facilities.care[6].text"
+      ]
+    },
+    {
+      "t": "Estudiantes que se educan en casa",
+      "of": "02e8b832",
+      "at": [
+        "southlake-christian:facilities.care[7].label"
+      ]
+    },
+    {
+      "t": "La NCISAA permite a los estudiantes que se educan en casa jugar solo al fútbol americano varsity, y la Metrolina Athletic Conference no los admite. Los estudiantes de los grados 6–8 que se educan en casa pueden entrar en los equipos de Middle School que juegan fuera de esa conferencia.",
+      "of": "ea33b181",
+      "at": [
+        "southlake-christian:facilities.care[7].text"
+      ]
+    },
+    {
+      "t": "Eagle Club",
+      "of": "e2c300d5",
+      "at": [
+        "southlake-christian:facilities.care[8].label"
+      ]
+    },
+    {
+      "t": "El club de padres que apoya los deportes (booster club). Las membresías de 2026–27 van desde $50 para exalumnos jóvenes hasta $750, y la mayoría incluyen pases de temporada para los partidos en casa.",
+      "of": "aed65373",
+      "at": [
+        "southlake-christian:facilities.care[8].text"
+      ]
+    },
+    {
+      "t": "Pregunte en la oficina de deportes por los espacios de entrenamiento, los asientos y el horario del fisioterapeuta.",
+      "of": "171d89e4",
+      "at": [
+        "southlake-christian:facilities.careNote"
       ]
     },
     {

@@ -2456,7 +2456,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'trinity-episcopal': { kind: 'scope', text: '83 camp sessions in the school’s own 2026 grid, from 71 distinct camps. A camp offered in two weeks counts twice.' },
       'southlake-christian': {
         kind: 'scope',
-        text: '60 half-day camp sessions across eight weeks: 29 in the morning and 31 in the afternoon, under 50 camp names. The All Day Kid’s Camp, in two more weeks, is not counted. The count is from the school’s own 2026 camp calendar, which gives no prices.',
+        text: '60 half-day camp sessions across eight weeks: 29 in the morning and 31 in the afternoon, with 50 different camp names. The All Day Kid’s Camp, in two more weeks, is not counted. The count is from the school’s own 2026 camp calendar, which gives no prices.',
       },
     },
   },

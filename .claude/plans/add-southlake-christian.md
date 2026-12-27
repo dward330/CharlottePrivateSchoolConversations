@@ -532,3 +532,6 @@ turf-field line, and a vague counties cell. The 2003 and 2010 lines were re-read
 **Pass 3** (reviewed the pass-2 fixes, `8f8fbb70`): 1 found, 1 confirmed, 1 fixed, 0 declined,
 0 rejected. Minor, and no page change: the Glance record did not hold the Quick Facts sentence
 that names the counties' area. The implementer then read the whole English page and changed nothing.
+
+**Pass 4** (reviewed the pass-3 fix, `f7a2830d`): 0 found. Nothing is left "fixed, not
+re-reviewed" and nothing is open.

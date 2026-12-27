@@ -19,6 +19,7 @@
         "carmel-christian:stats[0].label",
         "hickory-grove-christian:stats[0].label",
         "gaston-day:stats[0].label",
+        "southlake-christian:stats[0].label",
         "trinity-episcopal:stats[0].label",
         "charlotte-prep:stats[0].label"
       ],
@@ -42,6 +43,7 @@
         "covenant-day:stats[1].label",
         "davidson-day:stats[1].label",
         "carmel-christian:stats[1].label",
+        "southlake-christian:stats[1].label",
         "charlotte-prep:stats[1].label"
       ],
       "t": "studenti per insegnante"
@@ -116,6 +118,7 @@
         "carmel-christian:size.cells[0].title",
         "hickory-grove-christian:size.cells[0].title",
         "gaston-day:size.cells[0].title",
+        "southlake-christian:size.cells[0].title",
         "trinity-episcopal:size.cells[0].title",
         "charlotte-prep:size.cells[0].title"
       ],
@@ -134,7 +137,8 @@
       "of": "86fca4b2",
       "at": [
         "providence-day:size.cells[1].title",
-        "charlotte-christian:size.cells[1].title"
+        "charlotte-christian:size.cells[1].title",
+        "southlake-christian:size.cells[1].title"
       ],
       "t": "Studenti della Lower School"
     },
@@ -152,7 +156,8 @@
       "at": [
         "providence-day:size.cells[2].title",
         "charlotte-christian:size.cells[2].title",
-        "hickory-grove-christian:size.cells[2].title"
+        "hickory-grove-christian:size.cells[2].title",
+        "southlake-christian:size.cells[2].title"
       ],
       "t": "Studenti della Middle School"
     },
@@ -173,7 +178,8 @@
         "charlotte-christian:size.cells[3].title",
         "charlotte-country-day:size.cells[1].title",
         "cannon:size.cells[1].title",
-        "davidson-day:size.cells[1].title"
+        "davidson-day:size.cells[1].title",
+        "southlake-christian:size.cells[3].title"
       ],
       "t": "Studenti dell’Upper School"
     },
@@ -196,6 +202,7 @@
         "davidson-day:size.cells[3].title",
         "carmel-christian:size.cells[3].title",
         "hickory-grove-christian:size.cells[4].title",
+        "southlake-christian:size.cells[4].title",
         "charlotte-prep:size.cells[3].title"
       ],
       "t": "Studenti per insegnante"
@@ -255,6 +262,7 @@
         "carmel-christian:size.cells[5].title",
         "hickory-grove-christian:size.cells[8].title",
         "gaston-day:size.cells[5].title",
+        "southlake-christian:size.cells[9].title",
         "trinity-episcopal:size.cells[2].title",
         "charlotte-prep:size.cells[2].title"
       ],
@@ -291,6 +299,7 @@
         "carmel-christian:size.cells[11].title",
         "hickory-grove-christian:size.cells[10].title",
         "gaston-day:size.cells[7].title",
+        "southlake-christian:size.cells[11].title",
         "trinity-episcopal:size.cells[7].title",
         "charlotte-prep:size.cells[7].title"
       ],
@@ -362,6 +371,7 @@
         "carmel-christian:size.cells[8].title",
         "hickory-grove-christian:size.cells[16].title",
         "gaston-day:size.cells[9].title",
+        "southlake-christian:size.cells[13].title",
         "trinity-episcopal:size.cells[9].title",
         "charlotte-prep:size.cells[8].title"
       ],
@@ -385,6 +395,7 @@
         "cannon:size.cells[11].title",
         "covenant-day:size.cells[14].title",
         "gaston-day:size.cells[10].title",
+        "southlake-christian:size.cells[14].title",
         "trinity-episcopal:size.cells[10].title",
         "charlotte-prep:size.cells[9].title"
       ],
@@ -557,6 +568,7 @@
         "carmel-christian:faculty.cells[3].title",
         "hickory-grove-christian:faculty.cells[3].title",
         "gaston-day:faculty.cells[2].title",
+        "southlake-christian:faculty.cells[4].title",
         "trinity-episcopal:faculty.cells[5].title",
         "charlotte-prep:faculty.cells[2].title"
       ],
@@ -712,7 +724,8 @@
       "at": [
         "providence-day:governance.groups[0].entries[6].title",
         "charlotte-latin:governance.groups[0].entries[3].title",
-        "charlotte-country-day:governance.groups[0].entries[5].title"
+        "charlotte-country-day:governance.groups[0].entries[5].title",
+        "southlake-christian:governance.groups[0].entries[7].title"
       ],
       "t": "Consiglio di amministrazione (Board of Trustees), 2026–27"
     },
@@ -755,6 +768,7 @@
         "carmel-christian:governance.groups[0].entries[9].title",
         "hickory-grove-christian:governance.groups[0].entries[10].title",
         "gaston-day:governance.groups[0].entries[7].title",
+        "southlake-christian:governance.groups[0].entries[8].title",
         "trinity-episcopal:governance.groups[0].entries[6].title",
         "charlotte-prep:governance.groups[0].entries[7].title"
       ],
@@ -986,7 +1000,8 @@
         "charlotte-latin:history.groups[0].entries[0].title",
         "charlotte-christian:history.groups[0].entries[0].title",
         "charlotte-country-day:history.groups[0].entries[0].title",
-        "hickory-grove-christian:history.groups[0].entries[0].title"
+        "hickory-grove-christian:history.groups[0].entries[0].title",
+        "southlake-christian:history.groups[0].entries[0].title"
       ],
       "t": "Apre la scuola"
     },
@@ -1223,6 +1238,7 @@
         "carmel-christian:stats[2].label",
         "hickory-grove-christian:stats[1].label",
         "gaston-day:stats[2].label",
+        "southlake-christian:stats[3].label",
         "trinity-episcopal:stats[3].label"
       ],
       "t": "anno di fondazione"
@@ -2133,7 +2149,8 @@
       "text": "Students in grades 5–8.",
       "of": "f599bafa",
       "at": [
-        "charlotte-christian:size.cells[2].text"
+        "charlotte-christian:size.cells[2].text",
+        "southlake-christian:size.cells[2].text"
       ],
       "t": "Studenti delle classi 5–8."
     },
@@ -2141,7 +2158,8 @@
       "text": "Students in grades 9–12.",
       "of": "539773cb",
       "at": [
-        "charlotte-christian:size.cells[3].text"
+        "charlotte-christian:size.cells[3].text",
+        "southlake-christian:size.cells[3].text"
       ],
       "t": "Studenti delle classi 9–12."
     },
@@ -2174,7 +2192,8 @@
       "of": "12658e2c",
       "at": [
         "charlotte-christian:size.cells[6].value",
-        "covenant-day:size.cells[9].value"
+        "covenant-day:size.cells[9].value",
+        "southlake-christian:size.cells[9].value"
       ],
       "t": "JK–12"
     },
@@ -2283,6 +2302,7 @@
         "cannon:faculty.cells[3].title",
         "covenant-day:faculty.cells[1].title",
         "davidson-day:faculty.cells[1].title",
+        "southlake-christian:faculty.cells[1].title",
         "charlotte-prep:faculty.cells[1].title"
       ],
       "t": "Insegnanti"
@@ -2307,6 +2327,7 @@
         "carmel-christian:faculty.cells[2].title",
         "hickory-grove-christian:faculty.cells[2].title",
         "gaston-day:faculty.cells[1].title",
+        "southlake-christian:faculty.cells[3].title",
         "trinity-episcopal:faculty.cells[3].title",
         "charlotte-prep:faculty.cells[0].title"
       ],
@@ -2394,6 +2415,7 @@
         "davidson-day:governance.groups[0].entries[2].title",
         "carmel-christian:governance.groups[0].entries[2].title",
         "gaston-day:governance.groups[0].entries[1].title",
+        "southlake-christian:governance.groups[0].entries[2].title",
         "trinity-episcopal:governance.groups[0].entries[1].title",
         "charlotte-prep:governance.groups[0].entries[2].title"
       ],
@@ -3168,7 +3190,8 @@
       "of": "c7978ad0",
       "at": [
         "charlotte-catholic:faculty.cells[0].title",
-        "charlotte-country-day:faculty.cells[0].title"
+        "charlotte-country-day:faculty.cells[0].title",
+        "southlake-christian:faculty.cells[0].title"
       ],
       "t": "Docenti e personale"
     },
@@ -3380,7 +3403,8 @@
       "of": "abc9d818",
       "at": [
         "charlotte-catholic:governance.groups[0].entries[9].title",
-        "cannon:governance.groups[0].entries[8].title"
+        "cannon:governance.groups[0].entries[8].title",
+        "southlake-christian:governance.groups[0].entries[9].title"
       ],
       "t": "La visione della scuola"
     },
@@ -3934,7 +3958,8 @@
       "text": "re-enrollment rate",
       "of": "909ffcc7",
       "at": [
-        "charlotte-country-day:stats[2].label"
+        "charlotte-country-day:stats[2].label",
+        "southlake-christian:stats[2].label"
       ],
       "t": "tasso di reiscrizione"
     },
@@ -4828,7 +4853,8 @@
       "text": "junior kindergarten through grade 12",
       "of": "0e43b17d",
       "at": [
-        "cannon:stats[0].note"
+        "cannon:stats[0].note",
+        "southlake-christian:stats[0].note"
       ],
       "t": "dalla junior kindergarten alla classe 12"
     },
@@ -5760,7 +5786,8 @@
       "text": "the school’s average student-to-teacher ratio",
       "of": "5eff4d32",
       "at": [
-        "covenant-day:stats[1].note"
+        "covenant-day:stats[1].note",
+        "southlake-christian:stats[1].note"
       ],
       "t": "il rapporto medio studenti/insegnanti della scuola"
     },
@@ -5970,7 +5997,8 @@
       "of": "bad4b107",
       "at": [
         "covenant-day:size.cells[14].text",
-        "gaston-day:size.cells[10].text"
+        "gaston-day:size.cells[10].text",
+        "southlake-christian:size.cells[14].text"
       ],
       "t": "La scuola non pubblica quanti diplomati ha."
     },
@@ -7264,7 +7292,8 @@
       "text": "The first graduates",
       "of": "24e67038",
       "at": [
-        "davidson-day:history.groups[0].entries[7].title"
+        "davidson-day:history.groups[0].entries[7].title",
+        "southlake-christian:history.groups[1].entries[0].title"
       ],
       "t": "I primi diplomati"
     },
@@ -7392,7 +7421,8 @@
       "text": "Colors and mascot",
       "of": "5623a23f",
       "at": [
-        "davidson-day:history.groups[1].heading"
+        "davidson-day:history.groups[1].heading",
+        "southlake-christian:history.groups[2].heading"
       ],
       "t": "Colori e mascotte"
     },
@@ -7614,6 +7644,7 @@
         "carmel-christian:governance.groups[0].entries[0].title",
         "hickory-grove-christian:governance.groups[0].entries[0].title",
         "gaston-day:governance.groups[0].entries[0].title",
+        "southlake-christian:governance.groups[0].entries[0].title",
         "charlotte-prep:governance.groups[0].entries[0].title"
       ],
       "t": "Cognia"
@@ -7631,7 +7662,8 @@
       "of": "09aa33a3",
       "at": [
         "carmel-christian:governance.groups[0].entries[1].title",
-        "hickory-grove-christian:governance.groups[0].entries[1].title"
+        "hickory-grove-christian:governance.groups[0].entries[1].title",
+        "southlake-christian:governance.groups[0].entries[1].title"
       ],
       "t": "Association of Christian Schools International"
     },
@@ -7752,7 +7784,8 @@
       "text": "Core values",
       "of": "d6e4b1b0",
       "at": [
-        "carmel-christian:governance.groups[0].entries[10].title"
+        "carmel-christian:governance.groups[0].entries[10].title",
+        "southlake-christian:governance.groups[0].entries[10].title"
       ],
       "t": "Valori fondamentali"
     },
@@ -8209,7 +8242,8 @@
       "text": "Middle School class size",
       "of": "9925ba65",
       "at": [
-        "hickory-grove-christian:size.cells[5].title"
+        "hickory-grove-christian:size.cells[5].title",
+        "southlake-christian:size.cells[7].title"
       ],
       "t": "Dimensione delle classi, Middle School"
     },
@@ -9145,6 +9179,454 @@
         "gaston-day:history.groups[0].entries[6].text"
       ],
       "t": "Quattro aule vengono ampliate."
+    },
+    {
+      "text": "eligible students who return each year",
+      "of": "d4db7c2c",
+      "at": [
+        "southlake-christian:stats[2].note"
+      ],
+      "t": "studenti idonei che tornano ogni anno"
+    },
+    {
+      "text": "opened with 23 students",
+      "of": "2fb1ae89",
+      "at": [
+        "southlake-christian:stats[3].note"
+      ],
+      "t": "apertura con 23 studenti"
+    },
+    {
+      "text": "SouthLake Christian enrolls 705 students, from junior kindergarten through grade 12, on a 30-acre campus in Huntersville. It gives an average of 9 students per teacher.",
+      "of": "abf63beb",
+      "at": [
+        "southlake-christian:size.headline"
+      ],
+      "t": "SouthLake Christian ha 705 studenti iscritti, dalla junior kindergarten alla classe 12, in un campus di 30 acri a Huntersville. Indica una media di 9 studenti per insegnante."
+    },
+    {
+      "text": "From junior kindergarten through grade 12.",
+      "of": "4ef8929b",
+      "at": [
+        "southlake-christian:size.cells[0].text"
+      ],
+      "t": "Dalla junior kindergarten alla classe 12."
+    },
+    {
+      "text": "Students in junior kindergarten through grade 4.",
+      "of": "c8ebac79",
+      "at": [
+        "southlake-christian:size.cells[1].text"
+      ],
+      "t": "Studenti dalla junior kindergarten alla classe 4."
+    },
+    {
+      "text": "The school’s average, from its Fast Facts page. Its homepage says 8:1, and its 2025–26 profile says 15:1.",
+      "of": "0f4740fb",
+      "at": [
+        "southlake-christian:size.cells[4].text"
+      ],
+      "t": "La media della scuola, dalla sua pagina Fast Facts. La sua home page dice 8:1, e il suo profilo 2025–26 dice 15:1."
+    },
+    {
+      "text": "Junior kindergarten class size",
+      "of": "c463d48d",
+      "at": [
+        "southlake-christian:size.cells[5].title"
+      ],
+      "t": "Dimensione delle classi, junior kindergarten"
+    },
+    {
+      "text": "Two classes, each limited to 16 children. The school’s admissions FAQ says 14.",
+      "of": "8c588cdd",
+      "at": [
+        "southlake-christian:size.cells[5].text"
+      ],
+      "t": "Due classi, ciascuna con un limite di 16 bambini. Le FAQ sulle ammissioni della scuola dicono 14."
+    },
+    {
+      "text": "Kindergarten–grade 4 class size",
+      "of": "f3b9a132",
+      "at": [
+        "southlake-christian:size.cells[6].title"
+      ],
+      "t": "Dimensione delle classi, dal kindergarten alla classe 4"
+    },
+    {
+      "text": "Up to 18 in kindergarten, and a target of 18 in grades 1–4. The admissions FAQ says 21 per class.",
+      "of": "1b791c7e",
+      "at": [
+        "southlake-christian:size.cells[6].text"
+      ],
+      "t": "Fino a 18 nel kindergarten, e un obiettivo di 18 nelle classi 1–4. Le FAQ sulle ammissioni dicono 21 per classe."
+    },
+    {
+      "text": "Most classes average 18-20 students.",
+      "of": "c704cb75",
+      "at": [
+        "southlake-christian:size.cells[7].text"
+      ],
+      "t": "La maggior parte delle classi ha in media 18-20 studenti."
+    },
+    {
+      "text": "Upper School class size",
+      "of": "34887b7e",
+      "at": [
+        "southlake-christian:size.cells[8].title"
+      ],
+      "t": "Dimensione delle classi, Upper School"
+    },
+    {
+      "text": "The most students in a class section, from the Upper School page. The school’s admissions FAQ says 24. Both pages say most classes are smaller, and the Upper School Quick Facts sheet gives an average of 14.",
+      "of": "24141713",
+      "at": [
+        "southlake-christian:size.cells[8].text"
+      ],
+      "t": "Il numero massimo di studenti in una sezione, dalla pagina dell’Upper School. Le FAQ sulle ammissioni della scuola dicono 24. Entrambe le pagine dicono che la maggior parte delle classi è più piccola, e la scheda Upper School Quick Facts indica una media di 14."
+    },
+    {
+      "text": "A Lower School (JK–4), a Middle School (5–8) and an Upper School (9–12).",
+      "of": "861fcc95",
+      "at": [
+        "southlake-christian:size.cells[9].text"
+      ],
+      "t": "Una Lower School (JK–4), una Middle School (5–8) e una Upper School (9–12)."
+    },
+    {
+      "text": "School day",
+      "of": "c5d918b7",
+      "at": [
+        "southlake-christian:size.cells[10].title"
+      ],
+      "t": "Giornata scolastica"
+    },
+    {
+      "text": "Grades 6–12. Grades 3–5 finish at 2:45 p.m., and junior kindergarten through grade 2 at 2:30 p.m.",
+      "of": "54e96ed3",
+      "at": [
+        "southlake-christian:size.cells[10].text"
+      ],
+      "t": "Classi 6–12. Le classi 3–5 finiscono alle 2:45 p.m., e le classi dalla junior kindergarten alla 2 alle 2:30 p.m."
+    },
+    {
+      "text": "30 acres",
+      "of": "26855870",
+      "at": [
+        "southlake-christian:size.cells[11].value"
+      ],
+      "t": "30 acri"
+    },
+    {
+      "text": "One campus at 13820 Hagers Ferry Road in Huntersville, with three academic buildings, a gym, a field house and a turf field.",
+      "of": "5f2dc16f",
+      "at": [
+        "southlake-christian:size.cells[11].text"
+      ],
+      "t": "Un unico campus al 13820 Hagers Ferry Road a Huntersville, con tre edifici per le lezioni, una palestra, una field house (struttura sportiva coperta) e un campo in erba sintetica."
+    },
+    {
+      "text": "Counties",
+      "of": "9f2f16af",
+      "at": [
+        "southlake-christian:size.cells[12].title"
+      ],
+      "t": "Contee"
+    },
+    {
+      "text": "Students come from seven counties in the Lake Norman, Denver and Charlotte area.",
+      "of": "7a9f698a",
+      "at": [
+        "southlake-christian:size.cells[12].text"
+      ],
+      "t": "Gli studenti vengono da sette contee nella zona di Lake Norman, Denver e Charlotte."
+    },
+    {
+      "text": "Eligible students who come back each year.",
+      "of": "1452c181",
+      "at": [
+        "southlake-christian:size.cells[13].text"
+      ],
+      "t": "Studenti idonei che tornano ogni anno."
+    },
+    {
+      "text": "Two adults in the early grades.",
+      "of": "8be4bf9f",
+      "at": [
+        "southlake-christian:size.note.strong"
+      ],
+      "t": "Due adulti nelle prime classi."
+    },
+    {
+      "text": "Junior kindergarten, kindergarten and grades 1–2 have a teacher and an assistant in each classroom.",
+      "of": "2027f7d7",
+      "at": [
+        "southlake-christian:size.note.text"
+      ],
+      "t": "La junior kindergarten, il kindergarten e le classi 1–2 hanno un insegnante e un assistente in ogni aula."
+    },
+    {
+      "text": "SouthLake Christian has 150 faculty and staff. Its Lower School page says all teachers are certified through the Association of Christian Schools International.",
+      "of": "fefbb9f4",
+      "at": [
+        "southlake-christian:faculty.headline"
+      ],
+      "t": "SouthLake Christian ha 150 persone tra docenti e personale. La pagina della sua Lower School dice che tutti gli insegnanti sono certificati tramite la Association of Christian Schools International."
+    },
+    {
+      "text": "Teachers and staff together.",
+      "of": "a927f5a5",
+      "at": [
+        "southlake-christian:faculty.cells[0].text"
+      ],
+      "t": "Insegnanti e personale insieme."
+    },
+    {
+      "text": "The school does not say how many of the 150 are teachers.",
+      "of": "2aa3a335",
+      "at": [
+        "southlake-christian:faculty.cells[1].text"
+      ],
+      "t": "La scuola non dice quanti dei 150 siano insegnanti."
+    },
+    {
+      "text": "Teacher certification",
+      "of": "21b8ca4b",
+      "at": [
+        "southlake-christian:faculty.cells[2].title"
+      ],
+      "t": "Certificazione degli insegnanti"
+    },
+    {
+      "text": "ACSI",
+      "of": "f2da3739",
+      "at": [
+        "southlake-christian:faculty.cells[2].value"
+      ],
+      "t": "ACSI"
+    },
+    {
+      "text": "The Lower School page says all teachers are certified through the Association of Christian Schools International (ACSI).",
+      "of": "c68556a6",
+      "at": [
+        "southlake-christian:faculty.cells[2].text"
+      ],
+      "t": "La pagina della Lower School dice che tutti gli insegnanti sono certificati tramite la Association of Christian Schools International (ACSI)."
+    },
+    {
+      "text": "The school does not publish the share of teachers with an advanced degree.",
+      "of": "31d8f04c",
+      "at": [
+        "southlake-christian:faculty.cells[3].text"
+      ],
+      "t": "La scuola non pubblica la quota di insegnanti con un titolo post-laurea."
+    },
+    {
+      "text": "12+ years",
+      "of": "ca762301",
+      "at": [
+        "southlake-christian:faculty.cells[4].value"
+      ],
+      "t": "12+ anni"
+    },
+    {
+      "text": "The average for faculty and staff. The figure comes from the 2024–25 Upper School Curriculum Guide.",
+      "of": "1df6c073",
+      "at": [
+        "southlake-christian:faculty.cells[4].text"
+      ],
+      "t": "La media per docenti e personale. Il dato viene dalla Upper School Curriculum Guide 2024–25."
+    },
+    {
+      "text": "Cognia and the Association of Christian Schools International accredit SouthLake Christian. Scott Dillon is Head of School, and the school lists a ten-member Board of Trustees.",
+      "of": "e48e6b30",
+      "at": [
+        "southlake-christian:governance.headline"
+      ],
+      "t": "Cognia e la Association of Christian Schools International accreditano SouthLake Christian. Scott Dillon è Head of School (dirigente della scuola), e la scuola elenca un Board of Trustees (consiglio di amministrazione) di dieci membri."
+    },
+    {
+      "text": "The school’s 2026–27 New Family Guide describes Cognia as a K–12 division of the Southern Association of Colleges and Schools.",
+      "of": "b400913a",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[0].text"
+      ],
+      "t": "La New Family Guide 2026–27 della scuola descrive Cognia come una divisione K–12 della Southern Association of Colleges and Schools."
+    },
+    {
+      "text": "A second accreditor (ACSI), named in the same guide.",
+      "of": "d77269ac",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[1].text"
+      ],
+      "t": "Un secondo ente di accreditamento (ACSI), indicato nella stessa guida."
+    },
+    {
+      "text": "The school belongs to the North Carolina Association of Independent Schools. It also belongs to NACAC and SACAC, two groups for college-admission counselors.",
+      "of": "31335823",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[2].text"
+      ],
+      "t": "La scuola fa parte della North Carolina Association of Independent Schools. Fa parte anche di NACAC e SACAC, due associazioni per i consulenti all’ammissione universitaria."
+    },
+    {
+      "text": "Scott Dillon, Head of School",
+      "of": "97c3b663",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[3].title"
+      ],
+      "t": "Scott Dillon, Head of School (dirigente della scuola)"
+    },
+    {
+      "text": "He was Head of School at Westminster Catawba Christian School for over 11 years. Before that he spent 19 years at Covenant Day School, as Upper School Principal and founding High School Principal.",
+      "of": "3d51f628",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[3].text"
+      ],
+      "t": "È stato Head of School alla Westminster Catawba Christian School per oltre 11 anni. In precedenza ha trascorso 19 anni alla Covenant Day School, come preside dell’Upper School e preside fondatore della high school."
+    },
+    {
+      "text": "Chris Jones, Associate Head of School",
+      "of": "393bc644",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[4].title"
+      ],
+      "t": "Chris Jones, Associate Head of School (vicedirigente)"
+    },
+    {
+      "text": "Principals",
+      "of": "68d6b4ce",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[5].title"
+      ],
+      "t": "Presidi"
+    },
+    {
+      "text": "Dr. Mark Apgar leads the Lower School, Kristin Vance the Middle School and Becky Makla the Upper School.",
+      "of": "9669ecd3",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[5].text"
+      ],
+      "t": "Dr. Mark Apgar guida la Lower School, Kristin Vance la Middle School e Becky Makla l’Upper School."
+    },
+    {
+      "text": "Department leadership",
+      "of": "8e87c68e",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[6].title"
+      ],
+      "t": "Responsabili dei dipartimenti"
+    },
+    {
+      "text": "Farrell Boone, Director of Academics & Curriculum · Katy Manson, Director of After the Academics · Joe Haney, Director of Athletics · Danielle Handlogten, Director of Development · MaryAnn Foltz, Director of Fine Arts · Jennifer Ramos, Director of Human Resources · Lisa McConnell, Director of Marketing & Communications · David Bullock, Director of Technology · Brelend Wiggins, Director of Transportation.",
+      "of": "64d080c6",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[6].text"
+      ],
+      "t": "Farrell Boone, Director of Academics & Curriculum (responsabile della didattica e del curriculum) · Katy Manson, Director of After the Academics (responsabile di After the Academics) · Joe Haney, Director of Athletics (responsabile dello sport) · Danielle Handlogten, Director of Development (responsabile dello sviluppo e della raccolta fondi) · MaryAnn Foltz, Director of Fine Arts (responsabile delle arti) · Jennifer Ramos, Director of Human Resources (responsabile delle risorse umane) · Lisa McConnell, Director of Marketing & Communications (responsabile del marketing e della comunicazione) · David Bullock, Director of Technology (responsabile della tecnologia) · Brelend Wiggins, Director of Transportation (responsabile dei trasporti)."
+    },
+    {
+      "text": "Tadd Morganti chairs the board, and Ashley Neal is vice chair. The school lists eight more trustees by name.",
+      "of": "88ebcdbc",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[7].text"
+      ],
+      "t": "Tadd Morganti presiede il consiglio, con Ashley Neal alla vicepresidenza. La scuola elenca per nome altri otto membri del consiglio."
+    },
+    {
+      "text": "“SouthLake Christian Academy exists for the sake of God’s glory and mission to proclaim the gospel, educating and discipling the whole person in all aspects of God’s reality.”",
+      "of": "4603290f",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[8].text"
+      ],
+      "t": "“La SouthLake Christian Academy esiste per la gloria di Dio e per la missione di proclamare il Vangelo, educando e formando come discepolo la persona nella sua interezza, in tutti gli aspetti della realtà di Dio.”"
+    },
+    {
+      "text": "“That Christ may be preeminent in all things (Colossians 1:18).”",
+      "of": "b17c7a51",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[9].text"
+      ],
+      "t": "“Che Cristo abbia il primato in ogni cosa (Colossesi 1:18).”"
+    },
+    {
+      "text": "Respect, Integrity, Kindness and Joy.",
+      "of": "27096608",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[10].text"
+      ],
+      "t": "Rispetto, integrità, gentilezza e gioia."
+    },
+    {
+      "text": "Church ties.",
+      "of": "daad746d",
+      "at": [
+        "southlake-christian:governance.note.strong"
+      ],
+      "t": "Legami con la chiesa."
+    },
+    {
+      "text": "Members of SouthLake Presbyterian Church founded the school, and its handbook describes it as affiliated with that church.",
+      "of": "9250ef3f",
+      "at": [
+        "southlake-christian:governance.note.text"
+      ],
+      "t": "La scuola è stata fondata da membri della SouthLake Presbyterian Church, e il suo manuale la descrive come affiliata a quella chiesa."
+    },
+    {
+      "text": "SouthLake Christian opened in the fall of 1994 with 23 students and three teachers, in rented rooms at a Huntersville church. It added grade levels through the late 1990s and early 2000s.",
+      "of": "8e8e9114",
+      "at": [
+        "southlake-christian:history.headline"
+      ],
+      "t": "SouthLake Christian ha aperto nell’autunno del 1994 con 23 studenti e tre insegnanti, in locali in affitto presso una chiesa di Huntersville. Ha aggiunto nuove classi tra la fine degli anni 1990 e i primi anni 2000."
+    },
+    {
+      "text": "Members of SouthLake Presbyterian Church found it. It opens in the fall in rented rooms at Huntersville First Baptist Church, with 23 students and three teachers. Classes are combined from kindergarten through fourth grade, and Debbie Hix is the volunteer principal.",
+      "of": "52649807",
+      "at": [
+        "southlake-christian:history.groups[0].entries[0].text"
+      ],
+      "t": "La fondano membri della SouthLake Presbyterian Church. Apre in autunno in locali in affitto presso la Huntersville First Baptist Church, con 23 studenti e tre insegnanti. Le classi, dal kindergarten alla quarta, sono accorpate, e Debbie Hix è preside a titolo volontario."
+    },
+    {
+      "text": "By 2003 the school has graduated its first senior class.",
+      "of": "3d0d7165",
+      "at": [
+        "southlake-christian:history.groups[1].entries[0].text"
+      ],
+      "t": "Entro il 2003 si è diplomata la prima classe dell’ultimo anno della scuola."
+    },
+    {
+      "text": "Navy and gold",
+      "of": "355d3cc2",
+      "at": [
+        "southlake-christian:history.groups[2].entries[0].title"
+      ],
+      "t": "Blu navy e oro"
+    },
+    {
+      "text": "The mascot is Eddie the Eagle.",
+      "of": "4a84d877",
+      "at": [
+        "southlake-christian:history.groups[2].entries[0].text"
+      ],
+      "t": "La mascotte è Eddie the Eagle."
+    },
+    {
+      "text": "The growth years.",
+      "of": "7c884d5d",
+      "at": [
+        "southlake-christian:history.note.strong"
+      ],
+      "t": "Gli anni della crescita."
+    },
+    {
+      "text": "Through the late 1990s and early 2000s the school added grade levels and built the Wilcox Center. It also started football, volleyball and cheerleading, and formed its Parent-Teacher Fellowship.",
+      "of": "0a25154e",
+      "at": [
+        "southlake-christian:history.note.text"
+      ],
+      "t": "Tra la fine degli anni 1990 e i primi anni 2000 la scuola ha aggiunto nuove classi e costruito il Wilcox Center. Ha anche avviato il football americano, la pallavolo e il cheerleading, e ha creato la sua Parent-Teacher Fellowship (associazione di genitori e insegnanti)."
     },
     {
       "text": "kindergarten through grade 8, 2026–27",

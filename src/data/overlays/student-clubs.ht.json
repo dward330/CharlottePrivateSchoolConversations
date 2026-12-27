@@ -316,6 +316,7 @@
         "carmel-christian:honors.societies[0].feedsFrom",
         "carmel-christian:honors.societies[3].feedsFrom",
         "gaston-day:honors.societies[0].feedsFrom",
+        "southlake-christian:honors.societies[0].feedsFrom",
         "trinity-episcopal:honors.societies[0].feedsFrom",
         "trinity-episcopal:honors.societies[1].feedsFrom",
         "charlotte-prep:honors.societies[0].feedsFrom"
@@ -1299,6 +1300,8 @@
         "hickory-grove-christian:catalog.divisions[1].tag",
         "gaston-day:catalog.divisions[0].tag",
         "gaston-day:catalog.divisions[1].tag",
+        "southlake-christian:catalog.divisions[0].tag",
+        "southlake-christian:catalog.divisions[1].tag",
         "charlotte-prep:catalog.divisions[0].tag"
       ]
     },
@@ -1783,6 +1786,7 @@
       "at": [
         "charlotte-latin:catalog.categories[2].short",
         "davidson-day:catalog.categories[0].short",
+        "southlake-christian:catalog.categories[1].short",
         "trinity-episcopal:catalog.categories[2].short",
         "charlotte-prep:catalog.categories[0].short",
         "charlotte-prep:catalog.categories[0].full"
@@ -2430,7 +2434,8 @@
         "charlotte-christian:catalog.categories[1].short",
         "covenant-day:catalog.categories[1].full",
         "carmel-christian:catalog.categories[0].short",
-        "gaston-day:catalog.categories[4].short"
+        "gaston-day:catalog.categories[4].short",
+        "southlake-christian:catalog.categories[3].short"
       ]
     },
     {
@@ -2442,7 +2447,8 @@
         "carmel-christian:catalog.categories[0].full",
         "hickory-grove-christian:catalog.categories[3].short",
         "hickory-grove-christian:catalog.categories[3].full",
-        "gaston-day:catalog.categories[4].full"
+        "gaston-day:catalog.categories[4].full",
+        "southlake-christian:catalog.categories[3].full"
       ]
     },
     {
@@ -2621,7 +2627,8 @@
       "of": "6b3bf75b",
       "at": [
         "charlotte-christian:catalog.divisions[0].label",
-        "gaston-day:catalog.divisions[2].label"
+        "gaston-day:catalog.divisions[2].label",
+        "southlake-christian:catalog.divisions[2].label"
       ]
     },
     {
@@ -3831,7 +3838,8 @@
       "of": "d945d814",
       "at": [
         "charlotte-catholic:catalog.divisions[2].tag",
-        "hickory-grove-christian:catalog.divisions[0].tag"
+        "hickory-grove-christian:catalog.divisions[0].tag",
+        "southlake-christian:catalog.divisions[2].tag"
       ]
     },
     {
@@ -4763,7 +4771,8 @@
       "at": [
         "cannon:catalog.categories[2].full",
         "covenant-day:catalog.clubs[9].note",
-        "davidson-day:catalog.categories[0].full"
+        "davidson-day:catalog.categories[0].full",
+        "southlake-christian:catalog.categories[1].full"
       ]
     },
     {
@@ -5240,14 +5249,16 @@
       "t": "Espri",
       "of": "38825d08",
       "at": [
-        "covenant-day:catalog.categories[4].short"
+        "covenant-day:catalog.categories[4].short",
+        "southlake-christian:catalog.categories[4].short"
       ]
     },
     {
       "t": "Espri / lidèchip",
       "of": "2aa31f10",
       "at": [
-        "covenant-day:catalog.categories[4].full"
+        "covenant-day:catalog.categories[4].full",
+        "southlake-christian:catalog.categories[4].full"
       ]
     },
     {
@@ -5493,7 +5504,8 @@
       "of": "df4a6673",
       "at": [
         "davidson-day:catalog.countNoun",
-        "hickory-grove-christian:catalog.countNoun"
+        "hickory-grove-christian:catalog.countNoun",
+        "southlake-christian:catalog.countNoun"
       ]
     },
     {
@@ -5775,7 +5787,8 @@
       "of": "9088343a",
       "at": [
         "carmel-christian:catalog.categories[2].full",
-        "hickory-grove-christian:catalog.categories[0].full"
+        "hickory-grove-christian:catalog.categories[0].full",
+        "southlake-christian:catalog.categories[0].full"
       ]
     },
     {
@@ -5978,7 +5991,8 @@
       "t": "Lafwa ak sèvis",
       "of": "620bd4ae",
       "at": [
-        "hickory-grove-christian:catalog.categories[0].short"
+        "hickory-grove-christian:catalog.categories[0].short",
+        "southlake-christian:catalog.categories[0].short"
       ]
     },
     {
@@ -6133,7 +6147,8 @@
       "t": "25 èdtan",
       "of": "94cee977",
       "at": [
-        "gaston-day:service.programs[2].value"
+        "gaston-day:service.programs[2].value",
+        "southlake-christian:service.programs[1].value"
       ]
     },
     {
@@ -6485,6 +6500,373 @@
       "of": "bdd8c2c2",
       "at": [
         "gaston-day:catalog.divisions[2].text"
+      ]
+    },
+    {
+      "t": "Isit la, sèvis fèt nan twa gwoup elèv, epi chak fikse pwòp règ èdtan sèvis li.",
+      "of": "3e857ba1",
+      "at": [
+        "southlake-christian:service.headline"
+      ]
+    },
+    {
+      "t": "Student Mission Fellowship dirije kanpay don lekòl la. Elèv dizyèm ane ak dènye ane yo fè vwayaj misyonè tou.",
+      "of": "5474e343",
+      "at": [
+        "southlake-christian:service.subhead"
+      ]
+    },
+    {
+      "t": "5 èdtan",
+      "of": "ab8d2367",
+      "at": [
+        "southlake-christian:service.programs[0].value"
+      ]
+    },
+    {
+      "t": "pa semès, chak manm",
+      "of": "7ea2b587",
+      "at": [
+        "southlake-christian:service.programs[0].valueLabel",
+        "southlake-christian:service.programs[2].valueLabel"
+      ]
+    },
+    {
+      "t": "SMF dirije travay lekòl la ak Caterpillar Ministries nan Huntersville. Sa gen ladan yon koleksyon jwèt pou magazen Nwèl li, sache kado anivèsè, yon kanpay Giving Tree pou ranmase lajan, titora ak yon koleksyon manje. Li sipòte Operation Christmas Child tou. Manm Upper School yo reyini vandredi maten.",
+      "of": "447e2b75",
+      "at": [
+        "southlake-christian:service.programs[0].detail"
+      ]
+    },
+    {
+      "t": "pa ane, chak manm",
+      "of": "b438c52e",
+      "at": [
+        "southlake-christian:service.programs[1].valueLabel"
+      ]
+    },
+    {
+      "t": "Chapit la sèvi lekòl la ak kominote a. Manm yo kenbe yon GPA 3.30 epi yo fè 25 èdtan sèvis chak ane. Klib la pa fè reyinyon regilye; responsab li yo reyini pou planifye pwojè sèvis.",
+      "of": "14eee54b",
+      "at": [
+        "southlake-christian:service.programs[1].detail"
+      ]
+    },
+    {
+      "t": "6 èdtan",
+      "of": "a58354e6",
+      "at": [
+        "southlake-christian:service.programs[2].value"
+      ]
+    },
+    {
+      "t": "Manm yo fè omwen sis èdtan sèvis chak semès. Sèvis se youn nan kat pilye yon elèv ekri sou yo lè l ap aplike.",
+      "of": "bfeca851",
+      "at": [
+        "southlake-christian:service.programs[2].detail"
+      ]
+    },
+    {
+      "t": "Vwayaj misyonè ak elèv ki pi jèn yo",
+      "of": "08201229",
+      "at": [
+        "southlake-christian:service.footnoteTitle"
+      ]
+    },
+    {
+      "t": "Pwofil 2025-26 lekòl la bay yon Sophomore Missions Trip nan Appalachia ak yon Senior Missions Trip nan Pòtoriko. Elèv Middle School yo ka fè volontè nan pwojè sèvis lekòl la patwone.",
+      "of": "947b587f",
+      "at": [
+        "southlake-christian:service.footnote"
+      ]
+    },
+    {
+      "t": "Lekòl la pa pibliye yon total èdtan sèvis ki fèt, ni yon règ èdtan sèvis ki aplike pou tout elèv.",
+      "of": "94c40283",
+      "at": [
+        "southlake-christian:service.flags[0].text"
+      ]
+    },
+    {
+      "t": "De gwoup onè nasyonal gen chapit isit la, epi lekòl la pibliye règ pou antre nan tou de.",
+      "of": "3b2100be",
+      "at": [
+        "southlake-christian:honors.headline"
+      ]
+    },
+    {
+      "t": "National Honor Society ak National Beta Club chak fikse yon GPA minimòm ak yon règ èdtan sèvis.",
+      "of": "d57bb5b8",
+      "at": [
+        "southlake-christian:honors.subhead"
+      ]
+    },
+    {
+      "t": "Rezilta akademik, karaktè, sèvis ak lidèchip. Elèv onzyèm ane ak dènye ane ki gen yon GPA pondere 3.94 epi ki pase de semès youn dèyè lòt nan lekòl la ka aplike. Yo voye yon aplikasyon, yon rezime, yon redaksyon ak yon lèt rekòmandasyon.",
+      "of": "58ee8c27",
+      "at": [
+        "southlake-christian:honors.societies[0].recognizes"
+      ]
+    },
+    {
+      "t": "Reyalizasyon, karaktè, lidèchip ak sèvis. Yon elèv ka antre apre yon ane nan Upper School ak yon GPA 3.30.",
+      "of": "4c7dbb82",
+      "at": [
+        "southlake-christian:honors.societies[1].recognizes"
+      ]
+    },
+    {
+      "t": "sal klas la ak sèvis",
+      "of": "d4d15b99",
+      "at": [
+        "southlake-christian:honors.societies[1].feedsFrom"
+      ]
+    },
+    {
+      "t": "Junior Marshals",
+      "of": "3e709fcf",
+      "at": [
+        "southlake-christian:honors.adjacent[0].label"
+      ]
+    },
+    {
+      "t": "Yo chwazi dis elèv onzyèm ane chak prentan pou gide evènman gradyasyon yo. Yon elèv onzyèm ane bezwen senk semès lekòl segondè isit la ak yon GPA pondere ki omwen 3.75. Aplikasyon an gen ladan yon ti redaksyon, yon rezime sèvis ak lidèchip, ak yon lèt rekòmandasyon.",
+      "of": "d9de3b9c",
+      "at": [
+        "southlake-christian:honors.adjacent[0].text"
+      ]
+    },
+    {
+      "t": "Valedictorian ak Salutatorian",
+      "of": "0d60d4ba",
+      "at": [
+        "southlake-christian:honors.adjacent[1].label"
+      ]
+    },
+    {
+      "t": "Lekòl la pa klase elèv yo pou admisyon nan inivèsite. Men, nan gradyasyon an, li nonmen yon valedictorian ak yon salutatorian, pami elèv dènye ane k ap resevwa Honors Diploma a.",
+      "of": "1e8edaa8",
+      "at": [
+        "southlake-christian:honors.adjacent[1].text"
+      ]
+    },
+    {
+      "t": "Gradyasyon ak Distenksyon",
+      "of": "c60ca549",
+      "at": [
+        "southlake-christian:honors.adjacent[2].label"
+      ]
+    },
+    {
+      "t": "Elèv ki gradye ak Honors Diploma ka resevwa Distinction (yon GPA 3.60 rive 3.99), High Distinction (4.00 rive 4.39) oswa Highest Distinction (4.40 oswa plis).",
+      "of": "2be34024",
+      "at": [
+        "southlake-christian:honors.adjacent[2].text"
+      ]
+    },
+    {
+      "t": "Prim AP Scholar",
+      "of": "130ae598",
+      "at": [
+        "southlake-christian:honors.adjacent[3].label"
+      ]
+    },
+    {
+      "t": "37 elèv te resevwa yon tit AP Scholar an me 2025.",
+      "of": "de88ad36",
+      "at": [
+        "southlake-christian:honors.adjacent[3].text"
+      ]
+    },
+    {
+      "t": "Lekòl la pa pibliye konbyen elèv ki nan chak sosyete, ni ki lè yo resevwa nouvo manm yo.",
+      "of": "aee14ce9",
+      "at": [
+        "southlake-christian:honors.flags[0].text"
+      ]
+    },
+    {
+      "t": "14 gwoup Upper School lekòl la nonmen li menm, depi Student Mission Fellowship ak de sosyete onè nasyonal rive nan Speech & Debate ak yon klib echèk.",
+      "of": "0d34d935",
+      "at": [
+        "southlake-christian:catalog.verdict"
+      ]
+    },
+    {
+      "t": "Lekòl la di se elèv yo ki dirije klib li yo epi yo chanje ane apre ane. Filtre pa kategori; chak gwoup kenbe objektif yon liy li.",
+      "of": "12119223",
+      "at": [
+        "southlake-christian:catalog.verdictHint"
+      ]
+    },
+    {
+      "t": "Akademik ak enterè",
+      "of": "f4d96702",
+      "at": [
+        "southlake-christian:catalog.categories[2].short"
+      ]
+    },
+    {
+      "t": "Klib enterè / akademik",
+      "of": "1f1fb7b3",
+      "at": [
+        "southlake-christian:catalog.categories[2].full"
+      ]
+    },
+    {
+      "t": "Dirije sèvis lekòl la ak Caterpillar Ministries ak Operation Christmas Child; reyini vandredi a 7:15 a.m.; senk èdtan volontè pa semès",
+      "of": "1dcfaf14",
+      "at": [
+        "southlake-christian:catalog.clubs[0].note"
+      ]
+    },
+    {
+      "t": "Pou fi Upper School yo: reyinyon chak semèn nan lè manje midi sou sijè biblik, fòmasyon disip ak mantora; pa gen èdtan sèvis obligatwa",
+      "of": "32c7801d",
+      "at": [
+        "southlake-christian:catalog.clubs[1].note"
+      ]
+    },
+    {
+      "t": "Se elèv yo ki dirije l",
+      "of": "fc2f7938",
+      "at": [
+        "southlake-christian:catalog.clubs[2].note"
+      ]
+    },
+    {
+      "t": "Reprezantan klas ki eli nan chak nivo Upper School",
+      "of": "113f8c81",
+      "at": [
+        "southlake-christian:catalog.clubs[3].note"
+      ]
+    },
+    {
+      "t": "Yon wòl lidèchip selektif; elèv yo aplike ak redaksyon ak yon entèvyou",
+      "of": "e8b3fe9f",
+      "at": [
+        "southlake-christian:catalog.clubs[4].note",
+        "southlake-christian:catalog.clubs[5].note"
+      ]
+    },
+    {
+      "t": "Nan lis aktivite ko-kourikoulè lekòl la nan pwofil 2025-26 li",
+      "of": "72912be3",
+      "at": [
+        "southlake-christian:catalog.clubs[6].note",
+        "southlake-christian:catalog.clubs[8].note"
+      ]
+    },
+    {
+      "t": "Anseye deba fòmèl, ak objektif pou yo konpetisyone nan nivo eta ak nivo nasyonal; reyini yon lendi sou de a 7:00 a.m.",
+      "of": "30121eda",
+      "at": [
+        "southlake-christian:catalog.clubs[7].note"
+      ]
+    },
+    {
+      "t": "Prezantasyon ak aktivite sou karyè STEM ak espesyalizasyon inivèsite; reyini nan lè manje midi yon mèkredi sou de",
+      "of": "183f8503",
+      "at": [
+        "southlake-christian:catalog.clubs[9].note"
+      ]
+    },
+    {
+      "t": "Yon klib sosyal ak aprantisaj ki bati panse kritik ak bon konpòtman nan espò; reyini madi a 3:15 p.m.",
+      "of": "03ee0979",
+      "at": [
+        "southlake-christian:catalog.clubs[10].note"
+      ]
+    },
+    {
+      "t": "Elèv onzyèm ane ak dènye ane ki gen yon GPA pondere 3.94 ka aplike; sis èdtan sèvis pa semès",
+      "of": "deb4a4fe",
+      "at": [
+        "southlake-christian:catalog.clubs[11].note"
+      ]
+    },
+    {
+      "t": "Louvri apre yon ane nan Upper School ak yon GPA 3.30; 25 èdtan sèvis pa ane",
+      "of": "e19d4ccc",
+      "at": [
+        "southlake-christian:catalog.clubs[12].note"
+      ]
+    },
+    {
+      "t": "Seksyon sipòtè elèv yo dirije nan evènman espòtif yo",
+      "of": "d8ed9283",
+      "at": [
+        "southlake-christian:catalog.clubs[13].note"
+      ]
+    },
+    {
+      "t": "Yon lis ki chanje",
+      "of": "0ba6d120",
+      "at": [
+        "southlake-christian:catalog.divisions[0].label"
+      ]
+    },
+    {
+      "t": "Lekòl la di se elèv yo ki dirije klib Upper School yo, epi yo varye ane apre ane lè lidè elèv yo chanje. Gen kèk ki fonksyone chak ane. Fèy Quick Facts li konte plis pase 10 klib pwofesè ak elèv dirije.",
+      "of": "14cdce5f",
+      "at": [
+        "southlake-christian:catalog.divisions[0].text"
+      ]
+    },
+    {
+      "t": "Klas 7 ak 8",
+      "of": "d5ed6bd1",
+      "at": [
+        "southlake-christian:catalog.divisions[1].label"
+      ]
+    },
+    {
+      "t": "Lekòl la dekri aktivite ko-kourikoulè li yo kòm louvri pou elèv nan klas 7–12. Mizikal prentan an louvri pou tout klas Upper School yo ak pou kèk klas Middle School.",
+      "of": "e6799f84",
+      "at": [
+        "southlake-christian:catalog.divisions[1].text"
+      ]
+    },
+    {
+      "t": "Lekòl la pa pibliye okenn lis klib Middle School. Li di elèv Middle School yo ka antre nan konkou lekòl la, konkou rejyonal ak konkou eta a nan òtograf, matematik, diskou ak atizay, epi yo ka patisipe nan pèfòmans mizik ak teyat.",
+      "of": "57697595",
+      "at": [
+        "southlake-christian:catalog.divisions[2].text"
+      ]
+    },
+    {
+      "t": "southlakechristian.org — Upper School Co-curriculars",
+      "of": "38ee278c",
+      "at": [
+        "southlake-christian:catalog.sourceLinks[0].label"
+      ]
+    },
+    {
+      "t": "southlakechristian.org — Upper School (klib ak FAQ)",
+      "of": "8a89abeb",
+      "at": [
+        "southlake-christian:catalog.sourceLinks[1].label"
+      ]
+    },
+    {
+      "t": "southlakechristian.org — Pwofil lekòl la 2025-26",
+      "of": "c6d0d107",
+      "at": [
+        "southlake-christian:catalog.sourceLinks[2].label"
+      ]
+    },
+    {
+      "t": "southlakechristian.org — Upper School Quick Facts",
+      "of": "595feb1c",
+      "at": [
+        "southlake-christian:catalog.sourceLinks[3].label"
+      ]
+    },
+    {
+      "t": "southlakechristian.org — Middle School",
+      "of": "ab4b723b",
+      "at": [
+        "southlake-christian:catalog.sourceLinks[4].label"
       ]
     },
     {

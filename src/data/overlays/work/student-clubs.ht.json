@@ -358,6 +358,7 @@
         "carmel-christian:honors.societies[0].feedsFrom",
         "carmel-christian:honors.societies[3].feedsFrom",
         "gaston-day:honors.societies[0].feedsFrom",
+        "southlake-christian:honors.societies[0].feedsFrom",
         "trinity-episcopal:honors.societies[0].feedsFrom",
         "trinity-episcopal:honors.societies[1].feedsFrom",
         "charlotte-prep:honors.societies[0].feedsFrom"
@@ -1469,6 +1470,8 @@
         "hickory-grove-christian:catalog.divisions[1].tag",
         "gaston-day:catalog.divisions[0].tag",
         "gaston-day:catalog.divisions[1].tag",
+        "southlake-christian:catalog.divisions[0].tag",
+        "southlake-christian:catalog.divisions[1].tag",
         "charlotte-prep:catalog.divisions[0].tag"
       ],
       "t": "Rapòte pa lekòl la"
@@ -2019,6 +2022,7 @@
       "at": [
         "charlotte-latin:catalog.categories[2].short",
         "davidson-day:catalog.categories[0].short",
+        "southlake-christian:catalog.categories[1].short",
         "trinity-episcopal:catalog.categories[2].short",
         "charlotte-prep:catalog.categories[0].short",
         "charlotte-prep:catalog.categories[0].full"
@@ -2756,7 +2760,8 @@
         "charlotte-christian:catalog.categories[1].short",
         "covenant-day:catalog.categories[1].full",
         "carmel-christian:catalog.categories[0].short",
-        "gaston-day:catalog.categories[4].short"
+        "gaston-day:catalog.categories[4].short",
+        "southlake-christian:catalog.categories[3].short"
       ],
       "t": "Sosyete onè"
     },
@@ -2769,7 +2774,8 @@
         "carmel-christian:catalog.categories[0].full",
         "hickory-grove-christian:catalog.categories[3].short",
         "hickory-grove-christian:catalog.categories[3].full",
-        "gaston-day:catalog.categories[4].full"
+        "gaston-day:catalog.categories[4].full",
+        "southlake-christian:catalog.categories[3].full"
       ],
       "t": "Sosyete onè"
     },
@@ -2973,7 +2979,8 @@
       "of": "6b3bf75b",
       "at": [
         "charlotte-christian:catalog.divisions[0].label",
-        "gaston-day:catalog.divisions[2].label"
+        "gaston-day:catalog.divisions[2].label",
+        "southlake-christian:catalog.divisions[2].label"
       ],
       "t": "Middle School (5–8)"
     },
@@ -4353,7 +4360,8 @@
       "of": "d945d814",
       "at": [
         "charlotte-catholic:catalog.divisions[2].tag",
-        "hickory-grove-christian:catalog.divisions[0].tag"
+        "hickory-grove-christian:catalog.divisions[0].tag",
+        "southlake-christian:catalog.divisions[2].tag"
       ],
       "t": "Pa pibliye"
     },
@@ -5416,7 +5424,8 @@
       "at": [
         "cannon:catalog.categories[2].full",
         "covenant-day:catalog.clubs[9].note",
-        "davidson-day:catalog.categories[0].full"
+        "davidson-day:catalog.categories[0].full",
+        "southlake-christian:catalog.categories[1].full"
       ],
       "t": "Lidèchip elèv"
     },
@@ -5960,7 +5969,8 @@
       "text": "Spirit",
       "of": "38825d08",
       "at": [
-        "covenant-day:catalog.categories[4].short"
+        "covenant-day:catalog.categories[4].short",
+        "southlake-christian:catalog.categories[4].short"
       ],
       "t": "Espri"
     },
@@ -5968,7 +5978,8 @@
       "text": "Spirit / leadership",
       "of": "2aa31f10",
       "at": [
-        "covenant-day:catalog.categories[4].full"
+        "covenant-day:catalog.categories[4].full",
+        "southlake-christian:catalog.categories[4].full"
       ],
       "t": "Espri / lidèchip"
     },
@@ -6249,7 +6260,8 @@
       "of": "df4a6673",
       "at": [
         "davidson-day:catalog.countNoun",
-        "hickory-grove-christian:catalog.countNoun"
+        "hickory-grove-christian:catalog.countNoun",
+        "southlake-christian:catalog.countNoun"
       ],
       "t": "gwoup lekòl la nonmen"
     },
@@ -6571,7 +6583,8 @@
       "of": "9088343a",
       "at": [
         "carmel-christian:catalog.categories[2].full",
-        "hickory-grove-christian:catalog.categories[0].full"
+        "hickory-grove-christian:catalog.categories[0].full",
+        "southlake-christian:catalog.categories[0].full"
       ],
       "t": "Sèvis / disip"
     },
@@ -6803,7 +6816,8 @@
       "text": "Faith & service",
       "of": "620bd4ae",
       "at": [
-        "hickory-grove-christian:catalog.categories[0].short"
+        "hickory-grove-christian:catalog.categories[0].short",
+        "southlake-christian:catalog.categories[0].short"
       ],
       "t": "Lafwa ak sèvis"
     },
@@ -6980,7 +6994,8 @@
       "text": "25 hrs",
       "of": "94cee977",
       "at": [
-        "gaston-day:service.programs[2].value"
+        "gaston-day:service.programs[2].value",
+        "southlake-christian:service.programs[1].value"
       ],
       "t": "25 èdtan"
     },
@@ -7384,6 +7399,425 @@
         "gaston-day:catalog.divisions[2].text"
       ],
       "t": "Elèv Middle School yo pran sesyon LEAD obligatwa ansanm ak koral, fanfa, atizay oswa dram. Spartan Strong Volunteer Service Award la rekonèt 50+ èdtan sèvis pa ane."
+    },
+    {
+      "text": "Service here runs through three student groups, and each one sets its own service-hour rule.",
+      "of": "3e857ba1",
+      "at": [
+        "southlake-christian:service.headline"
+      ],
+      "t": "Isit la, sèvis fèt nan twa gwoup elèv, epi chak fikse pwòp règ èdtan sèvis li."
+    },
+    {
+      "text": "Student Mission Fellowship leads the school’s giving drives. Sophomores and seniors also go on mission trips.",
+      "of": "5474e343",
+      "at": [
+        "southlake-christian:service.subhead"
+      ],
+      "t": "Student Mission Fellowship dirije kanpay don lekòl la. Elèv dizyèm ane ak dènye ane yo fè vwayaj misyonè tou."
+    },
+    {
+      "text": "5 hrs",
+      "of": "ab8d2367",
+      "at": [
+        "southlake-christian:service.programs[0].value"
+      ],
+      "t": "5 èdtan"
+    },
+    {
+      "text": "per semester, each member",
+      "of": "7ea2b587",
+      "at": [
+        "southlake-christian:service.programs[0].valueLabel",
+        "southlake-christian:service.programs[2].valueLabel"
+      ],
+      "t": "pa semès, chak manm"
+    },
+    {
+      "text": "SMF leads the school’s work with Caterpillar Ministries in Huntersville. That includes a toy drive for its Christmas store, birthday gift bags, a Giving Tree fundraiser, tutoring and a food drive. It also supports Operation Christmas Child. Upper School members meet on Friday mornings.",
+      "of": "447e2b75",
+      "at": [
+        "southlake-christian:service.programs[0].detail"
+      ],
+      "t": "SMF dirije travay lekòl la ak Caterpillar Ministries nan Huntersville. Sa gen ladan yon koleksyon jwèt pou magazen Nwèl li, sache kado anivèsè, yon kanpay Giving Tree pou ranmase lajan, titora ak yon koleksyon manje. Li sipòte Operation Christmas Child tou. Manm Upper School yo reyini vandredi maten."
+    },
+    {
+      "text": "per year, each member",
+      "of": "b438c52e",
+      "at": [
+        "southlake-christian:service.programs[1].valueLabel"
+      ],
+      "t": "pa ane, chak manm"
+    },
+    {
+      "text": "The chapter serves the school and the community. Members keep a 3.30 GPA and complete 25 service hours each year. The club holds no regular meetings; its officers meet to plan service projects.",
+      "of": "14eee54b",
+      "at": [
+        "southlake-christian:service.programs[1].detail"
+      ],
+      "t": "Chapit la sèvi lekòl la ak kominote a. Manm yo kenbe yon GPA 3.30 epi yo fè 25 èdtan sèvis chak ane. Klib la pa fè reyinyon regilye; responsab li yo reyini pou planifye pwojè sèvis."
+    },
+    {
+      "text": "6 hrs",
+      "of": "a58354e6",
+      "at": [
+        "southlake-christian:service.programs[2].value"
+      ],
+      "t": "6 èdtan"
+    },
+    {
+      "text": "Members complete at least six service hours each semester. Service is one of the four pillars a student writes about when applying.",
+      "of": "bfeca851",
+      "at": [
+        "southlake-christian:service.programs[2].detail"
+      ],
+      "t": "Manm yo fè omwen sis èdtan sèvis chak semès. Sèvis se youn nan kat pilye yon elèv ekri sou yo lè l ap aplike."
+    },
+    {
+      "text": "Mission trips and younger students",
+      "of": "08201229",
+      "at": [
+        "southlake-christian:service.footnoteTitle"
+      ],
+      "t": "Vwayaj misyonè ak elèv ki pi jèn yo"
+    },
+    {
+      "text": "The school’s 2025-26 profile lists a Sophomore Missions Trip to Appalachia and a Senior Missions Trip to Puerto Rico. Middle School students may volunteer for service projects the school sponsors.",
+      "of": "947b587f",
+      "at": [
+        "southlake-christian:service.footnote"
+      ],
+      "t": "Pwofil 2025-26 lekòl la bay yon Sophomore Missions Trip nan Appalachia ak yon Senior Missions Trip nan Pòtoriko. Elèv Middle School yo ka fè volontè nan pwojè sèvis lekòl la patwone."
+    },
+    {
+      "text": "The school does not publish a total of hours served, or a service-hour rule that applies to every student.",
+      "of": "94c40283",
+      "at": [
+        "southlake-christian:service.flags[0].text"
+      ],
+      "t": "Lekòl la pa pibliye yon total èdtan sèvis ki fèt, ni yon règ èdtan sèvis ki aplike pou tout elèv."
+    },
+    {
+      "text": "Two national honor groups have chapters here, and the school publishes the entry rules for both.",
+      "of": "3b2100be",
+      "at": [
+        "southlake-christian:honors.headline"
+      ],
+      "t": "De gwoup onè nasyonal gen chapit isit la, epi lekòl la pibliye règ pou antre nan tou de."
+    },
+    {
+      "text": "National Honor Society and National Beta Club each set a GPA floor and a service-hour rule.",
+      "of": "d57bb5b8",
+      "at": [
+        "southlake-christian:honors.subhead"
+      ],
+      "t": "National Honor Society ak National Beta Club chak fikse yon GPA minimòm ak yon règ èdtan sèvis."
+    },
+    {
+      "text": "Scholarship, character, service and leadership. Juniors and seniors with a 3.94 weighted GPA and two straight semesters at the school may apply. They send an application, a resume, an essay and a letter of recommendation.",
+      "of": "58ee8c27",
+      "at": [
+        "southlake-christian:honors.societies[0].recognizes"
+      ],
+      "t": "Rezilta akademik, karaktè, sèvis ak lidèchip. Elèv onzyèm ane ak dènye ane ki gen yon GPA pondere 3.94 epi ki pase de semès youn dèyè lòt nan lekòl la ka aplike. Yo voye yon aplikasyon, yon rezime, yon redaksyon ak yon lèt rekòmandasyon."
+    },
+    {
+      "text": "Achievement, character, leadership and service. A student may join after one year of Upper School with a 3.30 GPA.",
+      "of": "4c7dbb82",
+      "at": [
+        "southlake-christian:honors.societies[1].recognizes"
+      ],
+      "t": "Reyalizasyon, karaktè, lidèchip ak sèvis. Yon elèv ka antre apre yon ane nan Upper School ak yon GPA 3.30."
+    },
+    {
+      "text": "the classroom and service",
+      "of": "d4d15b99",
+      "at": [
+        "southlake-christian:honors.societies[1].feedsFrom"
+      ],
+      "t": "sal klas la ak sèvis"
+    },
+    {
+      "text": "Junior Marshals",
+      "of": "3e709fcf",
+      "at": [
+        "southlake-christian:honors.adjacent[0].label"
+      ],
+      "t": "Junior Marshals"
+    },
+    {
+      "text": "Ten juniors are chosen each spring to guide graduation events. A junior needs five high school semesters at the school and a weighted GPA of at least 3.75. The application includes a short essay, a service and leadership resume and a letter of recommendation.",
+      "of": "d9de3b9c",
+      "at": [
+        "southlake-christian:honors.adjacent[0].text"
+      ],
+      "t": "Yo chwazi dis elèv onzyèm ane chak prentan pou gide evènman gradyasyon yo. Yon elèv onzyèm ane bezwen senk semès lekòl segondè isit la ak yon GPA pondere ki omwen 3.75. Aplikasyon an gen ladan yon ti redaksyon, yon rezime sèvis ak lidèchip, ak yon lèt rekòmandasyon."
+    },
+    {
+      "text": "Valedictorian and Salutatorian",
+      "of": "0d60d4ba",
+      "at": [
+        "southlake-christian:honors.adjacent[1].label"
+      ],
+      "t": "Valedictorian ak Salutatorian"
+    },
+    {
+      "text": "The school does not rank students for college admissions. It does name a valedictorian and a salutatorian at graduation, from seniors earning the Honors Diploma.",
+      "of": "1e8edaa8",
+      "at": [
+        "southlake-christian:honors.adjacent[1].text"
+      ],
+      "t": "Lekòl la pa klase elèv yo pou admisyon nan inivèsite. Men, nan gradyasyon an, li nonmen yon valedictorian ak yon salutatorian, pami elèv dènye ane k ap resevwa Honors Diploma a."
+    },
+    {
+      "text": "Graduation with Distinction",
+      "of": "c60ca549",
+      "at": [
+        "southlake-christian:honors.adjacent[2].label"
+      ],
+      "t": "Gradyasyon ak Distenksyon"
+    },
+    {
+      "text": "Honors Diploma graduates can earn Distinction (a GPA of 3.60 to 3.99), High Distinction (4.00 to 4.39) or Highest Distinction (4.40 and above).",
+      "of": "2be34024",
+      "at": [
+        "southlake-christian:honors.adjacent[2].text"
+      ],
+      "t": "Elèv ki gradye ak Honors Diploma ka resevwa Distinction (yon GPA 3.60 rive 3.99), High Distinction (4.00 rive 4.39) oswa Highest Distinction (4.40 oswa plis)."
+    },
+    {
+      "text": "AP Scholar awards",
+      "of": "130ae598",
+      "at": [
+        "southlake-christian:honors.adjacent[3].label"
+      ],
+      "t": "Prim AP Scholar"
+    },
+    {
+      "text": "37 students earned an AP Scholar designation in May 2025.",
+      "of": "de88ad36",
+      "at": [
+        "southlake-christian:honors.adjacent[3].text"
+      ],
+      "t": "37 elèv te resevwa yon tit AP Scholar an me 2025."
+    },
+    {
+      "text": "The school does not publish how many students belong to either society, or when new members are inducted.",
+      "of": "aee14ce9",
+      "at": [
+        "southlake-christian:honors.flags[0].text"
+      ],
+      "t": "Lekòl la pa pibliye konbyen elèv ki nan chak sosyete, ni ki lè yo resevwa nouvo manm yo."
+    },
+    {
+      "text": "14 Upper School groups the school names itself, from Student Mission Fellowship and two national honor societies to Speech & Debate and a chess club.",
+      "of": "0d34d935",
+      "at": [
+        "southlake-christian:catalog.verdict"
+      ],
+      "t": "14 gwoup Upper School lekòl la nonmen li menm, depi Student Mission Fellowship ak de sosyete onè nasyonal rive nan Speech & Debate ak yon klib echèk."
+    },
+    {
+      "text": "The school says its clubs are student-led and change from year to year. Filter by category; each group keeps its one-line purpose.",
+      "of": "12119223",
+      "at": [
+        "southlake-christian:catalog.verdictHint"
+      ],
+      "t": "Lekòl la di se elèv yo ki dirije klib li yo epi yo chanje ane apre ane. Filtre pa kategori; chak gwoup kenbe objektif yon liy li."
+    },
+    {
+      "text": "Academic & interest",
+      "of": "f4d96702",
+      "at": [
+        "southlake-christian:catalog.categories[2].short"
+      ],
+      "t": "Akademik ak enterè"
+    },
+    {
+      "text": "Interest / academic club",
+      "of": "1f1fb7b3",
+      "at": [
+        "southlake-christian:catalog.categories[2].full"
+      ],
+      "t": "Klib enterè / akademik"
+    },
+    {
+      "text": "Leads the school’s service with Caterpillar Ministries and Operation Christmas Child; meets Fridays at 7:15 a.m.; five volunteer hours a semester",
+      "of": "1dcfaf14",
+      "at": [
+        "southlake-christian:catalog.clubs[0].note"
+      ],
+      "t": "Dirije sèvis lekòl la ak Caterpillar Ministries ak Operation Christmas Child; reyini vandredi a 7:15 a.m.; senk èdtan volontè pa semès"
+    },
+    {
+      "text": "For Upper School girls: weekly lunch meetings on biblical topics, discipleship and mentoring; no service hours required",
+      "of": "32c7801d",
+      "at": [
+        "southlake-christian:catalog.clubs[1].note"
+      ],
+      "t": "Pou fi Upper School yo: reyinyon chak semèn nan lè manje midi sou sijè biblik, fòmasyon disip ak mantora; pa gen èdtan sèvis obligatwa"
+    },
+    {
+      "text": "Student-led",
+      "of": "fc2f7938",
+      "at": [
+        "southlake-christian:catalog.clubs[2].note"
+      ],
+      "t": "Se elèv yo ki dirije l"
+    },
+    {
+      "text": "Class representatives elected from every Upper School grade",
+      "of": "113f8c81",
+      "at": [
+        "southlake-christian:catalog.clubs[3].note"
+      ],
+      "t": "Reprezantan klas ki eli nan chak nivo Upper School"
+    },
+    {
+      "text": "A selective leadership role; students apply with essays and an interview",
+      "of": "e8b3fe9f",
+      "at": [
+        "southlake-christian:catalog.clubs[4].note",
+        "southlake-christian:catalog.clubs[5].note"
+      ],
+      "t": "Yon wòl lidèchip selektif; elèv yo aplike ak redaksyon ak yon entèvyou"
+    },
+    {
+      "text": "Listed among the school’s co-curriculars in its 2025-26 profile",
+      "of": "72912be3",
+      "at": [
+        "southlake-christian:catalog.clubs[6].note",
+        "southlake-christian:catalog.clubs[8].note"
+      ],
+      "t": "Nan lis aktivite ko-kourikoulè lekòl la nan pwofil 2025-26 li"
+    },
+    {
+      "text": "Teaches formal debate, with the goal of competing at state and national level; meets every other Monday at 7:00 a.m.",
+      "of": "30121eda",
+      "at": [
+        "southlake-christian:catalog.clubs[7].note"
+      ],
+      "t": "Anseye deba fòmèl, ak objektif pou yo konpetisyone nan nivo eta ak nivo nasyonal; reyini yon lendi sou de a 7:00 a.m."
+    },
+    {
+      "text": "Presentations and activities on STEM careers and college majors; meets at lunch on alternate Wednesdays",
+      "of": "183f8503",
+      "at": [
+        "southlake-christian:catalog.clubs[9].note"
+      ],
+      "t": "Prezantasyon ak aktivite sou karyè STEM ak espesyalizasyon inivèsite; reyini nan lè manje midi yon mèkredi sou de"
+    },
+    {
+      "text": "A social and learning club that builds critical thinking and sportsmanship; meets Tuesdays at 3:15 p.m.",
+      "of": "03ee0979",
+      "at": [
+        "southlake-christian:catalog.clubs[10].note"
+      ],
+      "t": "Yon klib sosyal ak aprantisaj ki bati panse kritik ak bon konpòtman nan espò; reyini madi a 3:15 p.m."
+    },
+    {
+      "text": "Juniors and seniors with a 3.94 weighted GPA may apply; six service hours a semester",
+      "of": "deb4a4fe",
+      "at": [
+        "southlake-christian:catalog.clubs[11].note"
+      ],
+      "t": "Elèv onzyèm ane ak dènye ane ki gen yon GPA pondere 3.94 ka aplike; sis èdtan sèvis pa semès"
+    },
+    {
+      "text": "Open after one year of Upper School with a 3.30 GPA; 25 service hours a year",
+      "of": "e19d4ccc",
+      "at": [
+        "southlake-christian:catalog.clubs[12].note"
+      ],
+      "t": "Louvri apre yon ane nan Upper School ak yon GPA 3.30; 25 èdtan sèvis pa ane"
+    },
+    {
+      "text": "The student-led cheering section at athletic events",
+      "of": "d8ed9283",
+      "at": [
+        "southlake-christian:catalog.clubs[13].note"
+      ],
+      "t": "Seksyon sipòtè elèv yo dirije nan evènman espòtif yo"
+    },
+    {
+      "text": "A list that changes",
+      "of": "0ba6d120",
+      "at": [
+        "southlake-christian:catalog.divisions[0].label"
+      ],
+      "t": "Yon lis ki chanje"
+    },
+    {
+      "text": "The school says Upper School clubs are led by students and vary from year to year as student leaders change. Some run every year. Its Quick Facts sheet counts over 10 clubs led by faculty and students.",
+      "of": "14cdce5f",
+      "at": [
+        "southlake-christian:catalog.divisions[0].text"
+      ],
+      "t": "Lekòl la di se elèv yo ki dirije klib Upper School yo, epi yo varye ane apre ane lè lidè elèv yo chanje. Gen kèk ki fonksyone chak ane. Fèy Quick Facts li konte plis pase 10 klib pwofesè ak elèv dirije."
+    },
+    {
+      "text": "Grades 7 and 8",
+      "of": "d5ed6bd1",
+      "at": [
+        "southlake-christian:catalog.divisions[1].label"
+      ],
+      "t": "Klas 7 ak 8"
+    },
+    {
+      "text": "The school describes its co-curricular activities as open to students in grades 7–12. The spring musical is open to all Upper School grades and to some Middle School grades.",
+      "of": "e6799f84",
+      "at": [
+        "southlake-christian:catalog.divisions[1].text"
+      ],
+      "t": "Lekòl la dekri aktivite ko-kourikoulè li yo kòm louvri pou elèv nan klas 7–12. Mizikal prentan an louvri pou tout klas Upper School yo ak pou kèk klas Middle School."
+    },
+    {
+      "text": "The school publishes no Middle School club list. It says Middle School students can enter school, regional and state contests in spelling, math, speech and art, and can join music and drama performances.",
+      "of": "57697595",
+      "at": [
+        "southlake-christian:catalog.divisions[2].text"
+      ],
+      "t": "Lekòl la pa pibliye okenn lis klib Middle School. Li di elèv Middle School yo ka antre nan konkou lekòl la, konkou rejyonal ak konkou eta a nan òtograf, matematik, diskou ak atizay, epi yo ka patisipe nan pèfòmans mizik ak teyat."
+    },
+    {
+      "text": "southlakechristian.org — Upper School Co-curriculars",
+      "of": "38ee278c",
+      "at": [
+        "southlake-christian:catalog.sourceLinks[0].label"
+      ],
+      "t": "southlakechristian.org — Upper School Co-curriculars"
+    },
+    {
+      "text": "southlakechristian.org — Upper School (Clubs and FAQ)",
+      "of": "8a89abeb",
+      "at": [
+        "southlake-christian:catalog.sourceLinks[1].label"
+      ],
+      "t": "southlakechristian.org — Upper School (klib ak FAQ)"
+    },
+    {
+      "text": "southlakechristian.org — 2025-26 School Profile",
+      "of": "c6d0d107",
+      "at": [
+        "southlake-christian:catalog.sourceLinks[2].label"
+      ],
+      "t": "southlakechristian.org — Pwofil lekòl la 2025-26"
+    },
+    {
+      "text": "southlakechristian.org — Upper School Quick Facts",
+      "of": "595feb1c",
+      "at": [
+        "southlake-christian:catalog.sourceLinks[3].label"
+      ],
+      "t": "southlakechristian.org — Upper School Quick Facts"
+    },
+    {
+      "text": "southlakechristian.org — Middle School",
+      "of": "ab4b723b",
+      "at": [
+        "southlake-christian:catalog.sourceLinks[4].label"
+      ],
+      "t": "southlakechristian.org — Middle School"
     },
     {
       "text": "Five student affinity groups, two parent affinity groups, and chapel services for the community's many traditions — led by an Assistant Head of School for Belonging and Community Engagement.",

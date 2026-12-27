@@ -174,7 +174,8 @@
         "davidson-day:ladder.divisions[2].grades",
         "carmel-christian:ladder.divisions[2].grades",
         "hickory-grove-christian:ladder.divisions[2].grades",
-        "gaston-day:ladder.divisions[2].grades"
+        "gaston-day:ladder.divisions[2].grades",
+        "southlake-christian:ladder.divisions[2].grades"
       ],
       "t": "9–12"
     },
@@ -345,7 +346,9 @@
         "charlotte-country-day:theatre.season[2].season",
         "covenant-day:visual.exhibits[1].when",
         "carmel-christian:theatre.season[2].season",
-        "gaston-day:theatre.season[1].season"
+        "gaston-day:theatre.season[1].season",
+        "southlake-christian:theatre.season[0].season",
+        "southlake-christian:theatre.season[1].season"
       ],
       "t": "వసంతం"
     },
@@ -358,7 +361,8 @@
         "charlotte-catholic:theatre.season[1].kind",
         "charlotte-catholic:theatre.season[2].kind",
         "charlotte-country-day:theatre.season[1].kind",
-        "gaston-day:theatre.season[1].kind"
+        "gaston-day:theatre.season[1].kind",
+        "southlake-christian:theatre.season[0].kind"
       ],
       "t": "సంగీత నాటకం"
     },
@@ -1536,6 +1540,7 @@
       "at": [
         "charlotte-latin:visual.exhibits[2].when",
         "covenant-day:theatre.season[2].season",
+        "southlake-christian:visual.exhibits[1].when",
         "charlotte-prep:theatre.season[3].season"
       ],
       "t": "ఏప్రిల్"
@@ -1785,7 +1790,8 @@
       "of": "e110cc75",
       "at": [
         "charlotte-christian:ladder.divisions[0].grades",
-        "charlotte-country-day:ladder.divisions[0].grades"
+        "charlotte-country-day:ladder.divisions[0].grades",
+        "southlake-christian:ladder.divisions[0].grades"
       ],
       "t": "JK–4"
     },
@@ -1813,6 +1819,7 @@
         "cannon:ladder.divisions[1].grades",
         "davidson-day:ladder.divisions[1].grades",
         "gaston-day:ladder.divisions[1].grades",
+        "southlake-christian:ladder.divisions[1].grades",
         "charlotte-prep:ladder.divisions[2].grades"
       ],
       "t": "5–8"
@@ -7626,6 +7633,7 @@
       "at": [
         "hickory-grove-christian:music.tracks[1].label",
         "gaston-day:music.tracks[0].label",
+        "southlake-christian:music.tracks[1].label",
         "trinity-episcopal:theatre.season[1].season"
       ],
       "t": "Middle School"
@@ -8663,6 +8671,729 @@
       "t": "International Thespian Society troupe ఏదైనా ఉందా, మరియు దాని చేరిక నిబంధనలు ఏమిటి?"
     },
     {
+      "text": "Art and music start as weekly classes in JK and build to for-credit ensembles, studio courses and a yearly musical in the Upper School.",
+      "of": "bf927a98",
+      "at": [
+        "southlake-christian:ladder.headline"
+      ],
+      "t": "కళ, సంగీతం JKలో వారానికోసారి తరగతులుగా మొదలై, Upper Schoolలో క్రెడిట్ ఇచ్చే బృందాలు, స్టూడియో కోర్సులు, ఏటా జరిగే ఒక సంగీత నాటకం వరకు ఎదుగుతాయి."
+    },
+    {
+      "text": "Every Upper School student must earn two arts credits to graduate, and freshmen must take an arts course.",
+      "of": "6846a7bb",
+      "at": [
+        "southlake-christian:ladder.subhead"
+      ],
+      "t": "గ్రాడ్యుయేట్ కావడానికి ప్రతి Upper School విద్యార్థి రెండు కళల క్రెడిట్లు సాధించాలి, మొదటి సంవత్సరం విద్యార్థులు తప్పనిసరిగా ఒక కళల కోర్సు తీసుకోవాలి."
+    },
+    {
+      "text": "arts taught in all three divisions",
+      "of": "7175aaae",
+      "at": [
+        "southlake-christian:ladder.stats[0].label"
+      ],
+      "t": "మూడు విభాగాల్లోనూ బోధించే కళలు"
+    },
+    {
+      "text": "Upper School arts courses on the 2026-27 list",
+      "of": "5c2dccd3",
+      "at": [
+        "southlake-christian:ladder.stats[1].label"
+      ],
+      "t": "2026-27 జాబితాలోని Upper School కళల కోర్సులు"
+    },
+    {
+      "text": "Upper School ensembles taken for credit",
+      "of": "b11c6532",
+      "at": [
+        "southlake-christian:ladder.stats[2].label"
+      ],
+      "t": "క్రెడిట్ కోసం తీసుకునే Upper School బృందాలు"
+    },
+    {
+      "text": "arts credits needed to graduate",
+      "of": "769c63fc",
+      "at": [
+        "southlake-christian:ladder.stats[3].label"
+      ],
+      "t": "గ్రాడ్యుయేట్ కావడానికి అవసరమైన కళల క్రెడిట్లు"
+    },
+    {
+      "text": "Art every week: drawing, painting and sculpture",
+      "of": "91c6bf03",
+      "at": [
+        "southlake-christian:ladder.divisions[0].items[0]"
+      ],
+      "t": "ప్రతి వారం కళ: డ్రాయింగ్, పెయింటింగ్, శిల్పకళ"
+    },
+    {
+      "text": "Music every week: rhythm, melody and a first try at instruments",
+      "of": "1f4c5d45",
+      "at": [
+        "southlake-christian:ladder.divisions[0].items[1]"
+      ],
+      "t": "ప్రతి వారం సంగీతం: లయ, రాగం, మొదటిసారి వాయిద్యాలను ప్రయత్నించడం"
+    },
+    {
+      "text": "Christmas programs on stage each December",
+      "of": "dba7e487",
+      "at": [
+        "southlake-christian:ladder.divisions[0].items[2]"
+      ],
+      "t": "ప్రతి డిసెంబర్‌లో వేదికపై క్రిస్మస్ కార్యక్రమాలు"
+    },
+    {
+      "text": "Art in grades 5–8: drawing, painting, sculpture and digital art",
+      "of": "d1133028",
+      "at": [
+        "southlake-christian:ladder.divisions[1].items[0]"
+      ],
+      "t": "5–8 తరగతుల్లో కళ: డ్రాయింగ్, పెయింటింగ్, శిల్పకళ, డిజిటల్ కళ"
+    },
+    {
+      "text": "Choir and Band, with winter and spring concerts",
+      "of": "d17f8980",
+      "at": [
+        "southlake-christian:ladder.divisions[1].items[1]"
+      ],
+      "t": "Choir, Band; శీతాకాల, వసంత కచేరీలతో"
+    },
+    {
+      "text": "Grades 7 and 8 may audition for the spring musical",
+      "of": "3692c322",
+      "at": [
+        "southlake-christian:ladder.divisions[1].items[2]"
+      ],
+      "t": "7, 8 తరగతుల విద్యార్థులు వసంత సంగీత నాటకానికి ఆడిషన్ ఇవ్వవచ్చు"
+    },
+    {
+      "text": "Seven visual arts courses, including photography and graphic design",
+      "of": "60ede2d7",
+      "at": [
+        "southlake-christian:ladder.divisions[2].items[0]"
+      ],
+      "t": "ఫోటోగ్రఫీ, గ్రాఫిక్ డిజైన్‌తో సహా ఏడు దృశ్య కళల కోర్సులు"
+    },
+    {
+      "text": "Chapel Band, Concert Choir, Symphonic Band and a Theater course",
+      "of": "43930f5d",
+      "at": [
+        "southlake-christian:ladder.divisions[2].items[1]"
+      ],
+      "t": "Chapel Band, Concert Choir, Symphonic Band, ఒక Theater కోర్సు"
+    },
+    {
+      "text": "A full spring musical with cast, crew and orchestra",
+      "of": "4d3b2e30",
+      "at": [
+        "southlake-christian:ladder.divisions[2].items[2]"
+      ],
+      "t": "నటీనటులు, సాంకేతిక బృందం, ఆర్కెస్ట్రాతో పూర్తి స్థాయి వసంత సంగీత నాటకం"
+    },
+    {
+      "text": "Beyond the class schedule",
+      "of": "51b77fbe",
+      "at": [
+        "southlake-christian:ladder.enrichmentTitle"
+      ],
+      "t": "తరగతి టైమ్‌టేబుల్‌కు మించి"
+    },
+    {
+      "text": "Celebration of the Arts Week",
+      "of": "81c7af25",
+      "at": [
+        "southlake-christian:ladder.enrichment[0].label"
+      ],
+      "t": "Celebration of the Arts Week"
+    },
+    {
+      "text": "April 20–23, 2027 in the Worship Center: an art gallery and adjudication, a band concert, a choir concert and an all-school talent show.",
+      "of": "00afcc3c",
+      "at": [
+        "southlake-christian:ladder.enrichment[0].text"
+      ],
+      "t": "ఏప్రిల్ 20–23, 2027, Worship Centerలో: ఆర్ట్ గ్యాలరీ, న్యాయనిర్ణేతల మూల్యాంకనం, బ్యాండ్ కచేరీ, గాన బృంద కచేరీ, పాఠశాల మొత్తానికి ప్రతిభా ప్రదర్శన."
+    },
+    {
+      "text": "Chapel",
+      "of": "2b5c68ee",
+      "at": [
+        "southlake-christian:ladder.enrichment[1].label"
+      ],
+      "t": "చాపెల్"
+    },
+    {
+      "text": "Chapel Band students lead the music at Middle and Upper School chapel on Wednesdays.",
+      "of": "aedd86c9",
+      "at": [
+        "southlake-christian:ladder.enrichment[1].text"
+      ],
+      "t": "బుధవారాల్లో Middle School, Upper School చాపెల్‌లో Chapel Band విద్యార్థులు సంగీతాన్ని నడిపిస్తారు."
+    },
+    {
+      "text": "Off-campus performances",
+      "of": "df6b064f",
+      "at": [
+        "southlake-christian:ladder.enrichment[2].label"
+      ],
+      "t": "క్యాంపస్ వెలుపల ప్రదర్శనలు"
+    },
+    {
+      "text": "The 2026-27 calendar lists the Concert Choir singing at the Biltmore in November and the NC State Honors Chorus weekend in Winston-Salem.",
+      "of": "8389a9b7",
+      "at": [
+        "southlake-christian:ladder.enrichment[2].text"
+      ],
+      "t": "2026-27 క్యాలెండర్‌లో నవంబర్‌లో Biltmoreలో Concert Choir గానం, Winston-Salemలో NC State Honors Chorus వారాంతం ఉన్నాయి."
+    },
+    {
+      "text": "Friends of Fine Arts",
+      "of": "fce9e2b5",
+      "at": [
+        "southlake-christian:ladder.enrichment[3].label"
+      ],
+      "t": "Friends of Fine Arts"
+    },
+    {
+      "text": "A group of parents, grandparents and alumni that supports theater, music and visual arts, with volunteer roles and a fall dinner.",
+      "of": "0c0bfce5",
+      "at": [
+        "southlake-christian:ladder.enrichment[3].text"
+      ],
+      "t": "నాటకం, సంగీతం, దృశ్య కళలకు మద్దతిచ్చే తల్లిదండ్రులు, తాతబామ్మలు, పూర్వ విద్యార్థుల బృందం; స్వచ్ఛంద సేవా పాత్రలు, శరదృతువులో ఒక విందు ఉంటాయి."
+    },
+    {
+      "text": "One full musical each spring is the center of the theater program. Mary Poppins is the show for spring 2027.",
+      "of": "f932c882",
+      "at": [
+        "southlake-christian:theatre.headline"
+      ],
+      "t": "ప్రతి వసంతంలో జరిగే ఒక పూర్తి సంగీత నాటకమే నాటక కార్యక్రమానికి కేంద్రం. 2027 వసంతంలో ప్రదర్శన Mary Poppins."
+    },
+    {
+      "text": "The school also stages an all-school talent show and Lower School Christmas programs each year.",
+      "of": "940b2235",
+      "at": [
+        "southlake-christian:theatre.subhead"
+      ],
+      "t": "పాఠశాల ప్రతి సంవత్సరం పాఠశాల మొత్తానికి ప్రతిభా ప్రదర్శనను, Lower School క్రిస్మస్ కార్యక్రమాలను కూడా నిర్వహిస్తుంది."
+    },
+    {
+      "text": "Mary Poppins runs March 11–13, 2027 in the Worship Center, with auditions in October for grades 7–12. Cinderella ran March 12–14, 2026. The Performing Arts page also shows Hello Dolly and Willy Wonka.",
+      "of": "3475dcfe",
+      "at": [
+        "southlake-christian:theatre.season[0].detail"
+      ],
+      "t": "Mary Poppins మార్చి 11–13, 2027న Worship Centerలో జరుగుతుంది, 7–12 తరగతులకు ఆడిషన్లు అక్టోబర్‌లో ఉంటాయి. Cinderella మార్చి 12–14, 2026న జరిగింది. Performing Arts పేజీ Hello Dolly, Willy Wonkaను కూడా చూపిస్తుంది."
+    },
+    {
+      "text": "Talent show",
+      "of": "315664d8",
+      "at": [
+        "southlake-christian:theatre.season[1].kind"
+      ],
+      "t": "ప్రతిభా ప్రదర్శన"
+    },
+    {
+      "text": "An all-school talent show closes Celebration of the Arts Week on April 23, 2027. Auditions are held at the start of April.",
+      "of": "d4d967a5",
+      "at": [
+        "southlake-christian:theatre.season[1].detail"
+      ],
+      "t": "పాఠశాల మొత్తానికి జరిగే ప్రతిభా ప్రదర్శన ఏప్రిల్ 23, 2027న Celebration of the Arts Weekను ముగిస్తుంది. ఆడిషన్లు ఏప్రిల్ మొదట్లో జరుగుతాయి."
+    },
+    {
+      "text": "December",
+      "of": "662dcc9e",
+      "at": [
+        "southlake-christian:theatre.season[2].season",
+        "charlotte-prep:theatre.season[1].season",
+        "charlotte-prep:visual.exhibits[0].when"
+      ],
+      "t": "డిసెంబర్"
+    },
+    {
+      "text": "Christmas programs",
+      "of": "5da886dc",
+      "at": [
+        "southlake-christian:theatre.season[2].kind"
+      ],
+      "t": "క్రిస్మస్ కార్యక్రమాలు"
+    },
+    {
+      "text": "Lower School classes perform Christmas programs in the Worship Center.",
+      "of": "e6446b4f",
+      "at": [
+        "southlake-christian:theatre.season[2].detail"
+      ],
+      "t": "Lower School తరగతులు Worship Centerలో క్రిస్మస్ కార్యక్రమాలు ప్రదర్శిస్తాయి."
+    },
+    {
+      "text": "MaryAnn Foltz is the Director of Fine Arts. The musical is open to every Upper School grade and to some Middle School grades. Upper School art students work on the sets, and the school profile lists cast, crew and orchestra roles.",
+      "of": "b55da7bd",
+      "at": [
+        "southlake-christian:theatre.whoRunsIt"
+      ],
+      "t": "MaryAnn Foltz లలిత కళల డైరెక్టర్ (Director of Fine Arts). సంగీత నాటకం ప్రతి Upper School తరగతికీ, కొన్ని Middle School తరగతులకూ అందుబాటులో ఉంది. Upper School కళా విద్యార్థులు రంగస్థల సెట్లపై పనిచేస్తారు. పాఠశాల ప్రొఫైల్ నటీనటులు, సాంకేతిక బృందం, ఆర్కెస్ట్రా పాత్రలను జాబితా చేస్తుంది."
+    },
+    {
+      "text": "Shows are staged in the school’s Worship Center. The day before opening, the dress rehearsal is given as a performance for senior citizens. An Upper School course called Theater is on the 2026-27 list for all four grades.",
+      "of": "456d8d97",
+      "at": [
+        "southlake-christian:theatre.venueNote"
+      ],
+      "t": "ప్రదర్శనలు పాఠశాల Worship Centerలో జరుగుతాయి. ప్రారంభానికి ముందు రోజు, తుది రిహార్సల్‌ను వృద్ధుల కోసం ప్రదర్శనగా ఇస్తారు. Theater అనే Upper School కోర్సు 2026-27 జాబితాలో నాలుగు తరగతులకూ ఉంది."
+    },
+    {
+      "text": "Blumey Awards on record",
+      "of": "ad2e4481",
+      "at": [
+        "southlake-christian:theatre.ledgerTitle"
+      ],
+      "t": "నమోదైన Blumey Awards"
+    },
+    {
+      "text": "Two Blumey Award nominations: Best Actor (as the Scarecrow) and Best Supporting Actress (as the Lion)",
+      "of": "d9d4b38a",
+      "at": [
+        "southlake-christian:theatre.ledger[0].result"
+      ],
+      "t": "రెండు Blumey Award నామినేషన్లు: Best Actor (Scarecrowగా), Best Supporting Actress (Lionగా)"
+    },
+    {
+      "text": "The Blumey Awards are the Charlotte area’s high school musical theater awards, run by Blumenthal Arts. SouthLake Christian is not on Blumenthal Arts’ list of schools taking part in 2026, and its nominee lists for 2024 and 2025 do not name the school. The school’s own pages name no theater award.",
+      "of": "dbe3d6f8",
+      "at": [
+        "southlake-christian:theatre.honestContext"
+      ],
+      "t": "Blumey Awards అనేవి Blumenthal Arts నిర్వహించే, Charlotte ప్రాంత హైస్కూల్ సంగీత నాటక పురస్కారాలు. 2026లో పాల్గొనే పాఠశాలల Blumenthal Arts జాబితాలో SouthLake Christian లేదు. 2024, 2025 నామినీల జాబితాల్లోనూ పాఠశాల పేరు లేదు. పాఠశాల సొంత పేజీలు ఏ నాటక పురస్కారాన్నీ పేర్కొనవు."
+    },
+    {
+      "text": "Three Upper School ensembles are taught as courses for credit: Chapel Band, Concert Choir and Symphonic Band.",
+      "of": "28cdb9bd",
+      "at": [
+        "southlake-christian:music.headline"
+      ],
+      "t": "మూడు Upper School బృందాలను క్రెడిట్ ఇచ్చే కోర్సులుగా బోధిస్తారు: Chapel Band, Concert Choir, Symphonic Band."
+    },
+    {
+      "text": "A student can take each one every year, from level I in grade 9 to level IV in grade 12. No audition is published for any of them.",
+      "of": "8f481258",
+      "at": [
+        "southlake-christian:music.subhead"
+      ],
+      "t": "విద్యార్థి ప్రతి దాన్నీ ప్రతి సంవత్సరం తీసుకోవచ్చు, 9వ తరగతిలో I స్థాయి నుంచి 12వ తరగతిలో IV స్థాయి వరకు. వీటిలో దేనికీ ఆడిషన్ ఉన్నట్లు ప్రచురించలేదు."
+    },
+    {
+      "text": "The ensembles, by division",
+      "of": "06bccd1c",
+      "at": [
+        "southlake-christian:music.boardTitle"
+      ],
+      "t": "బృందాలు, విభాగం వారీగా"
+    },
+    {
+      "text": "Upper School — join by enrolling",
+      "of": "eeb8c848",
+      "at": [
+        "southlake-christian:music.tracks[0].label"
+      ],
+      "t": "Upper School — చేరితే సరిపోతుంది"
+    },
+    {
+      "text": "The staff directory lists four teachers of music, band and choir (Stacy Brown, Krista Krueger, Marcus Mims and Maren Stager). It also lists a Middle School band teacher, Derek Smith, and a worship leader, Meridith Matson.",
+      "of": "8a793d18",
+      "at": [
+        "southlake-christian:music.boardNote"
+      ],
+      "t": "సిబ్బంది డైరెక్టరీ సంగీతం, బ్యాండ్, గాన బృందం బోధించే నలుగురు ఉపాధ్యాయులను జాబితా చేస్తుంది (Stacy Brown, Krista Krueger, Marcus Mims, Maren Stager). Middle School బ్యాండ్ ఉపాధ్యాయులుగా Derek Smithను, ఆరాధన నాయకత్వం వహించేవారిగా Meridith Matsonను కూడా జాబితా చేస్తుంది."
+    },
+    {
+      "text": "How a student moves up",
+      "of": "cc48b630",
+      "at": [
+        "southlake-christian:music.ladderTitle"
+      ],
+      "t": "విద్యార్థి ఎలా పైకి ఎదుగుతారు"
+    },
+    {
+      "text": "Start in Lower School",
+      "of": "1f78f271",
+      "at": [
+        "southlake-christian:music.ladder[0].label"
+      ],
+      "t": "Lower Schoolలో మొదలుపెట్టండి"
+    },
+    {
+      "text": "Music is a weekly class: basic theory, rhythm and melody, a try at different instruments, and school concerts.",
+      "of": "928ef732",
+      "at": [
+        "southlake-christian:music.ladder[0].text"
+      ],
+      "t": "సంగీతం వారానికోసారి ఉండే తరగతి: ప్రాథమిక సిద్ధాంతం, లయ, రాగం, వేర్వేరు వాయిద్యాలను ప్రయత్నించడం, పాఠశాల కచేరీలు."
+    },
+    {
+      "text": "Join Choir or Band in Middle School",
+      "of": "c3f7d74e",
+      "at": [
+        "southlake-christian:music.ladder[1].label"
+      ],
+      "t": "Middle Schoolలో Choir లేదా Bandలో చేరండి"
+    },
+    {
+      "text": "Choir covers vocal technique, music theory and choral music from many styles. Grades 5–8 perform in winter and spring concerts.",
+      "of": "ec60570b",
+      "at": [
+        "southlake-christian:music.ladder[1].text"
+      ],
+      "t": "Choirలో గాన పద్ధతి, సంగీత సిద్ధాంతం, అనేక శైలుల బృంద గానం ఉంటాయి. 5–8 తరగతులు శీతాకాల, వసంత కచేరీల్లో ప్రదర్శిస్తాయి."
+    },
+    {
+      "text": "Enroll in an Upper School ensemble",
+      "of": "fe98e968",
+      "at": [
+        "southlake-christian:music.ladder[2].label"
+      ],
+      "t": "Upper School బృందంలో చేరండి"
+    },
+    {
+      "text": "Symphonic Band brings wind, percussion and string players together. Concert Choir and Symphonic Band both take part in concerts and competitions. Chapel Band students lead worship and run the live sound.",
+      "of": "89a1d4d9",
+      "at": [
+        "southlake-christian:music.ladder[2].text"
+      ],
+      "t": "Symphonic Band గాలి వాయిద్యాలు, తాళ వాయిద్యాలు, తీగ వాయిద్యాలు వాయించేవారిని కలుపుతుంది. Concert Choir, Symphonic Band రెండూ కచేరీల్లో, పోటీల్లో పాల్గొంటాయి. Chapel Band విద్యార్థులు ఆరాధనను నడిపిస్తారు, లైవ్ సౌండ్ నిర్వహిస్తారు."
+    },
+    {
+      "text": "Perform beyond campus",
+      "of": "31333f46",
+      "at": [
+        "southlake-christian:music.ladder[3].label"
+      ],
+      "t": "క్యాంపస్ దాటి ప్రదర్శించండి"
+    },
+    {
+      "text": "The 2026-27 calendar lists the NC State Honors Chorus weekend in Winston-Salem, the Concert Choir at the Biltmore, and a spring trip with adjudication.",
+      "of": "df03646f",
+      "at": [
+        "southlake-christian:music.ladder[3].text"
+      ],
+      "t": "2026-27 క్యాలెండర్‌లో Winston-Salemలో NC State Honors Chorus వారాంతం, Biltmoreలో Concert Choir, న్యాయనిర్ణేతల మూల్యాంకనం ఉండే వసంత యాత్ర ఉన్నాయి."
+    },
+    {
+      "text": "The school does not publish adjudication ratings, honors-ensemble selections or a music honor society. Its Music page also lists Music Appreciation, which is not on the 2026-27 course list.",
+      "of": "55cce35c",
+      "at": [
+        "southlake-christian:music.ladderNote"
+      ],
+      "t": "మూల్యాంకన రేటింగ్‌లను, honors బృందాలకు ఎంపికలను, సంగీత honor societyని పాఠశాల ప్రచురించదు. దాని Music పేజీ Music Appreciationను కూడా జాబితా చేస్తుంది, కానీ అది 2026-27 కోర్సుల జాబితాలో లేదు."
+    },
+    {
+      "text": "Upper School art is seven half-credit courses, from Art Foundations and painting to photography, graphic design and yearbook.",
+      "of": "56ab7103",
+      "at": [
+        "southlake-christian:visual.headline"
+      ],
+      "t": "Upper School కళలో ఏడు అర క్రెడిట్ కోర్సులు ఉన్నాయి: Art Foundations, పెయింటింగ్ నుంచి ఫోటోగ్రఫీ, గ్రాఫిక్ డిజైన్, ఇయర్‌బుక్ వరకు."
+    },
+    {
+      "text": "Student work hangs in the school buildings and in Gallery Crawls the Art Department hosts through the year.",
+      "of": "c889270d",
+      "at": [
+        "southlake-christian:visual.subhead"
+      ],
+      "t": "విద్యార్థుల కళాకృతులు పాఠశాల భవనాల్లో, కళా విభాగం ఏడాది పొడవునా నిర్వహించే Gallery Crawlsలో కనిపిస్తాయి."
+    },
+    {
+      "text": "What students work in",
+      "of": "b0633b65",
+      "at": [
+        "southlake-christian:visual.mediaTitle"
+      ],
+      "t": "విద్యార్థులు ఏ మాధ్యమాల్లో పనిచేస్తారు"
+    },
+    {
+      "text": "Basic Drawing: shading and drawing from observation",
+      "of": "eff7b440",
+      "at": [
+        "southlake-christian:visual.media[0].detail"
+      ],
+      "t": "Basic Drawing: షేడింగ్, గమనించి గీయడం"
+    },
+    {
+      "text": "Basic Acrylic Painting: color theory and still life",
+      "of": "80a54873",
+      "at": [
+        "southlake-christian:visual.media[1].detail"
+      ],
+      "t": "Basic Acrylic Painting: వర్ణ సిద్ధాంతం, నిశ్చల వస్తువుల చిత్రాలు (still life)"
+    },
+    {
+      "text": "Art Foundations, with a first portfolio",
+      "of": "8d8866f1",
+      "at": [
+        "southlake-christian:visual.media[2].detail"
+      ],
+      "t": "Art Foundations, మొదటి పోర్ట్‌ఫోలియోతో"
+    },
+    {
+      "text": "Photography I to IV",
+      "of": "63355e1f",
+      "at": [
+        "southlake-christian:visual.media[3].detail"
+      ],
+      "t": "Photography I నుంచి IV వరకు"
+    },
+    {
+      "text": "separate courses in Adobe Illustrator and Photoshop",
+      "of": "62445ec6",
+      "at": [
+        "southlake-christian:visual.media[4].detail"
+      ],
+      "t": "Adobe Illustrator, Photoshopలో వేర్వేరు కోర్సులు"
+    },
+    {
+      "text": "page design, writing and photography",
+      "of": "04d7a65a",
+      "at": [
+        "southlake-christian:visual.media[5].detail"
+      ],
+      "t": "పేజీ డిజైన్, రచన, ఫోటోగ్రఫీ"
+    },
+    {
+      "text": "Lower and Middle School art",
+      "of": "bf9e4fd1",
+      "at": [
+        "southlake-christian:visual.media[6].detail"
+      ],
+      "t": "Lower School, Middle School కళ"
+    },
+    {
+      "text": "Middle School art",
+      "of": "ee3d75e1",
+      "at": [
+        "southlake-christian:visual.media[7].detail"
+      ],
+      "t": "Middle School కళ"
+    },
+    {
+      "text": "Yearbook also runs from level I to level IV. The other art courses are single half-credit classes. The 2026-27 course list has no AP or Honors art course.",
+      "of": "20768870",
+      "at": [
+        "southlake-christian:visual.pathNote"
+      ],
+      "t": "Yearbook కూడా I స్థాయి నుంచి IV స్థాయి వరకు నడుస్తుంది. మిగతా కళా కోర్సులు ఒక్కొక్కటి ఒకే అర క్రెడిట్ తరగతి. 2026-27 కోర్సుల జాబితాలో AP లేదా Honors కళా కోర్సు లేదు."
+    },
+    {
+      "text": "Where the work is shown",
+      "of": "3b9a18c1",
+      "at": [
+        "southlake-christian:visual.exhibitsTitle"
+      ],
+      "t": "కళాకృతులను ఎక్కడ ప్రదర్శిస్తారు"
+    },
+    {
+      "text": "Through the year",
+      "of": "47c9c27a",
+      "at": [
+        "southlake-christian:visual.exhibits[0].when"
+      ],
+      "t": "ఏడాది పొడవునా"
+    },
+    {
+      "text": "Hosted by the Art Department. Student work also hangs on the walls of the school buildings.",
+      "of": "574a9a41",
+      "at": [
+        "southlake-christian:visual.exhibits[0].detail"
+      ],
+      "t": "కళా విభాగం నిర్వహిస్తుంది. విద్యార్థుల కళాకృతులను పాఠశాల భవనాల గోడలపై కూడా వేలాడదీస్తారు."
+    },
+    {
+      "text": "April 20, 2027 in the Worship Center, during Celebration of the Arts Week.",
+      "of": "8f71ed62",
+      "at": [
+        "southlake-christian:visual.exhibits[1].detail"
+      ],
+      "t": "ఏప్రిల్ 20, 2027, Worship Centerలో, Celebration of the Arts Week సందర్భంగా."
+    },
+    {
+      "text": "November",
+      "of": "3ea53a3f",
+      "at": [
+        "southlake-christian:visual.exhibits[2].when",
+        "charlotte-prep:theatre.season[0].season"
+      ],
+      "t": "నవంబర్"
+    },
+    {
+      "text": "Entries are due November 11.",
+      "of": "b4c4966b",
+      "at": [
+        "southlake-christian:visual.exhibits[2].detail"
+      ],
+      "t": "ఎంట్రీల గడువు నవంబర్ 11."
+    },
+    {
+      "text": "The staff directory lists Natalie Pearce as the Upper School graphic design teacher and Karen Liebner-Proce as the Middle School art teacher. The Visual Arts page says students enter competitions, but it does not name any.",
+      "of": "aafb92ca",
+      "at": [
+        "southlake-christian:visual.footnote"
+      ],
+      "t": "సిబ్బంది డైరెక్టరీ Natalie Pearceను Upper School గ్రాఫిక్ డిజైన్ ఉపాధ్యాయులుగా, Karen Liebner-Proceను Middle School కళా ఉపాధ్యాయులుగా జాబితా చేస్తుంది. విద్యార్థులు పోటీల్లో పాల్గొంటారని Visual Arts పేజీ చెబుతుంది, కానీ ఏ పోటీ పేరూ చెప్పదు."
+    },
+    {
+      "text": "A small program that reaches every division: weekly art and music from JK, three ensembles for credit and one big musical a year.",
+      "of": "164dd951",
+      "at": [
+        "southlake-christian:verdict.headline"
+      ],
+      "t": "ప్రతి విభాగానికీ చేరే చిన్న కార్యక్రమం: JK నుంచి వారానికోసారి కళ, సంగీతం, క్రెడిట్ ఇచ్చే మూడు బృందాలు, ఏడాదికి ఒక పెద్ద సంగీత నాటకం."
+    },
+    {
+      "text": "The school publishes its courses and its calendar. It publishes few results, so some questions are best asked in person.",
+      "of": "bf0bcfdf",
+      "at": [
+        "southlake-christian:verdict.subhead"
+      ],
+      "t": "పాఠశాల తన కోర్సులను, క్యాలెండర్‌ను ప్రచురిస్తుంది. ఫలితాలను తక్కువగా ప్రచురిస్తుంది, కాబట్టి కొన్ని ప్రశ్నలను నేరుగా కలిసి అడగడం మంచిది."
+    },
+    {
+      "text": "The arts are required",
+      "of": "25de0395",
+      "at": [
+        "southlake-christian:verdict.holdsUp[0].label"
+      ],
+      "t": "కళలు తప్పనిసరి"
+    },
+    {
+      "text": "Freshmen must take an arts course, and every graduate needs two arts credits.",
+      "of": "33a92eb5",
+      "at": [
+        "southlake-christian:verdict.holdsUp[0].text"
+      ],
+      "t": "మొదటి సంవత్సరం విద్యార్థులు తప్పనిసరిగా ఒక కళల కోర్సు తీసుకోవాలి, ప్రతి గ్రాడ్యుయేట్‌కు రెండు కళల క్రెడిట్లు అవసరం."
+    },
+    {
+      "text": "Ensembles are real courses",
+      "of": "f47f7bf1",
+      "at": [
+        "southlake-christian:verdict.holdsUp[1].label"
+      ],
+      "t": "బృందాలు నిజమైన కోర్సులు"
+    },
+    {
+      "text": "Chapel Band, Concert Choir and Symphonic Band each earn credit and run for all four years.",
+      "of": "6a989e92",
+      "at": [
+        "southlake-christian:verdict.holdsUp[1].text"
+      ],
+      "t": "Chapel Band, Concert Choir, Symphonic Band ప్రతి ఒక్కటీ క్రెడిట్ ఇస్తుంది, నాలుగేళ్లూ నడుస్తుంది."
+    },
+    {
+      "text": "There is a full calendar",
+      "of": "7bd31f8d",
+      "at": [
+        "southlake-christian:verdict.holdsUp[2].label"
+      ],
+      "t": "నిండైన క్యాలెండర్ ఉంది"
+    },
+    {
+      "text": "The 2026-27 arts calendar lists a musical, two concert seasons, an art gallery with adjudication and an all-school talent show.",
+      "of": "6dcd7a4a",
+      "at": [
+        "southlake-christian:verdict.holdsUp[2].text"
+      ],
+      "t": "2026-27 కళల క్యాలెండర్‌లో ఒక సంగీత నాటకం, రెండు కచేరీ సీజన్లు, న్యాయనిర్ణేతల మూల్యాంకనంతో ఆర్ట్ గ్యాలరీ, పాఠశాల మొత్తానికి ప్రతిభా ప్రదర్శన ఉన్నాయి."
+    },
+    {
+      "text": "Younger students are included",
+      "of": "ccaed4b6",
+      "at": [
+        "southlake-christian:verdict.holdsUp[3].label"
+      ],
+      "t": "చిన్న తరగతుల విద్యార్థులకూ చోటు ఉంది"
+    },
+    {
+      "text": "Art and music are weekly classes from JK, and grades 7 and 8 may audition for the musical.",
+      "of": "8d966399",
+      "at": [
+        "southlake-christian:verdict.holdsUp[3].text"
+      ],
+      "t": "JK నుంచి కళ, సంగీతం వారానికోసారి తరగతులుగా ఉంటాయి, 7, 8 తరగతుల విద్యార్థులు సంగీత నాటకానికి ఆడిషన్ ఇవ్వవచ్చు."
+    },
+    {
+      "text": "Parents back the program",
+      "of": "30fdd356",
+      "at": [
+        "southlake-christian:verdict.holdsUp[4].label"
+      ],
+      "t": "తల్లిదండ్రులు కార్యక్రమానికి అండగా నిలుస్తారు"
+    },
+    {
+      "text": "Friends of Fine Arts raises support and supplies volunteers for theater, music and visual arts.",
+      "of": "a64c58ae",
+      "at": [
+        "southlake-christian:verdict.holdsUp[4].text"
+      ],
+      "t": "Friends of Fine Arts నాటకం, సంగీతం, దృశ్య కళలకు మద్దతు కూడగట్టి, స్వచ్ఛంద సేవకులను అందిస్తుంది."
+    },
+    {
+      "text": "Which competitions do art students enter, and how have they done? The Visual Arts page says students compete but names no contest.",
+      "of": "fdfbd00b",
+      "at": [
+        "southlake-christian:verdict.ask[0]"
+      ],
+      "t": "కళా విద్యార్థులు ఏ పోటీల్లో పాల్గొంటారు, వారి ఫలితాలు ఎలా ఉన్నాయి? విద్యార్థులు పోటీపడతారని Visual Arts పేజీ చెబుతుంది, కానీ ఏ పోటీ పేరూ చెప్పదు."
+    },
+    {
+      "text": "What ratings did the band and choir earn at their last adjudication?",
+      "of": "f795a2fb",
+      "at": [
+        "southlake-christian:verdict.ask[1]"
+      ],
+      "t": "చివరి మూల్యాంకనంలో బ్యాండ్, గాన బృందం ఏ రేటింగ్‌లు సాధించాయి?"
+    },
+    {
+      "text": "Does the school plan to enter the Blumey Awards with its musical?",
+      "of": "9424fe7d",
+      "at": [
+        "southlake-christian:verdict.ask[2]"
+      ],
+      "t": "తన సంగీత నాటకాన్ని Blumey Awardsకు పంపాలని పాఠశాల ఆలోచిస్తోందా?"
+    },
+    {
+      "text": "What does the Theater course cover?",
+      "of": "66150a1d",
+      "at": [
+        "southlake-christian:verdict.ask[3]"
+      ],
+      "t": "Theater కోర్సులో ఏమి ఉంటుంది?"
+    },
+    {
+      "text": "How many students were in the cast, crew and orchestra of the last musical?",
+      "of": "6c69d4d2",
+      "at": [
+        "southlake-christian:verdict.ask[4]"
+      ],
+      "t": "గత సంగీత నాటకంలో నటీనటులు, సాంకేతిక బృందం, ఆర్కెస్ట్రాలో ఎంత మంది విద్యార్థులు ఉన్నారు?"
+    },
+    {
+      "text": "Is there an advanced or portfolio course for a student who wants to study art in college?",
+      "of": "91796e0c",
+      "at": [
+        "southlake-christian:verdict.ask[5]"
+      ],
+      "t": "కళాశాలలో కళ చదవాలనుకునే విద్యార్థికి ఉన్నత స్థాయి లేదా పోర్ట్‌ఫోలియో కోర్సు ఉందా?"
+    },
+    {
+      "text": "How are students chosen for Chapel Band, and when does it rehearse?",
+      "of": "40077c8f",
+      "at": [
+        "southlake-christian:verdict.ask[6]"
+      ],
+      "t": "Chapel Bandకు విద్యార్థులను ఎలా ఎంపిక చేస్తారు, అది ఎప్పుడు సాధన చేస్తుంది?"
+    },
+    {
       "text": "General music for every child through 4th grade, then a single choice — chorus or band — that carries a student to Advanced Band or Advanced Choir by 8th.",
       "of": "7313c60e",
       "at": [
@@ -9378,14 +10109,6 @@
       "t": "సీజన్, ఒక్కో ప్రదర్శన వారీగా"
     },
     {
-      "text": "November",
-      "of": "3ea53a3f",
-      "at": [
-        "charlotte-prep:theatre.season[0].season"
-      ],
-      "t": "నవంబర్"
-    },
-    {
       "text": "Middle School one-act",
       "of": "d1342265",
       "at": [
@@ -9400,15 +10123,6 @@
         "charlotte-prep:theatre.season[0].detail"
       ],
       "t": "Lindsay Price రచించిన Alice, నవంబర్ 14–15, 2025, వ్యాయామశాలలో; Middle School set design క్లబ్ props మరియు దుస్తులు రూపొందించింది."
-    },
-    {
-      "text": "December",
-      "of": "662dcc9e",
-      "at": [
-        "charlotte-prep:theatre.season[1].season",
-        "charlotte-prep:visual.exhibits[0].when"
-      ],
-      "t": "డిసెంబర్"
     },
     {
       "text": "4th-grade bilingual play",

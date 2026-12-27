@@ -23,6 +23,7 @@
         "carmel-christian:guide.cycle",
         "hickory-grove-christian:guide.cycle",
         "gaston-day:guide.cycle",
+        "southlake-christian:guide.cycle",
         "trinity-episcopal:guide.cycle",
         "charlotte-prep:guide.cycle"
       ]
@@ -257,6 +258,9 @@
         "covenant-day:guide.bands[0].checklistRows[3].due",
         "covenant-day:guide.bands[0].checklistRows[4].due",
         "covenant-day:guide.bands[0].checklistRows[5].due",
+        "southlake-christian:guide.bands[1].deadlines[2].value",
+        "southlake-christian:guide.bands[1].checklistRows[4].due",
+        "southlake-christian:guide.bands[1].checklistRows[5].due",
         "trinity-episcopal:guide.bands[0].deadlines[1].value",
         "trinity-episcopal:guide.bands[0].checklistRows[3].due",
         "trinity-episcopal:guide.bands[0].checklistRows[4].due",
@@ -533,6 +537,7 @@
         "charlotte-country-day:guide.bands[0].steps[6].tag",
         "covenant-day:guide.bands[0].steps[2].tag",
         "covenant-day:guide.bands[0].steps[3].tag",
+        "southlake-christian:guide.bands[1].steps[3].tag",
         "trinity-episcopal:guide.bands[0].steps[2].tag",
         "trinity-episcopal:guide.bands[0].steps[3].tag",
         "charlotte-prep:guide.bands[0].steps[2].tag",
@@ -785,7 +790,9 @@
         "charlotte-catholic:guide.bands[1].checklistRows[4].action",
         "charlotte-country-day:guide.bands[0].checklistRows[8].action",
         "charlotte-country-day:guide.bands[1].checklistRows[7].action",
-        "charlotte-country-day:guide.bands[2].checklistRows[8].action"
+        "charlotte-country-day:guide.bands[2].checklistRows[8].action",
+        "southlake-christian:guide.bands[0].checklistRows[7].action",
+        "southlake-christian:guide.bands[1].checklistRows[7].action"
       ]
     },
     {
@@ -1283,6 +1290,7 @@
         "carmel-christian:guide.aid.title",
         "hickory-grove-christian:guide.aid.title",
         "gaston-day:guide.aid.title",
+        "southlake-christian:guide.aid.title",
         "trinity-episcopal:guide.aid.title",
         "charlotte-prep:guide.aid.title"
       ]
@@ -1308,6 +1316,7 @@
         "carmel-christian:guide.aid.button",
         "hickory-grove-christian:guide.aid.button",
         "gaston-day:guide.aid.button",
+        "southlake-christian:guide.aid.button",
         "trinity-episcopal:guide.aid.button",
         "charlotte-prep:guide.aid.button"
       ]
@@ -1326,6 +1335,7 @@
         "carmel-christian:guide.comparison.kicker",
         "hickory-grove-christian:guide.comparison.kicker",
         "gaston-day:guide.comparison.kicker",
+        "southlake-christian:guide.comparison.kicker",
         "trinity-episcopal:guide.comparison.kicker",
         "charlotte-prep:guide.comparison.kicker"
       ]
@@ -1344,6 +1354,7 @@
         "carmel-christian:guide.comparison.title",
         "hickory-grove-christian:guide.comparison.title",
         "gaston-day:guide.comparison.title",
+        "southlake-christian:guide.comparison.title",
         "trinity-episcopal:guide.comparison.title",
         "charlotte-prep:guide.comparison.title"
       ]
@@ -1469,6 +1480,7 @@
         "carmel-christian:guide.contacts.kicker",
         "hickory-grove-christian:guide.contacts.kicker",
         "gaston-day:guide.contacts.kicker",
+        "southlake-christian:guide.contacts.kicker",
         "trinity-episcopal:guide.contacts.kicker",
         "charlotte-prep:guide.contacts.kicker"
       ]
@@ -1487,6 +1499,7 @@
         "carmel-christian:guide.contacts.title",
         "hickory-grove-christian:guide.contacts.title",
         "gaston-day:guide.contacts.title",
+        "southlake-christian:guide.contacts.title",
         "charlotte-prep:guide.contacts.title"
       ]
     },
@@ -1581,6 +1594,7 @@
         "carmel-christian:guide.checklist.aidPanel.kicker",
         "hickory-grove-christian:guide.checklist.aidPanel.kicker",
         "gaston-day:guide.checklist.aidPanel.kicker",
+        "southlake-christian:guide.checklist.aidPanel.kicker",
         "trinity-episcopal:guide.checklist.aidPanel.kicker",
         "charlotte-prep:guide.checklist.aidPanel.kicker"
       ]
@@ -1612,6 +1626,7 @@
         "carmel-christian:guide.checklist.contactPanel.kicker",
         "hickory-grove-christian:guide.checklist.contactPanel.kicker",
         "gaston-day:guide.checklist.contactPanel.kicker",
+        "southlake-christian:guide.checklist.contactPanel.kicker",
         "charlotte-prep:guide.checklist.contactPanel.kicker"
       ]
     },
@@ -2849,6 +2864,7 @@
       "at": [
         "charlotte-christian:guide.stats[2].value",
         "covenant-day:guide.stats[2].value",
+        "southlake-christian:guide.stats[3].value",
         "charlotte-prep:guide.stats[2].value"
       ]
     },
@@ -2894,7 +2910,8 @@
       "at": [
         "charlotte-christian:guide.bands[0].label",
         "charlotte-country-day:guide.bands[0].label",
-        "covenant-day:guide.bands[0].label"
+        "covenant-day:guide.bands[0].label",
+        "southlake-christian:guide.bands[0].label"
       ]
     },
     {
@@ -4352,7 +4369,9 @@
         "gaston-day:guide.bands[0].steps[0].tag",
         "gaston-day:guide.bands[1].steps[0].tag",
         "gaston-day:guide.bands[2].steps[0].tag",
-        "gaston-day:guide.bands[3].steps[0].tag"
+        "gaston-day:guide.bands[3].steps[0].tag",
+        "southlake-christian:guide.bands[0].steps[1].tag",
+        "southlake-christian:guide.bands[1].steps[1].tag"
       ]
     },
     {
@@ -4444,7 +4463,8 @@
       "of": "be73799d",
       "at": [
         "charlotte-catholic:guide.bands[0].steps[6].tag",
-        "charlotte-catholic:guide.bands[0].checklistRows[5].due"
+        "charlotte-catholic:guide.bands[0].checklistRows[5].due",
+        "southlake-christian:guide.bands[0].deadlines[3].value"
       ]
     },
     {
@@ -4560,7 +4580,9 @@
         "gaston-day:guide.bands[0].checklistRows[0].due",
         "gaston-day:guide.bands[1].checklistRows[0].due",
         "gaston-day:guide.bands[2].checklistRows[0].due",
-        "gaston-day:guide.bands[3].checklistRows[0].due"
+        "gaston-day:guide.bands[3].checklistRows[0].due",
+        "southlake-christian:guide.bands[0].checklistRows[2].due",
+        "southlake-christian:guide.bands[1].checklistRows[2].due"
       ]
     },
     {
@@ -5036,7 +5058,8 @@
       "of": "593ef94d",
       "at": [
         "charlotte-catholic:guide.comparison.rows[4].label",
-        "carmel-christian:guide.comparison.rows[3].label"
+        "carmel-christian:guide.comparison.rows[3].label",
+        "southlake-christian:guide.comparison.rows[5].label"
       ]
     },
     {
@@ -5392,7 +5415,9 @@
         "charlotte-country-day:guide.bands[1].steps[1].title",
         "charlotte-country-day:guide.bands[1].checklistRows[1].action",
         "charlotte-country-day:guide.bands[2].steps[1].title",
-        "charlotte-country-day:guide.bands[2].checklistRows[1].action"
+        "charlotte-country-day:guide.bands[2].checklistRows[1].action",
+        "southlake-christian:guide.bands[0].checklistRows[1].action",
+        "southlake-christian:guide.bands[1].checklistRows[1].action"
       ]
     },
     {
@@ -6260,7 +6285,8 @@
       "t": "Junior Kindergarten و Kindergarten",
       "of": "cf2cb82b",
       "at": [
-        "cannon:guide.bands[0].title"
+        "cannon:guide.bands[0].title",
+        "southlake-christian:guide.bands[0].title"
       ]
     },
     {
@@ -6720,7 +6746,9 @@
       "of": "b43288a4",
       "at": [
         "cannon:guide.bands[1].label",
-        "cannon:guide.bands[1].title"
+        "cannon:guide.bands[1].title",
+        "southlake-christian:guide.bands[1].label",
+        "southlake-christian:guide.bands[1].title"
       ]
     },
     {
@@ -6863,7 +6891,8 @@
       "t": "الرسوم",
       "of": "3461c070",
       "at": [
-        "cannon:guide.comparison.rows[8].label"
+        "cannon:guide.comparison.rows[8].label",
+        "southlake-christian:guide.comparison.rows[7].label"
       ]
     },
     {
@@ -8259,7 +8288,9 @@
       "at": [
         "carmel-christian:guide.bands[0].steps[8].title",
         "carmel-christian:guide.bands[1].steps[8].title",
-        "carmel-christian:guide.bands[2].steps[8].title"
+        "carmel-christian:guide.bands[2].steps[8].title",
+        "southlake-christian:guide.bands[0].steps[6].title",
+        "southlake-christian:guide.bands[1].steps[6].title"
       ]
     },
     {
@@ -11634,6 +11665,746 @@
       ]
     },
     {
+      "t": "اختر صف الالتحاق المناسب لطفلك فيتكيّف الدليل معه: الخطوات بالترتيب، ومواعيد 2027–28 النهائية، وقائمة مراجعة قابلة للطباعة تأخذها معك. ولدى SouthLake Christian تقويمان للأولوية. فموعد التقديم إلى JK ورياض الأطفال بحلول 31 ديسمبر 2026، وإلى الصفوف 1–12 بحلول 31 يناير 2027.",
+      "of": "64d83237",
+      "at": [
+        "southlake-christian:guide.headline"
+      ]
+    },
+    {
+      "t": "31 ديسمبر 2026",
+      "of": "9b879caf",
+      "at": [
+        "southlake-christian:guide.stats[0].value",
+        "southlake-christian:guide.bands[0].deadlines[1].value",
+        "southlake-christian:guide.bands[0].checklistRows[3].due",
+        "southlake-christian:guide.comparison.rows[0].cells.jkk"
+      ]
+    },
+    {
+      "t": "الموعد النهائي ذو الأولوية للطلب، JK ورياض الأطفال",
+      "of": "34c23fcf",
+      "at": [
+        "southlake-christian:guide.stats[0].label"
+      ]
+    },
+    {
+      "t": "31 يناير 2027",
+      "of": "bd3c7eb3",
+      "at": [
+        "southlake-christian:guide.stats[1].value",
+        "southlake-christian:guide.bands[0].deadlines[2].value",
+        "southlake-christian:guide.bands[0].checklistRows[7].due",
+        "southlake-christian:guide.bands[1].deadlines[1].value",
+        "southlake-christian:guide.bands[1].checklistRows[3].due",
+        "southlake-christian:guide.comparison.rows[0].cells.g112",
+        "southlake-christian:guide.comparison.rows[1].cells.jkk"
+      ]
+    },
+    {
+      "t": "الموعد النهائي ذو الأولوية للطلب، الصفوف 1–12",
+      "of": "0e35f5d6",
+      "at": [
+        "southlake-christian:guide.stats[1].label"
+      ]
+    },
+    {
+      "t": "19 فبراير 2027",
+      "of": "44ed21dd",
+      "at": [
+        "southlake-christian:guide.stats[2].value",
+        "southlake-christian:guide.bands[1].deadlines[3].value",
+        "southlake-christian:guide.bands[1].checklistRows[7].due",
+        "southlake-christian:guide.comparison.rows[1].cells.g112"
+      ]
+    },
+    {
+      "t": "صدور قرارات الأولوية للصفوف 1–12",
+      "of": "54dbb874",
+      "at": [
+        "southlake-christian:guide.stats[2].label"
+      ]
+    },
+    {
+      "t": "رسم الطلب — غير قابل للاسترداد",
+      "of": "5b6ed2d2",
+      "at": [
+        "southlake-christian:guide.stats[3].label"
+      ]
+    },
+    {
+      "t": "تقويمان للأولوية.",
+      "of": "ecd942aa",
+      "at": [
+        "southlake-christian:guide.rules[0].title"
+      ]
+    },
+    {
+      "t": "كل تاريخ أدناه يخصّ دورة 2027–28. ويسبق تقويم JK ورياض الأطفال التقويم الآخر بشهر: التقديم بحلول 31 ديسمبر 2026 والرد بحلول 31 يناير 2027. أما الصفوف 1–12 فالتقديم إليها بحلول 31 يناير 2027 والرد بحلول 19 فبراير 2027.",
+      "of": "b42973bc",
+      "at": [
+        "southlake-christian:guide.rules[0].text"
+      ]
+    },
+    {
+      "t": "بعد مواعيد الأولوية، قبول مستمر.",
+      "of": "a03842c1",
+      "at": [
+        "southlake-christian:guide.rules[1].title"
+      ]
+    },
+    {
+      "t": "من 20 فبراير إلى 31 أغسطس 2027، تستقبل المدرسة الطلبات بشكل مستمر، بحسب توفّر الأماكن. وقد فُتح باب التقديم في 28 سبتمبر 2026.",
+      "of": "90eaa519",
+      "at": [
+        "southlake-christian:guide.rules[1].text"
+      ]
+    },
+    {
+      "t": "يتبع المستويان الخطوات نفسها. أولًا: إرسال استفسار وفتح بوابة القبول ← جولة في الحرم ← التقديم إلكترونيًا مع رسم $100. بعد ذلك: إرسال سجلات طفلك واستبيان أو توصية من معلّم ← مقابلة واختبار قبول، إن طلبتهما المدرسة. وأخيرًا: القرار ← رسوم التسجيل. ولا يختلف إلا التواريخ.",
+      "of": "f6093d35",
+      "at": [
+        "southlake-christian:guide.spineNote"
+      ]
+    },
+    {
+      "t": "تقويم أبكر · القرارات في 31 يناير",
+      "of": "506e81e4",
+      "at": [
+        "southlake-christian:guide.bands[0].sublabel"
+      ]
+    },
+    {
+      "t": "28 سبتمبر 2026",
+      "of": "ba1dd6bd",
+      "at": [
+        "southlake-christian:guide.bands[0].deadlines[0].value",
+        "southlake-christian:guide.bands[1].deadlines[0].value"
+      ]
+    },
+    {
+      "t": "فتح باب التقديم لعام 2027–28",
+      "of": "33603f18",
+      "at": [
+        "southlake-christian:guide.bands[0].deadlines[0].label",
+        "southlake-christian:guide.bands[1].deadlines[0].label"
+      ]
+    },
+    {
+      "t": "الموعد النهائي ذو الأولوية للطلب",
+      "of": "f50462e1",
+      "at": [
+        "southlake-christian:guide.bands[0].deadlines[1].label",
+        "southlake-christian:guide.bands[1].deadlines[1].label",
+        "charlotte-prep:guide.bands[0].deadlines[0].label",
+        "charlotte-prep:guide.bands[1].deadlines[0].label"
+      ]
+    },
+    {
+      "t": "صدور قرارات الأولوية",
+      "of": "fdac7def",
+      "at": [
+        "southlake-christian:guide.bands[0].deadlines[2].label",
+        "southlake-christian:guide.bands[1].deadlines[3].label"
+      ]
+    },
+    {
+      "t": "بدء القبول المستمر، حتى 31 أغسطس 2027",
+      "of": "45cd8c98",
+      "at": [
+        "southlake-christian:guide.bands[0].deadlines[3].label"
+      ]
+    },
+    {
+      "t": "أرسل استفسارًا وافتح حسابك في بوابة القبول",
+      "of": "3f5176a0",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[0].title",
+        "southlake-christian:guide.bands[1].steps[0].title"
+      ]
+    },
+    {
+      "t": "الخطوة الأولى",
+      "of": "e849e211",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[0].tag",
+        "southlake-christian:guide.bands[1].steps[0].tag"
+      ]
+    },
+    {
+      "t": "أرسل **نموذج الاستفسار** الخاص بالمدرسة لتعبّر عن اهتمامك. ثم أنشئ حسابك في **بوابة القبول**. وفيها قائمة مراجعة مُعدّة لطفلك، تضمّ النماذج والمستندات التي تحتاج إليها المدرسة.",
+      "of": "43608cfa",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[0].detail",
+        "southlake-christian:guide.bands[1].steps[0].detail"
+      ]
+    },
+    {
+      "t": "قم بجولة في الحرم",
+      "of": "212e6ce9",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[1].title",
+        "southlake-christian:guide.bands[0].checklistRows[2].action",
+        "southlake-christian:guide.bands[1].steps[1].title",
+        "southlake-christian:guide.bands[1].checklistRows[2].action"
+      ]
+    },
+    {
+      "t": "احجز **جولة شخصية في الحرم** من خلال نموذج الاستفسار. يرافقك أحد أفراد فريق المدرسة في الفصول الدراسية والصالة الرياضية والكافيتيريا وقاعة العبادة وصالة الأثقال، ويتحدّث معك عن الدروس والجداول والاجتماعات الروحية. وتستغرق الجولة **نحو 30 إلى 45 دقيقة**. ويقع مكتب القبول في الجهة الخلفية من Wilcox Building.",
+      "of": "dcebb9d4",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[1].detail",
+        "southlake-christian:guide.bands[1].steps[1].detail"
+      ]
+    },
+    {
+      "t": "قدّم الطلب إلكترونيًا وادفع رسم $100",
+      "of": "04a110e5",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[2].title",
+        "southlake-christian:guide.bands[1].steps[2].title"
+      ]
+    },
+    {
+      "t": "بحلول 31 ديسمبر",
+      "of": "b926845c",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[2].tag"
+      ]
+    },
+    {
+      "t": "أكمل **الطلب الإلكتروني** في بوابة القبول الخاصة بك، مع **رسم الطلب البالغ $100**. والرسم غير قابل للاسترداد. وللحصول على **النظر ذي الأولوية**، تقدّم أسر JK ورياض الأطفال طلباتها بحلول **31 ديسمبر 2026**. ولا تذكر صفحات القبول في المدرسة حدًّا لتاريخ الميلاد لأي من الصفين، فاسأل إن كان طفلك صغير السنّ بالنسبة إلى صفه.",
+      "of": "0a828d3f",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[2].detail"
+      ]
+    },
+    {
+      "t": "أرسل السجلات واستبيان المعلّم",
+      "of": "41a48781",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[3].title",
+        "southlake-christian:guide.bands[1].steps[3].title"
+      ]
+    },
+    {
+      "t": "بعد التقديم",
+      "of": "bf0e5526",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[3].tag"
+      ]
+    },
+    {
+      "t": "تطلب المدرسة **بطاقة درجات غير رسمية**، و**نتائج الاختبارات المعيارية** للسنة الماضية إن كانت لدى طفلك، و**استبيانًا أو توصية من معلّم**. وتبيّن قائمتك في البوابة أين يُرسَل كلٌّ منها. ويذكر تقويم المدرسة **1 فبراير 2027** موعدًا لمستندات المتقدّمين ضمن الأولوية وتقييماتهم. وهو اليوم التالي لقرارات JK ورياض الأطفال، لذا اسأل مكتب القبول عن موعد استحقاق ملف طفلك.",
+      "of": "297f0990",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[3].detail"
+      ]
+    },
+    {
+      "t": "المقابلة واختبار القبول",
+      "of": "586d1dad",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[4].title",
+        "southlake-christian:guide.bands[0].checklistRows[6].action",
+        "southlake-christian:guide.bands[1].steps[4].title",
+        "southlake-christian:guide.bands[1].checklistRows[6].action"
+      ]
+    },
+    {
+      "t": "إذا طُلب ذلك",
+      "of": "78211e8b",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[4].tag",
+        "southlake-christian:guide.bands[1].steps[4].tag"
+      ]
+    },
+    {
+      "t": "تقول المدرسة إن **المقابلة قد تكون مطلوبة**. و**قد يكون اختبار القبول مطلوبًا** أيضًا، في أي صف. ويحدّد مكتب القبول موعد كلٍّ منهما معك. ولا تسمّي المدرسة الاختبار، ولا تقول من تُجرى معه المقابلة، ولا تذكر رسمًا للاختبار.",
+      "of": "b0ae3881",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[4].detail",
+        "southlake-christian:guide.bands[1].steps[4].detail"
+      ]
+    },
+    {
+      "t": "قرارات الأولوية",
+      "of": "048ad0f6",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[5].title",
+        "southlake-christian:guide.bands[1].steps[5].title"
+      ]
+    },
+    {
+      "t": "31 يناير",
+      "of": "5097f9be",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[5].tag"
+      ]
+    },
+    {
+      "t": "تصدر قرارات الأولوية لـJK ورياض الأطفال بحلول **31 يناير 2027**. وتقول المدرسة إن هذين الصفين يتبعان إجراءات تسجيل منفصلة تبدأ في 31 ديسمبر، ويرسل مكتب القبول التفاصيل إلى الأسر بالبريد الإلكتروني.",
+      "of": "42a97dda",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[5].detail"
+      ]
+    },
+    {
+      "t": "بعد القبول",
+      "of": "ecc493a8",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[6].tag",
+        "southlake-christian:guide.bands[1].steps[6].tag"
+      ]
+    },
+    {
+      "t": "لتأكيد المقعد، تدفع الأسرة الجديدة **رسوم التسجيل**. وهي في جدول الرسوم الدراسية لعام **2026–27** في المدرسة **$500** للطالب الجديد، وغير قابلة للاسترداد. ويجب دفعها كاملةً، ولا يمكن إضافتها إلى خطة تقسيط الرسوم الدراسية. وتعلن المدرسة الرسوم الدراسية وغيرها من الرسوم لعام 2027–28 في مطلع السنة الجديدة. ولا تذكر المدة المتاحة لدفع رسوم التسجيل بعد صدور القرار.",
+      "of": "01fc1018",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[6].detail",
+        "southlake-christian:guide.bands[1].steps[6].detail"
+      ]
+    },
+    {
+      "t": "موعدك النهائي ذو الأولوية هو 31 ديسمبر 2026.",
+      "of": "64f9ddc6",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistCallout.lead"
+      ]
+    },
+    {
+      "t": "تصدر قرارات الأولوية لـJK ورياض الأطفال بحلول 31 يناير 2027. وبعد جولة الأولوية، تستقبل المدرسة الطلبات بشكل مستمر من 20 فبراير إلى 31 أغسطس 2027، بحسب توفّر الأماكن.",
+      "of": "97b160e6",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "أرسل نموذج الاستفسار",
+      "of": "da5a3f0d",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[0].action",
+        "southlake-christian:guide.bands[1].checklistRows[0].action"
+      ]
+    },
+    {
+      "t": "يُعلم المدرسة بأنك مهتم.",
+      "of": "45f2368b",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[0].detail",
+        "southlake-christian:guide.bands[1].checklistRows[0].detail"
+      ]
+    },
+    {
+      "t": "الخطوة الأولى",
+      "of": "d2c74831",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[0].due",
+        "southlake-christian:guide.bands[0].checklistRows[1].due",
+        "southlake-christian:guide.bands[1].checklistRows[0].due",
+        "southlake-christian:guide.bands[1].checklistRows[1].due"
+      ]
+    },
+    {
+      "t": "تظهر فيها قائمة المراجعة الخاصة بطفلك.",
+      "of": "ba7384a2",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[1].detail",
+        "southlake-christian:guide.bands[1].checklistRows[1].detail"
+      ]
+    },
+    {
+      "t": "جولة شخصية تستغرق نحو 30 إلى 45 دقيقة، تُحجز من خلال نموذج الاستفسار.",
+      "of": "a2d9c1db",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[2].detail",
+        "southlake-christian:guide.bands[1].checklistRows[2].detail"
+      ]
+    },
+    {
+      "t": "قدّم الطلب إلكترونيًا وادفع رسم الطلب البالغ $100",
+      "of": "a67e937b",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[3].action",
+        "southlake-christian:guide.bands[1].checklistRows[3].action"
+      ]
+    },
+    {
+      "t": "غير قابل للاسترداد. وفي الموعد المحدّد للنظر ذي الأولوية.",
+      "of": "d9a99169",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[3].detail",
+        "southlake-christian:guide.bands[1].checklistRows[3].detail"
+      ]
+    },
+    {
+      "t": "أرسل بطاقة درجات غير رسمية",
+      "of": "d93173c0",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[4].action"
+      ]
+    },
+    {
+      "t": "ونتائج الاختبارات المعيارية للسنة الماضية، إن كانت لدى طفلك.",
+      "of": "137264a8",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[4].detail",
+        "southlake-christian:guide.bands[1].checklistRows[4].detail"
+      ]
+    },
+    {
+      "t": "اسأل مكتب القبول",
+      "of": "e0088bab",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[4].due",
+        "southlake-christian:guide.bands[0].checklistRows[5].due"
+      ]
+    },
+    {
+      "t": "اطلب من معلّم الاستبيان أو التوصية",
+      "of": "a1cec87f",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[5].action",
+        "southlake-christian:guide.bands[1].checklistRows[5].action"
+      ]
+    },
+    {
+      "t": "لا تذكر المدرسة العدد الذي تحتاج إليه.",
+      "of": "654eb69e",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[5].detail",
+        "southlake-christian:guide.bands[1].checklistRows[5].detail"
+      ]
+    },
+    {
+      "t": "إذا طلبتهما المدرسة. ويحدّد مكتب القبول موعد كلٍّ منهما. ولم يُسمَّ الاختبار.",
+      "of": "b01826a6",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[6].detail",
+        "southlake-christian:guide.bands[1].checklistRows[6].detail"
+      ]
+    },
+    {
+      "t": "إذا طُلب ذلك",
+      "of": "7aa7a52b",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[6].due",
+        "southlake-christian:guide.bands[1].checklistRows[6].due"
+      ]
+    },
+    {
+      "t": "قرارات الأولوية لـJK ورياض الأطفال.",
+      "of": "de180d83",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[7].detail"
+      ]
+    },
+    {
+      "t": "ادفع رسوم التسجيل",
+      "of": "99825e96",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[8].action",
+        "southlake-christian:guide.bands[1].checklistRows[8].action"
+      ]
+    },
+    {
+      "t": "$500 للطالب الجديد، غير قابلة للاسترداد (رقم 2026–27).",
+      "of": "79b78c39",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[8].detail",
+        "southlake-christian:guide.bands[1].checklistRows[8].detail"
+      ]
+    },
+    {
+      "t": "بعد القبول",
+      "of": "eb9055c8",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[8].due",
+        "southlake-christian:guide.bands[1].checklistRows[8].due"
+      ]
+    },
+    {
+      "t": "تقويم لاحق · القرارات في 19 فبراير",
+      "of": "22c0c568",
+      "at": [
+        "southlake-christian:guide.bands[1].sublabel"
+      ]
+    },
+    {
+      "t": "اكتمال المستندات الداعمة والتقييمات",
+      "of": "f5b06207",
+      "at": [
+        "southlake-christian:guide.bands[1].deadlines[2].label"
+      ]
+    },
+    {
+      "t": "بحلول 31 يناير",
+      "of": "d9fd831f",
+      "at": [
+        "southlake-christian:guide.bands[1].steps[2].tag"
+      ]
+    },
+    {
+      "t": "أكمل **الطلب الإلكتروني** في بوابة القبول الخاصة بك، مع **رسم الطلب البالغ $100**. والرسم غير قابل للاسترداد. وللحصول على **النظر ذي الأولوية**، يكون التقديم إلى الصفوف 1–12 بحلول **31 يناير 2027**. وبعد جولة الأولوية، تستقبل المدرسة الطلبات من 20 فبراير إلى 31 أغسطس 2027، بحسب توفّر الأماكن.",
+      "of": "91fda518",
+      "at": [
+        "southlake-christian:guide.bands[1].steps[2].detail"
+      ]
+    },
+    {
+      "t": "تطلب المدرسة **بطاقة درجات أو كشف درجات غير رسمي**، و**نتائج الاختبارات المعيارية** للسنة الماضية إن كانت لدى طفلك، و**استبيانًا أو توصية من معلّم**. وللمتقدّمين ضمن الأولوية، يجب أن تكتمل المستندات الداعمة والتقييمات بحلول **1 فبراير 2027**. ولا تذكر المدرسة عدد المعلّمين المطلوب أن يكتبوا.",
+      "of": "11220050",
+      "at": [
+        "southlake-christian:guide.bands[1].steps[3].detail"
+      ]
+    },
+    {
+      "t": "19 فبراير",
+      "of": "ef4d00c4",
+      "at": [
+        "southlake-christian:guide.bands[1].steps[5].tag"
+      ]
+    },
+    {
+      "t": "تصدر قرارات الأولوية للصفوف 1–12 بحلول **19 فبراير 2027**. وتقول المدرسة إن التسجيل لهذه الصفوف يبدأ في 31 يناير، ويرسل مكتب القبول الخطوات التالية إلى الأسر بالبريد الإلكتروني.",
+      "of": "ab8c1441",
+      "at": [
+        "southlake-christian:guide.bands[1].steps[5].detail"
+      ]
+    },
+    {
+      "t": "موعدك النهائي ذو الأولوية هو 31 يناير 2027.",
+      "of": "86819cca",
+      "at": [
+        "southlake-christian:guide.bands[1].checklistCallout.lead"
+      ]
+    },
+    {
+      "t": "يجب أن تكتمل المستندات الداعمة والتقييمات بحلول 1 فبراير 2027، وتصدر قرارات الأولوية بحلول 19 فبراير 2027. ومن 20 فبراير إلى 31 أغسطس 2027، تستقبل المدرسة الطلبات بشكل مستمر، بحسب توفّر الأماكن.",
+      "of": "954f6ae0",
+      "at": [
+        "southlake-christian:guide.bands[1].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "أرسل بطاقة درجات أو كشف درجات غير رسمي",
+      "of": "6acfa7e1",
+      "at": [
+        "southlake-christian:guide.bands[1].checklistRows[4].action"
+      ]
+    },
+    {
+      "t": "قرارات الأولوية للصفوف 1–12.",
+      "of": "b3739764",
+      "at": [
+        "southlake-christian:guide.bands[1].checklistRows[7].detail"
+      ]
+    },
+    {
+      "t": "المساعدة **قائمة على الحاجة** وتُدار عبر **FACTS**. ولا يمكنك إرسال طلب المساعدة إلا **بعد إكمال طلب الالتحاق بـSouthLake Christian**، وتطلب المدرسة تقديمه بحلول **20 يناير 2027**. وتصدر **الجولة الأولى من قرارات المساعدة بحلول 15 مارس**. وتُراجَع الطلبات اللاحقة ما دامت الأموال متوفّرة. وتسبق ذلك خطوة واحدة: على كل أسرة أن **تتقدّم بطلب NC Opportunity Scholarship** حتى يُنظر في منحها مساعدة المدرسة.",
+      "of": "fac9202f",
+      "at": [
+        "southlake-christian:guide.aid.text"
+      ]
+    },
+    {
+      "t": "الموعد النهائي ذو الأولوية للطلب",
+      "of": "7b264681",
+      "at": [
+        "southlake-christian:guide.comparison.rows[0].label",
+        "charlotte-prep:guide.comparison.rows[0].label"
+      ]
+    },
+    {
+      "t": "صدور قرارات الأولوية",
+      "of": "dbcb578f",
+      "at": [
+        "southlake-christian:guide.comparison.rows[1].label"
+      ]
+    },
+    {
+      "t": "المستندات الداعمة والتقييمات",
+      "of": "f898c050",
+      "at": [
+        "southlake-christian:guide.comparison.rows[2].label"
+      ]
+    },
+    {
+      "t": "1 فبراير 2027 في تقويم المدرسة، وهو اليوم التالي للقرارات · اسأل عن موعد استحقاق ملفك",
+      "of": "11b6643f",
+      "at": [
+        "southlake-christian:guide.comparison.rows[2].cells.jkk"
+      ]
+    },
+    {
+      "t": "1 فبراير 2027، للمتقدّمين ضمن الأولوية",
+      "of": "1eb80d68",
+      "at": [
+        "southlake-christian:guide.comparison.rows[2].cells.g112"
+      ]
+    },
+    {
+      "t": "التسجيل بعد القرار",
+      "of": "b81dbb04",
+      "at": [
+        "southlake-christian:guide.comparison.rows[3].label"
+      ]
+    },
+    {
+      "t": "إجراءات منفصلة لـJK/K تبدأ في 31 ديسمبر · التفاصيل بالبريد الإلكتروني",
+      "of": "d075fcbd",
+      "at": [
+        "southlake-christian:guide.comparison.rows[3].cells.jkk"
+      ]
+    },
+    {
+      "t": "يبدأ في 31 يناير · التفاصيل بالبريد الإلكتروني",
+      "of": "baa4ae85",
+      "at": [
+        "southlake-christian:guide.comparison.rows[3].cells.g112"
+      ]
+    },
+    {
+      "t": "القبول المستمر",
+      "of": "c1c463f3",
+      "at": [
+        "southlake-christian:guide.comparison.rows[4].label"
+      ]
+    },
+    {
+      "t": "من 20 فبراير إلى 31 أغسطس 2027، بحسب توفّر الأماكن",
+      "of": "4b57cbed",
+      "at": [
+        "southlake-christian:guide.comparison.rows[4].cells.all"
+      ]
+    },
+    {
+      "t": "بطاقة درجات أو كشف درجات غير رسمي · نتائج الاختبارات المعيارية للسنة الماضية، إن وُجدت · استبيان أو توصية من معلّم",
+      "of": "d3ff329e",
+      "at": [
+        "southlake-christian:guide.comparison.rows[5].cells.all"
+      ]
+    },
+    {
+      "t": "المقابلة والاختبار",
+      "of": "9819c3a5",
+      "at": [
+        "southlake-christian:guide.comparison.rows[6].label"
+      ]
+    },
+    {
+      "t": "قد تكون المقابلة مطلوبة · قد يكون الاختبار مطلوبًا في أي صف · لم يُسمَّ الاختبار",
+      "of": "71ee777e",
+      "at": [
+        "southlake-christian:guide.comparison.rows[6].cells.all"
+      ]
+    },
+    {
+      "t": "رسم طلب $100، غير قابل للاسترداد · لا رسم اختبار منشور · رسوم تسجيل $500 للطالب الجديد (2026–27)",
+      "of": "dfa2e1bf",
+      "at": [
+        "southlake-christian:guide.comparison.rows[7].cells.all"
+      ]
+    },
+    {
+      "t": "الأسر الحالية",
+      "of": "e77ab66a",
+      "at": [
+        "southlake-christian:guide.comparison.rows[8].label"
+      ]
+    },
+    {
+      "t": "فترة إعادة التسجيل ذات الأولوية من 1 إلى 31 يناير 2027",
+      "of": "30207ec5",
+      "at": [
+        "southlake-christian:guide.comparison.rows[8].cells.all"
+      ]
+    },
+    {
+      "t": "13820 Hagers Ferry Road, Huntersville, NC 28078 · admissions@southlakechristian.org · 704-949-2216",
+      "of": "3de2f34d",
+      "at": [
+        "southlake-christian:guide.contacts.address"
+      ]
+    },
+    {
+      "t": "704-949-2216 · admissions@southlakechristian.org · في الجهة الخلفية من Wilcox Building",
+      "of": "7884a7e1",
+      "at": [
+        "southlake-christian:guide.contacts.people[0].detail"
+      ]
+    },
+    {
+      "t": "إدارة القبول (Admissions Director)",
+      "of": "597e2239",
+      "at": [
+        "southlake-christian:guide.contacts.people[1].detail"
+      ]
+    },
+    {
+      "t": "المساعدات المالية والرسوم الدراسية · 704-949-2221 · businessoffice@southlakechristian.org",
+      "of": "57b19a02",
+      "at": [
+        "southlake-christian:guide.contacts.people[2].detail"
+      ]
+    },
+    {
+      "t": "التقديم: الطلب الإلكتروني في بوابة القبول الخاصة بك، ويمكن الوصول إليها من southlakechristian.org · وتظهر قائمتك في البوابة",
+      "of": "056990ca",
+      "at": [
+        "southlake-christian:guide.checklist.portalNote"
+      ]
+    },
+    {
+      "t": "قدّم طلب المساعدة المالية عبر FACTS، بعد إكمال طلب الالتحاق بـSouthLake Christian.",
+      "of": "2f885e58",
+      "at": [
+        "southlake-christian:guide.checklist.aidPanel.items[0]"
+      ]
+    },
+    {
+      "t": "تطلب المدرسة تقديم طلبات المساعدة بحلول 20 يناير 2027. وتصدر قرارات الجولة الأولى بحلول 15 مارس.",
+      "of": "e2b8275f",
+      "at": [
+        "southlake-christian:guide.checklist.aidPanel.items[1]"
+      ]
+    },
+    {
+      "t": "قدّم أيضًا طلب NC Opportunity Scholarship. فالمدرسة تشترط ذلك قبل أن تنظر في منح الأسرة مساعدة.",
+      "of": "f6a0e5d9",
+      "at": [
+        "southlake-christian:guide.checklist.aidPanel.items[2]"
+      ]
+    },
+    {
+      "t": "القبول — 704-949-2216 · admissions@southlakechristian.org",
+      "of": "58c6d42b",
+      "at": [
+        "southlake-christian:guide.checklist.contactPanel.lines[0]"
+      ]
+    },
+    {
+      "t": "13820 Hagers Ferry Road, Huntersville, NC 28078",
+      "of": "be19e848",
+      "at": [
+        "southlake-christian:guide.checklist.contactPanel.lines[1]"
+      ]
+    },
+    {
+      "t": "Lorie Lee، إدارة القبول (Admissions Director)",
+      "of": "e703a84c",
+      "at": [
+        "southlake-christian:guide.checklist.contactPanel.lines[2]"
+      ]
+    },
+    {
+      "t": "التواريخ تخصّ دورة الالتحاق 2027–28 كما هي منشورة على southlakechristian.org، وقد استُرجعت في 27 ديسمبر 2026 من صفحة إجراءات التقديم في المدرسة. ومبلغ رسوم التسجيل البالغ $500 مأخوذ من جدول الرسوم الدراسية لعام 2026–27. وتتغيّر مواعيد الدورة من سنة إلى أخرى، لذا تحقّق منها على الموقع المباشر قبل اتخاذ أي إجراء. أعدّته Charlotte School Compare؛ وهو غير تابع لـSouthLake Christian Academy.",
+      "of": "e274f0fe",
+      "at": [
+        "southlake-christian:guide.checklist.disclaimer"
+      ]
+    },
+    {
       "t": "اختر صف الالتحاق المناسب لطفلك فيتكيّف الدليل معه: الخطوات بالترتيب، ومواعيد 2027–28 النهائية، والاختبارات الخاصة بذلك المستوى — إضافة إلى قائمة مراجعة قابلة للطباعة تأخذها معك. ويختلف التقويم مرّة واحدة، عند الانتقال من رياض الأطفال إلى الصف 1؛ أما الاختبار فيتغيّر مرّتين إضافيّتين داخل نطاق الصفوف 1–8.",
       "of": "dba916a3",
       "at": [
@@ -12498,14 +13269,6 @@
       ]
     },
     {
-      "t": "الموعد النهائي ذو الأولوية للطلب",
-      "of": "f50462e1",
-      "at": [
-        "charlotte-prep:guide.bands[0].deadlines[0].label",
-        "charlotte-prep:guide.bands[1].deadlines[0].label"
-      ]
-    },
-    {
       "t": "اختبار CAIS (رياض الأطفال) وتوصيات المعلّمين",
       "of": "f1191683",
       "at": [
@@ -12841,13 +13604,6 @@
       "of": "ee6fcca7",
       "at": [
         "charlotte-prep:guide.aid.text"
-      ]
-    },
-    {
-      "t": "الموعد النهائي ذو الأولوية للطلب",
-      "of": "7b264681",
-      "at": [
-        "charlotte-prep:guide.comparison.rows[0].label"
       ]
     },
     {

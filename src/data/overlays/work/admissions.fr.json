@@ -26,6 +26,7 @@
         "carmel-christian:guide.cycle",
         "hickory-grove-christian:guide.cycle",
         "gaston-day:guide.cycle",
+        "southlake-christian:guide.cycle",
         "trinity-episcopal:guide.cycle",
         "charlotte-prep:guide.cycle"
       ],
@@ -276,6 +277,9 @@
         "covenant-day:guide.bands[0].checklistRows[3].due",
         "covenant-day:guide.bands[0].checklistRows[4].due",
         "covenant-day:guide.bands[0].checklistRows[5].due",
+        "southlake-christian:guide.bands[1].deadlines[2].value",
+        "southlake-christian:guide.bands[1].checklistRows[4].due",
+        "southlake-christian:guide.bands[1].checklistRows[5].due",
         "trinity-episcopal:guide.bands[0].deadlines[1].value",
         "trinity-episcopal:guide.bands[0].checklistRows[3].due",
         "trinity-episcopal:guide.bands[0].checklistRows[4].due",
@@ -565,6 +569,7 @@
         "charlotte-country-day:guide.bands[0].steps[6].tag",
         "covenant-day:guide.bands[0].steps[2].tag",
         "covenant-day:guide.bands[0].steps[3].tag",
+        "southlake-christian:guide.bands[1].steps[3].tag",
         "trinity-episcopal:guide.bands[0].steps[2].tag",
         "trinity-episcopal:guide.bands[0].steps[3].tag",
         "charlotte-prep:guide.bands[0].steps[2].tag",
@@ -849,7 +854,9 @@
         "charlotte-catholic:guide.bands[1].checklistRows[4].action",
         "charlotte-country-day:guide.bands[0].checklistRows[8].action",
         "charlotte-country-day:guide.bands[1].checklistRows[7].action",
-        "charlotte-country-day:guide.bands[2].checklistRows[8].action"
+        "charlotte-country-day:guide.bands[2].checklistRows[8].action",
+        "southlake-christian:guide.bands[0].checklistRows[7].action",
+        "southlake-christian:guide.bands[1].checklistRows[7].action"
       ],
       "t": "Guetter la décision"
     },
@@ -1398,6 +1405,7 @@
         "carmel-christian:guide.aid.title",
         "hickory-grove-christian:guide.aid.title",
         "gaston-day:guide.aid.title",
+        "southlake-christian:guide.aid.title",
         "trinity-episcopal:guide.aid.title",
         "charlotte-prep:guide.aid.title"
       ],
@@ -1425,6 +1433,7 @@
         "carmel-christian:guide.aid.button",
         "hickory-grove-christian:guide.aid.button",
         "gaston-day:guide.aid.button",
+        "southlake-christian:guide.aid.button",
         "trinity-episcopal:guide.aid.button",
         "charlotte-prep:guide.aid.button"
       ],
@@ -1444,6 +1453,7 @@
         "carmel-christian:guide.comparison.kicker",
         "hickory-grove-christian:guide.comparison.kicker",
         "gaston-day:guide.comparison.kicker",
+        "southlake-christian:guide.comparison.kicker",
         "trinity-episcopal:guide.comparison.kicker",
         "charlotte-prep:guide.comparison.kicker"
       ],
@@ -1463,6 +1473,7 @@
         "carmel-christian:guide.comparison.title",
         "hickory-grove-christian:guide.comparison.title",
         "gaston-day:guide.comparison.title",
+        "southlake-christian:guide.comparison.title",
         "trinity-episcopal:guide.comparison.title",
         "charlotte-prep:guide.comparison.title"
       ],
@@ -1603,6 +1614,7 @@
         "carmel-christian:guide.contacts.kicker",
         "hickory-grove-christian:guide.contacts.kicker",
         "gaston-day:guide.contacts.kicker",
+        "southlake-christian:guide.contacts.kicker",
         "trinity-episcopal:guide.contacts.kicker",
         "charlotte-prep:guide.contacts.kicker"
       ],
@@ -1622,6 +1634,7 @@
         "carmel-christian:guide.contacts.title",
         "hickory-grove-christian:guide.contacts.title",
         "gaston-day:guide.contacts.title",
+        "southlake-christian:guide.contacts.title",
         "charlotte-prep:guide.contacts.title"
       ],
       "t": "Le service des admissions"
@@ -1728,6 +1741,7 @@
         "carmel-christian:guide.checklist.aidPanel.kicker",
         "hickory-grove-christian:guide.checklist.aidPanel.kicker",
         "gaston-day:guide.checklist.aidPanel.kicker",
+        "southlake-christian:guide.checklist.aidPanel.kicker",
         "trinity-episcopal:guide.checklist.aidPanel.kicker",
         "charlotte-prep:guide.checklist.aidPanel.kicker"
       ],
@@ -1762,6 +1776,7 @@
         "carmel-christian:guide.checklist.contactPanel.kicker",
         "hickory-grove-christian:guide.checklist.contactPanel.kicker",
         "gaston-day:guide.checklist.contactPanel.kicker",
+        "southlake-christian:guide.checklist.contactPanel.kicker",
         "charlotte-prep:guide.checklist.contactPanel.kicker"
       ],
       "t": "Questions : service des admissions"
@@ -3164,6 +3179,7 @@
       "at": [
         "charlotte-christian:guide.stats[2].value",
         "covenant-day:guide.stats[2].value",
+        "southlake-christian:guide.stats[3].value",
         "charlotte-prep:guide.stats[2].value"
       ],
       "t": "$100"
@@ -3215,7 +3231,8 @@
       "at": [
         "charlotte-christian:guide.bands[0].label",
         "charlotte-country-day:guide.bands[0].label",
-        "covenant-day:guide.bands[0].label"
+        "covenant-day:guide.bands[0].label",
+        "southlake-christian:guide.bands[0].label"
       ],
       "t": "JK / Kindergarten"
     },
@@ -4851,7 +4868,9 @@
         "gaston-day:guide.bands[0].steps[0].tag",
         "gaston-day:guide.bands[1].steps[0].tag",
         "gaston-day:guide.bands[2].steps[0].tag",
-        "gaston-day:guide.bands[3].steps[0].tag"
+        "gaston-day:guide.bands[3].steps[0].tag",
+        "southlake-christian:guide.bands[0].steps[1].tag",
+        "southlake-christian:guide.bands[1].steps[1].tag"
       ],
       "t": "à tout moment"
     },
@@ -4956,7 +4975,8 @@
       "of": "be73799d",
       "at": [
         "charlotte-catholic:guide.bands[0].steps[6].tag",
-        "charlotte-catholic:guide.bands[0].checklistRows[5].due"
+        "charlotte-catholic:guide.bands[0].checklistRows[5].due",
+        "southlake-christian:guide.bands[0].deadlines[3].value"
       ],
       "t": "20 février 2027"
     },
@@ -5088,7 +5108,9 @@
         "gaston-day:guide.bands[0].checklistRows[0].due",
         "gaston-day:guide.bands[1].checklistRows[0].due",
         "gaston-day:guide.bands[2].checklistRows[0].due",
-        "gaston-day:guide.bands[3].checklistRows[0].due"
+        "gaston-day:guide.bands[3].checklistRows[0].due",
+        "southlake-christian:guide.bands[0].checklistRows[2].due",
+        "southlake-christian:guide.bands[1].checklistRows[2].due"
       ],
       "t": "À tout moment"
     },
@@ -5627,7 +5649,8 @@
       "of": "593ef94d",
       "at": [
         "charlotte-catholic:guide.comparison.rows[4].label",
-        "carmel-christian:guide.comparison.rows[3].label"
+        "carmel-christian:guide.comparison.rows[3].label",
+        "southlake-christian:guide.comparison.rows[5].label"
       ],
       "t": "Dossier scolaire"
     },
@@ -6031,7 +6054,9 @@
         "charlotte-country-day:guide.bands[1].steps[1].title",
         "charlotte-country-day:guide.bands[1].checklistRows[1].action",
         "charlotte-country-day:guide.bands[2].steps[1].title",
-        "charlotte-country-day:guide.bands[2].checklistRows[1].action"
+        "charlotte-country-day:guide.bands[2].checklistRows[1].action",
+        "southlake-christian:guide.bands[0].checklistRows[1].action",
+        "southlake-christian:guide.bands[1].checklistRows[1].action"
       ],
       "t": "Créer votre compte du portail des admissions"
     },
@@ -7017,7 +7042,8 @@
       "text": "Junior Kindergarten and Kindergarten",
       "of": "cf2cb82b",
       "at": [
-        "cannon:guide.bands[0].title"
+        "cannon:guide.bands[0].title",
+        "southlake-christian:guide.bands[0].title"
       ],
       "t": "Junior Kindergarten et Kindergarten"
     },
@@ -7530,7 +7556,9 @@
       "of": "b43288a4",
       "at": [
         "cannon:guide.bands[1].label",
-        "cannon:guide.bands[1].title"
+        "cannon:guide.bands[1].title",
+        "southlake-christian:guide.bands[1].label",
+        "southlake-christian:guide.bands[1].title"
       ],
       "t": "Niveaux 1–12"
     },
@@ -7693,7 +7721,8 @@
       "text": "Fees",
       "of": "3461c070",
       "at": [
-        "cannon:guide.comparison.rows[8].label"
+        "cannon:guide.comparison.rows[8].label",
+        "southlake-christian:guide.comparison.rows[7].label"
       ],
       "t": "Frais"
     },
@@ -9275,7 +9304,9 @@
       "at": [
         "carmel-christian:guide.bands[0].steps[8].title",
         "carmel-christian:guide.bands[1].steps[8].title",
-        "carmel-christian:guide.bands[2].steps[8].title"
+        "carmel-christian:guide.bands[2].steps[8].title",
+        "southlake-christian:guide.bands[0].steps[6].title",
+        "southlake-christian:guide.bands[1].steps[6].title"
       ],
       "t": "Inscrire votre enfant et régler les frais d’inscription"
     },
@@ -13092,6 +13123,844 @@
       "t": "Il s’agit du cycle d’entrée 2027–28 tel que publié sur gastonday.org, consulté le 19 décembre 2026, d’après les pages de l’école consacrées aux admissions, aux événements, aux visites, aux coûts et à l’aide financière, aux bourses et aux élèves internationaux, ainsi que son barème des frais 2026–2027. Gaston Day examine les candidatures au fil de l’eau et recommande de candidater avant le 15 février ; l’école ne publie aucune date limite fixe. Vérifiez le site en ligne avant d’agir. Compilé par Charlotte School Compare ; sans lien avec Gaston Day School."
     },
     {
+      "text": "Pick your child's entry point and the guide personalizes: the steps in order, the 2027–28 deadlines, and a printable checklist to take with you. SouthLake Christian runs two priority calendars. JK and Kindergarten apply by December 31, 2026, and Grades 1–12 by January 31, 2027.",
+      "of": "64d83237",
+      "at": [
+        "southlake-christian:guide.headline"
+      ],
+      "t": "Choisissez le niveau d’entrée de votre enfant et le guide s’adapte : les étapes dans l’ordre, les échéances 2027–28 et une check-list imprimable à emporter. SouthLake Christian applique deux calendriers prioritaires. Les candidatures en JK et en Kindergarten sont à déposer avant le 31 décembre 2026, et celles des niveaux 1–12 avant le 31 janvier 2027."
+    },
+    {
+      "text": "Dec 31, 2026",
+      "of": "9b879caf",
+      "at": [
+        "southlake-christian:guide.stats[0].value",
+        "southlake-christian:guide.bands[0].deadlines[1].value",
+        "southlake-christian:guide.bands[0].checklistRows[3].due",
+        "southlake-christian:guide.comparison.rows[0].cells.jkk"
+      ],
+      "t": "31 décembre 2026"
+    },
+    {
+      "text": "JK and Kindergarten priority application deadline",
+      "of": "34c23fcf",
+      "at": [
+        "southlake-christian:guide.stats[0].label"
+      ],
+      "t": "Date limite prioritaire de candidature, JK et Kindergarten"
+    },
+    {
+      "text": "Jan 31, 2027",
+      "of": "bd3c7eb3",
+      "at": [
+        "southlake-christian:guide.stats[1].value",
+        "southlake-christian:guide.bands[0].deadlines[2].value",
+        "southlake-christian:guide.bands[0].checklistRows[7].due",
+        "southlake-christian:guide.bands[1].deadlines[1].value",
+        "southlake-christian:guide.bands[1].checklistRows[3].due",
+        "southlake-christian:guide.comparison.rows[0].cells.g112",
+        "southlake-christian:guide.comparison.rows[1].cells.jkk"
+      ],
+      "t": "31 janvier 2027"
+    },
+    {
+      "text": "Grades 1–12 priority application deadline",
+      "of": "0e35f5d6",
+      "at": [
+        "southlake-christian:guide.stats[1].label"
+      ],
+      "t": "Date limite prioritaire de candidature, niveaux 1–12"
+    },
+    {
+      "text": "Feb 19, 2027",
+      "of": "44ed21dd",
+      "at": [
+        "southlake-christian:guide.stats[2].value",
+        "southlake-christian:guide.bands[1].deadlines[3].value",
+        "southlake-christian:guide.bands[1].checklistRows[7].due",
+        "southlake-christian:guide.comparison.rows[1].cells.g112"
+      ],
+      "t": "19 février 2027"
+    },
+    {
+      "text": "Grades 1–12 priority decisions made",
+      "of": "54dbb874",
+      "at": [
+        "southlake-christian:guide.stats[2].label"
+      ],
+      "t": "Décisions prioritaires rendues, niveaux 1–12"
+    },
+    {
+      "text": "application fee — not refundable",
+      "of": "5b6ed2d2",
+      "at": [
+        "southlake-christian:guide.stats[3].label"
+      ],
+      "t": "frais de candidature — non remboursables"
+    },
+    {
+      "text": "Two priority calendars.",
+      "of": "ecd942aa",
+      "at": [
+        "southlake-christian:guide.rules[0].title"
+      ],
+      "t": "Deux calendriers prioritaires."
+    },
+    {
+      "text": "Every date below is the 2027–28 cycle. JK and Kindergarten run a month ahead: they apply by December 31, 2026 and hear by January 31, 2027. Grades 1–12 apply by January 31, 2027 and hear by February 19, 2027.",
+      "of": "b42973bc",
+      "at": [
+        "southlake-christian:guide.rules[0].text"
+      ],
+      "t": "Toutes les dates ci-dessous concernent le cycle 2027–28. Le JK et la Kindergarten ont un mois d’avance : candidature avant le 31 décembre 2026 et réponse au plus tard le 31 janvier 2027. Pour les niveaux 1–12, candidature avant le 31 janvier 2027 et réponse au plus tard le 19 février 2027."
+    },
+    {
+      "text": "After the priority dates, rolling admission.",
+      "of": "a03842c1",
+      "at": [
+        "southlake-christian:guide.rules[1].title"
+      ],
+      "t": "Après les dates prioritaires, admission continue."
+    },
+    {
+      "text": "From February 20 to August 31, 2027, the school takes applications on a rolling basis, as space allows. Applications opened on September 28, 2026.",
+      "of": "90eaa519",
+      "at": [
+        "southlake-christian:guide.rules[1].text"
+      ],
+      "t": "Du 20 février au 31 août 2027, l’école accepte les candidatures au fil de l’eau, dans la limite des places disponibles. Les candidatures ont ouvert le 28 septembre 2026."
+    },
+    {
+      "text": "Both bands follow the same steps. First: send an inquiry and open your Admissions Portal → tour the campus → apply online with the $100 fee. Next: send your child’s records and a teacher survey or recommendation → an interview and entrance testing, if the school asks. Last: the decision → the enrollment fee. Only the dates differ.",
+      "of": "f6093d35",
+      "at": [
+        "southlake-christian:guide.spineNote"
+      ],
+      "t": "Les deux tranches suivent les mêmes étapes. D’abord : envoyer une demande de renseignements et ouvrir votre Admissions Portal → visiter le campus → candidater en ligne avec les frais de $100. Ensuite : envoyer le dossier scolaire de votre enfant et un questionnaire ou une recommandation d’enseignant → un entretien et des tests d’entrée, si l’école le demande. Enfin : la décision → les frais d’inscription. Seules les dates diffèrent."
+    },
+    {
+      "text": "Earlier calendar · decisions Jan 31",
+      "of": "506e81e4",
+      "at": [
+        "southlake-christian:guide.bands[0].sublabel"
+      ],
+      "t": "Calendrier avancé · décisions le 31 janvier"
+    },
+    {
+      "text": "Sep 28, 2026",
+      "of": "ba1dd6bd",
+      "at": [
+        "southlake-christian:guide.bands[0].deadlines[0].value",
+        "southlake-christian:guide.bands[1].deadlines[0].value"
+      ],
+      "t": "28 septembre 2026"
+    },
+    {
+      "text": "applications opened for 2027–28",
+      "of": "33603f18",
+      "at": [
+        "southlake-christian:guide.bands[0].deadlines[0].label",
+        "southlake-christian:guide.bands[1].deadlines[0].label"
+      ],
+      "t": "ouverture des candidatures pour 2027–28"
+    },
+    {
+      "text": "priority application deadline",
+      "of": "f50462e1",
+      "at": [
+        "southlake-christian:guide.bands[0].deadlines[1].label",
+        "southlake-christian:guide.bands[1].deadlines[1].label",
+        "charlotte-prep:guide.bands[0].deadlines[0].label",
+        "charlotte-prep:guide.bands[1].deadlines[0].label"
+      ],
+      "t": "date limite prioritaire de candidature"
+    },
+    {
+      "text": "priority decisions made",
+      "of": "fdac7def",
+      "at": [
+        "southlake-christian:guide.bands[0].deadlines[2].label",
+        "southlake-christian:guide.bands[1].deadlines[3].label"
+      ],
+      "t": "décisions prioritaires rendues"
+    },
+    {
+      "text": "rolling admission begins, to August 31, 2027",
+      "of": "45cd8c98",
+      "at": [
+        "southlake-christian:guide.bands[0].deadlines[3].label"
+      ],
+      "t": "début de l’admission continue, jusqu’au 31 août 2027"
+    },
+    {
+      "text": "Inquire and open your Admissions Portal",
+      "of": "3f5176a0",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[0].title",
+        "southlake-christian:guide.bands[1].steps[0].title"
+      ],
+      "t": "Envoyer une demande de renseignements et ouvrir votre Admissions Portal"
+    },
+    {
+      "text": "first step",
+      "of": "e849e211",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[0].tag",
+        "southlake-christian:guide.bands[1].steps[0].tag"
+      ],
+      "t": "première étape"
+    },
+    {
+      "text": "Send the school’s **Inquiry Form** to say you are interested. Then create your **Admissions Portal** account. It holds a checklist made for your child, with the forms and documents the school needs.",
+      "of": "43608cfa",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[0].detail",
+        "southlake-christian:guide.bands[1].steps[0].detail"
+      ],
+      "t": "Envoyez l’**Inquiry Form** (formulaire de demande de renseignements) de l’école pour signaler votre intérêt. Créez ensuite votre compte **Admissions Portal**. Il contient une check-list établie pour votre enfant, avec les formulaires et les documents dont l’école a besoin."
+    },
+    {
+      "text": "Tour the campus",
+      "of": "212e6ce9",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[1].title",
+        "southlake-christian:guide.bands[0].checklistRows[2].action",
+        "southlake-christian:guide.bands[1].steps[1].title",
+        "southlake-christian:guide.bands[1].checklistRows[2].action"
+      ],
+      "t": "Visiter le campus"
+    },
+    {
+      "text": "Book a **personal campus tour** through the inquiry form. A member of the school’s team walks you through the classrooms, gym, cafeteria, worship center and weight room, and talks about classes, schedules and chapel. A tour lasts **about 30 to 45 minutes**. The Admissions Office is at the back of the Wilcox Building.",
+      "of": "dcebb9d4",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[1].detail",
+        "southlake-christian:guide.bands[1].steps[1].detail"
+      ],
+      "t": "Réservez une **visite personnelle du campus** au moyen du formulaire de demande de renseignements. Un membre de l’équipe de l’école vous fait découvrir les salles de classe, le gymnase, la cafétéria, le centre de culte et la salle de musculation, et vous parle des cours, des emplois du temps et de la chapelle. La visite dure **environ 30 à 45 minutes**. Le bureau des admissions se trouve à l’arrière du Wilcox Building."
+    },
+    {
+      "text": "Apply online and pay the $100 fee",
+      "of": "04a110e5",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[2].title",
+        "southlake-christian:guide.bands[1].steps[2].title"
+      ],
+      "t": "Candidater en ligne et régler les frais de $100"
+    },
+    {
+      "text": "by Dec 31",
+      "of": "b926845c",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[2].tag"
+      ],
+      "t": "avant le 31 décembre"
+    },
+    {
+      "text": "Complete the **online application** in your Admissions Portal, with the **$100 application fee**. The fee is not refundable. For **priority consideration**, JK and Kindergarten families apply by **December 31, 2026**. The school’s admissions pages give no birthday cutoff for either grade, so ask if your child is young for the year.",
+      "of": "0a828d3f",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[2].detail"
+      ],
+      "t": "Remplissez la **candidature en ligne** dans votre Admissions Portal, avec les **frais de candidature de $100**. Ces frais ne sont pas remboursables. Pour un **examen prioritaire**, les familles de JK et de Kindergarten candidatent avant le **31 décembre 2026**. Les pages d’admission de l’école n’indiquent de date limite d’anniversaire pour aucun de ces deux niveaux : posez la question si votre enfant est jeune pour son niveau."
+    },
+    {
+      "text": "Send records and a teacher survey",
+      "of": "41a48781",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[3].title",
+        "southlake-christian:guide.bands[1].steps[3].title"
+      ],
+      "t": "Envoyer le dossier scolaire et un questionnaire d’enseignant"
+    },
+    {
+      "text": "after you apply",
+      "of": "bf0e5526",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[3].tag"
+      ],
+      "t": "après votre candidature"
+    },
+    {
+      "text": "The school asks for an **unofficial report card**, last year’s **standardized test results** if your child has any, and a **teacher survey or recommendation**. Your portal checklist shows where each one goes. The school’s calendar lists **February 1, 2027** for priority applicants’ documents and assessments. That is the day after JK and Kindergarten decisions, so ask the Admissions Office when your child’s file is due.",
+      "of": "297f0990",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[3].detail"
+      ],
+      "t": "L’école demande un **bulletin non officiel**, les **résultats de tests standardisés** de l’an dernier si votre enfant en a, et un **questionnaire ou une recommandation d’enseignant**. La check-list de votre portail indique où envoyer chaque pièce. Le calendrier de l’école indique le **1er février 2027** pour les documents et les évaluations des candidats prioritaires. C’est le lendemain des décisions pour le JK et la Kindergarten : demandez donc au bureau des admissions quand le dossier de votre enfant doit être complet."
+    },
+    {
+      "text": "Interview and entrance testing",
+      "of": "586d1dad",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[4].title",
+        "southlake-christian:guide.bands[0].checklistRows[6].action",
+        "southlake-christian:guide.bands[1].steps[4].title",
+        "southlake-christian:guide.bands[1].checklistRows[6].action"
+      ],
+      "t": "Entretien et tests d’entrée"
+    },
+    {
+      "text": "if required",
+      "of": "78211e8b",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[4].tag",
+        "southlake-christian:guide.bands[1].steps[4].tag"
+      ],
+      "t": "si exigé"
+    },
+    {
+      "text": "The school says an **interview may be required**. **Entrance testing may be required** too, at any grade. The Admissions Office schedules both with you. The school does not name the test, say who is interviewed or list a testing fee.",
+      "of": "b0ae3881",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[4].detail",
+        "southlake-christian:guide.bands[1].steps[4].detail"
+      ],
+      "t": "L’école dit qu’un **entretien peut être exigé**. Des **tests d’entrée peuvent aussi être exigés**, à tout niveau. Le bureau des admissions fixe les deux avec vous. L’école ne nomme pas le test, ne dit pas qui passe l’entretien et n’indique pas de frais de test."
+    },
+    {
+      "text": "Priority decisions",
+      "of": "048ad0f6",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[5].title",
+        "southlake-christian:guide.bands[1].steps[5].title"
+      ],
+      "t": "Décisions prioritaires"
+    },
+    {
+      "text": "Jan 31",
+      "of": "5097f9be",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[5].tag"
+      ],
+      "t": "31 janvier"
+    },
+    {
+      "text": "Priority decisions for JK and Kindergarten are made by **January 31, 2027**. The school says these two grades follow a separate enrollment process that begins December 31, and the Admissions Office emails families the details.",
+      "of": "42a97dda",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[5].detail"
+      ],
+      "t": "Les décisions prioritaires pour le JK et la Kindergarten sont rendues au plus tard le **31 janvier 2027**. L’école dit que ces deux niveaux suivent une procédure d’inscription distincte, qui commence le 31 décembre, et que le bureau des admissions envoie les détails aux familles par e-mail."
+    },
+    {
+      "text": "after acceptance",
+      "of": "ecc493a8",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[6].tag",
+        "southlake-christian:guide.bands[1].steps[6].tag"
+      ],
+      "t": "après l’acceptation"
+    },
+    {
+      "text": "To take the place, a new family pays the **enrollment fee**. On the school’s **2026–27** tuition schedule it is **$500** for a new student, and it is not refundable. It must be paid in full and cannot be added to a tuition payment plan. The school shares 2027–28 tuition and fees early in the new year. It does not say how soon after a decision the fee is due.",
+      "of": "01fc1018",
+      "at": [
+        "southlake-christian:guide.bands[0].steps[6].detail",
+        "southlake-christian:guide.bands[1].steps[6].detail"
+      ],
+      "t": "Pour prendre la place, une nouvelle famille règle les **frais d’inscription**. Dans le barème des frais de scolarité **2026–27** de l’école, ils sont de **$500** pour un nouvel élève et ne sont pas remboursables. Ils doivent être réglés en totalité et ne peuvent pas être ajoutés à un plan de paiement des frais de scolarité. L’école communique les frais de scolarité et autres frais 2027–28 au début de la nouvelle année. Elle ne dit pas dans quel délai après une décision ces frais sont dus."
+    },
+    {
+      "text": "Your priority deadline is Dec 31, 2026.",
+      "of": "64f9ddc6",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistCallout.lead"
+      ],
+      "t": "Votre date limite prioritaire est le 31 décembre 2026."
+    },
+    {
+      "text": "JK and Kindergarten priority decisions are made by Jan 31, 2027. After the priority round, the school takes applications on a rolling basis from Feb 20 to Aug 31, 2027, as space allows.",
+      "of": "97b160e6",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistCallout.text"
+      ],
+      "t": "Les décisions prioritaires pour le JK et la Kindergarten sont rendues au plus tard le 31 janvier 2027. Après le tour prioritaire, l’école accepte les candidatures au fil de l’eau du 20 février au 31 août 2027, dans la limite des places disponibles."
+    },
+    {
+      "text": "Send the Inquiry Form",
+      "of": "da5a3f0d",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[0].action",
+        "southlake-christian:guide.bands[1].checklistRows[0].action"
+      ],
+      "t": "Envoyer l’Inquiry Form"
+    },
+    {
+      "text": "It tells the school you are interested.",
+      "of": "45f2368b",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[0].detail",
+        "southlake-christian:guide.bands[1].checklistRows[0].detail"
+      ],
+      "t": "Il signale à l’école que vous êtes intéressés."
+    },
+    {
+      "text": "First step",
+      "of": "d2c74831",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[0].due",
+        "southlake-christian:guide.bands[0].checklistRows[1].due",
+        "southlake-christian:guide.bands[1].checklistRows[0].due",
+        "southlake-christian:guide.bands[1].checklistRows[1].due"
+      ],
+      "t": "Première étape"
+    },
+    {
+      "text": "Your child’s checklist appears there.",
+      "of": "ba7384a2",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[1].detail",
+        "southlake-christian:guide.bands[1].checklistRows[1].detail"
+      ],
+      "t": "La check-list de votre enfant y apparaît."
+    },
+    {
+      "text": "A personal tour of about 30 to 45 minutes, booked through the inquiry form.",
+      "of": "a2d9c1db",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[2].detail",
+        "southlake-christian:guide.bands[1].checklistRows[2].detail"
+      ],
+      "t": "Une visite personnelle d’environ 30 à 45 minutes, réservée au moyen du formulaire de demande de renseignements."
+    },
+    {
+      "text": "Apply online and pay the $100 application fee",
+      "of": "a67e937b",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[3].action",
+        "southlake-christian:guide.bands[1].checklistRows[3].action"
+      ],
+      "t": "Candidater en ligne et régler les frais de candidature de $100"
+    },
+    {
+      "text": "Not refundable. On time for priority consideration.",
+      "of": "d9a99169",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[3].detail",
+        "southlake-christian:guide.bands[1].checklistRows[3].detail"
+      ],
+      "t": "Non remboursables. Dans les délais pour un examen prioritaire."
+    },
+    {
+      "text": "Send an unofficial report card",
+      "of": "d93173c0",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[4].action"
+      ],
+      "t": "Envoyer un bulletin non officiel"
+    },
+    {
+      "text": "And last year’s standardized test results, if your child has any.",
+      "of": "137264a8",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[4].detail",
+        "southlake-christian:guide.bands[1].checklistRows[4].detail"
+      ],
+      "t": "Et les résultats de tests standardisés de l’an dernier, si votre enfant en a."
+    },
+    {
+      "text": "Ask the office",
+      "of": "e0088bab",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[4].due",
+        "southlake-christian:guide.bands[0].checklistRows[5].due"
+      ],
+      "t": "À demander au bureau"
+    },
+    {
+      "text": "Ask a teacher for the survey or recommendation",
+      "of": "a1cec87f",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[5].action",
+        "southlake-christian:guide.bands[1].checklistRows[5].action"
+      ],
+      "t": "Demander à un enseignant le questionnaire ou la recommandation"
+    },
+    {
+      "text": "The school does not say how many it needs.",
+      "of": "654eb69e",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[5].detail",
+        "southlake-christian:guide.bands[1].checklistRows[5].detail"
+      ],
+      "t": "L’école ne dit pas combien il lui en faut."
+    },
+    {
+      "text": "If the school asks. The Admissions Office schedules both. The test is not named.",
+      "of": "b01826a6",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[6].detail",
+        "southlake-christian:guide.bands[1].checklistRows[6].detail"
+      ],
+      "t": "Si l’école le demande. Le bureau des admissions fixe les deux. Le test n’est pas nommé."
+    },
+    {
+      "text": "If required",
+      "of": "7aa7a52b",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[6].due",
+        "southlake-christian:guide.bands[1].checklistRows[6].due"
+      ],
+      "t": "Si exigé"
+    },
+    {
+      "text": "Priority decisions for JK and Kindergarten.",
+      "of": "de180d83",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[7].detail"
+      ],
+      "t": "Décisions prioritaires pour le JK et la Kindergarten."
+    },
+    {
+      "text": "Pay the enrollment fee",
+      "of": "99825e96",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[8].action",
+        "southlake-christian:guide.bands[1].checklistRows[8].action"
+      ],
+      "t": "Régler les frais d’inscription"
+    },
+    {
+      "text": "$500 for a new student, not refundable (2026–27 figure).",
+      "of": "79b78c39",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[8].detail",
+        "southlake-christian:guide.bands[1].checklistRows[8].detail"
+      ],
+      "t": "$500 pour un nouvel élève, non remboursables (chiffre 2026–27)."
+    },
+    {
+      "text": "After acceptance",
+      "of": "eb9055c8",
+      "at": [
+        "southlake-christian:guide.bands[0].checklistRows[8].due",
+        "southlake-christian:guide.bands[1].checklistRows[8].due"
+      ],
+      "t": "Après l’acceptation"
+    },
+    {
+      "text": "Later calendar · decisions Feb 19",
+      "of": "22c0c568",
+      "at": [
+        "southlake-christian:guide.bands[1].sublabel"
+      ],
+      "t": "Calendrier plus tardif · décisions le 19 février"
+    },
+    {
+      "text": "supporting documents and assessments complete",
+      "of": "f5b06207",
+      "at": [
+        "southlake-christian:guide.bands[1].deadlines[2].label"
+      ],
+      "t": "pièces justificatives et évaluations complètes"
+    },
+    {
+      "text": "by Jan 31",
+      "of": "d9fd831f",
+      "at": [
+        "southlake-christian:guide.bands[1].steps[2].tag"
+      ],
+      "t": "avant le 31 janvier"
+    },
+    {
+      "text": "Complete the **online application** in your Admissions Portal, with the **$100 application fee**. The fee is not refundable. For **priority consideration**, Grades 1–12 apply by **January 31, 2027**. After the priority round, the school takes applications from February 20 to August 31, 2027, as space allows.",
+      "of": "91fda518",
+      "at": [
+        "southlake-christian:guide.bands[1].steps[2].detail"
+      ],
+      "t": "Remplissez la **candidature en ligne** dans votre Admissions Portal, avec les **frais de candidature de $100**. Ces frais ne sont pas remboursables. Pour un **examen prioritaire**, les candidatures des niveaux 1–12 sont à déposer avant le **31 janvier 2027**. Après le tour prioritaire, l’école accepte les candidatures du 20 février au 31 août 2027, dans la limite des places disponibles."
+    },
+    {
+      "text": "The school asks for an **unofficial report card or transcript**, last year’s **standardized test results** if your child has any, and a **teacher survey or recommendation**. For priority applicants, supporting documents and assessments are to be complete by **February 1, 2027**. The school does not say how many teachers must write.",
+      "of": "11220050",
+      "at": [
+        "southlake-christian:guide.bands[1].steps[3].detail"
+      ],
+      "t": "L’école demande un **bulletin ou un relevé de notes non officiel**, les **résultats de tests standardisés** de l’an dernier si votre enfant en a, et un **questionnaire ou une recommandation d’enseignant**. Pour les candidats prioritaires, les pièces justificatives et les évaluations doivent être complètes au plus tard le **1er février 2027**. L’école ne dit pas combien d’enseignants doivent écrire."
+    },
+    {
+      "text": "Feb 19",
+      "of": "ef4d00c4",
+      "at": [
+        "southlake-christian:guide.bands[1].steps[5].tag"
+      ],
+      "t": "19 février"
+    },
+    {
+      "text": "Priority decisions for Grades 1–12 are made by **February 19, 2027**. The school says enrollment for these grades begins January 31, and the Admissions Office emails families with next steps.",
+      "of": "ab8c1441",
+      "at": [
+        "southlake-christian:guide.bands[1].steps[5].detail"
+      ],
+      "t": "Les décisions prioritaires pour les niveaux 1–12 sont rendues au plus tard le **19 février 2027**. L’école dit que l’inscription pour ces niveaux commence le 31 janvier, et que le bureau des admissions indique aux familles les prochaines étapes par e-mail."
+    },
+    {
+      "text": "Your priority deadline is Jan 31, 2027.",
+      "of": "86819cca",
+      "at": [
+        "southlake-christian:guide.bands[1].checklistCallout.lead"
+      ],
+      "t": "Votre date limite prioritaire est le 31 janvier 2027."
+    },
+    {
+      "text": "Supporting documents and assessments are to be complete by Feb 1, 2027, and priority decisions are made by Feb 19, 2027. From Feb 20 to Aug 31, 2027, the school takes applications on a rolling basis, as space allows.",
+      "of": "954f6ae0",
+      "at": [
+        "southlake-christian:guide.bands[1].checklistCallout.text"
+      ],
+      "t": "Les pièces justificatives et les évaluations doivent être complètes au plus tard le 1er février 2027, et les décisions prioritaires sont rendues au plus tard le 19 février 2027. Du 20 février au 31 août 2027, l’école accepte les candidatures au fil de l’eau, dans la limite des places disponibles."
+    },
+    {
+      "text": "Send an unofficial report card or transcript",
+      "of": "6acfa7e1",
+      "at": [
+        "southlake-christian:guide.bands[1].checklistRows[4].action"
+      ],
+      "t": "Envoyer un bulletin ou un relevé de notes non officiel"
+    },
+    {
+      "text": "Priority decisions for Grades 1–12.",
+      "of": "b3739764",
+      "at": [
+        "southlake-christian:guide.bands[1].checklistRows[7].detail"
+      ],
+      "t": "Décisions prioritaires pour les niveaux 1–12."
+    },
+    {
+      "text": "Aid is **need-based** and runs through **FACTS**. You can send an aid application only **after you finish your SouthLake Christian application**, and the school asks for it by **January 20, 2027**. The **first round of aid decisions is released by March 15**. Later applications are reviewed as funds remain. One step comes first: every family must **apply for the NC Opportunity Scholarship** to be considered for the school’s aid.",
+      "of": "fac9202f",
+      "at": [
+        "southlake-christian:guide.aid.text"
+      ],
+      "t": "L’aide est **fondée sur les besoins** et passe par **FACTS**. Vous ne pouvez envoyer une demande d’aide qu’**après avoir terminé votre candidature à SouthLake Christian**, et l’école la demande avant le **20 janvier 2027**. Le **premier tour de décisions d’aide est communiqué au plus tard le 15 mars**. Les demandes plus tardives sont examinées tant qu’il reste des fonds. Une étape vient d’abord : chaque famille doit **demander la NC Opportunity Scholarship** pour que sa demande d’aide à l’école soit prise en compte."
+    },
+    {
+      "text": "Priority application deadline",
+      "of": "7b264681",
+      "at": [
+        "southlake-christian:guide.comparison.rows[0].label",
+        "charlotte-prep:guide.comparison.rows[0].label"
+      ],
+      "t": "Date limite prioritaire de candidature"
+    },
+    {
+      "text": "Priority decisions made",
+      "of": "dbcb578f",
+      "at": [
+        "southlake-christian:guide.comparison.rows[1].label"
+      ],
+      "t": "Décisions prioritaires rendues"
+    },
+    {
+      "text": "Supporting documents and assessments",
+      "of": "f898c050",
+      "at": [
+        "southlake-christian:guide.comparison.rows[2].label"
+      ],
+      "t": "Pièces justificatives et évaluations"
+    },
+    {
+      "text": "Feb 1, 2027 on the school’s calendar, the day after decisions · ask when your file is due",
+      "of": "11b6643f",
+      "at": [
+        "southlake-christian:guide.comparison.rows[2].cells.jkk"
+      ],
+      "t": "1er février 2027 selon le calendrier de l’école, le lendemain des décisions · demandez quand votre dossier doit être complet"
+    },
+    {
+      "text": "Feb 1, 2027, for priority applicants",
+      "of": "1eb80d68",
+      "at": [
+        "southlake-christian:guide.comparison.rows[2].cells.g112"
+      ],
+      "t": "1er février 2027, pour les candidats prioritaires"
+    },
+    {
+      "text": "Enrolling after a decision",
+      "of": "b81dbb04",
+      "at": [
+        "southlake-christian:guide.comparison.rows[3].label"
+      ],
+      "t": "S’inscrire après une décision"
+    },
+    {
+      "text": "A separate JK/K process that begins December 31 · details by email",
+      "of": "d075fcbd",
+      "at": [
+        "southlake-christian:guide.comparison.rows[3].cells.jkk"
+      ],
+      "t": "Une procédure JK/K distincte qui commence le 31 décembre · détails par e-mail"
+    },
+    {
+      "text": "Begins January 31 · details by email",
+      "of": "baa4ae85",
+      "at": [
+        "southlake-christian:guide.comparison.rows[3].cells.g112"
+      ],
+      "t": "Commence le 31 janvier · détails par e-mail"
+    },
+    {
+      "text": "Rolling admission",
+      "of": "c1c463f3",
+      "at": [
+        "southlake-christian:guide.comparison.rows[4].label"
+      ],
+      "t": "Admission continue"
+    },
+    {
+      "text": "Feb 20 to Aug 31, 2027, as space allows",
+      "of": "4b57cbed",
+      "at": [
+        "southlake-christian:guide.comparison.rows[4].cells.all"
+      ],
+      "t": "Du 20 février au 31 août 2027, dans la limite des places disponibles"
+    },
+    {
+      "text": "Unofficial report card or transcript · last year’s standardized test results, if any · a teacher survey or recommendation",
+      "of": "d3ff329e",
+      "at": [
+        "southlake-christian:guide.comparison.rows[5].cells.all"
+      ],
+      "t": "Bulletin ou relevé de notes non officiel · résultats de tests standardisés de l’an dernier, s’il y en a · un questionnaire ou une recommandation d’enseignant"
+    },
+    {
+      "text": "Interview and testing",
+      "of": "9819c3a5",
+      "at": [
+        "southlake-christian:guide.comparison.rows[6].label"
+      ],
+      "t": "Entretien et tests"
+    },
+    {
+      "text": "An interview may be required · testing may be required at any grade · the test is not named",
+      "of": "71ee777e",
+      "at": [
+        "southlake-christian:guide.comparison.rows[6].cells.all"
+      ],
+      "t": "Un entretien peut être exigé · des tests peuvent être exigés à tout niveau · le test n’est pas nommé"
+    },
+    {
+      "text": "$100 application fee, not refundable · no testing fee published · $500 enrollment fee for a new student (2026–27)",
+      "of": "dfa2e1bf",
+      "at": [
+        "southlake-christian:guide.comparison.rows[7].cells.all"
+      ],
+      "t": "Frais de candidature de $100, non remboursables · aucuns frais de test publiés · frais d’inscription de $500 pour un nouvel élève (2026–27)"
+    },
+    {
+      "text": "Current families",
+      "of": "e77ab66a",
+      "at": [
+        "southlake-christian:guide.comparison.rows[8].label"
+      ],
+      "t": "Familles actuelles"
+    },
+    {
+      "text": "Priority re-enrollment period January 1–31, 2027",
+      "of": "30207ec5",
+      "at": [
+        "southlake-christian:guide.comparison.rows[8].cells.all"
+      ],
+      "t": "Période de réinscription prioritaire du 1er au 31 janvier 2027"
+    },
+    {
+      "text": "13820 Hagers Ferry Road, Huntersville, NC 28078 · admissions@southlakechristian.org · 704-949-2216",
+      "of": "3de2f34d",
+      "at": [
+        "southlake-christian:guide.contacts.address"
+      ],
+      "t": "13820 Hagers Ferry Road, Huntersville, NC 28078 · admissions@southlakechristian.org · 704-949-2216"
+    },
+    {
+      "text": "704-949-2216 · admissions@southlakechristian.org · at the back of the Wilcox Building",
+      "of": "7884a7e1",
+      "at": [
+        "southlake-christian:guide.contacts.people[0].detail"
+      ],
+      "t": "704-949-2216 · admissions@southlakechristian.org · à l’arrière du Wilcox Building"
+    },
+    {
+      "text": "Admissions Director",
+      "of": "597e2239",
+      "at": [
+        "southlake-christian:guide.contacts.people[1].detail"
+      ],
+      "t": "Responsable des admissions (Admissions Director)"
+    },
+    {
+      "text": "Financial aid and tuition · 704-949-2221 · businessoffice@southlakechristian.org",
+      "of": "57b19a02",
+      "at": [
+        "southlake-christian:guide.contacts.people[2].detail"
+      ],
+      "t": "Aide financière et frais de scolarité · 704-949-2221 · businessoffice@southlakechristian.org"
+    },
+    {
+      "text": "Apply: the online application in your Admissions Portal, reached from southlakechristian.org · your checklist appears in the portal",
+      "of": "056990ca",
+      "at": [
+        "southlake-christian:guide.checklist.portalNote"
+      ],
+      "t": "Candidater : la candidature en ligne dans votre Admissions Portal, accessible depuis southlakechristian.org · votre check-list apparaît dans le portail"
+    },
+    {
+      "text": "Apply for financial aid through FACTS, after your SouthLake Christian application is complete.",
+      "of": "2f885e58",
+      "at": [
+        "southlake-christian:guide.checklist.aidPanel.items[0]"
+      ],
+      "t": "Demandez l’aide financière via FACTS, une fois votre candidature à SouthLake Christian terminée."
+    },
+    {
+      "text": "The school asks for aid applications by January 20, 2027. First-round decisions are released by March 15.",
+      "of": "e2b8275f",
+      "at": [
+        "southlake-christian:guide.checklist.aidPanel.items[1]"
+      ],
+      "t": "L’école demande de déposer les dossiers d’aide avant le 20 janvier 2027. Les décisions du premier tour sont communiquées au plus tard le 15 mars."
+    },
+    {
+      "text": "Apply for the NC Opportunity Scholarship too. The school requires it before it considers a family for aid.",
+      "of": "f6a0e5d9",
+      "at": [
+        "southlake-christian:guide.checklist.aidPanel.items[2]"
+      ],
+      "t": "Demandez aussi la NC Opportunity Scholarship. L’école l’exige avant d’envisager une aide pour une famille."
+    },
+    {
+      "text": "Admissions — 704-949-2216 · admissions@southlakechristian.org",
+      "of": "58c6d42b",
+      "at": [
+        "southlake-christian:guide.checklist.contactPanel.lines[0]"
+      ],
+      "t": "Admissions — 704-949-2216 · admissions@southlakechristian.org"
+    },
+    {
+      "text": "13820 Hagers Ferry Road, Huntersville, NC 28078",
+      "of": "be19e848",
+      "at": [
+        "southlake-christian:guide.checklist.contactPanel.lines[1]"
+      ],
+      "t": "13820 Hagers Ferry Road, Huntersville, NC 28078"
+    },
+    {
+      "text": "Lorie Lee, Admissions Director",
+      "of": "e703a84c",
+      "at": [
+        "southlake-christian:guide.checklist.contactPanel.lines[2]"
+      ],
+      "t": "Lorie Lee, responsable des admissions (Admissions Director)"
+    },
+    {
+      "text": "Dates are the 2027–28 entry cycle as published on southlakechristian.org, retrieved December 27, 2026, from the school’s Application Process page. The $500 enrollment fee is from the 2026–27 tuition schedule. Cycle dates shift year to year, so check the live site before acting. Compiled by Charlotte School Compare; not affiliated with SouthLake Christian Academy.",
+      "of": "e274f0fe",
+      "at": [
+        "southlake-christian:guide.checklist.disclaimer"
+      ],
+      "t": "Les dates correspondent au cycle d’entrée 2027–28 tel que publié sur southlakechristian.org, consulté le 27 décembre 2026, à partir de la page Application Process de l’école. Les frais d’inscription de $500 proviennent du barème des frais de scolarité 2026–27. Les dates du cycle changent d’une année à l’autre : vérifiez donc le site en ligne avant d’agir. Compilé par Charlotte School Compare ; sans affiliation avec SouthLake Christian Academy."
+    },
+    {
       "text": "Pick your child's entry point and the guide personalizes: the steps in order, the 2027–28 deadlines, and the testing for that band — plus a printable checklist to take with you. The calendar breaks once, at Kindergarten→1; the test changes twice more inside the Grades 1–8 band.",
       "of": "dba916a3",
       "at": [
@@ -14074,15 +14943,6 @@
       "t": "Calendrier plus précoce · WPPSI-IV à partir de la Montessori K"
     },
     {
-      "text": "priority application deadline",
-      "of": "f50462e1",
-      "at": [
-        "charlotte-prep:guide.bands[0].deadlines[0].label",
-        "charlotte-prep:guide.bands[1].deadlines[0].label"
-      ],
-      "t": "date limite prioritaire de candidature"
-    },
-    {
       "text": "CAIS testing (Kindergarten) and teacher recommendations",
       "of": "f1191683",
       "at": [
@@ -14466,14 +15326,6 @@
         "charlotte-prep:guide.aid.text"
       ],
       "t": "Une aide aux frais de scolarité est proposée **de la Kindergarten à la 8e année**, via **Clarity**. Elle repose sur les besoins financiers, le mérite scolaire et l’adéquation de l’élève avec l’école. La page de l’école consacrée à l’aide mentionne deux dates limites : le **2 janvier** et, dans sa FAQ, le **15 janvier**. Merci de **confirmer la date auprès du Director of Enrollment** avant de vous fier à l’une ou l’autre. La Pre-Primary, la Primary et la TK ne sont pas éligibles à l’aide."
-    },
-    {
-      "text": "Priority application deadline",
-      "of": "7b264681",
-      "at": [
-        "charlotte-prep:guide.comparison.rows[0].label"
-      ],
-      "t": "Date limite prioritaire de candidature"
     },
     {
       "text": "Feb 1, 2027 — testing and recommendations",

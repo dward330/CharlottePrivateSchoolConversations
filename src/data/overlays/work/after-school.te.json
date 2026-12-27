@@ -62,7 +62,9 @@
         "charlotte-latin:coverage.rows[2].dismissal",
         "charlotte-latin:coverage.rows[3].dismissal",
         "charlotte-country-day:coverage.rows[3].dismissal",
-        "covenant-day:coverage.rows[2].dismissal"
+        "covenant-day:coverage.rows[2].dismissal",
+        "southlake-christian:coverage.rows[2].dismissal",
+        "southlake-christian:coverage.rows[3].dismissal"
       ],
       "t": "దిగ్విరమణ 3:10"
     },
@@ -91,6 +93,7 @@
         "charlotte-christian:coverage.summer.season",
         "cannon:coverage.summer.season",
         "gaston-day:coverage.summer.season",
+        "southlake-christian:coverage.summer.season",
         "trinity-episcopal:coverage.summer.season",
         "charlotte-prep:coverage.summer.season"
       ],
@@ -145,7 +148,8 @@
         "cannon:cost.fees[3].label",
         "carmel-christian:coverage.facts[4].label",
         "carmel-christian:cost.fees[4].label",
-        "gaston-day:coverage.facts[1].label"
+        "gaston-day:coverage.facts[1].label",
+        "southlake-christian:coverage.facts[2].label"
       ],
       "t": "ఆలస్యంగా తీసుకెళ్లడం"
     },
@@ -443,7 +447,8 @@
       "at": [
         "providence-day:cost.fees[4].value",
         "cannon:cost.fees[0].value",
-        "gaston-day:cost.fees[4].value"
+        "gaston-day:cost.fees[4].value",
+        "southlake-christian:cost.fees[3].value"
       ],
       "t": "$25"
     },
@@ -3519,7 +3524,8 @@
       "text": "$50",
       "of": "4d7cc3e6",
       "at": [
-        "charlotte-country-day:cost.fees[4].value"
+        "charlotte-country-day:cost.fees[4].value",
+        "southlake-christian:cost.fees[4].value"
       ],
       "t": "$50"
     },
@@ -3688,6 +3694,7 @@
       "of": "a3f22180",
       "at": [
         "charlotte-country-day:dayInside.words[0]",
+        "southlake-christian:dayInside.words[1]",
         "charlotte-prep:dayInside.words[1]"
       ],
       "t": "homework సమయం"
@@ -5390,7 +5397,8 @@
       "text": "dismissal 2:45",
       "of": "26ed0109",
       "at": [
-        "davidson-day:coverage.rows[0].dismissal"
+        "davidson-day:coverage.rows[0].dismissal",
+        "southlake-christian:coverage.rows[1].dismissal"
       ],
       "t": "దిగ్విరమణ 2:45"
     },
@@ -7097,7 +7105,8 @@
       "text": "Registration",
       "of": "83988d98",
       "at": [
-        "gaston-day:coverage.facts[2].label"
+        "gaston-day:coverage.facts[2].label",
+        "southlake-christian:coverage.facts[3].label"
       ],
       "t": "నమోదు"
     },
@@ -7177,7 +7186,8 @@
       "text": "36 school weeks",
       "of": "6584e6c5",
       "at": [
-        "gaston-day:cost.periodsLabel"
+        "gaston-day:cost.periodsLabel",
+        "southlake-christian:cost.periodsLabel"
       ],
       "t": "36 పాఠశాల వారాలు"
     },
@@ -7547,7 +7557,8 @@
       "text": "snack",
       "of": "ae0af9ed",
       "at": [
-        "gaston-day:dayInside.words[4]"
+        "gaston-day:dayInside.words[4]",
+        "southlake-christian:dayInside.words[0]"
       ],
       "t": "అల్పాహారం"
     },
@@ -7806,6 +7817,601 @@
         "gaston-day:verdict.checklist[8]"
       ],
       "t": "5th–8th తరగతి స్థాయిని Preschool–4th స్థాయి కంటే భిన్నంగా ఎలా పర్యవేక్షిస్తారు?"
+    },
+    {
+      "text": "After School Care covers junior kindergarten through 6th grade. It runs until 6:00 p.m. Monday to Thursday and 5:30 p.m. on Friday.",
+      "of": "142aae2a",
+      "at": [
+        "southlake-christian:coverage.headline"
+      ],
+      "t": "After School Care జూనియర్ కిండర్‌గార్టెన్ నుంచి 6వ తరగతి వరకు ఉంటుంది. ఇది సోమవారం నుంచి గురువారం వరకు సాయంత్రం 6:00 వరకు, శుక్రవారం సాయంత్రం 5:30 వరకు నడుస్తుంది."
+    },
+    {
+      "text": "Children join at their own dismissal: 2:30 for JK–2, 2:45 for grades 3–5 and 3:10 for grade 6.",
+      "of": "2a39a022",
+      "at": [
+        "southlake-christian:coverage.subhead"
+      ],
+      "t": "పిల్లలు తమ తరగతి విడుదల సమయంలోనే చేరతారు: JK–2కు 2:30, 3–5 తరగతులకు 2:45, 6వ తరగతికి 3:10."
+    },
+    {
+      "text": "The rates shown are from the school’s 2026–27 New Family Guide. The program’s own page prices care by enrollment plan and prints no figure.",
+      "of": "f163c10c",
+      "at": [
+        "southlake-christian:coverage.basisNote"
+      ],
+      "t": "చూపిన రేట్లు పాఠశాల 2026–27 New Family Guide నుంచి తీసుకున్నవి. కార్యక్రమం సొంత పేజీ నమోదు ప్రణాళికను బట్టి ధర ఉంటుందని చెబుతుంది, ఏ మొత్తాన్నీ ఇవ్వదు."
+    },
+    {
+      "text": "dismissal 2:30",
+      "of": "3bf3dddd",
+      "at": [
+        "southlake-christian:coverage.rows[0].dismissal",
+        "charlotte-prep:coverage.rows[1].dismissal"
+      ],
+      "t": "పాఠశాల ముగింపు 2:30"
+    },
+    {
+      "text": "After School Care · $10 an hour or $20 a day",
+      "of": "b8babe27",
+      "at": [
+        "southlake-christian:coverage.rows[0].flatLabel",
+        "southlake-christian:coverage.rows[1].flatLabel",
+        "southlake-christian:coverage.rows[2].flatLabel"
+      ],
+      "t": "After School Care · $10/గంట లేదా $20/రోజు"
+    },
+    {
+      "text": "Summer is a separate program: half-day camps for eight weeks, with two extra hours of care, from 8 to 9 a.m. and from 4 to 5 p.m. See the Summer Programs area.",
+      "of": "6b11ae6b",
+      "at": [
+        "southlake-christian:coverage.summer.text"
+      ],
+      "t": "వేసవిది ప్రత్యేక కార్యక్రమం: ఎనిమిది వారాల పాటు అర్ధ రోజు శిబిరాలు, వాటితో పాటు ఉదయం 8 నుంచి 9 వరకు, సాయంత్రం 4 నుంచి 5 వరకు రెండు అదనపు గంటల సంరక్షణ. వేసవి కార్యక్రమాలు విభాగం చూడండి."
+    },
+    {
+      "text": "Fridays",
+      "of": "247110f3",
+      "at": [
+        "southlake-christian:coverage.facts[0].label"
+      ],
+      "t": "శుక్రవారాలు"
+    },
+    {
+      "text": "Care ends at **5:30 p.m. on Friday**, half an hour earlier than the other four days.",
+      "of": "1cc065fd",
+      "at": [
+        "southlake-christian:coverage.facts[0].text"
+      ],
+      "t": "సంరక్షణ **శుక్రవారం సాయంత్రం 5:30కు** ముగుస్తుంది, మిగతా నాలుగు రోజుల కంటే అరగంట ముందు."
+    },
+    {
+      "text": "Where",
+      "of": "91dad0f8",
+      "at": [
+        "southlake-christian:coverage.facts[1].label"
+      ],
+      "t": "ఎక్కడ"
+    },
+    {
+      "text": "Children check in between 2:30 and 3:10 p.m., by grade, in the **lower level of Hampton Hall**. A color card outside the hall shows where to pick up: the Hampton Hall basement, the playground, the Wilcox gym or the athletic field.",
+      "of": "8b17b74b",
+      "at": [
+        "southlake-christian:coverage.facts[1].text"
+      ],
+      "t": "పిల్లలు తమ తరగతిని బట్టి మధ్యాహ్నం 2:30 నుంచి 3:10 మధ్య **Hampton Hall కింది అంతస్తులో** హాజరు వేయించుకుంటారు. పిల్లలను ఎక్కడి నుంచి తీసుకెళ్లాలో హాల్ బయట ఉన్న రంగు కార్డు చూపిస్తుంది: Hampton Hall బేస్‌మెంట్, ఆట స్థలం, Wilcox జిమ్ లేదా క్రీడా మైదానం."
+    },
+    {
+      "text": "**$25 per student** for a pickup after the 6:00 p.m. close. From the **third** late pickup, the fee is **$50** each time.",
+      "of": "1dc77af6",
+      "at": [
+        "southlake-christian:coverage.facts[2].text"
+      ],
+      "t": "సాయంత్రం 6:00కు ముగిసిన తర్వాత తీసుకెళ్తే **ఒక్కో విద్యార్థికి $25**. **మూడోసారి** ఆలస్యం నుంచి ప్రతిసారీ రుసుము **$50**."
+    },
+    {
+      "text": "Through the After School Care form in the **FACTS Family Portal**. Families pick an enrollment plan and the days they expect to use. Registration stays open all year, and enrollment continues until a family sends in the withdrawal form.",
+      "of": "0e29bbb9",
+      "at": [
+        "southlake-christian:coverage.facts[3].text"
+      ],
+      "t": "**FACTS Family Portal**లోని After School Care ఫారం ద్వారా. కుటుంబాలు ఒక నమోదు ప్రణాళికను, తాము ఉపయోగించుకోవాలనుకునే రోజులను ఎంచుకుంటాయి. నమోదు ఏడాది పొడవునా తెరిచి ఉంటుంది, కుటుంబం ఉపసంహరణ ఫారం పంపే వరకు నమోదు కొనసాగుతుంది."
+    },
+    {
+      "text": "Changing days",
+      "of": "9c86e719",
+      "at": [
+        "southlake-christian:coverage.facts[4].label"
+      ],
+      "t": "రోజులను మార్చుకోవడం"
+    },
+    {
+      "text": "Email the director **at least 5 days ahead**. Changes depend on space. Chosen days cannot be traded, and the school gives no refund or credit for a missed day, sick days included.",
+      "of": "a873fdaf",
+      "at": [
+        "southlake-christian:coverage.facts[4].text"
+      ],
+      "t": "**కనీసం 5 రోజుల ముందు** డైరెక్టర్‌కు ఈమెయిల్ చేయండి. మార్పులు ఖాళీని బట్టి ఉంటాయి. ఎంచుకున్న రోజులను మరొక రోజుతో మార్చుకోలేరు. అనారోగ్య రోజులతో సహా, రాని రోజుకు పాఠశాల డబ్బు వాపసు గానీ క్రెడిట్ గానీ ఇవ్వదు."
+    },
+    {
+      "text": "School breaks",
+      "of": "8c46a937",
+      "at": [
+        "southlake-christian:coverage.facts[5].label"
+      ],
+      "t": "పాఠశాల సెలవులు"
+    },
+    {
+      "text": "Care runs on school days only. It is closed on teacher workdays and during fall, Christmas and Easter breaks. Child care for a teacher workday is offered through the school calendar when it is scheduled.",
+      "of": "8b721ff7",
+      "at": [
+        "southlake-christian:coverage.facts[5].text"
+      ],
+      "t": "సంరక్షణ పాఠశాల రోజుల్లో మాత్రమే ఉంటుంది. ఉపాధ్యాయుల పని దినాల్లో, శరదృతువు, క్రిస్మస్, ఈస్టర్ సెలవుల్లో మూసి ఉంటుంది. ఉపాధ్యాయుల పని దినానికి పిల్లల సంరక్షణను ఏర్పాటు చేసినప్పుడు, పాఠశాల క్యాలెండర్ ద్వారా అందిస్తారు."
+    },
+    {
+      "text": "Not picked up at carline",
+      "of": "15e99eec",
+      "at": [
+        "southlake-christian:coverage.facts[6].label"
+      ],
+      "t": "కార్‌లైన్‌లో తీసుకెళ్లకపోతే"
+    },
+    {
+      "text": "A JK–6 student still waiting at **3:25 p.m.** is taken to After School Care. Students in grades 7–12 may wait in the pavilion.",
+      "of": "cc47d439",
+      "at": [
+        "southlake-christian:coverage.facts[6].text"
+      ],
+      "t": "**మధ్యాహ్నం 3:25కు** ఇంకా వేచి ఉన్న JK–6 విద్యార్థిని After School Careకు తీసుకెళ్తారు. 7–12 తరగతుల విద్యార్థులు పెవిలియన్‌లో వేచి ఉండవచ్చు."
+    },
+    {
+      "text": "Contact",
+      "of": "73ac94c3",
+      "at": [
+        "southlake-christian:coverage.facts[7].label"
+      ],
+      "t": "సంప్రదింపు"
+    },
+    {
+      "text": "**Katy Manson**, Director of After-School & Enrichment Programs: (704) 200-5745, kmanson@southlakechristian.org.",
+      "of": "1db2d148",
+      "at": [
+        "southlake-christian:coverage.facts[7].text"
+      ],
+      "t": "**Katy Manson**, Director of After-School & Enrichment Programs: (704) 200-5745, kmanson@southlakechristian.org."
+    },
+    {
+      "text": "No care for grades 7–12",
+      "of": "cf59d5b5",
+      "at": [
+        "southlake-christian:coverage.facts[8].label"
+      ],
+      "t": "7–12 తరగతులకు సంరక్షణ లేదు"
+    },
+    {
+      "text": "The program covers **junior kindergarten through 6th grade only**. The school publishes no after-school care for grades 7–12.",
+      "of": "c347313c",
+      "at": [
+        "southlake-christian:coverage.facts[8].text"
+      ],
+      "t": "ఈ కార్యక్రమం **జూనియర్ కిండర్‌గార్టెన్ నుంచి 6వ తరగతి వరకు మాత్రమే** వర్తిస్తుంది. 7–12 తరగతులకు పాఠశాల అనంతర సంరక్షణ ఏదీ పాఠశాల ప్రచురించలేదు."
+    },
+    {
+      "text": "After School Care costs $10 an hour or $20 a day, with 10% off for siblings.",
+      "of": "5ea76343",
+      "at": [
+        "southlake-christian:cost.headline"
+      ],
+      "t": "After School Care ధర గంటకు $10 లేదా రోజుకు $20, తోబుట్టువులకు 10% రాయితీ."
+    },
+    {
+      "text": "Five afternoons at the daily rate come to $100 a week. The school publishes no weekly, monthly or yearly price.",
+      "of": "1a4262f7",
+      "at": [
+        "southlake-christian:cost.subhead"
+      ],
+      "t": "రోజువారీ రేటుతో ఐదు మధ్యాహ్నాలకు వారానికి $100 అవుతుంది. వారానికి, నెలకు లేదా ఏడాదికి ధరను పాఠశాల ప్రచురించదు."
+    },
+    {
+      "text": "Daily rate · JK–6",
+      "of": "466d3749",
+      "at": [
+        "southlake-christian:cost.rows[0].label"
+      ],
+      "t": "రోజువారీ రేటు · JK–6"
+    },
+    {
+      "text": "Daily rate · JK–6 · $20 a day",
+      "of": "97a016a3",
+      "at": [
+        "southlake-christian:cost.rows[0].panelLabel"
+      ],
+      "t": "రోజువారీ రేటు · JK–6 · రోజుకు $20"
+    },
+    {
+      "text": "Hourly rate · one hour a day",
+      "of": "e37b6392",
+      "at": [
+        "southlake-christian:cost.rows[1].label"
+      ],
+      "t": "గంట రేటు · రోజుకు ఒక గంట"
+    },
+    {
+      "text": "Hourly rate · JK–6 · one hour a day at $10",
+      "of": "27673973",
+      "at": [
+        "southlake-christian:cost.rows[1].panelLabel"
+      ],
+      "t": "గంట రేటు · JK–6 · $10 చొప్పున రోజుకు ఒక గంట"
+    },
+    {
+      "text": "Which rate costs less depends on pickup time",
+      "of": "f13664a4",
+      "at": [
+        "southlake-christian:cost.aside.title"
+      ],
+      "t": "ఏ రేటు తక్కువ అవుతుందనేది తీసుకెళ్లే సమయాన్ని బట్టి ఉంటుంది"
+    },
+    {
+      "text": "At $10 an hour, two hours cost the same as the $20 daily rate. A child picked up within the first hour pays less by the hour. A child who stays longer than two hours pays less by the day. The school does not say how part of an hour is billed.",
+      "of": "be3db804",
+      "at": [
+        "southlake-christian:cost.aside.text"
+      ],
+      "t": "గంటకు $10 చొప్పున, రెండు గంటలకు $20 రోజువారీ రేటుతో సమానంగా ఖర్చవుతుంది. మొదటి గంటలోపు తీసుకెళ్తే గంట రేటు తక్కువ. రెండు గంటల కంటే ఎక్కువసేపు ఉంటే రోజువారీ రేటు తక్కువ. గంటలో కొంత భాగానికి ఎలా వసూలు చేస్తారో పాఠశాల చెప్పదు."
+    },
+    {
+      "text": "Daily rate",
+      "of": "9efab828",
+      "at": [
+        "southlake-christian:cost.fees[0].label"
+      ],
+      "t": "రోజువారీ రేటు"
+    },
+    {
+      "text": "$20/day",
+      "of": "963ce750",
+      "at": [
+        "southlake-christian:cost.fees[0].value"
+      ],
+      "t": "$20/రోజు"
+    },
+    {
+      "text": "Hourly rate, per student",
+      "of": "945273de",
+      "at": [
+        "southlake-christian:cost.fees[1].label"
+      ],
+      "t": "గంట రేటు, ఒక్కో విద్యార్థికి"
+    },
+    {
+      "text": "$10/hour",
+      "of": "be31b121",
+      "at": [
+        "southlake-christian:cost.fees[1].value"
+      ],
+      "t": "$10/గంట"
+    },
+    {
+      "text": "Sibling discount, all after care programs",
+      "of": "0f54808b",
+      "at": [
+        "southlake-christian:cost.fees[2].label"
+      ],
+      "t": "తోబుట్టువుల రాయితీ, పాఠశాల తర్వాత సంరక్షణ కార్యక్రమాలన్నింటికీ"
+    },
+    {
+      "text": "10%",
+      "of": "5433b6b3",
+      "at": [
+        "southlake-christian:cost.fees[2].value"
+      ],
+      "t": "10%"
+    },
+    {
+      "text": "Late pickup after 6:00 p.m., per student",
+      "of": "3fbebecc",
+      "at": [
+        "southlake-christian:cost.fees[3].label"
+      ],
+      "t": "సాయంత్రం 6:00 తర్వాత ఆలస్యంగా తీసుకెళ్లడం, ఒక్కో విద్యార్థికి"
+    },
+    {
+      "text": "Late pickup, from the third time",
+      "of": "dcc855fa",
+      "at": [
+        "southlake-christian:cost.fees[4].label"
+      ],
+      "t": "ఆలస్యంగా తీసుకెళ్లడం, మూడోసారి నుంచి"
+    },
+    {
+      "text": "This page assumes a 36-week school year so schools can be compared. SouthLake does not publish that figure. Its tuition page lists the After School Program at $0 to $420 and does not say what period that covers. The program’s page names a Flexible Plan and a Semester Commitment Plan, and their prices are on the registration form in the Family Portal. Registration is not eligible for a refund.",
+      "of": "02460ab1",
+      "at": [
+        "southlake-christian:cost.fees[5].label"
+      ],
+      "t": "పాఠశాలలను పోల్చడానికి వీలుగా ఈ పేజీ 36-వారాల విద్యా సంవత్సరాన్ని భావిస్తుంది. SouthLake ఆ సంఖ్యను ప్రచురించదు. దాని ట్యూషన్ పేజీ After School Programను $0 నుంచి $420గా చూపుతుంది, అది ఏ కాలానికో చెప్పదు. కార్యక్రమం పేజీ Flexible Plan, Semester Commitment Plan పేర్లు ఇస్తుంది, వాటి ధరలు Family Portalలోని నమోదు ఫారంలో ఉన్నాయి. నమోదు రుసుము వాపసుకు అర్హం కాదు."
+    },
+    {
+      "text": "Read 2026-12-27. $10 an hour and $20 a day are from the 2026–27 New Family Guide (published Aug 10, 2026), p. 37; the live After the Academics page prints no rate. The 36-week multiplier is our assumption. The tuition page’s $420 has no period.",
+      "of": "53aa2c93",
+      "at": [
+        "southlake-christian:cost.flags[0].text"
+      ],
+      "t": "2026-12-27న చదివాం. గంటకు $10, రోజుకు $20 రేట్లు 2026–27 New Family Guide (ఆగస్టు 10, 2026న ప్రచురితం), పేజీ 37 నుంచి తీసుకున్నవి; ప్రస్తుత After the Academics పేజీ ఏ రేటునూ ఇవ్వదు. 36-వారాల గుణకం మా అంచనా. ట్యూషన్ పేజీలోని $420కు కాలం ఇవ్వలేదు."
+    },
+    {
+      "text": "The school does not publish the price of its Flexible Plan or its Semester Commitment Plan, a weekly or yearly total, or how part of an hour is billed.",
+      "of": "074fac98",
+      "at": [
+        "southlake-christian:cost.flags[1].text"
+      ],
+      "t": "Flexible Plan లేదా Semester Commitment Plan ధరను, వారం లేదా ఏడాది మొత్తాన్ని, గంటలో కొంత భాగానికి ఎలా వసూలు చేస్తారో పాఠశాల ప్రచురించదు."
+    },
+    {
+      "text": "A snack, homework time on some days, then games, activities and free play until pickup.",
+      "of": "a5e3d917",
+      "at": [
+        "southlake-christian:dayInside.headline"
+      ],
+      "t": "అల్పాహారం, కొన్ని రోజుల్లో ఇంటి పని సమయం, ఆ తర్వాత పిల్లలను తీసుకెళ్లే వరకు ఆటలు, కార్యకలాపాలు, స్వేచ్ఛగా ఆడుకోవడం."
+    },
+    {
+      "text": "The school describes the afternoon and publishes no clock schedule for it.",
+      "of": "dcf99ae7",
+      "at": [
+        "southlake-christian:dayInside.subhead"
+      ],
+      "t": "పాఠశాల మధ్యాహ్నం ఎలా సాగుతుందో వివరిస్తుంది, కానీ గంటల వారీ షెడ్యూల్‌ను ప్రచురించదు."
+    },
+    {
+      "text": "games and activities",
+      "of": "3714c2b6",
+      "at": [
+        "southlake-christian:dayInside.words[2]"
+      ],
+      "t": "ఆటలు, కార్యకలాపాలు"
+    },
+    {
+      "text": "free play",
+      "of": "87ffb257",
+      "at": [
+        "southlake-christian:dayInside.words[3]"
+      ],
+      "t": "స్వేచ్ఛగా ఆడుకోవడం"
+    },
+    {
+      "text": "sports",
+      "of": "209a72ba",
+      "at": [
+        "southlake-christian:dayInside.words[4]"
+      ],
+      "t": "క్రీడలు"
+    },
+    {
+      "text": "home-like atmosphere",
+      "of": "e65ec322",
+      "at": [
+        "southlake-christian:dayInside.words[5]"
+      ],
+      "t": "ఇంటి లాంటి వాతావరణం"
+    },
+    {
+      "text": "Part-time and full-time staff supervise the children. Every child gets a snack, and there is a set time for homework on designated days, with materials and a place to focus. The rest of the afternoon is games, sports, activities and free play. The school says its goal is a warm, home-like place for every child.",
+      "of": "9a958080",
+      "at": [
+        "southlake-christian:dayInside.wordsText"
+      ],
+      "t": "పార్ట్-టైమ్, ఫుల్-టైమ్ సిబ్బంది పిల్లలను పర్యవేక్షిస్తారు. ప్రతి ఒక్కరికీ అల్పాహారం లభిస్తుంది. నిర్ణయించిన రోజుల్లో ఇంటి పనికి కేటాయించిన సమయం ఉంటుంది, అవసరమైన సామగ్రి, శ్రద్ధగా పనిచేసుకునే చోటు ఉంటాయి. మిగతా మధ్యాహ్నమంతా ఆటలు, క్రీడలు, కార్యకలాపాలు, స్వేచ్ఛగా ఆడుకోవడం. ప్రతి ఒక్క చిన్నారికీ ఆప్యాయమైన, ఇంటి లాంటి చోటుగా ఉండటమే తన లక్ష్యమని పాఠశాల చెబుతుంది."
+    },
+    {
+      "text": "The school also runs **Student Enrichment Programs** after school, led by its own faculty and staff. Unless a program says otherwise, each meets from **3:30 to 5:00 p.m.** on its own day. The school’s examples include Jr. Eagle Flag Football, Bible Journaling, SouthLake Christian Sisterhood and Musical Theatre. Families sign up on a separate form in the FACTS Family Portal, during sign-up periods through the year. That form lists each program’s grades, days, instructor and fee. Program fees are not refunded once a family registers.",
+      "of": "5698505c",
+      "at": [
+        "southlake-christian:dayInside.catalogIntro"
+      ],
+      "t": "పాఠశాల తర్వాత **Student Enrichment Programs** (సుసంపన్న కార్యక్రమాలు) కూడా పాఠశాల నడుపుతుంది, సొంత అధ్యాపకులు, సిబ్బంది వాటిని నిర్వహిస్తారు. వేరుగా చెప్పకపోతే, ప్రతి కార్యక్రమం తనకు కేటాయించిన రోజున **మధ్యాహ్నం 3:30 నుంచి సాయంత్రం 5:00 వరకు** జరుగుతుంది. పాఠశాల ఇచ్చిన ఉదాహరణల్లో Jr. Eagle Flag Football, Bible Journaling, SouthLake Christian Sisterhood, Musical Theatre ఉన్నాయి. ఏడాది పొడవునా ఉండే నమోదు కాలాల్లో, FACTS Family Portalలోని వేరే ఫారంలో కుటుంబాలు నమోదు చేసుకుంటాయి. ప్రతి కార్యక్రమం తరగతులు, రోజులు, బోధకులు, రుసుమును ఆ ఫారం చూపిస్తుంది. కుటుంబం నమోదు చేసుకున్న తర్వాత కార్యక్రమ రుసుములు తిరిగి ఇవ్వరు."
+    },
+    {
+      "text": "The school names a few enrichment programs but posts no public list of them, with their days, grades or fees. That list is on the registration form in the Family Portal, so there is no catalog here.",
+      "of": "af0116dd",
+      "at": [
+        "southlake-christian:dayInside.flags[0].text"
+      ],
+      "t": "పాఠశాల కొన్ని సుసంపన్న కార్యక్రమాల పేర్లు చెబుతుంది, కానీ వాటి రోజులు, తరగతులు లేదా రుసుములతో బహిరంగ జాబితాను పెట్టదు. ఆ జాబితా Family Portalలోని నమోదు ఫారంలో ఉంది, కాబట్టి ఇక్కడ జాబితా లేదు."
+    },
+    {
+      "text": "The school does not publish a clock schedule for the afternoon, a staff-to-child ratio or how many children the program takes.",
+      "of": "b1e5de3a",
+      "at": [
+        "southlake-christian:dayInside.flags[1].text"
+      ],
+      "t": "మధ్యాహ్నానికి గంటల వారీ షెడ్యూల్‌ను, సిబ్బంది-పిల్లల నిష్పత్తిని, కార్యక్రమం ఎంత మంది పిల్లలను తీసుకుంటుందో పాఠశాల ప్రచురించదు."
+    },
+    {
+      "text": "Care to 6:00 p.m. for JK through 6th grade, with simple hourly and daily rates.",
+      "of": "24df64ec",
+      "at": [
+        "southlake-christian:verdict.headline"
+      ],
+      "t": "JK నుంచి 6వ తరగతి వరకు సాయంత్రం 6:00 వరకు సంరక్షణ, సరళమైన గంట, రోజువారీ రేట్లతో."
+    },
+    {
+      "text": "Ask what each enrollment plan costs, and plan for the earlier Friday close.",
+      "of": "a44bdfeb",
+      "at": [
+        "southlake-christian:verdict.subhead"
+      ],
+      "t": "ప్రతి నమోదు ప్రణాళికకు ఎంత ఖర్చో అడగండి, శుక్రవారం ముందుగా ముగుస్తుందని గుర్తుంచుకుని ప్రణాళిక వేసుకోండి."
+    },
+    {
+      "text": "**Care runs to 6:00 p.m.** Monday to Thursday, for junior kindergarten through 6th grade.",
+      "of": "ff4e6249",
+      "at": [
+        "southlake-christian:verdict.strengths[0]"
+      ],
+      "t": "జూనియర్ కిండర్‌గార్టెన్ నుంచి 6వ తరగతి వరకు, సోమవారం నుంచి గురువారం దాకా **సంరక్షణ సాయంత్రం 6:00 వరకు ఉంటుంది**."
+    },
+    {
+      "text": "**It starts at each grade’s own dismissal**, from 2:30 p.m. for JK–2, so there is no gap to cover.",
+      "of": "f1eeb6df",
+      "at": [
+        "southlake-christian:verdict.strengths[1]"
+      ],
+      "t": "**ప్రతి తరగతి సొంత విడుదల సమయంలోనే ఇది మొదలవుతుంది**, JK–2కు మధ్యాహ్నం 2:30 నుంచి, కాబట్టి మధ్యలో ఖాళీ సమయం ఉండదు."
+    },
+    {
+      "text": "**The school gives two simple rates**: $10 an hour or $20 a day, with 10% off for siblings.",
+      "of": "de65829a",
+      "at": [
+        "southlake-christian:verdict.strengths[2]"
+      ],
+      "t": "**పాఠశాల రెండు సరళమైన రేట్లు ఇస్తుంది**: గంటకు $10 లేదా రోజుకు $20, తోబుట్టువులకు 10% రాయితీ."
+    },
+    {
+      "text": "**Registration stays open all year.** A family can join at any point in the year.",
+      "of": "0881dcbf",
+      "at": [
+        "southlake-christian:verdict.strengths[3]"
+      ],
+      "t": "**నమోదు ఏడాది పొడవునా తెరిచి ఉంటుంది.** కుటుంబం సంవత్సరంలో ఎప్పుడైనా చేరవచ్చు."
+    },
+    {
+      "text": "**Homework has a set time** on designated days, and every child gets a snack.",
+      "of": "e4760963",
+      "at": [
+        "southlake-christian:verdict.strengths[4]"
+      ],
+      "t": "నిర్ణయించిన రోజుల్లో **ఇంటి పనికి కేటాయించిన సమయం ఉంటుంది**, ప్రతి ఒక్కరికీ అల్పాహారం లభిస్తుంది."
+    },
+    {
+      "text": "**Enrichment programs run beside care**, led by the school’s own faculty and staff.",
+      "of": "4d4211dd",
+      "at": [
+        "southlake-christian:verdict.strengths[5]"
+      ],
+      "t": "పాఠశాల సొంత అధ్యాపకులు, సిబ్బంది నడిపే **సుసంపన్న కార్యక్రమాలు సంరక్షణతో పాటు నడుస్తాయి**."
+    },
+    {
+      "text": "**Friday pickup is by 5:30 p.m.**, half an hour earlier than the other days.",
+      "of": "610e28e1",
+      "at": [
+        "southlake-christian:verdict.watchouts[0]"
+      ],
+      "t": "**శుక్రవారం సాయంత్రం 5:30 లోపు తీసుకెళ్లాలి**, మిగతా రోజుల కంటే అరగంట ముందు."
+    },
+    {
+      "text": "**The plan prices are not public.** The program page names a Flexible Plan and a Semester Commitment Plan, with prices on the Family Portal form.",
+      "of": "9fb6a9f6",
+      "at": [
+        "southlake-christian:verdict.watchouts[1]"
+      ],
+      "t": "**ప్రణాళికల ధరలు బహిరంగంగా లేవు.** కార్యక్రమం పేజీ Flexible Plan, Semester Commitment Plan పేర్లు ఇస్తుంది, ధరలు Family Portal ఫారంలో ఉన్నాయి."
+    },
+    {
+      "text": "**Late fees climb.** $25 per student after closing, then $50 each time from the third late pickup.",
+      "of": "753d3387",
+      "at": [
+        "southlake-christian:verdict.watchouts[2]"
+      ],
+      "t": "**ఆలస్య రుసుములు పెరుగుతాయి.** ముగిసిన తర్వాత ఒక్కో విద్యార్థికి $25, మూడోసారి ఆలస్యం నుంచి ప్రతిసారీ $50."
+    },
+    {
+      "text": "**No refunds or credits for missed days**, sick days included, and chosen days cannot be traded.",
+      "of": "caf305f4",
+      "at": [
+        "southlake-christian:verdict.watchouts[3]"
+      ],
+      "t": "అనారోగ్య రోజులతో సహా **రాని రోజులకు వాపసు గానీ క్రెడిట్ గానీ లేదు**, ఎంచుకున్న రోజులను మార్చుకోలేరు."
+    },
+    {
+      "text": "**No care on school breaks or teacher workdays**, unless the school schedules a child care day.",
+      "of": "fd3d579e",
+      "at": [
+        "southlake-christian:verdict.watchouts[4]"
+      ],
+      "t": "పాఠశాల పిల్లల సంరక్షణ రోజును ఏర్పాటు చేస్తే తప్ప, **పాఠశాల సెలవుల్లో, ఉపాధ్యాయుల పని దినాల్లో సంరక్షణ లేదు**."
+    },
+    {
+      "text": "**No care for grades 7–12.** The program ends at 6th grade.",
+      "of": "a758fae6",
+      "at": [
+        "southlake-christian:verdict.watchouts[5]"
+      ],
+      "t": "**7–12 తరగతులకు సంరక్షణ లేదు.** కార్యక్రమం 6వ తరగతితో ముగుస్తుంది."
+    },
+    {
+      "text": "What do the Flexible Plan and the Semester Commitment Plan each cost?",
+      "of": "7e8ad53a",
+      "at": [
+        "southlake-christian:verdict.checklist[0]"
+      ],
+      "t": "Flexible Plan, Semester Commitment Plan ఒక్కోదానికి ఎంత ఖర్చు?"
+    },
+    {
+      "text": "Are $10 an hour and $20 a day still the rates, and how do you bill part of an hour?",
+      "of": "ee52951d",
+      "at": [
+        "southlake-christian:verdict.checklist[1]"
+      ],
+      "t": "గంటకు $10, రోజుకు $20 ఇప్పటికీ అవే రేట్లా, గంటలో కొంత భాగానికి ఎలా వసూలు చేస్తారు?"
+    },
+    {
+      "text": "Your tuition page lists the After School Program at $0 to $420. Is that per month, per semester or per year?",
+      "of": "bb49ec5e",
+      "at": [
+        "southlake-christian:verdict.checklist[2]"
+      ],
+      "t": "మీ ట్యూషన్ పేజీ After School Programను $0 నుంచి $420గా చూపుతుంది. అది నెలకా, సెమిస్టర్‌కా, ఏడాదికా?"
+    },
+    {
+      "text": "Does care end at 5:30 p.m. every Friday? Your admissions FAQ says 6:00 p.m. Monday through Friday.",
+      "of": "d9821119",
+      "at": [
+        "southlake-christian:verdict.checklist[3]"
+      ],
+      "t": "ప్రతి శుక్రవారం సంరక్షణ సాయంత్రం 5:30కు ముగుస్తుందా? మీ ప్రవేశాల FAQ సోమవారం నుంచి శుక్రవారం వరకు సాయంత్రం 6:00 అని చెబుతుంది."
+    },
+    {
+      "text": "Does the late fee start at 5:30 p.m. on a Friday?",
+      "of": "2803bb4b",
+      "at": [
+        "southlake-christian:verdict.checklist[4]"
+      ],
+      "t": "శుక్రవారం ఆలస్య రుసుము సాయంత్రం 5:30కు మొదలవుతుందా?"
+    },
+    {
+      "text": "How many children does one adult supervise, and how many children are usually there at 5:30?",
+      "of": "562042b2",
+      "at": [
+        "southlake-christian:verdict.checklist[5]"
+      ],
+      "t": "ఒక పెద్దవారు ఎంత మంది పిల్లలను పర్యవేక్షిస్తారు, సాధారణంగా 5:30కు ఎంత మంది పిల్లలు ఉంటారు?"
+    },
+    {
+      "text": "Which enrichment programs run this semester, on which days, and what does each cost?",
+      "of": "84d8606b",
+      "at": [
+        "southlake-christian:verdict.checklist[6]"
+      ],
+      "t": "ఈ సెమిస్టర్‌లో ఏ సుసంపన్న కార్యక్రమాలు నడుస్తాయి, ఏ రోజుల్లో, ఒక్కోదానికి ఎంత ఖర్చు?"
+    },
+    {
+      "text": "Can a child move between After School Care and an enrichment program on the same afternoon?",
+      "of": "49f6793c",
+      "at": [
+        "southlake-christian:verdict.checklist[7]"
+      ],
+      "t": "ఒకే మధ్యాహ్నం After School Care, ఒక సుసంపన్న కార్యక్రమం మధ్య పిల్లలు మారవచ్చా?"
+    },
+    {
+      "text": "On which teacher workdays will you offer child care, and what does it cost?",
+      "of": "872b93a2",
+      "at": [
+        "southlake-christian:verdict.checklist[8]"
+      ],
+      "t": "ఏ ఉపాధ్యాయుల పని దినాల్లో పిల్లల సంరక్షణ అందిస్తారు, దానికి ఎంత ఖర్చు?"
     },
     {
       "text": "One K–8 program, Trinity Extended Day, runs from dismissal to 6:00 p.m. at one monthly rate: $380, or $355 for each additional sibling.",
@@ -8292,14 +8898,6 @@
         "charlotte-prep:coverage.rows[0].flatLabel"
       ],
       "t": "Extended Day · 12:00–5:30 · $5,900/సం."
-    },
-    {
-      "text": "dismissal 2:30",
-      "of": "3bf3dddd",
-      "at": [
-        "charlotte-prep:coverage.rows[1].dismissal"
-      ],
-      "t": "పాఠశాల ముగింపు 2:30"
     },
     {
       "text": "TK Extended Day · 2:30–5:30 · $2,700/yr",

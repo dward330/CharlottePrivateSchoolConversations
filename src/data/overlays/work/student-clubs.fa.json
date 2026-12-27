@@ -358,6 +358,7 @@
         "carmel-christian:honors.societies[0].feedsFrom",
         "carmel-christian:honors.societies[3].feedsFrom",
         "gaston-day:honors.societies[0].feedsFrom",
+        "southlake-christian:honors.societies[0].feedsFrom",
         "trinity-episcopal:honors.societies[0].feedsFrom",
         "trinity-episcopal:honors.societies[1].feedsFrom",
         "charlotte-prep:honors.societies[0].feedsFrom"
@@ -1469,6 +1470,8 @@
         "hickory-grove-christian:catalog.divisions[1].tag",
         "gaston-day:catalog.divisions[0].tag",
         "gaston-day:catalog.divisions[1].tag",
+        "southlake-christian:catalog.divisions[0].tag",
+        "southlake-christian:catalog.divisions[1].tag",
         "charlotte-prep:catalog.divisions[0].tag"
       ],
       "t": "گزارش‌شده توسط مدرسه"
@@ -2019,6 +2022,7 @@
       "at": [
         "charlotte-latin:catalog.categories[2].short",
         "davidson-day:catalog.categories[0].short",
+        "southlake-christian:catalog.categories[1].short",
         "trinity-episcopal:catalog.categories[2].short",
         "charlotte-prep:catalog.categories[0].short",
         "charlotte-prep:catalog.categories[0].full"
@@ -2756,7 +2760,8 @@
         "charlotte-christian:catalog.categories[1].short",
         "covenant-day:catalog.categories[1].full",
         "carmel-christian:catalog.categories[0].short",
-        "gaston-day:catalog.categories[4].short"
+        "gaston-day:catalog.categories[4].short",
+        "southlake-christian:catalog.categories[3].short"
       ],
       "t": "انجمن‌های افتخار"
     },
@@ -2769,7 +2774,8 @@
         "carmel-christian:catalog.categories[0].full",
         "hickory-grove-christian:catalog.categories[3].short",
         "hickory-grove-christian:catalog.categories[3].full",
-        "gaston-day:catalog.categories[4].full"
+        "gaston-day:catalog.categories[4].full",
+        "southlake-christian:catalog.categories[3].full"
       ],
       "t": "انجمن افتخار"
     },
@@ -2973,7 +2979,8 @@
       "of": "6b3bf75b",
       "at": [
         "charlotte-christian:catalog.divisions[0].label",
-        "gaston-day:catalog.divisions[2].label"
+        "gaston-day:catalog.divisions[2].label",
+        "southlake-christian:catalog.divisions[2].label"
       ],
       "t": "Middle School (5–8)"
     },
@@ -4353,7 +4360,8 @@
       "of": "d945d814",
       "at": [
         "charlotte-catholic:catalog.divisions[2].tag",
-        "hickory-grove-christian:catalog.divisions[0].tag"
+        "hickory-grove-christian:catalog.divisions[0].tag",
+        "southlake-christian:catalog.divisions[2].tag"
       ],
       "t": "منتشر نشده"
     },
@@ -5416,7 +5424,8 @@
       "at": [
         "cannon:catalog.categories[2].full",
         "covenant-day:catalog.clubs[9].note",
-        "davidson-day:catalog.categories[0].full"
+        "davidson-day:catalog.categories[0].full",
+        "southlake-christian:catalog.categories[1].full"
       ],
       "t": "رهبری دانش‌آموزی"
     },
@@ -5960,7 +5969,8 @@
       "text": "Spirit",
       "of": "38825d08",
       "at": [
-        "covenant-day:catalog.categories[4].short"
+        "covenant-day:catalog.categories[4].short",
+        "southlake-christian:catalog.categories[4].short"
       ],
       "t": "روحیه"
     },
@@ -5968,7 +5978,8 @@
       "text": "Spirit / leadership",
       "of": "2aa31f10",
       "at": [
-        "covenant-day:catalog.categories[4].full"
+        "covenant-day:catalog.categories[4].full",
+        "southlake-christian:catalog.categories[4].full"
       ],
       "t": "روحیه / رهبری"
     },
@@ -6249,7 +6260,8 @@
       "of": "df4a6673",
       "at": [
         "davidson-day:catalog.countNoun",
-        "hickory-grove-christian:catalog.countNoun"
+        "hickory-grove-christian:catalog.countNoun",
+        "southlake-christian:catalog.countNoun"
       ],
       "t": "گروه نام‌برده از سوی مدرسه"
     },
@@ -6571,7 +6583,8 @@
       "of": "9088343a",
       "at": [
         "carmel-christian:catalog.categories[2].full",
-        "hickory-grove-christian:catalog.categories[0].full"
+        "hickory-grove-christian:catalog.categories[0].full",
+        "southlake-christian:catalog.categories[0].full"
       ],
       "t": "خدمت / شاگردپروری"
     },
@@ -6803,7 +6816,8 @@
       "text": "Faith & service",
       "of": "620bd4ae",
       "at": [
-        "hickory-grove-christian:catalog.categories[0].short"
+        "hickory-grove-christian:catalog.categories[0].short",
+        "southlake-christian:catalog.categories[0].short"
       ],
       "t": "ایمان و خدمت"
     },
@@ -6980,7 +6994,8 @@
       "text": "25 hrs",
       "of": "94cee977",
       "at": [
-        "gaston-day:service.programs[2].value"
+        "gaston-day:service.programs[2].value",
+        "southlake-christian:service.programs[1].value"
       ],
       "t": "25 ساعت"
     },
@@ -7384,6 +7399,425 @@
         "gaston-day:catalog.divisions[2].text"
       ],
       "t": "دانش‌آموزان Middle School جلسات الزامی LEAD را در کنار کر، گروه سازی، هنر یا درام می‌گذرانند. Spartan Strong Volunteer Service Award از 50+ ساعت خدمت در سال قدردانی می‌کند."
+    },
+    {
+      "text": "Service here runs through three student groups, and each one sets its own service-hour rule.",
+      "of": "3e857ba1",
+      "at": [
+        "southlake-christian:service.headline"
+      ],
+      "t": "خدمت در اینجا از راه سه گروه دانش‌آموزی انجام می‌شود، و هر گروه قاعدهٔ ساعت خدمت خود را تعیین می‌کند."
+    },
+    {
+      "text": "Student Mission Fellowship leads the school’s giving drives. Sophomores and seniors also go on mission trips.",
+      "of": "5474e343",
+      "at": [
+        "southlake-christian:service.subhead"
+      ],
+      "t": "Student Mission Fellowship کارزارهای کمک‌رسانی مدرسه را رهبری می‌کند. دانش‌آموزان پایهٔ دهم و سال آخر به سفرهای بشارتی نیز می‌روند."
+    },
+    {
+      "text": "5 hrs",
+      "of": "ab8d2367",
+      "at": [
+        "southlake-christian:service.programs[0].value"
+      ],
+      "t": "5 ساعت"
+    },
+    {
+      "text": "per semester, each member",
+      "of": "7ea2b587",
+      "at": [
+        "southlake-christian:service.programs[0].valueLabel",
+        "southlake-christian:service.programs[2].valueLabel"
+      ],
+      "t": "در هر نیم‌سال، هر عضو"
+    },
+    {
+      "text": "SMF leads the school’s work with Caterpillar Ministries in Huntersville. That includes a toy drive for its Christmas store, birthday gift bags, a Giving Tree fundraiser, tutoring and a food drive. It also supports Operation Christmas Child. Upper School members meet on Friday mornings.",
+      "of": "447e2b75",
+      "at": [
+        "southlake-christian:service.programs[0].detail"
+      ],
+      "t": "SMF همکاری مدرسه با Caterpillar Ministries در Huntersville را رهبری می‌کند. این همکاری جمع‌آوری اسباب‌بازی برای فروشگاه کریسمس آن، کیسه‌های هدیهٔ تولد، جمع‌آوری کمک با Giving Tree، تدریس خصوصی و جمع‌آوری غذا را در بر می‌گیرد. این گروه از Operation Christmas Child هم پشتیبانی می‌کند. اعضای Upper School صبح‌های جمعه گرد هم می‌آیند."
+    },
+    {
+      "text": "per year, each member",
+      "of": "b438c52e",
+      "at": [
+        "southlake-christian:service.programs[1].valueLabel"
+      ],
+      "t": "در سال، هر عضو"
+    },
+    {
+      "text": "The chapter serves the school and the community. Members keep a 3.30 GPA and complete 25 service hours each year. The club holds no regular meetings; its officers meet to plan service projects.",
+      "of": "14eee54b",
+      "at": [
+        "southlake-christian:service.programs[1].detail"
+      ],
+      "t": "این شعبه به مدرسه و جامعه خدمت می‌کند. اعضا معدل 3.30 را حفظ می‌کنند و هر سال 25 ساعت خدمت انجام می‌دهند. باشگاه جلسهٔ منظمی ندارد؛ مسئولان آن برای برنامه‌ریزی پروژه‌های خدماتی جلسه می‌گذارند."
+    },
+    {
+      "text": "6 hrs",
+      "of": "a58354e6",
+      "at": [
+        "southlake-christian:service.programs[2].value"
+      ],
+      "t": "6 ساعت"
+    },
+    {
+      "text": "Members complete at least six service hours each semester. Service is one of the four pillars a student writes about when applying.",
+      "of": "bfeca851",
+      "at": [
+        "southlake-christian:service.programs[2].detail"
+      ],
+      "t": "اعضا هر نیم‌سال دست‌کم شش ساعت خدمت انجام می‌دهند. خدمت یکی از چهار رکنی است که دانش‌آموز هنگام درخواست عضویت دربارهٔ آن می‌نویسد."
+    },
+    {
+      "text": "Mission trips and younger students",
+      "of": "08201229",
+      "at": [
+        "southlake-christian:service.footnoteTitle"
+      ],
+      "t": "سفرهای بشارتی و دانش‌آموزان کوچک‌تر"
+    },
+    {
+      "text": "The school’s 2025-26 profile lists a Sophomore Missions Trip to Appalachia and a Senior Missions Trip to Puerto Rico. Middle School students may volunteer for service projects the school sponsors.",
+      "of": "947b587f",
+      "at": [
+        "southlake-christian:service.footnote"
+      ],
+      "t": "نمایهٔ 2025-26 مدرسه یک سفر بشارتی به Appalachia برای پایهٔ دهم و یک سفر بشارتی به Puerto Rico برای سال آخر فهرست می‌کند. دانش‌آموزان Middle School می‌توانند در پروژه‌های خدماتی که مدرسه پشتیبانی می‌کند داوطلب شوند."
+    },
+    {
+      "text": "The school does not publish a total of hours served, or a service-hour rule that applies to every student.",
+      "of": "94c40283",
+      "at": [
+        "southlake-christian:service.flags[0].text"
+      ],
+      "t": "مدرسه مجموع ساعت‌های خدمت انجام‌شده، یا قاعده‌ای برای ساعت خدمت که شامل همهٔ دانش‌آموزان شود، منتشر نمی‌کند."
+    },
+    {
+      "text": "Two national honor groups have chapters here, and the school publishes the entry rules for both.",
+      "of": "3b2100be",
+      "at": [
+        "southlake-christian:honors.headline"
+      ],
+      "t": "دو گروه افتخاری ملی در اینجا شعبه دارند، و مدرسه شرایط ورود به هر دو را منتشر می‌کند."
+    },
+    {
+      "text": "National Honor Society and National Beta Club each set a GPA floor and a service-hour rule.",
+      "of": "d57bb5b8",
+      "at": [
+        "southlake-christian:honors.subhead"
+      ],
+      "t": "National Honor Society و National Beta Club هر یک حداقل معدل و قاعده‌ای برای ساعت خدمت تعیین می‌کنند."
+    },
+    {
+      "text": "Scholarship, character, service and leadership. Juniors and seniors with a 3.94 weighted GPA and two straight semesters at the school may apply. They send an application, a resume, an essay and a letter of recommendation.",
+      "of": "58ee8c27",
+      "at": [
+        "southlake-christian:honors.societies[0].recognizes"
+      ],
+      "t": "موفقیت تحصیلی، منش، خدمت و رهبری. دانش‌آموزان سال سوم و سال آخر با معدل وزنی 3.94 و دو نیم‌سال پیاپی در مدرسه می‌توانند درخواست دهند. آنان فرم درخواست، رزومه، یک مقاله و یک توصیه‌نامه می‌فرستند."
+    },
+    {
+      "text": "Achievement, character, leadership and service. A student may join after one year of Upper School with a 3.30 GPA.",
+      "of": "4c7dbb82",
+      "at": [
+        "southlake-christian:honors.societies[1].recognizes"
+      ],
+      "t": "دستاورد تحصیلی، منش، رهبری و خدمت. دانش‌آموز می‌تواند پس از یک سال در Upper School با معدل 3.30 عضو شود."
+    },
+    {
+      "text": "the classroom and service",
+      "of": "d4d15b99",
+      "at": [
+        "southlake-christian:honors.societies[1].feedsFrom"
+      ],
+      "t": "کلاس درس و خدمت"
+    },
+    {
+      "text": "Junior Marshals",
+      "of": "3e709fcf",
+      "at": [
+        "southlake-christian:honors.adjacent[0].label"
+      ],
+      "t": "Junior Marshals"
+    },
+    {
+      "text": "Ten juniors are chosen each spring to guide graduation events. A junior needs five high school semesters at the school and a weighted GPA of at least 3.75. The application includes a short essay, a service and leadership resume and a letter of recommendation.",
+      "of": "d9de3b9c",
+      "at": [
+        "southlake-christian:honors.adjacent[0].text"
+      ],
+      "t": "هر بهار ده دانش‌آموز سال سوم برای راهنمایی مراسم فارغ‌التحصیلی برگزیده می‌شوند. دانش‌آموز سال سوم باید پنج نیم‌سال دبیرستان را در این مدرسه گذرانده باشد و معدل وزنی دست‌کم 3.75 داشته باشد. درخواست شامل یک مقالهٔ کوتاه، رزومه‌ای از خدمت و رهبری و یک توصیه‌نامه است."
+    },
+    {
+      "text": "Valedictorian and Salutatorian",
+      "of": "0d60d4ba",
+      "at": [
+        "southlake-christian:honors.adjacent[1].label"
+      ],
+      "t": "شاگرد اول و شاگرد دوم (Valedictorian و Salutatorian)"
+    },
+    {
+      "text": "The school does not rank students for college admissions. It does name a valedictorian and a salutatorian at graduation, from seniors earning the Honors Diploma.",
+      "of": "1e8edaa8",
+      "at": [
+        "southlake-christian:honors.adjacent[1].text"
+      ],
+      "t": "مدرسه دانش‌آموزان را برای پذیرش کالج رتبه‌بندی نمی‌کند. اما در مراسم فارغ‌التحصیلی از میان دانش‌آموزان سال آخری که Honors Diploma می‌گیرند، شاگرد اول و شاگرد دوم را معرفی می‌کند."
+    },
+    {
+      "text": "Graduation with Distinction",
+      "of": "c60ca549",
+      "at": [
+        "southlake-christian:honors.adjacent[2].label"
+      ],
+      "t": "فارغ‌التحصیلی با تمایز (Distinction)"
+    },
+    {
+      "text": "Honors Diploma graduates can earn Distinction (a GPA of 3.60 to 3.99), High Distinction (4.00 to 4.39) or Highest Distinction (4.40 and above).",
+      "of": "2be34024",
+      "at": [
+        "southlake-christian:honors.adjacent[2].text"
+      ],
+      "t": "دارندگان Honors Diploma می‌توانند Distinction (معدل 3.60 تا 3.99)، High Distinction (4.00 تا 4.39) یا Highest Distinction (4.40 و بالاتر) بگیرند."
+    },
+    {
+      "text": "AP Scholar awards",
+      "of": "130ae598",
+      "at": [
+        "southlake-christian:honors.adjacent[3].label"
+      ],
+      "t": "جوایز AP Scholar"
+    },
+    {
+      "text": "37 students earned an AP Scholar designation in May 2025.",
+      "of": "de88ad36",
+      "at": [
+        "southlake-christian:honors.adjacent[3].text"
+      ],
+      "t": "37 دانش‌آموز در مه 2025 عنوان AP Scholar گرفتند."
+    },
+    {
+      "text": "The school does not publish how many students belong to either society, or when new members are inducted.",
+      "of": "aee14ce9",
+      "at": [
+        "southlake-christian:honors.flags[0].text"
+      ],
+      "t": "مدرسه منتشر نمی‌کند که چند دانش‌آموز عضو هر یک از این دو انجمن‌اند، یا اعضای تازه چه زمانی پذیرفته می‌شوند."
+    },
+    {
+      "text": "14 Upper School groups the school names itself, from Student Mission Fellowship and two national honor societies to Speech & Debate and a chess club.",
+      "of": "0d34d935",
+      "at": [
+        "southlake-christian:catalog.verdict"
+      ],
+      "t": "14 گروه Upper School که خود مدرسه نام می‌برد، از Student Mission Fellowship و دو انجمن افتخاری ملی تا Speech & Debate و یک باشگاه شطرنج."
+    },
+    {
+      "text": "The school says its clubs are student-led and change from year to year. Filter by category; each group keeps its one-line purpose.",
+      "of": "12119223",
+      "at": [
+        "southlake-christian:catalog.verdictHint"
+      ],
+      "t": "مدرسه می‌گوید باشگاه‌هایش را دانش‌آموزان رهبری می‌کنند و سال به سال تغییر می‌کنند. بر پایهٔ دسته فیلتر کنید؛ هر گروه هدف یک‌خطی خود را دارد."
+    },
+    {
+      "text": "Academic & interest",
+      "of": "f4d96702",
+      "at": [
+        "southlake-christian:catalog.categories[2].short"
+      ],
+      "t": "تحصیلی و علاقه"
+    },
+    {
+      "text": "Interest / academic club",
+      "of": "1f1fb7b3",
+      "at": [
+        "southlake-christian:catalog.categories[2].full"
+      ],
+      "t": "باشگاه علاقه / تحصیلی"
+    },
+    {
+      "text": "Leads the school’s service with Caterpillar Ministries and Operation Christmas Child; meets Fridays at 7:15 a.m.; five volunteer hours a semester",
+      "of": "1dcfaf14",
+      "at": [
+        "southlake-christian:catalog.clubs[0].note"
+      ],
+      "t": "خدمت مدرسه با Caterpillar Ministries و Operation Christmas Child را رهبری می‌کند؛ جمعه‌ها ساعت 7:15 a.m. گرد هم می‌آید؛ پنج ساعت داوطلبی در هر نیم‌سال"
+    },
+    {
+      "text": "For Upper School girls: weekly lunch meetings on biblical topics, discipleship and mentoring; no service hours required",
+      "of": "32c7801d",
+      "at": [
+        "southlake-christian:catalog.clubs[1].note"
+      ],
+      "t": "برای دختران Upper School: جلسه‌های هفتگی هنگام ناهار دربارهٔ موضوع‌های کتاب‌مقدسی، شاگردسازی و راهنمایی؛ ساعت خدمت لازم نیست"
+    },
+    {
+      "text": "Student-led",
+      "of": "fc2f7938",
+      "at": [
+        "southlake-christian:catalog.clubs[2].note"
+      ],
+      "t": "به رهبری دانش‌آموزان"
+    },
+    {
+      "text": "Class representatives elected from every Upper School grade",
+      "of": "113f8c81",
+      "at": [
+        "southlake-christian:catalog.clubs[3].note"
+      ],
+      "t": "نمایندگان کلاس که از هر پایهٔ Upper School انتخاب می‌شوند"
+    },
+    {
+      "text": "A selective leadership role; students apply with essays and an interview",
+      "of": "e8b3fe9f",
+      "at": [
+        "southlake-christian:catalog.clubs[4].note",
+        "southlake-christian:catalog.clubs[5].note"
+      ],
+      "t": "یک نقش رهبری گزینشی؛ دانش‌آموزان با مقاله و مصاحبه درخواست می‌دهند"
+    },
+    {
+      "text": "Listed among the school’s co-curriculars in its 2025-26 profile",
+      "of": "72912be3",
+      "at": [
+        "southlake-christian:catalog.clubs[6].note",
+        "southlake-christian:catalog.clubs[8].note"
+      ],
+      "t": "در نمایهٔ 2025-26 مدرسه در میان فعالیت‌های هم‌برنامه فهرست شده است"
+    },
+    {
+      "text": "Teaches formal debate, with the goal of competing at state and national level; meets every other Monday at 7:00 a.m.",
+      "of": "30121eda",
+      "at": [
+        "southlake-christian:catalog.clubs[7].note"
+      ],
+      "t": "مناظرهٔ رسمی را آموزش می‌دهد، با هدف رقابت در سطح ایالتی و ملی؛ یک هفته در میان، دوشنبه‌ها ساعت 7:00 a.m. گرد هم می‌آید"
+    },
+    {
+      "text": "Presentations and activities on STEM careers and college majors; meets at lunch on alternate Wednesdays",
+      "of": "183f8503",
+      "at": [
+        "southlake-christian:catalog.clubs[9].note"
+      ],
+      "t": "ارائه‌ها و فعالیت‌هایی دربارهٔ شغل‌ها و رشته‌های دانشگاهی STEM؛ یک هفته در میان، چهارشنبه‌ها هنگام ناهار گرد هم می‌آید"
+    },
+    {
+      "text": "A social and learning club that builds critical thinking and sportsmanship; meets Tuesdays at 3:15 p.m.",
+      "of": "03ee0979",
+      "at": [
+        "southlake-christian:catalog.clubs[10].note"
+      ],
+      "t": "باشگاهی اجتماعی و آموزشی که تفکر انتقادی و روحیهٔ جوانمردی را پرورش می‌دهد؛ سه‌شنبه‌ها ساعت 3:15 p.m. گرد هم می‌آید"
+    },
+    {
+      "text": "Juniors and seniors with a 3.94 weighted GPA may apply; six service hours a semester",
+      "of": "deb4a4fe",
+      "at": [
+        "southlake-christian:catalog.clubs[11].note"
+      ],
+      "t": "دانش‌آموزان سال سوم و سال آخر با معدل وزنی 3.94 می‌توانند درخواست دهند؛ شش ساعت خدمت در هر نیم‌سال"
+    },
+    {
+      "text": "Open after one year of Upper School with a 3.30 GPA; 25 service hours a year",
+      "of": "e19d4ccc",
+      "at": [
+        "southlake-christian:catalog.clubs[12].note"
+      ],
+      "t": "باز پس از یک سال در Upper School با معدل 3.30؛ 25 ساعت خدمت در سال"
+    },
+    {
+      "text": "The student-led cheering section at athletic events",
+      "of": "d8ed9283",
+      "at": [
+        "southlake-christian:catalog.clubs[13].note"
+      ],
+      "t": "گروه تشویق‌کنندگان به رهبری دانش‌آموزان در رویدادهای ورزشی"
+    },
+    {
+      "text": "A list that changes",
+      "of": "0ba6d120",
+      "at": [
+        "southlake-christian:catalog.divisions[0].label"
+      ],
+      "t": "فهرستی که تغییر می‌کند"
+    },
+    {
+      "text": "The school says Upper School clubs are led by students and vary from year to year as student leaders change. Some run every year. Its Quick Facts sheet counts over 10 clubs led by faculty and students.",
+      "of": "14cdce5f",
+      "at": [
+        "southlake-christian:catalog.divisions[0].text"
+      ],
+      "t": "مدرسه می‌گوید باشگاه‌های Upper School را دانش‌آموزان رهبری می‌کنند و با عوض شدن رهبران دانش‌آموز سال به سال فرق می‌کنند. برخی هر سال برقرارند. برگهٔ Quick Facts آن بیش از 10 باشگاه را می‌شمارد که اعضای هیئت آموزشی و دانش‌آموزان رهبری می‌کنند."
+    },
+    {
+      "text": "Grades 7 and 8",
+      "of": "d5ed6bd1",
+      "at": [
+        "southlake-christian:catalog.divisions[1].label"
+      ],
+      "t": "پایه‌های 7 و 8"
+    },
+    {
+      "text": "The school describes its co-curricular activities as open to students in grades 7–12. The spring musical is open to all Upper School grades and to some Middle School grades.",
+      "of": "e6799f84",
+      "at": [
+        "southlake-christian:catalog.divisions[1].text"
+      ],
+      "t": "مدرسه فعالیت‌های هم‌برنامهٔ خود را برای دانش‌آموزان پایه‌های 7–12 باز توصیف می‌کند. موزیکال بهاره برای همهٔ پایه‌های Upper School و برخی پایه‌های Middle School باز است."
+    },
+    {
+      "text": "The school publishes no Middle School club list. It says Middle School students can enter school, regional and state contests in spelling, math, speech and art, and can join music and drama performances.",
+      "of": "57697595",
+      "at": [
+        "southlake-christian:catalog.divisions[2].text"
+      ],
+      "t": "مدرسه فهرستی از باشگاه‌های Middle School منتشر نمی‌کند. می‌گوید دانش‌آموزان Middle School می‌توانند در مسابقه‌های مدرسه‌ای، منطقه‌ای و ایالتی در املا، ریاضی، سخنرانی و هنر شرکت کنند، و می‌توانند به اجراهای موسیقی و تئاتر بپیوندند."
+    },
+    {
+      "text": "southlakechristian.org — Upper School Co-curriculars",
+      "of": "38ee278c",
+      "at": [
+        "southlake-christian:catalog.sourceLinks[0].label"
+      ],
+      "t": "southlakechristian.org — Upper School Co-curriculars"
+    },
+    {
+      "text": "southlakechristian.org — Upper School (Clubs and FAQ)",
+      "of": "8a89abeb",
+      "at": [
+        "southlake-christian:catalog.sourceLinks[1].label"
+      ],
+      "t": "southlakechristian.org — Upper School (باشگاه‌ها و پرسش‌های متداول)"
+    },
+    {
+      "text": "southlakechristian.org — 2025-26 School Profile",
+      "of": "c6d0d107",
+      "at": [
+        "southlake-christian:catalog.sourceLinks[2].label"
+      ],
+      "t": "southlakechristian.org — نمایهٔ مدرسه 2025-26"
+    },
+    {
+      "text": "southlakechristian.org — Upper School Quick Facts",
+      "of": "595feb1c",
+      "at": [
+        "southlake-christian:catalog.sourceLinks[3].label"
+      ],
+      "t": "southlakechristian.org — Upper School Quick Facts"
+    },
+    {
+      "text": "southlakechristian.org — Middle School",
+      "of": "ab4b723b",
+      "at": [
+        "southlake-christian:catalog.sourceLinks[4].label"
+      ],
+      "t": "southlakechristian.org — Middle School"
     },
     {
       "text": "Five student affinity groups, two parent affinity groups, and chapel services for the community's many traditions — led by an Assistant Head of School for Belonging and Community Engagement.",

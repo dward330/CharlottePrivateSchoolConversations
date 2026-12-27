@@ -154,7 +154,8 @@
         "davidson-day:ladder.divisions[2].grades",
         "carmel-christian:ladder.divisions[2].grades",
         "hickory-grove-christian:ladder.divisions[2].grades",
-        "gaston-day:ladder.divisions[2].grades"
+        "gaston-day:ladder.divisions[2].grades",
+        "southlake-christian:ladder.divisions[2].grades"
       ]
     },
     {
@@ -306,7 +307,9 @@
         "charlotte-country-day:theatre.season[2].season",
         "covenant-day:visual.exhibits[1].when",
         "carmel-christian:theatre.season[2].season",
-        "gaston-day:theatre.season[1].season"
+        "gaston-day:theatre.season[1].season",
+        "southlake-christian:theatre.season[0].season",
+        "southlake-christian:theatre.season[1].season"
       ]
     },
     {
@@ -318,7 +321,8 @@
         "charlotte-catholic:theatre.season[1].kind",
         "charlotte-catholic:theatre.season[2].kind",
         "charlotte-country-day:theatre.season[1].kind",
-        "gaston-day:theatre.season[1].kind"
+        "gaston-day:theatre.season[1].kind",
+        "southlake-christian:theatre.season[0].kind"
       ]
     },
     {
@@ -1354,6 +1358,7 @@
       "at": [
         "charlotte-latin:visual.exhibits[2].when",
         "covenant-day:theatre.season[2].season",
+        "southlake-christian:visual.exhibits[1].when",
         "charlotte-prep:theatre.season[3].season"
       ]
     },
@@ -1572,7 +1577,8 @@
       "of": "e110cc75",
       "at": [
         "charlotte-christian:ladder.divisions[0].grades",
-        "charlotte-country-day:ladder.divisions[0].grades"
+        "charlotte-country-day:ladder.divisions[0].grades",
+        "southlake-christian:ladder.divisions[0].grades"
       ]
     },
     {
@@ -1597,6 +1603,7 @@
         "cannon:ladder.divisions[1].grades",
         "davidson-day:ladder.divisions[1].grades",
         "gaston-day:ladder.divisions[1].grades",
+        "southlake-christian:ladder.divisions[1].grades",
         "charlotte-prep:ladder.divisions[2].grades"
       ]
     },
@@ -6687,6 +6694,7 @@
       "at": [
         "hickory-grove-christian:music.tracks[1].label",
         "gaston-day:music.tracks[0].label",
+        "southlake-christian:music.tracks[1].label",
         "trinity-episcopal:theatre.season[1].season"
       ]
     },
@@ -7594,6 +7602,639 @@
       ]
     },
     {
+      "t": "Atizay ak mizik kòmanse kòm klas chak semèn nan JK, epi yo grandi pou yo rive nan ansanm ki bay kredi, kou estidyo ak yon mizikal chak ane nan Upper School la.",
+      "of": "bf927a98",
+      "at": [
+        "southlake-christian:ladder.headline"
+      ]
+    },
+    {
+      "t": "Chak elèv Upper School dwe fè de kredi atizay pou gradye, epi elèv nevyèm ane yo dwe pran yon kou atizay.",
+      "of": "6846a7bb",
+      "at": [
+        "southlake-christian:ladder.subhead"
+      ]
+    },
+    {
+      "t": "atizay anseye nan tout twa divizyon yo",
+      "of": "7175aaae",
+      "at": [
+        "southlake-christian:ladder.stats[0].label"
+      ]
+    },
+    {
+      "t": "Kou atizay Upper School sou lis 2026-27 la",
+      "of": "5c2dccd3",
+      "at": [
+        "southlake-christian:ladder.stats[1].label"
+      ]
+    },
+    {
+      "t": "Ansanm Upper School ki bay kredi",
+      "of": "b11c6532",
+      "at": [
+        "southlake-christian:ladder.stats[2].label"
+      ]
+    },
+    {
+      "t": "kredi atizay ou bezwen pou gradye",
+      "of": "769c63fc",
+      "at": [
+        "southlake-christian:ladder.stats[3].label"
+      ]
+    },
+    {
+      "t": "Atizay chak semèn: desen, penti ak eskilti",
+      "of": "91c6bf03",
+      "at": [
+        "southlake-christian:ladder.divisions[0].items[0]"
+      ]
+    },
+    {
+      "t": "Mizik chak semèn: rit, melodi ak yon premye eseye ak enstriman",
+      "of": "1f4c5d45",
+      "at": [
+        "southlake-christian:ladder.divisions[0].items[1]"
+      ]
+    },
+    {
+      "t": "Pwogram Nwèl sou sèn chak desanm",
+      "of": "dba7e487",
+      "at": [
+        "southlake-christian:ladder.divisions[0].items[2]"
+      ]
+    },
+    {
+      "t": "Atizay nan klas 5–8: desen, penti, eskilti ak atizay dijital",
+      "of": "d1133028",
+      "at": [
+        "southlake-christian:ladder.divisions[1].items[0]"
+      ]
+    },
+    {
+      "t": "Choir ak Band, ak konsè nan ivè ak nan prentan",
+      "of": "d17f8980",
+      "at": [
+        "southlake-christian:ladder.divisions[1].items[1]"
+      ]
+    },
+    {
+      "t": "Klas 7 ak 8 ka fè odisyon pou mizikal prentan an",
+      "of": "3692c322",
+      "at": [
+        "southlake-christian:ladder.divisions[1].items[2]"
+      ]
+    },
+    {
+      "t": "Sèt kou atizay vizyèl, ladan yo fotografi ak konsepsyon grafik",
+      "of": "60ede2d7",
+      "at": [
+        "southlake-christian:ladder.divisions[2].items[0]"
+      ]
+    },
+    {
+      "t": "Chapel Band, Concert Choir, Symphonic Band ak yon kou Theater",
+      "of": "43930f5d",
+      "at": [
+        "southlake-christian:ladder.divisions[2].items[1]"
+      ]
+    },
+    {
+      "t": "Yon mizikal prentan konplè ak aktè, ekip teknik ak òkès",
+      "of": "4d3b2e30",
+      "at": [
+        "southlake-christian:ladder.divisions[2].items[2]"
+      ]
+    },
+    {
+      "t": "Pi lwen pase orè klas la",
+      "of": "51b77fbe",
+      "at": [
+        "southlake-christian:ladder.enrichmentTitle"
+      ]
+    },
+    {
+      "t": "Celebration of the Arts Week",
+      "of": "81c7af25",
+      "at": [
+        "southlake-christian:ladder.enrichment[0].label"
+      ]
+    },
+    {
+      "t": "20–23 avril 2027 nan Worship Center la: yon galeri atizay ak evalyasyon jij, yon konsè fanfa, yon konsè koral ak yon espektak talan pou tout lekòl la.",
+      "of": "00afcc3c",
+      "at": [
+        "southlake-christian:ladder.enrichment[0].text"
+      ]
+    },
+    {
+      "t": "Chapèl",
+      "of": "2b5c68ee",
+      "at": [
+        "southlake-christian:ladder.enrichment[1].label"
+      ]
+    },
+    {
+      "t": "Elèv Chapel Band yo dirije mizik la nan chapèl Middle School ak Upper School lè mèkredi.",
+      "of": "aedd86c9",
+      "at": [
+        "southlake-christian:ladder.enrichment[1].text"
+      ]
+    },
+    {
+      "t": "Pèfòmans andeyò kanpis la",
+      "of": "df6b064f",
+      "at": [
+        "southlake-christian:ladder.enrichment[2].label"
+      ]
+    },
+    {
+      "t": "Kalandriye 2026-27 la gen Concert Choir la k ap chante nan Biltmore an novanm ak wikenn NC State Honors Chorus la nan Winston-Salem.",
+      "of": "8389a9b7",
+      "at": [
+        "southlake-christian:ladder.enrichment[2].text"
+      ]
+    },
+    {
+      "t": "Friends of Fine Arts",
+      "of": "fce9e2b5",
+      "at": [
+        "southlake-christian:ladder.enrichment[3].label"
+      ]
+    },
+    {
+      "t": "Yon gwoup paran, granparan ak ansyen elèv ki sipòte teyat, mizik ak atizay vizyèl, ak wòl volontè ak yon dine nan otòn.",
+      "of": "0c0bfce5",
+      "at": [
+        "southlake-christian:ladder.enrichment[3].text"
+      ]
+    },
+    {
+      "t": "Yon sèl mizikal konplè chak prentan se kè pwogram teyat la. Mary Poppins se espektak prentan 2027 la.",
+      "of": "f932c882",
+      "at": [
+        "southlake-christian:theatre.headline"
+      ]
+    },
+    {
+      "t": "Chak ane, lekòl la monte tou yon espektak talan pou tout lekòl la ak pwogram Nwèl Lower School.",
+      "of": "940b2235",
+      "at": [
+        "southlake-christian:theatre.subhead"
+      ]
+    },
+    {
+      "t": "Mary Poppins ap jwe 11–13 mas 2027 nan Worship Center la, ak odisyon an oktòb pou klas 7–12. Cinderella te jwe 12–14 mas 2026. Paj Performing Arts la montre Hello Dolly ak Willy Wonka tou.",
+      "of": "3475dcfe",
+      "at": [
+        "southlake-christian:theatre.season[0].detail"
+      ]
+    },
+    {
+      "t": "Espektak talan",
+      "of": "315664d8",
+      "at": [
+        "southlake-christian:theatre.season[1].kind"
+      ]
+    },
+    {
+      "t": "Yon espektak talan pou tout lekòl la fèmen Celebration of the Arts Week 23 avril 2027. Odisyon yo fèt nan kòmansman avril.",
+      "of": "d4d967a5",
+      "at": [
+        "southlake-christian:theatre.season[1].detail"
+      ]
+    },
+    {
+      "t": "Desanm",
+      "of": "662dcc9e",
+      "at": [
+        "southlake-christian:theatre.season[2].season",
+        "charlotte-prep:theatre.season[1].season",
+        "charlotte-prep:visual.exhibits[0].when"
+      ]
+    },
+    {
+      "t": "Pwogram Nwèl",
+      "of": "5da886dc",
+      "at": [
+        "southlake-christian:theatre.season[2].kind"
+      ]
+    },
+    {
+      "t": "Klas Lower School yo prezante pwogram Nwèl nan Worship Center la.",
+      "of": "e6446b4f",
+      "at": [
+        "southlake-christian:theatre.season[2].detail"
+      ]
+    },
+    {
+      "t": "MaryAnn Foltz se Direktè Bozar. Mizikal la louvri pou chak klas Upper School ak pou kèk klas Middle School. Elèv atizay Upper School yo travay sou dekò yo, epi pwofil lekòl la bay lis wòl aktè, ekip teknik ak òkès.",
+      "of": "b55da7bd",
+      "at": [
+        "southlake-christian:theatre.whoRunsIt"
+      ]
+    },
+    {
+      "t": "Espektak yo monte nan Worship Center lekòl la. Jou anvan premye espektak la, yo bay repetisyon jeneral la kòm yon espektak pou granmoun aje. Yon kou Upper School ki rele Theater sou lis 2026-27 la pou tout kat klas yo.",
+      "of": "456d8d97",
+      "at": [
+        "southlake-christian:theatre.venueNote"
+      ]
+    },
+    {
+      "t": "Blumey Awards ki gen prèv",
+      "of": "ad2e4481",
+      "at": [
+        "southlake-christian:theatre.ledgerTitle"
+      ]
+    },
+    {
+      "t": "De nominasyon Blumey Award: Best Actor (kòm Scarecrow) ak Best Supporting Actress (kòm Lion)",
+      "of": "d9d4b38a",
+      "at": [
+        "southlake-christian:theatre.ledger[0].result"
+      ]
+    },
+    {
+      "t": "Blumey Awards yo se prim teyat mizikal lekòl segondè nan zòn Charlotte la, Blumenthal Arts ki dirije yo. SouthLake Christian pa sou lis Blumenthal Arts pou lekòl ki patisipe an 2026, epi lis nomine li yo pou 2024 ak 2025 pa nonmen lekòl la. Pwòp paj lekòl la pa nonmen okenn prim teyat.",
+      "of": "dbe3d6f8",
+      "at": [
+        "southlake-christian:theatre.honestContext"
+      ]
+    },
+    {
+      "t": "Twa ansanm Upper School anseye kòm kou ki bay kredi: Chapel Band, Concert Choir ak Symphonic Band.",
+      "of": "28cdb9bd",
+      "at": [
+        "southlake-christian:music.headline"
+      ]
+    },
+    {
+      "t": "Yon elèv ka pran chak ladan yo chak ane, depi nivo I nan klas 9 rive nan nivo IV nan klas 12. Pa gen odisyon ki pibliye pou okenn nan yo.",
+      "of": "8f481258",
+      "at": [
+        "southlake-christian:music.subhead"
+      ]
+    },
+    {
+      "t": "Ansanm yo, pa divizyon",
+      "of": "06bccd1c",
+      "at": [
+        "southlake-christian:music.boardTitle"
+      ]
+    },
+    {
+      "t": "Upper School — antre lè w enskri",
+      "of": "eeb8c848",
+      "at": [
+        "southlake-christian:music.tracks[0].label"
+      ]
+    },
+    {
+      "t": "Anyè anplwaye a bay kat pwofesè mizik, band ak choir (Stacy Brown, Krista Krueger, Marcus Mims ak Maren Stager). Li bay tou yon pwofesè band Middle School, Derek Smith, ak yon dirijan adorasyon, Meridith Matson.",
+      "of": "8a793d18",
+      "at": [
+        "southlake-christian:music.boardNote"
+      ]
+    },
+    {
+      "t": "Kijan yon elèv monte nivo",
+      "of": "cc48b630",
+      "at": [
+        "southlake-christian:music.ladderTitle"
+      ]
+    },
+    {
+      "t": "Kòmanse nan Lower School",
+      "of": "1f78f271",
+      "at": [
+        "southlake-christian:music.ladder[0].label"
+      ]
+    },
+    {
+      "t": "Mizik se yon klas chak semèn: teyori debaz, rit ak melodi, eseye diferan enstriman, ak konsè lekòl.",
+      "of": "928ef732",
+      "at": [
+        "southlake-christian:music.ladder[0].text"
+      ]
+    },
+    {
+      "t": "Antre nan Choir oswa Band nan Middle School",
+      "of": "c3f7d74e",
+      "at": [
+        "southlake-christian:music.ladder[1].label"
+      ]
+    },
+    {
+      "t": "Choir kouvri teknik vokal, teyori mizik ak mizik koral nan anpil stil. Klas 5–8 jwe nan konsè ivè ak prentan.",
+      "of": "ec60570b",
+      "at": [
+        "southlake-christian:music.ladder[1].text"
+      ]
+    },
+    {
+      "t": "Enskri nan yon ansanm Upper School",
+      "of": "fe98e968",
+      "at": [
+        "southlake-christian:music.ladder[2].label"
+      ]
+    },
+    {
+      "t": "Symphonic Band mete enstriman van, pèkisyon ak kòd ansanm. Concert Choir ak Symphonic Band toude patisipe nan konsè ak konpetisyon. Elèv Chapel Band yo dirije adorasyon epi yo jere son an dirèk la.",
+      "of": "89a1d4d9",
+      "at": [
+        "southlake-christian:music.ladder[2].text"
+      ]
+    },
+    {
+      "t": "Jwe andeyò kanpis la",
+      "of": "31333f46",
+      "at": [
+        "southlake-christian:music.ladder[3].label"
+      ]
+    },
+    {
+      "t": "Kalandriye 2026-27 la gen wikenn NC State Honors Chorus la nan Winston-Salem, Concert Choir la nan Biltmore, ak yon vwayaj prentan ak evalyasyon jij.",
+      "of": "df03646f",
+      "at": [
+        "southlake-christian:music.ladder[3].text"
+      ]
+    },
+    {
+      "t": "Lekòl la pa pibliye nòt jij yo bay, elèv yo chwazi pou ansanm onè, ni yon sosyete onè mizik. Paj Music li bay Music Appreciation tou, ki pa sou lis kou 2026-27 la.",
+      "of": "55cce35c",
+      "at": [
+        "southlake-christian:music.ladderNote"
+      ]
+    },
+    {
+      "t": "Atizay Upper School se sèt kou demi kredi, depi Art Foundations ak penti rive nan fotografi, konsepsyon grafik ak ane-liv.",
+      "of": "56ab7103",
+      "at": [
+        "southlake-christian:visual.headline"
+      ]
+    },
+    {
+      "t": "Travay elèv yo pann nan batiman lekòl la ak nan Gallery Crawls Depatman Atizay la òganize pandan ane a.",
+      "of": "c889270d",
+      "at": [
+        "southlake-christian:visual.subhead"
+      ]
+    },
+    {
+      "t": "Nan kisa elèv yo travay",
+      "of": "b0633b65",
+      "at": [
+        "southlake-christian:visual.mediaTitle"
+      ]
+    },
+    {
+      "t": "Basic Drawing: lonbraj ak desen apati obsèvasyon",
+      "of": "eff7b440",
+      "at": [
+        "southlake-christian:visual.media[0].detail"
+      ]
+    },
+    {
+      "t": "Basic Acrylic Painting: teyori koulè ak nati mòt",
+      "of": "80a54873",
+      "at": [
+        "southlake-christian:visual.media[1].detail"
+      ]
+    },
+    {
+      "t": "Art Foundations, ak yon premye pòtfolyo",
+      "of": "8d8866f1",
+      "at": [
+        "southlake-christian:visual.media[2].detail"
+      ]
+    },
+    {
+      "t": "Photography I rive IV",
+      "of": "63355e1f",
+      "at": [
+        "southlake-christian:visual.media[3].detail"
+      ]
+    },
+    {
+      "t": "kou apa nan Adobe Illustrator ak Photoshop",
+      "of": "62445ec6",
+      "at": [
+        "southlake-christian:visual.media[4].detail"
+      ]
+    },
+    {
+      "t": "konsepsyon paj, ekriti ak fotografi",
+      "of": "04d7a65a",
+      "at": [
+        "southlake-christian:visual.media[5].detail"
+      ]
+    },
+    {
+      "t": "Atizay Lower ak Middle School",
+      "of": "bf9e4fd1",
+      "at": [
+        "southlake-christian:visual.media[6].detail"
+      ]
+    },
+    {
+      "t": "Atizay Middle School",
+      "of": "ee3d75e1",
+      "at": [
+        "southlake-christian:visual.media[7].detail"
+      ]
+    },
+    {
+      "t": "Yearbook mache depi nivo I rive nan nivo IV tou. Lòt kou atizay yo se klas demi kredi ki fèt yon sèl fwa. Lis kou 2026-27 la pa gen okenn kou atizay AP ni Honors.",
+      "of": "20768870",
+      "at": [
+        "southlake-christian:visual.pathNote"
+      ]
+    },
+    {
+      "t": "Kote yo montre travay la",
+      "of": "3b9a18c1",
+      "at": [
+        "southlake-christian:visual.exhibitsTitle"
+      ]
+    },
+    {
+      "t": "Pandan tout ane a",
+      "of": "47c9c27a",
+      "at": [
+        "southlake-christian:visual.exhibits[0].when"
+      ]
+    },
+    {
+      "t": "Depatman Atizay la ki òganize l. Travay elèv yo pann sou mi batiman lekòl yo tou.",
+      "of": "574a9a41",
+      "at": [
+        "southlake-christian:visual.exhibits[0].detail"
+      ]
+    },
+    {
+      "t": "20 avril 2027 nan Worship Center la, pandan Celebration of the Arts Week.",
+      "of": "8f71ed62",
+      "at": [
+        "southlake-christian:visual.exhibits[1].detail"
+      ]
+    },
+    {
+      "t": "Novanm",
+      "of": "3ea53a3f",
+      "at": [
+        "southlake-christian:visual.exhibits[2].when",
+        "charlotte-prep:theatre.season[0].season"
+      ]
+    },
+    {
+      "t": "Travay yo dwe rive 11 novanm.",
+      "of": "b4c4966b",
+      "at": [
+        "southlake-christian:visual.exhibits[2].detail"
+      ]
+    },
+    {
+      "t": "Anyè anplwaye a bay Natalie Pearce kòm pwofesè konsepsyon grafik Upper School ak Karen Liebner-Proce kòm pwofesè atizay Middle School. Paj Visual Arts la di elèv yo antre nan konpetisyon, men li pa nonmen okenn.",
+      "of": "aafb92ca",
+      "at": [
+        "southlake-christian:visual.footnote"
+      ]
+    },
+    {
+      "t": "Yon ti pwogram ki rive nan chak divizyon: atizay ak mizik chak semèn depi JK, twa ansanm ki bay kredi ak yon gwo mizikal chak ane.",
+      "of": "164dd951",
+      "at": [
+        "southlake-christian:verdict.headline"
+      ]
+    },
+    {
+      "t": "Lekòl la pibliye kou li yo ak kalandriye li. Li pibliye kèk rezilta sèlman, kidonk gen kesyon ki pi bon pou poze an pèsòn.",
+      "of": "bf0bcfdf",
+      "at": [
+        "southlake-christian:verdict.subhead"
+      ]
+    },
+    {
+      "t": "Atizay obligatwa",
+      "of": "25de0395",
+      "at": [
+        "southlake-christian:verdict.holdsUp[0].label"
+      ]
+    },
+    {
+      "t": "Elèv nevyèm ane yo dwe pran yon kou atizay, epi chak elèv k ap gradye bezwen de kredi atizay.",
+      "of": "33a92eb5",
+      "at": [
+        "southlake-christian:verdict.holdsUp[0].text"
+      ]
+    },
+    {
+      "t": "Ansanm yo se vrè kou",
+      "of": "f47f7bf1",
+      "at": [
+        "southlake-christian:verdict.holdsUp[1].label"
+      ]
+    },
+    {
+      "t": "Chapel Band, Concert Choir ak Symphonic Band chak bay kredi epi yo dire tout kat ane yo.",
+      "of": "6a989e92",
+      "at": [
+        "southlake-christian:verdict.holdsUp[1].text"
+      ]
+    },
+    {
+      "t": "Gen yon kalandriye ki plen",
+      "of": "7bd31f8d",
+      "at": [
+        "southlake-christian:verdict.holdsUp[2].label"
+      ]
+    },
+    {
+      "t": "Kalandriye atizay 2026-27 la gen yon mizikal, de sezon konsè, yon galeri atizay ak evalyasyon jij ak yon espektak talan pou tout lekòl la.",
+      "of": "6dcd7a4a",
+      "at": [
+        "southlake-christian:verdict.holdsUp[2].text"
+      ]
+    },
+    {
+      "t": "Elèv ki pi jèn yo ladan l",
+      "of": "ccaed4b6",
+      "at": [
+        "southlake-christian:verdict.holdsUp[3].label"
+      ]
+    },
+    {
+      "t": "Atizay ak mizik se klas chak semèn depi JK, epi klas 7 ak 8 ka fè odisyon pou mizikal la.",
+      "of": "8d966399",
+      "at": [
+        "southlake-christian:verdict.holdsUp[3].text"
+      ]
+    },
+    {
+      "t": "Paran yo sipòte pwogram nan",
+      "of": "30fdd356",
+      "at": [
+        "southlake-christian:verdict.holdsUp[4].label"
+      ]
+    },
+    {
+      "t": "Friends of Fine Arts ranmase sipò epi li bay volontè pou teyat, mizik ak atizay vizyèl.",
+      "of": "a64c58ae",
+      "at": [
+        "southlake-christian:verdict.holdsUp[4].text"
+      ]
+    },
+    {
+      "t": "Nan ki konpetisyon elèv atizay yo antre, epi ki rezilta yo jwenn? Paj Visual Arts la di elèv yo fè konpetisyon men li pa nonmen okenn konkou.",
+      "of": "fdfbd00b",
+      "at": [
+        "southlake-christian:verdict.ask[0]"
+      ]
+    },
+    {
+      "t": "Ki nòt band la ak choir la te resevwa nan dènye evalyasyon jij yo?",
+      "of": "f795a2fb",
+      "at": [
+        "southlake-christian:verdict.ask[1]"
+      ]
+    },
+    {
+      "t": "Èske lekòl la gen plan pou l antre nan Blumey Awards yo ak mizikal li a?",
+      "of": "9424fe7d",
+      "at": [
+        "southlake-christian:verdict.ask[2]"
+      ]
+    },
+    {
+      "t": "Kisa kou Theater la kouvri?",
+      "of": "66150a1d",
+      "at": [
+        "southlake-christian:verdict.ask[3]"
+      ]
+    },
+    {
+      "t": "Konbyen elèv ki te aktè, nan ekip teknik la ak nan òkès la nan dènye mizikal la?",
+      "of": "6c69d4d2",
+      "at": [
+        "southlake-christian:verdict.ask[4]"
+      ]
+    },
+    {
+      "t": "Èske gen yon kou avanse oswa yon kou pòtfolyo pou yon elèv ki vle etidye atizay nan inivèsite?",
+      "of": "91796e0c",
+      "at": [
+        "southlake-christian:verdict.ask[5]"
+      ]
+    },
+    {
+      "t": "Kijan yo chwazi elèv pou Chapel Band, epi ki lè li fè repetisyon?",
+      "of": "40077c8f",
+      "at": [
+        "southlake-christian:verdict.ask[6]"
+      ]
+    },
+    {
       "t": "Mizik jeneral pou chak timoun jiska 4yèm ane, apre sa yon sèl chwa — koral oswa fanfa — ki mennen yon elèv jiska Advanced Band oswa Advanced Choir nan 8yèm.",
       "of": "7313c60e",
       "at": [
@@ -8220,13 +8861,6 @@
       ]
     },
     {
-      "t": "Novanm",
-      "of": "3ea53a3f",
-      "at": [
-        "charlotte-prep:theatre.season[0].season"
-      ]
-    },
-    {
       "t": "Pyès yon sèl ak Middle School",
       "of": "d1342265",
       "at": [
@@ -8238,14 +8872,6 @@
       "of": "8e7d4c4c",
       "at": [
         "charlotte-prep:theatre.season[0].detail"
-      ]
-    },
-    {
-      "t": "Desanm",
-      "of": "662dcc9e",
-      "at": [
-        "charlotte-prep:theatre.season[1].season",
-        "charlotte-prep:visual.exhibits[0].when"
       ]
     },
     {

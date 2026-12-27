@@ -19,6 +19,7 @@
         "carmel-christian:title",
         "hickory-grove-christian:title",
         "gaston-day:title",
+        "southlake-christian:title",
         "trinity-episcopal:title",
         "charlotte-prep:title"
       ],
@@ -45,7 +46,8 @@
         "davidson-day:framing[0].title",
         "carmel-christian:framing[0].title",
         "hickory-grove-christian:framing[0].title",
-        "gaston-day:framing[0].title"
+        "gaston-day:framing[0].title",
+        "southlake-christian:framing[0].title"
       ],
       "t": "অপ্রকাশিত মানেই ঘাটতি নয়।"
     },
@@ -69,7 +71,8 @@
         "covenant-day:framing[1].title",
         "davidson-day:framing[1].title",
         "carmel-christian:framing[1].title",
-        "hickory-grove-christian:framing[1].title"
+        "hickory-grove-christian:framing[1].title",
+        "southlake-christian:framing[1].title"
       ],
       "t": "প্রকাশিত মানেই সাম্প্রতিক নয়।"
     },
@@ -95,7 +98,8 @@
         "davidson-day:framing[2].title",
         "carmel-christian:framing[2].title",
         "hickory-grove-christian:framing[2].title",
-        "gaston-day:framing[2].title"
+        "gaston-day:framing[2].title",
+        "southlake-christian:framing[2].title"
       ],
       "t": "কেবল K–12 সহায়তা।"
     },
@@ -157,6 +161,7 @@
         "charlotte-country-day:sections[0].bands[1].label",
         "cannon:sections[0].bands[1].label",
         "carmel-christian:sections[0].bands[0].label",
+        "southlake-christian:sections[0].bands[1].label",
         "trinity-episcopal:sections[1].bands[0].label",
         "charlotte-prep:sections[0].bands[4].label"
       ],
@@ -231,7 +236,10 @@
         "gaston-day:sections[2].boxes[1].tag",
         "gaston-day:sections[3].boxes[1].tag",
         "gaston-day:sections[4].boxes[1].tag",
-        "gaston-day:sections[5].boxes[0].tag"
+        "gaston-day:sections[5].boxes[0].tag",
+        "southlake-christian:sections[2].boxes[2].tag",
+        "southlake-christian:sections[3].boxes[0].tag",
+        "southlake-christian:sections[4].boxes[0].tag"
       ],
       "t": "প্রকাশিত নয়"
     },
@@ -536,6 +544,7 @@
         "carmel-christian:sections[2].navTitle",
         "hickory-grove-christian:sections[1].navTitle",
         "gaston-day:sections[2].navTitle",
+        "southlake-christian:sections[2].navTitle",
         "trinity-episcopal:sections[2].navTitle",
         "charlotte-prep:sections[2].navTitle"
       ],
@@ -617,7 +626,8 @@
         "cannon:sections[2].timeline[3].when",
         "covenant-day:sections[2].timeline[3].when",
         "davidson-day:sections[2].timeline[3].when",
-        "hickory-grove-christian:sections[1].timeline[2].when"
+        "hickory-grove-christian:sections[1].timeline[2].when",
+        "southlake-christian:sections[2].timeline[6].when"
       ],
       "t": "প্রতি বছর"
     },
@@ -969,7 +979,8 @@
         "davidson-day:sections[4].navTitle",
         "carmel-christian:sections[5].navTitle",
         "hickory-grove-christian:sections[4].navTitle",
-        "gaston-day:sections[5].navTitle"
+        "gaston-day:sections[5].navTitle",
+        "southlake-christian:sections[5].navTitle"
       ],
       "t": "বাকি অর্থ পরিশোধ"
     },
@@ -993,7 +1004,8 @@
         "charlotte-country-day:sections[4].plans[1].figure",
         "cannon:sections[4].plans[0].figure",
         "covenant-day:sections[5].plans[0].figure",
-        "gaston-day:sections[5].plans[0].figure"
+        "gaston-day:sections[5].plans[0].figure",
+        "southlake-christian:sections[5].plans[0].figure"
       ],
       "t": "1×"
     },
@@ -1063,7 +1075,8 @@
       "text": "12×",
       "of": "d6390087",
       "at": [
-        "providence-day:sections[5].plans[3].figure"
+        "providence-day:sections[5].plans[3].figure",
+        "southlake-christian:sections[5].plans[2].figure"
       ],
       "t": "12×"
     },
@@ -1120,7 +1133,8 @@
         "davidson-day:sections[5].navTitle",
         "carmel-christian:sections[6].navTitle",
         "hickory-grove-christian:sections[5].navTitle",
-        "gaston-day:sections[6].navTitle"
+        "gaston-day:sections[6].navTitle",
+        "southlake-christian:sections[6].navTitle"
       ],
       "t": "প্রবণতা ও প্রশ্ন"
     },
@@ -1293,7 +1307,8 @@
         "davidson-day:framing[0].body",
         "carmel-christian:framing[0].body",
         "hickory-grove-christian:framing[0].body",
-        "gaston-day:framing[0].body"
+        "gaston-day:framing[0].body",
+        "southlake-christian:framing[0].body"
       ],
       "t": "\"প্রকাশিত নয়\" মানে কেবল এই যে স্কুল উত্তরটি প্রকাশ করেনি। সহায়তা কর্মসূচিটি ছোট বা অনাগ্রহী, এমন কোনো মন্তব্য এটি কখনোই নয়।"
     },
@@ -1341,7 +1356,8 @@
         "cannon:sections[0].bands[4].label",
         "cannon:sections[3].ranges[2].label",
         "covenant-day:sections[0].bands[3].label",
-        "carmel-christian:sections[0].bands[3].label"
+        "carmel-christian:sections[0].bands[3].label",
+        "southlake-christian:sections[0].bands[5].label"
       ],
       "t": "গ্রেড 9–12"
     },
@@ -1901,7 +1917,8 @@
         "charlotte-latin:sections[5].plans[1].figure",
         "charlotte-country-day:sections[4].plans[2].figure",
         "cannon:sections[4].plans[1].figure",
-        "gaston-day:sections[5].plans[1].figure"
+        "gaston-day:sections[5].plans[1].figure",
+        "southlake-christian:sections[5].plans[1].figure"
       ],
       "t": "2×"
     },
@@ -2193,7 +2210,8 @@
         "covenant-day:sections[0].navTitle",
         "carmel-christian:sections[0].navTitle",
         "hickory-grove-christian:sections[0].navTitle",
-        "gaston-day:sections[0].navTitle"
+        "gaston-day:sections[0].navTitle",
+        "southlake-christian:sections[0].navTitle"
       ],
       "t": "স্তরভিত্তিক টিউশন"
     },
@@ -2290,6 +2308,7 @@
         "davidson-day:sections[1].navTitle",
         "carmel-christian:sections[1].navTitle",
         "gaston-day:sections[1].navTitle",
+        "southlake-christian:sections[1].navTitle",
         "trinity-episcopal:sections[1].navTitle",
         "charlotte-prep:sections[1].navTitle"
       ],
@@ -2303,7 +2322,8 @@
         "covenant-day:sections[1].title",
         "davidson-day:sections[1].title",
         "carmel-christian:sections[1].title",
-        "gaston-day:sections[1].title"
+        "gaston-day:sections[1].title",
+        "southlake-christian:sections[1].title"
       ],
       "t": "ফি ও অতিরিক্ত খরচ"
     },
@@ -3647,6 +3667,7 @@
       "at": [
         "charlotte-country-day:sections[0].bands[2].label",
         "cannon:sections[0].bands[2].label",
+        "southlake-christian:sections[0].bands[2].label",
         "charlotte-prep:sections[0].bands[5].label"
       ],
       "t": "গ্রেড 1–4"
@@ -4096,7 +4117,8 @@
       "text": "10%",
       "of": "5433b6b3",
       "at": [
-        "charlotte-country-day:sections[4].plans[0].figure"
+        "charlotte-country-day:sections[4].plans[0].figure",
+        "southlake-christian:sections[4].plans[1].figure"
       ],
       "t": "10%"
     },
@@ -4766,7 +4788,8 @@
         "davidson-day:framing[2].body",
         "carmel-christian:framing[2].body",
         "hickory-grove-christian:framing[2].body",
-        "gaston-day:framing[2].body"
+        "gaston-day:framing[2].body",
+        "southlake-christian:framing[2].body"
       ],
       "t": "স্কুলে পড়ার সময়কার টিউশন সহায়তা — কলেজের সহায়তা নয়। এটি আর্থিক পরামর্শ নয়।"
     },
@@ -4778,7 +4801,8 @@
         "davidson-day:sections[0].title",
         "carmel-christian:sections[0].title",
         "hickory-grove-christian:sections[0].title",
-        "gaston-day:sections[0].title"
+        "gaston-day:sections[0].title",
+        "southlake-christian:sections[0].title"
       ],
       "t": "গ্রেড অনুযায়ী টিউশন"
     },
@@ -4920,6 +4944,7 @@
         "carmel-christian:sections[2].title",
         "hickory-grove-christian:sections[1].title",
         "gaston-day:sections[2].title",
+        "southlake-christian:sections[2].title",
         "trinity-episcopal:sections[2].title",
         "charlotte-prep:sections[2].title"
       ],
@@ -4946,7 +4971,8 @@
       "of": "30a573d3",
       "at": [
         "covenant-day:sections[2].timeline[1].when",
-        "carmel-christian:sections[2].timeline[1].when"
+        "carmel-christian:sections[2].timeline[1].when",
+        "southlake-christian:sections[2].timeline[1].when"
       ],
       "t": "পূর্বশর্ত"
     },
@@ -5018,7 +5044,8 @@
       "text": "Platform & scope",
       "of": "736758b4",
       "at": [
-        "covenant-day:sections[2].boxes[0].title"
+        "covenant-day:sections[2].boxes[0].title",
+        "southlake-christian:sections[2].boxes[0].title"
       ],
       "t": "প্ল্যাটফর্ম ও পরিসর"
     },
@@ -5046,6 +5073,7 @@
         "carmel-christian:sections[3].navTitle",
         "hickory-grove-christian:sections[2].navTitle",
         "gaston-day:sections[3].navTitle",
+        "southlake-christian:sections[3].navTitle",
         "trinity-episcopal:sections[3].navTitle",
         "charlotte-prep:sections[3].navTitle"
       ],
@@ -5059,6 +5087,7 @@
         "carmel-christian:sections[3].title",
         "hickory-grove-christian:sections[2].title",
         "gaston-day:sections[3].title",
+        "southlake-christian:sections[3].title",
         "trinity-episcopal:sections[3].title",
         "charlotte-prep:sections[3].title"
       ],
@@ -5070,7 +5099,8 @@
       "at": [
         "covenant-day:sections[3].stats[0].value",
         "carmel-christian:sections[3].stats[0].value",
-        "hickory-grove-christian:sections[2].stats[0].value"
+        "hickory-grove-christian:sections[2].stats[0].value",
+        "southlake-christian:sections[3].stats[3].value"
       ],
       "t": "990 নেই"
     },
@@ -5141,7 +5171,8 @@
       "at": [
         "covenant-day:sections[4].navTitle",
         "carmel-christian:sections[4].navTitle",
-        "hickory-grove-christian:sections[3].navTitle"
+        "hickory-grove-christian:sections[3].navTitle",
+        "southlake-christian:sections[4].navTitle"
       ],
       "t": "ছাড় ও রাজ্য সহায়তা"
     },
@@ -5151,7 +5182,8 @@
       "at": [
         "covenant-day:sections[4].title",
         "carmel-christian:sections[4].title",
-        "hickory-grove-christian:sections[3].title"
+        "hickory-grove-christian:sections[3].title",
+        "southlake-christian:sections[4].title"
       ],
       "t": "মেধা, ছাড় ও রাজ্য বৃত্তি"
     },
@@ -5160,7 +5192,8 @@
       "of": "6b98e954",
       "at": [
         "covenant-day:sections[4].tag",
-        "carmel-christian:sections[4].tag"
+        "carmel-christian:sections[4].tag",
+        "southlake-christian:sections[4].tag"
       ],
       "t": "স্কুলের সব সহায়তা প্রয়োজন-ভিত্তিক"
     },
@@ -5210,7 +5243,8 @@
       "of": "35e678d6",
       "at": [
         "covenant-day:sections[4].plans[2].figure",
-        "carmel-christian:sections[4].plans[2].figure"
+        "carmel-christian:sections[4].plans[2].figure",
+        "southlake-christian:sections[4].plans[2].figure"
       ],
       "t": "NC"
     },
@@ -5218,7 +5252,8 @@
       "text": "Opportunity Scholarship + ESA+",
       "of": "755390d9",
       "at": [
-        "covenant-day:sections[4].plans[2].label"
+        "covenant-day:sections[4].plans[2].label",
+        "southlake-christian:sections[4].plans[2].label"
       ],
       "t": "Opportunity Scholarship + ESA+"
     },
@@ -5245,7 +5280,8 @@
         "covenant-day:sections[5].title",
         "davidson-day:sections[4].title",
         "carmel-christian:sections[5].title",
-        "hickory-grove-christian:sections[4].title"
+        "hickory-grove-christian:sections[4].title",
+        "southlake-christian:sections[5].title"
       ],
       "t": "কিস্তি পরিকল্পনা ও চুক্তির শর্ত"
     },
@@ -5361,7 +5397,8 @@
         "covenant-day:sections[6].title",
         "carmel-christian:sections[6].title",
         "hickory-grove-christian:sections[5].title",
-        "gaston-day:sections[6].title"
+        "gaston-day:sections[6].title",
+        "southlake-christian:sections[6].title"
       ],
       "t": "প্রবণতা, এবং কী জিজ্ঞেস করবেন"
     },
@@ -5404,7 +5441,8 @@
         "covenant-day:sections[6].questionsTitle",
         "carmel-christian:sections[6].questionsTitle",
         "hickory-grove-christian:sections[5].questionsTitle",
-        "gaston-day:sections[6].questionsTitle"
+        "gaston-day:sections[6].questionsTitle",
+        "southlake-christian:sections[6].questionsTitle"
       ],
       "t": "স্কুলকে যেসব প্রশ্ন করবেন"
     },
@@ -6045,7 +6083,8 @@
       "text": "Published tuition by grade band, 2026–27",
       "of": "87f63d8c",
       "at": [
-        "carmel-christian:sections[0].figureCaption"
+        "carmel-christian:sections[0].figureCaption",
+        "southlake-christian:sections[0].figureCaption"
       ],
       "t": "গ্রেড ব্যান্ড অনুযায়ী প্রকাশিত tuition, 2026–27"
     },
@@ -6362,7 +6401,8 @@
       "of": "238bfedf",
       "at": [
         "carmel-christian:sections[6].stats[1].value",
-        "hickory-grove-christian:sections[5].stats[1].value"
+        "hickory-grove-christian:sections[5].stats[1].value",
+        "southlake-christian:sections[6].stats[1].value"
       ],
       "t": "1 বছর"
     },
@@ -7467,6 +7507,744 @@
       "t": "চলমান শেষ দিন ও অগাস্টে অর্থ ফুরানোর সতর্কতা মাথায় রাখলে, একটি পরিবারের বাস্তবে কোন তারিখের মধ্যে আবেদন করা উচিত?"
     },
     {
+      "text": "2026–27 school year · figures as of 27 Dec 2026",
+      "of": "b27ee72c",
+      "at": [
+        "southlake-christian:meta"
+      ],
+      "t": "2026–27 শিক্ষাবর্ষ · 27 ডিসেম্বর 2026 পর্যন্ত হালনাগাদ তথ্য"
+    },
+    {
+      "text": "Tuition and payment terms are for 2026–27. The school says it shares the next year’s tuition in January. The aid dates are for the 2027–28 school year.",
+      "of": "64c119bb",
+      "at": [
+        "southlake-christian:framing[1].body"
+      ],
+      "t": "টিউশন ও পরিশোধের শর্তগুলো 2026–27-এর। স্কুল বলে, পরের বছরের টিউশন তারা জানুয়ারিতে জানায়। সহায়তার তারিখগুলো 2027–28 শিক্ষাবর্ষের।"
+    },
+    {
+      "text": "Junior Kindergarten",
+      "of": "5ee6535c",
+      "at": [
+        "southlake-christian:sections[0].bands[0].label"
+      ],
+      "t": "Junior Kindergarten"
+    },
+    {
+      "text": "Grades 5–6",
+      "of": "fdea2953",
+      "at": [
+        "southlake-christian:sections[0].bands[3].label"
+      ],
+      "t": "গ্রেড 5–6"
+    },
+    {
+      "text": "Grades 7–8",
+      "of": "2626c26b",
+      "at": [
+        "southlake-christian:sections[0].bands[4].label"
+      ],
+      "t": "গ্রেড 7–8"
+    },
+    {
+      "text": "Six bands run from junior kindergarten through grade 12, a $6,000 spread. The Middle School is grades 5–8, so it crosses two bands: grades 5–6 and grades 7–8.",
+      "of": "712fce26",
+      "at": [
+        "southlake-christian:sections[0].figureNote"
+      ],
+      "t": "Junior Kindergarten থেকে গ্রেড 12 পর্যন্ত ছয়টি ব্যান্ড আছে, সবচেয়ে কম ও সবচেয়ে বেশির মধ্যে ব্যবধান $6,000। Middle School হলো গ্রেড 5–8, তাই এটি দুটি ব্যান্ডে পড়ে: গ্রেড 5–6 ও গ্রেড 7–8।"
+    },
+    {
+      "text": "The school says tuition does not cover uniforms, lunch, bus transportation, after-school care, athletic team fees, certain school supplies or trips.",
+      "of": "dd74ddc8",
+      "at": [
+        "southlake-christian:sections[0].figureNote2"
+      ],
+      "t": "স্কুল বলে, টিউশনের মধ্যে ইউনিফর্ম, দুপুরের খাবার, বাস, স্কুলের পরের দেখাশোনা, খেলার দলের ফি, কিছু স্কুল-সামগ্রী বা ভ্রমণ ধরা নেই।"
+    },
+    {
+      "text": "What sits outside tuition",
+      "of": "bc1a331f",
+      "at": [
+        "southlake-christian:sections[1].componentsTitle",
+        "trinity-episcopal:sections[1].componentsTitle",
+        "charlotte-prep:sections[1].componentsTitle"
+      ],
+      "t": "টিউশনের বাইরে যা যা পড়ে"
+    },
+    {
+      "text": "Application fee · $100, not refundable",
+      "of": "53c95782",
+      "at": [
+        "southlake-christian:sections[1].components[0].label"
+      ],
+      "t": "আবেদন ফি · $100, অফেরতযোগ্য"
+    },
+    {
+      "text": "Enrollment fee, new student · $500, not refundable",
+      "of": "066681cf",
+      "at": [
+        "southlake-christian:sections[1].components[1].label"
+      ],
+      "t": "ভর্তি ফি, নতুন শিক্ষার্থী · $500, অফেরতযোগ্য"
+    },
+    {
+      "text": "Enrollment fee, returning student · $500, then $600, then $700",
+      "of": "4dfe9767",
+      "at": [
+        "southlake-christian:sections[1].components[2].label"
+      ],
+      "t": "ভর্তি ফি, পুরোনো শিক্ষার্থী · $500, তারপর $600, তারপর $700"
+    },
+    {
+      "text": "Bus · $1,200 round trip, $900 one way or $20 a day",
+      "of": "1f282522",
+      "at": [
+        "southlake-christian:sections[1].components[3].label"
+      ],
+      "t": "বাস · যাওয়া-আসা $1,200, একমুখী $900 বা দিনে $20"
+    },
+    {
+      "text": "After School Care (JK–6) · $10 an hour or $20 a day",
+      "of": "59fc1a58",
+      "at": [
+        "southlake-christian:sections[1].components[4].label"
+      ],
+      "t": "After School Care (JK–6) · ঘণ্টায় $10 বা দিনে $20"
+    },
+    {
+      "text": "Lunch · $0 to $8.00 a day",
+      "of": "cb76da84",
+      "at": [
+        "southlake-christian:sections[1].components[5].label"
+      ],
+      "t": "দুপুরের খাবার · দিনে $0 থেকে $8.00"
+    },
+    {
+      "text": "School events · $5 to $75 each",
+      "of": "0497f7b8",
+      "at": [
+        "southlake-christian:sections[1].components[6].label"
+      ],
+      "t": "স্কুলের অনুষ্ঠান · প্রতিটি $5 থেকে $75"
+    },
+    {
+      "text": "Academic Development Center · $2,700 to $5,800 a year, by program",
+      "of": "5ff7e0bd",
+      "at": [
+        "southlake-christian:sections[1].components[7].label"
+      ],
+      "t": "Academic Development Center · বছরে $2,700 থেকে $5,800, কর্মসূচি অনুযায়ী"
+    },
+    {
+      "text": "Returned payment · $35",
+      "of": "acdb78e9",
+      "at": [
+        "southlake-christian:sections[1].components[8].label"
+      ],
+      "t": "ফেরত আসা পেমেন্ট · $35"
+    },
+    {
+      "text": "Tutoring · based on needs",
+      "of": "ec1a86c5",
+      "at": [
+        "southlake-christian:sections[1].components[9].label"
+      ],
+      "t": "টিউটরিং · প্রয়োজন অনুযায়ী"
+    },
+    {
+      "text": "Uniforms (required) · Lands’ End, the school store or the uniform exchange",
+      "of": "22d8c020",
+      "at": [
+        "southlake-christian:sections[1].components[10].label"
+      ],
+      "t": "ইউনিফর্ম (বাধ্যতামূলক) · Lands’ End, স্কুলের দোকান বা ইউনিফর্ম বিনিময়ের ব্যবস্থা"
+    },
+    {
+      "text": "School supplies · vary by grade",
+      "of": "ff297f8f",
+      "at": [
+        "southlake-christian:sections[1].components[11].label"
+      ],
+      "t": "স্কুল-সামগ্রী · গ্রেড অনুযায়ী আলাদা"
+    },
+    {
+      "text": "Middle and Upper School athletics · team fees and accessories",
+      "of": "c5d02f22",
+      "at": [
+        "southlake-christian:sections[1].components[12].label"
+      ],
+      "t": "Middle School ও Upper School-এর খেলাধুলা · দলের ফি ও আনুষঙ্গিক জিনিস"
+    },
+    {
+      "text": "Trips · by destination",
+      "of": "8e65d137",
+      "at": [
+        "southlake-christian:sections[1].components[13].label"
+      ],
+      "t": "ভ্রমণ · গন্তব্য অনুযায়ী"
+    },
+    {
+      "text": "Summer camps · priced per camp",
+      "of": "7969e942",
+      "at": [
+        "southlake-christian:sections[1].components[14].label"
+      ],
+      "t": "গ্রীষ্মকালীন ক্যাম্প · একেক ক্যাম্পের একেক দাম"
+    },
+    {
+      "text": "FACTS aid application · a small fee",
+      "of": "62ccb951",
+      "at": [
+        "southlake-christian:sections[1].components[15].label"
+      ],
+      "t": "FACTS সহায়তা আবেদন · সামান্য একটি ফি"
+    },
+    {
+      "text": "The school’s tuition page lists these costs and gives a range for some. The bus fares are from its Transportation page, and the after-school rates are from its 2026–27 New Family Guide. The Academic Development Center’s range is from that center’s own 2026–27 fee schedule. Optional trips for competitions are extra.",
+      "of": "99fa511b",
+      "at": [
+        "southlake-christian:sections[1].componentsNote"
+      ],
+      "t": "স্কুলের টিউশনের পাতায় এসব খরচের তালিকা আছে, কয়েকটির জন্য দেওয়া আছে একটি পরিসর। বাসভাড়া নেওয়া হয়েছে এর Transportation পাতা থেকে, আর স্কুলের পরের দেখাশোনার হার 2026–27 New Family Guide থেকে। Academic Development Center-এর পরিসরটি ওই কেন্দ্রের নিজের 2026–27 ফি তালিকার। প্রতিযোগিতার জন্য ঐচ্ছিক ভ্রমণের খরচ আলাদা।"
+    },
+    {
+      "text": "Two figures for the bus",
+      "of": "396336b2",
+      "at": [
+        "southlake-christian:sections[1].boxes[0].title"
+      ],
+      "t": "বাসের জন্য দুটি অঙ্ক"
+    },
+    {
+      "text": "The tuition page lists Bus Service at $0 to $1,100. The Transportation page gives 2026–27 fares of **$1,200** for a round trip and **$900** one way. Daily riders pay $20 a day, after a $200 deposit. Ask the Business Office which figure applies to your family.",
+      "of": "b8daafc3",
+      "at": [
+        "southlake-christian:sections[1].boxes[0].body"
+      ],
+      "t": "টিউশনের পাতায় Bus Service-এর খরচ $0 থেকে $1,100 লেখা আছে। Transportation পাতা 2026–27-এর ভাড়া দেয় যাওয়া-আসা **$1,200** ও একমুখী **$900**। দৈনিক যাত্রীরা $200 জমা দেওয়ার পর দিনে $20 দেয়। আপনার পরিবারের জন্য কোন অঙ্কটি প্রযোজ্য, Business Office-কে জিজ্ঞেস করুন।"
+    },
+    {
+      "text": "The returning-family fee rises in the spring",
+      "of": "af25b61e",
+      "at": [
+        "southlake-christian:sections[1].boxes[1].title"
+      ],
+      "t": "পুরোনো পরিবারের ফি বসন্তে বাড়ে"
+    },
+    {
+      "text": "A returning family pays **$500** at first, then $600, then **$700 from April 1**. The tuition page raises it to $600 on March 1, and the tuition contract says March 16. If the fee is not paid by March 2, the school may cancel a child’s continuous enrollment and offer the seat to a wait-listed student.",
+      "of": "21cc9697",
+      "at": [
+        "southlake-christian:sections[1].boxes[1].body"
+      ],
+      "t": "পুরোনো পরিবার শুরুতে দেয় **$500**, তারপর $600, তারপর **1 এপ্রিল থেকে $700**। টিউশনের পাতা অনুযায়ী ফি $600 হয় 1 মার্চ, আর টিউশন চুক্তি বলে 16 মার্চ। 2 মার্চের মধ্যে ফি না দিলে স্কুল সন্তানের চলমান ভর্তি বাতিল করতে পারে এবং আসনটি অপেক্ষমাণ তালিকার কোনো শিক্ষার্থীকে দিতে পারে।"
+    },
+    {
+      "text": "After-school care has a second figure too",
+      "of": "17f41f30",
+      "at": [
+        "southlake-christian:sections[1].boxes[2].title"
+      ],
+      "t": "স্কুলের পরের দেখাশোনারও আরেকটি অঙ্ক আছে"
+    },
+    {
+      "text": "The tuition page lists the After School Program at $0 to $420 and does not say what period that covers. The care program’s own page prices it by enrollment plan, on a form in the Family Portal.",
+      "of": "3232a38f",
+      "at": [
+        "southlake-christian:sections[1].boxes[2].body"
+      ],
+      "t": "টিউশনের পাতায় After School Program-এর খরচ $0 থেকে $420 লেখা আছে, কিন্তু তা কোন সময়কালের জন্য, সেটি বলা নেই। দেখাশোনার কর্মসূচির নিজের পাতা এনরোলমেন্ট প্ল্যান ধরে দাম ঠিক করে, যা থাকে Family Portal-এর একটি ফর্মে।"
+    },
+    {
+      "text": "Dec 4, 2026",
+      "of": "f52816b5",
+      "at": [
+        "southlake-christian:sections[2].timeline[0].when"
+      ],
+      "t": "4 ডিসেম্বর 2026"
+    },
+    {
+      "text": "Financial aid opens for currently enrolled families, for the 2027–28 school year",
+      "of": "8f693bbe",
+      "at": [
+        "southlake-christian:sections[2].timeline[0].detail"
+      ],
+      "t": "এখন যেসব পরিবারের সন্তান এই স্কুলে পড়ে, তাদের জন্য 2027–28 শিক্ষাবর্ষের আর্থিক সহায়তার আবেদন শুরু হয়"
+    },
+    {
+      "text": "Every family must **apply for the NC Opportunity Scholarship** to be considered for the school’s aid",
+      "of": "60199dbf",
+      "at": [
+        "southlake-christian:sections[2].timeline[1].detail"
+      ],
+      "t": "স্কুলের সহায়তার জন্য বিবেচিত হতে প্রতিটি পরিবারকে অবশ্যই **NC Opportunity Scholarship-এর জন্য আবেদন করতে হবে**"
+    },
+    {
+      "text": "After applying",
+      "of": "4070c1b3",
+      "at": [
+        "southlake-christian:sections[2].timeline[2].when"
+      ],
+      "t": "আবেদনের পরে"
+    },
+    {
+      "text": "A new family can send an aid application only once its SouthLake Christian application is complete",
+      "of": "68b5b7a0",
+      "at": [
+        "southlake-christian:sections[2].timeline[2].detail"
+      ],
+      "t": "নতুন পরিবার সহায়তার আবেদন পাঠাতে পারে কেবল SouthLake Christian-এ তাদের ভর্তির আবেদন সম্পূর্ণ হওয়ার পর"
+    },
+    {
+      "text": "By Jan 20, 2027",
+      "of": "17a7e434",
+      "at": [
+        "southlake-christian:sections[2].timeline[3].when"
+      ],
+      "t": "20 জানুয়ারি 2027-এর মধ্যে"
+    },
+    {
+      "text": "The school asks for aid applications, through **FACTS**, by this date",
+      "of": "fc669039",
+      "at": [
+        "southlake-christian:sections[2].timeline[3].detail"
+      ],
+      "t": "স্কুল এই তারিখের মধ্যে **FACTS**-এর মাধ্যমে সহায়তার আবেদন চায়"
+    },
+    {
+      "text": "Feb 1, 2027",
+      "of": "ae987fd4",
+      "at": [
+        "southlake-christian:sections[2].timeline[4].when"
+      ],
+      "t": "1 ফেব্রুয়ারি 2027"
+    },
+    {
+      "text": "The state’s Opportunity Scholarship application opens for 2027–28",
+      "of": "53803374",
+      "at": [
+        "southlake-christian:sections[2].timeline[4].detail"
+      ],
+      "t": "রাজ্যের Opportunity Scholarship-এর 2027–28-এর আবেদন শুরু হয়"
+    },
+    {
+      "text": "By Mar 15",
+      "of": "fe179b7e",
+      "at": [
+        "southlake-christian:sections[2].timeline[5].when"
+      ],
+      "t": "15 মার্চের মধ্যে"
+    },
+    {
+      "text": "The first round of aid decisions is released. Later applications are reviewed as funds remain",
+      "of": "ff5f842d",
+      "at": [
+        "southlake-christian:sections[2].timeline[5].detail"
+      ],
+      "t": "সহায়তার প্রথম দফার সিদ্ধান্ত জানানো হয়। পরে আসা আবেদন তহবিল থাকা পর্যন্ত বিবেচনা করা হয়"
+    },
+    {
+      "text": "A family that received aid before must apply again",
+      "of": "e2b67716",
+      "at": [
+        "southlake-christian:sections[2].timeline[6].detail"
+      ],
+      "t": "আগে সহায়তা পাওয়া পরিবারকেও আবার আবেদন করতে হবে"
+    },
+    {
+      "text": "Aid is **need-based**. **FACTS** reviews each family’s income and expenses and sends a recommendation to the school’s Financial Aid Committee. The handbook says there is a small fee to apply, paid to FACTS. The largest award a family may receive is **70%**. Awards may shrink as classes fill, and once a grade is full the school gives no more aid for it. Contact: the Business Office, 704-949-2221, businessoffice@southlakechristian.org.",
+      "of": "7d84aaeb",
+      "at": [
+        "southlake-christian:sections[2].boxes[0].body"
+      ],
+      "t": "সহায়তা **প্রয়োজনভিত্তিক**। **FACTS** প্রতিটি পরিবারের আয় ও ব্যয় পর্যালোচনা করে স্কুলের Financial Aid Committee-কে একটি সুপারিশ পাঠায়। হ্যান্ডবুক বলে, আবেদন করতে সামান্য একটি ফি লাগে, যা FACTS-কে দিতে হয়। একটি পরিবার সর্বোচ্চ **70%** সহায়তা পেতে পারে। ক্লাস ভরে আসার সঙ্গে সঙ্গে সহায়তার পরিমাণ কমতে পারে, আর কোনো গ্রেড পূর্ণ হয়ে গেলে স্কুল সেই গ্রেডের জন্য আর সহায়তা দেয় না। যোগাযোগ: Business Office, 704-949-2221, businessoffice@southlakechristian.org।"
+    },
+    {
+      "text": "TWO DEADLINES",
+      "of": "9d80fdb4",
+      "at": [
+        "southlake-christian:sections[2].boxes[1].tag"
+      ],
+      "t": "দুটি সময়সীমা"
+    },
+    {
+      "text": "The school’s aid page asks for applications by **January 20, 2027**. Its 2026–27 handbook says the deadline to apply and send every document is **August 1**. Ask the Business Office which date applies to you. Either way, the handbook says it helps to apply early.",
+      "of": "d7561147",
+      "at": [
+        "southlake-christian:sections[2].boxes[1].body"
+      ],
+      "t": "স্কুলের সহায়তার পাতা আবেদন চায় **20 জানুয়ারি 2027**-এর মধ্যে। এর 2026–27 হ্যান্ডবুক বলে, আবেদন করার ও সব কাগজপত্র পাঠানোর শেষ তারিখ **1 আগস্ট**। আপনার জন্য কোন তারিখটি প্রযোজ্য, Business Office-কে জিজ্ঞেস করুন। তারিখ যেটিই হোক, হ্যান্ডবুক বলে আগে আবেদন করলে সুবিধা হয়।"
+    },
+    {
+      "text": "The school does not publish an appeals process or the amount of the FACTS fee.",
+      "of": "9118658c",
+      "at": [
+        "southlake-christian:sections[2].boxes[2].body"
+      ],
+      "t": "স্কুল আপিলের কোনো প্রক্রিয়া বা FACTS ফি-র পরিমাণ প্রকাশ করে না।"
+    },
+    {
+      "text": "nearly 10%",
+      "of": "ae1924e4",
+      "at": [
+        "southlake-christian:sections[3].stats[0].value"
+      ],
+      "t": "প্রায় 10%"
+    },
+    {
+      "text": "of students receiving aid, 2025–26",
+      "of": "b9b96894",
+      "at": [
+        "southlake-christian:sections[3].stats[0].label"
+      ],
+      "t": "শিক্ষার্থী সহায়তা পাচ্ছে, 2025–26"
+    },
+    {
+      "text": "of families qualify for aid, on average",
+      "of": "64c815c8",
+      "at": [
+        "southlake-christian:sections[3].stats[1].label"
+      ],
+      "t": "পরিবার গড়ে সহায়তার যোগ্য হয়"
+    },
+    {
+      "text": "the largest award a family may receive",
+      "of": "4f821b36",
+      "at": [
+        "southlake-christian:sections[3].stats[2].label"
+      ],
+      "t": "একটি পরিবার সর্বোচ্চ যতটা সহায়তা পেতে পারে"
+    },
+    {
+      "text": "a religious organization, not required to file",
+      "of": "9a180c5d",
+      "at": [
+        "southlake-christian:sections[3].stats[3].label"
+      ],
+      "t": "একটি ধর্মীয় সংগঠন, দাখিল করা বাধ্যতামূলক নয়"
+    },
+    {
+      "text": "The two shares count different things. The school’s 2025–26 profile says nearly 10% of students were receiving aid that year. Its 2026–27 handbook says about 20% of families qualify, on average. A third document, the Upper School Quick Facts sheet, says 14% of students received financial assistance in 2025–26.",
+      "of": "fbcd06a5",
+      "at": [
+        "southlake-christian:sections[3].figureNote"
+      ],
+      "t": "অংশ দুটি আলাদা জিনিস গোনে। স্কুলের 2025–26 প্রোফাইল বলে, সে বছর প্রায় 10% শিক্ষার্থী সহায়তা পাচ্ছিল। এর 2026–27 হ্যান্ডবুক বলে, গড়ে প্রায় 20% পরিবার যোগ্য হয়। তৃতীয় একটি নথি, Upper School Quick Facts তথ্যপত্র, বলে 2025–26-এ 14% শিক্ষার্থী আর্থিক সহায়তা পেয়েছে।"
+    },
+    {
+      "text": "The school does not publish its total aid budget, an average award or a median award.",
+      "of": "3a5f9b34",
+      "at": [
+        "southlake-christian:sections[3].boxes[0].body"
+      ],
+      "t": "স্কুল তার সহায়তার মোট বাজেট, গড় সহায়তা বা মধ্যক (median) সহায়তা প্রকাশ করে না।"
+    },
+    {
+      "text": "NO TAX FILING TO CHECK",
+      "of": "39422bb9",
+      "at": [
+        "southlake-christian:sections[3].boxes[1].tag"
+      ],
+      "t": "দেখে নেওয়ার মতো কোনো কর-নথি নেই"
+    },
+    {
+      "text": "When a school files a Form 990, a parent can check its aid totals there. The IRS lists SouthLake Christian Academy as a **religious organization that is not required to file** one (EIN 37-2081154). So there is no filing to check. For aid totals, ask the school.",
+      "of": "bc940850",
+      "at": [
+        "southlake-christian:sections[3].boxes[1].body"
+      ],
+      "t": "কোনো স্কুল Form 990 দাখিল করলে অভিভাবক সেখানে তার সহায়তার মোট অঙ্ক দেখে নিতে পারেন। IRS-এর তালিকায় SouthLake Christian Academy এমন একটি **ধর্মীয় সংগঠন, যার এটি দাখিল করা বাধ্যতামূলক নয়** (EIN 37-2081154)। তাই দেখে নেওয়ার মতো কোনো দাখিল নেই। সহায়তার মোট অঙ্ক জানতে স্কুলকে জিজ্ঞেস করুন।"
+    },
+    {
+      "text": "2%",
+      "of": "98f2aad0",
+      "at": [
+        "southlake-christian:sections[4].plans[0].figure"
+      ],
+      "t": "2%"
+    },
+    {
+      "text": "Paid-in-full discount",
+      "of": "0d78b6bc",
+      "at": [
+        "southlake-christian:sections[4].plans[0].label"
+      ],
+      "t": "পুরোটা একসঙ্গে পরিশোধের ছাড়"
+    },
+    {
+      "text": "Off **tuition only**, when the year’s tuition is paid in full by May 15.",
+      "of": "d0ca1d8a",
+      "at": [
+        "southlake-christian:sections[4].plans[0].detail"
+      ],
+      "t": "15 মে-র মধ্যে পুরো বছরের টিউশন পরিশোধ করলে **শুধু টিউশনে** ছাড়।"
+    },
+    {
+      "text": "Sibling discount on after-school care",
+      "of": "dd21cbf7",
+      "at": [
+        "southlake-christian:sections[4].plans[1].label"
+      ],
+      "t": "স্কুলের পরের দেখাশোনায় ভাইবোন ছাড়"
+    },
+    {
+      "text": "For all after care programs. The school publishes no sibling discount on tuition.",
+      "of": "e2e31186",
+      "at": [
+        "southlake-christian:sections[4].plans[1].detail"
+      ],
+      "t": "স্কুলের পরের দেখাশোনার সব কর্মসূচির জন্য। টিউশনে ভাইবোনের কোনো ছাড় স্কুল প্রকাশ করে না।"
+    },
+    {
+      "text": "The school takes part in both state programs. Applying for the Opportunity Scholarship is a **required first step** for the school’s own aid. ESA+ helps families of students with disabilities pay qualified expenses.",
+      "of": "a189a8b4",
+      "at": [
+        "southlake-christian:sections[4].plans[2].detail"
+      ],
+      "t": "স্কুল রাজ্যের দুটি কর্মসূচিতেই অংশ নেয়। স্কুলের নিজের সহায়তা পেতে Opportunity Scholarship-এর জন্য আবেদন করা **বাধ্যতামূলক প্রথম ধাপ**। ESA+ প্রতিবন্ধিতা আছে এমন শিক্ষার্থীদের পরিবারকে অনুমোদিত খরচ মেটাতে সাহায্য করে।"
+    },
+    {
+      "text": "$1,700",
+      "of": "98188b23",
+      "at": [
+        "southlake-christian:sections[4].plans[3].figure"
+      ],
+      "t": "$1,700"
+    },
+    {
+      "text": "Federal tax-credit scholarships",
+      "of": "a67675d4",
+      "at": [
+        "southlake-christian:sections[4].plans[3].label"
+      ],
+      "t": "ফেডারেল কর-ক্রেডিটের বৃত্তি"
+    },
+    {
+      "text": "New in 2027. The school says a federal program lets a taxpayer redirect up to $1,700 of federal taxes owed toward K–12 scholarships, or $3,400 for a married couple filing jointly. It says families may be eligible to receive them.",
+      "of": "0036b616",
+      "at": [
+        "southlake-christian:sections[4].plans[3].detail"
+      ],
+      "t": "2027-এ নতুন। স্কুল বলে, একটি ফেডারেল কর্মসূচিতে একজন করদাতা তাঁর দেয় ফেডারেল করের সর্বোচ্চ $1,700 K–12 বৃত্তির দিকে সরিয়ে দিতে পারেন, আর যৌথভাবে রিটার্ন দেওয়া বিবাহিত দম্পতি $3,400। স্কুল বলে, পরিবারগুলো এসব বৃত্তি পাওয়ার যোগ্য হতে পারে।"
+    },
+    {
+      "text": "The school lists no merit scholarship for enrolled students. It publishes no multi-child, church-member or employee discount on tuition.",
+      "of": "d5ed7971",
+      "at": [
+        "southlake-christian:sections[4].boxes[0].body"
+      ],
+      "t": "বর্তমান শিক্ষার্থীদের জন্য কোনো মেধাবৃত্তির কথা স্কুল উল্লেখ করে না। একাধিক সন্তান, গির্জার সদস্য বা কর্মীদের জন্য টিউশনে কোনো ছাড়ও প্রকাশ করে না।"
+    },
+    {
+      "text": "One payment",
+      "of": "fd79a629",
+      "at": [
+        "southlake-christian:sections[5].plans[0].label"
+      ],
+      "t": "এক কিস্তি"
+    },
+    {
+      "text": "Billed in April and paid in full by **May 15**, with **2% off tuition**. For 2026–27 that date was May 15, 2026.",
+      "of": "8a40669b",
+      "at": [
+        "southlake-christian:sections[5].plans[0].detail"
+      ],
+      "t": "এপ্রিলে বিল হয় এবং **15 মে**-র মধ্যে পুরোটা পরিশোধ করতে হয়, সঙ্গে **টিউশনে 2% ছাড়**। 2026–27-এর জন্য তারিখটি ছিল 15 মে 2026।"
+    },
+    {
+      "text": "Two payments",
+      "of": "930fb304",
+      "at": [
+        "southlake-christian:sections[5].plans[1].label"
+      ],
+      "t": "দুই কিস্তি"
+    },
+    {
+      "text": "Half is due by **June** and half by **December**.",
+      "of": "4ab7219d",
+      "at": [
+        "southlake-christian:sections[5].plans[1].detail"
+      ],
+      "t": "অর্ধেক দিতে হয় **জুনের** মধ্যে আর অর্ধেক **ডিসেম্বরের** মধ্যে।"
+    },
+    {
+      "text": "Twelve payments",
+      "of": "75bea0c3",
+      "at": [
+        "southlake-christian:sections[5].plans[2].label"
+      ],
+      "t": "বারো কিস্তি"
+    },
+    {
+      "text": "Automatic monthly payments through FACTS, from **June through May**.",
+      "of": "f5e99760",
+      "at": [
+        "southlake-christian:sections[5].plans[2].detail"
+      ],
+      "t": "FACTS-এর মাধ্যমে স্বয়ংক্রিয় মাসিক পরিশোধ, **জুন থেকে মে** পর্যন্ত।"
+    },
+    {
+      "text": "Apr 1",
+      "of": "686369e5",
+      "at": [
+        "southlake-christian:sections[5].plans[3].figure"
+      ],
+      "t": "1 এপ্রিল"
+    },
+    {
+      "text": "Commitment date",
+      "of": "75ac98d4",
+      "at": [
+        "southlake-christian:sections[5].plans[3].label"
+      ],
+      "t": "দায়বদ্ধতার তারিখ"
+    },
+    {
+      "text": "From April 1 a family owes tuition even if the child leaves. The share owed starts at **20%** and rises 10 points on the first of each month. It reaches **100% on December 1**, and there is no adjustment after that.",
+      "of": "2a96460f",
+      "at": [
+        "southlake-christian:sections[5].plans[3].detail"
+      ],
+      "t": "1 এপ্রিল থেকে সন্তান স্কুল ছেড়ে গেলেও পরিবারকে টিউশন দিতে হয়। দেয় অংশ শুরু হয় **20%** থেকে, আর প্রতি মাসের প্রথম দিনে 10 শতাংশ-পয়েন্ট করে বাড়ে। **1 ডিসেম্বরে তা 100%**-এ পৌঁছায়, এরপর আর কোনো সমন্বয় হয় না।"
+    },
+    {
+      "text": "Late accounts",
+      "of": "15781eff",
+      "at": [
+        "southlake-christian:sections[5].boxes[0].title"
+      ],
+      "t": "বকেয়া অ্যাকাউন্ট"
+    },
+    {
+      "text": "When an account is behind, the school suspends re-enrollment, report cards and transcripts. It may block FACTS access after 60 days and remove a student from class after 90 days. All tuition owed is due in full when a family gives notice of withdrawal. A returned check or payment costs $35.",
+      "of": "d04cb654",
+      "at": [
+        "southlake-christian:sections[5].boxes[0].body"
+      ],
+      "t": "কোনো অ্যাকাউন্টে বকেয়া পড়লে স্কুল পুনঃভর্তি, রিপোর্ট কার্ড ও ট্রান্সক্রিপ্ট স্থগিত রাখে। 60 দিন পর FACTS-এ ঢোকা বন্ধ করে দিতে পারে, আর 90 দিন পর শিক্ষার্থীকে ক্লাস থেকে সরিয়ে দিতে পারে। পরিবার নাম প্রত্যাহারের নোটিস দিলে দেয় সব টিউশন পুরোটাই তখন পরিশোধ করতে হয়। চেক বা পেমেন্ট ফেরত এলে খরচ $35।"
+    },
+    {
+      "text": "Enrollment fees stand apart",
+      "of": "7eb278cc",
+      "at": [
+        "southlake-christian:sections[5].boxes[1].title"
+      ],
+      "t": "ভর্তি ফি আলাদা"
+    },
+    {
+      "text": "The tuition contract says enrollment fees must be paid in full and cannot be rolled into a payment plan. The tuition page says qualifying families may pay them in installments. Ask the Business Office which applies to you.",
+      "of": "5bfc434e",
+      "at": [
+        "southlake-christian:sections[5].boxes[1].body"
+      ],
+      "t": "টিউশন চুক্তি বলে, ভর্তি ফি পুরোটা একবারে দিতে হবে এবং তা কিস্তির পরিকল্পনায় জুড়ে দেওয়া যাবে না। টিউশনের পাতা বলে, যোগ্য পরিবার এটি কিস্তিতে দিতে পারে। আপনার জন্য কোনটি প্রযোজ্য, Business Office-কে জিজ্ঞেস করুন।"
+    },
+    {
+      "text": "top band, grades 9–12",
+      "of": "c032e79e",
+      "at": [
+        "southlake-christian:sections[6].stats[0].label"
+      ],
+      "t": "সর্বোচ্চ ব্যান্ড, গ্রেড 9–12"
+    },
+    {
+      "text": "of published rates (2026–27)",
+      "of": "b932e3ee",
+      "at": [
+        "southlake-christian:sections[6].stats[1].label"
+      ],
+      "t": "প্রকাশিত হারের (2026–27)"
+    },
+    {
+      "text": "January",
+      "of": "9d2cfb7d",
+      "at": [
+        "southlake-christian:sections[6].stats[2].value"
+      ],
+      "t": "জানুয়ারি"
+    },
+    {
+      "text": "when the school shares the next year’s tuition",
+      "of": "868457fb",
+      "at": [
+        "southlake-christian:sections[6].stats[2].label"
+      ],
+      "t": "এ সময় স্কুল পরের বছরের টিউশন জানায়"
+    },
+    {
+      "text": "What will 2027–28 tuition and the enrollment fee be?",
+      "of": "a710a56b",
+      "at": [
+        "southlake-christian:sections[6].questions[0]"
+      ],
+      "t": "2027–28-এর টিউশন ও ভর্তি ফি কত হবে?"
+    },
+    {
+      "text": "The Quick Facts sheet lists $17,900 under 2025–26, the same as this year’s rate for grades 9–12. Was that last year’s rate, and did tuition rise this year?",
+      "of": "53f41fab",
+      "at": [
+        "southlake-christian:sections[6].questions[1]"
+      ],
+      "t": "Quick Facts তথ্যপত্রে 2025–26-এর নিচে $17,900 লেখা আছে, যা গ্রেড 9–12-এর এ বছরের হারের সমান। এটি কি গত বছরের হার ছিল, আর টিউশন কি এ বছর বেড়েছে?"
+    },
+    {
+      "text": "Is the aid deadline for a new family January 20, 2027, or August 1?",
+      "of": "5d9b5c3d",
+      "at": [
+        "southlake-christian:sections[6].questions[2]"
+      ],
+      "t": "নতুন পরিবারের জন্য সহায়তার শেষ তারিখ কি 20 জানুয়ারি 2027, নাকি 1 আগস্ট?"
+    },
+    {
+      "text": "What share of students receive aid, and what is the average award?",
+      "of": "a0da6bef",
+      "at": [
+        "southlake-christian:sections[6].questions[3]"
+      ],
+      "t": "কত অংশ শিক্ষার্থী সহায়তা পায়, আর গড় সহায়তা কত?"
+    },
+    {
+      "text": "Is the 70% ceiling a share of tuition, and does a state Opportunity Scholarship count toward it?",
+      "of": "924665ab",
+      "at": [
+        "southlake-christian:sections[6].questions[4]"
+      ],
+      "t": "70%-এর সর্বোচ্চ সীমাটি কি টিউশনের অংশ, আর রাজ্যের Opportunity Scholarship কি এর মধ্যে গোনা হয়?"
+    },
+    {
+      "text": "Is the bus $1,200 for a round trip, as the Transportation page says, or up to $1,100, as the tuition page says?",
+      "of": "4cd47292",
+      "at": [
+        "southlake-christian:sections[6].questions[5]"
+      ],
+      "t": "বাসের খরচ কি যাওয়া-আসায় $1,200, যেমনটা Transportation পাতা বলে, নাকি সর্বোচ্চ $1,100, যেমনটা টিউশনের পাতা বলে?"
+    },
+    {
+      "text": "What do the after-school enrollment plans cost, and what period does the $0 to $420 on the tuition page cover?",
+      "of": "4e38093d",
+      "at": [
+        "southlake-christian:sections[6].questions[6]"
+      ],
+      "t": "স্কুলের পরের দেখাশোনার এনরোলমেন্ট প্ল্যানগুলোর খরচ কত, আর টিউশনের পাতার $0 থেকে $420 কোন সময়কালের জন্য?"
+    },
+    {
+      "text": "May a family pay the enrollment fee in installments?",
+      "of": "06637ddc",
+      "at": [
+        "southlake-christian:sections[6].questions[7]"
+      ],
+      "t": "পরিবার কি ভর্তি ফি কিস্তিতে দিতে পারে?"
+    },
+    {
+      "text": "Is there an appeals process if our finances change during the year?",
+      "of": "23dea01f",
+      "at": [
+        "southlake-christian:sections[6].questions[8]"
+      ],
+      "t": "বছরের মাঝে আমাদের আর্থিক অবস্থা বদলে গেলে আপিলের কোনো প্রক্রিয়া আছে কি?"
+    },
+    {
       "text": "2026–27 school year · figures as of 14 Nov 2026",
       "of": "c570d97f",
       "at": [
@@ -7649,15 +8427,6 @@
         "trinity-episcopal:sections[1].figureNote"
       ],
       "t": "Trinity কার্যক্রম ফি ঠিক করে **প্রতি শ্রেণির জন্য আলাদাভাবে**। এটি Kindergarten-এ **$215** থেকে শুরু হয়ে 8th grade-এ **$1,045**-এ পৌঁছায়, আর কেবল 1 থেকে 2 শ্রেণিতে (**$225**) এবং 6 থেকে 7 শ্রেণিতে (**$965**) একই থাকে। এই ফি-তে কী কী ধরা আছে, স্কুল তা জানায় না।"
-    },
-    {
-      "text": "What sits outside tuition",
-      "of": "bc1a331f",
-      "at": [
-        "trinity-episcopal:sections[1].componentsTitle",
-        "charlotte-prep:sections[1].componentsTitle"
-      ],
-      "t": "টিউশনের বাইরে যা যা পড়ে"
     },
     {
       "text": "Activity fee — per grade · $215 to $1,045",

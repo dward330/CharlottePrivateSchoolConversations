@@ -35,7 +35,8 @@
         "davidson-day:ncAdmissions.stats[0].label",
         "carmel-christian:ncAdmissions.stats[0].label",
         "hickory-grove-christian:ncAdmissions.stats[0].label",
-        "gaston-day:ncAdmissions.stats[0].label"
+        "gaston-day:ncAdmissions.stats[0].label",
+        "southlake-christian:ncAdmissions.stats[0].label"
       ],
       "t": "solicitudes a las seis universidades, otoño de 2022–2026"
     },
@@ -103,7 +104,8 @@
         "davidson-day:ncAdmissions.universities[2].note",
         "carmel-christian:ncAdmissions.universities[2].note",
         "hickory-grove-christian:ncAdmissions.universities[2].note",
-        "gaston-day:ncAdmissions.universities[2].note"
+        "gaston-day:ncAdmissions.universities[2].note",
+        "southlake-christian:ncAdmissions.universities[2].note"
       ],
       "t": "Campus local"
     },
@@ -132,7 +134,8 @@
         "davidson-day:ncAdmissions.universities[4].note",
         "carmel-christian:ncAdmissions.universities[4].note",
         "hickory-grove-christian:ncAdmissions.universities[4].note",
-        "gaston-day:ncAdmissions.universities[4].note"
+        "gaston-day:ncAdmissions.universities[4].note",
+        "southlake-christian:ncAdmissions.universities[4].note"
       ],
       "t": "Costera · selectividad media"
     },
@@ -149,7 +152,8 @@
         "covenant-day:ncAdmissions.universities[5].note",
         "carmel-christian:ncAdmissions.universities[5].note",
         "hickory-grove-christian:ncAdmissions.universities[5].note",
-        "gaston-day:ncAdmissions.universities[5].note"
+        "gaston-day:ncAdmissions.universities[5].note",
+        "southlake-christian:ncAdmissions.universities[5].note"
       ],
       "t": "Piedmont Triad"
     },
@@ -167,7 +171,8 @@
         "davidson-day:ncAdmissions.methodNote",
         "carmel-christian:ncAdmissions.methodNote",
         "hickory-grove-christian:ncAdmissions.methodNote",
-        "gaston-day:ncAdmissions.methodNote"
+        "gaston-day:ncAdmissions.methodNote",
+        "southlake-christian:ncAdmissions.methodNote"
       ],
       "t": "Lea cada fila como una cifra conjunta. Es la tasa a la que esa universidad admitió a los solicitantes de este colegio. No es la tasa de admisión general de la universidad, y no mide lo selectivo que es el propio colegio. Solicitudes/Admitidos corresponden a la promoción de ingreso del otoño de 2026. La columna de 5 años agrupa el otoño de 2022–2026 como suma(admitidos)/suma(solicitudes), de modo que un año con muchos solicitantes pesa más que uno con pocos. Las cifras absolutas acompañan a cada tasa porque varias celdas son de un solo dígito."
     },
@@ -185,7 +190,8 @@
         "davidson-day:ncAdmissions.flags[0].text",
         "carmel-christian:ncAdmissions.flags[0].text",
         "hickory-grove-christian:ncAdmissions.flags[0].text",
-        "gaston-day:ncAdmissions.flags[0].text"
+        "gaston-day:ncAdmissions.flags[0].text",
+        "southlake-christian:ncAdmissions.flags[0].text"
       ],
       "t": "El orden de clasificación sigue la tabla **National Universities** de US News para las universidades públicas de NC. Ese matiz importa: Appalachian State está clasificada en **Regional Universities South**, una lista distinta, así que «las 6 mejores de NC» no se define por sí solo. Vuelva a puntuarlo cuando salga la próxima edición."
     },
@@ -225,7 +231,8 @@
       "text": "93%",
       "of": "3ad222e0",
       "at": [
-        "providence-day:transcript.stats[1].value"
+        "providence-day:transcript.stats[1].value",
+        "southlake-christian:outcomes.stats[1].value"
       ],
       "t": "93%"
     },
@@ -262,7 +269,8 @@
         "cannon:transcript.stats[3].value",
         "davidson-day:transcript.stats[2].value",
         "hickory-grove-christian:transcript.stats[2].value",
-        "gaston-day:transcript.stats[2].value"
+        "gaston-day:transcript.stats[2].value",
+        "southlake-christian:transcript.stats[3].value"
       ],
       "t": "Sin ranking"
     },
@@ -342,7 +350,8 @@
         "charlotte-country-day:transcript.depth[0].label",
         "cannon:transcript.depth[0].label",
         "davidson-day:transcript.depth[0].label",
-        "gaston-day:transcript.depth[0].label"
+        "gaston-day:transcript.depth[0].label",
+        "southlake-christian:transcript.depth[0].label"
       ],
       "t": "Matemáticas"
     },
@@ -401,7 +410,8 @@
       "at": [
         "providence-day:transcript.depth[3].label",
         "charlotte-catholic:transcript.depth[1].label",
-        "gaston-day:transcript.depth[1].label"
+        "gaston-day:transcript.depth[1].label",
+        "southlake-christian:transcript.depth[1].label"
       ],
       "t": "Ciencias"
     },
@@ -603,7 +613,8 @@
         "charlotte-country-day:counseling.roster[0].role",
         "covenant-day:counseling.roster[0].role",
         "davidson-day:counseling.roster[0].role",
-        "gaston-day:counseling.roster[0].role"
+        "gaston-day:counseling.roster[0].role",
+        "southlake-christian:counseling.roster[0].role"
       ],
       "t": "Director"
     },
@@ -870,7 +881,9 @@
         "charlotte-christian:counseling.mechanics[0]",
         "charlotte-country-day:counseling.mechanics[0]",
         "cannon:counseling.mechanics[0]",
-        "gaston-day:counseling.mechanics[0]"
+        "gaston-day:counseling.mechanics[0]",
+        "southlake-christian:counseling.timeline[3].intensity",
+        "southlake-christian:counseling.mechanics[2]"
       ],
       "t": "Solicitudes"
     },
@@ -1070,7 +1083,8 @@
         "davidson-day:outcomes.buckets[0].tier",
         "carmel-christian:outcomes.buckets[0].tier",
         "hickory-grove-christian:outcomes.buckets[0].tier",
-        "gaston-day:outcomes.buckets[0].tier"
+        "gaston-day:outcomes.buckets[0].tier",
+        "southlake-christian:outcomes.buckets[0].tier"
       ],
       "t": "Ivy League"
     },
@@ -1095,7 +1109,8 @@
         "davidson-day:outcomes.buckets[1].tier",
         "carmel-christian:outcomes.buckets[1].tier",
         "hickory-grove-christian:outcomes.buckets[1].tier",
-        "gaston-day:outcomes.buckets[1].tier"
+        "gaston-day:outcomes.buckets[1].tier",
+        "southlake-christian:outcomes.buckets[1].tier"
       ],
       "t": "“Ivy Plus”"
     },
@@ -1121,7 +1136,8 @@
         "davidson-day:outcomes.buckets[2].tier",
         "carmel-christian:outcomes.buckets[2].tier",
         "hickory-grove-christian:outcomes.buckets[2].tier",
-        "gaston-day:outcomes.buckets[2].tier"
+        "gaston-day:outcomes.buckets[2].tier",
+        "southlake-christian:outcomes.buckets[2].tier"
       ],
       "t": "Top-75 universidades nacionales"
     },
@@ -1138,7 +1154,8 @@
         "davidson-day:outcomes.buckets[3].tier",
         "carmel-christian:outcomes.buckets[3].tier",
         "hickory-grove-christian:outcomes.buckets[3].tier",
-        "gaston-day:outcomes.buckets[3].tier"
+        "gaston-day:outcomes.buckets[3].tier",
+        "southlake-christian:outcomes.buckets[3].tier"
       ],
       "t": "Top-75 liberal arts"
     },
@@ -1164,7 +1181,8 @@
         "davidson-day:outcomes.buckets[4].tier",
         "carmel-christian:outcomes.buckets[4].tier",
         "hickory-grove-christian:outcomes.buckets[4].tier",
-        "gaston-day:outcomes.buckets[4].tier"
+        "gaston-day:outcomes.buckets[4].tier",
+        "southlake-christian:outcomes.buckets[4].tier"
       ],
       "t": "Power Four"
     },
@@ -1190,7 +1208,8 @@
         "davidson-day:outcomes.buckets[5].tier",
         "carmel-christian:outcomes.buckets[5].tier",
         "hickory-grove-christian:outcomes.buckets[5].tier",
-        "gaston-day:outcomes.buckets[5].tier"
+        "gaston-day:outcomes.buckets[5].tier",
+        "southlake-christian:outcomes.buckets[5].tier"
       ],
       "t": "HBCUs"
     },
@@ -1454,7 +1473,8 @@
         "charlotte-country-day:edge.levers[1].title",
         "cannon:edge.levers[1].title",
         "davidson-day:edge.levers[1].title",
-        "gaston-day:edge.levers[1].title"
+        "gaston-day:edge.levers[1].title",
+        "southlake-christian:edge.levers[1].title"
       ],
       "t": "Palanca 2 — Lo que aporta el colegio"
     },
@@ -2334,7 +2354,8 @@
       "of": "71b29dfc",
       "at": [
         "charlotte-latin:transcript.trust[1].label",
-        "charlotte-catholic:transcript.trust[1].label"
+        "charlotte-catholic:transcript.trust[1].label",
+        "southlake-christian:transcript.trust[1].label"
       ],
       "t": "Sin puesto en la promoción"
     },
@@ -3387,7 +3408,8 @@
         "cannon:ncAdmissions.universities[0].note",
         "covenant-day:ncAdmissions.universities[0].note",
         "carmel-christian:ncAdmissions.universities[0].note",
-        "hickory-grove-christian:ncAdmissions.universities[0].note"
+        "hickory-grove-christian:ncAdmissions.universities[0].note",
+        "southlake-christian:ncAdmissions.universities[0].note"
       ],
       "t": "Institución insignia · Chapel Hill · la tasa más baja de las seis en otoño de 2026"
     },
@@ -3399,7 +3421,8 @@
         "cannon:ncAdmissions.universities[1].note",
         "covenant-day:ncAdmissions.universities[1].note",
         "carmel-christian:ncAdmissions.universities[1].note",
-        "hickory-grove-christian:ncAdmissions.universities[1].note"
+        "hickory-grove-christian:ncAdmissions.universities[1].note",
+        "southlake-christian:ncAdmissions.universities[1].note"
       ],
       "t": "Institución insignia de STEM · Raleigh"
     },
@@ -3410,7 +3433,8 @@
         "charlotte-christian:ncAdmissions.universities[3].note",
         "charlotte-catholic:ncAdmissions.universities[3].note",
         "cannon:ncAdmissions.universities[3].note",
-        "gaston-day:ncAdmissions.universities[3].note"
+        "gaston-day:ncAdmissions.universities[3].note",
+        "southlake-christian:ncAdmissions.universities[3].note"
       ],
       "t": "Greenville · este de Carolina del Norte · la tasa más alta de las seis en otoño de 2026, empatada con UNC Greensboro"
     },
@@ -3702,7 +3726,8 @@
         "charlotte-christian:counseling.stats[1].value",
         "davidson-day:counseling.stats[1].value",
         "hickory-grove-christian:counseling.stats[0].value",
-        "gaston-day:counseling.stats[1].value"
+        "gaston-day:counseling.stats[1].value",
+        "southlake-christian:counseling.stats[1].value"
       ],
       "t": "2"
     },
@@ -5061,7 +5086,8 @@
         "charlotte-catholic:counseling.roster[3].role",
         "charlotte-catholic:counseling.roster[4].role",
         "charlotte-catholic:counseling.roster[5].role",
-        "covenant-day:counseling.roster[1].role"
+        "covenant-day:counseling.roster[1].role",
+        "southlake-christian:counseling.roster[1].role"
       ],
       "t": "Orientadora"
     },
@@ -7773,7 +7799,8 @@
       "text": "~26:1",
       "of": "c381bb6c",
       "at": [
-        "cannon:counseling.stats[0].value"
+        "cannon:counseling.stats[0].value",
+        "southlake-christian:counseling.stats[0].value"
       ],
       "t": "~26:1"
     },
@@ -11313,7 +11340,8 @@
       "text": "Naviance",
       "of": "7981814a",
       "at": [
-        "carmel-christian:counseling.stats[1].value"
+        "carmel-christian:counseling.stats[1].value",
+        "southlake-christian:counseling.stats[3].value"
       ],
       "t": "Naviance"
     },
@@ -11843,7 +11871,8 @@
       "of": "8d241e6c",
       "at": [
         "carmel-christian:edge.levers[0].title",
-        "hickory-grove-christian:edge.levers[0].title"
+        "hickory-grove-christian:edge.levers[0].title",
+        "southlake-christian:edge.levers[0].title"
       ],
       "t": "Palanca 1 — Construir el historial"
     },
@@ -11950,7 +11979,8 @@
       "text": "SAT & ACT middle-50% ranges",
       "of": "2d42043f",
       "at": [
-        "carmel-christian:wholeClass.scoreTables[0].title"
+        "carmel-christian:wholeClass.scoreTables[0].title",
+        "southlake-christian:wholeClass.scoreTables[0].title"
       ],
       "t": "Rangos del 50% central de SAT y ACT"
     },
@@ -11959,7 +11989,8 @@
       "of": "312b518e",
       "at": [
         "carmel-christian:wholeClass.scoreTables[0].hint",
-        "carmel-christian:wholeClass.scoreTables[1].hint"
+        "carmel-christian:wholeClass.scoreTables[1].hint",
+        "southlake-christian:wholeClass.scoreTables[0].hint"
       ],
       "t": "— Class of 2026"
     },
@@ -11967,7 +11998,8 @@
       "text": "SAT total (middle 50%)",
       "of": "f7bb9413",
       "at": [
-        "carmel-christian:wholeClass.scoreTables[0].rows[0].label"
+        "carmel-christian:wholeClass.scoreTables[0].rows[0].label",
+        "southlake-christian:wholeClass.scoreTables[0].rows[0].label"
       ],
       "t": "SAT total (50% central)"
     },
@@ -11975,7 +12007,8 @@
       "text": "ACT composite (middle 50%)",
       "of": "74dfae54",
       "at": [
-        "carmel-christian:wholeClass.scoreTables[0].rows[1].label"
+        "carmel-christian:wholeClass.scoreTables[0].rows[1].label",
+        "southlake-christian:wholeClass.scoreTables[0].rows[1].label"
       ],
       "t": "ACT compuesto (50% central)"
     },
@@ -13329,7 +13362,8 @@
       "text": "Where the curriculum goes deepest",
       "of": "85aba7d2",
       "at": [
-        "gaston-day:transcript.depthTitle"
+        "gaston-day:transcript.depthTitle",
+        "southlake-christian:transcript.depthTitle"
       ],
       "t": "Dónde llega más hondo el plan de estudios"
     },
@@ -13377,7 +13411,8 @@
       "text": "Beyond the classroom",
       "of": "289b393a",
       "at": [
-        "gaston-day:transcript.depth[4].label"
+        "gaston-day:transcript.depth[4].label",
+        "southlake-christian:transcript.depth[4].label"
       ],
       "t": "Más allá del aula"
     },
@@ -13393,7 +13428,8 @@
       "text": "Weighted, on a stated scale",
       "of": "f919a96f",
       "at": [
-        "gaston-day:transcript.trust[0].label"
+        "gaston-day:transcript.trust[0].label",
+        "southlake-christian:transcript.trust[0].label"
       ],
       "t": "Ponderada, en una escala declarada"
     },
@@ -13505,7 +13541,8 @@
       "text": "seniors in the Class of 2026",
       "of": "969c737b",
       "at": [
-        "gaston-day:counseling.stats[2].label"
+        "gaston-day:counseling.stats[2].label",
+        "southlake-christian:counseling.stats[2].label"
       ],
       "t": "estudiantes de último curso en la promoción de 2026"
     },
@@ -14709,6 +14746,1311 @@
         "gaston-day:verdict.checklist[7]"
       ],
       "t": "La página web de Upper School tiene una lista breve de universidades con Harvard, Brown y MIT, que no están en la lista de 2019–2025. ¿Qué años abarca, y son universidades donde los estudiantes fueron admitidos o donde se matricularon?"
+    },
+    {
+      "text": "Across the six top-ranked NC public universities, SouthLake Christian Academy’s applicants were admitted at a pooled 58.6% over the last five entering classes — 221 acceptances from 377 applications.",
+      "of": "2e4476e8",
+      "at": [
+        "southlake-christian:ncAdmissions.headline"
+      ],
+      "t": "En las seis universidades públicas mejor clasificadas de NC, los solicitantes de SouthLake Christian Academy fueron admitidos a una tasa combinada del 58.6% en las últimas cinco promociones de ingreso: 221 admisiones de 377 solicitudes."
+    },
+    {
+      "text": "UNC-Chapel Hill is the hard one: 27.8% in Fall 2026 — 5 of 18 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.",
+      "of": "10c4f682",
+      "at": [
+        "southlake-christian:ncAdmissions.subhead"
+      ],
+      "t": "UNC-Chapel Hill es la difícil: 27.8% en otoño de 2026 — 5 de 18 — frente a tasas mucho más altas en las universidades menos selectivas. Estas son cifras del sistema UNC publicadas por el estado, no las propias de la escuela."
+    },
+    {
+      "text": "pooled admit rate — 221 of 377 across those five classes",
+      "of": "48a6257a",
+      "at": [
+        "southlake-christian:ncAdmissions.stats[1].label"
+      ],
+      "t": "tasa de admisión combinada: 221 de 377 en esas cinco promociones"
+    },
+    {
+      "text": "at UNC-Chapel Hill — 5 of 18 in Fall 2026, the lowest of the six that year",
+      "of": "c0983179",
+      "at": [
+        "southlake-christian:ncAdmissions.stats[2].label"
+      ],
+      "t": "en UNC-Chapel Hill: 5 de 18 en otoño de 2026, la tasa más baja de las seis ese año"
+    },
+    {
+      "text": "drew the most applications in Fall 2026 (18)",
+      "of": "d8fb93d0",
+      "at": [
+        "southlake-christian:ncAdmissions.stats[3].label"
+      ],
+      "t": "recibió el mayor número de solicitudes en el otoño de 2026 (18)"
+    },
+    {
+      "text": "In May 2025, 76 students took 188 AP exams in 14 subjects, and 88% of the exams scored 3 or higher.",
+      "of": "c9a1912a",
+      "at": [
+        "southlake-christian:transcript.headline"
+      ],
+      "t": "En mayo de 2025, 76 estudiantes presentaron 188 exámenes AP en 14 materias, y el 88% de los exámenes obtuvo un 3 o más."
+    },
+    {
+      "text": "The school offers three course levels and three diplomas, and it does not report class rank. Every AP student is expected to take the national exam.",
+      "of": "ff467ef0",
+      "at": [
+        "southlake-christian:transcript.subhead"
+      ],
+      "t": "La escuela ofrece tres niveles de curso y tres diplomas, y no informa del puesto en la promoción. Se espera que todos los estudiantes de AP presenten el examen nacional."
+    },
+    {
+      "text": "88%",
+      "of": "38b2bcd8",
+      "at": [
+        "southlake-christian:transcript.stats[0].value"
+      ],
+      "t": "88%"
+    },
+    {
+      "text": "of 188 AP exams scored 3 or higher, May 2025 (76 students)",
+      "of": "cf475b49",
+      "at": [
+        "southlake-christian:transcript.stats[0].label"
+      ],
+      "t": "de los 188 exámenes AP obtuvieron 3 o más, mayo de 2025 (76 estudiantes)"
+    },
+    {
+      "text": "14",
+      "of": "17eb23f8",
+      "at": [
+        "southlake-christian:transcript.stats[1].value"
+      ],
+      "t": "14"
+    },
+    {
+      "text": "AP courses listed in the 2025-26 profile and on the Upper School page",
+      "of": "e2b7cb20",
+      "at": [
+        "southlake-christian:transcript.stats[1].label"
+      ],
+      "t": "cursos AP que figuran en el perfil 2025-26 y en la página de Upper School"
+    },
+    {
+      "text": "37",
+      "of": "8af0562f",
+      "at": [
+        "southlake-christian:transcript.stats[2].value"
+      ],
+      "t": "37"
+    },
+    {
+      "text": "students earned an AP Scholar designation, May 2025",
+      "of": "59874e41",
+      "at": [
+        "southlake-christian:transcript.stats[2].label"
+      ],
+      "t": "estudiantes obtuvieron un reconocimiento AP Scholar, mayo de 2025"
+    },
+    {
+      "text": "the school does not report class rank",
+      "of": "eaf020b4",
+      "at": [
+        "southlake-christian:transcript.stats[3].label"
+      ],
+      "t": "la escuela no informa del puesto en la promoción"
+    },
+    {
+      "text": "AP results in the 2025-26 profile",
+      "of": "b9f96021",
+      "at": [
+        "southlake-christian:transcript.meritTitle"
+      ],
+      "t": "Resultados de AP en el perfil 2025-26"
+    },
+    {
+      "text": "**76** students · **188** AP exams · **14** subjects · **88%** scored 3 or higher",
+      "of": "b4a6238d",
+      "at": [
+        "southlake-christian:transcript.merit[0].detail"
+      ],
+      "t": "**76** estudiantes · **188** exámenes AP · **14** materias · **88%** obtuvo un 3 o más"
+    },
+    {
+      "text": "**37** students earned one of the AP Scholar designations",
+      "of": "c7dad2ef",
+      "at": [
+        "southlake-christian:transcript.merit[1].detail"
+      ],
+      "t": "**37** estudiantes obtuvieron uno de los reconocimientos AP Scholar"
+    },
+    {
+      "text": "Every exam scored 3 or higher in **seven** subjects",
+      "of": "f24f9955",
+      "at": [
+        "southlake-christian:transcript.merit[2].detail"
+      ],
+      "t": "Todos los exámenes obtuvieron un 3 o más en **siete** materias"
+    },
+    {
+      "text": "The profile gives one year of AP results. It does not name the seven subjects or give results by subject.",
+      "of": "2d01f77a",
+      "at": [
+        "southlake-christian:transcript.meritNote"
+      ],
+      "t": "El perfil da un solo año de resultados de AP. No nombra las siete materias ni da resultados por materia."
+    },
+    {
+      "text": "The 2026-27 course list runs from Algebra I to **AP Precalculus, AP Statistics and AP Calculus BC**, with Honors Calculus beside them. The 2025-26 profile also lists AP Calculus AB.",
+      "of": "d9ad32c9",
+      "at": [
+        "southlake-christian:transcript.depth[0].text"
+      ],
+      "t": "La lista de cursos 2026-27 va desde Algebra I hasta **AP Precalculus, AP Statistics y AP Calculus BC**, con Honors Calculus junto a ellos. El perfil 2025-26 también incluye AP Calculus AB."
+    },
+    {
+      "text": "**AP Biology, AP Chemistry and AP Physics**, with Honors Anatomy and Physiology and Honors Microbiology as other upper-level choices.",
+      "of": "239719a1",
+      "at": [
+        "southlake-christian:transcript.depth[1].text"
+      ],
+      "t": "**AP Biology, AP Chemistry y AP Physics**, con Honors Anatomy and Physiology y Honors Microbiology como otras opciones de nivel superior."
+    },
+    {
+      "text": "English and writing",
+      "of": "ab6010ea",
+      "at": [
+        "southlake-christian:transcript.depth[2].label"
+      ],
+      "t": "Inglés y escritura"
+    },
+    {
+      "text": "**AP Language and Composition** in grade 11 and **AP Literature and Composition** in grade 12. A separate half-credit writing or data course is required every year, ending with Advanced Composition and Public Speaking.",
+      "of": "86ca744d",
+      "at": [
+        "southlake-christian:transcript.depth[2].text"
+      ],
+      "t": "**AP Language and Composition** en el grado 11 y **AP Literature and Composition** en el grado 12. Cada año se exige además un curso aparte de medio crédito de escritura o de datos, que termina con Redacción avanzada y oratoria."
+    },
+    {
+      "text": "History and social science",
+      "of": "4aacda0f",
+      "at": [
+        "southlake-christian:transcript.depth[3].label"
+      ],
+      "t": "Historia y ciencias sociales"
+    },
+    {
+      "text": "**AP US History, AP US Government and Politics, AP Microeconomics, AP Human Geography and AP Psychology.**",
+      "of": "07271650",
+      "at": [
+        "southlake-christian:transcript.depth[3].text"
+      ],
+      "t": "**AP US History, AP US Government and Politics, AP Microeconomics, AP Human Geography y AP Psychology.**"
+    },
+    {
+      "text": "A **Student Internship Program** gives 0.5 elective credit for 60 hours of work. The school lists 11 placement areas, from sports medicine to a student-run coffee business called SouthLake Sips.",
+      "of": "c8db7d61",
+      "at": [
+        "southlake-christian:transcript.depth[4].text"
+      ],
+      "t": "Un **programa de prácticas para estudiantes (Student Internship Program)** da 0.5 créditos optativos por 60 horas de trabajo. La escuela enumera 11 áreas de prácticas, desde medicina deportiva hasta un negocio de café dirigido por estudiantes llamado SouthLake Sips."
+    },
+    {
+      "text": "Grades are on a 4.0 scale. **Honors adds 0.5 and AP adds 1.0**, so an A is 4.0 in College Prep, 4.5 in Honors and 5.0 in AP. Only courses taken at SouthLake in grades 9–12 count in the GPA.",
+      "of": "b872e6e3",
+      "at": [
+        "southlake-christian:transcript.trust[0].text"
+      ],
+      "t": "Las calificaciones usan una escala de 4.0. **Honors suma 0.5 y AP suma 1.0**, así que una A vale 4.0 en College Prep, 4.5 en Honors y 5.0 en AP. En el GPA solo cuentan los cursos tomados en SouthLake en los grados 9–12."
+    },
+    {
+      "text": "The school does not report class rank to colleges. It does name a valedictorian and a salutatorian at graduation.",
+      "of": "08646c7c",
+      "at": [
+        "southlake-christian:transcript.trust[1].text"
+      ],
+      "t": "La escuela no informa a las universidades del puesto en la promoción. Sí nombra valedictorian y salutatorian en la graduación."
+    },
+    {
+      "text": "Three diplomas",
+      "of": "e605cc4e",
+      "at": [
+        "southlake-christian:transcript.trust[2].label"
+      ],
+      "t": "Tres diplomas"
+    },
+    {
+      "text": "Students graduate with an **Honors, Academic or General** diploma. The Honors diploma asks for four credits each of science and history and three years of one world language. Honors graduates can also earn Distinction (a 3.60 GPA or higher), High Distinction (4.00) or Highest Distinction (4.40).",
+      "of": "5b13b93c",
+      "at": [
+        "southlake-christian:transcript.trust[2].text"
+      ],
+      "t": "Los estudiantes se gradúan con un diploma **Honors, Academic o General**. El diploma Honors pide cuatro créditos de ciencias y cuatro de historia, y tres años de un mismo idioma. Quienes obtienen el diploma Honors también pueden lograr Distinction (un GPA de 3.60 o más), High Distinction (4.00) o Highest Distinction (4.40)."
+    },
+    {
+      "text": "The AP exam is part of the course",
+      "of": "654a70ce",
+      "at": [
+        "southlake-christian:transcript.trust[3].label"
+      ],
+      "t": "El examen AP es parte del curso"
+    },
+    {
+      "text": "Students in an AP course take the national exam in May. The handbook says a student who does not take it has the course recorded as Honors instead.",
+      "of": "5b66f3ae",
+      "at": [
+        "southlake-christian:transcript.trust[3].text"
+      ],
+      "t": "Los estudiantes de un curso AP presentan el examen nacional en mayo. El manual dice que, si un estudiante no lo presenta, el curso se registra como Honors."
+    },
+    {
+      "text": "How many APs",
+      "of": "af68c7ee",
+      "at": [
+        "southlake-christian:transcript.trust[4].label"
+      ],
+      "t": "Cuántos cursos AP"
+    },
+    {
+      "text": "The profile says many students are advised to take no more than three AP courses a year, though there is no set limit.",
+      "of": "67ac80ab",
+      "at": [
+        "southlake-christian:transcript.trust[4].text"
+      ],
+      "t": "El perfil dice que a muchos estudiantes se les aconseja no tomar más de tres cursos AP al año, aunque no hay un límite fijo."
+    },
+    {
+      "text": "The Upper School page says the school offers 15 AP courses, and the list beneath that sentence names 14. The 2025-26 profile also lists 14. The 2026-27 course list shows 13, without AP Calculus AB.",
+      "of": "2e692f9d",
+      "at": [
+        "southlake-christian:transcript.flags[0].text"
+      ],
+      "t": "La página de Upper School dice que la escuela ofrece 15 cursos AP, y la lista que hay debajo de esa frase nombra 14. El perfil 2025-26 también incluye 14. La lista de cursos 2026-27 muestra 13, sin AP Calculus AB."
+    },
+    {
+      "text": "The 2025-26 profile says AP courses are open only to grades 11 and 12. The Upper School page says they are open to students in grades 9–12 who meet set benchmarks.",
+      "of": "28253ccd",
+      "at": [
+        "southlake-christian:transcript.flags[1].text"
+      ],
+      "t": "El perfil 2025-26 dice que los cursos AP están abiertos solo a los grados 11 y 12. La página de Upper School dice que están abiertos a los estudiantes de los grados 9–12 que cumplen determinados requisitos."
+    },
+    {
+      "text": "The school does not publish the share of AP exams scoring 4 or 5, results by subject or any National Merit record.",
+      "of": "82d11ac6",
+      "at": [
+        "southlake-christian:transcript.flags[2].text"
+      ],
+      "t": "La escuela no publica el porcentaje de exámenes AP con un 4 o un 5, los resultados por materia ni ningún dato de National Merit."
+    },
+    {
+      "text": "AP figures read from the 2025-26 profile PDF on 2026-12-27. The live profile link still serves the 2025-26 edition; re-read when the 2026-27 edition is posted.",
+      "of": "ce0b322e",
+      "at": [
+        "southlake-christian:transcript.flags[3].text"
+      ],
+      "t": "Cifras de AP leídas en el PDF del perfil 2025-26 el 2026-12-27. El enlace en vivo del perfil sigue llevando a la edición 2025-26; volver a leerlo cuando se publique la edición 2026-27."
+    },
+    {
+      "text": "The staff directory lists two college and career counselors for an Upper School whose Class of 2026 had 51 seniors.",
+      "of": "2796036e",
+      "at": [
+        "southlake-christian:counseling.headline"
+      ],
+      "t": "El directorio del personal incluye a dos orientadores universitarios y profesionales para una Upper School cuya promoción de 2026 tenía 51 estudiantes."
+    },
+    {
+      "text": "Counseling runs through class lessons, small groups and one-to-one meetings. The school says college and career readiness starts in Middle School.",
+      "of": "b1afed27",
+      "at": [
+        "southlake-christian:counseling.subhead"
+      ],
+      "t": "La orientación se da en lecciones de clase, grupos pequeños y reuniones individuales. La escuela dice que la preparación para la universidad y la vida profesional empieza en Middle School."
+    },
+    {
+      "text": "seniors per counselor — computed from 51 seniors and two counselors, not published",
+      "of": "e1962b44",
+      "at": [
+        "southlake-christian:counseling.stats[0].label"
+      ],
+      "t": "alumnos de último curso por orientador — calculado a partir de 51 estudiantes y dos orientadores, no publicado"
+    },
+    {
+      "text": "college and career counselors in the staff directory",
+      "of": "5ba8c617",
+      "at": [
+        "southlake-christian:counseling.stats[1].label"
+      ],
+      "t": "orientadores universitarios y profesionales en el directorio del personal"
+    },
+    {
+      "text": "51",
+      "of": "84e14233",
+      "at": [
+        "southlake-christian:counseling.stats[2].value"
+      ],
+      "t": "51"
+    },
+    {
+      "text": "the planning tool students and visiting colleges use",
+      "of": "e6462f0c",
+      "at": [
+        "southlake-christian:counseling.stats[3].label"
+      ],
+      "t": "la herramienta de planificación que usan los estudiantes y las universidades que visitan la escuela"
+    },
+    {
+      "text": "Director of College and Career Counseling · 704.949.2314",
+      "of": "9687ed59",
+      "at": [
+        "southlake-christian:counseling.roster[0].detail"
+      ],
+      "t": "Director of College and Career Counseling · 704.949.2314"
+    },
+    {
+      "text": "College and Career Counselor · also a contact for the Student Internship Program",
+      "of": "23aa004f",
+      "at": [
+        "southlake-christian:counseling.roster[1].detail"
+      ],
+      "t": "College and Career Counselor · también es contacto del programa de prácticas para estudiantes"
+    },
+    {
+      "text": "Planning starts",
+      "of": "ef76cf69",
+      "at": [
+        "southlake-christian:counseling.timeline[0].intensity"
+      ],
+      "t": "Empieza la planificación"
+    },
+    {
+      "text": "**Academic planning** begins, to make sure graduation requirements are met",
+      "of": "800d4fc1",
+      "at": [
+        "southlake-christian:counseling.timeline[0].items[0]"
+      ],
+      "t": "Comienza la **planificación académica**, para asegurar que se cumplan los requisitos de graduación"
+    },
+    {
+      "text": "**PSAT 8/9** in the fall",
+      "of": "85bb015c",
+      "at": [
+        "southlake-christian:counseling.timeline[0].items[1]"
+      ],
+      "t": "**PSAT 8/9** en otoño"
+    },
+    {
+      "text": "**PreACT 8/9** in the spring",
+      "of": "1a92cc23",
+      "at": [
+        "southlake-christian:counseling.timeline[0].items[2]"
+      ],
+      "t": "**PreACT 8/9** en primavera"
+    },
+    {
+      "text": "Course levels are set subject by subject",
+      "of": "ab527932",
+      "at": [
+        "southlake-christian:counseling.timeline[0].note"
+      ],
+      "t": "Los niveles de curso se fijan materia por materia"
+    },
+    {
+      "text": "Practice tests",
+      "of": "51553b45",
+      "at": [
+        "southlake-christian:counseling.timeline[1].intensity"
+      ],
+      "t": "Exámenes de práctica"
+    },
+    {
+      "text": "**PSAT/NMSQT** in the fall",
+      "of": "ed3941b8",
+      "at": [
+        "southlake-christian:counseling.timeline[1].items[0]",
+        "southlake-christian:counseling.timeline[2].items[0]"
+      ],
+      "t": "**PSAT/NMSQT** en otoño"
+    },
+    {
+      "text": "**PreACT** in the spring",
+      "of": "46522443",
+      "at": [
+        "southlake-christian:counseling.timeline[1].items[1]"
+      ],
+      "t": "**PreACT** en primavera"
+    },
+    {
+      "text": "Tests that count",
+      "of": "3c3e0b9c",
+      "at": [
+        "southlake-christian:counseling.timeline[2].intensity"
+      ],
+      "t": "Exámenes que cuentan"
+    },
+    {
+      "text": "Optional **SAT or ACT School Day** in the spring",
+      "of": "37dca48d",
+      "at": [
+        "southlake-christian:counseling.timeline[2].items[1]"
+      ],
+      "t": "**SAT o ACT School Day** opcional en primavera"
+    },
+    {
+      "text": "The 2025-26 profile opens AP courses in this year",
+      "of": "2f8d830d",
+      "at": [
+        "southlake-christian:counseling.timeline[2].note"
+      ],
+      "t": "El perfil 2025-26 abre los cursos AP en este año"
+    },
+    {
+      "text": "Optional **SAT or ACT School Day** in the fall",
+      "of": "c813df89",
+      "at": [
+        "southlake-christian:counseling.timeline[3].items[0]"
+      ],
+      "t": "**SAT o ACT School Day** opcional en otoño"
+    },
+    {
+      "text": "Common App, recommendation letter requests and transcript requests",
+      "of": "9e296e6f",
+      "at": [
+        "southlake-christian:counseling.timeline[3].items[1]"
+      ],
+      "t": "Common App, solicitudes de cartas de recomendación y solicitudes de expediente"
+    },
+    {
+      "text": "Scholarship search and the NC residency form",
+      "of": "886eb7dc",
+      "at": [
+        "southlake-christian:counseling.timeline[3].items[2]"
+      ],
+      "t": "Búsqueda de becas y el formulario de residencia de NC"
+    },
+    {
+      "text": "A Senior Hub page gathers the year’s forms and dates",
+      "of": "a01ddf09",
+      "at": [
+        "southlake-christian:counseling.timeline[3].note"
+      ],
+      "t": "Una página Senior Hub reúne los formularios y las fechas del año"
+    },
+    {
+      "text": "Self-assessments",
+      "of": "dab5e97d",
+      "at": [
+        "southlake-christian:counseling.mechanics[0]"
+      ],
+      "t": "Autoevaluaciones"
+    },
+    {
+      "text": "College search",
+      "of": "552b88e6",
+      "at": [
+        "southlake-christian:counseling.mechanics[1]"
+      ],
+      "t": "Búsqueda de universidades"
+    },
+    {
+      "text": "Essays & resumes",
+      "of": "f02173d7",
+      "at": [
+        "southlake-christian:counseling.mechanics[3]"
+      ],
+      "t": "Ensayos y currículums"
+    },
+    {
+      "text": "Recommendation letters",
+      "of": "6387759f",
+      "at": [
+        "southlake-christian:counseling.mechanics[4]"
+      ],
+      "t": "Cartas de recomendación"
+    },
+    {
+      "text": "Financial aid & scholarships",
+      "of": "afe9d16d",
+      "at": [
+        "southlake-christian:counseling.mechanics[5]"
+      ],
+      "t": "Ayuda financiera y becas"
+    },
+    {
+      "text": "Final decisions",
+      "of": "3cac6e60",
+      "at": [
+        "southlake-christian:counseling.mechanics[6]"
+      ],
+      "t": "Decisiones finales"
+    },
+    {
+      "text": "The office also runs workshops for students and families at each grade level. Topics include time management, deadlines, resumes, essays, financial aid and scholarships. It supports plans for a four-year or two-year college, the military, a trade or work.",
+      "of": "a7fd36a6",
+      "at": [
+        "southlake-christian:counseling.mechanicsNote"
+      ],
+      "t": "La oficina también ofrece talleres para estudiantes y familias en cada grado. Los temas incluyen la gestión del tiempo, los plazos, los currículums, los ensayos, la ayuda financiera y las becas. Apoya planes para una universidad de cuatro o de dos años, el ejército, un oficio o un empleo."
+    },
+    {
+      "text": "**Naviance** — students use it for planning, and college representatives use it to book a visit to campus",
+      "of": "f941bab4",
+      "at": [
+        "southlake-christian:counseling.reach[0]"
+      ],
+      "t": "**Naviance** — los estudiantes lo usan para planificar, y los representantes universitarios lo usan para reservar una visita al campus"
+    },
+    {
+      "text": "A published **School Profile** that explains the grading scale, the three diplomas and the course levels",
+      "of": "cbc1f395",
+      "at": [
+        "southlake-christian:counseling.reach[1]"
+      ],
+      "t": "Un **perfil de la escuela (School Profile)** publicado que explica la escala de calificación, los tres diplomas y los niveles de curso"
+    },
+    {
+      "text": "A **Senior Hub** page with counselor appointment scheduling, recommendation letter requests and transcript questions",
+      "of": "cf52fb2c",
+      "at": [
+        "southlake-christian:counseling.reach[2]"
+      ],
+      "t": "Una página **Senior Hub** para programar citas con los orientadores, pedir cartas de recomendación y resolver dudas sobre el expediente"
+    },
+    {
+      "text": "A scholarships page that points seniors to state and national search tools",
+      "of": "32c2adbf",
+      "at": [
+        "southlake-christian:counseling.reach[3]"
+      ],
+      "t": "Una página de becas que dirige a los estudiantes de último año a herramientas de búsqueda estatales y nacionales"
+    },
+    {
+      "text": "Membership of **NACAC** and **SACAC**, the national and Southern college-counseling groups",
+      "of": "8665db11",
+      "at": [
+        "southlake-christian:counseling.reach[4]"
+      ],
+      "t": "Pertenencia a **NACAC** y **SACAC**, los grupos de orientación universitaria nacional y del Sur"
+    },
+    {
+      "text": "The ~26:1 figure is computed: 51 seniors (2025-26 profile) over the two College and Career Counselors in the directory. The Upper School Quick Facts sheet counts “1 college & career counselor” (51:1). The Senior Hub names “Mrs. Woodruff or Mrs. Reynolds” in the office; no Reynolds is in the directory under that title.",
+      "of": "970729ed",
+      "at": [
+        "southlake-christian:counseling.flags[0].text"
+      ],
+      "t": "La cifra de ~26:1 está calculada: 51 estudiantes de último año (perfil 2025-26) entre los dos orientadores (College and Career Counselors) del directorio. La hoja Quick Facts de Upper School cuenta “1 college & career counselor” (51:1). El Senior Hub nombra a “Mrs. Woodruff or Mrs. Reynolds” en la oficina; en el directorio no figura ninguna Reynolds con ese cargo."
+    },
+    {
+      "text": "The counseling page’s Helpful Links name Naviance, but one link there opens a Scoir sign-in page. Naviance is used on the card because the page text and the Senior Hub both name it.",
+      "of": "e9b91dff",
+      "at": [
+        "southlake-christian:counseling.flags[1].text"
+      ],
+      "t": "Los Helpful Links de la página de orientación nombran Naviance, pero uno de sus enlaces abre una página de acceso de Scoir. En la tarjeta se usa Naviance porque tanto el texto de la página como el Senior Hub lo nombran."
+    },
+    {
+      "text": "The school does not publish how many college representatives visit each year, or its counselors’ backgrounds.",
+      "of": "87e01764",
+      "at": [
+        "southlake-christian:counseling.flags[2].text"
+      ],
+      "t": "La escuela no publica cuántos representantes universitarios la visitan cada año, ni la trayectoria de sus orientadores."
+    },
+    {
+      "text": "The school’s college list names 295 colleges and other programs. It runs from Yale, Duke and Johns Hopkins to four U.S. service academies and all six of the top NC public universities.",
+      "of": "d30c928a",
+      "at": [
+        "southlake-christian:outcomes.headline"
+      ],
+      "t": "La lista de universidades de la escuela nombra 295 universidades y otros programas. Va desde Yale, Duke y Johns Hopkins hasta cuatro academias militares de Estados Unidos y las seis principales universidades públicas de NC."
+    },
+    {
+      "text": "The list has no years and no counts. The school’s counseling page says its students have enrolled at these colleges over the last few years, and the list page itself is titled Student College Admittance. So read it as a list built up over time, not one class’s results.",
+      "of": "960adeb5",
+      "at": [
+        "southlake-christian:outcomes.subhead"
+      ],
+      "t": "La lista no tiene años ni conteos. La página de orientación de la escuela dice que sus estudiantes se han matriculado en estas universidades en los últimos años, y la propia página de la lista se titula Student College Admittance. Así que léala como una lista formada con el tiempo, no como los resultados de una sola promoción."
+    },
+    {
+      "text": "295",
+      "of": "2af942a3",
+      "at": [
+        "southlake-christian:outcomes.stats[0].value"
+      ],
+      "t": "295"
+    },
+    {
+      "text": "colleges and other programs on the school’s list (300 entries; five colleges appear under two names)",
+      "of": "656ff121",
+      "at": [
+        "southlake-christian:outcomes.stats[0].label"
+      ],
+      "t": "universidades y otros programas en la lista de la escuela (300 entradas; cinco universidades aparecen con dos nombres)"
+    },
+    {
+      "text": "of the Class of 2026 applying to four-year colleges",
+      "of": "23ab6019",
+      "at": [
+        "southlake-christian:outcomes.stats[1].label"
+      ],
+      "t": "de la promoción de 2026 que solicita ingreso en universidades de cuatro años"
+    },
+    {
+      "text": "43",
+      "of": "86e383f0",
+      "at": [
+        "southlake-christian:outcomes.stats[2].value"
+      ],
+      "t": "43"
+    },
+    {
+      "text": "Top-75 National Universities on the list",
+      "of": "e0126aa3",
+      "at": [
+        "southlake-christian:outcomes.stats[2].label"
+      ],
+      "t": "Top-75 universidades nacionales en la lista"
+    },
+    {
+      "text": "$3+ million",
+      "of": "38c66279",
+      "at": [
+        "southlake-christian:outcomes.stats[3].value"
+      ],
+      "t": "más de $3 millones"
+    },
+    {
+      "text": "in scholarships awarded to one graduating class, the school says",
+      "of": "01216575",
+      "at": [
+        "southlake-christian:outcomes.stats[3].label"
+      ],
+      "t": "en becas otorgadas a una promoción de graduados, según la escuela"
+    },
+    {
+      "text": "— Yale",
+      "of": "e264c078",
+      "at": [
+        "southlake-christian:outcomes.buckets[0].note"
+      ],
+      "t": "— Yale"
+    },
+    {
+      "text": "— adds Chicago, Duke, Georgetown, Johns Hopkins and Washington University in St. Louis",
+      "of": "c5563dac",
+      "at": [
+        "southlake-christian:outcomes.buckets[1].note"
+      ],
+      "t": "— añade Chicago, Duke, Georgetown, Johns Hopkins y Washington University in St. Louis"
+    },
+    {
+      "text": "— incl. the Naval Academy, West Point, the Air Force Academy, Washington & Lee and Davidson",
+      "of": "ce99c9c0",
+      "at": [
+        "southlake-christian:outcomes.buckets[3].note"
+      ],
+      "t": "— entre ellas la Naval Academy, West Point, la Air Force Academy, Washington & Lee y Davidson"
+    },
+    {
+      "text": "— incl. Spelman, Morehouse, Hampton, NC A&T and NC Central",
+      "of": "936ade88",
+      "at": [
+        "southlake-christian:outcomes.buckets[5].note"
+      ],
+      "t": "— entre ellas Spelman, Morehouse, Hampton, NC A&T y NC Central"
+    },
+    {
+      "text": "Every college on the school’s list",
+      "of": "12fbf711",
+      "at": [
+        "southlake-christian:outcomes.collegesTitle"
+      ],
+      "t": "Todas las universidades de la lista de la escuela"
+    },
+    {
+      "text": "295 colleges and other programs (300 entries; five colleges appear under two names) · no years, counts or enrollment markings published",
+      "of": "cd357c98",
+      "at": [
+        "southlake-christian:outcomes.collegesTotal"
+      ],
+      "t": "295 universidades y otros programas (300 entradas; cinco universidades aparecen con dos nombres) · sin años, conteos ni marcas de matriculación publicados"
+    },
+    {
+      "text": "$3+ million in scholarships awarded to one graduating class",
+      "of": "e255b760",
+      "at": [
+        "southlake-christian:outcomes.scholarships[0]"
+      ],
+      "t": "Más de $3 millones en becas otorgadas a una promoción de graduados"
+    },
+    {
+      "text": "The school says the total went to that year’s graduates, and it does not name the class. It does not publish how many students won awards or which awards they were.",
+      "of": "b4d593f2",
+      "at": [
+        "southlake-christian:outcomes.scholarshipsNote"
+      ],
+      "t": "La escuela dice que el total fue para los graduados de ese año, y no nombra la promoción. No publica cuántos estudiantes obtuvieron becas ni qué becas fueron."
+    },
+    {
+      "text": "This is not a list of where one class enrolled. The school publishes no count for any college and no year for any entry, so a name here may reflect a single student.",
+      "of": "26af975a",
+      "at": [
+        "southlake-christian:outcomes.caveat"
+      ],
+      "t": "Esta no es una lista de dónde se matriculó una promoción. La escuela no publica un conteo para ninguna universidad ni un año para ninguna entrada, así que un nombre aquí puede reflejar a un solo estudiante."
+    },
+    {
+      "text": "The school does not publish a college list for any single class, or how many students enrolled at each college.",
+      "of": "7679c8a0",
+      "at": [
+        "southlake-christian:outcomes.flags[0].text"
+      ],
+      "t": "La escuela no publica una lista de universidades de ninguna promoción por separado, ni cuántos estudiantes se matricularon en cada universidad."
+    },
+    {
+      "text": "Two school pages describe the list differently (list page: “Student College Admittance”; counseling page: students “have matriculated to these colleges” over “the last few years”). Neither reading is chosen; the card title and buckets say only “on the list”.",
+      "of": "5d84dde2",
+      "at": [
+        "southlake-christian:outcomes.flags[1].text"
+      ],
+      "t": "Dos páginas de la escuela describen la lista de forma distinta (página de la lista: “Student College Admittance”; página de orientación: los estudiantes “have matriculated to these colleges” durante “the last few years”). No se elige ninguna de las dos lecturas; el título de la tarjeta y los grupos dicen solo “en la lista”."
+    },
+    {
+      "text": "Names are kept as printed, including Emory-Riddle, Hampton-Sydney, Winston-Salem University and “&Tech”. Bare names resolve by the masters’ standing rules: Wheaton College (Liberal #81, the Massachusetts row; Illinois is #57), Trinity University (Texas), Xavier University (Ohio, so not an HBCU), Indiana, Illinois, Colorado and Rutgers (flagships). Columbia College, Aquinas College and Saint Joseph University are left untagged and unlinked as ambiguous.",
+      "of": "3608d15f",
+      "at": [
+        "southlake-christian:outcomes.flags[2].text"
+      ],
+      "t": "Los nombres se conservan tal como están impresos, incluidos Emory-Riddle, Hampton-Sydney, Winston-Salem University y “&Tech”. Los nombres sin más datos se resuelven con las reglas fijas de las listas maestras: Wheaton College (Liberal #81, la fila de Massachusetts; la de Illinois es #57), Trinity University (Texas), Xavier University (Ohio, así que no es una HBCU), Indiana, Illinois, Colorado y Rutgers (los campus principales). Columbia College, Aquinas College y Saint Joseph University quedan sin etiqueta y sin enlace por ser ambiguos."
+    },
+    {
+      "text": "Five institutions appear twice: Caldwell Community College, William & Mary, Lynchburg, Methodist and St. Andrews. A few entries are not degree-granting colleges (a service-academy prep school, a gap-year program, a trade school and two Bible-school programs), so the total says “colleges and other programs”. Counts are of institutions (295), and each bucket counts an institution once.",
+      "of": "68f3cf92",
+      "at": [
+        "southlake-christian:outcomes.flags[3].text"
+      ],
+      "t": "Cinco instituciones aparecen dos veces: Caldwell Community College, William & Mary, Lynchburg, Methodist y St. Andrews. Algunas entradas no son universidades que otorgan títulos (una escuela preparatoria para academias militares, un programa de año sabático, una escuela de oficios y dos programas de escuela bíblica), así que el total dice “universidades y otros programas”. Los conteos son de instituciones (295), y cada grupo cuenta una institución una sola vez."
+    },
+    {
+      "text": "A student here can point to real work: a for-credit internship, a selective leadership role, or a debate team that aims for state and national events.",
+      "of": "55292438",
+      "at": [
+        "southlake-christian:edge.headline"
+      ],
+      "t": "Aquí un estudiante puede señalar trabajo real: unas prácticas con crédito, un cargo de liderazgo selectivo o un equipo de debate que aspira a eventos estatales y nacionales."
+    },
+    {
+      "text": "SouthLake Christian is a JK–12 school, and its Class of 2026 had 51 seniors. Its students stand out through what they do on campus and in the community.",
+      "of": "7903bfa8",
+      "at": [
+        "southlake-christian:edge.subhead"
+      ],
+      "t": "SouthLake Christian es una escuela JK–12, y su promoción de 2026 tenía 51 estudiantes. Sus estudiantes destacan por lo que hacen en el campus y en la comunidad."
+    },
+    {
+      "text": "what a student can point to",
+      "of": "5dd6a4c4",
+      "at": [
+        "southlake-christian:edge.levers[0].hint"
+      ],
+      "t": "lo que un estudiante puede señalar"
+    },
+    {
+      "text": "**Student Internship Program** — 60 hours of supervised work earn 0.5 elective credit. A student applies, interviews and keeps a 2.5 GPA. Jobs include marketing, sports medicine, computer work and a student-run coffee business.",
+      "of": "2ba3b985",
+      "at": [
+        "southlake-christian:edge.levers[0].items[0]"
+      ],
+      "t": "**Programa de prácticas para estudiantes (Student Internship Program)** — 60 horas de trabajo supervisado dan 0.5 créditos optativos. El estudiante presenta una solicitud, hace una entrevista y mantiene un GPA de 2.5. Los trabajos incluyen marketing, medicina deportiva, informática y un negocio de café dirigido por estudiantes."
+    },
+    {
+      "text": "**Selective leadership roles** — the Windy Gap Leadership Committee and Student Life ask for an application with essays and an interview.",
+      "of": "311a2dff",
+      "at": [
+        "southlake-christian:edge.levers[0].items[1]"
+      ],
+      "t": "**Cargos de liderazgo selectivos** — el Windy Gap Leadership Committee y Student Life piden una solicitud con ensayos y una entrevista."
+    },
+    {
+      "text": "**Speech & Debate** — the club teaches formal debate, with the goal of competing at state and national level.",
+      "of": "eabf4ffe",
+      "at": [
+        "southlake-christian:edge.levers[0].items[2]"
+      ],
+      "t": "**Speech & Debate** — el club enseña debate formal, con el objetivo de competir a nivel estatal y nacional."
+    },
+    {
+      "text": "**Service with hours behind it** — National Honor Society members give six service hours a semester, and Beta Club members give 25 a year. Student Mission Fellowship members volunteer five hours a semester.",
+      "of": "8abf92ce",
+      "at": [
+        "southlake-christian:edge.levers[0].items[3]"
+      ],
+      "t": "**Servicio con horas que lo respaldan** — los miembros de National Honor Society dan seis horas de servicio por semestre, y los de Beta Club dan 25 al año. Los miembros de Student Mission Fellowship hacen cinco horas de voluntariado por semestre."
+    },
+    {
+      "text": "**AP Scholar awards** — 37 students earned one in May 2025.",
+      "of": "3daac62e",
+      "at": [
+        "southlake-christian:edge.levers[0].items[4]"
+      ],
+      "t": "**Reconocimientos AP Scholar** — 37 estudiantes obtuvieron uno en mayo de 2025."
+    },
+    {
+      "text": "what stands behind the transcript",
+      "of": "3bba3183",
+      "at": [
+        "southlake-christian:edge.levers[1].hint"
+      ],
+      "t": "lo que respalda el expediente"
+    },
+    {
+      "text": "**Accreditation a reader knows** — accredited by Cognia and by the Association of Christian Schools International.",
+      "of": "c491654a",
+      "at": [
+        "southlake-christian:edge.levers[1].items[0]"
+      ],
+      "t": "**Una acreditación que el lector conoce** — acreditada por Cognia y por la Association of Christian Schools International."
+    },
+    {
+      "text": "**A profile that explains the grades** — the grading scale, the weighting, the three diplomas and the no-rank policy are all set out for admissions readers.",
+      "of": "d84af94b",
+      "at": [
+        "southlake-christian:edge.levers[1].items[1]"
+      ],
+      "t": "**Un perfil que explica las calificaciones** — la escala de calificación, la ponderación, los tres diplomas y la política de no clasificar por puesto se explican para quienes leen las solicitudes."
+    },
+    {
+      "text": "**Small classes** — the Upper School page caps a class section at 18 students, and the admissions FAQ says 24. Both say most classes are smaller.",
+      "of": "6263187c",
+      "at": [
+        "southlake-christian:edge.levers[1].items[2]"
+      ],
+      "t": "**Clases pequeñas** — la página de Upper School limita un grupo de clase a 18 estudiantes, y las preguntas frecuentes de admisiones dicen 24. Ambas dicen que la mayoría de las clases son más pequeñas."
+    },
+    {
+      "text": "**A college office in the national groups** — NACAC and SACAC membership, and a booking system for visiting college representatives.",
+      "of": "a0ed5716",
+      "at": [
+        "southlake-christian:edge.levers[1].items[3]"
+      ],
+      "t": "**Una oficina universitaria en los grupos nacionales** — pertenencia a NACAC y SACAC, y un sistema de reservas para los representantes universitarios que visitan la escuela."
+    },
+    {
+      "text": "The school does not publish National Merit results, competition results or the number of colleges that visit each year.",
+      "of": "7159eaed",
+      "at": [
+        "southlake-christian:edge.levers[1].note"
+      ],
+      "t": "La escuela no publica resultados de National Merit, resultados de competiciones ni el número de universidades que la visitan cada año."
+    },
+    {
+      "text": "The Class of 2026 had 51 seniors, and the school publishes middle SAT and ACT ranges and a full GPA range for it.",
+      "of": "8ab20a7e",
+      "at": [
+        "southlake-christian:wholeClass.headline"
+      ],
+      "t": "La promoción de 2026 tenía 51 estudiantes, y la escuela publica de ella los rangos centrales de SAT y ACT y el rango completo de GPA."
+    },
+    {
+      "text": "The profile gives ranges, not a table of fifths. The GPA range runs from the lowest to the highest student in the class.",
+      "of": "1b357d48",
+      "at": [
+        "southlake-christian:wholeClass.subhead"
+      ],
+      "t": "El perfil da rangos, no una tabla por quintos. El rango de GPA va del estudiante más bajo al más alto de la promoción."
+    },
+    {
+      "text": "The middle 50% is the range that half the class scored within. The school does not say how many seniors took each test. Grade 11 and 12 students can take the SAT or ACT on a school day, and both are optional.",
+      "of": "d4a32deb",
+      "at": [
+        "southlake-christian:wholeClass.scoreTables[0].note"
+      ],
+      "t": "El 50% central es el rango en el que quedó la mitad de la promoción. La escuela no dice cuántos estudiantes de último año hicieron cada examen. Los estudiantes de los grados 11 y 12 pueden hacer el SAT o el ACT en un día de clase, y ambos son opcionales."
+    },
+    {
+      "text": "GPA range",
+      "of": "a1d20d90",
+      "at": [
+        "southlake-christian:wholeClass.scoreTables[1].title"
+      ],
+      "t": "Rango de GPA"
+    },
+    {
+      "text": "— Class of 2026, grades earned through May 2025",
+      "of": "9dc05dac",
+      "at": [
+        "southlake-christian:wholeClass.scoreTables[1].hint"
+      ],
+      "t": "— promoción de 2026, calificaciones obtenidas hasta mayo de 2025"
+    },
+    {
+      "text": "Weighted GPA (lowest to highest)",
+      "of": "0d7d4210",
+      "at": [
+        "southlake-christian:wholeClass.scoreTables[1].rows[0].label"
+      ],
+      "t": "GPA ponderado (del más bajo al más alto)"
+    },
+    {
+      "text": "Unweighted GPA (lowest to highest)",
+      "of": "97ea3cef",
+      "at": [
+        "southlake-christian:wholeClass.scoreTables[1].rows[1].label"
+      ],
+      "t": "GPA sin ponderar (del más bajo al más alto)"
+    },
+    {
+      "text": "These are the two ends of the class, not a middle range. Honors adds 0.5 and AP adds 1.0 to a weighted grade.",
+      "of": "2120006a",
+      "at": [
+        "southlake-christian:wholeClass.scoreTables[1].note"
+      ],
+      "t": "Estos son los dos extremos de la promoción, no un rango central. Honors suma 0.5 y AP suma 1.0 a una calificación ponderada."
+    },
+    {
+      "text": "Academic Development Center",
+      "of": "5976e324",
+      "at": [
+        "southlake-christian:wholeClass.support[0].label"
+      ],
+      "t": "Academic Development Center"
+    },
+    {
+      "text": "Learning specialists work with students through the school’s Academic Development Center. The school says this support costs extra.",
+      "of": "64a3af6f",
+      "at": [
+        "southlake-christian:wholeClass.support[0].text"
+      ],
+      "t": "Especialistas en aprendizaje trabajan con los estudiantes a través del Academic Development Center de la escuela. La escuela dice que este apoyo tiene un costo aparte."
+    },
+    {
+      "text": "School counselor",
+      "of": "e4190a5f",
+      "at": [
+        "southlake-christian:wholeClass.support[1].label"
+      ],
+      "t": "Orientación escolar"
+    },
+    {
+      "text": "The Upper School has one licensed school counselor, apart from the college and career office.",
+      "of": "dfb95c00",
+      "at": [
+        "southlake-christian:wholeClass.support[1].text"
+      ],
+      "t": "Upper School tiene una persona titulada a cargo de la orientación escolar, aparte de la oficina de orientación universitaria y profesional."
+    },
+    {
+      "text": "Levels set by subject",
+      "of": "3224cf8b",
+      "at": [
+        "southlake-christian:wholeClass.support[2].label"
+      ],
+      "t": "Niveles fijados por materia"
+    },
+    {
+      "text": "A student is placed in College Prep, Honors or AP **one subject at a time**, based on test results and earlier grades. So a student can take Honors in one subject and College Prep in another.",
+      "of": "125dbb50",
+      "at": [
+        "southlake-christian:wholeClass.support[2].text"
+      ],
+      "t": "A cada estudiante se le ubica en College Prep, Honors o AP **materia por materia**, según los resultados de exámenes y las calificaciones anteriores. Así, un estudiante puede tomar Honors en una materia y College Prep en otra."
+    },
+    {
+      "text": "Advisory groups",
+      "of": "22449f6a",
+      "at": [
+        "southlake-christian:wholeClass.support[3].label"
+      ],
+      "t": "Grupos de asesoría (advisory)"
+    },
+    {
+      "text": "Small groups from each grade meet regularly with a faculty advisor.",
+      "of": "b43f695d",
+      "at": [
+        "southlake-christian:wholeClass.support[3].text"
+      ],
+      "t": "Grupos pequeños de cada grado se reúnen con regularidad con un docente asesor."
+    },
+    {
+      "text": "Three ways to graduate",
+      "of": "ff8c5cdf",
+      "at": [
+        "southlake-christian:wholeClass.middle[0].label"
+      ],
+      "t": "Tres formas de graduarse"
+    },
+    {
+      "text": "The **Academic** and **General** diplomas ask for fewer science and history credits than the Honors diploma. The General diploma asks for no world language and one less math credit.",
+      "of": "a7193c6e",
+      "at": [
+        "southlake-christian:wholeClass.middle[0].text"
+      ],
+      "t": "Los diplomas **Academic** y **General** piden menos créditos de ciencias y de historia que el diploma Honors. El diploma General no pide ningún idioma y pide un crédito menos de matemáticas."
+    },
+    {
+      "text": "A College Prep level in every core subject",
+      "of": "05cfcef9",
+      "at": [
+        "southlake-christian:wholeClass.middle[1].label"
+      ],
+      "t": "Un nivel College Prep en todas las materias básicas"
+    },
+    {
+      "text": "English, history, math, science and Spanish are each taught at College Prep and Honors levels. A student can move up a level by meeting the grade set for it.",
+      "of": "11bdf28d",
+      "at": [
+        "southlake-christian:wholeClass.middle[1].text"
+      ],
+      "t": "Inglés, historia, matemáticas, ciencias y español se imparten en los niveles College Prep y Honors. Un estudiante puede subir de nivel si alcanza la calificación fijada para ello."
+    },
+    {
+      "text": "Plans beyond a four-year college",
+      "of": "514c8f82",
+      "at": [
+        "southlake-christian:wholeClass.middle[2].label"
+      ],
+      "t": "Planes más allá de una universidad de cuatro años"
+    },
+    {
+      "text": "The office says it supports plans for a two-year college, the military, a trade or work. 7% of the Class of 2026 was headed that way.",
+      "of": "23c74436",
+      "at": [
+        "southlake-christian:wholeClass.middle[2].text"
+      ],
+      "t": "La oficina dice que apoya planes para una universidad de dos años, el ejército, un oficio o un empleo. El 7% de la promoción de 2026 iba en esa dirección."
+    },
+    {
+      "text": "Small sections",
+      "of": "602fa450",
+      "at": [
+        "southlake-christian:wholeClass.middle[3].label"
+      ],
+      "t": "Grupos pequeños"
+    },
+    {
+      "text": "The Upper School page says no class section has more than 18 students. The school’s admissions FAQ says 24. Both say most classes are smaller.",
+      "of": "7e6871e6",
+      "at": [
+        "southlake-christian:wholeClass.middle[3].text"
+      ],
+      "t": "La página de Upper School dice que ningún grupo de clase tiene más de 18 estudiantes. Las preguntas frecuentes de admisiones de la escuela dicen 24. Ambas dicen que la mayoría de las clases son más pequeñas."
+    },
+    {
+      "text": "A clear floor",
+      "of": "d114a907",
+      "at": [
+        "southlake-christian:wholeClass.middle[4].label"
+      ],
+      "t": "Un mínimo claro"
+    },
+    {
+      "text": "A student needs a GPA of at least 2.0 to graduate. The school reports a 100% graduation rate.",
+      "of": "7aa73193",
+      "at": [
+        "southlake-christian:wholeClass.middle[4].text"
+      ],
+      "t": "Un estudiante necesita un GPA de al menos 2.0 para graduarse. La escuela informa de una tasa de graduación del 100%."
+    },
+    {
+      "text": "The school does not publish score percentiles, the number of students tested or a breakdown of GPAs by fifths of the class.",
+      "of": "dda1eb4d",
+      "at": [
+        "southlake-christian:wholeClass.flags[0].text"
+      ],
+      "t": "La escuela no publica los percentiles de las puntuaciones, el número de estudiantes que hicieron los exámenes ni un desglose del GPA por quintos de la promoción."
+    },
+    {
+      "text": "The profile prints each range high to low (SAT 1210-1030, ACT 28-19, weighted 4.50-2.46, unweighted 4.00-2.39). The card writes them low to high.",
+      "of": "e212df9b",
+      "at": [
+        "southlake-christian:wholeClass.flags[1].text"
+      ],
+      "t": "El perfil imprime cada rango de mayor a menor (SAT 1210-1030, ACT 28-19, ponderado 4.50-2.46, sin ponderar 4.00-2.39). La tarjeta los escribe de menor a mayor."
+    },
+    {
+      "text": "Upper School enrollment reads 235 in the 2025-26 profile and 245 on the Quick Facts sheet; neither is used on this card.",
+      "of": "6503f738",
+      "at": [
+        "southlake-christian:wholeClass.flags[2].text"
+      ],
+      "t": "La matrícula de Upper School es de 235 en el perfil 2025-26 y de 245 en la hoja Quick Facts; ninguna de las dos se usa en esta tarjeta."
+    },
+    {
+      "text": "A small Christian school with a clear transcript, solid AP results and a long college list that needs a few questions asked.",
+      "of": "7ea10393",
+      "at": [
+        "southlake-christian:verdict.headline"
+      ],
+      "t": "Una escuela cristiana pequeña con un expediente claro, resultados de AP sólidos y una larga lista de universidades sobre la que conviene hacer algunas preguntas."
+    },
+    {
+      "text": "The school publishes its grading rules and one year of AP and test figures. It does not date its college list or break results down by class.",
+      "of": "86bf013d",
+      "at": [
+        "southlake-christian:verdict.subhead"
+      ],
+      "t": "La escuela publica sus reglas de calificación y un año de cifras de AP y de exámenes. No pone fecha a su lista de universidades ni desglosa los resultados por promoción."
+    },
+    {
+      "text": "AP results are published",
+      "of": "c5a9e17a",
+      "at": [
+        "southlake-christian:verdict.points[0].label"
+      ],
+      "t": "Los resultados de AP están publicados"
+    },
+    {
+      "text": "**88% of 188 AP exams** scored 3 or higher in May 2025, and 37 students earned an AP Scholar award.",
+      "of": "f76f0d14",
+      "at": [
+        "southlake-christian:verdict.points[0].text"
+      ],
+      "t": "**El 88% de 188 exámenes AP** obtuvo un 3 o más en mayo de 2025, y 37 estudiantes obtuvieron un reconocimiento AP Scholar."
+    },
+    {
+      "text": "The transcript is easy to read",
+      "of": "e5bd7503",
+      "at": [
+        "southlake-christian:verdict.points[1].label"
+      ],
+      "t": "El expediente es fácil de leer"
+    },
+    {
+      "text": "A stated grading scale, set weights for Honors and AP, three named diplomas and no class rank.",
+      "of": "2453d054",
+      "at": [
+        "southlake-christian:verdict.points[1].text"
+      ],
+      "t": "Una escala de calificación declarada, valores fijos para Honors y AP, tres diplomas con nombre propio y sin puesto en la promoción."
+    },
+    {
+      "text": "Counseling starts early",
+      "of": "242a829e",
+      "at": [
+        "southlake-christian:verdict.points[2].label"
+      ],
+      "t": "La orientación empieza pronto"
+    },
+    {
+      "text": "Academic planning begins in grade 9, and the school says readiness work starts in Middle School. Testing is built into each year from grade 9.",
+      "of": "b9ba8ada",
+      "at": [
+        "southlake-christian:verdict.points[2].text"
+      ],
+      "t": "La planificación académica empieza en el grado 9, y la escuela dice que el trabajo de preparación empieza en Middle School. Cada año desde el grado 9 incluye exámenes."
+    },
+    {
+      "text": "State figures back the list",
+      "of": "6fb31b0f",
+      "at": [
+        "southlake-christian:verdict.points[3].label"
+      ],
+      "t": "Las cifras del estado respaldan la lista"
+    },
+    {
+      "text": "The state’s own data show how SouthLake applicants did at the six top NC public universities. That card sits beside this one.",
+      "of": "1788ca7b",
+      "at": [
+        "southlake-christian:verdict.points[3].text"
+      ],
+      "t": "Los datos del propio estado muestran cómo les fue a los solicitantes de SouthLake en las seis principales universidades públicas de NC. Esa tarjeta está junto a esta."
+    },
+    {
+      "text": "There is more than one path",
+      "of": "17a7adee",
+      "at": [
+        "southlake-christian:verdict.points[4].label"
+      ],
+      "t": "Hay más de un camino"
+    },
+    {
+      "text": "Three diplomas, three course levels and an internship program give students with different goals a route to graduation.",
+      "of": "7421ba69",
+      "at": [
+        "southlake-christian:verdict.points[4].text"
+      ],
+      "t": "Tres diplomas, tres niveles de curso y un programa de prácticas dan a estudiantes con metas distintas una vía para graduarse."
+    },
+    {
+      "text": "Which years does the college list cover? Does it show where students were admitted or where they enrolled?",
+      "of": "d24cea7c",
+      "at": [
+        "southlake-christian:verdict.checklist[0]"
+      ],
+      "t": "¿Qué años abarca la lista de universidades? ¿Muestra dónde fueron admitidos los estudiantes o dónde se matricularon?"
+    },
+    {
+      "text": "Where did last year’s graduates enroll, and how many went to each college?",
+      "of": "4d959cf2",
+      "at": [
+        "southlake-christian:verdict.checklist[1]"
+      ],
+      "t": "¿Dónde se matricularon los graduados del año pasado y cuántos fueron a cada universidad?"
+    },
+    {
+      "text": "The site says 15 AP courses and names 14, and the 2026-27 course list shows 13. Is AP Calculus AB offered this year?",
+      "of": "f143df0a",
+      "at": [
+        "southlake-christian:verdict.checklist[2]"
+      ],
+      "t": "El sitio dice 15 cursos AP y nombra 14, y la lista de cursos 2026-27 muestra 13. ¿Se ofrece AP Calculus AB este año?"
+    },
+    {
+      "text": "Can a strong 9th or 10th grader take an AP course? The profile says grades 11 and 12, and the Upper School page says 9–12.",
+      "of": "99b586bc",
+      "at": [
+        "southlake-christian:verdict.checklist[3]"
+      ],
+      "t": "¿Puede un buen estudiante de 9.º o 10.º grado tomar un curso AP? El perfil dice grados 11 y 12, y la página de Upper School dice 9–12."
+    },
+    {
+      "text": "Who will be my child’s college counselor, and how many seniors does each counselor work with?",
+      "of": "3102ba42",
+      "at": [
+        "southlake-christian:verdict.checklist[4]"
+      ],
+      "t": "¿Quién se encargará de la orientación universitaria de mi hijo, y con cuántos alumnos de último curso trabaja cada orientador?"
+    },
+    {
+      "text": "Which class earned the $3+ million in scholarships, and how many students shared it?",
+      "of": "1568c315",
+      "at": [
+        "southlake-christian:verdict.checklist[5]"
+      ],
+      "t": "¿Qué promoción obtuvo los más de $3 millones en becas, y entre cuántos estudiantes se repartieron?"
+    },
+    {
+      "text": "What share of AP exams scored 4 or 5, and which seven subjects had every exam at 3 or higher?",
+      "of": "4f753840",
+      "at": [
+        "southlake-christian:verdict.checklist[6]"
+      ],
+      "t": "¿Qué porcentaje de los exámenes AP obtuvo un 4 o un 5, y en qué siete materias todos los exámenes obtuvieron un 3 o más?"
+    },
+    {
+      "text": "How many seniors took the SAT and how many took the ACT?",
+      "of": "7829382e",
+      "at": [
+        "southlake-christian:verdict.checklist[7]"
+      ],
+      "t": "¿Cuántos estudiantes de último año hicieron el SAT y cuántos el ACT?"
+    },
+    {
+      "text": "What does Academic Development Center support cost in the Upper School, and how are testing accommodations arranged?",
+      "of": "7bdf842a",
+      "at": [
+        "southlake-christian:verdict.checklist[8]"
+      ],
+      "t": "¿Cuánto cuesta el apoyo del Academic Development Center en Upper School, y cómo se organizan las adaptaciones para los exámenes?"
+    },
+    {
+      "text": "Is the largest Upper School class section 18 students or 24? The Upper School page and the admissions FAQ give different numbers.",
+      "of": "4c87d8b4",
+      "at": [
+        "southlake-christian:verdict.checklist[9]"
+      ],
+      "t": "¿El grupo de clase más grande de Upper School es de 18 estudiantes o de 24? La página de Upper School y las preguntas frecuentes de admisiones dan cifras distintas."
     }
   ]
 }

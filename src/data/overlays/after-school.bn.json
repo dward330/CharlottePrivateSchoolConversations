@@ -54,7 +54,9 @@
         "charlotte-latin:coverage.rows[2].dismissal",
         "charlotte-latin:coverage.rows[3].dismissal",
         "charlotte-country-day:coverage.rows[3].dismissal",
-        "covenant-day:coverage.rows[2].dismissal"
+        "covenant-day:coverage.rows[2].dismissal",
+        "southlake-christian:coverage.rows[2].dismissal",
+        "southlake-christian:coverage.rows[3].dismissal"
       ]
     },
     {
@@ -80,6 +82,7 @@
         "charlotte-christian:coverage.summer.season",
         "cannon:coverage.summer.season",
         "gaston-day:coverage.summer.season",
+        "southlake-christian:coverage.summer.season",
         "trinity-episcopal:coverage.summer.season",
         "charlotte-prep:coverage.summer.season"
       ]
@@ -128,7 +131,8 @@
         "cannon:cost.fees[3].label",
         "carmel-christian:coverage.facts[4].label",
         "carmel-christian:cost.fees[4].label",
-        "gaston-day:coverage.facts[1].label"
+        "gaston-day:coverage.facts[1].label",
+        "southlake-christian:coverage.facts[2].label"
       ]
     },
     {
@@ -390,7 +394,8 @@
       "at": [
         "providence-day:cost.fees[4].value",
         "cannon:cost.fees[0].value",
-        "gaston-day:cost.fees[4].value"
+        "gaston-day:cost.fees[4].value",
+        "southlake-christian:cost.fees[3].value"
       ]
     },
     {
@@ -3090,7 +3095,8 @@
       "t": "$50",
       "of": "4d7cc3e6",
       "at": [
-        "charlotte-country-day:cost.fees[4].value"
+        "charlotte-country-day:cost.fees[4].value",
+        "southlake-christian:cost.fees[4].value"
       ]
     },
     {
@@ -3238,6 +3244,7 @@
       "of": "a3f22180",
       "at": [
         "charlotte-country-day:dayInside.words[0]",
+        "southlake-christian:dayInside.words[1]",
         "charlotte-prep:dayInside.words[1]"
       ]
     },
@@ -4730,7 +4737,8 @@
       "t": "ছুটি 2:45",
       "of": "26ed0109",
       "at": [
-        "davidson-day:coverage.rows[0].dismissal"
+        "davidson-day:coverage.rows[0].dismissal",
+        "southlake-christian:coverage.rows[1].dismissal"
       ]
     },
     {
@@ -6225,7 +6233,8 @@
       "t": "নিবন্ধন",
       "of": "83988d98",
       "at": [
-        "gaston-day:coverage.facts[2].label"
+        "gaston-day:coverage.facts[2].label",
+        "southlake-christian:coverage.facts[3].label"
       ]
     },
     {
@@ -6295,7 +6304,8 @@
       "t": "36 স্কুল-সপ্তাহ",
       "of": "6584e6c5",
       "at": [
-        "gaston-day:cost.periodsLabel"
+        "gaston-day:cost.periodsLabel",
+        "southlake-christian:cost.periodsLabel"
       ]
     },
     {
@@ -6619,7 +6629,8 @@
       "t": "নাশতা",
       "of": "ae0af9ed",
       "at": [
-        "gaston-day:dayInside.words[4]"
+        "gaston-day:dayInside.words[4]",
+        "southlake-christian:dayInside.words[0]"
       ]
     },
     {
@@ -6844,6 +6855,527 @@
       "of": "88b837f1",
       "at": [
         "gaston-day:verdict.checklist[8]"
+      ]
+    },
+    {
+      "t": "After School Care চলে Junior Kindergarten থেকে গ্রেড 6 পর্যন্ত। সোম থেকে বৃহস্পতিবার এটি খোলা থাকে সন্ধ্যা 6:00 পর্যন্ত, আর শুক্রবার বিকেল 5:30 পর্যন্ত।",
+      "of": "142aae2a",
+      "at": [
+        "southlake-christian:coverage.headline"
+      ]
+    },
+    {
+      "t": "শিশুরা নিজেদের ছুটির সময়েই যোগ দেয়: JK–2 দুপুর 2:30-এ, গ্রেড 3–5 দুপুর 2:45-এ এবং গ্রেড 6 বিকেল 3:10-এ।",
+      "of": "2a39a022",
+      "at": [
+        "southlake-christian:coverage.subhead"
+      ]
+    },
+    {
+      "t": "এখানকার হারগুলো স্কুলের 2026–27 New Family Guide থেকে নেওয়া। কর্মসূচির নিজের পাতা এনরোলমেন্ট প্ল্যান ধরে দাম ঠিক করার কথা বলে, কোনো অঙ্ক দেয় না।",
+      "of": "f163c10c",
+      "at": [
+        "southlake-christian:coverage.basisNote"
+      ]
+    },
+    {
+      "t": "ছুটি 2:30-এ",
+      "of": "3bf3dddd",
+      "at": [
+        "southlake-christian:coverage.rows[0].dismissal",
+        "charlotte-prep:coverage.rows[1].dismissal"
+      ]
+    },
+    {
+      "t": "After School Care · ঘণ্টায় $10 বা দিনে $20",
+      "of": "b8babe27",
+      "at": [
+        "southlake-christian:coverage.rows[0].flatLabel",
+        "southlake-christian:coverage.rows[1].flatLabel",
+        "southlake-christian:coverage.rows[2].flatLabel"
+      ]
+    },
+    {
+      "t": "গ্রীষ্ম আলাদা একটি কর্মসূচি: আট সপ্তাহ ধরে অর্ধদিবসের ক্যাম্প, সঙ্গে বাড়তি দুই ঘণ্টার দেখাশোনা, সকাল 8টা থেকে 9টা এবং বিকেল 4টা থেকে 5টা। গ্রীষ্মকালীন কার্যক্রম অংশটি দেখুন।",
+      "of": "6b11ae6b",
+      "at": [
+        "southlake-christian:coverage.summer.text"
+      ]
+    },
+    {
+      "t": "শুক্রবার",
+      "of": "247110f3",
+      "at": [
+        "southlake-christian:coverage.facts[0].label"
+      ]
+    },
+    {
+      "t": "দেখাশোনা শেষ হয় **শুক্রবার বিকেল 5:30-এ**, অন্য চার দিনের চেয়ে আধা ঘণ্টা আগে।",
+      "of": "1cc065fd",
+      "at": [
+        "southlake-christian:coverage.facts[0].text"
+      ]
+    },
+    {
+      "t": "কোথায়",
+      "of": "91dad0f8",
+      "at": [
+        "southlake-christian:coverage.facts[1].label"
+      ]
+    },
+    {
+      "t": "শিশুরা গ্রেড অনুযায়ী দুপুর 2:30 থেকে বিকেল 3:10-এর মধ্যে **Hampton Hall-এর নিচতলায়** হাজিরা দেয়। হলের বাইরে একটি রঙিন কার্ড দেখে বোঝা যায় কোথা থেকে শিশুকে নিতে হবে: Hampton Hall-এর বেজমেন্ট, খেলার মাঠ, Wilcox জিম বা অ্যাথলেটিক ফিল্ড।",
+      "of": "8b17b74b",
+      "at": [
+        "southlake-christian:coverage.facts[1].text"
+      ]
+    },
+    {
+      "t": "সন্ধ্যা 6:00-এ বন্ধ হওয়ার পর নিতে এলে **শিক্ষার্থীপ্রতি $25**। **তৃতীয়** বার দেরি থেকে প্রতিবার ফি **$50**।",
+      "of": "1dc77af6",
+      "at": [
+        "southlake-christian:coverage.facts[2].text"
+      ]
+    },
+    {
+      "t": "**FACTS Family Portal**-এ থাকা After School Care ফর্মের মাধ্যমে। পরিবার একটি এনরোলমেন্ট প্ল্যান এবং কোন কোন দিন লাগতে পারে তা বেছে নেয়। নিবন্ধন সারা বছর খোলা থাকে, আর পরিবার নাম প্রত্যাহারের ফর্ম না পাঠানো পর্যন্ত নাম লেখানো থাকে।",
+      "of": "0e29bbb9",
+      "at": [
+        "southlake-christian:coverage.facts[3].text"
+      ]
+    },
+    {
+      "t": "দিন বদলানো",
+      "of": "9c86e719",
+      "at": [
+        "southlake-christian:coverage.facts[4].label"
+      ]
+    },
+    {
+      "t": "**অন্তত 5 দিন আগে** পরিচালককে ইমেইল করুন। বদলানো যাবে কি না, তা নির্ভর করে জায়গা থাকার ওপর। বেছে নেওয়া দিন অদলবদল করা যায় না, আর বাদ যাওয়া দিনের জন্য স্কুল টাকা ফেরত বা ক্রেডিট দেয় না, অসুস্থতার দিনের জন্যও নয়।",
+      "of": "a873fdaf",
+      "at": [
+        "southlake-christian:coverage.facts[4].text"
+      ]
+    },
+    {
+      "t": "স্কুলের ছুটি",
+      "of": "8c46a937",
+      "at": [
+        "southlake-christian:coverage.facts[5].label"
+      ]
+    },
+    {
+      "t": "দেখাশোনা চলে শুধু স্কুলের দিনে। শিক্ষকদের কর্মদিবসে এবং শরৎ, বড়দিন ও ইস্টারের ছুটিতে বন্ধ থাকে। কোনো শিক্ষক-কর্মদিবসে শিশুদের দেখাশোনার ব্যবস্থা থাকলে তা স্কুলের ক্যালেন্ডারের মাধ্যমে জানানো হয়।",
+      "of": "8b721ff7",
+      "at": [
+        "southlake-christian:coverage.facts[5].text"
+      ]
+    },
+    {
+      "t": "গাড়ির লাইন থেকে শিশুকে না নিলে",
+      "of": "15e99eec",
+      "at": [
+        "southlake-christian:coverage.facts[6].label"
+      ]
+    },
+    {
+      "t": "JK–6-এর কোনো শিক্ষার্থী **বিকেল 3:25**-এও অপেক্ষায় থাকলে তাকে After School Care-এ নিয়ে যাওয়া হয়। গ্রেড 7–12-এর শিক্ষার্থীরা প্যাভিলিয়নে অপেক্ষা করতে পারে।",
+      "of": "cc47d439",
+      "at": [
+        "southlake-christian:coverage.facts[6].text"
+      ]
+    },
+    {
+      "t": "যোগাযোগ",
+      "of": "73ac94c3",
+      "at": [
+        "southlake-christian:coverage.facts[7].label"
+      ]
+    },
+    {
+      "t": "**Katy Manson**, Director of After-School & Enrichment Programs: (704) 200-5745, kmanson@southlakechristian.org।",
+      "of": "1db2d148",
+      "at": [
+        "southlake-christian:coverage.facts[7].text"
+      ]
+    },
+    {
+      "t": "গ্রেড 7–12-এর জন্য দেখাশোনা নেই",
+      "of": "cf59d5b5",
+      "at": [
+        "southlake-christian:coverage.facts[8].label"
+      ]
+    },
+    {
+      "t": "কর্মসূচিটি কেবল **Junior Kindergarten থেকে গ্রেড 6** পর্যন্তই। গ্রেড 7–12-এর জন্য স্কুলের পরের কোনো দেখাশোনার কথা স্কুল প্রকাশ করে না।",
+      "of": "c347313c",
+      "at": [
+        "southlake-christian:coverage.facts[8].text"
+      ]
+    },
+    {
+      "t": "After School Care-এর খরচ ঘণ্টায় $10 বা দিনে $20, আর ভাইবোনের জন্য 10% ছাড়।",
+      "of": "5ea76343",
+      "at": [
+        "southlake-christian:cost.headline"
+      ]
+    },
+    {
+      "t": "দৈনিক হারে পাঁচ বিকেলের খরচ দাঁড়ায় সপ্তাহে $100। স্কুল সাপ্তাহিক, মাসিক বা বার্ষিক কোনো দাম প্রকাশ করে না।",
+      "of": "1a4262f7",
+      "at": [
+        "southlake-christian:cost.subhead"
+      ]
+    },
+    {
+      "t": "দৈনিক হার · JK–6",
+      "of": "466d3749",
+      "at": [
+        "southlake-christian:cost.rows[0].label"
+      ]
+    },
+    {
+      "t": "দৈনিক হার · JK–6 · দিনে $20",
+      "of": "97a016a3",
+      "at": [
+        "southlake-christian:cost.rows[0].panelLabel"
+      ]
+    },
+    {
+      "t": "ঘণ্টার হার · দিনে এক ঘণ্টা",
+      "of": "e37b6392",
+      "at": [
+        "southlake-christian:cost.rows[1].label"
+      ]
+    },
+    {
+      "t": "ঘণ্টার হার · JK–6 · দিনে এক ঘণ্টা, $10",
+      "of": "27673973",
+      "at": [
+        "southlake-christian:cost.rows[1].panelLabel"
+      ]
+    },
+    {
+      "t": "কোন হারে খরচ কম, তা নির্ভর করে কখন নিতে আসবেন তার ওপর",
+      "of": "f13664a4",
+      "at": [
+        "southlake-christian:cost.aside.title"
+      ]
+    },
+    {
+      "t": "ঘণ্টায় $10 হারে দুই ঘণ্টার খরচ $20-এর দৈনিক হারের সমান। প্রথম ঘণ্টার মধ্যে শিশুকে নিয়ে গেলে ঘণ্টার হিসাবে খরচ কম পড়ে। শিশু দুই ঘণ্টার বেশি থাকলে দিনের হিসাবে খরচ কম পড়ে। এক ঘণ্টার কম সময়ের বিল কীভাবে হয়, স্কুল তা জানায় না।",
+      "of": "be3db804",
+      "at": [
+        "southlake-christian:cost.aside.text"
+      ]
+    },
+    {
+      "t": "দৈনিক হার",
+      "of": "9efab828",
+      "at": [
+        "southlake-christian:cost.fees[0].label"
+      ]
+    },
+    {
+      "t": "$20/day",
+      "of": "963ce750",
+      "at": [
+        "southlake-christian:cost.fees[0].value"
+      ]
+    },
+    {
+      "t": "ঘণ্টার হার, শিক্ষার্থীপ্রতি",
+      "of": "945273de",
+      "at": [
+        "southlake-christian:cost.fees[1].label"
+      ]
+    },
+    {
+      "t": "$10/hour",
+      "of": "be31b121",
+      "at": [
+        "southlake-christian:cost.fees[1].value"
+      ]
+    },
+    {
+      "t": "ভাইবোন ছাড়, স্কুলের পরের দেখাশোনার সব কর্মসূচিতে",
+      "of": "0f54808b",
+      "at": [
+        "southlake-christian:cost.fees[2].label"
+      ]
+    },
+    {
+      "t": "10%",
+      "of": "5433b6b3",
+      "at": [
+        "southlake-christian:cost.fees[2].value"
+      ]
+    },
+    {
+      "t": "সন্ধ্যা 6:00-এর পর দেরিতে নিতে আসা, শিক্ষার্থীপ্রতি",
+      "of": "3fbebecc",
+      "at": [
+        "southlake-christian:cost.fees[3].label"
+      ]
+    },
+    {
+      "t": "দেরিতে নিতে আসা, তৃতীয় বার থেকে",
+      "of": "dcc855fa",
+      "at": [
+        "southlake-christian:cost.fees[4].label"
+      ]
+    },
+    {
+      "t": "স্কুলগুলোর মধ্যে তুলনা করার সুবিধার্থে এই পাতা 36-সপ্তাহের শিক্ষাবর্ষ ধরে নেয়। SouthLake এই সংখ্যা প্রকাশ করে না। এর টিউশনের পাতায় After School Program-এর খরচ $0 থেকে $420 লেখা আছে, কিন্তু তা কোন সময়কালের জন্য, সেটি বলা নেই। কর্মসূচির পাতায় একটি Flexible Plan ও একটি Semester Commitment Plan-এর নাম আছে, আর এগুলোর দাম আছে Family Portal-এর নিবন্ধন ফর্মে। নিবন্ধনের টাকা ফেরতযোগ্য নয়।",
+      "of": "02460ab1",
+      "at": [
+        "southlake-christian:cost.fees[5].label"
+      ]
+    },
+    {
+      "t": "পড়া হয়েছে 2026-12-27। ঘণ্টায় $10 ও দিনে $20 নেওয়া হয়েছে 2026–27 New Family Guide (প্রকাশ 10 আগস্ট 2026), p. 37 থেকে; লাইভ After the Academics পাতায় কোনো হার ছাপা নেই। 36 সপ্তাহের গুণকটি আমাদের অনুমান। টিউশনের পাতার $420 কোন সময়কালের, তা লেখা নেই।",
+      "of": "53aa2c93",
+      "at": [
+        "southlake-christian:cost.flags[0].text"
+      ]
+    },
+    {
+      "t": "Flexible Plan বা Semester Commitment Plan-এর দাম, সাপ্তাহিক বা বার্ষিক মোট, কিংবা এক ঘণ্টার কম সময়ের বিল কীভাবে হয়, স্কুল তা প্রকাশ করে না।",
+      "of": "074fac98",
+      "at": [
+        "southlake-christian:cost.flags[1].text"
+      ]
+    },
+    {
+      "t": "হালকা নাস্তা, কোনো কোনো দিন বাড়ির কাজের সময়, তারপর নিতে আসা পর্যন্ত খেলা, নানা কার্যক্রম ও মুক্ত খেলা।",
+      "of": "a5e3d917",
+      "at": [
+        "southlake-christian:dayInside.headline"
+      ]
+    },
+    {
+      "t": "স্কুল বিকেলটির বর্ণনা দেয়, কিন্তু এর ঘড়ি-ধরা কোনো সূচি প্রকাশ করে না।",
+      "of": "dcf99ae7",
+      "at": [
+        "southlake-christian:dayInside.subhead"
+      ]
+    },
+    {
+      "t": "খেলা ও কার্যক্রম",
+      "of": "3714c2b6",
+      "at": [
+        "southlake-christian:dayInside.words[2]"
+      ]
+    },
+    {
+      "t": "মুক্ত খেলা",
+      "of": "87ffb257",
+      "at": [
+        "southlake-christian:dayInside.words[3]"
+      ]
+    },
+    {
+      "t": "খেলাধুলা",
+      "of": "209a72ba",
+      "at": [
+        "southlake-christian:dayInside.words[4]"
+      ]
+    },
+    {
+      "t": "ঘরোয়া পরিবেশ",
+      "of": "e65ec322",
+      "at": [
+        "southlake-christian:dayInside.words[5]"
+      ]
+    },
+    {
+      "t": "খণ্ডকালীন ও পূর্ণকালীন কর্মীরা শিশুদের দেখাশোনা করেন। প্রত্যেক শিশু নাস্তা পায়, আর নির্ধারিত দিনগুলোতে বাড়ির কাজের জন্য আলাদা সময় থাকে, সঙ্গে দরকারি উপকরণ ও মনোযোগ দেওয়ার মতো জায়গা। বিকেলের বাকি সময় কাটে খেলা, খেলাধুলা, নানা কার্যক্রম ও মুক্ত খেলায়। স্কুল বলে, তাদের লক্ষ্য প্রত্যেক শিশুর জন্য আন্তরিক, ঘরের মতো একটি জায়গা।",
+      "of": "9a958080",
+      "at": [
+        "southlake-christian:dayInside.wordsText"
+      ]
+    },
+    {
+      "t": "স্কুল ছুটির পর **Student Enrichment Programs**-ও চালায়, যার নেতৃত্বে থাকেন স্কুলের নিজের শিক্ষক ও কর্মীরা। কোনো কর্মসূচিতে অন্য কিছু বলা না থাকলে প্রতিটি নিজের নির্ধারিত দিনে **বিকেল 3:30 থেকে 5:00** পর্যন্ত বসে। স্কুলের দেওয়া উদাহরণের মধ্যে আছে Jr. Eagle Flag Football, Bible Journaling, SouthLake Christian Sisterhood ও Musical Theatre। বছরের বিভিন্ন সময়ে নাম লেখানোর পর্ব চলে, তখন পরিবার FACTS Family Portal-এর আলাদা একটি ফর্মে নাম লেখায়। প্রতিটি কর্মসূচির গ্রেড, দিন, প্রশিক্ষক ও ফি ওই ফর্মে থাকে। পরিবার একবার নিবন্ধন করলে কর্মসূচির ফি আর ফেরত দেওয়া হয় না।",
+      "of": "5698505c",
+      "at": [
+        "southlake-christian:dayInside.catalogIntro"
+      ]
+    },
+    {
+      "t": "স্কুল কয়েকটি enrichment কর্মসূচির নাম দেয়, কিন্তু দিন, গ্রেড বা ফি-সহ সেগুলোর কোনো উন্মুক্ত তালিকা দেয় না। তালিকাটি আছে Family Portal-এর নিবন্ধন ফর্মে, তাই এখানে কোনো ক্লাস-তালিকা নেই।",
+      "of": "af0116dd",
+      "at": [
+        "southlake-christian:dayInside.flags[0].text"
+      ]
+    },
+    {
+      "t": "বিকেলের ঘড়ি-ধরা সূচি, কর্মী-শিশু অনুপাত বা কর্মসূচিটি কতজন শিশু নেয়, স্কুল তা প্রকাশ করে না।",
+      "of": "b1e5de3a",
+      "at": [
+        "southlake-christian:dayInside.flags[1].text"
+      ]
+    },
+    {
+      "t": "JK থেকে গ্রেড 6 পর্যন্ত সন্ধ্যা 6:00 অবধি দেখাশোনা, ঘণ্টা ও দিনের সহজ হারে।",
+      "of": "24df64ec",
+      "at": [
+        "southlake-christian:verdict.headline"
+      ]
+    },
+    {
+      "t": "প্রতিটি এনরোলমেন্ট প্ল্যানের খরচ কত জিজ্ঞেস করুন, আর শুক্রবার আগে বন্ধ হয়, সে কথা মাথায় রেখে পরিকল্পনা করুন।",
+      "of": "a44bdfeb",
+      "at": [
+        "southlake-christian:verdict.subhead"
+      ]
+    },
+    {
+      "t": "সোম থেকে বৃহস্পতিবার **দেখাশোনা চলে সন্ধ্যা 6:00 পর্যন্ত**, Junior Kindergarten থেকে গ্রেড 6-এর জন্য।",
+      "of": "ff4e6249",
+      "at": [
+        "southlake-christian:verdict.strengths[0]"
+      ]
+    },
+    {
+      "t": "**প্রতিটি গ্রেডের নিজের ছুটির সময়েই এটি শুরু হয়**, JK–2-এর জন্য দুপুর 2:30 থেকে, তাই মাঝে কোনো ফাঁকা সময় সামলাতে হয় না।",
+      "of": "f1eeb6df",
+      "at": [
+        "southlake-christian:verdict.strengths[1]"
+      ]
+    },
+    {
+      "t": "**স্কুল দুটি সহজ হার দেয়**: ঘণ্টায় $10 বা দিনে $20, আর ভাইবোনের জন্য 10% ছাড়।",
+      "of": "de65829a",
+      "at": [
+        "southlake-christian:verdict.strengths[2]"
+      ]
+    },
+    {
+      "t": "**নিবন্ধন সারা বছর খোলা থাকে।** পরিবার বছরের যেকোনো সময় যোগ দিতে পারে।",
+      "of": "0881dcbf",
+      "at": [
+        "southlake-christian:verdict.strengths[3]"
+      ]
+    },
+    {
+      "t": "নির্ধারিত দিনগুলোতে **বাড়ির কাজের আলাদা সময় আছে**, আর প্রত্যেক শিশু নাস্তা পায়।",
+      "of": "e4760963",
+      "at": [
+        "southlake-christian:verdict.strengths[4]"
+      ]
+    },
+    {
+      "t": "**দেখাশোনার পাশাপাশি enrichment কর্মসূচিও চলে**, যার নেতৃত্বে থাকেন স্কুলের নিজের শিক্ষক ও কর্মীরা।",
+      "of": "4d4211dd",
+      "at": [
+        "southlake-christian:verdict.strengths[5]"
+      ]
+    },
+    {
+      "t": "**শুক্রবার বিকেল 5:30-এর মধ্যে নিতে আসতে হয়**, অন্য দিনের চেয়ে আধা ঘণ্টা আগে।",
+      "of": "610e28e1",
+      "at": [
+        "southlake-christian:verdict.watchouts[0]"
+      ]
+    },
+    {
+      "t": "**প্ল্যানের দাম সবার জন্য প্রকাশিত নয়।** কর্মসূচির পাতায় একটি Flexible Plan ও একটি Semester Commitment Plan-এর নাম আছে, দাম আছে Family Portal-এর ফর্মে।",
+      "of": "9fb6a9f6",
+      "at": [
+        "southlake-christian:verdict.watchouts[1]"
+      ]
+    },
+    {
+      "t": "**দেরির ফি বাড়তে থাকে।** বন্ধ হওয়ার পর শিক্ষার্থীপ্রতি $25, তারপর তৃতীয় বার দেরি থেকে প্রতিবার $50।",
+      "of": "753d3387",
+      "at": [
+        "southlake-christian:verdict.watchouts[2]"
+      ]
+    },
+    {
+      "t": "**বাদ যাওয়া দিনের জন্য টাকা ফেরত বা ক্রেডিট নেই**, অসুস্থতার দিনের জন্যও নয়, আর বেছে নেওয়া দিন অদলবদল করা যায় না।",
+      "of": "caf305f4",
+      "at": [
+        "southlake-christian:verdict.watchouts[3]"
+      ]
+    },
+    {
+      "t": "**স্কুলের ছুটি বা শিক্ষকদের কর্মদিবসে দেখাশোনা নেই**, যদি না স্কুল আলাদা করে শিশুদের দেখাশোনার দিন রাখে।",
+      "of": "fd3d579e",
+      "at": [
+        "southlake-christian:verdict.watchouts[4]"
+      ]
+    },
+    {
+      "t": "**গ্রেড 7–12-এর জন্য দেখাশোনা নেই।** কর্মসূচিটি গ্রেড 6-এই শেষ।",
+      "of": "a758fae6",
+      "at": [
+        "southlake-christian:verdict.watchouts[5]"
+      ]
+    },
+    {
+      "t": "Flexible Plan ও Semester Commitment Plan-এর কোনটির খরচ কত?",
+      "of": "7e8ad53a",
+      "at": [
+        "southlake-christian:verdict.checklist[0]"
+      ]
+    },
+    {
+      "t": "ঘণ্টায় $10 ও দিনে $20 কি এখনো চালু হার, আর এক ঘণ্টার কম সময়ের বিল কীভাবে করেন?",
+      "of": "ee52951d",
+      "at": [
+        "southlake-christian:verdict.checklist[1]"
+      ]
+    },
+    {
+      "t": "আপনাদের টিউশনের পাতায় After School Program-এর খরচ $0 থেকে $420 লেখা আছে। এটি কি মাসে, সেমিস্টারে, নাকি বছরে?",
+      "of": "bb49ec5e",
+      "at": [
+        "southlake-christian:verdict.checklist[2]"
+      ]
+    },
+    {
+      "t": "দেখাশোনা কি প্রতি শুক্রবার বিকেল 5:30-এ শেষ হয়? আপনাদের ভর্তি-বিষয়ক FAQ বলে, সোম থেকে শুক্রবার সন্ধ্যা 6:00।",
+      "of": "d9821119",
+      "at": [
+        "southlake-christian:verdict.checklist[3]"
+      ]
+    },
+    {
+      "t": "শুক্রবারে কি দেরির ফি বিকেল 5:30 থেকেই শুরু হয়?",
+      "of": "2803bb4b",
+      "at": [
+        "southlake-christian:verdict.checklist[4]"
+      ]
+    },
+    {
+      "t": "একজন বড় মানুষ কতজন শিশুকে দেখেন, আর বিকেল 5:30-এ সাধারণত কতজন শিশু থাকে?",
+      "of": "562042b2",
+      "at": [
+        "southlake-christian:verdict.checklist[5]"
+      ]
+    },
+    {
+      "t": "এই সেমিস্টারে কোন কোন enrichment কর্মসূচি চলে, কোন কোন দিনে, আর প্রতিটির খরচ কত?",
+      "of": "84d8606b",
+      "at": [
+        "southlake-christian:verdict.checklist[6]"
+      ]
+    },
+    {
+      "t": "একই বিকেলে কি কোনো শিশু After School Care ও একটি enrichment কর্মসূচি, দুটিতেই যেতে পারে?",
+      "of": "49f6793c",
+      "at": [
+        "southlake-christian:verdict.checklist[7]"
+      ]
+    },
+    {
+      "t": "শিক্ষকদের কোন কোন কর্মদিবসে শিশুদের দেখাশোনার ব্যবস্থা থাকবে, আর তার খরচ কত?",
+      "of": "872b93a2",
+      "at": [
+        "southlake-christian:verdict.checklist[8]"
       ]
     },
     {
@@ -7270,13 +7802,6 @@
       "of": "1e712fe6",
       "at": [
         "charlotte-prep:coverage.rows[0].flatLabel"
-      ]
-    },
-    {
-      "t": "ছুটি 2:30-এ",
-      "of": "3bf3dddd",
-      "at": [
-        "charlotte-prep:coverage.rows[1].dismissal"
       ]
     },
     {

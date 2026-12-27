@@ -54,7 +54,9 @@
         "charlotte-latin:coverage.rows[2].dismissal",
         "charlotte-latin:coverage.rows[3].dismissal",
         "charlotte-country-day:coverage.rows[3].dismissal",
-        "covenant-day:coverage.rows[2].dismissal"
+        "covenant-day:coverage.rows[2].dismissal",
+        "southlake-christian:coverage.rows[2].dismissal",
+        "southlake-christian:coverage.rows[3].dismissal"
       ]
     },
     {
@@ -80,6 +82,7 @@
         "charlotte-christian:coverage.summer.season",
         "cannon:coverage.summer.season",
         "gaston-day:coverage.summer.season",
+        "southlake-christian:coverage.summer.season",
         "trinity-episcopal:coverage.summer.season",
         "charlotte-prep:coverage.summer.season"
       ]
@@ -128,7 +131,8 @@
         "cannon:cost.fees[3].label",
         "carmel-christian:coverage.facts[4].label",
         "carmel-christian:cost.fees[4].label",
-        "gaston-day:coverage.facts[1].label"
+        "gaston-day:coverage.facts[1].label",
+        "southlake-christian:coverage.facts[2].label"
       ]
     },
     {
@@ -390,7 +394,8 @@
       "at": [
         "providence-day:cost.fees[4].value",
         "cannon:cost.fees[0].value",
-        "gaston-day:cost.fees[4].value"
+        "gaston-day:cost.fees[4].value",
+        "southlake-christian:cost.fees[3].value"
       ]
     },
     {
@@ -3090,7 +3095,8 @@
       "t": "$50",
       "of": "4d7cc3e6",
       "at": [
-        "charlotte-country-day:cost.fees[4].value"
+        "charlotte-country-day:cost.fees[4].value",
+        "southlake-christian:cost.fees[4].value"
       ]
     },
     {
@@ -3238,6 +3244,7 @@
       "of": "a3f22180",
       "at": [
         "charlotte-country-day:dayInside.words[0]",
+        "southlake-christian:dayInside.words[1]",
         "charlotte-prep:dayInside.words[1]"
       ]
     },
@@ -4730,7 +4737,8 @@
       "t": "تعطیلی 2:45",
       "of": "26ed0109",
       "at": [
-        "davidson-day:coverage.rows[0].dismissal"
+        "davidson-day:coverage.rows[0].dismissal",
+        "southlake-christian:coverage.rows[1].dismissal"
       ]
     },
     {
@@ -6225,7 +6233,8 @@
       "t": "ثبت‌نام",
       "of": "83988d98",
       "at": [
-        "gaston-day:coverage.facts[2].label"
+        "gaston-day:coverage.facts[2].label",
+        "southlake-christian:coverage.facts[3].label"
       ]
     },
     {
@@ -6295,7 +6304,8 @@
       "t": "36 هفتهٔ تحصیلی",
       "of": "6584e6c5",
       "at": [
-        "gaston-day:cost.periodsLabel"
+        "gaston-day:cost.periodsLabel",
+        "southlake-christian:cost.periodsLabel"
       ]
     },
     {
@@ -6619,7 +6629,8 @@
       "t": "میان‌وعده",
       "of": "ae0af9ed",
       "at": [
-        "gaston-day:dayInside.words[4]"
+        "gaston-day:dayInside.words[4]",
+        "southlake-christian:dayInside.words[0]"
       ]
     },
     {
@@ -6844,6 +6855,527 @@
       "of": "88b837f1",
       "at": [
         "gaston-day:verdict.checklist[8]"
+      ]
+    },
+    {
+      "t": "After School Care از Junior Kindergarten تا پایهٔ 6 را پوشش می‌دهد. دوشنبه تا پنجشنبه تا ساعت 6:00 p.m. و جمعه تا ساعت 5:30 p.m. برقرار است.",
+      "of": "142aae2a",
+      "at": [
+        "southlake-christian:coverage.headline"
+      ]
+    },
+    {
+      "t": "کودکان هنگام تعطیلی پایهٔ خود می‌پیوندند: 2:30 برای JK–2، 2:45 برای پایه‌های 3–5 و 3:10 برای پایهٔ 6.",
+      "of": "2a39a022",
+      "at": [
+        "southlake-christian:coverage.subhead"
+      ]
+    },
+    {
+      "t": "نرخ‌های نشان‌داده‌شده از راهنمای 2026–27 مدرسه برای خانواده‌های جدید (New Family Guide) است. صفحهٔ خودِ برنامه قیمت مراقبت را بر حسب طرح ثبت‌نام می‌داند و رقمی چاپ نمی‌کند.",
+      "of": "f163c10c",
+      "at": [
+        "southlake-christian:coverage.basisNote"
+      ]
+    },
+    {
+      "t": "تعطیلی ساعت 2:30",
+      "of": "3bf3dddd",
+      "at": [
+        "southlake-christian:coverage.rows[0].dismissal",
+        "charlotte-prep:coverage.rows[1].dismissal"
+      ]
+    },
+    {
+      "t": "After School Care · $10 در ساعت یا $20 در روز",
+      "of": "b8babe27",
+      "at": [
+        "southlake-christian:coverage.rows[0].flatLabel",
+        "southlake-christian:coverage.rows[1].flatLabel",
+        "southlake-christian:coverage.rows[2].flatLabel"
+      ]
+    },
+    {
+      "t": "تابستان برنامه‌ای جداگانه است: اردوهای نیم‌روز در هشت هفته، با دو ساعت مراقبت اضافی، از 8 تا 9 a.m. و از 4 تا 5 p.m. بخش «برنامه‌های تابستانی» را ببینید.",
+      "of": "6b11ae6b",
+      "at": [
+        "southlake-christian:coverage.summer.text"
+      ]
+    },
+    {
+      "t": "جمعه‌ها",
+      "of": "247110f3",
+      "at": [
+        "southlake-christian:coverage.facts[0].label"
+      ]
+    },
+    {
+      "t": "مراقبت **جمعه‌ها ساعت 5:30 p.m.** پایان می‌یابد، نیم ساعت زودتر از چهار روز دیگر.",
+      "of": "1cc065fd",
+      "at": [
+        "southlake-christian:coverage.facts[0].text"
+      ]
+    },
+    {
+      "t": "کجا",
+      "of": "91dad0f8",
+      "at": [
+        "southlake-christian:coverage.facts[1].label"
+      ]
+    },
+    {
+      "t": "کودکان بسته به پایه، بین ساعت 2:30 و 3:10 p.m.، به **طبقهٔ پایین Hampton Hall** می‌آیند و حضورشان ثبت می‌شود. یک کارت رنگی بیرون سالن نشان می‌دهد کودک را از کجا تحویل بگیرید: زیرزمین Hampton Hall، زمین بازی، سالن ورزش Wilcox یا زمین ورزشی.",
+      "of": "8b17b74b",
+      "at": [
+        "southlake-christian:coverage.facts[1].text"
+      ]
+    },
+    {
+      "t": "**$25 برای هر دانش‌آموز** برای تحویل پس از پایان کار در ساعت 6:00 p.m. از **سومین** تحویل دیرهنگام، این هزینه هر بار **$50** است.",
+      "of": "1dc77af6",
+      "at": [
+        "southlake-christian:coverage.facts[2].text"
+      ]
+    },
+    {
+      "t": "از راه فرم After School Care در **FACTS Family Portal**. خانواده‌ها یک طرح ثبت‌نام و روزهایی را که انتظار دارند استفاده کنند انتخاب می‌کنند. ثبت‌نام در تمام سال باز است، و عضویت تا زمانی که خانواده فرم انصراف را بفرستد ادامه می‌یابد.",
+      "of": "0e29bbb9",
+      "at": [
+        "southlake-christian:coverage.facts[3].text"
+      ]
+    },
+    {
+      "t": "تغییر روزها",
+      "of": "9c86e719",
+      "at": [
+        "southlake-christian:coverage.facts[4].label"
+      ]
+    },
+    {
+      "t": "**دست‌کم 5 روز پیش‌تر** به مدیر برنامه ایمیل بزنید. تغییر به وجود جا بستگی دارد. روزهای انتخاب‌شده را نمی‌توان با روز دیگری عوض کرد، و مدرسه برای روزی که کودک نیاید، از جمله روزهای بیماری، بازپرداخت یا اعتباری نمی‌دهد.",
+      "of": "a873fdaf",
+      "at": [
+        "southlake-christian:coverage.facts[4].text"
+      ]
+    },
+    {
+      "t": "تعطیلات مدرسه",
+      "of": "8c46a937",
+      "at": [
+        "southlake-christian:coverage.facts[5].label"
+      ]
+    },
+    {
+      "t": "مراقبت تنها در روزهای مدرسه برقرار است. در روزهای کاری معلمان و در تعطیلات پاییز، کریسمس و عید پاک بسته است. مراقبت از کودک در یک روز کاری معلمان، هر گاه برنامه‌ریزی شود، از راه تقویم مدرسه ارائه می‌شود.",
+      "of": "8b721ff7",
+      "at": [
+        "southlake-christian:coverage.facts[5].text"
+      ]
+    },
+    {
+      "t": "تحویل گرفته نشده در صف خودروها",
+      "of": "15e99eec",
+      "at": [
+        "southlake-christian:coverage.facts[6].label"
+      ]
+    },
+    {
+      "t": "دانش‌آموز JK–6 که ساعت **3:25 p.m.** هنوز منتظر باشد به After School Care برده می‌شود. دانش‌آموزان پایه‌های 7–12 می‌توانند زیر سایبان (pavilion) منتظر بمانند.",
+      "of": "cc47d439",
+      "at": [
+        "southlake-christian:coverage.facts[6].text"
+      ]
+    },
+    {
+      "t": "تماس",
+      "of": "73ac94c3",
+      "at": [
+        "southlake-christian:coverage.facts[7].label"
+      ]
+    },
+    {
+      "t": "**Katy Manson**، مدیر برنامه‌های پس از مدرسه و غنی‌سازی: (704) 200-5745، kmanson@southlakechristian.org.",
+      "of": "1db2d148",
+      "at": [
+        "southlake-christian:coverage.facts[7].text"
+      ]
+    },
+    {
+      "t": "بدون مراقبت برای پایه‌های 7–12",
+      "of": "cf59d5b5",
+      "at": [
+        "southlake-christian:coverage.facts[8].label"
+      ]
+    },
+    {
+      "t": "این برنامه **تنها Junior Kindergarten تا پایهٔ 6** را پوشش می‌دهد. مدرسه هیچ مراقبت پس از مدرسه‌ای برای پایه‌های 7–12 منتشر نمی‌کند.",
+      "of": "c347313c",
+      "at": [
+        "southlake-christian:coverage.facts[8].text"
+      ]
+    },
+    {
+      "t": "After School Care $10 در ساعت یا $20 در روز هزینه دارد، با 10% تخفیف برای خواهر و برادر.",
+      "of": "5ea76343",
+      "at": [
+        "southlake-christian:cost.headline"
+      ]
+    },
+    {
+      "t": "پنج بعدازظهر با نرخ روزانه در مجموع $100 در هفته می‌شود. مدرسه هیچ قیمت هفتگی، ماهانه یا سالانه‌ای منتشر نمی‌کند.",
+      "of": "1a4262f7",
+      "at": [
+        "southlake-christian:cost.subhead"
+      ]
+    },
+    {
+      "t": "نرخ روزانه · JK–6",
+      "of": "466d3749",
+      "at": [
+        "southlake-christian:cost.rows[0].label"
+      ]
+    },
+    {
+      "t": "نرخ روزانه · JK–6 · $20 در روز",
+      "of": "97a016a3",
+      "at": [
+        "southlake-christian:cost.rows[0].panelLabel"
+      ]
+    },
+    {
+      "t": "نرخ ساعتی · روزی یک ساعت",
+      "of": "e37b6392",
+      "at": [
+        "southlake-christian:cost.rows[1].label"
+      ]
+    },
+    {
+      "t": "نرخ ساعتی · JK–6 · روزی یک ساعت با نرخ $10",
+      "of": "27673973",
+      "at": [
+        "southlake-christian:cost.rows[1].panelLabel"
+      ]
+    },
+    {
+      "t": "اینکه کدام نرخ ارزان‌تر است به ساعت تحویل بستگی دارد",
+      "of": "f13664a4",
+      "at": [
+        "southlake-christian:cost.aside.title"
+      ]
+    },
+    {
+      "t": "با $10 در ساعت، دو ساعت برابر نرخ روزانهٔ $20 هزینه دارد. برای کودکی که در ساعت نخست تحویل گرفته شود نرخ ساعتی ارزان‌تر است. برای کودکی که بیش از دو ساعت بماند نرخ روزانه ارزان‌تر است. مدرسه نمی‌گوید بخشی از یک ساعت چگونه حساب می‌شود.",
+      "of": "be3db804",
+      "at": [
+        "southlake-christian:cost.aside.text"
+      ]
+    },
+    {
+      "t": "نرخ روزانه",
+      "of": "9efab828",
+      "at": [
+        "southlake-christian:cost.fees[0].label"
+      ]
+    },
+    {
+      "t": "$20 در روز",
+      "of": "963ce750",
+      "at": [
+        "southlake-christian:cost.fees[0].value"
+      ]
+    },
+    {
+      "t": "نرخ ساعتی، برای هر دانش‌آموز",
+      "of": "945273de",
+      "at": [
+        "southlake-christian:cost.fees[1].label"
+      ]
+    },
+    {
+      "t": "$10 در ساعت",
+      "of": "be31b121",
+      "at": [
+        "southlake-christian:cost.fees[1].value"
+      ]
+    },
+    {
+      "t": "تخفیف خواهر و برادر، در همهٔ برنامه‌های مراقبت پس از مدرسه",
+      "of": "0f54808b",
+      "at": [
+        "southlake-christian:cost.fees[2].label"
+      ]
+    },
+    {
+      "t": "10%",
+      "of": "5433b6b3",
+      "at": [
+        "southlake-christian:cost.fees[2].value"
+      ]
+    },
+    {
+      "t": "تحویل با تأخیر پس از 6:00 p.m.، برای هر دانش‌آموز",
+      "of": "3fbebecc",
+      "at": [
+        "southlake-christian:cost.fees[3].label"
+      ]
+    },
+    {
+      "t": "تحویل با تأخیر، از بار سوم",
+      "of": "dcc855fa",
+      "at": [
+        "southlake-christian:cost.fees[4].label"
+      ]
+    },
+    {
+      "t": "این صفحه یک سال تحصیلی 36 هفته‌ای را فرض می‌گیرد تا بتوان مدارس را با هم مقایسه کرد. SouthLake این رقم را منتشر نمی‌کند. صفحهٔ شهریهٔ آن After School Program را از $0 تا $420 فهرست می‌کند و نمی‌گوید این مبلغ مربوط به چه دوره‌ای است. صفحهٔ برنامه از یک Flexible Plan و یک Semester Commitment Plan نام می‌برد، و قیمت آن‌ها در فرم ثبت‌نام در Family Portal است. هزینهٔ ثبت‌نام بازپرداخت نمی‌شود.",
+      "of": "02460ab1",
+      "at": [
+        "southlake-christian:cost.fees[5].label"
+      ]
+    },
+    {
+      "t": "خوانده‌شده در 2026-12-27. ارقام $10 در ساعت و $20 در روز از New Family Guide سال 2026–27 (منتشرشده در 10 اوت 2026)، صفحهٔ 37 است؛ صفحهٔ کنونی After the Academics هیچ نرخی چاپ نمی‌کند. ضریب 36 هفته فرض ماست. برای $420 در صفحهٔ شهریه دوره‌ای ذکر نشده است.",
+      "of": "53aa2c93",
+      "at": [
+        "southlake-christian:cost.flags[0].text"
+      ]
+    },
+    {
+      "t": "مدرسه قیمت Flexible Plan یا Semester Commitment Plan، مجموع هفتگی یا سالانه، یا شیوهٔ محاسبهٔ بخشی از یک ساعت را منتشر نمی‌کند.",
+      "of": "074fac98",
+      "at": [
+        "southlake-christian:cost.flags[1].text"
+      ]
+    },
+    {
+      "t": "یک میان‌وعده، در برخی روزها زمانی برای تکالیف، سپس بازی، فعالیت و بازی آزاد تا هنگام تحویل.",
+      "of": "a5e3d917",
+      "at": [
+        "southlake-christian:dayInside.headline"
+      ]
+    },
+    {
+      "t": "مدرسه بعدازظهر را توصیف می‌کند و برنامهٔ ساعت‌به‌ساعتی برای آن منتشر نمی‌کند.",
+      "of": "dcf99ae7",
+      "at": [
+        "southlake-christian:dayInside.subhead"
+      ]
+    },
+    {
+      "t": "بازی و فعالیت",
+      "of": "3714c2b6",
+      "at": [
+        "southlake-christian:dayInside.words[2]"
+      ]
+    },
+    {
+      "t": "بازی آزاد",
+      "of": "87ffb257",
+      "at": [
+        "southlake-christian:dayInside.words[3]"
+      ]
+    },
+    {
+      "t": "ورزش",
+      "of": "209a72ba",
+      "at": [
+        "southlake-christian:dayInside.words[4]"
+      ]
+    },
+    {
+      "t": "فضایی خانگی",
+      "of": "e65ec322",
+      "at": [
+        "southlake-christian:dayInside.words[5]"
+      ]
+    },
+    {
+      "t": "کارکنان پاره‌وقت و تمام‌وقت بر کودکان نظارت می‌کنند. هر کودک یک میان‌وعده می‌گیرد، و در روزهای تعیین‌شده زمان مشخصی برای تکالیف هست، با وسایل و جایی برای تمرکز. باقی بعدازظهر به بازی، ورزش، فعالیت و بازی آزاد می‌گذرد. مدرسه می‌گوید هدفش فضایی گرم و خانگی برای هر کودک است.",
+      "of": "9a958080",
+      "at": [
+        "southlake-christian:dayInside.wordsText"
+      ]
+    },
+    {
+      "t": "مدرسه پس از ساعات درسی **Student Enrichment Programs** (برنامه‌های غنی‌سازی دانش‌آموزی) هم برگزار می‌کند، با هدایت اعضای هیئت آموزشی و کارکنان خود. هر برنامه، مگر آنکه جز این گفته باشد، در روز مخصوص خود از **3:30 تا 5:00 p.m.** برگزار می‌شود. نمونه‌هایی که مدرسه می‌آورد Jr. Eagle Flag Football، Bible Journaling، SouthLake Christian Sisterhood و Musical Theatre است. خانواده‌ها در دوره‌های ثبت‌نام در طول سال، با فرمی جداگانه در FACTS Family Portal ثبت‌نام می‌کنند. آن فرم پایه‌ها، روزها، مربی و هزینهٔ هر برنامه را فهرست می‌کند. پس از ثبت‌نام خانواده، هزینهٔ برنامه بازپرداخت نمی‌شود.",
+      "of": "5698505c",
+      "at": [
+        "southlake-christian:dayInside.catalogIntro"
+      ]
+    },
+    {
+      "t": "مدرسه از چند برنامهٔ غنی‌سازی نام می‌برد اما فهرست عمومی آن‌ها را، با روزها، پایه‌ها یا هزینه‌ها، منتشر نمی‌کند. آن فهرست در فرم ثبت‌نام در Family Portal است، پس در اینجا کاتالوگی وجود ندارد.",
+      "of": "af0116dd",
+      "at": [
+        "southlake-christian:dayInside.flags[0].text"
+      ]
+    },
+    {
+      "t": "مدرسه برنامهٔ ساعت‌به‌ساعت بعدازظهر، نسبت کارکنان به کودک یا شمار کودکانی را که برنامه می‌پذیرد منتشر نمی‌کند.",
+      "of": "b1e5de3a",
+      "at": [
+        "southlake-christian:dayInside.flags[1].text"
+      ]
+    },
+    {
+      "t": "مراقبت تا ساعت 6:00 p.m. برای JK تا پایهٔ 6، با نرخ‌های سادهٔ ساعتی و روزانه.",
+      "of": "24df64ec",
+      "at": [
+        "southlake-christian:verdict.headline"
+      ]
+    },
+    {
+      "t": "بپرسید هر طرح ثبت‌نام چقدر هزینه دارد، و پایان زودتر روز جمعه را در برنامهٔ خود در نظر بگیرید.",
+      "of": "a44bdfeb",
+      "at": [
+        "southlake-christian:verdict.subhead"
+      ]
+    },
+    {
+      "t": "**مراقبت تا ساعت 6:00 p.m. ادامه دارد**، دوشنبه تا پنجشنبه، از Junior Kindergarten تا پایهٔ 6.",
+      "of": "ff4e6249",
+      "at": [
+        "southlake-christian:verdict.strengths[0]"
+      ]
+    },
+    {
+      "t": "**از هنگام تعطیلی هر پایه آغاز می‌شود**، از 2:30 p.m. برای JK–2، پس فاصله‌ای برای پر کردن نمی‌ماند.",
+      "of": "f1eeb6df",
+      "at": [
+        "southlake-christian:verdict.strengths[1]"
+      ]
+    },
+    {
+      "t": "**مدرسه دو نرخ ساده می‌دهد**: $10 در ساعت یا $20 در روز، با 10% تخفیف برای خواهر و برادر.",
+      "of": "de65829a",
+      "at": [
+        "southlake-christian:verdict.strengths[2]"
+      ]
+    },
+    {
+      "t": "**ثبت‌نام در تمام سال باز است.** خانواده می‌تواند در هر زمانی از سال بپیوندد.",
+      "of": "0881dcbf",
+      "at": [
+        "southlake-christian:verdict.strengths[3]"
+      ]
+    },
+    {
+      "t": "**تکالیف زمان مشخصی دارد** در روزهای تعیین‌شده، و هر کودک یک میان‌وعده می‌گیرد.",
+      "of": "e4760963",
+      "at": [
+        "southlake-christian:verdict.strengths[4]"
+      ]
+    },
+    {
+      "t": "**برنامه‌های غنی‌سازی در کنار مراقبت برگزار می‌شود**، با هدایت اعضای هیئت آموزشی و کارکنان خود مدرسه.",
+      "of": "4d4211dd",
+      "at": [
+        "southlake-christian:verdict.strengths[5]"
+      ]
+    },
+    {
+      "t": "**تحویل روز جمعه تا ساعت 5:30 p.m. است**، نیم ساعت زودتر از روزهای دیگر.",
+      "of": "610e28e1",
+      "at": [
+        "southlake-christian:verdict.watchouts[0]"
+      ]
+    },
+    {
+      "t": "**قیمت طرح‌ها عمومی نیست.** صفحهٔ برنامه از یک Flexible Plan و یک Semester Commitment Plan نام می‌برد، و قیمت‌ها در فرم Family Portal است.",
+      "of": "9fb6a9f6",
+      "at": [
+        "southlake-christian:verdict.watchouts[1]"
+      ]
+    },
+    {
+      "t": "**هزینهٔ تأخیر بالا می‌رود.** پس از پایان کار $25 برای هر دانش‌آموز، سپس از سومین تحویل دیرهنگام هر بار $50.",
+      "of": "753d3387",
+      "at": [
+        "southlake-christian:verdict.watchouts[2]"
+      ]
+    },
+    {
+      "t": "**بدون بازپرداخت یا اعتبار برای روزهای غیبت**، از جمله روزهای بیماری، و روزهای انتخاب‌شده را نمی‌توان عوض کرد.",
+      "of": "caf305f4",
+      "at": [
+        "southlake-christian:verdict.watchouts[3]"
+      ]
+    },
+    {
+      "t": "**بدون مراقبت در تعطیلات مدرسه یا روزهای کاری معلمان**، مگر آنکه مدرسه یک روز مراقبت از کودک برنامه‌ریزی کند.",
+      "of": "fd3d579e",
+      "at": [
+        "southlake-christian:verdict.watchouts[4]"
+      ]
+    },
+    {
+      "t": "**بدون مراقبت برای پایه‌های 7–12.** برنامه در پایهٔ 6 پایان می‌یابد.",
+      "of": "a758fae6",
+      "at": [
+        "southlake-christian:verdict.watchouts[5]"
+      ]
+    },
+    {
+      "t": "Flexible Plan و Semester Commitment Plan هر کدام چقدر هزینه دارند؟",
+      "of": "7e8ad53a",
+      "at": [
+        "southlake-christian:verdict.checklist[0]"
+      ]
+    },
+    {
+      "t": "آیا نرخ‌ها هنوز $10 در ساعت و $20 در روز است، و بخشی از یک ساعت را چگونه حساب می‌کنید؟",
+      "of": "ee52951d",
+      "at": [
+        "southlake-christian:verdict.checklist[1]"
+      ]
+    },
+    {
+      "t": "صفحهٔ شهریهٔ شما After School Program را از $0 تا $420 فهرست می‌کند. این مبلغ برای هر ماه است، هر نیم‌سال یا هر سال؟",
+      "of": "bb49ec5e",
+      "at": [
+        "southlake-christian:verdict.checklist[2]"
+      ]
+    },
+    {
+      "t": "آیا مراقبت هر جمعه ساعت 5:30 p.m. پایان می‌یابد؟ بخش پرسش‌های متداول پذیرش شما می‌گوید دوشنبه تا جمعه 6:00 p.m.",
+      "of": "d9821119",
+      "at": [
+        "southlake-christian:verdict.checklist[3]"
+      ]
+    },
+    {
+      "t": "آیا هزینهٔ تأخیر در روز جمعه از ساعت 5:30 p.m. آغاز می‌شود؟",
+      "of": "2803bb4b",
+      "at": [
+        "southlake-christian:verdict.checklist[4]"
+      ]
+    },
+    {
+      "t": "یک بزرگسال بر چند کودک نظارت می‌کند، و معمولاً ساعت 5:30 چند کودک آنجا هستند؟",
+      "of": "562042b2",
+      "at": [
+        "southlake-christian:verdict.checklist[5]"
+      ]
+    },
+    {
+      "t": "کدام برنامه‌های غنی‌سازی در این نیم‌سال برگزار می‌شود، در چه روزهایی، و هزینهٔ هر کدام چقدر است؟",
+      "of": "84d8606b",
+      "at": [
+        "southlake-christian:verdict.checklist[6]"
+      ]
+    },
+    {
+      "t": "آیا کودک می‌تواند در یک بعدازظهر میان After School Care و یک برنامهٔ غنی‌سازی جابه‌جا شود؟",
+      "of": "49f6793c",
+      "at": [
+        "southlake-christian:verdict.checklist[7]"
+      ]
+    },
+    {
+      "t": "در کدام روزهای کاری معلمان مراقبت از کودک ارائه می‌دهید، و هزینهٔ آن چقدر است؟",
+      "of": "872b93a2",
+      "at": [
+        "southlake-christian:verdict.checklist[8]"
       ]
     },
     {
@@ -7270,13 +7802,6 @@
       "of": "1e712fe6",
       "at": [
         "charlotte-prep:coverage.rows[0].flatLabel"
-      ]
-    },
-    {
-      "t": "تعطیلی ساعت 2:30",
-      "of": "3bf3dddd",
-      "at": [
-        "charlotte-prep:coverage.rows[1].dismissal"
       ]
     },
     {

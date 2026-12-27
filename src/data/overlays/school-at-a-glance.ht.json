@@ -17,6 +17,7 @@
         "carmel-christian:stats[0].label",
         "hickory-grove-christian:stats[0].label",
         "gaston-day:stats[0].label",
+        "southlake-christian:stats[0].label",
         "trinity-episcopal:stats[0].label",
         "charlotte-prep:stats[0].label"
       ]
@@ -38,6 +39,7 @@
         "covenant-day:stats[1].label",
         "davidson-day:stats[1].label",
         "carmel-christian:stats[1].label",
+        "southlake-christian:stats[1].label",
         "charlotte-prep:stats[1].label"
       ]
     },
@@ -105,6 +107,7 @@
         "carmel-christian:size.cells[0].title",
         "hickory-grove-christian:size.cells[0].title",
         "gaston-day:size.cells[0].title",
+        "southlake-christian:size.cells[0].title",
         "trinity-episcopal:size.cells[0].title",
         "charlotte-prep:size.cells[0].title"
       ]
@@ -121,7 +124,8 @@
       "of": "86fca4b2",
       "at": [
         "providence-day:size.cells[1].title",
-        "charlotte-christian:size.cells[1].title"
+        "charlotte-christian:size.cells[1].title",
+        "southlake-christian:size.cells[1].title"
       ]
     },
     {
@@ -137,7 +141,8 @@
       "at": [
         "providence-day:size.cells[2].title",
         "charlotte-christian:size.cells[2].title",
-        "hickory-grove-christian:size.cells[2].title"
+        "hickory-grove-christian:size.cells[2].title",
+        "southlake-christian:size.cells[2].title"
       ]
     },
     {
@@ -156,7 +161,8 @@
         "charlotte-christian:size.cells[3].title",
         "charlotte-country-day:size.cells[1].title",
         "cannon:size.cells[1].title",
-        "davidson-day:size.cells[1].title"
+        "davidson-day:size.cells[1].title",
+        "southlake-christian:size.cells[3].title"
       ]
     },
     {
@@ -177,6 +183,7 @@
         "davidson-day:size.cells[3].title",
         "carmel-christian:size.cells[3].title",
         "hickory-grove-christian:size.cells[4].title",
+        "southlake-christian:size.cells[4].title",
         "charlotte-prep:size.cells[3].title"
       ]
     },
@@ -230,6 +237,7 @@
         "carmel-christian:size.cells[5].title",
         "hickory-grove-christian:size.cells[8].title",
         "gaston-day:size.cells[5].title",
+        "southlake-christian:size.cells[9].title",
         "trinity-episcopal:size.cells[2].title",
         "charlotte-prep:size.cells[2].title"
       ]
@@ -263,6 +271,7 @@
         "carmel-christian:size.cells[11].title",
         "hickory-grove-christian:size.cells[10].title",
         "gaston-day:size.cells[7].title",
+        "southlake-christian:size.cells[11].title",
         "trinity-episcopal:size.cells[7].title",
         "charlotte-prep:size.cells[7].title"
       ]
@@ -327,6 +336,7 @@
         "carmel-christian:size.cells[8].title",
         "hickory-grove-christian:size.cells[16].title",
         "gaston-day:size.cells[9].title",
+        "southlake-christian:size.cells[13].title",
         "trinity-episcopal:size.cells[9].title",
         "charlotte-prep:size.cells[8].title"
       ]
@@ -348,6 +358,7 @@
         "cannon:size.cells[11].title",
         "covenant-day:size.cells[14].title",
         "gaston-day:size.cells[10].title",
+        "southlake-christian:size.cells[14].title",
         "trinity-episcopal:size.cells[10].title",
         "charlotte-prep:size.cells[9].title"
       ]
@@ -501,6 +512,7 @@
         "carmel-christian:faculty.cells[3].title",
         "hickory-grove-christian:faculty.cells[3].title",
         "gaston-day:faculty.cells[2].title",
+        "southlake-christian:faculty.cells[4].title",
         "trinity-episcopal:faculty.cells[5].title",
         "charlotte-prep:faculty.cells[2].title"
       ]
@@ -639,7 +651,8 @@
       "at": [
         "providence-day:governance.groups[0].entries[6].title",
         "charlotte-latin:governance.groups[0].entries[3].title",
-        "charlotte-country-day:governance.groups[0].entries[5].title"
+        "charlotte-country-day:governance.groups[0].entries[5].title",
+        "southlake-christian:governance.groups[0].entries[7].title"
       ]
     },
     {
@@ -678,6 +691,7 @@
         "carmel-christian:governance.groups[0].entries[9].title",
         "hickory-grove-christian:governance.groups[0].entries[10].title",
         "gaston-day:governance.groups[0].entries[7].title",
+        "southlake-christian:governance.groups[0].entries[8].title",
         "trinity-episcopal:governance.groups[0].entries[6].title",
         "charlotte-prep:governance.groups[0].entries[7].title"
       ]
@@ -884,7 +898,8 @@
         "charlotte-latin:history.groups[0].entries[0].title",
         "charlotte-christian:history.groups[0].entries[0].title",
         "charlotte-country-day:history.groups[0].entries[0].title",
-        "hickory-grove-christian:history.groups[0].entries[0].title"
+        "hickory-grove-christian:history.groups[0].entries[0].title",
+        "southlake-christian:history.groups[0].entries[0].title"
       ]
     },
     {
@@ -1093,6 +1108,7 @@
         "carmel-christian:stats[2].label",
         "hickory-grove-christian:stats[1].label",
         "gaston-day:stats[2].label",
+        "southlake-christian:stats[3].label",
         "trinity-episcopal:stats[3].label"
       ]
     },
@@ -1893,14 +1909,16 @@
       "t": "Elèv nan grad 5–8.",
       "of": "f599bafa",
       "at": [
-        "charlotte-christian:size.cells[2].text"
+        "charlotte-christian:size.cells[2].text",
+        "southlake-christian:size.cells[2].text"
       ]
     },
     {
       "t": "Elèv nan grad 9–12.",
       "of": "539773cb",
       "at": [
-        "charlotte-christian:size.cells[3].text"
+        "charlotte-christian:size.cells[3].text",
+        "southlake-christian:size.cells[3].text"
       ]
     },
     {
@@ -1929,7 +1947,8 @@
       "of": "12658e2c",
       "at": [
         "charlotte-christian:size.cells[6].value",
-        "covenant-day:size.cells[9].value"
+        "covenant-day:size.cells[9].value",
+        "southlake-christian:size.cells[9].value"
       ]
     },
     {
@@ -2025,6 +2044,7 @@
         "cannon:faculty.cells[3].title",
         "covenant-day:faculty.cells[1].title",
         "davidson-day:faculty.cells[1].title",
+        "southlake-christian:faculty.cells[1].title",
         "charlotte-prep:faculty.cells[1].title"
       ]
     },
@@ -2047,6 +2067,7 @@
         "carmel-christian:faculty.cells[2].title",
         "hickory-grove-christian:faculty.cells[2].title",
         "gaston-day:faculty.cells[1].title",
+        "southlake-christian:faculty.cells[3].title",
         "trinity-episcopal:faculty.cells[3].title",
         "charlotte-prep:faculty.cells[0].title"
       ]
@@ -2124,6 +2145,7 @@
         "davidson-day:governance.groups[0].entries[2].title",
         "carmel-christian:governance.groups[0].entries[2].title",
         "gaston-day:governance.groups[0].entries[1].title",
+        "southlake-christian:governance.groups[0].entries[2].title",
         "trinity-episcopal:governance.groups[0].entries[1].title",
         "charlotte-prep:governance.groups[0].entries[2].title"
       ]
@@ -2804,7 +2826,8 @@
       "of": "c7978ad0",
       "at": [
         "charlotte-catholic:faculty.cells[0].title",
-        "charlotte-country-day:faculty.cells[0].title"
+        "charlotte-country-day:faculty.cells[0].title",
+        "southlake-christian:faculty.cells[0].title"
       ]
     },
     {
@@ -2991,7 +3014,8 @@
       "of": "abc9d818",
       "at": [
         "charlotte-catholic:governance.groups[0].entries[9].title",
-        "cannon:governance.groups[0].entries[8].title"
+        "cannon:governance.groups[0].entries[8].title",
+        "southlake-christian:governance.groups[0].entries[9].title"
       ]
     },
     {
@@ -3476,7 +3500,8 @@
       "t": "to re-enskripsyon",
       "of": "909ffcc7",
       "at": [
-        "charlotte-country-day:stats[2].label"
+        "charlotte-country-day:stats[2].label",
+        "southlake-christian:stats[2].label"
       ]
     },
     {
@@ -4260,7 +4285,8 @@
       "t": "depi Junior Kindergarten rive nan 12yèm ane",
       "of": "0e43b17d",
       "at": [
-        "cannon:stats[0].note"
+        "cannon:stats[0].note",
+        "southlake-christian:stats[0].note"
       ]
     },
     {
@@ -5076,7 +5102,8 @@
       "t": "rapò mwayen elèv/pwofesè lekòl la",
       "of": "5eff4d32",
       "at": [
-        "covenant-day:stats[1].note"
+        "covenant-day:stats[1].note",
+        "southlake-christian:stats[1].note"
       ]
     },
     {
@@ -5261,7 +5288,8 @@
       "of": "bad4b107",
       "at": [
         "covenant-day:size.cells[14].text",
-        "gaston-day:size.cells[10].text"
+        "gaston-day:size.cells[10].text",
+        "southlake-christian:size.cells[14].text"
       ]
     },
     {
@@ -6394,7 +6422,8 @@
       "t": "Premye pwomosyon ki gradye",
       "of": "24e67038",
       "at": [
-        "davidson-day:history.groups[0].entries[7].title"
+        "davidson-day:history.groups[0].entries[7].title",
+        "southlake-christian:history.groups[1].entries[0].title"
       ]
     },
     {
@@ -6506,7 +6535,8 @@
       "t": "Koulè ak maskòt",
       "of": "5623a23f",
       "at": [
-        "davidson-day:history.groups[1].heading"
+        "davidson-day:history.groups[1].heading",
+        "southlake-christian:history.groups[2].heading"
       ]
     },
     {
@@ -6701,6 +6731,7 @@
         "carmel-christian:governance.groups[0].entries[0].title",
         "hickory-grove-christian:governance.groups[0].entries[0].title",
         "gaston-day:governance.groups[0].entries[0].title",
+        "southlake-christian:governance.groups[0].entries[0].title",
         "charlotte-prep:governance.groups[0].entries[0].title"
       ]
     },
@@ -6716,7 +6747,8 @@
       "of": "09aa33a3",
       "at": [
         "carmel-christian:governance.groups[0].entries[1].title",
-        "hickory-grove-christian:governance.groups[0].entries[1].title"
+        "hickory-grove-christian:governance.groups[0].entries[1].title",
+        "southlake-christian:governance.groups[0].entries[1].title"
       ]
     },
     {
@@ -6822,7 +6854,8 @@
       "t": "Valè fondamantal",
       "of": "d6e4b1b0",
       "at": [
-        "carmel-christian:governance.groups[0].entries[10].title"
+        "carmel-christian:governance.groups[0].entries[10].title",
+        "southlake-christian:governance.groups[0].entries[10].title"
       ]
     },
     {
@@ -7222,7 +7255,8 @@
       "t": "Gwosè klas Middle School",
       "of": "9925ba65",
       "at": [
-        "hickory-grove-christian:size.cells[5].title"
+        "hickory-grove-christian:size.cells[5].title",
+        "southlake-christian:size.cells[7].title"
       ]
     },
     {
@@ -8040,6 +8074,398 @@
       "of": "8ed773f8",
       "at": [
         "gaston-day:history.groups[0].entries[6].text"
+      ]
+    },
+    {
+      "t": "elèv ki kalifye epi ki retounen chak ane",
+      "of": "d4db7c2c",
+      "at": [
+        "southlake-christian:stats[2].note"
+      ]
+    },
+    {
+      "t": "te louvri ak 23 elèv",
+      "of": "2fb1ae89",
+      "at": [
+        "southlake-christian:stats[3].note"
+      ]
+    },
+    {
+      "t": "SouthLake Christian gen 705 elèv ki enskri, depi Junior Kindergarten rive nan 12yèm ane, sou yon kanpis 30 akr nan Huntersville. Lekòl la bay yon mwayèn 9 elèv pou chak pwofesè.",
+      "of": "abf63beb",
+      "at": [
+        "southlake-christian:size.headline"
+      ]
+    },
+    {
+      "t": "Depi Junior Kindergarten rive nan 12yèm ane.",
+      "of": "4ef8929b",
+      "at": [
+        "southlake-christian:size.cells[0].text"
+      ]
+    },
+    {
+      "t": "Elèv depi Junior Kindergarten rive nan 4yèm ane.",
+      "of": "c8ebac79",
+      "at": [
+        "southlake-christian:size.cells[1].text"
+      ]
+    },
+    {
+      "t": "Mwayèn lekòl la, dapre paj Fast Facts li. Paj dakèy li di 8:1, epi pwofil 2025–26 li di 15:1.",
+      "of": "0f4740fb",
+      "at": [
+        "southlake-christian:size.cells[4].text"
+      ]
+    },
+    {
+      "t": "Gwosè klas Junior Kindergarten",
+      "of": "c463d48d",
+      "at": [
+        "southlake-christian:size.cells[5].title"
+      ]
+    },
+    {
+      "t": "De klas, chak limite a 16 timoun. FAQ (kesyon yo poze souvan) admisyon lekòl la di 14.",
+      "of": "8c588cdd",
+      "at": [
+        "southlake-christian:size.cells[5].text"
+      ]
+    },
+    {
+      "t": "Gwosè klas, Kindergarten–4yèm ane",
+      "of": "f3b9a132",
+      "at": [
+        "southlake-christian:size.cells[6].title"
+      ]
+    },
+    {
+      "t": "Jiska 18 nan Kindergarten, ak yon objektif 18 nan klas 1–4. FAQ admisyon an di 21 pou chak klas.",
+      "of": "1b791c7e",
+      "at": [
+        "southlake-christian:size.cells[6].text"
+      ]
+    },
+    {
+      "t": "Pifò klas yo gen 18-20 elèv an mwayèn.",
+      "of": "c704cb75",
+      "at": [
+        "southlake-christian:size.cells[7].text"
+      ]
+    },
+    {
+      "t": "Gwosè klas Upper School",
+      "of": "34887b7e",
+      "at": [
+        "southlake-christian:size.cells[8].title"
+      ]
+    },
+    {
+      "t": "Pi gwo kantite elèv ki ka gen nan yon klas, dapre paj Upper School la. FAQ admisyon lekòl la di 24. Tou de paj yo di pifò klas yo pi piti, epi fèy Quick Facts Upper School la bay yon mwayèn 14.",
+      "of": "24141713",
+      "at": [
+        "southlake-christian:size.cells[8].text"
+      ]
+    },
+    {
+      "t": "Yon Lower School (JK–4), yon Middle School (5–8) ak yon Upper School (9–12).",
+      "of": "861fcc95",
+      "at": [
+        "southlake-christian:size.cells[9].text"
+      ]
+    },
+    {
+      "t": "Jounen lekòl",
+      "of": "c5d918b7",
+      "at": [
+        "southlake-christian:size.cells[10].title"
+      ]
+    },
+    {
+      "t": "Klas 6–12. Klas 3–5 fini a 2:45 p.m., epi Junior Kindergarten rive nan 2yèm ane fini a 2:30 p.m.",
+      "of": "54e96ed3",
+      "at": [
+        "southlake-christian:size.cells[10].text"
+      ]
+    },
+    {
+      "t": "30 akr",
+      "of": "26855870",
+      "at": [
+        "southlake-christian:size.cells[11].value"
+      ]
+    },
+    {
+      "t": "Yon sèl kanpis nan 13820 Hagers Ferry Road nan Huntersville, ak twa batiman akademik, yon jimnazyòm, yon field house (batiman espò) ak yon teren gazon sentetik.",
+      "of": "5f2dc16f",
+      "at": [
+        "southlake-christian:size.cells[11].text"
+      ]
+    },
+    {
+      "t": "Konte",
+      "of": "9f2f16af",
+      "at": [
+        "southlake-christian:size.cells[12].title"
+      ]
+    },
+    {
+      "t": "Elèv yo soti nan sèt konte nan zòn Lake Norman, Denver ak Charlotte.",
+      "of": "7a9f698a",
+      "at": [
+        "southlake-christian:size.cells[12].text"
+      ]
+    },
+    {
+      "t": "Elèv ki kalifye epi ki retounen chak ane.",
+      "of": "1452c181",
+      "at": [
+        "southlake-christian:size.cells[13].text"
+      ]
+    },
+    {
+      "t": "De granmoun nan premye klas yo.",
+      "of": "8be4bf9f",
+      "at": [
+        "southlake-christian:size.note.strong"
+      ]
+    },
+    {
+      "t": "Junior Kindergarten, Kindergarten ak klas 1–2 gen yon pwofesè ak yon asistan nan chak sal klas.",
+      "of": "2027f7d7",
+      "at": [
+        "southlake-christian:size.note.text"
+      ]
+    },
+    {
+      "t": "SouthLake Christian gen 150 pwofesè ak anplwaye. Paj Lower School li di tout pwofesè yo sètifye atravè Association of Christian Schools International.",
+      "of": "fefbb9f4",
+      "at": [
+        "southlake-christian:faculty.headline"
+      ]
+    },
+    {
+      "t": "Pwofesè ak anplwaye ansanm.",
+      "of": "a927f5a5",
+      "at": [
+        "southlake-christian:faculty.cells[0].text"
+      ]
+    },
+    {
+      "t": "Lekòl la pa di konbyen nan 150 moun sa yo ki pwofesè.",
+      "of": "2aa3a335",
+      "at": [
+        "southlake-christian:faculty.cells[1].text"
+      ]
+    },
+    {
+      "t": "Sètifikasyon pwofesè yo",
+      "of": "21b8ca4b",
+      "at": [
+        "southlake-christian:faculty.cells[2].title"
+      ]
+    },
+    {
+      "t": "ACSI",
+      "of": "f2da3739",
+      "at": [
+        "southlake-christian:faculty.cells[2].value"
+      ]
+    },
+    {
+      "t": "Paj Lower School la di tout pwofesè yo sètifye atravè Association of Christian Schools International (ACSI).",
+      "of": "c68556a6",
+      "at": [
+        "southlake-christian:faculty.cells[2].text"
+      ]
+    },
+    {
+      "t": "Lekòl la pa pibliye pousantaj pwofesè ki gen yon diplòm avanse.",
+      "of": "31d8f04c",
+      "at": [
+        "southlake-christian:faculty.cells[3].text"
+      ]
+    },
+    {
+      "t": "12+ ane",
+      "of": "ca762301",
+      "at": [
+        "southlake-christian:faculty.cells[4].value"
+      ]
+    },
+    {
+      "t": "Mwayèn pou pwofesè ak anplwaye. Chif la soti nan Upper School Curriculum Guide 2024–25 la.",
+      "of": "1df6c073",
+      "at": [
+        "southlake-christian:faculty.cells[4].text"
+      ]
+    },
+    {
+      "t": "Cognia ak Association of Christian Schools International akredite SouthLake Christian. Scott Dillon se Direktè Jeneral Lekòl la, epi lekòl la bay non dis manm Konsèy Administrasyon an.",
+      "of": "e48e6b30",
+      "at": [
+        "southlake-christian:governance.headline"
+      ]
+    },
+    {
+      "t": "New Family Guide 2026–27 lekòl la dekri Cognia kòm yon divizyon K–12 nan Southern Association of Colleges and Schools.",
+      "of": "b400913a",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[0].text"
+      ]
+    },
+    {
+      "t": "Yon dezyèm òganis akreditasyon (ACSI), ki nonmen nan menm gid la.",
+      "of": "d77269ac",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[1].text"
+      ]
+    },
+    {
+      "t": "Lekòl la fè pati North Carolina Association of Independent Schools. Li fè pati NACAC ak SACAC tou, de gwoup pou konseye admisyon nan kolèj.",
+      "of": "31335823",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[2].text"
+      ]
+    },
+    {
+      "t": "Scott Dillon, Direktè Jeneral Lekòl la",
+      "of": "97c3b663",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[3].title"
+      ]
+    },
+    {
+      "t": "Li te Direktè Jeneral Lekòl nan Westminster Catawba Christian School pandan plis pase 11 ane. Anvan sa, li te pase 19 ane nan Covenant Day School, kòm direktè Upper School la ak premye direktè fondatè lekòl segondè a.",
+      "of": "3d51f628",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[3].text"
+      ]
+    },
+    {
+      "t": "Chris Jones, Direktè Jeneral Lekòl Asosye",
+      "of": "393bc644",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[4].title"
+      ]
+    },
+    {
+      "t": "Direktè divizyon yo",
+      "of": "68d6b4ce",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[5].title"
+      ]
+    },
+    {
+      "t": "Dr. Mark Apgar dirije Lower School la, Kristin Vance dirije Middle School la epi Becky Makla dirije Upper School la.",
+      "of": "9669ecd3",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[5].text"
+      ]
+    },
+    {
+      "t": "Moun ki dirije depatman yo",
+      "of": "8e87c68e",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[6].title"
+      ]
+    },
+    {
+      "t": "Farrell Boone, Direktè Akademik ak Kourikoulòm · Katy Manson, Direktè After the Academics · Joe Haney, Direktè Atletik · Danielle Handlogten, Direktè Devlopman · MaryAnn Foltz, Direktè Bozar · Jennifer Ramos, Direktè Resous Imèn · Lisa McConnell, Direktè Maketing ak Kominikasyon · David Bullock, Direktè Teknoloji · Brelend Wiggins, Direktè Transpò.",
+      "of": "64d080c6",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[6].text"
+      ]
+    },
+    {
+      "t": "Tadd Morganti se prezidan konsèy la, epi Ashley Neal se vis-prezidan. Lekòl la bay non uit lòt manm konsèy la.",
+      "of": "88ebcdbc",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[7].text"
+      ]
+    },
+    {
+      "t": "“SouthLake Christian Academy egziste pou glwa Bondye ak pou misyon Bondye pou pwoklame levanjil la, pandan l ap edike epi fòme moun nan antye kòm disip nan tout aspè reyalite Bondye a.”",
+      "of": "4603290f",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[8].text"
+      ]
+    },
+    {
+      "t": "“Pou Kris ka gen premye plas nan tout bagay (Kolosyen 1:18).”",
+      "of": "b17c7a51",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[9].text"
+      ]
+    },
+    {
+      "t": "Respè, Entegrite, Bonte ak Lajwa.",
+      "of": "27096608",
+      "at": [
+        "southlake-christian:governance.groups[0].entries[10].text"
+      ]
+    },
+    {
+      "t": "Lyen ak legliz.",
+      "of": "daad746d",
+      "at": [
+        "southlake-christian:governance.note.strong"
+      ]
+    },
+    {
+      "t": "Manm SouthLake Presbyterian Church te fonde lekòl la, epi manyèl lekòl la dekri l kòm afilye ak legliz sa a.",
+      "of": "9250ef3f",
+      "at": [
+        "southlake-christian:governance.note.text"
+      ]
+    },
+    {
+      "t": "SouthLake Christian te louvri nan otòn 1994 ak 23 elèv ak twa pwofesè, nan sal li te lwe nan yon legliz nan Huntersville. Li te ajoute lòt nivo klas pandan dènye ane 1990 yo ak premye ane 2000 yo.",
+      "of": "8e8e9114",
+      "at": [
+        "southlake-christian:history.headline"
+      ]
+    },
+    {
+      "t": "Manm SouthLake Presbyterian Church fonde lekòl la. Li louvri nan otòn nan sal li lwe nan Huntersville First Baptist Church, ak 23 elèv ak twa pwofesè. Klas yo konbine depi Kindergarten rive nan katriyèm ane, epi Debbie Hix se direktè volontè a.",
+      "of": "52649807",
+      "at": [
+        "southlake-christian:history.groups[0].entries[0].text"
+      ]
+    },
+    {
+      "t": "An 2003, premye pwomosyon elèv dènye ane lekòl la deja gradye.",
+      "of": "3d0d7165",
+      "at": [
+        "southlake-christian:history.groups[1].entries[0].text"
+      ]
+    },
+    {
+      "t": "Ble maren ak lò",
+      "of": "355d3cc2",
+      "at": [
+        "southlake-christian:history.groups[2].entries[0].title"
+      ]
+    },
+    {
+      "t": "Maskòt la se Eddie the Eagle.",
+      "of": "4a84d877",
+      "at": [
+        "southlake-christian:history.groups[2].entries[0].text"
+      ]
+    },
+    {
+      "t": "Ane kwasans yo.",
+      "of": "7c884d5d",
+      "at": [
+        "southlake-christian:history.note.strong"
+      ]
+    },
+    {
+      "t": "Pandan dènye ane 1990 yo ak premye ane 2000 yo, lekòl la te ajoute lòt nivo klas epi li te bati Wilcox Center la. Li te kòmanse foutbòl ameriken, volebòl ak cheerleading tou, epi li te fòme Parent-Teacher Fellowship li.",
+      "of": "0a25154e",
+      "at": [
+        "southlake-christian:history.note.text"
       ]
     },
     {
