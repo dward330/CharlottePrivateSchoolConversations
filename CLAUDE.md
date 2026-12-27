@@ -1209,7 +1209,10 @@ string in the work files and `src/data`. It asserts rendering never eats the
 punctuation after a figure or the trailing zeros of cents — both shipped for
 months in every locale, English included (`$250, non` → `$250 non`, `$11.50` →
 `$11.5`), because every other money check mirrors the logic or audits call
-sites. It is chained into `npm run build`. Do not replace it with a mirror.
+sites. It also fails when a locale that writes its symbol last prints it before a
+magnitude word (`55 US$ millones` for `55 millones de US$`, plan `moneywords`); a new
+such locale, or a new form of the word, needs a `MAGNITUDE` row in `format.ts`. It is
+chained into `npm run build`. Do not replace it with a mirror.
 
 **`npm run audit:moneyrender` is the render-site guard.** It loads every school,
 Compare and checklist page in real Chrome in `es`/`fr` — where a localized figure

@@ -24,7 +24,7 @@
  * dependency. isRtl() reads `document`, absent here, so this runs LTR; RTL
  * isolates are check:bidi's job.
  *
- * Three invariants, checked for every string in the corpus:
+ * Four invariants, checked for every string in the corpus:
  *
  *   comma  count of /,(?!\d)/ is unchanged by rendering. A rendered figure never
  *          ends in a comma, and every grouping/decimal comma Intl emits is
@@ -35,6 +35,14 @@
  *          "/wk" and "/sem" with a period, which doubled the one ending the
  *          sentence (plan consistency5, 7d). Unit strings are checked with or
  *          without money, and the English is rendered in all three locales too.
+ *
+ *   magnitude  where the locale writes the symbol LAST, it never lands before the
+ *          word "million": "$55 millones" once rendered "55 US$ millones" on every
+ *          es, bn, fr, it and ar page (plan moneywords, 2026-12-26). MAGNITUDE_WORDS
+ *          below is this check's OWN list, wider than format.ts's on purpose: a
+ *          form the formatter does not know must fail here, not pass because both
+ *          files share a blind spot. Never import the formatter's table. A
+ *          trailing-symbol locale with no row here is itself a finding.
  *
  * Corpus: every work-file `text` (rendered as en) and `t` (as its own locale),
  * plus every line of every .ts file under src/data holding "$<digit>" (as en) — the latter
@@ -89,6 +97,41 @@ const DOUBLE = /(?<!\.)\.\.(?!\.)/g
 const UNIT = /\/(?:yr|mo|sem|wk|class|hr)\b/
 const ABBREVIATING = ['es', 'fr', 'it']
 
+// Magnitude words per trailing-symbol locale, as regex source. Latin words end at a
+// letter boundary; Bangla and Arabic take endings ("মিলিয়নের", "مليونًا"), so theirs do
+// not. Bangla য় is matched both ways it is encoded, and লক্ষ্য ("goal") is not লক্ষ ("lakh").
+const EN_WORDS = '(?:million|billion|thousand)s?(?!\\p{L})'
+const MAGNITUDE_WORDS = {
+  es: '(?:mil|mill[oó]n(?:es)?|bill[oó]n(?:es)?|millardos?)(?!\\p{L})',
+  fr: '(?:mille|millions?|milliards?|billions?)(?!\\p{L})',
+  it: '(?:mille|mila|milion[ei]|miliard[oi]|bilion[ei])(?!\\p{L})',
+  bn: '(?:[মব]িলি(?:\\u09DF|\\u09AF\\u09BC)ন|হাজার|লাখ|লক্ষ(?!\\u09CD)|কোটি)',
+  ar: '(?:ال)?(?:مليون|ملايين|مليار|بليون|بلايين|ألف|آلاف)',
+}
+
+/** The locale's symbol when Intl writes it after the number, else undefined. */
+function trailingSymbol(lang) {
+  const parts = new Intl.NumberFormat(lang, { style: 'currency', currency: 'USD' }).formatToParts(1)
+  const cur = parts.findIndex((p) => p.type === 'currency')
+  return cur > parts.findIndex((p) => p.type === 'integer') ? parts[cur].value : undefined
+}
+
+/** Two shapes: symbol then word; and one figure's symbol, a joiner, a figure, the word. */
+function magnitudePattern(lang) {
+  const symbol = trailingSymbol(lang)
+  if (!symbol || !MAGNITUDE_WORDS[lang]) return undefined
+  const sym = symbol.replace(/\$/g, '\\$')
+  const gap = '[\\s\\u200E\\u200F\\u2066-\\u2069]*'
+  const word = `(?:${MAGNITUDE_WORDS[lang]}|${EN_WORDS})`
+  // The two-figure shape needs a small first figure right before the symbol, so
+  // "250.000 US$ o 1 millón" and "5 millones de US$ y 6 millones" are left alone.
+  const small = '(?<![\\d.,\\u00A0\\u202F])\\d{1,3}(?:[.,]\\d{1,2})?'
+  return new RegExp(
+    `${sym}\\+?${gap}-?${gap}${word}`
+    + `|${small}${gap}${sym}${gap}(?:\\p{L}{1,6}|[–-])${gap}\\d[\\d.,]*${gap}${word}`, 'iu')
+}
+const MISPLACED = Object.fromEntries(LOCALES.map((l) => [l, magnitudePattern(l)]))
+
 function findings(lang, input) {
   if (!/\$\d/.test(input) && !UNIT.test(input)) return []
   const out = render(lang, input)
@@ -98,6 +141,7 @@ function findings(lang, input) {
     if (!out.includes(`.${m[1]}`) && !out.includes(`,${m[1]}`)) { f.push(['cents', input, out]); break }
   }
   if ((out.match(DOUBLE) || []).length > (input.match(DOUBLE) || []).length) f.push(['period', input, out])
+  if (MISPLACED[lang]?.test(out)) f.push(['magnitude', input, out])
   return f
 }
 
@@ -109,9 +153,44 @@ const FIXED = [
   'care is $100/wk.', 'it costs $950/sem. The rest', 'billed /wk.', 'and $60/wk...',
 ]
 
+// Exact outputs for each trailing-symbol locale (plan moneywords): plain, "+", two
+// figures, an estimate, a full figure beside one, and an untranslated English "million".
+// "_" stands for the no-break space before the symbol. This runs LTR, so the Arabic
+// carries no isolates here; check:bidi asserts those.
+const BN = '\u09AE\u09BF\u09B2\u09BF\u09AF\u09BC\u09A8' // মিলিয়ন, decomposed য় as the corpus stores it
+const EXPECTED = {
+  es: [
+    ['$55 millones', '55 millones de_US$'], ['$27.8 millones+', '27,8 millones de_US$+'],
+    ['$14.7 o $14.8 millones en becas', '14,7 o 14,8 millones de_US$ en becas'],
+    ['≈$1 millón.', '≈1 millón de_US$.'], ['$55 million', '55 million_US$'],
+    ['$250,000 o $1 millón', '250.000_US$ o 1 millón de_US$'],
+  ],
+  fr: [
+    ['$55 millions', '55 millions de_$US'], ['$27.8 millions+', '27,8 millions de_$US+'],
+    ['$14.7 ou $14.8 millions de bourses', '14,7 ou 14,8 millions de_$US de bourses'],
+    ['$55 million', '55 million_$US'],
+  ],
+  it: [
+    ['$55 milioni', '55 milioni di_USD'], ['$27.8 milioni+', '27,8 milioni di_USD+'],
+    ['$14.7 o $14.8 milioni', '14,7 o 14,8 milioni di_USD'], ['$55 million', '55 million_USD'],
+  ],
+  bn: [
+    [`$55 ${BN}`, `55 ${BN}_US$`], [`$27.8 ${BN}+`, `27.8 ${BN}_US$+`],
+    [`$14.7 বা $14.8 ${BN}`, `14.7 বা 14.8 ${BN}_US$`],
+    [`$27.8 ${BN}\u09C7\u09B0 বেশি`, `27.8 ${BN}_US$-এর বেশি`],
+    [`$14.8 ${BN}-এর`, `14.8 ${BN}_US$-এর`],
+    ['$55 \u09AE\u09BF\u09B2\u09BF\u09DF\u09A8', '55 \u09AE\u09BF\u09B2\u09BF\u09DF\u09A8_US$'],
+    ['$55 million', '55 million_US$'],
+  ],
+  ar: [
+    ['$55 مليون', '55 مليون_US$'], ['$27.8 مليون+', '27.8 مليون_US$+'],
+    ['$14.7 أو $14.8 مليون', '14.7 أو 14.8 مليون_US$'], ['$55 million', '55 million_US$'],
+  ],
+}
+
 const byLocale = {}
 const add = (lang, kind, input, out) => {
-  const b = (byLocale[lang] ??= { comma: 0, cents: 0, period: 0, examples: [] })
+  const b = (byLocale[lang] ??= { comma: 0, cents: 0, period: 0, magnitude: 0, examples: [] })
   b[kind]++
   if (b.examples.length < 5) b.examples.push(`${kind}: ${JSON.stringify(input.slice(0, 140))}\n        → ${JSON.stringify(out.slice(0, 140))}`)
 }
@@ -129,6 +208,19 @@ const run = (lang, s) => {
 }
 
 for (const lang of LOCALES) for (const c of FIXED) run(lang, c)
+for (const lang of LOCALES) {
+  if (!trailingSymbol(lang)) continue
+  // A new language must not skip the rule: it needs words here and expected outputs.
+  if (!MAGNITUDE_WORDS[lang] || !EXPECTED[lang]) {
+    add(lang, 'magnitude', `${lang} writes the symbol last`, 'no MAGNITUDE_WORDS / EXPECTED row in this check')
+    continue
+  }
+  for (const [input, want] of EXPECTED[lang]) {
+    checked++
+    const out = render(lang, input)
+    if (out !== want.replaceAll('_', '\u00A0')) add(lang, 'magnitude', input, `${out}   (want ${want})`)
+  }
+}
 
 const WORK = join(ROOT, 'src/data/overlays/work')
 for (const f of readdirSync(WORK).filter((n) => n.endsWith('.json'))) {
@@ -157,12 +249,12 @@ for (const p of walk(join(ROOT, 'src/data'))) {
 
 const bad = Object.entries(byLocale)
 if (!bad.length) {
-  console.log(`✓ ${checked} money-bearing strings rendered through the real format.ts in ${LOCALES.length} locales — no punctuation eaten or doubled, no cents dropped`)
+  console.log(`✓ ${checked} money-bearing strings rendered through the real format.ts in ${LOCALES.length} locales — no punctuation eaten or doubled, no cents dropped, no symbol before “million”`)
   process.exit(0)
 }
 for (const [lang, b] of bad) {
-  console.log(`✗ ${lang}: ${b.comma} comma finding(s), ${b.cents} cents finding(s), ${b.period} period finding(s)`)
+  console.log(`✗ ${lang}: ${b.comma} comma finding(s), ${b.cents} cents finding(s), ${b.period} period finding(s), ${b.magnitude} magnitude finding(s)`)
   for (const ex of b.examples) console.log(`    ${ex}`)
 }
-console.log(`\n${bad.reduce((n, [, b]) => n + b.comma + b.cents + b.period, 0)} finding(s). Fix src/lib/format.ts — never the data: the source figures are what the school published.`)
+console.log(`\n${bad.reduce((n, [, b]) => n + b.comma + b.cents + b.period + b.magnitude, 0)} finding(s). Fix src/lib/format.ts — never the data: the source figures are what the school published.`)
 process.exit(1)

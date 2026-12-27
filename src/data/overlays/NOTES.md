@@ -4890,3 +4890,29 @@ marker overlaps at 1280px, and the map is not in the page at 390px.
 
 **Soft spots for a native reviewer:** fa *مرکز شهر*, which can also mean downtown; it *segnaposto*; ht *an liy dwat* for straight-line
 distance; te *వలయాలు* and hi *घेरे* for the rings.
+
+## The currency symbol goes after the word "million" (`moneywords`, 2026-12-26)
+
+Five locales write the currency symbol last, and an amount written with the word "million" rendered with the symbol in the middle
+(`55 US$ millones`). `localizeMagnitudes()` in `src/lib/format.ts` now puts it after the word. **The data does not change:** a work
+file still holds `$55 millones`, US-style, and nothing here is ever typed by hand.
+
+| Locale | Word forms known | Joined as | Example |
+|---|---|---|---|
+| es | millón, millones | `de` | `55 millones de US$` |
+| fr | million, millions | `de` | `55 millions de $US` |
+| it | milione, milioni | `di` | `55 milioni di USD` |
+| bn | মিলিয়ন | a space | `55 মিলিয়ন US$` |
+| ar | مليون | a space | `55 مليون US$` |
+
+- **A `+` stays last:** `27,8 millones de US$+`.
+- **Two figures sharing one word print one symbol:** `$14.7 o $14.8 millones` → `14,7 o 14,8 millones de US$`.
+- **The Bangla genitive moves onto the symbol:** `$3 মিলিয়নের বেশি` → `3 মিলিয়ন US$-এর বেশি`.
+- **Arabic isolates the figure and the symbol separately,** with مليون outside both.
+- **Another form fails the build.** `check:moneytext` has its own, wider word list ("billion" and "thousand" included). A new form,
+  or a new locale that writes its symbol last, needs a row in `MAGNITUDE`.
+
+**Stray English fixed:** "million" left in translated sentences became *millions* (fr, six strings in `college-support` and two in
+`financial-aid-report`), *milioni* (it, two) and মিলিয়ন (bn, two).
+
+**Soft spot for a native reviewer:** the joined forms themselves, above all bn `মিলিয়ন US$-এর`. Each is one table cell.

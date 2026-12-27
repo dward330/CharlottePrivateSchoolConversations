@@ -103,10 +103,25 @@ function liveFunction(name) {
   return FORMAT_SRC.slice(at + 1, end + 2)
 }
 
+/** format.ts code as plain JavaScript: drops the simple type annotations it uses. */
+const stripTypes = (fn) =>
+  fn.replace(/^export /, '').replace(/: (?:string|number|boolean|RegExp)(?: \| undefined)?(?=[,)=\s])/g, '')
+
+/**
+ * The live localizeMagnitudes() (plan moneywords): "$55 مليون" -> "55 مليون US$". Read
+ * out of format.ts, table included, so there is no second copy to drift.
+ */
+function makeMagnitudes(lang, deps) {
+  const table = FORMAT_SRC.match(/\nconst MAGNITUDE: [^\n]*? = (\{\n[\s\S]*?\n\})\n/)?.[1]
+  const body = `const MAGNITUDE = ${table}\nconst magnitudePatterns = new Map()\n`
+    + `${stripTypes(liveFunction('magnitudePattern'))}\n${stripTypes(liveFunction('localizeMagnitudes'))}\nreturn localizeMagnitudes`
+  // eslint-disable-next-line no-new-func
+  return new Function('lang', ...Object.keys(deps), body)(() => lang, ...Object.values(deps))
+}
+
 /** The live keepLatinPunctuation(), run with the mirrored regexes and a fixed direction. */
 function makeKeepLatin(rtl) {
-  const strip = (fn) => fn.replace(/^export /, '').replace(/: (?:string|number|boolean)\b/g, '')
-  const body = `${strip(liveFunction('tokenAt'))}\n${strip(liveFunction('keepLatinPunctuation'))}\nreturn keepLatinPunctuation`
+  const body = `${stripTypes(liveFunction('tokenAt'))}\n${stripTypes(liveFunction('keepLatinPunctuation'))}\nreturn keepLatinPunctuation`
   const names = Object.keys(LATIN_PUNCT_REGEXES)
   // eslint-disable-next-line no-new-func
   return new Function('LRI', 'PDI', 'LRM', 'isRtl', ...names, body)(
@@ -153,9 +168,13 @@ function makeFormatter(lang, rtl) {
   const keepLatin = makeKeepLatin(rtl)
   const isolateNeutral = (t) => (rtl ? keepLatin(t.replace(ISOLATE_FIGURES, (m) => `${LRI}${m}${PDI}`)) : t)
 
+  const localizeMagnitudes = makeMagnitudes(lang, {
+    number, currencyLeads: leads, currencySymbol: symbol, bidiIsolate: isolate,
+  })
+
   const localizeMoneyText = (text) => {
     if (!text.includes('$')) return isolateNeutral(text)
-    const withMoney = text.replace(
+    const withMoney = localizeMagnitudes(text).replace(
       /\$(\d+(?:,\d{3})*(?:\.\d+)?)([KM])?(\+)?/g,
       (whole, digits, suffix, plus) => {
         const n = Number(digits.replace(/,/g, ''))
@@ -243,6 +262,12 @@ let bad = 0
   if (!ok) bad++
   console.log(`${ok ? 'ok ' : 'BAD'}  isolateFigures() ends in keepLatinPunctuation()`)
 }
+{
+  // localizeMoneyText() must put the magnitude pass first, as this file's copy does.
+  const ok = liveFunction('localizeMoneyText')?.includes('const withMoney = localizeMagnitudes(text).replace(')
+  if (!ok) bad++
+  console.log(`${ok ? 'ok ' : 'BAD'}  localizeMoneyText() starts with localizeMagnitudes()`)
+}
 for (const [name, mirror] of Object.entries(LATIN_PUNCT_REGEXES)) {
   const m = FORMAT_SRC.match(new RegExp(`\\nconst ${name} =\\n\\s*\\/(.*)\\/([a-z]*)\\n`))
   const ok = !!m && m[1] === mirror.source && m[2] === mirror.flags
@@ -317,6 +342,25 @@ if (/[٠-٩۰-۹]/.test(arDigitCheck)) {
   console.error(`\n✗ ar figure carries Eastern-Arabic digits: ${JSON.stringify(arDigitCheck)}`)
   console.error('  ar must render Western 3-3-3 digits — it is NOT in FIGURE_SAFE_NUMBERS.')
   bad++
+}
+
+// ── 2c. RTL: the word "million" (plan moneywords) ────────────────────────────
+// Arabic writes the symbol last, so it goes after the word. The figure and the symbol
+// are isolated separately and مليون sits outside both: one isolate around the whole run
+// would lay it out left to right. Farsi leads with "$", so its output does not change.
+console.log('\nRTL — a figure written with the word "million"')
+for (const [name, f, input, want] of [
+  ['ar plain', ar, 'نص $55 مليون نص', 'نص {LRI}55{PDI} مليون\u00A0{LRI}US${PDI} نص'],
+  ['ar +', ar, '$27.8 مليون+', '{LRI}27.8{PDI} مليون\u00A0{LRI}US$+{PDI}'],
+  ['ar two figures', ar, '$14.7 أو $14.8 مليون', '{LRI}14.7{PDI} أو {LRI}14.8{PDI} مليون\u00A0{LRI}US${PDI}'],
+  ['ar estimate', ar, '≈$5 مليون', '{LRI}≈5{PDI} مليون\u00A0{LRI}US${PDI}'],
+  ['fa unchanged', fa, 'متن $55 میلیون متن', 'متن {LRI}\u200E$55{PDI} میلیون متن'],
+]) {
+  const out = f.localizeMoneyText(input)
+  const ok = out === want.replaceAll('{LRI}', LRI).replaceAll('{PDI}', PDI)
+  if (!ok) bad++
+  console.log(`  ${ok ? 'ok ' : 'BAD'}  ${name.padEnd(24)} ${JSON.stringify(out)}`)
+  if (!ok) console.log(`       want ${JSON.stringify(want)}`)
 }
 
 // ── 3b. English punctuation stays beside its English (plan rtlpunct) ─────────

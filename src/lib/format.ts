@@ -452,6 +452,72 @@ function localizeUnits(text: string): string {
 }
 
 /**
+ * The word "million" in each locale that writes the currency symbol LAST, as regex
+ * source: the forms the translations use, what joins the word to the symbol
+ * ("millones de US$", "milioni di USD"), and the words that may join two figures
+ * sharing one magnitude word ("$14.7 o $14.8 millones").
+ *
+ * A new trailing-symbol locale needs a row, and so does a new form of the word. Only
+ * the forms in the corpus are listed; `npm run check:moneytext` fails on any other
+ * rather than letting it be guessed. Bangla য় is matched in both encodings.
+ */
+const MAGNITUDE: Record<string, { word: string; join: string; pair: string }> = {
+  es: { word: 'mill[oó]n(?:es)?', join: ' de', pair: '[aoy]' },
+  fr: { word: 'millions?', join: ' de', pair: 'ou|à|et' },
+  it: { word: 'milion[ei]', join: ' di', pair: '[aoe]' },
+  bn: { word: 'মিলি(?:\\u09DF|\\u09AF\\u09BC)ন', join: '', pair: 'বা|থেকে|ও' },
+  ar: { word: 'مليون', join: '', pair: 'أو|إلى' },
+}
+
+/** One compiled pattern per locale: this runs on every rendered string. */
+const magnitudePatterns = new Map<string, RegExp>()
+
+function magnitudePattern(code: string): RegExp | undefined {
+  const m = MAGNITUDE[code]
+  if (!m) return undefined
+  let re = magnitudePatterns.get(code)
+  if (!re) {
+    const fig = '\\d+(?:,\\d{3})*(?:\\.\\d+)?'
+    // The first of two figures must be small, so "$250,000 o $1 millón" keeps both symbols.
+    // \u09C7\u09B0 is the Bangla genitive ending, which moves onto the symbol.
+    re = new RegExp(
+      `(≈)?(?:\\$(\\d{1,3}(?:\\.\\d+)?)( (?:${m.pair}) ))?\\$(${fig})([ \\u00A0])(${m.word}|million)(\\u09C7\\u09B0)?(?![\\p{L}\\p{M}])(\\+)?`,
+      'gu')
+    magnitudePatterns.set(code, re)
+  }
+  return re
+}
+
+/**
+ * "$55 millones" -> "55 millones de US$", where the locale writes the symbol last.
+ *
+ * Left to the plain figure pass, the symbol lands between the number and its word
+ * ("55 US$ millones"). No-op where the symbol leads: "$55 million" is already right.
+ *
+ * In Arabic the figure and the symbol are isolated SEPARATELY and the word stays
+ * outside both. One isolate around the whole run would lay it out left to right and
+ * reverse it for an Arabic reader. The "+" goes inside the symbol's isolate, or RTL
+ * draws it on the far side. An English "million" (a string not yet translated) gets
+ * no joining word.
+ */
+function localizeMagnitudes(text: string): string {
+  const code = lang().split('-')[0]
+  const re = magnitudePattern(code)
+  if (!re || currencyLeads()) return text
+  const fig = (d: string) =>
+    number(Number(d.replace(/,/g, '')), d.includes('.') ? d.split('.')[1].length : undefined)
+  return text.replace(re, (_whole, approx: string | undefined, d1: string | undefined, pair: string | undefined,
+    d2: string, gap: string, word: string, genitive: string | undefined, plus: string | undefined) => {
+    const near = approx ?? ''
+    const first = d1 ? `${bidiIsolate(`${near}${fig(d1)}`)}${pair}` : ''
+    const second = bidiIsolate(`${d1 ? '' : near}${fig(d2)}`)
+    const join = word === 'million' ? '' : MAGNITUDE[code].join
+    const symbol = bidiIsolate(`${currencySymbol()}${plus ?? ''}`)
+    return `${first}${second}${gap}${word}${join}\u00A0${symbol}${genitive ? '-এর' : ''}`
+  })
+}
+
+/**
  * Re-formats US-style currency that is baked into the research data as display
  * strings ("$28,500", "$220K", "$3.0M") into the active locale's convention.
  *
@@ -464,6 +530,10 @@ function localizeUnits(text: string): string {
  * but stays "$220K" in Haitian Creole, whose convention leads like English.
  * Placement comes from Intl via currencyLeads(), never from a language check.
  * Per-unit suffixes ("/class", "/mo") are localized in the same pass.
+ *
+ * A figure written with the word ("$55 millones") goes through localizeMagnitudes()
+ * first, which puts a trailing symbol after the word. A new locale that writes its
+ * symbol last needs a row in MAGNITUDE.
  *
  * In an RTL locale it ALSO isolates the figures it does not otherwise rewrite —
  * see isolateFigures(). That is why the "no $ sign" fast path below
@@ -484,7 +554,7 @@ export function localizeMoneyText(text: string): string {
   // A trailing "+" ("$13M+", "$154,000+") is captured for the same reason as the
   // ≈: outside the isolate, RTL draws it before the figure ("+$13M"). It is
   // re-emitted at the end of the run, so LTR output is byte-identical.
-  const withMoney = text.replace(/(≈)?\$(\d+(?:,\d{3})*(?:\.\d+)?)([KM])?(\+)?/g, (whole, approx: string | undefined, digits: string, suffix?: string, plus?: string) => {
+  const withMoney = localizeMagnitudes(text).replace(/(≈)?\$(\d+(?:,\d{3})*(?:\.\d+)?)([KM])?(\+)?/g, (whole, approx: string | undefined, digits: string, suffix?: string, plus?: string) => {
     const n = Number(digits.replace(/,/g, ''))
     if (!Number.isFinite(n)) return whole
     // Keep the source's decimals ("$3.0M", "$11.50"), never Intl's default.
