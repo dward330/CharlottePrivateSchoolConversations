@@ -5,8 +5,9 @@
 // fetch with a Cloudflare challenge) and re-verified the same day: the 2026–27
 // school profile PDF, linked from the live College Guidance page. The division
 // Fast Facts figures sit in each tile's <h2 class="fsElementTitle"> and were
-// read from the markup. One figure, the endowment, is from the school's own
-// Form 990 (federal tax return), read on ProPublica Nonprofit Explorer: the
+// read from the markup. Two figures, the endowment and the net assets, are from
+// the school's own Form 990 (federal tax return), read on ProPublica Nonprofit
+// Explorer (the net assets on 2026-12-26): the
 // secondary source for financials the school's site does not publish (user,
 // 2026-12-15). The full record, every quote with its URL (P1–P26), the facts
 // the school states two ways and the facts it does not state are in
@@ -20,8 +21,8 @@
 // by …"), the Lower School's Charger Code (no word chip fits it), and every
 // figure another area already prints (AP courses and scores, merit
 // scholarships, Global Studies Diplomas awarded, clubs, sports teams, bus
-// routes, tuition and aid, the 990's revenue, expenses and net assets, and the
-// Global Educator Certificate count).
+// routes, tuition and aid, and the Global Educator Certificate count). The 990's
+// revenue, expenses and liabilities are left out too.
 //
 // Five figures are restated from other areas and must match them (registered
 // in scripts/data_dependents.json): 68% of Upper School teachers with advanced
@@ -346,6 +347,12 @@ export const providenceDay: SchoolGlanceProgram = {
         text: 'An endowment is money the school invests and draws on each year. This is its size on June 30, 2025, from the school’s federal tax filing (Form 990).',
       },
       {
+        icon: 'bank',
+        title: 'Net assets',
+        value: '$94,927,416',
+        text: 'What the school owns minus what it owes, on June 30, 2025, from the same filing.',
+      },
+      {
         icon: 'bars',
         title: 'Endowment goal',
         value: '$55 million',
@@ -386,7 +393,8 @@ export const providenceDay: SchoolGlanceProgram = {
     sources: [TAX, FRAMEWORK, ENDOWMENT, GIVE, ANNUAL_FUND, CAPITAL, DONORS],
     verify: [
       'Endowment: Form 990 for tax year 2024 (July 2024 – June 2025, submitted 2026-05-06), Schedule D, Part V, line 1g, column (a), read on ProPublica 2026-12-16. The site gives no size. Not compared with the $55 million goal.',
-      'Revenue, expenses and net assets from the same 990 are printed by Financial Aid & Tuition; not restated here.',
+      'Net assets: the same 990, Part I, line 22, end of year ($82,601,688 at the start); read on ProPublica 2026-12-26, when it was still the newest filing.',
+      'Left out on purpose: the 990’s total liabilities (no debt figure on any card, user 2026-12-16), and its revenue and expenses, which are in Financial Aid & Tuition’s research and on no card.',
       'The $55 million goal and the $27.8 million are restated in Financial Aid & Tuition (“$55M by 2030”, “more than $27.8 million”); registered in data_dependents.json.',
     ],
   },

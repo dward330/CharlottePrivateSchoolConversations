@@ -737,60 +737,86 @@
       ]
     },
     {
+      "t": "Actif net",
+      "of": "1c1e4da1",
+      "at": [
+        "providence-day:finances.cells[1].title",
+        "charlotte-latin:finances.cells[5].title",
+        "charlotte-christian:finances.cells[1].title",
+        "charlotte-country-day:finances.cells[1].title",
+        "cannon:finances.cells[1].title",
+        "davidson-day:finances.cells[1].title",
+        "gaston-day:finances.cells[1].title",
+        "trinity-episcopal:finances.cells[1].title",
+        "charlotte-prep:finances.cells[1].title"
+      ]
+    },
+    {
+      "t": "Ce que l’école possède moins ce qu’elle doit, au 30 juin 2025, d’après la même déclaration.",
+      "of": "2e2aa161",
+      "at": [
+        "providence-day:finances.cells[1].text",
+        "charlotte-latin:finances.cells[5].text",
+        "cannon:finances.cells[1].text",
+        "davidson-day:finances.cells[1].text",
+        "gaston-day:finances.cells[1].text"
+      ]
+    },
+    {
       "t": "Objectif du fonds de dotation",
       "of": "22077b6f",
       "at": [
-        "providence-day:finances.cells[1].title"
+        "providence-day:finances.cells[2].title"
       ]
     },
     {
       "t": "$55 millions",
       "of": "21a19315",
       "at": [
-        "providence-day:finances.cells[1].value"
+        "providence-day:finances.cells[2].value"
       ]
     },
     {
       "t": "Le cadre stratégique de l’école fixe un objectif de $55 millions d’ici 2030.",
       "of": "f67193aa",
       "at": [
-        "providence-day:finances.cells[1].text"
+        "providence-day:finances.cells[2].text"
       ]
     },
     {
       "t": "Fonds dotés",
       "of": "dd414335",
       "at": [
-        "providence-day:finances.cells[2].title"
+        "providence-day:finances.cells[3].title"
       ]
     },
     {
       "t": "L’école indique que plus de quarante fonds dotés financent l’enseignement, les prix décernés aux élèves et la formation du personnel.",
       "of": "a64f13a8",
       "at": [
-        "providence-day:finances.cells[2].text"
+        "providence-day:finances.cells[3].text"
       ]
     },
     {
       "t": "Montant collecté par l’Annual Fund",
       "of": "ffde46df",
       "at": [
-        "providence-day:finances.cells[3].title"
+        "providence-day:finances.cells[4].title"
       ]
     },
     {
       "t": "L’Annual Fund (fonds annuel) finance une partie du budget de chaque année. L’école ne publie pas combien il collecte.",
       "of": "6c7d2432",
       "at": [
-        "providence-day:finances.cells[3].text"
+        "providence-day:finances.cells[4].text"
       ]
     },
     {
       "t": "Ce que couvrent les frais de scolarité",
       "of": "651fc405",
       "at": [
-        "providence-day:finances.cells[4].title",
-        "charlotte-latin:finances.cells[8].title",
+        "providence-day:finances.cells[5].title",
+        "charlotte-latin:finances.cells[9].title",
         "charlotte-country-day:finances.cells[4].title"
       ]
     },
@@ -798,49 +824,49 @@
       "t": "L’école ne dit pas quelle part de ses coûts les frais de scolarité couvrent.",
       "of": "cd9b1c8a",
       "at": [
-        "providence-day:finances.cells[4].text"
+        "providence-day:finances.cells[5].text"
       ]
     },
     {
       "t": "Campagne Charging Forward",
       "of": "6c3fbde7",
       "at": [
-        "providence-day:finances.cells[5].title"
+        "providence-day:finances.cells[6].title"
       ]
     },
     {
       "t": "$27.8 millions+",
       "of": "e51169df",
       "at": [
-        "providence-day:finances.cells[5].value"
+        "providence-day:finances.cells[6].value"
       ]
     },
     {
       "t": "Une campagne d’investissement (capital campaign) collecte des fonds pour des bâtiments et d’autres projets à long terme. Celle-ci s’est déroulée de 2013 à 2018. Elle a permis de construire le DeMayo Gateway Center, le Levine Academic Center et un parking à étages, et a doublé le fonds de dotation.",
       "of": "76bcb431",
       "at": [
-        "providence-day:finances.cells[5].text"
+        "providence-day:finances.cells[6].text"
       ]
     },
     {
       "t": "Cornerstone Society",
       "of": "beb76137",
       "at": [
-        "providence-day:finances.cells[6].title"
+        "providence-day:finances.cells[7].title"
       ]
     },
     {
       "t": "$40 millions+",
       "of": "d03d3b8c",
       "at": [
-        "providence-day:finances.cells[6].value"
+        "providence-day:finances.cells[7].value"
       ]
     },
     {
       "t": "Le total donné par les donateurs qui ont chacun donné $100,000 ou plus au cours de leur vie.",
       "of": "f4c85c8a",
       "at": [
-        "providence-day:finances.cells[6].text"
+        "providence-day:finances.cells[7].text"
       ]
     },
     {
@@ -1406,21 +1432,21 @@
       "t": "Donateurs du Latin Fund",
       "of": "fc721109",
       "at": [
-        "charlotte-latin:finances.cells[5].title"
+        "charlotte-latin:finances.cells[6].title"
       ]
     },
     {
       "t": "Personnes ayant donné au Latin Fund en 2025–26.",
       "of": "66ef3bb7",
       "at": [
-        "charlotte-latin:finances.cells[5].text"
+        "charlotte-latin:finances.cells[6].text"
       ]
     },
     {
       "t": "Participation des parents",
       "of": "7cce24e4",
       "at": [
-        "charlotte-latin:finances.cells[6].title",
+        "charlotte-latin:finances.cells[7].title",
         "charlotte-prep:finances.cells[6].title"
       ]
     },
@@ -1428,49 +1454,49 @@
       "t": "La part des parents qui ont donné en 2025–26.",
       "of": "1ce00bc5",
       "at": [
-        "charlotte-latin:finances.cells[6].text"
+        "charlotte-latin:finances.cells[7].text"
       ]
     },
     {
       "t": "Anciens élèves donateurs",
       "of": "404a0544",
       "at": [
-        "charlotte-latin:finances.cells[7].title"
+        "charlotte-latin:finances.cells[8].title"
       ]
     },
     {
       "t": "Anciens élèves ayant donné en 2025–26.",
       "of": "002325c7",
       "at": [
-        "charlotte-latin:finances.cells[7].text"
+        "charlotte-latin:finances.cells[8].text"
       ]
     },
     {
       "t": "L’école indique que les frais de scolarité ne couvrent que 83% du coût d’une éducation à Charlotte Latin. Les dons comblent l’écart.",
       "of": "2f527a46",
       "at": [
-        "charlotte-latin:finances.cells[8].text"
+        "charlotte-latin:finances.cells[9].text"
       ]
     },
     {
       "t": "Campagne Vision2020",
       "of": "86948f45",
       "at": [
-        "charlotte-latin:finances.cells[9].title"
+        "charlotte-latin:finances.cells[10].title"
       ]
     },
     {
       "t": "$31.8 millions",
       "of": "31e5c65d",
       "at": [
-        "charlotte-latin:finances.cells[9].value"
+        "charlotte-latin:finances.cells[10].value"
       ]
     },
     {
       "t": "Une campagne d’investissement (capital campaign) collecte des fonds pour des bâtiments et d’autres projets à long terme. Vision2020, la plus importante de l’école, s’est achevée en juin 2021. Elle a financé notamment l’Inlustrate Orbem Building et le Howard Levine Athletic Campus, ainsi que l’aide financière et un fonds pour les enseignants.",
       "of": "48f4838c",
       "at": [
-        "charlotte-latin:finances.cells[9].text"
+        "charlotte-latin:finances.cells[10].text"
       ]
     },
     {
@@ -2198,19 +2224,6 @@
       "of": "a7695dcb",
       "at": [
         "charlotte-christian:finances.headline"
-      ]
-    },
-    {
-      "t": "Actif net",
-      "of": "1c1e4da1",
-      "at": [
-        "charlotte-christian:finances.cells[1].title",
-        "charlotte-country-day:finances.cells[1].title",
-        "cannon:finances.cells[1].title",
-        "davidson-day:finances.cells[1].title",
-        "gaston-day:finances.cells[1].title",
-        "trinity-episcopal:finances.cells[1].title",
-        "charlotte-prep:finances.cells[1].title"
       ]
     },
     {
@@ -4551,15 +4564,6 @@
       "of": "5e85ea7c",
       "at": [
         "cannon:finances.headline"
-      ]
-    },
-    {
-      "t": "Ce que l’école possède moins ce qu’elle doit, au 30 juin 2025, d’après la même déclaration.",
-      "of": "2e2aa161",
-      "at": [
-        "cannon:finances.cells[1].text",
-        "davidson-day:finances.cells[1].text",
-        "gaston-day:finances.cells[1].text"
       ]
     },
     {

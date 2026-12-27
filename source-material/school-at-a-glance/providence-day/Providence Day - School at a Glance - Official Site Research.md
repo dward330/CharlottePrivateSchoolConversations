@@ -9,8 +9,8 @@ the rendered text. One school document was used: the **2026–2027 school profil
 linked as "Academic School Profile" from the live College Guidance page; the link still
 resolved on 2026-12-16 to the same asset transcribed in
 `source-material/college-support/providence-day/Providence Day - College Support - School Profile 2026-2027.md`
-(2026-11-05), so its figures are taken from that transcription. One figure, the endowment,
-is from the school's own **Form 990** (federal tax return), read on ProPublica Nonprofit
+(2026-11-05), so its figures are taken from that transcription. Two figures, the endowment
+and the net assets (added 2026-12-26), are from the school's own **Form 990** (federal tax return), read on ProPublica Nonprofit
 Explorer: the secondary source for financials the school's site does not publish (user,
 2026-12-15). Nothing else here is from a third party. Figures are copied char-for-char.
 
@@ -57,7 +57,8 @@ trustee's children's class years, which this record leaves out as family detail.
   Nonprofit Explorer: https://projects.propublica.org/nonprofits/organizations/560952382/202621269349301242/full
   (organization page: https://projects.propublica.org/nonprofits/organizations/560952382;
   Schedule D read at `/nonprofits/full_text/202621269349301242/IRS990ScheduleD`, title
-  "TY 2024 Form 990 Schedule D").
+  "TY 2024 Form 990 Schedule D"; Part I and Part X read at
+  `/nonprofits/full_text/202621269349301242/IRS990` on 2026-12-26).
 - Also read, no basic facts found: Campus Map (https://www.providenceday.org/about/campus-map,
   a building list only), What's Special About Providence Day, Admissions Process, Academics,
   Around Campus, Transportation (bus routes are After School / Financial Aid & Tuition
@@ -189,8 +190,11 @@ trustee's children's class years, which this record leaves out as family detail.
 - **Report on Philanthropy** — P19: gifts are "acknowledged in the Report on Philanthropy
   published annually in the fall." No current edition is linked from the live pages (not a
   data point: the Finances card carries no annual-report cell, user 2026-12-15).
-- Revenue, expenses and net assets from the 990 are already printed by Financial Aid &
-  Tuition (FY ending June 2025: $72,890,636 / $63,592,024 / $94,927,416); not restated here.
+- **Net assets (Form 990)** — P26, Part I, line 22 "Net assets or fund balances", end of
+  year: **94,927,416** (beginning of year 82,601,688). Part X, line 32 gives the same two
+  figures. Printed as $94,927,416 on June 30, 2025.
+- Revenue and expenses for the same year are in Financial Aid & Tuition's research record
+  ($72,890,636 / $63,592,024) and on no card; not printed here.
 
 ## History
 
@@ -289,7 +293,7 @@ trustee's children's class years, which this record leaves out as family detail.
 - Kept out on purpose: comparisons with other schools (P7 "one of just six schools nationwide
   to offer a Global Studies Diploma"; P22 "Cited for excellence by …"); every figure another
   area holds (AP courses and scores, merit scholarships, Global Studies Diplomas awarded,
-  clubs, sports teams, bus routes, tuition, aid, 990 revenue and expenses); the Global
+  clubs, sports teams, bus routes, tuition, aid); 990 revenue and expenses; the Global
   Educator Certificate count (64, Global Exposure material); the trustees' children's class
   years; staff phones and emails.
 - Restated from another area, so the plan must register each in `scripts/data_dependents.json`
@@ -316,3 +320,13 @@ day: "Opened in 2023-24, Brewster Field is a lighted multi-purpose artificial tu
 that provides space for athletic practices and games and serves as a versatile space during
 the school day." The quote above now carries it whole. The same read confirmed Auerbach
 Hall's "Doors opened for classes in the 2025–26 academic year."
+
+### Form 990 net assets read 2026-12-26
+
+Opened the school's organization page on ProPublica in Claude in Chrome. Its newest filing is
+still the one for the year ending June 30, 2025 (P26). Read the return's main form
+(`/nonprofits/full_text/202621269349301242/IRS990`, header "ObjectId: 202621269349301242 -
+Submission: 2026-05-06 TIN: 56-0952382"), Part I line 22 and Part X line 32. This record used
+to say Financial Aid & Tuition already printed the net assets. It does not: the figure sat in
+that area's research only, so no card showed it. Total liabilities are left out on purpose (no
+debt figure on any card, user 2026-12-16).

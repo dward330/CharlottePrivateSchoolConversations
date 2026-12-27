@@ -7,8 +7,9 @@
 // 2025–26 Gratitude Report, an Issuu flipbook linked from the live Latin Fund
 // page. The strategic plan "Latin Leads" lives on the school's own
 // strategic-plan site on another domain (round-guppy-2m47.squarespace.com),
-// linked as "Strategic Plan" from the school's About page. One figure, the
-// endowment, is from the school's own Form 990 (federal tax return), read on
+// linked as "Strategic Plan" from the school's About page. Two figures, the
+// endowment and the net assets (added 2026-12-26), are from the school's own
+// Form 990 (federal tax return), read on
 // ProPublica Nonprofit Explorer: the secondary source for financials the
 // school's site does not publish (user, 2026-12-15). The full record,
 // every quote with its URL, the facts the school states two ways and the facts
@@ -291,6 +292,12 @@ export const charlotteLatin: SchoolGlanceProgram = {
         text: 'Its size on June 30, 2025, from the school’s federal tax filing (Form 990). The school began its endowment in the 1980s.',
       },
       {
+        icon: 'bank',
+        title: 'Net assets',
+        value: '$116,650,864',
+        text: 'What the school owns minus what it owes, on June 30, 2025, from the same filing.',
+      },
+      {
         icon: 'users',
         title: 'Latin Fund donors',
         value: '2,020',
@@ -325,6 +332,7 @@ export const charlotteLatin: SchoolGlanceProgram = {
     sources: [GRATITUDE, LATINFUND, ENDOWED, CAPITAL, TAX],
     verify: [
       'Endowment: Form 990 for tax year 2024 (July 2024 – June 2025, filed 2026-05-05), Schedule D, Part V, line 1g, read on ProPublica 2026-12-15. The school’s site gives no size. The 990 runs a year behind the Gratitude Report’s 2025–26 gifts, so the two are not compared.',
+      'Net assets: the same 990, Part I, line 22, end of year ($102,053,606 at the start); read on ProPublica 2026-12-26, when it was still the newest filing. Its total liabilities are left out on purpose (no debt figure on any card, user 2026-12-16).',
       'Gratitude Report (an Issuu flipbook) read from its page images: report pages 3, 8 and 9. The three parts sum to the total.',
       'The Honor and Glory and Thies campaigns publish no goal or total.',
     ],

@@ -4272,6 +4272,14 @@ school's federal tax filing (Form 990)" (Providence Day's cell). It does not cop
 the same filing", because Country Day's Endowment cell is from the site, not the 990. `Form 990`
 stays as is; the date translates and its digits do not.
 
+### Providence Day and Charlotte Latin net assets added — 2026-12-26
+
+No new unit in any locale. Both schools' new *Net assets* cells reuse the shipped title and the
+shipped text "What the school owns minus what it owes, on June 30, 2025, from the same filing."
+(stamp `2e2aa161`; Cannon, Davidson Day, Gaston Day). Each cell sits right after its Endowment
+cell, which names the filing, so keep that order. The splice kept all 1,258 units, added none and
+dropped none; only the `at` paths moved.
+
 ### Gaston Day added (`addschoolglancegds`) — Phase 2, 2026-12-23
 
 **Splice:** School at a Glance 1033 kept, 70 added, 0 dropped per locale. The same plan rewrote
