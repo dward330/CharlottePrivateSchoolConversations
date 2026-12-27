@@ -5697,6 +5697,7 @@
         "providence-day:[43].values.carmel-christian",
         "providence-day:[45].values.cannon",
         "providence-day:[51].values.charlotte-country-day",
+        "providence-day:[66].values.southlake-christian",
         "providence-day:[67].values.charlotte-catholic",
         "providence-day:[67].values.charlotte-country-day",
         "providence-day:[67].values.providence-day"
@@ -6307,7 +6308,8 @@
         "providence-day:[53].values.charlotte-catholic",
         "providence-day:[53].values.charlotte-country-day",
         "providence-day:[53].values.davidson-day",
-        "providence-day:[53].values.gaston-day"
+        "providence-day:[53].values.gaston-day",
+        "providence-day:[67].values.southlake-christian"
       ]
     },
     {
@@ -7720,12 +7722,14 @@
         "providence-day:[75].values.davidson-day",
         "providence-day:[76].values.davidson-day",
         "providence-day:[76].values.providence-day",
+        "providence-day:[76].values.southlake-christian",
         "providence-day:[77].values.davidson-day",
         "providence-day:[77].values.providence-day",
         "providence-day:[78].values.charlotte-catholic",
         "providence-day:[78].values.hickory-grove-christian",
         "providence-day:[80].values.davidson-day",
         "providence-day:[80].values.providence-day",
+        "providence-day:[80].values.southlake-christian",
         "providence-day:[81].values.hickory-grove-christian",
         "providence-day:[82].values.davidson-day",
         "providence-day:[83].values.gaston-day",
@@ -8789,6 +8793,13 @@
       ]
     },
     {
+      "t": "Ekip la se direktè Academic Development Center la ak twa pwofesè li yo, konseye lekòl la ak enfimyè lekòl la.",
+      "of": "ccf0c0bf",
+      "at": [
+        "providence-day:[66].quals.southlake-christian.text"
+      ]
+    },
+    {
       "t": "Konseye lekòl",
       "of": "3f6b0344",
       "at": [
@@ -8814,6 +8825,13 @@
       "of": "113186e4",
       "at": [
         "providence-day:[67].subs.providence-day"
+      ]
+    },
+    {
+      "t": "yon konseye lekòl ki gen lisans",
+      "of": "6a54084d",
+      "at": [
+        "providence-day:[67].subs.southlake-christian"
       ]
     },
     {
@@ -8859,6 +8877,13 @@
       ]
     },
     {
+      "t": "Lekòl la mete yon konseye lekòl ki gen lisans sou lis li. Sèvis konsèy lekòl la kouvri depi Junior Kindergarten rive nan 12yèm ane.",
+      "of": "10d4232f",
+      "at": [
+        "providence-day:[67].quals.southlake-christian.text"
+      ]
+    },
+    {
       "t": "Nenpòt sèvis ki koute plis pase eskolarite",
       "of": "c3729ee9",
       "at": [
@@ -8887,7 +8912,8 @@
         "providence-day:[68].values.charlotte-country-day",
         "providence-day:[68].values.davidson-day",
         "providence-day:[68].values.hickory-grove-christian",
-        "providence-day:[68].values.providence-day"
+        "providence-day:[68].values.providence-day",
+        "providence-day:[68].values.southlake-christian"
       ]
     },
     {
@@ -8933,6 +8959,13 @@
       ]
     },
     {
+      "t": "pwogram sant lan ak terapi",
+      "of": "efb1a9bd",
+      "at": [
+        "providence-day:[68].subs.southlake-christian"
+      ]
+    },
+    {
       "t": "Okenn sèvis sipò sou paj lekòl la pa koute plis pase eskolarite.",
       "of": "490e79f3",
       "at": [
@@ -8975,6 +9008,13 @@
       ]
     },
     {
+      "t": "Frè eskolè a pa kouvri pwogram Academic Development Center la. Pri yo sou paj Learning Support lekòl la. Yo pa pibliye okenn pri pou terapi lapawòl ni terapi okipasyonèl.",
+      "of": "06e86146",
+      "at": [
+        "providence-day:[68].quals.southlake-christian.text"
+      ]
+    },
+    {
       "t": "Pwofesè espesyalize",
       "of": "04298f91",
       "at": [
@@ -9006,23 +9046,52 @@
         "providence-day:[72].values.charlotte-catholic",
         "providence-day:[72].values.charlotte-country-day",
         "providence-day:[72].values.providence-day",
+        "providence-day:[72].values.southlake-christian",
         "providence-day:[73].values.charlotte-catholic",
         "providence-day:[73].values.davidson-day",
         "providence-day:[75].values.cannon",
         "providence-day:[75].values.charlotte-catholic",
         "providence-day:[75].values.charlotte-country-day",
         "providence-day:[75].values.providence-day",
+        "providence-day:[75].values.southlake-christian",
         "providence-day:[79].values.cannon",
         "providence-day:[79].values.charlotte-catholic",
         "providence-day:[79].values.charlotte-country-day",
         "providence-day:[79].values.davidson-day",
         "providence-day:[79].values.hickory-grove-christian",
         "providence-day:[79].values.providence-day",
+        "providence-day:[79].values.southlake-christian",
         "providence-day:[81].values.cannon",
         "providence-day:[81].values.charlotte-catholic",
         "providence-day:[81].values.charlotte-country-day",
         "providence-day:[81].values.davidson-day",
-        "providence-day:[81].values.providence-day"
+        "providence-day:[81].values.providence-day",
+        "providence-day:[81].values.southlake-christian"
+      ]
+    },
+    {
+      "t": "Frè anplis",
+      "of": "df3b8869",
+      "at": [
+        "providence-day:[69].values.southlake-christian",
+        "providence-day:[70].values.charlotte-country-day",
+        "providence-day:[70].values.davidson-day",
+        "providence-day:[70].values.hickory-grove-christian",
+        "providence-day:[70].values.providence-day",
+        "providence-day:[70].values.southlake-christian",
+        "providence-day:[71].values.charlotte-country-day",
+        "providence-day:[71].values.davidson-day",
+        "providence-day:[71].values.hickory-grove-christian",
+        "providence-day:[71].values.southlake-christian",
+        "providence-day:[72].values.hickory-grove-christian",
+        "providence-day:[73].values.charlotte-country-day",
+        "providence-day:[73].values.hickory-grove-christian",
+        "providence-day:[73].values.southlake-christian",
+        "providence-day:[75].values.hickory-grove-christian",
+        "providence-day:[78].values.charlotte-country-day",
+        "providence-day:[78].values.davidson-day",
+        "providence-day:[78].values.providence-day",
+        "providence-day:[78].values.southlake-christian"
       ]
     },
     {
@@ -9068,6 +9137,13 @@
       ]
     },
     {
+      "t": "pwofesè Academic Development Center",
+      "of": "689cac8b",
+      "at": [
+        "providence-day:[69].subs.southlake-christian"
+      ]
+    },
+    {
       "t": "Yon espesyalis aprantisaj pou chak divizyon, kat ki gen non, plis yon Espesyalis Entèvansyon nan Lekti pou Lower School.",
       "of": "dce8e604",
       "at": [
@@ -9110,6 +9186,13 @@
       ]
     },
     {
+      "t": "Yon direktè ak twa pwofesè Academic Development Center. Lekòl la di espesyalis aprantisaj li yo koute anplis.",
+      "of": "ccbe5cf0",
+      "at": [
+        "providence-day:[69].quals.southlake-christian.text"
+      ]
+    },
+    {
       "t": "Èd 1:1 oswa an ti gwoup",
       "of": "1fbd4d0e",
       "at": [
@@ -9124,26 +9207,6 @@
       ]
     },
     {
-      "t": "Frè anplis",
-      "of": "df3b8869",
-      "at": [
-        "providence-day:[70].values.charlotte-country-day",
-        "providence-day:[70].values.davidson-day",
-        "providence-day:[70].values.hickory-grove-christian",
-        "providence-day:[70].values.providence-day",
-        "providence-day:[71].values.charlotte-country-day",
-        "providence-day:[71].values.davidson-day",
-        "providence-day:[71].values.hickory-grove-christian",
-        "providence-day:[72].values.hickory-grove-christian",
-        "providence-day:[73].values.charlotte-country-day",
-        "providence-day:[73].values.hickory-grove-christian",
-        "providence-day:[75].values.hickory-grove-christian",
-        "providence-day:[78].values.charlotte-country-day",
-        "providence-day:[78].values.davidson-day",
-        "providence-day:[78].values.providence-day"
-      ]
-    },
-    {
       "t": "klas K–8",
       "of": "4dab017f",
       "at": [
@@ -9155,6 +9218,13 @@
       "of": "8f61d703",
       "at": [
         "providence-day:[70].subs.providence-day"
+      ]
+    },
+    {
+      "t": "pwogram sant lan",
+      "of": "448c9741",
+      "at": [
+        "providence-day:[70].subs.southlake-christian"
       ]
     },
     {
@@ -9200,6 +9270,13 @@
       ]
     },
     {
+      "t": "Sou lis frè 2026–27 Academic Development Center la, pifò pwogram yo fèt youn-a-youn, epi twa gen yon opsyon an gwoup tou. Frè eskolè a pa kouvri yo.",
+      "of": "fb84b1ca",
+      "at": [
+        "providence-day:[70].quals.southlake-christian.text"
+      ]
+    },
+    {
       "t": "Coaching pou fonksyon egzekitif",
       "of": "7e3c07fa",
       "at": [
@@ -9232,6 +9309,14 @@
       "of": "bf5b0004",
       "at": [
         "providence-day:[71].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "Tutorial Study Hall",
+      "of": "df6eca7d",
+      "at": [
+        "providence-day:[71].subs.southlake-christian",
+        "providence-day:[73].subs.southlake-christian"
       ]
     },
     {
@@ -9274,6 +9359,13 @@
       "of": "e72d008b",
       "at": [
         "providence-day:[71].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Tutorial Study Hall anseye elèv Middle School ak Upper School metòd etid, jesyon tan, estrateji pou pase tès ak òganizasyon. Li koute anplis.",
+      "of": "904dbff9",
+      "at": [
+        "providence-day:[71].quals.southlake-christian.text"
       ]
     },
     {
@@ -9326,6 +9418,13 @@
       ]
     },
     {
+      "t": "Educational Plan of Action",
+      "of": "e773a126",
+      "at": [
+        "providence-day:[72].subs.southlake-christian"
+      ]
+    },
+    {
       "t": "Espesyalis aprantisaj la ekri yon Learning Plan ki bay lis akomodasyon nan klas ak pou tès, tankou plis tan pou egzamen.",
       "of": "f46278df",
       "at": [
@@ -9365,6 +9464,13 @@
       "of": "073fb12d",
       "at": [
         "providence-day:[72].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Avèk dokiman, lekòl la ka ekri yon Educational Plan of Action (EPA) pou yon elèv ki kalifye pou akomodasyon. Pa gen okenn frè sou lis la pou plan an.",
+      "of": "2517f3e9",
+      "at": [
+        "providence-day:[72].quals.southlake-christian.text"
       ]
     },
     {
@@ -9452,6 +9558,13 @@
       ]
     },
     {
+      "t": "Tutorial Study Hall fèt de fwa pa semèn pandan 45 minit ak yon coach edikasyonèl ki gen fòmasyon. Li koute anplis.",
+      "of": "12463c71",
+      "at": [
+        "providence-day:[73].quals.southlake-christian.text"
+      ]
+    },
+    {
       "t": "Tès pou admisyon",
       "of": "3e1537ff",
       "at": [
@@ -9474,7 +9587,8 @@
         "providence-day:[74].values.charlotte-country-day",
         "providence-day:[74].values.davidson-day",
         "providence-day:[74].values.hickory-grove-christian",
-        "providence-day:[74].values.providence-day"
+        "providence-day:[74].values.providence-day",
+        "providence-day:[74].values.southlake-christian"
       ]
     },
     {
@@ -9545,6 +9659,13 @@
       "of": "f874c32d",
       "at": [
         "providence-day:[74].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Lekòl la di yo ka mande yon tès antre pou nenpòt klas. Li pa nonmen okenn tès.",
+      "of": "c04670f9",
+      "at": [
+        "providence-day:[74].quals.southlake-christian.text"
       ]
     },
     {
@@ -9625,6 +9746,13 @@
       ]
     },
     {
+      "t": "Lekòl la bay akomodasyon rezonab nan klas la ak pandan tès. Li pa di kiyès ki soumèt demann bay College Board ak ACT.",
+      "of": "7fed7ea1",
+      "at": [
+        "providence-day:[75].quals.southlake-christian.text"
+      ]
+    },
+    {
       "t": "Evalyasyon psikoedikasyonèl",
       "of": "69f00356",
       "at": [
@@ -9646,7 +9774,8 @@
         "providence-day:[77].values.cannon",
         "providence-day:[77].values.charlotte-catholic",
         "providence-day:[77].values.charlotte-country-day",
-        "providence-day:[77].values.hickory-grove-christian"
+        "providence-day:[77].values.hickory-grove-christian",
+        "providence-day:[77].values.southlake-christian"
       ]
     },
     {
@@ -9727,6 +9856,13 @@
       ]
     },
     {
+      "t": "Pwogram sant lan sèvi ak rezilta evalyasyon, men lekòl la pa di kiyès ki fè tès yo.",
+      "of": "7fc440a9",
+      "at": [
+        "providence-day:[76].quals.southlake-christian.text"
+      ]
+    },
+    {
       "t": "Dokiman pou jwenn sipò",
       "of": "40ad1582",
       "at": [
@@ -9766,6 +9902,13 @@
       "of": "96687e9e",
       "at": [
         "providence-day:[77].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "dokiman pou yon plan akomodasyon",
+      "of": "2faf34d1",
+      "at": [
+        "providence-day:[77].subs.southlake-christian"
       ]
     },
     {
@@ -9811,6 +9954,13 @@
       ]
     },
     {
+      "t": "Lekòl la mande dokiman anvan li ekri yon Educational Plan of Action, epi li pa di ki kalite. Pwogram sant lan konsidere rezilta evalyasyon ak rekòmandasyon pwofesè.",
+      "of": "b20da6ba",
+      "at": [
+        "providence-day:[77].quals.southlake-christian.text"
+      ]
+    },
+    {
       "t": "Terapi pou pale ak langaj",
       "of": "b37d3705",
       "at": [
@@ -9843,6 +9993,13 @@
       "of": "2baa6003",
       "at": [
         "providence-day:[78].subs.providence-day"
+      ]
+    },
+    {
+      "t": "yon terapis sou kontra; pri a pa pibliye",
+      "of": "28f531be",
+      "at": [
+        "providence-day:[78].subs.southlake-christian"
       ]
     },
     {
@@ -9879,6 +10036,13 @@
       "of": "09c58953",
       "at": [
         "providence-day:[78].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Lekòl la gen yon terapis lapawòl ak langaj sou kontra. Sant lan mete terapi lapawòl nan lis sèvis li yo, epi frè eskolè a pa kouvri pwogram li yo. Yo pa pibliye okenn pri.",
+      "of": "b9e1379e",
+      "at": [
+        "providence-day:[78].quals.southlake-christian.text"
       ]
     },
     {
@@ -9925,6 +10089,13 @@
       ]
     },
     {
+      "t": "yon konseye lekòl ki gen lisans",
+      "of": "d75a594a",
+      "at": [
+        "providence-day:[79].subs.southlake-christian"
+      ]
+    },
+    {
       "t": "Senk konseye lekòl ofri leson sou byennèt, ti rankont swivi, sesyon konsèy endividyèl kout tèm ak ti gwoup.",
       "of": "ddbd6625",
       "at": [
@@ -9964,6 +10135,13 @@
       "of": "13bbd3ff",
       "at": [
         "providence-day:[79].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Lekòl la mete yon konseye lekòl ki gen lisans sou lis li. Nan Lower School, sèvis konsèy la fèt youn-a-youn, an ti gwoup ak nan klas la. Academic Development Center la mete konsèy pou sante mantal sou lis li tou, men li pa bay ni founisè ni pri.",
+      "of": "643e4936",
+      "at": [
+        "providence-day:[79].quals.southlake-christian.text"
       ]
     },
     {
@@ -10045,6 +10223,13 @@
       ]
     },
     {
+      "t": "Paj konsèy lekòl la bay yon lis liv pou paran, men li pa bay okenn liy kriz.",
+      "of": "6b08a550",
+      "at": [
+        "providence-day:[80].quals.southlake-christian.text"
+      ]
+    },
+    {
       "t": "Enfimyè lekòl",
       "of": "cf02f710",
       "at": [
@@ -10063,6 +10248,13 @@
       "of": "fc68ae61",
       "at": [
         "providence-day:[81].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "Eagle Clinic la, yon enfimyè",
+      "of": "28760fe1",
+      "at": [
+        "providence-day:[81].subs.southlake-christian"
       ]
     },
     {
@@ -10105,6 +10297,13 @@
       "of": "c64dfadf",
       "at": [
         "providence-day:[81].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Eagle Clinic la gen yon enfimyè.",
+      "of": "f793bb51",
+      "at": [
+        "providence-day:[81].quals.southlake-christian.text"
       ]
     },
     {

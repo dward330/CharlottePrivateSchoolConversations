@@ -5697,6 +5697,7 @@
         "providence-day:[43].values.carmel-christian",
         "providence-day:[45].values.cannon",
         "providence-day:[51].values.charlotte-country-day",
+        "providence-day:[66].values.southlake-christian",
         "providence-day:[67].values.charlotte-catholic",
         "providence-day:[67].values.charlotte-country-day",
         "providence-day:[67].values.providence-day"
@@ -6307,7 +6308,8 @@
         "providence-day:[53].values.charlotte-catholic",
         "providence-day:[53].values.charlotte-country-day",
         "providence-day:[53].values.davidson-day",
-        "providence-day:[53].values.gaston-day"
+        "providence-day:[53].values.gaston-day",
+        "providence-day:[67].values.southlake-christian"
       ]
     },
     {
@@ -7720,12 +7722,14 @@
         "providence-day:[75].values.davidson-day",
         "providence-day:[76].values.davidson-day",
         "providence-day:[76].values.providence-day",
+        "providence-day:[76].values.southlake-christian",
         "providence-day:[77].values.davidson-day",
         "providence-day:[77].values.providence-day",
         "providence-day:[78].values.charlotte-catholic",
         "providence-day:[78].values.hickory-grove-christian",
         "providence-day:[80].values.davidson-day",
         "providence-day:[80].values.providence-day",
+        "providence-day:[80].values.southlake-christian",
         "providence-day:[81].values.hickory-grove-christian",
         "providence-day:[82].values.davidson-day",
         "providence-day:[83].values.gaston-day",
@@ -8789,6 +8793,13 @@
       ]
     },
     {
+      "t": "این تیم شامل مدیر و سه معلم Academic Development Center، مشاور مدرسه و پرستار مدرسه است.",
+      "of": "ccf0c0bf",
+      "at": [
+        "providence-day:[66].quals.southlake-christian.text"
+      ]
+    },
+    {
       "t": "مشاوران مدرسه",
       "of": "3f6b0344",
       "at": [
@@ -8814,6 +8825,13 @@
       "of": "113186e4",
       "at": [
         "providence-day:[67].subs.providence-day"
+      ]
+    },
+    {
+      "t": "یک مشاور مدرسه، دارای مجوز",
+      "of": "6a54084d",
+      "at": [
+        "providence-day:[67].subs.southlake-christian"
       ]
     },
     {
@@ -8859,6 +8877,13 @@
       ]
     },
     {
+      "t": "مدرسه از یک مشاور مدرسه نام می‌برد که مجوز دارد. مشاورهٔ مدرسه از Junior Kindergarten تا پایهٔ 12 را در بر می‌گیرد.",
+      "of": "10d4232f",
+      "at": [
+        "providence-day:[67].quals.southlake-christian.text"
+      ]
+    },
+    {
       "t": "هر خدمتی با هزینهٔ جدا از شهریه",
       "of": "c3729ee9",
       "at": [
@@ -8887,7 +8912,8 @@
         "providence-day:[68].values.charlotte-country-day",
         "providence-day:[68].values.davidson-day",
         "providence-day:[68].values.hickory-grove-christian",
-        "providence-day:[68].values.providence-day"
+        "providence-day:[68].values.providence-day",
+        "providence-day:[68].values.southlake-christian"
       ]
     },
     {
@@ -8933,6 +8959,13 @@
       ]
     },
     {
+      "t": "برنامه‌های مرکز و درمان",
+      "of": "efb1a9bd",
+      "at": [
+        "providence-day:[68].subs.southlake-christian"
+      ]
+    },
+    {
       "t": "هیچ خدمت پشتیبانی در صفحه‌های مدرسه جدا از شهریه دریافت نمی‌شود.",
       "of": "490e79f3",
       "at": [
@@ -8975,6 +9008,13 @@
       ]
     },
     {
+      "t": "هزینهٔ برنامه‌های Academic Development Center جزو شهریه نیست. قیمت‌های آن‌ها در صفحهٔ Learning Support مدرسه است. برای گفتاردرمانی یا کاردرمانی قیمتی منتشر نشده است.",
+      "of": "06e86146",
+      "at": [
+        "providence-day:[68].quals.southlake-christian.text"
+      ]
+    },
+    {
       "t": "معلمان متخصص",
       "of": "04298f91",
       "at": [
@@ -9006,23 +9046,52 @@
         "providence-day:[72].values.charlotte-catholic",
         "providence-day:[72].values.charlotte-country-day",
         "providence-day:[72].values.providence-day",
+        "providence-day:[72].values.southlake-christian",
         "providence-day:[73].values.charlotte-catholic",
         "providence-day:[73].values.davidson-day",
         "providence-day:[75].values.cannon",
         "providence-day:[75].values.charlotte-catholic",
         "providence-day:[75].values.charlotte-country-day",
         "providence-day:[75].values.providence-day",
+        "providence-day:[75].values.southlake-christian",
         "providence-day:[79].values.cannon",
         "providence-day:[79].values.charlotte-catholic",
         "providence-day:[79].values.charlotte-country-day",
         "providence-day:[79].values.davidson-day",
         "providence-day:[79].values.hickory-grove-christian",
         "providence-day:[79].values.providence-day",
+        "providence-day:[79].values.southlake-christian",
         "providence-day:[81].values.cannon",
         "providence-day:[81].values.charlotte-catholic",
         "providence-day:[81].values.charlotte-country-day",
         "providence-day:[81].values.davidson-day",
-        "providence-day:[81].values.providence-day"
+        "providence-day:[81].values.providence-day",
+        "providence-day:[81].values.southlake-christian"
+      ]
+    },
+    {
+      "t": "هزینهٔ جدا",
+      "of": "df3b8869",
+      "at": [
+        "providence-day:[69].values.southlake-christian",
+        "providence-day:[70].values.charlotte-country-day",
+        "providence-day:[70].values.davidson-day",
+        "providence-day:[70].values.hickory-grove-christian",
+        "providence-day:[70].values.providence-day",
+        "providence-day:[70].values.southlake-christian",
+        "providence-day:[71].values.charlotte-country-day",
+        "providence-day:[71].values.davidson-day",
+        "providence-day:[71].values.hickory-grove-christian",
+        "providence-day:[71].values.southlake-christian",
+        "providence-day:[72].values.hickory-grove-christian",
+        "providence-day:[73].values.charlotte-country-day",
+        "providence-day:[73].values.hickory-grove-christian",
+        "providence-day:[73].values.southlake-christian",
+        "providence-day:[75].values.hickory-grove-christian",
+        "providence-day:[78].values.charlotte-country-day",
+        "providence-day:[78].values.davidson-day",
+        "providence-day:[78].values.providence-day",
+        "providence-day:[78].values.southlake-christian"
       ]
     },
     {
@@ -9068,6 +9137,13 @@
       ]
     },
     {
+      "t": "معلمان Academic Development Center",
+      "of": "689cac8b",
+      "at": [
+        "providence-day:[69].subs.southlake-christian"
+      ]
+    },
+    {
       "t": "یک متخصص یادگیری برای هر بخش، که چهار نفرشان نام برده شده‌اند، به‌اضافهٔ یک متخصص مداخلهٔ خواندن در Lower School.",
       "of": "dce8e604",
       "at": [
@@ -9110,6 +9186,13 @@
       ]
     },
     {
+      "t": "یک مدیر و سه معلم Academic Development Center. مدرسه می‌گوید کار با متخصصان یادگیری آن هزینهٔ اضافی دارد.",
+      "of": "ccbe5cf0",
+      "at": [
+        "providence-day:[69].quals.southlake-christian.text"
+      ]
+    },
+    {
       "t": "کمک 1:1 یا در گروه کوچک",
       "of": "1fbd4d0e",
       "at": [
@@ -9124,26 +9207,6 @@
       ]
     },
     {
-      "t": "هزینهٔ جدا",
-      "of": "df3b8869",
-      "at": [
-        "providence-day:[70].values.charlotte-country-day",
-        "providence-day:[70].values.davidson-day",
-        "providence-day:[70].values.hickory-grove-christian",
-        "providence-day:[70].values.providence-day",
-        "providence-day:[71].values.charlotte-country-day",
-        "providence-day:[71].values.davidson-day",
-        "providence-day:[71].values.hickory-grove-christian",
-        "providence-day:[72].values.hickory-grove-christian",
-        "providence-day:[73].values.charlotte-country-day",
-        "providence-day:[73].values.hickory-grove-christian",
-        "providence-day:[75].values.hickory-grove-christian",
-        "providence-day:[78].values.charlotte-country-day",
-        "providence-day:[78].values.davidson-day",
-        "providence-day:[78].values.providence-day"
-      ]
-    },
-    {
       "t": "پایه‌های K–8",
       "of": "4dab017f",
       "at": [
@@ -9155,6 +9218,13 @@
       "of": "8f61d703",
       "at": [
         "providence-day:[70].subs.providence-day"
+      ]
+    },
+    {
+      "t": "برنامه‌های مرکز",
+      "of": "448c9741",
+      "at": [
+        "providence-day:[70].subs.southlake-christian"
       ]
     },
     {
@@ -9200,6 +9270,13 @@
       ]
     },
     {
+      "t": "در جدول هزینه‌های 2026–27 مربوط به Academic Development Center، بیشتر برنامه‌ها فردی هستند، و سه برنامه گزینهٔ گروهی هم دارند. هزینهٔ آن‌ها جزو شهریه نیست.",
+      "of": "fb84b1ca",
+      "at": [
+        "providence-day:[70].quals.southlake-christian.text"
+      ]
+    },
+    {
       "t": "مربی‌گری کارکردهای اجرایی",
       "of": "7e3c07fa",
       "at": [
@@ -9232,6 +9309,14 @@
       "of": "bf5b0004",
       "at": [
         "providence-day:[71].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "Tutorial Study Hall",
+      "of": "df6eca7d",
+      "at": [
+        "providence-day:[71].subs.southlake-christian",
+        "providence-day:[73].subs.southlake-christian"
       ]
     },
     {
@@ -9274,6 +9359,13 @@
       "of": "e72d008b",
       "at": [
         "providence-day:[71].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Tutorial Study Hall به دانش‌آموزان Middle School و Upper School مهارت‌های مطالعه، مدیریت زمان، راهبردهای آزمون دادن و سازمان‌دهی را آموزش می‌دهد. این برنامه هزینهٔ جدا دارد.",
+      "of": "904dbff9",
+      "at": [
+        "providence-day:[71].quals.southlake-christian.text"
       ]
     },
     {
@@ -9326,6 +9418,13 @@
       ]
     },
     {
+      "t": "Educational Plan of Action",
+      "of": "e773a126",
+      "at": [
+        "providence-day:[72].subs.southlake-christian"
+      ]
+    },
+    {
       "t": "متخصص یادگیری یک برنامهٔ یادگیری (Learning Plan) می‌نویسد که تسهیلات کلاس و آزمون را فهرست می‌کند، مانند وقت اضافه برای آزمون‌ها.",
       "of": "f46278df",
       "at": [
@@ -9365,6 +9464,13 @@
       "of": "073fb12d",
       "at": [
         "providence-day:[72].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "مدرسه می‌تواند، با ارائهٔ مدارک، برای دانش‌آموزی که واجد شرایط تسهیلات است یک Educational Plan of Action (EPA) بنویسد. برای این برنامه هزینه‌ای ذکر نشده است.",
+      "of": "2517f3e9",
+      "at": [
+        "providence-day:[72].quals.southlake-christian.text"
       ]
     },
     {
@@ -9452,6 +9558,13 @@
       ]
     },
     {
+      "t": "Tutorial Study Hall دو بار در هفته و هر بار 45 دقیقه با یک مربی آموزشیِ دوره‌دیده برگزار می‌شود. این برنامه هزینهٔ جدا دارد.",
+      "of": "12463c71",
+      "at": [
+        "providence-day:[73].quals.southlake-christian.text"
+      ]
+    },
+    {
       "t": "آزمون ورودی",
       "of": "3e1537ff",
       "at": [
@@ -9474,7 +9587,8 @@
         "providence-day:[74].values.charlotte-country-day",
         "providence-day:[74].values.davidson-day",
         "providence-day:[74].values.hickory-grove-christian",
-        "providence-day:[74].values.providence-day"
+        "providence-day:[74].values.providence-day",
+        "providence-day:[74].values.southlake-christian"
       ]
     },
     {
@@ -9545,6 +9659,13 @@
       "of": "f874c32d",
       "at": [
         "providence-day:[74].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "مدرسه می‌گوید ممکن است آزمون ورودی برای هر پایه‌ای لازم باشد. از هیچ آزمونی نام نمی‌برد.",
+      "of": "c04670f9",
+      "at": [
+        "providence-day:[74].quals.southlake-christian.text"
       ]
     },
     {
@@ -9625,6 +9746,13 @@
       ]
     },
     {
+      "t": "مدرسه در کلاس و هنگام آزمون تسهیلات معقول ارائه می‌دهد. مدرسه نمی‌گوید چه کسی درخواست‌های College Board و ACT را ثبت می‌کند.",
+      "of": "7fed7ea1",
+      "at": [
+        "providence-day:[75].quals.southlake-christian.text"
+      ]
+    },
+    {
       "t": "ارزیابی روانی‌آموزشی",
       "of": "69f00356",
       "at": [
@@ -9646,7 +9774,8 @@
         "providence-day:[77].values.cannon",
         "providence-day:[77].values.charlotte-catholic",
         "providence-day:[77].values.charlotte-country-day",
-        "providence-day:[77].values.hickory-grove-christian"
+        "providence-day:[77].values.hickory-grove-christian",
+        "providence-day:[77].values.southlake-christian"
       ]
     },
     {
@@ -9727,6 +9856,13 @@
       ]
     },
     {
+      "t": "برنامه‌های مرکز از نتایج ارزیابی استفاده می‌کنند، اما مدرسه نمی‌گوید چه کسی آزمون‌ها را انجام می‌دهد.",
+      "of": "7fc440a9",
+      "at": [
+        "providence-day:[76].quals.southlake-christian.text"
+      ]
+    },
+    {
       "t": "مدارک لازم برای پشتیبانی",
       "of": "40ad1582",
       "at": [
@@ -9766,6 +9902,13 @@
       "of": "96687e9e",
       "at": [
         "providence-day:[77].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "مدارک برای برنامهٔ تسهیلات",
+      "of": "2faf34d1",
+      "at": [
+        "providence-day:[77].subs.southlake-christian"
       ]
     },
     {
@@ -9811,6 +9954,13 @@
       ]
     },
     {
+      "t": "مدرسه پیش از نوشتن Educational Plan of Action مدارک می‌خواهد، و نمی‌گوید چه نوع مدارکی. برنامه‌های مرکز نتایج ارزیابی و توصیهٔ معلمان را در نظر می‌گیرند.",
+      "of": "b20da6ba",
+      "at": [
+        "providence-day:[77].quals.southlake-christian.text"
+      ]
+    },
+    {
       "t": "گفتاردرمانی",
       "of": "b37d3705",
       "at": [
@@ -9843,6 +9993,13 @@
       "of": "2baa6003",
       "at": [
         "providence-day:[78].subs.providence-day"
+      ]
+    },
+    {
+      "t": "یک گفتاردرمانگر طرف قرارداد؛ قیمتی منتشر نشده است",
+      "of": "28f531be",
+      "at": [
+        "providence-day:[78].subs.southlake-christian"
       ]
     },
     {
@@ -9879,6 +10036,13 @@
       "of": "09c58953",
       "at": [
         "providence-day:[78].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "مدرسه یک گفتاردرمانگر طرف قرارداد دارد. گفتاردرمانی در فهرست خدمات این مرکز است، و هزینهٔ برنامه‌های مرکز جزو شهریه نیست. قیمتی منتشر نشده است.",
+      "of": "b9e1379e",
+      "at": [
+        "providence-day:[78].quals.southlake-christian.text"
       ]
     },
     {
@@ -9925,6 +10089,13 @@
       ]
     },
     {
+      "t": "یک مشاور مدرسه، دارای مجوز",
+      "of": "d75a594a",
+      "at": [
+        "providence-day:[79].subs.southlake-christian"
+      ]
+    },
+    {
       "t": "پنج مشاور مدرسه درس‌های تندرستی، گفت‌وگوهای کوتاه پیگیری، جلسه‌های مشاورهٔ فردی کوتاه‌مدت و گروه‌های کوچک ارائه می‌دهند.",
       "of": "ddbd6625",
       "at": [
@@ -9964,6 +10135,13 @@
       "of": "13bbd3ff",
       "at": [
         "providence-day:[79].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "مدرسه از یک مشاور مدرسه نام می‌برد که مجوز دارد. مشاوره در Lower School به‌صورت فردی، در گروه‌های کوچک و در کلاس انجام می‌شود. Academic Development Center مشاورهٔ سلامت روان را هم فهرست می‌کند، اما ارائه‌دهنده یا قیمتی ذکر نمی‌کند.",
+      "of": "643e4936",
+      "at": [
+        "providence-day:[79].quals.southlake-christian.text"
       ]
     },
     {
@@ -10045,6 +10223,13 @@
       ]
     },
     {
+      "t": "صفحهٔ مشاورهٔ مدرسه کتاب‌هایی به والدین معرفی می‌کند و هیچ خط تلفن بحرانی را فهرست نمی‌کند.",
+      "of": "6b08a550",
+      "at": [
+        "providence-day:[80].quals.southlake-christian.text"
+      ]
+    },
+    {
       "t": "پرستار مدرسه",
       "of": "cf02f710",
       "at": [
@@ -10063,6 +10248,13 @@
       "of": "fc68ae61",
       "at": [
         "providence-day:[81].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "Eagle Clinic، با یک پرستار",
+      "of": "28760fe1",
+      "at": [
+        "providence-day:[81].subs.southlake-christian"
       ]
     },
     {
@@ -10105,6 +10297,13 @@
       "of": "c64dfadf",
       "at": [
         "providence-day:[81].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Eagle Clinic یک پرستار دارد.",
+      "of": "f793bb51",
+      "at": [
+        "providence-day:[81].quals.southlake-christian.text"
       ]
     },
     {
