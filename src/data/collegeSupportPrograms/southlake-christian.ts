@@ -493,9 +493,9 @@ export const southlakeChristian: CollegeSupportProgram = {
     // The rows are AP results, not National Merit honors.
     meritApResults: true,
     merit: [
-      { year: 'May 2025', detail: '**76** students · **188** AP exams · **14** subjects · **88%** scored 3 or higher' },
-      { year: 'May 2025', detail: '**37** students earned one of the AP Scholar designations' },
-      { year: 'May 2025', detail: 'Every exam scored 3 or higher in **seven** subjects' },
+      { year: '2025', detail: '**76** students · **188** AP exams · **14** subjects · **88%** scored 3 or higher' },
+      { year: '2025', detail: '**37** students earned one of the AP Scholar designations' },
+      { year: '2025', detail: 'Every exam scored 3 or higher in **seven** subjects' },
     ],
     meritNote:
       'The profile gives one year of AP results. It does not name the seven subjects or give results by subject.',

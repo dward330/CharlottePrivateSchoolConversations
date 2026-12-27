@@ -535,3 +535,21 @@ that names the counties' area. The implementer then read the whole English page 
 
 **Pass 4** (reviewed the pass-3 fix, `f7a2830d`): 0 found. Nothing is left "fixed, not
 re-reviewed" and nothing is open.
+
+### Phase 2 — 2026-12-27
+
+- 1,085 prose units and three card titles in nine locales, plus four shared Compare row notes. The
+  decisions and soft spots are in `src/data/overlays/NOTES.md`.
+- Translators ran three at a time. Nine at once hit the usage limit partway.
+- The browser audits found what no data check could, and all of it is fixed:
+  - `May 2025` in the AP results `year` column stayed English in every locale. It is now `2025`.
+  - The Sports care row printed `$50` and `$750` unformatted in every locale, because the text did not go
+    through `localizeMoneyText()` (`SportsProgram.tsx`).
+  - **On every school, the fa and ar win-% bars read "from – to · 0 seasons".** The season labels
+    carry direction marks there, and `barPeriodText()` read the year as not-a-number. Pre-existing,
+    found by looking at the page.
+- **Left for its own change:** in fa and ar a street address draws its house number after the street,
+  and the `'23–24` table headings draw the apostrophe on the wrong side. Both are on every school.
+
+**Fixed, not re-reviewed** (changed after pass 4): the `summer-camps` Compare tooltip now says "with
+50 different camp names", and the three render and data fixes above.
