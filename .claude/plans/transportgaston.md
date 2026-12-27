@@ -425,3 +425,14 @@ the $130 drop-in week (see *Open questions*).
 **For Phase 2:** several `after-school` units changed or are new, not one: the basis note, the late-pickup and
 Registration facts, the noon-dismissal flag, the cost card's `verify` note, the billing watch-out and three checklist questions. One
 `metric-values` unit changed too: Gaston Day's note on the `aftercare-cost` Compare row.
+
+### Phase 2 — Every other locale (2026-12-27)
+
+- 91 strings in each of the nine prose locales: 81 in this area, nine in After School and one Compare note. No chrome key was
+  added and no existing translation changed. The record is in `src/data/overlays/NOTES.md`.
+- `check:live` and the full build pass again. `audit:daterender` (all nine), `audit:moneyrender`, `audit:rtlpunct` and
+  `audit:mobile` pass at the plan's scope, from a scratch worktree without the `newContent.ts` change. The routes card has the
+  same 22 times in the same order in all ten languages.
+- **Two wordings changed after looking at the page:** "10 mph" drew as "mph 10" in fa and ar, and "Belmont/Cramerton" split
+  inside a word in bn, te, hi, fa and ar. Both were fixed in the translations. No code changed.
+- The NEW entry is dated 2026-12-27, the merge day in UTC.
