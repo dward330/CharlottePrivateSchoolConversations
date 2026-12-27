@@ -33,8 +33,9 @@ export const PROXY = 'https://news.charlotteschoolinsights.com/?url='
 
 const TIMEOUT_MS = 12_000
 const CACHE_TTL_MS = 30 * 60 * 1000
-/** A list with an undated row came from a pass that was cut short. Keep it
-    briefly, so one slow pass heals on the next visit instead of sticking. */
+/** A list with an undated row, or one missing a board page, came from a pass
+    that was cut short. Keep it briefly, so one slow pass heals on the next visit
+    instead of sticking. */
 const PARTIAL_CACHE_TTL_MS = 2 * 60 * 1000
 /** How long a `boardIsChronological` board waits for its last articles once 80%
     have answered. A late row loses only its date and preview, not its place. */
@@ -128,10 +129,11 @@ export async function fetchNews(opts: FetchNewsOptions): Promise<NewsItem[]> {
   try {
     onPhase?.('contacting')
 
-    /* One board for most schools. Gaston Day adds its second page and Covenant
-       Day its Lions News page. Fetched in parallel and concatenated; `normalizeItems` de-duplicates. An
-       extra page that fails is skipped rather than failing the section, so
-       losing one still leaves a useful list. */
+    /* One board for most schools. Gaston Day adds its second page, Covenant Day
+       its Lions News page and SouthLake its three "Load More" pages. Fetched in
+       parallel and concatenated; `normalizeItems` de-duplicates. An extra page
+       that fails is skipped rather than failing the section, so losing one still
+       leaves a useful list. */
     const boardUrls = [source.boardUrl, ...(source.extraBoardUrls ?? [])]
     const pages = await Promise.all(
       boardUrls.map(async (u) => {
@@ -195,12 +197,14 @@ export async function fetchNews(opts: FetchNewsOptions): Promise<NewsItem[]> {
        who navigated away mid-flight would cache nothing and re-hit the proxy
        from scratch on their next visit. This pass overwrites the entry with the
        enriched copy when it finishes. This board's order is already right, so
-       an early copy is safe here and only here. */
-    writeCache(slug, visible)
+       an early copy is safe here and only here. A skipped extra page leaves the
+       list short, so it is kept briefly, as on the dateless path. */
+    const ttl = pages.every(Boolean) ? CACHE_TTL_MS : PARTIAL_CACHE_TTL_MS
+    writeCache(slug, visible, ttl)
 
     void hydrateArticles({ source, items, signal }).then(({ merged, landed }) => {
       if (signal?.aborted) return
-      writeCache(slug, merged)
+      writeCache(slug, merged, ttl)
       if (landed) onUpdate?.(merged)
     })
     return visible

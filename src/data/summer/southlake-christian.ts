@@ -17,8 +17,10 @@
 // camp name in it links to a registration site that answered "There is no site
 // configured at this address" on 2026-12-27. A planner that cannot total
 // anything is left off rather than shipped modeled. There is NO
-// `scheduleBuilder` either: it is a follow-up (`/summer-schedule-builder`) and
-// needs every camp's price.
+// `scheduleBuilder` either: /summer-schedule-builder scored SouthLake NO-GO on
+// 2026-12-27 (0 of 53 rows priced, no care, lunch or registration rates). Once
+// the 2027 camps are posted with prices, `/summer-refresh` rolls the Catalog, the
+// Cost Planner is added, and then the builder is scored again.
 //
 // 53 ROWS, 51 NAMES, 60 HALF-DAY SESSIONS. A camp that repeats is one row: SOAR
 // (all eight weeks) and Co-Ed Basketball (Weeks 4 and 6). Lacrosse and Boys
