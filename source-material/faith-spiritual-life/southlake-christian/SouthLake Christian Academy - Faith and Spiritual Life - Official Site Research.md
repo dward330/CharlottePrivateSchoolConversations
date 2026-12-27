@@ -2,7 +2,7 @@
 
 Read December 27, 2026 by the `/faith-life` skill, in Claude in Chrome (the site answers scripted requests with a 403), with the school's own PDFs downloaded and converted to text. School confirmed on its own pages: "SouthLake Christian Academy is a Christ‑centered, college‑preparatory school in Huntersville, North Carolina, serving students from junior kindergarten through 12th grade."
 
-**Names.** No student is named here. Staff and trustees are named as the school names them. **Kept out on purpose:** personal staff details, trip prices, exact travel dates, and, under this project's rule that the site is rated E for everyone, one passage of the statement of faith.
+**Names.** No student is named here. Staff and trustees are named as the school names them. **Kept out on purpose:** personal staff details, trip prices and exact travel dates.
 
 ## Source URLs
 
@@ -38,7 +38,7 @@ Base: https://www.southlakechristian.org. Every page below is in the site's own 
 
 The document links for the last three are in the Course Offerings, College Support and School at a Glance records for this school.
 
-**LEADS only (never printed):** /who-we-are-clone, an unlinked copy of an old page, says the school "was founded in 1994 as a ministry of SouthLake Presbyterian (PCA) Church" and calls the church "a congregation of the Presbyterian Church in America". /spiritual-life-redirect/worship appears in the site's search but now opens a 404. The 2025-26 course guide holds full Bible course descriptions and an Introduction to the Christian Faith course; the 2026-2027 sheet has replaced it and does not list that course.
+**LEADS only (never printed):** /who-we-are-clone, an unlinked copy of an old page, says the school "was founded in 1994 as a ministry of SouthLake Presbyterian (PCA) Church" and calls the church "a congregation of the Presbyterian Church in America". /spiritual-life-redirect/worship appears in the site's search but now opens a 404. The Upper School 2024-2025 Curriculum Guide holds full Bible course descriptions and an Introduction to the Christian Faith course; the 2026-2027 sheet has replaced it and does not list that course.
 
 **Could not read:** the online application and the enrollment contract (behind a FACTS login).
 
@@ -96,6 +96,7 @@ Not found: whether Windy Gap is required or included in tuition, small groups by
 | Tim Dougherty | Middle School Bible Teacher | tdougherty@southlakechristian.org |
 | Trevor Bryan | Middle School Bible and History Teacher | tbryan@southlakechristian.org |
 | Ben Messina | Middle School Bible and History Teacher | bmessina@southlakechristian.org |
+| Meridith Matson | Worship Leader (directory, read again in Claude in Chrome on 2026-12-27) | none published |
 | Emily Messina | Director of Student Life (directory); Spiritual Life Director (Upper School page) | emessina@southlakechristian.org |
 
 Biographies: Jason Piteo, a Master of Divinity from Reformed Theological Seminary, "15 years in pastoral ministry". John Nerness, an M.A. in Philosophy from Southern Evangelical Seminary and a Ph.D. in Missiology from North-West University. Tim Dougherty, an M.A. in Theology from Lee University, "currently pursuing a Doctor of Ministry in Leadership at Southeastern University".

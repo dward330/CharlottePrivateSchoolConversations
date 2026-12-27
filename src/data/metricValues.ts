@@ -3372,7 +3372,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-christian': 'Not stated',
       'covenant-day': 'One Christian parent',
       'hickory-grove-christian': 'Not stated',
-      'southlake-christian': 'All faiths welcome',
+      'southlake-christian': 'Students of all faiths',
       'trinity-episcopal': 'Any faith or none',
     },
     subs: {
@@ -3527,11 +3527,12 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-christian': 'Not stated',
       'covenant-day': 'Not stated',
       'hickory-grove-christian': 'Not stated',
-      'southlake-christian': 'All grades attend',
+      'southlake-christian': 'Not stated',
       'trinity-episcopal': 'Not stated',
     },
     subs: {
       'charlotte-catholic': 'Catholic or not',
+      'southlake-christian': 'all grades attend',
     },
     quals: {
       'carmel-christian': {
@@ -3556,7 +3557,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'southlake-christian': {
         kind: 'scope',
-        text: 'The school says all classes from junior kindergarten through grade 12 attend chapel. It does not say whether a family may opt a child out.',
+        text: 'The school says all classes from junior kindergarten through grade 12 attend chapel. It does not say whether chapel is required, or whether a family may opt a child out.',
       },
       'trinity-episcopal': {
         kind: 'scope',
@@ -3669,7 +3670,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'southlake-christian': {
         kind: 'scope',
-        text: 'All students must take a Bible class each year. Each Upper School Bible course is worth 0.5 credit, and every diploma needs 2 Bible credits.',
+        text: 'The handbook’s Upper School section says all students must take a Bible class each year. Younger grades have Bible classes too. Each Upper School Bible course is worth 0.5 credit, and every diploma needs 2 Bible credits.',
       },
       'trinity-episcopal': {
         kind: 'scope',

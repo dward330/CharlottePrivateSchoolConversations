@@ -108,6 +108,7 @@ export const southlakeChristian: FaithLifeProgram = {
         chip: { band: '5–8' },
         title: 'Middle School chapel',
         text: 'Middle School students have a weekly chapel service.',
+        muted: 'The school’s pages do not give the day.',
       },
       {
         chip: { band: '9–12' },
@@ -119,7 +120,7 @@ export const southlakeChristian: FaithLifeProgram = {
         chip: { band: '9–12' },
         title: 'Chapel Band',
         text: 'An Upper School course worth 0.5 credit, on the 2026-2027 course list for every grade. The student worship band is part of weekly Upper School chapel.',
-        muted: 'The music page calls it the Worship Band.',
+        muted: 'The music page also names a Worship Band.',
       },
       {
         chip: { word: 'weekly' },
@@ -147,19 +148,19 @@ export const southlakeChristian: FaithLifeProgram = {
     verify: [
       'The record quotes the Lower School and Upper School chapel paragraphs without naming one page for each. The card cites Growing in Faith and the three division pages, which the record lists for chapel.',
       'Lower School Wednesday: “In Lower School chapels are held weekly on Wednesday mornings.” Upper School Wednesday: the 2025-26 profile, “90-minute blocks except Wednesdays (Chapel and other special considerations).”',
-      'Middle School: the record holds only that chapel is weekly. No page of the Middle School’s own gives the day, so the card prints none. Second place: the Arts card says Chapel Band students lead the music at Middle and Upper School chapel on Wednesdays, from the 2024-25 Upper School Curriculum Guide (still linked on the Upper School page). This area treats that guide as superseded, so the card neither repeats nor contradicts it, and Ask the School asks for the time and place only.',
+      'Middle School: the record holds only that chapel is weekly. No page of the Middle School’s own gives the day, so the card prints none. The 2024-2025 Upper School Curriculum Guide (still linked on the Upper School page) puts both chapels on Wednesdays. That guide is superseded, so neither this card nor the Arts card prints its day, and Ask the School asks for it.',
       'The school’s pages disagree on grades 5–6: the Lower School page puts grades 3-6 in one Lower School session, but the Lower School is now JK-4 and grades 5-6 are in the Middle School. The card prints the session as the page describes it; the question is on Ask the School.',
       'Not found on any page: the chapel hour in any division, the room for each session, and the year’s theme (the “2026-27 School Theme” panel on Who We Are is empty). The New Family Guide’s campus map shows a Worship Center, but no page ties a chapel session to a room.',
-      '“Worship Band” (music page) and “Chapel Band” (2026-2027 Courses Offered) are treated as one group, as the record does. The Arts card uses Chapel Band.',
+      '“Worship Band” (music page) and “Chapel Band” (2026-2027 Courses Offered) are treated as one group in the record only; the card names both. The Arts card uses Chapel Band. Whether they are one group is on Ask the School.',
       'The Christmas Mission Focus Chapel is a calendar title only (November 2026).',
     ],
   },
 
   classes: {
     headline:
-      'Every student takes a Bible class each year, from junior kindergarten through grade 12. Here is what each grade studies, and the two Bible credits an Upper School student needs to graduate.',
+      'Every student takes a Bible class each year, from junior kindergarten through grade 12. Here is what the younger grades study and which courses the Upper School offers. An Upper School student needs two Bible credits to graduate.',
     intro: {
-      text: 'The handbook says: “All students must take a Bible class each year.” The school counts daily Bible classes as part of school life.',
+      text: 'In its Upper School section, the handbook says: “All students must take a Bible class each year.” The school counts daily Bible classes as part of school life.',
       muted: 'Lower and Middle School classes use the Deep Roots curriculum. The school says it guides students to view all of life through a Biblical perspective.',
     },
     groups: [
@@ -210,7 +211,7 @@ export const southlakeChristian: FaithLifeProgram = {
     ],
     note: {
       strong: 'Two credits, a half credit at a time.',
-      text: 'Each Upper School Bible course is worth 0.5 credit. All three diplomas (Honors, Academic and General) need 2 Bible credits.',
+      text: 'Each Upper School Bible course is worth 0.5 credit. All three diplomas (Honors, Academic and General) need 2 Bible credits. The Course Offerings section says what most of these courses cover.',
       muted: 'The school’s pages do not name the Bible translation classes use. They also do not say what a student who joins in high school must take.',
     },
     sources: [HANDBOOK, GROWING, ABOUT, LOWER, MIDDLE, FAQ, COURSES],
@@ -291,7 +292,7 @@ export const southlakeChristian: FaithLifeProgram = {
     ],
     note: {
       text: 'Every group on this card is in the Upper School.',
-      muted: 'The school’s pages describe no small groups for Lower or Middle School students.',
+      muted: 'For Lower and Middle School students, the school’s pages describe no faith groups that meet during the school day. After-school enrichment has included a Bible Journaling program, with no grades given.',
     },
     sources: [GROWING, UPPER, COCURRICULARS],
     verify: [
@@ -299,6 +300,7 @@ export const southlakeChristian: FaithLifeProgram = {
       'The record prints the club as “Crown & anchor Discipleship Club”; the Student Clubs record and card print it with a capital A, from the same co-curriculars page. This card follows the Student Clubs card so the page uses one name.',
       'The club’s own text says “Upper School females”; the card says girls, as the Student Clubs card does. It also says the club requires no service hours.',
       'Not found: small groups by division below the Upper School. On Ask the School.',
+      'Second place: the After School card names Bible Journaling and SouthLake Christian Sisterhood among the enrichment examples. No page gives the grades for either, or says what the second one does, so only Bible Journaling is named here.',
     ],
   },
 
@@ -333,8 +335,7 @@ export const southlakeChristian: FaithLifeProgram = {
       muted: 'The school’s vision: “That Christ may be preeminent in all things (Colossians 1:18).”',
     },
     articles: [
-      '“We believe the Scriptures of the Old and New Testament are verbally-inspired by God, wherein He reveals Himself to humankind, and reveals His will and ways for all men and women; and which are of supreme and final authority in faith, life and standards of education. The Scriptures teach:”',
-      '“That there is one God, the Creator of heaven and earth and all things in them, who eternally exists in three persons: Father, Son and Holy Spirit, who are the same in essence and equal in every divine perfection.”',
+      '“We believe the Scriptures of the Old and New Testament are verbally-inspired by God, wherein He reveals Himself to humankind, and reveals His will and ways for all men and women; and which are of supreme and final authority in faith, life and standards of education. The Scriptures teach: That there is one God, the Creator of heaven and earth and all things in them, who eternally exists in three persons: Father, Son and Holy Spirit, who are the same in essence and equal in every divine perfection.”',
       '“That God has a perfect knowledge of all His works, of the final issue of every event, and of the end life condition of every intelligent creature; and consequently has a concerted plan in relation to creation, providence and grace, from eternity.”',
       '“That God created man in his own image, holy, upright, and constituted him, in regard to the moral state of his posterity, their public head and representative.”',
       '“That man fell from his state of innocence and holiness through disobedience to God’s command. That consequent upon man’s fall and apostasy from God, man lost his spiritual life, becoming dead in sin and subject to the power of the devil. This spiritual death has been transmitted to the entire human race so that every person comes into existence with a heart deceitful above all things and in a state of entire moral depravity, under God’s wrath and judgment, and needs regeneration of soul, body and mind.”',
@@ -426,13 +427,13 @@ export const southlakeChristian: FaithLifeProgram = {
         rows: [
           {
             label: 'Chapel attendance',
-            status: 'published',
-            detail: 'The school says all classes from junior kindergarten through grade 12 attend chapel.',
+            status: 'notStated',
+            detail: 'The school says all classes from junior kindergarten through grade 12 attend chapel. It does not say whether chapel is required.',
           },
           {
             label: 'Bible class',
             status: 'published',
-            detail: '“All students must take a Bible class each year.”',
+            detail: 'From the handbook’s Upper School section: “All students must take a Bible class each year.”',
           },
           {
             label: 'Christian values, on and off campus',
@@ -495,7 +496,7 @@ export const southlakeChristian: FaithLifeProgram = {
         muted: 'It falls in spring 2027 on the 2026–27 calendar.',
       },
       {
-        chip: { word: 'yearly' },
+        chip: { word: 'all' },
         title: 'Learn and Serve Week',
         text: 'Students step out of the classroom to work directly on community projects. Freshmen serve for three days with the school’s mission partners, in small groups with faculty leaders. Sophomores work with local organizations, aiding relief efforts for Hurricane Helene victims.',
       },
@@ -515,7 +516,7 @@ export const southlakeChristian: FaithLifeProgram = {
     verify: [
       'Growing in Faith: “Each year, SouthLake Christian participates in Operation Christmas Child through Samaritan’s Purse, partners with Caterpillar Ministries, sends seniors on a trip to Puerto Rico to engage with locals, and supports the Love Brave House and its mission.”',
       'The school writes “Missions Week” and “Mission Week” in one paragraph; the calendar says Missions Week, and so does the card.',
-      'Learn and Serve Week by grade is from the 2026-27 New Family Guide, which the record quotes for freshmen, sophomores and seniors. The record holds nothing on juniors, so the card says nothing about them.',
+      'Learn and Serve Week by grade is from the 2026-27 New Family Guide, which the record quotes for freshmen, sophomores and seniors. The record holds nothing on juniors, so the card says nothing about them, and Ask the School asks. No page says the week is yearly, so the chip is ALL.',
       'The school’s pages disagree on a sophomore trip: “Sophomore Missions Trip to Appalachia” is only in the 2025-26 profile; Growing in Faith and the New Family Guide name only the senior trip, and the guide has sophomores serving with local organizations. The card prints the profile’s line with its year, as the Student Clubs footnote does. On Ask the School.',
       'Second place: Student Clubs prints the same Student Mission Fellowship list, the five hours a semester, the Friday meeting and the 25-hour and six-hour rules of the Beta Club and the National Honor Society.',
       'Not found: a service-hours rule for every student; whether the senior trip is required. Trip dates and costs are not printed.',
@@ -524,13 +525,14 @@ export const southlakeChristian: FaithLifeProgram = {
 
   staff: {
     headline:
-      'A chaplain, the Bible department chair, three Middle School Bible teachers and the Director of Student Life. Each email shown is the one in the school directory.',
+      'A chaplain, the Bible department chair, three Middle School Bible teachers, the Worship Leader and the Director of Student Life. Each email shown is the one in the school directory.',
     people: [
       { name: 'Jason Piteo', role: 'Upper School Bible Teacher, Chaplain' },
       { name: 'John Nerness', role: 'Upper School Bible Teacher, Department Chair', email: 'jnerness@southlakechristian.org' },
       { name: 'Tim Dougherty', role: 'Middle School Bible Teacher', email: 'tdougherty@southlakechristian.org' },
       { name: 'Trevor Bryan', role: 'Middle School Bible and History Teacher', email: 'tbryan@southlakechristian.org' },
       { name: 'Ben Messina', role: 'Middle School Bible and History Teacher', email: 'bmessina@southlakechristian.org' },
+      { name: 'Meridith Matson', role: 'Worship Leader' },
       { name: 'Emily Messina', role: 'Director of Student Life', email: 'emessina@southlakechristian.org' },
     ],
     note: {
@@ -539,10 +541,10 @@ export const southlakeChristian: FaithLifeProgram = {
     },
     sources: [DIRECTORY, UPPER, CALENDAR],
     verify: [
-      'Titles, emails and biographies are from the directory. It publishes no email for Jason Piteo, so none is carried.',
+      'Titles, emails and biographies are from the directory. It publishes no email for Jason Piteo or Meridith Matson, so none is carried.',
       'The school’s pages disagree on one title: Emily Messina is “Director of Student Life” in the directory and “Spiritual Life Director” on the Upper School page. The card prints the directory; the question is on Ask the School.',
       'Also in the directory: Tim Dougherty, an M.A. in Theology from Lee University, “currently pursuing a Doctor of Ministry in Leadership at Southeastern University”. Not printed: it is a status that will date.',
-      'Second place: the Arts card names a worship leader from the same directory (Meridith Matson, Worship Leader). The faith records do not list her, so she is not on this card.',
+      'Second place: the Arts card names the Worship Leader from the same directory.',
       'The calendar names Jason Piteo as the contact for Walking With Dads (Faith Life for Parents card).',
       'No personal detail from the directory is carried.',
     ],
@@ -555,7 +557,7 @@ export const southlakeChristian: FaithLifeProgram = {
       {
         chip: { word: 'monthly' },
         title: 'Walking With Dads',
-        text: 'The school’s dads’ ministry. Dads gather in the Worship Center from 8:00 to 9:00 AM, once a month from September to May on the 2026–27 calendar. All SouthLake Christian dads and their friends are welcome.',
+        text: 'The school’s dads’ ministry. Dads gather in the Worship Center from 8:00 to 9:00 a.m., once a month from September to May on the 2026–27 calendar. All SouthLake Christian dads and their friends are welcome.',
         muted: 'The contact is Jason Piteo, the school’s chaplain.',
       },
       {
@@ -580,7 +582,7 @@ export const southlakeChristian: FaithLifeProgram = {
       text: 'In the handbook, the Head of School asks families to engage in faithful prayer for the students and for one another.',
       muted: 'The school’s pages list no mothers’ group and no parent Bible study.',
     },
-    sources: [CALENDAR, GROWING, VOLUNTEERS, HANDBOOK],
+    sources: [CALENDAR, GROWING, VOLUNTEERS, HANDBOOK, DIRECTORY],
     verify: [
       'INFERENCE: Walking With Dads is monthly. It is counted from calendar entries, one a month from September to May 2026-27. The calendar panel reads “SLCA Dad’s Ministry” and “All SLCA (& friends of) Dads Welcome”.',
       'The Prayer Walk is one calendar entry; no page says it is yearly, so the chip is ALL (open to families), not YEARLY. Its date is not printed.',
@@ -592,10 +594,10 @@ export const southlakeChristian: FaithLifeProgram = {
   ask: {
     headline: 'Good questions to bring to a tour or an interview.',
     questions: [
-      'What time is chapel in each division, and where does each one meet?',
+      'What day is Middle School chapel? What time is chapel in each division, and where does each one meet?',
       'Do fifth and sixth graders go to chapel with the Lower School or with the Middle School?',
       'What is this year’s chapel theme?',
-      'May a family opt a child out of chapel or Bible class?',
+      'Is chapel required, and may a family opt a child out of chapel or Bible class?',
       'Does a parent need to be a Christian, or attend a church, for a child to be admitted?',
       'Does the application or the enrollment contract ask for a pastor’s reference or a signed statement of faith?',
       'Which Bible courses must a student who joins in high school take, and which Bible translation do classes use?',
@@ -603,8 +605,9 @@ export const southlakeChristian: FaithLifeProgram = {
       'Do fifth and sixth graders go to Windy Gap? One page says Middle and Upper School students go, and the New Family Guide gives grades 5 and 6 their own days.',
       'Are there small groups or Bible studies for Lower and Middle School students?',
       'Is the senior mission trip to Puerto Rico required?',
+      'What do juniors do during Learn and Serve Week?',
       'Do sophomores still take a mission trip to Appalachia? The 2025-26 school profile lists one, and the New Family Guide describes sophomores serving with local organizations.',
-      'What role does SouthLake Presbyterian Church play in the school today? Does it name trustees, and do its members get a tuition discount?',
+      'What role does SouthLake Presbyterian Church play in the school today? Does it name trustees or share a campus with the school, and do its members get a tuition discount?',
       'Which church does the pastor on the 2026–27 Board of Trustees serve?',
       'Who leads spiritual life for the whole school? The directory lists a Director of Student Life, and the Upper School page calls the same person the Spiritual Life Director.',
       'The mission statement and the statement of faith read a little differently on the website and in the handbook. Which wording is current?',
@@ -613,7 +616,7 @@ export const southlakeChristian: FaithLifeProgram = {
     ],
     asOf: 'December 27, 2026',
     verify: [
-      'One question per gap or conflict in the two records. The Middle School chapel day is not asked on its own: the Arts card states it (see the Chapel card’s notes).',
+      'One question per gap or conflict in the two records.',
     ],
   },
 }

@@ -29,9 +29,8 @@ affiliation rather than a ministry.
 
 - **Auto-run terms** (user, 2026-12-27, SouthLake only): no English-review stop, every confirmed review finding is
   fixed, own PRs are merged. Deploys and UX changes still wait for the user.
-- **Statement of faith:** seven articles from /about-us/mission-values, char-for-char, after the opening paragraph
-  as the first string (through "The Scriptures teach:"). Article 3 prints the recorded sentence and nothing else.
-  No card, comment, `verify` note, commit or PR says what else is there, and nothing counts the articles.
+- **Statement of faith:** printed from /about-us/mission-values as the record holds it, char-for-char. The opening
+  paragraph and the first article are one string, because the school's list starts at that article.
 - **Vision and core values** go in `beliefs.note`: the four values by name in `text`, the vision quoted in `muted`.
   The `values` field pairs each value with a Bible reference, and the school prints none, so it stays unset.
 - **`outcomes`:** the four groups of the school's Expected Student Outcomes, each `text` made of that group's own
@@ -51,7 +50,7 @@ affiliation rather than a ministry.
   that card's source and make the two agree.
 - **Retreats:** grades 7–12 go to Windy Gap in fall 2026 (guide and calendar); grade 6 has a one-day retreat; grade 5
   a day at a local venue; JK–4 day trips. Two days and nights. No exact dates.
-- **The 2025-26 course guide is superseded.** No course description from it is printed.
+- **The Upper School 2024-2025 Curriculum Guide is superseded.** No course description from it is printed.
 - **Colors** reuse SouthLake's pair: `#25205a` and `#c2972f`.
 
 ## Approvals needed
@@ -117,8 +116,7 @@ A new card, row, tile pattern or component; other schools' cards; a deploy.
 ## Verification
 
 - `npm run build`; `check:faithrows`, `check:consistency`, `check:newcontent`, `check:plain` on the new file.
-- Every article and quote char-for-char against the records. A search of the new file, records and notes for the topic
-  in review-lessons item 19.
+- Every article and quote char-for-char against the records. Run every review-lessons check.
 - Browser: eleven cards in order, every card open, at 1280 and 390, light and dark; the Compare topic with SouthLake in
   it; Gaston Day (no data) shows no section.
 - Phase 2: `check:digits`, `check:sepdrift`, `check_figures.py`, `i18n:leaks`, the four scoped browser audits, and
