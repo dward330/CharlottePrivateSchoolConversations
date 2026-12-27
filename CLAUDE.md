@@ -448,7 +448,8 @@ bus, signing up, and carpool, parking and student driving, then Ask the School. 
 the design project page *Transportation & Carpool Section*, approved on 2026-12-23.
 **Charlotte Country Day is the first school** (plan `transportccd`), **Cannon the second**
 (plan `transportcannon`), **Providence Day the third** (plan `transportpd`), **Charlotte Latin the
-fourth** (plan `transportlatin`) and **Charlotte Catholic the fifth** (plan `transportcatholic`). The data lives in
+fourth** (plan `transportlatin`), **Charlotte Catholic the fifth** (plan `transportcatholic`) and **Gaston Day
+the sixth** (plan `transportgaston`). The data lives in
 `src/data/transportation.ts` (registry `TRANSPORTATION_CARDS`, the types, the overlay loader)
 and one file per school in `src/data/transportation/<slug>.ts`; the cards render from
 `src/components/Transportation.tsx` on the Learning Support `ls-*` classes, `sg-fig` and

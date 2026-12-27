@@ -7,7 +7,7 @@
 Every level and category of school data this app presents, derived from the code that
 defines it. This is the answer to "what do we hold on a school, and where does it live?"
 
-**13 schools × 16 research areas**, 633 ingested research documents.
+**13 schools × 16 research areas**, 634 ingested research documents.
 
 This file is **generated**. Adding a research area, a card, or a Compare row updates it
 on the next `npm run schema`; `npm run check:schema` fails the build if it has drifted,
@@ -69,7 +69,7 @@ exists yet and **the section does not render at all** for that school.
 | College Support | `college-support` | 12 | 4 | 3 | 13 | 11 | 13 | — | 9 | 13 | 2 | 3 | 13 | — |
 | High School Placement | `high-school-placement` | — | — | — | — | — | — | 3 | — | — | — | — | — | 3 |
 | After School | `after-school` | 5 | 1 | — | 6 | 6 | 6 | 1 | 4 | 5 | 1 | 1 | 7 | 1 |
-| Transportation & Carpool | `transportation` | 2 | — | 1 | — | 1 | 1 | — | — | — | — | — | 1 | — |
+| Transportation & Carpool | `transportation` | 2 | — | 1 | — | 1 | 1 | — | — | — | 1 | — | 1 | — |
 | Summer Programs | `summer-programs` | 1 | 1 | 1 | 2 | 1 | 1 | 2 | 1 | — | 1 | 1 | 3 | 2 |
 | Financial Aid & Tuition | `financial-aid-tuition` | 2 | 1 | 1 | 1 | 2 | 2 | 4 | 2 | 2 | 1 | 1 | 3 | 4 |
 | Read Reviews | `read-reviews` | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
@@ -206,7 +206,7 @@ research dossier folds in behind a structured card.
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `redesign-research` | Transportation & Carpool Research (2026) | 5/13 | 2 |
+| `redesign-research` | Transportation & Carpool Research (2026) | 6/13 | 2 |
 
 ### Summer Programs `summer-programs`
 
@@ -2121,231 +2121,254 @@ data point.
 
 **Stat tiles**
 
-| Data point | Cannon | Charlotte Catholic High | Charlotte Country Day | Charlotte Latin | Providence Day |
-|---|:-:|:-:|:-:|:-:|:-:|
-| bus routes | 14 | — | — | 21 | 8 |
-| round trip, first child | $1,990 | — | — | — | $1,830 |
-| activity bus | $290 | — | — | — | — |
-| pickup begins | 3:00 pm | — | — | — | — |
-| buses to and from school | — | 9 | — | — | — |
-| two-way bus rider | — | $2,146.00 | — | — | — |
-| when most buses leave school | — | 3:25 pm | — | — | — |
-| student parking pass | — | $90 | — | — | — |
-| bus routes on the schedule | — | — | 12 | — | — |
-| round trip from Myers Park/Cornwell | — | — | $1,670 | — | — |
-| late activity bus | — | — | 5:15 pm | — | 5:30 pm |
-| registration deadline | — | — | June 5 | — | — |
-| round trip, each rider | — | — | — | $1,900 | — |
-| activity bus, grades 6–12 | — | — | — | 5:30 pm | — |
-| deadline to register for 2026–27 | — | — | — | June 5 | — |
-| morning drop-off begins | — | — | — | — | 7:30 am |
+| Data point | Cannon | Charlotte Catholic High | Charlotte Country Day | Charlotte Latin | Gaston Day | Providence Day |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| bus routes | 14 | — | — | 21 | — | 8 |
+| round trip, first child | $1,990 | — | — | — | — | $1,830 |
+| activity bus | $290 | — | — | — | — | — |
+| pickup begins | 3:00 pm | — | — | — | — | — |
+| buses to and from school | — | 9 | — | — | — | — |
+| two-way bus rider | — | $2,146.00 | — | — | — | — |
+| when most buses leave school | — | 3:25 pm | — | — | — | — |
+| student parking pass | — | $90 | — | — | — | — |
+| bus routes on the schedule | — | — | 12 | — | — | — |
+| round trip from Myers Park/Cornwell | — | — | $1,670 | — | — | — |
+| late activity bus | — | — | 5:15 pm | — | — | 5:30 pm |
+| registration deadline | — | — | June 5 | — | — | — |
+| round trip, each rider | — | — | — | $1,900 | — | — |
+| activity bus, grades 6–12 | — | — | — | 5:30 pm | — | — |
+| deadline to register for 2026–27 | — | — | — | June 5 | — | — |
+| areas with a bus | — | — | — | — | 3 | — |
+| round-trip bus fee | — | — | — | — | $2,500 | — |
+| when the afternoon buses leave school | — | — | — | — | 3:25 pm | — |
+| earliest drop-off | — | — | — | — | 7:30 am | — |
+| morning drop-off begins | — | — | — | — | — | 7:30 am |
 
 **Bus Routes & Stops** `routes`
 
-| Data point | Cannon | Charlotte Catholic High | Charlotte Country Day | Charlotte Latin | Providence Day |
-|---|:-:|:-:|:-:|:-:|:-:|
-| Where the buses go | 14 places, 14 on the map | — | — | — | — |
-| Stop places and times | not stated | — | — | — | — |
-| *Note paragraph* | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Morning routes | — | 9 routes, 31 stops | 6 routes, 19 stops | — | — |
-| Afternoon routes | — | 9 routes, 32 stops | 6 routes, 22 stops | — | — |
-| Route 21 · Charlotte Country Club | — | — | — | 6:45 am / 3:20 pm | — |
-| Route 10 · Ballantyne Country Club | — | — | — | 7:05 am / 3:05 pm, 3:20 pm | — |
-| Route 3 · Freedom Park (morning) | — | — | — | 7:05 am / — | — |
-| Route 2 · Westminster Presbyterian | — | — | — | 7:05 am, 7:25 am / 1:30 pm, 3:05 pm, 3:20 pm | — |
-| Route 6 · Myers Park Country Club | — | — | — | 7:10 am / — | — |
-| Route 4 · Myers Park Methodist – Pembroke | — | — | — | 7:10 am, 7:25 am / — | — |
-| Route 1 · Christ Church | — | — | — | 7:15 am / — | — |
-| Route 9 · Harris YMCA | — | — | — | 7:15 am / 3:20 pm | — |
-| Route 7 · Providence United Methodist | — | — | — | 7:20 am, 7:25 am / 3:05 pm, 3:20 pm | — |
-| Route 5 · Trinity Presbyterian | — | — | — | 7:20 am, 7:25 am / 1:30 pm, 3:05 pm, 3:20 pm, 4:30 pm, 5:30 pm, 6:00 pm | — |
-| Route 8 · Carmel Presbyterian | — | — | — | 7:25 am / 3:05 pm, 3:20 pm | — |
-| Route 17 · JCC | — | — | — | 7:25 am / 3:05 pm, 3:20 pm | — |
-| Route 10 · Kohl’s | — | — | — | 7:25 am / 3:05 pm, 3:20 pm | — |
-| Route 3 · Freedom Park (afternoon) | — | — | — | — / 1:30 pm, 3:05 pm, 3:20 pm | — |
-| Route 13 · Cornwell Center | — | — | — | — / 3:05 pm, 3:20 pm, 4:30 pm, 5:30 pm, 6:00 pm | — |
-| Route 16 · Museum Place | — | — | — | — / 4:30 pm, 5:30 pm | — |
-| Route 11 · Sherwood | — | — | — | — / 3:05 pm, 3:20 pm | — |
-| Route 12 · Hampton | — | — | — | — / 3:05 pm, 3:20 pm | — |
-| Route 14 · Scotland | — | — | — | — / 3:05 pm, 3:20 pm | — |
-| Route 15 · Hertford | — | — | — | — / 3:05 pm, 3:20 pm | — |
-| Route 18 · Silver Bell | — | — | — | — / 3:05 pm, 3:20 pm | — |
-| Route 19 · Beresford | — | — | — | — / 3:05 pm, 3:20 pm | — |
-| Route 20 · Lemon Tree | — | — | — | — / 3:05 pm, 3:20 pm | — |
-| Arrival times | — | — | — | not stated | — |
-| Ballantyne · Ballantyne Country Club | — | — | — | — | 7:00 am / 3:50 pm |
-| Blakeney · 131 Main Restaurant | — | — | — | — | 7:00 am / 3:50 pm |
-| Stonecrest · Regal Cinemas | — | — | — | — | 7:10 am / 3:40 pm |
-| Carmel · Church of Jesus Christ of Latter-day Saints | — | — | — | — | 7:15 am / 3:35 pm |
-| Dilworth · Covenant Presbyterian Church | — | — | — | — | 7:15 am / 3:35 pm |
-| Myers Park · Myers Park Country Club | — | — | — | — | 7:20 am / 3:30 pm or 3:40 pm |
-| South Park · South Park Christian Church | — | — | — | — | 7:20 am / ask the school |
-| Mint Museum | — | — | — | — | 7:25 am / morning only |
-| Foxcroft · Foxcroft Swim/Racquet Club | — | — | — | — | 7:30 am / 3:30 pm |
-| Times at school | — | — | — | — | not stated |
+| Data point | Cannon | Charlotte Catholic High | Charlotte Country Day | Charlotte Latin | Gaston Day | Providence Day |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| Where the buses go | 14 places, 14 on the map | — | — | — | — | — |
+| Stop places and times | not stated | — | — | — | — | — |
+| *Note paragraph* | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Morning routes | — | 9 routes, 31 stops | 6 routes, 19 stops | — | 3 routes, 10 stops | — |
+| Afternoon routes | — | 9 routes, 32 stops | 6 routes, 22 stops | — | 3 routes, 10 stops | — |
+| Route 21 · Charlotte Country Club | — | — | — | 6:45 am / 3:20 pm | — | — |
+| Route 10 · Ballantyne Country Club | — | — | — | 7:05 am / 3:05 pm, 3:20 pm | — | — |
+| Route 3 · Freedom Park (morning) | — | — | — | 7:05 am / — | — | — |
+| Route 2 · Westminster Presbyterian | — | — | — | 7:05 am, 7:25 am / 1:30 pm, 3:05 pm, 3:20 pm | — | — |
+| Route 6 · Myers Park Country Club | — | — | — | 7:10 am / — | — | — |
+| Route 4 · Myers Park Methodist – Pembroke | — | — | — | 7:10 am, 7:25 am / — | — | — |
+| Route 1 · Christ Church | — | — | — | 7:15 am / — | — | — |
+| Route 9 · Harris YMCA | — | — | — | 7:15 am / 3:20 pm | — | — |
+| Route 7 · Providence United Methodist | — | — | — | 7:20 am, 7:25 am / 3:05 pm, 3:20 pm | — | — |
+| Route 5 · Trinity Presbyterian | — | — | — | 7:20 am, 7:25 am / 1:30 pm, 3:05 pm, 3:20 pm, 4:30 pm, 5:30 pm, 6:00 pm | — | — |
+| Route 8 · Carmel Presbyterian | — | — | — | 7:25 am / 3:05 pm, 3:20 pm | — | — |
+| Route 17 · JCC | — | — | — | 7:25 am / 3:05 pm, 3:20 pm | — | — |
+| Route 10 · Kohl’s | — | — | — | 7:25 am / 3:05 pm, 3:20 pm | — | — |
+| Route 3 · Freedom Park (afternoon) | — | — | — | — / 1:30 pm, 3:05 pm, 3:20 pm | — | — |
+| Route 13 · Cornwell Center | — | — | — | — / 3:05 pm, 3:20 pm, 4:30 pm, 5:30 pm, 6:00 pm | — | — |
+| Route 16 · Museum Place | — | — | — | — / 4:30 pm, 5:30 pm | — | — |
+| Route 11 · Sherwood | — | — | — | — / 3:05 pm, 3:20 pm | — | — |
+| Route 12 · Hampton | — | — | — | — / 3:05 pm, 3:20 pm | — | — |
+| Route 14 · Scotland | — | — | — | — / 3:05 pm, 3:20 pm | — | — |
+| Route 15 · Hertford | — | — | — | — / 3:05 pm, 3:20 pm | — | — |
+| Route 18 · Silver Bell | — | — | — | — / 3:05 pm, 3:20 pm | — | — |
+| Route 19 · Beresford | — | — | — | — / 3:05 pm, 3:20 pm | — | — |
+| Route 20 · Lemon Tree | — | — | — | — / 3:05 pm, 3:20 pm | — | — |
+| Arrival times | — | — | — | not stated | — | — |
+| Ballantyne · Ballantyne Country Club | — | — | — | — | — | 7:00 am / 3:50 pm |
+| Blakeney · 131 Main Restaurant | — | — | — | — | — | 7:00 am / 3:50 pm |
+| Stonecrest · Regal Cinemas | — | — | — | — | — | 7:10 am / 3:40 pm |
+| Carmel · Church of Jesus Christ of Latter-day Saints | — | — | — | — | — | 7:15 am / 3:35 pm |
+| Dilworth · Covenant Presbyterian Church | — | — | — | — | — | 7:15 am / 3:35 pm |
+| Myers Park · Myers Park Country Club | — | — | — | — | — | 7:20 am / 3:30 pm or 3:40 pm |
+| South Park · South Park Christian Church | — | — | — | — | — | 7:20 am / ask the school |
+| Mint Museum | — | — | — | — | — | 7:25 am / morning only |
+| Foxcroft · Foxcroft Swim/Racquet Club | — | — | — | — | — | 7:30 am / 3:30 pm |
+| Times at school | — | — | — | — | — | not stated |
 
 **What the Bus Costs** `cost`
 
-| Data point | Cannon | Charlotte Catholic High | Charlotte Country Day | Charlotte Latin | Providence Day |
-|---|:-:|:-:|:-:|:-:|:-:|
-| Round trip, first child | $1,990 | — | — | — | — |
-| Round trip, each sibling | $1,890 | — | — | — | — |
-| One way, first child | $1,270 | — | — | — | — |
-| One way, each sibling | $1,200 | — | — | — | — |
-| Single drop-in ride | $12.00 | — | — | — | — |
-| Drop-in registration | $200 | — | — | — | — |
-| Activity bus | $290 | — | — | — | $450 |
-| Financial aid | ✓ | — | — | not stated | ✓ |
-| Two-way rider | — | $2,146.00 | — | — | — |
-| One-way rider | — | $1,452.00 | — | — | — |
-| Harris YMCA, two-way | — | $823.00 | — | — | — |
-| Harris YMCA, one-way | — | $485.00 | — | — | — |
-| Registration fee | — | $75 | — | — | — |
-| Late registration fee | — | not stated | — | — | — |
-| More than one child | — | ✓ | — | — | — |
-| How it is billed | — | ✓ | — | — | — |
-| *Note paragraph* | — | ✓ | ✓ | ✓ | — |
-| Myers Park/Cornwell | — | — | $1,670 | — | — |
-| Charlotte Country Club | — | — | $1,785 | — | — |
-| Campus shuttle | — | — | $715 | — | — |
-| A second child | — | — | not stated | — | — |
-| Round trip | — | — | — | $1,900 | — |
-| One way | — | — | — | $950 | — |
-| Sports activity bus | — | — | — | $550 | — |
-| Talons or enrichment bus | — | — | — | $80 | — |
-| Play practice bus | — | — | — | $80 | — |
-| Brothers and sisters | — | — | — | not stated | — |
-| Myers Park, Dilworth, Mint Museum, South Park and Foxcroft | — | — | — | — | $1,830 |
-| Carmel | — | — | — | — | $1,855 |
-| Ballantyne, Blakeney and Stonecrest | — | — | — | — | $1,965 |
+| Data point | Cannon | Charlotte Catholic High | Charlotte Country Day | Charlotte Latin | Gaston Day | Providence Day |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| Round trip, first child | $1,990 | — | — | — | — | — |
+| Round trip, each sibling | $1,890 | — | — | — | — | — |
+| One way, first child | $1,270 | — | — | — | — | — |
+| One way, each sibling | $1,200 | — | — | — | — | — |
+| Single drop-in ride | $12.00 | — | — | — | — | — |
+| Drop-in registration | $200 | — | — | — | — | — |
+| Activity bus | $290 | — | — | — | — | $450 |
+| Financial aid | ✓ | — | — | not stated | — | ✓ |
+| Two-way rider | — | $2,146.00 | — | — | — | — |
+| One-way rider | — | $1,452.00 | — | — | — | — |
+| Harris YMCA, two-way | — | $823.00 | — | — | — | — |
+| Harris YMCA, one-way | — | $485.00 | — | — | — | — |
+| Registration fee | — | $75 | — | — | — | — |
+| Late registration fee | — | not stated | — | — | — | — |
+| More than one child | — | ✓ | — | — | — | — |
+| How it is billed | — | ✓ | — | — | — | — |
+| *Note paragraph* | — | ✓ | ✓ | ✓ | — | — |
+| Myers Park/Cornwell | — | — | $1,670 | — | — | — |
+| Charlotte Country Club | — | — | $1,785 | — | — | — |
+| Campus shuttle | — | — | $715 | — | — | — |
+| A second child | — | — | not stated | — | not stated | — |
+| Round trip | — | — | — | $1,900 | $2,500 | — |
+| One way | — | — | — | $950 | $1,630 | — |
+| Sports activity bus | — | — | — | $550 | — | — |
+| Talons or enrichment bus | — | — | — | $80 | — | — |
+| Play practice bus | — | — | — | $80 | — | — |
+| Brothers and sisters | — | — | — | not stated | — | — |
+| Per trip | — | — | — | — | $18 | — |
+| PM Shuttle | — | — | — | — | $600 | — |
+| When it is due | — | — | — | — | July 1 | — |
+| Myers Park, Dilworth, Mint Museum, South Park and Foxcroft | — | — | — | — | — | $1,830 |
+| Carmel | — | — | — | — | — | $1,855 |
+| Ballantyne, Blakeney and Stonecrest | — | — | — | — | — | $1,965 |
 
 **Shuttle & Late Bus** `late`
 
-| Data point | Cannon | Charlotte Catholic High | Charlotte Country Day | Charlotte Latin | Providence Day |
-|---|:-:|:-:|:-:|:-:|:-:|
-| ACTIVITY BUS · Sold by the season | ✓ | — | — | — | — |
-| MIDDLE SCHOOL · Built around team practice | ✓ | — | — | — | — |
-| 6:50 am · Harris YMCA to school | — | ✓ | — | — | — |
-| 3:00 pm · School to Harris YMCA | — | ✓ | — | — | — |
-| 7:20 am · Morning shuttles | — | — | ✓ | — | — |
-| 3:05 pm · Afternoon shuttles | — | — | ✓ | — | — |
-| 5:15 pm · Late activity bus | — | — | ✓ | — | — |
-| PASS · Who can ride the late bus to Cornwell | — | — | ✓ | — | — |
-| EXTENDED DAY · Middle School students in Extended Day | — | — | ✓ | — | — |
-| 4:30 pm · Lower School activity bus | — | — | — | ✓ | — |
-| 5:30 pm · Middle and Upper School | — | — | — | ✓ | — |
-| 6:00 pm · Middle and Upper School, last bus | — | — | — | ✓ | — |
-| WHO RIDES · Any student in an after-school activity | — | — | — | ✓ | — |
-| SPORTS · Sign up every season | — | — | — | ✓ | — |
-| PRIORITY · Regular afternoon riders choose first | — | — | — | ✓ | — |
-| 5:30 pm · Activity buses leave | — | — | — | — | ✓ |
-| 5:45 pm · Freedom Park | — | — | — | — | ✓ |
-| 6:00 pm · Stonecrest | — | — | — | — | ✓ |
-| EACH SEASON · Sign up again every season | — | — | — | — | ✓ |
-| TRYOUTS · It is fine to wait | — | — | — | — | ✓ |
+| Data point | Cannon | Charlotte Catholic High | Charlotte Country Day | Charlotte Latin | Gaston Day | Providence Day |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| ACTIVITY BUS · Sold by the season | ✓ | — | — | — | — | — |
+| MIDDLE SCHOOL · Built around team practice | ✓ | — | — | — | — | — |
+| 6:50 am · Harris YMCA to school | — | ✓ | — | — | — | — |
+| 3:00 pm · School to Harris YMCA | — | ✓ | — | — | — | — |
+| 7:20 am · Morning shuttles | — | — | ✓ | — | — | — |
+| 3:05 pm · Afternoon shuttles | — | — | ✓ | — | — | — |
+| 5:15 pm · Late activity bus | — | — | ✓ | — | — | — |
+| PASS · Who can ride the late bus to Cornwell | — | — | ✓ | — | — | — |
+| EXTENDED DAY · Middle School students in Extended Day | — | — | ✓ | — | — | — |
+| 4:30 pm · Lower School activity bus | — | — | — | ✓ | — | — |
+| 5:30 pm · Middle and Upper School | — | — | — | ✓ | — | — |
+| 6:00 pm · Middle and Upper School, last bus | — | — | — | ✓ | — | — |
+| WHO RIDES · Any student in an after-school activity | — | — | — | ✓ | — | — |
+| SPORTS · Sign up every season | — | — | — | ✓ | — | — |
+| PRIORITY · Regular afternoon riders choose first | — | — | — | ✓ | — | — |
+| 3:25 pm · When the afternoon buses leave school | — | — | — | — | ✓ | — |
+| PM SHUTTLE · August 15 through November 15 | — | — | — | — | ✓ | — |
+| 5:30 pm · Activity buses leave | — | — | — | — | — | ✓ |
+| 5:45 pm · Freedom Park | — | — | — | — | — | ✓ |
+| 6:00 pm · Stonecrest | — | — | — | — | — | ✓ |
+| EACH SEASON · Sign up again every season | — | — | — | — | — | ✓ |
+| TRYOUTS · It is fine to wait | — | — | — | — | — | ✓ |
 
 **Signing Up** `signup`
 
-| Data point | Cannon | Charlotte Catholic High | Charlotte Country Day | Charlotte Latin | Providence Day |
-|---|:-:|:-:|:-:|:-:|:-:|
-| PORTAL · Where to register | ✓ | — | — | — | — |
-| SPACE · Seats are limited | ✓ | — | — | — | — |
-| DROP-IN · For families who ride now and then | ✓ | — | — | — | — |
-| NO CONTRACT · Riding home with a friend | ✓ | — | — | — | — |
-| September · The first bus bill | ✓ | — | — | — | — |
-| CONTACT · Who to ask about the bus | ✓ | — | ✓ | ✓ | ✓ |
-| April 15 · Registration opens | — | ✓ | — | — | — |
-| May 15 · Last day before the late fee | — | ✓ | — | — | — |
-| August 10 · Bus passes are mailed | — | ✓ | — | — | — |
-| SEATS · A seat is not guaranteed | — | ✓ | — | — | — |
-| ASSIGNED · One bus and one seat | — | ✓ | — | — | — |
-| RULES · Sign the bus rules | — | ✓ | — | — | — |
-| AT THE STOP · MACS does not supervise the stops | — | ✓ | — | — | — |
-| May · Registration opens | — | — | ✓ | — | — |
-| June 5 · Deadline for 2026–27 | — | — | ✓ | — | — |
-| August · Passes arrive | — | — | ✓ | — | — |
-| SHUTTLE · The campus shuttle has room for everyone | — | — | ✓ | — | — |
-| DELAYS · If a bus runs late | — | — | ✓ | — | — |
-| May 18 · Registration opened | — | — | — | ✓ | — |
-| June 5 · Registration closed | — | — | — | ✓ | — |
-| FULL YEAR · Five days a week, all year | — | — | — | ✓ | — |
-| WAITLIST · If your route is full | — | — | — | ✓ | — |
-| ALERTS · Join the Remind app | — | — | — | ✓ | — |
-| LATE BUS · A late bus is excused | — | — | — | ✓ | — |
-| ONLINE · Where to register | — | — | — | — | ✓ |
-| WAITLIST · Some routes are full | — | — | — | — | ✓ |
-| SAME DAY · Hearing back | — | — | — | — | ✓ |
-| BILLING · Pay once or monthly | — | — | — | — | ✓ |
-| LOWER SCHOOL · Walk your child to the bus | — | — | — | — | ✓ |
+| Data point | Cannon | Charlotte Catholic High | Charlotte Country Day | Charlotte Latin | Gaston Day | Providence Day |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| PORTAL · Where to register | ✓ | — | — | — | — | — |
+| SPACE · Seats are limited | ✓ | — | — | — | — | — |
+| DROP-IN · For families who ride now and then | ✓ | — | — | — | — | — |
+| NO CONTRACT · Riding home with a friend | ✓ | — | — | — | — | — |
+| September · The first bus bill | ✓ | — | — | — | — | — |
+| CONTACT · Who to ask about the bus | ✓ | — | ✓ | ✓ | ✓ | ✓ |
+| April 15 · Registration opens | — | ✓ | — | — | — | — |
+| May 15 · Last day before the late fee | — | ✓ | — | — | — | — |
+| August 10 · Bus passes are mailed | — | ✓ | — | — | — | — |
+| SEATS · A seat is not guaranteed | — | ✓ | — | — | — | — |
+| ASSIGNED · One bus and one seat | — | ✓ | — | — | — | — |
+| RULES · Sign the bus rules | — | ✓ | — | — | — | — |
+| AT THE STOP · MACS does not supervise the stops | — | ✓ | — | — | — | — |
+| May · Registration opens | — | — | ✓ | — | — | — |
+| June 5 · Deadline for 2026–27 | — | — | ✓ | — | — | — |
+| August · Passes arrive | — | — | ✓ | — | — | — |
+| SHUTTLE · The campus shuttle has room for everyone | — | — | ✓ | — | — | — |
+| DELAYS · If a bus runs late | — | — | ✓ | — | — | — |
+| May 18 · Registration opened | — | — | — | ✓ | — | — |
+| June 5 · Registration closed | — | — | — | ✓ | — | — |
+| FULL YEAR · Five days a week, all year | — | — | — | ✓ | — | — |
+| WAITLIST · If your route is full | — | — | — | ✓ | — | — |
+| ALERTS · Join the Remind app | — | — | — | ✓ | — | — |
+| LATE BUS · A late bus is excused | — | — | — | ✓ | — | — |
+| July 1 · Bus fees are due | — | — | — | — | ✓ | — |
+| CHANGES · Routes can change | — | — | — | — | ✓ | — |
+| ON TIME · Be ready at the stop | — | — | — | — | ✓ | — |
+| SEATS · Seats are assigned | — | — | — | — | ✓ | — |
+| DELAYS · When school opens late | — | — | — | — | ✓ | — |
+| ONLINE · Where to register | — | — | — | — | — | ✓ |
+| WAITLIST · Some routes are full | — | — | — | — | — | ✓ |
+| SAME DAY · Hearing back | — | — | — | — | — | ✓ |
+| BILLING · Pay once or monthly | — | — | — | — | — | ✓ |
+| LOWER SCHOOL · Walk your child to the bus | — | — | — | — | — | ✓ |
 
 **Carpool, Parking & Driving** `carpool`
 
-| Data point | Cannon | Charlotte Catholic High | Charlotte Country Day | Charlotte Latin | Providence Day |
-|---|:-:|:-:|:-:|:-:|:-:|
-| Earliest drop-off | 7:30 am | — | — | — | — |
-| When a student is late | ✓ | — | — | — | — |
-| Pickup | 3:00 pm | — | — | — | — |
-| Joining the afternoon line | 2:30 pm | — | — | — | — |
-| Morning car line | ✓ | — | — | — | — |
-| Afternoon car line | ✓ | — | — | — | — |
-| Finding the bus | ✓ | — | — | — | — |
-| Walking to Kings Crossing | ✓ | — | — | — | — |
-| Lightning hold | ✓ | — | ✓ | — | — |
-| Student drivers | not stated | — | $10 | not stated | not stated |
-| *Note paragraph* | ✓ | — | — | ✓ | ✓ |
-| First bell | — | 7:35 am | — | — | — |
-| End of day | — | 2:35 pm | — | — | — |
-| Early arrival | — | 7:00 am | — | — | — |
-| After school | — | 4:00 pm | — | — | — |
-| Morning drop-off | — | ✓ | — | — | 7:30 am |
-| Afternoon pickup | — | ✓ | — | — | — |
-| Where not to drop off | — | ✓ | — | — | — |
-| Student parking pass | — | $90 | — | — | — |
-| Who can buy a pass | — | ✓ | — | — | — |
-| Parking Deck B | — | ✓ | — | — | — |
-| Little Avenue | — | ✓ | — | — | — |
-| Lower School morning drop-off | — | — | 7:45–8:00 am | — | — |
-| Early drop-off | — | — | 7:15–7:45 am | — | — |
-| Afternoon pickup at Fairview Road | — | — | ✓ | — | — |
-| Afternoon pickup at Carmel Road | — | — | ✓ | — | — |
-| Carpools with more than one grade | — | — | ✓ | — | — |
-| If you are running late | — | — | ✓ | — | — |
-| Waiting for a Middle School sibling | — | — | 3:30 pm | — | — |
-| Middle School drop-off and pickup | — | — | ✓ | — | — |
-| Middle and Upper School carpool times | — | — | not stated | — | — |
-| Uber and Lyft | — | — | ✓ | — | — |
-| Library opens | — | — | — | 7:30 am | — |
-| Lower School starts | — | — | — | 7:55 am | — |
-| Middle and Upper School start | — | — | — | 8:15 am | — |
-| TK and Kindergarten end | — | — | — | 1:30 pm | — |
-| Grades 1–5 end | — | — | — | 2:55 pm | 2:50 pm |
-| Middle and Upper School end | — | — | — | 3:10 pm | — |
-| Waiting for an older brother or sister | — | — | — | ✓ | — |
-| Finding a carpool | — | — | — | ✓ | — |
-| Student parking | — | — | — | ✓ | — |
-| Visitor parking | — | — | — | ✓ | — |
-| Carpool line | — | — | — | not stated | not stated |
-| Lower School classrooms open | — | — | — | — | 7:50 am |
-| Transitional Kindergarten ends | — | — | — | — | 1:00 pm |
-| Kindergarten ends | — | — | — | — | 2:00 pm |
-| Grades 6–12 end | — | — | — | — | 3:10 pm |
+| Data point | Cannon | Charlotte Catholic High | Charlotte Country Day | Charlotte Latin | Gaston Day | Providence Day |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| Earliest drop-off | 7:30 am | — | — | — | 7:30 am | — |
+| When a student is late | ✓ | — | — | — | — | — |
+| Pickup | 3:00 pm | — | — | — | — | — |
+| Joining the afternoon line | 2:30 pm | — | — | — | — | — |
+| Morning car line | ✓ | — | — | — | — | — |
+| Afternoon car line | ✓ | — | — | — | — | — |
+| Finding the bus | ✓ | — | — | — | — | — |
+| Walking to Kings Crossing | ✓ | — | — | — | — | — |
+| Lightning hold | ✓ | — | ✓ | — | — | — |
+| Student drivers | not stated | — | $10 | not stated | ✓ | not stated |
+| *Note paragraph* | ✓ | — | — | ✓ | — | ✓ |
+| First bell | — | 7:35 am | — | — | — | — |
+| End of day | — | 2:35 pm | — | — | ✓ | — |
+| Early arrival | — | 7:00 am | — | — | — | — |
+| After school | — | 4:00 pm | — | — | — | — |
+| Morning drop-off | — | ✓ | — | — | — | 7:30 am |
+| Afternoon pickup | — | ✓ | — | — | — | — |
+| Where not to drop off | — | ✓ | — | — | — | — |
+| Student parking pass | — | $90 | — | — | — | — |
+| Who can buy a pass | — | ✓ | — | — | — | — |
+| Parking Deck B | — | ✓ | — | — | — | — |
+| Little Avenue | — | ✓ | — | — | — | — |
+| Lower School morning drop-off | — | — | 7:45–8:00 am | — | — | — |
+| Early drop-off | — | — | 7:15–7:45 am | — | — | — |
+| Afternoon pickup at Fairview Road | — | — | ✓ | — | — | — |
+| Afternoon pickup at Carmel Road | — | — | ✓ | — | — | — |
+| Carpools with more than one grade | — | — | ✓ | — | — | — |
+| If you are running late | — | — | ✓ | — | — | — |
+| Waiting for a Middle School sibling | — | — | 3:30 pm | — | — | — |
+| Middle School drop-off and pickup | — | — | ✓ | — | — | — |
+| Middle and Upper School carpool times | — | — | not stated | — | — | — |
+| Uber and Lyft | — | — | ✓ | — | — | — |
+| Library opens | — | — | — | 7:30 am | — | — |
+| Lower School starts | — | — | — | 7:55 am | — | — |
+| Middle and Upper School start | — | — | — | 8:15 am | — | — |
+| TK and Kindergarten end | — | — | — | 1:30 pm | — | — |
+| Grades 1–5 end | — | — | — | 2:55 pm | — | 2:50 pm |
+| Middle and Upper School end | — | — | — | 3:10 pm | — | — |
+| Waiting for an older brother or sister | — | — | — | ✓ | — | — |
+| Finding a carpool | — | — | — | ✓ | — | — |
+| Student parking | — | — | — | ✓ | — | — |
+| Visitor parking | — | — | — | ✓ | — | — |
+| Carpool line | — | — | — | not stated | — | not stated |
+| School starts | — | — | — | — | 8:00 am | — |
+| Lower School carpool | — | — | — | — | ✓ | — |
+| Middle School carpool | — | — | — | — | ✓ | — |
+| Upper School carpool | — | — | — | — | ✓ | — |
+| Children in more than one division | — | — | — | — | ✓ | — |
+| Early pickup ends | — | — | — | — | 2:00 pm | — |
+| Staying after school | — | — | — | — | ✓ | — |
+| Student parking fee | — | — | — | — | not stated | — |
+| On campus | — | — | — | — | ✓ | — |
+| Lower School classrooms open | — | — | — | — | — | 7:50 am |
+| Transitional Kindergarten ends | — | — | — | — | — | 1:00 pm |
+| Kindergarten ends | — | — | — | — | — | 2:00 pm |
+| Grades 6–12 end | — | — | — | — | — | 3:10 pm |
 
 **Ask the School** `ask`
 
-| Data point | Cannon | Charlotte Catholic High | Charlotte Country Day | Charlotte Latin | Providence Day |
-|---|:-:|:-:|:-:|:-:|:-:|
-| Questions | 15 (2 from gaps) | 14 (1 from gaps) | 12 (2 from gaps) | 15 (5 from gaps) | 13 (3 from gaps) |
+| Data point | Cannon | Charlotte Catholic High | Charlotte Country Day | Charlotte Latin | Gaston Day | Providence Day |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| Questions | 15 (2 from gaps) | 14 (1 from gaps) | 12 (2 from gaps) | 15 (5 from gaps) | 14 (2 from gaps) | 13 (3 from gaps) |
 
 **Compare values** `compare` (unrendered)
 
-| Data point | Cannon | Charlotte Catholic High | Charlotte Country Day | Charlotte Latin | Providence Day |
-|---|:-:|:-:|:-:|:-:|:-:|
-| Bus service | yes, 14 routes | yes, 18 routes | yes, 12 routes | yes, 21 routes | yes, 8 routes |
-| Round-trip fare, first child | $1,990, 2026–27 | $823.00 to $2,146.00, 2026–27 | $1,670 to $1,785, 2026–27 | $1,900, 2026–27 | $1,830 to $1,965, 2026–27 |
-| Activity or late bus | not stated | not stated | 5:15 pm, Bissell Campus | 5:30 pm, campus | 5:30 pm, Dining Hall exit drive |
-| Registration deadline | not stated | May 15, 2026–27 | June 5, 2026–27 | June 5, 2026–27 | not stated |
+| Data point | Cannon | Charlotte Catholic High | Charlotte Country Day | Charlotte Latin | Gaston Day | Providence Day |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| Bus service | yes, 14 routes | yes, 18 routes | yes, 12 routes | yes, 21 routes | yes, 6 routes | yes, 8 routes |
+| Round-trip fare, first child | $1,990, 2026–27 | $823.00 to $2,146.00, 2026–27 | $1,670 to $1,785, 2026–27 | $1,900, 2026–27 | $2,500, 2026–27 | $1,830 to $1,965, 2026–27 |
+| Activity or late bus | not stated | not stated | 5:15 pm, Bissell Campus | 5:30 pm, campus | not stated | 5:30 pm, Dining Hall exit drive |
+| Registration deadline | not stated | May 15, 2026–27 | June 5, 2026–27 | June 5, 2026–27 | not stated | not stated |
 
-**Schools with data:** 5/13 — absent: `carmel-christian`, `charlotte-christian`, `charlotte-prep`, `covenant-day`, `davidson-day`, `gaston-day`, `hickory-grove-christian`, `trinity-episcopal`
+**Schools with data:** 6/13 — absent: `carmel-christian`, `charlotte-christian`, `charlotte-prep`, `covenant-day`, `davidson-day`, `hickory-grove-christian`, `trinity-episcopal`
 
 <details><summary>Types defined in <code>transportation.ts</code> (56)</summary>
 
@@ -3056,7 +3079,7 @@ date of the merge commit on `main` (day 1), and disappears in the visitor's brow
 from 00:00 UTC on day 31 with no redeploy. The pre-render and the design capture
 suppress every flag, so no static page or design file carries one.
 
-Entries today: 48. `npm run check:newcontent` (in the build) fails on a bad
+Entries today: 49. `npm run check:newcontent` (in the build) fails on a bad
 date, an unknown school, an area the school does not hold, a card key that is not
 that area's, a Compare cell that does not exist, or a duplicate; it lists expired
 entries as safe to delete and suggests school, area and Compare-cell entries for
@@ -3104,6 +3127,7 @@ additions that have none (never a card entry: add those by hand).
 | area | `providence-day` | `transportation` | — | 2026-12-25 |
 | area | `charlotte-latin` | `transportation` | — | 2026-12-26 |
 | area | `charlotte-catholic` | `transportation` | — | 2026-12-27 |
+| area | `gaston-day` | `transportation` | — | 2026-12-27 |
 | area | `carmel-christian` | `admissions` | — | 2026-12-19 |
 | area | `cannon` | `admissions` | — | 2026-12-19 |
 | area | `gaston-day` | `admissions` | — | 2026-12-19 |

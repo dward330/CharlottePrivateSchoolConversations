@@ -11,6 +11,7 @@ Providence Day School is the third (2026-12-25, plan `transportpd`) and the firs
 (2026-12-25, plan `transportlatin`) and the first with the departure board, for a school that gives the
 times its buses leave and no arrival times. Charlotte Catholic High School is the fifth (2026-12-26, plan
 `transportcatholic`) and the first that draws route lines at every width: its routes need 18 and 19 columns.
+Gaston Day School is the sixth (2026-12-26, plan `transportgaston`), with Country Day's stop grid.
 
 The area answers one parent question: how does a child get to this school and home again?
 It sits **directly after After School**. It is **off Compare** (`COMPARE_DEFERRED_TOPICS`)
@@ -56,7 +57,7 @@ left there would ship in `src/content/`. Folders starting with `_` are skipped.
 
 | The school publishes | Drawn as | Field | School |
 |---|---|---|---|
-| Stops in order, with or without every time | stop grid or route lines | `groups`, `stops` | Country Day; Charlotte Catholic (lines only) |
+| Stops in order, with or without every time | stop grid or route lines | `groups`, `stops` | Country Day; Gaston Day; Charlotte Catholic (lines only) |
 | When buses leave each stop or leave school, no arrival times, mostly one stop a route | departure board; one block per stop on a narrow card | `departures` | Charlotte Latin |
 | Pickup points with times, no order | Day chart | `pickups` | Providence Day |
 | Place names, no order, no times | service-area map with one list; the list alone on a card 760px wide or less | `places` | Cannon |
@@ -108,6 +109,8 @@ proposal page in the design project, and it waits for the user. The icons are `p
 - **A bus shared with other schools is cut at this school's campus:** the morning run ends there and the
   afternoon run starts there. The stops beyond it are for other schools' riders, so they stay in the research
   record. Another school that a student does ride past is an ordinary stop, never a campus.
+- **A stop with a published arrival and departure** (a bus that waits) takes the departure as its `time`,
+  and the card's note gives the wait.
 - **A stop with no published time** is `status: 'notStated'` in place of `time`, and its route
   carries the `question`. Never estimate a time.
 - **Times that are all departures go in `routes.departures`,** the departure board. `leavesSchool` lists
@@ -170,7 +173,8 @@ proposal page in the design project, and it waits for the user. The icons are `p
   dismissal times, and the route and hub counts (School at a Glance). For Providence Day: the bus
   fares and the activity bus fee (Financial Aid & Tuition), and the arrival and dismissal times
   (After School). For Charlotte Latin: the bus fares (Financial Aid & Tuition), and the dismissal, bus and
-  activity bus times (After School).
+  activity bus times (After School). For Gaston Day: the bus fares (Financial Aid & Tuition), and the two places
+  to pick up from after-school care (After School).
 
 ## Checks
 

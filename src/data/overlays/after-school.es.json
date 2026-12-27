@@ -6159,8 +6159,8 @@
       ]
     },
     {
-      "t": "Los precios mostrados son las tarifas SEMANALES publicadas en el Schedule of Tuition and Fees 2026–27 del colegio. Dan por supuesta una inscripción regular, y la Finance Office las factura mensualmente. El acceso libre, en cambio, tiene precio por día y figura en los datos de abajo.",
-      "of": "28411b1e",
+      "t": "Los precios mostrados son las tarifas SEMANALES publicadas en el Schedule of Tuition and Fees 2026–27 del colegio. Dan por supuesta una inscripción regular. El acceso libre, en cambio, tiene precio por día y figura en los datos de abajo.",
+      "of": "3dabe635",
       "at": [
         "gaston-day:coverage.basisNote"
       ]
@@ -6215,8 +6215,8 @@
       ]
     },
     {
-      "t": "**$10 por los primeros 5 minutos**, y después **$5 por cada tramo adicional de 5 minutos**. La recogida se hace desde la fila de coches de la entrada.",
-      "of": "2c280635",
+      "t": "**$10 por los primeros 5 minutos**, y después **$5 por cada tramo adicional de 5 minutos**. El sitio web del colegio dice que la recogida se hace desde la fila de coches de la entrada, pero sus dos hojas informativas del cuidado de 2026–27 dicen que en el patio de juegos de Lower School. Pregunte cuál de los dos lugares debe usar.",
+      "of": "2f5a1760",
       "at": [
         "gaston-day:coverage.facts[1].text"
       ]
@@ -6229,8 +6229,8 @@
       ]
     },
     {
-      "t": "A través de la aplicación **Popsicle** — la misma plataforma que usan los campamentos de verano. La inscripción es gratuita y lleva cinco minutos o menos.",
-      "of": "da07c0b5",
+      "t": "A través de la aplicación **Popsicle** — la misma plataforma que usan los campamentos de verano. La inscripción es gratuita y lleva cinco minutos o menos. Las hojas informativas de 2026–27 dicen que también se paga allí, pero el sitio web del colegio dice que la Finance Office factura mensualmente.",
+      "of": "5b32fc8d",
       "at": [
         "gaston-day:coverage.facts[2].text"
       ]
@@ -6469,8 +6469,8 @@
       ]
     },
     {
-      "t": "Releído el 2026-11-22: la página y el calendario de cuotas de 2026-27 dan ambos $100 y $60 por semana, facturados mensualmente. El multiplicador de 36 semanas es una suposición nuestra.",
-      "of": "82c898a1",
+      "t": "Releído el 2026-11-22: la página y el calendario de cuotas de 2026-27 dan ambos $100 y $60 por semana. El multiplicador de 36 semanas es una suposición nuestra. La hoja informativa de Lower School dice que una semana completa de acceso libre cuesta $130, pero cinco días a sus propios $30 por día son $150. El Cost Planner muestra los $150; los $130 no se muestran como precio, y la lista de preguntas lo plantea.",
+      "of": "35e6135e",
       "at": [
         "gaston-day:cost.flags[0].text"
       ]
@@ -6665,8 +6665,8 @@
       ]
     },
     {
-      "t": "No se publica ninguna ratio de personal por niño, ni aforo, ni política de cobertura para las salidas anticipadas y las jornadas de trabajo del profesorado.",
-      "of": "ec1c2e32",
+      "t": "El cuidado de Lower School no se ofrece los días que terminan al mediodía. El colegio no publica la regla para el cuidado de Middle School ni para las jornadas de trabajo del profesorado, y no da ninguna ratio de personal por niño ni aforo.",
+      "of": "e37fa240",
       "at": [
         "gaston-day:dayInside.flags[2].text"
       ]
@@ -6749,8 +6749,8 @@
       ]
     },
     {
-      "t": "**La tarifa es semanal, pero la factura es mensual.** La Finance Office factura el cuidado mensualmente. El colegio no publica ningún total para el año.",
-      "of": "e11a2242",
+      "t": "**Pregunte cómo se factura el cuidado.** El sitio web del colegio dice que la Finance Office factura mensualmente, pero sus hojas informativas de 2026–27 dicen que las familias se inscriben cada semana y pagan en Popsicle. El colegio no publica ningún total para el año.",
+      "of": "4224f570",
       "at": [
         "gaston-day:verdict.watchouts[1]"
       ]
@@ -6791,45 +6791,59 @@
       ]
     },
     {
+      "t": "¿Nos inscribimos y pagamos cada semana en Popsicle, o la Finance Office nos factura mensualmente?",
+      "of": "fb27cfc8",
+      "at": [
+        "gaston-day:verdict.checklist[1]"
+      ]
+    },
+    {
+      "t": "¿Cuánto cuesta una semana completa de acceso libre en Lower School? Cinco días a $30 son $150, pero la hoja informativa dice $130.",
+      "of": "ea0d0b2a",
+      "at": [
+        "gaston-day:verdict.checklist[2]"
+      ]
+    },
+    {
       "t": "¿Cuántas semanas se facturan en un año escolar y cuál es el coste anual para cinco días?",
       "of": "70e7d5ef",
       "at": [
-        "gaston-day:verdict.checklist[1]"
+        "gaston-day:verdict.checklist[3]"
       ]
     },
     {
       "t": "¿Cuál es la ratio de personal por niño y cuántos niños suele haber en la sala a las 5 pm?",
       "of": "ee9c4745",
       "at": [
-        "gaston-day:verdict.checklist[2]"
+        "gaston-day:verdict.checklist[4]"
       ]
     },
     {
       "t": "¿Cuándo empezarán las clases de enriquecimiento, cuánto costarán y están incluidas en la tarifa base?",
       "of": "87987c15",
       "at": [
-        "gaston-day:verdict.checklist[3]"
+        "gaston-day:verdict.checklist[5]"
       ]
     },
     {
-      "t": "¿Funciona el cuidado extraescolar los días de salida anticipada, las jornadas de trabajo del profesorado y los días de examen?",
-      "of": "f8e6c385",
+      "t": "¿Funciona el cuidado extraescolar de Middle School los días que terminan al mediodía, y hay algún cuidado en las jornadas de trabajo del profesorado y los días de examen?",
+      "of": "f66ab8ae",
       "at": [
-        "gaston-day:verdict.checklist[4]"
+        "gaston-day:verdict.checklist[6]"
       ]
     },
     {
       "t": "¿Hay ayuda financiera para el cuidado extraescolar, como la hay para la matrícula, o un descuento por hermanos?",
       "of": "1a0db1fd",
       "at": [
-        "gaston-day:verdict.checklist[5]"
+        "gaston-day:verdict.checklist[7]"
       ]
     },
     {
       "t": "¿En qué se supervisa de forma distinta el nivel de 5.º–8.º respecto al de Preschool–4.º?",
       "of": "88b837f1",
       "at": [
-        "gaston-day:verdict.checklist[6]"
+        "gaston-day:verdict.checklist[8]"
       ]
     },
     {

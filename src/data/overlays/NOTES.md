@@ -4528,6 +4528,34 @@ words in French, a KEEP. All 63 bus times match the English in order in every lo
 **Soft spots for a native reviewer:** "learner's permit" (it *foglio rosa*, fa `مجوز کارآموزی رانندگی`); ht *CHWAZI
 DAVANS* for the ASSIGNED chip; "mark late"; "half day".
 
+## Transportation & Carpool, Gaston Day (`transportgaston`) — Phase 2, 2026-12-27
+
+91 new strings per locale: 81 here, nine in After School and one Compare note. Seven of the After School strings and the
+Compare note revise their approved predecessors. No existing translation changed and no chrome key was added.
+
+**Kept as published in every locale:** every stop and route name, PM Shuttle (glossed as an afternoon shuttle on its cost
+cell), Academic Building, Visual and Performing Arts Center, Henry Center, J.B. Davis Drive, Preschool, pre-K, the
+page name Cost & Financial Aid and its link “Bus Routes”. The two quoted lines about opening car doors are translated
+inside their quotation marks. "Director of Campus Operations" and "Dean of Students" are translated, with the
+English beside them.
+
+**A route name with a slash is spaced in bn, te, hi, fa and ar** (`Belmont / Cramerton`). Their wider Latin letters split
+"Cramer-ton" in the grid's name column, and no check sees it: nothing is clipped. "The Sanctuary/Lake Wylie" already
+breaks at its spaces.
+
+**fa and ar spell out the speed limit's unit** (`10 مایل در ساعت`, `10 أميال في الساعة`), because "10 mph" drew as
+"mph 10". The figure and the unit are unchanged. The other seven keep `10 mph`.
+
+**After School keeps its own words:** *acceso libre*, *san randevou*, *accueil ponctuel*, *ingresso libre*, `حضور موردی` and
+`الحضور المباشر` for drop-in care.
+
+**Checks:** `check:digits` 0 to review; `check:sepdrift` 0. The only strings left in English are the route names and the PM SHUTTLE
+chip, all KEEP. The 22 times on the routes card match the English in order in every locale. `check_work_integrity.mjs`
+reports four per locale because it compares by position; a comparison by English text found nothing changed.
+
+**Soft spots for a native reviewer:** the ON TIME chip (es *PUNTUALIDAD*, ht *ALÈ*, ar `في الموعد`); "care sheet" (es *hoja
+informativa*, fr *fiche d’accueil*, te *సంరక్షణ పత్రం*); "awning" (te *పందిరి*, hi *छज्जा*, ht *twati*).
+
 ## Joined lists in Kreyòl — 2026-12-26
 
 `Intl` has no Kreyòl data, so a bare `new Intl.ListFormat('ht')` joins with the English "and" ("Middle School and

@@ -729,6 +729,17 @@ add no component or CSS unless an approved proposal drew a new shape.
   record by script.
 - **charlottecatholic.org limits bulk reads** (HTTP 429). Open its pages one at a time.
 
+### What the sixth build settled (plan `transportgaston`, 2026-12-26)
+
+- **A WordPress site lists every page and upload** at `/wp-json/wp/v2/pages` and `/wp-json/wp/v2/media`.
+  gastonday.org answers both to a plain request, so search them all before calling a fact not found.
+- **An upload that no live page links to is a LEAD,** however current its file name looks. A live page can also
+  still link an old file: Gaston Day's Cost page opens a 2020 bus flyer, which became a question.
+- **A bus that waits at a stop has two times there.** The row takes the departure, and the note gives the wait.
+- **When routes share no stop but the campus,** keep each route's columns side by side, longest run first.
+- **Say "the afternoon buses leave at 3:25 pm", never "every bus",** when the school also sells a shuttle whose
+  time it does not give.
+
 ### The first-build list (done, kept as history)
 
 Part A shipped with Charlotte Country Day. This is what it covered.

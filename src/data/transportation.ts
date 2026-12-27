@@ -551,8 +551,9 @@ export const WIDE_TRANSPORTATION_CARDS: ReadonlySet<TransportationCardKey> = new
  * `transportpd`) the third and the first with `pickups`, the Day chart (plan
  * `daychart`), Charlotte Latin (plan `transportlatin`) the fourth and the first with
  * `departures`, the departure board, and Charlotte Catholic (plan `transportcatholic`) the
- * fifth and the first with route lines at every width. A school is ABSENT until researched, rather than present-and-empty, and with no source-material folder the section
- * never renders on its page.
+ * fifth and the first with route lines at every width. Gaston Day (plan `transportgaston`)
+ * is the sixth, with the stop grid. A school is ABSENT until researched, rather than
+ * present-and-empty, and with no source-material folder the section never renders on its page.
  */
 import {
   localized,
@@ -566,6 +567,7 @@ import { cannon } from './transportation/cannon.ts'
 import { charlotteCatholic } from './transportation/charlotte-catholic.ts'
 import { charlotteCountryDay } from './transportation/charlotte-country-day.ts'
 import { charlotteLatin } from './transportation/charlotte-latin.ts'
+import { gastonDay } from './transportation/gaston-day.ts'
 import { providenceDay } from './transportation/providence-day.ts'
 
 const PROGRAMS: Record<string, TransportationProgram> = {
@@ -574,6 +576,7 @@ const PROGRAMS: Record<string, TransportationProgram> = {
   'providence-day': providenceDay,
   'charlotte-latin': charlotteLatin,
   'charlotte-catholic': charlotteCatholic,
+  'gaston-day': gastonDay,
 }
 
 /* ---------------------------------------------------------- translations -- */
