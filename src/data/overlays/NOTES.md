@@ -4908,6 +4908,8 @@ file still holds `$55 millones`, US-style, and nothing here is ever typed by han
 - **A `+` stays last:** `27,8 millones de US$+`.
 - **Two figures sharing one word print one symbol:** `$14.7 o $14.8 millones` → `14,7 o 14,8 millones de US$`.
   When the first is 10 times the second or more it is plain dollars, so `$500 o $1 millón` keeps both.
+  Below that it is read as millions, and no ratio gets every case right: `$100 a $55 millones` would lose the symbol on the 100. For
+  a plain-dollar first figure, put two or more words between the two (`$100 y hasta $55 millones`).
 - **French uses the singular below 2:** `$1.5 million` → `1,5 million de $US`. In the other four languages a leftover English "million"
   gets no joining word.
 - **The Bangla genitive moves onto the symbol:** `$3 মিলিয়নের বেশি` → `3 মিলিয়ন US$-এর বেশি`.

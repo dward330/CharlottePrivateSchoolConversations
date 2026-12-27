@@ -539,8 +539,8 @@ function localizeMagnitudes(text: string): string {
  * Per-unit suffixes ("/class", "/mo") are localized in the same pass.
  *
  * A figure written with the word ("$55 millones") goes through localizeMagnitudes()
- * first, which puts a trailing symbol after the word. A new locale that writes its
- * symbol last needs a row in MAGNITUDE.
+ * first, which puts a trailing symbol after the word. For a new locale
+ * that writes its symbol last, see the comment above MAGNITUDE.
  *
  * In an RTL locale it ALSO isolates the figures it does not otherwise rewrite —
  * see isolateFigures(). That is why the "no $ sign" fast path below
