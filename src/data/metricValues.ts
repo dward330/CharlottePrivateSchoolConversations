@@ -4101,7 +4101,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'southlake-christian': {
         kind: 'scope',
-        text: 'Most Academic Development Center programs are one-on-one, and three also have a group option. Tuition does not cover them.',
+        text: 'On the center’s 2026–27 fee schedule, most programs are one-on-one, and three also have a group option. Tuition does not cover them.',
       },
     },
   },
@@ -4600,7 +4600,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'southlake-christian': {
         kind: 'scope',
-        text: 'The school lists one licensed school counselor. Lower School counseling is one-on-one, in small groups and in the classroom.',
+        text: 'The school lists one licensed school counselor. Lower School counseling is one-on-one, in small groups and in the classroom. The Academic Development Center also lists mental health counseling, but no provider or price.',
       },
     },
   },

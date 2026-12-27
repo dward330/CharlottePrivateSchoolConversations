@@ -1202,7 +1202,7 @@ headings (Key stats, then the `group` values `academicSupport`, `testingEvaluati
 code as a word (IH `Included`, IH_FEE `Extra fee`, RF `Referred out`, REQUIRED
 `Family provides`, NS `Not stated`, EXCLUDED `Not offered`, ADM `Part of
 admissions`), Named staff is
-`staff.people.length`, School counselors is the `/counselors/i` stat tile, and the fee
+`staff.people.length`, School counselors is the `/counselors?/i` stat tile, and the fee
 row is `Yes` iff any service, therapy item or testing entry is IH_FEE. **No fee amount
 ever reaches a Compare cell, sub-line or tooltip**: amounts stay on the school page.
 The two count rows tint the highest value; the service rows (`compareAs: 'included'`)

@@ -26,12 +26,12 @@ Base URL: https://www.southlakechristian.org
 | S4 | Eagle Clinic — https://www.southlakechristian.org/campus-life/eagle-clinic | live |
 | S5 | Frequently Asked Questions — https://www.southlakechristian.org/admissions/frequently-asked-questions | live |
 | S6 | Application Process — https://www.southlakechristian.org/admissions/apply | live |
-| S7 | Parent-Student Handbook 2026–2027 (PDF), linked from S6 | live |
+| S7 | Parent-Student Handbook 2026–2027 (PDF, linked from S6) — https://www.southlakechristian.org/fs/resource-manager/view/65868c0d-58cc-4c11-86c3-aa4a24da8950 | live |
 | S8 | Faculty & Staff directory, with each person's profile — https://www.southlakechristian.org/about-us/faculty-staff | live |
 | S9 | Tuition and Fees, with the 2026–27 tuition PDF — https://www.southlakechristian.org/admissions/tuition-fees | live |
 | S10 | Lower School — https://www.southlakechristian.org/academics/lower-school | live |
 | S11 | 2026–27 New Family Guide (flipbook) — https://www.southlakechristian.org/admissions/new-family-guide | live |
-| S12 | Upper School Quick Facts (PDF), linked from the Upper School page — https://www.southlakechristian.org/academics/upper-school | live |
+| S12 | Upper School Quick Facts (PDF, linked from https://www.southlakechristian.org/academics/upper-school) — https://www.southlakechristian.org/fs/resource-manager/view/8bf0f52a-c6b9-4a7d-854c-47503468bd19 | live |
 | S13 | Employment — https://www.southlakechristian.org/about-us/employment | live, names no openings |
 | S14 | 2024 curriculum guide (PDF) | **ARCHIVE-ONLY** (superseded). A lead, never a source |
 
@@ -190,6 +190,13 @@ area. S13 lists no openings.
 3. **MAP grades.** S7 says kindergarten to 8th grade; S10 speaks for its own division, grades K–4. Not a conflict.
 4. **Tutorial Study Hall.** S1 limits it to middle and upper school students with documented conditions. S2 gives
    no limit.
+
+5. **Enrichment format.** S1: "math and language enrichment groups". S2 lists both as individualized instruction "in a
+   1:1 setting". A question for the school.
+6. **Counseling under the center.** S1 lists "mental health counseling" among the center's services, and center programs
+   are "not covered by general tuition". S3 describes the school counselor's work and names no fee. No page says who
+   gives the center's counseling or whether it costs extra. A question for the school; the counselor stays coded as
+   included.
 
 ### 8. Questions to ask
 

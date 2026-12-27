@@ -929,7 +929,7 @@ for (const s of STRUCTURED) {
     w('code as a word (IH `Included`, IH_FEE `Extra fee`, RF `Referred out`, REQUIRED')
     w('`Family provides`, NS `Not stated`, EXCLUDED `Not offered`, ADM `Part of')
     w('admissions`), Named staff is')
-    w('`staff.people.length`, School counselors is the `/counselors/i` stat tile, and the fee')
+    w('`staff.people.length`, School counselors is the `/counselors?/i` stat tile, and the fee')
     w('row is `Yes` iff any service, therapy item or testing entry is IH_FEE. **No fee amount')
     w('ever reaches a Compare cell, sub-line or tooltip**: amounts stay on the school page.')
     w('The two count rows tint the highest value; the service rows (`compareAs: \'included\'`)')

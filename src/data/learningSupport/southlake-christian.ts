@@ -98,7 +98,7 @@ export const southlakeChristian: LearningSupportProgram = {
   lead: {
     strong:
       'SouthLake’s Academic Development Center (ADC) helps students who need extra help in school. It also serves students with a documented learning disability and students who need classroom accommodations. The center runs reading and math programs, a coached study hall, and speech and occupational therapy.',
-    muted: 'Center programs are not covered by tuition. A program costs $2,700 to $5,800 in 2026–27.',
+    muted: 'Center programs are not covered by tuition. The eight on its 2026–27 fee schedule cost $2,700 to $5,800. No price is published for therapy.',
   },
   stats: [
     { value: '8', label: 'programs with a published price', note: 'on the center’s 2026–27 fee schedule' },
@@ -111,7 +111,7 @@ export const southlakeChristian: LearningSupportProgram = {
     headline:
       'The Academic Development Center serves students with documented learning disabilities and students who need accommodations. With documentation, a student who had an IEP or a 504 plan at a public school can get the school’s own written plan.',
     eligible:
-      'The center is for students who need extra help, have a documented learning disability or need classroom accommodations. A place in a center program depends on evaluation results and teacher recommendations, and the program director decides who is accepted. The school does not say what documentation it accepts or how recent it must be.',
+      'The center is for students who need extra help, have a documented learning disability or need classroom accommodations. A place in a center program depends on things like evaluation results and teacher recommendations, and the program director decides who is accepted. The school does not say what documentation it accepts or how recent it must be.',
     plan:
       '“With appropriate documentation, SouthLake Christian can provide an Educational Plan of Action (EPA) for students who qualify for academic accommodations or who have received an [[iep|IEP]] or [[504|504 plan]] in a public school setting.” The school receives no federal funding. It says it gives accommodations out of a commitment to help all students succeed, not because the law requires them.',
     scope:
@@ -122,11 +122,11 @@ export const southlakeChristian: LearningSupportProgram = {
 
   services: {
     headline:
-      'Every service the school describes, grouped by type and marked by who delivers it, with the published 2026–27 price. Center programs cost extra; accommodations, counseling and the nurse carry no listed fee. Pick your child’s need to see what applies.',
+      'Every service the school describes, grouped by type and marked by who delivers it, with the 2026–27 price where the school publishes one. Center programs cost extra. Accommodations, the school counselor and the nurse carry no listed fee. Pick your child’s need to see what applies.',
     verdicts: {
       read: {
-        head: 'Four reading programs, each for an extra fee.',
-        body: 'The Wilson Reading System is an Orton-Gillingham program taught one-on-one. The others are Rx for Discovery Reading, Language Enrichment and NILD Educational Therapy. Prices run from $2,750 to $5,800.',
+        head: 'Five programs that build reading skills, each for an extra fee.',
+        body: 'The Wilson Reading System is an Orton-Gillingham program taught one-on-one. The others are Rx for Discovery Reading, Language Enrichment, NILD Educational Therapy and, for young learners, Search and Teach. Prices run from $2,750 to $5,800.',
       },
       attn: {
         head: 'Tutorial Study Hall for middle and upper school students, and a written accommodations plan.',
@@ -146,7 +146,7 @@ export const southlakeChristian: LearningSupportProgram = {
       },
       social: {
         head: 'One licensed school counselor, with counseling from junior kindergarten through grade 12.',
-        body: 'Lower School counseling is one-on-one, in small groups and in the classroom. The counselor refers families to outside professionals when needed. The school’s pages list no crisis line.',
+        body: 'Lower School counseling is one-on-one, in small groups and in the classroom. There, the counselor also refers families to outside professionals when needed. The Academic Development Center lists mental health counseling too, but no provider or price. The school’s pages list no crisis line.',
       },
       gifted: {
         head: 'No gifted or advanced-learner program is described.',
@@ -220,7 +220,7 @@ export const southlakeChristian: LearningSupportProgram = {
           {
             service: 'Eligibility documentation',
             code: 'REQUIRED',
-            detail: 'The school asks for documentation before it writes an Educational Plan of Action. A place in a center program depends on evaluation results and teacher recommendations. The school does not say what documentation it accepts.',
+            detail: 'The school asks for documentation before it writes an Educational Plan of Action. A place in a center program depends on things like evaluation results and teacher recommendations. The school does not say what documentation it accepts.',
             needs: ['read', 'attn', 'math', 'speech', 'motor', 'social'],
           },
         ],
@@ -278,7 +278,7 @@ export const southlakeChristian: LearningSupportProgram = {
           {
             service: 'Counseling & emotional support',
             code: 'IH',
-            detail: 'School counseling covers junior kindergarten through grade 12. The school lists one licensed school counselor. In the Lower School, the counselor works one-on-one, with small groups and in classrooms. Topics include character, social skills, bullying prevention and safety.',
+            detail: 'School counseling covers junior kindergarten through grade 12. The school lists one licensed school counselor. In the Lower School, the counselor works one-on-one, with small groups and in classrooms. Topics include character, social skills, bullying prevention and safety. The Academic Development Center also lists mental health counseling. The school does not say who gives it or whether it costs extra.',
             needs: ['social'],
           },
           {
@@ -335,7 +335,7 @@ export const southlakeChristian: LearningSupportProgram = {
 
   testing: {
     headline:
-      'Students in kindergarten through 8th grade take MAP Growth benchmarks three times a year. The center fills its programs from evaluation results and teacher recommendations. The school does not say who does a learning evaluation.',
+      'Students in kindergarten through 8th grade take MAP Growth benchmarks three times a year. The center looks at things like evaluation results and teacher recommendations when it fills its programs. The school does not say who does a learning evaluation.',
     entries: [
       {
         code: 'IH',
@@ -361,7 +361,7 @@ export const southlakeChristian: LearningSupportProgram = {
       {
         code: 'IH',
         title: 'How a program place is decided',
-        text: 'Enrollment in a center program is based on evaluation results and teacher recommendations. The program director decides who is accepted.',
+        text: 'Enrollment in a center program depends on things like evaluation results and teacher recommendations. The program director decides who is accepted.',
       },
     ],
     sources: [HANDBOOK, LOWER, ADC, FEES],
@@ -387,20 +387,23 @@ export const southlakeChristian: LearningSupportProgram = {
 
   ask: {
     headline:
-      'Fourteen questions to take on the tour, on documentation, accommodations, prices, therapy, testing and what the school can serve.',
+      'Seventeen questions to take on the tour, on documentation, accommodations, prices, therapy, counseling, testing and what the school can serve.',
     questions: [
       'What documentation do you accept for an Educational Plan of Action, and how recent must it be?',
       'When should a family send an IEP or a 504 plan: with the application, or after enrolling?',
       'Which accommodations do you give in the classroom and during testing?',
       'Is there a fee for an Educational Plan of Action?',
       'What do speech and occupational therapy cost, where do sessions happen, and who bills the family?',
+      'The Academic Development Center lists mental health counseling. Who gives it, and does it cost extra?',
       'The fee schedule lists NILD 1 at $5,800 and NILD 2 at $4,100. What is the difference between them?',
       'Are the prices on the 2026–27 fee schedule for the full school year?',
       'The center’s page gives Search and Teach for JK-1, and the fee schedule says JK-2nd Grade. Which grades can take it?',
+      'The center’s page describes math and language enrichment groups, and the fee schedule lists both as one-on-one. Which is it?',
       'Who does the testing a child needs for a center program or for NILD, and what does it cost?',
       'Who files College Board and ACT accommodation requests?',
       'How does a parent ask the center for help? Is there a referral form?',
       'What does tutoring cost, and who gives it?',
+      'What do you offer students who are ahead of their grade?',
       'Is there a learning need the school cannot serve?',
       'Do you offer English-language (ESL) support?',
     ],

@@ -174,7 +174,8 @@ export const comparableTopics: Topic[] = topics.filter(
  * research, never typed: a seventh faith school joins it with no code change.
  *
  * Learning Support & Student Services joined 2026-12-07 (plan `lscompare`):
- * six of the eleven Compare high schools hold it, so it opens on those six.
+ * seven of the twelve Compare high schools hold it (SouthLake since 2026-12-27),
+ * so it opens on those seven.
  */
 export const COMPARE_HOLDER_DEFAULT_TOPICS: ReadonlySet<string> = new Set([
   'faith-spiritual-life',
