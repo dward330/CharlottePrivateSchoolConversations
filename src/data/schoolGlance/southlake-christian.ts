@@ -32,7 +32,8 @@
 // carry a block of older text their own stylesheet never displays (`.nav-sub`).
 // `textContent` reads it, a visitor cannot. Two facts that sat only there were
 // taken off this file on 2026-12-27: an Upper School average class of 18 with
-// math classes of 12, and a first graduating class of ten students in 2003.
+// math classes of 12, and a count of ten in the first graduating class. The year
+// of that class stays: the New Family Guide says “by 2003”.
 //
 // Restated from other areas, and they must match: the school-day end times
 // (2:30, 2:45 and 3:10 p.m.) that After School's Coverage Map prints, and the
@@ -74,6 +75,10 @@ const HANDBOOK = src(
   'Parent-Student Handbook 2026–2027 (PDF)',
   '/fs/resource-manager/view/65868c0d-58cc-4c11-86c3-aa4a24da8950',
 )
+const US_GUIDE = src(
+  '2024–25 Upper School Curriculum Guide (PDF, linked from the Upper School page)',
+  '/fs/resource-manager/view/d3394354-5232-473c-a5cf-9386cabc5860',
+)
 const QUICK_FACTS = src(
   'Upper School Quick Facts (PDF, linked from the Upper School page)',
   '/fs/resource-manager/view/8bf0f52a-c6b9-4a7d-854c-47503468bd19',
@@ -96,25 +101,25 @@ export const southlakeChristian: SchoolGlanceProgram = {
         icon: 'users',
         title: 'Students enrolled',
         value: '705',
-        text: 'Junior kindergarten through grade 12, from the school’s Fast Facts page.',
+        text: 'From junior kindergarten through grade 12.',
       },
       {
         icon: 'users',
         title: 'Lower School students',
         value: '225+',
-        text: 'Junior kindergarten through grade 4, from the About page.',
+        text: 'Students in junior kindergarten through grade 4.',
       },
       {
         icon: 'users',
         title: 'Middle School students',
         value: '195+',
-        text: 'Grades 5–8, from the same page.',
+        text: 'Students in grades 5–8.',
       },
       {
         icon: 'users',
         title: 'Upper School students',
         value: '225+',
-        text: 'Grades 9–12, from the same page.',
+        text: 'Students in grades 9–12.',
       },
       {
         icon: 'chart',
@@ -138,7 +143,7 @@ export const southlakeChristian: SchoolGlanceProgram = {
         icon: 'monitor',
         title: 'Middle School class size',
         value: '18-20',
-        text: 'Most classes average 18-20 students, from the Middle School page.',
+        text: 'Most classes average 18-20 students.',
       },
       {
         icon: 'monitor',
@@ -168,13 +173,13 @@ export const southlakeChristian: SchoolGlanceProgram = {
         icon: 'pin',
         title: 'Counties',
         value: '7',
-        text: 'Students come from seven counties, from the school’s 2026–27 New Family Guide.',
+        text: 'Families come from seven counties around the area.',
       },
       {
         icon: 'refresh',
         title: 'Re-enrollment rate',
         value: '93%',
-        text: 'Eligible students who return each year, from the admissions FAQ.',
+        text: 'Eligible students who come back each year.',
       },
       {
         icon: 'globe',
@@ -204,13 +209,13 @@ export const southlakeChristian: SchoolGlanceProgram = {
 
   faculty: {
     headline:
-      'SouthLake Christian has 150 faculty and staff. It says its teachers are certified through the Association of Christian Schools International.',
+      'SouthLake Christian has 150 faculty and staff. Its Lower School page says all teachers are certified through the Association of Christian Schools International.',
     cells: [
       {
         icon: 'users',
         title: 'Faculty and staff',
         value: '150',
-        text: 'Teachers and staff together, from the About page.',
+        text: 'Teachers and staff together.',
       },
       {
         icon: 'users',
@@ -222,7 +227,7 @@ export const southlakeChristian: SchoolGlanceProgram = {
         icon: 'cap',
         title: 'Teacher certification',
         value: 'ACSI',
-        text: 'The school says all of its teachers are certified through the Association of Christian Schools International (ACSI).',
+        text: 'The Lower School page says all teachers are certified through the Association of Christian Schools International (ACSI).',
       },
       {
         icon: 'cap',
@@ -233,13 +238,14 @@ export const southlakeChristian: SchoolGlanceProgram = {
       {
         icon: 'clock',
         title: 'How long teachers stay',
-        status: 'notStated',
-        text: 'The school does not give average tenure or years of experience.',
+        value: '12+ years',
+        text: 'The average for faculty and staff. The figure comes from the 2024–25 Upper School Curriculum Guide.',
       },
     ],
-    sources: [ABOUT, LOWER, PROFILE],
+    sources: [ABOUT, LOWER, PROFILE, US_GUIDE],
     verify: [
       'About: “Total faculty and staff is 150.” The 2025–26 profile: “more than 150 full- and part-time faculty and staff”.',
+      'Tenure: the 2024–25 Upper School Curriculum Guide says faculty and staff have “an average tenure of more than 12 years”. It is two years old and the newest edition the school links. The same sentence says “over 100+” faculty and staff, where the About page says 150.',
       'The ACSI sentence sits on the Lower School page (“All of our teachers hold are certified through …”); the page does not say whether it means every division.',
       'The Faculty & Staff directory lists 144 people, with teachers, staff and coaches mixed; it is not a faculty count and is not printed.',
     ],
@@ -264,7 +270,7 @@ export const southlakeChristian: SchoolGlanceProgram = {
           {
             chip: { word: 'member' },
             title: 'Associations',
-            text: 'The North Carolina Association of Independent Schools, as listed in the New Family Guide. The 2025–26 profile also lists NACAC and SACAC, two college-admission counseling groups.',
+            text: 'The school belongs to the North Carolina Association of Independent Schools. It also belongs to NACAC and SACAC, two groups for college-admission counselors.',
           },
           {
             chip: { word: 'head' },
@@ -338,6 +344,15 @@ export const southlakeChristian: SchoolGlanceProgram = {
         ],
       },
       {
+        entries: [
+          {
+            chip: { year: '2003' },
+            title: 'The first graduates',
+            text: 'By 2003 the school has graduated its first senior class.',
+          },
+        ],
+      },
+      {
         heading: 'Colors and mascot',
         entries: [
           {
@@ -355,8 +370,8 @@ export const southlakeChristian: SchoolGlanceProgram = {
     sources: [ABOUT, GUIDE, FAST_FACTS],
     verify: [
       'About: “opened in the fall of 1994 with 23 students, three teachers in combined classes that included kindergarten through fourth grade and a voluntary principal, Debbie Hix”. The New Family Guide (p. 8) tells the same story and adds the growth years; it gives no year for the Wilcox Center or the move to Hagers Ferry Road.',
-      'Not printed: “Class of 2003, 10 students, became the first to graduate”. The line sits only in a block the Upper School page never displays (older template text). No page a visitor sees, the guide, the handbook or the profile gives the first graduating class, so it is a lead. Removed 2026-12-27 at integration; the card first printed it.',
-      'The guide dates the school’s first state title (volleyball) to 2010. It is left to the Sports area, which checks titles against the NCISAA archive.',
+      'Not printed: “Class of 2003, 10 students, became the first to graduate”. The line sits only in a block the Upper School page never displays (older template text), so the class size of ten is a lead. The year rests on the New Family Guide (p. 8): “By 2003, SouthLake Christian graduated its first senior class”.',
+      'The guide dates the school’s first state title (volleyball) to 2010. Sports prints it as the school’s own claim, because the NCISAA’s online archive starts in 2015–16.',
       'The guide also mentions mission work in Peru, with no date; left out.',
     ],
   },

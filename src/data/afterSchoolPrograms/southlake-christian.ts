@@ -216,7 +216,7 @@ export const southlakeChristian: AfterSchoolProgram = {
     rhythm: [],
     words: ['snack', 'homework time', 'games and activities', 'free play', 'sports', 'home-like atmosphere'],
     wordsText:
-      'Part-time and full-time staff supervise the children. Every child gets a snack, and there is a set time for homework on designated days, with materials and a quiet setting. The rest of the afternoon is games, sports, activities and free play. The school says its goal is a warm, home-like place for every child.',
+      'Part-time and full-time staff supervise the children. Every child gets a snack, and there is a set time for homework on designated days, with materials and a place to focus. The rest of the afternoon is games, sports, activities and free play. The school says its goal is a warm, home-like place for every child.',
     catalogIntro:
       'The school also runs **Student Enrichment Programs** after school, led by its own faculty and staff. Unless a program says otherwise, each meets from **3:30 to 5:00 p.m.** on its own day. The school’s examples include Jr. Eagle Flag Football, Bible Journaling, SouthLake Christian Sisterhood and Musical Theatre. Families sign up on a separate form in the FACTS Family Portal, during sign-up periods through the year. That form lists each program’s grades, days, instructor and fee. Program fees are not refunded once a family registers.',
     dayFilters: [],
@@ -253,7 +253,7 @@ export const southlakeChristian: AfterSchoolProgram = {
       '**Care runs to 6:00 p.m.** Monday to Thursday, for junior kindergarten through 6th grade.',
       '**It starts at each grade’s own dismissal**, from 2:30 p.m. for JK–2, so there is no gap to cover.',
       '**The school gives two simple rates**: $10 an hour or $20 a day, with 10% off for siblings.',
-      '**Registration stays open all year.** A family can join, or change its days, at any point.',
+      '**Registration stays open all year.** A family can join at any point in the year.',
       '**Homework has a set time** on designated days, and every child gets a snack.',
       '**Enrichment programs run beside care**, led by the school’s own faculty and staff.',
     ],

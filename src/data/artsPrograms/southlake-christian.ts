@@ -286,7 +286,7 @@ export const southlakeChristian: ArtsProgram = {
       'Which competitions do art students enter, and how have they done? The Visual Arts page says students compete but names no contest.',
       'What ratings did the band and choir earn at their last adjudication?',
       'Does the school plan to enter the Blumey Awards with its musical?',
-      'What does the Theater course cover, and can a student take it more than once?',
+      'What does the Theater course cover?',
       'How many students were in the cast, crew and orchestra of the last musical?',
       'Is there an advanced or portfolio course for a student who wants to study art in college?',
       'How are students chosen for Chapel Band, and when does it rehearse?',

@@ -664,11 +664,11 @@ export const southlakeChristian: CollegeSupportProgram = {
 
   outcomes: {
     headline:
-      'The school’s college list names 295 colleges and universities. It runs from Yale, Duke and Johns Hopkins to four U.S. service academies and all six of the top NC public universities.',
+      'The school’s college list names 295 colleges and other programs. It runs from Yale, Duke and Johns Hopkins to four U.S. service academies and all six of the top NC public universities.',
     subhead:
       'The list has no years and no counts. The school’s counseling page says its students have enrolled at these colleges over the last few years, and the list page itself is titled Student College Admittance. So read it as a list built up over time, not one class’s results.',
     stats: [
-      { value: '295', label: 'colleges on the school’s list (300 entries; five colleges appear under two names)' },
+      { value: '295', label: 'colleges and other programs on the school’s list (300 entries; five colleges appear under two names)' },
       { value: '93%', label: 'of the Class of 2026 applying to four-year colleges' },
       { value: '43', label: 'Top-75 National Universities on the list' },
       { value: '$3+ million', label: 'in scholarships awarded to one graduating class, the school says' },
@@ -683,7 +683,7 @@ export const southlakeChristian: CollegeSupportProgram = {
     ],
     collegesTitle: 'Every college on the school’s list',
     colleges,
-    collegesTotal: '295 colleges (300 entries; five colleges appear under two names) · no years, counts or enrollment markings published',
+    collegesTotal: '295 colleges and other programs (300 entries; five colleges appear under two names) · no years, counts or enrollment markings published',
     scholarships: ['$3+ million in scholarships awarded to one graduating class'],
     scholarshipsNote:
       'The school says the total went to that year’s graduates, and it does not name the class. It does not publish how many students won awards or which awards they were.',
@@ -704,7 +704,7 @@ export const southlakeChristian: CollegeSupportProgram = {
       },
       {
         kind: 'verify',
-        text: 'Five institutions appear twice: Caldwell Community College, William & Mary, Lynchburg, Methodist and St. Andrews. Counts are of institutions (295), and each bucket counts an institution once.',
+        text: 'Five institutions appear twice: Caldwell Community College, William & Mary, Lynchburg, Methodist and St. Andrews. A few entries are not degree-granting colleges (a service-academy prep school, a gap-year program, a trade school and two Bible-school programs), so the total says “colleges and other programs”. Counts are of institutions (295), and each bucket counts an institution once.',
       },
     ],
     sources: [
@@ -739,7 +739,7 @@ export const southlakeChristian: CollegeSupportProgram = {
         hint: 'what stands behind the transcript',
         glyph: '▲',
         items: [
-          '**Accreditation a reader knows** — Cognia accreditation, with membership of the Association of Christian Schools International.',
+          '**Accreditation a reader knows** — accredited by Cognia and by the Association of Christian Schools International.',
           '**A profile that explains the grades** — the grading scale, the weighting, the three diplomas and the no-rank policy are all set out for admissions readers.',
           '**Small classes** — the Upper School page caps a class section at 18 students, and the admissions FAQ says 24. Both say most classes are smaller.',
           '**A college office in the national groups** — NACAC and SACAC membership, and a booking system for visiting college representatives.',
@@ -751,6 +751,7 @@ export const southlakeChristian: CollegeSupportProgram = {
     flags: [],
     sources: [
       { label: 'southlakechristian.org — Upper School (internship program, leadership roles, clubs, class size)', url: UPPER },
+      { label: 'southlakechristian.org — 2026–27 New Family Guide (accreditation)', url: `${SITE}/admissions/new-family-guide` },
       { label: 'southlakechristian.org — Admissions FAQ (Upper School class size)', url: `${SITE}/admissions/frequently-asked-questions` },
       { label: 'southlakechristian.org — Upper School Co-curriculars (Speech & Debate)', url: `${SITE}/campus-life/upper-school-co-curriculars` },
       { label: 'southlakechristian.org — 2025-26 School Profile (AP Scholars, accreditation and memberships)', url: PROFILE },

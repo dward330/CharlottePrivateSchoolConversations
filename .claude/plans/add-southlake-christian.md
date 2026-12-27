@@ -486,3 +486,40 @@ date. Price per camp is on the registration listing.
 **Reviews** — https://www.niche.com/k12/southlake-christian-academy-huntersville-nc/ ·
 https://www.greatschools.org/north-carolina/huntersville/2477-Southlake-Christian-Academy/ ·
 https://www.schooldigger.com/go/NC/schools/9999969310/school.aspx (unconfirmed).
+
+## Implementation notes
+
+**Built 2026-12-27** by three parallel slices and one integrator. Deviations from the plan:
+
+- **Rank companion.** The plan named the 2026 rank file. The repo's current one is
+  `source-material/college-support/_shared/US News 2027 - Rank Labels.md`, and that was used.
+- **`collegeMemberships.ts` and its HBCU record** were also edited: two HBCUs that no earlier list
+  named (Bethune-Cookman, Shaw) and four spelling aliases.
+- **`CUP_HIGH_SCHOOLS`** in `wellsFargoCup.ts` lost its SouthLake row, because a school with a page
+  links to it from the Cup table by itself.
+- **No Cost Planner for summer.** The registration listing is offline and no live page prints a
+  camp price. The Schedule Builder follow-up has to wait for the 2027 listing.
+- **No Finances card** (no published figure, and no Form 990 is required of the school).
+- **No `clubClusters` entry:** it would only repeat the catalog.
+- **Hidden page text is not a source.** The three division pages hold an old block under
+  `.nav-sub { display: none }`, which `textContent` reads and no visitor sees. Two facts that came
+  only from it were removed.
+- **The map embed** in Read Reviews was read from Google Maps' own "Embed a map" box by the build,
+  not pasted by the user as for the other schools.
+- **`tileBasis` on `advanced-courses`.** The tile says 14 AP and the course card says 13, and a
+  tile has no tooltip.
+- **`check:live` is red through Phase 1** on four shared Compare row notes (`tuition-middle`,
+  `run-ms12`, `aid-awarded`, `aftercare-cost`) that had to name SouthLake. Phase 2 clears it.
+- **No English-review stop.** The user approved the whole run in advance (2026-12-27).
+
+### Adversarial review 2026-12-27
+
+**Pass 1** (reviewed `8a55be0d`): 19 found, 19 confirmed, 19 fixed, 0 declined, 0 rejected.
+Must-fix: the faculty card called tenure unpublished although the 2024-25 guide gives it; the
+Facilities card called the venues undescribed although two school documents describe them.
+Should-fix: the 2010 volleyball title fell between two areas; ACSI was an accreditor on one card
+and a membership on another; the After School verdict contradicted its own card on changing days;
+a tuition question missed the school's own 2025-26 heading; the age of the course descriptions was
+not stated; the college list was called colleges only; three claims were wider than their source;
+the 2026 camp refund rule was left out; and Glance cells read as citations. Six were minor.
+Added while checking: the first senior class had graduated by 2003 (New Family Guide).

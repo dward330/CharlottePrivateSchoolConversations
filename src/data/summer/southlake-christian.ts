@@ -56,7 +56,7 @@ export const southlakeChristian: SummerProgram = {
     subhead:
       'Morning camps run 9 a.m. to 12 p.m. and afternoon camps 1 to 4 p.m. There are no camps the week before July 4.',
     intro:
-      '**This is the summer 2026 list.** The school says it will post the camps for summer 2027 at the beginning of the year. A child can take a morning camp, an afternoon camp or both. The calendar also offers two extra hours of care, from 8 to 9 a.m. and from 4 to 5 p.m. Grades are **rising** grades: the grade a child enters in the fall. The calendar gives each camp’s name, grades and week, and no description. **Prices are not on the school’s website**, so no cost is shown.',
+      '**This is the summer 2026 list.** The school says it will post the camps for summer 2027 at the beginning of the year. A child can take a morning camp, an afternoon camp or both. The calendar also offers two extra hours of care, from 8 to 9 a.m. and from 4 to 5 p.m. Grades are **rising** grades: the grade a child enters in the fall. The calendar gives each camp’s name, grades and week, and no description. **Prices are not on the school’s website**, so no cost is shown. For summer 2026, a family that canceled by May 1 got a full refund. After that the refund was half until May 15 for June camps and until June 15 for July camps, and then nothing.',
     categoryFilters: [
       { token: 'All', label: 'All' },
       { token: 'sports', label: 'Sports' },
@@ -787,7 +787,7 @@ export const southlakeChristian: SummerProgram = {
     ],
     sources: [
       {
-        label: 'southlakechristian.org — Summer Camps (season, hours, rising grades, refunds, director)',
+        label: 'southlakechristian.org — Summer Camps (season, hours, rising grades, refunds)',
         url: PAGE,
       },
       {

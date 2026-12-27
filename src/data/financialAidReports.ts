@@ -3205,7 +3205,7 @@ const CHARLOTTE_PREP: FinancialAidReport = {
 
 // SouthLake Christian Academy (Huntersville, NC; JK–12). Transcribed from
 // source-material/financial-aid-tuition/southlake-christian/SouthLake Christian
-// Academy - Financial Aid & Tuition - Deep Dive Report.md (pages F1–F12, read
+// Academy - Financial Aid & Tuition - Deep Dive Report.md (pages F1–F13, read
 // 2026-12-27 in Claude in Chrome; the site answers a scripted fetch with 403).
 // Official sources only. ONE year of rates is on the live site, so there is no
 // prior-year bar and no tuition-history card. Three things the school states
@@ -3472,7 +3472,8 @@ const SOUTHLAKE_CHRISTIAN: FinancialAidReport = {
       ],
       questionsTitle: 'Questions to ask the school',
       questions: [
-        'What will 2027–28 tuition and the enrollment fee be, and how much did tuition rise this year?',
+        'What will 2027–28 tuition and the enrollment fee be?',
+        'The Quick Facts sheet lists $17,900 under 2025–26, the same as this year’s rate for grades 9–12. Was that last year’s rate, and did tuition rise this year?',
         'Is the aid deadline for a new family January 20, 2027, or August 1?',
         'What share of students receive aid, and what is the average award?',
         'Is the 70% ceiling a share of tuition, and does a state Opportunity Scholarship count toward it?',
@@ -3485,7 +3486,7 @@ const SOUTHLAKE_CHRISTIAN: FinancialAidReport = {
     },
   ],
   sources:
-    'southlakechristian.org — [Tuition and Fees](https://www.southlakechristian.org/admissions/tuition-fees) · [2026-27 Tuition Schedule & Financial Contract](https://www.southlakechristian.org/fs/resource-manager/view/4a3f37b3-23f8-46a8-933c-0e12c94638ac) (PDF) · [Scholarships & Financial Aid](https://www.southlakechristian.org/admissions/scholarships-financial-aid) · [NC Scholarship Opportunities](https://www.southlakechristian.org/admissions/scholarships-financial-aid/nc-state-scholarships) · [Admissions FAQ](https://www.southlakechristian.org/admissions/frequently-asked-questions) · [Parent-Student Handbook 2026–2027](https://www.southlakechristian.org/fs/resource-manager/view/65868c0d-58cc-4c11-86c3-aa4a24da8950) (PDF) · [2025-26 School Profile](https://www.southlakechristian.org/fs/resource-manager/view/ea5adcc7-d366-41d7-bbcb-82b83731c16e) (PDF) · [Transportation](https://www.southlakechristian.org/campus-life/transportation) · [2026–27 New Family Guide](https://www.southlakechristian.org/admissions/new-family-guide) · [After the Academics](https://www.southlakechristian.org/campus-life/after-the-academics) · [ProPublica Nonprofit Explorer](https://projects.propublica.org/nonprofits/organizations/372081154) (EIN 37-2081154) — retrieved 27 Dec 2026',
+    'southlakechristian.org — [Tuition and Fees](https://www.southlakechristian.org/admissions/tuition-fees) · [2026-27 Tuition Schedule & Financial Contract](https://www.southlakechristian.org/fs/resource-manager/view/4a3f37b3-23f8-46a8-933c-0e12c94638ac) (PDF) · [Scholarships & Financial Aid](https://www.southlakechristian.org/admissions/scholarships-financial-aid) · [NC Scholarship Opportunities](https://www.southlakechristian.org/admissions/scholarships-financial-aid/nc-state-scholarships) · [Admissions FAQ](https://www.southlakechristian.org/admissions/frequently-asked-questions) · [Parent-Student Handbook 2026–2027](https://www.southlakechristian.org/fs/resource-manager/view/65868c0d-58cc-4c11-86c3-aa4a24da8950) (PDF) · [2025-26 School Profile](https://www.southlakechristian.org/fs/resource-manager/view/ea5adcc7-d366-41d7-bbcb-82b83731c16e) (PDF) · [Transportation](https://www.southlakechristian.org/campus-life/transportation) · [2026–27 New Family Guide](https://www.southlakechristian.org/admissions/new-family-guide) · [After the Academics](https://www.southlakechristian.org/campus-life/after-the-academics) · [Upper School Quick Facts](https://www.southlakechristian.org/fs/resource-manager/view/8bf0f52a-c6b9-4a7d-854c-47503468bd19) (PDF) · [Academic Development Center 2026–27 Fee Schedule](https://www.southlakechristian.org/fs/resource-manager/view/ff90c3b5-833c-44dd-a353-eb183c5e77c3) (PDF) · [ProPublica Nonprofit Explorer](https://projects.propublica.org/nonprofits/organizations/372081154) (EIN 37-2081154) — retrieved 27 Dec 2026',
 }
 
 const REPORTS: Record<string, FinancialAidReport> = {

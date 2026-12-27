@@ -1577,7 +1577,7 @@ its entry count; — means the school does not carry that data point.
 | Full-time faculty, Upper School | ✓ | — | — | — | — | — | — | — | — | — | — | — | — | — |
 | Advanced degrees, Upper School | ✓ | — | — | — | ✓ | ✓ | — | — | — | — | — | ✓ | — | — |
 | Teachers | not stated | — | not stated | not stated | — | — | not stated | not stated | not stated | — | — | — | not stated | — |
-| How long teachers stay | not stated | not stated | not stated | ✓ | not stated | not stated | not stated | not stated | not stated | not stated | not stated | not stated | not stated | not stated |
+| How long teachers stay | not stated | not stated | not stated | ✓ | not stated | not stated | not stated | not stated | not stated | not stated | not stated | not stated | ✓ | not stated |
 | *Note paragraph* | ✓ | — | ✓ | ✓ | ✓ | ✓ | ✓ | — | ✓ | ✓ | — | ✓ | — | ✓ |
 | Faculty | — | ✓ | — | — | — | — | — | — | — | — | not stated | — | — | ✓ |
 | Teaching assistants | — | ✓ | — | — | — | — | — | — | — | — | — | — | — | — |
@@ -1959,6 +1959,7 @@ its entry count; — means the school does not carry that data point.
 | 2027 · A new Head of School | — | — | — | — | — | — | — | — | — | — | — | ✓ | — | — |
 | *Note paragraph* | — | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
 | 1994 · The school opens | — | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
+| 2003 · The first graduates | — | — | — | — | — | — | — | — | — | — | — | — | ✓ | — |
 | 1997 · Founding families seek a site | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
 | 2000 · Trinity Episcopal School opens | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |
 | 2001 · Learning cottages and a banner of hope | — | — | — | — | — | — | — | — | — | — | — | — | — | ✓ |

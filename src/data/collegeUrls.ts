@@ -2,7 +2,7 @@
 //
 // Every college name rendered on a school's "Where Graduates Go" acceptance list
 // resolves its homepage link from THIS file, so a URL lives in exactly one place
-// and a correction updates all 11 schools at once. Acceptance-list data files
+// and a correction updates every school at once. Acceptance-list data files
 // carry only { name, cats } — never an inline url. Look one up with urlFor(name).
 //
 // Human-readable companion (with a verification per URL) lives at

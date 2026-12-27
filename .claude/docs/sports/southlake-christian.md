@@ -372,6 +372,10 @@ football, lacrosse, softball and boys tennis, and in 4A for baseball.
 The archive starts in 2015-16. Records in brackets are the ones the NCISAA prints going
 **into** a game, so they are never typed as a season record.
 
+**A 2010 volleyball title, on the school's word only.** The 2026-27 New Family Guide (p. 8) dates
+the school's first state title, in volleyball, to 2010. The archive starts five years later, so
+this cannot be checked there. The card prints it as the school's own claim.
+
 **State titles (3):**
 
 | Year | Sport | Bracket | Path |
@@ -553,6 +557,13 @@ and also utilizes additional sports complexes throughout the local community."
 **Venue names on the schedules:** "Wilcox Gym" and "SouthLake Wilcox Center" (basketball,
 volleyball, wrestling) · "Eagles Stadium" (football) · "Eagle Park (SLCA Home)" (baseball).
 
+**Buildings and fields (the school's own documents):** the Upper School Quick Facts sheet lists "a
+gymnasium, a field house (with weightlifting, classroom and training rooms), a baseball complex, a
+cross-country course, and a turf athletic field for soccer, lacrosse and football"
+(https://www.southlakechristian.org/fs/resource-manager/view/8bf0f52a-c6b9-4a7d-854c-47503468bd19).
+The 2026-27 New Family Guide (p. 5) calls it "a recently new turf field"
+(https://www.southlakechristian.org/admissions/new-family-guide). No size, seating or build date is given.
+
 **Forms (S4, S6):** a sports physical, consent to treat, a concussion form and the NCISAA
 consent-to-participate form, filed online through DragonFly Max before an athlete may
 "practice, participate, or travel".
@@ -606,7 +617,8 @@ the `/wells-fargo-cup` follow-up.
  sport names every other school uses, although the handbook files football under "Men's
  Varsity" and cheerleading under "Women's Varsity".
 - **The "new turf field" video** on the athletics home page is identified only by its file
- name. No page says when the field opened, so the card does not mention it.
+ name. No page says when the field opened. The New Family Guide calls the field recently new, and the
+ card says that much.
 - The school's winter and spring roster pages still show 2025-26 rosters under 2026-27
  schedules (see the Varsity Roster Cross-Reference file).
 - NCISAA sport ids: 1 baseball, 13 boys basketball, 23 girls basketball, 2 cross country,
@@ -854,11 +866,13 @@ the roll is its own plan for every school together.
 - https://www.maxpreps.com/nc/huntersville/southlake-christian-academy-eagles/football/25-26/roster/
 - https://www.maxpreps.com/nc/huntersville/southlake-christian-academy-eagles/lacrosse/24-25/roster/
 - https://www.prepbaseballreport.com/profiles/NC/Seth-Moon-3602849571
+- https://www.southlakechristian.org/admissions/new-family-guide
 - https://www.southlakechristian.org/athletics
 - https://www.southlakechristian.org/athletics/athletic-facilities
 - https://www.southlakechristian.org/athletics/athletic-forms
 - https://www.southlakechristian.org/athletics/eagle-club
 - https://www.southlakechristian.org/athletics/our-teams
+- https://www.southlakechristian.org/fs/resource-manager/view/8bf0f52a-c6b9-4a7d-854c-47503468bd19
 - https://www.southlakechristian.org/fs/resource-manager/view/ac75ea1c-d758-47e3-9a32-6a57b09c2e58
 - https://www.tennisrecruiting.net/
 - https://www.topdrawersoccer.com/search/?area=commitments

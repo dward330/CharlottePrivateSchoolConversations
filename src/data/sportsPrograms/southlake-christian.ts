@@ -32,6 +32,8 @@ const ATHLETICS = `${SITE}/athletics`
 const TEAMS = `${SITE}/athletics/our-teams`
 const FACILITIES = `${SITE}/athletics/athletic-facilities`
 const FORMS = `${SITE}/athletics/athletic-forms`
+const QUICK_FACTS = `${SITE}/fs/resource-manager/view/8bf0f52a-c6b9-4a7d-854c-47503468bd19`
+const FAMILY_GUIDE = `${SITE}/admissions/new-family-guide`
 const EAGLE_CLUB = `${SITE}/athletics/eagle-club`
 const HANDBOOK = `${SITE}/fs/resource-manager/view/ac75ea1c-d758-47e3-9a32-6a57b09c2e58`
 const ARCHIVE = 'https://archives.ncisaa.org/index.php?sport='
@@ -112,7 +114,7 @@ export const southlakeChristian: SportsProgram = {
     headline:
       'NCISAA state champions in football in 2017 and in boys lacrosse in 2018 and 2019.',
     subhead:
-      'Since then the Eagles have finished second three times: football in 2019, girls swimming in 2020 and baseball in 2022. Boys lacrosse has reached the state semifinals six seasons in a row. “State” means the NCISAA, the private-school association.',
+      'These come from the NCISAA’s online results, which start in 2015–16. The school also counts a 2010 volleyball title as its first. Since 2019 the Eagles have finished second three times: football in 2019, girls swimming in 2020 and baseball in 2022. Boys lacrosse has reached the state semifinals six seasons in a row. “State” means the NCISAA, the private-school association.',
     seasonLabels: ["'23–24", "'24–25", "'25–26"],
     rows: [
       {
@@ -216,6 +218,7 @@ export const southlakeChristian: SportsProgram = {
     ],
     sources: [
       { label: 'NCISAA playoff results archive', url: 'https://archives.ncisaa.org/' },
+      { label: 'southlakechristian.org — 2026–27 New Family Guide (2010 volleyball title)', url: FAMILY_GUIDE },
       { label: 'NCISAA football brackets, 2017–18 (11-man Division III)', url: `${ARCHIVE}10&years=2017-2018` },
       { label: 'NCISAA football bracket, 2019–20', url: `${ARCHIVE}31&years=2019-2020` },
       { label: 'NCISAA football bracket, 2024–25', url: `${ARCHIVE}31&years=2024-2025` },
@@ -267,7 +270,7 @@ export const southlakeChristian: SportsProgram = {
       { sport: 'Boys Lacrosse', match: ['Boys Lacrosse'] },
     ],
     realityCheck:
-      'The other three went to Division II programs. Seth Moon (’24) went to Belmont Abbey for baseball, Andrija Brzovic (’24) to Southeastern Oklahoma State for basketball, and Hunter Tedder (’26) to Catawba for football. Wake Forest also lists Maddox Watson (’24) on its 2026–27 basketball roster, as a junior. He first appears on a college roster two seasons after graduating, so he is not counted here. The school publishes no signing list, so the real count may be higher.',
+      'The other three went to Division II programs. Seth Moon (’24) went to Belmont Abbey for baseball, Andrija Brzovic (’24) to Southeastern Oklahoma State for basketball, and Hunter Tedder (’26) to Catawba for football. Wake Forest also lists Maddox Watson (’24) on its 2026–27 basketball roster, as a junior. He first appears on that roster two seasons after graduating, so he is not counted here. The school publishes no signing list, so the real count may be higher.',
     roster: [
       { cls: "'26", name: 'Hunter Tedder', sport: 'Football', college: 'Catawba', conf: 'SAC', level: 'D2' },
       { cls: "'25", name: 'Alex Ordoqui', sport: 'Boys Lacrosse', college: 'VMI', conf: 'NEC', level: 'D1' },
@@ -336,7 +339,7 @@ export const southlakeChristian: SportsProgram = {
       },
       {
         label: 'Team titles and finals',
-        text: 'State champions in football (2017) and boys lacrosse (2018, 2019). State runners-up in football (2019), girls swimming (2020) and baseball (2022).',
+        text: 'State champions in football (2017) and boys lacrosse (2018, 2019). State runners-up in football (2019), girls swimming (2020) and baseball (2022). The school dates its first state title, in volleyball, to 2010.',
         tag: 'NCISAA, team',
       },
     ],
@@ -370,7 +373,7 @@ export const southlakeChristian: SportsProgram = {
   /* --------------------------------------------------------- 1f coaching -- */
   coaching: {
     headline:
-      'Rodney Monroe, the 1991 ACC Player of the Year at NC State, has led boys basketball since he was hired in 2011.',
+      'Rodney Monroe, the 1991 ACC Player of the Year at NC State, was hired to coach boys basketball in 2011 and is the head coach today.',
     subhead:
       'Athletic Director: Joe Haney. Associate Athletic Director: Nathaniel McBride. Assistant Athletic Director: Lisa Stegall. The school names a head coach for nearly every team.',
     featured: [
@@ -420,7 +423,7 @@ export const southlakeChristian: SportsProgram = {
     headline:
       'Most teams play on campus, at Wilcox Gym, Eagles Stadium and Eagle Park. Golf, swimming, tennis and softball use venues nearby.',
     subhead:
-      'The school names where each sport plays. It does not describe the venues, their size or when they were built.',
+      'The campus also has a field house with a weight room and training rooms, a turf field and a cross-country course. The school does not give sizes, seating or build dates.',
     venues: [
       {
         name: 'Campus fields and gyms',
@@ -430,6 +433,14 @@ export const southlakeChristian: SportsProgram = {
       {
         name: 'Wilcox Gym',
         detail: 'Home court for basketball and volleyball. Schedules also call the building the SouthLake Wilcox Center.',
+      },
+      {
+        name: 'Field house',
+        detail: 'On campus, with weightlifting, classroom and training rooms.',
+      },
+      {
+        name: 'Turf field',
+        detail: 'On campus, for soccer, lacrosse and football. The school’s 2026–27 New Family Guide calls it recently new.',
       },
       {
         name: 'Eagles Stadium',
@@ -495,9 +506,11 @@ export const southlakeChristian: SportsProgram = {
       },
     ],
     careNote:
-      'This card lists venues by name because that is what the school publishes. Ask the athletic office about the weight room, practice space and the trainer’s hours.',
+      'Ask the athletic office about practice space, seating and the trainer’s hours.',
     sources: [
       { label: 'southlakechristian.org — Athletic Facilities (venues by sport)', url: FACILITIES },
+      { label: 'southlakechristian.org — Upper School Quick Facts (PDF: field house, turf field, cross-country course)', url: QUICK_FACTS },
+      { label: 'southlakechristian.org — 2026–27 New Family Guide (turf field)', url: FAMILY_GUIDE },
       { label: 'southlakechristian.org — Teams (schedules name Wilcox Gym, Eagles Stadium and Eagle Park)', url: TEAMS },
       { label: 'southlakechristian.org — Athletics (athletic trainer)', url: ATHLETICS },
       { label: 'southlakechristian.org — Athletic Forms (DragonFly Max)', url: FORMS },

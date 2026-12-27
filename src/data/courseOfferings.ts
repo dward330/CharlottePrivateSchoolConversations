@@ -9294,7 +9294,7 @@ const SOUTHLAKE_CHRISTIAN: CourseOfferings = {
       title: 'Upper School Courses',
       grades: 'Grades 9 – 12',
       teaser:
-        '91 courses in 12 subject areas on the school’s 2026-27 list, taught at College Prep, Honors and AP levels. They include 13 AP courses. A Bible course is required every year, and so is a half-credit writing or data course.',
+        '91 courses in 12 subject areas on the school’s 2026-27 list, taught at College Prep, Honors and AP levels. They include 13 AP courses. A Bible course is required every year, and so is a half-credit writing or data course. Most descriptions come from the school’s 2024-25 curriculum guide, its newest.',
       source: 'SouthLake Christian Academy — 2026-2027 Courses Offered',
       sourceUrl: 'https://www.southlakechristian.org/fs/resource-manager/view/9b9c134a-1e9c-434c-8424-a576dd2628e6',
       departments: [

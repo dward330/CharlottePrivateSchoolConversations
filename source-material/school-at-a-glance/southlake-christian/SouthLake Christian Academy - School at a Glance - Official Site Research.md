@@ -100,10 +100,16 @@ So there is no Finances card.
 ## Not found
 
 Checked on G1–G16 and not published: an alumni count; a count of teachers apart from staff;
-the share of faculty with advanced degrees; years of experience or tenure; the Head of
+the share of faculty with advanced degrees; the Head of
 School's start date; the year of the school's first accreditation; the board's size beyond
 the ten names listed; an endowment, a budget or any giving total; a Form 990 (G17); the year
 the Wilcox Center opened or the campus on Hagers Ferry Road was first used.
+
+**Tenure is published**, in the Upper School 2024-25 Curriculum Guide (*Faculty*), which the
+Upper School page still links: "With over 100+, SouthLake Christian's faculty and staff exhibit
+deep loyalty to the institution, with an average tenure of more than 12 years."
+https://www.southlakechristian.org/fs/resource-manager/view/d3394354-5232-473c-a5cf-9386cabc5860
+(An earlier draft of this record listed tenure as not published. Corrected 2026-12-27.)
 
 ## LEADs (not to be printed)
 

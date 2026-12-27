@@ -73,7 +73,7 @@ const VISIT_DETAIL =
   'Book a **personal campus tour** through the inquiry form. A member of the school’s team walks you through the classrooms, gym, cafeteria, worship center and weight room, and talks about classes, schedules and chapel. A tour lasts **about 30 to 45 minutes**. The Admissions Office is at the back of the Wilcox Building.'
 
 const ASSESS_DETAIL =
-  'The school says an **interview may be required** and **entrance testing may be required**, at any grade. The Admissions Office schedules both with you. The school does not name the test, say who is interviewed or list a testing fee.'
+  'The school says an **interview may be required**. **Entrance testing may be required** too, at any grade. The Admissions Office schedules both with you. The school does not name the test, say who is interviewed or list a testing fee.'
 
 const ENROLL_DETAIL =
   'To take the place, a new family pays the **enrollment fee**. On the school’s **2026–27** tuition schedule it is **$500** for a new student, and it is not refundable. It must be paid in full and cannot be added to a tuition payment plan. The school shares 2027–28 tuition and fees early in the new year. It does not say how soon after a decision the fee is due.'
@@ -256,7 +256,7 @@ export const southlakeChristian: AdmissionsProgram = {
         },
         {
           label: 'Interview and testing',
-          cells: { all: 'Either may be required, at any grade · the test is not named' },
+          cells: { all: 'An interview may be required · testing may be required at any grade · the test is not named' },
         },
         {
           label: 'Fees',
