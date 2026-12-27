@@ -833,7 +833,7 @@ Retrieved 2026-12-27 by the `/wells-fargo-cup` skill, for the planned SouthLake 
 
 **Runner-up years rest on the association's own results.** The NCISAA archive was read for 19 sports and all six seasons (114 pages).
 
-**The term-total proof.** A scored finish must fit the published fall, winter and spring totals. Points: 1st 50, 2nd 45, 3rd 40, 4th 35, 5th 30, 6th 25, 7th 20, 8th 15. A bracket loser earns the average of the places its round shares: a semifinal loser 37.5, and a quarterfinal loser 22.5 in an eight-team bracket or 25 in a seven-team one. A title or a runner-up needs at least 45 points that nothing else explains. Only the spring of 2022 has them.
+**The term-total proof.** A scored finish must fit the published fall, winter and spring totals. Points: 1st 50, 2nd 45, 3rd 40, 4th 35, 5th 30, 6th 25, 7th 20, 8th 15. A bracket loser earns the average of the places its round shares: a semifinal loser 37.5, and a quarterfinal loser 22.5 in an eight-team bracket or 25 in a seven-team one. A title or a runner-up needs at least 45 points that nothing else explains (42.5 for a shared second place). Only the spring of 2022 has them.
 
 | Season | Term | Published | Accounted for |
 |---|---|---|---|

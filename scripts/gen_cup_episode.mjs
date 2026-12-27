@@ -632,20 +632,22 @@ for (const { slug, program, stats } of ordered) {
     body += `<p>${esc(short)} played in more than one class across these seasons. A finish in another class is a result in that class, not in ${esc(DIV)}.</p>`
   }
 
-  body += `<h3>Where ${esc(short)}'s points come from</h3><ul>`
-  for (const s of program.cup.pointSources) {
-    const parts = []
-    if (s.titleYears.length) {
-      const runs = yearRuns(s.titleYears)
-      parts.push(
-        `state champions ${and(s.titleYears.map(String))}` +
-          (runs.length ? ` (${and(runs.map((r) => `${word(r.length)} straight state titles, ${r[0]} to ${r.at(-1)}`))})` : ''),
-      )
+  if (program.cup.pointSources.length) {
+    body += `<h3>Where ${esc(short)}'s points come from</h3><ul>`
+    for (const s of program.cup.pointSources) {
+      const parts = []
+      if (s.titleYears.length) {
+        const runs = yearRuns(s.titleYears)
+        parts.push(
+          `state champions ${and(s.titleYears.map(String))}` +
+            (runs.length ? ` (${and(runs.map((r) => `${word(r.length)} straight state titles, ${r[0]} to ${r.at(-1)}`))})` : ''),
+        )
+      }
+      if (s.runnerUpYears?.length) parts.push(`runner-up ${and(s.runnerUpYears.map(String))}`)
+      body += `<li><strong>${esc(sportLabel(s.sport, s.gender))}</strong> (${s.season}): ${parts.join('; ')}.</li>`
     }
-    if (s.runnerUpYears?.length) parts.push(`runner-up ${and(s.runnerUpYears.map(String))}`)
-    body += `<li><strong>${esc(sportLabel(s.sport, s.gender))}</strong> (${s.season}): ${parts.join('; ')}.</li>`
+    body += '</ul>'
   }
-  body += '</ul>'
   for (const x of program.cup.sources) addSource(`${short}: ${x.label}`, x.url)
 
   if (c.record) {
