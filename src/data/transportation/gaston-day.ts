@@ -223,7 +223,7 @@ export const gastonDay: TransportationProgram = {
         icon: 'clock',
         title: 'Per trip',
         value: '$18',
-        text: 'One ride in 2026–27.',
+        text: 'The price of a single trip in 2026–27.',
       },
       {
         icon: 'clock',
@@ -334,7 +334,7 @@ export const gastonDay: TransportationProgram = {
       {
         icon: 'car',
         title: 'Lower School carpool',
-        text: 'Drop off and pick up at the awning in front of the Academic Building. Stay in your car while you are in line, and show your child’s name placard in the afternoon. In the morning, you may also park at the Visual and Performing Arts Center and walk your child to the front door.',
+        text: 'Drop off and pick up at the awning in front of the Academic Building. Stay in your car while you are in line, and show your child’s name placard in the afternoon. In the morning, you may also park at the Visual and Performing Arts Center and walk your child to the front door. In the afternoon, you may park there and meet your child on the sidewalk.',
       },
       {
         icon: 'car',
@@ -355,7 +355,7 @@ export const gastonDay: TransportationProgram = {
         icon: 'clock',
         title: 'Early pickup ends',
         value: '2:00 pm',
-        text: 'After this time, you can pick up a Lower School student only through the regular carpool line.',
+        text: 'After this time, Lower School students stay in class until the end of the day.',
       },
       {
         icon: 'clock',

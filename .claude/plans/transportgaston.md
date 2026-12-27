@@ -400,3 +400,13 @@ Built 2026-12-26, in the planning window rather than a new one.
 | R6 | should-fix | The park-and-walk option was missing from the card and the record | fixed |
 | R7 | should-fix | Two lines described the fee schedule instead of the fact | fixed |
 | R8 | minor | The plan had no implementation notes | fixed |
+
+**Pass 2** (on `67825cf6..f8f4a240`): 2 found, 2 confirmed, 0 rejected, 2 fixed, 0 declined.
+
+| # | Severity | Finding | Outcome |
+|---|---|---|---|
+| 1 | should-fix | "Only through the regular carpool line" left out parking and meeting a child on the sidewalk | fixed |
+| 2 | minor | "One ride in 2026–27" could read as one ride for the year | fixed |
+
+**For Phase 2:** three `after-school` units changed, not one: the late-pickup fact, the noon-dismissal flag and the
+checklist question. `check:live` names any that is missed.
