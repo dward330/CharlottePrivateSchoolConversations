@@ -742,7 +742,7 @@ add no component or CSS unless an approved proposal drew a new shape.
 
 ### What the seventh build settled (plan `transportsouthlake`, 2026-12-27)
 
-- **No bus time at school does not mean the departure board.** SouthLake Christian gives an ordered run of four or
+- **No bus time at school does not mean the departure board.** SouthLake Christian gives an ordered run of three or
   more timed stops on every route, so it uses `groups`, with the campus NOT STATED on all ten rows and one shared
   question. The board is for routes that are mostly one stop.
 - **"Arrival" and "dismissal" directions differ.** A handbook can give one way in for the morning and another for

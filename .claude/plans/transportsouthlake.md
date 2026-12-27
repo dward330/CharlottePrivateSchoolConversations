@@ -85,6 +85,7 @@ A new card, icon, layout or component; the Compare rows; other schools; a deploy
 - **The afternoon Green Route's question asks only about the stop with no time.** When the bus leaves school is already
   the first question.
 - **Route names use a slash where the school's page has a pipe,** as the research record's table does.
+- **Review:** pass 1, 15 findings; pass 2, 2 (both in documents, no card text). All fixed.
 
 ## Verification
 
