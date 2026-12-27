@@ -129,6 +129,7 @@ A new card, row, tile pattern or component; other schools' cards; a deploy.
 - **Chapel attendance is NOT STATED.** The school says every grade attends, never that chapel is required. The Compare cell says the same.
 - **The credits tile note** leaves out "a half credit each year", because no page says it that way.
 - **The day-trips cell** gives no grade range, because the page still counts grades 5 and 6 in the Lower School.
+- **Two answers changed in review:** the family-faith Compare cell reads "Students of all faiths", and the Worship Leader makes seven people on the staff card.
 - **`scripts/data_dependents.json`** was updated outside the steps, to name this file.
 - **The Clubs subhead** no longer says sophomores go on a mission trip. Only the 2025-26 profile lists that trip, and the footnote and Ask the School carry it.
 

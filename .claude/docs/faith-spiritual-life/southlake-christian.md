@@ -239,7 +239,7 @@ None beyond what is already folded in.
 
 ### Go / no-go
 
-GO. Mission and belief page: yes. Chapel, Bible classes and retreats: all three with a division or grade and a day, course or place. Cards that can be filled: 11 of 11, against a bar of 6 (60% of the thinnest shipped school's 9). Named people with a faith role: 6.
+GO. Mission and belief page: yes. Chapel, Bible classes and retreats: all three with a division or grade and a day, course or place. Cards that can be filled: 11 of 11, against a bar of 6 (60% of the thinnest shipped school's 9). Named people with a faith role: 7, with the Worship Leader added on 2026-12-27.
 
 
 ---

@@ -292,9 +292,9 @@ export const southlakeChristian: FaithLifeProgram = {
     ],
     note: {
       text: 'Every group on this card is in the Upper School.',
-      muted: 'For Lower and Middle School students, the school’s pages describe no faith groups that meet during the school day. After-school enrichment has included a Bible Journaling program, with no grades given.',
+      muted: 'The school’s pages describe no small groups for Lower or Middle School students. The school also names Bible Journaling as an after-school program, but does not say which grades it is for.',
     },
-    sources: [GROWING, UPPER, COCURRICULARS],
+    sources: [GROWING, UPPER, COCURRICULARS, GUIDE],
     verify: [
       'Advisory: “We also hold weekly Advisory sessions where each high school teacher mentors a small group of students, fostering deep relationships and encouraging spiritual growth.” (Growing in Faith). The College Support card says small groups from each grade meet regularly with a faculty advisor.',
       'The record prints the club as “Crown & anchor Discipleship Club”; the Student Clubs record and card print it with a capital A, from the same co-curriculars page. This card follows the Student Clubs card so the page uses one name.',
@@ -345,7 +345,7 @@ export const southlakeChristian: FaithLifeProgram = {
     ],
     sources: [WHO_WE_ARE],
     verify: [
-      'Mission, vision, core values, outcomes and the statement are from Who We Are (/about-us/mission-values), in page order. The statement’s first string is its opening paragraph, through “The Scriptures teach:”. Every string was checked against the record char-for-char at build time.',
+      'Mission, vision, core values, outcomes and the statement are from Who We Are (/about-us/mission-values), in page order. The first string is the opening paragraph and the first article, joined as the page runs them. Each part was checked against the record char-for-char.',
       '“well- pleasing” (with the space) is the record’s text.',
       'The school’s pages disagree in small wording. Mission: “God’s glory and mission to proclaim the gospel” (web page) against “God’s glory and mission; proclaiming the gospel” (Handbook). Statement: “work of man’s redemption” (web page) against “work of humanity’s redemption” (Handbook). The card prints the web page, as School at a Glance does for the mission. On Ask the School.',
       'Outcomes: all four groups are the page’s own items, in its order. One word is corrected: the page prints “and to respects the image of God”.',
@@ -496,7 +496,7 @@ export const southlakeChristian: FaithLifeProgram = {
         muted: 'It falls in spring 2027 on the 2026–27 calendar.',
       },
       {
-        chip: { word: 'all' },
+        chip: { band: '9–12' },
         title: 'Learn and Serve Week',
         text: 'Students step out of the classroom to work directly on community projects. Freshmen serve for three days with the school’s mission partners, in small groups with faculty leaders. Sophomores work with local organizations, aiding relief efforts for Hurricane Helene victims.',
       },
@@ -516,7 +516,7 @@ export const southlakeChristian: FaithLifeProgram = {
     verify: [
       'Growing in Faith: “Each year, SouthLake Christian participates in Operation Christmas Child through Samaritan’s Purse, partners with Caterpillar Ministries, sends seniors on a trip to Puerto Rico to engage with locals, and supports the Love Brave House and its mission.”',
       'The school writes “Missions Week” and “Mission Week” in one paragraph; the calendar says Missions Week, and so does the card.',
-      'Learn and Serve Week by grade is from the 2026-27 New Family Guide, which the record quotes for freshmen, sophomores and seniors. The record holds nothing on juniors, so the card says nothing about them, and Ask the School asks. No page says the week is yearly, so the chip is ALL.',
+      'Learn and Serve Week by grade is from the 2026-27 New Family Guide, which the record quotes for freshmen, sophomores and seniors. The record holds nothing on juniors, so the card says nothing about them, and Ask the School asks. No page says the week is yearly, and the record names Upper School grades only, so the chip is 9–12.',
       'The school’s pages disagree on a sophomore trip: “Sophomore Missions Trip to Appalachia” is only in the 2025-26 profile; Growing in Faith and the New Family Guide name only the senior trip, and the guide has sophomores serving with local organizations. The card prints the profile’s line with its year, as the Student Clubs footnote does. On Ask the School.',
       'Second place: Student Clubs prints the same Student Mission Fellowship list, the five hours a semester, the Friday meeting and the 25-hour and six-hour rules of the Beta Club and the National Honor Society.',
       'Not found: a service-hours rule for every student; whether the senior trip is required. Trip dates and costs are not printed.',
