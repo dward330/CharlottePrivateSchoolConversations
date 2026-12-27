@@ -192,7 +192,12 @@ Spiritual Life for a faith-based school. Its plan then lists the follow-up comma
 those, Latest News, Transportation & Carpool, the Wells Fargo Cup card and the Summer
 Schedule Builder, because each of those skills stops on a school that is not in the app yet.
 **A new research area, or a card with its own skill, updates `/add-school`'s sweep table or
-its follow-up list in the same PR.**
+its follow-up list in the same PR.** `npm run check:addschool` (in the build) enforces it. It
+fails on a research area or skill `/add-school` does not name, a `src/data` module
+`DATA-SCHEMA.md` does not list, a quoted bar that differs from `coverage:floor`, or a file or
+command the skill points to that is gone. Fix the skill or the schema generator; an exemption
+in the script needs a reason. It cannot judge whether the advice is still right, so
+`/implement` step 5 rereads it.
 
 Two boundaries make it safe to run speculatively: it **writes no `source-material/`**
 (unlike `/plan`) because a sweep sized for percentages produces indicative figures, not the
