@@ -68,10 +68,10 @@ Any new card, row, tile pattern or component; the state scholarship; other schoo
    - `lead`: who the center helps, and that programs cost extra.
    - `stats`, four: `8` programs with a published price; `$2,700–$5,800` what a program costs in 2026–27 (authored so
      that fa and ar do not reverse it: "$2,700 to $5,800"); `4` Academic Development Center staff, a director and three
-     teachers; `1` licensed school counselor. The label must contain "school counselor" in the form
-     `check_ls_compare_rows.mjs` reads. If the script only matches the plural, use the label it reads and keep the
-     grammar right, or leave the tile out and type the Compare cell `Not stated` only if the script demands it. Never
-     change the script's rule to fit.
+     teachers; `1` licensed school counselor. The label is "licensed school
+     counselor". `check_ls_compare_rows.mjs` finds the counselor tile with `/counselors/i`, so widen that one pattern to
+     `/counselors?/i` (it then also reads a single counselor, which makes the check stricter), and update its header
+     comment and the README line that quote the plural. The Compare cell is `1`.
    - `eligibility`, `services` (seven verdicts, 24 rows), `therapy` (three items, two people), `testing`, `staff`, `ask`.
    - **Service rows**, in Country Day's order and groups:
 
