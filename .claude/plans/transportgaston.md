@@ -88,7 +88,6 @@ Raw copies are in `source-material/transportation/_raw/gaston-day/`. They are gi
 - The record's *Held, no card yet* list: never put it in `src/data` unrendered.
 - The record's LEADs (the 2024–25 bus sheet, the old admissions pages): never printed.
 - The care start time in After School (3:10 on the sheets, 3:15 on the page). Noted in the record only.
-- The After School billing and $130 differences (see *Open questions*).
 - Compare rows. The four values stay in the unrendered `compare` block.
 - Deploying.
 
@@ -359,8 +358,9 @@ it (through `gen_data_schema.mjs`), and say so either way.
 
 ## Open questions
 
-Neither blocks the build. Both are about the After School card, and the user has not decided on either, so **leave
-the card's billing and drop-in lines alone** unless they say otherwise. The After School record has the quotes.
+**Both settled at the English review (user, 2026-12-26: "go with your recommendation").** The card gives both billing
+answers and tells parents to ask. The $130 is not printed as a price, because the sheet contradicts its own daily
+rate, and the checklist asks about it. The After School record has the quotes.
 
 1. **Billing.** The card says the Finance Office bills care monthly, as the web page does. Both 2026–27 care sheets
    say families sign up weekly and pay in Popsicle.
@@ -408,7 +408,10 @@ Built 2026-12-26, in the planning window rather than a new one.
 | 1 | should-fix | "Only through the regular carpool line" left out parking and meeting a child on the sidewalk | fixed |
 | 2 | minor | "One ride in 2026–27" could read as one ride for the year | fixed |
 
-**Pass 3** (on `f8f4a240..3a3a000c`): 0 found. **Pass 4** skipped: nothing changed after pass 3.
+**Pass 3** (on `f8f4a240..3a3a000c`): 0 found. **Pass 4** checks the change below.
 
-**For Phase 2:** three `after-school` units changed, not one: the late-pickup fact, the noon-dismissal flag and the
-checklist question. `check:live` names any that is missed.
+**After pass 3,** at the English review, the user had the After School card give both billing answers and ask about
+the $130 drop-in week (see *Open questions*).
+
+**For Phase 2:** several `after-school` units changed or are new, not one: the basis note, the late-pickup and
+Registration facts, the noon-dismissal flag, the billing watch-out and three checklist questions.

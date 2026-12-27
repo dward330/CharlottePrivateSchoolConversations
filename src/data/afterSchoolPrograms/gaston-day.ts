@@ -5,8 +5,9 @@
 //
 // The 2026-27 Schedule of Tuition and Fees PDF and the /afterschoolprogram/ page
 // agree (re-read 2026-11-22, plan consistency4): Lower School care 3:00–5:30 at
-// $100/week, Middle School care 3:15–5:30 at $60/week, billed monthly by the
-// Finance Office. Drop-in is $30/day LS and $15/day MS. The 2025-26 schedule's
+// $100/week, Middle School care 3:15–5:30 at $60/week. How it is billed is
+// stated two ways (page: monthly, Finance Office; both 2026-27 care sheets: weekly
+// sign-up, paid in Popsicle), so the card gives both (user, 2026-12-26). Drop-in is $30/day LS and $15/day MS. The 2025-26 schedule's
 // $95 / $55 and 6:00 close are superseded.
 //
 // THREE of four cards render. `dayInside`'s enrichment catalog is omitted —
@@ -33,7 +34,7 @@ export const gastonDay: AfterSchoolProgram = {
       'Both tiers end at 5:30. The school publishes one afternoon schedule, starting at 3:15.',
     hours: ['3 pm', '3:30', '4 pm', '4:30', '5 pm', '5:30'],
     basisNote:
-      'Prices shown are the published WEEKLY rates from the school’s 2026–27 Schedule of Tuition and Fees. They assume regular enrollment, and the Finance Office bills them monthly. Drop-in is priced per day instead and is listed in the facts below.',
+      'Prices shown are the published WEEKLY rates from the school’s 2026–27 Schedule of Tuition and Fees. They assume regular enrollment. Drop-in is priced per day instead and is listed in the facts below.',
     rows: [
       {
         division: 'Lower School',
@@ -75,7 +76,7 @@ export const gastonDay: AfterSchoolProgram = {
       },
       {
         label: 'Registration',
-        text: 'Through the **Popsicle** app — the same platform the summer camps use. Registration is free and takes five minutes or less.',
+        text: 'Through the **Popsicle** app — the same platform the summer camps use. Registration is free and takes five minutes or less. The 2026–27 care sheets say you also pay there, but the school’s website says the Finance Office bills monthly.',
       },
       {
         label: 'Staff contacts',
@@ -94,8 +95,8 @@ export const gastonDay: AfterSchoolProgram = {
     sources: [
       { label: 'gastonday.org — Schedule of Tuition and Fees 2026-2027 (rates, 3:00–5:30 / 3:15–5:30 windows)', url: FEES },
       { label: 'gastonday.org — After School Program (weekly rates, monthly billing, 5:30 pickup, daily schedule, late fees, registration)', url: PAGE },
-      { label: 'gastonday.org — Lower School After School Program 2026-2027 (PDF; pickup place)', url: LS_SHEET },
-      { label: 'gastonday.org — Middle School After School Program 2026-2027 (PDF; pickup place)', url: MS_SHEET },
+      { label: 'gastonday.org — Lower School After School Program 2026-2027 (PDF; pickup place, sign-up and payment)', url: LS_SHEET },
+      { label: 'gastonday.org — Middle School After School Program 2026-2027 (PDF; pickup place, sign-up and payment)', url: MS_SHEET },
     ],
   },
 
@@ -161,7 +162,7 @@ export const gastonDay: AfterSchoolProgram = {
     flags: [
       {
         kind: 'verify',
-        text: 'Re-read 2026-11-22: the page and the 2026-27 schedule both give $100 and $60 a week, billed monthly. The 36-week multiplier is our assumption.',
+        text: 'Re-read 2026-11-22: the page and the 2026-27 schedule both give $100 and $60 a week. The 36-week multiplier is our assumption. The Lower School care sheet says a full week of drop-in costs $130, but its own $30 a day makes $150; the card prints neither weekly total as a price, and the checklist asks.',
       },
       {
         kind: 'gap',
@@ -259,7 +260,7 @@ export const gastonDay: AfterSchoolProgram = {
     watchoutsTitle: 'What to check',
     watchouts: [
       '**Pickup is by 5:30.** Neither division has a later option on the fee schedule.',
-      '**The rate is weekly, but the bill is monthly.** The Finance Office bills care monthly. The school publishes no total for the year.',
+      '**Ask how care is billed.** The school’s website says the Finance Office bills monthly, but its 2026–27 care sheets say families sign up each week and pay in Popsicle. The school publishes no total for the year.',
       '**Enrichment programs are still to come.** The fee schedule names planned subjects, with no days or fees.',
       '**No Upper School care.** Grades 9–12 have no published after-school program.',
       '**Late fees start fast** — $10 within the first five minutes, then $5 per five minutes.',
@@ -267,6 +268,8 @@ export const gastonDay: AfterSchoolProgram = {
     ],
     checklist: [
       'Is any care offered after 5:30?',
+      'Do we sign up and pay each week in Popsicle, or does the Finance Office bill us monthly?',
+      'What does a full week of Lower School drop-in cost? The care sheet gives $30 a day but $130 for the whole week.',
       'How many weeks are billed in a school year, and what is the annual cost for five days?',
       'What is the staff-to-child ratio, and how many children are typically in the room by 5 pm?',
       'When will enrichment classes start, what will they cost, and are they inside the base rate?',

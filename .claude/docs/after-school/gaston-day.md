@@ -153,7 +153,8 @@ The school states the care pickup place two ways, both live:
 - User decision 2026-12-26: the card shows both places and tells parents to ask.
 - The web page and both sheets agree on $100 and $60 a week, $30 and $15 a day, a 5:30 close, and the $10 / $5
  late fee.
-- Stated two ways, not changed on the card (outside the approved scope):
+- Stated two ways. User decision 2026-12-26: the card gives both billing answers and tells parents to ask; the
+ $130 is never printed as a price, and the checklist asks about it:
  - **How care is billed.** The web page says families are "billed monthly by the Finance Office". Both sheets say
  to sign up weekly on Popsicle, "which is also where you will submit payment".
  - **Five drop-in days, Lower School.** The sheet says $30 a day, and that a full week of drop-in "will cost you
