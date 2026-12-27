@@ -121,7 +121,7 @@ const DOLLARS = '(?:d[oó]lar(?:es)?|dollars?|dollar[oi]|ডলার|دولار
 
 /**
  * Is a symbol misplaced in this rendered text? Three shapes: symbol then magnitude word;
- * symbol then "dollars"; and a figure with its symbol, a joiner, a LARGER figure and the
+ * symbol then "dollars"; and a figure with its symbol, a one-word joiner, a figure and the
  * word. Bold marks (**) between the parts do not hide any of them.
  */
 function misplacedTest(lang) {
@@ -131,20 +131,23 @@ function misplacedTest(lang) {
   const gap = '[\\s*\\u200E\\u200F\\u2066-\\u2069]*'
   const word = `(?:${MAGNITUDE_WORDS[lang]}|${EN_WORDS})`
   // The two-figure shape needs a small first figure right before the symbol, so
-  // "250.000 US$ o 1 millón" and "5 millones de US$ y 6 millones" are left alone. The
-  // first must also be the smaller: "500 US$ o 1 millón" is five hundred dollars.
+  // "250.000 US$ o 1 millón" and "5 millones de US$ y 6 millones" are left alone. A
+  // first figure 10 times the second or more is plain dollars: "500 US$ o 1 millón".
   const small = '(?<![\\d.,\\u00A0\\u202F])(\\d{1,3}(?:[.,]\\d{1,2})?)'
   const one = new RegExp(`${sym}\\+?${gap}(?:-?${gap}${word}|(?:d[ei]\\s)?${gap}${DOLLARS})`, 'iu')
-  const two = new RegExp(`${small}${gap}${sym}${gap}(?:\\p{L}{1,6}|[–-])${gap}(\\d+(?:[.,]\\d+)?)${gap}${word}`, 'giu')
+  const two = new RegExp(`${small}${gap}${sym}${gap}(?:[\\p{L}\\p{M}]{1,8}|[–-])${gap}(\\d+(?:[.,]\\d+)?)${gap}${word}`, 'giu')
   const value = (s) => Number(s.replace(',', '.'))
-  return (out) => one.test(out) || [...out.matchAll(two)].some((m) => value(m[1]) < value(m[2]))
+  return (out) => one.test(out) || [...out.matchAll(two)].some((m) => value(m[1]) < 10 * value(m[2]))
 }
 const MISPLACED = Object.fromEntries(LOCALES.map((l) => [l, misplacedTest(l)]))
+
+const BN = '\u09AE\u09BF\u09B2\u09BF\u09AF\u09BC\u09A8' // মিলিয়ন, decomposed য় as the corpus stores it
 
 // The rule itself, tried on shapes the data does not hold. [locale, rendered text, flagged?]
 for (const [lang, text, want] of [
   ['es', '55 US$ millones', true], ['es', '**14,7 US$** o **14,8 US$** millones', true],
   ['es', '14,7 US$ o 14,8 millones de US$', true], ['es', '55 millones de US$ de dólares', true],
+  ['es', '15 US$ a 12 millones de US$', true], ['bn', `14.7 US$ অথবা 14.8 ${BN} US$`, true],
   ['ar', '55 مليون US$ دولار', true], ['fr', '2 $US milliards', true],
   ['es', '500 US$ o 1 millón de US$', false], ['es', '5 millones de US$ y 6 millones de US$', false],
   ['bn', '275,000 US$ লক্ষ্যের', false], ['it', '27,8 milioni di USD+', false],
@@ -179,14 +182,13 @@ const FIXED = [
 // figures, an estimate, a full figure beside one, and an untranslated English "million".
 // "_" stands for the no-break space before the symbol. This runs LTR, so the Arabic
 // carries no isolates here; check:bidi asserts those.
-const BN = '\u09AE\u09BF\u09B2\u09BF\u09AF\u09BC\u09A8' // মিলিয়ন, decomposed য় as the corpus stores it
 const EXPECTED = {
   es: [
     ['$55 millones', '55 millones de_US$'], ['$27.8 millones+', '27,8 millones de_US$+'],
     ['$14.7 o $14.8 millones en becas', '14,7 o 14,8 millones de_US$ en becas'],
     ['≈$1 millón.', '≈1 millón de_US$.'], ['$55 million', '55 million_US$'],
     ['$250,000 o $1 millón', '250.000_US$ o 1 millón de_US$'],
-    ['$500 o $1 millón', '500_US$ o 1 millón de_US$'],
+    ['$15 a $12 millones', '15 a 12 millones de_US$'], ['$500 o $1 millón', '500_US$ o 1 millón de_US$'],
   ],
   fr: [
     ['$55 millions', '55 millions de_$US'], ['$27.8 millions+', '27,8 millions de_$US+'],

@@ -457,8 +457,9 @@ function localizeUnits(text: string): string {
  * ("millones de US$", "milioni di USD"), and the words that may join two figures
  * sharing one magnitude word ("$14.7 o $14.8 millones").
  *
- * A new trailing-symbol locale needs a row, and so does a new form of the word. Only
- * the forms in the corpus are listed; `npm run check:moneytext` fails on any other
+ * A new form of the word goes here. A new trailing-symbol locale needs a row here plus
+ * MAGNITUDE_WORDS and EXPECTED rows in scripts/check_money_text.mjs. Only the forms in
+ * the corpus are listed; `npm run check:moneytext` fails on another form of the word
  * rather than letting it be guessed. Bangla য় is matched in both encodings.
  */
 const MAGNITUDE: Record<string, { word: string; join: string; pair: string }> = {
@@ -501,8 +502,9 @@ function magnitudePattern(code: string): RegExp | undefined {
  * no joining word, except in French, where it is also the French singular ("1,5
  * million de $US": French counts below 2 as singular).
  *
- * Two figures sharing one word print one symbol only when the first is the smaller
- * ("$14.7 o $14.8 millones"). "$500 o $1 millón" is five hundred dollars, so it keeps both.
+ * Two figures sharing one word print one symbol ("$14.7 o $14.8 millones"), a falling
+ * range included. When the first is 10 times the second or more, it is plain dollars
+ * ("$500 o $1 millón") and keeps its own.
  */
 function localizeMagnitudes(text: string): string {
   const code = lang().split('-')[0]
@@ -513,7 +515,7 @@ function localizeMagnitudes(text: string): string {
   return text.replace(re, (_whole, approx: string | undefined, d1: string | undefined, pair: string | undefined,
     d2: string, gap: string, word: string, genitive: string | undefined, plus: string | undefined) => {
     const near = approx ?? ''
-    const shared = !!d1 && Number(d1) < Number(d2.replace(/,/g, ''))
+    const shared = !!d1 && Number(d1) < 10 * Number(d2.replace(/,/g, ''))
     const first = d1 ? `${bidiIsolate(`${near}${fig(d1)}${shared ? '' : `\u00A0${currencySymbol()}`}`)}${pair}` : ''
     const second = bidiIsolate(`${d1 ? '' : near}${fig(d2)}`)
     const join = word === 'million' && code !== 'fr' ? '' : MAGNITUDE[code].join
