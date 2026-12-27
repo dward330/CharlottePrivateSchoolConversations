@@ -125,7 +125,10 @@
         "charlotte-catholic:routes.groups[0].rows[0].stops[1].time",
         "charlotte-catholic:carpool.cells[2].value",
         "charlotte-country-day:routes.groups[0].rows[4].stops[1].time",
-        "gaston-day:routes.groups[0].rows[0].stops[0].time"
+        "gaston-day:routes.groups[0].rows[0].stops[0].time",
+        "southlake-christian:routes.groups[0].rows[0].stops[0].time",
+        "southlake-christian:routes.groups[0].rows[2].stops[0].time",
+        "southlake-christian:routes.groups[0].rows[3].stops[0].time"
       ]
     },
     {
@@ -137,7 +140,8 @@
         "charlotte-catholic:routes.groups[1].rows[1].stops[2].time",
         "charlotte-catholic:routes.groups[1].rows[6].stops[4].time",
         "charlotte-country-day:routes.groups[1].rows[3].stops[2].time",
-        "charlotte-country-day:routes.groups[1].rows[4].stops[2].time"
+        "charlotte-country-day:routes.groups[1].rows[4].stops[2].time",
+        "southlake-christian:routes.groups[1].rows[1].stops[3].time"
       ]
     },
     {
@@ -175,7 +179,9 @@
         "charlotte-catholic:routes.groups[1].rows[3].stops[1].time",
         "charlotte-catholic:routes.groups[1].rows[6].stops[3].time",
         "charlotte-country-day:routes.groups[1].rows[0].stops[3].time",
-        "gaston-day:routes.groups[1].rows[1].stops[1].time"
+        "gaston-day:routes.groups[1].rows[1].stops[1].time",
+        "southlake-christian:routes.groups[1].rows[0].stops[2].time",
+        "southlake-christian:routes.groups[1].rows[3].stops[2].time"
       ]
     },
     {
@@ -196,7 +202,9 @@
         "charlotte-catholic:routes.groups[0].rows[8].stops[3].time",
         "charlotte-country-day:routes.groups[0].rows[5].stops[0].time",
         "gaston-day:routes.groups[0].rows[1].stops[2].time",
-        "gaston-day:routes.groups[0].rows[2].stops[2].time"
+        "gaston-day:routes.groups[0].rows[2].stops[2].time",
+        "southlake-christian:stats[2].value",
+        "southlake-christian:carpool.cells[0].value"
       ]
     },
     {
@@ -205,7 +213,8 @@
       "at": [
         "providence-day:routes.pickups.rows[3].dropoffs[0]",
         "providence-day:routes.pickups.rows[4].dropoffs[0]",
-        "charlotte-catholic:routes.groups[1].rows[5].stops[1].time"
+        "charlotte-catholic:routes.groups[1].rows[5].stops[1].time",
+        "southlake-christian:routes.groups[1].rows[2].stops[2].time"
       ]
     },
     {
@@ -233,7 +242,8 @@
         "charlotte-country-day:routes.groups[0].rows[0].stops[0].time",
         "charlotte-country-day:routes.groups[0].rows[1].stops[1].time",
         "charlotte-country-day:routes.groups[0].rows[4].stops[2].time",
-        "charlotte-country-day:late.entries[0].chip.when"
+        "charlotte-country-day:late.entries[0].chip.when",
+        "southlake-christian:routes.groups[0].rows[0].stops[2].time"
       ]
     },
     {
@@ -249,7 +259,8 @@
         "charlotte-country-day:routes.groups[1].rows[3].stops[1].time",
         "charlotte-country-day:routes.groups[1].rows[4].stops[1].time",
         "charlotte-country-day:routes.groups[1].rows[5].stops[1].time",
-        "charlotte-country-day:carpool.cells[6].value"
+        "charlotte-country-day:carpool.cells[6].value",
+        "southlake-christian:routes.groups[1].rows[0].stops[1].time"
       ]
     },
     {
@@ -293,7 +304,8 @@
         "charlotte-latin:routes.departures.groups[0].rows[11].mornings[0].time",
         "charlotte-latin:routes.departures.groups[0].rows[12].mornings[0].time",
         "charlotte-country-day:routes.groups[0].rows[2].stops[1].time",
-        "charlotte-country-day:routes.groups[0].rows[3].stops[0].time"
+        "charlotte-country-day:routes.groups[0].rows[3].stops[0].time",
+        "southlake-christian:routes.groups[0].rows[2].stops[1].time"
       ]
     },
     {
@@ -633,7 +645,8 @@
         "charlotte-latin:signup.entries[6].chip.word",
         "charlotte-country-day:signup.entries[5].chip.word",
         "cannon:signup.entries[5].chip.word",
-        "gaston-day:signup.entries[1].chip.word"
+        "gaston-day:signup.entries[1].chip.word",
+        "southlake-christian:signup.entries[4].chip.word"
       ]
     },
     {
@@ -644,7 +657,8 @@
         "charlotte-latin:signup.entries[6].title",
         "charlotte-country-day:signup.entries[5].title",
         "cannon:signup.entries[5].title",
-        "gaston-day:signup.entries[1].title"
+        "gaston-day:signup.entries[1].title",
+        "southlake-christian:signup.entries[4].title"
       ]
     },
     {
@@ -771,7 +785,9 @@
       "of": "019c092c",
       "at": [
         "providence-day:carpool.cells[5].value",
-        "charlotte-latin:carpool.cells[5].value"
+        "charlotte-latin:carpool.cells[5].value",
+        "southlake-christian:stats[3].value",
+        "southlake-christian:carpool.cells[5].value"
       ]
     },
     {
@@ -811,7 +827,8 @@
         "charlotte-latin:carpool.cells[11].title",
         "charlotte-country-day:carpool.cells[9].title",
         "cannon:carpool.cells[9].title",
-        "gaston-day:carpool.cells[9].title"
+        "gaston-day:carpool.cells[9].title",
+        "southlake-christian:carpool.cells[12].title"
       ]
     },
     {
@@ -846,7 +863,8 @@
         "charlotte-catholic:ask.headline",
         "charlotte-country-day:ask.headline",
         "cannon:ask.headline",
-        "gaston-day:ask.headline"
+        "gaston-day:ask.headline",
+        "southlake-christian:ask.headline"
       ]
     },
     {
@@ -1171,7 +1189,8 @@
       "of": "7ea0552e",
       "at": [
         "charlotte-latin:cost.cells[0].title",
-        "gaston-day:cost.cells[0].title"
+        "gaston-day:cost.cells[0].title",
+        "southlake-christian:cost.cells[0].title"
       ]
     },
     {
@@ -1186,7 +1205,8 @@
       "of": "e84abc9c",
       "at": [
         "charlotte-latin:cost.cells[1].title",
-        "gaston-day:cost.cells[1].title"
+        "gaston-day:cost.cells[1].title",
+        "southlake-christian:cost.cells[1].title"
       ]
     },
     {
@@ -1844,7 +1864,8 @@
         "gaston-day:routes.groups[1].rows[0].stops[0].time",
         "gaston-day:routes.groups[1].rows[1].stops[0].time",
         "gaston-day:routes.groups[1].rows[2].stops[0].time",
-        "gaston-day:late.entries[0].chip.when"
+        "gaston-day:late.entries[0].chip.when",
+        "southlake-christian:carpool.cells[10].value"
       ]
     },
     {
@@ -1932,7 +1953,8 @@
         "charlotte-catholic:routes.groups[0].rows[5].stops[2].time",
         "charlotte-catholic:routes.groups[0].rows[7].stops[2].time",
         "charlotte-catholic:routes.groups[0].rows[8].stops[2].time",
-        "gaston-day:routes.groups[0].rows[2].stops[1].time"
+        "gaston-day:routes.groups[0].rows[2].stops[1].time",
+        "southlake-christian:routes.groups[0].rows[1].stops[0].time"
       ]
     },
     {
@@ -2086,7 +2108,9 @@
         "charlotte-catholic:routes.groups[1].rows[3].stops[2].time",
         "charlotte-catholic:routes.groups[1].rows[8].stops[3].time",
         "charlotte-catholic:carpool.cells[3].value",
-        "gaston-day:routes.groups[1].rows[2].stops[2].time"
+        "gaston-day:routes.groups[1].rows[2].stops[2].time",
+        "southlake-christian:routes.groups[1].rows[0].stops[3].time",
+        "southlake-christian:routes.groups[1].rows[3].stops[4].time"
       ]
     },
     {
@@ -2100,7 +2124,8 @@
       "t": "3:52 p.m.",
       "of": "3855592e",
       "at": [
-        "charlotte-catholic:routes.groups[1].rows[5].stops[3].time"
+        "charlotte-catholic:routes.groups[1].rows[5].stops[3].time",
+        "southlake-christian:routes.groups[1].rows[3].stops[3].time"
       ]
     },
     {
@@ -2128,7 +2153,8 @@
       "at": [
         "charlotte-catholic:routes.groups[1].rows[7].stops[2].time",
         "charlotte-country-day:routes.groups[1].rows[1].stops[3].time",
-        "gaston-day:routes.groups[1].rows[0].stops[1].time"
+        "gaston-day:routes.groups[1].rows[0].stops[1].time",
+        "southlake-christian:routes.groups[1].rows[2].stops[3].time"
       ]
     },
     {
@@ -2269,7 +2295,8 @@
       "t": "Ki jan yo voye bòdwo a",
       "of": "4bc940ee",
       "at": [
-        "charlotte-catholic:cost.cells[7].title"
+        "charlotte-catholic:cost.cells[7].title",
+        "southlake-christian:cost.cells[6].title"
       ]
     },
     {
@@ -2498,7 +2525,8 @@
         "charlotte-catholic:carpool.cells[0].value",
         "charlotte-country-day:routes.groups[0].rows[1].stops[2].time",
         "charlotte-country-day:routes.groups[0].rows[4].stops[3].time",
-        "gaston-day:routes.groups[0].rows[1].stops[3].time"
+        "gaston-day:routes.groups[0].rows[1].stops[3].time",
+        "southlake-christian:routes.groups[0].rows[2].stops[2].time"
       ]
     },
     {
@@ -2988,7 +3016,8 @@
       "of": "66bdb206",
       "at": [
         "charlotte-country-day:cost.cells[3].title",
-        "gaston-day:cost.cells[5].title"
+        "gaston-day:cost.cells[5].title",
+        "southlake-christian:cost.cells[5].title"
       ]
     },
     {
@@ -3003,7 +3032,8 @@
       "of": "8e640d5c",
       "at": [
         "charlotte-country-day:cost.cells[3].question",
-        "gaston-day:cost.cells[5].question"
+        "gaston-day:cost.cells[5].question",
+        "southlake-christian:cost.cells[5].question"
       ]
     },
     {
@@ -3186,7 +3216,8 @@
       "of": "902f1f71",
       "at": [
         "charlotte-country-day:signup.entries[4].chip.word",
-        "gaston-day:signup.entries[5].chip.word"
+        "gaston-day:signup.entries[5].chip.word",
+        "southlake-christian:signup.entries[5].chip.word"
       ]
     },
     {
@@ -3905,7 +3936,8 @@
       "t": "2:30 p.m.",
       "of": "4174f8f9",
       "at": [
-        "cannon:carpool.cells[3].value"
+        "cannon:carpool.cells[3].value",
+        "southlake-christian:carpool.cells[3].value"
       ]
     },
     {
@@ -4136,7 +4168,8 @@
       "t": "lekòl kòmanse a 8:00 a.m. nan tout klas",
       "of": "34b94522",
       "at": [
-        "gaston-day:stats[3].note"
+        "gaston-day:stats[3].note",
+        "southlake-christian:stats[2].note"
       ]
     },
     {
@@ -4195,14 +4228,16 @@
       "t": "Vwayaj maten ak aprèmidi nan 2026–27.",
       "of": "842c3b8a",
       "at": [
-        "gaston-day:cost.cells[0].text"
+        "gaston-day:cost.cells[0].text",
+        "southlake-christian:cost.cells[0].text"
       ]
     },
     {
       "t": "Vwayaj maten oswa aprèmidi nan 2026–27.",
       "of": "3dfec3f8",
       "at": [
-        "gaston-day:cost.cells[1].text"
+        "gaston-day:cost.cells[1].text",
+        "southlake-christian:cost.cells[1].text"
       ]
     },
     {
@@ -4539,7 +4574,8 @@
       "t": "Frè pakin pou elèv",
       "of": "9348c7e0",
       "at": [
-        "gaston-day:carpool.cells[10].title"
+        "gaston-day:carpool.cells[10].title",
+        "southlake-christian:carpool.cells[14].title"
       ]
     },
     {
@@ -4553,14 +4589,16 @@
       "t": "Èske yon plas pakin pou elèv koute lajan?",
       "of": "f73a7d60",
       "at": [
-        "gaston-day:carpool.cells[10].question"
+        "gaston-day:carpool.cells[10].question",
+        "southlake-christian:carpool.cells[14].question"
       ]
     },
     {
       "t": "Sou kanpis la",
       "of": "340e0c81",
       "at": [
-        "gaston-day:carpool.cells[11].title"
+        "gaston-day:carpool.cells[11].title",
+        "southlake-christian:carpool.cells[15].title"
       ]
     },
     {
@@ -4645,6 +4683,830 @@
       "of": "9f06abe9",
       "at": [
         "gaston-day:ask.questions[11]"
+      ]
+    },
+    {
+      "t": "Ki jan pou rive lekòl SouthLake Christian: senk bis, chak pote non yon koulè, pran elèv nan Huntersville, Cornelius, Davidson, Mooresville, Denver, Terrell ak Charlotte. Nenpòt elèv ka pran bis la, depi Junior Kindergarten (JK) rive nan 12yèm ane.",
+      "of": "b75d208f",
+      "at": [
+        "southlake-christian:lead.strong"
+      ]
+    },
+    {
+      "t": "Fanmi yo enskri chak elèv nan BusRight, sèvis lekòl la itilize pou swiv bis yo. Enskripsyon pou 2026–27 fèmen, epi paj lekòl la pa di ki lè l ap louvri pou ane pwochèn.",
+      "of": "a7673117",
+      "at": [
+        "southlake-christian:lead.muted"
+      ]
+    },
+    {
+      "t": "bis, chak pote non yon koulè",
+      "of": "e0d37e9a",
+      "at": [
+        "southlake-christian:stats[0].label"
+      ]
+    },
+    {
+      "t": "chak fè yon vwayaj maten ak yon vwayaj aprèmidi",
+      "of": "53f1699c",
+      "at": [
+        "southlake-christian:stats[0].note"
+      ]
+    },
+    {
+      "t": "pri bis ale-retou",
+      "of": "80154695",
+      "at": [
+        "southlake-christian:stats[1].label"
+      ]
+    },
+    {
+      "t": "pou 2026–27, yon sèl pri pou tout arè; yon sèl sans se $900",
+      "of": "45434cdc",
+      "at": [
+        "southlake-christian:stats[1].note"
+      ]
+    },
+    {
+      "t": "lè batiman lekòl la louvri",
+      "of": "ab5aa70e",
+      "at": [
+        "southlake-christian:stats[2].label"
+      ]
+    },
+    {
+      "t": "lè lekòl lage pou klas 6–12",
+      "of": "9e45e915",
+      "at": [
+        "southlake-christian:stats[3].label"
+      ]
+    },
+    {
+      "t": "JK–klas 2 a 2:30 p.m., epi klas 3–5 a 2:45 p.m.",
+      "of": "a25af808",
+      "at": [
+        "southlake-christian:stats[3].note"
+      ]
+    },
+    {
+      "t": "5 bis, chak pote non yon koulè, sikile chak maten ak chak aprèmidi. Tout arè yo gen yon lè, sof youn. Lekòl la pa di ki lè bis yo rive sou kanpis la ni ki lè yo kite l.",
+      "of": "81c12254",
+      "at": [
+        "southlake-christian:routes.headline"
+      ]
+    },
+    {
+      "t": "Monte nan maten",
+      "of": "56645832",
+      "at": [
+        "southlake-christian:routes.groups[0].name"
+      ]
+    },
+    {
+      "t": "Red Route (wouj): Lake Norman / Cornelius",
+      "of": "995c9e5a",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[0].name"
+      ]
+    },
+    {
+      "t": "7:08 a.m.",
+      "of": "74789216",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[0].stops[1].time",
+        "southlake-christian:routes.groups[0].rows[1].stops[1].time"
+      ]
+    },
+    {
+      "t": "7:26 a.m.",
+      "of": "ef5bde26",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[0].stops[3].time",
+        "southlake-christian:routes.groups[0].rows[3].stops[3].time"
+      ]
+    },
+    {
+      "t": "A ki lè bis maten yo rive lekòl la, epi a ki lè yo pati nan aprèmidi?",
+      "of": "250e72f6",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[0].question",
+        "southlake-christian:routes.groups[0].rows[1].question",
+        "southlake-christian:routes.groups[0].rows[2].question",
+        "southlake-christian:routes.groups[0].rows[3].question",
+        "southlake-christian:routes.groups[0].rows[4].question",
+        "southlake-christian:routes.groups[1].rows[0].question",
+        "southlake-christian:routes.groups[1].rows[1].question",
+        "southlake-christian:routes.groups[1].rows[2].question",
+        "southlake-christian:routes.groups[1].rows[3].question"
+      ]
+    },
+    {
+      "t": "White Route (blan): Highway 73 / East Corridor",
+      "of": "fe47d5c2",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[1].name"
+      ]
+    },
+    {
+      "t": "7:16 a.m.",
+      "of": "819b9437",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[1].stops[2].time"
+      ]
+    },
+    {
+      "t": "7:23 a.m.",
+      "of": "f67fd81f",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[1].stops[3].time",
+        "southlake-christian:routes.groups[0].rows[4].stops[2].time"
+      ]
+    },
+    {
+      "t": "Blue Route (ble): Mountain Island / Hamptons / Birkdale",
+      "of": "7210e92e",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[2].name"
+      ]
+    },
+    {
+      "t": "Yellow Route (jòn): Business Hwy 16 / Hwy 73",
+      "of": "54b6b4c8",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[3].name"
+      ]
+    },
+    {
+      "t": "7:07 a.m.",
+      "of": "6c4743d1",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[3].stops[1].time",
+        "southlake-christian:routes.groups[0].rows[4].stops[0].time"
+      ]
+    },
+    {
+      "t": "7:18 a.m.",
+      "of": "491465a5",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[3].stops[2].time"
+      ]
+    },
+    {
+      "t": "Green Route (vèt): Gilead Rd. / Beatties Ford",
+      "of": "befb6714",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[4].name"
+      ]
+    },
+    {
+      "t": "7:13 a.m.",
+      "of": "b385d2be",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[4].stops[1].time"
+      ]
+    },
+    {
+      "t": "7:27 a.m.",
+      "of": "fe92ab7b",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[4].stops[3].time"
+      ]
+    },
+    {
+      "t": "Desann nan aprèmidi",
+      "of": "56e5d920",
+      "at": [
+        "southlake-christian:routes.groups[1].name"
+      ]
+    },
+    {
+      "t": "Red Route (wouj)",
+      "of": "de7ee519",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[0].name"
+      ]
+    },
+    {
+      "t": "4:03 p.m.",
+      "of": "c2e3f291",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[0].stops[4].time"
+      ]
+    },
+    {
+      "t": "White Route (blan)",
+      "of": "690362f3",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[1].name"
+      ]
+    },
+    {
+      "t": "3:33 p.m.",
+      "of": "6e002f61",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[1].stops[1].time"
+      ]
+    },
+    {
+      "t": "3:41 p.m.",
+      "of": "2efb609e",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[1].stops[2].time"
+      ]
+    },
+    {
+      "t": "4:04 p.m.",
+      "of": "2b64cc7e",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[1].stops[4].time"
+      ]
+    },
+    {
+      "t": "Blue Route (ble)",
+      "of": "305bbffc",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[2].name"
+      ]
+    },
+    {
+      "t": "3:29 p.m.",
+      "of": "cac27880",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[2].stops[1].time"
+      ]
+    },
+    {
+      "t": "Yellow Route (jòn)",
+      "of": "a422eff8",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[3].name"
+      ]
+    },
+    {
+      "t": "3:28 p.m.",
+      "of": "13f7c81d",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[3].stops[1].time"
+      ]
+    },
+    {
+      "t": "Green Route (vèt)",
+      "of": "5f7c77b9",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].name"
+      ]
+    },
+    {
+      "t": "3:26 p.m.",
+      "of": "ddae176f",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].stops[1].time"
+      ]
+    },
+    {
+      "t": "3:32 p.m.",
+      "of": "3fb57e24",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].stops[2].time"
+      ]
+    },
+    {
+      "t": "3:36 p.m.",
+      "of": "27c81f20",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].stops[3].time"
+      ]
+    },
+    {
+      "t": "3:51 p.m.",
+      "of": "97e6eddd",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].stops[5].time"
+      ]
+    },
+    {
+      "t": "3:56 p.m.",
+      "of": "304285d2",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].stops[6].time"
+      ]
+    },
+    {
+      "t": "A ki lè Green Route aprèmidi a rive nan Foreleigh Rd / Wanton Way?",
+      "of": "f63fd0ea",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].question"
+      ]
+    },
+    {
+      "t": "Lè maten yo se lè elèv yo monte bis la, epi lè aprèmidi yo se lè yo desann. Nan aprèmidi, arè Raymer Funeral Home / CVS la se nan CVS, epi arè Walgreens / Jason’s Deli a se nan Jason’s Deli. Lekòl la make Lowes Foods Parking Lot pou maten sèlman, epi Pool House ak Primrose Academy / Primrose School pou aprèmidi sèlman. CVS ki sou Yellow Route la nan Denver, epi Raymer Funeral Home / CVS nan Huntersville. Paj Transportation lekòl la bay adrès pifò arè yo.",
+      "of": "6c1afff1",
+      "at": [
+        "southlake-christian:routes.note"
+      ]
+    },
+    {
+      "t": "Ale-retou koute $1,200 pou 2026–27, epi yon sèl sans koute $900. Yon sèl jou koute $20, lè gen plas.",
+      "of": "9ebcd64d",
+      "at": [
+        "southlake-christian:cost.headline"
+      ]
+    },
+    {
+      "t": "Tarif pa jou",
+      "of": "9efab828",
+      "at": [
+        "southlake-christian:cost.cells[2].title"
+      ]
+    },
+    {
+      "t": "Pou yon jou nan 2026–27, ale-retou oswa yon sèl sans. Sèvis pa jou a depann de plas ki genyen. Pou mande l, voye yon imèl bay Direktè Transpò a ak dat ou yo.",
+      "of": "347d9f70",
+      "at": [
+        "southlake-christian:cost.cells[2].text"
+      ]
+    },
+    {
+      "t": "Depo pou pasaje pa jou",
+      "of": "030bcaf8",
+      "at": [
+        "southlake-christian:cost.cells[3].title"
+      ]
+    },
+    {
+      "t": "Pou 2026–27, fòk ou peye l anvan yo ajoute yon elèv sou lis bis pa jou a.",
+      "of": "fe2eb8f6",
+      "at": [
+        "southlake-christian:cost.cells[3].text"
+      ]
+    },
+    {
+      "t": "Ale-retou, chak mwa",
+      "of": "db1bca73",
+      "at": [
+        "southlake-christian:cost.cells[4].title"
+      ]
+    },
+    {
+      "t": "Lekòl la bay tou yon pri ale-retou pa mwa bò kote pri 2026–27 li yo. Mande si se yon plan peman oswa si se pri yon sèl mwa.",
+      "of": "ebd66a9f",
+      "at": [
+        "southlake-christian:cost.cells[4].text"
+      ]
+    },
+    {
+      "t": "Lekòl la pa mansyone yon pri ki pi ba pou yon frè oswa yon sè.",
+      "of": "258b5012",
+      "at": [
+        "southlake-christian:cost.cells[5].text"
+      ]
+    },
+    {
+      "t": "Business Office la (biwo administrasyon) ajoute frè bis la sou kont FACTS ou, kote lekòl la voye bòdwo bay fanmi yo. Pou 2026–27, lekòl la te gen plan pou l ajoute l nan fen mwa out 2026. Frè a koresponn ak sèvis ou te chwazi lè w te enskri a.",
+      "of": "5aab07eb",
+      "at": [
+        "southlake-christian:cost.cells[6].text"
+      ]
+    },
+    {
+      "t": "Lekòl la di li ajoute twa nouvo bis ak yon sistèm pou swiv bis yo an tan reyèl, epi se poutèt sa frè bis li yo chanje.",
+      "of": "1d029738",
+      "at": [
+        "southlake-christian:cost.note"
+      ]
+    },
+    {
+      "t": "Fanmi yo enskri chak elèv nan BusRight. Enskripsyon pou 2026–27 fèmen, epi paj lekòl la pa di ki lè l ap louvri ankò.",
+      "of": "fe35b6ce",
+      "at": [
+        "southlake-christian:signup.headline"
+      ]
+    },
+    {
+      "t": "FÈMEN",
+      "of": "512954c5",
+      "at": [
+        "southlake-christian:signup.entries[0].chip.word"
+      ]
+    },
+    {
+      "t": "Enskripsyon pou 2026–27",
+      "of": "db2d4c43",
+      "at": [
+        "southlake-christian:signup.entries[0].title"
+      ]
+    },
+    {
+      "t": "Enskripsyon pou bis la fèmen pou ane lekòl sa a. Lekòl la poko afiche dat pou ane pwochèn.",
+      "of": "6d7c053f",
+      "at": [
+        "southlake-christian:signup.entries[0].text"
+      ]
+    },
+    {
+      "t": "CHAK ELÈV",
+      "of": "806edf9b",
+      "at": [
+        "southlake-christian:signup.entries[1].chip.word"
+      ]
+    },
+    {
+      "t": "Yon enskripsyon pou chak elèv",
+      "of": "49f9f3b0",
+      "at": [
+        "southlake-christian:signup.entries[1].title"
+      ]
+    },
+    {
+      "t": "Fòk ou enskri chak elèv apa.",
+      "of": "eec6dd3a",
+      "at": [
+        "southlake-christian:signup.entries[1].text"
+      ]
+    },
+    {
+      "t": "TOUDE SANS",
+      "of": "fea44fba",
+      "at": [
+        "southlake-christian:signup.entries[2].chip.word"
+      ]
+    },
+    {
+      "t": "Chwazi yon arè maten ak yon arè aprèmidi",
+      "of": "13c9c741",
+      "at": [
+        "southlake-christian:signup.entries[2].title"
+      ]
+    },
+    {
+      "t": "Chwazi toude, menm si elèv ou a pran bis la nan yon sèl sans. Pou lòt sans lan, chwazi No Service Needed (pa bezwen sèvis). De arè yo ka sou wout diferan.",
+      "of": "743b4b3d",
+      "at": [
+        "southlake-christian:signup.entries[2].text"
+      ]
+    },
+    {
+      "t": "SWIV BIS LA",
+      "of": "fb4df9fc",
+      "at": [
+        "southlake-christian:signup.entries[3].chip.word"
+      ]
+    },
+    {
+      "t": "Swiv bis la nan BusRight",
+      "of": "66c0dac8",
+      "at": [
+        "southlake-christian:signup.entries[3].title"
+      ]
+    },
+    {
+      "t": "Apre ou fin enskri, BusRight voye yon envitasyon pa imèl. Li eksplike ki jan pou louvri kont ou epi swiv bis elèv ou a an tan reyèl.",
+      "of": "d593eb6e",
+      "at": [
+        "southlake-christian:signup.entries[3].text"
+      ]
+    },
+    {
+      "t": "Brelend Wiggins, Direktè Transpò (Director of Transportation), bwiggins@southlakechristian.org.",
+      "of": "c26dfb2b",
+      "at": [
+        "southlake-christian:signup.entries[4].text"
+      ]
+    },
+    {
+      "t": "Lè move tan retade oswa fèmen lekòl la",
+      "of": "f9936267",
+      "at": [
+        "southlake-christian:signup.entries[5].title"
+      ]
+    },
+    {
+      "t": "Lekòl la anonse sa pa mesaj tèks, imèl, rezo sosyal ak sou sitwèb li. Youn nan bagay li gade se si wout yo an sekirite pou bis ak machin.",
+      "of": "f5f91f8e",
+      "at": [
+        "southlake-christian:signup.entries[5].text"
+      ]
+    },
+    {
+      "t": "Batiman lekòl yo louvri a 7:15 a.m., epi lekòl kòmanse a 8:00 a.m. Lekòl lage a 2:30, 2:45 oswa 3:10 p.m., selon klas la. Elèv nan klas 11–12 ka kondui.",
+      "of": "3d7c57dd",
+      "at": [
+        "southlake-christian:carpool.headline"
+      ]
+    },
+    {
+      "t": "Batiman yo louvri",
+      "of": "11b510d6",
+      "at": [
+        "southlake-christian:carpool.cells[0].title"
+      ]
+    },
+    {
+      "t": "Yo pa gen dwa depoze elèv anvan lè sa a. Lekòl kòmanse a 8:00 a.m. nan tout klas.",
+      "of": "2309335a",
+      "at": [
+        "southlake-christian:carpool.cells[0].text"
+      ]
+    },
+    {
+      "t": "Depoze nan maten, JK–klas 4",
+      "of": "9fbc3203",
+      "at": [
+        "southlake-christian:carpool.cells[1].title"
+      ]
+    },
+    {
+      "t": "Depoze timoun yo nan antre prensipal Upper School la, bò poto drapo a. Timoun yo tann nan jimnaz la. Pi ta nan maten an, yo depoze timoun yo nan antre kouvri Hampton Hall la pito.",
+      "of": "89e31321",
+      "at": [
+        "southlake-christian:carpool.cells[1].text"
+      ]
+    },
+    {
+      "t": "Depoze nan maten, klas 5–12",
+      "of": "9ce3822f",
+      "at": [
+        "southlake-christian:carpool.cells[2].title"
+      ]
+    },
+    {
+      "t": "Depoze elèv yo nan antre prensipal Upper School la. Pou klas 5–8, apre 7:50 a.m., yo depoze elèv yo nan antre kouvri Hampton Hall la pito.",
+      "of": "337cea1d",
+      "at": [
+        "southlake-christian:carpool.cells[2].text"
+      ]
+    },
+    {
+      "t": "Gwoup blan (White), JK–klas 2",
+      "of": "27f26b1c",
+      "at": [
+        "southlake-christian:carpool.cells[3].title"
+      ]
+    },
+    {
+      "t": "Lè lekòl lage pou Junior Kindergarten rive klas 2. Koulè yo se non gwoup klas, se pa wout bis.",
+      "of": "e237b56c",
+      "at": [
+        "southlake-christian:carpool.cells[3].text"
+      ]
+    },
+    {
+      "t": "Gwoup lò (Gold), klas 3–5",
+      "of": "1bcaa6a1",
+      "at": [
+        "southlake-christian:carpool.cells[4].title"
+      ]
+    },
+    {
+      "t": "2:45 p.m.",
+      "of": "12bb9075",
+      "at": [
+        "southlake-christian:carpool.cells[4].value"
+      ]
+    },
+    {
+      "t": "Lè lekòl lage pou klas 3–5.",
+      "of": "c958389c",
+      "at": [
+        "southlake-christian:carpool.cells[4].text"
+      ]
+    },
+    {
+      "t": "Gwoup ble (Blue), klas 6–12",
+      "of": "dcd10cee",
+      "at": [
+        "southlake-christian:carpool.cells[5].title"
+      ]
+    },
+    {
+      "t": "Lè lekòl lage pou klas 6–12.",
+      "of": "fec48d41",
+      "at": [
+        "southlake-christian:carpool.cells[5].text"
+      ]
+    },
+    {
+      "t": "Late Wait (tann pi ta)",
+      "of": "dc99d64a",
+      "at": [
+        "southlake-christian:carpool.cells[6].title"
+      ]
+    },
+    {
+      "t": "Nan JK–klas 5, timoun ki pran bis la, oswa ki pati pi ta ak yon paran oswa ak yon frè oswa yon sè ki kondui, tann nan saldeklas yo jiskaske yo lage yo. Lekòl la rele sa Late Wait.",
+      "of": "3c539122",
+      "at": [
+        "southlake-christian:carpool.cells[6].text"
+      ]
+    },
+    {
+      "t": "Depoze nan maten lè w soti Denver",
+      "of": "09140a00",
+      "at": [
+        "southlake-christian:carpool.cells[7].title"
+      ]
+    },
+    {
+      "t": "Nan maten, lè w ap ale nan direksyon lès sou Highway 73, vire a goch nan premye antre lekòl la apre estad la, antre Denver a. Ou ka vire a goch tou sou Hagers Ferry Road, epi a goch nan twazyèm ale a, ki make Main Entrance (antre prensipal). Lè w ap soti, ou pa gen dwa vire a goch sou Highway 73 nan antre Denver a.",
+      "of": "f241f711",
+      "at": [
+        "southlake-christian:carpool.cells[7].text"
+      ]
+    },
+    {
+      "t": "Lè w soti Huntersville",
+      "of": "2538bd9f",
+      "at": [
+        "southlake-christian:carpool.cells[8].title"
+      ]
+    },
+    {
+      "t": "Lè w ap ale nan direksyon lwès sou Highway 73, vire a dwat sou Hagers Ferry Road. Apre sa, vire a goch nan twazyèm ale a, ki make Main Entrance (antre prensipal), epi fè liy ozalantou Upper School la. Se la pou w antre ni pou depoze ni pou vin chèche elèv.",
+      "of": "21955500",
+      "at": [
+        "southlake-christian:carpool.cells[8].text"
+      ]
+    },
+    {
+      "t": "Vin chèche elèv Denver a 3:10 p.m.",
+      "of": "fa3e89c3",
+      "at": [
+        "southlake-christian:carpool.cells[9].title"
+      ]
+    },
+    {
+      "t": "Se sèlman lè lekòl lage a 3:10 p.m. yo vin chèche elèv Denver ki vwayaje nan machin, nan antre Denver a. Vire menm kote a sou Hagers Ferry Road, epi soti nan liy lan toupre teren foutbòl ameriken an.",
+      "of": "493c1225",
+      "at": [
+        "southlake-christian:carpool.cells[9].text"
+      ]
+    },
+    {
+      "t": "Vin chèche an reta",
+      "of": "9750425b",
+      "at": [
+        "southlake-christian:carpool.cells[10].title"
+      ]
+    },
+    {
+      "t": "Elèv JK–klas 6 yo poko vin chèche lè sa a ale nan After School Care. Elèv nan klas 7–12 ka tann nan pavyon an.",
+      "of": "54f4299a",
+      "at": [
+        "southlake-christian:carpool.cells[10].text"
+      ]
+    },
+    {
+      "t": "Vin chèche bonè",
+      "of": "da0aa688",
+      "at": [
+        "southlake-christian:carpool.cells[11].title"
+      ]
+    },
+    {
+      "t": "2:20 p.m.",
+      "of": "3fa67416",
+      "at": [
+        "southlake-christian:carpool.cells[11].value"
+      ]
+    },
+    {
+      "t": "Lekòl la mande paran yo pou yo pa mande lage yon elèv bonè apre lè sa a, pou sa pa jennen liy machin nan.",
+      "of": "6a69cf14",
+      "at": [
+        "southlake-christian:carpool.cells[11].text"
+      ]
+    },
+    {
+      "t": "Elèv nan klas 11–12 ka kondui epi pakin sou kanpis la. Chak bezwen yon lisans kondwi North Carolina ki valab, asirans machin, yon aplikasyon pakin ki ranpli ak pèmisyon yon paran nan dosye a.",
+      "of": "e7d2dadc",
+      "at": [
+        "southlake-christian:carpool.cells[12].text"
+      ]
+    },
+    {
+      "t": "Règ pakin pou elèv",
+      "of": "cea0d047",
+      "at": [
+        "southlake-christian:carpool.cells[13].title"
+      ]
+    },
+    {
+      "t": "Elèv yo pakin sèlman nan plas yo ba yo. Yo bezwen pèmisyon biwo a pou yo ale nan machin yo pandan lè lekòl. Si yon elèv vyole yon règ, li ka pèdi yon semèn pakin, epi si li repete vyolasyon yo, li ka pèdi l nèt.",
+      "of": "a8233af2",
+      "at": [
+        "southlake-christian:carpool.cells[13].text"
+      ]
+    },
+    {
+      "t": "Manyèl la mande yon aplikasyon pakin. Li pa mansyone yon frè.",
+      "of": "e8be6c86",
+      "at": [
+        "southlake-christian:carpool.cells[14].text"
+      ]
+    },
+    {
+      "t": "Pa pakin nan liy machin nan pou vin chèche timoun. Chofè yo pa gen dwa sèvi ak telefòn selilè pandan y ap kondui sou kanpis la. Vizitè yo pakin nan plas vizitè yo epi yo anrejistre nan batiman y ap vizite a.",
+      "of": "eaf6c910",
+      "at": [
+        "southlake-christian:carpool.cells[15].text"
+      ]
+    },
+    {
+      "t": "Èske ale-retou se $1,200 pou 2026–27, jan paj Transportation la di? Paj Tuition and Fees la bay Bus Service (sèvis bis) $0 rive $1,100.",
+      "of": "722700ce",
+      "at": [
+        "southlake-christian:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "Kisa pri ale-retou $90 pa mwa a ye? Èske se yon fason pou peye pri ane a, oswa pri yon sèl mwa?",
+      "of": "7a8765b6",
+      "at": [
+        "southlake-christian:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "Ki lè enskripsyon pou bis la louvri pou ane pwochèn? Èske gen yon dat limit, oswa yon lis datant lè yon bis plen?",
+      "of": "3beb4b92",
+      "at": [
+        "southlake-christian:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "Èske gen yon bis ta pou elèv ki rete apre lekòl pou espò oswa aktivite?",
+      "of": "a5832cab",
+      "at": [
+        "southlake-christian:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "Apati ki lè yo depoze elèv JK–klas 4 yo nan Hampton Hall pito? Manyèl la di apre 7:40 a.m., epi New Family Guide la di apre 7:30 a.m.",
+      "of": "f38a01c3",
+      "at": [
+        "southlake-christian:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "Ki kote fanmi Denver yo dwe antre lè lekòl lage a 2:30 p.m. ak 2:45 p.m.?",
+      "of": "de7b556d",
+      "at": [
+        "southlake-christian:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "Ki lè elèv nan klas 6–12 ka rive? Manyèl la di batiman yo louvri pou tout elèv a 7:15 a.m., men paj Lower School la bay 7:45 rive 8:00 a.m. pou klas 6–12.",
+      "of": "bf4545a2",
+      "at": [
+        "southlake-christian:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "Ki kote egzakteman Green Route la kanpe nan Discovery Place Kids ak nan katye Beckett la?",
+      "of": "3b8eb5d7",
+      "at": [
+        "southlake-christian:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "Nan maten, èske pasaje yo tann nan Raymer Funeral Home oswa nan CVS, epi nan Walgreens oswa nan Jason’s Deli?",
+      "of": "87a8a193",
+      "at": [
+        "southlake-christian:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "Ki kote elèv yo monte ak desann bis yo sou kanpis la, epi kiyès ki mache ak pi piti yo rive la?",
+      "of": "7899461c",
+      "at": [
+        "southlake-christian:ask.questions[9]"
+      ]
+    },
+    {
+      "t": "Èske bis yo sikile jou lekòl lage bonè, epi a ki lè?",
+      "of": "5460039e",
+      "at": [
+        "southlake-christian:ask.questions[10]"
+      ]
+    },
+    {
+      "t": "Èske èd finansye ka ede ak pri bis la? Èske gen ranbousman si yon elèv sispann pran bis la, epi èske yo remèt depo $200 pasaje pa jou a?",
+      "of": "449bb985",
+      "at": [
+        "southlake-christian:ask.questions[11]"
+      ]
+    },
+    {
+      "t": "Ki règ pasaje yo swiv nan bis la?",
+      "of": "06d354ce",
+      "at": [
+        "southlake-christian:ask.questions[12]"
+      ]
+    },
+    {
+      "t": "27 desanm 2026",
+      "of": "31e9a27f",
+      "at": [
+        "southlake-christian:ask.asOf"
       ]
     }
   ]

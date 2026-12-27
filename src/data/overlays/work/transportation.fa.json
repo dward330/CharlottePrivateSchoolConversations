@@ -141,7 +141,10 @@
         "charlotte-catholic:routes.groups[0].rows[0].stops[1].time",
         "charlotte-catholic:carpool.cells[2].value",
         "charlotte-country-day:routes.groups[0].rows[4].stops[1].time",
-        "gaston-day:routes.groups[0].rows[0].stops[0].time"
+        "gaston-day:routes.groups[0].rows[0].stops[0].time",
+        "southlake-christian:routes.groups[0].rows[0].stops[0].time",
+        "southlake-christian:routes.groups[0].rows[2].stops[0].time",
+        "southlake-christian:routes.groups[0].rows[3].stops[0].time"
       ],
       "t": "7:00 a.m."
     },
@@ -154,7 +157,8 @@
         "charlotte-catholic:routes.groups[1].rows[1].stops[2].time",
         "charlotte-catholic:routes.groups[1].rows[6].stops[4].time",
         "charlotte-country-day:routes.groups[1].rows[3].stops[2].time",
-        "charlotte-country-day:routes.groups[1].rows[4].stops[2].time"
+        "charlotte-country-day:routes.groups[1].rows[4].stops[2].time",
+        "southlake-christian:routes.groups[1].rows[1].stops[3].time"
       ],
       "t": "3:50 p.m."
     },
@@ -195,7 +199,9 @@
         "charlotte-catholic:routes.groups[1].rows[3].stops[1].time",
         "charlotte-catholic:routes.groups[1].rows[6].stops[3].time",
         "charlotte-country-day:routes.groups[1].rows[0].stops[3].time",
-        "gaston-day:routes.groups[1].rows[1].stops[1].time"
+        "gaston-day:routes.groups[1].rows[1].stops[1].time",
+        "southlake-christian:routes.groups[1].rows[0].stops[2].time",
+        "southlake-christian:routes.groups[1].rows[3].stops[2].time"
       ],
       "t": "3:40 p.m."
     },
@@ -218,7 +224,9 @@
         "charlotte-catholic:routes.groups[0].rows[8].stops[3].time",
         "charlotte-country-day:routes.groups[0].rows[5].stops[0].time",
         "gaston-day:routes.groups[0].rows[1].stops[2].time",
-        "gaston-day:routes.groups[0].rows[2].stops[2].time"
+        "gaston-day:routes.groups[0].rows[2].stops[2].time",
+        "southlake-christian:stats[2].value",
+        "southlake-christian:carpool.cells[0].value"
       ],
       "t": "7:15 a.m."
     },
@@ -228,7 +236,8 @@
       "at": [
         "providence-day:routes.pickups.rows[3].dropoffs[0]",
         "providence-day:routes.pickups.rows[4].dropoffs[0]",
-        "charlotte-catholic:routes.groups[1].rows[5].stops[1].time"
+        "charlotte-catholic:routes.groups[1].rows[5].stops[1].time",
+        "southlake-christian:routes.groups[1].rows[2].stops[2].time"
       ],
       "t": "3:35 p.m."
     },
@@ -259,7 +268,8 @@
         "charlotte-country-day:routes.groups[0].rows[0].stops[0].time",
         "charlotte-country-day:routes.groups[0].rows[1].stops[1].time",
         "charlotte-country-day:routes.groups[0].rows[4].stops[2].time",
-        "charlotte-country-day:late.entries[0].chip.when"
+        "charlotte-country-day:late.entries[0].chip.when",
+        "southlake-christian:routes.groups[0].rows[0].stops[2].time"
       ],
       "t": "7:20 a.m."
     },
@@ -276,7 +286,8 @@
         "charlotte-country-day:routes.groups[1].rows[3].stops[1].time",
         "charlotte-country-day:routes.groups[1].rows[4].stops[1].time",
         "charlotte-country-day:routes.groups[1].rows[5].stops[1].time",
-        "charlotte-country-day:carpool.cells[6].value"
+        "charlotte-country-day:carpool.cells[6].value",
+        "southlake-christian:routes.groups[1].rows[0].stops[1].time"
       ],
       "t": "3:30 p.m."
     },
@@ -325,7 +336,8 @@
         "charlotte-latin:routes.departures.groups[0].rows[11].mornings[0].time",
         "charlotte-latin:routes.departures.groups[0].rows[12].mornings[0].time",
         "charlotte-country-day:routes.groups[0].rows[2].stops[1].time",
-        "charlotte-country-day:routes.groups[0].rows[3].stops[0].time"
+        "charlotte-country-day:routes.groups[0].rows[3].stops[0].time",
+        "southlake-christian:routes.groups[0].rows[2].stops[1].time"
       ],
       "t": "7:25 a.m."
     },
@@ -712,7 +724,8 @@
         "charlotte-latin:signup.entries[6].chip.word",
         "charlotte-country-day:signup.entries[5].chip.word",
         "cannon:signup.entries[5].chip.word",
-        "gaston-day:signup.entries[1].chip.word"
+        "gaston-day:signup.entries[1].chip.word",
+        "southlake-christian:signup.entries[4].chip.word"
       ],
       "t": "تماس"
     },
@@ -724,7 +737,8 @@
         "charlotte-latin:signup.entries[6].title",
         "charlotte-country-day:signup.entries[5].title",
         "cannon:signup.entries[5].title",
-        "gaston-day:signup.entries[1].title"
+        "gaston-day:signup.entries[1].title",
+        "southlake-christian:signup.entries[4].title"
       ],
       "t": "دربارهٔ اتوبوس از چه کسی بپرسید"
     },
@@ -868,7 +882,9 @@
       "of": "019c092c",
       "at": [
         "providence-day:carpool.cells[5].value",
-        "charlotte-latin:carpool.cells[5].value"
+        "charlotte-latin:carpool.cells[5].value",
+        "southlake-christian:stats[3].value",
+        "southlake-christian:carpool.cells[5].value"
       ],
       "t": "3:10 p.m."
     },
@@ -913,7 +929,8 @@
         "charlotte-latin:carpool.cells[11].title",
         "charlotte-country-day:carpool.cells[9].title",
         "cannon:carpool.cells[9].title",
-        "gaston-day:carpool.cells[9].title"
+        "gaston-day:carpool.cells[9].title",
+        "southlake-christian:carpool.cells[12].title"
       ],
       "t": "دانش‌آموزان راننده"
     },
@@ -952,7 +969,8 @@
         "charlotte-catholic:ask.headline",
         "charlotte-country-day:ask.headline",
         "cannon:ask.headline",
-        "gaston-day:ask.headline"
+        "gaston-day:ask.headline",
+        "southlake-christian:ask.headline"
       ],
       "t": "پرسش‌های خوب برای همراه بردن به بازدید از مدرسه یا تماس با دفتر پذیرش."
     },
@@ -1320,7 +1338,8 @@
       "of": "7ea0552e",
       "at": [
         "charlotte-latin:cost.cells[0].title",
-        "gaston-day:cost.cells[0].title"
+        "gaston-day:cost.cells[0].title",
+        "southlake-christian:cost.cells[0].title"
       ],
       "t": "رفت و برگشت"
     },
@@ -1337,7 +1356,8 @@
       "of": "e84abc9c",
       "at": [
         "charlotte-latin:cost.cells[1].title",
-        "gaston-day:cost.cells[1].title"
+        "gaston-day:cost.cells[1].title",
+        "southlake-christian:cost.cells[1].title"
       ],
       "t": "یک‌طرفه"
     },
@@ -2087,7 +2107,8 @@
         "gaston-day:routes.groups[1].rows[0].stops[0].time",
         "gaston-day:routes.groups[1].rows[1].stops[0].time",
         "gaston-day:routes.groups[1].rows[2].stops[0].time",
-        "gaston-day:late.entries[0].chip.when"
+        "gaston-day:late.entries[0].chip.when",
+        "southlake-christian:carpool.cells[10].value"
       ],
       "t": "3:25 p.m."
     },
@@ -2186,7 +2207,8 @@
         "charlotte-catholic:routes.groups[0].rows[5].stops[2].time",
         "charlotte-catholic:routes.groups[0].rows[7].stops[2].time",
         "charlotte-catholic:routes.groups[0].rows[8].stops[2].time",
-        "gaston-day:routes.groups[0].rows[2].stops[1].time"
+        "gaston-day:routes.groups[0].rows[2].stops[1].time",
+        "southlake-christian:routes.groups[0].rows[1].stops[0].time"
       ],
       "t": "6:55 a.m."
     },
@@ -2358,7 +2380,9 @@
         "charlotte-catholic:routes.groups[1].rows[3].stops[2].time",
         "charlotte-catholic:routes.groups[1].rows[8].stops[3].time",
         "charlotte-catholic:carpool.cells[3].value",
-        "gaston-day:routes.groups[1].rows[2].stops[2].time"
+        "gaston-day:routes.groups[1].rows[2].stops[2].time",
+        "southlake-christian:routes.groups[1].rows[0].stops[3].time",
+        "southlake-christian:routes.groups[1].rows[3].stops[4].time"
       ],
       "t": "4:00 p.m."
     },
@@ -2374,7 +2398,8 @@
       "text": "3:52 pm",
       "of": "3855592e",
       "at": [
-        "charlotte-catholic:routes.groups[1].rows[5].stops[3].time"
+        "charlotte-catholic:routes.groups[1].rows[5].stops[3].time",
+        "southlake-christian:routes.groups[1].rows[3].stops[3].time"
       ],
       "t": "3:52 p.m."
     },
@@ -2405,7 +2430,8 @@
       "at": [
         "charlotte-catholic:routes.groups[1].rows[7].stops[2].time",
         "charlotte-country-day:routes.groups[1].rows[1].stops[3].time",
-        "gaston-day:routes.groups[1].rows[0].stops[1].time"
+        "gaston-day:routes.groups[1].rows[0].stops[1].time",
+        "southlake-christian:routes.groups[1].rows[2].stops[3].time"
       ],
       "t": "3:55 p.m."
     },
@@ -2566,7 +2592,8 @@
       "text": "How it is billed",
       "of": "4bc940ee",
       "at": [
-        "charlotte-catholic:cost.cells[7].title"
+        "charlotte-catholic:cost.cells[7].title",
+        "southlake-christian:cost.cells[6].title"
       ],
       "t": "چگونه صورت‌حساب می‌شود"
     },
@@ -2827,7 +2854,8 @@
         "charlotte-catholic:carpool.cells[0].value",
         "charlotte-country-day:routes.groups[0].rows[1].stops[2].time",
         "charlotte-country-day:routes.groups[0].rows[4].stops[3].time",
-        "gaston-day:routes.groups[0].rows[1].stops[3].time"
+        "gaston-day:routes.groups[0].rows[1].stops[3].time",
+        "southlake-christian:routes.groups[0].rows[2].stops[2].time"
       ],
       "t": "7:35 a.m."
     },
@@ -3386,7 +3414,8 @@
       "of": "66bdb206",
       "at": [
         "charlotte-country-day:cost.cells[3].title",
-        "gaston-day:cost.cells[5].title"
+        "gaston-day:cost.cells[5].title",
+        "southlake-christian:cost.cells[5].title"
       ],
       "t": "فرزند دوم"
     },
@@ -3403,7 +3432,8 @@
       "of": "8e640d5c",
       "at": [
         "charlotte-country-day:cost.cells[3].question",
-        "gaston-day:cost.cells[5].question"
+        "gaston-day:cost.cells[5].question",
+        "southlake-christian:cost.cells[5].question"
       ],
       "t": "آیا هزینهٔ اتوبوس برای فرزند دوم کمتر است؟"
     },
@@ -3612,7 +3642,8 @@
       "of": "902f1f71",
       "at": [
         "charlotte-country-day:signup.entries[4].chip.word",
-        "gaston-day:signup.entries[5].chip.word"
+        "gaston-day:signup.entries[5].chip.word",
+        "southlake-christian:signup.entries[5].chip.word"
       ],
       "t": "تأخیر"
     },
@@ -4433,7 +4464,8 @@
       "text": "2:30 pm",
       "of": "4174f8f9",
       "at": [
-        "cannon:carpool.cells[3].value"
+        "cannon:carpool.cells[3].value",
+        "southlake-christian:carpool.cells[3].value"
       ],
       "t": "2:30 p.m."
     },
@@ -4697,7 +4729,8 @@
       "text": "school starts at 8:00 am in every grade",
       "of": "34b94522",
       "at": [
-        "gaston-day:stats[3].note"
+        "gaston-day:stats[3].note",
+        "southlake-christian:stats[2].note"
       ],
       "t": "مدرسه در همهٔ پایه‌ها ساعت 8:00 a.m. شروع می‌شود"
     },
@@ -4764,7 +4797,8 @@
       "text": "Morning and afternoon rides in 2026–27.",
       "of": "842c3b8a",
       "at": [
-        "gaston-day:cost.cells[0].text"
+        "gaston-day:cost.cells[0].text",
+        "southlake-christian:cost.cells[0].text"
       ],
       "t": "سفر صبح و بعدازظهر در 2026–27."
     },
@@ -4772,7 +4806,8 @@
       "text": "Morning or afternoon rides in 2026–27.",
       "of": "3dfec3f8",
       "at": [
-        "gaston-day:cost.cells[1].text"
+        "gaston-day:cost.cells[1].text",
+        "southlake-christian:cost.cells[1].text"
       ],
       "t": "سفر صبح یا بعدازظهر در 2026–27."
     },
@@ -5157,7 +5192,8 @@
       "text": "Student parking fee",
       "of": "9348c7e0",
       "at": [
-        "gaston-day:carpool.cells[10].title"
+        "gaston-day:carpool.cells[10].title",
+        "southlake-christian:carpool.cells[14].title"
       ],
       "t": "هزینهٔ پارکینگ دانش‌آموزان"
     },
@@ -5173,7 +5209,8 @@
       "text": "Does a student parking space cost anything?",
       "of": "f73a7d60",
       "at": [
-        "gaston-day:carpool.cells[10].question"
+        "gaston-day:carpool.cells[10].question",
+        "southlake-christian:carpool.cells[14].question"
       ],
       "t": "آیا جای پارک دانش‌آموزی هزینه‌ای دارد؟"
     },
@@ -5181,7 +5218,8 @@
       "text": "On campus",
       "of": "340e0c81",
       "at": [
-        "gaston-day:carpool.cells[11].title"
+        "gaston-day:carpool.cells[11].title",
+        "southlake-christian:carpool.cells[15].title"
       ],
       "t": "در پردیس"
     },
@@ -5280,6 +5318,946 @@
         "gaston-day:ask.questions[11]"
       ],
       "t": "فرزندمان را از مراقبت پس از مدرسه کجا تحویل بگیریم؟ وب‌سایت شما می‌گوید در صف خودروها جلوی مدرسه، و برگه‌های مراقبت امسال می‌گویند در زمین بازی Lower School."
+    },
+    {
+      "text": "Getting to school at SouthLake Christian: five buses, each named for a color, pick up in Huntersville, Cornelius, Davidson, Mooresville, Denver, Terrell and Charlotte. Any student may ride, from junior kindergarten (JK) through grade 12.",
+      "of": "b75d208f",
+      "at": [
+        "southlake-christian:lead.strong"
+      ],
+      "t": "رفت‌وآمد به SouthLake Christian: پنج اتوبوس، هر یک با نام یک رنگ، دانش‌آموزان را در Huntersville، Cornelius، Davidson، Mooresville، Denver، Terrell و Charlotte سوار می‌کنند. هر دانش‌آموزی، از Junior Kindergarten (JK) تا پایهٔ 12، می‌تواند از اتوبوس استفاده کند."
+    },
+    {
+      "text": "Families register each student through BusRight, the school’s bus-tracking service. Registration for 2026–27 is closed, and the school’s pages do not say when it opens for next year.",
+      "of": "a7673117",
+      "at": [
+        "southlake-christian:lead.muted"
+      ],
+      "t": "خانواده‌ها هر دانش‌آموز را از طریق BusRight، سرویس ردیابی اتوبوس مدرسه، ثبت‌نام می‌کنند. ثبت‌نام برای 2026–27 بسته شده است، و صفحه‌های مدرسه نمی‌گویند ثبت‌نام سال آینده چه زمانی باز می‌شود."
+    },
+    {
+      "text": "buses, each named for a color",
+      "of": "e0d37e9a",
+      "at": [
+        "southlake-christian:stats[0].label"
+      ],
+      "t": "اتوبوس، هر یک با نام یک رنگ"
+    },
+    {
+      "text": "each with a morning and an afternoon run",
+      "of": "53f1699c",
+      "at": [
+        "southlake-christian:stats[0].note"
+      ],
+      "t": "هر کدام با یک نوبت صبح و یک نوبت بعدازظهر"
+    },
+    {
+      "text": "round-trip bus fare",
+      "of": "80154695",
+      "at": [
+        "southlake-christian:stats[1].label"
+      ],
+      "t": "کرایهٔ رفت و برگشت با اتوبوس"
+    },
+    {
+      "text": "for 2026–27, one price for every stop; one way is $900",
+      "of": "45434cdc",
+      "at": [
+        "southlake-christian:stats[1].note"
+      ],
+      "t": "برای 2026–27، یک قیمت برای همهٔ ایستگاه‌ها؛ یک‌طرفه $900 است"
+    },
+    {
+      "text": "when school buildings open",
+      "of": "ab5aa70e",
+      "at": [
+        "southlake-christian:stats[2].label"
+      ],
+      "t": "زمان باز شدن ساختمان‌های مدرسه"
+    },
+    {
+      "text": "dismissal for grades 6–12",
+      "of": "9e45e915",
+      "at": [
+        "southlake-christian:stats[3].label"
+      ],
+      "t": "تعطیلی پایه‌های 6–12"
+    },
+    {
+      "text": "JK–grade 2 at 2:30 pm, and grades 3–5 at 2:45 pm",
+      "of": "a25af808",
+      "at": [
+        "southlake-christian:stats[3].note"
+      ],
+      "t": "پایه‌های JK–2 ساعت 2:30 p.m.، و پایه‌های 3–5 ساعت 2:45 p.m."
+    },
+    {
+      "text": "5 buses, each named for a color, run every morning and afternoon. Every stop but one has a time. The school does not say when the buses reach campus or leave it.",
+      "of": "81c12254",
+      "at": [
+        "southlake-christian:routes.headline"
+      ],
+      "t": "5 اتوبوس، هر یک با نام یک رنگ، هر روز صبح و بعدازظهر حرکت می‌کنند. همهٔ ایستگاه‌ها جز یکی ساعت مشخص دارند. مدرسه نمی‌گوید اتوبوس‌ها چه ساعتی به پردیس می‌رسند یا از آن حرکت می‌کنند."
+    },
+    {
+      "text": "Morning Pick-Up",
+      "of": "56645832",
+      "at": [
+        "southlake-christian:routes.groups[0].name"
+      ],
+      "t": "سوار شدن در صبح"
+    },
+    {
+      "text": "Red Route: Lake Norman / Cornelius",
+      "of": "995c9e5a",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[0].name"
+      ],
+      "t": "Red Route (قرمز): Lake Norman / Cornelius"
+    },
+    {
+      "text": "7:08 am",
+      "of": "74789216",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[0].stops[1].time",
+        "southlake-christian:routes.groups[0].rows[1].stops[1].time"
+      ],
+      "t": "7:08 a.m."
+    },
+    {
+      "text": "7:26 am",
+      "of": "ef5bde26",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[0].stops[3].time",
+        "southlake-christian:routes.groups[0].rows[3].stops[3].time"
+      ],
+      "t": "7:26 a.m."
+    },
+    {
+      "text": "What time do the morning buses reach school, and what time do they leave in the afternoon?",
+      "of": "250e72f6",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[0].question",
+        "southlake-christian:routes.groups[0].rows[1].question",
+        "southlake-christian:routes.groups[0].rows[2].question",
+        "southlake-christian:routes.groups[0].rows[3].question",
+        "southlake-christian:routes.groups[0].rows[4].question",
+        "southlake-christian:routes.groups[1].rows[0].question",
+        "southlake-christian:routes.groups[1].rows[1].question",
+        "southlake-christian:routes.groups[1].rows[2].question",
+        "southlake-christian:routes.groups[1].rows[3].question"
+      ],
+      "t": "اتوبوس‌ها صبح چه ساعتی به مدرسه می‌رسند، و بعدازظهر چه ساعتی حرکت می‌کنند؟"
+    },
+    {
+      "text": "White Route: Highway 73 / East Corridor",
+      "of": "fe47d5c2",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[1].name"
+      ],
+      "t": "White Route (سفید): Highway 73 / East Corridor"
+    },
+    {
+      "text": "7:16 am",
+      "of": "819b9437",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[1].stops[2].time"
+      ],
+      "t": "7:16 a.m."
+    },
+    {
+      "text": "7:23 am",
+      "of": "f67fd81f",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[1].stops[3].time",
+        "southlake-christian:routes.groups[0].rows[4].stops[2].time"
+      ],
+      "t": "7:23 a.m."
+    },
+    {
+      "text": "Blue Route: Mountain Island / Hamptons / Birkdale",
+      "of": "7210e92e",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[2].name"
+      ],
+      "t": "Blue Route (آبی): Mountain Island / Hamptons / Birkdale"
+    },
+    {
+      "text": "Yellow Route: Business Hwy 16 / Hwy 73",
+      "of": "54b6b4c8",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[3].name"
+      ],
+      "t": "Yellow Route (زرد): Business Hwy 16 / Hwy 73"
+    },
+    {
+      "text": "7:07 am",
+      "of": "6c4743d1",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[3].stops[1].time",
+        "southlake-christian:routes.groups[0].rows[4].stops[0].time"
+      ],
+      "t": "7:07 a.m."
+    },
+    {
+      "text": "7:18 am",
+      "of": "491465a5",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[3].stops[2].time"
+      ],
+      "t": "7:18 a.m."
+    },
+    {
+      "text": "Green Route: Gilead Rd. / Beatties Ford",
+      "of": "befb6714",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[4].name"
+      ],
+      "t": "Green Route (سبز): Gilead Rd. / Beatties Ford"
+    },
+    {
+      "text": "7:13 am",
+      "of": "b385d2be",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[4].stops[1].time"
+      ],
+      "t": "7:13 a.m."
+    },
+    {
+      "text": "7:27 am",
+      "of": "fe92ab7b",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[4].stops[3].time"
+      ],
+      "t": "7:27 a.m."
+    },
+    {
+      "text": "Afternoon Drop-Off",
+      "of": "56e5d920",
+      "at": [
+        "southlake-christian:routes.groups[1].name"
+      ],
+      "t": "پیاده شدن در بعدازظهر"
+    },
+    {
+      "text": "Red Route",
+      "of": "de7ee519",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[0].name"
+      ],
+      "t": "Red Route (قرمز)"
+    },
+    {
+      "text": "4:03 pm",
+      "of": "c2e3f291",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[0].stops[4].time"
+      ],
+      "t": "4:03 p.m."
+    },
+    {
+      "text": "White Route",
+      "of": "690362f3",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[1].name"
+      ],
+      "t": "White Route (سفید)"
+    },
+    {
+      "text": "3:33 pm",
+      "of": "6e002f61",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[1].stops[1].time"
+      ],
+      "t": "3:33 p.m."
+    },
+    {
+      "text": "3:41 pm",
+      "of": "2efb609e",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[1].stops[2].time"
+      ],
+      "t": "3:41 p.m."
+    },
+    {
+      "text": "4:04 pm",
+      "of": "2b64cc7e",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[1].stops[4].time"
+      ],
+      "t": "4:04 p.m."
+    },
+    {
+      "text": "Blue Route",
+      "of": "305bbffc",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[2].name"
+      ],
+      "t": "Blue Route (آبی)"
+    },
+    {
+      "text": "3:29 pm",
+      "of": "cac27880",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[2].stops[1].time"
+      ],
+      "t": "3:29 p.m."
+    },
+    {
+      "text": "Yellow Route",
+      "of": "a422eff8",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[3].name"
+      ],
+      "t": "Yellow Route (زرد)"
+    },
+    {
+      "text": "3:28 pm",
+      "of": "13f7c81d",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[3].stops[1].time"
+      ],
+      "t": "3:28 p.m."
+    },
+    {
+      "text": "Green Route",
+      "of": "5f7c77b9",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].name"
+      ],
+      "t": "Green Route (سبز)"
+    },
+    {
+      "text": "3:26 pm",
+      "of": "ddae176f",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].stops[1].time"
+      ],
+      "t": "3:26 p.m."
+    },
+    {
+      "text": "3:32 pm",
+      "of": "3fb57e24",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].stops[2].time"
+      ],
+      "t": "3:32 p.m."
+    },
+    {
+      "text": "3:36 pm",
+      "of": "27c81f20",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].stops[3].time"
+      ],
+      "t": "3:36 p.m."
+    },
+    {
+      "text": "3:51 pm",
+      "of": "97e6eddd",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].stops[5].time"
+      ],
+      "t": "3:51 p.m."
+    },
+    {
+      "text": "3:56 pm",
+      "of": "304285d2",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].stops[6].time"
+      ],
+      "t": "3:56 p.m."
+    },
+    {
+      "text": "What time does the afternoon Green Route reach Foreleigh Rd / Wanton Way?",
+      "of": "f63fd0ea",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].question"
+      ],
+      "t": "اتوبوس بعدازظهر Green Route چه ساعتی به ایستگاه Foreleigh Rd / Wanton Way می‌رسد؟"
+    },
+    {
+      "text": "Morning times are pickups, and afternoon times are drop-offs. In the afternoon, the Raymer Funeral Home / CVS stop is at CVS, and the Walgreens / Jason’s Deli stop is at Jason’s Deli. The school marks Lowes Foods Parking Lot as morning only, and Pool House and Primrose Academy / Primrose School as afternoon only. The CVS on the Yellow Route is in Denver, and Raymer Funeral Home / CVS is in Huntersville. The school’s Transportation page gives the address of most stops.",
+      "of": "6c1afff1",
+      "at": [
+        "southlake-christian:routes.note"
+      ],
+      "t": "ساعت‌های صبح زمان سوار شدن و ساعت‌های بعدازظهر زمان پیاده شدن است. بعدازظهرها، ایستگاه Raymer Funeral Home / CVS در محل CVS است، و ایستگاه Walgreens / Jason’s Deli در محل Jason’s Deli. مدرسه ایستگاه Lowes Foods Parking Lot را فقط برای صبح، و ایستگاه‌های Pool House و Primrose Academy / Primrose School را فقط برای بعدازظهر مشخص کرده است. ایستگاه CVS در Yellow Route در Denver است، و ایستگاه Raymer Funeral Home / CVS در Huntersville. صفحهٔ Transportation مدرسه نشانی بیشتر ایستگاه‌ها را می‌دهد."
+    },
+    {
+      "text": "A round trip costs $1,200 for 2026–27, and one way costs $900. A single day costs $20, when there is space.",
+      "of": "9ebcd64d",
+      "at": [
+        "southlake-christian:cost.headline"
+      ],
+      "t": "رفت و برگشت برای 2026–27 برابر $1,200 است، و یک‌طرفه $900. یک روز تنها، در صورت وجود جا، $20 است."
+    },
+    {
+      "text": "Daily rate",
+      "of": "9efab828",
+      "at": [
+        "southlake-christian:cost.cells[2].title"
+      ],
+      "t": "نرخ روزانه"
+    },
+    {
+      "text": "For one day in 2026–27, round trip or one way. Daily service depends on space. To ask for it, email the Director of Transportation with your dates.",
+      "of": "347d9f70",
+      "at": [
+        "southlake-christian:cost.cells[2].text"
+      ],
+      "t": "برای یک روز در 2026–27، رفت و برگشت یا یک‌طرفه. سرویس روزانه به وجود جا بستگی دارد. برای درخواست آن، تاریخ‌های خود را به مدیر حمل‌ونقل (Director of Transportation) ایمیل کنید."
+    },
+    {
+      "text": "Deposit for daily riders",
+      "of": "030bcaf8",
+      "at": [
+        "southlake-christian:cost.cells[3].title"
+      ],
+      "t": "ودیعه برای مسافران روزانه"
+    },
+    {
+      "text": "Due in 2026–27 before a student is added to the daily bus list.",
+      "of": "fe2eb8f6",
+      "at": [
+        "southlake-christian:cost.cells[3].text"
+      ],
+      "t": "در 2026–27، باید پیش از افزوده شدن دانش‌آموز به فهرست روزانهٔ اتوبوس پرداخت شود."
+    },
+    {
+      "text": "Round trip, monthly",
+      "of": "db1bca73",
+      "at": [
+        "southlake-christian:cost.cells[4].title"
+      ],
+      "t": "رفت و برگشت، ماهانه"
+    },
+    {
+      "text": "The school also lists a monthly round-trip price beside its 2026–27 fares. Ask whether it is a payment plan or the price of one month.",
+      "of": "ebd66a9f",
+      "at": [
+        "southlake-christian:cost.cells[4].text"
+      ],
+      "t": "مدرسه در کنار کرایه‌های 2026–27 یک قیمت ماهانهٔ رفت و برگشت نیز فهرست می‌کند. بپرسید که آیا این یک برنامهٔ پرداخت است یا قیمت یک ماه."
+    },
+    {
+      "text": "The school does not mention a lower price for a brother or sister.",
+      "of": "258b5012",
+      "at": [
+        "southlake-christian:cost.cells[5].text"
+      ],
+      "t": "مدرسه از قیمت کمتری برای خواهر یا برادر نام نمی‌برد."
+    },
+    {
+      "text": "The Business Office adds the bus charge to your FACTS account, where the school bills families. For 2026–27, the school planned to add it at the end of August 2026. The charge matches the service you chose when you registered.",
+      "of": "5aab07eb",
+      "at": [
+        "southlake-christian:cost.cells[6].text"
+      ],
+      "t": "دفتر اداری (Business Office) هزینهٔ اتوبوس را به حساب FACTS شما می‌افزاید، که مدرسه صورت‌حساب خانواده‌ها را در آن ثبت می‌کند. برای 2026–27، مدرسه قصد داشت آن را در پایان اوت 2026 بیفزاید. این هزینه برابر سرویسی است که هنگام ثبت‌نام انتخاب کرده‌اید."
+    },
+    {
+      "text": "The school says it added three new buses and real-time bus tracking, and that its bus fees changed as a result.",
+      "of": "1d029738",
+      "at": [
+        "southlake-christian:cost.note"
+      ],
+      "t": "مدرسه می‌گوید سه اتوبوس جدید و ردیابی لحظه‌ای اتوبوس را افزوده است، و در نتیجه هزینه‌های اتوبوس آن تغییر کرده است."
+    },
+    {
+      "text": "Families register each student through BusRight. Registration for 2026–27 is closed, and the school’s pages do not say when it opens again.",
+      "of": "fe35b6ce",
+      "at": [
+        "southlake-christian:signup.headline"
+      ],
+      "t": "خانواده‌ها هر دانش‌آموز را از طریق BusRight ثبت‌نام می‌کنند. ثبت‌نام برای 2026–27 بسته شده است، و صفحه‌های مدرسه نمی‌گویند چه زمانی دوباره باز می‌شود."
+    },
+    {
+      "text": "CLOSED",
+      "of": "512954c5",
+      "at": [
+        "southlake-christian:signup.entries[0].chip.word"
+      ],
+      "t": "بسته شد"
+    },
+    {
+      "text": "Registration for 2026–27",
+      "of": "db2d4c43",
+      "at": [
+        "southlake-christian:signup.entries[0].title"
+      ],
+      "t": "ثبت‌نام برای 2026–27"
+    },
+    {
+      "text": "Bus registration is closed for this school year. The school has not posted dates for next year.",
+      "of": "6d7c053f",
+      "at": [
+        "southlake-christian:signup.entries[0].text"
+      ],
+      "t": "ثبت‌نام اتوبوس برای این سال تحصیلی بسته شده است. مدرسه تاریخی برای سال آینده اعلام نکرده است."
+    },
+    {
+      "text": "EACH STUDENT",
+      "of": "806edf9b",
+      "at": [
+        "southlake-christian:signup.entries[1].chip.word"
+      ],
+      "t": "هر دانش‌آموز"
+    },
+    {
+      "text": "One registration per student",
+      "of": "49f9f3b0",
+      "at": [
+        "southlake-christian:signup.entries[1].title"
+      ],
+      "t": "یک ثبت‌نام برای هر دانش‌آموز"
+    },
+    {
+      "text": "Each student must be registered on their own.",
+      "of": "eec6dd3a",
+      "at": [
+        "southlake-christian:signup.entries[1].text"
+      ],
+      "t": "هر دانش‌آموز باید جداگانه ثبت‌نام شود."
+    },
+    {
+      "text": "BOTH WAYS",
+      "of": "fea44fba",
+      "at": [
+        "southlake-christian:signup.entries[2].chip.word"
+      ],
+      "t": "هر دو جهت"
+    },
+    {
+      "text": "Choose a morning stop and an afternoon stop",
+      "of": "13c9c741",
+      "at": [
+        "southlake-christian:signup.entries[2].title"
+      ],
+      "t": "یک ایستگاه صبح و یک ایستگاه بعدازظهر انتخاب کنید"
+    },
+    {
+      "text": "Choose both, even if your student rides one way. For the other direction, pick No Service Needed. The two stops may be on different routes.",
+      "of": "743b4b3d",
+      "at": [
+        "southlake-christian:signup.entries[2].text"
+      ],
+      "t": "هر دو را انتخاب کنید، حتی اگر فرزندتان فقط یک‌طرفه از اتوبوس استفاده می‌کند. برای جهت دیگر، گزینهٔ No Service Needed (بدون نیاز به سرویس) را انتخاب کنید. دو ایستگاه می‌توانند در مسیرهای متفاوتی باشند."
+    },
+    {
+      "text": "TRACKING",
+      "of": "fb4df9fc",
+      "at": [
+        "southlake-christian:signup.entries[3].chip.word"
+      ],
+      "t": "ردیابی"
+    },
+    {
+      "text": "Follow the bus in BusRight",
+      "of": "66c0dac8",
+      "at": [
+        "southlake-christian:signup.entries[3].title"
+      ],
+      "t": "اتوبوس را در BusRight دنبال کنید"
+    },
+    {
+      "text": "After you register, BusRight emails an invitation. It explains how to open your account and track your student’s bus in real time.",
+      "of": "d593eb6e",
+      "at": [
+        "southlake-christian:signup.entries[3].text"
+      ],
+      "t": "پس از ثبت‌نام، BusRight دعوت‌نامه‌ای ایمیل می‌کند. این دعوت‌نامه توضیح می‌دهد چگونه حساب خود را باز کنید و اتوبوس فرزندتان را به‌صورت لحظه‌ای دنبال کنید."
+    },
+    {
+      "text": "Brelend Wiggins, Director of Transportation, bwiggins@southlakechristian.org.",
+      "of": "c26dfb2b",
+      "at": [
+        "southlake-christian:signup.entries[4].text"
+      ],
+      "t": "Brelend Wiggins، مدیر حمل‌ونقل (Director of Transportation)، bwiggins@southlakechristian.org."
+    },
+    {
+      "text": "When weather delays or closes school",
+      "of": "f9936267",
+      "at": [
+        "southlake-christian:signup.entries[5].title"
+      ],
+      "t": "وقتی هوا مدرسه را با تأخیر یا تعطیلی روبه‌رو می‌کند"
+    },
+    {
+      "text": "The school announces it by text alert, email, social media and its website. One thing it weighs is whether roads are safe for buses and cars.",
+      "of": "f5f91f8e",
+      "at": [
+        "southlake-christian:signup.entries[5].text"
+      ],
+      "t": "مدرسه آن را با پیامک، ایمیل، شبکه‌های اجتماعی و وب‌سایت خود اعلام می‌کند. یکی از چیزهایی که می‌سنجد این است که آیا جاده‌ها برای اتوبوس‌ها و خودروها ایمن هستند."
+    },
+    {
+      "text": "School buildings open at 7:15 am, and school starts at 8:00 am. Dismissal is at 2:30, 2:45 or 3:10 pm, by grade. Students in grades 11–12 may drive.",
+      "of": "3d7c57dd",
+      "at": [
+        "southlake-christian:carpool.headline"
+      ],
+      "t": "ساختمان‌های مدرسه ساعت 7:15 a.m. باز می‌شوند، و مدرسه ساعت 8:00 a.m. شروع می‌شود. تعطیلی، بسته به پایه، ساعت 2:30، 2:45 یا 3:10 p.m. است. دانش‌آموزان پایه‌های 11–12 می‌توانند رانندگی کنند."
+    },
+    {
+      "text": "Buildings open",
+      "of": "11b510d6",
+      "at": [
+        "southlake-christian:carpool.cells[0].title"
+      ],
+      "t": "باز شدن ساختمان‌ها"
+    },
+    {
+      "text": "Students may not be dropped off before this time. School starts at 8:00 am in every grade.",
+      "of": "2309335a",
+      "at": [
+        "southlake-christian:carpool.cells[0].text"
+      ],
+      "t": "دانش‌آموزان را نمی‌توان پیش از این ساعت به مدرسه رساند. مدرسه در همهٔ پایه‌ها ساعت 8:00 a.m. شروع می‌شود."
+    },
+    {
+      "text": "Morning drop-off, JK–grade 4",
+      "of": "9fbc3203",
+      "at": [
+        "southlake-christian:carpool.cells[1].title"
+      ],
+      "t": "رساندن در صبح، پایه‌های JK–4"
+    },
+    {
+      "text": "Drop off at the Upper School main entrance, by the flagpole. Children wait in the gym. Later in the morning, drop-off moves to the covered entrance at Hampton Hall.",
+      "of": "89e31321",
+      "at": [
+        "southlake-christian:carpool.cells[1].text"
+      ],
+      "t": "دانش‌آموزان را جلوی ورودی اصلی Upper School، کنار میلهٔ پرچم، پیاده کنید. کودکان در سالن ورزش منتظر می‌مانند. کمی بعد در همان صبح، محل پیاده کردن به ورودی سرپوشیدهٔ Hampton Hall منتقل می‌شود."
+    },
+    {
+      "text": "Morning drop-off, grades 5–12",
+      "of": "9ce3822f",
+      "at": [
+        "southlake-christian:carpool.cells[2].title"
+      ],
+      "t": "رساندن در صبح، پایه‌های 5–12"
+    },
+    {
+      "text": "Drop off at the Upper School main entrance. For grades 5–8, drop-off moves to the covered entrance at Hampton Hall after 7:50 am.",
+      "of": "337cea1d",
+      "at": [
+        "southlake-christian:carpool.cells[2].text"
+      ],
+      "t": "دانش‌آموزان را جلوی ورودی اصلی Upper School پیاده کنید. برای پایه‌های 5–8، محل پیاده کردن پس از ساعت 7:50 a.m. به ورودی سرپوشیدهٔ Hampton Hall منتقل می‌شود."
+    },
+    {
+      "text": "White group, JK–grade 2",
+      "of": "27f26b1c",
+      "at": [
+        "southlake-christian:carpool.cells[3].title"
+      ],
+      "t": "گروه سفید (White)، پایه‌های JK–2"
+    },
+    {
+      "text": "Dismissal for junior kindergarten through grade 2. The colors name grade groups, not bus routes.",
+      "of": "e237b56c",
+      "at": [
+        "southlake-christian:carpool.cells[3].text"
+      ],
+      "t": "تعطیلی از Junior Kindergarten تا پایهٔ 2. رنگ‌ها نام گروه‌های پایه‌ها هستند، نه مسیرهای اتوبوس."
+    },
+    {
+      "text": "Gold group, grades 3–5",
+      "of": "1bcaa6a1",
+      "at": [
+        "southlake-christian:carpool.cells[4].title"
+      ],
+      "t": "گروه طلایی (Gold)، پایه‌های 3–5"
+    },
+    {
+      "text": "2:45 pm",
+      "of": "12bb9075",
+      "at": [
+        "southlake-christian:carpool.cells[4].value"
+      ],
+      "t": "2:45 p.m."
+    },
+    {
+      "text": "Dismissal for grades 3–5.",
+      "of": "c958389c",
+      "at": [
+        "southlake-christian:carpool.cells[4].text"
+      ],
+      "t": "تعطیلی پایه‌های 3–5."
+    },
+    {
+      "text": "Blue group, grades 6–12",
+      "of": "dcd10cee",
+      "at": [
+        "southlake-christian:carpool.cells[5].title"
+      ],
+      "t": "گروه آبی (Blue)، پایه‌های 6–12"
+    },
+    {
+      "text": "Dismissal for grades 6–12.",
+      "of": "fec48d41",
+      "at": [
+        "southlake-christian:carpool.cells[5].text"
+      ],
+      "t": "تعطیلی پایه‌های 6–12."
+    },
+    {
+      "text": "Late Wait",
+      "of": "dc99d64a",
+      "at": [
+        "southlake-christian:carpool.cells[6].title"
+      ],
+      "t": "Late Wait (انتظار دیرتر)"
+    },
+    {
+      "text": "In JK–grade 5, children who ride the bus, or who leave later with a parent or a sibling who drives, wait in their classrooms until they are dismissed. The school calls this Late Wait.",
+      "of": "3c539122",
+      "at": [
+        "southlake-christian:carpool.cells[6].text"
+      ],
+      "t": "در پایه‌های JK–5، کودکانی که سوار اتوبوس می‌شوند، یا دیرتر با پدر یا مادر یا با خواهر یا برادری که رانندگی می‌کند می‌روند، در کلاس خود منتظر می‌مانند تا مرخص شوند. مدرسه این را Late Wait می‌نامد."
+    },
+    {
+      "text": "Morning drop-off from Denver",
+      "of": "09140a00",
+      "at": [
+        "southlake-christian:carpool.cells[7].title"
+      ],
+      "t": "رساندن در صبح از Denver"
+    },
+    {
+      "text": "In the morning, heading east on Highway 73, turn left into the first school entrance after the stadium, the Denver entrance. You may also turn left onto Hagers Ferry Road, then left into the third driveway, labeled Main Entrance. When you leave, you may not turn left onto Highway 73 from the Denver entrance.",
+      "of": "f241f711",
+      "at": [
+        "southlake-christian:carpool.cells[7].text"
+      ],
+      "t": "صبح‌ها، هنگام حرکت به سمت شرق در Highway 73، پس از ورزشگاه در نخستین ورودی مدرسه، یعنی ورودی Denver، به چپ بپیچید. همچنین می‌توانید به چپ وارد Hagers Ferry Road شوید، و سپس در سومین ورودی خودرو، با تابلوی Main Entrance، باز به چپ بپیچید. هنگام خروج، از ورودی Denver نمی‌توانید به چپ وارد Highway 73 شوید."
+    },
+    {
+      "text": "Coming from Huntersville",
+      "of": "2538bd9f",
+      "at": [
+        "southlake-christian:carpool.cells[8].title"
+      ],
+      "t": "آمدن از Huntersville"
+    },
+    {
+      "text": "Heading west on Highway 73, turn right onto Hagers Ferry Road. Then turn left into the third driveway, labeled Main Entrance, and line up around the Upper School. This is the way in for both drop-off and pickup.",
+      "of": "21955500",
+      "at": [
+        "southlake-christian:carpool.cells[8].text"
+      ],
+      "t": "هنگام حرکت به سمت غرب در Highway 73، به راست وارد Hagers Ferry Road شوید. سپس در سومین ورودی خودرو، با تابلوی Main Entrance، به چپ بپیچید و دور Upper School در صف بایستید. این راه ورود هم برای رساندن و هم برای تحویل گرفتن است."
+    },
+    {
+      "text": "Denver pickup at 3:10 pm",
+      "of": "fa3e89c3",
+      "at": [
+        "southlake-christian:carpool.cells[9].title"
+      ],
+      "t": "تحویل گرفتن در ورودی Denver، ساعت 3:10 p.m."
+    },
+    {
+      "text": "At the 3:10 pm dismissal only, Denver car riders are picked up at the Denver entrance. Take the same Hagers Ferry Road turn, then leave the line near the football field.",
+      "of": "493c1225",
+      "at": [
+        "southlake-christian:carpool.cells[9].text"
+      ],
+      "t": "فقط در تعطیلی ساعت 3:10 p.m.، دانش‌آموزانی که با خودرو به Denver می‌روند در ورودی Denver تحویل گرفته می‌شوند. همان پیچ Hagers Ferry Road را بروید، سپس نزدیک زمین فوتبال آمریکایی از صف جدا شوید."
+    },
+    {
+      "text": "Late pickup",
+      "of": "9750425b",
+      "at": [
+        "southlake-christian:carpool.cells[10].title"
+      ],
+      "t": "تحویل با تأخیر"
+    },
+    {
+      "text": "JK–grade 6 students who are not picked up by this time go to After School Care. Students in grades 7–12 may wait in the pavilion.",
+      "of": "54f4299a",
+      "at": [
+        "southlake-christian:carpool.cells[10].text"
+      ],
+      "t": "دانش‌آموزان JK–6 که تا این ساعت تحویل گرفته نشده باشند به After School Care می‌روند. دانش‌آموزان پایه‌های 7–12 می‌توانند زیر سایبان (pavilion) منتظر بمانند."
+    },
+    {
+      "text": "Early pickup",
+      "of": "da0aa688",
+      "at": [
+        "southlake-christian:carpool.cells[11].title"
+      ],
+      "t": "تحویل زودهنگام"
+    },
+    {
+      "text": "2:20 pm",
+      "of": "3fa67416",
+      "at": [
+        "southlake-christian:carpool.cells[11].value"
+      ],
+      "t": "2:20 p.m."
+    },
+    {
+      "text": "The school asks parents not to request an early dismissal after this time, so it does not get in the way of the car line.",
+      "of": "6a69cf14",
+      "at": [
+        "southlake-christian:carpool.cells[11].text"
+      ],
+      "t": "مدرسه از والدین می‌خواهد پس از این ساعت درخواست مرخصی زودهنگام نکنند، تا مزاحم صف خودروها نشود."
+    },
+    {
+      "text": "Students in grades 11–12 may drive and park on campus. Each needs a valid North Carolina driver’s license, car insurance, a completed parking application and a parent’s permission on file.",
+      "of": "e7d2dadc",
+      "at": [
+        "southlake-christian:carpool.cells[12].text"
+      ],
+      "t": "دانش‌آموزان پایه‌های 11–12 می‌توانند رانندگی کنند و در پردیس پارک کنند. هر یک باید گواهینامهٔ رانندگی معتبر North Carolina، بیمهٔ خودرو، فرم تکمیل‌شدهٔ درخواست پارکینگ و اجازهٔ ثبت‌شدهٔ پدر یا مادر داشته باشد."
+    },
+    {
+      "text": "Student parking rules",
+      "of": "cea0d047",
+      "at": [
+        "southlake-christian:carpool.cells[13].title"
+      ],
+      "t": "مقررات پارکینگ دانش‌آموزان"
+    },
+    {
+      "text": "Students park only in their assigned spaces. They need the office’s permission to go to their cars during school hours. Breaking a rule may cost a week of parking, and repeated violations may end it for good.",
+      "of": "a8233af2",
+      "at": [
+        "southlake-christian:carpool.cells[13].text"
+      ],
+      "t": "دانش‌آموزان فقط در جای تعیین‌شدهٔ خود پارک می‌کنند. برای رفتن به سراغ خودرو در ساعت‌های مدرسه به اجازهٔ دفتر نیاز دارند. زیر پا گذاشتن یک قاعده ممکن است به یک هفته محرومیت از پارکینگ بینجامد، و تخلف‌های مکرر ممکن است حق پارک را برای همیشه از میان ببرد."
+    },
+    {
+      "text": "The handbook asks for a parking application. It does not mention a fee.",
+      "of": "e8be6c86",
+      "at": [
+        "southlake-christian:carpool.cells[14].text"
+      ],
+      "t": "کتابچهٔ راهنما فرم درخواست پارکینگ می‌خواهد. از هزینه‌ای نام نمی‌برد."
+    },
+    {
+      "text": "Do not park in the car line to pick up children. Drivers may not use cell phones while driving on campus. Visitors park in visitor spaces and check in at the building they are visiting.",
+      "of": "eaf6c910",
+      "at": [
+        "southlake-christian:carpool.cells[15].text"
+      ],
+      "t": "برای تحویل گرفتن کودکان در صف خودروها پارک نکنید. رانندگان نمی‌توانند هنگام رانندگی در پردیس از تلفن همراه استفاده کنند. بازدیدکنندگان در جاهای ویژهٔ بازدیدکنندگان پارک می‌کنند و در ساختمانی که به آن آمده‌اند حضور خود را اعلام می‌کنند."
+    },
+    {
+      "text": "Is a round trip $1,200 for 2026–27, as the Transportation page says? The Tuition and Fees page lists Bus Service at $0 to $1,100.",
+      "of": "722700ce",
+      "at": [
+        "southlake-christian:ask.questions[0]"
+      ],
+      "t": "آیا رفت و برگشت برای 2026–27، چنان‌که صفحهٔ Transportation می‌گوید، $1,200 است؟ صفحهٔ Tuition and Fees سرویس اتوبوس (Bus Service) را از $0 تا $1,100 فهرست می‌کند."
+    },
+    {
+      "text": "What is the $90 monthly round-trip price? Is it a way to pay the yearly fare, or the price of one month?",
+      "of": "7a8765b6",
+      "at": [
+        "southlake-christian:ask.questions[1]"
+      ],
+      "t": "قیمت ماهانهٔ $90 برای رفت و برگشت چیست؟ آیا راهی برای پرداخت کرایهٔ سالانه است، یا قیمت یک ماه؟"
+    },
+    {
+      "text": "When does bus registration open for next year? Is there a deadline, or a waitlist when a bus is full?",
+      "of": "3beb4b92",
+      "at": [
+        "southlake-christian:ask.questions[2]"
+      ],
+      "t": "ثبت‌نام اتوبوس برای سال آینده چه زمانی باز می‌شود؟ آیا مهلتی دارد، یا وقتی اتوبوسی پر است فهرست انتظار وجود دارد؟"
+    },
+    {
+      "text": "Is there a late bus for students who stay after school for sports or activities?",
+      "of": "a5832cab",
+      "at": [
+        "southlake-christian:ask.questions[3]"
+      ],
+      "t": "آیا برای دانش‌آموزانی که پس از مدرسه برای ورزش یا فعالیت‌ها می‌مانند اتوبوس دیرهنگام وجود دارد؟"
+    },
+    {
+      "text": "When does JK–grade 4 drop-off move to Hampton Hall? The handbook says after 7:40 am, and the New Family Guide says after 7:30 am.",
+      "of": "f38a01c3",
+      "at": [
+        "southlake-christian:ask.questions[4]"
+      ],
+      "t": "محل پیاده کردن پایه‌های JK–4 چه زمانی به Hampton Hall منتقل می‌شود؟ کتابچهٔ راهنما می‌گوید پس از ساعت 7:40 a.m.، و راهنمای خانواده‌های جدید (New Family Guide) می‌گوید پس از ساعت 7:30 a.m."
+    },
+    {
+      "text": "Which way should Denver families come in for the 2:30 pm and 2:45 pm dismissals?",
+      "of": "de7b556d",
+      "at": [
+        "southlake-christian:ask.questions[5]"
+      ],
+      "t": "خانواده‌های Denver برای تعطیلی ساعت 2:30 p.m. و 2:45 p.m. از کدام راه باید وارد شوند؟"
+    },
+    {
+      "text": "When may students in grades 6–12 arrive? The handbook says buildings open to all students at 7:15 am, but the Lower School page lists 7:45 to 8:00 am for grades 6–12.",
+      "of": "bf4545a2",
+      "at": [
+        "southlake-christian:ask.questions[6]"
+      ],
+      "t": "دانش‌آموزان پایه‌های 6–12 از چه ساعتی می‌توانند بیایند؟ کتابچهٔ راهنما می‌گوید ساختمان‌ها ساعت 7:15 a.m. به روی همهٔ دانش‌آموزان باز می‌شوند، اما صفحهٔ Lower School برای پایه‌های 6–12 از 7:45 تا 8:00 a.m. را ذکر می‌کند."
+    },
+    {
+      "text": "Where exactly does the Green Route stop at Discovery Place Kids and in the Beckett neighborhood?",
+      "of": "3b8eb5d7",
+      "at": [
+        "southlake-christian:ask.questions[7]"
+      ],
+      "t": "اتوبوس Green Route در Discovery Place Kids و در محلهٔ Beckett دقیقاً کجا می‌ایستد؟"
+    },
+    {
+      "text": "In the morning, do riders wait at Raymer Funeral Home or at CVS, and at Walgreens or at Jason’s Deli?",
+      "of": "87a8a193",
+      "at": [
+        "southlake-christian:ask.questions[8]"
+      ],
+      "t": "صبح‌ها، دانش‌آموزان کنار Raymer Funeral Home منتظر می‌مانند یا کنار CVS، و کنار Walgreens یا کنار Jason’s Deli؟"
+    },
+    {
+      "text": "Where do buses load and unload on campus, and who walks younger children to them?",
+      "of": "7899461c",
+      "at": [
+        "southlake-christian:ask.questions[9]"
+      ],
+      "t": "دانش‌آموزان در کجای پردیس سوار و پیاده می‌شوند، و چه کسی کودکان کوچک‌تر را پیاده تا آنجا می‌برد؟"
+    },
+    {
+      "text": "Do the buses run on early-dismissal days, and at what times?",
+      "of": "5460039e",
+      "at": [
+        "southlake-christian:ask.questions[10]"
+      ],
+      "t": "آیا اتوبوس‌ها در روزهای تعطیلی زودهنگام حرکت می‌کنند، و در چه ساعت‌هایی؟"
+    },
+    {
+      "text": "Can financial aid help with the bus fare? Is there a refund if a student stops riding, and is the $200 daily-rider deposit returned?",
+      "of": "449bb985",
+      "at": [
+        "southlake-christian:ask.questions[11]"
+      ],
+      "t": "آیا کمک‌هزینهٔ مالی می‌تواند به پرداخت کرایهٔ اتوبوس کمک کند؟ آیا اگر دانش‌آموزی استفاده از اتوبوس را کنار بگذارد پولی بازگردانده می‌شود، و آیا ودیعهٔ $200 مسافران روزانه پس داده می‌شود؟"
+    },
+    {
+      "text": "What rules do riders follow on the bus?",
+      "of": "06d354ce",
+      "at": [
+        "southlake-christian:ask.questions[12]"
+      ],
+      "t": "دانش‌آموزان در اتوبوس چه مقرراتی را باید رعایت کنند؟"
+    },
+    {
+      "text": "December 27, 2026",
+      "of": "31e9a27f",
+      "at": [
+        "southlake-christian:ask.asOf"
+      ],
+      "t": "27 دسامبر 2026"
     }
   ]
 }
