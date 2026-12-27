@@ -2388,7 +2388,7 @@ data point.
 | Gold group, grades 3–5 | — | — | — | — | — | — | 2:45 pm |
 | Blue group, grades 6–12 | — | — | — | — | — | — | 3:10 pm |
 | Late Wait | — | — | — | — | — | — | ✓ |
-| Coming from Denver | — | — | — | — | — | — | ✓ |
+| Morning drop-off from Denver | — | — | — | — | — | — | ✓ |
 | Coming from Huntersville | — | — | — | — | — | — | ✓ |
 | Denver pickup at 3:10 pm | — | — | — | — | — | — | ✓ |
 | Late pickup | — | — | — | — | — | — | 3:25 pm |
@@ -2399,7 +2399,7 @@ data point.
 
 | Data point | Cannon | Charlotte Catholic High | Charlotte Country Day | Charlotte Latin | Gaston Day | Providence Day | SouthLake Christian Academy |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Questions | 15 (2 from gaps) | 14 (1 from gaps) | 12 (2 from gaps) | 15 (5 from gaps) | 14 (2 from gaps) | 13 (3 from gaps) | 15 (4 from gaps) |
+| Questions | 15 (2 from gaps) | 14 (1 from gaps) | 12 (2 from gaps) | 15 (5 from gaps) | 14 (2 from gaps) | 13 (3 from gaps) | 17 (4 from gaps) |
 
 **Compare values** `compare` (unrendered)
 

@@ -177,7 +177,8 @@ proposal page in the design project, and it waits for the user. The icons are `p
   (After School). For Charlotte Latin: the bus fares (Financial Aid & Tuition), and the dismissal, bus and
   activity bus times (After School). For Gaston Day: the bus fares (Financial Aid & Tuition), and the two places
   to pick up from after-school care (After School). For SouthLake Christian: the bus fares and the two figures for
-  the bus (Financial Aid & Tuition), and the dismissal times and the 3:25 pm rule (After School).
+  the bus (Financial Aid & Tuition), the dismissal times and the 3:25 pm rule (After School), and the
+  dismissal times and the 8:00 start (School at a Glance).
 
 ## Checks
 

@@ -83,7 +83,7 @@ Red: `food-lion`, `peninsula-baptist`, `dutchmans`, `robbins-park`. White: `olms
 - School hours (Handbook): JK-2 8:00 a.m. - 2:30 p.m.; 3-5 8:00 a.m. - 2:45 p.m.; 6-12 8:00 a.m. - 3:10 p.m.
 - Drop-off (Handbook): JK-4 from 7:15 to 7:40 a.m. at the Upper School main entrance by the flagpole, waiting in the gym; after 7:40 a.m. at the Hampton Hall covered entrance. Grades 5-8 from 7:15 to 7:50 a.m. at the Upper School main entrance; after 7:50 a.m. at the Hampton Hall covered entrance. Grades 9-12 at the Upper School main entrance by the flagpole.
 - Drop-off (Lower School page): "Lower School (Jk-2) 7:15–8:00 AM 2:30 PM Lower/Middle School (3-5) 7:15–8:00 AM 2:45 PM Middle/Upper School (6-12) 7:45–8:00 AM 3:10 PM".
-- Dismissal groups (Handbook): White, JK-2, 2:30 p.m.; Gold, 3-5, 2:45 p.m.; Blue, 6-12, 3:10 p.m. "Late Wait students remain in classrooms until they are dismissed to ride the bus or with a parent or sibling driver."
+- Dismissal groups (Handbook): White, JK-2, 2:30 p.m.; Gold, 3-5, 2:45 p.m.; Blue, 6-12, 3:10 p.m. "Late Wait students remain in classrooms until they are dismissed to ride the bus or with a parent or sibling driver." (printed for the White and Gold groups only, JK-5)
 - "JK-6 students not picked up by 3:25 p.m. are taken to After-School Care; grades 7-12 may wait in the pavilion". (Handbook)
 - From Denver, arriving: eastbound on Hwy 73, "turn left into the first school entrance after the stadium (Denver entrance), or they may turn left onto Hagers Ferry Rd. and then turn left into the third driveway (labeled “Main Entrance”)". "When leaving school, you may not turn left onto Highway 73 from the Denver entrance."
 - From Huntersville, both ways: westbound on Highway 73, "turn right onto Hagers Ferry Rd., then turn left into the third driveway (labeled “Main Entrance”) and queue up around the Upper School".
@@ -113,6 +113,7 @@ Red: `food-lion`, `peninsula-baptist`, `dutchmans`, `robbins-park`. White: `olms
 - A late or activity bus; a campus shuttle. Looked at: Transportation, After the Academics, the Athletic Handbook (its bus lines are team-travel rules), the Handbook, the New Family Guide, the FAQ, and the site search for "bus" and "parking".
 - When registration opens or closes for the next year; a waitlist. Looked at: Transportation, the BusRight form's first page, the Handbook.
 - A sibling fare; whether financial aid covers the bus; a refund rule for the bus.
+- Whether the $200 deposit for daily riders is returned; which way Denver families come in for the 2:30 and 2:45 dismissals.
 - A parking fee for students; what the $90 monthly figure is for.
 - Bus conduct rules for daily riders; what happens to the bus on early-dismissal days; where buses load on campus.
 
@@ -132,6 +133,7 @@ Red: `food-lion`, `peninsula-baptist`, `dutchmans`, `robbins-park`. White: `olms
 
 ## Method
 
+- The page writes its route names with a pipe ("Lake Norman | Cornelius"). The route table above writes a slash, so the pipe does not break the table.
 - Text read from the page's own markup, so each list item kept its time and stop together.
 - LEAD: a flipbook copy of the New Family Guide on issuu.com is the same document the school's page embeds.
 

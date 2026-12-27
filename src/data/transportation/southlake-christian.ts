@@ -29,7 +29,8 @@
 //
 // The bus fares are also printed by Financial Aid & Tuition
 // (src/data/financialAidReports.ts), and the dismissal times and the 3:25 pm rule by
-// After School. They must match (registered in scripts/data_dependents.json).
+// After School. School at a Glance prints the dismissal times and the 8:00 start too. They
+// must match (registered in scripts/data_dependents.json).
 //
 // `colors` are the pair its School at a Glance section uses.
 
@@ -60,7 +61,7 @@ const BUSRIGHT: Source = {
 const SCHOOL_TIMES_QUESTION =
   'What time do the morning buses reach school, and what time do they leave in the afternoon?'
 const GREEN_PM_QUESTION =
-  'What time does the afternoon Green Route leave school, and what time does it reach Foreleigh Rd / Wanton Way?'
+  'What time does the afternoon Green Route reach Foreleigh Rd / Wanton Way?'
 
 export const southlakeChristian: TransportationProgram = {
   colors: { brand: '#25205a', gold: '#c2972f' },
@@ -305,7 +306,7 @@ export const southlakeChristian: TransportationProgram = {
         ],
       },
     ],
-    note: 'Morning times are pickups, and afternoon times are drop-offs. In the afternoon, the Raymer Funeral Home / CVS stop is at CVS, and the Walgreens / Jason’s Deli stop is at Jason’s Deli. The school marks Lowes Foods Parking Lot as morning only, and Pool House and Primrose Academy / Primrose School as afternoon only. The CVS on the Yellow Route is in Denver, and Raymer Funeral Home / CVS is in Huntersville. The school’s Transportation page says where each stop is.',
+    note: 'Morning times are pickups, and afternoon times are drop-offs. In the afternoon, the Raymer Funeral Home / CVS stop is at CVS, and the Walgreens / Jason’s Deli stop is at Jason’s Deli. The school marks Lowes Foods Parking Lot as morning only, and Pool House and Primrose Academy / Primrose School as afternoon only. The CVS on the Yellow Route is in Denver, and Raymer Funeral Home / CVS is in Huntersville. The school’s Transportation page gives the address of most stops.',
     sources: [TRANSPORT],
     verify: [
       'The count of five buses is ours. The Transportation page lists five color routes, each with a “Morning Pick-Up” and an “Afternoon Drop-Off” list: the ten rows here. It also says the school added three new buses, and gives no fleet size.',
@@ -349,26 +350,26 @@ export const southlakeChristian: TransportationProgram = {
         icon: 'clock',
         title: 'Round trip, monthly',
         value: '$90',
-        text: 'The fee table for 2026–27 lists a monthly round-trip price and does not explain it.',
+        text: 'The school also lists a monthly round-trip price beside its 2026–27 fares. Ask whether it is a payment plan or the price of one month.',
       },
       {
         icon: 'people',
         title: 'A second child',
         status: 'notStated',
-        text: 'The school lists one price and does not mention a sibling price.',
+        text: 'The school does not mention a lower price for a brother or sister.',
         question: 'Is there a lower bus fee for a second child?',
       },
       {
         icon: 'bolt',
         title: 'How it is billed',
-        text: 'The Business Office adds the bus charge to your FACTS account, where the school bills families. For 2026–27, it was added at the end of August 2026. The charge matches the service you chose when you registered.',
+        text: 'The Business Office adds the bus charge to your FACTS account, where the school bills families. For 2026–27, the school planned to add it at the end of August 2026. The charge matches the service you chose when you registered.',
       },
     ],
     note: 'The school says it added three new buses and real-time bus tracking, and that its bus fees changed as a result.',
     sources: [TRANSPORT, TUITION],
     verify: [
       'The Tuition and Fees page lists “Bus Service $0-$1,100”. The Transportation page is the specific one and carries the year, so the card prints its fares and Ask the School raises the difference. Financial Aid & Tuition prints both figures too.',
-      'The fee table at the foot of the Transportation page prints “$1200 Roundtrip (Yearly)”, “$900 One Way (Yearly)”, “$90 Roundtrip (Monthly)”, “$20 Roundtrip (Daily)” and “$20 One Way (Daily)”. The card’s $1,200 is from the line above it, “2026-27 Roundtrip: $1,200 One-way: $900”.',
+      'The fee table at the foot of the Transportation page prints “$1200 Roundtrip (Yearly)”, “$900 One Way (Yearly)”, “$90 Roundtrip (Monthly)”, “$20 Roundtrip (Daily)” and “$20 One Way (Daily)”. The table itself carries no year. The card’s $1,200 and the year are from the line above it, “2026-27 Roundtrip: $1,200 One-way: $900”.',
       'Not found: whether financial aid covers the bus, and a refund rule. Ask the School asks.',
     ],
   },
@@ -380,7 +381,7 @@ export const southlakeChristian: TransportationProgram = {
       {
         chip: { word: 'CLOSED' },
         title: 'Registration for 2026–27',
-        text: 'The Transportation page says bus registration is closed. It does not give dates for next year.',
+        text: 'Bus registration is closed for this school year. The school has not posted dates for next year.',
       },
       {
         chip: { word: 'EACH STUDENT' },
@@ -435,7 +436,7 @@ export const southlakeChristian: TransportationProgram = {
         icon: 'clock',
         title: 'White group, JK–grade 2',
         value: '2:30 pm',
-        text: 'Dismissal for junior kindergarten through grade 2.',
+        text: 'Dismissal for junior kindergarten through grade 2. The colors name grade groups, not bus routes.',
       },
       {
         icon: 'clock',
@@ -452,12 +453,12 @@ export const southlakeChristian: TransportationProgram = {
       {
         icon: 'people',
         title: 'Late Wait',
-        text: 'Late Wait students stay in their classrooms until they are dismissed to ride the bus, or to leave with a parent or a sibling who drives.',
+        text: 'In JK–grade 5, children who ride the bus, or who leave later with a parent or a sibling who drives, wait in their classrooms until they are dismissed. The school calls this Late Wait.',
       },
       {
         icon: 'car',
-        title: 'Coming from Denver',
-        text: 'Heading east on Highway 73, turn left into the first school entrance after the stadium, the Denver entrance. You may also turn left onto Hagers Ferry Road, then left into the third driveway, labeled Main Entrance. When you leave, you may not turn left onto Highway 73 from the Denver entrance.',
+        title: 'Morning drop-off from Denver',
+        text: 'In the morning, heading east on Highway 73, turn left into the first school entrance after the stadium, the Denver entrance. You may also turn left onto Hagers Ferry Road, then left into the third driveway, labeled Main Entrance. When you leave, you may not turn left onto Highway 73 from the Denver entrance.',
       },
       {
         icon: 'car',
@@ -509,7 +510,7 @@ export const southlakeChristian: TransportationProgram = {
       'The handbook says JK–4 drop-off moves to Hampton Hall after 7:40 a.m., and the New Family Guide says after 7:30 a.m. The card prints no time, and Ask the School gives both.',
       'The handbook opens buildings “to all students at 7:15 a.m.” and has grades 5–8 arrive from 7:15. The Lower School page lists “Middle/Upper School (6-12) 7:45–8:00 AM”. The card prints 7:15 am as when buildings open and no arrival window for grades 5–12, and Ask the School gives both.',
       'The Middle School and Upper School pages give no arrival or dismissal directions (read 2026-12-27).',
-      'After School prints the same three dismissal times and the 3:25 p.m. rule. Its cards also hold the after-school care pickup color cards, which are not repeated here.',
+      'After School prints the same three dismissal times and the 3:25 p.m. rule, and School at a Glance prints the times and the 8:00 start. Its cards also hold the after-school care pickup color cards, which are not repeated here.',
     ],
   },
 
@@ -523,11 +524,13 @@ export const southlakeChristian: TransportationProgram = {
       'When does bus registration open for next year? Is there a deadline, or a waitlist when a bus is full?',
       'Is there a late bus for students who stay after school for sports or activities?',
       'When does JK–grade 4 drop-off move to Hampton Hall? The handbook says after 7:40 am, and the New Family Guide says after 7:30 am.',
+      'Which way should Denver families come in for the 2:30 pm and 2:45 pm dismissals?',
       'When may students in grades 6–12 arrive? The handbook says buildings open to all students at 7:15 am, but the Lower School page lists 7:45 to 8:00 am for grades 6–12.',
       'Where exactly does the Green Route stop at Discovery Place Kids and in the Beckett neighborhood?',
+      'In the morning, do riders wait at Raymer Funeral Home or at CVS, and at Walgreens or at Jason’s Deli?',
       'Where do buses load and unload on campus, and who walks younger children to them?',
       'Do the buses run on early-dismissal days, and at what times?',
-      'Can financial aid help with the bus fare? Is there a refund if a student stops riding?',
+      'Can financial aid help with the bus fare? Is there a refund if a student stops riding, and is the $200 daily-rider deposit returned?',
       'What rules do riders follow on the bus?',
     ],
     asOf: 'December 27, 2026',

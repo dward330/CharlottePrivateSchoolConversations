@@ -232,4 +232,4 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 
 
 ## Data layer
-- `src/data/schools.json` — 650 documents across 16 topics and 14 schools.
+- `src/data/schools.json` — 652 documents across 16 topics and 14 schools.

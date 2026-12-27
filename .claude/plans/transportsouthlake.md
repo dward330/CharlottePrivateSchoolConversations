@@ -77,6 +77,15 @@ A new card, icon, layout or component; the Compare rows; other schools; a deploy
 1. Splice `transportation` for the nine locales; translate three at a time; build overlays. Stop names never translate.
 2. `NOTES.md` entry. The design project's pages are re-captured once, at the end of the SouthLake run.
 
+## Implementation notes
+
+- **Build:** English by a Fable agent, everything else in the planning session, in one run (user, 2026-12-27).
+- **"$0 to $1,100" is in words,** not the tuition page's "$0-$1,100". A money range with a dash still reverses in Farsi
+  and Arabic prose, and the Financial Aid card already writes it this way.
+- **The afternoon Green Route's question asks only about the stop with no time.** When the bus leaves school is already
+  the first question.
+- **Route names use a slash where the school's page has a pipe,** as the research record's table does.
+
 ## Verification
 
 - `npm run build`, `check:transportation`, `check:plain` on the new file, `check:newcontent`.
