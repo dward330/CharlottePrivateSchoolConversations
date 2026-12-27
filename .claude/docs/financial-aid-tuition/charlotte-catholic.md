@@ -1,5 +1,5 @@
 # Charlotte Catholic High School — Financial Aid & Tuition
-> Distilled from 1 source document(s) in `source-material/financial-aid-tuition/charlotte-catholic/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-22.
+> Distilled from 1 source document(s) in `source-material/financial-aid-tuition/charlotte-catholic/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-26.
 **Documents:** Schedule and Aid Programs 2026-2027
 
 
@@ -138,11 +138,19 @@ Fetched https://www.discovermacs.org/admissions/tuitionandaffordability (HTTP 20
 - https://www.discovermacs.org/admissions/tuitionandaffordability (fetched): the 2026-2027 rate table has an Options block after the High block, with "Options – CCHS $24,077 $18,345".
 - Same page: "$150 per new student", "$150 per returning student", "$75 per PK student". Opportunity Scholarship: "There is no income cap to apply for this program."
 
+### Re-verification 2026-12-26 (plan transportcatholic)
+
+- MACS bus registration form for 2026-2027, linked from https://www.discovermacs.org/admissions/transportation: https://resources.finalsite.net/images/v1776092495/discovermacsorg/ulx7sto3xhhdrckbcwfn/BusPackage2026-27.pdf (PDF, read 2026-12-26). "RATES ARE PER CHILD": Two-Way Rider $2,146.00; One-Way Rider $1,452.00. "$75 per child registration fee", non-refundable. The rides to and from Harris YMCA ($823.00 and $485.00) are on the Transportation & Carpool card only.
+- https://www.charlottecatholic.org/about-us/admissions (read 2026-12-26): tuition assistance funds "do not include bus, activity or graduation fees".
+
 
 ---
 
 ## Sources referenced across these documents
 
 - https://catholicnewsherald.com/schools/94-news/schools/11321-apply-now-for-2025-26-opportunity-scholarships
+- https://resources.finalsite.net/images/v1776092495/discovermacsorg/ulx7sto3xhhdrckbcwfn/BusPackage2026-27.pdf
 - https://resources.finalsite.net/images/v1783870190/charlottecatholicorg/noikdbslslpxnkvxqrcc/2026-2027TuitionandFeeScheduleUPDATED.pdf
+- https://www.charlottecatholic.org/about-us/admissions
+- https://www.discovermacs.org/admissions/transportation:
 - https://www.discovermacs.org/admissions/tuitionandaffordability

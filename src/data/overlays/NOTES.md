@@ -4498,6 +4498,36 @@ line, both KEEP.
 **Soft spots for a native reviewer:** "enrichment" (es *enriquecimiento*, hi *एनरिचमेंट*, ar *الأنشطة الإثرائية*);
 "your rider" as the picker's label; "riders can walk up only".
 
+## Transportation & Carpool, Charlotte Catholic (`transportcatholic`) — Phase 2, 2026-12-27
+
+121 new strings per locale: 118 here and three in Financial Aid, two of which are revisions of their approved
+predecessors. No existing translation changed and no chrome key was added. Times and bus names were filled by rule.
+
+**Kept as published in every locale:** every stop, MACS and its full name, Student Center, Deck B, the streets
+(Walsh Avenue, Pineville-Matthews Road, Little Avenue), Holy Trinity, Harris YMCA, and the page names
+Transportation and Daily Schedule. The two quoted lane descriptions are translated inside their quotation marks.
+
+**A bus number stays as printed** (`8-A`, `A-16`) after the locale's word for bus: es *Autobús*, fr *Bus*, fa
+`اتوبوس`, ar `الحافلة`.
+
+**Freshmen and sophomores are "ninth grade" and "tenth grade" in words**, seniors and juniors by year, as for
+Charlotte Latin. "Homeroom" takes each locale's rendering from Faith & Spiritual Life.
+
+**Two passes, two words where the locale has them.** The parking pass is es *pase de estacionamiento*, fr *permis de
+stationnement*, it *pass*, ar `تصريح`. The bus pass keeps the area's earlier word (fr *carte*, ht *kat*, it *tessera*,
+ar `بطاقة`).
+
+**Caught by eye in fa and ar: "8-A" drew as "A-8"**, a different bus. The hyphen is neutral and the digit takes the
+Arabic word's direction. "2-D" and "3-D" had drawn as "D-2" and "D-3" in Arts, course, club and summer cards at five other
+schools. `keepLatinPunctuation()` now puts a render-time LRM before a number joined by a hyphen to one capital
+letter (shape E), `check:bidi` tests it, and `audit:rtlpunct` measures it. No mark is stored.
+
+**Checks:** `check:digits` 0 to review; `check:sepdrift` 0; the leaks report lists only fr `Parking Deck B`, the same
+words in French, a KEEP. All 63 bus times match the English in order in every locale.
+
+**Soft spots for a native reviewer:** "learner's permit" (it *foglio rosa*, fa `مجوز کارآموزی رانندگی`); ht *CHWAZI
+DAVANS* for the ASSIGNED chip; "mark late"; "half day".
+
 ## Joined lists in Kreyòl — 2026-12-26
 
 `Intl` has no Kreyòl data, so a bare `new Intl.ListFormat('ht')` joins with the English "and" ("Middle School and

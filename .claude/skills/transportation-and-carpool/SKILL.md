@@ -713,6 +713,22 @@ add no component or CSS unless an approved proposal drew a new shape.
 - **`/__dev/bus-routes/`** draws it on invented schools (`?fixture=departures`, `departures-am`,
   `departures-pm`, `departures-full`, `departures-no-riders`, `departures-few`).
 
+### What the fifth build settled (plan `transportcatholic`, 2026-12-26)
+
+- **One bus can serve several schools.** Cut each run at this school's campus: the morning up to it, the
+  afternoon from it. Keep the rest of the run in the record only. Another school the bus reaches on the
+  way is an ordinary stop, never a campus.
+- **A school system's own transportation page is an official source** when the school's page sends families
+  to it. Mecklenburg Area Catholic Schools (MACS) runs Charlotte Catholic's buses.
+- **Buses are not routes.** Nine buses with a run each way are 18 route rows. The tile and the card say "9
+  buses", `compare` says 18, and the tile's label never uses the word "route", which the check would
+  compare with the rows.
+- **More than 10 columns means route lines at every width,** even when one order works. `columns` is still
+  typed, because the check fails a `null` when an order exists.
+- **Generate the rows from the record's route table by script,** then compare the rendered page with the
+  record by script.
+- **charlottecatholic.org limits bulk reads** (HTTP 429). Open its pages one at a time.
+
 ### The first-build list (done, kept as history)
 
 Part A shipped with Charlotte Country Day. This is what it covered.

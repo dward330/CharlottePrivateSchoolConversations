@@ -119,6 +119,8 @@
       "at": [
         "providence-day:routes.pickups.rows[0].pickup",
         "providence-day:routes.pickups.rows[1].pickup",
+        "charlotte-catholic:routes.groups[0].rows[0].stops[1].time",
+        "charlotte-catholic:carpool.cells[2].value",
         "charlotte-country-day:routes.groups[0].rows[4].stops[1].time"
       ]
     },
@@ -128,6 +130,8 @@
       "at": [
         "providence-day:routes.pickups.rows[0].dropoffs[0]",
         "providence-day:routes.pickups.rows[1].dropoffs[0]",
+        "charlotte-catholic:routes.groups[1].rows[1].stops[2].time",
+        "charlotte-catholic:routes.groups[1].rows[6].stops[4].time",
         "charlotte-country-day:routes.groups[1].rows[3].stops[2].time",
         "charlotte-country-day:routes.groups[1].rows[4].stops[2].time"
       ]
@@ -146,6 +150,12 @@
         "providence-day:routes.pickups.rows[2].pickup",
         "charlotte-latin:routes.departures.groups[0].rows[4].mornings[0].time",
         "charlotte-latin:routes.departures.groups[0].rows[5].mornings[0].time",
+        "charlotte-catholic:routes.groups[0].rows[0].stops[2].time",
+        "charlotte-catholic:routes.groups[0].rows[1].stops[3].time",
+        "charlotte-catholic:routes.groups[0].rows[2].stops[1].time",
+        "charlotte-catholic:routes.groups[0].rows[4].stops[1].time",
+        "charlotte-catholic:routes.groups[0].rows[5].stops[3].time",
+        "charlotte-catholic:routes.groups[0].rows[7].stops[3].time",
         "charlotte-country-day:routes.groups[0].rows[2].stops[0].time"
       ]
     },
@@ -155,6 +165,11 @@
       "at": [
         "providence-day:routes.pickups.rows[2].dropoffs[0]",
         "providence-day:routes.pickups.rows[5].dropoffs[1]",
+        "charlotte-catholic:routes.groups[1].rows[0].stops[1].time",
+        "charlotte-catholic:routes.groups[1].rows[1].stops[1].time",
+        "charlotte-catholic:routes.groups[1].rows[2].stops[1].time",
+        "charlotte-catholic:routes.groups[1].rows[3].stops[1].time",
+        "charlotte-catholic:routes.groups[1].rows[6].stops[3].time",
         "charlotte-country-day:routes.groups[1].rows[0].stops[3].time"
       ]
     },
@@ -173,6 +188,7 @@
         "providence-day:routes.pickups.rows[4].pickup",
         "charlotte-latin:routes.departures.groups[0].rows[6].mornings[0].time",
         "charlotte-latin:routes.departures.groups[0].rows[7].mornings[0].time",
+        "charlotte-catholic:routes.groups[0].rows[8].stops[3].time",
         "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
       ]
     },
@@ -181,7 +197,8 @@
       "of": "f7b619f3",
       "at": [
         "providence-day:routes.pickups.rows[3].dropoffs[0]",
-        "providence-day:routes.pickups.rows[4].dropoffs[0]"
+        "providence-day:routes.pickups.rows[4].dropoffs[0]",
+        "charlotte-catholic:routes.groups[1].rows[5].stops[1].time"
       ]
     },
     {
@@ -218,6 +235,8 @@
       "at": [
         "providence-day:routes.pickups.rows[5].dropoffs[0]",
         "providence-day:routes.pickups.rows[8].dropoffs[0]",
+        "charlotte-catholic:routes.groups[1].rows[6].stops[2].time",
+        "charlotte-catholic:routes.groups[1].rows[8].stops[2].time",
         "charlotte-country-day:routes.groups[1].rows[1].stops[1].time",
         "charlotte-country-day:routes.groups[1].rows[2].stops[1].time",
         "charlotte-country-day:routes.groups[1].rows[3].stops[1].time",
@@ -637,7 +656,8 @@
       "t": "Depoze nan maten",
       "of": "4129b918",
       "at": [
-        "providence-day:carpool.cells[0].title"
+        "providence-day:carpool.cells[0].title",
+        "charlotte-catholic:carpool.cells[4].title"
       ]
     },
     {
@@ -812,6 +832,7 @@
       "at": [
         "providence-day:ask.headline",
         "charlotte-latin:ask.headline",
+        "charlotte-catholic:ask.headline",
         "charlotte-country-day:ask.headline",
         "cannon:ask.headline"
       ]
@@ -1037,6 +1058,7 @@
       "of": "08435fbc",
       "at": [
         "charlotte-latin:routes.departures.groups[0].rows[0].mornings[0].time",
+        "charlotte-catholic:routes.groups[0].rows[1].stops[1].time",
         "charlotte-country-day:routes.groups[0].rows[4].stops[0].time"
       ]
     },
@@ -1047,6 +1069,8 @@
         "charlotte-latin:routes.departures.groups[0].rows[1].mornings[0].time",
         "charlotte-latin:routes.departures.groups[0].rows[2].mornings[0].time",
         "charlotte-latin:routes.departures.groups[0].rows[3].mornings[0].time",
+        "charlotte-catholic:routes.groups[0].rows[3].stops[3].time",
+        "charlotte-catholic:routes.groups[0].rows[6].stops[3].time",
         "charlotte-country-day:routes.groups[0].rows[1].stops[0].time"
       ]
     },
@@ -1744,6 +1768,951 @@
       ]
     },
     {
+      "t": "Ki jan pou rive lekòl Charlotte Catholic: nèf bis mennen elèv yo lekòl epi tounen ak yo, nan Ballantyne, Matthews, Dilworth ak lès Charlotte. Elèv ki gen lisans kondwi ka achte yon pas pakin toutotan gen plas, elèv dènye ane yo an premye.",
+      "of": "af19e448",
+      "at": [
+        "charlotte-catholic:lead.strong"
+      ]
+    },
+    {
+      "t": "Se Mecklenburg Area Catholic Schools (MACS) ki jere bis yo, epi fanmi yo enskri nan pòtay li a. Pou 2026–27, enskripsyon te louvri 15 avril, epi te gen yon frè reta apre 15 me.",
+      "of": "6809eac7",
+      "at": [
+        "charlotte-catholic:lead.muted"
+      ]
+    },
+    {
+      "t": "bis pou ale lekòl ak tounen",
+      "of": "997877ab",
+      "at": [
+        "charlotte-catholic:stats[0].label"
+      ]
+    },
+    {
+      "t": "chak fè yon vwayaj maten ak yon vwayaj aprèmidi, ak yon lè pou chak arè",
+      "of": "68f38b45",
+      "at": [
+        "charlotte-catholic:stats[0].note"
+      ]
+    },
+    {
+      "t": "pasaje bis, ale-retou",
+      "of": "bfada07d",
+      "at": [
+        "charlotte-catholic:stats[1].label"
+      ]
+    },
+    {
+      "t": "pa timoun pou 2026–27, plis yon frè enskripsyon $75",
+      "of": "931a6a4b",
+      "at": [
+        "charlotte-catholic:stats[1].note"
+      ]
+    },
+    {
+      "t": "3:25 p.m.",
+      "of": "0af601bc",
+      "at": [
+        "charlotte-catholic:stats[2].value",
+        "charlotte-catholic:routes.groups[1].rows[0].stops[0].time",
+        "charlotte-catholic:routes.groups[1].rows[1].stops[0].time",
+        "charlotte-catholic:routes.groups[1].rows[2].stops[0].time",
+        "charlotte-catholic:routes.groups[1].rows[3].stops[0].time",
+        "charlotte-catholic:routes.groups[1].rows[4].stops[0].time",
+        "charlotte-catholic:routes.groups[1].rows[5].stops[0].time",
+        "charlotte-catholic:routes.groups[1].rows[7].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[0].stops[2].time"
+      ]
+    },
+    {
+      "t": "lè pifò bis yo kite lekòl la",
+      "of": "86292747",
+      "at": [
+        "charlotte-catholic:stats[2].label"
+      ]
+    },
+    {
+      "t": "7 sou 9; de lòt yo pati a 3:00 p.m.",
+      "of": "54ca9399",
+      "at": [
+        "charlotte-catholic:stats[2].note"
+      ]
+    },
+    {
+      "t": "pas pakin pou elèv",
+      "of": "48609f29",
+      "at": [
+        "charlotte-catholic:stats[3].label"
+      ]
+    },
+    {
+      "t": "pou 2026–27; elèv dènye ane yo achte an premye",
+      "of": "d7b60c62",
+      "at": [
+        "charlotte-catholic:stats[3].note"
+      ]
+    },
+    {
+      "t": "9 bis mennen elèv yo Charlotte Catholic epi tounen ak yo, ak yon lè pou chak arè. Sèt kite lekòl la a 3:25 p.m., epi de a 3:00 p.m.",
+      "of": "c430ac1c",
+      "at": [
+        "charlotte-catholic:routes.headline"
+      ]
+    },
+    {
+      "t": "Wout maten",
+      "of": "be147ebf",
+      "at": [
+        "charlotte-catholic:routes.groups[0].name",
+        "charlotte-country-day:routes.groups[0].name"
+      ]
+    },
+    {
+      "t": "Bis 21",
+      "of": "3223c7ee",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[0].name",
+        "charlotte-catholic:routes.groups[1].rows[0].name"
+      ]
+    },
+    {
+      "t": "6:53 a.m.",
+      "of": "234ab635",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[0].stops[0].time"
+      ]
+    },
+    {
+      "t": "Bis 9",
+      "of": "f0cd3a26",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[1].name",
+        "charlotte-catholic:routes.groups[1].rows[1].name"
+      ]
+    },
+    {
+      "t": "6:35 a.m.",
+      "of": "133fbbc1",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[1].stops[0].time",
+        "charlotte-catholic:routes.groups[0].rows[7].stops[0].time",
+        "charlotte-catholic:routes.groups[0].rows[8].stops[1].time"
+      ]
+    },
+    {
+      "t": "6:55 a.m.",
+      "of": "c1a2a18f",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[1].stops[2].time",
+        "charlotte-catholic:routes.groups[0].rows[4].stops[0].time",
+        "charlotte-catholic:routes.groups[0].rows[5].stops[2].time",
+        "charlotte-catholic:routes.groups[0].rows[7].stops[2].time",
+        "charlotte-catholic:routes.groups[0].rows[8].stops[2].time"
+      ]
+    },
+    {
+      "t": "Bis 11",
+      "of": "3a26131d",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[2].name",
+        "charlotte-catholic:routes.groups[1].rows[2].name"
+      ]
+    },
+    {
+      "t": "6:40 a.m.",
+      "of": "ca054be5",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[2].stops[0].time",
+        "charlotte-catholic:routes.groups[0].rows[5].stops[1].time",
+        "charlotte-catholic:routes.groups[0].rows[6].stops[1].time"
+      ]
+    },
+    {
+      "t": "Bis 5",
+      "of": "fccd4d0a",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[3].name",
+        "charlotte-catholic:routes.groups[1].rows[3].name"
+      ]
+    },
+    {
+      "t": "6:20 a.m.",
+      "of": "f108c29f",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[3].stops[0].time"
+      ]
+    },
+    {
+      "t": "6:32 a.m.",
+      "of": "ae0ebd3e",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[3].stops[1].time"
+      ]
+    },
+    {
+      "t": "6:50 a.m.",
+      "of": "f5697856",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[3].stops[2].time",
+        "charlotte-catholic:routes.groups[0].rows[6].stops[2].time",
+        "charlotte-catholic:late.entries[0].chip.when"
+      ]
+    },
+    {
+      "t": "Bis A-15",
+      "of": "4abbc8b7",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[4].name",
+        "charlotte-catholic:routes.groups[1].rows[4].name"
+      ]
+    },
+    {
+      "t": "Bis A-16",
+      "of": "4bbbca4a",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[5].name",
+        "charlotte-catholic:routes.groups[1].rows[5].name"
+      ]
+    },
+    {
+      "t": "6:30 a.m.",
+      "of": "77755ab0",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[5].stops[0].time",
+        "charlotte-catholic:routes.groups[0].rows[6].stops[0].time"
+      ]
+    },
+    {
+      "t": "Bis 8-A",
+      "of": "2bb99487",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[6].name",
+        "charlotte-catholic:routes.groups[1].rows[6].name"
+      ]
+    },
+    {
+      "t": "Bis 10",
+      "of": "3926118a",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[7].name",
+        "charlotte-catholic:routes.groups[1].rows[7].name"
+      ]
+    },
+    {
+      "t": "6:46 a.m.",
+      "of": "2e11ca3f",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[7].stops[1].time"
+      ]
+    },
+    {
+      "t": "Bis 3",
+      "of": "f6cd4398",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[8].name",
+        "charlotte-catholic:routes.groups[1].rows[8].name"
+      ]
+    },
+    {
+      "t": "6:15 a.m.",
+      "of": "ec434753",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[8].stops[0].time"
+      ]
+    },
+    {
+      "t": "Wout aprèmidi",
+      "of": "bd4efd87",
+      "at": [
+        "charlotte-catholic:routes.groups[1].name",
+        "charlotte-country-day:routes.groups[1].name"
+      ]
+    },
+    {
+      "t": "3:45 p.m.",
+      "of": "646e8902",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[0].stops[2].time",
+        "charlotte-catholic:routes.groups[1].rows[4].stops[1].time",
+        "charlotte-catholic:routes.groups[1].rows[5].stops[2].time",
+        "charlotte-catholic:routes.groups[1].rows[7].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[1].stops[2].time",
+        "charlotte-country-day:routes.groups[1].rows[2].stops[2].time",
+        "charlotte-country-day:routes.groups[1].rows[5].stops[2].time"
+      ]
+    },
+    {
+      "t": "4:05 p.m.",
+      "of": "8f14aae3",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[1].stops[3].time",
+        "charlotte-country-day:routes.groups[1].rows[3].stops[3].time"
+      ]
+    },
+    {
+      "t": "4:00 p.m.",
+      "of": "63525de2",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[3].stops[2].time",
+        "charlotte-catholic:routes.groups[1].rows[8].stops[3].time",
+        "charlotte-catholic:carpool.cells[3].value"
+      ]
+    },
+    {
+      "t": "4:25 p.m.",
+      "of": "192099d5",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[3].stops[3].time"
+      ]
+    },
+    {
+      "t": "3:52 p.m.",
+      "of": "3855592e",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[5].stops[3].time"
+      ]
+    },
+    {
+      "t": "3:00 p.m.",
+      "of": "436af2cf",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[6].stops[0].time",
+        "charlotte-catholic:routes.groups[1].rows[8].stops[0].time",
+        "charlotte-catholic:late.entries[1].chip.when",
+        "charlotte-country-day:routes.groups[1].rows[0].stops[0].time",
+        "cannon:stats[3].value",
+        "cannon:carpool.cells[2].value"
+      ]
+    },
+    {
+      "t": "3:07 p.m.",
+      "of": "38c54bb8",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[6].stops[1].time"
+      ]
+    },
+    {
+      "t": "3:55 p.m.",
+      "of": "0abdbd01",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[7].stops[2].time",
+        "charlotte-country-day:routes.groups[1].rows[1].stops[3].time"
+      ]
+    },
+    {
+      "t": "4:10 p.m.",
+      "of": "6f208825",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[7].stops[3].time"
+      ]
+    },
+    {
+      "t": "3:15 p.m.",
+      "of": "3333aba5",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[8].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[0].stops[1].time"
+      ]
+    },
+    {
+      "t": "Anpil nan bis sa yo sèvi Holy Trinity ak lòt kanpis MACS (Mecklenburg Area Catholic Schools) tou, kidonk isit la nou montre sèlman pati nan chak vwayaj yon elèv Charlotte Catholic fè. MACS te prepare orè sa a an mas 2026, anvan li te konnen ki moun ki t ap monte. Li te gen plan pou l fikse wout ak lè yo apre li fin konte pasaje yo, epi yon arè ka deplase al yon kote ki pi an sekirite toupre.",
+      "of": "241574e3",
+      "at": [
+        "charlotte-catholic:routes.note"
+      ]
+    },
+    {
+      "t": "Yon plas ale-retou koute $2,146.00 pa timoun pou 2026–27. Ti vwayaj ki soti Harris YMCA a koute mwens.",
+      "of": "a989095f",
+      "at": [
+        "charlotte-catholic:cost.headline"
+      ]
+    },
+    {
+      "t": "Pasaje ale-retou",
+      "of": "9d887c1b",
+      "at": [
+        "charlotte-catholic:cost.cells[0].title"
+      ]
+    },
+    {
+      "t": "Vwayaj maten ak aprèmidi pou yon timoun nan 2026–27.",
+      "of": "4d7e1bf7",
+      "at": [
+        "charlotte-catholic:cost.cells[0].text"
+      ]
+    },
+    {
+      "t": "Pasaje yon sèl sans",
+      "of": "ae246945",
+      "at": [
+        "charlotte-catholic:cost.cells[1].title"
+      ]
+    },
+    {
+      "t": "Vwayaj maten oswa aprèmidi pou yon timoun nan 2026–27.",
+      "of": "8a8b1b25",
+      "at": [
+        "charlotte-catholic:cost.cells[1].text"
+      ]
+    },
+    {
+      "t": "Harris YMCA, ale-retou",
+      "of": "9191b530",
+      "at": [
+        "charlotte-catholic:cost.cells[2].title"
+      ]
+    },
+    {
+      "t": "Toude vwayaj yo ant Harris YMCA ak lekòl la nan 2026–27.",
+      "of": "82101226",
+      "at": [
+        "charlotte-catholic:cost.cells[2].text"
+      ]
+    },
+    {
+      "t": "Harris YMCA, yon sèl sans",
+      "of": "b4ff982e",
+      "at": [
+        "charlotte-catholic:cost.cells[3].title"
+      ]
+    },
+    {
+      "t": "Maten sèlman oswa aprèmidi sèlman, nan 2026–27.",
+      "of": "273aa889",
+      "at": [
+        "charlotte-catholic:cost.cells[3].text"
+      ]
+    },
+    {
+      "t": "Frè enskripsyon",
+      "of": "129cc648",
+      "at": [
+        "charlotte-catholic:cost.cells[4].title"
+      ]
+    },
+    {
+      "t": "Li ajoute sou pri $2,146.00 ak $1,452.00 yo pou 2026–27, pou chak timoun. Yo pa ranbouse l.",
+      "of": "37026cd8",
+      "at": [
+        "charlotte-catholic:cost.cells[4].text"
+      ]
+    },
+    {
+      "t": "Frè pou enskripsyon an reta",
+      "of": "259d4122",
+      "at": [
+        "charlotte-catholic:cost.cells[5].title"
+      ]
+    },
+    {
+      "t": "Fòm nan mande yon frè reta apre 15 me 2026, men li pa di konbyen.",
+      "of": "ce421100",
+      "at": [
+        "charlotte-catholic:cost.cells[5].text"
+      ]
+    },
+    {
+      "t": "Konbyen frè reta a ye lè yon fanmi enskri pou bis la apre dat limit la?",
+      "of": "6e236efd",
+      "at": [
+        "charlotte-catholic:cost.cells[5].question"
+      ]
+    },
+    {
+      "t": "Plis pase yon timoun",
+      "of": "e2fbd031",
+      "at": [
+        "charlotte-catholic:cost.cells[6].title"
+      ]
+    },
+    {
+      "t": "Pri yo se pou chak timoun. Fòm nan pa bay yon pri ki pi ba pou yon dezyèm timoun.",
+      "of": "d661b870",
+      "at": [
+        "charlotte-catholic:cost.cells[6].text"
+      ]
+    },
+    {
+      "t": "Ki jan yo voye bòdwo a",
+      "of": "4bc940ee",
+      "at": [
+        "charlotte-catholic:cost.cells[7].title"
+      ]
+    },
+    {
+      "t": "Bis la se yon liy apa sou bòdwo ekolaj la, epi yo prelve l ansanm ak ekolaj la. Fanmi ki enskri apre faktirasyon an kòmanse an jen peye balans yo dwe a anvan lekòl louvri.",
+      "of": "40e65595",
+      "at": [
+        "charlotte-catholic:cost.cells[7].text"
+      ]
+    },
+    {
+      "t": "Èd pou ekolaj la pa kouvri frè bis yo.",
+      "of": "90d3b6bb",
+      "at": [
+        "charlotte-catholic:cost.note"
+      ]
+    },
+    {
+      "t": "Bis 8-A kanpe nan Harris YMCA lè l ap ale lekòl ak lè l ap tounen, epi ti vwayaj ant de kote yo gen pwòp pri pa l ki pi ba. Lekòl la pa bay okenn bis ta pou pwòp elèv li yo.",
+      "of": "9b50b6ed",
+      "at": [
+        "charlotte-catholic:late.headline"
+      ]
+    },
+    {
+      "t": "Soti Harris YMCA pou ale lekòl",
+      "of": "b7e906df",
+      "at": [
+        "charlotte-catholic:late.entries[0].title"
+      ]
+    },
+    {
+      "t": "Bis 8-A kanpe nan Harris YMCA epi li rive lekòl la a 7:05 a.m.",
+      "of": "83659483",
+      "at": [
+        "charlotte-catholic:late.entries[0].text"
+      ]
+    },
+    {
+      "t": "Soti lekòl pou ale Harris YMCA",
+      "of": "f2af6579",
+      "at": [
+        "charlotte-catholic:late.entries[1].title"
+      ]
+    },
+    {
+      "t": "Bis 8-A kite lekòl la epi li rive Harris YMCA a 3:07 p.m.",
+      "of": "76fb398a",
+      "at": [
+        "charlotte-catholic:late.entries[1].text"
+      ]
+    },
+    {
+      "t": "Fanmi yo enskri nan pòtay MACS (Mecklenburg Area Catholic Schools). Pou 2026–27, enskripsyon te louvri 15 avril, epi te gen yon frè reta apre 15 me.",
+      "of": "992a3a16",
+      "at": [
+        "charlotte-catholic:signup.headline"
+      ]
+    },
+    {
+      "t": "15 avril",
+      "of": "07ae9cdb",
+      "at": [
+        "charlotte-catholic:signup.entries[0].chip.when"
+      ]
+    },
+    {
+      "t": "Enskripsyon louvri",
+      "of": "57db52b9",
+      "at": [
+        "charlotte-catholic:signup.entries[0].title",
+        "charlotte-country-day:signup.entries[0].title"
+      ]
+    },
+    {
+      "t": "Pou 2026–27, elèv ki te deja nan lekòl la te ka enskri nan pòtay MACS la apati 15 avril 2026.",
+      "of": "6472de27",
+      "at": [
+        "charlotte-catholic:signup.entries[0].text"
+      ]
+    },
+    {
+      "t": "15 me",
+      "of": "3b28a9a4",
+      "at": [
+        "charlotte-catholic:signup.entries[1].chip.when"
+      ]
+    },
+    {
+      "t": "Dènye jou anvan frè reta a",
+      "of": "89321523",
+      "at": [
+        "charlotte-catholic:signup.entries[1].title"
+      ]
+    },
+    {
+      "t": "Fanmi ki te enskri apre 15 me 2026 te dwe yon frè reta pou 2026–27.",
+      "of": "a0b8e8db",
+      "at": [
+        "charlotte-catholic:signup.entries[1].text"
+      ]
+    },
+    {
+      "t": "10 out",
+      "of": "6a5c6afd",
+      "at": [
+        "charlotte-catholic:signup.entries[2].chip.when"
+      ]
+    },
+    {
+      "t": "Yo voye kat bis yo pa lapòs",
+      "of": "84031eca",
+      "at": [
+        "charlotte-catholic:signup.entries[2].title"
+      ]
+    },
+    {
+      "t": "Dat pou voye kat 2026–27 yo se te 10 out 2026. Elèv yo bezwen yon kat pou yo monte.",
+      "of": "3d1a4ec3",
+      "at": [
+        "charlotte-catholic:signup.entries[2].text"
+      ]
+    },
+    {
+      "t": "PLAS",
+      "of": "ca8d67a1",
+      "at": [
+        "charlotte-catholic:signup.entries[3].chip.word"
+      ]
+    },
+    {
+      "t": "Yon plas pa garanti",
+      "of": "c71f43a0",
+      "at": [
+        "charlotte-catholic:signup.entries[3].title"
+      ]
+    },
+    {
+      "t": "Lè yon elèv enskri nan yon lekòl MACS, sa pa garanti li yon plas nan bis la.",
+      "of": "f886f775",
+      "at": [
+        "charlotte-catholic:signup.entries[3].text"
+      ]
+    },
+    {
+      "t": "CHWAZI DAVANS",
+      "of": "d4cfc03d",
+      "at": [
+        "charlotte-catholic:signup.entries[4].chip.word"
+      ]
+    },
+    {
+      "t": "Yon sèl bis ak yon sèl plas",
+      "of": "1b6d2561",
+      "at": [
+        "charlotte-catholic:signup.entries[4].title"
+      ]
+    },
+    {
+      "t": "Chak elèv gen yon bis maten, yon bis aprèmidi ak yon plas yo ba li. Elèv yo pa gen dwa monte bis yon zanmi pou yo tounen lakay.",
+      "of": "53b38f32",
+      "at": [
+        "charlotte-catholic:signup.entries[4].text"
+      ]
+    },
+    {
+      "t": "RÈG",
+      "of": "3f846580",
+      "at": [
+        "charlotte-catholic:signup.entries[5].chip.word"
+      ]
+    },
+    {
+      "t": "Siyen règ bis yo",
+      "of": "123affaa",
+      "at": [
+        "charlotte-catholic:signup.entries[5].title"
+      ]
+    },
+    {
+      "t": "Ou remèt yon kopi règ bis yo ki siyen ansanm ak fòm enskripsyon an.",
+      "of": "b6f4f9b1",
+      "at": [
+        "charlotte-catholic:signup.entries[5].text"
+      ]
+    },
+    {
+      "t": "NAN ARÈ A",
+      "of": "fc4d2e19",
+      "at": [
+        "charlotte-catholic:signup.entries[6].chip.word"
+      ]
+    },
+    {
+      "t": "MACS pa sipèvize arè yo",
+      "of": "28f2f5ff",
+      "at": [
+        "charlotte-catholic:signup.entries[6].title"
+      ]
+    },
+    {
+      "t": "Paran yo dwe rete ak pitit yo jiskaske bis la rive, epi vin chèche yo san reta lè l tounen.",
+      "of": "89116d28",
+      "at": [
+        "charlotte-catholic:signup.entries[6].text"
+      ]
+    },
+    {
+      "t": "Premye klòch la sonnen a 7:35 a.m. epi jounen an fini a 2:35 p.m. Yon pas pakin pou elèv koute $90 pou 2026–27.",
+      "of": "43c0c21f",
+      "at": [
+        "charlotte-catholic:carpool.headline"
+      ]
+    },
+    {
+      "t": "Premye klòch",
+      "of": "732144a2",
+      "at": [
+        "charlotte-catholic:carpool.cells[0].title"
+      ]
+    },
+    {
+      "t": "7:35 a.m.",
+      "of": "105516da",
+      "at": [
+        "charlotte-catholic:carpool.cells[0].value",
+        "charlotte-country-day:routes.groups[0].rows[1].stops[2].time",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[3].time"
+      ]
+    },
+    {
+      "t": "Homeroom kòmanse a 7:40 a.m., epi apre lè sa a yo make elèv yo an reta.",
+      "of": "b5467169",
+      "at": [
+        "charlotte-catholic:carpool.cells[0].text"
+      ]
+    },
+    {
+      "t": "Fen jounen an",
+      "of": "ed434dc5",
+      "at": [
+        "charlotte-catholic:carpool.cells[1].title"
+      ]
+    },
+    {
+      "t": "2:35 p.m.",
+      "of": "a5195ab8",
+      "at": [
+        "charlotte-catholic:carpool.cells[1].value"
+      ]
+    },
+    {
+      "t": "Jou demi jounen, lekòl fini a 12:00 p.m.",
+      "of": "4462fe03",
+      "at": [
+        "charlotte-catholic:carpool.cells[1].text"
+      ]
+    },
+    {
+      "t": "Rive bonè",
+      "of": "baec0d01",
+      "at": [
+        "charlotte-catholic:carpool.cells[2].title"
+      ]
+    },
+    {
+      "t": "Se lè sa a kafeterya a sèvi manje maten epi Student Center louvri. Sekirite sou kanpis la depi 5:30 a.m.",
+      "of": "df8a1c90",
+      "at": [
+        "charlotte-catholic:carpool.cells[2].text"
+      ]
+    },
+    {
+      "t": "Apre lekòl",
+      "of": "203b34ff",
+      "at": [
+        "charlotte-catholic:carpool.cells[3].title"
+      ]
+    },
+    {
+      "t": "Student Center rete louvri jiska lè sa a lendi, mèkredi, jedi ak vandredi.",
+      "of": "cb61e4b4",
+      "at": [
+        "charlotte-catholic:carpool.cells[3].text"
+      ]
+    },
+    {
+      "t": "Machin yo antre sou Pineville-Matthews Road epi yo fè de liy. Elèv yo desann toupre chapèl la ak antre prensipal la.",
+      "of": "6374ee54",
+      "at": [
+        "charlotte-catholic:carpool.cells[4].text"
+      ]
+    },
+    {
+      "t": "Chèche elèv nan aprèmidi",
+      "of": "52b10ad5",
+      "at": [
+        "charlotte-catholic:carpool.cells[5].title"
+      ]
+    },
+    {
+      "t": "Machin yo fè liy sèlman sou bò dwat ale devan lekòl la. Yo soti dèyè estad la, sou Walsh Avenue.",
+      "of": "fe623952",
+      "at": [
+        "charlotte-catholic:carpool.cells[5].text"
+      ]
+    },
+    {
+      "t": "Ki kote pou w pa depoze elèv",
+      "of": "70349a6a",
+      "at": [
+        "charlotte-catholic:carpool.cells[6].title"
+      ]
+    },
+    {
+      "t": "Sèvi ak liy carpool yo sèlman. Lekòl la mande fanmi yo pou yo pa sèvi ak pakin a etaj la ni ak biznis ki toupre yo.",
+      "of": "8640b47f",
+      "at": [
+        "charlotte-catholic:carpool.cells[6].text"
+      ]
+    },
+    {
+      "t": "Pas pakin pou elèv",
+      "of": "f55313c9",
+      "at": [
+        "charlotte-catholic:carpool.cells[7].title"
+      ]
+    },
+    {
+      "t": "Pou 2026–27. Elèv dènye ane yo achte an premye, apre sa elèv twazyèm ane yo, epi elèv dizyèm klas yo, toutotan gen plas.",
+      "of": "1283b5b4",
+      "at": [
+        "charlotte-catholic:carpool.cells[7].text"
+      ]
+    },
+    {
+      "t": "Ki moun ki ka achte yon pas",
+      "of": "871a351f",
+      "at": [
+        "charlotte-catholic:carpool.cells[8].title"
+      ]
+    },
+    {
+      "t": "Elèv la bezwen yon lisans kondwi ki valab. Yon pèmi aprantisaj pa ase.",
+      "of": "6fd0be4e",
+      "at": [
+        "charlotte-catholic:carpool.cells[8].text"
+      ]
+    },
+    {
+      "t": "Pakin Deck B",
+      "of": "0da59c2e",
+      "at": [
+        "charlotte-catholic:carpool.cells[9].title"
+      ]
+    },
+    {
+      "t": "Elèv ki gen plas nan Deck B antre epi soti sou Walsh Avenue, epi yo dwe vire a goch lè y ap soti.",
+      "of": "f9772663",
+      "at": [
+        "charlotte-catholic:carpool.cells[9].text"
+      ]
+    },
+    {
+      "t": "Little Avenue",
+      "of": "67d87905",
+      "at": [
+        "charlotte-catholic:carpool.cells[10].title"
+      ]
+    },
+    {
+      "t": "An novanm 2026, lekòl la te avèti ke lapolis ap bay machin ki pakin nan zòn ki entèdi la yo kontravansyon.",
+      "of": "082a6d2b",
+      "at": [
+        "charlotte-catholic:carpool.cells[10].text"
+      ]
+    },
+    {
+      "t": "Èske gen yon bis ta oswa yon bis aktivite pou atlèt Charlotte Catholic yo? Fòm nan bay youn sèlman pou Holy Trinity.",
+      "of": "b80e611d",
+      "at": [
+        "charlotte-catholic:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "Èske elèv nou an ka pran bis 9 oswa bis A-16? Toude kanpe Charlotte Catholic, men orè a mete yo anba Holy Trinity.",
+      "of": "b8035347",
+      "at": [
+        "charlotte-catholic:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "Lekòl la fini a 2:35 p.m. epi pifò bis yo pati a 3:25 p.m. Ki kote pasaje yo tann, epi ki kote yo ale lè madi, lè Student Center pa louvri apre lekòl?",
+      "of": "2f01d04f",
+      "at": [
+        "charlotte-catholic:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "Ki lè yon nouvo fanmi ka enskri pou bis la? Ouvèti 15 avril la te pou elèv ki te deja nan lekòl la.",
+      "of": "bed05eb4",
+      "at": [
+        "charlotte-catholic:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "Èske lè bis yo nan orè mas 2026 la toujou bon?",
+      "of": "d5f2d91e",
+      "at": [
+        "charlotte-catholic:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "Ki kote egzakteman bis la kanpe nan chak kote?",
+      "of": "d115aefa",
+      "at": [
+        "charlotte-catholic:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "A ki lè bis yo sikile jou lekòl lage bonè?",
+      "of": "f40856e5",
+      "at": [
+        "charlotte-catholic:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "Ki jan fanmi yo aprann yon bis an reta, oswa move tan chanje orè a?",
+      "of": "84ef1656",
+      "at": [
+        "charlotte-catholic:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "Èske gen yon lis datant lè yon bis plen?",
+      "of": "b92064f4",
+      "at": [
+        "charlotte-catholic:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "Èske frè enskripsyon $75 la aplike pou vwayaj Harris YMCA a tou?",
+      "of": "5883e1e3",
+      "at": [
+        "charlotte-catholic:ask.questions[9]"
+      ]
+    },
+    {
+      "t": "Èske yon elèv nevyèm klas ka jwenn yon plas pakin? Paj Transportation la di elèv nevyèm klas ka aplike si gen plas, men fòm aplikasyon pakin nan site sèlman elèv dènye ane, twazyèm ane ak dizyèm klas.",
+      "of": "fe1b0c84",
+      "at": [
+        "charlotte-catholic:ask.questions[10]"
+      ]
+    },
+    {
+      "t": "Ki liy nou dwe kite lib lè lekòl lage? Paj Transportation la di liy goch la se “pou bis yo”, men kat sikilasyon an di li se “pou soti”.",
+      "of": "48ed6037",
+      "at": [
+        "charlotte-catholic:ask.questions[11]"
+      ]
+    },
+    {
+      "t": "Èske nòt pou vin chèche yon elèv bonè a dwe rive anvan 8:00 a.m., jan paj Daily Schedule la di l, oswa pa pita pase 9:00 a.m., jan manyèl la di l?",
+      "of": "845b22d3",
+      "at": [
+        "charlotte-catholic:ask.questions[12]"
+      ]
+    },
+    {
+      "t": "26 desanm 2026",
+      "of": "7e44e80c",
+      "at": [
+        "charlotte-catholic:ask.asOf"
+      ]
+    },
+    {
       "t": "Ki jan pou rive lekòl Charlotte Country Day: gen bis ki soti Myers Park, Charlotte Country Club ak Sugar Creek, epi yon navèt konekte kanpis Cannon ak Bissell. Yon bis ta pou aktivite pati a 5:15 p.m.",
       "of": "2f442a4e",
       "at": [
@@ -1822,13 +2791,6 @@
       ]
     },
     {
-      "t": "Wout maten",
-      "of": "be147ebf",
-      "at": [
-        "charlotte-country-day:routes.groups[0].name"
-      ]
-    },
-    {
       "t": "Wout #1",
       "of": "1a61085e",
       "at": [
@@ -1840,14 +2802,6 @@
       "of": "196106cb",
       "at": [
         "charlotte-country-day:routes.groups[0].rows[1].name"
-      ]
-    },
-    {
-      "t": "7:35 a.m.",
-      "of": "105516da",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[1].stops[2].time",
-        "charlotte-country-day:routes.groups[0].rows[4].stops[3].time"
       ]
     },
     {
@@ -1888,13 +2842,6 @@
       ]
     },
     {
-      "t": "Wout aprèmidi",
-      "of": "bd4efd87",
-      "at": [
-        "charlotte-country-day:routes.groups[1].name"
-      ]
-    },
-    {
       "t": "Wout #7",
       "of": "1c610b84",
       "at": [
@@ -1902,49 +2849,10 @@
       ]
     },
     {
-      "t": "3:00 p.m.",
-      "of": "436af2cf",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[0].stops[0].time",
-        "cannon:stats[3].value",
-        "cannon:carpool.cells[2].value"
-      ]
-    },
-    {
-      "t": "3:15 p.m.",
-      "of": "3333aba5",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[0].stops[1].time"
-      ]
-    },
-    {
-      "t": "3:25 p.m.",
-      "of": "0af601bc",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[0].stops[2].time"
-      ]
-    },
-    {
       "t": "Wout #8",
       "of": "1360fd59",
       "at": [
         "charlotte-country-day:routes.groups[1].rows[1].name"
-      ]
-    },
-    {
-      "t": "3:45 p.m.",
-      "of": "646e8902",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[1].stops[2].time",
-        "charlotte-country-day:routes.groups[1].rows[2].stops[2].time",
-        "charlotte-country-day:routes.groups[1].rows[5].stops[2].time"
-      ]
-    },
-    {
-      "t": "3:55 p.m.",
-      "of": "0abdbd01",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[1].stops[3].time"
       ]
     },
     {
@@ -1959,13 +2867,6 @@
       "of": "f4c0452a",
       "at": [
         "charlotte-country-day:routes.groups[1].rows[3].name"
-      ]
-    },
-    {
-      "t": "4:05 p.m.",
-      "of": "8f14aae3",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[3].stops[3].time"
       ]
     },
     {
@@ -2176,13 +3077,6 @@
       "of": "3ba7e226",
       "at": [
         "charlotte-country-day:signup.entries[0].chip.when"
-      ]
-    },
-    {
-      "t": "Enskripsyon louvri",
-      "of": "57db52b9",
-      "at": [
-        "charlotte-country-day:signup.entries[0].title"
       ]
     },
     {

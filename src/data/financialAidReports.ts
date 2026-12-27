@@ -2646,7 +2646,7 @@ const GASTON_DAY: FinancialAidReport = {
 
 const CHARLOTTE_CATHOLIC: FinancialAidReport = {
   title: 'Tuition & Financial Aid — Deep Dive Report',
-  meta: '2026–27 school year · figures as of 18 Aug 2026; fees, plans and aid dates 22 Nov 2026',
+  meta: '2026–27 school year · figures as of 18 Aug 2026; fees, plans and aid dates 22 Nov 2026; bus fares 26 Dec 2026',
   framing: [
     {
       icon: 'info',
@@ -2701,12 +2701,13 @@ const CHARLOTTE_CATHOLIC: FinancialAidReport = {
         { label: 'Books, technology and course fees', status: 'unpriced' },
         { label: 'Athletics participation and spirit-pack costs', status: 'unpriced' },
         { label: 'Band travel — the Dublin parade trip runs quadrennially', status: 'unpriced' },
+        { label: 'Bus service — $2,146.00 two-way or $1,452.00 one-way per child, plus a $75 registration fee (2026–27)', status: 'priced' },
       ],
       componentsNote:
         'The **capital fee is charged per family rather than per student**, so unlike the application and enrollment fees it does not scale with the number of children enrolled.',
       componentsAside:
-        'A first-year community-rate family with one student pays $21,562 + $1,995 + $120 + $150 = **$23,827**. That is before the FACTS plan fee, books, activities or athletics.',
-      source: 'discovermacs.org — [Tuition & Affordability](https://www.discovermacs.org/admissions/tuitionandaffordability); [2026-2027 Tuition and Fee Schedule](https://resources.finalsite.net/images/v1783870190/charlottecatholicorg/noikdbslslpxnkvxqrcc/2026-2027TuitionandFeeScheduleUPDATED.pdf) (PDF), retrieved 22 Nov 2026',
+        'A first-year community-rate family with one student pays $21,562 + $1,995 + $120 + $150 = **$23,827**. That is before the FACTS plan fee, the bus, books, activities or athletics.',
+      source: 'discovermacs.org — [Tuition & Affordability](https://www.discovermacs.org/admissions/tuitionandaffordability); [2026-2027 Tuition and Fee Schedule](https://resources.finalsite.net/images/v1783870190/charlottecatholicorg/noikdbslslpxnkvxqrcc/2026-2027TuitionandFeeScheduleUPDATED.pdf) (PDF), retrieved 22 Nov 2026; [Bus Registration 2026-2027](https://resources.finalsite.net/images/v1776092495/discovermacsorg/ulx7sto3xhhdrckbcwfn/BusPackage2026-27.pdf) (PDF), retrieved 26 Dec 2026',
     },
     {
       id: 'fa-engine',

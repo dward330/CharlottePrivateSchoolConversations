@@ -447,8 +447,8 @@ bus, signing up, and carpool, parking and student driving, then Ask the School. 
 #3 from `/research-area-ideas` on 2026-12-14, named by the user that day, and its design is
 the design project page *Transportation & Carpool Section*, approved on 2026-12-23.
 **Charlotte Country Day is the first school** (plan `transportccd`), **Cannon the second**
-(plan `transportcannon`), **Providence Day the third** (plan `transportpd`) and **Charlotte Latin the
-fourth** (plan `transportlatin`). The data lives in
+(plan `transportcannon`), **Providence Day the third** (plan `transportpd`), **Charlotte Latin the
+fourth** (plan `transportlatin`) and **Charlotte Catholic the fifth** (plan `transportcatholic`). The data lives in
 `src/data/transportation.ts` (registry `TRANSPORTATION_CARDS`, the types, the overlay loader)
 and one file per school in `src/data/transportation/<slug>.ts`; the cards render from
 `src/components/Transportation.tsx` on the Learning Support `ls-*` classes, `sg-fig` and
@@ -475,7 +475,8 @@ the departure board (`departures`), pickup points with times but no order as the
 route) when the card is wide enough, and **route lines** when it is not, with one "Your stop" picker. The card measures its own width
 (`src/lib/useRoutesLayout.ts`; the rules are in `src/data/transportationRoutes.ts`) and renders one
 at a time. Country Day gets the grid from 760px. A group with more than 10 columns, or with no
-single order its routes all follow (`columns: null`), uses lines at every width. A stop with no
+single order its routes all follow (`columns: null`), uses lines at every width, as Charlotte Catholic
+does. A bus shared with other schools is cut at this school's campus. A stop with no
 published time is a NOT STATED chip, never an estimate, and its route carries the question.
 
 **The departure board** (user, 2026-12-25, plan `transportlatin`, Charlotte Latin first) is for a school whose
@@ -1684,8 +1685,8 @@ a gate.
   links, and falls back to the full sweep on any render-code change; `-- --all` forces it.
 - **An RTL bidi check is a glyph-position check: `npm run audit:rtlpunct`** (needs
   `npm run build && npx vite preview`, plan `rtlpunct`). In fa and ar it measures where an
-  English abbreviation's period (`Jr.`, `p.m.`), the edge marks of a whole-English string
-  and an English quote's marks actually draw, and fails on any drawn on the wrong side. A
+  English abbreviation's period (`Jr.`, `p.m.`), the edge marks of a whole-English string,
+  an English quote's marks and the number in a label like `8-A` or `2-D` actually draw, and fails on any drawn on the wrong side. A
   finding is a render site that prints data text without `isolateFigures()`: route it
   through, never add a mark to data. Scoped like `audit:mobile`; `-- --all` forces the sweep.
 - **The browser audits run at their default scope unless render code changed** (user,

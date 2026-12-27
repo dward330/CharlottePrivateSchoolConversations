@@ -1,5 +1,5 @@
 # Providence Day School — Transportation & Carpool
-> Distilled from 1 source document(s) in `source-material/transportation/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-25.
+> Distilled from 1 source document(s) in `source-material/transportation/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-26.
 **Documents:** Official Site Research
 
 
@@ -158,7 +158,7 @@ From P4, an undated one-page PDF that is live on the school's own domain. No pag
 
 ## Stated two ways
 
-1. **South Park in the afternoon.** P1's table gives South Park "3:40 p.m."; P2 says "South Park (Morning Only, afternoon riders will use Carmel or Foxcroft)". No afternoon time is printed; Ask the School quotes both.
+1. **South Park in the afternoon.** P1's table gives South Park "3:40 p.m."; P2 says "South Park (Morning Only, afternoon riders will use Carmel or Foxcroft)". Both read 2026-12-25; P1 still gave 3:40 p.m. on 2026-12-26. The row stays ASK THE SCHOOL and its note gives both; the chart draws no afternoon time (user, 2026-12-26). Ask the School quotes both.
 2. **Is the South Park and Foxcroft route running?** P1: "We are still working to confirm sufficient interest from families to make this route a reality." P2 offers both stops to register for, with no such warning.
 3. **Who may ride the activity bus.** P1: "for students of all ages". P2 and P3: grades 6 to 12. The forms are the specific pages, so the card prints grades 6 to 12.
 4. **What a round-trip rider pays for the activity bus.** P3 says $450 "unless you are currently registered as a Round-Trip bus rider" and gives no other price.

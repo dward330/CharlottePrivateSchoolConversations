@@ -550,7 +550,8 @@ export const WIDE_TRANSPORTATION_CARDS: ReadonlySet<TransportationCardKey> = new
  * and the first with `places`, the service-area map (plan `servicemap`), Providence Day (plan
  * `transportpd`) the third and the first with `pickups`, the Day chart (plan
  * `daychart`), Charlotte Latin (plan `transportlatin`) the fourth and the first with
- * `departures`, the departure board. A school is ABSENT until researched, rather than present-and-empty, and with no source-material folder the section
+ * `departures`, the departure board, and Charlotte Catholic (plan `transportcatholic`) the
+ * fifth and the first with route lines at every width. A school is ABSENT until researched, rather than present-and-empty, and with no source-material folder the section
  * never renders on its page.
  */
 import {
@@ -562,6 +563,7 @@ import {
   type OverlayFile,
 } from '../lib/localizeData.ts'
 import { cannon } from './transportation/cannon.ts'
+import { charlotteCatholic } from './transportation/charlotte-catholic.ts'
 import { charlotteCountryDay } from './transportation/charlotte-country-day.ts'
 import { charlotteLatin } from './transportation/charlotte-latin.ts'
 import { providenceDay } from './transportation/providence-day.ts'
@@ -571,6 +573,7 @@ const PROGRAMS: Record<string, TransportationProgram> = {
   cannon,
   'providence-day': providenceDay,
   'charlotte-latin': charlotteLatin,
+  'charlotte-catholic': charlotteCatholic,
 }
 
 /* ---------------------------------------------------------- translations -- */

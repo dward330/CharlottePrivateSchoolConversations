@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "description": "Charlotte private-school research manifest. Topics x schools x documents.",
   "schools": [
     {
@@ -916,6 +916,11 @@
       "topic_slug": "transportation",
       "school_slug": "cannon",
       "doc_count": 2
+    },
+    {
+      "topic_slug": "transportation",
+      "school_slug": "charlotte-catholic",
+      "doc_count": 1
     },
     {
       "topic_slug": "transportation",
@@ -7222,6 +7227,16 @@
       "subtopic": "Place Locations",
       "source_file": "source-material/transportation/cannon/Cannon School - Transportation & Carpool - Place Locations.md",
       "note_file": ".claude/docs/transportation/cannon.md",
+      "type": "md"
+    },
+    {
+      "school_slug": "charlotte-catholic",
+      "school": "Charlotte Catholic High School",
+      "topic_slug": "transportation",
+      "topic": "Transportation & Carpool",
+      "subtopic": "Official Site Research",
+      "source_file": "source-material/transportation/charlotte-catholic/Charlotte Catholic - Transportation & Carpool - Official Site Research.md",
+      "note_file": ".claude/docs/transportation/charlotte-catholic.md",
       "type": "md"
     },
     {

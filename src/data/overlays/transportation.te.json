@@ -119,6 +119,8 @@
       "at": [
         "providence-day:routes.pickups.rows[0].pickup",
         "providence-day:routes.pickups.rows[1].pickup",
+        "charlotte-catholic:routes.groups[0].rows[0].stops[1].time",
+        "charlotte-catholic:carpool.cells[2].value",
         "charlotte-country-day:routes.groups[0].rows[4].stops[1].time"
       ]
     },
@@ -128,6 +130,8 @@
       "at": [
         "providence-day:routes.pickups.rows[0].dropoffs[0]",
         "providence-day:routes.pickups.rows[1].dropoffs[0]",
+        "charlotte-catholic:routes.groups[1].rows[1].stops[2].time",
+        "charlotte-catholic:routes.groups[1].rows[6].stops[4].time",
         "charlotte-country-day:routes.groups[1].rows[3].stops[2].time",
         "charlotte-country-day:routes.groups[1].rows[4].stops[2].time"
       ]
@@ -146,6 +150,12 @@
         "providence-day:routes.pickups.rows[2].pickup",
         "charlotte-latin:routes.departures.groups[0].rows[4].mornings[0].time",
         "charlotte-latin:routes.departures.groups[0].rows[5].mornings[0].time",
+        "charlotte-catholic:routes.groups[0].rows[0].stops[2].time",
+        "charlotte-catholic:routes.groups[0].rows[1].stops[3].time",
+        "charlotte-catholic:routes.groups[0].rows[2].stops[1].time",
+        "charlotte-catholic:routes.groups[0].rows[4].stops[1].time",
+        "charlotte-catholic:routes.groups[0].rows[5].stops[3].time",
+        "charlotte-catholic:routes.groups[0].rows[7].stops[3].time",
         "charlotte-country-day:routes.groups[0].rows[2].stops[0].time"
       ]
     },
@@ -155,6 +165,11 @@
       "at": [
         "providence-day:routes.pickups.rows[2].dropoffs[0]",
         "providence-day:routes.pickups.rows[5].dropoffs[1]",
+        "charlotte-catholic:routes.groups[1].rows[0].stops[1].time",
+        "charlotte-catholic:routes.groups[1].rows[1].stops[1].time",
+        "charlotte-catholic:routes.groups[1].rows[2].stops[1].time",
+        "charlotte-catholic:routes.groups[1].rows[3].stops[1].time",
+        "charlotte-catholic:routes.groups[1].rows[6].stops[3].time",
         "charlotte-country-day:routes.groups[1].rows[0].stops[3].time"
       ]
     },
@@ -173,6 +188,7 @@
         "providence-day:routes.pickups.rows[4].pickup",
         "charlotte-latin:routes.departures.groups[0].rows[6].mornings[0].time",
         "charlotte-latin:routes.departures.groups[0].rows[7].mornings[0].time",
+        "charlotte-catholic:routes.groups[0].rows[8].stops[3].time",
         "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
       ]
     },
@@ -181,7 +197,8 @@
       "of": "f7b619f3",
       "at": [
         "providence-day:routes.pickups.rows[3].dropoffs[0]",
-        "providence-day:routes.pickups.rows[4].dropoffs[0]"
+        "providence-day:routes.pickups.rows[4].dropoffs[0]",
+        "charlotte-catholic:routes.groups[1].rows[5].stops[1].time"
       ]
     },
     {
@@ -218,6 +235,8 @@
       "at": [
         "providence-day:routes.pickups.rows[5].dropoffs[0]",
         "providence-day:routes.pickups.rows[8].dropoffs[0]",
+        "charlotte-catholic:routes.groups[1].rows[6].stops[2].time",
+        "charlotte-catholic:routes.groups[1].rows[8].stops[2].time",
         "charlotte-country-day:routes.groups[1].rows[1].stops[1].time",
         "charlotte-country-day:routes.groups[1].rows[2].stops[1].time",
         "charlotte-country-day:routes.groups[1].rows[3].stops[1].time",
@@ -637,7 +656,8 @@
       "t": "ఉదయం దింపడం",
       "of": "4129b918",
       "at": [
-        "providence-day:carpool.cells[0].title"
+        "providence-day:carpool.cells[0].title",
+        "charlotte-catholic:carpool.cells[4].title"
       ]
     },
     {
@@ -812,6 +832,7 @@
       "at": [
         "providence-day:ask.headline",
         "charlotte-latin:ask.headline",
+        "charlotte-catholic:ask.headline",
         "charlotte-country-day:ask.headline",
         "cannon:ask.headline"
       ]
@@ -1037,6 +1058,7 @@
       "of": "08435fbc",
       "at": [
         "charlotte-latin:routes.departures.groups[0].rows[0].mornings[0].time",
+        "charlotte-catholic:routes.groups[0].rows[1].stops[1].time",
         "charlotte-country-day:routes.groups[0].rows[4].stops[0].time"
       ]
     },
@@ -1047,6 +1069,8 @@
         "charlotte-latin:routes.departures.groups[0].rows[1].mornings[0].time",
         "charlotte-latin:routes.departures.groups[0].rows[2].mornings[0].time",
         "charlotte-latin:routes.departures.groups[0].rows[3].mornings[0].time",
+        "charlotte-catholic:routes.groups[0].rows[3].stops[3].time",
+        "charlotte-catholic:routes.groups[0].rows[6].stops[3].time",
         "charlotte-country-day:routes.groups[0].rows[1].stops[0].time"
       ]
     },
@@ -1744,6 +1768,951 @@
       ]
     },
     {
+      "t": "Charlotte Catholicకు చేరుకోవడం: తొమ్మిది బస్సులు విద్యార్థులను పాఠశాలకు తీసుకువచ్చి తిరిగి తీసుకెళ్తాయి, Ballantyne, Matthews, Dilworth, తూర్పు Charlotte ప్రాంతాల్లో నడుస్తాయి. డ్రైవింగ్ లైసెన్స్ ఉన్న విద్యార్థులు స్థలాలు ఉన్నంత వరకు పార్కింగ్ పాస్ కొనుక్కోవచ్చు, ముందు చివరి సంవత్సరం విద్యార్థులకు అవకాశం.",
+      "of": "af19e448",
+      "at": [
+        "charlotte-catholic:lead.strong"
+      ]
+    },
+    {
+      "t": "బస్సులను Mecklenburg Area Catholic Schools (MACS) నడుపుతుంది, కుటుంబాలు దాని పోర్టల్‌లో నమోదు చేసుకుంటాయి. 2026–27కు నమోదు ఏప్రిల్ 15న మొదలైంది, మే 15 తర్వాత ఆలస్య రుసుము వర్తించింది.",
+      "of": "6809eac7",
+      "at": [
+        "charlotte-catholic:lead.muted"
+      ]
+    },
+    {
+      "t": "పాఠశాలకు వచ్చి వెళ్లే బస్సులు",
+      "of": "997877ab",
+      "at": [
+        "charlotte-catholic:stats[0].label"
+      ]
+    },
+    {
+      "t": "ప్రతి బస్సు ఉదయం, మధ్యాహ్నం నడుస్తుంది, ప్రతి స్టాప్‌కు సమయం ఉంది",
+      "of": "68f38b45",
+      "at": [
+        "charlotte-catholic:stats[0].note"
+      ]
+    },
+    {
+      "t": "బస్సు ప్రయాణికుడు, రాను పోను",
+      "of": "bfada07d",
+      "at": [
+        "charlotte-catholic:stats[1].label"
+      ]
+    },
+    {
+      "t": "2026–27కు ఒక్కో బిడ్డకు, దానికి తోడు $75 నమోదు రుసుము",
+      "of": "931a6a4b",
+      "at": [
+        "charlotte-catholic:stats[1].note"
+      ]
+    },
+    {
+      "t": "3:25 p.m.",
+      "of": "0af601bc",
+      "at": [
+        "charlotte-catholic:stats[2].value",
+        "charlotte-catholic:routes.groups[1].rows[0].stops[0].time",
+        "charlotte-catholic:routes.groups[1].rows[1].stops[0].time",
+        "charlotte-catholic:routes.groups[1].rows[2].stops[0].time",
+        "charlotte-catholic:routes.groups[1].rows[3].stops[0].time",
+        "charlotte-catholic:routes.groups[1].rows[4].stops[0].time",
+        "charlotte-catholic:routes.groups[1].rows[5].stops[0].time",
+        "charlotte-catholic:routes.groups[1].rows[7].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[0].stops[2].time"
+      ]
+    },
+    {
+      "t": "చాలా బస్సులు పాఠశాల నుంచి బయలుదేరే సమయం",
+      "of": "86292747",
+      "at": [
+        "charlotte-catholic:stats[2].label"
+      ]
+    },
+    {
+      "t": "9లో 7; మిగిలిన రెండు 3:00 p.m.కు బయలుదేరతాయి",
+      "of": "54ca9399",
+      "at": [
+        "charlotte-catholic:stats[2].note"
+      ]
+    },
+    {
+      "t": "విద్యార్థి పార్కింగ్ పాస్",
+      "of": "48609f29",
+      "at": [
+        "charlotte-catholic:stats[3].label"
+      ]
+    },
+    {
+      "t": "2026–27కు; చివరి సంవత్సరం విద్యార్థులు ముందు కొంటారు",
+      "of": "d7b60c62",
+      "at": [
+        "charlotte-catholic:stats[3].note"
+      ]
+    },
+    {
+      "t": "9 బస్సులు విద్యార్థులను Charlotte Catholicకు తీసుకువచ్చి తిరిగి తీసుకెళ్తాయి, ప్రతి స్టాప్‌కు సమయం ఉంది. ఏడు బస్సులు 3:25 p.m.కు, రెండు 3:00 p.m.కు పాఠశాల నుంచి బయలుదేరతాయి.",
+      "of": "c430ac1c",
+      "at": [
+        "charlotte-catholic:routes.headline"
+      ]
+    },
+    {
+      "t": "ఉదయపు రూట్లు",
+      "of": "be147ebf",
+      "at": [
+        "charlotte-catholic:routes.groups[0].name",
+        "charlotte-country-day:routes.groups[0].name"
+      ]
+    },
+    {
+      "t": "బస్సు 21",
+      "of": "3223c7ee",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[0].name",
+        "charlotte-catholic:routes.groups[1].rows[0].name"
+      ]
+    },
+    {
+      "t": "6:53 a.m.",
+      "of": "234ab635",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[0].stops[0].time"
+      ]
+    },
+    {
+      "t": "బస్సు 9",
+      "of": "f0cd3a26",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[1].name",
+        "charlotte-catholic:routes.groups[1].rows[1].name"
+      ]
+    },
+    {
+      "t": "6:35 a.m.",
+      "of": "133fbbc1",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[1].stops[0].time",
+        "charlotte-catholic:routes.groups[0].rows[7].stops[0].time",
+        "charlotte-catholic:routes.groups[0].rows[8].stops[1].time"
+      ]
+    },
+    {
+      "t": "6:55 a.m.",
+      "of": "c1a2a18f",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[1].stops[2].time",
+        "charlotte-catholic:routes.groups[0].rows[4].stops[0].time",
+        "charlotte-catholic:routes.groups[0].rows[5].stops[2].time",
+        "charlotte-catholic:routes.groups[0].rows[7].stops[2].time",
+        "charlotte-catholic:routes.groups[0].rows[8].stops[2].time"
+      ]
+    },
+    {
+      "t": "బస్సు 11",
+      "of": "3a26131d",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[2].name",
+        "charlotte-catholic:routes.groups[1].rows[2].name"
+      ]
+    },
+    {
+      "t": "6:40 a.m.",
+      "of": "ca054be5",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[2].stops[0].time",
+        "charlotte-catholic:routes.groups[0].rows[5].stops[1].time",
+        "charlotte-catholic:routes.groups[0].rows[6].stops[1].time"
+      ]
+    },
+    {
+      "t": "బస్సు 5",
+      "of": "fccd4d0a",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[3].name",
+        "charlotte-catholic:routes.groups[1].rows[3].name"
+      ]
+    },
+    {
+      "t": "6:20 a.m.",
+      "of": "f108c29f",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[3].stops[0].time"
+      ]
+    },
+    {
+      "t": "6:32 a.m.",
+      "of": "ae0ebd3e",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[3].stops[1].time"
+      ]
+    },
+    {
+      "t": "6:50 a.m.",
+      "of": "f5697856",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[3].stops[2].time",
+        "charlotte-catholic:routes.groups[0].rows[6].stops[2].time",
+        "charlotte-catholic:late.entries[0].chip.when"
+      ]
+    },
+    {
+      "t": "బస్సు A-15",
+      "of": "4abbc8b7",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[4].name",
+        "charlotte-catholic:routes.groups[1].rows[4].name"
+      ]
+    },
+    {
+      "t": "బస్సు A-16",
+      "of": "4bbbca4a",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[5].name",
+        "charlotte-catholic:routes.groups[1].rows[5].name"
+      ]
+    },
+    {
+      "t": "6:30 a.m.",
+      "of": "77755ab0",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[5].stops[0].time",
+        "charlotte-catholic:routes.groups[0].rows[6].stops[0].time"
+      ]
+    },
+    {
+      "t": "బస్సు 8-A",
+      "of": "2bb99487",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[6].name",
+        "charlotte-catholic:routes.groups[1].rows[6].name"
+      ]
+    },
+    {
+      "t": "బస్సు 10",
+      "of": "3926118a",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[7].name",
+        "charlotte-catholic:routes.groups[1].rows[7].name"
+      ]
+    },
+    {
+      "t": "6:46 a.m.",
+      "of": "2e11ca3f",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[7].stops[1].time"
+      ]
+    },
+    {
+      "t": "బస్సు 3",
+      "of": "f6cd4398",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[8].name",
+        "charlotte-catholic:routes.groups[1].rows[8].name"
+      ]
+    },
+    {
+      "t": "6:15 a.m.",
+      "of": "ec434753",
+      "at": [
+        "charlotte-catholic:routes.groups[0].rows[8].stops[0].time"
+      ]
+    },
+    {
+      "t": "మధ్యాహ్నపు రూట్లు",
+      "of": "bd4efd87",
+      "at": [
+        "charlotte-catholic:routes.groups[1].name",
+        "charlotte-country-day:routes.groups[1].name"
+      ]
+    },
+    {
+      "t": "3:45 p.m.",
+      "of": "646e8902",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[0].stops[2].time",
+        "charlotte-catholic:routes.groups[1].rows[4].stops[1].time",
+        "charlotte-catholic:routes.groups[1].rows[5].stops[2].time",
+        "charlotte-catholic:routes.groups[1].rows[7].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[1].stops[2].time",
+        "charlotte-country-day:routes.groups[1].rows[2].stops[2].time",
+        "charlotte-country-day:routes.groups[1].rows[5].stops[2].time"
+      ]
+    },
+    {
+      "t": "4:05 p.m.",
+      "of": "8f14aae3",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[1].stops[3].time",
+        "charlotte-country-day:routes.groups[1].rows[3].stops[3].time"
+      ]
+    },
+    {
+      "t": "4:00 p.m.",
+      "of": "63525de2",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[3].stops[2].time",
+        "charlotte-catholic:routes.groups[1].rows[8].stops[3].time",
+        "charlotte-catholic:carpool.cells[3].value"
+      ]
+    },
+    {
+      "t": "4:25 p.m.",
+      "of": "192099d5",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[3].stops[3].time"
+      ]
+    },
+    {
+      "t": "3:52 p.m.",
+      "of": "3855592e",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[5].stops[3].time"
+      ]
+    },
+    {
+      "t": "3:00 p.m.",
+      "of": "436af2cf",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[6].stops[0].time",
+        "charlotte-catholic:routes.groups[1].rows[8].stops[0].time",
+        "charlotte-catholic:late.entries[1].chip.when",
+        "charlotte-country-day:routes.groups[1].rows[0].stops[0].time",
+        "cannon:stats[3].value",
+        "cannon:carpool.cells[2].value"
+      ]
+    },
+    {
+      "t": "3:07 p.m.",
+      "of": "38c54bb8",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[6].stops[1].time"
+      ]
+    },
+    {
+      "t": "3:55 p.m.",
+      "of": "0abdbd01",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[7].stops[2].time",
+        "charlotte-country-day:routes.groups[1].rows[1].stops[3].time"
+      ]
+    },
+    {
+      "t": "4:10 p.m.",
+      "of": "6f208825",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[7].stops[3].time"
+      ]
+    },
+    {
+      "t": "3:15 p.m.",
+      "of": "3333aba5",
+      "at": [
+        "charlotte-catholic:routes.groups[1].rows[8].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[0].stops[1].time"
+      ]
+    },
+    {
+      "t": "ఈ బస్సుల్లో చాలా Holy Trinityకి, ఇతర MACS (Mecklenburg Area Catholic Schools) క్యాంపస్‌లకు కూడా వెళ్తాయి, కాబట్టి ఇక్కడ ప్రతి ప్రయాణంలో Charlotte Catholic విద్యార్థి ప్రయాణించే భాగం మాత్రమే ఉంది. ఎవరు ప్రయాణిస్తారో తెలియక ముందే, మార్చి 2026లో MACS ఈ షెడ్యూల్‌ను తయారుచేసింది. ప్రయాణికుల సంఖ్య తెలిశాక రూట్లు, సమయాలు ఖరారు చేయాలనుకుంది, ఏదైనా స్టాప్ దగ్గర్లోని మరింత సురక్షితమైన చోటుకు మారవచ్చు.",
+      "of": "241574e3",
+      "at": [
+        "charlotte-catholic:routes.note"
+      ]
+    },
+    {
+      "t": "2026–27లో రాను పోను సీటు ఒక్కో బిడ్డకు $2,146.00. Harris YMCA నుంచి చిన్న ప్రయాణానికి ఖర్చు తక్కువ.",
+      "of": "a989095f",
+      "at": [
+        "charlotte-catholic:cost.headline"
+      ]
+    },
+    {
+      "t": "రాను పోను ప్రయాణికుడు",
+      "of": "9d887c1b",
+      "at": [
+        "charlotte-catholic:cost.cells[0].title"
+      ]
+    },
+    {
+      "t": "2026–27లో ఒక బిడ్డకు ఉదయం, మధ్యాహ్నం ప్రయాణాలు.",
+      "of": "4d7e1bf7",
+      "at": [
+        "charlotte-catholic:cost.cells[0].text"
+      ]
+    },
+    {
+      "t": "ఒక వైపు ప్రయాణికుడు",
+      "of": "ae246945",
+      "at": [
+        "charlotte-catholic:cost.cells[1].title"
+      ]
+    },
+    {
+      "t": "2026–27లో ఒక బిడ్డకు ఉదయం లేదా మధ్యాహ్నం ప్రయాణాలు.",
+      "of": "8a8b1b25",
+      "at": [
+        "charlotte-catholic:cost.cells[1].text"
+      ]
+    },
+    {
+      "t": "Harris YMCA, రాను పోను",
+      "of": "9191b530",
+      "at": [
+        "charlotte-catholic:cost.cells[2].title"
+      ]
+    },
+    {
+      "t": "2026–27లో Harris YMCA, పాఠశాల మధ్య రెండు ప్రయాణాలు.",
+      "of": "82101226",
+      "at": [
+        "charlotte-catholic:cost.cells[2].text"
+      ]
+    },
+    {
+      "t": "Harris YMCA, ఒక వైపు",
+      "of": "b4ff982e",
+      "at": [
+        "charlotte-catholic:cost.cells[3].title"
+      ]
+    },
+    {
+      "t": "ఉదయం లేదా మధ్యాహ్నం మాత్రమే, 2026–27లో.",
+      "of": "273aa889",
+      "at": [
+        "charlotte-catholic:cost.cells[3].text"
+      ]
+    },
+    {
+      "t": "నమోదు రుసుము",
+      "of": "129cc648",
+      "at": [
+        "charlotte-catholic:cost.cells[4].title"
+      ]
+    },
+    {
+      "t": "2026–27కు $2,146.00, $1,452.00 ఛార్జీలకు ఒక్కో బిడ్డకు ఇది అదనం. దీన్ని తిరిగి ఇవ్వరు.",
+      "of": "37026cd8",
+      "at": [
+        "charlotte-catholic:cost.cells[4].text"
+      ]
+    },
+    {
+      "t": "ఆలస్య నమోదు రుసుము",
+      "of": "259d4122",
+      "at": [
+        "charlotte-catholic:cost.cells[5].title"
+      ]
+    },
+    {
+      "t": "మే 15, 2026 తర్వాత ఆలస్య రుసుము ఉంటుందని ఫారం చెబుతుంది, కానీ ఎంతో చెప్పదు.",
+      "of": "ce421100",
+      "at": [
+        "charlotte-catholic:cost.cells[5].text"
+      ]
+    },
+    {
+      "t": "గడువు తర్వాత బస్సు కోసం నమోదు చేసుకుంటే ఆలస్య రుసుము ఎంత?",
+      "of": "6e236efd",
+      "at": [
+        "charlotte-catholic:cost.cells[5].question"
+      ]
+    },
+    {
+      "t": "ఒకరి కంటే ఎక్కువ పిల్లలు",
+      "of": "e2fbd031",
+      "at": [
+        "charlotte-catholic:cost.cells[6].title"
+      ]
+    },
+    {
+      "t": "ఛార్జీలు ఒక్కో బిడ్డకు. రెండో బిడ్డకు తక్కువ ధర ఉన్నట్లు ఫారంలో లేదు.",
+      "of": "d661b870",
+      "at": [
+        "charlotte-catholic:cost.cells[6].text"
+      ]
+    },
+    {
+      "t": "బిల్లు ఎలా వేస్తారు",
+      "of": "4bc940ee",
+      "at": [
+        "charlotte-catholic:cost.cells[7].title"
+      ]
+    },
+    {
+      "t": "ట్యూషన్ స్టేట్‌మెంట్‌లో బస్సు వేరే పంక్తిగా ఉంటుంది, ట్యూషన్‌తో పాటే బ్యాంకు నుంచి తీసుకుంటారు. జూన్‌లో బిల్లింగ్ మొదలైన తర్వాత నమోదు చేసుకునే కుటుంబాలు పాఠశాల మొదలయ్యే ముందు బకాయి చెల్లిస్తాయి.",
+      "of": "40e65595",
+      "at": [
+        "charlotte-catholic:cost.cells[7].text"
+      ]
+    },
+    {
+      "t": "ట్యూషన్ సహాయం బస్సు రుసుములకు వర్తించదు.",
+      "of": "90d3b6bb",
+      "at": [
+        "charlotte-catholic:cost.note"
+      ]
+    },
+    {
+      "t": "పాఠశాలకు వెళ్లేటప్పుడు, తిరిగి వచ్చేటప్పుడు బస్సు 8-A Harris YMCA వద్ద ఆగుతుంది, ఈ రెండింటి మధ్య చిన్న ప్రయాణానికి వేరే తక్కువ ఛార్జీ ఉంది. తన విద్యార్థుల కోసం ఆలస్యపు బస్సు ఉన్నట్లు పాఠశాల చెప్పలేదు.",
+      "of": "9b50b6ed",
+      "at": [
+        "charlotte-catholic:late.headline"
+      ]
+    },
+    {
+      "t": "Harris YMCA నుంచి పాఠశాలకు",
+      "of": "b7e906df",
+      "at": [
+        "charlotte-catholic:late.entries[0].title"
+      ]
+    },
+    {
+      "t": "బస్సు 8-A Harris YMCA వద్ద ఆగి 7:05 a.m.కు పాఠశాలకు చేరుతుంది.",
+      "of": "83659483",
+      "at": [
+        "charlotte-catholic:late.entries[0].text"
+      ]
+    },
+    {
+      "t": "పాఠశాల నుంచి Harris YMCAకు",
+      "of": "f2af6579",
+      "at": [
+        "charlotte-catholic:late.entries[1].title"
+      ]
+    },
+    {
+      "t": "బస్సు 8-A పాఠశాల నుంచి బయలుదేరి 3:07 p.m.కు Harris YMCAకు చేరుతుంది.",
+      "of": "76fb398a",
+      "at": [
+        "charlotte-catholic:late.entries[1].text"
+      ]
+    },
+    {
+      "t": "కుటుంబాలు MACS (Mecklenburg Area Catholic Schools) పోర్టల్‌లో నమోదు చేసుకుంటాయి. 2026–27కు నమోదు ఏప్రిల్ 15న మొదలైంది, మే 15 తర్వాత ఆలస్య రుసుము వర్తించింది.",
+      "of": "992a3a16",
+      "at": [
+        "charlotte-catholic:signup.headline"
+      ]
+    },
+    {
+      "t": "ఏప్రిల్ 15",
+      "of": "07ae9cdb",
+      "at": [
+        "charlotte-catholic:signup.entries[0].chip.when"
+      ]
+    },
+    {
+      "t": "నమోదు మొదలవుతుంది",
+      "of": "57db52b9",
+      "at": [
+        "charlotte-catholic:signup.entries[0].title",
+        "charlotte-country-day:signup.entries[0].title"
+      ]
+    },
+    {
+      "t": "2026–27కు ప్రస్తుత విద్యార్థులు ఏప్రిల్ 15, 2026 నుంచి MACS పోర్టల్‌లో నమోదు చేసుకోగలిగారు.",
+      "of": "6472de27",
+      "at": [
+        "charlotte-catholic:signup.entries[0].text"
+      ]
+    },
+    {
+      "t": "మే 15",
+      "of": "3b28a9a4",
+      "at": [
+        "charlotte-catholic:signup.entries[1].chip.when"
+      ]
+    },
+    {
+      "t": "ఆలస్య రుసుముకు ముందు చివరి రోజు",
+      "of": "89321523",
+      "at": [
+        "charlotte-catholic:signup.entries[1].title"
+      ]
+    },
+    {
+      "t": "మే 15, 2026 తర్వాత నమోదు చేసుకున్న కుటుంబాలు 2026–27కు ఆలస్య రుసుము చెల్లించాల్సి వచ్చింది.",
+      "of": "a0b8e8db",
+      "at": [
+        "charlotte-catholic:signup.entries[1].text"
+      ]
+    },
+    {
+      "t": "ఆగస్టు 10",
+      "of": "6a5c6afd",
+      "at": [
+        "charlotte-catholic:signup.entries[2].chip.when"
+      ]
+    },
+    {
+      "t": "బస్సు పాస్‌లు పోస్టులో పంపుతారు",
+      "of": "84031eca",
+      "at": [
+        "charlotte-catholic:signup.entries[2].title"
+      ]
+    },
+    {
+      "t": "2026–27 పాస్‌లను పోస్టు చేసే తేదీ ఆగస్టు 10, 2026. బస్సు ఎక్కడానికి విద్యార్థులకు పాస్ కావాలి.",
+      "of": "3d1a4ec3",
+      "at": [
+        "charlotte-catholic:signup.entries[2].text"
+      ]
+    },
+    {
+      "t": "సీట్లు",
+      "of": "ca8d67a1",
+      "at": [
+        "charlotte-catholic:signup.entries[3].chip.word"
+      ]
+    },
+    {
+      "t": "సీటుకు హామీ లేదు",
+      "of": "c71f43a0",
+      "at": [
+        "charlotte-catholic:signup.entries[3].title"
+      ]
+    },
+    {
+      "t": "MACS పాఠశాలలో చేరినంత మాత్రాన బస్సులో సీటుకు హామీ ఉండదు.",
+      "of": "f886f775",
+      "at": [
+        "charlotte-catholic:signup.entries[3].text"
+      ]
+    },
+    {
+      "t": "కేటాయింపు",
+      "of": "d4cfc03d",
+      "at": [
+        "charlotte-catholic:signup.entries[4].chip.word"
+      ]
+    },
+    {
+      "t": "ఒక బస్సు, ఒక సీటు",
+      "of": "1b6d2561",
+      "at": [
+        "charlotte-catholic:signup.entries[4].title"
+      ]
+    },
+    {
+      "t": "ప్రతి విద్యార్థికి ఉదయపు బస్సు, మధ్యాహ్నపు బస్సు, ఒక సీటు కేటాయిస్తారు. విద్యార్థులు స్నేహితుడితో కలిసి వారి బస్సులో ఇంటికి వెళ్లకూడదు.",
+      "of": "53b38f32",
+      "at": [
+        "charlotte-catholic:signup.entries[4].text"
+      ]
+    },
+    {
+      "t": "నియమాలు",
+      "of": "3f846580",
+      "at": [
+        "charlotte-catholic:signup.entries[5].chip.word"
+      ]
+    },
+    {
+      "t": "బస్సు నియమాలపై సంతకం చేయండి",
+      "of": "123affaa",
+      "at": [
+        "charlotte-catholic:signup.entries[5].title"
+      ]
+    },
+    {
+      "t": "సంతకం చేసిన బస్సు నియమాల ప్రతిని నమోదు ఫారంతో పాటు తిరిగి ఇవ్వాలి.",
+      "of": "b6f4f9b1",
+      "at": [
+        "charlotte-catholic:signup.entries[5].text"
+      ]
+    },
+    {
+      "t": "స్టాప్ వద్ద",
+      "of": "fc4d2e19",
+      "at": [
+        "charlotte-catholic:signup.entries[6].chip.word"
+      ]
+    },
+    {
+      "t": "స్టాప్‌లను MACS పర్యవేక్షించదు",
+      "of": "28f2f5ff",
+      "at": [
+        "charlotte-catholic:signup.entries[6].title"
+      ]
+    },
+    {
+      "t": "బస్సు వచ్చే వరకు తల్లిదండ్రులు పిల్లలతో ఉండాలి, బస్సు తిరిగి వచ్చినప్పుడు ఆలస్యం చేయకుండా వారిని తీసుకెళ్లాలి.",
+      "of": "89116d28",
+      "at": [
+        "charlotte-catholic:signup.entries[6].text"
+      ]
+    },
+    {
+      "t": "మొదటి గంట 7:35 a.m.కు మోగుతుంది, రోజు 2:35 p.m.కు ముగుస్తుంది. 2026–27కు విద్యార్థి పార్కింగ్ పాస్ ధర $90.",
+      "of": "43c0c21f",
+      "at": [
+        "charlotte-catholic:carpool.headline"
+      ]
+    },
+    {
+      "t": "మొదటి గంట",
+      "of": "732144a2",
+      "at": [
+        "charlotte-catholic:carpool.cells[0].title"
+      ]
+    },
+    {
+      "t": "7:35 a.m.",
+      "of": "105516da",
+      "at": [
+        "charlotte-catholic:carpool.cells[0].value",
+        "charlotte-country-day:routes.groups[0].rows[1].stops[2].time",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[3].time"
+      ]
+    },
+    {
+      "t": "homeroom (రోజు ప్రారంభ తరగతి) 7:40 a.m.కు మొదలవుతుంది, ఆ తర్వాత వచ్చిన విద్యార్థులను ఆలస్యంగా వచ్చినట్లు నమోదు చేస్తారు.",
+      "of": "b5467169",
+      "at": [
+        "charlotte-catholic:carpool.cells[0].text"
+      ]
+    },
+    {
+      "t": "రోజు ముగింపు",
+      "of": "ed434dc5",
+      "at": [
+        "charlotte-catholic:carpool.cells[1].title"
+      ]
+    },
+    {
+      "t": "2:35 p.m.",
+      "of": "a5195ab8",
+      "at": [
+        "charlotte-catholic:carpool.cells[1].value"
+      ]
+    },
+    {
+      "t": "సగం రోజుల్లో పాఠశాల 12:00 p.m.కు ముగుస్తుంది.",
+      "of": "4462fe03",
+      "at": [
+        "charlotte-catholic:carpool.cells[1].text"
+      ]
+    },
+    {
+      "t": "ముందుగా రావడం",
+      "of": "baec0d01",
+      "at": [
+        "charlotte-catholic:carpool.cells[2].title"
+      ]
+    },
+    {
+      "t": "ఈ సమయానికి కెఫెటేరియాలో అల్పాహారం ఇస్తారు, Student Center తెరుస్తారు. 5:30 a.m. నుంచి క్యాంపస్‌లో భద్రతా సిబ్బంది ఉంటారు.",
+      "of": "df8a1c90",
+      "at": [
+        "charlotte-catholic:carpool.cells[2].text"
+      ]
+    },
+    {
+      "t": "పాఠశాల తర్వాత",
+      "of": "203b34ff",
+      "at": [
+        "charlotte-catholic:carpool.cells[3].title"
+      ]
+    },
+    {
+      "t": "సోమ, బుధ, గురు, శుక్రవారాల్లో Student Center ఈ సమయం వరకు తెరిచి ఉంటుంది.",
+      "of": "cb61e4b4",
+      "at": [
+        "charlotte-catholic:carpool.cells[3].text"
+      ]
+    },
+    {
+      "t": "కార్లు Pineville-Matthews Road నుంచి లోపలికి వచ్చి రెండు వరుసలుగా ఉంటాయి. విద్యార్థులు చాపెల్, ప్రధాన ద్వారం దగ్గర దిగుతారు.",
+      "of": "6374ee54",
+      "at": [
+        "charlotte-catholic:carpool.cells[4].text"
+      ]
+    },
+    {
+      "t": "మధ్యాహ్నం తీసుకెళ్లడం",
+      "of": "52b10ad5",
+      "at": [
+        "charlotte-catholic:carpool.cells[5].title"
+      ]
+    },
+    {
+      "t": "కార్లు ముందు డ్రైవ్‌వే కుడి వైపున మాత్రమే వరుసలో ఉంటాయి. అవి స్టేడియం వెనుక నుంచి Walsh Avenue మీదకు బయటకు వెళ్తాయి.",
+      "of": "fe623952",
+      "at": [
+        "charlotte-catholic:carpool.cells[5].text"
+      ]
+    },
+    {
+      "t": "ఎక్కడ దింపకూడదు",
+      "of": "70349a6a",
+      "at": [
+        "charlotte-catholic:carpool.cells[6].title"
+      ]
+    },
+    {
+      "t": "కార్‌పూల్ లైన్లు మాత్రమే వాడండి. బహుళ అంతస్తుల పార్కింగ్‌ను, పక్కనున్న వ్యాపార స్థలాలను వాడవద్దని పాఠశాల కుటుంబాలను కోరుతుంది.",
+      "of": "8640b47f",
+      "at": [
+        "charlotte-catholic:carpool.cells[6].text"
+      ]
+    },
+    {
+      "t": "విద్యార్థి పార్కింగ్ పాస్",
+      "of": "f55313c9",
+      "at": [
+        "charlotte-catholic:carpool.cells[7].title"
+      ]
+    },
+    {
+      "t": "2026–27కు. స్థలాలు ఉన్నంత వరకు ముందు చివరి సంవత్సరం, తర్వాత మూడో సంవత్సరం, ఆ తర్వాత పదో తరగతి విద్యార్థులు కొనుక్కోవచ్చు.",
+      "of": "1283b5b4",
+      "at": [
+        "charlotte-catholic:carpool.cells[7].text"
+      ]
+    },
+    {
+      "t": "పాస్ ఎవరు కొనవచ్చు",
+      "of": "871a351f",
+      "at": [
+        "charlotte-catholic:carpool.cells[8].title"
+      ]
+    },
+    {
+      "t": "విద్యార్థికి చెల్లుబాటయ్యే డ్రైవింగ్ లైసెన్స్ ఉండాలి. లెర్నర్ పర్మిట్ సరిపోదు.",
+      "of": "6fd0be4e",
+      "at": [
+        "charlotte-catholic:carpool.cells[8].text"
+      ]
+    },
+    {
+      "t": "పార్కింగ్ Deck B",
+      "of": "0da59c2e",
+      "at": [
+        "charlotte-catholic:carpool.cells[9].title"
+      ]
+    },
+    {
+      "t": "Deck B కేటాయించిన విద్యార్థులు Walsh Avenue నుంచి లోపలికి వచ్చి, అక్కడి నుంచే బయటకు వెళ్తారు, బయటకు వెళ్లేటప్పుడు ఎడమ వైపుకే తిరగాలి.",
+      "of": "f9772663",
+      "at": [
+        "charlotte-catholic:carpool.cells[9].text"
+      ]
+    },
+    {
+      "t": "Little Avenue",
+      "of": "67d87905",
+      "at": [
+        "charlotte-catholic:carpool.cells[10].title"
+      ]
+    },
+    {
+      "t": "అక్కడ నిషేధిత ప్రాంతాల్లో నిలిపిన కార్లకు పోలీసులు జరిమానా వేస్తున్నారని నవంబర్ 2026లో పాఠశాల హెచ్చరించింది.",
+      "of": "082a6d2b",
+      "at": [
+        "charlotte-catholic:carpool.cells[10].text"
+      ]
+    },
+    {
+      "t": "Charlotte Catholic క్రీడాకారుల కోసం ఆలస్యపు బస్సు లేదా కార్యకలాపాల బస్సు ఉందా? ఫారంలో Holy Trinityకి మాత్రమే ఒకటి ఉంది.",
+      "of": "b80e611d",
+      "at": [
+        "charlotte-catholic:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "మా విద్యార్థి బస్సు 9 లేదా బస్సు A-16 ఎక్కవచ్చా? రెండూ Charlotte Catholic వద్ద ఆగుతాయి, కానీ షెడ్యూల్‌లో అవి Holy Trinity కింద ఉన్నాయి.",
+      "of": "b8035347",
+      "at": [
+        "charlotte-catholic:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "పాఠశాల 2:35 p.m.కు ముగుస్తుంది, చాలా బస్సులు 3:25 p.m.కు బయలుదేరతాయి. ప్రయాణికులు ఎక్కడ వేచి ఉంటారు, పాఠశాల తర్వాత Student Center తెరిచి ఉండని మంగళవారాల్లో ఎక్కడికి వెళ్తారు?",
+      "of": "2f01d04f",
+      "at": [
+        "charlotte-catholic:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "కొత్త కుటుంబం బస్సు కోసం ఎప్పుడు నమోదు చేసుకోవచ్చు? ఏప్రిల్ 15న మొదలైన నమోదు ప్రస్తుత విద్యార్థుల కోసం.",
+      "of": "bed05eb4",
+      "at": [
+        "charlotte-catholic:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "మార్చి 2026 షెడ్యూల్‌లోని బస్సు సమయాలు ఇప్పటికీ సరైనవేనా?",
+      "of": "d5f2d91e",
+      "at": [
+        "charlotte-catholic:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "ప్రతి ప్రాంతంలో బస్సు సరిగ్గా ఎక్కడ ఆగుతుంది?",
+      "of": "d115aefa",
+      "at": [
+        "charlotte-catholic:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "త్వరగా విడిచిపెట్టే రోజుల్లో బస్సులు ఏ సమయానికి నడుస్తాయి?",
+      "of": "f40856e5",
+      "at": [
+        "charlotte-catholic:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "బస్సు ఆలస్యమైందని, లేదా వాతావరణం వల్ల షెడ్యూల్ మారిందని కుటుంబాలకు ఎలా తెలుస్తుంది?",
+      "of": "84ef1656",
+      "at": [
+        "charlotte-catholic:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "బస్సు నిండిపోయినప్పుడు వేచి ఉండే జాబితా ఉంటుందా?",
+      "of": "b92064f4",
+      "at": [
+        "charlotte-catholic:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "Harris YMCA ప్రయాణానికి కూడా $75 నమోదు రుసుము వర్తిస్తుందా?",
+      "of": "5883e1e3",
+      "at": [
+        "charlotte-catholic:ask.questions[9]"
+      ]
+    },
+    {
+      "t": "తొమ్మిదో తరగతి విద్యార్థికి పార్కింగ్ స్థలం దొరుకుతుందా? స్థలాలు ఉంటే తొమ్మిదో తరగతి విద్యార్థులు దరఖాస్తు చేసుకోవచ్చని Transportation పేజీ చెబుతుంది, కానీ పార్కింగ్ దరఖాస్తులో చివరి సంవత్సరం, మూడో సంవత్సరం, పదో తరగతి విద్యార్థుల పేర్లు మాత్రమే ఉన్నాయి.",
+      "of": "fe1b0c84",
+      "at": [
+        "charlotte-catholic:ask.questions[10]"
+      ]
+    },
+    {
+      "t": "పాఠశాల విడిచిపెట్టే సమయంలో ఏ లేన్‌ను ఖాళీగా ఉంచాలి? ఎడమ లేన్ “బస్సుల కోసం” అని Transportation పేజీ చెబుతుంది, కానీ అది “బయటకు వెళ్లడానికి” అని ట్రాఫిక్ మ్యాప్ చెబుతుంది.",
+      "of": "48ed6037",
+      "at": [
+        "charlotte-catholic:ask.questions[11]"
+      ]
+    },
+    {
+      "t": "ముందుగా తీసుకెళ్లేందుకు ఇచ్చే నోట్‌ను Daily Schedule పేజీ చెప్పినట్లు 8:00 a.m.కు ముందు ఇవ్వాలా, లేక హ్యాండ్‌బుక్ చెప్పినట్లు 9:00 a.m.లోపు ఇవ్వాలా?",
+      "of": "845b22d3",
+      "at": [
+        "charlotte-catholic:ask.questions[12]"
+      ]
+    },
+    {
+      "t": "డిసెంబర్ 26, 2026",
+      "of": "7e44e80c",
+      "at": [
+        "charlotte-catholic:ask.asOf"
+      ]
+    },
+    {
       "t": "Charlotte Country Dayకు చేరుకోవడం: Myers Park, Charlotte Country Club, Sugar Creek నుంచి బస్సులు నడుస్తాయి, Cannon, Bissell క్యాంపస్‌లను ఒక షటిల్ కలుపుతుంది. కార్యకలాపాల కోసం ఆలస్యపు బస్సు 5:15 p.m.కు బయలుదేరుతుంది.",
       "of": "2f442a4e",
       "at": [
@@ -1822,13 +2791,6 @@
       ]
     },
     {
-      "t": "ఉదయపు రూట్లు",
-      "of": "be147ebf",
-      "at": [
-        "charlotte-country-day:routes.groups[0].name"
-      ]
-    },
-    {
       "t": "రూట్ #1",
       "of": "1a61085e",
       "at": [
@@ -1840,14 +2802,6 @@
       "of": "196106cb",
       "at": [
         "charlotte-country-day:routes.groups[0].rows[1].name"
-      ]
-    },
-    {
-      "t": "7:35 a.m.",
-      "of": "105516da",
-      "at": [
-        "charlotte-country-day:routes.groups[0].rows[1].stops[2].time",
-        "charlotte-country-day:routes.groups[0].rows[4].stops[3].time"
       ]
     },
     {
@@ -1888,13 +2842,6 @@
       ]
     },
     {
-      "t": "మధ్యాహ్నపు రూట్లు",
-      "of": "bd4efd87",
-      "at": [
-        "charlotte-country-day:routes.groups[1].name"
-      ]
-    },
-    {
       "t": "రూట్ #7",
       "of": "1c610b84",
       "at": [
@@ -1902,49 +2849,10 @@
       ]
     },
     {
-      "t": "3:00 p.m.",
-      "of": "436af2cf",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[0].stops[0].time",
-        "cannon:stats[3].value",
-        "cannon:carpool.cells[2].value"
-      ]
-    },
-    {
-      "t": "3:15 p.m.",
-      "of": "3333aba5",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[0].stops[1].time"
-      ]
-    },
-    {
-      "t": "3:25 p.m.",
-      "of": "0af601bc",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[0].stops[2].time"
-      ]
-    },
-    {
       "t": "రూట్ #8",
       "of": "1360fd59",
       "at": [
         "charlotte-country-day:routes.groups[1].rows[1].name"
-      ]
-    },
-    {
-      "t": "3:45 p.m.",
-      "of": "646e8902",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[1].stops[2].time",
-        "charlotte-country-day:routes.groups[1].rows[2].stops[2].time",
-        "charlotte-country-day:routes.groups[1].rows[5].stops[2].time"
-      ]
-    },
-    {
-      "t": "3:55 p.m.",
-      "of": "0abdbd01",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[1].stops[3].time"
       ]
     },
     {
@@ -1959,13 +2867,6 @@
       "of": "f4c0452a",
       "at": [
         "charlotte-country-day:routes.groups[1].rows[3].name"
-      ]
-    },
-    {
-      "t": "4:05 p.m.",
-      "of": "8f14aae3",
-      "at": [
-        "charlotte-country-day:routes.groups[1].rows[3].stops[3].time"
       ]
     },
     {
@@ -2176,13 +3077,6 @@
       "of": "3ba7e226",
       "at": [
         "charlotte-country-day:signup.entries[0].chip.when"
-      ]
-    },
-    {
-      "t": "నమోదు మొదలవుతుంది",
-      "of": "57db52b9",
-      "at": [
-        "charlotte-country-day:signup.entries[0].title"
       ]
     },
     {
