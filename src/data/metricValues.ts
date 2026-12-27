@@ -212,6 +212,7 @@ const ACCEPTANCE_WINDOWS: Record<string, string> = {
   'gaston-day': '(2019–2025)',
   'hickory-grove-christian': '(2023 + 2025–2026)',
   'providence-day': '(2023–2026)',
+  'southlake-christian': '(years not published)',
 }
 
 /** One shared tooltip for every school on the `seniors-committed` row — identical strings share one translation unit. */
@@ -243,6 +244,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '112', // real courses in the 2026-2027 Course Selection Catalog; 117 distinct title strings, 5 of them spelling variants
       'gaston-day': '46', // counted from the Academic Profile 2025-2026 curriculum table — the school publishes no separate course catalog
       'providence-day': '172', // 2026-27 Course of Study, one entry per level; F/G/S levels once per language (school's World Language tally of 38); 153 rows rendered
+      'southlake-christian': '91', // counted row by row from the 2026-2027 Courses Offered sheet, one entry per level ("CP or H" = 2); 12 subject rows; Quick Facts says "over 90 classes"
     },
     quals: {
       'charlotte-catholic': {
@@ -274,6 +276,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'Counted from the school’s own 92-page 2026-2027 Course Selection Catalog. A subject taught at College Preparatory, Honors and AP counts once per level, matching how the catalog lists them and how the other schools here are counted. The catalog holds 177 course records and 117 titles. Its Comprehensive List of Electives repeats courses from their home departments, five of them spelled a little differently. We count each course once, for 112.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'Counted from the school’s 2026–27 Courses Offered sheet, one entry per course level. A subject offered at College Prep and Honors counts twice, and a sequence the sheet prints on one line, such as Chapel Band I–IV, counts once.',
+      },
     },
   },
   {
@@ -298,6 +304,11 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '17 AP', // the 2026-2027 catalog's Advanced Placement section, counted title by title
       'gaston-day': '10 AP', // counted from the profile's own course table; PSR says 9 and omits Chemistry, which the profile marks (H)(AP)
       'providence-day': '30 AP', // 30 AP headings in the 2026-27 Upper School Course of Study (adds AP Business with Personal Finance and AP German)
+      'southlake-christian': '14 AP', // the 14 the Upper School page and the 2025-26 profile name; the page says 15; the 2026-27 sheet shows 13 (no AP Calculus AB)
+    },
+    // A school-page tile has no tooltip, and SouthLake's course card says 13.
+    tileBasis: {
+      'southlake-christian': 'named by the school; its 2026–27 course list shows 13',
     },
     quals: {
       'charlotte-christian': {
@@ -336,6 +347,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'The 17 courses named in the Advanced Placement section of the school’s 2026-2027 Course Selection Catalog, which includes the full AP Capstone track (AP Seminar and AP Research). All AP students are required to sit the exam, and AP Biology, Calculus and Chemistry additionally require an 80 or higher in the first-semester prerequisite. The 2026–27 school profile names 13 AP courses, so which ones run varies from year to year.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'The Upper School page says the school offers 15 AP courses and names 14, the same 14 its 2025–26 profile lists. The 2026–27 course list shows 13, without AP Calculus AB.',
+      },
     },
   },
   {
@@ -355,6 +370,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '12', // 2026-2027 catalog: Bible, English, Math, Science, Social Studies, Foreign Language, Visual Arts, Performing Arts, Student Media, Technology, PE, Electives. Was 8, derived from graduation-requirement subject areas before the catalog was located.
       'gaston-day': '8', // English, Math, Science, Social Studies, World Language, Fine Arts, PE/Health, General Electives
       'providence-day': '11', // catalog sections, incl. both IDEAS@PDS strands
+      'southlake-christian': '12', // the 2026-27 sheet's own subject rows: Bible, English, Writing / Math Foundations, History, Math, Science, World Language, Health / PE, Electives, Performing Arts, Visual Arts, Arts Appreciation
     },
     quals: {
       'charlotte-catholic': {
@@ -389,6 +405,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-country-day': '1170–1400',
       'gaston-day': '1190–1330',
       'davidson-day': '1179',
+      'southlake-christian': '1030–1210', // middle 50%, Class of 2026 (2025-26 profile, which prints it high to low: "1210-1030")
     },
     subs: {
       'providence-day': '(Class of 2026)',
@@ -402,6 +419,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-country-day': '(Class of 2027)',
       'gaston-day': '(Class of 2025)',
       'davidson-day': '(Class of 2021)',
+      'southlake-christian': '(Class of 2026)',
     },
     scores: {
       'providence-day': { median: null, mean: '1288', mid50: '1160–1420' },
@@ -415,6 +433,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-country-day': { median: null, mean: null, mid50: '1170–1400' },
       'gaston-day': { median: null, mean: null, mid50: '1190–1330' },
       'davidson-day': { median: null, mean: '1179', mid50: '1060–1230' },
+      'southlake-christian': { median: null, mean: null, mid50: '1030–1210' },
     },
     quals: {
       'hickory-grove-christian': {
@@ -450,6 +469,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-country-day': '26–31',
       'gaston-day': '22–28',
       'davidson-day': '23',
+      'southlake-christian': '19–28', // middle 50%, Class of 2026 (2025-26 profile, which prints it high to low: "28-19")
     },
     subs: {
       'providence-day': '(Class of 2026)',
@@ -463,6 +483,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-country-day': '(Class of 2027)',
       'gaston-day': '(Class of 2025)',
       'davidson-day': '(Class of 2021)',
+      'southlake-christian': '(Class of 2026)',
     },
     scores: {
       'providence-day': { median: null, mean: '25', mid50: '21–30' },
@@ -476,6 +497,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-country-day': { median: null, mean: null, mid50: '26–31' },
       'gaston-day': { median: null, mean: null, mid50: '22–28' },
       'davidson-day': { median: null, mean: '23', mid50: '18–26' },
+      'southlake-christian': { median: null, mean: null, mid50: '19–28' },
     },
     quals: {
       'charlotte-country-day': {
@@ -505,6 +527,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '84%', // "84% Advanced Placement exam pass rate across all subjects." — home page + /high-school-home, read 2026-12-23; no year, no exam count (College Support - School Profile 2026-2027.md, Re-verification 2026-12-23)
       'gaston-day': '95%', // % of AP students scoring 3+, 2025; all AP students are required to sit the exam. Five-year series: 72/76/86/89/95
       'providence-day': '93%', // May 2026: 93% of 1,282 exams scored 3+ (497 students); AP exams are mandatory (School Profile 2026-2027.md)
+      'southlake-christian': '88%', // May 2025: 88% of 188 exams at 3+, 76 students, 14 subjects (2025-26 profile)
     },
     // The exam session each figure covers (a school year where the school
     // reports one), shown under the value.
@@ -518,6 +541,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'carmel-christian': '(2026)',
       'gaston-day': '(2025)',
       'providence-day': '(2026)',
+      'southlake-christian': '(2025)',
     },
     quals: {
       'charlotte-catholic': {
@@ -539,6 +563,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'Share of the 143 students who took AP exams in May 2026 who scored 3 or higher on at least one, from the school’s 2026–27 High School Profile. It counts students, not exams.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: '88% of 188 AP exams scored 3 or higher in May 2025 (76 students, 14 subjects). Students in an AP course are expected to take the exam. A score of 3+ is the level most colleges treat as a passing result.',
+      },
     },
   },
   {
@@ -558,6 +586,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': null, // only overlapping student counts (14 earned a 5, 38 a 4 on ≥1 exam) — no per-exam rate
       'gaston-day': null, // only "% of AP students scoring 3+"
       'providence-day': '76%', // May 2026: "76% were 4's or 5's", 1,282 exams (School Profile 2026-2027.md)
+      'southlake-christian': null, // only the 3+ rate is published (2025-26 profile): confirmed absent, not a not-found
     },
     subs: {
       'charlotte-catholic': '(2026)',
@@ -596,6 +625,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '0 / 8', // no Ivy on the 2023 + 2025–2026 lists
       'gaston-day': '2 / 8', // Yale, Dartmouth — 2019-2025 acceptance list
       'providence-day': '8 / 8', // buckets, collegeSupportPrograms/providence-day.ts
+      'southlake-christian': '1 / 8', // Yale, on the undated college list
     },
     quals: {
       'charlotte-catholic': {
@@ -622,6 +652,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'None of the 8 Ivy League universities appears on Hickory Grove Christian’s published 2023, 2025 and 2026 acceptance lists, matched against the 2027 U.S. News tables — not a figure the school reports itself.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'One of the eight Ivy League universities, Yale, appears on SouthLake Christian’s college list. The list gives no years, so this is not one class’s result.',
+      },
     },
   },
   {
@@ -646,6 +680,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '0 / 17', // no Ivy Plus on the 2023 + 2025–2026 lists
       'gaston-day': '6 / 17', // adds Stanford, Duke, Johns Hopkins, Georgetown
       'providence-day': '17 / 17', // buckets, collegeSupportPrograms/providence-day.ts
+      'southlake-christian': '6 / 17', // Yale + Chicago, Duke, Georgetown, Johns Hopkins, WashU
     },
     quals: {
       'charlotte-catholic': {
@@ -672,6 +707,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'None of the 17 “Ivy Plus” institutions appears on Hickory Grove Christian’s published 2023, 2025 and 2026 acceptance lists, matched against the 2027 U.S. News tables — not a figure the school reports itself.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'Six of the seventeen “Ivy Plus” institutions appear on the school’s college list: Yale, Chicago, Duke, Georgetown, Johns Hopkins and Washington University in St. Louis. The list gives no years.',
+      },
     },
   },
   {
@@ -696,6 +735,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '27 / 75', // buckets, collegeSupportPrograms/hickory-grove-christian.ts (2023 + 2025–2026 lists)
       'gaston-day': '59 / 75', // scored against the 2027 US News National Universities table, 2019-2025 list
       'providence-day': '75 / 75', // buckets, collegeSupportPrograms/providence-day.ts
+      'southlake-christian': '43 / 75', // institutions (44 list rows; William & Mary is listed twice)
     },
     quals: {
       'charlotte-catholic': {
@@ -722,6 +762,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: '27 of the top 75 National Universities appear across Hickory Grove Christian’s published 2023, 2025 and 2026 acceptance lists, matched against the 2027 U.S. News tables — not a figure the school reports itself.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: '43 of the top 75 National Universities appear on SouthLake Christian’s college list, matched against the 2027 U.S. News tables. The list gives no years, and this is not a figure the school reports itself.',
+      },
     },
   },
   {
@@ -746,6 +790,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '9 / 75', // buckets, collegeSupportPrograms/hickory-grove-christian.ts (2023 + 2025–2026 lists)
       'gaston-day': '24 / 75', // scored against the 2027 US News National Liberal Arts table, 2019-2025 list
       'providence-day': '51 / 75', // buckets, collegeSupportPrograms/providence-day.ts
+      'southlake-christian': '21 / 75', // matched against the 2027 U.S. News Liberal Arts table
     },
     quals: {
       'charlotte-catholic': {
@@ -772,6 +817,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: '9 of the top 75 Liberal Arts Colleges appear across Hickory Grove Christian’s published 2023, 2025 and 2026 acceptance lists (incl. Bowdoin, Pomona, Claremont McKenna, Grinnell, Colgate, Washington & Lee), matched against the 2027 U.S. News tables.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: '21 of the top 75 Liberal Arts Colleges appear on SouthLake Christian’s college list, matched against the 2027 U.S. News tables. They include the Naval Academy, West Point, the Air Force Academy, Washington & Lee and Davidson.',
+      },
     },
   },
   {
@@ -796,6 +845,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '28 / 68', // buckets, collegeSupportPrograms/hickory-grove-christian.ts (2023 + 2025–2026 lists; UConn excluded — Big East)
       'gaston-day': '43 / 68', // against the 68-member Power Four roster in _shared/
       'providence-day': '66 / 68', // buckets, collegeSupportPrograms/providence-day.ts
+      'southlake-christian': '40 / 68', // the undated college list against the Power Four membership record
     },
     quals: {
       'charlotte-catholic': {
@@ -822,6 +872,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: '28 of the 68 Power Four universities appear across Hickory Grove Christian’s published 2023, 2025 and 2026 acceptance lists (UConn is Big East, not Power Four, so it is excluded). Not a figure the school reports itself.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: '40 of the 68 Power Four universities appear on SouthLake Christian’s college list. The Power Four are the ACC, Big Ten, Big 12 and SEC, plus Notre Dame. The list gives no years.',
+      },
     },
   },
   {
@@ -846,6 +900,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '23 / 107', // buckets, collegeSupportPrograms/hickory-grove-christian.ts (2023 + 2025–2026 lists)
       'gaston-day': '5 / 107', // Hampton, NC A&T, NC Central, Winston-Salem State, Tougaloo
       'providence-day': '15 / 107', // buckets, collegeSupportPrograms/providence-day.ts
+      'southlake-christian': '13 / 107', // incl. the list's "Winston-Salem University", read as Winston-Salem State
     },
     quals: {
       'charlotte-catholic': {
@@ -871,6 +926,10 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': {
         kind: 'scope',
         text: '23 of the 107 Historically Black Colleges & Universities appear across Hickory Grove Christian’s published 2023, 2025 and 2026 acceptance lists (incl. Howard, Hampton, Morehouse, Tuskegee, NC A&T, Florida A&M) — a notably deep HBCU pipeline.',
+      },
+      'southlake-christian': {
+        kind: 'scope',
+        text: '13 of the 107 Historically Black Colleges & Universities appear on SouthLake Christian’s college list, including Spelman, Morehouse, Hampton, NC A&T and NC Central. The list gives no years.',
       },
     },
   },
@@ -914,6 +973,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '25%',
       'gaston-day': '80%',
       'providence-day': '47%',
+      'southlake-christian': '28%',
     },
     subs: {
       cannon: '15 / 50',
@@ -927,6 +987,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '4 / 16',
       'gaston-day': '8 / 10',
       'providence-day': '41 / 87',
+      'southlake-christian': '5 / 18',
     },
   },
   {
@@ -947,6 +1008,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '40%',
       'gaston-day': '55%',
       'providence-day': '32%',
+      'southlake-christian': '43%',
     },
     subs: {
       cannon: '28 / 49',
@@ -960,6 +1022,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '8 / 20',
       'gaston-day': '6 / 11',
       'providence-day': '18 / 56',
+      'southlake-christian': '6 / 14',
     },
   },
   {
@@ -980,6 +1043,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '93%',
       'gaston-day': '67%',
       'providence-day': '95%',
+      'southlake-christian': '81%',
     },
     subs: {
       cannon: '24 / 25',
@@ -993,6 +1057,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '27 / 29',
       'gaston-day': '4 / 6',
       'providence-day': '20 / 21',
+      'southlake-christian': '13 / 16',
     },
   },
   {
@@ -1013,6 +1078,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '100%',
       'gaston-day': '100%',
       'providence-day': '100%',
+      'southlake-christian': '100%',
     },
     subs: {
       cannon: '20 / 20',
@@ -1026,6 +1092,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '14 / 14',
       'gaston-day': '7 / 7',
       'providence-day': '16 / 16',
+      'southlake-christian': '7 / 7',
     },
   },
   {
@@ -1046,6 +1113,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '83%',
       'gaston-day': '71%',
       'providence-day': '75%',
+      'southlake-christian': '69%',
     },
     subs: {
       cannon: '14 / 24',
@@ -1059,6 +1127,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '10 / 12',
       'gaston-day': '5 / 7',
       'providence-day': '21 / 28',
+      'southlake-christian': '11 / 16',
     },
   },
   {
@@ -1079,6 +1148,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '77%',
       'gaston-day': '100%',
       'providence-day': '80%',
+      'southlake-christian': '100%',
     },
     subs: {
       cannon: '5 / 5',
@@ -1092,6 +1162,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '10 / 13',
       'gaston-day': '3 / 3',
       'providence-day': '12 / 15',
+      'southlake-christian': '1 / 1',
     },
   },
   {
@@ -1114,6 +1185,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '≈34:1', // computed: 67 Class of 2025 graduates ÷ 2 counseling staff (plan consistency HG-19); 67:1 against the Director alone
       'gaston-day': '~18:1', // COMPUTED, not published — 35 seniors over 2 counselors (Director + Assistant); 35:1 against the Director alone
       'providence-day': '~35:1', // SCHOOL-PUBLISHED — College Guidance page, 2026-12-03: "approximately 35 students per graduating class"; 179 seniors ÷ 5 computes to ~36
+      'southlake-christian': '~26:1', // COMPUTED, not published: 51 seniors (Class of 2026, 2025-26 profile) over the 2 College and Career Counselors in the staff directory; 51:1 against the Quick Facts count of one
     },
     quals: {
       'hickory-grove-christian': {
@@ -1136,6 +1208,10 @@ export const VALUE_METRICS: ValueMetric[] = [
       'covenant-day': { kind: 'scope', text: '85 seniors against one dedicated Guidance & College Counseling Director — the heaviest caseload here, cushioned by a second guidance counselor and a guidance assistant who carry the non-college load. A lower ratio means more counselor time per student.' },
       'davidson-day': { kind: 'scope', text: 'About 25 seniors per college counselor at peak application season, in a senior class of 50 — the second-lightest caseload here, after Gaston Day. A lower ratio means more counselor time per student.' },
       'providence-day': { kind: 'scope', text: 'About 35 students per college counselor in each graduating class, the school’s own figure. Its 179 seniors over five counselors computes to about 36. A lower ratio means more counselor time per student.' },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'This is our own math, since the school does not publish a ratio. 51 seniors in the Class of 2026 over the two college and career counselors in the staff directory (Karen Woodruff, Director; Katherine Hiteshue) gives ~26:1. The school’s Upper School Quick Facts sheet counts one college and career counselor, which would be 51:1.',
+      },
     },
   },
 
@@ -1173,6 +1249,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': '$32,960',
       'charlotte-prep': '$28,800', // Grades 1–4 band, 2026–27
       'trinity-episcopal': '$26,670', // Grades K–5 band, 2026–27
+      'southlake-christian': '$15,000',
     },
     subs: {
       cannon: '(2026–27 · grades 1–4)',
@@ -1187,6 +1264,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': '(2026–27 · grades 1–5)',
       'charlotte-prep': '(2026–27 · grades 1–4)',
       'trinity-episcopal': '(2026–27 · grades K–5)',
+      'southlake-christian': '(2026–27 · grades 1–4)',
     },
     quals: {
       cannon: { kind: 'scope', text: 'The Grades 1–4 band. Cannon prices its youngest years lower: Junior K $21,450 and Kindergarten $22,300.' },
@@ -1201,6 +1279,10 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': { kind: 'scope', text: 'The Grades 1–5 band, which prices grade 5, the last Lower School year at Providence Day. Transitional Kindergarten is $25,510 and Kindergarten $28,010.' },
       'charlotte-prep': { kind: 'scope', text: 'The Grades 1–4 band. Kindergarten and Montessori K are $25,800. In the Early School, Transitional K is $23,900, Primary $18,500 and Pre-Primary $17,700.' },
       'trinity-episcopal': { kind: 'scope', text: 'One Grades K–5 band prices every Lower School year, Kindergarten included.' },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'The Grades 1–4 band. SouthLake Christian prices its youngest years lower: Junior Kindergarten $11,900 and Kindergarten $13,800.',
+      },
     },
   },
   {
@@ -1208,7 +1290,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     key: 'tuition-middle',
     needsDivisions: ['middle'],
     label: 'Middle School tuition',
-    note: 'Tuition for grade 8 at each school, at the published band that prices it. Middle School starts in grade 5 at six of these schools and in grade 6 at the other six. The line beneath names the band and the school year.',
+    note: 'Tuition for grade 8 at each school, at the published band that prices it. Middle School starts in grade 5 at seven of these schools and in grade 6 at the other six. The line beneath names the band and the school year.',
     noLead: true,
     compareOnly: true,
     values: {
@@ -1225,6 +1307,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': '$36,325',
       'charlotte-prep': '$30,200', // Grades 5–8 band, 2026–27
       'trinity-episcopal': '$28,690', // Grades 6–8 band, 2026–27
+      'southlake-christian': '$16,500',
     },
     subs: {
       cannon: '(2026–27 · grades 5–8)',
@@ -1239,12 +1322,17 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': '(2026–27 · grades 6–12)',
       'charlotte-prep': '(2026–27 · grades 5–8)',
       'trinity-episcopal': '(2026–27 · grades 6–8)',
+      'southlake-christian': '(2026–27 · grades 7–8)',
     },
     quals: {
       'charlotte-latin': { kind: 'scope', text: 'The Grades 6–8 band, which prices all three Middle School years (grades 6–8).' },
       'hickory-grove-christian': { kind: 'scope', text: 'The Grades 6–8 (Middle) band ($12,900), the school’s own 2026–27 yearly rate.' },
       'gaston-day': { kind: 'scope', text: 'The 5th–8th all-in band (tuition plus fees, as the school’s own schedule totals it).' },
       'providence-day': { kind: 'scope', text: 'Providence Day’s top band spans Grades 6–12, so grade 8 is priced at the same rate as the Upper School. Its Middle School runs grades 6–8.' },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'The Grades 7–8 band. The Middle School starts in grade 5, and grades 5–6 are $15,750.',
+      },
     },
   },
   {
@@ -1269,6 +1357,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': '$36,325', // Grades 6–12, 2026–27
       'charlotte-prep': null, // ends at grade 8: renders "Ends at grade 8" (needsDivisions)
       'trinity-episcopal': null, // ends at grade 8: renders "Ends at grade 8" (needsDivisions)
+      'southlake-christian': '$17,900',
     },
     subs: {
       cannon: '(2026–27 · grades 9–12)',
@@ -1282,6 +1371,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '(2026–27 · grades 9–12)',
       'gaston-day': '(2026–27 · grades 9–12)',
       'providence-day': '(2026–27 · grades 6–12)',
+      'southlake-christian': '(2026–27 · grades 9–12)',
     },
     quals: {
       'charlotte-catholic': {
@@ -1321,6 +1411,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': '$472,595',
       'charlotte-prep': null, // ends at grade 8: renders "Ends at grade 8" (needsDivisions)
       'trinity-episcopal': null, // ends at grade 8: renders "Ends at grade 8" (needsDivisions)
+      'southlake-christian': '$221,800',
     },
     subs: {
       cannon: '(2026–27 rates · JrK–12, 14 years)',
@@ -1333,6 +1424,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '(2026–27 rates · TK–12, 14 years)',
       'gaston-day': '(2026–27 rates · PK–12, 14 years)',
       'providence-day': '(2026–27 rates · TK–12, 14 years)',
+      'southlake-christian': '(2026–27 rates · JK–12, 14 years)',
     },
     quals: {
       cannon: { kind: 'scope', text: 'One year at Junior K, one at Kindergarten, four at Grades 1–4, four at Grades 5–8 and four at Grades 9–12, all at 2026–27 rates. The same figure the school’s Financial Aid report gives as its full run.' },
@@ -1345,6 +1437,10 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': { kind: 'scope', text: 'Seven years at the TK–5 Elementary band, three at Grades 6–8 and four at Grades 9–12, at the school’s own 2026–27 rates.' },
       'gaston-day': { kind: 'scope', text: 'One year at the full-day Preschool/Pre-K rate ($11,340; half day is $9,145), five at Kindergarten–4th, four at 5th–8th and four at 9th–12th. Each uses the school’s all-in 2026–27 band (tuition plus fees).' },
       'providence-day': { kind: 'scope', text: 'One year at Transitional Kindergarten, one at Kindergarten, five at Grades 1–5 and seven at Grades 6–12, all at 2026–27 rates. The same figure the school’s Financial Aid report gives as its full run.' },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'One year at Junior Kindergarten, one at Kindergarten, four at Grades 1–4, two at Grades 5–6, two at Grades 7–8 and four at Grades 9–12, all at 2026–27 rates.',
+      },
     },
   },
   {
@@ -1352,7 +1448,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     key: 'run-ms12',
     needsDivisions: ['middle', 'upper'],
     label: 'Middle School through grade 12, at today’s rates',
-    note: 'Middle School starts in grade 5 at Cannon, Charlotte Christian, Country Day, Davidson Day and Gaston Day, so a run from Middle School to graduation is eight years there. It starts in grade 6 at Covenant Day, Carmel Christian, Hickory Grove, Latin and Providence Day, so the run is seven years. The line beneath each figure says which. Each year is priced at the band for that grade today: tuition only, not a projection.',
+    note: 'Middle School starts in grade 5 at Cannon, Charlotte Christian, Country Day, Davidson Day, Gaston Day and SouthLake Christian, so a run from Middle School to graduation is eight years there. It starts in grade 6 at Covenant Day, Carmel Christian, Hickory Grove, Latin and Providence Day, so the run is seven years. The line beneath each figure says which. Each year is priced at the band for that grade today: tuition only, not a projection.',
     noLead: true,
     compareOnly: true,
     values: {
@@ -1369,6 +1465,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': '$254,275',
       'charlotte-prep': null, // ends at grade 8: renders "Ends at grade 8" (needsDivisions)
       'trinity-episcopal': null, // ends at grade 8: renders "Ends at grade 8" (needsDivisions)
+      'southlake-christian': '$136,100',
     },
     subs: {
       cannon: '(2026–27 rates · grades 5–12)',
@@ -1381,12 +1478,17 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '(2026–27 rates · grades 6–12)',
       'gaston-day': '(2026–27 rates · grades 5–12)',
       'providence-day': '(2026–27 rates · grades 6–12)',
+      'southlake-christian': '(2026–27 rates · grades 5–12)',
     },
     quals: {
       'charlotte-latin': { kind: 'scope', text: 'Seven years: three at the Grades 6–8 band and four at Grades 9–12, all at 2026–27 rates.' },
       'hickory-grove-christian': { kind: 'scope', text: 'Seven years: three at Grades 6–8 and four at Grades 9–12, at the school’s own 2026–27 rates.' },
       'gaston-day': { kind: 'scope', text: 'Eight years: four at 5th–8th and four at 9th–12th, using the school’s all-in bands (tuition plus fees) for 2026–27.' },
       'providence-day': { kind: 'scope', text: 'Seven years at the Grades 6–12 band, all at 2026–27 rates.' },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'Eight years: two at Grades 5–6, two at Grades 7–8 and four at Grades 9–12, at 2026–27 rates.',
+      },
     },
   },
   {
@@ -1411,6 +1513,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': '$145,300',
       'charlotte-prep': null, // ends at grade 8: renders "Ends at grade 8" (needsDivisions)
       'trinity-episcopal': null, // ends at grade 8: renders "Ends at grade 8" (needsDivisions)
+      'southlake-christian': '$71,600',
     },
     subs: {
       cannon: '(2026–27 rates · grades 9–12)',
@@ -1424,6 +1527,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '(2026–27 rates · grades 9–12)',
       'gaston-day': '(2026–27 rates · grades 9–12)',
       'providence-day': '(2026–27 rates · grades 9–12)',
+      'southlake-christian': '(2026–27 rates · grades 9–12)',
     },
     quals: {
       'charlotte-catholic': { kind: 'scope', text: 'Four years at the Community rate ($21,562), the figure the Upper School row shows. A participating Catholic family would pay $60,164 over the same four years, and an international student $94,248.' },
@@ -1451,6 +1555,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': '~21%', // ~21% of families (undated)
       'charlotte-prep': '10%', // 10% of FAMILIES, 2024–25, the school's own figure
       'trinity-episcopal': '31%', // 31% of students, 2026–27 School Profile (excludes Tuition Remission)
+      'southlake-christian': '~10%', // "nearly 10%" of students receiving aid, 2025-26 profile; the Upper School Quick Facts sheet says 14% received assistance and the 2026-27 handbook says about 20% of families qualify
     },
     quals: {
       cannon: {
@@ -1472,13 +1577,17 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-prep': { kind: 'scope', text: '10% of families received tuition assistance in 2024–25, the school’s own figure. It is a share of families, not of students.' },
       'trinity-episcopal': { kind: 'scope', text: '31% of students received financial support in 2026–27, per the school’s 2026–27 School Profile. The figure leaves out tuition remission, a tuition benefit for employees.' },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'The school’s 2025–26 profile says nearly 10% of students were receiving aid that year, and its Upper School Quick Facts sheet for the same year says 14%. Its 2026–27 handbook says about 20% of families qualify, on average.',
+      },
     },
   },
   {
     topic: 'financial-aid-tuition',
     key: 'aid-awarded',
     label: 'Aid awarded / year',
-    note: 'Total tuition assistance awarded, most recent year the school states a figure. Charlotte Christian, Charlotte Catholic, Covenant Day, Carmel Christian, Davidson Day, Gaston Day & Hickory Grove Christian do not publish a total.',
+    note: 'Total tuition assistance awarded, most recent year the school states a figure. Charlotte Christian, Charlotte Catholic, Covenant Day, Carmel Christian, Davidson Day, Gaston Day, Hickory Grove Christian & SouthLake Christian do not publish a total.',
     values: {
       cannon: '$3.0M', // $3,000,000 in 2025–26 · restated, undated, in the 2026–27 profile
       'charlotte-christian': null, // total awarded not published
@@ -1493,6 +1602,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': '$3.68M', // $3,683,971 (2017–18, most recent published)
       'charlotte-prep': '$477K', // $476,679, Form 990, fiscal year ending June 2025 (49 students)
       'trinity-episcopal': '$2.14M', // $2,139,114, 2026–27 School Profile (excludes Tuition Remission)
+      'southlake-christian': null, // confirmed not published: no total on the tuition, aid or giving pages, in the handbook or the profile, and the school files no Form 990 (IRS: religious organization)
     },
     quals: {
       cannon: {
@@ -1534,6 +1644,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': '$13,695', // average grant (2017–18, most recent published)
       'charlotte-prep': null, // no average published; the 990 total is not divided by its student count
       'trinity-episcopal': null, // no average published
+      'southlake-christian': null, // confirmed not published (same pages)
     },
     quals: {
       'charlotte-latin': {
@@ -1571,6 +1682,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': 'TK–12',
       'gaston-day': 'PS–Grade 12', // drama from grade 2; integrated arts from preschool
       'providence-day': 'TK–12',
+      'southlake-christian': 'JK–12',
     },
     quals: {
       'charlotte-catholic': {
@@ -1618,6 +1730,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'Arts are offered from Transitional Kindergarten (TK) through grade 12. Visual art and music class come first, widening into band, choir, theatre and a leveled studio track by high school.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'Arts run from Junior Kindergarten (JK) through grade 12. Art and music are weekly classes in the Lower School, and the Upper School has ensembles and studio courses for credit.',
+      },
     },
   },
   {
@@ -1642,6 +1758,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '2025–26 Blumey finalists', // five finalists both years (Seussical, The Little Mermaid), one nominee in 2025; no win
       'gaston-day': '6-yr superior ratings', // chorus "superior" in regional adjudications over six years; plus UNCSA and Governor's School admissions
       'providence-day': 'Blumey recognition', // repeated Blumey Awards recognition
+      'southlake-christian': '2 Blumey nominations (2014)', // Blumenthal Arts' own 2014 nominee list: The Wizard of Oz, Best Actor and Best Supporting Actress; names withheld
     },
     quals: {
       'charlotte-catholic': {
@@ -1689,6 +1806,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'Five Blumey Award finalists in each of two seasons: Seussical (2025), with a top-six Best Featured Performer nominee, and Disney’s The Little Mermaid (2026). Three performers recur. No outright win is published. The Blumeys are the Charlotte region’s high-school musical-theatre awards.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'Two acting nominations for The Wizard of Oz at the 2014 Blumey Awards, from Blumenthal Arts’ own nominee list. The school is not on the list of schools taking part in the 2026 awards, and its own pages name no arts award. The Blumeys are the Charlotte region’s high-school musical-theatre awards.',
+      },
     },
   },
   {
@@ -1708,6 +1829,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': 'AP 2D Studio Art', // atop the Art I–IV studio sequence; the school's own course name (live Visual Arts page + 2026–27 catalog, checked 2026-11-10)
       'gaston-day': 'Visual Art IV (H)', // the terminal visual-arts course — there is no AP Studio Art or AP Art History in the profile's table
       'providence-day': '3 AP arts', // AP Art and Design, AP Art History, AP Music Theory
+      'southlake-christian': null, // no AP, IB or Honors arts course on the 2026-27 course sheet or in the 2025-26 profile (confirmed null)
     },
     quals: {
       'charlotte-catholic': {
@@ -1770,6 +1892,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '3 ensembles', // HS: Concert Band, Chapel Band, High School Choir (no orchestra); Jazz Band dropped 2026-11-10 — not on the live site or the 2026–27 catalog
       'gaston-day': '3 ensembles', // Upper School: Band, Concert Choir, Vocal Performance Ensemble (the high-school basis; the MS Instrumental Ensemble and Chorus are named in the qual)
       'providence-day': '6 ensembles', // 3 curricular (Band, Orchestra, Chorus) + 3 auditioned (Jazz Ensemble, A Cappella, The ChargHers), as the Arts tile counts them
+      'southlake-christian': '3 ensembles', // Upper School: Chapel Band, Concert Choir, Symphonic Band (2026-27 sheet); MS Choir and Band named in the qual
     },
     quals: {
       'charlotte-catholic': {
@@ -1817,6 +1940,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'Three named high-school ensembles — Concert Band, Chapel Band and High School Choir. The school does not list an orchestra at any level.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'Three Upper School ensembles, each taught as a course for credit: Chapel Band, Concert Choir and Symphonic Band. The Middle School has its own Choir and Band.',
+      },
     },
   },
 
@@ -1850,6 +1977,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '≥4', // school-named high school groups only (user, 2026-11-10, plan plainclubs); the 27-org PrivateSchoolReview roster was removed
       'gaston-day': '≥9', // school-named only (user ruling 2026-11-10, plan thespianname; iGEM dropped 2026-11-22, plan consistency4): 8 clubs/organizations + NHS named on gastonday.org and the Academic Profiles; the 20 third-party-only entries were removed. A floor — students may start clubs
       'providence-day': '79', // official 25–26 US list (77, 5 arts clubs excluded) + 2 clubs named on the Upper School IDEAS page, 2026-12-03
+      'southlake-christian': '≥14', // school-named Upper School groups: 9 on the Co-curriculars page + Bible Study, Windy Gap Leadership Committee, Student Life (Upper School page) + Model UN, Student Ambassadors (2025-26 profile). A floor: the school says clubs vary year to year
     },
     quals: {
       'charlotte-catholic': {
@@ -1898,6 +2026,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'minimum',
         text: 'Gaston Day does not publish a full club list, so the real number may be higher. We counted the 9 organizations it names on its website and Academic Profiles. They are VEX Robotics, 3-D Printing Club, Blutopia, Yearbook, Upper School Student Government, Peer Mentoring, Green Team, International Council and the National Honor Society.',
       },
+      'southlake-christian': {
+        kind: 'minimum',
+        text: 'SouthLake Christian says its Upper School clubs are led by students and change from year to year, so the real number may differ. We counted the 14 groups it names on its own pages and in its 2025–26 profile, from Student Mission Fellowship and two honor societies to Speech & Debate and Chess Club. Its Quick Facts sheet says “over 10” clubs.',
+      },
     },
   },
   {
@@ -1923,6 +2055,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': null, // no competitive club result published in any source (confirmed null)
       'gaston-day': 'VEX Nationals qualifier (2023)', // 2025-26 profile; iGEM dropped 2026-11-22, no proof it is still active (plan consistency4)
       'providence-day': 'DECA → ICDC ’26', // DECA advanced to national ICDC 2026
+      'southlake-christian': null, // no competitive club result published on any school page or document read (confirmed null)
     },
     quals: {
       'charlotte-catholic': {
@@ -1986,6 +2119,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': null, // no club-participation rate published (PSR's "60% agree there are plenty of clubs" is a satisfaction survey, not participation)
       'gaston-day': null, // no club-participation rate published (the ~70% figure is SPORTS participation, grades 6-12)
       'providence-day': '~50% in service clubs', // service clubs engage ~half of Upper School
+      'southlake-christian': null, // no club-participation figure published
     },
     quals: {
       'charlotte-catholic': {
@@ -2037,6 +2171,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-catholic': null, // no referent — CCHS is a 9-12 school with no lower school. The MACS ASEP aftercare programme serves 'the K-8 children, full day preschoolers' and its roster names six K-8 schools with CCHS absent; the 90-page CCHS handbook has zero aftercare mentions
       'charlotte-prep': '5:30 PM', // K–8 After School Program and Early School Extended Day both end 5:30
       'trinity-episcopal': '6:00 PM', // Trinity Extended Day (TED), K–8, dismissal to 6:00
+      'southlake-christian': '6:00 PM', // After School Care, JK–6, to 6:00 Mon–Thu and 5:30 on Friday (program page + 2026-27 New Family Guide)
     },
     quals: {
       'gaston-day': {
@@ -2081,6 +2216,10 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-prep': { kind: 'official', text: 'The K–8 After School Program runs from dismissal to 5:30 p.m., and the Early School’s Extended Day also ends at 5:30. There is no morning care.' },
       'trinity-episcopal': { kind: 'official', text: 'Trinity Extended Day runs from dismissal to 6:00 p.m. on regular school days, for every grade K–8. There is no morning care.' },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'After School Care for JK–6 runs until 6:00 p.m. Monday to Thursday and until 5:30 p.m. on Friday.',
+      },
     },
   },
 
@@ -2104,7 +2243,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     label: 'Cost of after-school care',
     // No leader tint: this is a price, so the highest value is the worst one.
     noLead: true,
-    note: 'The most expensive published arrangement: the highest-priced grade band, at the latest pickup tier, five days a week. Each cell shows a monthly cost with the year’s total beneath it, except Gaston Day’s, which is the weekly rate that school publishes. The schools bill in different periods — monthly, per semester, annually — so a ≈ marks the figure we converted rather than the one that school publishes. Where a school bills monthly and publishes no month count, the year is 9 billing months. Where it publishes an annual or semester price, the monthly figure spreads it over 10 months. Read the per-cell notes before comparing. 2026–27 rates, except Cannon’s 2025–26.',
+    note: 'The most expensive published arrangement: the highest-priced grade band, at the latest pickup tier, five days a week. Each cell shows a monthly cost with the year’s total beneath it, with two exceptions. Gaston Day’s is the weekly rate that school publishes, and SouthLake Christian’s is the daily rate that school publishes. The schools bill in different periods — monthly, per semester, annually — so a ≈ marks the figure we converted rather than the one that school publishes. Where a school bills monthly and publishes no month count, the year is 9 billing months. Where it publishes an annual or semester price, the monthly figure spreads it over 10 months. Read the per-cell notes before comparing. 2026–27 rates, except Cannon’s 2025–26.',
     values: {
       cannon: '≈$378/mo', // $3,784/yr ÷ 10 — Cannon publishes the ANNUAL figure only
       'charlotte-christian': '$325/mo', // JK–Grade 4 Extended Day to 6:00 p.m., 5 days/wk, 2026-27
@@ -2119,10 +2258,12 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': '$750/mo', // TK · 1–6 p.m. tier · 5 days/wk, 2026-27
       'charlotte-prep': '≈$590/mo', // $5,900/yr ÷ 10, Pre-Primary/Primary Extended Day 12:00–5:30, 2026–27
       'trinity-episcopal': '$380/mo', // TED monthly rate, every grade K–8, 2026–27
+      'southlake-christian': '$20/day', // the daily rate in the 2026-27 New Family Guide (p. 37); $10 an hour; no weekly, monthly or yearly price published
     },
     tileBasis: {
       'charlotte-latin': 'TK/K · 5 days to 6:00 p.m. · $4,650 a semester',
       'charlotte-prep': 'Pre-Primary/Primary · 12:00–5:30 p.m. · $5,900 a year',
+      'southlake-christian': 'JK–6 · a full afternoon, to 6:00 p.m. · or $10 an hour',
     },
     // The year's total under each monthly figure. Cannon's, Latin's and Hickory
     // Grove's are the schools' OWN published figures ($3,784/yr, $4,650/sem × 2,
@@ -2180,6 +2321,10 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-prep': { kind: 'scope', text: 'Prep publishes annual prices. The highest is the Early School’s Pre-Primary/Primary Extended Day, 12:00–5:30 p.m., at $5,900 a year. The monthly figure above spreads that over 10 months, not a rate the school quotes. The K–8 After School Program, 3:00–5:30 p.m., is $4,500 a year, and drop-in care is $20 an hour.' },
       'trinity-episcopal': { kind: 'scope', text: 'Trinity Extended Day has one monthly rate for every grade K–8: $380, or $355 for each additional sibling. It runs from dismissal to 6:00 p.m., and the school publishes no days-a-week pricing. The yearly total assumes 9 billing months, which the school does not publish.' },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'SouthLake Christian’s 2026–27 New Family Guide gives two rates for JK–6 care: $20 a day or $10 an hour, with 10% off for siblings. The school publishes no weekly, monthly or yearly price, so the cell shows its daily rate. Care runs to 6:00 p.m., and to 5:30 p.m. on Friday.',
+      },
     },
   },
 
@@ -2219,6 +2364,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': '9', // June 1 – July 30, 2027 (the 2027 brochure); S1, S3 and S6 are four-day weeks
       'charlotte-prep': '7', // June 7 – July 30, 2027; closed June 18 and July 5–9; June 14–17 four days (plan prepsummerrefresh)
       'trinity-episcopal': '6', // June 15 – July 24 2026; June 15–18 and June 29–July 2 were four-day weeks
+      'southlake-christian': '8', // June 1 – July 31, 2026, no camps the week before July 4; the All Day Kid's Camp added May 26–29 and August 3–7
     },
     quals: {
       'charlotte-catholic': {
@@ -2245,6 +2391,10 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-prep': { kind: 'scope', text: 'Seven weeks, June 7 to July 30, 2027, with no camp the week of July 5. June 14–17 is a four-day week.' },
       'trinity-episcopal': { kind: 'scope', text: 'Six weeks, June 15 to July 24, 2026. Two were four-day weeks, with no camp on June 19 or July 3. The school says to check back in January 2027 for 2027 camp registration.' },
       'providence-day': { kind: 'scope', text: 'Nine weeks, June 1 to July 30, 2027: the 2027 season, from the school’s 2027 brochure. Three are four-day weeks, with no camp on May 31, June 18 or July 5.' },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'The school numbers eight camp weeks, from June 1 to July 31, 2026, with no camps the week before July 4. An All Day Kid’s Camp ran in two more weeks, May 26–29 and August 3–7.',
+      },
     },
   },
   {
@@ -2266,6 +2416,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': '194', // priced rows in the 2027 brochure; 157 distinct names
       'charlotte-prep': '35', // camps on the school's 2027 page, each counted once; 45 catalog rows, Nike included (plan prepsummerrefresh)
       'trinity-episcopal': '83', // priced rows of the school's 2026 grid (sessions); 71 distinct camps on the card
+      'southlake-christian': '60', // half-day camp sessions on the 2026 camp calendar: 29 morning + 31 afternoon, 50 camp names; 53 catalog rows
     },
     quals: {
       'charlotte-catholic': {
@@ -2303,6 +2454,10 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-prep': { kind: 'scope', text: '35 camps on the school’s own 2027 summer page, each counted once however many weeks it runs. Nike Soccer Camp, run on campus by US Sports Camps, is included.' },
       'trinity-episcopal': { kind: 'scope', text: '83 camp sessions in the school’s own 2026 grid, from 71 distinct camps. A camp offered in two weeks counts twice.' },
+      'southlake-christian': {
+        kind: 'scope',
+        text: '60 half-day camp sessions across eight weeks: 29 in the morning and 31 in the afternoon, under 50 camp names. Counted from the school’s own 2026 camp calendar, which gives no prices.',
+      },
     },
   },
   {
@@ -2331,6 +2486,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': '4–18', // four by January 1, 2027; About page says 4.5 to 18 (both read 2026-12-19)
       'charlotte-prep': 'rising Primary & TK–Grade 8', // Young Adventurers (rising Primary & TK) to 8th grade; summer 2027 (plan prepsummerrefresh)
       'trinity-episcopal': 'rising K–Grade 8', // Wildcat Summer Camp, rising K–8, summer 2026
+      'southlake-christian': 'rising JK–Grade 12', // most camps JK–8; three reach the Upper School (2026 calendar)
     },
     quals: {
       'charlotte-catholic': {
@@ -2376,6 +2532,10 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-prep': { kind: 'range', text: 'In summer 2027, the Early School camp, Young Adventurers, starts at age 3. Traditional and specialty camps start at age 5 and run through 8th grade.' },
       'trinity-episcopal': { kind: 'range', text: 'Wildcat Summer Camp served rising kindergarten through rising 8th grade in 2026. It is open to any child in the community.' },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'Grades are rising grades. Most camps serve JK through 8th grade; Chess and the OG’s, Eagle Chefs and Life Lessons reach the Upper School.',
+      },
     },
   },
   {
@@ -2408,6 +2568,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': '7:00 AM–6:00 PM', // Before Care from 7, After Care to 6 — the widest span
       'charlotte-prep': '8:00 AM–5:00 PM', // Before Care 8–9, After Care 4–5, summer 2027 (plan prepsummerrefresh)
       'trinity-episcopal': '7:45 AM–5:30 PM', // before-camp 7:45–9:00, after-camp 4:00–5:30, summer 2026
+      'southlake-christian': '8:00 AM–5:00 PM', // "happy hour" care 8–9 a.m. and 4–5 p.m. around the 9–12 and 1–4 camps (2026 calendar); no price given
     },
     quals: {
       'gaston-day': {
@@ -2444,6 +2605,10 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-prep': { kind: 'scope', text: 'A nine-hour span in summer 2027. Before Care runs 8:00–9:00 a.m. and After Care 4:00–5:00 p.m., at $65 a week each or $110 a week for both.' },
       'trinity-episcopal': { kind: 'scope', text: 'A span of nine hours and 45 minutes in summer 2026. Before-camp care ran 7:45–9:00 a.m. at $85 a week, and after-camp care 4:00–5:30 p.m. at $90 a week, or $175 for both. Half-day morning campers could not buy after-care.' },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'Camps run 9 a.m. to 12 p.m. and 1 to 4 p.m. The 2026 calendar adds two extra hours of care, from 8 to 9 a.m. and from 4 to 5 p.m., and gives no price for them.',
+      },
     },
   },
 
@@ -2480,6 +2645,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '0', // no Power 4 commit 2024–26; all four D1 commits are mid-major (Sun Belt, MEAC, CAA, Big South)
       'gaston-day': '1', // ’25 Bing (South Carolina volleyball, SEC) — see the Gaston Day College Commitments 2024-2026 source file; ’27 B.Smith (Stanford) is a verbal, not counted
       'providence-day': '16', // 2024–26, every row verified on the college’s page 2026-11-08: ’24 Barnhardt, Shipp, Goodwin, Davis, Poole · ’25 Sanders, Skanes, Winston, G.Bartee, Neace · ’26 Sellars, Lott, Delaney, Baggett, Goldean, Z.G.Bartee (Makemson: Tennessee verbal, enrolled App State — counted D1)
+      'southlake-christian': '0', // no Power 4 commit 2024–26. ’24 Watson is on Wake Forest's 2026–27 roster but joined two seasons after graduating: held out, see the SouthLake College Commitments 2024-2026 source file
     },
     quals: {
       'charlotte-catholic': {
@@ -2530,6 +2696,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '4', // ’24: Barozzino (App State baseball), Dukes (NC Central football) · ’25: Cabbage (UNCW), Green (UNC Asheville). Johnson is at Wingate (D2), not ETSU — see the HGCS College Commitments 2024-2026 source file
       'gaston-day': '2', // ’24 Brown (Wofford volleyball) · ’25 Bing (South Carolina volleyball); ’26 Todd is D3 (Johnson & Wales Charlotte, C2C), not D1
       'providence-day': '39', // 14 / 12 / 13 by class (’24 / ’25 / ’26), each confirmed on the college’s roster 2026-11-08 (see College Commitments 2024-2026.md)
+      'southlake-christian': '2', // ’24 Coggins (UNC Wilmington baseball, CAA) · ’25 Ordoqui (VMI lacrosse, NEC)
     },
     quals: {
       'charlotte-catholic': {
@@ -2565,6 +2732,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'minimum',
         text: 'Both volleyball: Megan Brown (’24) at Wofford and Anne Bradley Bing (’25) at South Carolina. Gaston Day publishes no signing list, so the real count may be higher.',
       },
+      'southlake-christian': {
+        kind: 'minimum',
+        text: 'One in baseball and one in boys lacrosse. Nick Coggins (’24) went to UNC Wilmington, and Alex Ordoqui (’25) to VMI. SouthLake publishes no signing list, so the real count may be higher.',
+      },
     },
   },
   // Sits directly under Division I by the user's request (2026-11-22, plan `allcommits`):
@@ -2590,6 +2761,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '7', // 4 D1 · 2 D2 · 1 JUCO (Vanhook)
       'gaston-day': '3', // 2 D1 · 1 D3 (Todd, Johnson & Wales Charlotte, C2C)
       'providence-day': '86', // 39 D1 · 7 D2 · 40 D3
+      'southlake-christian': '5', // 2 D1 · 3 D2 (Moon, Belmont Abbey; Brzovic, Southeastern Oklahoma State; Tedder, Catawba)
     },
   },
   // Sits directly under the Division I row by the user's request (2026-11-08), so the
@@ -2617,6 +2789,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '0', // none found (re-checked 2026-11-09 against the 2026-27 rosters posted so far); re-run after 2026-11-11
       'charlotte-prep': null, // K-8
       'trinity-episcopal': null, // K-8
+      'southlake-christian': '0', // none confirmed 2026-12-27; lead: C.Williams (Palm Beach Atlantic lacrosse, LaxNumbers only). Re-run after the February and April 2027 signing periods
     },
     quals: {
       cannon: { kind: 'minimum', text: SENIORS_QUAL },
@@ -2630,6 +2803,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': { kind: 'minimum', text: SENIORS_QUAL },
       'carmel-christian': { kind: 'minimum', text: SENIORS_QUAL },
       'hickory-grove-christian': { kind: 'minimum', text: SENIORS_QUAL },
+      'southlake-christian': { kind: 'minimum', text: SENIORS_QUAL },
     },
   },
 
@@ -2981,6 +3155,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '18th of 26',
       'gaston-day': '6th of 25',
       'providence-day': '1st of 17',
+      'southlake-christian': '19th of 26',
     },
     subs: {
       cannon: 'NCISAA 4A',
@@ -2994,6 +3169,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': 'NCISAA 3A',
       'gaston-day': 'NCISAA 2A',
       'providence-day': 'NCISAA 4A',
+      'southlake-christian': 'NCISAA 3A',
     },
     quals: {
       cannon: { kind: 'scope', text: '407.5 points. Providence Day won 4A with 692.5.' },
@@ -3010,6 +3186,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': { kind: 'scope', text: '110 points. Cape Fear Academy won 3A with 450.' },
       'gaston-day': { kind: 'scope', text: '232.5 points. Caldwell Academy won 2A with 482.5.' },
       'providence-day': { kind: 'scope', text: '692.5 points. Charlotte Latin was second with 690.' },
+      'southlake-christian': { kind: 'scope', text: '107.5 points. Cape Fear Academy won 3A with 450.' },
     },
   },
   {
@@ -3032,6 +3209,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '0',
       'gaston-day': '1',
       'providence-day': '5',
+      'southlake-christian': '0',
     },
     subs: {
       'charlotte-country-day': 'Top 3 in 6 of 6',
@@ -3080,6 +3258,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '8th',
       'gaston-day': '1st',
       'providence-day': '1st',
+      'southlake-christian': '11th',
     },
     subs: {
       cannon: '2023–24',
@@ -3093,6 +3272,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '2022–23',
       'gaston-day': '2021–22',
       'providence-day': '2025–26',
+      'southlake-christian': '2021–22',
     },
     quals: {
       cannon: { kind: 'scope', text: '370 points, in NCISAA 4A. Also 4th in 2020–21.' },
@@ -3106,6 +3286,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': { kind: 'scope', text: '237.5 points, in NCISAA 3A.' },
       'gaston-day': { kind: 'scope', text: '395 points, in NCISAA 2A.' },
       'providence-day': { kind: 'scope', text: '692.5 points, in NCISAA 4A. Also won in 2020–21, 2022–23, 2023–24 and 2024–25.' },
+      'southlake-christian': { kind: 'scope', text: '165 points, in NCISAA 3A.' },
     },
   },
   /* ---------------------------------------- Faith & Spiritual Life -- */
@@ -4441,8 +4622,8 @@ export const VALUE_METRICS: ValueMetric[] = [
     },
   },
   // ---- Admissions (plan `admissionscompare`, design approved 2026-12-08) ----
-  // Nineteen rows in five groups, every one for all 13 roster schools. Cells
-  // restate src/data/admissionsPrograms/<slug>.ts for the twelve guide schools and
+  // Nineteen rows in five groups, every one for all 14 roster schools. Cells
+  // restate src/data/admissionsPrograms/<slug>.ts for the thirteen guide schools and
   // source-material/admissions/_compare/ for the other one, and `check:admrows`
   // holds every date and fee to them. A null cell is structural: it renders from
   // `needsDivisions` + BRANDS ("Ends at grade 8", "Starts at grade 9", "No TK").
@@ -4472,6 +4653,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': 'Rolling',
       'providence-day': 'Jan 2, 2027',
       'trinity-episcopal': null,
+      'southlake-christian': 'Dec 31, 2026',
     },
     subs: {
       cannon: 'Junior Kindergarten; first round, rolling after',
@@ -4484,6 +4666,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'gaston-day': 'Pre-K; recommended date Feb 15',
       'hickory-grove-christian': 'TK; opens to the public Nov 16, 2026',
       'providence-day': 'TK; same date as K',
+      'southlake-christian': 'JK; priority deadline, rolling after',
     },
     quals: {
       cannon: {
@@ -4526,6 +4709,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'school',
         text: 'Applications in by this date get first-round review, and materials and all three TK assessments are due Feb 1, 2027. Later applications are reviewed on a rolling basis for any remaining seats.',
       },
+      'southlake-christian': {
+        kind: 'school',
+        text: 'JK and Kindergarten share a priority application deadline of December 31, 2026. After the priority round, applications are taken on a rolling basis through August 31, 2027, as space allows.',
+      },
     },
   },
   {
@@ -4552,6 +4739,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': 'Rolling',
       'providence-day': 'Feb 26, 2027',
       'trinity-episcopal': null,
+      'southlake-christian': 'Jan 31, 2027',
     },
     subs: {
       cannon: 'first-round decisions',
@@ -4559,6 +4747,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': 'first round',
       'gaston-day': 'decisions sent by mail',
       'hickory-grove-christian': 'no fixed date',
+      'southlake-christian': 'priority decisions',
     },
     quals: {
       cannon: {
@@ -4601,6 +4790,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'school',
         text: 'First-round decisions release at 4:00 p.m. The signed contract and $2,500 deposit are due at noon on Mar 5, 2027.',
       },
+      'southlake-christian': {
+        kind: 'school',
+        text: 'The school’s calendar says priority decisions for JK and Kindergarten are made by January 31, 2027. The Admissions Office then emails families about enrolling.',
+      },
     },
   },
   {
@@ -4627,6 +4820,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': 'Rolling',
       'providence-day': 'Jan 2, 2027',
       'trinity-episcopal': 'Jan 2, 2027',
+      'southlake-christian': 'Dec 31, 2026',
     },
     subs: {
       cannon: 'first round, every grade; rolling after',
@@ -4635,6 +4829,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'covenant-day': 'priority deadline',
       'gaston-day': 'recommended date Feb 15, every grade',
       'hickory-grove-christian': 'opens to the public Nov 16, 2026',
+      'southlake-christian': 'priority deadline; rolling after',
     },
     quals: {
       cannon: {
@@ -4685,6 +4880,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'school',
         text: 'The application and $100 fee are due through the FACTS portal, almost two weeks ahead of every other grade. Recommendations and WPPSI-IV testing are due February 1, 2027.',
       },
+      'southlake-christian': {
+        kind: 'school',
+        text: 'Kindergarten applies by the same December 31, 2026 priority date as JK. The $100 application fee is paid with the online application.',
+      },
     },
   },
   {
@@ -4711,6 +4910,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': 'Rolling',
       'providence-day': 'Feb 26, 2027',
       'trinity-episcopal': 'Feb 26, 2027',
+      'southlake-christian': 'Jan 31, 2027',
     },
     subs: {
       cannon: 'first-round decisions',
@@ -4720,6 +4920,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'gaston-day': 'decisions sent by mail',
       'hickory-grove-christian': 'no fixed date',
       'trinity-episcopal': 'emailed',
+      'southlake-christian': 'priority decisions',
     },
     quals: {
       cannon: {
@@ -4770,6 +4971,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'school',
         text: 'Decisions are emailed on Friday, February 26, 2027, and no CAIS school requires a contract before March 5, 2027. Every family that finishes the process is invited to a Follow-Up Conference, whatever the outcome.',
       },
+      'southlake-christian': {
+        kind: 'school',
+        text: 'Priority decisions for Kindergarten are made by January 31, 2027. Later applications are considered from February 20 to August 31, 2027, as space allows.',
+      },
     },
   },
   {
@@ -4796,6 +5001,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': 'Rolling',
       'providence-day': 'Jan 15, 2027',
       'trinity-episcopal': 'Jan 15, 2027',
+      'southlake-christian': 'Jan 31, 2027',
     },
     subs: {
       cannon: 'first round; rolling after',
@@ -4803,6 +5009,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'covenant-day': 'priority deadline; rolling after',
       'gaston-day': 'recommended date Feb 15',
       'hickory-grove-christian': 'opens to the public Nov 16, 2026',
+      'southlake-christian': 'priority deadline; rolling after',
     },
     quals: {
       cannon: {
@@ -4853,6 +5060,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'school',
         text: 'The application and $100 fee are due through the FACTS portal. Two teacher recommendations (English and math), the transcript and ISEE scores are due February 26, 2027.',
       },
+      'southlake-christian': {
+        kind: 'school',
+        text: 'January 31, 2027 is the priority date for Grades 1–12. Supporting documents and assessments are to be complete by February 1, 2027.',
+      },
     },
   },
   {
@@ -4879,6 +5090,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': 'Rolling',
       'providence-day': 'Apr 9, 2027',
       'trinity-episcopal': 'Apr 9, 2027',
+      'southlake-christian': 'Feb 19, 2027',
     },
     subs: {
       cannon: 'first-round decisions',
@@ -4887,6 +5099,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'gaston-day': 'decisions sent by mail',
       'hickory-grove-christian': 'no fixed date',
       'trinity-episcopal': 'emailed',
+      'southlake-christian': 'priority decisions',
     },
     quals: {
       cannon: {
@@ -4937,6 +5150,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'school',
         text: 'Decisions are emailed on Friday, April 9, 2027. Every family that finishes the process, admitted or not, is invited to a Follow-Up Conference with the admission team.',
       },
+      'southlake-christian': {
+        kind: 'school',
+        text: 'Priority decisions for Grades 1–12 are made by February 19, 2027. After that, the school takes applications on a rolling basis, as space allows.',
+      },
     },
   },
   {
@@ -4963,6 +5180,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': 'Rolling',
       'providence-day': 'Jan 15, 2027',
       'trinity-episcopal': null,
+      'southlake-christian': 'Jan 31, 2027',
     },
     subs: {
       cannon: 'first round; rolling after',
@@ -4970,6 +5188,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'covenant-day': 'priority deadline; rolling after',
       'gaston-day': 'recommended date Feb 15',
       'hickory-grove-christian': 'opens to the public Nov 16, 2026',
+      'southlake-christian': 'priority deadline; rolling after',
     },
     quals: {
       cannon: {
@@ -5016,6 +5235,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'school',
         text: 'Applications in by this date get first-round review, with the ISEE, recommendations and interviews due Feb 26, 2027. Later applications are reviewed on a rolling basis for any remaining seats.',
       },
+      'southlake-christian': {
+        kind: 'school',
+        text: 'Grades 1–12 share one priority date, January 31, 2027. Rolling admission then runs from February 20 to August 31, 2027, as space allows.',
+      },
     },
   },
   {
@@ -5042,6 +5265,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': 'Rolling',
       'providence-day': 'Apr 9, 2027',
       'trinity-episcopal': null,
+      'southlake-christian': 'Feb 19, 2027',
     },
     subs: {
       cannon: 'first-round decisions',
@@ -5050,6 +5274,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': 'first round',
       'gaston-day': 'decisions sent by mail',
       'hickory-grove-christian': 'no fixed date',
+      'southlake-christian': 'priority decisions',
     },
     quals: {
       cannon: {
@@ -5096,6 +5321,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'school',
         text: 'First-round decisions release at 4:00 p.m. The signed contract and $2,500 deposit are due at noon on Apr 16, 2027, and any aid decision arrives inside the Enrollment Agreement.',
       },
+      'southlake-christian': {
+        kind: 'school',
+        text: 'The school’s calendar says priority decisions for Grades 1–12 are made by February 19, 2027. The Admissions Office emails families with next steps.',
+      },
     },
   },
   {
@@ -5121,6 +5350,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '$300',
       'providence-day': 'Not stated',
       'trinity-episcopal': '$100',
+      'southlake-christian': '$100',
     },
     subs: {
       'carmel-christian': '$100 off for kindergarten by the early deadline',
@@ -5180,6 +5410,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'school',
         text: 'Instructions for paying the fee arrive after you click submit in your FACTS admission account. Families applying for financial support should contact the Admission Office before they submit.',
       },
+      'southlake-christian': {
+        kind: 'school',
+        text: 'The fee is due when the application is submitted, at every grade. It is not refundable.',
+      },
     },
   },
   {
@@ -5205,6 +5439,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': 'Not stated',
       'providence-day': 'Not stated',
       'trinity-episcopal': '$300',
+      'southlake-christian': 'Not stated',
     },
     subs: {
       'carmel-christian': 'included in the application fee',
@@ -5268,6 +5503,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'school',
         text: 'Kindergarten through Grade 4 pay $300 to a psychologist from CAIS, the seven-school group that shares one testing setup, not to Trinity. Payment is due within 24 hours of booking, and any cancellation costs a $100 nonrefundable fee.',
       },
+      'southlake-christian': {
+        kind: 'school',
+        text: 'The school says entrance testing may be required and lists a $100 application fee. It names no separate testing fee.',
+      },
     },
   },
   {
@@ -5293,6 +5532,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '$500',
       'providence-day': '$2,500',
       'trinity-episcopal': 'Not stated',
+      'southlake-christian': '$500',
     },
     subs: {
       cannon: '$650 for aid applicants · 2026–27',
@@ -5304,6 +5544,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': 'a deposit is required',
       'hickory-grove-christian': 'applied toward tuition',
       'providence-day': 'credited toward tuition',
+      'southlake-christian': 'enrollment fee · 2026–27',
     },
     quals: {
       cannon: {
@@ -5358,6 +5599,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'school',
         text: 'Trinity’s admission pages do not list a deposit amount. No CAIS school requires a contract before March 5, 2027 for Kindergarten or April 16, 2027 for Grades 1–4.',
       },
+      'southlake-christian': {
+        kind: 'school',
+        text: 'On the school’s 2026–27 tuition schedule, the enrollment fee for a new student is $500 and is not refundable. It must be paid in full and cannot be added to a tuition payment plan.',
+      },
     },
   },
   {
@@ -5384,6 +5629,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': 'Readiness skills check',
       'providence-day': 'WPPSI-IV',
       'trinity-episcopal': null,
+      'southlake-christian': 'Not stated',
     },
     subs: {
       cannon: 'JrK, age 4 · readiness or entrance evaluation',
@@ -5396,6 +5642,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'gaston-day': 'Pre-K, with a Lower School leader',
       'hickory-grove-christian': 'also decides TK or K placement',
       'providence-day': 'plus a readiness screening',
+      'southlake-christian': 'JK · testing may be required',
     },
     quals: {
       cannon: {
@@ -5438,6 +5685,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'school',
         text: 'TK uses three parts: the WPPSI-IV, a School Readiness Screening and a required Classroom Visit, all due Feb 1, 2027. A child must be at least 4 years old when the assessment is given.',
       },
+      'southlake-christian': {
+        kind: 'school',
+        text: 'The school says entrance testing may be required at any grade, scheduled through the Admissions Office. It does not name the test or give a birthday cutoff for JK.',
+      },
     },
   },
   {
@@ -5464,6 +5715,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': 'Readiness skills check',
       'providence-day': 'WPPSI-IV',
       'trinity-episcopal': 'WPPSI-IV',
+      'southlake-christian': 'Not stated',
     },
     subs: {
       cannon: 'readiness or entrance evaluation',
@@ -5477,6 +5729,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'gaston-day': 'with a Lower School leader',
       'providence-day': 'plus a readiness screening',
       'trinity-episcopal': 'given by a CAIS psychologist',
+      'southlake-christian': 'testing may be required',
     },
     quals: {
       cannon: {
@@ -5527,6 +5780,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'school',
         text: 'Families book it with one CAIS psychologist only, from the day after Labor Day, by February 1, 2027. The child must be four or older, and coaching or re-testing invalidates the application at all seven CAIS schools.',
       },
+      'southlake-christian': {
+        kind: 'school',
+        text: 'Entrance testing may be required, and the Admissions Office schedules it. The school does not name the test or give a birthday cutoff for Kindergarten.',
+      },
     },
   },
   {
@@ -5553,6 +5810,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': 'Entrance test',
       'providence-day': 'ISEE',
       'trinity-episcopal': 'ISEE',
+      'southlake-christian': 'Not stated',
     },
     subs: {
       cannon: 'readiness or entrance evaluation',
@@ -5561,6 +5819,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'covenant-day': 'plus a math and English check at the shadow visit',
       'gaston-day': 'send records and test scores',
       'hickory-grove-christian': 'test not named',
+      'southlake-christian': 'testing may be required',
     },
     quals: {
       cannon: {
@@ -5611,6 +5870,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'school',
         text: 'Grades 5–8 take the ISEE (Independent School Entrance Exam), registered by the family, outside the CAIS testing group. Scores are due with the other supporting materials by February 26, 2027.',
       },
+      'southlake-christian': {
+        kind: 'school',
+        text: 'The school says entrance testing may be required at any grade and does not name the test. Families also send last year’s standardized test results, if the child has any.',
+      },
     },
   },
   {
@@ -5637,6 +5900,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': 'Entrance test',
       'providence-day': 'ISEE',
       'trinity-episcopal': null,
+      'southlake-christian': 'Not stated',
     },
     subs: {
       cannon: 'readiness or entrance evaluation',
@@ -5644,6 +5908,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-catholic': 'send recent test scores',
       'gaston-day': 'ISEE, SSAT, PSAT, SAT, ACT or PACT',
       'hickory-grove-christian': 'also sets grade placement; test not named',
+      'southlake-christian': 'testing may be required',
     },
     quals: {
       cannon: {
@@ -5690,6 +5955,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'school',
         text: 'Scores are due by Feb 26, 2027, and families confirm the ISEE level with admissions. International applicants send ISEE scores plus the TOEFL if English is not their primary language.',
       },
+      'southlake-christian': {
+        kind: 'school',
+        text: 'Entrance testing may be required, and the school does not name the test. Applicants also send a report card or transcript and last year’s standardized test results, if any.',
+      },
     },
   },
   {
@@ -5716,6 +5985,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': 'Required',
       'providence-day': 'Optional',
       'trinity-episcopal': null,
+      'southlake-christian': 'Not stated',
     },
     subs: {
       cannon: 'may be on the applicant’s checklist',
@@ -5727,6 +5997,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'gaston-day': 'a partial-day shadow visit',
       'hickory-grove-christian': 'shadow day',
       'providence-day': 'day visit',
+      'southlake-christian': 'a campus tour is offered',
     },
     quals: {
       cannon: {
@@ -5773,6 +6044,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'school',
         text: 'The school lists an “Optional Day Visit” among the grades 6–12 steps. Student and parent interviews are part of the same steps, tracked in the Charger Commons portal checklist.',
       },
+      'southlake-christian': {
+        kind: 'school',
+        text: 'The school offers a personal campus tour of about 30 to 45 minutes, booked through its inquiry form. Its pages do not mention a shadow day for applicants.',
+      },
     },
   },
   {
@@ -5799,6 +6074,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': 'Family',
       'providence-day': 'Student + parents',
       'trinity-episcopal': null,
+      'southlake-christian': 'May be required',
     },
     subs: {
       cannon: 'plus a meeting with the dean',
@@ -5851,6 +6127,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'school',
         text: 'The school lists student and parent interviews for grades 6–12. They are due with the other materials by Feb 26, 2027 and are tracked in the portal checklist.',
       },
+      'southlake-christian': {
+        kind: 'school',
+        text: 'The school says interviews may be required and that the Admissions Office schedules them. It does not say whether the student, the parents or both are interviewed.',
+      },
     },
   },
   {
@@ -5877,11 +6157,13 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': 'English + math + principal or counselor + pastor',
       'providence-day': 'English + math teachers',
       'trinity-episcopal': null,
+      'southlake-christian': 'Teacher',
     },
     subs: {
       cannon: 'number not given',
       'charlotte-country-day': 'listed in the application portal',
       'davidson-day': 'number not given',
+      'southlake-christian': 'survey or recommendation; number not given',
     },
     quals: {
       cannon: {
@@ -5928,6 +6210,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'school',
         text: 'An English Recommendation Form and a Math Recommendation Form go out through the Charger Commons portal checklist. Both are due with a Transcript Release Form by Feb 26, 2027.',
       },
+      'southlake-christian': {
+        kind: 'school',
+        text: 'The school asks for a teacher survey or recommendation with the application. It does not say how many teachers must write, or in which subjects.',
+      },
     },
   },
   {
@@ -5953,6 +6239,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': 'Church members, EEC students, siblings',
       'providence-day': 'Not stated',
       'trinity-episcopal': 'Not stated',
+      'southlake-christian': 'Not stated',
     },
     subs: {
       'charlotte-catholic': 'in that order',
@@ -6011,6 +6298,10 @@ export const VALUE_METRICS: ValueMetric[] = [
       'trinity-episcopal': {
         kind: 'school',
         text: 'Trinity’s admission pages do not name any group of families that gets priority. Kindergarten applies on an earlier calendar, by January 2, 2027, than every other grade.',
+      },
+      'southlake-christian': {
+        kind: 'school',
+        text: 'The school’s pages name no priority group among new applicants. Current families have a priority re-enrollment period from January 1 to 31, 2027.',
       },
     },
   },

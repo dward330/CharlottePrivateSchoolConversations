@@ -394,6 +394,7 @@ import { hickoryGroveChristian } from './afterSchoolPrograms/hickory-grove-chris
 import { gastonDay } from './afterSchoolPrograms/gaston-day.ts'
 import { trinityEpiscopal } from './afterSchoolPrograms/trinity-episcopal.ts'
 import { charlottePrep } from './afterSchoolPrograms/charlotte-prep.ts'
+import { southlakeChristian } from './afterSchoolPrograms/southlake-christian.ts'
 
 const PROGRAMS: Record<string, AfterSchoolProgram> = {
   'providence-day': providenceDay,
@@ -408,6 +409,7 @@ const PROGRAMS: Record<string, AfterSchoolProgram> = {
   'gaston-day': gastonDay,
   'trinity-episcopal': trinityEpiscopal,
   'charlotte-prep': charlottePrep,
+  'southlake-christian': southlakeChristian,
 }
 
 /* ---------------------------------------------------------- translations -- */

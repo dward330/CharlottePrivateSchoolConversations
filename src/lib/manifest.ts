@@ -194,7 +194,7 @@ export const COMPARE_HOLDER_DEFAULT_TOPICS: ReadonlySet<string> = new Set([
  *
  * Separate from COMPARE_HOLDER_DEFAULT_TOPICS, which decides only the DEFAULT
  * selection. Every roster school holds Summer, After School and Financial Aid,
- * so making them holder-default would open those topics on all 13 columns.
+ * so making them holder-default would open those topics on all 14 columns.
  */
 export const COMPARE_K8_TOPICS: ReadonlySet<string> = new Set([
   'faith-spiritual-life',
@@ -210,8 +210,8 @@ export const COMPARE_K8_TOPICS: ReadonlySet<string> = new Set([
 /**
  * Does this topic have its own default selection (its holders)? Admissions
  * does not: it opens on the six default schools, the same as College Support
- * (user, 2026-12-08, replacing the all-13 default plan `admissionscompare`
- * shipped with). Its picker still offers all 13 (COMPARE_K8_TOPICS).
+ * (user, 2026-12-08, replacing the all-schools default plan `admissionscompare`
+ * shipped with). Its picker still offers all 14 (COMPARE_K8_TOPICS).
  * A link into such a topic passes `compareDefaultSlugsFor(topic)` rather than
  * the standing six-school peer set.
  */

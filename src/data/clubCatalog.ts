@@ -1021,6 +1021,69 @@ const CHARLOTTE_PREP: ClubCatalog = {
     'charlotteprep.org — news stories 2023–2026 (Student Council, Model UN, Alice, Willy Wonka Jr., Joy Term), the Prep Fund report and the Strategic Plan 2022–2027',
 }
 
+// ── SouthLake Christian ── SCHOOL-NAMED ONLY, read 2026-12-27. The Upper School
+// Co-curriculars page names nine groups and says clubs are student-led and "do
+// vary from year to year". The Upper School page adds a student-led Bible Study
+// and two selective leadership roles; the 2025-26 profile adds Model UN and
+// Student Ambassadors. 14 in all. The Quick Facts sheet says "over 10 faculty
+// and student-led clubs". No Lower or Middle School club list is published.
+const SOUTHLAKE_CHRISTIAN: ClubCatalog = {
+  verdict:
+    '14 Upper School groups the school names itself, from Student Mission Fellowship and two national honor societies to Speech & Debate and a chess club.',
+  verdictHint:
+    'The school says its clubs are student-led and change from year to year. Filter by category; each group keeps its one-line purpose.',
+  countNoun: 'school-named groups',
+  categories: [
+    { key: 'faith', short: 'Faith & service', full: 'Service / discipleship' },
+    { key: 'lead', short: 'Leadership', full: 'Student leadership' },
+    { key: 'acad', short: 'Academic & interest', full: 'Interest / academic club' },
+    { key: 'honor', short: 'Honor societies', full: 'Honor society' },
+    { key: 'spirit', short: 'Spirit', full: 'Spirit / leadership' },
+  ],
+  clubs: [
+    { name: 'Student Mission Fellowship', cat: 'faith', note: 'Leads the school’s service with Caterpillar Ministries and Operation Christmas Child; meets Fridays at 7:15 a.m.; five volunteer hours a semester' },
+    { name: 'Crown & Anchor Discipleship Club', cat: 'faith', note: 'For Upper School girls: weekly lunch meetings on biblical topics, discipleship and mentoring; no service hours required' },
+    { name: 'Bible Study', cat: 'faith', note: 'Student-led' },
+    { name: 'Student Leadership Council', cat: 'lead', note: 'Class representatives elected from every Upper School grade' },
+    { name: 'Windy Gap Leadership Committee', cat: 'lead', note: 'A selective leadership role; students apply with essays and an interview' },
+    { name: 'Student Life', cat: 'lead', note: 'A selective leadership role; students apply with essays and an interview' },
+    { name: 'Student Ambassadors', cat: 'lead', note: 'Listed among the school’s co-curriculars in its 2025-26 profile' },
+    { name: 'Speech & Debate Club', cat: 'acad', note: 'Teaches formal debate, with the goal of competing at state and national level; meets every other Monday at 7:00 a.m.' },
+    { name: 'Model UN', cat: 'acad', note: 'Listed among the school’s co-curriculars in its 2025-26 profile' },
+    { name: 'STEM Club', cat: 'acad', note: 'Presentations and activities on STEM careers and college majors; meets at lunch on alternate Wednesdays' },
+    { name: 'Chess Club', cat: 'acad', note: 'A social and learning club that builds critical thinking and sportsmanship; meets Tuesdays at 3:15 p.m.' },
+    { name: 'National Honor Society', cat: 'honor', note: 'Juniors and seniors with a 3.94 weighted GPA may apply; six service hours a semester' },
+    { name: 'National Beta Club', cat: 'honor', note: 'Open after one year of Upper School with a 3.30 GPA; 25 service hours a year' },
+    { name: 'Eagle Fans', cat: 'spirit', note: 'The student-led cheering section at athletic events' },
+  ],
+  divisions: [
+    {
+      label: 'A list that changes',
+      text: 'The school says Upper School clubs are led by students and vary from year to year as student leaders change. Some run every year. Its Quick Facts sheet counts over 10 clubs led by faculty and students.',
+      tag: 'School-reported',
+    },
+    {
+      label: 'Grades 7 and 8',
+      text: 'The school describes its co-curricular activities as open to students in grades 7–12. The spring musical is open to all Upper School grades and to some Middle School grades.',
+      tag: 'School-reported',
+    },
+    {
+      label: 'Middle School (5–8)',
+      text: 'The school publishes no Middle School club list. It says Middle School students can enter school, regional and state contests in spelling, math, speech and art, and can join music and drama performances.',
+      tag: 'Not published',
+    },
+  ],
+  source:
+    'southlakechristian.org — Upper School Co-curriculars · Upper School (Clubs and FAQ) · 2025-26 School Profile · Upper School Quick Facts · Middle School',
+  sourceLinks: [
+    { label: 'southlakechristian.org — Upper School Co-curriculars', url: 'https://www.southlakechristian.org/campus-life/upper-school-co-curriculars' },
+    { label: 'southlakechristian.org — Upper School (Clubs and FAQ)', url: 'https://www.southlakechristian.org/academics/upper-school' },
+    { label: 'southlakechristian.org — 2025-26 School Profile', url: 'https://www.southlakechristian.org/fs/resource-manager/view/f046bf53-8a66-4bdf-a129-8c262e00a877' },
+    { label: 'southlakechristian.org — Upper School Quick Facts', url: 'https://www.southlakechristian.org/fs/resource-manager/view/8bf0f52a-c6b9-4a7d-854c-47503468bd19' },
+    { label: 'southlakechristian.org — Middle School', url: 'https://www.southlakechristian.org/academics/middle-school' },
+  ],
+}
+
 const CATALOG: Record<string, ClubCatalog> = {
   'charlotte-catholic': CHARLOTTE_CATHOLIC,
   'charlotte-latin': CHARLOTTE_LATIN,
@@ -1035,6 +1098,7 @@ const CATALOG: Record<string, ClubCatalog> = {
   'gaston-day': GASTON_DAY,
   'trinity-episcopal': TRINITY_EPISCOPAL,
   'charlotte-prep': CHARLOTTE_PREP,
+  'southlake-christian': SOUTHLAKE_CHRISTIAN,
 }
 
 /**

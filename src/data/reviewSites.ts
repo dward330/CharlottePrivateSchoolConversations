@@ -38,7 +38,7 @@ export type ReviewSite = {
 
 /**
  * Box order, the same on every school page (user, 2026-11-25): Niche first, as it
- * holds the most reviews at 10 of 13 schools (ties at Davidson Day) and the
+ * holds the most reviews at 11 of 14 schools (ties at Davidson Day) and the
  * student reviews; then GreatSchools; then SchoolDigger, which shows no reviews
  * for most schools. The counts are in each school's research file.
  */
@@ -110,6 +110,11 @@ export const REVIEW_LINKS: Record<string, Partial<Record<ReviewSiteKey, string>>
     niche: 'https://www.niche.com/k12/providence-day-school-charlotte-nc/reviews/',
     schooldigger: 'https://www.schooldigger.com/go/NC/schools/9999925170/school.aspx',
   },
+  'southlake-christian': {
+    greatschools: 'https://www.greatschools.org/north-carolina/huntersville/2477-Southlake-Christian-Academy/reviews/',
+    niche: 'https://www.niche.com/k12/southlake-christian-academy-huntersville-nc/reviews/',
+    schooldigger: 'https://www.schooldigger.com/go/NC/schools/9999969310/school.aspx',
+  },
   'trinity-episcopal': {
     greatschools: 'https://www.greatschools.org/north-carolina/charlotte/3221-Trinity-Episcopal-School/reviews/',
     niche: 'https://www.niche.com/k12/trinity-episcopal-school-charlotte-nc/reviews/',
@@ -142,6 +147,7 @@ export const REVIEW_AUDIENCE: Record<string, Partial<Record<ReviewSiteKey, Revie
   'gaston-day': { greatschools: 'parents-students', niche: 'parents-students', schooldigger: 'parents' },
   'hickory-grove-christian': { greatschools: 'parents', niche: 'parents-students', schooldigger: 'parents' },
   'providence-day': { greatschools: 'parents-students', niche: 'parents-students', schooldigger: 'parents-students' },
+  'southlake-christian': { greatschools: 'parents-students', niche: 'parents-students', schooldigger: 'parents' },
   'trinity-episcopal': { greatschools: 'parents-students', niche: 'parents-students', schooldigger: 'parents' },
 }
 
@@ -236,6 +242,12 @@ export const SCHOOL_MAPS: Record<string, { embed: string; link: string; apple: s
       'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3261.8450102924726!2d-80.78237091151611!3d35.16048593110129!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x885420f1c569ee31%3A0x82f5260b53f2af69!2sProvidence%20Day%20School!5e0!3m2!1sen!2sus!4v1795657271900!5m2!1sen!2sus',
     link: 'https://www.google.com/maps/search/?api=1&query=Providence%20Day%20School%2C%205800%20Sardis%20Road%2C%20Charlotte%2C%20NC%2028270',
     apple: 'https://maps.apple.com/?address=5800%20Sardis%20Road%2C%20Charlotte%2C%20NC%2028270&q=Providence%20Day%20School',
+  },
+  'southlake-christian': {
+    embed:
+      'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3251.0369129069286!2d-80.9354702!3d35.42911559999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8856af0ec499988b%3A0x3acf2b2ebe16cdad!2sSouthLake%20Christian%20Academy!5e0!3m2!1sen!2sus!4v1798388955955!5m2!1sen!2sus',
+    link: 'https://www.google.com/maps/search/?api=1&query=SouthLake%20Christian%20Academy%2C%2013820%20Hagers%20Ferry%20Road%2C%20Huntersville%2C%20NC%2028078',
+    apple: 'https://maps.apple.com/?address=13820%20Hagers%20Ferry%20Road%2C%20Huntersville%2C%20NC%2028078&q=SouthLake%20Christian%20Academy',
   },
   'trinity-episcopal': {
     embed:

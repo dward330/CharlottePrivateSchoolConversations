@@ -57,11 +57,11 @@ function readManifest() {
  * FLOOR_EXCLUDED_AREAS.
  *
  * Learning Support & Student Services joined 2026-12-07 (plan `lscompare`):
- * only 6 of 13 schools hold the area, so its sixteen rows are not counted.
+ * only 6 of 14 schools hold the area, so its sixteen rows are not counted.
  * The AREA still counts toward the area floor (it is not in
  * FLOOR_EXCLUDED_AREAS).
  *
- * Admissions joined 2026-12-08 (plan `admissionscompare`): one of 13 schools
+ * Admissions joined 2026-12-08 (plan `admissionscompare`): one of 14 schools
  * holds no Admissions area (five until Carmel Christian's guide, plan
  * `cmadmissions`, four until Cannon's, plan `cannonadmissions`, three until
  * Gaston Day's, plan `gastondayadmissions`, two until Charlotte Catholic's, plan

@@ -251,7 +251,9 @@ export function glanceCardIsWide(index: number, cardCount: number): boolean {
  * addschoolglancehg, four cards: it publishes no finances), Gaston Day
  * (plan addschoolglancegds), Charlotte Prep (plan addschoolglanceprep, the
  * area's first K–8 school) and Trinity Episcopal (plan addschoolglancetrinity,
- * the second K–8 school) are researched, so every roster school now holds the
+ * the second K–8 school) are researched, and SouthLake Christian arrived with
+ * the section (plan add-southlake-christian, four cards: it publishes no
+ * finances), so every roster school now holds the
  * area. A school added later is ABSENT until researched, rather than
  * present-and-empty, and with no source-material folder the section never
  * renders on its page.
@@ -276,6 +278,7 @@ import { davidsonDay } from './schoolGlance/davidson-day.ts'
 import { gastonDay } from './schoolGlance/gaston-day.ts'
 import { hickoryGroveChristian } from './schoolGlance/hickory-grove-christian.ts'
 import { providenceDay } from './schoolGlance/providence-day.ts'
+import { southlakeChristian } from './schoolGlance/southlake-christian.ts'
 import { trinityEpiscopal } from './schoolGlance/trinity-episcopal.ts'
 
 const PROGRAMS: Record<string, SchoolGlanceProgram> = {
@@ -291,6 +294,7 @@ const PROGRAMS: Record<string, SchoolGlanceProgram> = {
   'gaston-day': gastonDay,
   'hickory-grove-christian': hickoryGroveChristian,
   'providence-day': providenceDay,
+  'southlake-christian': southlakeChristian,
   'trinity-episcopal': trinityEpiscopal,
 }
 

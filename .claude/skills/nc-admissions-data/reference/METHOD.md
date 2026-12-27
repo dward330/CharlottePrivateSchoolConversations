@@ -262,9 +262,9 @@ Winston-Salem State University
 Note the inconsistent house style — `UNC-Chapel Hill` is hyphenated, `UNC Charlotte`
 is not. Copy these strings verbatim.
 
-### 3.2 Our 11 tracked schools — all present, but match EXACTLY
+### 3.2 Our 12 tracked schools — all present, but match EXACTLY
 
-All 11 schools we track exist in the 1,108-entry list. **Verified 11/11** (2026-08-19, and again 2026-12-01 in each campus's filtered list).
+All 12 schools we track exist in the 1,108-entry list. **Verified 11/11** (2026-08-19, and again 2026-12-01 in each campus's filtered list). SouthLake Christian Academy, the twelfth, was added and read on 2026-12-27 (plan `add-southlake-christian`).
 
 | Our name (`schools.json`) | Exact string in Tableau |
 |---|---|
@@ -279,6 +279,7 @@ All 11 schools we track exist in the 1,108-entry list. **Verified 11/11** (2026-
 | Gaston Day School | `Gaston Day School` |
 | Hickory Grove Christian School | `Hickory Grove Christian School` |
 | Providence Day School | `Providence Day School` |
+| SouthLake Christian Academy | **`South Lake Christian Academy`** ← two words on the dashboard |
 
 > **TRAP — decoys and truncation.** Names are truncated around ~30 chars
 > (`Abundant Life Christian Academ`), and the list contains near-miss schools that a
@@ -378,13 +379,13 @@ Any figure that reaches `src/data/metricValues.ts` must trace back to one of the
 
 ## 7. Scale planning
 
-The default sweep is **11 tracked schools × the standing Top 6 institutions (§9) = 66
-combinations**, each ~30–60s including re-render waits ⇒ roughly **35–65 minutes** of
+The default sweep is **12 tracked schools × the standing Top 6 institutions (§9) = 72
+combinations**, each ~30–60s including re-render waits ⇒ roughly **35–70 minutes** of
 wall-clock, plus screenshot reading.
 
 **Sequence it institution-outer, school-inner**: select one institution, then iterate all
-11 schools, then move to the next institution. The Institution filter is the expensive
-re-render, so this does 6 of those instead of 66.
+12 schools, then move to the next institution. The Institution filter is the expensive
+re-render, so this does 6 of those instead of 72.
 
 Report progress as you go rather than going quiet for an hour, and **write each
 institution's results to `source-material/` as that institution completes** — a crash at

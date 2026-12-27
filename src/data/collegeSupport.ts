@@ -614,6 +614,7 @@ import { covenantDay } from './collegeSupportPrograms/covenant-day.ts'
 import { carmelChristian } from './collegeSupportPrograms/carmel-christian.ts'
 import { hickoryGroveChristian } from './collegeSupportPrograms/hickory-grove-christian.ts'
 import { gastonDay } from './collegeSupportPrograms/gaston-day.ts'
+import { southlakeChristian } from './collegeSupportPrograms/southlake-christian.ts'
 
 const PROGRAMS: Record<string, CollegeSupportProgram> = {
   'providence-day': providenceDay,
@@ -627,6 +628,7 @@ const PROGRAMS: Record<string, CollegeSupportProgram> = {
   'davidson-day': davidsonDay,
   'hickory-grove-christian': hickoryGroveChristian,
   'gaston-day': gastonDay,
+  'southlake-christian': southlakeChristian,
 }
 
 /* ---------------------------------------------------------- translations -- */

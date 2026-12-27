@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "description": "Charlotte private-school research manifest. Topics x schools x documents.",
   "schools": [
     {
@@ -49,6 +49,10 @@
     {
       "slug": "providence-day",
       "name": "Providence Day School"
+    },
+    {
+      "slug": "southlake-christian",
+      "name": "SouthLake Christian Academy"
     },
     {
       "slug": "trinity-episcopal",
@@ -179,6 +183,11 @@
     },
     {
       "topic_slug": "admissions",
+      "school_slug": "southlake-christian",
+      "doc_count": 1
+    },
+    {
+      "topic_slug": "admissions",
       "school_slug": "trinity-episcopal",
       "doc_count": 2
     },
@@ -236,6 +245,11 @@
       "topic_slug": "after-school",
       "school_slug": "providence-day",
       "doc_count": 7
+    },
+    {
+      "topic_slug": "after-school",
+      "school_slug": "southlake-christian",
+      "doc_count": 1
     },
     {
       "topic_slug": "after-school",
@@ -298,6 +312,11 @@
       "doc_count": 13
     },
     {
+      "topic_slug": "college-support",
+      "school_slug": "southlake-christian",
+      "doc_count": 2
+    },
+    {
       "topic_slug": "course-offerings",
       "school_slug": "cannon",
       "doc_count": 2
@@ -356,6 +375,11 @@
       "topic_slug": "course-offerings",
       "school_slug": "providence-day",
       "doc_count": 4
+    },
+    {
+      "topic_slug": "course-offerings",
+      "school_slug": "southlake-christian",
+      "doc_count": 1
     },
     {
       "topic_slug": "course-offerings",
@@ -451,6 +475,11 @@
       "topic_slug": "financial-aid-tuition",
       "school_slug": "providence-day",
       "doc_count": 3
+    },
+    {
+      "topic_slug": "financial-aid-tuition",
+      "school_slug": "southlake-christian",
+      "doc_count": 1
     },
     {
       "topic_slug": "financial-aid-tuition",
@@ -589,6 +618,11 @@
     },
     {
       "topic_slug": "read-reviews",
+      "school_slug": "southlake-christian",
+      "doc_count": 1
+    },
+    {
+      "topic_slug": "read-reviews",
       "school_slug": "trinity-episcopal",
       "doc_count": 1
     },
@@ -650,6 +684,11 @@
     {
       "topic_slug": "school-at-a-glance",
       "school_slug": "providence-day",
+      "doc_count": 1
+    },
+    {
+      "topic_slug": "school-at-a-glance",
+      "school_slug": "southlake-christian",
       "doc_count": 1
     },
     {
@@ -719,6 +758,11 @@
     },
     {
       "topic_slug": "sports",
+      "school_slug": "southlake-christian",
+      "doc_count": 4
+    },
+    {
+      "topic_slug": "sports",
       "school_slug": "trinity-episcopal",
       "doc_count": 2
     },
@@ -784,6 +828,11 @@
     },
     {
       "topic_slug": "student-clubs",
+      "school_slug": "southlake-christian",
+      "doc_count": 1
+    },
+    {
+      "topic_slug": "student-clubs",
       "school_slug": "trinity-episcopal",
       "doc_count": 4
     },
@@ -841,6 +890,11 @@
       "topic_slug": "summer-programs",
       "school_slug": "providence-day",
       "doc_count": 3
+    },
+    {
+      "topic_slug": "summer-programs",
+      "school_slug": "southlake-christian",
+      "doc_count": 1
     },
     {
       "topic_slug": "summer-programs",
@@ -906,6 +960,11 @@
       "topic_slug": "the-arts",
       "school_slug": "providence-day",
       "doc_count": 8
+    },
+    {
+      "topic_slug": "the-arts",
+      "school_slug": "southlake-christian",
+      "doc_count": 1
     },
     {
       "topic_slug": "the-arts",
@@ -1602,6 +1661,16 @@
       "subtopic": "Extended Day and Clubhouse Pages 2026-12",
       "source_file": "source-material/after-school/providence-day/Providence Day - After School - Extended Day and Clubhouse Pages 2026-12.md",
       "note_file": ".claude/docs/after-school/providence-day.md",
+      "type": "md"
+    },
+    {
+      "school_slug": "southlake-christian",
+      "school": "SouthLake Christian Academy",
+      "topic_slug": "after-school",
+      "topic": "After School",
+      "subtopic": "Program Hours and Rates 2026",
+      "source_file": "source-material/after-school/southlake-christian/SouthLake Christian Academy - After School - Program Hours and Rates 2026.md",
+      "note_file": ".claude/docs/after-school/southlake-christian.md",
       "type": "md"
     },
     {
@@ -2575,6 +2644,26 @@
       "type": "md"
     },
     {
+      "school_slug": "southlake-christian",
+      "school": "SouthLake Christian Academy",
+      "topic_slug": "college-support",
+      "topic": "College Support",
+      "subtopic": "School Profile Research 2026",
+      "source_file": "source-material/college-support/southlake-christian/SouthLake Christian Academy - College Support - School Profile Research 2026.md",
+      "note_file": ".claude/docs/college-support/southlake-christian.md",
+      "type": "md"
+    },
+    {
+      "school_slug": "southlake-christian",
+      "school": "SouthLake Christian Academy",
+      "topic_slug": "college-support",
+      "topic": "College Support",
+      "subtopic": "UNC System Admissions",
+      "source_file": "source-material/college-support/southlake-christian/SouthLake Christian Academy - College Support - UNC System Admissions.md",
+      "note_file": ".claude/docs/college-support/southlake-christian.md",
+      "type": "md"
+    },
+    {
       "school_slug": "cannon",
       "school": "Cannon School",
       "topic_slug": "course-offerings",
@@ -2842,6 +2931,16 @@
       "subtopic": "Department Course Counts 2026-27 Site",
       "source_file": "source-material/course-offerings/providence-day/Providence Day - Course Offerings - Department Course Counts 2026-27 Site.md",
       "note_file": ".claude/docs/course-offerings/providence-day.md",
+      "type": "md"
+    },
+    {
+      "school_slug": "southlake-christian",
+      "school": "SouthLake Christian Academy",
+      "topic_slug": "course-offerings",
+      "topic": "Course Offerings",
+      "subtopic": "Curriculum and Requirements 2026",
+      "source_file": "source-material/course-offerings/southlake-christian/SouthLake Christian Academy - Course Offerings - Curriculum and Requirements 2026.md",
+      "note_file": ".claude/docs/course-offerings/southlake-christian.md",
       "type": "md"
     },
     {
@@ -3472,6 +3571,16 @@
       "subtopic": "Camp Catalog",
       "source_file": "source-material/summer-programs/providence-day/Providence Day - Summer Programs - Camp Catalog.md",
       "note_file": ".claude/docs/summer-programs/providence-day.md",
+      "type": "md"
+    },
+    {
+      "school_slug": "southlake-christian",
+      "school": "SouthLake Christian Academy",
+      "topic_slug": "summer-programs",
+      "topic": "Summer Programs",
+      "subtopic": "2026 Camp Catalog",
+      "source_file": "source-material/summer-programs/southlake-christian/SouthLake Christian Academy - Summer Programs - 2026 Camp Catalog.md",
+      "note_file": ".claude/docs/summer-programs/southlake-christian.md",
       "type": "md"
     },
     {
@@ -4152,6 +4261,16 @@
       "subtopic": "2026-27 Season and Awards Page",
       "source_file": "source-material/the-arts/providence-day/Providence Day - The Arts - 2026-27 Season and Awards Page.md",
       "note_file": ".claude/docs/the-arts/providence-day.md",
+      "type": "md"
+    },
+    {
+      "school_slug": "southlake-christian",
+      "school": "SouthLake Christian Academy",
+      "topic_slug": "the-arts",
+      "topic": "The Arts",
+      "subtopic": "Program Facilities and Recognition 2026",
+      "source_file": "source-material/the-arts/southlake-christian/SouthLake Christian Academy - The Arts - Program Facilities and Recognition 2026.md",
+      "note_file": ".claude/docs/the-arts/southlake-christian.md",
       "type": "md"
     },
     {
@@ -4962,6 +5081,16 @@
       "subtopic": "IDEAS Clubs and Division Pages 2026-12",
       "source_file": "source-material/student-clubs/providence-day/Providence Day - Clubs - IDEAS Clubs and Division Pages 2026-12.md",
       "note_file": ".claude/docs/student-clubs/providence-day.md",
+      "type": "md"
+    },
+    {
+      "school_slug": "southlake-christian",
+      "school": "SouthLake Christian Academy",
+      "topic_slug": "student-clubs",
+      "topic": "Student Clubs",
+      "subtopic": "Club Catalog and Overview",
+      "source_file": "source-material/student-clubs/southlake-christian/SouthLake Christian Academy - Student Clubs - Club Catalog and Overview.md",
+      "note_file": ".claude/docs/student-clubs/southlake-christian.md",
       "type": "md"
     },
     {
@@ -6775,6 +6904,46 @@
       "type": "md"
     },
     {
+      "school_slug": "southlake-christian",
+      "school": "SouthLake Christian Academy",
+      "topic_slug": "sports",
+      "topic": "Sports",
+      "subtopic": "College Commitments 2024-2026",
+      "source_file": "source-material/sports/southlake-christian/SouthLake Christian Academy - Sports - College Commitments 2024-2026.md",
+      "note_file": ".claude/docs/sports/southlake-christian.md",
+      "type": "md"
+    },
+    {
+      "school_slug": "southlake-christian",
+      "school": "SouthLake Christian Academy",
+      "topic_slug": "sports",
+      "topic": "Sports",
+      "subtopic": "College Commitments Class of 2027",
+      "source_file": "source-material/sports/southlake-christian/SouthLake Christian Academy - Sports - College Commitments Class of 2027.md",
+      "note_file": ".claude/docs/sports/southlake-christian.md",
+      "type": "md"
+    },
+    {
+      "school_slug": "southlake-christian",
+      "school": "SouthLake Christian Academy",
+      "topic_slug": "sports",
+      "topic": "Sports",
+      "subtopic": "Program and Championship Ledger 2026",
+      "source_file": "source-material/sports/southlake-christian/SouthLake Christian Academy - Sports - Program and Championship Ledger 2026.md",
+      "note_file": ".claude/docs/sports/southlake-christian.md",
+      "type": "md"
+    },
+    {
+      "school_slug": "southlake-christian",
+      "school": "SouthLake Christian Academy",
+      "topic_slug": "sports",
+      "topic": "Sports",
+      "subtopic": "Varsity Roster Cross-Reference 2026",
+      "source_file": "source-material/sports/southlake-christian/SouthLake Christian Academy - Sports - Varsity Roster Cross-Reference 2026.md",
+      "note_file": ".claude/docs/sports/southlake-christian.md",
+      "type": "md"
+    },
+    {
       "school_slug": "trinity-episcopal",
       "school": "Trinity Episcopal School",
       "topic_slug": "sports",
@@ -6822,6 +6991,16 @@
       "subtopic": "Tuition and Endowment Pages 2026-12",
       "source_file": "source-material/financial-aid-tuition/providence-day/Providence Day - Financial Aid and Tuition - Tuition and Endowment Pages 2026-12.md",
       "note_file": ".claude/docs/financial-aid-tuition/providence-day.md",
+      "type": "md"
+    },
+    {
+      "school_slug": "southlake-christian",
+      "school": "SouthLake Christian Academy",
+      "topic_slug": "financial-aid-tuition",
+      "topic": "Financial Aid & Tuition",
+      "subtopic": "Deep Dive Report",
+      "source_file": "source-material/financial-aid-tuition/southlake-christian/SouthLake Christian Academy - Financial Aid & Tuition - Deep Dive Report.md",
+      "note_file": ".claude/docs/financial-aid-tuition/southlake-christian.md",
       "type": "md"
     },
     {
@@ -6942,6 +7121,16 @@
       "subtopic": "Review Site Links",
       "source_file": "source-material/read-reviews/providence-day/Providence Day School - Read Reviews - Review Site Links.md",
       "note_file": ".claude/docs/read-reviews/providence-day.md",
+      "type": "md"
+    },
+    {
+      "school_slug": "southlake-christian",
+      "school": "SouthLake Christian Academy",
+      "topic_slug": "read-reviews",
+      "topic": "Read Reviews",
+      "subtopic": "Review Site Links",
+      "source_file": "source-material/read-reviews/southlake-christian/SouthLake Christian Academy - Read Reviews - Review Site Links.md",
+      "note_file": ".claude/docs/read-reviews/southlake-christian.md",
       "type": "md"
     },
     {
@@ -7195,6 +7384,16 @@
       "type": "md"
     },
     {
+      "school_slug": "southlake-christian",
+      "school": "SouthLake Christian Academy",
+      "topic_slug": "school-at-a-glance",
+      "topic": "School at a Glance",
+      "subtopic": "Official Site Research",
+      "source_file": "source-material/school-at-a-glance/southlake-christian/SouthLake Christian Academy - School at a Glance - Official Site Research.md",
+      "note_file": ".claude/docs/school-at-a-glance/southlake-christian.md",
+      "type": "md"
+    },
+    {
       "school_slug": "cannon",
       "school": "Cannon School",
       "topic_slug": "admissions",
@@ -7202,6 +7401,16 @@
       "subtopic": "Grade-by-Grade Application Plans",
       "source_file": "source-material/admissions/cannon/Cannon - Admissions - Grade-by-Grade Application Plans.md",
       "note_file": ".claude/docs/admissions/cannon.md",
+      "type": "md"
+    },
+    {
+      "school_slug": "southlake-christian",
+      "school": "SouthLake Christian Academy",
+      "topic_slug": "admissions",
+      "topic": "Admissions",
+      "subtopic": "Grade-by-Grade Application Plans",
+      "source_file": "source-material/admissions/southlake-christian/SouthLake Christian Academy - Admissions - Grade-by-Grade Application Plans.md",
+      "note_file": ".claude/docs/admissions/southlake-christian.md",
       "type": "md"
     },
     {

@@ -102,7 +102,11 @@ Charlotte Catholic record's `## Method`). It is still recorded `—`, never `0`.
 
 > One or more cells are blank on the dashboard and are recorded as `—` = **not published**. They are excluded from the pooled sums rather than counted as zero.
 
-### All 16 UNC-system campuses together, for cross-checking
+## All 16 UNC-system campuses together, for cross-checking
+
+This table sits in its own section, outside `## Per-term counts`, on purpose: `scripts/nc_admissions.mjs`
+reads every table row between one numbered campus heading and the next, so a seventh table under
+UNC Greensboro would be read as UNC Greensboro (found 2026-12-27; counts unchanged).
 
 | | F2017 | F2018 | F2019 | F2020 | F2021 | F2022 | F2023 | F2024 | F2025 | F2026 |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -125,7 +129,7 @@ Enrolled cells over the same terms as the pooled rate, or `—` when every one i
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | UNC-Chapel Hill | Fall 2026 | 18 | 5 | 2 | 27.8% | 19.0% | 12 of 63 | 7 |
 | 2 | NC State University | Fall 2026 | 14 | 6 | 3 | 42.9% | 40.0% | 38 of 95 | 17 |
-| 3 | UNC Charlotte | Fall 2026 | 16 | 13 | 5 | 81.2% | 79.3% | 65 of 82 | 14 |
+| 3 | UNC Charlotte | Fall 2026 | 16 | 13 | 5 | 81.3% | 79.3% | 65 of 82 | 14 |
 | 4 | East Carolina University | Fall 2026 | 7 | 7 | 2 | 100.0% | 95.7% | 45 of 47 | 5 |
 | 5 | UNC Wilmington | Fall 2026 | 16 | 11 | 2 | 68.8% | 63.6% | 49 of 77 | 19 |
 | 6 | UNC Greensboro | Fall 2026 | 1 | 1 | — | 100.0% | 92.3% | 12 of 13 | — |

@@ -248,7 +248,7 @@ Read these every run. Never list cards, fields or keys from memory.
 
 ## Step 2 — read the school's site
 
-**Use Claude in Chrome.** Nine of thirteen roster sites (every Finalsite school) answer a
+**Use Claude in Chrome.** Ten of fourteen roster sites (every Finalsite school) answer a
 scripted fetch with a Cloudflare challenge, so WebFetch and fetch agents come back empty.
 Load the Chrome tools in one `ToolSearch` call, open a new tab, and close it at the end.
 Three habits from the first read:

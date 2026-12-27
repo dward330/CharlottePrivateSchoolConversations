@@ -431,6 +431,7 @@ export const PATH_OVERRIDES = new Map([
   ['values.carmel-christian', true],
   ['values.hickory-grove-christian', true],
   ['values.gaston-day', true],
+  ['values.southlake-christian', true],
   ['values.trinity-episcopal', true],
   ['values.charlotte-prep', true],
   // The second display line under a value (metricValues.ts `subs`) — same money
@@ -449,6 +450,7 @@ export const PATH_OVERRIDES = new Map([
   ['subs.carmel-christian', true],
   ['subs.hickory-grove-christian', true],
   ['subs.gaston-day', true],
+  ['subs.southlake-christian', true],
   ['subs.trinity-episcopal', true],
   ['subs.charlotte-prep', true],
   // The school-page tile's basis line (metricValues.ts `tileBasis`, plan
@@ -465,6 +467,7 @@ export const PATH_OVERRIDES = new Map([
   ['tileBasis.carmel-christian', true],
   ['tileBasis.hickory-grove-christian', true],
   ['tileBasis.gaston-day', true],
+  ['tileBasis.southlake-christian', true],
   ['tileBasis.charlotte-prep', true],
   // Per-cell provenance tooltips (metricValues.ts `quals`). The `.text` leaf is
   // prose (translated); the `.kind` leaf is an ENUM KEY resolved through the
@@ -517,6 +520,9 @@ export const PATH_OVERRIDES = new Map([
   ['scores.gaston-day.median', false],
   ['scores.gaston-day.mean', false],
   ['scores.gaston-day.mid50', false],
+  ['scores.southlake-christian.median', false],
+  ['scores.southlake-christian.mean', false],
+  ['scores.southlake-christian.mid50', false],
   // `compareAs` (metricValues.ts) — a ranking-strategy ENUM ('span' | 'sum' |
   // 'fraction' | …) consumed by Compare's leader logic, never display text.
   ['compareAs', false],
@@ -534,6 +540,7 @@ export const PATH_OVERRIDES = new Map([
   ['quals.carmel-christian.kind', false],
   ['quals.hickory-grove-christian.kind', false],
   ['quals.gaston-day.kind', false],
+  ['quals.southlake-christian.kind', false],
   // The two K–8 schools are Compare columns on the five COMPARE_K8_TOPICS (Faith,
   // plans faithcompare and k8compare; Summer, After School and Financial Aid, plan
   // k8compare; Admissions, plan admissionscompare), so they carry values, subs and

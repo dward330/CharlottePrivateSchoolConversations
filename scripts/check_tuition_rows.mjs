@@ -88,6 +88,9 @@ const GRADE_BANDS = {
   // need an Upper School are null and render "Ends at grade 8".
   'trinity-episcopal': { msStart: 6, grades: { ...span('Grades K–5', 'K', 5), ...span('Grades 6–8', 6, 8) } },
   'charlotte-prep': { msStart: 5, grades: { PK: 'Transitional K (8:30–2:30)', K: 'Kindergarten', ...span('Grades 1–4', 1, 4), ...span('Grades 5–8', 5, 8) } },
+  // SouthLake Christian: six published bands, and its Middle School (grades 5–8)
+  // crosses two of them, so tuition-middle is the grade 7–8 band.
+  'southlake-christian': { msStart: 5, grades: { PK: 'Junior Kindergarten', K: 'Kindergarten', ...span('Grades 1–4', 1, 4), ...span('Grades 5–6', 5, 6), ...span('Grades 7–8', 7, 8), ...span('Grades 9–12', 9, 12) } },
 }
 
 /** The divisions each tuition row needs; must equal each row's `needsDivisions`. */

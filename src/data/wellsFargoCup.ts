@@ -216,7 +216,6 @@ export const CUP_HIGH_SCHOOLS: Record<string, string> = {
   'coastal-christian': 'Coastal Christian High School',
   'high-point-christian': 'High Point Christian Academy',
   'arendell-parrott': 'Arendell Parrott Academy',
-  'southlake-christian': 'SouthLake Christian Academy',
   'concord-academy': 'Concord Academy',
   'berean-baptist': 'Berean Baptist Academy',
   watauga: 'Watauga High School',

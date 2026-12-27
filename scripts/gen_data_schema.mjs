@@ -246,7 +246,7 @@ const STRUCTURED = [
   { topic: 'after-school', file: 'afterSchool.ts', reg: 'AFTER_SCHOOL_CARDS', root: 'AfterSchoolProgram', dir: 'afterSchoolPrograms' },
   { topic: 'summer-programs', file: 'summerPrograms.ts', reg: 'SUMMER_CARDS', root: 'SummerProgram', dir: 'summer' },
   // On Compare since 2026-12-08 (plan `admissionscompare`) through nineteen
-  // compareOnly `adm-*` rows in five groups for all 13 schools, opening on the six
+  // compareOnly `adm-*` rows in five groups for all 14 schools, opening on the six
   // default schools like College Support, K-8 schools offered (COMPARE_K8_TOPICS),
   // gated by check:admrows. Rows out of the row floor; the area stays in the area floor.
   { topic: 'admissions', file: 'admissionsPrograms.ts', reg: 'ADMISSIONS_CARDS', root: 'AdmissionsProgram', dir: 'admissionsPrograms' },
@@ -941,9 +941,9 @@ for (const s of STRUCTURED) {
   }
   if (s.topic === 'admissions') {
     // Plan `admissionscompare` (2026-12-08, user-approved design).
-    w('**On Compare (plan `admissionscompare`, 2026-12-08), the topic has cells for all 13 schools**')
+    w('**On Compare (plan `admissionscompare`, 2026-12-08), the topic has cells for all 14 schools**')
     w('and opens on the six default schools, like College Support (user, 2026-12-08). The picker')
-    w('offers all 13, K-8 schools included (`COMPARE_K8_TOPICS`). Its nineteen `adm-*` rows are `compareOnly`, `textValues` and')
+    w('offers all 14, K-8 schools included (`COMPARE_K8_TOPICS`). Its nineteen `adm-*` rows are `compareOnly`, `textValues` and')
     w('`noLead`, and sit under five headings with no Key stats heading: Key dates · <cycle> entry')
     w('(`keyDates`: deadline and decision for TK/JK, K, 6th and 9th grade), What it costs to apply')
     w('(`applyCosts`), Testing (`admTesting`), Visit, interview and references (`visitReferences`)')

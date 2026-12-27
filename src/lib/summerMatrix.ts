@@ -103,6 +103,12 @@ export const SUMMER_CATEGORY_ALIASES: Record<string, SummerRowKey[] | null> = {
   'Early School Camps': ['dayCamp'],
   'Half-Day Specialty Camps': null,
   'Nike Soccer Camp': ['sports'],
+  // SouthLake Christian, summer 2026 (plan add-southlake-christian). Its camp
+  // calendar has no categories, so the filters are ours. Eight reuse labels
+  // above ('Sports', 'Arts & crafts', 'Performing arts', 'STEM', 'Cooking',
+  // 'Academic', 'Games', 'Day camp'). "Themed & more" holds the camps whose
+  // names do not say what they do (Disney, Barbie, JEFFA …): a generic bucket.
+  'Themed & more': null,
 }
 
 /** Row → a camp NAME in that school's catalog, for a school whose filters are not activities. */
@@ -134,6 +140,8 @@ export const SUMMER_OVERRIDES: Record<string, Partial<Record<SummerRowKey, strin
   },
   // A cooking camp filed under "Classic Camp, Life Skills, and Adventure".
   'charlotte-country-day': { culinary: 'Cooking Around the World with Ms. Alfano' },
+  // A worship dance camp, filed under "Performing arts" (plan add-southlake-christian).
+  'southlake-christian': { faith: 'Lyrical Worship Dance Camp' },
 }
 
 /**

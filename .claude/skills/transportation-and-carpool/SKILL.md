@@ -274,7 +274,7 @@ Never list cards, fields or keys from memory.
 
 ## Step 2 — read the school's site
 
-**Use Claude in Chrome**, in the main thread. Nine of thirteen roster sites answer a
+**Use Claude in Chrome**, in the main thread. Ten of fourteen roster sites answer a
 scripted fetch with a Cloudflare challenge. Open a new tab and close it at the end.
 
 - Read **`textContent`**, not `innerText`: accordions, tabs and pop-up tiles hide their text.

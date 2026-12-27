@@ -32,7 +32,7 @@
 //
 // The card is optional, and a school with no admissions research simply has no
 // entry — the section then does not render at all, which is the honest outcome
-// for a school with no guide. One of the thirteen schools (Davidson Day) has no
+// for a school with no guide. One of the fourteen schools (Davidson Day) has no
 // guide today; its admissions research feeds Compare only.
 
 /* ---------------------------------------------------------------- shared -- */
@@ -317,6 +317,13 @@ const TITLE_OVERRIDES: Record<string, Partial<Record<AdmissionsCardKey, string>>
   'charlotte-catholic': {
     guide: 'Grade-by-Grade Application Guide — 9–12 · International',
   },
+  // SouthLake Christian is JK–12 and its calendar breaks once, at Kindergarten →
+  // Grade 1: JK and Kindergarten apply by December 31 and Grades 1–12 by January
+  // 31. Its youngest grade is Junior Kindergarten (JK), and one process covers
+  // Grades 1–12, so the shared title's "TK/K · 1–5 · 6–12" fits neither band.
+  'southlake-christian': {
+    guide: 'Grade-by-Grade Application Guide — JK/K · 1–12',
+  },
 }
 
 /**
@@ -366,14 +373,16 @@ import { carmelChristian } from './admissionsPrograms/carmel-christian.ts'
 import { cannon } from './admissionsPrograms/cannon.ts'
 import { gastonDay } from './admissionsPrograms/gaston-day.ts'
 import { charlotteCatholic } from './admissionsPrograms/charlotte-catholic.ts'
+import { southlakeChristian } from './admissionsPrograms/southlake-christian.ts'
 
 /**
- * TWELVE schools, not thirteen. **The other one is deliberately absent.**
+ * THIRTEEN schools, not fourteen. **The other one is deliberately absent.**
  *
  * The topic infrastructure is school-agnostic, but a guide ships for Providence
  * Day, Charlotte Country Day, Charlotte Christian, Charlotte Latin, Covenant
  * Day, Hickory Grove Christian, Trinity Episcopal, Charlotte Prep, Carmel
- * Christian, Cannon, Gaston Day and Charlotte Catholic only. The other one
+ * Christian, Cannon, Gaston Day, Charlotte Catholic and SouthLake Christian
+ * only. The other one
  * (Davidson Day) holds Admissions Compare cells from a live-page record under
  * `source-material/admissions/_compare/`, whose `_` prefix keeps the ingest out
  * of it. With no source files under `source-material/admissions/<school>/`, the
@@ -398,6 +407,7 @@ const PROGRAMS: Record<string, AdmissionsProgram> = {
   cannon,
   'gaston-day': gastonDay,
   'charlotte-catholic': charlotteCatholic,
+  'southlake-christian': southlakeChristian,
 }
 
 /* ---------------------------------------------------------- translations -- */

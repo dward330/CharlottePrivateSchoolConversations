@@ -72,7 +72,15 @@
 > school writes the institution as "Queens University of Charlotte", and
 > Providence Day lists "Queens University Belfast" separately.
 
-## Linked (958)
+> **Added 2026-12-27 (plan `add-southlake-christian`).** SouthLake Christian Academy’s
+> undated college list brought 70 names no earlier list had: 56 are linked below and 14
+> are in the unlinkable table. Each new homepage was fetched with `curl` that day and its
+> page title or body was read for the institution’s name. Two answered 403 to the scripted
+> fetch (manhattan.edu and usmma.edu) and are recorded that way. Eleven rows are the list’s
+> own spelling, or an earlier name, of an institution this table already linked, and point
+> at the same URL. The counts in the paragraph above are the 2026-09-16 figures.
+
+## Linked (1014)
 
 | College (as the school lists write it) | Homepage | Verification |
 |---|---|---|
@@ -108,6 +116,7 @@
 | Austin Peay State University | https://www.apsu.edu | 200 |
 | Ave Maria University | https://www.avemaria.edu | 200 |
 | Averett University | https://www.averett.edu | 200 |
+| Azusa Pacific University | https://www.apu.edu | 200; page title "Azusa Pacific University" (added 2026-12-27 for SouthLake Christian’s list) |
 | Babson College | https://www.babson.edu | 200 |
 | Ball State University | https://www.bsu.edu | 200 |
 | Bard College | https://www.bard.edu | 200 |
@@ -122,6 +131,7 @@
 | Belmont Abbey College | https://belmontabbeycollege.edu | 200 via redirect |
 | Belmont University | https://www.belmont.edu | 200 |
 | Beloit College | https://www.beloit.edu | 200 |
+| Bemidji State University | https://www.bemidjistate.edu | 200; page title "Bemidji State University" (added 2026-12-27 for SouthLake Christian’s list) |
 | Benedict College | https://benedict.edu | 200 via redirect |
 | Benedictine College | https://www.benedictine.edu | 200 |
 | Benedictine University | https://ben.edu | 200 via redirect |
@@ -129,6 +139,7 @@
 | Bentley University | https://www.bentley.edu | 200 |
 | Berklee College of Music | https://www.berklee.edu | 200 |
 | Berry College | https://www.berry.edu | 200 |
+| Bethune-Cookman University | https://www.cookman.edu | 200; page names Bethune-Cookman University, Daytona Beach (added 2026-12-27 for SouthLake Christian’s list) |
 | Binghamton University | https://www.binghamton.edu | 200; root serves 200 and redirects to an /index.php template path — the root is what is stored, per the root-domain rule |
 | Biola University | https://www.biola.edu | 200 |
 | Birmingham Southern College | https://www.bsc.edu | 200 |
@@ -147,10 +158,12 @@
 | Brandeis University | https://www.brandeis.edu | 200 |
 | Brenau University | https://www.brenau.edu | 200 |
 | Brevard College | https://brevard.edu | 200 via redirect |
+| Brewton-Parker College | https://bpc.edu | 200 via redirect (www dropped); the college now calls itself Brewton-Parker Christian University (added 2026-12-27 for SouthLake Christian’s list) |
 | Bridgewater College | https://www.bridgewater.edu | 200 |
 | Brigham Young University | https://www.byu.edu | 200 |
 | Brigham Young University–Idaho | https://www.byui.edu | 200 |
 | Brock University | https://brocku.ca | 200 (bot-blocked in curl/WebFetch, confirmed live via Google index) |
+| Broward College | https://www.broward.edu | 200; page title "Broward College" (added 2026-12-27 for SouthLake Christian’s list) |
 | Brown University | https://www.brown.edu | 200 |
 | Brunel University London | https://www.brunel.ac.uk | 200 (added 2026-11-04, Charlotte Latin) |
 | Brunswick Community College | https://brunswickcc.edu | 200 via redirect |
@@ -158,8 +171,11 @@
 | Bryn Mawr College | https://www.brynmawr.edu | 200 |
 | Bucknell University | https://www.bucknell.edu | 200 |
 | Butler University | https://www.butler.edu | 200 |
+| Cabarrus College of Health Sciences | https://cabarruscollege.edu | 200 via redirect (www dropped); page title names Cabarrus College of Health Sciences (added 2026-12-27 for SouthLake Christian’s list) |
 | Cairn University | https://cairn.edu | 200 via redirect from www.cairn.edu |
 | Cal Poly | https://www.calpoly.edu | 200; Cal Poly, San Luis Obispo — same institution as the California Polytechnic State University rows (browser-confirmed 2026-11-07) |
+| Caldwell Community College | https://cccti.edu | 200 via redirect (www dropped); Caldwell Community College & Technical Institute, Hudson, NC, the list's shorter spelling of the row below (added 2026-12-27 for SouthLake Christian’s list) |
+| Caldwell Community College &Tech Institute | https://cccti.edu | 200 via redirect (www dropped); page title "Caldwell Community College & TI"; the missing space is the list's own (added 2026-12-27 for SouthLake Christian’s list) |
 | California Baptist University | https://calbaptist.edu | 200 via redirect from www.calbaptist.edu |
 | California Institute of Technology | https://www.caltech.edu | 200 |
 | California Institute of the Arts | https://calarts.edu | 200 via redirect from www.calarts.edu; "CalArts Home" (browser-confirmed 2026-11-07) |
@@ -167,7 +183,9 @@
 | California Polytechnic State University (San Luis Obispo) | https://www.calpoly.edu | 200 |
 | California State University (Bakersfield) | https://www.csub.edu | 200 |
 | California State University Long Beach | https://www.csulb.edu | 200 |
+| California State University at Los Angeles | https://www.calstatela.edu | 200; page title "Cal State LA" (added 2026-12-27 for SouthLake Christian’s list) |
 | California State University–Fresno | https://www.fresnostate.edu | 200 |
+| Calvin College | https://calvin.edu | 200; the college's former name: the page title is "Calvin University | Grand Rapids, Michigan" (added 2026-12-27 for SouthLake Christian’s list) |
 | Calvin University | https://calvin.edu | 200 via redirect from www.calvin.edu |
 | Campbell University | https://www.campbell.edu | 200 |
 | Cape Breton University | https://www.cbu.ca | 200 |
@@ -178,11 +196,13 @@
 | Carnegie Mellon University | https://www.cmu.edu | 200 |
 | Carolina University | https://carolinau.edu | 200 OK; Winston-Salem, NC institution (formerly Piedmont International University) per project's standing Carolinas-reading rule |
 | Carson-Newman University | https://www.cn.edu | 200 |
+| Carthage College | https://www.carthage.edu | 200; page title "Carthage College" (added 2026-12-27 for SouthLake Christian’s list) |
 | Case Western Reserve University | https://case.edu | 200 via redirect from www.case.edu |
 | Catawba College | https://www.catawba.edu | 200 |
 | Catawba University | https://www.catawba.edu | 200 same institution as Catawba College |
 | Catholic University of America | https://www.catholic.edu | 200 site blocks curl/bot UA with 403; verified live via browser fetch |
 | Cedarville University | https://www.cedarville.edu | 200 |
+| Central College | https://central.edu | 200; page title "Central College" (Pella, Iowa), the one institution with this exact name (added 2026-12-27 for SouthLake Christian’s list) |
 | Central Michigan University | https://www.cmich.edu | 200 blocks default curl UA; 200 with browser UA |
 | Central Piedmont CC | https://www.cpcc.edu | 200 |
 | Central Piedmont Community College | https://www.cpcc.edu | 200 |
@@ -227,6 +247,7 @@
 | Concord University | https://www.concord.edu | 200 |
 | Concordia University (Nebraska) | https://www.cune.edu | 200 |
 | Connecticut College | https://www.conncoll.edu | 200 |
+| Converse College | https://www.converse.edu | 200; the college's former name: the page title is "Converse University" (Spartanburg, SC) (added 2026-12-27 for SouthLake Christian’s list) |
 | Converse University | https://www.converse.edu | 200 OK |
 | Cornell University | https://www.cornell.edu | 200 |
 | Covenant College | https://www.covenant.edu | 200 |
@@ -237,6 +258,7 @@
 | Davenport University | https://www.davenport.edu | 200 |
 | Davidson College | https://www.davidson.edu | 200 |
 | Davidson-Davie Community College | https://www.davidsondavie.edu | 200 |
+| Davis & Elkins College | https://www.dewv.edu | 200; page title names Davis & Elkins College (added 2026-12-27 for SouthLake Christian’s list) |
 | Daytona State College | https://www.daytonastate.edu | 200 |
 | DePaul University | https://www.depaul.edu | 200 |
 | DePauw University | https://www.depauw.edu | 200 |
@@ -246,6 +268,7 @@
 | Delta State University | https://www.deltastate.edu | 403 (bot-blocked; confirmed live via search) |
 | Denison University | https://denison.edu | 200 |
 | Dickinson College | https://www.dickinson.edu | 200 |
+| Dordt College | https://www.dordt.edu | 200; the college's former name: the page title is "Dordt University" (added 2026-12-27 for SouthLake Christian’s list) |
 | Drake University | https://www.drake.edu | 200 |
 | Drew University | https://drew.edu | 200 via redirect (www dropped) |
 | Drexel University | https://drexel.edu | 200 |
@@ -278,6 +301,7 @@
 | Emory University | https://www.emory.edu | 200 |
 | Emory University–Oxford | https://oxford.emory.edu | 200 |
 | Emory and Henry College | https://www.emoryhenry.edu | 200 via redirect from ehc.edu |
+| Emory-Riddle Aeronautical University | https://erau.edu | misspelling resolved to Embry-Riddle Aeronautical University, the same URL as its correctly spelled rows (added 2026-12-27 for SouthLake Christian’s list) |
 | Endicott College | https://www.endicott.edu | 200 |
 | Erskine College | https://www.erskine.edu | 200 |
 | Fairfield University | https://www.fairfield.edu | 200 |
@@ -285,6 +309,7 @@
 | Fashion Institute of Design & Merchandising | https://asufidm.asu.edu | 200; FIDM closed as independent school 2025, absorbed into ASU as ASU FIDM |
 | Fashion Institute of Technology | https://www.fitnyc.edu | 200 |
 | Fayetteville State University | https://www.uncfsu.edu | 200 |
+| Ferrum College | https://www.ferrum.edu | 200; page title "Ferrum College" (added 2026-12-27 for SouthLake Christian’s list) |
 | Fisher College | https://www.fisher.edu | 200 |
 | Fisk University | https://www.fisk.edu | 200 |
 | Flagler College | https://www.flagler.edu | 200 |
@@ -325,6 +350,7 @@
 | Grace College | https://www.grace.edu | 200 |
 | Grand Canyon University | https://www.gcu.edu | 200 |
 | Greensboro College | https://www.greensboro.edu | 200 |
+| Greenville College | https://www.greenville.edu | 200; the college's former name: the page title is "Greenville University" (Illinois) (added 2026-12-27 for SouthLake Christian’s list) |
 | Greenville University | https://www.greenville.edu | 200 |
 | Grinnell College | https://www.grinnell.edu | 200 |
 | Grove City College | https://www.gcc.edu | 200 |
@@ -334,6 +360,7 @@
 | Hampden-Sydney College | https://www.hsc.edu | 200 |
 | Hampshire College | https://www.hampshire.edu | 200 |
 | Hampton University | https://www.hamptonu.edu | 200 via redirect to home.hamptonu.edu |
+| Hampton-Sydney College | https://www.hsc.edu | misspelling resolved to Hampden-Sydney College, the same URL as its correctly spelled row (added 2026-12-27 for SouthLake Christian’s list) |
 | Harding University | https://www.harding.edu | 200 |
 | Harvard University | https://www.harvard.edu | 200 |
 | Harvey Mudd College | https://www.hmc.edu | 200 |
@@ -348,6 +375,7 @@
 | Hofstra University | https://www.hofstra.edu | 200 |
 | Hollins University | https://www.hollins.edu | 200 (403 under default curl UA; bot-blocked, 200 with browser UA) |
 | Holy Cross College | https://www.hcc-nd.edu | 200; Holy Cross College, Notre Dame IN |
+| Hope College | https://hope.edu | 200; page title "Hope College | Christian Liberal Arts College in Holland, MI" (added 2026-12-27 for SouthLake Christian’s list) |
 | Houghton University | https://www.houghton.edu | 200 |
 | Houston Baptist University | https://hc.edu | 200 via redirect; institution renamed Houston Christian University in 2023 |
 | Howard University | https://howard.edu | 200 |
@@ -382,6 +410,7 @@
 | Kent State University | https://www.kent.edu | 200 |
 | Kenyon College | https://www.kenyon.edu | 200 |
 | Kettering University | https://www.kettering.edu | 200 (added 2026-11-04, Charlotte Latin) |
+| King College | https://www.king.edu | the former name of King University (Bristol, TN), the same URL as its row (added 2026-12-27 for SouthLake Christian’s list) |
 | King University | https://www.king.edu | 200 |
 | King's College London | https://www.kcl.ac.uk | 200 OK; UK institution, distinct row from "The King's College" (NYC) |
 | King’s College London | https://www.kcl.ac.uk | 200 |
@@ -391,6 +420,7 @@
 | Lafayette College | https://www.lafayette.edu | 200 |
 | Lake Forest College | https://www.lakeforest.edu | 200 |
 | Lakeland University | https://www.lakeland.edu | 200 via redirect (no www) |
+| Lander University | https://www.lander.edu | 200; page title "Lander University – Greenwood, South Carolina" (added 2026-12-27 for SouthLake Christian’s list) |
 | Lawrence Technological University | https://www.ltu.edu | 200 via redirect (no www) |
 | Lawrence University | https://www.lawrence.edu | 200, title "Liberal Arts College | Appleton, WI" (added 2026-11-04, Charlotte Latin) |
 | LeTourneau University | https://www.letu.edu | 200 |
@@ -426,12 +456,16 @@
 | Lynn University | https://www.lynn.edu | 403 to curl (bot-protection); verified real domain via search |
 | Macalester College | https://www.macalester.edu | 200 |
 | Malone University | https://www.malone.edu | 200 |
+| Manchester University | https://www.manchester.edu | 200; page title "Manchester University" (Indiana) (added 2026-12-27 for SouthLake Christian’s list) |
+| Manhattan College | https://manhattan.edu | 403 (Cloudflare bot-challenge; known domain of Manhattan University, the college's current name) (added 2026-12-27 for SouthLake Christian’s list) |
 | Manhattan School of Music | https://www.msmnyc.edu | 200 |
 | Manhattan University | https://manhattan.edu | 200 OK after redirect to https://manhattan.edu/; formerly Manhattan College, Riverdale NY, renamed 2024 |
+| Marietta College | https://www.marietta.edu | 200; page title "Marietta College" (Ohio) (added 2026-12-27 for SouthLake Christian’s list) |
 | Marion Military Institute | https://www.marionmilitary.edu | 200 (redirects to non-www) |
 | Marist College | https://www.marist.edu | 200 |
 | Marist University | https://www.marist.edu | 200 |
 | Marquette University | https://www.marquette.edu | 200 |
+| Mars Hill College | https://www.mhu.edu | 200; the college's former name: the page title is "Mars Hill University, near Asheville, North Carolina" (added 2026-12-27 for SouthLake Christian’s list) |
 | Mars Hill University | https://www.mhu.edu | 200 |
 | Marshall University | https://www.marshall.edu | 200 |
 | Mary Baldwin University | https://www.marybaldwin.edu | 200 (redirects to non-www) |
@@ -441,6 +475,7 @@
 | Massachusetts College of Art and Design | https://www.massart.edu | 200 (redirects to non-www) |
 | Massachusetts College of Pharmacy & Health Sciences | https://www.mcphs.edu | 200 |
 | Massachusetts Institute of Technology | https://www.mit.edu | 200 |
+| Massachusetts Maritime Academy | https://www.maritime.edu | 200; page title "Massachusetts Maritime Academy" (added 2026-12-27 for SouthLake Christian’s list) |
 | Mayville State University | https://www.mayvillestate.edu | 200 |
 | McDaniel College | https://www.mcdaniel.edu | 200 |
 | McGill University | https://www.mcgill.ca | 200 |
@@ -448,6 +483,7 @@
 | Meredith College | https://www.meredith.edu | 200 |
 | Merrimack College | https://www.merrimack.edu | 200 |
 | Messiah University | https://www.messiah.edu | 200 |
+| Methodist College | https://www.methodist.edu | the former name of Methodist University (Fayetteville, NC), the same URL as its row; Carolinas reading (added 2026-12-27 for SouthLake Christian’s list) |
 | Methodist University | https://www.methodist.edu | 200 |
 | Metropolitan State University of Denver | https://www.msudenver.edu | 200 |
 | Miami University | https://www.miamioh.edu | 200 (redirects to non-www) |
@@ -460,6 +496,7 @@
 | Middle Tennessee State University | https://www.mtsu.edu | 200 |
 | Middlebury College | https://www.middlebury.edu | 200 |
 | Midland University | https://www.midlandu.edu | 403 to curl (bot-protection); verified real domain via search |
+| Milligan College | https://milligan.edu | 200 via redirect (www dropped); the college's former name: the page title is "Milligan University" (added 2026-12-27 for SouthLake Christian’s list) |
 | Milligan University | https://www.milligan.edu | 200 (redirects to non-www) |
 | Millikin University | https://www.millikin.edu | 200 |
 | Milwaukee Institute of Art & Design | https://www.miad.edu | 200 |
@@ -468,21 +505,26 @@
 | Mississippi State University | https://www.msstate.edu | 200 |
 | Missouri State University | https://www.missouristate.edu | 200 |
 | Missouri University of Science and Technology | https://www.mst.edu | 200 |
+| Molloy College | https://www.molloy.edu | 200; the college's former name: the page names Molloy University, Rockville Centre (added 2026-12-27 for SouthLake Christian’s list) |
 | Molloy University | https://www.molloy.edu | 200 |
 | Monmouth University | https://www.monmouth.edu | 200 |
 | Montana State University | https://www.montana.edu | 200 |
 | Montclair State University | https://www.montclair.edu | 200 |
 | Montreat College | https://www.montreat.edu | 200 |
 | Moody Bible Institute | https://www.moody.edu | 200 |
+| Moravian College | https://www.moravian.edu | 200; the college's former name: the page title is "Moravian University" (added 2026-12-27 for SouthLake Christian’s list) |
 | Morehead State University | https://www.moreheadstate.edu | 200 |
 | Morehouse College | https://www.morehouse.edu | 200 (redirects to non-www) |
 | Morgan State University | https://www.morgan.edu | 200 |
 | Mount Holyoke College | https://www.mtholyoke.edu | 200 |
+| Mount Mercy College | https://www.mtmercy.edu | 200; the college's former name: the page names Mount Mercy University, Cedar Rapids (added 2026-12-27 for SouthLake Christian’s list) |
 | Mount Saint Mary College | https://www.msmc.edu | 200 OK; Newburgh, NY institution |
 | Muhlenberg College | https://www.muhlenberg.edu | 200 |
 | Muskingum University | https://www.muskingum.edu | 200 |
 | NC A&T State University | https://www.ncat.edu | 200 (browser UA; plain curl bot-blocked 403) |
+| NC Agriculture & Technical State University | https://www.ncat.edu | the list's spelling of North Carolina A&T State University, the same URL as its rows (added 2026-12-27 for SouthLake Christian’s list) |
 | NC State University | https://www.ncsu.edu | 200; UNC-dashboard spelling for the NC publics card, same institution as North Carolina State University |
+| NC Wesleyan College | https://ncwu.edu | 200; the college's former name: the page title is "North Carolina Wesleyan University | Rocky Mount, NC" (added 2026-12-27 for SouthLake Christian’s list) |
 | Nazareth University | https://www2.naz.edu | 200 |
 | New College of Florida | https://www.ncf.edu | 200 |
 | New Jersey Inst. of Technology | https://www.njit.edu | 200 |
@@ -505,6 +547,7 @@
 | Northeastern University | https://www.northeastern.edu | 200 |
 | Northern Illinois University | https://www.niu.edu | 200 |
 | Northwestern University | https://www.northwestern.edu | 200 |
+| Northwood University | https://www.northwood.edu | 200; page title "Northwood University" (added 2026-12-27 for SouthLake Christian’s list) |
 | Norwich University | https://www.norwich.edu | 200 |
 | Nova Southeastern University | https://www.nova.edu | 200 |
 | Oberlin College | https://www.oberlin.edu | 200 |
@@ -524,6 +567,7 @@
 | Oregon State University | https://oregonstate.edu | 301->200 (www redirects to bare domain) |
 | Otis College of Art and Design | https://www.otis.edu | 200 |
 | Otterbein University | https://www.otterbein.edu | 200 |
+| Oxford College at Emory University | https://oxford.emory.edu | 200; page title "Oxford College | Emory University"; its own site on an Emory subdomain (added 2026-12-27 for SouthLake Christian’s list) |
 | Oxford College of Emory University | https://www.oxford.emory.edu | 200 |
 | Pace University | https://www.pace.edu | 200 |
 | Pace University (New York City) | https://www.pace.edu | 200 |
@@ -602,6 +646,7 @@
 | SUNY University at Buffalo | https://www.buffalo.edu | 200 |
 | SUNY at Binghamton | https://www.binghamton.edu | 200 |
 | SUNY New Paltz | https://www.newpaltz.edu | 200 (key re-spelled 2026-11-04 from "SUNY at New Paltz", the 2023–25 Latin spelling; the 2026–27 profile writes "SUNY New Paltz") |
+| Saint Anselm College | https://www.anselm.edu | 200; page title "Saint Anselm College" (added 2026-12-27 for SouthLake Christian’s list) |
 | Saint Augustine's University | https://www.st-aug.edu | 200 OK; Raleigh, NC HBCU. Note: filed Chapter 11 bankruptcy April 2026 and cancelled Fall 2026 classes, but the institution has not closed and its official site remains live |
 | Saint Francis University | https://www.francis.edu | 200 |
 | Saint Joseph's University | https://www.sju.edu | 200 OK; Philadelphia, PA institution |
@@ -631,9 +676,12 @@
 | Seattle University | https://www.seattleu.edu | 200 |
 | Seton Hall University | https://www.shu.edu | 200 |
 | Seton Hill University | https://www.setonhill.edu | 200 |
+| Sewanee-The University of the South | https://new.sewanee.edu | the list's spelling of Sewanee: The University of the South, the same URL as its rows (added 2026-12-27 for SouthLake Christian’s list) |
 | Sewanee: The University of the South | https://new.sewanee.edu | 200 via redirect from www.sewanee.edu |
 | Sewanee: University of the South | https://new.sewanee.edu | 200 via redirect from www.sewanee.edu |
+| Shaw University | https://www.shawu.edu | 200; page title "Shaw University | An HBCU for the Future" (added 2026-12-27 for SouthLake Christian’s list) |
 | Shenandoah University | https://www.su.edu | 200 |
+| Shorter University | https://www.shorter.edu | 200; page names Shorter University, Rome, GA (added 2026-12-27 for SouthLake Christian’s list) |
 | Siena University | https://www.siena.edu | 200 |
 | Simmons University | https://www.simmons.edu | 200 |
 | Skidmore College | https://www.skidmore.edu | 200 |
@@ -642,6 +690,7 @@
 | South Carolina State University | https://www.scsu.edu | 200 |
 | South Piedmont CC | https://spcc.edu | 200 |
 | Southeastern CC | https://sccnc.edu | 200 via redirect from www.sccnc.edu |
+| Southeastern Louisiana University | https://www.southeastern.edu | 200; page title "Southeastern Louisiana University" (added 2026-12-27 for SouthLake Christian’s list) |
 | Southeastern University | https://www.seu.edu | 403 Cloudflare bot-block (domain confirmed live) |
 | Southeastern Baptist Theological Seminary | https://www.sebts.edu | verified 2026-11-04 in Chrome (hgprofile): page titled "Southeastern Baptist Theological Seminary", "Southeastern Seminary in Wake Forest, North Carolina"; 403 Cloudflare to plain curl |
 | Southern Connecticut State University | https://www.southernct.edu | 200 |
@@ -663,6 +712,7 @@
 | St. Olaf College | https://wp.stolaf.edu | 200 |
 | St. Xavier University | https://www.sxu.edu | 200 |
 | Stanford University | https://www.stanford.edu | 200 (curl requires browser UA; default UA gets 403 from bot protection) |
+| State University of New York (SUNY) at Buffalo | https://www.buffalo.edu | the list's spelling of the University at Buffalo, the same URL as its SUNY Buffalo rows (added 2026-12-27 for SouthLake Christian’s list) |
 | Stetson University | https://www.stetson.edu | 403 bot-block (Cloudflare); domain confirmed correct via search |
 | Stevens Institute of Technology | https://www.stevens.edu | 200 |
 | Stevenson University | https://www.stevenson.edu | 200 |
@@ -722,6 +772,7 @@
 | The University of Texas | https://www.utexas.edu | 200 |
 | The University of Texas at Austin | https://www.utexas.edu | 200, title "The University of Texas at Austin" (2026-12-19, plan carmelrefresh) |
 | The University of Texas at Dallas | https://www.utdallas.edu | 200 |
+| The University of Texas, Austin | https://www.utexas.edu | the list's spelling of The University of Texas at Austin, the same URL as its rows (added 2026-12-27 for SouthLake Christian’s list) |
 | The University of Virginia's College at Wise | https://www.uvawise.edu | 200 OK; Wise, VA branch campus with its own distinct site |
 | The University of the South | https://www.sewanee.edu | 200 via redirect to new.sewanee.edu |
 | Thomas Jefferson University | https://www.jefferson.edu | 200 |
@@ -739,6 +790,7 @@
 | Tufts University | https://www.tufts.edu | 200 |
 | Tulane University | https://tulane.edu | 200 via redirect from www.tulane.edu |
 | Tulane University of Louisiana | https://tulane.edu | 200 via redirect from www.tulane.edu |
+| Tusculum College | https://site.tusculum.edu | 200 via redirect from www.tusculum.edu; the college's former name: the page title is "Tusculum University" (added 2026-12-27 for SouthLake Christian’s list) |
 | Tuskegee University | https://www.tuskegee.edu | verified 2026-11-04 in Chrome (hgprofile): 200, page titled "Home | Tuskegee University" |
 | Tusculum University | https://www.tusculum.edu | 200 (redirects to site.tusculum.edu) |
 | UNC Charlotte | https://www.charlotte.edu | 200; UNC-dashboard spelling for the NC publics card, same institution as University of North Carolina at Charlotte |
@@ -750,6 +802,7 @@
 | Union Commonwealth University | https://www.unionky.edu | 200 OK; Barbourville, KY institution (formerly Union College) |
 | United States Air Force Academy | https://www.usafa.edu | 200 |
 | United States Coast Guard Academy | https://www.uscga.edu | 200 via redirect (uscga.edu, no www) |
+| United States Merchant Marine Academy | https://www.usmma.edu | 403 (Akamai "Access Denied" to a scripted fetch; the academy's federal domain) (added 2026-12-27 for SouthLake Christian’s list) |
 | United States Military Academy | https://www.westpoint.edu | 200 |
 | United States Military Academy at West Point | https://www.westpoint.edu | 200 |
 | United States Naval Academy | https://www.usna.edu | 200 |
@@ -876,8 +929,10 @@
 | University of Mississippi | https://olemiss.edu | 200 |
 | University of Missouri | https://missouri.edu | 200 |
 | University of Missouri (Kansas City) | https://www.umkc.edu | 200 |
+| University of Mobile | https://umobile.edu | 200; page title "University of Mobile" (added 2026-12-27 for SouthLake Christian’s list) |
 | University of Montana | https://www.umt.edu | 200 |
 | University of Montreal | https://www.umontreal.ca | 200 |
+| University of Mount Union | https://www.mountunion.edu | 200; page title "University of Mount Union" (added 2026-12-27 for SouthLake Christian’s list) |
 | University of NC at Asheville | https://www.unca.edu | 200 |
 | University of NC at Chapel Hill | https://www.unc.edu | 200 (browser UA; curl default UA got 403) |
 | University of NC at Charlotte | https://www.charlotte.edu | 200 |
@@ -890,6 +945,9 @@
 | University of Nevada-Reno | https://www.unr.edu | 200 |
 | University of New England | https://www.une.edu | 200 |
 | University of New Hampshire | https://www.unh.edu | 200 |
+| University of New Hampshire at Durham | https://www.unh.edu | the list's spelling of the University of New Hampshire, whose main campus is Durham; the same URL as its rows (added 2026-12-27 for SouthLake Christian’s list) |
+| University of New Haven | https://www.newhaven.edu | 200; page title "University of New Haven" (added 2026-12-27 for SouthLake Christian’s list) |
+| University of New Mexico | https://www.unm.edu | 200; page title "The University of New Mexico" (added 2026-12-27 for SouthLake Christian’s list) |
 | University of North Alabama | https://www.una.edu | 200 |
 | University of North Carolina (Asheville) | https://www.unca.edu | 200 |
 | University of North Carolina (Chapel Hill) | https://www.unc.edu | 200 (browser UA; curl default UA got 403) |
@@ -951,6 +1009,7 @@
 | University of South Carolina–Aiken | https://www.usca.edu | 200 |
 | University of South Florida | https://www.usf.edu | 200 |
 | University of South Florida (Main Campus) | https://www.usf.edu | 200 |
+| University of South Florida, Tampa | https://www.usf.edu | the list's spelling of the University of South Florida, whose main campus is Tampa; the same URL as its rows (added 2026-12-27 for SouthLake Christian’s list) |
 | University of Southampton | https://www.southampton.ac.uk | 200 |
 | University of Southern California | https://www.usc.edu | 200 |
 | University of Southern Maine | https://usm.maine.edu | 200 |
@@ -967,6 +1026,7 @@
 | University of Tennessee at Chattanooga | https://www.utc.edu | 200 (added 2026-11-04, Charlotte Latin) |
 | University of Texas | https://www.utexas.edu | 200 (flagship UT Austin; "University of Texas" with no campus commonly refers to Austin) |
 | University of Texas–San Antonio | https://www.utsa.edu | 200 |
+| University of Toledo | https://www.utoledo.edu | 200; page title "University of Toledo" (added 2026-12-27 for SouthLake Christian’s list) |
 | University of Toronto | https://www.utoronto.ca | 200 |
 | University of Toronto (Canada) | https://www.utoronto.ca | 200 |
 | University of Tulsa | https://utulsa.edu | 200 via redirect from www.utulsa.edu |
@@ -976,6 +1036,7 @@
 | University of Virginia (Main Campus) | https://www.virginia.edu | 200 |
 | University of Washington | https://www.washington.edu | 200 |
 | University of Washington (Seattle Campus) | https://www.washington.edu | 200 |
+| University of West Florida | https://uwf.edu | 200; page title "University of West Florida" (added 2026-12-27 for SouthLake Christian’s list) |
 | University of Westminster | https://www.westminster.ac.uk | 200 |
 | University of Wisconsin | https://www.wisc.edu | 200 (flagship UW-Madison; "University of Wisconsin" with no campus commonly refers to Madison) |
 | University of Wisconsin (Madison) | https://www.wisc.edu | 200 |
@@ -1016,6 +1077,7 @@
 | Washington State University | https://wsu.edu | 200 via redirect from www.wsu.edu |
 | Washington University in St. Louis | https://washu.edu | 200 via redirect from www.wustl.edu |
 | Washington and Lee University | https://www.wlu.edu | 200 |
+| Webber International College | https://www.webber.edu | 200; the list's name for Webber International University (page title) (added 2026-12-27 for SouthLake Christian’s list) |
 | Webster University | https://www.webster.edu | 200 |
 | Wellesley College | https://www.wellesley.edu | 200 |
 | Wentworth Institute of Technology | https://wit.edu | 200 via redirect from www.wit.edu |
@@ -1026,6 +1088,7 @@
 | West Virginia Wesleyan College | https://www.wvwc.edu | 200 |
 | Western Carolina University | https://www.wcu.edu | 200 |
 | Western Colorado University | https://western.edu | 200 via redirect from www.western.edu |
+| Western Illinois University | https://www.wiu.edu | 200; page title "Western Illinois University" (added 2026-12-27 for SouthLake Christian’s list) |
 | Western Kentucky University | https://www.wku.edu | 200 |
 | Western Michigan University | https://wmich.edu | 200 via redirect from www.wmich.edu |
 | Western New England University | https://www.wne.edu | 200 |
@@ -1046,6 +1109,7 @@
 | Wingate University | https://www.wingate.edu | 200 |
 | Winston Salem State University | https://www.wssu.edu | 200 |
 | Winston-Salem State University | https://www.wssu.edu | 200 |
+| Winston-Salem University | https://www.wssu.edu | the list drops the word "State": resolved to Winston-Salem State University, the only institution with this name, the same URL as its rows (added 2026-12-27 for SouthLake Christian’s list) |
 | Winthrop University | https://www.winthrop.edu | 200 |
 | Wisconsin Lutheran College | https://www.wlc.edu | 200 |
 | Wofford College | https://www.wofford.edu | 200 |
@@ -1059,7 +1123,7 @@
 | Young Harris College | https://www.yhc.edu | 200 |
 | Zaytuna College | https://zaytuna.edu | 200 via redirect from www.zaytuna.edu |
 
-## Confirmed unlinkable (18)
+## Confirmed unlinkable (32)
 
 Absent from `COLLEGE_URLS` on purpose — each renders as plain text. Recorded here
 so a later pass does not re-research them, and does not mistake the absence for an
@@ -1067,20 +1131,34 @@ oversight.
 
 | College | Why there is no homepage to link |
 |---|---|
+| Alderson-Broaddus College | no homepage: Alderson Broaddus University (Philippi, WV) closed in 2023 (SouthLake Christian’s list, 2026-12-27) |
+| Aquinas College | no homepage: ambiguous name, Aquinas College (Grand Rapids, MI) vs Aquinas College (Nashville, TN) (SouthLake Christian’s list, 2026-12-27) |
+| Armstrong State University | no homepage: merged into Georgia Southern University in 2018; no site of its own remains (SouthLake Christian’s list, 2026-12-27) |
 | Bethel School of Ministry | no homepage: "Bethel School of Ministry" has no standalone accredited institution site (Bethel Church Redding ministry program, credits via Northwest University) |
 | Bob Jones School of Medicine | no homepage: "Bob Jones School of Medicine" does not exist (BJU has a School of Health Professions, no medical school) |
+| Capernwray Bible College | no homepage: a non-degree Bible school in Lancashire, England (capernwray.org calls itself Capernwray Bible School), not a college or university (SouthLake Christian’s list, 2026-12-27) |
+| Christ for the Nations Institute | no homepage linked: a Bible institute in Dallas; not confirmed as a degree-granting college, so left as plain text (SouthLake Christian’s list, 2026-12-27) |
 | Columbia College | no homepage: ambiguous name, Columbia College SC vs Columbia College Chicago both in same list |
+| Columbia College Hollywood | no homepage: renamed California College of ASU; columbiacollege.edu now redirects to a sub-site of Arizona State University (californiacollege.asu.edu) (SouthLake Christian’s list, 2026-12-27) |
 | Concordia University | no homepage: ambiguous name, multiple independent Concordia University campuses (Irvine, Chicago, Ann Arbor, Wisconsin, St. Paul, Texas, Portland, Montreal) with no single canonical bare-name site |
+| Connecticut School of Broadcasting | no homepage: non-degree trade school, not a college or university (SouthLake Christian’s list, 2026-12-27) |
 | Dark Horse Institute | no homepage: non-degree trade school (audio engineering), not a college/university |
 | Eastern Nazarene College | no homepage: college closed permanently May 2025 |
+| Ellsworth Community College | no distinct campus site: ecc.iavalley.edu redirects to a sub-path of the Iowa Valley Community College District site (iavalley.edu/ecc) (SouthLake Christian’s list, 2026-12-27) |
 | Johnson & Wales University (Charlotte) | no distinct campus site: Charlotte is a sub-page of jwu.edu, no separate root domain |
 | Johnson & Wales University Charlotte | no distinct campus site: Charlotte is a sub-page of jwu.edu, no separate root domain |
 | Marymount Manhattan College | no homepage: merged into Northeastern University in 2026, renamed "Northeastern University – New York City" (mmm.edu no longer resolves; see https://nyc.northeastern.edu) |
 | Mount Ida Campus of UMass Amherst | no distinct campus site: sub-page of UMass Amherst, renamed "Charles River Campus" (see https://www.umass.edu/charles-river) |
 | NASCAR Technical Institute | no distinct campus site: a specialized training program of Universal Technical Institute, not an independent institution (see https://www.uti.edu/programs/automotive/specialized-training/nascar) |
+| Naval Academy Preparatory School (NAPS) | not a degree-granting institution: a one-year preparatory school for the U.S. Naval Academy (SouthLake Christian’s list, 2026-12-27) |
 | Notre Dame College | no homepage: defunct - closed permanently 2024-05-02, ambiguous which Notre Dame College if it weren't |
 | Notre Dame College (Ohio — NOT Univ. of Notre Dame) | no homepage: defunct, Notre Dame College (Ohio) closed permanently 2024-05-02 |
+| Rivendell Sanctuary | not a degree-granting institution: a gap-year program (SouthLake Christian’s list, 2026-12-27) |
+| Saint Joseph University | no homepage: ambiguous name, Saint Joseph’s University (Philadelphia) vs University of Saint Joseph (Connecticut) (SouthLake Christian’s list, 2026-12-27) |
+| Saint Katherine College | no homepage: the University of Saint Katherine (San Marcos, CA) closed in 2024 (SouthLake Christian’s list, 2026-12-27) |
+| St. Andrews Presbyterian College | no homepage: the former name of St. Andrews University (Laurinburg, NC), which closed permanently in May 2025 (SouthLake Christian’s list, 2026-12-27) |
 | St. Andrews University | no homepage: institution permanently closed May 2025 |
+| Torchbearers International | not a degree-granting institution: a network of Bible schools (SouthLake Christian’s list, 2026-12-27) |
 | United States Marine Corps | not a degree-granting institution |
 | University of South Carolina (Lancaster) | no distinct campus site: USC Lancaster has no independent root domain, only https://www.sc.edu/uscl |
 | University of South Carolina, Union | no distinct campus site; USC Union is a Palmetto College branch campus that resolves only to a subpage of the main sc.edu site (sc.edu/about/system_and_campuses/union/), not a distinct root domain |
