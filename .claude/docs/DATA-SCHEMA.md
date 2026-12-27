@@ -7,7 +7,7 @@
 Every level and category of school data this app presents, derived from the code that
 defines it. This is the answer to "what do we hold on a school, and where does it live?"
 
-**14 schools × 16 research areas**, 649 ingested research documents.
+**14 schools × 16 research areas**, 650 ingested research documents.
 
 This file is **generated**. Adding a research area, a card, or a Compare row updates it
 on the next `npm run schema`; `npm run check:schema` fails the build if it has drifted,
@@ -66,7 +66,7 @@ exists yet and **the section does not render at all** for that school.
 | Faith & Spiritual Life | `faith-spiritual-life` | — | 2 | 2 | 2 | — | — | — | 2 | — | — | 2 | — | — | 2 |
 | Student Clubs | `student-clubs` | 11 | 2 | 2 | 10 | 12 | 9 | 3 | 6 | 11 | 2 | 1 | 10 | 1 | 4 |
 | The Arts | `the-arts` | 9 | 2 | 1 | 9 | 9 | 7 | 2 | 8 | 7 | 1 | 3 | 8 | 1 | 2 |
-| Sports | `sports` | 19 | 6 | 6 | 20 | 20 | 20 | 2 | 19 | 21 | 5 | 6 | 22 | 4 | 2 |
+| Sports | `sports` | 19 | 6 | 6 | 20 | 20 | 20 | 2 | 19 | 21 | 5 | 6 | 22 | 5 | 2 |
 | College Support | `college-support` | 12 | 4 | 3 | 13 | 11 | 13 | — | 9 | 13 | 2 | 3 | 13 | 2 | — |
 | High School Placement | `high-school-placement` | — | — | — | — | — | — | 3 | — | — | — | — | — | — | 3 |
 | After School | `after-school` | 5 | 1 | — | 6 | 6 | 6 | 1 | 4 | 5 | 1 | 1 | 7 | 1 | 1 |
@@ -3140,7 +3140,7 @@ date of the merge commit on `main` (day 1), and disappears in the visitor's brow
 from 00:00 UTC on day 31 with no redeploy. The pre-render and the design capture
 suppress every flag, so no static page or design file carries one.
 
-Entries today: 50. `npm run check:newcontent` (in the build) fails on a bad
+Entries today: 51. `npm run check:newcontent` (in the build) fails on a bad
 date, an unknown school, an area the school does not hold, a card key that is not
 that area's, a Compare cell that does not exist, or a duplicate; it lists expired
 entries as safe to delete and suggests school, area and Compare-cell entries for
@@ -3197,6 +3197,7 @@ additions that have none (never a card entry: add those by hand).
 | card | `cannon` | `summer-programs` | `scheduleBuilder` | 2026-12-20 |
 | card | `charlotte-christian` | `summer-programs` | `scheduleBuilder` | 2026-12-20 |
 | card | `charlotte-latin` | `summer-programs` | `scheduleBuilder` | 2026-12-21 |
+| card | `southlake-christian` | `sports` | `cup` | 2026-12-28 |
 | school | `southlake-christian` | — | — | 2026-12-27 |
 
 ## 6. Adding to the schema

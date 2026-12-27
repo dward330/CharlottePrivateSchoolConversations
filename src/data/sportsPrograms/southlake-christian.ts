@@ -8,12 +8,15 @@
 //  - "… - Sports - Varsity Roster Cross-Reference 2026.md" (what was read and
 //    what was found empty).
 //
-// SIX of eight cards render. Two are left out:
-//  - 1b Wells Fargo Cup — the card is the `/wells-fargo-cup` follow-up plan. The
-//    shared ledger already holds the school's six seasons, and the three Cup
-//    Compare rows are typed from it. Do NOT add a `cup` key here.
+// SEVEN of eight cards render. One is left out:
 //  - 1h National Stage & NIL — no national schedule, national ranking or NIL
 //    story exists for this regional NCISAA 3A program. Nothing to render.
+//
+// The Wells Fargo Cup card's `pointSources` is empty on purpose (plan southlakecup).
+// The one confirmed final is baseball, runner-up 2022, worth 45 of the school's
+// 717.5 points; boys lacrosse's six semifinals earned 225. The card calls its
+// listed sports the "main point sources", which would be wrong here. The runner-up
+// is on the Winning Record card.
 //
 // State results come from the NCISAA's own archive, never from a school list.
 // A 2017 boys soccer title noted at planning time is NOT in the NCISAA brackets
@@ -37,6 +40,7 @@ const FAMILY_GUIDE = `${SITE}/admissions/new-family-guide`
 const EAGLE_CLUB = `${SITE}/athletics/eagle-club`
 const HANDBOOK = `${SITE}/fs/resource-manager/view/ac75ea1c-d758-47e3-9a32-6a57b09c2e58`
 const ARCHIVE = 'https://archives.ncisaa.org/index.php?sport='
+const CUP_BASE = 'https://www.ncisaa.org/recognition/wells-fargo-cup/'
 const MAXPREPS = 'https://www.maxpreps.com/nc/huntersville/southlake-christian-academy-eagles/'
 const MONROE_2011 =
   'https://obsprepspot.blogspot.com/2011/05/former-nc-state-star-rodney-monroe-new.html'
@@ -106,6 +110,22 @@ export const southlakeChristian: SportsProgram = {
       { label: 'southlakechristian.org — Athletics', url: ATHLETICS },
       { label: 'southlakechristian.org — Varsity Baseball (roster)', url: `${TEAMS}/varsity-baseball` },
       { label: 'NCISAA baseball bracket, 2025–26', url: `${ARCHIVE}1&years=2025-2026` },
+    ],
+  },
+
+  /* -------------------------------------------------------------- 1b cup -- */
+  cup: {
+    pointSources: [],
+    sources: [
+      { label: 'NCISAA Wells Fargo Cup standings, 2025–26', url: `${CUP_BASE}current-champions/` },
+      { label: 'NCISAA Wells Fargo Cup standings, 2024–25', url: `${CUP_BASE}past-champions-2024-2025/` },
+      { label: 'NCISAA Wells Fargo Cup standings, 2023–24', url: `${CUP_BASE}pastchampions2023-2024/` },
+      { label: 'NCISAA Wells Fargo Cup standings, 2022–23', url: `${CUP_BASE}past-champions/past-champions-2022-2023/` },
+      { label: 'NCISAA Wells Fargo Cup standings, 2021–22', url: `${CUP_BASE}past-champions/past-champions-2021-2022/` },
+      { label: 'NCISAA Wells Fargo Cup standings, 2020–21', url: `${CUP_BASE}past-champions/past-champions-2020-2021/` },
+      { label: 'NCISAA Wells Fargo Cup scoring and history', url: `${CUP_BASE}history/` },
+      { label: 'NCISAA sport list', url: 'https://www.ncisaa.org/sports/' },
+      { label: 'NCISAA playoff results archive', url: 'https://archives.ncisaa.org/' },
     ],
   },
 

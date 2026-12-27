@@ -166,6 +166,13 @@ Years are calendar years of the event, not season labels: a fall 2025 title is `
 Drop anything unconfirmed. A list of zero is valid and omits that panel, and the "Outlined"
 sentence with it.
 
+**Check the list against the points before using it.** The card calls these sports the school's "main
+point sources". Add up what each confirmed final earned and compare it with the semifinals and
+quarterfinals. If one sport that never reached a final earned more than every sport on the list put
+together, leave the list empty. SouthLake Christian (plan `southlakecup`) had one baseball runner-up,
+45 points, against 225 from six boys lacrosse semifinals. Never fill the list with a sport that has
+no title or runner-up.
+
 ## Step 4 — Report GO / NO-GO
 
 **GO needs at least one verified season for the school.** Print, so the user sees the
