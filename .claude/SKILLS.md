@@ -1059,7 +1059,7 @@ is still live without asking.
 **Add the next school to the Sports area's Wells Fargo Cup card: re-verify its ledger rows
 against the association's own tables, confirm its point sources, and hand a GO to `/plan`.**
 
-`.claude/skills/wells-fargo-cup/SKILL.md` · added 2026-10-31 · updated 2026-11-02
+`.claude/skills/wells-fargo-cup/SKILL.md` · added 2026-10-31 · updated 2026-12-28 (check the point-source list against the points)
 
 The card is data-driven, with a shared ledger in `src/data/wellsFargoCup.ts` and everything
 computed in `src/lib/wellsFargoCup.ts`. So a new school normally needs a `cup` block and no
@@ -1067,8 +1067,8 @@ component change. Providence Day is the shipped model. The ledger also feeds thr
 rows, `cup-finish`, `cup-titles` and `cup-best`, so a new season or a ledger correction moves those typed
 cells, and `check:cup` fails until they match.
 
-With Hickory Grove (plan hickorygrovecup), every roster high school has the card, so the skill
-next runs for a newly added high school.
+With SouthLake Christian (plan southlakecup), the twelfth card, every roster high school has
+the card again, so the skill next runs for a newly added high school.
 
 **Use it when** a school should get the Cup card: `/wells-fargo-cup`, "add the Wells Fargo
 Cup for <school>", "add the next school to the Cup card".

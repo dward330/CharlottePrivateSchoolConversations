@@ -99,6 +99,8 @@ export const NEW_CONTENT: readonly NewContentEntry[] = [
 
   // Learning Support
   { kind: 'area', school: 'southlake-christian', area: 'learning-support', addedOn: '2026-12-27' }, // plan lssouthlake; date set at merge
+  // Sports
+  { kind: 'card', school: 'southlake-christian', area: 'sports', card: 'cup', addedOn: '2026-12-27' }, // plan southlakecup; date set at merge
 
   // New schools
   { kind: 'school', school: 'southlake-christian', addedOn: '2026-12-27' }, // plan add-southlake-christian; date set at merge
