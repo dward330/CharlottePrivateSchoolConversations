@@ -292,7 +292,7 @@ export const southlakeChristian: FaithLifeProgram = {
     ],
     note: {
       text: 'Every group on this card is in the Upper School.',
-      muted: 'The school’s pages describe no small groups for Lower or Middle School students. The school also names Bible Journaling as an after-school program, but does not say which grades it is for.',
+      muted: 'The school’s pages describe no small faith groups for Lower or Middle School students. The school also names Bible Journaling as an after-school program, but its public pages do not say which grades it is for.',
     },
     sources: [GROWING, UPPER, COCURRICULARS, GUIDE],
     verify: [

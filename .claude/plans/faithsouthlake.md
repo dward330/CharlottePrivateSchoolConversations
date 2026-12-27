@@ -132,6 +132,7 @@ A new card, row, tile pattern or component; other schools' cards; a deploy.
 - **Two answers changed in review:** the family-faith Compare cell reads "Students of all faiths", and the Worship Leader makes seven people on the staff card.
 - **`scripts/data_dependents.json`** was updated outside the steps, to name this file.
 - **The Clubs subhead** no longer says sophomores go on a mission trip. Only the 2025-26 profile lists that trip, and the footnote and Ask the School carry it.
+- **Review:** pass 1, 17 findings; pass 2, 5; pass 3, 2. All fixed.
 
 ## Risks
 
