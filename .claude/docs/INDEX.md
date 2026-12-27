@@ -166,7 +166,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Gaston Day School](sports/gaston-day.md) — 5 docs
 - [Hickory Grove Christian School](sports/hickory-grove-christian.md) — 6 docs
 - [Providence Day School](sports/providence-day.md) — 22 docs
-- [SouthLake Christian Academy](sports/southlake-christian.md) — 4 docs
+- [SouthLake Christian Academy](sports/southlake-christian.md) — 5 docs
 - [Trinity Episcopal School](sports/trinity-episcopal.md) — 2 docs
 
 ### Student Clubs (`student-clubs/`)
@@ -230,4 +230,4 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 
 
 ## Data layer
-- `src/data/schools.json` — 649 documents across 16 topics and 14 schools.
+- `src/data/schools.json` — 650 documents across 16 topics and 14 schools.
