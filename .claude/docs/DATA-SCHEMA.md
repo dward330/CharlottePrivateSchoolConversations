@@ -3066,6 +3066,51 @@ Sites: Niche, GreatSchools, SchoolDigger. Today: 39 links across 13 schools, 13 
   not change the label; a SchoolDigger page with no reviews says "parents" (user,
   2026-11-25). `check:reviewlinks` fails on a link with no audience or an unrecorded one.
 
+### Latest News boards
+
+`src/lib/news/sources.ts` · `NEWS_SOURCES` · one parser per school in `src/lib/news/parsers/<slug>.ts` · relay allow-list `ALLOWED_HOSTS` in `workers/news-proxy/worker.js`
+
+The Latest News section shows a school's own headlines, **fetched live** from its news
+board when the page loads. It is not a research area: no headline is stored here, none is
+ever translated, and it is not on Compare or in the `/add-school` area count. The research
+folder `source-material/news/<school>/` records only the board's structure. A school with no
+entry shows no section.
+
+Added with `/add-school-news`, which asks the user for the board URL and redeploys the relay
+with their Cloudflare token. `npm run check:news` (in the build) fails on a board whose host
+the relay does not allow.
+
+**Schools with a board:** 12/13 — absent: `hickory-grove-christian`
+
+| School | Board read |
+|---|---|
+| `cannon` | https://www.cannonschool.org/news-and-stories |
+| `carmel-christian` | https://www.carmelchristian.org/apps/news/news_rss.jsp?id=0 |
+| `charlotte-catholic` | https://www.charlottecatholic.org/community/news |
+| `charlotte-christian` | https://www.charlottechristian.com/about/knights-headlines |
+| `charlotte-country-day` | https://www.charlottecountryday.org/news-events/school-news-detailed/news-only |
+| `charlotte-latin` | https://www.charlottelatin.org/about/school-news |
+| `charlotte-prep` | https://charlotteprep.org/community/news |
+| `covenant-day` | https://www.covenantday.org/about-us/news |
+| `davidson-day` | https://www.davidsonday.org/about/news-media/news |
+| `gaston-day` | https://gastondayathletics.com/News |
+| `providence-day` | https://www.providenceday.org/pd-communications/news-media |
+| `trinity-episcopal` | https://www.tescharlotte.org/about-us/news |
+
+### College homepage links
+
+`src/data/collegeUrls.ts` · `COLLEGE_URLS` · looked up with `urlFor(name)`
+
+The one list of college homepages: 982 names today. Every college on a Where Graduates Go
+list, and each university on the Top NC Public Universities card, links through it. A
+school's own file carries only the name, never a URL.
+
+- **Keys are the names as the school lists spell them**, so one college can have several rows.
+- **A college with no row renders as plain text.** Never guess a URL to fill one.
+- The companion record is `source-material/college-support/_shared/College Homepages 2026.md`;
+  `npm run check:collegeurls` (in the build) keeps the two in step. It reports how many names
+  have no link and does not fail on them.
+
 ### New-content flags
 
 `src/data/newContent.ts` · `NEW_CONTENT` · lookups in `src/lib/newContent.ts` · rendered by `src/components/NewFlag.tsx`
@@ -3144,7 +3189,7 @@ everything in the second column that adds a card, section, row, or research area
 
 | You are adding | Touch | Approval needed |
 |---|---|---|
-| A **school** | drop files in `source-material/<topic>/<school>/`, re-ingest | no — automatic everywhere |
+| A **school** | drop files in `source-material/<topic>/<school>/`, re-ingest, then the hand-kept layers `/add-school` lists | no — automatic everywhere |
 | **Documents** for an existing school × area | `source-material/…`, re-ingest | no |
 | A **subtopic phrasing** onto an existing card | a `RULES` entry in `src/lib/metrics.ts` | no — this is the preferred fix |
 | A **new prose card** | a new `RULES` key + `SECTION_ORDER` | **yes** — it is a new card |
@@ -3154,6 +3199,7 @@ everything in the second column that adds a card, section, row, or research area
 | A **school's structured data** | `src/data/<dir>/<slug>.ts` | no — backfilling an existing card |
 | A school's **review links** (Read Reviews) | `REVIEW_LINKS`, `REVIEW_AUDIENCE` (and `SCHOOL_MAPS`) in `src/data/reviewSites.ts`, plus `source-material/read-reviews/<school>/` recording each link and its reviewer roles, checked by name and city (Niche and SchoolDigger in a browser, GreatSchools by fetch) | no — every new school needs them; `npm run check:reviewlinks` |
 | A **school**, a **research area for a school**, a **card** in an area the school already has, or a **Compare cell** — its NEW flag | a `NEW_CONTENT` entry in `src/data/newContent.ts` dated the UTC date of the merge (cards of a new area need none: they are flagged with it) | no — `npm run check:newcontent` suggests missing school, area and Compare-cell entries on every build (never a card entry: add those by hand) |
+| A school's **Latest News** board | `NEWS_SOURCES` in `src/lib/news/sources.ts`, a parser, and the relay's `ALLOWED_HOSTS`, through `/add-school-news` | no — but the board URL and the Cloudflare token come from the user |
 | A school's **acceptance list** (College Support) | `outcomes.colleges` (name + cats only); ranks resolve from the master `src/data/collegeRankings.ts` | no — but every ranked college needs a row in the master (see §3, `npm run check:ranks`) |
 
 After any of these, run `npm run schema` to refresh this doc (and `npm run check:metrics`,

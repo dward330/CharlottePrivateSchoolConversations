@@ -156,12 +156,12 @@ The full K–8 shape is **§7 of `DATA-SCHEMA.md`**, which `/add-school` reads f
 Compare rows are counted in **rows, not rounded percentages** — each row moves the figure
 ~2.2 points. **Each research area also gets its own coverage percentage**, pooled across
 its core prose cards, structured-card field sets and Compare rows, and judged against the
-card keys **5–6 of 6** existing schools hold, never against every key that exists —
+card keys **about 5 in 6** existing schools hold, never against every key that exists —
 `the-arts :: courses` sits at 1/6, so its absence is not a gap.
 
 **The per-area line is ~50%, deliberately NOT the school-wide 73%**, and it is a trigger
 for a conversation rather than a pass/fail gate. Three reasons, each of which bit a draft:
-the 73% is a rate over 46 Compare rows while an area's denominator is 2–28, so they are
+the 73% is a rate over 46 Compare rows while an area's denominator runs from 4 to about 25, so they are
 not the same kind of measurement; **Davidson Day — the school the bar is calibrated to —
 has no Summer Programs material at all (0%)**, so a 73% per-area gate would reject an area
 the project already ships without; and Course Offerings quantizes to 0/25/50/75/100, where
@@ -185,6 +185,14 @@ test is "could plausibly reach that level with a full research pass," not "score
 first sweep"; and the area gate is set one notch looser than the script derives (6/8 vs
 7/8), because Davidson Day lacks its one area for a substantive reason while a candidate
 may simply be unresearched. The script reports both so the gap stays visible.
+
+**Sections with their own skill come after the school ships** (2026-12-27). `/add-school`
+sweeps Learning Support and Global Exposure, which count toward the area floor, and Faith &
+Spiritual Life for a faith-based school. Its plan then lists the follow-up commands for
+those, Latest News, Transportation & Carpool, the Wells Fargo Cup card and the Summer
+Schedule Builder, because each of those skills stops on a school that is not in the app yet.
+**A new research area, or a card with its own skill, updates `/add-school`'s sweep table or
+its follow-up list in the same PR.**
 
 Two boundaries make it safe to run speculatively: it **writes no `source-material/`**
 (unlike `/plan`) because a sweep sized for percentages produces indicative figures, not the
