@@ -26,7 +26,8 @@
  *     the code of the `services` row it restates (SERVICE, with Hickory Grove's
  *     own service names). A missing linked row is a finding;
  *   - row 1 equals `staff.people.length`; row 2 equals the value of the stats
- *     tile whose label matches /counselors/i, or `Not stated` if there is none;
+ *     tile whose label matches /counselors?/i (one counselor or several), or
+ *     `Not stated` if there is none;
  *     row 3 is `Yes` iff any service row, therapy item or testing entry is
  *     coded IH_FEE, otherwise `None listed`;
  *   - NO AMOUNT, anywhere in these rows (user, 2026-12-07): no label, note,
@@ -199,7 +200,7 @@ for (const rowIdx of idx) {
       const n = String(p.staff?.people?.length ?? 0)
       if (v !== n) findings.push(`${tag} ${s}: "${v}" ≠ ${n} people on the Who You'll Work With card`)
     } else if (row.key === 'ls-counselors') {
-      const tile = (p.stats ?? []).find((t) => /counselors/i.test(t.label))
+      const tile = (p.stats ?? []).find((t) => /counselors?/i.test(t.label))
       const want = tile ? tile.value : NOT_STATED
       if (v !== want) findings.push(`${tag} ${s}: "${v}" ≠ ${tile ? `the stats tile "${tile.value} ${tile.label}"` : 'Not stated (no counselors tile)'}`)
     } else if (row.key === 'ls-extra-fee') {

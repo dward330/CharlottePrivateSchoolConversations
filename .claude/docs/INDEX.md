@@ -117,6 +117,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Davidson Day School](learning-support/davidson-day.md) — 2 docs
 - [Hickory Grove Christian School](learning-support/hickory-grove-christian.md) — 1 docs
 - [Providence Day School](learning-support/providence-day.md) — 2 docs
+- [SouthLake Christian Academy](learning-support/southlake-christian.md) — 1 docs
 
 ### Read Reviews (`read-reviews/`)
 
@@ -230,4 +231,4 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 
 
 ## Data layer
-- `src/data/schools.json` — 649 documents across 16 topics and 14 schools.
+- `src/data/schools.json` — 650 documents across 16 topics and 14 schools.

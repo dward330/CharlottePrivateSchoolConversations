@@ -4,7 +4,8 @@ One file per school, `<slug>.ts`, exporting a `LearningSupportProgram` (types an
 card registry are in [`../learningSupport.ts`](../learningSupport.ts)). Hickory Grove
 Christian was the first school; Cannon followed (2026-10-24), then Davidson Day
 (2026-10-25) and Charlotte Country Day (2026-10-25), then Charlotte Catholic
-(2026-10-26), then Providence Day (2026-12-07).
+(2026-10-26), then Providence Day (2026-12-07), then SouthLake Christian
+(2026-12-27).
 
 ## Two gates
 
@@ -101,7 +102,7 @@ area. Every cell restates a card in this folder:
   `Referred out`, REQUIRED `Family provides`, NS `Not stated` (the dashed chip), EXCLUDED
   `Not offered`, ADM `Part of admissions` (Entrance testing only);
 - Named staff is `staff.people.length`, and School counselors is the stats tile whose label
-  says "counselors" (`Not stated` without one);
+  says "counselor" or "counselors" (`Not stated` without one);
 - the fee row is `Yes` when any service, therapy item or testing entry is IH_FEE, otherwise
   `None listed`.
 
