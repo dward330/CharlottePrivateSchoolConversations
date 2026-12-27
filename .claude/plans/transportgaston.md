@@ -1,7 +1,7 @@
 ---
 name: transportgaston
 title: Add Gaston Day School to Transportation & Carpool (the area's sixth school), and correct its After School pickup place
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-26
 branch: feat/transportgaston
@@ -407,6 +407,8 @@ Built 2026-12-26, in the planning window rather than a new one.
 |---|---|---|---|
 | 1 | should-fix | "Only through the regular carpool line" left out parking and meeting a child on the sidewalk | fixed |
 | 2 | minor | "One ride in 2026–27" could read as one ride for the year | fixed |
+
+**Pass 3** (on `f8f4a240..3a3a000c`): 0 found. **Pass 4** skipped: nothing changed after pass 3.
 
 **For Phase 2:** three `after-school` units changed, not one: the late-pickup fact, the noon-dismissal flag and the
 checklist question. `check:live` names any that is missed.
