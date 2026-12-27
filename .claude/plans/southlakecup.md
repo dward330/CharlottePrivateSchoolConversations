@@ -1,7 +1,7 @@
 ---
 name: southlakecup
 title: Turn on the Wells Fargo Cup card for SouthLake Christian Academy
-status: in-progress
+status: implemented
 phases: 1
 created: 2026-12-27
 branch: feat/southlakecup
@@ -57,3 +57,6 @@ Any ledger row, Compare row, prose, component or CSS change; a deploy.
   Winning Record card. The shared wording ("main point sources") is a question for the user, because it is on twelve schools' cards.
 - The baseball bracket source line went with it.
 - The skill gained the rule this taught.
+- **`gen_cup_episode.mjs`** leaves the points heading out of the report and the prompt for a school with an empty list.
+- **Review:** pass 1, 2 findings; pass 2, 5; pass 3, 2. All fixed.
+- **Held for the user:** the shared words "main point sources" and "Where ...'s points come from" describe titles and runner-ups only.

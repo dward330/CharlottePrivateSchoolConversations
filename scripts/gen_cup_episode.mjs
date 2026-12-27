@@ -698,7 +698,7 @@ for (const { slug, program, stats } of ordered) {
     for (const x of mine) addSource(`${short}: researched for this episode`, x.source)
   }
 
-  segmentFacts[slug] = { streaks: streaks.length > 0, coach: Boolean(c.coaching?.featured.length || c.coaching?.tenure.length) }
+  segmentFacts[slug] = { streaks: streaks.length > 0, sources: program.cup.pointSources.length > 0, coach: Boolean(c.coaching?.featured.length || c.coaching?.tenure.length) }
   section(name, body)
 }
 
@@ -785,7 +785,7 @@ for (const { slug } of ordered) {
   const f = segmentFacts[slug]
   const parts = ['latest final place and points', 'best finish', 'Cups won']
   if (f.streaks) parts.push('every streak in its section with full energy')
-  parts.push('where its points come from')
+  if (f.sources) parts.push('where its points come from')
   if (f.coach) parts.push('its coaches')
   segs.push(`${shortOf(slug).toUpperCase()}. ${parts[0][0].toUpperCase()}${and(parts).slice(1)}.`)
 }
