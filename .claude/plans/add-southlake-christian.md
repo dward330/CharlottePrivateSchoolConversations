@@ -1,11 +1,11 @@
 ---
 name: add-southlake-christian
 title: Add SouthLake Christian Academy as the 14th school
-status: in-progress
+status: implemented
 phases: 2
 created: 2026-12-27
 branch: feat/add-southlake-christian
-prs: []
+prs: [667]
 ---
 
 # Add SouthLake Christian Academy as the 14th school

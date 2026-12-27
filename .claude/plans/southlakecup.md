@@ -5,7 +5,7 @@ status: implemented
 phases: 1
 created: 2026-12-27
 branch: feat/southlakecup
-prs: []
+prs: [669]
 ---
 
 # Turn on the Wells Fargo Cup card for SouthLake Christian Academy
