@@ -6159,8 +6159,8 @@
       ]
     },
     {
-      "t": "I prezzi mostrati sono le tariffe SETTIMANALI pubblicate nello Schedule of Tuition and Fees 2026–27 della scuola. Presuppongono un’iscrizione regolare, e il Finance Office le fattura mensilmente. L’ingresso libero ha invece un prezzo a giornata ed è indicato nei dati qui sotto.",
-      "of": "28411b1e",
+      "t": "I prezzi mostrati sono le tariffe SETTIMANALI pubblicate nello Schedule of Tuition and Fees 2026–27 della scuola. Presuppongono un’iscrizione regolare. L’ingresso libero ha invece un prezzo a giornata ed è indicato nei dati qui sotto.",
+      "of": "3dabe635",
       "at": [
         "gaston-day:coverage.basisNote"
       ]
@@ -6215,8 +6215,8 @@
       ]
     },
     {
-      "t": "**$10 per i primi 5 minuti**, poi **$5 per ogni ulteriore scaglione di 5 minuti**. Il ritiro avviene dalla fila carpool antistante.",
-      "of": "2c280635",
+      "t": "**$10 per i primi 5 minuti**, poi **$5 per ogni ulteriore scaglione di 5 minuti**. Il sito web della scuola dice che il ritiro avviene dalla fila carpool antistante, ma entrambi i suoi fogli informativi 2026–27 sull’assistenza dicono al parco giochi della Lower School. Chiedete quale dei due usare.",
+      "of": "2f5a1760",
       "at": [
         "gaston-day:coverage.facts[1].text"
       ]
@@ -6229,8 +6229,8 @@
       ]
     },
     {
-      "t": "Tramite l’app **Popsicle** — la stessa piattaforma usata dai campi estivi. L’iscrizione è gratuita e richiede cinque minuti o meno.",
-      "of": "da07c0b5",
+      "t": "Tramite l’app **Popsicle** — la stessa piattaforma usata dai campi estivi. L’iscrizione è gratuita e richiede cinque minuti o meno. I fogli informativi 2026–27 dicono che si paga anche lì, ma il sito web della scuola dice che il Finance Office fattura ogni mese.",
+      "of": "5b32fc8d",
       "at": [
         "gaston-day:coverage.facts[2].text"
       ]
@@ -6469,8 +6469,8 @@
       ]
     },
     {
-      "t": "Riletto il 2026-11-22: la pagina e lo schema dei costi 2026-27 indicano entrambi $100 e $60 alla settimana, con fatturazione mensile. Il moltiplicatore di 36 settimane è una nostra ipotesi.",
-      "of": "82c898a1",
+      "t": "Riletto il 2026-11-22: la pagina e lo schema dei costi 2026-27 indicano entrambi $100 e $60 alla settimana. Il moltiplicatore di 36 settimane è una nostra ipotesi. Il foglio informativo della Lower School dice che una settimana intera a ingresso libero costa $130, ma cinque giorni ai suoi stessi $30 al giorno fanno $150. Il Cost Planner mostra i $150; i $130 non sono mostrati come prezzo, e l’elenco delle domande lo chiede.",
+      "of": "35e6135e",
       "at": [
         "gaston-day:cost.flags[0].text"
       ]
@@ -6665,8 +6665,8 @@
       ]
     },
     {
-      "t": "Non è pubblicato alcun rapporto personale/bambini, alcuna capienza, né alcuna politica di copertura per le uscite anticipate e le giornate di lavoro dei docenti.",
-      "of": "ec1c2e32",
+      "t": "L’assistenza della Lower School non è offerta nei giorni che finiscono a mezzogiorno. La scuola non pubblica la regola per l’assistenza della Middle School né per le giornate di lavoro dei docenti, e non indica un rapporto personale/bambini né la capienza.",
+      "of": "e37fa240",
       "at": [
         "gaston-day:dayInside.flags[2].text"
       ]
@@ -6749,8 +6749,8 @@
       ]
     },
     {
-      "t": "**La tariffa è settimanale, ma la fattura è mensile.** Il Finance Office fattura l’assistenza ogni mese. La scuola non pubblica un totale per l’anno.",
-      "of": "e11a2242",
+      "t": "**Chiedete come viene fatturata l’assistenza.** Il sito web della scuola dice che il Finance Office fattura ogni mese, ma i suoi fogli informativi 2026–27 dicono che le famiglie si iscrivono ogni settimana e pagano in Popsicle. La scuola non pubblica un totale per l’anno.",
+      "of": "4224f570",
       "at": [
         "gaston-day:verdict.watchouts[1]"
       ]
@@ -6791,45 +6791,59 @@
       ]
     },
     {
+      "t": "Ci iscriviamo e paghiamo ogni settimana in Popsicle, o il Finance Office ci fattura ogni mese?",
+      "of": "fb27cfc8",
+      "at": [
+        "gaston-day:verdict.checklist[1]"
+      ]
+    },
+    {
+      "t": "Quanto costa una settimana intera a ingresso libero nella Lower School? Cinque giorni a $30 fanno $150, ma il foglio informativo dice $130.",
+      "of": "ea0d0b2a",
+      "at": [
+        "gaston-day:verdict.checklist[2]"
+      ]
+    },
+    {
       "t": "Quante settimane vengono fatturate in un anno scolastico, e qual è il costo annuale per cinque giorni?",
       "of": "70e7d5ef",
       "at": [
-        "gaston-day:verdict.checklist[1]"
+        "gaston-day:verdict.checklist[3]"
       ]
     },
     {
       "t": "Qual è il rapporto tra personale e bambini, e quanti bambini ci sono di norma nella stanza entro le 5 pm?",
       "of": "ee9c4745",
       "at": [
-        "gaston-day:verdict.checklist[2]"
+        "gaston-day:verdict.checklist[4]"
       ]
     },
     {
       "t": "Quando partiranno i corsi di arricchimento, quanto costeranno e sono compresi nella tariffa base?",
       "of": "87987c15",
       "at": [
-        "gaston-day:verdict.checklist[3]"
+        "gaston-day:verdict.checklist[5]"
       ]
     },
     {
-      "t": "Il doposcuola è attivo nei giorni di uscita anticipata, nelle giornate di lavoro dei docenti e nei giorni d’esame?",
-      "of": "f8e6c385",
+      "t": "Il doposcuola della Middle School è attivo nei giorni che finiscono a mezzogiorno, e c’è assistenza nelle giornate di lavoro dei docenti e nei giorni d’esame?",
+      "of": "f66ab8ae",
       "at": [
-        "gaston-day:verdict.checklist[4]"
+        "gaston-day:verdict.checklist[6]"
       ]
     },
     {
       "t": "Esistono aiuti finanziari per il doposcuola, come avviene per la retta, o uno sconto per fratelli?",
       "of": "1a0db1fd",
       "at": [
-        "gaston-day:verdict.checklist[5]"
+        "gaston-day:verdict.checklist[7]"
       ]
     },
     {
       "t": "In che modo la fascia 5th–8th è sorvegliata diversamente dalla fascia Preschool–4th?",
       "of": "88b837f1",
       "at": [
-        "gaston-day:verdict.checklist[6]"
+        "gaston-day:verdict.checklist[8]"
       ]
     },
     {

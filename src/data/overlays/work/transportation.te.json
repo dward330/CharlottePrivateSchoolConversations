@@ -93,7 +93,10 @@
         "providence-day:carpool.cells[0].value",
         "charlotte-latin:carpool.cells[0].value",
         "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
-        "cannon:carpool.cells[0].value"
+        "cannon:carpool.cells[0].value",
+        "gaston-day:stats[3].value",
+        "gaston-day:routes.groups[0].rows[0].stops[1].time",
+        "gaston-day:carpool.cells[0].value"
       ],
       "t": "7:30 a.m."
     },
@@ -137,7 +140,8 @@
         "providence-day:routes.pickups.rows[1].pickup",
         "charlotte-catholic:routes.groups[0].rows[0].stops[1].time",
         "charlotte-catholic:carpool.cells[2].value",
-        "charlotte-country-day:routes.groups[0].rows[4].stops[1].time"
+        "charlotte-country-day:routes.groups[0].rows[4].stops[1].time",
+        "gaston-day:routes.groups[0].rows[0].stops[0].time"
       ],
       "t": "7:00 a.m."
     },
@@ -190,7 +194,8 @@
         "charlotte-catholic:routes.groups[1].rows[2].stops[1].time",
         "charlotte-catholic:routes.groups[1].rows[3].stops[1].time",
         "charlotte-catholic:routes.groups[1].rows[6].stops[3].time",
-        "charlotte-country-day:routes.groups[1].rows[0].stops[3].time"
+        "charlotte-country-day:routes.groups[1].rows[0].stops[3].time",
+        "gaston-day:routes.groups[1].rows[1].stops[1].time"
       ],
       "t": "3:40 p.m."
     },
@@ -211,7 +216,9 @@
         "charlotte-latin:routes.departures.groups[0].rows[6].mornings[0].time",
         "charlotte-latin:routes.departures.groups[0].rows[7].mornings[0].time",
         "charlotte-catholic:routes.groups[0].rows[8].stops[3].time",
-        "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
+        "charlotte-country-day:routes.groups[0].rows[5].stops[0].time",
+        "gaston-day:routes.groups[0].rows[1].stops[2].time",
+        "gaston-day:routes.groups[0].rows[2].stops[2].time"
       ],
       "t": "7:15 a.m."
     },
@@ -704,7 +711,8 @@
         "providence-day:signup.entries[5].chip.word",
         "charlotte-latin:signup.entries[6].chip.word",
         "charlotte-country-day:signup.entries[5].chip.word",
-        "cannon:signup.entries[5].chip.word"
+        "cannon:signup.entries[5].chip.word",
+        "gaston-day:signup.entries[1].chip.word"
       ],
       "t": "సంప్రదింపు"
     },
@@ -715,7 +723,8 @@
         "providence-day:signup.entries[5].title",
         "charlotte-latin:signup.entries[6].title",
         "charlotte-country-day:signup.entries[5].title",
-        "cannon:signup.entries[5].title"
+        "cannon:signup.entries[5].title",
+        "gaston-day:signup.entries[1].title"
       ],
       "t": "బస్సు గురించి ఎవరిని అడగాలి"
     },
@@ -816,7 +825,8 @@
       "text": "2:00 pm",
       "of": "66a9ead0",
       "at": [
-        "providence-day:carpool.cells[3].value"
+        "providence-day:carpool.cells[3].value",
+        "gaston-day:carpool.cells[7].value"
       ],
       "t": "2:00 p.m."
     },
@@ -902,7 +912,8 @@
         "providence-day:carpool.cells[7].title",
         "charlotte-latin:carpool.cells[11].title",
         "charlotte-country-day:carpool.cells[9].title",
-        "cannon:carpool.cells[9].title"
+        "cannon:carpool.cells[9].title",
+        "gaston-day:carpool.cells[9].title"
       ],
       "t": "కారు నడిపే విద్యార్థులు"
     },
@@ -940,7 +951,8 @@
         "charlotte-latin:ask.headline",
         "charlotte-catholic:ask.headline",
         "charlotte-country-day:ask.headline",
-        "cannon:ask.headline"
+        "cannon:ask.headline",
+        "gaston-day:ask.headline"
       ],
       "t": "పాఠశాల సందర్శనలో లేదా ప్రవేశాల కాల్‌లో అడగడానికి మంచి ప్రశ్నలు."
     },
@@ -1021,7 +1033,8 @@
       "of": "c856f3d7",
       "at": [
         "providence-day:ask.questions[9]",
-        "cannon:ask.questions[12]"
+        "cannon:ask.questions[12]",
+        "gaston-day:ask.questions[7]"
       ],
       "t": "బస్సు ఆలస్యంగా నడుస్తోందని కుటుంబాలకు ఎలా తెలుస్తుంది?"
     },
@@ -1195,7 +1208,8 @@
       "at": [
         "charlotte-latin:routes.departures.groups[0].rows[0].mornings[0].time",
         "charlotte-catholic:routes.groups[0].rows[1].stops[1].time",
-        "charlotte-country-day:routes.groups[0].rows[4].stops[0].time"
+        "charlotte-country-day:routes.groups[0].rows[4].stops[0].time",
+        "gaston-day:routes.groups[0].rows[1].stops[0].time"
       ],
       "t": "6:45 a.m."
     },
@@ -1208,7 +1222,8 @@
         "charlotte-latin:routes.departures.groups[0].rows[3].mornings[0].time",
         "charlotte-catholic:routes.groups[0].rows[3].stops[3].time",
         "charlotte-catholic:routes.groups[0].rows[6].stops[3].time",
-        "charlotte-country-day:routes.groups[0].rows[1].stops[0].time"
+        "charlotte-country-day:routes.groups[0].rows[1].stops[0].time",
+        "gaston-day:routes.groups[0].rows[1].stops[1].time"
       ],
       "t": "7:05 a.m."
     },
@@ -1304,7 +1319,8 @@
       "text": "Round trip",
       "of": "7ea0552e",
       "at": [
-        "charlotte-latin:cost.cells[0].title"
+        "charlotte-latin:cost.cells[0].title",
+        "gaston-day:cost.cells[0].title"
       ],
       "t": "రాను పోను"
     },
@@ -1320,7 +1336,8 @@
       "text": "One way",
       "of": "e84abc9c",
       "at": [
-        "charlotte-latin:cost.cells[1].title"
+        "charlotte-latin:cost.cells[1].title",
+        "gaston-day:cost.cells[1].title"
       ],
       "t": "ఒక వైపు"
     },
@@ -2032,7 +2049,8 @@
       "text": "each with a morning and an afternoon run, and a time at every stop",
       "of": "68f38b45",
       "at": [
-        "charlotte-catholic:stats[0].note"
+        "charlotte-catholic:stats[0].note",
+        "gaston-day:stats[0].note"
       ],
       "t": "ప్రతి బస్సు ఉదయం, మధ్యాహ్నం నడుస్తుంది, ప్రతి స్టాప్‌కు సమయం ఉంది"
     },
@@ -2064,7 +2082,12 @@
         "charlotte-catholic:routes.groups[1].rows[4].stops[0].time",
         "charlotte-catholic:routes.groups[1].rows[5].stops[0].time",
         "charlotte-catholic:routes.groups[1].rows[7].stops[0].time",
-        "charlotte-country-day:routes.groups[1].rows[0].stops[2].time"
+        "charlotte-country-day:routes.groups[1].rows[0].stops[2].time",
+        "gaston-day:stats[2].value",
+        "gaston-day:routes.groups[1].rows[0].stops[0].time",
+        "gaston-day:routes.groups[1].rows[1].stops[0].time",
+        "gaston-day:routes.groups[1].rows[2].stops[0].time",
+        "gaston-day:late.entries[0].chip.when"
       ],
       "t": "3:25 p.m."
     },
@@ -2113,7 +2136,8 @@
       "of": "be147ebf",
       "at": [
         "charlotte-catholic:routes.groups[0].name",
-        "charlotte-country-day:routes.groups[0].name"
+        "charlotte-country-day:routes.groups[0].name",
+        "gaston-day:routes.groups[0].name"
       ],
       "t": "ఉదయపు రూట్లు"
     },
@@ -2161,7 +2185,8 @@
         "charlotte-catholic:routes.groups[0].rows[4].stops[0].time",
         "charlotte-catholic:routes.groups[0].rows[5].stops[2].time",
         "charlotte-catholic:routes.groups[0].rows[7].stops[2].time",
-        "charlotte-catholic:routes.groups[0].rows[8].stops[2].time"
+        "charlotte-catholic:routes.groups[0].rows[8].stops[2].time",
+        "gaston-day:routes.groups[0].rows[2].stops[1].time"
       ],
       "t": "6:55 a.m."
     },
@@ -2180,7 +2205,8 @@
       "at": [
         "charlotte-catholic:routes.groups[0].rows[2].stops[0].time",
         "charlotte-catholic:routes.groups[0].rows[5].stops[1].time",
-        "charlotte-catholic:routes.groups[0].rows[6].stops[1].time"
+        "charlotte-catholic:routes.groups[0].rows[6].stops[1].time",
+        "gaston-day:routes.groups[0].rows[2].stops[0].time"
       ],
       "t": "6:40 a.m."
     },
@@ -2294,7 +2320,8 @@
       "of": "bd4efd87",
       "at": [
         "charlotte-catholic:routes.groups[1].name",
-        "charlotte-country-day:routes.groups[1].name"
+        "charlotte-country-day:routes.groups[1].name",
+        "gaston-day:routes.groups[1].name"
       ],
       "t": "మధ్యాహ్నపు రూట్లు"
     },
@@ -2308,7 +2335,9 @@
         "charlotte-catholic:routes.groups[1].rows[7].stops[1].time",
         "charlotte-country-day:routes.groups[1].rows[1].stops[2].time",
         "charlotte-country-day:routes.groups[1].rows[2].stops[2].time",
-        "charlotte-country-day:routes.groups[1].rows[5].stops[2].time"
+        "charlotte-country-day:routes.groups[1].rows[5].stops[2].time",
+        "gaston-day:routes.groups[1].rows[1].stops[2].time",
+        "gaston-day:routes.groups[1].rows[2].stops[1].time"
       ],
       "t": "3:45 p.m."
     },
@@ -2317,7 +2346,8 @@
       "of": "8f14aae3",
       "at": [
         "charlotte-catholic:routes.groups[1].rows[1].stops[3].time",
-        "charlotte-country-day:routes.groups[1].rows[3].stops[3].time"
+        "charlotte-country-day:routes.groups[1].rows[3].stops[3].time",
+        "gaston-day:routes.groups[1].rows[1].stops[3].time"
       ],
       "t": "4:05 p.m."
     },
@@ -2327,7 +2357,8 @@
       "at": [
         "charlotte-catholic:routes.groups[1].rows[3].stops[2].time",
         "charlotte-catholic:routes.groups[1].rows[8].stops[3].time",
-        "charlotte-catholic:carpool.cells[3].value"
+        "charlotte-catholic:carpool.cells[3].value",
+        "gaston-day:routes.groups[1].rows[2].stops[2].time"
       ],
       "t": "4:00 p.m."
     },
@@ -2373,7 +2404,8 @@
       "of": "0abdbd01",
       "at": [
         "charlotte-catholic:routes.groups[1].rows[7].stops[2].time",
-        "charlotte-country-day:routes.groups[1].rows[1].stops[3].time"
+        "charlotte-country-day:routes.groups[1].rows[1].stops[3].time",
+        "gaston-day:routes.groups[1].rows[0].stops[1].time"
       ],
       "t": "3:55 p.m."
     },
@@ -2679,7 +2711,8 @@
       "text": "SEATS",
       "of": "ca8d67a1",
       "at": [
-        "charlotte-catholic:signup.entries[3].chip.word"
+        "charlotte-catholic:signup.entries[3].chip.word",
+        "gaston-day:signup.entries[4].chip.word"
       ],
       "t": "సీట్లు"
     },
@@ -2793,7 +2826,8 @@
       "at": [
         "charlotte-catholic:carpool.cells[0].value",
         "charlotte-country-day:routes.groups[0].rows[1].stops[2].time",
-        "charlotte-country-day:routes.groups[0].rows[4].stops[3].time"
+        "charlotte-country-day:routes.groups[0].rows[4].stops[3].time",
+        "gaston-day:routes.groups[0].rows[1].stops[3].time"
       ],
       "t": "7:35 a.m."
     },
@@ -2809,7 +2843,8 @@
       "text": "End of day",
       "of": "ed434dc5",
       "at": [
-        "charlotte-catholic:carpool.cells[1].title"
+        "charlotte-catholic:carpool.cells[1].title",
+        "gaston-day:carpool.cells[2].title"
       ],
       "t": "రోజు ముగింపు"
     },
@@ -3073,7 +3108,8 @@
       "text": "December 26, 2026",
       "of": "7e44e80c",
       "at": [
-        "charlotte-catholic:ask.asOf"
+        "charlotte-catholic:ask.asOf",
+        "gaston-day:ask.asOf"
       ],
       "t": "డిసెంబర్ 26, 2026"
     },
@@ -3260,7 +3296,8 @@
       "text": "4:15 pm",
       "of": "3d88e5ac",
       "at": [
-        "charlotte-country-day:routes.groups[1].rows[3].stops[4].time"
+        "charlotte-country-day:routes.groups[1].rows[3].stops[4].time",
+        "gaston-day:routes.groups[1].rows[2].stops[3].time"
       ],
       "t": "4:15 p.m."
     },
@@ -3348,7 +3385,8 @@
       "text": "A second child",
       "of": "66bdb206",
       "at": [
-        "charlotte-country-day:cost.cells[3].title"
+        "charlotte-country-day:cost.cells[3].title",
+        "gaston-day:cost.cells[5].title"
       ],
       "t": "రెండో బిడ్డ"
     },
@@ -3364,7 +3402,8 @@
       "text": "Is there a lower bus fee for a second child?",
       "of": "8e640d5c",
       "at": [
-        "charlotte-country-day:cost.cells[3].question"
+        "charlotte-country-day:cost.cells[3].question",
+        "gaston-day:cost.cells[5].question"
       ],
       "t": "రెండో బిడ్డకు బస్సు రుసుము తక్కువగా ఉంటుందా?"
     },
@@ -3572,7 +3611,8 @@
       "text": "DELAYS",
       "of": "902f1f71",
       "at": [
-        "charlotte-country-day:signup.entries[4].chip.word"
+        "charlotte-country-day:signup.entries[4].chip.word",
+        "gaston-day:signup.entries[5].chip.word"
       ],
       "t": "ఆలస్యాలు"
     },
@@ -4336,7 +4376,8 @@
       "text": "Earliest drop-off",
       "of": "2607e441",
       "at": [
-        "cannon:carpool.cells[0].title"
+        "cannon:carpool.cells[0].title",
+        "gaston-day:carpool.cells[0].title"
       ],
       "t": "అన్నింటికంటే ముందుగా దింపగల సమయం"
     },
@@ -4587,6 +4628,658 @@
         "cannon:ask.asOf"
       ],
       "t": "డిసెంబర్ 24, 2026"
+    },
+    {
+      "text": "Getting to school at Gaston Day: buses run morning and afternoon from the Palisades and the Sanctuary in Charlotte, Lake Wylie, Belmont and Cramerton. The afternoon buses leave school at 3:25 pm.",
+      "of": "e998916b",
+      "at": [
+        "gaston-day:lead.strong"
+      ],
+      "t": "Gaston Dayకు చేరుకోవడం: Charlotteలోని The Palisades, The Sanctuary నుంచి, అలాగే Lake Wylie, Belmont, Cramerton నుంచి ఉదయం, మధ్యాహ్నం బస్సులు నడుస్తాయి. మధ్యాహ్నపు బస్సులు పాఠశాల నుంచి 3:25 p.m.కు బయలుదేరుతాయి."
+    },
+    {
+      "text": "The bus is optional and costs extra. The 2026–27 fee was due July 1, and the school’s pages do not say how to sign up.",
+      "of": "f8ec5bcc",
+      "at": [
+        "gaston-day:lead.muted"
+      ],
+      "t": "బస్సు ఐచ్ఛికం, దానికి విడిగా ఖర్చు ఉంటుంది. 2026–27 రుసుము జూలై 1 నాటికి చెల్లించాల్సి ఉండేది, ఎలా నమోదు చేసుకోవాలో పాఠశాల పేజీలు చెప్పవు."
+    },
+    {
+      "text": "areas with a bus",
+      "of": "76297572",
+      "at": [
+        "gaston-day:stats[0].label"
+      ],
+      "t": "ప్రాంతాలకు బస్సు ఉంది"
+    },
+    {
+      "text": "round-trip bus fee",
+      "of": "0a644e17",
+      "at": [
+        "gaston-day:stats[1].label"
+      ],
+      "t": "రాను పోను బస్సు రుసుము"
+    },
+    {
+      "text": "for 2026–27, one price for every stop; one way is $1,630",
+      "of": "0e2070e1",
+      "at": [
+        "gaston-day:stats[1].note"
+      ],
+      "t": "2026–27కు, ప్రతి స్టాప్‌కూ ఒకే ధర; ఒక వైపు $1,630"
+    },
+    {
+      "text": "when the afternoon buses leave school",
+      "of": "3a178475",
+      "at": [
+        "gaston-day:stats[2].label"
+      ],
+      "t": "మధ్యాహ్నపు బస్సులు పాఠశాల నుంచి బయలుదేరే సమయం"
+    },
+    {
+      "text": "the bus schedule lists no later bus",
+      "of": "9a2adf9d",
+      "at": [
+        "gaston-day:stats[2].note"
+      ],
+      "t": "బస్సు షెడ్యూల్‌లో ఆ తర్వాత బస్సు లేదు"
+    },
+    {
+      "text": "earliest drop-off",
+      "of": "897cfaa1",
+      "at": [
+        "gaston-day:stats[3].label"
+      ],
+      "t": "అన్నింటికంటే ముందుగా దింపగల సమయం"
+    },
+    {
+      "text": "school starts at 8:00 am in every grade",
+      "of": "34b94522",
+      "at": [
+        "gaston-day:stats[3].note"
+      ],
+      "t": "అన్ని తరగతులకు పాఠశాల 8:00 a.m.కు మొదలవుతుంది"
+    },
+    {
+      "text": "Buses serve 3 areas, morning and afternoon: the Palisades, the Sanctuary and Lake Wylie, and Belmont and Cramerton. Each stop has a time.",
+      "of": "3aeb1e61",
+      "at": [
+        "gaston-day:routes.headline"
+      ],
+      "t": "ఉదయం, మధ్యాహ్నం బస్సులు 3 ప్రాంతాలకు నడుస్తాయి: The Palisades; The Sanctuary, Lake Wylie; Belmont, Cramerton. ప్రతి స్టాప్‌కూ సమయం ఉంది."
+    },
+    {
+      "text": "The Palisades",
+      "of": "98fe6e78",
+      "at": [
+        "gaston-day:routes.groups[0].rows[0].name",
+        "gaston-day:routes.groups[1].rows[0].name"
+      ],
+      "t": "The Palisades"
+    },
+    {
+      "text": "The Sanctuary/Lake Wylie",
+      "of": "34324766",
+      "at": [
+        "gaston-day:routes.groups[0].rows[1].name",
+        "gaston-day:routes.groups[1].rows[1].name"
+      ],
+      "t": "The Sanctuary/Lake Wylie"
+    },
+    {
+      "text": "Belmont/Cramerton",
+      "of": "76cc75f4",
+      "at": [
+        "gaston-day:routes.groups[0].rows[2].name",
+        "gaston-day:routes.groups[1].rows[2].name"
+      ],
+      "t": "Belmont/Cramerton"
+    },
+    {
+      "text": "7:40 am",
+      "of": "b29f5bda",
+      "at": [
+        "gaston-day:routes.groups[0].rows[2].stops[3].time"
+      ],
+      "t": "7:40 a.m."
+    },
+    {
+      "text": "Times at a neighborhood stop are when the bus leaves it. The Palisades bus reaches its stop at 6:25 am and waits until 7:00 am. The school says times are approximate because of traffic, and routes can change with enrollment. Its bus sheet gives the address of every stop. There is no Shelby/Kings Mountain route in 2026–27.",
+      "of": "d070d98f",
+      "at": [
+        "gaston-day:routes.note"
+      ],
+      "t": "నివాస ప్రాంతంలోని స్టాప్ వద్ద ఉన్న సమయం బస్సు అక్కడి నుంచి బయలుదేరే సమయం. The Palisades బస్సు తన స్టాప్‌కు 6:25 a.m.కు చేరుకుని 7:00 a.m. వరకు వేచి ఉంటుంది. ట్రాఫిక్ వల్ల సమయాలు సుమారుగా ఉంటాయని, నమోదును బట్టి రూట్లు మారవచ్చని పాఠశాల చెబుతుంది. పాఠశాల బస్సు పత్రంలో ప్రతి స్టాప్ చిరునామా ఉంది. 2026–27లో Shelby/Kings Mountain రూట్ లేదు."
+    },
+    {
+      "text": "A round trip costs $2,500 for 2026–27, and one way costs $1,630. The school lists one price for every stop.",
+      "of": "f85d7282",
+      "at": [
+        "gaston-day:cost.headline"
+      ],
+      "t": "2026–27కు రాను పోను ఖర్చు $2,500, ఒక వైపు $1,630. పాఠశాల ప్రతి స్టాప్‌కూ ఒకే ధర ఇస్తుంది."
+    },
+    {
+      "text": "Morning and afternoon rides in 2026–27.",
+      "of": "842c3b8a",
+      "at": [
+        "gaston-day:cost.cells[0].text"
+      ],
+      "t": "2026–27లో ఉదయం, మధ్యాహ్నం ప్రయాణాలు."
+    },
+    {
+      "text": "Morning or afternoon rides in 2026–27.",
+      "of": "3dfec3f8",
+      "at": [
+        "gaston-day:cost.cells[1].text"
+      ],
+      "t": "2026–27లో ఉదయం లేదా మధ్యాహ్నం ప్రయాణాలు."
+    },
+    {
+      "text": "Per trip",
+      "of": "66928e8f",
+      "at": [
+        "gaston-day:cost.cells[2].title"
+      ],
+      "t": "ఒక్కో ప్రయాణానికి"
+    },
+    {
+      "text": "The price of a single trip in 2026–27.",
+      "of": "6ac0d8ad",
+      "at": [
+        "gaston-day:cost.cells[2].text"
+      ],
+      "t": "2026–27లో ఒక్క ప్రయాణం ధర."
+    },
+    {
+      "text": "PM Shuttle",
+      "of": "f892d147",
+      "at": [
+        "gaston-day:cost.cells[3].title"
+      ],
+      "t": "PM Shuttle (మధ్యాహ్నపు షటిల్)"
+    },
+    {
+      "text": "August 15 through November 15 in 2026–27.",
+      "of": "a96482bc",
+      "at": [
+        "gaston-day:cost.cells[3].text"
+      ],
+      "t": "2026–27లో ఆగస్టు 15 నుంచి నవంబర్ 15 వరకు."
+    },
+    {
+      "text": "When it is due",
+      "of": "5fcd3be0",
+      "at": [
+        "gaston-day:cost.cells[4].title"
+      ],
+      "t": "ఎప్పుడు చెల్లించాలి"
+    },
+    {
+      "text": "July 1",
+      "of": "a299a514",
+      "at": [
+        "gaston-day:cost.cells[4].value",
+        "gaston-day:signup.entries[0].chip.when"
+      ],
+      "t": "జూలై 1"
+    },
+    {
+      "text": "Bus fees for 2026–27 were due July 1, 2026.",
+      "of": "e6736d33",
+      "at": [
+        "gaston-day:cost.cells[4].text"
+      ],
+      "t": "2026–27 బస్సు రుసుములు జూలై 1, 2026 నాటికి చెల్లించాల్సి ఉండేది."
+    },
+    {
+      "text": "The school lists one price and does not mention a sibling price.",
+      "of": "db1f36f9",
+      "at": [
+        "gaston-day:cost.cells[5].text"
+      ],
+      "t": "పాఠశాల ఒకే ధర ఇస్తుంది, తోబుట్టువుల ధర గురించి చెప్పదు."
+    },
+    {
+      "text": "The afternoon buses all leave school at 3:25 pm. The school also sells a PM Shuttle from August 15 through November 15, but its pages do not say where it goes.",
+      "of": "67a4cffa",
+      "at": [
+        "gaston-day:late.headline"
+      ],
+      "t": "మధ్యాహ్నపు బస్సులన్నీ పాఠశాల నుంచి 3:25 p.m.కు బయలుదేరుతాయి. పాఠశాల ఆగస్టు 15 నుంచి నవంబర్ 15 వరకు రుసుము తీసుకుని PM Shuttleను కూడా అందిస్తుంది, కానీ అది ఎక్కడికి వెళ్తుందో పాఠశాల పేజీలు చెప్పవు."
+    },
+    {
+      "text": "When the afternoon buses leave school",
+      "of": "6543bd15",
+      "at": [
+        "gaston-day:late.entries[0].title"
+      ],
+      "t": "మధ్యాహ్నపు బస్సులు పాఠశాల నుంచి ఎప్పుడు బయలుదేరుతాయి"
+    },
+    {
+      "text": "The 2026–27 schedule lists no later bus for students who stay for sports or after-school care.",
+      "of": "c83bfbba",
+      "at": [
+        "gaston-day:late.entries[0].text"
+      ],
+      "t": "క్రీడల కోసం లేదా పాఠశాల తర్వాతి సంరక్షణ కోసం ఉండే విద్యార్థులకు 2026–27 షెడ్యూల్‌లో ఆ తర్వాత బస్సు లేదు."
+    },
+    {
+      "text": "PM SHUTTLE",
+      "of": "0fc91a87",
+      "at": [
+        "gaston-day:late.entries[1].chip.word"
+      ],
+      "t": "PM SHUTTLE"
+    },
+    {
+      "text": "August 15 through November 15",
+      "of": "cca849d7",
+      "at": [
+        "gaston-day:late.entries[1].title"
+      ],
+      "t": "ఆగస్టు 15 నుంచి నవంబర్ 15 వరకు"
+    },
+    {
+      "text": "It costs $600 for 2026–27. Ask the school where it goes and who may ride.",
+      "of": "d759ff7d",
+      "at": [
+        "gaston-day:late.entries[1].text"
+      ],
+      "t": "2026–27కు దీని ధర $600. అది ఎక్కడికి వెళ్తుందో, ఎవరు వెళ్లవచ్చో పాఠశాలను అడగండి."
+    },
+    {
+      "text": "The school’s pages do not say how to sign up for the bus, so start with the Director of Campus Operations. Fees for 2026–27 were due July 1.",
+      "of": "4dc41a57",
+      "at": [
+        "gaston-day:signup.headline"
+      ],
+      "t": "బస్సుకు ఎలా నమోదు చేసుకోవాలో పాఠశాల పేజీలు చెప్పవు, కాబట్టి ముందుగా Director of Campus Operations (క్యాంపస్ నిర్వహణ డైరెక్టర్)ను సంప్రదించండి. 2026–27 రుసుములు జూలై 1 నాటికి చెల్లించాల్సి ఉండేది."
+    },
+    {
+      "text": "Bus fees are due",
+      "of": "a55086f6",
+      "at": [
+        "gaston-day:signup.entries[0].title"
+      ],
+      "t": "బస్సు రుసుములు చెల్లించాల్సిన తేదీ"
+    },
+    {
+      "text": "For 2026–27. The bus is one of the school’s optional services.",
+      "of": "48f2eac7",
+      "at": [
+        "gaston-day:signup.entries[0].text"
+      ],
+      "t": "2026–27కు. పాఠశాల ఐచ్ఛిక సేవలలో బస్సు ఒకటి."
+    },
+    {
+      "text": "Ben Tipton, Director of Campus Operations, btipton@gastonday.org.",
+      "of": "3a1a2862",
+      "at": [
+        "gaston-day:signup.entries[1].text"
+      ],
+      "t": "Ben Tipton, Director of Campus Operations (క్యాంపస్ నిర్వహణ డైరెక్టర్), btipton@gastonday.org."
+    },
+    {
+      "text": "CHANGES",
+      "of": "1c5e9f2a",
+      "at": [
+        "gaston-day:signup.entries[2].chip.word"
+      ],
+      "t": "మార్పులు"
+    },
+    {
+      "text": "Routes can change",
+      "of": "e7f16aab",
+      "at": [
+        "gaston-day:signup.entries[2].title"
+      ],
+      "t": "రూట్లు మారవచ్చు"
+    },
+    {
+      "text": "The school may change routes and times based on enrollment.",
+      "of": "32a32766",
+      "at": [
+        "gaston-day:signup.entries[2].text"
+      ],
+      "t": "నమోదును బట్టి పాఠశాల రూట్లను, సమయాలను మార్చవచ్చు."
+    },
+    {
+      "text": "ON TIME",
+      "of": "6353c769",
+      "at": [
+        "gaston-day:signup.entries[3].chip.word"
+      ],
+      "t": "సమయానికి"
+    },
+    {
+      "text": "Be ready at the stop",
+      "of": "976caf69",
+      "at": [
+        "gaston-day:signup.entries[3].title"
+      ],
+      "t": "స్టాప్ వద్ద సిద్ధంగా ఉండండి"
+    },
+    {
+      "text": "The driver has a schedule to keep and cannot wait for a late student.",
+      "of": "07df59d6",
+      "at": [
+        "gaston-day:signup.entries[3].text"
+      ],
+      "t": "డ్రైవర్ షెడ్యూల్‌ను పాటించాలి, ఆలస్యమైన విద్యార్థి కోసం వేచి ఉండలేరు."
+    },
+    {
+      "text": "Seats are assigned",
+      "of": "ee4f68e9",
+      "at": [
+        "gaston-day:signup.entries[4].title"
+      ],
+      "t": "సీట్లు కేటాయిస్తారు"
+    },
+    {
+      "text": "The driver or an administrator assigns each seat. Riders may not eat or drink on the bus.",
+      "of": "d7b635a3",
+      "at": [
+        "gaston-day:signup.entries[4].text"
+      ],
+      "t": "డ్రైవర్ లేదా నిర్వాహకులు ప్రతి సీటునూ కేటాయిస్తారు. బస్సులో ప్రయాణికులు తినకూడదు, తాగకూడదు."
+    },
+    {
+      "text": "When school opens late",
+      "of": "893526ee",
+      "at": [
+        "gaston-day:signup.entries[5].title"
+      ],
+      "t": "పాఠశాల ఆలస్యంగా తెరిచినప్పుడు"
+    },
+    {
+      "text": "The bus comes later by the same amount of time. With a one-hour delay, a 7:00 am pickup moves to 8:00 am.",
+      "of": "3ea47047",
+      "at": [
+        "gaston-day:signup.entries[5].text"
+      ],
+      "t": "బస్సు కూడా అంతే సమయం ఆలస్యంగా వస్తుంది. ఒక గంట ఆలస్యమైతే, 7:00 a.m. బస్సు 8:00 a.m.కు వస్తుంది."
+    },
+    {
+      "text": "Drop-off opens at 7:30 am and school starts at 8:00 am. Middle and Upper School share a morning drop-off spot, and each division has its own afternoon pickup spot. Students in grades 10–12 may drive.",
+      "of": "ee354e0e",
+      "at": [
+        "gaston-day:carpool.headline"
+      ],
+      "t": "7:30 a.m. నుంచి పిల్లలను దింపవచ్చు, పాఠశాల 8:00 a.m.కు మొదలవుతుంది. ఉదయం Middle, Upper School దింపే చోటు ఒకటే, మధ్యాహ్నం ప్రతి విభాగానికీ తీసుకెళ్లే చోటు వేరుగా ఉంటుంది. 10–12 తరగతుల విద్యార్థులు కారు నడుపుకుంటూ రావచ్చు."
+    },
+    {
+      "text": "Lower School students stay in the car until staff open the main door.",
+      "of": "0b23bfcf",
+      "at": [
+        "gaston-day:carpool.cells[0].text"
+      ],
+      "t": "సిబ్బంది ప్రధాన ద్వారం తెరిచే వరకు Lower School విద్యార్థులు కారులోనే ఉంటారు."
+    },
+    {
+      "text": "School starts",
+      "of": "0b98be4e",
+      "at": [
+        "gaston-day:carpool.cells[1].title"
+      ],
+      "t": "పాఠశాల మొదలవుతుంది"
+    },
+    {
+      "text": "8:00 am",
+      "of": "d83029cb",
+      "at": [
+        "gaston-day:carpool.cells[1].value"
+      ],
+      "t": "8:00 a.m."
+    },
+    {
+      "text": "In every grade.",
+      "of": "fe507cc8",
+      "at": [
+        "gaston-day:carpool.cells[1].text"
+      ],
+      "t": "అన్ని తరగతులకు."
+    },
+    {
+      "text": "Kindergarten–grade 4 at 3:05 pm, grades 5–8 at 3:10 pm and grades 9–12 at 3:15 pm. Full-day preschool and pre-K end at 3:00 pm, and half-day at 12:15 pm.",
+      "of": "0d848413",
+      "at": [
+        "gaston-day:carpool.cells[2].text"
+      ],
+      "t": "కిండర్‌గార్టెన్ నుంచి 4వ తరగతి వరకు 3:05 p.m.కు, 5–8 తరగతులు 3:10 p.m.కు, 9–12 తరగతులు 3:15 p.m.కు. పూర్తి రోజు Preschool, pre-K 3:00 p.m.కు, సగం రోజువి 12:15 p.m.కు ముగుస్తాయి."
+    },
+    {
+      "text": "Lower School carpool",
+      "of": "3177a0de",
+      "at": [
+        "gaston-day:carpool.cells[3].title"
+      ],
+      "t": "Lower School కార్‌పూల్"
+    },
+    {
+      "text": "Drop off and pick up at the awning in front of the Academic Building. Stay in your car while you are in line, and show your child’s name placard in the afternoon. In the morning, you may also park at the Visual and Performing Arts Center and walk your child to the front door. In the afternoon, you may park there and meet your child on the sidewalk.",
+      "of": "4fda2e0b",
+      "at": [
+        "gaston-day:carpool.cells[3].text"
+      ],
+      "t": "Academic Building ముందున్న పందిరి కింద మీ బిడ్డను దింపండి, అక్కడే తీసుకెళ్లండి. లైన్‌లో ఉన్నంతసేపు కారులోనే ఉండండి, మధ్యాహ్నం మీ బిడ్డ పేరున్న కార్డును చూపించండి. ఉదయం మీరు Visual and Performing Arts Center వద్ద కారు పార్క్ చేసి, మీ బిడ్డను ముందు ద్వారం వరకు నడిపించి కూడా తీసుకెళ్లవచ్చు. మధ్యాహ్నం అక్కడ పార్క్ చేసి, కాలిబాటపై మీ బిడ్డను కలుసుకోవచ్చు."
+    },
+    {
+      "text": "Middle School carpool",
+      "of": "f9fd9f90",
+      "at": [
+        "gaston-day:carpool.cells[4].title"
+      ],
+      "t": "Middle School కార్‌పూల్"
+    },
+    {
+      "text": "In the morning, use the left lane from J.B. Davis Drive and drop off at the side of the Visual and Performing Arts Center, the spot Upper School also uses. In the afternoon, use the right lane and pick up behind the Henry Center.",
+      "of": "e1211f97",
+      "at": [
+        "gaston-day:carpool.cells[4].text"
+      ],
+      "t": "ఉదయం J.B. Davis Drive నుంచి ఎడమ లేన్‌లో వచ్చి, Visual and Performing Arts Center పక్కన దింపండి. Upper School కూడా ఇదే చోటును వాడుతుంది. మధ్యాహ్నం కుడి లేన్‌లో వచ్చి, Henry Center వెనుక తీసుకెళ్లండి."
+    },
+    {
+      "text": "Upper School carpool",
+      "of": "48666ac9",
+      "at": [
+        "gaston-day:carpool.cells[5].title"
+      ],
+      "t": "Upper School కార్‌పూల్"
+    },
+    {
+      "text": "Drop off and pick up at the side entrance of the Visual and Performing Arts Center.",
+      "of": "00a825ee",
+      "at": [
+        "gaston-day:carpool.cells[5].text"
+      ],
+      "t": "Visual and Performing Arts Center పక్క ప్రవేశ ద్వారం వద్ద దింపండి, అక్కడే తీసుకెళ్లండి."
+    },
+    {
+      "text": "Children in more than one division",
+      "of": "a7dcd794",
+      "at": [
+        "gaston-day:carpool.cells[6].title"
+      ],
+      "t": "ఒకటి కంటే ఎక్కువ విభాగాల్లో పిల్లలు"
+    },
+    {
+      "text": "In the morning, drop everyone off at the youngest child’s spot. In the afternoon, pick each child up at the spot for their own grade.",
+      "of": "70349d3d",
+      "at": [
+        "gaston-day:carpool.cells[6].text"
+      ],
+      "t": "ఉదయం అందరినీ అందరికంటే చిన్న బిడ్డను దింపే చోటే దింపండి. మధ్యాహ్నం ప్రతి బిడ్డనూ వారి తరగతి చోటు నుంచి తీసుకెళ్లండి."
+    },
+    {
+      "text": "Early pickup ends",
+      "of": "34f370aa",
+      "at": [
+        "gaston-day:carpool.cells[7].title"
+      ],
+      "t": "ముందుగా తీసుకెళ్లడానికి చివరి సమయం"
+    },
+    {
+      "text": "After this time, Lower School students stay in class until the end of the day.",
+      "of": "ab86872d",
+      "at": [
+        "gaston-day:carpool.cells[7].text"
+      ],
+      "t": "ఈ సమయం తర్వాత Lower School విద్యార్థులు రోజు ముగిసే వరకు తరగతిలోనే ఉంటారు."
+    },
+    {
+      "text": "Staying after school",
+      "of": "99d1a702",
+      "at": [
+        "gaston-day:carpool.cells[8].title"
+      ],
+      "t": "పాఠశాల తర్వాత ఉండటం"
+    },
+    {
+      "text": "Lower School students still on campus after 3:05 pm, and Middle School students after 3:15 pm, must go to after-school care, which has a fee. Upper School students may stay until 5:30 pm, but they are not supervised.",
+      "of": "b44a9224",
+      "at": [
+        "gaston-day:carpool.cells[8].text"
+      ],
+      "t": "3:05 p.m. తర్వాత కూడా క్యాంపస్‌లో ఉన్న Lower School విద్యార్థులు, 3:15 p.m. తర్వాత ఉన్న Middle School విద్యార్థులు పాఠశాల తర్వాతి సంరక్షణకు వెళ్లాలి, దానికి రుసుము ఉంటుంది. Upper School విద్యార్థులు 5:30 p.m. వరకు ఉండవచ్చు, కానీ వారిని ఎవరూ పర్యవేక్షించరు."
+    },
+    {
+      "text": "Licensed students in grades 10–12 may drive. They register with the Dean of Students and get a numbered space. A ninth grader who can drive needs special permission.",
+      "of": "989af564",
+      "at": [
+        "gaston-day:carpool.cells[9].text"
+      ],
+      "t": "లైసెన్స్ ఉన్న 10–12 తరగతుల విద్యార్థులు కారు నడుపుకుంటూ రావచ్చు. వారు Dean of Students (విద్యార్థి వ్యవహారాల డీన్) వద్ద నమోదు చేసుకుంటారు, వారికి నంబర్ వేసిన చోటు దొరుకుతుంది. కారు నడపగల తొమ్మిదో తరగతి విద్యార్థికి ప్రత్యేక అనుమతి అవసరం."
+    },
+    {
+      "text": "Student parking fee",
+      "of": "9348c7e0",
+      "at": [
+        "gaston-day:carpool.cells[10].title"
+      ],
+      "t": "విద్యార్థుల పార్కింగ్ రుసుము"
+    },
+    {
+      "text": "The handbook says each driver gets a numbered space. It does not mention a fee.",
+      "of": "bc78af2b",
+      "at": [
+        "gaston-day:carpool.cells[10].text"
+      ],
+      "t": "కారు నడుపుకుంటూ వచ్చే ప్రతి విద్యార్థికీ నంబర్ వేసిన చోటు దొరుకుతుందని హ్యాండ్‌బుక్ చెబుతుంది. రుసుము గురించి చెప్పదు."
+    },
+    {
+      "text": "Does a student parking space cost anything?",
+      "of": "f73a7d60",
+      "at": [
+        "gaston-day:carpool.cells[10].question"
+      ],
+      "t": "విద్యార్థి పార్కింగ్ చోటుకు ఏమైనా ఖర్చు ఉందా?"
+    },
+    {
+      "text": "On campus",
+      "of": "340e0c81",
+      "at": [
+        "gaston-day:carpool.cells[11].title"
+      ],
+      "t": "క్యాంపస్‌లో"
+    },
+    {
+      "text": "The speed limit is 10 mph, and cell phone use is not allowed during carpool.",
+      "of": "9f53c8fe",
+      "at": [
+        "gaston-day:carpool.cells[11].text"
+      ],
+      "t": "వేగ పరిమితి 10 mph, కార్‌పూల్ సమయంలో సెల్‌ఫోన్ వాడకూడదు."
+    },
+    {
+      "text": "How do we sign up for the bus? Is there a deadline, or a waitlist when a bus is full?",
+      "of": "23245076",
+      "at": [
+        "gaston-day:ask.questions[0]"
+      ],
+      "t": "బస్సుకు ఎలా నమోదు చేసుకోవాలి? చివరి తేదీ ఉందా, లేదా బస్సు నిండితే వేచి ఉండే జాబితా ఉందా?"
+    },
+    {
+      "text": "Where does the PM Shuttle go, when does it leave and who may ride it?",
+      "of": "de003681",
+      "at": [
+        "gaston-day:ask.questions[1]"
+      ],
+      "t": "PM Shuttle ఎక్కడికి వెళ్తుంది, ఎప్పుడు బయలుదేరుతుంది, దానిలో ఎవరు వెళ్లవచ్చు?"
+    },
+    {
+      "text": "Is there a way home for students who stay for sports or after-school care? The schedule lists no bus after 3:25 pm.",
+      "of": "dcbbd239",
+      "at": [
+        "gaston-day:ask.questions[2]"
+      ],
+      "t": "క్రీడల కోసం లేదా పాఠశాల తర్వాతి సంరక్షణ కోసం ఉండే విద్యార్థులు ఇంటికి వెళ్లడానికి మార్గం ఉందా? షెడ్యూల్‌లో 3:25 p.m. తర్వాత బస్సు లేదు."
+    },
+    {
+      "text": "Do buses still go to Rock Hill, Mt. Holly or Steele Creek? The “Bus Routes” link on your Cost & Financial Aid page shows them, but this year’s bus sheet does not.",
+      "of": "c5817478",
+      "at": [
+        "gaston-day:ask.questions[3]"
+      ],
+      "t": "బస్సులు ఇప్పటికీ Rock Hill, Mt. Holly లేదా Steele Creekకు వెళ్తాయా? మీ Cost & Financial Aid పేజీలోని “Bus Routes” లింక్ వాటిని చూపిస్తుంది, కానీ ఈ సంవత్సరం బస్సు పత్రం చూపించదు."
+    },
+    {
+      "text": "Which grades may ride the bus, and is there a youngest age?",
+      "of": "ff6485c8",
+      "at": [
+        "gaston-day:ask.questions[4]"
+      ],
+      "t": "ఏ తరగతుల విద్యార్థులు బస్సులో వెళ్లవచ్చు, కనీస వయస్సు ఉందా?"
+    },
+    {
+      "text": "Do the buses run early on noon-dismissal days?",
+      "of": "5246c282",
+      "at": [
+        "gaston-day:ask.questions[5]"
+      ],
+      "t": "మధ్యాహ్నానికే విడిచిపెట్టే రోజుల్లో బస్సులు ముందుగా నడుస్తాయా?"
+    },
+    {
+      "text": "Where do buses load and unload, and who walks younger children to them?",
+      "of": "7979f802",
+      "at": [
+        "gaston-day:ask.questions[6]"
+      ],
+      "t": "విద్యార్థులు బస్సు ఎక్కడ ఎక్కుతారు, ఎక్కడ దిగుతారు, చిన్న పిల్లలను అక్కడికి ఎవరు నడిపించి తీసుకెళ్తారు?"
+    },
+    {
+      "text": "Can financial aid help with bus fees?",
+      "of": "09757005",
+      "at": [
+        "gaston-day:ask.questions[8]"
+      ],
+      "t": "బస్సు రుసుములకు ఆర్థిక సహాయం ఉపయోగపడుతుందా?"
+    },
+    {
+      "text": "Will staff help my Lower School child out of the car in the morning? The carpool guide says staff are “happy to assist with opening doors.” The handbook says to be ready to do it “without assistance from GDS staff.”",
+      "of": "364b1359",
+      "at": [
+        "gaston-day:ask.questions[9]"
+      ],
+      "t": "ఉదయం Lower Schoolలో చదివే నా బిడ్డ కారు దిగడానికి సిబ్బంది సహాయం చేస్తారా? సిబ్బంది “తలుపులు తెరవడానికి సంతోషంగా సహాయం చేస్తారు” అని కార్‌పూల్ గైడ్ చెబుతుంది. “GDS సిబ్బంది సహాయం లేకుండా” ఆ పని చేయడానికి సిద్ధంగా ఉండాలని హ్యాండ్‌బుక్ చెబుతుంది."
+    },
+    {
+      "text": "When should we join the Lower School pickup line? The carpool guide says pickup is at 3 pm, and the handbook says the K–4 day ends at 3:05 pm.",
+      "of": "87bc824e",
+      "at": [
+        "gaston-day:ask.questions[10]"
+      ],
+      "t": "Lower School పిల్లలను తీసుకెళ్లే లైన్‌లోకి ఎప్పుడు రావాలి? తీసుకెళ్లే సమయం 3 p.m. అని కార్‌పూల్ గైడ్ చెబుతుంది, K–4 రోజు 3:05 p.m.కు ముగుస్తుందని హ్యాండ్‌బుక్ చెబుతుంది."
+    },
+    {
+      "text": "Where do we pick up from after-school care? Your website says the carpool line at the front of the school, and this year’s care sheets say the Lower School playground.",
+      "of": "9f06abe9",
+      "at": [
+        "gaston-day:ask.questions[11]"
+      ],
+      "t": "పాఠశాల తర్వాతి సంరక్షణ నుంచి పిల్లలను ఎక్కడ తీసుకెళ్లాలి? పాఠశాల ముందున్న కార్‌పూల్ లైన్ అని మీ వెబ్‌సైట్ చెబుతుంది, Lower School ఆట స్థలం అని ఈ సంవత్సరం సంరక్షణ పత్రాలు చెబుతున్నాయి."
     }
   ]
 }

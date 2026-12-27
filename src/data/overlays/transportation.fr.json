@@ -82,7 +82,10 @@
         "providence-day:carpool.cells[0].value",
         "charlotte-latin:carpool.cells[0].value",
         "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
-        "cannon:carpool.cells[0].value"
+        "cannon:carpool.cells[0].value",
+        "gaston-day:stats[3].value",
+        "gaston-day:routes.groups[0].rows[0].stops[1].time",
+        "gaston-day:carpool.cells[0].value"
       ]
     },
     {
@@ -121,7 +124,8 @@
         "providence-day:routes.pickups.rows[1].pickup",
         "charlotte-catholic:routes.groups[0].rows[0].stops[1].time",
         "charlotte-catholic:carpool.cells[2].value",
-        "charlotte-country-day:routes.groups[0].rows[4].stops[1].time"
+        "charlotte-country-day:routes.groups[0].rows[4].stops[1].time",
+        "gaston-day:routes.groups[0].rows[0].stops[0].time"
       ]
     },
     {
@@ -170,7 +174,8 @@
         "charlotte-catholic:routes.groups[1].rows[2].stops[1].time",
         "charlotte-catholic:routes.groups[1].rows[3].stops[1].time",
         "charlotte-catholic:routes.groups[1].rows[6].stops[3].time",
-        "charlotte-country-day:routes.groups[1].rows[0].stops[3].time"
+        "charlotte-country-day:routes.groups[1].rows[0].stops[3].time",
+        "gaston-day:routes.groups[1].rows[1].stops[1].time"
       ]
     },
     {
@@ -189,7 +194,9 @@
         "charlotte-latin:routes.departures.groups[0].rows[6].mornings[0].time",
         "charlotte-latin:routes.departures.groups[0].rows[7].mornings[0].time",
         "charlotte-catholic:routes.groups[0].rows[8].stops[3].time",
-        "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
+        "charlotte-country-day:routes.groups[0].rows[5].stops[0].time",
+        "gaston-day:routes.groups[0].rows[1].stops[2].time",
+        "gaston-day:routes.groups[0].rows[2].stops[2].time"
       ]
     },
     {
@@ -625,7 +632,8 @@
         "providence-day:signup.entries[5].chip.word",
         "charlotte-latin:signup.entries[6].chip.word",
         "charlotte-country-day:signup.entries[5].chip.word",
-        "cannon:signup.entries[5].chip.word"
+        "cannon:signup.entries[5].chip.word",
+        "gaston-day:signup.entries[1].chip.word"
       ]
     },
     {
@@ -635,7 +643,8 @@
         "providence-day:signup.entries[5].title",
         "charlotte-latin:signup.entries[6].title",
         "charlotte-country-day:signup.entries[5].title",
-        "cannon:signup.entries[5].title"
+        "cannon:signup.entries[5].title",
+        "gaston-day:signup.entries[1].title"
       ]
     },
     {
@@ -724,7 +733,8 @@
       "t": "2:00 p.m.",
       "of": "66a9ead0",
       "at": [
-        "providence-day:carpool.cells[3].value"
+        "providence-day:carpool.cells[3].value",
+        "gaston-day:carpool.cells[7].value"
       ]
     },
     {
@@ -800,7 +810,8 @@
         "providence-day:carpool.cells[7].title",
         "charlotte-latin:carpool.cells[11].title",
         "charlotte-country-day:carpool.cells[9].title",
-        "cannon:carpool.cells[9].title"
+        "cannon:carpool.cells[9].title",
+        "gaston-day:carpool.cells[9].title"
       ]
     },
     {
@@ -834,7 +845,8 @@
         "charlotte-latin:ask.headline",
         "charlotte-catholic:ask.headline",
         "charlotte-country-day:ask.headline",
-        "cannon:ask.headline"
+        "cannon:ask.headline",
+        "gaston-day:ask.headline"
       ]
     },
     {
@@ -905,7 +917,8 @@
       "of": "c856f3d7",
       "at": [
         "providence-day:ask.questions[9]",
-        "cannon:ask.questions[12]"
+        "cannon:ask.questions[12]",
+        "gaston-day:ask.questions[7]"
       ]
     },
     {
@@ -1059,7 +1072,8 @@
       "at": [
         "charlotte-latin:routes.departures.groups[0].rows[0].mornings[0].time",
         "charlotte-catholic:routes.groups[0].rows[1].stops[1].time",
-        "charlotte-country-day:routes.groups[0].rows[4].stops[0].time"
+        "charlotte-country-day:routes.groups[0].rows[4].stops[0].time",
+        "gaston-day:routes.groups[0].rows[1].stops[0].time"
       ]
     },
     {
@@ -1071,7 +1085,8 @@
         "charlotte-latin:routes.departures.groups[0].rows[3].mornings[0].time",
         "charlotte-catholic:routes.groups[0].rows[3].stops[3].time",
         "charlotte-catholic:routes.groups[0].rows[6].stops[3].time",
-        "charlotte-country-day:routes.groups[0].rows[1].stops[0].time"
+        "charlotte-country-day:routes.groups[0].rows[1].stops[0].time",
+        "gaston-day:routes.groups[0].rows[1].stops[1].time"
       ]
     },
     {
@@ -1155,7 +1170,8 @@
       "t": "Aller-retour",
       "of": "7ea0552e",
       "at": [
-        "charlotte-latin:cost.cells[0].title"
+        "charlotte-latin:cost.cells[0].title",
+        "gaston-day:cost.cells[0].title"
       ]
     },
     {
@@ -1169,7 +1185,8 @@
       "t": "Aller simple",
       "of": "e84abc9c",
       "at": [
-        "charlotte-latin:cost.cells[1].title"
+        "charlotte-latin:cost.cells[1].title",
+        "gaston-day:cost.cells[1].title"
       ]
     },
     {
@@ -1792,7 +1809,8 @@
       "t": "chacun avec un trajet le matin et un l’après-midi, et une heure à chaque arrêt",
       "of": "68f38b45",
       "at": [
-        "charlotte-catholic:stats[0].note"
+        "charlotte-catholic:stats[0].note",
+        "gaston-day:stats[0].note"
       ]
     },
     {
@@ -1821,7 +1839,12 @@
         "charlotte-catholic:routes.groups[1].rows[4].stops[0].time",
         "charlotte-catholic:routes.groups[1].rows[5].stops[0].time",
         "charlotte-catholic:routes.groups[1].rows[7].stops[0].time",
-        "charlotte-country-day:routes.groups[1].rows[0].stops[2].time"
+        "charlotte-country-day:routes.groups[1].rows[0].stops[2].time",
+        "gaston-day:stats[2].value",
+        "gaston-day:routes.groups[1].rows[0].stops[0].time",
+        "gaston-day:routes.groups[1].rows[1].stops[0].time",
+        "gaston-day:routes.groups[1].rows[2].stops[0].time",
+        "gaston-day:late.entries[0].chip.when"
       ]
     },
     {
@@ -1864,7 +1887,8 @@
       "of": "be147ebf",
       "at": [
         "charlotte-catholic:routes.groups[0].name",
-        "charlotte-country-day:routes.groups[0].name"
+        "charlotte-country-day:routes.groups[0].name",
+        "gaston-day:routes.groups[0].name"
       ]
     },
     {
@@ -1907,7 +1931,8 @@
         "charlotte-catholic:routes.groups[0].rows[4].stops[0].time",
         "charlotte-catholic:routes.groups[0].rows[5].stops[2].time",
         "charlotte-catholic:routes.groups[0].rows[7].stops[2].time",
-        "charlotte-catholic:routes.groups[0].rows[8].stops[2].time"
+        "charlotte-catholic:routes.groups[0].rows[8].stops[2].time",
+        "gaston-day:routes.groups[0].rows[2].stops[1].time"
       ]
     },
     {
@@ -1924,7 +1949,8 @@
       "at": [
         "charlotte-catholic:routes.groups[0].rows[2].stops[0].time",
         "charlotte-catholic:routes.groups[0].rows[5].stops[1].time",
-        "charlotte-catholic:routes.groups[0].rows[6].stops[1].time"
+        "charlotte-catholic:routes.groups[0].rows[6].stops[1].time",
+        "gaston-day:routes.groups[0].rows[2].stops[0].time"
       ]
     },
     {
@@ -2025,7 +2051,8 @@
       "of": "bd4efd87",
       "at": [
         "charlotte-catholic:routes.groups[1].name",
-        "charlotte-country-day:routes.groups[1].name"
+        "charlotte-country-day:routes.groups[1].name",
+        "gaston-day:routes.groups[1].name"
       ]
     },
     {
@@ -2038,7 +2065,9 @@
         "charlotte-catholic:routes.groups[1].rows[7].stops[1].time",
         "charlotte-country-day:routes.groups[1].rows[1].stops[2].time",
         "charlotte-country-day:routes.groups[1].rows[2].stops[2].time",
-        "charlotte-country-day:routes.groups[1].rows[5].stops[2].time"
+        "charlotte-country-day:routes.groups[1].rows[5].stops[2].time",
+        "gaston-day:routes.groups[1].rows[1].stops[2].time",
+        "gaston-day:routes.groups[1].rows[2].stops[1].time"
       ]
     },
     {
@@ -2046,7 +2075,8 @@
       "of": "8f14aae3",
       "at": [
         "charlotte-catholic:routes.groups[1].rows[1].stops[3].time",
-        "charlotte-country-day:routes.groups[1].rows[3].stops[3].time"
+        "charlotte-country-day:routes.groups[1].rows[3].stops[3].time",
+        "gaston-day:routes.groups[1].rows[1].stops[3].time"
       ]
     },
     {
@@ -2055,7 +2085,8 @@
       "at": [
         "charlotte-catholic:routes.groups[1].rows[3].stops[2].time",
         "charlotte-catholic:routes.groups[1].rows[8].stops[3].time",
-        "charlotte-catholic:carpool.cells[3].value"
+        "charlotte-catholic:carpool.cells[3].value",
+        "gaston-day:routes.groups[1].rows[2].stops[2].time"
       ]
     },
     {
@@ -2096,7 +2127,8 @@
       "of": "0abdbd01",
       "at": [
         "charlotte-catholic:routes.groups[1].rows[7].stops[2].time",
-        "charlotte-country-day:routes.groups[1].rows[1].stops[3].time"
+        "charlotte-country-day:routes.groups[1].rows[1].stops[3].time",
+        "gaston-day:routes.groups[1].rows[0].stops[1].time"
       ]
     },
     {
@@ -2364,7 +2396,8 @@
       "t": "PLACES",
       "of": "ca8d67a1",
       "at": [
-        "charlotte-catholic:signup.entries[3].chip.word"
+        "charlotte-catholic:signup.entries[3].chip.word",
+        "gaston-day:signup.entries[4].chip.word"
       ]
     },
     {
@@ -2464,7 +2497,8 @@
       "at": [
         "charlotte-catholic:carpool.cells[0].value",
         "charlotte-country-day:routes.groups[0].rows[1].stops[2].time",
-        "charlotte-country-day:routes.groups[0].rows[4].stops[3].time"
+        "charlotte-country-day:routes.groups[0].rows[4].stops[3].time",
+        "gaston-day:routes.groups[0].rows[1].stops[3].time"
       ]
     },
     {
@@ -2478,7 +2512,8 @@
       "t": "Fin de la journée",
       "of": "ed434dc5",
       "at": [
-        "charlotte-catholic:carpool.cells[1].title"
+        "charlotte-catholic:carpool.cells[1].title",
+        "gaston-day:carpool.cells[2].title"
       ]
     },
     {
@@ -2709,7 +2744,8 @@
       "t": "26 décembre 2026",
       "of": "7e44e80c",
       "at": [
-        "charlotte-catholic:ask.asOf"
+        "charlotte-catholic:ask.asOf",
+        "gaston-day:ask.asOf"
       ]
     },
     {
@@ -2873,7 +2909,8 @@
       "t": "4:15 p.m.",
       "of": "3d88e5ac",
       "at": [
-        "charlotte-country-day:routes.groups[1].rows[3].stops[4].time"
+        "charlotte-country-day:routes.groups[1].rows[3].stops[4].time",
+        "gaston-day:routes.groups[1].rows[2].stops[3].time"
       ]
     },
     {
@@ -2950,7 +2987,8 @@
       "t": "Un deuxième enfant",
       "of": "66bdb206",
       "at": [
-        "charlotte-country-day:cost.cells[3].title"
+        "charlotte-country-day:cost.cells[3].title",
+        "gaston-day:cost.cells[5].title"
       ]
     },
     {
@@ -2964,7 +3002,8 @@
       "t": "Le tarif du bus est-il réduit pour un deuxième enfant ?",
       "of": "8e640d5c",
       "at": [
-        "charlotte-country-day:cost.cells[3].question"
+        "charlotte-country-day:cost.cells[3].question",
+        "gaston-day:cost.cells[5].question"
       ]
     },
     {
@@ -3146,7 +3185,8 @@
       "t": "RETARDS",
       "of": "902f1f71",
       "at": [
-        "charlotte-country-day:signup.entries[4].chip.word"
+        "charlotte-country-day:signup.entries[4].chip.word",
+        "gaston-day:signup.entries[5].chip.word"
       ]
     },
     {
@@ -3815,7 +3855,8 @@
       "t": "Dépose au plus tôt",
       "of": "2607e441",
       "at": [
-        "cannon:carpool.cells[0].title"
+        "cannon:carpool.cells[0].title",
+        "gaston-day:carpool.cells[0].title"
       ]
     },
     {
@@ -4033,6 +4074,577 @@
       "of": "1b4e7caa",
       "at": [
         "cannon:ask.asOf"
+      ]
+    },
+    {
+      "t": "Se rendre à Gaston Day : des bus circulent matin et après-midi depuis The Palisades et The Sanctuary à Charlotte, ainsi que depuis Lake Wylie, Belmont et Cramerton. Les bus de l’après-midi partent de l’école à 3:25 p.m.",
+      "of": "e998916b",
+      "at": [
+        "gaston-day:lead.strong"
+      ]
+    },
+    {
+      "t": "Le bus est facultatif et payant en plus. Le tarif 2026–27 était à régler le 1er juillet, et les pages de l’école ne disent pas comment s’inscrire.",
+      "of": "f8ec5bcc",
+      "at": [
+        "gaston-day:lead.muted"
+      ]
+    },
+    {
+      "t": "secteurs desservis par un bus",
+      "of": "76297572",
+      "at": [
+        "gaston-day:stats[0].label"
+      ]
+    },
+    {
+      "t": "tarif de bus aller-retour",
+      "of": "0a644e17",
+      "at": [
+        "gaston-day:stats[1].label"
+      ]
+    },
+    {
+      "t": "pour 2026–27, un seul prix pour tous les arrêts ; l’aller simple coûte $1,630",
+      "of": "0e2070e1",
+      "at": [
+        "gaston-day:stats[1].note"
+      ]
+    },
+    {
+      "t": "heure à laquelle les bus de l’après-midi quittent l’école",
+      "of": "3a178475",
+      "at": [
+        "gaston-day:stats[2].label"
+      ]
+    },
+    {
+      "t": "l’horaire ne mentionne aucun bus plus tard",
+      "of": "9a2adf9d",
+      "at": [
+        "gaston-day:stats[2].note"
+      ]
+    },
+    {
+      "t": "dépose au plus tôt",
+      "of": "897cfaa1",
+      "at": [
+        "gaston-day:stats[3].label"
+      ]
+    },
+    {
+      "t": "les cours commencent à 8:00 a.m. à tous les niveaux",
+      "of": "34b94522",
+      "at": [
+        "gaston-day:stats[3].note"
+      ]
+    },
+    {
+      "t": "Les bus desservent 3 secteurs, matin et après-midi : The Palisades ; The Sanctuary et Lake Wylie ; Belmont et Cramerton. Chaque arrêt a son heure.",
+      "of": "3aeb1e61",
+      "at": [
+        "gaston-day:routes.headline"
+      ]
+    },
+    {
+      "t": "The Palisades",
+      "of": "98fe6e78",
+      "at": [
+        "gaston-day:routes.groups[0].rows[0].name",
+        "gaston-day:routes.groups[1].rows[0].name"
+      ]
+    },
+    {
+      "t": "The Sanctuary/Lake Wylie",
+      "of": "34324766",
+      "at": [
+        "gaston-day:routes.groups[0].rows[1].name",
+        "gaston-day:routes.groups[1].rows[1].name"
+      ]
+    },
+    {
+      "t": "Belmont/Cramerton",
+      "of": "76cc75f4",
+      "at": [
+        "gaston-day:routes.groups[0].rows[2].name",
+        "gaston-day:routes.groups[1].rows[2].name"
+      ]
+    },
+    {
+      "t": "7:40 a.m.",
+      "of": "b29f5bda",
+      "at": [
+        "gaston-day:routes.groups[0].rows[2].stops[3].time"
+      ]
+    },
+    {
+      "t": "L’heure indiquée à un arrêt de quartier est celle du départ du bus. Le bus de The Palisades arrive à son arrêt à 6:25 a.m. et attend jusqu’à 7:00 a.m. L’école précise que les heures sont approximatives à cause de la circulation et que les lignes peuvent changer selon les inscriptions. Sa fiche des bus donne l’adresse de chaque arrêt. Il n’y a pas de ligne Shelby/Kings Mountain en 2026–27.",
+      "of": "d070d98f",
+      "at": [
+        "gaston-day:routes.note"
+      ]
+    },
+    {
+      "t": "L’aller-retour coûte $2,500 pour 2026–27, et l’aller simple $1,630. L’école indique un seul prix pour tous les arrêts.",
+      "of": "f85d7282",
+      "at": [
+        "gaston-day:cost.headline"
+      ]
+    },
+    {
+      "t": "Trajets du matin et de l’après-midi en 2026–27.",
+      "of": "842c3b8a",
+      "at": [
+        "gaston-day:cost.cells[0].text"
+      ]
+    },
+    {
+      "t": "Trajets du matin ou de l’après-midi en 2026–27.",
+      "of": "3dfec3f8",
+      "at": [
+        "gaston-day:cost.cells[1].text"
+      ]
+    },
+    {
+      "t": "Par trajet",
+      "of": "66928e8f",
+      "at": [
+        "gaston-day:cost.cells[2].title"
+      ]
+    },
+    {
+      "t": "Le prix d’un seul trajet en 2026–27.",
+      "of": "6ac0d8ad",
+      "at": [
+        "gaston-day:cost.cells[2].text"
+      ]
+    },
+    {
+      "t": "PM Shuttle (navette de l’après-midi)",
+      "of": "f892d147",
+      "at": [
+        "gaston-day:cost.cells[3].title"
+      ]
+    },
+    {
+      "t": "Du 15 août au 15 novembre en 2026–27.",
+      "of": "a96482bc",
+      "at": [
+        "gaston-day:cost.cells[3].text"
+      ]
+    },
+    {
+      "t": "Date de paiement",
+      "of": "5fcd3be0",
+      "at": [
+        "gaston-day:cost.cells[4].title"
+      ]
+    },
+    {
+      "t": "1er juillet",
+      "of": "a299a514",
+      "at": [
+        "gaston-day:cost.cells[4].value",
+        "gaston-day:signup.entries[0].chip.when"
+      ]
+    },
+    {
+      "t": "Les frais de bus 2026–27 étaient à régler le 1er juillet 2026.",
+      "of": "e6736d33",
+      "at": [
+        "gaston-day:cost.cells[4].text"
+      ]
+    },
+    {
+      "t": "L’école indique un seul prix et ne mentionne pas de tarif pour les frères et sœurs.",
+      "of": "db1f36f9",
+      "at": [
+        "gaston-day:cost.cells[5].text"
+      ]
+    },
+    {
+      "t": "Les bus de l’après-midi quittent tous l’école à 3:25 p.m. L’école vend aussi une PM Shuttle du 15 août au 15 novembre, mais ses pages ne disent pas où elle va.",
+      "of": "67a4cffa",
+      "at": [
+        "gaston-day:late.headline"
+      ]
+    },
+    {
+      "t": "Quand les bus de l’après-midi quittent l’école",
+      "of": "6543bd15",
+      "at": [
+        "gaston-day:late.entries[0].title"
+      ]
+    },
+    {
+      "t": "L’horaire 2026–27 ne mentionne aucun bus plus tard pour les élèves qui restent pour le sport ou l’accueil après l’école.",
+      "of": "c83bfbba",
+      "at": [
+        "gaston-day:late.entries[0].text"
+      ]
+    },
+    {
+      "t": "PM SHUTTLE",
+      "of": "0fc91a87",
+      "at": [
+        "gaston-day:late.entries[1].chip.word"
+      ]
+    },
+    {
+      "t": "Du 15 août au 15 novembre",
+      "of": "cca849d7",
+      "at": [
+        "gaston-day:late.entries[1].title"
+      ]
+    },
+    {
+      "t": "Elle coûte $600 pour 2026–27. Demandez à l’école où elle va et qui peut la prendre.",
+      "of": "d759ff7d",
+      "at": [
+        "gaston-day:late.entries[1].text"
+      ]
+    },
+    {
+      "t": "Les pages de l’école ne disent pas comment s’inscrire au bus : adressez-vous d’abord à la direction des opérations du campus (Director of Campus Operations). Les frais 2026–27 étaient à régler le 1er juillet.",
+      "of": "4dc41a57",
+      "at": [
+        "gaston-day:signup.headline"
+      ]
+    },
+    {
+      "t": "Frais de bus à régler",
+      "of": "a55086f6",
+      "at": [
+        "gaston-day:signup.entries[0].title"
+      ]
+    },
+    {
+      "t": "Pour 2026–27. Le bus est l’un des services facultatifs de l’école.",
+      "of": "48f2eac7",
+      "at": [
+        "gaston-day:signup.entries[0].text"
+      ]
+    },
+    {
+      "t": "Ben Tipton, direction des opérations du campus (Director of Campus Operations), btipton@gastonday.org.",
+      "of": "3a1a2862",
+      "at": [
+        "gaston-day:signup.entries[1].text"
+      ]
+    },
+    {
+      "t": "CHANGEMENTS",
+      "of": "1c5e9f2a",
+      "at": [
+        "gaston-day:signup.entries[2].chip.word"
+      ]
+    },
+    {
+      "t": "Les lignes peuvent changer",
+      "of": "e7f16aab",
+      "at": [
+        "gaston-day:signup.entries[2].title"
+      ]
+    },
+    {
+      "t": "L’école peut modifier les lignes et les horaires selon les inscriptions.",
+      "of": "32a32766",
+      "at": [
+        "gaston-day:signup.entries[2].text"
+      ]
+    },
+    {
+      "t": "À L’HEURE",
+      "of": "6353c769",
+      "at": [
+        "gaston-day:signup.entries[3].chip.word"
+      ]
+    },
+    {
+      "t": "Soyez prêts à l’arrêt",
+      "of": "976caf69",
+      "at": [
+        "gaston-day:signup.entries[3].title"
+      ]
+    },
+    {
+      "t": "Le conducteur a un horaire à respecter et ne peut pas attendre un élève en retard.",
+      "of": "07df59d6",
+      "at": [
+        "gaston-day:signup.entries[3].text"
+      ]
+    },
+    {
+      "t": "Les places sont attribuées",
+      "of": "ee4f68e9",
+      "at": [
+        "gaston-day:signup.entries[4].title"
+      ]
+    },
+    {
+      "t": "Le conducteur ou un membre de la direction attribue chaque place. Il est interdit de manger ou de boire dans le bus.",
+      "of": "d7b635a3",
+      "at": [
+        "gaston-day:signup.entries[4].text"
+      ]
+    },
+    {
+      "t": "Quand l’école ouvre plus tard",
+      "of": "893526ee",
+      "at": [
+        "gaston-day:signup.entries[5].title"
+      ]
+    },
+    {
+      "t": "Le bus passe plus tard, avec le même décalage. Si l’école ouvre une heure plus tard, un passage prévu à 7:00 a.m. se fait à 8:00 a.m.",
+      "of": "3ea47047",
+      "at": [
+        "gaston-day:signup.entries[5].text"
+      ]
+    },
+    {
+      "t": "La dépose commence à 7:30 a.m. et les cours à 8:00 a.m. Le matin, la Middle School et l’Upper School partagent le même point de dépose ; l’après-midi, chaque division a son propre point de reprise. Les élèves des niveaux 10–12 peuvent venir en voiture.",
+      "of": "ee354e0e",
+      "at": [
+        "gaston-day:carpool.headline"
+      ]
+    },
+    {
+      "t": "Les élèves de Lower School restent dans la voiture jusqu’à ce que le personnel ouvre la porte principale.",
+      "of": "0b23bfcf",
+      "at": [
+        "gaston-day:carpool.cells[0].text"
+      ]
+    },
+    {
+      "t": "Début des cours",
+      "of": "0b98be4e",
+      "at": [
+        "gaston-day:carpool.cells[1].title"
+      ]
+    },
+    {
+      "t": "8:00 a.m.",
+      "of": "d83029cb",
+      "at": [
+        "gaston-day:carpool.cells[1].value"
+      ]
+    },
+    {
+      "t": "À tous les niveaux.",
+      "of": "fe507cc8",
+      "at": [
+        "gaston-day:carpool.cells[1].text"
+      ]
+    },
+    {
+      "t": "Du kindergarten au niveau 4 à 3:05 p.m., niveaux 5–8 à 3:10 p.m. et niveaux 9–12 à 3:15 p.m. Le preschool et le pre-K se terminent à 3:00 p.m. en journée complète et à 12:15 p.m. en demi-journée.",
+      "of": "0d848413",
+      "at": [
+        "gaston-day:carpool.cells[2].text"
+      ]
+    },
+    {
+      "t": "Dépose et reprise à la Lower School",
+      "of": "3177a0de",
+      "at": [
+        "gaston-day:carpool.cells[3].title"
+      ]
+    },
+    {
+      "t": "Déposez et reprenez votre enfant sous l’auvent devant l’Academic Building. Restez dans la voiture tant que vous êtes dans la file et montrez la pancarte au nom de votre enfant l’après-midi. Le matin, vous pouvez aussi vous garer au Visual and Performing Arts Center et accompagner votre enfant à pied jusqu’à la porte principale. L’après-midi, vous pouvez vous y garer et retrouver votre enfant sur le trottoir.",
+      "of": "4fda2e0b",
+      "at": [
+        "gaston-day:carpool.cells[3].text"
+      ]
+    },
+    {
+      "t": "Dépose et reprise à la Middle School",
+      "of": "f9fd9f90",
+      "at": [
+        "gaston-day:carpool.cells[4].title"
+      ]
+    },
+    {
+      "t": "Le matin, prenez la voie de gauche depuis J.B. Davis Drive et déposez votre enfant sur le côté du Visual and Performing Arts Center, au même endroit que l’Upper School. L’après-midi, prenez la voie de droite et reprenez-le derrière le Henry Center.",
+      "of": "e1211f97",
+      "at": [
+        "gaston-day:carpool.cells[4].text"
+      ]
+    },
+    {
+      "t": "Dépose et reprise à l’Upper School",
+      "of": "48666ac9",
+      "at": [
+        "gaston-day:carpool.cells[5].title"
+      ]
+    },
+    {
+      "t": "Déposez et reprenez votre enfant à l’entrée latérale du Visual and Performing Arts Center.",
+      "of": "00a825ee",
+      "at": [
+        "gaston-day:carpool.cells[5].text"
+      ]
+    },
+    {
+      "t": "Des enfants dans plusieurs divisions",
+      "of": "a7dcd794",
+      "at": [
+        "gaston-day:carpool.cells[6].title"
+      ]
+    },
+    {
+      "t": "Le matin, déposez tout le monde au point du plus jeune. L’après-midi, reprenez chaque enfant au point prévu pour son niveau.",
+      "of": "70349d3d",
+      "at": [
+        "gaston-day:carpool.cells[6].text"
+      ]
+    },
+    {
+      "t": "Fin des départs anticipés",
+      "of": "34f370aa",
+      "at": [
+        "gaston-day:carpool.cells[7].title"
+      ]
+    },
+    {
+      "t": "Après cette heure, les élèves de Lower School restent en classe jusqu’à la fin de la journée.",
+      "of": "ab86872d",
+      "at": [
+        "gaston-day:carpool.cells[7].text"
+      ]
+    },
+    {
+      "t": "Rester après les cours",
+      "of": "99d1a702",
+      "at": [
+        "gaston-day:carpool.cells[8].title"
+      ]
+    },
+    {
+      "t": "Les élèves de Lower School encore sur le campus après 3:05 p.m., et ceux de Middle School après 3:15 p.m., doivent aller à l’accueil après l’école, qui est payant. Les élèves d’Upper School peuvent rester jusqu’à 5:30 p.m., mais ils ne sont pas surveillés.",
+      "of": "b44a9224",
+      "at": [
+        "gaston-day:carpool.cells[8].text"
+      ]
+    },
+    {
+      "t": "Les élèves des niveaux 10–12 titulaires du permis peuvent venir en voiture. Ils s’inscrivent auprès du responsable des élèves (Dean of Students) et reçoivent une place numérotée. Un élève de neuvième année qui peut déjà conduire doit avoir une autorisation spéciale.",
+      "of": "989af564",
+      "at": [
+        "gaston-day:carpool.cells[9].text"
+      ]
+    },
+    {
+      "t": "Tarif de stationnement pour élève",
+      "of": "9348c7e0",
+      "at": [
+        "gaston-day:carpool.cells[10].title"
+      ]
+    },
+    {
+      "t": "Le règlement dit que chaque conducteur reçoit une place numérotée. Il ne mentionne pas de tarif.",
+      "of": "bc78af2b",
+      "at": [
+        "gaston-day:carpool.cells[10].text"
+      ]
+    },
+    {
+      "t": "Une place de stationnement pour élève est-elle payante ?",
+      "of": "f73a7d60",
+      "at": [
+        "gaston-day:carpool.cells[10].question"
+      ]
+    },
+    {
+      "t": "Sur le campus",
+      "of": "340e0c81",
+      "at": [
+        "gaston-day:carpool.cells[11].title"
+      ]
+    },
+    {
+      "t": "La vitesse est limitée à 10 mph, et le téléphone portable est interdit pendant la dépose et la reprise.",
+      "of": "9f53c8fe",
+      "at": [
+        "gaston-day:carpool.cells[11].text"
+      ]
+    },
+    {
+      "t": "Comment s’inscrire au bus ? Y a-t-il une date limite, ou une liste d’attente quand un bus est complet ?",
+      "of": "23245076",
+      "at": [
+        "gaston-day:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "Où va la PM Shuttle, à quelle heure part-elle et qui peut la prendre ?",
+      "of": "de003681",
+      "at": [
+        "gaston-day:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "Les élèves qui restent pour le sport ou l’accueil après l’école ont-ils un moyen de rentrer ? L’horaire ne mentionne aucun bus après 3:25 p.m.",
+      "of": "dcbbd239",
+      "at": [
+        "gaston-day:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "Les bus vont-ils toujours à Rock Hill, Mt. Holly ou Steele Creek ? Le lien « Bus Routes » de votre page Cost & Financial Aid les montre, mais pas la fiche des bus de cette année.",
+      "of": "c5817478",
+      "at": [
+        "gaston-day:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "Quels niveaux peuvent prendre le bus, et y a-t-il un âge minimum ?",
+      "of": "ff6485c8",
+      "at": [
+        "gaston-day:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "Les bus passent-ils plus tôt les jours où les cours finissent à midi ?",
+      "of": "5246c282",
+      "at": [
+        "gaston-day:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "Où les élèves montent-ils dans les bus et en descendent-ils, et qui y accompagne les plus jeunes ?",
+      "of": "7979f802",
+      "at": [
+        "gaston-day:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "L’aide financière peut-elle aider à payer les frais de bus ?",
+      "of": "09757005",
+      "at": [
+        "gaston-day:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "Le personnel aidera-t-il mon enfant de Lower School à descendre de la voiture le matin ? Le guide de dépose et de reprise dit que le personnel est « heureux d’aider à ouvrir les portes ». Le règlement dit d’être prêt à le faire « sans l’aide du personnel de GDS ».",
+      "of": "364b1359",
+      "at": [
+        "gaston-day:ask.questions[9]"
+      ]
+    },
+    {
+      "t": "Quand faut-il rejoindre la file de reprise de la Lower School ? Le guide de dépose et de reprise dit que la reprise est à 3 p.m., et le règlement dit que la journée K–4 se termine à 3:05 p.m.",
+      "of": "87bc824e",
+      "at": [
+        "gaston-day:ask.questions[10]"
+      ]
+    },
+    {
+      "t": "Où venir chercher un enfant à l’accueil après l’école ? Votre site web parle de la file de voitures devant l’école, et les fiches d’accueil de cette année parlent de l’aire de jeux de la Lower School.",
+      "of": "9f06abe9",
+      "at": [
+        "gaston-day:ask.questions[11]"
       ]
     }
   ]

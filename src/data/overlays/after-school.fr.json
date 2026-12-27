@@ -6159,8 +6159,8 @@
       ]
     },
     {
-      "t": "Les prix affichés sont les tarifs HEBDOMADAIRES publiés dans le Schedule of Tuition and Fees 2026–27 de l’école. Ils supposent une inscription régulière, et le Finance Office les facture chaque mois. L’accueil ponctuel, lui, est tarifé à la journée et figure dans les faits ci-dessous.",
-      "of": "28411b1e",
+      "t": "Les prix affichés sont les tarifs HEBDOMADAIRES publiés dans le Schedule of Tuition and Fees 2026–27 de l’école. Ils supposent une inscription régulière. L’accueil ponctuel, lui, est tarifé à la journée et figure dans les faits ci-dessous.",
+      "of": "3dabe635",
       "at": [
         "gaston-day:coverage.basisNote"
       ]
@@ -6215,8 +6215,8 @@
       ]
     },
     {
-      "t": "**$10 pour les 5 premières minutes**, puis **$5 par tranche supplémentaire de 5 minutes**. La récupération se fait depuis la file de covoiturage à l’avant.",
-      "of": "2c280635",
+      "t": "**$10 pour les 5 premières minutes**, puis **$5 par tranche supplémentaire de 5 minutes**. Le site web de l’école dit de récupérer l’enfant depuis la file de covoiturage à l’avant, mais ses deux fiches d’accueil 2026–27 parlent de l’aire de jeux de la Lower School. Demandez lequel des deux endroits utiliser.",
+      "of": "2f5a1760",
       "at": [
         "gaston-day:coverage.facts[1].text"
       ]
@@ -6229,8 +6229,8 @@
       ]
     },
     {
-      "t": "Via l’application **Popsicle** — la même plateforme que celle utilisée par les camps d’été. L’inscription est gratuite et prend cinq minutes ou moins.",
-      "of": "da07c0b5",
+      "t": "Via l’application **Popsicle** — la même plateforme que celle utilisée par les camps d’été. L’inscription est gratuite et prend cinq minutes ou moins. Les fiches d’accueil 2026–27 disent que l’on y paie aussi, mais le site web de l’école dit que le Finance Office facture chaque mois.",
+      "of": "5b32fc8d",
       "at": [
         "gaston-day:coverage.facts[2].text"
       ]
@@ -6469,8 +6469,8 @@
       ]
     },
     {
-      "t": "Relecture du 2026-11-22 : la page et le barème 2026-27 indiquent tous deux $100 et $60 par semaine, facturés chaque mois. Le multiplicateur de 36 semaines est notre hypothèse.",
-      "of": "82c898a1",
+      "t": "Relecture du 2026-11-22 : la page et le barème 2026-27 indiquent tous deux $100 et $60 par semaine. Le multiplicateur de 36 semaines est notre hypothèse. La fiche d’accueil de la Lower School dit qu’une semaine complète d’accueil ponctuel coûte $130, mais cinq jours à ses propres $30 par jour font $150. Le Cost Planner affiche les $150 ; les $130 ne sont pas affichés comme un prix, et la liste de questions pose la question.",
+      "of": "35e6135e",
       "at": [
         "gaston-day:cost.flags[0].text"
       ]
@@ -6665,8 +6665,8 @@
       ]
     },
     {
-      "t": "Aucun taux d’encadrement adulte/enfant, aucune capacité d’accueil et aucune politique de prise en charge lors des sorties anticipées et des journées pédagogiques n’est publiée.",
-      "of": "ec1c2e32",
+      "t": "L’accueil de la Lower School n’est pas proposé les jours qui finissent à midi. L’école ne publie pas la règle pour l’accueil de la Middle School ni pour les journées pédagogiques, et elle ne donne ni taux d’encadrement adulte/enfant ni capacité d’accueil.",
+      "of": "e37fa240",
       "at": [
         "gaston-day:dayInside.flags[2].text"
       ]
@@ -6749,8 +6749,8 @@
       ]
     },
     {
-      "t": "**Le tarif est hebdomadaire, mais la facture est mensuelle.** Le Finance Office facture l’accueil chaque mois. L’école ne publie aucun total pour l’année.",
-      "of": "e11a2242",
+      "t": "**Demandez comment l’accueil est facturé.** Le site web de l’école dit que le Finance Office facture chaque mois, mais ses fiches d’accueil 2026–27 disent que les familles s’inscrivent chaque semaine et paient dans Popsicle. L’école ne publie aucun total pour l’année.",
+      "of": "4224f570",
       "at": [
         "gaston-day:verdict.watchouts[1]"
       ]
@@ -6791,45 +6791,59 @@
       ]
     },
     {
+      "t": "Faut-il s’inscrire et payer chaque semaine dans Popsicle, ou le Finance Office nous facture-t-il chaque mois ?",
+      "of": "fb27cfc8",
+      "at": [
+        "gaston-day:verdict.checklist[1]"
+      ]
+    },
+    {
+      "t": "Combien coûte une semaine complète d’accueil ponctuel à la Lower School ? Cinq jours à $30 font $150, mais la fiche d’accueil dit $130.",
+      "of": "ea0d0b2a",
+      "at": [
+        "gaston-day:verdict.checklist[2]"
+      ]
+    },
+    {
       "t": "Combien de semaines sont facturées dans une année scolaire, et quel est le coût annuel pour cinq jours ?",
       "of": "70e7d5ef",
       "at": [
-        "gaston-day:verdict.checklist[1]"
+        "gaston-day:verdict.checklist[3]"
       ]
     },
     {
       "t": "Quel est le taux d’encadrement adulte/enfant, et combien d’enfants se trouvent habituellement dans la salle à 5 pm ?",
       "of": "ee9c4745",
       "at": [
-        "gaston-day:verdict.checklist[2]"
+        "gaston-day:verdict.checklist[4]"
       ]
     },
     {
       "t": "Quand les cours d’enrichissement commenceront-ils, combien coûteront-ils, et sont-ils compris dans le tarif de base ?",
       "of": "87987c15",
       "at": [
-        "gaston-day:verdict.checklist[3]"
+        "gaston-day:verdict.checklist[5]"
       ]
     },
     {
-      "t": "L’accueil périscolaire fonctionne-t-il les jours de sortie anticipée, les journées pédagogiques et les jours d’examen ?",
-      "of": "f8e6c385",
+      "t": "L’accueil périscolaire de la Middle School fonctionne-t-il les jours qui finissent à midi, et y a-t-il un accueil les journées pédagogiques et les jours d’examen ?",
+      "of": "f66ab8ae",
       "at": [
-        "gaston-day:verdict.checklist[4]"
+        "gaston-day:verdict.checklist[6]"
       ]
     },
     {
       "t": "Existe-t-il une aide financière pour l’accueil périscolaire, comme il en existe pour les frais de scolarité, ou une réduction fratrie ?",
       "of": "1a0db1fd",
       "at": [
-        "gaston-day:verdict.checklist[5]"
+        "gaston-day:verdict.checklist[7]"
       ]
     },
     {
       "t": "En quoi l’encadrement du palier 5th–8th diffère-t-il de celui du palier Preschool–4th ?",
       "of": "88b837f1",
       "at": [
-        "gaston-day:verdict.checklist[6]"
+        "gaston-day:verdict.checklist[8]"
       ]
     },
     {
