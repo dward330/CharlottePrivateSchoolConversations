@@ -5,7 +5,7 @@ status: implemented
 phases: 1
 created: 2026-12-27
 branch: feat/southlake-news
-prs: []
+prs: [668]
 ---
 
 # Latest News for SouthLake Christian Academy
