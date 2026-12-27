@@ -920,10 +920,10 @@ makes a healthy Transportation & Carpool section, and hand a GO to `/plan`. For 
 already has the section, read the site afresh and plan only what changed. The area is built
 (Charlotte Country Day first, plan `transportccd`; Cannon second, plan `transportcannon`; Providence
 Day third, plan `transportpd`; Charlotte Latin fourth, plan `transportlatin`; Charlotte Catholic fifth,
-plan `transportcatholic`), so each run adds or
+plan `transportcatholic`; Gaston Day sixth, plan `transportgaston`), so each run adds or
 refreshes one school.**
 
-`.claude/skills/transportation-and-carpool/SKILL.md` · added 2026-12-23 · updated 2026-12-26 (the fifth build: a bus shared with other schools is cut at this school's campus; refresh mode: a school with a data file is refreshed from a fresh read of its site, and the skill picks the mode itself; 2026-12-25: Bus Routes & Stops takes one of four standard layouts from what the school publishes: a stop grid or route lines for ordered stops, the departure board for times buses leave with no arrival times, the Day chart for pickup points with times and no order, or the service-area map for place names alone)
+`.claude/skills/transportation-and-carpool/SKILL.md` · added 2026-12-23 · updated 2026-12-26 (the sixth build: a WordPress site's page and upload lists make a full search possible, and a bus that waits at a stop shows its departure; the fifth build: a bus shared with other schools is cut at this school's campus; refresh mode: a school with a data file is refreshed from a fresh read of its site, and the skill picks the mode itself; 2026-12-25: Bus Routes & Stops takes one of four standard layouts from what the school publishes: a stop grid or route lines for ordered stops, the departure board for times buses leave with no arrival times, the Day chart for pickup points with times and no order, or the service-area map for place names alone)
 
 Picked from `/research-area-ideas` (2026-12-14, idea #3, 7 of 13 schools), named by the user
 the same day, and designed first: the design project page *Transportation & Carpool Section*,

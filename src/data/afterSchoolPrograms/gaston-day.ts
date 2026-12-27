@@ -19,6 +19,11 @@ const PAGE = 'https://www.gastonday.org/afterschoolprogram/'
 const FEES =
   'https://www.gastonday.org/wp-content/uploads/2026/01/2627-GDS-Tuition-and-Fees.pdf'
 
+const LS_SHEET =
+  'https://www.gastonday.org/wp-content/uploads/2026/08/2026-27-LS-After-School-Info-1.pdf'
+const MS_SHEET =
+  'https://www.gastonday.org/wp-content/uploads/2026/08/2026-27-MS-After-School-Info-2.pdf'
+
 export const gastonDay: AfterSchoolProgram = {
   /* --------------------------------------------------------- 4a coverage -- */
   coverage: {
@@ -66,7 +71,7 @@ export const gastonDay: AfterSchoolProgram = {
       },
       {
         label: 'Late pickup',
-        text: '**$10 for the first 5 minutes**, then **$5 per additional 5-minute increment**. Pickup is from the front carpool line.',
+        text: '**$10 for the first 5 minutes**, then **$5 per additional 5-minute increment**. The school’s website says to pick up from the front carpool line, but both of its 2026–27 care sheets say the Lower School playground. Ask which one to use.',
       },
       {
         label: 'Registration',
@@ -89,6 +94,8 @@ export const gastonDay: AfterSchoolProgram = {
     sources: [
       { label: 'gastonday.org — Schedule of Tuition and Fees 2026-2027 (rates, 3:00–5:30 / 3:15–5:30 windows)', url: FEES },
       { label: 'gastonday.org — After School Program (weekly rates, monthly billing, 5:30 pickup, daily schedule, late fees, registration)', url: PAGE },
+      { label: 'gastonday.org — Lower School After School Program 2026-2027 (PDF; pickup place)', url: LS_SHEET },
+      { label: 'gastonday.org — Middle School After School Program 2026-2027 (PDF; pickup place)', url: MS_SHEET },
     ],
   },
 

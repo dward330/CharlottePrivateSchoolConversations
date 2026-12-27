@@ -1,5 +1,5 @@
 # Gaston Day School — After School
-> Distilled from 1 source document(s) in `source-material/after-school/gaston-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-22.
+> Distilled from 1 source document(s) in `source-material/after-school/gaston-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-26.
 **Documents:** Program Hours and Rates 2026
 
 
@@ -136,11 +136,37 @@ Opened 2026-11-22 (curl, HTTP 200).
  any questions or concerns."
 - The second contact this record carried before is no longer on the page, so the card follows the page.
 
+### Re-verification 2026-12-26 (/transportation-and-carpool)
+
+The school states the care pickup place two ways, both live:
+
+- https://www.gastonday.org/afterschoolprogram/ : "Students must be picked up no later than 5:30pm from the
+ carpool line at the front of the school" (both tiers).
+- https://www.gastonday.org/wp-content/uploads/2026/08/2026-27-LS-After-School-Info-1.pdf and
+ https://www.gastonday.org/wp-content/uploads/2026/08/2026-27-MS-After-School-Info-2.pdf (both uploaded
+ 2026-08-12, linked from https://www.gastonday.org/back-to-school-2627/): "After school pickup will be at the
+ Lower School playground. Please utilize the phone number above and meet your child at the fence gate closest to
+ the playground area."
+- User decision 2026-12-26: the card shows both places and tells parents to ask.
+- The web page and both sheets agree on $100 and $60 a week, $30 and $15 a day, a 5:30 close, and the $10 / $5
+ late fee.
+- Stated two ways, not changed on the card (outside the approved scope):
+ - **How care is billed.** The web page says families are "billed monthly by the Finance Office". Both sheets say
+ to sign up weekly on Popsicle, "which is also where you will submit payment".
+ - **Five drop-in days, Lower School.** The sheet says $30 a day, and that a full week of drop-in "will cost you
+ $130". Five days at $30 is $150. The Middle School sheet's own figure adds up ($15 a day, $75 a week).
+- Noted, not changed: both sheets start care at 3:10. The web page and the 2026-2027 Family Handbook say 3:15,
+ and the fee schedule says 3:00 (Lower) and 3:15 (Middle). The Lower School sheet adds "The After School Program
+ will NOT be available following noon dismissal school days".
+
 
 ---
 
 ## Sources referenced across these documents
 
 - https://www.gastonday.org/afterschoolprogram/
+- https://www.gastonday.org/back-to-school-2627/
 - https://www.gastonday.org/wp-content/uploads/2025/01/SCHEDULE-OF-TUITION-FEES-2025-2026.pdf
 - https://www.gastonday.org/wp-content/uploads/2026/01/2627-GDS-Tuition-and-Fees.pdf
+- https://www.gastonday.org/wp-content/uploads/2026/08/2026-27-LS-After-School-Info-1.pdf
+- https://www.gastonday.org/wp-content/uploads/2026/08/2026-27-MS-After-School-Info-2.pdf
