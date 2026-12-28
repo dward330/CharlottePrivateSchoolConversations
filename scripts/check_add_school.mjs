@@ -16,7 +16,8 @@
  *   B. a skill or command is not named in /add-school and is not in SKILLS_NOT_RELEVANT;
  *   C. a data module is not named in DATA-SCHEMA.md and is not in MODULES_NOT_IN_SCHEMA;
  *   D. the bar the skill quotes (school, rows, percent, areas) differs from coverage:floor;
- *   E. a file, npm script or linked page the skill points to does not exist;
+ *   E. a file, npm script or linked page the skill points to does not exist, or a research
+ *      record DATA-SCHEMA.md points to does not;
  *   F. an exemption below is stale: it names something gone, or something now covered.
  *
  * WHAT IT CANNOT SEE: whether the advice beside a name is still right. /implement
@@ -218,6 +219,17 @@ for (const m of skill.matchAll(/`((?:src|scripts|workers|\.claude|source-materia
   const p = m[1].includes('<') ? m[1].slice(0, m[1].indexOf('<')).replace(/[^/]*$/, '') : m[1]
   refs++
   if (!existsSync(at(p))) missing(m.index, m[1])
+}
+// Research records have spaces in their names, and a long one wraps over two lines, so the
+// pattern above never saw them. Both documents named a rankings file that was gone.
+for (const [doc, text] of [[SKILL, skill], [SCHEMA, schema]]) {
+  for (const m of text.matchAll(/`(source-material\/[^`<*…{]*?\s[^`<*…{]*?\.md)`/g)) {
+    refs++
+    const p = m[1].replace(/\s+/g, ' ')
+    if (!existsSync(at(p))) {
+      problems.push(`${doc}:${text.slice(0, m.index).split('\n').length} points to ${p}, which does not exist`)
+    }
+  }
 }
 for (const m of skill.matchAll(/\]\((\.\.?\/[^)#\s]+)/g)) {
   refs++

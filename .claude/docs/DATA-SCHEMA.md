@@ -681,8 +681,8 @@ at render time from the single-source master `COLLEGE_RANKINGS` table
 one place and every school reflects a change at once. **Any** college holding a US News
 National or National-Liberal-Arts rank shows its label, at any rank or band, not just
 the top-75 buckets. A newly-fetched college is added as ONE row to the master (and its
-source to the human-readable companion `source-material/college-support/US News 2026 -
-Rank Labels.md`), then reused everywhere. The list's bucket tallies must equal the
+source to the human-readable companion
+`source-material/college-support/_shared/US News 2027 - Rank Labels.md`), then reused everywhere. The list's bucket tallies must equal the
 school's six Compare bucket cells. `npm run check:ranks`
 (`scripts/check_rank_labels.mjs`, chained into `npm run build`) verifies every
 ranked-bucket college resolves in the master and that the master agrees with the doc.

@@ -88,7 +88,7 @@ choice, the design and the `/plan` to the user).
 
 **Assess a candidate school, then hand off to `/plan`.**
 
-`.claude/skills/add-school/SKILL.md` · added 2026-08-15 · updated 2026-12-27 (`npm run check:addschool`, in the build, now fails when a research area, skill, data module or quoted figure moves without this skill or `DATA-SCHEMA.md`; caught up with every section shipped since the fall: the sweep now covers School at a Glance, Global Exposure, Learning Support and, for a faith-based school, Faith & Spiritual Life; a new step 5c lists the sections their own skills add after the school ships; the brief carries the school's NEW flag; hand-typed denominators, the old five-script translation list and the notes on `check:live` and `check:seo` are corrected; previously updated 2026-12-14) (every new school also gets School at a Glance, built 2026-12-14 with Charlotte Country Day first, researched with `/school-at-a-glance`'s method; previously updated 2026-12-08) (every new high school, and a K–8 school that holds Admissions, owes its nineteen Admissions Compare cells in the brief, from its own pages, recorded in `source-material/admissions/_compare/` when it has no Admissions area; `check:admrows` fails the build until they exist; the rows are out of the floor; Admissions is the fifth `COMPARE_K8_TOPICS`; plan `admissionscompare`; 2026-12-06: a K–8 school is also a Compare column on Summer Programs, After School and Financial Aid & Tuition and owes those cells in the brief, never as gate criteria; a 9–12 school sets `hasLowerGrades: false`; plan `k8compare`; 2026-11-30: the eleven Faith & Spiritual Life Compare rows are out of the floor, and a K–8 faith school is a Compare column on that topic; plan `faithcompare`; earlier, 2026-11-25: brief carries the three Read Reviews links, says how each site is checked, and asks for each box's reviewer audience)
+`.claude/skills/add-school/SKILL.md` + `full-run.md` · added 2026-08-15 · updated 2026-12-27 (lessons from the SouthLake Christian run, the first done end to end: the report opens with the word GO or NO-GO and what could flip it; it looks for a Welcome Video itself, a video file on the school's own site included; the video, the news link and the full-run offer are asked together; `full-run.md` holds the terms, order and traps of a full run; the dead 2026 rankings path is fixed, and `check:addschool` now sees paths with spaces) (`npm run check:addschool`, in the build, now fails when a research area, skill, data module or quoted figure moves without this skill or `DATA-SCHEMA.md`; caught up with every section shipped since the fall: the sweep now covers School at a Glance, Global Exposure, Learning Support and, for a faith-based school, Faith & Spiritual Life; a new step 5c lists the sections their own skills add after the school ships; the brief carries the school's NEW flag; hand-typed denominators, the old five-script translation list and the notes on `check:live` and `check:seo` are corrected; previously updated 2026-12-14) (every new school also gets School at a Glance, built 2026-12-14 with Charlotte Country Day first, researched with `/school-at-a-glance`'s method; previously updated 2026-12-08) (every new high school, and a K–8 school that holds Admissions, owes its nineteen Admissions Compare cells in the brief, from its own pages, recorded in `source-material/admissions/_compare/` when it has no Admissions area; `check:admrows` fails the build until they exist; the rows are out of the floor; Admissions is the fifth `COMPARE_K8_TOPICS`; plan `admissionscompare`; 2026-12-06: a K–8 school is also a Compare column on Summer Programs, After School and Financial Aid & Tuition and owes those cells in the brief, never as gate criteria; a 9–12 school sets `hasLowerGrades: false`; plan `k8compare`; 2026-11-30: the eleven Faith & Spiritual Life Compare rows are out of the floor, and a K–8 faith school is a Compare column on that topic; plan `faithcompare`; earlier, 2026-11-25: brief carries the three Read Reviews links, says how each site is checked, and asks for each box's reviewer audience)
 
 Answers one question before any work starts: **can this school actually be populated
 against the schema the app already has?** A school with a thin public footprint yields a
@@ -101,9 +101,11 @@ expensive to discover at ingest time.
    ends at** — K–12 and K–8 are assessed against different shapes
 2. Reads the generated `DATA-SCHEMA.md` — never works from memory
 3. Runs a scoped, time-boxed, parallel web sweep
-4. Reports a **coverage table** — % of each research area, structured card and Compare row
+4. Reports **GO or NO-GO**, with the margin on each gate and what could flip it, then the
+   **coverage table** — % of each research area, structured card and Compare row
 5. Walks each thin area: **dig deeper / include as-is / omit**
-6. Asks which Welcome Video the page features
+6. Asks three things in one message: which Welcome Video (after looking for one itself), the
+   school's news page link, and whether to stop after the plan or **run everything**
 7. Lists the **follow-up sections**, each added by its own skill once the school ships:
    Latest News, Learning Support, Global Exposure, Faith & Spiritual Life, Transportation &
    Carpool, the Wells Fargo Cup card and the Summer Schedule Builder. Those skills stop on a
@@ -111,6 +113,9 @@ expensive to discover at ingest time.
 8. Invokes `/plan` with the brief, including the school's three Read Reviews links as
    leads for `/implement` to verify by name and city (Niche and SchoolDigger in a browser,
    GreatSchools by fetch)
+
+> **🛑 A full run needs its own yes, for one school at a time.** Even then every deploy and every
+> UX change waits for the user. `full-run.md` has the terms.
 
 > **🎯 The bar is computed, not transcribed.** `npm run coverage:floor` derives it from the
 > thinnest school already shipped — Davidson Day, **34/46 Compare rows** on 2026-12-27. The
@@ -331,7 +336,7 @@ parser break, and a KV change needs the extra
 
 **Pull government-published NC admissions outcomes for a school.**
 
-`.claude/skills/nc-admissions-data/SKILL.md` · added 2026-08-19 · updated 2026-12-03 (plan `ncenrolled`: `reference/METHOD.md` says a blank Enrolled cell is no students enrolled, still recorded `—`, and that Enrolled now feeds the card)
+`.claude/skills/nc-admissions-data/SKILL.md` · added 2026-08-19 · updated 2026-12-27 (the dashboard may spell a high school its own way, as with "South Lake Christian Academy") · 2026-12-03 (plan `ncenrolled`: `reference/METHOD.md` says a blank Enrolled cell is no students enrolled, still recorded `—`, and that Enrolled now feeds the card)
 Ships with `reference/METHOD.md` — **required reading, not an appendix.**
 
 Applied / Admitted / Enrolled / Admit Rate / Yield Rate per institution, for **the ten most

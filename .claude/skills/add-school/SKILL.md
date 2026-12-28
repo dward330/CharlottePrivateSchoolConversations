@@ -11,7 +11,8 @@ description: >
   the user proceeds, it walks the thin research areas one at a time, asks which Welcome
   Video the page should feature, lists the sections that their own skills add once the
   school ships (Learning Support, Global Exposure, Faith & Spiritual Life, Transportation,
-  Wells Fargo Cup, Summer Schedule Builder, Latest News), then invokes /plan to
+  Wells Fargo Cup, Summer Schedule Builder, Latest News), offers to run the page and all
+  those sections in one go, then invokes /plan to
   write the implementation plan. Use when the user types /add-school, or asks to "add a
   school", "can we add <school>", "what would it take to cover <school>". This skill
   RESEARCHES AND PLANS ONLY — it never edits app code or writes source-material.
@@ -155,10 +156,10 @@ For each research area, probe the sources that area actually lives on:
 | Student Clubs | a clubs/activities list; honor-society pages; student-life section |
 | The Arts | fine-arts department pages, performance calendar, Blumey-style award records |
 | Sports | athletics site, team rosters, state-association records, recruiting DBs for commits |
-| College Support *(K–12 only — **skip entirely for a K–8 school**)* | the **school profile** PDF and matriculation/acceptance list — the single highest-value document. For an **NC** school there is also a government-published fallback: the UNC-system Tableau dashboard gives Applied/Admitted/Enrolled per high school × campus (see the `nc-admissions-data` skill). Do not conclude "not published" for college outcomes without considering it. |
+| College Support *(K–12 only — **skip entirely for a K–8 school**)* | the **school profile** PDF and matriculation/acceptance list — the single highest-value document. For an **NC** school there is also a government-published fallback: the UNC-system Tableau dashboard gives Applied/Admitted/Enrolled per high school × campus (see the `nc-admissions-data` skill). Do not conclude "not published" for college outcomes without considering it. **Read the six campuses during the sweep, never assume them:** they are 6 of the counted Compare rows and can decide the gate (SouthLake Christian had 31 rows without them, 37 with). The dashboard may spell the school its own way ("South Lake Christian Academy", two words), so search part of the name before calling it absent. |
 | **High School Placement** *(K–8 only)* | the **school profile PDF** first — it is where a K–8 school publishes its cumulative destination list, and it is usually the only place. Then commencement / "where they're going" blog posts for the recent classes, and any page naming a placement counsellor. Score it on: a **named destination list**, a **cumulative split** (independent / public / boarding), a **denominator** for any figure, and whether a **counselling structure** is described. ⚑ **This is the area that decides a K–8 school** — it is what a parent is buying, so a candidate strong everywhere else with no published placement record is a genuine no-go. |
 | After School | extended-day / aftercare page with **published hours and prices** |
-| Summer Programs | a summer camp catalog with sessions and prices |
+| Summer Programs | a summer camp catalog with sessions and prices. Open one camp's registration page to see whether prices are really there: without them there is no Cost Planner and no Schedule Builder |
 | Financial Aid & Tuition | published tuition table, aid percentages, and (if it exists) a Form 990 |
 
 `npm run check:addschool` (in the build) fails when an area that counts toward the floor
@@ -180,6 +181,11 @@ Three things distinguish a real hit from a false one, and all matter more than v
   percentage destroys information `/implement` needs, since it must write `null` for the
   first and go find the second.
 
+Also **check that a visitor can see it.** `textContent` reads accordions and tabs, which is why
+we use it, but it also reads old blocks a redesign left hidden. SouthLake Christian's division
+pages held one, and two facts from it reached the draft. If nothing on the page opens the text,
+it is a lead and not a source.
+
 Record the URL of everything you find. Those URLs are the most valuable thing this skill
 produces — they go into the plan so `/implement` starts from found sources rather than
 repeating the search.
@@ -188,11 +194,14 @@ repeating the search.
 
 Give the user, in this order:
 
-**A one-line verdict first** — "Strong candidate: N of the M areas this school can have
-are viable" or "Thin: only Sports and Tuition are populatable." Lead with the answer, not
-the methodology. Take M from `coverage:floor`, never from memory —
-and remember the ceiling is one below the raw topic count, since a K–12 school has no
-High School Placement area and a K–8 school has no College Support.
+**The verdict first, and it is the word GO or NO-GO.** "Strong candidate" is not a verdict:
+on the SouthLake run the user had to ask for one. Under it, print a small table with one row
+per gate (needed, this school's estimate, pass or fail and by how much), then **what could
+flip it**: the softest rows, and whether the school still passes without them. A K–8 school has
+the one gate. This is a recommendation, and the user still decides in step 5. Take the area
+total from `coverage:floor`, never from memory, and remember the ceiling is one below the raw
+topic count, since a K–12 school has no High School Placement area and a K–8 school has no
+College Support.
 
 **The per-area table**, with the schema's own areas as rows.
 
@@ -410,7 +419,9 @@ on the other is exactly the case worth putting to them rather than auto-failing.
 result of research effort already spent, not a pure measure of what is publicly available.
 Providence Day at 96% partly reflects how much work went into it. The bar is therefore
 "could plausibly *reach* that level with a full research pass," not "scores this on a first
-sweep" — a candidate near the line is a judgment call, not a failure.
+sweep" — a candidate near the line is a judgment call, not a failure. The one run where both
+numbers were kept: SouthLake Christian was estimated at 37 rows and 11 areas, and shipped at 40
+and 11. **The brief records the estimate,** so each new school adds a line to that record.
 
 ### 5. Ask whether to proceed — then walk the thin areas
 
@@ -556,10 +567,20 @@ we may not add, then asking a parent-facing question about it, wastes the user's
 viability call comes first. So this question comes after "yes, add it," in the same flow as
 the thin-area walk. (User-set, 2026-08-16 — moved here from step 1.)
 
-Ask the user:
+**Look for one first, so the user can just say yes.** Check the home, About, admissions and
+athletics pages for a YouTube or Vimeo embed **and for a video file playing on the page itself**
+(`document.querySelectorAll('video, video source')`). On the SouthLake run only YouTube and
+Vimeo were checked, the user was told there was nothing, and the school's own homepage video
+was the one they picked.
 
-> Which **Welcome Video** do you want on this school's page? Paste a YouTube **or Vimeo**
-> link — or say "none" and the page simply won't show a Welcome Video section.
+Then ask, **in one message with the other two questions that only the user can answer**, so a
+long build does not stop for them later:
+
+> 1. Which **Welcome Video** do you want on this school's page? I found <what you found>. You can
+>    also paste a link, or say "none" and the page won't show that section.
+> 2. What is the link to the school's **news page**? (Latest News needs it. It can wait.)
+> 3. Should I stop after the plan, or **run everything**: this page and each follow-up section
+>    in step 5c? (step 5d)
 
 Rules for this question:
 
@@ -574,13 +595,19 @@ Rules for this question:
   share link — convert whatever the user pastes and confirm the video ID back to them:
   - YouTube → `https://www.youtube.com/embed/<id>`
   - **Vimeo → `https://player.vimeo.com/video/<id>`**
-- **BOTH HOSTS WORK, with no component change.** `WelcomeVideo` passes the URL straight
-  into `<iframe src>` and has no provider-specific logic, so a Vimeo school needs nothing
-  built. Do not flag it as a UX gate or a blocker — the first Vimeo school (Trinity
-  Episcopal) was wrongly flagged as needing component work in its brief, and the real cost
-  was a data entry. **Do check the video is embeddable**: Vimeo's API reports
+  - **A video file on the school's own site** → the direct `.mp4` address, unchanged.
+- **ALL THREE WORK, with no component change.** `WelcomeVideo` puts a YouTube or Vimeo URL in a
+  frame and an `.mp4` in a player that waits for the play button, so none of them needs
+  anything built. **Nothing plays by itself** (user, 2026-12-27). Do not flag the video as a UX
+  gate or a blocker: the first Vimeo school (Trinity Episcopal) was wrongly flagged as needing
+  component work in its brief, and the real cost was a data entry. **Do check the video is embeddable**: Vimeo's API reports
   `embed_privacy`, and a video set to `whitelist` will render a blank frame on the live
   site rather than failing loudly.
+- **For an `.mp4`, three more checks.** Look through the footage for a readable student name. Ask
+  the user whether anyone speaks in it, because the caption says "in the school's own words". And
+  tell them it streams from the school's server, so it goes blank if the school replaces the file.
+  The prerender blocks only `resources.finalsite.net/videos/` (`scripts/prerender.mjs`): a file on
+  another host needs its own line there, or the build waits on the video and times out.
 - **Carry it into the `/plan` brief** (step 6), where it lands in the plan's `brands.ts`
   step so `/implement` wires `welcomeVideoUrl` alongside the color and initials.
 
@@ -593,22 +620,34 @@ Tell the user which ones look worth running, from what the sweep saw:
 
 | Section or card | Run after the school ships | List it when |
 |---|---|---|
-| Latest News | [`/add-school-news`](../add-school-news/SKILL.md) | always. It asks the user for the news board URL (never work it out yourself) and needs a Cloudflare token from them |
+| Latest News | [`/add-school-news`](../add-school-news/SKILL.md) | always. It needs the news page URL from the user (step 5b; never work it out yourself). The user also deploys the news Worker with their own Cloudflare token, **before** the site is deployed. Some schools publish athletics news only: ask whether to use it |
 | Learning Support & Student Services | [`/learning-support`](../learning-support/SKILL.md) | the area was scored likely GO, or unclear and the user kept it |
 | Global Exposure | [`/global-exposure`](../global-exposure/SKILL.md) | the area was kept in step 5. It starts from a deep-research PDF the user runs |
 | Faith & Spiritual Life | [`/faith-life`](../faith-life/SKILL.md) | the school is faith-based and the area was scored likely GO, or unclear and kept |
 | Transportation & Carpool | [`/transportation-and-carpool`](../transportation-and-carpool/SKILL.md) | the school's site mentions buses, a carpool line or student parking |
 | Wells Fargo Cup card (Sports) | [`/wells-fargo-cup`](../wells-fargo-cup/SKILL.md) | an NC high school in the NCISAA or NCHSAA. Never a K–8 school |
-| Summer Schedule Builder card | [`/summer-schedule-builder`](../summer-schedule-builder/SKILL.md) | the school publishes its full summer slate with sessions and prices. The Camp Catalog and Cost Planner come first, in the new school's own plan |
+| Summer Schedule Builder card | [`/summer-schedule-builder`](../summer-schedule-builder/SKILL.md) | you have **seen camp prices** on the school's live pages, for its full summer slate with sessions. If not, say so and leave it for when next summer is posted. The Camp Catalog and Cost Planner come first, in the new school's own plan |
 
 Two sections are **not** on this list, because the new school's own plan builds them: School
 at a Glance and Read Reviews (step 6).
 
-Do not run any of these here, and do not add them to the new school's plan as build steps.
-They go in the brief as a list, so the plan can hand it back when the school ships.
+Do not run any of these before the school's PR is merged, and do not add them to the new
+school's plan as build steps. They go in the brief as a list, so the plan can hand it back when
+the school ships.
 
 A new skill that adds a section or card to a school gets a row here in the same PR.
 `npm run check:addschool` fails until this file names it.
+
+### 5d. Offer the full run
+
+The user may want the page and every follow-up section built in one go, without a stop between
+them (first asked for on 2026-12-27, for SouthLake Christian). Offer it as question 3 of step 5b.
+**The default is no:** without a clear yes, stop at the `/implement` handoff as usual.
+
+On a yes, read [`full-run.md`](full-run.md) before going on. It holds what the user must agree to,
+what always waits for them, the order, how to report, and what went wrong the first time. Two
+limits never move: **no deploy and no UX change without the user**, and **the yes covers this
+school only**.
 
 ### 6. Hand off to /plan
 
@@ -679,6 +718,11 @@ The brief must carry, explicitly:
   section adds its own `area` or `card` entry later. `npm run check:newcontent` suggests a
   missing school or area entry but never fails on one, and never suggests a card entry.
 - **Every source URL found**, per area. This is the plan's head start.
+- **Every fact the school states two ways**, with both figures and both URLs. SouthLake's sweep
+  met three (student–teacher ratio, campus acres, bus fare). We do not pick one: the plan sends
+  each to an Ask the School card, or prints the more specific page with its date.
+- **How to reach the school's site:** whether a scripted fetch is refused, how fast it can be
+  read, and where its PDFs sit. SouthLake's answered about 80 quick requests with a 429.
 - **Its three Read Reviews links** (GreatSchools, Niche, SchoolDigger), as leads. Every
   school gets the Read Reviews area, which is not part of the coverage floor. The plan must
   have `/implement` confirm each link's school name and city (same-name schools elsewhere
@@ -764,6 +808,9 @@ implementing window would otherwise get wrong:
   Compare row — a missing key is an oversight, and `npm run check:metrics` tells them
   apart), `src/data/financialAidReports.ts`, `src/data/clubClusters.ts`,
   `src/data/courseOfferings.ts` (`OFFERINGS`), `src/data/clubCatalog.ts` (`CATALOG`),
+  `src/data/reviewSites.ts` (`SCHOOL_MAPS` as well as the links), `src/data/collegeMemberships.ts`
+  (an HBCU or Power Four college no earlier list named), `CUP_HIGH_SCHOOLS` in
+  `src/data/wellsFargoCup.ts` (a school that gets a page **loses** its row),
   `src/data/artsMatrix.ts` and the Compare alias tables (the "Rule for a new school" under
   *Computed Compare groups* in §4; `check:matrices` fails without them), the school's
   `GRADE_BANDS` entry in `scripts/check_tuition_rows.mjs`, and `SCHOOL_NAMES` in the ingest
@@ -792,9 +839,9 @@ implementing window would otherwise get wrong:
   new school's acceptance list needs **no rank work at all** for any college already in
   `collegeRankings.ts` (the ~416 institutions the roster already cites — most of any new
   list). You only touch ranks for colleges the master lacks: research each *unseen*
-  institution's 2026 rank once and **add ONE row to `collegeRankings.ts`** (and its source
-  to the human-readable companion `source-material/college-support/US News 2026 - Rank
-  Labels.md`), after which it is reused everywhere forever. Never re-type a rank that exists,
+  institution's rank once, in the edition `collegeRankings.ts` names in its header, and **add ONE row to `collegeRankings.ts`** (and its source
+  to the human-readable companion `source-material/college-support/_shared/US News 2027 -
+  Rank Labels.md`), after which it is reused everywhere forever. Never re-type a rank that exists,
   and never edit rank labels into the per-school list file — that field no longer exists.
   Matching is by institution across spellings (the normalizer folds `The`, punctuation,
   `University`/`College`; `University of California–Irvine` == `UC (Irvine)`), so add a new
@@ -804,13 +851,13 @@ implementing window would otherwise get wrong:
   2026-08-18).** Always try **usnews.com directly** for a rank. If it blocks or times out
   **five times in a single school's research pass**, stop retrying it and use **Yahoo
   search** for the remainder of that pass:
-  `https://search.yahoo.com/search?p=<school>+us+news+2026+ranked`, which surfaces the
-  verbatim "In the 2026 edition of Best Colleges, <school> is ranked No. #N in <category>"
+  `https://search.yahoo.com/search?p=<school>+us+news+<edition>+ranked`, which surfaces the
+  verbatim "In the <edition> edition of Best Colleges, <school> is ranked No. #N in <category>"
   line. Record **which channel** confirmed each figure in the companion doc. Note that
   usnews.com has been observed hard-blocking this environment outright — it completes the
   TLS handshake and then never returns a body, so `curl` reports `http=000` and WebFetch
   times out; when that is the behaviour, the five-strike threshold is reached immediately
-  and the whole pass runs on Yahoo. Never add a row without the verbatim 2026 figure, and
+  and the whole pass runs on Yahoo. Never add a row without the verbatim figure for that edition, and
   never guess or use a prior-year number. `npm run check:ranks` (chained into `npm run build`)
   verifies every ranked-bucket college resolves in the master and that the master agrees
   with the companion doc — but it does **not** catch a label missing on a `cats: []` college,
@@ -872,7 +919,9 @@ implementing window would otherwise get wrong:
 
   **`check:live` and `check:runtime` are both build gates, and both must pass.** `check:live`
   passes on `main`, so a failure on the branch is a real one: English in `src/data` changed
-  after it was extracted, or a new topic is not wired. Neither check notices a school missing
+  after it was extracted, or a new topic is not wired. **One failure is expected in Phase 1:** a
+  Compare row note that names schools has to name the new one, and stays red until Phase 2
+  translates it. List those notes in the plan. Neither check notices a school missing
   from `SLUGS`, which is why the step above comes first.
 - **The UX gate.** Adding a school needs **no** UX approval — per §6 of the schema doc it
   is automatic everywhere. But if the sweep found material that fits **no existing card**,
@@ -885,11 +934,17 @@ implementing window would otherwise get wrong:
   unless that was intended. `npm run check:seo` for the pre-render, watching the 20 KB
   floor.
 
+- **The design project is re-captured once the school ships**, and it is more than *Home*: every
+  Compare page that shows all the schools gains a column, and the school pages gain a name in the
+  More Schools row. `.claude/docs/design-sync.md` has the commands.
+
 Let `/plan` close with its own `/implement <name>` handoff. Do not add a second one.
 
 ## What this skill does not do
 
 - It does not write `source-material/` files. `/implement` does, from real research.
-- It does not implement, branch, or commit.
+- It does not implement, branch, or commit. In a full run (step 5d) the session goes on through
+  `/implement` and the section skills, each under its own rules.
+- It does not deploy, in any run.
 - It does not decide the school is worth adding. It makes that decision cheap and informed,
   and the user makes it.

@@ -199,6 +199,12 @@ command the skill points to that is gone. Fix the skill or the schema generator;
 in the script needs a reason. It cannot judge whether the advice is still right, so
 `/implement` step 5 rereads it.
 
+**It can offer a full run** (user, 2026-12-27, first used for SouthLake Christian): the page and
+every follow-up section, built, reviewed, translated and merged without a stop. It needs the
+user's yes for that one school, and every deploy and UX change still waits for the user. The terms
+and the first run's lessons are in
+[`full-run.md`](.claude/skills/add-school/full-run.md).
+
 Two boundaries make it safe to run speculatively: it **writes no `source-material/`**
 (unlike `/plan`) because a sweep sized for percentages produces indicative figures, not the
 vetted record — the real deep research happens in `/implement`, and only the **URLs** carry

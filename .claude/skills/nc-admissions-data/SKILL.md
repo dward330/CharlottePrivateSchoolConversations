@@ -98,6 +98,10 @@ Two spelling traps in that list, both of which break an exact match silently:
 - **`East Carolina University`, not "Eastern".** The everyday name adds an "-ern" the
   dashboard does not use.
 
+**The high school's name has the same trap.** The dashboard may not spell it as the school does:
+SouthLake Christian Academy is "South Lake Christian Academy" there, in two words. Search part of
+the name before deciding a school has no data.
+
 **Provenance of this list:** it is the user's standing choice (confirmed 2026-08-19),
 matching the US News *National Universities* ranking. Worth knowing why that mattered:
 **Appalachian State is ranked in *Regional Universities South***, a different list — so
