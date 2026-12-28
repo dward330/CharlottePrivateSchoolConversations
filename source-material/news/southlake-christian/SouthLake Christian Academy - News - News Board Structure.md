@@ -19,7 +19,7 @@
 |---|---|
 | `boardUrl` (parsed) | https://www.southlakechristian.org/athletics |
 | `extraBoardUrls` (the same board's "Load More" pages) | https://www.southlakechristian.org/fs/elements/9687?start_row=4 , `…=7` and `…=10` |
-| `indexUrl` ("All news & media") | https://www.southlakechristian.org/athletics |
+| `indexUrl` ("All athletics news") | https://www.southlakechristian.org/athletics |
 | Story pages | `https://www.southlakechristian.org/news/details/~board/athletic-news/post/<slug>` |
 
 ## CMS

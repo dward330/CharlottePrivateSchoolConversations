@@ -177,9 +177,12 @@ export function LatestNews({ slug, source }: { slug: string; source: NewsSource 
     }
   }, [slug, source, started])
 
+  /* A board that carries athletics stories only says so (see NewsSource.athleticsOnly). */
+  const athletics = source.athleticsOnly === true
+
   const indexLink = (
     <a className="news-all" href={source.indexUrl} target="_blank" rel="noopener noreferrer">
-      {t('news.allNews')}
+      {athletics ? t('news.allNewsAthletics') : t('news.allNews')}
       <ArrowIcon size={14} />
     </a>
   )
@@ -281,7 +284,7 @@ export function LatestNews({ slug, source }: { slug: string; source: NewsSource 
         </div>
 
         <div className="news-foot">
-          <span className="news-foot-note">{t('news.footerNote')}</span>
+          <span className="news-foot-note">{athletics ? t('news.footerNoteAthletics') : t('news.footerNote')}</span>
           {indexLink}
         </div>
       </div>
