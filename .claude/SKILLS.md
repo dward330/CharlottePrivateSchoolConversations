@@ -26,7 +26,7 @@
 | 🔄 | [`nc-admissions-refresh`](#nc-admissions-refresh) | Roll the Top 6 NC admit-rate card to the newest fall term | ❌ Never | — |
 | 🎙️ | [`admissions-episode`](#admissions-episode) | One school's admissions → podcast | ❌ Generates files | Single |
 | 🗓️ | [`admissions-refresh`](#admissions-refresh) | One school's admissions (or all 14) → live-site check → refresh plan; no section yet → go/no-go → build plan | ❌ Never | — |
-| ☀️ | [`summer-refresh`](#summer-refresh) | One school's summer area (or a sweep of all) → live summer pages → season roll or same-season correction across ten surfaces, or the builder for a school without it → refresh plan | ❌ Never | — |
+| ☀️ | [`summer-refresh`](#summer-refresh) | One school's summer area (or a sweep of all) → live summer pages → season roll or same-season correction across ten surfaces, or the builder for a school without it → refresh plan; no section yet → go/no-go → build plan | ❌ Never | — |
 | 🌍 | [`global-exposure`](#global-exposure) | Deep-research prompt → verified Global Exposure plan | ❌ Never | — |
 | 🧩 | [`learning-support`](#learning-support) | The school's own live site → two research passes → go/no-go → Learning Support plan | ❌ Never | — |
 | 🎧 | [`learning-support-episode`](#learning-support-episode) | One school's Learning Support → podcast | ❌ Generates files | Single |
@@ -71,8 +71,8 @@ says about it, ending the same way), `admissions-refresh` (one school's admissio
 steps and Compare cells against its own live admissions pages, or a go/no-go and a build
 plan for a school with no Admissions section, ending the same way), `summer-refresh` (one
 school's whole Summer Programs area against its own live summer pages, a season roll or a
-same-season correction, with the Schedule Builder offered to a school without it, ending the
-same way), `summer-schedule-builder` (the Schedule
+same-season correction, with the Schedule Builder offered to a school without it, or a
+go/no-go and a build plan for a school with no Summer section, ending the same way), `summer-schedule-builder` (the Schedule
 Builder for a school that lacks it, ending in a go/no-go and then a `/plan` handoff) and
 `ingest-source-material` (everything else).
 Six stand alone: `add-school-news`, `admissions-episode`, `learning-support-episode`,
@@ -88,7 +88,7 @@ choice, the design and the `/plan` to the user).
 
 **Assess a candidate school, then hand off to `/plan`.**
 
-`.claude/skills/add-school/SKILL.md` + `full-run.md` · added 2026-08-15 · updated 2026-12-27 (lessons from the SouthLake Christian run, the first done end to end: the report opens with the word GO or NO-GO and what could flip it; it looks for a Welcome Video itself, a video file on the school's own site included; the video, the news link and the full-run offer are asked together; `full-run.md` holds the terms, order and traps of a full run; the dead 2026 rankings path is fixed, and `check:addschool` now sees paths with spaces; each area is researched with its own skill where one exists, `/admissions-refresh` build mode and `/athlete-commits` included, and a skill that can build a section can no longer be exempted as a refresh) (`npm run check:addschool`, in the build, now fails when a research area, skill, data module or quoted figure moves without this skill or `DATA-SCHEMA.md`; caught up with every section shipped since the fall: the sweep now covers School at a Glance, Global Exposure, Learning Support and, for a faith-based school, Faith & Spiritual Life; a new step 5c lists the sections their own skills add after the school ships; the brief carries the school's NEW flag; hand-typed denominators, the old five-script translation list and the notes on `check:live` and `check:seo` are corrected; previously updated 2026-12-14) (every new school also gets School at a Glance, built 2026-12-14 with Charlotte Country Day first, researched with `/school-at-a-glance`'s method; previously updated 2026-12-08) (every new high school, and a K–8 school that holds Admissions, owes its nineteen Admissions Compare cells in the brief, from its own pages, recorded in `source-material/admissions/_compare/` when it has no Admissions area; `check:admrows` fails the build until they exist; the rows are out of the floor; Admissions is the fifth `COMPARE_K8_TOPICS`; plan `admissionscompare`; 2026-12-06: a K–8 school is also a Compare column on Summer Programs, After School and Financial Aid & Tuition and owes those cells in the brief, never as gate criteria; a 9–12 school sets `hasLowerGrades: false`; plan `k8compare`; 2026-11-30: the eleven Faith & Spiritual Life Compare rows are out of the floor, and a K–8 faith school is a Compare column on that topic; plan `faithcompare`; earlier, 2026-11-25: brief carries the three Read Reviews links, says how each site is checked, and asks for each box's reviewer audience)
+`.claude/skills/add-school/SKILL.md` + `full-run.md` · added 2026-08-15 · updated 2026-12-27 (lessons from the SouthLake Christian run, the first done end to end: the report opens with the word GO or NO-GO and what could flip it; it looks for a Welcome Video itself, a video file on the school's own site included; the video, the news link and the full-run offer are asked together; `full-run.md` holds the terms, order and traps of a full run; the dead 2026 rankings path is fixed, and `check:addschool` now sees paths with spaces; each area is researched with its own skill where one exists, `/admissions-refresh` and `/summer-refresh` build modes and `/athlete-commits` included, and a skill that can build a section can no longer be exempted as a refresh) (`npm run check:addschool`, in the build, now fails when a research area, skill, data module or quoted figure moves without this skill or `DATA-SCHEMA.md`; caught up with every section shipped since the fall: the sweep now covers School at a Glance, Global Exposure, Learning Support and, for a faith-based school, Faith & Spiritual Life; a new step 5c lists the sections their own skills add after the school ships; the brief carries the school's NEW flag; hand-typed denominators, the old five-script translation list and the notes on `check:live` and `check:seo` are corrected; previously updated 2026-12-14) (every new school also gets School at a Glance, built 2026-12-14 with Charlotte Country Day first, researched with `/school-at-a-glance`'s method; previously updated 2026-12-08) (every new high school, and a K–8 school that holds Admissions, owes its nineteen Admissions Compare cells in the brief, from its own pages, recorded in `source-material/admissions/_compare/` when it has no Admissions area; `check:admrows` fails the build until they exist; the rows are out of the floor; Admissions is the fifth `COMPARE_K8_TOPICS`; plan `admissionscompare`; 2026-12-06: a K–8 school is also a Compare column on Summer Programs, After School and Financial Aid & Tuition and owes those cells in the brief, never as gate criteria; a 9–12 school sets `hasLowerGrades: false`; plan `k8compare`; 2026-11-30: the eleven Faith & Spiritual Life Compare rows are out of the floor, and a K–8 faith school is a Compare column on that topic; plan `faithcompare`; earlier, 2026-11-25: brief carries the three Read Reviews links, says how each site is checked, and asks for each box's reviewer audience)
 
 Answers one question before any work starts: **can this school actually be populated
 against the schema the app already has?** A school with a thin public footprint yields a
@@ -516,9 +516,13 @@ not cover, or deploy.
 ## ☀️ `summer-refresh`
 
 **Move one school's whole Summer Programs area to the newest summer the school has published,
-or correct it within the same summer, and hand the refresh to `/plan`.**
+correct it within the same summer, or build the section for a school that has none, and hand
+the result to `/plan`.**
 
-`.claude/skills/summer-refresh/SKILL.md` · added 2026-12-21 · updated 2026-12-22 (Step 4b:
+`.claude/skills/summer-refresh/SKILL.md` · added 2026-12-21 · updated 2026-12-27 (**build
+mode**, asked for by the user: a school with no Summer section is researched, scored GO / THIN /
+NO-GO against the shipped sections and handed to `/plan`; `survey.mjs --bar` prints the bar;
+`--all` also looks at schools with no section) · 2026-12-22 (Step 4b:
 offers the Schedule Builder to a school without it, folds a GO into the plan and records a
 NO-GO, plan refreshbuilder) · supporting file
 `.claude/skills/summer-refresh/survey.mjs` (read-only survey of the Catalog, Cost Planner,
@@ -543,7 +547,7 @@ builder is offered it here too (Step 4b), so one run can roll the summer and add
 | Step | What it does |
 |---|---|
 | **0** | Tells the developer to **turn on Claude in Chrome**; tools, one tab and 2.5 s pacing as in `site-recheck`. Reads `textContent` (accordions and camp pop-ups hide content) and checks the school's Issuu page for a catalog its site does not link yet. |
-| **1** | Asks which school; refuses one not in `schools.json` or with no Catalog or Cost Planner. Runs `survey.mjs --school <slug>`, checks the plan index for open summer work, and names which of the ten surfaces the school has. |
+| **1** | Asks which school; refuses one not in `schools.json`. No Catalog and no Cost Planner means **build mode**. Runs `survey.mjs --school <slug>`, checks the plan index for open summer work, and names which of the ten surfaces the school has. |
 | **2** | Reads every surface: the Catalog, the Cost Planner, the builder data, the four `summer-*` Compare cells and both row notes, the matrix wiring in `summerMatrix.ts`, After School's `coverage.summer` box and watchouts, the Financial Aid summer line, Glance acreage, any other card that restates the summer (a grep of the school's other modules; today Gaston Day's Arts and College Support cards, Hickory Grove's College Support card and Carmel Christian's faith card), and the school's summer records. A record already on the newer season is the starting point. |
 | **3** | Reads the live summer pages, rates and terms, and (after asking) the brochure. A **citation census** of every summer URL the app cites, classed live / redirected / moved / reduced / gone. Decides the season: same, next posted, or none found. |
 | **4** | **The season question.** When the next summer is posted, stops and asks: roll now, wait, or (a builder school whose new slate fails the shape table) roll with engine work. |
@@ -553,7 +557,8 @@ builder is offered it here too (Step 4b), so one run can roll the summer and add
 | **7** | The **dropped-fact walk**, as in `site-recheck`: keep year-tagged or remove, per fact. A live page against the brochure goes to the user. |
 | **8** | Rewrites the Camp Catalog record in Providence Day's shape on a roll (old tables named by commit, every Method entry kept), or adds a dated Re-verification entry. |
 | **9** | Reports (with the builder assessment when Step 4b ran), then invokes `/plan` as `<short slug>summerrefresh`, or `<slug>schedulebuilder` when the builder is included, with a two-phase brief: ingest, rows generated by script, no NEW flag (except an included builder's card entry, with `/summer-schedule-builder` Step 7 items 2–10 added), the checks (with `npm run build` expected to stop at `check:live` until Phase 2), and the Phase 2 lines (splice every topic the diff touches, never re-extract). |
-| **`--all`** | Reads each school's summer landing page and catalog link, prints on current season / next season posted / pages moved / no summer page found, writes one `_shared` record, names the schools due a full run. Asks nothing, plans nothing. |
+| **Build mode** | For a school with no Summer section. Reads the live pages, transcribes the slate, counts the camps that give at least two of grades or ages, price, hours and weeks, and scores them against 60% of the thinnest full catalog: **GO**, **THIN** (the user decides) or **NO-GO**. No published weekly price means the Camp Catalog alone. A past season is the user's call. A GO writes the record and invokes `/plan` as `<short slug>summer`; a NO-GO is written to `_shared/`, never to a school folder, which would make the section appear. |
+| **`--all`** | Reads each school's summer landing page and catalog link, the schools with no section included, prints on current season / next season posted / pages moved / no summer page found, writes one `_shared` record, names the schools due a full run. Asks nothing, plans nothing. |
 
 > **🛑 A season roll is the user's call, every time.** A builder school's Catalog, Cost
 > Planner and Schedule Builder are one list held equal by `check:summerbuilder`, so they roll

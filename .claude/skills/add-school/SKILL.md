@@ -643,6 +643,7 @@ builds, `/implement` follows these instead of improvising:
 |---|---|
 | School at a Glance | [`/school-at-a-glance`](../school-at-a-glance/SKILL.md) |
 | Admissions | [`/admissions-refresh`](../admissions-refresh/SKILL.md), *Build mode*, B1 to B6: its bar, its research and its re-verification |
+| Summer Programs | [`/summer-refresh`](../summer-refresh/SKILL.md), *Build mode*, B2 to B6: its go / no-go, its transcription and which cards the prices allow |
 | The College Pipeline card (Sports) | [`/athlete-commits`](../athlete-commits/SKILL.md), its roster and source order. It needs Chrome |
 | The UNC-system admit-rate card (College Support) | [`nc-admissions-data`](../nc-admissions-data/SKILL.md) |
 
