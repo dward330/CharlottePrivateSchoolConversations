@@ -150,7 +150,7 @@ kind**. Many card names are one school's title for a shared kind (the arts "ladd
 Global Exposure credential, a `TITLE_OVERRIDE` in Clubs); those rows say "covered by kind".
 A kind the reference school lacks is captured from a school that has it and appended to
 the same file, labelled with that school. Generated from `npm run audit:cardlink -- --list`
-on 2026-11-20.
+on 2026-11-20; every count was recomputed from the built pages on 2026-12-27.
 
 ### School at a Glance
 
@@ -179,15 +179,17 @@ and the area's **first K–8 school**, with only existing shapes and all five ca
 project on the *School Page (K-8)* page (cards closed), which is captured from Charlotte Prep.
 Trinity Episcopal (plan `addschoolglancetrinity`, 2026-12-24) is the thirteenth and the second K–8
 school, with only existing shapes and all five cards; the project has no Trinity school page, so
-only *Home* was re-captured (its area counts moved). Every roster school now holds the area.
+only *Home* was re-captured (its area counts moved). SouthLake Christian (plan
+`add-southlake-christian`, 2026-12-27) is the fourteenth, with only existing shapes; the project has
+no SouthLake school page. Every roster school now holds the area.
 
 | Card (link name) | Kind | Held by | Captured from | Deep link |
 |---|---|--:|---|---|
-| `students-and-campus` | grid | 13 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/students-and-campus |
-| `the-faculty` | grid, with a note | 13 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/the-faculty |
-| `accreditation-and-leadership` | entries (scrolling past six) | 13 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-country-day/#school-at-a-glance/accreditation-and-leadership |
+| `students-and-campus` | grid | 14 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/students-and-campus |
+| `the-faculty` | grid, with a note | 14 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/the-faculty |
+| `accreditation-and-leadership` | entries (scrolling past six) | 14 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-country-day/#school-at-a-glance/accreditation-and-leadership |
 | `the-schools-finances` | grid, a linked cell title | 12 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/the-schools-finances |
-| `history` | entries in groups, scrolling | 13 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/history |
+| `history` | entries in groups, scrolling | 14 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/history |
 
 Families Who Stay and Ask the School were removed (user, 2026-12-15); their links resolve to
 the area through the card-link fallback.
@@ -207,6 +209,11 @@ rest, underline on hover; user request), which Providence Day's contacts do not 
 | `grade-by-grade-application-guide-jk-k-1-5-6-11` | grade-by-grade guide (title variant) | 1 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/covenant-day/#admissions/grade-by-grade-application-guide-jk-k-1-5-6-11 |
 | `grade-by-grade-application-guide-tk-k5-1-5-6-8-9-12-international` | grade-by-grade guide (title variant) | 1 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/hickory-grove-christian/#admissions/grade-by-grade-application-guide-tk-k5-1-5-6-8-9-12-international |
 | `grade-by-grade-application-guide-k-1-8` | grade-by-grade guide (title variant) | 1 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/trinity-episcopal/#admissions/grade-by-grade-application-guide-k-1-8 |
+| `grade-by-grade-application-guide-9-12-international` | grade-by-grade guide (title variant) | 1 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/charlotte-catholic/#admissions/grade-by-grade-application-guide-9-12-international |
+| `grade-by-grade-application-guide-jk-k-1-12` | grade-by-grade guide (title variant) | 1 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/southlake-christian/#admissions/grade-by-grade-application-guide-jk-k-1-12 |
+| `grade-by-grade-application-guide-jrk-k-1-12` | grade-by-grade guide (title variant) | 1 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/cannon/#admissions/grade-by-grade-application-guide-jrk-k-1-12 |
+| `grade-by-grade-application-guide-k-1-5-6-12` | grade-by-grade guide (title variant) | 1 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/carmel-christian/#admissions/grade-by-grade-application-guide-k-1-5-6-12 |
+| `grade-by-grade-application-guide-preschool-pre-k-k-4-5-8-9-12` | grade-by-grade guide (title variant) | 1 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/gaston-day/#admissions/grade-by-grade-application-guide-preschool-pre-k-k-4-5-8-9-12 |
 
 ### Course Offerings
 
@@ -214,9 +221,9 @@ Captured from **Providence Day**.
 
 | Card (link name) | Kind | Held by | Captured from | Deep link |
 |---|---|--:|---|---|
-| `lower-school-courses` | lower-school-courses | 10 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#course-offerings/lower-school-courses |
-| `middle-school-courses` | middle-school-courses | 12 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#course-offerings/middle-school-courses |
-| `upper-school-courses` | upper-school-courses | 9 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#course-offerings/upper-school-courses |
+| `lower-school-courses` | lower-school-courses | 11 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#course-offerings/lower-school-courses |
+| `middle-school-courses` | middle-school-courses | 13 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#course-offerings/middle-school-courses |
+| `upper-school-courses` | upper-school-courses | 10 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#course-offerings/upper-school-courses |
 | `high-school-courses` | upper-school-courses (title variant) | 2 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/carmel-christian/#course-offerings/high-school-courses |
 | `montessori-early-school` | division courses (title variant) | 1 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/charlotte-prep/#course-offerings/montessori-early-school |
 
@@ -250,22 +257,23 @@ Captured from **Charlotte Country Day**.
 
 | Card (link name) | Kind | Held by | Captured from | Deep link |
 |---|---|--:|---|---|
-| `can-they-serve-my-child` | can-they-serve-my-child | 5 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#learning-support-and-student-services/can-they-serve-my-child |
-| `testing-and-evaluation` | testing-and-evaluation | 5 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#learning-support-and-student-services/testing-and-evaluation |
-| `services-at-a-glance` | services-at-a-glance | 5 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#learning-support-and-student-services/services-at-a-glance |
-| `therapy-and-related-services` | therapy-and-related-services | 5 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#learning-support-and-student-services/therapy-and-related-services |
-| `who-youll-work-with` | who-youll-work-with | 5 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#learning-support-and-student-services/who-youll-work-with |
-| `ask-the-school` | ask-the-school | 5 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#learning-support-and-student-services/ask-the-school |
+| `can-they-serve-my-child` | can-they-serve-my-child | 7 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#learning-support-and-student-services/can-they-serve-my-child |
+| `testing-and-evaluation` | testing-and-evaluation | 7 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#learning-support-and-student-services/testing-and-evaluation |
+| `services-at-a-glance` | services-at-a-glance | 7 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#learning-support-and-student-services/services-at-a-glance |
+| `therapy-and-related-services` | therapy-and-related-services | 7 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#learning-support-and-student-services/therapy-and-related-services |
+| `who-youll-work-with` | who-youll-work-with | 7 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#learning-support-and-student-services/who-youll-work-with |
+| `ask-the-school` | ask-the-school | 7 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#learning-support-and-student-services/ask-the-school |
 
 ### Faith & Spiritual Life
 
 Captured from **Hickory Grove Christian** (plan `hgfaithlife`, 2026-11-26), so the capture
-shows the `tenets` and `outcomes` Beliefs blocks. Six schools hold the area: Charlotte
+shows the `tenets` and `outcomes` Beliefs blocks. Seven schools hold the area: Charlotte
 Christian (added 2026-11-26, plan `faithlife`), Hickory Grove Christian, Covenant Day
 (added 2026-11-27, plan `cdfaithlife`), Carmel Christian (added 2026-11-28, plan
 `cmfaithlife`), Charlotte Catholic (added 2026-11-29, plan `cchsfaithlife`, the first
 without a What the School Believes card) and Trinity Episcopal (added 2026-11-30, plan
-`tesfaithlife`, the first K–8 school, with no Sponsoring Church card). A second file, **Faith & Spiritual Life Section -
+`tesfaithlife`, the first K–8 school, with no Sponsoring Church card), then SouthLake Christian
+(added 2026-12-28 UTC, plan `faithsouthlake`, all eleven cards). A second file, **Faith & Spiritual Life Section -
 Covenant Day**, is captured from Covenant Day (2026-11-27, plan `cdfaithlife`). It shows
 the statement-of-faith list under its heading "Belief statement, in the school’s own words"
 (reworded 2026-11-27 with the user's approval, designed in that file first) and the Retreats
@@ -277,17 +285,17 @@ capture. The links work once the branch is merged and published.
 
 | Card (link name) | Kind | Held by | Captured from | Deep link |
 |---|---|--:|---|---|
-| `chapel-and-worship` | chapel-and-worship | 6 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/chapel-and-worship |
-| `bible-and-faith-classes` | bible-and-faith-classes | 6 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/bible-and-faith-classes |
-| `retreats` | retreats | 5 | Covenant Day (second file) | https://charlotteschoolinsights.com/school/covenant-day/#faith-and-spiritual-life/retreats |
-| `small-groups-and-discipleship` | small-groups-and-discipleship | 6 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/small-groups-and-discipleship |
-| `what-the-school-believes` | what-the-school-believes | 5 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/what-the-school-believes |
-| `sponsoring-church` | sponsoring-church | 2 | Carmel Christian (third file) | https://charlotteschoolinsights.com/school/carmel-christian/#faith-and-spiritual-life/sponsoring-church |
-| `what-it-asks-of-families` | what-it-asks-of-families | 6 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/what-it-asks-of-families |
-| `service-and-missions` | service-and-missions | 6 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/service-and-missions |
-| `who-leads-spiritual-life` | who-leads-spiritual-life | 6 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/who-leads-spiritual-life |
-| `faith-life-for-parents` | faith-life-for-parents | 6 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/faith-life-for-parents |
-| `ask-the-school` | ask-the-school | 6 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/ask-the-school |
+| `chapel-and-worship` | chapel-and-worship | 7 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/chapel-and-worship |
+| `bible-and-faith-classes` | bible-and-faith-classes | 7 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/bible-and-faith-classes |
+| `retreats` | retreats | 6 | Covenant Day (second file) | https://charlotteschoolinsights.com/school/covenant-day/#faith-and-spiritual-life/retreats |
+| `small-groups-and-discipleship` | small-groups-and-discipleship | 7 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/small-groups-and-discipleship |
+| `what-the-school-believes` | what-the-school-believes | 6 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/what-the-school-believes |
+| `sponsoring-church` | sponsoring-church | 3 | Carmel Christian (third file) | https://charlotteschoolinsights.com/school/carmel-christian/#faith-and-spiritual-life/sponsoring-church |
+| `what-it-asks-of-families` | what-it-asks-of-families | 7 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/what-it-asks-of-families |
+| `service-and-missions` | service-and-missions | 7 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/service-and-missions |
+| `who-leads-spiritual-life` | who-leads-spiritual-life | 7 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/who-leads-spiritual-life |
+| `faith-life-for-parents` | faith-life-for-parents | 7 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/faith-life-for-parents |
+| `ask-the-school` | ask-the-school | 7 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/ask-the-school |
 
 ### Student Clubs
 
@@ -298,10 +306,10 @@ first, then re-captured from `321a70b7`.
 
 | Card (link name) | Kind | Held by | Captured from | Deep link |
 |---|---|--:|---|---|
-| `club-catalog-and-overview` | club-catalog-and-overview | 13 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#student-clubs/club-catalog-and-overview |
+| `club-catalog-and-overview` | club-catalog-and-overview | 14 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#student-clubs/club-catalog-and-overview |
 | `affinity-and-identity-groups` | affinity-and-identity-groups | 6 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#student-clubs/affinity-and-identity-groups |
-| `service-and-civic-engagement` | service-and-civic-engagement | 13 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#student-clubs/service-and-civic-engagement |
-| `honor-societies` | honor-societies | 10 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#student-clubs/honor-societies |
+| `service-and-civic-engagement` | service-and-civic-engagement | 14 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#student-clubs/service-and-civic-engagement |
+| `honor-societies` | honor-societies | 11 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#student-clubs/honor-societies |
 | `academic-and-competitive-clubs` | academic-and-competitive-clubs | 11 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#student-clubs/academic-and-competitive-clubs |
 | `global-and-cultural-groups` | affinity (TITLE_OVERRIDE) | 1 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/charlotte-christian/#student-clubs/global-and-cultural-groups |
 | `competitions-and-student-leadership` | honors (TITLE_OVERRIDE, "Program" column) | 2 | Charlotte Prep (extra) | https://charlotteschoolinsights.com/school/charlotte-prep/#student-clubs/competitions-and-student-leadership |
@@ -314,12 +322,12 @@ Captured from **Providence Day**.
 |---|---|--:|---|---|
 | `the-jrk-12-arts-ladder` | arts ladder (title variant) | 1 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/cannon/#the-arts/the-jrk-12-arts-ladder |
 | `theatre-and-the-blumeys` | theatre-and-the-blumeys | 9 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#the-arts/theatre-and-the-blumeys |
-| `music-and-the-honors-pipeline` | music-and-the-honors-pipeline | 13 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#the-arts/music-and-the-honors-pipeline |
-| `studio-to-gallery` | studio-to-gallery | 13 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#the-arts/studio-to-gallery |
-| `verdict-and-visit-checklist` | verdict-and-visit-checklist | 12 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#the-arts/verdict-and-visit-checklist |
-| `the-tk-12-arts-ladder` | the-tk-12-arts-ladder | 6 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#the-arts/the-tk-12-arts-ladder |
+| `music-and-the-honors-pipeline` | music-and-the-honors-pipeline | 14 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#the-arts/music-and-the-honors-pipeline |
+| `studio-to-gallery` | studio-to-gallery | 14 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#the-arts/studio-to-gallery |
+| `verdict-and-visit-checklist` | verdict-and-visit-checklist | 13 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#the-arts/verdict-and-visit-checklist |
+| `the-tk-12-arts-ladder` | the-tk-12-arts-ladder | 3 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#the-arts/the-tk-12-arts-ladder |
 | `the-9-12-arts-ladder` | arts ladder (title variant) | 1 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/charlotte-catholic/#the-arts/the-9-12-arts-ladder |
-| `the-jk-12-arts-ladder` | arts ladder (title variant) | 2 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/charlotte-christian/#the-arts/the-jk-12-arts-ladder |
+| `the-jk-12-arts-ladder` | arts ladder (title variant) | 4 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/charlotte-christian/#the-arts/the-jk-12-arts-ladder |
 | `theatre-the-blumeys-and-cita` | theatre (title variant) | 1 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/charlotte-christian/#the-arts/theatre-the-blumeys-and-cita |
 | `the-prek-8-arts-ladder` | arts ladder (title variant) | 1 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/charlotte-prep/#the-arts/the-prek-8-arts-ladder |
 | `theatre-and-grade-level-productions` | theatre (title variant) | 2 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/charlotte-prep/#the-arts/theatre-and-grade-level-productions |
@@ -327,6 +335,9 @@ Captured from **Providence Day**.
 | `theatre-and-external-recognition` | theatre (title variant) | 1 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/davidson-day/#the-arts/theatre-and-external-recognition |
 | `the-k-8-arts-ladder` | arts ladder (title variant) | 1 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/trinity-episcopal/#the-arts/the-k-8-arts-ladder |
 | `visit-checklist` | verdict (K-8 title variant) | 1 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/trinity-episcopal/#the-arts/visit-checklist |
+| `the-k-12-arts-ladder` | arts ladder (title variant) | 1 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/carmel-christian/#the-arts/the-k-12-arts-ladder |
+| `the-ps-12-arts-ladder` | arts ladder (title variant) | 1 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/gaston-day/#the-arts/the-ps-12-arts-ladder |
+| `theatre-and-the-spring-musical` | theatre (title variant) | 1 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/southlake-christian/#the-arts/theatre-and-the-spring-musical |
 
 ### Sports
 
@@ -334,13 +345,13 @@ Captured from **Providence Day**.
 
 | Card (link name) | Kind | Held by | Captured from | Deep link |
 |---|---|--:|---|---|
-| `sports-offered` | sports-offered | 13 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#sports/sports-offered |
-| `wells-fargo-cup` | wells-fargo-cup | 11 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#sports/wells-fargo-cup |
-| `winning-record` | winning-record | 11 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#sports/winning-record |
-| `the-college-pipeline` | the-college-pipeline | 11 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#sports/the-college-pipeline |
-| `honors-and-pro-alumni` | honors-and-pro-alumni | 11 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#sports/honors-and-pro-alumni |
-| `coaching-pedigree-and-continuity` | coaching-pedigree-and-continuity | 12 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#sports/coaching-pedigree-and-continuity |
-| `facilities-and-athlete-care` | facilities-and-athlete-care | 8 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#sports/facilities-and-athlete-care |
+| `sports-offered` | sports-offered | 14 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#sports/sports-offered |
+| `wells-fargo-cup` | wells-fargo-cup | 12 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#sports/wells-fargo-cup |
+| `winning-record` | winning-record | 12 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#sports/winning-record |
+| `the-college-pipeline` | the-college-pipeline | 12 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#sports/the-college-pipeline |
+| `honors-and-pro-alumni` | honors-and-pro-alumni | 12 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#sports/honors-and-pro-alumni |
+| `coaching-pedigree-and-continuity` | coaching-pedigree-and-continuity | 13 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#sports/coaching-pedigree-and-continuity |
+| `facilities-and-athlete-care` | facilities-and-athlete-care | 9 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#sports/facilities-and-athlete-care |
 | `national-stage-and-nil` | national-stage-and-nil | 3 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#sports/national-stage-and-nil |
 
 ### College Support
@@ -349,13 +360,13 @@ Captured from **Providence Day**.
 
 | Card (link name) | Kind | Held by | Captured from | Deep link |
 |---|---|--:|---|---|
-| `where-graduates-go` | where-graduates-go | 11 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#college-support/where-graduates-go |
-| `admission-rates-at-the-top-nc-public-universities` | admission-rates-at-the-top-nc-public-universities | 11 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#college-support/admission-rates-at-the-top-nc-public-universities |
-| `whole-class-analytics` | whole-class-analytics | 11 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#college-support/whole-class-analytics |
-| `the-transcript-colleges-see` | the-transcript-colleges-see | 11 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#college-support/the-transcript-colleges-see |
-| `the-counseling-engine` | the-counseling-engine | 11 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#college-support/the-counseling-engine |
-| `the-applicants-edge` | the-applicants-edge | 11 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#college-support/the-applicants-edge |
-| `verdict-and-visit-checklist` | verdict-and-visit-checklist | 11 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#college-support/verdict-and-visit-checklist |
+| `where-graduates-go` | where-graduates-go | 12 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#college-support/where-graduates-go |
+| `admission-rates-at-the-top-nc-public-universities` | admission-rates-at-the-top-nc-public-universities | 12 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#college-support/admission-rates-at-the-top-nc-public-universities |
+| `whole-class-analytics` | whole-class-analytics | 12 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#college-support/whole-class-analytics |
+| `the-transcript-colleges-see` | the-transcript-colleges-see | 12 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#college-support/the-transcript-colleges-see |
+| `the-counseling-engine` | the-counseling-engine | 12 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#college-support/the-counseling-engine |
+| `the-applicants-edge` | the-applicants-edge | 12 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#college-support/the-applicants-edge |
+| `verdict-and-visit-checklist` | verdict-and-visit-checklist | 12 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#college-support/verdict-and-visit-checklist |
 
 ### High School Placement
 
@@ -374,10 +385,10 @@ Captured from **Providence Day**.
 
 | Card (link name) | Kind | Held by | Captured from | Deep link |
 |---|---|--:|---|---|
-| `the-coverage-map` | the-coverage-map | 12 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#after-school/the-coverage-map |
-| `the-cost-planner` | the-cost-planner | 9 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#after-school/the-cost-planner |
-| `a-day-inside-enrichment` | a-day-inside-enrichment | 11 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#after-school/a-day-inside-enrichment |
-| `verdict-and-visit-checklist` | verdict-and-visit-checklist | 12 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#after-school/verdict-and-visit-checklist |
+| `the-coverage-map` | the-coverage-map | 13 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#after-school/the-coverage-map |
+| `the-cost-planner` | the-cost-planner | 10 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#after-school/the-cost-planner |
+| `a-day-inside-enrichment` | a-day-inside-enrichment | 12 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#after-school/a-day-inside-enrichment |
+| `verdict-and-visit-checklist` | verdict-and-visit-checklist | 13 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#after-school/verdict-and-visit-checklist |
 
 ### Transportation & Carpool
 
@@ -392,7 +403,8 @@ Providence Day` (plan `daychart`), for the Day chart. Its design, Option B, stay
 Visual Options*. The chart follows the card's width in CSS alone, so it needs no `--fit`.
 **Charlotte Latin** has its own page, `Transportation & Carpool Section - Charlotte Latin` (plan
 `transportlatin`), for the departure board and its narrow form of one block per stop, held with `--fit`.
-It replaced the approved proposal page.
+It replaced the approved proposal page. **SouthLake Christian** (plan `transportsouthlake`), the
+seventh school, uses route lines at every width, so it has no page of its own.
 
 **The routes card picks its layout in script from its own width** (plan `routelines`), so the
 capture needs `--fit`: it holds the stop grid, the lines across and the lines down in one page and
@@ -402,14 +414,14 @@ school has yet, and `/__dev/bus-routes/` on the dev server is its built counterp
 
 | Card (link name) | Kind | Held by | Captured from | Deep link |
 |---|---|--:|---|---|
-| `bus-routes-and-stops` | stop grid or route lines by the card's width, with a "Your stop" picker | 3 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/bus-routes-and-stops |
+| `bus-routes-and-stops` | stop grid or route lines by the card's width, with a "Your stop" picker | 4 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/bus-routes-and-stops |
 | `bus-routes-and-stops` | the Day chart: pickup points with times and no published order (plan `daychart`) | 1 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#transportation-and-carpool/bus-routes-and-stops |
 | `bus-routes-and-stops` | the departure board: when buses leave each stop and leave school, no arrival times, with a "Your rider" picker (plan `transportlatin`) | 1 | Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#transportation-and-carpool/bus-routes-and-stops |
-| `what-the-bus-costs` | grid, a NOT STATED cell | 6 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/what-the-bus-costs |
+| `what-the-bus-costs` | grid, a NOT STATED cell | 7 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/what-the-bus-costs |
 | `shuttle-and-late-bus` | entries, time and word chips | 6 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/shuttle-and-late-bus |
-| `signing-up` | entries, date and word chips | 6 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/signing-up |
-| `carpool-parking-and-driving` | grid, cells with and without a figure | 6 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/carpool-parking-and-driving |
-| `ask-the-school` | questions, gap questions first | 6 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/ask-the-school |
+| `signing-up` | entries, date and word chips | 7 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/signing-up |
+| `carpool-parking-and-driving` | grid, cells with and without a figure | 7 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/carpool-parking-and-driving |
+| `ask-the-school` | questions, gap questions first | 7 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/ask-the-school |
 | `bus-routes-and-stops` | place groups, no published order and no times, a NOT STATED row | 1 | Cannon | https://charlotteschoolinsights.com/school/cannon/#transportation-and-carpool/bus-routes-and-stops |
 
 ### Summer Programs
@@ -418,7 +430,7 @@ Captured from **Providence Day**.
 
 | Card (link name) | Kind | Held by | Captured from | Deep link |
 |---|---|--:|---|---|
-| `the-camp-catalog` | the-camp-catalog | 12 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#summer-programs/the-camp-catalog |
+| `the-camp-catalog` | the-camp-catalog | 13 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#summer-programs/the-camp-catalog |
 | `the-summer-cost-planner` | the-summer-cost-planner | 10 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#summer-programs/the-summer-cost-planner |
 | `the-summer-schedule-builder` | the-summer-schedule-builder | 4 | Providence Day, Cannon, Charlotte Christian, Charlotte Latin | https://charlotteschoolinsights.com/school/providence-day/#summer-programs/the-summer-schedule-builder |
 
@@ -428,7 +440,7 @@ Captured from **Cannon**, plus extra cards from Gaston Day (bus-services), Gasto
 
 | Card (link name) | Kind | Held by | Captured from | Deep link |
 |---|---|--:|---|---|
-| `in-depth-report` | in-depth-report | 13 | Cannon | https://charlotteschoolinsights.com/school/cannon/#financial-aid-and-tuition/in-depth-report |
+| `in-depth-report` | in-depth-report | 14 | Cannon | https://charlotteschoolinsights.com/school/cannon/#financial-aid-and-tuition/in-depth-report |
 | `tuition-history-and-sources` | tuition-history-and-sources | 5 | Cannon | https://charlotteschoolinsights.com/school/cannon/#financial-aid-and-tuition/tuition-history-and-sources |
 | `fees` | fees | 1 | Charlotte Catholic (extra) | https://charlotteschoolinsights.com/school/charlotte-catholic/#financial-aid-and-tuition/fees |
 | `bus-services` | bus-services | 1 | Gaston Day (extra) | https://charlotteschoolinsights.com/school/gaston-day/#financial-aid-and-tuition/bus-services |
@@ -535,55 +547,56 @@ and needs `<out>/fonts/` from `--fonts` beside it when published.
 
 ```
 # Home
-npm run design:capture -- '--page' '/' '--name' 'Home' '--out' <out> '--refs' 'Home page' '--sha' 'd3d81705' '--card-links' 'off' '--interactive' 'the school cards and the language menu'
+npm run design:capture -- '--page' '/' '--name' 'Home' '--out' <out> '--refs' 'Home page' '--sha' '4fa25106' '--card-links' 'off' '--interactive' 'the school cards and the language menu'
 
 # Compare Schools
-npm run design:capture -- '--page' '/compare/?topic=college-support&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day' '--name' 'Compare Schools' '--out' <out> '--refs' 'every high school, College Support (the default Compare topic)' '--sha' 'de39229f' '--card-links' 'off' '--interactive' 'the topic and school pickers, row tips and the leader tint'
+npm run design:capture -- '--page' '/compare/?topic=college-support&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day%2Csouthlake-christian' '--name' 'Compare Schools' '--out' <out> '--refs' 'every high school, College Support (the default Compare topic)' '--sha' '4fa25106' '--card-links' 'off' '--interactive' 'the topic and school pickers, row tips and the leader tint'
 # --card-links off: the page has no cards (needed before plan designmove made off the default).
 # The capture folds the six nc-admit rows into
-# "+11 more in the app" (unfolded the file is 87.7 KB, over the largest proven write), so
+# "+11 more in the app" (unfolded the file is 95.7 KB), so
 # plan ncenrolled re-ran it with '--cap' '200000' into a second folder and spliced those six
 # <tr class="value-row"> rows, verbatim, into a labelled block before </main>, with the two
-# NC cell tips shown open (popovers are dropped by a capture). Repeat that on a re-capture.
+# NC cell tips shown open (popovers are dropped by a capture). Repeat that on a re-capture
+# (done 2026-12-27 with twelve columns, when SouthLake Christian was added).
 
 # Compare Schools - Sports (plan allcommits: the four commit rows, AT LEAST tips)
-npm run design:capture -- '--page' '/compare/?topic=sports&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day' '--name' 'Compare Schools - Sports' '--out' <out> '--refs' 'every high school, Sports' '--sha' '<build commit>' '--card-links' 'off' '--interactive' 'row tips and the leader tint'
+npm run design:capture -- '--page' '/compare/?topic=sports&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day%2Csouthlake-christian' '--name' 'Compare Schools - Sports' '--out' <out> '--refs' 'every high school, Sports' '--sha' '4fa25106' '--card-links' 'off' '--interactive' 'row tips and the leader tint'
 # --card-links off: before plan designmove a page with no cards otherwise stopped with "found no card headers".
 
-# Compare Schools - Faith & Spiritual Life (plan faithcompare: eleven Key-stats rows, the six faith schools, the dashed NOT STATED chip)
-npm run design:capture -- '--page' '/compare/?topic=faith-spiritual-life&schools=carmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccovenant-day%2Chickory-grove-christian%2Ctrinity-episcopal' '--name' 'Compare Schools - Faith & Spiritual Life' '--out' <out> '--refs' 'the six faith-based schools, Trinity Episcopal (K-8) included; Faith & Spiritual Life' '--sha' 'd55507de' '--card-links' 'off' '--interactive' 'row tips and the dashed NOT STATED chip'
+# Compare Schools - Faith & Spiritual Life (plan faithcompare: eleven Key-stats rows, the seven faith schools, the dashed NOT STATED chip)
+npm run design:capture -- '--page' '/compare/?topic=faith-spiritual-life&schools=carmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccovenant-day%2Chickory-grove-christian%2Csouthlake-christian%2Ctrinity-episcopal' '--name' 'Compare Schools - Faith & Spiritual Life' '--out' <out> '--refs' 'the seven faith-based schools, Trinity Episcopal (K-8) included; Faith & Spiritual Life' '--sha' '4fa25106' '--card-links' 'off' '--interactive' 'row tips and the dashed NOT STATED chip'
 # The project stores the name with a plain hyphen, so the capture uses one too.
 
 # Compare Schools - Learning Support (plan lscompare: sixteen rows in five groups, the seven schools that hold the area, the included-row tint, the dashed NOT STATED chip)
-npm run design:capture -- '--page' '/compare/?topic=learning-support&schools=cannon%2Ccharlotte-catholic%2Ccharlotte-country-day%2Cdavidson-day%2Chickory-grove-christian%2Cprovidence-day%2Csouthlake-christian' '--name' 'Compare Schools - Learning Support' '--out' <out> '--refs' 'the seven schools that hold Learning Support & Student Services; Learning Support' '--sha' 'f40f57f3' '--card-links' 'off' '--interactive' 'row tips, the group headings, the included-row tint and the dashed NOT STATED chip'
+npm run design:capture -- '--page' '/compare/?topic=learning-support&schools=cannon%2Ccharlotte-catholic%2Ccharlotte-country-day%2Cdavidson-day%2Chickory-grove-christian%2Cprovidence-day%2Csouthlake-christian' '--name' 'Compare Schools - Learning Support' '--out' <out> '--refs' 'the seven schools that hold Learning Support & Student Services; Learning Support' '--sha' '4fa25106' '--card-links' 'off' '--interactive' 'row tips, the group headings, the included-row tint and the dashed NOT STATED chip'
 
-# Compare Schools - Admissions (plan admissionscompare: nineteen rows in five groups, all 13 schools, the No TK and Ends at grade 8 / Starts at grade 9 cells, the dashed NOT STATED chip)
-npm run design:capture -- '--page' '/compare/?topic=admissions&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccharlotte-prep%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day%2Ctrinity-episcopal' '--name' 'Compare Schools - Admissions' '--out' <out> '--refs' 'every school, Trinity Episcopal and Charlotte Prep (K-8) included; Admissions' '--sha' '67712037' '--card-links' 'off' '--cap' '200000' '--interactive' 'the school picker, row tips, the group headings, the No TK cell and the dashed NOT STATED chip'
-# --cap 200000: unfolded, so all nineteen rows show (77.9 KB, under the largest proven write).
+# Compare Schools - Admissions (plan admissionscompare: nineteen rows in five groups, all 14 schools, the No TK and Ends at grade 8 / Starts at grade 9 cells, the dashed NOT STATED chip)
+npm run design:capture -- '--page' '/compare/?topic=admissions&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccharlotte-prep%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day%2Csouthlake-christian%2Ctrinity-episcopal' '--name' 'Compare Schools - Admissions' '--out' <out> '--refs' 'every school, Trinity Episcopal and Charlotte Prep (K-8) included; Admissions' '--sha' '4fa25106' '--card-links' 'off' '--cap' '200000' '--interactive' 'the school picker, row tips, the group headings, the No TK cell and the dashed NOT STATED chip'
+# --cap 200000: unfolded, so all nineteen rows show (84,198 bytes with 14 schools, under the largest proven write).
 
 # Compare Schools - Financial Aid & Tuition (plan k8compare: every school, Trinity Episcopal and Charlotte Prep (K-8) selected; the "Ends at grade 8" / "Starts at grade 9" cell and its footnote)
-npm run design:capture -- '--page' '/compare/?topic=financial-aid-tuition&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccharlotte-prep%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day%2Ctrinity-episcopal' '--name' 'Compare Schools - Financial Aid & Tuition' '--out' <out> '--refs' 'every school, Trinity Episcopal and Charlotte Prep (K-8) included; Financial Aid & Tuition' '--sha' 'cd51b5ba' '--card-links' 'off' '--cap' '200000' '--interactive' 'the school picker, row tips and the leader tint'
+npm run design:capture -- '--page' '/compare/?topic=financial-aid-tuition&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccharlotte-prep%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day%2Csouthlake-christian%2Ctrinity-episcopal' '--name' 'Compare Schools - Financial Aid & Tuition' '--out' <out> '--refs' 'every school, Trinity Episcopal and Charlotte Prep (K-8) included; Financial Aid & Tuition' '--sha' '4fa25106' '--card-links' 'off' '--cap' '200000' '--interactive' 'the school picker, row tips and the leader tint'
 # Compare Schools - Summer Programs (plan k8compare: every school, Trinity Episcopal and Charlotte Prep (K-8) selected; the K-8 Camp categories columns)
 # re-captured 2026-12-20 from e6181474 (plan schedulebuilder: Providence Day's 2027 cells), 53.5 KB, verified,
 # and from 9f9922cb (plan cannonschedulebuilder: Cannon's camps cell 263, its sample note gone), 53.5 KB, verified,
 # and from 05b4f97a (plan charlottechristianschedulebuilder, step 17: Charlotte Christian's 144 / JK–Grade 11), 53.5 KB, verified,
 # and from 1974f2e3 (the same plan, after its review pass 1 named Charlotte Christian as 2027 in two row notes), 53.6 KB, verified
-npm run design:capture -- '--page' '/compare/?topic=summer-programs&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccharlotte-prep%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day%2Ctrinity-episcopal' '--name' 'Compare Schools - Summer Programs' '--out' <out> '--refs' 'every school, Trinity Episcopal and Charlotte Prep (K-8) included; Summer Programs' '--sha' '1974f2e3' '--card-links' 'off' '--cap' '200000' '--interactive' 'the school picker, row tips and the leader tint'
+npm run design:capture -- '--page' '/compare/?topic=summer-programs&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccharlotte-prep%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day%2Csouthlake-christian%2Ctrinity-episcopal' '--name' 'Compare Schools - Summer Programs' '--out' <out> '--refs' 'every school, Trinity Episcopal and Charlotte Prep (K-8) included; Summer Programs' '--sha' '4fa25106' '--card-links' 'off' '--cap' '200000' '--interactive' 'the school picker, row tips and the leader tint'
 # Compare Schools - After School (plan k8compare: every school, Trinity Episcopal and Charlotte Prep (K-8) selected; the K-8 columns)
-npm run design:capture -- '--page' '/compare/?topic=after-school&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccharlotte-prep%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day%2Ctrinity-episcopal' '--name' 'Compare Schools - After School' '--out' <out> '--refs' 'every school, Trinity Episcopal and Charlotte Prep (K-8) included; After School' '--sha' 'cd51b5ba' '--card-links' 'off' '--cap' '200000' '--interactive' 'the school picker, row tips and the leader tint'
+npm run design:capture -- '--page' '/compare/?topic=after-school&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccharlotte-prep%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day%2Csouthlake-christian%2Ctrinity-episcopal' '--name' 'Compare Schools - After School' '--out' <out> '--refs' 'every school, Trinity Episcopal and Charlotte Prep (K-8) included; After School' '--sha' '4fa25106' '--card-links' 'off' '--cap' '200000' '--interactive' 'the school picker, row tips and the leader tint'
 # --cap 200000: unfolded, so every Key-stats row shows (the files stay under the largest proven write).
 
 # Admissions Checklist
 npm run design:capture -- '--page' '/school/providence-day/admissions-checklist/' '--name' 'Admissions Checklist' '--out' <out> '--refs' 'Providence Day' '--sha' 'ff5ab214' '--interactive' 'the band switch and Print'
 
 # Providence Day School
-npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Providence Day School' '--out' <out> '--refs' 'Providence Day (K-12 school page as first seen, every card closed)' '--sha' 'c3eebad2' '--cards' 'closed' '--interactive' 'every card opens; chips, side rail, Latest News, video and podcast players'
+npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Providence Day School' '--out' <out> '--refs' 'Providence Day (K-12 school page as first seen, every card closed)' '--sha' '4fa25106' '--cards' 'closed' '--interactive' 'every card opens; chips, side rail, Latest News, video and podcast players'
 
 # School Page (K-8)
-npm run design:capture -- '--page' '/school/charlotte-prep/' '--name' 'School Page (K-8)' '--out' <out> '--refs' 'Charlotte Prep (K-8 school page as first seen, every card closed)' '--sha' '876130aa' '--cards' 'closed' '--interactive' 'every card opens; chips, side rail, Latest News, video and podcast players'
+npm run design:capture -- '--page' '/school/charlotte-prep/' '--name' 'School Page (K-8)' '--out' <out> '--refs' 'Charlotte Prep (K-8 school page as first seen, every card closed)' '--sha' '4fa25106' '--cards' 'closed' '--interactive' 'every card opens; chips, side rail, Latest News, video and podcast players'
 
 # Shared Components
-npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Shared Components' '--out' <out> '--refs' 'Providence Day: header, school title, topic chips, side rail, Welcome Video, Latest News (live headlines, never translated), a section head with its podcast strip and stat tiles, More Schools, footer, back to top' '--sha' 'e5a65c9a' '--cards' 'closed' '--card-links' 'off' '--drop' '.topic-section:not(#topic-admissions), #topic-admissions .note-cards' '--interactive' 'the language menu, theme toggle, Contact us, the video and podcast players'
+npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Shared Components' '--out' <out> '--refs' 'Providence Day: header, school title, topic chips, side rail, Welcome Video, Latest News (live headlines, never translated), a section head with its podcast strip and stat tiles, More Schools, footer, back to top' '--sha' '4fa25106' '--cards' 'closed' '--card-links' 'off' '--drop' '.topic-section:not(#topic-admissions), #topic-admissions .note-cards' '--interactive' 'the language menu, theme toggle, Contact us, the video and podcast players'
 # --card-links off: every card is dropped, so before plan designmove the default stopped with "found no card headers".
 
 # Admissions Section
@@ -677,7 +690,7 @@ npm run design:capture -- '--page' '/school/charlotte-country-day/' '--area' 'sc
 npm run design:capture -- '--page' '/school/charlotte-latin/' '--area' 'school-at-a-glance' '--name' 'School at a Glance Section - Charlotte Latin' '--refs' 'Charlotte Latin' '--sha' '16ffd94e' '--cap' '200000' '--out' <out>
 
 # Transportation & Carpool Section (plans transportccd, routelines; unfolded; --fit keeps all three routes layouts)
-npm run design:capture -- '--headless' '--page' '/school/charlotte-country-day/' '--area' 'transportation' '--name' 'Transportation & Carpool Section' '--refs' 'Charlotte Country Day' '--sha' 'd3d81705' '--cap' '200000' '--fit' '.rv-card' '--fit-views' '1280,800,390' '--fit-breaks' '760,571' '--out' <out>
+npm run design:capture -- '--headless' '--page' '/school/charlotte-country-day/' '--area' 'transportation' '--name' 'Transportation & Carpool Section' '--refs' 'Charlotte Country Day' '--sha' '4fa25106' '--cap' '200000' '--fit' '.rv-card' '--fit-views' '1280,800,390' '--fit-breaks' '760,571' '--out' <out>
 
 # Transportation & Carpool Section - Cannon (plan servicemap; the service-area map and the list alone, unfolded; --fit keeps both, and 719px inside is a 760px card)
 npm run design:capture -- '--headless' '--page' '/school/cannon/' '--area' 'transportation' '--name' 'Transportation & Carpool Section - Cannon' '--refs' 'Cannon School (the service-area map: place names with no published order and no times)' '--sha' '16ffd94e' '--cap' '200000' '--fit' '.ls-body:has(.sa-wrap)' '--fit-views' '1280,390' '--fit-breaks' '719' '--out' <out>
@@ -870,6 +883,7 @@ The same table is in the design project as `As Built - Index.md`.
 | Transportation & Carpool Section (Country Day, Cannon, Providence Day, Charlotte Latin), School at a Glance Section (Country Day, Charlotte Latin), Learning Support Section Redesign, Faith & Spiritual Life Section - Covenant Day, - Carmel Christian, `app-css/app-4.css` | re-captured 2026-12-25 at `16ffd94e` (cell title underlines): every title in a row of the shared cell grid (`.ls-grid-eligibility`) takes the same height, so the underlines line up when one wraps. Approved on the page `Cell Title Underlines - Proposal`, which was then removed with its `compat.json` entry. **Every page holding these cells must be re-captured together with `app-4.css`:** the rule needs the `ls-cell-body` wrapper, and without it the figure draws over the text. The four Transportation pages changed only in that wrapper; the other five also picked up wording merged since their last capture. `app-4.css` is 45,723 bytes; chunks 1 to 3 are unchanged. `As Built - Index.md` gained a refresh note; all twelve files verified byte for byte (artifact version `1798254955-4a2b`) |
 | Transportation & Carpool Section, Home | re-captured 2026-12-26 at `6b31cbbd` (plan `transportcatholic`, English phase): Charlotte Catholic is the fifth school and uses the route lines already on the section page, at every width (18 and 19 stop columns, and the grid holds 10), so it has no page of its own. The section page changed only in its capture stamp (58,580 bytes); Home shows Charlotte Catholic at 13 research areas and 620 source documents (19,771 bytes). Both verified byte for byte. `app-css/` unchanged (all four chunk hashes match) |
 | Transportation & Carpool Section, Home | re-captured 2026-12-26 at `d3d81705` (plan `transportgaston`, English phase): Gaston Day is the sixth school and uses the stop grid and route lines already on the section page, so it has no page of its own. The section page changed only in its capture stamp (58,580 bytes); Home shows Gaston Day at 12 research areas and 621 source documents (19,771 bytes). Both verified byte for byte (artifact version `1798336922-5885`). `app-css/` untouched: no CSS changed |
+| Home, Compare Schools, Compare Schools - Sports, - Faith & Spiritual Life, - Learning Support, - Admissions, - Financial Aid & Tuition, - Summer Programs, - After School, Transportation & Carpool Section, Providence Day School, School Page (K-8), Shared Components | re-captured 2026-12-27 at `4fa25106` (`main`, plan `add-southlake-christian` and its follow-ups): SouthLake Christian Academy is the 14th school. Home shows 14 schools, 640 source documents and SouthLake at 14 research areas (20,268 bytes); each Compare page gains its column; the three school-page files gain it in More Schools. The spliced NC admit-rate block on Compare Schools was rebuilt with twelve columns (77,761 bytes). Providence Day School is 104,104 bytes, the largest verified write so far. All thirteen, and `As Built - Index.md` with its refresh note, verified byte for byte (artifact version `1798416434-96f8`). SouthLake uses only shapes already drawn (route lines at every width), so it has no page of its own. `app-css/` unchanged (all four chunk hashes match) |
 | Read Reviews Section | captured, replaced 2026-11-25 (plan `readreviews`; the planning mock is gone) |
 | Faith & Spiritual Life Section | captured, replaced 2026-11-26 (plan `faithlife`, English phase; the planning mock is gone); re-captured from Hickory Grove 2026-11-26 (plan `hgfaithlife`) |
 | Faith & Spiritual Life Section - Covenant Day | new 2026-11-27 (plan `cdfaithlife`): designed first with the reworded belief-list heading, then re-captured from the built app at `aad0553a` and verified byte for byte; designed again for the staff email arrow, re-captured at `866dc3c4` |
