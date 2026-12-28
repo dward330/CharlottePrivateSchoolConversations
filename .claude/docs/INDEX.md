@@ -229,7 +229,8 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Charlotte Latin School](transportation/charlotte-latin.md) — 1 docs
 - [Gaston Day School](transportation/gaston-day.md) — 1 docs
 - [Providence Day School](transportation/providence-day.md) — 1 docs
+- [SouthLake Christian Academy](transportation/southlake-christian.md) — 1 docs
 
 
 ## Data layer
-- `src/data/schools.json` — 653 documents across 16 topics and 14 schools.
+- `src/data/schools.json` — 654 documents across 16 topics and 14 schools.

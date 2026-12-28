@@ -461,8 +461,8 @@ bus, signing up, and carpool, parking and student driving, then Ask the School. 
 the design project page *Transportation & Carpool Section*, approved on 2026-12-23.
 **Charlotte Country Day is the first school** (plan `transportccd`), **Cannon the second**
 (plan `transportcannon`), **Providence Day the third** (plan `transportpd`), **Charlotte Latin the
-fourth** (plan `transportlatin`), **Charlotte Catholic the fifth** (plan `transportcatholic`) and **Gaston Day
-the sixth** (plan `transportgaston`). The data lives in
+fourth** (plan `transportlatin`), **Charlotte Catholic the fifth** (plan `transportcatholic`), **Gaston Day
+the sixth** (plan `transportgaston`) and **SouthLake Christian the seventh** (plan `transportsouthlake`). The data lives in
 `src/data/transportation.ts` (registry `TRANSPORTATION_CARDS`, the types, the overlay loader)
 and one file per school in `src/data/transportation/<slug>.ts`; the cards render from
 `src/components/Transportation.tsx` on the Learning Support `ls-*` classes, `sg-fig` and
@@ -490,7 +490,7 @@ route) when the card is wide enough, and **route lines** when it is not, with on
 (`src/lib/useRoutesLayout.ts`; the rules are in `src/data/transportationRoutes.ts`) and renders one
 at a time. Country Day gets the grid from 760px. A group with more than 10 columns, or with no
 single order its routes all follow (`columns: null`), uses lines at every width, as Charlotte Catholic
-does. A bus shared with other schools is cut at this school's campus. A stop with no
+and SouthLake Christian do. A bus shared with other schools is cut at this school's campus. A stop with no
 published time is a NOT STATED chip, never an estimate, and its route carries the question.
 
 **The departure board** (user, 2026-12-25, plan `transportlatin`, Charlotte Latin first) is for a school whose

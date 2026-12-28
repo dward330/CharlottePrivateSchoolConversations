@@ -740,6 +740,17 @@ add no component or CSS unless an approved proposal drew a new shape.
 - **Say "the afternoon buses leave at 3:25 pm", never "every bus",** when the school also sells a shuttle whose
   time it does not give.
 
+### What the seventh build settled (plan `transportsouthlake`, 2026-12-27)
+
+- **No bus time at school does not mean the departure board.** SouthLake Christian gives an ordered run of three or
+  more timed stops on every route, so it uses `groups`, with the campus NOT STATED on all ten rows and one shared
+  question. The board is for routes that are mostly one stop.
+- **"Arrival" and "dismissal" directions differ.** A handbook can give one way in for the morning and another for
+  pickup. Each cell says which it is, and a dismissal with no directions is a question.
+- **A color can name two things.** SouthLake's White and Blue dismissal groups are grades, not the White and Blue bus
+  routes, and the card says so.
+- **A rule printed in some rows of a table covers only those rows.** Late Wait is for JK–grade 5.
+
 ### The first-build list (done, kept as history)
 
 Part A shipped with Charlotte Country Day. This is what it covered.

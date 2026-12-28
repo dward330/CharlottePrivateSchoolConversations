@@ -141,7 +141,10 @@
         "charlotte-catholic:routes.groups[0].rows[0].stops[1].time",
         "charlotte-catholic:carpool.cells[2].value",
         "charlotte-country-day:routes.groups[0].rows[4].stops[1].time",
-        "gaston-day:routes.groups[0].rows[0].stops[0].time"
+        "gaston-day:routes.groups[0].rows[0].stops[0].time",
+        "southlake-christian:routes.groups[0].rows[0].stops[0].time",
+        "southlake-christian:routes.groups[0].rows[2].stops[0].time",
+        "southlake-christian:routes.groups[0].rows[3].stops[0].time"
       ],
       "t": "7:00 a.m."
     },
@@ -154,7 +157,8 @@
         "charlotte-catholic:routes.groups[1].rows[1].stops[2].time",
         "charlotte-catholic:routes.groups[1].rows[6].stops[4].time",
         "charlotte-country-day:routes.groups[1].rows[3].stops[2].time",
-        "charlotte-country-day:routes.groups[1].rows[4].stops[2].time"
+        "charlotte-country-day:routes.groups[1].rows[4].stops[2].time",
+        "southlake-christian:routes.groups[1].rows[1].stops[3].time"
       ],
       "t": "3:50 p.m."
     },
@@ -195,7 +199,9 @@
         "charlotte-catholic:routes.groups[1].rows[3].stops[1].time",
         "charlotte-catholic:routes.groups[1].rows[6].stops[3].time",
         "charlotte-country-day:routes.groups[1].rows[0].stops[3].time",
-        "gaston-day:routes.groups[1].rows[1].stops[1].time"
+        "gaston-day:routes.groups[1].rows[1].stops[1].time",
+        "southlake-christian:routes.groups[1].rows[0].stops[2].time",
+        "southlake-christian:routes.groups[1].rows[3].stops[2].time"
       ],
       "t": "3:40 p.m."
     },
@@ -218,7 +224,9 @@
         "charlotte-catholic:routes.groups[0].rows[8].stops[3].time",
         "charlotte-country-day:routes.groups[0].rows[5].stops[0].time",
         "gaston-day:routes.groups[0].rows[1].stops[2].time",
-        "gaston-day:routes.groups[0].rows[2].stops[2].time"
+        "gaston-day:routes.groups[0].rows[2].stops[2].time",
+        "southlake-christian:stats[2].value",
+        "southlake-christian:carpool.cells[0].value"
       ],
       "t": "7:15 a.m."
     },
@@ -228,7 +236,8 @@
       "at": [
         "providence-day:routes.pickups.rows[3].dropoffs[0]",
         "providence-day:routes.pickups.rows[4].dropoffs[0]",
-        "charlotte-catholic:routes.groups[1].rows[5].stops[1].time"
+        "charlotte-catholic:routes.groups[1].rows[5].stops[1].time",
+        "southlake-christian:routes.groups[1].rows[2].stops[2].time"
       ],
       "t": "3:35 p.m."
     },
@@ -259,7 +268,8 @@
         "charlotte-country-day:routes.groups[0].rows[0].stops[0].time",
         "charlotte-country-day:routes.groups[0].rows[1].stops[1].time",
         "charlotte-country-day:routes.groups[0].rows[4].stops[2].time",
-        "charlotte-country-day:late.entries[0].chip.when"
+        "charlotte-country-day:late.entries[0].chip.when",
+        "southlake-christian:routes.groups[0].rows[0].stops[2].time"
       ],
       "t": "7:20 a.m."
     },
@@ -276,7 +286,8 @@
         "charlotte-country-day:routes.groups[1].rows[3].stops[1].time",
         "charlotte-country-day:routes.groups[1].rows[4].stops[1].time",
         "charlotte-country-day:routes.groups[1].rows[5].stops[1].time",
-        "charlotte-country-day:carpool.cells[6].value"
+        "charlotte-country-day:carpool.cells[6].value",
+        "southlake-christian:routes.groups[1].rows[0].stops[1].time"
       ],
       "t": "3:30 p.m."
     },
@@ -325,7 +336,8 @@
         "charlotte-latin:routes.departures.groups[0].rows[11].mornings[0].time",
         "charlotte-latin:routes.departures.groups[0].rows[12].mornings[0].time",
         "charlotte-country-day:routes.groups[0].rows[2].stops[1].time",
-        "charlotte-country-day:routes.groups[0].rows[3].stops[0].time"
+        "charlotte-country-day:routes.groups[0].rows[3].stops[0].time",
+        "southlake-christian:routes.groups[0].rows[2].stops[1].time"
       ],
       "t": "7:25 a.m."
     },
@@ -712,7 +724,8 @@
         "charlotte-latin:signup.entries[6].chip.word",
         "charlotte-country-day:signup.entries[5].chip.word",
         "cannon:signup.entries[5].chip.word",
-        "gaston-day:signup.entries[1].chip.word"
+        "gaston-day:signup.entries[1].chip.word",
+        "southlake-christian:signup.entries[4].chip.word"
       ],
       "t": "যোগাযোগ"
     },
@@ -724,7 +737,8 @@
         "charlotte-latin:signup.entries[6].title",
         "charlotte-country-day:signup.entries[5].title",
         "cannon:signup.entries[5].title",
-        "gaston-day:signup.entries[1].title"
+        "gaston-day:signup.entries[1].title",
+        "southlake-christian:signup.entries[4].title"
       ],
       "t": "বাস নিয়ে কাকে জিজ্ঞাসা করবেন"
     },
@@ -868,7 +882,9 @@
       "of": "019c092c",
       "at": [
         "providence-day:carpool.cells[5].value",
-        "charlotte-latin:carpool.cells[5].value"
+        "charlotte-latin:carpool.cells[5].value",
+        "southlake-christian:stats[3].value",
+        "southlake-christian:carpool.cells[5].value"
       ],
       "t": "3:10 p.m."
     },
@@ -913,7 +929,8 @@
         "charlotte-latin:carpool.cells[11].title",
         "charlotte-country-day:carpool.cells[9].title",
         "cannon:carpool.cells[9].title",
-        "gaston-day:carpool.cells[9].title"
+        "gaston-day:carpool.cells[9].title",
+        "southlake-christian:carpool.cells[12].title"
       ],
       "t": "গাড়ি চালানো শিক্ষার্থী"
     },
@@ -952,7 +969,8 @@
         "charlotte-catholic:ask.headline",
         "charlotte-country-day:ask.headline",
         "cannon:ask.headline",
-        "gaston-day:ask.headline"
+        "gaston-day:ask.headline",
+        "southlake-christian:ask.headline"
       ],
       "t": "স্কুল পরিদর্শন বা ভর্তি-সংক্রান্ত ফোনালাপে জিজ্ঞেস করার মতো ভালো কিছু প্রশ্ন।"
     },
@@ -1320,7 +1338,8 @@
       "of": "7ea0552e",
       "at": [
         "charlotte-latin:cost.cells[0].title",
-        "gaston-day:cost.cells[0].title"
+        "gaston-day:cost.cells[0].title",
+        "southlake-christian:cost.cells[0].title"
       ],
       "t": "যাওয়া-আসা"
     },
@@ -1337,7 +1356,8 @@
       "of": "e84abc9c",
       "at": [
         "charlotte-latin:cost.cells[1].title",
-        "gaston-day:cost.cells[1].title"
+        "gaston-day:cost.cells[1].title",
+        "southlake-christian:cost.cells[1].title"
       ],
       "t": "একমুখী"
     },
@@ -2087,7 +2107,8 @@
         "gaston-day:routes.groups[1].rows[0].stops[0].time",
         "gaston-day:routes.groups[1].rows[1].stops[0].time",
         "gaston-day:routes.groups[1].rows[2].stops[0].time",
-        "gaston-day:late.entries[0].chip.when"
+        "gaston-day:late.entries[0].chip.when",
+        "southlake-christian:carpool.cells[10].value"
       ],
       "t": "3:25 p.m."
     },
@@ -2186,7 +2207,8 @@
         "charlotte-catholic:routes.groups[0].rows[5].stops[2].time",
         "charlotte-catholic:routes.groups[0].rows[7].stops[2].time",
         "charlotte-catholic:routes.groups[0].rows[8].stops[2].time",
-        "gaston-day:routes.groups[0].rows[2].stops[1].time"
+        "gaston-day:routes.groups[0].rows[2].stops[1].time",
+        "southlake-christian:routes.groups[0].rows[1].stops[0].time"
       ],
       "t": "6:55 a.m."
     },
@@ -2358,7 +2380,9 @@
         "charlotte-catholic:routes.groups[1].rows[3].stops[2].time",
         "charlotte-catholic:routes.groups[1].rows[8].stops[3].time",
         "charlotte-catholic:carpool.cells[3].value",
-        "gaston-day:routes.groups[1].rows[2].stops[2].time"
+        "gaston-day:routes.groups[1].rows[2].stops[2].time",
+        "southlake-christian:routes.groups[1].rows[0].stops[3].time",
+        "southlake-christian:routes.groups[1].rows[3].stops[4].time"
       ],
       "t": "4:00 p.m."
     },
@@ -2374,7 +2398,8 @@
       "text": "3:52 pm",
       "of": "3855592e",
       "at": [
-        "charlotte-catholic:routes.groups[1].rows[5].stops[3].time"
+        "charlotte-catholic:routes.groups[1].rows[5].stops[3].time",
+        "southlake-christian:routes.groups[1].rows[3].stops[3].time"
       ],
       "t": "3:52 p.m."
     },
@@ -2405,7 +2430,8 @@
       "at": [
         "charlotte-catholic:routes.groups[1].rows[7].stops[2].time",
         "charlotte-country-day:routes.groups[1].rows[1].stops[3].time",
-        "gaston-day:routes.groups[1].rows[0].stops[1].time"
+        "gaston-day:routes.groups[1].rows[0].stops[1].time",
+        "southlake-christian:routes.groups[1].rows[2].stops[3].time"
       ],
       "t": "3:55 p.m."
     },
@@ -2566,7 +2592,8 @@
       "text": "How it is billed",
       "of": "4bc940ee",
       "at": [
-        "charlotte-catholic:cost.cells[7].title"
+        "charlotte-catholic:cost.cells[7].title",
+        "southlake-christian:cost.cells[6].title"
       ],
       "t": "বিল কীভাবে করা হয়"
     },
@@ -2827,7 +2854,8 @@
         "charlotte-catholic:carpool.cells[0].value",
         "charlotte-country-day:routes.groups[0].rows[1].stops[2].time",
         "charlotte-country-day:routes.groups[0].rows[4].stops[3].time",
-        "gaston-day:routes.groups[0].rows[1].stops[3].time"
+        "gaston-day:routes.groups[0].rows[1].stops[3].time",
+        "southlake-christian:routes.groups[0].rows[2].stops[2].time"
       ],
       "t": "7:35 a.m."
     },
@@ -3386,7 +3414,8 @@
       "of": "66bdb206",
       "at": [
         "charlotte-country-day:cost.cells[3].title",
-        "gaston-day:cost.cells[5].title"
+        "gaston-day:cost.cells[5].title",
+        "southlake-christian:cost.cells[5].title"
       ],
       "t": "দ্বিতীয় সন্তান"
     },
@@ -3403,7 +3432,8 @@
       "of": "8e640d5c",
       "at": [
         "charlotte-country-day:cost.cells[3].question",
-        "gaston-day:cost.cells[5].question"
+        "gaston-day:cost.cells[5].question",
+        "southlake-christian:cost.cells[5].question"
       ],
       "t": "দ্বিতীয় সন্তানের জন্য বাসের ফি কি কম?"
     },
@@ -3612,7 +3642,8 @@
       "of": "902f1f71",
       "at": [
         "charlotte-country-day:signup.entries[4].chip.word",
-        "gaston-day:signup.entries[5].chip.word"
+        "gaston-day:signup.entries[5].chip.word",
+        "southlake-christian:signup.entries[5].chip.word"
       ],
       "t": "বিলম্ব"
     },
@@ -4433,7 +4464,8 @@
       "text": "2:30 pm",
       "of": "4174f8f9",
       "at": [
-        "cannon:carpool.cells[3].value"
+        "cannon:carpool.cells[3].value",
+        "southlake-christian:carpool.cells[3].value"
       ],
       "t": "2:30 p.m."
     },
@@ -4697,7 +4729,8 @@
       "text": "school starts at 8:00 am in every grade",
       "of": "34b94522",
       "at": [
-        "gaston-day:stats[3].note"
+        "gaston-day:stats[3].note",
+        "southlake-christian:stats[2].note"
       ],
       "t": "সব শ্রেণিতে স্কুল শুরু হয় 8:00 a.m.-এ"
     },
@@ -4764,7 +4797,8 @@
       "text": "Morning and afternoon rides in 2026–27.",
       "of": "842c3b8a",
       "at": [
-        "gaston-day:cost.cells[0].text"
+        "gaston-day:cost.cells[0].text",
+        "southlake-christian:cost.cells[0].text"
       ],
       "t": "2026–27-এ সকাল ও বিকেলের যাত্রা।"
     },
@@ -4772,7 +4806,8 @@
       "text": "Morning or afternoon rides in 2026–27.",
       "of": "3dfec3f8",
       "at": [
-        "gaston-day:cost.cells[1].text"
+        "gaston-day:cost.cells[1].text",
+        "southlake-christian:cost.cells[1].text"
       ],
       "t": "2026–27-এ সকাল অথবা বিকেলের যাত্রা।"
     },
@@ -5157,7 +5192,8 @@
       "text": "Student parking fee",
       "of": "9348c7e0",
       "at": [
-        "gaston-day:carpool.cells[10].title"
+        "gaston-day:carpool.cells[10].title",
+        "southlake-christian:carpool.cells[14].title"
       ],
       "t": "শিক্ষার্থীদের পার্কিং ফি"
     },
@@ -5173,7 +5209,8 @@
       "text": "Does a student parking space cost anything?",
       "of": "f73a7d60",
       "at": [
-        "gaston-day:carpool.cells[10].question"
+        "gaston-day:carpool.cells[10].question",
+        "southlake-christian:carpool.cells[14].question"
       ],
       "t": "শিক্ষার্থীদের পার্কিংয়ের জায়গার জন্য কি কোনো খরচ আছে?"
     },
@@ -5181,7 +5218,8 @@
       "text": "On campus",
       "of": "340e0c81",
       "at": [
-        "gaston-day:carpool.cells[11].title"
+        "gaston-day:carpool.cells[11].title",
+        "southlake-christian:carpool.cells[15].title"
       ],
       "t": "ক্যাম্পাসে"
     },
@@ -5280,6 +5318,946 @@
         "gaston-day:ask.questions[11]"
       ],
       "t": "স্কুল-পরবর্তী দেখাশোনা থেকে সন্তানকে কোথায় নেব? আপনাদের ওয়েবসাইট বলে স্কুলের সামনের কারপুল লাইনে, আর এ বছরের তথ্যপত্রগুলো বলে Lower School-এর খেলার মাঠে।"
+    },
+    {
+      "text": "Getting to school at SouthLake Christian: five buses, each named for a color, pick up in Huntersville, Cornelius, Davidson, Mooresville, Denver, Terrell and Charlotte. Any student may ride, from junior kindergarten (JK) through grade 12.",
+      "of": "b75d208f",
+      "at": [
+        "southlake-christian:lead.strong"
+      ],
+      "t": "SouthLake Christian-এ যাতায়াত: রঙের নামে নাম দেওয়া পাঁচটি বাস Huntersville, Cornelius, Davidson, Mooresville, Denver, Terrell ও Charlotte থেকে শিক্ষার্থীদের তোলে। Junior Kindergarten (JK) থেকে 12 শ্রেণি পর্যন্ত যেকোনো শিক্ষার্থী বাসে যেতে পারে।"
+    },
+    {
+      "text": "Families register each student through BusRight, the school’s bus-tracking service. Registration for 2026–27 is closed, and the school’s pages do not say when it opens for next year.",
+      "of": "a7673117",
+      "at": [
+        "southlake-christian:lead.muted"
+      ],
+      "t": "পরিবারগুলো প্রতিটি শিক্ষার্থীকে BusRight-এ নিবন্ধন করে; এটি স্কুলের বাসের অবস্থান দেখার সেবা। 2026–27-এর নিবন্ধন বন্ধ, আর আগামী বছরের নিবন্ধন কখন শুরু হয় স্কুলের পাতাগুলো তা বলে না।"
+    },
+    {
+      "text": "buses, each named for a color",
+      "of": "e0d37e9a",
+      "at": [
+        "southlake-christian:stats[0].label"
+      ],
+      "t": "বাস, প্রতিটির নাম একটি রঙের"
+    },
+    {
+      "text": "each with a morning and an afternoon run",
+      "of": "53f1699c",
+      "at": [
+        "southlake-christian:stats[0].note"
+      ],
+      "t": "প্রতিটি সকালে ও বিকেলে চলে"
+    },
+    {
+      "text": "round-trip bus fare",
+      "of": "80154695",
+      "at": [
+        "southlake-christian:stats[1].label"
+      ],
+      "t": "যাওয়া-আসার বাস ভাড়া"
+    },
+    {
+      "text": "for 2026–27, one price for every stop; one way is $900",
+      "of": "45434cdc",
+      "at": [
+        "southlake-christian:stats[1].note"
+      ],
+      "t": "2026–27-এর জন্য, সব স্টপে একই দাম; একমুখী $900"
+    },
+    {
+      "text": "when school buildings open",
+      "of": "ab5aa70e",
+      "at": [
+        "southlake-christian:stats[2].label"
+      ],
+      "t": "স্কুলের ভবন খোলার সময়"
+    },
+    {
+      "text": "dismissal for grades 6–12",
+      "of": "9e45e915",
+      "at": [
+        "southlake-christian:stats[3].label"
+      ],
+      "t": "6–12 শ্রেণির ছুটি"
+    },
+    {
+      "text": "JK–grade 2 at 2:30 pm, and grades 3–5 at 2:45 pm",
+      "of": "a25af808",
+      "at": [
+        "southlake-christian:stats[3].note"
+      ],
+      "t": "JK থেকে 2 শ্রেণি 2:30 p.m.-এ, আর 3–5 শ্রেণি 2:45 p.m.-এ"
+    },
+    {
+      "text": "5 buses, each named for a color, run every morning and afternoon. Every stop but one has a time. The school does not say when the buses reach campus or leave it.",
+      "of": "81c12254",
+      "at": [
+        "southlake-christian:routes.headline"
+      ],
+      "t": "রঙের নামে নাম দেওয়া 5টি বাস প্রতিদিন সকালে ও বিকেলে চলে। একটি ছাড়া সব স্টপের সময় দেওয়া আছে। বাসগুলো কখন ক্যাম্পাসে পৌঁছায় বা ক্যাম্পাস ছাড়ে, স্কুল তা বলে না।"
+    },
+    {
+      "text": "Morning Pick-Up",
+      "of": "56645832",
+      "at": [
+        "southlake-christian:routes.groups[0].name"
+      ],
+      "t": "সকালে ওঠা"
+    },
+    {
+      "text": "Red Route: Lake Norman / Cornelius",
+      "of": "995c9e5a",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[0].name"
+      ],
+      "t": "Red Route (লাল): Lake Norman / Cornelius"
+    },
+    {
+      "text": "7:08 am",
+      "of": "74789216",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[0].stops[1].time",
+        "southlake-christian:routes.groups[0].rows[1].stops[1].time"
+      ],
+      "t": "7:08 a.m."
+    },
+    {
+      "text": "7:26 am",
+      "of": "ef5bde26",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[0].stops[3].time",
+        "southlake-christian:routes.groups[0].rows[3].stops[3].time"
+      ],
+      "t": "7:26 a.m."
+    },
+    {
+      "text": "What time do the morning buses reach school, and what time do they leave in the afternoon?",
+      "of": "250e72f6",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[0].question",
+        "southlake-christian:routes.groups[0].rows[1].question",
+        "southlake-christian:routes.groups[0].rows[2].question",
+        "southlake-christian:routes.groups[0].rows[3].question",
+        "southlake-christian:routes.groups[0].rows[4].question",
+        "southlake-christian:routes.groups[1].rows[0].question",
+        "southlake-christian:routes.groups[1].rows[1].question",
+        "southlake-christian:routes.groups[1].rows[2].question",
+        "southlake-christian:routes.groups[1].rows[3].question"
+      ],
+      "t": "সকালের বাসগুলো কখন স্কুলে পৌঁছায়, আর বিকেলে কখন ছাড়ে?"
+    },
+    {
+      "text": "White Route: Highway 73 / East Corridor",
+      "of": "fe47d5c2",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[1].name"
+      ],
+      "t": "White Route (সাদা): Highway 73 / East Corridor"
+    },
+    {
+      "text": "7:16 am",
+      "of": "819b9437",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[1].stops[2].time"
+      ],
+      "t": "7:16 a.m."
+    },
+    {
+      "text": "7:23 am",
+      "of": "f67fd81f",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[1].stops[3].time",
+        "southlake-christian:routes.groups[0].rows[4].stops[2].time"
+      ],
+      "t": "7:23 a.m."
+    },
+    {
+      "text": "Blue Route: Mountain Island / Hamptons / Birkdale",
+      "of": "7210e92e",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[2].name"
+      ],
+      "t": "Blue Route (নীল): Mountain Island / Hamptons / Birkdale"
+    },
+    {
+      "text": "Yellow Route: Business Hwy 16 / Hwy 73",
+      "of": "54b6b4c8",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[3].name"
+      ],
+      "t": "Yellow Route (হলুদ): Business Hwy 16 / Hwy 73"
+    },
+    {
+      "text": "7:07 am",
+      "of": "6c4743d1",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[3].stops[1].time",
+        "southlake-christian:routes.groups[0].rows[4].stops[0].time"
+      ],
+      "t": "7:07 a.m."
+    },
+    {
+      "text": "7:18 am",
+      "of": "491465a5",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[3].stops[2].time"
+      ],
+      "t": "7:18 a.m."
+    },
+    {
+      "text": "Green Route: Gilead Rd. / Beatties Ford",
+      "of": "befb6714",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[4].name"
+      ],
+      "t": "Green Route (সবুজ): Gilead Rd. / Beatties Ford"
+    },
+    {
+      "text": "7:13 am",
+      "of": "b385d2be",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[4].stops[1].time"
+      ],
+      "t": "7:13 a.m."
+    },
+    {
+      "text": "7:27 am",
+      "of": "fe92ab7b",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[4].stops[3].time"
+      ],
+      "t": "7:27 a.m."
+    },
+    {
+      "text": "Afternoon Drop-Off",
+      "of": "56e5d920",
+      "at": [
+        "southlake-christian:routes.groups[1].name"
+      ],
+      "t": "বিকেলে নামা"
+    },
+    {
+      "text": "Red Route",
+      "of": "de7ee519",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[0].name"
+      ],
+      "t": "Red Route (লাল)"
+    },
+    {
+      "text": "4:03 pm",
+      "of": "c2e3f291",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[0].stops[4].time"
+      ],
+      "t": "4:03 p.m."
+    },
+    {
+      "text": "White Route",
+      "of": "690362f3",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[1].name"
+      ],
+      "t": "White Route (সাদা)"
+    },
+    {
+      "text": "3:33 pm",
+      "of": "6e002f61",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[1].stops[1].time"
+      ],
+      "t": "3:33 p.m."
+    },
+    {
+      "text": "3:41 pm",
+      "of": "2efb609e",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[1].stops[2].time"
+      ],
+      "t": "3:41 p.m."
+    },
+    {
+      "text": "4:04 pm",
+      "of": "2b64cc7e",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[1].stops[4].time"
+      ],
+      "t": "4:04 p.m."
+    },
+    {
+      "text": "Blue Route",
+      "of": "305bbffc",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[2].name"
+      ],
+      "t": "Blue Route (নীল)"
+    },
+    {
+      "text": "3:29 pm",
+      "of": "cac27880",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[2].stops[1].time"
+      ],
+      "t": "3:29 p.m."
+    },
+    {
+      "text": "Yellow Route",
+      "of": "a422eff8",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[3].name"
+      ],
+      "t": "Yellow Route (হলুদ)"
+    },
+    {
+      "text": "3:28 pm",
+      "of": "13f7c81d",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[3].stops[1].time"
+      ],
+      "t": "3:28 p.m."
+    },
+    {
+      "text": "Green Route",
+      "of": "5f7c77b9",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].name"
+      ],
+      "t": "Green Route (সবুজ)"
+    },
+    {
+      "text": "3:26 pm",
+      "of": "ddae176f",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].stops[1].time"
+      ],
+      "t": "3:26 p.m."
+    },
+    {
+      "text": "3:32 pm",
+      "of": "3fb57e24",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].stops[2].time"
+      ],
+      "t": "3:32 p.m."
+    },
+    {
+      "text": "3:36 pm",
+      "of": "27c81f20",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].stops[3].time"
+      ],
+      "t": "3:36 p.m."
+    },
+    {
+      "text": "3:51 pm",
+      "of": "97e6eddd",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].stops[5].time"
+      ],
+      "t": "3:51 p.m."
+    },
+    {
+      "text": "3:56 pm",
+      "of": "304285d2",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].stops[6].time"
+      ],
+      "t": "3:56 p.m."
+    },
+    {
+      "text": "What time does the afternoon Green Route reach Foreleigh Rd / Wanton Way?",
+      "of": "f63fd0ea",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].question"
+      ],
+      "t": "বিকেলের Green Route Foreleigh Rd / Wanton Way-তে কখন পৌঁছায়?"
+    },
+    {
+      "text": "Morning times are pickups, and afternoon times are drop-offs. In the afternoon, the Raymer Funeral Home / CVS stop is at CVS, and the Walgreens / Jason’s Deli stop is at Jason’s Deli. The school marks Lowes Foods Parking Lot as morning only, and Pool House and Primrose Academy / Primrose School as afternoon only. The CVS on the Yellow Route is in Denver, and Raymer Funeral Home / CVS is in Huntersville. The school’s Transportation page gives the address of most stops.",
+      "of": "6c1afff1",
+      "at": [
+        "southlake-christian:routes.note"
+      ],
+      "t": "সকালের সময়গুলো বাসে ওঠার, আর বিকেলের সময়গুলো বাস থেকে নামার। বিকেলে Raymer Funeral Home / CVS স্টপটি CVS-এ, আর Walgreens / Jason’s Deli স্টপটি Jason’s Deli-তে। স্কুলের তালিকায় Lowes Foods Parking Lot শুধু সকালের স্টপ, আর Pool House ও Primrose Academy / Primrose School শুধু বিকেলের স্টপ। Yellow Route-এর CVS-টি Denver-এ, আর Raymer Funeral Home / CVS Huntersville-এ। স্কুলের Transportation পাতায় বেশির ভাগ স্টপের ঠিকানা দেওয়া আছে।"
+    },
+    {
+      "text": "A round trip costs $1,200 for 2026–27, and one way costs $900. A single day costs $20, when there is space.",
+      "of": "9ebcd64d",
+      "at": [
+        "southlake-christian:cost.headline"
+      ],
+      "t": "2026–27-এর জন্য যাওয়া-আসার খরচ $1,200, আর একমুখী $900। জায়গা থাকলে এক দিনের খরচ $20।"
+    },
+    {
+      "text": "Daily rate",
+      "of": "9efab828",
+      "at": [
+        "southlake-christian:cost.cells[2].title"
+      ],
+      "t": "দৈনিক হার"
+    },
+    {
+      "text": "For one day in 2026–27, round trip or one way. Daily service depends on space. To ask for it, email the Director of Transportation with your dates.",
+      "of": "347d9f70",
+      "at": [
+        "southlake-christian:cost.cells[2].text"
+      ],
+      "t": "2026–27-এ এক দিনের জন্য, যাওয়া-আসা বা একমুখী। দৈনিক সেবা পাওয়া জায়গা থাকার ওপর নির্ভর করে। এটি চাইলে আপনার তারিখগুলো জানিয়ে পরিবহন পরিচালককে ইমেইল করুন।"
+    },
+    {
+      "text": "Deposit for daily riders",
+      "of": "030bcaf8",
+      "at": [
+        "southlake-christian:cost.cells[3].title"
+      ],
+      "t": "দৈনিক যাত্রীদের জামানত"
+    },
+    {
+      "text": "Due in 2026–27 before a student is added to the daily bus list.",
+      "of": "fe2eb8f6",
+      "at": [
+        "southlake-christian:cost.cells[3].text"
+      ],
+      "t": "2026–27-এ দৈনিক বাসের তালিকায় শিক্ষার্থীর নাম যোগ করার আগে দিতে হয়।"
+    },
+    {
+      "text": "Round trip, monthly",
+      "of": "db1bca73",
+      "at": [
+        "southlake-christian:cost.cells[4].title"
+      ],
+      "t": "যাওয়া-আসা, মাসিক"
+    },
+    {
+      "text": "The school also lists a monthly round-trip price beside its 2026–27 fares. Ask whether it is a payment plan or the price of one month.",
+      "of": "ebd66a9f",
+      "at": [
+        "southlake-christian:cost.cells[4].text"
+      ],
+      "t": "2026–27-এর ভাড়ার পাশে স্কুল যাওয়া-আসার একটি মাসিক দামও দেয়। এটি কি কিস্তিতে টাকা দেওয়ার ব্যবস্থা, নাকি এক মাসের দাম, জিজ্ঞাসা করুন।"
+    },
+    {
+      "text": "The school does not mention a lower price for a brother or sister.",
+      "of": "258b5012",
+      "at": [
+        "southlake-christian:cost.cells[5].text"
+      ],
+      "t": "ভাই বা বোনের জন্য কম কোনো দামের কথা স্কুল বলে না।"
+    },
+    {
+      "text": "The Business Office adds the bus charge to your FACTS account, where the school bills families. For 2026–27, the school planned to add it at the end of August 2026. The charge matches the service you chose when you registered.",
+      "of": "5aab07eb",
+      "at": [
+        "southlake-christian:cost.cells[6].text"
+      ],
+      "t": "Business Office (প্রশাসনিক দপ্তর) বাসের খরচ আপনার FACTS অ্যাকাউন্টে যোগ করে, যেখানে স্কুল পরিবারগুলোর বিল করে। 2026–27-এর জন্য স্কুলের পরিকল্পনা ছিল আগস্ট 2026-এর শেষে এটি যোগ করার। নিবন্ধনের সময় আপনি যে সেবা বেছে নিয়েছেন, খরচ সেই অনুযায়ী।"
+    },
+    {
+      "text": "The school says it added three new buses and real-time bus tracking, and that its bus fees changed as a result.",
+      "of": "1d029738",
+      "at": [
+        "southlake-christian:cost.note"
+      ],
+      "t": "স্কুল বলে, তারা তিনটি নতুন বাস যোগ করেছে এবং বাস কোথায় আছে তা সঙ্গে সঙ্গে দেখার ব্যবস্থা চালু করেছে, আর এর ফলে বাসের ফি বদলেছে।"
+    },
+    {
+      "text": "Families register each student through BusRight. Registration for 2026–27 is closed, and the school’s pages do not say when it opens again.",
+      "of": "fe35b6ce",
+      "at": [
+        "southlake-christian:signup.headline"
+      ],
+      "t": "পরিবারগুলো প্রতিটি শিক্ষার্থীকে BusRight-এ নিবন্ধন করে। 2026–27-এর নিবন্ধন বন্ধ, আর আবার কখন শুরু হবে স্কুলের পাতাগুলো তা বলে না।"
+    },
+    {
+      "text": "CLOSED",
+      "of": "512954c5",
+      "at": [
+        "southlake-christian:signup.entries[0].chip.word"
+      ],
+      "t": "বন্ধ"
+    },
+    {
+      "text": "Registration for 2026–27",
+      "of": "db2d4c43",
+      "at": [
+        "southlake-christian:signup.entries[0].title"
+      ],
+      "t": "2026–27-এর নিবন্ধন"
+    },
+    {
+      "text": "Bus registration is closed for this school year. The school has not posted dates for next year.",
+      "of": "6d7c053f",
+      "at": [
+        "southlake-christian:signup.entries[0].text"
+      ],
+      "t": "এই শিক্ষাবর্ষের বাসের নিবন্ধন বন্ধ। আগামী বছরের তারিখ স্কুল এখনো প্রকাশ করেনি।"
+    },
+    {
+      "text": "EACH STUDENT",
+      "of": "806edf9b",
+      "at": [
+        "southlake-christian:signup.entries[1].chip.word"
+      ],
+      "t": "প্রত্যেক শিক্ষার্থী"
+    },
+    {
+      "text": "One registration per student",
+      "of": "49f9f3b0",
+      "at": [
+        "southlake-christian:signup.entries[1].title"
+      ],
+      "t": "প্রতি শিক্ষার্থীর একটি নিবন্ধন"
+    },
+    {
+      "text": "Each student must be registered on their own.",
+      "of": "eec6dd3a",
+      "at": [
+        "southlake-christian:signup.entries[1].text"
+      ],
+      "t": "প্রত্যেক শিক্ষার্থীর নিবন্ধন আলাদাভাবে করতে হয়।"
+    },
+    {
+      "text": "BOTH WAYS",
+      "of": "fea44fba",
+      "at": [
+        "southlake-christian:signup.entries[2].chip.word"
+      ],
+      "t": "দুই দিকই"
+    },
+    {
+      "text": "Choose a morning stop and an afternoon stop",
+      "of": "13c9c741",
+      "at": [
+        "southlake-christian:signup.entries[2].title"
+      ],
+      "t": "সকালের একটি ও বিকেলের একটি স্টপ বেছে নিন"
+    },
+    {
+      "text": "Choose both, even if your student rides one way. For the other direction, pick No Service Needed. The two stops may be on different routes.",
+      "of": "743b4b3d",
+      "at": [
+        "southlake-christian:signup.entries[2].text"
+      ],
+      "t": "আপনার সন্তান একমুখী গেলেও দুটিই বেছে নিন। অন্য দিকের জন্য No Service Needed (সেবার দরকার নেই) বেছে নিন। স্টপ দুটি আলাদা রুটের হতে পারে।"
+    },
+    {
+      "text": "TRACKING",
+      "of": "fb4df9fc",
+      "at": [
+        "southlake-christian:signup.entries[3].chip.word"
+      ],
+      "t": "বাসের অবস্থান"
+    },
+    {
+      "text": "Follow the bus in BusRight",
+      "of": "66c0dac8",
+      "at": [
+        "southlake-christian:signup.entries[3].title"
+      ],
+      "t": "BusRight-এ বাস কোথায় আছে দেখুন"
+    },
+    {
+      "text": "After you register, BusRight emails an invitation. It explains how to open your account and track your student’s bus in real time.",
+      "of": "d593eb6e",
+      "at": [
+        "southlake-christian:signup.entries[3].text"
+      ],
+      "t": "নিবন্ধনের পর BusRight ইমেইলে একটি আমন্ত্রণ পাঠায়। কীভাবে অ্যাকাউন্ট খুলবেন এবং আপনার সন্তানের বাস কোথায় আছে তা সঙ্গে সঙ্গে দেখবেন, সেখানে তা বোঝানো থাকে।"
+    },
+    {
+      "text": "Brelend Wiggins, Director of Transportation, bwiggins@southlakechristian.org.",
+      "of": "c26dfb2b",
+      "at": [
+        "southlake-christian:signup.entries[4].text"
+      ],
+      "t": "Brelend Wiggins, পরিবহন পরিচালক (Director of Transportation), bwiggins@southlakechristian.org."
+    },
+    {
+      "text": "When weather delays or closes school",
+      "of": "f9936267",
+      "at": [
+        "southlake-christian:signup.entries[5].title"
+      ],
+      "t": "আবহাওয়ার কারণে স্কুল দেরিতে খুললে বা বন্ধ থাকলে"
+    },
+    {
+      "text": "The school announces it by text alert, email, social media and its website. One thing it weighs is whether roads are safe for buses and cars.",
+      "of": "f5f91f8e",
+      "at": [
+        "southlake-christian:signup.entries[5].text"
+      ],
+      "t": "স্কুল টেক্সট মেসেজ, ইমেইল, সোশ্যাল মিডিয়া ও নিজের ওয়েবসাইটে তা জানায়। সিদ্ধান্তের সময় স্কুল যা যা বিবেচনা করে তার একটি হলো, রাস্তা বাস ও গাড়ির জন্য নিরাপদ কি না।"
+    },
+    {
+      "text": "School buildings open at 7:15 am, and school starts at 8:00 am. Dismissal is at 2:30, 2:45 or 3:10 pm, by grade. Students in grades 11–12 may drive.",
+      "of": "3d7c57dd",
+      "at": [
+        "southlake-christian:carpool.headline"
+      ],
+      "t": "স্কুলের ভবন খোলে 7:15 a.m.-এ, আর স্কুল শুরু হয় 8:00 a.m.-এ। শ্রেণিভেদে ছুটি হয় 2:30, 2:45 বা 3:10 p.m.-এ। 11–12 শ্রেণির শিক্ষার্থীরা গাড়ি চালিয়ে আসতে পারে।"
+    },
+    {
+      "text": "Buildings open",
+      "of": "11b510d6",
+      "at": [
+        "southlake-christian:carpool.cells[0].title"
+      ],
+      "t": "ভবন খোলে"
+    },
+    {
+      "text": "Students may not be dropped off before this time. School starts at 8:00 am in every grade.",
+      "of": "2309335a",
+      "at": [
+        "southlake-christian:carpool.cells[0].text"
+      ],
+      "t": "এই সময়ের আগে শিক্ষার্থীদের নামিয়ে দেওয়া যায় না। সব শ্রেণিতে স্কুল শুরু হয় 8:00 a.m.-এ।"
+    },
+    {
+      "text": "Morning drop-off, JK–grade 4",
+      "of": "9fbc3203",
+      "at": [
+        "southlake-christian:carpool.cells[1].title"
+      ],
+      "t": "সকালে পৌঁছে দেওয়া, JK থেকে 4 শ্রেণি"
+    },
+    {
+      "text": "Drop off at the Upper School main entrance, by the flagpole. Children wait in the gym. Later in the morning, drop-off moves to the covered entrance at Hampton Hall.",
+      "of": "89e31321",
+      "at": [
+        "southlake-christian:carpool.cells[1].text"
+      ],
+      "t": "Upper School-এর প্রধান প্রবেশপথে, পতাকাদণ্ডের পাশে নামিয়ে দিন। শিশুরা জিমনেসিয়ামে অপেক্ষা করে। সকালে আরও পরে নামানোর জায়গা সরে যায় Hampton Hall-এর ছাউনি দেওয়া প্রবেশপথে।"
+    },
+    {
+      "text": "Morning drop-off, grades 5–12",
+      "of": "9ce3822f",
+      "at": [
+        "southlake-christian:carpool.cells[2].title"
+      ],
+      "t": "সকালে পৌঁছে দেওয়া, 5–12 শ্রেণি"
+    },
+    {
+      "text": "Drop off at the Upper School main entrance. For grades 5–8, drop-off moves to the covered entrance at Hampton Hall after 7:50 am.",
+      "of": "337cea1d",
+      "at": [
+        "southlake-christian:carpool.cells[2].text"
+      ],
+      "t": "Upper School-এর প্রধান প্রবেশপথে নামিয়ে দিন। 5–8 শ্রেণির জন্য 7:50 a.m.-এর পরে নামানোর জায়গা সরে যায় Hampton Hall-এর ছাউনি দেওয়া প্রবেশপথে।"
+    },
+    {
+      "text": "White group, JK–grade 2",
+      "of": "27f26b1c",
+      "at": [
+        "southlake-christian:carpool.cells[3].title"
+      ],
+      "t": "সাদা দল (White), JK থেকে 2 শ্রেণি"
+    },
+    {
+      "text": "Dismissal for junior kindergarten through grade 2. The colors name grade groups, not bus routes.",
+      "of": "e237b56c",
+      "at": [
+        "southlake-christian:carpool.cells[3].text"
+      ],
+      "t": "Junior Kindergarten থেকে 2 শ্রেণি পর্যন্ত ছুটির সময়। এই রংগুলো শ্রেণির দলের নাম, বাস রুটের নয়।"
+    },
+    {
+      "text": "Gold group, grades 3–5",
+      "of": "1bcaa6a1",
+      "at": [
+        "southlake-christian:carpool.cells[4].title"
+      ],
+      "t": "সোনালি দল (Gold), 3–5 শ্রেণি"
+    },
+    {
+      "text": "2:45 pm",
+      "of": "12bb9075",
+      "at": [
+        "southlake-christian:carpool.cells[4].value"
+      ],
+      "t": "2:45 p.m."
+    },
+    {
+      "text": "Dismissal for grades 3–5.",
+      "of": "c958389c",
+      "at": [
+        "southlake-christian:carpool.cells[4].text"
+      ],
+      "t": "3–5 শ্রেণির ছুটির সময়।"
+    },
+    {
+      "text": "Blue group, grades 6–12",
+      "of": "dcd10cee",
+      "at": [
+        "southlake-christian:carpool.cells[5].title"
+      ],
+      "t": "নীল দল (Blue), 6–12 শ্রেণি"
+    },
+    {
+      "text": "Dismissal for grades 6–12.",
+      "of": "fec48d41",
+      "at": [
+        "southlake-christian:carpool.cells[5].text"
+      ],
+      "t": "6–12 শ্রেণির ছুটির সময়।"
+    },
+    {
+      "text": "Late Wait",
+      "of": "dc99d64a",
+      "at": [
+        "southlake-christian:carpool.cells[6].title"
+      ],
+      "t": "Late Wait (দেরি পর্যন্ত অপেক্ষা)"
+    },
+    {
+      "text": "In JK–grade 5, children who ride the bus, or who leave later with a parent or a sibling who drives, wait in their classrooms until they are dismissed. The school calls this Late Wait.",
+      "of": "3c539122",
+      "at": [
+        "southlake-christian:carpool.cells[6].text"
+      ],
+      "t": "JK থেকে 5 শ্রেণির যে শিশুরা বাসে যায়, অথবা পরে কোনো অভিভাবকের সঙ্গে বা গাড়ি চালানো ভাই বা বোনের সঙ্গে যায়, তারা ছুটি না দেওয়া পর্যন্ত নিজেদের শ্রেণিকক্ষে অপেক্ষা করে। স্কুল একে বলে Late Wait।"
+    },
+    {
+      "text": "Morning drop-off from Denver",
+      "of": "09140a00",
+      "at": [
+        "southlake-christian:carpool.cells[7].title"
+      ],
+      "t": "Denver থেকে এসে সকালে পৌঁছে দেওয়া"
+    },
+    {
+      "text": "In the morning, heading east on Highway 73, turn left into the first school entrance after the stadium, the Denver entrance. You may also turn left onto Hagers Ferry Road, then left into the third driveway, labeled Main Entrance. When you leave, you may not turn left onto Highway 73 from the Denver entrance.",
+      "of": "f241f711",
+      "at": [
+        "southlake-christian:carpool.cells[7].text"
+      ],
+      "t": "সকালে Highway 73 ধরে পূর্ব দিকে আসার সময় স্টেডিয়ামের পরে স্কুলের প্রথম প্রবেশপথে, অর্থাৎ Denver প্রবেশপথে, বাঁ দিকে মোড় নিন। আপনি বাঁ দিকে মোড় নিয়ে Hagers Ferry Road-এও উঠতে পারেন, তারপর বাঁ দিকে Main Entrance লেখা তৃতীয় ড্রাইভওয়েতে ঢুকুন। বের হওয়ার সময় Denver প্রবেশপথ থেকে বাঁ দিকে মোড় নিয়ে Highway 73-তে ওঠা যায় না।"
+    },
+    {
+      "text": "Coming from Huntersville",
+      "of": "2538bd9f",
+      "at": [
+        "southlake-christian:carpool.cells[8].title"
+      ],
+      "t": "Huntersville থেকে আসা"
+    },
+    {
+      "text": "Heading west on Highway 73, turn right onto Hagers Ferry Road. Then turn left into the third driveway, labeled Main Entrance, and line up around the Upper School. This is the way in for both drop-off and pickup.",
+      "of": "21955500",
+      "at": [
+        "southlake-christian:carpool.cells[8].text"
+      ],
+      "t": "Highway 73 ধরে পশ্চিম দিকে আসার সময় ডান দিকে মোড় নিয়ে Hagers Ferry Road-এ উঠুন। তারপর বাঁ দিকে Main Entrance লেখা তৃতীয় ড্রাইভওয়েতে ঢুকুন এবং Upper School-এর চারপাশের লাইনে দাঁড়ান। পৌঁছে দেওয়া ও নেওয়া, দুই সময়েই এই পথে ঢুকতে হয়।"
+    },
+    {
+      "text": "Denver pickup at 3:10 pm",
+      "of": "fa3e89c3",
+      "at": [
+        "southlake-christian:carpool.cells[9].title"
+      ],
+      "t": "3:10 p.m.-এ Denver প্রবেশপথ থেকে নেওয়া"
+    },
+    {
+      "text": "At the 3:10 pm dismissal only, Denver car riders are picked up at the Denver entrance. Take the same Hagers Ferry Road turn, then leave the line near the football field.",
+      "of": "493c1225",
+      "at": [
+        "southlake-christian:carpool.cells[9].text"
+      ],
+      "t": "শুধু 3:10 p.m.-এর ছুটিতে Denver-এর যে শিক্ষার্থীরা গাড়িতে ফেরে, তাদের Denver প্রবেশপথ থেকে নিতে হয়। Hagers Ferry Road-এ একই মোড় নিন, তারপর আমেরিকান ফুটবল মাঠের কাছে লাইন থেকে বেরিয়ে যান।"
+    },
+    {
+      "text": "Late pickup",
+      "of": "9750425b",
+      "at": [
+        "southlake-christian:carpool.cells[10].title"
+      ],
+      "t": "দেরিতে নিতে আসা"
+    },
+    {
+      "text": "JK–grade 6 students who are not picked up by this time go to After School Care. Students in grades 7–12 may wait in the pavilion.",
+      "of": "54f4299a",
+      "at": [
+        "southlake-christian:carpool.cells[10].text"
+      ],
+      "t": "JK থেকে 6 শ্রেণির যে শিক্ষার্থীদের এই সময়ের মধ্যে নেওয়া হয় না, তারা After School Care-এ যায়। 7–12 শ্রেণির শিক্ষার্থীরা প্যাভিলিয়নে অপেক্ষা করতে পারে।"
+    },
+    {
+      "text": "Early pickup",
+      "of": "da0aa688",
+      "at": [
+        "southlake-christian:carpool.cells[11].title"
+      ],
+      "t": "আগেভাগে নেওয়া"
+    },
+    {
+      "text": "2:20 pm",
+      "of": "3fa67416",
+      "at": [
+        "southlake-christian:carpool.cells[11].value"
+      ],
+      "t": "2:20 p.m."
+    },
+    {
+      "text": "The school asks parents not to request an early dismissal after this time, so it does not get in the way of the car line.",
+      "of": "6a69cf14",
+      "at": [
+        "southlake-christian:carpool.cells[11].text"
+      ],
+      "t": "স্কুল অভিভাবকদের এই সময়ের পরে আগেভাগে ছুটি না চাইতে বলে, যাতে গাড়ির লাইনে অসুবিধা না হয়।"
+    },
+    {
+      "text": "Students in grades 11–12 may drive and park on campus. Each needs a valid North Carolina driver’s license, car insurance, a completed parking application and a parent’s permission on file.",
+      "of": "e7d2dadc",
+      "at": [
+        "southlake-christian:carpool.cells[12].text"
+      ],
+      "t": "11–12 শ্রেণির শিক্ষার্থীরা গাড়ি চালিয়ে এসে ক্যাম্পাসে পার্ক করতে পারে। প্রত্যেকের লাগে North Carolina-র গাড়ি চালানোর বৈধ লাইসেন্স, গাড়ির বিমা, পূরণ করা পার্কিংয়ের আবেদনপত্র এবং স্কুলে জমা থাকা অভিভাবকের অনুমতি।"
+    },
+    {
+      "text": "Student parking rules",
+      "of": "cea0d047",
+      "at": [
+        "southlake-christian:carpool.cells[13].title"
+      ],
+      "t": "শিক্ষার্থীদের পার্কিংয়ের নিয়ম"
+    },
+    {
+      "text": "Students park only in their assigned spaces. They need the office’s permission to go to their cars during school hours. Breaking a rule may cost a week of parking, and repeated violations may end it for good.",
+      "of": "a8233af2",
+      "at": [
+        "southlake-christian:carpool.cells[13].text"
+      ],
+      "t": "শিক্ষার্থীরা শুধু নিজেদের নির্ধারিত জায়গায় পার্ক করে। স্কুল চলাকালে গাড়ির কাছে যেতে অফিসের অনুমতি লাগে। নিয়ম ভাঙলে এক সপ্তাহের জন্য পার্কিং বন্ধ হতে পারে, আর বারবার ভাঙলে চিরতরে বন্ধ হতে পারে।"
+    },
+    {
+      "text": "The handbook asks for a parking application. It does not mention a fee.",
+      "of": "e8be6c86",
+      "at": [
+        "southlake-christian:carpool.cells[14].text"
+      ],
+      "t": "হ্যান্ডবুক পার্কিংয়ের আবেদনপত্র চায়। কোনো ফির কথা এতে নেই।"
+    },
+    {
+      "text": "Do not park in the car line to pick up children. Drivers may not use cell phones while driving on campus. Visitors park in visitor spaces and check in at the building they are visiting.",
+      "of": "eaf6c910",
+      "at": [
+        "southlake-christian:carpool.cells[15].text"
+      ],
+      "t": "শিশুদের নিতে গাড়ির লাইনে গাড়ি পার্ক করবেন না। ক্যাম্পাসে গাড়ি চালানোর সময় চালকেরা মোবাইল ফোন ব্যবহার করতে পারেন না। দর্শনার্থীরা দর্শনার্থীদের জায়গায় পার্ক করেন এবং যে ভবনে যাচ্ছেন সেখানে নিজেদের আসার কথা জানান।"
+    },
+    {
+      "text": "Is a round trip $1,200 for 2026–27, as the Transportation page says? The Tuition and Fees page lists Bus Service at $0 to $1,100.",
+      "of": "722700ce",
+      "at": [
+        "southlake-christian:ask.questions[0]"
+      ],
+      "t": "2026–27-এ যাওয়া-আসার খরচ কি $1,200, যেমনটা Transportation পাতা বলে? Tuition and Fees পাতায় Bus Service-এর খরচ দেওয়া আছে $0 থেকে $1,100।"
+    },
+    {
+      "text": "What is the $90 monthly round-trip price? Is it a way to pay the yearly fare, or the price of one month?",
+      "of": "7a8765b6",
+      "at": [
+        "southlake-christian:ask.questions[1]"
+      ],
+      "t": "যাওয়া-আসার $90 মাসিক দামটি কী? এটি কি বছরের ভাড়া দেওয়ার একটি উপায়, নাকি এক মাসের দাম?"
+    },
+    {
+      "text": "When does bus registration open for next year? Is there a deadline, or a waitlist when a bus is full?",
+      "of": "3beb4b92",
+      "at": [
+        "southlake-christian:ask.questions[2]"
+      ],
+      "t": "আগামী বছরের জন্য বাসের নিবন্ধন কখন শুরু হয়? কোনো শেষ তারিখ আছে কি, বা বাস ভরে গেলে অপেক্ষমাণ তালিকা আছে কি?"
+    },
+    {
+      "text": "Is there a late bus for students who stay after school for sports or activities?",
+      "of": "a5832cab",
+      "at": [
+        "southlake-christian:ask.questions[3]"
+      ],
+      "t": "যে শিক্ষার্থীরা খেলাধুলা বা কার্যক্রমের জন্য স্কুলের পরে থাকে, তাদের জন্য কি দেরির কোনো বাস আছে?"
+    },
+    {
+      "text": "When does JK–grade 4 drop-off move to Hampton Hall? The handbook says after 7:40 am, and the New Family Guide says after 7:30 am.",
+      "of": "f38a01c3",
+      "at": [
+        "southlake-christian:ask.questions[4]"
+      ],
+      "t": "JK থেকে 4 শ্রেণির শিশুদের নামানোর জায়গা কখন Hampton Hall-এ সরে যায়? হ্যান্ডবুক বলে 7:40 a.m.-এর পরে, আর New Family Guide বলে 7:30 a.m.-এর পরে।"
+    },
+    {
+      "text": "Which way should Denver families come in for the 2:30 pm and 2:45 pm dismissals?",
+      "of": "de7b556d",
+      "at": [
+        "southlake-christian:ask.questions[5]"
+      ],
+      "t": "2:30 p.m. ও 2:45 p.m.-এর ছুটিতে Denver-এর পরিবারগুলো কোন পথে ঢুকবে?"
+    },
+    {
+      "text": "When may students in grades 6–12 arrive? The handbook says buildings open to all students at 7:15 am, but the Lower School page lists 7:45 to 8:00 am for grades 6–12.",
+      "of": "bf4545a2",
+      "at": [
+        "southlake-christian:ask.questions[6]"
+      ],
+      "t": "6–12 শ্রেণির শিক্ষার্থীরা কখন আসতে পারে? হ্যান্ডবুক বলে সব শিক্ষার্থীর জন্য ভবন খোলে 7:15 a.m.-এ, কিন্তু Lower School-এর পাতায় 6–12 শ্রেণির জন্য দেওয়া আছে 7:45 থেকে 8:00 a.m."
+    },
+    {
+      "text": "Where exactly does the Green Route stop at Discovery Place Kids and in the Beckett neighborhood?",
+      "of": "3b8eb5d7",
+      "at": [
+        "southlake-christian:ask.questions[7]"
+      ],
+      "t": "Green Route Discovery Place Kids-এ ও Beckett পাড়ায় ঠিক কোথায় থামে?"
+    },
+    {
+      "text": "In the morning, do riders wait at Raymer Funeral Home or at CVS, and at Walgreens or at Jason’s Deli?",
+      "of": "87a8a193",
+      "at": [
+        "southlake-christian:ask.questions[8]"
+      ],
+      "t": "সকালে যাত্রীরা কি Raymer Funeral Home-এ অপেক্ষা করে, নাকি CVS-এ? আর Walgreens-এ, নাকি Jason’s Deli-তে?"
+    },
+    {
+      "text": "Where do buses load and unload on campus, and who walks younger children to them?",
+      "of": "7899461c",
+      "at": [
+        "southlake-christian:ask.questions[9]"
+      ],
+      "t": "ক্যাম্পাসে শিক্ষার্থীরা কোথায় বাসে ওঠে ও নামে, আর ছোট শিশুদের কে হাঁটিয়ে সেখানে নিয়ে যায়?"
+    },
+    {
+      "text": "Do the buses run on early-dismissal days, and at what times?",
+      "of": "5460039e",
+      "at": [
+        "southlake-christian:ask.questions[10]"
+      ],
+      "t": "আগে ছুটির দিনে কি বাস চলে, আর চললে কখন?"
+    },
+    {
+      "text": "Can financial aid help with the bus fare? Is there a refund if a student stops riding, and is the $200 daily-rider deposit returned?",
+      "of": "449bb985",
+      "at": [
+        "southlake-christian:ask.questions[11]"
+      ],
+      "t": "বাসের ভাড়া দিতে কি আর্থিক সহায়তা পাওয়া যায়? শিক্ষার্থী বাসে যাওয়া বন্ধ করলে কি টাকা ফেরত পাওয়া যায়, আর দৈনিক যাত্রীর $200 জামানত কি ফেরত দেওয়া হয়?"
+    },
+    {
+      "text": "What rules do riders follow on the bus?",
+      "of": "06d354ce",
+      "at": [
+        "southlake-christian:ask.questions[12]"
+      ],
+      "t": "বাসে যাত্রীদের কী কী নিয়ম মেনে চলতে হয়?"
+    },
+    {
+      "text": "December 27, 2026",
+      "of": "31e9a27f",
+      "at": [
+        "southlake-christian:ask.asOf"
+      ],
+      "t": "27 ডিসেম্বর 2026"
     }
   ]
 }

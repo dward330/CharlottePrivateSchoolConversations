@@ -4986,3 +4986,21 @@ put back. Fill only entries that are blank at `HEAD`.
 
 **Soft spots for a native reviewer:** "public head and representative", "substitutionary", "convicts men of sin" and "sanctification" in the statement;
 "biblical stewardship"; "Sought in hiring"; "Worship Leader"; and "juniors" (te *మూడో సంవత్సరం*, hi *तीसरे वर्ष*, ht *twazyèm ane Upper School*).
+
+## SouthLake Christian Academy, Transportation & Carpool (`transportsouthlake`) — Phase 2, 2026-12-28
+
+116 distinct new strings per locale. No existing translation changed and no chrome key was added.
+
+**Bus route names stay in English, with the color beside them** in the ten route rows: es `Red Route (roja)`, hi `Red Route (लाल)`. A parent
+matches the name to the school's schedule and BusRight. Sentences use the English name; fr and it repeat the color there.
+
+**The White, Gold and Blue dismissal groups are the other way round** (es *Grupo blanco (White)*), because they are grade groups, not buses.
+
+**Kept as published in every locale:** every stop and road, Hampton Hall, `BusRight`, `FACTS`, `After School Care`, and, with a gloss, `Late Wait`,
+`No Service Needed` and `Main Entrance`.
+
+**The $90 monthly price** keeps the English's open question: a payment plan, or one month's price. "Deposit" uses the locale's shipped word,
+which does not say whether it is returned; Ask the School asks.
+
+**Soft spots for a native reviewer:** the driving directions from Denver and Huntersville; "Late Wait" (it must not read as "is delayed"); the CLOSED
+chip (fr *CLOSES*, it *CHIUSE*, agreeing with "registrations"); "Denver pickup", which is the Denver entrance, not the town.

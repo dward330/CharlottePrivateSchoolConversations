@@ -141,7 +141,10 @@
         "charlotte-catholic:routes.groups[0].rows[0].stops[1].time",
         "charlotte-catholic:carpool.cells[2].value",
         "charlotte-country-day:routes.groups[0].rows[4].stops[1].time",
-        "gaston-day:routes.groups[0].rows[0].stops[0].time"
+        "gaston-day:routes.groups[0].rows[0].stops[0].time",
+        "southlake-christian:routes.groups[0].rows[0].stops[0].time",
+        "southlake-christian:routes.groups[0].rows[2].stops[0].time",
+        "southlake-christian:routes.groups[0].rows[3].stops[0].time"
       ],
       "t": "7:00 a.m."
     },
@@ -154,7 +157,8 @@
         "charlotte-catholic:routes.groups[1].rows[1].stops[2].time",
         "charlotte-catholic:routes.groups[1].rows[6].stops[4].time",
         "charlotte-country-day:routes.groups[1].rows[3].stops[2].time",
-        "charlotte-country-day:routes.groups[1].rows[4].stops[2].time"
+        "charlotte-country-day:routes.groups[1].rows[4].stops[2].time",
+        "southlake-christian:routes.groups[1].rows[1].stops[3].time"
       ],
       "t": "3:50 p.m."
     },
@@ -195,7 +199,9 @@
         "charlotte-catholic:routes.groups[1].rows[3].stops[1].time",
         "charlotte-catholic:routes.groups[1].rows[6].stops[3].time",
         "charlotte-country-day:routes.groups[1].rows[0].stops[3].time",
-        "gaston-day:routes.groups[1].rows[1].stops[1].time"
+        "gaston-day:routes.groups[1].rows[1].stops[1].time",
+        "southlake-christian:routes.groups[1].rows[0].stops[2].time",
+        "southlake-christian:routes.groups[1].rows[3].stops[2].time"
       ],
       "t": "3:40 p.m."
     },
@@ -218,7 +224,9 @@
         "charlotte-catholic:routes.groups[0].rows[8].stops[3].time",
         "charlotte-country-day:routes.groups[0].rows[5].stops[0].time",
         "gaston-day:routes.groups[0].rows[1].stops[2].time",
-        "gaston-day:routes.groups[0].rows[2].stops[2].time"
+        "gaston-day:routes.groups[0].rows[2].stops[2].time",
+        "southlake-christian:stats[2].value",
+        "southlake-christian:carpool.cells[0].value"
       ],
       "t": "7:15 a.m."
     },
@@ -228,7 +236,8 @@
       "at": [
         "providence-day:routes.pickups.rows[3].dropoffs[0]",
         "providence-day:routes.pickups.rows[4].dropoffs[0]",
-        "charlotte-catholic:routes.groups[1].rows[5].stops[1].time"
+        "charlotte-catholic:routes.groups[1].rows[5].stops[1].time",
+        "southlake-christian:routes.groups[1].rows[2].stops[2].time"
       ],
       "t": "3:35 p.m."
     },
@@ -259,7 +268,8 @@
         "charlotte-country-day:routes.groups[0].rows[0].stops[0].time",
         "charlotte-country-day:routes.groups[0].rows[1].stops[1].time",
         "charlotte-country-day:routes.groups[0].rows[4].stops[2].time",
-        "charlotte-country-day:late.entries[0].chip.when"
+        "charlotte-country-day:late.entries[0].chip.when",
+        "southlake-christian:routes.groups[0].rows[0].stops[2].time"
       ],
       "t": "7:20 a.m."
     },
@@ -276,7 +286,8 @@
         "charlotte-country-day:routes.groups[1].rows[3].stops[1].time",
         "charlotte-country-day:routes.groups[1].rows[4].stops[1].time",
         "charlotte-country-day:routes.groups[1].rows[5].stops[1].time",
-        "charlotte-country-day:carpool.cells[6].value"
+        "charlotte-country-day:carpool.cells[6].value",
+        "southlake-christian:routes.groups[1].rows[0].stops[1].time"
       ],
       "t": "3:30 p.m."
     },
@@ -325,7 +336,8 @@
         "charlotte-latin:routes.departures.groups[0].rows[11].mornings[0].time",
         "charlotte-latin:routes.departures.groups[0].rows[12].mornings[0].time",
         "charlotte-country-day:routes.groups[0].rows[2].stops[1].time",
-        "charlotte-country-day:routes.groups[0].rows[3].stops[0].time"
+        "charlotte-country-day:routes.groups[0].rows[3].stops[0].time",
+        "southlake-christian:routes.groups[0].rows[2].stops[1].time"
       ],
       "t": "7:25 a.m."
     },
@@ -712,7 +724,8 @@
         "charlotte-latin:signup.entries[6].chip.word",
         "charlotte-country-day:signup.entries[5].chip.word",
         "cannon:signup.entries[5].chip.word",
-        "gaston-day:signup.entries[1].chip.word"
+        "gaston-day:signup.entries[1].chip.word",
+        "southlake-christian:signup.entries[4].chip.word"
       ],
       "t": "CONTACTO"
     },
@@ -724,7 +737,8 @@
         "charlotte-latin:signup.entries[6].title",
         "charlotte-country-day:signup.entries[5].title",
         "cannon:signup.entries[5].title",
-        "gaston-day:signup.entries[1].title"
+        "gaston-day:signup.entries[1].title",
+        "southlake-christian:signup.entries[4].title"
       ],
       "t": "A quién preguntar por el autobús"
     },
@@ -868,7 +882,9 @@
       "of": "019c092c",
       "at": [
         "providence-day:carpool.cells[5].value",
-        "charlotte-latin:carpool.cells[5].value"
+        "charlotte-latin:carpool.cells[5].value",
+        "southlake-christian:stats[3].value",
+        "southlake-christian:carpool.cells[5].value"
       ],
       "t": "3:10 p.m."
     },
@@ -913,7 +929,8 @@
         "charlotte-latin:carpool.cells[11].title",
         "charlotte-country-day:carpool.cells[9].title",
         "cannon:carpool.cells[9].title",
-        "gaston-day:carpool.cells[9].title"
+        "gaston-day:carpool.cells[9].title",
+        "southlake-christian:carpool.cells[12].title"
       ],
       "t": "Estudiantes que conducen"
     },
@@ -952,7 +969,8 @@
         "charlotte-catholic:ask.headline",
         "charlotte-country-day:ask.headline",
         "cannon:ask.headline",
-        "gaston-day:ask.headline"
+        "gaston-day:ask.headline",
+        "southlake-christian:ask.headline"
       ],
       "t": "Buenas preguntas para llevar a una visita o a una llamada con admisiones."
     },
@@ -1320,7 +1338,8 @@
       "of": "7ea0552e",
       "at": [
         "charlotte-latin:cost.cells[0].title",
-        "gaston-day:cost.cells[0].title"
+        "gaston-day:cost.cells[0].title",
+        "southlake-christian:cost.cells[0].title"
       ],
       "t": "Ida y vuelta"
     },
@@ -1337,7 +1356,8 @@
       "of": "e84abc9c",
       "at": [
         "charlotte-latin:cost.cells[1].title",
-        "gaston-day:cost.cells[1].title"
+        "gaston-day:cost.cells[1].title",
+        "southlake-christian:cost.cells[1].title"
       ],
       "t": "Solo ida"
     },
@@ -2087,7 +2107,8 @@
         "gaston-day:routes.groups[1].rows[0].stops[0].time",
         "gaston-day:routes.groups[1].rows[1].stops[0].time",
         "gaston-day:routes.groups[1].rows[2].stops[0].time",
-        "gaston-day:late.entries[0].chip.when"
+        "gaston-day:late.entries[0].chip.when",
+        "southlake-christian:carpool.cells[10].value"
       ],
       "t": "3:25 p.m."
     },
@@ -2186,7 +2207,8 @@
         "charlotte-catholic:routes.groups[0].rows[5].stops[2].time",
         "charlotte-catholic:routes.groups[0].rows[7].stops[2].time",
         "charlotte-catholic:routes.groups[0].rows[8].stops[2].time",
-        "gaston-day:routes.groups[0].rows[2].stops[1].time"
+        "gaston-day:routes.groups[0].rows[2].stops[1].time",
+        "southlake-christian:routes.groups[0].rows[1].stops[0].time"
       ],
       "t": "6:55 a.m."
     },
@@ -2358,7 +2380,9 @@
         "charlotte-catholic:routes.groups[1].rows[3].stops[2].time",
         "charlotte-catholic:routes.groups[1].rows[8].stops[3].time",
         "charlotte-catholic:carpool.cells[3].value",
-        "gaston-day:routes.groups[1].rows[2].stops[2].time"
+        "gaston-day:routes.groups[1].rows[2].stops[2].time",
+        "southlake-christian:routes.groups[1].rows[0].stops[3].time",
+        "southlake-christian:routes.groups[1].rows[3].stops[4].time"
       ],
       "t": "4:00 p.m."
     },
@@ -2374,7 +2398,8 @@
       "text": "3:52 pm",
       "of": "3855592e",
       "at": [
-        "charlotte-catholic:routes.groups[1].rows[5].stops[3].time"
+        "charlotte-catholic:routes.groups[1].rows[5].stops[3].time",
+        "southlake-christian:routes.groups[1].rows[3].stops[3].time"
       ],
       "t": "3:52 p.m."
     },
@@ -2405,7 +2430,8 @@
       "at": [
         "charlotte-catholic:routes.groups[1].rows[7].stops[2].time",
         "charlotte-country-day:routes.groups[1].rows[1].stops[3].time",
-        "gaston-day:routes.groups[1].rows[0].stops[1].time"
+        "gaston-day:routes.groups[1].rows[0].stops[1].time",
+        "southlake-christian:routes.groups[1].rows[2].stops[3].time"
       ],
       "t": "3:55 p.m."
     },
@@ -2566,7 +2592,8 @@
       "text": "How it is billed",
       "of": "4bc940ee",
       "at": [
-        "charlotte-catholic:cost.cells[7].title"
+        "charlotte-catholic:cost.cells[7].title",
+        "southlake-christian:cost.cells[6].title"
       ],
       "t": "Cómo se cobra"
     },
@@ -2827,7 +2854,8 @@
         "charlotte-catholic:carpool.cells[0].value",
         "charlotte-country-day:routes.groups[0].rows[1].stops[2].time",
         "charlotte-country-day:routes.groups[0].rows[4].stops[3].time",
-        "gaston-day:routes.groups[0].rows[1].stops[3].time"
+        "gaston-day:routes.groups[0].rows[1].stops[3].time",
+        "southlake-christian:routes.groups[0].rows[2].stops[2].time"
       ],
       "t": "7:35 a.m."
     },
@@ -3386,7 +3414,8 @@
       "of": "66bdb206",
       "at": [
         "charlotte-country-day:cost.cells[3].title",
-        "gaston-day:cost.cells[5].title"
+        "gaston-day:cost.cells[5].title",
+        "southlake-christian:cost.cells[5].title"
       ],
       "t": "Un segundo hijo"
     },
@@ -3403,7 +3432,8 @@
       "of": "8e640d5c",
       "at": [
         "charlotte-country-day:cost.cells[3].question",
-        "gaston-day:cost.cells[5].question"
+        "gaston-day:cost.cells[5].question",
+        "southlake-christian:cost.cells[5].question"
       ],
       "t": "¿Hay una tarifa de autobús más baja para un segundo hijo?"
     },
@@ -3612,7 +3642,8 @@
       "of": "902f1f71",
       "at": [
         "charlotte-country-day:signup.entries[4].chip.word",
-        "gaston-day:signup.entries[5].chip.word"
+        "gaston-day:signup.entries[5].chip.word",
+        "southlake-christian:signup.entries[5].chip.word"
       ],
       "t": "RETRASOS"
     },
@@ -4433,7 +4464,8 @@
       "text": "2:30 pm",
       "of": "4174f8f9",
       "at": [
-        "cannon:carpool.cells[3].value"
+        "cannon:carpool.cells[3].value",
+        "southlake-christian:carpool.cells[3].value"
       ],
       "t": "2:30 p.m."
     },
@@ -4697,7 +4729,8 @@
       "text": "school starts at 8:00 am in every grade",
       "of": "34b94522",
       "at": [
-        "gaston-day:stats[3].note"
+        "gaston-day:stats[3].note",
+        "southlake-christian:stats[2].note"
       ],
       "t": "las clases empiezan a las 8:00 a.m. en todos los grados"
     },
@@ -4764,7 +4797,8 @@
       "text": "Morning and afternoon rides in 2026–27.",
       "of": "842c3b8a",
       "at": [
-        "gaston-day:cost.cells[0].text"
+        "gaston-day:cost.cells[0].text",
+        "southlake-christian:cost.cells[0].text"
       ],
       "t": "Viajes de mañana y de tarde en 2026–27."
     },
@@ -4772,7 +4806,8 @@
       "text": "Morning or afternoon rides in 2026–27.",
       "of": "3dfec3f8",
       "at": [
-        "gaston-day:cost.cells[1].text"
+        "gaston-day:cost.cells[1].text",
+        "southlake-christian:cost.cells[1].text"
       ],
       "t": "Viajes de mañana o de tarde en 2026–27."
     },
@@ -5157,7 +5192,8 @@
       "text": "Student parking fee",
       "of": "9348c7e0",
       "at": [
-        "gaston-day:carpool.cells[10].title"
+        "gaston-day:carpool.cells[10].title",
+        "southlake-christian:carpool.cells[14].title"
       ],
       "t": "Tarifa de estacionamiento para estudiantes"
     },
@@ -5173,7 +5209,8 @@
       "text": "Does a student parking space cost anything?",
       "of": "f73a7d60",
       "at": [
-        "gaston-day:carpool.cells[10].question"
+        "gaston-day:carpool.cells[10].question",
+        "southlake-christian:carpool.cells[14].question"
       ],
       "t": "¿Tiene algún costo el lugar de estacionamiento para estudiantes?"
     },
@@ -5181,7 +5218,8 @@
       "text": "On campus",
       "of": "340e0c81",
       "at": [
-        "gaston-day:carpool.cells[11].title"
+        "gaston-day:carpool.cells[11].title",
+        "southlake-christian:carpool.cells[15].title"
       ],
       "t": "En el campus"
     },
@@ -5280,6 +5318,946 @@
         "gaston-day:ask.questions[11]"
       ],
       "t": "¿Dónde recogemos a los niños del cuidado después de clases? Su sitio web dice que en la fila de carpool frente a la escuela, y las hojas informativas del cuidado de este año dicen que en el patio de juegos de Lower School."
+    },
+    {
+      "text": "Getting to school at SouthLake Christian: five buses, each named for a color, pick up in Huntersville, Cornelius, Davidson, Mooresville, Denver, Terrell and Charlotte. Any student may ride, from junior kindergarten (JK) through grade 12.",
+      "of": "b75d208f",
+      "at": [
+        "southlake-christian:lead.strong"
+      ],
+      "t": "Cómo se llega a SouthLake Christian: cinco autobuses, cada uno con nombre de color, recogen en Huntersville, Cornelius, Davidson, Mooresville, Denver, Terrell y Charlotte. Cualquier estudiante puede viajar, desde junior kindergarten (JK) hasta el grado 12."
+    },
+    {
+      "text": "Families register each student through BusRight, the school’s bus-tracking service. Registration for 2026–27 is closed, and the school’s pages do not say when it opens for next year.",
+      "of": "a7673117",
+      "at": [
+        "southlake-christian:lead.muted"
+      ],
+      "t": "Las familias inscriben a cada estudiante en BusRight, el servicio que usa la escuela para seguir los autobuses. La inscripción para 2026–27 está cerrada, y las páginas de la escuela no dicen cuándo se abre para el próximo año."
+    },
+    {
+      "text": "buses, each named for a color",
+      "of": "e0d37e9a",
+      "at": [
+        "southlake-christian:stats[0].label"
+      ],
+      "t": "autobuses, cada uno con nombre de color"
+    },
+    {
+      "text": "each with a morning and an afternoon run",
+      "of": "53f1699c",
+      "at": [
+        "southlake-christian:stats[0].note"
+      ],
+      "t": "cada uno con un viaje por la mañana y otro por la tarde"
+    },
+    {
+      "text": "round-trip bus fare",
+      "of": "80154695",
+      "at": [
+        "southlake-christian:stats[1].label"
+      ],
+      "t": "tarifa de autobús de ida y vuelta"
+    },
+    {
+      "text": "for 2026–27, one price for every stop; one way is $900",
+      "of": "45434cdc",
+      "at": [
+        "southlake-christian:stats[1].note"
+      ],
+      "t": "para 2026–27, un solo precio para todas las paradas; solo ida cuesta $900"
+    },
+    {
+      "text": "when school buildings open",
+      "of": "ab5aa70e",
+      "at": [
+        "southlake-christian:stats[2].label"
+      ],
+      "t": "hora en que abren los edificios de la escuela"
+    },
+    {
+      "text": "dismissal for grades 6–12",
+      "of": "9e45e915",
+      "at": [
+        "southlake-christian:stats[3].label"
+      ],
+      "t": "salida de los grados 6–12"
+    },
+    {
+      "text": "JK–grade 2 at 2:30 pm, and grades 3–5 at 2:45 pm",
+      "of": "a25af808",
+      "at": [
+        "southlake-christian:stats[3].note"
+      ],
+      "t": "de JK al grado 2 a las 2:30 p.m., y los grados 3–5 a las 2:45 p.m."
+    },
+    {
+      "text": "5 buses, each named for a color, run every morning and afternoon. Every stop but one has a time. The school does not say when the buses reach campus or leave it.",
+      "of": "81c12254",
+      "at": [
+        "southlake-christian:routes.headline"
+      ],
+      "t": "5 autobuses, cada uno con nombre de color, circulan todas las mañanas y todas las tardes. Todas las paradas menos una tienen hora. La escuela no dice a qué hora llegan los autobuses al campus ni a qué hora salen de él."
+    },
+    {
+      "text": "Morning Pick-Up",
+      "of": "56645832",
+      "at": [
+        "southlake-christian:routes.groups[0].name"
+      ],
+      "t": "Recogida de la mañana"
+    },
+    {
+      "text": "Red Route: Lake Norman / Cornelius",
+      "of": "995c9e5a",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[0].name"
+      ],
+      "t": "Red Route (roja): Lake Norman / Cornelius"
+    },
+    {
+      "text": "7:08 am",
+      "of": "74789216",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[0].stops[1].time",
+        "southlake-christian:routes.groups[0].rows[1].stops[1].time"
+      ],
+      "t": "7:08 a.m."
+    },
+    {
+      "text": "7:26 am",
+      "of": "ef5bde26",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[0].stops[3].time",
+        "southlake-christian:routes.groups[0].rows[3].stops[3].time"
+      ],
+      "t": "7:26 a.m."
+    },
+    {
+      "text": "What time do the morning buses reach school, and what time do they leave in the afternoon?",
+      "of": "250e72f6",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[0].question",
+        "southlake-christian:routes.groups[0].rows[1].question",
+        "southlake-christian:routes.groups[0].rows[2].question",
+        "southlake-christian:routes.groups[0].rows[3].question",
+        "southlake-christian:routes.groups[0].rows[4].question",
+        "southlake-christian:routes.groups[1].rows[0].question",
+        "southlake-christian:routes.groups[1].rows[1].question",
+        "southlake-christian:routes.groups[1].rows[2].question",
+        "southlake-christian:routes.groups[1].rows[3].question"
+      ],
+      "t": "¿A qué hora llegan los autobuses a la escuela por la mañana, y a qué hora salen por la tarde?"
+    },
+    {
+      "text": "White Route: Highway 73 / East Corridor",
+      "of": "fe47d5c2",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[1].name"
+      ],
+      "t": "White Route (blanca): Highway 73 / East Corridor"
+    },
+    {
+      "text": "7:16 am",
+      "of": "819b9437",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[1].stops[2].time"
+      ],
+      "t": "7:16 a.m."
+    },
+    {
+      "text": "7:23 am",
+      "of": "f67fd81f",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[1].stops[3].time",
+        "southlake-christian:routes.groups[0].rows[4].stops[2].time"
+      ],
+      "t": "7:23 a.m."
+    },
+    {
+      "text": "Blue Route: Mountain Island / Hamptons / Birkdale",
+      "of": "7210e92e",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[2].name"
+      ],
+      "t": "Blue Route (azul): Mountain Island / Hamptons / Birkdale"
+    },
+    {
+      "text": "Yellow Route: Business Hwy 16 / Hwy 73",
+      "of": "54b6b4c8",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[3].name"
+      ],
+      "t": "Yellow Route (amarilla): Business Hwy 16 / Hwy 73"
+    },
+    {
+      "text": "7:07 am",
+      "of": "6c4743d1",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[3].stops[1].time",
+        "southlake-christian:routes.groups[0].rows[4].stops[0].time"
+      ],
+      "t": "7:07 a.m."
+    },
+    {
+      "text": "7:18 am",
+      "of": "491465a5",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[3].stops[2].time"
+      ],
+      "t": "7:18 a.m."
+    },
+    {
+      "text": "Green Route: Gilead Rd. / Beatties Ford",
+      "of": "befb6714",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[4].name"
+      ],
+      "t": "Green Route (verde): Gilead Rd. / Beatties Ford"
+    },
+    {
+      "text": "7:13 am",
+      "of": "b385d2be",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[4].stops[1].time"
+      ],
+      "t": "7:13 a.m."
+    },
+    {
+      "text": "7:27 am",
+      "of": "fe92ab7b",
+      "at": [
+        "southlake-christian:routes.groups[0].rows[4].stops[3].time"
+      ],
+      "t": "7:27 a.m."
+    },
+    {
+      "text": "Afternoon Drop-Off",
+      "of": "56e5d920",
+      "at": [
+        "southlake-christian:routes.groups[1].name"
+      ],
+      "t": "Regreso de la tarde"
+    },
+    {
+      "text": "Red Route",
+      "of": "de7ee519",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[0].name"
+      ],
+      "t": "Red Route (roja)"
+    },
+    {
+      "text": "4:03 pm",
+      "of": "c2e3f291",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[0].stops[4].time"
+      ],
+      "t": "4:03 p.m."
+    },
+    {
+      "text": "White Route",
+      "of": "690362f3",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[1].name"
+      ],
+      "t": "White Route (blanca)"
+    },
+    {
+      "text": "3:33 pm",
+      "of": "6e002f61",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[1].stops[1].time"
+      ],
+      "t": "3:33 p.m."
+    },
+    {
+      "text": "3:41 pm",
+      "of": "2efb609e",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[1].stops[2].time"
+      ],
+      "t": "3:41 p.m."
+    },
+    {
+      "text": "4:04 pm",
+      "of": "2b64cc7e",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[1].stops[4].time"
+      ],
+      "t": "4:04 p.m."
+    },
+    {
+      "text": "Blue Route",
+      "of": "305bbffc",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[2].name"
+      ],
+      "t": "Blue Route (azul)"
+    },
+    {
+      "text": "3:29 pm",
+      "of": "cac27880",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[2].stops[1].time"
+      ],
+      "t": "3:29 p.m."
+    },
+    {
+      "text": "Yellow Route",
+      "of": "a422eff8",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[3].name"
+      ],
+      "t": "Yellow Route (amarilla)"
+    },
+    {
+      "text": "3:28 pm",
+      "of": "13f7c81d",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[3].stops[1].time"
+      ],
+      "t": "3:28 p.m."
+    },
+    {
+      "text": "Green Route",
+      "of": "5f7c77b9",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].name"
+      ],
+      "t": "Green Route (verde)"
+    },
+    {
+      "text": "3:26 pm",
+      "of": "ddae176f",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].stops[1].time"
+      ],
+      "t": "3:26 p.m."
+    },
+    {
+      "text": "3:32 pm",
+      "of": "3fb57e24",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].stops[2].time"
+      ],
+      "t": "3:32 p.m."
+    },
+    {
+      "text": "3:36 pm",
+      "of": "27c81f20",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].stops[3].time"
+      ],
+      "t": "3:36 p.m."
+    },
+    {
+      "text": "3:51 pm",
+      "of": "97e6eddd",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].stops[5].time"
+      ],
+      "t": "3:51 p.m."
+    },
+    {
+      "text": "3:56 pm",
+      "of": "304285d2",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].stops[6].time"
+      ],
+      "t": "3:56 p.m."
+    },
+    {
+      "text": "What time does the afternoon Green Route reach Foreleigh Rd / Wanton Way?",
+      "of": "f63fd0ea",
+      "at": [
+        "southlake-christian:routes.groups[1].rows[4].question"
+      ],
+      "t": "¿A qué hora llega la Green Route de la tarde a Foreleigh Rd / Wanton Way?"
+    },
+    {
+      "text": "Morning times are pickups, and afternoon times are drop-offs. In the afternoon, the Raymer Funeral Home / CVS stop is at CVS, and the Walgreens / Jason’s Deli stop is at Jason’s Deli. The school marks Lowes Foods Parking Lot as morning only, and Pool House and Primrose Academy / Primrose School as afternoon only. The CVS on the Yellow Route is in Denver, and Raymer Funeral Home / CVS is in Huntersville. The school’s Transportation page gives the address of most stops.",
+      "of": "6c1afff1",
+      "at": [
+        "southlake-christian:routes.note"
+      ],
+      "t": "Las horas de la mañana son de recogida, y las de la tarde son de bajada. Por la tarde, la parada Raymer Funeral Home / CVS es en CVS, y la parada Walgreens / Jason’s Deli es en Jason’s Deli. La escuela marca Lowes Foods Parking Lot como parada solo por la mañana, y Pool House y Primrose Academy / Primrose School como paradas solo por la tarde. El CVS de la Yellow Route está en Denver, y Raymer Funeral Home / CVS está en Huntersville. La página Transportation de la escuela da la dirección de la mayoría de las paradas."
+    },
+    {
+      "text": "A round trip costs $1,200 for 2026–27, and one way costs $900. A single day costs $20, when there is space.",
+      "of": "9ebcd64d",
+      "at": [
+        "southlake-christian:cost.headline"
+      ],
+      "t": "La ida y vuelta cuesta $1,200 para 2026–27, y solo ida cuesta $900. Un solo día cuesta $20, cuando hay lugar."
+    },
+    {
+      "text": "Daily rate",
+      "of": "9efab828",
+      "at": [
+        "southlake-christian:cost.cells[2].title"
+      ],
+      "t": "Tarifa diaria"
+    },
+    {
+      "text": "For one day in 2026–27, round trip or one way. Daily service depends on space. To ask for it, email the Director of Transportation with your dates.",
+      "of": "347d9f70",
+      "at": [
+        "southlake-christian:cost.cells[2].text"
+      ],
+      "t": "Por un día en 2026–27, ida y vuelta o solo ida. El servicio diario depende del espacio. Para pedirlo, escriba por correo electrónico a la dirección de transporte (Director of Transportation) e indique las fechas."
+    },
+    {
+      "text": "Deposit for daily riders",
+      "of": "030bcaf8",
+      "at": [
+        "southlake-christian:cost.cells[3].title"
+      ],
+      "t": "Depósito para quienes viajan por día"
+    },
+    {
+      "text": "Due in 2026–27 before a student is added to the daily bus list.",
+      "of": "fe2eb8f6",
+      "at": [
+        "southlake-christian:cost.cells[3].text"
+      ],
+      "t": "En 2026–27 se paga antes de que se añada al estudiante a la lista del autobús diario."
+    },
+    {
+      "text": "Round trip, monthly",
+      "of": "db1bca73",
+      "at": [
+        "southlake-christian:cost.cells[4].title"
+      ],
+      "t": "Ida y vuelta, mensual"
+    },
+    {
+      "text": "The school also lists a monthly round-trip price beside its 2026–27 fares. Ask whether it is a payment plan or the price of one month.",
+      "of": "ebd66a9f",
+      "at": [
+        "southlake-christian:cost.cells[4].text"
+      ],
+      "t": "La escuela también indica un precio mensual de ida y vuelta junto a sus tarifas de 2026–27. Pregunte si es un plan de pago o el precio de un mes."
+    },
+    {
+      "text": "The school does not mention a lower price for a brother or sister.",
+      "of": "258b5012",
+      "at": [
+        "southlake-christian:cost.cells[5].text"
+      ],
+      "t": "La escuela no menciona un precio más bajo para un hermano o una hermana."
+    },
+    {
+      "text": "The Business Office adds the bus charge to your FACTS account, where the school bills families. For 2026–27, the school planned to add it at the end of August 2026. The charge matches the service you chose when you registered.",
+      "of": "5aab07eb",
+      "at": [
+        "southlake-christian:cost.cells[6].text"
+      ],
+      "t": "La Business Office (oficina administrativa) añade el cargo del autobús a su cuenta de FACTS, donde la escuela cobra a las familias. Para 2026–27, la escuela tenía previsto añadirlo a finales de agosto de 2026. El cargo corresponde al servicio que usted eligió al inscribirse."
+    },
+    {
+      "text": "The school says it added three new buses and real-time bus tracking, and that its bus fees changed as a result.",
+      "of": "1d029738",
+      "at": [
+        "southlake-christian:cost.note"
+      ],
+      "t": "La escuela dice que añadió tres autobuses nuevos y seguimiento de los autobuses en tiempo real, y que por eso cambiaron sus tarifas de autobús."
+    },
+    {
+      "text": "Families register each student through BusRight. Registration for 2026–27 is closed, and the school’s pages do not say when it opens again.",
+      "of": "fe35b6ce",
+      "at": [
+        "southlake-christian:signup.headline"
+      ],
+      "t": "Las familias inscriben a cada estudiante en BusRight. La inscripción para 2026–27 está cerrada, y las páginas de la escuela no dicen cuándo se abre de nuevo."
+    },
+    {
+      "text": "CLOSED",
+      "of": "512954c5",
+      "at": [
+        "southlake-christian:signup.entries[0].chip.word"
+      ],
+      "t": "CERRADA"
+    },
+    {
+      "text": "Registration for 2026–27",
+      "of": "db2d4c43",
+      "at": [
+        "southlake-christian:signup.entries[0].title"
+      ],
+      "t": "Inscripción para 2026–27"
+    },
+    {
+      "text": "Bus registration is closed for this school year. The school has not posted dates for next year.",
+      "of": "6d7c053f",
+      "at": [
+        "southlake-christian:signup.entries[0].text"
+      ],
+      "t": "La inscripción del autobús está cerrada para este año escolar. La escuela no ha publicado fechas para el próximo año."
+    },
+    {
+      "text": "EACH STUDENT",
+      "of": "806edf9b",
+      "at": [
+        "southlake-christian:signup.entries[1].chip.word"
+      ],
+      "t": "CADA ESTUDIANTE"
+    },
+    {
+      "text": "One registration per student",
+      "of": "49f9f3b0",
+      "at": [
+        "southlake-christian:signup.entries[1].title"
+      ],
+      "t": "Una inscripción por estudiante"
+    },
+    {
+      "text": "Each student must be registered on their own.",
+      "of": "eec6dd3a",
+      "at": [
+        "southlake-christian:signup.entries[1].text"
+      ],
+      "t": "Hay que inscribir a cada estudiante por separado."
+    },
+    {
+      "text": "BOTH WAYS",
+      "of": "fea44fba",
+      "at": [
+        "southlake-christian:signup.entries[2].chip.word"
+      ],
+      "t": "AMBOS SENTIDOS"
+    },
+    {
+      "text": "Choose a morning stop and an afternoon stop",
+      "of": "13c9c741",
+      "at": [
+        "southlake-christian:signup.entries[2].title"
+      ],
+      "t": "Elija una parada de la mañana y una de la tarde"
+    },
+    {
+      "text": "Choose both, even if your student rides one way. For the other direction, pick No Service Needed. The two stops may be on different routes.",
+      "of": "743b4b3d",
+      "at": [
+        "southlake-christian:signup.entries[2].text"
+      ],
+      "t": "Elija las dos, aunque su hijo viaje solo de ida. Para el otro sentido, seleccione No Service Needed (no necesita servicio). Las dos paradas pueden ser de rutas distintas."
+    },
+    {
+      "text": "TRACKING",
+      "of": "fb4df9fc",
+      "at": [
+        "southlake-christian:signup.entries[3].chip.word"
+      ],
+      "t": "SEGUIMIENTO"
+    },
+    {
+      "text": "Follow the bus in BusRight",
+      "of": "66c0dac8",
+      "at": [
+        "southlake-christian:signup.entries[3].title"
+      ],
+      "t": "Siga el autobús en BusRight"
+    },
+    {
+      "text": "After you register, BusRight emails an invitation. It explains how to open your account and track your student’s bus in real time.",
+      "of": "d593eb6e",
+      "at": [
+        "southlake-christian:signup.entries[3].text"
+      ],
+      "t": "Después de inscribirse, BusRight envía una invitación por correo electrónico. Explica cómo abrir su cuenta y seguir el autobús de su hijo en tiempo real."
+    },
+    {
+      "text": "Brelend Wiggins, Director of Transportation, bwiggins@southlakechristian.org.",
+      "of": "c26dfb2b",
+      "at": [
+        "southlake-christian:signup.entries[4].text"
+      ],
+      "t": "Brelend Wiggins, dirección de transporte (Director of Transportation), bwiggins@southlakechristian.org."
+    },
+    {
+      "text": "When weather delays or closes school",
+      "of": "f9936267",
+      "at": [
+        "southlake-christian:signup.entries[5].title"
+      ],
+      "t": "Cuando el mal tiempo retrasa o cierra la escuela"
+    },
+    {
+      "text": "The school announces it by text alert, email, social media and its website. One thing it weighs is whether roads are safe for buses and cars.",
+      "of": "f5f91f8e",
+      "at": [
+        "southlake-christian:signup.entries[5].text"
+      ],
+      "t": "La escuela lo anuncia por mensaje de texto, correo electrónico, redes sociales y su sitio web. Una de las cosas que tiene en cuenta es si las carreteras son seguras para los autobuses y los autos."
+    },
+    {
+      "text": "School buildings open at 7:15 am, and school starts at 8:00 am. Dismissal is at 2:30, 2:45 or 3:10 pm, by grade. Students in grades 11–12 may drive.",
+      "of": "3d7c57dd",
+      "at": [
+        "southlake-christian:carpool.headline"
+      ],
+      "t": "Los edificios de la escuela abren a las 7:15 a.m., y las clases empiezan a las 8:00 a.m. La salida es a las 2:30, 2:45 o 3:10 p.m., según el grado. Los estudiantes de los grados 11–12 pueden conducir."
+    },
+    {
+      "text": "Buildings open",
+      "of": "11b510d6",
+      "at": [
+        "southlake-christian:carpool.cells[0].title"
+      ],
+      "t": "Abren los edificios"
+    },
+    {
+      "text": "Students may not be dropped off before this time. School starts at 8:00 am in every grade.",
+      "of": "2309335a",
+      "at": [
+        "southlake-christian:carpool.cells[0].text"
+      ],
+      "t": "No se puede dejar a los estudiantes antes de esta hora. Las clases empiezan a las 8:00 a.m. en todos los grados."
+    },
+    {
+      "text": "Morning drop-off, JK–grade 4",
+      "of": "9fbc3203",
+      "at": [
+        "southlake-christian:carpool.cells[1].title"
+      ],
+      "t": "Llegada de la mañana, de JK al grado 4"
+    },
+    {
+      "text": "Drop off at the Upper School main entrance, by the flagpole. Children wait in the gym. Later in the morning, drop-off moves to the covered entrance at Hampton Hall.",
+      "of": "89e31321",
+      "at": [
+        "southlake-christian:carpool.cells[1].text"
+      ],
+      "t": "Deje a su hijo en la entrada principal de Upper School, junto al asta de la bandera. Los niños esperan en el gimnasio. Más tarde en la mañana, la llegada pasa a la entrada techada de Hampton Hall."
+    },
+    {
+      "text": "Morning drop-off, grades 5–12",
+      "of": "9ce3822f",
+      "at": [
+        "southlake-christian:carpool.cells[2].title"
+      ],
+      "t": "Llegada de la mañana, grados 5–12"
+    },
+    {
+      "text": "Drop off at the Upper School main entrance. For grades 5–8, drop-off moves to the covered entrance at Hampton Hall after 7:50 am.",
+      "of": "337cea1d",
+      "at": [
+        "southlake-christian:carpool.cells[2].text"
+      ],
+      "t": "Deje a su hijo en la entrada principal de Upper School. Para los grados 5–8, la llegada pasa a la entrada techada de Hampton Hall después de las 7:50 a.m."
+    },
+    {
+      "text": "White group, JK–grade 2",
+      "of": "27f26b1c",
+      "at": [
+        "southlake-christian:carpool.cells[3].title"
+      ],
+      "t": "Grupo blanco (White), de JK al grado 2"
+    },
+    {
+      "text": "Dismissal for junior kindergarten through grade 2. The colors name grade groups, not bus routes.",
+      "of": "e237b56c",
+      "at": [
+        "southlake-christian:carpool.cells[3].text"
+      ],
+      "t": "Salida de junior kindergarten al grado 2. Los colores nombran grupos de grados, no rutas de autobús."
+    },
+    {
+      "text": "Gold group, grades 3–5",
+      "of": "1bcaa6a1",
+      "at": [
+        "southlake-christian:carpool.cells[4].title"
+      ],
+      "t": "Grupo dorado (Gold), grados 3–5"
+    },
+    {
+      "text": "2:45 pm",
+      "of": "12bb9075",
+      "at": [
+        "southlake-christian:carpool.cells[4].value"
+      ],
+      "t": "2:45 p.m."
+    },
+    {
+      "text": "Dismissal for grades 3–5.",
+      "of": "c958389c",
+      "at": [
+        "southlake-christian:carpool.cells[4].text"
+      ],
+      "t": "Salida de los grados 3–5."
+    },
+    {
+      "text": "Blue group, grades 6–12",
+      "of": "dcd10cee",
+      "at": [
+        "southlake-christian:carpool.cells[5].title"
+      ],
+      "t": "Grupo azul (Blue), grados 6–12"
+    },
+    {
+      "text": "Dismissal for grades 6–12.",
+      "of": "fec48d41",
+      "at": [
+        "southlake-christian:carpool.cells[5].text"
+      ],
+      "t": "Salida de los grados 6–12."
+    },
+    {
+      "text": "Late Wait",
+      "of": "dc99d64a",
+      "at": [
+        "southlake-christian:carpool.cells[6].title"
+      ],
+      "t": "Late Wait (espera tardía)"
+    },
+    {
+      "text": "In JK–grade 5, children who ride the bus, or who leave later with a parent or a sibling who drives, wait in their classrooms until they are dismissed. The school calls this Late Wait.",
+      "of": "3c539122",
+      "at": [
+        "southlake-christian:carpool.cells[6].text"
+      ],
+      "t": "De JK al grado 5, los niños que viajan en autobús, o que salen más tarde con uno de los padres o con un hermano o una hermana que conduce, esperan en su aula hasta que se les da la salida. La escuela llama a esto Late Wait."
+    },
+    {
+      "text": "Morning drop-off from Denver",
+      "of": "09140a00",
+      "at": [
+        "southlake-christian:carpool.cells[7].title"
+      ],
+      "t": "Llegada de la mañana desde Denver"
+    },
+    {
+      "text": "In the morning, heading east on Highway 73, turn left into the first school entrance after the stadium, the Denver entrance. You may also turn left onto Hagers Ferry Road, then left into the third driveway, labeled Main Entrance. When you leave, you may not turn left onto Highway 73 from the Denver entrance.",
+      "of": "f241f711",
+      "at": [
+        "southlake-christian:carpool.cells[7].text"
+      ],
+      "t": "Por la mañana, si va hacia el este por Highway 73, gire a la izquierda en la primera entrada de la escuela después del estadio, la entrada de Denver. También puede girar a la izquierda en Hagers Ferry Road y luego a la izquierda en la tercera entrada para vehículos, señalada como Main Entrance (entrada principal). Al irse, no se puede girar a la izquierda hacia Highway 73 desde la entrada de Denver."
+    },
+    {
+      "text": "Coming from Huntersville",
+      "of": "2538bd9f",
+      "at": [
+        "southlake-christian:carpool.cells[8].title"
+      ],
+      "t": "Si viene de Huntersville"
+    },
+    {
+      "text": "Heading west on Highway 73, turn right onto Hagers Ferry Road. Then turn left into the third driveway, labeled Main Entrance, and line up around the Upper School. This is the way in for both drop-off and pickup.",
+      "of": "21955500",
+      "at": [
+        "southlake-christian:carpool.cells[8].text"
+      ],
+      "t": "Si va hacia el oeste por Highway 73, gire a la derecha en Hagers Ferry Road. Luego gire a la izquierda en la tercera entrada para vehículos, señalada como Main Entrance (entrada principal), y haga fila alrededor de Upper School. Por aquí se entra tanto para la llegada como para la recogida."
+    },
+    {
+      "text": "Denver pickup at 3:10 pm",
+      "of": "fa3e89c3",
+      "at": [
+        "southlake-christian:carpool.cells[9].title"
+      ],
+      "t": "Recogida de Denver a las 3:10 p.m."
+    },
+    {
+      "text": "At the 3:10 pm dismissal only, Denver car riders are picked up at the Denver entrance. Take the same Hagers Ferry Road turn, then leave the line near the football field.",
+      "of": "493c1225",
+      "at": [
+        "southlake-christian:carpool.cells[9].text"
+      ],
+      "t": "Solo en la salida de las 3:10 p.m., la recogida de los estudiantes de Denver que van en auto es en la entrada de Denver. Tome el mismo giro en Hagers Ferry Road y luego salga de la fila cerca del campo de fútbol americano."
+    },
+    {
+      "text": "Late pickup",
+      "of": "9750425b",
+      "at": [
+        "southlake-christian:carpool.cells[10].title"
+      ],
+      "t": "Recogida tardía"
+    },
+    {
+      "text": "JK–grade 6 students who are not picked up by this time go to After School Care. Students in grades 7–12 may wait in the pavilion.",
+      "of": "54f4299a",
+      "at": [
+        "southlake-christian:carpool.cells[10].text"
+      ],
+      "t": "Los estudiantes de JK al grado 6 a quienes no se haya recogido a esta hora van a After School Care. Los estudiantes de los grados 7–12 pueden esperar en el pabellón."
+    },
+    {
+      "text": "Early pickup",
+      "of": "da0aa688",
+      "at": [
+        "southlake-christian:carpool.cells[11].title"
+      ],
+      "t": "Recogida temprana"
+    },
+    {
+      "text": "2:20 pm",
+      "of": "3fa67416",
+      "at": [
+        "southlake-christian:carpool.cells[11].value"
+      ],
+      "t": "2:20 p.m."
+    },
+    {
+      "text": "The school asks parents not to request an early dismissal after this time, so it does not get in the way of the car line.",
+      "of": "6a69cf14",
+      "at": [
+        "southlake-christian:carpool.cells[11].text"
+      ],
+      "t": "La escuela pide a los padres que no soliciten una salida temprana después de esta hora, para no entorpecer la fila de autos."
+    },
+    {
+      "text": "Students in grades 11–12 may drive and park on campus. Each needs a valid North Carolina driver’s license, car insurance, a completed parking application and a parent’s permission on file.",
+      "of": "e7d2dadc",
+      "at": [
+        "southlake-christian:carpool.cells[12].text"
+      ],
+      "t": "Los estudiantes de los grados 11–12 pueden conducir y estacionarse en el campus. Cada uno necesita una licencia de conducir vigente de Carolina del Norte, seguro de auto, una solicitud de estacionamiento completa y el permiso de uno de los padres registrado en la escuela."
+    },
+    {
+      "text": "Student parking rules",
+      "of": "cea0d047",
+      "at": [
+        "southlake-christian:carpool.cells[13].title"
+      ],
+      "t": "Reglas de estacionamiento para estudiantes"
+    },
+    {
+      "text": "Students park only in their assigned spaces. They need the office’s permission to go to their cars during school hours. Breaking a rule may cost a week of parking, and repeated violations may end it for good.",
+      "of": "a8233af2",
+      "at": [
+        "southlake-christian:carpool.cells[13].text"
+      ],
+      "t": "Los estudiantes se estacionan solo en su lugar asignado. Necesitan permiso de la oficina para ir a su auto durante el horario escolar. Infringir una regla puede costar una semana de estacionamiento, y si se repite, se puede perder para siempre."
+    },
+    {
+      "text": "The handbook asks for a parking application. It does not mention a fee.",
+      "of": "e8be6c86",
+      "at": [
+        "southlake-christian:carpool.cells[14].text"
+      ],
+      "t": "El manual pide una solicitud de estacionamiento. No menciona ninguna tarifa."
+    },
+    {
+      "text": "Do not park in the car line to pick up children. Drivers may not use cell phones while driving on campus. Visitors park in visitor spaces and check in at the building they are visiting.",
+      "of": "eaf6c910",
+      "at": [
+        "southlake-christian:carpool.cells[15].text"
+      ],
+      "t": "No se estacione en la fila de autos para recoger a los niños. Los conductores no pueden usar el teléfono celular mientras conducen en el campus. Los visitantes se estacionan en los lugares para visitantes y se registran en el edificio que visitan."
+    },
+    {
+      "text": "Is a round trip $1,200 for 2026–27, as the Transportation page says? The Tuition and Fees page lists Bus Service at $0 to $1,100.",
+      "of": "722700ce",
+      "at": [
+        "southlake-christian:ask.questions[0]"
+      ],
+      "t": "¿La ida y vuelta cuesta $1,200 para 2026–27, como dice la página Transportation? La página Tuition and Fees indica Bus Service (servicio de autobús) de $0 a $1,100."
+    },
+    {
+      "text": "What is the $90 monthly round-trip price? Is it a way to pay the yearly fare, or the price of one month?",
+      "of": "7a8765b6",
+      "at": [
+        "southlake-christian:ask.questions[1]"
+      ],
+      "t": "¿Qué es el precio mensual de ida y vuelta de $90? ¿Es una forma de pagar la tarifa anual, o el precio de un mes?"
+    },
+    {
+      "text": "When does bus registration open for next year? Is there a deadline, or a waitlist when a bus is full?",
+      "of": "3beb4b92",
+      "at": [
+        "southlake-christian:ask.questions[2]"
+      ],
+      "t": "¿Cuándo se abre la inscripción del autobús para el próximo año? ¿Hay una fecha límite, o una lista de espera cuando un autobús está lleno?"
+    },
+    {
+      "text": "Is there a late bus for students who stay after school for sports or activities?",
+      "of": "a5832cab",
+      "at": [
+        "southlake-christian:ask.questions[3]"
+      ],
+      "t": "¿Hay un autobús tardío para los estudiantes que se quedan después de clases por deportes o actividades?"
+    },
+    {
+      "text": "When does JK–grade 4 drop-off move to Hampton Hall? The handbook says after 7:40 am, and the New Family Guide says after 7:30 am.",
+      "of": "f38a01c3",
+      "at": [
+        "southlake-christian:ask.questions[4]"
+      ],
+      "t": "¿Cuándo pasa a Hampton Hall la llegada de JK al grado 4? El manual dice que después de las 7:40 a.m., y la New Family Guide dice que después de las 7:30 a.m."
+    },
+    {
+      "text": "Which way should Denver families come in for the 2:30 pm and 2:45 pm dismissals?",
+      "of": "de7b556d",
+      "at": [
+        "southlake-christian:ask.questions[5]"
+      ],
+      "t": "¿Por dónde deben entrar las familias de Denver para las salidas de las 2:30 p.m. y las 2:45 p.m.?"
+    },
+    {
+      "text": "When may students in grades 6–12 arrive? The handbook says buildings open to all students at 7:15 am, but the Lower School page lists 7:45 to 8:00 am for grades 6–12.",
+      "of": "bf4545a2",
+      "at": [
+        "southlake-christian:ask.questions[6]"
+      ],
+      "t": "¿Cuándo pueden llegar los estudiantes de los grados 6–12? El manual dice que los edificios abren para todos los estudiantes a las 7:15 a.m., pero la página de Lower School indica de 7:45 a 8:00 a.m. para los grados 6–12."
+    },
+    {
+      "text": "Where exactly does the Green Route stop at Discovery Place Kids and in the Beckett neighborhood?",
+      "of": "3b8eb5d7",
+      "at": [
+        "southlake-christian:ask.questions[7]"
+      ],
+      "t": "¿Dónde para exactamente la Green Route en Discovery Place Kids y en el vecindario Beckett?"
+    },
+    {
+      "text": "In the morning, do riders wait at Raymer Funeral Home or at CVS, and at Walgreens or at Jason’s Deli?",
+      "of": "87a8a193",
+      "at": [
+        "southlake-christian:ask.questions[8]"
+      ],
+      "t": "Por la mañana, ¿los pasajeros esperan en Raymer Funeral Home o en CVS, y en Walgreens o en Jason’s Deli?"
+    },
+    {
+      "text": "Where do buses load and unload on campus, and who walks younger children to them?",
+      "of": "7899461c",
+      "at": [
+        "southlake-christian:ask.questions[9]"
+      ],
+      "t": "¿Dónde suben y bajan los estudiantes de los autobuses en el campus, y quién acompaña hasta allí a los más pequeños?"
+    },
+    {
+      "text": "Do the buses run on early-dismissal days, and at what times?",
+      "of": "5460039e",
+      "at": [
+        "southlake-christian:ask.questions[10]"
+      ],
+      "t": "¿Circulan los autobuses en los días de salida temprana, y a qué horas?"
+    },
+    {
+      "text": "Can financial aid help with the bus fare? Is there a refund if a student stops riding, and is the $200 daily-rider deposit returned?",
+      "of": "449bb985",
+      "at": [
+        "southlake-christian:ask.questions[11]"
+      ],
+      "t": "¿Puede la ayuda financiera ayudar con la tarifa del autobús? ¿Hay un reembolso si un estudiante deja de usar el autobús, y se devuelve el depósito de $200 de quienes viajan por día?"
+    },
+    {
+      "text": "What rules do riders follow on the bus?",
+      "of": "06d354ce",
+      "at": [
+        "southlake-christian:ask.questions[12]"
+      ],
+      "t": "¿Qué reglas siguen los pasajeros en el autobús?"
+    },
+    {
+      "text": "December 27, 2026",
+      "of": "31e9a27f",
+      "at": [
+        "southlake-christian:ask.asOf"
+      ],
+      "t": "27 de diciembre de 2026"
     }
   ]
 }
