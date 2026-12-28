@@ -90,7 +90,7 @@ export const southlakeChristian: ArtsProgram = {
       },
       {
         label: 'Chapel',
-        text: 'Chapel Band students lead the music at Middle and Upper School chapel on Wednesdays.',
+        text: 'Chapel Band students lead the music at Middle and Upper School chapel.',
       },
       {
         label: 'Off-campus performances',

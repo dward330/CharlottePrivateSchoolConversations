@@ -4964,3 +4964,25 @@ English in bn, ht, te and fr, like the two notes already in that row. Es transla
 "trained educational coach / therapist"; "readiness skills"; "benchmarks"; "school counseling" beside the center's own "mental health
 counseling" (fr `accompagnement des élèves`); "bullying prevention" in te and ht; and "accommodations" (ht `akomodasyon`, it
 `adattamenti`), where earlier schools' cards use two words.
+
+## SouthLake Christian Academy, Faith & Spiritual Life (`faithsouthlake`) — Phase 2, 2026-12-28
+
+201 distinct new strings per locale: the new section, its eleven Compare cells, and one reworded line each in Clubs and Arts.
+
+**Kept in English everywhere:** `Crown & Anchor Discipleship Club`, `Student Mission Fellowship`, `Walking With Dads`, `Windy Gap`,
+`Deep Roots`, `Chapel Band`, `Learn and Serve Week` (with a gloss) and the grade division names. `Missions Week` follows each locale's shipped
+title. The course title `Theology of Religions` stays English except in es, whose Course Offerings card already translates it.
+
+**The statement of faith is translated whole.** "well- pleasing" (with the space) and "God-head" are the school's own text and change
+nothing in a translation. Where the articles open with "That…", hi and te keep the word; bn and ht open as plain statements.
+
+**The Westminster documents** are named in the locale's language with the English in brackets in es, fr, it, ht, fa and ar, and in English with one
+gloss in the others. Earlier schools' cards keep the English alone; they were not changed.
+
+**Puerto Rico** on the Clubs footnote now has the spelling the Faith card uses in te, hi and ar.
+
+**A trap in the apply step:** filling work files by English text alone also reached Charlotte Country Day's approved "Advisory" course title. It was
+put back. Fill only entries that are blank at `HEAD`.
+
+**Soft spots for a native reviewer:** "public head and representative", "substitutionary", "convicts men of sin" and "sanctification" in the statement;
+"biblical stewardship"; "Sought in hiring"; "Worship Leader"; and "juniors" (te *మూడో సంవత్సరం*, hi *तीसरे वर्ष*, ht *twazyèm ane Upper School*).

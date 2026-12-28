@@ -24,7 +24,8 @@
       "text": "Weekly",
       "of": "417cc4ce",
       "at": [
-        "charlotte-christian:stats[0].value"
+        "charlotte-christian:stats[0].value",
+        "southlake-christian:stats[0].value"
       ],
       "t": "हर सप्ताह"
     },
@@ -32,7 +33,8 @@
       "text": "chapel in every division",
       "of": "bd8a9141",
       "at": [
-        "charlotte-christian:stats[0].label"
+        "charlotte-christian:stats[0].label",
+        "southlake-christian:stats[0].label"
       ],
       "t": "हर डिवीज़न में चैपल"
     },
@@ -105,6 +107,7 @@
       "of": "00c05305",
       "at": [
         "charlotte-christian:chapel.entries[0].title",
+        "southlake-christian:parents.entries[2].title",
         "trinity-episcopal:chapel.entries[2].title"
       ],
       "t": "Lower School चैपल"
@@ -130,6 +133,7 @@
       "of": "16378e57",
       "at": [
         "charlotte-christian:chapel.entries[1].title",
+        "southlake-christian:chapel.entries[2].title",
         "trinity-episcopal:chapel.entries[1].title"
       ],
       "t": "Middle School चैपल"
@@ -154,7 +158,8 @@
       "text": "Upper School chapel",
       "of": "c9d9a258",
       "at": [
-        "charlotte-christian:chapel.entries[2].title"
+        "charlotte-christian:chapel.entries[2].title",
+        "southlake-christian:chapel.entries[3].title"
       ],
       "t": "Upper School चैपल"
     },
@@ -286,6 +291,7 @@
       "at": [
         "charlotte-christian:classes.groups[0].name",
         "covenant-day:classes.groups[0].name",
+        "southlake-christian:classes.groups[0].name",
         "trinity-episcopal:classes.groups[0].name"
       ],
       "t": "Lower School"
@@ -294,7 +300,8 @@
       "text": "daily Bible lessons",
       "of": "733a59bd",
       "at": [
-        "charlotte-christian:classes.groups[0].tally"
+        "charlotte-christian:classes.groups[0].tally",
+        "southlake-christian:classes.groups[0].tally"
       ],
       "t": "रोज़ बाइबल के पाठ"
     },
@@ -303,7 +310,8 @@
       "of": "5ee6535c",
       "at": [
         "charlotte-christian:classes.groups[0].rows[0].label",
-        "covenant-day:classes.groups[0].rows[0].label"
+        "covenant-day:classes.groups[0].rows[0].label",
+        "southlake-christian:classes.groups[0].rows[0].label"
       ],
       "t": "Junior Kindergarten"
     },
@@ -321,7 +329,8 @@
       "at": [
         "charlotte-christian:classes.groups[0].rows[1].label",
         "covenant-day:classes.groups[0].rows[1].label",
-        "carmel-christian:classes.groups[0].rows[0].label"
+        "carmel-christian:classes.groups[0].rows[0].label",
+        "southlake-christian:classes.groups[0].rows[1].label"
       ],
       "t": "Kindergarten"
     },
@@ -339,7 +348,8 @@
       "at": [
         "charlotte-christian:classes.groups[0].rows[2].label",
         "covenant-day:classes.groups[0].rows[2].label",
-        "carmel-christian:classes.groups[0].rows[1].label"
+        "carmel-christian:classes.groups[0].rows[1].label",
+        "southlake-christian:classes.groups[0].rows[2].label"
       ],
       "t": "कक्षा 1"
     },
@@ -357,7 +367,8 @@
       "at": [
         "charlotte-christian:classes.groups[0].rows[3].label",
         "covenant-day:classes.groups[0].rows[3].label",
-        "carmel-christian:classes.groups[0].rows[2].label"
+        "carmel-christian:classes.groups[0].rows[2].label",
+        "southlake-christian:classes.groups[0].rows[3].label"
       ],
       "t": "कक्षा 2"
     },
@@ -375,7 +386,8 @@
       "at": [
         "charlotte-christian:classes.groups[0].rows[4].label",
         "covenant-day:classes.groups[0].rows[4].label",
-        "carmel-christian:classes.groups[0].rows[3].label"
+        "carmel-christian:classes.groups[0].rows[3].label",
+        "southlake-christian:classes.groups[0].rows[4].label"
       ],
       "t": "कक्षा 3"
     },
@@ -393,7 +405,8 @@
       "at": [
         "charlotte-christian:classes.groups[0].rows[5].label",
         "covenant-day:classes.groups[0].rows[5].label",
-        "carmel-christian:classes.groups[0].rows[4].label"
+        "carmel-christian:classes.groups[0].rows[4].label",
+        "southlake-christian:classes.groups[0].rows[5].label"
       ],
       "t": "कक्षा 4"
     },
@@ -413,6 +426,7 @@
         "covenant-day:classes.groups[1].name",
         "carmel-christian:classes.groups[1].name",
         "hickory-grove-christian:classes.groups[1].name",
+        "southlake-christian:classes.groups[1].name",
         "trinity-episcopal:classes.groups[1].name"
       ],
       "t": "Middle School"
@@ -493,7 +507,8 @@
       "text": "Upper School",
       "of": "bfabeb69",
       "at": [
-        "charlotte-christian:classes.groups[2].name"
+        "charlotte-christian:classes.groups[2].name",
+        "southlake-christian:classes.groups[2].name"
       ],
       "t": "Upper School"
     },
@@ -511,7 +526,8 @@
       "at": [
         "charlotte-christian:classes.groups[2].rows[0].label",
         "covenant-day:classes.groups[2].rows[0].label",
-        "hickory-grove-christian:classes.groups[2].rows[0].label"
+        "hickory-grove-christian:classes.groups[2].rows[0].label",
+        "southlake-christian:classes.groups[2].rows[1].label"
       ],
       "t": "Old Testament Survey"
     },
@@ -529,7 +545,8 @@
       "at": [
         "charlotte-christian:classes.groups[2].rows[1].label",
         "covenant-day:classes.groups[2].rows[1].label",
-        "hickory-grove-christian:classes.groups[2].rows[1].label"
+        "hickory-grove-christian:classes.groups[2].rows[1].label",
+        "southlake-christian:classes.groups[2].rows[0].label"
       ],
       "t": "New Testament Survey"
     },
@@ -966,6 +983,7 @@
         "covenant-day:families.headline",
         "carmel-christian:families.headline",
         "hickory-grove-christian:families.headline",
+        "southlake-christian:families.headline",
         "trinity-episcopal:families.headline"
       ],
       "t": "आवेदन करते समय और नामांकन के बाद आस्था के बारे में स्कूल क्या कहता है, और किन बातों के बारे में पूछना चाहिए।"
@@ -979,6 +997,7 @@
         "covenant-day:families.groups[0].name",
         "carmel-christian:families.groups[0].name",
         "hickory-grove-christian:families.groups[0].name",
+        "southlake-christian:families.groups[0].name",
         "trinity-episcopal:families.groups[0].name"
       ],
       "t": "जब आप आवेदन करते हैं"
@@ -1021,7 +1040,8 @@
       "of": "df592ad8",
       "at": [
         "charlotte-christian:families.groups[0].rows[2].label",
-        "hickory-grove-christian:families.groups[0].rows[4].label"
+        "hickory-grove-christian:families.groups[0].rows[4].label",
+        "southlake-christian:families.groups[0].rows[1].label"
       ],
       "t": "अभिभावक की अपनी आस्था"
     },
@@ -1038,7 +1058,8 @@
       "of": "cd83f059",
       "at": [
         "charlotte-christian:families.groups[0].rows[3].label",
-        "hickory-grove-christian:families.groups[0].rows[0].label"
+        "hickory-grove-christian:families.groups[0].rows[0].label",
+        "southlake-christian:families.groups[0].rows[2].label"
       ],
       "t": "पादरी का संदर्भ-पत्र"
     },
@@ -1098,7 +1119,8 @@
         "charlotte-christian:families.groups[1].rows[1].label",
         "covenant-day:families.groups[1].rows[0].label",
         "carmel-christian:families.groups[1].rows[0].label",
-        "hickory-grove-christian:families.groups[1].rows[0].label"
+        "hickory-grove-christian:families.groups[1].rows[0].label",
+        "southlake-christian:families.groups[1].rows[1].label"
       ],
       "t": "बाइबल की कक्षा"
     },
@@ -1166,7 +1188,8 @@
         "charlotte-christian:families.groups[1].rows[5].label",
         "covenant-day:families.groups[1].rows[2].label",
         "carmel-christian:families.groups[1].rows[5].label",
-        "hickory-grove-christian:families.groups[1].rows[3].label"
+        "hickory-grove-christian:families.groups[1].rows[3].label",
+        "southlake-christian:families.groups[1].rows[0].label"
       ],
       "t": "चैपल में उपस्थिति"
     },
@@ -2641,6 +2664,7 @@
         "charlotte-catholic:families.groups[1].name",
         "covenant-day:families.groups[1].name",
         "carmel-christian:families.groups[1].name",
+        "southlake-christian:families.groups[1].name",
         "trinity-episcopal:families.groups[1].name"
       ],
       "t": "नामांकन के बाद"
@@ -2794,7 +2818,8 @@
       "of": "7abf615e",
       "at": [
         "charlotte-catholic:families.groups[3].name",
-        "carmel-christian:families.groups[2].name"
+        "carmel-christian:families.groups[2].name",
+        "southlake-christian:families.groups[2].name"
       ],
       "t": "स्टाफ़ के लिए"
     },
@@ -2803,7 +2828,8 @@
       "of": "0f813aa9",
       "at": [
         "charlotte-catholic:families.groups[3].rows[0].label",
-        "carmel-christian:families.groups[2].rows[0].label"
+        "carmel-christian:families.groups[2].rows[0].label",
+        "southlake-christian:families.groups[2].rows[0].label"
       ],
       "t": "शिक्षक और स्टाफ़"
     },
@@ -3181,7 +3207,8 @@
       "at": [
         "charlotte-catholic:ask.headline",
         "covenant-day:ask.headline",
-        "carmel-christian:ask.headline"
+        "carmel-christian:ask.headline",
+        "southlake-christian:ask.headline"
       ],
       "t": "स्कूल विज़िट या इंटरव्यू में साथ ले जाने के लिए अच्छे सवाल।"
     },
@@ -4319,7 +4346,8 @@
       "text": "Missions Week",
       "of": "63913b46",
       "at": [
-        "covenant-day:service.entries[2].title"
+        "covenant-day:service.entries[2].title",
+        "southlake-christian:service.entries[2].title"
       ],
       "t": "मिशन सप्ताह"
     },
@@ -4716,7 +4744,8 @@
       "of": "0462af41",
       "at": [
         "carmel-christian:stats[1].label",
-        "hickory-grove-christian:stats[2].label"
+        "hickory-grove-christian:stats[2].label",
+        "southlake-christian:stats[1].label"
       ],
       "t": "स्नातक होने के लिए बाइबल के क्रेडिट"
     },
@@ -5048,7 +5077,8 @@
       "text": "Apologetics",
       "of": "93858c8d",
       "at": [
-        "carmel-christian:classes.groups[2].rows[1].label"
+        "carmel-christian:classes.groups[2].rows[1].label",
+        "southlake-christian:classes.groups[2].rows[3].label"
       ],
       "t": "Apologetics"
     },
@@ -6469,7 +6499,8 @@
       "text": "Chapel Band",
       "of": "bbdc6ef1",
       "at": [
-        "hickory-grove-christian:chapel.entries[5].title"
+        "hickory-grove-christian:chapel.entries[5].title",
+        "southlake-christian:chapel.entries[4].title"
       ],
       "t": "Chapel Band"
     },
@@ -6685,7 +6716,8 @@
       "text": "Systematic Theology",
       "of": "2723738e",
       "at": [
-        "hickory-grove-christian:classes.groups[2].rows[3].label"
+        "hickory-grove-christian:classes.groups[2].rows[3].label",
+        "southlake-christian:classes.groups[2].rows[2].label"
       ],
       "t": "Systematic Theology"
     },
@@ -7500,6 +7532,1459 @@
       "t": "क्या हम नामांकन से पहले Parent-Student Handbook पढ़ सकते हैं?"
     },
     {
+      "text": "SouthLake Christian Academy is affiliated with SouthLake Presbyterian Church, whose members founded the school. Every student takes a Bible class each year, and every division has a weekly chapel.",
+      "of": "b0fc8ca2",
+      "at": [
+        "southlake-christian:lead.strong"
+      ],
+      "t": "SouthLake Christian Academy, SouthLake Presbyterian Church से संबद्ध है, जिसके सदस्यों ने स्कूल की स्थापना की। हर छात्र हर साल बाइबल की एक कक्षा लेता है, और हर डिवीज़न में हर सप्ताह चैपल होता है।"
+    },
+    {
+      "text": "The school says its founders meant it to proclaim Christ while welcoming students of all faiths.",
+      "of": "6794cec8",
+      "at": [
+        "southlake-christian:lead.muted"
+      ],
+      "t": "स्कूल का कहना है कि उसके संस्थापक चाहते थे कि वह मसीह का प्रचार करे और साथ ही सभी धर्मों के छात्रों का स्वागत करे।"
+    },
+    {
+      "text": "Wednesday mornings in the Lower School, and Wednesdays in the Upper School",
+      "of": "a5f88b19",
+      "at": [
+        "southlake-christian:stats[0].note"
+      ],
+      "t": "Lower School में बुधवार की सुबह, और Upper School में बुधवार को"
+    },
+    {
+      "text": "on all three diplomas, with each Bible course worth 0.5 credit",
+      "of": "2088cfb8",
+      "at": [
+        "southlake-christian:stats[1].note"
+      ],
+      "t": "तीनों डिप्लोमा के लिए; बाइबल का हर कोर्स 0.5 क्रेडिट का है"
+    },
+    {
+      "text": "grades that go to Windy Gap each fall",
+      "of": "d1d1feb2",
+      "at": [
+        "southlake-christian:stats[2].label"
+      ],
+      "t": "कक्षाएँ, जो हर पतझड़ में Windy Gap जाती हैं"
+    },
+    {
+      "text": "two days and nights at a retreat center in the North Carolina mountains",
+      "of": "82f169ba",
+      "at": [
+        "southlake-christian:stats[2].note"
+      ],
+      "t": "North Carolina के पहाड़ों के एक रिट्रीट केंद्र में दो दिन और दो रातें"
+    },
+    {
+      "text": "volunteer hours a semester",
+      "of": "723c0845",
+      "at": [
+        "southlake-christian:stats[3].label"
+      ],
+      "t": "स्वयंसेवा के घंटे, प्रति सेमेस्टर"
+    },
+    {
+      "text": "for each member of the Student Mission Fellowship",
+      "of": "6b8556e1",
+      "at": [
+        "southlake-christian:stats[3].note"
+      ],
+      "t": "Student Mission Fellowship के हर सदस्य के लिए"
+    },
+    {
+      "text": "Every division has chapel each week. Lower School chapel meets on Wednesday mornings, and the Upper School keeps Wednesdays for chapel. Parents are invited to Lower School chapel.",
+      "of": "f5ef75a5",
+      "at": [
+        "southlake-christian:chapel.headline"
+      ],
+      "t": "हर डिवीज़न में हर सप्ताह चैपल होता है। Lower School का चैपल बुधवार की सुबह होता है, और Upper School बुधवार का दिन चैपल के लिए रखता है। Lower School के चैपल में अभिभावक आमंत्रित हैं।"
+    },
+    {
+      "text": "Chapel for junior kindergarten to grade 2",
+      "of": "5eee24e2",
+      "at": [
+        "southlake-christian:chapel.entries[0].title"
+      ],
+      "t": "Junior Kindergarten से कक्षा 2 तक का चैपल"
+    },
+    {
+      "text": "Wednesday mornings. The youngest students have their own weekly session. Chapel teaches the story of the Bible through songs, scripture reading, videos and teaching.",
+      "of": "967e42b6",
+      "at": [
+        "southlake-christian:chapel.entries[0].text"
+      ],
+      "t": "बुधवार की सुबह। सबसे छोटे छात्रों का हर सप्ताह अपना अलग सत्र होता है। चैपल में गीतों, पवित्रशास्त्र के पाठ, वीडियो और शिक्षा के ज़रिए बाइबल की कहानी सिखाई जाती है।"
+    },
+    {
+      "text": "Chapel for grades 3–6",
+      "of": "8b79dc27",
+      "at": [
+        "southlake-christian:chapel.entries[1].title"
+      ],
+      "t": "कक्षा 3–6 का चैपल"
+    },
+    {
+      "text": "The Lower School page describes a separate weekly session for grades 3–6.",
+      "of": "d7115bc6",
+      "at": [
+        "southlake-christian:chapel.entries[1].text"
+      ],
+      "t": "Lower School का पेज कक्षा 3–6 के लिए हर सप्ताह एक अलग सत्र का वर्णन करता है।"
+    },
+    {
+      "text": "Grades 5 and 6 are part of the Middle School. The school’s pages do not say whether those students still join this session.",
+      "of": "dfeb1cf1",
+      "at": [
+        "southlake-christian:chapel.entries[1].muted"
+      ],
+      "t": "कक्षा 5 और 6, Middle School का हिस्सा हैं। स्कूल के पेजों में यह नहीं बताया गया है कि वे छात्र अब भी इस सत्र में शामिल होते हैं या नहीं।"
+    },
+    {
+      "text": "Middle School students have a weekly chapel service.",
+      "of": "67d9937a",
+      "at": [
+        "southlake-christian:chapel.entries[2].text"
+      ],
+      "t": "Middle School के छात्रों के लिए हर सप्ताह चैपल होता है।"
+    },
+    {
+      "text": "The school’s pages do not give the day.",
+      "of": "ae9da40e",
+      "at": [
+        "southlake-christian:chapel.entries[2].muted"
+      ],
+      "t": "स्कूल के पेजों में दिन नहीं बताया गया है।"
+    },
+    {
+      "text": "Wednesdays. The school calls weekly chapel the community highlight of the Upper School week. It brings together chapel speakers, the student worship band, and a time of prayer and song.",
+      "of": "9b9d0f2b",
+      "at": [
+        "southlake-christian:chapel.entries[3].text"
+      ],
+      "t": "बुधवार को। स्कूल साप्ताहिक चैपल को Upper School के सप्ताह में समुदाय का सबसे ख़ास मौक़ा बताता है। इसमें चैपल के वक्ता, छात्रों का आराधना बैंड, और प्रार्थना और गीतों का समय, सब एक साथ आते हैं।"
+    },
+    {
+      "text": "The 2025-26 school profile sets Wednesdays apart for chapel. Classes run in 90-minute blocks on the other days.",
+      "of": "40fb56b0",
+      "at": [
+        "southlake-christian:chapel.entries[3].muted"
+      ],
+      "t": "2025-26 का स्कूल profile बुधवार को चैपल के लिए अलग रखता है। बाक़ी दिनों में कक्षाएँ 90 मिनट के ब्लॉक में चलती हैं।"
+    },
+    {
+      "text": "An Upper School course worth 0.5 credit, on the 2026-2027 course list for every grade. The student worship band is part of weekly Upper School chapel.",
+      "of": "2d97f1ce",
+      "at": [
+        "southlake-christian:chapel.entries[4].text"
+      ],
+      "t": "Upper School का 0.5 क्रेडिट का एक कोर्स, जो 2026-2027 की कोर्स-सूची में हर कक्षा के लिए है। छात्रों का आराधना बैंड Upper School के साप्ताहिक चैपल का हिस्सा है।"
+    },
+    {
+      "text": "The music page also names a Worship Band.",
+      "of": "52aa9b4f",
+      "at": [
+        "southlake-christian:chapel.entries[4].muted"
+      ],
+      "t": "संगीत वाला पेज एक Worship Band का नाम भी देता है।"
+    },
+    {
+      "text": "Who speaks",
+      "of": "3b5bdad6",
+      "at": [
+        "southlake-christian:chapel.entries[5].title"
+      ],
+      "t": "कौन बोलता है"
+    },
+    {
+      "text": "In the Lower School, a different speaker each week gives a short message on the year’s theme. Speakers include faculty, administration, pastors, community leaders and missionaries.",
+      "of": "413a1ee6",
+      "at": [
+        "southlake-christian:chapel.entries[5].text"
+      ],
+      "t": "Lower School में हर सप्ताह एक अलग वक्ता साल की थीम पर एक छोटा संदेश देता है। वक्ताओं में शिक्षक, प्रशासन के लोग, पादरी, समुदाय के अगुवे और मिशनरी शामिल हैं।"
+    },
+    {
+      "text": "Classes take turns leading the pledges, prayer and worship. Upper School chapel also hears from a variety of speakers.",
+      "of": "d4f2cf74",
+      "at": [
+        "southlake-christian:chapel.entries[5].muted"
+      ],
+      "t": "कक्षाएँ बारी-बारी से प्रतिज्ञाओं (pledges), प्रार्थना और आराधना की अगुवाई करती हैं। Upper School के चैपल में भी अलग-अलग तरह के वक्ता आते हैं।"
+    },
+    {
+      "text": "Parents are welcome",
+      "of": "e8753b3c",
+      "at": [
+        "southlake-christian:chapel.entries[6].title"
+      ],
+      "t": "अभिभावकों का स्वागत है"
+    },
+    {
+      "text": "Parents are invited to attend Lower School chapel. The school calls it a favorite time of the week for students and teachers.",
+      "of": "dd6f44e4",
+      "at": [
+        "southlake-christian:chapel.entries[6].text"
+      ],
+      "t": "अभिभावक Lower School के चैपल में आमंत्रित हैं। स्कूल इसे छात्रों और शिक्षकों के लिए सप्ताह का एक पसंदीदा समय बताता है।"
+    },
+    {
+      "text": "Special chapels",
+      "of": "471f9698",
+      "at": [
+        "southlake-christian:chapel.entries[7].title"
+      ],
+      "t": "विशेष चैपल"
+    },
+    {
+      "text": "Each spring, Missions Week brings chapel services focused on global mission work. The 2026–27 calendar also has a Christmas Mission Focus Chapel in November.",
+      "of": "361a37c5",
+      "at": [
+        "southlake-christian:chapel.entries[7].text"
+      ],
+      "t": "हर वसंत में मिशन सप्ताह (Missions Week) के दौरान ऐसे चैपल होते हैं जिनका ध्यान दुनिया भर के मिशन कार्य पर रहता है। 2026–27 के कैलेंडर में नवंबर में एक Christmas Mission Focus Chapel (क्रिसमस मिशन पर केंद्रित चैपल) भी है।"
+    },
+    {
+      "text": "A four-year path through the Bible.",
+      "of": "4a276041",
+      "at": [
+        "southlake-christian:chapel.note.strong"
+      ],
+      "t": "चार साल में पूरी बाइबल का सफ़र।"
+    },
+    {
+      "text": "Lower School chapel follows The Gospel Project. Students take a four-year cycle through the entire Bible, with a focus on the larger story of God’s plan.",
+      "of": "1ea4cf57",
+      "at": [
+        "southlake-christian:chapel.note.text"
+      ],
+      "t": "Lower School का चैपल The Gospel Project पर चलता है। छात्र चार साल के एक चक्र में पूरी बाइबल से गुज़रते हैं, और ध्यान परमेश्वर की योजना की बड़ी कहानी पर रहता है।"
+    },
+    {
+      "text": "The handbook lists weekly chapel services, scripture readings, prayer sessions and Bible classes as part of the school’s program.",
+      "of": "73fd6b57",
+      "at": [
+        "southlake-christian:chapel.note.muted"
+      ],
+      "t": "हैंडबुक साप्ताहिक चैपल, पवित्रशास्त्र के पाठ, प्रार्थना सत्र और बाइबल की कक्षाओं को स्कूल के कार्यक्रम का हिस्सा बताती है।"
+    },
+    {
+      "text": "Every student takes a Bible class each year, from junior kindergarten through grade 12. Here is what the younger grades study and which courses the Upper School offers. An Upper School student needs two Bible credits to graduate.",
+      "of": "d8d770f8",
+      "at": [
+        "southlake-christian:classes.headline"
+      ],
+      "t": "Junior Kindergarten से कक्षा 12 तक, हर छात्र हर साल बाइबल की एक कक्षा लेता है। यहाँ देखिए कि छोटी कक्षाओं में क्या पढ़ाया जाता है और Upper School कौन-से कोर्स देता है। Upper School के छात्र को स्नातक होने के लिए बाइबल के दो क्रेडिट चाहिए।"
+    },
+    {
+      "text": "In its Upper School section, the handbook says: “All students must take a Bible class each year.” The school counts daily Bible classes as part of school life.",
+      "of": "ae0f7dbd",
+      "at": [
+        "southlake-christian:classes.intro.text"
+      ],
+      "t": "हैंडबुक अपने Upper School वाले भाग में कहती है: “सभी छात्रों को हर साल बाइबल की एक कक्षा लेनी होगी।” स्कूल बाइबल की रोज़ की कक्षाओं को स्कूल के जीवन का हिस्सा मानता है।"
+    },
+    {
+      "text": "Lower and Middle School classes use the Deep Roots curriculum. The school says it guides students to view all of life through a Biblical perspective.",
+      "of": "594232a7",
+      "at": [
+        "southlake-christian:classes.intro.muted"
+      ],
+      "t": "Lower और Middle School की कक्षाओं में Deep Roots पाठ्यक्रम इस्तेमाल होता है। स्कूल का कहना है कि यह छात्रों को पूरे जीवन को बाइबल के नज़रिए से देखने की राह दिखाता है।"
+    },
+    {
+      "text": "Daily Bible lessons cover a survey of Old and New Testament stories.",
+      "of": "7376ec7c",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[0].detail"
+      ],
+      "t": "रोज़ के बाइबल पाठों में पुराने और नए नियम की कहानियों का सर्वेक्षण होता है।"
+    },
+    {
+      "text": "An overview of the Bible: Old Testament stories, the life of Christ and biblical character traits.",
+      "of": "bf2a9698",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[1].detail"
+      ],
+      "t": "बाइबल का समग्र परिचय: पुराने नियम की कहानियाँ, मसीह का जीवन और बाइबल के बताए चरित्र-गुण।"
+    },
+    {
+      "text": "Lessons in the Old Testament, from creation through Moses.",
+      "of": "b38df9f9",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[2].detail"
+      ],
+      "t": "पुराने नियम के पाठ, सृष्टि से लेकर मूसा तक।"
+    },
+    {
+      "text": "Lessons from the life of Christ.",
+      "of": "911ff5fb",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[3].detail"
+      ],
+      "t": "मसीह के जीवन से पाठ।"
+    },
+    {
+      "text": "Lessons in the Old Testament.",
+      "of": "c7f2215e",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[4].detail"
+      ],
+      "t": "पुराने नियम के पाठ।"
+    },
+    {
+      "text": "Lessons from the New Testament, focusing on the early church.",
+      "of": "fd4c88ae",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[5].detail"
+      ],
+      "t": "नए नियम के पाठ, जिनका ध्यान आरंभिक कलीसिया पर है।"
+    },
+    {
+      "text": "Deep Roots curriculum",
+      "of": "41138e81",
+      "at": [
+        "southlake-christian:classes.groups[1].tally"
+      ],
+      "t": "Deep Roots पाठ्यक्रम"
+    },
+    {
+      "text": "Bible, grades 5 and 6",
+      "of": "67fac921",
+      "at": [
+        "southlake-christian:classes.groups[1].rows[0].label"
+      ],
+      "t": "बाइबल, कक्षा 5 और 6"
+    },
+    {
+      "text": "Students explore the Old and New Testaments: the historical context, key figures and moral lessons. They learn through discussions, projects and memorizing verses.",
+      "of": "2f212704",
+      "at": [
+        "southlake-christian:classes.groups[1].rows[0].detail"
+      ],
+      "t": "छात्र पुराने और नए नियम को जानते-समझते हैं: ऐतिहासिक संदर्भ, मुख्य पात्र और नैतिक सीख। वे चर्चा करके, परियोजनाओं से और पद याद करके सीखते हैं।"
+    },
+    {
+      "text": "Bible, grades 7 and 8",
+      "of": "6f982bc5",
+      "at": [
+        "southlake-christian:classes.groups[1].rows[1].label"
+      ],
+      "t": "बाइबल, कक्षा 7 और 8"
+    },
+    {
+      "text": "The same Deep Roots study of the Old and New Testaments. Students also work through a custom curriculum written by the school’s lead Bible educator.",
+      "of": "76f09f08",
+      "at": [
+        "southlake-christian:classes.groups[1].rows[1].detail"
+      ],
+      "t": "पुराने और नए नियम का वही Deep Roots अध्ययन। इसके साथ छात्र एक विशेष पाठ्यक्रम भी पूरा करते हैं, जिसे स्कूल में बाइबल के मुख्य शिक्षक ने लिखा है।"
+    },
+    {
+      "text": "2 Bible credits to graduate",
+      "of": "49f46bff",
+      "at": [
+        "southlake-christian:classes.groups[2].tally"
+      ],
+      "t": "स्नातक होने के लिए बाइबल के 2 क्रेडिट"
+    },
+    {
+      "text": "On the 2026-2027 course list for grades 9 and 10.",
+      "of": "5064572e",
+      "at": [
+        "southlake-christian:classes.groups[2].rows[0].detail",
+        "southlake-christian:classes.groups[2].rows[1].detail"
+      ],
+      "t": "कक्षा 9 और 10 के लिए 2026-2027 की कोर्स-सूची में।"
+    },
+    {
+      "text": "On the 2026-2027 course list for grades 11 and 12.",
+      "of": "caac71bb",
+      "at": [
+        "southlake-christian:classes.groups[2].rows[2].detail",
+        "southlake-christian:classes.groups[2].rows[4].detail"
+      ],
+      "t": "कक्षा 11 और 12 के लिए 2026-2027 की कोर्स-सूची में।"
+    },
+    {
+      "text": "On the 2026-2027 course list for grades 11 and 12. Apologetics is the case for the Christian faith.",
+      "of": "33e050f7",
+      "at": [
+        "southlake-christian:classes.groups[2].rows[3].detail"
+      ],
+      "t": "कक्षा 11 और 12 के लिए 2026-2027 की कोर्स-सूची में। अपोलोजेटिक्स (Apologetics) का अर्थ है मसीही आस्था के पक्ष में तर्क देना।"
+    },
+    {
+      "text": "Theology of Religions",
+      "of": "f6df81d9",
+      "at": [
+        "southlake-christian:classes.groups[2].rows[4].label"
+      ],
+      "t": "Theology of Religions"
+    },
+    {
+      "text": "Two credits, a half credit at a time.",
+      "of": "3798265b",
+      "at": [
+        "southlake-christian:classes.note.strong"
+      ],
+      "t": "दो क्रेडिट, एक बार में आधा क्रेडिट।"
+    },
+    {
+      "text": "Each Upper School Bible course is worth 0.5 credit. All three diplomas (Honors, Academic and General) need 2 Bible credits. The Course Offerings section says what most of these courses cover.",
+      "of": "a0acdebf",
+      "at": [
+        "southlake-christian:classes.note.text"
+      ],
+      "t": "Upper School में बाइबल का हर कोर्स 0.5 क्रेडिट का है। तीनों डिप्लोमा (Honors, Academic और General) के लिए बाइबल के 2 क्रेडिट चाहिए। इनमें से ज़्यादातर कोर्स में क्या पढ़ाया जाता है, यह पाठ्यक्रम सूची खंड में बताया गया है।"
+    },
+    {
+      "text": "The school’s pages do not name the Bible translation classes use. They also do not say what a student who joins in high school must take.",
+      "of": "f5baf9ac",
+      "at": [
+        "southlake-christian:classes.note.muted"
+      ],
+      "t": "स्कूल के पेज यह नहीं बताते कि कक्षाओं में बाइबल का कौन-सा अनुवाद इस्तेमाल होता है। वे यह भी नहीं बताते कि High School में दाख़िल होने वाले छात्र को क्या-क्या लेना होता है।"
+    },
+    {
+      "text": "Grades 7–12 spend two days and nights at Windy Gap each fall. Younger grades have a one-day retreat or day trips. The school plans these days for spiritual renewal and relationship building.",
+      "of": "791d0b5e",
+      "at": [
+        "southlake-christian:retreats.headline"
+      ],
+      "t": "कक्षा 7–12 के छात्र हर पतझड़ में Windy Gap पर दो दिन और दो रातें बिताते हैं। छोटी कक्षाओं के लिए एक दिन का रिट्रीट या दिन भर की यात्राएँ होती हैं। स्कूल ये दिन आध्यात्मिक नवीनीकरण और आपसी रिश्ते बनाने के लिए रखता है।"
+    },
+    {
+      "text": "Grades 7–12: Windy Gap",
+      "of": "f7d4d645",
+      "at": [
+        "southlake-christian:retreats.cells[0].title"
+      ],
+      "t": "कक्षा 7–12: Windy Gap"
+    },
+    {
+      "text": "Each fall, students go to Windy Gap, a Young Life-owned retreat center in the North Carolina mountains. They spend two days and nights there. Each day has chapel in the morning and evening, friendly class competitions and free time in the afternoon. The 2026–27 calendar has separate trips for grades 7–8 and grades 9–12, both in fall 2026.",
+      "of": "b5d68ac1",
+      "at": [
+        "southlake-christian:retreats.cells[0].text"
+      ],
+      "t": "हर पतझड़ में छात्र Windy Gap जाते हैं, जो North Carolina के पहाड़ों में Young Life का एक रिट्रीट केंद्र है। वे वहाँ दो दिन और दो रातें बिताते हैं। हर दिन सुबह और शाम को चैपल होता है, कक्षाओं के बीच दोस्ताना मुक़ाबले होते हैं और दोपहर बाद ख़ाली समय मिलता है। 2026–27 के कैलेंडर में कक्षा 7–8 और कक्षा 9–12 की अलग-अलग यात्राएँ हैं, दोनों पतझड़ 2026 में।"
+    },
+    {
+      "text": "Grade 6: a one-day retreat",
+      "of": "0111f4a7",
+      "at": [
+        "southlake-christian:retreats.cells[1].title"
+      ],
+      "t": "कक्षा 6: एक दिन का रिट्रीट"
+    },
+    {
+      "text": "Sixth graders go to a local retreat area for an extended one-day event.",
+      "of": "7a1550ae",
+      "at": [
+        "southlake-christian:retreats.cells[1].text"
+      ],
+      "t": "छठी कक्षा के छात्र पास के एक रिट्रीट स्थल पर एक दिन के लंबे कार्यक्रम के लिए जाते हैं।"
+    },
+    {
+      "text": "Grade 5: a day away",
+      "of": "e0c29524",
+      "at": [
+        "southlake-christian:retreats.cells[2].title"
+      ],
+      "t": "कक्षा 5: स्कूल से बाहर एक दिन"
+    },
+    {
+      "text": "Fifth graders spend a school day at a local venue.",
+      "of": "9173a4b9",
+      "at": [
+        "southlake-christian:retreats.cells[2].text"
+      ],
+      "t": "पाँचवीं कक्षा के छात्र स्कूल का एक दिन पास की किसी जगह पर बिताते हैं।"
+    },
+    {
+      "text": "Lower School: day trips",
+      "of": "885fca32",
+      "at": [
+        "southlake-christian:retreats.cells[3].title"
+      ],
+      "t": "Lower School: दिन भर की यात्राएँ"
+    },
+    {
+      "text": "Lower School students take a number of day trips. The school names the Billy Graham Library, the Duke Energy Exploratorium and the annual Rural Hill Amazing Maize Maze.",
+      "of": "a5e3035a",
+      "at": [
+        "southlake-christian:retreats.cells[3].text"
+      ],
+      "t": "Lower School के छात्र दिन भर की कई यात्राओं पर जाते हैं। स्कूल इनमें Billy Graham Library, Duke Energy Exploratorium और हर साल होने वाले Rural Hill Amazing Maize Maze के नाम देता है।"
+    },
+    {
+      "text": "A student leadership role.",
+      "of": "5ef06794",
+      "at": [
+        "southlake-christian:retreats.note.strong"
+      ],
+      "t": "छात्रों के लिए नेतृत्व की एक भूमिका।"
+    },
+    {
+      "text": "A Windy Gap Leadership Committee is one of the Upper School’s student leadership roles.",
+      "of": "cab935de",
+      "at": [
+        "southlake-christian:retreats.note.text"
+      ],
+      "t": "Windy Gap Leadership Committee, Upper School में छात्रों की नेतृत्व भूमिकाओं में से एक है।"
+    },
+    {
+      "text": "The school’s pages do not say whether Windy Gap is required, or whether tuition covers it.",
+      "of": "ad23f033",
+      "at": [
+        "southlake-christian:retreats.note.muted"
+      ],
+      "t": "स्कूल के पेजों में यह नहीं बताया गया है कि Windy Gap जाना अनिवार्य है या नहीं, या इसका ख़र्च ट्यूशन में शामिल है या नहीं।"
+    },
+    {
+      "text": "Where Upper School students talk about faith in smaller groups: weekly advisory, Bible studies led by teachers and by students, a discipleship club and a Friday morning fellowship.",
+      "of": "6ed1f45e",
+      "at": [
+        "southlake-christian:groups.headline"
+      ],
+      "t": "जहाँ Upper School के छात्र छोटे समूहों में आस्था पर बात करते हैं: साप्ताहिक एडवाइज़री, शिक्षकों और छात्रों की अगुवाई वाले बाइबल अध्ययन, शिष्यता का एक क्लब और शुक्रवार की सुबह की एक संगति।"
+    },
+    {
+      "text": "Advisory",
+      "of": "1597c5ce",
+      "at": [
+        "southlake-christian:groups.entries[0].title"
+      ],
+      "t": "एडवाइज़री"
+    },
+    {
+      "text": "Each high school teacher mentors a small group of students in weekly Advisory sessions. The school says the sessions build deep relationships and encourage spiritual growth.",
+      "of": "1a669c00",
+      "at": [
+        "southlake-christian:groups.entries[0].text"
+      ],
+      "t": "High School का हर शिक्षक साप्ताहिक एडवाइज़री सत्रों में छात्रों के एक छोटे समूह का मार्गदर्शन करता है। स्कूल का कहना है कि ये सत्र गहरे रिश्ते बनाते हैं और आध्यात्मिक विकास को बढ़ावा देते हैं।"
+    },
+    {
+      "text": "Grade-level Bible studies",
+      "of": "e53eb688",
+      "at": [
+        "southlake-christian:groups.entries[1].title"
+      ],
+      "t": "हर कक्षा-स्तर के बाइबल अध्ययन"
+    },
+    {
+      "text": "The Upper School has Bible studies for each grade level, led by teachers.",
+      "of": "fd7dd301",
+      "at": [
+        "southlake-christian:groups.entries[1].text"
+      ],
+      "t": "Upper School में हर कक्षा-स्तर के लिए बाइबल अध्ययन हैं, जिनकी अगुवाई शिक्षक करते हैं।"
+    },
+    {
+      "text": "Bible Study club",
+      "of": "ac2ac464",
+      "at": [
+        "southlake-christian:groups.entries[2].title"
+      ],
+      "t": "बाइबल अध्ययन क्लब"
+    },
+    {
+      "text": "A student-led club.",
+      "of": "4428d2e1",
+      "at": [
+        "southlake-christian:groups.entries[2].text"
+      ],
+      "t": "छात्र-संचालित क्लब।"
+    },
+    {
+      "text": "Crown & Anchor Discipleship Club",
+      "of": "cc2e0e3c",
+      "at": [
+        "southlake-christian:groups.entries[3].title"
+      ],
+      "t": "Crown & Anchor Discipleship Club"
+    },
+    {
+      "text": "For Upper School girls who have a passion to follow Christ. Members discuss biblical topics, grow as disciples of Christ and learn to mentor others. The club meets every week during lunch.",
+      "of": "0ffb4619",
+      "at": [
+        "southlake-christian:groups.entries[3].text"
+      ],
+      "t": "Upper School की उन छात्राओं के लिए, जिनमें मसीह के पीछे चलने का जुनून है। सदस्य बाइबल से जुड़े विषयों पर चर्चा करती हैं, मसीह की शिष्या के रूप में बढ़ती हैं और दूसरों का मार्गदर्शन करना सीखती हैं। क्लब हर सप्ताह लंच के समय मिलता है।"
+    },
+    {
+      "text": "Student Mission Fellowship",
+      "of": "c0de3c33",
+      "at": [
+        "southlake-christian:groups.entries[4].title",
+        "southlake-christian:service.entries[1].title"
+      ],
+      "t": "Student Mission Fellowship"
+    },
+    {
+      "text": "Upper School students meet every Friday at 7:15 a.m. in the Mezzanine. The group leads the school’s work with Caterpillar Ministries, which the Service & Missions card describes.",
+      "of": "b3200de0",
+      "at": [
+        "southlake-christian:groups.entries[4].text"
+      ],
+      "t": "Upper School के छात्र हर शुक्रवार सुबह 7:15 बजे Mezzanine में मिलते हैं। Caterpillar Ministries के साथ स्कूल के काम की अगुवाई यह समूह करता है। उस काम के बारे में सेवा और मिशन कार्ड में बताया गया है।"
+    },
+    {
+      "text": "Every group on this card is in the Upper School.",
+      "of": "79c58db8",
+      "at": [
+        "southlake-christian:groups.note.text"
+      ],
+      "t": "इस कार्ड का हर समूह Upper School का है।"
+    },
+    {
+      "text": "The school’s pages describe no small faith groups for Lower or Middle School students. The school also names Bible Journaling as an after-school program, but its public pages do not say which grades it is for.",
+      "of": "6bb1c7c6",
+      "at": [
+        "southlake-christian:groups.note.muted"
+      ],
+      "t": "स्कूल के पेजों में Lower या Middle School के छात्रों के लिए आस्था के किसी छोटे समूह का वर्णन नहीं है। छुट्टी के बाद के अपने कार्यक्रमों में स्कूल Bible Journaling (बाइबल जर्नल लेखन) का नाम भी देता है, लेकिन उसके सार्वजनिक पेजों में यह नहीं बताया गया है कि वह किन कक्षाओं के लिए है।"
+    },
+    {
+      "text": "The school’s mission, what it hopes its students become, its vision and core values, and its statement of faith, in the school’s own words.",
+      "of": "7303ab5f",
+      "at": [
+        "southlake-christian:beliefs.headline"
+      ],
+      "t": "स्कूल का मिशन, वह अपने छात्रों को कैसा बनते देखना चाहता है, उसका विज़न और मूल मूल्य, और उसका आस्था-वक्तव्य, स्कूल के अपने शब्दों में।"
+    },
+    {
+      "text": "“SouthLake Christian Academy exists for the sake of God’s glory and mission to proclaim the gospel, educating and discipling the whole person in all aspects of God’s reality.”",
+      "of": "4603290f",
+      "at": [
+        "southlake-christian:beliefs.mission"
+      ],
+      "t": "“SouthLake Christian Academy परमेश्वर की महिमा और सुसमाचार सुनाने के उसके मिशन के लिए है, और परमेश्वर की वास्तविकता के हर पहलू में पूरे व्यक्ति को शिक्षित करता है और शिष्य बनाता है।”"
+    },
+    {
+      "text": "Faithful disciples of Christ",
+      "of": "142381c8",
+      "at": [
+        "southlake-christian:beliefs.outcomes[0].name"
+      ],
+      "t": "मसीह के विश्वासयोग्य शिष्य"
+    },
+    {
+      "text": "Demonstrate in word and deed a personal knowledge of Christ as Savior. Pursue ongoing spiritual formation. Possess a growing knowledge of the Bible. Exemplify biblical Christian values, particularly those of the beatitudes and the fruit of the Spirit. Reveal a commitment to spiritual disciplines. Reveal a commitment to involvement in a local church.",
+      "of": "706656d6",
+      "at": [
+        "southlake-christian:beliefs.outcomes[0].text"
+      ],
+      "t": "वचन और कर्म से दिखाते हैं कि वे मसीह को उद्धारकर्ता के रूप में व्यक्तिगत रूप से जानते हैं। लगातार आत्मिक विकास की खोज में रहते हैं। बाइबल का बढ़ता हुआ ज्ञान रखते हैं। बाइबल के मसीही मूल्यों की मिसाल बनते हैं, ख़ास तौर पर धन्य-वचनों (beatitudes) और आत्मा के फल की। आत्मिक अनुशासनों के प्रति प्रतिबद्धता दिखाते हैं। किसी स्थानीय चर्च से जुड़े रहने की प्रतिबद्धता दिखाते हैं।"
+    },
+    {
+      "text": "Influential leaders",
+      "of": "bfd291f4",
+      "at": [
+        "southlake-christian:beliefs.outcomes[1].name"
+      ],
+      "t": "प्रभावशाली अगुवे"
+    },
+    {
+      "text": "Exemplify leadership in their spheres of influence. Fulfill their personal and professional responsibilities. Practice servant leadership. Reveal global competencies and cultural awareness.",
+      "of": "8f02bd64",
+      "at": [
+        "southlake-christian:beliefs.outcomes[1].text"
+      ],
+      "t": "अपने प्रभाव के दायरे में नेतृत्व की मिसाल बनते हैं। अपनी व्यक्तिगत और पेशेवर ज़िम्मेदारियाँ पूरी करते हैं। सेवक-नेतृत्व का अभ्यास करते हैं। वैश्विक योग्यताएँ और सांस्कृतिक समझ दिखाते हैं।"
+    },
+    {
+      "text": "Life-long learners",
+      "of": "44571066",
+      "at": [
+        "southlake-christian:beliefs.outcomes[2].name"
+      ],
+      "t": "जीवन भर सीखने वाले"
+    },
+    {
+      "text": "Pursue continuous intellectual growth. Show the academic competence necessary for their future pursuits. Communicate effectively in verbal, written and digital forms. Persevere through adversity. Are adept at problem solving skills.",
+      "of": "325b9d2b",
+      "at": [
+        "southlake-christian:beliefs.outcomes[2].text"
+      ],
+      "t": "लगातार बौद्धिक विकास की खोज में रहते हैं। वह शैक्षणिक योग्यता दिखाते हैं जो उनके भविष्य के लक्ष्यों के लिए ज़रूरी है। बोलकर, लिखकर और डिजिटल माध्यमों में असरदार ढंग से अपनी बात रखते हैं। मुश्किलों में भी डटे रहते हैं। समस्याएँ सुलझाने में कुशल हैं।"
+    },
+    {
+      "text": "Exemplary citizens",
+      "of": "ec0997f1",
+      "at": [
+        "southlake-christian:beliefs.outcomes[3].name"
+      ],
+      "t": "आदर्श नागरिक"
+    },
+    {
+      "text": "Live out the requirements of Micah 6:8 to do justly, love mercy, and walk humbly with God. Demonstrate moral and spiritual integrity. Model biblical stewardship. Act responsibly in their local communities and in broader global contexts. Demonstrate the ability to relate with empathy to people from other cultures and to respect the image of God in every individual. Seek to improve the lives of others within their sphere of influence.",
+      "of": "9a332560",
+      "at": [
+        "southlake-christian:beliefs.outcomes[3].text"
+      ],
+      "t": "Micah 6:8 की माँगों को जीते हैं: न्याय करना, दया से प्रेम रखना और परमेश्वर के साथ नम्रता से चलना। नैतिक और आत्मिक ईमानदारी दिखाते हैं। बाइबल के अनुसार भंडारीपन (stewardship) का आदर्श रखते हैं। अपने स्थानीय समुदायों में और व्यापक वैश्विक संदर्भों में ज़िम्मेदारी से काम करते हैं। दूसरी संस्कृतियों के लोगों से सहानुभूति के साथ जुड़ने की और हर व्यक्ति में परमेश्वर के स्वरूप का सम्मान करने की योग्यता दिखाते हैं। अपने प्रभाव के दायरे में दूसरों का जीवन बेहतर बनाने की कोशिश करते हैं।"
+    },
+    {
+      "text": "Four kinds of graduate, four core values.",
+      "of": "b2bba553",
+      "at": [
+        "southlake-christian:beliefs.note.strong"
+      ],
+      "t": "चार तरह के स्नातक, चार मूल मूल्य।"
+    },
+    {
+      "text": "The school calls the four groups above its Expected Student Outcomes. The core values are Respect, Integrity, Kindness and Joy.",
+      "of": "7eb7c900",
+      "at": [
+        "southlake-christian:beliefs.note.text"
+      ],
+      "t": "स्कूल ऊपर दिए चार समूहों को अपने Expected Student Outcomes (छात्रों से अपेक्षित परिणाम) कहता है। मूल मूल्य हैं सम्मान, ईमानदारी, दयालुता और आनंद।"
+    },
+    {
+      "text": "The school’s vision: “That Christ may be preeminent in all things (Colossians 1:18).”",
+      "of": "7a9f07e6",
+      "at": [
+        "southlake-christian:beliefs.note.muted"
+      ],
+      "t": "स्कूल का विज़न: “ताकि सब बातों में मसीह ही प्रधान ठहरे (कुलुस्सियों 1:18)।”"
+    },
+    {
+      "text": "“We believe the Scriptures of the Old and New Testament are verbally-inspired by God, wherein He reveals Himself to humankind, and reveals His will and ways for all men and women; and which are of supreme and final authority in faith, life and standards of education. The Scriptures teach: That there is one God, the Creator of heaven and earth and all things in them, who eternally exists in three persons: Father, Son and Holy Spirit, who are the same in essence and equal in every divine perfection.”",
+      "of": "1bd56c30",
+      "at": [
+        "southlake-christian:beliefs.articles[0]"
+      ],
+      "t": "“हम विश्वास करते हैं कि पुराने और नए नियम का पवित्रशास्त्र शब्दशः परमेश्वर की प्रेरणा से रचा गया है, जिसमें वह मानव जाति पर अपने आप को प्रकट करता है, और सभी पुरुषों और स्त्रियों के लिए अपनी इच्छा और अपने मार्ग प्रकट करता है; और यह विश्वास, जीवन और शिक्षा के मानकों में सर्वोच्च और अंतिम अधिकार रखता है। पवित्रशास्त्र सिखाता है: कि परमेश्वर एक है, जो स्वर्ग और पृथ्वी और उनमें की सब वस्तुओं का सृष्टिकर्ता है, और अनंतकाल से तीन व्यक्तियों में विद्यमान है: पिता, पुत्र और पवित्र आत्मा, जो तत्व में एक ही हैं और हर ईश्वरीय सिद्धता में समान हैं।”"
+    },
+    {
+      "text": "“That God has a perfect knowledge of all His works, of the final issue of every event, and of the end life condition of every intelligent creature; and consequently has a concerted plan in relation to creation, providence and grace, from eternity.”",
+      "of": "10ca590f",
+      "at": [
+        "southlake-christian:beliefs.articles[1]"
+      ],
+      "t": "“कि परमेश्वर को अपने सब कार्यों का, हर घटना के अंतिम परिणाम का, और हर बुद्धिमान प्राणी के जीवन के अंत की दशा का सिद्ध ज्ञान है; और इसलिए सृष्टि, ईश्वरीय प्रबंध और अनुग्रह के संबंध में उसकी अनंतकाल से एक सुव्यवस्थित योजना है।”"
+    },
+    {
+      "text": "“That God created man in his own image, holy, upright, and constituted him, in regard to the moral state of his posterity, their public head and representative.”",
+      "of": "1cd64276",
+      "at": [
+        "southlake-christian:beliefs.articles[2]"
+      ],
+      "t": "“कि परमेश्वर ने मनुष्य को अपने ही स्वरूप में, पवित्र और सीधा-सच्चा रचा, और उसकी संतान की नैतिक दशा के संबंध में उसे उनका सार्वजनिक प्रधान और प्रतिनिधि ठहराया।”"
+    },
+    {
+      "text": "“That man fell from his state of innocence and holiness through disobedience to God’s command. That consequent upon man’s fall and apostasy from God, man lost his spiritual life, becoming dead in sin and subject to the power of the devil. This spiritual death has been transmitted to the entire human race so that every person comes into existence with a heart deceitful above all things and in a state of entire moral depravity, under God’s wrath and judgment, and needs regeneration of soul, body and mind.”",
+      "of": "4f4c579b",
+      "at": [
+        "southlake-christian:beliefs.articles[3]"
+      ],
+      "t": "“कि मनुष्य परमेश्वर की आज्ञा न मानने के कारण अपनी निर्दोषता और पवित्रता की दशा से गिर गया। कि मनुष्य के पतन और परमेश्वर से उसके विमुख हो जाने के परिणामस्वरूप, मनुष्य ने अपना आत्मिक जीवन खो दिया, और वह पाप में मरा हुआ और शैतान की शक्ति के अधीन हो गया। यह आत्मिक मृत्यु पूरी मानव जाति में पहुँची है, जिससे हर व्यक्ति ऐसे हृदय के साथ अस्तित्व में आता है जो सब वस्तुओं से अधिक धोखा देने वाला है, और पूर्ण नैतिक भ्रष्टता की दशा में, परमेश्वर के क्रोध और न्याय के अधीन होता है, और उसे आत्मा, देह और मन के नए जन्म की आवश्यकता है।”"
+    },
+    {
+      "text": "“That Jesus Christ, the only begotten Son of God, is the eternal Word manifested in the flesh; He was conceived by the Holy Spirit, and born of the Virgin Mary; He is true God and true man. That for the purpose of carrying forward the work of man’s redemption, the Lord Jesus Christ has suffered and died for our sins according to the Scripture, as a representative and substitutionary sacrifice. He arose from the dead in His glorified body, ascended into heaven, and as our great High Priest and Advocate He ever lives to make intercession for us. He lives on high as Head of the Church, and shall return to earth to judge the world and reign over all.”",
+      "of": "94d84750",
+      "at": [
+        "southlake-christian:beliefs.articles[4]"
+      ],
+      "t": "“कि यीशु मसीह, परमेश्वर का एकलौता पुत्र, देह में प्रकट हुआ अनंत वचन है; वह पवित्र आत्मा से गर्भ में आया, और कुँवारी मरियम से जन्मा; वह सच्चा परमेश्वर और सच्चा मनुष्य है। कि मनुष्य के छुटकारे के कार्य को आगे बढ़ाने के लिए, प्रभु यीशु मसीह ने पवित्रशास्त्र के अनुसार, एक प्रतिनिधि और स्थानापन्न बलिदान के रूप में, हमारे पापों के लिए दुख उठाया और मर गया। वह अपनी महिमामय देह में मरे हुओं में से जी उठा, स्वर्ग पर चढ़ गया, और हमारे महान महायाजक और सहायक के रूप में हमारे लिए विनती करने को सदा जीवित है। वह कलीसिया के सिर के रूप में ऊँचे पर जीवित है, और संसार का न्याय करने और सब पर राज्य करने के लिए पृथ्वी पर लौटेगा।”"
+    },
+    {
+      "text": "“That all who place full faith on Christ’s name are justified on the grounds of His shed blood and receive the gift of eternal life by the grace of God, thus becoming children of God.”",
+      "of": "c4a0dfd3",
+      "at": [
+        "southlake-christian:beliefs.articles[5]"
+      ],
+      "t": "“कि वे सब जो मसीह के नाम पर पूरा विश्वास रखते हैं, उसके बहाए गए लहू के आधार पर धर्मी ठहराए जाते हैं और परमेश्वर के अनुग्रह से अनंत जीवन का वरदान पाते हैं, और इस प्रकार परमेश्वर की संतान बन जाते हैं।”"
+    },
+    {
+      "text": "“That the Holy Spirit, the third person of the God-head, convicts men of sin, and regenerates believers unto a holy life; He is the Teacher of the Word of God; He is the Light of our minds, our affections, and our morals. That sanctification is a divine and progressive work of the Holy Spirit whereby God sets the believer apart and works out, in, and through him by means of a submissive will that which is well- pleasing to Himself through Jesus Christ. This work culminates in the redemption of the body. The renewed man in Christ is enabled to worship and serve God and to enjoy Him forever.”",
+      "of": "b22c17ff",
+      "at": [
+        "southlake-christian:beliefs.articles[6]"
+      ],
+      "t": "“कि पवित्र आत्मा, परमेश्वरत्व का तीसरा व्यक्ति, मनुष्यों को पाप के विषय में कायल करता है, और विश्वासियों को पवित्र जीवन के लिए नया जन्म देता है; वह परमेश्वर के वचन का शिक्षक है; वह हमारे मन, हमारी भावनाओं और हमारी नैतिकता की ज्योति है। कि पवित्रीकरण पवित्र आत्मा का एक ईश्वरीय और निरंतर बढ़ने वाला कार्य है, जिसके द्वारा परमेश्वर विश्वासी को अलग करता है और उसकी समर्पित इच्छा के माध्यम से उसमें, उसके द्वारा और उसके जीवन में वह सब पूरा करता है जो यीशु मसीह के द्वारा उसे भाता है। यह कार्य देह के छुटकारे में अपनी पूर्णता तक पहुँचता है। मसीह में नया किया गया मनुष्य परमेश्वर की आराधना और सेवा करने और सदा उसका आनंद लेने के योग्य बनाया जाता है।”"
+    },
+    {
+      "text": "The school is affiliated with SouthLake Presbyterian Church. Members of the church founded it, and it holds to the church’s doctrine.",
+      "of": "0c94d683",
+      "at": [
+        "southlake-christian:church.headline"
+      ],
+      "t": "स्कूल SouthLake Presbyterian Church से संबद्ध है। उस चर्च के सदस्यों ने इसकी स्थापना की, और यह चर्च के सिद्धांत को मानता है।"
+    },
+    {
+      "text": "“As a school affiliated with SouthLake Presbyterian Church, we affirm and embrace the fuller expression of the church’s doctrinal position as found in the Westminster Confession of Faith, the Larger Catechism, and the Shorter Catechism, which together are a reliable arbiter of doctrinal disagreement.”",
+      "of": "6ad41fdd",
+      "at": [
+        "southlake-christian:church.relationship"
+      ],
+      "t": "“SouthLake Presbyterian Church से संबद्ध स्कूल के रूप में, हम चर्च के सैद्धांतिक मत की उस पूर्णतर अभिव्यक्ति की पुष्टि करते हैं और उसे अपनाते हैं, जो Westminster Confession of Faith (वेस्टमिंस्टर विश्वास-अंगीकार), Larger Catechism (बड़ी धर्म-प्रश्नोत्तरी) और Shorter Catechism (छोटी धर्म-प्रश्नोत्तरी) में दी गई है। ये तीनों मिलकर सिद्धांत से जुड़े मतभेदों के एक भरोसेमंद निर्णायक हैं।”"
+    },
+    {
+      "text": "Doctrine",
+      "of": "54c8aabf",
+      "at": [
+        "southlake-christian:church.rows[0].label"
+      ],
+      "t": "सिद्धांत"
+    },
+    {
+      "text": "The school affirms the church’s doctrinal position. It is found in the Westminster Confession of Faith, the Larger Catechism and the Shorter Catechism. The handbook calls the three together a reliable guide when people disagree about doctrine.",
+      "of": "5433e180",
+      "at": [
+        "southlake-christian:church.rows[0].detail"
+      ],
+      "t": "स्कूल चर्च के सैद्धांतिक मत की पुष्टि करता है। यह मत Westminster Confession of Faith, Larger Catechism और Shorter Catechism में दिया गया है। हैंडबुक कहती है कि जब सिद्धांत पर लोगों में मतभेद हो, तो ये तीनों मिलकर भरोसेमंद मार्गदर्शक हैं।"
+    },
+    {
+      "text": "Founders",
+      "of": "8b072f65",
+      "at": [
+        "southlake-christian:church.rows[1].label"
+      ],
+      "t": "संस्थापक"
+    },
+    {
+      "text": "Members of SouthLake Presbyterian Church founded the school. They meant it to prepare students for college and to proclaim Christ while welcoming students of all faiths.",
+      "of": "139998d9",
+      "at": [
+        "southlake-christian:church.rows[1].detail"
+      ],
+      "t": "SouthLake Presbyterian Church के सदस्यों ने स्कूल की स्थापना की। वे चाहते थे कि स्कूल छात्रों को कॉलेज के लिए तैयार करे और मसीह का प्रचार करे, और साथ ही सभी धर्मों के छात्रों का स्वागत करे।"
+    },
+    {
+      "text": "First home",
+      "of": "5bff4cc0",
+      "at": [
+        "southlake-christian:church.rows[2].label"
+      ],
+      "t": "पहली जगह"
+    },
+    {
+      "text": "The school opened in the fall of 1994 in rented rooms at Huntersville First Baptist Church, with 23 students and three teachers.",
+      "of": "0d6c4d70",
+      "at": [
+        "southlake-christian:church.rows[2].detail"
+      ],
+      "t": "स्कूल 1994 के पतझड़ में Huntersville First Baptist Church के किराए के कमरों में, 23 छात्रों और तीन शिक्षकों के साथ खुला।"
+    },
+    {
+      "text": "What the pages leave out.",
+      "of": "137294df",
+      "at": [
+        "southlake-christian:church.note.strong"
+      ],
+      "t": "पेजों में क्या नहीं बताया गया है।"
+    },
+    {
+      "text": "The school’s pages do not give the church a role on the Board of Trustees or a tuition discount for its members.",
+      "of": "8abf64cd",
+      "at": [
+        "southlake-christian:church.note.text"
+      ],
+      "t": "स्कूल के पेजों में न्यासी बोर्ड (Board of Trustees) में चर्च की किसी भूमिका का, या चर्च के सदस्यों के लिए ट्यूशन में किसी छूट का ज़िक्र नहीं है।"
+    },
+    {
+      "text": "They also do not say whether the church and the school share a campus.",
+      "of": "ce1ec059",
+      "at": [
+        "southlake-christian:church.note.muted"
+      ],
+      "t": "उनमें यह भी नहीं बताया गया है कि चर्च और स्कूल का कैंपस एक ही है या नहीं।"
+    },
+    {
+      "text": "Students of all faiths",
+      "of": "84cea63a",
+      "at": [
+        "southlake-christian:families.groups[0].rows[0].label"
+      ],
+      "t": "सभी धर्मों के छात्र"
+    },
+    {
+      "text": "The school says its founders meant it to proclaim Christ while welcoming students of all faiths. The handbook says the school admits students regardless of creed.",
+      "of": "5147390e",
+      "at": [
+        "southlake-christian:families.groups[0].rows[0].detail"
+      ],
+      "t": "स्कूल का कहना है कि उसके संस्थापक चाहते थे कि वह मसीह का प्रचार करे और साथ ही सभी धर्मों के छात्रों का स्वागत करे। हैंडबुक कहती है कि स्कूल छात्रों को उनके धर्म-मत (creed) की परवाह किए बिना प्रवेश देता है।"
+    },
+    {
+      "text": "The public pages do not say whether a parent must be a Christian.",
+      "of": "5d01598a",
+      "at": [
+        "southlake-christian:families.groups[0].rows[1].detail"
+      ],
+      "t": "सार्वजनिक पेजों में यह नहीं बताया गया है कि अभिभावक का मसीही होना ज़रूरी है या नहीं।"
+    },
+    {
+      "text": "The published application steps ask for a teacher survey or recommendation. They do not mention a pastor.",
+      "of": "8178af86",
+      "at": [
+        "southlake-christian:families.groups[0].rows[2].detail"
+      ],
+      "t": "प्रकाशित आवेदन चरणों में शिक्षक का सर्वेक्षण फ़ॉर्म या सिफ़ारिश माँगी जाती है। उनमें पादरी का ज़िक्र नहीं है।"
+    },
+    {
+      "text": "Church attendance",
+      "of": "043c85ed",
+      "at": [
+        "southlake-christian:families.groups[0].rows[3].label"
+      ],
+      "t": "चर्च में उपस्थिति"
+    },
+    {
+      "text": "The public pages do not say whether a family must attend a church. The school does hope its students will commit to involvement in a local church.",
+      "of": "4ec8b0ba",
+      "at": [
+        "southlake-christian:families.groups[0].rows[3].detail"
+      ],
+      "t": "सार्वजनिक पेजों में यह नहीं बताया गया है कि परिवार का किसी चर्च में जाना ज़रूरी है या नहीं। लेकिन स्कूल को उम्मीद है कि उसके छात्र किसी स्थानीय चर्च से जुड़े रहने की प्रतिबद्धता रखेंगे।"
+    },
+    {
+      "text": "Signing a statement of faith",
+      "of": "c7fdacc3",
+      "at": [
+        "southlake-christian:families.groups[0].rows[4].label"
+      ],
+      "t": "आस्था-वक्तव्य पर हस्ताक्षर"
+    },
+    {
+      "text": "The published application steps list no statement to sign. The online application and the enrollment contract sit behind a login.",
+      "of": "2eea0329",
+      "at": [
+        "southlake-christian:families.groups[0].rows[4].detail"
+      ],
+      "t": "प्रकाशित आवेदन चरणों में हस्ताक्षर करने के लिए कोई वक्तव्य नहीं है। ऑनलाइन आवेदन और नामांकन अनुबंध लॉगिन के पीछे हैं।"
+    },
+    {
+      "text": "The school says all classes from junior kindergarten through grade 12 attend chapel. It does not say whether chapel is required.",
+      "of": "de091beb",
+      "at": [
+        "southlake-christian:families.groups[1].rows[0].detail"
+      ],
+      "t": "स्कूल का कहना है कि Junior Kindergarten से कक्षा 12 तक की सभी कक्षाएँ चैपल में जाती हैं। वह यह नहीं बताता कि चैपल अनिवार्य है या नहीं।"
+    },
+    {
+      "text": "From the handbook’s Upper School section: “All students must take a Bible class each year.”",
+      "of": "b8d40fe6",
+      "at": [
+        "southlake-christian:families.groups[1].rows[1].detail"
+      ],
+      "t": "हैंडबुक के Upper School वाले भाग से: “सभी छात्रों को हर साल बाइबल की एक कक्षा लेनी होगी।”"
+    },
+    {
+      "text": "Christian values, on and off campus",
+      "of": "95af962c",
+      "at": [
+        "southlake-christian:families.groups[1].rows[2].label"
+      ],
+      "t": "मसीही मूल्य, कैंपस पर और कैंपस के बाहर"
+    },
+    {
+      "text": "“Students and parents are expected to be positive and contributing members of SLCA by their adherence to the policies and procedures of SLCA and by their reflection of Christian values both on and off campus.”",
+      "of": "5e3e0d90",
+      "at": [
+        "southlake-christian:families.groups[1].rows[2].detail"
+      ],
+      "t": "“छात्रों और अभिभावकों से अपेक्षा है कि वे SLCA की नीतियों और प्रक्रियाओं का पालन करके, और कैंपस पर और कैंपस के बाहर, दोनों जगह मसीही मूल्यों को दर्शाकर, SLCA के सकारात्मक और योगदान देने वाले सदस्य बनें।”"
+    },
+    {
+      "text": "Opting out",
+      "of": "1f951b06",
+      "at": [
+        "southlake-christian:families.groups[1].rows[3].label",
+        "trinity-episcopal:families.groups[1].rows[2].label"
+      ],
+      "t": "छूट लेना (opt out)"
+    },
+    {
+      "text": "The public pages do not say whether a family may opt a child out of chapel or Bible class.",
+      "of": "52342d80",
+      "at": [
+        "southlake-christian:families.groups[1].rows[3].detail"
+      ],
+      "t": "सार्वजनिक पेजों में यह नहीं बताया गया है कि कोई परिवार अपने बच्चे को चैपल या बाइबल की कक्षा से छूट दिला सकता है या नहीं।"
+    },
+    {
+      "text": "“SouthLake Christian seeks to hire professional, qualified individuals who love Jesus Christ and teach a Biblical worldview.”",
+      "of": "74966593",
+      "at": [
+        "southlake-christian:families.groups[2].rows[0].detail"
+      ],
+      "t": "“SouthLake Christian ऐसे पेशेवर और योग्य लोगों को नियुक्त करना चाहता है जो यीशु मसीह से प्रेम करते हों और बाइबल-आधारित विश्वदृष्टि से पढ़ाते हों।”"
+    },
+    {
+      "text": "Faith is part of the program.",
+      "of": "130f412a",
+      "at": [
+        "southlake-christian:families.note.strong"
+      ],
+      "t": "आस्था कार्यक्रम का हिस्सा है।"
+    },
+    {
+      "text": "The handbook says: “As part of our educational program, students participate in weekly chapel services, scripture readings, prayer sessions, and Bible classes.”",
+      "of": "d9ddfa74",
+      "at": [
+        "southlake-christian:families.note.text"
+      ],
+      "t": "हैंडबुक कहती है: “हमारे शैक्षिक कार्यक्रम के हिस्से के रूप में, छात्र साप्ताहिक चैपल, पवित्रशास्त्र के पाठ, प्रार्थना सत्रों और बाइबल की कक्षाओं में भाग लेते हैं।”"
+    },
+    {
+      "text": "Students serve through yearly drives, a Friday morning fellowship, Missions Week and Learn and Serve Week. Seniors take a mission trip to Puerto Rico each year.",
+      "of": "07cdd098",
+      "at": [
+        "southlake-christian:service.headline"
+      ],
+      "t": "छात्र हर साल के दान-संग्रह अभियानों, शुक्रवार की सुबह की एक संगति, मिशन सप्ताह (Missions Week) और सीखने और सेवा के सप्ताह (Learn and Serve Week) के ज़रिए सेवा करते हैं। अंतिम वर्ष के छात्र हर साल प्यूर्टो रिको की मिशन यात्रा पर जाते हैं।"
+    },
+    {
+      "text": "Yearly partners",
+      "of": "4dc94922",
+      "at": [
+        "southlake-christian:service.entries[0].title"
+      ],
+      "t": "हर साल के साझेदार"
+    },
+    {
+      "text": "Each year the school takes part in Operation Christmas Child through Samaritan’s Purse and partners with Caterpillar Ministries. It also supports the Love Brave House and its mission.",
+      "of": "10f2af59",
+      "at": [
+        "southlake-christian:service.entries[0].text"
+      ],
+      "t": "हर साल स्कूल Samaritan’s Purse के ज़रिए Operation Christmas Child में भाग लेता है और Caterpillar Ministries के साथ साझेदारी करता है। वह Love Brave House और उसके मिशन को भी सहयोग देता है।"
+    },
+    {
+      "text": "The group leads the work with Caterpillar Ministries: a toy drive for the Caterpillar Christmas Store, Happy Birthday Jesus gift bags, a Giving Tree fundraiser, tutoring and a food drive. Each member volunteers five hours per semester.",
+      "of": "32d47311",
+      "at": [
+        "southlake-christian:service.entries[1].text"
+      ],
+      "t": "Caterpillar Ministries के साथ काम की अगुवाई यह समूह करता है: Caterpillar Christmas Store के लिए खिलौना-संग्रह, Happy Birthday Jesus नाम के उपहार बैग, Giving Tree धन-संग्रह, पढ़ाई में मदद (tutoring) और खाद्य-संग्रह अभियान (food drive)। हर सदस्य प्रति सेमेस्टर पाँच घंटे स्वयंसेवा करता है।"
+    },
+    {
+      "text": "Each spring the school community gathers for chapel services focused on global mission work. The school says the week inspires students to pray, give and go.",
+      "of": "c8ee2b83",
+      "at": [
+        "southlake-christian:service.entries[2].text"
+      ],
+      "t": "हर वसंत में स्कूल समुदाय ऐसे चैपलों के लिए इकट्ठा होता है जिनका ध्यान दुनिया भर के मिशन कार्य पर रहता है। स्कूल का कहना है कि यह सप्ताह छात्रों को प्रार्थना करने, देने और जाने की प्रेरणा देता है।"
+    },
+    {
+      "text": "It falls in spring 2027 on the 2026–27 calendar.",
+      "of": "9926d57f",
+      "at": [
+        "southlake-christian:service.entries[2].muted"
+      ],
+      "t": "2026–27 के कैलेंडर में यह वसंत 2027 में है।"
+    },
+    {
+      "text": "Learn and Serve Week",
+      "of": "965180e9",
+      "at": [
+        "southlake-christian:service.entries[3].title"
+      ],
+      "t": "सीखने और सेवा का सप्ताह (Learn and Serve Week)"
+    },
+    {
+      "text": "Students step out of the classroom to work directly on community projects. Freshmen serve for three days with the school’s mission partners, in small groups with faculty leaders. Sophomores work with local organizations, aiding relief efforts for Hurricane Helene victims.",
+      "of": "2eab3020",
+      "at": [
+        "southlake-christian:service.entries[3].text"
+      ],
+      "t": "छात्र कक्षा से बाहर निकलकर सीधे सामुदायिक परियोजनाओं पर काम करते हैं। नौवीं कक्षा के छात्र तीन दिन स्कूल के मिशन साझेदारों के साथ सेवा करते हैं, शिक्षकों की अगुवाई वाले छोटे समूहों में। दसवीं कक्षा के छात्र स्थानीय संगठनों के साथ काम करते हैं और Hurricane Helene के पीड़ितों के लिए राहत कार्य में मदद करते हैं।"
+    },
+    {
+      "text": "Senior mission trip",
+      "of": "75352f72",
+      "at": [
+        "southlake-christian:service.entries[4].title"
+      ],
+      "t": "अंतिम वर्ष के छात्रों की मिशन यात्रा"
+    },
+    {
+      "text": "Each year the school sends seniors on a mission trip to Puerto Rico. They serve local children and families through hands-on ministry, community outreach and school projects.",
+      "of": "f7da2629",
+      "at": [
+        "southlake-christian:service.entries[4].text"
+      ],
+      "t": "स्कूल हर साल अंतिम वर्ष के छात्रों को प्यूर्टो रिको की मिशन यात्रा पर भेजता है। वे सेवकाई के व्यावहारिक काम, सामुदायिक सेवा और स्कूल परियोजनाओं के ज़रिए वहाँ के बच्चों और परिवारों की सेवा करते हैं।"
+    },
+    {
+      "text": "The 2026–27 calendar has the trip in winter 2027. The 2025-26 school profile also lists a Sophomore Missions Trip to Appalachia.",
+      "of": "5f36a079",
+      "at": [
+        "southlake-christian:service.entries[4].muted"
+      ],
+      "t": "2026–27 के कैलेंडर में यह यात्रा 2027 की सर्दियों में है। 2025-26 का स्कूल profile Appalachia की एक Sophomore Missions Trip (दसवीं कक्षा की मिशन यात्रा) भी सूचीबद्ध करता है।"
+    },
+    {
+      "text": "No hours for every student.",
+      "of": "2ac1e438",
+      "at": [
+        "southlake-christian:service.note.strong"
+      ],
+      "t": "हर छात्र के लिए घंटे तय नहीं।"
+    },
+    {
+      "text": "The school publishes no service-hour rule that applies to every student. The Student Mission Fellowship, the National Honor Society and the Beta Club each set hours for their own members.",
+      "of": "5993a692",
+      "at": [
+        "southlake-christian:service.note.text"
+      ],
+      "t": "स्कूल सेवा-घंटों का ऐसा कोई नियम प्रकाशित नहीं करता जो हर छात्र पर लागू हो। Student Mission Fellowship, National Honor Society और Beta Club, हर एक अपने सदस्यों के लिए घंटे तय करता है।"
+    },
+    {
+      "text": "The school’s pages do not say whether the senior trip is required.",
+      "of": "baf437cb",
+      "at": [
+        "southlake-christian:service.note.muted"
+      ],
+      "t": "स्कूल के पेजों में यह नहीं बताया गया है कि अंतिम वर्ष की यात्रा अनिवार्य है या नहीं।"
+    },
+    {
+      "text": "A chaplain, the Bible department chair, three Middle School Bible teachers, the Worship Leader and the Director of Student Life. Each email shown is the one in the school directory.",
+      "of": "594560ce",
+      "at": [
+        "southlake-christian:staff.headline"
+      ],
+      "t": "एक चैपलिन, बाइबल विभाग प्रमुख, Middle School में बाइबल के तीन शिक्षक, आराधना प्रमुख और छात्र जीवन निदेशक। यहाँ दिया हर ईमेल वही है जो स्कूल की डायरेक्टरी में है।"
+    },
+    {
+      "text": "Upper School Bible Teacher, Chaplain",
+      "of": "049d0b33",
+      "at": [
+        "southlake-christian:staff.people[0].role"
+      ],
+      "t": "Upper School बाइबल शिक्षक, चैपलिन (Chaplain)"
+    },
+    {
+      "text": "Upper School Bible Teacher, Department Chair",
+      "of": "03196056",
+      "at": [
+        "southlake-christian:staff.people[1].role"
+      ],
+      "t": "Upper School बाइबल शिक्षक, विभाग प्रमुख"
+    },
+    {
+      "text": "Middle School Bible Teacher",
+      "of": "34fdd534",
+      "at": [
+        "southlake-christian:staff.people[2].role"
+      ],
+      "t": "Middle School बाइबल शिक्षक"
+    },
+    {
+      "text": "Middle School Bible and History Teacher",
+      "of": "98192fb1",
+      "at": [
+        "southlake-christian:staff.people[3].role",
+        "southlake-christian:staff.people[4].role"
+      ],
+      "t": "Middle School बाइबल और इतिहास शिक्षक"
+    },
+    {
+      "text": "Worship Leader",
+      "of": "6a3a7e3e",
+      "at": [
+        "southlake-christian:staff.people[5].role"
+      ],
+      "t": "आराधना प्रमुख (Worship Leader)"
+    },
+    {
+      "text": "Director of Student Life",
+      "of": "c506f1f1",
+      "at": [
+        "southlake-christian:staff.people[6].role"
+      ],
+      "t": "छात्र जीवन निदेशक (Director of Student Life)"
+    },
+    {
+      "text": "Seminary training on the Bible faculty.",
+      "of": "bdc1cf21",
+      "at": [
+        "southlake-christian:staff.note.strong"
+      ],
+      "t": "बाइबल के शिक्षकों का सेमिनरी प्रशिक्षण।"
+    },
+    {
+      "text": "The chaplain holds a Master of Divinity from Reformed Theological Seminary and has 15 years in pastoral ministry. The department chair holds an M.A. in Philosophy from Southern Evangelical Seminary and a Ph.D. in Missiology (the study of Christian missions) from North-West University.",
+      "of": "da21a1c3",
+      "at": [
+        "southlake-christian:staff.note.muted"
+      ],
+      "t": "चैपलिन के पास Reformed Theological Seminary से Master of Divinity की डिग्री और पादरी की सेवकाई का 15 साल का अनुभव है। विभाग प्रमुख के पास Southern Evangelical Seminary से दर्शनशास्त्र में M.A. और North-West University से Missiology (मसीही मिशनों का अध्ययन) में Ph.D. है।"
+    },
+    {
+      "text": "A monthly morning gathering for dads, a fall Prayer Walk for families, and an open invitation to Lower School chapel.",
+      "of": "3747d954",
+      "at": [
+        "southlake-christian:parents.headline"
+      ],
+      "t": "पिताओं के लिए महीने में एक सुबह का मेल-मिलाप, परिवारों के लिए पतझड़ में एक प्रार्थना-यात्रा (Prayer Walk), और Lower School के चैपल में आने का खुला न्योता।"
+    },
+    {
+      "text": "Walking With Dads",
+      "of": "6b6201ae",
+      "at": [
+        "southlake-christian:parents.entries[0].title"
+      ],
+      "t": "Walking With Dads"
+    },
+    {
+      "text": "The school’s dads’ ministry. Dads gather in the Worship Center from 8:00 to 9:00 a.m., once a month from September to May on the 2026–27 calendar. All SouthLake Christian dads and their friends are welcome.",
+      "of": "a9c9aa9d",
+      "at": [
+        "southlake-christian:parents.entries[0].text"
+      ],
+      "t": "स्कूल में पिताओं की सेवकाई। 2026–27 के कैलेंडर में सितंबर से मई तक, महीने में एक बार, पिता सुबह 8:00 से 9:00 बजे तक Worship Center में इकट्ठा होते हैं। SouthLake Christian के सभी पिताओं और उनके दोस्तों का स्वागत है।"
+    },
+    {
+      "text": "The contact is Jason Piteo, the school’s chaplain.",
+      "of": "db89da1b",
+      "at": [
+        "southlake-christian:parents.entries[0].muted"
+      ],
+      "t": "संपर्क-व्यक्ति स्कूल के चैपलिन Jason Piteo हैं।"
+    },
+    {
+      "text": "Prayer Walk",
+      "of": "80d72107",
+      "at": [
+        "southlake-christian:parents.entries[1].title"
+      ],
+      "t": "प्रार्थना-यात्रा (Prayer Walk)"
+    },
+    {
+      "text": "One morning in November 2026 at the Wilcox Building, open to families.",
+      "of": "c44edcd1",
+      "at": [
+        "southlake-christian:parents.entries[1].text"
+      ],
+      "t": "नवंबर 2026 में एक सुबह, Wilcox Building में, परिवारों के लिए खुली।"
+    },
+    {
+      "text": "Parents are invited to attend the weekly Lower School chapel on Wednesday mornings.",
+      "of": "144f3c68",
+      "at": [
+        "southlake-christian:parents.entries[2].text"
+      ],
+      "t": "Lower School का साप्ताहिक चैपल बुधवार की सुबह होता है, और अभिभावक उसमें आमंत्रित हैं।"
+    },
+    {
+      "text": "Parent Teacher Fellowship (PTF)",
+      "of": "7f81cca1",
+      "at": [
+        "southlake-christian:parents.entries[3].title"
+      ],
+      "t": "Parent Teacher Fellowship (PTF) (अभिभावक-शिक्षक संगति)"
+    },
+    {
+      "text": "The parent group runs events, organizes volunteers and leads staff appreciation.",
+      "of": "ec310f52",
+      "at": [
+        "southlake-christian:parents.entries[3].text"
+      ],
+      "t": "अभिभावकों का यह समूह आयोजन कराता है, स्वयंसेवकों का इंतज़ाम करता है और स्टाफ़ के प्रति आभार जताने की अगुवाई करता है।"
+    },
+    {
+      "text": "Its page describes no Bible study or prayer group.",
+      "of": "36f191f5",
+      "at": [
+        "southlake-christian:parents.entries[3].muted"
+      ],
+      "t": "इसके पेज पर किसी बाइबल अध्ययन या प्रार्थना समूह का वर्णन नहीं है।"
+    },
+    {
+      "text": "A request to pray.",
+      "of": "ca238f70",
+      "at": [
+        "southlake-christian:parents.note.strong"
+      ],
+      "t": "प्रार्थना का एक निवेदन।"
+    },
+    {
+      "text": "In the handbook, the Head of School asks families to engage in faithful prayer for the students and for one another.",
+      "of": "b58a4ffb",
+      "at": [
+        "southlake-christian:parents.note.text"
+      ],
+      "t": "हैंडबुक में विद्यालय प्रमुख का परिवारों से निवेदन है कि वे छात्रों के लिए और एक-दूसरे के लिए निष्ठा से प्रार्थना करते रहें।"
+    },
+    {
+      "text": "The school’s pages list no mothers’ group and no parent Bible study.",
+      "of": "7e00d64c",
+      "at": [
+        "southlake-christian:parents.note.muted"
+      ],
+      "t": "स्कूल के पेजों में न माताओं का कोई समूह सूचीबद्ध है, न अभिभावकों का कोई बाइबल अध्ययन।"
+    },
+    {
+      "text": "What day is Middle School chapel? What time is chapel in each division, and where does each one meet?",
+      "of": "dd8144bd",
+      "at": [
+        "southlake-christian:ask.questions[0]"
+      ],
+      "t": "Middle School का चैपल किस दिन होता है? हर डिवीज़न का चैपल किस समय होता है, और हर एक कहाँ इकट्ठा होता है?"
+    },
+    {
+      "text": "Do fifth and sixth graders go to chapel with the Lower School or with the Middle School?",
+      "of": "93c3847c",
+      "at": [
+        "southlake-christian:ask.questions[1]"
+      ],
+      "t": "पाँचवीं और छठी कक्षा के छात्र चैपल के लिए Lower School के साथ जाते हैं या Middle School के साथ?"
+    },
+    {
+      "text": "What is this year’s chapel theme?",
+      "of": "6ba38a77",
+      "at": [
+        "southlake-christian:ask.questions[2]"
+      ],
+      "t": "इस साल के चैपल की थीम क्या है?"
+    },
+    {
+      "text": "Is chapel required, and may a family opt a child out of chapel or Bible class?",
+      "of": "1782c570",
+      "at": [
+        "southlake-christian:ask.questions[3]"
+      ],
+      "t": "क्या चैपल अनिवार्य है, और क्या कोई परिवार अपने बच्चे को चैपल या बाइबल की कक्षा से छूट दिला सकता है?"
+    },
+    {
+      "text": "Does a parent need to be a Christian, or attend a church, for a child to be admitted?",
+      "of": "fa66d981",
+      "at": [
+        "southlake-christian:ask.questions[4]"
+      ],
+      "t": "क्या बच्चे के प्रवेश के लिए अभिभावक का मसीही होना, या किसी चर्च में जाना, ज़रूरी है?"
+    },
+    {
+      "text": "Does the application or the enrollment contract ask for a pastor’s reference or a signed statement of faith?",
+      "of": "0a604d13",
+      "at": [
+        "southlake-christian:ask.questions[5]"
+      ],
+      "t": "क्या आवेदन या नामांकन अनुबंध में पादरी का संदर्भ-पत्र या हस्ताक्षर किया हुआ आस्था-वक्तव्य माँगा जाता है?"
+    },
+    {
+      "text": "Which Bible courses must a student who joins in high school take, and which Bible translation do classes use?",
+      "of": "60b8c446",
+      "at": [
+        "southlake-christian:ask.questions[6]"
+      ],
+      "t": "High School में दाख़िल होने वाले छात्र को बाइबल के कौन-से कोर्स लेने होते हैं, और कक्षाओं में बाइबल का कौन-सा अनुवाद इस्तेमाल होता है?"
+    },
+    {
+      "text": "Is Windy Gap required, and does tuition cover it?",
+      "of": "1b9ab73e",
+      "at": [
+        "southlake-christian:ask.questions[7]"
+      ],
+      "t": "क्या Windy Gap जाना अनिवार्य है, और क्या इसका ख़र्च ट्यूशन में शामिल है?"
+    },
+    {
+      "text": "Do fifth and sixth graders go to Windy Gap? One page says Middle and Upper School students go, and the New Family Guide gives grades 5 and 6 their own days.",
+      "of": "69f54a0d",
+      "at": [
+        "southlake-christian:ask.questions[8]"
+      ],
+      "t": "क्या पाँचवीं और छठी कक्षा के छात्र Windy Gap जाते हैं? एक पेज कहता है कि Middle और Upper School के छात्र जाते हैं, और New Family Guide में कक्षा 5 और 6 के लिए उनके अपने अलग दिन हैं।"
+    },
+    {
+      "text": "Are there small groups or Bible studies for Lower and Middle School students?",
+      "of": "1b96dc7b",
+      "at": [
+        "southlake-christian:ask.questions[9]"
+      ],
+      "t": "क्या Lower और Middle School के छात्रों के लिए छोटे समूह या बाइबल अध्ययन हैं?"
+    },
+    {
+      "text": "Is the senior mission trip to Puerto Rico required?",
+      "of": "ad9e8bb6",
+      "at": [
+        "southlake-christian:ask.questions[10]"
+      ],
+      "t": "क्या अंतिम वर्ष के छात्रों की प्यूर्टो रिको की मिशन यात्रा अनिवार्य है?"
+    },
+    {
+      "text": "What do juniors do during Learn and Serve Week?",
+      "of": "0a0908ad",
+      "at": [
+        "southlake-christian:ask.questions[11]"
+      ],
+      "t": "सीखने और सेवा के सप्ताह (Learn and Serve Week) में तीसरे वर्ष के छात्र (juniors) क्या करते हैं?"
+    },
+    {
+      "text": "Do sophomores still take a mission trip to Appalachia? The 2025-26 school profile lists one, and the New Family Guide describes sophomores serving with local organizations.",
+      "of": "7b5fa543",
+      "at": [
+        "southlake-christian:ask.questions[12]"
+      ],
+      "t": "क्या दसवीं कक्षा के छात्र अब भी Appalachia की मिशन यात्रा पर जाते हैं? 2025-26 का स्कूल profile ऐसी एक यात्रा सूचीबद्ध करता है, और New Family Guide में दसवीं कक्षा के छात्रों के स्थानीय संगठनों के साथ सेवा करने का वर्णन है।"
+    },
+    {
+      "text": "What role does SouthLake Presbyterian Church play in the school today? Does it name trustees or share a campus with the school, and do its members get a tuition discount?",
+      "of": "9ce2dc48",
+      "at": [
+        "southlake-christian:ask.questions[13]"
+      ],
+      "t": "आज स्कूल में SouthLake Presbyterian Church की क्या भूमिका है? क्या वह न्यासियों को नियुक्त करता है या स्कूल के साथ एक ही कैंपस पर है, और क्या उसके सदस्यों को ट्यूशन में छूट मिलती है?"
+    },
+    {
+      "text": "Which church does the pastor on the 2026–27 Board of Trustees serve?",
+      "of": "20224796",
+      "at": [
+        "southlake-christian:ask.questions[14]"
+      ],
+      "t": "2026–27 के न्यासी बोर्ड (Board of Trustees) में जो पादरी हैं, उनकी सेवा किस चर्च में है?"
+    },
+    {
+      "text": "Who leads spiritual life for the whole school? The directory lists a Director of Student Life, and the Upper School page calls the same person the Spiritual Life Director.",
+      "of": "6f9da5f9",
+      "at": [
+        "southlake-christian:ask.questions[15]"
+      ],
+      "t": "पूरे स्कूल के आध्यात्मिक जीवन की अगुवाई कौन करता है? डायरेक्टरी में एक छात्र जीवन निदेशक (Director of Student Life) हैं, और Upper School का पेज उन्हीं को आध्यात्मिक जीवन निदेशक (Spiritual Life Director) कहता है।"
+    },
+    {
+      "text": "The mission statement and the statement of faith read a little differently on the website and in the handbook. Which wording is current?",
+      "of": "a4ab2465",
+      "at": [
+        "southlake-christian:ask.questions[16]"
+      ],
+      "t": "वेबसाइट और हैंडबुक में मिशन-वक्तव्य और आस्था-वक्तव्य के शब्द थोड़े अलग हैं। इनमें से मौजूदा रूप कौन-सा है?"
+    },
+    {
+      "text": "Is the Worship Band on the music page the same group as the Chapel Band course?",
+      "of": "41653e84",
+      "at": [
+        "southlake-christian:ask.questions[17]"
+      ],
+      "t": "क्या संगीत वाले पेज का Worship Band वही समूह है जो Chapel Band कोर्स का है?"
+    },
+    {
+      "text": "Is there a prayer group or Bible study for mothers, or for all parents?",
+      "of": "4f2c62ea",
+      "at": [
+        "southlake-christian:ask.questions[18]"
+      ],
+      "t": "क्या माताओं के लिए, या सभी अभिभावकों के लिए, कोई प्रार्थना समूह या बाइबल अध्ययन है?"
+    },
+    {
+      "text": "December 27, 2026",
+      "of": "31e9a27f",
+      "at": [
+        "southlake-christian:ask.asOf"
+      ],
+      "t": "27 दिसंबर 2026"
+    },
+    {
       "text": "Trinity Episcopal School says it welcomes all to its community. Every grade has Faith Studies each week, and the whole school meets for chapel on Fridays.",
       "of": "b575f8b3",
       "at": [
@@ -8210,14 +9695,6 @@
         "trinity-episcopal:families.groups[1].rows[1].detail"
       ],
       "t": "शुक्रवार को पूरा स्कूल K-8 चैपल के लिए इकट्ठा होता है।"
-    },
-    {
-      "text": "Opting out",
-      "of": "1f951b06",
-      "at": [
-        "trinity-episcopal:families.groups[1].rows[2].label"
-      ],
-      "t": "छूट लेना (opt out)"
     },
     {
       "text": "The public pages do not say whether a family may opt a child out of chapel or Faith Studies.",

@@ -20,14 +20,16 @@
       "t": "Settimanale",
       "of": "417cc4ce",
       "at": [
-        "charlotte-christian:stats[0].value"
+        "charlotte-christian:stats[0].value",
+        "southlake-christian:stats[0].value"
       ]
     },
     {
       "t": "funzione religiosa in ogni divisione",
       "of": "bd8a9141",
       "at": [
-        "charlotte-christian:stats[0].label"
+        "charlotte-christian:stats[0].label",
+        "southlake-christian:stats[0].label"
       ]
     },
     {
@@ -91,6 +93,7 @@
       "of": "00c05305",
       "at": [
         "charlotte-christian:chapel.entries[0].title",
+        "southlake-christian:parents.entries[2].title",
         "trinity-episcopal:chapel.entries[2].title"
       ]
     },
@@ -113,6 +116,7 @@
       "of": "16378e57",
       "at": [
         "charlotte-christian:chapel.entries[1].title",
+        "southlake-christian:chapel.entries[2].title",
         "trinity-episcopal:chapel.entries[1].title"
       ]
     },
@@ -134,7 +138,8 @@
       "t": "Funzione dell’Upper School",
       "of": "c9d9a258",
       "at": [
-        "charlotte-christian:chapel.entries[2].title"
+        "charlotte-christian:chapel.entries[2].title",
+        "southlake-christian:chapel.entries[3].title"
       ]
     },
     {
@@ -250,6 +255,7 @@
       "at": [
         "charlotte-christian:classes.groups[0].name",
         "covenant-day:classes.groups[0].name",
+        "southlake-christian:classes.groups[0].name",
         "trinity-episcopal:classes.groups[0].name"
       ]
     },
@@ -257,7 +263,8 @@
       "t": "lezioni di Bibbia quotidiane",
       "of": "733a59bd",
       "at": [
-        "charlotte-christian:classes.groups[0].tally"
+        "charlotte-christian:classes.groups[0].tally",
+        "southlake-christian:classes.groups[0].tally"
       ]
     },
     {
@@ -265,7 +272,8 @@
       "of": "5ee6535c",
       "at": [
         "charlotte-christian:classes.groups[0].rows[0].label",
-        "covenant-day:classes.groups[0].rows[0].label"
+        "covenant-day:classes.groups[0].rows[0].label",
+        "southlake-christian:classes.groups[0].rows[0].label"
       ]
     },
     {
@@ -281,7 +289,8 @@
       "at": [
         "charlotte-christian:classes.groups[0].rows[1].label",
         "covenant-day:classes.groups[0].rows[1].label",
-        "carmel-christian:classes.groups[0].rows[0].label"
+        "carmel-christian:classes.groups[0].rows[0].label",
+        "southlake-christian:classes.groups[0].rows[1].label"
       ]
     },
     {
@@ -297,7 +306,8 @@
       "at": [
         "charlotte-christian:classes.groups[0].rows[2].label",
         "covenant-day:classes.groups[0].rows[2].label",
-        "carmel-christian:classes.groups[0].rows[1].label"
+        "carmel-christian:classes.groups[0].rows[1].label",
+        "southlake-christian:classes.groups[0].rows[2].label"
       ]
     },
     {
@@ -313,7 +323,8 @@
       "at": [
         "charlotte-christian:classes.groups[0].rows[3].label",
         "covenant-day:classes.groups[0].rows[3].label",
-        "carmel-christian:classes.groups[0].rows[2].label"
+        "carmel-christian:classes.groups[0].rows[2].label",
+        "southlake-christian:classes.groups[0].rows[3].label"
       ]
     },
     {
@@ -329,7 +340,8 @@
       "at": [
         "charlotte-christian:classes.groups[0].rows[4].label",
         "covenant-day:classes.groups[0].rows[4].label",
-        "carmel-christian:classes.groups[0].rows[3].label"
+        "carmel-christian:classes.groups[0].rows[3].label",
+        "southlake-christian:classes.groups[0].rows[4].label"
       ]
     },
     {
@@ -345,7 +357,8 @@
       "at": [
         "charlotte-christian:classes.groups[0].rows[5].label",
         "covenant-day:classes.groups[0].rows[5].label",
-        "carmel-christian:classes.groups[0].rows[4].label"
+        "carmel-christian:classes.groups[0].rows[4].label",
+        "southlake-christian:classes.groups[0].rows[5].label"
       ]
     },
     {
@@ -363,6 +376,7 @@
         "covenant-day:classes.groups[1].name",
         "carmel-christian:classes.groups[1].name",
         "hickory-grove-christian:classes.groups[1].name",
+        "southlake-christian:classes.groups[1].name",
         "trinity-episcopal:classes.groups[1].name"
       ]
     },
@@ -433,7 +447,8 @@
       "t": "Upper School",
       "of": "bfabeb69",
       "at": [
-        "charlotte-christian:classes.groups[2].name"
+        "charlotte-christian:classes.groups[2].name",
+        "southlake-christian:classes.groups[2].name"
       ]
     },
     {
@@ -449,7 +464,8 @@
       "at": [
         "charlotte-christian:classes.groups[2].rows[0].label",
         "covenant-day:classes.groups[2].rows[0].label",
-        "hickory-grove-christian:classes.groups[2].rows[0].label"
+        "hickory-grove-christian:classes.groups[2].rows[0].label",
+        "southlake-christian:classes.groups[2].rows[1].label"
       ]
     },
     {
@@ -465,7 +481,8 @@
       "at": [
         "charlotte-christian:classes.groups[2].rows[1].label",
         "covenant-day:classes.groups[2].rows[1].label",
-        "hickory-grove-christian:classes.groups[2].rows[1].label"
+        "hickory-grove-christian:classes.groups[2].rows[1].label",
+        "southlake-christian:classes.groups[2].rows[0].label"
       ]
     },
     {
@@ -848,6 +865,7 @@
         "covenant-day:families.headline",
         "carmel-christian:families.headline",
         "hickory-grove-christian:families.headline",
+        "southlake-christian:families.headline",
         "trinity-episcopal:families.headline"
       ]
     },
@@ -860,6 +878,7 @@
         "covenant-day:families.groups[0].name",
         "carmel-christian:families.groups[0].name",
         "hickory-grove-christian:families.groups[0].name",
+        "southlake-christian:families.groups[0].name",
         "trinity-episcopal:families.groups[0].name"
       ]
     },
@@ -897,7 +916,8 @@
       "of": "df592ad8",
       "at": [
         "charlotte-christian:families.groups[0].rows[2].label",
-        "hickory-grove-christian:families.groups[0].rows[4].label"
+        "hickory-grove-christian:families.groups[0].rows[4].label",
+        "southlake-christian:families.groups[0].rows[1].label"
       ]
     },
     {
@@ -912,7 +932,8 @@
       "of": "cd83f059",
       "at": [
         "charlotte-christian:families.groups[0].rows[3].label",
-        "hickory-grove-christian:families.groups[0].rows[0].label"
+        "hickory-grove-christian:families.groups[0].rows[0].label",
+        "southlake-christian:families.groups[0].rows[2].label"
       ]
     },
     {
@@ -965,7 +986,8 @@
         "charlotte-christian:families.groups[1].rows[1].label",
         "covenant-day:families.groups[1].rows[0].label",
         "carmel-christian:families.groups[1].rows[0].label",
-        "hickory-grove-christian:families.groups[1].rows[0].label"
+        "hickory-grove-christian:families.groups[1].rows[0].label",
+        "southlake-christian:families.groups[1].rows[1].label"
       ]
     },
     {
@@ -1025,7 +1047,8 @@
         "charlotte-christian:families.groups[1].rows[5].label",
         "covenant-day:families.groups[1].rows[2].label",
         "carmel-christian:families.groups[1].rows[5].label",
-        "hickory-grove-christian:families.groups[1].rows[3].label"
+        "hickory-grove-christian:families.groups[1].rows[3].label",
+        "southlake-christian:families.groups[1].rows[0].label"
       ]
     },
     {
@@ -2317,6 +2340,7 @@
         "charlotte-catholic:families.groups[1].name",
         "covenant-day:families.groups[1].name",
         "carmel-christian:families.groups[1].name",
+        "southlake-christian:families.groups[1].name",
         "trinity-episcopal:families.groups[1].name"
       ]
     },
@@ -2451,7 +2475,8 @@
       "of": "7abf615e",
       "at": [
         "charlotte-catholic:families.groups[3].name",
-        "carmel-christian:families.groups[2].name"
+        "carmel-christian:families.groups[2].name",
+        "southlake-christian:families.groups[2].name"
       ]
     },
     {
@@ -2459,7 +2484,8 @@
       "of": "0f813aa9",
       "at": [
         "charlotte-catholic:families.groups[3].rows[0].label",
-        "carmel-christian:families.groups[2].rows[0].label"
+        "carmel-christian:families.groups[2].rows[0].label",
+        "southlake-christian:families.groups[2].rows[0].label"
       ]
     },
     {
@@ -2791,7 +2817,8 @@
       "at": [
         "charlotte-catholic:ask.headline",
         "covenant-day:ask.headline",
-        "carmel-christian:ask.headline"
+        "carmel-christian:ask.headline",
+        "southlake-christian:ask.headline"
       ]
     },
     {
@@ -3789,7 +3816,8 @@
       "t": "Settimana delle missioni",
       "of": "63913b46",
       "at": [
-        "covenant-day:service.entries[2].title"
+        "covenant-day:service.entries[2].title",
+        "southlake-christian:service.entries[2].title"
       ]
     },
     {
@@ -4137,7 +4165,8 @@
       "of": "0462af41",
       "at": [
         "carmel-christian:stats[1].label",
-        "hickory-grove-christian:stats[2].label"
+        "hickory-grove-christian:stats[2].label",
+        "southlake-christian:stats[1].label"
       ]
     },
     {
@@ -4428,7 +4457,8 @@
       "t": "Apologetics",
       "of": "93858c8d",
       "at": [
-        "carmel-christian:classes.groups[2].rows[1].label"
+        "carmel-christian:classes.groups[2].rows[1].label",
+        "southlake-christian:classes.groups[2].rows[3].label"
       ]
     },
     {
@@ -5672,7 +5702,8 @@
       "t": "Chapel Band",
       "of": "bbdc6ef1",
       "at": [
-        "hickory-grove-christian:chapel.entries[5].title"
+        "hickory-grove-christian:chapel.entries[5].title",
+        "southlake-christian:chapel.entries[4].title"
       ]
     },
     {
@@ -5861,7 +5892,8 @@
       "t": "Systematic Theology",
       "of": "2723738e",
       "at": [
-        "hickory-grove-christian:classes.groups[2].rows[3].label"
+        "hickory-grove-christian:classes.groups[2].rows[3].label",
+        "southlake-christian:classes.groups[2].rows[2].label"
       ]
     },
     {
@@ -6574,6 +6606,1278 @@
       ]
     },
     {
+      "t": "SouthLake Christian Academy è affiliata alla SouthLake Presbyterian Church, i cui membri hanno fondato la scuola. Ogni studente segue un corso di Bibbia ogni anno, e ogni divisione ha una funzione religiosa settimanale (chapel).",
+      "of": "b0fc8ca2",
+      "at": [
+        "southlake-christian:lead.strong"
+      ]
+    },
+    {
+      "t": "La scuola dice che i suoi fondatori la vollero per proclamare Cristo, accogliendo studenti di tutte le fedi.",
+      "of": "6794cec8",
+      "at": [
+        "southlake-christian:lead.muted"
+      ]
+    },
+    {
+      "t": "Il mercoledì mattina nella Lower School, e il mercoledì nell’Upper School",
+      "of": "a5f88b19",
+      "at": [
+        "southlake-christian:stats[0].note"
+      ]
+    },
+    {
+      "t": "per tutti e tre i diplomi; ogni corso di Bibbia vale 0.5 crediti",
+      "of": "2088cfb8",
+      "at": [
+        "southlake-christian:stats[1].note"
+      ]
+    },
+    {
+      "t": "classi che vanno a Windy Gap ogni autunno",
+      "of": "d1d1feb2",
+      "at": [
+        "southlake-christian:stats[2].label"
+      ]
+    },
+    {
+      "t": "due giorni e due notti in un centro per ritiri sulle montagne del North Carolina",
+      "of": "82f169ba",
+      "at": [
+        "southlake-christian:stats[2].note"
+      ]
+    },
+    {
+      "t": "ore di volontariato a semestre",
+      "of": "723c0845",
+      "at": [
+        "southlake-christian:stats[3].label"
+      ]
+    },
+    {
+      "t": "per ogni membro di Student Mission Fellowship",
+      "of": "6b8556e1",
+      "at": [
+        "southlake-christian:stats[3].note"
+      ]
+    },
+    {
+      "t": "Ogni divisione ha una funzione religiosa ogni settimana. La funzione della Lower School si tiene il mercoledì mattina, e l’Upper School riserva il mercoledì alla funzione. I genitori sono invitati alla funzione della Lower School.",
+      "of": "f5ef75a5",
+      "at": [
+        "southlake-christian:chapel.headline"
+      ]
+    },
+    {
+      "t": "Funzione dal Junior Kindergarten alla classe 2",
+      "of": "5eee24e2",
+      "at": [
+        "southlake-christian:chapel.entries[0].title"
+      ]
+    },
+    {
+      "t": "Il mercoledì mattina. Gli alunni più piccoli hanno un proprio incontro settimanale. La funzione insegna la storia della Bibbia con canti, letture delle Scritture, video e insegnamento.",
+      "of": "967e42b6",
+      "at": [
+        "southlake-christian:chapel.entries[0].text"
+      ]
+    },
+    {
+      "t": "Funzione per le classi 3–6",
+      "of": "8b79dc27",
+      "at": [
+        "southlake-christian:chapel.entries[1].title"
+      ]
+    },
+    {
+      "t": "La pagina della Lower School descrive un incontro settimanale separato per le classi 3–6.",
+      "of": "d7115bc6",
+      "at": [
+        "southlake-christian:chapel.entries[1].text"
+      ]
+    },
+    {
+      "t": "Le classi 5 e 6 fanno parte della Middle School. Le pagine della scuola non dicono se quegli studenti partecipino ancora a questo incontro.",
+      "of": "dfeb1cf1",
+      "at": [
+        "southlake-christian:chapel.entries[1].muted"
+      ]
+    },
+    {
+      "t": "Gli studenti della Middle School hanno una funzione religiosa settimanale.",
+      "of": "67d9937a",
+      "at": [
+        "southlake-christian:chapel.entries[2].text"
+      ]
+    },
+    {
+      "t": "Le pagine della scuola non indicano il giorno.",
+      "of": "ae9da40e",
+      "at": [
+        "southlake-christian:chapel.entries[2].muted"
+      ]
+    },
+    {
+      "t": "Il mercoledì. La scuola definisce la funzione settimanale il momento comunitario più importante della settimana dell’Upper School. Riunisce relatori, il gruppo di lode degli studenti e un momento di preghiera e di canto.",
+      "of": "9b9d0f2b",
+      "at": [
+        "southlake-christian:chapel.entries[3].text"
+      ]
+    },
+    {
+      "t": "Il profilo 2025-26 della scuola riserva il mercoledì alla funzione. Negli altri giorni le lezioni si svolgono in blocchi di 90 minuti.",
+      "of": "40fb56b0",
+      "at": [
+        "southlake-christian:chapel.entries[3].muted"
+      ]
+    },
+    {
+      "t": "Un corso dell’Upper School che vale 0.5 crediti, nell’elenco dei corsi 2026-2027 per ogni classe. Il gruppo di lode degli studenti fa parte della funzione settimanale dell’Upper School.",
+      "of": "2d97f1ce",
+      "at": [
+        "southlake-christian:chapel.entries[4].text"
+      ]
+    },
+    {
+      "t": "La pagina di musica nomina anche una Worship Band (gruppo di lode).",
+      "of": "52aa9b4f",
+      "at": [
+        "southlake-christian:chapel.entries[4].muted"
+      ]
+    },
+    {
+      "t": "Chi parla",
+      "of": "3b5bdad6",
+      "at": [
+        "southlake-christian:chapel.entries[5].title"
+      ]
+    },
+    {
+      "t": "Nella Lower School, ogni settimana una persona diversa tiene un breve messaggio sul tema dell’anno. Tra i relatori ci sono docenti, dirigenti della scuola, pastori, responsabili della comunità e missionari.",
+      "of": "413a1ee6",
+      "at": [
+        "southlake-christian:chapel.entries[5].text"
+      ]
+    },
+    {
+      "t": "Le classi guidano a turno i giuramenti (pledges), la preghiera e la lode. Anche la funzione dell’Upper School ospita relatori diversi.",
+      "of": "d4f2cf74",
+      "at": [
+        "southlake-christian:chapel.entries[5].muted"
+      ]
+    },
+    {
+      "t": "I genitori sono i benvenuti",
+      "of": "e8753b3c",
+      "at": [
+        "southlake-christian:chapel.entries[6].title"
+      ]
+    },
+    {
+      "t": "I genitori sono invitati a partecipare alla funzione della Lower School. La scuola la definisce uno dei momenti preferiti della settimana per studenti e insegnanti.",
+      "of": "dd6f44e4",
+      "at": [
+        "southlake-christian:chapel.entries[6].text"
+      ]
+    },
+    {
+      "t": "Funzioni speciali",
+      "of": "471f9698",
+      "at": [
+        "southlake-christian:chapel.entries[7].title"
+      ]
+    },
+    {
+      "t": "Ogni primavera, la Settimana delle missioni (Missions Week) porta funzioni religiose dedicate al lavoro missionario nel mondo. Il calendario 2026–27 prevede anche una Christmas Mission Focus Chapel (funzione di Natale dedicata alle missioni) a novembre.",
+      "of": "361a37c5",
+      "at": [
+        "southlake-christian:chapel.entries[7].text"
+      ]
+    },
+    {
+      "t": "Un percorso di quattro anni attraverso la Bibbia.",
+      "of": "4a276041",
+      "at": [
+        "southlake-christian:chapel.note.strong"
+      ]
+    },
+    {
+      "t": "La funzione della Lower School segue The Gospel Project. Gli studenti percorrono tutta la Bibbia in un ciclo di quattro anni, con l’attenzione rivolta alla grande storia del piano di Dio.",
+      "of": "1ea4cf57",
+      "at": [
+        "southlake-christian:chapel.note.text"
+      ]
+    },
+    {
+      "t": "Il manuale elenca funzioni religiose settimanali, letture delle Scritture, momenti di preghiera e corsi di Bibbia come parte del programma della scuola.",
+      "of": "73fd6b57",
+      "at": [
+        "southlake-christian:chapel.note.muted"
+      ]
+    },
+    {
+      "t": "Ogni studente segue un corso di Bibbia ogni anno, dal Junior Kindergarten alla classe 12. Ecco che cosa studiano le classi dei più piccoli e quali corsi offre l’Upper School. A uno studente dell’Upper School servono due crediti di Bibbia per diplomarsi.",
+      "of": "d8d770f8",
+      "at": [
+        "southlake-christian:classes.headline"
+      ]
+    },
+    {
+      "t": "Nella sezione sull’Upper School, il manuale dice: “Tutti gli studenti devono seguire un corso di Bibbia ogni anno.” La scuola considera le lezioni quotidiane di Bibbia parte della vita scolastica.",
+      "of": "ae0f7dbd",
+      "at": [
+        "southlake-christian:classes.intro.text"
+      ]
+    },
+    {
+      "t": "Le classi della Lower e della Middle School usano il programma Deep Roots. La scuola dice che guida gli studenti a vedere tutta la vita da una prospettiva biblica.",
+      "of": "594232a7",
+      "at": [
+        "southlake-christian:classes.intro.muted"
+      ]
+    },
+    {
+      "t": "Le lezioni quotidiane di Bibbia offrono una panoramica dei racconti dell’Antico e del Nuovo Testamento.",
+      "of": "7376ec7c",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Una panoramica della Bibbia: racconti dell’Antico Testamento, la vita di Cristo e le qualità del carattere secondo la Bibbia.",
+      "of": "bf2a9698",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[1].detail"
+      ]
+    },
+    {
+      "t": "Lezioni sull’Antico Testamento, dalla creazione fino a Mosè.",
+      "of": "b38df9f9",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[2].detail"
+      ]
+    },
+    {
+      "t": "Lezioni sulla vita di Cristo.",
+      "of": "911ff5fb",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[3].detail"
+      ]
+    },
+    {
+      "t": "Lezioni sull’Antico Testamento.",
+      "of": "c7f2215e",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[4].detail"
+      ]
+    },
+    {
+      "t": "Lezioni sul Nuovo Testamento, incentrate sulla Chiesa delle origini.",
+      "of": "fd4c88ae",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[5].detail"
+      ]
+    },
+    {
+      "t": "programma Deep Roots",
+      "of": "41138e81",
+      "at": [
+        "southlake-christian:classes.groups[1].tally"
+      ]
+    },
+    {
+      "t": "Bibbia, classi 5 e 6",
+      "of": "67fac921",
+      "at": [
+        "southlake-christian:classes.groups[1].rows[0].label"
+      ]
+    },
+    {
+      "t": "Gli studenti esplorano l’Antico e il Nuovo Testamento: il contesto storico, le figure principali e gli insegnamenti morali. Imparano con discussioni, progetti e versetti da imparare a memoria.",
+      "of": "2f212704",
+      "at": [
+        "southlake-christian:classes.groups[1].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Bibbia, classi 7 e 8",
+      "of": "6f982bc5",
+      "at": [
+        "southlake-christian:classes.groups[1].rows[1].label"
+      ]
+    },
+    {
+      "t": "Lo stesso studio dell’Antico e del Nuovo Testamento con Deep Roots. Gli studenti seguono anche un programma su misura, scritto da chi guida l’insegnamento della Bibbia nella scuola.",
+      "of": "76f09f08",
+      "at": [
+        "southlake-christian:classes.groups[1].rows[1].detail"
+      ]
+    },
+    {
+      "t": "2 crediti di Bibbia per diplomarsi",
+      "of": "49f46bff",
+      "at": [
+        "southlake-christian:classes.groups[2].tally"
+      ]
+    },
+    {
+      "t": "Nell’elenco dei corsi 2026-2027 per le classi 9 e 10.",
+      "of": "5064572e",
+      "at": [
+        "southlake-christian:classes.groups[2].rows[0].detail",
+        "southlake-christian:classes.groups[2].rows[1].detail"
+      ]
+    },
+    {
+      "t": "Nell’elenco dei corsi 2026-2027 per le classi 11 e 12.",
+      "of": "caac71bb",
+      "at": [
+        "southlake-christian:classes.groups[2].rows[2].detail",
+        "southlake-christian:classes.groups[2].rows[4].detail"
+      ]
+    },
+    {
+      "t": "Nell’elenco dei corsi 2026-2027 per le classi 11 e 12. L’apologetica è la difesa ragionata della fede cristiana.",
+      "of": "33e050f7",
+      "at": [
+        "southlake-christian:classes.groups[2].rows[3].detail"
+      ]
+    },
+    {
+      "t": "Theology of Religions",
+      "of": "f6df81d9",
+      "at": [
+        "southlake-christian:classes.groups[2].rows[4].label"
+      ]
+    },
+    {
+      "t": "Due crediti, mezzo credito alla volta.",
+      "of": "3798265b",
+      "at": [
+        "southlake-christian:classes.note.strong"
+      ]
+    },
+    {
+      "t": "Ogni corso di Bibbia dell’Upper School vale 0.5 crediti. Tutti e tre i diplomi (Honors, Academic e General) richiedono 2 crediti di Bibbia. La sezione Offerta dei corsi dice che cosa tratta la maggior parte di questi corsi.",
+      "of": "a0acdebf",
+      "at": [
+        "southlake-christian:classes.note.text"
+      ]
+    },
+    {
+      "t": "Le pagine della scuola non nominano la traduzione della Bibbia usata a lezione. Non dicono nemmeno che cosa debba seguire uno studente che entra alla high school.",
+      "of": "f5baf9ac",
+      "at": [
+        "southlake-christian:classes.note.muted"
+      ]
+    },
+    {
+      "t": "Le classi 7–12 passano due giorni e due notti a Windy Gap ogni autunno. Le classi dei più piccoli hanno un ritiro di un giorno o gite di un giorno. La scuola pensa queste giornate per il rinnovamento spirituale e per costruire relazioni.",
+      "of": "791d0b5e",
+      "at": [
+        "southlake-christian:retreats.headline"
+      ]
+    },
+    {
+      "t": "Classi 7–12: Windy Gap",
+      "of": "f7d4d645",
+      "at": [
+        "southlake-christian:retreats.cells[0].title"
+      ]
+    },
+    {
+      "t": "Ogni autunno, gli studenti vanno a Windy Gap, un centro per ritiri di proprietà di Young Life sulle montagne del North Carolina. Vi passano due giorni e due notti. Ogni giornata prevede una funzione al mattino e una alla sera, gare amichevoli tra classi e tempo libero al pomeriggio. Il calendario 2026–27 ha viaggi separati per le classi 7–8 e per le classi 9–12, entrambi nell’autunno 2026.",
+      "of": "b5d68ac1",
+      "at": [
+        "southlake-christian:retreats.cells[0].text"
+      ]
+    },
+    {
+      "t": "Classe 6: un ritiro di un giorno",
+      "of": "0111f4a7",
+      "at": [
+        "southlake-christian:retreats.cells[1].title"
+      ]
+    },
+    {
+      "t": "Gli alunni di sesta vanno in un luogo di ritiro della zona per un evento prolungato di un giorno.",
+      "of": "7a1550ae",
+      "at": [
+        "southlake-christian:retreats.cells[1].text"
+      ]
+    },
+    {
+      "t": "Classe 5: una giornata fuori sede",
+      "of": "e0c29524",
+      "at": [
+        "southlake-christian:retreats.cells[2].title"
+      ]
+    },
+    {
+      "t": "Gli alunni di quinta passano una giornata di scuola in un luogo della zona.",
+      "of": "9173a4b9",
+      "at": [
+        "southlake-christian:retreats.cells[2].text"
+      ]
+    },
+    {
+      "t": "Lower School: gite di un giorno",
+      "of": "885fca32",
+      "at": [
+        "southlake-christian:retreats.cells[3].title"
+      ]
+    },
+    {
+      "t": "Gli studenti della Lower School fanno varie gite di un giorno. La scuola nomina la Billy Graham Library, il Duke Energy Exploratorium e l’annuale Rural Hill Amazing Maize Maze (labirinto nel mais).",
+      "of": "a5e3035a",
+      "at": [
+        "southlake-christian:retreats.cells[3].text"
+      ]
+    },
+    {
+      "t": "Un ruolo di leadership studentesca.",
+      "of": "5ef06794",
+      "at": [
+        "southlake-christian:retreats.note.strong"
+      ]
+    },
+    {
+      "t": "Il Windy Gap Leadership Committee (comitato di studenti per Windy Gap) è uno dei ruoli di leadership studentesca dell’Upper School.",
+      "of": "cab935de",
+      "at": [
+        "southlake-christian:retreats.note.text"
+      ]
+    },
+    {
+      "t": "Le pagine della scuola non dicono se Windy Gap sia obbligatorio, né se sia compreso nella retta.",
+      "of": "ad23f033",
+      "at": [
+        "southlake-christian:retreats.note.muted"
+      ]
+    },
+    {
+      "t": "Dove gli studenti dell’Upper School parlano di fede in gruppi più piccoli: advisory settimanale, studi biblici guidati da insegnanti e da studenti, un club di discepolato e un incontro di comunione fraterna il venerdì mattina.",
+      "of": "6ed1f45e",
+      "at": [
+        "southlake-christian:groups.headline"
+      ]
+    },
+    {
+      "t": "Advisory",
+      "of": "1597c5ce",
+      "at": [
+        "southlake-christian:groups.entries[0].title"
+      ]
+    },
+    {
+      "t": "Ogni insegnante della high school fa da mentore a un piccolo gruppo di studenti in incontri settimanali di advisory. La scuola dice che gli incontri costruiscono relazioni profonde e incoraggiano la crescita spirituale.",
+      "of": "1a669c00",
+      "at": [
+        "southlake-christian:groups.entries[0].text"
+      ]
+    },
+    {
+      "t": "Studi biblici per classe",
+      "of": "e53eb688",
+      "at": [
+        "southlake-christian:groups.entries[1].title"
+      ]
+    },
+    {
+      "t": "L’Upper School ha studi biblici per ogni classe, guidati da insegnanti.",
+      "of": "fd7dd301",
+      "at": [
+        "southlake-christian:groups.entries[1].text"
+      ]
+    },
+    {
+      "t": "Club di studio biblico",
+      "of": "ac2ac464",
+      "at": [
+        "southlake-christian:groups.entries[2].title"
+      ]
+    },
+    {
+      "t": "Un club guidato dagli studenti.",
+      "of": "4428d2e1",
+      "at": [
+        "southlake-christian:groups.entries[2].text"
+      ]
+    },
+    {
+      "t": "Crown & Anchor Discipleship Club",
+      "of": "cc2e0e3c",
+      "at": [
+        "southlake-christian:groups.entries[3].title"
+      ]
+    },
+    {
+      "t": "Per le ragazze dell’Upper School che hanno la passione di seguire Cristo. Le partecipanti discutono di temi biblici, crescono come discepole di Cristo e imparano a fare da mentori ad altre persone. Il club si incontra ogni settimana durante il pranzo.",
+      "of": "0ffb4619",
+      "at": [
+        "southlake-christian:groups.entries[3].text"
+      ]
+    },
+    {
+      "t": "Student Mission Fellowship",
+      "of": "c0de3c33",
+      "at": [
+        "southlake-christian:groups.entries[4].title",
+        "southlake-christian:service.entries[1].title"
+      ]
+    },
+    {
+      "t": "Gli studenti dell’Upper School si incontrano ogni venerdì alle 7:15 a.m. nel Mezzanine (piano ammezzato). Il gruppo guida il lavoro della scuola con Caterpillar Ministries, descritto nella scheda Servizio e missioni.",
+      "of": "b3200de0",
+      "at": [
+        "southlake-christian:groups.entries[4].text"
+      ]
+    },
+    {
+      "t": "Tutti i gruppi di questa scheda sono dell’Upper School.",
+      "of": "79c58db8",
+      "at": [
+        "southlake-christian:groups.note.text"
+      ]
+    },
+    {
+      "t": "Le pagine della scuola non descrivono piccoli gruppi di fede per gli studenti della Lower o della Middle School. La scuola nomina anche Bible Journaling come programma dopo la scuola, ma le sue pagine pubbliche non dicono per quali classi sia.",
+      "of": "6bb1c7c6",
+      "at": [
+        "southlake-christian:groups.note.muted"
+      ]
+    },
+    {
+      "t": "La missione della scuola, ciò che spera diventino i suoi studenti, la sua visione e i suoi valori fondamentali, e la sua dichiarazione di fede, con le parole della scuola.",
+      "of": "7303ab5f",
+      "at": [
+        "southlake-christian:beliefs.headline"
+      ]
+    },
+    {
+      "t": "“La SouthLake Christian Academy esiste per la gloria di Dio e per la missione di proclamare il Vangelo, educando e formando come discepolo la persona nella sua interezza, in tutti gli aspetti della realtà di Dio.”",
+      "of": "4603290f",
+      "at": [
+        "southlake-christian:beliefs.mission"
+      ]
+    },
+    {
+      "t": "Discepoli fedeli di Cristo",
+      "of": "142381c8",
+      "at": [
+        "southlake-christian:beliefs.outcomes[0].name"
+      ]
+    },
+    {
+      "t": "Dimostrano con le parole e con i fatti una conoscenza personale di Cristo come Salvatore. Perseguono una formazione spirituale continua. Possiedono una conoscenza crescente della Bibbia. Incarnano i valori cristiani biblici, in particolare quelli delle beatitudini e del frutto dello Spirito. Rivelano un impegno nelle discipline spirituali. Rivelano un impegno a partecipare alla vita di una chiesa locale.",
+      "of": "706656d6",
+      "at": [
+        "southlake-christian:beliefs.outcomes[0].text"
+      ]
+    },
+    {
+      "t": "Leader influenti",
+      "of": "bfd291f4",
+      "at": [
+        "southlake-christian:beliefs.outcomes[1].name"
+      ]
+    },
+    {
+      "t": "Sono un esempio di leadership nei loro ambiti di influenza. Adempiono alle loro responsabilità personali e professionali. Praticano la leadership di servizio. Rivelano competenze globali e consapevolezza culturale.",
+      "of": "8f02bd64",
+      "at": [
+        "southlake-christian:beliefs.outcomes[1].text"
+      ]
+    },
+    {
+      "t": "Persone che imparano per tutta la vita",
+      "of": "44571066",
+      "at": [
+        "southlake-christian:beliefs.outcomes[2].name"
+      ]
+    },
+    {
+      "t": "Perseguono una crescita intellettuale continua. Mostrano la preparazione scolastica necessaria per i loro impegni futuri. Comunicano in modo efficace in forma orale, scritta e digitale. Perseverano nelle avversità. Sono abili nel risolvere i problemi.",
+      "of": "325b9d2b",
+      "at": [
+        "southlake-christian:beliefs.outcomes[2].text"
+      ]
+    },
+    {
+      "t": "Cittadini esemplari",
+      "of": "ec0997f1",
+      "at": [
+        "southlake-christian:beliefs.outcomes[3].name"
+      ]
+    },
+    {
+      "t": "Mettono in pratica ciò che chiede Michea 6:8: agire con giustizia, amare la misericordia e camminare umilmente con Dio. Dimostrano integrità morale e spirituale. Sono un modello di amministrazione biblica dei doni ricevuti (stewardship). Agiscono in modo responsabile nelle loro comunità locali e in contesti globali più ampi. Dimostrano la capacità di relazionarsi con empatia con persone di altre culture e di rispettare l’immagine di Dio in ogni individuo. Cercano di migliorare la vita degli altri nel proprio ambito di influenza.",
+      "of": "9a332560",
+      "at": [
+        "southlake-christian:beliefs.outcomes[3].text"
+      ]
+    },
+    {
+      "t": "Quattro profili di diplomato, quattro valori fondamentali.",
+      "of": "b2bba553",
+      "at": [
+        "southlake-christian:beliefs.note.strong"
+      ]
+    },
+    {
+      "t": "La scuola chiama i quattro profili qui sopra Expected Student Outcomes (risultati attesi per gli studenti). I valori fondamentali sono rispetto, integrità, gentilezza e gioia.",
+      "of": "7eb7c900",
+      "at": [
+        "southlake-christian:beliefs.note.text"
+      ]
+    },
+    {
+      "t": "La visione della scuola: “Che Cristo abbia il primato in ogni cosa (Colossesi 1:18).”",
+      "of": "7a9f07e6",
+      "at": [
+        "southlake-christian:beliefs.note.muted"
+      ]
+    },
+    {
+      "t": "“Crediamo che le Scritture dell’Antico e del Nuovo Testamento siano verbalmente ispirate da Dio, e che in esse Egli riveli Sé stesso all’umanità e riveli la Sua volontà e le Sue vie per tutti gli uomini e le donne; e che esse siano l’autorità suprema e finale nella fede, nella vita e nei criteri dell’educazione. Le Scritture insegnano: Che c’è un solo Dio, il Creatore del cielo e della terra e di tutte le cose che sono in essi, che esiste eternamente in tre persone: Padre, Figlio e Spirito Santo, che sono le stesse nell’essenza e uguali in ogni perfezione divina.”",
+      "of": "1bd56c30",
+      "at": [
+        "southlake-christian:beliefs.articles[0]"
+      ]
+    },
+    {
+      "t": "“Che Dio ha una conoscenza perfetta di tutte le Sue opere, dell’esito finale di ogni evento e della condizione, alla fine della vita, di ogni creatura intelligente; e che di conseguenza ha, dall’eternità, un piano concertato riguardo alla creazione, alla provvidenza e alla grazia.”",
+      "of": "10ca590f",
+      "at": [
+        "southlake-christian:beliefs.articles[1]"
+      ]
+    },
+    {
+      "t": "“Che Dio ha creato l’uomo a Sua immagine, santo e retto, e lo ha costituito, riguardo allo stato morale dei suoi discendenti, loro capo e rappresentante pubblico.”",
+      "of": "1cd64276",
+      "at": [
+        "southlake-christian:beliefs.articles[2]"
+      ]
+    },
+    {
+      "t": "“Che l’uomo è caduto dal suo stato di innocenza e santità per la disobbedienza al comando di Dio. Che, in conseguenza della caduta e dell’apostasia dell’uomo da Dio, l’uomo ha perso la sua vita spirituale, diventando morto nel peccato e soggetto al potere del diavolo. Questa morte spirituale è stata trasmessa all’intero genere umano, così che ogni persona viene all’esistenza con un cuore ingannevole più di ogni altra cosa e in uno stato di totale depravazione morale, sotto l’ira e il giudizio di Dio, e ha bisogno della rigenerazione dell’anima, del corpo e della mente.”",
+      "of": "4f4c579b",
+      "at": [
+        "southlake-christian:beliefs.articles[3]"
+      ]
+    },
+    {
+      "t": "“Che Gesù Cristo, l’unigenito Figlio di Dio, è la Parola eterna manifestata nella carne; Egli è stato concepito per opera dello Spirito Santo ed è nato dalla Vergine Maria; Egli è vero Dio e vero uomo. Che, allo scopo di portare avanti l’opera della redenzione dell’uomo, il Signore Gesù Cristo ha sofferto ed è morto per i nostri peccati secondo la Scrittura, come sacrificio rappresentativo e sostitutivo. È risorto dai morti nel Suo corpo glorificato, è asceso al cielo e, come nostro grande Sommo Sacerdote e Avvocato, vive per sempre per intercedere per noi. Egli vive nell’alto come Capo della Chiesa, e ritornerà sulla terra per giudicare il mondo e regnare su tutto.”",
+      "of": "94d84750",
+      "at": [
+        "southlake-christian:beliefs.articles[4]"
+      ]
+    },
+    {
+      "t": "“Che tutti coloro che ripongono piena fede nel nome di Cristo sono giustificati sulla base del Suo sangue versato e ricevono il dono della vita eterna per la grazia di Dio, diventando così figli di Dio.”",
+      "of": "c4a0dfd3",
+      "at": [
+        "southlake-christian:beliefs.articles[5]"
+      ]
+    },
+    {
+      "t": "“Che lo Spirito Santo, la terza persona della Divinità, convince gli uomini di peccato e rigenera i credenti a una vita santa; Egli è il Maestro della Parola di Dio; Egli è la Luce delle nostre menti, dei nostri affetti e della nostra morale. Che la santificazione è un’opera divina e progressiva dello Spirito Santo, con la quale Dio mette a parte il credente e porta a compimento, in lui e attraverso di lui, mediante una volontà sottomessa, ciò che è gradito a Lui, per mezzo di Gesù Cristo. Quest’opera culmina nella redenzione del corpo. L’uomo rinnovato in Cristo è reso capace di adorare e servire Dio e di gioire in Lui per sempre.”",
+      "of": "b22c17ff",
+      "at": [
+        "southlake-christian:beliefs.articles[6]"
+      ]
+    },
+    {
+      "t": "La scuola è affiliata alla SouthLake Presbyterian Church. L’hanno fondata membri della chiesa, e la scuola aderisce alla dottrina della chiesa.",
+      "of": "0c94d683",
+      "at": [
+        "southlake-christian:church.headline"
+      ]
+    },
+    {
+      "t": "“Come scuola affiliata alla SouthLake Presbyterian Church, affermiamo e abbracciamo l’espressione più completa della posizione dottrinale della chiesa, che si trova nella Confessione di fede di Westminster (Westminster Confession of Faith), nel Catechismo maggiore (Larger Catechism) e nel Catechismo minore (Shorter Catechism), che insieme sono un arbitro affidabile nei disaccordi dottrinali.”",
+      "of": "6ad41fdd",
+      "at": [
+        "southlake-christian:church.relationship"
+      ]
+    },
+    {
+      "t": "Dottrina",
+      "of": "54c8aabf",
+      "at": [
+        "southlake-christian:church.rows[0].label"
+      ]
+    },
+    {
+      "t": "La scuola afferma la posizione dottrinale della chiesa, che si trova nella Confessione di fede di Westminster, nel Catechismo maggiore e nel Catechismo minore. Il manuale dice che i tre testi insieme sono una guida affidabile quando ci sono disaccordi sulla dottrina.",
+      "of": "5433e180",
+      "at": [
+        "southlake-christian:church.rows[0].detail"
+      ]
+    },
+    {
+      "t": "Fondatori",
+      "of": "8b072f65",
+      "at": [
+        "southlake-christian:church.rows[1].label"
+      ]
+    },
+    {
+      "t": "La scuola è stata fondata da membri della SouthLake Presbyterian Church. La vollero per preparare gli studenti al college e per proclamare Cristo, accogliendo studenti di tutte le fedi.",
+      "of": "139998d9",
+      "at": [
+        "southlake-christian:church.rows[1].detail"
+      ]
+    },
+    {
+      "t": "La prima sede",
+      "of": "5bff4cc0",
+      "at": [
+        "southlake-christian:church.rows[2].label"
+      ]
+    },
+    {
+      "t": "La scuola ha aperto nell’autunno del 1994 in locali in affitto presso la Huntersville First Baptist Church, con 23 studenti e tre insegnanti.",
+      "of": "0d6c4d70",
+      "at": [
+        "southlake-christian:church.rows[2].detail"
+      ]
+    },
+    {
+      "t": "Che cosa non dicono le pagine.",
+      "of": "137294df",
+      "at": [
+        "southlake-christian:church.note.strong"
+      ]
+    },
+    {
+      "t": "Le pagine della scuola non attribuiscono alla chiesa un ruolo nel Board of Trustees (consiglio di amministrazione) né indicano uno sconto sulla retta per i suoi membri.",
+      "of": "8abf64cd",
+      "at": [
+        "southlake-christian:church.note.text"
+      ]
+    },
+    {
+      "t": "Non dicono nemmeno se la chiesa e la scuola condividano un campus.",
+      "of": "ce1ec059",
+      "at": [
+        "southlake-christian:church.note.muted"
+      ]
+    },
+    {
+      "t": "Studenti di tutte le fedi",
+      "of": "84cea63a",
+      "at": [
+        "southlake-christian:families.groups[0].rows[0].label"
+      ]
+    },
+    {
+      "t": "La scuola dice che i suoi fondatori la vollero per proclamare Cristo, accogliendo studenti di tutte le fedi. Il manuale dice che la scuola ammette studenti indipendentemente dal loro credo.",
+      "of": "5147390e",
+      "at": [
+        "southlake-christian:families.groups[0].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Le pagine pubbliche non dicono se un genitore debba essere cristiano.",
+      "of": "5d01598a",
+      "at": [
+        "southlake-christian:families.groups[0].rows[1].detail"
+      ]
+    },
+    {
+      "t": "Le fasi pubblicate della domanda chiedono un questionario o una raccomandazione di un insegnante. Non menzionano un pastore.",
+      "of": "8178af86",
+      "at": [
+        "southlake-christian:families.groups[0].rows[2].detail"
+      ]
+    },
+    {
+      "t": "Frequenza in chiesa",
+      "of": "043c85ed",
+      "at": [
+        "southlake-christian:families.groups[0].rows[3].label"
+      ]
+    },
+    {
+      "t": "Le pagine pubbliche non dicono se una famiglia debba frequentare una chiesa. La scuola spera però che i suoi studenti si impegnino a partecipare alla vita di una chiesa locale.",
+      "of": "4ec8b0ba",
+      "at": [
+        "southlake-christian:families.groups[0].rows[3].detail"
+      ]
+    },
+    {
+      "t": "Firma di una dichiarazione di fede",
+      "of": "c7fdacc3",
+      "at": [
+        "southlake-christian:families.groups[0].rows[4].label"
+      ]
+    },
+    {
+      "t": "Le fasi pubblicate della domanda non indicano alcuna dichiarazione da firmare. La domanda online e il contratto di iscrizione richiedono l’accesso con credenziali.",
+      "of": "2eea0329",
+      "at": [
+        "southlake-christian:families.groups[0].rows[4].detail"
+      ]
+    },
+    {
+      "t": "La scuola dice che tutte le classi, dal Junior Kindergarten alla classe 12, partecipano alla funzione religiosa. Non dice se la funzione sia obbligatoria.",
+      "of": "de091beb",
+      "at": [
+        "southlake-christian:families.groups[1].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Dalla sezione del manuale sull’Upper School: “Tutti gli studenti devono seguire un corso di Bibbia ogni anno.”",
+      "of": "b8d40fe6",
+      "at": [
+        "southlake-christian:families.groups[1].rows[1].detail"
+      ]
+    },
+    {
+      "t": "Valori cristiani, dentro e fuori dal campus",
+      "of": "95af962c",
+      "at": [
+        "southlake-christian:families.groups[1].rows[2].label"
+      ]
+    },
+    {
+      "t": "“Ci si aspetta che studenti e genitori siano membri positivi e partecipi della SLCA, rispettando le regole e le procedure della SLCA e riflettendo i valori cristiani sia dentro sia fuori dal campus.”",
+      "of": "5e3e0d90",
+      "at": [
+        "southlake-christian:families.groups[1].rows[2].detail"
+      ]
+    },
+    {
+      "t": "Esonero",
+      "of": "1f951b06",
+      "at": [
+        "southlake-christian:families.groups[1].rows[3].label",
+        "trinity-episcopal:families.groups[1].rows[2].label"
+      ]
+    },
+    {
+      "t": "Le pagine pubbliche non dicono se una famiglia possa esonerare un figlio dalla funzione religiosa o dal corso di Bibbia.",
+      "of": "52342d80",
+      "at": [
+        "southlake-christian:families.groups[1].rows[3].detail"
+      ]
+    },
+    {
+      "t": "“SouthLake Christian cerca di assumere persone professionali e qualificate che amano Gesù Cristo e insegnano una visione biblica del mondo.”",
+      "of": "74966593",
+      "at": [
+        "southlake-christian:families.groups[2].rows[0].detail"
+      ]
+    },
+    {
+      "t": "La fede fa parte del programma.",
+      "of": "130f412a",
+      "at": [
+        "southlake-christian:families.note.strong"
+      ]
+    },
+    {
+      "t": "Il manuale dice: “Come parte del nostro programma educativo, gli studenti partecipano a funzioni religiose settimanali, letture delle Scritture, momenti di preghiera e corsi di Bibbia.”",
+      "of": "d9ddfa74",
+      "at": [
+        "southlake-christian:families.note.text"
+      ]
+    },
+    {
+      "t": "Gli studenti servono con raccolte annuali, un incontro di comunione fraterna il venerdì mattina, la Settimana delle missioni (Missions Week) e la Learn and Serve Week. Ogni anno gli studenti dell’ultimo anno partono per un viaggio missionario a Porto Rico.",
+      "of": "07cdd098",
+      "at": [
+        "southlake-christian:service.headline"
+      ]
+    },
+    {
+      "t": "Partner di ogni anno",
+      "of": "4dc94922",
+      "at": [
+        "southlake-christian:service.entries[0].title"
+      ]
+    },
+    {
+      "t": "Ogni anno la scuola partecipa a Operation Christmas Child tramite Samaritan’s Purse e collabora con Caterpillar Ministries. Sostiene anche la Love Brave House e la sua missione.",
+      "of": "10f2af59",
+      "at": [
+        "southlake-christian:service.entries[0].text"
+      ]
+    },
+    {
+      "t": "Il gruppo guida il lavoro con Caterpillar Ministries: una raccolta di giocattoli per il Caterpillar Christmas Store (negozio di Natale), sacchetti regalo Happy Birthday Jesus (“Buon compleanno, Gesù”), una raccolta fondi Giving Tree, il tutoraggio e una raccolta alimentare. Ogni membro fa cinque ore di volontariato a semestre.",
+      "of": "32d47311",
+      "at": [
+        "southlake-christian:service.entries[1].text"
+      ]
+    },
+    {
+      "t": "Ogni primavera la comunità scolastica si riunisce per funzioni religiose dedicate al lavoro missionario nel mondo. La scuola dice che la settimana ispira gli studenti a pregare, donare e partire.",
+      "of": "c8ee2b83",
+      "at": [
+        "southlake-christian:service.entries[2].text"
+      ]
+    },
+    {
+      "t": "Nel calendario 2026–27 è nella primavera 2027.",
+      "of": "9926d57f",
+      "at": [
+        "southlake-christian:service.entries[2].muted"
+      ]
+    },
+    {
+      "t": "Learn and Serve Week (settimana per imparare e servire)",
+      "of": "965180e9",
+      "at": [
+        "southlake-christian:service.entries[3].title"
+      ]
+    },
+    {
+      "t": "Gli studenti escono dall’aula per lavorare direttamente a progetti per la comunità. Quelli del primo anno servono per tre giorni con i partner missionari della scuola, in piccoli gruppi guidati da docenti. Quelli del secondo anno lavorano con organizzazioni locali e contribuiscono ai soccorsi per le vittime dell’uragano Helene.",
+      "of": "2eab3020",
+      "at": [
+        "southlake-christian:service.entries[3].text"
+      ]
+    },
+    {
+      "t": "Viaggio missionario dell’ultimo anno",
+      "of": "75352f72",
+      "at": [
+        "southlake-christian:service.entries[4].title"
+      ]
+    },
+    {
+      "t": "Ogni anno la scuola manda gli studenti dell’ultimo anno in un viaggio missionario a Porto Rico. Servono bambini e famiglie del posto con un ministero pratico, attività nella comunità e progetti scolastici.",
+      "of": "f7da2629",
+      "at": [
+        "southlake-christian:service.entries[4].text"
+      ]
+    },
+    {
+      "t": "Nel calendario 2026–27 il viaggio è nell’inverno 2027. Il profilo 2025-26 della scuola elenca anche un Sophomore Missions Trip (viaggio missionario del secondo anno) negli Appalachi.",
+      "of": "5f36a079",
+      "at": [
+        "southlake-christian:service.entries[4].muted"
+      ]
+    },
+    {
+      "t": "Nessun numero di ore per tutti gli studenti.",
+      "of": "2ac1e438",
+      "at": [
+        "southlake-christian:service.note.strong"
+      ]
+    },
+    {
+      "t": "La scuola non pubblica una regola sulle ore di servizio valida per tutti gli studenti. Student Mission Fellowship, la National Honor Society e il Beta Club fissano ciascuno le ore per i propri membri.",
+      "of": "5993a692",
+      "at": [
+        "southlake-christian:service.note.text"
+      ]
+    },
+    {
+      "t": "Le pagine della scuola non dicono se il viaggio dell’ultimo anno sia obbligatorio.",
+      "of": "baf437cb",
+      "at": [
+        "southlake-christian:service.note.muted"
+      ]
+    },
+    {
+      "t": "Una figura di cappellano, il/la responsabile del dipartimento di Bibbia, tre insegnanti di Bibbia della Middle School, il/la responsabile della lode e il/la responsabile della vita studentesca. Ogni email indicata è quella dell’elenco del personale della scuola.",
+      "of": "594560ce",
+      "at": [
+        "southlake-christian:staff.headline"
+      ]
+    },
+    {
+      "t": "Insegnante di Bibbia dell’Upper School, cappellano/a",
+      "of": "049d0b33",
+      "at": [
+        "southlake-christian:staff.people[0].role"
+      ]
+    },
+    {
+      "t": "Insegnante di Bibbia dell’Upper School, responsabile del dipartimento",
+      "of": "03196056",
+      "at": [
+        "southlake-christian:staff.people[1].role"
+      ]
+    },
+    {
+      "t": "Insegnante di Bibbia della Middle School",
+      "of": "34fdd534",
+      "at": [
+        "southlake-christian:staff.people[2].role"
+      ]
+    },
+    {
+      "t": "Insegnante di Bibbia e storia della Middle School",
+      "of": "98192fb1",
+      "at": [
+        "southlake-christian:staff.people[3].role",
+        "southlake-christian:staff.people[4].role"
+      ]
+    },
+    {
+      "t": "Responsabile della lode",
+      "of": "6a3a7e3e",
+      "at": [
+        "southlake-christian:staff.people[5].role"
+      ]
+    },
+    {
+      "t": "Responsabile della vita studentesca",
+      "of": "c506f1f1",
+      "at": [
+        "southlake-christian:staff.people[6].role"
+      ]
+    },
+    {
+      "t": "Formazione in seminario tra i docenti di Bibbia.",
+      "of": "bdc1cf21",
+      "at": [
+        "southlake-christian:staff.note.strong"
+      ]
+    },
+    {
+      "t": "Chi ricopre il ruolo di cappellano ha un Master of Divinity del Reformed Theological Seminary e 15 anni di ministero pastorale. Chi dirige il dipartimento ha un M.A. in Philosophy del Southern Evangelical Seminary e un Ph.D. in Missiology (lo studio delle missioni cristiane) della North-West University.",
+      "of": "da21a1c3",
+      "at": [
+        "southlake-christian:staff.note.muted"
+      ]
+    },
+    {
+      "t": "Un incontro mattutino mensile per i papà, una passeggiata di preghiera in autunno per le famiglie e un invito aperto alla funzione della Lower School.",
+      "of": "3747d954",
+      "at": [
+        "southlake-christian:parents.headline"
+      ]
+    },
+    {
+      "t": "Walking With Dads",
+      "of": "6b6201ae",
+      "at": [
+        "southlake-christian:parents.entries[0].title"
+      ]
+    },
+    {
+      "t": "Il ministero dei papà della scuola. I papà si riuniscono nel Worship Center dalle 8:00 alle 9:00 a.m., una volta al mese da settembre a maggio nel calendario 2026–27. Tutti i papà di SouthLake Christian e i loro amici sono i benvenuti.",
+      "of": "a9c9aa9d",
+      "at": [
+        "southlake-christian:parents.entries[0].text"
+      ]
+    },
+    {
+      "t": "La persona di riferimento è Jason Piteo, cappellano/a della scuola.",
+      "of": "db89da1b",
+      "at": [
+        "southlake-christian:parents.entries[0].muted"
+      ]
+    },
+    {
+      "t": "Passeggiata di preghiera",
+      "of": "80d72107",
+      "at": [
+        "southlake-christian:parents.entries[1].title"
+      ]
+    },
+    {
+      "t": "Una mattina di novembre 2026 al Wilcox Building, aperta alle famiglie.",
+      "of": "c44edcd1",
+      "at": [
+        "southlake-christian:parents.entries[1].text"
+      ]
+    },
+    {
+      "t": "I genitori sono invitati a partecipare alla funzione settimanale della Lower School, il mercoledì mattina.",
+      "of": "144f3c68",
+      "at": [
+        "southlake-christian:parents.entries[2].text"
+      ]
+    },
+    {
+      "t": "Parent Teacher Fellowship (PTF)",
+      "of": "7f81cca1",
+      "at": [
+        "southlake-christian:parents.entries[3].title"
+      ]
+    },
+    {
+      "t": "Il gruppo dei genitori organizza eventi, coordina i volontari e guida le iniziative di ringraziamento per il personale.",
+      "of": "ec310f52",
+      "at": [
+        "southlake-christian:parents.entries[3].text"
+      ]
+    },
+    {
+      "t": "La sua pagina non descrive alcuno studio biblico né alcun gruppo di preghiera.",
+      "of": "36f191f5",
+      "at": [
+        "southlake-christian:parents.entries[3].muted"
+      ]
+    },
+    {
+      "t": "Un invito a pregare.",
+      "of": "ca238f70",
+      "at": [
+        "southlake-christian:parents.note.strong"
+      ]
+    },
+    {
+      "t": "Nel manuale, il/la Head of School chiede alle famiglie di pregare fedelmente per gli studenti e gli uni per gli altri.",
+      "of": "b58a4ffb",
+      "at": [
+        "southlake-christian:parents.note.text"
+      ]
+    },
+    {
+      "t": "Le pagine della scuola non indicano alcun gruppo per le mamme né alcuno studio biblico per i genitori.",
+      "of": "7e00d64c",
+      "at": [
+        "southlake-christian:parents.note.muted"
+      ]
+    },
+    {
+      "t": "In che giorno si tiene la funzione religiosa della Middle School? A che ora è la funzione in ogni divisione, e dove si riunisce ciascuna?",
+      "of": "dd8144bd",
+      "at": [
+        "southlake-christian:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "Gli alunni di quinta e di sesta vanno alla funzione con la Lower School o con la Middle School?",
+      "of": "93c3847c",
+      "at": [
+        "southlake-christian:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "Qual è il tema delle funzioni di quest’anno?",
+      "of": "6ba38a77",
+      "at": [
+        "southlake-christian:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "La funzione religiosa è obbligatoria, e una famiglia può esonerare un figlio dalla funzione o dal corso di Bibbia?",
+      "of": "1782c570",
+      "at": [
+        "southlake-christian:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "Un genitore deve essere cristiano, o frequentare una chiesa, perché il figlio sia ammesso?",
+      "of": "fa66d981",
+      "at": [
+        "southlake-christian:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "La domanda o il contratto di iscrizione chiedono la referenza di un pastore o una dichiarazione di fede firmata?",
+      "of": "0a604d13",
+      "at": [
+        "southlake-christian:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "Quali corsi di Bibbia deve seguire uno studente che entra alla high school, e quale traduzione della Bibbia usano le lezioni?",
+      "of": "60b8c446",
+      "at": [
+        "southlake-christian:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "Windy Gap è obbligatorio, ed è compreso nella retta?",
+      "of": "1b9ab73e",
+      "at": [
+        "southlake-christian:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "Gli alunni di quinta e di sesta vanno a Windy Gap? Una pagina dice che ci vanno gli studenti della Middle e dell’Upper School, e la New Family Guide indica per le classi 5 e 6 giornate proprie.",
+      "of": "69f54a0d",
+      "at": [
+        "southlake-christian:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "Ci sono piccoli gruppi o studi biblici per gli studenti della Lower e della Middle School?",
+      "of": "1b96dc7b",
+      "at": [
+        "southlake-christian:ask.questions[9]"
+      ]
+    },
+    {
+      "t": "Il viaggio missionario dell’ultimo anno a Porto Rico è obbligatorio?",
+      "of": "ad9e8bb6",
+      "at": [
+        "southlake-christian:ask.questions[10]"
+      ]
+    },
+    {
+      "t": "Che cosa fanno gli studenti del terzo anno durante la Learn and Serve Week?",
+      "of": "0a0908ad",
+      "at": [
+        "southlake-christian:ask.questions[11]"
+      ]
+    },
+    {
+      "t": "Gli studenti del secondo anno fanno ancora un viaggio missionario negli Appalachi? Il profilo 2025-26 della scuola ne elenca uno, e la New Family Guide descrive gli studenti del secondo anno al servizio di organizzazioni locali.",
+      "of": "7b5fa543",
+      "at": [
+        "southlake-christian:ask.questions[12]"
+      ]
+    },
+    {
+      "t": "Che ruolo ha oggi la SouthLake Presbyterian Church nella scuola? Nomina membri del consiglio di amministrazione o condivide un campus con la scuola, e i suoi membri hanno uno sconto sulla retta?",
+      "of": "9ce2dc48",
+      "at": [
+        "southlake-christian:ask.questions[13]"
+      ]
+    },
+    {
+      "t": "In quale chiesa presta servizio il pastore che fa parte del Board of Trustees (consiglio di amministrazione) 2026–27?",
+      "of": "20224796",
+      "at": [
+        "southlake-christian:ask.questions[14]"
+      ]
+    },
+    {
+      "t": "Chi guida la vita spirituale di tutta la scuola? L’elenco del personale indica un/una Director of Student Life (responsabile della vita studentesca), e la pagina dell’Upper School chiama la stessa persona Spiritual Life Director (responsabile della vita spirituale).",
+      "of": "6f9da5f9",
+      "at": [
+        "southlake-christian:ask.questions[15]"
+      ]
+    },
+    {
+      "t": "La dichiarazione della missione e la dichiarazione di fede sono un po’ diverse sul sito web e nel manuale. Quale versione è quella attuale?",
+      "of": "a4ab2465",
+      "at": [
+        "southlake-christian:ask.questions[16]"
+      ]
+    },
+    {
+      "t": "La Worship Band della pagina di musica è lo stesso gruppo del corso Chapel Band?",
+      "of": "41653e84",
+      "at": [
+        "southlake-christian:ask.questions[17]"
+      ]
+    },
+    {
+      "t": "C’è un gruppo di preghiera o uno studio biblico per le mamme, o per tutti i genitori?",
+      "of": "4f2c62ea",
+      "at": [
+        "southlake-christian:ask.questions[18]"
+      ]
+    },
+    {
+      "t": "27 dicembre 2026",
+      "of": "31e9a27f",
+      "at": [
+        "southlake-christian:ask.asOf"
+      ]
+    },
+    {
       "t": "Trinity Episcopal School dice di accogliere tutti nella sua comunità. Ogni classe ha Faith Studies ogni settimana, e tutta la scuola si riunisce per la funzione religiosa (chapel) il venerdì.",
       "of": "b575f8b3",
       "at": [
@@ -7194,13 +8498,6 @@
       "of": "64ecc0a0",
       "at": [
         "trinity-episcopal:families.groups[1].rows[1].detail"
-      ]
-    },
-    {
-      "t": "Esonero",
-      "of": "1f951b06",
-      "at": [
-        "trinity-episcopal:families.groups[1].rows[2].label"
       ]
     },
     {

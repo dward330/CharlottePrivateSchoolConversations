@@ -3316,6 +3316,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-christian': 'Non-denominational',
       'covenant-day': 'Presbyterian (PCA)',
       'hickory-grove-christian': 'Baptist',
+      'southlake-christian': 'Presbyterian',
       'trinity-episcopal': 'Episcopal',
     },
     subs: {
@@ -3324,6 +3325,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-christian': 'independent of any church',
       'covenant-day': 'a ministry of Christ Covenant Church',
       'hickory-grove-christian': 'a ministry of Hickory Grove Baptist Church',
+      'southlake-christian': 'affiliated with SouthLake Presbyterian Church',
     },
     quals: {
       'carmel-christian': {
@@ -3346,6 +3348,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'The church started the school in 1995. Its pastors teach in chapel.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'Members of the church founded the school. The school affirms the church’s doctrine, found in the Westminster Confession of Faith, the Larger Catechism and the Shorter Catechism.',
+      },
       'trinity-episcopal': {
         kind: 'scope',
         text: 'The school says its roots are in the Episcopal Church. It does not name a sponsoring parish or diocese.',
@@ -3366,10 +3372,12 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-christian': 'Not stated',
       'covenant-day': 'One Christian parent',
       'hickory-grove-christian': 'Not stated',
+      'southlake-christian': 'Students of all faiths',
       'trinity-episcopal': 'Any faith or none',
     },
     subs: {
       'covenant-day': 'active in a local church',
+      'southlake-christian': 'a parent’s own faith is not stated',
     },
     quals: {
       'carmel-christian': {
@@ -3392,6 +3400,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'The public pages do not say whether a parent must be a Christian or belong to a church. The family interview covers the school’s mission and Statement of Faith.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'The school says its founders meant it to proclaim Christ while welcoming students of all faiths. The public pages do not say whether a parent must be a Christian.',
+      },
       'trinity-episcopal': {
         kind: 'scope',
         text: 'The school says it nurtures students’ spirituality whether they come from a certain faith tradition or no faith background. It says its mission is not to convert.',
@@ -3412,6 +3424,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-christian': 'Not stated',
       'covenant-day': 'Required',
       'hickory-grove-christian': 'Required',
+      'southlake-christian': 'Not stated',
       'trinity-episcopal': 'Not stated',
     },
     subs: {
@@ -3439,6 +3452,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'Every grade’s checklist lists a recommendation form from the family’s pastor.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'The published application steps ask for a teacher survey or recommendation. They do not mention a pastor.',
+      },
       'trinity-episcopal': {
         kind: 'scope',
         text: 'The published application steps list no faith step. The online application is behind a login.',
@@ -3459,6 +3476,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-christian': 'Required',
       'covenant-day': 'Required',
       'hickory-grove-christian': 'Required',
+      'southlake-christian': 'Sought in hiring',
       'trinity-episcopal': 'Not stated',
     },
     subs: {
@@ -3485,6 +3503,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'The job posting asks for a committed Christian who agrees with the school’s Statement of Faith and is active in a local Bible-believing church.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: '“SouthLake Christian seeks to hire professional, qualified individuals who love Jesus Christ and teach a Biblical worldview.”',
+      },
       'trinity-episcopal': {
         kind: 'scope',
         text: 'Job postings ask for a commitment to the school’s three primary values: scholarship, diversity and spirituality. The school does not say whether staff must share a faith.',
@@ -3505,10 +3527,12 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-christian': 'Not stated',
       'covenant-day': 'Not stated',
       'hickory-grove-christian': 'Not stated',
+      'southlake-christian': 'Not stated',
       'trinity-episcopal': 'Not stated',
     },
     subs: {
       'charlotte-catholic': 'Catholic or not',
+      'southlake-christian': 'all grades attend',
     },
     quals: {
       'carmel-christian': {
@@ -3531,6 +3555,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'The public pages do not say whether chapel is required. Students in grades 6–12 wear Honor Dress to chapel.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'The school says all classes from junior kindergarten through grade 12 attend chapel. It does not say whether chapel is required, or whether a family may opt a child out.',
+      },
       'trinity-episcopal': {
         kind: 'scope',
         text: 'The school says its entire community gathers for Friday chapel. It does not say whether a family may opt a child out.',
@@ -3551,6 +3579,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-christian': 'Weekly',
       'covenant-day': 'Weekly',
       'hickory-grove-christian': '10 a year',
+      'southlake-christian': 'Weekly',
       'trinity-episcopal': 'Weekly',
     },
     subs: {
@@ -3559,6 +3588,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-christian': 'each division has its own',
       'covenant-day': 'grouped by age',
       'hickory-grove-christian': 'mostly Thursday mornings',
+      'southlake-christian': 'Wednesdays in Lower and Upper School',
       'trinity-episcopal': '3 times a week in Middle School',
     },
     quals: {
@@ -3582,6 +3612,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'Eight split mornings and two all-school chapels. High schoolers also hear a devotion every Wednesday.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'Lower School chapel meets on Wednesday mornings, with separate sessions by grade. The Upper School keeps Wednesdays for chapel.',
+      },
       'trinity-episcopal': {
         kind: 'scope',
         text: 'The whole school meets for K-8 Chapel on Fridays. The school says Lower School students also have chapel biweekly, grades K–2 on Tuesdays and grades 3–5 on Thursdays.',
@@ -3602,6 +3636,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-christian': 'Every year, JK–12',
       'covenant-day': 'Every year, JK–12',
       'hickory-grove-christian': 'Every year, K–12',
+      'southlake-christian': 'Every year, JK–12',
       'trinity-episcopal': 'Every week, K–8',
     },
     subs: {
@@ -3610,6 +3645,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-christian': '4 credits to graduate',
       'covenant-day': '3.5 units to graduate',
       'hickory-grove-christian': '4 credits to graduate',
+      'southlake-christian': '2 credits to graduate',
     },
     quals: {
       'carmel-christian': {
@@ -3632,6 +3668,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'Bible classes are mandatory in elementary, middle and high school. Bible is 4 of the 27 credits needed to graduate.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'The handbook’s Upper School section says all students must take a Bible class each year. Younger grades have Bible classes too. Each Upper School Bible course is worth 0.5 credit, and every diploma needs 2 Bible credits.',
+      },
       'trinity-episcopal': {
         kind: 'scope',
         text: 'Faith Studies covers the Bible and world faiths. Each Middle School grade has its own course, ending with World Religions in 8th grade.',
@@ -3652,6 +3692,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-christian': 'Every division',
       'covenant-day': 'Middle and high school',
       'hickory-grove-christian': 'None published',
+      'southlake-christian': 'Grades 7–12',
       'trinity-episcopal': 'Middle School',
     },
     subs: {
@@ -3659,6 +3700,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-catholic': 'required',
       'charlotte-christian': 'included in tuition',
       'covenant-day': 'included in tuition',
+      'southlake-christian': 'Windy Gap, each fall',
     },
     quals: {
       'carmel-christian': {
@@ -3681,6 +3723,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'The school’s pages describe no retreat.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'Two days and nights at Windy Gap, a Young Life retreat center in the North Carolina mountains. Grade 6 has a one-day retreat, and grade 5 spends a school day at a local venue.',
+      },
       'trinity-episcopal': {
         kind: 'scope',
         text: 'A 6th-grade retreat to Camp Kanuga and a one-day Middle School retreat. The school does not say what happens on either.',
@@ -3701,6 +3747,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-christian': 'Encouraged',
       'covenant-day': 'None published',
       'hickory-grove-christian': 'None published',
+      'southlake-christian': 'None published',
       'trinity-episcopal': 'None published',
     },
     subs: {
@@ -3729,6 +3776,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'The school’s pages give no service-hour requirement. Each quarter, the whole school gives to a local ministry or cause.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'The school publishes no service-hour rule that applies to every student. Student Mission Fellowship members each volunteer five hours a semester.',
+      },
       'trinity-episcopal': {
         kind: 'scope',
         text: 'The school publishes no service-hour requirement. Each grade from kindergarten to 7th works with a named community partner.',
@@ -3749,6 +3800,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-christian': 'Offered',
       'covenant-day': 'Has run trips',
       'hickory-grove-christian': 'Seniors, every year',
+      'southlake-christian': 'Seniors, every year',
       'trinity-episcopal': 'None published',
     },
     subs: {
@@ -3757,6 +3809,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-christian': 'grades 9–12',
       'covenant-day': 'no 2026–27 trip listed',
       'hickory-grove-christian': 'Dominican Republic',
+      'southlake-christian': 'Puerto Rico',
     },
     quals: {
       'carmel-christian': {
@@ -3779,6 +3832,10 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'Seniors serve together each year on a mission trip to the Dominican Republic. The rest of the high school serves locally that week.',
       },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'Each year the school sends seniors on a mission trip to Puerto Rico. It does not say whether the trip is required. The 2025-26 school profile also lists a Sophomore Missions Trip to Appalachia.',
+      },
       'trinity-episcopal': {
         kind: 'scope',
         text: 'The school publishes no mission trip. 8th grade ends with an advocacy trip to Washington, D.C.',
@@ -3799,6 +3856,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-christian': 'No sponsoring church',
       'covenant-day': '$400 off per student',
       'hickory-grove-christian': 'Apply two weeks earlier',
+      'southlake-christian': 'None published',
       'trinity-episcopal': 'No church named',
     },
     subs: {
@@ -3824,6 +3882,10 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': {
         kind: 'scope',
         text: 'Applications opened on November 2, 2026, for church members, Early Education Center students and siblings, and on November 16 for all new families.',
+      },
+      'southlake-christian': {
+        kind: 'scope',
+        text: 'The school’s pages describe no tuition discount or earlier application date for members of SouthLake Presbyterian Church.',
       },
       'trinity-episcopal': {
         kind: 'scope',
