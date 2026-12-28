@@ -157,7 +157,7 @@ async function main() {
     )
 
     // SouthLake Christian's welcome video is an .mp4 on the school's own
-    // Finalsite host, loaded straight into the same <iframe>. The file streams,
+    // Finalsite host, played by a <video> (an <iframe> when this was measured). The file streams,
     // so its request keeps the network busy, `networkidle` never fires and the
     // page times out (measured 2026-12-27 while planning add-southlake-christian:
     // the Vimeo failure again, by another route). Only the `/videos/` path is

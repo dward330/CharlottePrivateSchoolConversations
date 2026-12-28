@@ -22,8 +22,8 @@
 // one hide the Welcome Video section and its two TOC entries.
 //
 // Both hosts work with no component branching: WelcomeVideo passes this straight
-// into <iframe src> and has no provider-specific logic, so the only thing that
-// matters is that the URL is embeddable. Trinity Episcopal publishes on Vimeo;
+// into <iframe src>, so the only thing that matters is that the URL is embeddable.
+// A direct .mp4 URL works too, and gets a <video> player instead. Trinity Episcopal publishes on Vimeo;
 // every other school to date is YouTube.
 
 // `city` is the municipality in the school's own published mailing address, and it
@@ -252,9 +252,8 @@ export const BRANDS: Record<string, Brand> = {
     city: 'Huntersville',
     homepageUrl: 'https://www.southlakechristian.org/',
     // The school's homepage video (user, 2026-12-27), a 1:40 file on the
-    // school's own Finalsite host, not YouTube or Vimeo. WelcomeVideo passes it
-    // straight into <iframe src>, where it loads paused with controls (tested
-    // in Chrome, 2026-12-27). It streams from the school's server and is never
+    // school's own Finalsite host, not YouTube or Vimeo. WelcomeVideo shows an
+    // .mp4 in a <video> with controls that never starts by itself. It streams from the school's server and is never
     // copied here. If the school replaces the file the frame goes blank: run
     // /site-recheck southlake-christian. scripts/prerender.mjs blocks this path,
     // because the file keeps the network busy and the build would time out.

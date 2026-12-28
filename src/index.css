@@ -1055,7 +1055,8 @@ main { flex: 1; }
   aspect-ratio: 16 / 9;
   background: color-mix(in srgb, var(--brand) 88%, black);
 }
-.welcome-embed iframe {
+.welcome-embed iframe,
+.welcome-embed video {
   position: absolute;
   inset: 0;
   width: 100%;

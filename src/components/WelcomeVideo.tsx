@@ -21,10 +21,16 @@ export function PlayIcon({ size = 22 }: { size?: number }) {
   )
 }
 
+/** True for a plain video file, such as SouthLake Christian's .mp4. */
+const isVideoFile = (url: string) => /\.mp4$/i.test(url)
+
 /** The school's own introduction video, above the research areas. Deliberately
     NOT a research area: no document count, no expand/collapse, no citations.
     The iframe is plain (no `autoplay=1`), so YouTube only loads the poster frame
-    until the reader presses play. */
+    until the reader presses play. A plain video file gets a <video> with no
+    `autoPlay` instead: in an <iframe> the browser builds its own player, and
+    some browsers start it by themselves (user, 2026-12-27). `#t=0.001` makes an
+    iPhone show the first frame rather than an empty box. */
 export function WelcomeVideo({ name, url }: { name: string; url: string }) {
   const { t } = useTranslation()
   return (
@@ -36,14 +42,24 @@ export function WelcomeVideo({ name, url }: { name: string; url: string }) {
       </div>
       <div className="welcome-frame">
         <div className="welcome-embed">
-          <iframe
-            src={url}
-            title={t('school.welcomeIframeTitle', { school: name })}
-            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerPolicy="strict-origin-when-cross-origin"
-            allowFullScreen
-            loading="lazy"
-          />
+          {isVideoFile(url) ? (
+            <video
+              src={`${url}#t=0.001`}
+              aria-label={t('school.welcomeIframeTitle', { school: name })}
+              controls
+              preload="metadata"
+              playsInline
+            />
+          ) : (
+            <iframe
+              src={url}
+              title={t('school.welcomeIframeTitle', { school: name })}
+              allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+              loading="lazy"
+            />
+          )}
         </div>
         <p className="welcome-caption">
           {t('school.welcomeCaption', { school: name })}
