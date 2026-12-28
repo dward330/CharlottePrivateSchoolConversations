@@ -3912,6 +3912,8 @@ html.photo-viewer-open { overflow: hidden; }
   color: var(--accent-700);
   font-weight: 600;
 }
+/* "Highlighted:" in the line above the grid wears the highlighted sports' blue. */
+.cup-key-word { color: var(--accent-700); font-weight: 700; }
 
 .hsp-legend.cup-legend { margin: 0 0 10px; }
 
