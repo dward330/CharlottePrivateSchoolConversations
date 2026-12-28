@@ -1,11 +1,11 @@
 ---
 name: transportsouthlake
 title: Transportation & Carpool for SouthLake Christian Academy
-status: in-progress
+status: implemented
 phases: 2
 created: 2026-12-27
 branch: feat/southlake-transportation
-prs: []
+prs: [672]
 ---
 
 # Transportation & Carpool for SouthLake Christian Academy
