@@ -2,8 +2,11 @@
 name: summer-refresh
 description: >
   Move one school's whole Summer Programs area to the newest summer the school has published,
-  or correct it within the same summer. Asks which school if not given and refuses a school
-  that is not in the web app or has no Summer Programs Catalog or Cost Planner. Reads the
+  correct it within the same summer, or build the section for a school that has none. Asks which
+  school if not given and refuses a school that is not in the web app. Build mode (a school with
+  no Camp Catalog or Cost Planner): reads the school's live summer pages, scores a go / no-go
+  against the sections already shipped, and on a go hands /plan a build brief. Refresh mode (any
+  other school): reads the
   school's own LIVE summer pages and its camp brochure or catalog in Claude in Chrome, then
   works out one of three outcomes: the school has posted a new season (a season roll, always
   put to the user; a Schedule Builder school's Catalog, Cost Planner and builder roll together
@@ -19,7 +22,8 @@ description: >
   that names which schools have posted the next summer. Tells the developer to turn on the
   Claude in Chrome extension first, because most roster sites answer scripted fetches with a
   Cloudflare challenge. Use when the user types /summer-refresh, or asks to "refresh
-  <school>'s summer camps", "has <school> posted next summer", "is <school>'s summer data
+  <school>'s summer camps", "add the Summer Programs section for <school>", "has <school>
+  posted next summer", "is <school>'s summer data
   current", "which schools have posted summer 2028". This skill writes ONLY source-material
   and the plan (via /plan), never app code.
 ---
@@ -56,10 +60,10 @@ in when no refresh is wanted, and a school that already has the builder is refre
 
 ## Hard constraints
 
-- **Only schools in the web app with summer cards.** The slug must be in
-  `src/data/schools.json`, and `src/data/summer/<slug>.ts` must have a `catalog` or a
-  `costPlanner`. A school with neither is new Summer Programs work, not a refresh: say so and
-  stop. A brand-new school is `/add-school`'s job.
+- **Only schools in the web app.** The slug must be in `src/data/schools.json`; a brand-new
+  school is `/add-school`'s job. **The repo picks the mode, never the user:** a school whose
+  `src/data/summer/<slug>.ts` has a `catalog` or a `costPlanner` is a refresh. A school with
+  neither is **build mode**, and goes to that section.
 - **This skill writes no app code and runs no ingest.** Its outputs are
   `source-material/**/*.md` records and a `/plan` handoff. `/implement` ingests.
 - **Only the school's own pages and documents are evidence**: its summer site, its program,
@@ -168,7 +172,8 @@ cells; the years in each summer record's H1; and After School's summer box. With
 `--school` it prints every school and both Compare row notes. A record H1 with no year
 ("H1 years —") means the season is in the record's provenance header instead: read it.
 
-Stop if the school fails the hard constraints (no catalog and no planner).
+**If the survey says "BUILD MODE", go to *Build mode* now.** Steps 2 to 9 are for a refresh, and
+build mode names the parts of them it uses.
 
 Then:
 
@@ -573,6 +578,124 @@ standing lines.
 
 The skill ends there. It opens no branch, edits no app code and never deploys.
 
+## Build mode — a school with no Summer Programs section
+
+The user asked for this on 2026-12-27. Say "build mode" at the start, and why. It has the same
+hard constraints, the same Chrome rules (Step 0) and the same transcription rules (Step 5) as a
+refresh. What differs is that there is no old data to compare with, so it is scored first.
+
+**When it applies.** The school is in `src/data/schools.json` and `src/data/summer/<slug>.ts` does
+not exist, or has neither a `catalog` nor a `costPlanner`. The survey says "BUILD MODE". Never ask
+which mode. `/add-school` also uses B2 to B6 for a school that is not in the app yet, inside that
+school's own plan. It then skips B1's plan check and B7's hand-off.
+
+**B1 — Read what is already known**, as leads only:
+
+- `.claude/plans/INDEX.md`, for a plan touching this school's summer;
+- an earlier NO-GO: `source-material/summer-programs/_shared/`, and for Davidson Day
+  `.claude/docs/summer-programs-davidson-day-negative-finding.md` (August 2026: a live page with
+  nothing on it, and two false leads already disproved);
+- its four `summer-*` Compare cells, usually `null`, with their comments;
+- every place the app already mentions its summer: surfaces 6, 7, 8 and 10, by the Step 2 grep.
+
+**B2 — Read the live pages** (Step 3, without the citation census). Start from the school's own
+navigation, and also look at the places a small school keeps its camps: the athletics site (sports
+camps), the auxiliary or extended-day pages, the calendar, a linked registration portal, Issuu, a
+Google Doc and the news board. Then sort what is there:
+
+- **A camp counts only if the school runs it or lists it as its own.** An outside company renting
+  the gym, listed nowhere on the school's site, does not.
+- **A page that exists is not a program.** Davidson Day's summer page is live and empty. A
+  registration portal can answer 200 for any school name, real or not, so confirm it shows this
+  school's camps.
+- **A same-named place is not the school.** Search results for Davidson Day show Davidson
+  College's camp prices.
+- **Look for prices on one camp's own registration page** before deciding none are published.
+
+**B3 — Settle the season** by Step 3's rule: the coming summer if posted, else the newest season up
+to two summers back. **Building on a past season is the user's call** (B6), because the section
+opens already out of date. If they say yes, the Catalog, the Cost Planner and every Compare cell
+name the season and carry a `stale` flag, as SouthLake Christian's 2026 section does.
+
+**B4 — Transcribe the whole slate** by Step 5's rules, counts by script, then **re-open every page
+behind a price, a date or an hour** and confirm it still reads the same.
+
+**B5 — Score it.** Run the bar fresh every time and never carry a number forward:
+
+```bash
+node --experimental-strip-types .claude/skills/summer-refresh/survey.mjs --bar
+```
+
+**A camp counts** when a live page names it and gives at least two of these four: grades or ages,
+price, hours, weeks or dates. Print this table, always with counts:
+
+| Part | What this school publishes | Card |
+|---|---|---|
+| Camps that count | n of the n named (grades or ages: n; price: n; hours: n; weeks: n) | Camp Catalog |
+| Season | first and last day, weeks, closed days | both |
+| Weekly price tiers | n; care: n; lunch; registration fee | Cost Planner |
+| Compare cells | weeks, camps, ages, wrap-around care: value or not published | — |
+| Schedule Builder | assessed or not, and why | Schedule Builder |
+
+| Verdict | When |
+|---|---|
+| **GO** | a season inside the window, and at least as many camps that count as the bar (60% of the thinnest full catalog, rounded up) |
+| **THIN, the user decides** | fewer than the bar, but at least as many as the smallest section already shipped (the script's second number). Charlotte Catholic's four sports camps shipped this way |
+| **NO-GO** | anything less, or no season inside the window |
+
+The cards are decided apart from the verdict:
+
+- **Cost Planner** only when at least one weekly (or per-session) price and the number of weeks are
+  published. Without them the section is the Catalog alone, as at SouthLake Christian, Hickory
+  Grove and Charlotte Catholic. Never model a price to get a planner.
+- **Schedule Builder** only with both other cards. Then Step 4b asks its question and scores it.
+
+**Before a NO-GO, offer one deeper pass** (the athletics site, the calendar, the handbook, the
+school's Issuu page, last year's page as a lead to this year's). A deeper pass that finds nothing
+is a useful result. Never soften a no-go.
+
+**B6 — Ask the user**, in one `AskUserQuestion` call: proceed (on THIN, say what the section would
+hold); a past season, if B3 found one; the live page against the brochure, where they differ; and
+Step 4b's builder question when it applies.
+
+**B7 — Write the record, then the plan.**
+
+- **GO:** `source-material/summer-programs/<slug>/<School> - Summer Programs - <Year> Camp
+  Catalog.md`, in Step 8's season-roll shape, with a dated `### Transcription <year>
+  (/summer-refresh build mode, <YYYY-MM-DD>)` entry. Anything the school does not publish goes under
+  `### Items explicitly NOT PUBLISHED`.
+- **NO-GO:** `source-material/summer-programs/_shared/<School> - Summer Programs - No-Go
+  <YYYY-MM>.md`: every page read, what it said, and what would turn it into a GO. **Never create a
+  `<slug>/` folder for a NO-GO.** One file there makes the section appear on the school's page at the
+  next ingest. The Compare cells stay `null`. Stop here: no plan.
+
+On a GO, hand `/plan` a build brief named `<short slug>summer` (for example `ddsummer`). It carries
+the coverage table, the verdict, the user's calls and every row, each with its page. It is
+two-phase, and it carries Step 9's Phase 1 and Phase 2 lines, except that **this one does get a NEW
+flag**. It also carries the wiring a first section needs:
+
+- ingest the record, which is what makes the section render;
+- write `src/data/summer/<slug>.ts`, import it and add it to `PROGRAMS` in
+  `src/data/summerPrograms.ts`, and correct the comment above `PROGRAMS` that says which schools are
+  absent. Check that the slug's export name is in `EXPORTS` in `scripts/i18n_topics.mjs`.
+  **Without the import the section shows no cards, and no check says so**;
+- model the file on the fullest catalog of the same kind (grades or ages), never the newest;
+- the four Compare cells, each with its comment and `quals`, and both row notes. A value the school
+  does not publish stays `null`. A K–8 school is a Compare column here too (`COMPARE_K8_TOPICS`);
+- the category labels in `src/lib/summerMatrix.ts`: the school's own categories where it has them,
+  existing labels where it has none, and a `SUMMER_CATALOG_NOTES` entry for a partial slate;
+- surfaces 6, 7, 8 and 10: After School's summer box, a Financial Aid summer line that says no rate
+  is published (Davidson Day has one), and any card that says the school has no summer program;
+- one `{ kind: 'area', school: '<slug>', area: 'summer-programs', addedOn: <UTC merge date> }` entry
+  in `src/data/newContent.ts`. It flags every card of the new area, so no card entry is needed;
+- the counts that move: `npm run schema`, `npm run coverage:floor`, and `check:seo`, because the meta
+  description names the areas. **If the school is the floor school** (Davidson Day on 2026-12-27),
+  the `/add-school` bar moves with it: `check:addschool` fails until the skill's quoted figures match,
+  and `CLAUDE.md` quotes the same ones;
+- at the end of Phase 2, re-capture *Home* (area counts) and *Compare Schools - Summer Programs* in
+  the design project (`.claude/docs/design-sync.md`). The cards already exist, so nothing needs
+  designing or approving first.
+
 ## `--all` mode
 
 `/summer-refresh --all` is the cheap sweep, modeled on `/admissions-refresh --all`. **Run it
@@ -583,8 +706,11 @@ monthly from December to April**, when schools post their next summer.
 2. For each school, read its summer landing page and the catalog or brochure link it gives
    (and its Issuu page), serially per host and paced as Step 0 says. Read only which season
    the pages show and whether the catalog link works. Download nothing.
+   **Include the schools with no Summer section** (the survey lists them): a school that starts
+   posting camps is found here or nowhere.
 3. Print one row per school: **on current season** · **next season posted** · **pages
-   moved** · **no summer page found**, with the URL read.
+   moved** · **no summer page found** · **no section yet, camps now posted**, with the URL read.
+   The last one is due a build-mode run.
 4. Write one record, `source-material/summer-programs/_shared/All Schools - Summer Programs -
    Season Check <YYYY-MM>.md`, with the table, the pages read and the date.
 5. End by naming the schools due a full run, and how many are already on the next season.

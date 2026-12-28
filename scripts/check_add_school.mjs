@@ -53,7 +53,6 @@ const SKILLS_NOT_RELEVANT = {
   'learning-support-episode': 'podcast',
   'cup-episode': 'podcast',
   'episode-ideas': 'podcast',
-  'summer-refresh': 'refreshes a school already in the app',
   'nc-admissions-refresh': 'refreshes schools already in the app',
   'site-recheck': 'checks a school already in the app',
   'consistency-self-scan': 'checks schools already in the app',

@@ -5,6 +5,11 @@
  *
  *   node --experimental-strip-types .claude/skills/summer-refresh/survey.mjs
  *   node --experimental-strip-types .claude/skills/summer-refresh/survey.mjs --school <slug>
+ *   node --experimental-strip-types .claude/skills/summer-refresh/survey.mjs --bar
+ *
+ * A school in the app with no summer cards is reported as BUILD MODE. `--bar` prints the
+ * numbers build mode scores against: per school, the camps that count (at least two of
+ * grades or ages, price, hours, weeks), then the GO bar and the smallest section shipped.
  *
  * Per school it prints:
  *   - the Camp Catalog: rows, priced rows, rows with `weeks`, distinct names
@@ -41,6 +46,8 @@ const imp = (rel) => import(pathToFileURL(at(rel)).href)
 const args = process.argv.slice(2)
 const only = args.includes('--school') ? args[args.indexOf('--school') + 1] : null
 
+/** A field the school published: not empty, not a dash, not "not published". */
+const HAS = (v) => Boolean(v) && !/^\s*(?:[—–-]|n\/a|not (?:published|listed|stated)\b.*)\s*$/i.test(v)
 const SPLIT = ' · four-day week'
 const PRICED = /\$\s?\d/
 const YEAR = /\b20\d\d\b/g
@@ -52,24 +59,54 @@ const firstSummer = (mod) => Object.values(mod).find((v) => v && typeof v === 'o
 const firstAfterSchool = (mod) => Object.values(mod).find((v) => v && typeof v === 'object' && 'coverage' in v)
 const years = (...texts) => [...new Set(texts.filter(Boolean).join(' ').match(YEAR) ?? [])].sort()
 
+/** The camps that count, per school, and the two numbers build mode scores against. */
+function printBar(programs, names, notes) {
+  const rows = Object.entries(programs).filter(([, p]) => p?.catalog).map(([slug, p]) => {
+    const camps = new Map()
+    for (const c of p.catalog.camps) {
+      const n = [c.gradeLabel, c.price, c.hours, c.weeks].filter(HAS).length
+      const name = c.name.replace(SPLIT, '')
+      camps.set(name, Math.max(n, camps.get(name) ?? 0))
+    }
+    return { slug, named: camps.size, count: [...camps.values()].filter((n) => n >= 2).length, note: notes[slug] }
+  }).sort((a, b) => a.count - b.count)
+  for (const r of rows) {
+    console.log(`${(names[r.slug] ?? r.slug).padEnd(32)}${String(r.count).padStart(4)} camps that count, of ${r.named} named${r.note ? `  (${r.note})` : ''}`)
+  }
+  // An archive or a sports-only list is a deliberate exception, not a full catalog.
+  const full = rows.find((r) => r.note !== 'archive' && r.note !== 'sportsOnly')
+  const least = rows[0]
+  const bar = (r) => Math.ceil(r.count * 0.6)
+  console.log(`\nGO bar: ${bar(full)} camps that count (60% of ${names[full.slug]}'s ${full.count}, rounded up)`)
+  console.log(`THIN, the user decides: ${least.count} to ${bar(full) - 1} (the smallest section shipped is ${names[least.slug]}'s ${least.count}). Below ${least.count}: NO-GO`)
+}
+
 async function main() {
   const manifest = JSON.parse(readFileSync(at('src/data/schools.json'), 'utf8'))
   const names = Object.fromEntries(manifest.schools.map((s) => [s.slug, s.name]))
 
   const files = readdirSync(at('src/data/summer')).filter((f) => f.endsWith('.ts')).sort()
   let slugs = files.map((f) => f.replace(/\.ts$/, ''))
+
+  const programs = {}
+  for (const s of files.map((f) => f.replace(/\.ts$/, ''))) programs[s] = firstSummer(await imp(`src/data/summer/${s}.ts`))
+
+  const hasCards = (s) => Boolean(programs[s]?.catalog || programs[s]?.costPlanner)
+  const noSection = manifest.schools.map((s) => s.slug).filter((s) => !hasCards(s))
   if (only) {
-    if (!slugs.includes(only)) {
-      console.log(`No src/data/summer/${only}.ts. Summer schools: ${slugs.join(', ')}`)
+    if (!names[only]) {
+      console.log(`"${only}" is not in src/data/schools.json. A new school is /add-school's job. Schools: ${Object.keys(names).join(', ')}`)
+      return
+    }
+    if (!hasCards(only)) {
+      console.log(`■ ${names[only]} (${only})\n  BUILD MODE: no Camp Catalog and no Cost Planner. Go to "Build mode" in the skill.`)
       return
     }
     slugs = [only]
   }
 
-  const programs = {}
-  for (const s of files.map((f) => f.replace(/\.ts$/, ''))) programs[s] = firstSummer(await imp(`src/data/summer/${s}.ts`))
-
   const { buildSummerMatrix, SUMMER_CATALOG_NOTES } = await imp('src/lib/summerMatrix.ts')
+  if (args.includes('--bar')) return printBar(programs, names, SUMMER_CATALOG_NOTES)
   const matrix = buildSummerMatrix(programs)
   const { VALUE_METRICS } = await imp('src/data/metricValues.ts')
   const cells = Object.fromEntries(COMPARE_KEYS.map((k) => [k, VALUE_METRICS.find((m) => m.key === k)]))
@@ -130,6 +167,7 @@ async function main() {
     console.log(`Both row notes below name the schools on a newer season; a season roll updates them.`)
     console.log(`Note on summer-weeks: ${cells['summer-weeks']?.note ?? '—'}`)
     console.log(`Note on summer-camps: ${cells['summer-camps']?.note ?? '—'}`)
+    console.log(`No Summer section (build mode): ${noSection.map((s) => names[s]).join(', ') || 'none'}`)
     if (matrix.unusedAliases.length) console.log(`Aliases no school uses: ${matrix.unusedAliases.map((a) => `"${a}"`).join(', ')}`)
   }
 }

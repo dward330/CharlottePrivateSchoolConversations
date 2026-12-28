@@ -632,8 +632,10 @@ source-material and the plan, and never deploys. See
 ### Refreshing a school's summer — `/summer-refresh`
 
 `/summer-refresh <school>` checks one school's Summer Programs area against its own live
-summer pages and brochure in Claude in Chrome, and finds one of three outcomes: a **new
-season** posted, the current season's **facts changed**, or **nothing changed**. **A season
+summer pages and brochure in Claude in Chrome. **For a school with no Summer section it builds
+one** (user, 2026-12-27): it scores a go / no-go against the shipped sections, then hands a build
+plan to `/plan`, and a NO-GO is recorded in `_shared/`, never in a school folder. For any other
+school it finds one of three outcomes: a **new season** posted, the current season's **facts changed**, or **nothing changed**. **A season
 roll is always the user's call**, and a builder school's Catalog, Cost Planner and Schedule
 Builder roll together or not at all, since they are one list. For a school without the Summer
 Schedule Builder it offers to assess the builder on the same slate: a GO joins the same plan,
