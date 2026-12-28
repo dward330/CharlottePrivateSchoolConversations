@@ -35,6 +35,9 @@ conversation can lose it.
    shows all the schools, and the pages that carry the More Schools row.
 5. One report, then stop. The Worker deploy comes before the site deploy.
 
+**The list is step 5c, not this page.** A section or skill added there since the first run is part
+of the run too: quick data-only cards go with item 2, sections with new prose with item 3.
+
 A section whose skill says NO-GO is skipped, and the report says why.
 
 ## Reporting

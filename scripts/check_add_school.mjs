@@ -13,7 +13,8 @@
  *      table (step 3); one that does not count has no row there or in the follow-up table
  *      (step 5c) and is not in AREAS_NOT_ASSESSED; or the sweep table has a row for an
  *      area that does not exist;
- *   B. a skill or command is not named in /add-school and is not in SKILLS_NOT_RELEVANT;
+ *   B. a skill or command is not named in /add-school and is not in SKILLS_NOT_RELEVANT, or
+ *      is exempt there although its own file says it has a build mode or an add mode;
  *   C. a data module is not named in DATA-SCHEMA.md and is not in MODULES_NOT_IN_SCHEMA;
  *   D. the bar the skill quotes (school, rows, percent, areas) differs from coverage:floor;
  *   E. a file, npm script or linked page the skill points to does not exist, or a research
@@ -52,10 +53,8 @@ const SKILLS_NOT_RELEVANT = {
   'learning-support-episode': 'podcast',
   'cup-episode': 'podcast',
   'episode-ideas': 'podcast',
-  'admissions-refresh': 'refreshes a school already in the app',
   'summer-refresh': 'refreshes a school already in the app',
   'nc-admissions-refresh': 'refreshes schools already in the app',
-  'athlete-commits': 'refreshes a school already in the app',
   'site-recheck': 'checks a school already in the app',
   'consistency-self-scan': 'checks schools already in the app',
   'research-area-ideas': 'suggests areas, not schools',
@@ -151,6 +150,12 @@ for (const s of everySkill) {
   const exempt = s in SKILLS_NOT_RELEVANT
   if (!namesSkill(s) && !exempt) {
     problems.push(`skill "${s}" is not named in ${SKILL}. If a new school needs what it builds, add it to step 5c; if not, add it to SKILLS_NOT_RELEVANT with the reason`)
+  }
+  // "It only refreshes" was the reason given for admissions-refresh, which also builds the
+  // section from nothing. So /add-school never used it (until 2026-12-27).
+  const file = [`.claude/skills/${s}/SKILL.md`, `.claude/commands/${s}.md`].find((p) => existsSync(at(p)))
+  if (exempt && /\b(?:build|add)[ -]mode\b/i.test(read(file))) {
+    problems.push(`skill "${s}" is in SKILLS_NOT_RELEVANT, but ${file} has a build or add mode, so a new school can use it. Give it a row in step 5c of ${SKILL}`)
   }
   if (namesSkill(s) && exempt) problems.push(`stale exemption: SKILLS_NOT_RELEVANT has "${s}", which /add-school now names`)
 }

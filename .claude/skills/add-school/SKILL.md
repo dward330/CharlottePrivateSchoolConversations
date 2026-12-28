@@ -635,8 +635,29 @@ Do not run any of these before the school's PR is merged, and do not add them to
 school's plan as build steps. They go in the brief as a list, so the plan can hand it back when
 the school ships.
 
-A new skill that adds a section or card to a school gets a row here in the same PR.
-`npm run check:addschool` fails until this file names it.
+**An area with its own skill is researched that skill's way, always** (user, 2026-12-27: more
+areas will get a skill, and this one should use them). For the areas the new school's own plan
+builds, `/implement` follows these instead of improvising:
+
+| Built in the school's own plan | Follow |
+|---|---|
+| School at a Glance | [`/school-at-a-glance`](../school-at-a-glance/SKILL.md) |
+| Admissions | [`/admissions-refresh`](../admissions-refresh/SKILL.md), *Build mode*, B1 to B6: its bar, its research and its re-verification |
+| The College Pipeline card (Sports) | [`/athlete-commits`](../athlete-commits/SKILL.md), its roster and source order. It needs Chrome |
+| The UNC-system admit-rate card (College Support) | [`nc-admissions-data`](../nc-admissions-data/SKILL.md) |
+
+A skill's "stop if the school is not in the app" rule does not block this: here its **method** is
+used, inside the school's plan, and its `/plan` handoff is skipped. Its limits on sources, names
+and approvals all still apply.
+
+**These two tables can be behind, so look every run.** List `.claude/skills/` and read the
+description of any skill about a research area that neither table names. If it can add that area
+to a school, use it, and tell the user a row is missing here.
+
+A new skill that adds or builds a section or card gets a row in one of the two tables in the same
+PR, **a refresh skill included if it can also build**. A refresh skill that can build says "build
+mode" or "add mode" in its own file. `npm run check:addschool` fails until this file names it, and
+does not accept "it only refreshes" for a skill that says so.
 
 ### 5d. Offer the full run
 
@@ -707,6 +728,8 @@ The brief must carry, explicitly:
   fails the build until all nineteen exist. A grade it does not teach is `null`, never
   typed (`hasTk: false` in `brands.ts` if its youngest grade is kindergarten). Never a gate
   criterion: the rows are out of the floor.
+- **The skill to follow for each area this plan builds** (step 5c, second table), named on that
+  area's research step. A fresh window will not know the skill exists.
 - **The follow-up sections from step 5c**, in the order to run them, each with its command and
   the URLs the sweep found for it. Ask `/plan` to record them under a *Follow-up sections*
   heading that says they are **not** steps of this plan, and to have `/implement` print the
