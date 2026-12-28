@@ -16,7 +16,7 @@ import { listText, number, winPct, localizeMoneyText, isolateFigures, keepSeason
 import { SHOW_TO_VERIFY } from '../lib/toVerify.ts'
 import type { PipelineCounts } from '../lib/pipeline.ts'
 import { assetUrl } from '../lib/asset.ts'
-import { useTranslation } from 'react-i18next'
+import { Trans, useTranslation } from 'react-i18next'
 import { SourceRow } from './SourceRow.tsx'
 import { DepthChip, DepthLegend } from './DepthChip.tsx'
 import { PhotoViewer, PhotoZoomButton, type ViewerPhoto } from './PhotoViewer.tsx'
@@ -579,9 +579,15 @@ export function WellsFargoCupBody({ slug, data }: { slug: string; data: CupProgr
 
       <Heading>{t('sports.cup.sportsTitle', { association })}</Heading>
       <div className="cup-hint text-muted">
-        {hasSources
-          ? t(nchsaa ? 'sports.cup.sportsHintNchsaa' : 'sports.cup.sportsHint', { school })
-          : t('sports.cup.sportsHintPlain')}
+        {hasSources ? (
+          <Trans
+            i18nKey={nchsaa ? 'sports.cup.sportsHintNchsaa' : 'sports.cup.sportsHint'}
+            values={{ school }}
+            components={{ b: <strong className="cup-key-word" /> }}
+          />
+        ) : (
+          t('sports.cup.sportsHintPlain')
+        )}
       </div>
       <CupSportsGrid association={association} cup={data} />
 

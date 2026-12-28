@@ -14,9 +14,9 @@
 //
 // The Wells Fargo Cup card's `pointSources` is empty on purpose (plan southlakecup).
 // The one confirmed final is baseball, runner-up 2022, worth 45 of the school's
-// 717.5 points; boys lacrosse's six semifinals earned 225. The card calls its
-// listed sports the "main point sources", which would be wrong here. The runner-up
-// is on the Winning Record card.
+// 717.5 points; boys lacrosse's six semifinals earned 225. The card lists
+// its sports as "Where SouthLake's points come from", which would be wrong here. The
+// runner-up is on the Winning Record card.
 //
 // State results come from the NCISAA's own archive, never from a school list.
 // A 2017 boys soccer title noted at planning time is NOT in the NCISAA brackets
