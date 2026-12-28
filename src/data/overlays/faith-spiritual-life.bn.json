@@ -20,14 +20,16 @@
       "t": "সাপ্তাহিক",
       "of": "417cc4ce",
       "at": [
-        "charlotte-christian:stats[0].value"
+        "charlotte-christian:stats[0].value",
+        "southlake-christian:stats[0].value"
       ]
     },
     {
       "t": "প্রতিটি বিভাগে চ্যাপেল",
       "of": "bd8a9141",
       "at": [
-        "charlotte-christian:stats[0].label"
+        "charlotte-christian:stats[0].label",
+        "southlake-christian:stats[0].label"
       ]
     },
     {
@@ -91,6 +93,7 @@
       "of": "00c05305",
       "at": [
         "charlotte-christian:chapel.entries[0].title",
+        "southlake-christian:parents.entries[2].title",
         "trinity-episcopal:chapel.entries[2].title"
       ]
     },
@@ -113,6 +116,7 @@
       "of": "16378e57",
       "at": [
         "charlotte-christian:chapel.entries[1].title",
+        "southlake-christian:chapel.entries[2].title",
         "trinity-episcopal:chapel.entries[1].title"
       ]
     },
@@ -134,7 +138,8 @@
       "t": "Upper School-এর চ্যাপেল",
       "of": "c9d9a258",
       "at": [
-        "charlotte-christian:chapel.entries[2].title"
+        "charlotte-christian:chapel.entries[2].title",
+        "southlake-christian:chapel.entries[3].title"
       ]
     },
     {
@@ -250,6 +255,7 @@
       "at": [
         "charlotte-christian:classes.groups[0].name",
         "covenant-day:classes.groups[0].name",
+        "southlake-christian:classes.groups[0].name",
         "trinity-episcopal:classes.groups[0].name"
       ]
     },
@@ -257,7 +263,8 @@
       "t": "প্রতিদিন বাইবেলের পাঠ",
       "of": "733a59bd",
       "at": [
-        "charlotte-christian:classes.groups[0].tally"
+        "charlotte-christian:classes.groups[0].tally",
+        "southlake-christian:classes.groups[0].tally"
       ]
     },
     {
@@ -265,7 +272,8 @@
       "of": "5ee6535c",
       "at": [
         "charlotte-christian:classes.groups[0].rows[0].label",
-        "covenant-day:classes.groups[0].rows[0].label"
+        "covenant-day:classes.groups[0].rows[0].label",
+        "southlake-christian:classes.groups[0].rows[0].label"
       ]
     },
     {
@@ -281,7 +289,8 @@
       "at": [
         "charlotte-christian:classes.groups[0].rows[1].label",
         "covenant-day:classes.groups[0].rows[1].label",
-        "carmel-christian:classes.groups[0].rows[0].label"
+        "carmel-christian:classes.groups[0].rows[0].label",
+        "southlake-christian:classes.groups[0].rows[1].label"
       ]
     },
     {
@@ -297,7 +306,8 @@
       "at": [
         "charlotte-christian:classes.groups[0].rows[2].label",
         "covenant-day:classes.groups[0].rows[2].label",
-        "carmel-christian:classes.groups[0].rows[1].label"
+        "carmel-christian:classes.groups[0].rows[1].label",
+        "southlake-christian:classes.groups[0].rows[2].label"
       ]
     },
     {
@@ -313,7 +323,8 @@
       "at": [
         "charlotte-christian:classes.groups[0].rows[3].label",
         "covenant-day:classes.groups[0].rows[3].label",
-        "carmel-christian:classes.groups[0].rows[2].label"
+        "carmel-christian:classes.groups[0].rows[2].label",
+        "southlake-christian:classes.groups[0].rows[3].label"
       ]
     },
     {
@@ -329,7 +340,8 @@
       "at": [
         "charlotte-christian:classes.groups[0].rows[4].label",
         "covenant-day:classes.groups[0].rows[4].label",
-        "carmel-christian:classes.groups[0].rows[3].label"
+        "carmel-christian:classes.groups[0].rows[3].label",
+        "southlake-christian:classes.groups[0].rows[4].label"
       ]
     },
     {
@@ -345,7 +357,8 @@
       "at": [
         "charlotte-christian:classes.groups[0].rows[5].label",
         "covenant-day:classes.groups[0].rows[5].label",
-        "carmel-christian:classes.groups[0].rows[4].label"
+        "carmel-christian:classes.groups[0].rows[4].label",
+        "southlake-christian:classes.groups[0].rows[5].label"
       ]
     },
     {
@@ -363,6 +376,7 @@
         "covenant-day:classes.groups[1].name",
         "carmel-christian:classes.groups[1].name",
         "hickory-grove-christian:classes.groups[1].name",
+        "southlake-christian:classes.groups[1].name",
         "trinity-episcopal:classes.groups[1].name"
       ]
     },
@@ -433,7 +447,8 @@
       "t": "Upper School",
       "of": "bfabeb69",
       "at": [
-        "charlotte-christian:classes.groups[2].name"
+        "charlotte-christian:classes.groups[2].name",
+        "southlake-christian:classes.groups[2].name"
       ]
     },
     {
@@ -449,7 +464,8 @@
       "at": [
         "charlotte-christian:classes.groups[2].rows[0].label",
         "covenant-day:classes.groups[2].rows[0].label",
-        "hickory-grove-christian:classes.groups[2].rows[0].label"
+        "hickory-grove-christian:classes.groups[2].rows[0].label",
+        "southlake-christian:classes.groups[2].rows[1].label"
       ]
     },
     {
@@ -465,7 +481,8 @@
       "at": [
         "charlotte-christian:classes.groups[2].rows[1].label",
         "covenant-day:classes.groups[2].rows[1].label",
-        "hickory-grove-christian:classes.groups[2].rows[1].label"
+        "hickory-grove-christian:classes.groups[2].rows[1].label",
+        "southlake-christian:classes.groups[2].rows[0].label"
       ]
     },
     {
@@ -848,6 +865,7 @@
         "covenant-day:families.headline",
         "carmel-christian:families.headline",
         "hickory-grove-christian:families.headline",
+        "southlake-christian:families.headline",
         "trinity-episcopal:families.headline"
       ]
     },
@@ -860,6 +878,7 @@
         "covenant-day:families.groups[0].name",
         "carmel-christian:families.groups[0].name",
         "hickory-grove-christian:families.groups[0].name",
+        "southlake-christian:families.groups[0].name",
         "trinity-episcopal:families.groups[0].name"
       ]
     },
@@ -897,7 +916,8 @@
       "of": "df592ad8",
       "at": [
         "charlotte-christian:families.groups[0].rows[2].label",
-        "hickory-grove-christian:families.groups[0].rows[4].label"
+        "hickory-grove-christian:families.groups[0].rows[4].label",
+        "southlake-christian:families.groups[0].rows[1].label"
       ]
     },
     {
@@ -912,7 +932,8 @@
       "of": "cd83f059",
       "at": [
         "charlotte-christian:families.groups[0].rows[3].label",
-        "hickory-grove-christian:families.groups[0].rows[0].label"
+        "hickory-grove-christian:families.groups[0].rows[0].label",
+        "southlake-christian:families.groups[0].rows[2].label"
       ]
     },
     {
@@ -965,7 +986,8 @@
         "charlotte-christian:families.groups[1].rows[1].label",
         "covenant-day:families.groups[1].rows[0].label",
         "carmel-christian:families.groups[1].rows[0].label",
-        "hickory-grove-christian:families.groups[1].rows[0].label"
+        "hickory-grove-christian:families.groups[1].rows[0].label",
+        "southlake-christian:families.groups[1].rows[1].label"
       ]
     },
     {
@@ -1025,7 +1047,8 @@
         "charlotte-christian:families.groups[1].rows[5].label",
         "covenant-day:families.groups[1].rows[2].label",
         "carmel-christian:families.groups[1].rows[5].label",
-        "hickory-grove-christian:families.groups[1].rows[3].label"
+        "hickory-grove-christian:families.groups[1].rows[3].label",
+        "southlake-christian:families.groups[1].rows[0].label"
       ]
     },
     {
@@ -2317,6 +2340,7 @@
         "charlotte-catholic:families.groups[1].name",
         "covenant-day:families.groups[1].name",
         "carmel-christian:families.groups[1].name",
+        "southlake-christian:families.groups[1].name",
         "trinity-episcopal:families.groups[1].name"
       ]
     },
@@ -2451,7 +2475,8 @@
       "of": "7abf615e",
       "at": [
         "charlotte-catholic:families.groups[3].name",
-        "carmel-christian:families.groups[2].name"
+        "carmel-christian:families.groups[2].name",
+        "southlake-christian:families.groups[2].name"
       ]
     },
     {
@@ -2459,7 +2484,8 @@
       "of": "0f813aa9",
       "at": [
         "charlotte-catholic:families.groups[3].rows[0].label",
-        "carmel-christian:families.groups[2].rows[0].label"
+        "carmel-christian:families.groups[2].rows[0].label",
+        "southlake-christian:families.groups[2].rows[0].label"
       ]
     },
     {
@@ -2791,7 +2817,8 @@
       "at": [
         "charlotte-catholic:ask.headline",
         "covenant-day:ask.headline",
-        "carmel-christian:ask.headline"
+        "carmel-christian:ask.headline",
+        "southlake-christian:ask.headline"
       ]
     },
     {
@@ -3789,7 +3816,8 @@
       "t": "মিশন সপ্তাহ",
       "of": "63913b46",
       "at": [
-        "covenant-day:service.entries[2].title"
+        "covenant-day:service.entries[2].title",
+        "southlake-christian:service.entries[2].title"
       ]
     },
     {
@@ -4137,7 +4165,8 @@
       "of": "0462af41",
       "at": [
         "carmel-christian:stats[1].label",
-        "hickory-grove-christian:stats[2].label"
+        "hickory-grove-christian:stats[2].label",
+        "southlake-christian:stats[1].label"
       ]
     },
     {
@@ -4428,7 +4457,8 @@
       "t": "Apologetics",
       "of": "93858c8d",
       "at": [
-        "carmel-christian:classes.groups[2].rows[1].label"
+        "carmel-christian:classes.groups[2].rows[1].label",
+        "southlake-christian:classes.groups[2].rows[3].label"
       ]
     },
     {
@@ -5672,7 +5702,8 @@
       "t": "Chapel Band",
       "of": "bbdc6ef1",
       "at": [
-        "hickory-grove-christian:chapel.entries[5].title"
+        "hickory-grove-christian:chapel.entries[5].title",
+        "southlake-christian:chapel.entries[4].title"
       ]
     },
     {
@@ -5861,7 +5892,8 @@
       "t": "Systematic Theology",
       "of": "2723738e",
       "at": [
-        "hickory-grove-christian:classes.groups[2].rows[3].label"
+        "hickory-grove-christian:classes.groups[2].rows[3].label",
+        "southlake-christian:classes.groups[2].rows[2].label"
       ]
     },
     {
@@ -6574,6 +6606,1278 @@
       ]
     },
     {
+      "t": "SouthLake Christian Academy হলো SouthLake Presbyterian Church-এর সঙ্গে সংশ্লিষ্ট একটি স্কুল; এই গির্জার সদস্যরাই স্কুলটি প্রতিষ্ঠা করেন। প্রত্যেক শিক্ষার্থী প্রতি বছর একটি বাইবেল ক্লাস করে, আর প্রতিটি বিভাগে সাপ্তাহিক চ্যাপেল হয়।",
+      "of": "b0fc8ca2",
+      "at": [
+        "southlake-christian:lead.strong"
+      ]
+    },
+    {
+      "t": "স্কুল বলে, এর প্রতিষ্ঠাতারা চেয়েছিলেন স্কুলটি খ্রিস্টকে প্রচার করবে, আবার সব ধর্মের শিক্ষার্থীকে স্বাগতও জানাবে।",
+      "of": "6794cec8",
+      "at": [
+        "southlake-christian:lead.muted"
+      ]
+    },
+    {
+      "t": "Lower School-এ প্রতি বুধবার সকালে, আর Upper School-এ প্রতি বুধবার",
+      "of": "a5f88b19",
+      "at": [
+        "southlake-christian:stats[0].note"
+      ]
+    },
+    {
+      "t": "তিন ধরনের ডিপ্লোমার সব কটিতেই, আর প্রতিটি বাইবেল কোর্সের মান 0.5 ক্রেডিট",
+      "of": "2088cfb8",
+      "at": [
+        "southlake-christian:stats[1].note"
+      ]
+    },
+    {
+      "t": "যে গ্রেডগুলো প্রতি শরতে Windy Gap-এ যায়",
+      "of": "d1d1feb2",
+      "at": [
+        "southlake-christian:stats[2].label"
+      ]
+    },
+    {
+      "t": "North Carolina-র পাহাড়ে একটি রিট্রিট সেন্টারে দুই দিন ও দুই রাত",
+      "of": "82f169ba",
+      "at": [
+        "southlake-christian:stats[2].note"
+      ]
+    },
+    {
+      "t": "প্রতি সেমিস্টারে স্বেচ্ছাসেবার ঘণ্টা",
+      "of": "723c0845",
+      "at": [
+        "southlake-christian:stats[3].label"
+      ]
+    },
+    {
+      "t": "Student Mission Fellowship-এর প্রত্যেক সদস্যের জন্য",
+      "of": "6b8556e1",
+      "at": [
+        "southlake-christian:stats[3].note"
+      ]
+    },
+    {
+      "t": "প্রতিটি বিভাগে প্রতি সপ্তাহে চ্যাপেল হয়। Lower School-এর চ্যাপেল হয় বুধবার সকালে, আর Upper School বুধবার দিনটি চ্যাপেলের জন্য রাখে। Lower School-এর চ্যাপেলে অভিভাবকেরাও আমন্ত্রিত।",
+      "of": "f5ef75a5",
+      "at": [
+        "southlake-christian:chapel.headline"
+      ]
+    },
+    {
+      "t": "Junior Kindergarten থেকে গ্রেড 2 পর্যন্ত চ্যাপেল",
+      "of": "5eee24e2",
+      "at": [
+        "southlake-christian:chapel.entries[0].title"
+      ]
+    },
+    {
+      "t": "প্রতি বুধবার সকালে। সবচেয়ে ছোট শিক্ষার্থীদের নিজেদের আলাদা একটি সাপ্তাহিক আয়োজন থাকে। গান, শাস্ত্রপাঠ, ভিডিও ও শিক্ষার মধ্য দিয়ে চ্যাপেলে বাইবেলের কাহিনি শেখানো হয়।",
+      "of": "967e42b6",
+      "at": [
+        "southlake-christian:chapel.entries[0].text"
+      ]
+    },
+    {
+      "t": "গ্রেড 3–6-এর চ্যাপেল",
+      "of": "8b79dc27",
+      "at": [
+        "southlake-christian:chapel.entries[1].title"
+      ]
+    },
+    {
+      "t": "Lower School-এর পাতায় গ্রেড 3–6-এর জন্য আলাদা একটি সাপ্তাহিক আয়োজনের বর্ণনা আছে।",
+      "of": "d7115bc6",
+      "at": [
+        "southlake-christian:chapel.entries[1].text"
+      ]
+    },
+    {
+      "t": "গ্রেড 5 ও 6 হলো Middle School-এর অংশ। এই শিক্ষার্থীরা এখনো এই আয়োজনে যোগ দেয় কি না, স্কুলের পাতাগুলো তা বলে না।",
+      "of": "dfeb1cf1",
+      "at": [
+        "southlake-christian:chapel.entries[1].muted"
+      ]
+    },
+    {
+      "t": "Middle School-এর শিক্ষার্থীদের জন্য প্রতি সপ্তাহে একটি চ্যাপেল হয়।",
+      "of": "67d9937a",
+      "at": [
+        "southlake-christian:chapel.entries[2].text"
+      ]
+    },
+    {
+      "t": "স্কুলের পাতাগুলোতে কোন দিন হয়, তা দেওয়া নেই।",
+      "of": "ae9da40e",
+      "at": [
+        "southlake-christian:chapel.entries[2].muted"
+      ]
+    },
+    {
+      "t": "প্রতি বুধবার। স্কুলের কথায়, সাপ্তাহিক চ্যাপেল হলো Upper School-এর সপ্তাহে সবার একসঙ্গে হওয়ার সেরা মুহূর্ত। এতে থাকেন চ্যাপেলের বক্তারা, থাকে শিক্ষার্থীদের worship band, আর প্রার্থনা ও গানের সময়।",
+      "of": "9b9d0f2b",
+      "at": [
+        "southlake-christian:chapel.entries[3].text"
+      ]
+    },
+    {
+      "t": "2025-26 স্কুল প্রোফাইল অনুযায়ী বুধবার চ্যাপেলের জন্য আলাদা রাখা। অন্য দিনগুলোতে ক্লাস চলে 90 মিনিটের ব্লকে।",
+      "of": "40fb56b0",
+      "at": [
+        "southlake-christian:chapel.entries[3].muted"
+      ]
+    },
+    {
+      "t": "Upper School-এর একটি কোর্স, মান 0.5 ক্রেডিট, 2026-2027 কোর্স তালিকায় প্রতিটি গ্রেডের জন্য। শিক্ষার্থীদের worship band Upper School-এর সাপ্তাহিক চ্যাপেলের অংশ।",
+      "of": "2d97f1ce",
+      "at": [
+        "southlake-christian:chapel.entries[4].text"
+      ]
+    },
+    {
+      "t": "সংগীতের পাতায় একটি Worship Band-এর নামও আছে।",
+      "of": "52aa9b4f",
+      "at": [
+        "southlake-christian:chapel.entries[4].muted"
+      ]
+    },
+    {
+      "t": "কারা কথা বলেন",
+      "of": "3b5bdad6",
+      "at": [
+        "southlake-christian:chapel.entries[5].title"
+      ]
+    },
+    {
+      "t": "Lower School-এ প্রতি সপ্তাহে ভিন্ন একজন বক্তা বছরের মূল ভাবনা নিয়ে ছোট একটি বার্তা দেন। বক্তাদের মধ্যে থাকেন শিক্ষক, প্রশাসনের সদস্য, পাস্টর, স্থানীয় সমাজের নেতা ও মিশনারি।",
+      "of": "413a1ee6",
+      "at": [
+        "southlake-christian:chapel.entries[5].text"
+      ]
+    },
+    {
+      "t": "প্লেজ (শপথবাক্য পাঠ), প্রার্থনা ও আরাধনা পরিচালনা করে একেক সময় একেক ক্লাস। Upper School-এর চ্যাপেলেও নানা বক্তা কথা বলেন।",
+      "of": "d4f2cf74",
+      "at": [
+        "southlake-christian:chapel.entries[5].muted"
+      ]
+    },
+    {
+      "t": "অভিভাবকেরা স্বাগত",
+      "of": "e8753b3c",
+      "at": [
+        "southlake-christian:chapel.entries[6].title"
+      ]
+    },
+    {
+      "t": "Lower School-এর চ্যাপেলে উপস্থিত থাকতে অভিভাবকদের আমন্ত্রণ জানানো হয়। স্কুল বলে, এটি শিক্ষার্থী ও শিক্ষকদের কাছে সপ্তাহের একটি প্রিয় সময়।",
+      "of": "dd6f44e4",
+      "at": [
+        "southlake-christian:chapel.entries[6].text"
+      ]
+    },
+    {
+      "t": "বিশেষ চ্যাপেল",
+      "of": "471f9698",
+      "at": [
+        "southlake-christian:chapel.entries[7].title"
+      ]
+    },
+    {
+      "t": "প্রতি বসন্তে মিশন সপ্তাহে (Missions Week) বিশ্বজুড়ে মিশনের কাজ নিয়ে চ্যাপেল হয়। 2026–27 ক্যালেন্ডারে নভেম্বরে একটি Christmas Mission Focus Chapel-ও আছে।",
+      "of": "361a37c5",
+      "at": [
+        "southlake-christian:chapel.entries[7].text"
+      ]
+    },
+    {
+      "t": "চার বছরে পুরো বাইবেল।",
+      "of": "4a276041",
+      "at": [
+        "southlake-christian:chapel.note.strong"
+      ]
+    },
+    {
+      "t": "Lower School-এর চ্যাপেল চলে The Gospel Project অনুসরণ করে। শিক্ষার্থীরা চার বছরের একটি চক্রে পুরো বাইবেল পড়ে, যেখানে গুরুত্ব পায় ঈশ্বরের পরিকল্পনার বৃহত্তর কাহিনি।",
+      "of": "1ea4cf57",
+      "at": [
+        "southlake-christian:chapel.note.text"
+      ]
+    },
+    {
+      "t": "হ্যান্ডবুকে স্কুলের কর্মসূচির অংশ হিসেবে সাপ্তাহিক চ্যাপেল, শাস্ত্রপাঠ, প্রার্থনার সময় ও বাইবেল ক্লাসের কথা আছে।",
+      "of": "73fd6b57",
+      "at": [
+        "southlake-christian:chapel.note.muted"
+      ]
+    },
+    {
+      "t": "Junior Kindergarten থেকে গ্রেড 12 পর্যন্ত প্রত্যেক শিক্ষার্থী প্রতি বছর একটি বাইবেল ক্লাস করে। ছোট গ্রেডগুলোতে কী পড়ানো হয়, আর Upper School-এ কোন কোন কোর্স আছে, তা এখানে দেওয়া হলো। স্নাতক হতে একজন Upper School শিক্ষার্থীর দুটি বাইবেল ক্রেডিট লাগে।",
+      "of": "d8d770f8",
+      "at": [
+        "southlake-christian:classes.headline"
+      ]
+    },
+    {
+      "t": "হ্যান্ডবুকের Upper School অংশে বলা আছে: “সব শিক্ষার্থীকে প্রতি বছর একটি বাইবেল ক্লাস নিতে হবে।” স্কুল প্রতিদিনের বাইবেল ক্লাসকে স্কুলজীবনের অংশ বলে ধরে।",
+      "of": "ae0f7dbd",
+      "at": [
+        "southlake-christian:classes.intro.text"
+      ]
+    },
+    {
+      "t": "Lower ও Middle School-এর ক্লাসে Deep Roots পাঠ্যক্রম ব্যবহার করা হয়। স্কুল বলে, এটি শিক্ষার্থীদের পুরো জীবনকে বাইবেলের দৃষ্টিকোণ থেকে দেখতে পথ দেখায়।",
+      "of": "594232a7",
+      "at": [
+        "southlake-christian:classes.intro.muted"
+      ]
+    },
+    {
+      "t": "প্রতিদিনের বাইবেলের পাঠে থাকে পুরাতন ও নতুন নিয়মের কাহিনিগুলোর সামগ্রিক পরিচিতি।",
+      "of": "7376ec7c",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[0].detail"
+      ]
+    },
+    {
+      "t": "বাইবেলের সামগ্রিক পরিচিতি: পুরাতন নিয়মের কাহিনি, খ্রিস্টের জীবন ও বাইবেলভিত্তিক চরিত্রগুণ।",
+      "of": "bf2a9698",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[1].detail"
+      ]
+    },
+    {
+      "t": "পুরাতন নিয়মের পাঠ, সৃষ্টি থেকে মোশি পর্যন্ত।",
+      "of": "b38df9f9",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[2].detail"
+      ]
+    },
+    {
+      "t": "খ্রিস্টের জীবন থেকে পাঠ।",
+      "of": "911ff5fb",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[3].detail"
+      ]
+    },
+    {
+      "t": "পুরাতন নিয়মের পাঠ।",
+      "of": "c7f2215e",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[4].detail"
+      ]
+    },
+    {
+      "t": "নতুন নিয়ম থেকে পাঠ, যেখানে গুরুত্ব পায় আদি মণ্ডলী।",
+      "of": "fd4c88ae",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[5].detail"
+      ]
+    },
+    {
+      "t": "Deep Roots পাঠ্যক্রম",
+      "of": "41138e81",
+      "at": [
+        "southlake-christian:classes.groups[1].tally"
+      ]
+    },
+    {
+      "t": "বাইবেল, গ্রেড 5 ও 6",
+      "of": "67fac921",
+      "at": [
+        "southlake-christian:classes.groups[1].rows[0].label"
+      ]
+    },
+    {
+      "t": "শিক্ষার্থীরা পুরাতন ও নতুন নিয়ম খুঁটিয়ে দেখে: ঐতিহাসিক প্রেক্ষাপট, প্রধান ব্যক্তিরা ও নৈতিক শিক্ষা। তারা শেখে আলোচনা, প্রকল্প ও পদ মুখস্থ করার মধ্য দিয়ে।",
+      "of": "2f212704",
+      "at": [
+        "southlake-christian:classes.groups[1].rows[0].detail"
+      ]
+    },
+    {
+      "t": "বাইবেল, গ্রেড 7 ও 8",
+      "of": "6f982bc5",
+      "at": [
+        "southlake-christian:classes.groups[1].rows[1].label"
+      ]
+    },
+    {
+      "t": "Deep Roots দিয়ে পুরাতন ও নতুন নিয়মের একই অধ্যয়ন। এ ছাড়া শিক্ষার্থীরা স্কুলের নিজস্ব একটি পাঠ্যক্রমও পড়ে, যা লিখেছেন স্কুলের প্রধান বাইবেল শিক্ষক।",
+      "of": "76f09f08",
+      "at": [
+        "southlake-christian:classes.groups[1].rows[1].detail"
+      ]
+    },
+    {
+      "t": "স্নাতক হতে 2টি বাইবেল ক্রেডিট",
+      "of": "49f46bff",
+      "at": [
+        "southlake-christian:classes.groups[2].tally"
+      ]
+    },
+    {
+      "t": "গ্রেড 9 ও 10-এর জন্য 2026-2027 কোর্স তালিকায় আছে।",
+      "of": "5064572e",
+      "at": [
+        "southlake-christian:classes.groups[2].rows[0].detail",
+        "southlake-christian:classes.groups[2].rows[1].detail"
+      ]
+    },
+    {
+      "t": "গ্রেড 11 ও 12-এর জন্য 2026-2027 কোর্স তালিকায় আছে।",
+      "of": "caac71bb",
+      "at": [
+        "southlake-christian:classes.groups[2].rows[2].detail",
+        "southlake-christian:classes.groups[2].rows[4].detail"
+      ]
+    },
+    {
+      "t": "গ্রেড 11 ও 12-এর জন্য 2026-2027 কোর্স তালিকায় আছে। অ্যাপোলজেটিক্স হলো খ্রিস্টীয় বিশ্বাসের পক্ষে যুক্তি উপস্থাপন।",
+      "of": "33e050f7",
+      "at": [
+        "southlake-christian:classes.groups[2].rows[3].detail"
+      ]
+    },
+    {
+      "t": "Theology of Religions",
+      "of": "f6df81d9",
+      "at": [
+        "southlake-christian:classes.groups[2].rows[4].label"
+      ]
+    },
+    {
+      "t": "দুটি ক্রেডিট, একেকবারে অর্ধেক করে।",
+      "of": "3798265b",
+      "at": [
+        "southlake-christian:classes.note.strong"
+      ]
+    },
+    {
+      "t": "Upper School-এর প্রতিটি বাইবেল কোর্সের মান 0.5 ক্রেডিট। তিন ধরনের ডিপ্লোমার (Honors, Academic ও General) প্রতিটির জন্যই 2টি বাইবেল ক্রেডিট লাগে। এই কোর্সগুলোর বেশির ভাগে কী পড়ানো হয়, তা “কোর্সের তালিকা” বিভাগে আছে।",
+      "of": "a0acdebf",
+      "at": [
+        "southlake-christian:classes.note.text"
+      ]
+    },
+    {
+      "t": "ক্লাসগুলোতে বাইবেলের কোন অনুবাদ ব্যবহার করা হয়, স্কুলের পাতাগুলো তার নাম দেয় না। হাই স্কুলে এসে যোগ দেওয়া শিক্ষার্থীকে কী কী নিতে হবে, তাও বলে না।",
+      "of": "f5baf9ac",
+      "at": [
+        "southlake-christian:classes.note.muted"
+      ]
+    },
+    {
+      "t": "গ্রেড 7–12 প্রতি শরতে Windy Gap-এ দুই দিন ও দুই রাত কাটায়। ছোট গ্রেডগুলোর জন্য থাকে এক দিনের রিট্রিট বা দিনের ভ্রমণ। স্কুল এই দিনগুলোর আয়োজন করে আধ্যাত্মিক নবায়ন ও সম্পর্ক গড়ে তোলার জন্য।",
+      "of": "791d0b5e",
+      "at": [
+        "southlake-christian:retreats.headline"
+      ]
+    },
+    {
+      "t": "গ্রেড 7–12: Windy Gap",
+      "of": "f7d4d645",
+      "at": [
+        "southlake-christian:retreats.cells[0].title"
+      ]
+    },
+    {
+      "t": "প্রতি শরতে শিক্ষার্থীরা Windy Gap-এ যায়, যা North Carolina-র পাহাড়ে Young Life-এর মালিকানাধীন একটি রিট্রিট সেন্টার। সেখানে তারা দুই দিন ও দুই রাত থাকে। প্রতিদিন সকালে ও সন্ধ্যায় চ্যাপেল হয়, আর থাকে ক্লাসে ক্লাসে বন্ধুত্বপূর্ণ প্রতিযোগিতা ও বিকেলে অবসর সময়। 2026–27 ক্যালেন্ডারে গ্রেড 7–8 ও গ্রেড 9–12-এর ভ্রমণ আলাদা, দুটিই শরৎ 2026-এ।",
+      "of": "b5d68ac1",
+      "at": [
+        "southlake-christian:retreats.cells[0].text"
+      ]
+    },
+    {
+      "t": "গ্রেড 6: এক দিনের রিট্রিট",
+      "of": "0111f4a7",
+      "at": [
+        "southlake-christian:retreats.cells[1].title"
+      ]
+    },
+    {
+      "t": "ষষ্ঠ শ্রেণির শিক্ষার্থীরা কাছাকাছি একটি রিট্রিটের জায়গায় লম্বা এক দিনের আয়োজনে যায়।",
+      "of": "7a1550ae",
+      "at": [
+        "southlake-christian:retreats.cells[1].text"
+      ]
+    },
+    {
+      "t": "গ্রেড 5: স্কুলের বাইরে এক দিন",
+      "of": "e0c29524",
+      "at": [
+        "southlake-christian:retreats.cells[2].title"
+      ]
+    },
+    {
+      "t": "পঞ্চম শ্রেণির শিক্ষার্থীরা কাছাকাছি কোনো একটি জায়গায় একটি স্কুল-দিবস কাটায়।",
+      "of": "9173a4b9",
+      "at": [
+        "southlake-christian:retreats.cells[2].text"
+      ]
+    },
+    {
+      "t": "Lower School: দিনের ভ্রমণ",
+      "of": "885fca32",
+      "at": [
+        "southlake-christian:retreats.cells[3].title"
+      ]
+    },
+    {
+      "t": "Lower School-এর শিক্ষার্থীরা বেশ কয়েকটি দিনের ভ্রমণে যায়। স্কুল Billy Graham Library, Duke Energy Exploratorium ও প্রতি বছরের Rural Hill Amazing Maize Maze-এর নাম দেয়।",
+      "of": "a5e3035a",
+      "at": [
+        "southlake-christian:retreats.cells[3].text"
+      ]
+    },
+    {
+      "t": "শিক্ষার্থীদের নেতৃত্বের একটি দায়িত্ব।",
+      "of": "5ef06794",
+      "at": [
+        "southlake-christian:retreats.note.strong"
+      ]
+    },
+    {
+      "t": "Upper School-এ শিক্ষার্থীদের নেতৃত্বের দায়িত্বগুলোর একটি হলো Windy Gap Leadership Committee।",
+      "of": "cab935de",
+      "at": [
+        "southlake-christian:retreats.note.text"
+      ]
+    },
+    {
+      "t": "Windy Gap আবশ্যিক কি না, বা এর খরচ টিউশনের মধ্যে ধরা কি না, স্কুলের পাতাগুলো তা বলে না।",
+      "of": "ad23f033",
+      "at": [
+        "southlake-christian:retreats.note.muted"
+      ]
+    },
+    {
+      "t": "Upper School-এর শিক্ষার্থীরা যেখানে ছোট ছোট দলে বিশ্বাস নিয়ে কথা বলে: সাপ্তাহিক অ্যাডভাইজরি, শিক্ষক ও শিক্ষার্থীদের পরিচালিত বাইবেল অধ্যয়ন দল, শিষ্যত্বের একটি ক্লাব এবং শুক্রবার সকালের একটি ফেলোশিপ।",
+      "of": "6ed1f45e",
+      "at": [
+        "southlake-christian:groups.headline"
+      ]
+    },
+    {
+      "t": "অ্যাডভাইজরি",
+      "of": "1597c5ce",
+      "at": [
+        "southlake-christian:groups.entries[0].title"
+      ]
+    },
+    {
+      "t": "হাই স্কুলের প্রত্যেক শিক্ষক প্রতি সপ্তাহে অ্যাডভাইজরিতে শিক্ষার্থীদের ছোট একটি দলের মেন্টর হিসেবে কাজ করেন। স্কুল বলে, এই সময়গুলো গভীর সম্পর্ক গড়ে তোলে ও আধ্যাত্মিক বৃদ্ধিতে উৎসাহ দেয়।",
+      "of": "1a669c00",
+      "at": [
+        "southlake-christian:groups.entries[0].text"
+      ]
+    },
+    {
+      "t": "গ্রেডভিত্তিক বাইবেল অধ্যয়ন দল",
+      "of": "e53eb688",
+      "at": [
+        "southlake-christian:groups.entries[1].title"
+      ]
+    },
+    {
+      "t": "Upper School-এ প্রতিটি গ্রেডের জন্য বাইবেল অধ্যয়ন দল আছে, যেগুলো শিক্ষকেরা পরিচালনা করেন।",
+      "of": "fd7dd301",
+      "at": [
+        "southlake-christian:groups.entries[1].text"
+      ]
+    },
+    {
+      "t": "বাইবেল অধ্যয়ন ক্লাব",
+      "of": "ac2ac464",
+      "at": [
+        "southlake-christian:groups.entries[2].title"
+      ]
+    },
+    {
+      "t": "শিক্ষার্থী-পরিচালিত একটি ক্লাব।",
+      "of": "4428d2e1",
+      "at": [
+        "southlake-christian:groups.entries[2].text"
+      ]
+    },
+    {
+      "t": "Crown & Anchor Discipleship Club",
+      "of": "cc2e0e3c",
+      "at": [
+        "southlake-christian:groups.entries[3].title"
+      ]
+    },
+    {
+      "t": "Upper School-এর সেই মেয়েদের জন্য, যাদের খ্রিস্টকে অনুসরণ করার গভীর আগ্রহ আছে। সদস্যরা বাইবেলের নানা বিষয় নিয়ে আলোচনা করে, খ্রিস্টের শিষ্য হিসেবে বেড়ে ওঠে এবং অন্যদের মেন্টর হতে শেখে। ক্লাবটি প্রতি সপ্তাহে দুপুরের খাবারের সময় বসে।",
+      "of": "0ffb4619",
+      "at": [
+        "southlake-christian:groups.entries[3].text"
+      ]
+    },
+    {
+      "t": "Student Mission Fellowship",
+      "of": "c0de3c33",
+      "at": [
+        "southlake-christian:groups.entries[4].title",
+        "southlake-christian:service.entries[1].title"
+      ]
+    },
+    {
+      "t": "Upper School-এর শিক্ষার্থীরা প্রতি শুক্রবার সকাল 7:15-এ Mezzanine-এ মিলিত হয়। Caterpillar Ministries-এর সঙ্গে স্কুলের কাজের নেতৃত্ব দেয় এই দল; “সেবা ও মিশন” কার্ডে তার বর্ণনা আছে।",
+      "of": "b3200de0",
+      "at": [
+        "southlake-christian:groups.entries[4].text"
+      ]
+    },
+    {
+      "t": "এই কার্ডের প্রতিটি দল Upper School-এর।",
+      "of": "79c58db8",
+      "at": [
+        "southlake-christian:groups.note.text"
+      ]
+    },
+    {
+      "t": "Lower বা Middle School-এর শিক্ষার্থীদের জন্য বিশ্বাস-বিষয়ক কোনো ছোট দলের বর্ণনা স্কুলের পাতাগুলোতে নেই। স্কুল-পরবর্তী কর্মসূচি হিসেবে স্কুল Bible Journaling-এর নামও দেয়, তবে সেটি কোন গ্রেডের জন্য, প্রকাশ্য পাতাগুলো তা বলে না।",
+      "of": "6bb1c7c6",
+      "at": [
+        "southlake-christian:groups.note.muted"
+      ]
+    },
+    {
+      "t": "স্কুলের লক্ষ্য, শিক্ষার্থীরা যেমন মানুষ হবে বলে স্কুল আশা করে, স্কুলের রূপকল্প ও মূল মূল্যবোধ, এবং বিশ্বাসের ঘোষণা, স্কুলের নিজের ভাষায়।",
+      "of": "7303ab5f",
+      "at": [
+        "southlake-christian:beliefs.headline"
+      ]
+    },
+    {
+      "t": "“SouthLake Christian Academy-র অস্তিত্ব ঈশ্বরের গৌরব ও সুসমাচার প্রচারের লক্ষ্যের জন্য; ঈশ্বরের বাস্তবতার সব দিকে পূর্ণ মানুষটিকে শিক্ষা দেওয়া ও শিষ্য হিসেবে গড়ে তোলার জন্য।”",
+      "of": "4603290f",
+      "at": [
+        "southlake-christian:beliefs.mission"
+      ]
+    },
+    {
+      "t": "খ্রিস্টের বিশ্বস্ত শিষ্য",
+      "of": "142381c8",
+      "at": [
+        "southlake-christian:beliefs.outcomes[0].name"
+      ]
+    },
+    {
+      "t": "কথায় ও কাজে দেখায় যে তারা খ্রিস্টকে ত্রাণকর্তা হিসেবে ব্যক্তিগতভাবে জানে। নিরন্তর আধ্যাত্মিক গঠনের সাধনা করে। বাইবেল সম্পর্কে তাদের জ্ঞান ক্রমেই বাড়ে। বাইবেলভিত্তিক খ্রিস্টীয় মূল্যবোধের দৃষ্টান্ত হয়, বিশেষ করে ধন্যবচন (beatitudes) ও আত্মার ফলের মূল্যবোধের। আধ্যাত্মিক অনুশীলনের প্রতি অঙ্গীকার দেখায়। স্থানীয় একটি গির্জার সঙ্গে যুক্ত থাকার অঙ্গীকার দেখায়।",
+      "of": "706656d6",
+      "at": [
+        "southlake-christian:beliefs.outcomes[0].text"
+      ]
+    },
+    {
+      "t": "প্রভাবশালী নেতা",
+      "of": "bfd291f4",
+      "at": [
+        "southlake-christian:beliefs.outcomes[1].name"
+      ]
+    },
+    {
+      "t": "নিজেদের প্রভাবের পরিসরে নেতৃত্বের দৃষ্টান্ত হয়। ব্যক্তিগত ও পেশাগত দায়িত্ব পালন করে। সেবক-নেতৃত্বের চর্চা করে। বৈশ্বিক দক্ষতা ও সাংস্কৃতিক সচেতনতা দেখায়।",
+      "of": "8f02bd64",
+      "at": [
+        "southlake-christian:beliefs.outcomes[1].text"
+      ]
+    },
+    {
+      "t": "আজীবন শিক্ষার্থী",
+      "of": "44571066",
+      "at": [
+        "southlake-christian:beliefs.outcomes[2].name"
+      ]
+    },
+    {
+      "t": "নিরন্তর বুদ্ধিবৃত্তিক বিকাশের সাধনা করে। ভবিষ্যতের পথচলার জন্য প্রয়োজনীয় শিক্ষাগত দক্ষতা দেখায়। মৌখিক, লিখিত ও ডিজিটাল মাধ্যমে কার্যকরভাবে যোগাযোগ করে। প্রতিকূলতার মধ্যেও অবিচল থাকে। সমস্যা সমাধানের দক্ষতায় পারদর্শী।",
+      "of": "325b9d2b",
+      "at": [
+        "southlake-christian:beliefs.outcomes[2].text"
+      ]
+    },
+    {
+      "t": "আদর্শ নাগরিক",
+      "of": "ec0997f1",
+      "at": [
+        "southlake-christian:beliefs.outcomes[3].name"
+      ]
+    },
+    {
+      "t": "Micah 6:8-এর নির্দেশ মেনে জীবন যাপন করে: ন্যায় কাজ করা, দয়া ভালোবাসা এবং ঈশ্বরের সঙ্গে নম্রভাবে চলা। নৈতিক ও আধ্যাত্মিক সততা দেখায়। বাইবেলভিত্তিক তত্ত্বাবধায়কত্বের (stewardship) দৃষ্টান্ত হয়। নিজেদের স্থানীয় সমাজে ও বৃহত্তর বিশ্বে দায়িত্বশীল আচরণ করে। অন্য সংস্কৃতির মানুষের সঙ্গে সহমর্মিতা নিয়ে সম্পর্ক গড়ার এবং প্রত্যেক মানুষের মধ্যে ঈশ্বরের প্রতিমূর্তিকে সম্মান করার সক্ষমতা দেখায়। নিজেদের প্রভাবের পরিসরে অন্যদের জীবন উন্নত করতে চেষ্টা করে।",
+      "of": "9a332560",
+      "at": [
+        "southlake-christian:beliefs.outcomes[3].text"
+      ]
+    },
+    {
+      "t": "চার ধরনের স্নাতক, চারটি মূল মূল্যবোধ।",
+      "of": "b2bba553",
+      "at": [
+        "southlake-christian:beliefs.note.strong"
+      ]
+    },
+    {
+      "t": "ওপরের চারটি ভাগকে স্কুল বলে Expected Student Outcomes (শিক্ষার্থীর প্রত্যাশিত ফল)। মূল মূল্যবোধগুলো হলো সম্মান, সততা, দয়া ও আনন্দ।",
+      "of": "7eb7c900",
+      "at": [
+        "southlake-christian:beliefs.note.text"
+      ]
+    },
+    {
+      "t": "স্কুলের রূপকল্প: “যেন সবকিছুতে খ্রিস্টই সর্বপ্রধান হন (কলসীয় 1:18)।”",
+      "of": "7a9f07e6",
+      "at": [
+        "southlake-christian:beliefs.note.muted"
+      ]
+    },
+    {
+      "t": "“আমরা বিশ্বাস করি, পুরাতন ও নতুন নিয়মের পবিত্র শাস্ত্রের প্রতিটি শব্দ ঈশ্বরের অনুপ্রাণিত; এতে তিনি মানবজাতির কাছে নিজেকে প্রকাশ করেন, এবং সব পুরুষ ও নারীর জন্য তাঁর ইচ্ছা ও পথ প্রকাশ করেন; এবং বিশ্বাস, জীবন ও শিক্ষার মানের বিষয়ে এই শাস্ত্রই সর্বোচ্চ ও চূড়ান্ত কর্তৃত্ব। শাস্ত্র শিক্ষা দেয়: ঈশ্বর একজনই, তিনি স্বর্গ ও পৃথিবী এবং তার মধ্যে থাকা সবকিছুর সৃষ্টিকর্তা, যিনি অনন্তকাল ধরে তিন ব্যক্তিতে বিরাজমান: পিতা, পুত্র ও পবিত্র আত্মা, যাঁরা সারসত্তায় এক এবং প্রতিটি ঐশ্বরিক পূর্ণতায় সমান।”",
+      "of": "1bd56c30",
+      "at": [
+        "southlake-christian:beliefs.articles[0]"
+      ]
+    },
+    {
+      "t": "“ঈশ্বর তাঁর সব কাজ, প্রতিটি ঘটনার চূড়ান্ত পরিণতি এবং প্রতিটি বুদ্ধিসম্পন্ন সৃষ্টির জীবনের শেষ অবস্থা সম্পূর্ণভাবে জানেন; আর সে কারণে সৃষ্টি, তত্ত্বাবধান ও অনুগ্রহের বিষয়ে অনন্তকাল থেকেই তাঁর একটি সুসংহত পরিকল্পনা আছে।”",
+      "of": "10ca590f",
+      "at": [
+        "southlake-christian:beliefs.articles[1]"
+      ]
+    },
+    {
+      "t": "“ঈশ্বর মানুষকে তাঁর নিজের প্রতিমূর্তিতে, পবিত্র ও ধার্মিক করে সৃষ্টি করেছেন, এবং তার বংশধরদের নৈতিক অবস্থার বিষয়ে তাকে তাদের প্রকাশ্য প্রধান ও প্রতিনিধি নিযুক্ত করেছেন।”",
+      "of": "1cd64276",
+      "at": [
+        "southlake-christian:beliefs.articles[2]"
+      ]
+    },
+    {
+      "t": "“ঈশ্বরের আদেশ অমান্য করার মধ্য দিয়ে মানুষ তার নির্দোষতা ও পবিত্রতার অবস্থা থেকে পতিত হয়েছে। মানুষের এই পতন ও ঈশ্বরকে ত্যাগ করার ফলে মানুষ তার আত্মিক জীবন হারিয়েছে, পাপে মৃত হয়েছে এবং শয়তানের ক্ষমতার অধীন হয়েছে। এই আত্মিক মৃত্যু সমগ্র মানবজাতির মধ্যে সঞ্চারিত হয়েছে, ফলে প্রত্যেক মানুষ সবকিছুর চেয়ে বেশি ছলনাময় এক হৃদয় নিয়ে এবং সম্পূর্ণ নৈতিক ভ্রষ্টতার অবস্থায়, ঈশ্বরের ক্রোধ ও বিচারের অধীনে অস্তিত্বে আসে, এবং তার আত্মা, দেহ ও মনের নতুন জন্ম প্রয়োজন।”",
+      "of": "4f4c579b",
+      "at": [
+        "southlake-christian:beliefs.articles[3]"
+      ]
+    },
+    {
+      "t": "“ঈশ্বরের একজাত পুত্র যিশু খ্রিস্ট হলেন দেহে প্রকাশিত অনন্ত বাক্য; তিনি পবিত্র আত্মার দ্বারা গর্ভস্থ হয়েছিলেন এবং কুমারী মরিয়মের গর্ভে জন্ম নিয়েছিলেন; তিনি সত্য ঈশ্বর ও সত্য মানুষ। মানুষের মুক্তির কাজ এগিয়ে নেওয়ার উদ্দেশ্যে প্রভু যিশু খ্রিস্ট শাস্ত্র অনুযায়ী আমাদের পাপের জন্য, প্রতিনিধি ও আমাদের স্থলে উৎসর্গ হিসেবে, দুঃখভোগ করেছেন ও মৃত্যুবরণ করেছেন। তিনি তাঁর মহিমান্বিত দেহে মৃতদের মধ্য থেকে পুনরুত্থিত হয়েছেন, স্বর্গে আরোহণ করেছেন, এবং আমাদের মহান মহাযাজক ও পক্ষসমর্থনকারী হিসেবে আমাদের জন্য মিনতি করতে তিনি চিরকাল জীবিত। তিনি মণ্ডলীর মস্তক হিসেবে ঊর্ধ্বে বাস করেন, এবং জগতের বিচার করতে ও সবার ওপর রাজত্ব করতে পৃথিবীতে ফিরে আসবেন।”",
+      "of": "94d84750",
+      "at": [
+        "southlake-christian:beliefs.articles[4]"
+      ]
+    },
+    {
+      "t": "“যারা খ্রিস্টের নামে পূর্ণ বিশ্বাস রাখে, তারা সবাই তাঁর পাতিত রক্তের ভিত্তিতে ধার্মিক বলে গণিত হয় এবং ঈশ্বরের অনুগ্রহে অনন্ত জীবনের দান পায়, আর এভাবে ঈশ্বরের সন্তান হয়ে ওঠে।”",
+      "of": "c4a0dfd3",
+      "at": [
+        "southlake-christian:beliefs.articles[5]"
+      ]
+    },
+    {
+      "t": "“ঈশ্বরত্বের তৃতীয় ব্যক্তি পবিত্র আত্মা মানুষকে তার পাপ সম্পর্কে সচেতন করেন এবং বিশ্বাসীদের পবিত্র জীবনের জন্য নতুন জন্ম দেন; তিনি ঈশ্বরের বাক্যের শিক্ষক; তিনি আমাদের মন, আমাদের অনুরাগ ও আমাদের নৈতিকতার আলো। পবিত্রীকরণ হলো পবিত্র আত্মার এক ঐশ্বরিক ও ক্রমাগ্রসর কাজ, যার মাধ্যমে ঈশ্বর বিশ্বাসীকে পৃথক করেন এবং তার সমর্পিত ইচ্ছার মধ্য দিয়ে, তার ভেতরে ও তার মাধ্যমে, যিশু খ্রিস্টের দ্বারা তা-ই সাধন করেন, যা তাঁর নিজের কাছে প্রীতিকর। এই কাজ পূর্ণতা পায় দেহের মুক্তিতে। খ্রিস্টে নবায়িত মানুষ ঈশ্বরের আরাধনা ও সেবা করতে এবং চিরকাল তাঁতে আনন্দ করতে সক্ষম হয়।”",
+      "of": "b22c17ff",
+      "at": [
+        "southlake-christian:beliefs.articles[6]"
+      ]
+    },
+    {
+      "t": "স্কুলটি SouthLake Presbyterian Church-এর সঙ্গে সংশ্লিষ্ট। গির্জার সদস্যরা এটি প্রতিষ্ঠা করেন, আর স্কুল গির্জার মতবাদ মেনে চলে।",
+      "of": "0c94d683",
+      "at": [
+        "southlake-christian:church.headline"
+      ]
+    },
+    {
+      "t": "“SouthLake Presbyterian Church-এর সঙ্গে সংশ্লিষ্ট একটি স্কুল হিসেবে আমরা গির্জার মতবাদগত অবস্থানের পূর্ণতর প্রকাশকে স্বীকার ও গ্রহণ করি, যা পাওয়া যায় Westminster Confession of Faith, Larger Catechism ও Shorter Catechism-এ; এই তিনটি একসঙ্গে মতবাদ নিয়ে মতভেদের নির্ভরযোগ্য মীমাংসাকারী।”",
+      "of": "6ad41fdd",
+      "at": [
+        "southlake-christian:church.relationship"
+      ]
+    },
+    {
+      "t": "মতবাদ",
+      "of": "54c8aabf",
+      "at": [
+        "southlake-christian:church.rows[0].label"
+      ]
+    },
+    {
+      "t": "স্কুল গির্জার মতবাদগত অবস্থানকে স্বীকার করে। তা পাওয়া যায় Westminster Confession of Faith (ওয়েস্টমিনস্টার বিশ্বাস-স্বীকারোক্তি), Larger Catechism ও Shorter Catechism-এ (প্রশ্নোত্তরে বিশ্বাসের বড় ও ছোট শিক্ষাগ্রন্থ)। হ্যান্ডবুকের ভাষায়, মতবাদ নিয়ে মানুষের মতভেদ হলে এই তিনটি একসঙ্গে একটি নির্ভরযোগ্য দিকনির্দেশনা।",
+      "of": "5433e180",
+      "at": [
+        "southlake-christian:church.rows[0].detail"
+      ]
+    },
+    {
+      "t": "প্রতিষ্ঠাতা",
+      "of": "8b072f65",
+      "at": [
+        "southlake-christian:church.rows[1].label"
+      ]
+    },
+    {
+      "t": "SouthLake Presbyterian Church-এর সদস্যরা স্কুলটি প্রতিষ্ঠা করেন। তাঁরা চেয়েছিলেন স্কুলটি শিক্ষার্থীদের কলেজের জন্য প্রস্তুত করবে এবং খ্রিস্টকে প্রচার করবে, আবার সব ধর্মের শিক্ষার্থীকে স্বাগতও জানাবে।",
+      "of": "139998d9",
+      "at": [
+        "southlake-christian:church.rows[1].detail"
+      ]
+    },
+    {
+      "t": "প্রথম ঠিকানা",
+      "of": "5bff4cc0",
+      "at": [
+        "southlake-christian:church.rows[2].label"
+      ]
+    },
+    {
+      "t": "স্কুলটি চালু হয় 1994 সালের শরতে, Huntersville First Baptist Church-এর ভাড়া নেওয়া কক্ষে, 23 জন শিক্ষার্থী ও তিনজন শিক্ষক নিয়ে।",
+      "of": "0d6c4d70",
+      "at": [
+        "southlake-christian:church.rows[2].detail"
+      ]
+    },
+    {
+      "t": "পাতাগুলো যা বলে না।",
+      "of": "137294df",
+      "at": [
+        "southlake-christian:church.note.strong"
+      ]
+    },
+    {
+      "t": "ট্রাস্টি বোর্ডে গির্জার কোনো ভূমিকা বা গির্জার সদস্যদের জন্য টিউশনে ছাড়, এর কোনোটির কথাই স্কুলের পাতাগুলোতে নেই।",
+      "of": "8abf64cd",
+      "at": [
+        "southlake-christian:church.note.text"
+      ]
+    },
+    {
+      "t": "গির্জা ও স্কুল একই ক্যাম্পাস ব্যবহার করে কি না, পাতাগুলো তাও বলে না।",
+      "of": "ce1ec059",
+      "at": [
+        "southlake-christian:church.note.muted"
+      ]
+    },
+    {
+      "t": "সব ধর্মের শিক্ষার্থী",
+      "of": "84cea63a",
+      "at": [
+        "southlake-christian:families.groups[0].rows[0].label"
+      ]
+    },
+    {
+      "t": "স্কুল বলে, এর প্রতিষ্ঠাতারা চেয়েছিলেন স্কুলটি খ্রিস্টকে প্রচার করবে, আবার সব ধর্মের শিক্ষার্থীকে স্বাগতও জানাবে। হ্যান্ডবুক বলে, ধর্মবিশ্বাস যা-ই হোক, স্কুল শিক্ষার্থীদের ভর্তি নেয়।",
+      "of": "5147390e",
+      "at": [
+        "southlake-christian:families.groups[0].rows[0].detail"
+      ]
+    },
+    {
+      "t": "অভিভাবককে খ্রিস্টান হতে হবে কি না, প্রকাশ্য পাতাগুলো তা বলে না।",
+      "of": "5d01598a",
+      "at": [
+        "southlake-christian:families.groups[0].rows[1].detail"
+      ]
+    },
+    {
+      "t": "প্রকাশিত আবেদনের ধাপগুলোতে একজন শিক্ষকের জরিপ বা সুপারিশ চাওয়া হয়। পাস্টরের কোনো কথা সেখানে নেই।",
+      "of": "8178af86",
+      "at": [
+        "southlake-christian:families.groups[0].rows[2].detail"
+      ]
+    },
+    {
+      "t": "গির্জায় উপস্থিতি",
+      "of": "043c85ed",
+      "at": [
+        "southlake-christian:families.groups[0].rows[3].label"
+      ]
+    },
+    {
+      "t": "পরিবারকে কোনো গির্জায় যেতে হবে কি না, প্রকাশ্য পাতাগুলো তা বলে না। তবে স্কুল আশা করে, তার শিক্ষার্থীরা স্থানীয় একটি গির্জার সঙ্গে যুক্ত থাকার অঙ্গীকার করবে।",
+      "of": "4ec8b0ba",
+      "at": [
+        "southlake-christian:families.groups[0].rows[3].detail"
+      ]
+    },
+    {
+      "t": "বিশ্বাসের ঘোষণায় স্বাক্ষর",
+      "of": "c7fdacc3",
+      "at": [
+        "southlake-christian:families.groups[0].rows[4].label"
+      ]
+    },
+    {
+      "t": "প্রকাশিত আবেদনের ধাপগুলোতে স্বাক্ষর করার মতো কোনো বিবৃতির উল্লেখ নেই। অনলাইন আবেদন ও ভর্তি চুক্তি লগইনের পেছনে।",
+      "of": "2eea0329",
+      "at": [
+        "southlake-christian:families.groups[0].rows[4].detail"
+      ]
+    },
+    {
+      "t": "স্কুল বলে, Junior Kindergarten থেকে গ্রেড 12 পর্যন্ত সব ক্লাস চ্যাপেলে যোগ দেয়। চ্যাপেল আবশ্যিক কি না, স্কুল তা বলে না।",
+      "of": "de091beb",
+      "at": [
+        "southlake-christian:families.groups[1].rows[0].detail"
+      ]
+    },
+    {
+      "t": "হ্যান্ডবুকের Upper School অংশ থেকে: “সব শিক্ষার্থীকে প্রতি বছর একটি বাইবেল ক্লাস নিতে হবে।”",
+      "of": "b8d40fe6",
+      "at": [
+        "southlake-christian:families.groups[1].rows[1].detail"
+      ]
+    },
+    {
+      "t": "খ্রিস্টীয় মূল্যবোধ, ক্যাম্পাসে ও ক্যাম্পাসের বাইরে",
+      "of": "95af962c",
+      "at": [
+        "southlake-christian:families.groups[1].rows[2].label"
+      ]
+    },
+    {
+      "t": "“শিক্ষার্থী ও অভিভাবকদের কাছে প্রত্যাশা, তাঁরা SLCA-র নীতি ও নিয়ম মেনে চলে এবং ক্যাম্পাসে ও ক্যাম্পাসের বাইরে খ্রিস্টীয় মূল্যবোধের প্রতিফলন ঘটিয়ে SLCA-র ইতিবাচক ও অবদান রাখা সদস্য হবেন।”",
+      "of": "5e3e0d90",
+      "at": [
+        "southlake-christian:families.groups[1].rows[2].detail"
+      ]
+    },
+    {
+      "t": "অংশ না নেওয়ার সুযোগ",
+      "of": "1f951b06",
+      "at": [
+        "southlake-christian:families.groups[1].rows[3].label",
+        "trinity-episcopal:families.groups[1].rows[2].label"
+      ]
+    },
+    {
+      "t": "কোনো পরিবার সন্তানকে চ্যাপেল বা বাইবেল ক্লাস থেকে বিরত রাখতে পারে কি না, প্রকাশ্য পাতাগুলো তা বলে না।",
+      "of": "52342d80",
+      "at": [
+        "southlake-christian:families.groups[1].rows[3].detail"
+      ]
+    },
+    {
+      "t": "“SouthLake Christian এমন পেশাদার, যোগ্য ব্যক্তিদের নিয়োগ দিতে চায়, যাঁরা যিশু খ্রিস্টকে ভালোবাসেন এবং বাইবেলভিত্তিক বিশ্বদৃষ্টি শেখান।”",
+      "of": "74966593",
+      "at": [
+        "southlake-christian:families.groups[2].rows[0].detail"
+      ]
+    },
+    {
+      "t": "বিশ্বাস কর্মসূচিরই অংশ।",
+      "of": "130f412a",
+      "at": [
+        "southlake-christian:families.note.strong"
+      ]
+    },
+    {
+      "t": "হ্যান্ডবুক বলে: “আমাদের শিক্ষা কর্মসূচির অংশ হিসেবে শিক্ষার্থীরা সাপ্তাহিক চ্যাপেল, শাস্ত্রপাঠ, প্রার্থনার সময় ও বাইবেল ক্লাসে অংশ নেয়।”",
+      "of": "d9ddfa74",
+      "at": [
+        "southlake-christian:families.note.text"
+      ]
+    },
+    {
+      "t": "শিক্ষার্থীরা সেবা দেয় বার্ষিক সংগ্রহ অভিযান, শুক্রবার সকালের একটি ফেলোশিপ, মিশন সপ্তাহ ও Learn and Serve Week-এর (শেখা ও সেবার সপ্তাহ) মাধ্যমে। সিনিয়ররা প্রতি বছর Puerto Rico-য় একটি মিশন ভ্রমণে যায়।",
+      "of": "07cdd098",
+      "at": [
+        "southlake-christian:service.headline"
+      ]
+    },
+    {
+      "t": "প্রতি বছরের অংশীদার",
+      "of": "4dc94922",
+      "at": [
+        "southlake-christian:service.entries[0].title"
+      ]
+    },
+    {
+      "t": "স্কুল প্রতি বছর Samaritan’s Purse-এর মাধ্যমে Operation Christmas Child-এ অংশ নেয় এবং Caterpillar Ministries-এর সঙ্গে অংশীদার হয়ে কাজ করে। এ ছাড়া Love Brave House ও তার লক্ষ্যকে সহায়তা করে।",
+      "of": "10f2af59",
+      "at": [
+        "southlake-christian:service.entries[0].text"
+      ]
+    },
+    {
+      "t": "Caterpillar Ministries-এর সঙ্গে কাজের নেতৃত্ব দেয় এই দল: Caterpillar Christmas Store-এর জন্য খেলনা সংগ্রহ, Happy Birthday Jesus উপহারের ব্যাগ, Giving Tree তহবিল সংগ্রহ, টিউটরিং ও খাদ্য সংগ্রহ। প্রত্যেক সদস্য প্রতি সেমিস্টারে পাঁচ ঘণ্টা স্বেচ্ছাসেবা দেয়।",
+      "of": "32d47311",
+      "at": [
+        "southlake-christian:service.entries[1].text"
+      ]
+    },
+    {
+      "t": "প্রতি বসন্তে পুরো স্কুল-সমাজ বিশ্বজুড়ে মিশনের কাজ নিয়ে চ্যাপেলের জন্য একত্র হয়। স্কুল বলে, এই সপ্তাহ শিক্ষার্থীদের প্রার্থনা করতে, দান করতে ও নিজেরা যেতে অনুপ্রাণিত করে।",
+      "of": "c8ee2b83",
+      "at": [
+        "southlake-christian:service.entries[2].text"
+      ]
+    },
+    {
+      "t": "2026–27 ক্যালেন্ডারে এটি পড়েছে বসন্ত 2027-এ।",
+      "of": "9926d57f",
+      "at": [
+        "southlake-christian:service.entries[2].muted"
+      ]
+    },
+    {
+      "t": "Learn and Serve Week (শেখা ও সেবার সপ্তাহ)",
+      "of": "965180e9",
+      "at": [
+        "southlake-christian:service.entries[3].title"
+      ]
+    },
+    {
+      "t": "শিক্ষার্থীরা শ্রেণিকক্ষের বাইরে গিয়ে সরাসরি সামাজিক প্রকল্পে কাজ করে। ফ্রেশম্যানরা (নবম শ্রেণি) স্কুলের মিশন-অংশীদারদের সঙ্গে তিন দিন সেবা দেয়, শিক্ষকদের নেতৃত্বে ছোট ছোট দলে। সফোমোররা (দশম শ্রেণি) স্থানীয় সংগঠনের সঙ্গে কাজ করে, Hurricane Helene-এর ক্ষতিগ্রস্তদের ত্রাণের কাজে সাহায্য করে।",
+      "of": "2eab3020",
+      "at": [
+        "southlake-christian:service.entries[3].text"
+      ]
+    },
+    {
+      "t": "সিনিয়রদের মিশন ভ্রমণ",
+      "of": "75352f72",
+      "at": [
+        "southlake-christian:service.entries[4].title"
+      ]
+    },
+    {
+      "t": "স্কুল প্রতি বছর সিনিয়রদের Puerto Rico-য় একটি মিশন ভ্রমণে পাঠায়। তারা সেখানকার শিশু ও পরিবারগুলোর সেবা করে সরাসরি পরিচর্যা কাজ, স্থানীয় সমাজে আউটরিচ ও স্কুলের প্রকল্পের মধ্য দিয়ে।",
+      "of": "f7da2629",
+      "at": [
+        "southlake-christian:service.entries[4].text"
+      ]
+    },
+    {
+      "t": "2026–27 ক্যালেন্ডারে ভ্রমণটি আছে শীত 2027-এ। 2025-26 স্কুল প্রোফাইলে Appalachia-য় সফোমোরদের একটি মিশন ভ্রমণের উল্লেখও আছে।",
+      "of": "5f36a079",
+      "at": [
+        "southlake-christian:service.entries[4].muted"
+      ]
+    },
+    {
+      "t": "সব শিক্ষার্থীর জন্য কোনো ঘণ্টা নির্ধারিত নেই।",
+      "of": "2ac1e438",
+      "at": [
+        "southlake-christian:service.note.strong"
+      ]
+    },
+    {
+      "t": "সব শিক্ষার্থীর জন্য প্রযোজ্য কোনো সেবা-ঘণ্টার নিয়ম স্কুল প্রকাশ করে না। Student Mission Fellowship, National Honor Society ও Beta Club প্রত্যেকে নিজেদের সদস্যদের জন্য ঘণ্টা ঠিক করে দেয়।",
+      "of": "5993a692",
+      "at": [
+        "southlake-christian:service.note.text"
+      ]
+    },
+    {
+      "t": "সিনিয়রদের ভ্রমণটি আবশ্যিক কি না, স্কুলের পাতাগুলো তা বলে না।",
+      "of": "baf437cb",
+      "at": [
+        "southlake-christian:service.note.muted"
+      ]
+    },
+    {
+      "t": "একজন চ্যাপলিন, বাইবেল বিভাগের প্রধান, Middle School-এর তিনজন বাইবেল শিক্ষক, আরাধনা পরিচালক এবং শিক্ষার্থী জীবন বিষয়ক পরিচালক। এখানে দেওয়া প্রতিটি ইমেইল স্কুলের ডিরেক্টরিতে যেমন আছে তেমনই।",
+      "of": "594560ce",
+      "at": [
+        "southlake-christian:staff.headline"
+      ]
+    },
+    {
+      "t": "Upper School-এর বাইবেল শিক্ষক, চ্যাপলিন",
+      "of": "049d0b33",
+      "at": [
+        "southlake-christian:staff.people[0].role"
+      ]
+    },
+    {
+      "t": "Upper School-এর বাইবেল শিক্ষক, বিভাগের প্রধান",
+      "of": "03196056",
+      "at": [
+        "southlake-christian:staff.people[1].role"
+      ]
+    },
+    {
+      "t": "Middle School-এর বাইবেল শিক্ষক",
+      "of": "34fdd534",
+      "at": [
+        "southlake-christian:staff.people[2].role"
+      ]
+    },
+    {
+      "t": "Middle School-এর বাইবেল ও ইতিহাস শিক্ষক",
+      "of": "98192fb1",
+      "at": [
+        "southlake-christian:staff.people[3].role",
+        "southlake-christian:staff.people[4].role"
+      ]
+    },
+    {
+      "t": "আরাধনা পরিচালক (Worship Leader)",
+      "of": "6a3a7e3e",
+      "at": [
+        "southlake-christian:staff.people[5].role"
+      ]
+    },
+    {
+      "t": "শিক্ষার্থী জীবন বিষয়ক পরিচালক",
+      "of": "c506f1f1",
+      "at": [
+        "southlake-christian:staff.people[6].role"
+      ]
+    },
+    {
+      "t": "বাইবেল শিক্ষকদের সেমিনারি প্রশিক্ষণ।",
+      "of": "bdc1cf21",
+      "at": [
+        "southlake-christian:staff.note.strong"
+      ]
+    },
+    {
+      "t": "চ্যাপলিনের Reformed Theological Seminary থেকে Master of Divinity ডিগ্রি আছে, আর পাস্টর হিসেবে পরিচর্যা কাজে আছে 15 বছরের অভিজ্ঞতা। বিভাগের প্রধানের আছে Southern Evangelical Seminary থেকে দর্শনে M.A. এবং North-West University থেকে মিসিওলজিতে (খ্রিস্টীয় মিশন বিষয়ক বিদ্যা) Ph.D.",
+      "of": "da21a1c3",
+      "at": [
+        "southlake-christian:staff.note.muted"
+      ]
+    },
+    {
+      "t": "বাবাদের জন্য মাসে একবার সকালের একটি সমাবেশ, পরিবারগুলোর জন্য শরতে একটি প্রার্থনা-হাঁটা, আর Lower School-এর চ্যাপেলে আসার খোলা আমন্ত্রণ।",
+      "of": "3747d954",
+      "at": [
+        "southlake-christian:parents.headline"
+      ]
+    },
+    {
+      "t": "Walking With Dads",
+      "of": "6b6201ae",
+      "at": [
+        "southlake-christian:parents.entries[0].title"
+      ]
+    },
+    {
+      "t": "স্কুলের বাবাদের পরিচর্যা দল। 2026–27 ক্যালেন্ডারে সেপ্টেম্বর থেকে মে পর্যন্ত মাসে একবার সকাল 8:00 থেকে 9:00 পর্যন্ত বাবারা Worship Center-এ একত্র হন। SouthLake Christian-এর সব বাবা ও তাঁদের বন্ধুরা স্বাগত।",
+      "of": "a9c9aa9d",
+      "at": [
+        "southlake-christian:parents.entries[0].text"
+      ]
+    },
+    {
+      "t": "যোগাযোগ: Jason Piteo, স্কুলের চ্যাপলিন।",
+      "of": "db89da1b",
+      "at": [
+        "southlake-christian:parents.entries[0].muted"
+      ]
+    },
+    {
+      "t": "প্রার্থনা-হাঁটা",
+      "of": "80d72107",
+      "at": [
+        "southlake-christian:parents.entries[1].title"
+      ]
+    },
+    {
+      "t": "নভেম্বর 2026-এর এক সকালে, Wilcox Building-এ, পরিবারগুলোর জন্য খোলা।",
+      "of": "c44edcd1",
+      "at": [
+        "southlake-christian:parents.entries[1].text"
+      ]
+    },
+    {
+      "t": "বুধবার সকালে Lower School-এর সাপ্তাহিক চ্যাপেলে উপস্থিত থাকতে অভিভাবকদের আমন্ত্রণ জানানো হয়।",
+      "of": "144f3c68",
+      "at": [
+        "southlake-christian:parents.entries[2].text"
+      ]
+    },
+    {
+      "t": "Parent Teacher Fellowship (PTF, অভিভাবক-শিক্ষক সংগঠন)",
+      "of": "7f81cca1",
+      "at": [
+        "southlake-christian:parents.entries[3].title"
+      ]
+    },
+    {
+      "t": "অভিভাবকদের এই দলটি নানা অনুষ্ঠানের আয়োজন করে, স্বেচ্ছাসেবকদের সংগঠিত করে এবং কর্মীদের প্রতি কৃতজ্ঞতা জানানোর কাজে নেতৃত্ব দেয়।",
+      "of": "ec310f52",
+      "at": [
+        "southlake-christian:parents.entries[3].text"
+      ]
+    },
+    {
+      "t": "এর পাতায় কোনো বাইবেল অধ্যয়ন বা প্রার্থনা দলের বর্ণনা নেই।",
+      "of": "36f191f5",
+      "at": [
+        "southlake-christian:parents.entries[3].muted"
+      ]
+    },
+    {
+      "t": "প্রার্থনার অনুরোধ।",
+      "of": "ca238f70",
+      "at": [
+        "southlake-christian:parents.note.strong"
+      ]
+    },
+    {
+      "t": "হ্যান্ডবুকে স্কুলপ্রধান পরিবারগুলোকে শিক্ষার্থীদের জন্য ও একে অপরের জন্য বিশ্বস্তভাবে প্রার্থনা করতে বলেন।",
+      "of": "b58a4ffb",
+      "at": [
+        "southlake-christian:parents.note.text"
+      ]
+    },
+    {
+      "t": "স্কুলের পাতাগুলোতে মায়েদের কোনো দল বা অভিভাবকদের কোনো বাইবেল অধ্যয়নের উল্লেখ নেই।",
+      "of": "7e00d64c",
+      "at": [
+        "southlake-christian:parents.note.muted"
+      ]
+    },
+    {
+      "t": "Middle School-এর চ্যাপেল কোন দিন হয়? প্রতিটি বিভাগে চ্যাপেল কখন হয়, আর কোনটি কোথায় বসে?",
+      "of": "dd8144bd",
+      "at": [
+        "southlake-christian:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "পঞ্চম ও ষষ্ঠ শ্রেণির শিক্ষার্থীরা কি Lower School-এর সঙ্গে চ্যাপেলে যায়, নাকি Middle School-এর সঙ্গে?",
+      "of": "93c3847c",
+      "at": [
+        "southlake-christian:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "এ বছর চ্যাপেলের মূল ভাবনা কী?",
+      "of": "6ba38a77",
+      "at": [
+        "southlake-christian:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "চ্যাপেল কি আবশ্যিক, আর কোনো পরিবার কি সন্তানকে চ্যাপেল বা বাইবেল ক্লাস থেকে বিরত রাখতে পারে?",
+      "of": "1782c570",
+      "at": [
+        "southlake-christian:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "সন্তানের ভর্তির জন্য অভিভাবককে কি খ্রিস্টান হতে হয়, বা কোনো গির্জায় যেতে হয়?",
+      "of": "fa66d981",
+      "at": [
+        "southlake-christian:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "আবেদনপত্রে বা ভর্তি চুক্তিতে কি পাস্টরের সুপারিশ বা স্বাক্ষর করা বিশ্বাসের ঘোষণা চাওয়া হয়?",
+      "of": "0a604d13",
+      "at": [
+        "southlake-christian:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "হাই স্কুলে এসে যোগ দেওয়া শিক্ষার্থীকে কোন কোন বাইবেল কোর্স নিতে হয়, আর ক্লাসগুলোতে বাইবেলের কোন অনুবাদ ব্যবহার করা হয়?",
+      "of": "60b8c446",
+      "at": [
+        "southlake-christian:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "Windy Gap কি আবশ্যিক, আর এর খরচ কি টিউশনের মধ্যে ধরা?",
+      "of": "1b9ab73e",
+      "at": [
+        "southlake-christian:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "পঞ্চম ও ষষ্ঠ শ্রেণির শিক্ষার্থীরা কি Windy Gap-এ যায়? একটি পাতা বলে Middle ও Upper School-এর শিক্ষার্থীরা যায়, আর New Family Guide-এ গ্রেড 5 ও 6-এর জন্য আলাদা দিন দেওয়া আছে।",
+      "of": "69f54a0d",
+      "at": [
+        "southlake-christian:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "Lower ও Middle School-এর শিক্ষার্থীদের জন্য কি কোনো ছোট দল বা বাইবেল অধ্যয়ন আছে?",
+      "of": "1b96dc7b",
+      "at": [
+        "southlake-christian:ask.questions[9]"
+      ]
+    },
+    {
+      "t": "Puerto Rico-য় সিনিয়রদের মিশন ভ্রমণটি কি আবশ্যিক?",
+      "of": "ad9e8bb6",
+      "at": [
+        "southlake-christian:ask.questions[10]"
+      ]
+    },
+    {
+      "t": "Learn and Serve Week-এ জুনিয়ররা কী করে?",
+      "of": "0a0908ad",
+      "at": [
+        "southlake-christian:ask.questions[11]"
+      ]
+    },
+    {
+      "t": "সফোমোররা কি এখনো Appalachia-য় মিশন ভ্রমণে যায়? 2025-26 স্কুল প্রোফাইলে এমন একটি ভ্রমণের উল্লেখ আছে, আর New Family Guide-এ আছে সফোমোরদের স্থানীয় সংগঠনের সঙ্গে সেবা দেওয়ার বর্ণনা।",
+      "of": "7b5fa543",
+      "at": [
+        "southlake-christian:ask.questions[12]"
+      ]
+    },
+    {
+      "t": "আজকের স্কুলে SouthLake Presbyterian Church-এর ভূমিকা কী? গির্জা কি ট্রাস্টি মনোনীত করে বা স্কুলের সঙ্গে একই ক্যাম্পাস ব্যবহার করে, আর এর সদস্যরা কি টিউশনে ছাড় পান?",
+      "of": "9ce2dc48",
+      "at": [
+        "southlake-christian:ask.questions[13]"
+      ]
+    },
+    {
+      "t": "2026–27 ট্রাস্টি বোর্ডে যে পাস্টর আছেন, তিনি কোন গির্জায় দায়িত্ব পালন করেন?",
+      "of": "20224796",
+      "at": [
+        "southlake-christian:ask.questions[14]"
+      ]
+    },
+    {
+      "t": "পুরো স্কুলের আধ্যাত্মিক জীবনের নেতৃত্ব কে দেন? ডিরেক্টরিতে একজন শিক্ষার্থী জীবন বিষয়ক পরিচালকের (Director of Student Life) নাম আছে, আর Upper School-এর পাতায় একই ব্যক্তিকে বলা হয়েছে আধ্যাত্মিক জীবন বিষয়ক পরিচালক (Spiritual Life Director)।",
+      "of": "6f9da5f9",
+      "at": [
+        "southlake-christian:ask.questions[15]"
+      ]
+    },
+    {
+      "t": "স্কুলের লক্ষ্য ও বিশ্বাসের ঘোষণার ভাষা ওয়েবসাইটে ও হ্যান্ডবুকে একটু আলাদা। এখন কোনটি চলছে?",
+      "of": "a4ab2465",
+      "at": [
+        "southlake-christian:ask.questions[16]"
+      ]
+    },
+    {
+      "t": "সংগীতের পাতার Worship Band আর Chapel Band কোর্সটি কি একই দল?",
+      "of": "41653e84",
+      "at": [
+        "southlake-christian:ask.questions[17]"
+      ]
+    },
+    {
+      "t": "মায়েদের জন্য, বা সব অভিভাবকের জন্য, কি কোনো প্রার্থনা দল বা বাইবেল অধ্যয়ন আছে?",
+      "of": "4f2c62ea",
+      "at": [
+        "southlake-christian:ask.questions[18]"
+      ]
+    },
+    {
+      "t": "27 ডিসেম্বর 2026",
+      "of": "31e9a27f",
+      "at": [
+        "southlake-christian:ask.asOf"
+      ]
+    },
+    {
       "t": "Trinity Episcopal School বলে, তাদের স্কুল-সমাজে সবাইকে স্বাগত। প্রতিটি গ্রেডে প্রতি সপ্তাহে Faith Studies হয়, আর প্রতি শুক্রবার পুরো স্কুল চ্যাপেলের জন্য একত্র হয়।",
       "of": "b575f8b3",
       "at": [
@@ -7194,13 +8498,6 @@
       "of": "64ecc0a0",
       "at": [
         "trinity-episcopal:families.groups[1].rows[1].detail"
-      ]
-    },
-    {
-      "t": "অংশ না নেওয়ার সুযোগ",
-      "of": "1f951b06",
-      "at": [
-        "trinity-episcopal:families.groups[1].rows[2].label"
       ]
     },
     {

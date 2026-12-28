@@ -58,6 +58,7 @@ export const NEW_CONTENT: readonly NewContentEntry[] = [
   { kind: 'area', school: 'charlotte-catholic', area: 'faith-spiritual-life', addedOn: '2026-11-30' }, // 30b7ff8d #545
   { kind: 'area', school: 'trinity-episcopal', area: 'faith-spiritual-life', addedOn: '2026-11-30' }, // b46b3aa2 #546
   { kind: 'compare', area: 'faith-spiritual-life', addedOn: '2026-12-01' }, // 1c313388 #547
+  { kind: 'area', school: 'southlake-christian', area: 'faith-spiritual-life', addedOn: '2026-12-28' }, // plan faithsouthlake; date set at merge
 
   // Learning Support & Student Services
   { kind: 'area', school: 'providence-day', area: 'learning-support', addedOn: '2026-12-08' }, // cc2a030a #571

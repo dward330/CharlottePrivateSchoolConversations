@@ -74,6 +74,7 @@ const LINKS = {
     'charlotte-christian': 'A parent’s own faith',
     'covenant-day': 'A Christian parent',
     'hickory-grove-christian': 'A parent’s own faith',
+    'southlake-christian': 'Students of all faiths',
     'trinity-episcopal': 'Families of any faith',
   },
   'faith-pastor-reference': {
@@ -82,11 +83,13 @@ const LINKS = {
     'charlotte-christian': 'Pastor reference',
     'covenant-day': 'Pastor’s recommendation',
     'hickory-grove-christian': 'Pastor reference',
+    'southlake-christian': 'Pastor reference',
   },
   'faith-staff-faith': {
     'carmel-christian': 'Teachers and staff',
     'charlotte-catholic': 'Teachers and staff',
     'covenant-day': 'Staff',
+    'southlake-christian': 'Teachers and staff',
     'trinity-episcopal': 'Staff faith',
   },
   'faith-worship-required': {
@@ -95,6 +98,7 @@ const LINKS = {
     'charlotte-christian': 'Chapel attendance',
     'covenant-day': 'Chapel attendance',
     'hickory-grove-christian': 'Chapel attendance',
+    'southlake-christian': 'Chapel attendance',
     'trinity-episcopal': 'Opting out',
   },
 }

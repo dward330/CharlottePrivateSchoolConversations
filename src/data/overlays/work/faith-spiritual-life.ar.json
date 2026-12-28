@@ -24,7 +24,8 @@
       "text": "Weekly",
       "of": "417cc4ce",
       "at": [
-        "charlotte-christian:stats[0].value"
+        "charlotte-christian:stats[0].value",
+        "southlake-christian:stats[0].value"
       ],
       "t": "أسبوعيًّا"
     },
@@ -32,7 +33,8 @@
       "text": "chapel in every division",
       "of": "bd8a9141",
       "at": [
-        "charlotte-christian:stats[0].label"
+        "charlotte-christian:stats[0].label",
+        "southlake-christian:stats[0].label"
       ],
       "t": "اجتماع روحي في كل قسم"
     },
@@ -105,6 +107,7 @@
       "of": "00c05305",
       "at": [
         "charlotte-christian:chapel.entries[0].title",
+        "southlake-christian:parents.entries[2].title",
         "trinity-episcopal:chapel.entries[2].title"
       ],
       "t": "الاجتماع الروحي في Lower School"
@@ -130,6 +133,7 @@
       "of": "16378e57",
       "at": [
         "charlotte-christian:chapel.entries[1].title",
+        "southlake-christian:chapel.entries[2].title",
         "trinity-episcopal:chapel.entries[1].title"
       ],
       "t": "الاجتماع الروحي في Middle School"
@@ -154,7 +158,8 @@
       "text": "Upper School chapel",
       "of": "c9d9a258",
       "at": [
-        "charlotte-christian:chapel.entries[2].title"
+        "charlotte-christian:chapel.entries[2].title",
+        "southlake-christian:chapel.entries[3].title"
       ],
       "t": "الاجتماع الروحي في Upper School"
     },
@@ -286,6 +291,7 @@
       "at": [
         "charlotte-christian:classes.groups[0].name",
         "covenant-day:classes.groups[0].name",
+        "southlake-christian:classes.groups[0].name",
         "trinity-episcopal:classes.groups[0].name"
       ],
       "t": "Lower School"
@@ -294,7 +300,8 @@
       "text": "daily Bible lessons",
       "of": "733a59bd",
       "at": [
-        "charlotte-christian:classes.groups[0].tally"
+        "charlotte-christian:classes.groups[0].tally",
+        "southlake-christian:classes.groups[0].tally"
       ],
       "t": "دروس يومية في الكتاب المقدّس"
     },
@@ -303,7 +310,8 @@
       "of": "5ee6535c",
       "at": [
         "charlotte-christian:classes.groups[0].rows[0].label",
-        "covenant-day:classes.groups[0].rows[0].label"
+        "covenant-day:classes.groups[0].rows[0].label",
+        "southlake-christian:classes.groups[0].rows[0].label"
       ],
       "t": "Junior Kindergarten"
     },
@@ -321,7 +329,8 @@
       "at": [
         "charlotte-christian:classes.groups[0].rows[1].label",
         "covenant-day:classes.groups[0].rows[1].label",
-        "carmel-christian:classes.groups[0].rows[0].label"
+        "carmel-christian:classes.groups[0].rows[0].label",
+        "southlake-christian:classes.groups[0].rows[1].label"
       ],
       "t": "Kindergarten"
     },
@@ -339,7 +348,8 @@
       "at": [
         "charlotte-christian:classes.groups[0].rows[2].label",
         "covenant-day:classes.groups[0].rows[2].label",
-        "carmel-christian:classes.groups[0].rows[1].label"
+        "carmel-christian:classes.groups[0].rows[1].label",
+        "southlake-christian:classes.groups[0].rows[2].label"
       ],
       "t": "الصف 1"
     },
@@ -357,7 +367,8 @@
       "at": [
         "charlotte-christian:classes.groups[0].rows[3].label",
         "covenant-day:classes.groups[0].rows[3].label",
-        "carmel-christian:classes.groups[0].rows[2].label"
+        "carmel-christian:classes.groups[0].rows[2].label",
+        "southlake-christian:classes.groups[0].rows[3].label"
       ],
       "t": "الصف 2"
     },
@@ -375,7 +386,8 @@
       "at": [
         "charlotte-christian:classes.groups[0].rows[4].label",
         "covenant-day:classes.groups[0].rows[4].label",
-        "carmel-christian:classes.groups[0].rows[3].label"
+        "carmel-christian:classes.groups[0].rows[3].label",
+        "southlake-christian:classes.groups[0].rows[4].label"
       ],
       "t": "الصف 3"
     },
@@ -393,7 +405,8 @@
       "at": [
         "charlotte-christian:classes.groups[0].rows[5].label",
         "covenant-day:classes.groups[0].rows[5].label",
-        "carmel-christian:classes.groups[0].rows[4].label"
+        "carmel-christian:classes.groups[0].rows[4].label",
+        "southlake-christian:classes.groups[0].rows[5].label"
       ],
       "t": "الصف 4"
     },
@@ -413,6 +426,7 @@
         "covenant-day:classes.groups[1].name",
         "carmel-christian:classes.groups[1].name",
         "hickory-grove-christian:classes.groups[1].name",
+        "southlake-christian:classes.groups[1].name",
         "trinity-episcopal:classes.groups[1].name"
       ],
       "t": "Middle School"
@@ -493,7 +507,8 @@
       "text": "Upper School",
       "of": "bfabeb69",
       "at": [
-        "charlotte-christian:classes.groups[2].name"
+        "charlotte-christian:classes.groups[2].name",
+        "southlake-christian:classes.groups[2].name"
       ],
       "t": "Upper School"
     },
@@ -511,7 +526,8 @@
       "at": [
         "charlotte-christian:classes.groups[2].rows[0].label",
         "covenant-day:classes.groups[2].rows[0].label",
-        "hickory-grove-christian:classes.groups[2].rows[0].label"
+        "hickory-grove-christian:classes.groups[2].rows[0].label",
+        "southlake-christian:classes.groups[2].rows[1].label"
       ],
       "t": "Old Testament Survey"
     },
@@ -529,7 +545,8 @@
       "at": [
         "charlotte-christian:classes.groups[2].rows[1].label",
         "covenant-day:classes.groups[2].rows[1].label",
-        "hickory-grove-christian:classes.groups[2].rows[1].label"
+        "hickory-grove-christian:classes.groups[2].rows[1].label",
+        "southlake-christian:classes.groups[2].rows[0].label"
       ],
       "t": "New Testament Survey"
     },
@@ -966,6 +983,7 @@
         "covenant-day:families.headline",
         "carmel-christian:families.headline",
         "hickory-grove-christian:families.headline",
+        "southlake-christian:families.headline",
         "trinity-episcopal:families.headline"
       ],
       "t": "ما تقوله المدرسة عن الإيمان عند التقديم وبعد التسجيل، وما ينبغي أن تسأل عنه."
@@ -979,6 +997,7 @@
         "covenant-day:families.groups[0].name",
         "carmel-christian:families.groups[0].name",
         "hickory-grove-christian:families.groups[0].name",
+        "southlake-christian:families.groups[0].name",
         "trinity-episcopal:families.groups[0].name"
       ],
       "t": "عند التقديم"
@@ -1021,7 +1040,8 @@
       "of": "df592ad8",
       "at": [
         "charlotte-christian:families.groups[0].rows[2].label",
-        "hickory-grove-christian:families.groups[0].rows[4].label"
+        "hickory-grove-christian:families.groups[0].rows[4].label",
+        "southlake-christian:families.groups[0].rows[1].label"
       ],
       "t": "إيمان وليّ الأمر نفسه"
     },
@@ -1038,7 +1058,8 @@
       "of": "cd83f059",
       "at": [
         "charlotte-christian:families.groups[0].rows[3].label",
-        "hickory-grove-christian:families.groups[0].rows[0].label"
+        "hickory-grove-christian:families.groups[0].rows[0].label",
+        "southlake-christian:families.groups[0].rows[2].label"
       ],
       "t": "توصية من راعي الكنيسة"
     },
@@ -1098,7 +1119,8 @@
         "charlotte-christian:families.groups[1].rows[1].label",
         "covenant-day:families.groups[1].rows[0].label",
         "carmel-christian:families.groups[1].rows[0].label",
-        "hickory-grove-christian:families.groups[1].rows[0].label"
+        "hickory-grove-christian:families.groups[1].rows[0].label",
+        "southlake-christian:families.groups[1].rows[1].label"
       ],
       "t": "مادة الكتاب المقدّس"
     },
@@ -1166,7 +1188,8 @@
         "charlotte-christian:families.groups[1].rows[5].label",
         "covenant-day:families.groups[1].rows[2].label",
         "carmel-christian:families.groups[1].rows[5].label",
-        "hickory-grove-christian:families.groups[1].rows[3].label"
+        "hickory-grove-christian:families.groups[1].rows[3].label",
+        "southlake-christian:families.groups[1].rows[0].label"
       ],
       "t": "حضور الاجتماع الروحي"
     },
@@ -2641,6 +2664,7 @@
         "charlotte-catholic:families.groups[1].name",
         "covenant-day:families.groups[1].name",
         "carmel-christian:families.groups[1].name",
+        "southlake-christian:families.groups[1].name",
         "trinity-episcopal:families.groups[1].name"
       ],
       "t": "بعد التسجيل"
@@ -2794,7 +2818,8 @@
       "of": "7abf615e",
       "at": [
         "charlotte-catholic:families.groups[3].name",
-        "carmel-christian:families.groups[2].name"
+        "carmel-christian:families.groups[2].name",
+        "southlake-christian:families.groups[2].name"
       ],
       "t": "للموظفين"
     },
@@ -2803,7 +2828,8 @@
       "of": "0f813aa9",
       "at": [
         "charlotte-catholic:families.groups[3].rows[0].label",
-        "carmel-christian:families.groups[2].rows[0].label"
+        "carmel-christian:families.groups[2].rows[0].label",
+        "southlake-christian:families.groups[2].rows[0].label"
       ],
       "t": "المعلّمون والموظفون"
     },
@@ -3181,7 +3207,8 @@
       "at": [
         "charlotte-catholic:ask.headline",
         "covenant-day:ask.headline",
-        "carmel-christian:ask.headline"
+        "carmel-christian:ask.headline",
+        "southlake-christian:ask.headline"
       ],
       "t": "أسئلة جيدة لتطرحها في جولة أو مقابلة."
     },
@@ -4319,7 +4346,8 @@
       "text": "Missions Week",
       "of": "63913b46",
       "at": [
-        "covenant-day:service.entries[2].title"
+        "covenant-day:service.entries[2].title",
+        "southlake-christian:service.entries[2].title"
       ],
       "t": "أسبوع الإرساليات"
     },
@@ -4716,7 +4744,8 @@
       "of": "0462af41",
       "at": [
         "carmel-christian:stats[1].label",
-        "hickory-grove-christian:stats[2].label"
+        "hickory-grove-christian:stats[2].label",
+        "southlake-christian:stats[1].label"
       ],
       "t": "أرصدة في الكتاب المقدّس للتخرّج"
     },
@@ -5048,7 +5077,8 @@
       "text": "Apologetics",
       "of": "93858c8d",
       "at": [
-        "carmel-christian:classes.groups[2].rows[1].label"
+        "carmel-christian:classes.groups[2].rows[1].label",
+        "southlake-christian:classes.groups[2].rows[3].label"
       ],
       "t": "Apologetics"
     },
@@ -6469,7 +6499,8 @@
       "text": "Chapel Band",
       "of": "bbdc6ef1",
       "at": [
-        "hickory-grove-christian:chapel.entries[5].title"
+        "hickory-grove-christian:chapel.entries[5].title",
+        "southlake-christian:chapel.entries[4].title"
       ],
       "t": "Chapel Band"
     },
@@ -6685,7 +6716,8 @@
       "text": "Systematic Theology",
       "of": "2723738e",
       "at": [
-        "hickory-grove-christian:classes.groups[2].rows[3].label"
+        "hickory-grove-christian:classes.groups[2].rows[3].label",
+        "southlake-christian:classes.groups[2].rows[2].label"
       ],
       "t": "Systematic Theology"
     },
@@ -7500,6 +7532,1459 @@
       "t": "هل يمكننا قراءة Parent-Student Handbook قبل التسجيل؟"
     },
     {
+      "text": "SouthLake Christian Academy is affiliated with SouthLake Presbyterian Church, whose members founded the school. Every student takes a Bible class each year, and every division has a weekly chapel.",
+      "of": "b0fc8ca2",
+      "at": [
+        "southlake-christian:lead.strong"
+      ],
+      "t": "مدرسة SouthLake Christian Academy تابعة لكنيسة SouthLake Presbyterian Church، وقد أسّس المدرسةَ أعضاءٌ في هذه الكنيسة. يدرس كل طالب مادة الكتاب المقدّس كل سنة، ولكل قسم اجتماع روحي أسبوعي."
+    },
+    {
+      "text": "The school says its founders meant it to proclaim Christ while welcoming students of all faiths.",
+      "of": "6794cec8",
+      "at": [
+        "southlake-christian:lead.muted"
+      ],
+      "t": "تقول المدرسة إن مؤسّسيها أرادوا لها أن تُعلن المسيح وأن ترحّب في الوقت نفسه بالطلاب من جميع الأديان."
+    },
+    {
+      "text": "Wednesday mornings in the Lower School, and Wednesdays in the Upper School",
+      "of": "a5f88b19",
+      "at": [
+        "southlake-christian:stats[0].note"
+      ],
+      "t": "صباح أيام الأربعاء في Lower School، وأيام الأربعاء في Upper School"
+    },
+    {
+      "text": "on all three diplomas, with each Bible course worth 0.5 credit",
+      "of": "2088cfb8",
+      "at": [
+        "southlake-christian:stats[1].note"
+      ],
+      "t": "في شهادات التخرّج الثلاث كلها، وقيمة كل مقرّر في الكتاب المقدّس 0.5 رصيد"
+    },
+    {
+      "text": "grades that go to Windy Gap each fall",
+      "of": "d1d1feb2",
+      "at": [
+        "southlake-christian:stats[2].label"
+      ],
+      "t": "الصفوف التي تذهب إلى Windy Gap كل خريف"
+    },
+    {
+      "text": "two days and nights at a retreat center in the North Carolina mountains",
+      "of": "82f169ba",
+      "at": [
+        "southlake-christian:stats[2].note"
+      ],
+      "t": "يومان وليلتان في مركز خلوات في جبال ولاية كارولاينا الشمالية"
+    },
+    {
+      "text": "volunteer hours a semester",
+      "of": "723c0845",
+      "at": [
+        "southlake-christian:stats[3].label"
+      ],
+      "t": "ساعات تطوّع كل فصل دراسي"
+    },
+    {
+      "text": "for each member of the Student Mission Fellowship",
+      "of": "6b8556e1",
+      "at": [
+        "southlake-christian:stats[3].note"
+      ],
+      "t": "لكل عضو في Student Mission Fellowship"
+    },
+    {
+      "text": "Every division has chapel each week. Lower School chapel meets on Wednesday mornings, and the Upper School keeps Wednesdays for chapel. Parents are invited to Lower School chapel.",
+      "of": "f5ef75a5",
+      "at": [
+        "southlake-christian:chapel.headline"
+      ],
+      "t": "لكل قسم اجتماع روحي كل أسبوع. يُعقد الاجتماع الروحي في Lower School صباح أيام الأربعاء، وتخصّص Upper School أيام الأربعاء للاجتماع الروحي. وأولياء الأمور مدعوّون إلى الاجتماع الروحي في Lower School."
+    },
+    {
+      "text": "Chapel for junior kindergarten to grade 2",
+      "of": "5eee24e2",
+      "at": [
+        "southlake-christian:chapel.entries[0].title"
+      ],
+      "t": "الاجتماع الروحي من Junior Kindergarten حتى الصف 2"
+    },
+    {
+      "text": "Wednesday mornings. The youngest students have their own weekly session. Chapel teaches the story of the Bible through songs, scripture reading, videos and teaching.",
+      "of": "967e42b6",
+      "at": [
+        "southlake-christian:chapel.entries[0].text"
+      ],
+      "t": "صباح أيام الأربعاء. للطلاب الأصغر سنًّا لقاؤهم الأسبوعي الخاص. ويعلّم الاجتماع الروحي قصة الكتاب المقدّس من خلال الترانيم وقراءة الكتاب المقدّس ومقاطع الفيديو والتعليم."
+    },
+    {
+      "text": "Chapel for grades 3–6",
+      "of": "8b79dc27",
+      "at": [
+        "southlake-christian:chapel.entries[1].title"
+      ],
+      "t": "الاجتماع الروحي للصفوف 3–6"
+    },
+    {
+      "text": "The Lower School page describes a separate weekly session for grades 3–6.",
+      "of": "d7115bc6",
+      "at": [
+        "southlake-christian:chapel.entries[1].text"
+      ],
+      "t": "تصف صفحة Lower School لقاءً أسبوعيًّا منفصلًا للصفوف 3–6."
+    },
+    {
+      "text": "Grades 5 and 6 are part of the Middle School. The school’s pages do not say whether those students still join this session.",
+      "of": "dfeb1cf1",
+      "at": [
+        "southlake-christian:chapel.entries[1].muted"
+      ],
+      "t": "الصفان 5 و6 جزء من Middle School. ولا تذكر صفحات المدرسة ما إذا كان هؤلاء الطلاب ما زالوا ينضمّون إلى هذا اللقاء."
+    },
+    {
+      "text": "Middle School students have a weekly chapel service.",
+      "of": "67d9937a",
+      "at": [
+        "southlake-christian:chapel.entries[2].text"
+      ],
+      "t": "لطلاب Middle School اجتماع روحي أسبوعي."
+    },
+    {
+      "text": "The school’s pages do not give the day.",
+      "of": "ae9da40e",
+      "at": [
+        "southlake-christian:chapel.entries[2].muted"
+      ],
+      "t": "لا تذكر صفحات المدرسة اليوم."
+    },
+    {
+      "text": "Wednesdays. The school calls weekly chapel the community highlight of the Upper School week. It brings together chapel speakers, the student worship band, and a time of prayer and song.",
+      "of": "9b9d0f2b",
+      "at": [
+        "southlake-christian:chapel.entries[3].text"
+      ],
+      "t": "أيام الأربعاء. تصف المدرسة الاجتماع الروحي الأسبوعي بأنه أبرز محطات الأسبوع لمجتمع Upper School. وهو يجمع بين المتحدثين وفرقة العبادة الطلابية ووقت للصلاة والترنيم."
+    },
+    {
+      "text": "The 2025-26 school profile sets Wednesdays apart for chapel. Classes run in 90-minute blocks on the other days.",
+      "of": "40fb56b0",
+      "at": [
+        "southlake-christian:chapel.entries[3].muted"
+      ],
+      "t": "يخصّص الملف التعريفي للمدرسة لعام 2025-26 أيام الأربعاء للاجتماع الروحي. وتُقسَّم الحصص في الأيام الأخرى إلى فترات مدة كل منها 90 دقيقة."
+    },
+    {
+      "text": "An Upper School course worth 0.5 credit, on the 2026-2027 course list for every grade. The student worship band is part of weekly Upper School chapel.",
+      "of": "2d97f1ce",
+      "at": [
+        "southlake-christian:chapel.entries[4].text"
+      ],
+      "t": "مقرّر في Upper School قيمته 0.5 رصيد، في قائمة مقرّرات 2026-2027 لكل صف. وفرقة العبادة الطلابية جزء من الاجتماع الروحي الأسبوعي في Upper School."
+    },
+    {
+      "text": "The music page also names a Worship Band.",
+      "of": "52aa9b4f",
+      "at": [
+        "southlake-christian:chapel.entries[4].muted"
+      ],
+      "t": "وتذكر صفحة الموسيقى أيضًا فرقة عبادة باسم Worship Band."
+    },
+    {
+      "text": "Who speaks",
+      "of": "3b5bdad6",
+      "at": [
+        "southlake-christian:chapel.entries[5].title"
+      ],
+      "t": "من يتحدث"
+    },
+    {
+      "text": "In the Lower School, a different speaker each week gives a short message on the year’s theme. Speakers include faculty, administration, pastors, community leaders and missionaries.",
+      "of": "413a1ee6",
+      "at": [
+        "southlake-christian:chapel.entries[5].text"
+      ],
+      "t": "في Lower School، يقدّم متحدث مختلف كل أسبوع رسالة قصيرة عن موضوع السنة. ومن المتحدثين أعضاء في هيئة التدريس والإدارة، ورعاة كنائس، وقادة من المجتمع، ومرسَلون."
+    },
+    {
+      "text": "Classes take turns leading the pledges, prayer and worship. Upper School chapel also hears from a variety of speakers.",
+      "of": "d4f2cf74",
+      "at": [
+        "southlake-christian:chapel.entries[5].muted"
+      ],
+      "t": "تتناوب الصفوف على قيادة تلاوة العهود (pledges) والصلاة والعبادة. ويستضيف الاجتماع الروحي في Upper School أيضًا متحدثين متنوعين."
+    },
+    {
+      "text": "Parents are welcome",
+      "of": "e8753b3c",
+      "at": [
+        "southlake-christian:chapel.entries[6].title"
+      ],
+      "t": "أولياء الأمور مرحَّب بهم"
+    },
+    {
+      "text": "Parents are invited to attend Lower School chapel. The school calls it a favorite time of the week for students and teachers.",
+      "of": "dd6f44e4",
+      "at": [
+        "southlake-christian:chapel.entries[6].text"
+      ],
+      "t": "أولياء الأمور مدعوّون إلى حضور الاجتماع الروحي في Lower School. وتصفه المدرسة بأنه وقت مفضّل في الأسبوع لدى الطلاب والمعلّمين."
+    },
+    {
+      "text": "Special chapels",
+      "of": "471f9698",
+      "at": [
+        "southlake-christian:chapel.entries[7].title"
+      ],
+      "t": "اجتماعات روحية خاصة"
+    },
+    {
+      "text": "Each spring, Missions Week brings chapel services focused on global mission work. The 2026–27 calendar also has a Christmas Mission Focus Chapel in November.",
+      "of": "361a37c5",
+      "at": [
+        "southlake-christian:chapel.entries[7].text"
+      ],
+      "t": "في كل ربيع، يأتي أسبوع الإرساليات (Missions Week) باجتماعات روحية تركّز على العمل الإرسالي حول العالم. وفي تقويم 2026–27 أيضًا Christmas Mission Focus Chapel (اجتماع روحي لعيد الميلاد يركّز على الإرساليات) في نوفمبر."
+    },
+    {
+      "text": "A four-year path through the Bible.",
+      "of": "4a276041",
+      "at": [
+        "southlake-christian:chapel.note.strong"
+      ],
+      "t": "مسار من أربع سنوات عبر الكتاب المقدّس."
+    },
+    {
+      "text": "Lower School chapel follows The Gospel Project. Students take a four-year cycle through the entire Bible, with a focus on the larger story of God’s plan.",
+      "of": "1ea4cf57",
+      "at": [
+        "southlake-christian:chapel.note.text"
+      ],
+      "t": "يتبع الاجتماع الروحي في Lower School منهج The Gospel Project. ويمرّ الطلاب بالكتاب المقدّس كله في دورة من أربع سنوات، مع التركيز على القصة الأكبر لخطة الله."
+    },
+    {
+      "text": "The handbook lists weekly chapel services, scripture readings, prayer sessions and Bible classes as part of the school’s program.",
+      "of": "73fd6b57",
+      "at": [
+        "southlake-christian:chapel.note.muted"
+      ],
+      "t": "يذكر دليل المدرسة الاجتماعات الروحية الأسبوعية وقراءات الكتاب المقدّس وجلسات الصلاة ومواد الكتاب المقدّس ضمن برنامج المدرسة."
+    },
+    {
+      "text": "Every student takes a Bible class each year, from junior kindergarten through grade 12. Here is what the younger grades study and which courses the Upper School offers. An Upper School student needs two Bible credits to graduate.",
+      "of": "d8d770f8",
+      "at": [
+        "southlake-christian:classes.headline"
+      ],
+      "t": "يدرس كل طالب مادة الكتاب المقدّس كل سنة، من Junior Kindergarten حتى الصف 12. إليك ما تدرسه الصفوف الأصغر، والمقرّرات التي تقدّمها Upper School. ويحتاج طالب Upper School إلى رصيدين في الكتاب المقدّس للتخرّج."
+    },
+    {
+      "text": "In its Upper School section, the handbook says: “All students must take a Bible class each year.” The school counts daily Bible classes as part of school life.",
+      "of": "ae0f7dbd",
+      "at": [
+        "southlake-christian:classes.intro.text"
+      ],
+      "t": "يقول دليل المدرسة في قسمه الخاص بـUpper School: «يجب على جميع الطلاب دراسة مادة الكتاب المقدّس كل سنة». وتعدّ المدرسة الحصص اليومية في الكتاب المقدّس جزءًا من الحياة المدرسية."
+    },
+    {
+      "text": "Lower and Middle School classes use the Deep Roots curriculum. The school says it guides students to view all of life through a Biblical perspective.",
+      "of": "594232a7",
+      "at": [
+        "southlake-christian:classes.intro.muted"
+      ],
+      "t": "تستخدم صفوف Lower School وMiddle School منهج Deep Roots. وتقول المدرسة إنه يرشد الطلاب إلى النظر إلى الحياة كلها من منظور كتابي."
+    },
+    {
+      "text": "Daily Bible lessons cover a survey of Old and New Testament stories.",
+      "of": "7376ec7c",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[0].detail"
+      ],
+      "t": "دروس يومية في الكتاب المقدّس تقدّم نظرة عامة على قصص العهدين القديم والجديد."
+    },
+    {
+      "text": "An overview of the Bible: Old Testament stories, the life of Christ and biblical character traits.",
+      "of": "bf2a9698",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[1].detail"
+      ],
+      "t": "نظرة عامة على الكتاب المقدّس: قصص العهد القديم، وحياة المسيح، والصفات الأخلاقية الكتابية."
+    },
+    {
+      "text": "Lessons in the Old Testament, from creation through Moses.",
+      "of": "b38df9f9",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[2].detail"
+      ],
+      "t": "دروس في العهد القديم، من الخليقة حتى موسى."
+    },
+    {
+      "text": "Lessons from the life of Christ.",
+      "of": "911ff5fb",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[3].detail"
+      ],
+      "t": "دروس من حياة المسيح."
+    },
+    {
+      "text": "Lessons in the Old Testament.",
+      "of": "c7f2215e",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[4].detail"
+      ],
+      "t": "دروس في العهد القديم."
+    },
+    {
+      "text": "Lessons from the New Testament, focusing on the early church.",
+      "of": "fd4c88ae",
+      "at": [
+        "southlake-christian:classes.groups[0].rows[5].detail"
+      ],
+      "t": "دروس من العهد الجديد، مع التركيز على الكنيسة الأولى."
+    },
+    {
+      "text": "Deep Roots curriculum",
+      "of": "41138e81",
+      "at": [
+        "southlake-christian:classes.groups[1].tally"
+      ],
+      "t": "منهج Deep Roots"
+    },
+    {
+      "text": "Bible, grades 5 and 6",
+      "of": "67fac921",
+      "at": [
+        "southlake-christian:classes.groups[1].rows[0].label"
+      ],
+      "t": "الكتاب المقدّس، الصفان 5 و6"
+    },
+    {
+      "text": "Students explore the Old and New Testaments: the historical context, key figures and moral lessons. They learn through discussions, projects and memorizing verses.",
+      "of": "2f212704",
+      "at": [
+        "southlake-christian:classes.groups[1].rows[0].detail"
+      ],
+      "t": "يستكشف الطلاب العهدين القديم والجديد: السياق التاريخي، والشخصيات الرئيسية، والدروس الأخلاقية. ويتعلّمون من خلال النقاش والمشاريع وحفظ الآيات."
+    },
+    {
+      "text": "Bible, grades 7 and 8",
+      "of": "6f982bc5",
+      "at": [
+        "southlake-christian:classes.groups[1].rows[1].label"
+      ],
+      "t": "الكتاب المقدّس، الصفان 7 و8"
+    },
+    {
+      "text": "The same Deep Roots study of the Old and New Testaments. Students also work through a custom curriculum written by the school’s lead Bible educator.",
+      "of": "76f09f08",
+      "at": [
+        "southlake-christian:classes.groups[1].rows[1].detail"
+      ],
+      "t": "الدراسة نفسها للعهدين القديم والجديد وفق منهج Deep Roots. ويدرس الطلاب أيضًا منهجًا خاصًّا من إعداد المسؤول/ة عن تعليم الكتاب المقدّس في المدرسة."
+    },
+    {
+      "text": "2 Bible credits to graduate",
+      "of": "49f46bff",
+      "at": [
+        "southlake-christian:classes.groups[2].tally"
+      ],
+      "t": "أرصدة الكتاب المقدّس للتخرّج: 2"
+    },
+    {
+      "text": "On the 2026-2027 course list for grades 9 and 10.",
+      "of": "5064572e",
+      "at": [
+        "southlake-christian:classes.groups[2].rows[0].detail",
+        "southlake-christian:classes.groups[2].rows[1].detail"
+      ],
+      "t": "في قائمة مقرّرات 2026-2027 للصفين 9 و10."
+    },
+    {
+      "text": "On the 2026-2027 course list for grades 11 and 12.",
+      "of": "caac71bb",
+      "at": [
+        "southlake-christian:classes.groups[2].rows[2].detail",
+        "southlake-christian:classes.groups[2].rows[4].detail"
+      ],
+      "t": "في قائمة مقرّرات 2026-2027 للصفين 11 و12."
+    },
+    {
+      "text": "On the 2026-2027 course list for grades 11 and 12. Apologetics is the case for the Christian faith.",
+      "of": "33e050f7",
+      "at": [
+        "southlake-christian:classes.groups[2].rows[3].detail"
+      ],
+      "t": "في قائمة مقرّرات 2026-2027 للصفين 11 و12. الدفاعيات هي تقديم الحجّة للإيمان المسيحي."
+    },
+    {
+      "text": "Theology of Religions",
+      "of": "f6df81d9",
+      "at": [
+        "southlake-christian:classes.groups[2].rows[4].label"
+      ],
+      "t": "Theology of Religions"
+    },
+    {
+      "text": "Two credits, a half credit at a time.",
+      "of": "3798265b",
+      "at": [
+        "southlake-christian:classes.note.strong"
+      ],
+      "t": "رصيدان، بنصف رصيد في كل مرة."
+    },
+    {
+      "text": "Each Upper School Bible course is worth 0.5 credit. All three diplomas (Honors, Academic and General) need 2 Bible credits. The Course Offerings section says what most of these courses cover.",
+      "of": "a0acdebf",
+      "at": [
+        "southlake-christian:classes.note.text"
+      ],
+      "t": "قيمة كل مقرّر في الكتاب المقدّس في Upper School هي 0.5 رصيد. وتتطلّب شهادات التخرّج الثلاث كلها (Honors وAcademic وGeneral) 2 من أرصدة الكتاب المقدّس. ويوضّح قسم المواد الدراسية ما يتناوله معظم هذه المقرّرات."
+    },
+    {
+      "text": "The school’s pages do not name the Bible translation classes use. They also do not say what a student who joins in high school must take.",
+      "of": "f5baf9ac",
+      "at": [
+        "southlake-christian:classes.note.muted"
+      ],
+      "t": "لا تذكر صفحات المدرسة اسم ترجمة الكتاب المقدّس المستخدمة في الصفوف. ولا تذكر أيضًا ما يجب أن يدرسه طالب يلتحق في المرحلة الثانوية."
+    },
+    {
+      "text": "Grades 7–12 spend two days and nights at Windy Gap each fall. Younger grades have a one-day retreat or day trips. The school plans these days for spiritual renewal and relationship building.",
+      "of": "791d0b5e",
+      "at": [
+        "southlake-christian:retreats.headline"
+      ],
+      "t": "تقضي الصفوف 7–12 يومين وليلتين في Windy Gap كل خريف. وللصفوف الأصغر خلوة ليوم واحد أو رحلات نهارية. وتخطّط المدرسة هذه الأيام من أجل التجديد الروحي وبناء العلاقات."
+    },
+    {
+      "text": "Grades 7–12: Windy Gap",
+      "of": "f7d4d645",
+      "at": [
+        "southlake-christian:retreats.cells[0].title"
+      ],
+      "t": "الصفوف 7–12: Windy Gap"
+    },
+    {
+      "text": "Each fall, students go to Windy Gap, a Young Life-owned retreat center in the North Carolina mountains. They spend two days and nights there. Each day has chapel in the morning and evening, friendly class competitions and free time in the afternoon. The 2026–27 calendar has separate trips for grades 7–8 and grades 9–12, both in fall 2026.",
+      "of": "b5d68ac1",
+      "at": [
+        "southlake-christian:retreats.cells[0].text"
+      ],
+      "t": "في كل خريف، يذهب الطلاب إلى Windy Gap، وهو مركز خلوات تملكه Young Life في جبال ولاية كارولاينا الشمالية. ويقضون هناك يومين وليلتين. وفي كل يوم اجتماع روحي صباحًا ومساءً، ومسابقات ودّية بين الصفوف، ووقت حرّ بعد الظهر. وفي تقويم 2026–27 رحلتان منفصلتان، للصفين 7–8 وللصفوف 9–12، كلتاهما في خريف 2026."
+    },
+    {
+      "text": "Grade 6: a one-day retreat",
+      "of": "0111f4a7",
+      "at": [
+        "southlake-christian:retreats.cells[1].title"
+      ],
+      "t": "الصف 6: خلوة ليوم واحد"
+    },
+    {
+      "text": "Sixth graders go to a local retreat area for an extended one-day event.",
+      "of": "7a1550ae",
+      "at": [
+        "southlake-christian:retreats.cells[1].text"
+      ],
+      "t": "يذهب طلاب الصف السادس إلى مكان محلي للخلوات في فعالية مطوّلة ليوم واحد."
+    },
+    {
+      "text": "Grade 5: a day away",
+      "of": "e0c29524",
+      "at": [
+        "southlake-christian:retreats.cells[2].title"
+      ],
+      "t": "الصف 5: يوم خارج المدرسة"
+    },
+    {
+      "text": "Fifth graders spend a school day at a local venue.",
+      "of": "9173a4b9",
+      "at": [
+        "southlake-christian:retreats.cells[2].text"
+      ],
+      "t": "يقضي طلاب الصف الخامس يومًا دراسيًّا في مكان محلي."
+    },
+    {
+      "text": "Lower School: day trips",
+      "of": "885fca32",
+      "at": [
+        "southlake-christian:retreats.cells[3].title"
+      ],
+      "t": "Lower School: رحلات نهارية"
+    },
+    {
+      "text": "Lower School students take a number of day trips. The school names the Billy Graham Library, the Duke Energy Exploratorium and the annual Rural Hill Amazing Maize Maze.",
+      "of": "a5e3035a",
+      "at": [
+        "southlake-christian:retreats.cells[3].text"
+      ],
+      "t": "يقوم طلاب Lower School بعدد من الرحلات النهارية. وتذكر المدرسة منها Billy Graham Library وDuke Energy Exploratorium وفعالية Rural Hill Amazing Maize Maze السنوية."
+    },
+    {
+      "text": "A student leadership role.",
+      "of": "5ef06794",
+      "at": [
+        "southlake-christian:retreats.note.strong"
+      ],
+      "t": "دور قيادي للطلاب."
+    },
+    {
+      "text": "A Windy Gap Leadership Committee is one of the Upper School’s student leadership roles.",
+      "of": "cab935de",
+      "at": [
+        "southlake-christian:retreats.note.text"
+      ],
+      "t": "تُعدّ Windy Gap Leadership Committee (لجنة قيادة Windy Gap) أحد الأدوار القيادية للطلاب في Upper School."
+    },
+    {
+      "text": "The school’s pages do not say whether Windy Gap is required, or whether tuition covers it.",
+      "of": "ad23f033",
+      "at": [
+        "southlake-christian:retreats.note.muted"
+      ],
+      "t": "لا تذكر صفحات المدرسة ما إذا كانت Windy Gap مطلوبة، ولا ما إذا كانت الرسوم الدراسية تغطّيها."
+    },
+    {
+      "text": "Where Upper School students talk about faith in smaller groups: weekly advisory, Bible studies led by teachers and by students, a discipleship club and a Friday morning fellowship.",
+      "of": "6ed1f45e",
+      "at": [
+        "southlake-christian:groups.headline"
+      ],
+      "t": "هنا يتحدث طلاب Upper School عن الإيمان في مجموعات أصغر: مجموعات إرشاد أسبوعية، ودراسات في الكتاب المقدّس يقودها معلّمون وأخرى يقودها طلاب، ونادٍ للتلمذة، ومجموعة شركة روحية تجتمع صباح يوم الجمعة."
+    },
+    {
+      "text": "Advisory",
+      "of": "1597c5ce",
+      "at": [
+        "southlake-christian:groups.entries[0].title"
+      ],
+      "t": "مجموعات الإرشاد (Advisory)"
+    },
+    {
+      "text": "Each high school teacher mentors a small group of students in weekly Advisory sessions. The school says the sessions build deep relationships and encourage spiritual growth.",
+      "of": "1a669c00",
+      "at": [
+        "southlake-christian:groups.entries[0].text"
+      ],
+      "t": "يرشد كل معلّم في المرحلة الثانوية مجموعة صغيرة من الطلاب في جلسات Advisory الأسبوعية. وتقول المدرسة إن هذه الجلسات تبني علاقات عميقة وتشجّع النموّ الروحي."
+    },
+    {
+      "text": "Grade-level Bible studies",
+      "of": "e53eb688",
+      "at": [
+        "southlake-christian:groups.entries[1].title"
+      ],
+      "t": "دراسات الكتاب المقدّس حسب الصف"
+    },
+    {
+      "text": "The Upper School has Bible studies for each grade level, led by teachers.",
+      "of": "fd7dd301",
+      "at": [
+        "southlake-christian:groups.entries[1].text"
+      ],
+      "t": "في Upper School دراسات في الكتاب المقدّس لكل صف، يقودها المعلّمون."
+    },
+    {
+      "text": "Bible Study club",
+      "of": "ac2ac464",
+      "at": [
+        "southlake-christian:groups.entries[2].title"
+      ],
+      "t": "نادي دراسة الكتاب المقدّس"
+    },
+    {
+      "text": "A student-led club.",
+      "of": "4428d2e1",
+      "at": [
+        "southlake-christian:groups.entries[2].text"
+      ],
+      "t": "نادٍ يقوده الطلاب."
+    },
+    {
+      "text": "Crown & Anchor Discipleship Club",
+      "of": "cc2e0e3c",
+      "at": [
+        "southlake-christian:groups.entries[3].title"
+      ],
+      "t": "Crown & Anchor Discipleship Club"
+    },
+    {
+      "text": "For Upper School girls who have a passion to follow Christ. Members discuss biblical topics, grow as disciples of Christ and learn to mentor others. The club meets every week during lunch.",
+      "of": "0ffb4619",
+      "at": [
+        "southlake-christian:groups.entries[3].text"
+      ],
+      "t": "لطالبات Upper School الشغوفات باتّباع المسيح. تناقش العضوات موضوعات كتابية، وينمون كتلميذات للمسيح، ويتعلّمن كيف يرشدن غيرهن. ويجتمع النادي كل أسبوع وقت الغداء."
+    },
+    {
+      "text": "Student Mission Fellowship",
+      "of": "c0de3c33",
+      "at": [
+        "southlake-christian:groups.entries[4].title",
+        "southlake-christian:service.entries[1].title"
+      ],
+      "t": "Student Mission Fellowship"
+    },
+    {
+      "text": "Upper School students meet every Friday at 7:15 a.m. in the Mezzanine. The group leads the school’s work with Caterpillar Ministries, which the Service & Missions card describes.",
+      "of": "b3200de0",
+      "at": [
+        "southlake-christian:groups.entries[4].text"
+      ],
+      "t": "يجتمع طلاب Upper School كل يوم جمعة في الساعة 7:15 صباحًا في Mezzanine (الطابق النصفي). وتقود المجموعة عمل المدرسة مع Caterpillar Ministries، الذي تصفه بطاقة «الخدمة والإرساليات»."
+    },
+    {
+      "text": "Every group on this card is in the Upper School.",
+      "of": "79c58db8",
+      "at": [
+        "southlake-christian:groups.note.text"
+      ],
+      "t": "كل المجموعات المذكورة في هذه البطاقة في Upper School."
+    },
+    {
+      "text": "The school’s pages describe no small faith groups for Lower or Middle School students. The school also names Bible Journaling as an after-school program, but its public pages do not say which grades it is for.",
+      "of": "6bb1c7c6",
+      "at": [
+        "southlake-christian:groups.note.muted"
+      ],
+      "t": "لا تصف صفحات المدرسة أي مجموعات إيمانية صغيرة لطلاب Lower School أو Middle School. وتذكر المدرسة أيضًا Bible Journaling (تدوين التأمّلات في الكتاب المقدّس) بوصفه برنامجًا لما بعد المدرسة، لكن صفحاتها العامة لا تذكر الصفوف المخصّص لها."
+    },
+    {
+      "text": "The school’s mission, what it hopes its students become, its vision and core values, and its statement of faith, in the school’s own words.",
+      "of": "7303ab5f",
+      "at": [
+        "southlake-christian:beliefs.headline"
+      ],
+      "t": "رسالة المدرسة، وما تأمل أن يصبح عليه طلابها، ورؤيتها وقيمها الأساسية، وبيان إيمانها، بكلمات المدرسة نفسها."
+    },
+    {
+      "text": "“SouthLake Christian Academy exists for the sake of God’s glory and mission to proclaim the gospel, educating and discipling the whole person in all aspects of God’s reality.”",
+      "of": "4603290f",
+      "at": [
+        "southlake-christian:beliefs.mission"
+      ],
+      "t": "«توجد SouthLake Christian Academy من أجل مجد الله ورسالته في إعلان الإنجيل، وتعلّم الإنسان كلّه وتتلمذه في جميع جوانب واقع الله»."
+    },
+    {
+      "text": "Faithful disciples of Christ",
+      "of": "142381c8",
+      "at": [
+        "southlake-christian:beliefs.outcomes[0].name"
+      ],
+      "t": "تلاميذ أمناء للمسيح"
+    },
+    {
+      "text": "Demonstrate in word and deed a personal knowledge of Christ as Savior. Pursue ongoing spiritual formation. Possess a growing knowledge of the Bible. Exemplify biblical Christian values, particularly those of the beatitudes and the fruit of the Spirit. Reveal a commitment to spiritual disciplines. Reveal a commitment to involvement in a local church.",
+      "of": "706656d6",
+      "at": [
+        "southlake-christian:beliefs.outcomes[0].text"
+      ],
+      "t": "يُظهرون بالقول والفعل معرفة شخصية بالمسيح مخلّصًا. ويسعون إلى تكوين روحي مستمر. ولديهم معرفة متنامية بالكتاب المقدّس. ويجسّدون القيم المسيحية الكتابية، ولا سيما قيم التطويبات وثمر الروح. ويُظهرون التزامًا بالممارسات الروحية. ويُظهرون التزامًا بالانخراط في كنيسة محلية."
+    },
+    {
+      "text": "Influential leaders",
+      "of": "bfd291f4",
+      "at": [
+        "southlake-christian:beliefs.outcomes[1].name"
+      ],
+      "t": "قادة مؤثّرون"
+    },
+    {
+      "text": "Exemplify leadership in their spheres of influence. Fulfill their personal and professional responsibilities. Practice servant leadership. Reveal global competencies and cultural awareness.",
+      "of": "8f02bd64",
+      "at": [
+        "southlake-christian:beliefs.outcomes[1].text"
+      ],
+      "t": "يجسّدون القيادة في مجالات تأثيرهم. ويؤدّون مسؤولياتهم الشخصية والمهنية. ويمارسون القيادة الخادمة. ويُظهرون كفاءات عالمية ووعيًا ثقافيًّا."
+    },
+    {
+      "text": "Life-long learners",
+      "of": "44571066",
+      "at": [
+        "southlake-christian:beliefs.outcomes[2].name"
+      ],
+      "t": "متعلّمون مدى الحياة"
+    },
+    {
+      "text": "Pursue continuous intellectual growth. Show the academic competence necessary for their future pursuits. Communicate effectively in verbal, written and digital forms. Persevere through adversity. Are adept at problem solving skills.",
+      "of": "325b9d2b",
+      "at": [
+        "southlake-christian:beliefs.outcomes[2].text"
+      ],
+      "t": "يسعون إلى نموّ فكري متواصل. ويُظهرون الكفاءة الأكاديمية اللازمة لمساعيهم المستقبلية. ويتواصلون بفاعلية شفهيًّا وكتابيًّا ورقميًّا. ويثابرون في مواجهة الشدائد. ويتقنون مهارات حلّ المشكلات."
+    },
+    {
+      "text": "Exemplary citizens",
+      "of": "ec0997f1",
+      "at": [
+        "southlake-christian:beliefs.outcomes[3].name"
+      ],
+      "t": "مواطنون قدوة"
+    },
+    {
+      "text": "Live out the requirements of Micah 6:8 to do justly, love mercy, and walk humbly with God. Demonstrate moral and spiritual integrity. Model biblical stewardship. Act responsibly in their local communities and in broader global contexts. Demonstrate the ability to relate with empathy to people from other cultures and to respect the image of God in every individual. Seek to improve the lives of others within their sphere of influence.",
+      "of": "9a332560",
+      "at": [
+        "southlake-christian:beliefs.outcomes[3].text"
+      ],
+      "t": "يعيشون ما تطلبه الآية Micah 6:8: أن يصنعوا الحق، ويحبّوا الرحمة، ويسلكوا بتواضع مع الله. ويُظهرون نزاهة أخلاقية وروحية. ويكونون قدوة في حسن التدبير وفق الكتاب المقدّس. ويتصرّفون بمسؤولية في مجتمعاتهم المحلية وفي السياقات العالمية الأوسع. ويُظهرون القدرة على التعامل بتعاطف مع الناس من ثقافات أخرى وعلى احترام صورة الله في كل إنسان. ويسعون إلى تحسين حياة الآخرين ضمن مجال تأثيرهم."
+    },
+    {
+      "text": "Four kinds of graduate, four core values.",
+      "of": "b2bba553",
+      "at": [
+        "southlake-christian:beliefs.note.strong"
+      ],
+      "t": "أربعة أنواع من الخرّيجين، وأربع قيم أساسية."
+    },
+    {
+      "text": "The school calls the four groups above its Expected Student Outcomes. The core values are Respect, Integrity, Kindness and Joy.",
+      "of": "7eb7c900",
+      "at": [
+        "southlake-christian:beliefs.note.text"
+      ],
+      "t": "تسمّي المدرسة المجموعات الأربع المذكورة أعلاه Expected Student Outcomes (النتائج المتوقَّعة من الطلاب). والقيم الأساسية هي الاحترام والنزاهة واللطف والفرح."
+    },
+    {
+      "text": "The school’s vision: “That Christ may be preeminent in all things (Colossians 1:18).”",
+      "of": "7a9f07e6",
+      "at": [
+        "southlake-christian:beliefs.note.muted"
+      ],
+      "t": "رؤية المدرسة: «ليكون المسيح متقدّمًا في كل شيء (كولوسي 1:18)»."
+    },
+    {
+      "text": "“We believe the Scriptures of the Old and New Testament are verbally-inspired by God, wherein He reveals Himself to humankind, and reveals His will and ways for all men and women; and which are of supreme and final authority in faith, life and standards of education. The Scriptures teach: That there is one God, the Creator of heaven and earth and all things in them, who eternally exists in three persons: Father, Son and Holy Spirit, who are the same in essence and equal in every divine perfection.”",
+      "of": "1bd56c30",
+      "at": [
+        "southlake-christian:beliefs.articles[0]"
+      ],
+      "t": "«نؤمن بأن أسفار العهدين القديم والجديد موحى بها من الله لفظيًّا، وفيها يعلن الله ذاته للبشر، ويعلن مشيئته وطرقه لجميع الرجال والنساء؛ وهي السلطة العليا والنهائية في الإيمان والحياة ومعايير التعليم. وتعلّم الأسفار المقدّسة: أنه يوجد إله واحد، خالق السماء والأرض وكل ما فيهما، كائن منذ الأزل وإلى الأبد في ثلاثة أقانيم: الآب والابن والروح القدس، وهم واحد في الجوهر ومتساوون في كل كمال إلهي»."
+    },
+    {
+      "text": "“That God has a perfect knowledge of all His works, of the final issue of every event, and of the end life condition of every intelligent creature; and consequently has a concerted plan in relation to creation, providence and grace, from eternity.”",
+      "of": "10ca590f",
+      "at": [
+        "southlake-christian:beliefs.articles[1]"
+      ],
+      "t": "«أن لله معرفة كاملة بجميع أعماله، وبالمآل النهائي لكل حدث، وبحال كل مخلوق عاقل في نهاية حياته؛ وبناءً على ذلك له منذ الأزل خطة متناسقة فيما يتعلّق بالخليقة والعناية الإلهية والنعمة»."
+    },
+    {
+      "text": "“That God created man in his own image, holy, upright, and constituted him, in regard to the moral state of his posterity, their public head and representative.”",
+      "of": "1cd64276",
+      "at": [
+        "southlake-christian:beliefs.articles[2]"
+      ],
+      "t": "«أن الله خلق الإنسان على صورته، مقدّسًا ومستقيمًا، وأقامه، من حيث الحالة الأخلاقية لنسله، رأسًا عامًّا لهم وممثّلًا عنهم»."
+    },
+    {
+      "text": "“That man fell from his state of innocence and holiness through disobedience to God’s command. That consequent upon man’s fall and apostasy from God, man lost his spiritual life, becoming dead in sin and subject to the power of the devil. This spiritual death has been transmitted to the entire human race so that every person comes into existence with a heart deceitful above all things and in a state of entire moral depravity, under God’s wrath and judgment, and needs regeneration of soul, body and mind.”",
+      "of": "4f4c579b",
+      "at": [
+        "southlake-christian:beliefs.articles[3]"
+      ],
+      "t": "«أن الإنسان سقط من حالة البراءة والقداسة بعصيانه وصية الله. وأن الإنسان، نتيجةً لسقوطه وارتداده عن الله، فقد حياته الروحية، فصار ميتًا في الخطية وخاضعًا لسلطان إبليس. وقد انتقل هذا الموت الروحي إلى الجنس البشري بأسره، فصار كل إنسان يأتي إلى الوجود بقلب أخدع من كل شيء وفي حالة فساد أخلاقي كامل، تحت غضب الله ودينونته، ويحتاج إلى تجديد النفس والجسد والعقل»."
+    },
+    {
+      "text": "“That Jesus Christ, the only begotten Son of God, is the eternal Word manifested in the flesh; He was conceived by the Holy Spirit, and born of the Virgin Mary; He is true God and true man. That for the purpose of carrying forward the work of man’s redemption, the Lord Jesus Christ has suffered and died for our sins according to the Scripture, as a representative and substitutionary sacrifice. He arose from the dead in His glorified body, ascended into heaven, and as our great High Priest and Advocate He ever lives to make intercession for us. He lives on high as Head of the Church, and shall return to earth to judge the world and reign over all.”",
+      "of": "94d84750",
+      "at": [
+        "southlake-christian:beliefs.articles[4]"
+      ],
+      "t": "«أن يسوع المسيح، ابن الله الوحيد، هو الكلمة الأزلي الذي ظهر في الجسد؛ وقد حُبل به من الروح القدس، ووُلد من مريم العذراء؛ وهو إله حق وإنسان حق. وأن الرب يسوع المسيح، من أجل المضيّ بعمل فداء الإنسان، تألّم ومات من أجل خطايانا بحسب الكتاب، ذبيحةً تمثّلنا وتنوب عنا. وقام من بين الأموات بجسده الممجَّد، وصعد إلى السماء، وهو، بوصفه رئيس كهنتنا العظيم وشفيعنا، حيّ إلى الأبد ليشفع فينا. وهو حيّ في الأعالي رأسًا للكنيسة، وسيعود إلى الأرض ليدين العالم ويملك على الجميع»."
+    },
+    {
+      "text": "“That all who place full faith on Christ’s name are justified on the grounds of His shed blood and receive the gift of eternal life by the grace of God, thus becoming children of God.”",
+      "of": "c4a0dfd3",
+      "at": [
+        "southlake-christian:beliefs.articles[5]"
+      ],
+      "t": "«أن جميع الذين يضعون إيمانهم الكامل في اسم المسيح يتبرّرون على أساس دمه المسفوك، وينالون عطية الحياة الأبدية بنعمة الله، وبذلك يصيرون أولاد الله»."
+    },
+    {
+      "text": "“That the Holy Spirit, the third person of the God-head, convicts men of sin, and regenerates believers unto a holy life; He is the Teacher of the Word of God; He is the Light of our minds, our affections, and our morals. That sanctification is a divine and progressive work of the Holy Spirit whereby God sets the believer apart and works out, in, and through him by means of a submissive will that which is well- pleasing to Himself through Jesus Christ. This work culminates in the redemption of the body. The renewed man in Christ is enabled to worship and serve God and to enjoy Him forever.”",
+      "of": "b22c17ff",
+      "at": [
+        "southlake-christian:beliefs.articles[6]"
+      ],
+      "t": "«أن الروح القدس، الأقنوم الثالث في اللاهوت، يبكّت البشر على الخطية، ويجدّد المؤمنين لحياة مقدّسة؛ وهو معلّم كلمة الله؛ وهو نور عقولنا وعواطفنا وأخلاقنا. وأن التقديس عمل إلهي متدرّج للروح القدس، به يفرز الله المؤمن، ويعمل منه وفيه ومن خلاله، بإرادة خاضعة، ما يرضيه هو بيسوع المسيح. ويبلغ هذا العمل ذروته في فداء الجسد. والإنسان المتجدّد في المسيح يُمكَّن من أن يعبد الله ويخدمه ويتمتّع به إلى الأبد»."
+    },
+    {
+      "text": "The school is affiliated with SouthLake Presbyterian Church. Members of the church founded it, and it holds to the church’s doctrine.",
+      "of": "0c94d683",
+      "at": [
+        "southlake-christian:church.headline"
+      ],
+      "t": "المدرسة تابعة لكنيسة SouthLake Presbyterian Church. وقد أسّسها أعضاء في الكنيسة، وهي تلتزم بعقيدة الكنيسة."
+    },
+    {
+      "text": "“As a school affiliated with SouthLake Presbyterian Church, we affirm and embrace the fuller expression of the church’s doctrinal position as found in the Westminster Confession of Faith, the Larger Catechism, and the Shorter Catechism, which together are a reliable arbiter of doctrinal disagreement.”",
+      "of": "6ad41fdd",
+      "at": [
+        "southlake-christian:church.relationship"
+      ],
+      "t": "«بصفتنا مدرسة تابعة لكنيسة SouthLake Presbyterian Church، نؤكّد ونتبنّى التعبير الأوفى عن الموقف العقائدي للكنيسة كما يرد في إقرار إيمان وستمنستر (Westminster Confession of Faith)، والتعليم المسيحي المطوَّل (Larger Catechism)، والتعليم المسيحي الموجز (Shorter Catechism)، وهي معًا حَكَم موثوق عند الخلاف العقائدي»."
+    },
+    {
+      "text": "Doctrine",
+      "of": "54c8aabf",
+      "at": [
+        "southlake-christian:church.rows[0].label"
+      ],
+      "t": "العقيدة"
+    },
+    {
+      "text": "The school affirms the church’s doctrinal position. It is found in the Westminster Confession of Faith, the Larger Catechism and the Shorter Catechism. The handbook calls the three together a reliable guide when people disagree about doctrine.",
+      "of": "5433e180",
+      "at": [
+        "southlake-christian:church.rows[0].detail"
+      ],
+      "t": "تؤكّد المدرسة الموقف العقائدي للكنيسة. وهو وارد في إقرار إيمان وستمنستر والتعليم المسيحي المطوَّل والتعليم المسيحي الموجز. ويصف دليل المدرسة الثلاثة معًا بأنها مرجع موثوق عندما يختلف الناس حول العقيدة."
+    },
+    {
+      "text": "Founders",
+      "of": "8b072f65",
+      "at": [
+        "southlake-christian:church.rows[1].label"
+      ],
+      "t": "المؤسّسون"
+    },
+    {
+      "text": "Members of SouthLake Presbyterian Church founded the school. They meant it to prepare students for college and to proclaim Christ while welcoming students of all faiths.",
+      "of": "139998d9",
+      "at": [
+        "southlake-christian:church.rows[1].detail"
+      ],
+      "t": "أسّس المدرسة أعضاءٌ في SouthLake Presbyterian Church. وأرادوا لها أن تُعِدّ الطلاب للجامعة وأن تُعلن المسيح مع الترحيب بالطلاب من جميع الأديان."
+    },
+    {
+      "text": "First home",
+      "of": "5bff4cc0",
+      "at": [
+        "southlake-christian:church.rows[2].label"
+      ],
+      "t": "المقرّ الأول"
+    },
+    {
+      "text": "The school opened in the fall of 1994 in rented rooms at Huntersville First Baptist Church, with 23 students and three teachers.",
+      "of": "0d6c4d70",
+      "at": [
+        "southlake-christian:church.rows[2].detail"
+      ],
+      "t": "افتُتحت المدرسة في خريف 1994 في قاعات مستأجرة بكنيسة Huntersville First Baptist Church، وفيها 23 طالبًا وثلاثة معلّمين."
+    },
+    {
+      "text": "What the pages leave out.",
+      "of": "137294df",
+      "at": [
+        "southlake-christian:church.note.strong"
+      ],
+      "t": "ما لا تذكره الصفحات."
+    },
+    {
+      "text": "The school’s pages do not give the church a role on the Board of Trustees or a tuition discount for its members.",
+      "of": "8abf64cd",
+      "at": [
+        "southlake-christian:church.note.text"
+      ],
+      "t": "لا تذكر صفحات المدرسة دورًا للكنيسة في مجلس الأمناء، ولا خصمًا على الرسوم الدراسية لأعضائها."
+    },
+    {
+      "text": "They also do not say whether the church and the school share a campus.",
+      "of": "ce1ec059",
+      "at": [
+        "southlake-christian:church.note.muted"
+      ],
+      "t": "ولا تذكر أيضًا ما إذا كانت الكنيسة والمدرسة تتشاركان حرمًا واحدًا."
+    },
+    {
+      "text": "Students of all faiths",
+      "of": "84cea63a",
+      "at": [
+        "southlake-christian:families.groups[0].rows[0].label"
+      ],
+      "t": "الطلاب من جميع الأديان"
+    },
+    {
+      "text": "The school says its founders meant it to proclaim Christ while welcoming students of all faiths. The handbook says the school admits students regardless of creed.",
+      "of": "5147390e",
+      "at": [
+        "southlake-christian:families.groups[0].rows[0].detail"
+      ],
+      "t": "تقول المدرسة إن مؤسّسيها أرادوا لها أن تُعلن المسيح مع الترحيب بالطلاب من جميع الأديان. ويقول دليل المدرسة إنها تقبل الطلاب بصرف النظر عن معتقدهم الديني."
+    },
+    {
+      "text": "The public pages do not say whether a parent must be a Christian.",
+      "of": "5d01598a",
+      "at": [
+        "southlake-christian:families.groups[0].rows[1].detail"
+      ],
+      "t": "لا تذكر الصفحات العامة ما إذا كان يجب أن يكون وليّ الأمر مسيحيًّا."
+    },
+    {
+      "text": "The published application steps ask for a teacher survey or recommendation. They do not mention a pastor.",
+      "of": "8178af86",
+      "at": [
+        "southlake-christian:families.groups[0].rows[2].detail"
+      ],
+      "t": "تطلب خطوات التقديم المنشورة استبيانًا أو توصية من معلّم. ولا تذكر راعي كنيسة."
+    },
+    {
+      "text": "Church attendance",
+      "of": "043c85ed",
+      "at": [
+        "southlake-christian:families.groups[0].rows[3].label"
+      ],
+      "t": "ارتياد الكنيسة"
+    },
+    {
+      "text": "The public pages do not say whether a family must attend a church. The school does hope its students will commit to involvement in a local church.",
+      "of": "4ec8b0ba",
+      "at": [
+        "southlake-christian:families.groups[0].rows[3].detail"
+      ],
+      "t": "لا تذكر الصفحات العامة ما إذا كان يجب أن ترتاد الأسرة كنيسة. لكن المدرسة تأمل أن يلتزم طلابها بالانخراط في كنيسة محلية."
+    },
+    {
+      "text": "Signing a statement of faith",
+      "of": "c7fdacc3",
+      "at": [
+        "southlake-christian:families.groups[0].rows[4].label"
+      ],
+      "t": "التوقيع على بيان إيمان"
+    },
+    {
+      "text": "The published application steps list no statement to sign. The online application and the enrollment contract sit behind a login.",
+      "of": "2eea0329",
+      "at": [
+        "southlake-christian:families.groups[0].rows[4].detail"
+      ],
+      "t": "لا تتضمّن خطوات التقديم المنشورة أي بيان للتوقيع عليه. والطلب الإلكتروني وعقد التسجيل متاحان بعد تسجيل الدخول فقط."
+    },
+    {
+      "text": "The school says all classes from junior kindergarten through grade 12 attend chapel. It does not say whether chapel is required.",
+      "of": "de091beb",
+      "at": [
+        "southlake-christian:families.groups[1].rows[0].detail"
+      ],
+      "t": "تقول المدرسة إن جميع الصفوف من Junior Kindergarten حتى الصف 12 تحضر الاجتماع الروحي. ولا تذكر ما إذا كان الاجتماع الروحي مطلوبًا."
+    },
+    {
+      "text": "From the handbook’s Upper School section: “All students must take a Bible class each year.”",
+      "of": "b8d40fe6",
+      "at": [
+        "southlake-christian:families.groups[1].rows[1].detail"
+      ],
+      "t": "من قسم Upper School في دليل المدرسة: «يجب على جميع الطلاب دراسة مادة الكتاب المقدّس كل سنة»."
+    },
+    {
+      "text": "Christian values, on and off campus",
+      "of": "95af962c",
+      "at": [
+        "southlake-christian:families.groups[1].rows[2].label"
+      ],
+      "t": "القيم المسيحية، داخل الحرم وخارجه"
+    },
+    {
+      "text": "“Students and parents are expected to be positive and contributing members of SLCA by their adherence to the policies and procedures of SLCA and by their reflection of Christian values both on and off campus.”",
+      "of": "5e3e0d90",
+      "at": [
+        "southlake-christian:families.groups[1].rows[2].detail"
+      ],
+      "t": "«يُتوقَّع من الطلاب وأولياء الأمور أن يكونوا أعضاء إيجابيين ومساهمين في SLCA، بالتزامهم بسياسات SLCA وإجراءاتها، وبتجسيدهم القيم المسيحية داخل الحرم وخارجه»."
+    },
+    {
+      "text": "Opting out",
+      "of": "1f951b06",
+      "at": [
+        "southlake-christian:families.groups[1].rows[3].label",
+        "trinity-episcopal:families.groups[1].rows[2].label"
+      ],
+      "t": "الإعفاء من المشاركة"
+    },
+    {
+      "text": "The public pages do not say whether a family may opt a child out of chapel or Bible class.",
+      "of": "52342d80",
+      "at": [
+        "southlake-christian:families.groups[1].rows[3].detail"
+      ],
+      "t": "لا تذكر الصفحات العامة ما إذا كان يمكن للأسرة إعفاء طفلها من الاجتماع الروحي أو من مادة الكتاب المقدّس."
+    },
+    {
+      "text": "“SouthLake Christian seeks to hire professional, qualified individuals who love Jesus Christ and teach a Biblical worldview.”",
+      "of": "74966593",
+      "at": [
+        "southlake-christian:families.groups[2].rows[0].detail"
+      ],
+      "t": "«تسعى SouthLake Christian إلى توظيف أشخاص مهنيين ومؤهَّلين يحبّون يسوع المسيح ويعلّمون نظرة كتابية إلى العالم»."
+    },
+    {
+      "text": "Faith is part of the program.",
+      "of": "130f412a",
+      "at": [
+        "southlake-christian:families.note.strong"
+      ],
+      "t": "الإيمان جزء من البرنامج."
+    },
+    {
+      "text": "The handbook says: “As part of our educational program, students participate in weekly chapel services, scripture readings, prayer sessions, and Bible classes.”",
+      "of": "d9ddfa74",
+      "at": [
+        "southlake-christian:families.note.text"
+      ],
+      "t": "يقول دليل المدرسة: «في إطار برنامجنا التعليمي، يشارك الطلاب في الاجتماعات الروحية الأسبوعية، وقراءات الكتاب المقدّس، وجلسات الصلاة، ومواد الكتاب المقدّس»."
+    },
+    {
+      "text": "Students serve through yearly drives, a Friday morning fellowship, Missions Week and Learn and Serve Week. Seniors take a mission trip to Puerto Rico each year.",
+      "of": "07cdd098",
+      "at": [
+        "southlake-christian:service.headline"
+      ],
+      "t": "يخدم الطلاب من خلال حملات سنوية، ومجموعة شركة روحية تجتمع صباح يوم الجمعة، وأسبوع الإرساليات، وLearn and Serve Week. ويذهب طلاب السنة الأخيرة في رحلة إرسالية إلى بورتوريكو كل سنة."
+    },
+    {
+      "text": "Yearly partners",
+      "of": "4dc94922",
+      "at": [
+        "southlake-christian:service.entries[0].title"
+      ],
+      "t": "شركاء كل سنة"
+    },
+    {
+      "text": "Each year the school takes part in Operation Christmas Child through Samaritan’s Purse and partners with Caterpillar Ministries. It also supports the Love Brave House and its mission.",
+      "of": "10f2af59",
+      "at": [
+        "southlake-christian:service.entries[0].text"
+      ],
+      "t": "تشارك المدرسة كل سنة في Operation Christmas Child عن طريق Samaritan’s Purse، وتتشارك مع Caterpillar Ministries. وتدعم أيضًا Love Brave House ورسالتها."
+    },
+    {
+      "text": "The group leads the work with Caterpillar Ministries: a toy drive for the Caterpillar Christmas Store, Happy Birthday Jesus gift bags, a Giving Tree fundraiser, tutoring and a food drive. Each member volunteers five hours per semester.",
+      "of": "32d47311",
+      "at": [
+        "southlake-christian:service.entries[1].text"
+      ],
+      "t": "تقود المجموعة العمل مع Caterpillar Ministries: حملة لجمع الألعاب لمتجر Caterpillar Christmas Store، وحقائب هدايا Happy Birthday Jesus (عيد ميلاد سعيد يا يسوع)، وحملة Giving Tree لجمع التبرّعات، ودروس تقوية، وحملة لجمع الطعام. ويتطوّع كل عضو خمس ساعات كل فصل دراسي."
+    },
+    {
+      "text": "Each spring the school community gathers for chapel services focused on global mission work. The school says the week inspires students to pray, give and go.",
+      "of": "c8ee2b83",
+      "at": [
+        "southlake-christian:service.entries[2].text"
+      ],
+      "t": "في كل ربيع، يلتقي مجتمع المدرسة في اجتماعات روحية تركّز على العمل الإرسالي حول العالم. وتقول المدرسة إن هذا الأسبوع يلهم الطلاب أن يصلّوا ويعطوا ويذهبوا."
+    },
+    {
+      "text": "It falls in spring 2027 on the 2026–27 calendar.",
+      "of": "9926d57f",
+      "at": [
+        "southlake-christian:service.entries[2].muted"
+      ],
+      "t": "يقع في ربيع 2027 بحسب تقويم 2026–27."
+    },
+    {
+      "text": "Learn and Serve Week",
+      "of": "965180e9",
+      "at": [
+        "southlake-christian:service.entries[3].title"
+      ],
+      "t": "Learn and Serve Week (أسبوع التعلّم والخدمة)"
+    },
+    {
+      "text": "Students step out of the classroom to work directly on community projects. Freshmen serve for three days with the school’s mission partners, in small groups with faculty leaders. Sophomores work with local organizations, aiding relief efforts for Hurricane Helene victims.",
+      "of": "2eab3020",
+      "at": [
+        "southlake-christian:service.entries[3].text"
+      ],
+      "t": "يخرج الطلاب من الفصول الدراسية ليعملوا مباشرةً في مشاريع لخدمة المجتمع. ويخدم طلاب السنة الأولى ثلاثة أيام مع شركاء المدرسة في العمل الإرسالي، في مجموعات صغيرة يقودها أعضاء من هيئة التدريس. ويعمل طلاب السنة الثانية مع منظمات محلية، ويساعدون في جهود إغاثة ضحايا إعصار Helene."
+    },
+    {
+      "text": "Senior mission trip",
+      "of": "75352f72",
+      "at": [
+        "southlake-christian:service.entries[4].title"
+      ],
+      "t": "الرحلة الإرسالية لطلاب السنة الأخيرة"
+    },
+    {
+      "text": "Each year the school sends seniors on a mission trip to Puerto Rico. They serve local children and families through hands-on ministry, community outreach and school projects.",
+      "of": "f7da2629",
+      "at": [
+        "southlake-christian:service.entries[4].text"
+      ],
+      "t": "ترسل المدرسة كل سنة طلاب السنة الأخيرة في رحلة إرسالية إلى بورتوريكو. ويخدمون هناك الأطفال والأسر المحلية من خلال خدمة عملية، وعمل مع المجتمع المحلي، ومشاريع مدرسية."
+    },
+    {
+      "text": "The 2026–27 calendar has the trip in winter 2027. The 2025-26 school profile also lists a Sophomore Missions Trip to Appalachia.",
+      "of": "5f36a079",
+      "at": [
+        "southlake-christian:service.entries[4].muted"
+      ],
+      "t": "يضع تقويم 2026–27 الرحلة في شتاء 2027. ويذكر الملف التعريفي للمدرسة لعام 2025-26 أيضًا رحلة إرسالية لطلاب السنة الثانية إلى Appalachia."
+    },
+    {
+      "text": "No hours for every student.",
+      "of": "2ac1e438",
+      "at": [
+        "southlake-christian:service.note.strong"
+      ],
+      "t": "لا ساعات مفروضة على كل طالب."
+    },
+    {
+      "text": "The school publishes no service-hour rule that applies to every student. The Student Mission Fellowship, the National Honor Society and the Beta Club each set hours for their own members.",
+      "of": "5993a692",
+      "at": [
+        "southlake-christian:service.note.text"
+      ],
+      "t": "لا تنشر المدرسة قاعدة لساعات الخدمة تنطبق على كل طالب. وتحدّد كلٌّ من Student Mission Fellowship وNational Honor Society وBeta Club ساعات لأعضائها."
+    },
+    {
+      "text": "The school’s pages do not say whether the senior trip is required.",
+      "of": "baf437cb",
+      "at": [
+        "southlake-christian:service.note.muted"
+      ],
+      "t": "لا تذكر صفحات المدرسة ما إذا كانت رحلة السنة الأخيرة مطلوبة."
+    },
+    {
+      "text": "A chaplain, the Bible department chair, three Middle School Bible teachers, the Worship Leader and the Director of Student Life. Each email shown is the one in the school directory.",
+      "of": "594560ce",
+      "at": [
+        "southlake-christian:staff.headline"
+      ],
+      "t": "قسّيس/ة، ورئيس/ة قسم الكتاب المقدّس، وثلاثة معلّمين للكتاب المقدّس في Middle School، وقائد/ة العبادة، ومدير/ة الحياة الطلابية. وكل بريد إلكتروني معروض هنا هو المذكور في دليل موظفي المدرسة."
+    },
+    {
+      "text": "Upper School Bible Teacher, Chaplain",
+      "of": "049d0b33",
+      "at": [
+        "southlake-christian:staff.people[0].role"
+      ],
+      "t": "معلّم/ة الكتاب المقدّس في Upper School، قسّيس/ة"
+    },
+    {
+      "text": "Upper School Bible Teacher, Department Chair",
+      "of": "03196056",
+      "at": [
+        "southlake-christian:staff.people[1].role"
+      ],
+      "t": "معلّم/ة الكتاب المقدّس في Upper School، رئيس/ة القسم"
+    },
+    {
+      "text": "Middle School Bible Teacher",
+      "of": "34fdd534",
+      "at": [
+        "southlake-christian:staff.people[2].role"
+      ],
+      "t": "معلّم/ة الكتاب المقدّس في Middle School"
+    },
+    {
+      "text": "Middle School Bible and History Teacher",
+      "of": "98192fb1",
+      "at": [
+        "southlake-christian:staff.people[3].role",
+        "southlake-christian:staff.people[4].role"
+      ],
+      "t": "معلّم/ة الكتاب المقدّس والتاريخ في Middle School"
+    },
+    {
+      "text": "Worship Leader",
+      "of": "6a3a7e3e",
+      "at": [
+        "southlake-christian:staff.people[5].role"
+      ],
+      "t": "قائد/ة العبادة"
+    },
+    {
+      "text": "Director of Student Life",
+      "of": "c506f1f1",
+      "at": [
+        "southlake-christian:staff.people[6].role"
+      ],
+      "t": "مدير/ة الحياة الطلابية"
+    },
+    {
+      "text": "Seminary training on the Bible faculty.",
+      "of": "bdc1cf21",
+      "at": [
+        "southlake-christian:staff.note.strong"
+      ],
+      "t": "تأهيل لاهوتي بين معلّمي الكتاب المقدّس."
+    },
+    {
+      "text": "The chaplain holds a Master of Divinity from Reformed Theological Seminary and has 15 years in pastoral ministry. The department chair holds an M.A. in Philosophy from Southern Evangelical Seminary and a Ph.D. in Missiology (the study of Christian missions) from North-West University.",
+      "of": "da21a1c3",
+      "at": [
+        "southlake-christian:staff.note.muted"
+      ],
+      "t": "لدى قسّيس/ة المدرسة درجة الماجستير في اللاهوت (Master of Divinity) من Reformed Theological Seminary، و15 سنة في الخدمة الرعوية. ولدى رئيس/ة القسم درجة الماجستير (M.A.) في الفلسفة من Southern Evangelical Seminary ودرجة الدكتوراه (Ph.D.) في علم الإرساليات (دراسة الإرساليات المسيحية) من North-West University."
+    },
+    {
+      "text": "A monthly morning gathering for dads, a fall Prayer Walk for families, and an open invitation to Lower School chapel.",
+      "of": "3747d954",
+      "at": [
+        "southlake-christian:parents.headline"
+      ],
+      "t": "لقاء صباحي شهري للآباء، ومسيرة صلاة للأسر في الخريف، ودعوة مفتوحة إلى الاجتماع الروحي في Lower School."
+    },
+    {
+      "text": "Walking With Dads",
+      "of": "6b6201ae",
+      "at": [
+        "southlake-christian:parents.entries[0].title"
+      ],
+      "t": "Walking With Dads"
+    },
+    {
+      "text": "The school’s dads’ ministry. Dads gather in the Worship Center from 8:00 to 9:00 a.m., once a month from September to May on the 2026–27 calendar. All SouthLake Christian dads and their friends are welcome.",
+      "of": "a9c9aa9d",
+      "at": [
+        "southlake-christian:parents.entries[0].text"
+      ],
+      "t": "خدمة الآباء في المدرسة. يجتمع الآباء في Worship Center من 8:00 إلى 9:00 صباحًا، مرة كل شهر من سبتمبر إلى مايو بحسب تقويم 2026–27. وجميع آباء طلاب SouthLake Christian وأصدقاؤهم مرحَّب بهم."
+    },
+    {
+      "text": "The contact is Jason Piteo, the school’s chaplain.",
+      "of": "db89da1b",
+      "at": [
+        "southlake-christian:parents.entries[0].muted"
+      ],
+      "t": "للتواصل: Jason Piteo، قسّيس/ة المدرسة."
+    },
+    {
+      "text": "Prayer Walk",
+      "of": "80d72107",
+      "at": [
+        "southlake-christian:parents.entries[1].title"
+      ],
+      "t": "مسيرة صلاة"
+    },
+    {
+      "text": "One morning in November 2026 at the Wilcox Building, open to families.",
+      "of": "c44edcd1",
+      "at": [
+        "southlake-christian:parents.entries[1].text"
+      ],
+      "t": "في صباح أحد أيام نوفمبر 2026 في Wilcox Building، وهي مفتوحة أمام الأسر."
+    },
+    {
+      "text": "Parents are invited to attend the weekly Lower School chapel on Wednesday mornings.",
+      "of": "144f3c68",
+      "at": [
+        "southlake-christian:parents.entries[2].text"
+      ],
+      "t": "أولياء الأمور مدعوّون إلى حضور الاجتماع الروحي الأسبوعي في Lower School صباح أيام الأربعاء."
+    },
+    {
+      "text": "Parent Teacher Fellowship (PTF)",
+      "of": "7f81cca1",
+      "at": [
+        "southlake-christian:parents.entries[3].title"
+      ],
+      "t": "Parent Teacher Fellowship (PTF)، رابطة أولياء الأمور والمعلّمين"
+    },
+    {
+      "text": "The parent group runs events, organizes volunteers and leads staff appreciation.",
+      "of": "ec310f52",
+      "at": [
+        "southlake-christian:parents.entries[3].text"
+      ],
+      "t": "تدير رابطة أولياء الأمور الفعاليات، وتنظّم المتطوعين، وتقود مبادرات تقدير الموظفين."
+    },
+    {
+      "text": "Its page describes no Bible study or prayer group.",
+      "of": "36f191f5",
+      "at": [
+        "southlake-christian:parents.entries[3].muted"
+      ],
+      "t": "ولا تصف صفحتها أي دراسة للكتاب المقدّس أو مجموعة صلاة."
+    },
+    {
+      "text": "A request to pray.",
+      "of": "ca238f70",
+      "at": [
+        "southlake-christian:parents.note.strong"
+      ],
+      "t": "دعوة إلى الصلاة."
+    },
+    {
+      "text": "In the handbook, the Head of School asks families to engage in faithful prayer for the students and for one another.",
+      "of": "b58a4ffb",
+      "at": [
+        "southlake-christian:parents.note.text"
+      ],
+      "t": "في دليل المدرسة، يطلب مدير/ة المدرسة من الأسر المواظبة بأمانة على الصلاة من أجل الطلاب ومن أجل بعضهم بعضًا."
+    },
+    {
+      "text": "The school’s pages list no mothers’ group and no parent Bible study.",
+      "of": "7e00d64c",
+      "at": [
+        "southlake-christian:parents.note.muted"
+      ],
+      "t": "لا تذكر صفحات المدرسة أي مجموعة للأمهات ولا أي دراسة للكتاب المقدّس لأولياء الأمور."
+    },
+    {
+      "text": "What day is Middle School chapel? What time is chapel in each division, and where does each one meet?",
+      "of": "dd8144bd",
+      "at": [
+        "southlake-christian:ask.questions[0]"
+      ],
+      "t": "في أي يوم يُعقد الاجتماع الروحي في Middle School؟ وفي أي ساعة يُعقد الاجتماع الروحي في كل قسم، وأين يُعقد كل منها؟"
+    },
+    {
+      "text": "Do fifth and sixth graders go to chapel with the Lower School or with the Middle School?",
+      "of": "93c3847c",
+      "at": [
+        "southlake-christian:ask.questions[1]"
+      ],
+      "t": "هل يحضر طلاب الصفين الخامس والسادس الاجتماع الروحي مع Lower School أم مع Middle School؟"
+    },
+    {
+      "text": "What is this year’s chapel theme?",
+      "of": "6ba38a77",
+      "at": [
+        "southlake-christian:ask.questions[2]"
+      ],
+      "t": "ما موضوع الاجتماع الروحي لهذه السنة؟"
+    },
+    {
+      "text": "Is chapel required, and may a family opt a child out of chapel or Bible class?",
+      "of": "1782c570",
+      "at": [
+        "southlake-christian:ask.questions[3]"
+      ],
+      "t": "هل الاجتماع الروحي مطلوب، وهل يمكن للأسرة إعفاء طفلها من الاجتماع الروحي أو من مادة الكتاب المقدّس؟"
+    },
+    {
+      "text": "Does a parent need to be a Christian, or attend a church, for a child to be admitted?",
+      "of": "fa66d981",
+      "at": [
+        "southlake-christian:ask.questions[4]"
+      ],
+      "t": "هل يلزم أن يكون وليّ الأمر مسيحيًّا، أو أن يرتاد كنيسة، ليُقبل الطفل؟"
+    },
+    {
+      "text": "Does the application or the enrollment contract ask for a pastor’s reference or a signed statement of faith?",
+      "of": "0a604d13",
+      "at": [
+        "southlake-christian:ask.questions[5]"
+      ],
+      "t": "هل يطلب نموذج التقديم أو عقد التسجيل توصية من راعي الكنيسة أو بيان إيمان موقَّعًا؟"
+    },
+    {
+      "text": "Which Bible courses must a student who joins in high school take, and which Bible translation do classes use?",
+      "of": "60b8c446",
+      "at": [
+        "southlake-christian:ask.questions[6]"
+      ],
+      "t": "أي مقرّرات الكتاب المقدّس يجب أن يدرسها طالب يلتحق في المرحلة الثانوية، وأي ترجمة للكتاب المقدّس تُستخدم في الصفوف؟"
+    },
+    {
+      "text": "Is Windy Gap required, and does tuition cover it?",
+      "of": "1b9ab73e",
+      "at": [
+        "southlake-christian:ask.questions[7]"
+      ],
+      "t": "هل Windy Gap مطلوبة، وهل تغطّيها الرسوم الدراسية؟"
+    },
+    {
+      "text": "Do fifth and sixth graders go to Windy Gap? One page says Middle and Upper School students go, and the New Family Guide gives grades 5 and 6 their own days.",
+      "of": "69f54a0d",
+      "at": [
+        "southlake-christian:ask.questions[8]"
+      ],
+      "t": "هل يذهب طلاب الصفين الخامس والسادس إلى Windy Gap؟ تقول إحدى الصفحات إن طلاب Middle School وUpper School يذهبون، ويذكر دليل الأسر الجديدة للصفين 5 و6 أيامًا خاصة بهما."
+    },
+    {
+      "text": "Are there small groups or Bible studies for Lower and Middle School students?",
+      "of": "1b96dc7b",
+      "at": [
+        "southlake-christian:ask.questions[9]"
+      ],
+      "t": "هل توجد مجموعات صغيرة أو دراسات في الكتاب المقدّس لطلاب Lower School وMiddle School؟"
+    },
+    {
+      "text": "Is the senior mission trip to Puerto Rico required?",
+      "of": "ad9e8bb6",
+      "at": [
+        "southlake-christian:ask.questions[10]"
+      ],
+      "t": "هل الرحلة الإرسالية لطلاب السنة الأخيرة إلى بورتوريكو مطلوبة؟"
+    },
+    {
+      "text": "What do juniors do during Learn and Serve Week?",
+      "of": "0a0908ad",
+      "at": [
+        "southlake-christian:ask.questions[11]"
+      ],
+      "t": "ماذا يفعل طلاب السنة الثالثة خلال Learn and Serve Week؟"
+    },
+    {
+      "text": "Do sophomores still take a mission trip to Appalachia? The 2025-26 school profile lists one, and the New Family Guide describes sophomores serving with local organizations.",
+      "of": "7b5fa543",
+      "at": [
+        "southlake-christian:ask.questions[12]"
+      ],
+      "t": "هل ما زال طلاب السنة الثانية يذهبون في رحلة إرسالية إلى Appalachia؟ يذكر الملف التعريفي للمدرسة لعام 2025-26 رحلة كهذه، ويصف دليل الأسر الجديدة طلاب السنة الثانية وهم يخدمون مع منظمات محلية."
+    },
+    {
+      "text": "What role does SouthLake Presbyterian Church play in the school today? Does it name trustees or share a campus with the school, and do its members get a tuition discount?",
+      "of": "9ce2dc48",
+      "at": [
+        "southlake-christian:ask.questions[13]"
+      ],
+      "t": "ما الدور الذي تؤدّيه SouthLake Presbyterian Church في المدرسة اليوم؟ وهل تعيّن أمناء أو تتشارك حرمًا مع المدرسة، وهل يحصل أعضاؤها على خصم على الرسوم الدراسية؟"
+    },
+    {
+      "text": "Which church does the pastor on the 2026–27 Board of Trustees serve?",
+      "of": "20224796",
+      "at": [
+        "southlake-christian:ask.questions[14]"
+      ],
+      "t": "في أي كنيسة يخدم راعي الكنيسة العضو في مجلس الأمناء لعام 2026–27؟"
+    },
+    {
+      "text": "Who leads spiritual life for the whole school? The directory lists a Director of Student Life, and the Upper School page calls the same person the Spiritual Life Director.",
+      "of": "6f9da5f9",
+      "at": [
+        "southlake-christian:ask.questions[15]"
+      ],
+      "t": "من يقود الحياة الروحية في المدرسة كلها؟ يذكر دليل الموظفين مدير/ة الحياة الطلابية، وتسمّي صفحة Upper School الشخص نفسه مدير/ة الحياة الروحية."
+    },
+    {
+      "text": "The mission statement and the statement of faith read a little differently on the website and in the handbook. Which wording is current?",
+      "of": "a4ab2465",
+      "at": [
+        "southlake-christian:ask.questions[16]"
+      ],
+      "t": "تختلف صياغة بيان الرسالة وبيان الإيمان قليلًا بين الموقع الإلكتروني ودليل المدرسة. فأي صياغة هي المعتمدة حاليًّا؟"
+    },
+    {
+      "text": "Is the Worship Band on the music page the same group as the Chapel Band course?",
+      "of": "41653e84",
+      "at": [
+        "southlake-christian:ask.questions[17]"
+      ],
+      "t": "هل Worship Band المذكورة في صفحة الموسيقى هي المجموعة نفسها في مقرّر Chapel Band؟"
+    },
+    {
+      "text": "Is there a prayer group or Bible study for mothers, or for all parents?",
+      "of": "4f2c62ea",
+      "at": [
+        "southlake-christian:ask.questions[18]"
+      ],
+      "t": "هل توجد مجموعة صلاة أو دراسة للكتاب المقدّس للأمهات، أو لجميع أولياء الأمور؟"
+    },
+    {
+      "text": "December 27, 2026",
+      "of": "31e9a27f",
+      "at": [
+        "southlake-christian:ask.asOf"
+      ],
+      "t": "27 ديسمبر 2026"
+    },
+    {
       "text": "Trinity Episcopal School says it welcomes all to its community. Every grade has Faith Studies each week, and the whole school meets for chapel on Fridays.",
       "of": "b575f8b3",
       "at": [
@@ -8210,14 +9695,6 @@
         "trinity-episcopal:families.groups[1].rows[1].detail"
       ],
       "t": "تجتمع المدرسة كلها في الاجتماع الروحي لمرحلة K-8 أيام الجمعة."
-    },
-    {
-      "text": "Opting out",
-      "of": "1f951b06",
-      "at": [
-        "trinity-episcopal:families.groups[1].rows[2].label"
-      ],
-      "t": "الإعفاء من المشاركة"
     },
     {
       "text": "The public pages do not say whether a family may opt a child out of chapel or Faith Studies.",

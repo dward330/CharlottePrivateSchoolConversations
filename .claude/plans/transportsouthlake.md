@@ -86,6 +86,8 @@ A new card, icon, layout or component; the Compare rows; other schools; a deploy
   the first question.
 - **Route names use a slash where the school's page has a pipe,** as the research record's table does.
 - **Review:** pass 1, 15 findings; pass 2, 2 (both in documents, no card text); pass 3, none. All fixed.
+- **Phase 2:** 116 distinct strings in nine locales, notes in `src/data/overlays/NOTES.md`. Each bus route keeps its English name, with the color
+  beside it.
 
 ## Verification
 

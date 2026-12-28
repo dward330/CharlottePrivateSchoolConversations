@@ -30,7 +30,7 @@ export const southlakeChristian: ClubsProgram = {
     headline:
       'Service here runs through three student groups, and each one sets its own service-hour rule.',
     subhead:
-      'Student Mission Fellowship leads the school’s giving drives. Sophomores and seniors also go on mission trips.',
+      'Student Mission Fellowship leads the school’s giving drives. Seniors also go on a mission trip.',
     programs: [
       {
         value: '5 hrs',

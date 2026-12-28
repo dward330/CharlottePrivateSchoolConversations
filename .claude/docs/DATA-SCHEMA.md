@@ -7,7 +7,7 @@
 Every level and category of school data this app presents, derived from the code that
 defines it. This is the answer to "what do we hold on a school, and where does it live?"
 
-**14 schools × 16 research areas**, 652 ingested research documents.
+**14 schools × 16 research areas**, 654 ingested research documents.
 
 This file is **generated**. Adding a research area, a card, or a Compare row updates it
 on the next `npm run schema`; `npm run check:schema` fails the build if it has drifted,
@@ -63,7 +63,7 @@ exists yet and **the section does not render at all** for that school.
 | Course Offerings | `course-offerings` | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 4 | 2 | 1 | 3 | 4 | 1 | 2 |
 | Global Exposure | `international-travel` | 2 | — | — | 2 | 2 | 2 | — | — | 2 | — | — | 7 | — | — |
 | Learning Support & Student Services | `learning-support` | 2 | — | 2 | — | 2 | — | — | — | 2 | — | 1 | 2 | 1 | — |
-| Faith & Spiritual Life | `faith-spiritual-life` | — | 2 | 2 | 2 | — | — | — | 2 | — | — | 2 | — | — | 2 |
+| Faith & Spiritual Life | `faith-spiritual-life` | — | 2 | 2 | 2 | — | — | — | 2 | — | — | 2 | — | 2 | 2 |
 | Student Clubs | `student-clubs` | 11 | 2 | 2 | 10 | 12 | 9 | 3 | 6 | 11 | 2 | 1 | 10 | 1 | 4 |
 | The Arts | `the-arts` | 9 | 2 | 1 | 9 | 9 | 7 | 2 | 8 | 7 | 1 | 3 | 8 | 1 | 2 |
 | Sports | `sports` | 19 | 6 | 6 | 20 | 20 | 20 | 2 | 19 | 21 | 5 | 6 | 22 | 5 | 2 |
@@ -120,7 +120,7 @@ research dossier folds in behind a structured card.
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `redesign-research` | Faith & Spiritual Life Research (2026) | 6/14 | 2 |
+| `redesign-research` | Faith & Spiritual Life Research (2026) | 7/14 | 2 |
 
 ### Student Clubs `student-clubs`
 
@@ -1307,7 +1307,7 @@ spoke in chapel is "an Upper School student leader". `staff.people[].email` come
 only from the school's own directory. Trip prices and exact travel dates stay out
 (season and year only), and a dated or third-hand document is a lead, never a fact.
 
-**Schools with data:** 6/14 — absent: `cannon`, `charlotte-country-day`, `charlotte-latin`, `charlotte-prep`, `davidson-day`, `gaston-day`, `providence-day`, `southlake-christian`
+**Schools with data:** 7/14 — absent: `cannon`, `charlotte-country-day`, `charlotte-latin`, `charlotte-prep`, `davidson-day`, `gaston-day`, `providence-day`
 
 <details><summary>Types defined in <code>faithLife.ts</code> (20)</summary>
 
@@ -2618,17 +2618,17 @@ the brand flag; `check:tuition` holds both flags to the school's tuition bands.
 
 | Row key | Label | Coverage | Flags |
 |---|---|--:|---|
-| `faith-tradition` | Church tradition | 6/14 | – Q C sub |
-| `faith-family-faith` | A family’s faith at admission | 6/14 | – Q C sub |
-| `faith-pastor-reference` | Pastor’s reference to apply | 6/14 | – Q C sub |
-| `faith-staff-faith` | Teachers must share the faith | 6/14 | – Q C sub |
-| `faith-worship-required` | Is chapel or Mass required? | 6/14 | – Q C sub |
-| `faith-worship` | Chapel or Mass | 6/14 | – Q C sub |
-| `faith-classes` | Bible or theology class | 6/14 | – Q C sub |
-| `faith-retreats` | Retreats | 6/14 | – Q C sub |
-| `faith-service-hours` | Service hours required | 6/14 | – Q C sub |
-| `faith-mission-trips` | Mission trips | 6/14 | – Q C sub |
-| `faith-church-members` | For members of the school’s church | 6/14 | – Q C sub |
+| `faith-tradition` | Church tradition | 7/14 | – Q C sub |
+| `faith-family-faith` | A family’s faith at admission | 7/14 | – Q C sub |
+| `faith-pastor-reference` | Pastor’s reference to apply | 7/14 | – Q C sub |
+| `faith-staff-faith` | Teachers must share the faith | 7/14 | – Q C sub |
+| `faith-worship-required` | Is chapel or Mass required? | 7/14 | – Q C sub |
+| `faith-worship` | Chapel or Mass | 7/14 | – Q C sub |
+| `faith-classes` | Bible or theology class | 7/14 | – Q C sub |
+| `faith-retreats` | Retreats | 7/14 | – Q C sub |
+| `faith-service-hours` | Service hours required | 7/14 | – Q C sub |
+| `faith-mission-trips` | Mission trips | 7/14 | – Q C sub |
+| `faith-church-members` | For members of the school’s church | 7/14 | – Q C sub |
 
 ### Student Clubs `student-clubs`
 
@@ -3167,7 +3167,7 @@ date of the merge commit on `main` (day 1), and disappears in the visitor's brow
 from 00:00 UTC on day 31 with no redeploy. The pre-render and the design capture
 suppress every flag, so no static page or design file carries one.
 
-Entries today: 53. `npm run check:newcontent` (in the build) fails on a bad
+Entries today: 54. `npm run check:newcontent` (in the build) fails on a bad
 date, an unknown school, an area the school does not hold, a card key that is not
 that area's, a Compare cell that does not exist, or a duplicate; it lists expired
 entries as safe to delete and suggests school, area and Compare-cell entries for
@@ -3195,6 +3195,7 @@ additions that have none (never a card entry: add those by hand).
 | area | `charlotte-catholic` | `faith-spiritual-life` | — | 2026-11-30 |
 | area | `trinity-episcopal` | `faith-spiritual-life` | — | 2026-11-30 |
 | compare | — | `faith-spiritual-life` | — | 2026-12-01 |
+| area | `southlake-christian` | `faith-spiritual-life` | — | 2026-12-28 |
 | area | `providence-day` | `learning-support` | — | 2026-12-08 |
 | compare | — | `learning-support` | — | 2026-12-08 |
 | area | `charlotte-country-day` | `school-at-a-glance` | — | 2026-12-14 |
