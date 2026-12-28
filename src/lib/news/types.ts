@@ -52,6 +52,11 @@ export type NewsSource = {
   indexUrl: string
   /** Shown in the section header and the loading status line. */
   domain: string
+  /** True only when the board carries athletics stories and nothing else
+      because the school publishes no general news. It swaps the two labels that
+      say "News & Media" for athletics ones. SouthLake Christian is the only
+      one (user, 2026-12-27); a rare case, never a default. */
+  athleticsOnly?: boolean
   parse: (html: string, boardUrl: string) => NewsItem[]
   /** Optional second pass: pull a preview sentence from one article page.
       Boards that carry their own summary do not need this. */

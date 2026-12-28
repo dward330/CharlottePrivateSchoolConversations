@@ -275,7 +275,9 @@ export const NEWS_SOURCES: Record<string, NewsSource> = {
   'southlake-christian': {
     // USER-CHOSEN 2026-12-27: "For news we can use their athletic news section
     // for now". So this is an ATHLETICS board, not a whole-school feed. The page
-    // serves as both the parse target and the "All news & media" destination.
+    // serves as both the parse target and the "All athletics news" destination.
+    // `athleticsOnly` swaps the two labels that say "News & Media" (user,
+    // 2026-12-27, this school only: it publishes no general news board).
     //
     // A Finalsite board whose posts open in a pop-up: every link is `href="#"`,
     // so the parser builds each story's address from `data-slug`. See TRAP 1 in
@@ -290,6 +292,7 @@ export const NEWS_SOURCES: Record<string, NewsSource> = {
       'https://www.southlakechristian.org/fs/elements/9687?start_row=10',
     ],
     domain: 'southlakechristian.org',
+    athleticsOnly: true,
     parse: southlakeChristian.parse,
     // Needed: a board post is a photo, a title and a date, with no summary.
     preview: southlakeChristian.preview,
