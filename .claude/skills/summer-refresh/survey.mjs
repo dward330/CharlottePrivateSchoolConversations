@@ -132,6 +132,9 @@ async function main() {
     console.log(`  Cost Planner  ${cp ? `yes · ${cp.tiers.length} tiers · ${cp.addons.length} add-ons · years ${years(cp.headline, cp.subhead).join(', ') || '—'}` : '—'}`)
     console.log(`  Builder       ${sb ? `yes · season.year ${sb.season?.year ?? '?'} · ${sb.season?.sessions?.length ?? '?'} sessions · basis ${sb.basis ?? 'grade'}` : '—'}`)
 
+    const lacking = [!cat && 'Camp Catalog', !cp && 'Cost Planner', !sb && 'Schedule Builder'].filter(Boolean)
+    console.log(`  Missing cards ${lacking.join(', ') || 'none'}`)
+
     const note = SUMMER_CATALOG_NOTES[slug]
     const missing = matrix.missingOverrides.filter((m) => m.slug === slug)
     const unmapped = matrix.unmapped.filter((u) => u.slug === slug)
