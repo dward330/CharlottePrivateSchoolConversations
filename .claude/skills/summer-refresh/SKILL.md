@@ -277,15 +277,40 @@ Offer these options, with their consequences written out:
 Option 3's shape check is for builder schools. For a school without the builder, Step 4b asks
 whether to assess it.
 
+## Step 4a — Can a missing card be built now?
+
+**Every refresh asks this, whatever else it finds** (user, 2026-12-27). The survey's "Missing cards"
+line names what the school lacks. A card was usually left out because the school had not published
+something, so check whether it has now:
+
+| Missing | It can be built when the live pages publish |
+|---|---|
+| **Camp Catalog** | camps that count, by *Build mode* B5's rule and bar |
+| **Cost Planner** | at least one weekly (or per-session) price and the number of weeks. **Open one camp's own registration page before deciding**: prices are often only there |
+| **Schedule Builder** | Step 4b decides |
+
+- **Read why it was left out first**, in the record's NOT PUBLISHED list and the school's plans, and
+  check that exact gap.
+- **The new card is on the same season as the others.** If the user chose "Wait" in Step 4, a price
+  from the next season cannot fill a Cost Planner beside this season's Catalog.
+- **It can be built:** say what it would hold, with counts, and ask **"Add it (Recommended)"** or
+  **"Leave it out"**, in the same call as Step 4b's question when both apply. An added Cost Planner
+  makes the school eligible for Step 4b.
+- **It still cannot:** no question. The report says what is missing, and the record gets a dated line
+  under `## Method`, so the next run checks that gap first.
+
+An added card is data on a card the app already has, so it needs no design step. Its figures follow
+Step 6 item 2, and Step 9 says how it is flagged.
+
 ## Step 4b — The builder question
 
-**When it applies.** The school has a `catalog` and a `costPlanner` but no `scheduleBuilder`
-(the survey says which). The season the cards will show after this run must be one the builder
+**When it applies.** The school has a `catalog` and a `costPlanner`, or gets the missing one in
+Step 4a, but no `scheduleBuilder` (the survey says which). The season the cards will show after this run must be one the builder
 may be built on: the coming summer, or the newest season published up to two summers back, the
 rule both skills share. So it is **not offered when the user chose "Wait"** in Step 4 while the
 next season is posted: `/summer-schedule-builder` never builds on a past season once the coming
-one is posted. The report says the builder can be assessed when the roll happens. A school with
-no Cost Planner never reaches this step.
+one is posted. The report says the builder can be assessed when the roll happens. A school
+still without a Cost Planner after Step 4a never reaches this step.
 
 **Ask, never assume.** One `AskUserQuestion`, asked once, here: **"Assess the Schedule Builder
 too (Recommended)"** or **"Skip the builder"**. It is asked whatever Step 5 later finds: a
@@ -348,7 +373,8 @@ each fact:
 | **DISAGREEING** | two of the school's own pages state it two ways. Both recorded, never resolved |
 
 **With no differences**, say so in one line ("No differences: <School>'s summer data matches
-its live pages as of <date>.") and stop, unless Step 4b's answer was "Assess". Then score the
+its live pages as of <date>.") and stop, unless Step 4a adds a card or Step 4b's answer was
+"Assess". An added card is planned even when nothing else changed. For "Assess", score the
 builder first, as below. A NO-GO or "Leave it out" ends the run, with the assessment recorded
 (Step 8). An included GO plans the builder alone. When the run ends with no plan, the report
 names the uncommitted record (Step 8).
@@ -506,12 +532,15 @@ Print the report, in this order:
 4. **The dropped-fact calls and the DISAGREEING pairs**, with both URLs.
 5. **What moves on Compare**: the four cells, the row notes and the category cells.
 6. **New material with no field**, with URLs and no action.
-7. **The builder assessment**, when Step 4b ran: the counts, each shape row, the verdict and
+7. **The missing cards** (Step 4a): each one added, left out by the user, or still not possible and
+   why.
+8. **The builder assessment**, when Step 4b ran: the counts, each shape row, the verdict and
    the user's call.
 
-**With no differences, one line and stop** (Step 5), unless Step 4b included the builder: then
+**With no differences, one line and stop** (Step 5), unless Step 4a added a card, which is then the
+plan, or Step 4b included the builder: then
 the plan below is builder-only, named `<slug>schedulebuilder`. When Step 4b ran and the builder
-was a NO-GO or left out, the one line also gives the builder verdict (item 7) and the path of
+was a NO-GO or left out, the one line also gives the builder verdict (item 8) and the path of
 the uncommitted record (Step 8).
 
 Otherwise invoke `/plan` with the name `<short slug>summerrefresh` (for example
@@ -528,8 +557,9 @@ standing lines.
 - **Generate the catalog rows by a scratchpad script from the record's table**, then review
   them by hand against the record before pasting. Never type rows by hand.
 - **No NEW flag** for a refresh: it changes data on existing cards (`check:newcontent`
-  confirms). The one exception is an included builder, a new card for the school: its
-  `{ kind: 'card', …, card: 'scheduleBuilder' }` entry goes in `src/data/newContent.ts`.
+  confirms). The one exception is a card the school did not have (Step 4a or 4b): its
+  `{ kind: 'card', …, card: 'costPlanner' }` (or `'catalog'`, `'scheduleBuilder'`) entry goes in
+  `src/data/newContent.ts`, and the card's row in `.claude/docs/design-sync.md` counts the school.
 - **An included builder** (Step 4b) adds `/summer-schedule-builder` Step 7 items 2–10 to
   Phase 1, by reference: every row's builder fields, `scheduleBuilder`, the add-on ids the
   builder reads, the NEW flag, `audit:summerbuilder`, any engine change with its design step,
@@ -709,8 +739,8 @@ monthly from December to April**, when schools post their next summer.
    **Include the schools with no Summer section** (the survey lists them): a school that starts
    posting camps is found here or nowhere.
 3. Print one row per school: **on current season** · **next season posted** · **pages
-   moved** · **no summer page found** · **no section yet, camps now posted**, with the URL read.
-   The last one is due a build-mode run.
+   moved** · **no summer page found** · **no section yet, camps now posted** · **prices now posted,
+   no Cost Planner yet**, with the URL read. The last two are due a full run.
 4. Write one record, `source-material/summer-programs/_shared/All Schools - Summer Programs -
    Season Check <YYYY-MM>.md`, with the table, the pages read and the date.
 5. End by naming the schools due a full run, and how many are already on the next season.
@@ -726,7 +756,7 @@ It asks nothing and plans nothing. It does not check every cited URL: `/site-rec
   season, which then rolls it like any other (and the `'archive'` note goes).
 - **Charlotte Catholic's sports-only slate** (`'sportsOnly'`): four camps, no Cost Planner.
   A refresh keeps it sports-only unless the school's pages add other camps, and the note
-  stays while they do not.
+  stays while they do not. Step 4a still checks for a Cost Planner.
 - **Trinity Episcopal and Charlotte Prep are K–8 Compare columns for summer**
   (`COMPARE_K8_TOPICS` in `src/lib/manifest.ts`), so their four cells and category cells move
   like any high school's.
