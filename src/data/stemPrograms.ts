@@ -27,7 +27,7 @@ export const STEM_PROGRAMS: Record<string, StemProgram> = {
   'carmel-christian': { robotics: false, clubs: 0, courses: 5, asOf: '2026-12-29' },
   'charlotte-catholic': { robotics: true, clubs: 5, courses: 11, asOf: '2026-12-29' },
   'charlotte-christian': { robotics: true, clubs: 1, courses: 10, asOf: '2026-12-29' },
-  'charlotte-country-day': { robotics: false, clubs: 2, courses: 19, asOf: '2026-12-29' },
+  'charlotte-country-day': { robotics: true, clubs: 3, courses: 19, asOf: '2026-12-29' },
   'charlotte-latin': { robotics: true, clubs: 2, courses: 11, asOf: '2026-12-29' },
   'charlotte-prep': { robotics: false, clubs: 0, courses: null, asOf: '2026-12-29' },
   'covenant-day': { robotics: true, clubs: 1, courses: 7, asOf: '2026-12-29' },

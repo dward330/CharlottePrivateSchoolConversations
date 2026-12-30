@@ -168,7 +168,7 @@ function OpenList({ words, list, state, ordered }: { words: StartWords; list: Re
         ? [w('list.tuition.title'), w(`list.tuition.how.${grade ?? 'any'}`), w('list.tuition.compare')]
         : id === 'near'
           ? [w('list.near.title'), w(ordered ? 'list.near.howFit' : 'list.near.howName', { area: w(`q.area.opt.${area}`) }), '']
-          : [w(`topic.${id satisfies TopicId}.list`), w(`topic.${id}.how`), w('list.compareTopic')]
+          : [w(`topic.${id satisfies TopicId}.list`), w(id === 'aftercare' && !grade ? 'topic.aftercare.howAny' : `topic.${id}.how`), w('list.compareTopic')]
   const href = compareHref(list)
   return (
     <>

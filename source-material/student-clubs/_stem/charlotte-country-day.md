@@ -3,18 +3,19 @@
 **Provenance.** Read 2026-12-29 by Claude (`/implement startherewizard`) from the school's own pages, in Claude in Chrome. Feeds `src/data/stemPrograms.ts`, which only the Start Here wizard uses. No student is named here.
 
 - Read date: 2026-12-29
-- Robotics team or club: no
-- STEM clubs counted: 2
+- Robotics team or club: yes
+- STEM clubs counted: 3
 - STEM courses counted: 19
 
 ## Robotics
 
-No robotics team or club on the school's current pages or on its 2026-27 Middle School club list.
+An Upper School robotics program, which the app's club list for the school also shows. The only school source found is one student profile from October 2022. It is not on the current pages or on the 2026-27 Middle School club list. The user chose on 2026-12-29 to count it, so the wizard and the school page agree.
 
 ## STEM clubs counted
 
 1. **Science Olympiad** — Grades 5-8 on the 2026-27 Middle School Clubs List. <https://resources.finalsite.net/images/v1789392659/charlottecds/eoczumwae3emn5dzpvzc/2026-2027ClubListUpdated.pdf>
 2. **Math Counts** — Grades 7-8 on the 2026-27 Middle School Clubs List. <https://resources.finalsite.net/images/v1789392659/charlottecds/eoczumwae3emn5dzpvzc/2026-2027ClubListUpdated.pdf>
+3. **Robotics** — Upper School, from an October 2022 student profile on the school's site. The page address names a student, so it is not written here.
 
 ## STEM courses counted
 
@@ -42,7 +43,6 @@ Source: Upper School curriculum pages: mathematics, sciences, technology and com
 
 ## Seen and not counted
 
-- Robotics (Upper School): the only school source is one student profile from October 2022
 - After-school coding and robotics classes (sign-up enrichment)
 - Water Quality Club and Garden Club (environmental)
 - Odyssey of the Mind (creative problem solving)

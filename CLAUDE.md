@@ -558,7 +558,10 @@ build) holds the rules below, and that every school can appear on a list.
 **It holds no research of its own except the STEM counts** (`src/data/stemPrograms.ts`, counted from
 `source-material/student-clubs/_stem/`). Everything else is read from data the app already shows, so
 a figure is fixed at its source, never here. **A cell it cannot read fails the build** rather than
-counting as zero. A new school owes it five facts, listed under *Start Here wizard* in
+counting as zero. **A Compare cell's note counts as part of the cell**: care by the child's age, whose
+share the aid figure is, and what a college or camp count covers are typed in
+`src/data/startDetails.ts`, and `check:wizard` compares each with its card (its first review found
+five such limits dropped). A new school owes it the facts listed under *Start Here wizard* in
 `DATA-SCHEMA.md`.
 
 Seven rules travel with it. **Answers live only in the URL hash**: never in the query string, storage,
@@ -567,8 +570,9 @@ tuition limit are must-haves**; everything else, area included, only moves a sch
 **Fit is a word and a five-step meter, never a percent.** **A fact we do not hold scores nothing and
 shows a dashed gap chip**, never "does not offer". **Every school left out is named with its
 reason.** **It never calls a school best**: the lists are a place to start, and the closing note says
-so. **A price rule never hides a cheaper way in**: a school whose kindergarten price fits the limit, or
-whose Catholic-parish price does, stays on the list with a note.
+so. **A price rule never hides a cheaper way in**: a school whose kindergarten, half-day or
+Catholic-parish price fits the limit stays on the list with a note, and so does one whose grade 5 price
+does not.
 
 **It is the one place that pushes history.** Each question is a `quietPushUrl()` entry, so the phone's
 Back goes back one question; everything else still uses `quietReplaceUrl()`. Only a start and a finish

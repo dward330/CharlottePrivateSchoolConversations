@@ -119,7 +119,7 @@ export const charlotteCatholic: SchoolGlanceProgram = {
     },
   ],
 
-  numbers: { students: 1270, perTeacher: 14 },
+  numbers: { students: 1270, perTeacher: 14, ratioOf: 'faculty' },
 
   size: {
     headline:

@@ -1487,7 +1487,7 @@
       },
       "aid": {
         "title": "Do you plan to apply for financial aid?",
-        "help": "Some schools say what share of their students receive aid.",
+        "help": "Some schools say what share of their students or families receive aid.",
         "opt": {
           "yes": "Yes",
           "maybe": "Maybe",
@@ -1534,12 +1534,12 @@
       "classes": {
         "short": "Small classes",
         "list": "Fewest students per teacher",
-        "how": "Ordered by students per teacher, fewest first, as each school reports it."
+        "how": "Ordered by students per teacher, fewest first, as each school reports it. Some schools count all faculty, not only teachers."
       },
       "college": {
         "short": "Top-ranked colleges",
         "list": "Strongest college results",
-        "how": "Ordered by how many of the top 75 national universities and the 17 “Ivy Plus” colleges are on each school’s acceptance list. “Ivy Plus” is the eight Ivy League schools and nine others, such as Stanford, MIT and Duke."
+        "how": "Ordered by how many of the top 75 national universities and the 17 “Ivy Plus” colleges are on each school’s acceptance list. “Ivy Plus” is the eight Ivy League schools and nine others, such as Stanford, MIT and Duke. A school that lists only where its graduates enrolled will show fewer colleges."
       },
       "advanced": {
         "short": "Advanced classes",
@@ -1569,7 +1569,7 @@
       "clubs": {
         "short": "Clubs",
         "list": "Most clubs",
-        "how": "Ordered by the number of student clubs and organizations each school lists. Schools count clubs in different ways."
+        "how": "Ordered by the number of clubs each school lists. High schools count Upper School clubs, and K–8 schools count every grade."
       },
       "travel": {
         "short": "Trips abroad",
@@ -1584,22 +1584,23 @@
       "aftercare": {
         "short": "After-school care",
         "list": "Latest after-school pickup",
-        "how": "Ordered by the latest pickup time for after-school care."
+        "how": "Ordered by how late after-school care runs for your child’s age, and how many of those grades it covers.",
+        "howAny": "Ordered by how late Lower School after-school care runs."
       },
       "summer": {
         "short": "Summer camps",
-        "list": "Most summer camps",
-        "how": "Ordered by the number of camps in each school’s summer catalog. Schools count camps in different ways."
+        "list": "Most summer camp listings",
+        "how": "Ordered by the number of camp listings in each school’s summer catalog. A camp that runs for several weeks is often listed once for each week."
       },
       "bus": {
         "short": "School bus",
-        "list": "Schools with bus routes",
-        "how": "Schools whose bus routes or pickup areas are in our Transportation research."
+        "list": "Schools with a bus",
+        "how": "Schools whose bus routes or pickup areas are in our research, then any other school that lists a bus in its fees."
       },
       "aid": {
         "short": "Financial aid",
-        "list": "Most students on aid",
-        "how": "Ordered by the share of students who receive aid, where the school publishes it."
+        "list": "Largest share on aid",
+        "how": "Ordered by the share of students or families who receive aid, where the school publishes it."
       }
     },
     "results": {
@@ -1630,7 +1631,7 @@
           "lower": "Ordered by listed Lower School tuition, before any financial aid. The youngest grades often cost less.",
           "middle": "Ordered by listed Middle School tuition, before any financial aid.",
           "upper": "Ordered by listed Upper School tuition, before any financial aid.",
-          "any": "Ordered by the lowest listed tuition for any grade, before any financial aid."
+          "any": "Ordered by the lowest listed full-day tuition for any grade, before any financial aid."
         }
       },
       "near": {
@@ -1681,12 +1682,14 @@
       "lower": "Lower School tuition: {{amount}} a year",
       "middle": "Middle School tuition: {{amount}} a year",
       "upper": "Upper School tuition: {{amount}} a year",
-      "lowest": "Lowest tuition: {{amount}} a year",
+      "lowest": "Lowest full-day tuition: {{amount}} a year",
       "short": "{{amount}} a year"
     },
     "note": {
       "kindergartenFits": "Kindergarten costs {{amount}} a year. Later Lower School grades cost more than your {{limit}} limit.",
       "parishPrice": "Families of participating Catholic parishes pay {{amount}} a year. Other families pay more than your {{limit}} limit.",
+      "halfDayFits": "Half-day programs start at {{amount}} a year. The full day costs more than your {{limit}} limit.",
+      "grade5Over": "Grade 5 costs {{amount}} a year, which is more than your {{limit}} limit.",
       "lowerPriceForTk": "We have no price for the year before kindergarten, so this is the Lower School price."
     },
     "reason": {
@@ -1698,16 +1701,25 @@
       "overLimit": "Tuition is {{amount}}, above your {{limit}} limit"
     },
     "fact": {
-      "ratio": "Has {{num}} students for each teacher",
-      "top75": "Accepted at {{n}} of the top {{of}} national universities",
-      "ivyPlus": "Accepted at {{n}} of the {{of}} “Ivy Plus” colleges",
+      "ratio": {
+        "teacher": "Has {{num}} students for each teacher",
+        "faculty": "Has {{num}} students for each faculty member",
+        "instructor": "Has {{num}} students for each instructor"
+      },
+      "top75": {
+        "accepted": "Accepted at {{n}} of the top {{of}} national universities",
+        "enrolled": "Graduates enrolled at {{n}} of the top {{of}} national universities"
+      },
+      "ivyPlus": {
+        "accepted": "Accepted at {{n}} of the {{of}} “Ivy Plus” colleges",
+        "enrolled": "Graduates enrolled at {{n}} of the {{of}} “Ivy Plus” colleges"
+      },
       "advancedOne": "Offers {{n}} {{type}} courses",
       "advancedTwo": "Offers {{n1}} {{type1}} and {{n2}} {{type2}} courses",
       "stemCourses_one": "Teaches {{num}} college-level science, math or computer course",
       "stemCourses_other": "Teaches {{num}} college-level science, math and computer courses",
       "stemClubs_one": "Has {{num}} STEM club",
       "stemClubs_other": "Has {{num}} STEM clubs",
-      "stemClubsNone": "No STEM club found on its pages",
       "robotics": "Has a robotics team or club",
       "d1_one": "{{num}} athlete committed to Division I colleges, Classes of 2024 to 2026",
       "d1_other": "{{num}} athletes committed to Division I colleges, Classes of 2024 to 2026",
@@ -1719,15 +1731,28 @@
       "arts_other": "Teaches {{num}} kinds of art, music and theater",
       "clubs_one": "Lists {{num}} club",
       "clubs_other": "Lists {{num}} clubs",
+      "clubsUpper_one": "Lists {{num}} Upper School club",
+      "clubsUpper_other": "Lists {{num}} Upper School clubs",
       "countries_one": "Trips have reached {{num}} country",
       "countries_other": "Trips have reached {{num}} countries",
       "support_one": "Includes {{num}} support service in tuition",
       "support_other": "Includes {{num}} support services in tuition",
-      "pickup": "After-school care until {{time}}",
-      "camps_one": "Lists {{num}} summer camp",
-      "camps_other": "Lists {{num}} summer camps",
-      "bus": "Has school bus routes",
-      "aid": "Gives financial aid to {{num}} of its students",
+      "pickup": {
+        "all": "After-school care until {{time}}",
+        "through": "After-school care until {{time}}, through grade {{grade}}",
+        "then": "After-school care until {{time}} through grade {{grade}}, then until {{later}}",
+        "lowerSchool": "Lower School after-school care until {{time}}"
+      },
+      "camps_one": "Has {{num}} summer camp listing",
+      "camps_other": "Has {{num}} summer camp listings",
+      "bus": {
+        "routes": "Has school bus routes",
+        "from": "Has a bus from its {{place}} campus"
+      },
+      "aid": {
+        "students": "Gives financial aid to {{num}} of its students",
+        "families": "Gives financial aid to {{num}} of its families"
+      },
       "students_one": "Has {{num}} student",
       "students_other": "Has {{num}} students",
       "inCity": "In {{city}}"
@@ -1743,15 +1768,21 @@
       "clubs": "Club list not in our research yet",
       "travel": "Not in our travel research yet",
       "support": "Not in our learning support research yet",
-      "aftercare": "After-school care not in our research yet",
-      "summer": "Summer camps not in our research yet",
-      "bus": "Not in our bus research yet",
-      "aid": "Share of students on aid not published",
+      "aftercare": "No current after-school hours in our research yet",
+      "summer": "No current camp list in our research yet",
+      "bus": "Bus service not in our research yet",
+      "aid": "Share of students or families on aid not published",
       "endsAt8": {
         "college": "Ends at grade 8, so no college results",
         "advanced": "Ends at grade 8, so no AP or IB courses",
         "stem": "Ends at grade 8, so no AP or IB courses",
         "pipeline": "Ends at grade 8, so no college commits"
+      },
+      "notAtAge": {
+        "aftercare": "No after-school care listed for this age"
+      },
+      "noneFound": {
+        "stem": "No STEM club found yet"
       }
     }
   }

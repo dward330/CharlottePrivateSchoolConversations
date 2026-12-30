@@ -761,9 +761,13 @@ The brief must carry, explicitly:
   the new school has all of these. The rules are under *Start Here wizard* in §5 of
   `DATA-SCHEMA.md`:
   - `area` (south, central, north or west) and `gradeSpan` in `src/data/brands.ts`;
-  - `numbers` in its School at a Glance file: total students and students per teacher;
-  - `serves` on its TK and kindergarten tuition bands, and `onlyFor` on a price that only some
-    families pay;
+  - `numbers` in its School at a Glance file: total students and students per teacher, with
+    `ratioOf` when the school counts all faculty or instructors;
+  - `serves` on its TK, kindergarten and (when Lower School ends at grade 4) grade 5 tuition
+    bands, `halfDay` on a half-day program, and `onlyFor` on a price that only some families pay;
+  - a row in `src/data/startDetails.ts`: after-school hours for each age group, and whether the
+    aid share is of families, the college list is where graduates enrolled, or the only camp
+    list is from a past summer;
   - a STEM row in `src/data/stemPrograms.ts`, counted from a record the plan writes at
     `source-material/student-clubs/_stem/<slug>.md`: a robotics team, its STEM clubs, and its
     AP, IB and college-level science, math and computer science courses. The school's own live

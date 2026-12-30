@@ -17,8 +17,12 @@
  *   - every score is from 0 to 1, and no school is both listed and left out;
  *   - every school has a STEM row whose counts equal its record in
  *     source-material/student-clubs/_stem/;
- *   - `numbers` agrees with its School at a Glance cells, `gradeSpan` with the
- *     has* flags, and each `serves` / `onlyFor` marker with its tuition band label;
+ *   - `numbers` agrees with its School at a Glance cells, `ratioOf` included, `gradeSpan`
+ *     with the has* flags, and each `serves` / `onlyFor` / `halfDay` marker with its band label;
+ *   - every row of src/data/startDetails.ts agrees with the card or Compare note it restates:
+ *     care by age with the After School card, whose share the aid figure is, whether a
+ *     college list is of acceptances, a camp list from a past summer, and a bus on a fee list;
+ *   - no list has a school at which nothing was found, and no row lacks its headline;
  *   - the five fill colors clear 4.5:1 against white, read from src/index.css;
  *   - answers survive being written to a link and read back, and a broken link
  *     opens the intro;
@@ -50,6 +54,8 @@ const M = await imp('src/lib/startMatch.ts')
 const U = await imp('src/lib/startUrl.ts')
 const { BRANDS } = await imp('src/data/brands.ts')
 const { STEM_PROGRAMS } = await imp('src/data/stemPrograms.ts')
+const { START_DETAILS } = await imp('src/data/startDetails.ts')
+const { VALUE_METRICS } = await imp('src/data/metricValues.ts')
 const { financialAidReport } = await imp('src/data/financialAidReports.ts')
 
 /** One school's module from a registry folder, or undefined when it has no file. */
@@ -166,6 +172,11 @@ for (const { slug } of manifest.schools) {
     for (const n of claims) {
       if (!printed.includes(n)) fail(`${slug}: ${n} students per teacher is not a ratio on School at a Glance (${ratioText.trim() || 'no ratio cell'})`)
     }
+    // Whose ratio it is: read from the cell's title, or from "N:1 students per …" in its text.
+    const lead = ratios.find((c) => c.value?.startsWith(`${numbers.perTeacherRange?.from ?? numbers.perTeacher}:1`) || /lower school/i.test(c.title))
+    const per = (lead?.title ?? new RegExp(`${numbers.perTeacher}:1 students per (\\w+)`).exec(ratioText)?.[0] ?? '').toLowerCase()
+    const noun = /faculty/.test(per) ? 'faculty' : /instructor/.test(per) ? 'instructor' : /teacher/.test(per) ? 'teacher' : null
+    if (noun !== (numbers.ratioOf ?? 'teacher')) fail(`${slug}: the wizard counts students per ${numbers.ratioOf ?? 'teacher'}, but School at a Glance says "${per}"`)
     const r = numbers.perTeacherRange
     if (r && !(r.from <= numbers.perTeacher && numbers.perTeacher <= r.to)) {
       fail(`${slug}: numbers.perTeacher ${numbers.perTeacher} is outside its own range`)
@@ -184,6 +195,8 @@ for (const { slug } of manifest.schools) {
     if (b.serves === 'tk' && !tk) fail(`${slug}: tuition band "${b.label}" is marked for the year before kindergarten`)
     if (b.serves === 'k' && !k) fail(`${slug}: tuition band "${b.label}" is marked for kindergarten`)
     if (b.serves === 'tk-k' && !tk) fail(`${slug}: tuition band "${b.label}" is marked for TK and kindergarten`)
+    if ((b.halfDay === true) !== /half-day|8:30–12:00/i.test(b.label)) fail(`${slug}: tuition band "${b.label}" ${b.halfDay ? 'is' : 'is not'} marked as a half day`)
+    if ((b.serves === 'grade5') !== /(^|[\s(])5(th)?–/.test(b.label)) fail(`${slug}: tuition band "${b.label}" ${b.serves === 'grade5' ? 'is' : 'is not'} marked as the price for grade 5`)
     if (b.onlyFor === 'catholic-parish' && !/participating catholic/i.test(b.label)) {
       fail(`${slug}: tuition band "${b.label}" is marked for Catholic parish families`)
     }
@@ -193,6 +206,68 @@ for (const { slug } of manifest.schools) {
   if (teachesTk && marked('tk') !== 1) fail(`${slug}: ${marked('tk')} tuition bands are marked as the price for the year before kindergarten, expected 1`)
   if (!teachesTk && marked('tk') !== 0) fail(`${slug}: a tuition band is marked for the year before kindergarten, which it does not teach`)
   if (marked('k') > 1) fail(`${slug}: ${marked('k')} tuition bands are marked for kindergarten`)
+}
+
+/* ----------------------------------------- what a Compare cell says in its note -- */
+
+const noteOf = (key, slug) => VALUE_METRICS.find((m) => m.key === key)?.quals?.[slug]?.text ?? ''
+const cellOf = (key, slug) => VALUE_METRICS.find((m) => m.key === key)?.values[slug] ?? null
+
+for (const { slug } of manifest.schools) {
+  const d = START_DETAILS[slug]
+  if (!d) {
+    fail(`${slug}: no row in src/data/startDetails.ts`)
+    continue
+  }
+  const { care } = d
+  const ages = Object.entries(care)
+  const until = (c) => (typeof c === 'string' ? c : c?.until ?? null)
+
+  const pickup = cellOf('latest-pickup', slug)
+  if (until(care.lower) && until(care.lower) !== pickup) {
+    fail(`${slug}: care for ages 5 to 10 ends at ${until(care.lower)} in startDetails.ts and at ${pickup} on Compare`)
+  }
+  if (pickup && !until(care.lower) && !/archived/i.test(noteOf('latest-pickup', slug))) {
+    fail(`${slug}: Compare has a ${pickup} pickup, and startDetails.ts has no hour for ages 5 to 10`)
+  }
+
+  const file = `src/data/afterSchoolPrograms/${slug}.ts`
+  const known = ages.filter(([, c]) => c !== null)
+  if (!existsSync(at(file))) {
+    if (known.length) fail(`${slug}: startDetails.ts gives after-school care, and the school has no After School section`)
+  } else if (known.length) {
+    const { coverage } = Object.values(await imp(file)).find((v) => v && typeof v === 'object' && 'coverage' in v)
+    const rows = coverage.rows ?? coverage.divisions
+    const uncovered = rows.filter((r) => r.uncovered).map((r) => r.division)
+    const endsAt8 = /through grade 8/i.test(JSON.stringify(coverage))
+    const out = { middle: uncovered.some((x) => /middle/i.test(x)), upper: uncovered.some((x) => /upper|high school|9–12|7–12/i.test(x)) }
+    for (const [age, none] of Object.entries(out)) {
+      if (none && care[age] !== 'none') fail(`${slug}: the After School card has no care in ${age} school, and startDetails.ts says ${JSON.stringify(care[age])}`)
+      if (!none && care[age] === 'none' && !(age === 'upper' && endsAt8)) fail(`${slug}: startDetails.ts says no care in ${age} school, and the After School card does not`)
+    }
+    const text = JSON.stringify(coverage) + noteOf('latest-pickup', slug)
+    for (const [age, c] of ages) {
+      for (const time of [until(c), c?.then].filter((x) => x && x !== 'none')) {
+        if (!text.includes(time.replace(' PM', ''))) fail(`${slug}: care until ${time} for the ${age} age group is not on its After School card`)
+      }
+    }
+  }
+
+  const states = [
+    ['aidOf', d.aidOf === 'families', 'pct-aid', /share of families/i, 'the share on aid is of families'],
+    ['colleges', d.colleges === 'enrolled', 'bucket-nu75', /matriculation list/i, 'the college list is where graduates enrolled'],
+    ['oldCamps', d.oldCamps === true, 'summer-camps', /summer 20(1\d|2[0-4])\b/i, 'the camp list is from a past summer'],
+  ]
+  for (const [field, set, key, re, means] of states) {
+    if (set !== re.test(noteOf(key, slug))) fail(`${slug}: ${field} in startDetails.ts and the Compare note on ${key} disagree on whether ${means}`)
+  }
+  if (d.busFrom && !JSON.stringify(financialAidReport(slug)).includes(`bus transportation from the ${d.busFrom} campus`)) {
+    fail(`${slug}: no bus from ${d.busFrom} on its Financial Aid & Tuition card`)
+  }
+  if (d.busFrom && transport[slug]) fail(`${slug}: it has Transportation research now, so take busFrom out of startDetails.ts`)
+}
+for (const slug of Object.keys(START_DETAILS)) {
+  if (!manifest.schools.some((s) => s.slug === slug)) fail(`startDetails.ts has a row for "${slug}", which is not a school in the app`)
 }
 
 /* ------------------------------------------------------------ STEM record -- */
@@ -306,6 +381,11 @@ function checkResult(world, input, label) {
     if (!list.rows.length) say(`the "${list.id}" list is empty`)
     for (const row of list.rows) {
       seen.add(row.school.slug)
+      if (row.facts.some((f) => !f)) say(`${row.school.slug} has an empty fact on the "${list.id}" list`)
+      if (SW.TOPICS.includes(list.id) && !row.headline) say(`${row.school.slug} is on the "${list.id}" list with nothing found`)
+      const care = [row.headline, ...row.facts].find((f) => f?.code === 'pickup')
+      const age = input.answers.grade
+      if (care && age && row.school.care[age] === 'none') say(`${row.school.slug} shows after-school hours for an age it has no care for`)
       if (out.has(row.school.slug)) say(`${row.school.slug} is on the "${list.id}" list and also left out`)
       if (row.fit && !(row.fit.score >= 0 && row.fit.score <= 1)) say(`${row.school.slug} has a fit of ${row.fit.score}`)
     }

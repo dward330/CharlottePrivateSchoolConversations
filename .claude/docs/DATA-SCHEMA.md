@@ -3163,7 +3163,7 @@ school's own file carries only the name, never a URL.
 
 ### Start Here wizard
 
-`src/data/startWizard.ts` (questions) · `src/data/stemPrograms.ts` (STEM counts) · `src/lib/startFacts.ts`, `startSources.ts`, `startMatch.ts` (facts and matching) · `src/pages/StartHere.tsx`
+`src/data/startWizard.ts` (questions) · `src/data/stemPrograms.ts` (STEM counts) · `src/data/startDetails.ts` (what a Compare cell says only in its note) · `src/lib/startFacts.ts`, `startSources.ts`, `startMatch.ts` (facts and matching) · `src/pages/StartHere.tsx`
 
 A page at `/start/` that asks a parent multiple-choice questions and lists the schools
 to look at first: **10 questions in Quick, 20 in Thorough**, in 5 groups, rating 14 topics.
@@ -3176,10 +3176,11 @@ data the app already shows**, and a school enters the wizard by being in the app
 | Fact | Where | Rule |
 |---|---|---|
 | `area`, `gradeSpan` | `src/data/brands.ts` | the part of the Charlotte area it is in; the youngest and oldest grade it teaches |
-| `numbers` | `src/data/schoolGlance/<slug>.ts` | total students, and students per teacher: exact, or `perTeacherRange` when the school prints a range, `null` when it publishes none |
-| `serves`, `onlyFor` | the tuition bands in `src/data/financialAidReports.ts` | marks a TK or kindergarten price, and a price only some families pay |
+| `numbers` | `src/data/schoolGlance/<slug>.ts` | total students, and students per teacher: exact, or `perTeacherRange` when the school prints a range, `null` when it publishes none. `ratioOf` when the school counts faculty or instructors |
+| `serves`, `onlyFor`, `halfDay` | the tuition bands in `src/data/financialAidReports.ts` | marks a TK, kindergarten or grade 5 price, a price only some families pay, and a half-day program |
+| a details row | `src/data/startDetails.ts` | after-school hours for each age group, or `none` where the school's care does not cover it; `aidOf` when the share on aid is of families; `colleges` when the college list is where graduates enrolled; `oldCamps` when the only camp list is from a past summer; `busFrom` for a bus known only from a fee list. Each restates a card or a Compare note, and `check:wizard` compares them |
 | a STEM row | `src/data/stemPrograms.ts` | counts from `source-material/student-clubs/_stem/<slug>.md`: a robotics team, its STEM clubs, and its AP, IB and other college-level science, math and computer science courses. The school's own live pages only, and no student named |
-| Compare cells | `src/data/metricValues.ts` | `faith-tradition`, `tuition-lower`, `tuition-middle`, `tuition-upper`, `bucket-nu75`, `bucket-ivyplus`, `advanced-courses`, `d1-commits-2426`, `p4-commits-2426`, `us-organizations`, `travel-countries`, `latest-pickup`, `summer-camps`, `pct-aid`. **A cell the wizard cannot read fails the build**: write a figure the way the other schools do |
+| Compare cells | `src/data/metricValues.ts` | `faith-tradition`, `tuition-lower`, `tuition-middle`, `tuition-upper`, `bucket-nu75`, `bucket-ivyplus`, `advanced-courses`, `d1-commits-2426`, `p4-commits-2426`, `us-organizations`, `travel-countries`, `summer-camps`, `pct-aid`. **A cell the wizard cannot read fails the build**: write a figure the way the other schools do |
 
 A fact the app does not hold scores no points and shows as a dashed "not in our research
 yet" chip, never as "does not offer". The answers live only in the page's URL hash.
@@ -3190,7 +3191,7 @@ yet" chip, never as "does not offer". The answers live only in the page's URL ha
 | Carmel Christian School | not found | 0 | 5 | 2026-12-29 |
 | Charlotte Catholic High School | yes | 5 | 11 | 2026-12-29 |
 | Charlotte Christian School | yes | 1 | 10 | 2026-12-29 |
-| Charlotte Country Day School | not found | 2 | 19 | 2026-12-29 |
+| Charlotte Country Day School | yes | 3 | 19 | 2026-12-29 |
 | Charlotte Latin School | yes | 2 | 11 | 2026-12-29 |
 | Charlotte Preparatory School | not found | 0 | ends at grade 8 | 2026-12-29 |
 | Covenant Day School | yes | 1 | 7 | 2026-12-29 |
@@ -3298,7 +3299,7 @@ everything in the second column that adds a card, section, row, or research area
 | A **school's structured data** | `src/data/<dir>/<slug>.ts` | no — backfilling an existing card |
 | A school's **review links** (Read Reviews) | `REVIEW_LINKS`, `REVIEW_AUDIENCE` (and `SCHOOL_MAPS`) in `src/data/reviewSites.ts`, plus `source-material/read-reviews/<school>/` recording each link and its reviewer roles, checked by name and city (Niche and SchoolDigger in a browser, GreatSchools by fetch) | no — every new school needs them; `npm run check:reviewlinks` |
 | A **school**, a **research area for a school**, a **card** in an area the school already has, or a **Compare cell** — its NEW flag | a `NEW_CONTENT` entry in `src/data/newContent.ts` dated the UTC date of the merge (cards of a new area need none: they are flagged with it) | no — `npm run check:newcontent` suggests missing school, area and Compare-cell entries on every build (never a card entry: add those by hand) |
-| A school's **Start Here wizard** facts | `area` and `gradeSpan` in `src/data/brands.ts`, `numbers` in its School at a Glance file, the TK and kindergarten markers on its tuition bands, and a STEM row with its record in `source-material/student-clubs/_stem/` (§5, *Start Here wizard*) | no — `tsc -b` and `npm run check:wizard` fail without them |
+| A school's **Start Here wizard** facts | `area` and `gradeSpan` in `src/data/brands.ts`, `numbers` in its School at a Glance file, the TK, kindergarten, grade 5 and half-day markers on its tuition bands, a row in `src/data/startDetails.ts`, and a STEM row with its record in `source-material/student-clubs/_stem/` (§5, *Start Here wizard*) | no — `tsc -b` and `npm run check:wizard` fail without them |
 | A school's **Latest News** board | `NEWS_SOURCES` in `src/lib/news/sources.ts`, a parser, and the relay's `ALLOWED_HOSTS`, through `/add-school-news` | no — but the board URL and the Cloudflare token come from the user |
 | A school's **acceptance list** (College Support) | `outcomes.colleges` (name + cats only); ranks resolve from the master `src/data/collegeRankings.ts` | no — but every ranked college needs a row in the master (see §3, `npm run check:ranks`) |
 

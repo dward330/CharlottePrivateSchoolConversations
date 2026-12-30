@@ -100,7 +100,7 @@ export const cannon: SchoolGlanceProgram = {
     { value: '1969', label: 'year founded', note: 'opened as Cabarrus Academy' },
   ],
 
-  numbers: { students: 1057, perTeacher: 13 },
+  numbers: { students: 1057, perTeacher: 13, ratioOf: 'instructor' },
 
   size: {
     headline:

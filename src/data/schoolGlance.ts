@@ -207,6 +207,8 @@ export type SchoolGlanceProgram = {
     perTeacher: number | null
     perTeacherRange?: { from: number; to: number }
     perTeacherMiddle?: number
+    /** Who the school counts, when its ratio is not per teacher. */
+    ratioOf?: 'faculty' | 'instructor'
   }
   size?: GlanceGridCard
   faculty?: GlanceGridCard

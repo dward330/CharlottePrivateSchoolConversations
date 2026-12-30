@@ -45,10 +45,10 @@ export function useStartWords(): StartWords {
     const fact = (f: Fact): string => {
       switch (f.code) {
         case 'ratio':
-          return w('fact.ratio', { num: quantity(f.q) })
+          return w(`fact.ratio.${f.per}`, { num: quantity(f.q) })
         case 'top75':
         case 'ivyPlus':
-          return w(`fact.${f.code}`, { n: number(f.n), of: number(f.of) })
+          return w(`fact.${f.code}.${f.list}`, { n: number(f.n), of: number(f.of) })
         case 'advanced': {
           const [a, b] = f.parts
           const type = (x: string) => t(`wizard.courseType.${x}`)
@@ -57,7 +57,6 @@ export function useStartWords(): StartWords {
             : w('fact.advancedOne', { n: number(a.n), type: type(a.type) })
         }
         case 'stemClubs':
-          return f.n === 0 ? w('fact.stemClubsNone') : counted('stemClubs', f.n)
         case 'stemCourses':
         case 'd1':
         case 'p4':
@@ -67,25 +66,32 @@ export function useStartWords(): StartWords {
         case 'students':
           return counted(f.code, f.n)
         case 'clubs':
+          return measured(f.upperOnly ? 'clubsUpper' : 'clubs', f.q)
         case 'countries':
         case 'camps':
           return measured(f.code, f.q)
         case 'aid':
-          return w('fact.aid', { num: quantity(f.q, true) })
+          return w(`fact.aid.${f.of}`, { num: quantity(f.q, true) })
         case 'pickup':
-          return w('fact.pickup', { time: hourLabel(f.minutes / 60) })
+          if (f.lowerSchool) return w('fact.pickup.lowerSchool', { time: hourLabel(f.until / 60) })
+          return f.through === null
+            ? w('fact.pickup.all', { time: hourLabel(f.until / 60) })
+            : f.then === null
+              ? w('fact.pickup.through', { time: hourLabel(f.until / 60), grade: number(f.through) })
+              : w('fact.pickup.then', { time: hourLabel(f.until / 60), grade: number(f.through), later: hourLabel(f.then / 60) })
         case 'inCity':
           return w('fact.inCity', { city: f.city })
-        case 'robotics':
         case 'bus':
-          return w(`fact.${f.code}`)
+          return f.from ? w('fact.bus.from', { place: f.from }) : w('fact.bus.routes')
+        case 'robotics':
+          return w('fact.robotics')
       }
     }
 
     return {
       w,
       fact,
-      gap: (g) => w(g.endsAt8 ? `gap.endsAt8.${g.topic}` : `gap.${g.topic}`),
+      gap: (g) => w(g.why === 'unknown' ? `gap.${g.topic}` : `gap.${g.why}.${g.topic}`),
       note: (n) =>
         n.code === 'lowerPriceForTk'
           ? w('note.lowerPriceForTk')

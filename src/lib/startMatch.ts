@@ -37,13 +37,16 @@ export type FitNote =
   | { code: 'kindergartenFits'; amount: number; limit: number }
   /** Over the limit, except for families of participating Catholic parishes. */
   | { code: 'parishPrice'; amount: number; limit: number }
+  /** The full day is over the limit, but a half-day program fits. */
+  | { code: 'halfDayFits'; amount: number; limit: number }
+  /** Within the limit until grade 5, which this school prices with Middle School. */
+  | { code: 'grade5Over'; amount: number; limit: number }
   /** We hold no price for the year before kindergarten, so this is the Lower School one. */
   | { code: 'lowerPriceForTk' }
 
 export type Fact =
-  | { code: 'ratio'; q: Quantity }
-  | { code: 'top75'; n: number; of: number }
-  | { code: 'ivyPlus'; n: number; of: number }
+  | { code: 'ratio'; q: Quantity; per: SchoolFacts['ratioOf'] }
+  | { code: 'top75' | 'ivyPlus'; n: number; of: number; list: SchoolFacts['collegeList'] }
   | { code: 'advanced'; parts: CourseCount[] }
   | { code: 'stemCourses'; n: number }
   | { code: 'stemClubs'; n: number }
@@ -52,18 +55,20 @@ export type Fact =
   | { code: 'p4'; n: number }
   | { code: 'sports'; n: number }
   | { code: 'arts'; n: number }
-  | { code: 'clubs'; q: Quantity }
+  | { code: 'clubs'; q: Quantity; upperOnly: boolean }
   | { code: 'countries'; q: Quantity }
   | { code: 'support'; n: number }
-  | { code: 'pickup'; minutes: number }
+  /** `through` and `then` are set when care does not run equally late for the whole age group. */
+  | { code: 'pickup'; until: number; through: number | null; then: number | null; lowerSchool: boolean }
   | { code: 'camps'; q: Quantity }
-  | { code: 'bus' }
-  | { code: 'aid'; q: Quantity }
+  | { code: 'bus'; from: string | null }
+  | { code: 'aid'; q: Quantity; of: SchoolFacts['aidOf'] }
   | { code: 'students'; n: number }
   | { code: 'inCity'; city: string }
 
-/** A figure we cannot show: `topic` has none, or the school's grades rule it out. */
-export type Gap = { topic: TopicId; endsAt8: boolean }
+/** A figure we cannot show: we hold none, the school's grades rule it out, its care does
+ *  not cover the child's age, or no STEM club was found. */
+export type Gap = { topic: TopicId; why: 'unknown' | 'endsAt8' | 'notAtAge' | 'noneFound' }
 
 export type FitWord = 'strong' | 'good' | 'partial' | 'slight'
 
@@ -112,12 +117,33 @@ type TopicResult = {
   /** What earned the score, the ordering figure first. */
   facts: Fact[]
   gap: Gap | null
+  /** Nothing of this kind was found, so the school is not on this topic's own list. */
+  nothing?: true
 }
 
-const none = (topic: TopicId, endsAt8 = false): TopicResult => ({ score: null, facts: [], gap: { topic, endsAt8 } })
+const none = (topic: TopicId, endsAt8 = false): TopicResult => ({
+  score: null, facts: [], gap: { topic, why: endsAt8 ? 'endsAt8' : 'unknown' },
+})
 const known = (score: number, ...facts: Fact[]): TopicResult => ({ score: clamp(score), facts, gap: null })
 
 const SIX_PM = 18 * 60
+/** 6:00 PM or later is full marks; each half hour earlier loses a quarter. */
+const hourScore = (minutes: number) => clamp(1 - 0.25 * ((SIX_PM - minutes) / 30))
+/** The grades in each age group of the first question; kindergarten is 0. */
+const GRADES = { tk: [-1, -1], lower: [0, 5], middle: [6, 8], upper: [9, 12] } as const
+
+function aftercare(s: SchoolFacts, band: Band | null): TopicResult {
+  const topic = 'aftercare'
+  // With no age given, Lower School is the hour every school publishes.
+  const care = s.care[band ?? 'lower']
+  if (care === null) return none(topic)
+  if (care === 'none') return { score: 0, facts: [], gap: { topic, why: 'notAtAge' }, nothing: true }
+  if (!band) return known(hourScore(care.until), { code: 'pickup', until: care.until, through: null, then: null, lowerSchool: true })
+  const [from, to] = GRADES[band]
+  const covered = care.through === null ? 1 : (care.through - from + 1) / (to - from + 1)
+  const later = care.then === null ? 0 : hourScore(care.then)
+  return known(covered * hourScore(care.until) + (1 - covered) * later, { code: 'pickup', ...care, lowerSchool: false })
+}
 
 export function scoreTopic(topic: TopicId, s: SchoolFacts, { ranges }: WizardFacts, band: Band | null): TopicResult {
   switch (topic) {
@@ -128,15 +154,15 @@ export function scoreTopic(topic: TopicId, s: SchoolFacts, { ranges }: WizardFac
       const range = middle ? null : s.perTeacherRange
       const q: Quantity = range ? { how: 'exact', n: range.from, to: range.to } : { how: 'exact', n }
       // Fewer students per teacher is better, so the scale runs down.
-      return known(1 - between(n, ranges.perTeacher), { code: 'ratio', q })
+      return known(1 - between(n, ranges.perTeacher), { code: 'ratio', q, per: s.ratioOf })
     }
     case 'college': {
       if (!s.hasHighSchool) return none(topic, true)
       if (!s.top75 || !s.ivyPlus) return none(topic)
       return known(
         0.5 * (s.top75.n / s.top75.of) + 0.5 * (s.ivyPlus.n / s.ivyPlus.of),
-        { code: 'top75', ...s.top75 },
-        { code: 'ivyPlus', ...s.ivyPlus },
+        { code: 'top75', ...s.top75, list: s.collegeList },
+        { code: 'ivyPlus', ...s.ivyPlus, list: s.collegeList },
       )
     }
     case 'advanced': {
@@ -152,9 +178,11 @@ export function scoreTopic(topic: TopicId, s: SchoolFacts, { ranges }: WizardFac
         (robotics ? 0.2 : 0)
       const facts: Fact[] = []
       if (courses != null) facts.push({ code: 'stemCourses', n: courses })
-      facts.push({ code: 'stemClubs', n: clubs })
+      if (clubs > 0) facts.push({ code: 'stemClubs', n: clubs })
       if (robotics) facts.push({ code: 'robotics' })
-      return { ...known(score, ...facts), gap: courses == null ? { topic, endsAt8: true } : null }
+      const gap: Gap | null =
+        clubs === 0 && !robotics ? { topic, why: 'noneFound' } : courses == null ? { topic, why: 'endsAt8' } : null
+      return { ...known(score, ...facts), gap, ...(score === 0 ? { nothing: true } : {}) }
     }
     case 'pipeline': {
       if (!s.hasHighSchool) return none(topic, true)
@@ -170,7 +198,7 @@ export function scoreTopic(topic: TopicId, s: SchoolFacts, { ranges }: WizardFac
     case 'arts':
       return s.arts == null ? none(topic) : known(between(s.arts, ranges.arts), { code: 'arts', n: s.arts })
     case 'clubs':
-      return s.clubs == null ? none(topic) : known(softShare(s.clubs.n, ranges.clubs), { code: 'clubs', q: s.clubs })
+      return s.clubs == null ? none(topic) : known(softShare(s.clubs.n, ranges.clubs), { code: 'clubs', q: s.clubs, upperOnly: s.clubsUpperOnly })
     case 'travel':
       return s.countries == null
         ? none(topic)
@@ -178,22 +206,20 @@ export function scoreTopic(topic: TopicId, s: SchoolFacts, { ranges }: WizardFac
     case 'support':
       return s.support == null ? none(topic) : known(share(s.support, ranges.support), { code: 'support', n: s.support })
     case 'aftercare':
-      // 6:00 PM or later is full marks; each half hour earlier loses a quarter.
-      return s.pickup == null
-        ? none(topic)
-        : known(1 - 0.25 * ((SIX_PM - s.pickup) / 30), { code: 'pickup', minutes: s.pickup })
+      return aftercare(s, band)
     case 'summer':
       return s.camps == null ? none(topic) : known(softShare(s.camps.n, ranges.camps), { code: 'camps', q: s.camps })
     case 'bus':
-      return s.bus ? known(1, { code: 'bus' }) : none(topic)
+      // A bus we know only from the fee list, with no routes to check, earns half.
+      return s.bus || s.busFrom ? known(s.bus ? 1 : 0.5, { code: 'bus', from: s.bus ? null : s.busFrom }) : none(topic)
     case 'aid':
-      return s.aid == null ? none(topic) : known(share(s.aid.n, ranges.aid), { code: 'aid', q: s.aid })
+      return s.aid == null ? none(topic) : known(share(s.aid.n, ranges.aid), { code: 'aid', q: s.aid, of: s.aidOf })
   }
 }
 
 /* ------------------------------------------------------------ must-haves -- */
 
-/** The listed price for the child's grades, or the school's lowest when no grade was given. */
+/** The listed price for the child's grades, or the lowest full-day price when no grade was given. */
 export function priceFor(s: SchoolFacts, band: Band | null): Price | null {
   if (band === 'tk') {
     if (s.price.tk != null) return { amount: s.price.tk, band }
@@ -225,10 +251,17 @@ export function mustHaves(s: SchoolFacts, answers: Answers): { out: LeftOutReaso
     if (band === 'lower' && s.price.k != null && s.price.k <= limit) {
       return { out: null, note: { code: 'kindergartenFits', amount: s.price.k, limit } }
     }
+    if ((band === 'tk' || !band) && s.halfDay != null && s.halfDay <= limit) {
+      return { out: null, note: { code: 'halfDayFits', amount: s.halfDay, limit } }
+    }
     if (s.restricted?.who === 'catholic-parish' && s.restricted.amount <= limit) {
       return { out: null, note: { code: 'parishPrice', amount: s.restricted.amount, limit } }
     }
     return out({ code: 'overLimit', amount: price.amount, limit })
+  }
+  // Ages 5 to 10 include grade 5, which some schools price with Middle School.
+  if (limit != null && band === 'lower' && s.grade5 != null && s.grade5 > limit) {
+    return { out: null, note: { code: 'grade5Over', amount: s.grade5, limit } }
   }
   return { out: null, note: usesLower }
 }
@@ -347,7 +380,7 @@ export function matchSchools(facts: WizardFacts, input: MatchInput): Results {
     const { score, topics } = fitOf(school)
     const earned = topics.filter((x) => x.result.score != null).sort((a, b) => b.points - a.points)
     const strong = earned.filter((x) => x.result.score! >= 0.5).slice(0, 3)
-    const shown = (strong.length ? strong : earned.slice(0, 1)).map((x) => x.result.facts[0])
+    const shown = (strong.length ? strong : earned.filter((x) => !x.result.nothing).slice(0, 1)).map((x) => x.result.facts[0])
     if (size && sizeScore(school, size) === 1) shown.push({ code: 'students', n: school.students })
     if (area && school.area === area) shown.push({ code: 'inCity', city: school.city })
     const gaps = topics.filter((x) => x.result.gap).sort((a, b) => weights.get(b.id)! - weights.get(a.id)!)
@@ -372,7 +405,7 @@ export function matchSchools(facts: WizardFacts, input: MatchInput): Results {
       topic.id,
       topic.cat,
       fits
-        .filter((s) => score(s) != null)
+        .filter((s) => score(s) != null && !result.get(s.slug)!.nothing)
         .sort((a, b) => score(b)! - score(a)! || byFit(a, b))
         .map((s) => {
           const { facts: [headline, ...rest], gap } = result.get(s.slug)!
@@ -387,7 +420,7 @@ export function matchSchools(facts: WizardFacts, input: MatchInput): Results {
     fits
       .filter((s) => priceFor(s, band))
       .sort((a, b) => priceFor(a, band)!.amount - priceFor(b, band)!.amount || byFit(a, b))
-      .map((s) => row(s, { facts: s.aid ? [{ code: 'aid', q: s.aid }] : [] })),
+      .map((s) => row(s, { facts: s.aid ? [{ code: 'aid', q: s.aid, of: s.aidOf }] : [] })),
   )
 
   if (area) {

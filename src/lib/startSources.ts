@@ -12,6 +12,7 @@ import { ARTS_MATRIX } from '../data/artsMatrix.ts'
 import { clubCatalog } from '../data/clubCatalog.ts'
 import { financialAidReport } from '../data/financialAidReports.ts'
 import { englishValueOf, VALUE_METRICS } from '../data/metricValues.ts'
+import { START_DETAILS } from '../data/startDetails.ts'
 import { STEM_PROGRAMS } from '../data/stemPrograms.ts'
 import type { SchoolGlanceProgram } from '../data/schoolGlance.ts'
 import type { SportsOffered } from '../data/sportsProgram.ts'
@@ -23,7 +24,7 @@ import type { SchoolSource } from './startFacts.ts'
 export const WIZARD_CELLS = [
   'faith-tradition', 'tuition-lower', 'tuition-middle', 'tuition-upper', 'bucket-nu75', 'bucket-ivyplus',
   'advanced-courses', 'd1-commits-2426', 'p4-commits-2426', 'us-organizations', 'travel-countries',
-  'latest-pickup', 'summer-camps', 'pct-aid',
+  'summer-camps', 'pct-aid',
 ] as const
 
 const SUPPORT_ROWS = VALUE_METRICS.filter((m) => m.topic === 'learning-support').map((m) => m.key)
@@ -64,5 +65,6 @@ export function sourceFor(school: { slug: string; name: string }, read: Registry
     support: support.length ? support.filter((v) => v === 'Included').length : null,
     bus: read.transportation(slug)?.compare.busService.status === 'yes',
     stem: STEM_PROGRAMS[slug],
+    details: START_DETAILS[slug],
   }
 }

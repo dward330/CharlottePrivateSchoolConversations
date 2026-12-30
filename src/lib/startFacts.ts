@@ -10,6 +10,7 @@
 // must stop the build, never become a silent 0.
 
 import type { GradeFrom, SchoolArea } from '../data/brands.ts'
+import type { Care, StartDetails } from '../data/startDetails.ts'
 import type { StemProgram } from '../data/stemPrograms.ts'
 
 /** A number as the school states it: exact, a minimum, or an estimate (maybe a range). */
@@ -30,12 +31,13 @@ export type SchoolSource = {
   /** Raw English Compare cells, by row key. */
   cells: Record<string, string | null>
   /** The published tuition bands. Only the marked ones matter here. */
-  bands: readonly { amount: number; serves?: 'tk' | 'k' | 'tk-k'; onlyFor?: 'catholic-parish' }[]
+  bands: readonly { amount: number; serves?: 'tk' | 'k' | 'tk-k' | 'grade5'; onlyFor?: 'catholic-parish'; halfDay?: true }[]
   numbers: {
     students: number
     perTeacher: number | null
     perTeacherRange?: { from: number; to: number }
     perTeacherMiddle?: number
+    ratioOf?: 'faculty' | 'instructor'
   }
   /** Different sports, each counted once; null when the school has no sports list. */
   sports: number | null
@@ -47,7 +49,11 @@ export type SchoolSource = {
   support: number | null
   bus: boolean
   stem: StemProgram | undefined
+  details: StartDetails | undefined
 }
+
+/** After-school care for one age group: minutes after midnight, and the grades it covers. */
+export type CareHours = { until: number; through: number | null; then: number | null } | 'none' | null
 
 export type SchoolFacts = {
   slug: string
@@ -61,12 +67,20 @@ export type SchoolFacts = {
   faithBased: boolean
   /** Listed yearly tuition. `lower` is the last Lower School grade, `k` kindergarten. */
   price: { tk: number | null; k: number | null; lower: number | null; middle: number | null; upper: number | null }
+  /** The cheapest half-day program before kindergarten. Never called the school's price. */
+  halfDay: number | null
+  /** Grade 5, when Lower School ends at grade 4 and grade 5 costs something else. */
+  grade5: number | null
   /** A lower price that only some families pay. */
   restricted: { who: 'catholic-parish'; amount: number } | null
   students: number
   perTeacher: number | null
   perTeacherRange: { from: number; to: number } | null
   perTeacherMiddle: number | null
+  /** Who the ratio counts. */
+  ratioOf: 'teacher' | 'faculty' | 'instructor'
+  /** What the two college counts below are drawn from. */
+  collegeList: 'accepted' | 'enrolled'
   top75: { n: number; of: number } | null
   ivyPlus: { n: number; of: number } | null
   advanced: { total: number; parts: CourseCount[] } | null
@@ -75,13 +89,17 @@ export type SchoolFacts = {
   sports: number | null
   arts: number | null
   clubs: Quantity | null
+  /** The club count covers the Upper School only (every high school's does). */
+  clubsUpperOnly: boolean
   countries: Quantity | null
-  /** Latest pickup, in minutes after midnight. */
-  pickup: number | null
+  care: { tk: CareHours; lower: CareHours; middle: CareHours; upper: CareHours }
   camps: Quantity | null
   aid: Quantity | null
+  aidOf: 'students' | 'families'
   support: number | null
   bus: boolean
+  /** A bus on the school's fee list, when its routes are not researched. */
+  busFrom: string | null
   stem: StemProgram
 }
 
@@ -161,6 +179,13 @@ export function parsePrice(text: string): number {
   return num(m[1])
 }
 
+/** One age group's care, with its hours read as minutes. */
+export function readCare(care: Care): CareHours {
+  if (care === null || care === 'none') return care
+  if (typeof care === 'string') return { until: parseClock(care), through: null, then: null }
+  return { until: parseClock(care.until), through: care.through, then: care.then ? parseClock(care.then) : null }
+}
+
 /* ----------------------------------------------------------------- facts -- */
 
 function schoolFacts(s: SchoolSource): SchoolFacts {
@@ -188,6 +213,10 @@ function schoolFacts(s: SchoolSource): SchoolFacts {
   }
   const special = s.bands.find((b) => b.onlyFor)
   if (!s.stem) throw new Error(`${s.slug}: no STEM row in src/data/stemPrograms.ts`)
+  if (!s.details) throw new Error(`${s.slug}: no row in src/data/startDetails.ts`)
+  const { care, aidOf, colleges, oldCamps, busFrom } = s.details
+  const halfDays = s.bands.filter((b) => b.halfDay).map((b) => b.amount)
+  const upperClubs = count('us-organizations')
 
   return {
     slug: s.slug,
@@ -206,11 +235,15 @@ function schoolFacts(s: SchoolSource): SchoolFacts {
       middle: read('tuition-middle', parsePrice),
       upper: read('tuition-upper', parsePrice),
     },
+    halfDay: halfDays.length ? Math.min(...halfDays) : null,
+    grade5: s.bands.find((b) => b.serves === 'grade5')?.amount ?? null,
     restricted: special?.onlyFor ? { who: special.onlyFor, amount: special.amount } : null,
     students: s.numbers.students,
     perTeacher: s.numbers.perTeacher,
     perTeacherRange: s.numbers.perTeacherRange ?? null,
     perTeacherMiddle: s.numbers.perTeacherMiddle ?? null,
+    ratioOf: s.numbers.ratioOf ?? 'teacher',
+    collegeList: colleges ?? 'accepted',
     top75: read('bucket-nu75', parseShare),
     ivyPlus: read('bucket-ivyplus', parseShare),
     advanced: read('advanced-courses', parseCourses),
@@ -218,13 +251,16 @@ function schoolFacts(s: SchoolSource): SchoolFacts {
     p4: exact('p4-commits-2426'),
     sports: s.sports,
     arts: s.arts,
-    clubs: count('us-organizations') ?? (s.catalogClubs ? { how: 'exact', n: s.catalogClubs } : null),
+    clubsUpperOnly: upperClubs != null,
+    clubs: upperClubs ?? (s.catalogClubs ? { how: 'exact', n: s.catalogClubs } : null),
     countries: count('travel-countries'),
-    pickup: read('latest-pickup', parseClock),
-    camps: count('summer-camps'),
+    care: { tk: readCare(care.tk), lower: readCare(care.lower), middle: readCare(care.middle), upper: readCare(care.upper) },
+    camps: oldCamps ? null : count('summer-camps'),
     aid: read('pct-aid', (text) => parseQuantity(text, true)),
+    aidOf: aidOf ?? 'students',
     support: s.support,
     bus: s.bus,
+    busFrom: busFrom ?? null,
     stem: s.stem,
   }
 }

@@ -104,7 +104,7 @@
 // 2026-12-29). Both are REQUIRED, so a new school cannot reach the wizard without
 // them. `area` groups the campus cities into the four parts of the Charlotte area
 // a parent picks from. `gradeSpan.from` is a short code for the youngest grade in
-// the school's own words (`wizard.gradeFrom.<code>` in the locale files), taken
+// the school's own words (`wizard.span.<code>` in the locale files), taken
 // from its "Grades served" cell in School at a Glance. `npm run check:wizard`
 // holds the span to `hasHighSchool`, `hasLowerGrades` and `hasTk`.
 

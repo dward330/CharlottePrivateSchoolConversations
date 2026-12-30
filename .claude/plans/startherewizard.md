@@ -424,6 +424,13 @@ Phase 1 was built on 2026-12-29. What differs from the steps above:
 - **`CSS_CHUNK_MAX` in `scripts/design_capture.mjs` went from 48 to 56 KB**, because the new styles
   spilled into a fifth chunk that no design page links.
 
+- **`src/data/startDetails.ts` is a second extra file**, added after review pass 1. It types what a
+  Compare cell says only in its note: after-school hours for each age group, whose share the aid
+  figure is, whether a college list is of acceptances, a camp list from a past summer, and a bus
+  known only from a fee list. The wizard no longer reads the `latest-pickup` cell.
+- **A school stays on the list on a half-day price**, with a note, where step 5 used only the
+  full-day price (user, at review pass 1).
+
 Known, not changed here:
 
 - `audit:rtlpunct` reports two lines on the Farsi and Arabic home pages. They are the banner's

@@ -40,10 +40,13 @@ export type TuitionBand = {
    * This band is the price for the year before kindergarten (`tk`), for
    * kindergarten (`k`) or for both (`tk-k`). Read by the Start Here wizard,
    * never rendered. One band per year: the full-day price when there are two.
+   * `grade5` marks the band that holds grade 5 when Lower School ends at grade 4.
    */
-  serves?: 'tk' | 'k' | 'tk-k'
+  serves?: 'tk' | 'k' | 'tk-k' | 'grade5'
   /** Only these families pay this price. Read by the wizard, never rendered. */
   onlyFor?: 'catholic-parish'
+  /** A half-day program for the years before kindergarten. */
+  halfDay?: true
 }
 
 /** A published min–max range on a common scale (beyond-tuition estimates). */
@@ -201,7 +204,7 @@ const COUNTRY_DAY: FinancialAidReport = {
         { label: 'Junior K', amount: 24515, prior: 23350, delta: '+5.0%', serves: 'tk' },
         { label: 'Kindergarten', amount: 25725, prior: 24500, delta: '+5.0%', serves: 'k' },
         { label: 'Grades 1–4', amount: 30375, prior: 28930, delta: '+5.0%' },
-        { label: 'Grades 5–8', amount: 32700, prior: 31145, delta: '+5.0%' },
+        { label: 'Grades 5–8', amount: 32700, prior: 31145, delta: '+5.0%', serves: 'grade5' },
         { label: 'Grades 9–12', amount: 34075, prior: 32450, delta: '+5.0%' },
       ],
       figureNote:
@@ -439,7 +442,7 @@ const CANNON: FinancialAidReport = {
         { label: 'Junior K', amount: 21450, prior: 20530, delta: '+4.5%', serves: 'tk' },
         { label: 'Kindergarten', amount: 22300, prior: 21340, delta: '+4.5%', serves: 'k' },
         { label: 'Grades 1–4', amount: 26080, prior: 24960, delta: '+4.5%' },
-        { label: 'Grades 5–8', amount: 29870, prior: 28580, delta: '+4.5%' },
+        { label: 'Grades 5–8', amount: 29870, prior: 28580, delta: '+4.5%', serves: 'grade5' },
         { label: 'Grades 9–12', amount: 32070, prior: 30690, delta: '+4.5%' },
       ],
       figureNote:
@@ -686,7 +689,7 @@ const CHARLOTTE_CHRISTIAN: FinancialAidReport = {
       bands: [
         { label: 'Early Ed (JK–K)', amount: 21300, prior: 20350, delta: '+$950', serves: 'tk-k' },
         { label: 'Lower (1–4)', amount: 23295, prior: 22345, delta: '+$950' },
-        { label: 'Middle (5–8)', amount: 24575, prior: 23625, delta: '+$950' },
+        { label: 'Middle (5–8)', amount: 24575, prior: 23625, delta: '+$950', serves: 'grade5' },
         { label: 'Upper (9–12)', amount: 27055, prior: 26105, delta: '+$950' },
       ],
       figureNote:
@@ -1173,7 +1176,7 @@ const DAVIDSON_DAY: FinancialAidReport = {
       bands: [
         { label: 'Early Childhood', amount: 22590, prior: 21620, delta: '+4.5%', serves: 'tk' },
         { label: 'Lower (K–4)', amount: 25010, prior: 23930, delta: '+4.5%' },
-        { label: 'Middle (5–8)', amount: 26320, prior: 25190, delta: '+4.5%' },
+        { label: 'Middle (5–8)', amount: 26320, prior: 25190, delta: '+4.5%', serves: 'grade5' },
         { label: 'Upper (9–12)', amount: 26910, prior: 25750, delta: '+4.5%' },
       ],
       figureNote:
@@ -2435,10 +2438,10 @@ const GASTON_DAY: FinancialAidReport = {
       confidence: 98,
       figureCaption: 'Published all-in totals by grade band, 2026–27 against 2025–26 — tuition plus fees',
       bands: [
-        { label: 'Preschool/Pre-K half-day', amount: 9145, prior: 8775, delta: '+4%' },
+        { label: 'Preschool/Pre-K half-day', amount: 9145, prior: 8775, delta: '+4%', halfDay: true },
         { label: 'Preschool/Pre-K full day', amount: 11340, prior: 10890, delta: '+4%', serves: 'tk' },
         { label: 'Kindergarten–4th', amount: 20300, prior: 19500, delta: '+4%' },
-        { label: '5th–8th', amount: 22300, prior: 21425, delta: '+4%' },
+        { label: '5th–8th', amount: 22300, prior: 21425, delta: '+4%', serves: 'grade5' },
         { label: '9th–12th', amount: 23310, prior: 22390, delta: '+4%' },
       ],
       figureNote:
@@ -3118,13 +3121,13 @@ const CHARLOTTE_PREP: FinancialAidReport = {
       confidence: 95,
       figureCaption: 'Published tuition, 2026-27 against 2024-25',
       bands: [
-        { label: 'Pre-Primary (8:30–12:00)', amount: 17700, prior: 15400, delta: '+15% (2 yrs)' },
-        { label: 'Primary (8:30–12:00)', amount: 18500, prior: 16100, delta: '+15% (2 yrs)' },
+        { label: 'Pre-Primary (8:30–12:00)', amount: 17700, prior: 15400, delta: '+15% (2 yrs)', halfDay: true },
+        { label: 'Primary (8:30–12:00)', amount: 18500, prior: 16100, delta: '+15% (2 yrs)', halfDay: true },
         { label: 'Transitional K (8:30–2:30)', amount: 23900, prior: 20750, delta: '+15% (2 yrs)', serves: 'tk' },
         { label: 'Montessori K', amount: 25800, prior: 22400, delta: '+15% (2 yrs)' },
         { label: 'Kindergarten', amount: 25800, prior: 22400, delta: '+15% (2 yrs)', serves: 'k' },
         { label: 'Grades 1–4', amount: 28800, prior: 25000, delta: '+15% (2 yrs)' },
-        { label: 'Grades 5–8', amount: 30200, prior: 26250, delta: '+15% (2 yrs)' },
+        { label: 'Grades 5–8', amount: 30200, prior: 26250, delta: '+15% (2 yrs)', serves: 'grade5' },
       ],
       figureNote:
         'The comparison is with **2024-25**, the most recent earlier year available. The 2025-26 rates are not available, so each change covers **two years**, about 7% a year. The school **folded its athletics, fine arts and technology fees into tuition** in 2024-25, so both years in this comparison include them. The school says its board aims to keep tuition **at or below the median of peer schools**.',
@@ -3258,7 +3261,7 @@ const SOUTHLAKE_CHRISTIAN: FinancialAidReport = {
         { label: 'Junior Kindergarten', amount: 11900, serves: 'tk' },
         { label: 'Kindergarten', amount: 13800, serves: 'k' },
         { label: 'Grades 1–4', amount: 15000 },
-        { label: 'Grades 5–6', amount: 15750 },
+        { label: 'Grades 5–6', amount: 15750, serves: 'grade5' },
         { label: 'Grades 7–8', amount: 16500 },
         { label: 'Grades 9–12', amount: 17900 },
       ],

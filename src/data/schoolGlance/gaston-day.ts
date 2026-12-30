@@ -103,7 +103,9 @@ export const gastonDay: SchoolGlanceProgram = {
     { value: '15', label: 'average class size', note: 'students in a typical class' },
   ],
 
-  numbers: { students: 510, perTeacher: 8 },
+  // The cell leads with 8:1 per faculty member. The 10:1 in its text is per teacher,
+  // which is what the other schools publish.
+  numbers: { students: 510, perTeacher: 10 },
 
   size: {
     headline:

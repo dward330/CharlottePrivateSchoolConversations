@@ -78,7 +78,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
     { value: '8,027', label: 'alumni worldwide', note: 'the school’s count of its alumni network' },
   ],
 
-  numbers: { students: 1745, perTeacher: 8 },
+  numbers: { students: 1745, perTeacher: 8, ratioOf: 'faculty' },
 
   size: {
     headline:
