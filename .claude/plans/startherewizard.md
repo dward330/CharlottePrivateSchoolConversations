@@ -381,11 +381,11 @@ the wording.
 
 ### Phase 2 — Locales
 
-- [ ] `npm run build` — `check:chrome` reports no key awaiting translation
-- [ ] `npm run audit:moneyrender`, `audit:daterender`, `audit:rtlpunct`, `audit:mobile`
-- [ ] A finished run in a real browser in Spanish, Hindi, Farsi and Arabic; no English left on the page
+- [x] `npm run build` — `check:chrome` reports no key awaiting translation
+- [x] `npm run audit:moneyrender`, `audit:daterender`, `audit:rtlpunct`, `audit:mobile`
+- [x] A finished run in a real browser in Spanish, Hindi, Farsi and Arabic; no English left on the page
       apart from school names
-- [ ] `?lang=` stays in the URL from the banner through to the results
+- [x] `?lang=` stays in the URL from the banner through to the results
 
 ## Risks
 
@@ -483,9 +483,32 @@ Pass 3, fixed: with no age given, the two schools in pass 2's item 1 showed an a
 
 Known, not changed here:
 
-- `audit:rtlpunct` reports two lines on the Farsi and Arabic home pages. They are the banner's
-  two sentences, still English until Phase 2. Run it again in Phase 2; it must be clean then.
+- `audit:rtlpunct` reported two lines on the Farsi and Arabic home pages: the banner's two
+  sentences, still English then. Phase 2 translated them, and the audit is clean.
 - `audit:newcontent` reports six findings in SouthLake Christian's side contents list, where a NEW
   tag makes a long area name wrap. `main` reports the same six.
 - Carmel Christian's site asked for a captcha partway through the STEM research, so its STEM
   record says it is incomplete.
+
+### Phase 2 — Every other locale (2026-12-29)
+
+All `wizard.*` and `home.start*` keys are in the nine other catalogs. No component or CSS changed, so
+the design project was not captured again. Choices worth knowing before editing these strings:
+
+- **Faith-based schools read "École chrétienne" (fr) and "Scuola cristiana" (it).** "École religieuse :
+  Non confessionnelle" contradicts itself, and all seven faith-based schools are Christian. A school of
+  another faith needs new wording there.
+- **"Small classes" is not translated word for word** in French, Bangla or Telugu, where the literal
+  phrase means the lower grades. Those catalogs say "fewer students in a class".
+- **Arabic writes "about 2 minutes" as نحو دقيقتين**, the dual form, so that line has no digit.
+- **Farsi grade spans start with از ("from")**, as Arabic's start with من. Without it, "Charlotte · JK"
+  joined into one left-to-right run and the city drew on the wrong side of the grades.
+  `audit:rtlpunct` does not see this. It was found in a screenshot, then measured: 33 of 100 pairs
+  were out of order before the change and 0 after, in both Farsi and Arabic.
+- **The BETA tab** is Beta (es, ht, it), Bêta (fr), বিটা, బీటా, बीटा, بتا (fa) and بيتا (ar).
+
+Results: every step of `npm run build` passed. The four audits were clean on the home page and the
+wizard (`--site-only`: only locale files changed, and no school page draws these keys). About 135
+wizard states per language at 360px showed no raw key, no sideways scroll, and no English beyond names,
+grade codes and terms such as STEM and AP. A click-through from the banner to the results kept `?lang=`
+in all nine. No native speaker has read these new strings yet.
