@@ -71,7 +71,7 @@ export function useStartWords(): StartWords {
         case 'camps':
           return measured(f.code, f.q)
         case 'aid':
-          return w(`fact.aid.${f.of}`, { num: quantity(f.q, true) })
+          return w(`fact.aid.${f.of}${f.fromK ? 'FromK' : ''}`, { num: quantity(f.q, true) })
         case 'pickup': {
           const until = hourLabel(f.until / 60)
           const time = f.friday === null ? until : t('wizard.num.withFriday', { time: until, friday: hourLabel(f.friday / 60) })

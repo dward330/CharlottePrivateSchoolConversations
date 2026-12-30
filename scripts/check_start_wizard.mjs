@@ -445,6 +445,9 @@ function checkResult(world, input, label) {
       if (age === 'tk' && row.school.aidFromK && [row.headline, ...row.facts].some((f) => f?.code === 'aid')) {
         say(`${row.school.slug} shows a share on aid for an age it gives no aid`)
       }
+      if (!age && [row.headline, ...row.facts].some((f) => f?.code === 'aid' && f.fromK !== row.school.aidFromK)) {
+        say(`${row.school.slug} shows its share on aid without saying whether it starts at kindergarten`)
+      }
       if (out.has(row.school.slug)) say(`${row.school.slug} is on the "${list.id}" list and also left out`)
       if (row.fit && !(row.fit.score >= 0 && row.fit.score <= 1)) say(`${row.school.slug} has a fit of ${row.fit.score}`)
     }

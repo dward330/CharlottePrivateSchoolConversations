@@ -64,7 +64,8 @@ export type Fact =
   | { code: 'pickup'; until: number; through: number | null; then: number | null; friday: number | null; lowerSchool: boolean }
   | { code: 'camps'; q: Quantity }
   | { code: 'bus'; from: string | null }
-  | { code: 'aid'; q: Quantity; of: SchoolFacts['aidOf'] }
+  /** `fromK`: no age was given, and the school gives no aid before kindergarten. */
+  | { code: 'aid'; q: Quantity; of: SchoolFacts['aidOf']; fromK: boolean }
   | { code: 'students'; n: number }
   | { code: 'inCity'; city: string }
 
@@ -138,6 +139,7 @@ const GRADES = { tk: [-1, -1], lower: [0, 5], middle: [6, 8], upper: [9, 12] } a
 const notAtAge = (topic: TopicId): TopicResult => ({ score: 0, facts: [], gap: { topic, why: 'notAtAge' }, nothing: true })
 /** Gives aid, but not before kindergarten. */
 const noAidYet = (s: SchoolFacts, band: Band | null) => band === 'tk' && s.aidFromK
+const aidFact = (s: SchoolFacts, q: Quantity, band: Band | null): Fact => ({ code: 'aid', q, of: s.aidOf, fromK: !band && s.aidFromK })
 
 function aftercare(s: SchoolFacts, band: Band | null): TopicResult {
   const topic = 'aftercare'
@@ -224,7 +226,7 @@ export function scoreTopic(topic: TopicId, s: SchoolFacts, { ranges }: WizardFac
       return s.bus || s.busFrom ? known(s.bus ? 1 : 0.5, { code: 'bus', from: s.bus ? null : s.busFrom }) : none(topic)
     case 'aid':
       if (noAidYet(s, band)) return notAtAge(topic)
-      return s.aid == null ? none(topic) : known(share(s.aid.n, ranges.aid), { code: 'aid', q: s.aid, of: s.aidOf })
+      return s.aid == null ? none(topic) : known(share(s.aid.n, ranges.aid), aidFact(s, s.aid, band))
   }
 }
 
@@ -435,7 +437,7 @@ export function matchSchools(facts: WizardFacts, input: MatchInput): Results {
       .map((s) =>
         noAidYet(s, band)
           ? row(s, { gap: { topic: 'aid', why: 'notAtAge' } })
-          : row(s, { facts: s.aid ? [{ code: 'aid', q: s.aid, of: s.aidOf }] : [] }),
+          : row(s, { facts: s.aid ? [aidFact(s, s.aid, band)] : [] }),
       ),
   )
 

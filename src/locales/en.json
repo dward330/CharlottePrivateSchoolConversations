@@ -1753,7 +1753,9 @@
       },
       "aid": {
         "students": "Gives financial aid to {{num}} of its students",
-        "families": "Gives financial aid to {{num}} of its families"
+        "studentsFromK": "Gives financial aid to {{num}} of its students (none before kindergarten)",
+        "families": "Gives financial aid to {{num}} of its families",
+        "familiesFromK": "Gives financial aid to {{num}} of its families (none before kindergarten)"
       },
       "students_one": "Has {{num}} student",
       "students_other": "Has {{num}} students",
