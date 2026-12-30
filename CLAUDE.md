@@ -577,8 +577,8 @@ reason.** **It never calls a school best**: the lists are a place to start, and 
 so. **A price rule never hides a cheaper way in**: a school whose kindergarten, half-day or
 Catholic-parish price fits the limit stays on the list with a note, and so does one whose grade 5 price
 does not. **No question screen hints at the results** (user, 2026-12-30, plan `wizardnospoilers`): no count
-of schools that still fit, no badges, nothing that changes with the answers so far. A count over the whole
-roster is fine.
+of schools that still fit, no badges, and nothing else that changes with the answers so far, except the
+parent's own answers shown back to them. A count over the whole roster is fine.
 
 **A list shows its first five schools (`TOP_ROWS`) and opens to every school that fits**
 (user, 2026-12-30, plan `startshowmore`): "Show N more schools" opens the rest in place, the tab
