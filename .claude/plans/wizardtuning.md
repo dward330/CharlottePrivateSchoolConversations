@@ -1,7 +1,7 @@
 ---
 name: wizardtuning
 title: Start Here wizard — courses and NC public university questions, a fuller college score, fairness for K–8 schools, and softer wording
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-30
 branch: feat/wizardtuning
@@ -469,3 +469,40 @@ Interface text only: no overlay work.
   nearly the same order. The college and NC orders match the plan exactly.
 - **`audit:pageviews` ran in its headless mode**, so no window covered the user's browser. It measured real beacon
   posts and passed.
+- **The closing note (`results.fine`) also changed**, at review: it now names state admission records. It is one
+  more changed key for Phase 2, and it is in the step 8 table.
+
+### Adversarial review 2026-12-30
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|---|---|---|---|---|
+| 1 | 9 | 8 | 1 | 8 | 0 |
+| 2 | 4 | 4 | 0 | 4 | 0 |
+| 3 | 1 | 1 | 0 | 1 | 0 |
+| 4 | 0 | 0 | 0 | 0 | 0 |
+
+Pass 1:
+
+1. Davidson Day's creative writing cited a course not offered this year. **Fixed**, and `check:wizard` now fails on one.
+2. Charlotte Prep's speech project, talks and capstone and Gaston Day's LEAD counted as courses. **Fixed.** Hickory
+   Grove's four faith and character classes stay, since it lists them as courses.
+3. Trinity's Lower School leadership, Covenant Day's Lower School band and Hickory Grove's Upper School dance were units inside
+   a class. **Fixed**: dropped.
+4. Charlotte Latin's Lower School STEAM class did not count as engineering. **Fixed**: it does.
+5. The college text no longer named U.S. News. **Fixed.**
+6. The NC text said applicants where the counts are applications. **Fixed.**
+7. The closing note did not name state records. **Fixed.**
+8. A code comment quoted the old financial aid answers. **Fixed.**
+9. Step 13 was not finished. **Rejected**: the re-capture runs after the review by design.
+
+Pass 2:
+
+1. Trinity's Social Issues Seminar counted though Prep's capstone did not. **Fixed**: left out.
+2. Health at Charlotte Latin (Lower) and Charlotte Christian (Upper) and 3-D art at Davidson Day and Gaston Day were one
+   part of a broader class. **Fixed**: dropped.
+3. Prep shows more subjects than courses. **Fixed**: the Middle School text explains it.
+4. The plan had an old score and rule list. **Fixed.**
+
+Pass 3: 1. "Two subjects" understated a row that covers five. **Fixed**: "more than one subject".
+
+Nothing is open, and nothing was fixed without a later pass reading it.
