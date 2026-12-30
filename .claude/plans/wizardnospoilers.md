@@ -1,11 +1,11 @@
 ---
 name: wizardnospoilers
 title: Start Here wizard — no hint of the results while a parent is answering
-status: in-progress
+status: implemented
 phases: 1
 created: 2026-12-30
 branch: feat/wizardnospoilers
-prs: []
+prs: [685]
 ---
 
 # Start Here wizard — no hint of the results while a parent is answering
