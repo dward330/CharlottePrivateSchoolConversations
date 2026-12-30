@@ -537,12 +537,15 @@ the browser, not by another agent.
   tuition list. `check:wizard` holds it to the Compare note, and holds the years in the trips text to the trip records.
 - A list of five or fewer now uses the "Compare {{n}} of the top {{top}}" wording when Compare covers only some of them.
 - The ordering step's help (`q.rank.help`) now ends "The higher a row is, the more it counts." It said "The top row counts
-  the most", which a lower-rated topic at the top can disprove.
+  the most", which a lower-rated topic at the top can disprove. The labels above and below the list (`rank.most`,
+  `rank.least`) made the same claim, and now say "Most important to you" and "Least important to you".
 
 **The full list of English keys that differ from `main`, for Phase 2.** It replaces the step 8 tables where they
 disagree; the text itself is in `en.json`.
 
 - `q.rank.help`
+- `rank.most`
+- `rank.least`
 - `mode.quick.text`
 - `mode.thorough.go`
 - `mode.thorough.text`
