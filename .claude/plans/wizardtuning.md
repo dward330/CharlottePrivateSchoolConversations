@@ -1,11 +1,11 @@
 ---
 name: wizardtuning
 title: Start Here wizard — courses and NC public university questions, a fuller college score, fairness for K–8 schools, and softer wording
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-30
 branch: feat/wizardtuning
-prs: []
+prs: [684]
 ---
 
 # Start Here wizard — two new questions, a fuller college score, and softer wording
@@ -625,3 +625,13 @@ disagree; the text itself is in `en.json`.
 - `gap.ncPublic` (new)
 - `gap.endsAt8.courses` (new)
 - `gap.endsAt8.ncPublic` (new)
+
+### Phase 2 2026-12-30
+
+- 82 keys in nine catalogs, 35 of them replacing a translation of older English. `mode.thorough.go` stays as it was in ht, te, fr
+  and it, where it already read naturally.
+- No check in the build compares catalog text with the English, and `check:digits` reads only the overlay work files. A
+  scratch script compared keys, placeholders, digits and script, and found no outdated translation left.
+- "Liberal arts" and "Top NC public universities" follow the words each language already used on the school pages, where it had any.
+- The new text has not had a native-speaker review.
+- No component or CSS changed, so no design page was re-captured.
