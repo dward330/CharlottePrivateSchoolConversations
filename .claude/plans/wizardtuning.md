@@ -509,3 +509,13 @@ Pass 2:
 Pass 3: 1. "Two subjects" understated a row that covers five. **Fixed**: "more than one subject".
 
 Nothing is open, and nothing was fixed without a later pass reading it.
+
+### The user's English review 2026-12-30
+
+After the four passes, so not re-reviewed by an agent; checked in the built page by hand.
+
+- The NC explanation says what really orders the list (our adjusted rate) and that the six universities share one
+  fixed mix at every school, not equal weights. Its first sentence (`topic.ncPublic.lead`) and last sentence
+  (`topic.ncPublic.note`) are new keys, shown in bold.
+- "How we rank this list - " now starts the titles of the college and NC lists. `topic.college.list` is an existing
+  key, so Phase 2 must overwrite its nine translations.
