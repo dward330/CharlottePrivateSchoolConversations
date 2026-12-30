@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-prose="en" data-theme="light"><head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/png" href="/icon.png">
+    <link rel="apple-touch-icon" href="/icon.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Not sure which Charlotte private school to look at first? Answer 10 or 20 quick questions and see the schools that fit your child, with the reasons.">
+    <title>Find a Charlotte private school to start with — Charlotte School Insights</title>
+
+    <!-- Site-wide SEO / social defaults. src/lib/head.ts OVERRIDES every one of
+         these per route at runtime, and scripts/prerender.mjs bakes the
+         per-page values into each file in dist/ — so what a crawler or a
+         link-preview scraper downloads is already page-specific. These are the
+         fallback for any route that somehow renders without that effect.
+         og:image and canonical must be ABSOLUTE: social scrapers ignore
+         relative URLs. -->
+    <link rel="canonical" href="https://charlotteschoolinsights.com/start/">
+    <meta property="og:site_name" content="Charlotte School Insights">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Find a Charlotte private school to start with — Charlotte School Insights">
+    <meta property="og:description" content="Not sure which Charlotte private school to look at first? Answer 10 or 20 quick questions and see the schools that fit your child, with the reasons.">
+    <meta property="og:url" content="https://charlotteschoolinsights.com/start/">
+    <meta property="og:image" content="https://charlotteschoolinsights.com/og/start.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Find a Charlotte private school to start with — Charlotte School Insights">
+    <meta name="twitter:description" content="Not sure which Charlotte private school to look at first? Answer 10 or 20 quick questions and see the schools that fit your child, with the reasons.">
+    <meta name="twitter:image" content="https://charlotteschoolinsights.com/og/start.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&amp;family=Barlow:wght@400;500;600;700&amp;display=swap">
+    <!-- Pin the saved theme before first paint so there's no light/dark flash.
+         Mirrors src/lib/theme.ts; with nothing saved we fall through to the
+         prefers-color-scheme rules in index.css until React mounts. -->
+    <script>
+      try {
+        var t = localStorage.getItem('cs-theme')
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t
+      } catch (e) {}
+    </script>
+
+    <!-- Suppress the pre-rendered ENGLISH markup for a non-English reader,
+         before the browser paints it.
+
+         Every page in dist/ is pre-rendered in English (scripts/prerender.mjs)
+         so crawlers get real content. That markup is on disk, so the browser
+         paints it immediately — while React can only replace it after the
+         locale catalog loads. `await ready` in src/main.tsx gates React's
+         render, NOT the browser's paint of static HTML, so a Spanish reader
+         loading a bare /school/cannon/ saw English for ~20-60ms first (measured
+         under 6x CPU throttle: English headline on screen at +120ms, Spanish at
+         +180ms). Before pre-rendering there was no such flash — the shell was
+         empty — so this is a regression the pre-render introduced, not a
+         pre-existing i18n issue.
+
+         Same shape as the theme pin above: read the preference before first
+         paint. We hide rather than translate — this must stay tiny and
+         dependency-free — and src/lib/i18n.ts reveals it again once the catalog
+         is live. English readers (the overwhelming majority, and every crawler)
+         are untouched and still get an instant paint of real content.
+
+         Mirrors the resolution order in i18n.ts: ?lang= wins, then the saved
+         choice, then the browser's languages. Kept deliberately loose — any
+         non-'en' match hides, because a false positive costs one paint while a
+         false negative shows the wrong language. If JS is off, nothing runs and
+         the English content stays visible, which is the right fallback. -->
+    <script>
+      ;(function () {
+        try {
+          var pick = null
+          var q = /[?&]lang=([^&#]+)/.exec(location.search)
+          if (q) pick = decodeURIComponent(q[1])
+          if (!pick) pick = localStorage.getItem('csc.lang')
+          if (!pick && navigator.languages) pick = navigator.languages[0]
+          if (!pick) pick = navigator.language
+          // A shared Start Here link (/start/#v=1&…) opens on a question or on
+          // someone's results, but the file on disk holds the wizard's first
+          // screen. Hold it back the same way, or that screen flashes first.
+          var shared = /^\/start\//.test(location.pathname) && location.hash.length > 1
+          if (shared || (pick && pick.toLowerCase().split('-')[0] !== 'en')) {
+            document.documentElement.setAttribute('data-i18n-pending', '')
+          }
+        } catch (e) {}
+      })()
+    </script>
+
+    <!-- Keep the app's OWN address-bar writes from counting as Cloudflare
+         page-views. Must run BEFORE the beacon — which is why it is an inline
+         classic script here, not code in src/main.tsx.
+
+         The beacon (beacon.min.js 2026.10.1, `"spa": true`) listens to
+         `navigation`'s `navigate` event wherever the Navigation API exists
+         (Chrome/Edge, recent Safari and Firefox), and logs a page-view for
+         EVERY same-document navigation to a different URL — replaceState and
+         hash changes included, not just pushState. So opening a card (which
+         shows its deep link via replaceState), the replaceState half of
+         pushRoute(), and a language switch each logged a phantom second view
+         of the same page.
+
+         quietReplaceUrl() in src/lib/analytics.ts raises window.__cscQuietUrl
+         around its replaceState; the `navigate` event fires synchronously
+         inside that call, and this listener stops it reaching the beacon.
+         Measured 2026-11-14 against the live beacon: 1 phantom view without
+         the guard, 0 with it, URL still updated.
+
+         The second test is for the Start Here wizard, whose questions are
+         history entries on one page. Browser Back between two of them is a
+         `traverse` from /start/ to /start/, and counted as a false view each
+         time (measured 2026-12-29). A Back that comes from another page still
+         counts, because the paths differ.
+
+         Two things that were measured NOT to work, so do not "simplify":
+         - Registering this later (src/main.tsx awaits the locale catalog at
+           top level, and the deferred beacon can run during that await).
+           Listener ORDER is the only thing that silences the beacon.
+         - `{ capture: true }`: it does not reorder listeners on `navigation`.
+         Never call preventDefault() here — that would cancel the URL change.
+         `npm run audit:pageviews` counts real beacon POSTs and is the check. -->
+    <script>
+      ;(function () {
+        try {
+          window.__cscQuietUrl = false
+          if (window.navigation && navigation.addEventListener) {
+            navigation.addEventListener('navigate', function (e) {
+              var start = /^\/start\//
+              if (
+                window.__cscQuietUrl ||
+                (e.navigationType === 'traverse' &&
+                  start.test(location.pathname) &&
+                  start.test(new URL(e.destination.url).pathname))
+              ) {
+                e.stopImmediatePropagation()
+              }
+            })
+          }
+        } catch (e) {}
+      })()
+    </script>
+    <style>
+      /* Paired with the script above. Only the pre-rendered body is hidden;
+         the page keeps its background so this reads as a normal load, not a
+         blank flash. Cleared by src/lib/i18n.ts when the catalog is live, and
+         by an animation-driven failsafe below if that never happens. */
+      html[data-i18n-pending] body {
+        visibility: hidden;
+      }
+      /* Failsafe: if the catalog never loads (bundle 404, offline), reveal the
+         English content anyway rather than stranding the reader on a blank
+         page. A CSS animation needs no JS to fire, so this holds even if the
+         module that clears the attribute never runs at all. */
+      @keyframes i18n-reveal {
+        to {
+          visibility: visible;
+        }
+      }
+      html[data-i18n-pending] body {
+        animation: i18n-reveal 0s linear 2s forwards;
+      }
+    </style>
+    <script type="module" crossorigin="" src="/assets/index-CKa22fsk.js"></script>
+    <link rel="stylesheet" crossorigin="" href="/assets/index-D6ebuHPu.css">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><link rel="alternate" hreflang="en" href="https://charlotteschoolinsights.com/start/"><link rel="alternate" hreflang="es" href="https://charlotteschoolinsights.com/start/?lang=es"><link rel="alternate" hreflang="bn" href="https://charlotteschoolinsights.com/start/?lang=bn"><link rel="alternate" hreflang="ht" href="https://charlotteschoolinsights.com/start/?lang=ht"><link rel="alternate" hreflang="te" href="https://charlotteschoolinsights.com/start/?lang=te"><link rel="alternate" hreflang="fr" href="https://charlotteschoolinsights.com/start/?lang=fr"><link rel="alternate" hreflang="fa" href="https://charlotteschoolinsights.com/start/?lang=fa"><link rel="alternate" hreflang="it" href="https://charlotteschoolinsights.com/start/?lang=it"><link rel="alternate" hreflang="hi" href="https://charlotteschoolinsights.com/start/?lang=hi"><link rel="alternate" hreflang="ar" href="https://charlotteschoolinsights.com/start/?lang=ar"><link rel="alternate" hreflang="x-default" href="https://charlotteschoolinsights.com/start/"></head>
+  <body>
+    <div id="root"><div class="app"><nav class="topnav"><a class="brand" href="/" aria-label="Charlotte Private School Conversations — home"><img class="brand-logo" alt="" src="/logo.png"><span class="brand-name">Charlotte School Insights</span></a><div class="nav-actions"><a class="btn ghost small contact" href="mailto:k12schoolResearcher@gmail.com?subject=Charlotte%20School%20Insights%20%E2%80%94%20Inquiry" title="Email k12schoolResearcher@gmail.com" aria-label="Contact us"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14"></rect><path d="m3 7 9 6 9-6"></path></svg><span class="contact-label">Contact us</span></a><div class="lang-picker"><button type="button" class="lang-trigger" aria-expanded="false" aria-label="Language"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.5 2.6 2.5 15.4 0 18M12 3c-2.5 2.6-2.5 15.4 0 18"></path></svg><span class="lang-trigger-name">English</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"></path></svg></button></div><button type="button" class="theme-toggle" title="Switch to dark theme" aria-label="Switch to dark theme"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20.5 14.3A8.6 8.6 0 0 1 9.7 3.5a8.6 8.6 0 1 0 10.8 10.8Z" fill="currentColor"></path></svg></button></div></nav><main><div class="page wz-page"><div class="wz"><p class="eyebrow">Start here</p><h1 class="wz-h1" tabindex="-1">Find the schools to look at first</h1><p class="wz-lede">Tell us about your child and what matters to your family. We match your answers to our research on 14 Charlotte-area private schools and show you where to begin.</p><div class="wz-modes"><button type="button" class="wz-mode wz-c-basics"><span class="wz-mode-kicker">Quick</span><span class="wz-mode-count"><span class="wz-mode-n">10</span><span class="wz-mode-unit">questions</span></span><span class="wz-mode-time">About 2 minutes</span><span class="wz-mode-desc">The basics, plus the five things parents ask about most: class size, college, sports, the arts and clubs.</span><span class="wz-mode-go">Start quick<svg class="wz-flip" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></button><button type="button" class="wz-mode wz-c-beyond"><span class="wz-mode-kicker">Thorough</span><span class="wz-mode-count"><span class="wz-mode-n">20</span><span class="wz-mode-unit">questions</span></span><span class="wz-mode-time">About 5 minutes</span><span class="wz-mode-desc">Everything in Quick, plus school size, advanced classes, STEM, travel, and day-to-day needs like buses and after-school care.</span><span class="wz-mode-go">Start thorough<svg class="wz-flip" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></button></div><ul class="wz-promises"><li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Every question is multiple choice</li><li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Skip any question you are not sure about</li><li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>We do not save your answers</li></ul></div></div></main><footer class="footer"><p>Independent research on Charlotte-area private schools. Our notes are short, lightly edited versions of source documents, so please check the details with each school.</p></footer><button type="button" class="back-to-top " aria-label="Back to top" aria-hidden="true" tabindex="-1"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 12l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button></div></div>
+
+    <!-- Cloudflare Web Analytics — privacy-first, cookieless traffic stats
+         (visits, unique-visitor counts, per-page views, visitor country). Free.
+         Dashboard: Cloudflare → Analytics → Web analytics, site
+         charlotteschoolinsights.com. See src/lib/analytics.ts for the SPA
+         page-view hook this app needs on top of the beacon.
+         Since 2026.10.1 the beacon counts same-document navigations through
+         the Navigation API (replaceState included); the `navigate` guard in
+         <head> is what keeps the app's own URL writes (quietReplaceUrl) from
+         counting. `npm run audit:pageviews` measures it.
+         (Token was 1fd5db08… while the site lived at dward330.github.io; Cloudflare
+         issues one token per site, so moving to the custom domain changed it.) -->
+    <script type="module" defer="" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;9f82699093284a7084d5fbd2aeda1457&quot;, &quot;spa&quot;: true}"></script>
+  
+
+</body></html>
