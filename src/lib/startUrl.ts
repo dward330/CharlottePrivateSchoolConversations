@@ -59,6 +59,10 @@ export function encodeStart(state: WizardState): string {
   return '#' + parts.map(([k, v]) => `${k}=${encodeURIComponent(v)}`).join('&')
 }
 
+/** The learning support answers before 2026-12-30, as they are now. Links with the old ones
+ *  have been shared since 2026-12-29, so they keep working. */
+const OLD_SUPPORT: Record<string, string> = { yes: 'very', maybe: 'some', no: 'not' }
+
 export function decodeStart(hash: string): WizardState {
   const text = hash.replace(/^#/, '')
   if (!text || text.startsWith('/')) return INTRO
@@ -73,7 +77,8 @@ export function decodeStart(hash: string): WizardState {
 
   const answers: Answers = {}
   for (const q of asked) {
-    const value = params.get(q.id)
+    const written = params.get(q.id)
+    const value = q.id === 'support' && written !== null ? (OLD_SUPPORT[written] ?? written) : written
     if (value !== null && valuesOf(q).includes(value)) answers[q.id] = value
   }
   const named = (key: string) => [...new Set((params.get(key) ?? '').split('.'))]

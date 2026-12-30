@@ -48,6 +48,7 @@
  * measurable.
  */
 import { chromium } from 'playwright'
+import { questionsFor } from '../src/data/startWizard.ts'
 
 const args = process.argv.slice(2)
 const val = (f, d) => { const i = args.indexOf(f); return i === -1 ? d : args[i + 1] }
@@ -55,6 +56,8 @@ const BASE = val('--base', 'http://localhost:4173').replace(/\/$/, '')
 const HEADLESS = args.includes('--headless')
 /** How long to wait for the beacon to report after an action. */
 const QUIET = 4000
+/** Quick's questions before the ordering step, each answered with one click. */
+const TILES = questionsFor('quick').length - 1
 
 try {
   const r = await fetch(`${BASE}/`)
@@ -318,14 +321,14 @@ function expect(label, got, want, s) {
   if ((await heading()) !== first) failures.push(`wizard: four Backs landed on "${await heading()}", expected "${first}"`)
   const done = ['/', '/start/', '/start/quick/', '/start/quick/finished/']
   await step('answer the rest and finish', done, async () => {
-    for (let i = 0; i < 9; i++) await tile(0)
+    for (let i = 0; i < TILES; i++) await tile(0)
     await page.locator('.wz-ib:not(:disabled)').first().click()
     await page.locator('.wz-btn-go').click()
   })
   await step('open a tab, change answers, finish again', done, async () => {
     await page.locator('.wz-tab').nth(1).click()
     await page.locator('.wz-actions .wz-btn').first().click()
-    for (let i = 0; i < 9; i++) await tile(0)
+    for (let i = 0; i < TILES; i++) await tile(0)
     await page.locator('.wz-btn-go').click()
   })
   const shared = page.url()

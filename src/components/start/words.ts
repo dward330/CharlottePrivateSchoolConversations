@@ -35,6 +35,8 @@ export function useStartWords(): StartWords {
       }
       return q.how === 'exact' ? show(q.n) : t(`wizard.num.${q.how}`, { n: show(q.n) })
     }
+    /** 0.6236 → "62%" */
+    const percent = (rate: number) => `${number(Math.round(rate * 100))}%`
     const counted = (code: string, n: number) => w(`fact.${code}`, { count: n, num: number(n) })
     const measured = (code: string, q: Quantity) => w(`fact.${code}`, { count: q.to ?? q.n, num: quantity(q) })
 
@@ -46,9 +48,26 @@ export function useStartWords(): StartWords {
       switch (f.code) {
         case 'ratio':
           return w(`fact.ratio.${f.per}`, { num: quantity(f.q) })
-        case 'top75':
+        case 'ivy':
         case 'ivyPlus':
+        case 'top75':
+        case 'lac75':
+        case 'power4':
           return w(`fact.${f.code}.${f.list}`, { n: number(f.n), of: number(f.of) })
+        case 'courses':
+        case 'subjects':
+          return counted(`${f.code}.${f.level}`, f.n)
+        case 'ncAdjusted':
+          return w('fact.ncAdjusted', { percent: percent(f.rate) })
+        case 'ncPooled':
+        case 'ncBrief':
+        case 'ncCampus':
+          return w(`fact.${f.code}`, {
+            percent: percent(f.accepted / f.applied),
+            accepted: number(f.accepted),
+            applied: number(f.applied),
+            ...(f.code === 'ncCampus' ? { name: f.name } : {}),
+          })
         case 'advanced': {
           const [a, b] = f.parts
           const type = (x: string) => t(`wizard.courseType.${x}`)
@@ -56,6 +75,8 @@ export function useStartWords(): StartWords {
             ? w('fact.advancedTwo', { n1: number(a.n), type1: type(a.type), n2: number(b.n), type2: type(b.type) })
             : w('fact.advancedOne', { n: number(a.n), type: type(a.type) })
         }
+        case 'areas':
+        case 'departments':
         case 'stemClubs':
         case 'stemCourses':
         case 'd1':

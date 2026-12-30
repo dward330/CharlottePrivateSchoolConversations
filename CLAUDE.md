@@ -548,15 +548,17 @@ and [`src/data/transportation/README.md`](src/data/transportation/README.md).
 
 ### Start Here wizard
 
-**The Start Here wizard** (`/start/`, plan `startherewizard`, 2026-12-29) asks a parent 10 (Quick) or
-20 (Thorough) multiple-choice questions and lists the schools to look at first, from a banner on
+**The Start Here wizard** (`/start/`, plan `startherewizard`, 2026-12-29) asks a parent 11 (Quick) or
+22 (Thorough) multiple-choice questions and lists the schools to look at first, from a banner on
 the home page. Its design is the design project page *Start Here Wizard*. The questions are in
 `src/data/startWizard.ts`, the facts in `src/lib/startFacts.ts` and `startSources.ts`, the matching in
 `src/lib/startMatch.ts`, and the text in the `wizard.*` locale keys. `npm run check:wizard` (in the
 build) holds the rules below, and that every school can appear in the first five of a list.
 
 **It holds no research of its own except the STEM counts** (`src/data/stemPrograms.ts`, counted from
-`source-material/student-clubs/_stem/`). Everything else is read from data the app already shows, so
+`source-material/student-clubs/_stem/`) **and which subjects each course list covers**
+(`src/data/courseSubjects.ts`: a typed claim per subject, citing the course row that shows it, as
+`artsMatrix.ts` does). Everything else is read from data the app already shows, so
 a figure is fixed at its source, never here. **A cell it cannot read fails the build** rather than
 counting as zero. **A Compare cell's note counts as part of the cell**: care by the child's age, whose
 share the aid figure is and whether aid starts at kindergarten, and what a college or camp count covers are typed in
@@ -568,7 +570,9 @@ Seven rules travel with it. **Answers live only in the URL hash**: never in the 
 analytics or a server, because the page promises "We do not save your answers". **Grade, faith and
 tuition limit are must-haves**; everything else, area included, only moves a school up or down.
 **Fit is a word and a five-step meter, never a percent.** **A fact we do not hold scores nothing and
-shows a dashed gap chip**, never "does not offer". **Every school left out is named with its
+shows a dashed gap chip**, never "does not offer"; the exception is a topic about high school
+results, which does not count for or against a school that ends at grade 8 (the chip still shows, and
+a school left with nothing to judge has no fit and goes last). **Every school left out is named with its
 reason.** **It never calls a school best**: the lists are a place to start, and the closing note says
 so. **A price rule never hides a cheaper way in**: a school whose kindergarten, half-day or
 Catholic-parish price fits the limit stays on the list with a note, and so does one whose grade 5 price
@@ -580,6 +584,21 @@ badge counts them all, and the Compare button stays on the first five and says s
 names the schools that fit but that it cannot place, each with its gap wording**, in a closed line
 below, and a topic that can place no school gets that line in place of a list. `check:wizard` holds each list plus that line to the schools that fit, and counts a school as
 recommended only when it is in a list's first five.
+
+**How four lists are scored** (user, 2026-12-30, plan `wizardtuning`; the numbers are in
+`startMatch.ts` and `startFacts.ts`, and `check:wizard` holds them):
+
+- **Colleges** count in the user's order: Ivy League, Ivy Plus, top 75 national universities, top 75
+  liberal arts colleges, Power 4. A group with no college shows no tag.
+- **Range of courses** goes by the child's grade level: courses and subjects count 40% each and
+  departments (Middle School: subject areas) 20%. Lower School is judged on subjects alone. The list has
+  a Compare button only for Upper School, or when no grade was given.
+- **NC public universities** are ordered by an adjusted admit rate, five fall terms pooled. Each
+  university's rate moves toward the average as if the school had 50 more average applicants there, and
+  the six rates are then combined with the same weights for every school. **Never order schools by the
+  plain total**: it rewards a school whose students applied to the easier universities. Both figures and every
+  count show, and this list appears whenever the topic is rated, so a page can hold seven lists.
+- **Lowest tuition** is left out when the parent answered "No limit", unless it would be the only list.
 
 **It is the one place that pushes history.** Each question is a `quietPushUrl()` entry, so the phone's
 Back goes back one question; everything else still uses `quietReplaceUrl()`. Only a start and a finish

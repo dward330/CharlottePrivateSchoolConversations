@@ -16,6 +16,7 @@
 import type { Route } from './router.ts'
 import { schoolBySlug, topics, topicsForSchool, comparableTopics } from './manifest.ts'
 import { BRANDS } from '../data/brands.ts'
+import { questionsFor } from '../data/startWizard.ts'
 import { TRANSLATED } from './i18n.ts'
 import { syncCanonicalHash } from './canonicalHash.ts'
 
@@ -212,7 +213,8 @@ export function metaForRoute(route: Route): PageMeta {
     return {
       title: `Find a Charlotte private school to start with — ${SITE_NAME}`,
       description: describe(
-        'Not sure which Charlotte private school to look at first? Answer 10 or 20 quick questions ' +
+        'Not sure which Charlotte private school to look at first? Answer ' +
+          `${questionsFor('quick').length} or ${questionsFor('thorough').length} quick questions ` +
           'and see the schools that fit your child, with the reasons.',
       ),
       path: '/start/',

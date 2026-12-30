@@ -37,7 +37,7 @@ export function SchoolRow({ words, row, place, priceLeads }: Props) {
         {note && <p className="wz-res-note">{words.note(note)}</p>}
         {(row.facts.length > 0 || row.gap) && (
           <ul className="wz-facts">
-            {row.facts.map((f) => <li key={f.code} className="wz-fact">{words.fact(f)}</li>)}
+            {row.facts.map((f) => <li key={f.code === 'ncCampus' ? f.name : f.code} className="wz-fact">{words.fact(f)}</li>)}
             {row.gap && <li className="wz-fact is-gap">{words.gap(row.gap)}</li>}
           </ul>
         )}

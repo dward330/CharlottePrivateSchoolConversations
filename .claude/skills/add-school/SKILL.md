@@ -769,6 +769,9 @@ The brief must carry, explicitly:
     earlier Friday close; whether aid starts only at kindergarten, the aid share is of families,
     the college list is where graduates enrolled, or the only camp list is from a past summer;
     and a bus known only from the school's fee list;
+  - a row in `src/data/courseSubjects.ts`: the different subjects its Lower, Middle and Upper
+    School course lists cover, each citing a course row by exact title (`null` for a division it
+    does not teach or lists no subjects for);
   - a STEM row in `src/data/stemPrograms.ts`, counted from a record the plan writes at
     `source-material/student-clubs/_stem/<slug>.md`: a robotics team, its STEM clubs, and its
     AP, IB and college-level science, math and computer science courses. The school's own live

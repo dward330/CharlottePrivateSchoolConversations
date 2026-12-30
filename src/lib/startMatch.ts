@@ -10,6 +10,10 @@
 //   Must-haves (grade, faith, tuition limit) leave a school out. Nothing else does.
 //   A rated topic scores 0 to 1 against the roster's own smallest and largest values.
 //   A school we hold no figure for scores nothing on that topic and shows a gap chip.
+//   ONE EXCEPTION: a topic about high school results never counts against a school that ends
+//   at grade 8. It adds nothing to the school's points or to the points it could have earned
+//   (`notCounted`), and the chip still shows (plan `wizardtuning`). When that leaves nothing
+//   to judge such a school by, it has no fit and goes last.
 //   Weight = the answer (3 or 1) times a boost from the parent's order (1.5 down to 0.75).
 //   Area adds weight 2 and size 1.5. They move schools up and never leave one out.
 
@@ -17,7 +21,25 @@ import {
   MAX_LISTS, MAX_TOPIC_LISTS, RANK_DONE, SCALES, SIZE_LIMITS, questionsFor,
   type CategoryId, type Mode, type QuestionId, type TopicId,
 } from '../data/startWizard.ts'
-import type { CourseCount, Quantity, Range, SchoolFacts, WizardFacts } from './startFacts.ts'
+import type { CourseCount, CourseRange, Quantity, Range, SchoolFacts, Share, WizardFacts } from './startFacts.ts'
+
+/** The groups of colleges the college score counts, first counts most (the user's order,
+ *  2026-12-30). They overlap: an Ivy League college is in the first three. */
+export const COLLEGE_WEIGHTS = { ivy: 0.3, ivyPlus: 0.25, top75: 0.2, lac75: 0.15, power4: 0.1 } as const
+export type CollegeGroup = keyof typeof COLLEGE_WEIGHTS
+
+/** The range-of-courses score in Middle and Upper School. Departments count least, because
+ *  each school draws those lines itself. Lower School is judged on subjects alone: some
+ *  schools list a subject once and others once per grade, so row counts do not compare. */
+export const COURSE_WEIGHTS: Record<keyof CourseRange, number> = { courses: 0.4, subjects: 0.4, departments: 0.2 }
+export type CourseLevel = 'lower' | 'middle' | 'upper'
+/** The division whose courses a parent sees. With no age given, Upper School. */
+export const courseLevel = (band: string | null | undefined): CourseLevel =>
+  band === 'tk' || band === 'lower' ? 'lower' : band === 'middle' ? 'middle' : 'upper'
+
+/** How far apart two NC admit rates are, from no marks to full marks. The schools run only
+ *  from about 52% to 62%, so a lowest-to-highest scale would turn small gaps into 0 and 1. */
+const NC_SPREAD = 0.2
 
 export type Answers = Partial<Record<QuestionId, string>>
 export type Band = 'tk' | 'lower' | 'middle' | 'upper'
@@ -50,7 +72,15 @@ export type FitNote =
 
 export type Fact =
   | { code: 'ratio'; q: Quantity; per: SchoolFacts['ratioOf'] }
-  | { code: 'top75' | 'ivyPlus'; n: number; of: number; list: SchoolFacts['collegeList'] }
+  | { code: CollegeGroup; n: number; of: number; list: SchoolFacts['collegeList'] }
+  | { code: 'courses'; n: number; level: 'middle' | 'upper' }
+  | { code: 'subjects'; n: number; level: CourseLevel }
+  | { code: 'areas' | 'departments'; n: number }
+  /** The adjusted rate that orders the NC list. Never shown without `ncPooled` under it. */
+  | { code: 'ncAdjusted'; rate: number }
+  /** The plain rate, with its counts. `ncBrief` is the same figure where the list is not about NC. */
+  | { code: 'ncPooled' | 'ncBrief'; accepted: number; applied: number }
+  | { code: 'ncCampus'; name: string; accepted: number; applied: number }
   | { code: 'advanced'; parts: CourseCount[] }
   | { code: 'stemCourses'; n: number }
   | { code: 'stemClubs'; n: number }
@@ -131,13 +161,18 @@ type TopicResult = {
   score: number | null
   /** What earned the score, the ordering figure first. */
   facts: Fact[]
+  /** The fact to show on a list that is not about this topic, when it is not the first one. */
+  brief?: Fact
   gap: Gap | null
   /** Nothing of this kind was found, so the school is not on this topic's own list. */
   nothing?: true
+  /** A high school topic, and a school that ends at grade 8: the topic does not count for it. */
+  notCounted?: true
 }
 
 const none = (topic: TopicId, endsAt8 = false): TopicResult => ({
   score: null, facts: [], gap: { topic, why: endsAt8 ? 'endsAt8' : 'unknown' },
+  ...(endsAt8 ? { notCounted: true as const } : {}),
 })
 const known = (score: number, ...facts: Fact[]): TopicResult => ({ score: clamp(score), facts, gap: null })
 
@@ -169,7 +204,7 @@ function aftercare(s: SchoolFacts, band: Band | null): TopicResult {
   return known(covered * week + (1 - covered) * later, { code: 'pickup', ...care, lowerSchool: false })
 }
 
-export function scoreTopic(topic: TopicId, s: SchoolFacts, { ranges }: WizardFacts, band: Band | null): TopicResult {
+export function scoreTopic(topic: TopicId, s: SchoolFacts, { ranges, ncPublic }: WizardFacts, band: Band | null): TopicResult {
   switch (topic) {
     case 'classes': {
       const middle = band === 'middle' && s.perTeacherMiddle != null
@@ -182,12 +217,47 @@ export function scoreTopic(topic: TopicId, s: SchoolFacts, { ranges }: WizardFac
     }
     case 'college': {
       if (!s.hasHighSchool) return none(topic, true)
-      if (!s.top75 || !s.ivyPlus) return none(topic)
+      const groups = (Object.keys(COLLEGE_WEIGHTS) as CollegeGroup[]).map((code) => ({ code, share: s[code] }))
+      if (groups.some((g) => !g.share)) return none(topic)
+      const all = groups as { code: CollegeGroup; share: Share }[]
+      const score = all.reduce((sum, { code, share: x }) => sum + (COLLEGE_WEIGHTS[code] * x.n) / x.of, 0)
+      // A group with no college on the list gets no tag, unless there is nothing else to show.
+      const some = all.filter((g) => g.share.n > 0)
+      const shown = some.length ? some : all.filter((g) => g.code === 'top75')
+      return known(score, ...shown.map(({ code, share: x }): Fact => ({ code, ...x, list: s.collegeList })))
+    }
+    case 'courses': {
+      const level = courseLevel(band)
+      if (level === 'upper' && !s.hasHighSchool) return none(topic, true)
+      if (level === 'lower') {
+        const n = s.courseRange.lower?.subjects
+        return n == null ? none(topic) : known(share(n, ranges.lowerCourses.subjects), { code: 'subjects', n, level })
+      }
+      const have = s.courseRange[level]
+      if (!have) return none(topic)
+      const most = level === 'upper' ? ranges.upperCourses : ranges.middleCourses
       return known(
-        0.5 * (s.top75.n / s.top75.of) + 0.5 * (s.ivyPlus.n / s.ivyPlus.of),
-        { code: 'top75', ...s.top75, list: s.collegeList },
-        { code: 'ivyPlus', ...s.ivyPlus, list: s.collegeList },
+        COURSE_WEIGHTS.courses * softShare(have.courses, most.courses) +
+          COURSE_WEIGHTS.subjects * share(have.subjects, most.subjects) +
+          COURSE_WEIGHTS.departments * share(have.departments, most.departments),
+        { code: 'courses', n: have.courses, level },
+        { code: 'subjects', n: have.subjects, level },
+        { code: level === 'upper' ? 'departments' : 'areas', n: have.departments },
       )
+    }
+    case 'ncPublic': {
+      if (!s.hasHighSchool) return none(topic, true)
+      if (!s.ncPublic || !ncPublic) return none(topic)
+      const { universities, applied, accepted, adjusted } = s.ncPublic
+      return {
+        ...known(
+          0.5 + (adjusted - ncPublic.typical) / NC_SPREAD,
+          { code: 'ncAdjusted', rate: adjusted },
+          { code: 'ncPooled', accepted, applied },
+          ...universities.filter((u) => u.applied > 0).map((u): Fact => ({ code: 'ncCampus', ...u })),
+        ),
+        brief: { code: 'ncBrief', accepted, applied },
+      }
     }
     case 'advanced': {
       if (!s.hasHighSchool) return none(topic, true)
@@ -325,11 +395,13 @@ export function weightsOf(rated: readonly RatedTopic[], ranked: boolean): Map<To
 
 const AREA_WEIGHT = 2
 const SIZE_WEIGHT = 1.5
-const SIZES = ['small', 'medium', 'large'] as const
+/** The sizes each answer accepts, first to last: 0 small, 1 medium, 2 large. */
+const SIZES: Record<string, readonly [number, number]> = { small: [0, 0], medium: [1, 1], mediumUp: [1, 2], large: [2, 2] }
 
-function sizeScore(s: SchoolFacts, want: string): number {
+export function sizeScore(s: Pick<SchoolFacts, 'students'>, want: string): number {
   const have = s.students < SIZE_LIMITS.mediumFrom ? 0 : s.students <= SIZE_LIMITS.mediumTo ? 1 : 2
-  const apart = Math.abs(have - (SIZES as readonly string[]).indexOf(want))
+  const [from, to] = SIZES[want]
+  const apart = Math.max(from - have, have - to, 0)
   return apart === 0 ? 1 : apart === 1 ? 0.4 : 0
 }
 
@@ -364,17 +436,22 @@ export function matchSchools(facts: WizardFacts, input: MatchInput): Results {
     if (note) notes.set(s.slug, note)
   }
 
-  type Scored = { score: number; topics: { id: TopicId; points: number; result: TopicResult }[] }
+  /** `score` is null when nothing the parent rated can judge this school. */
+  type Scored = { score: number | null; topics: { id: TopicId; points: number; result: TopicResult }[] }
   const scored = new Map<string, Scored>()
   for (const s of fits) {
     let got = 0
     let possible = 0
+    let judged = size != null
     const topics: Scored['topics'] = []
     for (const [id, weight] of weights) {
       const result = scoreTopic(id, s, facts, band)
       const points = weight * (result.score ?? 0)
-      possible += weight
-      got += points
+      if (!result.notCounted) {
+        possible += weight
+        got += points
+        judged = true
+      }
       topics.push({ id, points, result })
     }
     if (area) {
@@ -385,10 +462,11 @@ export function matchSchools(facts: WizardFacts, input: MatchInput): Results {
       possible += SIZE_WEIGHT
       got += SIZE_WEIGHT * sizeScore(s, size)
     }
-    scored.set(s.slug, { score: possible ? got / possible : 0, topics })
+    // Area alone would make such a school first with a perfect score.
+    scored.set(s.slug, { score: hasFit && !judged ? null : possible ? got / possible : 0, topics })
   }
   const fitOf = (s: SchoolFacts) => scored.get(s.slug)!
-  const byFit = (a: SchoolFacts, b: SchoolFacts) => fitOf(b).score - fitOf(a).score || (a.name < b.name ? -1 : 1)
+  const byFit = (a: SchoolFacts, b: SchoolFacts) => (fitOf(b).score ?? -1) - (fitOf(a).score ?? -1) || (a.name < b.name ? -1 : 1)
 
   const row = (school: SchoolFacts, extra: Partial<Row>): Row => ({
     school,
@@ -406,14 +484,14 @@ export function matchSchools(facts: WizardFacts, input: MatchInput): Results {
     const { score, topics } = fitOf(school)
     const earned = topics.filter((x) => x.result.score != null).sort((a, b) => b.points - a.points)
     const strong = earned.filter((x) => x.result.score! >= 0.5).slice(0, 3)
-    const shown = (strong.length ? strong : earned.filter((x) => !x.result.nothing).slice(0, 1)).map((x) => x.result.facts[0])
+    const shown = (strong.length ? strong : earned.filter((x) => !x.result.nothing).slice(0, 1)).map((x) => x.result.brief ?? x.result.facts[0])
     if (size && sizeScore(school, size) === 1) shown.push({ code: 'students', n: school.students })
     if (area && school.area === area) shown.push({ code: 'inCity', city: school.city })
     const gaps = topics.filter((x) => x.result.gap).sort((a, b) => weights.get(b.id)! - weights.get(a.id)!)
     return row(school, {
       facts: shown,
       gap: gaps[0]?.result.gap ?? null,
-      fit: { score, word: fitWord(score), bars: Math.max(1, Math.round(score * 5)) },
+      fit: score === null ? null : { score, word: fitWord(score), bars: Math.max(1, Math.round(score * 5)) },
     })
   }
 
@@ -425,7 +503,8 @@ export function matchSchools(facts: WizardFacts, input: MatchInput): Results {
   if (hasFit) add('overall', 'rank', [...fits].sort(byFit).map(fitRow))
 
   const noList: Results['noList'] = []
-  for (const topic of rated.slice(0, MAX_TOPIC_LISTS)) {
+  // The NC list shows whenever it is asked for, however low it sits in the parent's order.
+  for (const topic of rated.filter((t, i) => i < MAX_TOPIC_LISTS || t.id === 'ncPublic')) {
     const result = new Map(fits.map((s) => [s.slug, scoreTopic(topic.id, s, facts, band)]))
     const score = (s: SchoolFacts) => result.get(s.slug)!.score
     const placed = (s: SchoolFacts) => score(s) != null && !result.get(s.slug)!.nothing
@@ -448,21 +527,24 @@ export function matchSchools(facts: WizardFacts, input: MatchInput): Results {
     )
   }
 
-  add(
-    'tuition',
-    'basics',
-    fits
-      .filter((s) => priceFor(s, band))
-      .sort((a, b) => priceFor(a, band)!.amount - priceFor(b, band)!.amount || byFit(a, b))
-      .map((s) =>
-        noAidYet(s, band)
-          ? row(s, { gap: { topic: 'aid', why: 'notAtAge' } })
-          : row(s, { facts: s.aid ? [aidFact(s, s.aid, band)] : [] }),
-      ),
-  )
+  const near = area ? fits.filter((s) => s.area === area).sort(byFit) : []
+  // A parent who said "No limit" does not need the cheapest first, unless it is all we can show.
+  if (answers.budget !== 'any' || (lists.length === 0 && near.length === 0)) {
+    add(
+      'tuition',
+      'basics',
+      fits
+        .filter((s) => priceFor(s, band))
+        .sort((a, b) => priceFor(a, band)!.amount - priceFor(b, band)!.amount || byFit(a, b))
+        .map((s) =>
+          noAidYet(s, band)
+            ? row(s, { gap: { topic: 'aid', why: 'notAtAge' } })
+            : row(s, { facts: s.aid ? [aidFact(s, s.aid, band)] : [] }),
+        ),
+    )
+  }
 
   if (area) {
-    const near = fits.filter((s) => s.area === area).sort(byFit)
     add('near', 'basics', near.map((s) => (hasFit ? fitRow(s) : row(s, { facts: [{ code: 'inCity', city: s.city }] }))))
   }
 

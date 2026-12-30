@@ -625,13 +625,17 @@ export const SITE_PAGES = [
     label: '/start/ (ordering step)',
   },
   {
-    route: `${WZ}thorough&at=results&grade=lower&budget=30000&area=south&size=medium&classes=very&arts=very&aftercare=yes&summer=maybe&bus=yes&aid=yes&support=maybe&travel=some`,
+    route: `${WZ}thorough&at=results&grade=lower&budget=30000&area=south&size=medium&classes=very&arts=very&aftercare=yes&summer=maybe&bus=yes&aid=yes&support=some&travel=some`,
     label: '/start/ (results)',
   },
   { route: `${WZ}thorough&at=results&grade=upper&budget=20000&college=very&stem=very&pipeline=some&list=tuition`, label: '/start/ (lowest tuition list)' },
   { route: `${WZ}thorough&at=results&grade=lower&area=south&size=medium&classes=very&arts=very&aftercare=yes&bus=yes&aid=yes&more=1`, label: '/start/ (every school shown)' },
   { route: `${WZ}thorough&at=results&grade=upper&aftercare=yes&list=aftercare`, label: '/start/ (schools not on a topic list)' },
   { route: `${WZ}thorough&at=results&grade=upper&faith=secular&aftercare=yes`, label: '/start/ (a topic with no list)' },
+  { route: `${WZ}thorough&at=size&grade=lower`, label: '/start/ (school size question)' },
+  { route: `${WZ}quick&at=results&grade=upper&budget=any&college=very&list=college`, label: '/start/ (college list)' },
+  { route: `${WZ}thorough&at=results&grade=upper&ncPublic=some&list=ncPublic`, label: '/start/ (NC public universities list)' },
+  { route: `${WZ}quick&at=results&grade=middle&courses=very&list=courses`, label: '/start/ (range of courses list)' },
   { route: `${WZ}quick&at=results&grade=lower&faith=secular&budget=20000&college=very`, label: '/start/ (no school fits)' },
 ]
 /** A site page's address in one language. The query goes before the hash. */

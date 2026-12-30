@@ -5,20 +5,35 @@
  * `npm run build`.
  *
  * It runs the app's own matching code (src/lib/startMatch.ts) on the app's own data,
- * gathered by the same src/lib/startSources.ts the page uses. Only the three
+ * gathered by the same src/lib/startSources.ts the page uses. Only the four
  * registries that call import.meta.glob are read file by file here.
  *
  * Fails (exit 1) unless:
- *   - Quick asks 10 questions and Thorough 20, both ending with the ordering step;
+ *   - Quick asks 11 questions and Thorough 22, both ending with the ordering step;
  *   - every Compare cell the wizard reads can be parsed (a new spelling throws, and
  *     the message names the school and the row);
  *   - every school is among the first TOP_ROWS of at least one list, in each length, for
  *     some set of answers (a school shown only after "Show more" does not count);
- *   - no result has more than 6 lists;
+ *   - no result has more than 7 lists;
  *   - every school that fits is on each list or named under it with a gap, never both. Close
  *     to home is the exception: it holds only the schools in the chosen area;
- *   - each of the topics that count the most has a list, or is named as having none, with
- *     every school that fits and its gap;
+ *   - each of the topics that count the most, and NC public universities whenever it is rated,
+ *     has a list, or is named as having none, with every school that fits and its gap;
+ *   - every subject in src/data/courseSubjects.ts cites a course row that exists in that
+ *     division and is offered this year, and quotes its description exactly; every school
+ *     has a row there;
+ *   - more courses, subjects or departments never lower a school's range-of-courses score;
+ *   - the college groups are weighted in the user's order, their sizes match the text that
+ *     explains the list, and no college tag says zero unless it is the only one;
+ *   - the adjusted NC admit rate is fair: a school with 2 of 2 admitted at UNC-Chapel Hill
+ *     and nothing else is not near the top, and one whose rates are all average gets the
+ *     typical figure, wherever its students applied;
+ *   - a topic about high school results leaves the fit of a school that ends at grade 8
+ *     unchanged, and such a school has no fit, and is last, when nothing else was rated;
+ *   - the Lowest tuition list is there exactly when a parent did not say "No limit", or when
+ *     it would be the only list;
+ *   - "Medium or larger" treats medium and large schools the same;
+ *   - a learning support answer in a link from before 2026-12-30 still reads;
  *   - every score is from 0 to 1, and no school is both listed and left out;
  *   - every school has a STEM row whose counts equal its record in
  *     source-material/student-clubs/_stem/;
@@ -35,8 +50,10 @@
  *     opens the intro;
  *   - an invented extra school, passed in as facts only, reaches the top of a list.
  *
- * Prints, without failing: how many sports each school offers, and each school whose
- * price crosses a tuition limit inside one grade band.
+ * Prints, without failing: how many sports each school offers, each school's course, subject
+ * and department counts, the Middle School rows no subject cites, the best-fitting constant
+ * for the NC admit rates, and each school whose price crosses a tuition limit inside one
+ * grade band.
  *
  * The random answer sets are seeded, so a run always tests the same ones.
  * Exit codes: 0 clean, 1 problems, 2 setup error.
@@ -55,12 +72,13 @@ const fail = (msg) => problems.push(msg)
 
 const manifest = JSON.parse(readFileSync(at('src/data/schools.json'), 'utf8'))
 const SW = await imp('src/data/startWizard.ts')
-const { buildFacts, parseQuantity, parseShare, parseCourses, parseClock, parsePrice } = await imp('src/lib/startFacts.ts')
-const { sourceFor } = await imp('src/lib/startSources.ts')
+const { buildFacts, adjustedAdmitRates, NC_PRIOR, parseQuantity, parseShare, parseCourses, parseClock, parsePrice } = await imp('src/lib/startFacts.ts')
+const { sourceFor, courseRows } = await imp('src/lib/startSources.ts')
 const M = await imp('src/lib/startMatch.ts')
 const U = await imp('src/lib/startUrl.ts')
 const { BRANDS } = await imp('src/data/brands.ts')
 const { STEM_PROGRAMS } = await imp('src/data/stemPrograms.ts')
+const CS = await imp('src/data/courseSubjects.ts')
 const { START_DETAILS } = await imp('src/data/startDetails.ts')
 const { VALUE_METRICS } = await imp('src/data/metricValues.ts')
 const { financialAidReport } = await imp('src/data/financialAidReports.ts')
@@ -76,15 +94,18 @@ async function moduleOf(dir, slug, field) {
 const glance = {}
 const sports = {}
 const transport = {}
+const college = {}
 for (const { slug } of manifest.schools) {
   glance[slug] = await moduleOf('schoolGlance', slug, 'numbers')
   sports[slug] = await moduleOf('sportsPrograms', slug, 'offered')
   transport[slug] = await moduleOf('transportation', slug, 'compare')
+  college[slug] = await moduleOf('collegeSupportPrograms', slug, 'ncAdmissions')
 }
 const readers = {
   glance: (s) => glance[s],
   offered: (s) => sports[s]?.offered,
   transportation: (s) => transport[s],
+  college: (s) => college[s],
 }
 
 const sources = []
@@ -104,7 +125,7 @@ try {
 
 /* --------------------------------------------------------- question list -- */
 
-for (const [mode, want] of [['quick', 10], ['thorough', 20]]) {
+for (const [mode, want] of [['quick', 11], ['thorough', 22]]) {
   const asked = SW.questionsFor(mode)
   if (asked.length !== want) fail(`${mode} asks ${asked.length} questions, and the page promises ${want}`)
   if (asked.at(-1)?.kind !== 'rank') fail(`${mode} does not end with the ordering step`)
@@ -319,6 +340,8 @@ for (const { slug } of manifest.schools) {
     ['colleges', d.colleges === 'enrolled', 'bucket-nu75', /matriculation list/i, 'the college list is where graduates enrolled'],
     ['oldCamps', d.oldCamps === true, 'summer-camps', /summer 20(1\d|2[0-4])\b/i, 'the camp list is from a past summer'],
   ]
+  // A high school with no Lower School has no tuition-lower note, so read its upper one too.
+  states.push(['feesIn', d.feesIn === true, noteOf('tuition-lower', slug) ? 'tuition-lower' : 'tuition-upper', /all-in|plus fees/i, 'its listed price includes fees'])
   for (const [field, set, key, re, means] of states) {
     if (set !== re.test(noteOf(key, slug))) fail(`${slug}: ${field} in startDetails.ts and the Compare note on ${key} disagree on whether ${means}`)
   }
@@ -329,6 +352,50 @@ for (const { slug } of manifest.schools) {
 }
 for (const slug of Object.keys(START_DETAILS)) {
   if (!manifest.schools.some((s) => s.slug === slug)) fail(`startDetails.ts has a row for "${slug}", which is not a school in the app`)
+}
+
+/* -------------------------------------------------------- course subjects -- */
+
+const uncited = []
+for (const { slug } of manifest.schools) {
+  const claims = CS.COURSE_SUBJECTS[slug]
+  if (!claims) {
+    fail(`${slug}: no row in src/data/courseSubjects.ts`)
+    continue
+  }
+  const teaches = { lower: BRANDS[slug].hasLowerGrades !== false, middle: BRANDS[slug].hasLowerGrades !== false, upper: BRANDS[slug].hasHighSchool !== false }
+  const known = { lower: CS.LOWER_MIDDLE_SUBJECTS, middle: CS.LOWER_MIDDLE_SUBJECTS, upper: CS.UPPER_SUBJECTS }
+  for (const level of ['lower', 'middle', 'upper']) {
+    const rows = courseRows(slug, level)
+    if (claims[level] === null) {
+      if (teaches[level]) uncited.push(`  ${slug}: no ${level} subjects (the course card there has ${rows.length} rows)`)
+      continue
+    }
+    if (!teaches[level]) fail(`${slug}: courseSubjects.ts lists ${level} subjects, and the school has no such grades`)
+    for (const [subject, { course, quote }] of Object.entries(claims[level])) {
+      if (!known[level].includes(subject)) fail(`${slug}: "${subject}" is not one of the ${level} subjects`)
+      const titled = rows.filter((r) => r.title === course)
+      if ((CS.NOT_COURSES[slug] ?? []).includes(course) && level === 'middle') fail(`${slug}: ${level} subject "${subject}" cites "${course}", which NOT_COURSES says is not a course`)
+      if (titled.length && titled.every((r) => /not offered this year/i.test(r.description ?? ''))) {
+        fail(`${slug}: ${level} subject "${subject}" cites "${course}", which is marked as not offered this year`)
+      }
+      if (!titled.length) fail(`${slug}: ${level} subject "${subject}" cites "${course}", which is not a course row there`)
+      else if (quote && !titled.some((r) => r.description?.includes(quote))) {
+        fail(`${slug}: ${level} subject "${subject}" quotes "${quote}", which is not in the description of "${course}"`)
+      }
+    }
+  }
+  const skip = CS.NOT_COURSES[slug] ?? []
+  const middle = courseRows(slug, 'middle')
+  for (const title of skip) if (!middle.some((r) => r.title === title)) fail(`${slug}: NOT_COURSES names "${title}", which is not a Middle School row`)
+  if (claims.middle) {
+    const cited = new Set(Object.values(claims.middle).map((x) => x.course))
+    const loose = middle.filter((r) => !cited.has(r.title) && !skip.includes(r.title)).map((r) => r.title)
+    if (loose.length) uncited.push(`  ${slug}, Middle School: ${loose.join('; ')}`)
+  }
+}
+for (const slug of [...Object.keys(CS.COURSE_SUBJECTS), ...Object.keys(CS.NOT_COURSES)]) {
+  if (!manifest.schools.some((s) => s.slug === slug)) fail(`courseSubjects.ts names "${slug}", which is not a school in the app`)
 }
 
 /* ------------------------------------------------------------ STEM record -- */
@@ -438,7 +505,7 @@ function checkResult(world, input, label) {
   const say = (msg) => fail(`${msg} — ${label}: ${JSON.stringify(input.answers)}`)
   const seen = new Set()
   const out = new Set(r.leftOut.map((x) => x.school.slug))
-  if (r.lists.length > SW.MAX_LISTS || r.lists.length > 6) say(`a result has ${r.lists.length} lists, and the most is 6`)
+  if (r.lists.length > SW.MAX_LISTS || r.lists.length > 7) say(`a result has ${r.lists.length} lists, and the most is 7`)
   if (new Set(r.lists.map((l) => l.id)).size !== r.lists.length) say('a result has the same list twice')
   for (const list of r.lists) {
     if (!list.rows.length) say(`the "${list.id}" list is empty`)
@@ -469,11 +536,16 @@ function checkResult(world, input, label) {
         say(`${row.school.slug} shows its share on aid without saying whether it starts at kindergarten`)
       }
       if (out.has(row.school.slug)) say(`${row.school.slug} is on the "${list.id}" list and also left out`)
+      const colleges = row.facts.filter((f) => f?.code in M.COLLEGE_WEIGHTS)
+      if (list.id === 'college' && colleges.length && [row.headline, ...colleges].some((f) => f.n === 0)) say(`${row.school.slug} shows a college tag that says zero`)
       if (row.fit && !(row.fit.score >= 0 && row.fit.score <= 1)) say(`${row.school.slug} has a fit of ${row.fit.score}`)
     }
   }
   if (r.fits.length) {
-    const top = M.ratedTopics(input).slice(0, SW.MAX_TOPIC_LISTS).map((t) => t.id)
+    const ids = r.lists.map((l) => l.id)
+    const wantTuition = input.answers.budget !== 'any' || !ids.some((id) => id !== 'tuition')
+    if (ids.includes('tuition') !== wantTuition) say(`the Lowest tuition list is ${wantTuition ? 'missing' : 'there, and the parent has no limit'}`)
+    const top = M.ratedTopics(input).filter((t, i) => i < SW.MAX_TOPIC_LISTS || t.id === 'ncPublic').map((t) => t.id)
     const told = [...r.lists.map((l) => l.id).filter((id) => SW.TOPICS.includes(id)), ...r.noList.map((x) => x.topic)]
     if (!same([...top].sort(), [...told].sort())) say('a topic has neither a list nor a line saying why, or has both')
     for (const { topic, missing } of r.noList) {
@@ -486,6 +558,7 @@ function checkResult(world, input, label) {
   return seen
 }
 
+const report = []
 let runs = 0
 if (facts) {
   for (const s of facts.schools) {
@@ -528,6 +601,8 @@ if (facts) {
     }
   }
 
+  newRules()
+
   // A new school needs no change to the wizard: facts alone must put it on a list.
   const invented = {
     ...sources[0],
@@ -540,6 +615,145 @@ if (facts) {
   const rnd = seeded(15)
   for (let i = 0; i < 300; i++) for (const slug of checkResult(world, randomInput(rnd, 'thorough'), 'with an invented school')) reached.add(slug)
   if (!reached.has('invented-school')) fail('an invented fifteenth school never reaches the top of a list')
+}
+
+/* ------------------------------------------------- the rules of `wizardtuning` -- */
+
+/** ln of the gamma function (Lanczos), for the beta-binomial fit below. */
+function lnGamma(x) {
+  const g = [76.18009172947146, -86.50532032941677, 24.01409824083091, -1.231739572450155, 0.001208650973866179, -0.000005395239384953]
+  const t = x + 5.5 - (x + 0.5) * Math.log(x + 5.5)
+  return -t + Math.log((2.5066282746310005 * g.reduce((sum, c, i) => sum + c / (x + 1 + i), 1.000000000190015)) / x)
+}
+function lnBeta(a, b) {
+  return lnGamma(a) + lnGamma(b) - lnGamma(a + b)
+}
+
+/** The pull toward the average that best fits the counts: how much rates really differ between
+ *  schools, beyond what small numbers alone would do. */
+function bestPrior(counts, averages) {
+  let best = { k: 0, fit: -Infinity }
+  for (let k = 5; k <= 400; k++) {
+    let fit = 0
+    for (const list of counts) {
+      list.forEach(({ applied: n, accepted: x }, i) => {
+        const a = averages[i] * k
+        const b = (1 - averages[i]) * k
+        fit += lnBeta(x + a, n - x + b) - lnBeta(a, b)
+      })
+    }
+    if (fit > best.fit) best = { k, fit }
+  }
+  return best.k
+}
+
+function newRules() {
+  const near = (a, b) => Math.abs(a - b) < 1e-9
+  const total = (o) => Object.values(o).reduce((a, b) => a + b, 0)
+  const on = (answers, extra = {}) => ({ mode: 'thorough', answers, order: [], ...extra })
+
+  // Range of courses.
+  if (!near(total(M.COURSE_WEIGHTS), 1)) fail('COURSE_WEIGHTS does not add to 1')
+  for (const s of facts.schools) {
+    for (const level of ['middle', 'upper']) {
+      const have = s.courseRange[level]
+      if (!have) continue
+      const before = M.scoreTopic('courses', s, facts, level).score
+      for (const key of Object.keys(M.COURSE_WEIGHTS)) {
+        const more = { ...s, courseRange: { ...s.courseRange, [level]: { ...have, [key]: have[key] + 1 } } }
+        const after = M.scoreTopic('courses', more, facts, level).score
+        const atTop = have[key] >= facts.ranges[`${level}Courses`][key].max
+        if (atTop ? after < before : after <= before) fail(`one more of its ${key} does not raise ${s.slug}'s range-of-courses score in ${level} school`)
+      }
+    }
+  }
+
+  // Colleges: the groups, their sizes and their order.
+  const weights = Object.values(M.COLLEGE_WEIGHTS)
+  if (!near(total(M.COLLEGE_WEIGHTS), 1)) fail('COLLEGE_WEIGHTS does not add to 1')
+  if (!same(Object.keys(M.COLLEGE_WEIGHTS), ['ivy', 'ivyPlus', 'top75', 'lac75', 'power4'])) fail('COLLEGE_WEIGHTS is not in the order the user set')
+  if (weights.some((w, i) => i > 0 && w >= weights[i - 1])) fail('COLLEGE_WEIGHTS does not fall from the first group to the last')
+  const how = JSON.parse(readFileSync(at('src/locales/en.json'), 'utf8')).wizard.topic.college.how
+  for (const [code, of, words] of [
+    ['ivy', 8, 'eight Ivy League'], ['ivyPlus', 17, '17 “Ivy Plus”'], ['top75', 75, 'top 75 national universities'],
+    ['lac75', 75, 'top 75 liberal arts colleges'], ['power4', 68, '68 Power 4'],
+  ]) {
+    if (!how.includes(words)) fail(`the text above the college list no longer says "${words}"`)
+    for (const s of facts.schools) if (s[code] && s[code].of !== of) fail(`${s.slug}: its ${code} cell is out of ${s[code].of}, and the text above the college list says ${of}`)
+  }
+
+  // Trips abroad: the text above the list says how many school years the records cover.
+  const tripYears = VALUE_METRICS.find((m) => m.key === 'travel-countries')
+  const years = Object.values(tripYears.subs).map((t) => parseInt(t, 10))
+  const word = (n) => ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'][n]
+  const span = `${word(Math.min(...years))} to ${word(Math.max(...years))} school years`
+  const travelHow = JSON.parse(readFileSync(at('src/locales/en.json'), 'utf8')).wizard.topic.travel.how
+  if (!travelHow.includes(span)) fail(`the trip records cover ${span}, and the text above the trips list does not say so`)
+
+  // NC public universities.
+  const counts = facts.schools.flatMap((s) => (s.ncPublic ? [s.ncPublic.universities] : []))
+  const nc = adjustedAdmitRates(counts)
+  if (!near(nc.weights.reduce((a, b) => a + b, 0), 1)) fail('the weights of the NC universities do not add to 1')
+  if (!near(nc.typical, facts.ncPublic.typical)) fail('the typical NC admit rate is not the one the lists use')
+  const names = counts[0].map((u) => u.name)
+  for (const applied of [[100, 0, 0, 0, 0, 0], [0, 0, 0, 500, 0, 0], [3, 1, 4, 1, 5, 9], [0, 0, 0, 0, 0, 0]]) {
+    const list = names.map((name, i) => ({ name, applied: applied[i], accepted: applied[i] * nc.averages[i] }))
+    if (!near(nc.rate(list), nc.typical)) fail(`a school with average rates and applicants ${applied.join('/')} is adjusted to ${nc.rate(list)}, not the typical ${nc.typical}`)
+  }
+  const tiny = {
+    ...sources.find((s) => s.ncPublic),
+    slug: 'two-of-two', name: 'Two of Two',
+    ncPublic: { term: facts.ncPublic.to, universities: names.map((name) => ({ name, applied: name === 'UNC-Chapel Hill' ? 2 : 0, accepted: name === 'UNC-Chapel Hill' ? 2 : 0 })) },
+  }
+  const ncList = M.matchSchools(buildFacts([...sources, tiny]), on({ grade: 'upper', ncPublic: 'some' })).lists.find((l) => l.id === 'ncPublic')
+  const place = ncList.rows.findIndex((r) => r.school.slug === 'two-of-two')
+  if (place === -1) fail('a school with 2 of 2 admitted is not on the NC list')
+  else if (place < 5) fail(`a school with 2 of 2 admitted at UNC-Chapel Hill and nothing else is number ${place + 1} on the NC list`)
+
+  // A school that ends at grade 8 is not judged on high school results.
+  const HIGH_SCHOOL = ['college', 'ncPublic', 'advanced', 'pipeline', 'courses']
+  const k8 = facts.schools.filter((s) => !s.hasHighSchool)
+  if (!k8.length) fail('no school ends at grade 8, so the rules for one were not tested')
+  const overall = (answers) => M.matchSchools(facts, on(answers)).lists.find((l) => l.id === 'overall')?.rows ?? []
+  for (const s of k8) {
+    const fitOf = (answers) => overall(answers).find((r) => r.school.slug === s.slug)?.fit?.score
+    for (const base of [{ classes: 'very' }, { grade: 'lower', arts: 'some', area: s.area }, { grade: 'middle', clubs: 'very', size: 'small', area: 'south' }]) {
+      for (const topic of HIGH_SCHOOL) {
+        if (topic === 'courses' && base.grade) continue
+        if (fitOf({ ...base, [topic]: 'very' }) !== fitOf(base)) fail(`rating ${topic} changes the fit of ${s.slug}, which ends at grade 8`)
+      }
+    }
+    for (const level of ['lower', 'middle']) {
+      if (s.courseRange[level] && M.scoreTopic('courses', s, facts, level).notCounted) fail(`${s.slug}: its ${level} courses are not counted, and it teaches those grades`)
+    }
+  }
+  for (const topic of HIGH_SCHOOL) {
+    for (const area of [undefined, ...k8.map((s) => s.area)]) {
+      const rows = overall({ [topic]: 'very', ...(area ? { area } : {}) })
+      const tail = rows.slice(-k8.length)
+      if (tail.some((r) => r.school.hasHighSchool || r.fit !== null)) {
+        fail(`with only ${topic} rated${area ? ' and an area chosen' : ''}, a school that ends at grade 8 has a fit or is not last`)
+      }
+      if (rows.slice(0, -k8.length).some((r) => r.fit === null)) fail(`with only ${topic} rated, a high school has no fit`)
+    }
+  }
+
+  // Size.
+  const [small, medium, large] = [300, 900, 1500].map((students) => M.sizeScore({ students }, 'mediumUp'))
+  if (!(medium === large && small < medium)) fail(`"Medium or larger" scores a small, medium and large school ${small}, ${medium} and ${large}`)
+
+  // Links shared before the learning support question changed.
+  for (const [old, now] of [['yes', 'very'], ['maybe', 'some'], ['no', 'not']]) {
+    const read = U.decodeStart(`#v=1&mode=thorough&at=results&support=${old}`).answers.support
+    if (read !== now) fail(`"support=${old}" in an old link reads as ${read}, not ${now}`)
+  }
+
+  report.push(`\nCourses / subjects / departments (Middle School: subject areas):`)
+  const three = (r) => (r ? `${r.courses} / ${r.subjects} / ${r.departments}` : 'none')
+  for (const s of facts.schools) {
+    report.push(`  ${s.slug}: Lower ${s.courseRange.lower ? `${s.courseRange.lower.subjects} subjects` : 'none'}, Middle ${three(s.courseRange.middle)}, Upper ${three(s.courseRange.upper)}`)
+  }
+  report.push(`\nThe NC admit rates are pulled toward the average by ${NC_PRIOR} applicants; the best fit to today's counts is ${bestPrior(counts, nc.averages)}.`)
 }
 
 /* ----------------------------------------------------------- broken links -- */
@@ -589,6 +803,8 @@ if (facts) {
       }
     }
   }
+  console.log(report.join('\n'))
+  if (uncited.length) console.log(`\nCourse rows and divisions behind no subject, for review:\n${uncited.join('\n')}`)
   if (crossings.length) console.log(`\nPrices that cross a limit inside one grade band:\n${crossings.join('\n')}`)
 }
 

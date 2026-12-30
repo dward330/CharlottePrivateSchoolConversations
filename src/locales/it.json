@@ -1338,13 +1338,13 @@
         "name": "Rapido",
         "time": "Circa 2 minuti",
         "go": "Inizia il percorso rapido",
-        "text": "L’essenziale, più le cinque cose che i genitori chiedono di più: dimensione delle classi, università, sport, arti e club."
+        "text": "Una breve serie di domande per iniziare. Riguarda l’età di tuo figlio, la religione, la retta e la zona, poi la dimensione delle classi, i corsi, le università, lo sport, le arti e i club."
       },
       "thorough": {
         "name": "Completo",
         "time": "Circa 5 minuti",
         "go": "Inizia il percorso completo",
-        "text": "Tutto il percorso rapido, più dimensione della scuola, corsi avanzati, STEM, viaggi ed esigenze quotidiane come autobus e doposcuola."
+        "text": "Tutto il percorso rapido, più dimensione della scuola, università pubbliche della NC, corsi avanzati, STEM, viaggi ed esigenze quotidiane come autobus e doposcuola."
       }
     },
     "promise": {
@@ -1432,17 +1432,20 @@
         "opt": {
           "small": "Piccola",
           "medium": "Media",
+          "mediumUp": "Media o più grande",
           "large": "Grande",
           "any": "Nessuna preferenza"
         },
         "sub": {
           "small": "Meno di {{from}} studenti",
           "medium": "Da {{from}} a {{to}} studenti",
+          "mediumUp": "{{from}} studenti o più",
           "large": "Più di {{to}} studenti"
         },
         "said": {
           "small": "Scuola piccola",
           "medium": "Scuola di medie dimensioni",
+          "mediumUp": "Scuola di medie dimensioni o più grande",
           "large": "Scuola grande",
           "any": "Qualsiasi dimensione"
         }
@@ -1451,9 +1454,17 @@
         "title": "Quanto è importante che ci siano pochi studenti per insegnante?",
         "help": "Meno studenti per insegnante di solito significa più attenzione individuale."
       },
+      "courses": {
+        "title": "Quanto è importante un’ampia scelta di corsi per il livello scolastico di tuo figlio?",
+        "help": "Per la Middle School e l’Upper School guardiamo quanti corsi elenca la scuola, quante materie diverse coprono e quanti dipartimenti ci sono. Per la Lower School contiamo le materie diverse."
+      },
       "college": {
         "title": "Quanto è importante che molti studenti vengano ammessi nelle università di vertice?",
-        "help": "Ci basiamo sulle classifiche di U.S. News e sull’elenco di ogni high school: le università che hanno ammesso i suoi studenti, oppure quelle in cui si sono iscritti i diplomati."
+        "help": "Ci basiamo sulle classifiche di U.S. News e sull’elenco di ogni high school: le università che hanno ammesso i suoi studenti, oppure quelle in cui si sono iscritti i diplomati. Le università della Ivy League contano di più."
+      },
+      "ncPublic": {
+        "title": "Quanto è importante essere ammessi nelle principali università pubbliche della Carolina del Nord?",
+        "help": "UNC-Chapel Hill, NC State, UNC Charlotte, East Carolina, UNC Wilmington e UNC Greensboro. Ci basiamo sui dati statali su chi ha fatto domanda e chi è stato ammesso."
       },
       "advanced": {
         "title": "Quanto è importante un’ampia scelta di corsi avanzati, come AP o IB?",
@@ -1484,7 +1495,7 @@
         "help": "Scambi, viaggi linguistici e viaggi di volontariato all’estero."
       },
       "support": {
-        "title": "Tuo figlio avrà bisogno di supporto all’apprendimento?",
+        "title": "Quanto è importante per te il supporto all’apprendimento?",
         "help": "Per esempio tutoraggio, uno specialista dell’apprendimento o tempo aggiuntivo nelle verifiche."
       },
       "aftercare": {
@@ -1502,21 +1513,21 @@
         "help_other": "Per ora la nostra ricerca copre le linee di autobus di {{count}} scuole."
       },
       "aid": {
-        "title": "Pensi di chiedere aiuti finanziari?",
+        "title": "Gli aiuti finanziari sono un fattore importante per la tua famiglia?",
         "help": "Alcune scuole indicano quale quota di studenti o famiglie riceve aiuti.",
         "opt": {
-          "yes": "Sì",
-          "maybe": "Forse",
-          "no": "No"
+          "yes": "Sì, un fattore importante",
+          "maybe": "Un fattore secondario",
+          "no": "Non è un fattore"
         },
         "said": {
-          "yes": "Chiederemo aiuti finanziari",
-          "maybe": "Forse chiederemo aiuti finanziari"
+          "yes": "Aiuti finanziari: un fattore importante",
+          "maybe": "Aiuti finanziari: un fattore secondario"
         }
       },
       "rank": {
         "title": "Metti in ordine ciò che conta per te",
-        "help": "Trascina una riga dalla maniglia oppure usa le frecce. La prima riga è quella che conta di più."
+        "help": "Trascina una riga dalla maniglia oppure usa le frecce. Più una riga è in alto, più conta."
       }
     },
     "answer": {
@@ -1538,8 +1549,8 @@
       "maybe": "{{topic}}: se possibile"
     },
     "rank": {
-      "most": "Conta di più",
-      "least": "Conta di meno",
+      "most": "Più importante per te",
+      "least": "Meno importante per te",
       "youSaid": "Hai risposto: {{answer}}",
       "up": "Sposta in su: {{topic}}",
       "down": "Sposta in giù: {{topic}}",
@@ -1548,29 +1559,45 @@
     },
     "topic": {
       "classes": {
-        "short": "Classi poco numerose",
+        "short": "Studenti per insegnante",
         "list": "Meno studenti per insegnante",
-        "how": "In ordine di studenti per insegnante, a partire dal numero più basso, secondo i dati di ogni scuola. Alcune scuole contano tutto il corpo docente, non solo gli insegnanti."
+        "how": "In ordine di studenti per insegnante, a partire dal numero più basso, secondo i dati di ogni scuola. Non è la dimensione delle classi. La maggior parte delle scuole dà un solo dato per tutta la scuola. Alcune scuole contano tutto il corpo docente, non solo gli insegnanti."
+      },
+      "courses": {
+        "short": "Scelta di corsi",
+        "list": "La più ampia scelta di corsi",
+        "how": {
+          "lower": "In ordine di quante materie diverse elenca ogni scuola per la Lower School, come spagnolo, teatro o informatica. Ogni scuola descrive queste classi a modo suo.",
+          "middle": "In ordine di tre elementi: quanti corsi della Middle School elenca ogni scuola, quante materie diverse coprono e quante aree disciplinari ci sono. Le aree disciplinari contano meno di tutto. Un solo corso in elenco può coprire più di una materia. Ogni scuola descrive queste classi a modo suo, e alcune danno meno dettagli.",
+          "upper": "In ordine di tre elementi: quanti corsi dell’Upper School elenca ogni scuola, quante materie diverse coprono e quanti dipartimenti ci sono. I dipartimenti contano meno di tutto, perché ogni scuola raggruppa i corsi a modo suo. Molte scuole contano un corso una volta per ogni livello in cui viene insegnato."
+        }
       },
       "college": {
         "short": "Università di vertice",
         "list": "Migliori risultati universitari",
-        "how": "In ordine di quante tra le prime 75 National Universities e le 17 università “Ivy Plus” compaiono nell’elenco delle ammissioni di ogni scuola. “Ivy Plus” comprende le otto della Ivy League e altre nove, come Stanford, MIT e Duke. Se una scuola elenca solo le università in cui i diplomati si sono iscritti, il numero sarà più basso."
+        "how": "In ordine di quante delle università indicate qui sotto compaiono nell’elenco delle ammissioni di ogni scuola, non di quanti studenti sono stati ammessi. Le università della Ivy League contano di più, poi vengono le altre delle 17 università “Ivy Plus” e poi le prime 75 National Universities. I primi 75 college di arti liberali e le 68 università delle Power 4 contano un po’ meno. Gli elenchi delle prime 75 vengono dalle classifiche di U.S. News. “Ivy Plus” comprende le otto della Ivy League e altre nove, come Stanford, MIT e Duke. Le Power 4 sono le quattro conference più grandi dello sport universitario. Alcuni elenchi coprono più anni di altri, quindi possono mostrare più università. Se una scuola elenca solo le università in cui i diplomati si sono iscritti, il numero sarà più basso."
+      },
+      "ncPublic": {
+        "short": "Principali università pubbliche della NC",
+        "list": "Migliori tassi di ammissione nelle principali università pubbliche della NC",
+        "lead": "In ordine del nostro tasso di ammissione corretto per sei università pubbliche della NC, con i dati dall’autunno {{from}} all’autunno {{to}} sommati insieme.",
+        "how": "Partiamo dalla quota di domande degli studenti di ogni scuola che sono state accettate. In alcune di queste università è molto più difficile entrare che in altre, e gli studenti di ogni scuola fanno domanda a una combinazione diversa di università. Perciò usiamo per tutte le scuole un’unica combinazione fissa delle sei, basata su dove fanno domanda gli studenti di tutte le nostre scuole. Così una scuola non sale in lista solo perché i suoi studenti hanno fatto domanda a quelle più facili. Inoltre avviciniamo i tassi di ogni scuola alla media. Meno domande ci sono, più i tassi si avvicinano.",
+        "note": "Questi non sono i tassi di ammissione complessivi delle università."
       },
       "advanced": {
         "short": "Corsi avanzati",
         "list": "Più corsi avanzati",
-        "how": "In ordine di numero di corsi AP, IB e altri corsi di livello universitario nella guida ai corsi di ogni scuola."
+        "how": "In ordine di numero di corsi AP e IB elencati da ogni scuola. Contano anche i corsi Advanced Topics, propri di Cannon, perché hanno lo stesso peso di un corso AP."
       },
       "stem": {
         "short": "STEM",
         "list": "Le più forti nelle STEM",
-        "how": "In ordine di club STEM, corsi di livello universitario di scienze, matematica e informatica, e presenza di una squadra di robotica. Contiamo ciò che troviamo sulle pagine di ogni scuola."
+        "how": "In ordine di club STEM, corsi di livello universitario di scienze, matematica e informatica, e presenza di una squadra di robotica. Club e corsi contano di più. Contiamo ciò che troviamo sulle pagine di ogni scuola."
       },
       "pipeline": {
         "short": "Verso lo sport universitario",
         "list": "Miglior percorso verso lo sport universitario",
-        "how": "In ordine di atleti che si sono impegnati a giocare all’università, classi di diploma dal 2024 al 2026. Contano di più la Division I (il livello più alto) e le Power 4 (le sue quattro conference più grandi)."
+        "how": "In ordine di quanti atleti si sono impegnati con squadre universitarie di Division I (il livello più alto), classi di diploma dal 2024 al 2026. Chi ha scelto una squadra delle Power 4 (le quattro conference più grandi) conta di più. Gli altri livelli non vengono contati. Alcune scuole non pubblicano un elenco completo, quindi i loro numeri reali possono essere più alti."
       },
       "sportsChoice": {
         "short": "Scelta di sport",
@@ -1580,38 +1607,38 @@
       "arts": {
         "short": "Arte, teatro e musica",
         "list": "Il programma artistico più ampio",
-        "how": "In ordine di quanti tipi di arte, musica e teatro insegna ogni scuola, secondo la nostra ricerca “Le arti”."
+        "how": "In ordine di quanti tipi di arte, musica e teatro insegna ogni scuola, contando tutte le sue classi. Molti si insegnano solo nell’Upper School."
       },
       "clubs": {
         "short": "Club",
         "list": "Più club",
-        "how": "In ordine di numero di club elencati da ogni scuola. Per le high school contiamo i club dell’Upper School, per le scuole K–8 quelli di tutte le classi. Ogni scuola conta i club a modo suo."
+        "how": "In ordine di numero di club elencati da ogni scuola. Per le high school contiamo i club dell’Upper School, per le scuole K–8 quelli di tutte le classi. Ogni scuola conta i club a modo suo. Alcune non pubblicano un elenco completo, quindi il loro numero reale può essere più alto."
       },
       "travel": {
         "short": "Viaggi all’estero",
         "list": "Più viaggi all’estero",
-        "how": "In ordine di numero di paesi raggiunti dai viaggi di ogni scuola."
+        "how": "In ordine di numero di paesi raggiunti dai viaggi di ogni scuola. I nostri dati coprono da due a cinque anni scolastici, quindi un periodo più lungo può mostrare più paesi."
       },
       "support": {
         "short": "Supporto all’apprendimento",
-        "list": "Più supporto all’apprendimento incluso",
-        "how": "In ordine di quanti servizi di supporto, tra quelli che seguiamo, sono compresi nella retta senza costi aggiuntivi."
+        "list": "Più servizi di supporto all’apprendimento",
+        "how": "In ordine di quanti servizi di supporto, tra quelli che seguiamo, offre ogni scuola senza indicare un costo aggiuntivo. Tra questi ci sono gli specialisti dell’apprendimento, il tempo aggiuntivo nelle verifiche, il counseling e l’infermiere scolastico. Se una scuola non indica un costo, chiedi conferma."
       },
       "aftercare": {
         "short": "Doposcuola",
         "list": "Doposcuola fino a più tardi",
-        "how": "In ordine di orario di fine del doposcuola per l’età di tuo figlio, dal più tardi, tenendo conto di quante classi di quell’età copre.",
-        "howAny": "In ordine di orario di fine del doposcuola della Lower School, dal più tardi."
+        "how": "In ordine di orario di fine del doposcuola per l’età di tuo figlio, dal più tardi, tenendo conto di quante classi di quell’età copre. Le scuole a pari merito sono in ordine di quanto corrispondono alle altre tue risposte.",
+        "howAny": "In ordine di orario di fine del doposcuola della Lower School, dal più tardi. Le scuole a pari merito sono in ordine di quanto corrispondono alle altre tue risposte."
       },
       "summer": {
         "short": "Campi estivi",
         "list": "Più scelta di campi estivi",
-        "how": "In ordine di numero di campi tra cui scegliere, secondo l’elenco di ogni scuola. Ogni scuola conta i campi a modo suo. Molte contano un campo una volta per ogni settimana in cui si tiene, altre una volta sola in tutto."
+        "how": "In ordine di numero di campi tra cui scegliere, secondo l’elenco di ogni scuola. Usiamo l’elenco dei campi più recente che abbiamo per ogni scuola, quindi non tutti si riferiscono alla stessa estate. Ogni scuola conta i campi a modo suo. Molte contano un campo una volta per ogni settimana in cui si tiene, altre una volta sola in tutto."
       },
       "bus": {
         "short": "Autobus scolastico",
         "list": "Scuole con autobus",
-        "how": "Prima le scuole di cui abbiamo le linee di autobus o le zone di ritiro nella nostra ricerca, poi le altre scuole che indicano un autobus tra i loro costi."
+        "how": "Prima le scuole di cui abbiamo le linee di autobus o le zone di ritiro nella nostra ricerca, poi le altre scuole che indicano un autobus tra i loro costi. Le scuole a pari merito sono in ordine di quanto corrispondono alle altre tue risposte."
       },
       "aid": {
         "short": "Aiuti finanziari",
@@ -1627,7 +1654,7 @@
       "listsAria": "Liste dei risultati",
       "change": "Cambia le mie risposte",
       "noRatings": "Hai saltato le domande su ciò che conta di più per te, quindi non possiamo ordinare le scuole in base a quanto sono adatte. Ecco che cosa possiamo mostrarti con le risposte che hai dato.",
-      "fine": "Queste liste sono un punto di partenza, non una classifica delle scuole migliori. Usano solo ciò che ogni scuola pubblica e ciò che abbiamo raccolto finora, quindi un dato che manca viene segnalato come mancante. Apri una scuola per leggere tutta la nostra ricerca.",
+      "fine": "Queste liste sono un punto di partenza, non una classifica delle scuole migliori. Usano solo ciò che ogni scuola pubblica, i dati statali sulle ammissioni e ciò che abbiamo raccolto finora, quindi un dato che manca viene segnalato come mancante. Apri una scuola per leggere tutta la nostra ricerca.",
       "noList": "{{topic}}: nessuna lista, perché non è stato possibile inserire nessuna scuola che rispetti i tuoi requisiti indispensabili",
       "out_one": "{{count}} scuola esclusa dai tuoi requisiti indispensabili",
       "out_many": "{{count}} scuole escluse dai tuoi requisiti indispensabili",
@@ -1637,7 +1664,7 @@
       "overall": {
         "tab": "Le più adatte",
         "title": "Le più adatte nel complesso",
-        "how": "In ordine di quanto ogni scuola corrisponde a tutto ciò che hai valutato. Le tue prime priorità contano di più.",
+        "how": "In ordine di quanto ogni scuola corrisponde alle tue risposte, comprese la zona e la dimensione della scuola se le hai scelte. Più hai indicato un argomento come importante, e più in alto lo hai messo, più conta. Quando non abbiamo un dato di una scuola su un argomento, lì la scuola non ottiene nulla, quindi può finire più in basso.",
         "compare": "Confronta queste scuole fianco a fianco",
         "compareTop": "Confronta le prime {{top}} scuole fianco a fianco",
         "compareSome": "Confronta {{n}} delle prime {{top}} scuole fianco a fianco"
@@ -1648,12 +1675,13 @@
         "compare": "Confronta le rette fianco a fianco",
         "compareTop": "Confronta le rette delle prime {{top}} scuole",
         "how": {
-          "tk": "In ordine di retta pubblicata per l’anno prima del kindergarten, prima di eventuali aiuti finanziari.",
-          "lower": "In ordine di retta pubblicata della Lower School, prima di eventuali aiuti finanziari. Le prime classi spesso costano meno. Alcune scuole applicano il prezzo della Middle School già dalla classe 5.",
+          "tk": "In ordine di retta a giornata intera pubblicata per l’anno prima del kindergarten, prima di eventuali aiuti finanziari. Alcune scuole offrono anche la mezza giornata a un prezzo più basso.",
+          "lower": "In ordine di retta pubblicata per l’ultima classe della Lower School, prima di eventuali aiuti finanziari. Le prime classi spesso costano meno. Alcune scuole hanno un prezzo più alto a partire dalla classe 5.",
           "middle": "In ordine di retta pubblicata della Middle School, prima di eventuali aiuti finanziari.",
           "upper": "In ordine di retta pubblicata dell’Upper School, prima di eventuali aiuti finanziari.",
           "any": "In ordine della retta a giornata intera più bassa aperta a tutte le famiglie, in qualsiasi classe, prima di eventuali aiuti finanziari."
-        }
+        },
+        "fees": "Il prezzo di {{school}} comprende i costi obbligatori."
       },
       "near": {
         "tab": "Vicino a casa",
@@ -1661,6 +1689,7 @@
         "howFit": "Scuole della tua zona ({{area}}) che rispettano i tuoi requisiti indispensabili, a partire dalle più adatte.",
         "howName": "Scuole della tua zona ({{area}}) che rispettano i tuoi requisiti indispensabili, in ordine alfabetico."
       },
+      "howLabel": "Come ordiniamo questa lista:",
       "compareTopic": "Confronta queste scuole su questo argomento",
       "compareTopicTop": "Confronta le prime {{top}} scuole su questo argomento",
       "compareTopicSome": "Confronta {{n}} delle prime {{top}} scuole su questo argomento",
@@ -1697,14 +1726,14 @@
       "IB": "IB"
     },
     "span": {
-      "9": "Classi 9–{{to}}",
       "age2": "Dai 2 anni alla classe {{to}}",
       "preschool": "Preschool–{{to}}",
       "prek": "PreK–{{to}}",
       "jrk": "JrK–{{to}}",
       "jk": "JK–{{to}}",
       "tk": "TK–{{to}}",
-      "k": "K–{{to}}"
+      "k": "K–{{to}}",
+      "9": "Classi 9–{{to}}"
     },
     "faithTie": "Scuola cristiana: {{tradition}}",
     "noTie": "Senza legami religiosi",
@@ -1738,6 +1767,10 @@
         "faculty": "Studenti per membro del corpo docente: {{num}}",
         "instructor": "Studenti per istruttore: {{num}}"
       },
+      "ivy": {
+        "accepted": "Studenti ammessi in {{n}} delle {{of}} università della Ivy League",
+        "enrolled": "Diplomati iscritti in {{n}} delle {{of}} università della Ivy League"
+      },
       "top75": {
         "accepted": "Studenti ammessi in {{n}} delle prime {{of}} National Universities",
         "enrolled": "Diplomati iscritti in {{n}} delle prime {{of}} National Universities"
@@ -1746,6 +1779,43 @@
         "accepted": "Studenti ammessi in {{n}} delle {{of}} università “Ivy Plus”",
         "enrolled": "Diplomati iscritti in {{n}} delle {{of}} università “Ivy Plus”"
       },
+      "lac75": {
+        "accepted": "Studenti ammessi in {{n}} dei primi {{of}} college di arti liberali",
+        "enrolled": "Diplomati iscritti in {{n}} dei primi {{of}} college di arti liberali"
+      },
+      "power4": {
+        "accepted": "Studenti ammessi in {{n}} delle {{of}} università delle Power 4",
+        "enrolled": "Diplomati iscritti in {{n}} delle {{of}} università delle Power 4"
+      },
+      "courses": {
+        "middle_one": "Corsi della Middle School: {{num}}",
+        "middle_many": "Corsi della Middle School: {{num}}",
+        "middle_other": "Corsi della Middle School: {{num}}",
+        "upper_one": "Corsi dell’Upper School: {{num}}",
+        "upper_many": "Corsi dell’Upper School: {{num}}",
+        "upper_other": "Corsi dell’Upper School: {{num}}"
+      },
+      "subjects": {
+        "lower_one": "Materie nella Lower School: {{num}}",
+        "lower_many": "Materie diverse nella Lower School: {{num}}",
+        "lower_other": "Materie diverse nella Lower School: {{num}}",
+        "middle_one": "Materie: {{num}}",
+        "middle_many": "Materie diverse: {{num}}",
+        "middle_other": "Materie diverse: {{num}}",
+        "upper_one": "Materie: {{num}}",
+        "upper_many": "Materie diverse: {{num}}",
+        "upper_other": "Materie diverse: {{num}}"
+      },
+      "areas_one": "Aree disciplinari: {{num}}",
+      "areas_many": "Aree disciplinari: {{num}}",
+      "areas_other": "Aree disciplinari: {{num}}",
+      "departments_one": "Dipartimenti: {{num}}",
+      "departments_many": "Dipartimenti: {{num}}",
+      "departments_other": "Dipartimenti: {{num}}",
+      "ncAdjusted": "Ammessi: circa {{percent}}, dopo la nostra correzione",
+      "ncPooled": "Tutte e sei insieme: {{percent}} ({{accepted}} domande accettate su {{applied}})",
+      "ncBrief": "Principali università pubbliche della NC: {{percent}} di ammissioni ({{accepted}} domande accettate su {{applied}})",
+      "ncCampus": "{{name}}: {{percent}} ({{accepted}} su {{applied}})",
       "advancedOne": "Corsi {{type}}: {{n}}",
       "advancedTwo": "Corsi {{type1}}: {{n1}}; corsi {{type2}}: {{n2}}",
       "stemCourses_one": "Corsi di livello universitario di scienze, matematica o informatica: {{num}}",
@@ -1776,9 +1846,9 @@
       "countries_one": "Paesi raggiunti dai viaggi: {{num}}",
       "countries_many": "Paesi raggiunti dai viaggi: {{num}}",
       "countries_other": "Paesi raggiunti dai viaggi: {{num}}",
-      "support_one": "Servizi di supporto compresi nella retta: {{num}}",
-      "support_many": "Servizi di supporto compresi nella retta: {{num}}",
-      "support_other": "Servizi di supporto compresi nella retta: {{num}}",
+      "support_one": "Servizi di supporto senza un costo aggiuntivo indicato: {{num}}",
+      "support_many": "Servizi di supporto senza un costo aggiuntivo indicato: {{num}}",
+      "support_other": "Servizi di supporto senza un costo aggiuntivo indicato: {{num}}",
       "pickup": {
         "all": "Doposcuola fino alle {{time}}",
         "through": "Doposcuola fino alle {{time}}, solo fino alla classe {{grade}}",
@@ -1805,7 +1875,9 @@
     },
     "gap": {
       "classes": "Numero di studenti per insegnante non pubblicato",
+      "courses": "Nessun elenco di corsi o materie trovato per queste classi",
       "college": "Risultati universitari non ancora nella nostra ricerca",
+      "ncPublic": "Tassi di ammissione nelle università della NC non ancora nella nostra ricerca",
       "advanced": "Corsi avanzati non ancora nella nostra ricerca",
       "stem": "STEM non ancora nella nostra ricerca",
       "pipeline": "Impegni sportivi universitari non ancora nella nostra ricerca",
@@ -1819,7 +1891,9 @@
       "bus": "Servizio di autobus non ancora nella nostra ricerca",
       "aid": "Quota di studenti o famiglie con aiuti non pubblicata",
       "endsAt8": {
+        "courses": "Termina in classe 8, quindi non ha corsi di high school",
         "college": "Termina in classe 8, quindi non ha risultati universitari",
+        "ncPublic": "Termina in classe 8, quindi non ha risultati universitari",
         "advanced": "Termina in classe 8, quindi non ha corsi AP o IB",
         "stem": "Termina in classe 8, quindi non ha corsi AP o IB",
         "pipeline": "Termina in classe 8, quindi non ha impegni sportivi universitari"

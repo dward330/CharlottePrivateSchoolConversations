@@ -1326,13 +1326,13 @@
         "name": "Quick",
         "time": "About 2 minutes",
         "go": "Start quick",
-        "text": "The basics, plus the five things parents ask about most: class size, college, sports, the arts and clubs."
+        "text": "A short set of questions to get you started. It covers your child’s age, faith, tuition and location, then class size, courses, colleges, sports, the arts and clubs."
       },
       "thorough": {
         "name": "Thorough",
         "time": "About 5 minutes",
-        "go": "Start thorough",
-        "text": "Everything in Quick, plus school size, advanced classes, STEM, travel, and day-to-day needs like buses and after-school care."
+        "go": "Start the thorough version",
+        "text": "Everything in Quick, plus school size, NC public universities, advanced classes, STEM, travel, and day-to-day needs like buses and after-school care."
       }
     },
     "promise": {
@@ -1418,17 +1418,20 @@
         "opt": {
           "small": "Small",
           "medium": "Medium",
+          "mediumUp": "Medium or larger",
           "large": "Large",
           "any": "No preference"
         },
         "sub": {
           "small": "Fewer than {{from}} students",
           "medium": "{{from}} to {{to}} students",
+          "mediumUp": "{{from}} students or more",
           "large": "More than {{to}} students"
         },
         "said": {
           "small": "Small school",
           "medium": "Medium school",
+          "mediumUp": "Medium or larger school",
           "large": "Large school",
           "any": "Any size"
         }
@@ -1437,9 +1440,17 @@
         "title": "How important is a low number of students per teacher?",
         "help": "Fewer students per teacher usually means more one-on-one attention."
       },
+      "courses": {
+        "title": "How important is a wide range of courses for your child’s grade level?",
+        "help": "For Middle and Upper School, we look at how many courses a school lists, how many different subjects they cover and how many departments there are. For Lower School, we count the different subjects."
+      },
       "college": {
         "title": "How important is a strong record of getting into top-ranked colleges?",
-        "help": "Based on U.S. News rankings and each high school’s list of colleges that accepted its students, or where its graduates enrolled."
+        "help": "Based on U.S. News rankings and each high school’s list of colleges that accepted its students, or where its graduates enrolled. Ivy League colleges count the most."
+      },
+      "ncPublic": {
+        "title": "How important is getting into North Carolina’s top public universities?",
+        "help": "UNC-Chapel Hill, NC State, UNC Charlotte, East Carolina, UNC Wilmington and UNC Greensboro. Based on state records of who applied and who got in."
       },
       "advanced": {
         "title": "How important is a wide choice of advanced classes, like AP or IB?",
@@ -1470,7 +1481,7 @@
         "help": "Exchanges, language trips and service trips abroad."
       },
       "support": {
-        "title": "Will your child need learning support?",
+        "title": "How important is learning support to you?",
         "help": "Things like tutoring, a learning specialist or extra time on tests."
       },
       "aftercare": {
@@ -1487,21 +1498,21 @@
         "help_other": "We have bus routes for {{count}} schools so far."
       },
       "aid": {
-        "title": "Do you plan to apply for financial aid?",
+        "title": "Is financial aid a large factor for your family?",
         "help": "Some schools say what share of their students or families receive aid.",
         "opt": {
-          "yes": "Yes",
-          "maybe": "Maybe",
-          "no": "No"
+          "yes": "Yes, a large factor",
+          "maybe": "A small factor",
+          "no": "Not a factor"
         },
         "said": {
-          "yes": "Applying for financial aid",
-          "maybe": "May apply for financial aid"
+          "yes": "Financial aid: a large factor",
+          "maybe": "Financial aid: a small factor"
         }
       },
       "rank": {
         "title": "Put what matters to you in order",
-        "help": "Drag a row by its handle, or use the arrows. The top row counts the most."
+        "help": "Drag a row by its handle, or use the arrows. The higher a row is, the more it counts."
       }
     },
     "answer": {
@@ -1523,8 +1534,8 @@
       "maybe": "{{topic}}: nice to have"
     },
     "rank": {
-      "most": "Counts the most",
-      "least": "Counts the least",
+      "most": "Most important to you",
+      "least": "Least important to you",
       "youSaid": "You said: {{answer}}",
       "up": "Move {{topic}} up",
       "down": "Move {{topic}} down",
@@ -1533,29 +1544,45 @@
     },
     "topic": {
       "classes": {
-        "short": "Small classes",
+        "short": "Students per teacher",
         "list": "Fewest students per teacher",
-        "how": "Ordered by students per teacher, fewest first, as each school reports it. Some schools count all faculty, not only teachers."
+        "how": "Ordered by students per teacher, fewest first, as each school reports it. This is not class size. Most schools give one figure for the whole school. Some schools count all faculty, not only teachers."
+      },
+      "courses": {
+        "short": "Range of courses",
+        "list": "Widest range of courses",
+        "how": {
+          "lower": "Ordered by how many different subjects each school lists for Lower School, such as Spanish, theater or computing. Schools describe these grades in different ways.",
+          "middle": "Ordered by three things: how many Middle School courses each school lists, how many different subjects they cover, and how many subject areas. Subject areas count the least. One listed course can cover more than one subject. Schools describe these grades in different ways, and some list fewer details.",
+          "upper": "Ordered by three things: how many Upper School courses each school lists, how many different subjects they cover, and how many departments. Departments count the least, because each school groups its courses in its own way. Many schools count a course once for each level it is taught at."
+        }
       },
       "college": {
         "short": "Top-ranked colleges",
         "list": "Strongest college results",
-        "how": "Ordered by how many of the top 75 national universities and the 17 “Ivy Plus” colleges are on each school’s acceptance list. “Ivy Plus” is the eight Ivy League schools and nine others, such as Stanford, MIT and Duke. A school that lists only where its graduates enrolled will show fewer colleges."
+        "how": "Ordered by how many of the colleges below are on each school’s acceptance list, not by how many students got in. Ivy League colleges count the most, then the rest of the 17 “Ivy Plus” colleges, then the top 75 national universities. The top 75 liberal arts colleges and the 68 Power 4 universities count a little less. The top 75 lists come from the U.S. News rankings. “Ivy Plus” is the eight Ivy League schools and nine others, such as Stanford, MIT and Duke. Power 4 means the four biggest college sports conferences. Some lists cover more years than others, so they can show more colleges. A school that lists only where its graduates enrolled will show fewer."
+      },
+      "ncPublic": {
+        "short": "Top NC public universities",
+        "list": "Best admit rates at the top NC public universities",
+        "lead": "Ordered by our adjusted admit rate for six NC public universities, with Fall {{from}} to {{to}} combined.",
+        "how": "We start with the share of applications from each school’s students that were accepted. Some of these universities are much harder to get into than others, and each school’s students apply to a different mix of them. So we use one fixed mix of the six for every school, based on where students from all our schools apply. That way, a school does not rank higher just because its students applied to the easier ones. We also move each school’s rates toward the average. The fewer the applications, the more they move.",
+        "note": "These are not the universities’ overall admit rates."
       },
       "advanced": {
         "short": "Advanced classes",
         "list": "Most advanced classes",
-        "how": "Ordered by the number of AP, IB and other college-level courses in each school’s course guide."
+        "how": "Ordered by the number of AP and IB courses each school lists. Cannon’s own Advanced Topics courses count too, because they carry the same weight as an AP."
       },
       "stem": {
         "short": "STEM",
         "list": "Strongest for STEM",
-        "how": "Ordered by STEM clubs, college-level science, math and computer courses, and whether there is a robotics team. We count what we find on each school’s own pages."
+        "how": "Ordered by STEM clubs, college-level science, math and computer courses, and whether there is a robotics team. Clubs and courses count the most. We count what we find on each school’s own pages."
       },
       "pipeline": {
         "short": "Path to college sports",
         "list": "Strongest path to college sports",
-        "how": "Ordered by athletes who committed to play in college, Classes of 2024 to 2026. Division I (the top level) and Power 4 (its four biggest conferences) count the most."
+        "how": "Ordered by how many athletes committed to Division I college teams (the top level), Classes of 2024 to 2026. Those who chose a Power 4 team (the four biggest conferences) count extra. Other levels are not counted. Some schools publish no full list, so their real numbers may be higher."
       },
       "sportsChoice": {
         "short": "Choice of sports",
@@ -1565,38 +1592,38 @@
       "arts": {
         "short": "Art, theater and music",
         "list": "Widest arts program",
-        "how": "Ordered by how many kinds of art, music and theater each school teaches, from our Arts research."
+        "how": "Ordered by how many kinds of art, music and theater each school teaches, counted across all its grades. Many are taught only in Upper School."
       },
       "clubs": {
         "short": "Clubs",
         "list": "Most clubs",
-        "how": "Ordered by the number of clubs each school lists. High schools count Upper School clubs, and K–8 schools count every grade. Schools count clubs in different ways."
+        "how": "Ordered by the number of clubs each school lists. High schools count Upper School clubs, and K–8 schools count every grade. Schools count clubs in different ways. Some publish no full list, so their real number may be higher."
       },
       "travel": {
         "short": "Trips abroad",
         "list": "Most travel abroad",
-        "how": "Ordered by the number of countries each school’s trips have reached."
+        "how": "Ordered by the number of countries each school’s trips have reached. Our records cover two to five school years, so a longer record can show more countries."
       },
       "support": {
         "short": "Learning support",
-        "list": "Most learning support included",
-        "how": "Ordered by how many of the support services we track come with tuition at no extra fee."
+        "list": "Most learning support services",
+        "how": "Ordered by how many of the support services we track each school offers with no extra fee listed. These include learning specialists, extra time on tests, counseling and a school nurse. If a school lists no fee, ask to be sure."
       },
       "aftercare": {
         "short": "After-school care",
         "list": "Latest after-school pickup",
-        "how": "Ordered by how late after-school care runs for your child’s age, and how many of those grades it covers.",
-        "howAny": "Ordered by how late Lower School after-school care runs."
+        "how": "Ordered by how late after-school care runs for your child’s age, and how many of those grades it covers. Schools that tie are in order of how well they fit your other answers.",
+        "howAny": "Ordered by how late Lower School after-school care runs. Schools that tie are in order of how well they fit your other answers."
       },
       "summer": {
         "short": "Summer camps",
         "list": "Most summer camp choices",
-        "how": "Ordered by the number of camp choices each school lists. Schools count camps in different ways. Many count a camp once for each week it runs, and some count it once in all."
+        "how": "Ordered by the number of camp choices each school lists. We use the newest camp list we have for each school, so the summers differ. Schools count camps in different ways. Many count a camp once for each week it runs, and some count it once in all."
       },
       "bus": {
         "short": "School bus",
         "list": "Schools with a bus",
-        "how": "Schools whose bus routes or pickup areas are in our research, then any other school that lists a bus in its fees."
+        "how": "Schools with bus routes or pickup areas in our research come first, then any other school that lists a bus in its fees. Schools that tie are in order of how well they fit your other answers."
       },
       "aid": {
         "short": "Financial aid",
@@ -1612,7 +1639,7 @@
       "listsAria": "Result lists",
       "change": "Change my answers",
       "noRatings": "You skipped the questions about what matters most to you, so we cannot order schools by fit. Here is what we can show from the answers you gave.",
-      "fine": "These lists are a place to start. They are not a ranking of which school is best. They use only what each school publishes and what we have researched so far, so a missing figure is shown as a gap. Open a school to read all of our research on it.",
+      "fine": "These lists are a place to start. They are not a ranking of which school is best. They use only what each school publishes, state admission records and what we have researched so far, so a missing figure is shown as a gap. Open a school to read all of our research on it.",
       "noList": "{{topic}}: no list, because no school that fits your must-haves could be placed on it",
       "out_one": "{{count}} school was left out by your must-haves",
       "out_other": "{{count}} schools were left out by your must-haves"
@@ -1621,7 +1648,7 @@
       "overall": {
         "tab": "Best overall fit",
         "title": "Best overall fit",
-        "how": "Ordered by how well each school matches everything you rated. Your top priorities count the most.",
+        "how": "Ordered by how well each school matches your answers, including location and school size if you chose them. The more important you said a topic is, and the higher you put it, the more it counts. When we have no figure for a school on a topic, it earns nothing there, so it can rank lower.",
         "compare": "Compare these schools side by side",
         "compareTop": "Compare the top {{top}} side by side",
         "compareSome": "Compare {{n}} of the top {{top}} side by side"
@@ -1632,12 +1659,13 @@
         "compare": "Compare tuition side by side",
         "compareTop": "Compare tuition at the first {{top}} schools",
         "how": {
-          "tk": "Ordered by listed tuition for the year before kindergarten, before any financial aid.",
-          "lower": "Ordered by listed Lower School tuition, before any financial aid. The youngest grades often cost less. Some schools charge their Middle School price from grade 5.",
+          "tk": "Ordered by listed full-day tuition for the year before kindergarten, before any financial aid. Some schools also offer a half day for less.",
+          "lower": "Ordered by listed tuition for the last Lower School grade, before any financial aid. The youngest grades often cost less. Some schools charge more from grade 5.",
           "middle": "Ordered by listed Middle School tuition, before any financial aid.",
           "upper": "Ordered by listed Upper School tuition, before any financial aid.",
           "any": "Ordered by the lowest full-day tuition open to every family, in any grade, before any financial aid."
-        }
+        },
+        "fees": "{{school}}’s price includes its required fees."
       },
       "near": {
         "tab": "Close to home",
@@ -1645,6 +1673,7 @@
         "howFit": "Schools in {{area}} that fit your must-haves, best fit first.",
         "howName": "Schools in {{area}} that fit your must-haves, in name order."
       },
+      "howLabel": "How we rank this list:",
       "compareTopic": "Compare these schools on this topic",
       "compareTopicTop": "Compare the top {{top}} on this topic",
       "compareTopicSome": "Compare {{n}} of the top {{top}} on this topic",
@@ -1720,6 +1749,10 @@
         "faculty": "Has {{num}} students for each faculty member",
         "instructor": "Has {{num}} students for each instructor"
       },
+      "ivy": {
+        "accepted": "Accepted at {{n}} of the {{of}} Ivy League universities",
+        "enrolled": "Graduates enrolled at {{n}} of the {{of}} Ivy League universities"
+      },
       "top75": {
         "accepted": "Accepted at {{n}} of the top {{of}} national universities",
         "enrolled": "Graduates enrolled at {{n}} of the top {{of}} national universities"
@@ -1728,6 +1761,36 @@
         "accepted": "Accepted at {{n}} of the {{of}} “Ivy Plus” colleges",
         "enrolled": "Graduates enrolled at {{n}} of the {{of}} “Ivy Plus” colleges"
       },
+      "lac75": {
+        "accepted": "Accepted at {{n}} of the top {{of}} liberal arts colleges",
+        "enrolled": "Graduates enrolled at {{n}} of the top {{of}} liberal arts colleges"
+      },
+      "power4": {
+        "accepted": "Accepted at {{n}} of the {{of}} Power 4 universities",
+        "enrolled": "Graduates enrolled at {{n}} of the {{of}} Power 4 universities"
+      },
+      "courses": {
+        "middle_one": "{{num}} Middle School course",
+        "middle_other": "{{num}} Middle School courses",
+        "upper_one": "{{num}} Upper School course",
+        "upper_other": "{{num}} Upper School courses"
+      },
+      "subjects": {
+        "lower_one": "{{num}} subject in Lower School",
+        "lower_other": "{{num}} different subjects in Lower School",
+        "middle_one": "{{num}} subject",
+        "middle_other": "{{num}} different subjects",
+        "upper_one": "{{num}} subject",
+        "upper_other": "{{num}} different subjects"
+      },
+      "areas_one": "{{num}} subject area",
+      "areas_other": "{{num}} subject areas",
+      "departments_one": "{{num}} department",
+      "departments_other": "{{num}} departments",
+      "ncAdjusted": "About {{percent}} admitted, after our adjustment",
+      "ncPooled": "All six together: {{percent}} ({{accepted}} of {{applied}} applications)",
+      "ncBrief": "Top NC public universities: {{percent}} admitted ({{accepted}} of {{applied}} applications)",
+      "ncCampus": "{{name}}: {{percent}} ({{accepted}} of {{applied}})",
       "advancedOne": "Offers {{n}} {{type}} courses",
       "advancedTwo": "Offers {{n1}} {{type1}} and {{n2}} {{type2}} courses",
       "stemCourses_one": "Teaches {{num}} college-level science, math or computer course",
@@ -1749,8 +1812,8 @@
       "clubsUpper_other": "Lists {{num}} Upper School clubs",
       "countries_one": "Trips have reached {{num}} country",
       "countries_other": "Trips have reached {{num}} countries",
-      "support_one": "Includes {{num}} support service in tuition",
-      "support_other": "Includes {{num}} support services in tuition",
+      "support_one": "{{num}} support service with no extra fee listed",
+      "support_other": "{{num}} support services with no extra fee listed",
       "pickup": {
         "all": "After-school care until {{time}}",
         "through": "After-school care until {{time}}, through grade {{grade}}",
@@ -1775,7 +1838,9 @@
     },
     "gap": {
       "classes": "No students-per-teacher figure published",
+      "courses": "No course or subject list found for these grades",
       "college": "College results not in our research yet",
+      "ncPublic": "NC university admit rates not in our research yet",
       "advanced": "Advanced courses not in our research yet",
       "stem": "STEM not in our research yet",
       "pipeline": "College commits not in our research yet",
@@ -1789,7 +1854,9 @@
       "bus": "Bus service not in our research yet",
       "aid": "Share of students or families on aid not published",
       "endsAt8": {
+        "courses": "Ends at grade 8, so no high school courses",
         "college": "Ends at grade 8, so no college results",
+        "ncPublic": "Ends at grade 8, so no college results",
         "advanced": "Ends at grade 8, so no AP or IB courses",
         "stem": "Ends at grade 8, so no AP or IB courses",
         "pipeline": "Ends at grade 8, so no college commits"
