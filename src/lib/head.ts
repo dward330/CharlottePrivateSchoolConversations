@@ -50,6 +50,7 @@ function ogImageFor(route: Route): string {
     return `${SITE_ORIGIN}/og/${encodeURIComponent(route.slug)}.png`
   }
   if (route.name === 'compare') return `${SITE_ORIGIN}/og/compare.png`
+  if (route.name === 'start') return `${SITE_ORIGIN}/og/start.png`
   return `${SITE_ORIGIN}/og/home.png`
 }
 
@@ -203,6 +204,18 @@ export function metaForRoute(route: Route): PageMeta {
           `${topicList(3, comparableTopics)} and more. Each figure traceable to its source.`,
       ),
       path: `/compare/${q ? `?${q}` : ''}`,
+      jsonLd: null,
+    }
+  }
+
+  if (route.name === 'start') {
+    return {
+      title: `Find a Charlotte private school to start with — ${SITE_NAME}`,
+      description: describe(
+        'Not sure which Charlotte private school to look at first? Answer 10 or 20 quick questions ' +
+          'and see the schools that fit your child, with the reasons.',
+      ),
+      path: '/start/',
       jsonLd: null,
     }
   }

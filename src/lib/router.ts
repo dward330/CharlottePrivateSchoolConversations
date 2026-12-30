@@ -5,6 +5,7 @@
 //   /                       -> home
 //   /school/<slug>/         -> single school
 //   /compare/?topic=..&schools=a,b  -> comparison
+//   /start/#v=1&mode=..   -> the Start Here wizard; the hash holds its answers
 //
 // The old HASH forms are a PERMANENT compatibility layer, never removed. Links
 // to `#/school/cannon` are already out in the world (Facebook is the #2
@@ -19,6 +20,7 @@ export type Route =
   | { name: 'school'; slug: string }
   | { name: 'admissions-checklist'; slug: string; band: string | null }
   | { name: 'compare'; topic: string | null; schools: string[] }
+  | { name: 'start' }
 
 /**
  * Parse the route out of a path-like string — `/school/cannon/`,
@@ -54,6 +56,11 @@ function parsePath(pathLike: string): Route {
       schools: (query.get('schools') ?? '').split(',').map((s) => s.trim()).filter(Boolean),
     }
   }
+  /* The Start Here wizard. Anything after `start` still opens it: the page counts
+     its steps under made-up addresses (/start/quick/, see countStartStep in
+     ./analytics.ts), and one of those typed by hand should not land on Home. The
+     answers live in the hash and are read by src/lib/startUrl.ts, never here. */
+  if (segs[0] === 'start') return { name: 'start' }
   return { name: 'home' }
 }
 
@@ -110,6 +117,10 @@ export function toHome(): string {
 }
 export function toSchool(slug: string): string {
   return `${import.meta.env.BASE_URL}school/${encodeURIComponent(slug)}/`
+}
+/** The Start Here wizard's first screen. */
+export function toStart(): string {
+  return `${import.meta.env.BASE_URL}start/`
 }
 /**
  * The printable admissions checklist for one school and one entry band.

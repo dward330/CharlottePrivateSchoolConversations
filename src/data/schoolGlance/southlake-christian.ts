@@ -93,6 +93,8 @@ export const southlakeChristian: SchoolGlanceProgram = {
     { value: '1994', label: 'year founded', note: 'opened with 23 students' },
   ],
 
+  numbers: { students: 705, perTeacher: 9 },
+
   size: {
     headline:
       'SouthLake Christian enrolls 705 students, from junior kindergarten through grade 12, on a 30-acre campus in Huntersville. It gives an average of 9 students per teacher.',

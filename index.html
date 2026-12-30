@@ -86,7 +86,11 @@
           if (!pick) pick = localStorage.getItem('csc.lang')
           if (!pick && navigator.languages) pick = navigator.languages[0]
           if (!pick) pick = navigator.language
-          if (pick && pick.toLowerCase().split('-')[0] !== 'en') {
+          // A shared Start Here link (/start/#v=1&…) opens on a question or on
+          // someone's results, but the file on disk holds the wizard's first
+          // screen. Hold it back the same way, or that screen flashes first.
+          var shared = /^\/start\//.test(location.pathname) && location.hash.length > 1
+          if (shared || (pick && pick.toLowerCase().split('-')[0] !== 'en')) {
             document.documentElement.setAttribute('data-i18n-pending', '')
           }
         } catch (e) {}
@@ -112,6 +116,12 @@
          Measured 2026-11-14 against the live beacon: 1 phantom view without
          the guard, 0 with it, URL still updated.
 
+         The second test is for the Start Here wizard, whose questions are
+         history entries on one page. Browser Back between two of them is a
+         `traverse` from /start/ to /start/, and counted as a false view each
+         time (measured 2026-12-29). A Back that comes from another page still
+         counts, because the paths differ.
+
          Two things that were measured NOT to work, so do not "simplify":
          - Registering this later (src/main.tsx awaits the locale catalog at
            top level, and the deferred beacon can run during that await).
@@ -125,7 +135,15 @@
           window.__cscQuietUrl = false
           if (window.navigation && navigation.addEventListener) {
             navigation.addEventListener('navigate', function (e) {
-              if (window.__cscQuietUrl) e.stopImmediatePropagation()
+              var start = /^\/start\//
+              if (
+                window.__cscQuietUrl ||
+                (e.navigationType === 'traverse' &&
+                  start.test(location.pathname) &&
+                  start.test(new URL(e.destination.url).pathname))
+              ) {
+                e.stopImmediatePropagation()
+              }
             })
           }
         } catch (e) {}

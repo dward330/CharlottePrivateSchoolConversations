@@ -87,6 +87,9 @@ export const hickoryGroveChristian: SchoolGlanceProgram = {
     { value: '68', label: 'percentile in MAP math', note: 'the school’s average on the MAP math test' },
   ],
 
+  // The school publishes no student-to-teacher ratio.
+  numbers: { students: 850, perTeacher: null },
+
   size: {
     headline:
       'Hickory Grove has about 850 students and teaches transitional kindergarten through grade 12. It also runs an Early Education Center on two campuses.',

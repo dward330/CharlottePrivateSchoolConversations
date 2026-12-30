@@ -98,6 +98,16 @@ const comparableSlugs = manifest.schools
  */
 export const ROUTES = [
   { path: '/', changefreq: 'weekly', priority: '1.0' },
+  // The Start Here wizard's first screen (plan `startherewizard`). It is a short
+  // page by design, so it has its own byte floor and a sentence that must be there.
+  // The floor for every other page is unchanged.
+  {
+    path: '/start/',
+    changefreq: 'monthly',
+    priority: '0.9',
+    minBytes: 11_400,
+    mustContain: 'Find the schools to look at first',
+  },
   {
     path: '/compare/',
     changefreq: 'weekly',

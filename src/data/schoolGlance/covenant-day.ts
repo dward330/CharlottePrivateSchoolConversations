@@ -78,6 +78,9 @@ export const covenantDay: SchoolGlanceProgram = {
     { value: '20-22', label: 'average class size', note: 'most middle and high school classes' },
   ],
 
+  // The school publishes a range, 6:1 to 11:1. This is its middle.
+  numbers: { students: 1052, perTeacher: 8.5, perTeacherRange: { from: 6, to: 11 } },
+
   size: {
     headline:
       'Covenant Day had 1,052 students, from junior kindergarten through grade 12, on June 30, 2026. Its average student-to-teacher ratio is 6:1-11:1.',

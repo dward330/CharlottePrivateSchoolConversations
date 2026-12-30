@@ -102,6 +102,8 @@ export const providenceDay: SchoolGlanceProgram = {
     { value: '4,000+', label: 'alumni', note: 'in the school’s global alumni network' },
   ],
 
+  numbers: { students: 2060, perTeacher: 8 },
+
   size: {
     headline:
       'Providence Day enrolled 2,060 students for 2026–27, from transitional kindergarten through grade 12. It reports 8 students for every teacher, and Lower School classes average 16-22 students.',

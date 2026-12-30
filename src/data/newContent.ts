@@ -2,9 +2,10 @@
  * New-content registry (plan `newflags`, 2026-12-19).
  *
  * One hand-kept list of what was added recently, keyed by the ids the app
- * already uses. It drives four NEW flags: a research area on a school page
+ * already uses. It drives five NEW flags: a research area on a school page
  * (header chip + side contents list), a card inside an area, a school card on
- * the home page and a cell in the home page's "What you can compare" grid.
+ * the home page, a cell in the home page's "What you can compare" grid, and the
+ * home page's link to a page of its own (the Start Here banner).
  * Each flag shows for NEW_FLAG_DAYS (src/lib/newContent.ts) from `addedOn`
  * and then disappears in the visitor's browser, with no redeploy.
  *
@@ -33,6 +34,7 @@ export type NewContentEntry =
   | { kind: 'area'; school: string; area: string; addedOn: string; show?: false }
   | { kind: 'card'; school: string; area: string; card: string; addedOn: string; show?: false }
   | { kind: 'compare'; area: string; addedOn: string; show?: false }
+  | { kind: 'page'; page: 'start'; addedOn: string; show?: false }
 
 export const NEW_CONTENT: readonly NewContentEntry[] = [
   // Read Reviews, every school — fd22a339 #527
@@ -103,6 +105,9 @@ export const NEW_CONTENT: readonly NewContentEntry[] = [
   { kind: 'area', school: 'southlake-christian', area: 'learning-support', addedOn: '2026-12-27' }, // plan lssouthlake; date set at merge
   // Sports
   { kind: 'card', school: 'southlake-christian', area: 'sports', card: 'cup', addedOn: '2026-12-27' }, // plan southlakecup; date set at merge
+
+  // Pages of their own
+  { kind: 'page', page: 'start', addedOn: '2026-12-30' }, // plan startherewizard; set to the merge date
 
   // New schools
   { kind: 'school', school: 'southlake-christian', addedOn: '2026-12-27' }, // plan add-southlake-christian; date set at merge

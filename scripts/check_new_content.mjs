@@ -135,6 +135,9 @@ if (CARD_KEYS.size === 0) {
 const problems = []
 const where = (e, i, label) => `${label}[${i}] ${JSON.stringify(e)}`
 
+/** Pages the home page links to with a flag of its own (StartBanner.tsx). */
+const PAGES = new Set(['start'])
+
 function validate(e, i, label, { strictDates }) {
   const at = where(e, i, label)
   const start = utcDayStart(e.addedOn)
@@ -143,11 +146,15 @@ function validate(e, i, label, { strictDates }) {
   } else if (strictDates && start > now + 2 * DAY_MS) {
     problems.push(`${at}: addedOn ${e.addedOn} is more than 2 days in the future (today ${todayIso})`)
   }
-  if (!['school', 'area', 'card', 'compare'].includes(e.kind)) {
+  if (!['school', 'area', 'card', 'compare', 'page'].includes(e.kind)) {
     problems.push(`${at}: unknown kind ${JSON.stringify(e.kind)}`)
     return
   }
   if (e.show !== undefined && e.show !== false) problems.push(`${at}: show may only be false`)
+  if (e.kind === 'page') {
+    if (!PAGES.has(e.page)) problems.push(`${at}: "${e.page}" is not a page with a NEW flag (${[...PAGES].join(', ')})`)
+    return
+  }
   if (e.kind !== 'compare' && !NOW.schools.has(e.school)) {
     problems.push(`${at}: school "${e.school}" is not in src/data/schools.json`)
     return
@@ -177,7 +184,7 @@ function validate(e, i, label, { strictDates }) {
   }
 }
 
-const idOf = (e) => [e.kind, e.school ?? '', e.area ?? '', e.card ?? ''].join('|')
+const idOf = (e) => [e.kind, e.school ?? '', e.area ?? '', e.card ?? '', e.page ?? ''].join('|')
 
 NEW_CONTENT.forEach((e, i) => validate(e, i, 'NEW_CONTENT', { strictDates: true }))
 const seen = new Map()

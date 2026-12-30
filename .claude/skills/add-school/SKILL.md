@@ -756,6 +756,25 @@ The brief must carry, explicitly:
   `REVIEW_AUDIENCE` (who wrote its reviews, counted from the site's reviewer labels and
   recorded as `<site>: <audience>`). A link that cannot be confirmed is left out.
   See "Review links" in §5 of `DATA-SCHEMA.md`.
+- **Its Start Here wizard facts** (plan `startherewizard`, 2026-12-29). The wizard at `/start/`
+  lists every school in the app, and `tsc -b` or `npm run check:wizard` fails the build until
+  the new school has all of these. The rules are under *Start Here wizard* in §5 of
+  `DATA-SCHEMA.md`:
+  - `area` (south, central, north or west) and `gradeSpan` in `src/data/brands.ts`;
+  - `numbers` in its School at a Glance file: total students and students per teacher, with
+    `ratioOf` when the school counts all faculty or instructors;
+  - `serves` on its TK, kindergarten and (when Lower School ends at grade 4) grade 5 tuition
+    bands, `halfDay` on a half-day program, and `onlyFor` on a price that only some families pay;
+  - a row in `src/data/startDetails.ts`: after-school hours for each age group and an
+    earlier Friday close; whether aid starts only at kindergarten, the aid share is of families,
+    the college list is where graduates enrolled, or the only camp list is from a past summer;
+    and a bus known only from the school's fee list;
+  - a STEM row in `src/data/stemPrograms.ts`, counted from a record the plan writes at
+    `source-material/student-clubs/_stem/<slug>.md`: a robotics team, its STEM clubs, and its
+    AP, IB and college-level science, math and computer science courses. The school's own live
+    pages only. **Robotics and contest pages often name students: record none.**
+
+  Not part of the coverage bar. A fact the school does not publish is "not found", never "none".
 - **Its School at a Glance section** (`school-at-a-glance` in §1 of `DATA-SCHEMA.md`; built
   2026-12-14 with Charlotte Country Day first, plan `addschoolglanceccd`). **Every new school
   gets the section, K–8 included,** and the area counts toward the area floor. Score it in the coverage table like any area, then tell `/plan` that

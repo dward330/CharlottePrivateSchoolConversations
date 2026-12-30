@@ -88,6 +88,8 @@ export const charlotteLatin: SchoolGlanceProgram = {
     { value: '5,000+', label: 'alumni', note: 'across the country' },
   ],
 
+  numbers: { students: 1555, perTeacher: 9 },
+
   size: {
     headline:
       'Charlotte Latin enrolled 1,555 students for 2026–27, 589 of them in the Upper School. It reports 9 students for every teacher, but it does not publish an average class size.',

@@ -121,6 +121,8 @@ export const davidsonDay: SchoolGlanceProgram = {
     { value: '14', label: 'average class size', note: 'students in a typical class' },
   ],
 
+  numbers: { students: 565, perTeacher: 8 },
+
   size: {
     headline:
       'Davidson Day enrolls 565 students, from age 2 through grade 12, on a 15-acre campus in Davidson. It has 8 students per teacher, and its average class has 14.',

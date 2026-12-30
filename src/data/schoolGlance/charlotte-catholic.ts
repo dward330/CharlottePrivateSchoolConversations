@@ -119,6 +119,8 @@ export const charlotteCatholic: SchoolGlanceProgram = {
     },
   ],
 
+  numbers: { students: 1270, perTeacher: 14, ratioOf: 'faculty' },
+
   size: {
     headline:
       'Charlotte Catholic is a Catholic high school for grades 9–12. It has 1270 students and 14 students per faculty member, according to its 2025 capital campaign booklet.',

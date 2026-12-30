@@ -64,10 +64,11 @@ type Index = {
   area: Map<string, string[]>
   card: Map<string, string[]>
   compare: Map<string, string[]>
+  page: Map<string, string[]>
 }
 
 function buildIndex(entries: readonly NewContentEntry[]): Index {
-  const idx: Index = { school: new Map(), area: new Map(), card: new Map(), compare: new Map() }
+  const idx: Index = { school: new Map(), area: new Map(), card: new Map(), compare: new Map(), page: new Map() }
   const add = (m: Map<string, string[]>, k: string, d: string) => {
     const list = m.get(k)
     if (list) list.push(d)
@@ -79,6 +80,7 @@ function buildIndex(entries: readonly NewContentEntry[]): Index {
     else if (e.kind === 'area') add(idx.area, `${e.school}|${e.area}`, e.addedOn)
     else if (e.kind === 'card') add(idx.card, `${e.school}|${e.area}|${e.card}`, e.addedOn)
     else if (e.kind === 'compare') add(idx.compare, e.area, e.addedOn)
+    else if (e.kind === 'page') add(idx.page, e.page, e.addedOn)
   }
   return idx
 }
@@ -117,4 +119,9 @@ export function isCardNew(school: string, area: string, card: string): boolean {
 /** A cell in the home page's "What you can compare" grid. */
 export function isCompareNew(area: string): boolean {
   return anyNew(INDEX.compare.get(area))
+}
+
+/** A page of its own that the home page links to: the Start Here wizard's banner. */
+export function isPageNew(page: string): boolean {
+  return anyNew(INDEX.page.get(page))
 }

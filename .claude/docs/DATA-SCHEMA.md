@@ -2000,7 +2000,7 @@ its entry count; — means the school does not carry that data point.
 
 `GlanceEntriesCard` — `headline`, `groups`, `note?`, `sources`, `verify?`
 
-`SchoolGlanceProgram` — `colors`, `stats`, `size?`, `faculty?`, `governance?`, `finances?`, `history?`
+`SchoolGlanceProgram` — `colors`, `stats`, `numbers`, `size?`, `faculty?`, `governance?`, `finances?`, `history?`
 
 </details>
 
@@ -3072,11 +3072,18 @@ Per-school colors and marks used by the page chrome.
 | `color` | `string` | yes |
 | `initials` | `string` | yes |
 | `city` | `string` | yes |
+| `area` | `SchoolArea` | yes |
+| `gradeSpan` | `GradeSpan` | yes |
 | `welcomeVideoUrl` | `string` |  |
 | `homepageUrl` | `string` |  |
 | `hasHighSchool` | `boolean` |  |
 | `hasLowerGrades` | `boolean` |  |
 | `hasTk` | `boolean` |  |
+
+Supporting types: `SchoolArea`, `GradeFrom`, `GradeSpan`
+
+Allowed `SchoolArea` values: `south`, `central`, `north`, `west`
+Allowed `GradeFrom` values: `age2`, `preschool`, `prek`, `jrk`, `jk`, `tk`, `k`, `9`
 
 ### Review links (the Read Reviews area)
 
@@ -3154,26 +3161,70 @@ school's own file carries only the name, never a URL.
   `npm run check:collegeurls` (in the build) keeps the two in step. It reports how many names
   have no link and does not fail on them.
 
+### Start Here wizard
+
+`src/data/startWizard.ts` (questions) · `src/data/stemPrograms.ts` (STEM counts) · `src/data/startDetails.ts` (what a Compare cell says only in its note) · `src/lib/startFacts.ts`, `startSources.ts`, `startMatch.ts` (facts and matching) · `src/pages/StartHere.tsx`
+
+A page at `/start/` that asks a parent multiple-choice questions and lists the schools
+to look at first: **10 questions in Quick, 20 in Thorough**, in 5 groups, rating 14 topics.
+It holds no research of its own except the STEM counts. **Every other fact is read from
+data the app already shows**, and a school enters the wizard by being in the app.
+
+**What a new school owes it**, beyond its normal cells and cards. `tsc -b` or
+`npm run check:wizard` (in the build) fails until each is there:
+
+| Fact | Where | Rule |
+|---|---|---|
+| `area`, `gradeSpan` | `src/data/brands.ts` | the part of the Charlotte area it is in; the youngest and oldest grade it teaches |
+| `numbers` | `src/data/schoolGlance/<slug>.ts` | total students, and students per teacher: exact, or `perTeacherRange` when the school prints a range, `null` when it publishes none. `ratioOf` when the school counts faculty or instructors |
+| `serves`, `onlyFor`, `halfDay` | the tuition bands in `src/data/financialAidReports.ts` | marks a TK, kindergarten or grade 5 price, a price only some families pay, and a half-day program |
+| a details row | `src/data/startDetails.ts` | after-school hours for each age group, or `none` where the school's care does not cover it; `friday` for an earlier Friday close; `aidFrom` when aid starts only at kindergarten; `aidOf` when the share on aid is of families; `colleges` when the college list is where graduates enrolled; `oldCamps` when the only camp list is from a past summer; `busFrom` for a bus known only from a fee list. Each restates a card or a Compare note, and `check:wizard` compares them |
+| a STEM row | `src/data/stemPrograms.ts` | counts from `source-material/student-clubs/_stem/<slug>.md`: a robotics team, its STEM clubs, and its AP, IB and other college-level science, math and computer science courses. The school's own live pages only, and no student named |
+| Compare cells | `src/data/metricValues.ts` | `faith-tradition`, `tuition-lower`, `tuition-middle`, `tuition-upper`, `bucket-nu75`, `bucket-ivyplus`, `advanced-courses`, `d1-commits-2426`, `p4-commits-2426`, `us-organizations`, `travel-countries`, `summer-camps`, `pct-aid`. **A cell the wizard cannot read fails the build**: write a figure the way the other schools do |
+
+A fact the app does not hold scores no points and shows as a dashed "not in our research
+yet" chip, never as "does not offer". The answers live only in the page's URL hash.
+
+| School | Robotics | STEM clubs | College-level STEM courses | Read |
+|---|---|---|---|---|
+| Cannon School | yes | 6 | 12 | 2026-12-29 |
+| Carmel Christian School | not found | 0 | 5 | 2026-12-29 |
+| Charlotte Catholic High School | yes | 5 | 11 | 2026-12-29 |
+| Charlotte Christian School | yes | 1 | 10 | 2026-12-29 |
+| Charlotte Country Day School | yes | 3 | 19 | 2026-12-29 |
+| Charlotte Latin School | yes | 2 | 11 | 2026-12-29 |
+| Charlotte Preparatory School | not found | 0 | ends at grade 8 | 2026-12-29 |
+| Covenant Day School | yes | 1 | 7 | 2026-12-29 |
+| Davidson Day School | not found | 0 | 12 | 2026-12-29 |
+| Gaston Day School | yes | 2 | 6 | 2026-12-29 |
+| Hickory Grove Christian School | not found | 0 | 7 | 2026-12-29 |
+| Providence Day School | yes | 15 | 14 | 2026-12-29 |
+| SouthLake Christian Academy | yes | 3 | 6 | 2026-12-29 |
+| Trinity Episcopal School | not found | 1 | ends at grade 8 | 2026-12-29 |
+
+Questions: `grade`, `faith`, `budget`, `area`, `size` (Thorough only), `classes`, `college`, `advanced` (Thorough only), `stem` (Thorough only), `pipeline`, `sportsChoice` (Thorough only), `arts`, `clubs`, `travel` (Thorough only), `support` (Thorough only), `aftercare` (Thorough only), `summer` (Thorough only), `bus` (Thorough only), `aid` (Thorough only), `rank`.
+
 ### New-content flags
 
 `src/data/newContent.ts` · `NEW_CONTENT` · lookups in `src/lib/newContent.ts` · rendered by `src/components/NewFlag.tsx`
 
-A NEW flag marks what was added recently in four places: a research area on a school
+A NEW flag marks what was added recently in five places: a research area on a school
 page (a tab on its header chip and a tag in the side contents list), a card inside an
-area, a school card on the home page ("New school") and a cell in the home page's
-"What you can compare" grid. Every card of a new area is flagged with it (user,
+area, a school card on the home page ("New school"), a cell in the home page's
+"What you can compare" grid, and the home page's Start Here banner (kind `page`).
+Every card of a new area is flagged with it (user,
 2026-12-19). Each flag shows for 30 days from its entry's `addedOn`, the UTC
 date of the merge commit on `main` (day 1), and disappears in the visitor's browser
 from 00:00 UTC on day 31 with no redeploy. The pre-render and the design capture
 suppress every flag, so no static page or design file carries one.
 
-Entries today: 54. `npm run check:newcontent` (in the build) fails on a bad
+Entries today: 55. `npm run check:newcontent` (in the build) fails on a bad
 date, an unknown school, an area the school does not hold, a card key that is not
 that area's, a Compare cell that does not exist, or a duplicate; it lists expired
 entries as safe to delete and suggests school, area and Compare-cell entries for
 additions that have none (never a card entry: add those by hand).
 
-| Kind | School | Area | Card | addedOn |
+| Kind | School | Area | Card or page | addedOn |
 |---|---|---|---|---|
 | area | `cannon` | `read-reviews` | — | 2026-11-26 |
 | area | `carmel-christian` | `read-reviews` | — | 2026-11-26 |
@@ -3228,6 +3279,7 @@ additions that have none (never a card entry: add those by hand).
 | card | `charlotte-latin` | `summer-programs` | `scheduleBuilder` | 2026-12-21 |
 | area | `southlake-christian` | `learning-support` | — | 2026-12-27 |
 | card | `southlake-christian` | `sports` | `cup` | 2026-12-27 |
+| page | — | — | `start` | 2026-12-29 |
 | school | `southlake-christian` | — | — | 2026-12-27 |
 
 ## 6. Adding to the schema
@@ -3247,6 +3299,7 @@ everything in the second column that adds a card, section, row, or research area
 | A **school's structured data** | `src/data/<dir>/<slug>.ts` | no — backfilling an existing card |
 | A school's **review links** (Read Reviews) | `REVIEW_LINKS`, `REVIEW_AUDIENCE` (and `SCHOOL_MAPS`) in `src/data/reviewSites.ts`, plus `source-material/read-reviews/<school>/` recording each link and its reviewer roles, checked by name and city (Niche and SchoolDigger in a browser, GreatSchools by fetch) | no — every new school needs them; `npm run check:reviewlinks` |
 | A **school**, a **research area for a school**, a **card** in an area the school already has, or a **Compare cell** — its NEW flag | a `NEW_CONTENT` entry in `src/data/newContent.ts` dated the UTC date of the merge (cards of a new area need none: they are flagged with it) | no — `npm run check:newcontent` suggests missing school, area and Compare-cell entries on every build (never a card entry: add those by hand) |
+| A school's **Start Here wizard** facts | `area` and `gradeSpan` in `src/data/brands.ts`, `numbers` in its School at a Glance file, the TK, kindergarten, grade 5 and half-day markers on its tuition bands, a row in `src/data/startDetails.ts`, and a STEM row with its record in `source-material/student-clubs/_stem/` (§5, *Start Here wizard*) | no — `tsc -b` and `npm run check:wizard` fail without them |
 | A school's **Latest News** board | `NEWS_SOURCES` in `src/lib/news/sources.ts`, a parser, and the relay's `ALLOWED_HOSTS`, through `/add-school-news` | no — but the board URL and the Cloudflare token come from the user |
 | A school's **acceptance list** (College Support) | `outcomes.colleges` (name + cats only); ranks resolve from the master `src/data/collegeRankings.ts` | no — but every ranked college needs a row in the master (see §3, `npm run check:ranks`) |
 

@@ -103,11 +103,12 @@ What a capture does (`scripts/design_capture.mjs` has the full rules):
   after a selector-list comma on a very long line, and inside a start tag after its name),
   so no line is too long to read and copy reliably.
 - **Shared CSS.** The built stylesheet is split at top-level rule boundaries into
-  `app-css/app-K.css` chunks of at most 48 KB before line breaks, written once and linked
+  `app-css/app-K.css` chunks of at most 56 KB before line breaks, written once and linked
   by every file. Every page links `app-1.css` … `app-4.css`, so the chunk count must stay
   at four: at 38 KB the stylesheet spilled into a fifth chunk on 2026-12-14 (plan
   `addschoolglanceccd`), which no page links, so the limit went up rather than a link being
-  added to every page. It spilled again on 2026-12-25 (plan `daychart`) and the limit went from 44 to 48 KB.
+  added to every page. It spilled again on 2026-12-25 (plan `daychart`) and the limit went from 44 to 48 KB,
+  and on 2026-12-29 (plan `startherewizard`), from 48 to 56 KB.
   If it spills once more, raise `CSS_CHUNK_MAX` again (the artifact
   takes 88 KB files) or add the fifth link to every captured page in one publish. With the added newlines removed they reassemble byte for byte to
   `dist/assets/index-*.css`.
@@ -547,7 +548,17 @@ and needs `<out>/fonts/` from `--fonts` beside it when published.
 
 ```
 # Home
-npm run design:capture -- '--page' '/' '--name' 'Home' '--out' <out> '--refs' 'Home page' '--sha' '4fa25106' '--card-links' 'off' '--interactive' 'the school cards and the language menu'
+npm run design:capture -- '--page' '/' '--name' 'Home' '--out' <out> '--refs' 'Home page' '--sha' '4fa25106' '--card-links' 'off' '--interactive' 'the school cards, the Start Here banner and the language menu'
+
+# Start Here Wizard (plan startherewizard: the results page for one set of Thorough answers; the route keeps its #hash, which holds the answers)
+npm run design:capture -- '--page' '/start/#v=1&mode=thorough&at=results&grade=lower&budget=30000&area=south&size=medium&classes=very&arts=very&aftercare=yes&summer=maybe&bus=yes&aid=yes&support=maybe&travel=some' '--name' 'Start Here Wizard' '--out' <out> '--refs' 'the results page, for one set of Thorough answers' '--sha' '20aca39d' '--interactive' 'the answers, Back and Skip, the list tabs and the ordering list'
+# Start Here Wizard - Intro / Question / Order / No School Fits: the same flags, with these routes
+#   Intro           /start/
+#   Question        /start/#v=1&mode=quick&at=budget&grade=lower&faith=secular
+#   Order           /start/#v=1&mode=thorough&at=rank&grade=upper&college=very&stem=some&pipeline=very&arts=some&clubs=very&bus=yes
+#   No School Fits  /start/#v=1&mode=quick&at=results&grade=lower&faith=secular&budget=20000&college=very
+# The interactive prototype they replaced is kept at
+# project/archive/2026-12 pre-startherewizard/Start Here Wizard.dc.html (listed in compat.json).
 
 # Compare Schools
 npm run design:capture -- '--page' '/compare/?topic=college-support&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day%2Csouthlake-christian' '--name' 'Compare Schools' '--out' <out> '--refs' 'every high school, College Support (the default Compare topic)' '--sha' '4fa25106' '--card-links' 'off' '--interactive' 'the topic and school pickers, row tips and the leader tint'
@@ -855,6 +866,7 @@ The same table is in the design project as `As Built - Index.md`.
 
 | File | Status |
 |---|---|
+| Start Here Wizard, Start Here Wizard - Intro, Start Here Wizard - Question, Start Here Wizard - Order, Start Here Wizard - No School Fits, Home, `app-css/` | new 2026-12-29 (plan `startherewizard`): an interactive prototype designed first and approved by the user, the NEW tab on the banner added to it while building (version 1798599573-59b6), then kept at `archive/2026-12 pre-startherewizard/` and replaced by five captures of the built pages at `b6f7a8f8` (13,774 / 7,748 / 9,772 / 15,309 / 9,721 bytes), with Home (21,398, the banner) and the four CSS chunks (`CSS_CHUNK_MAX` raised to 56 KB); version 1798599987-a441, all 13 files verified byte for byte. Re-captured the same day at `20aca39d`, after four review passes (13,822 / 7,699 / 9,723 / 15,260 / 9,672 bytes, Home 21,349, `app-3.css` and `app-4.css`), which also took out a link to a fifth CSS chunk that does not exist; version 1798602013-9ad6, all 9 files verified byte for byte. Home (21,445), `app-3.css` and `app-4.css` re-captured again that day at `201fcb1b` for the banner's BETA tab, drawn in the Home file first; version 1798602251-ccd6, all 4 files verified byte for byte |
 | Home, Compare Schools, Admissions Checklist, Providence Day School | captured, replaced (archive copies in `archive/2026-11 pre-designsync/`) |
 | Summer Schedule Builder Card - Charlotte Latin, Compare Schools - Summer Programs, Summer Programs Section | new 2026-12-21 (plan `charlottelatinschedulebuilder`): the card page designed first (half-year age chips, After Care in two tiers, the Super Care note, Camp Victor's lunch included, lunch bought for a morning + afternoon week, the lone-morning lunch line, the Nike Tennis vendor row, the four-day Session 3, the print sheet; version 1797824590-186d) and approved by the user, then replaced by a capture of the built card at `a854c97c` (38,333 bytes); Compare Schools - Summer Programs (Latin's 240 listings and 2027 notes; 54,902 bytes) and Summer Programs Section (Latin's 2027 Camp Catalog; 46,152 bytes) re-captured at `a854c97c`; all verified byte for byte (artifact version 1797843142-4a68), with `As Built - Index.md`'s row and refresh note (1797843172-6c7e). No CSS changed. The other three builder cards re-captured and unchanged but for the commit line, so not republished; the Phone View page needs no re-assembly (the 720px block did not change) |
 | Summer Schedule Builder Card - Phone View, Summer Schedule Builder Card, Summer Schedule Builder Card - Ages and Lunch Options, Summer Schedule Builder Card - Cannon, Summer Programs Section | new 2026-12-20 (plan `pickermobile`): the Phone View page designed first with two layouts for the picker below 720px; the user chose A · Facts line; then the four other pages re-captured from `4b75c8ca` (36,471 / 22,134 / 43,735 with `--cap 49152` / 46,075 bytes) with `app-css/app-3.css` (45,529) and `app-4.css` (39,949) for the row-block rules, and the Phone View page assembled as built from those captures and the shipped rules (21,419 bytes); all seven verified byte for byte (artifact version 1797793983-e1bd); added to `compat.json` (1797793154-ec6a); `As Built - Index.md` gained a refresh note (1797794043-539e); after review pass 1 (right-to-left block alignment, an isolated column label) `app-css/app-3.css` (45,567) and the Phone View page (21,483) were re-written from `4f8296e7` and verified (1797794727-2270); the other four pages' markup did not change |

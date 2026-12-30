@@ -14,6 +14,7 @@ import {
 } from '../lib/manifest.ts'
 import { SchoolBadge } from '../components/SchoolBadge.tsx'
 import { NewFlag } from '../components/NewFlag.tsx'
+import { StartBanner } from '../components/start/StartBanner.tsx'
 import { isCompareNew, isSchoolNew } from '../lib/newContent.ts'
 import { TopicGlyph } from '../components/TopicGlyph.tsx'
 import { toSchool, toCompare, useNavigate } from '../lib/router.ts'
@@ -63,6 +64,7 @@ export function Home() {
             documents: stats.documents,
           })}
         </p>
+        <StartBanner />
         <div className="hero-actions">
           <span className="cta-frame">
             <a

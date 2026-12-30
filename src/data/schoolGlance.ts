@@ -195,6 +195,21 @@ export type SchoolGlanceProgram = {
   // No section lead (user, 2026-12-15): it restated the tiles and cards.
   /** ≤4 tiles; the strip renders nothing when empty. */
   stats: GlanceStat[]
+  /**
+   * The size cells as plain numbers, read only by the Start Here wizard. It never
+   * renders. Each one restates a cell in `size`, and `npm run check:wizard`
+   * fails when they disagree. `perTeacher` is null when the school publishes no
+   * ratio. When it publishes a range, `perTeacherRange` holds it and is what a
+   * parent reads; `perTeacher` is then the one number used to put schools in order.
+   */
+  numbers: {
+    students: number
+    perTeacher: number | null
+    perTeacherRange?: { from: number; to: number }
+    perTeacherMiddle?: number
+    /** Who the school counts, when its ratio is not per teacher. */
+    ratioOf?: 'faculty' | 'instructor'
+  }
   size?: GlanceGridCard
   faculty?: GlanceGridCard
   governance?: GlanceEntriesCard

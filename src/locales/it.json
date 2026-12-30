@@ -299,7 +299,11 @@
     "schoolsHeading": "Le scuole",
     "schoolCardAreas_one": "{{count}} area di ricerca",
     "schoolCardAreas_other": "{{count}} aree di ricerca",
-    "schoolCardMeta": "{{topics}} aree di ricerca · {{documents}} documenti distillati"
+    "schoolCardMeta": "{{topics}} aree di ricerca · {{documents}} documenti distillati",
+    "startTitle": "Non sai da dove cominciare? Inizia da qui.",
+    "startText": "Rispondi a poche domande su tuo figlio e su ciò che conta per te. Ti mostreremo quali scuole guardare per prime. Bastano circa 2 minuti.",
+    "startCta": "Inizia da qui",
+    "startBeta": "Beta"
   },
   "compare": {
     "backHome": "← Home",
@@ -1319,5 +1323,501 @@
   "newFlag": {
     "new": "Nuovo",
     "newSchool": "Nuova scuola"
+  },
+  "wizard": {
+    "eyebrow": "Inizia da qui",
+    "title": "Trova le scuole da guardare per prime",
+    "lede_one": "Parlaci di tuo figlio e di ciò che conta per la tua famiglia. Confrontiamo le tue risposte con la nostra ricerca su {{count}} scuola privata dell’area di Charlotte e ti mostriamo da dove cominciare.",
+    "lede_many": "Parlaci di tuo figlio e di ciò che conta per la tua famiglia. Confrontiamo le tue risposte con la nostra ricerca su {{count}} scuole private dell’area di Charlotte e ti mostriamo da dove cominciare.",
+    "lede_other": "Parlaci di tuo figlio e di ciò che conta per la tua famiglia. Confrontiamo le tue risposte con la nostra ricerca su {{count}} scuole private dell’area di Charlotte e ti mostriamo da dove cominciare.",
+    "questionUnit_one": "domanda",
+    "questionUnit_many": "domande",
+    "questionUnit_other": "domande",
+    "mode": {
+      "quick": {
+        "name": "Rapido",
+        "time": "Circa 2 minuti",
+        "go": "Inizia il percorso rapido",
+        "text": "L’essenziale, più le cinque cose che i genitori chiedono di più: dimensione delle classi, università, sport, arti e club."
+      },
+      "thorough": {
+        "name": "Completo",
+        "time": "Circa 5 minuti",
+        "go": "Inizia il percorso completo",
+        "text": "Tutto il percorso rapido, più dimensione della scuola, corsi avanzati, STEM, viaggi ed esigenze quotidiane come autobus e doposcuola."
+      }
+    },
+    "promise": {
+      "choice": "Tutte le domande sono a scelta multipla",
+      "skip": "Puoi saltare le domande su cui hai dubbi",
+      "private": "Non salviamo le tue risposte"
+    },
+    "step": "Domanda {{n}} di {{total}}",
+    "startOver": "Ricomincia",
+    "back": "Indietro",
+    "skip": "Salta questa domanda",
+    "seeResults": "Vedi i miei risultati",
+    "mustHave": "Indispensabile",
+    "category": {
+      "basics": "L’essenziale",
+      "class": "In classe",
+      "beyond": "Oltre le lezioni",
+      "daily": "Esigenze quotidiane",
+      "rank": "Le tue priorità"
+    },
+    "running": {
+      "all_one": "{{count}} scuola è in lista",
+      "all_many": "Tutte le {{count}} scuole sono in lista",
+      "all_other": "Tutte le {{count}} scuole sono in lista",
+      "some": "Scuole che finora rispettano i tuoi requisiti indispensabili: {{fit}} su {{total}}",
+      "badgeOut": "{{school}}: esclusa. {{reason}}"
+    },
+    "q": {
+      "grade": {
+        "title": "Quanti anni ha il figlio o la figlia per cui cerchi una scuola?",
+        "help": "Mostriamo solo le scuole che hanno la classe adatta alla sua età.",
+        "opt": {
+          "tk": "4 anni o meno",
+          "lower": "Da 5 a 10 anni",
+          "middle": "Da 11 a 13 anni",
+          "upper": "Da 14 a 18 anni"
+        },
+        "sub": {
+          "tk": "Pre-K, TK o JK",
+          "lower": "Dal kindergarten alla classe 5",
+          "middle": "Classi 6–8",
+          "upper": "Classi 9–12"
+        }
+      },
+      "faith": {
+        "title": "Vuoi una scuola religiosa?",
+        "help": "Nella nostra ricerca, le scuole religiose sono {{faith}} e quelle senza legami religiosi {{secular}}.",
+        "opt": {
+          "faith": "Sì, solo scuole religiose",
+          "secular": "No, senza legami religiosi",
+          "any": "Vanno bene entrambe"
+        },
+        "said": {
+          "faith": "Solo scuole religiose",
+          "secular": "Senza legami religiosi",
+          "any": "Religiosa o no"
+        }
+      },
+      "budget": {
+        "title": "Qual è la retta annua massima che puoi prevedere?",
+        "help": "È la retta pubblicata per la classe di tuo figlio, prima di eventuali aiuti finanziari.",
+        "upTo": "Fino a {{amount}}",
+        "noLimit": "Nessun limite",
+        "saidUpTo": "Fino a {{amount}} all’anno",
+        "saidNoLimit": "Nessun limite di retta"
+      },
+      "area": {
+        "title": "Quale zona dell’area di Charlotte è più comoda per la tua famiglia?",
+        "help": "Le scuole della tua zona salgono in lista. Le altre restano visibili.",
+        "opt": {
+          "south": "South Charlotte o Matthews",
+          "central": "Uptown o East Charlotte",
+          "north": "Concord, Davidson o Huntersville",
+          "west": "Gastonia",
+          "any": "Va bene ovunque"
+        },
+        "saidAny": "Qualsiasi zona",
+        "schools_one": "{{count}} scuola",
+        "schools_many": "{{count}} scuole",
+        "schools_other": "{{count}} scuole"
+      },
+      "size": {
+        "title": "Che dimensione di scuola preferisci?",
+        "help": "Contiamo gli studenti di tutte le classi della scuola.",
+        "opt": {
+          "small": "Piccola",
+          "medium": "Media",
+          "large": "Grande",
+          "any": "Nessuna preferenza"
+        },
+        "sub": {
+          "small": "Meno di {{from}} studenti",
+          "medium": "Da {{from}} a {{to}} studenti",
+          "large": "Più di {{to}} studenti"
+        },
+        "said": {
+          "small": "Scuola piccola",
+          "medium": "Scuola di medie dimensioni",
+          "large": "Scuola grande",
+          "any": "Qualsiasi dimensione"
+        }
+      },
+      "classes": {
+        "title": "Quanto è importante che ci siano pochi studenti per insegnante?",
+        "help": "Meno studenti per insegnante di solito significa più attenzione individuale."
+      },
+      "college": {
+        "title": "Quanto è importante che molti studenti vengano ammessi nelle università di vertice?",
+        "help": "Ci basiamo sulle classifiche di U.S. News e sull’elenco di ogni high school: le università che hanno ammesso i suoi studenti, oppure quelle in cui si sono iscritti i diplomati."
+      },
+      "advanced": {
+        "title": "Quanto è importante un’ampia scelta di corsi avanzati, come AP o IB?",
+        "help": "Sono corsi di livello universitario seguiti alla high school."
+      },
+      "stem": {
+        "title": "Quanto sono importanti club e corsi di scienze, tecnologia, ingegneria e matematica (STEM)?",
+        "help": "Per esempio robotica, programmazione e Science Olympiad."
+      },
+      "pipeline": {
+        "title": "Quanto è importante un buon percorso per fare sport all’università?",
+        "help": "Ci basiamo sugli atleti che si sono impegnati con squadre universitarie, classi di diploma dal 2024 al 2026."
+      },
+      "sportsChoice": {
+        "title": "Quanto è importante un’ampia scelta di sport da praticare?",
+        "help": "Più sport ci sono, più è facile che tuo figlio trovi quello che ama."
+      },
+      "arts": {
+        "title": "Quanto sono importanti arte, teatro e musica?",
+        "help": "Ci basiamo su ciò che ogni scuola insegna, dalla banda e dal coro alla ceramica e al cinema."
+      },
+      "clubs": {
+        "title": "Quanto è importante un’ampia scelta di club?",
+        "help": "Club, società d’onore e gruppi guidati dagli studenti."
+      },
+      "travel": {
+        "title": "Quanto sono importanti i viaggi scolastici in altri paesi?",
+        "help": "Scambi, viaggi linguistici e viaggi di volontariato all’estero."
+      },
+      "support": {
+        "title": "Tuo figlio avrà bisogno di supporto all’apprendimento?",
+        "help": "Per esempio tutoraggio, uno specialista dell’apprendimento o tempo aggiuntivo nelle verifiche."
+      },
+      "aftercare": {
+        "title": "Avrai bisogno del doposcuola?",
+        "help": "Assistenza nel campus dopo la fine delle lezioni."
+      },
+      "summer": {
+        "title": "Ti interessano i campi estivi a scuola?",
+        "help": "Campi che la scuola organizza nel proprio campus."
+      },
+      "bus": {
+        "title": "Tuo figlio avrà bisogno dell’autobus scolastico?",
+        "help_one": "Per ora la nostra ricerca copre le linee di autobus di {{count}} scuola.",
+        "help_many": "Per ora la nostra ricerca copre le linee di autobus di {{count}} scuole.",
+        "help_other": "Per ora la nostra ricerca copre le linee di autobus di {{count}} scuole."
+      },
+      "aid": {
+        "title": "Pensi di chiedere aiuti finanziari?",
+        "help": "Alcune scuole indicano quale quota di studenti o famiglie riceve aiuti.",
+        "opt": {
+          "yes": "Sì",
+          "maybe": "Forse",
+          "no": "No"
+        },
+        "said": {
+          "yes": "Chiederemo aiuti finanziari",
+          "maybe": "Forse chiederemo aiuti finanziari"
+        }
+      },
+      "rank": {
+        "title": "Metti in ordine ciò che conta per te",
+        "help": "Trascina una riga dalla maniglia oppure usa le frecce. La prima riga è quella che conta di più."
+      }
+    },
+    "answer": {
+      "importance": {
+        "very": "Molto importante",
+        "some": "Abbastanza importante",
+        "not": "Non importante"
+      },
+      "need": {
+        "yes": "Sì, ne abbiamo bisogno",
+        "maybe": "Sarebbe comodo",
+        "no": "No"
+      }
+    },
+    "said": {
+      "very": "{{topic}}: molto importante",
+      "some": "{{topic}}: abbastanza importante",
+      "yes": "{{topic}}: ne abbiamo bisogno",
+      "maybe": "{{topic}}: se possibile"
+    },
+    "rank": {
+      "most": "Conta di più",
+      "least": "Conta di meno",
+      "youSaid": "Hai risposto: {{answer}}",
+      "up": "Sposta in su: {{topic}}",
+      "down": "Sposta in giù: {{topic}}",
+      "moved": "{{topic}}: ora al numero {{n}} di {{total}}",
+      "nothing": "Non c’è ancora nulla da ordinare, perché hai indicato come importanti meno di due argomenti. Puoi tornare indietro e valutarne qualcuno, oppure vedere subito i risultati."
+    },
+    "topic": {
+      "classes": {
+        "short": "Classi poco numerose",
+        "list": "Meno studenti per insegnante",
+        "how": "In ordine di studenti per insegnante, a partire dal numero più basso, secondo i dati di ogni scuola. Alcune scuole contano tutto il corpo docente, non solo gli insegnanti."
+      },
+      "college": {
+        "short": "Università di vertice",
+        "list": "Migliori risultati universitari",
+        "how": "In ordine di quante tra le prime 75 National Universities e le 17 università “Ivy Plus” compaiono nell’elenco delle ammissioni di ogni scuola. “Ivy Plus” comprende le otto della Ivy League e altre nove, come Stanford, MIT e Duke. Se una scuola elenca solo le università in cui i diplomati si sono iscritti, il numero sarà più basso."
+      },
+      "advanced": {
+        "short": "Corsi avanzati",
+        "list": "Più corsi avanzati",
+        "how": "In ordine di numero di corsi AP, IB e altri corsi di livello universitario nella guida ai corsi di ogni scuola."
+      },
+      "stem": {
+        "short": "STEM",
+        "list": "Le più forti nelle STEM",
+        "how": "In ordine di club STEM, corsi di livello universitario di scienze, matematica e informatica, e presenza di una squadra di robotica. Contiamo ciò che troviamo sulle pagine di ogni scuola."
+      },
+      "pipeline": {
+        "short": "Verso lo sport universitario",
+        "list": "Miglior percorso verso lo sport universitario",
+        "how": "In ordine di atleti che si sono impegnati a giocare all’università, classi di diploma dal 2024 al 2026. Contano di più la Division I (il livello più alto) e le Power 4 (le sue quattro conference più grandi)."
+      },
+      "sportsChoice": {
+        "short": "Scelta di sport",
+        "list": "La più ampia scelta di sport",
+        "how": "In ordine di numero di sport diversi offerti da ogni scuola. Uno sport con squadre maschili e femminili conta una volta sola."
+      },
+      "arts": {
+        "short": "Arte, teatro e musica",
+        "list": "Il programma artistico più ampio",
+        "how": "In ordine di quanti tipi di arte, musica e teatro insegna ogni scuola, secondo la nostra ricerca “Le arti”."
+      },
+      "clubs": {
+        "short": "Club",
+        "list": "Più club",
+        "how": "In ordine di numero di club elencati da ogni scuola. Per le high school contiamo i club dell’Upper School, per le scuole K–8 quelli di tutte le classi. Ogni scuola conta i club a modo suo."
+      },
+      "travel": {
+        "short": "Viaggi all’estero",
+        "list": "Più viaggi all’estero",
+        "how": "In ordine di numero di paesi raggiunti dai viaggi di ogni scuola."
+      },
+      "support": {
+        "short": "Supporto all’apprendimento",
+        "list": "Più supporto all’apprendimento incluso",
+        "how": "In ordine di quanti servizi di supporto, tra quelli che seguiamo, sono compresi nella retta senza costi aggiuntivi."
+      },
+      "aftercare": {
+        "short": "Doposcuola",
+        "list": "Doposcuola fino a più tardi",
+        "how": "In ordine di orario di fine del doposcuola per l’età di tuo figlio, dal più tardi, tenendo conto di quante classi di quell’età copre.",
+        "howAny": "In ordine di orario di fine del doposcuola della Lower School, dal più tardi."
+      },
+      "summer": {
+        "short": "Campi estivi",
+        "list": "Più scelta di campi estivi",
+        "how": "In ordine di numero di campi tra cui scegliere, secondo l’elenco di ogni scuola. Ogni scuola conta i campi a modo suo. Molte contano un campo una volta per ogni settimana in cui si tiene, altre una volta sola in tutto."
+      },
+      "bus": {
+        "short": "Autobus scolastico",
+        "list": "Scuole con autobus",
+        "how": "Prima le scuole di cui abbiamo le linee di autobus o le zone di ritiro nella nostra ricerca, poi le altre scuole che indicano un autobus tra i loro costi."
+      },
+      "aid": {
+        "short": "Aiuti finanziari",
+        "list": "Quota più alta con aiuti",
+        "how": "In ordine di quota di studenti o famiglie che ricevono aiuti, quando la scuola la pubblica."
+      }
+    },
+    "results": {
+      "eyebrow": "I tuoi risultati",
+      "title": "Le scuole da guardare per prime",
+      "summary": "Scuole che rispettano i tuoi requisiti indispensabili: {{fit}} su {{total}}. Domande a cui hai risposto: {{answered}} su {{asked}}.",
+      "answersAria": "Le tue risposte",
+      "listsAria": "Liste dei risultati",
+      "change": "Cambia le mie risposte",
+      "noRatings": "Hai saltato le domande su ciò che conta di più per te, quindi non possiamo ordinare le scuole in base a quanto sono adatte. Ecco che cosa possiamo mostrarti con le risposte che hai dato.",
+      "fine": "Queste liste sono un punto di partenza, non una classifica delle scuole migliori. Usano solo ciò che ogni scuola pubblica e ciò che abbiamo raccolto finora, quindi un dato che manca viene segnalato come mancante. Apri una scuola per leggere tutta la nostra ricerca.",
+      "out_one": "{{count}} scuola esclusa dai tuoi requisiti indispensabili",
+      "out_many": "{{count}} scuole escluse dai tuoi requisiti indispensabili",
+      "out_other": "{{count}} scuole escluse dai tuoi requisiti indispensabili"
+    },
+    "list": {
+      "overall": {
+        "tab": "Le più adatte",
+        "title": "Le più adatte nel complesso",
+        "how": "In ordine di quanto ogni scuola corrisponde a tutto ciò che hai valutato. Le tue prime priorità contano di più.",
+        "compare": "Confronta queste scuole fianco a fianco"
+      },
+      "tuition": {
+        "tab": "Retta più bassa",
+        "title": "Retta più bassa",
+        "compare": "Confronta le rette fianco a fianco",
+        "how": {
+          "tk": "In ordine di retta pubblicata per l’anno prima del kindergarten, prima di eventuali aiuti finanziari.",
+          "lower": "In ordine di retta pubblicata della Lower School, prima di eventuali aiuti finanziari. Le prime classi spesso costano meno. Alcune scuole applicano il prezzo della Middle School già dalla classe 5.",
+          "middle": "In ordine di retta pubblicata della Middle School, prima di eventuali aiuti finanziari.",
+          "upper": "In ordine di retta pubblicata dell’Upper School, prima di eventuali aiuti finanziari.",
+          "any": "In ordine della retta a giornata intera più bassa aperta a tutte le famiglie, in qualsiasi classe, prima di eventuali aiuti finanziari."
+        }
+      },
+      "near": {
+        "tab": "Vicino a casa",
+        "title": "Vicino a casa",
+        "howFit": "Scuole della tua zona ({{area}}) che rispettano i tuoi requisiti indispensabili, a partire dalle più adatte.",
+        "howName": "Scuole della tua zona ({{area}}) che rispettano i tuoi requisiti indispensabili, in ordine alfabetico."
+      },
+      "compareTopic": "Confronta queste scuole su questo argomento"
+    },
+    "none": {
+      "title": "Nessuna scuola rispetta tutti i tuoi requisiti indispensabili",
+      "text": "Messi insieme, i tuoi requisiti indispensabili escludono tutte le scuole. La lista qui sotto spiega perché ognuna è stata esclusa.",
+      "tryBudget": "Prova ad alzare il limite della retta.",
+      "tryFaith": "Prova a scegliere “Vanno bene entrambe” nella domanda sulla scuola religiosa."
+    },
+    "fit": {
+      "strong": "Ottima corrispondenza",
+      "good": "Buona corrispondenza",
+      "partial": "Corrispondenza parziale",
+      "slight": "Corrispondenza scarsa"
+    },
+    "num": {
+      "atLeast": "{{n}} o più",
+      "about": "circa {{n}}",
+      "range": "{{from}}–{{to}}",
+      "aboutRange": "circa {{from}}–{{to}}",
+      "withFriday": "{{time}} ({{friday}} il venerdì)"
+    },
+    "courseType": {
+      "AP": "AP",
+      "AT": "Advanced Topics",
+      "IB": "IB"
+    },
+    "span": {
+      "9": "Classi 9–{{to}}",
+      "age2": "Dai 2 anni alla classe {{to}}",
+      "preschool": "Preschool–{{to}}",
+      "prek": "PreK–{{to}}",
+      "jrk": "JrK–{{to}}",
+      "jk": "JK–{{to}}",
+      "tk": "TK–{{to}}",
+      "k": "K–{{to}}"
+    },
+    "faithTie": "Scuola cristiana: {{tradition}}",
+    "noTie": "Senza legami religiosi",
+    "price": {
+      "tk": "Retta prima del kindergarten: {{amount}} all’anno",
+      "lower": "Retta della Lower School: {{amount}} all’anno",
+      "middle": "Retta della Middle School: {{amount}} all’anno",
+      "upper": "Retta dell’Upper School: {{amount}} all’anno",
+      "lowest": "Retta a giornata intera più bassa: {{amount}} all’anno",
+      "short": "{{amount}} all’anno"
+    },
+    "note": {
+      "kindergartenFits": "Il kindergarten costa {{amount}} all’anno. Le classi successive della Lower School superano il tuo limite di {{limit}}.",
+      "parishPrice": "Le famiglie delle parrocchie cattoliche aderenti pagano {{amount}} all’anno. Per le altre famiglie la retta supera il tuo limite di {{limit}}.",
+      "parishLower": "Le famiglie delle parrocchie cattoliche aderenti pagano {{amount}} all’anno.",
+      "halfDayFits": "I programmi a mezza giornata per bambini troppo piccoli per il kindergarten partono da {{amount}} all’anno. La giornata intera supera il tuo limite di {{limit}}.",
+      "grade5Over": "La classe 5 costa {{amount}} all’anno, più del tuo limite di {{limit}}.",
+      "lowerPriceForTk": "Non abbiamo un prezzo per l’anno prima del kindergarten, quindi questo è il prezzo della Lower School."
+    },
+    "reason": {
+      "endsAt8": "Termina in classe 8",
+      "startsAt9": "Inizia in classe 9",
+      "startsAtK": "Inizia dal kindergarten",
+      "notFaith": "Senza legami religiosi",
+      "faithBased": "Scuola cristiana: {{tradition}}",
+      "overLimit": "La retta è di {{amount}}, sopra il tuo limite di {{limit}}"
+    },
+    "fact": {
+      "ratio": {
+        "teacher": "Studenti per insegnante: {{num}}",
+        "faculty": "Studenti per membro del corpo docente: {{num}}",
+        "instructor": "Studenti per istruttore: {{num}}"
+      },
+      "top75": {
+        "accepted": "Studenti ammessi in {{n}} delle prime {{of}} National Universities",
+        "enrolled": "Diplomati iscritti in {{n}} delle prime {{of}} National Universities"
+      },
+      "ivyPlus": {
+        "accepted": "Studenti ammessi in {{n}} delle {{of}} università “Ivy Plus”",
+        "enrolled": "Diplomati iscritti in {{n}} delle {{of}} università “Ivy Plus”"
+      },
+      "advancedOne": "Corsi {{type}}: {{n}}",
+      "advancedTwo": "Corsi {{type1}}: {{n1}}; corsi {{type2}}: {{n2}}",
+      "stemCourses_one": "Corsi di livello universitario di scienze, matematica o informatica: {{num}}",
+      "stemCourses_many": "Corsi di livello universitario di scienze, matematica e informatica: {{num}}",
+      "stemCourses_other": "Corsi di livello universitario di scienze, matematica e informatica: {{num}}",
+      "stemClubs_one": "Club STEM: {{num}}",
+      "stemClubs_many": "Club STEM: {{num}}",
+      "stemClubs_other": "Club STEM: {{num}}",
+      "robotics": "Squadra o club di robotica",
+      "d1_one": "{{num}} atleta impegnato con un’università di Division I, classi di diploma dal 2024 al 2026",
+      "d1_many": "{{num}} atleti impegnati con università di Division I, classi di diploma dal 2024 al 2026",
+      "d1_other": "{{num}} atleti impegnati con università di Division I, classi di diploma dal 2024 al 2026",
+      "p4_one": "{{num}} atleta impegnato con un programma Power 4",
+      "p4_many": "{{num}} atleti impegnati con programmi Power 4",
+      "p4_other": "{{num}} atleti impegnati con programmi Power 4",
+      "sports_one": "Sport offerti: {{num}}",
+      "sports_many": "Sport diversi offerti: {{num}}",
+      "sports_other": "Sport diversi offerti: {{num}}",
+      "arts_one": "Tipi di arte, musica o teatro insegnati: {{num}}",
+      "arts_many": "Tipi di arte, musica e teatro insegnati: {{num}}",
+      "arts_other": "Tipi di arte, musica e teatro insegnati: {{num}}",
+      "clubs_one": "Club in elenco: {{num}}",
+      "clubs_many": "Club in elenco: {{num}}",
+      "clubs_other": "Club in elenco: {{num}}",
+      "clubsUpper_one": "Club dell’Upper School in elenco: {{num}}",
+      "clubsUpper_many": "Club dell’Upper School in elenco: {{num}}",
+      "clubsUpper_other": "Club dell’Upper School in elenco: {{num}}",
+      "countries_one": "Paesi raggiunti dai viaggi: {{num}}",
+      "countries_many": "Paesi raggiunti dai viaggi: {{num}}",
+      "countries_other": "Paesi raggiunti dai viaggi: {{num}}",
+      "support_one": "Servizi di supporto compresi nella retta: {{num}}",
+      "support_many": "Servizi di supporto compresi nella retta: {{num}}",
+      "support_other": "Servizi di supporto compresi nella retta: {{num}}",
+      "pickup": {
+        "all": "Doposcuola fino alle {{time}}",
+        "through": "Doposcuola fino alle {{time}}, solo fino alla classe {{grade}}",
+        "then": "Doposcuola fino alla classe {{grade}}: fino alle {{time}}. Classi successive: fino alle {{later}}",
+        "lowerSchool": "Doposcuola della Lower School fino alle {{time}}"
+      },
+      "camps_one": "Campi estivi tra cui scegliere: {{num}}",
+      "camps_many": "Campi estivi tra cui scegliere: {{num}}",
+      "camps_other": "Campi estivi tra cui scegliere: {{num}}",
+      "bus": {
+        "routes": "Linee di autobus scolastico",
+        "from": "Autobus dal suo campus di {{place}}"
+      },
+      "aid": {
+        "students": "Studenti che ricevono aiuti finanziari: {{num}}",
+        "studentsFromK": "Studenti che ricevono aiuti finanziari: {{num}} (nessun aiuto prima del kindergarten)",
+        "families": "Famiglie che ricevono aiuti finanziari: {{num}}",
+        "familiesFromK": "Famiglie che ricevono aiuti finanziari: {{num}} (nessun aiuto prima del kindergarten)"
+      },
+      "students_one": "Studenti: {{num}}",
+      "students_many": "Studenti: {{num}}",
+      "students_other": "Studenti: {{num}}",
+      "inCity": "A {{city}}"
+    },
+    "gap": {
+      "classes": "Numero di studenti per insegnante non pubblicato",
+      "college": "Risultati universitari non ancora nella nostra ricerca",
+      "advanced": "Corsi avanzati non ancora nella nostra ricerca",
+      "stem": "STEM non ancora nella nostra ricerca",
+      "pipeline": "Impegni sportivi universitari non ancora nella nostra ricerca",
+      "sportsChoice": "Elenco degli sport non ancora nella nostra ricerca",
+      "arts": "Per questa scuola non abbiamo ancora contato arte, musica e teatro",
+      "clubs": "Elenco dei club non ancora nella nostra ricerca",
+      "travel": "Non ancora nella nostra ricerca sui viaggi",
+      "support": "Non ancora nella nostra ricerca sul supporto all’apprendimento",
+      "aftercare": "Orari attuali del doposcuola non ancora nella nostra ricerca",
+      "summer": "Elenco attuale dei campi non ancora nella nostra ricerca",
+      "bus": "Servizio di autobus non ancora nella nostra ricerca",
+      "aid": "Quota di studenti o famiglie con aiuti non pubblicata",
+      "endsAt8": {
+        "college": "Termina in classe 8, quindi non ha risultati universitari",
+        "advanced": "Termina in classe 8, quindi non ha corsi AP o IB",
+        "stem": "Termina in classe 8, quindi non ha corsi AP o IB",
+        "pipeline": "Termina in classe 8, quindi non ha impegni sportivi universitari"
+      },
+      "notAtAge": {
+        "aftercare": "Nessun doposcuola indicato per questa età",
+        "aid": "Nessun aiuto finanziario prima del kindergarten"
+      },
+      "noneFound": {
+        "stem": "Nessun club STEM trovato finora"
+      }
+    }
   }
 }

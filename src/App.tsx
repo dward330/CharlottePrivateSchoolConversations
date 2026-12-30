@@ -11,6 +11,7 @@ import { Home } from './pages/Home.tsx'
 import { SchoolDetail } from './pages/SchoolDetail.tsx'
 import { Compare } from './pages/Compare.tsx'
 import { AdmissionsChecklist } from './pages/AdmissionsChecklist.tsx'
+import { StartHere } from './pages/StartHere.tsx'
 import { BackToTop } from './components/BackToTop.tsx'
 import { ThemeToggle } from './components/ThemeToggle.tsx'
 import { LanguagePicker } from './components/LanguagePicker.tsx'
@@ -107,6 +108,7 @@ function App() {
 
       <main>
         {route.name === 'home' && <Home />}
+        {route.name === 'start' && <StartHere />}
         {route.name === 'school' && <SchoolDetail slug={route.slug} />}
         {route.name === 'compare' && <Compare topic={route.topic} schools={route.schools} />}
         {route.name === 'admissions-checklist' && (

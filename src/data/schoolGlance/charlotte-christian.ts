@@ -85,6 +85,9 @@ export const charlotteChristian: SchoolGlanceProgram = {
     { value: '18 - 24', label: 'students per class', note: 'the range of class sizes, JK–12' },
   ],
 
+  // The school publishes no student-to-teacher ratio.
+  numbers: { students: 1334, perTeacher: null },
+
   size: {
     headline:
       'Charlotte Christian enrolled 1,334 students for 2026–27, from junior kindergarten through grade 12. Most classes have 18 to 24 students, and its retention rate was 95% in 2024–25.',

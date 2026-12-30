@@ -169,6 +169,13 @@ try {
         kicker: 'Side by side',
         color: '#12294f',
       })
+    } else if (route.path === '/start/') {
+      cards.push({
+        name: 'start',
+        title: 'Find the schools to look at first',
+        kicker: 'Start here',
+        color: '#12294f',
+      })
     } else {
       cards.push({
         name: 'home',

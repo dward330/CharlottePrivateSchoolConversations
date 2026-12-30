@@ -112,6 +112,9 @@ export const trinityEpiscopal: SchoolGlanceProgram = {
     { value: '2000', label: 'year founded', note: 'in First Ward, uptown Charlotte' },
   ],
 
+  // Lower School is 22:2 and 24:2, so 12 at most per teacher. Middle School is 20:1.
+  numbers: { students: 419, perTeacher: 12, perTeacherRange: { from: 11, to: 12 }, perTeacherMiddle: 20 },
+
   size: {
     headline:
       'Trinity enrolls 419 students in kindergarten through grade 8, on one campus in uptown Charlotte. Its Middle School has 20 students per teacher.',

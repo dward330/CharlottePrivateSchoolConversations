@@ -115,8 +115,14 @@ for (const route of ROUTES) {
   }
   const html = readFileSync(file, 'utf8')
   const bytes = Buffer.byteLength(html, 'utf8')
-  if (bytes < MIN_BYTES) {
-    fail(`${route.path} — only ${bytes} B (expected > ${MIN_BYTES}); prose likely missing`)
+  // A route may set its own floor in seo_routes.mjs when it is short by design, and
+  // then names a sentence that proves it rendered.
+  const floor = route.minBytes ?? MIN_BYTES
+  if (bytes < floor) {
+    fail(`${route.path} — only ${bytes} B (expected > ${floor}); prose likely missing`)
+  }
+  if (route.mustContain && !html.includes(route.mustContain)) {
+    fail(`${route.path} — "${route.mustContain}" absent from the pre-rendered HTML`)
   }
 
   const title = attr(html, /<title>([\s\S]*?)<\/title>/i)

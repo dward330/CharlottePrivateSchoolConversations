@@ -183,6 +183,47 @@ export function quietReplaceUrl(url: string | URL, state: unknown = window.histo
 }
 
 /**
+ * pushState that the Cloudflare beacon does not count as a page-view: a new
+ * history entry on the SAME page. Only the Start Here wizard uses it, so the
+ * phone's Back gesture goes back one question instead of leaving the wizard. Card
+ * links never push (src/lib/cardLink.ts).
+ *
+ * Without the Navigation API the beacon patches pushState itself, and no guard can
+ * hide the push. There this replaces instead: Back then leaves the wizard, and no
+ * false view is logged.
+ */
+export function quietPushUrl(url: string): void {
+  if (!('navigation' in window)) {
+    quietReplaceUrl(url, null)
+    return
+  }
+  const w = window as unknown as { __cscQuietUrl?: boolean }
+  w.__cscQuietUrl = true
+  try {
+    window.history.pushState(null, '', url)
+  } finally {
+    w.__cscQuietUrl = false
+  }
+}
+
+/** The wizard moments we count. Never an answer. */
+export type StartStep = 'quick' | 'thorough' | 'quick/finished' | 'thorough/finished'
+
+/**
+ * Count one Start Here wizard moment. Cloudflare's free tier counts page-views
+ * only, so each moment is logged as a view of a made-up address
+ * (/start/quick/, /start/quick/finished/), and the real URL is put straight back in
+ * the same history entry. The same push/replace pair as pushRoute() below.
+ *
+ * `url` is the real wizard URL. Its hash holds the answers, and it is written with
+ * quietReplaceUrl(), so the beacon never sees it.
+ */
+export function countStartStep(step: StartStep, url: string): void {
+  window.history.pushState(null, '', `${import.meta.env.BASE_URL}start/${step}/`)
+  quietReplaceUrl(url, null)
+}
+
+/**
  * Navigate to an in-app route, adding exactly one history entry and logging a
  * Cloudflare page-view for the destination. `href` may be a path ('/school/…')
  * or a legacy hash ('#/school/…'). Falls back to a plain location assignment if

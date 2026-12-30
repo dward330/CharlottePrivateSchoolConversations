@@ -205,7 +205,7 @@ for (const [lang, visits] of plans) {
   const rows = []
   for (const v of visits) {
     const t0 = Date.now()
-    if (v.kind === 'checklist') {
+    if (v.kind === 'checklist' || v.kind === 'page') {
       await page.goto(v.url, { waitUntil: 'domcontentloaded' })
       await page.waitForTimeout(1200)
       for (const r of await harvest()) rows.push({ route: v.route, ...r })
