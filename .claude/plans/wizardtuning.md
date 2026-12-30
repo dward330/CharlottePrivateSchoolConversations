@@ -309,7 +309,7 @@ the existing `UNC System Admissions` records.
    | `topic.ncPublic.short` | Top NC public universities |
    | `topic.ncPublic.list` | Best admit rates at the top NC public universities |
    | `list.howLabel` (bold, before the explanation on every ranked list; added at the user’s English review) | How we rank this list: |
-   | `topic.ncPublic.lead` (before the `how` text; added at the user’s English review) | Ordered by our adjusted admit rate for six NC public universities, Fall {{from}} to {{to}}. |
+   | `topic.ncPublic.lead` (before the `how` text; added at the user’s English review) | Ordered by our adjusted admit rate for six NC public universities, with Fall {{from}} to {{to}} combined. |
    | `topic.ncPublic.how` | We start with the share of applications from each school’s students that were accepted. Some of these universities are much harder to get into than others, and each school’s students apply to a different mix of them. So we use one fixed mix of the six for every school, based on where students from all our schools apply. That way, a school does not rank higher just because its students applied to the easier ones. We also move each school’s rates toward the average. The fewer the applications, the more they move. |
    | `topic.ncPublic.note` (bold, after the `how` text; added at the user’s English review) | These are not the universities’ overall admit rates. |
    | `fact.ncAdjusted` | About {{percent}} admitted, after our adjustment |
@@ -634,4 +634,7 @@ disagree; the text itself is in `en.json`.
   scratch script compared keys, placeholders, digits and script, and found no outdated translation left.
 - "Liberal arts" and "Top NC public universities" follow the words each language already used on the school pages, where it had any.
 - The new text has not had a native-speaker review.
-- No component or CSS changed, so no design page was re-captured.
+- No component or CSS changed, so the translations needed no design re-capture.
+- After the translations the user asked whether the NC list's first sentence should say "pooled". It now says "with Fall 2022
+  to 2026 combined", in all ten languages: the same fact in plain words. Its design page was re-captured. This change was checked
+  by hand and in the browser, not by a reviewer.
