@@ -252,8 +252,10 @@ function OpenList({ words, facts, list, state, ordered, onMore }: {
     <>
       <h2 className="wz-list-title">{title}</h2>
       <p className="wz-list-how">
+        {/* Not on a list in name order, which ranks nothing. */}
+        {(id !== 'near' || ordered) && <><strong>{w('list.howLabel')}</strong> </>}
         {id === 'ncPublic' && facts.ncPublic && (
-          <><strong>{w('topic.ncPublic.lead', { from: String(facts.ncPublic.from), to: String(facts.ncPublic.to) })}</strong> </>
+          <>{w('topic.ncPublic.lead', { from: String(facts.ncPublic.from), to: String(facts.ncPublic.to) })} </>
         )}
         {how}
         {id === 'ncPublic' && <> <strong>{w('topic.ncPublic.note')}</strong></>}

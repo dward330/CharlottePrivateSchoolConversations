@@ -307,9 +307,9 @@ the existing `UNC System Admissions` records.
    | `q.ncPublic.title` | How important is getting into North Carolina’s top public universities? |
    | `q.ncPublic.help` | UNC-Chapel Hill, NC State, UNC Charlotte, East Carolina, UNC Wilmington and UNC Greensboro. Based on state records of who applied and who got in. |
    | `topic.ncPublic.short` | NC public universities |
-   | `topic.ncPublic.list` | How we rank this list - Best admit rates at NC public universities |
-   | `topic.college.list` (an existing key; changed at the user’s English review) | How we rank this list - Strongest college results |
-   | `topic.ncPublic.lead` (bold, before the `how` text; added at the user’s English review) | Ordered by our adjusted admit rate for six NC public universities, Fall {{from}} to {{to}}. |
+   | `topic.ncPublic.list` | Best admit rates at NC public universities |
+   | `list.howLabel` (bold, before the explanation on every ranked list; added at the user’s English review) | How we rank this list: |
+   | `topic.ncPublic.lead` (before the `how` text; added at the user’s English review) | Ordered by our adjusted admit rate for six NC public universities, Fall {{from}} to {{to}}. |
    | `topic.ncPublic.how` | We start with the share of applications from each school’s students that were accepted. Some of these universities are much harder to get into than others, and each school’s students apply to a different mix of them. So we use one fixed mix of the six for every school, based on where students from all our schools apply. That way, a school does not rank higher just because its students applied to the easier ones. When a school’s students sent few applications, we also move its rate toward the average. |
    | `topic.ncPublic.note` (bold, after the `how` text; added at the user’s English review) | These are not the universities’ overall admit rates. |
    | `fact.ncAdjusted` | About {{percent}} admitted, after our adjustment |
@@ -516,6 +516,8 @@ After the four passes, so not re-reviewed by an agent; checked in the built page
 
 - The NC explanation says what really orders the list (our adjusted rate) and that the six universities share one
   fixed mix at every school, not equal weights. Its first sentence (`topic.ncPublic.lead`) and last sentence
-  (`topic.ncPublic.note`) are new keys, shown in bold.
-- "How we rank this list - " now starts the titles of the college and NC lists. `topic.college.list` is an existing
-  key, so Phase 2 must overwrite its nine translations.
+  (`topic.ncPublic.note`) are new keys. Only the last one is bold: the first was too, until the bold label below came in.
+- "How we rank this list:" (`list.howLabel`, a new key) is a bold label before the explanation on every list. The one
+  exception is Close to home in name order, which ranks nothing. It was first tried as a prefix in the college and NC
+  titles, then moved out so a title names its list. `topic.college.list` is back to its text on `main`, so its nine
+  translations stand.
