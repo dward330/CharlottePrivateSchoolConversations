@@ -1742,6 +1742,46 @@ for (const s of STANDALONE) {
   w()
 }
 
+// The Start Here wizard (plan `startherewizard`). Everything here is read from its
+// modules, so the doc cannot fall behind a question or a school's STEM row.
+{
+  const { CATEGORIES, QUESTIONS, TOPICS, questionsFor } = await import('../src/data/startWizard.ts')
+  const { STEM_PROGRAMS } = await import('../src/data/stemPrograms.ts')
+  const { WIZARD_CELLS } = await import('../src/lib/startSources.ts')
+  const schoolsBySlug = Object.fromEntries(manifest.schools.map((s) => [s.slug, s.name]))
+  w('### Start Here wizard')
+  w()
+  w('`src/data/startWizard.ts` (questions) · `src/data/stemPrograms.ts` (STEM counts) · `src/lib/startFacts.ts`, `startSources.ts`, `startMatch.ts` (facts and matching) · `src/pages/StartHere.tsx`')
+  w()
+  w('A page at `/start/` that asks a parent multiple-choice questions and lists the schools')
+  w(`to look at first: **${questionsFor('quick').length} questions in Quick, ${questionsFor('thorough').length} in Thorough**, in ${CATEGORIES.length} groups, rating ${TOPICS.length} topics.`)
+  w('It holds no research of its own except the STEM counts. **Every other fact is read from')
+  w('data the app already shows**, and a school enters the wizard by being in the app.')
+  w()
+  w('**What a new school owes it**, beyond its normal cells and cards. `tsc -b` or')
+  w('`npm run check:wizard` (in the build) fails until each is there:')
+  w()
+  w('| Fact | Where | Rule |')
+  w('|---|---|---|')
+  w('| `area`, `gradeSpan` | `src/data/brands.ts` | the part of the Charlotte area it is in; the youngest and oldest grade it teaches |')
+  w('| `numbers` | `src/data/schoolGlance/<slug>.ts` | total students, and students per teacher: exact, or `perTeacherRange` when the school prints a range, `null` when it publishes none |')
+  w('| `serves`, `onlyFor` | the tuition bands in `src/data/financialAidReports.ts` | marks a TK or kindergarten price, and a price only some families pay |')
+  w('| a STEM row | `src/data/stemPrograms.ts` | counts from `source-material/student-clubs/_stem/<slug>.md`: a robotics team, its STEM clubs, and its AP, IB and other college-level science, math and computer science courses. The school\'s own live pages only, and no student named |')
+  w('| Compare cells | `src/data/metricValues.ts` | ' + WIZARD_CELLS.map((c) => `\`${c}\``).join(', ') + '. **A cell the wizard cannot read fails the build**: write a figure the way the other schools do |')
+  w()
+  w('A fact the app does not hold scores no points and shows as a dashed "not in our research')
+  w('yet" chip, never as "does not offer". The answers live only in the page\'s URL hash.')
+  w()
+  w('| School | Robotics | STEM clubs | College-level STEM courses | Read |')
+  w('|---|---|---|---|---|')
+  for (const [slug, s] of Object.entries(STEM_PROGRAMS)) {
+    w(`| ${esc(schoolsBySlug[slug] ?? slug)} | ${s.robotics ? 'yes' : 'not found'} | ${s.clubs} | ${s.courses ?? 'ends at grade 8'} | ${s.asOf} |`)
+  }
+  w()
+  w('Questions: ' + QUESTIONS.map((q) => `\`${q.id}\`${q.quick ? '' : ' (Thorough only)'}`).join(', ') + '.')
+  w()
+}
+
 // New-content flags (plan `newflags`): the NEW tabs on school pages and the home
 // page. Lists every registry entry with no live/expired status, so this doc
 // stays deterministic; `npm run check:newcontent` reports which are live.
@@ -1752,10 +1792,11 @@ for (const s of STANDALONE) {
   w()
   w('`src/data/newContent.ts` · `NEW_CONTENT` · lookups in `src/lib/newContent.ts` · rendered by `src/components/NewFlag.tsx`')
   w()
-  w('A NEW flag marks what was added recently in four places: a research area on a school')
+  w('A NEW flag marks what was added recently in five places: a research area on a school')
   w('page (a tab on its header chip and a tag in the side contents list), a card inside an')
-  w('area, a school card on the home page ("New school") and a cell in the home page\'s')
-  w('"What you can compare" grid. Every card of a new area is flagged with it (user,')
+  w('area, a school card on the home page ("New school"), a cell in the home page\'s')
+  w('"What you can compare" grid, and the home page\'s Start Here banner (kind `page`).')
+  w('Every card of a new area is flagged with it (user,')
   w(`2026-12-19). Each flag shows for ${NEW_FLAG_DAYS} days from its entry's \`addedOn\`, the UTC`)
   w('date of the merge commit on `main` (day 1), and disappears in the visitor\'s browser')
   w('from 00:00 UTC on day 31 with no redeploy. The pre-render and the design capture')
@@ -1767,10 +1808,10 @@ for (const s of STANDALONE) {
   w('entries as safe to delete and suggests school, area and Compare-cell entries for')
   w('additions that have none (never a card entry: add those by hand).')
   w()
-  w('| Kind | School | Area | Card | addedOn |')
+  w('| Kind | School | Area | Card or page | addedOn |')
   w('|---|---|---|---|---|')
   for (const e of NEW_CONTENT) {
-    w(`| ${e.kind}${e.show === false ? ' (not shown)' : ''} | ${e.school ? '`' + e.school + '`' : '—'} | ${e.area ? '`' + e.area + '`' : '—'} | ${e.card ? '`' + e.card + '`' : '—'} | ${e.addedOn} |`)
+    w(`| ${e.kind}${e.show === false ? ' (not shown)' : ''} | ${e.school ? '`' + e.school + '`' : '—'} | ${e.area ? '`' + e.area + '`' : '—'} | ${e.card || e.page ? '`' + (e.card ?? e.page) + '`' : '—'} | ${e.addedOn} |`)
   }
   w()
 }
@@ -1793,6 +1834,7 @@ w('| A **structured card** | the topic\'s root type + `*_CARDS` registry | **yes
 w('| A **school\'s structured data** | `src/data/<dir>/<slug>.ts` | no — backfilling an existing card |')
 w('| A school\'s **review links** (Read Reviews) | `REVIEW_LINKS`, `REVIEW_AUDIENCE` (and `SCHOOL_MAPS`) in `src/data/reviewSites.ts`, plus `source-material/read-reviews/<school>/` recording each link and its reviewer roles, checked by name and city (Niche and SchoolDigger in a browser, GreatSchools by fetch) | no — every new school needs them; `npm run check:reviewlinks` |')
 w('| A **school**, a **research area for a school**, a **card** in an area the school already has, or a **Compare cell** — its NEW flag | a `NEW_CONTENT` entry in `src/data/newContent.ts` dated the UTC date of the merge (cards of a new area need none: they are flagged with it) | no — `npm run check:newcontent` suggests missing school, area and Compare-cell entries on every build (never a card entry: add those by hand) |')
+w('| A school\'s **Start Here wizard** facts | `area` and `gradeSpan` in `src/data/brands.ts`, `numbers` in its School at a Glance file, the TK and kindergarten markers on its tuition bands, and a STEM row with its record in `source-material/student-clubs/_stem/` (§5, *Start Here wizard*) | no — `tsc -b` and `npm run check:wizard` fail without them |')
 w('| A school\'s **Latest News** board | `NEWS_SOURCES` in `src/lib/news/sources.ts`, a parser, and the relay\'s `ALLOWED_HOSTS`, through `/add-school-news` | no — but the board URL and the Cloudflare token come from the user |')
 w('| A school\'s **acceptance list** (College Support) | `outcomes.colleges` (name + cats only); ranks resolve from the master `src/data/collegeRankings.ts` | no — but every ranked college needs a row in the master (see §3, `npm run check:ranks`) |')
 w()

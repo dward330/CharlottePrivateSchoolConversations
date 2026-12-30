@@ -546,6 +546,35 @@ the ingest reads every file there, and a handbook would ship in `src/content/`.
 See [`.claude/skills/transportation-and-carpool/SKILL.md`](.claude/skills/transportation-and-carpool/SKILL.md)
 and [`src/data/transportation/README.md`](src/data/transportation/README.md).
 
+### Start Here wizard
+
+**The Start Here wizard** (`/start/`, plan `startherewizard`, 2026-12-29) asks a parent 10 (Quick) or
+20 (Thorough) multiple-choice questions and lists the schools to look at first, from a banner on
+the home page. Its design is the design project page *Start Here Wizard*. The questions are in
+`src/data/startWizard.ts`, the facts in `src/lib/startFacts.ts` and `startSources.ts`, the matching in
+`src/lib/startMatch.ts`, and the text in the `wizard.*` locale keys. `npm run check:wizard` (in the
+build) holds the rules below, and that every school can appear on a list.
+
+**It holds no research of its own except the STEM counts** (`src/data/stemPrograms.ts`, counted from
+`source-material/student-clubs/_stem/`). Everything else is read from data the app already shows, so
+a figure is fixed at its source, never here. **A cell it cannot read fails the build** rather than
+counting as zero. A new school owes it five facts, listed under *Start Here wizard* in
+`DATA-SCHEMA.md`.
+
+Seven rules travel with it. **Answers live only in the URL hash**: never in the query string, storage,
+analytics or a server, because the page promises "We do not save your answers". **Grade, faith and
+tuition limit are must-haves**; everything else, area included, only moves a school up or down.
+**Fit is a word and a five-step meter, never a percent.** **A fact we do not hold scores nothing and
+shows a dashed gap chip**, never "does not offer". **Every school left out is named with its
+reason.** **It never calls a school best**: the lists are a place to start, and the closing note says
+so. **A price rule never hides a cheaper way in**: a school whose kindergarten price fits the limit, or
+whose Catholic-parish price does, stays on the list with a note.
+
+**It is the one place that pushes history.** Each question is a `quietPushUrl()` entry, so the phone's
+Back goes back one question; everything else still uses `quietReplaceUrl()`. Only a start and a finish
+are counted, as views of made-up addresses such as `/start/quick/` (`countStartStep()`).
+`npm run audit:pageviews` proves no answer reaches the beacon.
+
 ### Summer Schedule Builder card — `/summer-schedule-builder`
 
 **The Summer Schedule Builder** is the third Summer Programs card (plan `schedulebuilder`,
@@ -1622,7 +1651,7 @@ Each was set after a real defect.
   `npm run check:spelling` fails the build on any.
 - **NEW flags expire on their own** (plan `newflags`, 2026-12-19). A NEW tab marks a new
   research area (header chip and side contents list), a new card, a new school card on the
-  home page ("New school") and a new "What you can compare" cell. Every card of a new area
+  home page ("New school"), a new "What you can compare" cell and the Start Here banner. Every card of a new area
   is flagged with it. One registry, `src/data/newContent.ts`, holds each entry with
   `addedOn`, the UTC date of the merge on `main`; each flag shows for `NEW_FLAG_DAYS = 30`
   (`src/lib/newContent.ts`) and is gone from 00:00 UTC on day 31, decided in the browser

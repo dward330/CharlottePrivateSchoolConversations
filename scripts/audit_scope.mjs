@@ -26,7 +26,8 @@
  * So does ANY `src/` path no rule below recognizes. A scoped run that quietly
  * skipped a cross-page render bug would be a check whose sample doubles as its
  * coverage, which is exactly the defect these audits exist to catch. `--all` on
- * any audit forces the full sweep.
+ * any audit forces the full sweep. `--site-only` visits just SITE_PAGES (Home and
+ * the Start Here wizard): for a change to that code alone, which no school page draws.
  *
  * What maps where (card-level where a data key is a card, area-level otherwise):
  *   src/data/<topic dir>/<slug>.ts   base vs head, per top-level key -> that card,
@@ -446,7 +447,7 @@ async function overlayFile(S, path, topic, content, ctx) {
 
 /* ---------- entry point ---------- */
 
-export async function resolveScope({ since = 'main', all = false, compareTopics = [], repo = null } = {}) {
+export async function resolveScope({ since = 'main', all = false, siteOnly = false, compareTopics = [], repo = null } = {}) {
   if (repo) { ROOT = repo; loadTables() }
   const S = new Scope()
   const base = git('merge-base', since, 'HEAD').trim()
@@ -461,6 +462,7 @@ export async function resolveScope({ since = 'main', all = false, compareTopics 
     checklist: S.full ? new Set() : S.checklist,
     base,
   })
+  if (siteOnly) { S.goFull('--site-only'); return { ...done(), siteOnly } }
   if (all) { S.goFull('--all'); return done() }
 
   const changed = new Set([
@@ -574,6 +576,7 @@ export function markRoots({ cards, areas }) {
 export function printScope(scope, { prefix = '' } = {}) {
   console.log(`${prefix}scope vs ${scope.base.slice(0, 10)}:`)
   for (const r of scope.reasons) console.log(`${prefix}  ${r}`)
+  if (scope.siteOnly) { console.log(`${prefix}→ ${SITE_PAGES.length} site pages only (Home and the Start Here wizard)`); return false }
   if (scope.full) { console.log(`${prefix}→ full sweep`); return false }
   const cards = scope.pages.reduce((n, p) => n + Object.values(p.areas).filter((v) => v !== '*').reduce((a, v) => a + v.size, 0), 0)
   const areas = scope.pages.reduce((n, p) => n + Object.values(p.areas).filter((v) => v === '*').length, 0)
@@ -595,7 +598,7 @@ export function printScope(scope, { prefix = '' } = {}) {
  * scoped mode is the scope's pages, Compare topics and checklists only. A checklist
  * is visited at its default band and at each key in that school's own guide
  * (checklistBands(), plan consistency5 7c: a fixed list named 6 of the 26). Each
- * visit is { kind: 'school'|'compare'|'checklist', url, label, roots?, admissions? }:
+ * visit is { kind: 'school'|'compare'|'checklist'|'page', url, label, roots?, admissions? }:
  * `roots` set means scan only the scoped cards and areas (a whole page has none).
  */
 // Mirrors COMPARE_HOLDER_DEFAULT_TOPICS in src/lib/manifest.ts (which cannot be
@@ -605,9 +608,40 @@ export function printScope(scope, { prefix = '' } = {}) {
 // every roster slug, and Compare keeps the ones that topic's picker offers.
 const HOLDER_DEFAULT_COMPARE = new Set(['faith-spiritual-life', 'learning-support'])
 
+/**
+ * The pages that are not a school's, Compare's or a checklist: Home and the Start
+ * Here wizard. The wizard keeps its whole state in the hash, so every one of its
+ * screens is a plain link. A full sweep visits them all; a scoped run never does,
+ * because anything that changes them (components, src/lib, the wizard's own data) is
+ * render code or an unrecognized path and widens the run by itself.
+ */
+const WZ = '/start/#v=1&mode='
+export const SITE_PAGES = [
+  { route: '/', label: '/' },
+  { route: '/start/', label: '/start/ (intro)' },
+  { route: `${WZ}quick&at=budget&grade=lower&faith=secular`, label: '/start/ (tuition question)' },
+  {
+    route: `${WZ}thorough&at=rank&grade=upper&college=very&stem=some&pipeline=very&arts=some&clubs=very&bus=yes`,
+    label: '/start/ (ordering step)',
+  },
+  {
+    route: `${WZ}thorough&at=results&grade=lower&budget=30000&area=south&size=medium&classes=very&arts=very&aftercare=yes&summer=maybe&bus=yes&aid=yes&support=maybe&travel=some`,
+    label: '/start/ (results)',
+  },
+  { route: `${WZ}thorough&at=results&grade=upper&budget=20000&college=very&stem=very&pipeline=some&list=tuition`, label: '/start/ (lowest tuition list)' },
+  { route: `${WZ}quick&at=results&grade=lower&faith=secular&budget=20000&college=very`, label: '/start/ (no school fits)' },
+]
+/** A site page's address in one language. The query goes before the hash. */
+export function sitePageUrl(base, route, lang) {
+  const [path, hash] = route.split('#')
+  return `${base}${path}?lang=${lang}${hash ? `#${hash}` : ''}`
+}
+
 export function planVisits(scope, { base, lang, slugs, compareTopics, bands }) {
   if (!(bands instanceof Map)) throw new Error('planVisits: bands is the Map from checklistBands()')
   const out = []
+  const site = () => SITE_PAGES.map((p) => ({ kind: 'page', url: sitePageUrl(base, p.route, lang), label: p.label, route: p.label }))
+  if (scope.siteOnly) return site()
   const pages = scope.full ? slugs.map((slug) => ({ slug, whole: true, areas: {} })) : scope.pages
   for (const p of pages) {
     const h = hashFor(p)
@@ -633,6 +667,7 @@ export function planVisits(scope, { base, lang, slugs, compareTopics, bands }) {
       out.push({ kind: 'checklist', url: `${base}/school/${s}/admissions-checklist/?${q}`, label: `/school/${s}/admissions-checklist/ ${band || '(default)'}`, route: `/school/${s}/admissions-checklist/ ${band || '(default)'}` })
     }
   }
+  if (scope.full) out.push(...site())
   return out
 }
 
@@ -673,7 +708,7 @@ export function progress(total) {
 /** Shared CLI flag parsing for the audits. */
 export function scopeFlags(args) {
   const v = (f) => { const i = args.indexOf(f); return i === -1 ? null : args[i + 1] }
-  return { all: args.includes('--all'), since: v('--since') ?? 'main', repo: v('--repo') }
+  return { all: args.includes('--all'), siteOnly: args.includes('--site-only'), since: v('--since') ?? 'main', repo: v('--repo') }
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {

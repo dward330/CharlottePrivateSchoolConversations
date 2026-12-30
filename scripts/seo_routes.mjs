@@ -105,7 +105,7 @@ export const ROUTES = [
     path: '/start/',
     changefreq: 'monthly',
     priority: '0.9',
-    minBytes: 9_000,
+    minBytes: 11_400,
     mustContain: 'Find the schools to look at first',
   },
   {

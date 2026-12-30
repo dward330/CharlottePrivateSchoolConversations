@@ -28,6 +28,9 @@
  * 0…innerWidth: in RTL a single page-level overflow shifts the whole layout,
  * and every element would otherwise read as off-screen.
  *
+ * A full sweep also visits Home and every screen of the Start Here wizard
+ * (SITE_PAGES in audit_scope.mjs), measured against `main` instead of a section.
+ *
  * Labels come from the DOM: area = the section's <h2>, card = the outermost
  * `.note-card`'s `summary .topic-title`.
  *
@@ -63,7 +66,7 @@ import { chromium } from 'playwright'
 import { readFileSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { hashFor, markRoots, printScope, progress, resolveScope, rootsFor, scopeFlags, settle } from './audit_scope.mjs'
+import { SITE_PAGES, hashFor, markRoots, printScope, progress, resolveScope, rootsFor, scopeFlags, settle, sitePageUrl } from './audit_scope.mjs'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const args = process.argv.slice(2)
@@ -88,10 +91,10 @@ if (!schools.length) {
 // No Compare or checklist loop here, so the scope's own are ignored.
 const scope = await resolveScope({ ...scopeFlags(args), compareTopics: [] })
 if (printScope(scope)) process.exit(0)
-const pages = scope.full
+const pages = scope.siteOnly ? [] : scope.full
   ? schools.map((s) => ({ slug: s.slug, whole: true, areas: {} }))
   : scope.pages.filter((p) => schools.some((s) => s.slug === p.slug))
-if (!pages.length) {
+if (!pages.length && !scope.siteOnly) {
   console.log(`→ nothing in scope for --only ${ONLY.join(',')}, use --all for a full sweep`)
   process.exit(0)
 }
@@ -109,7 +112,7 @@ try {
 // Chrome widens the layout viewport to fit overflowing content, so innerWidth
 // grows with the very defect being measured. `secIds` limits the measured
 // sections to the scoped areas (null = every .topic-section).
-const scan = (page, vw, secIds = null) => page.evaluate(([vw, secIds]) => {
+const scan = (page, vw, secIds = null, frame = '.topic-section') => page.evaluate(([vw, secIds, frame]) => {
   const out = []
   const visible = (el) => {
     const s = getComputedStyle(el)
@@ -158,7 +161,7 @@ const scan = (page, vw, secIds = null) => page.evaluate(([vw, secIds]) => {
     }
     return null
   }
-  for (const sec of document.querySelectorAll('.topic-section')) {
+  for (const sec of document.querySelectorAll(frame)) {
     if (secIds && !secIds.includes(sec.id)) continue
     const area = sec.querySelector('h2')?.textContent.trim() || sec.id
     // The section's own box is the frame — never 0…vw. A block-level section
@@ -203,12 +206,13 @@ const scan = (page, vw, secIds = null) => page.evaluate(([vw, secIds]) => {
     }
   }
   return { out, docOverflow: document.documentElement.scrollWidth - vw }
-}, [vw, secIds])
+}, [vw, secIds, frame])
 
 const BROKEN = new Set(['page-overflow', 'text-overflow', 'clipped', 'clipped-text'])
 const browser = await chromium.launch({ headless: true })
 let broken = 0, docs = 0
-const prog = progress(LANGS.length * WIDTHS.length * pages.length)
+const sitePages = scope.full && !ONLY ? SITE_PAGES : []
+const prog = progress(LANGS.length * WIDTHS.length * (pages.length + sitePages.length))
 
 for (const lang of LANGS) {
   const findings = []
@@ -257,6 +261,18 @@ for (const lang of LANGS) {
         }
       }
       prog.step(`${lang} ${vw}px /school/${pg.slug}/${hash ? `#${hash}` : ''}`, t0)
+    }
+    for (const p of sitePages) {
+      const t0 = Date.now()
+      // A new hash on the page already open would not reload it.
+      await page.goto('about:blank')
+      await page.goto(sitePageUrl(BASE, p.route, lang), { waitUntil: 'domcontentloaded' })
+      await page.waitForTimeout(1200)
+      await page.evaluate(() => document.querySelectorAll('details').forEach((d) => { d.open = true }))
+      const { out, docOverflow } = await scan(page, vw, null, 'main')
+      for (const f of out) findings.push({ vw, school: p.label, ...f })
+      if (docOverflow > 0) findings.push({ vw, school: p.label, kind: 'doc-overflow', px: docOverflow })
+      prog.step(`${lang} ${vw}px ${p.label}`, t0)
     }
     await ctx.close()
   }
