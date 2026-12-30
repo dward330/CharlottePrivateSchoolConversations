@@ -1,0 +1,105 @@
+// Turns the matching code's reasons, gaps and notes into sentences (src/lib/startMatch.ts
+// returns codes and values only). One place, so a fact reads the same wherever it shows.
+
+import { useMemo } from 'react'
+import { useTranslation } from 'react-i18next'
+import { valueMetricsForTopic } from '../../data/metricValues.ts'
+import { hourLabel, isolateFigures, money, number } from '../../lib/format.ts'
+import type { Quantity, SchoolFacts } from '../../lib/startFacts.ts'
+import type { Fact, FitNote, Gap, LeftOutReason, Price } from '../../lib/startMatch.ts'
+
+export type StartWords = {
+  /** A `wizard.*` string, with its figures kept in order on a right-to-left page. */
+  w: (key: string, values?: Record<string, string | number>) => string
+  fact: (f: Fact) => string
+  gap: (g: Gap) => string
+  note: (n: FitNote) => string
+  reason: (r: LeftOutReason, school: SchoolFacts) => string
+  price: (p: Price) => string
+  /** "Concord", "JrK–12", "No religious tie" */
+  about: (school: SchoolFacts) => string[]
+}
+
+export function useStartWords(): StartWords {
+  const { t, i18n } = useTranslation()
+  const lang = i18n.language
+
+  return useMemo(() => {
+    const w: StartWords['w'] = (key, values) => isolateFigures(t(`wizard.${key}`, values ?? {}))
+
+    /** "21 or more", "about 45 to 50", "about 20%" */
+    const quantity = (q: Quantity, percent = false): string => {
+      const show = (n: number) => (percent ? `${number(n)}%` : number(n))
+      if (q.to !== undefined) {
+        return t(q.how === 'about' ? 'wizard.num.aboutRange' : 'wizard.num.range', { from: show(q.n), to: show(q.to) })
+      }
+      return q.how === 'exact' ? show(q.n) : t(`wizard.num.${q.how}`, { n: show(q.n) })
+    }
+    const counted = (code: string, n: number) => w(`fact.${code}`, { count: n, num: number(n) })
+    const measured = (code: string, q: Quantity) => w(`fact.${code}`, { count: q.to ?? q.n, num: quantity(q) })
+
+    // The same words Compare shows for each school's church tradition.
+    const tradition = (school: SchoolFacts) =>
+      valueMetricsForTopic('faith-spiritual-life', lang).find((m) => m.key === 'faith-tradition')?.values[school.slug] ?? ''
+
+    const fact = (f: Fact): string => {
+      switch (f.code) {
+        case 'ratio':
+          return w('fact.ratio', { num: quantity(f.q) })
+        case 'top75':
+        case 'ivyPlus':
+          return w(`fact.${f.code}`, { n: number(f.n), of: number(f.of) })
+        case 'advanced': {
+          const [a, b] = f.parts
+          const type = (x: string) => t(`wizard.courseType.${x}`)
+          return b
+            ? w('fact.advancedTwo', { n1: number(a.n), type1: type(a.type), n2: number(b.n), type2: type(b.type) })
+            : w('fact.advancedOne', { n: number(a.n), type: type(a.type) })
+        }
+        case 'stemClubs':
+          return f.n === 0 ? w('fact.stemClubsNone') : counted('stemClubs', f.n)
+        case 'stemCourses':
+        case 'd1':
+        case 'p4':
+        case 'sports':
+        case 'arts':
+        case 'support':
+        case 'students':
+          return counted(f.code, f.n)
+        case 'clubs':
+        case 'countries':
+        case 'camps':
+          return measured(f.code, f.q)
+        case 'aid':
+          return w('fact.aid', { num: quantity(f.q, true) })
+        case 'pickup':
+          return w('fact.pickup', { time: hourLabel(f.minutes / 60) })
+        case 'inCity':
+          return w('fact.inCity', { city: f.city })
+        case 'robotics':
+        case 'bus':
+          return w(`fact.${f.code}`)
+      }
+    }
+
+    return {
+      w,
+      fact,
+      gap: (g) => w(g.endsAt8 ? `gap.endsAt8.${g.topic}` : `gap.${g.topic}`),
+      note: (n) =>
+        n.code === 'lowerPriceForTk'
+          ? w('note.lowerPriceForTk')
+          : w(`note.${n.code}`, { amount: money(n.amount), limit: money(n.limit) }),
+      reason: (r, school) =>
+        r.code === 'overLimit'
+          ? w('reason.overLimit', { amount: money(r.amount), limit: money(r.limit) })
+          : w(`reason.${r.code}`, r.code === 'faithBased' ? { tradition: tradition(school) } : {}),
+      price: (p) => w(`price.${p.band ?? 'lowest'}`, { amount: money(p.amount) }),
+      about: (school) => [
+        school.city,
+        w(`span.${school.gradeSpan.from}`, { to: school.gradeSpan.to }),
+        school.faithBased ? w('faithTie', { tradition: tradition(school) }) : w('noTie'),
+      ],
+    }
+  }, [t, lang])
+}

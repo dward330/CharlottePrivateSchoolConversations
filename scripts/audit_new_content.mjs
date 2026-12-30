@@ -102,6 +102,7 @@ function expectHome(t) {
   return {
     schools: new Set(L.filter((e) => e.kind === 'school').map((e) => e.school)),
     compare: new Set(L.filter((e) => e.kind === 'compare').map((e) => e.area)),
+    banner: L.some((e) => e.kind === 'page' && e.page === 'start'),
   }
 }
 
@@ -119,8 +120,8 @@ if (FIXTURE) {
   if (a) targets.push({ kind: 'school', slug: a.school, anchor: utcDayStart(a.addedOn), why: `newest area: ${a.school} ${a.area}` })
   const ls = newest(NEW_CONTENT.filter((e) => e.kind === 'area' && LS_AREAS.has(e.area)))
   if (ls && ls.school !== a?.school) targets.push({ kind: 'school', slug: ls.school, anchor: utcDayStart(ls.addedOn), why: `newest .ls-section area: ${ls.school} ${ls.area}` })
-  const h = newest(NEW_CONTENT.filter((e) => e.kind === 'compare' || e.kind === 'school'))
-  if (h) targets.push({ kind: 'home', anchor: utcDayStart(h.addedOn), why: `newest home entry: ${h.kind} ${h.school ?? h.area}` })
+  const h = newest(NEW_CONTENT.filter((e) => ['compare', 'school', 'page'].includes(e.kind)))
+  if (h) targets.push({ kind: 'home', anchor: utcDayStart(h.addedOn), why: `newest home entry: ${h.kind} ${h.school ?? h.area ?? h.page}` })
 }
 if (!targets.length) {
   console.log('audit:newcontent — the registry has no entries; nothing to audit.')
@@ -200,6 +201,11 @@ function collect() {
       item(a, a.getAttribute('href').replace(/\/$/, '').split('/').pop(), ':scope > .nf-tab', ['.school-card-head', '.badge', '.school-card-name'])),
     cells: [...document.querySelectorAll('a.topic-cell')].map((a) =>
       item(a, new URL(a.href).searchParams.get('topic'), ':scope > .nf-tab', ['.topic-cell-icon', '.topic-name', '.topic-cta'])),
+    /* The Start Here banner: navy, with a stripe along its top edge. */
+    banners: [...document.querySelectorAll('a.wz-entry')].map((a) => ({
+      ...item(a, 'start-banner', ':scope > .nf-tab', ['.wz-entry-icon', '.wz-entry-title', '.wz-entry-go']),
+      stripe: R(a.querySelector('.wz-stripe')), fill: getComputedStyle(a).backgroundColor,
+    })),
     counts: {
       tab: document.querySelectorAll('.nf-tab').length,
       tag: document.querySelectorAll('.nf-tag').length,
@@ -266,6 +272,21 @@ function checkBorder(ctx, kind, it, snap) {
   }
   if (kind === 'chip' && it.active) return // active wins: the chip keeps the school color
   if (it.border !== snap.accent700) bad(ctx, `${it.id}: border ${it.border} ≠ :root --accent-700 ${snap.accent700}${it.inLs ? ' (inside .ls-section)' : ''}`)
+}
+
+/** The banner's tab: white with the banner's own navy as its text, in both themes,
+ *  under the stripe and clear of everything in the banner. */
+function checkBanner(ctx, it, snap, lang, expectText) {
+  const tab = it.tab
+  if (tab.text !== expectText) bad(ctx, `banner: label "${tab.text}", expected "${expectText}"`)
+  if (tab.bg !== 'rgb(255, 255, 255)') bad(ctx, `banner: fill ${tab.bg}, expected white`)
+  if (tab.color !== it.fill) bad(ctx, `banner: text ${tab.color} is not the banner's navy ${it.fill}`)
+  if (['hi', 'ar', 'bn', 'te', 'fa'].includes(lang) && tab.ls !== '0px' && tab.ls !== 'normal') bad(ctx, `banner: letter-spacing ${tab.ls} in ${lang}`)
+  if (tab.rect.t < it.stripe.b - 0.5) bad(ctx, `banner: the tab covers the stripe (${tab.rect.t.toFixed(1)} < ${it.stripe.b.toFixed(1)})`)
+  for (const [sel, k] of Object.entries(it.kids)) {
+    if (tab.rect.b - it.box.t > k.y + 0.5 && tab.rect.l - it.box.l < k.x + k.w && tab.rect.r - it.box.l > k.x) bad(ctx, `banner: the tab overlaps ${sel}`)
+  }
+  checkGeometry(ctx, 'banner', it, snap)
 }
 
 function compareSets(ctx, what, got, want) {
@@ -343,7 +364,12 @@ for (const tg of targets) {
         compareSets(ctxName, 'school cards', flagged(snap.schools), ex.schools)
         compareSets(ctxName, 'compare cells', flagged(snap.cells), ex.compare)
         const n = ex.schools.size + ex.compare.size
-        if (snap.counts.tab + snap.counts.tag !== n || snap.counts.tabbed !== n) bad(ctxName, `${snap.counts.tab} tabs / ${snap.counts.tabbed} .nf-tabbed on the page, expected ${n}`)
+        const tabs = n + (ex.banner ? 1 : 0) // the banner's tab changes no border, so it is no .nf-tabbed
+        if (snap.counts.tab + snap.counts.tag !== tabs || snap.counts.tabbed !== n) bad(ctxName, `${snap.counts.tab} tabs / ${snap.counts.tabbed} .nf-tabbed on the page, expected ${tabs} / ${n}`)
+        const banner = snap.banners[0]
+        if (!banner) bad(ctxName, 'no Start Here banner on the home page')
+        else if (!!banner.tab !== ex.banner) bad(ctxName, `the Start Here banner is ${banner.tab ? '' : 'not '}flagged, the registry says ${ex.banner}`)
+        else if (banner.tab) checkBanner(ctxName, banner, snap, lang, label(lang, 'new'))
       }
       for (const [kind, key] of Object.entries(KINDS)) {
         for (const it of snap[key]) {
@@ -368,6 +394,7 @@ for (const tg of targets) {
           await shoot('details.note-card.nf-tabbed', 'card')
           await shoot('.ls-section details.note-card.nf-tabbed', 'card-ls')
         } else {
+          await shoot('a.wz-entry', 'banner')
           await shoot('.school-grid', 'schools')
           await shoot('.topic-grid', 'compare')
         }
@@ -390,7 +417,7 @@ for (const tg of targets) {
         key === 'nav' && lang !== 'en'
           ? (notes.push(`${ctxName}: ${msg}`), console.log(`  · note (no shift: first paint is React's) ${msg}`))
           : bad(ctxName, msg)
-      for (const key of Object.values(KINDS)) {
+      for (const key of [...Object.values(KINDS), 'banners']) {
         for (const a of first.snap[key]) {
           if (!a.tab || !a.visible) continue
           const b = last.snap[key].find((x) => x.id === a.id)

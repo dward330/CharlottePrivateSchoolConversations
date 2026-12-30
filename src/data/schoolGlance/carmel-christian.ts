@@ -80,6 +80,8 @@ export const carmelChristian: SchoolGlanceProgram = {
     { value: '18', label: 'average class size', note: 'from the school’s 2026–27 profile' },
   ],
 
+  numbers: { students: 1124, perTeacher: 11 },
+
   size: {
     headline:
       'Carmel Christian enrolled 1124 students for 2026–27, from kindergarten through grade 12. It has 11 students for each teacher, and the average class has 18.',

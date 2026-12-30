@@ -100,6 +100,8 @@ export const cannon: SchoolGlanceProgram = {
     { value: '1969', label: 'year founded', note: 'opened as Cabarrus Academy' },
   ],
 
+  numbers: { students: 1057, perTeacher: 13 },
+
   size: {
     headline:
       'Cannon enrolls 1,057 students, from junior kindergarten through grade 12, on a 65-acre campus in Concord. It has 13 students per instructor.',

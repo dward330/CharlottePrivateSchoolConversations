@@ -100,10 +100,28 @@
 // for that school instead of N/A. A school that starts at grade 9 needs no
 // flag: it already lacks `lower`, and reads "Starts at grade 9".
 
+// `area` and `gradeSpan` are read by the Start Here wizard (plan `startherewizard`,
+// 2026-12-29). Both are REQUIRED, so a new school cannot reach the wizard without
+// them. `area` groups the campus cities into the four parts of the Charlotte area
+// a parent picks from. `gradeSpan.from` is a short code for the youngest grade in
+// the school's own words (`wizard.gradeFrom.<code>` in the locale files), taken
+// from its "Grades served" cell in School at a Glance. `npm run check:wizard`
+// holds the span to `hasHighSchool`, `hasLowerGrades` and `hasTk`.
+
+/** The part of the Charlotte area a campus is in. */
+export type SchoolArea = 'south' | 'central' | 'north' | 'west'
+
+/** The youngest grade a school teaches, in its own words. */
+export type GradeFrom = 'age2' | 'preschool' | 'prek' | 'jrk' | 'jk' | 'tk' | 'k' | '9'
+
+export type GradeSpan = { from: GradeFrom; to: 8 | 12 }
+
 export type Brand = {
   color: string
   initials: string
   city: string
+  area: SchoolArea
+  gradeSpan: GradeSpan
   welcomeVideoUrl?: string
   homepageUrl?: string
   hasHighSchool?: boolean
@@ -116,6 +134,8 @@ export const BRANDS: Record<string, Brand> = {
     color: '#8a2433', // Cougars — maroon & gold
     initials: 'CA',
     city: 'Concord',
+    area: 'north',
+    gradeSpan: { from: 'jrk', to: 12 },
     homepageUrl: 'https://www.cannonschool.org/',
     welcomeVideoUrl: 'https://www.youtube.com/embed/dI5x4KEkBSY',
   },
@@ -126,6 +146,8 @@ export const BRANDS: Record<string, Brand> = {
     color: '#13294b',
     initials: 'CM',
     city: 'Matthews',
+    area: 'south',
+    gradeSpan: { from: 'k', to: 12 },
     homepageUrl: 'https://www.carmelchristian.org/',
     welcomeVideoUrl: 'https://www.youtube.com/embed/0ILLfsxWGYg', // user-chosen, 2026-08-16
 
@@ -151,6 +173,8 @@ export const BRANDS: Record<string, Brand> = {
     // own common abbreviation CCHS reduced to its distinctive pair.
     initials: 'CH',
     city: 'Charlotte',
+    area: 'south',
+    gradeSpan: { from: '9', to: 12 },
     homepageUrl: 'https://www.charlottecatholic.org/',
     welcomeVideoUrl: 'https://www.youtube.com/embed/mk06OtSv9ps', // user-chosen, 2026-08-18
     // A 9-12 school: no Lower or Middle School (plan k8compare).
@@ -160,6 +184,8 @@ export const BRANDS: Record<string, Brand> = {
     color: '#1e40af', // Knights — royal blue & white
     initials: 'CC',
     city: 'Charlotte',
+    area: 'south',
+    gradeSpan: { from: 'jk', to: 12 },
     homepageUrl: 'https://www.charlottechristian.com/',
     welcomeVideoUrl: 'https://www.youtube.com/embed/Be0ULPLDrMM',
   },
@@ -167,6 +193,8 @@ export const BRANDS: Record<string, Brand> = {
     color: '#107a43', // Buccaneers — green & gold
     initials: 'CD',
     city: 'Charlotte',
+    area: 'south',
+    gradeSpan: { from: 'jk', to: 12 },
     homepageUrl: 'https://www.charlottecountryday.org/',
     welcomeVideoUrl: 'https://www.youtube.com/embed/voNR9UF346g',
   },
@@ -174,6 +202,8 @@ export const BRANDS: Record<string, Brand> = {
     color: '#12294f', // Hawks — navy & white
     initials: 'CL',
     city: 'Charlotte',
+    area: 'south',
+    gradeSpan: { from: 'tk', to: 12 },
     homepageUrl: 'https://www.charlottelatin.org/',
     welcomeVideoUrl: 'https://www.youtube.com/embed/QvM-MuKndus',
   },
@@ -184,6 +214,8 @@ export const BRANDS: Record<string, Brand> = {
     color: '#002855',
     initials: 'CV', // 'CD' is taken by Charlotte Country Day's badge
     city: 'Matthews',
+    area: 'south',
+    gradeSpan: { from: 'jk', to: 12 },
     homepageUrl: 'https://www.covenantday.org/',
     welcomeVideoUrl: 'https://www.youtube.com/embed/sqXDmXq2zXY', // user-chosen, 2026-08-16
   },
@@ -191,6 +223,8 @@ export const BRANDS: Record<string, Brand> = {
     color: '#1e5fd1', // Patriots — red, white & navy
     initials: 'DD',
     city: 'Davidson',
+    area: 'north',
+    gradeSpan: { from: 'age2', to: 12 },
     homepageUrl: 'https://www.davidsonday.org/',
     welcomeVideoUrl: 'https://www.youtube.com/embed/wTYvCc7FXCs',
   },
@@ -212,6 +246,8 @@ export const BRANDS: Record<string, Brand> = {
     color: '#00263f',
     initials: 'GD', // confirmed by the GD monogram on the school's crest
     city: 'Gastonia',
+    area: 'west',
+    gradeSpan: { from: 'preschool', to: 12 },
     homepageUrl: 'https://www.gastonday.org/',
     welcomeVideoUrl: 'https://www.youtube.com/embed/f1ohuLbiKJI', // user-chosen, 2026-08-18
   },
@@ -223,6 +259,8 @@ export const BRANDS: Record<string, Brand> = {
     color: '#14396e',
     initials: 'HG',
     city: 'Charlotte',
+    area: 'central',
+    gradeSpan: { from: 'tk', to: 12 },
     homepageUrl: 'https://www.hgchristian.org/',
     welcomeVideoUrl: 'https://www.youtube.com/embed/hhtjvy5tCVE', // user-chosen, 2026-08-17
   },
@@ -230,6 +268,8 @@ export const BRANDS: Record<string, Brand> = {
     color: '#be123c', // Chargers — red, white & navy
     initials: 'PD',
     city: 'Charlotte',
+    area: 'south',
+    gradeSpan: { from: 'tk', to: 12 },
     homepageUrl: 'https://www.providenceday.org/',
     welcomeVideoUrl: 'https://www.youtube.com/embed/EfrQPAWsqv8',
   },
@@ -250,6 +290,8 @@ export const BRANDS: Record<string, Brand> = {
     // No other badge uses SL. The school's own short name is SLCA.
     initials: 'SL',
     city: 'Huntersville',
+    area: 'north',
+    gradeSpan: { from: 'jk', to: 12 },
     homepageUrl: 'https://www.southlakechristian.org/',
     // The school's homepage video (user, 2026-12-27), a 1:40 file on the
     // school's own Finalsite host, not YouTube or Vimeo. WelcomeVideo shows an
@@ -278,6 +320,8 @@ export const BRANDS: Record<string, Brand> = {
     // crest monogram, reduced to its distinctive pair.
     initials: 'TE',
     city: 'Charlotte',
+    area: 'central',
+    gradeSpan: { from: 'k', to: 8 },
     homepageUrl: 'https://www.tescharlotte.org/',
     // K-8: no grades 9-12. Drives Compare exclusion — see the note above.
     hasHighSchool: false,
@@ -302,6 +346,8 @@ export const BRANDS: Record<string, Brand> = {
     // The school's own CP monogram; no other badge uses CP.
     initials: 'CP',
     city: 'Charlotte',
+    area: 'south',
+    gradeSpan: { from: 'prek', to: 8 },
     homepageUrl: 'https://charlotteprep.org/',
     // PreK-8: no grades 9-12. Drives Compare exclusion — see the note above.
     hasHighSchool: false,
@@ -328,5 +374,11 @@ export function brandFor(slug: string, name: string): Brand {
       .map((w) => w[0]?.toUpperCase() ?? '')
       .join('') || slug.slice(0, 2).toUpperCase()
   // Unknown-slug path only — every school in BRANDS carries its own verified city.
-  return { color: FALLBACK_COLOR, initials, city: 'Charlotte' }
+  return {
+    color: FALLBACK_COLOR,
+    initials,
+    city: 'Charlotte',
+    area: 'central',
+    gradeSpan: { from: 'k', to: 12 },
+  }
 }

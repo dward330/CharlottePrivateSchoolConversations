@@ -24,7 +24,11 @@
  *   - an in-app link from /school/providence-day/?lang=es to another school
  *     adds exactly 1 (it added 2 before 2026-11-14);
  *   - one school toggle on Compare (?topic=&schools=) adds exactly 1;
- *   - a language switch through the real language picker adds 0.
+ *   - a language switch through the real language picker adds 0;
+ *   - the Start Here wizard (/start/): a load logs /start/, starting logs
+ *     /start/quick/, finishing logs /start/quick/finished/, and nothing else adds
+ *     a view: not an answer, a skip, Back, a tab, a reorder or a second finish;
+ *   - no payload ever holds a wizard answer.
  *
  * First it asserts `'navigation' in window`: without the Navigation API the
  * beacon takes its pushState-patching path and this audit proves nothing, so it
@@ -67,8 +71,10 @@ const lines = []
 async function session() {
   const ctx = await browser.newContext({ locale: 'en-US', viewport: { width: 1280, height: 900 } })
   const events = []
+  const bodies = []
   await ctx.route('**/cdn-cgi/rum**', async (route) => {
     const req = route.request()
+    bodies.push(req.postData() ?? '')
     let body = null
     try {
       body = JSON.parse(req.postData() ?? 'null')
@@ -81,7 +87,9 @@ async function session() {
   const page = await ctx.newPage()
   await page.bringToFront()
   const loads = () => events.filter((e) => e.eventType === 1).length
-  return { ctx, page, events, loads }
+  /** The address of every page-view logged so far, without the host. */
+  const views = () => events.filter((e) => e.eventType === 1).map((e) => (e.location ?? '').replace(/^https?:\/\/[^/]+/, ''))
+  return { ctx, page, events, loads, views, bodies }
 }
 
 /** Wait until the research has rendered, then for the beacon's first Load. */
@@ -272,6 +280,72 @@ function expect(label, got, want, s) {
   if (!search.includes('lang=es')) failures.push(`the language switch did not write ?lang=es (now "${search}")`)
   expect('language switch to Español', s.loads() - before, 0, s)
   await s.ctx.close()
+}
+
+/* 5. The Start Here wizard. Every question is a history entry, and only a start and
+      a finish are counted. */
+{
+  const s = await session()
+  const { page } = s
+  const step = async (label, want, act) => {
+    await act()
+    await page.waitForTimeout(QUIET)
+    const got = s.views().join(' ')
+    const all = want.join(' ')
+    lines.push(`${got === all ? '✓' : '✗'} wizard: ${label}: ${got}`)
+    if (got !== all) failures.push(`wizard: ${label}: views are "${got}", expected "${all}"`)
+  }
+  const tile = (n) => page.locator('.wz-tile').nth(n).click()
+  const heading = () => page.locator('h1').first().innerText()
+
+  await page.goto(`${BASE}/`, { waitUntil: 'domcontentloaded' })
+  await settle(s)
+  await step('home page, then the banner', ['/', '/start/'], () => page.locator('a.wz-entry').click())
+  await step('Start quick', ['/', '/start/', '/start/quick/'], () => page.locator('.wz-mode').first().click())
+  const first = await heading()
+  await step('answer 3 questions, skip 1', ['/', '/start/', '/start/quick/'], async () => {
+    for (const n of [2, 0, 3]) await tile(n)
+    await page.locator('.wz-btn-skip').click()
+  })
+  if ((await page.evaluate(() => location.hash)).indexOf('grade=') === -1) failures.push('wizard: the hash does not hold the answers')
+  await step('browser Back to the first question', ['/', '/start/', '/start/quick/'], async () => {
+    for (let i = 0; i < 4; i++) {
+      await page.goBack()
+      await page.waitForTimeout(200)
+    }
+  })
+  if ((await heading()) !== first) failures.push(`wizard: four Backs landed on "${await heading()}", expected "${first}"`)
+  const done = ['/', '/start/', '/start/quick/', '/start/quick/finished/']
+  await step('answer the rest and finish', done, async () => {
+    for (let i = 0; i < 9; i++) await tile(0)
+    await page.locator('.wz-ib:not(:disabled)').first().click()
+    await page.locator('.wz-btn-go').click()
+  })
+  await step('open a tab, change answers, finish again', done, async () => {
+    await page.locator('.wz-tab').nth(1).click()
+    await page.locator('.wz-actions .wz-btn').first().click()
+    for (let i = 0; i < 9; i++) await tile(0)
+    await page.locator('.wz-btn-go').click()
+  })
+  const shared = page.url()
+  const school = await page.locator('.wz-res-name').first().getAttribute('href')
+  await step('open a school, then Back to the results', [...done, school, '/start/'], async () => {
+    await page.locator('.wz-res-name').first().click()
+    await page.waitForTimeout(QUIET)
+    await page.goBack()
+  })
+  if ((await page.locator('.wz-res').count()) === 0) failures.push('wizard: Back from a school page did not return to the results')
+  if (s.bodies.some((b) => /grade=|budget=|mode=quick|#v=1/.test(b))) failures.push('wizard: a beacon payload holds an answer')
+  await s.ctx.close()
+
+  const t = await session()
+  await t.page.goto(shared, { waitUntil: 'domcontentloaded' })
+  await settle(t)
+  const ok = t.views().join(' ') === '/start/' && (await t.page.locator('.wz-res').count()) > 0
+  lines.push(`${ok ? '✓' : '✗'} wizard: a shared results link: ${t.views().join(' ')}`)
+  if (!ok) failures.push(`wizard: a shared results link logged "${t.views().join(' ')}", expected one /start/ and the results on screen`)
+  if (t.bodies.some((b) => /grade=|budget=|mode=quick|#v=1/.test(b))) failures.push('wizard: a shared link put an answer in a beacon payload')
+  await t.ctx.close()
 }
 
 await browser.close()

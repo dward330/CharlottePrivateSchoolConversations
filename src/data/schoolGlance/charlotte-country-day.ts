@@ -78,6 +78,8 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
     { value: '8,027', label: 'alumni worldwide', note: 'the school’s count of its alumni network' },
   ],
 
+  numbers: { students: 1745, perTeacher: 8 },
+
   size: {
     headline:
       'Country Day enrolled 1,745 students for 2026–27, 536 of them in the Upper School. It reports 8 students for every faculty member, but it does not publish an average class size.',

@@ -62,7 +62,11 @@ export type SeasonKey = 'fall' | 'winter' | 'spring'
 
 type Alias = { key: SportKey; gender: 'B' | 'G' | 'BG' | 'CO' | null }
 
-/** Every raw `offered…sports[].name` on a comparable school, mapped to its row and stated gender. */
+/**
+ * Every raw `offered…sports[].name` on a roster school, mapped to its row and
+ * stated gender. The two K–8 schools (names ending `– Boys`, `– Girls`, `– Coed`)
+ * are never Compare columns; the Start Here wizard counts their sports.
+ */
 export const SPORT_ALIASES: Record<string, Alias> = {
   'Baseball': { key: 'baseball', gender: null },
   'Baseball (Boys)': { key: 'baseball', gender: 'B' },
@@ -114,6 +118,19 @@ export const SPORT_ALIASES: Record<string, Alias> = {
   'Volleyball (Girls)': { key: 'volleyball', gender: 'G' },
   'Wrestling': { key: 'wrestling', gender: null },
   'Wrestling (Boys)': { key: 'wrestling', gender: 'B' },
+  // K–8 schools (Start Here wizard only)
+  'Basketball – Boys': { key: 'basketball', gender: 'B' },
+  'Basketball – Girls': { key: 'basketball', gender: 'G' },
+  'Cross Country – Co-Ed': { key: 'crossCountry', gender: 'CO' },
+  'Cross-Country – Coed': { key: 'crossCountry', gender: 'CO' },
+  'Golf – Co-Ed': { key: 'golf', gender: 'CO' },
+  'Golf – Coed': { key: 'golf', gender: 'CO' },
+  'Soccer – Boys': { key: 'soccer', gender: 'B' },
+  'Soccer – Girls': { key: 'soccer', gender: 'G' },
+  'Tennis – Boys': { key: 'tennis', gender: 'B' },
+  'Tennis – Girls': { key: 'tennis', gender: 'G' },
+  'Track and Field – Co-Ed': { key: 'trackField', gender: 'CO' },
+  'Volleyball – Girls': { key: 'volleyball', gender: 'G' },
 }
 
 export type MatrixRow = {
@@ -202,4 +219,25 @@ export function buildSportsMatrix(offered: Record<string, SportsOffered | undefi
     })
   }
   return { rows, unmapped, mixed }
+}
+
+/** Sports that are one sport when counting how many a school offers. */
+const COUNTED_AS: Partial<Record<SportKey, SportKey>> = { indoorTrack: 'trackField' }
+
+/**
+ * The different sports a school offers, each counted once (user, 2026-12-29):
+ * boys and girls teams are one sport, indoor and outdoor track are one, and
+ * cheerleading and dance both count. A name SPORT_ALIASES lacks throws, so a new
+ * spelling can never quietly lower a school's count.
+ */
+export function distinctSports(offered: SportsOffered): SportKey[] {
+  const keys = new Set<SportKey>()
+  for (const season of offered.seasons) {
+    for (const { name } of season.sports) {
+      const alias = SPORT_ALIASES[name]
+      if (!alias) throw new Error(`sport name "${name}" is not in SPORT_ALIASES (src/lib/sportsMatrix.ts)`)
+      keys.add(COUNTED_AS[alias.key] ?? alias.key)
+    }
+  }
+  return SPORT_KEYS.filter((k) => keys.has(k))
 }

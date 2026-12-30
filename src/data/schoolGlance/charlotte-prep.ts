@@ -82,6 +82,8 @@ export const charlottePrep: SchoolGlanceProgram = {
     { value: '1971', label: 'year its roots began', note: 'a Montessori school near Uptown Charlotte' },
   ],
 
+  numbers: { students: 440, perTeacher: 8 },
+
   size: {
     headline:
       'Charlotte Prep enrolls 440 students, from PreK through grade 8, on one campus in Charlotte. It has 8 students per teacher, and its average class has 16.',

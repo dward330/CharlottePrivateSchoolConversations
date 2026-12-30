@@ -1,8 +1,8 @@
 import { useTranslation } from 'react-i18next'
 
 type Props = {
-  /** chip: header chip tab · card: note card / school card tab · cell: Compare cell tab · tag: side contents tag */
-  variant: 'chip' | 'card' | 'cell' | 'tag'
+  /** chip: header chip tab · card: note card / school card tab · cell: Compare cell tab · banner: Start Here banner tab · tag: side contents tag */
+  variant: 'chip' | 'card' | 'cell' | 'banner' | 'tag'
   /** The home page's school card says "New school", so it reads to a first-time visitor. */
   school?: boolean
 }
@@ -11,6 +11,7 @@ const CLASS: Record<Props['variant'], string> = {
   chip: 'nf-tab',
   card: 'nf-tab nf-tab-card',
   cell: 'nf-tab nf-tab-cell',
+  banner: 'nf-tab nf-tab-card nf-tab-banner',
   tag: 'nf-tag',
 }
 

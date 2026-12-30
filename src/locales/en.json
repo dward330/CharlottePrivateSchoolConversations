@@ -306,7 +306,10 @@
     "schoolsHeading": "The schools",
     "schoolCardAreas_one": "{{count}} Research area",
     "schoolCardAreas_other": "{{count}} Research areas",
-    "schoolCardMeta": "{{topics}} Research areas · {{documents}} documents distilled"
+    "schoolCardMeta": "{{topics}} Research areas · {{documents}} documents distilled",
+    "startTitle": "Not sure where to start? Start here.",
+    "startText": "Answer a few questions about your child and what matters to you. We will show you which schools to look at first. It takes about 2 minutes.",
+    "startCta": "Start here"
   },
   "compare": {
     "backHome": "← Home",
@@ -1309,5 +1312,447 @@
   "newFlag": {
     "new": "New",
     "newSchool": "New school"
+  },
+  "wizard": {
+    "eyebrow": "Start here",
+    "title": "Find the schools to look at first",
+    "lede_one": "Tell us about your child and what matters to your family. We match your answers to our research on {{count}} Charlotte-area private school and show you where to begin.",
+    "lede_other": "Tell us about your child and what matters to your family. We match your answers to our research on {{count}} Charlotte-area private schools and show you where to begin.",
+    "questionUnit_one": "question",
+    "questionUnit_other": "questions",
+    "mode": {
+      "quick": {
+        "name": "Quick",
+        "time": "About 2 minutes",
+        "go": "Start quick",
+        "text": "The basics, plus the five things parents ask about most: class size, college, sports, the arts and clubs."
+      },
+      "thorough": {
+        "name": "Thorough",
+        "time": "About 5 minutes",
+        "go": "Start thorough",
+        "text": "Everything in Quick, plus school size, advanced classes, STEM, travel, and day-to-day needs like buses and after-school care."
+      }
+    },
+    "promise": {
+      "choice": "Every question is multiple choice",
+      "skip": "Skip any question you are not sure about",
+      "private": "We do not save your answers"
+    },
+    "step": "Question {{n}} of {{total}}",
+    "startOver": "Start over",
+    "back": "Back",
+    "skip": "Skip this question",
+    "seeResults": "See my results",
+    "mustHave": "Must-have",
+    "category": {
+      "basics": "The basics",
+      "class": "In the classroom",
+      "beyond": "Beyond the classroom",
+      "daily": "Day-to-day needs",
+      "rank": "Your priorities"
+    },
+    "running": {
+      "all_one": "{{count}} school is in the running",
+      "all_other": "All {{count}} schools are in the running",
+      "some": "{{fit}} of {{total}} schools fit your must-haves so far",
+      "badgeOut": "{{school}}: left out. {{reason}}"
+    },
+    "q": {
+      "grade": {
+        "title": "How old is the child you are researching for?",
+        "help": "We only show schools that teach your child’s grade.",
+        "opt": {
+          "tk": "Age 4 or younger",
+          "lower": "Ages 5 to 10",
+          "middle": "Ages 11 to 13",
+          "upper": "Ages 14 to 18"
+        },
+        "sub": {
+          "tk": "Pre-K, TK or JK",
+          "lower": "Kindergarten to grade 5",
+          "middle": "Grades 6 to 8",
+          "upper": "Grades 9 to 12"
+        }
+      },
+      "faith": {
+        "title": "Do you want a faith-based school?",
+        "help": "We cover {{faith}} faith-based schools and {{secular}} with no religious tie.",
+        "opt": {
+          "faith": "Yes, faith-based only",
+          "secular": "No, no religious tie",
+          "any": "Either is fine"
+        },
+        "said": {
+          "faith": "Faith-based only",
+          "secular": "No religious tie",
+          "any": "Faith-based or not"
+        }
+      },
+      "budget": {
+        "title": "What is the most you can plan to pay in tuition each year?",
+        "help": "This is the listed price for your child’s grade, before any financial aid.",
+        "upTo": "Up to {{amount}}",
+        "noLimit": "No limit",
+        "saidUpTo": "Up to {{amount}} a year",
+        "saidNoLimit": "No tuition limit"
+      },
+      "area": {
+        "title": "Which part of the Charlotte area works best for your family?",
+        "help": "Schools in your area move up. Schools elsewhere still show.",
+        "opt": {
+          "south": "South Charlotte or Matthews",
+          "central": "Uptown or East Charlotte",
+          "north": "Concord, Davidson or Huntersville",
+          "west": "Gastonia",
+          "any": "Anywhere is fine"
+        },
+        "saidAny": "Any area",
+        "schools_one": "{{count}} school",
+        "schools_other": "{{count}} schools"
+      },
+      "size": {
+        "title": "What size of school do you prefer?",
+        "help": "Counted across every grade the school teaches.",
+        "opt": {
+          "small": "Small",
+          "medium": "Medium",
+          "large": "Large",
+          "any": "No preference"
+        },
+        "sub": {
+          "small": "Fewer than {{from}} students",
+          "medium": "{{from}} to {{to}} students",
+          "large": "More than {{to}} students"
+        },
+        "said": {
+          "small": "Small school",
+          "medium": "Medium school",
+          "large": "Large school",
+          "any": "Any size"
+        }
+      },
+      "classes": {
+        "title": "How important is a low number of students per teacher?",
+        "help": "Fewer students per teacher usually means more one-on-one attention."
+      },
+      "college": {
+        "title": "How important is a strong record of getting into top-ranked colleges?",
+        "help": "Based on U.S. News rankings and each high school’s list of college acceptances."
+      },
+      "advanced": {
+        "title": "How important is a wide choice of advanced classes, like AP or IB?",
+        "help": "These are college-level classes taught in high school."
+      },
+      "stem": {
+        "title": "How important are science, technology, engineering and math (STEM) clubs and classes?",
+        "help": "Things like robotics, coding and Science Olympiad."
+      },
+      "pipeline": {
+        "title": "How important is a strong path to playing sports in college?",
+        "help": "Based on athletes who committed to college teams from the Classes of 2024 to 2026."
+      },
+      "sportsChoice": {
+        "title": "How important is a wide choice of sports to play?",
+        "help": "More sports means more chances to find one your child loves."
+      },
+      "arts": {
+        "title": "How important are art, theater and music?",
+        "help": "Based on what each school teaches, from band and choir to ceramics and film."
+      },
+      "clubs": {
+        "title": "How important is a wide choice of clubs?",
+        "help": "Clubs, honor societies and student-led groups."
+      },
+      "travel": {
+        "title": "How important are school trips to other countries?",
+        "help": "Exchanges, language trips and service trips abroad."
+      },
+      "support": {
+        "title": "Will your child need learning support?",
+        "help": "Things like tutoring, a learning specialist or extra time on tests."
+      },
+      "aftercare": {
+        "title": "Will you need after-school care?",
+        "help": "Care on campus after the last class ends."
+      },
+      "summer": {
+        "title": "Do you want summer camps at the school?",
+        "help": "Camps the school runs on its own campus."
+      },
+      "bus": {
+        "title": "Will your child need a school bus?",
+        "help_one": "We have bus routes for {{count}} school so far.",
+        "help_other": "We have bus routes for {{count}} schools so far."
+      },
+      "aid": {
+        "title": "Do you plan to apply for financial aid?",
+        "help": "Some schools say what share of their students receive aid.",
+        "opt": {
+          "yes": "Yes",
+          "maybe": "Maybe",
+          "no": "No"
+        },
+        "said": {
+          "yes": "Applying for financial aid",
+          "maybe": "May apply for financial aid"
+        }
+      },
+      "rank": {
+        "title": "Put what matters to you in order",
+        "help": "Drag a row by its handle, or use the arrows. The top row counts the most."
+      }
+    },
+    "answer": {
+      "importance": {
+        "very": "Very important",
+        "some": "Somewhat important",
+        "not": "Not important"
+      },
+      "need": {
+        "yes": "Yes, we need it",
+        "maybe": "It would be nice",
+        "no": "No"
+      }
+    },
+    "said": {
+      "very": "{{topic}}: very important",
+      "some": "{{topic}}: somewhat important",
+      "yes": "{{topic}}: needed",
+      "maybe": "{{topic}}: nice to have"
+    },
+    "rank": {
+      "most": "Counts the most",
+      "least": "Counts the least",
+      "youSaid": "You said: {{answer}}",
+      "up": "Move {{topic}} up",
+      "down": "Move {{topic}} down",
+      "moved": "{{topic}} is now number {{n}} of {{total}}",
+      "nothing": "There is nothing to put in order yet, because fewer than two topics are marked as important. You can go back and rate a few, or see your results now."
+    },
+    "topic": {
+      "classes": {
+        "short": "Small classes",
+        "list": "Fewest students per teacher",
+        "how": "Ordered by students per teacher, fewest first, as each school reports it."
+      },
+      "college": {
+        "short": "Top-ranked colleges",
+        "list": "Strongest college results",
+        "how": "Ordered by how many of the top 75 national universities and the 17 “Ivy Plus” colleges are on each school’s acceptance list. “Ivy Plus” is the eight Ivy League schools and nine others, such as Stanford, MIT and Duke."
+      },
+      "advanced": {
+        "short": "Advanced classes",
+        "list": "Most advanced classes",
+        "how": "Ordered by the number of AP, IB and other college-level courses in each school’s course guide."
+      },
+      "stem": {
+        "short": "STEM",
+        "list": "Strongest for STEM",
+        "how": "Ordered by STEM clubs, college-level science, math and computer courses, and whether there is a robotics team. We count what we find on each school’s own pages."
+      },
+      "pipeline": {
+        "short": "Path to college sports",
+        "list": "Strongest path to college sports",
+        "how": "Ordered by athletes who committed to play in college, Classes of 2024 to 2026. Division I (the top level) and Power 4 (its four biggest conferences) count the most."
+      },
+      "sportsChoice": {
+        "short": "Choice of sports",
+        "list": "Widest choice of sports",
+        "how": "Ordered by the number of different sports each school offers. A sport with boys and girls teams counts once."
+      },
+      "arts": {
+        "short": "Art, theater and music",
+        "list": "Widest arts program",
+        "how": "Ordered by how many kinds of art, music and theater each school teaches, from our Arts research."
+      },
+      "clubs": {
+        "short": "Clubs",
+        "list": "Most clubs",
+        "how": "Ordered by the number of student clubs and organizations each school lists. Schools count clubs in different ways."
+      },
+      "travel": {
+        "short": "Trips abroad",
+        "list": "Most travel abroad",
+        "how": "Ordered by the number of countries each school’s trips have reached."
+      },
+      "support": {
+        "short": "Learning support",
+        "list": "Most learning support included",
+        "how": "Ordered by how many of the support services we track come with tuition at no extra fee."
+      },
+      "aftercare": {
+        "short": "After-school care",
+        "list": "Latest after-school pickup",
+        "how": "Ordered by the latest pickup time for after-school care."
+      },
+      "summer": {
+        "short": "Summer camps",
+        "list": "Most summer camps",
+        "how": "Ordered by the number of camps in each school’s summer catalog. Schools count camps in different ways."
+      },
+      "bus": {
+        "short": "School bus",
+        "list": "Schools with bus routes",
+        "how": "Schools whose bus routes or pickup areas are in our Transportation research."
+      },
+      "aid": {
+        "short": "Financial aid",
+        "list": "Most students on aid",
+        "how": "Ordered by the share of students who receive aid, where the school publishes it."
+      }
+    },
+    "results": {
+      "eyebrow": "Your results",
+      "title": "Schools to look at first",
+      "summary": "{{fit}} of {{total}} schools fit your must-haves. You answered {{answered}} of {{asked}} questions.",
+      "answersAria": "Your answers",
+      "listsAria": "Result lists",
+      "change": "Change my answers",
+      "noRatings": "You skipped the questions about what matters most to you, so we cannot order schools by fit. Here is what we can show from the answers you gave.",
+      "fine": "These lists are a place to start. They are not a ranking of which school is best. They use only what each school publishes and what we have researched so far, so a missing figure is shown as a gap. Open a school to read all of our research on it.",
+      "out_one": "{{count}} school was left out by your must-haves",
+      "out_other": "{{count}} schools were left out by your must-haves"
+    },
+    "list": {
+      "overall": {
+        "tab": "Best overall fit",
+        "title": "Best overall fit",
+        "how": "Ordered by how well each school matches everything you rated. Your top priorities count the most.",
+        "compare": "Compare these schools side by side"
+      },
+      "tuition": {
+        "tab": "Lowest tuition",
+        "title": "Lowest tuition",
+        "compare": "Compare tuition side by side",
+        "how": {
+          "tk": "Ordered by listed tuition for the year before kindergarten, before any financial aid.",
+          "lower": "Ordered by listed Lower School tuition, before any financial aid. The youngest grades often cost less.",
+          "middle": "Ordered by listed Middle School tuition, before any financial aid.",
+          "upper": "Ordered by listed Upper School tuition, before any financial aid.",
+          "any": "Ordered by the lowest listed tuition for any grade, before any financial aid."
+        }
+      },
+      "near": {
+        "tab": "Close to home",
+        "title": "Close to home",
+        "howFit": "Schools in {{area}} that fit your must-haves, best fit first.",
+        "howName": "Schools in {{area}} that fit your must-haves, in name order."
+      },
+      "compareTopic": "Compare these schools on this topic"
+    },
+    "none": {
+      "title": "No school fits all of your must-haves",
+      "text": "Your must-have answers together leave out every school. The list below shows why each one was left out.",
+      "tryBudget": "Try a higher tuition limit.",
+      "tryFaith": "Try “Either is fine” on the faith question."
+    },
+    "fit": {
+      "strong": "Strong match",
+      "good": "Good match",
+      "partial": "Partial match",
+      "slight": "Slight match"
+    },
+    "num": {
+      "atLeast": "{{n}} or more",
+      "about": "about {{n}}",
+      "range": "{{from}} to {{to}}",
+      "aboutRange": "about {{from}} to {{to}}"
+    },
+    "courseType": {
+      "AP": "AP",
+      "AT": "Advanced Topics",
+      "IB": "IB"
+    },
+    "span": {
+      "age2": "Age 2 to grade {{to}}",
+      "preschool": "Preschool–{{to}}",
+      "prek": "PreK–{{to}}",
+      "jrk": "JrK–{{to}}",
+      "jk": "JK–{{to}}",
+      "tk": "TK–{{to}}",
+      "k": "K–{{to}}",
+      "9": "Grades 9–{{to}}"
+    },
+    "faithTie": "Faith-based: {{tradition}}",
+    "noTie": "No religious tie",
+    "price": {
+      "tk": "Tuition before kindergarten: {{amount}} a year",
+      "lower": "Lower School tuition: {{amount}} a year",
+      "middle": "Middle School tuition: {{amount}} a year",
+      "upper": "Upper School tuition: {{amount}} a year",
+      "lowest": "Lowest tuition: {{amount}} a year",
+      "short": "{{amount}} a year"
+    },
+    "note": {
+      "kindergartenFits": "Kindergarten costs {{amount}} a year. Later Lower School grades cost more than your {{limit}} limit.",
+      "parishPrice": "Families of participating Catholic parishes pay {{amount}} a year. Other families pay more than your {{limit}} limit.",
+      "lowerPriceForTk": "We have no price for the year before kindergarten, so this is the Lower School price."
+    },
+    "reason": {
+      "endsAt8": "Ends at grade 8",
+      "startsAt9": "Starts at grade 9",
+      "startsAtK": "Starts at kindergarten",
+      "notFaith": "No religious tie",
+      "faithBased": "Faith-based: {{tradition}}",
+      "overLimit": "Tuition is {{amount}}, above your {{limit}} limit"
+    },
+    "fact": {
+      "ratio": "Has {{num}} students for each teacher",
+      "top75": "Accepted at {{n}} of the top {{of}} national universities",
+      "ivyPlus": "Accepted at {{n}} of the {{of}} “Ivy Plus” colleges",
+      "advancedOne": "Offers {{n}} {{type}} courses",
+      "advancedTwo": "Offers {{n1}} {{type1}} and {{n2}} {{type2}} courses",
+      "stemCourses_one": "Teaches {{num}} college-level science, math or computer course",
+      "stemCourses_other": "Teaches {{num}} college-level science, math and computer courses",
+      "stemClubs_one": "Has {{num}} STEM club",
+      "stemClubs_other": "Has {{num}} STEM clubs",
+      "stemClubsNone": "No STEM club found on its pages",
+      "robotics": "Has a robotics team or club",
+      "d1_one": "{{num}} athlete committed to Division I colleges, Classes of 2024 to 2026",
+      "d1_other": "{{num}} athletes committed to Division I colleges, Classes of 2024 to 2026",
+      "p4_one": "{{num}} athlete committed to Power 4 programs",
+      "p4_other": "{{num}} athletes committed to Power 4 programs",
+      "sports_one": "Offers {{num}} sport",
+      "sports_other": "Offers {{num}} different sports",
+      "arts_one": "Teaches {{num}} kind of art, music or theater",
+      "arts_other": "Teaches {{num}} kinds of art, music and theater",
+      "clubs_one": "Lists {{num}} club",
+      "clubs_other": "Lists {{num}} clubs",
+      "countries_one": "Trips have reached {{num}} country",
+      "countries_other": "Trips have reached {{num}} countries",
+      "support_one": "Includes {{num}} support service in tuition",
+      "support_other": "Includes {{num}} support services in tuition",
+      "pickup": "After-school care until {{time}}",
+      "camps_one": "Lists {{num}} summer camp",
+      "camps_other": "Lists {{num}} summer camps",
+      "bus": "Has school bus routes",
+      "aid": "Gives financial aid to {{num}} of its students",
+      "students_one": "Has {{num}} student",
+      "students_other": "Has {{num}} students",
+      "inCity": "In {{city}}"
+    },
+    "gap": {
+      "classes": "No students-per-teacher figure published",
+      "college": "College results not in our research yet",
+      "advanced": "Advanced courses not in our research yet",
+      "stem": "STEM not in our research yet",
+      "pipeline": "College commits not in our research yet",
+      "sportsChoice": "Sports list not in our research yet",
+      "arts": "Art, music and theater not counted yet for this school",
+      "clubs": "Club list not in our research yet",
+      "travel": "Not in our travel research yet",
+      "support": "Not in our learning support research yet",
+      "aftercare": "After-school care not in our research yet",
+      "summer": "Summer camps not in our research yet",
+      "bus": "Not in our bus research yet",
+      "aid": "Share of students on aid not published",
+      "endsAt8": {
+        "college": "Ends at grade 8, so no college results",
+        "advanced": "Ends at grade 8, so no AP or IB courses",
+        "stem": "Ends at grade 8, so no AP or IB courses",
+        "pipeline": "Ends at grade 8, so no college commits"
+      }
+    }
   }
 }

@@ -103,6 +103,8 @@ export const gastonDay: SchoolGlanceProgram = {
     { value: '15', label: 'average class size', note: 'students in a typical class' },
   ],
 
+  numbers: { students: 510, perTeacher: 8 },
+
   size: {
     headline:
       'Gaston Day enrolls 510 students, from preschool through grade 12, on one campus in Gastonia. It has 8 students per faculty member, and its average class has 15.',

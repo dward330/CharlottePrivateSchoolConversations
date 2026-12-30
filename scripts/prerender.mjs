@@ -194,8 +194,12 @@ async function main() {
       await writeFile(join(outDir, 'index.html'), html, 'utf8')
 
       const title = await page.title()
-      if (bytes < MIN_BYTES) {
-        problems.push(`${route.path} — only ${bytes} bytes (expected > ${MIN_BYTES}); render raced?`)
+      const floor = route.minBytes ?? MIN_BYTES
+      if (bytes < floor) {
+        problems.push(`${route.path} — only ${bytes} bytes (expected > ${floor}); render raced?`)
+      }
+      if (route.mustContain && !html.includes(route.mustContain)) {
+        problems.push(`${route.path} — "${route.mustContain}" is not in the page; render raced?`)
       }
       if (!QUIET) {
         console.log(`  ${route.path.padEnd(34)} ${String(bytes).padStart(8)} B  ${title}`)
