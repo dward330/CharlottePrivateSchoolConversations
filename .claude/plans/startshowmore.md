@@ -263,3 +263,18 @@ Built as planned, with these differences:
 Each new `check:wizard` rule was seen to fail on a deliberate break in a scratch copy. With every row
 counted as recommended, a school kept out of every top five was no longer reported, which is the trap
 step 7 warned of.
+
+### Adversarial review 2026-12-30
+
+**Pass 1** (commit `c6f5be1e`): 5 found, 5 confirmed, 0 rejected, 5 fixed, 0 declined.
+
+1. should-fix: on a short window, "Show fewer" left its button behind the sticky header. **Fixed**:
+   `scroll-margin-top` on `.wz-more`.
+2. minor: the design project's index page did not list the new page. **Fixed.**
+3. minor: pressing the tab already open closed the full list. **Fixed**: it does nothing now.
+4. minor: a comment in `StartHere.tsx` and a line in `CLAUDE.md` kept the old rule. **Fixed.**
+5. minor, there before this plan and outside its scope: a rated topic that can place no school got no
+   tab and no explanation. **Fixed at the user's choice**: `Results.noList` in the engine, a closed line
+   per topic (`results.noList` in `en.json`), a `check:wizard` rule and a new design page. **Phase 2
+   translates this key too.** Its `{{topic}}` is the topic's own short name (`topic.<id>.short`), first in
+   the sentence and before a colon, so no language has to inflect it.
