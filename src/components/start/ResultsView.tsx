@@ -1,9 +1,9 @@
-import { useMemo, useRef, type KeyboardEvent, type RefObject } from 'react'
-import { TOPIC_COMPARE, questionsFor, type TopicId } from '../../data/startWizard.ts'
+import { useEffect, useMemo, useRef, type KeyboardEvent, type RefObject } from 'react'
+import { TOPIC_COMPARE, TOP_ROWS, questionsFor, type TopicId } from '../../data/startWizard.ts'
 import { isRtl } from '../../lib/format.ts'
 import { brandOf, comparableTopics, compareSchoolsFor } from '../../lib/manifest.ts'
 import { toCompare, toSchool } from '../../lib/router.ts'
-import type { WizardFacts } from '../../lib/startFacts.ts'
+import type { SchoolFacts, WizardFacts } from '../../lib/startFacts.ts'
 import { matchSchools, type ListId, type ResultList } from '../../lib/startMatch.ts'
 import type { RunState } from '../../lib/startUrl.ts'
 import { saidText } from './answers.ts'
@@ -17,6 +17,8 @@ type Props = {
   state: RunState
   headingRef: RefObject<HTMLHeadingElement | null>
   onList: (id: ListId | null) => void
+  /** Open the whole list, or go back to its first TOP_ROWS. */
+  onMore: (more: boolean) => void
   onChange: () => void
   onRestart: () => void
 }
@@ -29,16 +31,17 @@ function compareTopic(id: ListId): string | null {
   return TOPIC_COMPARE[id]
 }
 
-/** A Compare link for a list, when Compare covers the topic for two or more of its schools. */
-function compareHref(list: ResultList): string | null {
+/** A Compare link for a list's first TOP_ROWS, open or not, and how many of them it opens:
+ *  Compare may not cover them all. Null when it covers fewer than two. */
+function compareLink(list: ResultList): { href: string; n: number } | null {
   const topic = compareTopic(list.id)
   if (!topic || !comparableTopics.some((t) => t.slug === topic)) return null
   const allowed = new Set(compareSchoolsFor(topic).map((s) => s.slug))
-  const slugs = list.rows.map((r) => r.school.slug).filter((s) => allowed.has(s))
-  return slugs.length > 1 ? toCompare(topic, slugs) : null
+  const slugs = list.rows.slice(0, TOP_ROWS).map((r) => r.school.slug).filter((s) => allowed.has(s))
+  return slugs.length > 1 ? { href: toCompare(topic, slugs), n: slugs.length } : null
 }
 
-export function ResultsView({ words, facts, state, headingRef, onList, onChange, onRestart }: Props) {
+export function ResultsView({ words, facts, state, headingRef, onList, onMore, onChange, onRestart }: Props) {
   const { w } = words
   const { answers } = state
   const results = useMemo(() => matchSchools(facts, state), [facts, state])
@@ -55,7 +58,10 @@ export function ResultsView({ words, facts, state, headingRef, onList, onChange,
 
   const tabText = (id: ListId) =>
     id === 'overall' || id === 'tuition' || id === 'near' ? w(`list.${id}.tab`) : w(`topic.${id}.short`)
-  const show = (list: ResultList) => onList(list === lists[0] ? null : list.id)
+  /** Open another list, which starts at its first schools again. The open one stays as it is. */
+  const show = (list: ResultList) => {
+    if (list !== open) onList(list === lists[0] ? null : list.id)
+  }
 
   /** Arrow keys, Home and End move between tabs, as a tab list should. */
   const onKeyDown = (e: KeyboardEvent) => {
@@ -119,7 +125,7 @@ export function ResultsView({ words, facts, state, headingRef, onList, onChange,
             role="tabpanel"
             aria-labelledby={`wz-tab-${open.id}`}
           >
-            <OpenList words={words} list={open} state={state} ordered={!results.noRatings} />
+            <OpenList key={open.id} words={words} list={open} state={state} ordered={!results.noRatings} onMore={onMore} />
           </section>
         </>
       )}
@@ -137,19 +143,21 @@ export function ResultsView({ words, facts, state, headingRef, onList, onChange,
         </div>
       )}
 
+      {results.noList.map(({ topic, missing }) => (
+        <SchoolsWithWhy
+          key={topic}
+          title={w('results.noList', { topic: w(`topic.${topic}.short`) })}
+          schools={missing.map(({ school, gap }) => ({ school, why: words.gap(gap) }))}
+        />
+      ))}
+
       {results.leftOut.length > 0 && (
-        <details className="wz-out" open={results.noFits}>
-          <summary>{w('results.out', { count: results.leftOut.length })}</summary>
-          <ul>
-            {results.leftOut.map(({ school, reason }) => (
-              <li key={school.slug}>
-                <span className="wz-b is-out" aria-hidden="true">{brandOf(school.slug).initials}</span>
-                <a href={toSchool(school.slug)}>{school.name}</a>
-                <span className="wz-out-why">{words.reason(reason, school)}</span>
-              </li>
-            ))}
-          </ul>
-        </details>
+        <SchoolsWithWhy
+          title={w('results.out', { count: results.leftOut.length })}
+          schools={results.leftOut.map(({ school, reason }) => ({ school, why: words.reason(reason, school) }))}
+          ruledOut
+          open={results.noFits}
+        />
       )}
 
       <p className="wz-fine">{w('results.fine')}</p>
@@ -157,29 +165,112 @@ export function ResultsView({ words, facts, state, headingRef, onList, onChange,
   )
 }
 
-function OpenList({ words, list, state, ordered }: { words: StartWords; list: ResultList; state: RunState; ordered: boolean }) {
+/** Schools that are not on a list, each with the reason. A school ruled out by a must-have
+ *  has its badge struck through; one that fits does not. */
+function SchoolsWithWhy({ title, schools, ruledOut = false, open }: {
+  title: string
+  schools: { school: SchoolFacts; why: string }[]
+  ruledOut?: boolean
+  open?: boolean
+}) {
+  return (
+    <details className="wz-out" open={open}>
+      <summary>{title}</summary>
+      <ul>
+        {schools.map(({ school, why }) => (
+          <li key={school.slug}>
+            <span className={ruledOut ? 'wz-b is-out' : 'wz-b'} aria-hidden="true">{brandOf(school.slug).initials}</span>
+            <a href={toSchool(school.slug)}>{school.name}</a>
+            <span className="wz-out-why">{why}</span>
+          </li>
+        ))}
+      </ul>
+    </details>
+  )
+}
+
+function OpenList({ words, list, state, ordered, onMore }: {
+  words: StartWords
+  list: ResultList
+  state: RunState
+  ordered: boolean
+  onMore: (more: boolean) => void
+}) {
   const { w } = words
   const { grade, area } = state.answers
-  const { id } = list
+  const { id, rows, missing } = list
+  const extra = rows.length - TOP_ROWS
+  const link = compareLink(list)
+  // The Compare button always opens the first TOP_ROWS. A longer list has to say so, and
+  // to say how many of those Compare covers.
+  const top = extra <= 0 ? null : { top: TOP_ROWS, n: link?.n ?? 0 }
+  const some = top !== null && top.n < top.top
   const [title, how, compare] =
     id === 'overall'
-      ? [w('list.overall.title'), w('list.overall.how'), w('list.overall.compare')]
+      ? [
+          w('list.overall.title'),
+          w('list.overall.how'),
+          top ? w(some ? 'list.overall.compareSome' : 'list.overall.compareTop', top) : w('list.overall.compare'),
+        ]
       : id === 'tuition'
-        ? [w('list.tuition.title'), w(`list.tuition.how.${grade ?? 'any'}`), w('list.tuition.compare')]
+        ? [
+            w('list.tuition.title'),
+            w(`list.tuition.how.${grade ?? 'any'}`),
+            top ? w('list.tuition.compareTop', top) : w('list.tuition.compare'),
+          ]
         : id === 'near'
           ? [w('list.near.title'), w(ordered ? 'list.near.howFit' : 'list.near.howName', { area: w(`q.area.opt.${area}`) }), '']
-          : [w(`topic.${id satisfies TopicId}.list`), w(id === 'aftercare' && !grade ? 'topic.aftercare.howAny' : `topic.${id}.how`), w('list.compareTopic')]
-  const href = compareHref(list)
+          : [
+              w(`topic.${id satisfies TopicId}.list`),
+              w(id === 'aftercare' && !grade ? 'topic.aftercare.howAny' : `topic.${id}.how`),
+              top ? w(some ? 'list.compareTopicSome' : 'list.compareTopicTop', top) : w('list.compareTopic'),
+            ]
+
+  // Opening the list puts a keyboard or screen-reader user at the first new school. Closing
+  // it keeps them on the button, which has just moved up the page. Neither happens when the
+  // page loads with the list already open.
+  const { more } = state
+  const listRef = useRef<HTMLOListElement>(null)
+  const buttonRef = useRef<HTMLButtonElement>(null)
+  const pressed = useRef(false)
+  useEffect(() => {
+    if (!pressed.current) return
+    pressed.current = false
+    if (more) listRef.current?.querySelectorAll<HTMLElement>('.wz-res-name')[TOP_ROWS]?.focus({ preventScroll: true })
+    else buttonRef.current?.scrollIntoView({ block: 'nearest' })
+  }, [more])
+
   return (
     <>
       <h2 className="wz-list-title">{title}</h2>
       <p className="wz-list-how">{how}</p>
-      <ol className="wz-res-list">
-        {list.rows.map((row, i) => (
+      <ol className="wz-res-list" id="wz-rows" ref={listRef}>
+        {(more ? rows : rows.slice(0, TOP_ROWS)).map((row, i) => (
           <SchoolRow key={row.school.slug} words={words} row={row} place={i + 1} priceLeads={id === 'tuition'} />
         ))}
       </ol>
-      {href && <a className="wz-compare" href={href}>{compare}<Icon name="arrow" /></a>}
+      {extra > 0 && (
+        <button
+          type="button"
+          className="wz-btn wz-more"
+          ref={buttonRef}
+          aria-expanded={more}
+          aria-controls="wz-rows"
+          onClick={() => {
+            pressed.current = true
+            onMore(!more)
+          }}
+        >
+          {more ? w('list.fewer') : w('list.more', { count: extra })}
+        </button>
+      )}
+      {link && <a className="wz-compare" href={link.href}>{compare}<Icon name="arrow" /></a>}
+      {missing.length > 0 && (
+        <SchoolsWithWhy
+          title={w('list.missing', { count: missing.length })}
+          schools={missing.map(({ school, gap }) => ({ school, why: words.gap(gap) }))}
+        />
+      )}
     </>
   )
 }

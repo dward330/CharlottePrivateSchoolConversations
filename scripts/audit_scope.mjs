@@ -629,6 +629,9 @@ export const SITE_PAGES = [
     label: '/start/ (results)',
   },
   { route: `${WZ}thorough&at=results&grade=upper&budget=20000&college=very&stem=very&pipeline=some&list=tuition`, label: '/start/ (lowest tuition list)' },
+  { route: `${WZ}thorough&at=results&grade=lower&area=south&size=medium&classes=very&arts=very&aftercare=yes&bus=yes&aid=yes&more=1`, label: '/start/ (every school shown)' },
+  { route: `${WZ}thorough&at=results&grade=upper&aftercare=yes&list=aftercare`, label: '/start/ (schools not on a topic list)' },
+  { route: `${WZ}thorough&at=results&grade=upper&faith=secular&aftercare=yes`, label: '/start/ (a topic with no list)' },
   { route: `${WZ}quick&at=results&grade=lower&faith=secular&budget=20000&college=very`, label: '/start/ (no school fits)' },
 ]
 /** A site page's address in one language. The query goes before the hash. */

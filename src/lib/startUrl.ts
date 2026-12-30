@@ -31,6 +31,8 @@ export type WizardState =
       order: TopicId[]
       /** The open result list, when it is not the first one. */
       list: ListId | null
+      /** The open list shows every school, not only the first TOP_ROWS. Results only. */
+      more: boolean
     }
 export type RunState = Exclude<WizardState, { at: 'intro' }>
 
@@ -53,6 +55,7 @@ export function encodeStart(state: WizardState): string {
   if (state.skipped.length) parts.push(['skip', state.skipped.join('.')])
   if (state.order.length) parts.push(['order', state.order.join('.')])
   if (state.at === 'results' && state.list) parts.push(['list', state.list])
+  if (state.at === 'results' && state.more) parts.push(['more', '1'])
   return '#' + parts.map(([k, v]) => `${k}=${encodeURIComponent(v)}`).join('&')
 }
 
@@ -89,13 +92,14 @@ export function decodeStart(hash: string): WizardState {
     skipped,
     order,
     list: question === null && list !== null && LISTS.includes(list) ? (list as ListId) : null,
+    more: question === null && params.get('more') === '1',
   }
 }
 
 /* --------------------------------------------------- moving between steps -- */
 
 export function startRun(mode: Mode): RunState {
-  return { at: 'question', mode, question: QUESTIONS[0].id, answers: {}, skipped: [], order: [], list: null }
+  return { at: 'question', mode, question: QUESTIONS[0].id, answers: {}, skipped: [], order: [], list: null, more: false }
 }
 
 export function stepIndex(state: RunState): number {
@@ -107,8 +111,8 @@ export function stepIndex(state: RunState): number {
 export function goTo(state: RunState, index: number): WizardState {
   const asked = questionsFor(state.mode)
   if (index < 0) return INTRO
-  if (index >= asked.length) return { ...state, at: 'results', question: null, list: null }
-  return { ...state, at: 'question', question: asked[index].id, list: null }
+  if (index >= asked.length) return { ...state, at: 'results', question: null, list: null, more: false }
+  return { ...state, at: 'question', question: asked[index].id, list: null, more: false }
 }
 
 export function answerQuestion(state: RunState, id: QuestionId, value: string): WizardState {

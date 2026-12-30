@@ -27,7 +27,8 @@
  *   - a language switch through the real language picker adds 0;
  *   - the Start Here wizard (/start/): a load logs /start/, starting logs
  *     /start/quick/, finishing logs /start/quick/finished/, and nothing else adds
- *     a view: not an answer, a skip, Back, a tab, a reorder or a second finish;
+ *     a view: not an answer, a skip, Back, a tab, a reorder, "Show more" or a second
+ *     finish; Back from a school past the fifth finds its list still open;
  *   - no payload ever holds a wizard answer.
  *
  * First it asserts `'navigation' in window`: without the Navigation API the
@@ -287,10 +288,10 @@ function expect(label, got, want, s) {
 {
   const s = await session()
   const { page } = s
-  const step = async (label, want, act) => {
+  const step = async (label, want, act, on = s) => {
     await act()
-    await page.waitForTimeout(QUIET)
-    const got = s.views().join(' ')
+    await on.page.waitForTimeout(QUIET)
+    const got = on.views().join(' ')
     const all = want.join(' ')
     lines.push(`${got === all ? '✓' : '✗'} wizard: ${label}: ${got}`)
     if (got !== all) failures.push(`wizard: ${label}: views are "${got}", expected "${all}"`)
@@ -346,6 +347,25 @@ function expect(label, got, want, s) {
   if (!ok) failures.push(`wizard: a shared results link logged "${t.views().join(' ')}", expected one /start/ and the results on screen`)
   if (t.bodies.some((b) => /grade=|budget=|mode=quick|#v=1/.test(b))) failures.push('wizard: a shared link put an answer in a beacon payload')
   await t.ctx.close()
+
+  /* "Show more" needs answers that more than five schools fit; the run above leaves fewer. */
+  const m = await session()
+  await m.page.goto(`${BASE}/start/#v=1&mode=quick&at=results&grade=lower&classes=very`, { waitUntil: 'domcontentloaded' })
+  await settle(m)
+  const rows = () => m.page.locator('.wz-res').count()
+  await step('Show more', ['/start/'], () => m.page.locator('.wz-more').click(), m)
+  const opened = await rows()
+  if (opened <= 5) failures.push(`wizard: "Show more" left ${opened} schools on the list`)
+  const sixth = m.page.locator('.wz-res-name').nth(5)
+  const far = await sixth.getAttribute('href')
+  await step('open the sixth school, then Back', ['/start/', far, '/start/'], async () => {
+    await sixth.click()
+    await m.page.waitForTimeout(QUIET)
+    await m.page.goBack()
+  }, m)
+  if ((await rows()) !== opened) failures.push(`wizard: Back from the sixth school found ${await rows()} schools on the list, expected ${opened}`)
+  if (m.bodies.some((b) => /grade=|mode=quick|#v=1/.test(b))) failures.push('wizard: "Show more" put an answer in a beacon payload')
+  await m.ctx.close()
 }
 
 await browser.close()

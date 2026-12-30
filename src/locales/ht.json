@@ -1614,6 +1614,7 @@
       "change": "Chanje repons mwen yo",
       "noRatings": "Ou sote kesyon sou sa ki pi enpòtan pou ou yo, kidonk nou pa ka mete lekòl yo an lòd dapre jan yo koresponn ak ou. Men sa nou ka montre w ak repons ou bay yo.",
       "fine": "Lis sa yo se yon kote pou w kòmanse. Yo pa yon klasman ki di ki lekòl ki pi bon. Yo sèvi sèlman ak sa chak lekòl pibliye ak sa nou fè rechèch sou li jiskaprezan, kidonk lè yon chif manke, nou montre l kòm yon mank. Ouvri yon lekòl pou w li tout rechèch nou sou li.",
+      "noList": "{{topic}}: pa gen lis, paske nou pa t kapab mete okenn lekòl ki ranpli kondisyon obligatwa ou yo ladan l",
       "out_one": "{{count}} lekòl pa nan lis la akòz kondisyon obligatwa ou yo",
       "out_other": "{{count}} lekòl pa nan lis la akòz kondisyon obligatwa ou yo"
     },
@@ -1622,12 +1623,15 @@
         "tab": "Koresponn pi byen",
         "title": "Lekòl ki koresponn pi byen an jeneral",
         "how": "An lòd dapre jan chak lekòl koresponn ak tout sa ou evalye. Pi gwo priyorite ou yo konte plis.",
-        "compare": "Konpare lekòl sa yo kòtakòt"
+        "compare": "Konpare lekòl sa yo kòtakòt",
+        "compareTop": "Konpare premye {{top}} lekòl yo kòtakòt",
+        "compareSome": "Konpare {{n}} nan premye {{top}} lekòl yo kòtakòt"
       },
       "tuition": {
         "tab": "Frè eskolè ki pi ba",
         "title": "Frè eskolè ki pi ba",
         "compare": "Konpare frè eskolè yo kòtakòt",
+        "compareTop": "Konpare frè eskolè nan premye {{top}} lekòl yo",
         "how": {
           "tk": "An lòd dapre frè eskolè lekòl la bay pou ane anvan kindergarten an, anvan nenpòt èd finansye.",
           "lower": "An lòd dapre frè eskolè lekòl la bay pou Lower School, anvan nenpòt èd finansye. Klas pou timoun ki pi piti yo souvan koute mwens. Gen lekòl ki mande pri Middle School yo depi klas 5.",
@@ -1642,7 +1646,14 @@
         "howFit": "Lekòl nan {{area}} ki ranpli kondisyon obligatwa ou yo. Sa ki koresponn pi byen yo an premye.",
         "howName": "Lekòl nan {{area}} ki ranpli kondisyon obligatwa ou yo, nan lòd alfabetik."
       },
-      "compareTopic": "Konpare lekòl sa yo sou sijè sa a"
+      "compareTopic": "Konpare lekòl sa yo sou sijè sa a",
+      "compareTopicTop": "Konpare premye {{top}} lekòl yo sou sijè sa a",
+      "compareTopicSome": "Konpare {{n}} nan premye {{top}} lekòl yo sou sijè sa a",
+      "more_one": "Montre {{count}} lòt lekòl",
+      "more_other": "Montre {{count}} lòt lekòl",
+      "fewer": "Montre mwens lekòl",
+      "missing_one": "{{count}} lekòl ki ranpli kondisyon obligatwa ou yo pa nan lis sa a",
+      "missing_other": "{{count}} lekòl ki ranpli kondisyon obligatwa ou yo pa nan lis sa a"
     },
     "none": {
       "title": "Pa gen lekòl ki ranpli tout kondisyon obligatwa ou yo",

@@ -1,5 +1,7 @@
-// The Start Here wizard's matching: answers plus facts in, short lists out (plan
-// `startherewizard`; the approved rules are section 3 of the design page).
+// The Start Here wizard's matching: answers plus facts in, ordered lists out (plan
+// `startherewizard`; the approved rules are section 3 of the design page). A list holds
+// every school it can place, and names the ones that fit but that it cannot; the page
+// shows the first TOP_ROWS and opens the rest on request (plan `startshowmore`).
 //
 // PURE. No text: every reason, gap and note is a code with its values, which
 // src/components/start/ turns into words, so the same result reads in any language.
@@ -12,7 +14,7 @@
 //   Area adds weight 2 and size 1.5. They move schools up and never leave one out.
 
 import {
-  MAX_LISTS, MAX_ROWS, MAX_TOPIC_LISTS, RANK_DONE, SCALES, SIZE_LIMITS, questionsFor,
+  MAX_LISTS, MAX_TOPIC_LISTS, RANK_DONE, SCALES, SIZE_LIMITS, questionsFor,
   type CategoryId, type Mode, type QuestionId, type TopicId,
 } from '../data/startWizard.ts'
 import type { CourseCount, Quantity, Range, SchoolFacts, WizardFacts } from './startFacts.ts'
@@ -90,10 +92,20 @@ export type Row = {
 }
 
 export type ListId = 'overall' | 'tuition' | 'near' | TopicId
-export type ResultList = { id: ListId; cat: CategoryId; rows: Row[] }
+/** Schools that fit but that a topic cannot place, by name, and why. */
+export type Missing = { school: SchoolFacts; gap: Gap }[]
+export type ResultList = {
+  id: ListId
+  cat: CategoryId
+  rows: Row[]
+  /** Empty on every list that is not a topic's. */
+  missing: Missing
+}
 
 export type Results = {
   lists: ResultList[]
+  /** Topics that would have a list of their own, but that can place no school that fits. */
+  noList: { topic: TopicId; missing: Missing }[]
   fits: SchoolFacts[]
   leftOut: { school: SchoolFacts; reason: LeftOutReason }[]
   /** Schools fit, but nothing was rated, so there is no order of fit to show. */
@@ -406,25 +418,33 @@ export function matchSchools(facts: WizardFacts, input: MatchInput): Results {
   }
 
   const lists: ResultList[] = []
-  const add = (id: ListId, cat: CategoryId, rows: Row[]) => {
-    if (rows.length && lists.length < MAX_LISTS) lists.push({ id, cat, rows: rows.slice(0, MAX_ROWS) })
+  const add = (id: ListId, cat: CategoryId, rows: Row[], missing: Missing = []) => {
+    if (rows.length && lists.length < MAX_LISTS) lists.push({ id, cat, rows, missing })
   }
 
   if (hasFit) add('overall', 'rank', [...fits].sort(byFit).map(fitRow))
 
+  const noList: Results['noList'] = []
   for (const topic of rated.slice(0, MAX_TOPIC_LISTS)) {
     const result = new Map(fits.map((s) => [s.slug, scoreTopic(topic.id, s, facts, band)]))
     const score = (s: SchoolFacts) => result.get(s.slug)!.score
+    const placed = (s: SchoolFacts) => score(s) != null && !result.get(s.slug)!.nothing
+    const missing = fits
+      .filter((s) => !placed(s))
+      .sort((a, b) => (a.name < b.name ? -1 : 1))
+      .map((school) => ({ school, gap: result.get(school.slug)!.gap! }))
+    if (fits.length > 0 && missing.length === fits.length) noList.push({ topic: topic.id, missing })
     add(
       topic.id,
       topic.cat,
       fits
-        .filter((s) => score(s) != null && !result.get(s.slug)!.nothing)
+        .filter(placed)
         .sort((a, b) => score(b)! - score(a)! || byFit(a, b))
         .map((s) => {
           const { facts: [headline, ...rest], gap } = result.get(s.slug)!
           return row(s, { headline, facts: rest, gap })
         }),
+      missing,
     )
   }
 
@@ -448,6 +468,7 @@ export function matchSchools(facts: WizardFacts, input: MatchInput): Results {
 
   return {
     lists,
+    noList,
     fits,
     leftOut,
     noRatings: fits.length > 0 && !hasFit,

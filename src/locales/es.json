@@ -1628,6 +1628,7 @@
       "change": "Cambiar mis respuestas",
       "noRatings": "Omitió las preguntas sobre lo que más le importa, así que no podemos ordenar las escuelas según cuánto coinciden con usted. Esto es lo que podemos mostrarle con las respuestas que dio.",
       "fine": "Estas listas son un punto de partida. No son una clasificación de las mejores escuelas. Solo usan lo que publica cada escuela y lo que hemos investigado hasta ahora, así que, si falta un dato, lo indicamos. Abra una escuela para leer toda nuestra investigación sobre ella.",
+      "noList": "{{topic}}: sin lista, porque no se pudo incluir ninguna escuela que cumpla sus requisitos imprescindibles",
       "out_one": "{{count}} escuela quedó fuera por sus requisitos imprescindibles",
       "out_many": "{{count}} escuelas quedaron fuera por sus requisitos imprescindibles",
       "out_other": "{{count}} escuelas quedaron fuera por sus requisitos imprescindibles"
@@ -1637,12 +1638,15 @@
         "tab": "Mejor coincidencia general",
         "title": "Mejor coincidencia general",
         "how": "En orden según cuánto coincide cada escuela con todo lo que usted valoró. Sus prioridades principales son las que más cuentan.",
-        "compare": "Comparar estas escuelas lado a lado"
+        "compare": "Comparar estas escuelas lado a lado",
+        "compareTop": "Comparar las {{top}} primeras escuelas lado a lado",
+        "compareSome": "Comparar {{n}} de las {{top}} primeras escuelas lado a lado"
       },
       "tuition": {
         "tab": "Matrícula más baja",
         "title": "Matrícula más baja",
         "compare": "Comparar la matrícula lado a lado",
+        "compareTop": "Comparar la matrícula de las {{top}} primeras escuelas",
         "how": {
           "tk": "En orden según la matrícula publicada para el año anterior al kindergarten, antes de cualquier ayuda financiera.",
           "lower": "En orden según la matrícula publicada de Lower School, antes de cualquier ayuda financiera. Los primeros grados suelen costar menos. Algunas escuelas cobran el precio de Middle School desde el grado 5.",
@@ -1657,7 +1661,16 @@
         "howFit": "Escuelas de su zona que cumplen sus requisitos imprescindibles, empezando por las que más coinciden. Zona: {{area}}.",
         "howName": "Escuelas de su zona que cumplen sus requisitos imprescindibles, en orden alfabético. Zona: {{area}}."
       },
-      "compareTopic": "Comparar estas escuelas en este tema"
+      "compareTopic": "Comparar estas escuelas en este tema",
+      "compareTopicTop": "Comparar las {{top}} primeras escuelas en este tema",
+      "compareTopicSome": "Comparar {{n}} de las {{top}} primeras escuelas en este tema",
+      "more_one": "Mostrar {{count}} escuela más",
+      "more_many": "Mostrar {{count}} escuelas más",
+      "more_other": "Mostrar {{count}} escuelas más",
+      "fewer": "Mostrar menos",
+      "missing_one": "{{count}} escuela que cumple sus requisitos imprescindibles no está en esta lista",
+      "missing_many": "{{count}} escuelas que cumplen sus requisitos imprescindibles no están en esta lista",
+      "missing_other": "{{count}} escuelas que cumplen sus requisitos imprescindibles no están en esta lista"
     },
     "none": {
       "title": "Ninguna escuela cumple todos sus requisitos imprescindibles",

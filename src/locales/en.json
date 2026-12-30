@@ -1613,6 +1613,7 @@
       "change": "Change my answers",
       "noRatings": "You skipped the questions about what matters most to you, so we cannot order schools by fit. Here is what we can show from the answers you gave.",
       "fine": "These lists are a place to start. They are not a ranking of which school is best. They use only what each school publishes and what we have researched so far, so a missing figure is shown as a gap. Open a school to read all of our research on it.",
+      "noList": "{{topic}}: no list, because no school that fits your must-haves could be placed on it",
       "out_one": "{{count}} school was left out by your must-haves",
       "out_other": "{{count}} schools were left out by your must-haves"
     },
@@ -1621,12 +1622,15 @@
         "tab": "Best overall fit",
         "title": "Best overall fit",
         "how": "Ordered by how well each school matches everything you rated. Your top priorities count the most.",
-        "compare": "Compare these schools side by side"
+        "compare": "Compare these schools side by side",
+        "compareTop": "Compare the top {{top}} side by side",
+        "compareSome": "Compare {{n}} of the top {{top}} side by side"
       },
       "tuition": {
         "tab": "Lowest tuition",
         "title": "Lowest tuition",
         "compare": "Compare tuition side by side",
+        "compareTop": "Compare tuition at the first {{top}} schools",
         "how": {
           "tk": "Ordered by listed tuition for the year before kindergarten, before any financial aid.",
           "lower": "Ordered by listed Lower School tuition, before any financial aid. The youngest grades often cost less. Some schools charge their Middle School price from grade 5.",
@@ -1641,7 +1645,14 @@
         "howFit": "Schools in {{area}} that fit your must-haves, best fit first.",
         "howName": "Schools in {{area}} that fit your must-haves, in name order."
       },
-      "compareTopic": "Compare these schools on this topic"
+      "compareTopic": "Compare these schools on this topic",
+      "compareTopicTop": "Compare the top {{top}} on this topic",
+      "compareTopicSome": "Compare {{n}} of the top {{top}} on this topic",
+      "more_one": "Show {{count}} more school",
+      "more_other": "Show {{count}} more schools",
+      "fewer": "Show fewer",
+      "missing_one": "{{count}} school that fits your must-haves is not on this list",
+      "missing_other": "{{count}} schools that fit your must-haves are not on this list"
     },
     "none": {
       "title": "No school fits all of your must-haves",
