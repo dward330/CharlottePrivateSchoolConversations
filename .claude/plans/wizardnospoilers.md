@@ -130,3 +130,26 @@ No skill or command changes, so `SKILLS.md` and the Skills Guide stay as they ar
 ## Open questions
 
 None.
+
+## Implementation notes
+
+Built as planned on 2026-12-30, with one change of wording. Step 6 gives the rule as "nothing that changes with
+the answers so far". `CLAUDE.md` says "nothing else that changes with the answers so far, except the parent's own
+answers shown back to them", because the chosen tile, the progress bar and the ordering step do show the parent's
+own answers, as the Goal allows.
+
+Verification: `tsc -b` and `npm run build` pass, the two greps are clean, `audit:mobile -- --site-only` and
+`audit:pageviews` pass, and a real Chrome walk-through in English and Arabic at 1280 and 390px found nothing below
+the answer card on any Quick question, the size question, the ordering step or after "Change my answers". The
+left-out badges on the results page look as they did.
+
+`design-sync.md` also says now that each wizard page has its own `--refs` caption, which "the same flags" had hidden.
+
+### Adversarial review 2026-12-30
+
+- **Pass 1** (at `99a670b4`): 1 found, 1 confirmed, 0 rejected, 1 fixed, 0 declined.
+  - #1, minor: the new `CLAUDE.md` rule had no exception for the parent's own answers. Fixed.
+- **Pass 2** (on the pass-1 fix): 1 found, 0 confirmed, 1 rejected.
+  - #1, minor: the plan did not yet record the changed wording. Rejected: this section is where it is recorded, and
+    it is written after the last pass.
+- **Pass 3**: skipped, because pass 2 led to no fix.
