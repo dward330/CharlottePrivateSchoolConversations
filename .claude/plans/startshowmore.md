@@ -1,11 +1,11 @@
 ---
 name: startshowmore
 title: Start Here wizard — show every school that fits, not only the first five
-status: in-progress
+status: implemented
 phases: 2
 created: 2026-12-30
 branch: feat/startshowmore
-prs: []
+prs: [683]
 ---
 
 # Start Here wizard — show every school that fits, not only the first five
