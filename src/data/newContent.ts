@@ -107,7 +107,7 @@ export const NEW_CONTENT: readonly NewContentEntry[] = [
   { kind: 'card', school: 'southlake-christian', area: 'sports', card: 'cup', addedOn: '2026-12-27' }, // plan southlakecup; date set at merge
 
   // Pages of their own
-  { kind: 'page', page: 'start', addedOn: '2026-12-29' }, // plan startherewizard; set to the merge date
+  { kind: 'page', page: 'start', addedOn: '2026-12-30' }, // plan startherewizard; set to the merge date
 
   // New schools
   { kind: 'school', school: 'southlake-christian', addedOn: '2026-12-27' }, // plan add-southlake-christian; date set at merge
