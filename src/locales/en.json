@@ -1563,7 +1563,7 @@
         "how": "Ordered by how many of the colleges below are on each school’s acceptance list, not by how many students got in. Ivy League colleges count the most, then the rest of the 17 “Ivy Plus” colleges, then the top 75 national universities. The top 75 liberal arts colleges and the 68 Power 4 universities count a little less. The top 75 lists come from the U.S. News rankings. “Ivy Plus” is the eight Ivy League schools and nine others, such as Stanford, MIT and Duke. Power 4 means the four biggest college sports conferences. Some lists cover more years than others, so they can show more colleges. A school that lists only where its graduates enrolled will show fewer."
       },
       "ncPublic": {
-        "short": "NC public universities",
+        "short": "Top NC public universities",
         "list": "Best admit rates at the top NC public universities",
         "lead": "Ordered by our adjusted admit rate for six NC public universities, Fall {{from}} to {{to}}.",
         "how": "We start with the share of applications from each school’s students that were accepted. Some of these universities are much harder to get into than others, and each school’s students apply to a different mix of them. So we use one fixed mix of the six for every school, based on where students from all our schools apply. That way, a school does not rank higher just because its students applied to the easier ones. We also move each school’s rates toward the average. The fewer the applications, the more they move.",
@@ -1789,7 +1789,7 @@
       "departments_other": "{{num}} departments",
       "ncAdjusted": "About {{percent}} admitted, after our adjustment",
       "ncPooled": "All six together: {{percent}} ({{accepted}} of {{applied}} applications)",
-      "ncBrief": "NC public universities: {{percent}} admitted ({{accepted}} of {{applied}} applications)",
+      "ncBrief": "Top NC public universities: {{percent}} admitted ({{accepted}} of {{applied}} applications)",
       "ncCampus": "{{name}}: {{percent}} ({{accepted}} of {{applied}})",
       "advancedOne": "Offers {{n}} {{type}} courses",
       "advancedTwo": "Offers {{n1}} {{type1}} and {{n2}} {{type2}} courses",

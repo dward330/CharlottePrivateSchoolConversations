@@ -306,7 +306,7 @@ the existing `UNC System Admissions` records.
    | `gap.endsAt8.courses` | Ends at grade 8, so no high school courses |
    | `q.ncPublic.title` | How important is getting into North Carolina’s top public universities? |
    | `q.ncPublic.help` | UNC-Chapel Hill, NC State, UNC Charlotte, East Carolina, UNC Wilmington and UNC Greensboro. Based on state records of who applied and who got in. |
-   | `topic.ncPublic.short` | NC public universities |
+   | `topic.ncPublic.short` | Top NC public universities |
    | `topic.ncPublic.list` | Best admit rates at the top NC public universities |
    | `list.howLabel` (bold, before the explanation on every ranked list; added at the user’s English review) | How we rank this list: |
    | `topic.ncPublic.lead` (before the `how` text; added at the user’s English review) | Ordered by our adjusted admit rate for six NC public universities, Fall {{from}} to {{to}}. |
@@ -462,7 +462,7 @@ Interface text only: no overlay work.
 
 - **One key the plan does not list: `fact.ncBrief`.** On a list that is not about NC universities (Best overall
   fit), the first fact stands alone. "About 62% admitted, after our adjustment" and "All six together" say nothing
-  there about which universities, so that list shows "NC public universities: 62% admitted (497 of 804
+  there about which universities, so that list shows "Top NC public universities: 62% admitted (497 of 804
   applications)". Phase 2 translates it with the rest.
 - **Subjects added to the Upper list** because two or more schools teach them: discrete math, microbiology,
   medicine or health sciences, African American studies, Latin American studies, and music history or
