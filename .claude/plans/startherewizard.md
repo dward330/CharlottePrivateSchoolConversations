@@ -416,6 +416,10 @@ Phase 1 was built on 2026-12-29. What differs from the steps above:
 - **The banner's NEW tab hangs under the colored stripe** and does not straddle the top edge.
   The tab is white, and on the light page a white tab outside the banner would not be seen. It
   was drawn in the design file after the CSS was written, not before.
+- **The banner has a BETA tab beside NEW** (user, 2026-12-29, at the English review), in the same
+  style. NEW leaves after 30 days. BETA has no end date: it stays until the user asks for it to
+  come off. It is `home.startBeta`, so Phase 2 translates it or keeps it, per locale. It was added
+  after review pass 4, so no review pass has read it.
 - **"Faith-based: Baptist"** is the wording on a school row, not "Faith-based (Baptist)". It
   avoids brackets inside brackets for "Presbyterian (PCA)".
 - **The ordering rows are tighter at 560px and below**, so each row fits a phone.
@@ -440,7 +444,7 @@ Phase 1 was built on 2026-12-29. What differs from the steps above:
 | 3, the pass-2 fixes | 1 | 1 | 0 | 1 | 0 |
 | 4, the pass-3 fix | 0 | 0 | 0 | 0 | 0 |
 
-Nothing is open, and every fix was reviewed.
+Nothing is open, and every fix was reviewed. The BETA tab came after pass 4 and was not reviewed.
 
 Pass 1, all fixed:
 

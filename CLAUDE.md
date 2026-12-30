@@ -1660,7 +1660,8 @@ Each was set after a real defect.
   `addedOn`, the UTC date of the merge on `main`; each flag shows for `NEW_FLAG_DAYS = 30`
   (`src/lib/newContent.ts`) and is gone from 00:00 UTC on day 31, decided in the browser
   with no redeploy. The prerender and the design capture set `__cscHideNewFlags`, so no
-  static page or design file carries one. **When a plan adds a school, an area for a
+  static page or design file carries one. The Start Here banner also has a BETA tab, which has no end
+  date and stays until the user asks for it to come off (user, 2026-12-29). **When a plan adds a school, an area for a
   school, a card to an area the school already has, or a Compare cell, it adds the entry
   in the same PR.** `npm run check:newcontent` (in the build) validates entries and
   suggests missing school, area and Compare-cell entries (never a card entry); `npm run audit:newcontent` checks day 1 / day 31 in a browser.
