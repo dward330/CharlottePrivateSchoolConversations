@@ -211,9 +211,6 @@ function OpenList({ words, facts, list, state, ordered, onMore }: {
   const topicHow = (topic: TopicId) => {
     if (topic === 'aftercare' && !grade) return w('topic.aftercare.howAny')
     if (topic === 'courses') return w(`topic.courses.how.${courseLevel(grade)}`)
-    if (topic === 'ncPublic' && facts.ncPublic) {
-      return w('topic.ncPublic.how', { from: String(facts.ncPublic.from), to: String(facts.ncPublic.to) })
-    }
     return w(`topic.${topic}.how`)
   }
   const [title, how, compare] =
@@ -255,6 +252,9 @@ function OpenList({ words, facts, list, state, ordered, onMore }: {
     <>
       <h2 className="wz-list-title">{title}</h2>
       <p className="wz-list-how">
+        {id === 'ncPublic' && facts.ncPublic && (
+          <><strong>{w('topic.ncPublic.lead', { from: String(facts.ncPublic.from), to: String(facts.ncPublic.to) })}</strong> </>
+        )}
         {how}
         {id === 'ncPublic' && <> <strong>{w('topic.ncPublic.note')}</strong></>}
       </p>

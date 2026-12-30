@@ -1559,13 +1559,14 @@
       },
       "college": {
         "short": "Top-ranked colleges",
-        "list": "Strongest college results",
+        "list": "How we rank this list - Strongest college results",
         "how": "Ordered by the colleges on each school’s acceptance list. Ivy League colleges count the most, then the rest of the 17 “Ivy Plus” colleges, then the top 75 national universities. The top 75 liberal arts colleges and the 68 Power 4 universities count a little less. The top 75 lists come from the U.S. News rankings. “Ivy Plus” is the eight Ivy League schools and nine others, such as Stanford, MIT and Duke. Power 4 means the four biggest college sports conferences. A school that lists only where its graduates enrolled will show fewer colleges."
       },
       "ncPublic": {
         "short": "NC public universities",
-        "list": "Best admit rates at NC public universities",
-        "how": "Ordered by our adjusted admit rate for six NC public universities, Fall {{from}} to {{to}}. We start with the share of applications from each school’s students that were accepted. Some of these universities are much harder to get into than others, and each school’s students apply to a different mix of them. So we use one fixed mix of the six for every school, based on where students from all our schools apply. That way, a school does not rank higher just because its students applied to the easier ones. When a school’s students sent few applications, we also move its rate toward the average.",
+        "list": "How we rank this list - Best admit rates at NC public universities",
+        "lead": "Ordered by our adjusted admit rate for six NC public universities, Fall {{from}} to {{to}}.",
+        "how": "We start with the share of applications from each school’s students that were accepted. Some of these universities are much harder to get into than others, and each school’s students apply to a different mix of them. So we use one fixed mix of the six for every school, based on where students from all our schools apply. That way, a school does not rank higher just because its students applied to the easier ones. When a school’s students sent few applications, we also move its rate toward the average.",
         "note": "These are not the universities’ overall admit rates."
       },
       "advanced": {
