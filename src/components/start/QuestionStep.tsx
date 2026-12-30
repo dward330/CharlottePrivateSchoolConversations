@@ -1,8 +1,7 @@
 import type { RefObject } from 'react'
 import { RANK_DONE, questionsFor, type Question, type TopicId } from '../../data/startWizard.ts'
-import { brandOf } from '../../lib/manifest.ts'
 import type { WizardFacts } from '../../lib/startFacts.ts'
-import { mustHaves, ratedTopics } from '../../lib/startMatch.ts'
+import { ratedTopics } from '../../lib/startMatch.ts'
 import { stepIndex, type RunState } from '../../lib/startUrl.ts'
 import { answerTiles, helpText } from './answers.ts'
 import { Icon } from './icons.tsx'
@@ -22,7 +21,10 @@ type Props = {
   onOrder: (order: TopicId[]) => void
 }
 
-/** One question: progress, the answers, and the schools still in the running. */
+/**
+ * One question: the progress and the answers. It shows nothing about the results: a hint here would
+ * spoil them, and let a parent change answers to get a school they already have in mind.
+ */
 export function QuestionStep(props: Props) {
   const { words, facts, state, question: q, headingRef, onAnswer, onSkip, onBack, onRestart, onOrder } = props
   const { w } = words
@@ -101,42 +103,6 @@ export function QuestionStep(props: Props) {
           </div>
         </div>
       </section>
-
-      <Running words={words} facts={facts} state={state} />
-    </div>
-  )
-}
-
-/** Every school's badge, crossed out once a must-have leaves it out. */
-function Running({ words, facts, state }: Pick<Props, 'words' | 'facts' | 'state'>) {
-  const { w } = words
-  const { grade, faith, budget } = state.answers
-  const narrowed = grade !== undefined || (faith ?? 'any') !== 'any' || (budget ?? 'any') !== 'any'
-  const schools = facts.schools.map((s) => ({ s, out: mustHaves(s, state.answers).out }))
-  const total = schools.length
-  return (
-    <div className="wz-running">
-      <span className="wz-running-text" role="status">
-        {narrowed
-          ? w('running.some', { fit: schools.filter((x) => !x.out).length, total })
-          : w('running.all', { count: total })}
-      </span>
-      {/* The badges repeat the sentence beside them. The results name every school left out, and why. */}
-      <div className="wz-strip" aria-hidden="true">
-        {schools.map(({ s, out }) => {
-          const { color, initials } = brandOf(s.slug)
-          return (
-            <span
-              key={s.slug}
-              className={out ? 'wz-b is-out' : 'wz-b'}
-              style={out ? undefined : { background: color }}
-              title={out ? w('running.badgeOut', { school: s.name, reason: words.reason(out, s) }) : s.name}
-            >
-              {initials}
-            </span>
-          )
-        })}
-      </div>
     </div>
   )
 }

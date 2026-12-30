@@ -329,7 +329,7 @@ export function priceFor(s: SchoolFacts, band: Band | null): Price | null {
 }
 
 /** Whether a school fits the must-haves: the reason it does not, or a note on how it does. */
-export function mustHaves(s: SchoolFacts, answers: Answers): { out: LeftOutReason | null; note: FitNote | null } {
+function mustHaves(s: SchoolFacts, answers: Answers): { out: LeftOutReason | null; note: FitNote | null } {
   const out = (reason: LeftOutReason) => ({ out: reason, note: null })
   const band = bandOf(answers)
   if (band === 'upper' && !s.hasHighSchool) return out({ code: 'endsAt8' })

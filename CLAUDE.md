@@ -566,7 +566,7 @@ share the aid figure is and whether aid starts at kindergarten, and what a colle
 five such limits dropped). A new school owes it the facts listed under *Start Here wizard* in
 `DATA-SCHEMA.md`.
 
-Seven rules travel with it. **Answers live only in the URL hash**: never in the query string, storage,
+Eight rules travel with it. **Answers live only in the URL hash**: never in the query string, storage,
 analytics or a server, because the page promises "We do not save your answers". **Grade, faith and
 tuition limit are must-haves**; everything else, area included, only moves a school up or down.
 **Fit is a word and a five-step meter, never a percent.** **A fact we do not hold scores nothing and
@@ -576,7 +576,9 @@ a school left with nothing to judge has no fit and goes last). **Every school le
 reason.** **It never calls a school best**: the lists are a place to start, and the closing note says
 so. **A price rule never hides a cheaper way in**: a school whose kindergarten, half-day or
 Catholic-parish price fits the limit stays on the list with a note, and so does one whose grade 5 price
-does not.
+does not. **No question screen hints at the results** (user, 2026-12-30, plan `wizardnospoilers`): no count
+of schools that still fit, no badges, and nothing else that changes with the answers so far, except the
+parent's own answers shown back to them. A count over the whole roster is fine.
 
 **A list shows its first five schools (`TOP_ROWS`) and opens to every school that fits**
 (user, 2026-12-30, plan `startshowmore`): "Show N more schools" opens the rest in place, the tab
