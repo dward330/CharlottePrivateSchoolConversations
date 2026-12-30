@@ -13,7 +13,8 @@
 //   are levels, never subjects.
 //   A unit inside a course is not a subject: genetics inside Biology, the band instruments
 //   in Covenant Day's Lower School Music or the jazz and tap in Hickory Grove's Musical
-//   Theatre do not count.
+//   Theatre do not count, nor do the ceramics in a general studio course or the health in a
+//   PE course whose title does not name it.
 //   One row may show several subjects (an electives row, a "Design Lab"). In Lower and
 //   Middle School a STEM or STEAM lab or class counts as engineering.
 //   A course the school marks as not offered this year is not evidence (Davidson Day's
@@ -81,7 +82,7 @@ export const NOT_COURSES: Record<string, readonly string[]> = {
   // Digital citizenship, taught alongside advisory.
   'gaston-day': ['LEAD'],
   'southlake-christian': ['Study Hall'],
-  'trinity-episcopal': ['Learning Lab', 'FOCUS Period', 'Koinonia', 'Chapel'],
+  'trinity-episcopal': ['Learning Lab', 'FOCUS Period', 'Koinonia', 'Chapel', 'Social Issues Seminar'],
 }
 
 export type SchoolSubjects = {
@@ -210,7 +211,7 @@ export const COURSE_SUBJECTS: Record<string, SchoolSubjects> = {
       theater: c('Technical Theatre'), dance: c('Dance'), film: c('Film Studies'), journalism: c('Yearbook / Yearbook Honors'),
       computing: c('Computer Science I'), engineering: c('Engineering I'), robotics: c('Robotics'), architecture: c('Architectural Design'),
       business: c('Business I'), personalFinance: c('Personal Finance and Biblical Stewardship'),
-      pe: c('Athletic Conditioning'), health: c('Lifetime Fitness', 'nutrition, mental health'),
+      pe: c('Athletic Conditioning'),
     },
   },
   'charlotte-country-day': {
@@ -249,7 +250,7 @@ export const COURSE_SUBJECTS: Record<string, SchoolSubjects> = {
     lower: {
       english: c('Structured Literacy'), math: c('Mathematics'), science: c('Science'), socialStudies: c('History / Social Studies'),
       spanish: c('Spanish'), music: c('Music'), visualArt: c('Art'), bandOrchestra: c('Band / Strings / Choir'),
-      pe: c('Physical Education'), health: c('Physical Education', 'health education'), engineering: c('STEAM'),
+      pe: c('Physical Education'), engineering: c('STEAM'),
     },
     middle: {
       english: c('English 6'), socialStudies: c('History 8'), math: c('Math 6'), science: c('Science 6'),
@@ -331,7 +332,7 @@ export const COURSE_SUBJECTS: Record<string, SchoolSubjects> = {
       government: c('AP U.S. Government and Politics'), economics: c('AP Microeconomics'), psychology: c('AP Psychology'),
       sociology: c('Anthropology Honors'),
       spanish: c('Spanish I'), french: c('French I'),
-      studioArt: c('Studio I'), art3d: c('Studio I', 'ceramics'), photography: c('Photography I'),
+      studioArt: c('Studio I'), photography: c('Photography I'),
       bandOrchestra: c('Contemporary Ensemble', 'contemporary pop and rock music'), theater: c('Performance Ensemble', 'performing challenging theatre'),
       film: c('Film Studies & Production'), journalism: c('Yearbook Honors'),
       computing: c('AP Computer Science A'), business: c('Honors Social Entrepreneurship'), personalFinance: c('Financial Literacy Honors', 'practical personal finance'),
@@ -352,7 +353,7 @@ export const COURSE_SUBJECTS: Record<string, SchoolSubjects> = {
       worldHistory: c('World History'), usHistory: c('US History'), government: c('Government and Economics'), economics: c('Government and Economics'),
       psychology: c('Psychology'), geography: c('Human Geography'),
       spanish: c('Spanish I, II, III'),
-      studioArt: c('Visual Art I, II, III'), art3d: c('Visual Art I, II, III', 'ceramics'),
+      studioArt: c('Visual Art I, II, III'),
       choir: c('Concert Choir'), bandOrchestra: c('Band'), musicHistory: c('Music Appreciation'), theater: c('Drama'),
       film: c('Cinema Studies'), journalism: c('Yearbook'),
       computing: c('AP Computer Science'), engineering: c('Engineering'), robotics: c('Robotics'), business: c('Intro to Business'),

@@ -207,7 +207,7 @@ the existing `UNC System Admissions` records.
    - **`SUBJECT_AREAS`** puts each Lower and Middle subject in one area: English and speaking; math; science; social
      studies and psychology; religion; languages; visual art; performing arts; PE and health; computing and
      engineering; media; leadership and business. Middle School's areas are counted from it.
-   - **Not subjects**: library, study hall, study skills, advisory, counseling, chapel, service, activity periods.
+   - **Not subjects**: projects and talks (added at review), library, study hall, study skills, advisory, counseling, chapel, service, activity periods.
      List these rows by title in `NOT_COURSES`, which also takes them out of the Middle School course count. Each
      subject counts once however many rows or grades it has. Combine every row of the division, but use Charlotte
      Prep's Lower School division, not its Early School one.
@@ -294,7 +294,7 @@ the existing `UNC System Admissions` records.
    | `topic.courses.short` | Range of courses |
    | `topic.courses.list` | Widest range of courses |
    | `topic.courses.how.lower` | Ordered by how many different subjects each school lists for Lower School, such as Spanish, theater or computing. Schools describe these grades in different ways. |
-   | `topic.courses.how.middle` | Ordered by three things: how many Middle School courses each school lists, how many different subjects they cover, and how many subject areas. Subject areas count the least. Schools describe these grades in different ways, and some list fewer details. |
+   | `topic.courses.how.middle` | Ordered by three things: how many Middle School courses each school lists, how many different subjects they cover, and how many subject areas. Subject areas count the least. One course can cover two subjects. Schools describe these grades in different ways, and some list fewer details. |
    | `topic.courses.how.upper` | Ordered by three things: how many Upper School courses each school lists, how many different subjects they cover, and how many departments. Departments count the least, because each school groups its courses in its own way. Many schools count a course once for each level it is taught at. |
    | `fact.courses.middle_one` / `_other` | {{num}} Middle School course / {{num}} Middle School courses |
    | `fact.courses.upper_one` / `_other` | {{num}} Upper School course / {{num}} Upper School courses |
@@ -465,7 +465,7 @@ Interface text only: no overlay work.
   medicine or health sciences, African American studies, Latin American studies, and music history or
   appreciation.
 - **The recount moved the course lists a little**, as the plan expected. Ages 14 to 18: Providence Day 0.94 is now
-  just ahead of Charlotte Catholic 0.93, and Hickory Grove 0.77 ahead of Country Day 0.75. Ages 11 to 13 keep
+  just ahead of Charlotte Catholic 0.93, and Hickory Grove 0.76 ahead of Country Day 0.75. Ages 11 to 13 keep
   nearly the same order. The college and NC orders match the plan exactly.
 - **`audit:pageviews` ran in its headless mode**, so no window covered the user's browser. It measured real beacon
   posts and passed.
