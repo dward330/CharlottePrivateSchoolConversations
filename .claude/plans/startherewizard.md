@@ -1,7 +1,7 @@
 ---
 name: startherewizard
 title: The "Start Here" wizard, a multiple-choice school finder on its own page, opened from a home page banner
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-29
 branch: feat/startherewizard
@@ -426,10 +426,56 @@ Phase 1 was built on 2026-12-29. What differs from the steps above:
 
 - **`src/data/startDetails.ts` is a second extra file**, added after review pass 1. It types what a
   Compare cell says only in its note: after-school hours for each age group, whose share the aid
-  figure is, whether a college list is of acceptances, a camp list from a past summer, and a bus
-  known only from a fee list. The wizard no longer reads the `latest-pickup` cell.
+  figure is, whether aid starts only at kindergarten, whether a college list is of acceptances, a
+  camp list from a past summer, and a bus known only from a fee list. The wizard no longer reads the `latest-pickup` cell.
 - **A school stays on the list on a half-day price**, with a note, where step 5 used only the
   full-day price (user, at review pass 1).
+
+### Adversarial review 2026-12-29
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|---|---|---|---|---|
+| 1, the whole of Phase 1 | 16 | 16 | 0 | 16 | 0 |
+| 2, the pass-1 fixes | 11 | 11 | 0 | 11 | 0 |
+| 3, the pass-2 fixes | 1 | 1 | 0 | 1 | 0 |
+| 4, the pass-3 fix | 0 | 0 | 0 | 0 | 0 |
+
+Nothing is open, and every fix was reviewed.
+
+Pass 1, all fixed:
+
+1. After-school care ignored the child's age. It now has hours for each age group.
+2. The share on aid said "students" at two schools that publish a share of families.
+3. A tuition limit passed Charlotte Prep, whose grade 5 costs more. It stays in, with a note.
+4. "Lowest tuition" was not the lowest at three schools. It now says full-day, with notes for half-day and parish prices.
+5. A school whose half-day price fits the limit was left out. It stays in, with a note (user).
+6. Camp counts read as separate camps, and Hickory Grove's 2023 list read as current.
+7. Davidson Day's pickup time came from a page saved in 2020.
+8. Every ratio said "teacher". It now uses each school's own word.
+9. Charlotte Catholic's college counts are of graduates who enrolled, and the wizard called them acceptances.
+10. Country Day's Robotics club is now counted (user). The evidence is a 2022 student profile.
+11. "No STEM club found" read as a finding. It is now a gap chip.
+12. Hickory Grove's bus, known from its fee list, was missing.
+13. High schools' club counts cover the Upper School only, and the wizard did not say so.
+14. A comment in `brands.ts` named a key that does not exist.
+15. Some links were less than 44px tall.
+16. `check:wizard` could not catch these errors. It now compares each typed value with its card.
+
+Pass 2, all fixed:
+
+1. The aid share showed for a child too young for kindergarten at Gaston Day and Charlotte Prep, which give no aid at that age.
+2. SouthLake Christian's earlier Friday close was missing.
+3. `check:wizard` passed six wrong care hours or grades. It now reads each age group from the After School card's coverage rows.
+4. Charlotte Catholic's parish price showed only under a tuition limit.
+5. The half-day note did not say it is for children too young for kindergarten.
+6. The Lower School price did not say that some schools charge their Middle School price from grade 5. The check now prints each grade 5 limit crossing.
+7. "Listings" for camps clashed with Compare's own count for Cannon. The word is now "choices".
+8. The line saying schools count clubs and camps in different ways had been dropped.
+9. The college question said every school lists acceptances.
+10. Davidson Day showed "no current hours" for ages 14 to 18, where its care stops at grade 8.
+11. The `/add-school` list of wizard facts left out `busFrom`.
+
+Pass 3, fixed: with no age given, the two schools in pass 2's item 1 showed an aid share beside a preschool price. The line now ends "(none before kindergarten)".
 
 Known, not changed here:
 
