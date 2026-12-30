@@ -536,11 +536,13 @@ the browser, not by another agent.
 - New: `feesIn` in `startDetails.ts` and `list.tuition.fees`, shown when a school whose price includes its fees is on the
   tuition list. `check:wizard` holds it to the Compare note, and holds the years in the trips text to the trip records.
 - A list of five or fewer now uses the "Compare {{n}} of the top {{top}}" wording when Compare covers only some of them.
-- Not changed: the ordering step's "The top row counts the most", which a lower-rated topic at the top can disprove.
+- The ordering step's help (`q.rank.help`) now ends "The higher a row is, the more it counts." It said "The top row counts
+  the most", which a lower-rated topic at the top can disprove.
 
 **The full list of English keys that differ from `main`, for Phase 2.** It replaces the step 8 tables where they
 disagree; the text itself is in `en.json`.
 
+- `q.rank.help`
 - `mode.quick.text`
 - `mode.thorough.go`
 - `mode.thorough.text`
