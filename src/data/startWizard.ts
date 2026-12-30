@@ -112,7 +112,8 @@ export function valuesOf(q: Question): readonly string[] {
 /** Medium runs from `mediumFrom` to `mediumTo` students, both included. */
 export const SIZE_LIMITS = { mediumFrom: 600, mediumTo: 1200 }
 
-export const MAX_ROWS = 5
+/** How many schools a list shows before "Show more", and the most its Compare button opens. */
+export const TOP_ROWS = 5
 export const MAX_LISTS = 6
 /** How many rated topics get a list of their own. */
 export const MAX_TOPIC_LISTS = 3

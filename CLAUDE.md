@@ -574,6 +574,13 @@ so. **A price rule never hides a cheaper way in**: a school whose kindergarten, 
 Catholic-parish price fits the limit stays on the list with a note, and so does one whose grade 5 price
 does not.
 
+**A list shows its first five schools (`TOP_ROWS`) and opens to every school that fits**
+(user, 2026-12-30, plan `startshowmore`): "Show N more schools" opens the rest in place, the tab
+badge counts them all, and the Compare button stays on the first five and says so. **A topic list
+names the schools that fit but that it cannot place, each with its gap wording**, in a closed line
+below. `check:wizard` holds each list plus that line to the schools that fit, and counts a school as
+recommended only when it is in a list's first five.
+
 **It is the one place that pushes history.** Each question is a `quietPushUrl()` entry, so the phone's
 Back goes back one question; everything else still uses `quietReplaceUrl()`. Only a start and a finish
 are counted, as views of made-up addresses such as `/start/quick/` (`countStartStep()`).

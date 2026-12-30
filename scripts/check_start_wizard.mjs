@@ -12,8 +12,11 @@
  *   - Quick asks 10 questions and Thorough 20, both ending with the ordering step;
  *   - every Compare cell the wizard reads can be parsed (a new spelling throws, and
  *     the message names the school and the row);
- *   - every school is on at least one list, in each length, for some set of answers;
- *   - no list has more than 5 schools and no result more than 6 lists;
+ *   - every school is among the first TOP_ROWS of at least one list, in each length, for
+ *     some set of answers (a school shown only after "Show more" does not count);
+ *   - no result has more than 6 lists;
+ *   - every school that fits is on each list or named under it with a gap, never both. Close
+ *     to home is the exception: it holds only the schools in the chosen area;
  *   - every score is from 0 to 1, and no school is both listed and left out;
  *   - every school has a STEM row whose counts equal its record in
  *     source-material/student-clubs/_stem/;
@@ -28,7 +31,7 @@
  *   - the five fill colors clear 4.5:1 against white, read from src/index.css;
  *   - answers survive being written to a link and read back, and a broken link
  *     opens the intro;
- *   - an invented extra school, passed in as facts only, reaches a list.
+ *   - an invented extra school, passed in as facts only, reaches the top of a list.
  *
  * Prints, without failing: how many sports each school offers, and each school whose
  * price crosses a tuition limit inside one grade band.
@@ -425,6 +428,9 @@ function targetedInput(s, mode, topic) {
   }
 }
 
+/** Checks one result, and returns the schools it recommends: those a list shows before
+ *  "Show more". Counting every row would count every school that fits, and then the "every
+ *  school is recommended" tests below could never fail. */
 function checkResult(world, input, label) {
   const r = M.matchSchools(world, input)
   const say = (msg) => fail(`${msg} — ${label}: ${JSON.stringify(input.answers)}`)
@@ -433,10 +439,22 @@ function checkResult(world, input, label) {
   if (r.lists.length > SW.MAX_LISTS || r.lists.length > 6) say(`a result has ${r.lists.length} lists, and the most is 6`)
   if (new Set(r.lists.map((l) => l.id)).size !== r.lists.length) say('a result has the same list twice')
   for (const list of r.lists) {
-    if (list.rows.length > 5) say(`the "${list.id}" list has ${list.rows.length} schools, and the most is 5`)
     if (!list.rows.length) say(`the "${list.id}" list is empty`)
+    for (const row of list.rows.slice(0, SW.TOP_ROWS)) seen.add(row.school.slug)
+    const on = list.rows.map((x) => x.school.slug)
+    const off = list.missing.map((x) => x.school.slug)
+    if (new Set([...on, ...off]).size !== on.length + off.length) say(`the "${list.id}" list has one school twice, or both on it and missing from it`)
+    if (list.id === 'near') {
+      const here = r.fits.filter((s) => s.area === input.answers.area).map((s) => s.slug)
+      if (!same([...on].sort(), here.sort())) say('the "near" list is not the schools that fit in the chosen area')
+    } else if (!same([...on, ...off].sort(), r.fits.map((s) => s.slug).sort())) {
+      say(`the "${list.id}" list and its missing schools are not the schools that fit`)
+    }
+    if (off.length && !SW.TOPICS.includes(list.id)) say(`the "${list.id}" list leaves out ${off.join(', ')}`)
+    for (const { school, gap } of list.missing) {
+      if (gap?.topic !== list.id || !gap.why) say(`${school.slug} is missing from the "${list.id}" list with no reason`)
+    }
     for (const row of list.rows) {
-      seen.add(row.school.slug)
       if (row.facts.some((f) => !f)) say(`${row.school.slug} has an empty fact on the "${list.id}" list`)
       if (SW.TOPICS.includes(list.id) && !row.headline) say(`${row.school.slug} is on the "${list.id}" list with nothing found`)
       const care = [row.headline, ...row.facts].find((f) => f?.code === 'pickup')
@@ -476,18 +494,19 @@ if (facts) {
       for (const slug of checkResult(facts, input, `${mode} run ${i}`)) reached.add(slug)
 
       // The same answers, written to a link and read back.
-      const state = { at: 'results', question: null, skipped: [], list: null, ...input }
+      const state = { at: 'results', question: null, skipped: [], list: null, more: i % 2 === 1, ...input }
       const back = U.decodeStart(U.encodeStart(state))
       if (!same(back.answers, input.answers) || !same(back.order, input.order) || back.mode !== mode) {
         fail(`answers changed when written to a link: ${U.encodeStart(state)}`)
       }
+      if (back.more !== state.more) fail(`the open list changed when written to a link: ${U.encodeStart(state)}`)
       runs++
     }
     for (const s of facts.schools) {
       for (const slug of checkResult(facts, targetedInput(s, mode), `${mode}, answers for ${s.slug}`)) reached.add(slug)
     }
     const never = facts.schools.filter((s) => !reached.has(s.slug))
-    if (never.length) fail(`${mode} never lists: ${never.map((s) => s.slug).join(', ')}`)
+    if (never.length) fail(`${mode} never lists in a top ${SW.TOP_ROWS}: ${never.map((s) => s.slug).join(', ')}`)
   }
 
   // Each school, given answers that suit it, must be on a list itself.
@@ -509,7 +528,7 @@ if (facts) {
   const reached = new Set()
   const rnd = seeded(15)
   for (let i = 0; i < 300; i++) for (const slug of checkResult(world, randomInput(rnd, 'thorough'), 'with an invented school')) reached.add(slug)
-  if (!reached.has('invented-school')) fail('an invented fifteenth school never reaches a list')
+  if (!reached.has('invented-school')) fail('an invented fifteenth school never reaches the top of a list')
 }
 
 /* ----------------------------------------------------------- broken links -- */
@@ -521,9 +540,17 @@ for (const hash of [
   if (U.decodeStart(hash).at !== 'intro') fail(`the broken link "${hash}" does not open the intro`)
 }
 {
-  const s = U.decodeStart('#v=1&mode=quick&at=results&grade=upper&faith=maybe&size=small&college=very&order=college.nope.clubs&skip=grade.area&list=evil')
-  const want = { at: 'results', mode: 'quick', question: null, answers: { grade: 'upper', college: 'very' }, skipped: ['area'], order: ['college'], list: null }
+  const s = U.decodeStart('#v=1&mode=quick&at=results&grade=upper&faith=maybe&size=small&college=very&order=college.nope.clubs&skip=grade.area&list=evil&more=yes')
+  const want = { at: 'results', mode: 'quick', question: null, answers: { grade: 'upper', college: 'very' }, skipped: ['area'], order: ['college'], list: null, more: false }
   if (!same(s, want)) fail(`unknown values in a link were not dropped: ${JSON.stringify(s)}`)
+}
+{
+  // The open list belongs to the results. A question never carries it, in a link or on the way there.
+  const open = U.decodeStart('#v=1&mode=quick&at=results&grade=upper&more=1')
+  if (open.more !== true) fail('"more=1" is dropped from a results link')
+  if (U.decodeStart('#v=1&mode=quick&at=faith&grade=upper&more=1').more !== false) fail('"more=1" is kept on a question')
+  if (U.encodeStart({ ...open, at: 'question', question: 'faith' }).includes('more')) fail('a question link is written with "more"')
+  for (const i of [0, 99]) if (U.goTo(open, i).more !== false) fail(`moving to step ${i} keeps the list open`)
 }
 if (U.encodeStart(U.startRun('quick')).startsWith('#/')) fail('a wizard link starts with "#/", which the old router would read as a page')
 

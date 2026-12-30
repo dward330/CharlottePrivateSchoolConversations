@@ -129,7 +129,8 @@ export function StartHere() {
           facts={facts}
           state={state}
           headingRef={heading}
-          onList={(list) => write({ ...state, list }, 'inPlace')}
+          onList={(list) => write({ ...state, list, more: false }, 'inPlace')}
+          onMore={(more) => write({ ...state, more }, 'inPlace')}
           onChange={() => write(goTo(state, 0), 'step')}
           onRestart={restart}
         />
