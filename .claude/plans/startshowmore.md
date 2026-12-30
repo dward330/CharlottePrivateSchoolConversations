@@ -1,7 +1,7 @@
 ---
 name: startshowmore
 title: Start Here wizard — show every school that fits, not only the first five
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-30
 branch: feat/startshowmore
@@ -180,7 +180,8 @@ runs until the user confirms the wording.
 
 Interface text only: no overlay work.
 
-1. **Translate the new keys** into every catalog in `TRANSLATED` (`src/lib/i18n.ts`) except `en`: es, bn,
+1. **Translate the new keys** (nine: the eight in the Phase 1 step 5 table, a plural pair counting as one,
+   plus `results.noList`, added at review) into every catalog in `TRANSLATED` (`src/lib/i18n.ts`) except `en`: es, bn,
    ht, te, fr, fa, it, hi, ar. Match each by its English text. Use the wording each catalog already has
    for `list.overall.compare`, `list.compareTopic` and `results.out_*`, and the register in that
    language's `.claude/docs/prose-translation-*.md`, where it has one.
@@ -224,7 +225,8 @@ Interface text only: no overlay work.
 
 ### Phase 2 — Locales
 
-- [ ] `npm run build` — `check:chrome` reports no key awaiting translation
+- [ ] `npm run build`, and a direct comparison showing every catalog has the `wizard.*` keys `en` has
+      (`check:chrome` does not see these keys)
 - [ ] `audit:mobile`, `audit:rtlpunct`, `audit:moneyrender` and `audit:daterender`, each with `-- --site-only`
 - [ ] The open list and the "not on this list" line in Spanish, Hindi, Farsi and Arabic in a real browser
 
@@ -278,3 +280,6 @@ step 7 warned of.
    per topic (`results.noList` in `en.json`), a `check:wizard` rule and a new design page. **Phase 2
    translates this key too.** Its `{{topic}}` is the topic's own short name (`topic.<id>.short`), first in
    the sentence and before a colon, so no language has to inflect it.
+
+**Pass 2** (the pass-1 fixes, `c6f5be1e..29f33d56`): 0 found. Passes 3 and 4 were skipped under their
+rule: nothing was fixed or changed after pass 2. Nothing is open, and nothing was fixed without a re-review.
