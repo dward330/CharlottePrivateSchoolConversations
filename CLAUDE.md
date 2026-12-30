@@ -559,7 +559,7 @@ build) holds the rules below, and that every school can appear on a list.
 `source-material/student-clubs/_stem/`). Everything else is read from data the app already shows, so
 a figure is fixed at its source, never here. **A cell it cannot read fails the build** rather than
 counting as zero. **A Compare cell's note counts as part of the cell**: care by the child's age, whose
-share the aid figure is, and what a college or camp count covers are typed in
+share the aid figure is and whether aid starts at kindergarten, and what a college or camp count covers are typed in
 `src/data/startDetails.ts`, and `check:wizard` compares each with its card (its first review found
 five such limits dropped). A new school owes it the facts listed under *Start Here wizard* in
 `DATA-SCHEMA.md`.

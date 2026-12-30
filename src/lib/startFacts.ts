@@ -52,8 +52,9 @@ export type SchoolSource = {
   details: StartDetails | undefined
 }
 
-/** After-school care for one age group: minutes after midnight, and the grades it covers. */
-export type CareHours = { until: number; through: number | null; then: number | null } | 'none' | null
+/** After-school care for one age group: minutes after midnight, and the grades it covers.
+ *  `friday` is set when Friday ends earlier. */
+export type CareHours = { until: number; through: number | null; then: number | null; friday: number | null } | 'none' | null
 
 export type SchoolFacts = {
   slug: string
@@ -96,6 +97,8 @@ export type SchoolFacts = {
   camps: Quantity | null
   aid: Quantity | null
   aidOf: 'students' | 'families'
+  /** No financial aid for the years before kindergarten. */
+  aidFromK: boolean
   support: number | null
   bus: boolean
   /** A bus on the school's fee list, when its routes are not researched. */
@@ -180,10 +183,11 @@ export function parsePrice(text: string): number {
 }
 
 /** One age group's care, with its hours read as minutes. */
-export function readCare(care: Care): CareHours {
+export function readCare(care: Care, fridayClose?: string): CareHours {
   if (care === null || care === 'none') return care
-  if (typeof care === 'string') return { until: parseClock(care), through: null, then: null }
-  return { until: parseClock(care.until), through: care.through, then: care.then ? parseClock(care.then) : null }
+  const friday = fridayClose ? parseClock(fridayClose) : null
+  if (typeof care === 'string') return { until: parseClock(care), through: null, then: null, friday }
+  return { until: parseClock(care.until), through: care.through, then: care.then ? parseClock(care.then) : null, friday }
 }
 
 /* ----------------------------------------------------------------- facts -- */
@@ -214,7 +218,8 @@ function schoolFacts(s: SchoolSource): SchoolFacts {
   const special = s.bands.find((b) => b.onlyFor)
   if (!s.stem) throw new Error(`${s.slug}: no STEM row in src/data/stemPrograms.ts`)
   if (!s.details) throw new Error(`${s.slug}: no row in src/data/startDetails.ts`)
-  const { care, aidOf, colleges, oldCamps, busFrom } = s.details
+  const { care, friday, aidFrom, aidOf, colleges, oldCamps, busFrom } = s.details
+  const hours = (age: keyof typeof care) => readCare(care[age], friday)
   const halfDays = s.bands.filter((b) => b.halfDay).map((b) => b.amount)
   const upperClubs = count('us-organizations')
 
@@ -254,10 +259,11 @@ function schoolFacts(s: SchoolSource): SchoolFacts {
     clubsUpperOnly: upperClubs != null,
     clubs: upperClubs ?? (s.catalogClubs ? { how: 'exact', n: s.catalogClubs } : null),
     countries: count('travel-countries'),
-    care: { tk: readCare(care.tk), lower: readCare(care.lower), middle: readCare(care.middle), upper: readCare(care.upper) },
+    care: { tk: hours('tk'), lower: hours('lower'), middle: hours('middle'), upper: hours('upper') },
     camps: oldCamps ? null : count('summer-camps'),
     aid: read('pct-aid', (text) => parseQuantity(text, true)),
     aidOf: aidOf ?? 'students',
+    aidFromK: aidFrom === 'k',
     support: s.support,
     bus: s.bus,
     busFrom: busFrom ?? null,

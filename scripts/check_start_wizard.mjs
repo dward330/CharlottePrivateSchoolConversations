@@ -20,8 +20,10 @@
  *   - `numbers` agrees with its School at a Glance cells, `ratioOf` included, `gradeSpan`
  *     with the has* flags, and each `serves` / `onlyFor` / `halfDay` marker with its band label;
  *   - every row of src/data/startDetails.ts agrees with the card or Compare note it restates:
- *     care by age with the After School card, whose share the aid figure is, whether a
- *     college list is of acceptances, a camp list from a past summer, and a bus on a fee list;
+ *     each age group's closing hour and last grade with the After School card's coverage rows,
+ *     an earlier Friday close, whether aid starts only at kindergarten, whose share the aid
+ *     figure is, whether a college list is of acceptances, a camp list from a past summer,
+ *     and a bus on a fee list;
  *   - no list has a school at which nothing was found, and no row lacks its headline;
  *   - the five fill colors clear 4.5:1 against white, read from src/index.css;
  *   - answers survive being written to a link and read back, and a broken link
@@ -213,6 +215,61 @@ for (const { slug } of manifest.schools) {
 const noteOf = (key, slug) => VALUE_METRICS.find((m) => m.key === key)?.quals?.[slug]?.text ?? ''
 const cellOf = (key, slug) => VALUE_METRICS.find((m) => m.key === key)?.values[slug] ?? null
 
+/** The grades in each age group of the wizard's first question; -1 is any year before kindergarten. */
+const CARE_GRADES = { tk: [-1], lower: [0, 1, 2, 3, 4, 5], middle: [6, 7, 8], upper: [9, 10, 11, 12] }
+
+/** Every grade a label names: "TK & Kindergarten", "Grades 1–4", "PS–4th". */
+function gradesNamed(text) {
+  const grade = (x) => (/^(jrk|jk|tk|ps)$/i.test(x) ? -1 : /^k$/i.test(x) ? 0 : Number(x))
+  const one = String.raw`(JrK|JK|TK|PS|K|\d{1,2})`
+  const found = new Set()
+  const rest = text
+    .replace(/\d{1,2}:\d\d/g, '')
+    .replace(/junior kindergarten|early preschool|pre-primary|\bprimary\b|preschool/gi, 'JK')
+    .replace(/kindergarten/gi, 'K')
+    .replace(/\b(grades?|gr)\s+/gi, '')
+    .replace(/(\d)(st|nd|rd|th)\b/g, '$1')
+    .replace(new RegExp(String.raw`\b${one}\s*–\s*${one}\b`, 'gi'), (_, a, b) => {
+      for (let g = grade(a); g <= grade(b); g++) found.add(g)
+      return ''
+    })
+  for (const m of rest.matchAll(new RegExp(String.raw`\b${one}\b`, 'gi'))) found.add(grade(m[1]))
+  return [...found]
+}
+
+/** The hour care ends for each grade, read from the After School card's coverage rows. A row
+ *  that prints no closing hour of its own ends at the hour Compare gives. */
+function careByGrade(slug, rows, pickup) {
+  const bands = financialAidReport(slug)?.sections.find((s) => s.id === 'fa-tuition')?.bands ?? []
+  const middleFrom = bands.some((b) => b.serves === 'grade5') ? 5 : 6
+  const byGrade = new Map()
+  for (const row of rows) {
+    if (row.uncovered || /^(mornings|half days|early-dismissal)/i.test(row.division)) continue
+    let grades = gradesNamed(row.division)
+    if (!grades.length) grades = gradesNamed(row.dismissal ?? '')
+    if (!grades.length && /^middle school$/i.test(row.division)) grades = [5, 6, 7, 8].filter((g) => g >= middleFrom)
+    if (!grades.length) fail(`${slug}: cannot tell which grades the After School row "${row.division}" covers`)
+    const closes =
+      row.tiers?.at(-1)?.until ??
+      /(?:–|\bto )(\d{1,2}:\d\d)/.exec(row.flatLabel ?? '')?.[1] ??
+      /\bby (\d{1,2}:\d\d)/.exec(row.dismissal ?? '')?.[1]
+    const minutes = parseClock(closes ? `${closes} PM` : pickup)
+    for (const g of grades) byGrade.set(g, Math.max(minutes, byGrade.get(g) ?? 0))
+  }
+  return byGrade
+}
+
+/** One age group's hours in the shape startDetails.ts uses. */
+function careFor(byGrade, grades) {
+  const clock = (m) => `${Math.floor(m / 60) - 12}:${String(m % 60).padStart(2, '0')} PM`
+  const hours = grades.map((g) => byGrade.get(g) ?? null)
+  const change = hours.findIndex((h) => h !== hours[0])
+  if (change === -1) return hours[0] === null ? 'none' : clock(hours[0])
+  const later = hours[change]
+  if (hours[0] === null || hours.slice(change).some((h) => h !== later)) return `hours the wizard cannot say (${hours.join(', ')})`
+  return { until: clock(hours[0]), through: grades[change - 1], ...(later === null ? {} : { then: clock(later) }) }
+}
+
 for (const { slug } of manifest.schools) {
   const d = START_DETAILS[slug]
   if (!d) {
@@ -220,38 +277,37 @@ for (const { slug } of manifest.schools) {
     continue
   }
   const { care } = d
-  const ages = Object.entries(care)
-  const until = (c) => (typeof c === 'string' ? c : c?.until ?? null)
-
   const pickup = cellOf('latest-pickup', slug)
-  if (until(care.lower) && until(care.lower) !== pickup) {
-    fail(`${slug}: care for ages 5 to 10 ends at ${until(care.lower)} in startDetails.ts and at ${pickup} on Compare`)
-  }
-  if (pickup && !until(care.lower) && !/archived/i.test(noteOf('latest-pickup', slug))) {
-    fail(`${slug}: Compare has a ${pickup} pickup, and startDetails.ts has no hour for ages 5 to 10`)
-  }
-
+  const pickupNote = noteOf('latest-pickup', slug)
   const file = `src/data/afterSchoolPrograms/${slug}.ts`
-  const known = ages.filter(([, c]) => c !== null)
   if (!existsSync(at(file))) {
-    if (known.length) fail(`${slug}: startDetails.ts gives after-school care, and the school has no After School section`)
-  } else if (known.length) {
+    if (Object.values(care).some((c) => c !== null)) fail(`${slug}: startDetails.ts gives after-school care, and the school has no After School section`)
+  } else {
     const { coverage } = Object.values(await imp(file)).find((v) => v && typeof v === 'object' && 'coverage' in v)
-    const rows = coverage.rows ?? coverage.divisions
-    const uncovered = rows.filter((r) => r.uncovered).map((r) => r.division)
-    const endsAt8 = /through grade 8/i.test(JSON.stringify(coverage))
-    const out = { middle: uncovered.some((x) => /middle/i.test(x)), upper: uncovered.some((x) => /upper|high school|9–12|7–12/i.test(x)) }
-    for (const [age, none] of Object.entries(out)) {
-      if (none && care[age] !== 'none') fail(`${slug}: the After School card has no care in ${age} school, and startDetails.ts says ${JSON.stringify(care[age])}`)
-      if (!none && care[age] === 'none' && !(age === 'upper' && endsAt8)) fail(`${slug}: startDetails.ts says no care in ${age} school, and the After School card does not`)
-    }
-    const text = JSON.stringify(coverage) + noteOf('latest-pickup', slug)
-    for (const [age, c] of ages) {
-      for (const time of [until(c), c?.then].filter((x) => x && x !== 'none')) {
-        if (!text.includes(time.replace(' PM', ''))) fail(`${slug}: care until ${time} for the ${age} age group is not on its After School card`)
+    const brand = BRANDS[slug]
+    const young = brand.hasLowerGrades !== false
+    const taught = { tk: young && brand.hasTk !== false, lower: young, middle: young, upper: brand.hasHighSchool !== false }
+    const byGrade = careByGrade(slug, coverage.rows ?? coverage.divisions, pickup)
+    for (const age of Object.keys(CARE_GRADES)) {
+      let want = taught[age] ? careFor(byGrade, CARE_GRADES[age]) : null
+      // An hour from an old page is not used. An age the care leaves out still is.
+      if (/archived/i.test(pickupNote) && want !== 'none') want = null
+      if (!same(care[age], want)) {
+        fail(`${slug}: the After School card gives ${JSON.stringify(want)} for the ${age} age group, and startDetails.ts says ${JSON.stringify(care[age])}`)
       }
     }
+    const friday = /(\d{1,2}:\d\d) p\.m\. on Fridays?\b/i.exec(pickupNote)?.[1]
+    if ((d.friday ?? null) !== (friday ? `${friday} PM` : null)) {
+      fail(`${slug}: the Friday close is ${d.friday ?? 'not set'} in startDetails.ts and ${friday ?? 'not given'} in the Compare note on latest-pickup`)
+    }
   }
+
+  // Any sentence on the aid or admissions cards that rules out aid before kindergarten.
+  const admissions = `src/data/admissionsPrograms/${slug}.ts`
+  const said = JSON.stringify([financialAidReport(slug) ?? null, existsSync(at(admissions)) ? Object.values(await imp(admissions)) : null])
+  const noEarlyAid = said.replace(/\*\*/g, '').split(/[.;?]\s|"/).some((s) =>
+    /\b(tk|pre-?k|preschool|pre-primary)\b/i.test(s) && /\bnot (offered|eligible|available|for)\b/i.test(s) && /\b(aid|eligible|offered)\b/i.test(s))
+  if ((d.aidFrom === 'k') !== noEarlyAid) fail(`${slug}: aidFrom in startDetails.ts and the school's aid text disagree on whether aid starts only at kindergarten`)
 
   const states = [
     ['aidOf', d.aidOf === 'families', 'pct-aid', /share of families/i, 'the share on aid is of families'],
@@ -386,6 +442,9 @@ function checkResult(world, input, label) {
       const care = [row.headline, ...row.facts].find((f) => f?.code === 'pickup')
       const age = input.answers.grade
       if (care && age && row.school.care[age] === 'none') say(`${row.school.slug} shows after-school hours for an age it has no care for`)
+      if (age === 'tk' && row.school.aidFromK && [row.headline, ...row.facts].some((f) => f?.code === 'aid')) {
+        say(`${row.school.slug} shows a share on aid for an age it gives no aid`)
+      }
       if (out.has(row.school.slug)) say(`${row.school.slug} is on the "${list.id}" list and also left out`)
       if (row.fit && !(row.fit.score >= 0 && row.fit.score <= 1)) say(`${row.school.slug} has a fit of ${row.fit.score}`)
     }
@@ -479,6 +538,13 @@ if (facts) {
     for (const l of limits) {
       if (s.price.k <= l && s.price.lower > l) {
         crossings.push(`  ${s.slug}: kindergarten $${s.price.k.toLocaleString('en-US')} is under $${l.toLocaleString('en-US')} and Lower School $${s.price.lower.toLocaleString('en-US')} is over (kept in, with a note)`)
+      }
+    }
+  }
+  for (const s of facts.schools) {
+    for (const l of limits) {
+      if (s.grade5 != null && s.price.lower <= l && s.grade5 > l) {
+        crossings.push(`  ${s.slug}: Lower School $${s.price.lower.toLocaleString('en-US')} is under $${l.toLocaleString('en-US')} and grade 5 $${s.grade5.toLocaleString('en-US')} is over (kept in, with a note)`)
       }
     }
   }

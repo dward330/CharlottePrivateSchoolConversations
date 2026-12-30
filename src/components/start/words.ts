@@ -72,13 +72,16 @@ export function useStartWords(): StartWords {
           return measured(f.code, f.q)
         case 'aid':
           return w(`fact.aid.${f.of}`, { num: quantity(f.q, true) })
-        case 'pickup':
-          if (f.lowerSchool) return w('fact.pickup.lowerSchool', { time: hourLabel(f.until / 60) })
-          return f.through === null
-            ? w('fact.pickup.all', { time: hourLabel(f.until / 60) })
-            : f.then === null
-              ? w('fact.pickup.through', { time: hourLabel(f.until / 60), grade: number(f.through) })
-              : w('fact.pickup.then', { time: hourLabel(f.until / 60), grade: number(f.through), later: hourLabel(f.then / 60) })
+        case 'pickup': {
+          const until = hourLabel(f.until / 60)
+          const time = f.friday === null ? until : t('wizard.num.withFriday', { time: until, friday: hourLabel(f.friday / 60) })
+          if (f.lowerSchool) return w('fact.pickup.lowerSchool', { time })
+          if (f.through === null) return w('fact.pickup.all', { time })
+          const grade = number(f.through)
+          return f.then === null
+            ? w('fact.pickup.through', { time, grade })
+            : w('fact.pickup.then', { time, grade, later: hourLabel(f.then / 60) })
+        }
         case 'inCity':
           return w('fact.inCity', { city: f.city })
         case 'bus':
@@ -95,7 +98,7 @@ export function useStartWords(): StartWords {
       note: (n) =>
         n.code === 'lowerPriceForTk'
           ? w('note.lowerPriceForTk')
-          : w(`note.${n.code}`, { amount: money(n.amount), limit: money(n.limit) }),
+          : w(`note.${n.code}`, { amount: money(n.amount), ...('limit' in n ? { limit: money(n.limit) } : {}) }),
       reason: (r, school) =>
         r.code === 'overLimit'
           ? w('reason.overLimit', { amount: money(r.amount), limit: money(r.limit) })

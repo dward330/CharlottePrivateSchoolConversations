@@ -8,6 +8,8 @@
 //               { until, through, then }  the grades it covers, and a later grade's hour
 //               'none'     the school's care does not cover that age
 //               null       not taught, not researched, or known only from an old page
+//   friday    an earlier Friday close, at every age the care covers
+//   aidFrom   'k' when the school gives no aid before kindergarten
 //   aidOf     'families' when the published share is of families, not of students
 //   colleges  'enrolled' when the school lists where graduates enrolled, not where
 //             they were accepted
@@ -21,6 +23,8 @@ export type Care = string | { until: string; through: number; then?: string } | 
 
 export type StartDetails = {
   care: { tk: Care; lower: Care; middle: Care; upper: Care }
+  friday?: string
+  aidFrom?: 'k'
   aidOf?: 'families'
   colleges?: 'enrolled'
   oldCamps?: true
@@ -39,11 +43,12 @@ export const START_DETAILS: Record<string, StartDetails> = {
   },
   'charlotte-country-day': { care: { tk: '6:00 PM', lower: '6:00 PM', middle: '6:00 PM', upper: 'none' } },
   'charlotte-latin': { care: { tk: '6:00 PM', lower: '6:00 PM', middle: 'none', upper: 'none' } },
-  'charlotte-prep': { care: { tk: '5:30 PM', lower: '5:30 PM', middle: '5:30 PM', upper: null }, aidOf: 'families' },
+  'charlotte-prep': { care: { tk: '5:30 PM', lower: '5:30 PM', middle: '5:30 PM', upper: null }, aidFrom: 'k', aidOf: 'families' },
   'covenant-day': { care: { tk: '6:00 PM', lower: '6:00 PM', middle: '6:00 PM', upper: 'none' } },
   // Its hours come from a page saved in 2020, which the After School section marks stale.
-  'davidson-day': { care: NOT_KNOWN },
-  'gaston-day': { care: { tk: '5:30 PM', lower: '5:30 PM', middle: '5:30 PM', upper: 'none' } },
+  // That care stops at grade 8 is current.
+  'davidson-day': { care: { ...NOT_KNOWN, upper: 'none' } },
+  'gaston-day': { care: { tk: '5:30 PM', lower: '5:30 PM', middle: '5:30 PM', upper: 'none' }, aidFrom: 'k' },
   'hickory-grove-christian': {
     care: { tk: '5:30 PM', lower: '5:30 PM', middle: '5:30 PM', upper: { until: '5:30 PM', through: 11 } },
     oldCamps: true,
@@ -52,6 +57,7 @@ export const START_DETAILS: Record<string, StartDetails> = {
   'providence-day': { care: { tk: '6:00 PM', lower: '6:00 PM', middle: '6:00 PM', upper: 'none' }, aidOf: 'families' },
   'southlake-christian': {
     care: { tk: '6:00 PM', lower: '6:00 PM', middle: { until: '6:00 PM', through: 6 }, upper: 'none' },
+    friday: '5:30 PM',
   },
   'trinity-episcopal': { care: { tk: null, lower: '6:00 PM', middle: '6:00 PM', upper: null } },
 }

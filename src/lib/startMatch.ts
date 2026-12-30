@@ -37,6 +37,8 @@ export type FitNote =
   | { code: 'kindergartenFits'; amount: number; limit: number }
   /** Over the limit, except for families of participating Catholic parishes. */
   | { code: 'parishPrice'; amount: number; limit: number }
+  /** Within the limit, or no limit set: participating Catholic parishes still pay less. */
+  | { code: 'parishLower'; amount: number }
   /** The full day is over the limit, but a half-day program fits. */
   | { code: 'halfDayFits'; amount: number; limit: number }
   /** Within the limit until grade 5, which this school prices with Middle School. */
@@ -59,15 +61,15 @@ export type Fact =
   | { code: 'countries'; q: Quantity }
   | { code: 'support'; n: number }
   /** `through` and `then` are set when care does not run equally late for the whole age group. */
-  | { code: 'pickup'; until: number; through: number | null; then: number | null; lowerSchool: boolean }
+  | { code: 'pickup'; until: number; through: number | null; then: number | null; friday: number | null; lowerSchool: boolean }
   | { code: 'camps'; q: Quantity }
   | { code: 'bus'; from: string | null }
   | { code: 'aid'; q: Quantity; of: SchoolFacts['aidOf'] }
   | { code: 'students'; n: number }
   | { code: 'inCity'; city: string }
 
-/** A figure we cannot show: we hold none, the school's grades rule it out, its care does
- *  not cover the child's age, or no STEM club was found. */
+/** A figure we cannot show: we hold none, the school's grades rule it out, its care or aid
+ *  does not cover the child's age, or no STEM club was found. */
 export type Gap = { topic: TopicId; why: 'unknown' | 'endsAt8' | 'notAtAge' | 'noneFound' }
 
 export type FitWord = 'strong' | 'good' | 'partial' | 'slight'
@@ -132,17 +134,25 @@ const hourScore = (minutes: number) => clamp(1 - 0.25 * ((SIX_PM - minutes) / 30
 /** The grades in each age group of the first question; kindergarten is 0. */
 const GRADES = { tk: [-1, -1], lower: [0, 5], middle: [6, 8], upper: [9, 12] } as const
 
+/** The school offers this, but not at the child's age. */
+const notAtAge = (topic: TopicId): TopicResult => ({ score: 0, facts: [], gap: { topic, why: 'notAtAge' }, nothing: true })
+/** Gives aid, but not before kindergarten. */
+const noAidYet = (s: SchoolFacts, band: Band | null) => band === 'tk' && s.aidFromK
+
 function aftercare(s: SchoolFacts, band: Band | null): TopicResult {
   const topic = 'aftercare'
   // With no age given, Lower School is the hour every school publishes.
   const care = s.care[band ?? 'lower']
   if (care === null) return none(topic)
-  if (care === 'none') return { score: 0, facts: [], gap: { topic, why: 'notAtAge' }, nothing: true }
-  if (!band) return known(hourScore(care.until), { code: 'pickup', until: care.until, through: null, then: null, lowerSchool: true })
+  if (care === 'none') return notAtAge(topic)
+  const { until, friday } = care
+  // One day in five may end earlier.
+  const week = friday === null ? hourScore(until) : 0.8 * hourScore(until) + 0.2 * hourScore(friday)
+  if (!band) return known(week, { code: 'pickup', until, through: null, then: null, friday, lowerSchool: true })
   const [from, to] = GRADES[band]
   const covered = care.through === null ? 1 : (care.through - from + 1) / (to - from + 1)
   const later = care.then === null ? 0 : hourScore(care.then)
-  return known(covered * hourScore(care.until) + (1 - covered) * later, { code: 'pickup', ...care, lowerSchool: false })
+  return known(covered * week + (1 - covered) * later, { code: 'pickup', ...care, lowerSchool: false })
 }
 
 export function scoreTopic(topic: TopicId, s: SchoolFacts, { ranges }: WizardFacts, band: Band | null): TopicResult {
@@ -213,6 +223,7 @@ export function scoreTopic(topic: TopicId, s: SchoolFacts, { ranges }: WizardFac
       // A bus we know only from the fee list, with no routes to check, earns half.
       return s.bus || s.busFrom ? known(s.bus ? 1 : 0.5, { code: 'bus', from: s.bus ? null : s.busFrom }) : none(topic)
     case 'aid':
+      if (noAidYet(s, band)) return notAtAge(topic)
       return s.aid == null ? none(topic) : known(share(s.aid.n, ranges.aid), { code: 'aid', q: s.aid, of: s.aidOf })
   }
 }
@@ -245,6 +256,7 @@ export function mustHaves(s: SchoolFacts, answers: Answers): { out: LeftOutReaso
 
   const price = priceFor(s, band)
   const usesLower: FitNote | null = band === 'tk' && price?.band === 'lower' ? { code: 'lowerPriceForTk' } : null
+  const parish: FitNote | null = s.restricted ? { code: 'parishLower', amount: s.restricted.amount } : null
   const limit = answers.budget && answers.budget !== 'any' ? Number(answers.budget) : null
   if (limit != null && price && price.amount > limit) {
     // Lower School is listed at its last grade. A kindergartner may still fit.
@@ -263,7 +275,7 @@ export function mustHaves(s: SchoolFacts, answers: Answers): { out: LeftOutReaso
   if (limit != null && band === 'lower' && s.grade5 != null && s.grade5 > limit) {
     return { out: null, note: { code: 'grade5Over', amount: s.grade5, limit } }
   }
-  return { out: null, note: usesLower }
+  return { out: null, note: usesLower ?? parish }
 }
 
 /* --------------------------------------------------------------- weights -- */
@@ -420,7 +432,11 @@ export function matchSchools(facts: WizardFacts, input: MatchInput): Results {
     fits
       .filter((s) => priceFor(s, band))
       .sort((a, b) => priceFor(a, band)!.amount - priceFor(b, band)!.amount || byFit(a, b))
-      .map((s) => row(s, { facts: s.aid ? [{ code: 'aid', q: s.aid, of: s.aidOf }] : [] })),
+      .map((s) =>
+        noAidYet(s, band)
+          ? row(s, { gap: { topic: 'aid', why: 'notAtAge' } })
+          : row(s, { facts: s.aid ? [{ code: 'aid', q: s.aid, of: s.aidOf }] : [] }),
+      ),
   )
 
   if (area) {

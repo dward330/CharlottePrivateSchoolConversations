@@ -1438,7 +1438,7 @@
       },
       "college": {
         "title": "How important is a strong record of getting into top-ranked colleges?",
-        "help": "Based on U.S. News rankings and each high school’s list of college acceptances."
+        "help": "Based on U.S. News rankings and each high school’s list of colleges that accepted its students, or where its graduates enrolled."
       },
       "advanced": {
         "title": "How important is a wide choice of advanced classes, like AP or IB?",
@@ -1569,7 +1569,7 @@
       "clubs": {
         "short": "Clubs",
         "list": "Most clubs",
-        "how": "Ordered by the number of clubs each school lists. High schools count Upper School clubs, and K–8 schools count every grade."
+        "how": "Ordered by the number of clubs each school lists. High schools count Upper School clubs, and K–8 schools count every grade. Schools count clubs in different ways."
       },
       "travel": {
         "short": "Trips abroad",
@@ -1589,8 +1589,8 @@
       },
       "summer": {
         "short": "Summer camps",
-        "list": "Most summer camp listings",
-        "how": "Ordered by the number of camp listings in each school’s summer catalog. A camp that runs for several weeks is often listed once for each week."
+        "list": "Most summer camp choices",
+        "how": "Ordered by the number of camp choices each school lists. Schools count camps in different ways. Many count a camp once for each week it runs, and some count it once in all."
       },
       "bus": {
         "short": "School bus",
@@ -1628,10 +1628,10 @@
         "compare": "Compare tuition side by side",
         "how": {
           "tk": "Ordered by listed tuition for the year before kindergarten, before any financial aid.",
-          "lower": "Ordered by listed Lower School tuition, before any financial aid. The youngest grades often cost less.",
+          "lower": "Ordered by listed Lower School tuition, before any financial aid. The youngest grades often cost less. Some schools charge their Middle School price from grade 5.",
           "middle": "Ordered by listed Middle School tuition, before any financial aid.",
           "upper": "Ordered by listed Upper School tuition, before any financial aid.",
-          "any": "Ordered by the lowest listed full-day tuition for any grade, before any financial aid."
+          "any": "Ordered by the lowest full-day tuition open to every family, in any grade, before any financial aid."
         }
       },
       "near": {
@@ -1658,7 +1658,8 @@
       "atLeast": "{{n}} or more",
       "about": "about {{n}}",
       "range": "{{from}} to {{to}}",
-      "aboutRange": "about {{from}} to {{to}}"
+      "aboutRange": "about {{from}} to {{to}}",
+      "withFriday": "{{time}} ({{friday}} on Fridays)"
     },
     "courseType": {
       "AP": "AP",
@@ -1688,7 +1689,8 @@
     "note": {
       "kindergartenFits": "Kindergarten costs {{amount}} a year. Later Lower School grades cost more than your {{limit}} limit.",
       "parishPrice": "Families of participating Catholic parishes pay {{amount}} a year. Other families pay more than your {{limit}} limit.",
-      "halfDayFits": "Half-day programs start at {{amount}} a year. The full day costs more than your {{limit}} limit.",
+      "parishLower": "Families of participating Catholic parishes pay {{amount}} a year.",
+      "halfDayFits": "Half-day programs for children too young for kindergarten start at {{amount}} a year. The full day costs more than your {{limit}} limit.",
       "grade5Over": "Grade 5 costs {{amount}} a year, which is more than your {{limit}} limit.",
       "lowerPriceForTk": "We have no price for the year before kindergarten, so this is the Lower School price."
     },
@@ -1743,8 +1745,8 @@
         "then": "After-school care until {{time}} through grade {{grade}}, then until {{later}}",
         "lowerSchool": "Lower School after-school care until {{time}}"
       },
-      "camps_one": "Has {{num}} summer camp listing",
-      "camps_other": "Has {{num}} summer camp listings",
+      "camps_one": "Lists {{num}} summer camp choice",
+      "camps_other": "Lists {{num}} summer camp choices",
       "bus": {
         "routes": "Has school bus routes",
         "from": "Has a bus from its {{place}} campus"
@@ -1779,7 +1781,8 @@
         "pipeline": "Ends at grade 8, so no college commits"
       },
       "notAtAge": {
-        "aftercare": "No after-school care listed for this age"
+        "aftercare": "No after-school care listed for this age",
+        "aid": "No financial aid before kindergarten"
       },
       "noneFound": {
         "stem": "No STEM club found yet"
