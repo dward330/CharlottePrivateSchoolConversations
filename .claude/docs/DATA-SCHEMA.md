@@ -3279,7 +3279,7 @@ additions that have none (never a card entry: add those by hand).
 | card | `charlotte-latin` | `summer-programs` | `scheduleBuilder` | 2026-12-21 |
 | area | `southlake-christian` | `learning-support` | — | 2026-12-27 |
 | card | `southlake-christian` | `sports` | `cup` | 2026-12-27 |
-| page | — | — | `start` | 2026-12-29 |
+| page | — | — | `start` | 2026-12-30 |
 | school | `southlake-christian` | — | — | 2026-12-27 |
 
 ## 6. Adding to the schema
