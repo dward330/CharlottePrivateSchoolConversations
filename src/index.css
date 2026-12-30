@@ -7516,18 +7516,7 @@ a.cs-college-name:focus-visible {
   line-height: 1.5;
 }
 
-/* schools still in the running */
-.wz-running {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px 16px;
-  margin-top: 16px;
-  padding: 12px 14px;
-  border: 1px solid var(--border);
-}
-.wz-running-text { font-size: 14.5px; color: var(--wz-soft); flex: 1 1 220px; }
-.wz-strip { display: flex; flex-wrap: wrap; gap: 4px; }
+/* a school's badge on the results */
 .wz-b {
   flex: none;
   display: inline-grid;
