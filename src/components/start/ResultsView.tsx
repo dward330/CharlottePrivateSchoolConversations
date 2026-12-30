@@ -254,7 +254,10 @@ function OpenList({ words, facts, list, state, ordered, onMore }: {
   return (
     <>
       <h2 className="wz-list-title">{title}</h2>
-      <p className="wz-list-how">{how}</p>
+      <p className="wz-list-how">
+        {how}
+        {id === 'ncPublic' && <> <strong>{w('topic.ncPublic.note')}</strong></>}
+      </p>
       <ol className="wz-res-list" id="wz-rows" ref={listRef}>
         {(more ? rows : rows.slice(0, TOP_ROWS)).map((row, i) => (
           <SchoolRow key={row.school.slug} words={words} row={row} place={i + 1} priceLeads={id === 'tuition'} />
