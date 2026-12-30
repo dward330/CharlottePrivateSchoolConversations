@@ -1,6 +1,7 @@
 // The app's loader for the Start Here wizard's facts. Kept apart from startFacts.ts
-// because these three registries use `import.meta.glob` and cannot load in Node.
+// because these four registries use `import.meta.glob` and cannot load in Node.
 
+import { collegeSupportProgram } from '../data/collegeSupport.ts'
 import { schoolGlanceProgram } from '../data/schoolGlance.ts'
 import { sportsProgram } from '../data/sportsProgram.ts'
 import { transportationProgram } from '../data/transportation.ts'
@@ -18,6 +19,7 @@ export function wizardFacts(): WizardFacts {
         glance: (slug) => schoolGlanceProgram(slug),
         offered: (slug) => sportsProgram(slug)?.offered,
         transportation: (slug) => transportationProgram(slug),
+        college: (slug) => collegeSupportProgram(slug),
       }),
     ),
   )

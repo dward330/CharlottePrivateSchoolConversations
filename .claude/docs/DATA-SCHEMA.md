@@ -3163,11 +3163,12 @@ school's own file carries only the name, never a URL.
 
 ### Start Here wizard
 
-`src/data/startWizard.ts` (questions) · `src/data/stemPrograms.ts` (STEM counts) · `src/data/startDetails.ts` (what a Compare cell says only in its note) · `src/lib/startFacts.ts`, `startSources.ts`, `startMatch.ts` (facts and matching) · `src/pages/StartHere.tsx`
+`src/data/startWizard.ts` (questions) · `src/data/stemPrograms.ts` (STEM counts) · `src/data/startDetails.ts` (what a Compare cell says only in its note) · `src/data/courseSubjects.ts` (the subjects each course list covers) · `src/lib/startFacts.ts`, `startSources.ts`, `startMatch.ts` (facts and matching) · `src/pages/StartHere.tsx`
 
 A page at `/start/` that asks a parent multiple-choice questions and lists the schools
-to look at first: **10 questions in Quick, 20 in Thorough**, in 5 groups, rating 14 topics.
-It holds no research of its own except the STEM counts. **Every other fact is read from
+to look at first: **11 questions in Quick, 22 in Thorough**, in 5 groups, rating 16 topics.
+It holds no research of its own except the STEM counts and the subject claims, which cite the
+course rows. **Every other fact is read from
 data the app already shows**, and a school enters the wizard by being in the app.
 
 **What a new school owes it**, beyond its normal cells and cards. `tsc -b` or
@@ -3180,10 +3181,13 @@ data the app already shows**, and a school enters the wizard by being in the app
 | `serves`, `onlyFor`, `halfDay` | the tuition bands in `src/data/financialAidReports.ts` | marks a TK, kindergarten or grade 5 price, a price only some families pay, and a half-day program |
 | a details row | `src/data/startDetails.ts` | after-school hours for each age group, or `none` where the school's care does not cover it; `friday` for an earlier Friday close; `aidFrom` when aid starts only at kindergarten; `aidOf` when the share on aid is of families; `colleges` when the college list is where graduates enrolled; `oldCamps` when the only camp list is from a past summer; `busFrom` for a bus known only from a fee list. Each restates a card or a Compare note, and `check:wizard` compares them |
 | a STEM row | `src/data/stemPrograms.ts` | counts from `source-material/student-clubs/_stem/<slug>.md`: a robotics team, its STEM clubs, and its AP, IB and other college-level science, math and computer science courses. The school's own live pages only, and no student named |
-| Compare cells | `src/data/metricValues.ts` | `faith-tradition`, `tuition-lower`, `tuition-middle`, `tuition-upper`, `bucket-nu75`, `bucket-ivyplus`, `advanced-courses`, `d1-commits-2426`, `p4-commits-2426`, `us-organizations`, `travel-countries`, `summer-camps`, `pct-aid`. **A cell the wizard cannot read fails the build**: write a figure the way the other schools do |
+| a subjects row | `src/data/courseSubjects.ts` | the different subjects taught in Lower, Middle and Upper School. Each cites a course row by its exact title, plus an exact quote from its description when the title does not name the subject. A subject counts once; a level (Honors, AP, IB) and a unit inside a course never do. `null` for a division the school does not teach or publishes no subject list for. Middle School rows that are not subjects (study hall, advisory) go in `NOT_COURSES` |
+| `ncAdmissions` with `latestTerm` | `src/data/collegeSupportPrograms/<slug>.ts` | a high school's five-year applied and accepted counts at the six NC universities, which order the *NC public universities* list. Every school must end in the same fall term. A school without the card shows a gap chip |
+| Compare cells | `src/data/metricValues.ts` | `faith-tradition`, `tuition-lower`, `tuition-middle`, `tuition-upper`, `bucket-ivy`, `bucket-ivyplus`, `bucket-nu75`, `bucket-lac75`, `bucket-p4`, `us-courses`, `us-departments`, `advanced-courses`, `d1-commits-2426`, `p4-commits-2426`, `us-organizations`, `travel-countries`, `summer-camps`, `pct-aid`. **A cell the wizard cannot read fails the build**: write a figure the way the other schools do |
 
 A fact the app does not hold scores no points and shows as a dashed "not in our research
-yet" chip, never as "does not offer". The answers live only in the page's URL hash.
+yet" chip, never as "does not offer". A topic about high school results does not count for or
+against a school that ends at grade 8. The answers live only in the page's URL hash.
 
 | School | Robotics | STEM clubs | College-level STEM courses | Read |
 |---|---|---|---|---|
@@ -3202,7 +3206,7 @@ yet" chip, never as "does not offer". The answers live only in the page's URL ha
 | SouthLake Christian Academy | yes | 3 | 6 | 2026-12-29 |
 | Trinity Episcopal School | not found | 1 | ends at grade 8 | 2026-12-29 |
 
-Questions: `grade`, `faith`, `budget`, `area`, `size` (Thorough only), `classes`, `college`, `advanced` (Thorough only), `stem` (Thorough only), `pipeline`, `sportsChoice` (Thorough only), `arts`, `clubs`, `travel` (Thorough only), `support` (Thorough only), `aftercare` (Thorough only), `summer` (Thorough only), `bus` (Thorough only), `aid` (Thorough only), `rank`.
+Questions: `grade`, `faith`, `budget`, `area`, `size` (Thorough only), `classes`, `courses`, `college`, `ncPublic` (Thorough only), `advanced` (Thorough only), `stem` (Thorough only), `pipeline`, `sportsChoice` (Thorough only), `arts`, `clubs`, `travel` (Thorough only), `support` (Thorough only), `aftercare` (Thorough only), `summer` (Thorough only), `bus` (Thorough only), `aid` (Thorough only), `rank`.
 
 ### New-content flags
 
@@ -3299,7 +3303,7 @@ everything in the second column that adds a card, section, row, or research area
 | A **school's structured data** | `src/data/<dir>/<slug>.ts` | no — backfilling an existing card |
 | A school's **review links** (Read Reviews) | `REVIEW_LINKS`, `REVIEW_AUDIENCE` (and `SCHOOL_MAPS`) in `src/data/reviewSites.ts`, plus `source-material/read-reviews/<school>/` recording each link and its reviewer roles, checked by name and city (Niche and SchoolDigger in a browser, GreatSchools by fetch) | no — every new school needs them; `npm run check:reviewlinks` |
 | A **school**, a **research area for a school**, a **card** in an area the school already has, or a **Compare cell** — its NEW flag | a `NEW_CONTENT` entry in `src/data/newContent.ts` dated the UTC date of the merge (cards of a new area need none: they are flagged with it) | no — `npm run check:newcontent` suggests missing school, area and Compare-cell entries on every build (never a card entry: add those by hand) |
-| A school's **Start Here wizard** facts | `area` and `gradeSpan` in `src/data/brands.ts`, `numbers` in its School at a Glance file, the TK, kindergarten, grade 5 and half-day markers on its tuition bands, a row in `src/data/startDetails.ts`, and a STEM row with its record in `source-material/student-clubs/_stem/` (§5, *Start Here wizard*) | no — `tsc -b` and `npm run check:wizard` fail without them |
+| A school's **Start Here wizard** facts | `area` and `gradeSpan` in `src/data/brands.ts`, `numbers` in its School at a Glance file, the TK, kindergarten, grade 5 and half-day markers on its tuition bands, a row in `src/data/startDetails.ts`, a row in `src/data/courseSubjects.ts`, and a STEM row with its record in `source-material/student-clubs/_stem/` (§5, *Start Here wizard*) | no — `tsc -b` and `npm run check:wizard` fail without them |
 | A school's **Latest News** board | `NEWS_SOURCES` in `src/lib/news/sources.ts`, a parser, and the relay's `ALLOWED_HOSTS`, through `/add-school-news` | no — but the board URL and the Cloudflare token come from the user |
 | A school's **acceptance list** (College Support) | `outcomes.colleges` (name + cats only); ranks resolve from the master `src/data/collegeRankings.ts` | no — but every ranked college needs a row in the master (see §3, `npm run check:ranks`) |
 

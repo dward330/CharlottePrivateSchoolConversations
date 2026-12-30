@@ -19,6 +19,16 @@ export type Quantity = { how: 'exact' | 'atLeast' | 'about'; n: number; to?: num
 /** A counted group inside the advanced-course cell: 14 AP, 13 AT. */
 export type CourseCount = { n: number; type: string }
 
+/** How wide a school's course list is in one division. */
+export type CourseRange = {
+  courses: number
+  subjects: number
+  /** Upper School: departments, as Compare counts them. Middle School: subject areas. */
+  departments: number
+}
+
+export type NcUniversityCount = { name: string; applied: number; accepted: number }
+
 export type SchoolSource = {
   slug: string
   name: string
@@ -43,6 +53,12 @@ export type SchoolSource = {
   sports: number | null
   /** Art forms with a claim in artsMatrix.ts; null when they are not counted yet. */
   arts: number | null
+  /** Different subjects taught, by division (src/data/courseSubjects.ts); null when there is
+   *  no such division or no subject list. The Upper School course and department counts are
+   *  Compare cells. */
+  subjects: { lower: number | null; middle: CourseRange | null; upper: number | null }
+  /** The state's admit counts, over the five fall terms that end with `term`. */
+  ncPublic: { term: number; universities: NcUniversityCount[] } | null
   /** Clubs in the catalog. Used only when the school has no Compare club count. */
   catalogClubs: number | null
   /** Support services that read "Included"; null when the area is not researched. */
@@ -80,10 +96,22 @@ export type SchoolFacts = {
   perTeacherMiddle: number | null
   /** Who the ratio counts. */
   ratioOf: 'teacher' | 'faculty' | 'instructor'
-  /** What the two college counts below are drawn from. */
+  /** What the five college counts below are drawn from. */
   collegeList: 'accepted' | 'enrolled'
-  top75: { n: number; of: number } | null
-  ivyPlus: { n: number; of: number } | null
+  ivy: Share | null
+  ivyPlus: Share | null
+  top75: Share | null
+  lac75: Share | null
+  /** Colleges in the Power 4 conferences. (`p4` below counts committed athletes.) */
+  power4: Share | null
+  courseRange: { lower: Pick<CourseRange, 'subjects'> | null; middle: CourseRange | null; upper: CourseRange | null }
+  ncPublic: {
+    universities: NcUniversityCount[]
+    applied: number
+    accepted: number
+    /** The rate that orders the list: see adjustedAdmitRates(). */
+    adjusted: number
+  } | null
   advanced: { total: number; parts: CourseCount[] } | null
   d1: number | null
   p4: number | null
@@ -107,9 +135,14 @@ export type SchoolFacts = {
 }
 
 export type Range = { min: number; max: number }
+/** A count out of a fixed list, such as 43 of the top 75. */
+export type Share = { n: number; of: number }
 
 export type WizardFacts = {
   schools: SchoolFacts[]
+  /** The adjusted admit rate a school gets when its own rates are all average, and the fall
+   *  terms the counts cover. Null when no school has the state's counts. */
+  ncPublic: { typical: number; from: number; to: number } | null
   /** Each scale's smallest and largest value on the roster today. Never typed. */
   ranges: {
     perTeacher: Range
@@ -125,6 +158,9 @@ export type WizardFacts = {
     support: Range
     stemClubs: Range
     stemCourses: Range
+    lowerCourses: Pick<Record<keyof CourseRange, Range>, 'subjects'>
+    middleCourses: Record<keyof CourseRange, Range>
+    upperCourses: Record<keyof CourseRange, Range>
   }
 }
 
@@ -147,7 +183,7 @@ export function parseQuantity(text: string, percent = false): Quantity {
 }
 
 /** "43 / 75" */
-export function parseShare(text: string): { n: number; of: number } {
+export function parseShare(text: string): Share {
   const m = /^(\d+) \/ (\d+)$/.exec(text.trim())
   if (!m || Number(m[2]) === 0 || Number(m[1]) > Number(m[2])) throw new Error(`cannot read "${text}" as "n / total"`)
   return { n: Number(m[1]), of: Number(m[2]) }
@@ -190,9 +226,51 @@ export function readCare(care: Care, fridayClose?: string): CareHours {
   return { until: parseClock(care.until), through: care.through, then: care.then ? parseClock(care.then) : null, friday }
 }
 
+/* ------------------------------------------------- NC admit rates, made fair -- */
+
+/**
+ * The strength of the pull toward the average, in applicants. It is as if each school also
+ * had 50 applicants to each university, admitted at the average rate.
+ *
+ * MEASURED, NOT PICKED: 50 is the best fit of a beta-binomial model to the 72 pairs of school
+ * and university in the Fall 2022 to 2026 counts (2026-12-30). 30 to 80 fit almost as well,
+ * and `npm run check:wizard` prints the best fit for today's counts beside it.
+ */
+export const NC_PRIOR = 50
+
+/**
+ * Admit rates that can be compared between schools (plan `wizardtuning`). The plain pooled
+ * rate cannot, for two reasons, and each gets a standard step:
+ *
+ *   SMALL NUMBERS. Two of two is 100% and proves little. Each rate moves toward the average
+ *   for that university, and moves less the more applicants there were (empirical Bayes
+ *   shrinkage).
+ *
+ *   A DIFFERENT MIX. UNC-Chapel Hill admits about a third of these schools' applicants and
+ *   East Carolina nearly all. A plain total rewards a school whose students applied to the
+ *   easier ones. So the six rates are combined with one set of weights for every school: each
+ *   university's share of all our schools' applications (direct standardization).
+ *
+ * `counts` holds one list per school, with the universities in the same order in each.
+ */
+export function adjustedAdmitRates(counts: readonly (readonly NcUniversityCount[])[], prior = NC_PRIOR) {
+  const names = counts[0]?.map((u) => u.name) ?? []
+  for (const list of counts) {
+    if (list.map((u) => u.name).join() !== names.join()) throw new Error('the schools do not list the same NC universities in the same order')
+  }
+  const sum = (get: (u: NcUniversityCount) => number, i: number) => counts.reduce((total, list) => total + get(list[i]), 0)
+  const applied = names.map((_, i) => sum((u) => u.applied, i))
+  const all = applied.reduce((a, b) => a + b, 0)
+  const averages = names.map((_, i) => (applied[i] ? sum((u) => u.accepted, i) / applied[i] : 0))
+  const weights = applied.map((n) => (all ? n / all : 0))
+  const rate = (list: readonly NcUniversityCount[]) =>
+    list.reduce((total, u, i) => total + (weights[i] * (u.accepted + prior * averages[i])) / (u.applied + prior), 0)
+  return { averages, weights, rate, typical: weights.reduce((total, w, i) => total + w * averages[i], 0) }
+}
+
 /* ----------------------------------------------------------------- facts -- */
 
-function schoolFacts(s: SchoolSource): SchoolFacts {
+function schoolFacts(s: SchoolSource, ncRate: (list: readonly NcUniversityCount[]) => number): SchoolFacts {
   /** Read one cell, naming the school and the row when the text is new. */
   const read = <T>(key: string, parse: (text: string) => T): T | null => {
     const text = s.cells[key]
@@ -222,6 +300,10 @@ function schoolFacts(s: SchoolSource): SchoolFacts {
   const hours = (age: keyof typeof care) => readCare(care[age], friday)
   const halfDays = s.bands.filter((b) => b.halfDay).map((b) => b.amount)
   const upperClubs = count('us-organizations')
+  const upperCourses = exact('us-courses')
+  const departments = exact('us-departments')
+  const nc = s.ncPublic
+  const ncSum = (key: 'applied' | 'accepted') => nc!.universities.reduce((total, u) => total + u[key], 0)
 
   return {
     slug: s.slug,
@@ -249,8 +331,24 @@ function schoolFacts(s: SchoolSource): SchoolFacts {
     perTeacherMiddle: s.numbers.perTeacherMiddle ?? null,
     ratioOf: s.numbers.ratioOf ?? 'teacher',
     collegeList: colleges ?? 'accepted',
-    top75: read('bucket-nu75', parseShare),
+    ivy: read('bucket-ivy', parseShare),
     ivyPlus: read('bucket-ivyplus', parseShare),
+    top75: read('bucket-nu75', parseShare),
+    lac75: read('bucket-lac75', parseShare),
+    power4: read('bucket-p4', parseShare),
+    courseRange: {
+      lower: s.subjects.lower === null ? null : { subjects: s.subjects.lower },
+      middle: s.subjects.middle,
+      upper:
+        s.subjects.upper === null || upperCourses === null || departments === null
+          ? null
+          : { courses: upperCourses, subjects: s.subjects.upper, departments },
+    },
+    // A school with no applicant at all has no rate of its own to show.
+    ncPublic:
+      nc && ncSum('applied') > 0
+        ? { universities: nc.universities, applied: ncSum('applied'), accepted: ncSum('accepted'), adjusted: ncRate(nc.universities) }
+        : null,
     advanced: read('advanced-courses', parseCourses),
     d1: exact('d1-commits-2426'),
     p4: exact('p4-commits-2426'),
@@ -277,10 +375,20 @@ function rangeOf(values: (number | null | undefined)[]): Range {
 }
 
 export function buildFacts(sources: readonly SchoolSource[]): WizardFacts {
-  const schools = sources.map(schoolFacts)
+  const nc = sources.flatMap((s) => (s.ncPublic ? [s.ncPublic] : []))
+  const terms = [...new Set(nc.map((x) => x.term))]
+  if (terms.length > 1) throw new Error(`the schools' NC admit counts end in different fall terms: ${terms.join(', ')}`)
+  const { rate, typical } = adjustedAdmitRates(nc.map((x) => x.universities))
+  const schools = sources.map((s) => schoolFacts(s, rate))
   const over = (get: (s: SchoolFacts) => number | null | undefined) => rangeOf(schools.map(get))
+  const courses = (level: 'middle' | 'upper') => ({
+    courses: over((s) => s.courseRange[level]?.courses),
+    subjects: over((s) => s.courseRange[level]?.subjects),
+    departments: over((s) => s.courseRange[level]?.departments),
+  })
   return {
     schools,
+    ncPublic: terms.length ? { typical, from: terms[0] - 4, to: terms[0] } : null,
     ranges: {
       perTeacher: rangeOf(schools.flatMap((s) => [s.perTeacher, s.perTeacherMiddle])),
       advanced: over((s) => s.advanced?.total),
@@ -295,6 +403,9 @@ export function buildFacts(sources: readonly SchoolSource[]): WizardFacts {
       support: over((s) => s.support),
       stemClubs: over((s) => s.stem.clubs),
       stemCourses: over((s) => s.stem.courses),
+      lowerCourses: { subjects: over((s) => s.courseRange.lower?.subjects) },
+      middleCourses: courses('middle'),
+      upperCourses: courses('upper'),
     },
   }
 }

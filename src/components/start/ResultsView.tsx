@@ -4,7 +4,7 @@ import { isRtl } from '../../lib/format.ts'
 import { brandOf, comparableTopics, compareSchoolsFor } from '../../lib/manifest.ts'
 import { toCompare, toSchool } from '../../lib/router.ts'
 import type { SchoolFacts, WizardFacts } from '../../lib/startFacts.ts'
-import { matchSchools, type ListId, type ResultList } from '../../lib/startMatch.ts'
+import { courseLevel, matchSchools, type ListId, type ResultList } from '../../lib/startMatch.ts'
 import type { RunState } from '../../lib/startUrl.ts'
 import { saidText } from './answers.ts'
 import { Icon } from './icons.tsx'
@@ -23,8 +23,10 @@ type Props = {
   onRestart: () => void
 }
 
-/** The research area a list opens on Compare. */
-function compareTopic(id: ListId): string | null {
+/** The research area a list opens on Compare. Its course rows are Upper School ones, so a
+ *  list of younger children's courses opens nothing. */
+function compareTopic(id: ListId, grade: string | undefined): string | null {
+  if (id === 'courses' && courseLevel(grade) !== 'upper') return null
   if (id === 'overall') return 'college-support'
   if (id === 'tuition') return 'financial-aid-tuition'
   if (id === 'near') return null
@@ -33,8 +35,8 @@ function compareTopic(id: ListId): string | null {
 
 /** A Compare link for a list's first TOP_ROWS, open or not, and how many of them it opens:
  *  Compare may not cover them all. Null when it covers fewer than two. */
-function compareLink(list: ResultList): { href: string; n: number } | null {
-  const topic = compareTopic(list.id)
+function compareLink(list: ResultList, grade: string | undefined): { href: string; n: number } | null {
+  const topic = compareTopic(list.id, grade)
   if (!topic || !comparableTopics.some((t) => t.slug === topic)) return null
   const allowed = new Set(compareSchoolsFor(topic).map((s) => s.slug))
   const slugs = list.rows.slice(0, TOP_ROWS).map((r) => r.school.slug).filter((s) => allowed.has(s))
@@ -125,7 +127,7 @@ export function ResultsView({ words, facts, state, headingRef, onList, onMore, o
             role="tabpanel"
             aria-labelledby={`wz-tab-${open.id}`}
           >
-            <OpenList key={open.id} words={words} list={open} state={state} ordered={!results.noRatings} onMore={onMore} />
+            <OpenList key={open.id} words={words} facts={facts} list={open} state={state} ordered={!results.noRatings} onMore={onMore} />
           </section>
         </>
       )}
@@ -189,8 +191,9 @@ function SchoolsWithWhy({ title, schools, ruledOut = false, open }: {
   )
 }
 
-function OpenList({ words, list, state, ordered, onMore }: {
+function OpenList({ words, facts, list, state, ordered, onMore }: {
   words: StartWords
+  facts: WizardFacts
   list: ResultList
   state: RunState
   ordered: boolean
@@ -200,11 +203,19 @@ function OpenList({ words, list, state, ordered, onMore }: {
   const { grade, area } = state.answers
   const { id, rows, missing } = list
   const extra = rows.length - TOP_ROWS
-  const link = compareLink(list)
+  const link = compareLink(list, grade)
   // The Compare button always opens the first TOP_ROWS. A longer list has to say so, and
   // to say how many of those Compare covers.
   const top = extra <= 0 ? null : { top: TOP_ROWS, n: link?.n ?? 0 }
   const some = top !== null && top.n < top.top
+  const topicHow = (topic: TopicId) => {
+    if (topic === 'aftercare' && !grade) return w('topic.aftercare.howAny')
+    if (topic === 'courses') return w(`topic.courses.how.${courseLevel(grade)}`)
+    if (topic === 'ncPublic' && facts.ncPublic) {
+      return w('topic.ncPublic.how', { from: String(facts.ncPublic.from), to: String(facts.ncPublic.to) })
+    }
+    return w(`topic.${topic}.how`)
+  }
   const [title, how, compare] =
     id === 'overall'
       ? [
@@ -222,7 +233,7 @@ function OpenList({ words, list, state, ordered, onMore }: {
           ? [w('list.near.title'), w(ordered ? 'list.near.howFit' : 'list.near.howName', { area: w(`q.area.opt.${area}`) }), '']
           : [
               w(`topic.${id satisfies TopicId}.list`),
-              w(id === 'aftercare' && !grade ? 'topic.aftercare.howAny' : `topic.${id}.how`),
+              topicHow(id),
               top ? w(some ? 'list.compareTopicSome' : 'list.compareTopicTop', top) : w('list.compareTopic'),
             ]
 

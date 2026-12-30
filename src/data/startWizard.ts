@@ -14,7 +14,7 @@ export type Mode = 'quick' | 'thorough'
 
 /** What a rating question measures. Each has a scorer in src/lib/startMatch.ts. */
 export const TOPICS = [
-  'classes', 'college', 'advanced', 'stem', 'pipeline', 'sportsChoice', 'arts', 'clubs',
+  'classes', 'courses', 'college', 'ncPublic', 'advanced', 'stem', 'pipeline', 'sportsChoice', 'arts', 'clubs',
   'travel', 'support', 'aftercare', 'summer', 'bus', 'aid',
 ] as const
 export type TopicId = (typeof TOPICS)[number]
@@ -22,7 +22,9 @@ export type TopicId = (typeof TOPICS)[number]
 /** The research area each topic opens on Compare, or null when Compare has no rows for it. */
 export const TOPIC_COMPARE: Record<TopicId, string | null> = {
   classes: null,
+  courses: 'course-offerings',
   college: 'college-support',
+  ncPublic: 'college-support',
   advanced: 'course-offerings',
   stem: 'student-clubs',
   pipeline: 'sports',
@@ -71,15 +73,17 @@ export type RatingQuestion = { id: TopicId; cat: CategoryId; quick: boolean; kin
 export type RankQuestion = { id: 'rank'; cat: CategoryId; quick: boolean; kind: 'rank' }
 export type Question = ChoiceQuestion | RatingQuestion | RankQuestion
 
-/** The 20 questions, in order. Thorough asks all of them; Quick asks the 10 marked `quick`. */
+/** The 22 questions, in order. Thorough asks all of them; Quick asks the 11 marked `quick`. */
 export const QUESTIONS: readonly Question[] = [
   { id: 'grade', cat: 'basics', quick: true, kind: 'choice', must: true, values: ['tk', 'lower', 'middle', 'upper'] },
   { id: 'faith', cat: 'basics', quick: true, kind: 'choice', must: true, values: ['faith', 'secular', 'any'] },
   { id: 'budget', cat: 'basics', quick: true, kind: 'choice', must: true, values: ['20000', '25000', '30000', 'any'] },
   { id: 'area', cat: 'basics', quick: true, kind: 'choice', must: false, values: ['south', 'central', 'north', 'west', 'any'] },
-  { id: 'size', cat: 'basics', quick: false, kind: 'choice', must: false, values: ['small', 'medium', 'large', 'any'] },
+  { id: 'size', cat: 'basics', quick: false, kind: 'choice', must: false, values: ['small', 'medium', 'mediumUp', 'large', 'any'] },
   { id: 'classes', cat: 'class', quick: true, kind: 'rating', scale: 'importance' },
+  { id: 'courses', cat: 'class', quick: true, kind: 'rating', scale: 'importance' },
   { id: 'college', cat: 'class', quick: true, kind: 'rating', scale: 'importance' },
+  { id: 'ncPublic', cat: 'class', quick: false, kind: 'rating', scale: 'importance' },
   { id: 'advanced', cat: 'class', quick: false, kind: 'rating', scale: 'importance' },
   { id: 'stem', cat: 'class', quick: false, kind: 'rating', scale: 'importance' },
   { id: 'pipeline', cat: 'beyond', quick: true, kind: 'rating', scale: 'importance' },
@@ -87,7 +91,7 @@ export const QUESTIONS: readonly Question[] = [
   { id: 'arts', cat: 'beyond', quick: true, kind: 'rating', scale: 'importance' },
   { id: 'clubs', cat: 'beyond', quick: true, kind: 'rating', scale: 'importance' },
   { id: 'travel', cat: 'beyond', quick: false, kind: 'rating', scale: 'importance' },
-  { id: 'support', cat: 'daily', quick: false, kind: 'rating', scale: 'need' },
+  { id: 'support', cat: 'daily', quick: false, kind: 'rating', scale: 'importance' },
   { id: 'aftercare', cat: 'daily', quick: false, kind: 'rating', scale: 'need' },
   { id: 'summer', cat: 'daily', quick: false, kind: 'rating', scale: 'need' },
   { id: 'bus', cat: 'daily', quick: false, kind: 'rating', scale: 'need' },
@@ -109,11 +113,13 @@ export function valuesOf(q: Question): readonly string[] {
   return [RANK_DONE]
 }
 
-/** Medium runs from `mediumFrom` to `mediumTo` students, both included. */
+/** Medium runs from `mediumFrom` to `mediumTo` students, both included. "Medium or larger"
+ *  has no upper limit. */
 export const SIZE_LIMITS = { mediumFrom: 600, mediumTo: 1200 }
 
 /** How many schools a list shows before "Show more", and the most its Compare button opens. */
 export const TOP_ROWS = 5
-export const MAX_LISTS = 6
-/** How many rated topics get a list of their own. */
+export const MAX_LISTS = 7
+/** How many rated topics get a list of their own. NC public universities gets one whenever it
+ *  is rated, even outside these. */
 export const MAX_TOPIC_LISTS = 3

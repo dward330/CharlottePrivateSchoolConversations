@@ -1,4 +1,4 @@
-// The Start Here wizard (plan `startherewizard`): 10 or 20 multiple-choice questions,
+// The Start Here wizard (plan `startherewizard`): 11 or 22 multiple-choice questions,
 // then lists of schools to look at first.
 //
 // THE URL IS THE STATE. Every answer lives in the hash (src/lib/startUrl.ts) and
