@@ -1327,13 +1327,13 @@
         "name": "Rapid",
         "time": "Anviwon 2 minit",
         "go": "Kòmanse vèsyon rapid la",
-        "text": "Kesyon debaz yo, plis senk bagay paran yo mande plis: kantite elèv nan klas, inivèsite, espò, atizay ak klib."
+        "text": "Yon ti seri kesyon pou w kòmanse. Yo pale sou laj pitit ou a, lafwa, frè eskolè ak zòn kote w ap chèche a, epi sou kantite elèv nan klas, kou, inivèsite, espò, atizay ak klib."
       },
       "thorough": {
         "name": "Konplè",
         "time": "Anviwon 5 minit",
         "go": "Kòmanse vèsyon konplè a",
-        "text": "Tout sa ki nan vèsyon rapid la, plis gwosè lekòl la, kou avanse, STEM, vwayaj, ak bezwen chak jou tankou bis ak gadri apre lekòl."
+        "text": "Tout sa ki nan vèsyon rapid la, plis gwosè lekòl la, inivèsite piblik NC yo, kou avanse, STEM, vwayaj, ak bezwen chak jou tankou bis ak gadri apre lekòl."
       }
     },
     "promise": {
@@ -1419,17 +1419,20 @@
         "opt": {
           "small": "Piti",
           "medium": "Mwayen",
+          "mediumUp": "Mwayen oswa pi gwo",
           "large": "Gwo",
           "any": "Pa gen preferans"
         },
         "sub": {
           "small": "Mwens pase {{from}} elèv",
           "medium": "{{from}} a {{to}} elèv",
+          "mediumUp": "{{from}} elèv oswa plis",
           "large": "Plis pase {{to}} elèv"
         },
         "said": {
           "small": "Gwosè lekòl: piti",
           "medium": "Gwosè lekòl: mwayen",
+          "mediumUp": "Gwosè lekòl: mwayen oswa pi gwo",
           "large": "Gwosè lekòl: gwo",
           "any": "Nenpòt gwosè"
         }
@@ -1438,9 +1441,17 @@
         "title": "Ki enpòtans yon ti kantite elèv pou chak pwofesè genyen pou ou?",
         "help": "Lè yon pwofesè gen mwens elèv, anjeneral li ka bay chak timoun plis atansyon."
       },
+      "courses": {
+        "title": "Ki enpòtans yon bon chwa kou pou nivo klas pitit ou a genyen pou ou?",
+        "help": "Pou Middle School ak Upper School, nou gade konbyen kou ki sou lis lekòl la, konbyen matyè diferan yo kouvri, ak konbyen depatman ki genyen. Pou Lower School, nou konte matyè diferan yo."
+      },
       "college": {
         "title": "Ki enpòtans bon rezilta pou antre nan inivèsite ki pi byen klase yo genyen pou ou?",
-        "help": "Baze sou klasman U.S. News ak lis chak lekòl segondè bay: inivèsite ki te aksepte elèv li yo, oswa kote gradye li yo te enskri."
+        "help": "Baze sou klasman U.S. News ak lis chak lekòl segondè bay: inivèsite ki te aksepte elèv li yo, oswa kote gradye li yo te enskri. Inivèsite Ivy League yo konte plis pase tout."
+      },
+      "ncPublic": {
+        "title": "Ki enpòtans antre nan pi gwo inivèsite piblik North Carolina yo genyen pou ou?",
+        "help": "UNC-Chapel Hill, NC State, UNC Charlotte, East Carolina, UNC Wilmington ak UNC Greensboro. Baze sou done eta a sou kiyès ki te aplike ak kiyès yo te aksepte."
       },
       "advanced": {
         "title": "Ki enpòtans yon bon chwa kou avanse, tankou AP oswa IB, genyen pou ou?",
@@ -1471,7 +1482,7 @@
         "help": "Echanj, vwayaj pou aprann lang ak vwayaj sèvis aletranje."
       },
       "support": {
-        "title": "Èske pitit ou a ap bezwen sipò pou aprantisaj?",
+        "title": "Ki enpòtans sipò pou aprantisaj genyen pou ou?",
         "help": "Bagay tankou titora, yon espesyalis aprantisaj oswa plis tan pou fè tès."
       },
       "aftercare": {
@@ -1488,21 +1499,21 @@
         "help_other": "Jiskaprezan, nou gen wout bis pou {{count}} lekòl."
       },
       "aid": {
-        "title": "Èske ou gen plan pou w mande èd finansye?",
+        "title": "Èske èd finansye se yon gwo faktè pou fanmi w?",
         "help": "Gen lekòl ki di ki pousantaj elèv oswa fanmi ki resevwa èd.",
         "opt": {
-          "yes": "Wi",
-          "maybe": "Petèt",
-          "no": "Non"
+          "yes": "Wi, yon gwo faktè",
+          "maybe": "Yon ti faktè",
+          "no": "Se pa yon faktè"
         },
         "said": {
-          "yes": "Ap mande èd finansye",
-          "maybe": "Ka mande èd finansye"
+          "yes": "Èd finansye: yon gwo faktè",
+          "maybe": "Èd finansye: yon ti faktè"
         }
       },
       "rank": {
         "title": "Mete sa ki enpòtan pou ou an lòd",
-        "help": "Kenbe pwaye a pou w trennen yon ranje, oswa sèvi ak flèch yo. Ranje ki anwo nèt la konte plis pase tout."
+        "help": "Kenbe pwaye a pou w trennen yon ranje, oswa sèvi ak flèch yo. Plis yon ranje pi wo, se plis li konte."
       }
     },
     "answer": {
@@ -1524,8 +1535,8 @@
       "maybe": "{{topic}}: sa t ap bon"
     },
     "rank": {
-      "most": "Sa ki konte plis",
-      "least": "Sa ki konte mwens",
+      "most": "Sa ki pi enpòtan pou ou",
+      "least": "Sa ki mwens enpòtan pou ou",
       "youSaid": "Ou te di: {{answer}}",
       "up": "Deplase anwo: {{topic}}",
       "down": "Deplase anba: {{topic}}",
@@ -1534,29 +1545,45 @@
     },
     "topic": {
       "classes": {
-        "short": "Mwens elèv pa pwofesè",
+        "short": "Elèv pa pwofesè",
         "list": "Lekòl ki gen mwens elèv pou chak pwofesè",
-        "how": "An lòd dapre kantite elèv pou chak pwofesè, sa ki gen mwens yo an premye, jan chak lekòl bay chif la. Gen lekòl ki konte tout manm pèsonèl akademik yo, pa sèlman pwofesè yo."
+        "how": "An lòd dapre kantite elèv pou chak pwofesè, sa ki gen mwens yo an premye, jan chak lekòl bay chif la. Sa a se pa kantite elèv ki nan yon klas. Pifò lekòl bay yon sèl chif pou tout lekòl la. Gen lekòl ki konte tout manm pèsonèl akademik yo, pa sèlman pwofesè yo."
+      },
+      "courses": {
+        "short": "Chwa kou",
+        "list": "Lekòl ki gen pi bon chwa kou",
+        "how": {
+          "lower": "An lòd dapre konbyen matyè diferan ki sou lis chak lekòl pou Lower School, tankou panyòl, teyat oswa enfòmatik. Lekòl yo pa dekri klas sa yo menm jan.",
+          "middle": "An lòd dapre twa bagay: konbyen kou Middle School ki sou lis chak lekòl, konbyen matyè diferan yo kouvri, ak konbyen domèn matyè ki genyen. Domèn matyè yo konte mwens pase de lòt yo. Yon sèl kou sou lis la ka kouvri plis pase yon matyè. Lekòl yo pa dekri klas sa yo menm jan, epi gen kèk ki bay mwens detay.",
+          "upper": "An lòd dapre twa bagay: konbyen kou Upper School ki sou lis chak lekòl, konbyen matyè diferan yo kouvri, ak konbyen depatman ki genyen. Depatman yo konte mwens pase de lòt yo, paske chak lekòl gwoupe kou li yo jan pa l. Anpil lekòl konte yon kou yon fwa pou chak nivo yo anseye l."
+        }
       },
       "college": {
         "short": "Inivèsite ki pi byen klase",
         "list": "Pi bon rezilta pou inivèsite",
-        "how": "An lòd dapre konbyen nan 75 inivèsite nasyonal ki pi byen klase yo ak 17 inivèsite “Ivy Plus” yo ki sou lis akseptasyon chak lekòl. “Ivy Plus” se uit lekòl Ivy League yo ak nèf lòt, tankou Stanford, MIT ak Duke. Yon lekòl ki bay sèlman lis kote gradye li yo te enskri ap montre mwens inivèsite."
+        "how": "An lòd dapre konbyen nan inivèsite nou dekri anba a ki sou lis akseptasyon chak lekòl, pa dapre konbyen elèv yo te aksepte. Inivèsite Ivy League yo konte plis pase tout, apre yo rès 17 inivèsite “Ivy Plus” yo, apre sa 75 inivèsite nasyonal ki pi byen klase yo. 75 inivèsite atizay liberal ki pi byen klase yo ak 68 inivèsite Power 4 yo konte yon ti kras mwens. Lis 75 ki pi byen klase yo soti nan klasman U.S. News. “Ivy Plus” se uit lekòl Ivy League yo ak nèf lòt, tankou Stanford, MIT ak Duke. Power 4 vle di kat pi gwo konferans espò inivèsite yo. Gen lis ki kouvri plis ane pase lòt, kidonk yo ka montre plis inivèsite. Yon lekòl ki bay sèlman lis kote gradye li yo te enskri ap montre mwens."
+      },
+      "ncPublic": {
+        "short": "Pi gwo inivèsite piblik NC yo",
+        "list": "Pi bon to admisyon nan pi gwo inivèsite piblik NC yo",
+        "lead": "An lòd dapre to admisyon nou ajiste pou sis inivèsite piblik NC, otòn {{from}} rive otòn {{to}}.",
+        "how": "Nou kòmanse ak pousantaj aplikasyon elèv chak lekòl ki te aksepte. Gen kèk nan inivèsite sa yo ki pi difisil anpil pou antre pase lòt, epi elèv chak lekòl pa aplike nan menm inivèsite yo nan menm kantite. Se poutèt sa nou sèvi ak yon sèl melanj fiks sis inivèsite yo pou tout lekòl, dapre kote elèv tout lekòl nou yo aplike. Konsa, yon lekòl pa monte pi wo sèlman paske elèv li yo te aplike nan sa ki pi fasil yo. Nou rapwoche to chak lekòl bò kote mwayèn nan tou. Mwens gen aplikasyon, se plis to yo rapwoche.",
+        "note": "Sa yo se pa to admisyon jeneral inivèsite yo."
       },
       "advanced": {
         "short": "Kou avanse",
         "list": "Lekòl ki gen plis kou avanse",
-        "how": "An lòd dapre kantite kou AP, IB ak lòt kou nivo inivèsite ki nan gid kou chak lekòl."
+        "how": "An lòd dapre kantite kou AP ak IB ki sou lis chak lekòl. Kou Advanced Topics, ki pwòp pa Cannon, konte tou, paske yo gen menm pwa ak yon kou AP."
       },
       "stem": {
         "short": "STEM",
         "list": "Lekòl ki pi fò nan STEM",
-        "how": "An lòd dapre kantite klib STEM, kantite kou syans, matematik ak enfòmatik nivo inivèsite, epi si gen yon ekip robotik. Nou konte sa nou jwenn sou pwòp paj chak lekòl."
+        "how": "An lòd dapre kantite klib STEM, kantite kou syans, matematik ak enfòmatik nivo inivèsite, epi si gen yon ekip robotik. Klib yo ak kou yo konte plis. Nou konte sa nou jwenn sou pwòp paj chak lekòl."
       },
       "pipeline": {
         "short": "Chemen pou espò inivèsite",
         "list": "Pi bon chemen pou espò inivèsite",
-        "how": "An lòd dapre kantite atlèt ki te pran angajman pou jwe nan inivèsite, Klas 2024 rive 2026. Division I (nivo ki pi wo a) ak Power 4 (kat pi gwo konferans li yo) konte plis."
+        "how": "An lòd dapre kantite atlèt ki te pran angajman ak ekip inivèsite Division I (nivo ki pi wo a), Klas 2024 rive 2026. Sa ki te chwazi yon ekip Power 4 (kat pi gwo konferans yo) konte anplis. Nou pa konte lòt nivo yo. Gen lekòl ki pa pibliye yon lis konplè, kidonk vrè chif yo ka pi wo."
       },
       "sportsChoice": {
         "short": "Chwa espò",
@@ -1566,38 +1593,38 @@
       "arts": {
         "short": "Atizay, teyat ak mizik",
         "list": "Pwogram atizay ki pi laj",
-        "how": "An lòd dapre konbyen kalite atizay, mizik ak teyat chak lekòl anseye, selon rechèch nou nan seksyon Atizay yo."
+        "how": "An lòd dapre konbyen kalite atizay, mizik ak teyat chak lekòl anseye, lè nou konte tout klas li yo. Anpil ladan yo anseye sèlman nan Upper School."
       },
       "clubs": {
         "short": "Klib",
         "list": "Lekòl ki gen plis klib",
-        "how": "An lòd dapre kantite klib ki sou lis chak lekòl. Pou lekòl segondè yo, nou konte klib Upper School yo. Pou lekòl K–8 yo, nou konte tout klas yo. Lekòl yo pa konte klib yo menm jan."
+        "how": "An lòd dapre kantite klib ki sou lis chak lekòl. Pou lekòl segondè yo, nou konte klib Upper School yo. Pou lekòl K–8 yo, nou konte tout klas yo. Lekòl yo pa konte klib yo menm jan. Gen kèk ki pa pibliye yon lis konplè, kidonk vrè chif yo ka pi wo."
       },
       "travel": {
         "short": "Vwayaj aletranje",
         "list": "Lekòl ki vwayaje plis aletranje",
-        "how": "An lòd dapre kantite peyi vwayaj chak lekòl te rive ladan yo."
+        "how": "An lòd dapre kantite peyi vwayaj chak lekòl te rive ladan yo. Done nou yo kouvri de a senk ane lekòl, kidonk yon lekòl nou gen plis ane pou li ka montre plis peyi."
       },
       "support": {
         "short": "Sipò pou aprantisaj",
-        "list": "Lekòl ki enkli plis sipò pou aprantisaj",
-        "how": "An lòd dapre konbyen nan sèvis sipò nou swiv yo ki enkli nan frè eskolè a, san okenn frè anplis."
+        "list": "Lekòl ki gen plis sèvis sipò pou aprantisaj",
+        "how": "An lòd dapre konbyen nan sèvis sipò nou swiv yo chak lekòl ofri san li pa mansyone okenn frè anplis. Pami yo gen espesyalis aprantisaj, plis tan pou fè tès, sèvis konsèy ak yon enfimyè lekòl. Si yon lekòl pa mansyone frè, mande l pou w ka sèten."
       },
       "aftercare": {
         "short": "Gadri apre lekòl",
         "list": "Gadri apre lekòl ki fini pi ta",
-        "how": "An lòd dapre jiska ki lè gadri apre lekòl la rive pou laj pitit ou a, ak konbyen nan klas laj sa a li kouvri.",
-        "howAny": "An lòd dapre jiska ki lè gadri apre lekòl Lower School la rive."
+        "how": "An lòd dapre jiska ki lè gadri apre lekòl la rive pou laj pitit ou a, ak konbyen nan klas laj sa a li kouvri. Lekòl ki egal yo an lòd dapre jan yo koresponn ak lòt repons ou yo.",
+        "howAny": "An lòd dapre jiska ki lè gadri apre lekòl Lower School la rive. Lekòl ki egal yo an lòd dapre jan yo koresponn ak lòt repons ou yo."
       },
       "summer": {
         "short": "Kan ete",
         "list": "Lekòl ki gen plis chwa kan ete",
-        "how": "An lòd dapre kantite chwa kan ki sou lis chak lekòl. Lekòl yo pa konte kan yo menm jan. Anpil ladan yo konte yon kan yon fwa pou chak semèn li fèt, epi gen kèk ki konte l yon sèl fwa an tou."
+        "how": "An lòd dapre kantite chwa kan ki sou lis chak lekòl. Nou sèvi ak lis kan ki pi resan nou genyen pou chak lekòl, kidonk se pa menm ete a pou tout lekòl. Lekòl yo pa konte kan yo menm jan. Anpil ladan yo konte yon kan yon fwa pou chak semèn li fèt, epi gen kèk ki konte l yon sèl fwa an tou."
       },
       "bus": {
         "short": "Bis lekòl",
         "list": "Lekòl ki gen bis",
-        "how": "Lekòl ki gen wout bis oswa zòn ranmasaj yo nan rechèch nou an premye, epi nenpòt lòt lekòl ki mete yon bis nan lis frè li yo."
+        "how": "Lekòl ki gen wout bis oswa zòn ranmasaj yo nan rechèch nou an premye, epi nenpòt lòt lekòl ki mete yon bis nan lis frè li yo. Lekòl ki egal yo an lòd dapre jan yo koresponn ak lòt repons ou yo."
       },
       "aid": {
         "short": "Èd finansye",
@@ -1613,7 +1640,7 @@
       "listsAria": "Lis rezilta yo",
       "change": "Chanje repons mwen yo",
       "noRatings": "Ou sote kesyon sou sa ki pi enpòtan pou ou yo, kidonk nou pa ka mete lekòl yo an lòd dapre jan yo koresponn ak ou. Men sa nou ka montre w ak repons ou bay yo.",
-      "fine": "Lis sa yo se yon kote pou w kòmanse. Yo pa yon klasman ki di ki lekòl ki pi bon. Yo sèvi sèlman ak sa chak lekòl pibliye ak sa nou fè rechèch sou li jiskaprezan, kidonk lè yon chif manke, nou montre l kòm yon mank. Ouvri yon lekòl pou w li tout rechèch nou sou li.",
+      "fine": "Lis sa yo se yon kote pou w kòmanse. Yo pa yon klasman ki di ki lekòl ki pi bon. Yo sèvi sèlman ak sa chak lekòl pibliye, done admisyon eta a, ak sa nou fè rechèch sou li jiskaprezan, kidonk lè yon chif manke, nou montre l kòm yon mank. Ouvri yon lekòl pou w li tout rechèch nou sou li.",
       "noList": "{{topic}}: pa gen lis, paske nou pa t kapab mete okenn lekòl ki ranpli kondisyon obligatwa ou yo ladan l",
       "out_one": "{{count}} lekòl pa nan lis la akòz kondisyon obligatwa ou yo",
       "out_other": "{{count}} lekòl pa nan lis la akòz kondisyon obligatwa ou yo"
@@ -1622,7 +1649,7 @@
       "overall": {
         "tab": "Koresponn pi byen",
         "title": "Lekòl ki koresponn pi byen an jeneral",
-        "how": "An lòd dapre jan chak lekòl koresponn ak tout sa ou evalye. Pi gwo priyorite ou yo konte plis.",
+        "how": "An lòd dapre jan chak lekòl koresponn ak repons ou yo, ansanm ak zòn nan ak gwosè lekòl la si ou te chwazi yo. Plis ou te di yon sijè enpòtan, epi plis ou mete l wo, se plis li konte. Lè nou pa gen chif pou yon lekòl sou yon sijè, li pa jwenn okenn pwen pou sijè sa a, kidonk li ka desann pi ba nan lis la.",
         "compare": "Konpare lekòl sa yo kòtakòt",
         "compareTop": "Konpare premye {{top}} lekòl yo kòtakòt",
         "compareSome": "Konpare {{n}} nan premye {{top}} lekòl yo kòtakòt"
@@ -1633,12 +1660,13 @@
         "compare": "Konpare frè eskolè yo kòtakòt",
         "compareTop": "Konpare frè eskolè nan premye {{top}} lekòl yo",
         "how": {
-          "tk": "An lòd dapre frè eskolè lekòl la bay pou ane anvan kindergarten an, anvan nenpòt èd finansye.",
-          "lower": "An lòd dapre frè eskolè lekòl la bay pou Lower School, anvan nenpòt èd finansye. Klas pou timoun ki pi piti yo souvan koute mwens. Gen lekòl ki mande pri Middle School yo depi klas 5.",
+          "tk": "An lòd dapre frè eskolè jounen konplè lekòl la bay pou ane anvan kindergarten an, anvan nenpòt èd finansye. Gen lekòl ki ofri yon demi-jounen tou, pou mwens kòb.",
+          "lower": "An lòd dapre frè eskolè lekòl la bay pou dènye klas Lower School la, anvan nenpòt èd finansye. Klas pou timoun ki pi piti yo souvan koute mwens. Gen lekòl ki mande plis kòb apati klas 5.",
           "middle": "An lòd dapre frè eskolè lekòl la bay pou Middle School, anvan nenpòt èd finansye.",
           "upper": "An lòd dapre frè eskolè lekòl la bay pou Upper School, anvan nenpòt èd finansye.",
           "any": "An lòd dapre frè eskolè jounen konplè ki pi ba a, nan nenpòt klas, ki disponib pou tout fanmi, anvan nenpòt èd finansye."
-        }
+        },
+        "fees": "Pri {{school}} gen ladan l frè obligatwa li yo."
       },
       "near": {
         "tab": "Toupre lakay",
@@ -1646,6 +1674,7 @@
         "howFit": "Lekòl nan {{area}} ki ranpli kondisyon obligatwa ou yo. Sa ki koresponn pi byen yo an premye.",
         "howName": "Lekòl nan {{area}} ki ranpli kondisyon obligatwa ou yo, nan lòd alfabetik."
       },
+      "howLabel": "Kijan nou mete lis sa a an lòd:",
       "compareTopic": "Konpare lekòl sa yo sou sijè sa a",
       "compareTopicTop": "Konpare premye {{top}} lekòl yo sou sijè sa a",
       "compareTopicSome": "Konpare {{n}} nan premye {{top}} lekòl yo sou sijè sa a",
@@ -1680,14 +1709,14 @@
       "IB": "IB"
     },
     "span": {
-      "9": "Klas 9–{{to}}",
       "age2": "Laj 2 an rive nan klas {{to}}",
       "preschool": "Preschool–{{to}}",
       "prek": "PreK–{{to}}",
       "jrk": "JrK–{{to}}",
       "jk": "JK–{{to}}",
       "tk": "TK–{{to}}",
-      "k": "K–{{to}}"
+      "k": "K–{{to}}",
+      "9": "Klas 9–{{to}}"
     },
     "faithTie": "Baze sou lafwa: {{tradition}}",
     "noTie": "Pa gen lyen ak yon relijyon",
@@ -1721,6 +1750,10 @@
         "faculty": "Gen {{num}} elèv pou chak manm pèsonèl akademik",
         "instructor": "Gen {{num}} elèv pou chak enstriktè"
       },
+      "ivy": {
+        "accepted": "Gen elèv ki te aksepte nan {{n}} pami {{of}} inivèsite Ivy League yo",
+        "enrolled": "Gen gradye ki te enskri nan {{n}} pami {{of}} inivèsite Ivy League yo"
+      },
       "top75": {
         "accepted": "Gen elèv ki te aksepte nan {{n}} pami {{of}} inivèsite nasyonal ki pi byen klase yo",
         "enrolled": "Gen gradye ki te enskri nan {{n}} pami {{of}} inivèsite nasyonal ki pi byen klase yo"
@@ -1729,6 +1762,36 @@
         "accepted": "Gen elèv ki te aksepte nan {{n}} pami {{of}} inivèsite “Ivy Plus” yo",
         "enrolled": "Gen gradye ki te enskri nan {{n}} pami {{of}} inivèsite “Ivy Plus” yo"
       },
+      "lac75": {
+        "accepted": "Gen elèv ki te aksepte nan {{n}} pami {{of}} inivèsite atizay liberal ki pi byen klase yo",
+        "enrolled": "Gen gradye ki te enskri nan {{n}} pami {{of}} inivèsite atizay liberal ki pi byen klase yo"
+      },
+      "power4": {
+        "accepted": "Gen elèv ki te aksepte nan {{n}} pami {{of}} inivèsite Power 4 yo",
+        "enrolled": "Gen gradye ki te enskri nan {{n}} pami {{of}} inivèsite Power 4 yo"
+      },
+      "courses": {
+        "middle_one": "Gen {{num}} kou Middle School",
+        "middle_other": "Gen {{num}} kou Middle School",
+        "upper_one": "Gen {{num}} kou Upper School",
+        "upper_other": "Gen {{num}} kou Upper School"
+      },
+      "subjects": {
+        "lower_one": "Gen {{num}} matyè nan Lower School",
+        "lower_other": "Gen {{num}} matyè diferan nan Lower School",
+        "middle_one": "Gen {{num}} matyè",
+        "middle_other": "Gen {{num}} matyè diferan",
+        "upper_one": "Gen {{num}} matyè",
+        "upper_other": "Gen {{num}} matyè diferan"
+      },
+      "areas_one": "Gen {{num}} domèn matyè",
+      "areas_other": "Gen {{num}} domèn matyè",
+      "departments_one": "Gen {{num}} depatman",
+      "departments_other": "Gen {{num}} depatman",
+      "ncAdjusted": "Anviwon {{percent}} aplikasyon te aksepte, apre ajisteman nou",
+      "ncPooled": "Tout sis yo ansanm: {{percent}} ({{accepted}} nan {{applied}} aplikasyon)",
+      "ncBrief": "Pi gwo inivèsite piblik NC yo: {{percent}} te aksepte ({{accepted}} nan {{applied}} aplikasyon)",
+      "ncCampus": "{{name}}: {{percent}} ({{accepted}} nan {{applied}})",
       "advancedOne": "Ofri {{n}} kou {{type}}",
       "advancedTwo": "Ofri {{n1}} kou {{type1}} ak {{n2}} kou {{type2}}",
       "stemCourses_one": "Anseye {{num}} kou syans, matematik oswa enfòmatik nivo inivèsite",
@@ -1750,8 +1813,8 @@
       "clubsUpper_other": "Gen {{num}} klib Upper School sou lis li",
       "countries_one": "Fè vwayaj nan {{num}} peyi",
       "countries_other": "Fè vwayaj nan {{num}} peyi",
-      "support_one": "Enkli {{num}} sèvis sipò nan frè eskolè a",
-      "support_other": "Enkli {{num}} sèvis sipò nan frè eskolè a",
+      "support_one": "Gen {{num}} sèvis sipò san okenn frè anplis mansyone",
+      "support_other": "Gen {{num}} sèvis sipò san okenn frè anplis mansyone",
       "pickup": {
         "all": "Gen gadri apre lekòl jiska {{time}}",
         "through": "Gen gadri apre lekòl jiska {{time}}, rive nan klas {{grade}}",
@@ -1776,7 +1839,9 @@
     },
     "gap": {
       "classes": "Pa gen chif ki pibliye pou kantite elèv pa pwofesè",
+      "courses": "Nou pa jwenn lis kou oswa lis matyè pou klas sa yo",
       "college": "Rezilta pou inivèsite poko nan rechèch nou",
+      "ncPublic": "To admisyon nan inivèsite NC yo poko nan rechèch nou",
       "advanced": "Kou avanse yo poko nan rechèch nou",
       "stem": "STEM poko nan rechèch nou",
       "pipeline": "Angajman inivèsite atlèt yo poko nan rechèch nou",
@@ -1790,7 +1855,9 @@
       "bus": "Sèvis bis la poko nan rechèch nou",
       "aid": "Pousantaj elèv oswa fanmi ki resevwa èd pa pibliye",
       "endsAt8": {
+        "courses": "Fini nan klas 8, kidonk pa gen kou lekòl segondè",
         "college": "Fini nan klas 8, kidonk pa gen rezilta pou inivèsite",
+        "ncPublic": "Fini nan klas 8, kidonk pa gen rezilta pou inivèsite",
         "advanced": "Fini nan klas 8, kidonk pa gen kou AP oswa IB",
         "stem": "Fini nan klas 8, kidonk pa gen kou AP oswa IB",
         "pipeline": "Fini nan klas 8, kidonk pa gen angajman ak inivèsite"
