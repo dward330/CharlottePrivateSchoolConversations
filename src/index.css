@@ -7718,7 +7718,8 @@ a.cs-college-name:focus-visible {
   display: flex;
   flex-direction: column;
 }
-.wz-out li { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font-size: 14.5px; }
+/* No row gap: on a phone the reason wraps under its own school, not the next one. */
+.wz-out li { display: flex; flex-wrap: wrap; align-items: center; gap: 0 10px; padding-bottom: 8px; font-size: 14.5px; }
 .wz-out a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .wz-out-why { color: var(--wz-soft); }
 .wz-fine { margin: 18px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--wz-soft); max-width: 760px; }
