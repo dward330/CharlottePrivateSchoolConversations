@@ -241,3 +241,25 @@ Interface text only: no overlay work.
 - Rows past the fifth will show a true zero more often, such as "Accepted at 0 of the 17 “Ivy Plus”
   colleges" for Hickory Grove Christian. — **default:** keep them. They match Compare, and hiding a zero
   would hide a fact. Show the user one at the English review.
+
+## Implementation notes
+
+### Phase 1, 2026-12-30
+
+Built as planned, with these differences:
+
+- **Place numbers.** Drawing the design showed "10" breaking onto two lines, because the number
+  column (`.wz-res-n`) was sized for one digit. It is now 36px wide and never wraps.
+- **Badges on the "not on this list" line are not struck through.** The struck badge means "ruled out",
+  and these schools fit. The shared markup takes a `ruledOut` flag.
+- **The open design page shows the art, theater and music list** (`&list=arts&more=1`), not Best overall
+  fit. Best overall fit never leaves a school out, so it could not show the new line.
+- **The "Show more" audit step has its own link** in `audit_page_views.mjs`: the answers that audit
+  gives leave five schools or fewer, so its results have no button.
+- **`check:chrome` does not list the new keys.** It checks only skipped data fields. In Phase 2, compare
+  the key sets of the ten catalogs directly instead.
+- `DATA-SCHEMA.md` did not change when regenerated.
+
+Each new `check:wizard` rule was seen to fail on a deliberate break in a scratch copy. With every row
+counted as recommended, a school kept out of every top five was no longer reported, which is the trap
+step 7 warned of.
