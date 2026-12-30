@@ -404,3 +404,31 @@ the wording.
   $15,041? — **default:** yes, with a note saying who pays that price.
 - STEM weights are clubs 40%, courses 40%, robotics 20%. — **default:** use these, and show the user the
   resulting order at the English review.
+
+## Implementation notes
+
+Phase 1 was built on 2026-12-29. What differs from the steps above:
+
+- **`src/lib/startSources.ts` is an extra file.** It gathers one school's facts from the data
+  modules. The page and `check:wizard` both use it, so the check tests what the page shows.
+- **`perTeacherRange` is an extra optional field** on `numbers`, for a school that publishes a
+  range instead of one ratio.
+- **The banner's NEW tab hangs under the colored stripe** and does not straddle the top edge.
+  The tab is white, and on the light page a white tab outside the banner would not be seen. It
+  was drawn in the design file after the CSS was written, not before.
+- **"Faith-based: Baptist"** is the wording on a school row, not "Faith-based (Baptist)". It
+  avoids brackets inside brackets for "Presbyterian (PCA)".
+- **The ordering rows are tighter at 560px and below**, so each row fits a phone.
+- **The browser audits visit the wizard.** `scripts/audit_scope.mjs` lists seven site pages, and
+  `--site-only` visits those alone.
+- **`CSS_CHUNK_MAX` in `scripts/design_capture.mjs` went from 48 to 56 KB**, because the new styles
+  spilled into a fifth chunk that no design page links.
+
+Known, not changed here:
+
+- `audit:rtlpunct` reports two lines on the Farsi and Arabic home pages. They are the banner's
+  two sentences, still English until Phase 2. Run it again in Phase 2; it must be clean then.
+- `audit:newcontent` reports six findings in SouthLake Christian's side contents list, where a NEW
+  tag makes a long area name wrap. `main` reports the same six.
+- Carmel Christian's site asked for a captcha partway through the STEM research, so its STEM
+  record says it is incomplete.
