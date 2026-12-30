@@ -7681,8 +7681,9 @@ a.cs-college-name:focus-visible {
 .wz-fit-segs { display: flex; gap: 3px; }
 .wz-fit-segs i { width: 22px; height: 10px; border: 1.5px solid var(--ci); }
 .wz-fit-segs i.is-full { background: var(--ci); }
-/* On its own line, clear of the last school above it and the Compare link below. */
-.wz-more { display: flex; width: fit-content; margin-top: 16px; }
+/* On its own line, clear of the last school above it and the Compare link below. "Show fewer"
+   scrolls the button back into view, and the margin keeps it out from under the sticky header. */
+.wz-more { display: flex; width: fit-content; margin-top: 16px; scroll-margin-top: 80px; }
 .wz-compare {
   display: inline-flex;
   align-items: center;

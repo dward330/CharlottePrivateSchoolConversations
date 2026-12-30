@@ -92,16 +92,20 @@ export type Row = {
 }
 
 export type ListId = 'overall' | 'tuition' | 'near' | TopicId
+/** Schools that fit but that a topic cannot place, by name, and why. */
+export type Missing = { school: SchoolFacts; gap: Gap }[]
 export type ResultList = {
   id: ListId
   cat: CategoryId
   rows: Row[]
-  /** On a topic list: the schools that fit but that the topic cannot place, by name, and why. */
-  missing: { school: SchoolFacts; gap: Gap }[]
+  /** Empty on every list that is not a topic's. */
+  missing: Missing
 }
 
 export type Results = {
   lists: ResultList[]
+  /** Topics that would have a list of their own, but that can place no school that fits. */
+  noList: { topic: TopicId; missing: Missing }[]
   fits: SchoolFacts[]
   leftOut: { school: SchoolFacts; reason: LeftOutReason }[]
   /** Schools fit, but nothing was rated, so there is no order of fit to show. */
@@ -414,16 +418,22 @@ export function matchSchools(facts: WizardFacts, input: MatchInput): Results {
   }
 
   const lists: ResultList[] = []
-  const add = (id: ListId, cat: CategoryId, rows: Row[], missing: ResultList['missing'] = []) => {
+  const add = (id: ListId, cat: CategoryId, rows: Row[], missing: Missing = []) => {
     if (rows.length && lists.length < MAX_LISTS) lists.push({ id, cat, rows, missing })
   }
 
   if (hasFit) add('overall', 'rank', [...fits].sort(byFit).map(fitRow))
 
+  const noList: Results['noList'] = []
   for (const topic of rated.slice(0, MAX_TOPIC_LISTS)) {
     const result = new Map(fits.map((s) => [s.slug, scoreTopic(topic.id, s, facts, band)]))
     const score = (s: SchoolFacts) => result.get(s.slug)!.score
     const placed = (s: SchoolFacts) => score(s) != null && !result.get(s.slug)!.nothing
+    const missing = fits
+      .filter((s) => !placed(s))
+      .sort((a, b) => (a.name < b.name ? -1 : 1))
+      .map((school) => ({ school, gap: result.get(school.slug)!.gap! }))
+    if (fits.length > 0 && missing.length === fits.length) noList.push({ topic: topic.id, missing })
     add(
       topic.id,
       topic.cat,
@@ -434,10 +444,7 @@ export function matchSchools(facts: WizardFacts, input: MatchInput): Results {
           const { facts: [headline, ...rest], gap } = result.get(s.slug)!
           return row(s, { headline, facts: rest, gap })
         }),
-      fits
-        .filter((s) => !placed(s))
-        .sort((a, b) => (a.name < b.name ? -1 : 1))
-        .map((school) => ({ school, gap: result.get(school.slug)!.gap! })),
+      missing,
     )
   }
 
@@ -461,6 +468,7 @@ export function matchSchools(facts: WizardFacts, input: MatchInput): Results {
 
   return {
     lists,
+    noList,
     fits,
     leftOut,
     noRatings: fits.length > 0 && !hasFit,

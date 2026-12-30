@@ -17,6 +17,8 @@
  *   - no result has more than 6 lists;
  *   - every school that fits is on each list or named under it with a gap, never both. Close
  *     to home is the exception: it holds only the schools in the chosen area;
+ *   - each of the topics that count the most has a list, or is named as having none, with
+ *     every school that fits and its gap;
  *   - every score is from 0 to 1, and no school is both listed and left out;
  *   - every school has a STEM row whose counts equal its record in
  *     source-material/student-clubs/_stem/;
@@ -470,6 +472,15 @@ function checkResult(world, input, label) {
       if (row.fit && !(row.fit.score >= 0 && row.fit.score <= 1)) say(`${row.school.slug} has a fit of ${row.fit.score}`)
     }
   }
+  if (r.fits.length) {
+    const top = M.ratedTopics(input).slice(0, SW.MAX_TOPIC_LISTS).map((t) => t.id)
+    const told = [...r.lists.map((l) => l.id).filter((id) => SW.TOPICS.includes(id)), ...r.noList.map((x) => x.topic)]
+    if (!same([...top].sort(), [...told].sort())) say('a topic has neither a list nor a line saying why, or has both')
+    for (const { topic, missing } of r.noList) {
+      if (!same(missing.map((x) => x.school.slug).sort(), r.fits.map((s) => s.slug).sort())) say(`"${topic}" has no list, and does not name every school that fits`)
+      if (missing.some((x) => x.gap?.topic !== topic || !x.gap.why)) say(`"${topic}" has no list, and a school with no reason`)
+    }
+  } else if (r.noList.length) say('no school fits, but a topic is named as having no list')
   if (r.fits.length + r.leftOut.length !== world.schools.length) say('a school is neither in nor out')
   if (r.fits.length > 0 && !r.lists.length) say('schools fit, but there is no list')
   return seen

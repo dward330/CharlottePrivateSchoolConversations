@@ -553,7 +553,7 @@ and [`src/data/transportation/README.md`](src/data/transportation/README.md).
 the home page. Its design is the design project page *Start Here Wizard*. The questions are in
 `src/data/startWizard.ts`, the facts in `src/lib/startFacts.ts` and `startSources.ts`, the matching in
 `src/lib/startMatch.ts`, and the text in the `wizard.*` locale keys. `npm run check:wizard` (in the
-build) holds the rules below, and that every school can appear on a list.
+build) holds the rules below, and that every school can appear in the first five of a list.
 
 **It holds no research of its own except the STEM counts** (`src/data/stemPrograms.ts`, counted from
 `source-material/student-clubs/_stem/`). Everything else is read from data the app already shows, so
@@ -578,7 +578,7 @@ does not.
 (user, 2026-12-30, plan `startshowmore`): "Show N more schools" opens the rest in place, the tab
 badge counts them all, and the Compare button stays on the first five and says so. **A topic list
 names the schools that fit but that it cannot place, each with its gap wording**, in a closed line
-below. `check:wizard` holds each list plus that line to the schools that fit, and counts a school as
+below, and a topic that can place no school gets that line in place of a list. `check:wizard` holds each list plus that line to the schools that fit, and counts a school as
 recommended only when it is in a list's first five.
 
 **It is the one place that pushes history.** Each question is a `quietPushUrl()` entry, so the phone's

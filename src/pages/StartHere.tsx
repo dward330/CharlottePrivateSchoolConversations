@@ -1,5 +1,5 @@
 // The Start Here wizard (plan `startherewizard`): 10 or 20 multiple-choice questions,
-// then short lists of schools to look at first.
+// then lists of schools to look at first.
 //
 // THE URL IS THE STATE. Every answer lives in the hash (src/lib/startUrl.ts) and
 // nowhere else: no server, no localStorage. So a results link can be shared, a reload

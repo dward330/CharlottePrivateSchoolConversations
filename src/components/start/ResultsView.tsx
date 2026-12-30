@@ -58,7 +58,10 @@ export function ResultsView({ words, facts, state, headingRef, onList, onMore, o
 
   const tabText = (id: ListId) =>
     id === 'overall' || id === 'tuition' || id === 'near' ? w(`list.${id}.tab`) : w(`topic.${id}.short`)
-  const show = (list: ResultList) => onList(list === lists[0] ? null : list.id)
+  /** Open another list, which starts at its first schools again. The open one stays as it is. */
+  const show = (list: ResultList) => {
+    if (list !== open) onList(list === lists[0] ? null : list.id)
+  }
 
   /** Arrow keys, Home and End move between tabs, as a tab list should. */
   const onKeyDown = (e: KeyboardEvent) => {
@@ -139,6 +142,14 @@ export function ResultsView({ words, facts, state, headingRef, onList, onMore, o
           <button type="button" className="wz-btn" onClick={onChange}>{w('results.change')}</button>
         </div>
       )}
+
+      {results.noList.map(({ topic, missing }) => (
+        <SchoolsWithWhy
+          key={topic}
+          title={w('results.noList', { topic: w(`topic.${topic}.short`) })}
+          schools={missing.map(({ school, gap }) => ({ school, why: words.gap(gap) }))}
+        />
+      ))}
 
       {results.leftOut.length > 0 && (
         <SchoolsWithWhy
