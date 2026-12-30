@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, type KeyboardEvent, type RefObject } from 'react'
+import { Fragment, useEffect, useMemo, useRef, type KeyboardEvent, type RefObject } from 'react'
 import { TOPIC_COMPARE, TOP_ROWS, questionsFor, type TopicId } from '../../data/startWizard.ts'
 import { isRtl } from '../../lib/format.ts'
 import { brandOf, comparableTopics, compareSchoolsFor } from '../../lib/manifest.ts'
@@ -204,10 +204,11 @@ function OpenList({ words, facts, list, state, ordered, onMore }: {
   const { id, rows, missing } = list
   const extra = rows.length - TOP_ROWS
   const link = compareLink(list, grade)
-  // The Compare button always opens the first TOP_ROWS. A longer list has to say so, and
-  // to say how many of those Compare covers.
-  const top = extra <= 0 ? null : { top: TOP_ROWS, n: link?.n ?? 0 }
-  const some = top !== null && top.n < top.top
+  // The Compare button always opens the first TOP_ROWS. A longer list has to say so, and any
+  // list has to say when Compare covers only some of them.
+  const shown = Math.min(rows.length, TOP_ROWS)
+  const some = link !== null && link.n < shown
+  const top = extra <= 0 && !some ? null : { top: shown, n: link?.n ?? 0 }
   const topicHow = (topic: TopicId) => {
     if (topic === 'aftercare' && !grade) return w('topic.aftercare.howAny')
     if (topic === 'courses') return w(`topic.courses.how.${courseLevel(grade)}`)
@@ -258,6 +259,9 @@ function OpenList({ words, facts, list, state, ordered, onMore }: {
           <>{w('topic.ncPublic.lead', { from: String(facts.ncPublic.from), to: String(facts.ncPublic.to) })} </>
         )}
         {how}
+        {id === 'tuition' && rows.filter((r) => r.school.priceWithFees).map((r) => (
+          <Fragment key={r.school.slug}> {w('list.tuition.fees', { school: r.school.name })}</Fragment>
+        ))}
         {id === 'ncPublic' && <> <strong>{w('topic.ncPublic.note')}</strong></>}
       </p>
       <ol className="wz-res-list" id="wz-rows" ref={listRef}>

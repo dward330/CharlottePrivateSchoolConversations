@@ -340,6 +340,8 @@ for (const { slug } of manifest.schools) {
     ['colleges', d.colleges === 'enrolled', 'bucket-nu75', /matriculation list/i, 'the college list is where graduates enrolled'],
     ['oldCamps', d.oldCamps === true, 'summer-camps', /summer 20(1\d|2[0-4])\b/i, 'the camp list is from a past summer'],
   ]
+  // A high school with no Lower School has no tuition-lower note, so read its upper one too.
+  states.push(['feesIn', d.feesIn === true, noteOf('tuition-lower', slug) ? 'tuition-lower' : 'tuition-upper', /all-in|plus fees/i, 'its listed price includes fees'])
   for (const [field, set, key, re, means] of states) {
     if (set !== re.test(noteOf(key, slug))) fail(`${slug}: ${field} in startDetails.ts and the Compare note on ${key} disagree on whether ${means}`)
   }
@@ -679,6 +681,14 @@ function newRules() {
     if (!how.includes(words)) fail(`the text above the college list no longer says "${words}"`)
     for (const s of facts.schools) if (s[code] && s[code].of !== of) fail(`${s.slug}: its ${code} cell is out of ${s[code].of}, and the text above the college list says ${of}`)
   }
+
+  // Trips abroad: the text above the list says how many school years the records cover.
+  const tripYears = VALUE_METRICS.find((m) => m.key === 'travel-countries')
+  const years = Object.values(tripYears.subs).map((t) => parseInt(t, 10))
+  const word = (n) => ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'][n]
+  const span = `${word(Math.min(...years))} to ${word(Math.max(...years))} school years`
+  const travelHow = JSON.parse(readFileSync(at('src/locales/en.json'), 'utf8')).wizard.topic.travel.how
+  if (!travelHow.includes(span)) fail(`the trip records cover ${span}, and the text above the trips list does not say so`)
 
   // NC public universities.
   const counts = facts.schools.flatMap((s) => (s.ncPublic ? [s.ncPublic.universities] : []))

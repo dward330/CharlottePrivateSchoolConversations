@@ -14,6 +14,7 @@
 //   colleges  'enrolled' when the school lists where graduates enrolled, not where
 //             they were accepted
 //   oldCamps  the only camp list found is from a past summer, so it is not counted
+//   feesIn    the listed price is tuition plus the school's required fees
 //   busFrom   a bus on the fee list of a school with no Transportation research yet
 //
 // Ages follow the first question: `lower` is kindergarten to grade 5, `middle` is
@@ -28,6 +29,7 @@ export type StartDetails = {
   aidOf?: 'families'
   colleges?: 'enrolled'
   oldCamps?: true
+  feesIn?: true
   busFrom?: string
 }
 
@@ -48,7 +50,7 @@ export const START_DETAILS: Record<string, StartDetails> = {
   // Its hours come from a page saved in 2020, which the After School section marks stale.
   // That care stops at grade 8 is current.
   'davidson-day': { care: { ...NOT_KNOWN, upper: 'none' } },
-  'gaston-day': { care: { tk: '5:30 PM', lower: '5:30 PM', middle: '5:30 PM', upper: 'none' }, aidFrom: 'k' },
+  'gaston-day': { care: { tk: '5:30 PM', lower: '5:30 PM', middle: '5:30 PM', upper: 'none' }, aidFrom: 'k', feesIn: true },
   'hickory-grove-christian': {
     care: { tk: '5:30 PM', lower: '5:30 PM', middle: '5:30 PM', upper: { until: '5:30 PM', through: 11 } },
     oldCamps: true,

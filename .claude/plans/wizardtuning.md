@@ -275,7 +275,7 @@ the existing `UNC System Admissions` records.
    | `mode.thorough.text` | Everything in Quick, plus school size, NC public universities, advanced classes, STEM, travel, and day-to-day needs like buses and after-school care. |
    | `mode.thorough.go` | Start the thorough version |
    | `q.college.help` | Based on U.S. News rankings and each high school’s list of colleges that accepted its students, or where its graduates enrolled. Ivy League colleges count the most. |
-   | `topic.college.how` | Ordered by the colleges on each school’s acceptance list. Ivy League colleges count the most, then the rest of the 17 “Ivy Plus” colleges, then the top 75 national universities. The top 75 liberal arts colleges and the 68 Power 4 universities count a little less. The top 75 lists come from the U.S. News rankings. “Ivy Plus” is the eight Ivy League schools and nine others, such as Stanford, MIT and Duke. Power 4 means the four biggest college sports conferences. A school that lists only where its graduates enrolled will show fewer colleges. |
+   | `topic.college.how` | Ordered by how many of the colleges below are on each school’s acceptance list, not by how many students got in. Ivy League colleges count the most, then the rest of the 17 “Ivy Plus” colleges, then the top 75 national universities. The top 75 liberal arts colleges and the 68 Power 4 universities count a little less. The top 75 lists come from the U.S. News rankings. “Ivy Plus” is the eight Ivy League schools and nine others, such as Stanford, MIT and Duke. Power 4 means the four biggest college sports conferences. Some lists cover more years than others, so they can show more colleges. A school that lists only where its graduates enrolled will show fewer. |
    | `results.fine` (the closing note; added at review) | These lists are a place to start. They are not a ranking of which school is best. They use only what each school publishes, state admission records and what we have researched so far, so a missing figure is shown as a gap. Open a school to read all of our research on it. |
    | `q.support.title` | How important is learning support to you? |
    | `q.aid.title` | Is financial aid a large factor for your family? |
@@ -310,7 +310,7 @@ the existing `UNC System Admissions` records.
    | `topic.ncPublic.list` | Best admit rates at NC public universities |
    | `list.howLabel` (bold, before the explanation on every ranked list; added at the user’s English review) | How we rank this list: |
    | `topic.ncPublic.lead` (before the `how` text; added at the user’s English review) | Ordered by our adjusted admit rate for six NC public universities, Fall {{from}} to {{to}}. |
-   | `topic.ncPublic.how` | We start with the share of applications from each school’s students that were accepted. Some of these universities are much harder to get into than others, and each school’s students apply to a different mix of them. So we use one fixed mix of the six for every school, based on where students from all our schools apply. That way, a school does not rank higher just because its students applied to the easier ones. When a school’s students sent few applications, we also move its rate toward the average. |
+   | `topic.ncPublic.how` | We start with the share of applications from each school’s students that were accepted. Some of these universities are much harder to get into than others, and each school’s students apply to a different mix of them. So we use one fixed mix of the six for every school, based on where students from all our schools apply. That way, a school does not rank higher just because its students applied to the easier ones. We also move each school’s rates toward the average. The fewer the applications, the more they move. |
    | `topic.ncPublic.note` (bold, after the `how` text; added at the user’s English review) | These are not the universities’ overall admit rates. |
    | `fact.ncAdjusted` | About {{percent}} admitted, after our adjustment |
    | `fact.ncPooled` | All six together: {{percent}} ({{accepted}} of {{applied}} applications) |
@@ -521,3 +521,102 @@ After the four passes, so not re-reviewed by an agent; checked in the built page
   exception is Close to home in name order, which ranks nothing. It was first tried as a prefix in the college and NC
   titles, then moved out so a title names its list. `topic.college.list` is back to its text on `main`, so its nine
   translations stand.
+
+### Review of the list descriptions 2026-12-30
+
+The user asked for an adversarial review of every list's title and explanation, after the four passes. One fresh agent
+found 18 problems, all 18 were confirmed, and the user chose to fix all 18. The fixes were checked by hand on the data and in
+the browser, not by another agent.
+
+- Text: college sports counts only Division I and Power 4; best overall fit names location, size and missing figures;
+  learning support says "no extra fee listed"; advanced classes, colleges, NC public universities (every rate moves
+  toward the average), arts, travel, bus, students per teacher (tab renamed from "Small classes"), after-school care,
+  clubs, summer camps, STEM, and Lower School and pre-kindergarten tuition.
+- Same claim elsewhere, fixed with them: `topic.support.list` and the `fact.support` tags said the services were included in tuition.
+- New: `feesIn` in `startDetails.ts` and `list.tuition.fees`, shown when a school whose price includes its fees is on the
+  tuition list. `check:wizard` holds it to the Compare note, and holds the years in the trips text to the trip records.
+- A list of five or fewer now uses the "Compare {{n}} of the top {{top}}" wording when Compare covers only some of them.
+- Not changed: the ordering step's "The top row counts the most", which a lower-rated topic at the top can disprove.
+
+**The full list of English keys that differ from `main`, for Phase 2.** It replaces the step 8 tables where they
+disagree; the text itself is in `en.json`.
+
+- `mode.quick.text`
+- `mode.thorough.go`
+- `mode.thorough.text`
+- `q.size.opt.mediumUp` (new)
+- `q.size.sub.mediumUp` (new)
+- `q.size.said.mediumUp` (new)
+- `q.courses.title` (new)
+- `q.courses.help` (new)
+- `q.college.help`
+- `q.ncPublic.title` (new)
+- `q.ncPublic.help` (new)
+- `q.support.title`
+- `q.aid.title`
+- `q.aid.opt.yes`
+- `q.aid.opt.maybe`
+- `q.aid.opt.no`
+- `q.aid.said.yes`
+- `q.aid.said.maybe`
+- `topic.classes.short`
+- `topic.classes.how`
+- `topic.courses.short` (new)
+- `topic.courses.list` (new)
+- `topic.courses.how.lower` (new)
+- `topic.courses.how.middle` (new)
+- `topic.courses.how.upper` (new)
+- `topic.college.how`
+- `topic.ncPublic.short` (new)
+- `topic.ncPublic.list` (new)
+- `topic.ncPublic.lead` (new)
+- `topic.ncPublic.how` (new)
+- `topic.ncPublic.note` (new)
+- `topic.advanced.how`
+- `topic.stem.how`
+- `topic.pipeline.how`
+- `topic.arts.how`
+- `topic.clubs.how`
+- `topic.travel.how`
+- `topic.support.list`
+- `topic.support.how`
+- `topic.aftercare.how`
+- `topic.aftercare.howAny`
+- `topic.summer.how`
+- `topic.bus.how`
+- `results.fine`
+- `list.overall.how`
+- `list.tuition.how.tk`
+- `list.tuition.how.lower`
+- `list.tuition.fees` (new)
+- `list.howLabel` (new)
+- `fact.ivy.accepted` (new)
+- `fact.ivy.enrolled` (new)
+- `fact.lac75.accepted` (new)
+- `fact.lac75.enrolled` (new)
+- `fact.power4.accepted` (new)
+- `fact.power4.enrolled` (new)
+- `fact.courses.middle_one` (new)
+- `fact.courses.middle_other` (new)
+- `fact.courses.upper_one` (new)
+- `fact.courses.upper_other` (new)
+- `fact.subjects.lower_one` (new)
+- `fact.subjects.lower_other` (new)
+- `fact.subjects.middle_one` (new)
+- `fact.subjects.middle_other` (new)
+- `fact.subjects.upper_one` (new)
+- `fact.subjects.upper_other` (new)
+- `fact.areas_one` (new)
+- `fact.areas_other` (new)
+- `fact.departments_one` (new)
+- `fact.departments_other` (new)
+- `fact.ncAdjusted` (new)
+- `fact.ncPooled` (new)
+- `fact.ncBrief` (new)
+- `fact.ncCampus` (new)
+- `fact.support_one`
+- `fact.support_other`
+- `gap.courses` (new)
+- `gap.ncPublic` (new)
+- `gap.endsAt8.courses` (new)
+- `gap.endsAt8.ncPublic` (new)

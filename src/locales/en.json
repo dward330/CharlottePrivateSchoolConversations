@@ -1544,9 +1544,9 @@
     },
     "topic": {
       "classes": {
-        "short": "Small classes",
+        "short": "Students per teacher",
         "list": "Fewest students per teacher",
-        "how": "Ordered by students per teacher, fewest first, as each school reports it. Some schools count all faculty, not only teachers."
+        "how": "Ordered by students per teacher, fewest first, as each school reports it. This is not class size. Most schools give one figure for the whole school. Some schools count all faculty, not only teachers."
       },
       "courses": {
         "short": "Range of courses",
@@ -1560,29 +1560,29 @@
       "college": {
         "short": "Top-ranked colleges",
         "list": "Strongest college results",
-        "how": "Ordered by the colleges on each school’s acceptance list. Ivy League colleges count the most, then the rest of the 17 “Ivy Plus” colleges, then the top 75 national universities. The top 75 liberal arts colleges and the 68 Power 4 universities count a little less. The top 75 lists come from the U.S. News rankings. “Ivy Plus” is the eight Ivy League schools and nine others, such as Stanford, MIT and Duke. Power 4 means the four biggest college sports conferences. A school that lists only where its graduates enrolled will show fewer colleges."
+        "how": "Ordered by how many of the colleges below are on each school’s acceptance list, not by how many students got in. Ivy League colleges count the most, then the rest of the 17 “Ivy Plus” colleges, then the top 75 national universities. The top 75 liberal arts colleges and the 68 Power 4 universities count a little less. The top 75 lists come from the U.S. News rankings. “Ivy Plus” is the eight Ivy League schools and nine others, such as Stanford, MIT and Duke. Power 4 means the four biggest college sports conferences. Some lists cover more years than others, so they can show more colleges. A school that lists only where its graduates enrolled will show fewer."
       },
       "ncPublic": {
         "short": "NC public universities",
         "list": "Best admit rates at NC public universities",
         "lead": "Ordered by our adjusted admit rate for six NC public universities, Fall {{from}} to {{to}}.",
-        "how": "We start with the share of applications from each school’s students that were accepted. Some of these universities are much harder to get into than others, and each school’s students apply to a different mix of them. So we use one fixed mix of the six for every school, based on where students from all our schools apply. That way, a school does not rank higher just because its students applied to the easier ones. When a school’s students sent few applications, we also move its rate toward the average.",
+        "how": "We start with the share of applications from each school’s students that were accepted. Some of these universities are much harder to get into than others, and each school’s students apply to a different mix of them. So we use one fixed mix of the six for every school, based on where students from all our schools apply. That way, a school does not rank higher just because its students applied to the easier ones. We also move each school’s rates toward the average. The fewer the applications, the more they move.",
         "note": "These are not the universities’ overall admit rates."
       },
       "advanced": {
         "short": "Advanced classes",
         "list": "Most advanced classes",
-        "how": "Ordered by the number of AP, IB and other college-level courses in each school’s course guide."
+        "how": "Ordered by the number of AP and IB courses each school lists. Cannon’s own Advanced Topics courses count too, because they carry the same weight as an AP."
       },
       "stem": {
         "short": "STEM",
         "list": "Strongest for STEM",
-        "how": "Ordered by STEM clubs, college-level science, math and computer courses, and whether there is a robotics team. We count what we find on each school’s own pages."
+        "how": "Ordered by STEM clubs, college-level science, math and computer courses, and whether there is a robotics team. Clubs and courses count the most. We count what we find on each school’s own pages."
       },
       "pipeline": {
         "short": "Path to college sports",
         "list": "Strongest path to college sports",
-        "how": "Ordered by athletes who committed to play in college, Classes of 2024 to 2026. Division I (the top level) and Power 4 (its four biggest conferences) count the most."
+        "how": "Ordered by how many athletes committed to Division I college teams (the top level), Classes of 2024 to 2026. Those who chose a Power 4 team (the four biggest conferences) count extra. Other levels are not counted. Some schools publish no full list, so their real numbers may be higher."
       },
       "sportsChoice": {
         "short": "Choice of sports",
@@ -1592,38 +1592,38 @@
       "arts": {
         "short": "Art, theater and music",
         "list": "Widest arts program",
-        "how": "Ordered by how many kinds of art, music and theater each school teaches, from our Arts research."
+        "how": "Ordered by how many kinds of art, music and theater each school teaches, counted across all its grades. Many are taught only in Upper School."
       },
       "clubs": {
         "short": "Clubs",
         "list": "Most clubs",
-        "how": "Ordered by the number of clubs each school lists. High schools count Upper School clubs, and K–8 schools count every grade. Schools count clubs in different ways."
+        "how": "Ordered by the number of clubs each school lists. High schools count Upper School clubs, and K–8 schools count every grade. Schools count clubs in different ways. Some publish no full list, so their real number may be higher."
       },
       "travel": {
         "short": "Trips abroad",
         "list": "Most travel abroad",
-        "how": "Ordered by the number of countries each school’s trips have reached."
+        "how": "Ordered by the number of countries each school’s trips have reached. Our records cover two to five school years, so a longer record can show more countries."
       },
       "support": {
         "short": "Learning support",
-        "list": "Most learning support included",
-        "how": "Ordered by how many of the support services we track come with tuition at no extra fee."
+        "list": "Most learning support services",
+        "how": "Ordered by how many of the support services we track each school offers with no extra fee listed. These include learning specialists, extra time on tests, counseling and a school nurse. If a school lists no fee, ask to be sure."
       },
       "aftercare": {
         "short": "After-school care",
         "list": "Latest after-school pickup",
-        "how": "Ordered by how late after-school care runs for your child’s age, and how many of those grades it covers.",
-        "howAny": "Ordered by how late Lower School after-school care runs."
+        "how": "Ordered by how late after-school care runs for your child’s age, and how many of those grades it covers. Schools that tie are in order of how well they fit your other answers.",
+        "howAny": "Ordered by how late Lower School after-school care runs. Schools that tie are in order of how well they fit your other answers."
       },
       "summer": {
         "short": "Summer camps",
         "list": "Most summer camp choices",
-        "how": "Ordered by the number of camp choices each school lists. Schools count camps in different ways. Many count a camp once for each week it runs, and some count it once in all."
+        "how": "Ordered by the number of camp choices each school lists. We use the newest camp list we have for each school, so the summers differ. Schools count camps in different ways. Many count a camp once for each week it runs, and some count it once in all."
       },
       "bus": {
         "short": "School bus",
         "list": "Schools with a bus",
-        "how": "Schools whose bus routes or pickup areas are in our research, then any other school that lists a bus in its fees."
+        "how": "Schools with bus routes or pickup areas in our research come first, then any other school that lists a bus in its fees. Schools that tie are in order of how well they fit your other answers."
       },
       "aid": {
         "short": "Financial aid",
@@ -1648,7 +1648,7 @@
       "overall": {
         "tab": "Best overall fit",
         "title": "Best overall fit",
-        "how": "Ordered by how well each school matches everything you rated. Your top priorities count the most.",
+        "how": "Ordered by how well each school matches your answers, including location and school size if you chose them. The more important you said a topic is, and the higher you put it, the more it counts. When we have no figure for a school on a topic, it earns nothing there, so it can rank lower.",
         "compare": "Compare these schools side by side",
         "compareTop": "Compare the top {{top}} side by side",
         "compareSome": "Compare {{n}} of the top {{top}} side by side"
@@ -1659,12 +1659,13 @@
         "compare": "Compare tuition side by side",
         "compareTop": "Compare tuition at the first {{top}} schools",
         "how": {
-          "tk": "Ordered by listed tuition for the year before kindergarten, before any financial aid.",
-          "lower": "Ordered by listed Lower School tuition, before any financial aid. The youngest grades often cost less. Some schools charge their Middle School price from grade 5.",
+          "tk": "Ordered by listed full-day tuition for the year before kindergarten, before any financial aid. Some schools also offer a half day for less.",
+          "lower": "Ordered by listed tuition for the last Lower School grade, before any financial aid. The youngest grades often cost less. Some schools charge more from grade 5.",
           "middle": "Ordered by listed Middle School tuition, before any financial aid.",
           "upper": "Ordered by listed Upper School tuition, before any financial aid.",
           "any": "Ordered by the lowest full-day tuition open to every family, in any grade, before any financial aid."
-        }
+        },
+        "fees": "{{school}}’s price includes its required fees."
       },
       "near": {
         "tab": "Close to home",
@@ -1811,8 +1812,8 @@
       "clubsUpper_other": "Lists {{num}} Upper School clubs",
       "countries_one": "Trips have reached {{num}} country",
       "countries_other": "Trips have reached {{num}} countries",
-      "support_one": "Includes {{num}} support service in tuition",
-      "support_other": "Includes {{num}} support services in tuition",
+      "support_one": "{{num}} support service with no extra fee listed",
+      "support_other": "{{num}} support services with no extra fee listed",
       "pickup": {
         "all": "After-school care until {{time}}",
         "through": "After-school care until {{time}}, through grade {{grade}}",

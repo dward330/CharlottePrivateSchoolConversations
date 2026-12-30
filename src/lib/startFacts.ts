@@ -84,6 +84,8 @@ export type SchoolFacts = {
   faithBased: boolean
   /** Listed yearly tuition. `lower` is the last Lower School grade, `k` kindergarten. */
   price: { tk: number | null; k: number | null; lower: number | null; middle: number | null; upper: number | null }
+  /** The listed prices include the school's required fees. */
+  priceWithFees: boolean
   /** The cheapest half-day program before kindergarten. Never called the school's price. */
   halfDay: number | null
   /** Grade 5, when Lower School ends at grade 4 and grade 5 costs something else. */
@@ -296,7 +298,7 @@ function schoolFacts(s: SchoolSource, ncRate: (list: readonly NcUniversityCount[
   const special = s.bands.find((b) => b.onlyFor)
   if (!s.stem) throw new Error(`${s.slug}: no STEM row in src/data/stemPrograms.ts`)
   if (!s.details) throw new Error(`${s.slug}: no row in src/data/startDetails.ts`)
-  const { care, friday, aidFrom, aidOf, colleges, oldCamps, busFrom } = s.details
+  const { care, friday, aidFrom, aidOf, colleges, oldCamps, feesIn, busFrom } = s.details
   const hours = (age: keyof typeof care) => readCare(care[age], friday)
   const halfDays = s.bands.filter((b) => b.halfDay).map((b) => b.amount)
   const upperClubs = count('us-organizations')
@@ -361,6 +363,7 @@ function schoolFacts(s: SchoolSource, ncRate: (list: readonly NcUniversityCount[
     camps: oldCamps ? null : count('summer-camps'),
     aid: read('pct-aid', (text) => parseQuantity(text, true)),
     aidOf: aidOf ?? 'students',
+    priceWithFees: feesIn === true,
     aidFromK: aidFrom === 'k',
     support: s.support,
     bus: s.bus,
