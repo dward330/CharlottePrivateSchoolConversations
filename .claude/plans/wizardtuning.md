@@ -294,7 +294,7 @@ the existing `UNC System Admissions` records.
    | `topic.courses.short` | Range of courses |
    | `topic.courses.list` | Widest range of courses |
    | `topic.courses.how.lower` | Ordered by how many different subjects each school lists for Lower School, such as Spanish, theater or computing. Schools describe these grades in different ways. |
-   | `topic.courses.how.middle` | Ordered by three things: how many Middle School courses each school lists, how many different subjects they cover, and how many subject areas. Subject areas count the least. One course can cover two subjects. Schools describe these grades in different ways, and some list fewer details. |
+   | `topic.courses.how.middle` | Ordered by three things: how many Middle School courses each school lists, how many different subjects they cover, and how many subject areas. Subject areas count the least. One listed course can cover more than one subject. Schools describe these grades in different ways, and some list fewer details. |
    | `topic.courses.how.upper` | Ordered by three things: how many Upper School courses each school lists, how many different subjects they cover, and how many departments. Departments count the least, because each school groups its courses in its own way. Many schools count a course once for each level it is taught at. |
    | `fact.courses.middle_one` / `_other` | {{num}} Middle School course / {{num}} Middle School courses |
    | `fact.courses.upper_one` / `_other` | {{num}} Upper School course / {{num}} Upper School courses |
