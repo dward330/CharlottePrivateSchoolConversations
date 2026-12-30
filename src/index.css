@@ -7733,8 +7733,10 @@ a.cs-college-name:focus-visible {
 .wz-note-gap { margin-bottom: 18px; }
 .wz-empty ul { margin: 0 0 16px; padding-inline-start: 20px; font-size: 16px; line-height: 1.5; }
 /* White on the navy banner, hung from under the stripe: the site-blue tab would
-   vanish on the navy, and a white one would vanish on the page above it. */
-.nf-tab.nf-tab-banner { top: 5px; background: #fff; color: var(--wz-navy); }
+   vanish on the navy, and a white one would vanish on the page above it.
+   NEW and BETA share one row, because their widths change with the language. */
+.wz-flags { position: absolute; top: 5px; inset-inline-start: 19px; display: flex; gap: 4px; }
+.nf-tab.nf-tab-banner { position: relative; inset: 0; background: #fff; color: var(--wz-navy); }
 /* Next and back arrows follow the reading direction. Up and down never flip. */
 :root[dir='rtl'] .wz-flip { transform: scaleX(-1); }
 

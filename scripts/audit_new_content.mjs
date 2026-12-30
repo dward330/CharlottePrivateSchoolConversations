@@ -203,11 +203,12 @@ function collect() {
       item(a, new URL(a.href).searchParams.get('topic'), ':scope > .nf-tab', ['.topic-cell-icon', '.topic-name', '.topic-cta'])),
     /* The Start Here banner: navy, with a stripe along its top edge. */
     banners: [...document.querySelectorAll('a.wz-entry')].map((a) => ({
-      ...item(a, 'start-banner', ':scope > .nf-tab', ['.wz-entry-icon', '.wz-entry-title', '.wz-entry-go']),
+      ...item(a, 'start-banner', '.wz-flags > .nf-tab:not(.wz-beta)', ['.wz-entry-icon', '.wz-entry-title', '.wz-entry-go']),
       stripe: R(a.querySelector('.wz-stripe')), fill: getComputedStyle(a).backgroundColor,
+      beta: tabInfo(a.querySelector('.wz-beta')),
     })),
     counts: {
-      tab: document.querySelectorAll('.nf-tab').length,
+      tab: document.querySelectorAll('.nf-tab:not(.wz-beta)').length,
       tag: document.querySelectorAll('.nf-tag').length,
       tabbed: document.querySelectorAll('.nf-tabbed').length,
     },
@@ -369,7 +370,17 @@ for (const tg of targets) {
         const banner = snap.banners[0]
         if (!banner) bad(ctxName, 'no Start Here banner on the home page')
         else if (!!banner.tab !== ex.banner) bad(ctxName, `the Start Here banner is ${banner.tab ? '' : 'not '}flagged, the registry says ${ex.banner}`)
-        else if (banner.tab) checkBanner(ctxName, banner, snap, lang, label(lang, 'new'))
+        else {
+          if (banner.tab) checkBanner(ctxName, banner, snap, lang, label(lang, 'new'))
+          // BETA has no end date, so it is there on day 1 and on day 31, in the same style.
+          if (!banner.beta) bad(ctxName, 'the Start Here banner has no BETA tab')
+          else {
+            checkBanner(ctxName, { ...banner, id: 'BETA', tab: { ...banner.beta, cb: null } }, snap, lang, banner.beta.text)
+            const [n, b] = [banner.tab, banner.beta]
+            if (n && (n.rect.t !== b.rect.t || n.rect.h !== b.rect.h || n.fontSize !== b.fontSize)) bad(ctxName, 'BETA and NEW do not line up')
+            if (n && (snap.rtl ? b.rect.r > n.rect.l : b.rect.l < n.rect.r)) bad(ctxName, 'BETA overlaps NEW')
+          }
+        }
       }
       for (const [kind, key] of Object.entries(KINDS)) {
         for (const it of snap[key]) {
