@@ -1628,6 +1628,7 @@
       "change": "Cambia le mie risposte",
       "noRatings": "Hai saltato le domande su ciò che conta di più per te, quindi non possiamo ordinare le scuole in base a quanto sono adatte. Ecco che cosa possiamo mostrarti con le risposte che hai dato.",
       "fine": "Queste liste sono un punto di partenza, non una classifica delle scuole migliori. Usano solo ciò che ogni scuola pubblica e ciò che abbiamo raccolto finora, quindi un dato che manca viene segnalato come mancante. Apri una scuola per leggere tutta la nostra ricerca.",
+      "noList": "{{topic}}: nessuna lista, perché non è stato possibile inserire nessuna scuola che rispetti i tuoi requisiti indispensabili",
       "out_one": "{{count}} scuola esclusa dai tuoi requisiti indispensabili",
       "out_many": "{{count}} scuole escluse dai tuoi requisiti indispensabili",
       "out_other": "{{count}} scuole escluse dai tuoi requisiti indispensabili"
@@ -1637,12 +1638,15 @@
         "tab": "Le più adatte",
         "title": "Le più adatte nel complesso",
         "how": "In ordine di quanto ogni scuola corrisponde a tutto ciò che hai valutato. Le tue prime priorità contano di più.",
-        "compare": "Confronta queste scuole fianco a fianco"
+        "compare": "Confronta queste scuole fianco a fianco",
+        "compareTop": "Confronta le prime {{top}} scuole fianco a fianco",
+        "compareSome": "Confronta {{n}} delle prime {{top}} scuole fianco a fianco"
       },
       "tuition": {
         "tab": "Retta più bassa",
         "title": "Retta più bassa",
         "compare": "Confronta le rette fianco a fianco",
+        "compareTop": "Confronta le rette delle prime {{top}} scuole",
         "how": {
           "tk": "In ordine di retta pubblicata per l’anno prima del kindergarten, prima di eventuali aiuti finanziari.",
           "lower": "In ordine di retta pubblicata della Lower School, prima di eventuali aiuti finanziari. Le prime classi spesso costano meno. Alcune scuole applicano il prezzo della Middle School già dalla classe 5.",
@@ -1657,7 +1661,16 @@
         "howFit": "Scuole della tua zona ({{area}}) che rispettano i tuoi requisiti indispensabili, a partire dalle più adatte.",
         "howName": "Scuole della tua zona ({{area}}) che rispettano i tuoi requisiti indispensabili, in ordine alfabetico."
       },
-      "compareTopic": "Confronta queste scuole su questo argomento"
+      "compareTopic": "Confronta queste scuole su questo argomento",
+      "compareTopicTop": "Confronta le prime {{top}} scuole su questo argomento",
+      "compareTopicSome": "Confronta {{n}} delle prime {{top}} scuole su questo argomento",
+      "more_one": "Mostra {{count}} altra scuola",
+      "more_many": "Mostra altre {{count}} scuole",
+      "more_other": "Mostra altre {{count}} scuole",
+      "fewer": "Mostra meno",
+      "missing_one": "{{count}} scuola che rispetta i tuoi requisiti indispensabili non è in questa lista",
+      "missing_many": "{{count}} scuole che rispettano i tuoi requisiti indispensabili non sono in questa lista",
+      "missing_other": "{{count}} scuole che rispettano i tuoi requisiti indispensabili non sono in questa lista"
     },
     "none": {
       "title": "Nessuna scuola rispetta tutti i tuoi requisiti indispensabili",

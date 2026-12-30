@@ -1,7 +1,7 @@
 ---
 name: startshowmore
 title: Start Here wizard — show every school that fits, not only the first five
-status: english-done
+status: in-progress
 phases: 2
 created: 2026-12-30
 branch: feat/startshowmore
@@ -265,6 +265,20 @@ Built as planned, with these differences:
 Each new `check:wizard` rule was seen to fail on a deliberate break in a scratch copy. With every row
 counted as recommended, a school kept out of every top five was no longer reported, which is the trap
 step 7 warned of.
+
+### Phase 2, 2026-12-30
+
+The nine new `wizard.*` strings are translated in all nine other catalogs. Nothing else changed: no
+component or CSS edit, so nothing was re-captured. `more_*`, `missing_*` carry the plural forms each
+catalog already uses (all six in Arabic, `many` in es, fr and it).
+
+- `check:chrome` cannot see these keys, so the key sets and `{{…}}` placeholders of all ten catalogs were
+  compared directly. They match, apart from Arabic's zero, one and two forms, which spell the number.
+- Every string was read from the rendered page in all nine languages at 390px, "1 more" and "4 of the
+  top 5" included, and equals its catalog entry. Spanish, Hindi, Farsi and Arabic were also checked by eye.
+- `audit:mobile` ran with one `--lang` flag per language. A comma-separated list is read as a single
+  unknown language and passes without testing anything.
+- No speaker of these languages has reviewed the new strings.
 
 ### Adversarial review 2026-12-30
 

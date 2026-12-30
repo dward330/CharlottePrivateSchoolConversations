@@ -1628,6 +1628,7 @@
       "change": "Modifier mes réponses",
       "noRatings": "Vous avez passé les questions sur ce qui compte le plus pour vous. Nous ne pouvons donc pas classer les écoles selon vos priorités. Voici ce que nous pouvons montrer à partir de vos réponses.",
       "fine": "Ces listes sont un point de départ. Elles ne disent pas quelle école est la meilleure. Elles utilisent seulement ce que chaque école publie et ce que nous avons étudié jusqu’ici : un chiffre manquant est donc signalé comme tel. Ouvrez la page d’une école pour lire toute notre recherche à son sujet.",
+      "noList": "{{topic}} : aucune liste, car aucune école qui respecte vos critères indispensables n’a pu y être placée",
       "out_one": "{{count}} école écartée par vos critères indispensables",
       "out_many": "{{count}} écoles écartées par vos critères indispensables",
       "out_other": "{{count}} écoles écartées par vos critères indispensables"
@@ -1637,12 +1638,15 @@
         "tab": "Les mieux adaptées",
         "title": "Les mieux adaptées dans l’ensemble",
         "how": "Classées selon leur correspondance avec tout ce que vous avez évalué. Vos premières priorités comptent le plus.",
-        "compare": "Comparer ces écoles côte à côte"
+        "compare": "Comparer ces écoles côte à côte",
+        "compareTop": "Comparer les {{top}} premières écoles côte à côte",
+        "compareSome": "Comparer {{n}} des {{top}} premières écoles côte à côte"
       },
       "tuition": {
         "tab": "Les moins chères",
         "title": "Les frais de scolarité les plus bas",
         "compare": "Comparer les frais de scolarité côte à côte",
+        "compareTop": "Comparer les frais de scolarité des {{top}} premières écoles",
         "how": {
           "tk": "Classées selon les frais de scolarité affichés pour l’année avant le Kindergarten, avant toute aide financière.",
           "lower": "Classées selon les frais de scolarité affichés en Lower School, avant toute aide financière. Les plus jeunes niveaux coûtent souvent moins cher. Certaines écoles appliquent leur tarif de Middle School dès le niveau 5.",
@@ -1657,7 +1661,16 @@
         "howFit": "Écoles qui respectent vos critères indispensables, les mieux adaptées en premier. Secteur : {{area}}.",
         "howName": "Écoles qui respectent vos critères indispensables, par ordre alphabétique. Secteur : {{area}}."
       },
-      "compareTopic": "Comparer ces écoles sur ce sujet"
+      "compareTopic": "Comparer ces écoles sur ce sujet",
+      "compareTopicTop": "Comparer les {{top}} premières écoles sur ce sujet",
+      "compareTopicSome": "Comparer {{n}} des {{top}} premières écoles sur ce sujet",
+      "more_one": "Afficher {{count}} école de plus",
+      "more_many": "Afficher {{count}} écoles de plus",
+      "more_other": "Afficher {{count}} écoles de plus",
+      "fewer": "Afficher moins",
+      "missing_one": "{{count}} école qui respecte vos critères indispensables ne figure pas dans cette liste",
+      "missing_many": "{{count}} écoles qui respectent vos critères indispensables ne figurent pas dans cette liste",
+      "missing_other": "{{count}} écoles qui respectent vos critères indispensables ne figurent pas dans cette liste"
     },
     "none": {
       "title": "Aucune école ne respecte tous vos critères indispensables",
