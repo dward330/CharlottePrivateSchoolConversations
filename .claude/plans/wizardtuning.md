@@ -307,7 +307,7 @@ the existing `UNC System Admissions` records.
    | `q.ncPublic.title` | How important is getting into North Carolina’s top public universities? |
    | `q.ncPublic.help` | UNC-Chapel Hill, NC State, UNC Charlotte, East Carolina, UNC Wilmington and UNC Greensboro. Based on state records of who applied and who got in. |
    | `topic.ncPublic.short` | NC public universities |
-   | `topic.ncPublic.list` | Best admit rates at NC public universities |
+   | `topic.ncPublic.list` | Best admit rates at the top NC public universities |
    | `list.howLabel` (bold, before the explanation on every ranked list; added at the user’s English review) | How we rank this list: |
    | `topic.ncPublic.lead` (before the `how` text; added at the user’s English review) | Ordered by our adjusted admit rate for six NC public universities, Fall {{from}} to {{to}}. |
    | `topic.ncPublic.how` | We start with the share of applications from each school’s students that were accepted. Some of these universities are much harder to get into than others, and each school’s students apply to a different mix of them. So we use one fixed mix of the six for every school, based on where students from all our schools apply. That way, a school does not rank higher just because its students applied to the easier ones. We also move each school’s rates toward the average. The fewer the applications, the more they move. |
