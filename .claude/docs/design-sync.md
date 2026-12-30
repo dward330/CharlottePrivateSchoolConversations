@@ -551,7 +551,7 @@ and needs `<out>/fonts/` from `--fonts` beside it when published.
 npm run design:capture -- '--page' '/' '--name' 'Home' '--out' <out> '--refs' 'Home page' '--sha' '4fa25106' '--card-links' 'off' '--interactive' 'the school cards, the Start Here banner and the language menu'
 
 # Start Here Wizard (plan startherewizard: the results page for one set of Thorough answers; the route keeps its #hash, which holds the answers)
-npm run design:capture -- '--page' '/start/#v=1&mode=thorough&at=results&grade=lower&budget=30000&area=south&size=medium&classes=very&arts=very&aftercare=yes&summer=maybe&bus=yes&aid=yes&support=maybe&travel=some' '--name' 'Start Here Wizard' '--out' <out> '--refs' 'the results page, for one set of Thorough answers' '--sha' '20aca39d' '--interactive' 'the answers, Back and Skip, the list tabs and the ordering list'
+npm run design:capture -- '--page' '/start/#v=1&mode=thorough&at=results&grade=lower&budget=30000&area=south&size=medium&classes=very&arts=very&aftercare=yes&summer=maybe&bus=yes&aid=yes&support=some&travel=some' '--name' 'Start Here Wizard' '--out' <out> '--refs' 'the results page, for one set of Thorough answers' '--sha' '20aca39d' '--interactive' 'the answers, Back and Skip, the list tabs and the ordering list'
 # Start Here Wizard - Intro / Question / Order / No School Fits: the same flags, with these routes
 #   Intro           /start/
 #   Question        /start/#v=1&mode=quick&at=budget&grade=lower&faith=secular
@@ -562,6 +562,10 @@ npm run design:capture -- '--page' '/start/#v=1&mode=thorough&at=results&grade=l
 # Compare wording and the schools the list cannot place. Best overall fit never has that last one.
 # Start Here Wizard - Topic With No List (plan startshowmore), with this route:
 #   /start/#v=1&mode=thorough&at=results&grade=upper&faith=secular&aftercare=yes
+# Start Here Wizard - School Size / Top-Ranked Colleges / NC Public Universities (plan wizardtuning):
+#   School Size             /start/#v=1&mode=thorough&at=size&grade=lower
+#   Top-Ranked Colleges     /start/#v=1&mode=quick&at=results&grade=upper&budget=any&college=very&list=college
+#   NC Public Universities  /start/#v=1&mode=thorough&at=results&grade=upper&ncPublic=some&list=ncPublic
 # The interactive prototype they replaced is kept at
 # project/archive/2026-12 pre-startherewizard/Start Here Wizard.dc.html (listed in compat.json).
 

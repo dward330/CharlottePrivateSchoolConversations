@@ -20,7 +20,8 @@
  *   - each of the topics that count the most, and NC public universities whenever it is rated,
  *     has a list, or is named as having none, with every school that fits and its gap;
  *   - every subject in src/data/courseSubjects.ts cites a course row that exists in that
- *     division, and quotes its description exactly; every school has a row there;
+ *     division and is offered this year, and quotes its description exactly; every school
+ *     has a row there;
  *   - more courses, subjects or departments never lower a school's range-of-courses score;
  *   - the college groups are weighted in the user's order, their sizes match the text that
  *     explains the list, and no college tag says zero unless it is the only one;
@@ -372,6 +373,10 @@ for (const { slug } of manifest.schools) {
     for (const [subject, { course, quote }] of Object.entries(claims[level])) {
       if (!known[level].includes(subject)) fail(`${slug}: "${subject}" is not one of the ${level} subjects`)
       const titled = rows.filter((r) => r.title === course)
+      if ((CS.NOT_COURSES[slug] ?? []).includes(course) && level === 'middle') fail(`${slug}: ${level} subject "${subject}" cites "${course}", which NOT_COURSES says is not a course`)
+      if (titled.length && titled.every((r) => /not offered this year/i.test(r.description ?? ''))) {
+        fail(`${slug}: ${level} subject "${subject}" cites "${course}", which is marked as not offered this year`)
+      }
       if (!titled.length) fail(`${slug}: ${level} subject "${subject}" cites "${course}", which is not a course row there`)
       else if (quote && !titled.some((r) => r.description?.includes(quote))) {
         fail(`${slug}: ${level} subject "${subject}" quotes "${quote}", which is not in the description of "${course}"`)

@@ -19,7 +19,7 @@ export function answerTiles(q: Question, { w }: StartWords, facts: WizardFacts):
   if (q.kind === 'rating') {
     return SCALES[q.scale].map((s) => ({
       value: s.value,
-      // Financial aid is asked in its own words ("Yes", "Maybe", "No").
+      // Financial aid is asked in its own words ("Yes, a large factor").
       label: w(q.id === 'aid' ? `q.aid.opt.${s.value}` : `answer.${q.scale}.${s.value}`),
       sub: null,
       bars: s.bars,

@@ -274,8 +274,9 @@ the existing `UNC System Admissions` records.
    | `mode.quick.text` | A short set of questions to get you started. It covers your child’s age, faith, tuition and location, then class size, courses, colleges, sports, the arts and clubs. |
    | `mode.thorough.text` | Everything in Quick, plus school size, NC public universities, advanced classes, STEM, travel, and day-to-day needs like buses and after-school care. |
    | `mode.thorough.go` | Start the thorough version |
-   | `q.college.help` | Based on each high school’s list of colleges that accepted its students, or where its graduates enrolled. Ivy League colleges count the most. |
-   | `topic.college.how` | Ordered by the colleges on each school’s acceptance list. Ivy League colleges count the most, then the rest of the 17 “Ivy Plus” colleges, then the top 75 national universities. The top 75 liberal arts colleges and the 68 Power 4 universities count a little less. “Ivy Plus” is the eight Ivy League schools and nine others, such as Stanford, MIT and Duke. Power 4 means the four biggest college sports conferences. A school that lists only where its graduates enrolled will show fewer colleges. |
+   | `q.college.help` | Based on U.S. News rankings and each high school’s list of colleges that accepted its students, or where its graduates enrolled. Ivy League colleges count the most. |
+   | `topic.college.how` | Ordered by the colleges on each school’s acceptance list. Ivy League colleges count the most, then the rest of the 17 “Ivy Plus” colleges, then the top 75 national universities. The top 75 liberal arts colleges and the 68 Power 4 universities count a little less. The top 75 lists come from the U.S. News rankings. “Ivy Plus” is the eight Ivy League schools and nine others, such as Stanford, MIT and Duke. Power 4 means the four biggest college sports conferences. A school that lists only where its graduates enrolled will show fewer colleges. |
+   | `results.fine` (the closing note; added at review) | These lists are a place to start. They are not a ranking of which school is best. They use only what each school publishes, state admission records and what we have researched so far, so a missing figure is shown as a gap. Open a school to read all of our research on it. |
    | `q.support.title` | How important is learning support to you? |
    | `q.aid.title` | Is financial aid a large factor for your family? |
    | `q.aid.opt.yes` / `maybe` / `no` | Yes, a large factor / A small factor / Not a factor |
@@ -307,7 +308,7 @@ the existing `UNC System Admissions` records.
    | `q.ncPublic.help` | UNC-Chapel Hill, NC State, UNC Charlotte, East Carolina, UNC Wilmington and UNC Greensboro. Based on state records of who applied and who got in. |
    | `topic.ncPublic.short` | NC public universities |
    | `topic.ncPublic.list` | Best admit rates at NC public universities |
-   | `topic.ncPublic.how` | Ordered by the share of each school’s own applicants who got into six NC public universities, Fall {{from}} to {{to}}. We adjust the rate so schools compare fairly. Some universities are much harder to get into, so we give each one the same weight at every school. When a school had few applicants, we move its rate toward the average. These are not the universities’ overall admit rates. |
+   | `topic.ncPublic.how` | Ordered by the share of applications from each school’s students that were accepted at six NC public universities, Fall {{from}} to {{to}}. We adjust the rate so schools compare fairly. Some universities are much harder to get into, so we give each one the same weight at every school. When a school’s students sent few applications, we move its rate toward the average. These are not the universities’ overall admit rates. |
    | `fact.ncAdjusted` | About {{percent}} admitted, after our adjustment |
    | `fact.ncPooled` | All six together: {{percent}} ({{accepted}} of {{applied}} applications) |
    | `fact.ncCampus` | {{name}}: {{percent}} ({{accepted}} of {{applied}}) |

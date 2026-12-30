@@ -1446,7 +1446,7 @@
       },
       "college": {
         "title": "How important is a strong record of getting into top-ranked colleges?",
-        "help": "Based on each high school’s list of colleges that accepted its students, or where its graduates enrolled. Ivy League colleges count the most."
+        "help": "Based on U.S. News rankings and each high school’s list of colleges that accepted its students, or where its graduates enrolled. Ivy League colleges count the most."
       },
       "ncPublic": {
         "title": "How important is getting into North Carolina’s top public universities?",
@@ -1560,12 +1560,12 @@
       "college": {
         "short": "Top-ranked colleges",
         "list": "Strongest college results",
-        "how": "Ordered by the colleges on each school’s acceptance list. Ivy League colleges count the most, then the rest of the 17 “Ivy Plus” colleges, then the top 75 national universities. The top 75 liberal arts colleges and the 68 Power 4 universities count a little less. “Ivy Plus” is the eight Ivy League schools and nine others, such as Stanford, MIT and Duke. Power 4 means the four biggest college sports conferences. A school that lists only where its graduates enrolled will show fewer colleges."
+        "how": "Ordered by the colleges on each school’s acceptance list. Ivy League colleges count the most, then the rest of the 17 “Ivy Plus” colleges, then the top 75 national universities. The top 75 liberal arts colleges and the 68 Power 4 universities count a little less. The top 75 lists come from the U.S. News rankings. “Ivy Plus” is the eight Ivy League schools and nine others, such as Stanford, MIT and Duke. Power 4 means the four biggest college sports conferences. A school that lists only where its graduates enrolled will show fewer colleges."
       },
       "ncPublic": {
         "short": "NC public universities",
         "list": "Best admit rates at NC public universities",
-        "how": "Ordered by the share of each school’s own applicants who got into six NC public universities, Fall {{from}} to {{to}}. We adjust the rate so schools compare fairly. Some universities are much harder to get into, so we give each one the same weight at every school. When a school had few applicants, we move its rate toward the average. These are not the universities’ overall admit rates."
+        "how": "Ordered by the share of applications from each school’s students that were accepted at six NC public universities, Fall {{from}} to {{to}}. We adjust the rate so schools compare fairly. Some universities are much harder to get into, so we give each one the same weight at every school. When a school’s students sent few applications, we move its rate toward the average. These are not the universities’ overall admit rates."
       },
       "advanced": {
         "short": "Advanced classes",
@@ -1637,7 +1637,7 @@
       "listsAria": "Result lists",
       "change": "Change my answers",
       "noRatings": "You skipped the questions about what matters most to you, so we cannot order schools by fit. Here is what we can show from the answers you gave.",
-      "fine": "These lists are a place to start. They are not a ranking of which school is best. They use only what each school publishes and what we have researched so far, so a missing figure is shown as a gap. Open a school to read all of our research on it.",
+      "fine": "These lists are a place to start. They are not a ranking of which school is best. They use only what each school publishes, state admission records and what we have researched so far, so a missing figure is shown as a gap. Open a school to read all of our research on it.",
       "noList": "{{topic}}: no list, because no school that fits your must-haves could be placed on it",
       "out_one": "{{count}} school was left out by your must-haves",
       "out_other": "{{count}} schools were left out by your must-haves"

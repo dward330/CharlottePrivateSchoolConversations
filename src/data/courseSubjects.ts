@@ -11,12 +11,15 @@
 // THE RULES
 //   A subject counts once, however many rows, levels or grades it has. Honors, AP and IB
 //   are levels, never subjects.
-//   A unit inside a course is not a subject: genetics inside Biology does not count.
+//   A unit inside a course is not a subject: genetics inside Biology, the band instruments
+//   in Covenant Day's Lower School Music or the jazz and tap in Hickory Grove's Musical
+//   Theatre do not count.
 //   One row may show several subjects (an electives row, a "Design Lab"). In Lower and
-//   Middle School a STEM lab or special counts as engineering.
+//   Middle School a STEM or STEAM lab or class counts as engineering.
 //   A course the school marks as not offered this year is not evidence (Davidson Day's
-//   "Forensics & Zoology Honors" and "Modern Music", in its 2026–27 profile).
-//   Library, study hall, study skills, research seminars, advisory, counseling, chapel and
+//   "Creative Writing Honors", "Forensics & Zoology Honors" and "Modern Music", in its
+//   2026–27 profile).
+//   Projects, talks, library, study hall, study skills, research seminars, advisory, counseling, chapel and
 //   service are not subjects.
 //   `null` means there is nothing to count: the school does not teach that division, or it
 //   publishes no list of subjects for it.
@@ -73,7 +76,10 @@ export const SUBJECT_AREAS: Record<LowerMiddleSubject, string> = {
 export const NOT_COURSES: Record<string, readonly string[]> = {
   'carmel-christian': ['Study Hall'],
   'charlotte-country-day': ['Counseling', 'Counseling: Too Good For Drugs', 'Information Literacy', 'Advisory'],
+  'charlotte-prep': ['Persuasive Speech Project', 'Ignite Talks', 'Capstone Project'],
   'davidson-day': ['Study Skills', 'Upper School course access'],
+  // Digital citizenship, taught alongside advisory.
+  'gaston-day': ['LEAD'],
   'southlake-christian': ['Study Hall'],
   'trinity-episcopal': ['Learning Lab', 'FOCUS Period', 'Koinonia', 'Chapel'],
 }
@@ -243,7 +249,7 @@ export const COURSE_SUBJECTS: Record<string, SchoolSubjects> = {
     lower: {
       english: c('Structured Literacy'), math: c('Mathematics'), science: c('Science'), socialStudies: c('History / Social Studies'),
       spanish: c('Spanish'), music: c('Music'), visualArt: c('Art'), bandOrchestra: c('Band / Strings / Choir'),
-      pe: c('Physical Education'), health: c('Physical Education', 'health education'),
+      pe: c('Physical Education'), health: c('Physical Education', 'health education'), engineering: c('STEAM'),
     },
     middle: {
       english: c('English 6'), socialStudies: c('History 8'), math: c('Math 6'), science: c('Science 6'),
@@ -279,7 +285,7 @@ export const COURSE_SUBJECTS: Record<string, SchoolSubjects> = {
     },
     middle: {
       math: c('Mathematics'), spanish: c('Spanish'), english: c('Reading & Writing'), computing: c('Technology & STEM'), engineering: c('Technology & STEM'),
-      leadership: c('Leadership Class'), publicSpeaking: c('Persuasive Speech Project'),
+      leadership: c('Leadership Class'),
       bandOrchestra: c('Chorus or Band'), music: c('Chorus or Band'), theater: c('Drama and Art'), visualArt: c('Drama and Art'),
       pe: c('Physical Education'),
     },
@@ -289,7 +295,7 @@ export const COURSE_SUBJECTS: Record<string, SchoolSubjects> = {
   'covenant-day': {
     lower: {
       english: c('Language Arts'), math: c('Math'), religion: c('Bible'), science: c('Science'), socialStudies: c('Social Studies'),
-      visualArt: c('Art'), music: c('Music'), bandOrchestra: c('Music', '5th grade band instruments'),
+      visualArt: c('Art'), music: c('Music'),
       engineering: c('CREATE Junior', 'technology, math and engineering'), spanish: c('Spanish'), pe: c('Physical Education'),
     },
     middle: {
@@ -318,7 +324,7 @@ export const COURSE_SUBJECTS: Record<string, SchoolSubjects> = {
     middle: null,
     upper: {
       algebraGeometry: c('Algebra I'), calculus: c('AP Calculus AB'), statistics: c('AP Statistics'),
-      literature: c('AP English Literature and Composition'), creativeWriting: c('Creative Writing Honors'),
+      literature: c('AP English Literature and Composition'),
       biology: c('Biology'), chemistry: c('Chemistry'), physics: c('Physics Honors'), environment: c('AP Environmental Science'),
       anatomy: c('Human Anatomy and Physiology Honors'), sportsMedicine: c('Intro to Sports Medicine'),
       worldHistory: c('World History Honors'), usHistory: c('U.S. History Honors'), europeanHistory: c('AP European History'),
@@ -376,7 +382,7 @@ export const COURSE_SUBJECTS: Record<string, SchoolSubjects> = {
       spanish: c('Spanish I'), signLanguage: c('American Sign Language I'),
       studioArt: c('Art I'), art3d: c('Ceramics I'), photography: c('Introduction to Photography and Design'),
       graphicDesign: c('Tech Production and Photoshop'), artHistory: c('Art Appreciation'),
-      choir: c('Choir/Ensemble I & II'), bandOrchestra: c('Concert Band (I-IV)'), theater: c('Theatre I & II'), dance: c('Musical Theatre I & II', 'jazz, tap'),
+      choir: c('Choir/Ensemble I & II'), bandOrchestra: c('Concert Band (I-IV)'), theater: c('Theatre I & II'),
       film: c('Digital Media', 'Video production'), journalism: c('Yearbook I'),
       computing: c('Coding'), personalFinance: c('Personal Finance and Accounting'),
       pe: c('Team Sports'), health: c('Lifetime Fitness/Health'),
@@ -447,7 +453,7 @@ export const COURSE_SUBJECTS: Record<string, SchoolSubjects> = {
       math: c('Mathematics — Math in Focus 2020'), science: c('Science — Amplify Science'), socialStudies: c('Social Studies — Storypaths'),
       english: c('Literacy'), spanish: c('Spanish — Descubre el Español'), engineering: c('IDEA (STEM) Lab'),
       pe: c('Healthful Living (PE & Wellness)'), health: c('Healthful Living (PE & Wellness)'), visualArt: c('Visual Arts'), music: c('Music'),
-      religion: c('Faith Studies'), computing: c('K–8 Technology Program'), leadership: c('RISE', 'leadership skills'),
+      religion: c('Faith Studies'), computing: c('K–8 Technology Program'),
     },
     middle: {
       math: c('Math 6'), spanish: c('Spanish I'), latin: c('Latin I'), socialStudies: c('Modern World History'),
