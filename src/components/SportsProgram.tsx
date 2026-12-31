@@ -1009,7 +1009,7 @@ export function CollegePipelineBody({
           aria-label={t('sports.searchAria')}
         />
         <span className="catalog-count" aria-live="polite">
-          {rows.length} of {data.roster.length}
+          {t('sports.rosterCount', { shown: rows.length, total: data.roster.length })}
         </span>
       </div>
 

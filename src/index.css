@@ -1049,11 +1049,11 @@ main { flex: 1; }
   font-family: var(--heading);
   font-weight: 600;
   font-size: 15px;
-  border-left: 2px solid var(--border);
+  border-inline-start: 2px solid var(--border);
   transition: border-color 0.12s ease, color 0.12s ease;
 }
 .dossier-nav a:hover,
-.dossier-nav a.is-active { border-left-color: var(--brand); color: var(--ink); }
+.dossier-nav a.is-active { border-inline-start-color: var(--brand); color: var(--ink); }
 .dossier-nav a.is-active .count { color: var(--ink); }
 .dossier-nav .count { font-family: var(--sans); font-weight: 400; font-size: 12px; color: var(--muted); }
 .dossier-nav-hint { font-size: 11.5px; line-height: 1.5; color: var(--muted); padding: 14px 10px 0; margin: 0; }
@@ -1146,7 +1146,7 @@ main { flex: 1; }
 .topic-section-head h2 { font-size: clamp(24px, 3vw, 30px); margin: 0; }
 .topic-section-head .glyph { color: var(--ink); align-self: center; display: inline-flex; }
 .topic-count { color: var(--muted); font-size: 13px; }
-.topic-section-head .btn { margin-left: auto; }
+.topic-section-head .btn { margin-inline-start: auto; }
 
 
 /* ------------------------------------------------- podcast deep-dive links */
@@ -1509,8 +1509,9 @@ main { flex: 1; }
   margin: 0 0 10px;
   padding: 7px 12px;
   background: color-mix(in srgb, var(--brand) 8%, var(--surface));
-  border-left: 3px solid var(--brand);
-  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  border-inline-start: 3px solid var(--brand);
+  border-start-end-radius: var(--radius-sm);
+  border-end-end-radius: var(--radius-sm);
   line-height: 1.3;
 }
 
@@ -1553,7 +1554,7 @@ main { flex: 1; }
 }
 .prose-list li {
   position: relative;
-  padding-left: 22px;
+  padding-inline-start: 22px;
   font-size: 14.5px;
   line-height: 1.58;
   color: var(--text);
@@ -1561,7 +1562,7 @@ main { flex: 1; }
 .prose-list li::before {
   content: '';
   position: absolute;
-  left: 4px;
+  inset-inline-start: 4px;
   top: 0.62em;
   width: 6px;
   height: 6px;
@@ -1585,7 +1586,7 @@ main { flex: 1; }
   border: 1px solid var(--border);
   border-radius: 4px;
   padding: 1px 5px;
-  margin-right: 6px;
+  margin-inline-end: 6px;
 }
 
 /* tinted callouts: strengths (good) / caveats & gaps (caution) / at-a-glance */
@@ -1594,7 +1595,7 @@ main { flex: 1; }
   padding: 14px 16px 6px;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border);
-  border-left-width: 4px;
+  border-inline-start-width: 4px;
   background: var(--surface-2);
 }
 .callout-title {
@@ -1607,11 +1608,11 @@ main { flex: 1; }
   margin: 0 0 8px;
 }
 .callout-title::before { font-size: 15px; line-height: 1; }
-.callout.good { border-left-color: var(--yes); background: color-mix(in srgb, var(--yes) 8%, var(--surface)); }
+.callout.good { border-inline-start-color: var(--yes); background: color-mix(in srgb, var(--yes) 8%, var(--surface)); }
 .callout.good .callout-title { color: var(--yes); }
 .callout.good .callout-title::before { content: '✓'; }
 .callout.good .prose-list li::before { background: var(--yes); }
-.callout.caution { border-left-color: #d98a1a; background: color-mix(in srgb, #d98a1a 9%, var(--surface)); }
+.callout.caution { border-inline-start-color: #d98a1a; background: color-mix(in srgb, #d98a1a 9%, var(--surface)); }
 .callout.caution .callout-title { color: #b06f12; }
 .callout.caution .callout-title::before { content: '!'; font-weight: 900; }
 .callout.caution .prose-list li::before { background: #d98a1a; }
@@ -1619,7 +1620,7 @@ main { flex: 1; }
   :root:not([data-theme='light']) .callout.caution .callout-title { color: #e9a94a; }
 }
 :root[data-theme='dark'] .callout.caution .callout-title { color: #e9a94a; }
-.callout.glance { border-left-color: var(--brand); background: color-mix(in srgb, var(--brand) 8%, var(--surface)); }
+.callout.glance { border-inline-start-color: var(--brand); background: color-mix(in srgb, var(--brand) 8%, var(--surface)); }
 .callout.glance .callout-title { color: var(--brand); }
 .callout.glance .callout-title::before { content: '★'; }
 
@@ -1640,7 +1641,7 @@ main { flex: 1; }
 .prose-table th,
 .prose-table td {
   padding: 8px 12px;
-  text-align: left;
+  text-align: start;
   border-bottom: 1px solid var(--border);
   white-space: nowrap;
 }
@@ -1675,7 +1676,7 @@ main { flex: 1; }
   padding: 10px 14px;
   background: var(--surface);
   border: 1px solid var(--border);
-  border-left: 3px solid var(--brand);
+  border-inline-start: 3px solid var(--brand);
   border-radius: var(--radius-sm);
 }
 /* inside the "At a glance" callout the tint is the panel — don't nest a second box */
@@ -1786,7 +1787,7 @@ main { flex: 1; }
 .fa-report-head h3 { font-size: 23px; margin: 0; }
 .fa-report-meta { color: var(--muted); font-size: 12.5px; }
 .fa-close {
-  margin-left: auto;
+  margin-inline-start: auto;
   display: grid;
   place-items: center;
   width: 30px;
@@ -1881,7 +1882,7 @@ main { flex: 1; }
 .fa-figcaption { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
 .fa-figure-title { font-family: var(--heading); font-weight: 600; font-size: 15px; }
 .fa-legend {
-  margin-left: auto;
+  margin-inline-start: auto;
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -1893,7 +1894,7 @@ main { flex: 1; }
   width: 14px; height: 9px;
   background: var(--accent-100);
   border: 1px solid var(--accent);
-  margin-left: 8px;
+  margin-inline-start: 8px;
 }
 .fa-note { margin: 14px 0 0; color: var(--muted); font-size: 11.5px; line-height: 1.5; }
 .fa-note-top { margin: 0 0 14px; }
@@ -1913,7 +1914,7 @@ main { flex: 1; }
   box-sizing: border-box;
 }
 .fa-bar-value { font-family: var(--heading); font-weight: 600; font-size: 15px; font-variant-numeric: tabular-nums; }
-.fa-bar-delta { color: var(--muted); font-weight: 500; font-size: 11.5px; margin-left: 4px; }
+.fa-bar-delta { color: var(--muted); font-weight: 500; font-size: 11.5px; margin-inline-start: 4px; }
 
 /* min–max range segments on a shared scale */
 .fa-ranges { grid-template-columns: 104px 1fr; row-gap: 14px; }
@@ -1938,8 +1939,14 @@ main { flex: 1; }
    label sits inside the fill and needs its own breathing room. */
 .fa-range-label.flip {
   color: var(--accent-800);
-  padding-left: 6px;
+  padding-inline-start: 6px;
   background: linear-gradient(to right, transparent, var(--accent-100) 6px);
+}
+/* Beside the bar only: at 600px and under the label sits below it, unfilled. */
+@media (min-width: 601px) {
+  :root[dir='rtl'] .fa-range-label.flip {
+    background: linear-gradient(to left, transparent, var(--accent-100) 6px);
+  }
 }
 
 /* On phones the label sits UNDER its bar instead of beside it. Beside the bar
@@ -1959,7 +1966,7 @@ main { flex: 1; }
     position: static;
     display: block;
     white-space: normal;
-    padding-left: 0;
+    padding-inline-start: 0;
     background: none;
     color: inherit;
   }
@@ -2012,7 +2019,7 @@ main { flex: 1; }
   align-items: flex-start;
   gap: 8px;
   position: relative;
-  padding-right: 14px;
+  padding-inline-end: 14px;
 }
 .fa-node {
   width: 11px; height: 11px;
@@ -2045,7 +2052,7 @@ main { flex: 1; }
   line-height: 1.35;
 }
 .fa-box-title { font-family: var(--heading); font-weight: 600; font-size: 14px; }
-.fa-box-aside { margin-left: auto; color: var(--muted); font-size: 11px; }
+.fa-box-aside { margin-inline-start: auto; color: var(--muted); font-size: 11px; }
 .fa-box-body { margin: 0; font-size: 12.5px; line-height: 1.55; }
 
 .fa-components { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 12.5px; }
@@ -2126,7 +2133,7 @@ main { flex: 1; }
   .fa-timeline { grid-template-columns: minmax(0, 1fr); row-gap: 16px; }
   /* The connecting rule only reads across a row, not a stack. */
   .fa-timeline-rule { display: none; }
-  .fa-timeline-node { padding-right: 0; }
+  .fa-timeline-node { padding-inline-end: 0; }
 }
 @media (max-width: 600px) {
   .fa-components { grid-template-columns: minmax(0, 1fr); }
@@ -2185,7 +2192,7 @@ main { flex: 1; }
 }
 .clubrow[open] > summary .clubrow-plus { transform: rotate(45deg); }
 .clubrow-detail {
-  padding: 0 0 14px 182px;
+  padding: 0 0 14px; padding-inline-start: 182px;
   font-size: 13px;
   line-height: 1.65;
 }
@@ -2201,7 +2208,7 @@ main { flex: 1; }
      flex:none box ran off a 320px screen. */
   .clubrow-name { width: auto; flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; }
   .clubrow-oneliner { flex: 1 0 100%; order: 3; }
-  .clubrow-detail { padding-left: 0; }
+  .clubrow-detail { padding-inline-start: 0; }
 }
 
 /* ------------------------------------------- club catalog (interest index) */
@@ -2240,7 +2247,7 @@ main { flex: 1; }
 .catalog-count {
   color: var(--muted);
   font-size: 12px;
-  margin-left: auto;
+  margin-inline-start: auto;
 }
 
 /* Scroll frame around the club grid — the Course Offerings .courselist pattern.
@@ -2290,9 +2297,9 @@ main { flex: 1; }
   font-size: 10.5px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  margin-left: auto;
+  margin-inline-start: auto;
   flex: none;
-  text-align: right;
+  text-align: end;
 }
 .catalog-club-note {
   font-size: 12.5px;
@@ -2353,7 +2360,7 @@ main { flex: 1; }
   .catalog-division { flex-wrap: wrap; }
   .catalog-division-label { width: auto; }
   .catalog-division-text { flex: 1 0 100%; order: 3; }
-  .catalog-count { margin-left: 0; }
+  .catalog-count { margin-inline-start: 0; }
   /* A long category ("Faith / service / leadership") drops under the club
      name rather than pushing the list 5–44px past its frame. */
   .catalog-club-head { flex-wrap: wrap; }
@@ -2449,11 +2456,11 @@ table.compare {
 }
 table.compare th, table.compare td {
   border-bottom: 1px solid var(--border);
-  border-right: 1px solid var(--border);
+  border-inline-end: 1px solid var(--border);
   text-align: center;
   padding: 13px 14px;
 }
-table.compare tr > th:last-child, table.compare tr > td:last-child { border-right: none; }
+table.compare tr > th:last-child, table.compare tr > td:last-child { border-inline-end: none; }
 table.compare thead th { position: sticky; top: 0; z-index: 3; background: var(--bg); vertical-align: bottom; }
 /* The rule above outranks `.corner { z-index: 4 }` below (0,1,3 vs 0,1,0), which
    left the corner at 3 — level with the school cells, so a later school cell
@@ -2468,7 +2475,7 @@ table.compare thead th.corner { z-index: 4; }
   inset-inline-start: 0;
   z-index: 2;
   background: var(--bg);
-  text-align: left !important;
+  text-align: start !important;
   min-width: 200px;
   max-width: 260px;
 }
@@ -2919,6 +2926,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--text) 4%, var(--bg)); }
 
 /* ------------------------------------------------------- back-to-top button */
 
+/* side-ok: the button keeps the same corner of the screen in every language */
 .back-to-top {
   position: fixed;
   right: clamp(14px, 4vw, 28px);
@@ -3087,8 +3095,8 @@ tbody tr:hover td { background: color-mix(in srgb, var(--text) 4%, var(--bg)); }
   font-size: 12.5px;
   line-height: 1.5;
   color: var(--muted);
-  border-left: 2px solid var(--border);
-  padding-left: 10px;
+  border-inline-start: 2px solid var(--border);
+  padding-inline-start: 10px;
 }
 
 /* Department tabs — transparent hairline buttons; the active one is the single
@@ -3140,13 +3148,13 @@ tbody tr:hover td { background: color-mix(in srgb, var(--text) 4%, var(--bg)); }
    padding, so the icon scrolls with neither the text nor the caret. */
 .courses-filter {
   position: relative;
-  margin-left: auto;
+  margin-inline-start: auto;
   width: 250px;
   max-width: 100%;
 }
 .courses-filter-icon {
   position: absolute;
-  left: 9px;
+  inset-inline-start: 9px;
   top: 50%;
   transform: translateY(-50%);
   display: flex;
@@ -3156,7 +3164,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--text) 4%, var(--bg)); }
 .courses-filter .input {
   width: 100%;
   min-height: 32px;
-  padding: 6px 10px 6px 28px;
+  padding: 6px 10px 6px; padding-inline-start: 28px;
   font: inherit;
   font-size: 13px;
   color: var(--text);
@@ -3250,7 +3258,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--text) 4%, var(--bg)); }
   .courses-listhead { flex-wrap: wrap; }
   /* The filter drops onto its own full-width line rather than being squeezed
      beside the department name. */
-  .courses-filter { width: 100%; margin-left: 0; }
+  .courses-filter { width: 100%; margin-inline-start: 0; }
   /* The count may shrink and wrap: flex:none, a longer translated count (es)
      was wider than a 320px row on its own. */
   .courses-count { flex: 0 1 auto; min-width: 0; }
@@ -3296,7 +3304,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--text) 4%, var(--bg)); }
 /* TO VERIFY / qualifier tag, inline after a figure. */
 .sports-verify {
   font-size: 9px;
-  margin-left: 6px;
+  margin-inline-start: 6px;
   vertical-align: middle;
 }
 
@@ -3507,7 +3515,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--text) 4%, var(--bg)); }
   gap: 24px;
   margin-bottom: 16px;
 }
-.sports-panel { border-left: 1px solid var(--border); padding-left: 24px; }
+.sports-panel { border-inline-start: 1px solid var(--border); padding-inline-start: 24px; }
 
 .sports-sportbars { display: flex; flex-direction: column; gap: 7px; font-size: 12.5px; }
 .sports-sportbar {
@@ -3532,14 +3540,14 @@ tbody tr:hover td { background: color-mix(in srgb, var(--text) 4%, var(--bg)); }
   padding: 6px 10px;
   width: 300px;
   max-width: 100%;
-  margin-left: auto;
+  margin-inline-start: auto;
   background: var(--bg);
   color: var(--text);
   border: 1px solid var(--border);
   border-radius: 0;
 }
 .sports-search:focus-visible { outline: 2px solid var(--accent); outline-offset: -1px; }
-.sports-rostertools .catalog-count { margin-left: 0; flex: none; }
+.sports-rostertools .catalog-count { margin-inline-start: 0; flex: none; }
 
 .sports-roster {
   display: grid;
@@ -3700,6 +3708,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--text) 4%, var(--bg)); }
 
 html.photo-viewer-open { overflow: hidden; }
 
+/* side-ok: a phone's safe areas are physical sides */
 .pv-dialog {
   box-sizing: border-box;
   border: 0;
@@ -3846,7 +3855,7 @@ html.photo-viewer-open { overflow: hidden; }
   border-bottom: 1px solid var(--border);
 }
 .sports-venue:last-child { border-bottom: none; }
-.sports-venue .text-muted { font-size: 12px; text-align: right; flex: none; max-width: 55%; }
+.sports-venue .text-muted { font-size: 12px; text-align: end; flex: none; max-width: 55%; }
 
 .sports-care { display: flex; flex-direction: column; font-size: 13px; }
 .sports-care-row {
@@ -3891,7 +3900,7 @@ html.photo-viewer-open { overflow: hidden; }
   line-height: 1.5;
 }
 .sports-tl-text strong { font-family: var(--heading); font-size: 14px; }
-.sports-tl-tag { font-size: 9px; margin-left: 6px; }
+.sports-tl-tag { font-size: 9px; margin-inline-start: 6px; }
 
 /* Card SOURCE row — same rhythm as the other cards' source rows. */
 .sports-src {
@@ -4096,12 +4105,12 @@ html.photo-viewer-open { overflow: hidden; }
   .cup-sports,
   .cup-panels,
   .sports-coaches { grid-template-columns: minmax(0, 1fr); }
-  .sports-panel { border-left: none; padding-left: 0; }
+  .sports-panel { border-inline-start: none; padding-inline-start: 0; }
   /* minmax(0, …): a bare 1fr track grows to its widest stat, and a value
      like "no 1 en Caroline du Nord" (fr) clipped inside the hairline grid. */
   .sports-stats { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .sports-stat-val { overflow-wrap: anywhere; hyphens: auto; }
-  .sports-search { margin-left: 0; width: 100%; }
+  .sports-search { margin-inline-start: 0; width: 100%; }
   /* The matrix and roster keep their column widths and scroll sideways
      rather than crushing — the scroller owns the overflow. */
   .sports-scroll { overflow-x: auto; }
@@ -4156,7 +4165,7 @@ html.photo-viewer-open { overflow: hidden; }
 /* TO VERIFY / qualifier tag, inline after a figure. */
 .arts-verify {
   font-size: 9px;
-  margin-left: 6px;
+  margin-inline-start: 6px;
   vertical-align: middle;
 }
 
@@ -4304,7 +4313,7 @@ html.photo-viewer-open { overflow: hidden; }
   background: var(--accent);
   color: var(--bg);
   padding: 2px 7px;
-  margin-right: 6px;
+  margin-inline-end: 6px;
 }
 
 /* -- 1c · ensemble board + honors ladder ---------------------------------- */
@@ -4315,14 +4324,14 @@ html.photo-viewer-open { overflow: hidden; }
   gap: 24px;
   margin-bottom: 16px;
 }
-.arts-panel { border-left: 1px solid var(--border); padding-left: 24px; }
+.arts-panel { border-inline-start: 1px solid var(--border); padding-inline-start: 24px; }
 /* When "why it holds up" is omitted the checklist is the only child, so it takes
    the whole row instead of keeping half and leaving the other half blank — and
    it drops the divider rule, which would otherwise hang beside nothing. */
 .arts-panel:only-child {
   grid-column: 1 / -1;
-  border-left: none;
-  padding-left: 0;
+  border-inline-start: none;
+  padding-inline-start: 0;
 }
 
 .arts-board { border: 1px solid var(--border); }
@@ -4472,7 +4481,7 @@ html.photo-viewer-open { overflow: hidden; }
   .arts-exhibits { grid-template-columns: minmax(0, 1fr) !important; }
   .arts-figsplit,
   .arts-figsplit.is-reverse { grid-template-columns: minmax(0, 1fr); }
-  .arts-panel { border-left: none; padding-left: 0; }
+  .arts-panel { border-inline-start: none; padding-inline-start: 0; }
   .arts-stats { grid-template-columns: 1fr 1fr; }
   .arts-enrich-row { grid-template-columns: minmax(0, 1fr); gap: 4px; }
   /* The ledger keeps its column widths and scrolls sideways rather than
@@ -4495,9 +4504,9 @@ html.photo-viewer-open { overflow: hidden; }
   .arts-ledger > .arts-th:nth-child(3) { display: none; }
   .arts-th { position: static; }
   .arts-ledger-year { grid-row: span 2; }
-  .arts-ledger-show { border-bottom: none; padding: 9px 12px 2px 0; font-weight: 600; }
-  .arts-ledger-result { grid-column: 2; padding: 2px 12px 10px 0; }
-  .arts-ledger > .arts-th:nth-child(2) { padding-left: 0; }
+  .arts-ledger-show { border-bottom: none; padding: 9px 12px 2px; padding-inline-start: 0; font-weight: 600; }
+  .arts-ledger-result { grid-column: 2; padding: 2px 12px 10px; padding-inline-start: 0; }
+  .arts-ledger > .arts-th:nth-child(2) { padding-inline-start: 0; }
 }
 
 /* ============================================================================
@@ -4681,7 +4690,7 @@ html.photo-viewer-open { overflow: hidden; }
   font-size: 13px;
 }
 .clubs-th {
-  text-align: left;
+  text-align: start;
   color: var(--muted);
   font-weight: 600;
   padding: 8px 10px;
@@ -4794,7 +4803,7 @@ html.photo-viewer-open { overflow: hidden; }
    slash-joined phrase ("autunno/primavera,") has no break point and, as a
    min-width:auto flex item, pushed the it page past a 320px screen. */
 .cs-flag > :not(.cs-flag-tag) { min-width: 0; overflow-wrap: anywhere; }
-.cs-inline-tag { font-size: 9px; margin-left: 6px; vertical-align: 1px; }
+.cs-inline-tag { font-size: 9px; margin-inline-start: 6px; vertical-align: 1px; }
 
 /* -- stat strip ------------------------------------------------------------ */
 
@@ -4867,12 +4876,12 @@ html.photo-viewer-open { overflow: hidden; }
   font-size: 10.5px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  text-align: left;
+  text-align: start;
   padding: 8px 12px;
   border-bottom: 1px solid var(--border);
 }
 .cs-th-year { width: 90px; }
-.cs-th-count { width: 80px; text-align: right; }
+.cs-th-count { width: 80px; text-align: end; }
 .cs-td {
   padding: 9px 12px;
   border-bottom: 1px solid var(--border);
@@ -4883,7 +4892,7 @@ html.photo-viewer-open { overflow: hidden; }
 .cs-scores tr:last-child .cs-td { border-bottom: none; }
 .cs-td-year { font-family: var(--heading); font-weight: 600; font-size: 15px; }
 .cs-td-count {
-  text-align: right;
+  text-align: end;
   font-family: var(--heading);
   font-weight: 600;
   font-size: 16px;
@@ -4910,7 +4919,7 @@ html.photo-viewer-open { overflow: hidden; }
 
 .cs-th-rank { width: 54px; }
 .cs-th-rate { width: 200px; }
-.cs-th-5yr { width: 110px; text-align: right; }
+.cs-th-5yr { width: 110px; text-align: end; }
 
 /* Applied / Accepted centre under their headers HERE ONLY. The shared
    .cs-th-count / .cs-td-count pair is right-aligned because Where Graduates Go
@@ -4976,12 +4985,12 @@ a.cs-uni-link:focus-visible {
 .cs-bar-fill {
   position: absolute;
   inset: 0;
-  right: auto;
+  inset-inline-end: auto;
   background: var(--accent);
   display: block;
 }
 
-.cs-td-5yr { text-align: right; line-height: 1.35; }
+.cs-td-5yr { text-align: end; line-height: 1.35; }
 .cs-5yr-val {
   font-family: var(--heading);
   font-weight: 600;
@@ -5026,12 +5035,12 @@ a.cs-uni-link:focus-visible {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   border-top: 1px solid var(--border);
-  border-left: 1px solid var(--border);
+  border-inline-start: 1px solid var(--border);
 }
 .cs-enrolled-region {
   min-width: 0;
   padding: 10px 12px;
-  border-right: 1px solid var(--border);
+  border-inline-end: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
 }
 .cs-enrolled-region-name {
@@ -5365,7 +5374,7 @@ a.cs-college-name:focus-visible {
     border-bottom: 1px solid var(--border);
   }
   .cs-nc-ledger tr:last-child { border-bottom: none; }
-  .cs-nc-ledger .cs-td { display: block; padding: 0; border-bottom: none; text-align: left; }
+  .cs-nc-ledger .cs-td { display: block; padding: 0; border-bottom: none; text-align: start; }
   .cs-nc-ledger .cs-td-rank { flex: none; font-size: 14px; }
   /* Name fills the rest of the rank's line, so everything after it wraps. */
   .cs-nc-ledger .cs-td-uni { flex: 1 1 calc(100% - 48px); min-width: 0; }
@@ -5393,7 +5402,7 @@ a.cs-college-name:focus-visible {
     row-gap: 4px;
   }
   .cs-nc-ledger .cs-td-rate .cs-rate { display: contents; }
-  .cs-nc-ledger .cs-td-rate .cs-rate-val { min-width: 0; font-size: 20px; line-height: 1; text-align: right; }
+  .cs-nc-ledger .cs-td-rate .cs-rate-val { min-width: 0; font-size: 20px; line-height: 1; text-align: end; }
   .cs-nc-ledger .cs-td-rate .cs-bar-track { grid-column: 1 / -1; }
   /* Applied · Accepted · Enrolled: three thirds, label above figure. */
   .cs-nc-ledger .cs-td-count { order: 2; flex: 1 1 26%; display: flex; flex-direction: column; }
@@ -5408,7 +5417,7 @@ a.cs-college-name:focus-visible {
     background: var(--neutral-100);
     padding: 6px 10px;
   }
-  .cs-nc-ledger .cs-td-5yr::before { margin-right: auto; }
+  .cs-nc-ledger .cs-td-5yr::before { margin-inline-end: auto; }
   .cs-nc-ledger .cs-5yr-note { order: 1; white-space: normal; font-size: 12px; }
   .cs-nc-ledger .cs-5yr-val { order: 2; display: inline; font-size: 17px; }
 }
@@ -5509,7 +5518,7 @@ a.cs-college-name:focus-visible {
   border: none;
   padding: 0;
   cursor: pointer;
-  text-align: left;
+  text-align: start;
 }
 .hsp-expand:hover { text-decoration: underline; }
 
@@ -5548,7 +5557,7 @@ a.cs-college-name:focus-visible {
   font-weight: 600;
   font-size: 15px;
   text-align: end;
-  padding-right: 4px;
+  padding-inline-end: 4px;
 }
 .hsp-legend-count { flex: none; width: 2.2em; color: var(--text); }
 /* The count line sits directly under the cross-link line: one legend, two keys. */
@@ -5576,8 +5585,8 @@ a.cs-college-name:focus-visible {
   display: flex;
   flex-direction: column;
   gap: 1px;
-  border-left: 3px solid var(--brand);
-  padding: 6px 0 6px 12px;
+  border-inline-start: 3px solid var(--brand);
+  padding: 6px 0 6px; padding-inline-start: 12px;
 }
 .hsp-schol-name { font-size: 13.5px; }
 
@@ -5590,15 +5599,15 @@ a.cs-college-name:focus-visible {
   font-size: 13px;
 }
 .hsp-step {
-  border-left: 2px solid var(--border);
-  padding: 0 0 16px 16px;
+  border-inline-start: 2px solid var(--border);
+  padding: 0 0 16px; padding-inline-start: 16px;
   position: relative;
 }
-.hsp-step:last-child { border-left-color: transparent; padding-bottom: 0; }
+.hsp-step:last-child { border-inline-start-color: transparent; padding-bottom: 0; }
 .hsp-step::before {
   content: '';
   position: absolute;
-  left: -5px;
+  inset-inline-start: -5px;
   top: 4px;
   width: 8px;
   height: 8px;
@@ -5647,7 +5656,7 @@ a.cs-college-name:focus-visible {
   width: 280px;
   max-width: 100%;
   min-height: 32px;
-  padding: 6px 10px 6px 28px;
+  padding: 6px 10px 6px; padding-inline-start: 28px;
   font: inherit;
   font-size: 13px;
   color: var(--text);
@@ -5665,7 +5674,7 @@ a.cs-college-name:focus-visible {
 }
 .hsp-search-icon {
   position: absolute;
-  left: 9px;
+  inset-inline-start: 9px;
   top: 50%;
   transform: translateY(-50%);
   display: flex;
@@ -5706,11 +5715,11 @@ a.cs-college-name:focus-visible {
   align-items: baseline;
   gap: 8px;
   font-size: 13px;
-  padding: 7px 0 7px 10px;
+  padding: 7px 0 7px; padding-inline-start: 10px;
   line-height: 1.45;
   /* Transparent edge on every row so a linked row's brand edge does not shift
      the text by 3px relative to its neighbours. */
-  border-left: 3px solid transparent;
+  border-inline-start: 3px solid transparent;
   border-bottom: 1px solid var(--border);
 }
 .hsp-dest:last-child { border-bottom: none; }
@@ -5726,7 +5735,7 @@ a.cs-college-name:focus-visible {
   width: 0;
   height: 15px;
   padding: 0;
-  border-left: 3px solid var(--brand);
+  border-inline-start: 3px solid var(--brand);
   border-bottom: none;
 }
 /* The school name is ONE flex item, so a search highlight inside it does not
@@ -5743,7 +5752,7 @@ a.cs-college-name:focus-visible {
    school's own groupings, not a ranking, and the app must not imply one. An
    edge marks availability without ranking. */
 .hsp-dest-link {
-  border-left-color: var(--brand);
+  border-inline-start-color: var(--brand);
   color: inherit;
   text-decoration: none;
 }
@@ -5760,7 +5769,7 @@ a.cs-college-name:focus-visible {
 .hsp-dest-out:hover { text-decoration: underline; }
 /* The Niche rank, flushed right — the one piece of the row that is a figure
    rather than a name, so it sits in its own column like the college rank does. */
-.hsp-dest-rank { font-size: 11.5px; white-space: nowrap; margin-left: auto; padding-left: 12px; }
+.hsp-dest-rank { font-size: 11.5px; white-space: nowrap; margin-inline-start: auto; padding-inline-start: 12px; }
 @media (max-width: 600px) {
   /* "US News National HS Rank #13,460-17,945" is wider than a 320px list:
      let it wrap (at spaces — the figure stays whole) under the school name. */
@@ -5777,7 +5786,7 @@ a.cs-college-name:focus-visible {
    924px row a right-aligned note drifts far from the name it qualifies and the
    longest one clipped the edge. `margin-right: auto` keeps the pair left and
    lets the row take the slack after them. */
-.hsp-dest-note { font-size: 11.5px; margin-right: auto; }
+.hsp-dest-note { font-size: 11.5px; margin-inline-end: auto; }
 
 /* Wide structured layouts, exactly like the College Support cards: never reflow
    them into the two-column prose columns .note-card[open] applies by default. */
@@ -5831,7 +5840,7 @@ a.cs-college-name:focus-visible {
 .as-flag-tag { flex: none; font-size: 10px; }
 /* Same as .cs-flag: a slash-joined token ("piano/chitarra/canto,") must break. */
 .as-flag > :not(.as-flag-tag) { min-width: 0; overflow-wrap: anywhere; }
-.as-inline-tag { font-size: 9px; margin-left: 6px; vertical-align: 1px; }
+.as-inline-tag { font-size: 9px; margin-inline-start: 6px; vertical-align: 1px; }
 
 .as-rows { display: flex; flex-direction: column; font-size: 13px; }
 .as-row {
@@ -5875,6 +5884,13 @@ a.cs-college-name:focus-visible {
     transparent var(--hair) 20%
   );
 }
+:root[dir='rtl'] .as-tl-track {
+  background-image: repeating-linear-gradient(
+    to left,
+    var(--border) 0 var(--hair),
+    transparent var(--hair) 20%
+  );
+}
 
 /* The band stays inside its clock-proportional box — an absolutely-positioned
    box cannot be contained by an ancestor's overflow, so letting it grow would
@@ -5911,7 +5927,7 @@ a.cs-college-name:focus-visible {
   display: flex;
   align-items: center;
   padding: 0 8px;
-  border-right: 1px dashed var(--accent-300);
+  border-inline-end: 1px dashed var(--accent-300);
   font-size: 10.5px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -5924,7 +5940,7 @@ a.cs-college-name:focus-visible {
   flex-shrink: 1;
 }
 .as-tl-tier.is-last {
-  border-right: none;
+  border-inline-end: none;
   background: color-mix(in oklab, var(--accent) 8%, transparent);
 }
 /* The single-label bar (a drop-in program, or an uncovered division) has no
@@ -5933,7 +5949,7 @@ a.cs-college-name:focus-visible {
 .as-tl-tier.is-flat {
   width: 100%;
   min-width: 0;
-  border-right: none;
+  border-inline-end: none;
   overflow: hidden;
   text-overflow: ellipsis;
   display: block;
@@ -5952,12 +5968,12 @@ a.cs-college-name:focus-visible {
 .as-tl-legend { display: none; }
 .as-tl-legend li {
   position: relative;
-  padding-left: 18px;
+  padding-inline-start: 18px;
 }
 .as-tl-legend li::before {
   content: '';
   position: absolute;
-  left: 0;
+  inset-inline-start: 0;
   top: 0.3em;
   width: 10px;
   height: 10px;
@@ -6044,23 +6060,23 @@ a.cs-college-name:focus-visible {
   font-size: 11px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  text-align: right;
+  text-align: end;
   padding: 6px 8px;
   border-bottom: 1px solid var(--border);
   white-space: nowrap;
 }
-.as-th-row { text-align: left; }
+.as-th-row { text-align: start; }
 .as-th-note { font-weight: 400; font-size: 9.5px; letter-spacing: 0.08em; }
 .as-th-day.is-active { color: var(--accent-700); }
-.as-th-fee { text-align: right; }
+.as-th-fee { text-align: end; }
 
 .as-td {
   padding: 7px 8px;
   border-bottom: 1px solid var(--border);
-  text-align: right;
+  text-align: end;
   vertical-align: top;
 }
-.as-td-row { text-align: left; font-weight: 400; }
+.as-td-row { text-align: start; font-weight: 400; }
 .as-table tbody tr:last-child .as-td { border-bottom: none; }
 
 /* The whole row is clickable; the button carries the accessible pressed state
@@ -6084,7 +6100,7 @@ a.cs-college-name:focus-visible {
   padding: 0;
   color: inherit;
   cursor: pointer;
-  text-align: left;
+  text-align: start;
 }
 .as-rowbtn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
@@ -6171,7 +6187,7 @@ a.cs-college-name:focus-visible {
   font-size: 11px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  margin-right: 2px;
+  margin-inline-end: 2px;
 }
 .as-filter {
   font-family: var(--heading);
@@ -6217,11 +6233,11 @@ a.cs-college-name:focus-visible {
   top: 0;
   background: var(--bg);
   z-index: 1;
-  text-align: left;
+  text-align: start;
 }
-.as-catalog .as-th-fee { text-align: right; }
-.as-catalog .as-td { text-align: left; }
-.as-catalog .as-td-fee { text-align: right; white-space: nowrap; }
+.as-catalog .as-th-fee { text-align: end; }
+.as-catalog .as-td { text-align: start; }
+.as-catalog .as-td-fee { text-align: end; white-space: nowrap; }
 .as-class-name { font-family: var(--heading); font-size: 14px; }
 .as-class-desc { font-size: 12px; line-height: 1.45; }
 .as-empty { padding: 16px 12px; font-size: 13px; text-align: center; }
@@ -6330,7 +6346,7 @@ a.cs-college-name:focus-visible {
 /* The category chip beside a camp name in the catalog. */
 .su-cat-tag {
   font-size: 9px;
-  margin-left: 6px;
+  margin-inline-start: 6px;
   vertical-align: 1px;
   white-space: nowrap;
 }
@@ -6477,7 +6493,7 @@ a.cs-college-name:focus-visible {
 .su-sb-also-legend { display: flex; align-items: center; gap: 6px; margin: 4px 0 8px; }
 .su-sb-also-legend .su-sb-also-n { flex: none; }
 .su-sb-block-tag { margin-top: 3px; }
-.su-sb-block .su-cat-tag { white-space: normal; margin-left: 0; overflow-wrap: anywhere; }
+.su-sb-block .su-cat-tag { white-space: normal; margin-inline-start: 0; overflow-wrap: anywhere; }
 .su-sb-block-flag { margin-top: 4px; font-family: var(--heading); font-weight: 600; font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--su-sb-bad); }
 .su-sb-x { appearance: none; flex: none; width: 24px; height: 24px; line-height: 1; font-size: 16px; border: none; background: none; color: var(--muted); cursor: pointer; padding: 0; }
 .su-sb-x:hover { color: var(--text); }
@@ -7754,8 +7770,12 @@ a.cs-college-name:focus-visible {
    NEW and BETA share one row, because their widths change with the language. */
 .wz-flags { position: absolute; top: 5px; inset-inline-start: 19px; display: flex; gap: 4px; }
 .nf-tab.nf-tab-banner { position: relative; inset: 0; background: #fff; color: var(--wz-navy); }
-/* Next and back arrows follow the reading direction. Up and down never flip. */
-:root[dir='rtl'] .wz-flip { transform: scaleX(-1); }
+/* Next and back arrows follow the reading direction. Up and down never flip.
+   `rtl-flip` is the same rule for the arrows outside the wizard; a transform
+   needs a box, so a typed arrow is made inline-block. */
+.rtl-flip { display: inline-block; }
+:root[dir='rtl'] .wz-flip,
+:root[dir='rtl'] .rtl-flip { transform: scaleX(-1); }
 
 @media (width <= 560px) {
   .wz-rank-said { display: none; }
@@ -7815,7 +7835,7 @@ a.cs-college-name:focus-visible {
 .news-featured-photo {
   display: block;
   min-height: 220px;
-  border-right: 1px solid var(--border);
+  border-inline-end: 1px solid var(--border);
   overflow: hidden;
   background: var(--accent-200);
 }
@@ -7993,7 +8013,7 @@ a.cs-college-name:focus-visible {
 }
 /* An unbreakable domain ("charlottecountryday.org") pushed a 320px page 14px
    sideways while the section loaded; let it wrap anywhere instead. */
-.news-loading-domain { margin-left: auto; min-width: 0; overflow-wrap: anywhere; color: var(--muted); font-size: 12px; }
+.news-loading-domain { margin-inline-start: auto; min-width: 0; overflow-wrap: anywhere; color: var(--muted); font-size: 12px; }
 
 .news-hairline {
   position: relative;
@@ -8002,6 +8022,7 @@ a.cs-college-name:focus-visible {
   background: color-mix(in srgb, var(--brand) 12%, transparent);
   margin-bottom: 16px;
 }
+/* side-ok: a sweep that crosses the whole width */
 .news-hairline span {
   position: absolute;
   top: 0;
@@ -8065,7 +8086,7 @@ a.cs-college-name:focus-visible {
 
 @media (max-width: 720px) {
   .news-featured, .news-sk-featured { grid-template-columns: minmax(0, 1fr); }
-  .news-featured-photo { border-right: 0; border-bottom: 1px solid var(--border); }
+  .news-featured-photo { border-inline-end: 0; border-bottom: 1px solid var(--border); }
   .news-featured-title { font-size: 21px; }
   .news-row, .news-sk-row { grid-template-columns: 52px 1fr auto; gap: 12px; }
   .news-row-thumb { width: 64px; height: 42px; }
@@ -8140,11 +8161,11 @@ a.cs-college-name:focus-visible {
   font-size: 15px;
   letter-spacing: 0.02em;
   padding: 10px 16px;
-  text-align: left;
+  text-align: start;
   user-select: none;
 }
 /* Collapse the shared edge so the row draws one hairline, not two. */
-.adm-band + .adm-band { border-left: none; }
+.adm-band + .adm-band { border-inline-start: none; }
 .adm-band:hover { border-color: var(--accent); color: var(--accent-700); }
 .adm-band:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 /* The selected band. --accent-900 is near-black in light mode and near-white in
@@ -8320,7 +8341,7 @@ a.cs-college-name:focus-visible {
    .plusmark carries the affordance instead, as it does on the research cards. */
 .adm-compare > summary { cursor: pointer; list-style: none; }
 .adm-compare > summary::-webkit-details-marker { display: none; }
-.adm-compare > summary .plusmark { margin-left: auto; }
+.adm-compare > summary .plusmark { margin-inline-start: auto; }
 .adm-compare[open] > summary .plusmark { transform: rotate(45deg); }
 .adm-compare > summary:hover .adm-head-title { color: var(--accent-700); }
 /* The row is the click target, so it needs a visible keyboard focus ring. */
@@ -8380,7 +8401,7 @@ a.cs-college-name:focus-visible {
   min-width: 380px;
 }
 .adm-table thead th {
-  text-align: left;
+  text-align: start;
   font-family: var(--sans);
   font-size: 11px;
   font-weight: 500;
@@ -8396,7 +8417,7 @@ a.cs-college-name:focus-visible {
 .adm-table tbody th {
   padding: 7px;
   border-bottom: 1px solid color-mix(in srgb, var(--text) 8%, transparent);
-  text-align: left;
+  text-align: start;
   vertical-align: top;
 }
 /* The row label is a heading-face cell, not an uppercase column head. */
@@ -8425,6 +8446,7 @@ a.cs-college-name:focus-visible {
 
    --ad-col is the column count and MUST stay in step with grid-template-columns
    — the gradient computes its stops from it. */
+/* side-ok: even columns, so the lines land on the same edges from either side */
 .adm-people {
   --ad-col: 3;
   display: grid;
@@ -8501,7 +8523,7 @@ a.cs-college-name:focus-visible {
    that adds a band. Re-measure if a school ever ships six. */
 @media (max-width: 570px) {
   .adm-bands { flex-direction: column; flex-basis: auto; }
-  .adm-band + .adm-band { border-left: 1px solid var(--border); border-top: none; }
+  .adm-band + .adm-band { border-inline-start: 1px solid var(--border); border-top: none; }
   .adm-pick-label { max-width: none; }
 }
 
@@ -8520,7 +8542,7 @@ a.cs-college-name:focus-visible {
 }
 .adx-back { font-size: 13px; text-decoration: none; color: var(--muted); }
 .adx-back:hover { color: var(--ink); }
-.adx-chrome-right { margin-left: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.adx-chrome-right { margin-inline-start: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .adx-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
 .adx-tab { text-decoration: none; }
 .adx-tab.is-on { background: var(--accent-900); border-color: var(--accent-900); color: var(--bg); }
@@ -8544,11 +8566,11 @@ a.cs-college-name:focus-visible {
   color: var(--accent-700);
 }
 .adx-title { margin: 5px 0 0; font-size: 22px; line-height: 1.2; }
-.adx-head-rail { text-align: right; font-size: 11.5px; line-height: 1.5; color: var(--muted); }
+.adx-head-rail { text-align: end; font-size: 11.5px; line-height: 1.5; color: var(--muted); }
 .adx-portal { margin-top: 2px; }
 
 .adx-callout {
-  border-left: 3px solid var(--accent);
+  border-inline-start: 3px solid var(--accent);
   background: var(--accent-100);
   padding: 10px 13px;
   margin-bottom: 18px;
@@ -8581,7 +8603,7 @@ a.cs-college-name:focus-visible {
   flex: none;
   font-family: var(--heading);
   font-size: 12px;
-  text-align: right;
+  text-align: end;
   white-space: nowrap;
   color: var(--accent-700);
 }
@@ -8595,7 +8617,7 @@ a.cs-college-name:focus-visible {
   color: var(--accent-700);
   margin-bottom: 7px;
 }
-.adx-panel-list { margin: 0; padding-left: 16px; font-size: 11.5px; line-height: 1.5; color: var(--muted); }
+.adx-panel-list { margin: 0; padding-inline-start: 16px; font-size: 11.5px; line-height: 1.5; color: var(--muted); }
 .adx-panel-list li + li { margin-top: 5px; }
 
 .adx-disclaimer {
@@ -8609,7 +8631,7 @@ a.cs-college-name:focus-visible {
 
 @media (max-width: 700px) {
   .adx-panels { grid-template-columns: minmax(0, 1fr); }
-  .adx-head-rail { text-align: left; }
+  .adx-head-rail { text-align: start; }
 }
 
 /* The checklist prints as the sheet alone: no site nav, no screen chrome, no
@@ -8820,14 +8842,17 @@ a.cs-college-name:focus-visible {
    the tables paint opaque header and row-header fills that would cover one.
    No attribute, no mask — a table that fits, or one scrolled to an end, shows
    its first and last columns unfaded. */
+/* side-ok: useScrollEdges maps start and end to the physical side */
 [data-scroll-right]:not([data-scroll-left]) {
   -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
   mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
 }
+/* side-ok: useScrollEdges maps start and end to the physical side */
 [data-scroll-left]:not([data-scroll-right]) {
   -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 28px), transparent);
   mask-image: linear-gradient(to left, #000 calc(100% - 28px), transparent);
 }
+/* side-ok: both ends fade */
 [data-scroll-left][data-scroll-right] {
   -webkit-mask-image: linear-gradient(to right, transparent, #000 28px, #000 calc(100% - 28px), transparent);
   mask-image: linear-gradient(to right, transparent, #000 28px, #000 calc(100% - 28px), transparent);
@@ -9130,8 +9155,10 @@ a.cs-college-name:focus-visible {
    hangs from has no width and one rule is right in both directions. */
 .pv-tick-label{position:absolute;bottom:3px;width:0;display:flex;justify-content:center;font-family:var(--heading);font-weight:600;font-size:11px;letter-spacing:.04em;color:var(--muted);white-space:nowrap}
 .pv-seg{position:absolute;top:36px;height:2px;background:var(--ink)}
+/* side-ok: even dashes read the same from either side */
 .pv-seg.is-dash{background:repeating-linear-gradient(90deg, var(--ink) 0 5px, transparent 5px 9px)}
 .pv-pt{position:absolute;top:31px;width:0;display:flex;justify-content:center}
+/* side-ok: centered on its point */
 .pv-pt-time{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);font-family:var(--heading);font-weight:600;font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap;background:var(--bg);padding:0 3px;line-height:1.1}
 .pv-pt-code{position:absolute;top:37px;inset-inline-end:0;transform:translateY(-50%)}
 .pv-pt-code .ls-code{background:var(--bg);white-space:normal;line-height:1.3}
@@ -9211,7 +9238,7 @@ a.cs-college-name:focus-visible {
 :is(.dp-table,.dp-lane) .z-am{background:color-mix(in srgb, var(--ls-gold) 13%, var(--bg))}
 :is(.dp-table,.dp-lane) .z-act{background:color-mix(in srgb, var(--ink) 7%, var(--bg))}
 .dp-table .dp-row>*{border-bottom:1px solid var(--border)}
-.dp-table .dp-row th{text-align:start;padding:10px 10px 10px 0;vertical-align:middle}
+.dp-table .dp-row th{text-align:start;padding: 10px 10px 10px; padding-inline-start: 0;vertical-align:middle}
 .dp-table .dp-row td{position:relative;height:70px}
 .dp-table .dp-edge{border-inline-start:1px solid var(--border)}
 .dp-table .dp-row:hover :is(th,td:not(.dp-school)){background:color-mix(in srgb, var(--ls-gold) 26%, var(--bg))}
@@ -9242,6 +9269,7 @@ a.cs-college-name:focus-visible {
 :root[dir='rtl'] :is(.dp-table,.dp-lane) .is-tail::after{background:linear-gradient(to left, var(--ink) 25%, transparent)}
 /* At school: hatched, and crossed by dashes, because no page says when the bus gets there. */
 :is(.dp-table .dp-row,.dp-lane) .dp-school{position:relative;background:repeating-linear-gradient(135deg, transparent 0 6px, color-mix(in srgb, var(--text) 9%, transparent) 6px 7px);border-inline:1px solid var(--border)}
+/* side-ok: even dashes read the same from either side */
 :is(.dp-table,.dp-lane) .dp-school:is(.in,.out)::before{background:repeating-linear-gradient(90deg, var(--ink) 0 6px, transparent 6px 11px)}
 :is(.dp-table,.dp-lane) .dp-school.in::before{inset-inline:0 50%}
 :is(.dp-table,.dp-lane) .dp-school.out::before{inset-inline:50% 0}

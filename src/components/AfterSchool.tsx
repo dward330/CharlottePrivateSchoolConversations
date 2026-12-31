@@ -204,7 +204,7 @@ export function CoverageBody({
               <div
                 className={r.uncovered ? 'as-tl-band is-uncovered' : 'as-tl-band'}
                 style={{
-                  left: `${r.startFrac * 100}%`,
+                  insetInlineStart: `${r.startFrac * 100}%`,
                   width: `${(r.endFrac - r.startFrac) * 100}%`,
                 }}
               >

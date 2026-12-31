@@ -194,11 +194,11 @@ function RangeChart({
               <span className="fa-range-track">
                 <span
                   className="fa-range-seg"
-                  style={{ left: `${left}%`, width: `${width}%` }}
+                  style={{ insetInlineStart: `${left}%`, width: `${width}%` }}
                 />
                 <span
                   className={`fa-range-label${flip ? ' flip' : ''}`}
-                  style={flip ? { right: '6px' } : { left: `${left + width + 2}%` }}
+                  style={flip ? { insetInlineEnd: '6px' } : { insetInlineStart: `${left + width + 2}%` }}
                 >
                   {money(r.min)}–{money(r.max)}
                 </span>

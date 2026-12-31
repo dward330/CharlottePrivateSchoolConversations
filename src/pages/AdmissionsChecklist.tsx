@@ -84,7 +84,7 @@ export function AdmissionsChecklist({ slug, band }: { slug: string; band: string
           as the checklist alone. */}
       <div className="adx-chrome">
         <a className="adx-back" href={`${toSchool(slug)}#topic-admissions`}>
-          ← {t('admissions.backToSection')}
+          <span className="rtl-flip">←</span> {t('admissions.backToSection')}
         </a>
         <div className="adx-chrome-right">
           {guide.bands.length > 1 && (
