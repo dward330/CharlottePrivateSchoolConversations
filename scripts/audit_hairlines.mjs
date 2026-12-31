@@ -15,7 +15,8 @@ const BASE = arg('base', 'http://localhost:4173')
 const CSS = arg('css', '') && readFileSync(arg('css'), 'utf8')
 const PATHS = ['/', '/?lang=fa', '/school/providence-day/', '/school/providence-day/?lang=ar']
 const SCALES = [1, 0.8955, 0.8, 0.6667] // 100%, and Firefox's real ratios at 90 / 80 / 67%
-const SHADOW = '.hairline-grid,.stat-strip,.fa-contents,.cs-roster,.cs-timeline,.adm-deadlines'
+// Grids with no gap to recognize them by: their lines are shadows, or a gradient (.adm-people).
+const UNGAPPED = '.hairline-grid,.stat-strip,.fa-contents,.cs-roster,.cs-timeline,.adm-deadlines,.adm-people'
 
 // 8-bit RGB/RGBA, non-interlaced: what every Playwright screenshot is.
 function decode(buf) {
@@ -50,8 +51,9 @@ async function checkGrid(page, i, dpr) {
   let at
   try { at = decode(await grid.screenshot({ timeout: 8000, animations: 'disabled' })) } catch { return { ...out, skipped: true } }
   const px = (n) => Math.round(n * dpr)
-  // A line is a pixel within 2 of the boundary that differs from both cells beside it.
-  const drawn = (f) => { const a = f(-5), z = f(5); return [-2, -1, 0, 1, 2].some((d) => Math.abs(f(d) - a) > 20 && Math.abs(f(d) - z) > 20) }
+  // A line is a pixel within 2 of the boundary that differs from both cells beside it. The cells
+  // are read 5 pixels out, or 4 if something else (a title's underline) happens to sit at 5.
+  const drawn = (f) => [5, 4].some((n) => [-2, -1, 0, 1, 2].some((d) => Math.abs(f(d) - f(-n)) > 20 && Math.abs(f(d) - f(n)) > 20))
   for (const c of g.cells) {
     const side = g.rtl ? c.r : c.l // the inline-start edge: the one shared with the cell before it
     const edges = []
@@ -87,7 +89,7 @@ async function audit(browser, path, dpr) {
       if (gapped || e.matches(sel)) e.dataset.hairline = String(i++)
     }
     return i
-  }, SHADOW)
+  }, UNGAPPED)
   const results = []
   for (let i = 0; i < count; i++) results.push(await checkGrid(page, i, dpr))
   // Late content can move the page between the measurement and the screenshot, which then

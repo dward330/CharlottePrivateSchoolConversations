@@ -205,13 +205,30 @@ None.
   - It could measure a page that had not finished rendering, and pass it on 28 of 227 lines. It now
     waits until the page stops growing, and fails when zoom levels give different line counts.
   - It runs 8 pages at once, not 4.
+- **Two lines drawn as gradient stops also use `--hair`**, which the plan did not list: the
+  Admissions contacts grid (`.adm-people`) and the After School hour lines (`.as-tl-track`). Both
+  vanished in Firefox the same way (review pass 1). The audit now checks `.adm-people` too, so a
+  school page has 239 lines, and it reads the cells at two distances so an underline cannot cause a
+  false miss.
 - **Known limit: Safari zoomed out on a standard (1x) screen is probably not fixed.** Safari is
   understood not to change its pixel ratio when it zooms, so the `resolution` queries would not fire
   and `--hair` would stay `1px`. Not tested in Safari itself. Playwright WebKit with CSS `zoom` on the
-  page, an approximation, lost the same number of lines with and without the fix at 85% (30 of 227),
+  page, an approximation, lost the same number of lines with and without the fix at 85% (30 of 227 lines),
   and 70 against 71 at 75%. The right-to-left fix does apply there.
 - Playwright's WebKit at a pixel ratio below 1 also draws some lines too faintly for the audit to
   count (up to 30 of 227), so Firefox is the gate and WebKit is read by eye.
+
+### Adversarial review 2026-12-30
+
+Pass 1: 6 found, 5 confirmed, 1 rejected, 4 fixed, 1 declined.
+
+- Contacts grid lines still vanish when zoomed out (must-fix): fixed.
+- After School hour lines vanish the same way (should-fix): fixed.
+- The audit could not see the contacts grid (should-fix): fixed.
+- `CLAUDE.md` and the `--hair` comment do not mention gradients or the two pages the audit reads
+  (should-fix): declined by developer.
+- The audit could report a false miss beside a title underline (minor): fixed.
+- The design CSS refresh was not done (should-fix): rejected, it runs once after the CSS is final.
 
 ## Appendix: `scripts/audit_hairlines.mjs` (as planned; the shipped script differs, see above)
 
