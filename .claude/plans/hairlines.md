@@ -154,7 +154,7 @@ Single-phase: adds no user-facing text.
 
 | File | Change |
 |---|---|
-| `src/index.css` | new `--hair` tokens; 9 shadow, 15 gap and 4 box rules use them |
+| `src/index.css` | new `--hair` tokens; 9 shadow, 15 gap, 4 box and 2 gradient rules use them |
 | `scripts/audit_hairlines.mjs` | new: the pixel check |
 | `package.json` | `audit:hairlines` script |
 | `CLAUDE.md` | one bullet under *Testing and verification conventions* |
@@ -207,8 +207,8 @@ None.
   - It runs 8 pages at once, not 4.
 - **Two lines drawn as gradient stops also use `--hair`**, which the plan did not list: the
   Admissions contacts grid (`.adm-people`) and the After School hour lines (`.as-tl-track`). Both
-  vanished in Firefox the same way (review pass 1). The audit now checks `.adm-people` too, so a
-  school page has 239 lines, and it reads the cells at two distances so an underline cannot cause a
+  vanished in Firefox the same way (review pass 1). The audit now checks `.adm-people` too, so
+  Providence Day's page has 239 lines, and it reads the cells at two distances so an underline cannot cause a
   false miss.
 - **Known limit: Safari zoomed out on a standard (1x) screen is probably not fixed.** Safari is
   understood not to change its pixel ratio when it zooms, so the `resolution` queries would not fire
@@ -229,6 +229,11 @@ Pass 1: 6 found, 5 confirmed, 1 rejected, 4 fixed, 1 declined.
   (should-fix): declined by developer.
 - The audit could report a false miss beside a title underline (minor): fixed.
 - The design CSS refresh was not done (should-fix): rejected, it runs once after the CSS is final.
+
+Pass 2 (on the pass-1 fixes): 2 found, 2 confirmed, 0 rejected, 2 fixed, 0 declined. Nothing in the app.
+
+- The plan index and the *Files touched* table counted 28 rules, not 30 (minor): fixed.
+- A note gave Providence Day's 239 lines as every school page's count (minor): fixed.
 
 ## Appendix: `scripts/audit_hairlines.mjs` (as planned; the shipped script differs, see above)
 
