@@ -1,11 +1,11 @@
 ---
 name: hairlines
 title: Grid lines that vanish: draw every hairline at any zoom level, and on Farsi and Arabic pages
-status: in-progress
+status: implemented
 phases: 1
 created: 2026-12-30
 branch: fix/hairlines
-prs: []
+prs: [686]
 ---
 
 # Grid lines that vanish
@@ -234,6 +234,8 @@ Pass 2 (on the pass-1 fixes): 2 found, 2 confirmed, 0 rejected, 2 fixed, 0 decli
 
 - The plan index and the *Files touched* table counted 28 rules, not 30 (minor): fixed.
 - A note gave Providence Day's 239 lines as every school page's count (minor): fixed.
+
+Pass 3 (on the pass-2 fixes): no findings. Pass 4: skipped, nothing changed after pass 3.
 
 ## Appendix: `scripts/audit_hairlines.mjs` (as planned; the shipped script differs, see above)
 
