@@ -1778,6 +1778,12 @@ a gate.
   an English quote's marks and the number in a label like `8-A` or `2-D` actually draw, and fails on any drawn on the wrong side. A
   finding is a render site that prints data text without `isolateFigures()`: route it
   through, never add a mark to data. Scoped like `audit:mobile`; `-- --all` forces the sweep.
+- **A line between grid cells uses `--hair`, never a bare `1px` gap or shadow** (plan `hairlines`,
+  2026-12-30). Zoomed out on a standard screen, 1px is under one screen pixel, and Firefox can
+  round a whole column of lines to nothing. `--hair` never falls below one, and a line drawn by a
+  shadow takes its side from `--hair-start` / `--hair-end`, or the next cell covers it in fa and
+  ar. `npm run audit:hairlines` (needs `npm run build && npx vite preview`) checks the drawn
+  pixels in Firefox at four zoom levels.
 - **The browser audits run at their default scope unless render code changed** (user,
   2026-12-07). `audit:daterender`, `audit:moneyrender`, `audit:mobile` and `audit:rtlpunct`
   already cover the branch's changed cards, and they switch to the full sweep by themselves on
