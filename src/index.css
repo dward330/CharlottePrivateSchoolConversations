@@ -8216,7 +8216,7 @@ a.cs-college-name:focus-visible {
 .adm-step::before {
   content: '';
   position: absolute;
-  left: 13px;
+  inset-inline-start: 13px;
   top: 26px;
   bottom: 0;
   width: var(--hair);
@@ -8239,8 +8239,8 @@ a.cs-college-name:focus-visible {
   position: relative;
   z-index: 1;
 }
-/* flex:1 so the summary row spans the width left of the numbered square and the
-   plusmark can sit hard right; without it the body shrink-wraps to its title. */
+/* flex:1 so the summary row spans the width beside the numbered square and the
+   plusmark can sit at the far end; without it the body shrink-wraps to its title. */
 .adm-step-body { min-width: 0; flex: 1; }
 .adm-step-head {
   display: flex;
@@ -8254,7 +8254,7 @@ a.cs-college-name:focus-visible {
    baseline row the design specifies. */
 .adm-step-body > summary { cursor: pointer; list-style: none; }
 .adm-step-body > summary::-webkit-details-marker { display: none; }
-.adm-step-body > summary .plusmark { margin-left: auto; }
+.adm-step-body > summary .plusmark { margin-inline-start: auto; }
 .adm-step-body[open] > summary .plusmark { transform: rotate(45deg); }
 .adm-step-body > summary:hover .adm-step-title { color: var(--accent-700); }
 .adm-step-body > summary:focus-visible {
