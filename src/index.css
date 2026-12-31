@@ -135,6 +135,27 @@
   font-variant-ligatures: none;
 }
 
+/* Hairlines between grid cells. Zoomed out on a 1x screen, 1px is less than one screen
+   pixel and Firefox can round it to nothing, so a whole column of lines vanishes. --hair is
+   never thinner than one screen pixel. Use it for any line drawn by a gap, a box-shadow or a
+   1px-wide box; a real border never vanishes and needs none of this. box-shadow has no
+   logical offsets, so --hair-start / --hair-end carry the direction: a line drawn on the
+   wrong side is covered by the next cell. `npm run audit:hairlines` checks both. */
+:root {
+  --hair: 1px;
+  --hair-start: calc(-1 * var(--hair));
+  --hair-end: var(--hair);
+}
+:root[dir='rtl'] {
+  --hair-start: var(--hair);
+  --hair-end: calc(-1 * var(--hair));
+}
+@media (max-resolution: 0.999dppx) { :root { --hair: 1.13px; } }
+@media (max-resolution: 0.889dppx) { :root { --hair: 1.27px; } }
+@media (max-resolution: 0.789dppx) { :root { --hair: 1.52px; } }
+@media (max-resolution: 0.659dppx) { :root { --hair: 2.01px; } }
+@media (max-resolution: 0.499dppx) { :root { --hair: 3.4px; } }
+
 /* Dark palette. Applied two ways, so the same values must be listed twice:
    1. the OS preference, unless the user has explicitly chosen light;
    2. an explicit [data-theme='dark'] set by the nav toggle (src/lib/theme.ts).
@@ -517,6 +538,8 @@ main { flex: 1; }
 :root[dir='rtl'][data-prose='en'] main {
   direction: ltr;
   unicode-bidi: isolate;
+  --hair-start: calc(-1 * var(--hair));
+  --hair-end: var(--hair);
 }
 
 .page {
@@ -729,24 +752,24 @@ main { flex: 1; }
   background: var(--bg);
   transition: background 0.12s ease;
 }
-/* A hairline-grid cell draws only its own left and top rules, so an internal
-   horizontal rule is really the next row's top edge, and a cell's right edge
-   is really the next cell's left rule. With 7 topics over 3 columns the last
+/* A hairline-grid cell draws only its own start and top rules, so an internal
+   horizontal rule is really the next row's top edge, and a cell's end edge
+   is really the next cell's start rule. With 7 topics over 3 columns the last
    row holds one cell, so the two cells above it have nothing below them and
-   the lone cell has nothing to its right.
+   the lone cell has nothing after it.
    Add both missing edges to that final row: a bottom rule on the row above it
-   (the last full row), and a right rule on the last cell. */
+   (the last full row), and an end rule on the last cell. */
 .topic-grid > .topic-cell:nth-last-child(-n + 4):not(:last-child) {
   box-shadow:
-    -1px 0 0 var(--border),
-    0 -1px 0 var(--border),
-    0 1px 0 var(--border);
+    var(--hair-start) 0 0 var(--border),
+    0 calc(-1 * var(--hair)) 0 var(--border),
+    0 var(--hair) 0 var(--border);
 }
 .topic-grid > .topic-cell:last-child {
   box-shadow:
-    -1px 0 0 var(--border),
-    0 -1px 0 var(--border),
-    1px 0 0 var(--border);
+    var(--hair-start) 0 0 var(--border),
+    0 calc(-1 * var(--hair)) 0 var(--border),
+    var(--hair-end) 0 0 var(--border);
 }
 .topic-cell:hover { background: color-mix(in srgb, var(--accent) 7%, var(--bg)); }
 .topic-cell:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
@@ -1339,15 +1362,15 @@ main { flex: 1; }
    clips the overhang at the outer edges. */
 .hairline-grid > * {
   box-shadow:
-    -1px 0 0 var(--border),
-    0 -1px 0 var(--border),
-    0 1px 0 var(--border);
+    var(--hair-start) 0 0 var(--border),
+    0 calc(-1 * var(--hair)) 0 var(--border),
+    0 var(--hair) 0 var(--border);
 }
 
 /* stat-tile strip — hairline grid.
    The rules are drawn per tile rather than by letting a background field show
    through 1px gaps: a partial last row (4 tiles across 3 columns) left the
-   field exposed as a grey block. Tiles carry their own top/left hairline and
+   field exposed as a grey block. Tiles carry their own top/start hairline and
    the container clips the overhang. */
 .stat-strip {
   display: grid;
@@ -1363,9 +1386,9 @@ main { flex: 1; }
   /* Top AND bottom, so a ragged last row (8 tiles across 5 columns) still
      closes the tiles above the gap. */
   box-shadow:
-    -1px 0 0 var(--border),
-    0 -1px 0 var(--border),
-    0 1px 0 var(--border);
+    var(--hair-start) 0 0 var(--border),
+    0 calc(-1 * var(--hair)) 0 var(--border),
+    0 var(--hair) 0 var(--border);
 }
 
 .stat-tile-val { font-family: var(--heading); font-weight: 600; font-size: 28px; line-height: 1.15; color: var(--ink); }
@@ -1811,9 +1834,9 @@ main { flex: 1; }
   /* per-chip hairlines, so a short last row leaves no painted field — top AND
      bottom, so the chips above a ragged row still get a closing rule */
   box-shadow:
-    -1px 0 0 var(--border),
-    0 -1px 0 var(--border),
-    0 1px 0 var(--border);
+    var(--hair-start) 0 0 var(--border),
+    0 calc(-1 * var(--hair)) 0 var(--border),
+    0 var(--hair) 0 var(--border);
   transition: background 0.12s ease;
 }
 .fa-contents a:hover { background: var(--accent-100); }
@@ -1980,7 +2003,7 @@ main { flex: 1; }
 .fa-timeline-rule {
   position: absolute;
   top: 5px; left: 4%; right: 4%;
-  height: 1px;
+  height: var(--hair);
   background: var(--accent);
 }
 .fa-timeline-node {
@@ -3350,7 +3373,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--text) 4%, var(--bg)); }
 .sports-board {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
-  gap: 1px;
+  gap: var(--hair);
   background: var(--border);
   border: 1px solid var(--border);
 }
@@ -3577,7 +3600,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--text) 4%, var(--bg)); }
 .sports-coaches {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 1px;
+  gap: var(--hair);
   background: var(--border);
   border: 1px solid var(--border);
   margin-bottom: 16px;
@@ -3861,7 +3884,7 @@ html.photo-viewer-open { overflow: hidden; }
   flex: none;
 }
 .sports-tl-dot.is-on { background: var(--accent); }
-.sports-tl-line { width: 1px; flex: 1; background: var(--border); }
+.sports-tl-line { width: var(--hair); flex: 1; background: var(--border); }
 .sports-tl-text {
   padding-bottom: 12px;
   font-size: 12.5px;
@@ -3914,7 +3937,7 @@ html.photo-viewer-open { overflow: hidden; }
 .cup-sports {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1px;
+  gap: var(--hair);
   background: var(--border);
   border: 1px solid var(--border);
   font-size: 12.5px;
@@ -4011,7 +4034,7 @@ html.photo-viewer-open { overflow: hidden; }
 .cup-panels {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1px;
+  gap: var(--hair);
   background: var(--border);
   border: 1px solid var(--border);
   margin-bottom: 14px;
@@ -4156,7 +4179,7 @@ html.photo-viewer-open { overflow: hidden; }
 /* The ladder: one column per division, hairline-separated. */
 .arts-divisions {
   display: grid;
-  gap: 1px;
+  gap: var(--hair);
   background: var(--border);
   border: 1px solid var(--border);
   margin-bottom: 20px;
@@ -4227,7 +4250,7 @@ html.photo-viewer-open { overflow: hidden; }
 
 .arts-season {
   display: grid;
-  gap: 1px;
+  gap: var(--hair);
   background: var(--border);
   border: 1px solid var(--border);
   margin-bottom: 12px;
@@ -4344,7 +4367,7 @@ html.photo-viewer-open { overflow: hidden; }
 .arts-media {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 1px;
+  gap: var(--hair);
   background: var(--border);
   border: 1px solid var(--border);
   margin-bottom: 16px;
@@ -4379,7 +4402,7 @@ html.photo-viewer-open { overflow: hidden; }
 
 .arts-exhibits {
   display: grid;
-  gap: 1px;
+  gap: var(--hair);
   background: var(--border);
   border: 1px solid var(--border);
   margin-bottom: 12px;
@@ -4562,9 +4585,9 @@ html.photo-viewer-open { overflow: hidden; }
   grid-column: auto / -1;
   background: var(--neutral-100);
   box-shadow:
-    -1px 0 0 var(--border),
-    0 -1px 0 var(--border),
-    0 1px 0 var(--border);
+    var(--hair-start) 0 0 var(--border),
+    0 calc(-1 * var(--hair)) 0 var(--border),
+    0 var(--hair) 0 var(--border);
 }
 .clubs-group { background: var(--bg); padding: 9px 12px; }
 .clubs-group-name { font-family: var(--heading); font-size: 15px; }
@@ -4573,7 +4596,7 @@ html.photo-viewer-open { overflow: hidden; }
 /* Division / parent strips. */
 .clubs-strips {
   display: grid;
-  gap: 1px;
+  gap: var(--hair);
   background: var(--border);
   border: 1px solid var(--border);
   margin-bottom: 16px;
@@ -4614,7 +4637,7 @@ html.photo-viewer-open { overflow: hidden; }
 
 .clubs-programs {
   display: grid;
-  gap: 1px;
+  gap: var(--hair);
   background: var(--border);
   border: 1px solid var(--border);
   margin-bottom: 18px;
@@ -4777,7 +4800,7 @@ html.photo-viewer-open { overflow: hidden; }
 
 .cs-stats {
   display: grid;
-  gap: 1px;
+  gap: var(--hair);
   background: var(--border);
   border: 1px solid var(--border);
   margin-bottom: 20px;
@@ -5045,7 +5068,7 @@ a.cs-uni-link:focus-visible {
 /* Hairline grid drawn PER CELL, not by a painted backing field.
    `gap: 1px` over `background: var(--border)` showed through any ragged last
    row as a grey block — 7 counselors across 5 columns left 3 grey cells. Cells
-   carry their own top/left/bottom rules instead and the container clips the
+   carry their own top/start/bottom rules instead and the container clips the
    overhang, so a short row simply ends. Same fix as .stat-strip. */
 .cs-roster,
 .cs-timeline {
@@ -5062,9 +5085,9 @@ a.cs-uni-link:focus-visible {
 .cs-roster > *,
 .cs-timeline > * {
   box-shadow:
-    -1px 0 0 var(--border),
-    0 -1px 0 var(--border),
-    0 1px 0 var(--border);
+    var(--hair-start) 0 0 var(--border),
+    0 calc(-1 * var(--hair)) 0 var(--border),
+    0 var(--hair) 0 var(--border);
 }
 /* Long email addresses must wrap rather than push the grid past the card. */
 .cs-counselor { background: var(--bg); padding: 12px 14px; min-width: 0; overflow-wrap: anywhere; }
@@ -5242,7 +5265,7 @@ a.cs-college-name:focus-visible {
 
 .cs-quintiles {
   display: grid;
-  gap: 1px;
+  gap: var(--hair);
   background: var(--border);
   border: 1px solid var(--border);
   margin-bottom: 8px;
@@ -5848,8 +5871,8 @@ a.cs-college-name:focus-visible {
   height: 38px;
   background-image: repeating-linear-gradient(
     to right,
-    var(--border) 0 1px,
-    transparent 1px 20%
+    var(--border) 0 var(--hair),
+    transparent var(--hair) 20%
   );
 }
 
@@ -6130,7 +6153,7 @@ a.cs-college-name:focus-visible {
 
 .as-rhythm {
   display: grid;
-  gap: 1px;
+  gap: var(--hair);
   background: var(--border);
   border: 1px solid var(--border);
   margin-bottom: 16px;
@@ -6649,7 +6672,7 @@ a.cs-college-name:focus-visible {
 /* Divider-gap grids: hairlines drawn by the 1px gaps over the border colour. */
 .it-grid {
   display: grid;
-  gap: 1px;
+  gap: var(--hair);
   background: var(--border);
   border: 1px solid var(--border);
   margin-bottom: 24px;
@@ -8161,7 +8184,7 @@ a.cs-college-name:focus-visible {
 .adm-deadline {
   padding: 11px 14px;
   background: var(--bg);
-  box-shadow: -1px 0 0 var(--border), 0 -1px 0 var(--border), 0 1px 0 var(--border);
+  box-shadow: var(--hair-start) 0 0 var(--border), 0 calc(-1 * var(--hair)) 0 var(--border), 0 var(--hair) 0 var(--border);
 }
 /* Default text, NOT the brand ink: the design reserves --brand for the topic
    stat band above the card, so the per-band deadline tiles inside it stay
@@ -8196,7 +8219,7 @@ a.cs-college-name:focus-visible {
   left: 13px;
   top: 26px;
   bottom: 0;
-  width: 1px;
+  width: var(--hair);
   background: var(--border);
 }
 .adm-step.is-last { padding-bottom: 0; }
@@ -8426,15 +8449,15 @@ a.cs-college-name:focus-visible {
     repeating-linear-gradient(
       to right,
       transparent 0,
-      transparent calc(100% / var(--ad-col) - 1px),
-      var(--border) calc(100% / var(--ad-col) - 1px),
+      transparent calc(100% / var(--ad-col) - var(--hair)),
+      var(--border) calc(100% / var(--ad-col) - var(--hair)),
       var(--border) calc(100% / var(--ad-col))
     ),
     repeating-linear-gradient(
       to bottom,
       transparent 0,
-      transparent calc(100% / var(--ad-rows) - 1px),
-      var(--border) calc(100% / var(--ad-rows) - 1px),
+      transparent calc(100% / var(--ad-rows) - var(--hair)),
+      var(--border) calc(100% / var(--ad-rows) - var(--hair)),
       var(--border) calc(100% / var(--ad-rows))
     );
   /* rows = ceil(--ad-n / --ad-col). `round(up, …)` is the CSS ceiling — plain
@@ -8880,9 +8903,9 @@ a.cs-college-name:focus-visible {
 .ls-stats .stat-tile {
   box-shadow:
     inset 0 3px 0 var(--ls-gold),
-    -1px 0 0 var(--border),
-    0 -1px 0 var(--border),
-    0 1px 0 var(--border);
+    var(--hair-start) 0 0 var(--border),
+    0 calc(-1 * var(--hair)) 0 var(--border),
+    0 var(--hair) 0 var(--border);
 }
 .ls-stats .stat-tile-val { color: var(--ls-ink); }
 .ls-stat-label { font-size: 13px; font-weight: 600; margin-top: 2px; }
@@ -8891,7 +8914,7 @@ a.cs-college-name:focus-visible {
 /* Divider-gap grids. */
 .ls-grid {
   display: grid;
-  gap: 1px;
+  gap: var(--hair);
   background: var(--border);
   border: 1px solid var(--border);
 }
@@ -9102,7 +9125,7 @@ a.cs-college-name:focus-visible {
 .pv-win-label,.pv-band-label{position:relative;min-width:0;font-family:var(--heading);font-weight:600;font-size:11px;line-height:1.2;letter-spacing:.08em;text-transform:uppercase;overflow-wrap:anywhere}
 .pv-win-label{padding-inline:8px 2px}
 .pv-band-label{padding-inline:2px;text-align:center;color:var(--muted)}
-.pv-tick{position:absolute;top:0;bottom:0;width:1px;background:var(--border)}
+.pv-tick{position:absolute;top:0;bottom:0;width:var(--hair);background:var(--border)}
 /* A time is centered on its line or circle with a physical `translate`, so the point it
    hangs from has no width and one rule is right in both directions. */
 .pv-tick-label{position:absolute;bottom:3px;width:0;display:flex;justify-content:center;font-family:var(--heading);font-weight:600;font-size:11px;letter-spacing:.04em;color:var(--muted);white-space:nowrap}
