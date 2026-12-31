@@ -399,6 +399,7 @@ function PlusIcon() {
 function ArrowIcon() {
   return (
     <svg
+      className="rtl-flip"
       width="14"
       height="14"
       viewBox="0 0 24 24"

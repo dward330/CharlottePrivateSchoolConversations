@@ -312,7 +312,7 @@ export function VisualArtsBody({ data }: { data: VisualArts }) {
           <div className="arts-path">
             {data.path.map((step, i) => (
               <span key={step.name} className="arts-path-item">
-                {i > 0 && <span className="text-muted arts-path-arrow">→</span>}
+                {i > 0 && <span className="text-muted arts-path-arrow rtl-flip">→</span>}
                 <span className={step.terminal ? 'arts-step is-terminal' : 'arts-step'}>
                   {step.name}
                 </span>

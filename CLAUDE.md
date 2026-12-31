@@ -1784,6 +1784,12 @@ a gate.
   shadow takes its side from `--hair-start` / `--hair-end`, or the next cell covers it in fa and
   ar. `npm run audit:hairlines` (needs `npm run build && npx vite preview`) checks the drawn
   pixels in Firefox at four zoom levels.
+- **No style names a fixed left or right side** (2026-12-31). Use the reading-direction form
+  (`margin-inline-start`, `inset-inline-start`, `text-align: start`), in `src/index.css` and in inline
+  styles, so Farsi and Arabic pages mirror. A horizontal gradient needs a `:root[dir='rtl']` twin. English
+  looks right either way, which is how 40 of 47 After School bars came to sit under the wrong hours in
+  fa and ar. `npm run check:sides` (in the build) fails on any; a side that is right in every language
+  carries a `side-ok: <reason>` comment. An arrow that means next or back takes the `rtl-flip` class.
 - **The browser audits run at their default scope unless render code changed** (user,
   2026-12-07). `audit:daterender`, `audit:moneyrender`, `audit:mobile` and `audit:rtlpunct`
   already cover the branch's changed cards, and they switch to the full sweep by themselves on
