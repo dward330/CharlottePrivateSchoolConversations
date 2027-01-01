@@ -95,7 +95,7 @@ export type Fact =
   | { code: 'robotics' }
   | { code: 'd1'; n: number }
   | { code: 'p4'; n: number }
-  /** `later`: the child is too young for it now. Schools start teams in grades 5 to 7. */
+  /** `later`: the child is below Middle School. Teams start in grades 5 to 7, so most or all are still ahead. */
   | { code: 'sports'; n: number; later: boolean }
   | { code: 'arts'; n: number }
   /** `later`: the count is of Upper School clubs, and the child is younger. */
@@ -195,7 +195,7 @@ const GRADES: Record<Band, readonly [number, number]> = {
   tk: [-1, -1], k: [0, 0], g1to5: [1, 5], lower: [0, 5], middle: [6, 8], upper: [9, 12],
 }
 
-/** Before Middle School, when no school has teams yet. */
+/** Below Middle School. Two schools let 5th graders join teams, so never say these children have none. */
 const isYoung = (band: Band | null) => band !== null && band !== 'middle' && band !== 'upper'
 
 /** The school offers this, but not at the child's age. */

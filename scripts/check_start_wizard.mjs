@@ -41,14 +41,15 @@
  *     whose kindergarten price fits stays in, with a note), and is never offered as an answer;
  *   - Next keeps every answer, Clear takes back one answer and moves nowhere, and a cleared
  *     question is not a skipped one;
- *   - a club count that covers only Upper School says "Later on" for every younger child, and a
- *     sports count does for a child below Middle School;
+ *   - a club count that covers only Upper School is marked as later for every younger child, and a
+ *     sports count is for a child below Middle School;
  *   - after-school care that reaches the last grade of an age group counts as full coverage;
  *   - every score is from 0 to 1, and no school is both listed and left out;
  *   - every school has a STEM row whose counts equal its record in
  *     source-material/student-clubs/_stem/;
  *   - `numbers` agrees with its School at a Glance cells, `ratioOf` included, `gradeSpan`
  *     with the has* flags, and each `serves` / `onlyFor` / `halfDay` marker with its band label;
+ *     a school with a price for kindergarten alone has one marked `k` or `tk-k`;
  *   - every row of src/data/startDetails.ts agrees with the card or Compare note it restates:
  *     each age group's closing hour and last grade with the After School card's coverage rows,
  *     an earlier Friday close, whether aid starts only at kindergarten, whose share the aid
@@ -227,9 +228,10 @@ for (const { slug } of manifest.schools) {
   if (from !== '9' && (from !== 'k') !== (brand.hasTk !== false)) fail(`${slug}: gradeSpan starts at ${from}, which disagrees with hasTk`)
 
   const bands = financialAidReport(slug)?.sections.find((s) => s.id === 'fa-tuition')?.bands ?? []
+  const namesK = (b) => /(^|\W)k(\b|–)|\bkindergarten/i.test(b.label.replace(/junior k(indergarten)?|transitional k(indergarten)?|pre-?k/gi, ''))
   for (const b of bands) {
     const tk = /\b(jk|tk|pre-?k|preschool|junior k|transitional k|early childhood)/i.test(b.label)
-    const k = /(^|\W)k(\b|–)|(?<!junior )(?<!transitional )\bkindergarten/i.test(b.label.replace(/junior k(indergarten)?|transitional k(indergarten)?|pre-?k/gi, ''))
+    const k = namesK(b)
     if (b.serves === 'tk' && !tk) fail(`${slug}: tuition band "${b.label}" is marked for the year before kindergarten`)
     if (b.serves === 'k' && !k) fail(`${slug}: tuition band "${b.label}" is marked for kindergarten`)
     if (b.serves === 'tk-k' && !tk) fail(`${slug}: tuition band "${b.label}" is marked for TK and kindergarten`)
@@ -239,10 +241,15 @@ for (const { slug } of manifest.schools) {
       fail(`${slug}: tuition band "${b.label}" is marked for Catholic parish families`)
     }
   }
+  // A price for kindergarten alone: its label names no numbered grade, once any clock times are out.
+  const kindergartenOnly = bands.filter((b) => namesK(b) && !/\d/.test(b.label.replace(/\(?\d{1,2}:\d\d.*/, '')))
   const marked = (year) => bands.filter((b) => b.serves === year || b.serves === 'tk-k').length
   const teachesTk = brand.hasLowerGrades !== false && brand.hasTk !== false
   if (teachesTk && marked('tk') !== 1) fail(`${slug}: ${marked('tk')} tuition bands are marked as the price for the year before kindergarten, expected 1`)
   if (!teachesTk && marked('tk') !== 0) fail(`${slug}: a tuition band is marked for the year before kindergarten, which it does not teach`)
+  if (kindergartenOnly.length && marked('k') === 0) {
+    fail(`${slug}: tuition band "${kindergartenOnly[0].label}" is the kindergarten price, but no band is marked serves: 'k' or 'tk-k'`)
+  }
   if (marked('k') > 1) fail(`${slug}: ${marked('k')} tuition bands are marked for kindergarten`)
 }
 
@@ -819,9 +826,9 @@ function ageRules() {
     for (const band of [null, ...BANDS]) {
       const age = band ?? 'no age'
       const [clubs] = M.scoreTopic('clubs', s, facts, band).facts
-      if (clubs && clubs.later !== (s.clubsUpperOnly && band !== null && band !== 'upper')) fail(`${s.slug}: its club count is ${clubs.later ? '' : 'not '}marked "Later on" for ${age}`)
+      if (clubs && clubs.later !== (s.clubsUpperOnly && band !== null && band !== 'upper')) fail(`${s.slug}: its club count is ${clubs.later ? '' : 'not '}marked as later for ${age}`)
       const [sports] = M.scoreTopic('sportsChoice', s, facts, band).facts
-      if (sports && sports.later !== ['tk', 'k', 'g1to5', 'lower'].includes(band)) fail(`${s.slug}: its sports count is ${sports.later ? '' : 'not '}marked "Later on" for ${age}`)
+      if (sports && sports.later !== ['tk', 'k', 'g1to5', 'lower'].includes(band)) fail(`${s.slug}: its sports count is ${sports.later ? '' : 'not '}marked as later for ${age}`)
     }
   }
 

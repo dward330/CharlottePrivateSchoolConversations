@@ -3,7 +3,7 @@ import { RANK_DONE, questionsFor, type Question, type TopicId } from '../../data
 import type { WizardFacts } from '../../lib/startFacts.ts'
 import { ratedTopics } from '../../lib/startMatch.ts'
 import { stepIndex, type RunState } from '../../lib/startUrl.ts'
-import { answerTiles, helpText } from './answers.ts'
+import { answerTiles, helpText, saidText } from './answers.ts'
 import { Icon } from './icons.tsx'
 import { RankList } from './RankList.tsx'
 import type { StartWords } from './words.ts'
@@ -36,6 +36,9 @@ export function QuestionStep(props: Props) {
   const at = stepIndex(state)
   const rated = ratedTopics(state)
   const tiles = answerTiles(q, words, facts)
+  const saved = state.answers[q.id]
+  /** An answer from an older link that no tile offers now, so it is shown in words. */
+  const unlisted = q.kind !== 'rank' && saved !== undefined && !tiles.some((o) => o.value === saved) ? saidText(q, saved, words) : null
   const answerText = (topic: { id: TopicId; value: string }) => {
     const question = asked.find((x) => x.id === topic.id)!
     return answerTiles(question, words, facts).find((x) => x.value === topic.value)!.label
@@ -63,10 +66,11 @@ export function QuestionStep(props: Props) {
         <h1 className="wz-q-title" id="wz-q-title" ref={headingRef} tabIndex={-1}>{w(`q.${q.id}.title`)}</h1>
         <p className="wz-q-help">{helpText(q, words, facts)}</p>
 
+        {unlisted !== null && <p className="wz-note wz-note-gap">{w('savedAnswer', { answer: unlisted })}</p>}
         {q.kind !== 'rank' && (
           <div className="wz-tiles">
             {tiles.map((o) => {
-              const on = state.answers[q.id] === o.value
+              const on = saved === o.value
               return (
                 <button
                   key={o.value}
@@ -98,7 +102,7 @@ export function QuestionStep(props: Props) {
         <div className="wz-q-foot">
           <button type="button" className="wz-btn" onClick={onBack}><Icon name="back" />{w('back')}</button>
           <div className="wz-q-foot-right">
-            {q.kind !== 'rank' && state.answers[q.id] !== undefined ? (
+            {q.kind !== 'rank' && saved !== undefined ? (
               // Skip would delete a saved answer, so an answered question offers Next in its place.
               <>
                 <button

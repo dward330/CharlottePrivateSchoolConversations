@@ -119,7 +119,7 @@ export function ResultsView({ words, facts, state, headingRef, onList, onMore, o
             aria-controls="wz-said"
             onClick={() => setShowSaid(!showSaid)}
           >
-            {w('results.answersAria')}<span className="wz-tab-n">{said.length}</span><Icon name="unfold" />
+            {w('results.answersAria')}<Icon name="unfold" />
           </button>
           <ul className={showSaid ? 'wz-said is-open' : 'wz-said'} id="wz-said" aria-label={w('results.answersAria')}>
             {said.map((x) => <li key={x.id} className={`wz-c-${x.cat}`}>{x.text}</li>)}
