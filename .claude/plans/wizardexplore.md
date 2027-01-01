@@ -1,11 +1,11 @@
 ---
 name: wizardexplore
 title: Start Here wizard — make it plain that a parent can open each school
-status: english-done
+status: implemented
 phases: 2
 created: 2027-01-01
 branch: feat/wizardexplore
-prs: []
+prs: [696]
 ---
 
 # Start Here wizard — make it plain that a parent can open each school
