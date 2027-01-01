@@ -81,13 +81,14 @@ export function useStartWords(): StartWords {
         case 'stemCourses':
         case 'd1':
         case 'p4':
-        case 'sports':
         case 'arts':
         case 'support':
         case 'students':
           return counted(f.code, f.n)
+        case 'sports':
+          return counted(f.later ? 'sportsLater' : 'sports', f.n)
         case 'clubs':
-          return measured(f.upperOnly ? 'clubsUpper' : 'clubs', f.q)
+          return measured(f.later ? 'clubsLater' : f.upperOnly ? 'clubsUpper' : 'clubs', f.q)
         case 'countries':
         case 'camps':
           return measured(f.code, f.q)

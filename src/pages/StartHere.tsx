@@ -22,7 +22,7 @@ import { syncCanonicalHash } from '../lib/canonicalHash.ts'
 import { toStart } from '../lib/router.ts'
 import { wizardFacts } from '../lib/startFactsApp.ts'
 import {
-  INTRO, answerQuestion, decodeStart, encodeStart, goTo, setOrder, skipQuestion, startRun, stepIndex,
+  INTRO, answerQuestion, clearAnswer, decodeStart, encodeStart, goTo, setOrder, skipQuestion, startRun, stepIndex,
   type WizardState,
 } from '../lib/startUrl.ts'
 
@@ -149,6 +149,8 @@ export function StartHere() {
         headingRef={heading}
         onAnswer={(value) => advance(answerQuestion(state, question.id, value))}
         onSkip={() => advance(skipQuestion(state, question.id))}
+        onNext={() => advance(goTo(state, stepIndex(state) + 1))}
+        onClear={() => write(clearAnswer(state, question.id), 'inPlace')}
         onBack={() => write(goTo(state, stepIndex(state) - 1), 'step')}
         onRestart={restart}
         onOrder={(order) => write(setOrder(state, order), 'inPlace')}

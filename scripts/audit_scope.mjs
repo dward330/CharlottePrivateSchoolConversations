@@ -620,6 +620,7 @@ export const SITE_PAGES = [
   { route: '/', label: '/' },
   { route: '/start/', label: '/start/ (intro)' },
   { route: `${WZ}quick&at=budget&grade=lower&faith=secular`, label: '/start/ (tuition question)' },
+  { route: `${WZ}quick&at=grade&grade=g1to5`, label: '/start/ (a question already answered)' },
   {
     route: `${WZ}thorough&at=rank&grade=upper&college=very&stem=some&pipeline=very&arts=some&clubs=very&bus=yes`,
     label: '/start/ (ordering step)',
@@ -628,6 +629,7 @@ export const SITE_PAGES = [
     route: `${WZ}thorough&at=results&grade=lower&budget=30000&area=south&size=medium&classes=very&arts=very&aftercare=yes&summer=maybe&bus=yes&aid=yes&support=some&travel=some`,
     label: '/start/ (results)',
   },
+  { route: `${WZ}quick&at=results&grade=k&budget=30000&college=very&clubs=some`, label: '/start/ (results for kindergarten)' },
   { route: `${WZ}thorough&at=results&grade=upper&budget=20000&college=very&stem=very&pipeline=some&list=tuition`, label: '/start/ (lowest tuition list)' },
   { route: `${WZ}thorough&at=results&grade=lower&area=south&size=medium&classes=very&arts=very&aftercare=yes&bus=yes&aid=yes&more=1`, label: '/start/ (every school shown)' },
   { route: `${WZ}thorough&at=results&grade=upper&aftercare=yes&list=aftercare`, label: '/start/ (schools not on a topic list)' },

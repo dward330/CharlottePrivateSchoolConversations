@@ -7229,6 +7229,7 @@ a.cs-college-name:focus-visible {
 .wz-tile:focus-visible,
 .wz-mode:focus-visible,
 .wz-tab:focus-visible,
+.wz-said-toggle:focus-visible,
 .wz-ib:focus-visible,
 .wz-entry:focus-visible,
 .wz-link:focus-visible,
@@ -7480,6 +7481,8 @@ a.cs-college-name:focus-visible {
   width: 22px;
   height: 22px;
   border: 2px solid var(--ci);
+  /* Round, because a question takes one answer. */
+  border-radius: 50%;
   display: inline-grid;
   place-items: center;
 }
@@ -7506,7 +7509,7 @@ a.cs-college-name:focus-visible {
   justify-content: space-between;
   margin-top: 24px;
 }
-.wz-q-foot-right { display: flex; flex-wrap: wrap; gap: 10px; }
+.wz-q-foot-right { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 
 /* drag to order */
 .wz-rank {
@@ -7617,6 +7620,8 @@ a.cs-college-name:focus-visible {
 
 /* results */
 .wz-res-wrap { max-width: 1000px; margin: 0 auto; }
+/* Phones only (see the 560px rule below): folds the answers so the schools start higher up. */
+.wz-said-toggle { display: none; }
 .wz-said { list-style: none; margin: 0 0 16px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .wz-said li {
   font-size: 13.5px;
@@ -7824,6 +7829,31 @@ a.cs-college-name:focus-visible {
   .wz-mode-n { font-size: 64px; }
   .wz-mode-desc { min-height: 0; }
   .wz-res-n { line-height: 34px; font-size: 28px; }
+  .wz-said-toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    min-height: 48px;
+    margin: 0 0 10px;
+    padding: 9px 14px;
+    font-family: var(--heading);
+    font-weight: 600;
+    font-size: 17px;
+    text-align: start;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    cursor: pointer;
+  }
+  .wz-said-toggle svg { margin-inline-start: auto; transition: transform 0.12s; }
+  .wz-said-toggle[aria-expanded='true'] svg { transform: rotate(180deg); }
+  .wz-said:not(.is-open) { display: none; }
+  .wz-actions { margin-bottom: 18px; }
+  /* One row that scrolls. The padding leaves room for a focus ring, which the row would cut off,
+     and the margin puts the tabs back in line with the page. */
+  .wz-tabs { flex-wrap: nowrap; overflow-x: auto; margin: -5px; padding: 5px; }
+  .wz-tab { flex: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   [class^='wz-'], [class*=' wz-'], .wz-entry svg { transition: none !important; }

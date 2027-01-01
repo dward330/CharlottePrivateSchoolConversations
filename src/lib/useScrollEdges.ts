@@ -26,6 +26,7 @@ const WRAPPERS = [
   '.prose-table-wrap',
   '.catalog-scroll',
   '.hsp-destlist',
+  '.wz-tabs',
 ].join(', ')
 
 function update(el: HTMLElement) {

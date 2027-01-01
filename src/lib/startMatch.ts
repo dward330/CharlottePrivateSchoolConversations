@@ -34,15 +34,21 @@ export type CollegeGroup = keyof typeof COLLEGE_WEIGHTS
 export const COURSE_WEIGHTS: Record<keyof CourseRange, number> = { courses: 0.4, subjects: 0.4, departments: 0.2 }
 export type CourseLevel = 'lower' | 'middle' | 'upper'
 /** The division whose courses a parent sees. With no age given, Upper School. */
-export const courseLevel = (band: string | null | undefined): CourseLevel =>
-  band === 'tk' || band === 'lower' ? 'lower' : band === 'middle' ? 'middle' : 'upper'
+export const courseLevel = (band: Band | null | undefined): CourseLevel => {
+  const division = band ? divisionOf(band) : 'upper'
+  return division === 'tk' ? 'lower' : division
+}
 
 /** How far apart two NC admit rates are, from no marks to full marks. The schools run only
  *  from about 52% to 62%, so a lowest-to-highest scale would turn small gaps into 0 and 1. */
 const NC_SPREAD = 0.2
 
 export type Answers = Partial<Record<QuestionId, string>>
-export type Band = 'tk' | 'lower' | 'middle' | 'upper'
+/** The child's age group. `lower` is kindergarten to grade 5 in one answer: links shared before
+ *  2027-01-01 hold it, and it keeps the meaning it had then. */
+export type Band = 'tk' | 'k' | 'g1to5' | 'lower' | 'middle' | 'upper'
+export type Division = 'tk' | 'lower' | 'middle' | 'upper'
+export const divisionOf = (band: Band): Division => (band === 'k' || band === 'g1to5' ? 'lower' : band)
 
 export type MatchInput = { mode: Mode; answers: Answers; order: readonly TopicId[] }
 
@@ -57,7 +63,7 @@ export type LeftOutReason =
 
 /** Something a parent should know about a school that did fit. */
 export type FitNote =
-  /** Over the limit from grade 1, but kindergarten fits. */
+  /** Over the limit from grade 1, but kindergarten fits. Old links only. */
   | { code: 'kindergartenFits'; amount: number; limit: number }
   /** Over the limit, except for families of participating Catholic parishes. */
   | { code: 'parishPrice'; amount: number; limit: number }
@@ -65,6 +71,8 @@ export type FitNote =
   | { code: 'parishLower'; amount: number }
   /** The full day is over the limit, but a half-day program fits. */
   | { code: 'halfDayFits'; amount: number; limit: number }
+  /** Kindergarten is within the limit, and the grades after it are not. */
+  | { code: 'grade1Over'; amount: number; limit: number }
   /** Within the limit until grade 5, which this school prices with Middle School. */
   | { code: 'grade5Over'; amount: number; limit: number }
   /** We hold no price for the year before kindergarten, so this is the Lower School one. */
@@ -87,9 +95,11 @@ export type Fact =
   | { code: 'robotics' }
   | { code: 'd1'; n: number }
   | { code: 'p4'; n: number }
-  | { code: 'sports'; n: number }
+  /** `later`: the child is too young for it now. Schools start teams in grades 5 to 7. */
+  | { code: 'sports'; n: number; later: boolean }
   | { code: 'arts'; n: number }
-  | { code: 'clubs'; q: Quantity; upperOnly: boolean }
+  /** `later`: the count is of Upper School clubs, and the child is younger. */
+  | { code: 'clubs'; q: Quantity; upperOnly: boolean; later: boolean }
   | { code: 'countries'; q: Quantity }
   | { code: 'support'; n: number }
   /** `through` and `then` are set when care does not run equally late for the whole age group. */
@@ -152,7 +162,8 @@ const share = (v: number, r: Range) => (r.max === 0 ? 0 : clamp(v / r.max))
 /** The same, softened: schools count clubs and camps in different ways. */
 const softShare = (v: number, r: Range) => Math.sqrt(share(v, r))
 
-const bandOf = (answers: Answers) => (answers.grade as Band | undefined) ?? null
+/** The child's age group, or null when it was skipped. */
+export const bandOf = (answers: Answers) => (answers.grade as Band | undefined) ?? null
 
 /* ---------------------------------------------------------------- topics -- */
 
@@ -180,7 +191,12 @@ const SIX_PM = 18 * 60
 /** 6:00 PM or later is full marks; each half hour earlier loses a quarter. */
 const hourScore = (minutes: number) => clamp(1 - 0.25 * ((SIX_PM - minutes) / 30))
 /** The grades in each age group of the first question; kindergarten is 0. */
-const GRADES = { tk: [-1, -1], lower: [0, 5], middle: [6, 8], upper: [9, 12] } as const
+const GRADES: Record<Band, readonly [number, number]> = {
+  tk: [-1, -1], k: [0, 0], g1to5: [1, 5], lower: [0, 5], middle: [6, 8], upper: [9, 12],
+}
+
+/** Before Middle School, when no school has teams yet. */
+const isYoung = (band: Band | null) => band !== null && band !== 'middle' && band !== 'upper'
 
 /** The school offers this, but not at the child's age. */
 const notAtAge = (topic: TopicId): TopicResult => ({ score: 0, facts: [], gap: { topic, why: 'notAtAge' }, nothing: true })
@@ -191,7 +207,7 @@ const aidFact = (s: SchoolFacts, q: Quantity, band: Band | null): Fact => ({ cod
 function aftercare(s: SchoolFacts, band: Band | null): TopicResult {
   const topic = 'aftercare'
   // With no age given, Lower School is the hour every school publishes.
-  const care = s.care[band ?? 'lower']
+  const care = s.care[band ? divisionOf(band) : 'lower']
   if (care === null) return none(topic)
   if (care === 'none') return notAtAge(topic)
   const { until, friday } = care
@@ -199,9 +215,13 @@ function aftercare(s: SchoolFacts, band: Band | null): TopicResult {
   const week = friday === null ? hourScore(until) : 0.8 * hourScore(until) + 0.2 * hourScore(friday)
   if (!band) return known(week, { code: 'pickup', until, through: null, then: null, friday, lowerSchool: true })
   const [from, to] = GRADES[band]
-  const covered = care.through === null ? 1 : (care.through - from + 1) / (to - from + 1)
-  const later = care.then === null ? 0 : hourScore(care.then)
-  return known(covered * week + (1 - covered) * later, { code: 'pickup', ...care, lowerSchool: false })
+  // Care that reaches this age group's last grade covers all of it, whatever comes after.
+  const ends = care.through !== null && care.through < to
+  const through = ends ? care.through : null
+  const then = ends ? care.then : null
+  const covered = through === null ? 1 : (through - from + 1) / (to - from + 1)
+  const later = then === null ? 0 : hourScore(then)
+  return known(covered * week + (1 - covered) * later, { code: 'pickup', until, through, then, friday, lowerSchool: false })
 }
 
 export function scoreTopic(topic: TopicId, s: SchoolFacts, { ranges, ncPublic }: WizardFacts, band: Band | null): TopicResult {
@@ -288,11 +308,17 @@ export function scoreTopic(topic: TopicId, s: SchoolFacts, { ranges, ncPublic }:
       )
     }
     case 'sportsChoice':
-      return s.sports == null ? none(topic) : known(between(s.sports, ranges.sports), { code: 'sports', n: s.sports })
+      return s.sports == null
+        ? none(topic)
+        : known(between(s.sports, ranges.sports), { code: 'sports', n: s.sports, later: isYoung(band) })
     case 'arts':
       return s.arts == null ? none(topic) : known(between(s.arts, ranges.arts), { code: 'arts', n: s.arts })
     case 'clubs':
-      return s.clubs == null ? none(topic) : known(softShare(s.clubs.n, ranges.clubs), { code: 'clubs', q: s.clubs, upperOnly: s.clubsUpperOnly })
+      return s.clubs == null
+        ? none(topic)
+        : known(softShare(s.clubs.n, ranges.clubs), {
+            code: 'clubs', q: s.clubs, upperOnly: s.clubsUpperOnly, later: s.clubsUpperOnly && band !== null && band !== 'upper',
+          })
     case 'travel':
       return s.countries == null
         ? none(topic)
@@ -320,9 +346,12 @@ export function priceFor(s: SchoolFacts, band: Band | null): Price | null {
     if (s.price.tk != null) return { amount: s.price.tk, band }
     return s.price.lower == null ? null : { amount: s.price.lower, band: 'lower' }
   }
+  // A school with one Lower School price has no separate kindergarten one.
+  if (band === 'k' && s.price.k != null) return { amount: s.price.k, band }
   if (band) {
-    const amount = s.price[band]
-    return amount == null ? null : { amount, band }
+    const division = divisionOf(band)
+    const amount = s.price[division]
+    return amount == null ? null : { amount, band: division }
   }
   const all = Object.values(s.price).filter((v): v is number => v != null)
   return all.length ? { amount: Math.min(...all), band: null } : null
@@ -343,7 +372,8 @@ function mustHaves(s: SchoolFacts, answers: Answers): { out: LeftOutReason | nul
   const parish: FitNote | null = s.restricted ? { code: 'parishLower', amount: s.restricted.amount } : null
   const limit = answers.budget && answers.budget !== 'any' ? Number(answers.budget) : null
   if (limit != null && price && price.amount > limit) {
-    // Lower School is listed at its last grade. A kindergartner may still fit.
+    // An old link's answer spans kindergarten to grade 5, and is matched on the Lower School
+    // price. A kindergartner may still fit.
     if (band === 'lower' && s.price.k != null && s.price.k <= limit) {
       return { out: null, note: { code: 'kindergartenFits', amount: s.price.k, limit } }
     }
@@ -355,8 +385,12 @@ function mustHaves(s: SchoolFacts, answers: Answers): { out: LeftOutReason | nul
     }
     return out({ code: 'overLimit', amount: price.amount, limit })
   }
-  // Ages 5 to 10 include grade 5, which some schools price with Middle School.
-  if (limit != null && band === 'lower' && s.grade5 != null && s.grade5 > limit) {
+  // A kindergarten price that fits says nothing about the next year's.
+  if (limit != null && band === 'k' && price?.band === 'k' && s.price.lower != null && s.price.lower > limit) {
+    return { out: null, note: { code: 'grade1Over', amount: s.price.lower, limit } }
+  }
+  // Grade 5 is in this age group, and some schools price it with Middle School.
+  if (limit != null && (band === 'g1to5' || band === 'lower') && s.grade5 != null && s.grade5 > limit) {
     return { out: null, note: { code: 'grade5Over', amount: s.grade5, limit } }
   }
   return { out: null, note: usesLower ?? parish }

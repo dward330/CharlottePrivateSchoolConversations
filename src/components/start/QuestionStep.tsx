@@ -16,6 +16,10 @@ type Props = {
   headingRef: RefObject<HTMLHeadingElement | null>
   onAnswer: (value: string) => void
   onSkip: () => void
+  /** Go on and keep the answer this question already has. */
+  onNext: () => void
+  /** Take the answer back and stay here. */
+  onClear: () => void
   onBack: () => void
   onRestart: () => void
   onOrder: (order: TopicId[]) => void
@@ -26,7 +30,7 @@ type Props = {
  * spoil them, and let a parent change answers to get a school they already have in mind.
  */
 export function QuestionStep(props: Props) {
-  const { words, facts, state, question: q, headingRef, onAnswer, onSkip, onBack, onRestart, onOrder } = props
+  const { words, facts, state, question: q, headingRef, onAnswer, onSkip, onNext, onClear, onBack, onRestart, onOrder } = props
   const { w } = words
   const asked = questionsFor(state.mode)
   const at = stepIndex(state)
@@ -94,7 +98,25 @@ export function QuestionStep(props: Props) {
         <div className="wz-q-foot">
           <button type="button" className="wz-btn" onClick={onBack}><Icon name="back" />{w('back')}</button>
           <div className="wz-q-foot-right">
-            <button type="button" className="wz-btn wz-btn-skip" onClick={onSkip}>{w('skip')}</button>
+            {q.kind !== 'rank' && state.answers[q.id] !== undefined ? (
+              // Skip would delete a saved answer, so an answered question offers Next in its place.
+              <>
+                <button
+                  type="button"
+                  className="wz-link"
+                  onClick={() => {
+                    onClear()
+                    // This button is about to go, and focus must not go with it.
+                    headingRef.current?.focus({ preventScroll: true })
+                  }}
+                >
+                  {w('clearAnswer')}
+                </button>
+                <button type="button" className="wz-btn wz-btn-go" onClick={onNext}>{w('next')}<Icon name="arrow" /></button>
+              </>
+            ) : (
+              <button type="button" className="wz-btn wz-btn-skip" onClick={onSkip}>{w('skip')}</button>
+            )}
             {q.kind === 'rank' && (
               <button type="button" className="wz-btn wz-btn-go" onClick={() => onAnswer(RANK_DONE)}>
                 {w('seeResults')}<Icon name="arrow" />
