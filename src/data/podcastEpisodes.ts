@@ -24,7 +24,7 @@
  */
 
 export type PodcastEpisode = {
-  /** Episode number in the show, 1–49. */
+  /** Episode number in the show, 1–50. */
   id: number
   /**
    * The condensed form, shown in the popover's episode list. The published
@@ -48,7 +48,7 @@ export const SHOW_APPLE_URL =
   'https://podcasts.apple.com/us/podcast/charlotte-private-school-conversations/id1894103555'
 
 /**
- * All 32 Season 1 episodes plus the Season 2 episodes (33–49), in id order.
+ * All 32 Season 1 episodes plus the Season 2 episodes (33–50), in id order.
  *
  * The mapping comes from each episode's own title and description in the show's
  * episode guide — every one names the schools it covers explicitly, so nothing
@@ -749,6 +749,28 @@ export const EPISODES: PodcastEpisode[] = [
       'gaston-day',
     ],
     researchArea: 'college-support',
+  },
+  {
+    id: 50,
+    // The first Transportation & Carpool episode, on the six schools that had the
+    // area when it was made. SouthLake Christian joined the area later, and the
+    // episode does not cover it.
+    title: '6 Schools: Buses, Times and Costs',
+    // Published: "School Buses - Which Neighborhoods Get a Bus, What Time, and What It Costs (2026–27) - 6 Charlotte Private Schools"
+    fullTitle:
+      'School Buses - Which Neighborhoods Get a Bus, What Time, and What It Costs (2026–27) - 6 Charlotte Private Schools',
+    spotifyUrl: 'https://open.spotify.com/episode/3qgKfawP9jBeFU7gffu4vn',
+    appleUrl:
+      'https://podcasts.apple.com/us/podcast/charlotte-private-school-conversations/id1894103555?i=1000809622710',
+    schools: [
+      'cannon',
+      'charlotte-catholic',
+      'charlotte-country-day',
+      'charlotte-latin',
+      'gaston-day',
+      'providence-day',
+    ],
+    researchArea: 'transportation',
   },
 ]
 
