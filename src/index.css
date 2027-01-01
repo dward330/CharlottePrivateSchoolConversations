@@ -7145,6 +7145,7 @@ a.cs-college-name:focus-visible {
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .wz-tab,
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .wz-fit-word,
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .wz-compare,
+:root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .wz-res-go,
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .su-sb .su-catalog .su-sb-grades[data-label]::before {
   letter-spacing: 0;
 }
@@ -7169,6 +7170,7 @@ a.cs-college-name:focus-visible {
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .wz-empty h2,
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .wz-mode-unit,
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .wz-fit-word,
+:root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .wz-res-go,
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .section-sub {
   line-height: 1.45;
 }
@@ -7187,6 +7189,7 @@ a.cs-college-name:focus-visible {
 :root[lang='te'] .wz-empty h2,
 :root[lang='te'] .wz-mode-unit,
 :root[lang='te'] .wz-fit-word,
+:root[lang='te'] .wz-res-go,
 :root[lang='te'] .section-sub {
   line-height: 1.6;
 }
@@ -7784,6 +7787,9 @@ a.cs-college-name:focus-visible {
   line-height: 1.25;
   letter-spacing: 0.02em;
   color: var(--ci);
+  /* In fa and ar the arrow's mirroring transform lifts it above the row's link, where it
+     would swallow the click. */
+  pointer-events: none;
 }
 .wz-res-go svg { flex: none; }
 .wz-res:hover .wz-res-go { text-decoration: underline; text-underline-offset: 4px; }
