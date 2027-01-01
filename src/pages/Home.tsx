@@ -4,7 +4,7 @@ import {
   schools,
   topics,
   comparableTopics,
-  topicsForSchool,
+  researchAreaCount,
   researchDocCount,
   projectStats,
   generated,
@@ -107,7 +107,7 @@ export function Home() {
         <h2 id="schools-h">{t('home.schoolsHeading')}</h2>
         <div className="school-grid">
           {schools.map((s) => {
-            const covered = topicsForSchool(s.slug)
+            const areaCount = researchAreaCount(s.slug)
             const docs = topics.reduce((sum, topic) => sum + researchDocCount(topic.slug, s.slug), 0)
             return (
               <a
@@ -135,8 +135,8 @@ export function Home() {
                           area on the school page, and said "9 topics" here. Do
                           not remove the DEV guard or `docs` — both are live in dev. */}
                       {import.meta.env.DEV
-                        ? t('home.schoolCardMeta', { topics: covered.length, documents: docs })
-                        : t('home.schoolCardAreas', { count: covered.length })}
+                        ? t('home.schoolCardMeta', { topics: areaCount, documents: docs })
+                        : t('home.schoolCardAreas', { count: areaCount })}
                     </span>
                   </div>
                 </div>

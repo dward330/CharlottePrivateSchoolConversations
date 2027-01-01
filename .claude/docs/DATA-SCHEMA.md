@@ -3094,6 +3094,11 @@ no cards and no research prose: one box per review site, each opening **that sch
 page** on the site in a new tab, then a decorative Google map (Google's keyless embed,
 mounted only when the section nears the viewport).
 
+**It is never counted as a research area on the site** (user, 2026-12-31): every "N research
+areas" figure (Home, the school page header, the meta descriptions) comes from
+`researchAreaCount()` / `projectStats()` in `src/lib/manifest.ts`, which leave it out. The
+grid and totals in this document list every topic folder, so they do include it.
+
 Sites: Niche, GreatSchools, SchoolDigger. Today: 42 links across 14 schools, 14 maps.
 
 - **Links only.** The page shows nothing from the sites but their names, and the repo

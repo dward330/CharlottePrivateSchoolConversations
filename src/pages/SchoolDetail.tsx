@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import {
   schoolBySlug,
   brandOf,
+  researchAreaCount,
   topicsForSchool,
   researchDocCount,
 } from '../lib/manifest.ts'
@@ -479,8 +480,9 @@ export function SchoolDetail({ slug }: { slug: string }) {
      heads the top group of both tables of contents (Welcome Video → School at a
      Glance → Latest News) rather than sitting under the "Research areas" label
      (user, 2026-12-14, plan `addschoolglanceccd`). Every other area is
-     `researchTopics`. `covered` still holds both, so card deep links, the area
-     count and the research loader see every area. */
+     `researchTopics`. `covered` still holds both, so card deep links and the
+     research loader see every area. The header's count is `researchAreaCount()`,
+     which leaves out Read Reviews. */
   const glanceTopic = covered.find((t) => t.slug === 'school-at-a-glance')
   const researchTopics = covered.filter((t) => t.slug !== 'school-at-a-glance')
 
@@ -1972,7 +1974,7 @@ export function SchoolDetail({ slug }: { slug: string }) {
             )}
           </h1>
           <p className="school-sub">
-            {tr('school.subAreas', { count: covered.length })}
+            {tr('school.subAreas', { count: researchAreaCount(slug) })}
             {/* Local-testing-only corpus statistic, the same as the sidebar
                 per-topic counts below: it describes our research, not the
                 school, so it NEVER ships to production (or the pre-render
