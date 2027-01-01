@@ -480,11 +480,15 @@ export function SchoolDetail({ slug }: { slug: string }) {
      heads the top group of both tables of contents (Welcome Video → School at a
      Glance → Latest News) rather than sitting under the "Research areas" label
      (user, 2026-12-14, plan `addschoolglanceccd`). Every other area is
-     `researchTopics`. `covered` still holds both, so card deep links and the
+     `researchTopics`, except Read Reviews: it is links out, never counted as a
+     research area, so both tables of contents list it last, with its icon, and
+     the side rail puts it below a line that closes the research list (user,
+     2026-12-31). `covered` still holds all of them, so card deep links and the
      research loader see every area. The header's count is `researchAreaCount()`,
      which leaves out Read Reviews. */
   const glanceTopic = covered.find((t) => t.slug === 'school-at-a-glance')
-  const researchTopics = covered.filter((t) => t.slug !== 'school-at-a-glance')
+  const reviewsTopic = covered.find((t) => t.slug === 'read-reviews')
+  const researchTopics = covered.filter((t) => t !== glanceTopic && t !== reviewsTopic)
 
   /* The page opens at the top, so the first table-of-contents entry that
      renders is the section the reader is already looking at — seed the
@@ -2034,6 +2038,21 @@ export function SchoolDetail({ slug }: { slug: string }) {
                 {topicLabel(tr, t.slug, t.name)}
               </a>
             ))}
+            {reviewsTopic && (
+              <a
+                className={`${activeKey === reviewsTopic.slug ? 'chip is-active' : 'chip'}${isAreaNew(slug, reviewsTopic.slug) ? ' nf-tabbed' : ''}`}
+                href={`#${areaLink(reviewsTopic)}`}
+                onClick={(e) => {
+                  setActiveKey(reviewsTopic.slug)
+                  scrollToTopic(e, reviewsTopic.slug)
+                  showLink(areaLink(reviewsTopic))
+                }}
+              >
+                {isAreaNew(slug, reviewsTopic.slug) && <NewFlag variant="chip" />}
+                <TopicGlyph slug={reviewsTopic.slug} size={10} />
+                {topicLabel(tr, reviewsTopic.slug, reviewsTopic.name)}
+              </a>
+            )}
           </div>
           {/* Episodes that feature this school but map to no research area
               (Summer Camp, the Season 1 finale). Returns null for a school with
@@ -2124,6 +2143,28 @@ export function SchoolDetail({ slug }: { slug: string }) {
               )}
             </a>
           ))}
+          {/* Below the line: listed, but not a research area (no DEV count either). */}
+          {reviewsTopic && (
+            <div className="dossier-nav-after">
+              <a
+                className={
+                  activeKey === reviewsTopic.slug
+                    ? 'dossier-nav-welcome is-active'
+                    : 'dossier-nav-welcome'
+                }
+                href={`#${areaLink(reviewsTopic)}`}
+                onClick={(e) => {
+                  setActiveKey(reviewsTopic.slug)
+                  scrollToTopic(e, reviewsTopic.slug)
+                  showLink(areaLink(reviewsTopic))
+                }}
+              >
+                <TopicGlyph slug={reviewsTopic.slug} size={13} />
+                {topicLabel(tr, reviewsTopic.slug, reviewsTopic.name)}
+                {isAreaNew(slug, reviewsTopic.slug) && <NewFlag variant="tag" />}
+              </a>
+            </div>
+          )}
           <p className="dossier-nav-hint">
             {tr('school.navHint')}
           </p>
@@ -2156,6 +2197,7 @@ export function SchoolDetail({ slug }: { slug: string }) {
           {glanceTopic && renderTopic(glanceTopic)}
           {newsSource && <LatestNews slug={slug} source={newsSource} />}
           {researchTopics.map(renderTopic)}
+          {reviewsTopic && renderTopic(reviewsTopic)}
         </main>
       </div>
 

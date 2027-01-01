@@ -3089,7 +3089,7 @@ Allowed `GradeFrom` values: `age2`, `preschool`, `prek`, `jrk`, `jk`, `tk`, `k`,
 
 `src/data/reviewSites.ts` · `REVIEW_SITES`, `REVIEW_LINKS`, `REVIEW_AUDIENCE`, `SCHOOL_MAPS` · rendered by `src/components/ReadReviews.tsx`
 
-Read Reviews (slug `read-reviews`) is the last research area on every school page. It holds
+Read Reviews (slug `read-reviews`) is the last section on every school page. It holds
 no cards and no research prose: one box per review site, each opening **that school's own
 page** on the site in a new tab, then a decorative Google map (Google's keyless embed,
 mounted only when the section nears the viewport).
@@ -3097,7 +3097,8 @@ mounted only when the section nears the viewport).
 **It is never counted as a research area on the site** (user, 2026-12-31): every "N research
 areas" figure (Home, the school page header, the meta descriptions) comes from
 `researchAreaCount()` / `projectStats()` in `src/lib/manifest.ts`, which leave it out. The
-grid and totals in this document list every topic folder, so they do include it.
+grid and totals in this document list every topic folder, so they do include it. The side
+contents list shows it below a line, after the research areas.
 
 Sites: Niche, GreatSchools, SchoolDigger. Today: 42 links across 14 schools, 14 maps.
 

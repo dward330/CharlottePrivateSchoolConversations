@@ -1028,13 +1028,23 @@ main { flex: 1; }
 @media print {
   .more-schools { display: none; }
 }
+/* Pinned while the page scrolls, so it must fit the window: 76px is the site header
+   above it, and the bottom padding keeps the last entry off the window's edge. A list
+   that is still too tall (a short window, a language whose names wrap) scrolls itself. */
 .dossier-nav {
   position: sticky;
   top: 76px;
   display: flex;
   flex-direction: column;
   gap: 2px;
+  box-sizing: border-box;
+  max-height: calc(100vh - 76px);
+  padding-bottom: 24px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
 }
+.dossier-nav > * { flex-shrink: 0; }
 .dossier-nav-label {
   font-size: 10px;
   letter-spacing: 0.14em;
@@ -1047,7 +1057,8 @@ main { flex: 1; }
   justify-content: space-between;
   align-items: center;
   gap: 8px;
-  padding: 8px 10px;
+  /* 6px in a laptop-height window, growing to 8px by 920px tall. */
+  padding: clamp(6px, calc(6px + (100vh - 860px) / 30), 8px) 10px;
   font-family: var(--heading);
   font-weight: 600;
   font-size: 15px;
@@ -1070,6 +1081,21 @@ main { flex: 1; }
 .dossier-nav-welcome {
   justify-content: flex-start !important;
   margin-bottom: 10px;
+}
+/* Read Reviews, after the research areas: the line closes their list. */
+.dossier-nav-after {
+  border-top: var(--hair) solid var(--border);
+  margin-top: 10px;
+  padding-top: 10px;
+}
+.dossier-nav-after .dossier-nav-welcome { margin-bottom: 0; }
+/* A laptop-height window: the space around the groups goes first, not the names'. */
+@media (max-height: 940px) {
+  .dossier-nav { padding-bottom: 12px; }
+  .dossier-nav-welcome { margin-bottom: 4px; }
+  .dossier-nav-label { padding-block: 4px 3px; }
+  .dossier-nav-after { margin-top: 6px; padding-top: 6px; }
+  .dossier-nav-hint { padding-top: 8px; }
 }
 
 .dossier-main { display: flex; flex-direction: column; gap: 56px; min-width: 0; }
