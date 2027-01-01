@@ -370,7 +370,8 @@ research area on every school page. It is **links only**: one box per review sit
 decorative Google map. **No rating, grade, review text or reviewer name ever enters the
 repo.** **It is never counted as a research area** (user, 2026-12-31): every "N research areas"
 figure comes from `researchAreaCount()` or `projectStats()` in `src/lib/manifest.ts`, never from
-`topicsForSchool().length`. Each box shows the site's name as plain text on the school's own color; a logo
+`topicsForSchool().length`. So the side contents list puts it below a line that closes the
+research areas, and the chip row ends with it; both show its icon (user, 2026-12-31). Each box shows the site's name as plain text on the school's own color; a logo
 ships only with a recorded `logoBasis` (published terms or written permission). It is off
 Compare (`COMPARE_DEFERRED_TOPICS`) and out of the `/add-school` area floor
 (`FLOOR_EXCLUDED_AREAS`). The links live in `src/data/reviewSites.ts`, each checked by name

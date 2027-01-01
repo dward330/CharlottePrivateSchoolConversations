@@ -1071,6 +1071,13 @@ main { flex: 1; }
   justify-content: flex-start !important;
   margin-bottom: 10px;
 }
+/* Read Reviews, after the research areas: the line closes their list. */
+.dossier-nav-after {
+  border-top: var(--hair) solid var(--border);
+  margin-top: 10px;
+  padding-top: 10px;
+}
+.dossier-nav-after .dossier-nav-welcome { margin-bottom: 0; }
 
 .dossier-main { display: flex; flex-direction: column; gap: 56px; min-width: 0; }
 
