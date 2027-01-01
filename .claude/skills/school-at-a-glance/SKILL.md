@@ -433,7 +433,7 @@ or CSS unless Step 7 drew a new shape; each grid card's cells are drafted in the
 *Layout and order* section above sets (related figures side by side), and long history and
 leadership lists are carried whole (they scroll); Phase 2 splices the school into the work files and
 never re-extracts the topic, and re-captures the design project's section page (and
-*Home*, whose area counts move). Verification: `npx tsc -b`, `npm run build`, the
+*Home*, whose document count moves; its area counts leave this section out). Verification: `npx tsc -b`, `npm run build`, the
 plain-language check, a name check, real Chrome at 1280 light, 1280 dark and 390 with
 every card open, and `audit:mobile` for the school.
 

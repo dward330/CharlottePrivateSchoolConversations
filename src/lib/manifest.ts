@@ -113,14 +113,18 @@ export function topicsForSchool(schoolSlug: string): Topic[] {
 }
 
 /**
- * Sections that render like an area but are never COUNTED as one: Read Reviews
- * is links out to review sites, not research (user, 2026-12-31). The one
+ * Sections that render like an area but are never COUNTED as one, because the
+ * side contents list shows them outside its "Research areas" label and the figure
+ * must equal what a parent counts there. Read Reviews (user, 2026-12-31) sits
+ * below the list and is links out, not research. School at a Glance (user,
+ * 2027-01-01) sits above it, between the Welcome Video and Latest News. The one
  * definition behind every "N research areas" figure: Home's stat tile and school
- * cards, the school page header and the meta descriptions. The section itself
- * still renders and keeps its place in the contents list, which read
- * `topicsForSchool`.
+ * cards, the school page header and the meta descriptions. The sections
+ * themselves still render and keep their places in the contents list, which read
+ * `topicsForSchool`. The `/add-school` area floor is separate and does count
+ * School at a Glance.
  */
-const NOT_COUNTED_AREAS: ReadonlySet<string> = new Set(['read-reviews'])
+const NOT_COUNTED_AREAS: ReadonlySet<string> = new Set(['read-reviews', 'school-at-a-glance'])
 
 const isCountedArea = (t: Topic): boolean => !NOT_COUNTED_AREAS.has(t.slug)
 

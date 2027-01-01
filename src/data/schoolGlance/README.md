@@ -29,7 +29,9 @@ It is **off Compare** (`COMPARE_DEFERRED_TOPICS` in `src/lib/manifest.ts`) until
 get their own plan, which first draws *Compare Schools - School at a Glance* (user,
 2026-12-14). It is **counted in the `/add-school` area floor** (user, 2026-12-14, "Count it
 now"): every school can publish its basic facts, and every new school gets the section
-through `/add-school`.
+through `/add-school`. It is **not counted in the "N research areas" figures on the site**
+(user, 2027-01-01), because it sits outside the "Research areas" label: `NOT_COUNTED_AREAS` in
+`src/lib/manifest.ts`.
 
 **Add a school with `/school-at-a-glance <school>`.** It reads the school's own pages in
 Claude in Chrome, scores a go / no-go and hands off to `/plan`.
