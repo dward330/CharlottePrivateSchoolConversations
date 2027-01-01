@@ -110,8 +110,8 @@ the right price. Seven schools charge more from grade 5 (`s.grade5`); only Charl
      `wz-btn wz-btn-go` "Next" with the arrow, in place of Skip. After clearing, focus `headingRef`, because the pressed
      button is gone. Update the comment in `skipQuestion()`: only the ordering step can now skip an answered question.
 5. **Fold the answers and tabs on a phone** in `ResultsView.tsx` and `src/index.css`:
-   - A `wz-said-toggle` button above `.wz-said`, reading `results.answersAria` ("Your answers") with the count in a
-     `wz-tab-n`, `aria-expanded` and `aria-controls`, at least 44px tall. Hidden above 560px. In the existing
+   - A `wz-said-toggle` button above `.wz-said`, reading `results.answersAria` ("Your answers"), with no count (dropped in
+     review), `aria-expanded` and `aria-controls`, at least 44px tall. Hidden above 560px. In the existing
      `@media (width <= 560px)` block, `.wz-said` shows only when open. Closed on load; component state, not the URL.
    - In the same block: `.wz-tabs { flex-wrap: nowrap; overflow-x: auto }` and `.wz-tab { flex: none }`. Leave room for
      the focus outline, which a scrolling box cuts off.
@@ -129,12 +129,13 @@ the right price. Seven schools charge more from grade 5 (`s.grade5`); only Charl
    | `q.area.help` (changed) | Schools in your area move up, but location is only one part of the match. Nearby schools that fit your must-haves also get their own list, “Close to home.” |
    | `next` | Next |
    | `clearAnswer` | Clear my answer |
+   | `savedAnswer` (review pass 1) | Your saved answer: {{answer}}. Choose one below to change it, or press Next to keep it. |
    | `price.k` | Kindergarten tuition: {{amount}} a year |
    | `note.grade1Over` | From grade 1, tuition is {{amount}} a year, which is more than your {{limit}} limit. |
    | `list.tuition.how.k` | Ordered by listed kindergarten tuition, before any financial aid. Later grades often cost more. |
    | `list.tuition.how.g1to5` | Ordered by listed Lower School tuition, before any financial aid. Some schools charge more in grade 5. |
    | `fact.clubsLater_one` / `_other` | Later on: {{num}} Upper School club / clubs |
-   | `fact.sportsLater_one` / `_other` | Later on: {{num}} sport / {{num}} different sports |
+   | `fact.sportsLater_one` / `_other` | From Middle School on: {{num}} sport / {{num}} different sports (reworded in review: two schools start teams in grade 5) |
 
    Keep `q.grade.opt.lower`, `list.tuition.how.lower` and `note.kindergartenFits`: old links use them. Remove
    `q.grade.sub.lower`, which nothing reads once `lower` has no tile, from all ten files.
@@ -169,7 +170,8 @@ UI chrome only: the nine other files in `src/locales/` (`ar bn es fa fr hi ht it
 1. **Translate the keys in step 7**, `q.area.help` included. Copy each language's plural forms from its own
    `clubsUpper_*` and `sports_*` keys (Arabic has six; `es`, `fr` and `it` have `_many`).
 2. **Match the words already on screen.** In `q.area.help`, quote that language's own `list.near.tab`. Word the ages like its
-   `q.grade.opt.lower`, and "Upper School" like its `clubsUpper_*`.
+   `q.grade.opt.lower`, and "Upper School" like its `clubsUpper_*`. Word "Middle School" like its `price.middle`,
+   and quote that language's own `next` in `savedAnswer`.
 3. Follow `src/data/overlays/NOTES.md` for register, digits and dates.
 
 ## Files touched
@@ -218,7 +220,9 @@ UI chrome only: the nine other files in `src/locales/` (`ar bn es fa fr hi ht it
 
 ### Phase 2 — Locales
 
-- [ ] `npm run build`: `check:chrome` lists no key awaiting translation
+- [ ] `npm run build`
+- [ ] The `wizard` keys of all ten files compared directly, because `check:chrome` does not read them: no key in `en.json`
+      is missing from another file (each language's own plural forms aside), and no new value is still English
 - [ ] `audit:mobile` (one `--lang` per language), `audit:rtlpunct`, `audit:moneyrender` and `audit:daterender`, each with
       `-- --site-only`
 - [ ] In a browser in Spanish, Hindi, Farsi and Arabic: the age question, an answered question, and phone results. In
@@ -229,7 +233,7 @@ UI chrome only: the nine other files in `src/locales/` (`ar bn es fa fr hi ht it
 | Risk | Mitigation |
 |---|---|
 | A shared `grade=lower` link changes its results | `old` keeps the value and its rule, and `check:wizard` tests it |
-| Folding the answers hides what the results are based on | The button names them and counts them, and nothing changes above 560px |
+| Folding the answers hides what the results are based on | The button names them, and nothing changes above 560px |
 | Tabs hidden off the side of a phone are missed | The edge fade, and a tab cut off at the edge |
 | The CSS spills into a fifth design chunk | `app-css/app-4.css` has room today (41 KB of 56); `design-sync.md` says what to do if it spills |
 

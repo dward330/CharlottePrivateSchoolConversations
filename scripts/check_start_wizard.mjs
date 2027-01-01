@@ -248,7 +248,8 @@ for (const { slug } of manifest.schools) {
   if (teachesTk && marked('tk') !== 1) fail(`${slug}: ${marked('tk')} tuition bands are marked as the price for the year before kindergarten, expected 1`)
   if (!teachesTk && marked('tk') !== 0) fail(`${slug}: a tuition band is marked for the year before kindergarten, which it does not teach`)
   if (kindergartenOnly.length && marked('k') === 0) {
-    fail(`${slug}: tuition band "${kindergartenOnly[0].label}" is the kindergarten price, but no band is marked serves: 'k' or 'tk-k'`)
+    const labels = kindergartenOnly.map((b) => `"${b.label}"`).join(', ')
+    fail(`${slug}: no tuition band is marked serves: 'k' or 'tk-k', but these are for kindergarten alone: ${labels}`)
   }
   if (marked('k') > 1) fail(`${slug}: ${marked('k')} tuition bands are marked for kindergarten`)
 }
