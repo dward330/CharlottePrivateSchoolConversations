@@ -95,7 +95,7 @@ export type Fact =
   | { code: 'robotics' }
   | { code: 'd1'; n: number }
   | { code: 'p4'; n: number }
-  /** `later`: the child is not in the Middle School age group yet. Teams start in Middle School. */
+  /** `later`: the child is in grade 5 or below. Teams start in grade 5, 6 or 7, depending on the school. */
   | { code: 'sports'; n: number; later: boolean }
   | { code: 'arts'; n: number }
   /** `later`: the count is of Upper School clubs, and the child is younger. */
@@ -195,8 +195,8 @@ const GRADES: Record<Band, readonly [number, number]> = {
   tk: [-1, -1], k: [0, 0], g1to5: [1, 5], lower: [0, 5], middle: [6, 8], upper: [9, 12],
 }
 
-/** Below the Middle School age group. Two schools start Middle School, and teams, in grade 5, so
- *  the words say "from Middle School on", never that these children have no teams. */
+/** Grade 5 or below. A few schools have teams in grade 5 and others start in 6 or 7, so the sports
+ *  words name no grade or division: none is true at every school. */
 const isYoung = (band: Band | null) => band !== null && band !== 'middle' && band !== 'upper'
 
 /** The school offers this, but not at the child's age. */

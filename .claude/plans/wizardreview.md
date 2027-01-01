@@ -27,7 +27,7 @@ Read *Start Here wizard* in `CLAUDE.md` first. Earlier plans: [`startherewizard`
 | 1 | Schools over the limit count as a fit | True. "Ages 5 to 10" is one answer, so `mustHaves()` in `src/lib/startMatch.ts` keeps a school whose kindergarten price fits (`kindergartenFits`). At $30,000 that is Providence Day, Country Day and Charlotte Latin; at $25,000, Cannon | Split the answer: kindergarten, and grades 1 to 5 |
 | 2 | Skip deletes a saved answer | True in both lengths. `skipQuestion()` in `src/lib/startUrl.ts` deletes the answer, and an answered question has no other way forward than answering again. "Change my answers" restarts at question 1, so it is easy to hit | **Next** on an answered question, and a "Clear my answer" link |
 | 3 | Location has little effect | The review's link used `area=gaston`, which is not a value, so it was ignored. With `area=west`, Gaston Day is 2nd for that example. Location does fade as more topics are rated: over all 728 mixes of the six Quick ratings (ages 5 to 10, Gastonia), Gaston Day rises 3.9 places on average and is in the top five in 42%, but in only 10 of 64 when all six are rated | Say so in the help text. Scoring stays |
-| 4 | "Lists 79 Upper School clubs" for a young child | True. The Upper School label is deliberate (`clubsUpperOnly`), because the cell counts only those | Start it with "Later on:". The same for sports, which start in grades 5 to 7 at every school |
+| 4 | "Lists 79 Upper School clubs" for a young child | True. The Upper School label is deliberate (`clubsUpperOnly`), because the cell counts only those | Start it with "Later on:". Sports, which start in grade 5, 6 or 7 depending on the school, start with "When old enough for a team:" (reworded in review) |
 | 5 | The first school is far down on a phone | At 390px it starts 1,061px down with 10 answer tags (Quick) and 1,441px with 21 (Thorough) | Fold the tags, and put the tabs in one scrolling row: about 713px by arithmetic |
 | 6 | Answers look like checkboxes | `.wz-mark` in `src/index.css` is a 22px square with a check mark | Make it round |
 
@@ -135,7 +135,7 @@ the right price. Seven schools charge more from grade 5 (`s.grade5`); only Charl
    | `list.tuition.how.k` | Ordered by listed kindergarten tuition, before any financial aid. Later grades often cost more. |
    | `list.tuition.how.g1to5` | Ordered by listed Lower School tuition, before any financial aid. Some schools charge more in grade 5. |
    | `fact.clubsLater_one` / `_other` | Later on: {{num}} Upper School club / clubs |
-   | `fact.sportsLater_one` / `_other` | From Middle School on: {{num}} sport / {{num}} different sports (reworded in review: two schools start teams in grade 5) |
+   | `fact.sportsLater_one` / `_other` | When old enough for a team: {{num}} sport / {{num}} different sports (reworded in review: teams start in grade 5, 6 or 7, depending on the school) |
 
    Keep `q.grade.opt.lower`, `list.tuition.how.lower` and `note.kindergartenFits`: old links use them. Remove
    `q.grade.sub.lower`, which nothing reads once `lower` has no tile, from all ten files.
@@ -170,8 +170,8 @@ UI chrome only: the nine other files in `src/locales/` (`ar bn es fa fr hi ht it
 1. **Translate the keys in step 7**, `q.area.help` included. Copy each language's plural forms from its own
    `clubsUpper_*` and `sports_*` keys (Arabic has six; `es`, `fr` and `it` have `_many`).
 2. **Match the words already on screen.** In `q.area.help`, quote that language's own `list.near.tab`. Word the ages like its
-   `q.grade.opt.lower`, and "Upper School" like its `clubsUpper_*`. Word "Middle School" like its `price.middle`,
-   and quote that language's own `next` in `savedAnswer`.
+   `q.grade.opt.lower`, and "Upper School" like its `clubsUpper_*`. Quote that language's own `next`
+   in `savedAnswer`.
 3. Follow `src/data/overlays/NOTES.md` for register, digits and dates.
 
 ## Files touched
@@ -215,7 +215,7 @@ UI chrome only: the nine other files in `src/locales/` (`ar bn es fa fr hi ht it
   - [ ] At 390×844 the first school's name is on the first screen in Quick and Thorough; record its position
   - [ ] The tab row scrolls, fades, follows the arrow keys with the focus outline whole, and shows the open tab on a
         `&list=` link, without moving the page
-  - [ ] Ages 6 to 10 with clubs and sports rated shows "Later on:" on both; ages 14 to 18 does not
+  - [ ] Ages 6 to 10 with clubs and sports rated shows "Later on:" on clubs and "When old enough for a team:" on sports; ages 14 to 18 shows neither
 - [ ] `design:verify` prints ✓ for every file
 
 ### Phase 2 — Locales
