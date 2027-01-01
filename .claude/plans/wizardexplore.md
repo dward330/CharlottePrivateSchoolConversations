@@ -1,7 +1,7 @@
 ---
 name: wizardexplore
 title: Start Here wizard — make it plain that a parent can open each school
-status: in-progress
+status: english-done
 phases: 2
 created: 2027-01-01
 branch: feat/wizardexplore
@@ -161,3 +161,19 @@ Interface text only: no overlay work.
 
 - Built in the planning window, at the user's word, not in a new one.
 - Step 7 (the re-capture) runs after the review passes, so the design files show the reviewed page.
+- The design was re-captured at `3c305857` (version 1798817555-f91d, 9 files verified). Phase 2 changes no component or
+  CSS, so it needs no new capture unless a translation forces one.
+- **For Phase 2:** the line already has the letter spacing and line height of bn, te, fa, hi and ar. No translated text
+  has been seen in it yet, so check how each one wraps. In fa and ar, also click the arrow itself.
+
+### Adversarial review 2027-01-01
+
+**Pass 1** (commit `3b99d70b`): 2 found, 2 confirmed, 0 rejected, 2 fixed, 0 declined.
+
+1. must-fix: in fa and ar a click on the arrow did nothing, because its mirroring transform lifts it above the row's
+   link. **Fixed**: `pointer-events: none` on `.wz-res-go`.
+2. should-fix: the line kept Latin letter spacing and a tight line height in bn, te, fa, hi and ar. **Fixed**: added to
+   the three per-script lists in `src/index.css`.
+
+**Pass 2** (the pass-1 fixes, `3b99d70b..3c305857`): 0 found, in Chrome, Firefox and WebKit. Passes 3 and 4 were skipped
+under their rule: nothing was fixed or changed after pass 2. Nothing is open, and nothing was fixed without a re-review.
