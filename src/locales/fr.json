@@ -1357,6 +1357,9 @@
     "startOver": "Recommencer",
     "back": "Retour",
     "skip": "Passer cette question",
+    "next": "Suivant",
+    "clearAnswer": "Effacer ma réponse",
+    "savedAnswer": "Votre réponse enregistrée : {{answer}}. Choisissez une option ci-dessous pour la modifier, ou appuyez sur « Suivant » pour la garder.",
     "seeResults": "Voir mes résultats",
     "mustHave": "Indispensable",
     "category": {
@@ -1372,12 +1375,16 @@
         "help": "Nous montrons seulement les écoles qui accueillent le niveau de votre enfant.",
         "opt": {
           "tk": "4 ans ou moins",
+          "k": "5 ans",
+          "g1to5": "De 6 à 10 ans",
           "lower": "De 5 à 10 ans",
           "middle": "De 11 à 13 ans",
           "upper": "De 14 à 18 ans"
         },
         "sub": {
           "tk": "PreK, TK ou JK",
+          "k": "Kindergarten",
+          "g1to5": "Niveaux 1 à 5",
           "middle": "Niveaux 6 à 8",
           "upper": "Niveaux 9 à 12"
         }
@@ -1406,7 +1413,7 @@
       },
       "area": {
         "title": "Quel secteur de la région de Charlotte convient le mieux à votre famille ?",
-        "help": "Les écoles de votre secteur remontent dans la liste. Les autres restent affichées.",
+        "help": "Les écoles de votre secteur remontent dans la liste, mais l’emplacement n’est qu’un critère parmi d’autres. Les écoles proches qui respectent vos critères indispensables ont aussi leur propre liste, « Près de chez vous ».",
         "opt": {
           "south": "Sud de Charlotte ou Matthews",
           "central": "Uptown ou est de Charlotte",
@@ -1669,6 +1676,8 @@
         "compareTop": "Comparer les frais de scolarité des {{top}} premières écoles",
         "how": {
           "tk": "Classées selon les frais de scolarité affichés en journée complète pour l’année avant le Kindergarten, avant toute aide financière. Certaines écoles proposent aussi une demi-journée, moins chère.",
+          "k": "Classées selon les frais de scolarité affichés pour le Kindergarten, avant toute aide financière. Les niveaux suivants coûtent souvent plus cher.",
+          "g1to5": "Classées selon les frais de scolarité affichés en Lower School, avant toute aide financière. Certaines écoles demandent plus au niveau 5.",
           "lower": "Classées selon les frais de scolarité affichés pour le dernier niveau du Lower School, avant toute aide financière. Les plus jeunes niveaux coûtent souvent moins cher. Certaines écoles demandent plus à partir du niveau 5.",
           "middle": "Classées selon les frais de scolarité affichés en Middle School, avant toute aide financière.",
           "upper": "Classées selon les frais de scolarité affichés en Upper School, avant toute aide financière.",
@@ -1732,6 +1741,7 @@
     "noTie": "Sans lien religieux",
     "price": {
       "tk": "Frais de scolarité avant le Kindergarten : {{amount}} par an",
+      "k": "Frais de scolarité du Kindergarten : {{amount}} par an",
       "lower": "Frais de scolarité en Lower School : {{amount}} par an",
       "middle": "Frais de scolarité en Middle School : {{amount}} par an",
       "upper": "Frais de scolarité en Upper School : {{amount}} par an",
@@ -1743,6 +1753,7 @@
       "parishPrice": "Les familles des paroisses catholiques participantes paient {{amount}} par an. Pour les autres familles, le tarif dépasse votre limite de {{limit}}.",
       "parishLower": "Les familles des paroisses catholiques participantes paient {{amount}} par an.",
       "halfDayFits": "Les programmes en demi-journée, pour les enfants trop jeunes pour le Kindergarten, commencent à {{amount}} par an. La journée complète dépasse votre limite de {{limit}}.",
+      "grade1Over": "À partir du niveau 1, les frais de scolarité sont de {{amount}} par an, ce qui dépasse votre limite de {{limit}}.",
       "grade5Over": "Le niveau 5 coûte {{amount}} par an, ce qui dépasse votre limite de {{limit}}.",
       "lowerPriceForTk": "Nous n’avons pas de tarif pour l’année avant le Kindergarten : celui-ci est le tarif du Lower School."
     },
@@ -1827,6 +1838,9 @@
       "sports_one": "Sport proposé : {{num}}",
       "sports_many": "Sports différents proposés : {{num}}",
       "sports_other": "Sports différents proposés : {{num}}",
+      "sportsLater_one": "Dès l’âge de rejoindre une équipe : {{num}} sport",
+      "sportsLater_many": "Dès l’âge de rejoindre une équipe : {{num}} sports différents",
+      "sportsLater_other": "Dès l’âge de rejoindre une équipe : {{num}} sports différents",
       "arts_one": "Discipline enseignée en arts plastiques, musique ou théâtre : {{num}}",
       "arts_many": "Disciplines enseignées en arts plastiques, musique et théâtre : {{num}}",
       "arts_other": "Disciplines enseignées en arts plastiques, musique et théâtre : {{num}}",
@@ -1836,6 +1850,9 @@
       "clubsUpper_one": "Club de l’Upper School indiqué par l’école : {{num}}",
       "clubsUpper_many": "Clubs de l’Upper School indiqués par l’école : {{num}}",
       "clubsUpper_other": "Clubs de l’Upper School indiqués par l’école : {{num}}",
+      "clubsLater_one": "Plus tard : {{num}} club de l’Upper School",
+      "clubsLater_many": "Plus tard : {{num}} clubs de l’Upper School",
+      "clubsLater_other": "Plus tard : {{num}} clubs de l’Upper School",
       "countries_one": "Pays visité lors des voyages : {{num}}",
       "countries_many": "Pays visités lors des voyages : {{num}}",
       "countries_other": "Pays visités lors des voyages : {{num}}",

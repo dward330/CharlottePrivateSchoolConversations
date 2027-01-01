@@ -1357,6 +1357,9 @@
     "startOver": "Empezar de nuevo",
     "back": "Atrás",
     "skip": "Omitir esta pregunta",
+    "next": "Siguiente",
+    "clearAnswer": "Borrar mi respuesta",
+    "savedAnswer": "Su respuesta guardada: {{answer}}. Elija una opción de abajo para cambiarla o presione “Siguiente” para conservarla.",
     "seeResults": "Ver mis resultados",
     "mustHave": "Imprescindible",
     "category": {
@@ -1372,12 +1375,16 @@
         "help": "Solo mostramos escuelas que ofrecen el grado de su hijo.",
         "opt": {
           "tk": "4 años o menos",
+          "k": "5 años",
+          "g1to5": "De 6 a 10 años",
           "lower": "De 5 a 10 años",
           "middle": "De 11 a 13 años",
           "upper": "De 14 a 18 años"
         },
         "sub": {
           "tk": "Pre-K, TK o JK",
+          "k": "Kindergarten",
+          "g1to5": "Grados 1 a 5",
           "middle": "Grados 6 a 8",
           "upper": "Grados 9 a 12"
         }
@@ -1406,7 +1413,7 @@
       },
       "area": {
         "title": "¿Qué zona del área de Charlotte le conviene más a su familia?",
-        "help": "Las escuelas de su zona suben en la lista. Las demás también aparecen.",
+        "help": "Las escuelas de su zona suben en la lista, pero la ubicación es solo una parte de la comparación. Las escuelas cercanas que cumplen sus requisitos imprescindibles también tienen su propia lista: “Cerca de casa”.",
         "opt": {
           "south": "Sur de Charlotte o Matthews",
           "central": "Uptown o este de Charlotte",
@@ -1669,6 +1676,8 @@
         "compareTop": "Comparar la matrícula de las {{top}} primeras escuelas",
         "how": {
           "tk": "En orden según la matrícula de jornada completa publicada para el año anterior al kindergarten, antes de cualquier ayuda financiera. Algunas escuelas también ofrecen media jornada por menos.",
+          "k": "En orden según la matrícula de kindergarten publicada, antes de cualquier ayuda financiera. Los grados siguientes suelen costar más.",
+          "g1to5": "En orden según la matrícula publicada de Lower School, antes de cualquier ayuda financiera. Algunas escuelas cobran más en el grado 5.",
           "lower": "En orden según la matrícula publicada para el último grado de Lower School, antes de cualquier ayuda financiera. Los primeros grados suelen costar menos. Algunas escuelas cobran más a partir del grado 5.",
           "middle": "En orden según la matrícula publicada de Middle School, antes de cualquier ayuda financiera.",
           "upper": "En orden según la matrícula publicada de Upper School, antes de cualquier ayuda financiera.",
@@ -1732,6 +1741,7 @@
     "noTie": "Sin afiliación religiosa",
     "price": {
       "tk": "Matrícula antes de kindergarten: {{amount}} al año",
+      "k": "Matrícula de kindergarten: {{amount}} al año",
       "lower": "Matrícula de Lower School: {{amount}} al año",
       "middle": "Matrícula de Middle School: {{amount}} al año",
       "upper": "Matrícula de Upper School: {{amount}} al año",
@@ -1743,6 +1753,7 @@
       "parishPrice": "Las familias de las parroquias católicas participantes pagan {{amount}} al año. Las demás familias pagan más que su límite de {{limit}}.",
       "parishLower": "Las familias de las parroquias católicas participantes pagan {{amount}} al año.",
       "halfDayFits": "Los programas de media jornada para niños que aún no tienen edad para kindergarten cuestan desde {{amount}} al año. La jornada completa cuesta más que su límite de {{limit}}.",
+      "grade1Over": "A partir del grado 1, la matrícula es de {{amount}} al año, más que su límite de {{limit}}.",
       "grade5Over": "El grado 5 cuesta {{amount}} al año, más que su límite de {{limit}}.",
       "lowerPriceForTk": "No tenemos el precio del año anterior al kindergarten, así que este es el precio de Lower School."
     },
@@ -1827,6 +1838,9 @@
       "sports_one": "Deportes distintos: {{num}}",
       "sports_many": "Deportes distintos: {{num}}",
       "sports_other": "Deportes distintos: {{num}}",
+      "sportsLater_one": "Cuando tenga edad para un equipo: {{num}} deporte",
+      "sportsLater_many": "Cuando tenga edad para un equipo: {{num}} deportes distintos",
+      "sportsLater_other": "Cuando tenga edad para un equipo: {{num}} deportes distintos",
       "arts_one": "Tipos de arte, música y teatro que enseña: {{num}}",
       "arts_many": "Tipos de arte, música y teatro que enseña: {{num}}",
       "arts_other": "Tipos de arte, música y teatro que enseña: {{num}}",
@@ -1836,6 +1850,9 @@
       "clubsUpper_one": "Clubes de Upper School en su lista: {{num}}",
       "clubsUpper_many": "Clubes de Upper School en su lista: {{num}}",
       "clubsUpper_other": "Clubes de Upper School en su lista: {{num}}",
+      "clubsLater_one": "Más adelante: {{num}} club de Upper School",
+      "clubsLater_many": "Más adelante: {{num}} clubes de Upper School",
+      "clubsLater_other": "Más adelante: {{num}} clubes de Upper School",
       "countries_one": "Países visitados en sus viajes: {{num}}",
       "countries_many": "Países visitados en sus viajes: {{num}}",
       "countries_other": "Países visitados en sus viajes: {{num}}",

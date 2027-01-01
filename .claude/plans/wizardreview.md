@@ -220,12 +220,12 @@ UI chrome only: the nine other files in `src/locales/` (`ar bn es fa fr hi ht it
 
 ### Phase 2 — Locales
 
-- [ ] `npm run build`
-- [ ] The `wizard` keys of all ten files compared directly, because `check:chrome` does not read them: no key in `en.json`
+- [x] `npm run build`
+- [x] The `wizard` keys of all ten files compared directly, because `check:chrome` does not read them: no key in `en.json`
       is missing from another file (each language's own plural forms aside), and no new value is still English
-- [ ] `audit:mobile` (one `--lang` per language), `audit:rtlpunct`, `audit:moneyrender` and `audit:daterender`, each with
+- [x] `audit:mobile` (one `--lang` per language), `audit:rtlpunct`, `audit:moneyrender` and `audit:daterender`, each with
       `-- --site-only`
-- [ ] In a browser in Spanish, Hindi, Farsi and Arabic: the age question, an answered question, and phone results. In
+- [x] In a browser in Spanish, Hindi, Farsi and Arabic: the age question, an answered question, and phone results. In
       Farsi and Arabic the tab row starts at the right, fades on the left, and the Next arrow points left
 
 ## Risks
@@ -243,8 +243,11 @@ None.
 
 ## Implementation notes
 
-Phase 1 was built on `feat/wizardreview` on 2027-01-01 and is waiting for the user's review of the English. Nothing is
-translated. No PR yet: both phases land in one.
+Both phases were built on `feat/wizardreview` on 2027-01-01 and landed in one PR. The user approved the English the same day.
+
+**Phase 2.** The new keys were added to the nine other catalogs. The `wizard` keys of all ten files match, numbers and
+placeholders included; Arabic spells out one and two, as its `sports_*` keys do. "Kindergarten" stays as it is in `es`, `fr`, `it`
+and `ht`, which already use that word. Every audit in the list passed, one run per language.
 
 **Measured.** At 390×844 the first school's name sits 701 to 745px from the top in both Quick and Thorough, inside the first
 screen. Before, it was 1,061px in Quick and 1,441px in Thorough. The schools that fit at each limit match the table above.
