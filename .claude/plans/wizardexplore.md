@@ -154,3 +154,10 @@ Interface text only: no overlay work.
 ## Open questions
 
 - → or ↗ on the line? — **Settled 2027-01-01: →.** The user approved the drawn design with that arrow.
+
+## Implementation notes
+
+### Phase 1, 2027-01-01
+
+- Built in the planning window, at the user's word, not in a new one.
+- Step 7 (the re-capture) runs after the review passes, so the design files show the reviewed page.
