@@ -1028,13 +1028,23 @@ main { flex: 1; }
 @media print {
   .more-schools { display: none; }
 }
+/* Pinned while the page scrolls, so it must fit the window: 76px is the site header
+   above it, and the bottom padding keeps the last entry off the window's edge. A list
+   that is still too tall (a short window, a language whose names wrap) scrolls itself. */
 .dossier-nav {
   position: sticky;
   top: 76px;
   display: flex;
   flex-direction: column;
   gap: 2px;
+  box-sizing: border-box;
+  max-height: calc(100vh - 76px);
+  padding-bottom: 24px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
 }
+.dossier-nav > * { flex-shrink: 0; }
 .dossier-nav-label {
   font-size: 10px;
   letter-spacing: 0.14em;
@@ -1078,6 +1088,13 @@ main { flex: 1; }
   padding-top: 10px;
 }
 .dossier-nav-after .dossier-nav-welcome { margin-bottom: 0; }
+/* A laptop-height window: closer entries, so the whole list shows at once. */
+@media (max-height: 1080px) {
+  .dossier-nav a { padding-block: 4px; }
+  .dossier-nav-welcome { margin-bottom: 4px; }
+  .dossier-nav-label { padding-block: 6px 4px; }
+  .dossier-nav-after { margin-top: 8px; padding-top: 8px; }
+}
 
 .dossier-main { display: flex; flex-direction: column; gap: 56px; min-width: 0; }
 
