@@ -14,7 +14,7 @@
 // client rendering, and are unaffected by anything in this file.
 
 import type { Route } from './router.ts'
-import { schoolBySlug, topics, topicsForSchool, comparableTopics } from './manifest.ts'
+import { schoolBySlug, projectStats, researchAreaCount, topics, topicsForSchool, comparableTopics } from './manifest.ts'
 import { BRANDS } from '../data/brands.ts'
 import { questionsFor } from '../data/startWizard.ts'
 import { TRANSLATED } from './i18n.ts'
@@ -137,13 +137,13 @@ export function metaForRoute(route: Route): PageMeta {
     // PreK-8 High School Placement area silently rewrote all eleven existing
     // schools' descriptions from "9 areas" to "10" — advertising an area those
     // pages do not have. A school's own manifest topics are the honest figure,
-    // and they are what `topicsForSchool()` already computes for the page itself.
+    // and `researchAreaCount()` is the same count the page header shows.
     //
     // Composed to fit: the three-topic sample drops to two only when the long
     // form would pass DESC_MAX. Charlotte Catholic's long name plus "student
     // support" entering its sample (2026-10-26) made it 162 characters.
     const own = topicsForSchool(school.slug)
-    const areaCount = own.length || topics.length
+    const areaCount = researchAreaCount(school.slug) || projectStats().topics
     const compose = (n: number) =>
       `${school.name}: independent research across ${areaCount} areas — ` +
       `${topicList(n, own.length ? own : topics)} and more. Every figure cited to its source.`

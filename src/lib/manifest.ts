@@ -113,6 +113,23 @@ export function topicsForSchool(schoolSlug: string): Topic[] {
 }
 
 /**
+ * Sections that render like an area but are never COUNTED as one: Read Reviews
+ * is links out to review sites, not research (user, 2026-12-31). The one
+ * definition behind every "N research areas" figure: Home's stat tile and school
+ * cards, the school page header and the meta descriptions. The section itself
+ * still renders and keeps its place in the contents list, which read
+ * `topicsForSchool`.
+ */
+const NOT_COUNTED_AREAS: ReadonlySet<string> = new Set(['read-reviews'])
+
+const isCountedArea = (t: Topic): boolean => !NOT_COUNTED_AREAS.has(t.slug)
+
+/** How many research areas a school has, for every figure that states it. */
+export function researchAreaCount(schoolSlug: string): number {
+  return topicsForSchool(schoolSlug).filter(isCountedArea).length
+}
+
+/**
  * Research areas deliberately kept OFF Compare even though a comparable school
  * holds them — an EDITORIAL deferral, distinct from the derived PreK-8
  * exclusion below. Learning Support & Student Services joined 2026-10-20
@@ -342,7 +359,7 @@ export type ProjectStats = {
 export function projectStats(): ProjectStats {
   return {
     schools: schools.length,
-    topics: topics.length,
+    topics: topics.filter(isCountedArea).length,
     documents: manifest.documents.filter((d) => !NOT_RESEARCH_DOCS.has(d.topic_slug)).length,
   }
 }

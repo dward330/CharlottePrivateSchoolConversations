@@ -368,7 +368,9 @@ See [`.claude/skills/wells-fargo-cup/SKILL.md`](.claude/skills/wells-fargo-cup/S
 research area on every school page. It is **links only**: one box per review site
 (Niche, GreatSchools, SchoolDigger, in that order), each opening that school's own page there, then a
 decorative Google map. **No rating, grade, review text or reviewer name ever enters the
-repo.** Each box shows the site's name as plain text on the school's own color; a logo
+repo.** **It is never counted as a research area** (user, 2026-12-31): every "N research areas"
+figure comes from `researchAreaCount()` or `projectStats()` in `src/lib/manifest.ts`, never from
+`topicsForSchool().length`. Each box shows the site's name as plain text on the school's own color; a logo
 ships only with a recorded `logoBasis` (published terms or written permission). It is off
 Compare (`COMPARE_DEFERRED_TOPICS`) and out of the `/add-school` area floor
 (`FLOOR_EXCLUDED_AREAS`). The links live in `src/data/reviewSites.ts`, each checked by name
