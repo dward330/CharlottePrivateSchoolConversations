@@ -3096,9 +3096,11 @@ mounted only when the section nears the viewport).
 
 **It is never counted as a research area on the site** (user, 2026-12-31): every "N research
 areas" figure (Home, the school page header, the meta descriptions) comes from
-`researchAreaCount()` / `projectStats()` in `src/lib/manifest.ts`, which leave it out. The
-grid and totals in this document list every topic folder, so they do include it. The side
-contents list shows it below a line, after the research areas.
+`researchAreaCount()` / `projectStats()` in `src/lib/manifest.ts`, which leave out Read
+Reviews and School at a Glance (user, 2027-01-01), the two sections the side contents list
+shows outside its "Research areas" label: School at a Glance above it, Read Reviews below
+a line after it. The grid and totals in this document list every topic folder, so they
+include both, and the `/add-school` area floor still counts School at a Glance.
 
 Sites: Niche, GreatSchools, SchoolDigger. Today: 42 links across 14 schools, 14 maps.
 

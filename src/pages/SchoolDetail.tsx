@@ -485,7 +485,7 @@ export function SchoolDetail({ slug }: { slug: string }) {
      the side rail puts it below a line that closes the research list (user,
      2026-12-31). `covered` still holds all of them, so card deep links and the
      research loader see every area. The header's count is `researchAreaCount()`,
-     which leaves out Read Reviews. */
+     which equals `researchTopics.length`: it leaves out both (user, 2027-01-01). */
   const glanceTopic = covered.find((t) => t.slug === 'school-at-a-glance')
   const reviewsTopic = covered.find((t) => t.slug === 'read-reviews')
   const researchTopics = covered.filter((t) => t !== glanceTopic && t !== reviewsTopic)

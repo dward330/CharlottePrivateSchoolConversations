@@ -370,7 +370,8 @@ research area on every school page. It is **links only**: one box per review sit
 decorative Google map. **No rating, grade, review text or reviewer name ever enters the
 repo.** **It is never counted as a research area** (user, 2026-12-31): every "N research areas"
 figure comes from `researchAreaCount()` or `projectStats()` in `src/lib/manifest.ts`, never from
-`topicsForSchool().length`. So the side contents list puts it below a line that closes the
+`topicsForSchool().length`. School at a Glance is left out the same way, so the figure always equals
+what a parent counts under the "Research areas" label (user, 2027-01-01). So the side contents list puts it below a line that closes the
 research areas, and the chip row ends with it; both show its icon (user, 2026-12-31). Each box shows the site's name as plain text on the school's own color; a logo
 ships only with a recorded `logoBasis` (published terms or written permission). It is off
 Compare (`COMPARE_DEFERRED_TOPICS`) and out of the `/add-school` area floor
@@ -437,7 +438,8 @@ research area above the news: `SchoolDetail.tsx` renders it through `renderTopic
 two. The side rail and header chips list it the same way, in the top group between Welcome
 Video and Latest News, above the "Research areas" label. It is **off Compare**
 (`COMPARE_DEFERRED_TOPICS`) until its rows get their own plan, which first draws *Compare
-Schools - School at a Glance* (user, 2026-12-14). It is **counted in the `/add-school` area
+Schools - School at a Glance* (user, 2026-12-14). The site's "N research areas" figures
+leave it out (user, 2027-01-01), but it is **counted in the `/add-school` area
 floor** (user, 2026-12-14, "Count it now"): every school, K–8 included, can publish its
 basic facts, and `/add-school` gives every new school the section. Read the floor from
 `npm run coverage:floor`, never from here.
