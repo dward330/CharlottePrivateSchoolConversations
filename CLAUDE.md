@@ -598,6 +598,11 @@ names the schools that fit but that it cannot place, each with its gap wording**
 below, and a topic that can place no school gets that line in place of a list. `check:wizard` holds each list plus that line to the schools that fit, and counts a school as
 recommended only when it is in a list's first five.
 
+**A school on a list is one link** (user, 2027-01-01, plan `wizardexplore`). The underlined name is
+stretched over its whole row, so a click anywhere opens the school. "Explore this school →" is the
+visible cue at the end of the row, hidden from screen readers, which read the name. Anything clickable
+added to a row later has to be stacked above that link.
+
 **How four lists are scored** (user, 2026-12-30, plan `wizardtuning`; the numbers are in
 `startMatch.ts` and `startFacts.ts`, and `check:wizard` holds them):
 

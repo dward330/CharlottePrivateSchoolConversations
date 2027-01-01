@@ -7145,6 +7145,7 @@ a.cs-college-name:focus-visible {
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .wz-tab,
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .wz-fit-word,
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .wz-compare,
+:root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .wz-res-go,
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .su-sb .su-catalog .su-sb-grades[data-label]::before {
   letter-spacing: 0;
 }
@@ -7169,6 +7170,7 @@ a.cs-college-name:focus-visible {
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .wz-empty h2,
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .wz-mode-unit,
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .wz-fit-word,
+:root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .wz-res-go,
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .section-sub {
   line-height: 1.45;
 }
@@ -7187,6 +7189,7 @@ a.cs-college-name:focus-visible {
 :root[lang='te'] .wz-empty h2,
 :root[lang='te'] .wz-mode-unit,
 :root[lang='te'] .wz-fit-word,
+:root[lang='te'] .wz-res-go,
 :root[lang='te'] .section-sub {
   line-height: 1.6;
 }
@@ -7233,7 +7236,7 @@ a.cs-college-name:focus-visible {
 .wz-ib:focus-visible,
 .wz-entry:focus-visible,
 .wz-link:focus-visible,
-.wz-res-name:focus-visible,
+.wz-res-name:focus-visible::after,
 .wz-compare:focus-visible,
 .wz-out summary:focus-visible,
 .wz-out a:focus-visible {
@@ -7683,7 +7686,10 @@ a.cs-college-name:focus-visible {
   padding: 16px;
   background: var(--bg);
   border: 1px solid var(--border);
+  position: relative;
+  transition: border-color 0.12s;
 }
+.wz-res:hover { border-color: var(--ci); }
 .wz-res-n {
   flex: none;
   /* A list can run past 9, and two digits must stay on one line. */
@@ -7703,7 +7709,7 @@ a.cs-college-name:focus-visible {
   font-size: 24px;
   line-height: 1.15;
   text-decoration: underline;
-  text-decoration-color: transparent;
+  text-decoration-thickness: 1px;
   text-underline-offset: 4px;
   align-self: flex-start;
   /* 44px to tap, without pushing the row apart. */
@@ -7712,7 +7718,12 @@ a.cs-college-name:focus-visible {
   min-height: 44px;
   box-sizing: border-box;
 }
-.wz-res-name:hover { text-decoration-color: currentColor; color: var(--ci); }
+/* The name is the row's one link, stretched over the row, so a click anywhere on it opens
+   the school. Anything clickable added to a row has to sit above this (position + z-index).
+   The focus ring is drawn on this box too (the shared list above), so it goes round the row. */
+.wz-res-name::after { content: ''; position: absolute; inset: 0; }
+.wz-res-name:focus-visible { outline: none; }
+.wz-res:hover .wz-res-name { color: var(--ci); }
 .wz-res-meta { font-size: 14px; line-height: 1.45; color: var(--wz-soft); }
 .wz-res-head {
   display: flex;
@@ -7752,6 +7763,36 @@ a.cs-college-name:focus-visible {
 .wz-fit-segs { display: flex; gap: 3px; }
 .wz-fit-segs i { width: 22px; height: 10px; border: 1.5px solid var(--ci); }
 .wz-fit-segs i.is-full { background: var(--ci); }
+/* The end of a row: the match, and the way in at the bottom. */
+.wz-res-side {
+  flex: none;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+  min-width: 150px;
+  max-width: 190px;
+}
+.wz-res-go {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  /* At the bottom even when the row has no match above it. */
+  margin-top: auto;
+  font-family: var(--heading);
+  font-weight: 600;
+  font-size: 17px;
+  line-height: 1.25;
+  letter-spacing: 0.02em;
+  color: var(--ci);
+  /* In fa and ar the arrow's mirroring transform lifts it above the row's link, where it
+     would swallow the click. */
+  pointer-events: none;
+}
+.wz-res-go svg { flex: none; }
+.wz-res:hover .wz-res-go { text-decoration: underline; text-underline-offset: 4px; }
 /* On its own line, clear of the last school above it and the Compare link below. "Show fewer"
    scrolls the button back into view, and the margin keeps it out from under the sticky header. */
 .wz-more { display: flex; width: fit-content; margin-top: 16px; scroll-margin-top: 80px; }
@@ -7820,6 +7861,21 @@ a.cs-college-name:focus-visible {
 :root[dir='rtl'] .wz-flip,
 :root[dir='rtl'] .rtl-flip { transform: scaleX(-1); }
 
+/* Where the end of a row no longer fits beside the facts, it is a strip under them. */
+@media (width <= 760px) {
+  .wz-res-side {
+    flex: 1 0 100%;
+    max-width: none;
+    flex-flow: row wrap;
+    align-items: flex-end;
+    gap: 10px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+  }
+  /* At its full 130px the match and the link miss sharing a line on a 390px phone by 2px. */
+  .wz-res-side .wz-fit { min-width: 0; padding-top: 0; }
+  .wz-res-go { margin-top: 0; }
+}
 @media (width <= 560px) {
   .wz-rank-said { display: none; }
   .wz-rank-row { gap: 6px; }

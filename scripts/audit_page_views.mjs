@@ -334,7 +334,11 @@ function expect(label, got, want, s) {
   const shared = page.url()
   const school = await page.locator('.wz-res-name').first().getAttribute('href')
   await step('open a school, then Back to the results', [...done, school, '/start/'], async () => {
-    await page.locator('.wz-res-name').first().click()
+    // Clicked by position on "Explore this school", not on the name: the whole row is the link.
+    const go = page.locator('.wz-res-go').first()
+    await go.scrollIntoViewIfNeeded()
+    const box = await go.boundingBox()
+    await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2)
     await page.waitForTimeout(QUIET)
     await page.goBack()
   })
