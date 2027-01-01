@@ -1,11 +1,11 @@
 ---
 name: wizardreview
 title: Start Here wizard — six fixes from the January 1 review
-status: english-done
+status: implemented
 phases: 2
 created: 2027-01-01
 branch: feat/wizardreview
-prs: []
+prs: [695]
 ---
 
 # Start Here wizard — six fixes from the January 1 review
