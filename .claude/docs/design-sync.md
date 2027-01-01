@@ -530,6 +530,9 @@ the existing name.
 | `Summer Schedule Builder Card - Charlotte Latin.dc.html` | new | Charlotte Latin (its 2027 season: ages with half years, After Care in two tiers with Super Care, lunch only for a camper on campus at noon, Nike Tennis priced by its vendor, a four-day Session 3) | 37.4 KB | ✓ · designed 2026-12-20 by hand (plan `charlottelatinschedulebuilder`, in a picked state with a `.ds-print-frame` print sheet and a notes panel of the new English) and approved by the user 2026-12-21, then replaced by a capture of the built card at `a854c97c` (38,333 bytes); in `compat.json` |
 | `Summer Schedule Builder Card - Phone View.dc.html` | new | the picker at 390px and 320px: Providence Day (grades), Cannon and the dev fixture (ages) | 20.9 KB | ✓ · designed 2026-12-20 (plan `pickermobile`) with two layouts side by side, A · Facts line and B · Price by the button; the user chose A. Then brought to as-built from `4b75c8ca`: **assembled, not captured**, because a design page viewed at desktop width cannot trigger the app's `max-width: 720px` rule. Its rows are copied from the fresh captures of the three builder pages (two states no capture holds, a run's later week and a two-start-time row, are drawn in the same markup and labelled), and its `<style>` holds the shipped rules from `src/index.css` with the media query removed and `.ds-phone-frame ` put in front of each selector, plus page-only rules that show every row and name each state. Re-assemble it the same way whenever that media block changes; in `compat.json`; re-assembled from `4f8296e7` after review pass 1 (right-to-left block alignment, an isolated column label), 21.0 KB |
 | `Financial Aid & Tuition.dc.html` | replaced | Cannon + Gaston Day's Bus Services and Named Scholarships cards + Charlotte Catholic's Fees card | 36.6 KB | ✓ · re-captured 2026-11-22 from `6b1b21ee` (plan `consistency3`, linked sources) |
+| `Start Here Wizard - Answered Question.dc.html` | new | the age question, already answered | 9.0 KB | ✓ · drawn and captured 2027-01-01 from `8dea558a` (plan `wizardreview`) |
+| `Start Here Wizard - Old Link Answer.dc.html` | new | the age question with an older link's answer, which no tile matches | 9.2 KB | ✓ · drawn and captured 2027-01-01 from `8dea558a` (plan `wizardreview`, review pass 1) |
+| `Start Here Wizard - Results on a Phone.dc.html` | new | the results at 390px, for one set of Thorough answers | 16.5 KB | ✓ · drawn 2027-01-01, then assembled the same day from the results captured at `8dea558a` (plan `wizardreview`) |
 | `As Built - Index.md` | new | this doc's index | 5.2 KB | ✓ |
 
 The server stores the index as `As Built - Index.md` (it normalized the em dash in the
@@ -551,22 +554,32 @@ and needs `<out>/fonts/` from `--fonts` beside it when published.
 npm run design:capture -- '--page' '/' '--name' 'Home' '--out' <out> '--refs' 'Home page' '--sha' '4fa25106' '--card-links' 'off' '--interactive' 'the school cards, the Start Here banner and the language menu'
 
 # Start Here Wizard (plan startherewizard: the results page for one set of Thorough answers; the route keeps its #hash, which holds the answers)
-npm run design:capture -- '--page' '/start/#v=1&mode=thorough&at=results&grade=lower&budget=30000&area=south&size=medium&classes=very&arts=very&aftercare=yes&summer=maybe&bus=yes&aid=yes&support=some&travel=some' '--name' 'Start Here Wizard' '--out' <out> '--refs' 'the results page, for one set of Thorough answers' '--sha' '20aca39d' '--interactive' 'the answers, Back and Skip, the list tabs and the ordering list'
+npm run design:capture -- '--page' '/start/#v=1&mode=thorough&at=results&grade=g1to5&budget=30000&area=south&size=medium&classes=very&arts=very&aftercare=yes&summer=maybe&bus=yes&aid=yes&support=some&travel=some' '--name' 'Start Here Wizard' '--out' <out> '--refs' 'the results page, for one set of Thorough answers' '--sha' '20aca39d' '--interactive' 'the answers, Back and Skip, the list tabs and the ordering list'
 # Start Here Wizard - Intro / Question / Order / No School Fits: the same flags, with these routes
 # and each page's own --refs text ('the tuition question', 'the ordering step', 'the school size question')
 #   Intro           /start/
-#   Question        /start/#v=1&mode=quick&at=budget&grade=lower&faith=secular
+#   Question        /start/#v=1&mode=quick&at=budget&grade=g1to5&faith=secular
 #   Order           /start/#v=1&mode=thorough&at=rank&grade=upper&college=very&stem=some&pipeline=very&arts=some&clubs=very&bus=yes
-#   No School Fits  /start/#v=1&mode=quick&at=results&grade=lower&faith=secular&budget=20000&college=very
+#   No School Fits  /start/#v=1&mode=quick&at=results&grade=g1to5&faith=secular&budget=20000&college=very
 # Start Here Wizard - All Schools Shown (plan startshowmore): the results route above plus &list=arts&more=1.
 # The arts list, because it shows every new element at once: rows past the fifth, Show fewer, the
 # Compare wording and the schools the list cannot place. Best overall fit never has that last one.
 # Start Here Wizard - Topic With No List (plan startshowmore), with this route:
 #   /start/#v=1&mode=thorough&at=results&grade=upper&faith=secular&aftercare=yes
 # Start Here Wizard - School Size / Top-Ranked Colleges / NC Public Universities (plan wizardtuning):
-#   School Size             /start/#v=1&mode=thorough&at=size&grade=lower
+#   School Size             /start/#v=1&mode=thorough&at=size&grade=g1to5
 #   Top-Ranked Colleges     /start/#v=1&mode=quick&at=results&grade=upper&budget=any&college=very&list=college
 #   NC Public Universities  /start/#v=1&mode=thorough&at=results&grade=upper&ncPublic=some&list=ncPublic
+# Start Here Wizard - Answered Question / Old Link Answer (plan wizardreview):
+#   Answered Question       /start/#v=1&mode=quick&at=grade&grade=g1to5
+#   Old Link Answer         /start/#v=1&mode=quick&at=grade&grade=lower&budget=25000
+# Old Link Answer is the one route that keeps grade=lower: it shows an answer no tile offers now.
+# Start Here Wizard - Results on a Phone (plan wizardreview): ASSEMBLED, never captured. A page viewed at desktop
+# width cannot trigger the max-width: 560px rules. After capturing Start Here Wizard: copy its results markup into
+# two 390px .ds-phone-frame figures (first three schools), one with the answers closed and one open. Put a
+# .wz-said-toggle button above each .wz-said, since a desktop capture drops the hidden one. Copy the
+# @media (width <= 560px) rules for the results from src/index.css into its <style>, without the media query and with
+# `.ds-phone-frame ` before each selector.
 # The interactive prototype they replaced is kept at
 # project/archive/2026-12 pre-startherewizard/Start Here Wizard.dc.html (listed in compat.json).
 
@@ -876,6 +889,7 @@ The same table is in the design project as `As Built - Index.md`.
 
 | File | Status |
 |---|---|
+| The ten Start Here Wizard pages, plus Start Here Wizard - Answered Question, - Old Link Answer and - Results on a Phone, `app-css/app-3.css`, `app-css/app-4.css`, `As Built - Index.md` | 2027-01-01 (plan `wizardreview`): the three new pages drawn first and added to `project/compat.json` (versions 1798810770-15db and 1798811738-8db0), then all thirteen replaced by captures of the built app at `8dea558a`, after four review passes; Results on a Phone is assembled from the results capture (Start Here Wizard 14,780 / All Schools Shown 15,174 / Answered Question 9,019 / Intro 7,822 / NC Public Universities 14,040 / No School Fits 10,002 / Old Link Answer 9,171 / Order 13,854 / Question 8,200 / Results on a Phone 16,524 / School Size 9,019 / Top-Ranked Colleges 13,491 / Topic With No List 14,760 bytes; `app-3.css` 57,949, `app-4.css` 41,987; chunks 1 and 2 did not change). The index page is 52,204 bytes; version 1798812841-a23d, all 17 files verified byte for byte, `compat.json` included |
 | Home, Providence Day School, School Page (K-8), `As Built - Index.md` | 2027-01-01 (branch `glance-not-counted`): School at a Glance no longer counts as a research area, so every count drops by one; the three pages re-captured at `4f730331` (21,443 / 104,822 / 60,581 bytes) differ from the old ones only in those counts and the capture stamp. The index page (50,202 bytes) gained a refresh note; no CSS changed; version 1798807294-b87d, all four verified byte for byte |
 | `app-css/app-1.css` to `app-4.css` | 2027-01-01 (branch `chip-row-font-match`): the school header chips wait for Barlow in a width-matched local font, so the rows do not change as the page loads; all four chunks re-written from the built app at `99970c8b` (57,914 / 58,099 / 57,936 / 41,328 bytes). Compared with the old chunks, only the two new rules differ. The finished page looks the same, so no page was re-captured; version 1798783551-1fe8, all four verified byte for byte |
 | `app-css/app-1.css` | 2026-12-31 (branch `fix/new-cell-outline`): the NEW Compare cell and a focused cell sit above their neighbors, so Firefox keeps every side of the outline when zoomed out; captured at `3593bee7` (57,939 bytes); chunks 2–4 unchanged; version 1798723380-5045, verified byte for byte |

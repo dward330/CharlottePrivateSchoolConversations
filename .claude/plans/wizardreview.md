@@ -1,7 +1,7 @@
 ---
 name: wizardreview
 title: Start Here wizard — six fixes from the January 1 review
-status: in-progress
+status: english-done
 phases: 2
 created: 2027-01-01
 branch: feat/wizardreview
@@ -194,10 +194,10 @@ UI chrome only: the nine other files in `src/locales/` (`ar bn es fa fr hi ht it
 
 ### Phase 1 — English
 
-- [ ] `npx tsc -b` and `npm run build` pass, `check:wizard`, `check:schema`, `check:sides` and `check:spelling` included
-- [ ] `check:wizard` fails with its own message for each of: `g1to5` priced at kindergarten, `lower` returned by
+- [x] `npx tsc -b` and `npm run build` pass, `check:wizard`, `check:schema`, `check:sides` and `check:spelling` included
+- [x] `check:wizard` fails with its own message for each of: `g1to5` priced at kindergarten, `lower` returned by
       `valuesOf()`, and the coverage fix in `aftercare()` removed (one at a time, then restored)
-- [ ] With college "very important" and no other rating, the schools that fit are:
+- [x] With college "very important" and no other rating, the schools that fit are:
 
       | Age answer | $30,000 | $25,000 |
       |---|---|---|
@@ -205,18 +205,18 @@ UI chrome only: the nine other files in `src/locales/` (`ar bn es fa fr hi ht it
       | `k` | 13; Providence Day at $28,010 with the grade 1 note | 7; Cannon at $22,300 with the grade 1 note |
       | `lower` (old link) | 13, as today | 7, as today |
 
-- [ ] `npm run check:plain` flags nothing new in `en.json`
-- [ ] With `npx vite preview` running, side by side and each to its own log: `audit:mobile -- --site-only`,
+- [x] `npm run check:plain` flags nothing new in `en.json`
+- [x] With `npx vite preview` running, side by side and each to its own log: `audit:mobile -- --site-only`,
       `audit:moneyrender -- --site-only`, `audit:daterender -- --site-only`, and `audit:pageviews` (it opens a window, so
       tell the user first)
-- [ ] In a real browser, light and dark, at 390px and desktop:
-  - [ ] Both lengths: answer five questions, go back to the first, and press Next to return; the hash has every answer
-  - [ ] Clear my answer, then Skip; browser Back still goes one question at a time
-  - [ ] At 390×844 the first school's name is on the first screen in Quick and Thorough; record its position
-  - [ ] The tab row scrolls, fades, follows the arrow keys with the focus outline whole, and shows the open tab on a
+- [x] In a real browser, light and dark, at 390px and desktop:
+  - [x] Both lengths: answer five questions, go back to the first, and press Next to return; the hash has every answer
+  - [x] Clear my answer, then Skip; browser Back still goes one question at a time
+  - [x] At 390×844 the first school's name is on the first screen in Quick and Thorough; record its position
+  - [x] The tab row scrolls, fades, follows the arrow keys with the focus outline whole, and shows the open tab on a
         `&list=` link, without moving the page
-  - [ ] Ages 6 to 10 with clubs and sports rated shows "Later on:" on clubs and "When old enough for a team:" on sports; ages 14 to 18 shows neither
-- [ ] `design:verify` prints ✓ for every file
+  - [x] Ages 6 to 10 with clubs and sports rated shows "Later on:" on clubs and "When old enough for a team:" on sports; ages 14 to 18 shows neither
+- [x] `design:verify` prints ✓ for every file
 
 ### Phase 2 — Locales
 
@@ -240,3 +240,54 @@ UI chrome only: the nine other files in `src/locales/` (`ar bn es fa fr hi ht it
 ## Open questions
 
 None.
+
+## Implementation notes
+
+Phase 1 was built on `feat/wizardreview` on 2027-01-01 and is waiting for the user's review of the English. Nothing is
+translated. No PR yet: both phases land in one.
+
+**Measured.** At 390×844 the first school's name sits 701 to 745px from the top in both Quick and Thorough, inside the first
+screen. Before, it was 1,061px in Quick and 1,441px in Thorough. The schools that fit at each limit match the table above.
+
+**What differs from the plan**
+
+- **The sports wording** is "When old enough for a team: {{num}} different sports". The plan had "Later on:", which is wrong for
+  a 5th grader at Charlotte Prep and Davidson Day. No grade or division name is true at every school. Clubs keep "Later on:".
+- **The phone "Your answers" button has no count.** The list leaves out "not important" answers, so its count disagreed
+  with "You answered N of 11 questions" above it.
+- **New: a saved answer that no tile offers is shown in words** (`savedAnswer`), on an old `grade=lower` link.
+- **New: `check:wizard` fails when a price for kindergarten alone has no `k` or `tk-k` mark**, because that mark now decides
+  which schools a kindergarten family sees.
+- Small additions: an `unfold` icon for the button, 18px under the two action buttons on a phone, and arrow keys that move
+  between tabs without moving the page. The check also replays 300 old links in each length.
+- `check:chrome` does not read the `wizard` keys, so Phase 2 compares the ten files directly (see its Verification).
+
+`/add-school` was reread and needed no change: its brief already lists the `serves` mark.
+
+**Audits.** Mobile ran on the final English. Date, money and page views ran before the last rewording, which has no
+date, price or link in it. `npx eslint` is not set up in this repo, so lint did not run.
+
+### Adversarial review 2027-01-01
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|---|---|---|---|---|
+| 1 | 6 | 6 | 0 | 6 | 0 |
+| 2 | 4 | 4 | 0 | 4 | 0 |
+| 3 | 2 | 2 | 0 | 2 | 0 |
+| 4 | 0 | 0 | 0 | 0 | 0 |
+
+No finding was a must-fix. Nothing was fixed after pass 4, and nothing is open.
+
+- Pass 1, #1: "Later on:" on sports is wrong in grade 5 at two schools. Fixed, then reworded again in passes 2 and 3.
+- Pass 1, #2: nothing caught a missing kindergarten price mark. Fixed in `check:wizard`.
+- Pass 1, #3: an old link's age answer showed no pressed tile. Fixed with `savedAnswer`.
+- Pass 1, #4: two answer counts disagreed on a phone. Fixed by dropping the one on the button.
+- Pass 1, #5: an old comment in `startDetails.ts`. Fixed.
+- Pass 1, #6: this section was missing. Written here, not put to the user.
+- Pass 2, #1: "In older grades:" was still wrong for a 5th grader at those two schools. Reworded to "From Middle School on:".
+- Pass 2, #2: step 7 and the Phase 2 check missed `savedAnswer`. Fixed.
+- Pass 2, #3: the plan and the design page still said the button counts the answers. Fixed.
+- Pass 2, #4: the kindergarten message named one of Charlotte Prep's two prices. It names both now.
+- Pass 3, #1: "From Middle School on:" is wrong where teams start after Middle School does, as at Cannon. Fixed with the
+  wording the user picked.
+- Pass 3, #2: old wording in this plan and the index. Fixed.
