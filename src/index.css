@@ -1057,7 +1057,8 @@ main { flex: 1; }
   justify-content: space-between;
   align-items: center;
   gap: 8px;
-  padding: 8px 10px;
+  /* 6px in a laptop-height window, growing to 8px by 920px tall. */
+  padding: clamp(6px, calc(6px + (100vh - 860px) / 30), 8px) 10px;
   font-family: var(--heading);
   font-weight: 600;
   font-size: 15px;
@@ -1088,12 +1089,13 @@ main { flex: 1; }
   padding-top: 10px;
 }
 .dossier-nav-after .dossier-nav-welcome { margin-bottom: 0; }
-/* A laptop-height window: closer entries, so the whole list shows at once. */
-@media (max-height: 1080px) {
-  .dossier-nav a { padding-block: 4px; }
+/* A laptop-height window: the space around the groups goes first, not the names'. */
+@media (max-height: 940px) {
+  .dossier-nav { padding-bottom: 12px; }
   .dossier-nav-welcome { margin-bottom: 4px; }
-  .dossier-nav-label { padding-block: 6px 4px; }
-  .dossier-nav-after { margin-top: 8px; padding-top: 8px; }
+  .dossier-nav-label { padding-block: 4px 3px; }
+  .dossier-nav-after { margin-top: 6px; padding-top: 6px; }
+  .dossier-nav-hint { padding-top: 8px; }
 }
 
 .dossier-main { display: flex; flex-direction: column; gap: 56px; min-width: 0; }
