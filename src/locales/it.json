@@ -1357,6 +1357,9 @@
     "startOver": "Ricomincia",
     "back": "Indietro",
     "skip": "Salta questa domanda",
+    "next": "Avanti",
+    "clearAnswer": "Cancella la mia risposta",
+    "savedAnswer": "La tua risposta salvata: {{answer}}. Scegli un’opzione qui sotto per cambiarla, oppure premi “Avanti” per tenerla.",
     "seeResults": "Vedi i miei risultati",
     "mustHave": "Indispensabile",
     "category": {
@@ -1372,13 +1375,16 @@
         "help": "Mostriamo solo le scuole che hanno la classe adatta alla sua età.",
         "opt": {
           "tk": "4 anni o meno",
+          "k": "5 anni",
+          "g1to5": "Da 6 a 10 anni",
           "lower": "Da 5 a 10 anni",
           "middle": "Da 11 a 13 anni",
           "upper": "Da 14 a 18 anni"
         },
         "sub": {
           "tk": "Pre-K, TK o JK",
-          "lower": "Dal kindergarten alla classe 5",
+          "k": "Kindergarten",
+          "g1to5": "Classi 1–5",
           "middle": "Classi 6–8",
           "upper": "Classi 9–12"
         }
@@ -1407,7 +1413,7 @@
       },
       "area": {
         "title": "Quale zona dell’area di Charlotte è più comoda per la tua famiglia?",
-        "help": "Le scuole della tua zona salgono in lista. Le altre restano visibili.",
+        "help": "Le scuole della tua zona salgono in lista, ma la posizione è solo uno degli elementi considerati. Le scuole vicine che rispettano i tuoi requisiti indispensabili hanno anche una lista a parte, “Vicino a casa”.",
         "opt": {
           "south": "South Charlotte o Matthews",
           "central": "Uptown o East Charlotte",
@@ -1670,6 +1676,8 @@
         "compareTop": "Confronta le rette delle prime {{top}} scuole",
         "how": {
           "tk": "In ordine di retta a giornata intera pubblicata per l’anno prima del kindergarten, prima di eventuali aiuti finanziari. Alcune scuole offrono anche la mezza giornata a un prezzo più basso.",
+          "k": "In ordine di retta pubblicata per il kindergarten, prima di eventuali aiuti finanziari. Le classi successive spesso costano di più.",
+          "g1to5": "In ordine di retta pubblicata della Lower School, prima di eventuali aiuti finanziari. Alcune scuole hanno un prezzo più alto nella classe 5.",
           "lower": "In ordine di retta pubblicata per l’ultima classe della Lower School, prima di eventuali aiuti finanziari. Le prime classi spesso costano meno. Alcune scuole hanno un prezzo più alto a partire dalla classe 5.",
           "middle": "In ordine di retta pubblicata della Middle School, prima di eventuali aiuti finanziari.",
           "upper": "In ordine di retta pubblicata dell’Upper School, prima di eventuali aiuti finanziari.",
@@ -1733,6 +1741,7 @@
     "noTie": "Senza legami religiosi",
     "price": {
       "tk": "Retta prima del kindergarten: {{amount}} all’anno",
+      "k": "Retta del kindergarten: {{amount}} all’anno",
       "lower": "Retta della Lower School: {{amount}} all’anno",
       "middle": "Retta della Middle School: {{amount}} all’anno",
       "upper": "Retta dell’Upper School: {{amount}} all’anno",
@@ -1744,6 +1753,7 @@
       "parishPrice": "Le famiglie delle parrocchie cattoliche aderenti pagano {{amount}} all’anno. Per le altre famiglie la retta supera il tuo limite di {{limit}}.",
       "parishLower": "Le famiglie delle parrocchie cattoliche aderenti pagano {{amount}} all’anno.",
       "halfDayFits": "I programmi a mezza giornata per bambini troppo piccoli per il kindergarten partono da {{amount}} all’anno. La giornata intera supera il tuo limite di {{limit}}.",
+      "grade1Over": "Dalla classe 1 la retta è di {{amount}} all’anno, più del tuo limite di {{limit}}.",
       "grade5Over": "La classe 5 costa {{amount}} all’anno, più del tuo limite di {{limit}}.",
       "lowerPriceForTk": "Non abbiamo un prezzo per l’anno prima del kindergarten, quindi questo è il prezzo della Lower School."
     },
@@ -1828,6 +1838,9 @@
       "sports_one": "Sport offerti: {{num}}",
       "sports_many": "Sport diversi offerti: {{num}}",
       "sports_other": "Sport diversi offerti: {{num}}",
+      "sportsLater_one": "Quando avrà l’età per una squadra: {{num}} sport",
+      "sportsLater_many": "Quando avrà l’età per una squadra: {{num}} sport diversi",
+      "sportsLater_other": "Quando avrà l’età per una squadra: {{num}} sport diversi",
       "arts_one": "Tipi di arte, musica o teatro insegnati: {{num}}",
       "arts_many": "Tipi di arte, musica e teatro insegnati: {{num}}",
       "arts_other": "Tipi di arte, musica e teatro insegnati: {{num}}",
@@ -1837,6 +1850,9 @@
       "clubsUpper_one": "Club dell’Upper School in elenco: {{num}}",
       "clubsUpper_many": "Club dell’Upper School in elenco: {{num}}",
       "clubsUpper_other": "Club dell’Upper School in elenco: {{num}}",
+      "clubsLater_one": "Più avanti: {{num}} club dell’Upper School",
+      "clubsLater_many": "Più avanti: {{num}} club dell’Upper School",
+      "clubsLater_other": "Più avanti: {{num}} club dell’Upper School",
       "countries_one": "Paesi raggiunti dai viaggi: {{num}}",
       "countries_many": "Paesi raggiunti dai viaggi: {{num}}",
       "countries_other": "Paesi raggiunti dai viaggi: {{num}}",

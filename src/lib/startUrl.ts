@@ -79,7 +79,9 @@ export function decodeStart(hash: string): WizardState {
   for (const q of asked) {
     const written = params.get(q.id)
     const value = q.id === 'support' && written !== null ? (OLD_SUPPORT[written] ?? written) : written
-    if (value !== null && valuesOf(q).includes(value)) answers[q.id] = value
+    if (value === null) continue
+    const old = q.kind === 'choice' ? (q.old ?? []) : []
+    if (valuesOf(q).includes(value) || old.includes(value)) answers[q.id] = value
   }
   const named = (key: string) => [...new Set((params.get(key) ?? '').split('.'))]
   const skipped = named('skip').flatMap((id) => {
@@ -129,6 +131,14 @@ export function answerQuestion(state: RunState, id: QuestionId, value: string): 
   return goTo(next, stepIndex(state) + 1)
 }
 
+/** Take an answer back and stay on the question. That is not a skip: the parent may still answer. */
+export function clearAnswer(state: RunState, id: QuestionId): RunState {
+  const answers = { ...state.answers }
+  delete answers[id]
+  return { ...state, answers, order: state.order.filter((t) => t !== id) }
+}
+
+/** Only a question with no answer shows Skip, the ordering step aside: that one can drop an order. */
 export function skipQuestion(state: RunState, id: QuestionId): WizardState {
   const answers = { ...state.answers }
   delete answers[id]

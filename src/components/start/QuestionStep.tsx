@@ -3,7 +3,7 @@ import { RANK_DONE, questionsFor, type Question, type TopicId } from '../../data
 import type { WizardFacts } from '../../lib/startFacts.ts'
 import { ratedTopics } from '../../lib/startMatch.ts'
 import { stepIndex, type RunState } from '../../lib/startUrl.ts'
-import { answerTiles, helpText } from './answers.ts'
+import { answerTiles, helpText, saidText } from './answers.ts'
 import { Icon } from './icons.tsx'
 import { RankList } from './RankList.tsx'
 import type { StartWords } from './words.ts'
@@ -16,6 +16,10 @@ type Props = {
   headingRef: RefObject<HTMLHeadingElement | null>
   onAnswer: (value: string) => void
   onSkip: () => void
+  /** Go on and keep the answer this question already has. */
+  onNext: () => void
+  /** Take the answer back and stay here. */
+  onClear: () => void
   onBack: () => void
   onRestart: () => void
   onOrder: (order: TopicId[]) => void
@@ -26,12 +30,15 @@ type Props = {
  * spoil them, and let a parent change answers to get a school they already have in mind.
  */
 export function QuestionStep(props: Props) {
-  const { words, facts, state, question: q, headingRef, onAnswer, onSkip, onBack, onRestart, onOrder } = props
+  const { words, facts, state, question: q, headingRef, onAnswer, onSkip, onNext, onClear, onBack, onRestart, onOrder } = props
   const { w } = words
   const asked = questionsFor(state.mode)
   const at = stepIndex(state)
   const rated = ratedTopics(state)
   const tiles = answerTiles(q, words, facts)
+  const saved = state.answers[q.id]
+  /** An answer from an older link that no tile offers now, so it is shown in words. */
+  const unlisted = q.kind !== 'rank' && saved !== undefined && !tiles.some((o) => o.value === saved) ? saidText(q, saved, words) : null
   const answerText = (topic: { id: TopicId; value: string }) => {
     const question = asked.find((x) => x.id === topic.id)!
     return answerTiles(question, words, facts).find((x) => x.value === topic.value)!.label
@@ -59,10 +66,11 @@ export function QuestionStep(props: Props) {
         <h1 className="wz-q-title" id="wz-q-title" ref={headingRef} tabIndex={-1}>{w(`q.${q.id}.title`)}</h1>
         <p className="wz-q-help">{helpText(q, words, facts)}</p>
 
+        {unlisted !== null && <p className="wz-note wz-note-gap">{w('savedAnswer', { answer: unlisted })}</p>}
         {q.kind !== 'rank' && (
           <div className="wz-tiles">
             {tiles.map((o) => {
-              const on = state.answers[q.id] === o.value
+              const on = saved === o.value
               return (
                 <button
                   key={o.value}
@@ -94,7 +102,25 @@ export function QuestionStep(props: Props) {
         <div className="wz-q-foot">
           <button type="button" className="wz-btn" onClick={onBack}><Icon name="back" />{w('back')}</button>
           <div className="wz-q-foot-right">
-            <button type="button" className="wz-btn wz-btn-skip" onClick={onSkip}>{w('skip')}</button>
+            {q.kind !== 'rank' && saved !== undefined ? (
+              // Skip would delete a saved answer, so an answered question offers Next in its place.
+              <>
+                <button
+                  type="button"
+                  className="wz-link"
+                  onClick={() => {
+                    onClear()
+                    // This button is about to go, and focus must not go with it.
+                    headingRef.current?.focus({ preventScroll: true })
+                  }}
+                >
+                  {w('clearAnswer')}
+                </button>
+                <button type="button" className="wz-btn wz-btn-go" onClick={onNext}>{w('next')}<Icon name="arrow" /></button>
+              </>
+            ) : (
+              <button type="button" className="wz-btn wz-btn-skip" onClick={onSkip}>{w('skip')}</button>
+            )}
             {q.kind === 'rank' && (
               <button type="button" className="wz-btn wz-btn-go" onClick={() => onAnswer(RANK_DONE)}>
                 {w('seeResults')}<Icon name="arrow" />

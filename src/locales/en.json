@@ -1345,6 +1345,9 @@
     "startOver": "Start over",
     "back": "Back",
     "skip": "Skip this question",
+    "next": "Next",
+    "clearAnswer": "Clear my answer",
+    "savedAnswer": "Your saved answer: {{answer}}. Choose one below to change it, or press Next to keep it.",
     "seeResults": "See my results",
     "mustHave": "Must-have",
     "category": {
@@ -1360,13 +1363,16 @@
         "help": "We only show schools that teach your child’s grade.",
         "opt": {
           "tk": "Age 4 or younger",
+          "k": "Age 5",
+          "g1to5": "Ages 6 to 10",
           "lower": "Ages 5 to 10",
           "middle": "Ages 11 to 13",
           "upper": "Ages 14 to 18"
         },
         "sub": {
           "tk": "Pre-K, TK or JK",
-          "lower": "Kindergarten to grade 5",
+          "k": "Kindergarten",
+          "g1to5": "Grades 1 to 5",
           "middle": "Grades 6 to 8",
           "upper": "Grades 9 to 12"
         }
@@ -1395,7 +1401,7 @@
       },
       "area": {
         "title": "Which part of the Charlotte area works best for your family?",
-        "help": "Schools in your area move up. Schools elsewhere still show.",
+        "help": "Schools in your area move up, but location is only one part of the match. Nearby schools that fit your must-haves also get their own list, “Close to home.”",
         "opt": {
           "south": "South Charlotte or Matthews",
           "central": "Uptown or East Charlotte",
@@ -1655,6 +1661,8 @@
         "compareTop": "Compare tuition at the first {{top}} schools",
         "how": {
           "tk": "Ordered by listed full-day tuition for the year before kindergarten, before any financial aid. Some schools also offer a half day for less.",
+          "k": "Ordered by listed kindergarten tuition, before any financial aid. Later grades often cost more.",
+          "g1to5": "Ordered by listed Lower School tuition, before any financial aid. Some schools charge more in grade 5.",
           "lower": "Ordered by listed tuition for the last Lower School grade, before any financial aid. The youngest grades often cost less. Some schools charge more from grade 5.",
           "middle": "Ordered by listed Middle School tuition, before any financial aid.",
           "upper": "Ordered by listed Upper School tuition, before any financial aid.",
@@ -1716,6 +1724,7 @@
     "noTie": "No religious tie",
     "price": {
       "tk": "Tuition before kindergarten: {{amount}} a year",
+      "k": "Kindergarten tuition: {{amount}} a year",
       "lower": "Lower School tuition: {{amount}} a year",
       "middle": "Middle School tuition: {{amount}} a year",
       "upper": "Upper School tuition: {{amount}} a year",
@@ -1727,6 +1736,7 @@
       "parishPrice": "Families of participating Catholic parishes pay {{amount}} a year. Other families pay more than your {{limit}} limit.",
       "parishLower": "Families of participating Catholic parishes pay {{amount}} a year.",
       "halfDayFits": "Half-day programs for children too young for kindergarten start at {{amount}} a year. The full day costs more than your {{limit}} limit.",
+      "grade1Over": "From grade 1, tuition is {{amount}} a year, which is more than your {{limit}} limit.",
       "grade5Over": "Grade 5 costs {{amount}} a year, which is more than your {{limit}} limit.",
       "lowerPriceForTk": "We have no price for the year before kindergarten, so this is the Lower School price."
     },
@@ -1799,12 +1809,16 @@
       "p4_other": "{{num}} athletes committed to Power 4 programs",
       "sports_one": "Offers {{num}} sport",
       "sports_other": "Offers {{num}} different sports",
+      "sportsLater_one": "When old enough for a team: {{num}} sport",
+      "sportsLater_other": "When old enough for a team: {{num}} different sports",
       "arts_one": "Teaches {{num}} kind of art, music or theater",
       "arts_other": "Teaches {{num}} kinds of art, music and theater",
       "clubs_one": "Lists {{num}} club",
       "clubs_other": "Lists {{num}} clubs",
       "clubsUpper_one": "Lists {{num}} Upper School club",
       "clubsUpper_other": "Lists {{num}} Upper School clubs",
+      "clubsLater_one": "Later on: {{num}} Upper School club",
+      "clubsLater_other": "Later on: {{num}} Upper School clubs",
       "countries_one": "Trips have reached {{num}} country",
       "countries_other": "Trips have reached {{num}} countries",
       "support_one": "{{num}} support service with no extra fee listed",

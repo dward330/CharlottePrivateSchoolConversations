@@ -34,11 +34,22 @@
  *     it would be the only list;
  *   - "Medium or larger" treats medium and large schools the same;
  *   - a learning support answer in a link from before 2026-12-30 still reads;
+ *   - a kindergartner and a child in grades 1 to 5 are each matched on their own price: no
+ *     school over the limit fits, except through the half-day or parish note, and a kindergarten
+ *     match says when grade 1 costs more than the limit;
+ *   - "grade=lower", in links from before 2027-01-01, still reads, keeps its old rule (a school
+ *     whose kindergarten price fits stays in, with a note), and is never offered as an answer;
+ *   - Next keeps every answer, Clear takes back one answer and moves nowhere, and a cleared
+ *     question is not a skipped one;
+ *   - a club count that covers only Upper School is marked as later for every younger child, and a
+ *     sports count is for a child below Middle School;
+ *   - after-school care that reaches the last grade of an age group counts as full coverage;
  *   - every score is from 0 to 1, and no school is both listed and left out;
  *   - every school has a STEM row whose counts equal its record in
  *     source-material/student-clubs/_stem/;
  *   - `numbers` agrees with its School at a Glance cells, `ratioOf` included, `gradeSpan`
  *     with the has* flags, and each `serves` / `onlyFor` / `halfDay` marker with its band label;
+ *     a school with a price for kindergarten alone has one marked `k` or `tk-k`;
  *   - every row of src/data/startDetails.ts agrees with the card or Compare note it restates:
  *     each age group's closing hour and last grade with the After School card's coverage rows,
  *     an earlier Friday close, whether aid starts only at kindergarten, whose share the aid
@@ -217,9 +228,10 @@ for (const { slug } of manifest.schools) {
   if (from !== '9' && (from !== 'k') !== (brand.hasTk !== false)) fail(`${slug}: gradeSpan starts at ${from}, which disagrees with hasTk`)
 
   const bands = financialAidReport(slug)?.sections.find((s) => s.id === 'fa-tuition')?.bands ?? []
+  const namesK = (b) => /(^|\W)k(\b|–)|\bkindergarten/i.test(b.label.replace(/junior k(indergarten)?|transitional k(indergarten)?|pre-?k/gi, ''))
   for (const b of bands) {
     const tk = /\b(jk|tk|pre-?k|preschool|junior k|transitional k|early childhood)/i.test(b.label)
-    const k = /(^|\W)k(\b|–)|(?<!junior )(?<!transitional )\bkindergarten/i.test(b.label.replace(/junior k(indergarten)?|transitional k(indergarten)?|pre-?k/gi, ''))
+    const k = namesK(b)
     if (b.serves === 'tk' && !tk) fail(`${slug}: tuition band "${b.label}" is marked for the year before kindergarten`)
     if (b.serves === 'k' && !k) fail(`${slug}: tuition band "${b.label}" is marked for kindergarten`)
     if (b.serves === 'tk-k' && !tk) fail(`${slug}: tuition band "${b.label}" is marked for TK and kindergarten`)
@@ -229,10 +241,16 @@ for (const { slug } of manifest.schools) {
       fail(`${slug}: tuition band "${b.label}" is marked for Catholic parish families`)
     }
   }
+  // A price for kindergarten alone: its label names no numbered grade, once any clock times are out.
+  const kindergartenOnly = bands.filter((b) => namesK(b) && !/\d/.test(b.label.replace(/\(?\d{1,2}:\d\d.*/, '')))
   const marked = (year) => bands.filter((b) => b.serves === year || b.serves === 'tk-k').length
   const teachesTk = brand.hasLowerGrades !== false && brand.hasTk !== false
   if (teachesTk && marked('tk') !== 1) fail(`${slug}: ${marked('tk')} tuition bands are marked as the price for the year before kindergarten, expected 1`)
   if (!teachesTk && marked('tk') !== 0) fail(`${slug}: a tuition band is marked for the year before kindergarten, which it does not teach`)
+  if (kindergartenOnly.length && marked('k') === 0) {
+    const labels = kindergartenOnly.map((b) => `"${b.label}"`).join(', ')
+    fail(`${slug}: no tuition band is marked serves: 'k' or 'tk-k', but these are for kindergarten alone: ${labels}`)
+  }
   if (marked('k') > 1) fail(`${slug}: ${marked('k')} tuition bands are marked for kindergarten`)
 }
 
@@ -527,7 +545,7 @@ function checkResult(world, input, label) {
       if (row.facts.some((f) => !f)) say(`${row.school.slug} has an empty fact on the "${list.id}" list`)
       if (SW.TOPICS.includes(list.id) && !row.headline) say(`${row.school.slug} is on the "${list.id}" list with nothing found`)
       const care = [row.headline, ...row.facts].find((f) => f?.code === 'pickup')
-      const age = input.answers.grade
+      const age = input.answers.grade && M.divisionOf(input.answers.grade)
       if (care && age && row.school.care[age] === 'none') say(`${row.school.slug} shows after-school hours for an age it has no care for`)
       if (age === 'tk' && row.school.aidFromK && [row.headline, ...row.facts].some((f) => f?.code === 'aid')) {
         say(`${row.school.slug} shows a share on aid for an age it gives no aid`)
@@ -558,12 +576,16 @@ function checkResult(world, input, label) {
   return seen
 }
 
+/** Every age answer the matching knows: the ones on offer, and the one only old links hold. */
+const GRADE = SW.QUESTIONS.find((q) => q.id === 'grade')
+const BANDS = [...SW.valuesOf(GRADE), 'lower'].filter((b, i, all) => all.indexOf(b) === i)
+
 const report = []
 let runs = 0
 if (facts) {
   for (const s of facts.schools) {
     for (const topic of SW.TOPICS) {
-      for (const band of [null, 'tk', 'lower', 'middle', 'upper']) {
+      for (const band of [null, ...BANDS]) {
         const { score } = M.scoreTopic(topic, s, facts, band)
         if (score !== null && !(score >= 0 && score <= 1)) fail(`${s.slug} scores ${score} on ${topic}`)
       }
@@ -589,6 +611,11 @@ if (facts) {
     for (const s of facts.schools) {
       for (const slug of checkResult(facts, targetedInput(s, mode), `${mode}, answers for ${s.slug}`)) reached.add(slug)
     }
+    // The age answer that only old links hold goes through the same tests.
+    for (let i = 0; i < 300; i++) {
+      const input = randomInput(rnd, mode)
+      checkResult(facts, { ...input, answers: { ...input.answers, grade: 'lower' } }, `${mode} old-link run ${i}`)
+    }
     const never = facts.schools.filter((s) => !reached.has(s.slug))
     if (never.length) fail(`${mode} never lists in a top ${SW.TOP_ROWS}: ${never.map((s) => s.slug).join(', ')}`)
   }
@@ -602,6 +629,8 @@ if (facts) {
   }
 
   newRules()
+  ageRules()
+  keptAnswers()
 
   // A new school needs no change to the wizard: facts alone must put it on a list.
   const invented = {
@@ -756,6 +785,94 @@ function newRules() {
   report.push(`\nThe NC admit rates are pulled toward the average by ${NC_PRIOR} applicants; the best fit to today's counts is ${bestPrior(counts, nc.averages)}.`)
 }
 
+/* ------------------------------------------------- the rules of `wizardreview` -- */
+
+/** Kindergarten and grades 1 to 5 are two answers, each with its own price, care and wording. */
+function ageRules() {
+  const limits = SW.QUESTIONS.find((q) => q.id === 'budget').values.filter((v) => v !== 'any')
+  const on = (answers) => M.matchSchools(facts, { mode: 'quick', answers: { college: 'very', ...answers }, order: [] })
+  const noteIn = (r, slug) => r.lists.find((l) => l.id === 'overall')?.rows.find((x) => x.school.slug === slug)?.note ?? null
+
+  for (const budget of limits) {
+    const limit = Number(budget)
+    for (const grade of ['k', 'g1to5']) {
+      const r = on({ grade, budget })
+      for (const s of r.fits) {
+        const price = grade === 'k' ? (s.price.k ?? s.price.lower) : s.price.lower
+        const note = noteIn(r, s.slug)
+        if (price > limit && !['halfDayFits', 'parishPrice'].includes(note?.code)) {
+          fail(`${s.slug} fits a $${budget} limit for ${grade}, and its price there is $${price}`)
+        }
+        const warns = note?.code === 'grade1Over'
+        const shouldWarn = grade === 'k' && s.price.k != null && s.price.k <= limit && s.price.lower > limit
+        if (warns !== shouldWarn) fail(`${s.slug}: a ${grade} match at $${budget} ${warns ? 'warns' : 'does not warn'} that grade 1 costs more than the limit`)
+      }
+    }
+  }
+
+  // Links shared before kindergarten was its own answer.
+  if (SW.valuesOf(GRADE).includes('lower')) fail('the old "lower" age answer is offered as a tile')
+  const old = U.decodeStart('#v=1&mode=quick&at=results&grade=lower&budget=25000&college=very')
+  if (old.answers?.grade !== 'lower') fail('"grade=lower" in an old link is dropped')
+  // The schools whose kindergarten price fits $25,000 and whose Lower School price does not.
+  const between = facts.schools.filter((s) => s.price.k != null && s.price.k <= 25000 && s.price.lower > 25000)
+  if (!between.length) fail('no kindergarten price crosses $25,000 now, so the old-link rule is untested: pick another limit')
+  const was = on({ grade: 'lower', budget: '25000' })
+  for (const s of between) {
+    if (noteIn(was, s.slug)?.code !== 'kindergartenFits') fail(`${s.slug} no longer stays in, with its kindergarten note, on an old "grade=lower" link at $25,000`)
+  }
+
+  // Counts that only matter later say so.
+  for (const s of facts.schools) {
+    for (const band of [null, ...BANDS]) {
+      const age = band ?? 'no age'
+      const [clubs] = M.scoreTopic('clubs', s, facts, band).facts
+      if (clubs && clubs.later !== (s.clubsUpperOnly && band !== null && band !== 'upper')) fail(`${s.slug}: its club count is ${clubs.later ? '' : 'not '}marked as later for ${age}`)
+      const [sports] = M.scoreTopic('sportsChoice', s, facts, band).facts
+      if (sports && sports.later !== ['tk', 'k', 'g1to5', 'lower'].includes(band)) fail(`${s.slug}: its sports count is ${sports.later ? '' : 'not '}marked as later for ${age}`)
+    }
+  }
+
+  // Care: never more than full coverage, and no limit named that the age group never meets.
+  const lastGrade = { tk: -1, k: 0, g1to5: 5, lower: 5, middle: 8, upper: 12 }
+  for (const s of facts.schools) {
+    for (const band of BANDS) {
+      const division = M.divisionOf(band)
+      const care = s.care[division]
+      if (care === null || care === 'none') continue
+      const { score, facts: [fact] } = M.scoreTopic('aftercare', s, facts, band)
+      if (fact.through !== null && fact.through >= lastGrade[band]) fail(`${s.slug}: after-school care for ${band} is limited to grade ${fact.through}, and that is the whole age group`)
+      const whole = { ...s, care: { ...s.care, [division]: { ...care, through: null, then: null } } }
+      const full = M.scoreTopic('aftercare', whole, facts, band).score
+      if (score > full) fail(`${s.slug}: after-school care scores ${score} for ${band}, more than full coverage (${full})`)
+      if (care.through !== null && care.through >= lastGrade[band] && score !== full) fail(`${s.slug}: after-school care covers all of ${band} and scores ${score}, not ${full}`)
+    }
+  }
+}
+
+/** Going back to an answered question and on again must not lose the answer. */
+function keptAnswers() {
+  for (const mode of ['quick', 'thorough']) {
+    const asked = SW.questionsFor(mode)
+    let state = U.startRun(mode)
+    for (const q of asked) state = U.answerQuestion(state, q.id, SW.valuesOf(q)[0])
+    const order = M.ratedTopics(state).map((t) => t.id)
+    state = { ...state, order }
+    asked.forEach((q, i) => {
+      const here = U.goTo(state, i)
+      const next = U.decodeStart(U.encodeStart(U.goTo(here, U.stepIndex(here) + 1)))
+      if (!same(next.answers, state.answers) || !same(next.order, order) || next.skipped.length) fail(`${mode}: Next on "${q.id}" loses an answer`)
+      if (q.kind === 'rank') return
+      const cleared = U.clearAnswer(here, q.id)
+      const { [q.id]: gone, ...rest } = state.answers
+      if (!gone || !same(cleared.answers, rest)) fail(`${mode}: Clear on "${q.id}" does not take back exactly that answer`)
+      if (cleared.at !== 'question' || cleared.question !== q.id) fail(`${mode}: Clear on "${q.id}" moves to another step`)
+      if (cleared.skipped.length) fail(`${mode}: Clear on "${q.id}" marks a question as skipped`)
+      if (!same(cleared.order, order.filter((t) => t !== q.id))) fail(`${mode}: Clear on "${q.id}" leaves the wrong order`)
+    })
+  }
+}
+
 /* ----------------------------------------------------------- broken links -- */
 
 for (const hash of [
@@ -792,7 +909,7 @@ if (facts) {
     if (s.price.k == null || s.price.lower == null) continue
     for (const l of limits) {
       if (s.price.k <= l && s.price.lower > l) {
-        crossings.push(`  ${s.slug}: kindergarten $${s.price.k.toLocaleString('en-US')} is under $${l.toLocaleString('en-US')} and Lower School $${s.price.lower.toLocaleString('en-US')} is over (kept in, with a note)`)
+        crossings.push(`  ${s.slug}: kindergarten $${s.price.k.toLocaleString('en-US')} is under $${l.toLocaleString('en-US')} and Lower School $${s.price.lower.toLocaleString('en-US')} is over (in for kindergarten, with a note; left out for grades 1 to 5)`)
       }
     }
   }

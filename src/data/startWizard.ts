@@ -68,6 +68,8 @@ export type ChoiceQuestion = {
   kind: 'choice'
   must: boolean
   values: readonly string[]
+  /** Answers a shared link may still hold, which no tile offers. They keep working. */
+  old?: readonly string[]
 }
 export type RatingQuestion = { id: TopicId; cat: CategoryId; quick: boolean; kind: 'rating'; scale: ScaleId }
 export type RankQuestion = { id: 'rank'; cat: CategoryId; quick: boolean; kind: 'rank' }
@@ -75,7 +77,7 @@ export type Question = ChoiceQuestion | RatingQuestion | RankQuestion
 
 /** The 22 questions, in order. Thorough asks all of them; Quick asks the 11 marked `quick`. */
 export const QUESTIONS: readonly Question[] = [
-  { id: 'grade', cat: 'basics', quick: true, kind: 'choice', must: true, values: ['tk', 'lower', 'middle', 'upper'] },
+  { id: 'grade', cat: 'basics', quick: true, kind: 'choice', must: true, values: ['tk', 'k', 'g1to5', 'middle', 'upper'], old: ['lower'] },
   { id: 'faith', cat: 'basics', quick: true, kind: 'choice', must: true, values: ['faith', 'secular', 'any'] },
   { id: 'budget', cat: 'basics', quick: true, kind: 'choice', must: true, values: ['20000', '25000', '30000', 'any'] },
   { id: 'area', cat: 'basics', quick: true, kind: 'choice', must: false, values: ['south', 'central', 'north', 'west', 'any'] },
@@ -106,7 +108,7 @@ export function questionsFor(mode: Mode): readonly Question[] {
   return mode === 'thorough' ? QUESTIONS : QUESTIONS.filter((q) => q.quick)
 }
 
-/** Every answer a question accepts, as it is written in the URL. */
+/** Every answer a question offers, as it is written in the URL. Never its `old` ones. */
 export function valuesOf(q: Question): readonly string[] {
   if (q.kind === 'choice') return q.values
   if (q.kind === 'rating') return SCALES[q.scale].map((s) => s.value)

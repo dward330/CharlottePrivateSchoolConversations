@@ -17,8 +17,9 @@
 //   feesIn    the listed price is tuition plus the school's required fees
 //   busFrom   a bus on the fee list of a school with no Transportation research yet
 //
-// Ages follow the first question: `lower` is kindergarten to grade 5, `middle` is
-// grades 6 to 8, `upper` is grades 9 to 12.
+// Ages follow the first question, by division: `lower` is kindergarten to grade 5 (its
+// kindergarten and grades 1 to 5 answers both read it), `middle` is grades 6 to 8, `upper`
+// is grades 9 to 12.
 
 export type Care = string | { until: string; through: number; then?: string } | 'none' | null
 

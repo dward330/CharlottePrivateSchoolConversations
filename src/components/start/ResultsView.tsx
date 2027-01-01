@@ -1,11 +1,12 @@
-import { Fragment, useEffect, useMemo, useRef, type KeyboardEvent, type RefObject } from 'react'
+import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent, type RefObject } from 'react'
 import { TOPIC_COMPARE, TOP_ROWS, questionsFor, type TopicId } from '../../data/startWizard.ts'
 import { isRtl } from '../../lib/format.ts'
 import { brandOf, comparableTopics, compareSchoolsFor } from '../../lib/manifest.ts'
 import { toCompare, toSchool } from '../../lib/router.ts'
 import type { SchoolFacts, WizardFacts } from '../../lib/startFacts.ts'
-import { courseLevel, matchSchools, type ListId, type ResultList } from '../../lib/startMatch.ts'
+import { bandOf, courseLevel, matchSchools, type Band, type ListId, type ResultList } from '../../lib/startMatch.ts'
 import type { RunState } from '../../lib/startUrl.ts'
+import { useScrollEdges } from '../../lib/useScrollEdges.ts'
 import { saidText } from './answers.ts'
 import { Icon } from './icons.tsx'
 import { SchoolRow } from './SchoolRow.tsx'
@@ -25,7 +26,7 @@ type Props = {
 
 /** The research area a list opens on Compare. Its course rows are Upper School ones, so a
  *  list of younger children's courses opens nothing. */
-function compareTopic(id: ListId, grade: string | undefined): string | null {
+function compareTopic(id: ListId, grade: Band | null): string | null {
   if (id === 'courses' && courseLevel(grade) !== 'upper') return null
   if (id === 'overall') return 'college-support'
   if (id === 'tuition') return 'financial-aid-tuition'
@@ -35,7 +36,7 @@ function compareTopic(id: ListId, grade: string | undefined): string | null {
 
 /** A Compare link for a list's first TOP_ROWS, open or not, and how many of them it opens:
  *  Compare may not cover them all. Null when it covers fewer than two. */
-function compareLink(list: ResultList, grade: string | undefined): { href: string; n: number } | null {
+function compareLink(list: ResultList, grade: Band | null): { href: string; n: number } | null {
   const topic = compareTopic(list.id, grade)
   if (!topic || !comparableTopics.some((t) => t.slug === topic)) return null
   const allowed = new Set(compareSchoolsFor(topic).map((s) => s.slug))
@@ -49,7 +50,26 @@ export function ResultsView({ words, facts, state, headingRef, onList, onMore, o
   const results = useMemo(() => matchSchools(facts, state), [facts, state])
   const { lists } = results
   const open = lists.find((l) => l.id === state.list) ?? lists[0]
+  const page = useRef<HTMLDivElement>(null)
   const tabs = useRef<HTMLDivElement>(null)
+  // On a phone the answers are folded, so the schools start higher up. Wider pages always show them.
+  const [showSaid, setShowSaid] = useState(false)
+
+  // On a phone the tabs are one row that scrolls sideways. Fade the side where tabs are hidden.
+  useScrollEdges(page)
+  // Keep the open tab in view. Only the row itself moves: scrollIntoView could move the page.
+  const openId = open?.id
+  useLayoutEffect(() => {
+    const row = tabs.current
+    const tab = row?.querySelector('[aria-selected="true"]')
+    if (!row || !tab) return
+    // Clear of the faded edge as well. The browser stops at either end of the row.
+    const fade = 32
+    const outer = row.getBoundingClientRect()
+    const inner = tab.getBoundingClientRect()
+    if (inner.left < outer.left + fade) row.scrollLeft += inner.left - outer.left - fade
+    else if (inner.right > outer.right - fade) row.scrollLeft += inner.right - outer.right + fade
+  }, [openId, words])
 
   const asked = questionsFor(state.mode)
   const said = asked.flatMap((q) => {
@@ -75,11 +95,11 @@ export function ResultsView({ words, facts, state, headingRef, onList, onMore, o
     if (to === undefined) return
     e.preventDefault()
     show(lists[to])
-    tabs.current?.querySelectorAll<HTMLButtonElement>('[role="tab"]')[to]?.focus()
+    tabs.current?.querySelectorAll<HTMLButtonElement>('[role="tab"]')[to]?.focus({ preventScroll: true })
   }
 
   return (
-    <div className="wz-res-wrap">
+    <div className="wz-res-wrap" ref={page}>
       <p className="eyebrow">{w('results.eyebrow')}</p>
       <h1 className="wz-h1" ref={headingRef} tabIndex={-1}>{w('results.title')}</h1>
       <p className="wz-lede">
@@ -91,9 +111,20 @@ export function ResultsView({ words, facts, state, headingRef, onList, onMore, o
         })}
       </p>
       {said.length > 0 && (
-        <ul className="wz-said" aria-label={w('results.answersAria')}>
-          {said.map((x) => <li key={x.id} className={`wz-c-${x.cat}`}>{x.text}</li>)}
-        </ul>
+        <>
+          <button
+            type="button"
+            className="wz-said-toggle"
+            aria-expanded={showSaid}
+            aria-controls="wz-said"
+            onClick={() => setShowSaid(!showSaid)}
+          >
+            {w('results.answersAria')}<Icon name="unfold" />
+          </button>
+          <ul className={showSaid ? 'wz-said is-open' : 'wz-said'} id="wz-said" aria-label={w('results.answersAria')}>
+            {said.map((x) => <li key={x.id} className={`wz-c-${x.cat}`}>{x.text}</li>)}
+          </ul>
+        </>
       )}
       <div className="wz-actions">
         <button type="button" className="wz-btn" onClick={onChange}>{w('results.change')}</button>
@@ -200,7 +231,8 @@ function OpenList({ words, facts, list, state, ordered, onMore }: {
   onMore: (more: boolean) => void
 }) {
   const { w } = words
-  const { grade, area } = state.answers
+  const { area } = state.answers
+  const grade = bandOf(state.answers)
   const { id, rows, missing } = list
   const extra = rows.length - TOP_ROWS
   const link = compareLink(list, grade)

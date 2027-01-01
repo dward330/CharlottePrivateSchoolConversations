@@ -1346,6 +1346,9 @@
     "startOver": "Rekòmanse",
     "back": "Retounen",
     "skip": "Sote kesyon sa a",
+    "next": "Kontinye",
+    "clearAnswer": "Efase repons mwen an",
+    "savedAnswer": "Repons ou ki anrejistre a: {{answer}}. Chwazi youn anba a pou chanje l, oswa peze “Kontinye” pou kenbe l.",
     "seeResults": "Wè rezilta mwen yo",
     "mustHave": "Kondisyon obligatwa",
     "category": {
@@ -1361,13 +1364,16 @@
         "help": "Nou montre sèlman lekòl ki gen klas pitit ou a.",
         "opt": {
           "tk": "4 an oswa pi piti",
+          "k": "5 an",
+          "g1to5": "6 a 10 an",
           "lower": "5 a 10 an",
           "middle": "11 a 13 an",
           "upper": "14 a 18 an"
         },
         "sub": {
           "tk": "Pre-K, TK oswa JK",
-          "lower": "Kindergarten rive nan klas 5",
+          "k": "Kindergarten",
+          "g1to5": "Klas 1 rive nan klas 5",
           "middle": "Klas 6 rive nan klas 8",
           "upper": "Klas 9 rive nan klas 12"
         }
@@ -1396,7 +1402,7 @@
       },
       "area": {
         "title": "Ki pati nan zòn Charlotte ki pi bon pou fanmi w?",
-        "help": "Lekòl ki nan zòn ou a monte nan lis la. Lekòl ki lòt kote yo toujou parèt.",
+        "help": "Lekòl ki nan zòn ou a monte nan lis la, men kote lekòl la ye se yon sèl pati nan sa nou konsidere. Lekòl ki toupre epi ki ranpli kondisyon obligatwa ou yo gen pwòp lis pa yo tou: “Toupre lakay”.",
         "opt": {
           "south": "South Charlotte oswa Matthews",
           "central": "Uptown oswa East Charlotte",
@@ -1656,6 +1662,8 @@
         "compareTop": "Konpare frè eskolè nan premye {{top}} lekòl yo",
         "how": {
           "tk": "An lòd dapre frè eskolè jounen konplè lekòl la bay pou ane anvan kindergarten an, anvan nenpòt èd finansye. Gen lekòl ki ofri yon demi-jounen tou, pou mwens kòb.",
+          "k": "An lòd dapre frè eskolè lekòl la bay pou kindergarten, anvan nenpòt èd finansye. Klas ki vin apre yo souvan koute plis.",
+          "g1to5": "An lòd dapre frè eskolè lekòl la bay pou Lower School, anvan nenpòt èd finansye. Gen lekòl ki mande plis kòb nan klas 5.",
           "lower": "An lòd dapre frè eskolè lekòl la bay pou dènye klas Lower School la, anvan nenpòt èd finansye. Klas pou timoun ki pi piti yo souvan koute mwens. Gen lekòl ki mande plis kòb apati klas 5.",
           "middle": "An lòd dapre frè eskolè lekòl la bay pou Middle School, anvan nenpòt èd finansye.",
           "upper": "An lòd dapre frè eskolè lekòl la bay pou Upper School, anvan nenpòt èd finansye.",
@@ -1717,6 +1725,7 @@
     "noTie": "Pa gen lyen ak yon relijyon",
     "price": {
       "tk": "Frè eskolè anvan kindergarten: {{amount}} pa ane",
+      "k": "Frè eskolè kindergarten: {{amount}} pa ane",
       "lower": "Frè eskolè Lower School: {{amount}} pa ane",
       "middle": "Frè eskolè Middle School: {{amount}} pa ane",
       "upper": "Frè eskolè Upper School: {{amount}} pa ane",
@@ -1728,6 +1737,7 @@
       "parishPrice": "Fanmi nan parwas Katolik k ap patisipe yo peye {{amount}} pa ane. Lòt fanmi yo peye plis pase limit {{limit}} ou a.",
       "parishLower": "Fanmi nan parwas Katolik k ap patisipe yo peye {{amount}} pa ane.",
       "halfDayFits": "Pwogram demi-jounen pou timoun ki twò piti pou kindergarten kòmanse a {{amount}} pa ane. Jounen konplè a koute plis pase limit {{limit}} ou a.",
+      "grade1Over": "Apati klas 1, frè eskolè a se {{amount}} pa ane. Sa depase limit {{limit}} ou a.",
       "grade5Over": "Klas 5 koute {{amount}} pa ane. Sa depase limit {{limit}} ou a.",
       "lowerPriceForTk": "Nou pa gen pri pou ane anvan kindergarten an, kidonk sa a se pri Lower School la."
     },
@@ -1800,12 +1810,16 @@
       "p4_other": "Gen {{num}} atlèt ki te pran angajman ak pwogram Power 4",
       "sports_one": "Ofri {{num}} espò",
       "sports_other": "Ofri {{num}} espò diferan",
+      "sportsLater_one": "Lè timoun nan gen laj pou l nan yon ekip: {{num}} espò",
+      "sportsLater_other": "Lè timoun nan gen laj pou l nan yon ekip: {{num}} espò diferan",
       "arts_one": "Anseye {{num}} kalite atizay, mizik oswa teyat",
       "arts_other": "Anseye {{num}} kalite atizay, mizik ak teyat",
       "clubs_one": "Gen {{num}} klib sou lis li",
       "clubs_other": "Gen {{num}} klib sou lis li",
       "clubsUpper_one": "Gen {{num}} klib Upper School sou lis li",
       "clubsUpper_other": "Gen {{num}} klib Upper School sou lis li",
+      "clubsLater_one": "Pita: {{num}} klib Upper School",
+      "clubsLater_other": "Pita: {{num}} klib Upper School",
       "countries_one": "Fè vwayaj nan {{num}} peyi",
       "countries_other": "Fè vwayaj nan {{num}} peyi",
       "support_one": "Gen {{num}} sèvis sipò san okenn frè anplis mansyone",
