@@ -280,3 +280,20 @@ The plan's open question — whether `--origin` runs should become a routine pos
 19/20 rate. Note also that `--origin` measures **whatever is deployed**; these live numbers
 describe Pages build `0d96d408`, which predates PRs #200–#203 (translation-only, no layout
 effect).
+## Follow-up, 2027-01-01: the boundary came back, so the width gap was removed
+
+The 6px gap fixed the page by moving it off one wrap boundary. Charlotte Catholic's list of
+areas then grew, and the same flip returned at three rows to two: 0.37 CLS on 18 of 24 loads.
+The chips now wait for Barlow in `Barlow Chip Fallback` (`src/index.css`), a local bold face
+scaled to 91.5% so each row is as wide as it will be in Barlow.
+
+- **Scoped to the chip row.** The body face is untouched, because matching it moved four other
+  pages onto a boundary when this plan tried it.
+- **Latin letters only** (`unicode-range`). Arial also holds Arabic letters, so without the
+  limit the Farsi and Arabic chips would have changed face for good.
+- **Measured with the webfont held back 1.5 seconds**, which makes the swap happen on every
+  load: 14 schools at 1280, 1440, 1024 and 390px in English, and four schools in the other nine
+  languages. Before, 14 of 92 pages changed header height (worst CLS 0.413). After, 0 of 92
+  (worst 0.021). `check:vitals` on Charlotte Catholic went from 18 of 24 loads over 0.1 to 0.
+- **The finished page is unchanged:** every chip's settled width and every header height match.
+- Android has neither local face, so it keeps the system fallback as before.
