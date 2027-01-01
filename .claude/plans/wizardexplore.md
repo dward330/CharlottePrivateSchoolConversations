@@ -177,3 +177,15 @@ Interface text only: no overlay work.
 
 **Pass 2** (the pass-1 fixes, `3b99d70b..3c305857`): 0 found, in Chrome, Firefox and WebKit. Passes 3 and 4 were skipped
 under their rule: nothing was fixed or changed after pass 2. Nothing is open, and nothing was fixed without a re-review.
+
+### Phase 2, 2027-01-01
+
+`wizard.results.explore` is translated in the nine other catalogs. No component or CSS changed, so nothing was
+re-captured.
+
+- bn, te, fa, hi and ar say "learn about" or "get to know" this school, not "explore": for one school, their word for
+  "explore" can read as a physical visit or a search.
+- Checked in all nine languages at six widths from 320 to 1200px: nothing is cut off, and a click on the arrow opens the
+  school. Telugu takes two lines beside the facts. At 390px the line sits beside the match in ht and fa, and under it
+  in the other seven.
+- No speaker of these languages has reviewed the new string.
