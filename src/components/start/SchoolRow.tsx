@@ -3,6 +3,7 @@ import type { Row } from '../../lib/startMatch.ts'
 import { toSchool } from '../../lib/router.ts'
 import { money } from '../../lib/format.ts'
 import { SchoolBadge } from '../SchoolBadge.tsx'
+import { Icon } from './icons.tsx'
 import type { StartWords } from './words.ts'
 
 type Props = {
@@ -42,14 +43,19 @@ export function SchoolRow({ words, row, place, priceLeads }: Props) {
           </ul>
         )}
       </div>
-      {fit && (
-        <div className="wz-fit">
-          <span className="wz-fit-word">{w(`fit.${fit.word}`)}</span>
-          <span className="wz-fit-segs" aria-hidden="true">
-            {[1, 2, 3, 4, 5].map((n) => <i key={n} className={n <= fit.bars ? 'is-full' : undefined} />)}
-          </span>
-        </div>
-      )}
+      <div className="wz-res-side">
+        {fit && (
+          <div className="wz-fit">
+            <span className="wz-fit-word">{w(`fit.${fit.word}`)}</span>
+            <span className="wz-fit-segs" aria-hidden="true">
+              {[1, 2, 3, 4, 5].map((n) => <i key={n} className={n <= fit.bars ? 'is-full' : undefined} />)}
+            </span>
+          </div>
+        )}
+        {/* The name above is the row's one link, stretched over the whole row in CSS. This is
+            what a parent sees of it, so a screen reader, which reads the name, skips it. */}
+        <span className="wz-res-go" aria-hidden="true">{w('results.explore')}<Icon name="arrow" /></span>
+      </div>
     </li>
   )
 }
