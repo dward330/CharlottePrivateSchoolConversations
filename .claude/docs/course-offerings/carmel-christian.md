@@ -123,7 +123,7 @@ depends on assessment data, grades, the level of the current course and a teache
 
 - **Art I** — composition and drawing; graphite, colored pencil, pastels, watercolor, acrylic, printmaking and digital art; sketchbook work outside class.
 - **Art II** — more media and processes; weekly sketchbooks, artist statements, critiques and art history. Prerequisite: Art I and portfolio approval.
-- **Honors Art III** — drawing, artist statements, art competitions and planning an art show; prepares for AP Art & Design. Summer assignment. Prerequisite: Art II.
+- **Honors Art III** — observational and creative drawing, focused journal work, artist statements, art competitions and planning an art show; prepares for AP Art & Design. Summer assignment. Prerequisite: Art II.
 - **Honors Art IV** — advanced work toward a portfolio for college art programs. Prerequisite: Honors Art III.
 - **Arts Appreciation: Wired for Wonder** — experiencing music, art, theater, dance, film and worship, with the background to appreciate them.
 - **AP 2-D Art & Design** — a College Board portfolio: 15 digital images of a sustained investigation with a written statement, and 5 finished works. Prerequisites: Art I, Art II and Honors Art III, and/or teacher approval.
@@ -131,7 +131,7 @@ depends on assessment data, grades, the level of the current course and a teache
 - **Ignite Praise Band** — leads worship for classmates; guitar, bass, drums, keyboard and lead vocals, with onstage technology. Audition required.
 - **Theatrical Studies** — theater history, acting techniques, writing and adapting plays, design and production.
 - **Honors Acting Studio** — prepares advanced actors for college programs and professional work; chapel sketches, main stage productions, competitions and festivals. Audition required. Prerequisite: Theatrical Studies.
-- **Digital Photography I** — using a DSLR camera well and building a portfolio. Students need a Canon mirrorless or Canon DSLR camera.
+- **Digital Photography I** — using a DSLR camera well and building a portfolio. Students must have access to a Canon mirrorless or Canon DSLR camera (no point-and-shoot cameras).
 - **Yearbook** — writing, photojournalism and page design for a book covering all three divisions. Application required.
 
 **Electives (pp. 17–18, 21–22)**
@@ -144,7 +144,7 @@ depends on assessment data, grades, the level of the current course and a teache
 - **Public Speaking and Debate** — presentations of many kinds, interview practice, logical argument and research-based debates.
 - **Computer Science & AI** — an introduction to programming, algorithms, data, the Internet, cybersecurity, digital ethics and how AI models work.
 - **World Missions: History, Culture, and Future Impact** — the history and practice of Christian missions; cross-cultural work, ethics and talks from current missionaries.
-- **Honors Christian Thought** — for students who want to go beyond their core Bible class, which it does not replace; tools and topics for studying Scripture and Christian life.
+- **Honors Christian Thought** — for students who want to go beyond their core Bible class, which it does not replace; tools, techniques and topics for studying Scripture and a wider range of questions about Christian faith and life.
 
 **Dual enrollment (p. 22)** — juniors and seniors who qualify can take college-level courses through
 Grand Canyon University and Liberty University. Areas include digital art, business, Christian studies,
