@@ -1,4 +1,4 @@
-var e=`providence-day`,t=`sports`,n=67,r=[{subtopic:`Awards and Honors`,source_file:`PD - Sports - Awards and Honors.pdf`,preview:`PROVIDENCE DAY SCHOOL CHARGERS — ATHLETICS RESEARCH DOSSIER Charlotte, NC Individual Awards & Honors New Topic — Player and coach honors beyond team championships Covers Gatorade Players of the Year, NC Mr. Football, McDonald's All-Americans, MaxPreps All-Americans, CISAA/NCISAA All-State, and the annual PD ESPYs.…`,text:`PROVIDENCE DAY SCHOOL CHARGERS — ATHLETICS RESEARCH DOSSIER Charlotte, NC
+var e=`providence-day`,t=`sports`,n=68,r=[{subtopic:`Awards and Honors`,source_file:`PD - Sports - Awards and Honors.pdf`,preview:`PROVIDENCE DAY SCHOOL CHARGERS — ATHLETICS RESEARCH DOSSIER Charlotte, NC Individual Awards & Honors New Topic — Player and coach honors beyond team championships Covers Gatorade Players of the Year, NC Mr. Football, McDonald's All-Americans, MaxPreps All-Americans, CISAA/NCISAA All-State, and the annual PD ESPYs.…`,text:`PROVIDENCE DAY SCHOOL CHARGERS — ATHLETICS RESEARCH DOSSIER Charlotte, NC
 Individual Awards & Honors
 New Topic — Player and coach honors beyond team championships
 Covers Gatorade Players of the Year, NC Mr. Football, McDonald's All-Americans, MaxPreps All-Americans,
@@ -1388,43 +1388,57 @@ After correction 3 the per-class D1 split is 14 / 12 / 13 and the class sizes 26
 school's list, **16** recommended · \`seniors-committed\` = **10** (unchanged; see the Class of
 2027 file).
 
----`},{subtopic:`College Commitments Class of 2027`,source_file:`Providence Day - Sports - College Commitments Class of 2027.md`,preview:`# Providence Day — Sports — College Commitments, Class of 2027 (current seniors)`,text:`# Providence Day — Sports — College Commitments, Class of 2027 (current seniors)`},{subtopic:`Sources`,source_file:null,preview:`- NC Football News — 2027 North Carolina commitment tracker (last updated 2026-11-03): https://ncfootballnews.com/2027-north-carolina-high-school-football-college-commits/ - 247Sports — 2027 North Carolina football rankings (68 players, single page; eight Providence Day players, each with the committed college shown):…`,text:`- NC Football News — 2027 North Carolina commitment tracker (last updated 2026-11-03):
- https://ncfootballnews.com/2027-north-carolina-high-school-football-college-commits/
-- 247Sports — 2027 North Carolina football rankings (68 players, single page; eight
- Providence Day players, each with the committed college shown):
- https://247sports.com/season/2027-football/recruitrankings/?InstitutionGroup=HighSchool&State=NC
-- The card's existing recruiting prose cites NC Football News' 2027 consensus rankings:
- https://ncfootballnews.com/north-carolina-2027-football-recruiting-consensus-rankings-may-2026-update/`},{subtopic:`Football — 9 public verbals (6 Power 4, 3 other Division I)`,source_file:null,preview:`| Athlete | Pos | College | Conf. | Level | Verbal date | Confirmed by | |---|---|---|---|---|---|---| | Robert Geathers III | SAF | Florida | SEC | P4 | 6/18/2026 | NCFN tracker; 247 (rating 88, NC No. 24) | | Griff Galloway | DL | Kentucky | SEC | P4 | 5/22/2026 | NCFN; 247 (88, NC No. 19) | | Brennan Drummond | SAF…`,text:`| Athlete | Pos | College | Conf. | Level | Verbal date | Confirmed by |
+---`},{subtopic:`College Commitments Class of 2027`,source_file:`Providence Day - Sports - College Commitments Class of 2027.md`,preview:`# Providence Day — Sports — College Commitments, Class of 2027 (current seniors)`,text:`# Providence Day — Sports — College Commitments, Class of 2027 (current seniors)`},{subtopic:"Sweep record (2027-01-02, `/athlete-commits --all`)",source_file:null,preview:`Read: pdschargers.com and the Providence Day news board; the athletics Instagram account and its team accounts back to 2026-08-01 (girls soccer, tennis and boys golf have no post since then; the wrestling account starts on 2026-12-04); and MaxPreps 2026-27 rosters (seniors: football 20, volleyball 5, boys soccer 13,…`,text:`Read: pdschargers.com and the Providence Day news board; the athletics Instagram account and its team accounts back to 2026-08-01 (girls soccer, tennis and boys golf have no post since then; the wrestling account starts on 2026-12-04); and MaxPreps 2026-27 rosters (seniors: football 20, volleyball 5, boys soccer 13, girls tennis 4, field hockey 7, boys basketball 5, girls basketball 1).
+Statewide lists: HighSchoolOT's trackers (no Class of 2027 entry), NC Football News, 247Sports football and basketball, LaxNumbers, Team 91 Charlotte, Prep Baseball Report, PrepVolleyball, TopDrawerSoccer, Charlotte Soccer Academy, TennisRecruiting, Junior Golf Scoreboard, MileSplit, MAX Field Hockey, and the Charlotte Observer's swimming preview (2026-11-03), signing list (2026-11-11) and eight All-Observer fall teams (December 2026). Also read in full on 2027-01-02: the Observer's football signing list (2026-12-02, https://sports.yahoo.com/college-football/articles/where-charlotte-area-football-players-100000248.html), Perfect Game's North Carolina commitments for 2027 (https://www.perfectgame.org/College/CollegeCommitments.aspx), LaxNumbers' whole 2027 lists, men and women (https://www.laxnumbers.com/recruits.php), Charlotte Style's commitments page and the Track & XC Portal commitment list (https://trackxcportal.com/commitments). The school's own team pages (pdschargers.com) print class years for the fall and winter teams. MileSplit's team roster (https://nc.milesplit.com/teams/7271/roster) gives the class year for track and cross country (39 in the Class of 2027). 106 roster names without a known commitment were then searched one at a time, because a search for several names at once misses real commitments. A search that finds nothing is not proof that there is none.
+Every name below was checked as a senior: a junior on the 2025-26 roster, a senior on the 2026-27 roster, or named
+in the school's own senior signing post. Posts from before 2026-08-01 were not used.
+**None found:** volleyball, soccer, field hockey, tennis, golf, cross country, track, wrestling, boys lacrosse, cheer and dance.
+**Unchecked:** the softball Instagram account (private) and a boys golf roster, which was not found. Spring 2027 rosters are not up, so spring teams were checked from the 2025-26 ones.`},{subtopic:`Confirmed — 20 public commitments`,source_file:null,preview:`| Athlete | Sport | College | Conf. | Level | Status | Confirmed by | |---|---|---|---|---|---|---| | Robert (Tre) Geathers III | Football | Florida | SEC | P4 | Signed 2026-12 | School post [1]; NC Football News [3] | | Griff Galloway | Football | Kentucky | SEC | P4 | Signed 2026-12 | School post [1]; NC Football…`,text:`| Athlete | Sport | College | Conf. | Level | Status | Confirmed by |
 |---|---|---|---|---|---|---|
-| Robert Geathers III | SAF | Florida | SEC | **P4** | 6/18/2026 | NCFN tracker; 247 (rating 88, NC No. 24) |
-| Griff Galloway | DL | Kentucky | SEC | **P4** | 5/22/2026 | NCFN; 247 (88, NC No. 19) |
-| Brennan Drummond | SAF | Nebraska | Big Ten | **P4** | 6/21/2026 | NCFN; 247 (87, NC No. 30) |
-| Caleb Cooper | SAF / ATH | Penn State | Big Ten | **P4** | 6/8/2026 | NCFN; 247 (87, NC No. 31) |
-| Moses Poku-Kankam | SAF | Rutgers | Big Ten | **P4** | 4/28/2026 | NCFN; 247 (86, NC No. 47) |
-| Steele Fletcher | WR | Wake Forest | ACC | **P4** | 2/12/2026 | NCFN; 247 (85, NC No. 50) |
-| Ethan Dempsey | WR | Charlotte | American | D1 | 6/26/2026 | NCFN; 247 (86, NC No. 49) |
-| Cooper Hodson | IOL | Delaware | CAA | D1 | 6/22/2026 | NCFN; 247 (83, NC No. 58) |
-| Justin Abanquah | ILB | Elon | CAA | D1 | 6/23/2026 | NCFN; Prism News "Elon adds Charlotte-area standouts to 2027 recruiting class" https://www.prismnews.com/sports/fcs-football/elon-adds-charlotte-area-standouts-to-2027-recruiting-class |
+| Robert (Tre) Geathers III | Football | Florida | SEC | P4 | Signed 2026-12 | School post [1]; NC Football News [3] |
+| Griff Galloway | Football | Kentucky | SEC | P4 | Signed 2026-12 | School post [1]; NC Football News [3] |
+| Brennan Drummond | Football | North Carolina | ACC | P4 | Signed 2026-12 | School post [1]; NC Football News [3]; 247Sports |
+| Caleb Cooper | Football | Penn State | Big Ten | P4 | Signed 2026-12 | School post [1]; NC Football News [3] |
+| Moses Poku-Kankam | Football | Rutgers | Big Ten | P4 | Signed 2026-12 | School post [1]; NC Football News [3] |
+| Steele Fletcher | Football | Wake Forest | ACC | P4 | Signed 2026-12 | School post [1]; NC Football News [3] |
+| Maddy Boland | Swimming | North Carolina | ACC | P4 | Signed 2026-11-11 | School post [2]; school Instagram [4]; SwimSwam [5] |
+| Maddie McDermott | Softball | Notre Dame | ACC | P4 | Signed 2026-11-11 | Notre Dame's signing release, which names Providence Day [13]. Junior on the 2025-26 roster |
+| Ethan Dempsey | Football | Charlotte | American | D1 | Signed 2026-12 | School post [1]; NC Football News [3] |
+| Cooper Hodson | Football | Delaware | CUSA | D1 | Signed 2026-12 | School post [1]; NC Football News [3]; All-Observer ("signed with Delaware") |
+| Justin Abanquah | Football | Elon | CAA | D1 | Signed 2026-12 | School post [1]; NC Football News [3] |
+| Max Cassell | Football | Western Carolina | Southern | D1 | Signed 2026-12 | School post [1]; NC Football News [3] |
+| Zeke Battier | Boys Basketball | Harvard | Ivy | D1 | Committed 2026-10 | Boys basketball account, co-authored, two posts ("Class of 2027") [6]; Phenom Hoops [7]; ESPN [8]. Senior on the 2026-27 roster |
+| Gabe Hardy | Swimming | Howard | NEC | D1 | Signed 2026-11-11 | School post [2]; school Instagram [4]; SwimSwam [14] |
+| Dean Hamid | Swimming | Davidson | Atlantic 10 | D1 | Signed 2026-11-11 | School post [2]; school Instagram [4]; swimming account ("'27") [9] |
+| Georgia Howard | Swimming | Dartmouth | Ivy | D1 | Verbal, July 2026 | SwimSwam ("rising senior at Providence Day School") [10]; the athlete's own commitment post on SwimCloud's Dartmouth list [11] |
+| Owen Shirey | Baseball | George Washington | Atlantic 10 | D1 | Verbal | Perfect Game, North Carolina commitments, 2027 [15]; Prep Baseball Report, George Washington commitments ("Providence Day, 2027") [16]. On the 2025-26 varsity roster |
+| Matthew Emery | Baseball | Tusculum | SAC | D2 | Committed 2026-12-31 | Baseball account ("Class of 2027") [12] |
+| Charlie Thompson | Girls Lacrosse | Christopher Newport | C2C | D3 | Verbal | LaxNumbers [17]; Charlotte Style, the club [18]. Senior on the 2026-27 field hockey roster |
+| Taylor Schiffern | Swimming | Sewanee | SAA | D3 | Signed 2026-11-11 | School post [2]; school Instagram [4] |
 
-\`rank247\` for the card: read each player's 247 page in a browser before typing a Composite
-rank; the figures above are the 247Sports-only state ranks from the rankings table.`},{subtopic:`Swimming — 1 confirmed, 2 leads`,source_file:null,preview:`| Athlete | College | Conf. | Level | Confirmed by | |---|---|---|---|---| | Maddy Boland (Sr., 50/100 free) | North Carolina | ACC | P4 | Charlotte Observer swimming preview 2026-11-03 ("UNC commit"); SwimSwam "UNC Adds Summer Juniors Qualifier and NAG Record Holder Maddy Boland For 2027"…`,text:`| Athlete | College | Conf. | Level | Confirmed by |
-|---|---|---|---|---|
-| Maddy Boland (Sr., 50/100 free) | North Carolina | ACC | **P4** | Charlotte Observer swimming preview 2026-11-03 ("UNC commit"); SwimSwam "UNC Adds Summer Juniors Qualifier and NAG Record Holder Maddy Boland For 2027" https://swimswam.com/unc-adds-summer-juniors-qualifier-and-nag-record-holder-maddy-boland-for-2027/ |
+**Changed since 2026-11-08.** Brennan Drummond was a verbal to Nebraska. The switch to North Carolina came on 2026-12-03, and the school's signing post says North Carolina. The Observer's December all-star list still printed Nebraska.
 
-Leads: **Georgia Howard** → Dartmouth (Ivy, D1) — SwimSwam only ("rising senior at
-Providence Day", https://swimswam.com/?p=1024710); **Dean Hamid** (Sr., 50/100 free) → Davidson
-(Atlantic 10, D1) — Observer preview only. Zona Smith (Florida) and Annie Shall (UNC) are
-juniors (Class of 2028).`},{subtopic:`Lacrosse — 0 confirmed, 1 lead`,source_file:null,preview:"| Athlete | College | Conf. | Level | Status | |---|---|---|---|---| | Charlie Thompson (Sr.) | Christopher Newport | C2C | D3 | Lead — LaxNumbers girls team page only (`laxnumbers.com/team_info.php?y=2027&t=22584&s=2`, read in Chrome 2026-11-08). Class year confirmed: MaxPreps lists her as a 2026-27 senior on PD's…",text:`| Athlete | College | Conf. | Level | Status |
-|---|---|---|---|---|
-| Charlie Thompson (Sr.) | Christopher Newport | C2C | D3 | **Lead** — LaxNumbers girls team page only (\`laxnumbers.com/team_info.php?y=2027&t=22584&s=2\`, read in Chrome 2026-11-08). Class year confirmed: MaxPreps lists her as a 2026-27 senior on PD's field hockey roster (\`maxpreps.com/nc/charlotte/providence-day-chargers/field-hockey/26-27/roster/\`). LaxNumbers files her as a lacrosse commit; CNU fields both women's lacrosse and field hockey, so the sport is also unconfirmed. Needs a club post, a school signing post or CNU's 2027-28 roster. |
+**Conference fix.** Delaware football plays in Conference USA (since 2025), not the CAA: https://bluehens.com/news/2026/3/13/conference-usa-announces-2026-football-schedule . Howard's swimmers compete in the Northeast Conference, not the MEAC.
 
-LaxNumbers' boys page also lists one Class-of-2028 verbal (a junior; not a 2027 row, not
-named here).`},{subtopic:`Other sports — none found`,source_file:null,preview:`Basketball (247's 2027 NC page lists no Providence Day player; RealGM team 10851 read in Chrome 2026-11-08: no 2027 player with a college), baseball (Prep Baseball Report: Chase Biermann uncommitted), soccer (TopDrawerSoccer), volleyball (PrepVolleyball has no Providence Day page), field hockey (MAX Field Hockey 2027…`,text:`Basketball (247's 2027 NC page lists no Providence Day player; RealGM team 10851 read in
-Chrome 2026-11-08: no 2027 player with a college), baseball (Prep Baseball Report: Chase
-Biermann uncommitted), soccer (TopDrawerSoccer), volleyball (PrepVolleyball has no Providence
-Day page), field hockey (MAX Field Hockey 2027 list: no PD), every HighSchoolOT per-sport
-tracker: no Providence Day 2027 commitment found.`},{subtopic:"Totals for the `seniors-committed` row (as of 2026-11-08)",source_file:null,preview:"10 confirmed (value `'10'`): 7 Power 4, 3 other Division I. Three leads pending (Howard, Hamid, Thompson). ---",text:`**10 confirmed** (value \`'10'\`): 7 Power 4, 3 other Division I. Three leads pending
-(Howard, Hamid, Thompson).
+### Sources
+1. Providence Day, ten football signees, 2026-12-03: https://www.pdschargers.com/championship-pedigree-providence-day-celebrates-football-signees-in-the-mac/
+2. Providence Day, "Four Chargers Make History", 2026-11-11: https://www.pdschargers.com/four-chargers-make-history-in-all-swimming-college-signing-ceremony/
+3. NC Football News, 2027 tracker: https://ncfootballnews.com/2027-north-carolina-high-school-football-college-commits/
+4. Providence Day Athletics, Instagram: https://www.instagram.com/p/Dfnw60ORx5N/
+5. https://swimswam.com/unc-adds-summer-juniors-qualifier-and-nag-record-holder-maddy-boland-for-2027/
+6. https://www.instagram.com/p/DglLk9KhxsT/ · https://www.instagram.com/p/Dgnd_zJEQ3z/
+7. https://www.phenomhoopreport.com/2027-zeke-battier-commits-to-harvard/ (seen in search results; the page refuses scripted reads)
+8. https://www.espn.com/college-sports/basketball/recruiting/school/_/id/108/harvard-harvard9. Providence Day swimming, Instagram: https://www.instagram.com/p/DejpxWCB57-/
+10. https://swimswam.com/north-carolina-hs-state-champion-georgia-howard-verbals-to-dartmouth-college-for-fall-2027/
+11. https://www.swimcloud.com/recruiting/commitments/?team_id=272 (read through search results only; the page blocks scripted reads)
+12. Providence Day baseball, Instagram: https://www.instagram.com/p/DhoJV6wtgUg/
+13. Notre Dame softball, 2026-11-11: https://fightingirish.com/news/2026/11/11/softball-adds-six-on-national-signing-day14. https://swimswam.com/amir-tasker-and-gabe-hardy-send-commitments-to-howard-university-for-fall-2027/
+15. Perfect Game, filtered to North Carolina and 2027: https://www.perfectgame.org/College/CollegeCommitments.aspx
+16. https://www.prepbaseballreport.com/schools/george-washington17. LaxNumbers, girls, 2027: https://www.laxnumbers.com/team_info.php?y=2027&t=22584&s=218. Charlotte Style, Class of 2027: https://www.stylelacrosse.com/commitments`},{subtopic:`Leads — not rows`,source_file:null,preview:`| Athlete | Sport | College | Source | |---|---|---|---| | Chris Peavy | Football | Lenoir-Rhyne (D2) | In doubt. The Observer (2026-12-02, https://sports.yahoo.com/college-football/articles/where-charlotte-area-football-players-100000248.html) and HighSchoolOT (2026-11-20,…`,text:`| Athlete | Sport | College | Source |
+|---|---|---|---|
+| Chris Peavy | Football | Lenoir-Rhyne (D2) | In doubt. The Observer (2026-12-02, https://sports.yahoo.com/college-football/articles/where-charlotte-area-football-players-100000248.html) and HighSchoolOT (2026-11-20, https://www.highschoolot.com/news/football/providence-day-2026-ncisaa-state-championship/) list him. Prep Redzone wrote later in December that he was set to sign before the college changed coaches, and that his recruiting is open again (https://prepredzone.com/2026/12/final-2027-rankings-outliers-offense/). He is not among the school's ten signees |
+| Nick Cherry | Football | Elon (D1) | HighSchoolOT only (same article). Elon's own list of its signing class does not have him (https://elonphoenix.com/news/2026/12/2/elon-announces-2027-football-signing-class.aspx), and he is not among the school's ten signees |`},{subtopic:`Ruled out`,source_file:null,preview:`- Ginny Anne Dumont, girls basketball, UCLA. The team account posted congratulations on 2026-11-17 (https://www.instagram.com/p/Df2FyDKRBYh/), but Dumont is not on Providence Day's 2026-27 roster, and UCLA's card gives Greenville, South Carolina. That points to a move to another school. - Three swimming commitments…`,text:`- Ginny Anne Dumont, girls basketball, UCLA. The team account posted congratulations on 2026-11-17 (https://www.instagram.com/p/Df2FyDKRBYh/), but Dumont is not on Providence Day's 2026-27 roster, and UCLA's card gives Greenville, South Carolina. That points to a move to another school.
+- Three swimming commitments (Davidson, North Carolina and Florida) are marked '28 on the school's own cards, and one lacrosse commitment is marked '32, its college class. Juniors, not counted.`},{subtopic:"Totals for the `seniors-committed` row (as of 2027-01-02)",source_file:null,preview:`20: 8 Power 4, 9 other Division I, 1 Division II, 2 Division III. ---`,text:`**20**: 8 Power 4, 9 other Division I, 1 Division II, 2 Division III.
 
 ---`},{subtopic:`Redesign Research 2026`,source_file:`Providence Day - Sports - Redesign Research 2026.md`,preview:`# Providence Day School — Sports — Redesign Research (2026)`,text:`# Providence Day School — Sports — Redesign Research (2026)`},{subtopic:`Corrections to the prior dossier`,source_file:null,preview:`1. 2025–26 state titles: 4, not 2 — football, girls swimming, girls lacrosse AND girls soccer. PD led all of NCISAA 4A that year. 2. 2026 girls soccer final: beat Carmel Christian 2–0, finishing 18–4–1 — not "Charlotte Latin 1–0 OT". Third straight title; Grayson Dudley scored both goals. 3. Program size: 66 teams /…`,text:`1. **2025–26 state titles: 4, not 2** — football, girls swimming, girls lacrosse AND girls
  soccer. PD led all of NCISAA 4A that year.
@@ -2205,4 +2219,25 @@ NCHSAA, Spring: Baseball, Lacrosse, Men's Golf, Men's Tennis, Men's Volleyball, 
 
 Track and cross country are not listed: the design calls them recurring point sources, but no retrieved source supports that for PD.
 
----`}],i={school_slug:e,topic_slug:t,section_count:67,sections:r};export{i as default,e as school_slug,n as section_count,r as sections,t as topic_slug};
+---`},{subtopic:`Wells Fargo Cup Standings 2026-27 In Progress`,source_file:`Providence Day - Sports - Wells Fargo Cup Standings 2026-27 In Progress.md`,preview:`# Providence Day - Sports - Wells Fargo Cup Standings 2026-27 In Progress`,text:`# Providence Day - Sports - Wells Fargo Cup Standings 2026-27 In Progress`},{subtopic:`Wells Fargo Cup 4A standings, 2026–27, fall points only`,source_file:null,preview:`| Place | School | Fall | Winter | Spring | Total | |---|---|---|---|---|---| | 1 | Charlotte Latin School | 285 | — | — | 285 | | 2 | Providence Day School | 242.5 | — | — | 242.5 | | 3 | Charlotte Country Day School | 230 | — | — | 230 | | 4 | Durham Academy | 187.5 | — | — | 187.5 | | 5 | Cary Academy | 167.5 | — |…`,text:`| Place | School | Fall | Winter | Spring | Total |
+|---|---|---|---|---|---|
+| 1 | Charlotte Latin School | 285 | — | — | 285 |
+| 2 | Providence Day School | 242.5 | — | — | 242.5 |
+| 3 | Charlotte Country Day School | 230 | — | — | 230 |
+| 4 | Durham Academy | 187.5 | — | — | 187.5 |
+| 5 | Cary Academy | 167.5 | — | — | 167.5 |
+| 6 | Christ School | 125 | — | — | 125 |
+| 7 | Rabun Gap School | 110 | — | — | 110 |
+| 8 | North Raleigh Christian Academy | 107.5 | — | — | 107.5 |
+| T9 | Cannon School | 105 | — | — | 105 |
+| T9 | Greensboro Day School | 105 | — | — | 105 |
+| T9 | Covenant Day School | 105 | — | — | 105 |
+| 12 | Ravenscroft School | 100 | — | — | 100 |
+| 13 | Wesleyan Christian Academy | 60 | — | — | 60 |
+| 14 | Metrolina Christian Academy | 47.5 | — | — | 47.5 |
+| 15 | Charlotte Christian School | 22.5 | — | — | 22.5 |
+| (blank) | Gaston Christian School | 0 | — | — | 0 |
+| (blank) | Carmel Christian School | 0 | — | — | 0 |
+| (blank) | Saint Mary’s School | 0 | — | — | 0 |
+
+---`}],i={school_slug:e,topic_slug:t,section_count:68,sections:r};export{i as default,e as school_slug,n as section_count,r as sections,t as topic_slug};

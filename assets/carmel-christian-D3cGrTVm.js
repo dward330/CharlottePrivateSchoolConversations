@@ -1,4 +1,4 @@
-var e=`carmel-christian`,t=`sports`,n=42,r=[{subtopic:`247Sports Recruiting Rankings`,source_file:`Carmel Christian - Sports - 247Sports Recruiting Rankings.md`,preview:`# Carmel Christian — Sports — 247Sports Recruiting Rankings North Carolina state recruiting lists (HTTP GET, no login; each list page carries national, position and state rank, stars, composite score, listed high school and commitment per row). Every football and basketball athlete on this school's College Pipeline…`,text:`# Carmel Christian — Sports — 247Sports Recruiting Rankings
+var e=`carmel-christian`,t=`sports`,n=44,r=[{subtopic:`247Sports Recruiting Rankings`,source_file:`Carmel Christian - Sports - 247Sports Recruiting Rankings.md`,preview:`# Carmel Christian — Sports — 247Sports Recruiting Rankings North Carolina state recruiting lists (HTTP GET, no login; each list page carries national, position and state rank, stars, composite score, listed high school and commitment per row). Every football and basketball athlete on this school's College Pipeline…`,text:`# Carmel Christian — Sports — 247Sports Recruiting Rankings
 
 North Carolina state recruiting lists (HTTP GET, no login; each list page carries national,
 position and state rank, stars, composite score, listed high school and commitment per row).
@@ -133,7 +133,33 @@ yet up anywhere: the early signing period opens 2026-11-11. Re-run after it.`},{
 (19 seniors across boys basketball, boys soccer, girls tennis and volleyball), the athletics
 WordPress posts and the main-site news slider (no Class of 2027 post). Still **0**, still
 provisional: the early signing period opens 2026-11-11, and the school published its Class
-of 2026 fall signing post on 2025-11-17. Re-run after this year's equivalent post.`},{subtopic:`Redesign Research 2026`,source_file:`Carmel Christian - Sports - Redesign Research 2026.md`,preview:`# Carmel Christian School — Sports (Redesign Research 2026) - School: Carmel Christian School, 1145 Pineville Matthews Road, Matthews, NC 28105. NCISAA 4A (was 3A through ~2019). Mascot Cougars. AD Grant Coffey, BEd, CAA. Three brief-supplied "known facts" were CORRECTED by primary sources: 1. Cody Peck is NOT a…`,text:`# Carmel Christian School — Sports (Redesign Research 2026)
+of 2026 fall signing post on 2025-11-17. Re-run after this year's equivalent post.`},{subtopic:"Sweep record (2027-01-01, `/athlete-commits --all`)",source_file:null,preview:`Read: the school's Next Steps page (still ends at the Class of 2026), the athletics site's posts and the main site's news slider (no Class of 2027 post); MaxPreps 2026-27 rosters (21 seniors across boys soccer, volleyball, girls tennis and boys basketball; the other sports have no roster up); and the school's official…`,text:`Read: the school's Next Steps page (still ends at the Class of 2026), the athletics site's posts and the
+main site's news slider (no Class of 2027 post); MaxPreps 2026-27 rosters (21 seniors across boys soccer,
+volleyball, girls tennis and boys basketball; the other sports have no roster up); and the school's
+official Instagram accounts back to 2026-08-01 (athletics, the school's own account, cheer, boys
+basketball, boys golf, boys soccer, cross country, swimming, volleyball; girls tennis has no post since then). Statewide lists: HighSchoolOT's
+trackers (no Class of 2027 entry), 247Sports basketball, Prep Baseball Report, PrepVolleyball,
+TopDrawerSoccer, Charlotte Soccer Academy, TennisRecruiting, Junior Golf Scoreboard, MileSplit and the
+Observer's 2026-11-03 swimming preview. Also read in full on 2027-01-02: the Observer's football signing list (2026-12-02, https://sports.yahoo.com/college-football/articles/where-charlotte-area-football-players-100000248.html), Perfect Game's North Carolina commitments for 2027 (https://www.perfectgame.org/College/CollegeCommitments.aspx), LaxNumbers' whole 2027 lists, men and women (https://www.laxnumbers.com/recruits.php), Charlotte Style's commitments page and the Track & XC Portal commitment list (https://trackxcportal.com/commitments). MileSplit's team roster (https://nc.milesplit.com/teams/15562/roster) gives the class year for track and cross country (8 in the Class of 2027). 25 roster names without a known commitment were then searched one at a time, because a search for several names at once misses real commitments. A search that finds nothing is not proof that there is none. **None found:** baseball, boys and girls basketball, boys and
+girls golf, girls soccer, tennis, cross country, volleyball. The Charlotte Observer's signing list of
+2026-11-11 names the same three (https://sports.yahoo.com/articles/where-charlotte-area-high-school-103000087.html). The Observer's eight All-Observer fall teams (December 2026) were read on 2027-01-02.
+**Unchecked:** the girls golf account (private), and rosters for the sports with none posted (cheer, swimming, girls basketball, golf, cross
+country and the spring teams).`},{subtopic:`Confirmed — 3 public commitments (all signed 2026-11-10)`,source_file:null,preview:`| Athlete | Sport | College | Conf. | Level | Status | Confirmed by | |---|---|---|---|---|---|---| | Mason Frey | Boys Soccer | Navy | Patriot | D1 | Signed 2026-11-10 | School's signing-day post [1]; TopDrawerSoccer 2027 NC list [2]; Charlotte Soccer Academy Class of 2027 list [3]. Senior on the MaxPreps 2026-27…`,text:`| Athlete | Sport | College | Conf. | Level | Status | Confirmed by |
+|---|---|---|---|---|---|---|
+| Mason Frey | Boys Soccer | Navy | Patriot | D1 | Signed 2026-11-10 | School's signing-day post [1]; TopDrawerSoccer 2027 NC list [2]; Charlotte Soccer Academy Class of 2027 list [3]. Senior on the MaxPreps 2026-27 boys soccer roster |
+| Sophie Lorraine | Swimming | Carson-Newman | SAC | D2 | Signed 2026-11-10 | School's signing-day post [1]: the name card reads Carson-Newman University, swim |
+| Cailyn Houghton | Acrobatics & Tumbling | Gannon | PSAC | D2 | Signed 2026-11-10 | School's signing-day post [1]: name card "Gannon University, Cheer", shirt "Gannon Acrobatics & Tumbling" |
+
+**The sport on the Gannon row.** The name card says cheer and the college's own shirt says Acrobatics &
+Tumbling, which Gannon fields as an NCAA sport. Check it against Gannon's 2027-28 roster. Carmel Christian
+fields varsity cheer.
+
+### Sources
+1. Carmel Christian School and Carmel Christian Athletics, Instagram, 2026-11-10:
+ https://www.instagram.com/p/Dfk0oP1DEkx/ (the caption names nobody; the name cards in the photos do)
+2. TopDrawerSoccer, 2027 commitments: https://www.topdrawersoccer.com/search/?query=&divisionId=&genderId=&graduationYear=2027&regionId=&countyId=&stateId=34&area=commitments&pageNo=03. Charlotte Soccer Academy: https://charlottesocceracademy.com/commitments-and-alumni/
+4. Gannon, acrobatics & tumbling as an NCAA championship sport:
+ https://gannonsports.com/news/2026/1/16/general-gannon-celebrates-ncaa-championship-status-for-acrobatics-tumbling.aspx`},{subtopic:`Redesign Research 2026`,source_file:`Carmel Christian - Sports - Redesign Research 2026.md`,preview:`# Carmel Christian School — Sports (Redesign Research 2026) - School: Carmel Christian School, 1145 Pineville Matthews Road, Matthews, NC 28105. NCISAA 4A (was 3A through ~2019). Mascot Cougars. AD Grant Coffey, BEd, CAA. Three brief-supplied "known facts" were CORRECTED by primary sources: 1. Cody Peck is NOT a…`,text:`# Carmel Christian School — Sports (Redesign Research 2026)
 
 - **School:** Carmel Christian School, 1145 Pineville Matthews Road, Matthews, NC 28105.
  NCISAA 4A (was 3A through ~2019). Mascot Cougars. AD Grant Coffey, BEd, CAA.
@@ -376,4 +402,4 @@ Confirmed but left off, one runner-up year: girls soccer 2026, lost 2–0 to Pro
 
 Team-sport deep runs that fell short of a final: boys tennis semifinal 2024; boys basketball semifinal 2026; boys soccer semifinals 2024 and 2025.`},{subtopic:`Wells Fargo Cup state-title context`,source_file:null,preview:`Within the six Cup seasons the brackets give Carmel Christian three team state titles: boys soccer in 2020, boys basketball in 2022 and boys tennis in 2025. Its finish stays near the bottom of 4A all the same, because the Cup rewards breadth across every sport, and Carmel offers no football, lacrosse or track. A state…`,text:`Within the six Cup seasons the brackets give Carmel Christian three team state titles: boys soccer in 2020, boys basketball in 2022 and boys tennis in 2025. Its finish stays near the bottom of 4A all the same, because the Cup rewards breadth across every sport, and Carmel offers no football, lacrosse or track. A state title and a Wells Fargo Cup are different things.
 
----`}],i={school_slug:e,topic_slug:t,section_count:42,sections:r};export{i as default,e as school_slug,n as section_count,r as sections,t as topic_slug};
+---`}],i={school_slug:e,topic_slug:t,section_count:44,sections:r};export{i as default,e as school_slug,n as section_count,r as sections,t as topic_slug};

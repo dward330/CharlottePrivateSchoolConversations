@@ -1,4 +1,4 @@
-var e=`davidson-day`,t=`sports`,n=68,r=[{subtopic:`247Sports Recruiting Rankings`,source_file:`Davidson Day - Sports - 247Sports Recruiting Rankings.md`,preview:`# Davidson Day — Sports — 247Sports Recruiting Rankings North Carolina state recruiting lists (HTTP GET, no login; each list page carries national, position and state rank, stars, composite score, listed high school and commitment per row). Every football and basketball athlete on this school's College Pipeline roster…`,text:`# Davidson Day — Sports — 247Sports Recruiting Rankings
+var e=`davidson-day`,t=`sports`,n=74,r=[{subtopic:`247Sports Recruiting Rankings`,source_file:`Davidson Day - Sports - 247Sports Recruiting Rankings.md`,preview:`# Davidson Day — Sports — 247Sports Recruiting Rankings North Carolina state recruiting lists (HTTP GET, no login; each list page carries national, position and state rank, stars, composite score, listed high school and commitment per row). Every football and basketball athlete on this school's College Pipeline roster…`,text:`# Davidson Day — Sports — 247Sports Recruiting Rankings
 
 North Carolina state recruiting lists (HTTP GET, no login; each list page carries national,
 position and state rank, stars, composite score, listed high school and commitment per row).
@@ -269,7 +269,22 @@ yet up anywhere: the early signing period opens 2026-11-11. Re-run after it.`},{
 soccer 8, volleyball 5, girls tennis 4), RealGM's Davidson Day page in Chrome (no Class of
 2027 player listed with a college), all 17 HighSchoolOT trackers, and grouped searches.
 Nothing found. **Provisional:** taken before the 2026-11-11 early signing period, so re-run
-after it, and after the February and late-April waves.`},{subtopic:`Leads`,source_file:null,preview:`None found. Cody Peck (Dayton) is Class of 2026 and already counted on the card.`,text:`None found. Cody Peck (Dayton) is Class of 2026 and already counted on the card.`},{subtopic:`Redesign Research 2026`,source_file:`Davidson Day - Sports - Redesign Research 2026.md`,preview:`# Davidson Day School — Sports — Redesign Research (2026) > ## ⚠️ THREE CORRECTIONS OF RECORD > > 1. Cam Reddish did NOT attend Davidson Day. He attended The Haverford School and > then Westtown School, both in Pennsylvania, before Duke. His name appears nowhere in > Davidson Day's Hall of Fame, championship board, or…`,text:`# Davidson Day School — Sports — Redesign Research (2026)
+after it, and after the February and late-April waves.`},{subtopic:"Sweep record (2027-01-02, `/athlete-commits --all`)",source_file:null,preview:`Read: the school's news page (no signing post); the athletics Instagram account back to 2026-08-02 and the boys basketball account; the girls soccer account has no post since 2026-08-01; and MaxPreps 2026-27 rosters (seniors: volleyball 6, boys soccer 9, girls tennis 4, boys basketball 3). Statewide lists:…`,text:`Read: the school's news page (no signing post); the athletics Instagram account back to 2026-08-02 and the boys basketball account; the girls soccer account has no post since 2026-08-01; and MaxPreps 2026-27 rosters (seniors: volleyball 6, boys soccer 9, girls tennis 4, boys basketball 3).
+Statewide lists: HighSchoolOT's trackers (no Class of 2027 entry), NC Football News, 247Sports football and basketball, LaxNumbers, Team 91 Charlotte, Prep Baseball Report, PrepVolleyball, TopDrawerSoccer, Charlotte Soccer Academy, TennisRecruiting, Junior Golf Scoreboard, MileSplit, MAX Field Hockey, and the Charlotte Observer's swimming preview (2026-11-03), signing list (2026-11-11) and eight All-Observer fall teams (December 2026). Also read in full on 2027-01-02: the Observer's football signing list (2026-12-02, https://sports.yahoo.com/college-football/articles/where-charlotte-area-football-players-100000248.html), Perfect Game's North Carolina commitments for 2027 (https://www.perfectgame.org/College/CollegeCommitments.aspx), LaxNumbers' whole 2027 lists, men and women (https://www.laxnumbers.com/recruits.php), Charlotte Style's commitments page and the Track & XC Portal commitment list (https://trackxcportal.com/commitments). The school's own team pages print class years; the football page lists no seniors. MileSplit's team roster (https://nc.milesplit.com/teams/15951/roster) gives the class year for track and cross country (12 in the Class of 2027). 46 roster names without a known commitment were then searched one at a time, because a search for several names at once misses real commitments. A search that finds nothing is not proof that there is none.
+Every name below was checked as a senior: a junior on the 2025-26 roster, a senior on the 2026-27 roster, or named
+in the school's own senior signing post. Posts from before 2026-08-01 were not used.
+**None found:** volleyball, soccer, basketball, girls tennis, golf, swimming, cross country, track, baseball, cheer and rowing.
+**Unchecked:** rosters for baseball and rowing, which the school's pages do not show. Spring 2027 rosters are not up, so spring teams were checked from the 2025-26 ones. No other official team account was found.`},{subtopic:`Confirmed — 2 public commitments`,source_file:null,preview:`| Athlete | Sport | College | Conf. | Level | Status | Confirmed by | |---|---|---|---|---|---|---| | Gabe Polk | Boys Tennis | Centre | SAA | D3 | Verbal, for fall 2027 | School athletics account, co-authored, 2026-10-30 [1]. Junior on the 2025-26 boys tennis roster [3] | | Colin Cerminara | Boys Tennis | Emory | UAA…`,text:`| Athlete | Sport | College | Conf. | Level | Status | Confirmed by |
+|---|---|---|---|---|---|---|
+| Gabe Polk | Boys Tennis | Centre | SAA | D3 | Verbal, for fall 2027 | School athletics account, co-authored, 2026-10-30 [1]. Junior on the 2025-26 boys tennis roster [3] |
+| Colin Cerminara | Boys Tennis | Emory | UAA | D3 | Verbal | School athletics account, co-authored, 2026-11-01 [2]; TennisRecruiting. Junior on the 2025-26 boys tennis roster [3] |
+
+### Sources
+1. Davidson Day Athletics, Instagram: https://www.instagram.com/p/DfIisqUEuqS/
+2. https://www.instagram.com/p/DfNW8gwls1q/
+3. https://www.maxpreps.com/nc/davidson/davidson-day-patriots/tennis/25-26/roster/`},{subtopic:`Leads — not rows`,source_file:null,preview:`| Athlete | Sport | College | Source | |---|---|---|---| | Allyson Stockinger | Girls Lacrosse | Lees-McRae (D2) | LaxNumbers only. Junior on the 2025-26 roster |`,text:`| Athlete | Sport | College | Source |
+|---|---|---|---|
+| Allyson Stockinger | Girls Lacrosse | Lees-McRae (D2) | LaxNumbers only. Junior on the 2025-26 roster |`},{subtopic:`Ruled out`,source_file:null,preview:`- Two baseball commitments on the school's account (Duke and Virginia Tech) are Class of 2028 on Perfect Game, and a volleyball commitment (Iowa) is a junior. Not counted.`,text:`- Two baseball commitments on the school's account (Duke and Virginia Tech) are Class of 2028 on Perfect Game, and a volleyball commitment (Iowa) is a junior. Not counted.`},{subtopic:`Redesign Research 2026`,source_file:`Davidson Day - Sports - Redesign Research 2026.md`,preview:`# Davidson Day School — Sports — Redesign Research (2026) > ## ⚠️ THREE CORRECTIONS OF RECORD > > 1. Cam Reddish did NOT attend Davidson Day. He attended The Haverford School and > then Westtown School, both in Pennsylvania, before Duke. His name appears nowhere in > Davidson Day's Hall of Fame, championship board, or…`,text:`# Davidson Day School — Sports — Redesign Research (2026)
 
 > ## ⚠️ THREE CORRECTIONS OF RECORD
 >
@@ -887,7 +902,61 @@ public commitment on any tracker, RealGM or the school's site. See the Class of 
 | Salem Baptist | 2A | 2024–25 |
 | Cristo Rey Research Triangle High School | 3A | 2024–25 |
 | Thales Academy - Rolesville | 3A | 2024–25 |
-| Salem Baptist | 2A | 2025–26 |`},{subtopic:`Awards and Honors`,source_file:`Davidson_Day__Sports__Awards_and_Honors.pdf`,preview:`DAVIDSON DAY SCHOOL AWARDS & HONORS PATRIOTS ATHLETICS · NCISAA 3A · Foothills Athletic Conference Inside Davidson Day Athletics · Research Dossier Awards & Honors Individual state titles, national player honors and program-wide recognition. At a Glance Individual state titles 37 (swimming, track & field, tennis)[1]…`,text:`DAVIDSON DAY SCHOOL AWARDS & HONORS
+| Salem Baptist | 2A | 2025–26 |`},{subtopic:`Wells Fargo Cup Standings 2026-27 In Progress`,source_file:`Davidson Day - Sports - Wells Fargo Cup Standings 2026-27 In Progress.md`,preview:`# Davidson Day - Sports - Wells Fargo Cup Standings 2026-27 In Progress`,text:`# Davidson Day - Sports - Wells Fargo Cup Standings 2026-27 In Progress`},{subtopic:`Wells Fargo Cup 3A standings, 2026–27, fall points only`,source_file:null,preview:`| Place | School | Fall | Winter | Spring | Total | |---|---|---|---|---|---| | 1 | Cary Christian School | 157.5 | — | — | 157.5 | | 2 | Forsyth Country Day School | 142.5 | — | — | 142.5 | | 3 | Cape Fear Academy | 132.5 | — | — | 132.5 | | 4 | Davidson Day School | 122.5 | — | — | 122.5 | | 5 | Asheville Christian…`,text:`| Place | School | Fall | Winter | Spring | Total |
+|---|---|---|---|---|---|
+| 1 | Cary Christian School | 157.5 | — | — | 157.5 |
+| 2 | Forsyth Country Day School | 142.5 | — | — | 142.5 |
+| 3 | Cape Fear Academy | 132.5 | — | — | 132.5 |
+| 4 | Davidson Day School | 122.5 | — | — | 122.5 |
+| 5 | Asheville Christian Academy | 105 | — | — | 105 |
+| T6 | Trinity School of Durham and Chapel Hill | 100 | — | — | 100 |
+| T6 | John Paul II Catholic High School | 100 | — | — | 100 |
+| 8 | Asheville School | 92.5 | — | — | 92.5 |
+| 9 | Calvary Day School | 90 | — | — | 90 |
+| 10 | Wake Christian Academy | 87.5 | — | — | 87.5 |
+| T11 | Coastal Christian High School | 80 | — | — | 80 |
+| T11 | Trinity Academy | 80 | — | — | 80 |
+| T11 | Burlington Christian Academy | 80 | — | — | 80 |
+| 14 | Wayne Christian School | 70 | — | — | 70 |
+| T15 | High Point Christian Academy | 60 | — | — | 60 |
+| T15 | Southlake Christian Academy | 60 | — | — | 60 |
+| 17 | Concord Academy | 45 | — | — | 45 |
+| 18 | Arendell Parrott Academy | 37.5 | — | — | 37.5 |
+| T19 | Hickory Grove Christian School | 25 | — | — | 25 |
+| T19 | Fayetteville Christian School | 25 | — | — | 25 |
+| T21 | Grace Christian School (Raleigh) | 22.5 | — | — | 22.5 |
+| T21 | Grace Christian (Sanford) | 22.5 | — | — | 22.5 |
+| 23 | Liberty Christian Academy | 0 | — | — | 0 |
+| 24 | Thales Academy - Apex | 0 | — | — | 0 |
+| 25 | Thales Academy - Rolesville | 0 | — | — | 0 |`},{subtopic:`Wells Fargo Cup 2A standings, 2026–27, fall points only`,source_file:null,preview:`| Place | School | Fall | Winter | Spring | Total | |---|---|---|---|---|---| | 1 | Hickory Christian Academy | 152.5 | — | — | 152.5 | | 2 | Village Christian Academy | 135 | — | — | 135 | | 3 | Caldwell Academy | 125 | — | — | 125 | | 4 | Carolina Day School | 120 | — | — | 120 | | 5 | St. Thomas More Academy |…`,text:`| Place | School | Fall | Winter | Spring | Total |
+|---|---|---|---|---|---|
+| 1 | Hickory Christian Academy | 152.5 | — | — | 152.5 |
+| 2 | Village Christian Academy | 135 | — | — | 135 |
+| 3 | Caldwell Academy | 125 | — | — | 125 |
+| 4 | Carolina Day School | 120 | — | — | 120 |
+| 5 | St. Thomas More Academy | 117.5 | — | — | 117.5 |
+| 6 | Faith Christian School | 105 | — | — | 105 |
+| 7 | Rocky Mount Academy | 97.5 | — | — | 97.5 |
+| 8 | Harrells Christian Academy | 92.5 | — | — | 92.5 |
+| 9 | Gaston Day School | 80 | — | — | 80 |
+| 10 | Greenfield School | 75 | — | — | 75 |
+| T11 | The Epiphany School of Global Studies | 50 | — | — | 50 |
+| T11 | Westchester Country Day School | 50 | — | — | 50 |
+| T13 | Fayetteville Academy | 45 | — | — | 45 |
+| T13 | Trinity Christian School | 45 | — | — | 45 |
+| 15 | St. David’s School | 37.5 | — | — | 37.5 |
+| 16 | University Christian High School | 35 | — | — | 35 |
+| T17 | Cape Fear Christian Academy | 22.5 | — | — | 22.5 |
+| T17 | Carolina Friends School | 22.5 | — | — | 22.5 |
+| T17 | Northwood Temple Academy | 22.5 | — | — | 22.5 |
+| 20 | Southeastern Christian | 15 | — | — | 15 |
+| (blank) | North Hills Christian School | 0 | — | — | 0 |
+| (blank) | Neuse Christian Academy | 0 | — | — | 0 |
+| (blank) | Freedom Christian Academy | 0 | — | — | 0 |
+| (blank) | Salem Christian School | 0 | — | — | 0 |
+| (blank) | Berean Baptist Academy | 0 | — | — | 0 |
+
+---`},{subtopic:`Awards and Honors`,source_file:`Davidson_Day__Sports__Awards_and_Honors.pdf`,preview:`DAVIDSON DAY SCHOOL AWARDS & HONORS PATRIOTS ATHLETICS · NCISAA 3A · Foothills Athletic Conference Inside Davidson Day Athletics · Research Dossier Awards & Honors Individual state titles, national player honors and program-wide recognition. At a Glance Individual state titles 37 (swimming, track & field, tennis)[1]…`,text:`DAVIDSON DAY SCHOOL AWARDS & HONORS
 PATRIOTS ATHLETICS · NCISAA 3A · Foothills Athletic Conference Inside Davidson Day Athletics · Research Dossier
 Awards & Honors
 Individual state titles, national player honors and program-wide recognition.
@@ -1576,4 +1645,4 @@ Sources
 [6] Davidson Day School — History and Achievements (team state championships).
 Davidson Day School — Athletics Research Series · compiled from public sources Page 2
 
----`}],i={school_slug:e,topic_slug:t,section_count:68,sections:r};export{i as default,e as school_slug,n as section_count,r as sections,t as topic_slug};
+---`}],i={school_slug:e,topic_slug:t,section_count:74,sections:r};export{i as default,e as school_slug,n as section_count,r as sections,t as topic_slug};
