@@ -149,7 +149,7 @@ For each research area, probe the sources that area actually lives on:
 |---|---|
 | School at a Glance | the About, Fast Facts, Accreditation, Leadership and History pages, plus the school profile. Look for enrollment by division, student–teacher ratio, average class size, faculty degrees, campus acres, accreditors, head of school, founding year. Nearly every school publishes some of these, so a low score usually means a page was missed. |
 | Admissions | the **admissions process / how-to-apply** page and its dated deadline calendar — this area needs *dates*, not narrative. Look for: an application deadline, a decision-notification date, a response deadline, the entrance test named per grade band, the application fee, and the portal's name. A page that says "rolling admissions, contact us" populates nothing. Check the **school year label against the dates themselves** — the two disagree more often than you would expect (see the Charlotte Country Day note below). |
-| Course Offerings | a published curriculum guide / course catalog (PDF or page). Without one this area is near-zero. |
+| Course Offerings | a published curriculum guide / course catalog (PDF or page), for each level the school teaches. Without one this area is near-zero. A level that looks unpublished from a plain fetch may sit in click-to-open tiles or behind a flipbook: score it "unclear", not zero ([`/course-offerings`](../course-offerings/SKILL.md), Step 4, has the checklist). |
 | Global Exposure | travel, exchange and global-studies pages: named trips with a season and year, partner schools, homestays, a global diploma or certificate, a network such as Round Square. "We value global citizenship" populates nothing. The school's own pages only. |
 | Learning Support & Student Services | the learning-support, counseling and health pages, and the staff directory. Look for who is eligible, how a 504 or IEP is handled, named services, a published fee, and named staff. Official, **live** pages only: a Wayback copy or an old handbook is a lead and never counts. |
 | **Faith & Spiritual Life** *(faith-based schools only)* | confirm from the school's own Home or About page that it is faith-based. Then the chapel, Bible or theology course, retreat, statement of faith, service and campus-ministry pages, and what admissions asks of families. The school's own pages only, never a church's site. |
@@ -642,6 +642,7 @@ builds, `/implement` follows these instead of improvising:
 | Built in the school's own plan | Follow |
 |---|---|
 | School at a Glance | [`/school-at-a-glance`](../school-at-a-glance/SKILL.md) |
+| Course Offerings | [`/course-offerings`](../course-offerings/SKILL.md), *Build mode*, B1 to B7: the levels, where each is published, the six checks before "not published", the count rule and the go / no-go per level |
 | Admissions | [`/admissions-refresh`](../admissions-refresh/SKILL.md), *Build mode*, B1 to B6: its bar, its research and its re-verification |
 | Summer Programs | [`/summer-refresh`](../summer-refresh/SKILL.md), *Build mode*, B2 to B6: its go / no-go, its transcription and which cards the prices allow |
 | The College Pipeline card (Sports) | [`/athlete-commits`](../athlete-commits/SKILL.md), its roster and source order. It needs Chrome. Add the school's website pages and official Instagram accounts to its `signing-sources.md` |

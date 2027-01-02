@@ -737,6 +737,31 @@ light sweep that names which schools have posted the next summer: run it monthly
 December to April. It writes only source-material and the plan, and never deploys. See
 [`.claude/skills/summer-refresh/SKILL.md`](.claude/skills/summer-refresh/SKILL.md).
 
+### Building and refreshing a school's courses — `/course-offerings`
+
+`/course-offerings <school>` covers the Course Offerings area: the Lower, Middle and Upper School
+course cards (user, 2027-01-02). It picks one of three modes from the repo, using `survey.mjs`
+beside the skill. **Build mode** is for a school with no course data, and `/add-school`'s plan
+follows it for a new school. **Add-level mode** is for a level a school teaches with no card.
+**Refresh mode** re-reads every level and compares every course, count and link with the app.
+`--all` is a light sweep of every school's catalog edition: run it in February, May and September.
+
+**No two schools publish their courses the same way**: a text PDF, a two-column PDF, a flipbook
+with a PDF behind it, Issuu page images that need OCR, click-to-open tiles, division pages, or a
+table in the school profile. So the method per school is saved in
+[`sources.md`](.claude/skills/course-offerings/sources.md) beside the skill: where each level
+lives, how it is read, how it is counted and what went wrong last time. Every run reads it first
+and updates it. It is a map, never evidence: the live site decides.
+
+Four rules travel with the skill. **An old "not published" is never inherited.** It was wrong at
+five of fourteen schools, so the skill tests it again with six checks (tiles, flipbooks, the right
+page, a listing of the domain's real addresses, the school profile, a question to the user). **A
+new catalog edition is always the user's call.** **A level added to a school already in the app
+goes at the end of `divisions`**, because the locale overlays key on the array index. **The count
+keeps the school's own rule**, by course header, as its Compare comment records it. The skill
+writes only source-material, its own `sources.md` and the plan, and never deploys. See
+[`.claude/skills/course-offerings/SKILL.md`](.claude/skills/course-offerings/SKILL.md).
+
 ## Student-name standard (required)
 
 **⛔ Never expose the name of a student who is not an athlete (HARD rule, user 2026-11-22:

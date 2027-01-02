@@ -73,7 +73,7 @@
 <div class="wrap">
   <p class="eyebrow">Charlotte Private School Conversations</p>
   <h1>Skills guide</h1>
-  <p class="lede">The twenty-four custom skills in the repo, grouped by what each is for: building a change, keeping the shipped site true, adding coverage, making the podcast, and deciding what comes next. Each entry says when to run it, what it produces, and what it will not do.</p>
+  <p class="lede">The twenty-five custom skills in the repo, grouped by what each is for: building a change, keeping the shipped site true, adding coverage, making the podcast, and deciding what comes next. Each entry says when to run it, what it produces, and what it will not do.</p>
 
   <nav class="nav" aria-label="Groups">
     <a href="#build">Build workflow</a>
@@ -144,6 +144,15 @@
         <dt>Run it when</dt><dd>A school may have posted next summer, or its camps, prices or care may have changed. From December to April, <code>/summer-refresh --all</code> each month shows which schools have posted the next summer, and whether a school with no summer section has started posting camps. A school that already has the Schedule Builder is refreshed here, not by <code>/summer-schedule-builder</code>. If a school is missing one of the three summer cards, every run checks whether that card can be built now, and asks you before adding it.</dd>
         <dt>It produces</dt><dd>One of three answers: a new summer is posted (moving to it is your call, and a school's Catalog, Cost Planner and Schedule Builder move together or not at all), this summer's facts changed, or nothing changed. Then the research record and a two-phase <code>/plan</code> brief. If you asked for the builder check: on a go, the builder joins the same plan once you say so; on a no-go, the reasons go in the research record, so the next run starts from them. For a school with no summer section, it gives a go or no-go first, with the counts. If the camps are fewer than usual, you decide. If no prices are published, the section is the Camp Catalog alone.</dd>
         <dt>It never</dt><dd>Edits app code, moves a school to a new summer or drops a fact without asking you, picks between a school's own disagreeing pages, or carries an old summer's fee rule or lunch rule forward.</dd>
+      </dl>
+    </div>
+    <div class="skill">
+      <div class="head"><span class="cmd">/course-offerings &lt;school&gt;</span><span class="tag chrome">needs Chrome</span><span class="tag">writes no code</span></div>
+      <p class="job">Refreshes one school's Course Offerings: the Lower, Middle and Upper School course cards. It re-reads each level from wherever that school publishes it (a course catalog PDF, a flipbook, click-to-open tiles, division pages or a table in the school profile), checks whether the school has posted a newer catalog, and compares every course, count and link with the app. It then checks every other place that repeats a course count: the three Compare cells, the Start Here wizard's subjects, and the Arts, College Support, Global Exposure and Faith cards. The same command adds a level a school has no card for, and builds the section for a school without one.</p>
+      <dl>
+        <dt>Run it when</dt><dd>A school may have posted next year's course catalog, or its course pages may have changed. In February, May and September, <code>/course-offerings --all</code> shows which schools have posted a new catalog or moved one. Name a level to add it: "add the Lower School courses for Hickory Grove". Today Gaston Day and Hickory Grove teach a Lower School that has no card.</dd>
+        <dt>It produces</dt><dd>One of three answers per level: a new catalog is posted (moving to it is your call), the same catalog changed, or nothing changed. Then the school's own course text saved to source-material and a <code>/plan</code> brief. For a missing level: a go, a thin go that you decide, or a confirmed "the school does not publish this", recorded so the next run does not start from doubt. It also keeps a saved list of where each school publishes its courses and how each is read, since no two schools do it the same way.</dd>
+        <dt>It never</dt><dd>Edits app code, moves a school to a new catalog or drops a level without asking you, accepts an old "not published" without testing it again (that has been wrong at five schools), writes a description the school's own text does not support, or uses another site as evidence of a course.</dd>
       </dl>
     </div>
     <div class="skill">
@@ -274,6 +283,13 @@
       </dl>
     </div>
     <div class="skill">
+      <div class="head"><span class="cmd">/course-offerings &lt;school&gt;</span><span class="tag chrome">needs Chrome</span><span class="tag">writes no code</span></div>
+      <p class="job">Adds a missing Lower, Middle or Upper School course card to a school, or builds the whole Course Offerings section for a school without one. <code>/add-school</code> uses its method for a new school. The full entry is under Site maintenance above.</p>
+      <dl>
+        <dt>Run it when</dt><dd>A school teaches a level the app shows no courses for, or you have a course guide the school's site does not show.</dd>
+      </dl>
+    </div>
+    <div class="skill">
       <div class="head"><span class="cmd">/summer-schedule-builder &lt;school&gt;</span><span class="tag">writes no code</span></div>
       <p class="job">Adds the Summer Programs area's third card, The Summer Schedule Builder, to another school. The card lets a parent pick real camps session by session, see the summer by week and by month, get a total for tuition, care, lunch and registration, see every clash flagged "Conflict", and print a one-page plan. On a phone the camp list stacks into one block per camp, so nothing needs a sideways scroll. Providence Day was first, Cannon second, Charlotte Christian third and Charlotte Latin fourth.</p>
       <dl>
@@ -361,6 +377,6 @@
     <li><strong>The site is rated E.</strong> A school's statement on human sexuality is never carried, anywhere.</li>
   </ul>
 
-  <p class="foot">The repo's own register is <code>.claude/SKILLS.md</code>, updated in the same PR as any skill change; it carries the per-step tables and the traps behind each rule. This page is a reading guide to it, current as of January 2, 2027, with twenty-four skills registered.
+  <p class="foot">The repo's own register is <code>.claude/SKILLS.md</code>, updated in the same PR as any skill change; it carries the per-step tables and the traps behind each rule. This page is a reading guide to it, current as of January 2, 2027, with twenty-five skills registered.
  Its source is <code>.claude/docs/skills-guide.html</code>, and a standing rule republishes it with every skill change.</p>
 </div>
