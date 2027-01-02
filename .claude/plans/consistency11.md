@@ -1,7 +1,7 @@
 ---
 name: consistency11
 title: Fix the Charlotte Country Day consistency scan (round 11) and the Cup list it exposed at Providence Day
-status: in-progress
+status: english-done
 phases: 2
 created: 2027-01-02
 branch: fix/consistency11
@@ -261,7 +261,7 @@ None.
 
 **Pass 1** (commit `1ef51a5d`): 4 found, 4 confirmed, 0 rejected, 4 fixed, 0 declined.
 
-- #1 (must-fix, outside the plan's scope, user picked it): the new Cup sentence was false at Providence Day, whose list had never had the all-sports, six-season read the other schools' lists had. Fixed: every NCISAA sport and season from 2020–21 to 2025–26 was read from the association's archive, official timing and press. Ten sports were added and three more gained years (16 in all), girls swimming 2024–25 became a runner-up, and eight Winning Record rows were added so rule R13 holds. The research record's line saying track and cross country had no source was wrong and is corrected.
+- #1 (must-fix, outside the plan's scope, user picked it): the new Cup sentence was false at Providence Day, whose list had never had the all-sports, six-season read the other schools' lists had. Fixed: every NCISAA sport and season from 2020–21 to 2025–26 was read from the association's archive, official timing and press, except some golf seasons and boys swimming 2026, which the Cup points show cannot change the list. Ten sports were added and three more gained years (16 in all), girls swimming 2024–25 became a runner-up, and eight Winning Record rows were added so rule R13 holds. The research record's line saying track and cross country had no source was wrong and is corrected.
 - #2 (should-fix, outside scope, picked): the sentence did not say which years it covers. Fixed: both keys now end "from {{first}} to {{last}}", filled from `CUP_SEASONS` as the tile label is.
 - #3 (minor, picked): R17 accepted one gender's entry for a "(B & G)" row whose cell is `STATE x2`. Fixed: both are needed. Negative test: with Davidson Day's girls cross country entry removed, R17 named it and exited 1; the file was restored byte for byte.
 - #4 (minor, picked): the 16% figure named the profile without a link. Fixed: the section's source line links it.
@@ -278,3 +278,18 @@ None.
 
 - R1 (minor, picked): the fall 2022 golf bound of 42.5 equals a tie for second, so it ruled nothing out. Fixed: the lost volleyball quarterfinal takes it to 20, and the record now gives the tie's score.
 - R2 (minor, picked): Country Day's record said Providence Day's file still repeats the 88. Fixed: it was corrected in this round.
+
+**Pass 4** (commit `033a286d`): 1 found, 1 confirmed, 0 rejected, 1 fixed, 0 declined.
+
+- R1 (minor, record only, picked): two golf limits (fall 2021 and spring 2022) were looser than the method the record describes; both are zero. **Fixed, not re-reviewed** (pass 4 is the last).
+
+Open: none.
+
+### What Phase 2 has to translate, beyond the plan's list
+
+The review fixes added English the Phase 2 steps do not mention:
+
+- **Catalogs.** `sportsHint` and `sportsHintNchsaa` now end "from {{first}} to {{last}}". Each locale needs both variables, kept exactly. Use the span wording its own `tileCups` already has. Until then the nine pages show the old, wrong sentence.
+- **`sports`, Providence Day.** Eight new Winning Record row notes (Boys and Girls Track & Field, Boys and Girls Cross Country, Girls Tennis, Boys Tennis, Boys Lacrosse, Girls Golf), and the girls swimming note and season detail without the "by 88".
+- **`financial-aid-report`, Country Day.** The source line gained a link; check whether the extractor reads it.
+- **Design page.** The Cup and Winning Record cards were hand-edited ahead of the build (version `1798904714-0881`), so the Phase 2 re-capture replaces that text with the built page.
