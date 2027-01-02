@@ -1,11 +1,11 @@
 ---
 name: consistency11
 title: Fix the Charlotte Country Day consistency scan (round 11) and the Cup list it exposed at Providence Day
-status: english-done
+status: implemented
 phases: 2
 created: 2027-01-02
 branch: fix/consistency11
-prs: []
+prs: [706]
 closing_loop: consistency-self-scan
 ---
 
