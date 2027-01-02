@@ -6,8 +6,8 @@
 > of the `seniors-committed` Compare row and is promoted into the 2024–26 window file when the
 > window rolls after graduation (from 1 June 2027). **Never delete it.**
 >
-> **Status: 0 confirmed.** The school posts signing articles on davidsonday.org and
-> publishes an Athletics Recap each June; nothing for the Class of 2027 yet.
+> **Status (2027-01-02): 2 confirmed (both verbal), 1 lead.** Re-run after the February and late April signing
+> waves. The value was 0 before this sweep.
 >
 > Verbal commitments are listed, never counted in `p4-commits-2426` / `d1-commits-2426`.
 > **Two-source rule:** a row needs the college's or school's own announcement, or two
@@ -31,10 +31,32 @@ soccer 8, volleyball 5, girls tennis 4), RealGM's Davidson Day page in Chrome (n
 Nothing found. **Provisional:** taken before the 2026-11-11 early signing period, so re-run
 after it, and after the February and late-April waves.
 
-## Confirmed — 0
+## Sweep record (2027-01-02, `/athlete-commits --all`)
+Read: the school's news page (no signing post); the athletics Instagram account back to 2026-08-02 and the boys basketball account; the girls soccer account has no post since 2026-08-01; and MaxPreps 2026-27 rosters (seniors: volleyball 6, boys soccer 9, girls tennis 4, boys basketball 3).
+Statewide lists: HighSchoolOT's trackers (no Class of 2027 entry), NC Football News, 247Sports football and basketball, LaxNumbers, Team 91 Charlotte, Prep Baseball Report, PrepVolleyball, TopDrawerSoccer, Charlotte Soccer Academy, TennisRecruiting, Junior Golf Scoreboard, MileSplit, MAX Field Hockey, and the Charlotte Observer's swimming preview (2026-11-03), signing list (2026-11-11) and eight All-Observer fall teams (December 2026). Also read in full on 2027-01-02: the Observer's football signing list (2026-12-02, https://sports.yahoo.com/college-football/articles/where-charlotte-area-football-players-100000248.html), Perfect Game's North Carolina commitments for 2027 (https://www.perfectgame.org/College/CollegeCommitments.aspx), LaxNumbers' whole 2027 lists, men and women (https://www.laxnumbers.com/recruits.php), Charlotte Style's commitments page and the Track & XC Portal commitment list (https://trackxcportal.com/commitments). The school's own team pages print class years; the football page lists no seniors. MileSplit's team roster (https://nc.milesplit.com/teams/15951/roster) gives the class year for track and cross country (12 in the Class of 2027). 46 roster names without a known commitment were then searched one at a time, because a search for several names at once misses real commitments. A search that finds nothing is not proof that there is none.
+Every name below was checked as a senior: a junior on the 2025-26 roster, a senior on the 2026-27 roster, or named
+in the school's own senior signing post. Posts from before 2026-08-01 were not used.
+**None found:** volleyball, soccer, basketball, girls tennis, golf, swimming, cross country, track, baseball, cheer and rowing.
+**Unchecked:** rosters for baseball and rowing, which the school's pages do not show. Spring 2027 rosters are not up, so spring teams were checked from the 2025-26 ones. No other official team account was found.
 
-## Leads
-None found. Cody Peck (Dayton) is Class of 2026 and already counted on the card.
+## Confirmed — 2 public commitments
+| Athlete | Sport | College | Conf. | Level | Status | Confirmed by |
+|---|---|---|---|---|---|---|
+| Gabe Polk | Boys Tennis | Centre | SAA | D3 | Verbal, for fall 2027 | School athletics account, co-authored, 2026-10-30 [1]. Junior on the 2025-26 boys tennis roster [3] |
+| Colin Cerminara | Boys Tennis | Emory | UAA | D3 | Verbal | School athletics account, co-authored, 2026-11-01 [2]; TennisRecruiting. Junior on the 2025-26 boys tennis roster [3] |
 
-## Totals for the `seniors-committed` row (as of 2026-11-08)
-**0 confirmed** (value `'0'`).
+### Sources
+1. Davidson Day Athletics, Instagram: https://www.instagram.com/p/DfIisqUEuqS/
+2. https://www.instagram.com/p/DfNW8gwls1q/
+3. https://www.maxpreps.com/nc/davidson/davidson-day-patriots/tennis/25-26/roster/
+
+## Leads — not rows
+| Athlete | Sport | College | Source |
+|---|---|---|---|
+| Allyson Stockinger | Girls Lacrosse | Lees-McRae (D2) | LaxNumbers only. Junior on the 2025-26 roster |
+
+## Ruled out
+- Two baseball commitments on the school's account (Duke and Virginia Tech) are Class of 2028 on Perfect Game, and a volleyball commitment (Iowa) is a junior. Not counted.
+
+## Totals for the `seniors-committed` row (as of 2027-01-02)
+**2**: 2 Division III.

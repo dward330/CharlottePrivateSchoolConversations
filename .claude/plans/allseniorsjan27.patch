@@ -1,0 +1,704 @@
+diff --git a/scripts/check_consistency.mjs b/scripts/check_consistency.mjs
+index d7cfae9..2a926d1 100644
+--- a/scripts/check_consistency.mjs
++++ b/scripts/check_consistency.mjs
+@@ -72,9 +72,11 @@
+  *   R12 One college, one conference (cross-school): within a sport group, every
+  *       College Pipeline row for one college gives the same conference and the same
+  *       level, on every school's roster, Class of 2027 rows included. The groups are
+- *       football, wrestling and everything else, because those two are where a
+- *       college plays outside its main conference (Davidson wrestles in the SoCon
+- *       and plays golf in the Atlantic 10). Spellings of one college or conference
++ *       football, wrestling, lacrosse, swimming & diving and everything else, because
++ *       those four are where a college plays outside its main conference (Davidson
++ *       wrestles in the SoCon and plays golf in the Atlantic 10; Air Force lacrosse is
++ *       in the ASUN, Furman women's lacrosse in the Big South, Howard swimming in the
++ *       NEC: plan `allseniorsjan27`). Spellings of one college or conference
+  *       are folded by meaning: Miami (Ohio) is never Miami, Johnson & Wales
+  *       (Charlotte) is never the Providence campus, "South Atlantic" is SAC. Add a
+  *       spelling to the fold when one appears. Never add a school to skip.
+@@ -664,7 +666,11 @@ const confKey = (conf) => {
+   return CONF_SPELLINGS.get(c) ?? c
+ }
+ const sportGroup = (sport) =>
+-  /football/i.test(sport) ? 'football' : /wrestling/i.test(sport) ? 'wrestling' : 'other sports'
++  /football/i.test(sport) ? 'football'
++    : /wrestling/i.test(sport) ? 'wrestling'
++    : /lacrosse/i.test(sport) ? 'lacrosse'
++    : /swim|div(e|ing)/i.test(sport) ? 'swimming'
++    : 'other sports'
+ 
+ const byCollege = new Map()
+ for (const [slug, prog] of Object.entries(data.sportsPrograms)) {
+diff --git a/src/data/metricValues.ts b/src/data/metricValues.ts
+index 0470485..f4170c1 100644
+--- a/src/data/metricValues.ts
++++ b/src/data/metricValues.ts
+@@ -217,7 +217,7 @@ const ACCEPTANCE_WINDOWS: Record<string, string> = {
+ 
+ /** One shared tooltip for every school on the `seniors-committed` row — identical strings share one translation unit. */
+ const SENIORS_QUAL =
+-  'Public commitments by the current senior class, counted at any level and verbal until signed. The count grows through the spring signing period, and not every school publishes a full signing list, so the real count may be higher. Names are on the school’s College Pipeline card.'
++  'Public commitments by the current senior class, counted at any level, verbal or signed. The count grows through the spring signing period, and not every school publishes a full signing list, so the real count may be higher. Names are on the school’s College Pipeline card.'
+ 
+ export const VALUE_METRICS: ValueMetric[] = [
+   // =========================== Course Offerings ============================
+@@ -2655,7 +2655,7 @@ export const VALUE_METRICS: ValueMetric[] = [
+       },
+       cannon: {
+         kind: 'minimum',
+-        text: 'Cannon publishes no signing list, so the real count may be higher. Several of Cannon’s best-known athletes committed outside the Classes of 2024–2026 and are not counted here.',
++        text: 'Cannon publishes no full signing list, so the real count may be higher. Several of Cannon’s best-known athletes committed outside the Classes of 2024–2026 and are not counted here.',
+       },
+       'charlotte-christian': {
+         kind: 'minimum',
+@@ -2675,7 +2675,7 @@ export const VALUE_METRICS: ValueMetric[] = [
+       },
+       'gaston-day': {
+         kind: 'minimum',
+-        text: 'Anne Bradley Bing (’25) signed with South Carolina volleyball, an SEC program. Gaston Day publishes no signing list, so the real count may be higher.',
++        text: 'Anne Bradley Bing (’25) signed with South Carolina volleyball, an SEC program. Gaston Day publishes no full signing list, so the real count may be higher.',
+       },
+     },
+   },
+@@ -2706,7 +2706,7 @@ export const VALUE_METRICS: ValueMetric[] = [
+       },
+       cannon: {
+         kind: 'minimum',
+-        text: 'Cannon publishes no signing list, so the real count may be higher. Several of Cannon’s best-known athletes committed outside the Classes of 2024–2026 and are not counted here.',
++        text: 'Cannon publishes no full signing list, so the real count may be higher. Several of Cannon’s best-known athletes committed outside the Classes of 2024–2026 and are not counted here.',
+       },
+       'charlotte-christian': {
+         kind: 'minimum',
+@@ -2730,11 +2730,11 @@ export const VALUE_METRICS: ValueMetric[] = [
+       },
+       'gaston-day': {
+         kind: 'minimum',
+-        text: 'Both volleyball: Megan Brown (’24) at Wofford and Anne Bradley Bing (’25) at South Carolina. Gaston Day publishes no signing list, so the real count may be higher.',
++        text: 'Both volleyball: Megan Brown (’24) at Wofford and Anne Bradley Bing (’25) at South Carolina. Gaston Day publishes no full signing list, so the real count may be higher.',
+       },
+       'southlake-christian': {
+         kind: 'minimum',
+-        text: 'One in baseball and one in boys lacrosse. Nick Coggins (’24) went to UNC Wilmington, and Alex Ordoqui (’25) to VMI. SouthLake publishes no signing list, so the real count may be higher.',
++        text: 'One in baseball and one in boys lacrosse. Nick Coggins (’24) went to UNC Wilmington, and Alex Ordoqui (’25) to VMI. SouthLake publishes no full signing list, so the real count may be higher.',
+       },
+     },
+   },
+@@ -2774,22 +2774,22 @@ export const VALUE_METRICS: ValueMetric[] = [
+     topic: 'sports',
+     key: 'seniors-committed',
+     label: 'Current seniors committed',
+-    note: 'Class of 2027 athletes with a public college-athletics commitment at any level, verbal until signed. They join the rows above when the class graduates. Not every school publishes a full signing list, so the real count may be higher.',
++    note: 'Class of 2027 athletes with a public college-athletics commitment at any level, verbal or signed. They join the rows above when the class graduates. Not every school publishes a full signing list, so the real count may be higher.',
+     values: {
+-      cannon: '6', // Busby (Princeton), Drayton (Coastal Carolina), Sales (Ohio), K.Davis (Furman), Cooler (Villanova), Higbea (Brown) — all verbal, 2026-11-08
+-      'providence-day': '10', // Geathers (Florida), Galloway (Kentucky), Drummond (Nebraska), Cooper (Penn State), Poku-Kankam (Rutgers), Fletcher (Wake Forest), Boland (UNC swim), Dempsey (Charlotte), Hodson (Delaware), Abanquah (Elon); Howard (Dartmouth) and Hamid (Davidson) single-source leads · Thompson (CNU, LaxNumbers-only lead)
+-      'charlotte-catholic': '5', // Hedley (UNC lacrosse), Hucko (Auburn), McKain (Clemson), Hertzig (Yale), Drensek (Bucknell); Flynn, W.Johnson, Druhan, Leckner single-source leads
+-      'charlotte-christian': '1', // Parrish (NC State baseball); Struble, Covey Team 91-only leads
+-      'charlotte-latin': '1', // Greathouse (George Washington swim)
+-      'gaston-day': '1', // B.Smith (Stanford swim) — the AD confirmed it to the Observer; listed on the pipeline card as a verbal. Re-checked 2026-11-09; re-run after 2026-11-11
+-      'charlotte-country-day': '0', // none confirmed; leads: Blythe (Furman lacrosse), Hatcher (Saint Joseph’s lacrosse), both LaxNumbers-only; re-check after the 2026-11-11 signing period
+-      'covenant-day': '0', // none found (re-checked 2026-11-09 against all 2026-27 rosters); fall Lions News signing post not yet published — re-run after 2026-11-11
+-      'davidson-day': '0', // none found
+-      'carmel-christian': '0', // none found (re-checked 2026-11-09 against all 2026-27 rosters); no fall signing post yet — re-run after 2026-11-11
+-      'hickory-grove-christian': '0', // none found (re-checked 2026-11-09 against the 2026-27 rosters posted so far); re-run after 2026-11-11
++      cannon: '14', // 14 in source-material/sports/cannon/… Class of 2027.md: 10 D1, 1 D2, 3 D3; leads Underwood, T.Smith, Townsend (2027-01-02)
++      'providence-day': '20', // 20: 8 P4, 9 D1, 1 D2, 2 D3; leads Peavy, Cherry (2027-01-02)
++      'charlotte-catholic': '30', // 30: 5 P4, 9 D1, 6 D2, 10 D3; no leads (2027-01-02)
++      'charlotte-christian': '11', // 11: 3 P4, 3 D1, 2 D2, 3 D3; no leads (2027-01-02)
++      'charlotte-latin': '9', // 9: 3 P4, 5 D1, 1 D3; lead Rhodes (2027-01-02)
++      'gaston-day': '2', // 2: Smith (Stanford swim), Taylor (Jacksonville beach volleyball) (2027-01-02)
++      'charlotte-country-day': '4', // 4: 3 D1, 1 D3; leads Bianchi, Brown, Patterson, Mileham (2027-01-02)
++      'covenant-day': '4', // 4: 1 D2, 3 D3; no leads (2027-01-02)
++      'davidson-day': '2', // 2: both D3 tennis; lead Stockinger (2027-01-02)
++      'carmel-christian': '3', // 3: 1 D1, 2 D2; no leads (2027-01-02)
++      'hickory-grove-christian': '3', // 3: all D2; no leads (2027-01-02)
+       'charlotte-prep': null, // K-8
+       'trinity-episcopal': null, // K-8
+-      'southlake-christian': '0', // none confirmed 2026-12-27; lead: C.Williams (Palm Beach Atlantic lacrosse, LaxNumbers only). Re-run after the February and April 2027 signing periods
++      'southlake-christian': '5', // 5: 1 D1, 2 D2, 1 NAIA, 1 JUCO; no leads (2027-01-02)
+     },
+     quals: {
+       cannon: { kind: 'minimum', text: SENIORS_QUAL },
+diff --git a/src/data/sportsPrograms/cannon.ts b/src/data/sportsPrograms/cannon.ts
+index 3f20292..82f7a2e 100644
+--- a/src/data/sportsPrograms/cannon.ts
++++ b/src/data/sportsPrograms/cannon.ts
+@@ -238,7 +238,7 @@ export const cannon: SportsProgram = {
+     headline:
+       'Twenty-three known college commitments across 2024–26, twelve of them Division I and four Power 4. There may be more, because Cannon does not publish one full signing list.',
+     subhead:
+-      'Lacrosse leads the way. The three-time state champion Class of 2024 sent seven players on to college programs. Five of them went to Division I programs, including North Carolina, Brown and St. John’s. Basketball follows with a Miami signee and East Carolina, Elon and East Tennessee State commits. Six current seniors already hold public Division I commitments: Princeton, Coastal Carolina, Ohio, Furman, Villanova and Brown.',
++      'Lacrosse leads the way. The three-time state champion Class of 2024 sent seven players on to college programs. Five of them went to Division I programs, including North Carolina, Brown and St. John’s. Basketball follows with a Miami signee and East Carolina, Elon and East Tennessee State commits. Fourteen current seniors also hold public commitments. Ten of them are to Division I programs: Princeton, Coastal Carolina, Ohio, Georgetown, Villanova, Brown, Fairfield, George Washington, Appalachian State and Florida Atlantic.',
+     funnel: [
+       {
+         label: 'Committed to college athletics',
+@@ -258,7 +258,7 @@ export const cannon: SportsProgram = {
+       },
+     ],
+     funnelNote:
+-      'The true numbers may be higher than the ones on this card. Cannon does not publish a list of alumni playing in college. So these names come from college rosters and recruiting services rather than from the school. This card counts collegiate athletes, with or without a scholarship. Division III programs award no athletic scholarships.',
++      'The true numbers may be higher than the ones on this card. Cannon does not publish a list of alumni playing in college. So the 2024–26 names come from college rosters and recruiting services rather than from the school. This card counts collegiate athletes, with or without a scholarship. Division III programs award no athletic scholarships.',
+     sportBars: [
+       { sport: 'Boys Lacrosse', match: ['Boys Lacrosse'] },
+       { sport: 'Boys Basketball', match: ['Boys Basketball'] },
+@@ -306,7 +306,7 @@ export const cannon: SportsProgram = {
+       { cls: "'24", name: 'Tyler Martin', sport: 'Boys Basketball', college: 'Denison', conf: 'NCAC', level: 'D3' },
+       { cls: "'24", name: 'Liam Gibbons', sport: 'Boys Lacrosse', college: 'MIT', conf: 'NEWMAC', level: 'D3' },
+       { cls: "'24", name: 'Carter Cassidy', sport: 'Boys Lacrosse', college: 'DePauw', conf: 'NCAC', level: 'D3' },
+-      // Class of 2027 — public verbal commitments, not yet signed; not in the funnel or Compare
++      // Class of 2027 — public commitments, verbal or signed; not in the funnel or the window Compare rows
+       { cls: "'27", name: 'Brooke Busby', sport: 'Girls Basketball', college: 'Princeton', conf: 'Ivy', level: 'D1' },
+       { cls: "'27", name: 'Madison Drayton', sport: 'Girls Basketball', college: 'Coastal Carolina', conf: 'Sun Belt', level: 'D1' },
+       {
+@@ -318,12 +318,20 @@ export const cannon: SportsProgram = {
+         level: 'D1',
+         rank247: { national: 1359, state: 44, url: 'https://247sports.com/player/marcus-sales-jr-46150750/' },
+       },
+-      { cls: "'27", name: 'Kingston Davis', sport: 'Football', college: 'Furman', conf: 'Southern', level: 'D1' },
++      { cls: "'27", name: 'Kingston Davis', sport: 'Football', college: 'Georgetown', conf: 'Patriot', level: 'D1' },
+       { cls: "'27", name: 'Tripp Cooler', sport: 'Swimming', college: 'Villanova', conf: 'Big East', level: 'D1' },
+       { cls: "'27", name: 'Hudson Higbea', sport: 'Boys Lacrosse', college: 'Brown', conf: 'Ivy', level: 'D1' },
++      { cls: "'27", name: 'Linden Sonnefeld', sport: 'Girls Tennis', college: 'Fairfield', conf: 'MAAC', level: 'D1' },
++      { cls: "'27", name: 'Addison Maynor', sport: 'Girls Lacrosse', college: 'George Washington', conf: 'Atlantic 10', level: 'D1' },
++      { cls: "'27", name: 'Victoria Marion', sport: 'Track & Field', college: 'Appalachian State', conf: 'Sun Belt', level: 'D1' },
++      { cls: "'27", name: 'Layla Wagner', sport: 'Softball', college: 'Florida Atlantic', conf: 'American', level: 'D1' },
++      { cls: "'27", name: 'Sebastian Dally', sport: 'Boys Soccer', college: 'Mars Hill', conf: 'SAC', level: 'D2' },
++      { cls: "'27", name: 'Kircher Bracksieck', sport: 'Boys Lacrosse', college: 'Denison', conf: 'NCAC', level: 'D3' },
++      { cls: "'27", name: 'Kate Martin', sport: 'Girls Lacrosse', college: 'Washington & Lee', conf: 'ODAC', level: 'D3' },
++      { cls: "'27", name: 'Bella Chiemprabha', sport: 'Track / XC', college: 'Oberlin', conf: 'NCAC', level: 'D3' },
+     ],
+     rosterNote:
+-      'The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until these athletes sign. They are counted in Current seniors committed. JUCO = junior college, a two-year college.',
++      'The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed. JUCO = junior college, a two-year college.',
+     sources: [
+       {
+         label: 'Charlotte-area signing day roundup',
+@@ -387,6 +395,13 @@ export const cannon: SportsProgram = {
+       { label: 'Skidmore — men’s lacrosse roster (JT Murphy)', url: 'https://skidmoreathletics.com/sports/mens-lacrosse/roster' },
+       { label: 'William Smith — 2025 volleyball roster (Lily Wittgraefe)', url: 'https://hwsathletics.com/sports/womens-volleyball/roster/2025' },
+       { label: 'Team 91 Charlotte — The Scoop: the 2027 commitments (Higbea)', url: 'https://team91charlotte.substack.com/p/the-scoop-the-commitments' },
++      { label: 'cannonschool.org — Cannon seniors celebrate signing days, November and December 2026', url: 'https://www.cannonschool.org/news-and-stories/in-the-news-details/~board/cannon-news-cougar-news-internal-sources/post/seven-cannon-seniors-celebrate-fall-signing-day' },
++      { label: 'Georgetown — 2027 football signing class (Kingston Davis)', url: 'https://guhoyas.com/news/2026/12/14/georgetown-football-signs-22-national-letters-of-intent.aspx' },
++      { label: 'Cannon softball on Instagram — Layla Wagner signs with Florida Atlantic', url: 'https://www.instagram.com/p/Dgpzj3Zxs8F/' },
++      { label: 'LaxNumbers — Cannon School boys lacrosse recruits, 2027 (Higbea, Bracksieck)', url: 'https://www.laxnumbers.com/team_info.php?y=2027&t=12767&s=2' },
++      { label: 'Team 91 Charlotte — The Scoop: our guys (Bracksieck)', url: 'https://team91charlotte.substack.com/p/the-scoop-our-guys' },
++      { label: 'Charlotte Style — Class of 2027 commitments (Martin)', url: 'https://www.stylelacrosse.com/commitments' },
++      { label: 'LaxNumbers — women’s recruits, 2027 (Martin)', url: 'https://www.laxnumbers.com/recruits.php' },
+     ],
+   },
+ 
+diff --git a/src/data/sportsPrograms/carmel-christian.ts b/src/data/sportsPrograms/carmel-christian.ts
+index c05c94f..98bb1d1 100644
+--- a/src/data/sportsPrograms/carmel-christian.ts
++++ b/src/data/sportsPrograms/carmel-christian.ts
+@@ -268,9 +268,13 @@ export const carmelChristian: SportsProgram = {
+       { cls: "'24", name: 'Jazmyne Slay', sport: 'Volleyball', college: 'Winston-Salem State', conf: 'CIAA', level: 'D2' },
+       { cls: "'24", name: 'Owen Akers', sport: 'Tennis', college: 'Johns Hopkins', conf: 'Centennial', level: 'D3' },
+       { cls: "'24", name: 'Cole Bryant', sport: 'Golf', college: 'Randolph-Macon', conf: 'ODAC', level: 'D3' },
++      // Class of 2027 — public commitments, verbal or signed; not in the funnel or the window Compare rows
++      { cls: "'27", name: 'Mason Frey', sport: 'Boys Soccer', college: 'Navy', conf: 'Patriot', level: 'D1' },
++      { cls: "'27", name: 'Sophie Lorraine', sport: 'Swimming', college: 'Carson-Newman', conf: 'SAC', level: 'D2' },
++      { cls: "'27", name: 'Cailyn Houghton', sport: 'Acrobatics & Tumbling', college: 'Gannon', conf: 'PSAC', level: 'D2' },
+     ],
+     rosterNote:
+-      'Every row is from the school’s own "Next Steps" signee list or its signing-day and news posts. This site added the level labels (P4 / D1 / D2 / D3 / NAIA) and conferences from each college’s status. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2026 rows are the signees the school has announced so far. The school’s list for that class is not yet published.',
++      'Every row is from the school’s own "Next Steps" signee list or its signing-day and news posts. This site added the level labels (P4 / D1 / D2 / D3 / NAIA) and conferences from each college’s status. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2026 rows are the signees the school has announced so far. The school’s list for that class is not yet published. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.',
+     sources: [
+       { label: 'carmelchristianathletics.org — Next Steps (college commits)', url: NEXT_STEPS },
+       {
+@@ -280,6 +284,9 @@ export const carmelChristian: SportsProgram = {
+       { label: 'carmelchristian.org — James Wood commits to WVU Tech', url: 'https://www.carmelchristian.org/apps/news/show_news.jsp?REC_ID=1030111&id=0' },
+       { label: 'South Carolina — men’s tennis roster (Gabe Avram)', url: 'https://gamecocksonline.com/sports/mten/roster/' },
+       { label: 'HighSchoolOT — NC boys tennis recruiting tracker', url: 'https://www.highschoolot.com/story/north-carolina-high-school-boys-tennis-recruiting-tracker/21296827/' },
++      { label: 'Carmel Christian on Instagram — signing day, November 10, 2026', url: 'https://www.instagram.com/p/Dfk0oP1DEkx/' },
++      { label: 'Charlotte Soccer Academy — Class of 2027 commitments (Frey)', url: 'https://charlottesocceracademy.com/commitments-and-alumni/' },
++      { label: 'Gannon — acrobatics & tumbling is an NCAA championship sport', url: 'https://gannonsports.com/news/2026/1/16/general-gannon-celebrates-ncaa-championship-status-for-acrobatics-tumbling.aspx' },
+     ],
+   },
+ 
+diff --git a/src/data/sportsPrograms/charlotte-catholic.ts b/src/data/sportsPrograms/charlotte-catholic.ts
+index 384f6e2..d820490 100644
+--- a/src/data/sportsPrograms/charlotte-catholic.ts
++++ b/src/data/sportsPrograms/charlotte-catholic.ts
+@@ -262,7 +262,7 @@ export const charlotteCatholic: SportsProgram = {
+   pipeline: {
+     headline: '54 known college athletes across three graduating classes — 39 of them Division I and 15 Power Four.',
+     subhead:
+-      'Every athlete below is named in a signing-day article, a newspaper signing list or the college’s own roster.',
++      'Every athlete below from the Classes of 2024–2026 is named in a signing-day article, a newspaper signing list or the college’s own roster.',
+     funnel: [
+       { label: 'Student body', hint: 'grades 9–12, 2023–24', count: '1,330', width: 1.0, shade: 'pale' },
+       { label: 'Alumni who played in college', hint: 'NCAA / NAIA / JUCO, all years', count: '1000+', width: 0.62, shade: 'pale' },
+@@ -271,7 +271,7 @@ export const charlotteCatholic: SportsProgram = {
+       { label: 'Power Four', hint: 'ACC · Big Ten · Big 12 · SEC, plus Notre Dame', derive: 'p4', width: 0.13, shade: 'full' },
+     ],
+     funnelNote:
+-      'The 1000+ figure is the school’s own all-time count. It is not limited to these three classes, so it counts a different span of years from the rows beneath it. CCHS holds separate fall, winter and spring signing days and publishes no combined list. So athletes appear here once a signing article, a newspaper signing list or the college’s own roster names them. The real count may be higher.',
++      'The 1000+ figure is the school’s own all-time count. It is not limited to these three classes, so it counts a different span of years from the rows beneath it. CCHS holds separate fall, winter and spring signing days and publishes no combined list. So graduates appear here once a signing article, a newspaper signing list or the college’s own roster names them. The real count may be higher.',
+     sportBars: [
+       { sport: 'Baseball', match: ['Baseball'] },
+       { sport: 'Football', match: ['Football'] },
+@@ -348,15 +348,40 @@ export const charlotteCatholic: SportsProgram = {
+       { cls: "'24", name: 'Charlotte Bergman', sport: 'Tennis', college: 'Belmont Abbey College', conf: 'Conference Carolinas', level: 'D2' },
+       { cls: "'24", name: 'Brody Roderick', sport: 'Baseball', college: 'Southern Wesleyan University', conf: 'Conference Carolinas', level: 'D2' },
+       { cls: "'24", name: 'Molly Haskell', sport: 'Field hockey', college: 'Sewanee', conf: 'SAA', level: 'D3' },
+-      // Class of 2027 — public verbal commitments, not yet signed; not in the funnel or Compare
++      // Class of 2027 — public commitments, verbal or signed; not in the funnel or the window Compare rows
+       { cls: "'27", name: 'James Hedley', sport: 'Lacrosse', college: 'University of North Carolina', conf: 'ACC', level: 'P4' },
+       { cls: "'27", name: 'John Hucko', sport: 'Baseball', college: 'Auburn University', conf: 'SEC', level: 'P4' },
+       { cls: "'27", name: 'Griffin McKain', sport: 'Baseball', college: 'Clemson University', conf: 'ACC', level: 'P4' },
+       { cls: "'27", name: 'Madi Hertzig', sport: 'Swim & dive', college: 'Yale University', conf: 'Ivy', level: 'D1' },
+-      { cls: "'27", name: 'Emmett Drensek', sport: 'Soccer', college: 'Bucknell University', conf: 'Patriot', level: 'D1' },
++      { cls: "'27", name: 'Emmett Drensek', sport: 'Lacrosse', college: 'Bucknell University', conf: 'Patriot', level: 'D1' },
++      { cls: "'27", name: 'Ellie Druhan', sport: 'Swim & dive', college: 'Vanderbilt University', conf: 'SEC', level: 'P4' },
++      { cls: "'27", name: 'Reagan Leckner', sport: 'Swim & dive', college: 'West Virginia University', conf: 'Big 12', level: 'P4' },
++      { cls: "'27", name: 'Jason Leonard', sport: 'Lacrosse', college: 'Air Force Academy', conf: 'ASUN', level: 'D1' },
++      { cls: "'27", name: 'Elysia Dempsey', sport: 'Soccer', college: 'Furman University', conf: 'Southern', level: 'D1' },
++      { cls: "'27", name: 'Savanna Leckner', sport: 'Soccer', college: 'Radford University', conf: 'Big South', level: 'D1' },
++      { cls: "'27", name: 'Addison Thibodeau', sport: 'Soccer', college: 'Western Kentucky University', conf: 'CUSA', level: 'D1' },
++      { cls: "'27", name: 'Luke Danser', sport: 'Baseball', college: 'University of Dayton', conf: 'Atlantic 10', level: 'D1' },
++      { cls: "'27", name: 'Will Johnson', sport: 'Football', college: 'Davidson College', conf: 'Pioneer', level: 'D1' },
++      { cls: "'27", name: 'Aidan Flynn', sport: 'Football', college: 'Columbia University', conf: 'Ivy', level: 'D1' },
++      { cls: "'27", name: 'Alex Trautman', sport: 'Baseball', college: 'Florida Southern College', conf: 'SSC', level: 'D2' },
++      { cls: "'27", name: 'Chatham Riginos', sport: 'Baseball', college: 'Wingate University', conf: 'SAC', level: 'D2' },
++      { cls: "'27", name: 'Ethan Love', sport: 'Baseball', college: 'Lees-McRae College', conf: 'Conference Carolinas', level: 'D2' },
++      { cls: "'27", name: 'Taber Borst', sport: 'Lacrosse', college: 'Catawba College', conf: 'SAC', level: 'D2' },
++      { cls: "'27", name: 'Brooke McLain', sport: 'Soccer', college: 'Erskine College', conf: 'Conference Carolinas', level: 'D2' },
++      { cls: "'27", name: 'Piper Glossner', sport: 'Softball', college: 'Belmont Abbey College', conf: 'Conference Carolinas', level: 'D2' },
++      { cls: "'27", name: 'Jack Smanda', sport: 'Baseball', college: 'Catholic University', conf: 'Landmark', level: 'D3' },
++      { cls: "'27", name: 'Xander Letizia', sport: 'Baseball', college: 'Catholic University', conf: 'Landmark', level: 'D3' },
++      { cls: "'27", name: 'Joseph Swift', sport: 'Baseball', college: 'Pfeiffer University', conf: 'USA South', level: 'D3' },
++      { cls: "'27", name: 'Braden Mathis', sport: 'Soccer', college: 'Sewanee', conf: 'SAA', level: 'D3' },
++      { cls: "'27", name: 'Rex Bumgarner', sport: 'Soccer', college: 'Dickinson College', conf: 'Centennial', level: 'D3' },
++      { cls: "'27", name: 'Bear Brensinger', sport: 'Soccer', college: 'Arcadia University', conf: 'MAC Freedom', level: 'D3' },
++      { cls: "'27", name: 'Fallon Leckner', sport: 'Soccer', college: 'Saint Francis University (Pa.)', conf: 'PAC', level: 'D3' },
++      { cls: "'27", name: 'Madison Miller', sport: 'Soccer', college: 'Franklin & Marshall College', conf: 'Centennial', level: 'D3' },
++      { cls: "'27", name: 'Madison Schwartz', sport: 'Field hockey', college: 'Tufts University', conf: 'NESCAC', level: 'D3' },
++      { cls: "'27", name: 'James Pawlowski', sport: 'Lacrosse', college: 'Denison University', conf: 'NCAC', level: 'D3' },
+     ],
+     rosterNote:
+-      'Cannon Ridinger graduated from CCHS after earlier attending Charlotte Country Day and Hotchkiss. He is counted once, under CCHS, the school he graduated from. Evan MacIntyre is counted as P4. Three athletes were named on signing lists or by recruiting sites: Mary Catherine Farley (Wofford), Audrey Pardue (Georgetown) and Conor Clendenin (Ithaca). They have not appeared on those colleges’ rosters and are excluded from every count. The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or the Power 4 and Division I rows until those athletes sign.',
++      'Cannon Ridinger graduated from CCHS after earlier attending Charlotte Country Day and Hotchkiss. He is counted once, under CCHS, the school he graduated from. Evan MacIntyre is counted as P4. Three athletes were named on signing lists or by recruiting sites: Mary Catherine Farley (Wofford), Audrey Pardue (Georgetown) and Conor Clendenin (Ithaca). They have not appeared on those colleges’ rosters and are excluded from every count. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.',
+     sources: [
+       { label: "NCES Private School Survey, 2023–24 (enrollment)", url: "https://nces.ed.gov/surveys/pss/privateschoolsearch/school_detail.asp?Search=1&SchoolName=Charlotte+Catholic&State=37&ID=01010823" },
+       { label: 'catholicnewsherald.com — 15 CCHS student-athletes commit (Nov 2023, Class of 2024)', url: SIGN24 },
+@@ -374,7 +399,6 @@ export const charlotteCatholic: SportsProgram = {
+       { label: 'Prep Baseball Report — North Carolina Class of 2027 rankings', url: 'https://www.prepbaseballreport.com/rankings/NC/North-Carolina-class-of-2027' },
+       { label: 'SwimSwam — Madi Hertzig chooses Yale (2027)', url: 'https://swimswam.com/nc-high-school-6a-state-champ-madi-hertzig-chooses-yale-2027/' },
+       { label: 'Charlotte Observer via Yahoo — 2026–27 Charlotte-area swimming preview', url: 'https://sports.yahoo.com/articles/best-high-school-swimmers-charlotte-100000360.html' },
+-      { label: 'TopDrawerSoccer — recruiting roundup, Dec. 8–14, 2025 (Drensek)', url: 'https://www.topdrawersoccer.com/club-soccer-articles/recruiting-roundup:-december-8-14_aid55451' },
+       { label: 'Charlotte Observer via Yahoo — early football signing list (Dec 2023, Class of 2024)', url: 'https://ca.news.yahoo.com/national-signing-day-where-observer-104500782.html' },
+       { label: 'Charlotte Observer via Yahoo — early football signing list (Dec 2024, Class of 2025)', url: 'https://sports.yahoo.com/articles/where-charlotte-area-football-players-113000707.html' },
+       { label: 'arizonawildcats.com — Arizona baseball 2026 signing class (Quinn O’Rourke)', url: 'https://arizonawildcats.com/news/2025/11/12/arizona-baseball-unveils-15-man-2026-signing-class.aspx' },
+@@ -384,6 +408,17 @@ export const charlotteCatholic: SportsProgram = {
+       { label: 'gopack.com — NC State baseball roster (Gornet)', url: 'https://gopack.com/sports/baseball/roster' },
+       { label: 'HighSchoolOT — NC recruiting trackers, by sport', url: 'https://www.highschoolot.com/story/recruiting-tracker-see-where-nc-s-high-school-athletes-are-committed-to-play/21296096/' },
+       { label: 'RealGM — Charlotte Catholic High School basketball players', url: 'https://basketball.realgm.com/highschool/teams/2034/Charlotte-Catholic-High-School-NC' },
++      { label: 'Charlotte Catholic on Instagram — 25 student-athletes at signing day, November 11, 2026', url: 'https://www.instagram.com/p/DfnONCtGBTL/' },
++      { label: 'Charlotte Observer via Yahoo — fall signing list, November 2026', url: 'https://sports.yahoo.com/articles/where-charlotte-area-high-school-103000087.html' },
++      { label: 'Charlotte Catholic boys lacrosse on Instagram — signing day, November 2026', url: 'https://www.instagram.com/p/DfnZLzemfeK/' },
++      { label: 'Charlotte Catholic boys lacrosse on Instagram — Taber Borst to Catawba', url: 'https://www.instagram.com/p/DdcG_yoHOn5/' },
++      { label: 'Charlotte Catholic baseball on Instagram — Ethan Love to Lees-McRae', url: 'https://www.instagram.com/p/Dg5-J1yAEJJ/' },
++      { label: 'Team 91 Charlotte — Class of 2027 commitments (Drensek, Leonard, Pawlowski)', url: 'https://charlotte.team91lacrosse.com/commitments/' },
++      { label: 'LaxNumbers — Charlotte Catholic boys lacrosse recruits, 2027 (Pawlowski)', url: 'https://www.laxnumbers.com/team_info.php?y=2027&t=12753&s=2' },
++      { label: 'Davidson Football on X — Will Johnson signs', url: 'https://x.com/DavidsonFB/status/2128888171182358839' },
++      { label: 'NC Football News — recruiting roundup (Johnson, Flynn)', url: 'https://ncfootballnews.com/nc-recruiting-roundup-north-carolina-central-lands-two-fierce-defenders-2027-commitments/' },
++      { label: 'Prep Redzone — Aidan Flynn', url: 'https://prepredzone.com/player/aidan-flynn/' },
++      { label: 'Bowling Green Daily News — Western Kentucky soccer’s six signees (Thibodeau)', url: 'https://bgdailynews.com/2026/11/17/wku-announces-six-signees-for-class-of-2027/' },
+     ],
+   },
+ 
+diff --git a/src/data/sportsPrograms/charlotte-christian.ts b/src/data/sportsPrograms/charlotte-christian.ts
+index 67bdc3c..19eac57 100644
+--- a/src/data/sportsPrograms/charlotte-christian.ts
++++ b/src/data/sportsPrograms/charlotte-christian.ts
+@@ -321,11 +321,21 @@ export const charlotteChristian: SportsProgram = {
+       { cls: "'24", name: 'Thomas McNally', sport: 'Golf', college: 'Guilford', conf: 'ODAC', level: 'D3' },
+       { cls: "'24", name: 'Connor Natwick', sport: 'Golf', college: 'Sewanee', conf: 'SAA', level: 'D3' },
+       { cls: "'24", name: 'Oliver Tobin', sport: 'Golf', college: 'Hampden-Sydney', conf: 'ODAC', level: 'D3' },
+-      // Class of 2027 — public verbal commitments, not yet signed; not in the funnel or Compare
++      // Class of 2027 — public commitments, verbal or signed; not in the funnel or the window Compare rows
+       { cls: "'27", name: 'Will Parrish', sport: 'Baseball', college: 'NC State', conf: 'ACC', level: 'P4' },
++      { cls: "'27", name: 'Matty Carroll', sport: 'Baseball', college: 'Maryland', conf: 'Big Ten', level: 'P4' },
++      { cls: "'27", name: 'Clete Saylor', sport: 'Track & Field', college: 'Boston College', conf: 'ACC', level: 'P4' },
++      { cls: "'27", name: 'Jake Ciampi', sport: 'Baseball', college: 'UNC Asheville', conf: 'Big South', level: 'D1' },
++      { cls: "'27", name: 'Austin Bradway', sport: 'Boys Basketball', college: 'Queens (Charlotte)', conf: 'ASUN', level: 'D1' },
++      { cls: "'27", name: 'Anthony Barrino', sport: 'Football', college: 'Wofford', conf: 'Southern', level: 'D1' },
++      { cls: "'27", name: 'Corbin Corum', sport: 'Lacrosse', college: 'Pace', conf: 'NE10', level: 'D2' },
++      { cls: "'27", name: 'Sydney Fox', sport: 'Lacrosse', college: 'Palm Beach Atlantic', conf: 'SSC', level: 'D2' },
++      { cls: "'27", name: 'Silas Jackson', sport: 'Boys Basketball', college: 'Grove City', conf: 'PAC', level: 'D3' },
++      { cls: "'27", name: 'Landry Struble', sport: 'Lacrosse', college: 'Washington & Lee', conf: 'ODAC', level: 'D3' },
++      { cls: "'27", name: 'Chase Covey', sport: 'Lacrosse', college: 'Grove City', conf: 'PAC', level: 'D3' },
+     ],
+     rosterNote:
+-      'The school’s published commitment list runs through the Class of 2025. The Class of 2026 rows are confirmed on the colleges’ own rosters and in the school’s announcements. This site added the level labels and conferences from each college’s NCAA status. The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or the Power 4 and Division I rows until those athletes sign.',
++      'The school’s published commitment list runs through the Class of 2025. The Class of 2026 rows are confirmed on the colleges’ own rosters and in the school’s announcements. This site added the level labels and conferences from each college’s NCAA status. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.',
+     sources: [
+       { label: 'charlottechristian.com — Knights in College', url: ACCOLADES },
+       {
+@@ -344,6 +354,18 @@ export const charlotteChristian: SportsProgram = {
+       { label: 'Gardner-Webb — baseball adds nine (Jack Beard)', url: 'https://gwusports.com/news/2025/11/14/gardner-webb-baseball-announces-the-addition-of-nine-athletes' },
+       { label: 'Nebraska — football roster (Jamal Rule)', url: 'https://huskers.com/sports/football/roster' },
+       { label: 'Elon — 2026 football roster (Cohen and Ryder Kilgannon)', url: 'https://elonphoenix.com/sports/football/roster/2026' },
++      { label: 'Charlotte Christian on Instagram — Will Parrish signs with NC State', url: 'https://www.instagram.com/p/DfsERHutp0e/' },
++      { label: 'Charlotte Christian on Instagram — Matty Carroll signs with Maryland', url: 'https://www.instagram.com/p/DfsDiZGMdXP/' },
++      { label: 'Charlotte Christian on Instagram — Jake Ciampi signs with UNC Asheville', url: 'https://www.instagram.com/p/DfsEHnCBBzy/' },
++      { label: 'Charlotte Christian on Instagram — Austin Bradway signs with Queens', url: 'https://www.instagram.com/p/DfsEbTRBRSk/' },
++      { label: 'Charlotte Christian on Instagram — Silas Jackson signs with Grove City', url: 'https://www.instagram.com/p/DfsEo5sORYR/' },
++      { label: 'Charlotte Christian on Instagram — Corbin Corum signs with Pace', url: 'https://www.instagram.com/p/DfsE45GvUNH/' },
++      { label: 'Charlotte Christian on Instagram — Clete Saylor signs with Boston College', url: 'https://www.instagram.com/p/DfsFFQQhwiB/' },
++      { label: 'Charlotte Christian football on Instagram — Anthony Barrino signs with Wofford', url: 'https://www.instagram.com/p/DgdJFBNubwu/' },
++      { label: 'Team 91 Charlotte — Class of 2027 commitments (Struble, Covey)', url: 'https://charlotte.team91lacrosse.com/commitments/' },
++      { label: 'LaxNumbers — Charlotte Christian boys lacrosse recruits, 2027 (Corum, Struble, Covey)', url: 'https://www.laxnumbers.com/team_info.php?y=2027&t=12770&s=2' },
++      { label: 'Charlotte Style — Class of 2027 commitments (Fox)', url: 'https://www.stylelacrosse.com/commitments' },
++      { label: 'LaxNumbers — women’s recruits, 2027 (Fox)', url: 'https://www.laxnumbers.com/recruits.php' },
+     ],
+   },
+ 
+diff --git a/src/data/sportsPrograms/charlotte-country-day.ts b/src/data/sportsPrograms/charlotte-country-day.ts
+index ebc791f..582dc8b 100644
+--- a/src/data/sportsPrograms/charlotte-country-day.ts
++++ b/src/data/sportsPrograms/charlotte-country-day.ts
+@@ -333,9 +333,14 @@ export const charlotteCountryDay: SportsProgram = {
+       { cls: "'24", name: 'Campbell Baumgartner', sport: 'Swimming', college: 'Connecticut College', conf: 'NESCAC', level: 'D3' },
+       { cls: "'24", name: 'Amare Bethel', sport: 'Boys Basketball', college: 'Metropolitan State', conf: 'RMAC', level: 'D2' },
+       { cls: "'24", name: 'Kendall Blount', sport: 'Cheer', college: 'Louisville', conf: '—', level: 'Other' },
++      // Class of 2027 — public commitments, verbal or signed; not in the funnel or the window Compare rows
++      { cls: "'27", name: 'Holland Wilkins', sport: 'Field Hockey', college: 'Harvard', conf: 'Ivy', level: 'D1' },
++      { cls: "'27", name: 'Katy Blythe', sport: 'Girls Lacrosse', college: 'Furman', conf: 'Big South', level: 'D1' },
++      { cls: "'27", name: 'Harris Hatcher', sport: 'Boys Lacrosse', college: 'Saint Joseph’s', conf: 'Atlantic 10', level: 'D1' },
++      { cls: "'27", name: 'Ella Biber', sport: 'Swimming', college: 'Denison', conf: 'NCAC', level: 'D3' },
+     ],
+     rosterNote:
+-      'This site added the level labels and conferences. These labels are not on the school’s published roster. P4 = SEC · Big Ten · ACC · Big 12. Other marks a college cheer signee. Cheer is not an NCAA sport, so she counts in the funnel total but not in the Division I or Power 4 counts.',
++      'This site added the level labels and conferences. These labels are not on the school’s published roster. P4 = SEC · Big Ten · ACC · Big 12. Other marks a college cheer signee. Cheer is not an NCAA sport, so she counts in the funnel total but not in the Division I or Power 4 counts. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.',
+     sources: [
+       {
+         label: 'charlottecountryday.org — Collegiate Athletics',
+@@ -359,6 +364,14 @@ export const charlotteCountryDay: SportsProgram = {
+         label: 'University of Tampa — 2025–26 men’s basketball incoming class (Carlin Parker)',
+         url: 'https://tampaspartans.com/sports/mbkb/2025-26/releases/20250826kc8vro',
+       },
++      { label: 'Charlotte Observer via Yahoo — All-Observer field hockey team, 2026 (Wilkins)', url: 'https://sports.yahoo.com/high-school-sports/articles/top-field-hockey-players-region-100000863.html' },
++      { label: 'MAX Field Hockey — North Carolina commitments, 2027 (Wilkins)', url: 'https://maxfh.longstreth.com/college-commitments/?view=grid&class=2027&state=NC' },
++      { label: 'LaxNumbers — Charlotte Country Day girls lacrosse recruits, 2027 (Blythe)', url: 'https://www.laxnumbers.com/team_info.php?y=2027&t=22579&s=2' },
++      { label: 'Ultimate Lacrosse Charlotte — commitments (Blythe)', url: 'https://ultimategoallacrosse.com/charlotte' },
++      { label: 'LaxNumbers — Charlotte Country Day boys lacrosse recruits, 2027 (Hatcher)', url: 'https://www.laxnumbers.com/team_info.php?y=2027&t=12769&s=2' },
++      { label: 'Team Carolina Lacrosse — commitments (Hatcher)', url: 'https://www.laxteamcarolina.com/commitments.html' },
++      { label: 'Charlotte Observer via Yahoo — 2026–27 Charlotte-area swimming preview', url: 'https://sports.yahoo.com/articles/best-high-school-swimmers-charlotte-100000360.html' },
++      { label: 'SwimSwam — Denison’s 2027 swimming class (Biber)', url: 'https://swimswam.com/denison-adds-futures-finalist-harper-rushton-to-2027-recruiting-class/' },
+     ],
+   },
+ 
+diff --git a/src/data/sportsPrograms/charlotte-latin.ts b/src/data/sportsPrograms/charlotte-latin.ts
+index 222d2c6..4db2718 100644
+--- a/src/data/sportsPrograms/charlotte-latin.ts
++++ b/src/data/sportsPrograms/charlotte-latin.ts
+@@ -397,11 +397,19 @@ export const charlotteLatin: SportsProgram = {
+       { cls: "'24", name: 'Jordan Pence', sport: 'Football', college: 'Hampden-Sydney', conf: 'ODAC', level: 'D3' },
+       { cls: "'24", name: 'James Peters', sport: 'Baseball', college: 'Wooster', conf: 'NCAC', level: 'D3' },
+       { cls: "'24", name: 'Nic Levy', sport: 'Boys Basketball', college: 'Johnson & Wales', conf: 'GNAC', level: 'D3' },
+-      // Class of 2027 — public verbal commitments, not yet signed; not in the funnel or Compare
++      // Class of 2027 — public commitments, verbal or signed; not in the funnel or the window Compare rows
+       { cls: "'27", name: 'Thomas Greathouse', sport: 'Swimming', college: 'George Washington', conf: 'Atlantic 10', level: 'D1' },
++      { cls: "'27", name: 'Maria Champion', sport: 'Swimming', college: 'Texas A&M', conf: 'SEC', level: 'P4' },
++      { cls: "'27", name: 'Cooper Holland', sport: 'Baseball', college: 'NC State', conf: 'ACC', level: 'P4' },
++      { cls: "'27", name: 'Graham Wagner', sport: 'Golf', college: 'Virginia Tech', conf: 'ACC', level: 'P4' },
++      { cls: "'27", name: 'DJ Douglas', sport: 'Football', college: 'Army', conf: 'American', level: 'D1' },
++      { cls: "'27", name: 'Peyton Booker', sport: 'Baseball', college: 'Queens (Charlotte)', conf: 'ASUN', level: 'D1' },
++      { cls: "'27", name: 'Tyler Dugan', sport: 'Swimming', college: 'Colgate', conf: 'Patriot', level: 'D1' },
++      { cls: "'27", name: 'Margaret Piasecki', sport: 'Field Hockey', college: 'Georgetown', conf: 'Big East', level: 'D1' },
++      { cls: "'27", name: 'Troy Logan', sport: 'Football', college: 'Denison', conf: 'NCAC', level: 'D3' },
+     ],
+     rosterNote:
+-      'P4 = SEC · Big Ten · ACC · Big 12. Other marks the three Class of 2025 signees to college dance and cheer teams. Neither is an NCAA sport, so they count in the funnel total but not in the Division I or Power 4 counts. The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or the Power 4 and Division I rows until those athletes sign.',
++      'P4 = SEC · Big Ten · ACC · Big 12. Other marks the three Class of 2025 signees to college dance and cheer teams. Neither is an NCAA sport, so they count in the funnel total but not in the Division I or Power 4 counts. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.',
+     sources: [
+       {
+         label: 'clshawks.com — 2026 signing day',
+@@ -422,6 +430,10 @@ export const charlotteLatin: SportsProgram = {
+       },
+       { label: 'SwimSwam — Thomas Greathouse verbals to George Washington for fall 2027', url: 'https://swimswam.com/north-carolina-hs-state-champion-thomas-greathouse-verbals-to-george-washington-for-fall-2027/' },
+       { label: 'Charlotte Observer via Yahoo — 2026–27 Charlotte-area swimming preview', url: 'https://sports.yahoo.com/articles/best-high-school-swimmers-charlotte-100000360.html' },
++      { label: 'clshawks.com — November 2026 signing day', url: 'https://clshawks.com/news/2026/11/12/baseball-seven-hawks-celebrated-with-signing-day.aspx' },
++      { label: 'clshawks.com — DJ Douglas, football', url: 'https://clshawks.com/sports/football/roster/dj-douglas/6487' },
++      { label: 'clshawks.com — Troy Logan, football', url: 'https://clshawks.com/sports/football/roster/troy-logan/6495' },
++      { label: 'Charlotte Observer via Yahoo — football signing list, December 2026', url: 'https://sports.yahoo.com/college-football/articles/where-charlotte-area-football-players-100000248.html' },
+     ],
+   },
+ 
+diff --git a/src/data/sportsPrograms/covenant-day.ts b/src/data/sportsPrograms/covenant-day.ts
+index 083b257..957c650 100644
+--- a/src/data/sportsPrograms/covenant-day.ts
++++ b/src/data/sportsPrograms/covenant-day.ts
+@@ -271,9 +271,14 @@ export const covenantDay: SportsProgram = {
+       { cls: "'26", name: 'Luke Thompson', sport: 'Basketball', college: 'Macalester', conf: 'MIAC', level: 'D3' },
+       { cls: "'26", name: 'Jalen Boyd', sport: 'Baseball', college: 'Paul D. Camp CC', conf: 'NJCAA', level: 'JUCO' },
+       { cls: "'26", name: 'Matthew Dorsey', sport: 'Baseball', college: 'Wake Tech CC', conf: 'NJCAA', level: 'JUCO' },
++      // Class of 2027 — public commitments, verbal or signed; not in the funnel or the window Compare rows
++      { cls: "'27", name: 'Ethan Frazier', sport: 'Baseball', college: 'Erskine', conf: 'Conference Carolinas', level: 'D2' },
++      { cls: "'27", name: 'Ann Randolph Bryan', sport: 'Field Hockey', college: 'Hamilton', conf: 'NESCAC', level: 'D3' },
++      { cls: "'27", name: 'Anne Gordon Smith', sport: 'Swimming', college: 'Dickinson', conf: 'Centennial', level: 'D3' },
++      { cls: "'27", name: 'Ben Keefer', sport: 'Volleyball', college: 'Calvin', conf: 'MCVL', level: 'D3' },
+     ],
+     rosterNote:
+-      'Compiled from the school’s own Lions News signing articles (September 2024 through April 2026) and its Lions Beyond CDS alumni lists. Each row shows the college the athlete went to out of Covenant Day. This site confirmed the levels and conferences for each college. JUCO = junior college, a two-year college.',
++      'The 2024–26 rows come from the school’s own Lions News signing articles (September 2024 through April 2026) and its Lions Beyond CDS alumni lists. Each of those rows shows the college the athlete went to out of Covenant Day. This site confirmed the levels and conferences for each college. JUCO = junior college, a two-year college. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.',
+     sources: [
+       {
+         label: 'covenantday.org — 2 student-athletes commit to D1 schools (Eaton, Marcus)',
+@@ -295,6 +300,11 @@ export const covenantDay: SportsProgram = {
+       { label: 'Wisconsin Lutheran — 2025 football roster (Jakota Hase)', url: 'https://wlcsports.com/sports/football/roster/2025' },
+       { label: 'Appalachian State — 2026 baseball roster (Grant Gardner)', url: 'https://appstatesports.com/sports/baseball/roster/2026' },
+       { label: 'Charlotte — 2025 football roster (Chris Rivens)', url: 'https://charlotte49ers.com/sports/football/roster/2025' },
++      { label: 'Covenant Day on Instagram — fall signees, November 2026', url: 'https://www.instagram.com/p/Dfp4kwzqqnd/' },
++      { label: 'Charlotte Observer via Yahoo — fall signing list, November 2026', url: 'https://sports.yahoo.com/articles/where-charlotte-area-high-school-103000087.html' },
++      { label: 'On Deck Academy — college commitments (Frazier)', url: 'https://ondeckacademy.com/on-deck-os-college-commitments/' },
++      { label: 'Perfect Game — Erskine commitments (Frazier)', url: 'https://www.perfectgame.org/College/CollegeCommitments.aspx?college=1926' },
++      { label: 'Calvin — men’s volleyball in the MCVL preseason poll', url: 'https://calvinknights.com/news/2025/12/10/calvin-mens-volleyball-picked-seventh-in-mcvl-preseason-poll.aspx' },
+     ],
+   },
+ 
+diff --git a/src/data/sportsPrograms/davidson-day.ts b/src/data/sportsPrograms/davidson-day.ts
+index 4656eac..3d9ea11 100644
+--- a/src/data/sportsPrograms/davidson-day.ts
++++ b/src/data/sportsPrograms/davidson-day.ts
+@@ -326,7 +326,7 @@ export const davidsonDay: SportsProgram = {
+       },
+     ],
+     funnelNote:
+-      'There may be more commitments than the ones shown here. The school published a seven-athlete signing list for the Class of 2025. Its 2025–26 Athletics Recap names all eight collegiate athletes in the Class of 2026. Every other row on this card is confirmed on the college’s own roster. The school published no list for the Class of 2024, so that class may still be understated. Collegiate athlete is the school’s term. This card counts collegiate athletes, with or without a scholarship. Nick Arnold joined Duke as a preferred walk-on. Division III programs such as Chicago, Roanoke, Sewanee, Emory and Berry award no athletic scholarships. The school says more than 100 Davidson Day athletes have gone on to compete at 80 different colleges.',
++      'There may be more commitments than the ones shown here. The school published a seven-athlete signing list for the Class of 2025. Its 2025–26 Athletics Recap names all eight collegiate athletes in the Class of 2026. Every other 2024–26 row on this card is confirmed on the college’s own roster. The school published no list for the Class of 2024, so that class may still be understated. Collegiate athlete is the school’s term. This card counts collegiate athletes, with or without a scholarship. Nick Arnold joined Duke as a preferred walk-on. Division III programs such as Chicago, Roanoke, Sewanee, Emory and Berry award no athletic scholarships. The school says more than 100 Davidson Day athletes have gone on to compete at 80 different colleges.',
+     sportBars: [
+       { sport: 'Basketball', match: ['Boys Basketball'] },
+       { sport: 'Soccer', match: ['Girls Soccer', 'Boys Soccer'] },
+@@ -365,9 +365,12 @@ export const davidsonDay: SportsProgram = {
+       { cls: "'24", name: 'Hank Neace', sport: 'Boys Basketball', college: 'Wofford', conf: 'Southern', level: 'D1' },
+       { cls: "'24", name: 'Jasper Zulman', sport: 'Boys Soccer', college: 'Villanova', conf: 'Big East', level: 'D1' },
+       { cls: "'24", name: 'Chase Perry', sport: 'Boys Soccer', college: 'Chicago', conf: 'UAA', level: 'D3' },
++      // Class of 2027 — public commitments, verbal or signed; not in the funnel or the window Compare rows
++      { cls: "'27", name: 'Gabe Polk', sport: 'Boys Tennis', college: 'Centre', conf: 'SAA', level: 'D3' },
++      { cls: "'27", name: 'Colin Cerminara', sport: 'Boys Tennis', college: 'Emory', conf: 'UAA', level: 'D3' },
+     ],
+     rosterNote:
+-      'The Class of 2024 is listed from college rosters, because the school published no signing list for that year. The Class of 2026 is complete: the school’s 2025–26 Athletics Recap names all eight. Each college is the one the athlete signed with out of Davidson Day. This site added the level labels and conferences from each college’s NCAA status. Flagler competes in the Peach Belt Conference through 2026–27 and joins the Sunshine State Conference in 2027–28.',
++      'The Class of 2024 is listed from college rosters, because the school published no signing list for that year. The Class of 2026 is complete: the school’s 2025–26 Athletics Recap names all eight. Each college is the one the athlete signed with out of Davidson Day. This site added the level labels and conferences from each college’s NCAA status. Flagler competes in the Peach Belt Conference through 2026–27 and joins the Sunshine State Conference in 2027–28. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.',
+     sources: [
+       {
+         label: 'davidsonday.org — seven athletes sign letters of intent',
+@@ -399,6 +402,8 @@ export const davidsonDay: SportsProgram = {
+       { label: 'University of Charleston — 2025–26 men’s basketball statistics', url: 'https://ucgoldeneagles.com/sports/mens-basketball/stats/2025-26' },
+       { label: 'RealGM — Davidson Day School basketball players', url: 'https://basketball.realgm.com/highschool/teams/6173/Davidson-Day-School' },
+       { label: 'HighSchoolOT — NC boys soccer recruiting tracker', url: 'https://www.highschoolot.com/story/north-carolina-high-school-boys-soccer-recruiting-tracker/21024526/' },
++      { label: 'Davidson Day on Instagram — Gabe Polk to Centre', url: 'https://www.instagram.com/p/DfIisqUEuqS/' },
++      { label: 'Davidson Day on Instagram — Colin Cerminara to Emory', url: 'https://www.instagram.com/p/DfNW8gwls1q/' },
+     ],
+   },
+ 
+diff --git a/src/data/sportsPrograms/gaston-day.ts b/src/data/sportsPrograms/gaston-day.ts
+index 421e3c0..17841bd 100644
+--- a/src/data/sportsPrograms/gaston-day.ts
++++ b/src/data/sportsPrograms/gaston-day.ts
+@@ -262,7 +262,7 @@ export const gastonDay: SportsProgram = {
+     headline:
+       'Three known college commitments across the classes of 2024–26 — two of them Division I volleyball players, one to a Power 4 program.',
+     subhead:
+-      'Built from Gaston Day’s varsity rosters and each college’s own roster; the school publishes no list of its college signees.',
++      'The 2024–26 names come from Gaston Day’s varsity rosters and each college’s own roster. The school publishes no full list of its college signees.',
+     funnel: [
+       { label: 'Committed to college athletics', hint: '(all divisions, 2024–26)', derive: 'all', width: 1, shade: 'pale' },
+       { label: 'NCAA Division I', hint: '(any conference)', derive: 'd1', width: 0.67, shade: 'mid' },
+@@ -275,16 +275,17 @@ export const gastonDay: SportsProgram = {
+       { sport: 'Boys Basketball', match: ['Boys Basketball'] },
+     ],
+     realityCheck:
+-      'Volleyball, Gaston Day’s state-championship program, produced both Division I commits. Braylen Todd (’26) went on to play basketball at Johnson & Wales in Charlotte. The school publishes no signing list or signing-day announcements, so the real count may be higher. Bree Smith (’27), a 50 and 100 freestyle swimmer, has committed to swim at Stanford.',
++      'Volleyball, Gaston Day’s state-championship program, produced both Division I commits. Braylen Todd (’26) went on to play basketball at Johnson & Wales in Charlotte. The school posts about its signing days but publishes no full list, so the real count may be higher. Two current seniors have signed. Bree Smith (’27), a 50 and 100 freestyle swimmer, signed with Stanford. Kendyl Taylor (’27), a volleyball player, signed with Jacksonville for beach volleyball.',
+     roster: [
+       { cls: "'26", name: 'Braylen Todd', sport: 'Boys Basketball', college: 'Johnson & Wales (Charlotte)', conf: 'C2C', level: 'D3' },
+       { cls: "'25", name: 'Anne Bradley Bing', sport: 'Volleyball', college: 'South Carolina', conf: 'SEC', level: 'P4' },
+       { cls: "'24", name: 'Megan Brown', sport: 'Volleyball', college: 'Wofford', conf: 'Southern', level: 'D1' },
+-      // Class of 2027 — public verbal commitment, not yet signed; not in the funnel or Compare
++      // Class of 2027 — public commitments, verbal or signed; not in the funnel or the window Compare rows
+       { cls: "'27", name: 'Bree Smith', sport: 'Swimming', college: 'Stanford', conf: 'ACC', level: 'P4' },
++      { cls: "'27", name: 'Kendyl Taylor', sport: 'Beach Volleyball', college: 'Jacksonville', conf: 'ASUN', level: 'D1' },
+     ],
+     rosterNote:
+-      'Each row is the college the athlete went to out of Gaston Day, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2027 row is a public commitment, listed because it is already announced. This row is not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the athlete signs. It is counted in Current seniors committed.',
++      'Each 2024–26 row is the college the athlete went to out of Gaston Day, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.',
+     sources: [
+       { label: 'HighSchoolOT — NC volleyball recruiting tracker (Brown, Bing)', url: 'https://www.highschoolot.com/story/north-carolina-high-school-volleyball-recruiting-tracker/21031942/' },
+       { label: 'Wofford — volleyball inks five signees, December 2023 (Megan Brown)', url: 'https://woffordterriers.com/news/2023/12/14/volleyball-inks-five-signees.aspx' },
+@@ -293,6 +294,8 @@ export const gastonDay: SportsProgram = {
+       { label: 'Johnson & Wales Charlotte — men’s basketball roster 2026–27 (Braylen Todd)', url: 'https://charlotte.jwuathletics.com/sports/mens-basketball/roster' },
+       { label: 'Charlotte Observer via Yahoo — 2026–27 Charlotte-area swimming preview (Bree Smith)', url: 'https://sports.yahoo.com/articles/best-high-school-swimmers-charlotte-100000360.html' },
+       { label: 'MaxPreps — Gaston Day varsity rosters', url: MAXPREPS },
++      { label: 'Gaston Day on Instagram — signing day, November 2026 (Smith, Taylor)', url: 'https://www.instagram.com/p/Df1C856GTxV/' },
++      { label: 'Charlotte Observer via Yahoo — All-Observer girls volleyball team, 2026 (Taylor)', url: 'https://sports.yahoo.com/high-school-sports/articles/meet-2026-observer-girls-volleyball-100000950.html' },
+     ],
+   },
+ 
+diff --git a/src/data/sportsPrograms/hickory-grove-christian.ts b/src/data/sportsPrograms/hickory-grove-christian.ts
+index a1c09fb..ef4ad49 100644
+--- a/src/data/sportsPrograms/hickory-grove-christian.ts
++++ b/src/data/sportsPrograms/hickory-grove-christian.ts
+@@ -203,7 +203,7 @@ export const hickoryGroveChristian: SportsProgram = {
+     headline:
+       'Seven known college commitments across the classes of 2024–26 — four of them Division I, in baseball and football, and none Power 4.',
+     subhead:
+-      'Built from Hickory Grove’s varsity rosters and each college’s own roster; the school publishes no list of its college signees.',
++      'The 2024–26 names come from Hickory Grove’s varsity rosters and each college’s own roster. The school publishes no full list of its college signees.',
+     funnel: [
+       { label: 'Committed to college athletics', hint: '(all divisions, 2024–26)', derive: 'all', width: 1, shade: 'pale' },
+       { label: 'NCAA Division I', hint: '(mid-major)', derive: 'd1', width: 0.57, shade: 'mid' },
+@@ -225,9 +225,13 @@ export const hickoryGroveChristian: SportsProgram = {
+       { cls: "'24", name: 'Conner Barozzino', sport: 'Baseball', college: 'Appalachian State', conf: 'Sun Belt', level: 'D1' },
+       { cls: "'24", name: 'Jahzir Dukes', sport: 'Football', college: 'North Carolina Central', conf: 'MEAC', level: 'D1' },
+       { cls: "'24", name: 'Colby Vanhook', sport: 'Baseball', college: 'Gaston College', conf: 'NJCAA', level: 'JUCO' },
++      // Class of 2027 — public commitments, verbal or signed; not in the funnel or the window Compare rows
++      { cls: "'27", name: 'Michayla Lazzaroni', sport: 'Softball', college: 'Lees-McRae', conf: 'Conference Carolinas', level: 'D2' },
++      { cls: "'27", name: 'Tyler Wright', sport: 'Baseball', college: 'Barton', conf: 'Conference Carolinas', level: 'D2' },
++      { cls: "'27", name: 'Stephen Strong', sport: 'Golf', college: 'Winston-Salem State', conf: 'CIAA', level: 'D2' },
+     ],
+     rosterNote:
+-      'Each row is the college the athlete went to out of Hickory Grove, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12. JUCO = junior college, a two-year college.',
++      'Each 2024–26 row is the college the athlete went to out of Hickory Grove, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12. JUCO = junior college, a two-year college. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.',
+     sources: [
+       { label: 'HighSchoolOT — NC baseball recruiting tracker (Barozzino, Cabbage, Green, Vanhook)', url: RECRUIT_TRACKER },
+       { label: 'HighSchoolOT — Building the Fence: Class of 2024 in-state football commits (Dukes)', url: 'https://www.highschoolot.com/story/building-the-fence-class-of-2024-in-state-football-commits/20968251/' },
+@@ -239,6 +243,9 @@ export const hickoryGroveChristian: SportsProgram = {
+       { label: 'Mars Hill — 2026 Baseball Night program (Von Pelow)', url: 'https://www.mhu.edu/wp-content/uploads/2026/01/2026-01-Baseball-Night-Program.pdf' },
+       { label: 'Gaston College — baseball roster 2024–25 (Colby Vanhook)', url: 'https://gcrhinos.com/sports/bsb/2024-25/roster' },
+       { label: 'MaxPreps — Hickory Grove Christian varsity rosters', url: MAXPREPS },
++      { label: 'Hickory Grove Christian on Instagram — three college signings, December 2026', url: 'https://www.instagram.com/p/Dg2eCIHm65-/' },
++      { label: 'Charlotte Observer via Yahoo — fall signing list, November 2026', url: 'https://sports.yahoo.com/articles/where-charlotte-area-high-school-103000087.html' },
++      { label: 'Prep Baseball Report — Tyler Wright', url: 'https://www.prepbaseballreport.com/profiles/NC/Tyler-Wright-3546708192' },
+     ],
+   },
+ 
+diff --git a/src/data/sportsPrograms/providence-day.ts b/src/data/sportsPrograms/providence-day.ts
+index a9376f5..1bd3aad 100644
+--- a/src/data/sportsPrograms/providence-day.ts
++++ b/src/data/sportsPrograms/providence-day.ts
+@@ -249,7 +249,7 @@ export const providenceDay: SportsProgram = {
+     headline:
+       '39 Division I commits across the classes of 2024–26, 16 of them Power 4 — and a map of which sports feed which level.',
+     subhead:
+-      'Built from the school’s official "Alumni at the Next Level" list. This site added the division and conference labels from each college’s NCAA status.',
++      'The 2024–26 rows come from the school’s official "Alumni at the Next Level" list. This site added the division and conference labels from each college’s NCAA status.',
+     funnel: [
+       {
+         label: 'Committed to college athletics',
+@@ -261,7 +261,7 @@ export const providenceDay: SportsProgram = {
+       { label: 'NCAA Division I', hint: '(any conference)', derive: 'd1', width: 0.45, shade: 'mid' },
+       {
+         label: 'Power 4',
+-        hint: '(SEC · Big Ten · ACC · Big 12)',
++        hint: '(SEC · Big Ten · ACC · Big 12, plus Notre Dame)',
+         derive: 'p4',
+         width: 0.19,
+         shade: 'full',
+@@ -382,20 +382,30 @@ export const providenceDay: SportsProgram = {
+       { cls: "'24", name: 'Liam Hedinger', sport: 'Boys Soccer', college: 'Gettysburg', conf: 'Centennial', level: 'D3' },
+       { cls: "'24", name: 'Joe Henry Teates', sport: 'Track & Field', college: 'Denison', conf: 'NCAC', level: 'D3' },
+       { cls: "'24", name: 'Elizabeth Ackermann', sport: 'Girls Tennis', college: 'Kenyon', conf: 'NCAC', level: 'D3' },
+-      // Class of 2027 — public verbal commitments, not yet signed; not in the funnel or Compare
++      // Class of 2027 — public commitments, verbal or signed; not in the funnel or the window Compare rows
+       { cls: "'27", name: 'Robert Geathers III', sport: 'Football', college: 'Florida', conf: 'SEC', level: 'P4' },
+       { cls: "'27", name: 'Griff Galloway', sport: 'Football', college: 'Kentucky', conf: 'SEC', level: 'P4' },
+-      { cls: "'27", name: 'Brennan Drummond', sport: 'Football', college: 'Nebraska', conf: 'Big Ten', level: 'P4' },
++      { cls: "'27", name: 'Brennan Drummond', sport: 'Football', college: 'North Carolina', conf: 'ACC', level: 'P4' },
+       { cls: "'27", name: 'Caleb Cooper', sport: 'Football', college: 'Penn State', conf: 'Big Ten', level: 'P4' },
+       { cls: "'27", name: 'Moses Poku-Kankam', sport: 'Football', college: 'Rutgers', conf: 'Big Ten', level: 'P4' },
+       { cls: "'27", name: 'Steele Fletcher', sport: 'Football', college: 'Wake Forest', conf: 'ACC', level: 'P4' },
+       { cls: "'27", name: 'Maddy Boland', sport: 'Swimming', college: 'North Carolina', conf: 'ACC', level: 'P4' },
+       { cls: "'27", name: 'Ethan Dempsey', sport: 'Football', college: 'Charlotte', conf: 'American', level: 'D1' },
+-      { cls: "'27", name: 'Cooper Hodson', sport: 'Football', college: 'Delaware', conf: 'CAA', level: 'D1' },
++      { cls: "'27", name: 'Cooper Hodson', sport: 'Football', college: 'Delaware', conf: 'CUSA', level: 'D1' },
+       { cls: "'27", name: 'Justin Abanquah', sport: 'Football', college: 'Elon', conf: 'CAA', level: 'D1' },
++      { cls: "'27", name: 'Maddie McDermott', sport: 'Softball', college: 'Notre Dame', conf: 'ACC', level: 'P4' },
++      { cls: "'27", name: 'Max Cassell', sport: 'Football', college: 'Western Carolina', conf: 'Southern', level: 'D1' },
++      { cls: "'27", name: 'Zeke Battier', sport: 'Boys Basketball', college: 'Harvard', conf: 'Ivy', level: 'D1' },
++      { cls: "'27", name: 'Gabe Hardy', sport: 'Swimming', college: 'Howard', conf: 'NEC', level: 'D1' },
++      { cls: "'27", name: 'Dean Hamid', sport: 'Swimming', college: 'Davidson', conf: 'Atlantic 10', level: 'D1' },
++      { cls: "'27", name: 'Georgia Howard', sport: 'Swimming', college: 'Dartmouth', conf: 'Ivy', level: 'D1' },
++      { cls: "'27", name: 'Owen Shirey', sport: 'Baseball', college: 'George Washington', conf: 'Atlantic 10', level: 'D1' },
++      { cls: "'27", name: 'Matthew Emery', sport: 'Baseball', college: 'Tusculum', conf: 'SAC', level: 'D2' },
++      { cls: "'27", name: 'Charlie Thompson', sport: 'Girls Lacrosse', college: 'Christopher Newport', conf: 'C2C', level: 'D3' },
++      { cls: "'27", name: 'Taylor Schiffern', sport: 'Swimming', college: 'Sewanee', conf: 'SAA', level: 'D3' },
+     ],
+     rosterNote:
+-      'This site added the level labels (P4 / D1 / D2 / D3) and conferences from each college’s NCAA status. These labels are not on the school’s list. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or the Power 4 and Division I rows until those athletes sign.',
++      'This site added the level labels (P4 / D1 / D2 / D3) and conferences from each college’s NCAA status. These labels are not on the school’s list. P4 = SEC · Big Ten · ACC · Big 12, plus Notre Dame. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.',
+     sources: [
+       { label: 'pdschargers.com — Alumni at the Next Level', url: NEXT_LEVEL },
+       { label: 'providenceday.org — 2026–27 profile (Class of 2026: 31 college athletes, 13 at Division I)', url: PROFILE_2627 },
+@@ -417,6 +427,19 @@ export const providenceDay: SportsProgram = {
+       { label: 'Georgia — Clarke Neace, swimming & diving roster', url: 'https://georgiadogs.com/sports/swimming-and-diving/roster/clarke-neace/9992' },
+       { label: 'Pennsylvania — men’s tennis roster (Shaurya Bharadwaj, Class of 2024)', url: 'https://pennathletics.com/sports/mens-tennis/roster' },
+       { label: 'Appalachian State — Zach Makemson, men’s track & field roster', url: 'https://appstatesports.com/sports/mens-track-and-field/roster/zach-makemson/10553' },
++      { label: 'pdschargers.com — ten football signees, December 2026', url: 'https://www.pdschargers.com/championship-pedigree-providence-day-celebrates-football-signees-in-the-mac/' },
++      { label: 'pdschargers.com — four swimmers sign, November 2026', url: 'https://www.pdschargers.com/four-chargers-make-history-in-all-swimming-college-signing-ceremony/' },
++      { label: 'Notre Dame — softball adds six on signing day (McDermott)', url: 'https://fightingirish.com/news/2026/11/11/softball-adds-six-on-national-signing-day' },
++      { label: 'Providence Day boys basketball on Instagram — Zeke Battier to Harvard', url: 'https://www.instagram.com/p/DglLk9KhxsT/' },
++      { label: 'ESPN — Harvard basketball recruiting (Battier)', url: 'https://www.espn.com/college-sports/basketball/recruiting/school/_/id/108/harvard-harvard' },
++      { label: 'SwimSwam — Georgia Howard verbals to Dartmouth for fall 2027', url: 'https://swimswam.com/north-carolina-hs-state-champion-georgia-howard-verbals-to-dartmouth-college-for-fall-2027/' },
++      { label: 'SwimSwam — Gabe Hardy commits to Howard for fall 2027', url: 'https://swimswam.com/amir-tasker-and-gabe-hardy-send-commitments-to-howard-university-for-fall-2027/' },
++      { label: 'Perfect Game — college commitments by state, 2027 (Shirey)', url: 'https://www.perfectgame.org/College/CollegeCommitments.aspx' },
++      { label: 'Prep Baseball Report — George Washington commitments (Shirey)', url: 'https://www.prepbaseballreport.com/schools/george-washington' },
++      { label: 'Providence Day baseball on Instagram — Matthew Emery to Tusculum', url: 'https://www.instagram.com/p/DhoJV6wtgUg/' },
++      { label: 'Charlotte Style — Class of 2027 commitments (Thompson)', url: 'https://www.stylelacrosse.com/commitments' },
++      { label: 'LaxNumbers — Providence Day girls lacrosse recruits, 2027 (Thompson)', url: 'https://www.laxnumbers.com/team_info.php?y=2027&t=22584&s=2' },
++      { label: 'Delaware — Conference USA football schedule, 2026 (Hodson)', url: 'https://bluehens.com/news/2026/3/13/conference-usa-announces-2026-football-schedule' },
+     ],
+   },
+ 
+diff --git a/src/data/sportsPrograms/southlake-christian.ts b/src/data/sportsPrograms/southlake-christian.ts
+index de9804d..e268946 100644
+--- a/src/data/sportsPrograms/southlake-christian.ts
++++ b/src/data/sportsPrograms/southlake-christian.ts
+@@ -277,7 +277,7 @@ export const southlakeChristian: SportsProgram = {
+     headline:
+       'Five known college commitments across the classes of 2024–26 — two of them Division I, in baseball and boys lacrosse, and none Power 4.',
+     subhead:
+-      'Built from SouthLake’s varsity rosters and each college’s own roster; the school publishes no list of its college signees.',
++      'The 2024–26 names come from SouthLake’s varsity rosters and each college’s own roster. The school publishes no full list of its college signees.',
+     funnel: [
+       { label: 'Committed to college athletics', hint: '(all divisions, 2024–26)', derive: 'all', width: 1, shade: 'pale' },
+       { label: 'NCAA Division I', hint: '(any conference)', derive: 'd1', width: 0.4, shade: 'mid' },
+@@ -290,16 +290,22 @@ export const southlakeChristian: SportsProgram = {
+       { sport: 'Boys Lacrosse', match: ['Boys Lacrosse'] },
+     ],
+     realityCheck:
+-      'The other three went to Division II programs. Seth Moon (’24) went to Belmont Abbey for baseball, Andrija Brzovic (’24) to Southeastern Oklahoma State for basketball, and Hunter Tedder (’26) to Catawba for football. Wake Forest also lists Maddox Watson (’24) on its 2026–27 basketball roster, as a junior. He first appears on that roster two seasons after graduating, so he is not counted here. The school publishes no signing list, so the real count may be higher.',
++      'The other three went to Division II programs. Seth Moon (’24) went to Belmont Abbey for baseball, Andrija Brzovic (’24) to Southeastern Oklahoma State for basketball, and Hunter Tedder (’26) to Catawba for football. Wake Forest also lists Maddox Watson (’24) on its 2026–27 basketball roster, as a junior. He first appears on that roster two seasons after graduating, so he is not counted here. The school posts about its signing days but publishes no full list, so the real count may be higher.',
+     roster: [
+       { cls: "'26", name: 'Hunter Tedder', sport: 'Football', college: 'Catawba', conf: 'SAC', level: 'D2' },
+       { cls: "'25", name: 'Alex Ordoqui', sport: 'Boys Lacrosse', college: 'VMI', conf: 'NEC', level: 'D1' },
+       { cls: "'24", name: 'Nick Coggins', sport: 'Baseball', college: 'UNC Wilmington', conf: 'CAA', level: 'D1' },
+       { cls: "'24", name: 'Seth Moon', sport: 'Baseball', college: 'Belmont Abbey', conf: 'Conference Carolinas', level: 'D2' },
+       { cls: "'24", name: 'Andrija Brzovic', sport: 'Boys Basketball', college: 'Southeastern Oklahoma State', conf: 'GAC', level: 'D2' },
++      // Class of 2027 — public commitments, verbal or signed; not in the funnel or the window Compare rows
++      { cls: "'27", name: 'Dillon Mason', sport: 'Boys Basketball', college: 'Green Bay', conf: 'Horizon', level: 'D1' },
++      { cls: "'27", name: 'Braxton Hill', sport: 'Golf', college: 'Anderson (SC)', conf: 'SAC', level: 'D2' },
++      { cls: "'27", name: 'Connor Williams', sport: 'Boys Lacrosse', college: 'Palm Beach Atlantic', conf: 'SSC', level: 'D2' },
++      { cls: "'27", name: 'Ava Sherard', sport: 'Softball', college: 'Truett McConnell', conf: 'NAIA', level: 'NAIA' },
++      { cls: "'27", name: 'Isaac Shires', sport: 'Baseball', college: 'Caldwell CC', conf: 'NJCAA', level: 'JUCO' },
+     ],
+     rosterNote:
+-      'Each row is the college the athlete went to out of SouthLake, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12.',
++      'Each 2024–26 row is the college the athlete went to out of SouthLake, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed. JUCO = junior college, a two-year college. NAIA = a separate college sports association.',
+     sources: [
+       { label: 'HighSchoolOT — NC baseball recruiting tracker (Coggins, Moon)', url: TRACKER_BASEBALL },
+       { label: 'HighSchoolOT — Building the Fence: Class of 2026 in-state football commits (Tedder)', url: 'https://www.highschoolot.com/story/building-the-fence-class-of-2026-in-state-football-commits/21497032/' },
+@@ -311,6 +317,9 @@ export const southlakeChristian: SportsProgram = {
+       { label: 'Catawba — football roster (Hunter Tedder)', url: 'https://catawbaathletics.com/sports/football/roster' },
+       { label: 'Wake Forest — men’s basketball roster, 2026–27 (Maddox Watson)', url: 'https://godeacs.com/sports/mens-basketball/roster/2026-27' },
+       { label: 'MaxPreps — SouthLake Christian varsity rosters', url: MAXPREPS },
++      { label: 'SouthLake Christian on Instagram — fall signing day, November 2026', url: 'https://www.instagram.com/p/Df3a4iNGWiG/' },
++      { label: 'Charlotte Observer via Yahoo — fall signing list, November 2026', url: 'https://sports.yahoo.com/articles/where-charlotte-area-high-school-103000087.html' },
++      { label: 'Team 91 Charlotte — Class of 2027 commitments (Williams)', url: 'https://charlotte.team91lacrosse.com/commitments/' },
+     ],
+   },
+ 
