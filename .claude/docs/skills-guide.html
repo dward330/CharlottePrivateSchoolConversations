@@ -62,6 +62,10 @@
   .skill dd { margin: 0; min-width: 0; max-width: 68ch; }
   .tag { font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; padding: 0.15em 0.5em; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
   .tag.chrome { background: var(--warn-soft); color: var(--warn); }
+  .flags { display: flex; gap: 0.8rem; align-items: baseline; margin-top: 0.55rem; font-size: 0.88rem; }
+  .flags .lbl { color: var(--muted); font-weight: 600; }
+  .flags > div { display: grid; gap: 0.3rem; min-width: 0; }
+  .flag { font-family: var(--font-mono); font-weight: 600; font-size: 0.84rem; white-space: nowrap; color: var(--fg); border: 1px solid var(--accent); border-radius: 4px; padding: 0.05em 0.45em; margin-right: 0.35rem; }
   .rules { margin-top: 1rem; display: grid; gap: 0.5rem; }
   .rules li { background: var(--surface); border-left: 3px solid var(--warn); padding: 0.55rem 0.8rem; list-style: none; max-width: 68ch; }
   ul.rules { padding: 0; }
@@ -73,7 +77,7 @@
 <div class="wrap">
   <p class="eyebrow">Charlotte Private School Conversations</p>
   <h1>Skills guide</h1>
-  <p class="lede">The twenty-five custom skills in the repo, grouped by what each is for: building a change, keeping the shipped site true, adding coverage, making the podcast, and deciding what comes next. Each entry says when to run it, what it produces, and what it will not do.</p>
+  <p class="lede">The twenty-five custom skills in the repo, grouped by what each is for: building a change, keeping the shipped site true, adding coverage, making the podcast, and deciding what comes next. Each entry says when to run it, what it produces, and what it will not do. A skill that accepts flags lists them right under its name; no Flags line means it takes none.</p>
 
   <nav class="nav" aria-label="Groups">
     <a href="#build">Build workflow</a>
@@ -121,6 +125,7 @@
   <div class="list">
     <div class="skill">
       <div class="head"><span class="cmd">/site-recheck &lt;school&gt;</span><span class="tag chrome">needs Chrome</span><span class="tag">writes no code</span></div>
+      <div class="flags"><span class="lbl">Flags</span><div><p><span class="flag">--links-only</span> every school: checks links and news boards only</p></div></div>
       <p class="job">Re-checks one school's own website against everything the app cites and says about it: every URL opened and classed live, redirected, moved, reduced or gone; the old-to-new URL map after a redesign; the news board and relay; every card against its page; which cards lack a working Show sources button; which Compare rows move.</p>
       <dl>
         <dt>Run it when</dt><dd>Source links look broken, a Latest News section shows its error state, or you suspect a redesign. <code>/site-recheck --links-only</code> sweeps every school's citations and names the ones due a full pass; run it quarterly.</dd>
@@ -130,6 +135,7 @@
     </div>
     <div class="skill">
       <div class="head"><span class="cmd">/admissions-refresh &lt;school&gt;</span><span class="tag chrome">needs Chrome</span><span class="tag">writes no code</span></div>
+      <div class="flags"><span class="lbl">Flags</span><div><p><span class="flag">--all</span> every school: a light check for new cycles and deadlines</p></div></div>
       <p class="job">Checks one school's admissions data against its own live admissions pages: the entry cycle, every deadline and step, testing, fees, aid timing, contacts, and the school's nineteen Compare cells. For a school with no Admissions section it researches the whole guide instead and scores a go / no-go against the thinnest guide already shipped.</p>
       <dl>
         <dt>Run it when</dt><dd>A school may have posted new dates or a new entry cycle, or <code>/admissions-episode</code> found differences you want in the app. Each fall, <code>/admissions-refresh --all</code> shows which schools have moved to the next cycle. Run it on a school with no Admissions section to see whether one can be built.</dd>
@@ -139,6 +145,7 @@
     </div>
     <div class="skill">
       <div class="head"><span class="cmd">/summer-refresh &lt;school&gt;</span><span class="tag chrome">needs Chrome</span><span class="tag">writes no code</span></div>
+      <div class="flags"><span class="lbl">Flags</span><div><p><span class="flag">--all</span> every school: a light check for who has posted next summer</p></div></div>
       <p class="job">Moves one school's whole Summer Programs area to the newest summer the school has published, corrects it within the same summer, or builds the section for a school that has none. It reads the school's own summer pages and, after asking to download it, the camp brochure or catalog, then checks every place the app repeats that summer: the Camp Catalog, the Summer Cost Planner, the Schedule Builder, the four summer Compare cells and their notes, the Compare camp categories, After School's summer box, the Financial Aid summer line, any other card that restates the summer, and every summer link.</p>
       <dl>
         <dt>Run it when</dt><dd>A school may have posted next summer, or its camps, prices or care may have changed. From December to April, <code>/summer-refresh --all</code> each month shows which schools have posted the next summer, and whether a school with no summer section has started posting camps. A school that already has the Schedule Builder is refreshed here, not by <code>/summer-schedule-builder</code>. If a school is missing one of the three summer cards, every run checks whether that card can be built now, and asks you before adding it.</dd>
@@ -148,6 +155,7 @@
     </div>
     <div class="skill">
       <div class="head"><span class="cmd">/course-offerings &lt;school&gt;</span><span class="tag chrome">needs Chrome</span><span class="tag">writes no code</span></div>
+      <div class="flags"><span class="lbl">Flags</span><div><p><span class="flag">--all</span> every school: the full refresh, one after another</p><p><span class="flag">--all --editions-only</span> every school: a quick check for new catalogs</p></div></div>
       <p class="job">Refreshes one school's Course Offerings: the Lower, Middle and Upper School course cards. It re-reads each level from wherever that school publishes it (a course catalog PDF, a flipbook, click-to-open tiles, division pages or a table in the school profile), checks the school's other pages for a newer catalog (the link we cite can keep opening the old one), and compares every course, count and link with the app. It then checks every other place that repeats a course count: the three Compare cells, the Start Here wizard's subjects, and the Arts, College Support, Global Exposure and Faith cards. The same command adds a level a school has no card for, and builds the section for a school without one.</p>
       <dl>
         <dt>Run it when</dt><dd>A school may have posted next year's course catalog, or its course pages may have changed. In February, May and September, <code>/course-offerings --all</code> refreshes every school in full, one after another. It saves as it goes, so a long run picks up where it stopped, and it asks you about new catalogs once, at the end, before one plan. For a quick look at which schools have posted a new catalog, add <code>--editions-only</code>. Name a level to add it: "add the Lower School courses for Hickory Grove". Today Gaston Day and Hickory Grove teach a Lower School that has no card.</dd>
@@ -206,7 +214,8 @@
       </dl>
     </div>
     <div class="skill">
-      <div class="head"><span class="cmd">/athlete-commits &lt;school&gt; [--seniors-only] | --all</span><span class="tag chrome">needs Chrome</span><span class="tag">writes no code</span></div>
+      <div class="head"><span class="cmd">/athlete-commits &lt;school&gt;</span><span class="tag chrome">needs Chrome</span><span class="tag">writes no code</span></div>
+      <div class="flags"><span class="lbl">Flags</span><div><p><span class="flag">--seniors-only</span> one school: this year's seniors only</p><p><span class="flag">--all</span> every high school: this year's seniors, in full</p></div></div>
       <p class="job">Refreshes one school's College Pipeline card and its four Compare commit rows by reading every varsity roster for the last four seasons and following each senior to a college roster, through the recruiting trackers and databases.</p>
       <dl>
         <dt>Run it when</dt><dd>A pipeline card may be stale, especially after the signing waves in mid-November, early February and late April. In the weeks after a wave, <code>--seniors-only</code> checks just this year's senior class and skips the three past seasons; it changes only the current seniors' rows, their Compare count, and any sentence on the page that counts or names them. <code>--all</code> runs that same seniors check for every high school, with nothing trimmed. It can take more than one 5-hour limit: type the command again and it picks up where it stopped. Every run also reads the school's own signing posts on its website and its official Instagram accounts, from a saved list for each school, so be signed in to Instagram in Chrome. That list also holds the statewide and club commitment lists, which every run reads whole before it searches for single names. If Instagram refuses a page, the run stops there and asks you.</dd>
@@ -284,6 +293,7 @@
     </div>
     <div class="skill">
       <div class="head"><span class="cmd">/course-offerings &lt;school&gt;</span><span class="tag chrome">needs Chrome</span><span class="tag">writes no code</span></div>
+      <div class="flags"><span class="lbl">Flags</span><div><p><span class="flag">--all</span> every school: the full refresh, one after another</p><p><span class="flag">--all --editions-only</span> every school: a quick check for new catalogs</p></div></div>
       <p class="job">Adds a missing Lower, Middle or Upper School course card to a school, or builds the whole Course Offerings section for a school without one. <code>/add-school</code> uses its method for a new school. The full entry is under Site maintenance above.</p>
       <dl>
         <dt>Run it when</dt><dd>A school teaches a level the app shows no courses for, or you have a course guide the school's site does not show.</dd>

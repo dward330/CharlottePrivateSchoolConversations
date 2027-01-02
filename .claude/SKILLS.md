@@ -1748,8 +1748,11 @@ only sometimes current gets trusted anyway.
 How to update it:
 
 1. Edit the page source, [`.claude/docs/skills-guide.html`](docs/skills-guide.html), which is
-   committed so any session can republish it. Keep the entry's shape: command, job line, then
-   *Run it when* / *It produces* / *It never*. Put a new skill in the group its purpose fits
+   committed so any session can republish it. Keep the entry's shape: command, **Flags line**, job line, then
+   *Run it when* / *It produces* / *It never*. The Flags line (`.flags`) sits right under the
+   command and names every flag the skill accepts with a few words on each (user, 2027-01-02);
+   a skill with no flags has no such line. A flag added, renamed or dropped changes it, in the
+   pointer entry too. List only flags the skill takes, never its helper scripts' options. Put a new skill in the group its purpose fits
    (one that serves two groups gets its full entry in one and a short pointer entry in the other,
    as `/episode-ideas`, `/transportation-and-carpool` and `/wells-fargo-cup` do),
    and keep the count in the lede and the footer and the footer's date current.
