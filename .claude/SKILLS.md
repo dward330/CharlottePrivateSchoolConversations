@@ -1274,15 +1274,15 @@ missing for <school>". For the senior class alone, in the weeks after a signing 
 | **5** | Reports new, changed, verbal and ruled-out athletes, the funnel and Compare deltas, and the nulls separately from the unchecked gaps. |
 | **6–7** | Rebuilds `<School> - Sports - College Commitments 2024-2026.md`, writes `… - Varsity Roster Cross-Reference <year>.md`, **writes or extends `… - College Commitments Class of <year>.md` for the current seniors (kept forever; zero commitments is still a file)**, notes the dossier, and invokes `/plan` as `<slug>commits` with the three window values (P4, D1, all levels) and the `seniors-committed` value. |
 
-**`--seniors-only`** checks one school's current senior class and nothing else: the
-current-senior rows on the card and the `seniors-committed` cell. It re-checks the rows and
+**`--seniors-only`** checks one school's current senior class alone: the current-senior rows on
+the card, the `seniors-committed` cell, and any sentence on the page that counts or names them. It re-checks the rows and
 leads already held, then looks for new names, against current-season rosters only. It can run
-without Chrome if the user says so, with each blocked source listed as unchecked. It writes one
+without Chrome if the user says so, with each blocked source listed as unchecked. It writes one research
 file (`… College Commitments Class of <year>.md`) and hands off as `<slug>seniors`. It never moves the
 funnel, the bars or the three window rows, and a **class guard** stops any card change once the
 senior class has moved on and the window has not rolled.
 
-> **🔑 Claude in Chrome is required, not optional.** RealGM's school page (every basketball
+> **🔑 Claude in Chrome is required for the full run.** RealGM's school page (every basketball
 > graduate with their college) and LaxNumbers' team recruits page (every lacrosse commit by
 > class) both return 403 to curl and WebFetch. On Cannon they surfaced five of the eight
 > basketball names and all eight lacrosse names. A pass without the browser reports both
@@ -1316,8 +1316,9 @@ senior class has moved on and the window has not rolled.
 > **📆 Time the seniors pass to the signing waves.** Schools post named signing lists in
 > mid-November, early February and late April, and the trackers fill after each. The first
 > eleven-school sweep (2026-11-08) ran a week early and read 0 for five schools whose posts
-> were not up yet. Chrome is optional for this pass: current seniors have no college roster,
-> so the evidence is trackers and club lists that answer curl. Two items from one publisher
+> were not up yet. Ask for Chrome here too: many schools' own sites, which hold the signing-day
+> posts, and LaxNumbers refuse scripted fetches. `--seniors-only` can go on without it if the
+> user says so, and lists each blocked source as unchecked. Two items from one publisher
 > count once; a club's newsletter about its own players counts; an AD quoted on the record
 > is the school; confirm the class year on the roster before counting a preview's "commit".
 

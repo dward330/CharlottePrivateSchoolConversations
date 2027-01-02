@@ -193,7 +193,7 @@
       <div class="head"><span class="cmd">/athlete-commits &lt;school&gt; [--seniors-only]</span><span class="tag chrome">needs Chrome</span><span class="tag">writes no code</span></div>
       <p class="job">Refreshes one school's College Pipeline card and its four Compare commit rows by reading every varsity roster for the last four seasons and following each senior to a college roster, through the recruiting trackers and databases.</p>
       <dl>
-        <dt>Run it when</dt><dd>A pipeline card may be stale, especially after the signing waves in mid-November, early February and late April. In the weeks after a wave, <code>--seniors-only</code> checks just this year's senior class and skips the three past seasons; it changes only the current seniors' rows and their Compare count.</dd>
+        <dt>Run it when</dt><dd>A pipeline card may be stale, especially after the signing waves in mid-November, early February and late April. In the weeks after a wave, <code>--seniors-only</code> checks just this year's senior class and skips the three past seasons; it changes only the current seniors' rows, their Compare count, and any sentence on the page that counts or names them.</dd>
         <dt>It produces</dt><dd>New, changed and ruled-out athletes with the funnel and Compare deltas, the verified roster record, and a <code>/plan</code> handoff.</dd>
         <dt>It never</dt><dd>Counts a verbal commitment in the window rows, rolls the three-class window for one school alone, or names a student without a documented commitment.</dd>
       </dl>

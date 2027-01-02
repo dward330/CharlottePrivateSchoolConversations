@@ -241,7 +241,7 @@ graduate refresh, and the eleven-school sweep of 2026-11-08 (plan `seniorsrow`) 
   read `'0'` for five of eleven schools whose posts were simply not up yet. Run the pass after
   each wave; a value taken earlier is provisional and the file must say so.
 - **Run it roster-wide first.** The strongest sources list every school at once, so read each
-  once and grep all eleven names: the NC Football News class tracker, 247Sports' NC class
+  once and grep every school you are covering: the NC Football News class tracker, 247Sports' NC class
   rankings pages (football and basketball), Team 91 Charlotte's "The Scoop — The
   Commitments" and Ultimate Lacrosse Charlotte's and Team 91 Carolina's commitment pages,
   Prep Baseball Report's NC class rankings, PrepVolleyball's class watchlist, and the
@@ -256,7 +256,7 @@ graduate refresh, and the eleven-school sweep of 2026-11-08 (plan `seniorsrow`) 
   (Gaston Day's Stanford swimmer). Prep Baseball Report and Perfect Game are independent of
   each other. A self-reported profile (SportsRecruits, a TopDrawerSoccer team page) is a
   lead; TopDrawerSoccer's editorial recruiting roundups are a source.
-- **Write the per-class file for every school, including the zeros**, and carry the leads
+- **Write the per-class file for every school you are covering, including the zeros**, and carry the leads
   in it so the next wave's pass starts from them (Step 6).
 
 **A user-submitted database alone is a lead, not a row.** LaxNumbers listed three Cannon
@@ -391,19 +391,23 @@ only the school asked for is recorded and planned.
 | **0** | Ask for Chrome; may continue without it. |
 | **1** | Same school checks. Read only the `College Commitments Class of <year>.md` file (its *Leads* are where this run starts), the card's current-senior rows, `rosterNote` and the `seniors-committed` cell. Run the window check and the **class guard** below. |
 | **2** | **The current season only**, every varsity sport: the school's own team pages, then MaxPreps' current-season roster. Pull no past season. |
-| **3** | Re-check every listed row and every lead first. Then run *The current-senior pass*: the statewide lists (the HighSchoolOT trackers included), then the school's own signing posts. Skip college rosters and the RealGM graduate list. |
+| **3** | Re-check every listed row and every lead first. Then run *The current-senior pass* for this one school: the statewide lists (the HighSchoolOT trackers included), then each sport's commitment sources in the Step 3 table for the current class (LaxNumbers, SwimSwam, PrepVolleyball and the rest), then the school's own signing posts. Skip that table's college-roster checks and the RealGM graduate list. |
 | **4** | Same vocabulary. |
 | **5** | Report new, changed (verbal → signed, switched college), removed, leads, none found and unchecked, then `seniors-committed` before → after. No funnel or window deltas: they cannot move. |
-| **6** | Extend only the `College Commitments Class of <year>.md` file, with a dated sweep entry. Do not rebuild the 2024–2026 file, the roster cross-reference or the dossier note. |
+| **6** | Write or extend only the `College Commitments Class of <year>.md` file, with a dated sweep entry. Do not rebuild the 2024–2026 file, the roster cross-reference or the dossier note. |
 | **7** | `/plan` as `<slug>seniors`, with the brief at the end of this section. If that name is taken, add the month (`<slug>seniorsapr`). |
 
 **Class guard.** Work out the current senior class with Step 1's formula and compare it with
 `CURRENT_SENIOR_CLASS` in `src/lib/pipeline.ts`. That constant is the only class the card keeps
 out of its counts.
 
-- **They differ** (from 1 July, until the window rolls): a row for the new class would count as
-  a graduate everywhere. Save the record, tell the user the window roll comes first, and hand
-  off no card or Compare change. The record still lands through a record-only plan.
+- **The code's class is earlier** (from 1 July, until the window rolls): a row for the new class
+  would count as a graduate everywhere. Save the record, tell the user the window roll comes
+  first, and hand off no card or Compare change. The record still lands through a record-only
+  plan.
+- **The code's class is later** (June, after the window has rolled): the class that just
+  graduated is already in the counts, and the next one is not in its senior year yet. Say so and
+  stop; run again from 1 July.
 - **They match, but it is June:** the class has graduated. Say the roll is due.
 
 **What replaces the graduate test.** The athlete is on the school's current roster as a senior.
@@ -421,6 +425,7 @@ window rolls, because the code leaves the class out, not the signature. The `ros
 several cards says the rows are "verbal commitments" that are not counted "until those athletes
 sign", which goes wrong the day one of them signs. If any listed athlete has signed, rewrite
 that sentence to say the rows are public commitments, not counted until the class graduates.
+The code comment above those rows ("not yet signed") changes with it.
 
 **Graduates found by accident are leads, not work.** Name them in the report, suggest a full
 run, and leave the window rows alone.
