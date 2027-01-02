@@ -1,11 +1,11 @@
 ---
 name: seniorsonly
 title: /athlete-commits gets a `--seniors-only` flag that checks the current senior class alone and skips the three past seasons
-status: in-progress
+status: implemented
 phases: 1
 created: 2027-01-01
 branch: feat/athlete-commits-seniors-only
-prs: []
+prs: [697]
 ---
 
 # `/athlete-commits <school> --seniors-only`
