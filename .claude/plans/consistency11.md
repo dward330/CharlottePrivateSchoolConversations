@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2027-01-02
 branch: fix/consistency11
-prs: [706]
+prs: [706, 707]
 closing_loop: consistency-self-scan
 ---
 
@@ -287,6 +287,8 @@ None.
 
 - R1 (minor, record only, picked): the record left spring 2025 boys golf open as a possible runner-up year. The Cup points rule it out too, so boys golf has no runner-up season. Fixed.
 - R2 (minor, record only, picked): the two boys golf results pages the record relies on (2021 and 2026) were not in its source list. Added.
+
+**Pass 6** (commit `3223fbce`, the pass 5 fixes, also at the user's request): 0 found. It worked out spring 2025 again sport by sport from the brackets and the track results: the other sports add up to the published 252.5, so nothing is left for golf. Both new links open and support the record.
 
 Open: none.
 
