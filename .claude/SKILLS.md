@@ -1260,7 +1260,7 @@ build on a ledger the association disagrees with; or deploy. Adding the publishe
 cross-referencing its varsity rosters against college rosters and recruiting services, then
 hand the verified record to `/plan`.**
 
-`.claude/skills/athlete-commits/SKILL.md` · added 2026-11-08 · updated 2027-01-01 (`--all`: the seniors pass for every high school, at full depth, resumable, one plan); 2027-01-01 (plan `seniorsonly`: the `--seniors-only` flag; Chrome asked for in both modes; the window roll now lists the class year typed in the code); 2026-11-23 (plan `allcommits`: four Compare rows with `all-commits-2426`; counted means listed, with `JUCO` and `Other` levels; the floor-wording rule); 2026-11-22 (Notre Dame counts as Power 4 in every sport, football included); 2026-11-08 (every
+`.claude/skills/athlete-commits/SKILL.md` + `signing-sources.md` · added 2026-11-08 · updated 2027-01-01 (`signing-sources.md`: where each school posts its signings, its website pages and its official Instagram accounts); 2027-01-01 (`--all`: the seniors pass for every high school, at full depth, resumable, one plan); 2027-01-01 (plan `seniorsonly`: the `--seniors-only` flag; Chrome asked for in both modes; the window roll now lists the class year typed in the code); 2026-11-23 (plan `allcommits`: four Compare rows with `all-commits-2426`; counted means listed, with `JUCO` and `Other` levels; the floor-wording rule); 2026-11-22 (Notre Dame counts as Power 4 in every sport, football included); 2026-11-08 (every
 varsity sport, HighSchoolOT trackers, LaxNumbers; window check, per-class retention file,
 `seniors-committed` row; the current-senior pass — timing, roster-wide mode, evidence
 grading — after the eleven-school sweep in plan `seniorsrow`)
@@ -1357,6 +1357,14 @@ run of the past seasons.
 > user says so, and lists each blocked source as unchecked. Two items from one publisher
 > count once; a club's newsletter about its own players counts; an AD quoted on the record
 > is the school; confirm the class year on the roster before counting a preview's "commit".
+
+> **📸 Official Instagram accounts are read on every run.** `signing-sources.md` lists each school's
+> website pages and its official accounts, sport by sport, checked in Chrome on 2027-01-01. An
+> account is official when the school's own account follows it or its site links to it, and its
+> profile does not say it is unaffiliated or student-run (user, 2027-01-01). So Country Day has one.
+> A post there is the school speaking. Most posts show an automatic image description instead of
+> their caption, so the signing-week posts are opened one by one. It needs the user signed in to
+> Instagram in Chrome, and it only reads: it never follows, likes or messages.
 
 > **📅 The window rolls once a year, as its own plan.** The window rows (P4, D1, all levels)
 > cover three graduated classes (`…-2426` → 2024–2026). The skill computes the current

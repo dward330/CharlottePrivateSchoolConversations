@@ -54,7 +54,8 @@ bind every mode.
 - **This skill writes no app code.** Its outputs are `source-material/sports/<slug>/*.md`
   files and a `/plan` handoff.
 - **Every athlete is confirmed on the college's own roster or signing release, or on two
-  independent published sources.** A recruiting database's college column is a lead, not a
+  independent published sources.** The school's own post, on its site or on an official Instagram
+  account in [`signing-sources.md`](signing-sources.md), also confirms one alone. A recruiting database's college column is a lead, not a
   confirmation: RealGM listed Jake Baker at Western Carolina (where he transferred), not East
   Carolina (where he signed).
 - **The graduate test.** An athlete counts for the school only if they finished high school
@@ -119,7 +120,8 @@ spend a turn on either.
 **Ask for Chrome in every mode. The full run requires it; `--seniors-only` can go on without
 it if the user says so.** Current seniors have no college roster yet, so much of their evidence
 is in commitment trackers and club lists that answer curl. But many of the schools' own sites
-refuse scripted fetches, and those hold the signing-day posts; LaxNumbers needs Chrome too.
+refuse scripted fetches, and those hold the signing-day posts; LaxNumbers and Instagram need Chrome
+too, and Instagram needs the user signed in there.
 List each source a run without Chrome could not open as **unchecked**, never as "none found".
 
 ## Step 1 — Which school
@@ -251,6 +253,14 @@ graduate refresh, and the eleven-school sweep of 2026-11-08 (plan `seniorsrow`) 
   Commitments" and Ultimate Lacrosse Charlotte's and Team 91 Carolina's commitment pages,
   Prep Baseball Report's NC class rankings, PrepVolleyball's class watchlist, and the
   Observer previews above. Only then go school by school for the schools' own posts.
+- **The school's own posts are on its website and its official Instagram accounts, and
+  [`signing-sources.md`](signing-sources.md) lists both for every school.** Read every place in
+  the school's section, in every mode, the way that file says; do not search for them again. A
+  post there that names the athlete and the college is the school speaking, so it confirms the
+  commitment alone. **Official accounts only** (user, 2027-01-01): an account that calls itself
+  unaffiliated or student-run is not used, even as a lead. Read only: never follow, like or
+  message. An account that will not open is **unchecked**. In the first test (2027-01-01) Covenant
+  Day's account named three fall signees while the app still showed 0.
 - **Confirm the class year on the school's roster before counting.** The previews mix
   juniors and seniors in one list: two Providence Day swimmers committed to Florida and UNC
   were juniors (Class of 2028) and would have inflated the row.
@@ -276,7 +286,8 @@ joined, which reads as a decommit until the college says otherwise.
 `region10sports.com` for NJCAA Region 10, …) all answer `curl` and print
 "Hometown / High School", which is also your graduate-test evidence. A signing release
 ("<College> signs <name>") is as good. A tracker, a fan forum or an athlete's own social bio
-is a second source, never the only one.
+is a second source, never the only one. The school's own official account is different: it is the
+school's announcement.
 
 **Transfers.** A player's current team is often not the one they signed with out of high
 school (Swartz Miami → Creighton; Baker East Carolina → Western Carolina; Galloway North
@@ -397,7 +408,7 @@ only the school asked for is recorded and planned. For every school, use
 | **0** | Ask for Chrome; may continue without it. |
 | **1** | Same school checks. Read only the `College Commitments Class of <year>.md` file (its *Leads* are where this run starts), the card's current-senior rows, `rosterNote` and the `seniors-committed` cell. Run the window check and the **class guard** below. |
 | **2** | **The current season only**, every varsity sport: the school's own team pages, then MaxPreps' current-season roster. Pull no past season. |
-| **3** | Re-check every listed row and every lead first. Then run *The current-senior pass* for this one school: the statewide lists (the HighSchoolOT trackers included), then each sport's commitment sources in the Step 3 table for the current class (LaxNumbers, SwimSwam, PrepVolleyball and the rest), then the school's own signing posts. Skip that table's college-roster checks and the RealGM graduate list. |
+| **3** | Re-check every listed row and every lead first. Then run *The current-senior pass* for this one school: the statewide lists (the HighSchoolOT trackers included), then each sport's commitment sources in the Step 3 table for the current class (LaxNumbers, SwimSwam, PrepVolleyball and the rest), then the school's own signing posts: every place in its section of [`signing-sources.md`](signing-sources.md). Skip that table's college-roster checks and the RealGM graduate list. |
 | **4** | Same vocabulary. |
 | **5** | Report new, changed (verbal → signed, switched college), removed, leads, none found and unchecked, then `seniors-committed` before → after. No funnel or window deltas: they cannot move. |
 | **6** | Write or extend only the `College Commitments Class of <year>.md` file, with a dated sweep entry. Do not rebuild the 2024–2026 file, the roster cross-reference or the dossier note. |
@@ -515,7 +526,9 @@ searches, and its signing posts.
    Sports Offered card, with the roster read (its URL, or unchecked and why), the number of
    seniors, the commitment sources tried, and the result. Write each commitment or lead found
    there with its URLs as you find it, so a run cut off mid-school does not lose it. Add a line for
-   the signing posts and one for the rows and leads re-checked. Every other student is a count,
+   each place in the school's section of [`signing-sources.md`](signing-sources.md) (the website and
+   every Instagram account, with the date it was read back to) and one for the rows and leads
+   re-checked. Every other student is a count,
    never a name.
 4. Write the school's class file (Step 6), a zero included.
 5. Mark the school **done**, with its `seniors-committed` before → after, and print its short report.
