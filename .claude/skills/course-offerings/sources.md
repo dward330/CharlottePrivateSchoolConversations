@@ -31,7 +31,9 @@ before opening the site.
 PDFs on `resources.finalsite.net`, `cdnm.heyzine.com` and a school's `wp-content/uploads` answer
 `curl`. The school's own pages mostly do not (a Cloudflare challenge): read those in Chrome.
 A `/fs/resource-manager/view/<id>` link is the school's own permalink. It redirects to the current
-file, so following it is the fastest way to see whether the edition changed.
+file, so a changed file there means the edition changed. **The reverse is not true**: Country Day gave
+its 2026-27 catalogue a new permalink and left the old one on 2025-26, so also look for a newer link
+on the school's other pages (back-to-school, counseling).
 
 ## Cannon School
 
@@ -98,17 +100,26 @@ file, so following it is the fastest way to see whether the edition changed.
 ## Charlotte Country Day School
 
 - **Upper (9–12).** The *Upper School Academic Policies and Course Guide*, a 44-page two-column
-  PDF. Cite the permalink
-  `https://www.charlottecountryday.org/fs/resource-manager/view/bc87ead7-8dee-4694-ab5b-b04ebf5710de`,
-  which redirects to the current file. Edition in the app: **2025-26** ("August update"). No newer
-  edition has been looked for since the app was built, so this school is the likeliest to be behind.
+  PDF. Edition in the app: **2025-26** ("August update"), permalink
+  `https://www.charlottecountryday.org/fs/resource-manager/view/bc87ead7-8dee-4694-ab5b-b04ebf5710de`.
+  **A 2026-27 edition is posted** (cover 2026-27, March 2026; seen 2027-01-02) at its own permalink,
+  `https://www.charlottecountryday.org/fs/resource-manager/view/e9b6fbf5-c35e-4f7a-8b64-2c6cc747fb84`.
+  The app has not moved to it: that is the user's call in a refresh.
+- **Where to look for a new edition.** Both `/cd-education/upper-school/us-curriculum` and
+  `/bucsnet/back-to-school/upper-school`. On 2027-01-02 the first still linked 2025-26 and only the
+  second linked 2026-27. The curriculum hub also has eleven department pages with course text and no
+  year; they have not been compared with the catalog.
 - **Middle (5–8) and Lower (JK–4).** The curriculum hubs `/cd-education/middle-school/ms-curriculum`
-  and `/cd-education/lower-school/ls-curriculum` and their per-grade pages. Middle School names
-  courses only for math; Lower School publishes ten subject areas.
+  and `/cd-education/lower-school/ls-curriculum` and their per-grade pages. No year on any of them.
+  Lower School publishes ten subject areas and looked unchanged on 2027-01-02. **The Middle School
+  pages were rewritten between 2026-11-11 and 2027-01-02**, with new section and math course names,
+  so that card is due a refresh.
 - **Count.** 117, line by line from the *Total Index of Courses by Department* (p. 8); 121 rows
   render. 23 AP and 18 IB: the school offers both, so IB tags are real.
-- **Traps.** The 2022-23 catalogue is still live at a public address. The PDF's `Subject` field
-  reads 2023-24; the cover and footers are the authority. A heading that spans both columns splits
+- **Traps.** Each edition gets a **new permalink**, and the old one keeps opening the old file, so an
+  unchanged permalink or hash does not mean there is no newer edition. The 2022-23 catalogue is still
+  live at a public address. The PDF's `Subject` field reads 2023-24 in both editions; the cover and
+  footers are the authority. A heading that spans both columns splits
   in extraction.
 
 ## Charlotte Latin School
