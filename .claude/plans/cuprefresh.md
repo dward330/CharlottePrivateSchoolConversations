@@ -351,3 +351,46 @@ two rows would not start a second class, because the restart needs the previous 
 
 Use plain string splitting for the page text, as above. A `grep -E` with a long alternation over these
 pages hung for two minutes on macOS.
+
+## Implementation notes
+
+Built 2027-01-01. Differences from the plan:
+
+- **The script reads each table's class from the line above it**, not from where the places restart,
+  because every page prints "4A Wells Fargo Cup Totals For …". It exits 2 if the four classes are
+  not there, if a row cannot be read, or if one page prints two seasons.
+- **`--rows` prints some 1A rows** (review R2). The plan asked for 1A as a count only, but schools
+  that changed class need their 1A rows for the "In 1A" cells, and the ledger holds 12. It prints
+  and checks 1A for schools the ledger already names.
+- **Four schools are new for 2026–27, not five.** Salem Christian is Salem Baptist renamed, as
+  `src/data/highSchools.ts` already said.
+- **An unplaced school loses all three Compare cells in a roll**, not only `cup-finish`, because
+  `cup-titles` and `cup-best` need all six seasons. The skill says so for Carmel Christian.
+- **The roll checklist also names `check:cup`'s 4A field-size rule**, which fails if a listed 4A
+  school ends with no place.
+- `/add-school` was reread and needed no change.
+
+Verified: 407 of 407 rows and all six links clean on the live site, and 2026–27 in progress with fall
+posted. Before the link fix the script named exactly the 11 schools and 2025–26. A changed total, a
+dropped row, a renamed school, an emptied page and a lost heading were each caught. `npm run build`
+passed, and the 2025–26 link was right on all 12 school pages in Chrome.
+
+### Adversarial review 2027-01-01
+
+| Pass | Found | Confirmed | Fixed | Declined | Rejected |
+|---|---|---|---|---|---|
+| 1 | 7 | 6 | 6 | 0 | 1 |
+| 2 | 2 | 2 | 2 | 0 | 0 |
+| 3 | 0 | 0 | 0 | 0 | 0 |
+
+Pass 4 was skipped because nothing changed after pass 3.
+
+- Pass 1, R1, Skills Guide not republished: rejected, that step was queued for after the fixes.
+- Pass 1, R2, a roll would lose 1A rows: fixed.
+- Pass 1, R3, two rules for the `current-champions/` link: fixed, one rule everywhere.
+- Pass 1, R4, Salem Christian left as an open question: fixed.
+- Pass 1, R5, `check:cup` said to catch a leftover leader: fixed, and the script reports one.
+- Pass 1, R6, a failed count printed beside CLEAN: fixed.
+- Pass 1, R7, one card's missing season link not reported: fixed.
+- Pass 2, R1, leftover NCHSAA leaders not reported: fixed.
+- Pass 2, R2, earlier 1A seasons of schools new to the ledger: fixed.
