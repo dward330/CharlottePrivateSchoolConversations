@@ -268,3 +268,9 @@ None that block the build.
 6. Code comments called signed seniors "verbal". Fixed.
 7. Cannon's 2024-2026 record held a superseded senior table with no note. Fixed.
 8. The skill's roster list left out Carmel Christian. Fixed.
+
+**Pass 2, on the pass-1 fixes:** 2 found, 2 confirmed, 0 rejected, 2 fixed, 0 declined. Both in
+`.claude/skills/athlete-commits/SKILL.md`; none on a page.
+
+1. The shared `rosterNote` wording is three sentences, not four. Fixed.
+2. The Cannon example still counted six seniors. Fixed, with no number in it.
