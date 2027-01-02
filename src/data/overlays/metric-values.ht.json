@@ -348,7 +348,8 @@
         "providence-day:[2].values.charlotte-catholic",
         "providence-day:[2].values.providence-day",
         "providence-day:[38].values.charlotte-country-day",
-        "providence-day:[42].values.charlotte-christian"
+        "providence-day:[42].values.charlotte-christian",
+        "providence-day:[45].values.charlotte-christian"
       ]
     },
     {
@@ -361,6 +362,7 @@
         "providence-day:[2].values.davidson-day",
         "providence-day:[38].values.providence-day",
         "providence-day:[42].values.charlotte-country-day",
+        "providence-day:[45].values.charlotte-latin",
         "providence-day:[66].values.hickory-grove-christian"
       ]
     },
@@ -4768,6 +4770,8 @@
       "at": [
         "providence-day:[32].values.carmel-christian",
         "providence-day:[44].values.gaston-day",
+        "providence-day:[45].values.carmel-christian",
+        "providence-day:[45].values.hickory-grove-christian",
         "providence-day:[46].values.davidson-day",
         "providence-day:[50].values.davidson-day",
         "providence-day:[51].values.cannon",
@@ -5695,7 +5699,6 @@
         "providence-day:[38].values.hickory-grove-christian",
         "providence-day:[38].values.trinity-episcopal",
         "providence-day:[43].values.carmel-christian",
-        "providence-day:[45].values.cannon",
         "providence-day:[51].values.charlotte-country-day",
         "providence-day:[66].values.southlake-christian",
         "providence-day:[67].values.charlotte-catholic",
@@ -5711,6 +5714,8 @@
         "providence-day:[39].values.charlotte-catholic",
         "providence-day:[42].values.cannon",
         "providence-day:[43].values.hickory-grove-christian",
+        "providence-day:[45].values.charlotte-country-day",
+        "providence-day:[45].values.covenant-day",
         "providence-day:[46].values.providence-day",
         "providence-day:[48].values.providence-day",
         "providence-day:[50].values.cannon",
@@ -6302,9 +6307,6 @@
         "providence-day:[42].values.covenant-day",
         "providence-day:[42].values.carmel-christian",
         "providence-day:[42].values.gaston-day",
-        "providence-day:[45].values.charlotte-christian",
-        "providence-day:[45].values.charlotte-latin",
-        "providence-day:[45].values.gaston-day",
         "providence-day:[53].values.charlotte-catholic",
         "providence-day:[53].values.charlotte-country-day",
         "providence-day:[53].values.davidson-day",
@@ -6318,7 +6320,7 @@
       "at": [
         "providence-day:[42].values.davidson-day",
         "providence-day:[44].values.southlake-christian",
-        "providence-day:[45].values.charlotte-catholic",
+        "providence-day:[45].values.southlake-christian",
         "providence-day:[48].values.charlotte-country-day",
         "providence-day:[53].values.providence-day",
         "providence-day:[67].values.cannon"
@@ -6330,12 +6332,6 @@
       "at": [
         "providence-day:[42].values.hickory-grove-christian",
         "providence-day:[42].values.southlake-christian",
-        "providence-day:[45].values.charlotte-country-day",
-        "providence-day:[45].values.covenant-day",
-        "providence-day:[45].values.davidson-day",
-        "providence-day:[45].values.carmel-christian",
-        "providence-day:[45].values.hickory-grove-christian",
-        "providence-day:[45].values.southlake-christian",
         "providence-day:[48].values.cannon",
         "providence-day:[48].values.charlotte-christian",
         "providence-day:[48].values.davidson-day",
@@ -6361,14 +6357,6 @@
       "of": "4f351d1e",
       "at": [
         "providence-day:[42].quals.charlotte-catholic.text"
-      ]
-    },
-    {
-      "t": "Cannon pa pibliye okenn lis siyati, kidonk kantite reyèl la ka pi wo. Plizyè nan atlèt Cannon ki pi popilè yo te angaje deyò Klas 2024–2026 yo, epi yo pa konte isit la.",
-      "of": "9f550130",
-      "at": [
-        "providence-day:[42].quals.cannon.text",
-        "providence-day:[43].quals.cannon.text"
       ]
     },
     {
@@ -6399,13 +6387,6 @@
       "at": [
         "providence-day:[42].quals.davidson-day.text",
         "providence-day:[43].quals.davidson-day.text"
-      ]
-    },
-    {
-      "t": "Anne Bradley Bing (’25) siyen ak volebòl South Carolina, yon pwogram SEC. Gaston Day pa pibliye okenn lis siyati, kidonk kantite reyèl la ka pi wo.",
-      "of": "5e752041",
-      "at": [
-        "providence-day:[42].quals.gaston-day.text"
       ]
     },
     {
@@ -6449,7 +6430,6 @@
       "of": "1beb2a44",
       "at": [
         "providence-day:[43].values.covenant-day",
-        "providence-day:[45].values.providence-day",
         "providence-day:[46].values.charlotte-country-day",
         "providence-day:[50].values.charlotte-latin"
       ]
@@ -6460,6 +6440,8 @@
       "at": [
         "providence-day:[43].values.gaston-day",
         "providence-day:[43].values.southlake-christian",
+        "providence-day:[45].values.gaston-day",
+        "providence-day:[45].values.davidson-day",
         "providence-day:[51].values.davidson-day",
         "providence-day:[67].values.davidson-day"
       ]
@@ -6490,20 +6472,6 @@
       "of": "0888df57",
       "at": [
         "providence-day:[43].quals.hickory-grove-christian.text"
-      ]
-    },
-    {
-      "t": "Tou de nan volebòl: Megan Brown (’24) nan Wofford ak Anne Bradley Bing (’25) nan South Carolina. Gaston Day pa pibliye okenn lis siyati, kidonk kantite reyèl la ka pi wo.",
-      "of": "939d24b6",
-      "at": [
-        "providence-day:[43].quals.gaston-day.text"
-      ]
-    },
-    {
-      "t": "Youn nan bezbòl ak youn nan kwòs gason. Nick Coggins (’24) te ale UNC Wilmington, epi Alex Ordoqui (’25) te ale VMI. SouthLake pa pibliye okenn lis siyati, kidonk vrè kantite a ka pi wo.",
-      "of": "8c54c873",
-      "at": [
-        "providence-day:[43].quals.southlake-christian.text"
       ]
     },
     {
@@ -6546,7 +6514,8 @@
       "t": "20",
       "of": "8df2997f",
       "at": [
-        "providence-day:[44].values.carmel-christian"
+        "providence-day:[44].values.carmel-christian",
+        "providence-day:[45].values.providence-day"
       ]
     },
     {
@@ -6563,31 +6532,6 @@
       "of": "d8ec06ed",
       "at": [
         "providence-day:[45].label"
-      ]
-    },
-    {
-      "t": "Atlèt Klas 2027 ki gen yon angajman piblik nan espò inivèsitè nan nenpòt nivo, vèbal jiskaske yo siyen. Yo antre nan liy ki anwo yo lè klas la gradye. Se pa tout lekòl ki pibliye yon lis siyati konplè, kidonk kantite reyèl la ka pi wo.",
-      "of": "e975efd9",
-      "at": [
-        "providence-day:[45].note"
-      ]
-    },
-    {
-      "t": "Angajman piblik klas dènye ane aktyèl la, konte nan nenpòt nivo epi vèbal jiskaske yo siyen. Kantite a ogmante pandan peryòd siyati prentan an, epi se pa tout lekòl ki pibliye yon lis siyati konplè, kidonk kantite reyèl la ka pi wo. Non yo sou kat Rezo Inivèsitè a lekòl la.",
-      "of": "122355ef",
-      "at": [
-        "providence-day:[45].quals.cannon.text",
-        "providence-day:[45].quals.providence-day.text",
-        "providence-day:[45].quals.charlotte-catholic.text",
-        "providence-day:[45].quals.charlotte-christian.text",
-        "providence-day:[45].quals.charlotte-latin.text",
-        "providence-day:[45].quals.gaston-day.text",
-        "providence-day:[45].quals.charlotte-country-day.text",
-        "providence-day:[45].quals.covenant-day.text",
-        "providence-day:[45].quals.davidson-day.text",
-        "providence-day:[45].quals.carmel-christian.text",
-        "providence-day:[45].quals.hickory-grove-christian.text",
-        "providence-day:[45].quals.southlake-christian.text"
       ]
     },
     {

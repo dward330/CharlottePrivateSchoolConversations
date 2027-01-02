@@ -1,5 +1,5 @@
 # Cannon School — Sports
-> Distilled from 19 source document(s) in `source-material/sports/cannon/`. Auto-extracted full text, lightly cleaned. Rebuilt 2027-01-01.
+> Distilled from 19 source document(s) in `source-material/sports/cannon/`. Auto-extracted full text, lightly cleaned. Rebuilt 2027-01-02.
 **Documents:** 247Sports Recruiting Rankings, Awards and Honors, Championships, Coaches, Pedigree and Continuity, College Commitments 2024-2026, College Commitments Class of 2027, D1 Matriculation, Facilities and Infrastructure, NIL Landscape, National Basketball Profile, Power 4 Offers, Professional Athletes, Redesign Research 2026, Sports Medicine and Performance, Sports Offered, Top 100 Recruiting Rankings, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Standings 2020-2026, Win-Loss Records
 
 
@@ -568,32 +568,77 @@ athletes opens 2026-11-11 (football: December 2026).
 > graduation (from 1 June 2027). **Never delete it.** The appendix in the window file stays
 > as a pointer to this file.
 >
-> **Status: full sweep done 2026-11-08** (every varsity sport, both passes). Re-check after
-> the early signing period (opens 2026-11-11; football in December) to mark each row signed.
+> **Status (2027-01-02): 14 confirmed, 10 of them signed, 3 leads.** Re-run after the February
+> and late April signing waves.
 >
 > Verbal commitments are listed, never counted in `p4-commits-2426` / `d1-commits-2426`.
 
-## Confirmed — 6 public commitments (all Division I)
-| Athlete | Sport | College | Conf. | Level | Confirmed by |
-|---|---|---|---|---|---|
-| Brooke Busby | Girls Basketball | Princeton | Ivy | D1 | Prep Girls Hoops; Charlotte Observer 2026-11-05 ("committed to Princeton") |
-| Madison Drayton | Girls Basketball | Coastal Carolina | Sun Belt | D1 | Charlotte Observer 2026-11-05; Prep Girls Hoops ("Coastal Carolina — Committed") |
-| Marcus Sales | Football | Ohio | MAC | D1 | 247Sports Hard Commit 6/7/2026; NC Football News 2027 tracker |
-| Kingston Davis | Football | Furman | Southern | D1 | NC Football News 2027 tracker (6/17/2026); his X bio |
-| Tripp Cooler | Swimming | Villanova | Big East | D1 | SwimSwam; Swimming World 2026-03-22; Charlotte Observer 2026-11-03 |
-| Hudson Higbea | Boys Lacrosse | Brown | Ivy | D1 | LaxNumbers 2026 team page; Team 91 Charlotte "The Scoop — The Commitments" 2026-01-14 ("Hudson Higbea – Defense – Cannon School – Brown University") https://team91charlotte.substack.com/p/the-scoop-the-commitments . **Confirmed 2026-11-08 (second source found during `/implement seniorsrow`)** |
+## Confirmed — 14 public commitments (10 signed, 4 verbal)
+| Athlete | Sport | College | Conf. | Level | Status | Confirmed by |
+|---|---|---|---|---|---|---|
+| Brooke Busby | Girls Basketball | Princeton | Ivy | D1 | Verbal | Prep Girls Hoops; Charlotte Observer 2026-11-05 ("committed to Princeton"). The Ivy League has no signing, so the school's signing post does not name Busby |
+| Madison Drayton | Girls Basketball | Coastal Carolina | Sun Belt | D1 | Signed 2026-11-11 | School post [1]; school Instagram [2] |
+| Marcus Sales | Football | Ohio | MAC | D1 | Signed 2026-12 | School post [1] (Dec. 4 ceremony); NC Football News tracker [3] ("Signed 12/2/2026") |
+| Kingston Davis | Football | Georgetown | Patriot | D1 | Signed 2026-12 | School post [1]; Georgetown signing release 2026-12-14 [4]; NC Football News tracker [3] |
+| Tripp Cooler | Swimming | Villanova | Big East | D1 | Signed 2026-11-11 | School post [1]; SwimSwam; Swimming World 2026-03-22 |
+| Hudson Higbea | Boys Lacrosse | Brown | Ivy | D1 | Verbal | LaxNumbers 2027 page [5]; Team 91 Charlotte 2026-01-14, 2026-04-22 and 2026-07-21 [6] |
+| Linden Sonnefeld | Girls Tennis | Fairfield | MAAC | D1 | Signed 2026-11-11 | School post [1]; school Instagram [2] |
+| Addison Maynor | Girls Lacrosse | George Washington | Atlantic 10 | D1 | Signed 2026-11-11 | School post [1]; school Instagram [2] |
+| Victoria Marion | Track & Field | Appalachian State | Sun Belt | D1 | Signed 2026-11-11 | School post [1]; track account 2026-09-20 and 2026-11-17 [7] |
+| Layla Wagner | Softball | Florida Atlantic | American | D1 | Signed | Cannon School Varsity Softball (official account) 2026-12-07 [8]: "already signed, sealed and delivered to play D1 softball at Florida Atlantic University". Senior on the MaxPreps 2026-27 softball roster. The school's November and December lists do not name her |
+| Sebastian Dally | Boys Soccer | Mars Hill | SAC | D2 | Signed 2026-11-11 | School post [1]; Charlotte Soccer Academy Class of 2027 list [9] |
+| Kircher Bracksieck | Boys Lacrosse | Denison | NCAC | D3 | Verbal | LaxNumbers 2027 page [5]; Team 91 Charlotte "Our Guys" 2026-07-21 [6] (the club) |
+| Kate Martin | Girls Lacrosse | Washington & Lee | ODAC | D3 | Verbal | LaxNumbers, women, 2027 (names Cannon School) [10]; Charlotte Style, the club [11]. Senior on the 2026-27 tennis roster |
+| Bella Chiemprabha | Cross Country and Track & Field | Oberlin | NCAC | D3 | Signed 2026-11-11 | School post [1]; track account 2026-11-17 [7] |
 
-Source URLs: see the Sources list of `Cannon - Sports - College Commitments 2024-2026.md`.
+**Changed since 2026-11-08.** Kingston Davis was a verbal to Furman (NC Football News tracker, dated
+6/17/2026; the athlete's X bio). The Georgetown announcement came on 2026-12-02, then the signing.
+
+### Sources for the table
+1. Cannon School, "Cannon Seniors Celebrate Signing Days" (Nov. 11 and Dec. 4, 2026 ceremonies):
+ https://www.cannonschool.org/news-and-stories/in-the-news-details/~board/cannon-news-cougar-news-internal-sources/post/seven-cannon-seniors-celebrate-fall-signing-day
+2. Cannon School Athletics, Instagram, 2026-11-11: https://www.instagram.com/p/DfnECwXqw3c/ ; football
+ ceremony notice, 2026-12-02: https://www.instagram.com/p/DgdXSUDETmP/
+3. NC Football News, 2027 tracker: https://ncfootballnews.com/2027-north-carolina-high-school-football-college-commits/
+4. Georgetown, signing release: https://guhoyas.com/news/2026/12/14/georgetown-football-signs-22-national-letters-of-intent.aspx
+5. LaxNumbers, Cannon boys, 2027: https://www.laxnumbers.com/team_info.php?y=2027&t=12767&s=2
+6. Team 91 Charlotte: https://team91charlotte.substack.com/p/the-scoop-the-commitments ,
+ https://team91charlotte.substack.com/p/team-91-lacrosse-player-spotlight-9bb ,
+ https://team91charlotte.substack.com/p/the-scoop-our-guys
+7. Cannon Track & Field, Instagram: https://www.instagram.com/p/Ddhwz1vo3tJ/ ,
+ https://www.instagram.com/p/Df3Bd6jm91w/
+8. Cannon softball, Instagram: https://www.instagram.com/p/Dgpzj3Zxs8F/
+9. Charlotte Soccer Academy, Class of 2027: https://charlottesocceracademy.com/commitments-and-alumni/
+10. LaxNumbers, all women's recruits, 2027: https://www.laxnumbers.com/recruits.php
+11. Charlotte Style, Class of 2027: https://www.stylelacrosse.com/commitments
+
+Other source URLs: see the Sources list of `Cannon - Sports - College Commitments 2024-2026.md`.
 
 ## Leads — one source only, not rows
 | Athlete | Sport | College | Source |
 |---|---|---|---|
-| Thomas (Tommy) Underwood | Boys Lacrosse | Hampton | LaxNumbers only |
-| Kircher Bracksieck | Boys Lacrosse | Denison | LaxNumbers only |
-| Hina Nakamura | Girls Basketball | Lees-McRae | an **offer**, not a commitment |
+| Thomas (Tommy) Underwood | Boys Lacrosse | Hampton | LaxNumbers (re-read 2027-01-01) and a self-made SportsRecruits profile. Not on Team 91's commitments page, the club's own. Hampton's August 2026 class release does not name him |
+| Thomas Smith | Baseball | Emory (D3) | Perfect Game's 2027 North Carolina list only (https://www.perfectgame.org/College/CollegeCommitments.aspx, read 2027-01-02). Prep Baseball Report still says uncommitted |
+| Isaiah Townsend | Football | St. John Fisher (D3) | The athlete's own post only, seen through search results (2027-01-02) |
 
-## Totals for the `seniors-committed` row (as of 2026-11-08)
-**6.** Signed: 0 (early period not yet open).
+An offer reported in November for one girls basketball senior is not a commitment, and none has been
+published since.
+
+## Sweep record (2027-01-01, `/athlete-commits --all`)
+Read: the school's news page; its team pages (rosters with class years for girls golf, girls tennis, cross
+country, wrestling, swimming, volleyball, football, soccer and both basketball teams; the spring rosters
+are not posted); MaxPreps 2026-27 rosters (46 seniors across ten sports); and Cannon's official
+Instagram accounts back to 2026-08-01 (main account, girls basketball, cheer, cross country, lacrosse,
+boys soccer, softball, swimming, tennis, track, volleyball; baseball has no post since then). Statewide lists: HighSchoolOT's trackers (no Class of 2027 entry), NC Football News, 247Sports
+football and basketball, LaxNumbers, Team 91 Charlotte, Prep Baseball Report, PrepVolleyball,
+TopDrawerSoccer, Charlotte Soccer Academy, TennisRecruiting, Junior Golf Scoreboard and MileSplit.
+Also read in full on 2027-01-02: the Observer's football signing list (2026-12-02, https://sports.yahoo.com/college-football/articles/where-charlotte-area-football-players-100000248.html), Perfect Game's North Carolina commitments for 2027 (https://www.perfectgame.org/College/CollegeCommitments.aspx), LaxNumbers' whole 2027 lists, men and women (https://www.laxnumbers.com/recruits.php), Charlotte Style's commitments page and the Track & XC Portal commitment list (https://trackxcportal.com/commitments). MileSplit's team roster (https://nc.milesplit.com/teams/7291/roster) gives the class year for track and cross country (33 in the Class of 2027). 70 roster names without a known commitment were then searched one at a time, because a search for several names at once misses real commitments. A search that finds nothing is not proof that there is none. **None found:** wrestling, cheer, boys golf, girls golf, boys tennis, girls soccer, baseball (beyond the lead), boys
+basketball. The Charlotte Observer's signing list of 2026-11-11 names eight of
+the signees, Layla Wagner among them (https://sports.yahoo.com/articles/where-charlotte-area-high-school-103000087.html). The Observer's eight All-Observer fall teams (December 2026) were read on 2027-01-02.
+**Unchecked:** the spring 2027 rosters, which are not up yet.
+
+## Totals for the `seniors-committed` row (as of 2027-01-02)
+**14**: 10 Division I (none Power 4), 1 Division II, 3 Division III. Signed: 10. It was 6 on 2026-11-08.
 
 
 ---
@@ -1924,6 +1969,7 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://brownbears.com/sports/mens-lacrosse/roster/cole-frood/23961
 - https://ca.sports.yahoo.com/news/meet-observer-lacrosse-teams-best-100000191.html
 - https://catamountsports.com/sports/mens-basketball/roster
+- https://charlottesocceracademy.com/commitments-and-alumni/
 - https://clemsontigers.com/sports/football/roster/player/hayes-galloway
 - https://cofcsports.com/sports/mens-tennis/roster/2025-26
 - https://dartmouthsports.com/sports/mens-lacrosse/roster
@@ -1942,6 +1988,7 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://goduke.com/sports/womens-basketball/roster/reigan-richardson/19442
 - https://goheels.com/sports/football/roster/hayes-galloway/25647
 - https://goheels.com/sports/mens-lacrosse/roster/brevin-wilson/27452
+- https://guhoyas.com/news/2026/12/14/georgetown-football-signs-22-national-letters-of-intent.aspx
 - https://highpointpanthers.com/sports/mens-lacrosse/roster/will-swartz/11872
 - https://highschoolot.com/nrca-wins-8th-straight-volleyball-state-championship-takes-down-cannon/20545055
 - https://hscathletics.com/sports/football/roster/2026
@@ -1950,6 +1997,7 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://independenttribune.com/sports/
 - https://issuu.com/cannonschool/docs/cannonmag_winterspring_2022issuurev/26
 - https://mitathletics.com/sports/mens-lacrosse/roster/liam-gibbons/14277
+- https://nc.milesplit.com/teams/7291/roster
 - https://ncfootballnews.com/2026-north-carolina-high-school-football-college-commits/
 - https://ncfootballnews.com/2027-north-carolina-high-school-football-college-commits/
 - https://ncfootballnews.com/nc-recruiting-buzz-james-madison-ohio-land-commitments-from-2027-north-carolina-standouts/
@@ -1967,10 +2015,15 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://skidmoreathletics.com/sports/mens-lacrosse/roster
 - https://sports.yahoo.com/articles/best-high-school-swimmers-charlotte-100000360.html
 - https://sports.yahoo.com/articles/everything-know-charlotte-area-girls-100000255.html
+- https://sports.yahoo.com/articles/where-charlotte-area-high-school-103000087.html
+- https://sports.yahoo.com/college-football/articles/where-charlotte-area-football-players-100000248.html
 - https://sports.yahoo.com/national-signing-day-where-charlotte-111500448.html
 - https://swimswam.com/junior-nationals-qualifier-tripp-cooler-sends-verbal-to-villanova-for-fall-2027/
 - https://tampaspartans.com/sports/wvball/2025-26/releases/20250903oc9u83
+- https://team91charlotte.substack.com/p/team-91-lacrosse-player-spotlight-9bb
+- https://team91charlotte.substack.com/p/the-scoop-our-guys
 - https://team91charlotte.substack.com/p/the-scoop-the-commitments
+- https://trackxcportal.com/commitments
 - https://wgmdesign.com/cannon-school-fieldhouse-stadium/
 - https://www.basketball-reference.com/players/e/eddieja01.html
 - https://www.cannonschool.org/about/history
@@ -1985,6 +2038,7 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://www.cannonschool.org/kelvin-drakeford:
 - https://www.cannonschool.org/news-and-stories/in-the-news-details/~board/cannon-news-cougar-news-internal-sources/post/qa-with-coach-jim-baker-on-500-wins
 - https://www.cannonschool.org/news-and-stories/in-the-news-details/~board/cannon-news-cougar-news-internal-sources/post/qa-with-coach-jim-baker-on-500-wins:
+- https://www.cannonschool.org/news-and-stories/in-the-news-details/~board/cannon-news-cougar-news-internal-sources/post/seven-cannon-seniors-celebrate-fall-signing-day
 - https://www.cannonschool.org/support-cannon/a-flourishing-future
 - https://www.cannonschool.org/support-cannon/capital-giving
 - https://www.elonphoenix.com/sports/womens-basketball/roster
@@ -2010,7 +2064,14 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://www.highschoolot.com/story/the-2024-25-ncisaa-team-state-champions-in-every-sport/22016545/
 - https://www.highschoolot.com/story/the-2025-26-ncisaa-team-state-champions-in-every-sport/22322092/
 - https://www.highschoolot.com/story/the-2026-highschoolot-all-state-girls-basketball-team/22367273/
+- https://www.instagram.com/p/Ddhwz1vo3tJ/
+- https://www.instagram.com/p/Df3Bd6jm91w/
+- https://www.instagram.com/p/DfnECwXqw3c/
+- https://www.instagram.com/p/DgdXSUDETmP/
+- https://www.instagram.com/p/Dgpzj3Zxs8F/
+- https://www.laxnumbers.com/recruits.php
 - https://www.laxnumbers.com/team_info.php?y=2024&t=12767&s=2
+- https://www.laxnumbers.com/team_info.php?y=2027&t=12767&s=2
 - https://www.maxpreps.com/nc/concord/cannon-cannon-concord-academy-cougars/athletes/kingston-davis/?careerid=kfjfkcah7hpue
 - https://www.maxpreps.com/nc/concord/cannon-cannon-concord-academy-cougars/football/
 - https://www.maxpreps.com/nc/concord/cannon-cannon-concord-academy-cougars/football/schedule/all-time
@@ -2030,7 +2091,9 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://www.ncisaa.org/recognition/wells-fargo-cup/pastchampions2023-2024/
 - https://www.ncisaa.org/sports/
 - https://www.on3.com/nil/news/north-carolina-private-high-school-athletes-can-soon-begin-to
+- https://www.perfectgame.org/College/CollegeCommitments.aspx
 - https://www.pgatour.com/player/56762/will-gordon/bio
+- https://www.stylelacrosse.com/commitments
 - https://www.swimmingworldmagazine.com/news/villanova-lands-2027-verbal-pledge-from-breaststroker-tripp-cooler/
 - https://x.com/KingstonDavis26
 - https://x.com/cannonmbb

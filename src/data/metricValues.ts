@@ -217,7 +217,7 @@ const ACCEPTANCE_WINDOWS: Record<string, string> = {
 
 /** One shared tooltip for every school on the `seniors-committed` row — identical strings share one translation unit. */
 const SENIORS_QUAL =
-  'Public commitments by the current senior class, counted at any level and verbal until signed. The count grows through the spring signing period, and not every school publishes a full signing list, so the real count may be higher. Names are on the school’s College Pipeline card.'
+  'Public commitments by the current senior class, counted at any level, verbal or signed. The count grows through the spring signing period, and not every school publishes a full signing list, so the real count may be higher. Names are on the school’s College Pipeline card.'
 
 export const VALUE_METRICS: ValueMetric[] = [
   // =========================== Course Offerings ============================
@@ -2655,7 +2655,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       cannon: {
         kind: 'minimum',
-        text: 'Cannon publishes no signing list, so the real count may be higher. Several of Cannon’s best-known athletes committed outside the Classes of 2024–2026 and are not counted here.',
+        text: 'Cannon publishes no full signing list, so the real count may be higher. Several of Cannon’s best-known athletes committed outside the Classes of 2024–2026 and are not counted here.',
       },
       'charlotte-christian': {
         kind: 'minimum',
@@ -2675,7 +2675,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'gaston-day': {
         kind: 'minimum',
-        text: 'Anne Bradley Bing (’25) signed with South Carolina volleyball, an SEC program. Gaston Day publishes no signing list, so the real count may be higher.',
+        text: 'Anne Bradley Bing (’25) signed with South Carolina volleyball, an SEC program. Gaston Day publishes no full signing list, so the real count may be higher.',
       },
     },
   },
@@ -2706,7 +2706,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       cannon: {
         kind: 'minimum',
-        text: 'Cannon publishes no signing list, so the real count may be higher. Several of Cannon’s best-known athletes committed outside the Classes of 2024–2026 and are not counted here.',
+        text: 'Cannon publishes no full signing list, so the real count may be higher. Several of Cannon’s best-known athletes committed outside the Classes of 2024–2026 and are not counted here.',
       },
       'charlotte-christian': {
         kind: 'minimum',
@@ -2730,11 +2730,11 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'gaston-day': {
         kind: 'minimum',
-        text: 'Both volleyball: Megan Brown (’24) at Wofford and Anne Bradley Bing (’25) at South Carolina. Gaston Day publishes no signing list, so the real count may be higher.',
+        text: 'Both volleyball: Megan Brown (’24) at Wofford and Anne Bradley Bing (’25) at South Carolina. Gaston Day publishes no full signing list, so the real count may be higher.',
       },
       'southlake-christian': {
         kind: 'minimum',
-        text: 'One in baseball and one in boys lacrosse. Nick Coggins (’24) went to UNC Wilmington, and Alex Ordoqui (’25) to VMI. SouthLake publishes no signing list, so the real count may be higher.',
+        text: 'One in baseball and one in boys lacrosse. Nick Coggins (’24) went to UNC Wilmington, and Alex Ordoqui (’25) to VMI. SouthLake publishes no full signing list, so the real count may be higher.',
       },
     },
   },
@@ -2774,22 +2774,22 @@ export const VALUE_METRICS: ValueMetric[] = [
     topic: 'sports',
     key: 'seniors-committed',
     label: 'Current seniors committed',
-    note: 'Class of 2027 athletes with a public college-athletics commitment at any level, verbal until signed. They join the rows above when the class graduates. Not every school publishes a full signing list, so the real count may be higher.',
+    note: 'Class of 2027 athletes with a public college-athletics commitment at any level, verbal or signed. They join the rows above when the class graduates. Not every school publishes a full signing list, so the real count may be higher.',
     values: {
-      cannon: '6', // Busby (Princeton), Drayton (Coastal Carolina), Sales (Ohio), K.Davis (Furman), Cooler (Villanova), Higbea (Brown) — all verbal, 2026-11-08
-      'providence-day': '10', // Geathers (Florida), Galloway (Kentucky), Drummond (Nebraska), Cooper (Penn State), Poku-Kankam (Rutgers), Fletcher (Wake Forest), Boland (UNC swim), Dempsey (Charlotte), Hodson (Delaware), Abanquah (Elon); Howard (Dartmouth) and Hamid (Davidson) single-source leads · Thompson (CNU, LaxNumbers-only lead)
-      'charlotte-catholic': '5', // Hedley (UNC lacrosse), Hucko (Auburn), McKain (Clemson), Hertzig (Yale), Drensek (Bucknell); Flynn, W.Johnson, Druhan, Leckner single-source leads
-      'charlotte-christian': '1', // Parrish (NC State baseball); Struble, Covey Team 91-only leads
-      'charlotte-latin': '1', // Greathouse (George Washington swim)
-      'gaston-day': '1', // B.Smith (Stanford swim) — the AD confirmed it to the Observer; listed on the pipeline card as a verbal. Re-checked 2026-11-09; re-run after 2026-11-11
-      'charlotte-country-day': '0', // none confirmed; leads: Blythe (Furman lacrosse), Hatcher (Saint Joseph’s lacrosse), both LaxNumbers-only; re-check after the 2026-11-11 signing period
-      'covenant-day': '0', // none found (re-checked 2026-11-09 against all 2026-27 rosters); fall Lions News signing post not yet published — re-run after 2026-11-11
-      'davidson-day': '0', // none found
-      'carmel-christian': '0', // none found (re-checked 2026-11-09 against all 2026-27 rosters); no fall signing post yet — re-run after 2026-11-11
-      'hickory-grove-christian': '0', // none found (re-checked 2026-11-09 against the 2026-27 rosters posted so far); re-run after 2026-11-11
+      cannon: '14', // 14 in source-material/sports/cannon/… Class of 2027.md: 10 D1, 1 D2, 3 D3; leads Underwood, T.Smith, Townsend (2027-01-02)
+      'providence-day': '20', // 20: 8 P4, 9 D1, 1 D2, 2 D3; leads Peavy, Cherry (2027-01-02)
+      'charlotte-catholic': '30', // 30: 5 P4, 9 D1, 6 D2, 10 D3; no leads (2027-01-02)
+      'charlotte-christian': '11', // 11: 3 P4, 3 D1, 2 D2, 3 D3; no leads (2027-01-02)
+      'charlotte-latin': '9', // 9: 3 P4, 5 D1, 1 D3; lead Rhodes (2027-01-02)
+      'gaston-day': '2', // 2: Smith (Stanford swim), Taylor (Jacksonville beach volleyball) (2027-01-02)
+      'charlotte-country-day': '4', // 4: 3 D1, 1 D3; leads Bianchi, Brown, Patterson, Mileham (2027-01-02)
+      'covenant-day': '4', // 4: 1 D2, 3 D3; no leads (2027-01-02)
+      'davidson-day': '2', // 2: both D3 tennis; lead Stockinger (2027-01-02)
+      'carmel-christian': '3', // 3: 1 D1, 2 D2; no leads (2027-01-02)
+      'hickory-grove-christian': '3', // 3: all D2; no leads (2027-01-02)
       'charlotte-prep': null, // K-8
       'trinity-episcopal': null, // K-8
-      'southlake-christian': '0', // none confirmed 2026-12-27; lead: C.Williams (Palm Beach Atlantic lacrosse, LaxNumbers only). Re-run after the February and April 2027 signing periods
+      'southlake-christian': '5', // 5: 1 D1, 2 D2, 1 NAIA, 1 JUCO; no leads (2027-01-02)
     },
     quals: {
       cannon: { kind: 'minimum', text: SENIORS_QUAL },

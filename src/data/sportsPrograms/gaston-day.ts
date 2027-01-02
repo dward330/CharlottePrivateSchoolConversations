@@ -262,7 +262,7 @@ export const gastonDay: SportsProgram = {
     headline:
       'Three known college commitments across the classes of 2024–26 — two of them Division I volleyball players, one to a Power 4 program.',
     subhead:
-      'Built from Gaston Day’s varsity rosters and each college’s own roster; the school publishes no list of its college signees.',
+      'The 2024–26 names come from Gaston Day’s varsity rosters and each college’s own roster. The school publishes no full list of its college signees.',
     funnel: [
       { label: 'Committed to college athletics', hint: '(all divisions, 2024–26)', derive: 'all', width: 1, shade: 'pale' },
       { label: 'NCAA Division I', hint: '(any conference)', derive: 'd1', width: 0.67, shade: 'mid' },
@@ -275,16 +275,17 @@ export const gastonDay: SportsProgram = {
       { sport: 'Boys Basketball', match: ['Boys Basketball'] },
     ],
     realityCheck:
-      'Volleyball, Gaston Day’s state-championship program, produced both Division I commits. Braylen Todd (’26) went on to play basketball at Johnson & Wales in Charlotte. The school publishes no signing list or signing-day announcements, so the real count may be higher. Bree Smith (’27), a 50 and 100 freestyle swimmer, has committed to swim at Stanford.',
+      'Volleyball, Gaston Day’s state-championship program, produced both Division I commits. Braylen Todd (’26) went on to play basketball at Johnson & Wales in Charlotte. The school posts about its signing days but publishes no full list, so the real count may be higher. Two current seniors have signed. Bree Smith (’27), a 50 and 100 freestyle swimmer, signed with Stanford. Kendyl Taylor (’27), a volleyball player, signed with Jacksonville for beach volleyball.',
     roster: [
       { cls: "'26", name: 'Braylen Todd', sport: 'Boys Basketball', college: 'Johnson & Wales (Charlotte)', conf: 'C2C', level: 'D3' },
       { cls: "'25", name: 'Anne Bradley Bing', sport: 'Volleyball', college: 'South Carolina', conf: 'SEC', level: 'P4' },
       { cls: "'24", name: 'Megan Brown', sport: 'Volleyball', college: 'Wofford', conf: 'Southern', level: 'D1' },
-      // Class of 2027 — public verbal commitment, not yet signed; not in the funnel or Compare
+      // Class of 2027 — public commitments, verbal or signed; not in the funnel or the window Compare rows
       { cls: "'27", name: 'Bree Smith', sport: 'Swimming', college: 'Stanford', conf: 'ACC', level: 'P4' },
+      { cls: "'27", name: 'Kendyl Taylor', sport: 'Beach Volleyball', college: 'Jacksonville', conf: 'ASUN', level: 'D1' },
     ],
     rosterNote:
-      'Each row is the college the athlete went to out of Gaston Day, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2027 row is a public commitment, listed because it is already announced. This row is not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the athlete signs. It is counted in Current seniors committed.',
+      'Each 2024–26 row is the college the athlete went to out of Gaston Day, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.',
     sources: [
       { label: 'HighSchoolOT — NC volleyball recruiting tracker (Brown, Bing)', url: 'https://www.highschoolot.com/story/north-carolina-high-school-volleyball-recruiting-tracker/21031942/' },
       { label: 'Wofford — volleyball inks five signees, December 2023 (Megan Brown)', url: 'https://woffordterriers.com/news/2023/12/14/volleyball-inks-five-signees.aspx' },
@@ -293,6 +294,8 @@ export const gastonDay: SportsProgram = {
       { label: 'Johnson & Wales Charlotte — men’s basketball roster 2026–27 (Braylen Todd)', url: 'https://charlotte.jwuathletics.com/sports/mens-basketball/roster' },
       { label: 'Charlotte Observer via Yahoo — 2026–27 Charlotte-area swimming preview (Bree Smith)', url: 'https://sports.yahoo.com/articles/best-high-school-swimmers-charlotte-100000360.html' },
       { label: 'MaxPreps — Gaston Day varsity rosters', url: MAXPREPS },
+      { label: 'Gaston Day on Instagram — signing day, November 2026 (Smith, Taylor)', url: 'https://www.instagram.com/p/Df1C856GTxV/' },
+      { label: 'Charlotte Observer via Yahoo — All-Observer girls volleyball team, 2026 (Taylor)', url: 'https://sports.yahoo.com/high-school-sports/articles/meet-2026-observer-girls-volleyball-100000950.html' },
     ],
   },
 

@@ -333,9 +333,14 @@ export const charlotteCountryDay: SportsProgram = {
       { cls: "'24", name: 'Campbell Baumgartner', sport: 'Swimming', college: 'Connecticut College', conf: 'NESCAC', level: 'D3' },
       { cls: "'24", name: 'Amare Bethel', sport: 'Boys Basketball', college: 'Metropolitan State', conf: 'RMAC', level: 'D2' },
       { cls: "'24", name: 'Kendall Blount', sport: 'Cheer', college: 'Louisville', conf: '—', level: 'Other' },
+      // Class of 2027 — public commitments, verbal or signed; not in the funnel or the window Compare rows
+      { cls: "'27", name: 'Holland Wilkins', sport: 'Field Hockey', college: 'Harvard', conf: 'Ivy', level: 'D1' },
+      { cls: "'27", name: 'Katy Blythe', sport: 'Girls Lacrosse', college: 'Furman', conf: 'Big South', level: 'D1' },
+      { cls: "'27", name: 'Harris Hatcher', sport: 'Boys Lacrosse', college: 'Saint Joseph’s', conf: 'Atlantic 10', level: 'D1' },
+      { cls: "'27", name: 'Ella Biber', sport: 'Swimming', college: 'Denison', conf: 'NCAC', level: 'D3' },
     ],
     rosterNote:
-      'This site added the level labels and conferences. These labels are not on the school’s published roster. P4 = SEC · Big Ten · ACC · Big 12. Other marks a college cheer signee. Cheer is not an NCAA sport, so she counts in the funnel total but not in the Division I or Power 4 counts.',
+      'This site added the level labels and conferences. These labels are not on the school’s published roster. P4 = SEC · Big Ten · ACC · Big 12. Other marks a college cheer signee. Cheer is not an NCAA sport, so she counts in the funnel total but not in the Division I or Power 4 counts. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.',
     sources: [
       {
         label: 'charlottecountryday.org — Collegiate Athletics',
@@ -359,6 +364,14 @@ export const charlotteCountryDay: SportsProgram = {
         label: 'University of Tampa — 2025–26 men’s basketball incoming class (Carlin Parker)',
         url: 'https://tampaspartans.com/sports/mbkb/2025-26/releases/20250826kc8vro',
       },
+      { label: 'Charlotte Observer via Yahoo — All-Observer field hockey team, 2026 (Wilkins)', url: 'https://sports.yahoo.com/high-school-sports/articles/top-field-hockey-players-region-100000863.html' },
+      { label: 'MAX Field Hockey — North Carolina commitments, 2027 (Wilkins)', url: 'https://maxfh.longstreth.com/college-commitments/?view=grid&class=2027&state=NC' },
+      { label: 'LaxNumbers — Charlotte Country Day girls lacrosse recruits, 2027 (Blythe)', url: 'https://www.laxnumbers.com/team_info.php?y=2027&t=22579&s=2' },
+      { label: 'Ultimate Lacrosse Charlotte — commitments (Blythe)', url: 'https://ultimategoallacrosse.com/charlotte' },
+      { label: 'LaxNumbers — Charlotte Country Day boys lacrosse recruits, 2027 (Hatcher)', url: 'https://www.laxnumbers.com/team_info.php?y=2027&t=12769&s=2' },
+      { label: 'Team Carolina Lacrosse — commitments (Hatcher)', url: 'https://www.laxteamcarolina.com/commitments.html' },
+      { label: 'Charlotte Observer via Yahoo — 2026–27 Charlotte-area swimming preview', url: 'https://sports.yahoo.com/articles/best-high-school-swimmers-charlotte-100000360.html' },
+      { label: 'SwimSwam — Denison’s 2027 swimming class (Biber)', url: 'https://swimswam.com/denison-adds-futures-finalist-harper-rushton-to-2027-recruiting-class/' },
     ],
   },
 

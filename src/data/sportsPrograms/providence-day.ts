@@ -249,7 +249,7 @@ export const providenceDay: SportsProgram = {
     headline:
       '39 Division I commits across the classes of 2024–26, 16 of them Power 4 — and a map of which sports feed which level.',
     subhead:
-      'Built from the school’s official "Alumni at the Next Level" list. This site added the division and conference labels from each college’s NCAA status.',
+      'The 2024–26 rows come from the school’s official "Alumni at the Next Level" list. This site added the division and conference labels from each college’s NCAA status.',
     funnel: [
       {
         label: 'Committed to college athletics',
@@ -261,7 +261,7 @@ export const providenceDay: SportsProgram = {
       { label: 'NCAA Division I', hint: '(any conference)', derive: 'd1', width: 0.45, shade: 'mid' },
       {
         label: 'Power 4',
-        hint: '(SEC · Big Ten · ACC · Big 12)',
+        hint: '(SEC · Big Ten · ACC · Big 12, plus Notre Dame)',
         derive: 'p4',
         width: 0.19,
         shade: 'full',
@@ -382,20 +382,30 @@ export const providenceDay: SportsProgram = {
       { cls: "'24", name: 'Liam Hedinger', sport: 'Boys Soccer', college: 'Gettysburg', conf: 'Centennial', level: 'D3' },
       { cls: "'24", name: 'Joe Henry Teates', sport: 'Track & Field', college: 'Denison', conf: 'NCAC', level: 'D3' },
       { cls: "'24", name: 'Elizabeth Ackermann', sport: 'Girls Tennis', college: 'Kenyon', conf: 'NCAC', level: 'D3' },
-      // Class of 2027 — public verbal commitments, not yet signed; not in the funnel or Compare
+      // Class of 2027 — public commitments, verbal or signed; not in the funnel or the window Compare rows
       { cls: "'27", name: 'Robert Geathers III', sport: 'Football', college: 'Florida', conf: 'SEC', level: 'P4' },
       { cls: "'27", name: 'Griff Galloway', sport: 'Football', college: 'Kentucky', conf: 'SEC', level: 'P4' },
-      { cls: "'27", name: 'Brennan Drummond', sport: 'Football', college: 'Nebraska', conf: 'Big Ten', level: 'P4' },
+      { cls: "'27", name: 'Brennan Drummond', sport: 'Football', college: 'North Carolina', conf: 'ACC', level: 'P4' },
       { cls: "'27", name: 'Caleb Cooper', sport: 'Football', college: 'Penn State', conf: 'Big Ten', level: 'P4' },
       { cls: "'27", name: 'Moses Poku-Kankam', sport: 'Football', college: 'Rutgers', conf: 'Big Ten', level: 'P4' },
       { cls: "'27", name: 'Steele Fletcher', sport: 'Football', college: 'Wake Forest', conf: 'ACC', level: 'P4' },
       { cls: "'27", name: 'Maddy Boland', sport: 'Swimming', college: 'North Carolina', conf: 'ACC', level: 'P4' },
       { cls: "'27", name: 'Ethan Dempsey', sport: 'Football', college: 'Charlotte', conf: 'American', level: 'D1' },
-      { cls: "'27", name: 'Cooper Hodson', sport: 'Football', college: 'Delaware', conf: 'CAA', level: 'D1' },
+      { cls: "'27", name: 'Cooper Hodson', sport: 'Football', college: 'Delaware', conf: 'CUSA', level: 'D1' },
       { cls: "'27", name: 'Justin Abanquah', sport: 'Football', college: 'Elon', conf: 'CAA', level: 'D1' },
+      { cls: "'27", name: 'Maddie McDermott', sport: 'Softball', college: 'Notre Dame', conf: 'ACC', level: 'P4' },
+      { cls: "'27", name: 'Max Cassell', sport: 'Football', college: 'Western Carolina', conf: 'Southern', level: 'D1' },
+      { cls: "'27", name: 'Zeke Battier', sport: 'Boys Basketball', college: 'Harvard', conf: 'Ivy', level: 'D1' },
+      { cls: "'27", name: 'Gabe Hardy', sport: 'Swimming', college: 'Howard', conf: 'NEC', level: 'D1' },
+      { cls: "'27", name: 'Dean Hamid', sport: 'Swimming', college: 'Davidson', conf: 'Atlantic 10', level: 'D1' },
+      { cls: "'27", name: 'Georgia Howard', sport: 'Swimming', college: 'Dartmouth', conf: 'Ivy', level: 'D1' },
+      { cls: "'27", name: 'Owen Shirey', sport: 'Baseball', college: 'George Washington', conf: 'Atlantic 10', level: 'D1' },
+      { cls: "'27", name: 'Matthew Emery', sport: 'Baseball', college: 'Tusculum', conf: 'SAC', level: 'D2' },
+      { cls: "'27", name: 'Charlie Thompson', sport: 'Girls Lacrosse', college: 'Christopher Newport', conf: 'C2C', level: 'D3' },
+      { cls: "'27", name: 'Taylor Schiffern', sport: 'Swimming', college: 'Sewanee', conf: 'SAA', level: 'D3' },
     ],
     rosterNote:
-      'This site added the level labels (P4 / D1 / D2 / D3) and conferences from each college’s NCAA status. These labels are not on the school’s list. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or the Power 4 and Division I rows until those athletes sign.',
+      'This site added the level labels (P4 / D1 / D2 / D3) and conferences from each college’s NCAA status. These labels are not on the school’s list. P4 = SEC · Big Ten · ACC · Big 12, plus Notre Dame. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.',
     sources: [
       { label: 'pdschargers.com — Alumni at the Next Level', url: NEXT_LEVEL },
       { label: 'providenceday.org — 2026–27 profile (Class of 2026: 31 college athletes, 13 at Division I)', url: PROFILE_2627 },
@@ -417,6 +427,19 @@ export const providenceDay: SportsProgram = {
       { label: 'Georgia — Clarke Neace, swimming & diving roster', url: 'https://georgiadogs.com/sports/swimming-and-diving/roster/clarke-neace/9992' },
       { label: 'Pennsylvania — men’s tennis roster (Shaurya Bharadwaj, Class of 2024)', url: 'https://pennathletics.com/sports/mens-tennis/roster' },
       { label: 'Appalachian State — Zach Makemson, men’s track & field roster', url: 'https://appstatesports.com/sports/mens-track-and-field/roster/zach-makemson/10553' },
+      { label: 'pdschargers.com — ten football signees, December 2026', url: 'https://www.pdschargers.com/championship-pedigree-providence-day-celebrates-football-signees-in-the-mac/' },
+      { label: 'pdschargers.com — four swimmers sign, November 2026', url: 'https://www.pdschargers.com/four-chargers-make-history-in-all-swimming-college-signing-ceremony/' },
+      { label: 'Notre Dame — softball adds six on signing day (McDermott)', url: 'https://fightingirish.com/news/2026/11/11/softball-adds-six-on-national-signing-day' },
+      { label: 'Providence Day boys basketball on Instagram — Zeke Battier to Harvard', url: 'https://www.instagram.com/p/DglLk9KhxsT/' },
+      { label: 'ESPN — Harvard basketball recruiting (Battier)', url: 'https://www.espn.com/college-sports/basketball/recruiting/school/_/id/108/harvard-harvard' },
+      { label: 'SwimSwam — Georgia Howard verbals to Dartmouth for fall 2027', url: 'https://swimswam.com/north-carolina-hs-state-champion-georgia-howard-verbals-to-dartmouth-college-for-fall-2027/' },
+      { label: 'SwimSwam — Gabe Hardy commits to Howard for fall 2027', url: 'https://swimswam.com/amir-tasker-and-gabe-hardy-send-commitments-to-howard-university-for-fall-2027/' },
+      { label: 'Perfect Game — college commitments by state, 2027 (Shirey)', url: 'https://www.perfectgame.org/College/CollegeCommitments.aspx' },
+      { label: 'Prep Baseball Report — George Washington commitments (Shirey)', url: 'https://www.prepbaseballreport.com/schools/george-washington' },
+      { label: 'Providence Day baseball on Instagram — Matthew Emery to Tusculum', url: 'https://www.instagram.com/p/DhoJV6wtgUg/' },
+      { label: 'Charlotte Style — Class of 2027 commitments (Thompson)', url: 'https://www.stylelacrosse.com/commitments' },
+      { label: 'LaxNumbers — Providence Day girls lacrosse recruits, 2027 (Thompson)', url: 'https://www.laxnumbers.com/team_info.php?y=2027&t=22584&s=2' },
+      { label: 'Delaware — Conference USA football schedule, 2026 (Hodson)', url: 'https://bluehens.com/news/2026/3/13/conference-usa-announces-2026-football-schedule' },
     ],
   },
 

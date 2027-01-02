@@ -1,5 +1,5 @@
 # Charlotte Christian School — Sports
-> Distilled from 20 source document(s) in `source-material/sports/charlotte-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2027-01-01.
+> Distilled from 20 source document(s) in `source-material/sports/charlotte-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2027-01-02.
 **Documents:** 247Sports Recruiting Rankings, Awards and Honors, Championships, Coaches, Pedigree and Continuity, College Commitments 2024-2026, College Commitments Class of 2027, D1 Matriculation, Facilities and Infrastructure, NIL Landscape, National Profile, Podcast Episode 33 Saleh Athletic Center, Power 4 Offers, Professional Athletes, Redesign Research 2026, Sports Medicine and Performance, Sports Offered, Top 100 Recruiting Rankings, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Standings 2020-2026, Win-Loss Records
 
 
@@ -453,8 +453,8 @@ and the "Other" bar gains one. The earlier totals in this record are superseded.
 > of the `seniors-committed` Compare row and is promoted into the 2024–26 window file when the
 > window rolls after graduation (from 1 June 2027). **Never delete it.**
 >
-> **Status: 1 confirmed, 2 leads.** The school holds a fall signing ceremony (dates on its
-> Knights In Action page) and posts the list afterwards; not yet up for this class.
+> **Status (2027-01-02): 11 confirmed, 8 of them signed. No leads.** Re-run after the February and late April signing
+> waves. The value was 1 before this sweep.
 >
 > Verbal commitments are listed, never counted in `p4-commits-2426` / `d1-commits-2426`.
 > **Two-source rule:** a row needs the college's or school's own announcement, or two
@@ -471,30 +471,59 @@ girls basketball previews, RealGM (Chrome) where a team page was reachable, and 
 own athletics news pages. School-published signing-day posts for the Class of 2027 are not
 yet up anywhere: the early signing period opens 2026-11-11. Re-run after it.
 
-## Confirmed — 1
-| Athlete | Sport | College | Conf. | Level | Confirmed by |
-|---|---|---|---|---|---|
-| Will Parrish | Baseball | NC State | ACC | **P4** | Prep Baseball Report NC Class of 2027 rankings (No. 6, "North Carolina State"); NCSA profile ("committed to NC State"). https://www.prepbaseballreport.com/rankings/NC/North-Carolina-class-of-2027 · https://www.ncsasports.org/baseball-recruiting/north-carolina/charlotte/charlotte-christian-school/will-parrish4 |
+## Sweep record (2027-01-02, `/athlete-commits --all`)
+Read: the school's Knights Accolades, Knights Headlines and Knights In Action pages (no Class of 2027 list yet); the athletics Instagram account and its team accounts back to 2026-08-01 (girls lacrosse, softball, boys golf and girls soccer have no post since then); and MaxPreps 2026-27 rosters (seniors: football 9, volleyball 8, boys soccer 6, girls tennis 0, boys basketball 8, girls basketball 1).
+Statewide lists: HighSchoolOT's trackers (no Class of 2027 entry), NC Football News, 247Sports football and basketball, LaxNumbers, Team 91 Charlotte, Prep Baseball Report, PrepVolleyball, TopDrawerSoccer, Charlotte Soccer Academy, TennisRecruiting, Junior Golf Scoreboard, MileSplit, MAX Field Hockey, and the Charlotte Observer's swimming preview (2026-11-03), signing list (2026-11-11) and eight All-Observer fall teams (December 2026). Also read in full on 2027-01-02: the Observer's football signing list (2026-12-02, https://sports.yahoo.com/college-football/articles/where-charlotte-area-football-players-100000248.html), Perfect Game's North Carolina commitments for 2027 (https://www.perfectgame.org/College/CollegeCommitments.aspx), LaxNumbers' whole 2027 lists, men and women (https://www.laxnumbers.com/recruits.php), Charlotte Style's commitments page and the Track & XC Portal commitment list (https://trackxcportal.com/commitments). The school's own team pages print class years. MileSplit's team roster (https://nc.milesplit.com/teams/7275/roster) gives the class year for track and cross country (26 in the Class of 2027). 79 roster names without a known commitment were then searched one at a time, because a search for several names at once misses real commitments. A search that finds nothing is not proof that there is none.
+Every name below was checked as a senior: a junior on the 2025-26 roster, a senior on the 2026-27 roster, or named
+in the school's own senior signing post. Posts from before 2026-08-01 were not used.
+**None found:** girls basketball, volleyball, soccer, softball, tennis, golf, wrestling, swimming, cross country, cheer and dance.
+**Unchecked:** the cross country and swimming Instagram accounts (private) and a boys golf roster, which was not found. Spring 2027 rosters are not up, so spring teams were checked from the 2025-26 ones.
 
-## Leads — one source only, not rows
-| Athlete | Sport | College | Source |
-|---|---|---|---|
-| Landry Struble | Boys Lacrosse | Monmouth (CAA, D1) | Team 91 Charlotte "The Scoop — The Commitments", 2026-01-14 |
-| Chase Covey | Boys Lacrosse | Grove City (PAC, D3) | Team 91 Charlotte, same post |
+## Confirmed — 11 public commitments
+| Athlete | Sport | College | Conf. | Level | Status | Confirmed by |
+|---|---|---|---|---|---|---|
+| Will Parrish | Baseball | NC State | ACC | P4 | Signed 2026-11 | School's "Signed" card [3]; Prep Baseball Report [11] |
+| Matty Carroll | Baseball | Maryland | Big Ten | P4 | Signed 2026-11 | School's "Signed" card [1]; Prep Baseball Report; Sports Illustrated [12] |
+| Clete Saylor | Track & Field | Boston College | ACC | P4 | Signed 2026-11 | School's "Signed" card [7]; Observer [8] |
+| Jake Ciampi | Baseball | UNC Asheville | Big South | D1 | Signed 2026-11 | School's "Signed" card [2]; Observer [8] |
+| Austin Bradway | Boys Basketball | Queens | ASUN | D1 | Signed 2026-11 | School's "Signed" card [4]; boys basketball account ("'27") [9] |
+| Anthony Barrino | Football | Wofford | Southern | D1 | Signed 2026-12-02 | Wofford's signing class [13]; football account's "Signed" card [14] |
+| Corbin Corum | Boys Lacrosse | Pace | NE10 | D2 | Signed 2026-11 | School's "Signed" card [6]; LaxNumbers [15] |
+| Sydney Fox | Girls Lacrosse | Palm Beach Atlantic | SSC | D2 | Verbal | LaxNumbers, women, 2027 [17]; Charlotte Style, the club [18]. Junior on the 2025-26 lacrosse roster, senior on the 2026-27 volleyball roster |
+| Silas Jackson | Boys Basketball | Grove City | PAC | D3 | Signed 2026-11 | School's "Signed" card [5]; boys basketball account ("'27") [10] |
+| Landry Struble | Boys Lacrosse | Washington & Lee | ODAC | D3 | Verbal | Team 91 [16]; LaxNumbers [15] |
+| Chase Covey | Boys Lacrosse | Grove City | PAC | D3 | Verbal | Team 91 [16]; LaxNumbers [15] |
 
-| Matty Carroll | Baseball | Maryland (Big Ten, P4) | PBR 2026 HS Preview, Region 6 ("3B, 2027, Maryland commit"; also "Top Juniors: … Maryland commit") — https://www.prepbaseball.com/news/NC/2026-hs-preview--region-6. Perfect Game marks him committed but its page is WAF-blocked. Added 2026-11-08. |
-| Corbin Corum | Boys Lacrosse | Pace (D2) | LaxNumbers boys team page, 2026 season (t=12770). Added 2026-11-08. |
+**Struble.** Team 91's January 2026 post said Monmouth. Its current list and LaxNumbers both say Washington & Lee. A junior on the 2025-26 lacrosse roster, so a senior now. The Struble committed to Stony Brook is a different student, in the Class of 2028.
 
-**Struble conflict (2026-11-08).** LaxNumbers now lists Landry Struble at **Washington & Lee
-(D3)**, not Monmouth as Team 91's January post had it. Two user-submitted/club sources
-disagree; he stays a lead until the school or the college announces.
+### Sources
+1. Charlotte Christian Athletics, Instagram, 2026-11-13: https://www.instagram.com/p/DfsDiZGMdXP/
+2. https://www.instagram.com/p/DfsEHnCBBzy/
+3. https://www.instagram.com/p/DfsERHutp0e/
+4. https://www.instagram.com/p/DfsEbTRBRSk/
+5. https://www.instagram.com/p/DfsEo5sORYR/
+6. https://www.instagram.com/p/DfsE45GvUNH/
+7. https://www.instagram.com/p/DfsFFQQhwiB/
+8. Charlotte Observer, signing list, 2026-11-11: https://sports.yahoo.com/articles/where-charlotte-area-high-school-103000087.html
+9. Charlotte Christian boys basketball, Instagram: https://www.instagram.com/p/De4cQVaA5Bv/
+10. https://www.instagram.com/p/Dep2-s0DUo5/
+11. Prep Baseball Report: https://www.prepbaseballreport.com/rankings/NC/North-Carolina-class-of-2027
+12. https://www.si.com/college/maryland/baseball/maryland-baseball-bolsters-2027-pitching-staff-with-addition-of-lhp-mason-burlingame-01ktcj3d6vee
+13. Fox Carolina, Wofford's early signings, 2026-12-02: https://www.foxcarolina.com/2026/12/02/wofford-football-announces-eight-early-signings/
+14. Charlotte Christian football, Instagram, 2026-12-02: https://www.instagram.com/p/DgdJFBNubwu/
+15. LaxNumbers, boys, 2027: https://www.laxnumbers.com/team_info.php?y=2027&t=12770&s=2
+16. Team 91 Charlotte, Class of 2027: https://charlotte.team91lacrosse.com/commitments/
+17. LaxNumbers, all women's recruits, 2027: https://www.laxnumbers.com/recruits.php
+18. Charlotte Style, Class of 2027: https://www.stylelacrosse.com/commitments
 
-RealGM's Charlotte Christian page lists six 2027 basketball players, none with a college
-(re-read 2026-11-08: unchanged).
+## Leads — not rows
+None.
 
-## Totals for the `seniors-committed` row (as of 2026-11-08)
-**1 confirmed** (value `'1'`), 4 pending leads (Struble, Covey, Carroll, Corum) as of the
-2026-11-08 graduate refresh. Re-run after the early signing period (opens 2026-11-11).
+## Ruled out
+- Five lacrosse commitments on the team's account are marked 2028 (Stony Brook, Jacksonville, Marquette, UMBC and Stevenson). Juniors, not counted.
+
+## Totals for the `seniors-committed` row (as of 2027-01-02)
+**11**: 3 Power 4, 3 other Division I, 2 Division II, 3 Division III.
 
 
 ---
@@ -2074,6 +2103,7 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://basketball.realgm.com/highschool/teams/587/Charlotte-Christian-School-NC
 - https://blog.rallyfuel.com/north-carolina-nil-laws/
 - https://ca.news.yahoo.com/charlotte-latin-wins-ncisaa-high-050000023.html
+- https://charlotte.team91lacrosse.com/commitments/
 - https://charlotte49ers.com/sports/2010/7/27/204971114
 - https://charlotte49ers.com/sports/football/roster/2026
 - https://creators.spotify.com/pod/profile/dwardcoe/episodes/Charlotte-Christian-School---The-New-Saleh-Athletic-Center-Takes-Shape-Season-2-Premiere-e3obskr
@@ -2084,6 +2114,7 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://gwusports.com/news/2025/11/14/gardner-webb-baseball-announces-the-addition-of-nine-athletes
 - https://huskers.com/sports/football/roster
 - https://itunes.apple.com/lookup?id=1894103555&entity=podcast`
+- https://nc.milesplit.com/teams/7275/roster
 - https://ncfootballnews.com/lindell-porter-commits-to-ecu-football-2026-hough-high/
 - https://news.medill.northwestern.edu/chicago/inside-the-high-school-that-was-monumental-in-stephen-currys-life/
 - https://open.spotify.com/embed/episode/6TLyGudcsLUiE7tLcCIgSG`
@@ -2098,7 +2129,10 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://resources.finalsite.net/images/f_auto,q_auto/v1741884102/charlotte/ypebjsebkm70ftjhuz6x/EstepFieldfinishingtouches-1.jpg
 - https://resources.finalsite.net/images/v1725038322/charlotte/b12msqpqbmeqjqgszan1/2024_USprofile_admiss.pdf
 - https://sports.yahoo.com/article/25-seasons-nearly-500-wins-131731017.html
+- https://sports.yahoo.com/articles/where-charlotte-area-high-school-103000087.html
+- https://sports.yahoo.com/college-football/articles/where-charlotte-area-football-players-100000248.html
 - https://sports.yahoo.com/national-signing-day-where-charlotte-111500448.html
+- https://trackxcportal.com/commitments
 - https://www.charlottechristian.com/about/leadership
 - https://www.charlottechristian.com/about/master-campus-plan
 - https://www.charlottechristian.com/about/mission-history
@@ -2115,6 +2149,7 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://www.christschool.org/article/track-claims-five-gold-medals-places-2nd-state-track-meet
 - https://www.christschool.org/article/track-ends-school-year-state-championship
 - https://www.christschool.org/article/track-wins-sixth-state-championship-runaway-fashion
+- https://www.foxcarolina.com/2026/12/02/wofford-football-announces-eight-early-signings/
 - https://www.highschoolot.com/
 - https://www.highschoolot.com/story/back-on-top-providence-day-reclaims-division-i-state-title-with-win-over-rival-charlotte-christian/22257301/
 - https://www.highschoolot.com/story/building-the-fence-class-of-2026-in-state-football-commits/21497032/
@@ -2134,7 +2169,19 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://www.highschoolot.com/story/state-board-of-education-bans-athlet
 - https://www.highschoolot.com/story/the-2025-26-ncisaa-team-state-champions-in-every-sport/22322092/
 - https://www.highschoolot.com/story/these-class-of-2026-north-carolina-players-are-committed-to-out-of-state-division-i-schools/21559634/
+- https://www.instagram.com/p/De4cQVaA5Bv/
+- https://www.instagram.com/p/Dep2-s0DUo5/
+- https://www.instagram.com/p/DfsDiZGMdXP/
+- https://www.instagram.com/p/DfsE45GvUNH/
+- https://www.instagram.com/p/DfsEHnCBBzy/
+- https://www.instagram.com/p/DfsERHutp0e/
+- https://www.instagram.com/p/DfsEbTRBRSk/
+- https://www.instagram.com/p/DfsEo5sORYR/
+- https://www.instagram.com/p/DfsFFQQhwiB/
+- https://www.instagram.com/p/DgdJFBNubwu/
+- https://www.laxnumbers.com/recruits.php
 - https://www.laxnumbers.com/team_info.php?y=2026&t=12770&s=2
+- https://www.laxnumbers.com/team_info.php?y=2027&t=12770&s=2
 - https://www.linkedin.com/in/shonn-brown-6a780b20/
 - https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/
 - https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/basketball/
@@ -2154,13 +2201,15 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2022-2023/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/pastchampions2023-2024/
 - https://www.ncisaa.org/sports/
-- https://www.ncsasports.org/baseball-recruiting/north-carolina/charlotte/charlotte-christian-school/will-parrish4
 - https://www.on3.com/high-school/charlotte-christian-charlotte-nc-13023/
 - https://www.on3.com/nil/news/north-carolina-private-high-school-athletes-can-soon-begin-to
+- https://www.perfectgame.org/College/CollegeCommitments.aspx
 - https://www.prepbaseball.com/news/NC/2026-hs-preview--region-6
 - https://www.prepbaseballreport.com/rankings/NC/North-Carolina-class-of-2027
+- https://www.si.com/college/maryland/baseball/maryland-baseball-bolsters-2027-pitching-staff-with-addition-of-lhp-mason-burlingame-01ktcj3d6vee
 - https://www.si.com/high-school/north-carolina/charlotte-christian-school-sets-2025-football-schedule-01jtghjdregp
 - https://www.si.com/high-school/north-carolina/ncisaa-announces-2026-all-state-baseball-teams-across-four-classifications-01ktvk4vcng8
+- https://www.stylelacrosse.com/commitments
 - https://www.thecharlotteweekly.com/southcltweekly/charlotte-christian-to-name-football-field-after-former-coach/article_bdab2408-a6c3-11ef-b59a-67b14218a3fb.html
 - https://www.thecharlotteweekly.com/southcltweekly/james-repl
 - https://www.thecharlotteweekly.com/southcltweekly/james-replaces-estep-as-c

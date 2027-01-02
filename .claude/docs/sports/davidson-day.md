@@ -1,5 +1,5 @@
 # Davidson Day School — Sports
-> Distilled from 22 source document(s) in `source-material/sports/davidson-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2027-01-01.
+> Distilled from 22 source document(s) in `source-material/sports/davidson-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2027-01-02.
 **Documents:** 247Sports Recruiting Rankings, Athletics Recap 2025-2026, College Commitments 2024-2026, College Commitments Class of 2027, Redesign Research 2026, School Profile 2026-2027, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Standings 2020-2026, Wells Fargo Cup Standings 2026-27 In Progress, Awards and Honors, Championships, Coaches Pedigree and Continuity, D1 and Top-50 Academic Matriculation, Facilities and Infrastructure, NIL Landscape, National Basketball Profile, Power 4 Offers, Professional Athletes, Sports Medicine and Performance, Sports Offered, Top 100 Recruiting Rankings, WinLoss Records
 
 
@@ -438,8 +438,8 @@ walk-on. The app counts documented commitments to college athletics.
 > of the `seniors-committed` Compare row and is promoted into the 2024–26 window file when the
 > window rolls after graduation (from 1 June 2027). **Never delete it.**
 >
-> **Status: 0 confirmed.** The school posts signing articles on davidsonday.org and
-> publishes an Athletics Recap each June; nothing for the Class of 2027 yet.
+> **Status (2027-01-02): 2 confirmed (both verbal), 1 lead.** Re-run after the February and late April signing
+> waves. The value was 0 before this sweep.
 >
 > Verbal commitments are listed, never counted in `p4-commits-2426` / `d1-commits-2426`.
 > **Two-source rule:** a row needs the college's or school's own announcement, or two
@@ -463,13 +463,35 @@ soccer 8, volleyball 5, girls tennis 4), RealGM's Davidson Day page in Chrome (n
 Nothing found. **Provisional:** taken before the 2026-11-11 early signing period, so re-run
 after it, and after the February and late-April waves.
 
-## Confirmed — 0
+## Sweep record (2027-01-02, `/athlete-commits --all`)
+Read: the school's news page (no signing post); the athletics Instagram account back to 2026-08-02 and the boys basketball account; the girls soccer account has no post since 2026-08-01; and MaxPreps 2026-27 rosters (seniors: volleyball 6, boys soccer 9, girls tennis 4, boys basketball 3).
+Statewide lists: HighSchoolOT's trackers (no Class of 2027 entry), NC Football News, 247Sports football and basketball, LaxNumbers, Team 91 Charlotte, Prep Baseball Report, PrepVolleyball, TopDrawerSoccer, Charlotte Soccer Academy, TennisRecruiting, Junior Golf Scoreboard, MileSplit, MAX Field Hockey, and the Charlotte Observer's swimming preview (2026-11-03), signing list (2026-11-11) and eight All-Observer fall teams (December 2026). Also read in full on 2027-01-02: the Observer's football signing list (2026-12-02, https://sports.yahoo.com/college-football/articles/where-charlotte-area-football-players-100000248.html), Perfect Game's North Carolina commitments for 2027 (https://www.perfectgame.org/College/CollegeCommitments.aspx), LaxNumbers' whole 2027 lists, men and women (https://www.laxnumbers.com/recruits.php), Charlotte Style's commitments page and the Track & XC Portal commitment list (https://trackxcportal.com/commitments). The school's own team pages print class years; the football page lists no seniors. MileSplit's team roster (https://nc.milesplit.com/teams/15951/roster) gives the class year for track and cross country (12 in the Class of 2027). 46 roster names without a known commitment were then searched one at a time, because a search for several names at once misses real commitments. A search that finds nothing is not proof that there is none.
+Every name below was checked as a senior: a junior on the 2025-26 roster, a senior on the 2026-27 roster, or named
+in the school's own senior signing post. Posts from before 2026-08-01 were not used.
+**None found:** volleyball, soccer, basketball, girls tennis, golf, swimming, cross country, track, baseball, cheer and rowing.
+**Unchecked:** rosters for baseball and rowing, which the school's pages do not show. Spring 2027 rosters are not up, so spring teams were checked from the 2025-26 ones. No other official team account was found.
 
-## Leads
-None found. Cody Peck (Dayton) is Class of 2026 and already counted on the card.
+## Confirmed — 2 public commitments
+| Athlete | Sport | College | Conf. | Level | Status | Confirmed by |
+|---|---|---|---|---|---|---|
+| Gabe Polk | Boys Tennis | Centre | SAA | D3 | Verbal, for fall 2027 | School athletics account, co-authored, 2026-10-30 [1]. Junior on the 2025-26 boys tennis roster [3] |
+| Colin Cerminara | Boys Tennis | Emory | UAA | D3 | Verbal | School athletics account, co-authored, 2026-11-01 [2]; TennisRecruiting. Junior on the 2025-26 boys tennis roster [3] |
 
-## Totals for the `seniors-committed` row (as of 2026-11-08)
-**0 confirmed** (value `'0'`).
+### Sources
+1. Davidson Day Athletics, Instagram: https://www.instagram.com/p/DfIisqUEuqS/
+2. https://www.instagram.com/p/DfNW8gwls1q/
+3. https://www.maxpreps.com/nc/davidson/davidson-day-patriots/tennis/25-26/roster/
+
+## Leads — not rows
+| Athlete | Sport | College | Source |
+|---|---|---|---|
+| Allyson Stockinger | Girls Lacrosse | Lees-McRae (D2) | LaxNumbers only. Junior on the 2025-26 roster |
+
+## Ruled out
+- Two baseball commitments on the school's account (Duke and Virginia Tech) are Class of 2028 on Perfect Game, and a volleyball commitment (Iowa) is a junior. Not counted.
+
+## Totals for the `seniors-committed` row (as of 2027-01-02)
+**2**: 2 Division III.
 
 
 ---
@@ -2476,6 +2498,7 @@ Davidson Day School — Athletics Research Series · compiled from public source
 - https://nc.milesplit.com/articles/323055/the-complete-ncisaa-xc-state-championship-hub
 - https://nc.milesplit.com/meets/503458-ncisaa-state-xc-championships-2022/results/861207/raw
 - https://nc.milesplit.com/meets/503458-ncisaa-state-xc-championships-2022/results/861208/raw
+- https://nc.milesplit.com/teams/15951/roster
 - https://resources.finalsite.net/images/f_auto,q_auto/v1765293293/davidsondayorg/cogpzni2rnpr2nr5krwo/DroneShot.jpg
 - https://resources.finalsite.net/images/f_auto,q_auto/v1766075195/davidsondayorg/ymi5or1g7ygcqrnxq9bq/VballStateChamps.jpg
 - https://resources.finalsite.net/images/v1790855129/davidsondayorg/nlxzlvymosnampuadraw/2526CollegeProfile.pdf
@@ -2483,8 +2506,10 @@ Davidson Day School — Athletics Research Series · compiled from public source
 - https://roanokemaroons.com/sports/mens-soccer/roster
 - https://sewaneetigers.com/sports/mens-soccer/roster
 - https://sports.yahoo.com/articles/did-duke-basketball-just-next-101500311.html
+- https://sports.yahoo.com/college-football/articles/where-charlotte-area-football-players-100000248.html
 - https://sports.yahoo.com/national-signing-day-where-charlotte-111500448.html
 - https://stmacademy.org
+- https://trackxcportal.com/commitments
 - https://trinityacademy.com
 - https://ucgoldeneagles.com/sports/mens-basketball/stats/2025-26
 - https://ultimategoallacrosse.com/charlotte
@@ -2526,7 +2551,10 @@ Davidson Day School — Athletics Research Series · compiled from public source
 - https://www.highschoolot.com/story/the-2025-26-ncisaa-team-state-champions-in-every-sport/22322092/
 - https://www.highschoolot.com/story/the-2026-highschoolot-all-state-girls-lacrosse-team/22375831/
 - https://www.hpcacougars.org
+- https://www.instagram.com/p/DfIisqUEuqS/
+- https://www.instagram.com/p/DfNW8gwls1q/
 - https://www.jp2chs.com
+- https://www.laxnumbers.com/recruits.php
 - https://www.maxpreps.com/nc/davidson/davidson-day-patriots/<sport>/<yy-yy>/roster/`
 - https://www.maxpreps.com/nc/davidson/davidson-day-patriots/basketball/23-24/roster/
 - https://www.maxpreps.com/nc/davidson/davidson-day-patriots/basketball/24-25/roster/
@@ -2536,6 +2564,7 @@ Davidson Day School — Athletics Research Series · compiled from public source
 - https://www.maxpreps.com/nc/davidson/davidson-day-patriots/soccer/25-26/schedule/
 - https://www.maxpreps.com/nc/davidson/davidson-day-patriots/soccer/girls/spring/roster/
 - https://www.maxpreps.com/nc/davidson/davidson-day-patriots/soccer/history/
+- https://www.maxpreps.com/nc/davidson/davidson-day-patriots/tennis/25-26/roster/
 - https://www.maxpreps.com/nc/davidson/davidson-day-patriots/volleyball/25-26/schedule/
 - https://www.maxpreps.com/nc/davidson/davidson-day-patriots/volleyball/history/
 - https://www.maxpreps.com/news/DENPuVfqpEmRw2iffpG6ew/basketball-recap-oak-hill-academys-undefeated-season-over-after-six-games.htm
@@ -2554,6 +2583,7 @@ Davidson Day School — Athletics Research Series · compiled from public source
 - https://www.on3.com/rivals/news/4-star-pf-will-stevens-commits-to-clemson/
 - https://www.onealschool.org
 - https://www.parrottacademy.org
+- https://www.perfectgame.org/College/CollegeCommitments.aspx
 - https://www.rmacademy.com
 - https://www.salemdefenders.org
 - https://www.si.com/college/2018/03/10/cam-reddish-westtown-high-school-duke-basketball-recruit

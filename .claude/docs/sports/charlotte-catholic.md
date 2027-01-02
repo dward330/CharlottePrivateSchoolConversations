@@ -1,5 +1,5 @@
 # Charlotte Catholic High School — Sports
-> Distilled from 6 source document(s) in `source-material/sports/charlotte-catholic/`. Auto-extracted full text, lightly cleaned. Rebuilt 2027-01-01.
+> Distilled from 6 source document(s) in `source-material/sports/charlotte-catholic/`. Auto-extracted full text, lightly cleaned. Rebuilt 2027-01-02.
 **Documents:** 247Sports Recruiting Rankings, College Commitments 2024-2026, College Commitments Class of 2027, Program Championships and College Commitments, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Standings 2020-2026
 
 
@@ -342,50 +342,86 @@ The Class of 2024 Notre Dame football row stays P4, and its conference is correc
 > of the `seniors-committed` Compare row and is promoted into the 2024–26 window file when the
 > window rolls after graduation (from 1 June 2027). **Never delete it.**
 >
-> **Status (2026-11-08, `/implement seniorsrow`): 5 confirmed, 4 leads.** Lacrosse from
-> Team 91 Charlotte and the National Lacrosse Federation; baseball from Prep Baseball Report
-> and Perfect Game / TigerNet; swimming from the Charlotte Observer preview and SwimSwam /
-> Swimming World; soccer from TopDrawerSoccer's editorial roundup. The school's named signing
-> article (Catholic News Herald, each November) is not up yet for this class.
+> **Status (2027-01-02): 30 confirmed, 25 of them signed. No leads.** Re-run after the February and late April signing
+> waves. The value was 5 before this sweep.
 >
 > Verbal commitments are listed, never counted in `p4-commits-2426` / `d1-commits-2426`.
 
-## Sources
-- NC Football News — 2027 North Carolina commitment tracker (last updated 2026-11-03):
- https://ncfootballnews.com/2027-north-carolina-high-school-football-college-commits/
-- 247Sports — 2027 North Carolina football rankings: no Charlotte Catholic player on the
- 68-player page (read 2026-11-08):
- https://247sports.com/season/2027-football/recruitrankings/?InstitutionGroup=HighSchool&State=NC
+## Sweep record (2027-01-02, `/athlete-commits --all`)
+Read: the school's letter-of-intent page (an empty gallery) and news page; the school's own and athletics Instagram accounts and all 19 team accounts, back to 2026-08-01 (boys volleyball and wrestling have no post since then); and MaxPreps 2026-27 rosters (seniors: football 26, volleyball 6, boys soccer 16, girls tennis 4, field hockey 4, boys basketball 7, girls basketball 4, baseball 15).
+Statewide lists: HighSchoolOT's trackers (no Class of 2027 entry), NC Football News, 247Sports football and basketball, LaxNumbers, Team 91 Charlotte, Prep Baseball Report, PrepVolleyball, TopDrawerSoccer, Charlotte Soccer Academy, TennisRecruiting, Junior Golf Scoreboard, MileSplit, MAX Field Hockey, and the Charlotte Observer's swimming preview (2026-11-03), signing list (2026-11-11) and eight All-Observer fall teams (December 2026). Also read in full on 2027-01-02: the Observer's football signing list (2026-12-02, https://sports.yahoo.com/college-football/articles/where-charlotte-area-football-players-100000248.html), Perfect Game's North Carolina commitments for 2027 (https://www.perfectgame.org/College/CollegeCommitments.aspx), LaxNumbers' whole 2027 lists, men and women (https://www.laxnumbers.com/recruits.php), Charlotte Style's commitments page and the Track & XC Portal commitment list (https://trackxcportal.com/commitments). The school's own team pages post rosters for swimming, wrestling and indoor track. They print no class years, so MileSplit and the searches stood in. MileSplit's team roster (https://nc.milesplit.com/teams/7289/roster) gives the class year for track and cross country (72 in the Class of 2027). 217 roster names without a known commitment were then searched one at a time, because a search for several names at once misses real commitments. A search that finds nothing is not proof that there is none.
+Every name below was checked as a senior: a junior on the 2025-26 roster, a senior on the 2026-27 roster, or named
+in the school's own senior signing post. Posts from before 2026-08-01 were not used.
+**None found:** boys and girls basketball, volleyball, girls lacrosse, tennis, golf, cross country, track, wrestling, cheer and dance.
+**Unchecked:** rosters for golf, ice hockey, rugby, mountain biking, cheer and dance, which were not found. Spring 2027 rosters are not up, so spring teams were checked from the 2025-26 ones. No official account was found for boys soccer.
 
-## Confirmed — 5 (3 Power 4)
-| Athlete | Sport | College | Conf. | Level | Confirmed by |
-|---|---|---|---|---|---|
-| James Hedley | Lacrosse (faceoff) | North Carolina | ACC | **P4** | Team 91 Charlotte "The Scoop — The Commitments" 2026-01-14 https://team91charlotte.substack.com/p/the-scoop-the-commitments ; National Lacrosse Federation player page (four-star, No. 40 at commitment) https://nationallacrossefederation.com/player/james-hedley/ ; SportsRecruits profile |
-| John Hucko | Baseball (OF) | Auburn | SEC | **P4** | Prep Baseball Report 2027 rankings and 2026 scout blog ("Auburn commit") https://www.prepbaseballreport.com/rankings/NC/North-Carolina-class-of-2027 ; Perfect Game Auburn commitments list https://www.perfectgame.org/college/CollegeCommitments.aspx?college=1566 |
-| Griffin McKain | Baseball (LHP) | Clemson | ACC | **P4** | Prep Baseball Report 2027 rankings; TigerNet 2027 Clemson baseball commitments https://www.tigernet.com/2027-clemson-baseball-commitments ; Rubbing the Rock (Perfect Game 9.5 grade) |
-| Madi Hertzig | Swimming (100 fly, 200 free) | Yale | Ivy | D1 | Charlotte Observer swimming preview 2026-11-03 ("Yale commit"); SwimSwam https://swimswam.com/nc-high-school-6a-state-champ-madi-hertzig-chooses-yale-2027/ ; Swimming World |
-| Emmett Drensek | Soccer (F) — Team 91 lists him as a lacrosse midfielder; both say Bucknell | Bucknell | Patriot | D1 | TopDrawerSoccer recruiting roundup Dec. 8–14, 2025 ("committed to Bucknell (m)") https://www.topdrawersoccer.com/club-soccer-articles/recruiting-roundup:-december-8-14_aid55451 ; Team 91 Charlotte 2026-01-14. **Sport discrepancy recorded**: the card follows the editorial soccer roundup; confirm the sport on Bucknell's 2027 roster |
+## Confirmed — 30 public commitments
+| Athlete | Sport | College | Conf. | Level | Status | Confirmed by |
+|---|---|---|---|---|---|---|
+| Gabrielle (Ellie) Druhan | Swimming | Vanderbilt | SEC | P4 | Signed 2026-11-11 | School post [1]; SwimSwam [5]; Observer [2] |
+| James Hedley | Boys Lacrosse | North Carolina | ACC | P4 | Signed 2026-11-11 | School post [1]; boys lacrosse account [3]; Team 91 [6] |
+| John Hucko | Baseball | Auburn | SEC | P4 | Signed 2026-11-11 | School post [1]; Prep Baseball Report [7] |
+| Griffin McKain | Baseball | Clemson | ACC | P4 | Signed 2026-11-11 | School post [1]; Prep Baseball Report [7] |
+| Reagan Leckner | Diving | West Virginia | Big 12 | P4 | Signed 2026-11-11 | School post [1]; Observer [2] |
+| Madi Hertzig | Swimming | Yale | Ivy | D1 | Celebrated 2026-11-11 | School post [1]; SwimSwam [5] |
+| Emmett Drensek | Boys Lacrosse | Bucknell | Patriot | D1 | Signed 2026-11-11 | School post [1]; boys lacrosse account [3]; Team 91 [6]; All-Observer boys soccer team ("Bucknell University lacrosse commit") [8] |
+| Jason Leonard | Boys Lacrosse | Air Force | ASUN | D1 | Signed 2026-11-11 | School post [1]; boys lacrosse account [3]; Team 91 [6] |
+| Elysia Dempsey | Girls Soccer | Furman | Southern | D1 | Signed 2026-11-11 | School post [1]; girls soccer account [4]; Charlotte Soccer Academy [9] |
+| Savanna Leckner | Girls Soccer | Radford | Big South | D1 | Signed 2026-11-11 | School post [1]; girls soccer account [4]; Charlotte Soccer Academy [9] |
+| Addison Thibodeau | Girls Soccer | Western Kentucky | CUSA | D1 | Signed 2026-11 | School post [1]; the college's signing class [10] |
+| Luke Danser | Baseball | Dayton | Atlantic 10 | D1 | Signed 2026-11-11 | School post [1]; Prep Baseball Report [7] |
+| Will Johnson | Football | Davidson | Pioneer | D1 | Signed 2026-12-04 | Davidson Football's own "SIGNED" post [11]; NC Football News [12] |
+| Aidan Flynn | Football | Columbia | Ivy | D1 | Verbal, July 2026 | NC Football News [12]; Prep Redzone ("Committed on 07/10/2026") [13]; the athlete's own X post |
+| Alex Trautman | Baseball | Florida Southern | SSC | D2 | Signed 2026-11-11 | School post [1]; Prep Baseball Report [7] |
+| Chatham Riginos | Baseball | Wingate | SAC | D2 | Signed 2026-11-11 | School post [1]; Observer [2] |
+| Ethan Love | Baseball | Lees-McRae | Conference Carolinas | D2 | Committed 2026-12 | Baseball account 2026-12-13 [14]; Prep Baseball Report [7] |
+| Taber Borst | Boys Lacrosse | Catawba | SAC | D2 | Verbal, September 2026 | Boys lacrosse account, co-authored ("Catawba '31") [15] |
+| Brooke McLain | Girls Soccer | Erskine | Conference Carolinas | D2 | Signed 2026-11-11 | School post [1] (spelled "Brook" there); girls soccer account [4]; Observer [2] |
+| Piper Glossner | Softball | Belmont Abbey | Conference Carolinas | D2 | Signed 2026-11-11 | School post [1]; softball account; Observer [2] |
+| Jack Smanda | Baseball | Catholic University | Landmark | D3 | Signed 2026-11-11 | School post [1]; Observer [2] |
+| Alexander (Xander) Letizia | Baseball | Catholic University | Landmark | D3 | Signed 2026-11-11 | School post [1]; Observer [2] |
+| Joseph Swift | Baseball | Pfeiffer | USA South | D3 | Signed 2026-11-11 | School post [1]; Observer [2] |
+| Braden Mathis | Boys Soccer | Sewanee | SAA | D3 | Signed 2026-11-11 | School post [1]; All-Observer [8]; TopDrawerSoccer |
+| Rex Bumgarner | Boys Soccer | Dickinson | Centennial | D3 | Signed 2026-11-11 | School post [1]; All-Observer [8] |
+| Bear Brensinger | Boys Soccer | Arcadia | MAC Freedom | D3 | Signed 2026-11-11 | School post [1]; Charlotte Soccer Academy [9] |
+| Fallon Leckner | Girls Soccer | Saint Francis (Pa.) | PAC | D3 | Signed 2026-11-11 | School post [1]; girls soccer account [4]. Saint Francis moved from Division I to Division III and the PAC in 2026 |
+| Madison Miller | Girls Soccer | Franklin & Marshall | Centennial | D3 | Signed 2026-11-11 | School post [1]; girls soccer account [4]; Charlotte Soccer Academy [9] |
+| Madison Schwartz | Field Hockey | Tufts | NESCAC | D3 | Signed 2026-11-11 | School post [1]; MAX Field Hockey [16]; All-Observer field hockey team [17] |
+| James Pawlowski | Boys Lacrosse | Denison | NCAC | D3 | Verbal | Team 91 [6]; LaxNumbers [18]; boys lacrosse account's Commits highlight ("Denison 31'") |
 
-## Leads — one source only, not rows
-| Athlete | Sport | College | Source |
-|---|---|---|---|
-| Aidan Flynn | Football (K) | Columbia (Ivy, D1) | NC Football News (tracker and roundup — one publisher) |
-| Will Johnson | Football (OL) | Davidson (Pioneer, D1 FCS) | NC Football News only |
-| Ellie Druhan | Swimming | Vanderbilt (SEC, P4) | Charlotte Observer swimming preview only |
-| Reagan Leckner | Diving | West Virginia (Big 12, P4) | Charlotte Observer swimming preview only |
-| Jason Leonard | Lacrosse (M); also on the 2026-27 football roster | Air Force (Patriot, D1) | LaxNumbers boys recruits, team 12753, y=2027 (read 2026-11-08) only |
-| James Pawlowski | Lacrosse (M) | Denison (NCAC, D3) | LaxNumbers boys recruits, team 12753, y=2027 only |
+**Changed since 2026-11-08.** Drensek's sport is lacrosse, not soccer: the school, the lacrosse team, the club and the Observer all say so.
 
-**Update 2026-11-08 (`/athlete-commits`, plan `catholiccommits`):** LaxNumbers
-(https://laxnumbers.com/team_info.php?y=2027&t=12753&s=2) also lists Hedley (North Carolina)
-and Drensek (Bucknell), corroborating both confirmed rows. Leonard and Pawlowski are new
-single-source leads. The confirmed count is unchanged at **5**.
+**Class year on Schwartz.** MaxPreps says junior for both 2025-26 and 2026-27. The school's signing post and the Observer's December team both say senior.
 
-The 2027 class could reach 9 with 5 Power 4 once these confirm — check the Catholic News
-Herald signing article in November and SwimSwam.
+### Sources
+1. Charlotte Catholic and Charlotte Catholic Athletics, Instagram, 2026-11-11, "25 student-athletes" (the photos name them all): https://www.instagram.com/p/DfnONCtGBTL/
+2. Charlotte Observer, signing list, 2026-11-11: https://sports.yahoo.com/articles/where-charlotte-area-high-school-103000087.html
+3. Charlotte Catholic boys lacrosse, Instagram, 2026-11-11: https://www.instagram.com/p/DfnZLzemfeK/
+4. Charlotte Catholic girls soccer, Instagram: https://www.instagram.com/p/DflCOjWEefl/
+5. SwimSwam: https://swimswam.com/futures-finalist-kinley-jones-sends-verbal-to-vanderbilt-for-fall-2027/ (names Druhan) · https://swimswam.com/nc-high-school-6a-state-champ-madi-hertzig-chooses-yale-2027/
+6. Team 91 Charlotte, Class of 2027: https://charlotte.team91lacrosse.com/commitments/
+7. Prep Baseball Report: https://www.prepbaseballreport.com/rankings/NC/North-Carolina-class-of-2027 · https://www.prepbaseballreport.com/event/NC/2026-prep-baseball-Analytics-day--charlotte--catholic--hs · https://www.prepbaseballreport.com/news/NC/best-by-position--2027-rankings
+8. Charlotte Observer, All-Observer boys soccer team, December 2026: https://sports.yahoo.com/high-school-sports/articles/meet-2026-observer-boys-soccer-100000561.html
+9. Charlotte Soccer Academy, Class of 2027: https://charlottesocceracademy.com/commitments-and-alumni/
+10. Bowling Green Daily News, Western Kentucky's six signees, 2026-11-17: https://bgdailynews.com/2026/11/17/wku-announces-six-signees-for-class-of-2027/
+11. Davidson Football, X, 2026-12-04: https://x.com/DavidsonFB/status/2128888171182358839
+12. NC Football News: https://ncfootballnews.com/davidson-football-recruiting/ · https://ncfootballnews.com/nc-recruiting-roundup-north-carolina-central-lands-two-fierce-defenders-2027-commitments/
+13. Prep Redzone: https://prepredzone.com/player/aidan-flynn/
+14. Charlotte Catholic baseball, Instagram, 2026-12-13: https://www.instagram.com/p/Dg5-J1yAEJJ/
+15. Charlotte Catholic boys lacrosse, Instagram, 2026-09-18: https://www.instagram.com/p/DdcG_yoHOn5/
+16. MAX Field Hockey, North Carolina, Class of 2027: https://maxfh.longstreth.com/college-commitments/?view=grid&class=2027&state=NC
+17. Charlotte Observer, All-Observer field hockey team, December 2026: https://sports.yahoo.com/high-school-sports/articles/top-field-hockey-players-region-100000863.html
+18. LaxNumbers, boys, 2027: https://www.laxnumbers.com/team_info.php?y=2027&t=12753&s=2
 
-## Totals for the `seniors-committed` row (as of 2026-11-08)
-**5 confirmed** (value `'5'`): 3 Power 4, 2 other Division I. Four leads pending.
+## Leads — not rows
+None.
+
+## Ruled out
+- One lacrosse player some lists place at Charlotte Catholic attends Christ School, by that school's own announcement. Not counted.
+- Two juniors (Class of 2028) have public commitments, to Florida (golf) and Villanova (field hockey). Not counted.
+
+## Totals for the `seniors-committed` row (as of 2027-01-02)
+**30**: 5 Power 4, 9 other Division I, 6 Division II, 10 Division III.
 
 
 ---
@@ -1029,7 +1065,6 @@ Every row a school on Charlotte Catholic's table needs in `CUP_RECORDS`, all NCH
 - https://247sports.com/player/dominic-basrawala-46150298/
 - https://247sports.com/player/jack-larsen-46117223/
 - https://247sports.com/player/nick-segarra-46135129/
-- https://247sports.com/season/2027-football/recruitrankings/?InstitutionGroup=HighSchool&State=NC
 - https://247sports.com/season/<year>-basketball/compositerecruitrankings/?InstitutionGroup=HighSchool&State=NC
 - https://247sports.com/season/<year>-basketball/recruitrankings/?InstitutionGroup=HighSchool&State=NC
 - https://247sports.com/season/<year>-football/compositerecruitrankings/?InstitutionGroup=HighSchool&State=NC
@@ -1039,10 +1074,13 @@ Every row a school on Charlotte Catholic's table needs in `CUP_RECORDS`, all NCH
 - https://arizonawildcats.com/news/2025/11/12/arizona-baseball-unveils-15-man-2026-signing-class.aspx
 - https://athletics.hamilton.edu/sports/womens-basketball/roster
 - https://basketball.realgm.com/highschool/teams/2034/Charlotte-Catholic-High-School-NC
+- https://bgdailynews.com/2026/11/17/wku-announces-six-signees-for-class-of-2027/
 - https://ca.news.yahoo.com/national-signing-day-where-observer-104500782.html
 - https://carolinapreps.com/2023/08/07/nchsaa-announces-2022-2023-wells-fargo-cup-and-conference-cup-champions/
 - https://catholicnewsherald.com/94-news/schools/12397-college-signing-day-big-dreams-bigger-futures
 - https://catholicnewsherald.com/94-news/schools/9839-15-cchs-student-athletes-commit-to-college-sports
+- https://charlotte.team91lacrosse.com/commitments/
+- https://charlottesocceracademy.com/commitments-and-alumni/
 - https://clariongoldeneagles.com/sports/baseball/roster/jon-fijalkowski/11219
 - https://cofcsports.com/sports/baseball/roster
 - https://cofcsports.com/sports/womens-soccer/roster/mary-martin-spinner/8485
@@ -1053,25 +1091,32 @@ Every row a school on Charlotte Catholic's table needs in `CUP_RECORDS`, all NCH
 - https://goleopards.com/sports/football/roster
 - https://gopack.com/sports/baseball/roster
 - https://laxnumbers.com/team_info.php?y=2025&t=12753&s=2
-- https://laxnumbers.com/team_info.php?y=2027&t=12753&s=2
 - https://lrbears.com/sports/baseball/roster
 - https://marshilllions.com/sports/mbkb/2026-27/roster
-- https://nationallacrossefederation.com/player/james-hedley/
+- https://maxfh.longstreth.com/college-commitments/?view=grid&class=2027&state=NC
 - https://navysports.com/sports/football/roster
+- https://nc.milesplit.com/teams/7289/roster
 - https://ncfootballnews.com/2026-north-carolina-high-school-football-college-commits/
-- https://ncfootballnews.com/2027-north-carolina-high-school-football-college-commits/
+- https://ncfootballnews.com/davidson-football-recruiting/
+- https://ncfootballnews.com/nc-recruiting-roundup-north-carolina-central-lands-two-fierce-defenders-2027-commitments/
 - https://ohiobobcats.com/sports/football/roster/2024
 - https://ohiobobcats.com/sports/football/roster/2025
+- https://prepredzone.com/player/aidan-flynn/
 - https://queensathletics.com/news/2026/2/22/mens-swimming-diving-queens-men-crowned-champions-royals-collect-major-asun-honors-on-final-day.aspx
 - https://queensathletics.com/sports/baseball/roster
 - https://queensathletics.com/sports/mens-swimming-and-diving/roster
 - https://resources.finalsite.net/images/v1756128027/charlottecatholicorg/f5yfsecttu3cgmmtsh3f/CCHSSchoolProfile25-26FinalforOnline.pdf
 - https://resources.finalsite.net/images/v1787830297/charlottecatholicorg/ihsker6gva69wmhq5agy/2026-2027CCHSSchoolProfile.pdf
 - https://sports.yahoo.com/articles/where-charlotte-area-football-players-113000707.html
+- https://sports.yahoo.com/articles/where-charlotte-area-high-school-103000087.html
+- https://sports.yahoo.com/college-football/articles/where-charlotte-area-football-players-100000248.html
+- https://sports.yahoo.com/high-school-sports/articles/meet-2026-observer-boys-soccer-100000561.html
+- https://sports.yahoo.com/high-school-sports/articles/top-field-hockey-players-region-100000863.html
 - https://sports.yahoo.com/national-signing-day-where-charlotte-111500239.html
+- https://swimswam.com/futures-finalist-kinley-jones-sends-verbal-to-vanderbilt-for-fall-2027/
 - https://swimswam.com/nc-high-school-6a-state-champ-madi-hertzig-chooses-yale-2027/
 - https://swuathletics.com/sports/baseball/roster/2025
-- https://team91charlotte.substack.com/p/the-scoop-the-commitments
+- https://trackxcportal.com/commitments
 - https://wvusports.com/sports/mswim/roster/logan-leckner/18229
 - https://www.highschoolot.com/story/after-points-correction-lake-norman-charter-wins-the-2024-25-wells-fargo-cup-in-3a/22116146/
 - https://www.highschoolot.com/story/building-the-fence-class-of-2026-in-state-football-commits/21497032/
@@ -1083,6 +1128,13 @@ Every row a school on Charlotte Catholic's table needs in `CUP_RECORDS`, all NCH
 - https://www.highschoolot.com/story/these-class-of-2024-north-carolina-players-are-committed-to-out-of-state-programs/21196024/
 - https://www.highschoolot.com/story/these-class-of-2025-north-carolina-players-are-committed-to-out-of-state-programs/21261590/
 - https://www.highschoolot.com/story/these-class-of-2026-north-carolina-players-are-committed-to-out-of-state-division-i-schools/21559634/
+- https://www.instagram.com/p/DdcG_yoHOn5/
+- https://www.instagram.com/p/DflCOjWEefl/
+- https://www.instagram.com/p/DfnONCtGBTL/
+- https://www.instagram.com/p/DfnZLzemfeK/
+- https://www.instagram.com/p/Dg5-J1yAEJJ/
+- https://www.laxnumbers.com/recruits.php
+- https://www.laxnumbers.com/team_info.php?y=2027&t=12753&s=2
 - https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/<sport>/<yy-yy>/roster/
 - https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/football/
 - https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/football/24-25/
@@ -1138,12 +1190,13 @@ Every row a school on Charlotte Catholic's table needs in `CUP_RECORDS`, all NCH
 - https://www.nchsaa.org/wp-content/uploads/2025/01/FB-State-Champion-List-thru-24.pdf
 - https://www.nchsaa.org/wp-content/uploads/2025/01/Football-State-Championship-Results-thru-24.pdf
 - https://www.nchsaa.org/wp-json/wp/v2/`
-- https://www.perfectgame.org/college/CollegeCommitments.aspx?college=1566
+- https://www.perfectgame.org/College/CollegeCommitments.aspx
 - https://www.prepbaseball.com/news/NC/2026-hs-preview--region-6
 - https://www.prepbaseball.com/profiles/NC/Brady--Marconi-0253861947-7912384605
 - https://www.prepbaseball.com/profiles/NC/Cooper-Gornet-1783940652
 - https://www.prepbaseball.com/profiles/NC/Jon-Fijalkowski-4085932761
+- https://www.prepbaseballreport.com/event/NC/2026-prep-baseball-Analytics-day--charlotte--catholic--hs
+- https://www.prepbaseballreport.com/news/NC/best-by-position--2027-rankings
 - https://www.prepbaseballreport.com/rankings/NC/North-Carolina-class-of-2027
 - https://www.thebaseballcube.com/content/hs_team/10370/
-- https://www.tigernet.com/2027-clemson-baseball-commitments
-- https://www.topdrawersoccer.com/club-soccer-articles/recruiting-roundup:-december-8-14_aid55451
+- https://x.com/DavidsonFB/status/2128888171182358839

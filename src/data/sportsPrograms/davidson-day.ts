@@ -326,7 +326,7 @@ export const davidsonDay: SportsProgram = {
       },
     ],
     funnelNote:
-      'There may be more commitments than the ones shown here. The school published a seven-athlete signing list for the Class of 2025. Its 2025–26 Athletics Recap names all eight collegiate athletes in the Class of 2026. Every other row on this card is confirmed on the college’s own roster. The school published no list for the Class of 2024, so that class may still be understated. Collegiate athlete is the school’s term. This card counts collegiate athletes, with or without a scholarship. Nick Arnold joined Duke as a preferred walk-on. Division III programs such as Chicago, Roanoke, Sewanee, Emory and Berry award no athletic scholarships. The school says more than 100 Davidson Day athletes have gone on to compete at 80 different colleges.',
+      'There may be more commitments than the ones shown here. The school published a seven-athlete signing list for the Class of 2025. Its 2025–26 Athletics Recap names all eight collegiate athletes in the Class of 2026. Every other 2024–26 row on this card is confirmed on the college’s own roster. The school published no list for the Class of 2024, so that class may still be understated. Collegiate athlete is the school’s term. This card counts collegiate athletes, with or without a scholarship. Nick Arnold joined Duke as a preferred walk-on. Division III programs such as Chicago, Roanoke, Sewanee, Emory and Berry award no athletic scholarships. The school says more than 100 Davidson Day athletes have gone on to compete at 80 different colleges.',
     sportBars: [
       { sport: 'Basketball', match: ['Boys Basketball'] },
       { sport: 'Soccer', match: ['Girls Soccer', 'Boys Soccer'] },
@@ -365,9 +365,12 @@ export const davidsonDay: SportsProgram = {
       { cls: "'24", name: 'Hank Neace', sport: 'Boys Basketball', college: 'Wofford', conf: 'Southern', level: 'D1' },
       { cls: "'24", name: 'Jasper Zulman', sport: 'Boys Soccer', college: 'Villanova', conf: 'Big East', level: 'D1' },
       { cls: "'24", name: 'Chase Perry', sport: 'Boys Soccer', college: 'Chicago', conf: 'UAA', level: 'D3' },
+      // Class of 2027 — public commitments, verbal or signed; not in the funnel or the window Compare rows
+      { cls: "'27", name: 'Gabe Polk', sport: 'Boys Tennis', college: 'Centre', conf: 'SAA', level: 'D3' },
+      { cls: "'27", name: 'Colin Cerminara', sport: 'Boys Tennis', college: 'Emory', conf: 'UAA', level: 'D3' },
     ],
     rosterNote:
-      'The Class of 2024 is listed from college rosters, because the school published no signing list for that year. The Class of 2026 is complete: the school’s 2025–26 Athletics Recap names all eight. Each college is the one the athlete signed with out of Davidson Day. This site added the level labels and conferences from each college’s NCAA status. Flagler competes in the Peach Belt Conference through 2026–27 and joins the Sunshine State Conference in 2027–28.',
+      'The Class of 2024 is listed from college rosters, because the school published no signing list for that year. The Class of 2026 is complete: the school’s 2025–26 Athletics Recap names all eight. Each college is the one the athlete signed with out of Davidson Day. This site added the level labels and conferences from each college’s NCAA status. Flagler competes in the Peach Belt Conference through 2026–27 and joins the Sunshine State Conference in 2027–28. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.',
     sources: [
       {
         label: 'davidsonday.org — seven athletes sign letters of intent',
@@ -399,6 +402,8 @@ export const davidsonDay: SportsProgram = {
       { label: 'University of Charleston — 2025–26 men’s basketball statistics', url: 'https://ucgoldeneagles.com/sports/mens-basketball/stats/2025-26' },
       { label: 'RealGM — Davidson Day School basketball players', url: 'https://basketball.realgm.com/highschool/teams/6173/Davidson-Day-School' },
       { label: 'HighSchoolOT — NC boys soccer recruiting tracker', url: 'https://www.highschoolot.com/story/north-carolina-high-school-boys-soccer-recruiting-tracker/21024526/' },
+      { label: 'Davidson Day on Instagram — Gabe Polk to Centre', url: 'https://www.instagram.com/p/DfIisqUEuqS/' },
+      { label: 'Davidson Day on Instagram — Colin Cerminara to Emory', url: 'https://www.instagram.com/p/DfNW8gwls1q/' },
     ],
   },
 

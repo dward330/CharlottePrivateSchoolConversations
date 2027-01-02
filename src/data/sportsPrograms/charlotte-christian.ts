@@ -321,11 +321,21 @@ export const charlotteChristian: SportsProgram = {
       { cls: "'24", name: 'Thomas McNally', sport: 'Golf', college: 'Guilford', conf: 'ODAC', level: 'D3' },
       { cls: "'24", name: 'Connor Natwick', sport: 'Golf', college: 'Sewanee', conf: 'SAA', level: 'D3' },
       { cls: "'24", name: 'Oliver Tobin', sport: 'Golf', college: 'Hampden-Sydney', conf: 'ODAC', level: 'D3' },
-      // Class of 2027 — public verbal commitments, not yet signed; not in the funnel or Compare
+      // Class of 2027 — public commitments, verbal or signed; not in the funnel or the window Compare rows
       { cls: "'27", name: 'Will Parrish', sport: 'Baseball', college: 'NC State', conf: 'ACC', level: 'P4' },
+      { cls: "'27", name: 'Matty Carroll', sport: 'Baseball', college: 'Maryland', conf: 'Big Ten', level: 'P4' },
+      { cls: "'27", name: 'Clete Saylor', sport: 'Track & Field', college: 'Boston College', conf: 'ACC', level: 'P4' },
+      { cls: "'27", name: 'Jake Ciampi', sport: 'Baseball', college: 'UNC Asheville', conf: 'Big South', level: 'D1' },
+      { cls: "'27", name: 'Austin Bradway', sport: 'Boys Basketball', college: 'Queens (Charlotte)', conf: 'ASUN', level: 'D1' },
+      { cls: "'27", name: 'Anthony Barrino', sport: 'Football', college: 'Wofford', conf: 'Southern', level: 'D1' },
+      { cls: "'27", name: 'Corbin Corum', sport: 'Lacrosse', college: 'Pace', conf: 'NE10', level: 'D2' },
+      { cls: "'27", name: 'Sydney Fox', sport: 'Lacrosse', college: 'Palm Beach Atlantic', conf: 'SSC', level: 'D2' },
+      { cls: "'27", name: 'Silas Jackson', sport: 'Boys Basketball', college: 'Grove City', conf: 'PAC', level: 'D3' },
+      { cls: "'27", name: 'Landry Struble', sport: 'Lacrosse', college: 'Washington & Lee', conf: 'ODAC', level: 'D3' },
+      { cls: "'27", name: 'Chase Covey', sport: 'Lacrosse', college: 'Grove City', conf: 'PAC', level: 'D3' },
     ],
     rosterNote:
-      'The school’s published commitment list runs through the Class of 2025. The Class of 2026 rows are confirmed on the colleges’ own rosters and in the school’s announcements. This site added the level labels and conferences from each college’s NCAA status. The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or the Power 4 and Division I rows until those athletes sign.',
+      'The school’s published commitment list runs through the Class of 2025. The Class of 2026 rows are confirmed on the colleges’ own rosters and in the school’s announcements. This site added the level labels and conferences from each college’s NCAA status. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.',
     sources: [
       { label: 'charlottechristian.com — Knights in College', url: ACCOLADES },
       {
@@ -344,6 +354,18 @@ export const charlotteChristian: SportsProgram = {
       { label: 'Gardner-Webb — baseball adds nine (Jack Beard)', url: 'https://gwusports.com/news/2025/11/14/gardner-webb-baseball-announces-the-addition-of-nine-athletes' },
       { label: 'Nebraska — football roster (Jamal Rule)', url: 'https://huskers.com/sports/football/roster' },
       { label: 'Elon — 2026 football roster (Cohen and Ryder Kilgannon)', url: 'https://elonphoenix.com/sports/football/roster/2026' },
+      { label: 'Charlotte Christian on Instagram — Will Parrish signs with NC State', url: 'https://www.instagram.com/p/DfsERHutp0e/' },
+      { label: 'Charlotte Christian on Instagram — Matty Carroll signs with Maryland', url: 'https://www.instagram.com/p/DfsDiZGMdXP/' },
+      { label: 'Charlotte Christian on Instagram — Jake Ciampi signs with UNC Asheville', url: 'https://www.instagram.com/p/DfsEHnCBBzy/' },
+      { label: 'Charlotte Christian on Instagram — Austin Bradway signs with Queens', url: 'https://www.instagram.com/p/DfsEbTRBRSk/' },
+      { label: 'Charlotte Christian on Instagram — Silas Jackson signs with Grove City', url: 'https://www.instagram.com/p/DfsEo5sORYR/' },
+      { label: 'Charlotte Christian on Instagram — Corbin Corum signs with Pace', url: 'https://www.instagram.com/p/DfsE45GvUNH/' },
+      { label: 'Charlotte Christian on Instagram — Clete Saylor signs with Boston College', url: 'https://www.instagram.com/p/DfsFFQQhwiB/' },
+      { label: 'Charlotte Christian football on Instagram — Anthony Barrino signs with Wofford', url: 'https://www.instagram.com/p/DgdJFBNubwu/' },
+      { label: 'Team 91 Charlotte — Class of 2027 commitments (Struble, Covey)', url: 'https://charlotte.team91lacrosse.com/commitments/' },
+      { label: 'LaxNumbers — Charlotte Christian boys lacrosse recruits, 2027 (Corum, Struble, Covey)', url: 'https://www.laxnumbers.com/team_info.php?y=2027&t=12770&s=2' },
+      { label: 'Charlotte Style — Class of 2027 commitments (Fox)', url: 'https://www.stylelacrosse.com/commitments' },
+      { label: 'LaxNumbers — women’s recruits, 2027 (Fox)', url: 'https://www.laxnumbers.com/recruits.php' },
     ],
   },
 

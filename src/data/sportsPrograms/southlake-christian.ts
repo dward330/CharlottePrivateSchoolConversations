@@ -277,7 +277,7 @@ export const southlakeChristian: SportsProgram = {
     headline:
       'Five known college commitments across the classes of 2024–26 — two of them Division I, in baseball and boys lacrosse, and none Power 4.',
     subhead:
-      'Built from SouthLake’s varsity rosters and each college’s own roster; the school publishes no list of its college signees.',
+      'The 2024–26 names come from SouthLake’s varsity rosters and each college’s own roster. The school publishes no full list of its college signees.',
     funnel: [
       { label: 'Committed to college athletics', hint: '(all divisions, 2024–26)', derive: 'all', width: 1, shade: 'pale' },
       { label: 'NCAA Division I', hint: '(any conference)', derive: 'd1', width: 0.4, shade: 'mid' },
@@ -290,16 +290,22 @@ export const southlakeChristian: SportsProgram = {
       { sport: 'Boys Lacrosse', match: ['Boys Lacrosse'] },
     ],
     realityCheck:
-      'The other three went to Division II programs. Seth Moon (’24) went to Belmont Abbey for baseball, Andrija Brzovic (’24) to Southeastern Oklahoma State for basketball, and Hunter Tedder (’26) to Catawba for football. Wake Forest also lists Maddox Watson (’24) on its 2026–27 basketball roster, as a junior. He first appears on that roster two seasons after graduating, so he is not counted here. The school publishes no signing list, so the real count may be higher.',
+      'The other three went to Division II programs. Seth Moon (’24) went to Belmont Abbey for baseball, Andrija Brzovic (’24) to Southeastern Oklahoma State for basketball, and Hunter Tedder (’26) to Catawba for football. Wake Forest also lists Maddox Watson (’24) on its 2026–27 basketball roster, as a junior. He first appears on that roster two seasons after graduating, so he is not counted here. The school posts about its signing days but publishes no full list, so the real count may be higher.',
     roster: [
       { cls: "'26", name: 'Hunter Tedder', sport: 'Football', college: 'Catawba', conf: 'SAC', level: 'D2' },
       { cls: "'25", name: 'Alex Ordoqui', sport: 'Boys Lacrosse', college: 'VMI', conf: 'NEC', level: 'D1' },
       { cls: "'24", name: 'Nick Coggins', sport: 'Baseball', college: 'UNC Wilmington', conf: 'CAA', level: 'D1' },
       { cls: "'24", name: 'Seth Moon', sport: 'Baseball', college: 'Belmont Abbey', conf: 'Conference Carolinas', level: 'D2' },
       { cls: "'24", name: 'Andrija Brzovic', sport: 'Boys Basketball', college: 'Southeastern Oklahoma State', conf: 'GAC', level: 'D2' },
+      // Class of 2027 — public commitments, verbal or signed; not in the funnel or the window Compare rows
+      { cls: "'27", name: 'Dillon Mason', sport: 'Boys Basketball', college: 'Green Bay', conf: 'Horizon', level: 'D1' },
+      { cls: "'27", name: 'Braxton Hill', sport: 'Golf', college: 'Anderson (SC)', conf: 'SAC', level: 'D2' },
+      { cls: "'27", name: 'Connor Williams', sport: 'Boys Lacrosse', college: 'Palm Beach Atlantic', conf: 'SSC', level: 'D2' },
+      { cls: "'27", name: 'Ava Sherard', sport: 'Softball', college: 'Truett McConnell', conf: 'NAIA', level: 'NAIA' },
+      { cls: "'27", name: 'Isaac Shires', sport: 'Baseball', college: 'Caldwell CC', conf: 'NJCAA', level: 'JUCO' },
     ],
     rosterNote:
-      'Each row is the college the athlete went to out of SouthLake, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12.',
+      'Each 2024–26 row is the college the athlete went to out of SouthLake, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed. JUCO = junior college, a two-year college. NAIA = a separate college sports association.',
     sources: [
       { label: 'HighSchoolOT — NC baseball recruiting tracker (Coggins, Moon)', url: TRACKER_BASEBALL },
       { label: 'HighSchoolOT — Building the Fence: Class of 2026 in-state football commits (Tedder)', url: 'https://www.highschoolot.com/story/building-the-fence-class-of-2026-in-state-football-commits/21497032/' },
@@ -311,6 +317,9 @@ export const southlakeChristian: SportsProgram = {
       { label: 'Catawba — football roster (Hunter Tedder)', url: 'https://catawbaathletics.com/sports/football/roster' },
       { label: 'Wake Forest — men’s basketball roster, 2026–27 (Maddox Watson)', url: 'https://godeacs.com/sports/mens-basketball/roster/2026-27' },
       { label: 'MaxPreps — SouthLake Christian varsity rosters', url: MAXPREPS },
+      { label: 'SouthLake Christian on Instagram — fall signing day, November 2026', url: 'https://www.instagram.com/p/Df3a4iNGWiG/' },
+      { label: 'Charlotte Observer via Yahoo — fall signing list, November 2026', url: 'https://sports.yahoo.com/articles/where-charlotte-area-high-school-103000087.html' },
+      { label: 'Team 91 Charlotte — Class of 2027 commitments (Williams)', url: 'https://charlotte.team91lacrosse.com/commitments/' },
     ],
   },
 

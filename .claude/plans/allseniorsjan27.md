@@ -243,3 +243,13 @@ locale's rollout doc.
 ## Open questions
 
 None that block the build.
+
+## Implementation notes
+
+- **2027-01-02, Phase 1.** Built as planned. The patch applied cleanly and all 107 rows match the class
+  files. The single-topic ingest reordered `schools.json`; `HEAD`'s order was restored.
+- **Link check (step 4).** 29 of the 43 links that are not Instagram answer a script. The other 14 are
+  on five sites that refuse scripts, and one link per site opened in Chrome. Instagram refused the first
+  post link, so no Instagram link was opened again. Each was read during the research run of 2027-01-01/02.
+- **Extra skill fixes.** The Step 3 "Any" row now says grouped searches are for graduates only, and the
+  Bucknell example in Step 4 says how the school's own post settled it.

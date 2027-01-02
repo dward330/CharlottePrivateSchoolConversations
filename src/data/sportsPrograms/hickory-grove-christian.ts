@@ -203,7 +203,7 @@ export const hickoryGroveChristian: SportsProgram = {
     headline:
       'Seven known college commitments across the classes of 2024–26 — four of them Division I, in baseball and football, and none Power 4.',
     subhead:
-      'Built from Hickory Grove’s varsity rosters and each college’s own roster; the school publishes no list of its college signees.',
+      'The 2024–26 names come from Hickory Grove’s varsity rosters and each college’s own roster. The school publishes no full list of its college signees.',
     funnel: [
       { label: 'Committed to college athletics', hint: '(all divisions, 2024–26)', derive: 'all', width: 1, shade: 'pale' },
       { label: 'NCAA Division I', hint: '(mid-major)', derive: 'd1', width: 0.57, shade: 'mid' },
@@ -225,9 +225,13 @@ export const hickoryGroveChristian: SportsProgram = {
       { cls: "'24", name: 'Conner Barozzino', sport: 'Baseball', college: 'Appalachian State', conf: 'Sun Belt', level: 'D1' },
       { cls: "'24", name: 'Jahzir Dukes', sport: 'Football', college: 'North Carolina Central', conf: 'MEAC', level: 'D1' },
       { cls: "'24", name: 'Colby Vanhook', sport: 'Baseball', college: 'Gaston College', conf: 'NJCAA', level: 'JUCO' },
+      // Class of 2027 — public commitments, verbal or signed; not in the funnel or the window Compare rows
+      { cls: "'27", name: 'Michayla Lazzaroni', sport: 'Softball', college: 'Lees-McRae', conf: 'Conference Carolinas', level: 'D2' },
+      { cls: "'27", name: 'Tyler Wright', sport: 'Baseball', college: 'Barton', conf: 'Conference Carolinas', level: 'D2' },
+      { cls: "'27", name: 'Stephen Strong', sport: 'Golf', college: 'Winston-Salem State', conf: 'CIAA', level: 'D2' },
     ],
     rosterNote:
-      'Each row is the college the athlete went to out of Hickory Grove, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12. JUCO = junior college, a two-year college.',
+      'Each 2024–26 row is the college the athlete went to out of Hickory Grove, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12. JUCO = junior college, a two-year college. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.',
     sources: [
       { label: 'HighSchoolOT — NC baseball recruiting tracker (Barozzino, Cabbage, Green, Vanhook)', url: RECRUIT_TRACKER },
       { label: 'HighSchoolOT — Building the Fence: Class of 2024 in-state football commits (Dukes)', url: 'https://www.highschoolot.com/story/building-the-fence-class-of-2024-in-state-football-commits/20968251/' },
@@ -239,6 +243,9 @@ export const hickoryGroveChristian: SportsProgram = {
       { label: 'Mars Hill — 2026 Baseball Night program (Von Pelow)', url: 'https://www.mhu.edu/wp-content/uploads/2026/01/2026-01-Baseball-Night-Program.pdf' },
       { label: 'Gaston College — baseball roster 2024–25 (Colby Vanhook)', url: 'https://gcrhinos.com/sports/bsb/2024-25/roster' },
       { label: 'MaxPreps — Hickory Grove Christian varsity rosters', url: MAXPREPS },
+      { label: 'Hickory Grove Christian on Instagram — three college signings, December 2026', url: 'https://www.instagram.com/p/Dg2eCIHm65-/' },
+      { label: 'Charlotte Observer via Yahoo — fall signing list, November 2026', url: 'https://sports.yahoo.com/articles/where-charlotte-area-high-school-103000087.html' },
+      { label: 'Prep Baseball Report — Tyler Wright', url: 'https://www.prepbaseballreport.com/profiles/NC/Tyler-Wright-3546708192' },
     ],
   },
 

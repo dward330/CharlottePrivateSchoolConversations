@@ -229,13 +229,6 @@
       ]
     },
     {
-      "t": "Bati apati lis ofisyèl “Alumni at the Next Level” lekòl la. Sit sa a te ajoute etikèt divizyon ak konferans yo apati estati NCAA chak inivèsite.",
-      "of": "94c48bb0",
-      "at": [
-        "providence-day:pipeline.subhead"
-      ]
-    },
-    {
       "t": "Angaje nan atletism inivèsitè",
       "of": "ef22839e",
       "at": [
@@ -311,18 +304,12 @@
       ]
     },
     {
-      "t": "(SEC · Big Ten · ACC · Big 12)",
-      "of": "851e32c5",
+      "t": "(SEC · Big Ten · ACC · Big 12, plis Notre Dame)",
+      "of": "b6dc9a76",
       "at": [
         "providence-day:pipeline.funnel[2].hint",
-        "charlotte-latin:pipeline.funnel[2].hint",
-        "charlotte-country-day:pipeline.funnel[2].hint",
-        "covenant-day:pipeline.funnel[2].hint",
-        "davidson-day:pipeline.funnel[2].hint",
-        "carmel-christian:pipeline.funnel[2].hint",
-        "hickory-grove-christian:pipeline.funnel[2].hint",
-        "gaston-day:pipeline.funnel[2].hint",
-        "southlake-christian:pipeline.funnel[2].hint"
+        "charlotte-christian:pipeline.funnel[2].hint",
+        "cannon:pipeline.funnel[2].hint"
       ]
     },
     {
@@ -382,12 +369,15 @@
         "providence-day:pipeline.roster[93].sport",
         "providence-day:pipeline.roster[94].sport",
         "providence-day:pipeline.roster[95].sport",
+        "providence-day:pipeline.roster[97].sport",
         "charlotte-latin:pipeline.roster[6].sport",
         "charlotte-latin:pipeline.roster[19].sport",
         "charlotte-latin:pipeline.roster[31].sport",
         "charlotte-latin:pipeline.roster[37].sport",
         "charlotte-latin:pipeline.roster[47].sport",
         "charlotte-latin:pipeline.roster[60].sport",
+        "charlotte-latin:pipeline.roster[67].sport",
+        "charlotte-latin:pipeline.roster[71].sport",
         "charlotte-latin:coaching.tenure[7].role",
         "charlotte-christian:pipeline.roster[0].sport",
         "charlotte-christian:pipeline.roster[1].sport",
@@ -407,6 +397,7 @@
         "charlotte-christian:pipeline.roster[39].sport",
         "charlotte-christian:pipeline.roster[40].sport",
         "charlotte-christian:pipeline.roster[42].sport",
+        "charlotte-christian:pipeline.roster[53].sport",
         "charlotte-catholic:pipeline.roster[3].sport",
         "charlotte-catholic:pipeline.roster[4].sport",
         "charlotte-catholic:pipeline.roster[5].sport",
@@ -418,6 +409,8 @@
         "charlotte-catholic:pipeline.roster[26].sport",
         "charlotte-catholic:pipeline.roster[39].sport",
         "charlotte-catholic:pipeline.roster[50].sport",
+        "charlotte-catholic:pipeline.roster[66].sport",
+        "charlotte-catholic:pipeline.roster[67].sport",
         "charlotte-country-day:pipeline.roster[20].sport",
         "cannon:pipeline.roster[0].sport",
         "cannon:pipeline.roster[1].sport",
@@ -464,6 +457,10 @@
         "providence-day:pipeline.roster[56].sport",
         "providence-day:pipeline.roster[72].sport",
         "providence-day:pipeline.roster[92].sport",
+        "providence-day:pipeline.roster[99].sport",
+        "providence-day:pipeline.roster[100].sport",
+        "providence-day:pipeline.roster[101].sport",
+        "providence-day:pipeline.roster[105].sport",
         "charlotte-latin:pipeline.roster[1].sport",
         "charlotte-latin:pipeline.roster[2].sport",
         "charlotte-latin:pipeline.roster[22].sport",
@@ -478,6 +475,8 @@
         "charlotte-latin:pipeline.roster[58].sport",
         "charlotte-latin:pipeline.roster[59].sport",
         "charlotte-latin:pipeline.roster[63].sport",
+        "charlotte-latin:pipeline.roster[64].sport",
+        "charlotte-latin:pipeline.roster[69].sport",
         "charlotte-christian:pipeline.roster[21].sport",
         "charlotte-country-day:pipeline.roster[0].sport",
         "charlotte-country-day:pipeline.roster[1].sport",
@@ -489,9 +488,12 @@
         "charlotte-country-day:pipeline.roster[31].sport",
         "charlotte-country-day:pipeline.roster[43].sport",
         "charlotte-country-day:pipeline.roster[45].sport",
+        "charlotte-country-day:pipeline.roster[51].sport",
         "cannon:pipeline.roster[2].sport",
         "cannon:pipeline.roster[27].sport",
+        "covenant-day:pipeline.roster[37].sport",
         "davidson-day:pipeline.roster[10].sport",
+        "carmel-christian:pipeline.roster[21].sport",
         "gaston-day:pipeline.roster[3].sport",
         "southlake-christian:coaching.tenure[10].role"
       ]
@@ -533,9 +535,12 @@
         "providence-day:pipeline.roster[78].sport",
         "providence-day:pipeline.roster[79].sport",
         "providence-day:pipeline.roster[80].sport",
+        "charlotte-latin:pipeline.roster[70].sport",
         "charlotte-country-day:pipeline.roster[36].sport",
         "charlotte-country-day:pipeline.roster[41].sport",
-        "covenant-day:pipeline.roster[0].sport"
+        "charlotte-country-day:pipeline.roster[48].sport",
+        "covenant-day:pipeline.roster[0].sport",
+        "covenant-day:pipeline.roster[36].sport"
       ]
     },
     {
@@ -550,6 +555,7 @@
         "charlotte-latin:pipeline.roster[5].sport",
         "charlotte-latin:pipeline.roster[15].sport",
         "charlotte-latin:pipeline.roster[23].sport",
+        "charlotte-latin:pipeline.roster[66].sport",
         "charlotte-christian:pipeline.roster[24].sport",
         "charlotte-christian:pipeline.roster[27].sport",
         "charlotte-christian:pipeline.roster[45].sport",
@@ -559,7 +565,9 @@
         "charlotte-catholic:pipeline.roster[17].sport",
         "charlotte-country-day:pipeline.roster[38].sport",
         "carmel-christian:pipeline.roster[9].sport",
-        "carmel-christian:pipeline.roster[19].sport"
+        "carmel-christian:pipeline.roster[19].sport",
+        "hickory-grove-christian:pipeline.roster[9].sport",
+        "southlake-christian:pipeline.roster[6].sport"
       ]
     },
     {
@@ -573,6 +581,7 @@
         "providence-day:pipeline.roster[69].sport",
         "providence-day:pipeline.roster[70].sport",
         "charlotte-latin:pipeline.roster[11].sport",
+        "charlotte-country-day:pipeline.roster[50].sport",
         "cannon:pipeline.roster[9].sport",
         "cannon:pipeline.roster[13].sport",
         "cannon:pipeline.roster[14].sport",
@@ -582,7 +591,9 @@
         "cannon:pipeline.roster[21].sport",
         "cannon:pipeline.roster[22].sport",
         "cannon:pipeline.roster[28].sport",
-        "southlake-christian:pipeline.roster[1].sport"
+        "cannon:pipeline.roster[34].sport",
+        "southlake-christian:pipeline.roster[1].sport",
+        "southlake-christian:pipeline.roster[7].sport"
       ]
     },
     {
@@ -595,9 +606,12 @@
         "providence-day:pipeline.roster[38].sport",
         "providence-day:pipeline.roster[44].sport",
         "providence-day:pipeline.roster[75].sport",
+        "providence-day:pipeline.roster[98].sport",
         "charlotte-latin:pipeline.roster[41].sport",
         "charlotte-latin:pipeline.roster[56].sport",
         "charlotte-latin:pipeline.roster[62].sport",
+        "charlotte-christian:pipeline.roster[52].sport",
+        "charlotte-christian:pipeline.roster[56].sport",
         "charlotte-country-day:pipeline.roster[3].sport",
         "charlotte-country-day:pipeline.roster[29].sport",
         "charlotte-country-day:pipeline.roster[30].sport",
@@ -619,6 +633,7 @@
         "hickory-grove-christian:coaching.tenure[1].role",
         "gaston-day:pipeline.roster[0].sport",
         "southlake-christian:pipeline.roster[4].sport",
+        "southlake-christian:pipeline.roster[5].sport",
         "southlake-christian:coaching.tenure[0].role"
       ]
     },
@@ -638,6 +653,7 @@
         "cannon:coaching.tenure[4].role",
         "covenant-day:pipeline.roster[16].sport",
         "covenant-day:pipeline.roster[30].sport",
+        "covenant-day:pipeline.roster[38].sport",
         "davidson-day:pipeline.roster[11].sport",
         "davidson-day:pipeline.roster[12].sport",
         "carmel-christian:pipeline.roster[17].sport",
@@ -653,11 +669,15 @@
         "providence-day:pipeline.roster[17].sport",
         "providence-day:pipeline.roster[45].sport",
         "providence-day:pipeline.roster[66].sport",
+        "providence-day:pipeline.roster[102].sport",
+        "providence-day:pipeline.roster[103].sport",
         "charlotte-latin:pipeline.roster[18].sport",
         "charlotte-latin:pipeline.roster[20].sport",
         "charlotte-latin:pipeline.roster[26].sport",
         "charlotte-latin:pipeline.roster[30].sport",
         "charlotte-latin:pipeline.roster[61].sport",
+        "charlotte-latin:pipeline.roster[65].sport",
+        "charlotte-latin:pipeline.roster[68].sport",
         "charlotte-christian:pipeline.roster[6].sport",
         "charlotte-christian:pipeline.roster[7].sport",
         "charlotte-christian:pipeline.roster[12].sport",
@@ -666,6 +686,8 @@
         "charlotte-christian:pipeline.roster[37].sport",
         "charlotte-christian:pipeline.roster[38].sport",
         "charlotte-christian:pipeline.roster[48].sport",
+        "charlotte-christian:pipeline.roster[49].sport",
+        "charlotte-christian:pipeline.roster[51].sport",
         "charlotte-catholic:pipeline.roster[0].sport",
         "charlotte-catholic:pipeline.roster[1].sport",
         "charlotte-catholic:pipeline.roster[2].sport",
@@ -681,6 +703,13 @@
         "charlotte-catholic:pipeline.roster[52].sport",
         "charlotte-catholic:pipeline.roster[55].sport",
         "charlotte-catholic:pipeline.roster[56].sport",
+        "charlotte-catholic:pipeline.roster[65].sport",
+        "charlotte-catholic:pipeline.roster[68].sport",
+        "charlotte-catholic:pipeline.roster[69].sport",
+        "charlotte-catholic:pipeline.roster[70].sport",
+        "charlotte-catholic:pipeline.roster[74].sport",
+        "charlotte-catholic:pipeline.roster[75].sport",
+        "charlotte-catholic:pipeline.roster[76].sport",
         "charlotte-country-day:pipeline.roster[5].sport",
         "charlotte-country-day:pipeline.roster[9].sport",
         "charlotte-country-day:pipeline.roster[10].sport",
@@ -693,6 +722,7 @@
         "covenant-day:pipeline.roster[28].sport",
         "covenant-day:pipeline.roster[33].sport",
         "covenant-day:pipeline.roster[34].sport",
+        "covenant-day:pipeline.roster[35].sport",
         "carmel-christian:pipeline.roster[1].sport",
         "carmel-christian:pipeline.roster[6].sport",
         "carmel-christian:pipeline.roster[8].sport",
@@ -703,8 +733,10 @@
         "hickory-grove-christian:pipeline.roster[3].sport",
         "hickory-grove-christian:pipeline.roster[4].sport",
         "hickory-grove-christian:pipeline.roster[6].sport",
+        "hickory-grove-christian:pipeline.roster[8].sport",
         "southlake-christian:pipeline.roster[2].sport",
         "southlake-christian:pipeline.roster[3].sport",
+        "southlake-christian:pipeline.roster[9].sport",
         "southlake-christian:coaching.tenure[1].role"
       ]
     },
@@ -715,12 +747,16 @@
         "providence-day:pipeline.roster[25].sport",
         "providence-day:pipeline.roster[51].sport",
         "providence-day:pipeline.roster[52].sport",
+        "providence-day:pipeline.roster[104].sport",
         "charlotte-latin:pipeline.roster[28].sport",
         "charlotte-latin:pipeline.roster[29].sport",
         "charlotte-latin:pipeline.roster[51].sport",
         "charlotte-latin:pipeline.roster[52].sport",
         "charlotte-latin:pipeline.roster[57].sport",
         "charlotte-country-day:pipeline.roster[21].sport",
+        "charlotte-country-day:pipeline.roster[49].sport",
+        "cannon:pipeline.roster[30].sport",
+        "cannon:pipeline.roster[35].sport",
         "davidson-day:pipeline.roster[4].sport",
         "davidson-day:pipeline.roster[5].sport"
       ]
@@ -739,10 +775,12 @@
         "charlotte-latin:pipeline.roster[36].sport",
         "charlotte-christian:pipeline.roster[28].sport",
         "charlotte-country-day:pipeline.roster[37].sport",
+        "cannon:pipeline.roster[33].sport",
         "davidson-day:pipeline.roster[15].sport",
         "davidson-day:pipeline.roster[16].sport",
         "davidson-day:pipeline.roster[19].sport",
         "davidson-day:pipeline.roster[20].sport",
+        "carmel-christian:pipeline.roster[20].sport",
         "hickory-grove-christian:coaching.tenure[6].role",
         "southlake-christian:coaching.tenure[5].role"
       ]
@@ -752,14 +790,19 @@
       "of": "3d1c7bf4",
       "at": [
         "providence-day:pipeline.roster[28].sport",
+        "providence-day:pipeline.roster[96].sport",
         "charlotte-latin:pipeline.roster[32].sport",
         "charlotte-latin:pipeline.roster[38].sport",
         "charlotte-latin:pipeline.roster[39].sport",
         "charlotte-christian:pipeline.roster[8].sport",
         "charlotte-christian:pipeline.roster[11].sport",
         "charlotte-catholic:pipeline.roster[48].sport",
+        "charlotte-catholic:pipeline.roster[73].sport",
+        "cannon:pipeline.roster[32].sport",
         "covenant-day:pipeline.roster[25].sport",
-        "covenant-day:pipeline.roster[27].sport"
+        "covenant-day:pipeline.roster[27].sport",
+        "hickory-grove-christian:pipeline.roster[7].sport",
+        "southlake-christian:pipeline.roster[8].sport"
       ]
     },
     {
@@ -781,6 +824,8 @@
         "charlotte-christian:pipeline.roster[22].sport",
         "charlotte-christian:pipeline.roster[25].sport",
         "charlotte-christian:pipeline.roster[41].sport",
+        "charlotte-christian:pipeline.roster[50].sport",
+        "cannon:pipeline.roster[31].sport",
         "covenant-day:pipeline.roster[2].sport",
         "davidson-day:pipeline.roster[6].sport",
         "davidson-day:pipeline.roster[7].sport",
@@ -794,6 +839,8 @@
         "providence-day:pipeline.roster[57].sport",
         "providence-day:pipeline.roster[58].sport",
         "providence-day:pipeline.roster[73].sport",
+        "davidson-day:pipeline.roster[21].sport",
+        "davidson-day:pipeline.roster[22].sport",
         "southlake-christian:coaching.tenure[11].role"
       ]
     },
@@ -811,14 +858,8 @@
       "at": [
         "providence-day:pipeline.roster[85].sport",
         "charlotte-country-day:coaching.tenure[1].role",
+        "cannon:pipeline.roster[29].sport",
         "southlake-christian:coaching.tenure[12].role"
-      ]
-    },
-    {
-      "t": "Sit sa a te ajoute etikèt nivo yo (P4 / D1 / D2 / D3) ak konferans yo apati estati NCAA chak inivèsite. Etikèt sa yo pa sou lis lekòl la. P4 = SEC · Big Ten · ACC · Big 12. Liy Klas 2027 yo se angajman vèbal piblik, epi yo liste paske yo deja anonse. Liy sa yo pa konte nan antonwa a, nan ba pa espò yo ni nan liy Power 4 ak Division I yo jiskaske atlèt sa yo siyen.",
-      "of": "86dabb58",
-      "at": [
-        "providence-day:pipeline.rosterNote"
       ]
     },
     {
@@ -1830,6 +1871,20 @@
       ]
     },
     {
+      "t": "(SEC · Big Ten · ACC · Big 12)",
+      "of": "851e32c5",
+      "at": [
+        "charlotte-latin:pipeline.funnel[2].hint",
+        "charlotte-country-day:pipeline.funnel[2].hint",
+        "covenant-day:pipeline.funnel[2].hint",
+        "davidson-day:pipeline.funnel[2].hint",
+        "carmel-christian:pipeline.funnel[2].hint",
+        "hickory-grove-christian:pipeline.funnel[2].hint",
+        "gaston-day:pipeline.funnel[2].hint",
+        "southlake-christian:pipeline.funnel[2].hint"
+      ]
+    },
+    {
       "t": "Trannkat nan 63 angajman yo, anviwon 54%, se nan pwogram NCAA Division III. Yo konsantre nan konferans akademikman selektif (NESCAC, UAA, ODAC, NCAC). Latin selebre atlèt ki siyen yo nan twa evènman chak ane epi li pibliye chak non. 25 angajman Klas 2026 la se plis pase nenpòt lòt klas Latin depi omwen 2008. Kont lan gen ladan l twa atlèt ki siyen ak ekip dans ak cheer inivèsite, ki deyò divizyon NCAA yo montre la a.",
       "of": "b403898f",
       "at": [
@@ -1884,7 +1939,8 @@
         "charlotte-country-day:pipeline.roster[33].sport",
         "charlotte-country-day:pipeline.roster[35].sport",
         "charlotte-country-day:pipeline.roster[39].sport",
-        "charlotte-country-day:pipeline.roster[40].sport"
+        "charlotte-country-day:pipeline.roster[40].sport",
+        "cannon:pipeline.roster[36].sport"
       ]
     },
     {
@@ -1919,13 +1975,6 @@
         "carmel-christian:pipeline.roster[14].sport",
         "carmel-christian:pipeline.roster[15].sport",
         "carmel-christian:pipeline.roster[18].sport"
-      ]
-    },
-    {
-      "t": "P4 = SEC · Big Ten · ACC · Big 12. Etikèt Lòt la make twa atlèt Klas 2025 ki siyen ak ekip dans ak cheer inivèsite. Ni youn ni lòt pa yon espò NCAA, kidonk yo konte nan total antonwa a men yo pa konte nan kantite Division I oswa Power 4 yo. Liy Klas 2027 yo se angajman vèbal piblik, epi yo liste paske yo deja anonse. Liy sa yo pa konte nan antonwa a, nan ba pa espò yo ni nan liy Power 4 ak Division I yo jiskaske atlèt sa yo siyen.",
-      "of": "2780719f",
-      "at": [
-        "charlotte-latin:pipeline.rosterNote"
       ]
     },
     {
@@ -2697,14 +2746,6 @@
       ]
     },
     {
-      "t": "(SEC · Big Ten · ACC · Big 12, plis Notre Dame)",
-      "of": "b6dc9a76",
-      "at": [
-        "charlotte-christian:pipeline.funnel[2].hint",
-        "cannon:pipeline.funnel[2].hint"
-      ]
-    },
-    {
       "t": "Klas 2024 ak 2025 yo soti nan lis “Knights in College” lekòl la pibliye a. Lis sa a poko gen ladan l Klas 2026 la, ki konfime sou pwòp lis jwè inivèsite yo ak nan anons lekòl la. Ak 75%, pòsyon Division I nan angajman yo inabityèlman wo.",
       "of": "975743a9",
       "at": [
@@ -2732,6 +2773,10 @@
         "charlotte-christian:pipeline.roster[13].sport",
         "charlotte-christian:pipeline.roster[30].sport",
         "charlotte-christian:pipeline.roster[43].sport",
+        "charlotte-christian:pipeline.roster[54].sport",
+        "charlotte-christian:pipeline.roster[55].sport",
+        "charlotte-christian:pipeline.roster[57].sport",
+        "charlotte-christian:pipeline.roster[58].sport",
         "charlotte-catholic:pipeline.roster[15].sport",
         "charlotte-catholic:pipeline.roster[19].sport",
         "charlotte-catholic:pipeline.roster[21].sport",
@@ -2744,6 +2789,10 @@
         "charlotte-catholic:pipeline.roster[43].sport",
         "charlotte-catholic:pipeline.roster[45].sport",
         "charlotte-catholic:pipeline.roster[54].sport",
+        "charlotte-catholic:pipeline.roster[58].sport",
+        "charlotte-catholic:pipeline.roster[61].sport",
+        "charlotte-catholic:pipeline.roster[71].sport",
+        "charlotte-catholic:pipeline.roster[83].sport",
         "covenant-day:pipeline.roster[12].sport"
       ]
     },
@@ -2752,13 +2801,6 @@
       "of": "93d729b3",
       "at": [
         "charlotte-christian:pipeline.roster[29].sport"
-      ]
-    },
-    {
-      "t": "Lis angajman lekòl la pibliye a ale jiska Klas 2025 la. Liy Klas 2026 yo konfime sou pwòp lis jwè inivèsite yo ak nan anons lekòl la. Sit sa a te ajoute etikèt nivo yo ak konferans yo apati estati NCAA chak inivèsite. Liy Klas 2027 yo se angajman vèbal piblik, epi yo liste paske yo deja anonse. Liy sa yo pa konte nan antonwa a, nan ba pa espò yo ni nan liy Power 4 ak Division I yo jiskaske atlèt sa yo siyen.",
-      "of": "52bd9e8f",
-      "at": [
-        "charlotte-christian:pipeline.rosterNote"
       ]
     },
     {
@@ -3474,13 +3516,6 @@
       ]
     },
     {
-      "t": "Yo nonmen chak atlèt anba a nan yon atik jou siyati, nan yon lis siyati yon jounal oswa nan pwòp lis jwè inivèsite a.",
-      "of": "9fad76a6",
-      "at": [
-        "charlotte-catholic:pipeline.subhead"
-      ]
-    },
-    {
       "t": "Popilasyon elèv",
       "of": "f7f025ac",
       "at": [
@@ -3551,13 +3586,6 @@
       ]
     },
     {
-      "t": "Chif 1000+ la se pwòp dekont lekòl la depi tout tan. Li pa limite ak twa klas sa yo, kidonk li konte yon peryòd ane ki diferan de liy ki anba l yo. CCHS gen jou siyati otòn, ivè ak prentan apa epi li pa pibliye okenn lis konbine. Kidonk atlèt yo parèt isit la depi yon atik siyati, yon lis siyati yon jounal oswa pwòp lis jwè inivèsite a nonmen yo. Kantite reyèl la ka pi wo.",
-      "of": "c3cd58f9",
-      "at": [
-        "charlotte-catholic:pipeline.funnelNote"
-      ]
-    },
-    {
       "t": "Kounye a bezbòl se rezo ki pi fon lekòl la, ak 13 nan 54 atlèt ki sou lis isit la. Pami yo gen atlèt ki siyen Power Four nan Duke, North Carolina, Virginia Tech, Arizona ak NC State atravè twa klas. Foutbòl ameriken ak kwòs swiv ak 11 chak, epi tou de pwogram kwòs yo te genyen tit eta an 2026.",
       "of": "4bd6d212",
       "at": [
@@ -3578,7 +3606,15 @@
         "charlotte-catholic:pipeline.roster[8].sport",
         "charlotte-catholic:pipeline.roster[11].sport",
         "charlotte-catholic:pipeline.roster[13].sport",
-        "charlotte-catholic:pipeline.roster[58].sport",
+        "charlotte-catholic:pipeline.roster[62].sport",
+        "charlotte-catholic:pipeline.roster[63].sport",
+        "charlotte-catholic:pipeline.roster[64].sport",
+        "charlotte-catholic:pipeline.roster[72].sport",
+        "charlotte-catholic:pipeline.roster[77].sport",
+        "charlotte-catholic:pipeline.roster[78].sport",
+        "charlotte-catholic:pipeline.roster[79].sport",
+        "charlotte-catholic:pipeline.roster[80].sport",
+        "charlotte-catholic:pipeline.roster[81].sport",
         "covenant-day:pipeline.roster[5].sport",
         "covenant-day:pipeline.roster[6].sport",
         "covenant-day:pipeline.roster[10].sport",
@@ -3629,21 +3665,17 @@
         "charlotte-catholic:pipeline.roster[35].sport",
         "charlotte-catholic:pipeline.roster[41].sport",
         "charlotte-catholic:pipeline.roster[49].sport",
-        "charlotte-catholic:pipeline.roster[57].sport"
+        "charlotte-catholic:pipeline.roster[57].sport",
+        "charlotte-catholic:pipeline.roster[59].sport",
+        "charlotte-catholic:pipeline.roster[60].sport"
       ]
     },
     {
       "t": "Hockey sou gazon",
       "of": "87281338",
       "at": [
-        "charlotte-catholic:pipeline.roster[53].sport"
-      ]
-    },
-    {
-      "t": "Cannon Ridinger te gradye nan CCHS apre li te pase anvan sa nan Charlotte Country Day ak Hotchkiss. Nou konte l yon sèl fwa, anba CCHS, lekòl kote li gradye a. Nou konte Evan MacIntyre kòm P4. Yo te nonmen twa atlèt sou lis siyati oswa sou sit rekritman: Mary Catherine Farley (Wofford), Audrey Pardue (Georgetown) ak Conor Clendenin (Ithaca). Yo pa parèt sou lis jwè inivèsite sa yo, epi nou eskli yo nan chak dekont. Liy Klas 2027 yo se angajman vèbal piblik, epi yo liste paske yo deja anonse. Liy sa yo pa konte nan antonwa a, nan ba pa espò yo ni nan liy Power 4 ak Division I yo jiskaske atlèt sa yo siyen.",
-      "of": "b8eb8e8e",
-      "at": [
-        "charlotte-catholic:pipeline.rosterNote"
+        "charlotte-catholic:pipeline.roster[53].sport",
+        "charlotte-catholic:pipeline.roster[82].sport"
       ]
     },
     {
@@ -4388,13 +4420,6 @@
       ]
     },
     {
-      "t": "Sit sa a te ajoute etikèt nivo yo ak konferans yo. Etikèt sa yo pa sou lis lekòl la pibliye a. P4 = SEC · Big Ten · ACC · Big 12. Etikèt Lòt la make yon atlèt cheer ki siyen ak yon inivèsite. Cheer pa yon espò NCAA, kidonk li konte nan total antonwa a men li pa konte nan kantite Division I oswa Power 4 yo.",
-      "of": "f5c2d1a8",
-      "at": [
-        "charlotte-country-day:pipeline.rosterNote"
-      ]
-    },
-    {
       "t": "Yon chanpyon Super Bowl de fwa, yon No. 29 mondyal ATP, yon running back NFL ak yon USL Goalkeeper of the Year.",
       "of": "ae2fa1e1",
       "at": [
@@ -5053,20 +5078,6 @@
       ]
     },
     {
-      "t": "Kwòs ap mennen wout la. Klas 2024 la, twa fwa chanpyon eta, voye sèt jwè nan pwogram inivèsitè. Senk nan yo te ale nan pwogram Division I, tankou North Carolina, Brown ak St. John’s. Baskètbòl vin apre ak yon siyatè pou Miami ak angajman pou East Carolina, Elon ak East Tennessee State. Sis elèv dènye ane kounye a deja gen angajman Division I piblik: Princeton, Coastal Carolina, Ohio, Furman, Villanova ak Brown.",
-      "of": "aaa4b9c1",
-      "at": [
-        "cannon:pipeline.subhead"
-      ]
-    },
-    {
-      "t": "Vrè chif yo ka pi wo pase sa ki sou kat sa a. Cannon pa pibliye yon lis ansyen elèv k ap jwe nan inivèsite. Kidonk non sa yo soti nan lis ekip inivèsite yo ak nan sèvis rekritman yo, pa nan men lekòl la. Kat sa a konte atlèt kolèj, avèk oswa san bous. Pwogram Division III yo pa bay okenn bous atletik.",
-      "of": "f3ddd31b",
-      "at": [
-        "cannon:pipeline.funnelNote"
-      ]
-    },
-    {
       "t": "Se kwòs, pa baskètbòl, ki pi gwo rezo Cannon. Uit nan ventwa angajman yo ak senk nan douz plas Division I yo soti nan yon sèl espò. Pifò ladan yo soti nan yon sèl klas ki te genyen twa tit youn dèyè lòt. Kat angajman Power 4 yo se yon najè pou Notre Dame, yon offensive lineman ak yon atakan kwòs pou North Carolina, ak yon jwè baskètbòl pou Miami. Lòt plasman pwogram baskètbòl gason pòtdrapo a nan peryòd sa a se East Carolina, de inivèsite Division III ak yon junior college. Genyen tit ak voye jwè nan ekip inivèsite se de bagay diferan.",
       "of": "e47e59e5",
       "at": [
@@ -5078,13 +5089,6 @@
       "of": "d41e0e43",
       "at": [
         "cannon:pipeline.rankedRecruits"
-      ]
-    },
-    {
-      "t": "Liy Klas 2027 yo se angajman vèbal piblik, epi yo liste paske yo deja anonse. Liy sa yo pa konte nan antonwa a, nan ba pa espò yo, ni nan liy Konpare Power 4, Division I ak tout nivo yo jiskaske atlèt sa yo siyen. Yo konte nan Current seniors committed. JUCO = junior college, yon kolèj de ane.",
-      "of": "00f33c8c",
-      "at": [
-        "cannon:pipeline.rosterNote"
       ]
     },
     {
@@ -5766,13 +5770,6 @@
       ]
     },
     {
-      "t": "Konpile apati atik siyati Lions News lekòl la (septanm 2024 rive avril 2026) ak lis ansyen elèv Lions Beyond CDS li yo. Chak ranje montre inivèsite atlèt la te ale lè li kite Covenant Day. Sit sa a te konfime nivo ak konferans yo pou chak inivèsite. JUCO = junior college, yon kolèj de ane.",
-      "of": "4e397ac2",
-      "at": [
-        "covenant-day:pipeline.rosterNote"
-      ]
-    },
-    {
       "t": "Ansyen elèv referans pwogram nan te kòmanse chak match antanke elèv premye ane nan ACC; sezon referans li a te mete foutbòl gason premye nan tout peyi a.",
       "of": "6bf5f22c",
       "at": [
@@ -6363,13 +6360,6 @@
       ]
     },
     {
-      "t": "Ka gen plis angajman pase sa ki parèt isit la. Lekòl la te pibliye yon lis siyati sèt atlèt pou klas 2025 la. Athletics Recap 2025–26 li a bay non tout uit atlèt kolèj nan klas 2026 la. Chak lòt liy sou kat sa a konfime sou lis ekip inivèsite a li menm. Lekòl la pa t pibliye okenn lis pou klas 2024 la, kidonk klas sa a ka toujou pa byen reprezante. Atlèt kolèj se tèm lekòl la. Kat sa a konte atlèt kolèj, avèk oswa san bous. Nick Arnold te antre nan Duke kòm preferred walk-on. Pwogram Division III tankou Chicago, Roanoke, Sewanee, Emory ak Berry pa bay okenn bous atletik. Lekòl la di plis pase 100 atlèt Davidson Day ale konpetisyone nan 80 inivèsite diferan.",
-      "of": "e127720b",
-      "at": [
-        "davidson-day:pipeline.funnelNote"
-      ]
-    },
-    {
       "t": "Sa ki pa abityèl nan rezo sa a toujou se rapò a: trèz nan venteyen angajman nou konnen yo se Division I. Baskètbòl rete pi gwo sous la, ak sèt angajman inivèsitè nan twa klas. Foutbòl swiv li de pre ak sis, ladan yo yon defansè Big East nan Villanova ak yon jwè ACC ki siyen ak NC State. Klas 2026 la te ajoute de jwè kwòs ki pral nan Division II ak de atlèt atletism ki pral nan Division III. Kidonk atlèt ki deyò baskètbòl gen pwòp egzanp pa yo kounye a.",
       "of": "59ba9582",
       "at": [
@@ -6381,13 +6371,6 @@
       "of": "6128159a",
       "at": [
         "davidson-day:pipeline.rankedRecruits"
-      ]
-    },
-    {
-      "t": "Klas 2024 la soti nan lis ekip inivèsite yo, paske lekòl la pa t pibliye okenn lis siyati pou ane sa a. Klas 2026 la konplè: Athletics Recap 2025–26 lekòl la bay non tout uit yo. Chak inivèsite se sa atlèt la te siyen avè l lè l te kite Davidson Day. Sit sa a te ajoute etikèt nivo yo ak konferans yo apati estati NCAA chak inivèsite. Flagler konpetisyone nan Peach Belt Conference jiska 2026–27 epi l ap antre nan Sunshine State Conference an 2027–28.",
-      "of": "715e765b",
-      "at": [
-        "davidson-day:pipeline.rosterNote"
       ]
     },
     {
@@ -6868,13 +6851,6 @@
       ]
     },
     {
-      "t": "Chak ranje soti nan lis ofisyèl \"Next Steps\" siyati lekòl la oswa nan piblikasyon jou siyati ak nouvèl li yo. Sit sa a te ajoute etikèt nivo yo (P4 / D1 / D2 / D3 / NAIA) ak konferans yo apati estati chak kolèj. P4 = SEC · Big Ten · ACC · Big 12. Ranje klas 2026 yo se siyati lekòl la anonse jiskaprezan. Lis lekòl la pou klas sa a poko pibliye.",
-      "of": "a70ff468",
-      "at": [
-        "carmel-christian:pipeline.rosterNote"
-      ]
-    },
-    {
       "t": "Yon NC Mr. Basketball ak yon konduit rekritman high-major ki soti nan pwogram basketball la.",
       "of": "18272e92",
       "at": [
@@ -7142,13 +7118,6 @@
       ]
     },
     {
-      "t": "Bati apati lis jwè varsity Hickory Grove yo ak pwòp lis jwè chak kolèj; lekòl la pa pibliye okenn lis atlèt li ki siyen ak kolèj.",
-      "of": "0f4ca231",
-      "at": [
-        "hickory-grove-christian:pipeline.subhead"
-      ]
-    },
-    {
       "t": "(mid-major)",
       "of": "a8f86ba2",
       "at": [
@@ -7167,13 +7136,6 @@
       "of": "77a50462",
       "at": [
         "hickory-grove-christian:pipeline.realityCheck"
-      ]
-    },
-    {
-      "t": "Chak liy se kolèj atlèt la te ale apre Hickory Grove, jan li parèt sou pwòp lis jwè kolèj sa a. P4 = SEC · Big Ten · ACC · Big 12. JUCO = junior college, yon kolèj de ane.",
-      "of": "49c0ac13",
-      "at": [
-        "hickory-grove-christian:pipeline.rosterNote"
       ]
     },
     {
@@ -7510,31 +7472,10 @@
       ]
     },
     {
-      "t": "Bati apati lis jwè varsity Gaston Day yo ak pwòp lis jwè chak kolèj; lekòl la pa pibliye okenn lis atlèt li ki siyen ak kolèj.",
-      "of": "79da291b",
-      "at": [
-        "gaston-day:pipeline.subhead"
-      ]
-    },
-    {
       "t": "Tou de angajman Division I yo se jwè volebòl. Youn se Megan Brown (’24), nan Wofford nan Southern Conference. Lòt la se Anne Bradley Bing (’25), nan South Carolina nan SEC, sèl angajman Power 4 Gaston Day nan fenèt sa a.",
       "of": "f33f4bc6",
       "at": [
         "gaston-day:pipeline.funnelNote"
-      ]
-    },
-    {
-      "t": "Volebòl, pwogram Gaston Day ki genyen tit eta, bay tou de angajman Division I yo. Braylen Todd (’26) al jwe baskètbòl nan Johnson & Wales nan Charlotte. Lekòl la pa pibliye okenn lis siyati ni anons jou siyati, kidonk kantite reyèl la ka pi wo. Bree Smith (’27), ki naje 50 ak 100 kous lib, angaje l pou l naje nan Stanford.",
-      "of": "764c3c07",
-      "at": [
-        "gaston-day:pipeline.realityCheck"
-      ]
-    },
-    {
-      "t": "Chak liy se kolèj atlèt la te ale apre Gaston Day, jan li parèt sou pwòp lis jwè kolèj sa a. P4 = SEC · Big Ten · ACC · Big 12. Liy Klas 2027 la se yon angajman piblik, epi li liste paske li deja anonse. Liy sa a pa konte nan antonwa a, nan ba pa espò yo, ni nan liy Konpare Power 4, Division I ak tout nivo yo jiskaske atlèt la siyen. Li konte nan Current seniors committed.",
-      "of": "80b76327",
-      "at": [
-        "gaston-day:pipeline.rosterNote"
       ]
     },
     {
@@ -7910,31 +7851,10 @@
       ]
     },
     {
-      "t": "Bati apati lis jwè varsity SouthLake yo ak pwòp lis jwè chak kolèj; lekòl la pa pibliye okenn lis atlèt li ki siyen ak kolèj.",
-      "of": "139fa90b",
-      "at": [
-        "southlake-christian:pipeline.subhead"
-      ]
-    },
-    {
       "t": "De angajman Division I yo se Nick Coggins (’24), yon voltijè (outfielder) bezbòl nan UNC Wilmington nan CAA, ak Alex Ordoqui (’25), yon espesyalis faceoff nan kwòs nan VMI nan Northeast Conference. Pa gen angajman Power 4 nan peryòd sa a.",
       "of": "0a289382",
       "at": [
         "southlake-christian:pipeline.funnelNote"
-      ]
-    },
-    {
-      "t": "Twa lòt yo ale nan pwogram Division II. Seth Moon (’24) ale nan Belmont Abbey pou bezbòl, Andrija Brzovic (’24) nan Southeastern Oklahoma State pou baskètbòl, epi Hunter Tedder (’26) nan Catawba pou foutbòl ameriken. Wake Forest bay Maddox Watson (’24) tou sou lis jwè baskètbòl 2026–27 li, kòm yon elèv twazyèm ane inivèsite. Li parèt sou lis sa a pou premye fwa de sezon apre li fin gradye, kidonk nou pa konte l isit la. Lekòl la pa pibliye okenn lis atlèt ki siyen, kidonk vrè kantite a ka pi wo.",
-      "of": "877ee5ac",
-      "at": [
-        "southlake-christian:pipeline.realityCheck"
-      ]
-    },
-    {
-      "t": "Chak liy se kolèj atlèt la te ale apre SouthLake, jan li parèt sou pwòp lis jwè kolèj sa a. P4 = SEC · Big Ten · ACC · Big 12.",
-      "of": "32e86915",
-      "at": [
-        "southlake-christian:pipeline.rosterNote"
       ]
     },
     {
