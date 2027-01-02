@@ -390,7 +390,7 @@ Pass 1: 9 found, 8 confirmed, 1 rejected, 8 fixed, 0 declined.
 - #6 (R7) minor: stale row counts in three code comments. Fixed.
 - #7 (R8) minor: the extra NO-GO case. Recorded above.
 - #8 (R9) minor: Carmel Christian's lead. Fixed.
-- R1 rejected: the Skills Guide was being held until the review's fixes were in, and is republished before the PR.
+- R1 rejected: the Skills Guide was being held until the fixes from this pass were in, and was then republished.
 
 ## Appendix: `survey.mjs`
 
