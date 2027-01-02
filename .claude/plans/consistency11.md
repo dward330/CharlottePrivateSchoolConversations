@@ -273,3 +273,8 @@ None.
 - S2 (should-fix, outside scope, picked): Country Day was second in girls cross country in 2022 and its Cup list left the year out. Fixed, list and record.
 - R3 (minor, record only, picked): the golf caveat was looser than the evidence. Fixed: the Cup points show no girls golf year and no boys golf entry is missing. The line resting on the 2023 girls golf story is gone, because that story's body is scrambled for non-subscribers and should not have been read around.
 - R2 (minor, record only, picked): "two reports disagree" was one story disagreeing with itself. Reworded.
+
+**Pass 3** (commit `51f15ecc`): 2 found, 2 confirmed, 0 rejected, 2 fixed, 0 declined. Both are in research records only.
+
+- R1 (minor, picked): the fall 2022 golf bound of 42.5 equals a tie for second, so it ruled nothing out. Fixed: the lost volleyball quarterfinal takes it to 20, and the record now gives the tie's score.
+- R2 (minor, picked): Country Day's record said Providence Day's file still repeats the 88. Fixed: it was corrected in this round.
