@@ -1,7 +1,7 @@
 ---
 name: allseniorsjan27
 title: Every high school's current seniors (Class of 2027) brought up to date after the fall signing period — 24 → 107 public commitments across twelve College Pipeline cards and the "Current seniors committed" Compare row
-status: in-progress
+status: english-done
 phases: 2
 created: 2027-01-02
 branch: feat/allseniors-jan27
@@ -274,3 +274,10 @@ None that block the build.
 
 1. The shared `rosterNote` wording is three sentences, not four. Fixed.
 2. The Cannon example still counted six seniors. Fixed, with no number in it.
+
+**Pass 3, on the pass-2 fixes:** 0 found. **Pass 4:** not run, because nothing was fixed or changed
+after pass 3. Nothing is open, and nothing was fixed without a re-review.
+
+**Where Phase 2 starts:** the splices are done on this branch. Each locale has 31 units in `sports` and 8
+in `metric-values` with English text and no translation. Run the splices one locale at a time if they are
+needed again: `i18n_splice_work.mjs` uses one shared scratch file, and two at once break each other.
