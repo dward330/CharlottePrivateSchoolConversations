@@ -580,11 +580,11 @@ export const charlotteCountryDay: CollegeSupportProgram = {
       },
       {
         label: 'Sciences',
-        text: '**Organic Chemistry** and **Physical Computational Biochemistry** are one-semester electives taken after AP. Organic Chemistry is for students who have finished AP or IB Chemistry. **AP Physics 1** replaced Honors Physics in 2026–27. It is now the course students must take before AP Physics C.',
+        text: '**Organic Chemistry** and **Physical Computational Biochemistry** are one-semester electives taken after AP. Organic Chemistry is for students who have finished AP or IB Chemistry. **AP Physics 1** replaced Honors Physics in 2026–27. The 2026–27 profile says it is now the course students take before AP Physics C.',
       },
       {
         label: 'Computer science',
-        text: 'The profile’s top course is AP Computer Science A. **AP Computer Science Principles** joins in 2026–27 as a starting course in 10th grade. The profile lists **no post-AP CS course**. The 2025–26 course guide has Advanced Topics in Computer Science after AP Computer Science.',
+        text: 'The profile’s top course is AP Computer Science A. **AP Computer Science Principles** joins in 2026–27 as a starting course in 10th grade. The profile lists **no post-AP CS course**. The 2026–27 course guide does have a next step: **Buccaneer Software Studio**, a one-semester honors course for grades 11–12, taken after AP Computer Science A or with the instructor’s permission.',
       },
       {
         label: 'World language',
@@ -624,15 +624,16 @@ export const charlotteCountryDay: CollegeSupportProgram = {
       },
       {
         kind: 'verify',
-        text: 'The 26 AP is the profile’s own count: its rigorous-courses table prints 25 AP titles, with AP US and Comparative Government on one line. The Course Offerings catalogue (2025–26, the latest posted) holds 23; no 2026–27 catalogue was posted as of 2026-11-07.',
+        text: 'The 26 AP is the profile’s own count: its rigorous-courses table prints 25 AP titles, with AP US and Comparative Government on one line. The Course Offerings catalogue is now the 2026–27 guide (read 2027-01-02) and its index holds 25; it has no AP Comparative Government.',
       },
       {
         kind: 'verify',
-        text: 'Post-AP computer science (re-read 2026-11-22, plan consistency4 CCD-T13): the 2026–27 profile lists none. The 2025–26 course guide, still the linked guide, has Advanced Topics in Computer Science with AP Computer Science as a prerequisite.',
+        text: 'Post-AP computer science (re-read 2027-01-02, plan ccdcourses): the 2026–27 profile lists none. The 2026–27 course guide has Buccaneer Software Studio – Honors, with AP Computer Science A, or the instructor’s permission, as the way in. The 2025–26 course, Advanced Topics in Computer Science, is gone.',
       },
     ],
     sources: [
       { label: 'charlottecountryday.org — 2026–27 School Profile (AP results by discipline, quintile table, weighting, course-load rules)', url: PROFILE_2627 },
+      { label: '2026–27 Upper School Course Guide (computer science courses)', url: 'https://www.charlottecountryday.org/fs/resource-manager/view/e9b6fbf5-c35e-4f7a-8b64-2c6cc747fb84' },
       { label: '2024–25 School Profile (prior grading scale)', url: PROFILE_2425 },
       { label: 'International Baccalaureate at Country Day', url: 'https://www.charlottecountryday.org/cd-education/upper-school/international-baccalaureate' },
     ],
@@ -958,7 +959,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
       'What exactly does the “34 Morehead-Cain recipients” figure cover — how many years? The Class of 2026 post names exactly one.',
       'What caseload does each of the four Upper School academic coaches carry, and what are their credentials?',
       'How do you report Honor Council findings and disciplinary actions on the secondary school report?',
-      'How many colleges do your counselors visit each year, is the Senior Externship required, and what gap-year or capstone-research options exist? Does Advanced Topics in Computer Science still run?',
+      'How many colleges do your counselors visit each year, is the Senior Externship required, and what gap-year or capstone-research options exist?',
       'Your pages give slightly different figures: 23 or 24 states for the Class of 2026, $14.7 or $14.8 million in scholarships, four or five full-time counselors, and 100+ or 175+ externship employers. Which are current?',
     ],
     flags: [],

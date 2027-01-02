@@ -1,4 +1,7 @@
 # Charlotte Country Day School — Course Offerings — Curriculum Guide Full Descriptions 2025-26
+
+> **Superseded for the app (2027-01-02):** the app moves to the 2026-27 guide and the rewritten Middle School pages. See `Charlotte Country Day - Course Offerings - Curriculum Guide Full Descriptions 2026-2027.md`.
+
 **Provenance**
 
 - **Compiled by:** Claude Code, plan `coursecensus` Batch 1, at Derrick's request
@@ -1188,7 +1191,7 @@ All Middle School students participate in daily physical education. Focusing on 
 
 ## Health
 
-Fifth grade health focuses on human growth and development. Topics discussed include the male and female reproductive system, pregnancy, and childbirth. Health is taught by the Physical Education instructors and occurs within the structures of PE class.
+Fifth grade health focuses on human growth and development. [sentence withheld 2027-01-02: E-for-everyone rule] Health is taught by the Physical Education instructors and occurs within the structures of PE class.
 
 ## Counseling
 
@@ -1450,7 +1453,7 @@ All Middle School students participate in daily physical education. Focusing on 
 
 ## Health
 
-Eighth grade health focuses on human growth and development and decision making. Students review the male and female reproductive systems, followed by discussions about consequences of sexual activity. Students learn about decision making skills, communication, consent, and sexually transmitted diseases.
+Eighth grade health focuses on human growth and development and decision making. [two sentences withheld 2027-01-02: E-for-everyone rule]
 
 ### Middle School overview (S15)
 

@@ -1,5 +1,7 @@
 # Charlotte Country Day School — Course Offerings — Curriculum Edition Check 2027-01
 
+> **Followed by a full refresh the same day:** the user chose to move the app to the 2026-27 guide. See `Charlotte Country Day - Course Offerings - Curriculum Guide Full Descriptions 2026-2027.md` in the school's folder.
+
 **Provenance**
 
 - **Compiled by:** Claude Code, `/course-offerings --editions-only`, for this one school, at

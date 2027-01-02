@@ -100,27 +100,35 @@ on the school's other pages (back-to-school, counseling).
 ## Charlotte Country Day School
 
 - **Upper (9–12).** The *Upper School Academic Policies and Course Guide*, a 44-page two-column
-  PDF. Edition in the app: **2025-26** ("August update"), permalink
-  `https://www.charlottecountryday.org/fs/resource-manager/view/bc87ead7-8dee-4694-ab5b-b04ebf5710de`.
-  **A 2026-27 edition is posted** (cover 2026-27, March 2026; seen 2027-01-02) at its own permalink,
-  `https://www.charlottecountryday.org/fs/resource-manager/view/e9b6fbf5-c35e-4f7a-8b64-2c6cc747fb84`.
-  The app has not moved to it: that is the user's call in a refresh.
+  PDF on `resources.finalsite.net`. Edition: **2026-27** (cover 2026-27, footers March 2026; user
+  decision 2027-01-02, plan `ccdcourses`). Permalink
+  `https://www.charlottecountryday.org/fs/resource-manager/view/e9b6fbf5-c35e-4f7a-8b64-2c6cc747fb84`,
+  SHA-256 `ead96c19…`. Read with `pdfplumber` by column, in
+  `… - Curriculum Guide Full Descriptions 2026-2027.md`.
 - **Where to look for a new edition.** Both `/cd-education/upper-school/us-curriculum` and
-  `/bucsnet/back-to-school/upper-school`. On 2027-01-02 the first still linked 2025-26 and only the
-  second linked 2026-27. The curriculum hub also has eleven department pages with course text and no
-  year; they have not been compared with the catalog.
+  `/bucsnet/back-to-school/upper-school`. On 2027-01-02 the first still linked 2025-26 (permalink
+  `bc87ead7…`) and only the second linked 2026-27. The curriculum hub's eleven department pages have
+  no year. Compared on 2027-01-02, they carry the **2026-27** text, so a change there is an early
+  sign of a new edition.
 - **Middle (5–8) and Lower (JK–4).** The curriculum hubs `/cd-education/middle-school/ms-curriculum`
-  and `/cd-education/lower-school/ls-curriculum` and their per-grade pages. No year on any of them.
-  Lower School publishes ten subject areas and looked unchanged on 2027-01-02. **The Middle School
-  pages were rewritten between 2026-11-11 and 2027-01-02**, with new section and math course names,
-  so that card is due a refresh.
-- **Count.** 117, line by line from the *Total Index of Courses by Department* (p. 8); 121 rows
-  render. 23 AP and 18 IB: the school offers both, so IB tags are real.
+  and `/cd-education/lower-school/ls-curriculum` and their per-grade pages. No year on any of them
+  and no click-to-open tiles. **Middle School was rewritten between 2026-11-11 and 2027-01-02**: new math
+  names, Language Arts and Social Studies as two courses in Grades 5 and 6, Latin I in Grades 7–8,
+  and no engineering section (the user chose to drop that row). Lower School publishes ten subject
+  areas and was word for word unchanged on 2027-01-02.
+- **Count.** Line by line from the *Total Index of Courses by Department* (PDF p. 9–10), sub-headings
+  left out; AP Music Theory is printed twice and counts twice. 2026-27: **120** lines, 125 rows,
+  25 AP and 18 IB, 9 departments (2025-26: 117, 121, 23 and 18). The school offers both AP and IB,
+  so IB tags are real.
 - **Traps.** Each edition gets a **new permalink**, and the old one keeps opening the old file, so an
   unchanged permalink or hash does not mean there is no newer edition. The 2022-23 catalogue is still
   live at a public address. The PDF's `Subject` field reads 2023-24 in both editions; the cover and
-  footers are the authority. A heading that spans both columns splits
-  in extraction.
+  footers are the authority. A heading or table that spans both columns splits in extraction: read
+  the qualification table (p. 8) with `pdftotext -layout`. The guide keeps leftovers of dropped
+  courses (ITGS, "ECS", Honors Physics as a prerequisite). The profile says 26 AP beside the guide's
+  25. General Music is on the Middle School overview and music pages only. The Grade 5 and Grade 8
+  Health text has passages the E-for-everyone rule keeps out of every record. The school's pages
+  answer `curl` with a 403: read them in Chrome, where a same-origin `fetch()` works.
 
 ## Charlotte Latin School
 

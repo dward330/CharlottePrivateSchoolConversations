@@ -1,6 +1,6 @@
 # Charlotte Country Day School — Course Offerings
-> Distilled from 2 source document(s) in `source-material/course-offerings/charlotte-country-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-22.
-**Documents:** Curriculum Guide Full Descriptions 2025-2026, Curriculum Guide
+> Distilled from 3 source document(s) in `source-material/course-offerings/charlotte-country-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2027-01-02.
+**Documents:** Curriculum Guide Full Descriptions 2025-2026, Curriculum Guide Full Descriptions 2026-2027, Curriculum Guide
 
 
 ---
@@ -10,6 +10,9 @@
 *Source file: `Charlotte Country Day - Course Offerings - Curriculum Guide Full Descriptions 2025-2026.md`*
 
 # Charlotte Country Day School — Course Offerings — Curriculum Guide Full Descriptions 2025-26
+
+> **Superseded for the app (2027-01-02):** the app moves to the 2026-27 guide and the rewritten Middle School pages. See `Charlotte Country Day - Course Offerings - Curriculum Guide Full Descriptions 2026-2027.md`.
+
 **Provenance**
 
 - **Compiled by:** Claude Code, plan `coursecensus` Batch 1, at Derrick's request
@@ -627,7 +630,540 @@ Units of Study
 
 ## Science
 
-Lower School science focuses on engaging in investigation and discovery through the scientific method in Country Day’s state-of-the-art science lab. An integrated STEM program brings together engineering and inquisitive minds 
+Lower Sch
+
+…[truncated]
+
+
+---
+
+## Curriculum Guide Full Descriptions 2026-2027
+
+*Source file: `Charlotte Country Day - Course Offerings - Curriculum Guide Full Descriptions 2026-2027.md`*
+
+# Charlotte Country Day School — Course Offerings — Curriculum Guide Full Descriptions 2026-27
+**Provenance**
+
+- **Compiled by:** Claude Code, `/course-offerings charlotte-country-day` (refresh mode), at Derrick's request
+- **Date fetched:** 2027-01-02
+- **Edition:** Upper School, the 2026-27 guide. Middle and Lower School pages carry no year
+- **Supersedes for the app:** the 2025-2026 Full Descriptions record and the older Curriculum Guide record in this folder
+
+## Source URLs
+
+| Ref | URL | What it covers |
+| --- | --- | --- |
+| S1 | https://resources.finalsite.net/images/v1774978250/charlottecds/mqhuv3lzbkbg3w1mhi61/2026-27CourseCatalogueFinal2_1.pdf | 2026-27 Upper School Academic Policies and Course Guide (44 pp.) |
+| S2 | https://www.charlottecountryday.org/fs/resource-manager/view/e9b6fbf5-c35e-4f7a-8b64-2c6cc747fb84 | The school's own permalink to S1 (the app's citation link) |
+| S3 | https://www.charlottecountryday.org/bucsnet/back-to-school/upper-school | Back-to-School page, which links S2 as "2026–27 US Course Catalogue" |
+| S4 | https://www.charlottecountryday.org/cd-education/upper-school/us-curriculum | Upper School curriculum hub; on 2027-01-02 it still linked the 2025-26 guide |
+| S5 | https://www.charlottecountryday.org/fs/resource-manager/view/defce927-7fe3-46da-95a0-32cc371bbe37 | 2026–27 School Profile (AP and Honors counts) |
+| S6 | https://www.charlottecountryday.org/cd-education/upper-school/us-curriculum/english | Upper School department page, english |
+| S7 | https://www.charlottecountryday.org/cd-education/upper-school/us-curriculum/mathematics | Upper School department page, mathematics |
+| S8 | https://www.charlottecountryday.org/cd-education/upper-school/us-curriculum/sciences | Upper School department page, sciences |
+| S9 | https://www.charlottecountryday.org/cd-education/upper-school/us-curriculum/history-social-studies | Upper School department page, history-social-studies |
+| S10 | https://www.charlottecountryday.org/cd-education/upper-school/us-curriculum/modern-classical-languages | Upper School department page, modern-classical-languages |
+| S11 | https://www.charlottecountryday.org/cd-education/upper-school/us-curriculum/fine-arts | Upper School department page, fine-arts |
+| S12 | https://www.charlottecountryday.org/cd-education/upper-school/us-curriculum/technology-computer-science | Upper School department page, technology-computer-science |
+| S13 | https://www.charlottecountryday.org/cd-education/upper-school/us-curriculum/non-departmental-courses | Upper School department page, non-departmental-courses |
+| S14 | https://www.charlottecountryday.org/cd-education/upper-school/us-curriculum/physical-education | Upper School department page, physical-education |
+| S15 | https://www.charlottecountryday.org/cd-education/upper-school/us-curriculum/international-bacclaureate-program | Upper School department page, international-bacclaureate-program |
+| S16 | https://www.charlottecountryday.org/cd-education/upper-school/us-curriculum/off-campus | Upper School department page, off-campus |
+| S17 | https://www.charlottecountryday.org/cd-education/lower-school/ls-curriculum | Lower School, curriculum hub |
+| S18 | https://www.charlottecountryday.org/cd-education/lower-school/ls-curriculum/jk | Lower School, jk |
+| S19 | https://www.charlottecountryday.org/cd-education/lower-school/ls-curriculum/kindergarten | Lower School, kindergarten |
+| S20 | https://www.charlottecountryday.org/cd-education/lower-school/ls-curriculum/first-grade | Lower School, first-grade |
+| S21 | https://www.charlottecountryday.org/cd-education/lower-school/ls-curriculum/second-grade | Lower School, second-grade |
+| S22 | https://www.charlottecountryday.org/cd-education/lower-school/ls-curriculum/third-grade | Lower School, third-grade |
+| S23 | https://www.charlottecountryday.org/cd-education/lower-school/ls-curriculum/fourth-grade | Lower School, fourth-grade |
+| S24 | https://www.charlottecountryday.org/cd-education/middle-school/ms-curriculum | Middle School, curriculum hub |
+| S25 | https://www.charlottecountryday.org/cd-education/middle-school/ms-curriculum/fifth-grade | Middle School, fifth-grade |
+| S26 | https://www.charlottecountryday.org/cd-education/middle-school/ms-curriculum/sixth-grade | Middle School, sixth-grade |
+| S27 | https://www.charlottecountryday.org/cd-education/middle-school/ms-curriculum/seventh-grade | Middle School, seventh-grade |
+| S28 | https://www.charlottecountryday.org/cd-education/middle-school/ms-curriculum/eighth-grade | Middle School, eighth-grade |
+| S29 | https://www.charlottecountryday.org/cd-education/middle-school | Middle School overview (names general music; gender-specific math classes) |
+| S30 | https://www.charlottecountryday.org/cd-experience/arts/music | Music page (General Music from fifth grade) |
+
+## Method
+
+### Full refresh 2027-01-02 (/course-offerings)
+
+- **Upper School file.** S1, 44 pages, two columns, SHA-256 `ead96c192576437761caad957cf3cb23054191610282dd451e5c007162d06d21`. Created 2026-03-27, modified 2026-03-31; cover 2026-27, footers "March 2026"; the PDF's `Subject` field still reads 2023-24. Text read with `pdfplumber`, left column then right. A heading or table that spans both columns is split across them (the p. 8 and p. 9 tables are). Page numbers here are PDF pages; the printed number is one lower
+- **Edition decision (user, 2027-01-02): move to 2026-27.** S3 links it. S4 still links the 2025-26 file (permalink id bc87ead7-8dee-4694-ab5b-b04ebf5710de, SHA-256 `b777a4f809f4a527938cc1801f6c6c15575bf2df71b584b7244bee971382af0d`, unchanged). The eleven department pages were compared with both editions: they carry the 2026-27 text. The one leftover is IB Music I and II on the IB page, which the new guide drops and the app never listed
+- **Search for a later edition.** The curriculum hub, department pages, the three back-to-school pages, the three BucsNet division pages and the college counseling page were opened, and two searches limited to the school's domain were run. No 2027-28 guide was found. The Wayback CDX listing of the domain was refused (HTTP 429, three tries), so the domain's addresses were not listed
+- **School pages.** Read in Claude in Chrome; every page opened with HTTP 200 at its own address. No click-to-open tiles on the curriculum pages
+- **Lower School.** The curriculum text on the hub and six grade pages is word for word the same as on 2026-11-11. This record also holds the hub's social-emotional section and each grade's Highlights, which the older record left out. The Library text on the fourth-grade page still names the Exhibition; its Highlights name a "Farm Expo"
+- **Middle School.** The hub and all four grade pages were rewritten between 2026-11-11 and 2027-01-02
+- **Engineering (user, 2027-01-02): remove the row.** The hub's "Middle School Science Engineering Curriculum" section is on none of the live pages read. The Grade 5, 6 and 7 Science text names the engineering design process
+- **Withheld.** One sentence of Grade 5 Health and two of Grade 8 Health, under the E-for-everyone rule. The app's two rows need the same change
+
+## Counts, by the rule the app already uses
+
+Line by line from the *Total Index of Courses by Department* (p. 9–10), sub-headings left out. AP Music Theory is printed under two headings and counts twice, as before.
+
+| | 2025-26 | 2026-27 |
+| --- | --- | --- |
+| Index lines | 117 | 120 |
+| English | 9 | 9 |
+| Mathematics | 18 | 18 |
+| Sciences | 24 | 24 |
+| History & Social Studies | 15 | 16 |
+| Modern & Classical Languages | 15 | 15 |
+| Fine Arts | 28 | 29 |
+| Technology & Computer Science | 3 | 4 |
+| Non-Departmental | 4 | 4 |
+| Physical Education | 1 | 1 |
+| AP courses | 23 | 25 |
+| IB courses (plus the core) | 18 | 18 |
+| Departments | 9 | 9 |
+| Rows the app renders | 121 | 125 |
+
+Rendered rows: the 120 lines less the repeated AP Music Theory, plus Improvisation and Architectural Design as two rows each, plus four the guide describes and does not index (Education for Social Justice, IB Digital Society, Extended Essay & CAS, Ultimate Frisbee).
+
+## Where the school's own pages disagree
+
+Recorded, not settled.
+
+- **AP count.** The guide's index lists 25. S5 says 26 and its own table prints 25 titles, two of them (US and Comparative Government) on one line; the guide has no Comparative Government
+- **Physics before AP Physics C.** The p. 8 table says 85 in Honors Physics. The p. 18 text says Physics I or Honors Physics I. S5 names AP Physics 1. Honors Physics has no entry in this edition
+- **Exploring Computer Science** has no entry, yet p. 9 and p. 34 still accept "ECS" as a way into AP Computer Science A
+- **IB Digital Society** is described on p. 39, and the course it replaced (ITGS) is still described on p. 21. Neither is in the index
+- **General Music.** S29 and the music page name it, from fifth grade. The grade pages do not: Grade 5 rotates through band, choir and orchestra. The music page (S30, read 2027-01-02) says: "In Middle School, we ignite students' musical passions by offering Band, Orchestra, and General Music starting in fifth grade." and "General Music introduces students to the fundamental elements of music, empowering them to sing and play melodies, rhythms, and chords across a variety of instruments."
+
+## Index — every app course on 2027-01-02, in app order
+
+| App path | Department | Title | Where in the current sources |
+| --- | --- | --- | --- |
+| `divisions[0].departments[0].courses[0]` | Core Academics | Units of Inquiry | Lower School pages (unchanged text) |
+| `divisions[0].departments[0].courses[1]` | Core Academics | Language Arts / Literacy | Lower School pages (unchanged text) |
+| `divisions[0].departments[0].courses[2]` | Core Academics | Mathematics | Lower School pages (unchanged text) |
+| `divisions[0].departments[0].courses[3]` | Core Academics | Science | Lower School pages (unchanged text) |
+| `divisions[0].departments[0].courses[4]` | Core Academics | Social Studies | Lower School pages (unchanged text) |
+| `divisions[0].departments[1].courses[0]` | Modern Languages | French & Spanish | Lower School pages (unchanged text) |
+| `divisions[0].departments[2].courses[0]` | Arts, PE & Design | Fine Arts (Art, Music, Drama) | Lower School pages (unchanged text) |
+| `divisions[0].departments[2].courses[1]` | Arts, PE & Design | Physical Education | Lower School pages (unchanged text) |
+| `divisions[0].departments[2].courses[2]` | Arts, PE & Design | Design Lab | Lower School pages (unchanged text) |
+| `divisions[0].departments[2].courses[3]` | Arts, PE & Design | Library / Information Literacy | Lower School pages (unchanged text) |
+| `divisions[1].departments[0].courses[0]` | Mathematics | Fifth Grade Math | Gr 5 page (RENAMED "Mathematics") |
+| `divisions[1].departments[0].courses[1]` | Mathematics | Sixth Grade Math | Gr 6 page (RENAMED "Mathematics") |
+| `divisions[1].departments[0].courses[2]` | Mathematics | Sixth Grade Pre-Algebra | **not found** (DROPPED: the Gr 6 page now lists Mathematics and Honors Pre-Algebra) |
+| `divisions[1].departments[0].courses[3]` | Mathematics | Pre-Algebra | Gr 7 page |
+| `divisions[1].departments[0].courses[4]` | Mathematics | Honors Pre-Algebra | Gr 6 and Gr 7 pages |
+| `divisions[1].departments[0].courses[5]` | Mathematics | Honors Algebra 1 | Gr 7 and Gr 8 pages (RENAMED "Honors Algebra") |
+| `divisions[1].departments[0].courses[6]` | Mathematics | Algebra 8A | Gr 8 page |
+| `divisions[1].departments[0].courses[7]` | Mathematics | Algebra 1 | Gr 8 page (RENAMED "Algebra") |
+| `divisions[1].departments[0].courses[8]` | Mathematics | Geometry | Gr 8 page (RENAMED "Honors Geometry") |
+| `divisions[1].departments[1].courses[0]` | English & Social Studies | Language Arts & Social Studies (integrated) | Gr 5 page (SPLIT into "Language Arts" and "Social Studies") |
+| `divisions[1].departments[1].courses[1]` | English & Social Studies | Language Arts & Social Studies (integrated) | Gr 6 page (SPLIT into "Language Arts" and "Social Studies") |
+| `divisions[1].departments[1].courses[2]` | English & Social Studies | English | Middle School grade pages (text rewritten) |
+| `divisions[1].departments[1].courses[3]` | English & Social Studies | Social Studies | Gr 7 page (RENAMED "World Geography") |
+| `divisions[1].departments[1].courses[4]` | English & Social Studies | English | Middle School grade pages (text rewritten) |
+| `divisions[1].departments[1].courses[5]` | English & Social Studies | Social Studies | Gr 8 page (RENAMED "History") |
+| `divisions[1].departments[2].courses[0]` | Science & Engineering | Science | Middle School grade pages (text rewritten) |
+| `divisions[1].departments[2].courses[1]` | Science & Engineering | Science: Forces of Change | Gr 6 page (RENAMED "Science") |
+| `divisions[1].departments[2].courses[2]` | Science & Engineering | Science | Middle School grade pages (text rewritten) |
+| `divisions[1].departments[2].courses[3]` | Science & Engineering | Science | Middle School grade pages (text rewritten) |
+| `divisions[1].departments[2].courses[4]` | Science & Engineering | Engineering | **not found** (source section gone from the hub; user decision 2027-01-02: remove the row) |
+| `divisions[1].departments[3].courses[0]` | Modern & Classical Languages | Spanish | Middle School grade pages (text rewritten) |
+| `divisions[1].departments[3].courses[1]` | Modern & Classical Languages | French | Middle School grade pages (text rewritten) |
+| `divisions[1].departments[3].courses[2]` | Modern & Classical Languages | Latin | Gr 7 and Gr 8 pages (RENAMED "Latin I", Grades 7–8 only) |
+| `divisions[1].departments[4].courses[0]` | Fine Arts | Visual Art | Middle School grade pages (text rewritten) |
+| `divisions[1].departments[4].courses[1]` | Fine Arts | Band | Middle School grade pages (text rewritten) |
+| `divisions[1].departments[4].courses[2]` | Fine Arts | Choir | Middle School grade pages (text rewritten) |
+| `divisions[1].departments[4].courses[3]` | Fine Arts | Orchestra | Middle School grade pages (text rewritten) |
+| `divisions[1].departments[4].courses[4]` | Fine Arts | Drama | Middle School grade pages (text rewritten) |
+| `divisions[1].departments[4].courses[5]` | Fine Arts | General Music | not on the grade pages; on the Middle School overview page and the music page |
+| `divisions[1].departments[5].courses[0]` | PE, Health & Advisory | Physical Education | Middle School grade pages (text rewritten) |
+| `divisions[1].departments[5].courses[1]` | PE, Health & Advisory | Health | Middle School grade pages (text rewritten) |
+| `divisions[1].departments[5].courses[2]` | PE, Health & Advisory | Health | Middle School grade pages (text rewritten) |
+| `divisions[1].departments[5].courses[3]` | PE, Health & Advisory | Health | Middle School grade pages (text rewritten) |
+| `divisions[1].departments[5].courses[4]` | PE, Health & Advisory | Health | Middle School grade pages (text rewritten) |
+| `divisions[1].departments[5].courses[5]` | PE, Health & Advisory | Counseling | Gr 5 page |
+| `divisions[1].departments[5].courses[6]` | PE, Health & Advisory | Counseling: Too Good For Drugs | Gr 6 page (RENAMED "Counseling") |
+| `divisions[1].departments[5].courses[7]` | PE, Health & Advisory | Information Literacy | hub (RENAMED "Library Program") |
+| `divisions[1].departments[5].courses[8]` | PE, Health & Advisory | Advisory | hub ("The Advisory Program") |
+| `divisions[2].departments[0].courses[0]` | English | English 9: Foundations in English | guide p. 11 |
+| `divisions[2].departments[0].courses[1]` | English | English 10: Foundations in English II: The Individual in Society | guide p. 11 |
+| `divisions[2].departments[0].courses[2]` | English | English 11: American Literature | guide p. 11 |
+| `divisions[2].departments[0].courses[3]` | English | AP English 11: Language & Composition | guide p. 11 |
+| `divisions[2].departments[0].courses[4]` | English | AP English 12: Literature & Composition | guide p. 11 |
+| `divisions[2].departments[0].courses[5]` | English | IB English 11 (HL) | guide p. 11 |
+| `divisions[2].departments[0].courses[6]` | English | IB English 12 (HL) | guide p. 11 |
+| `divisions[2].departments[0].courses[7]` | English | English 12 | guide p. 11 |
+| `divisions[2].departments[0].courses[8]` | English | Creative Writing | guide p. 9 (index only; no description) |
+| `divisions[2].departments[0].courses[9]` | English | Intermediate & Advanced ESL | **not found** (DROPPED: the guide no longer has an ESL section) |
+| `divisions[2].departments[1].courses[0]` | Mathematics | Algebra I | guide p. 13 |
+| `divisions[2].departments[1].courses[1]` | Mathematics | Geometry | guide p. 13 |
+| `divisions[2].departments[1].courses[2]` | Mathematics | Honors Geometry | guide p. 13 |
+| `divisions[2].departments[1].courses[3]` | Mathematics | Algebra II | guide p. 13 |
+| `divisions[2].departments[1].courses[4]` | Mathematics | Honors Algebra II | guide p. 13 |
+| `divisions[2].departments[1].courses[5]` | Mathematics | Honors Algebra II/Precalculus | guide p. 13 |
+| `divisions[2].departments[1].courses[6]` | Mathematics | Algebra III/Trigonometry | guide p. 13 |
+| `divisions[2].departments[1].courses[7]` | Mathematics | Dynamic Math | guide p. 14 |
+| `divisions[2].departments[1].courses[8]` | Mathematics | Pre-calculus | guide p. 14 |
+| `divisions[2].departments[1].courses[9]` | Mathematics | Honors Pre-calculus | guide p. 14 |
+| `divisions[2].departments[1].courses[10]` | Mathematics | Introduction to Calculus & Statistics | guide p. 14 |
+| `divisions[2].departments[1].courses[11]` | Mathematics | AP Statistics | guide p. 14 |
+| `divisions[2].departments[1].courses[12]` | Mathematics | Advanced AP Statistics with R and R Studio | guide p. 14 |
+| `divisions[2].departments[1].courses[13]` | Mathematics | AP Calculus AB | guide p. 15 |
+| `divisions[2].departments[1].courses[14]` | Mathematics | AP Calculus BC | guide p. 15 |
+| `divisions[2].departments[1].courses[15]` | Mathematics | IB Applications SL | guide p. 15, 40 |
+| `divisions[2].departments[1].courses[16]` | Mathematics | IB Analysis SL | guide p. 15, 40 |
+| `divisions[2].departments[1].courses[17]` | Mathematics | Calculus III/IB Analysis HL | guide p. 15 |
+| `divisions[2].departments[2].courses[0]` | Sciences | Inquiries in Biological and Physical Science | guide p. 16 |
+| `divisions[2].departments[2].courses[1]` | Sciences | Biology I | guide p. 16 |
+| `divisions[2].departments[2].courses[2]` | Sciences | AP Biology | guide p. 16 |
+| `divisions[2].departments[2].courses[3]` | Sciences | IB Biology SL | guide p. 16, 39, 41 |
+| `divisions[2].departments[2].courses[4]` | Sciences | IB Biology HL | guide p. 39 |
+| `divisions[2].departments[2].courses[5]` | Sciences | AP Environmental Science | guide p. 16 |
+| `divisions[2].departments[2].courses[6]` | Sciences | Environmental Issues | guide p. 16 |
+| `divisions[2].departments[2].courses[7]` | Sciences | Marine Biology | guide p. 16 |
+| `divisions[2].departments[2].courses[8]` | Sciences | Human Anatomy: External Structural Systems | guide p. 17 |
+| `divisions[2].departments[2].courses[9]` | Sciences | Human Anatomy: Internal Structural Systems | guide p. 17 |
+| `divisions[2].departments[2].courses[10]` | Sciences | Chemistry I | guide p. 17 |
+| `divisions[2].departments[2].courses[11]` | Sciences | Honors Chemistry I | guide p. 17 |
+| `divisions[2].departments[2].courses[12]` | Sciences | AP Chemistry | guide p. 17 |
+| `divisions[2].departments[2].courses[13]` | Sciences | IB Chemistry SL | guide p. 17, 39, 41 |
+| `divisions[2].departments[2].courses[14]` | Sciences | IB Chemistry HL | guide p. 39 |
+| `divisions[2].departments[2].courses[15]` | Sciences | Physics I | guide p. 17 |
+| `divisions[2].departments[2].courses[16]` | Sciences | Honors Physics I | **not found** (DROPPED: no entry of its own; AP Physics 1 is new) |
+| `divisions[2].departments[2].courses[17]` | Sciences | AP Physics C: Mechanics, E&M | guide p. 18 |
+| `divisions[2].departments[2].courses[18]` | Sciences | Astronomy: Solar Systems | guide p. 18 |
+| `divisions[2].departments[2].courses[19]` | Sciences | Forensic Science: Biochemical Applications | guide p. 18 |
+| `divisions[2].departments[2].courses[20]` | Sciences | Forensic Science: Physical Applications | guide p. 18 |
+| `divisions[2].departments[2].courses[21]` | Sciences | Organic Chemistry | guide p. 18 |
+| `divisions[2].departments[2].courses[22]` | Sciences | Honors Principles of Engineering | guide p. 19 |
+| `divisions[2].departments[2].courses[23]` | Sciences | Physical Computational Biochemistry | guide p. 19 |
+| `divisions[2].departments[3].courses[0]` | History & Social Studies | 9th Grade History | guide p. 19 |
+| `divisions[2].departments[3].courses[1]` | History & Social Studies | Modern World History | guide p. 20 |
+| `divisions[2].departments[3].courses[2]` | History & Social Studies | Honors Modern World History | guide p. 20 |
+| `divisions[2].departments[3].courses[3]` | History & Social Studies | IB World History SL | guide p. 20, 39 |
+| `divisions[2].departments[3].courses[4]` | History & Social Studies | United States History | guide p. 20 |
+| `divisions[2].departments[3].courses[5]` | History & Social Studies | AP United States History | guide p. 20 |
+| `divisions[2].departments[3].courses[6]` | History & Social Studies | IB History of the Americas HL | guide p. 21, 39 |
+| `divisions[2].departments[3].courses[7]` | History & Social Studies | AP Psychology | guide p. 20 |
+| `divisions[2].departments[3].courses[8]` | History & Social Studies | IB Psychology SL | guide p. 21, 39, 41 |
+| `divisions[2].departments[3].courses[9]` | History & Social Studies | AP Human Geography | guide p. 20 |
+| `divisions[2].departments[3].courses[10]` | History & Social Studies | AP European History | guide p. 20 |
+| `divisions[2].departments[3].courses[11]` | History & Social Studies | AP US Government and Politics | guide p. 21 |
+| `divisions[2].departments[3].courses[12]` | History & Social Studies | Ancient Empires | guide p. 21 |
+| `divisions[2].departments[3].courses[13]` | History & Social Studies | Adolescent Psychology and Behavior | guide p. 21 |
+| `divisions[2].departments[3].courses[14]` | History & Social Studies | African American History: From Slavery to Civil Rights | guide p. 21 |
+| `divisions[2].departments[3].courses[15]` | History & Social Studies | Education for Social Justice | guide p. 22 (not in the index) |
+| `divisions[2].departments[3].courses[16]` | History & Social Studies | IB Digital Society | guide p. 39 (not in the index; the old ITGS entry is still printed on p. 21) |
+| `divisions[2].departments[4].courses[0]` | Modern & Classical Languages | Honors Chinese I–V | guide p. 23 |
+| `divisions[2].departments[4].courses[1]` | Modern & Classical Languages | Chinese II | guide p. 23 |
+| `divisions[2].departments[4].courses[2]` | Modern & Classical Languages | IB Chinese | guide p. 23 |
+| `divisions[2].departments[4].courses[3]` | Modern & Classical Languages | French I–V | guide p. 24 |
+| `divisions[2].departments[4].courses[4]` | Modern & Classical Languages | Honors French II, III, IV | guide p. 24 |
+| `divisions[2].departments[4].courses[5]` | Modern & Classical Languages | AP French Language & Culture | guide p. 25 |
+| `divisions[2].departments[4].courses[6]` | Modern & Classical Languages | IB French HL | guide p. 25, 38 |
+| `divisions[2].departments[4].courses[7]` | Modern & Classical Languages | Spanish I–V | guide p. 25, 26 |
+| `divisions[2].departments[4].courses[8]` | Modern & Classical Languages | Honors Spanish II, III, IV | guide p. 25 |
+| `divisions[2].departments[4].courses[9]` | Modern & Classical Languages | AP Spanish Language & Culture | guide p. 26 |
+| `divisions[2].departments[4].courses[10]` | Modern & Classical Languages | IB Spanish HL | guide p. 26, 38 |
+| `divisions[2].departments[4].courses[11]` | Modern & Classical Languages | Latin I–V | guide p. 26, 27 |
+| `divisions[2].departments[4].courses[12]` | Modern & Classical Languages | Honors Latin II, III, IV | guide p. 26, 27 |
+| `divisions[2].departments[4].courses[13]` | Modern & Classical Languages | AP Latin | guide p. 27 |
+| `divisions[2].departments[4].courses[14]` | Modern & Classical Languages | IB Latin | guide p. 27 |
+| `divisions[2].departments[5].courses[0]` | Fine Arts | Concert Choir | guide p. 28 |
+| `divisions[2].departments[5].courses[1]` | Fine Arts | Honors Concert Choir | guide p. 28 |
+| `divisions[2].departments[5].courses[2]` | Fine Arts | Honors Chamber Choir | guide p. 28 |
+| `divisions[2].departments[5].courses[3]` | Fine Arts | Symphonic Band | guide p. 28 |
+| `divisions[2].departments[5].courses[4]` | Fine Arts | Honors Symphonic Band | guide p. 28 |
+| `divisions[2].departments[5].courses[5]` | Fine Arts | Orchestra | guide p. 28 |
+| `divisions[2].departments[5].courses[6]` | Fine Arts | Honors Orchestra | guide p. 28 |
+| `divisions[2].departments[5].courses[7]` | Fine Arts | Introduction to Piano | guide p. 29 |
+| `divisions[2].departments[5].courses[8]` | Fine Arts | Supersonic: Percussion Ensemble | guide p. 29 |
+| `divisions[2].departments[5].courses[9]` | Fine Arts | AP Music Theory | guide p. 29 |
+| `divisions[2].departments[5].courses[10]` | Fine Arts | Acting/Directing I | guide p. 29, 30 |
+| `divisions[2].departments[5].courses[11]` | Fine Arts | Acting/Directing II | guide p. 30 |
+| `divisions[2].departments[5].courses[12]` | Fine Arts | Theater Workshop | guide p. 30 (heading "Theatre Workshop") |
+| `divisions[2].departments[5].courses[13]` | Fine Arts | Improvisation I | guide p. 30 |
+| `divisions[2].departments[5].courses[14]` | Fine Arts | Improvisation II | guide p. 30 |
+| `divisions[2].departments[5].courses[15]` | Fine Arts | IB Theatre Arts (SL, HL) | guide p. 30, 41 |
+| `divisions[2].departments[5].courses[16]` | Fine Arts | 2-D Art I–IV | guide p. 30, 31 |
+| `divisions[2].departments[5].courses[17]` | Fine Arts | Design/Photography I–IV | guide p. 31 |
+| `divisions[2].departments[5].courses[18]` | Fine Arts | Sculpture I–IV | guide p. 31, 32 |
+| `divisions[2].departments[5].courses[19]` | Fine Arts | Architectural Design Studio | guide p. 32 |
+| `divisions[2].departments[5].courses[20]` | Fine Arts | Special Projects in Visual Arts | guide p. 32 |
+| `divisions[2].departments[5].courses[21]` | Fine Arts | AP Studio: 2D Art | guide p. 32 |
+| `divisions[2].departments[5].courses[22]` | Fine Arts | AP Studio: Design/Photography | guide p. 33 |
+| `divisions[2].departments[5].courses[23]` | Fine Arts | AP Studio: Sculpture | guide p. 33 |
+| `divisions[2].departments[5].courses[24]` | Fine Arts | AP Art History | guide p. 33 |
+| `divisions[2].departments[5].courses[25]` | Fine Arts | IB Art I & II (SL, HL) | guide p. 33, 41 |
+| `divisions[2].departments[5].courses[26]` | Fine Arts | Yearbook | guide p. 33 |
+| `divisions[2].departments[5].courses[27]` | Fine Arts | Yearbook Editor, Honors | guide p. 33 |
+| `divisions[2].departments[6].courses[0]` | Technology & Computer Science | Exploring Computer Science | **not found** (DROPPED) |
+| `divisions[2].departments[6].courses[1]` | Technology & Computer Science | AP Computer Science A | guide p. 34 |
+| `divisions[2].departments[6].courses[2]` | Technology & Computer Science | Advanced Topics in Computer Science | **not found** (DROPPED) |
+| `divisions[2].departments[7].courses[0]` | Non-Departmental | 9th Grade Seminar | guide p. 35 |
+| `divisions[2].departments[7].courses[1]` | Non-Departmental | IB Theory of Knowledge | guide p. 36 |
+| `divisions[2].departments[7].courses[2]` | Non-Departmental | Public Speaking and Professional Communication | guide p. 35 (RENAMED "Public Speaking") |
+| `divisions[2].departments[7].courses[3]` | Non-Departmental | IB Extended Essay & CAS | guide p. 37 |
+| `divisions[2].departments[8].courses[0]` | Physical Education | Strength Training | guide p. 36, 42 |
+| `divisions[2].departments[8].courses[1]` | Physical Education | Ultimate Frisbee | guide p. 42 (not in the index) |
+
+### New in the 2026-27 guide
+
+| New title | Department | School's text | What the guide says |
+| --- | --- | --- | --- |
+| AP Physics 1 | Sciences | guide p. 18 | Kinematics, forces, work and energy, momentum, rotation, oscillations and fluids, plus light, optics and electricity. Grades 11–12; Grade 10 with department approval. Needs 90 in Chemistry or 87 in Honors Chemistry, or 85 in Physics 1 or AP Science, and 87 in math (85 in Honors), with Precalculus already taken or alongside. The index prints the title as "AP Physics I" |
+| Honors Topics in Advanced Economics | History & Social Studies | guide p. 22 | First semester, college level, microeconomics and macroeconomics through lectures, discussion and case studies. Grades 11–12. Needs 87 in Modern World History (85 in Honors or AP Human Geography, as the p. 8 table prints it), plus Precalculus, completed or alongside, and 87 in Algebra II (85 in Honors) |
+| Chime Ensemble | Fine Arts | guide p. 29 | One semester, offered twice a year. Hand chimes and music reading; no musical training needed. Grades 10–12; ninth graders in second semester |
+| Architectural Design Studio II | Fine Arts | guide p. 32 | Second semester. Building materials, construction methods and three-dimensional design, with Maker Space projects. Grades 11–12, after the first studio. The index prints "Architectural Design I, II" |
+| Intro to Python & Logic | Technology & Computer Science | guide p. 34 | Second semester. Writing and debugging Python code. Grades 9–12, no coding experience needed |
+| AP Computer Science Principles | Technology & Computer Science | guide p. 34 | Full year. How the internet works, data, algorithms, programming, cybersecurity and ethics. Grades 10–12. Needs 90 in Geometry or 85 in Honors Geometry; no coding experience needed |
+| Buccaneer Software Studio – Honors | Technology & Computer Science | guide p. 34 | First semester. Students work as a software team on large programs, mobile apps and web platforms. Grades 11–12, after AP Computer Science A or with the instructor's permission (p. 9 table; the p. 34 entry names only the course) |
+| Ethical Leadership in Practice: Centering Student Voice | Non-Departmental | guide p. 35 | First semester. Leadership theory applied to real questions at the school, ending in recommendations to school leaders. Grades 10–12. Taught by the Head of School, Dr. Tara Christie Kinsey |
+
+## Lower School — curriculum pages
+
+### Lower School, curriculum hub (S17)
+
+Lower School Curriculum
+
+In Lower School, we value social, emotional, physical, and academic growth and development. Each classroom includes two full-time instructional teachers who work to build a solid foundation of underlying skills and conceptual understanding to develop deep, critical thinkers and problem solvers.
+
+In addition to a strong academic program, students gain skills to cultivate self-knowledge, develop empathy, and make responsible decisions. Experiences across the Lower School encourage and develop creativity, collaboration, and communication to foster lifelong, curious, joyful learners.
+
+Special area classes include science, design lab, physical education, modern languages (French and Spanish), music, art, drama, and library.
+
+Guest speakers, visiting performers and artists, and curriculum-related field trips help expand our student’s knowledge and help them grow in awareness, expression, and appreciation.
+
+Developing the Whole Child
+
+Social-Emotional Learning (SEL)
+
+In the Lower School, social-emotional concepts and skills are intentionally taught, practiced, and reinforced throughout every school day. Students learn tools and strategies that help support them personally and socially, and teachers work to help them apply these inside and outside of the classroom. Our social-emotional curriculum builds on itself over the years so that children continue to hone their skills as they grow and develop. Our hope is that by the time students leave the Lower School, they are equipped with tools to know and manage themselves, be aware of others and their needs, navigate relationships, and make responsible decisions.
+
+SEL Strands include self-awareness, self-management, social awareness, relationship skills, and personal decision making.
+
+Diversity, Equity, Inclusion, and Belonging (DEIB)
+
+Diversity, Equity, Inclusion, and Belonging (DEIB) is a lens through which we view all of our practice in the Lower School. We want our students to feel known and seen at school, to maintain their “eager curiosity” about difference while building their empathy and understanding of the world. We intentionally provide students with “windows” that offer a view into someone else’s experience and “mirrors” that reflect their own culture and help them build positive identities. Throughout their Lower School experience, students learn to think critically about the information they access and to explore content that provides them with a global perspective on the world. We seek to foster a sense of community responsibility and to graduate change-makers in our world.
+
+DEIB Strands include empathy and belonging, healthy and complex identities, respect across differences, naming bias, prejudice, and stereotypes, and taking action.
+
+Counseling
+
+Our two Lower School counselors provide group instruction, classroom support, short-term individual and/or family counseling if needed, and referral to outside experts when appropriate. Our counselors work with teachers to reinforce our social-emotional learning strands, such as self-awareness, self-management, social awareness, relationship skills, and personal decision making.
+
+Educational Resource Program
+
+The Educational Resource Program (ERP) is designed to help address students’ individual learning needs, primarily related to literacy and math skills. The ERP staff assists through a variety of methods, including one-on-one tutoring and screenings for speech-language needs, occupational therapy needs, and learning differences. Learn more about our ERP.
+
+Literacy Coach/Reading Specialist
+
+The Literacy Coach/Reading Specialist provides instructional coaching for K–1 teachers and JK–4 literacy professional development as needed.
+
+The Literacy Coach/Reading Specialist also provides small group literacy intervention for K–1 students. These groups provide an additional tier of support in meeting curriculum benchmarks and are designed to be short-term and flexible.
+
+Hance Lower School Learning Center (Library)
+
+The Hance Lower School Learning Center—home to the Lower School library—provides a wide array of learning opportunities designed for the needs of our youngest learners. Students eagerly visit the library throughout the day with their classes and in small groups to check out books that match their personal interests and research needs.
+
+In the library, students build foundational information literacy skills through guided, hands-on, developmentally appropriate lessons using a variety of media and technology tools, including iPads, eBooks, e-zines, online encyclopedias, and websites. In addition, the Learning Center includes a Design Lab where students engage in problem-solving, collaboration, and design thinking activities.
+
+### Lower School, jk (S18)
+
+Junior Kindergarten Experience
+
+Our Junior Kindergarten (JK) program was designed with best practices in early childhood education in mind, and it fosters each child’s growth in the following areas: social, emotional, academic, and physical.
+
+The curriculum is student-centered, differentiated and designed to engage and inspire students through inquiry, direct instruction, and play. The curriculum is comprehensive and covers literacy, motor development, oral language development, math, themed inquiry work, and social-emotional learning.
+
+Curriculum
+
+►Click to learn more
+
+Units of Inquiry
+
+Literacy
+
+Mathematics
+
+Science
+
+Modern Languages
+
+Physical Education
+
+Fine Arts
+
+Library
+
+Design Lab
+
+Units of Inquiry
+
+Our Units of Inquiry intentionally weave together literacy, math, science, and social studies instruction to build a strong academic foundation for our junior kindergarten students.
+
+My Place in the World
+
+This unit is designed to build community, build a healthy sense of identity for each child, celebrate and understand similarities and differences, understand the roles and responsibilities of community members and teach children to care for one another and for the environment.
+
+Full STEAM Ahead
+
+In this design and engineering unit, students learn to create blueprint plans and models to create structures, and they study different kinds of structures around the world. Fairy tales and folktales are the literacy focus of this unit. Students name problems that arise in the stories and work together to find solutions as they cycle through the engineering design process. This unit aims to develop social-emotional learning skills as students learn to work together as a group and to practice persevering when projects don’t go as planned.
+
+Nursery Rhymes
+
+In this literacy/dramatic play unit, students develop emergent reading and writing skills. Students practice the art of retelling and create their own nursery rhymes using the literary techniques they learn. Puppeteering, art, and drama are utilized to bring nursery rhymes to life! At the end of the unit, each class takes the stage to perform their favorite nursery rhyme!
+
+Backyard Scientists
+
+Students focus on the concept of change over time by examining the seasons. The unit aims to develop close observation skills, understanding what makes something living vs nonliving, and beginning to see growth/change over time. Students also examine their role in stewarding the environment.
+
+Literacy
+
+Our junior kindergarteners are immersed in joyful, literacy-rich classroom environments where reading and writing are intentionally embedded in all parts of the day. Our JK literacy program is designed to foster a love of literature, to offer students many opportunities to engage in purposeful reading and writing attempts, and to develop students’ background knowledge and vocabulary. Teachers provide explicit, differentiated instruction in phonological awareness, the alphabet, and phonics.
+
+Areas of Focus
+
+Fostering a love of reading and writing
+
+Developing vocabulary
+
+Hearing, segmenting, and manipulating individual sounds in spoken words
+
+Learning to recognize letters and sounds
+
+Engaging with a variety of literary genres: poetry, fiction, nonfiction, folktales
+
+Participating in story dramatizations
+
+Expressing oneself through drawing, story dictation, and emergent writing
+
+Building comprehension skills in retelling, comparing and contrasting, sequencing, asking questions, and analyzing characters
+
+Mathematics
+
+Country Day’s math program is designed to build fluent mathematicians, skilled and perseverant problem solvers and creative thinkers. JK students develop number sense, spatial awareness, and math language skills through active exploration and playing hands-on games. Rather than being taught in isolation, math in JK is integrated throughout the day.
+
+Skills and Concepts
+
+Developing number sense
+
+Identifying, sorting and classifying objects by common attributes
+
+Describing and extending repeating patterns
+
+Identifying, categorizing and describing 2-dimensional shapes
+
+Science
+
+Lower School science focuses on engaging in investigation and discovery through the scientific method in Country Day’s state-of-the-art science lab. An integrated STEM program brings together engineering and inquisitive minds to design innovative, sustainable solutions to real world problems.
+
+In JK, students learn the basics of observation skills and what it means to be a scientist. They cover the physical, life, and earth sciences, specifically related to seasonal changes, the color spectrum, and the human body.
+
+Modern Languages
+
+Our goals are to expose students to language and culture, instill a love for the language, develop an appreciation for the larger world, and build cultural competencies that will help them thrive in our global world.
+
+All junior kindergarten students are exposed to the language and culture of both French and Spanish. Our goals are for students to become familiar with the sound of both languages and explore it by playing with basic vocabulary.
+
+Physical Education
+
+The physical education curriculum focuses on the physical, mental, and social emotional growth of our students. Our PE program provides every Lower School student with a daily opportunity to move, play and learn! The curriculum focuses on developing and maintaining a physically active and healthy lifestyle in addition to developing gross motor, body control, and spatial awareness skills. Fundamental athletic skills are introduced, while students develop problem-solving strategies and sportsmanship through an environment of cooperative learning.
+
+Fine Arts
+
+Students are immersed in art, music, and drama every week. Our goals are to instill a love of arts in our students, to build design-thinking skills, and to find joy in the creative process.
+
+Art
+
+Student artists explore the fundamental elements of art including line, shape, pattern, and color through drawing, painting, collage, printmaking and clay. Using a variety of materials and creative process lays the foundation of artistic expression.
+
+Drama
+
+For our youngest students, drama class is an exploration of their imagination through movement, voice, and emotions. Junior Kindergarteners also perform in an end-of-the-year play with songs highlighting the alphabet—an important foundation for reading and literacy development.
+
+Music
+
+JK students explore music by practicing steady beat, repeating rhythm patterns, singing solfege patterns (do-mi-sol), composing their own rhythms, playing percussion instruments, and singing fun songs.
+
+Library
+
+The library is a critical component of our junior kindergarten year. The librarians help students learn to engage with pictures and text, and support a growing love of reading. In addition, the librarians teach emerging literacy skills in their regularly scheduled classes to further support the literacy instruction in the classroom.
+
+Design Lab
+
+Our youngest learners enter our Design Lab ready to explore and impact the world around them. Through purposeful play and guided exploration, junior kindergarten students begin their engineering and design journey with meaningful experiences that set the stage for skill development moving forward.
+
+JK Highlights
+
+Gain strategies to identify feelings and tools to communicate and solve problems.
+
+Practice learning behaviors: listening, following directions, perseverance.
+
+Get to know classmates, teachers, and the Country Day community.
+
+Visit the Design Lab.
+
+Attend special area classes: French, Spanish, music, drama, art, science, and library.
+
+Participate in first drama performance.
+
+Attend field trips.
+
+### Lower School, kindergarten (S19)
+
+Kindergarten Experience
+
+Curriculum at a Glance
+
+►Click to learn more
+
+Language Arts
+
+Mathematics
+
+Social Studies
+
+Science
+
+Physical Education
+
+Modern Languages
+
+Design Lab
+
+Library
+
+Fine Arts
+
+Language Arts
+
+Our Lower School literacy curriculum focuses on the Five Pillars of Reading: phonics, phonological awareness, fluency, vocabulary, and comprehension.
+
+Instruction is grounded in scientific evidence about how the brain acquires language, and it is designed to inspire a love of reading and writing for learning and pleasure. Instruction is delivered through two programs: IMSE (Institute for Multi-Sensory Education) and Wit & Wisdom. Both programs align with the Science of Reading, have a clear scope and sequence, and explicitly teach literacy skills. IMSE is an Orton-Gillingham approach to teaching phonics. Wit & Wisdom is a knowledge-based language arts curriculum designed to help students build the knowledge and skills they need to be successful readers, writers, and effective communicators. It intentionally builds knowledge across grade levels, integrates writing into the unit modules, and provides rich text sets that align with our LS SEL and DEIB goals. Literacy instruction in kindergarten is differentiated to provide students with appropriate enrichment and support. Students work in small groups, in partnerships, and one-on-one with teachers.
+
+Our early-reading curriculum focuses on the explicit, systematic instruction of the following skills:
+
+Awareness of speech sounds, segmentation, manipulation of sounds
+
+Letter formation and writing by hand
+
+Phoneme-grapheme correspondence
+
+Spelling patterns
+
+Meaningful word parts (morphemes)
+
+Kindergarten Modules:
+
+Module 1: The Five Senses
+
+Module 2: Once Upon a Farm
+
+Module 3: American, Then and Now
+
+Module 4: The Continents
+
+Mathematics
+
+Country Day’s math program is designed to build fluent mathematicians, skilled and perseverant problem solvers, and creative thinkers. The Developing Roots progra
 
 …[truncated]
 
@@ -639,6 +1175,8 @@ Lower School science focuses on engaging in investigation and discovery through 
 *Source file: `Charlotte Country Day - Course Offerings - Curriculum Guide.md`*
 
 # Charlotte Country Day School — Course Offerings
+
+> **Superseded for the app (2027-01-02):** the app moves to the 2026-27 guide and the rewritten Middle School pages. See `Charlotte Country Day - Course Offerings - Curriculum Guide Full Descriptions 2026-2027.md`.
 
 **Provenance**
 
@@ -913,10 +1451,10 @@ Visual Art).
 ### Physical Education, Health & Advisory
 
 - **Physical Education** — *Gr 5-8 · Daily* — A daily class focused on individual fitness improvement, cardiovascular endurance, physical strength, and exposure to various sports.
-- **Health** — *Gr 5* — Instruction on human growth and development including reproductive systems and childbirth.
+- **Health** — *Gr 5* — Human growth and development. [shortened 2027-01-02: E-for-everyone rule]
 - **Health** — *Gr 6* — Focuses on nutrition, emphasizing "Food is Fuel" and how bodies use energy.
 - **Health** — *Gr 7* — Identity, stress management, coping skills, mental well-being, and decision making, including social-media impacts.
-- **Health** — *Gr 8* — Human growth and development, decision making, and reproductive systems.
+- **Health** — *Gr 8* — Human growth and development, and decision making. [shortened 2027-01-02: E-for-everyone rule]
 - **Counseling** — *Gr 5* — Life-skills development addressing values, friendships, cooperation, decision-making, and social skills.
 - **Counseling: Too Good For Drugs** — *Gr 6* — A curriculum addressing decision-making and communication skills.
 - **Information Literacy** — *Gr 5-8* — Library-based research and digital-citizenship skills.
@@ -1012,6 +1550,8 @@ Photography", "AP Studio: Sculpture", "IB Art I & II (SL, HL)".
 - https://resources.finalsite.net/images/v1646682559/charlottecds/t45jijpoevbcpbkug9dk/2022-23CourseCatalogue.pdf`
 - https://resources.finalsite.net/images/v1726775598/charlottecds/enzt08thdabvh3uxiz0i/2024-2025CCDSSchoolProfile.pdf
 - https://resources.finalsite.net/images/v1755633363/charlottecds/kt72slq7bqecmr1hswmm/2025-26CourseCatalogueAugustupdate.pdf
+- https://resources.finalsite.net/images/v1774978250/charlottecds/mqhuv3lzbkbg3w1mhi61/2026-27CourseCatalogueFinal2_1.pdf
+- https://www.charlottecountryday.org/bucsnet/back-to-school/upper-school
 - https://www.charlottecountryday.org/cd-education/lower-school/ls-curriculum
 - https://www.charlottecountryday.org/cd-education/lower-school/ls-curriculum/first-grade
 - https://www.charlottecountryday.org/cd-education/lower-school/ls-curriculum/fourth-grade
@@ -1026,4 +1566,18 @@ Photography", "AP Studio: Sculpture", "IB Art I & II (SL, HL)".
 - https://www.charlottecountryday.org/cd-education/middle-school/ms-curriculum/seventh-grade
 - https://www.charlottecountryday.org/cd-education/middle-school/ms-curriculum/sixth-grade
 - https://www.charlottecountryday.org/cd-education/upper-school/us-curriculum
+- https://www.charlottecountryday.org/cd-education/upper-school/us-curriculum/english
+- https://www.charlottecountryday.org/cd-education/upper-school/us-curriculum/fine-arts
+- https://www.charlottecountryday.org/cd-education/upper-school/us-curriculum/history-social-studies
+- https://www.charlottecountryday.org/cd-education/upper-school/us-curriculum/international-bacclaureate-program
+- https://www.charlottecountryday.org/cd-education/upper-school/us-curriculum/mathematics
+- https://www.charlottecountryday.org/cd-education/upper-school/us-curriculum/modern-classical-languages
+- https://www.charlottecountryday.org/cd-education/upper-school/us-curriculum/non-departmental-courses
+- https://www.charlottecountryday.org/cd-education/upper-school/us-curriculum/off-campus
+- https://www.charlottecountryday.org/cd-education/upper-school/us-curriculum/physical-education
+- https://www.charlottecountryday.org/cd-education/upper-school/us-curriculum/sciences
+- https://www.charlottecountryday.org/cd-education/upper-school/us-curriculum/technology-computer-science
+- https://www.charlottecountryday.org/cd-experience/arts/music
 - https://www.charlottecountryday.org/fs/resource-manager/view/bc87ead7-8dee-4694-ab5b-b04ebf5710de
+- https://www.charlottecountryday.org/fs/resource-manager/view/defce927-7fe3-46da-95a0-32cc371bbe37
+- https://www.charlottecountryday.org/fs/resource-manager/view/e9b6fbf5-c35e-4f7a-8b64-2c6cc747fb84

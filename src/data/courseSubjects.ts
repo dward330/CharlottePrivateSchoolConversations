@@ -76,7 +76,7 @@ export const SUBJECT_AREAS: Record<LowerMiddleSubject, string> = {
  *  Middle School course count too. */
 export const NOT_COURSES: Record<string, readonly string[]> = {
   'carmel-christian': ['Study Hall'],
-  'charlotte-country-day': ['Counseling', 'Counseling: Too Good For Drugs', 'Information Literacy', 'Advisory'],
+  'charlotte-country-day': ['Counseling', 'Library Program', 'The Advisory Program'],
   'charlotte-prep': ['Persuasive Speech Project', 'Ignite Talks', 'Capstone Project'],
   'davidson-day': ['Study Skills', 'Upper School course access'],
   // Digital citizenship, taught alongside advisory.
@@ -222,15 +222,15 @@ export const COURSE_SUBJECTS: Record<string, SchoolSubjects> = {
       pe: c('Physical Education'), engineering: c('Design Lab', 'Engineering'), computing: c('Design Lab', 'coding'),
     },
     middle: {
-      math: c('Fifth Grade Math'), english: c('English'), socialStudies: c('Social Studies'), science: c('Science'), engineering: c('Engineering'),
-      spanish: c('Spanish'), french: c('French'), latin: c('Latin'),
+      math: c('Mathematics'), english: c('English'), socialStudies: c('Social Studies'), science: c('Science'),
+      spanish: c('Spanish'), french: c('French'), latin: c('Latin I'),
       visualArt: c('Visual Art'), bandOrchestra: c('Band'), music: c('Choir'), theater: c('Drama'),
       pe: c('Physical Education'), health: c('Health'),
     },
     upper: {
       algebraGeometry: c('Algebra I'), calculus: c('AP Calculus AB'), statistics: c('AP Statistics'),
       literature: c('English 11: American Literature'), creativeWriting: c('Creative Writing'),
-      publicSpeaking: c('Public Speaking and Professional Communication'),
+      publicSpeaking: c('Public Speaking'),
       biology: c('Biology I'), chemistry: c('Chemistry I'), physics: c('Physics I'), environment: c('AP Environmental Science'),
       anatomy: c('Human Anatomy: Internal Structural Systems'), astronomy: c('Astronomy: Solar Systems'), marineScience: c('Marine Biology'),
       forensics: c('Forensic Science: Physical Applications'),
@@ -242,7 +242,8 @@ export const COURSE_SUBJECTS: Record<string, SchoolSubjects> = {
       graphicDesign: c('Design/Photography I–IV', 'digital design'), artHistory: c('AP Art History'),
       choir: c('Concert Choir'), bandOrchestra: c('Symphonic Band'), musicTheory: c('AP Music Theory'), guitarPiano: c('Introduction to Piano'),
       theater: c('Theater Workshop'), journalism: c('Yearbook'),
-      computing: c('Exploring Computer Science'), engineering: c('Honors Principles of Engineering'), architecture: c('Architectural Design Studio'),
+      computing: c('Intro to Python & Logic'), engineering: c('Honors Principles of Engineering'), architecture: c('Architectural Design Studio'),
+      economics: c('Honors Topics in Advanced Economics'), leadership: c('Ethical Leadership in Practice: Centering Student Voice'),
       pe: c('Strength Training'),
     },
   },

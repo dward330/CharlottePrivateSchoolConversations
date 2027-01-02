@@ -64,5 +64,6 @@ Source: Upper School curriculum pages: mathematics, sciences, technology and com
 - Counted as a STEM course: AP, IB and other college-level science, math and computer science courses, one per course title. AP Psychology and engineering are not counted.
 - Course titles were read from the live page on the read date.
 - The live pages list two courses the app's list does not have: AP Physics 1 and AP Computer Science Principles. The app's list is from the 2025-26 guide. Reported to the user; not changed by this plan.
+- 2027-01-02 (plan ccdcourses): the app's list is now from the 2026-27 guide and has both. The count of 19 does not change.
 - The app lists Robotics as an Upper School club. Its source is the 2022 student profile. Reported to the user; not changed by this plan.
 - The school does not post an Upper School club list.
