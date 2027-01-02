@@ -85,7 +85,7 @@ Recorded, not settled.
 - **Physics before AP Physics C.** The p. 8 table says 85 in Honors Physics. The p. 18 text says Physics I or Honors Physics I. S5 names AP Physics 1. Honors Physics has no entry in this edition
 - **Exploring Computer Science** has no entry, yet p. 9 and p. 34 still accept "ECS" as a way into AP Computer Science A
 - **IB Digital Society** is described on p. 39, and the course it replaced (ITGS) is still described on p. 21. Neither is in the index
-- **General Music.** S29 and the music page name it, from fifth grade. The grade pages do not: Grade 5 rotates through band, choir and orchestra
+- **General Music.** S29 and the music page name it, from fifth grade. The grade pages do not: Grade 5 rotates through band, choir and orchestra. The music page (S30, read 2027-01-02) says: "In Middle School, we ignite students' musical passions by offering Band, Orchestra, and General Music starting in fifth grade." and "General Music introduces students to the fundamental elements of music, empowering them to sing and play melodies, rhythms, and chords across a variety of instruments."
 
 ## Index — every app course on 2027-01-02, in app order
 

@@ -728,7 +728,7 @@ Recorded, not settled.
 - **Physics before AP Physics C.** The p. 8 table says 85 in Honors Physics. The p. 18 text says Physics I or Honors Physics I. S5 names AP Physics 1. Honors Physics has no entry in this edition
 - **Exploring Computer Science** has no entry, yet p. 9 and p. 34 still accept "ECS" as a way into AP Computer Science A
 - **IB Digital Society** is described on p. 39, and the course it replaced (ITGS) is still described on p. 21. Neither is in the index
-- **General Music.** S29 and the music page name it, from fifth grade. The grade pages do not: Grade 5 rotates through band, choir and orchestra
+- **General Music.** S29 and the music page name it, from fifth grade. The grade pages do not: Grade 5 rotates through band, choir and orchestra. The music page (S30, read 2027-01-02) says: "In Middle School, we ignite students' musical passions by offering Band, Orchestra, and General Music starting in fifth grade." and "General Music introduces students to the fundamental elements of music, empowering them to sing and play melodies, rhythms, and chords across a variety of instruments."
 
 ## Index — every app course on 2027-01-02, in app order
 
@@ -1163,15 +1163,7 @@ Module 4: The Continents
 
 Mathematics
 
-Country Day’s math program is designed to build fluent mathematicians, skilled and perseverant problem solvers, and creative thinkers. The Developing Roots program is designed to build a foundation for our Math in Focus program through child-centered, hands-on experiences. The core focus in math in the Lower School is building a deep understanding of number sense, operations, and computation. Our students learn not just how to solve rote problems, but how to think mathematically and tackle real-world, rigorous mathematical problems.
-
-Skills and Concepts
-
-Counting to 100 by 1s, 5s and 10s
-
-Composing and decomposing numbers 1–10
-
-Reading an
+Country Day’s math program is designed to build fluent mathematicians, skilled and perseverant problem solvers, and creative thinkers. The Developing Roots program is designed to build a foundation for our Math in Focus program through child-centered, hands-on experiences. The core focus in math i
 
 …[truncated]
 

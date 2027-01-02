@@ -101,7 +101,7 @@ on the school's other pages (back-to-school, counseling).
 
 - **Upper (9–12).** The *Upper School Academic Policies and Course Guide*, a 44-page two-column
   PDF on `resources.finalsite.net`. Edition: **2026-27** (cover 2026-27, footers March 2026; user
-  decision 2027-01-02, plan `ccdcourses`; the app shows 2025-26 until that plan ships). Permalink
+  decision 2027-01-02, plan `ccdcourses`). Permalink
   `https://www.charlottecountryday.org/fs/resource-manager/view/e9b6fbf5-c35e-4f7a-8b64-2c6cc747fb84`,
   SHA-256 `ead96c19…`. Read with `pdfplumber` by column, in
   `… - Curriculum Guide Full Descriptions 2026-2027.md`.

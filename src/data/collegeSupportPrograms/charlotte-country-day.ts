@@ -580,11 +580,11 @@ export const charlotteCountryDay: CollegeSupportProgram = {
       },
       {
         label: 'Sciences',
-        text: '**Organic Chemistry** and **Physical Computational Biochemistry** are one-semester electives taken after AP. Organic Chemistry is for students who have finished AP or IB Chemistry. **AP Physics 1** replaced Honors Physics in 2026–27. It is now the course students must take before AP Physics C.',
+        text: '**Organic Chemistry** and **Physical Computational Biochemistry** are one-semester electives taken after AP. Organic Chemistry is for students who have finished AP or IB Chemistry. **AP Physics 1** replaced Honors Physics in 2026–27. The 2026–27 profile says it is now the course students take before AP Physics C.',
       },
       {
         label: 'Computer science',
-        text: 'The profile’s top course is AP Computer Science A. **AP Computer Science Principles** joins in 2026–27 as a starting course in 10th grade. The profile lists **no post-AP CS course**. The 2026–27 course guide does have a next step: **Buccaneer Software Studio**, a one-semester honors course for students who have finished AP Computer Science A.',
+        text: 'The profile’s top course is AP Computer Science A. **AP Computer Science Principles** joins in 2026–27 as a starting course in 10th grade. The profile lists **no post-AP CS course**. The 2026–27 course guide does have a next step: **Buccaneer Software Studio**, a one-semester honors course for grades 11–12, taken after AP Computer Science A or with the instructor’s permission.',
       },
       {
         label: 'World language',
@@ -633,6 +633,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
     ],
     sources: [
       { label: 'charlottecountryday.org — 2026–27 School Profile (AP results by discipline, quintile table, weighting, course-load rules)', url: PROFILE_2627 },
+      { label: '2026–27 Upper School Course Guide (computer science courses)', url: 'https://www.charlottecountryday.org/fs/resource-manager/view/e9b6fbf5-c35e-4f7a-8b64-2c6cc747fb84' },
       { label: '2024–25 School Profile (prior grading scale)', url: PROFILE_2425 },
       { label: 'International Baccalaureate at Country Day', url: 'https://www.charlottecountryday.org/cd-education/upper-school/international-baccalaureate' },
     ],

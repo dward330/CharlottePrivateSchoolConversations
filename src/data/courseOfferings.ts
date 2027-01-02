@@ -2513,7 +2513,7 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
               title: 'French',
               tag: 'Gr 5–8',
               description:
-                'Themed units build listening, speaking, reading and writing, with music and stories in the early grades and more independent conversation by Grade 8.',
+                'Themed units build listening, speaking, reading and writing, with music and stories in Grades 5 and 6 and more independent conversation by Grade 8.',
             },
             {
               title: 'Latin I',
@@ -2558,7 +2558,7 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
             },
             {
               title: 'General Music',
-              tag: 'Gr 5',
+              tag: 'From Gr 5',
               description:
                 'Students sing and play melodies, rhythms and chords on a variety of instruments.',
             },
@@ -2629,7 +2629,7 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
       title: 'Upper School Courses',
       grades: 'Grades 9 – 12',
       teaser:
-        '120 course lines across 9 departments in the guide’s index — 25 AP courses AND 18 IB courses plus the full IB Diploma core. That is the 2026–27 guide; the 2026–27 profile counts 26 AP courses. Shown here as 125 entries, including four courses the guide describes but does not index.',
+        '120 course lines across 9 departments in the guide’s index — 25 AP courses AND 18 IB courses plus the full IB Diploma core. That is the 2026–27 guide; the 2026–27 profile counts 26 AP courses, adding AP Comparative Government. Shown here as 125 entries, including four courses the guide describes but does not index.',
       source: "Country Day Upper School Course Guide '26–27",
       sourceUrl:
         'https://www.charlottecountryday.org/fs/resource-manager/view/e9b6fbf5-c35e-4f7a-8b64-2c6cc747fb84',
@@ -2965,7 +2965,7 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
               title: 'Honors Topics in Advanced Economics',
               tag: 'Honors',
               description:
-                'A one-semester, college-level course in microeconomics and macroeconomics, taught through lectures, discussion and case studies; for grades 11–12.',
+                'A one-semester, college-level course in microeconomics and macroeconomics, taught through lectures, discussion and case studies. For grades 11–12. Requires 87 in Modern World History (85 in Honors or AP Human Geography) and 87 in Algebra II (85 in Honors), with Precalculus taken before or alongside.',
             },
             {
               title: 'Education for Social Justice',
@@ -3059,7 +3059,7 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
               title: 'Chime Ensemble',
               tag: 'Semester',
               description:
-                'Students play hand chimes as a group while learning to read music; no musical training is needed.',
+                'Students play hand chimes as a group while learning to read music; no musical training is needed. For grades 10–12, and for ninth graders in the second semester.',
             },
             {
               title: 'AP Music Theory',
@@ -3188,7 +3188,7 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
               title: 'AP Computer Science Principles',
               tag: 'AP',
               description:
-                'How the internet works, how data is used and protected, and how algorithms shape decisions, with programming projects; requires 90 in Geometry or 85 in Honors Geometry, and no coding experience.',
+                'How the internet works, how data is used and protected, and how algorithms shape decisions, with programming projects. For grades 10–12; requires 90 in Geometry or 85 in Honors Geometry. No coding experience is needed.',
             },
             {
               title: 'AP Computer Science A',
@@ -3200,7 +3200,7 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
               title: 'Buccaneer Software Studio – Honors',
               tag: 'Honors',
               description:
-                'Students who have finished AP Computer Science A work as a software team to build apps, web platforms and other large programs.',
+                'Students work as a software team to build apps, web platforms and other large programs. For grades 11–12, after AP Computer Science A or with the instructor’s permission.',
             },
           ],
         },

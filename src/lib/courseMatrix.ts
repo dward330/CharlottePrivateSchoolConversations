@@ -92,7 +92,6 @@ export const DEPARTMENT_ALIASES: Record<string, SubjectKey[] | null> = {
   'Writing / Math Foundations': ['english', 'mathematics'],
   'Science': ['science'],
   'Sciences': ['science'],
-  'Science & Engineering': ['science', 'innovationDesign'],
   'History': ['socialStudies'],
   'Social Studies': ['socialStudies'],
   'History & Social Studies': ['socialStudies'],

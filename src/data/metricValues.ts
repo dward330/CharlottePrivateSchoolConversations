@@ -326,7 +326,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-country-day': {
         kind: 'scope',
-        text: 'Offers both AP and the full IB Diploma. Beyond the 18 IB courses sit the IB core — Theory of Knowledge, the Extended Essay, and CAS. The 25 AP count is from the 2026–27 guide; the 2026–27 profile counts 26.',
+        text: 'Offers both AP and the full IB Diploma. Beyond the 18 IB courses sit the IB core — Theory of Knowledge, the Extended Essay, and CAS. The 25 AP count is from the 2026–27 guide; the 2026–27 profile counts 26, adding AP Comparative Government.',
       },
       'charlotte-latin': {
         kind: 'scope',

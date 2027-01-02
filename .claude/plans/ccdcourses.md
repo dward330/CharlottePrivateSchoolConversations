@@ -314,3 +314,6 @@ once this is live, because a course count is restated in four other areas.
   Honors). Added to the research record; the row keeps the plan's text.
 - `check:metrics` exits 1 on old advisories (raw files, `_stem` records), none about this change.
 - `/add-school` reread: nothing to change.
+- **Compare's innovation and design row.** Renaming the Middle School department to `Science` also takes this
+  school's Middle School mark off that row (`["LS","MS"]` → `["LS"]`). It follows from removing the Engineering
+  row. The `'Science & Engineering'` alias in `courseMatrix.ts` matched nothing afterward and is gone.
