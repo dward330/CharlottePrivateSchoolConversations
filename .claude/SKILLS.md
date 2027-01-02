@@ -7,7 +7,7 @@
 > materially changed gets recorded here **in the same PR that changes it** — see
 > [Maintaining this index](#maintaining) at the bottom.
 
-**24 active** · 0 retired · Last updated **2027-01-01**
+**25 active** · 0 retired · Last updated **2027-01-02**
 
 ---
 
@@ -27,6 +27,7 @@
 | 🎙️ | [`admissions-episode`](#admissions-episode) | One school's admissions → podcast | ❌ Generates files | Single |
 | 🗓️ | [`admissions-refresh`](#admissions-refresh) | One school's admissions (or all 14) → live-site check → refresh plan; no section yet → go/no-go → build plan | ❌ Never | — |
 | ☀️ | [`summer-refresh`](#summer-refresh) | One school's summer area (or a sweep of all) → live summer pages → season roll or same-season correction across ten surfaces, or the builder for a school without it → refresh plan; no section yet → go/no-go → build plan | ❌ Never | — |
+| 📚 | [`course-offerings`](#course-offerings) | One school's course cards → each level's own source (catalog PDF, flipbook, tiles, division pages) → a new edition or a changed list across every surface → refresh plan; a missing level → go/no-go → add-level plan; no section yet → go/no-go → build plan | ❌ Never | — |
 | 🌍 | [`global-exposure`](#global-exposure) | Deep-research prompt → verified Global Exposure plan | ❌ Never | — |
 | 🧩 | [`learning-support`](#learning-support) | The school's own live site → two research passes → go/no-go → Learning Support plan | ❌ Never | — |
 | 🎧 | [`learning-support-episode`](#learning-support-episode) | One school's Learning Support → podcast | ❌ Generates files | Single |
@@ -53,7 +54,7 @@
                                                         single time
 ```
 
-Fifteen skills feed research **into** that road at any point:
+Sixteen skills feed research **into** that road at any point:
 `nc-admissions-data` (admit rates), `nc-admissions-refresh` (the yearly roll of the admit-rate
 card to a new fall term, ending in a `/plan` handoff), `global-exposure` (a school's Global Exposure area,
 ending in a `/plan` handoff), `learning-support` (a school's Learning Support area, researched from the school's own
@@ -72,7 +73,10 @@ steps and Compare cells against its own live admissions pages, or a go/no-go and
 plan for a school with no Admissions section, ending the same way), `summer-refresh` (one
 school's whole Summer Programs area against its own live summer pages, a season roll or a
 same-season correction, with the Schedule Builder offered to a school without it, or a
-go/no-go and a build plan for a school with no Summer section, ending the same way), `summer-schedule-builder` (the Schedule
+go/no-go and a build plan for a school with no Summer section, ending the same way), `course-offerings` (one
+school's Lower, Middle and Upper School course cards against the school's own course lists, a new
+catalog edition or a changed list, a missing level added, or a go/no-go and a build plan for a
+school with no Course Offerings section, ending the same way), `summer-schedule-builder` (the Schedule
 Builder for a school that lacks it, ending in a go/no-go and then a `/plan` handoff) and
 `ingest-source-material` (everything else).
 Six stand alone: `add-school-news`, `admissions-episode`, `learning-support-episode`,
@@ -88,7 +92,7 @@ choice, the design and the `/plan` to the user).
 
 **Assess a candidate school, then hand off to `/plan`.**
 
-`.claude/skills/add-school/SKILL.md` + `full-run.md` · added 2026-08-15 · updated 2026-12-30 (the Start Here wizard facts now include a row of subjects per division in `src/data/courseSubjects.ts`, plan `wizardtuning`); 2026-12-29 (the brief carries the Start Here wizard facts every new school owes: area, grade span, size, tuition markers and a STEM record, plan `startherewizard`); 2026-12-27 (lessons from the SouthLake Christian run, the first done end to end: the report opens with the word GO or NO-GO and what could flip it; it looks for a Welcome Video itself, a video file on the school's own site included; the video, the news link and the full-run offer are asked together; `full-run.md` holds the terms, order and traps of a full run; the dead 2026 rankings path is fixed, and `check:addschool` now sees paths with spaces; each area is researched with its own skill where one exists, `/admissions-refresh` and `/summer-refresh` build modes and `/athlete-commits` included, and a skill that can build a section can no longer be exempted as a refresh) (`npm run check:addschool`, in the build, now fails when a research area, skill, data module or quoted figure moves without this skill or `DATA-SCHEMA.md`; caught up with every section shipped since the fall: the sweep now covers School at a Glance, Global Exposure, Learning Support and, for a faith-based school, Faith & Spiritual Life; a new step 5c lists the sections their own skills add after the school ships; the brief carries the school's NEW flag; hand-typed denominators, the old five-script translation list and the notes on `check:live` and `check:seo` are corrected; previously updated 2026-12-14) (every new school also gets School at a Glance, built 2026-12-14 with Charlotte Country Day first, researched with `/school-at-a-glance`'s method; previously updated 2026-12-08) (every new high school, and a K–8 school that holds Admissions, owes its nineteen Admissions Compare cells in the brief, from its own pages, recorded in `source-material/admissions/_compare/` when it has no Admissions area; `check:admrows` fails the build until they exist; the rows are out of the floor; Admissions is the fifth `COMPARE_K8_TOPICS`; plan `admissionscompare`; 2026-12-06: a K–8 school is also a Compare column on Summer Programs, After School and Financial Aid & Tuition and owes those cells in the brief, never as gate criteria; a 9–12 school sets `hasLowerGrades: false`; plan `k8compare`; 2026-11-30: the eleven Faith & Spiritual Life Compare rows are out of the floor, and a K–8 faith school is a Compare column on that topic; plan `faithcompare`; earlier, 2026-11-25: brief carries the three Read Reviews links, says how each site is checked, and asks for each box's reviewer audience)
+`.claude/skills/add-school/SKILL.md` + `full-run.md` · added 2026-08-15 · updated 2027-01-02 (Course Offerings is now researched `/course-offerings`' way: the sweep row says a level that looks unpublished may sit in tiles or behind a flipbook, and step 5c's second table points to its *Build mode*); 2026-12-30 (the Start Here wizard facts now include a row of subjects per division in `src/data/courseSubjects.ts`, plan `wizardtuning`); 2026-12-29 (the brief carries the Start Here wizard facts every new school owes: area, grade span, size, tuition markers and a STEM record, plan `startherewizard`); 2026-12-27 (lessons from the SouthLake Christian run, the first done end to end: the report opens with the word GO or NO-GO and what could flip it; it looks for a Welcome Video itself, a video file on the school's own site included; the video, the news link and the full-run offer are asked together; `full-run.md` holds the terms, order and traps of a full run; the dead 2026 rankings path is fixed, and `check:addschool` now sees paths with spaces; each area is researched with its own skill where one exists, `/admissions-refresh` and `/summer-refresh` build modes and `/athlete-commits` included, and a skill that can build a section can no longer be exempted as a refresh) (`npm run check:addschool`, in the build, now fails when a research area, skill, data module or quoted figure moves without this skill or `DATA-SCHEMA.md`; caught up with every section shipped since the fall: the sweep now covers School at a Glance, Global Exposure, Learning Support and, for a faith-based school, Faith & Spiritual Life; a new step 5c lists the sections their own skills add after the school ships; the brief carries the school's NEW flag; hand-typed denominators, the old five-script translation list and the notes on `check:live` and `check:seo` are corrected; previously updated 2026-12-14) (every new school also gets School at a Glance, built 2026-12-14 with Charlotte Country Day first, researched with `/school-at-a-glance`'s method; previously updated 2026-12-08) (every new high school, and a K–8 school that holds Admissions, owes its nineteen Admissions Compare cells in the brief, from its own pages, recorded in `source-material/admissions/_compare/` when it has no Admissions area; `check:admrows` fails the build until they exist; the rows are out of the floor; Admissions is the fifth `COMPARE_K8_TOPICS`; plan `admissionscompare`; 2026-12-06: a K–8 school is also a Compare column on Summer Programs, After School and Financial Aid & Tuition and owes those cells in the brief, never as gate criteria; a 9–12 school sets `hasLowerGrades: false`; plan `k8compare`; 2026-11-30: the eleven Faith & Spiritual Life Compare rows are out of the floor, and a K–8 faith school is a Compare column on that topic; plan `faithcompare`; earlier, 2026-11-25: brief carries the three Read Reviews links, says how each site is checked, and asks for each box's reviewer audience)
 
 Answers one question before any work starts: **can this school actually be populated
 against the schema the app already has?** A school with a thin public footprint yields a
@@ -584,6 +588,75 @@ fact for the user, pick between a school's own disagreeing pages, use a third-pa
 listing or a Wayback copy as evidence, carry a fee basis or lunch rule forward from an old
 season, include the Schedule Builder or decide a GO without the user, remove Hickory Grove's 2023 archive without a newer season and the user's call, name
 a student, or deploy.
+
+---
+
+<a id="course-offerings"></a>
+
+## 📚 `course-offerings`
+
+**Build, extend or refresh one school's Course Offerings area (the Lower, Middle and Upper
+School course cards) from the school's own course lists, and hand the work to `/plan`.**
+
+`.claude/skills/course-offerings/SKILL.md` · added 2027-01-02 · supporting files:
+`sources.md` (where each school publishes each level's courses, how it is read and counted, and
+what went wrong last time; updated by every run) and `survey.mjs` (a read-only report that
+picks the mode and prints the go / no-go bar)
+
+The user asked for it on 2027-01-02, the first of the refresh skills on their Ideas List after
+Summer Programs. It distills the builds and refreshes done by hand: `covenantDayCourseOfferings`
+(#144), `hickory-grove-course-descriptions` (#145), `coursecensus` (#486), the Providence Day
+edition move in `consistency` and the Carmel edition move in `carmelrefresh`. No two schools
+publish their courses the same way, so the method per school is saved in `sources.md` rather
+than re-found each time.
+
+**Use it when** a school may have posted next year's catalog or changed its course pages:
+`/course-offerings <school>`, "refresh <school>'s course offerings", "has <school> posted next
+year's course catalog". Use it to add a level a school has no card for ("add the Lower School
+courses for <school>"). Run `/course-offerings --all` in February, May and September to see
+which schools have posted a new edition. `/add-school`'s plan follows its *Build mode* for a
+new school.
+
+| Step | What it does |
+|---|---|
+| **0** | Tells the developer to **turn on Claude in Chrome**. School pages need it; catalog PDFs mostly answer `curl`, and are never read with WebFetch. |
+| **1** | Asks which school; refuses one not in `schools.json`. Runs `survey.mjs` and **takes the mode from it**: build (no course data), add-level (a level the school teaches has no card) or refresh. |
+| **2** | Reads the school's `sources.md` entry, its block in `courseOfferings.ts`, its records, the three Compare cells and their counting comments, its `courseSubjects.ts` row and the `course-offerings` entry in `data_dependents.json`. |
+| **3** | The **page census**, then **which edition is posted** per level: the year on the cover, the file's SHA-256 against the record's (the same hash means no change), or the tile titles for an undated page. **A new edition stops and asks.** |
+| **4** | **Pulls each level by its channel**: text PDF, two-column PDF, flipbook with a PDF behind it, Issuu page images, a flipbook read on screen, click-to-open tiles, division pages or a profile table. Six checks before any "not published". |
+| **5** | **Census and diff.** Counts by course header with the school's own rule, then classes every row ADDED, DROPPED, RENAMED, MOVED, TAG, DESCRIPTION or STRUCTURE. Descriptions use the `coursecensus` verdicts. |
+| **6** | **Every surface**: the teaser, `guideYear`, source and link; the three Compare cells; `courseSubjects.ts`; the Arts claims and Compare's subject aliases; the STEM record; the Arts, College Support, Global Exposure and Faith cards that restate courses. |
+| **7** | Asks only when a **source** is gone (a level's page or guide with nothing in its place): keep year-tagged, or remove. A course a new edition drops is simply removed. |
+| **8** | Writes a Full Descriptions record for a new edition, or a dated re-verification entry, and updates the school's `sources.md` entry. |
+| **9** | Reports, then invokes `/plan` as `<short slug>courses`. With no differences, says so in one line and stops. |
+| **Add-level** | Researches the one level with all six checks, decides its grain, compares it with the thinnest card shipped at that level, and gives GO, GO-thin (the user decides) or NO-GO (a confirmed absence, recorded). On a GO the brief appends the division and adds a NEW flag. |
+| **B1–B8** | **Build mode**: the levels and the school's own grade bands, the sources, each level's grain, the count rule, re-verification, a go / no-go (at least one level with a named list), records and a build brief with the wiring list. |
+| **`--all`** | For every school: does each level's link still resolve, which edition is posted, and is a missing level now published. One shared record; names the schools due a full run. |
+
+> **⚠️ "Not published" has been wrong at five of fourteen schools.** Covenant Day, Charlotte
+> Latin, Carmel Christian, Hickory Grove and Trinity were each first recorded as publishing
+> less than they do, because the text sat in click-to-open tiles, behind a flipbook or on a
+> different page. The skill never inherits an old "not published": it re-tests it with tiles,
+> flipbooks, the right page, a listing of the domain's real addresses, the school profile and
+> a question to the user.
+
+> **🛑 A new edition is the user's call, every time.** Moving a school to next year's catalog
+> moves `guideYear`, the teaser, the Compare cells and every card that restates a course count.
+
+> **🔒 A new level goes at the end of `divisions`.** Locale overlays key on the array index, so
+> a division inserted at the front silently drops every shipped translation for that school.
+
+> **⚠️ Count by course header, with the school's own rule.** A one-code pattern counted 195 of
+> Charlotte Catholic's 199 entries. The rule for each school is in its Compare comment and in
+> `sources.md`; a refresh that recounts another way moves the cell for no reason.
+
+> **⚠️ The record's file name decides the card.** It must keep "Curriculum" or "Course
+> Selection" after "Course Offerings - ", or the ingest makes a stray card.
+
+**Deliberately cannot:** edit app code, run the ingest, move a school to a new edition or drop
+a level without asking, pick between a school's own disagreeing pages, use a third-party page
+or a Wayback copy as evidence of a course, invent a description, add a card title or field no
+school has, research a school the app does not cover, or deploy.
 
 ---
 
