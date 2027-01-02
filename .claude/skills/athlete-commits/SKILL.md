@@ -11,9 +11,12 @@ description: >
   Claude in Chrome extension first, because RealGM (every basketball graduate's college) and
   LaxNumbers (every lacrosse commit) block every scripted fetch. Reports new, changed and ruled-out
   athletes with the funnel and Compare deltas, saves the verified record to
-  source-material, and hands off to /plan. Use when the user types /athlete-commits, or asks
+  source-material, and hands off to /plan. `--seniors-only` checks just the current senior
+  class (the card's current-senior rows and the `seniors-committed` Compare row) and skips the
+  three past seasons. Use when the user types /athlete-commits, or asks
   to "find new college commits for <school>", "cross-reference <school>'s rosters",
-  "refresh <school>'s college pipeline", "are there athletes we're missing for <school>".
+  "refresh <school>'s college pipeline", "are there athletes we're missing for <school>",
+  "check this year's seniors at <school>", "have any <school> seniors committed".
   This skill writes ONLY source-material and the plan (via /plan), never app code.
 ---
 
@@ -36,6 +39,10 @@ equals the funnel's `pipelineCounts().all`, every window roster row at any level
 nest P4 ⊆ D1 ⊆ all. `check:consistency` R1b fails the build on any of the four that disagrees
 with the roster. So a refresh needs **data, not component changes**.
 
+Steps 0–7 describe the **full run**. `/athlete-commits <school> --seniors-only` checks the
+current senior class alone; what it changes in each step is under
+[Seniors-only mode](#seniors-only-mode). The hard constraints bind both modes.
+
 ## Hard constraints
 
 - **Only schools in the web app.** The slug must be in `src/data/schools.json`. This skill
@@ -51,11 +58,12 @@ with the roster. So a refresh needs **data, not component changes**.
   roster's "Last School" line. Three Cannon leads failed it — one spent his senior year at
   Overtime Elite, one left after his junior year, and a Dartmouth faceoff commit every
   lacrosse database files under Cannon is listed by Dartmouth with a Connecticut prep school
-  as his last school — and each would have inflated the count.
+  as his last school — and each would have inflated the count. A current senior has not
+  graduated yet, so a different test stands in for this one (*Seniors-only mode*).
 - **Verbal commitments are listed, never counted in the window.** A current senior with a
   public commitment goes on the roster (the Brooke Busby precedent) and stays out of the
-  funnel, the sport bars and the window rows (P4, D1, all levels) until they sign and the
-  window rolls. They **are** the value of the `seniors-committed` Compare row (plan `seniorsrow`),
+  funnel, the sport bars and the window rows (P4, D1, all levels) until the window rolls,
+  signed or not. They **are** the value of the `seniors-committed` Compare row (plan `seniorsrow`),
   which counts the current senior class at any level, verbal or signed.
 - **Counted means listed** (user, 2026-11-22, plan `allcommits`). Every commitment a funnel
   total counts is a roster row with a name, at every school, so a parent can count the names.
@@ -98,17 +106,17 @@ select:mcp__claude-in-chrome__tabs_context_mcp,mcp__claude-in-chrome__navigate,m
 ```
 
 Call `tabs_context_mcp` with `createIfEmpty: true`, work in that tab, and close it at the
-end. If the extension is not connected, stop and say so rather than skipping RealGM — a pass
-without it will report basketball as "nothing found" when the answer was one page away.
-On3's and SwimCloud's domains are **not permitted** in the extension (and both are
+end. If the extension is not connected on a **full run**, stop and say so rather than skipping
+RealGM — a pass without it will report basketball as "nothing found" when the answer was one
+page away. On3's and SwimCloud's domains are **not permitted** in the extension (and both are
 Cloudflare-blocked to curl); their data reaches you only through search snippets, so do not
 spend a turn on either.
 
-**Chrome is required for a graduate refresh and optional for the current-senior pass.**
-Current seniors have no college roster yet, so their evidence lives in commitment trackers
-and club lists that answer curl; on the eleven-school seniors sweep of 2026-11-08 the
-browser contributed two RealGM nulls and the final page check, nothing more. Say which pass
-you are running, and do not stall a seniors pass on a disconnected extension.
+**Ask for Chrome in both modes. The full run requires it; `--seniors-only` can go on without
+it if the user says so.** Current seniors have no college roster yet, so much of their evidence
+is in commitment trackers and club lists that answer curl. But many of the schools' own sites
+refuse scripted fetches, and those hold the signing-day posts; LaxNumbers needs Chrome too.
+List each source a run without Chrome could not open as **unchecked**, never as "none found".
 
 ## Step 1 — Which school
 
@@ -120,10 +128,15 @@ and **stop** on either of these:
 - `hasHighSchool: false` in `brands.ts` (Charlotte Prep, Trinity Episcopal) — a K-8 school
   has no College Pipeline card and no Compare rows.
 
-If the school's `src/data/sportsPrograms/<slug>.ts` has **no `pipeline` card** (Gaston Day
-today), say so: the sweep can still run, but a card the school never had is a **new card**
-under the UX-design gate, and the handoff must say the user's approval is needed before
-`/implement`. A school with a card needs no approval — every change fills existing fields.
+**Mode.** `--seniors-only`, before or after the school, runs the steps as
+[Seniors-only mode](#seniors-only-mode) changes them. Asking for it in plain words ("check
+this year's seniors at Cannon") is the same as typing the flag. Anything else is the full run:
+never assume the flag. Say which mode is running before you research.
+
+If the school's `src/data/sportsPrograms/<slug>.ts` has **no `pipeline` card**, say so:
+the sweep can still run, but a card the school never had is a **new card** under the UX-design
+gate, and the handoff must say the user's approval is needed before `/implement`. A school with
+a card needs no approval — every change fills existing fields.
 
 Read before researching, and write down what the card holds today: `roster[]` (names,
 classes, levels), `funnel[]` counts, `sportBars[]`, the four Compare values
@@ -142,7 +155,9 @@ is time to roll the window by one**, and that the roll is its own plan, not part
 school's refresh: rename the three window keys (`…-2426` → `…-2527`) and their labels and notes, recount
 every school from the retained `College Commitments Class of <year>.md` files (promoting
 that class's confirmed rows into each school's window file), move the `seniors-committed`
-row and the roster's verbal block to the new senior class, and update the floor paragraph in
+row and the roster's verbal block to the new senior class, change the class year that the code
+leaves out of the counts (`CURRENT_SENIOR_CLASS` in `src/lib/pipeline.ts`, and the same
+`"'27"` typed in rule R2 of `scripts/check_consistency.mjs`), and update the floor paragraph in
 `CLAUDE.md`. Never roll the window inside one school's refresh — the rows are comparable
 only if every school rolls together. (Set 2026-11-08 with the user; Cannon's 2027 verbals
 are the first class waiting on it.)
@@ -226,7 +241,7 @@ graduate refresh, and the eleven-school sweep of 2026-11-08 (plan `seniorsrow`) 
   read `'0'` for five of eleven schools whose posts were simply not up yet. Run the pass after
   each wave; a value taken earlier is provisional and the file must say so.
 - **Run it roster-wide first.** The strongest sources list every school at once, so read each
-  once and grep all eleven names: the NC Football News class tracker, 247Sports' NC class
+  once and grep every school you are covering: the NC Football News class tracker, 247Sports' NC class
   rankings pages (football and basketball), Team 91 Charlotte's "The Scoop — The
   Commitments" and Ultimate Lacrosse Charlotte's and Team 91 Carolina's commitment pages,
   Prep Baseball Report's NC class rankings, PrepVolleyball's class watchlist, and the
@@ -241,7 +256,7 @@ graduate refresh, and the eleven-school sweep of 2026-11-08 (plan `seniorsrow`) 
   (Gaston Day's Stanford swimmer). Prep Baseball Report and Perfect Game are independent of
   each other. A self-reported profile (SportsRecruits, a TopDrawerSoccer team page) is a
   lead; TopDrawerSoccer's editorial recruiting roundups are a source.
-- **Write the per-class file for every school, including the zeros**, and carry the leads
+- **Write the per-class file for every school you are covering, including the zeros**, and carry the leads
   in it so the next wave's pass starts from them (Step 6).
 
 **A user-submitted database alone is a lead, not a row.** LaxNumbers listed three Cannon
@@ -347,9 +362,9 @@ Write, uningested (`/implement` runs the ingest on a branch):
 
 Invoke `/plan` with the name `<slug>commits` and a brief that mirrors
 `.claude/plans/cannoncommits.md`: the per-athlete verification table, the exact roster
-rows in the card's conventions (the card sorts the roster newest class first, so the
-current seniors' verbals lead, then P4 → D1 → D2 → D3 → NAIA → JUCO → Other within a class
-(plan `allcommits`); keep the data in that order too; roster `cls` is an apostrophe plus two digits (`"'26"`), matching
+rows in the card's conventions (in `roster[]` the graduates come first, P4 → D1 → D2 → D3 →
+NAIA → JUCO → Other within a class (plan `allcommits`), and the current seniors are the last
+block; the card does the sorting, newest class first; roster `cls` is an apostrophe plus two digits (`"'26"`), matching
 Providence Day, and `tsc -b` rejects any other form), the funnel counts and widths, the sport bars, the five prose fields to
 rewrite (`headline`, `subhead`, `funnelNote`, `realityCheck`, `rosterNote` — never say what
 was searched or could not be found; say what the school does or does not publish), the
@@ -362,7 +377,88 @@ existing identifier units; roster indexes shift, so the splice matches by stamp,
 path). Two-phase, as every card change with prose is. Say whether the UX gate applies (no
 `pipeline` card today → yes), and repeat the window check's result so the plan records it.
 
-### Wording for row notes and cell tips
+## Seniors-only mode
+
+`/athlete-commits <school> --seniors-only` refreshes one school's current senior class: the
+last block of rows on its College Pipeline card and its *Current seniors committed* Compare
+cell. It pulls no past season and re-checks no graduate. Run it after each signing wave
+(mid-November, early February, late April). It still covers **one school per run**: the
+statewide lists name every school at once, so the report may mention another school's hit, but
+only the school asked for is recorded and planned.
+
+| Step | With `--seniors-only` |
+|---|---|
+| **0** | Ask for Chrome; may continue without it. |
+| **1** | Same school checks. Read only the `College Commitments Class of <year>.md` file (its *Leads* are where this run starts), the card's current-senior rows, `rosterNote` and the `seniors-committed` cell. Run the window check and the **class guard** below. |
+| **2** | **The current season only**, every varsity sport: the school's own team pages, then MaxPreps' current-season roster. Pull no past season. |
+| **3** | Re-check every listed row and every lead first. Then run *The current-senior pass* for this one school: the statewide lists (the HighSchoolOT trackers included), then each sport's commitment sources in the Step 3 table for the current class (LaxNumbers, SwimSwam, PrepVolleyball and the rest), then the school's own signing posts. Skip that table's college-roster checks and the RealGM graduate list. |
+| **4** | Same vocabulary. |
+| **5** | Report new, changed (verbal → signed, switched college), removed, leads, none found and unchecked, then `seniors-committed` before → after. No funnel or window deltas: they cannot move. |
+| **6** | Write or extend only the `College Commitments Class of <year>.md` file, with a dated sweep entry. Do not rebuild the 2024–2026 file, the roster cross-reference or the dossier note. |
+| **7** | `/plan` as `<slug>seniors`, with the brief at the end of this section. If that name is taken, add the month (`<slug>seniorsapr`). |
+
+**Class guard.** Work out the current senior class with Step 1's formula and compare it with
+`CURRENT_SENIOR_CLASS` in `src/lib/pipeline.ts`. That constant is the only class the card keeps
+out of its counts.
+
+- **The code's class is earlier** (from 1 July, until the window rolls): a row for the new class
+  would count as a graduate everywhere. Save the record, tell the user the window roll comes
+  first, and hand off no card or Compare change. The record still lands through a record-only
+  plan.
+- **The code's class is later** (June, after the window has rolled): the class that just
+  graduated is already in the counts, and the next one is not in its senior year yet. Say so and
+  stop; run again from 1 July.
+- **They match, but it is June:** the class has graduated. Say the roll is due.
+
+**What replaces the graduate test.** The athlete is on the school's current roster as a senior.
+A junior is left out. An athlete who has left the school comes off the card. A team whose
+season has not started may have no roster yet: confirm the class year from the school's own
+post or another source that prints it, and say in the record which one. If nothing does, the
+athlete is a lead.
+
+**A changed mind.** A seniors run can lower the count as well as raise it. If an athlete
+decommits or switches college, change or remove the row and let the count follow. Keep the old
+entry in the class file, with the date and the source.
+
+**Signed is still uncounted.** A signed senior stays in the current-senior block until the
+window rolls, because the code leaves the class out, not the signature. The `rosterNote` on
+several cards says the rows are "verbal commitments" that are not counted "until those athletes
+sign", which goes wrong the day one of them signs. If any listed athlete has signed, rewrite
+that sentence to say the rows are public commitments, not counted until the class graduates.
+The code comment above those rows ("not yet signed") changes with it.
+
+**Graduates found by accident are leads, not work.** Name them in the report, suggest a full
+run, and leave the window rows alone.
+
+**A run that finds nothing still leaves a record.** Write the dated sweep entry and hand over a
+one-phase, record-only plan: the file is tracked and ingested, so it lands through a PR.
+
+**The brief to `/plan`** carries:
+
+- the per-athlete verification table;
+- the exact rows, added at the end of `roster[]` so no other row's translation path moves, and
+  any row removed;
+- the `sources[]` additions;
+- the `seniors-committed` value and its trailing comment;
+- **every sentence on the school's page that counts or names its current seniors.** Grep the
+  school's `src/data` modules for the athletes, "current senior" and the class year. Cannon's
+  `subhead` counts its six and names their colleges, and another of its Sports cards names one of
+  them. A school's first current-senior row needs a `rosterNote` sentence, and its last one
+  leaving takes that sentence away;
+- the ingest step;
+- the window check's result and the class guard's.
+
+It states that the funnel, the bars, `headline`, `funnelNote`, `realityCheck` and the three
+window cells do not change, unless one of them restates the seniors.
+
+**Phases.** Two-phase when a sentence or a sport label new to the app changes. Otherwise one
+phase, but **a changed row or cell is never English-only work**: each row's `sport` and each
+Compare value is looked up by its position in the nine overlays. The plan splices and rebuilds
+`sports` and `metric-values` for every locale (`i18n_splice_work.mjs`, then `i18n:build`), or the
+new row's sport shows in English everywhere. A splice that adds untranslated units means
+the plan is two-phase after all.
+
+## Wording for row notes and cell tips
 
 Never write "documented minimum" (the plain-language hook flags it). Say what the school
 publishes, then "so the real count may be higher", or end "The real count may be higher." when
