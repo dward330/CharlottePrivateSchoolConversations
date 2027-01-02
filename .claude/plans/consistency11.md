@@ -281,7 +281,12 @@ None.
 
 **Pass 4** (commit `033a286d`): 1 found, 1 confirmed, 0 rejected, 1 fixed, 0 declined.
 
-- R1 (minor, record only, picked): two golf limits (fall 2021 and spring 2022) were looser than the method the record describes; both are zero. **Fixed, not re-reviewed** (pass 4 is the last).
+- R1 (minor, record only, picked): two golf limits (fall 2021 and spring 2022) were looser than the method the record describes; both are zero. Fixed, and re-reviewed in pass 5.
+
+**Pass 5** (commit `897f0381`, run after the merge because the user asked for the pass 4 fix to be re-reviewed, past the usual cap of four): 2 found, 2 confirmed, 0 rejected, 2 fixed, 0 declined. The pass 4 fix holds.
+
+- R1 (minor, record only, picked): the record left spring 2025 boys golf open as a possible runner-up year. The Cup points rule it out too, so boys golf has no runner-up season. Fixed.
+- R2 (minor, record only, picked): the two boys golf results pages the record relies on (2021 and 2026) were not in its source list. Added.
 
 Open: none.
 
