@@ -175,7 +175,7 @@
       <dl>
         <dt>Run it when</dt><dd>After a batch of refreshes or ingests, after a consistency plan ships, or before a big publish. A repeat run first checks the last round's findings for regressions.</dd>
         <dt>It produces</dt><dd>A diagnosed worklist under <code>.claude/plans/&lt;name&gt;-data/</code> and a <code>/plan</code> handoff. Each round ends with a review and a rescan; rounds repeat until a rescan is clean or you hold off.</dd>
-        <dt>It never</dt><dd>Edits app code, or reports wording or translation preferences. This is the app against itself; <code>/site-recheck</code> is the app against the school's site. The build gate <code>check:consistency</code> (rules R1–R16) catches the shapes earlier rounds found; this scan reads the pages for the rest, and its findings become new rules.</dd>
+        <dt>It never</dt><dd>Edits app code, or reports wording or translation preferences. This is the app against itself; <code>/site-recheck</code> is the app against the school's site. The build gate <code>check:consistency</code> (rules R1–R17; the newest checks that a sport with a title, or two runner-up seasons, is on the Wells Fargo Cup list) catches the shapes earlier rounds found; this scan reads the pages for the rest, and its findings become new rules.</dd>
       </dl>
     </div>
     <div class="skill">

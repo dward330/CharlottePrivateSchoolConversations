@@ -1719,6 +1719,13 @@ Latin's team championships link serves an HTML wrapper; the PDF itself is on the
 
 Seen 2027-01-01 (plan `cuprefresh`): the NCISAA moved its 2025–26 table to its own page, `past-champions-2025-2026/`, and `current-champions/` now shows the unfinished 2026–27 season. The source link below is updated, and every 2025–26 row on the moved page still matches the ledger.
 
+### Re-verification 2027-01-02 (plan `consistency11`, implement)
+
+**The 2022 wrestling finish is now confirmed: tied for second.** The NCISAA's archive page prints the team results: Providence Day 233, then Charlotte Latin and Metrolina Christian both 2nd at 172. Latin's own title matrix shows no title that season, which agrees. A tie for second counts as a runner-up finish here, as it does for Charlotte Christian's boys track in 2026. The 2022 girls cross country title is confirmed by the meet's results too.
+
+- 2022 wrestling team results: https://archives.ncisaa.org/index.php?sport=14&years=2021-2022
+- 2022 girls cross country results: https://nc.milesplit.com/meets/503458-ncisaa-state-xc-championships-2022/results/861203/raw
+
 Sources:
 
 - 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
@@ -1777,12 +1784,12 @@ Every title or runner-up year here is confirmed by the source named beside it. "
 | Sport | Gender | Term | State titles | Runner-up | Evidence |
 |---|---|---|---|---|---|
 | Golf | Boys | Spring | 2023, 2024, 2025, 2026 | 2022 | 2022 school recap; 2023 matrix and Observer; 2024 school news; 2025 matrix; 2026 HighSchoolOT |
-| Wrestling | Boys | Winter | 2021, 2023, 2024, 2026 | 2025 | 2021 Observer and matrix; 2023 NCISAA team scores; 2024 Observer and matrix; 2025 HighSchoolOT; 2026 Latin |
+| Wrestling | Boys | Winter | 2021, 2023, 2024, 2026 | 2022, 2025 | 2021 Observer and matrix; 2022 NCISAA archive team results, tied for second with Metrolina Christian at 172 behind Providence Day's 233; 2023 NCISAA team scores; 2024 Observer and matrix; 2025 HighSchoolOT; 2026 Latin |
 | Lacrosse | Girls | Spring | 2021, 2022, 2023, 2024 | 2026 | Bracket for all five; 2021 also Observer; all four titles in the matrix |
 | Swimming | Boys | Winter | 2021, 2022, 2023, 2024 | 2025 | NCISAA Division I team scores, each year: 446–308, 418.5–344, 393.5–326, 462–266; 2025 lost 339–336 to Ravenscroft |
 | Soccer | Girls | Spring | 2023 | 2021, 2022, 2024, 2025 | Bracket for all five; each loss was to Providence Day; 2023 also in the matrix |
 | Tennis | Girls | Fall | 2020, 2021 | 2022 | Bracket for all three; the 2020–21 final was Oct. 31, 2020; both titles in the matrix |
-| Cross Country | Girls | Fall | 2020, 2022 | 2024 | 2020 official timing, 66 points; 2022 matrix (season 2022–23); 2024 official timing, 86 to Country Day's 79 |
+| Cross Country | Girls | Fall | 2020, 2022 | 2024 | 2020 official timing, 66 points; 2022 matrix (season 2022–23) and results on MileSplit, 70 points to Country Day's 92; 2024 official timing, 86 to Country Day's 79 |
 | Golf | Girls | Fall | 2025 | — | NCISAA team results: 476, tiebreak over Providence Day; matrix |
 | Tennis | Boys | Spring | — | 2025, 2026 | Bracket for both |
 
@@ -1790,7 +1797,7 @@ Every title or runner-up year here is confirmed by the source named beside it. "
 
 Confirmed but left off, one runner-up year each: girls swimming 2022 (NCISAA results), volleyball 2025, field hockey 2025 and softball 2025 (brackets).
 
-Left off as unconfirmed: boys swimming runner-up 2026, and any 2022 wrestling finish (Latin's matrix shows no 2021–22 title, which is why its ten-year streak ends in 2021).
+Left off as unconfirmed: boys swimming runner-up 2026.
 
 ## Wells Fargo Cup state-title context
 
@@ -1954,6 +1961,7 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://archives.ncisaa.org/
 - https://archives.ncisaa.org/index.php?sport=11&currentyear=1:
 - https://archives.ncisaa.org/index.php?sport=12&currentyear=1:
+- https://archives.ncisaa.org/index.php?sport=14&years=2021-2022
 - https://archives.ncisaa.org/index.php?sport=15&years=2025-2026
 - https://archives.ncisaa.org/index.php?sport=21&years=2023-2024
 - https://archives.ncisaa.org/index.php?sport=21&years=2024-2025
@@ -2021,6 +2029,7 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://laxnumbers.com/team_info.php?y=2026&t=12771&s=2
 - https://maxfh.longstreth.com/college-commitments/?view=grid&class=2027&state=NC
 - https://navysports.com/sports/mens-basketball/roster/2024-25
+- https://nc.milesplit.com/meets/503458-ncisaa-state-xc-championships-2022/results/861203/raw
 - https://nc.milesplit.com/teams/7274/roster
 - https://ncfootballnews.com/ncisaa-football-state-champions-2000-to-2024/
 - https://news.yahoo.com/charlotte-latin-uses-depth-win-042321778.html

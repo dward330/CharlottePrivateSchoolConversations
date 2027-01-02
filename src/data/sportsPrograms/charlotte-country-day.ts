@@ -79,7 +79,7 @@ export const charlotteCountryDay: SportsProgram = {
       },
     ],
     footnote:
-      'Middle School splits several sports into Green and White squads. The school’s figure of 72 teams in 26 sports counts boys’ and girls’ programs separately. Its team directory shows roughly 65, because the two count teams in different ways. Country Day runs two campuses: Cannon (Upper/Lower School and main athletics) and Bissell (Middle School).',
+      'Middle School splits several sports into Green and White squads. The school’s figure of 72 teams in 26 sports counts boys’ and girls’ programs separately. Its team directory shows roughly 65, because the two count teams in different ways. Country Day’s teams are based on two campuses: Cannon (Upper/Lower School and main athletics) and Bissell (Middle School).',
     sources: [
       { label: 'charlottecountryday.org — Athletics', url: ATHLETICS },
       {
@@ -96,7 +96,7 @@ export const charlotteCountryDay: SportsProgram = {
       { sport: 'trackField', gender: 'girls', season: 'spring', titleYears: [2023, 2024, 2025], runnerUpYears: [2021, 2022] },
       { sport: 'fieldHockey', gender: 'girls', season: 'fall', titleYears: [2021, 2023, 2025], runnerUpYears: [2020, 2024] },
       { sport: 'swimming', gender: 'girls', season: 'winter', titleYears: [2024, 2025], runnerUpYears: [2021, 2023, 2026] },
-      { sport: 'crossCountry', gender: 'girls', season: 'fall', titleYears: [2021, 2024], runnerUpYears: [2020, 2023] },
+      { sport: 'crossCountry', gender: 'girls', season: 'fall', titleYears: [2021, 2024], runnerUpYears: [2020, 2022, 2023] },
       { sport: 'tennis', gender: 'boys', season: 'spring', titleYears: [2021], runnerUpYears: [2022] },
       { sport: 'golf', gender: 'boys', season: 'spring', titleYears: [2022] },
       { sport: 'lacrosse', gender: 'girls', season: 'spring', titleYears: [], runnerUpYears: [2021, 2022, 2024, 2025] },
@@ -112,6 +112,7 @@ export const charlotteCountryDay: SportsProgram = {
       { label: 'NCISAA sport list', url: 'https://www.ncisaa.org/sports/' },
       { label: 'NCISAA playoff results archive', url: 'https://archives.ncisaa.org/' },
       { label: 'Charlotte Country Day state championships', url: AWARDS },
+      { label: 'MileSplit — 2022 girls cross country results', url: 'https://nc.milesplit.com/meets/503458-ncisaa-state-xc-championships-2022/results/861203/raw' },
       { label: 'High School OT — 2026 girls swimming', url: 'https://www.highschoolot.com/story/ncisaa-d1-girls-swimming-and-diving-2026-championship/22319386/' },
       { label: 'Charlotte Latin — 2022 boys golf team scores', url: 'https://www.charlottelatin.org/about/school-news/news-details/~board/news/post/sayman-dannemann-earn-individual-honors-golf-team-second-at-championships' },
     ],
@@ -569,8 +570,8 @@ export const charlotteCountryDay: SportsProgram = {
         text: "Two on-campus sports-medicine facilities, anchored by the O'Leary Sports Medicine Center, which the school compares to top college centers",
       },
       {
-        label: 'S&C staff',
-        text: '2 full-time coaches with dedicated centers in both Harris Performance Gym and Bruton Smith; 6 performance and sports-medicine specialists overall',
+        label: 'Sports performance',
+        text: 'A Director of Sports Performance, with dedicated centers in both Harris Performance Gym and Bruton Smith. The school counts 6 performance and sports-medicine specialists in all.',
       },
     ],
     careNote:
@@ -580,6 +581,11 @@ export const charlotteCountryDay: SportsProgram = {
         label: 'charlottecountryday.org — Sports Medicine',
         url: 'https://www.charlottecountryday.org/cd-experience/athletics/sports-medicine',
       },
+      {
+        label: 'charlottecountryday.org — Sports Performance',
+        url: 'https://www.charlottecountryday.org/cd-experience/athletics/sports-performance',
+      },
+      { label: 'charlottecountryday.org — Athletics', url: ATHLETICS },
       { label: 'Little — Country Day athletics project', url: 'https://www.littleonline.com/work/project/charlotte-country-day-school/' },
       { label: 'OrthoCarolina — sports affiliates', url: 'https://www.orthocarolina.com/listings/sports-affiliates' },
       {

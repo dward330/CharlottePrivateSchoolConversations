@@ -88,7 +88,7 @@ https://www.highschoolot.com/story/the-2025-26-ncisaa-team-state-champions-in-ev
 | Football | STATE 12–1 | RUNNER-UP 9–3 | STATE 13–0 | 4 titles in 5 years; first undefeated season |
 | Girls Soccer | STATE 24–1–1 | STATE (record UNCONFIRMED) | STATE 18–4–1 | Three-peat — strongest program |
 | Girls Lacrosse | — | STATE 20–1 | STATE 13–8 | First-ever title in '25, then repeated |
-| Girls Swimming | — | — | STATE (meet-scored, 420 pts) | Won by 88 over Country Day |
+| Girls Swimming | — | — | STATE (meet-scored, 420 pts) | 420–328 over Country Day (92; the article's text says 88) |
 | Boys Basketball | RUNNER-UP 25–9 | SEMIFINAL 24–7 | RUNNER-UP 23–7 | Elite but title-less in window |
 | Girls Basketball | UNCONFIRMED | UNCONFIRMED | RUNNER-UP | Lost '26 final to Cannon (Cannon's 3rd straight) |
 
@@ -612,3 +612,17 @@ season), and by the user's ruling MaxPreps wins. The card's
 (25–9 + 27–5 + 23–7; 75 ÷ 96 = .781) and sits above Girls Lacrosse, and the MaxPreps history page
 above is in the Winning Record sources. The matrix and bar tables earlier in this record keep
 their dated text (24–7, 72–23 .758); they are superseded by this entry.
+
+### Re-verification 2027-01-02 (plan consistency11, self-scan)
+
+Girls basketball finals re-opened in the NCISAA archive, 4A bracket:
+
+- https://archives.ncisaa.org/index.php?sport=23&years=2023-2024 : champion "#1 Cannon School (23-7)",
+  62-51 in the final; the other finalist is "#2 Providence Day School (21-9)".
+- https://archives.ncisaa.org/index.php?sport=23&years=2025-2026 : champion "#1 Cannon School (25-6)";
+  the other finalist is "#2 Providence Day School (24-5)".
+- Two runner-up years (2024, 2026) and no title in the window. That meets the Cup card's list rule (one title,
+  or two runner-up years), and the Cup Standings record's point-source table does not have the row.
+- The window's other four brackets (years=2020-2021, 2021-2022, 2022-2023, 2024-2025) were read the same day.
+  Providence Day reached no other final: it lost a 2021 semifinal to Cannon, and lost before the final in
+  2022, 2023 and 2025.

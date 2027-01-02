@@ -1775,7 +1775,7 @@ https://www.highschoolot.com/story/the-2025-26-ncisaa-team-state-champions-in-ev
 | Football | STATE 12–1 | RUNNER-UP 9–3 | STATE 13–0 | 4 titles in 5 years; first undefeated season |
 | Girls Soccer | STATE 24–1–1 | STATE (record UNCONFIRMED) | STATE 18–4–1 | Three-peat — strongest program |
 | Girls Lacrosse | — | STATE 20–1 | STATE 13–8 | First-ever title in '25, then repeated |
-| Girls Swimming | — | — | STATE (meet-scored, 420 pts) | Won by 88 over Country Day |
+| Girls Swimming | — | — | STATE (meet-scored, 420 pts) | 420–328 over Country Day (92; the article's text says 88) |
 | Boys Basketball | RUNNER-UP 25–9 | SEMIFINAL 24–7 | RUNNER-UP 23–7 | Elite but title-less in window |
 | Girls Basketball | UNCONFIRMED | UNCONFIRMED | RUNNER-UP | Lost '26 final to Cannon (Cannon's 3rd straight) |
 
@@ -2300,6 +2300,20 @@ season), and by the user's ruling MaxPreps wins. The card's
 above is in the Winning Record sources. The matrix and bar tables earlier in this record keep
 their dated text (24–7, 72–23 .758); they are superseded by this entry.
 
+### Re-verification 2027-01-02 (plan consistency11, self-scan)
+
+Girls basketball finals re-opened in the NCISAA archive, 4A bracket:
+
+- https://archives.ncisaa.org/index.php?sport=23&years=2023-2024 : champion "#1 Cannon School (23-7)",
+ 62-51 in the final; the other finalist is "#2 Providence Day School (21-9)".
+- https://archives.ncisaa.org/index.php?sport=23&years=2025-2026 : champion "#1 Cannon School (25-6)";
+ the other finalist is "#2 Providence Day School (24-5)".
+- Two runner-up years (2024, 2026) and no title in the window. That meets the Cup card's list rule (one title,
+ or two runner-up years), and the Cup Standings record's point-source table does not have the row.
+- The window's other four brackets (years=2020-2021, 2021-2022, 2022-2023, 2024-2025) were read the same day.
+ Providence Day reached no other final: it lost a 2021 semifinal to Cannon, and lost before the final in
+ 2022, 2023 and 2025.
+
 
 ---
 
@@ -2594,6 +2608,45 @@ Published oddities are copied as published: in 2022–23 4A Carmel Christian is 
 
 Seen 2027-01-01 (plan `cuprefresh`): the NCISAA moved its 2025–26 table to its own page, `past-champions-2025-2026/`, and `current-champions/` now shows the unfinished 2026–27 season. The source link below is updated, and every 2025–26 row on the moved page still matches the ledger.
 
+### Re-verification 2027-01-02 (plan `consistency11`, implement)
+
+The point-source list was six sports long because it was first taken from the Winning Record card, which covers three seasons and only some sports. It is now read the way the other 4A records were: every NCISAA sport Providence Day plays, every season from 2020–21 to 2025–26. That adds ten sports and, for three sports already listed, more years.
+
+**A line this file used to carry was wrong.** It said track and cross country were not listed because no retrieved source supported them. Official timing and the NCISAA's own results do: two boys cross country titles, one girls cross country title, three boys track titles and two girls track titles.
+
+The claim above that the girls soccer titles are "2024-2026, not 2022-2024" was about the Gemini report's three-year run. The NCISAA brackets also show titles in 2021 and 2022, with a lost final in 2023.
+
+**HighSchoolOT's 2024 girls golf story disagrees with itself on the margin, not on the finish.** Its text says Durham Academy won by four strokes, and its table prints 461 to Providence Day's 474. Both put Providence Day second, which is all the card uses, so no margin is printed. Its 2026 girls swimming story does the same: the text says "88 points clear" above a table reading 420 to 328, which is 92. The Winning Record card used to print the 88 and now prints only the two scores.
+
+**What was not read, and why it cannot change the list.** `ncisaa.shotstat.com`, which hosts the NCISAA's golf scoreboards, does not resolve from this environment, so girls golf places for 2021–2023 and boys golf places for 2022–2025 were not read. The published Cup points settle them. A runner-up scores 45, or 42.5 when two schools tie for second. The finishes confirmed above, with the lost quarterfinals and semifinals in the brackets, leave less than that:
+
+- Girls golf: none in fall 2021, at most 20 points in fall 2022 and 25 in fall 2023. So 2024 and 2025 are its only runner-up years. Providence Day was outside the top eight in 2020.
+- Boys golf: none in spring 2022, 2023 or 2024. Providence Day was not on the 4A list in 2021 and was 10th in 2026. At most one runner-up season (2025) is possible, and one does not list a sport.
+
+Boys swimming 2026 was not read either, and one runner-up season would not list it. No runner-up's season record is typed: a bracket prints the record going into the final.
+
+Sources read, beyond those listed below:
+
+- NCISAA results archive: https://archives.ncisaa.org/ (per sport: `index.php?sport=<id>&years=<yyyy-yyyy>`; ids: baseball 1, cross country 2, boys golf 7, boys soccer 8, field hockey 9, girls tennis 11, volleyball 12, boys basketball 13, wrestling 14, swimming 15, boys tennis 16, girls soccer 17, boys lacrosse 18, girls lacrosse 19, girls golf 20, softball 21, track 22, girls basketball 23, football 31)
+- 2020 cross country: http://results.tfmeetpro.com/Mitchell_Timing/NCISAA_XC_Championships_2020/
+- 2021 cross country: http://results.tfmeetpro.com/Mitchell_Timing/NCISAA_XC_Championships_2021/
+- 2022 cross country, 4A girls and boys: https://nc.milesplit.com/meets/503458-ncisaa-state-xc-championships-2022/results/861203/raw and https://nc.milesplit.com/meets/503458-ncisaa-state-xc-championships-2022/results/861204/raw
+- 2023 cross country: http://results.tfmeetpro.com/Mitchell_Timing/NCISAA_Cross_Country_Championships_2023/
+- 2024 cross country: http://results.tfmeetpro.com/Mitchell_Timing/NCISAA_XC_Championships_2024/
+- 2025 cross country, 4A boys and girls: https://nc.milesplit.com/meets/711485-ncisaa-state-xc-championships-2025/results/1235854/raw and https://nc.milesplit.com/meets/711485-ncisaa-state-xc-championships-2025/results/1235904/raw
+- 2021 track: https://admin.ncisaa.org/uploads/NCISAA%20D1%20Results.pdf
+- 2022 track: https://news.yahoo.com/ncisaa-saturday-rewind-weather-delays-210719781.html and https://www.christschool.org/article/track-claims-five-gold-medals-places-2nd-state-track-meet
+- 2023 track: https://nc.milesplit.com/meets/555797-ncisaa-division-i-state-championships-2023/results/938443/raw
+- 2024 track: https://sports.yahoo.com/super-saturday-seven-charlotte-area-011100010.html, https://www.christschool.org/article/track-ends-school-year-state-championship and https://www.highschoolot.com/story/charlotte-country-day-claims-ncisaa-d1-girls-track-field-championship/21454823/
+- 2025 track: https://admin.ncisaa.org/uploads/Docs/NCISAA%20D1%20Final%20Results.pdf
+- 2023 wrestling: https://admin.ncisaa.org/uploads/Docs/Wrestling%20Team%20scores-2023.pdf
+- 2024 wrestling: https://ca.news.yahoo.com/charlotte-latin-wins-ncisaa-high-050000023.html
+- 2025 wrestling: https://www.highschoolot.com/story/metrolina-christian-takes-ncisaa-wrestling-championship-by-one-point/21863211/
+- 2026 wrestling: https://www.highschoolot.com/story/ncisaa-2026-wrestling-championship-coverage-results-placers/22322289/
+- 2025 swimming: https://admin.ncisaa.org/uploads/SWIMMING/2025/division%201%20scores.pdf
+- 2024 girls golf: https://www.highschoolot.com/story/sophomore-jenna-kim-3-peats-ncisaa-di-girls-golf-title-as-does-durham-academy/21683327/
+- 2025 girls golf: https://admin.ncisaa.org/uploads/25-26%20Championship%20Logos/NCISAA%20Division%20I%20Girls%20Golf%20Team%20Results.pdf
+
 Sources:
 
 - 2020–21 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2020-2021/
@@ -2822,15 +2875,30 @@ NCHSAA, Spring: Baseball, Lacrosse, Men's Golf, Men's Tennis, Men's Volleyball, 
 
 ## Wells Fargo Cup point sources for Providence Day
 
-| Sport | Gender | State titles | Runner-up |
-|---|---|---|---|
-| Football (Division I) | Boys | 2021, 2022, 2023, 2025 | 2024 |
-| Soccer | Girls | 2024, 2025, 2026 | — |
-| Lacrosse | Girls | 2025, 2026 | — |
-| Swimming | Girls | 2026 | — |
-| Basketball | Boys | — | 2024, 2026 |
+The card lists a sport with one state title, or with two or more runner-up seasons, from 2020–21 to 2025–26. Years are the calendar year of the final.
 
-Track and cross country are not listed: the design calls them recurring point sources, but no retrieved source supports that for PD.
+| Sport | Gender | Term | State titles | Runner-up | Evidence |
+|---|---|---|---|---|---|
+| Soccer | Girls | Spring | 2021, 2022, 2024, 2025, 2026 | 2023 | Bracket for all six. 2021 beat Charlotte Latin 4–3; 2022 beat Latin 1–0 on penalty kicks; 2023 lost to Latin 2–1 |
+| Football (Division I) | Boys | Fall | 2021, 2022, 2023, 2025 | 2024 | Bracket; 2025 also WBTV |
+| Track & Field | Boys | Spring | 2021, 2022, 2023 | 2024 | 2021 official results, 151 to Christ School's 107; 2022 143.5 to Christ School's 119.5; 2023 results on MileSplit, 151 to Christ School's 102; 2024 lost to Christ School 124.5 to 112 |
+| Track & Field | Girls | Spring | 2021, 2022 | 2023, 2024, 2025 | 2021 official results, 202.5 to 118; 2022 164 to Charlotte Country Day's 134.5; then second to Country Day three times: 2023 160 to 90.5, 2024 138 to 125, 2025 107.5 to 107 |
+| Lacrosse | Girls | Spring | 2025, 2026 | 2023 | Bracket; 2023 lost to Latin 18–3 |
+| Field Hockey | Girls | Fall | 2020, 2022 | 2021 | Bracket: 2020 beat Country Day 2–0, 2022 beat Covenant Day 2–0, 2021 lost to Country Day 1–0 |
+| Cross Country | Boys | Fall | 2020, 2023 | — | Official timing: 2020 51 points to Cary Academy's 70; 2023 87 to Country Day's 90 (low score wins) |
+| Lacrosse | Boys | Spring | 2021 | 2023, 2024 | Bracket: 2021 beat Christ School 10–6; lost to Cannon 20–4 and 8–7 |
+| Wrestling | Boys | Winter | 2022 | 2021, 2023 | NCISAA archive team results: 2021 187 to Latin's 203; 2022 233 to 172 for Latin and Metrolina; 2023 2nd to Latin |
+| Swimming | Girls | Winter | 2026 | 2025 | 2026 HighSchoolOT; 2025 NCISAA team scores, 314 to Country Day's 385 |
+| Cross Country | Girls | Fall | 2023 | 2021 | Official timing: 2023 41 to Country Day's 83; 2021 49 to Country Day's 33 |
+| Tennis | Girls | Fall | — | 2020, 2023, 2024 | Bracket: lost to Latin 5–2, then Country Day 5–0 and 5–2 |
+| Tennis | Boys | Spring | — | 2023, 2024 | Bracket: lost to Cary Academy 5–3 and 5–4 |
+| Golf | Girls | Fall | — | 2024, 2025 | 2024 HighSchoolOT team standings, behind Durham Academy; 2025 NCISAA team results, tied with Latin at 476 and lost the tiebreak |
+| Basketball | Boys | Winter | — | 2024, 2026 | Bracket |
+| Basketball | Girls | Winter | — | 2024, 2026 | Bracket; both lost to Cannon |
+
+One runner-up season only, so not listed: baseball 2023 (lost the series to Wesleyan Christian).
+
+Other team finishes read, none in the top two: boys cross country 5th, 4th, 5th and 11th in 2021, 2022, 2024 and 2025; girls cross country 3rd, 4th, 8th and 5th in 2020, 2022, 2024 and 2025; boys track 3rd in 2025; girls track outside the top three in 2026; wrestling 3rd, 3rd and 5th in 2024–2026; girls swimming 3rd, 4th, 5th and 4th in 2021–2024; boys swimming 4th in 2021 and 2022. Volleyball, boys soccer and softball show no final.
 
 
 ---
@@ -2886,7 +2954,11 @@ Sources:
 
 ## Sources referenced across these documents
 
+- http://results.tfmeetpro.com/Mitchell_Timing/NCISAA_Cross_Country_Championships_2023/
 - http://results.tfmeetpro.com/Mitchell_Timing/NCISAA_Division_1_Track_and_Field_Championships/
+- http://results.tfmeetpro.com/Mitchell_Timing/NCISAA_XC_Championships_2020/
+- http://results.tfmeetpro.com/Mitchell_Timing/NCISAA_XC_Championships_2021/
+- http://results.tfmeetpro.com/Mitchell_Timing/NCISAA_XC_Championships_2024/
 - https://247sports.com/player/braxton-winston-iii-46129251/
 - https://247sports.com/player/brody-barnhardt-46111879/
 - https://247sports.com/player/cairo-skanes-46130820/
@@ -2910,13 +2982,20 @@ Sources:
 - https://247sports.com/season/<year>-football/recruitrankings/?InstitutionGroup=HighSchool&State=NC
 - https://247sports.com/season/<year>-womens-basketball/compositerecruitrankings/?InstitutionGroup=HighSchool&State=NC
 - https://247sports.com/season/<year>-womens-basketball/recruitrankings/?InstitutionGroup=HighSchool&State=NC
+- https://admin.ncisaa.org/uploads/25-26%20Championship%20Logos/NCISAA%20Division%20I%20Girls%20Golf%20Team%20Results.pdf
+- https://admin.ncisaa.org/uploads/Docs/NCISAA%20D1%20Final%20Results.pdf
+- https://admin.ncisaa.org/uploads/Docs/Wrestling%20Team%20scores-2023.pdf
+- https://admin.ncisaa.org/uploads/NCISAA%20D1%20Results.pdf
+- https://admin.ncisaa.org/uploads/SWIMMING/2025/division%201%20scores.pdf
 - https://appstatesports.com/sports/mens-track-and-field/roster/zach-makemson/10553
 - https://appstatesports.com/sports/womens-basketball/roster
+- https://archives.ncisaa.org/
 - https://archives.ncisaa.org/index.php?sport=11&currentyear=1:
 - https://archives.ncisaa.org/index.php?sport=16&years=2025-2026
 - https://archives.ncisaa.org/index.php?sport=18&years=2023-2024
 - https://archives.ncisaa.org/index.php?sport=18&years=2025-2026
 - https://archives.ncisaa.org/index.php?sport=23&years=2023-2024
+- https://archives.ncisaa.org/index.php?sport=23&years=2025-2026
 - https://archives.ncisaa.org/index.php?sport=31&currentyear=1
 - https://archives.ncisaa.org/index.php?sport=31&currentyear=1:
 - https://assets-rst7.rschooltoday.com/rst7files/uploads/sites/357/2026/03/27093444/CEW00807-2048x1365.jpg
@@ -2929,6 +3008,7 @@ Sources:
 - https://blog.rallyfuel.com/north-carolina-nil-laws/
 - https://bluehens.com/news/2026/3/13/conference-usa-announces-2026-football-schedule
 - https://brownbears.com/sports/womens-track-and-field/roster/2024-25
+- https://ca.news.yahoo.com/charlotte-latin-wins-ncisaa-high-050000023.html
 - https://catamountsports.com/sports/womens-basketball/roster
 - https://clemsontigers.com/sports/football/roster/
 - https://cmsathleticzone.com/providence-highschool/athletic-training/
@@ -2963,11 +3043,17 @@ Sources:
 - https://mgoblue.com/sports/football/roster
 - https://miamiredhawks.com/sports/field-hockey/roster
 - https://miamiredhawks.com/sports/womens-soccer/roster
+- https://nc.milesplit.com/meets/503458-ncisaa-state-xc-championships-2022/results/861203/raw
+- https://nc.milesplit.com/meets/503458-ncisaa-state-xc-championships-2022/results/861204/raw
+- https://nc.milesplit.com/meets/555797-ncisaa-division-i-state-championships-2023/results/938443/raw
+- https://nc.milesplit.com/meets/711485-ncisaa-state-xc-championships-2025/results/1235854/raw
+- https://nc.milesplit.com/meets/711485-ncisaa-state-xc-championships-2025/results/1235904/raw
 - https://nc.milesplit.com/teams/7271/roster
 - https://ncfootballnews.com/2027-north-carolina-high-school-football-college-commits/
 - https://ncfootballnews.com/ncisaa-football-state-champions-2000-to-2024/
 - https://ncfootballnews.com/north-carolina-2027-football-recruiting-consensus-rankings-may-2026-update/
 - https://ncfootballnews.com/north-carolina-high-school-football-scores-2026-playoffs-round-3/
+- https://news.yahoo.com/ncisaa-saturday-rewind-weather-delays-210719781.html
 - https://nuhuskies.com/sports/mens-track-and-field/roster
 - https://pdschargers.com/2025/02/08/providence-day-celebrates-7-athletes-in-the-february-signing-ceremony/
 - https://pdschargers.com/2025/04/17/providence-day-celebrates-11-athletes-in-the-april-signing-ceremony/
@@ -2985,6 +3071,7 @@ Sources:
 - https://smumustangs.com/sports/womens-soccer/roster
 - https://sports.yahoo.com/article/ncisaa-state-championship-central-guide-100000525.html
 - https://sports.yahoo.com/college-football/articles/where-charlotte-area-football-players-100000248.html
+- https://sports.yahoo.com/super-saturday-seven-charlotte-area-011100010.html
 - https://swimswam.com/amir-tasker-and-gabe-hardy-send-commitments-to-howard-university-for-fall-2027/
 - https://swimswam.com/north-carolina-hs-state-champion-georgia-howard-verbals-to-dartmouth-college-for-fall-2027/
 - https://swimswam.com/unc-adds-summer-juniors-qualifier-and-nag-record-holder-maddy-boland-for-2027/
@@ -2996,6 +3083,8 @@ Sources:
 - https://uwbadgers.com/sports/football/roster
 - https://varsitync.com/article/nchsaa-announces-wells-fargo-cup-winners-for-2025-2026
 - https://www.charlottecountryday.org/cd-experience/athletics/sports-medicine
+- https://www.christschool.org/article/track-claims-five-gold-medals-places-2nd-state-track-meet
+- https://www.christschool.org/article/track-ends-school-year-state-championship
 - https://www.espn.com/college-sports/basketball/recruiting/school/_/id/108/harvard-harvard
 - https://www.g7football.com/copy-of-mission-statement
 - https://www.g7football.com/copy-of-private-training
@@ -3007,10 +3096,13 @@ Sources:
 - https://www.highschoolot.com/story/back-on-top-providence-day-reclaims-
 - https://www.highschoolot.com/story/back-on-top-providence-day-reclaims-division-i-state
 - https://www.highschoolot.com/story/back-on-top-providence-day-reclaims-division-i-state-title-with-win-over-rival-charlotte-christian/22257301/
+- https://www.highschoolot.com/story/charlotte-country-day-claims-ncisaa-d1-girls-track-field-championship/21454823/
 - https://www.highschoolot.com/story/christ-school-repeats-as-ncisaa-4a-boys-basketball-champions/21299559/
 - https://www.highschoolot.com/story/forsyth-cou
 - https://www.highschoolot.com/story/forsyth-country-day-storms-back-against-providence-day-wins-second-ncisaa-title-in-three-years/22329645/
 - https://www.highschoolot.com/story/full-ncisaa-basketball-playoff-brackets-scores-and-title-winners-from-2025/21853495/
+- https://www.highschoolot.com/story/metrolina-christian-takes-ncisaa-wrestling-championship-by-one-point/21863211/
+- https://www.highschoolot.com/story/ncisaa-2026-wrestling-championship-coverage-results-placers/22322289/
 - https://www.highschoolot.com/story/ncisaa-basketball-preview-contenders-storylines-in-each-classification/22228844/
 - https://www.highschoolot.com/story/ncisaa-d1-girls-swimming-and-diving-2026-championship/22319386/
 - https://www.highschoolot.com/story/ncisaa-names-spring-sports-all-state-teams-for-2026/22365977/
@@ -3025,6 +3117,7 @@ Sources:
 - https://www.highschoolot.com/story/providence-day-too-much-in-ncisaa-d1-girls-lacrosse-championship-downs-charlotte-country-day/22010619/
 - https://www.highschoolot.com/story/recruiting-tracker-see-where-nc-s-high-school-athletes-are-committed-to-play/21296096/
 - https://www.highschoolot.com/story/see-all-ncisaa-track-and-field-champions-podium-placers-from-2026/22363776/
+- https://www.highschoolot.com/story/sophomore-jenna-kim-3-peats-ncisaa-di-girls-golf-title-as-does-durham-academy/21683327/
 - https://www.highschoolot.com/story/state-board-of-education-bans-athletes-at-public-nc-high-schools-from-profiting-off-nil/21478959/
 - https://www.highschoolot.com/story/the-2025-26-ncisaa-team-state-champions-in-every-sport/22322092/
 - https://www.instagram.com/p/DejpxWCB57-/

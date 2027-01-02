@@ -735,3 +735,13 @@ gives "20+" for "Number of prestigious music events and programs where our stude
 earn recognition at top state and regional competitions", with no list.
 The story names the group and its director, Mandi Colson, an adult in a staff role. Neither it, the Music page nor the
 Middle School page says how students join it or whether it is separate from the Middle School Orchestra class.
+
+### Re-verification 2027-01-02 (plan consistency11, self-scan)
+
+Read in Claude in Chrome:
+
+- https://www.charlottecountryday.org/cd-experience/arts/music : "As they progress into seventh and eighth grade, students can continue
+  their journey in band or orchestra, or choose to explore choral music in a mixed choir".
+- https://www.charlottecountryday.org/cd-education/middle-school/ms-curriculum/fifth-grade : "Students rotate through band, choir, and
+  orchestra, spending one trimester in each". The sixth-grade page: "Students select band, choir, or
+  orchestra as their music ensemble". So choir starts in grade 5 and the mixed choir in grade 7.

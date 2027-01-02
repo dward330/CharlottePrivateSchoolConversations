@@ -10,7 +10,7 @@
  * sweep on 2026-11-20 (plan `consistency`) found 101 such findings across the
  * 13 school pages, and no existing check compared a headline with its list.
  *
- * RULES (R1–R7 and R9–R16 gate the build; R8 is a report):
+ * RULES (R1–R7 and R9–R17 gate the build; R8 is a report):
  *   R1  College Pipeline funnel: a typed stage count, and every number in the
  *       headline directly before "commit…", "Division I" or "Power 4/Four"
  *       (at most two words between), equals the count derived from the 2024–26
@@ -118,10 +118,19 @@
  *       spring seasons a bar's period cannot place; a period reaching past the matrix, a cell
  *       with no record or a points total) is skipped, never guessed. Plan
  *       consistency8 (PD-X1).
+ *   R17 Winning Record → Wells Fargo Cup, the reverse of R13: a matrix row with one
+ *       or more STATE cells, or two or more RUNNER-UP cells, needs an entry in
+ *       the school's Cup point sources for that sport and gender ("(B & G)" needs
+ *       one of the two, or both when a cell says "STATE x2"; a program with no
+ *       gender matches either). That is the
+ *       card's own list rule, and its sentence says so. Presence only, never
+ *       years: some matrices reach outside the Cup window ("2019 & 2020 finals"),
+ *       and a fall title can post before the Cup season it counts in. Fix the
+ *       data. Never add a school to skip. Plan consistency11 (PD-AA1).
  *
  * Usage:
- *   node scripts/check_consistency.mjs            gate R1–R7, R9–R16; exit 1 on any finding
- *   node scripts/check_consistency.mjs --report   print R1–R16, always exit 0
+ *   node scripts/check_consistency.mjs            gate R1–R7, R9–R17; exit 1 on any finding
+ *   node scripts/check_consistency.mjs --report   print R1–R17, always exit 0
  *
  * Imports the per-school data files under plain Node (24+ type stripping),
  * never the *Program.ts registries (their import.meta.glob throws in Node).
@@ -758,6 +767,26 @@ for (const [slug, prog] of Object.entries(data.sportsPrograms)) {
   }
 }
 
+/* ------------------------------------------------------------------- R17 -- */
+
+for (const [slug, prog] of Object.entries(data.sportsPrograms)) {
+  if (!prog.cup || !prog.record?.rows) continue
+  const sources = prog.cup.pointSources ?? []
+  for (const r of prog.record.rows) {
+    const { genders, sport } = parseProgram(r.program)
+    const count = (re) => (r.cells ?? []).filter((c) => re.test(String(c?.result ?? ''))).length
+    const titles = count(/^STATE/)
+    const seconds = count(/^RUNNER-UP/)
+    if (!titles && seconds < 2) continue
+    const listed = (g) => sources.some((ps) => canonSport(ps.sport) === sport && (g === '*' || ps.gender === g))
+    // "STATE x2" on a "(B & G)" row is a title for each team, so both need an entry.
+    const both = genders.length > 1 && (r.cells ?? []).some((c) => /^STATE x2/.test(String(c?.result ?? '')))
+    const missing = both ? genders.filter((g) => !listed(g)) : genders.some(listed) ? [] : [genders.join(' or ')]
+    for (const g of missing)
+      add('R17', slug, `the Winning Record gives ${r.program} ${titles} title season(s) and ${seconds} runner-up season(s), but the Wells Fargo Cup point sources have no ${g === '*' ? '' : `${g} `}entry for it, so the Cup card does not highlight it`)
+  }
+}
+
 /* ------------------------------------------------------------------- R14 -- */
 
 for (const [slug, prog] of Object.entries(data.summer)) {
@@ -862,7 +891,7 @@ for (const [slug, prog] of Object.entries(data.sportsPrograms)) {
 // joined the gate once the plan `consistency2` fixes brought each to zero.
 const REPORT_ONLY = new Set([])
 const gated = findings.filter((f) => !REPORT_ONLY.has(f.rule))
-const RULES = ['R1', 'R1b', 'R2', 'R3', 'R4', 'R4b', 'R5', 'R6', 'R7', 'R9', 'R10', 'R11', 'R12', 'R13', 'R14', 'R15', 'R16']
+const RULES = ['R1', 'R1b', 'R2', 'R3', 'R4', 'R4b', 'R5', 'R6', 'R7', 'R9', 'R10', 'R11', 'R12', 'R13', 'R14', 'R15', 'R16', 'R17']
 if (REPORT || gated.length) {
   for (const rule of RULES) {
     const fs = (REPORT ? findings : gated).filter((f) => f.rule === rule)
@@ -890,7 +919,7 @@ if (REPORT) {
 
 console.log(
   gated.length
-    ? `\ncheck:consistency: ${gated.length} finding(s) across R1–R7 and R9–R16.`
-    : '\ncheck:consistency: R1–R7 and R9–R16 clean.',
+    ? `\ncheck:consistency: ${gated.length} finding(s) across R1–R7 and R9–R17.`
+    : '\ncheck:consistency: R1–R7 and R9–R17 clean.',
 )
 process.exit(REPORT ? 0 : gated.length ? 1 : 0)

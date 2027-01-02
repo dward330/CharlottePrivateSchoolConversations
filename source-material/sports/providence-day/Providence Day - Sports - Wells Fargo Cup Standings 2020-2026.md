@@ -12,6 +12,45 @@ Published oddities are copied as published: in 2022–23 4A Carmel Christian is 
 
 Seen 2027-01-01 (plan `cuprefresh`): the NCISAA moved its 2025–26 table to its own page, `past-champions-2025-2026/`, and `current-champions/` now shows the unfinished 2026–27 season. The source link below is updated, and every 2025–26 row on the moved page still matches the ledger.
 
+### Re-verification 2027-01-02 (plan `consistency11`, implement)
+
+The point-source list was six sports long because it was first taken from the Winning Record card, which covers three seasons and only some sports. It is now read the way the other 4A records were: every NCISAA sport Providence Day plays, every season from 2020–21 to 2025–26. That adds ten sports and, for three sports already listed, more years.
+
+**A line this file used to carry was wrong.** It said track and cross country were not listed because no retrieved source supported them. Official timing and the NCISAA's own results do: two boys cross country titles, one girls cross country title, three boys track titles and two girls track titles.
+
+The claim above that the girls soccer titles are "2024-2026, not 2022-2024" was about the Gemini report's three-year run. The NCISAA brackets also show titles in 2021 and 2022, with a lost final in 2023.
+
+**HighSchoolOT's 2024 girls golf story disagrees with itself on the margin, not on the finish.** Its text says Durham Academy won by four strokes, and its table prints 461 to Providence Day's 474. Both put Providence Day second, which is all the card uses, so no margin is printed. Its 2026 girls swimming story does the same: the text says "88 points clear" above a table reading 420 to 328, which is 92. The Winning Record card used to print the 88 and now prints only the two scores.
+
+**What was not read, and why it cannot change the list.** `ncisaa.shotstat.com`, which hosts the NCISAA's golf scoreboards, does not resolve from this environment, so girls golf places for 2021–2023 and boys golf places for 2022–2025 were not read. The published Cup points settle them. A runner-up scores 45, or 42.5 when two schools tie for second. The finishes confirmed above, with the lost quarterfinals and semifinals in the brackets, leave less than that:
+
+- Girls golf: none in fall 2021, at most 20 points in fall 2022 and 25 in fall 2023. So 2024 and 2025 are its only runner-up years. Providence Day was outside the top eight in 2020.
+- Boys golf: none in spring 2022, 2023 or 2024. Providence Day was not on the 4A list in 2021 and was 10th in 2026. At most one runner-up season (2025) is possible, and one does not list a sport.
+
+Boys swimming 2026 was not read either, and one runner-up season would not list it. No runner-up's season record is typed: a bracket prints the record going into the final.
+
+Sources read, beyond those listed below:
+
+- NCISAA results archive: https://archives.ncisaa.org/ (per sport: `index.php?sport=<id>&years=<yyyy-yyyy>`; ids: baseball 1, cross country 2, boys golf 7, boys soccer 8, field hockey 9, girls tennis 11, volleyball 12, boys basketball 13, wrestling 14, swimming 15, boys tennis 16, girls soccer 17, boys lacrosse 18, girls lacrosse 19, girls golf 20, softball 21, track 22, girls basketball 23, football 31)
+- 2020 cross country: http://results.tfmeetpro.com/Mitchell_Timing/NCISAA_XC_Championships_2020/
+- 2021 cross country: http://results.tfmeetpro.com/Mitchell_Timing/NCISAA_XC_Championships_2021/
+- 2022 cross country, 4A girls and boys: https://nc.milesplit.com/meets/503458-ncisaa-state-xc-championships-2022/results/861203/raw and https://nc.milesplit.com/meets/503458-ncisaa-state-xc-championships-2022/results/861204/raw
+- 2023 cross country: http://results.tfmeetpro.com/Mitchell_Timing/NCISAA_Cross_Country_Championships_2023/
+- 2024 cross country: http://results.tfmeetpro.com/Mitchell_Timing/NCISAA_XC_Championships_2024/
+- 2025 cross country, 4A boys and girls: https://nc.milesplit.com/meets/711485-ncisaa-state-xc-championships-2025/results/1235854/raw and https://nc.milesplit.com/meets/711485-ncisaa-state-xc-championships-2025/results/1235904/raw
+- 2021 track: https://admin.ncisaa.org/uploads/NCISAA%20D1%20Results.pdf
+- 2022 track: https://news.yahoo.com/ncisaa-saturday-rewind-weather-delays-210719781.html and https://www.christschool.org/article/track-claims-five-gold-medals-places-2nd-state-track-meet
+- 2023 track: https://nc.milesplit.com/meets/555797-ncisaa-division-i-state-championships-2023/results/938443/raw
+- 2024 track: https://sports.yahoo.com/super-saturday-seven-charlotte-area-011100010.html, https://www.christschool.org/article/track-ends-school-year-state-championship and https://www.highschoolot.com/story/charlotte-country-day-claims-ncisaa-d1-girls-track-field-championship/21454823/
+- 2025 track: https://admin.ncisaa.org/uploads/Docs/NCISAA%20D1%20Final%20Results.pdf
+- 2023 wrestling: https://admin.ncisaa.org/uploads/Docs/Wrestling%20Team%20scores-2023.pdf
+- 2024 wrestling: https://ca.news.yahoo.com/charlotte-latin-wins-ncisaa-high-050000023.html
+- 2025 wrestling: https://www.highschoolot.com/story/metrolina-christian-takes-ncisaa-wrestling-championship-by-one-point/21863211/
+- 2026 wrestling: https://www.highschoolot.com/story/ncisaa-2026-wrestling-championship-coverage-results-placers/22322289/
+- 2025 swimming: https://admin.ncisaa.org/uploads/SWIMMING/2025/division%201%20scores.pdf
+- 2024 girls golf: https://www.highschoolot.com/story/sophomore-jenna-kim-3-peats-ncisaa-di-girls-golf-title-as-does-durham-academy/21683327/
+- 2025 girls golf: https://admin.ncisaa.org/uploads/25-26%20Championship%20Logos/NCISAA%20Division%20I%20Girls%20Golf%20Team%20Results.pdf
+
 Sources:
 
 - 2020–21 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2020-2021/
@@ -240,12 +279,27 @@ NCHSAA, Spring: Baseball, Lacrosse, Men's Golf, Men's Tennis, Men's Volleyball, 
 
 ## Wells Fargo Cup point sources for Providence Day
 
-| Sport | Gender | State titles | Runner-up |
-|---|---|---|---|
-| Football (Division I) | Boys | 2021, 2022, 2023, 2025 | 2024 |
-| Soccer | Girls | 2024, 2025, 2026 | — |
-| Lacrosse | Girls | 2025, 2026 | — |
-| Swimming | Girls | 2026 | — |
-| Basketball | Boys | — | 2024, 2026 |
+The card lists a sport with one state title, or with two or more runner-up seasons, from 2020–21 to 2025–26. Years are the calendar year of the final.
 
-Track and cross country are not listed: the design calls them recurring point sources, but no retrieved source supports that for PD.
+| Sport | Gender | Term | State titles | Runner-up | Evidence |
+|---|---|---|---|---|---|
+| Soccer | Girls | Spring | 2021, 2022, 2024, 2025, 2026 | 2023 | Bracket for all six. 2021 beat Charlotte Latin 4–3; 2022 beat Latin 1–0 on penalty kicks; 2023 lost to Latin 2–1 |
+| Football (Division I) | Boys | Fall | 2021, 2022, 2023, 2025 | 2024 | Bracket; 2025 also WBTV |
+| Track & Field | Boys | Spring | 2021, 2022, 2023 | 2024 | 2021 official results, 151 to Christ School's 107; 2022 143.5 to Christ School's 119.5; 2023 results on MileSplit, 151 to Christ School's 102; 2024 lost to Christ School 124.5 to 112 |
+| Track & Field | Girls | Spring | 2021, 2022 | 2023, 2024, 2025 | 2021 official results, 202.5 to 118; 2022 164 to Charlotte Country Day's 134.5; then second to Country Day three times: 2023 160 to 90.5, 2024 138 to 125, 2025 107.5 to 107 |
+| Lacrosse | Girls | Spring | 2025, 2026 | 2023 | Bracket; 2023 lost to Latin 18–3 |
+| Field Hockey | Girls | Fall | 2020, 2022 | 2021 | Bracket: 2020 beat Country Day 2–0, 2022 beat Covenant Day 2–0, 2021 lost to Country Day 1–0 |
+| Cross Country | Boys | Fall | 2020, 2023 | — | Official timing: 2020 51 points to Cary Academy's 70; 2023 87 to Country Day's 90 (low score wins) |
+| Lacrosse | Boys | Spring | 2021 | 2023, 2024 | Bracket: 2021 beat Christ School 10–6; lost to Cannon 20–4 and 8–7 |
+| Wrestling | Boys | Winter | 2022 | 2021, 2023 | NCISAA archive team results: 2021 187 to Latin's 203; 2022 233 to 172 for Latin and Metrolina; 2023 2nd to Latin |
+| Swimming | Girls | Winter | 2026 | 2025 | 2026 HighSchoolOT; 2025 NCISAA team scores, 314 to Country Day's 385 |
+| Cross Country | Girls | Fall | 2023 | 2021 | Official timing: 2023 41 to Country Day's 83; 2021 49 to Country Day's 33 |
+| Tennis | Girls | Fall | — | 2020, 2023, 2024 | Bracket: lost to Latin 5–2, then Country Day 5–0 and 5–2 |
+| Tennis | Boys | Spring | — | 2023, 2024 | Bracket: lost to Cary Academy 5–3 and 5–4 |
+| Golf | Girls | Fall | — | 2024, 2025 | 2024 HighSchoolOT team standings, behind Durham Academy; 2025 NCISAA team results, tied with Latin at 476 and lost the tiebreak |
+| Basketball | Boys | Winter | — | 2024, 2026 | Bracket |
+| Basketball | Girls | Winter | — | 2024, 2026 | Bracket; both lost to Cannon |
+
+One runner-up season only, so not listed: baseball 2023 (lost the series to Wesleyan Christian).
+
+Other team finishes read, none in the top two: boys cross country 5th, 4th, 5th and 11th in 2021, 2022, 2024 and 2025; girls cross country 3rd, 4th, 8th and 5th in 2020, 2022, 2024 and 2025; boys track 3rd in 2025; girls track outside the top three in 2026; wrestling 3rd, 3rd and 5th in 2024–2026; girls swimming 3rd, 4th, 5th and 4th in 2021–2024; boys swimming 4th in 2021 and 2022. Volleyball, boys soccer and softball show no final.

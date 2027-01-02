@@ -20,12 +20,18 @@ Title and runner-up years come from the NCISAA's own results archive first, read
 **Disagreements recorded, nothing changed:**
 
 - **Girls track 2023.** Country Day's list and HighSchoolOT's 2023 final statewide rankings ("NCISAA D1 champ Charlotte Country Day") both give Country Day the 2023 title. HighSchoolOT's 2024 meet story says Country Day was "dethroning powerhouse Providence Day", which implies otherwise. No official 2023 team table was reachable. The title is kept, on the school's list and the rankings story.
-- **Girls swimming 2026.** HighSchoolOT's prose says Providence Day was "88 points clear", but its own team table reads Providence Day 420, Country Day 328, a margin of 92. The Winning Record card's 420–328 is right. Providence Day's research file repeats the 88; that file is outside this pass.
+- **Girls swimming 2026.** HighSchoolOT's prose says Providence Day was "88 points clear", but its own team table reads Providence Day 420, Country Day 328, a margin of 92. The Winning Record card's 420–328 is right. Providence Day's research file repeated the 88 until 2027-01-02, when it was corrected (plan `consistency11`).
 - **Girls cross country 33–49.** The repo's older `CCD - Sports - Championships.pdf` dossier gives "33–49" under 2025. Official timing shows that score is the 2021 meet; 2024 was 79–86. The app does not print this score.
 
-**Reach limits.** `ncisaa.shotstat.com`, which hosts the NCISAA's golf scoreboards, did not resolve from this environment. Boys golf 2021 was read from the official PDF (Country Day 5th) and 2022 from Charlotte Latin's published team scores and a highschoolgolf.org leaderboard; other golf years were not read, so a runner-up finish there cannot be ruled out. Official cross country timing was reachable for 2020, 2021, 2023 and 2024 only. Track team scores were read for 2021, 2025 and 2026 from official results and for 2022 and 2024 from press; no 2023 table was reachable. Team scores for 2022 girls cross country were not found. The 2023–24 wrestling table was not read. A missing year here is therefore not evidence of no finish.
+**Reach limits.** `ncisaa.shotstat.com`, which hosts the NCISAA's golf scoreboards, did not resolve from this environment. Boys golf 2021 was read from the official PDF (Country Day 5th) and 2022 from Charlotte Latin's published team scores and a highschoolgolf.org leaderboard; other golf years were not read, so a runner-up finish there cannot be ruled out. Official cross country timing was reachable for 2020, 2021, 2023 and 2024 only. Track team scores were read for 2021, 2025 and 2026 from official results and for 2022 and 2024 from press; no 2023 table was reachable. Team scores for 2022 girls cross country were found on 2027-01-02 (below). The 2023–24 wrestling table was not read. A missing year here is therefore not evidence of no finish.
 
 Seen 2027-01-01 (plan `cuprefresh`): the NCISAA moved its 2025–26 table to its own page, `past-champions-2025-2026/`, and `current-champions/` now shows the unfinished 2026–27 season. The source link below is updated, and every 2025–26 row on the moved page still matches the ledger.
+
+### Re-verification 2027-01-02 (plan `consistency11`, implement)
+
+**Girls cross country 2022 was a runner-up finish.** The meet's results on MileSplit print the 4A girls team table: Charlotte Latin 70, Charlotte Country Day 92, Durham Academy 95. The year is added to the point sources below.
+
+- 2022 girls cross country results: https://nc.milesplit.com/meets/503458-ncisaa-state-xc-championships-2022/results/861203/raw
 
 Sources:
 
@@ -86,7 +92,7 @@ Every title or runner-up year here is confirmed by the source named beside it. "
 | Tennis | Girls | Fall | 2022, 2023, 2024, 2025 | 2021 | Bracket for all five; the four titles also in the list |
 | Track & Field | Girls | Spring | 2023, 2024, 2025 | 2021, 2022 | List for the titles; 2024 138–125 HighSchoolOT; 2025 107.5–107 official results; 2021 Providence Day 202.5, Country Day 118, official results; 2022 Providence Day 164, Country Day 134.5, Observer |
 | Field Hockey | Girls | Fall | 2021, 2023, 2025 | 2020, 2024 | Bracket for all five; the titles also in the list; 2020 final Oct. 31, 2020 against Providence Day |
-| Cross Country | Girls | Fall | 2021, 2024 | 2020, 2023 | Official timing: 2021 33–49 over Providence Day; 2024 79–86 over Latin; 2020 lost 66–70 to Latin; 2023 lost 41–83 to Providence Day; the titles also in the list |
+| Cross Country | Girls | Fall | 2021, 2024 | 2020, 2022, 2023 | Official timing: 2021 33–49 over Providence Day; 2024 79–86 over Latin; 2020 lost 66–70 to Latin; 2022 lost 70–92 to Latin, results on MileSplit; 2023 lost 41–83 to Providence Day; the titles also in the list |
 | Swimming | Girls | Winter | 2024, 2025 | 2021, 2023, 2026 | NCISAA Division I team scores: 2024 379–336, 2025 385–314; 2021 lost 443–201 and 2023 lost 345–293 to Cary Academy; 2026 lost 420–328 to Providence Day, HighSchoolOT team table |
 | Tennis | Boys | Spring | 2021 | 2022 | Bracket for both; the final on May 15, 2021 was won 5-4; 2022 lost to Cary Academy; 2021 also in the list |
 | Golf | Boys | Spring | 2022 | — | List; 302–304 over Latin, Latin's published team scores and the highschoolgolf.org leaderboard |

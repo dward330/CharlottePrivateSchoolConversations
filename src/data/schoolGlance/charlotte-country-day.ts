@@ -51,6 +51,7 @@ const HEADS = src(
 const LEADERSHIP = src('Our Leadership', '/about/our-leadership')
 const MISSION = src('Mission and Values', '/about/mission-and-values')
 const CAMPUSES = src('Our Campuses', '/admissions/our-campuses')
+const FARM = src('Our Farm: Farm Details', '/summer/farm-details')
 const UPPER = src('Upper School', '/cd-education/upper-school')
 const SUPPORT = src('Support', '/about/support')
 const ENDOWMENT = src('Endowment & Capital Giving', '/about/support/endowment-capital')
@@ -130,7 +131,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
         icon: 'pin',
         title: 'Campuses',
         value: '117 acres',
-        text: 'The Cannon Campus (grades JK–4 and 9–12) and the Bissell Campus (grades 5–8) are four miles apart in south Charlotte. Together they cover about 117 acres. Our Farm, a 330-acre outdoor learning lab near Weddington, is the third campus.',
+        text: 'The Cannon Campus (grades JK–4 and 9–12) and the Bissell Campus (grades 5–8) are four miles apart in south Charlotte. Together they cover about 117 acres. Our Farm, a 330-acre outdoor learning lab in Waxhaw, near Weddington, is the third campus.',
       },
       {
         icon: 'users',
@@ -159,7 +160,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
         text: 'The school’s count of its alumni network worldwide.',
       },
     ],
-    sources: [ABOUT, CAMPUSES, PROFILE, DEIB],
+    sources: [ABOUT, CAMPUSES, FARM, PROFILE, DEIB],
     verify: [
       'About page 1,745 vs 2026–27 profile 1,746 (both 2026–27); live page wins (2026-12-06 rule).',
       'Homepage says two campuses, campuses page three; it counts Our Farm.',

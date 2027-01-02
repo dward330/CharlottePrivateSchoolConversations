@@ -216,10 +216,10 @@ const COUNTRY_DAY: FinancialAidReport = {
         'New-student vs returning-student rates',
         'Half-day or part-week Junior K variants',
         'Whether lunch is included (billing list suggests it is billed separately)',
-        'An international-student rate — 14% of students are international',
+        'An international-student rate — 16% of students are international, per the 2026–27 profile',
       ],
       source:
-        'charlottecountryday.org — [Tuition & Financial Aid](https://www.charlottecountryday.org/admissions/tuition-financial-aid), retrieved 23 Jul 2026',
+        'charlottecountryday.org — [Tuition & Financial Aid](https://www.charlottecountryday.org/admissions/tuition-financial-aid), retrieved 23 Jul 2026 · [2026–27 College Profile](https://resources.finalsite.net/images/v1790254021/charlottecds/qo26oegmsg1nwpis3l9b/CCDSCollegeProfile2026-FNA.pdf)',
     },
     {
       id: 'fa-beyond',
