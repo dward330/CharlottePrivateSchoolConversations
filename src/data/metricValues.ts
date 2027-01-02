@@ -223,9 +223,9 @@ export const VALUE_METRICS: ValueMetric[] = [
   // =========================== Course Offerings ============================
   // Transcribed from each school's OWN published curriculum guide (see
   // source-material/course-offerings/<school>/). Guide vintages differ by
-  // school — Cannon, Charlotte Christian, Davidson Day and Providence Day
-  // publish 2026-27; Country Day publishes 2025-26; Charlotte Latin publishes
-  // an undated live course list. Where a school's own documents disagree, the
+  // school — Cannon, Charlotte Christian, Country Day, Davidson Day and
+  // Providence Day publish 2026-27; Charlotte Latin publishes an undated live
+  // course list. Where a school's own documents disagree, the
   // per-school research file records the discrepancy and which figure was used.
   {
     topic: 'course-offerings',
@@ -236,7 +236,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       cannon: '104', // counted from the 11 course-offering sections of the 2026-27 catalog
       'charlotte-christian': '143', // per-level count from the full 2026-27 guide: 129 listed rows + 5 French + 3 Latin + 5 Spanish levels + Yearbook Honors (plan consistency CC-4)
       'charlotte-catholic': '199', // counted from the 2026-2027 Curriculum Guide by course HEADER — 196 coded headers + 3 CPCC dual-enrollment (Academic Skills 508/509 and AP Micro & Macro 953/954 are one header each); prior-year guide had 183
-      'charlotte-country-day': '117', // line-by-line count of the Total Index of Courses by Department (p.8), re-read 2026-11-20; 119 had counted two sub-headings
+      'charlotte-country-day': '120', // line-by-line count of the Total Index of Courses by Department, 2026-27 guide, PDF p. 9–10, counted 2027-01-02
       'charlotte-latin': '122', // 136 live posts on the Upper School course-offerings page minus 14 department intros (re-counted 2026-11-20)
       'covenant-day': '89', // level-qualified entries: 86 on the 9 /academics/high-school tiles + 3 only in the Aug 2026 profile (plan consistency4, COV-T4)
       'carmel-christian': '90', // the 2027-28 HS Course Description Guide, 9 depts, one entry per level = 90 rows; 67 distinct titles, 16 AP (plan carmelrefresh)
@@ -287,16 +287,16 @@ export const VALUE_METRICS: ValueMetric[] = [
     key: 'advanced-courses',
     label: 'AP / advanced courses',
     note: 'The school’s own count of college-level courses. Country Day offers both AP and the IB Diploma; Cannon adds 13 faculty-designed Advanced Topics courses carrying the same weight as an AP.',
-    // Compound values ("23 AP + 18 IB") are TOTALLED, since the row asks how
+    // Compound values ("25 AP + 18 IB") are TOTALLED, since the row asks how
     // many college-level courses a school offers and the note already explains
     // that AT and IB sit alongside AP. The default reading concatenated them,
-    // so 2318 and 1413 outranked every school publishing one plain number.
+    // so 2518 and 1413 outranked every school publishing one plain number.
     compareAs: 'sum',
     values: {
       cannon: '14 AP + 13 AT', // 2026-27 catalog count; the 2026-27 profile gives the same 27 split 15 AP + 12 AT
       'charlotte-christian': '21 AP', // the guide's 21-line AP roster. The admissions FAQ's “21 … AP and college-level courses” is the profile's 20 AP + Calculus III, and Mission & History's “22” is this roster + Calculus III (re-read 2026-12-16)
       'charlotte-catholic': '26 AP', // 26 AP + 43 Honors + 18 Advanced = 87 advanced entries, counted from the 2026-2027 guide; AP entry is competitive and requires a per-course application
-      'charlotte-country-day': '23 AP + 18 IB', // plus the IB core (Theory of Knowledge, Extended Essay, CAS)
+      'charlotte-country-day': '25 AP + 18 IB', // plus the IB core (Theory of Knowledge, Extended Essay, CAS)
       'charlotte-latin': '24 AP subjects', // the 2026–27 Upper School Profile; the course-offerings page lists 23 AP courses
       'covenant-day': '17 AP', // AP-tagged courses on the /academics/high-school department tiles; the 2026-27 Profile matrix listed 15
       'carmel-christian': '16 AP', // 16 AP courses in the 2027-28 guide, the landing page and the 2026-27 profile all say 16
@@ -326,7 +326,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-country-day': {
         kind: 'scope',
-        text: 'Offers both AP and the full IB Diploma. Beyond the 18 IB courses sit the IB core — Theory of Knowledge, the Extended Essay, and CAS. The 23 AP count is from the 2025–26 guide; the 2026–27 profile counts 26.',
+        text: 'Offers both AP and the full IB Diploma. Beyond the 18 IB courses sit the IB core — Theory of Knowledge, the Extended Essay, and CAS. The 25 AP count is from the 2026–27 guide; the 2026–27 profile counts 26.',
       },
       'charlotte-latin': {
         kind: 'scope',

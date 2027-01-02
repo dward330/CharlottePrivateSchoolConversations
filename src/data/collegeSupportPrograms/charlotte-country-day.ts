@@ -584,7 +584,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
       },
       {
         label: 'Computer science',
-        text: 'The profile’s top course is AP Computer Science A. **AP Computer Science Principles** joins in 2026–27 as a starting course in 10th grade. The profile lists **no post-AP CS course**. The 2025–26 course guide has Advanced Topics in Computer Science after AP Computer Science.',
+        text: 'The profile’s top course is AP Computer Science A. **AP Computer Science Principles** joins in 2026–27 as a starting course in 10th grade. The profile lists **no post-AP CS course**. The 2026–27 course guide does have a next step: **Buccaneer Software Studio**, a one-semester honors course for students who have finished AP Computer Science A.',
       },
       {
         label: 'World language',
@@ -624,11 +624,11 @@ export const charlotteCountryDay: CollegeSupportProgram = {
       },
       {
         kind: 'verify',
-        text: 'The 26 AP is the profile’s own count: its rigorous-courses table prints 25 AP titles, with AP US and Comparative Government on one line. The Course Offerings catalogue (2025–26, the latest posted) holds 23; no 2026–27 catalogue was posted as of 2026-11-07.',
+        text: 'The 26 AP is the profile’s own count: its rigorous-courses table prints 25 AP titles, with AP US and Comparative Government on one line. The Course Offerings catalogue is now the 2026–27 guide (read 2027-01-02) and its index holds 25; it has no AP Comparative Government.',
       },
       {
         kind: 'verify',
-        text: 'Post-AP computer science (re-read 2026-11-22, plan consistency4 CCD-T13): the 2026–27 profile lists none. The 2025–26 course guide, still the linked guide, has Advanced Topics in Computer Science with AP Computer Science as a prerequisite.',
+        text: 'Post-AP computer science (re-read 2027-01-02, plan ccdcourses): the 2026–27 profile lists none. The 2026–27 course guide has Buccaneer Software Studio – Honors, with AP Computer Science A as the prerequisite. The 2025–26 course, Advanced Topics in Computer Science, is gone.',
       },
     ],
     sources: [
@@ -958,7 +958,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
       'What exactly does the “34 Morehead-Cain recipients” figure cover — how many years? The Class of 2026 post names exactly one.',
       'What caseload does each of the four Upper School academic coaches carry, and what are their credentials?',
       'How do you report Honor Council findings and disciplinary actions on the secondary school report?',
-      'How many colleges do your counselors visit each year, is the Senior Externship required, and what gap-year or capstone-research options exist? Does Advanced Topics in Computer Science still run?',
+      'How many colleges do your counselors visit each year, is the Senior Externship required, and what gap-year or capstone-research options exist?',
       'Your pages give slightly different figures: 23 or 24 states for the Class of 2026, $14.7 or $14.8 million in scholarships, four or five full-time counselors, and 100+ or 175+ externship employers. Which are current?',
     ],
     flags: [],

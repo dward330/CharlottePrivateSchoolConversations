@@ -58,7 +58,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Carmel Christian School](course-offerings/carmel-christian.md) — 2 docs
 - [Charlotte Catholic High School](course-offerings/charlotte-catholic.md) — 2 docs
 - [Charlotte Christian School](course-offerings/charlotte-christian.md) — 2 docs
-- [Charlotte Country Day School](course-offerings/charlotte-country-day.md) — 2 docs
+- [Charlotte Country Day School](course-offerings/charlotte-country-day.md) — 3 docs
 - [Charlotte Latin School](course-offerings/charlotte-latin.md) — 2 docs
 - [Charlotte Preparatory School](course-offerings/charlotte-prep.md) — 1 docs
 - [Covenant Day School](course-offerings/covenant-day.md) — 4 docs
@@ -233,4 +233,4 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 
 
 ## Data layer
-- `src/data/schools.json` — 656 documents across 16 topics and 14 schools.
+- `src/data/schools.json` — 657 documents across 16 topics and 14 schools.

@@ -2259,13 +2259,14 @@ const CHARLOTTE_LATIN: CourseOfferings = {
 }
 
 /* ── Charlotte Country Day School ───────────────────────────────────────────
-   2025-26 Upper School Academic Policies and Course Guide (117 index lines, 23
+   2026-27 Upper School Academic Policies and Course Guide (120 index lines, 25
    AP titles, 18 IB courses). The only school here that offers BOTH AP and IB —
    the first independent school in North Carolina with the IB Diploma
-   Programme, so IB tags are real, not carried over. Middle School publishes
-   named courses only for mathematics; Lower School publishes ten subject areas. */
+   Programme, so IB tags are real, not carried over. Middle School is published
+   as subjects by grade, with named courses mostly in mathematics; Lower School
+   publishes ten subject areas. */
 const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
-  guideYear: '2025-26',
+  guideYear: '2026-27',
   divisions: [
     {
       title: 'Lower School Courses',
@@ -2358,67 +2359,62 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
       title: 'Middle School Courses',
       grades: 'Grades 5 – 8',
       teaser:
-        'Nine named math tracks plus grade-level subjects across 6 areas — Geometry as early as Grade 8.',
+        'Eight math courses, up to Honors Geometry in Grade 8, plus grade-level subjects in five other areas.',
       source: 'Country Day Middle School curriculum pages',
       sourceUrl: 'https://www.charlottecountryday.org/cd-education/middle-school/ms-curriculum',
       notPublished:
-        'Country Day publishes named Middle School courses only for mathematics; other disciplines are published as grade-level subjects. It publishes no Middle School course catalog.',
+        'Country Day describes its Middle School grade by grade, mostly as subjects rather than named courses, except in math. It publishes no Middle School course catalog.',
       departments: [
         {
           name: 'Mathematics',
           courses: [
             {
-              title: 'Fifth Grade Math',
+              title: 'Mathematics',
               tag: 'Gr 5',
               description:
-                'Addition, subtraction, multiplication, and division of whole numbers, decimals, and fractions, concluding with basic geometry.',
+                'Whole numbers, decimals, fractions, percents, polygons and the coordinate plane, applied to multi-step, real-world problems.',
             },
             {
-              title: 'Sixth Grade Math',
+              title: 'Mathematics',
               tag: 'Gr 6',
               description:
-                'The number line, values, operations with decimals and fractions, ratio and percent, and algebraic expressions and equations.',
+                'Number operations, algebraic expressions and equations, ratios, data, statistics and probability.',
             },
             {
-              title: 'Sixth Grade Pre-Algebra',
-              tag: 'Accelerated',
+              title: 'Honors Pre-Algebra',
+              tag: 'Honors · Gr 6–7',
               description:
-                'Number sense, fractions, factors, exponents, simplifying expressions, and solving and graphing linear equations.',
+                'The Pre-Algebra topics in greater depth and at a faster pace.',
             },
             {
               title: 'Pre-Algebra',
               tag: 'Gr 7',
               description:
-                'Number sense, fractions, factors, exponents, linear equations, ratios, proportions, percent, probability, and statistics.',
+                'Fractions, exponents, inequalities, proportions, percents, geometry, probability and statistics, leading to solving and graphing linear equations.',
             },
             {
-              title: 'Honors Pre-Algebra',
-              tag: 'Honors',
-              description: 'The same topics as Pre-Algebra covered in greater depth and at a faster pace.',
-            },
-            {
-              title: 'Honors Algebra 1',
-              tag: 'Honors',
+              title: 'Honors Algebra',
+              tag: 'Honors · Gr 7–8',
               description:
-                'Algebra foundations, linear functions and systems, exponents, polynomials, quadratics, radicals, and an introduction to geometry.',
+                'The Algebra topics in greater depth and at a faster pace.',
+            },
+            {
+              title: 'Honors Geometry',
+              tag: 'Honors · Gr 8',
+              description:
+                'Proofs, congruent and similar figures, right triangles, trigonometry, circles, area and volume, and coordinate geometry.',
             },
             {
               title: 'Algebra 8A',
               tag: 'Gr 8',
               description:
-                'Foundations of expressions and equations, properties of real numbers, linear equations and inequalities, systems, exponents and polynomials; students then move to Algebra 1 in 9th grade.',
+                'Core algebra topics at a deliberate pace, from equations to introductory quadratics, preparing students for Algebra 1.',
             },
             {
-              title: 'Algebra 1',
+              title: 'Algebra',
               tag: 'Gr 8',
               description:
-                'Algebra I covering algebra foundations, linear functions and systems, exponents, polynomials, quadratics, radicals, and an introduction to geometry.',
-            },
-            {
-              title: 'Geometry',
-              tag: 'Gr 8',
-              description:
-                'Placement for students who completed Honors Algebra I, studying deductive reasoning, proofs, trigonometry, and coordinate geometry.',
+                'Linear equations and functions, systems, exponents, polynomials, factoring, quadratic equations, radicals and data analysis.',
             },
           ],
         },
@@ -2426,74 +2422,81 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
           name: 'English & Social Studies',
           courses: [
             {
-              title: 'Language Arts & Social Studies (integrated)',
+              title: 'Language Arts',
               tag: 'Gr 5',
               description:
-                'An integrated program featuring cross-curricular reading to enhance understanding of the world and writing to communicate key ideas and opinions.',
+                'Nonfiction, fiction and poetry, with writing workshop, independent reading, grammar and vocabulary.',
             },
             {
-              title: 'Language Arts & Social Studies (integrated)',
+              title: 'Social Studies',
+              tag: 'Gr 5',
+              description:
+                'U.S. history from Indigenous peoples and the Age of Exploration through the Civil War and Reconstruction, using primary and secondary sources.',
+            },
+            {
+              title: 'Language Arts',
               tag: 'Gr 6',
               description:
-                'Students journey through the past learning about the creation and development of communities in global civilizations.',
+                'Literature and poetry on leadership, culture and the human experience, with memoir and other writing.',
+            },
+            {
+              title: 'Social Studies',
+              tag: 'Gr 6',
+              description:
+                'Ancient civilizations, including Mesopotamia, Egypt, India, Greece, Rome, Mesoamerica and West African empires.',
             },
             {
               title: 'English',
               tag: 'Gr 7',
               description:
-                'Further develops basic communication skills through the study of literature, reading strategies, and process writing.',
+                'Novels, short stories and poetry on identity, responsibility, technology and society, with analytical and creative writing.',
             },
             {
-              title: 'Social Studies',
+              title: 'World Geography',
               tag: 'Gr 7',
               description:
-                'Builds understanding of global geography and cultures while investigating the major turning points shaping the world through inquiry-based learning.',
+                'The five themes of geography applied to regions of the world, with an introduction to global organizations such as the United Nations.',
             },
             {
               title: 'English',
               tag: 'Gr 8',
               description:
-                'Uses both classic and contemporary literature to help foster a love of reading and writing.',
+                'Close reading of challenging texts, and analytical and creative writing with careful revision.',
             },
             {
-              title: 'Social Studies',
+              title: 'History',
               tag: 'Gr 8',
               description:
-                'Examines U.S. history from the late nineteenth century through the twentieth, from Reconstruction through Watergate.',
+                'How the United States has changed, from Reconstruction and immigration through World War II, the Civil Rights Movement and Watergate.',
             },
           ],
         },
         {
-          name: 'Science & Engineering',
+          name: 'Science',
           courses: [
             {
               title: 'Science',
               tag: 'Gr 5',
               description:
-                'Students become working scientists, making authentic connections to the world and constructing solutions using the engineering design process.',
+                'Hands-on investigations of the water cycle, matter, electricity, living things and flight, using the engineering design process.',
             },
             {
-              title: 'Science: Forces of Change',
+              title: 'Science',
               tag: 'Gr 6',
               description:
-                'Examines topics through the lens of Forces of Change while using the scientific method and the engineering design process.',
+                'Astronomy and geology, using the scientific method and the engineering design process.',
             },
             {
               title: 'Science',
               tag: 'Gr 7',
               description:
-                'Inquiry-based study of the human body covering energy, body systems, cells, genetics, natural selection, and energy transformations.',
+                'Life and physical science through the human body, including cells, genetics, energy, chemistry and waves, with the engineering design process.',
             },
             {
               title: 'Science',
               tag: 'Gr 8',
               description:
-                'An introduction to the multidisciplinary field of environmental science, using case studies to evaluate environmental issues.',
-            },
-            {
-              title: 'Engineering',
-              tag: 'Gr 5–8',
-              description: 'Built up step by step across the Middle School with design-thinking and prototyping work.',
+                'Environmental science, including biodiversity, water and air pollution, waste, climate change and population ecology.',
             },
           ],
         },
@@ -2504,19 +2507,19 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
               title: 'Spanish',
               tag: 'Gr 5–8',
               description:
-                'A proficiency-oriented course practicing reading, writing, listening, and speaking in interpretive, interpersonal, and presentational modes.',
+                'Listening, speaking, reading and writing through conversation, stories, authentic materials and projects.',
             },
             {
               title: 'French',
               tag: 'Gr 5–8',
               description:
-                'Develops language competency and cultural awareness through thematic units using authentic websites, videos, print, and maps.',
+                'Themed units build listening, speaking, reading and writing, with music and stories in the early grades and more independent conversation by Grade 8.',
             },
             {
-              title: 'Latin',
-              tag: 'Gr 5–8',
+              title: 'Latin I',
+              tag: 'Gr 7–8',
               description:
-                'Offered as one of the Middle School language options alongside French and Spanish.',
+                'A two-year course in Latin language and culture; students switch from French or Spanish, or qualify to take both.',
             },
           ],
         },
@@ -2527,32 +2530,37 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
               title: 'Visual Art',
               tag: 'Gr 5–8',
               description:
-                'Foundational visual-arts instruction expanding individual skill sets across the Middle School years.',
+                'A year-long course in Grades 5 and 6, and one of five arts students may choose for Grades 7 and 8.',
             },
             {
               title: 'Band',
               tag: 'Gr 5–8',
-              description: 'An instrumental ensemble in wind and percussion performance.',
+              description:
+                'All fifth graders try it for a trimester; students may then choose it in Grade 6, and again for Grades 7 and 8.',
             },
             {
               title: 'Choir',
               tag: 'Gr 5–8',
-              description: 'A vocal ensemble developing singing skills and musical understanding.',
+              description:
+                'Every fifth grader sings in it for a trimester. It is one of three music groups to pick from in Grade 6, and one of five arts for Grades 7 and 8.',
             },
             {
               title: 'Orchestra',
               tag: 'Gr 5–8',
-              description: 'Instrumental ensemble training for string players.',
+              description:
+                'Fifth graders spend one trimester in it. Sixth graders can make it their music group for the year, and older students can choose it for Grades 7 and 8.',
             },
             {
               title: 'Drama',
               tag: 'Gr 5–8',
-              description: 'Performing-arts instruction developing creative thinking and self-expression.',
+              description:
+                'All students take it for the full year in Grades 5 and 6. In Grades 7 and 8 it is one of the five arts they can focus on.',
             },
             {
               title: 'General Music',
               tag: 'Gr 5',
-              description: 'Musical fundamentals and concepts for all fifth-grade students.',
+              description:
+                'Students sing and play melodies, rhythms and chords on a variety of instruments.',
             },
           ],
         },
@@ -2563,51 +2571,55 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
               title: 'Physical Education',
               tag: 'Daily',
               description:
-                'A daily class focused on individual fitness improvement, cardiovascular endurance, physical strength, and exposure to various sports.',
+                'Daily classes in fitness and a variety of sports; eighth graders choose activities that fit their interests.',
             },
             {
               title: 'Health',
               tag: 'Gr 5',
               description:
-                'Instruction on human growth and development including reproductive systems and childbirth.',
+                'Human growth and development, and healthy relationships with friends and trusted adults.',
             },
             {
               title: 'Health',
               tag: 'Gr 6',
-              description: 'Focuses on nutrition, emphasizing "Food is Fuel" and how bodies use energy.',
+              description:
+                'Nutrition and how the body uses energy from food, with team-building activities in the spring.',
             },
             {
               title: 'Health',
               tag: 'Gr 7',
               description:
-                'Identity, stress management, coping skills, mental well-being, and decision making, including social-media impacts.',
+                'Identity, stress management, coping skills, mental well-being and responsible decision-making.',
             },
             {
               title: 'Health',
               tag: 'Gr 8',
-              description: 'Human growth and development, decision making, and reproductive systems.',
+              description:
+                'Human growth and development, and responsible decision-making.',
             },
             {
               title: 'Counseling',
               tag: 'Gr 5',
               description:
-                'Life-skills development addressing values, friendships, cooperation, decision-making, and social skills.',
+                'Monthly classes on naming emotions, setting goals, managing stress and solving conflicts.',
             },
             {
-              title: 'Counseling: Too Good For Drugs',
+              title: 'Counseling',
               tag: 'Gr 6',
-              description: 'A curriculum addressing decision-making and communication skills.',
+              description:
+                'Monthly classes on healthy choices, resisting peer pressure, goal setting and clear communication.',
             },
             {
-              title: 'Information Literacy',
-              tag: 'Gr 5–8',
-              description: 'Library-based research and digital-citizenship skills.',
-            },
-            {
-              title: 'Advisory',
+              title: 'Library Program',
               tag: 'Gr 5–8',
               description:
-                'Each student is assigned a faculty advisor providing academic and personal guidance and serving as a school-family communication link.',
+                'Independent reading, research and digital literacy, taught with classroom teachers.',
+            },
+            {
+              title: 'The Advisory Program',
+              tag: 'Gr 5–8',
+              description:
+                'A small group that meets daily with an advisor, who mentors each student and keeps in touch with the family.',
             },
           ],
         },
@@ -2617,10 +2629,10 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
       title: 'Upper School Courses',
       grades: 'Grades 9 – 12',
       teaser:
-        '117 course lines across 9 departments in the guide’s index — 23 AP courses AND 18 IB courses plus the full IB Diploma core. That is the 2025–26 guide; the 2026–27 profile counts 26 AP courses. Shown here as 121 entries, including five courses the guide describes but does not index.',
-      source: "Country Day Upper School Course Guide '25–26",
+        '120 course lines across 9 departments in the guide’s index — 25 AP courses AND 18 IB courses plus the full IB Diploma core. That is the 2026–27 guide; the 2026–27 profile counts 26 AP courses. Shown here as 125 entries, including four courses the guide describes but does not index.',
+      source: "Country Day Upper School Course Guide '26–27",
       sourceUrl:
-        'https://www.charlottecountryday.org/fs/resource-manager/view/bc87ead7-8dee-4694-ab5b-b04ebf5710de',
+        'https://www.charlottecountryday.org/fs/resource-manager/view/e9b6fbf5-c35e-4f7a-8b64-2c6cc747fb84',
       departments: [
         {
           name: 'English',
@@ -2677,12 +2689,6 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
               tag: 'Semester',
               description: 'A semester elective in original composition.',
             },
-            {
-              title: 'Intermediate & Advanced ESL',
-              tag: 'Year',
-              description:
-                'English-language-support courses, alongside ESL American History and ESL World History, which may substitute for English or History credit.',
-            },
           ],
         },
         {
@@ -2699,7 +2705,8 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
             {
               title: 'Honors Algebra II',
               tag: 'Honors',
-              description: 'A more in-depth Algebra II with more theory, plus trigonometry and rational functions; requires 90 in Geometry or 83 in Honors Geometry, plus teacher recommendation.',
+              description:
+                'Much of the same material as Algebra II in much greater depth, with unfamiliar, non-routine problems; requires 90 in Geometry or 83 in Honors Geometry, plus teacher recommendation.',
             },
             {
               title: 'Honors Algebra II/Precalculus',
@@ -2799,7 +2806,7 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
               title: 'Marine Biology',
               tag: 'Semester',
               description:
-                'Marine biology concepts including trophic dynamics and marine ecosystems, with an expected overnight Charleston data-collection trip.',
+                'Marine biology concepts including trophic dynamics and marine ecosystems, with a required overnight data-collection trip to Charleston.',
             },
             {
               title: 'Human Anatomy: External Structural Systems',
@@ -2822,26 +2829,27 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
             {
               title: 'Honors Chemistry I',
               tag: 'Honors',
-              description: 'Accelerated chemistry; requires 87 in Biology and 87 in a math course (83 in Honors), plus previous or concurrent Algebra II.',
+              description: 'Accelerated chemistry; requires 87 in Biology and 87 in a math course (85 in Honors), plus previous or concurrent Algebra II.',
             },
             {
               title: 'AP Chemistry',
               tag: 'AP',
-              description: 'College-level chemistry; requires 90 in Chemistry I or 85 in Honors Chemistry, plus previous or concurrent Precalculus.',
+              description: 'College-level chemistry; requires 90 in Chemistry I or 87 in Honors Chemistry, plus previous or concurrent Precalculus.',
             },
             { title: 'IB Chemistry SL', tag: 'IB SL', description: 'IB chemistry at standard level.' },
             { title: 'IB Chemistry HL', tag: 'IB HL', description: 'IB chemistry at higher level.' },
             { title: 'Physics I', tag: 'Year', description: 'Introductory physics.' },
             {
-              title: 'Honors Physics I',
-              tag: 'Honors',
-              description: 'A more analytical version of Physics I; requires 87 in the current full-year science course and 87 in math (83 in Honors for each), plus previous or concurrent Precalculus.',
+              title: 'AP Physics 1',
+              tag: 'AP',
+              description:
+                'College-level physics with lab work, covering motion, forces, energy, momentum, rotation and fluids. For grades 11–12, or Grade 10 with department approval. Requires 90 in Chemistry (87 in Honors), or 85 in Physics I or an AP science. Students also need 87 in math (85 in Honors), with Precalculus taken before or alongside.',
             },
             {
               title: 'AP Physics C: Mechanics, E&M',
               tag: 'AP',
               description:
-                'Calculus-based college physics in mechanics and electricity and magnetism; requires 90 in Physics I or 85 in Honors Physics, plus previous or concurrent AP or IB Calculus.',
+                'Calculus-based college physics in mechanics and electricity and magnetism, taken after a first physics course; requires AP or IB Calculus, already taken or alongside.',
             },
             {
               title: 'Astronomy: Solar Systems',
@@ -2865,7 +2873,7 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
               title: 'Organic Chemistry',
               tag: 'Post-AP',
               description:
-                'Replicates a semester of undergraduate organic chemistry with a full synthetic lab component; requires 83 in AP or IB Chemistry.',
+                'Replicates a semester of undergraduate organic chemistry with a full synthetic lab component; requires 87 in AP or IB Chemistry.',
             },
             {
               title: 'Honors Principles of Engineering',
@@ -2954,6 +2962,12 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
                 'Major themes from slavery in Africa and the Americas through abolition, the Harlem Renaissance, and the Civil Rights Movement.',
             },
             {
+              title: 'Honors Topics in Advanced Economics',
+              tag: 'Honors',
+              description:
+                'A one-semester, college-level course in microeconomics and macroeconomics, taught through lectures, discussion and case studies; for grades 11–12.',
+            },
+            {
               title: 'Education for Social Justice',
               tag: 'Gr 11–12',
               description:
@@ -2963,7 +2977,7 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
               title: 'IB Digital Society',
               tag: 'IB',
               description:
-                'Open to IB and non-IB students in 11th and 12th grade; requires 87 in the current history course (80 in honors) and previous or concurrent Precalculus.',
+                'How digital systems such as AI, data and algorithms shape society; open to IB and non-IB students in 11th and 12th grade. Requires 87 in the current history course (80 in honors) and previous or concurrent Precalculus.',
             },
           ],
         },
@@ -2974,7 +2988,7 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
               title: 'Honors Chinese I–V',
               tag: 'Honors',
               description:
-                'A five-level Honors Mandarin sequence; entry requires 87 in a current French, Spanish, or Latin class, or 80 in a current Honors class.',
+                'A five-level Honors Mandarin sequence; entry requires 90 in a current French, Spanish, or Latin class, or 85 in a current Honors class.',
             },
             { title: 'Chinese II', tag: 'Year', description: 'Non-honors second-level Mandarin.' },
             { title: 'IB Chinese', tag: 'IB', description: 'The IB Mandarin course.' },
@@ -2987,12 +3001,12 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
               title: 'Honors French II, III, IV',
               tag: 'Honors',
               description:
-                'Accelerated French; requires 93 in the current language class or 85 in current Honors.',
+                'Accelerated French; requires 93 in the current language class or 87 in current Honors.',
             },
             {
               title: 'AP French Language & Culture',
               tag: 'AP',
-              description: 'College-level French language and culture; requires 87 in Level 4 Honors.',
+              description: 'College-level French language and culture; requires 90 in Level 4 Honors.',
             },
             { title: 'IB French HL', tag: 'IB HL', description: 'IB French at higher level.' },
             { title: 'Spanish I–V', tag: 'Year', description: 'A five-level Spanish sequence.' },
@@ -3042,6 +3056,12 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
               description: 'A percussion performance ensemble.',
             },
             {
+              title: 'Chime Ensemble',
+              tag: 'Semester',
+              description:
+                'Students play hand chimes as a group while learning to read music; no musical training is needed.',
+            },
+            {
               title: 'AP Music Theory',
               tag: 'AP',
               description:
@@ -3057,7 +3077,7 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
               title: 'Acting/Directing II',
               tag: 'Gr 10–12',
               description:
-                'Advanced acting and directing across Stanislavsky, Strasberg, Adler, and Meisner approaches in workshop format.',
+                'Advanced acting and directing in a workshop, where students create original work and apply techniques to scripts across a range of genres.',
             },
             {
               title: 'Theater Workshop',
@@ -3067,12 +3087,14 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
             {
               title: 'Improvisation I',
               tag: 'Semester',
-              description: 'In-depth study of short- and long-form improvisation plus sketch writing.',
+              description:
+                'An in-depth introduction to responding spontaneously to ideas and situations, building ensemble skills, nonverbal communication and risk-taking.',
             },
             {
               title: 'Improvisation II',
               tag: 'Semester',
-              description: 'Advanced improvisation building on Improvisation I.',
+              description:
+                'Refines performance skills and original work, and looks at the history of improvisational theater.',
             },
             {
               title: 'IB Theatre Arts (SL, HL)',
@@ -3098,6 +3120,12 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
               title: 'Architectural Design Studio',
               tag: 'Semester',
               description: 'A studio course in architectural design.',
+            },
+            {
+              title: 'Architectural Design Studio II',
+              tag: 'Gr 11–12',
+              description:
+                'Building materials, construction methods and three-dimensional design, with hands-on Maker Space projects; follows the first studio.',
             },
             {
               title: 'Special Projects in Visual Arts',
@@ -3151,10 +3179,16 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
           name: 'Technology & Computer Science',
           courses: [
             {
-              title: 'Exploring Computer Science',
+              title: 'Intro to Python & Logic',
               tag: 'Semester',
               description:
-                'The breadth of computer science including Python programming, web page design, data analysis, phone apps, and ethical issues in computing.',
+                'Writing and debugging code in Python, for grades 9–12; no coding experience is needed.',
+            },
+            {
+              title: 'AP Computer Science Principles',
+              tag: 'AP',
+              description:
+                'How the internet works, how data is used and protected, and how algorithms shape decisions, with programming projects; requires 90 in Geometry or 85 in Honors Geometry, and no coding experience.',
             },
             {
               title: 'AP Computer Science A',
@@ -3163,10 +3197,10 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
                 'Follows the College Board syllabus in Java, emphasizing problem-solving, object-oriented methodologies, algorithms, and container classes.',
             },
             {
-              title: 'Advanced Topics in Computer Science',
+              title: 'Buccaneer Software Studio – Honors',
               tag: 'Honors',
               description:
-                'Data structures in Java, then student-designed projects presented before the academic council; requires AP Computer Science and a project proposal approved at registration.',
+                'Students who have finished AP Computer Science A work as a software team to build apps, web platforms and other large programs.',
             },
           ],
         },
@@ -3180,16 +3214,22 @@ const CHARLOTTE_COUNTRY_DAY: CourseOfferings = {
                 'A required transition course covering goal setting, time management, decision-making, media literacy, leadership, wellness, and identity development.',
             },
             {
+              title: 'Ethical Leadership in Practice: Centering Student Voice',
+              tag: 'Gr 10–12',
+              description:
+                'Students study leadership theories and apply them to real questions at the school, then make recommendations to school leaders; taught by the Head of School.',
+            },
+            {
               title: 'IB Theory of Knowledge',
               tag: 'IB core',
               description:
                 'A junior-year IB core course analyzing personal and shared knowledge using the knowledge framework.',
             },
             {
-              title: 'Public Speaking and Professional Communication',
+              title: 'Public Speaking',
               tag: 'Semester',
               description:
-                'Builds confidence before an audience and proficiency organizing content for varied speech categories, interviews, and active listening.',
+                'Students write their own talks and presentations, practice in front of a small class, and learn from recordings and feedback.',
             },
             {
               title: 'IB Extended Essay & CAS',

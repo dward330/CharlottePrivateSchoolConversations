@@ -1,5 +1,8 @@
 # Charlotte Country Day School — Course Offerings
 
+> **Superseded for the app (2027-01-02):** the app moves to the 2026-27 guide and the rewritten Middle School pages. See `Charlotte Country Day - Course Offerings - Curriculum Guide Full Descriptions 2026-2027.md`.
+
+
 **Provenance**
 
 - **Compiled by:** Claude Code deep research pass, at Derrick's request
@@ -273,10 +276,10 @@ Visual Art).
 ### Physical Education, Health & Advisory
 
 - **Physical Education** — *Gr 5-8 · Daily* — A daily class focused on individual fitness improvement, cardiovascular endurance, physical strength, and exposure to various sports.
-- **Health** — *Gr 5* — Instruction on human growth and development including reproductive systems and childbirth.
+- **Health** — *Gr 5* — Human growth and development. [shortened 2027-01-02: E-for-everyone rule]
 - **Health** — *Gr 6* — Focuses on nutrition, emphasizing "Food is Fuel" and how bodies use energy.
 - **Health** — *Gr 7* — Identity, stress management, coping skills, mental well-being, and decision making, including social-media impacts.
-- **Health** — *Gr 8* — Human growth and development, decision making, and reproductive systems.
+- **Health** — *Gr 8* — Human growth and development, and decision making. [shortened 2027-01-02: E-for-everyone rule]
 - **Counseling** — *Gr 5* — Life-skills development addressing values, friendships, cooperation, decision-making, and social skills.
 - **Counseling: Too Good For Drugs** — *Gr 6* — A curriculum addressing decision-making and communication skills.
 - **Information Literacy** — *Gr 5-8* — Library-based research and digital-citizenship skills.

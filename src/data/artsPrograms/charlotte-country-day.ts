@@ -81,7 +81,7 @@ export const charlotteCountryDay: ArtsProgram = {
         name: 'Upper School',
         grades: '9–12',
         items: [
-          'Concert Choir, Chamber/Honors Choir, Symphonic Band, Honors Symphonic Band, Orchestra, Honors Orchestra, Percussion Ensemble, Piano class',
+          'Concert Choir, Chamber/Honors Choir, Symphonic Band, Honors Symphonic Band, Orchestra, Honors Orchestra, Percussion Ensemble, Chime Ensemble, Piano class',
           'AP Music Theory; AP art courses including AP Sculpture; IB art courses including IB Theatre Arts',
           'Visual arts span drawing, painting, printmaking, mixed media, 3-D design, sculpture, film and digital photography, computer graphics, animation and filmmaking',
           'A three-show theatre season plus a technical-theatre track in set, lighting, sound and stage management',
@@ -237,7 +237,7 @@ export const charlotteCountryDay: ArtsProgram = {
       },
       {
         label: 'Entry-level groups — Upper School',
-        ensembles: ['Concert Choir', 'Symphonic Band', 'Orchestra', 'Percussion Ensemble', 'Piano class'],
+        ensembles: ['Concert Choir', 'Symphonic Band', 'Orchestra', 'Percussion Ensemble', 'Chime Ensemble', 'Piano class'],
       },
       {
         label: 'Middle School — non-auditioned, in the daily curriculum',
@@ -253,7 +253,7 @@ export const charlotteCountryDay: ArtsProgram = {
       },
     ],
     boardNote:
-      'Chris Rydel directs Upper School instrumental music. The school does not name a choral director or arts department chair on its site. The school counts eight ensembles. The board here lists 15 groups and classes across both divisions, including Piano class, General Music and AP Music Theory, so it counts more broadly than the school does. The school does not say how students join the Middle School Chamber Orchestra. The Upper School course guide sets an audition for all four honors groups. Symphonic Band and Orchestra take students from the Middle School programs, or others by audition. Percussion Ensemble needs no musical experience.',
+      'Chris Rydel directs Upper School instrumental music. The school does not name a choral director or arts department chair on its site. The school counts eight ensembles. The board here lists 16 groups and classes across both divisions, including Piano class, General Music and AP Music Theory, so it counts more broadly than the school does. The school does not say how students join the Middle School Chamber Orchestra. The Upper School course guide sets an audition for all four honors groups. Symphonic Band and Orchestra take students from the Middle School programs, or others by audition. Percussion Ensemble and Chime Ensemble need no musical experience.',
     ladderTitle: 'The honors ladder — how far it goes',
     ladder: [
       {
