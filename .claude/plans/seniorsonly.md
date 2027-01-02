@@ -188,17 +188,17 @@ None for the skill. The Skills Guide artifact is private and its update is a sta
 
 ## Verification
 
-- [ ] `git diff --stat main` lists only the files above.
-- [ ] `grep -n -- "--seniors-only" .claude/skills/athlete-commits/SKILL.md .claude/SKILLS.md .claude/docs/skills-guide.html`
+- [x] `git diff --stat main` lists only the files above.
+- [x] `grep -n -- "--seniors-only" .claude/skills/athlete-commits/SKILL.md .claude/SKILLS.md .claude/docs/skills-guide.html`
       hits all three files.
-- [ ] `grep -n "Gaston Day today" .claude/skills/athlete-commits/SKILL.md` finds nothing.
-- [ ] `npm run check:addschool` passes (it reads every skill folder).
-- [ ] Dry read, no web requests: follow the skill for `/athlete-commits cannon --seniors-only`. It
+- [x] `grep -n "Gaston Day today" .claude/skills/athlete-commits/SKILL.md` finds nothing.
+- [x] `npm run check:addschool` passes (it reads every skill folder).
+- [x] Dry read, no web requests: follow the skill for `/athlete-commits cannon --seniors-only`. It
       must lead to the Class of 2027 file, six `'27` rows, a cell of `6`, only current-season
       rosters, one file to write and the plan name `cannonseniors`. Repeat it with a pretend date of
       15 August 2027: the class guard must stop the card change.
-- [ ] Dry read for `/athlete-commits cannon` with no flag: same steps as before this plan.
-- [ ] The live Skills Guide shows the new text after republishing.
+- [x] Dry read for `/athlete-commits cannon` with no flag: same steps as before this plan.
+- [x] The live Skills Guide shows the new text after republishing.
 
 A full `npm run build` is not needed: no file it reads changes, apart from what
 `check:addschool` covers.
@@ -223,3 +223,21 @@ Built as planned, with two corrections to the brief in step 6, both found while 
 
 Also changed for consistency: the hard constraint on verbal commitments no longer says a row stays
 uncounted "until they sign".
+
+### Adversarial review 2027-01-01
+
+Pass 1: 8 found, 7 confirmed, 7 fixed, 0 declined, 1 rejected. Pass 2, on those fixes: 2 found,
+2 confirmed, 2 fixed. Pass 3, on the pass-2 fixes: nothing found. Pass 4 skipped: nothing changed
+after pass 3. Nothing is open.
+
+- Pass 1 #1 (must-fix), `SKILLS.md` called Chrome both required and optional: fixed.
+- Pass 1 #2, the mode never sent a run to LaxNumbers or SwimSwam: fixed.
+- Pass 1 #3, the class guard was wrong in June after a roll: fixed, the guard now has three cases.
+- Pass 1 #4, the senior pass said to search and write files for every school: fixed.
+- Pass 1 #5, the live Skills Guide was not republished: rejected, it was waiting for final wording.
+  Republished and read back the same day.
+- Pass 1 #6, both guides left out the card sentences that can change: fixed.
+- Pass 1 #7, "extend" the class file when a new class has none: fixed, "write or extend".
+- Pass 1 #8, the "not yet signed" code comment goes stale on a signing: fixed, in the brief.
+- Pass 2 #1, `SKILLS.md` still said the pass searches for every school: fixed.
+- Pass 2 #2, `SKILLS.md` left out the guard's June case: fixed.
