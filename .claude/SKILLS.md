@@ -598,7 +598,7 @@ a student, or deploy.
 **Build, extend or refresh one school's Course Offerings area (the Lower, Middle and Upper
 School course cards) from the school's own course lists, and hand the work to `/plan`.**
 
-`.claude/skills/course-offerings/SKILL.md` · added 2027-01-02 · updated 2027-01-02 (`--all` is now the full refresh for every school; the light check moved to `--all --editions-only`) · supporting files:
+`.claude/skills/course-offerings/SKILL.md` · added 2027-01-02 · updated 2027-01-02 (`--all` is now the full refresh for every school; the light check moved to `--all --editions-only`; a same-hash file no longer counts as unchanged until a search finds no newer edition) · supporting files:
 `sources.md` (where each school publishes each level's courses, how it is read and counted, and
 what went wrong last time; updated by every run) and `survey.mjs` (a read-only report that
 picks the mode and prints the go / no-go bar)
@@ -623,7 +623,7 @@ new school.
 | **0** | Tells the developer to **turn on Claude in Chrome**. School pages need it; catalog PDFs mostly answer `curl`, and are never read with WebFetch. |
 | **1** | Asks which school; refuses one not in `schools.json`. Runs `survey.mjs` and **takes the mode from it**: build (no course data), add-level (a level the school teaches has no card) or refresh. |
 | **2** | Reads the school's `sources.md` entry, its block in `courseOfferings.ts`, its records, the three Compare cells and their counting comments, its `courseSubjects.ts` row and the `course-offerings` entry in `data_dependents.json`. |
-| **3** | The **page census**, then **which edition is posted** per level: the year on the cover, the file's SHA-256 against the record's (the same hash means no change), or the tile titles for an undated page. **A new edition stops and asks.** |
+| **3** | The **page census**, then **which edition is posted** per level: the year on the cover, the file's SHA-256 against the record's, or the tile titles for an undated page. It first **looks for a newer edition** on the school's other pages and in one search of its domain, because the same hash proves only that the cited file has not changed. **A new edition stops and asks.** |
 | **4** | **Pulls each level by its channel**: text PDF, two-column PDF, flipbook with a PDF behind it, Issuu page images, a flipbook read on screen, click-to-open tiles, division pages or a profile table. Six checks before any "not published". |
 | **5** | **Census and diff.** Counts by course header with the school's own rule, then classes every row ADDED, DROPPED, RENAMED, MOVED, TAG, DESCRIPTION or STRUCTURE. Descriptions use the `coursecensus` verdicts. |
 | **6** | **Every surface**: the teaser, `guideYear`, source and link; the three Compare cells; `courseSubjects.ts`; the Arts claims and Compare's subject aliases; the STEM record; the Arts, College Support, Global Exposure and Faith cards that restate courses. |
@@ -632,8 +632,8 @@ new school.
 | **9** | Reports, then invokes `/plan` as `<short slug>courses`. With no differences, says so in one line and stops. |
 | **Add-level** | Researches the one level with all six checks, decides its grain, compares it with the thinnest card shipped at that level, and gives GO, GO-thin (the user decides) or NO-GO (a confirmed absence, recorded). On a GO the brief appends the division and adds a NEW flag. |
 | **B1–B8** | **Build mode**: the levels and the school's own grade bands, the sources, each level's grain, the count rule, re-verification, a go / no-go (at least one level with a named list), records and a build brief with the wiring list. |
-| **`--all`** | The **full refresh for every school**, one after another (user, 2027-01-02: a light sweep does not get all the data). Each school gets the whole single-school pass; only a file with the same hash as the record is skipped. Progress is saved after every level in `reports/course-offerings/all/PROGRESS.md`, so a run picks up where it stopped. New editions and gone sources are put to the user in one round at the end, then one plan, `allcourses<mon><yy>`. |
-| **`--all --editions-only`** | The quick check: does each level's link still resolve, which edition is posted, and is a missing level now published. One shared record; names the schools due a full run. It cannot say a school is unchanged. |
+| **`--all`** | The **full refresh for every school**, one after another (user, 2027-01-02: a light sweep does not get all the data). Each school gets the whole single-school pass; a level is skipped only when its file has the same hash as the record and no newer edition was found. Progress is saved after every level in `reports/course-offerings/all/PROGRESS.md`, so a run picks up where it stopped. New editions and gone sources are put to the user in one round at the end, then one plan, `allcourses<mon><yy>`. |
+| **`--all --editions-only`** | The quick check: does each level's link still resolve, which edition is posted (with the same search for a newer one), and is a missing level now published. One shared record; names the schools due a full run. It cannot say a school is unchanged. |
 
 > **⚠️ "Not published" has been wrong at five of fourteen schools.** Covenant Day, Charlotte
 > Latin, Carmel Christian, Hickory Grove and Trinity were each first recorded as publishing

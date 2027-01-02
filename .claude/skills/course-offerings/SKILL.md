@@ -165,13 +165,29 @@ counseling page and the school profile. Open each in the tab and class it with
 `/site-recheck` Step 3's five classes: **live, redirected, moved, reduced, gone**. A redirect
 that lands on the homepage or the academics hub is **gone**.
 
+**Look for a newer edition first, at every level whose source is a file or a flipbook.** The link
+the app cites can keep opening the same file after a newer one is posted under a different link.
+Country Day's curriculum page still linked 2025-26 on 2027-01-02, nine months after its 2026-27 catalogue was
+made, and only the Back-to-School page linked the new one. So open all of these:
+
+1. the curriculum or course-selection page, and every other page that links the cited file;
+2. the back-to-school or parent-resources page of each division, the counseling page and the
+   school profile;
+3. one web search limited to the school's own domain and its file host, for the next school year
+   ("2026-27 course catalogue"). A hit is a lead: open it on the live site and check the school's
+   name inside the file.
+
+Write in the record which were opened and what each links. If one could not be opened, the level
+is **newer edition not ruled out**, never "unchanged".
+
 **Which edition is posted.** For each level, work out what the school publishes today:
 
 - the year on the link text, the cover and the page footers (the cover wins over the PDF's
   metadata: Country Day's file still says 2023-24 inside);
 - the file itself. Follow the school's permalink, download the PDF and take its SHA-256, page
-  count and creation date. **The same hash as the record means that level has not changed**,
-  and its census can be skipped;
+  count and creation date. The same hash as the record proves only that **this file** has not
+  changed. **The level is unchanged, and its census can be skipped, only when the search above
+  also found no newer edition**;
 - for an undated page (Charlotte Latin, every tile-based school), the list of tile or post
   titles against the record.
 
@@ -473,8 +489,10 @@ is where most Lower and Middle School cards come from, and it counts nothing. **
 tokens run short, cover fewer schools in the sitting, never less of a school.**
 
 **The one safe skip.** A level whose source is a file with the **same SHA-256 as the record**
-has not changed, so its pull and census are skipped and the record gets a dated line saying so.
-That holds only when the record's text came from that file. A page, a tile set or a flipbook
+**and for which Step 3's search found no newer edition** has not changed, so its pull and census
+are skipped and the record gets a dated line saying so, with the pages searched. The hash alone is
+never enough: it cannot see a newer catalog posted under another link. The skip also holds only
+when the record's text came from that file. A page, a tile set or a flipbook
 read on screen has no hash and is always re-read in full. Step 6 still runs for the school if
 any of its levels changed.
 
@@ -544,9 +562,10 @@ The quick look, for when the question is only "has anyone posted a new catalog?"
 refresh and **it cannot say a school is unchanged**.
 
 Run the survey with no school. Then, for every school, serially per host and paced as Step 0
-says, open each level's source link and the page that links it. Read only: does the link
-still resolve, which edition is posted (year, file hash, or the tile titles for an undated
-page), and whether the school now shows a course source for a level that has no card.
+says, open each level's source link and the page that links it, and run Step 3's search for a
+newer edition. Read only: does the link still resolve, which edition is posted (year, file hash,
+or the tile titles for an undated page), and whether the school now shows a course source for a
+level that has no card.
 
 Print one row per school: **new edition posted**, **same edition, file changed**, **source
 moved**, **a missing level may now be published**, or **nothing seen at this depth**. Write
@@ -578,9 +597,13 @@ It asks nothing, plans nothing and counts no courses.
 > back for Charlotte Latin, and Trinity Episcopal in Richmond has an AP catalog. Check the
 > school's name inside the file.
 
+> **The cited link never moved, and a newer catalog was up.** Country Day gave its 2026-27
+> catalogue a new link and left the old link on 2025-26, hash and all. A hash check alone would
+> have called the level unchanged.
+
 > **An old edition stays live.** Country Day's 2022-23 catalogue and Charlotte Christian's
-> 2019-20 guide still answer at public addresses. The edition is the one the school's own
-> pages link today.
+> 2019-20 guide still answer at public addresses. The edition is the newest one that any of the
+> school's own pages links today.
 
 > **The record may mirror the app.** Five schools' first records held the app's own condensed
 > sentences, so they could not show a description that had drifted. Only a record holding the
