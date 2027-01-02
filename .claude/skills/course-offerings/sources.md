@@ -22,7 +22,7 @@ before opening the site.
 | **Text PDF, page by page** | `curl`, then `pdfplumber` page by page | Providence Day (Upper and Middle) |
 | **Flipbook with a PDF behind it** (Heyzine) | Open the flipbook page in Chrome, find the backing PDF on the viewer's CDN, then `pdftotext -layout` | Hickory Grove (Upper and Middle) |
 | **Flipbook with no text** (Issuu) | Download every page image, OCR with the macOS Vision framework, read table pages from the image by hand | Davidson Day |
-| **Flipbook read on screen** (Calaméo) | Read every page in Chrome. The text is not machine-readable | Carmel Christian (High School) |
+| **Flipbook read on screen** (Calaméo) | Read every page in Chrome. The text is not machine-readable | Carmel Christian (all three) |
 | **Click-to-open tiles** (Finalsite posts) | The tile text is not in the page HTML. In Chrome, open each tile and read `textContent`, or fetch `/fs/elements/<element id>?is_popup=true&post_id=<post id>&show_post=true` from a tab on the same site | Covenant Day (all three), Charlotte Latin (all three), Trinity Episcopal, Providence Day (Lower) |
 | **Per-grade or division pages** | Read in Chrome. Drop navigation, staff lists and footers | Cannon, Country Day, Charlotte Christian, Davidson Day, Gaston Day, Charlotte Prep, SouthLake (Lower and Middle) |
 | **A table in the school profile** | `pdftotext -layout` the profile. Used only when the school has no catalog | Gaston Day (Upper), Covenant Day (three extra High School entries) |
@@ -50,22 +50,37 @@ on the school's other pages (back-to-school, counseling).
 
 ## Carmel Christian School
 
-- **High School (9–12).** The *High School Course Description Guide*, a Calaméo flipbook linked
-  from the High School curriculum page. Edition in the app: **2027–28** (user decision,
-  2026-12-19, plan `carmelrefresh`; the school's pages linked only that edition). Every page is read
-  in Chrome. The app's descriptions are short summaries written from each title, because the guide's
-  prose cannot be copied out: keep that convention.
-- **Middle (6–8).** The Middle School curriculum page (`apps/pages/index.jsp?uREC_ID=487132…`): a
-  named course list on the page, plus a linked Middle School Curriculum Guide.
-- **Lower (K–5).** The *Elementary School Course Description Guide* (12 pages), first supplied by
-  the user as a PDF, cited at <https://www.carmelchristian.org/academics-elementary>. The public
-  elementary pages carry subject labels only.
-- **Count.** 90 entries, one per level (Standard, Honors and AP are three), 9 departments, 16 AP.
+- **All three guides are Calaméo flipbooks**, read on screen in Chrome: press Right to turn the page,
+  then zoom each half. Every page is legible, prose included. The text cannot be copied by a script.
+- **High School (9–12).** The *High School Course Description Guide*, 24 pages,
+  <https://www.calameo.com/read/0032036193f3204704d93>, linked from the High School curriculum page
+  (`uREC_ID=587939`). Edition: **2027–28** (user decision, 2026-12-19, plan `carmelrefresh`). Read
+  again in full 2027-01-02: no change.
+- **Middle (6–8).** The *Middle School Course Description Guide*, 17 pages,
+  <https://www.calameo.com/read/003203619afed2d83d614>, linked from the Middle School curriculum page
+  (`uREC_ID=587938`). Edition: **2026–27** (user decision, 2027-01-02, plan `carmelcourses`). The
+  Electives page (`uREC_ID=587932`) carries the same electives.
+- **Lower (K–5).** The *Elementary School Course Description Guide*, 12 pages,
+  <https://www.calameo.com/read/003203619741f2e73179f>, linked from the Elementary curriculum page
+  (`uREC_ID=587952`). Edition: 2026–27. <https://www.carmelchristian.org/academics-elementary> does not
+  link it, so do not cite that page.
+- **Look for a new edition here first:** <https://www.calameo.com/accounts/3203619> lists every guide
+  the school has put on Calaméo, with dates.
+- **Count.** High School: 90 entries, one per level (Standard, Honors and AP are three), 9
+  departments, 16 AP. Pathways is a level on the p. 4 grid only. Middle School: one row per class on the
+  p. 2 grid (user decision, 2027-01-02), 54 rows. Foundational Spanish is printed twice and counted once.
+- **Descriptions.** One sentence from the guide's own text for each course (user decision, 2027-01-02).
+  They were written from titles alone before that, on the wrong belief that the guide could not be read.
 - **Traps.** The first pass said "High School only". The Middle School list was on its page all
-  along. The school rotates file names each year: list the domain's real URLs in the Wayback CDX
-  index before calling a document missing. Division order is High, Middle, Lower.
-- **Noticed 2027-01-02.** `guideYear` still reads `2026-27` while the High School card cites the
-  2027–28 guide. Check it on the next run.
+  along. Division order is High, Middle, Lower.
+  Older curriculum pages (`uREC_ID=487131`, `487132`, `487133`) stay live and link old guides: use the
+  `5879xx` pages in the school's own menu. A book can change edition at the same address (the
+  2026–27 Middle School book is dated March 2025), so read the cover, not the link.
+  **The Middle School grid is not the whole guide**: it prints "Spanish 7", and the class page prints
+  "Spanish 1-A". Read the class pages before calling a title gone.
+  The December "Moving to Middle" booklet has a course grid too. It is an admissions piece, not an edition.
+- **`guideYear`** is one value for the school and is not shown on the page. It follows the High School
+  guide.
 
 ## Charlotte Catholic High School
 

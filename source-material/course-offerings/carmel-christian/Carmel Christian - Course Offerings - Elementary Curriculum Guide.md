@@ -74,3 +74,13 @@ Carolina history through Reconstruction (Gr 4) → early American history 1400s�
   guide's descriptions.
 - "Portrait of a CCS Graduate" (Relational, Prepared, Responsible, Gospel-Driven,
   Passionate) is mission framing, not a course — not ingested as a course.
+
+## Method
+
+### Re-verification 2027-01-02 (/course-offerings)
+
+- The live guide is https://www.calameo.com/read/003203619741f2e73179f ("2026-2027 ES Curriculum Guide", dated 2026-07-22, 12 pages), linked from the current Curriculum - Elementary page, https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=587952&type=d&pREC_ID=1133018
+- All 12 pages were read on screen. It is the same guide as the PDF behind this record: cover 2026-2027, footers still 2025-2026, the same five core subjects by grade and the same six Special Areas. **All 11 app rows match. No change to the text**
+- **The app's link is wrong.** https://www.carmelchristian.org/academics-elementary opens, but it does not link the guide. Cite the guide's own address instead. The Arts card uses the same link
+- The Specials page, https://www.carmelchristian.org/apps/pages/?type=d&uREC_ID=587931&pREC_ID=1133075, carries the same text for the six Special Areas
+- No 2027-28 Elementary guide was found on the school's pages, on https://www.calameo.com/accounts/3203619 or in a search limited to the two sites

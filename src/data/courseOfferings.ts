@@ -6560,18 +6560,16 @@ const DAVIDSON_DAY: CourseOfferings = {
 }
 
 /* ── Carmel Christian School ────────────────────────────────────────────────
-   2026-27 High School Curriculum Guide / Course Descriptions (~78 course
-   titles across 9 departments, 16 AP courses incl. AP Capstone). Carmel
-   Christian publishes named courses for the High School only (grades 9–12);
-   Lower and Middle School are not published as named course lists, so no
-   division card is shipped for them. A subject offered at Standard, Honors and
-   AP is transcribed as three distinct titles, matching how the school lists
-   them. Course descriptions in the Calaméo flipbook are token-gated and not
-   machine-readable; catalog titles were recovered char-for-char from the
-   school's HS Course Descriptions page, the 2026-27 Graduation Requirements
-   PDF, and the 2025 HS Profile. */
+   High School: the 2027-28 Course Description Guide, one entry per level (a
+   subject offered at Pathways, Standard, Honors or AP is a separate entry for
+   each). Middle School: the 2026-27 guide, one row per class on its p. 2 grid.
+   Lower School: the 2026-27 guide, one row per subject, since it describes
+   subjects by grade rather than titled courses. All three are Calaméo
+   flipbooks with no text layer, read on screen page by page; the descriptions
+   are our short summaries of them. */
 const CARMEL_CHRISTIAN: CourseOfferings = {
-  guideYear: '2026-27',
+  // Follows the High School guide.
+  guideYear: '2027-28',
   divisions: [
     {
       title: 'High School Courses',
@@ -6580,7 +6578,8 @@ const CARMEL_CHRISTIAN: CourseOfferings = {
       // guide 2026-12-19 (plan carmelrefresh, user decision), read page by page in Chrome and saved in
       // the research record. One entry per level. Math 1 and Math 4 are counted as Standard plus the
       // bulleted Pathways level, like the guide's other paired courses: the count's only judgment.
-      // Descriptions come from the guide's titles only.
+      // Descriptions are our short summaries of the guide's text (plan carmelcourses, 2027-01-02). The guide
+      // lists Pathways on its p. 4 grid and describes it nowhere, so those rows say only that it is offered.
       teaser:
         '90 course entries (67 distinct titles) across 9 departments — including 16 Advanced Placement courses — from the school’s 2027-28 Course Description Guide.',
       source: 'Carmel Christian 2027-2028 High School Course Description Guide',
@@ -6590,136 +6589,136 @@ const CARMEL_CHRISTIAN: CourseOfferings = {
           name: 'Bible',
           courses: [
             // Grade per course: the 2026-27 High School Graduation Requirements PDF (Freshman to Senior Year under "Bible (4)").
-            { title: 'Biblical Foundations', tag: 'Gr 9', description: 'A Bible course in biblical foundations.' },
-            { title: 'Apologetics', tag: 'Gr 10', description: 'A Bible course in apologetics (explaining and defending the faith).' },
-            { title: 'Introduction to Worldviews', tag: 'Gr 11', description: 'An introductory Bible course on worldviews.' },
-            { title: 'Understanding the Culture', tag: 'Gr 12', description: 'A Bible course on understanding the culture.' },
+            { title: 'Biblical Foundations', tag: 'Gr 9', description: 'The nature and authority of Scripture, the Bible as one story, and the principles of Christian living.' },
+            { title: 'Apologetics', tag: 'Gr 10', description: 'How to explain and support the Christian faith, and how it answers questions raised in modern society.' },
+            { title: 'Introduction to Worldviews', tag: 'Gr 11', description: 'The Christian worldview beside five others: secularism, Marxism, postmodernism, new spirituality and Islam.' },
+            { title: 'Understanding the Culture', tag: 'Gr 12', description: 'The final Bible course, on applying a Christian worldview to current issues and everyday conversations.' },
           ],
         },
         {
           name: 'English',
           courses: [
-            { title: 'Genres and Themes', tag: 'Pathways', description: 'The Pathways track of Genres and Themes.' },
-            { title: 'Genres and Themes', tag: 'Standard', description: 'The standard track of Genres and Themes.' },
-            { title: 'Genres and Themes', tag: 'Honors', description: 'The honors track of Genres and Themes.' },
-            { title: 'American Literature', tag: 'Pathways', description: 'The Pathways track of the American-literature year.' },
-            { title: 'American Literature', tag: 'Standard', description: 'The standard track of the American-literature year.' },
-            { title: 'American Literature', tag: 'Honors', description: 'The honors track of the American-literature year.' },
-            { title: 'British Literature', tag: 'Pathways', description: 'The Pathways track of the British-literature year.' },
-            { title: 'British Literature', tag: 'Standard', description: 'The standard track of the British-literature year.' },
-            { title: 'British Literature', tag: 'Honors', description: 'The honors track of the British-literature year.' },
-            { title: 'World Literature', tag: 'Pathways', description: 'The Pathways track of the world-literature year.' },
-            { title: 'World Literature', tag: 'Standard', description: 'The standard track of the world-literature year.' },
-            { title: 'World Literature', tag: 'Honors', description: 'The honors track of the world-literature year.' },
-            { title: 'AP English Language & Composition', tag: 'AP', description: 'College-level English language and composition.' },
-            { title: 'AP English Literature & Composition', tag: 'AP', description: 'College-level literary analysis and composition.' },
+            { title: 'Genres and Themes', tag: 'Pathways', description: 'Genres and Themes at the Pathways level, offered beside the standard and honors levels.' },
+            { title: 'Genres and Themes', tag: 'Standard', description: 'Short stories, novels, poetry and drama, with writing, presentations, grammar and vocabulary.' },
+            { title: 'Genres and Themes', tag: 'Honors', description: 'The Genres and Themes course in greater depth, with more independent reading and more complex writing.' },
+            { title: 'American Literature', tag: 'Pathways', description: 'American Literature at the Pathways level, offered beside the standard and honors levels.' },
+            { title: 'American Literature', tag: 'Standard', description: 'Prose and poetry by American writers from the major periods, read in the context of each writer’s life and times.' },
+            { title: 'American Literature', tag: 'Honors', description: 'The American Literature course in greater depth, with more independent reading and more advanced concepts.' },
+            { title: 'British Literature', tag: 'Pathways', description: 'British Literature at the Pathways level, offered beside the standard and honors levels.' },
+            { title: 'British Literature', tag: 'Standard', description: 'British writing from the Anglo-Saxon period to the early 20th century, with the history behind each work and several kinds of writing.' },
+            { title: 'British Literature', tag: 'Honors', description: 'The British Literature course in greater depth, with more independent reading and more complex writing.' },
+            { title: 'World Literature', tag: 'Pathways', description: 'World Literature at the Pathways level, offered beside the standard and honors levels.' },
+            { title: 'World Literature', tag: 'Standard', description: 'Major works from many cultures and genres, with regular writing and class discussion at the center.' },
+            { title: 'World Literature', tag: 'Honors', description: 'The World Literature course in greater depth, with more independent reading, complex writing and abstract ideas.' },
+            { title: 'AP English Language & Composition', tag: 'AP', description: 'How writers use purpose, audience and style, studied through prose from many periods, with frequent timed essays.' },
+            { title: 'AP English Literature & Composition', tag: 'AP', description: 'Close reading of major works by writers such as Shakespeare and Ibsen, with discussion and timed essays at a fast pace.' },
           ],
         },
         {
           name: 'Mathematics',
           courses: [
-            { title: 'Math 1', tag: 'Pathways', description: 'The Pathways track of Math 1.' },
-            { title: 'Math 1', tag: 'Standard', description: 'The standard track of Math 1.' },
-            { title: 'Math 2', tag: 'Pathways', description: 'The Pathways track of Math 2.' },
-            { title: 'Math 2', tag: 'Standard', description: 'The standard track of Math 2.' },
-            { title: 'Math 2', tag: 'Honors', description: 'The honors track of Math 2.' },
-            { title: 'Math 3', tag: 'Pathways', description: 'The Pathways track of Math 3.' },
-            { title: 'Math 3', tag: 'Standard', description: 'The standard track of Math 3.' },
-            { title: 'Math 3', tag: 'Honors', description: 'The honors track of Math 3.' },
-            { title: 'Math 4', tag: 'Pathways', description: 'The Pathways track of Math 4.' },
-            { title: 'Math 4', tag: 'Standard', description: 'The standard track of Math 4.' },
-            { title: 'Probability & Statistics', tag: 'Standard', description: 'The standard track of probability and statistics.' },
-            { title: 'Probability & Statistics', tag: 'Honors', description: 'The honors track of probability and statistics.' },
-            { title: 'AP Precalculus', tag: 'AP', description: 'College-level precalculus.' },
-            { title: 'AP Calculus AB', tag: 'AP', description: 'College-level differential and integral calculus.' },
-            { title: 'AP Statistics', tag: 'AP', description: 'College-level statistics.' },
+            { title: 'Math 1', tag: 'Pathways', description: 'Math 1 at the Pathways level, offered beside the standard level.' },
+            { title: 'Math 1', tag: 'Standard', description: 'Algebra, geometry and functions, with linear, quadratic and exponential relationships.' },
+            { title: 'Math 2', tag: 'Pathways', description: 'Math 2 at the Pathways level, offered beside the standard and honors levels.' },
+            { title: 'Math 2', tag: 'Standard', description: 'Quadratic functions and equations, geometry with proofs, and probability, building on Math 1.' },
+            { title: 'Math 2', tag: 'Honors', description: 'The Math 2 topics in more depth and at a faster pace, with more independent problem solving.' },
+            { title: 'Math 3', tag: 'Pathways', description: 'Math 3 at the Pathways level, offered beside the standard and honors levels.' },
+            { title: 'Math 3', tag: 'Standard', description: 'Polynomial and rational expressions, logarithms, trigonometry, geometry and statistics in one combined course.' },
+            { title: 'Math 3', tag: 'Honors', description: 'A faster course on the Math 3 topics, with added advanced content such as proofs.' },
+            { title: 'Math 4', tag: 'Pathways', description: 'Math 4 at the Pathways level, offered beside the standard level.' },
+            { title: 'Math 4', tag: 'Standard', description: 'Advanced algebra, functions, trigonometry and statistics, to prepare for first-year college math.' },
+            { title: 'Probability & Statistics', tag: 'Standard', description: 'Exploring data, planning a study, probability, and drawing conclusions from data.' },
+            { title: 'Probability & Statistics', tag: 'Honors', description: 'A college-level look at the same topics, in which students plan, run and analyze a study of their own.' },
+            { title: 'AP Precalculus', tag: 'AP', description: 'Functions and math models that prepare students for calculus, including trigonometry, logarithms, vectors, matrices and limits.' },
+            { title: 'AP Calculus AB', tag: 'AP', description: 'Limits, derivatives and definite integrals, with problems worked in graphs, numbers, equations and words.' },
+            { title: 'AP Statistics', tag: 'AP', description: 'A one-semester college course’s worth of statistics: exploring data, sampling, experiments and drawing conclusions.' },
           ],
         },
         {
           name: 'Science',
           courses: [
-            { title: 'Biology', tag: 'Standard', description: 'The standard track of biology.' },
-            { title: 'Biology', tag: 'Honors', description: 'The honors track of biology.' },
-            { title: 'Chemistry', tag: 'Standard', description: 'The standard track of chemistry.' },
-            { title: 'Chemistry', tag: 'Honors', description: 'The honors track of chemistry.' },
-            { title: 'Forensics', tag: 'Standard', description: 'Forensic science. Offered in alternating years.' },
-            { title: 'Human Anatomy & Physiology', tag: 'Standard', description: 'The standard track of anatomy and physiology.' },
-            { title: 'Human Anatomy & Physiology', tag: 'Honors', description: 'The honors track of anatomy and physiology.' },
-            { title: 'Conceptual Physics', tag: 'Standard', description: 'Conceptual physics.' },
-            { title: 'Honors Physics', tag: 'Honors', description: 'Honors physics.' },
-            { title: 'Intro to Engineering', tag: 'Standard', description: 'Introductory engineering. Offered in alternating years.' },
-            { title: 'Honors Engineering II', tag: 'Honors', description: 'The second-level honors engineering course.' },
-            { title: 'AP Biology', tag: 'AP', description: 'College-level biology.' },
-            { title: 'AP Environmental Science', tag: 'AP', description: 'College-level environmental science.' },
+            { title: 'Biology', tag: 'Standard', description: 'A lab course on cells, genetics, ecology, plants and animals.' },
+            { title: 'Biology', tag: 'Honors', description: 'The Biology topics in more depth, with students finding, analyzing and presenting current research.' },
+            { title: 'Chemistry', tag: 'Standard', description: 'What matter is made of and how it behaves, from subatomic particles to bonding and reactions, with lab skills.' },
+            { title: 'Chemistry', tag: 'Honors', description: 'The Chemistry topics in more depth, with a project each quarter.' },
+            { title: 'Forensics', tag: 'Standard', description: 'How science helps solve crimes, through labs and case studies. Offered in alternating years, after Biology and Chemistry.' },
+            { title: 'Human Anatomy & Physiology', tag: 'Standard', description: 'The body’s systems and how they work together, with experiments and dissections; taken after Biology and Chemistry.' },
+            { title: 'Human Anatomy & Physiology', tag: 'Honors', description: 'The body’s systems at a deeper level, with more labs, dissections and student presentations; taken after Biology and Chemistry.' },
+            { title: 'Conceptual Physics', tag: 'Standard', description: 'The ideas behind motion, forces, energy, waves and electricity, taught through activities rather than heavy math.' },
+            { title: 'Honors Physics', tag: 'Honors', description: 'Motion, force and energy, using equations and lab experiments; prepares students for college engineering and science.' },
+            { title: 'Intro to Engineering', tag: 'Standard', description: 'The design process, teamwork and 3D modeling, ending in 3D-printed prototypes. Offered in alternating years.' },
+            { title: 'Honors Engineering II', tag: 'Honors', description: 'Mechanical, electrical and architectural projects, such as cranes and drawbridges, built with 3D printers and laser cutters.' },
+            { title: 'AP Biology', tag: 'AP', description: 'College-level biology with much independent work, covering evolution, energy transfer and how living things are built and regulated.' },
+            { title: 'AP Environmental Science', tag: 'AP', description: 'How the natural world is connected, and the causes, risks and possible fixes of environmental problems.' },
           ],
         },
         {
           name: 'Social Studies',
           courses: [
-            { title: 'World History', tag: 'Standard', description: 'The standard track of world history.' },
-            { title: 'World History', tag: 'Honors', description: 'The honors track of world history.' },
-            { title: 'US Government & Economics', tag: 'Standard', description: 'The standard track of US government and economics.' },
-            { title: 'US Government & Economics', tag: 'Honors', description: 'The honors track of US government and economics.' },
-            { title: 'US History', tag: 'Standard', description: 'The standard track of US history.' },
-            { title: 'US History', tag: 'Honors', description: 'The honors track of US history.' },
-            { title: 'AP World History: Modern', tag: 'AP', description: 'College-level modern world history.' },
-            { title: 'AP US Government & Politics', tag: 'AP', description: 'College-level US government and politics.' },
-            { title: 'AP US History', tag: 'AP', description: 'College-level American history.' },
-            { title: 'Cultural Geography', tag: 'Standard', description: 'A cultural geography elective.' },
-            { title: 'AP Human Geography', tag: 'AP', description: 'College-level human geography.' },
-            { title: 'AP Psychology', tag: 'AP', description: 'College-level psychology.' },
-            { title: 'Personal Finance', tag: 'Standard', description: 'A personal-finance course.' },
-            { title: 'Personal Finance', tag: 'Honors', description: 'The honors track of personal finance.' },
+            { title: 'World History', tag: 'Standard', description: 'The events, ideas and movements that shaped past and present civilizations, and how they connect to world issues today.' },
+            { title: 'World History', tag: 'Honors', description: 'The World History topics in more depth, with primary sources and argument writing.' },
+            { title: 'US Government & Economics', tag: 'Standard', description: 'One semester on how federal, state and local government works, and one on personal, national and world economics.' },
+            { title: 'US Government & Economics', tag: 'Honors', description: 'The Government and Economics topics in more depth, with more analysis and group work.' },
+            { title: 'US History', tag: 'Standard', description: 'A survey of American history from the Colonial Period to today, using textbooks, primary sources and current events.' },
+            { title: 'US History', tag: 'Honors', description: 'The US History topics with more reading and deeper analysis.' },
+            { title: 'AP World History: Modern', tag: 'AP', description: 'World events and trends from about 1200 to today, studied through original documents and historical arguments.' },
+            { title: 'AP US Government & Politics', tag: 'AP', description: 'An introductory college course on US government, weighing documents, data and political arguments.' },
+            { title: 'AP US History', tag: 'AP', description: 'An introductory college course on US history, focused on causes, effects and judging evidence.' },
+            { title: 'Cultural Geography', tag: 'Standard', description: 'How cultures grow and change, and how people and the places they live shape one another.' },
+            { title: 'AP Human Geography', tag: 'AP', description: 'How people interact with the earth and each other, through culture, farming, politics and the economy.' },
+            { title: 'AP Psychology', tag: 'AP', description: 'The study of behavior and mental processes, including learning, development, disorders and social psychology.' },
+            { title: 'Personal Finance', tag: 'Standard', description: 'Budgeting, saving, credit, student loans, investing, taxes, insurance and avoiding fraud.' },
+            { title: 'Personal Finance', tag: 'Honors', description: 'The Personal Finance topics with case studies, independent research and a closer look at trade-offs.' },
           ],
         },
         {
           name: 'World Languages',
           courses: [
-            { title: 'Spanish I', tag: 'Gr 9–12', description: 'First-year Spanish.' },
-            { title: 'Spanish II', tag: 'Standard', description: 'The standard track of second-year Spanish.' },
-            { title: 'Spanish II', tag: 'Honors', description: 'The honors track of second-year Spanish.' },
-            { title: 'Honors Spanish III', tag: 'Honors', description: 'The honors track of third-year Spanish.' },
-            { title: 'AP Spanish', tag: 'AP', description: 'College-level Spanish.' },
-            { title: 'World Language (Online)', tag: 'Gr 9–12', description: 'An online world-language option.' },
+            { title: 'Spanish I', tag: 'Gr 9–12', description: 'Basic grammar, common vocabulary and simple conversation, with the culture and geography of Spanish-speaking countries.' },
+            { title: 'Spanish II', tag: 'Standard', description: 'Listening, speaking, reading and writing, including how to talk about the past; taught mostly in Spanish.' },
+            { title: 'Spanish II', tag: 'Honors', description: 'The Spanish II topics to a higher level, taught almost entirely in Spanish.' },
+            { title: 'Honors Spanish III', tag: 'Honors', description: 'Sharing opinions, wishes and future plans, in a class taught almost entirely in Spanish.' },
+            { title: 'AP Spanish', tag: 'AP', description: 'Spanish language and culture, with conversation, reading, listening and presenting in real-life situations.' },
+            { title: 'World Language (Online)', tag: 'Gr 9–12', description: 'A virtual program, for a fee, in languages other than Spanish, including French, German, Latin, Mandarin and American Sign Language.' },
           ],
         },
         {
           name: 'Health & Fitness',
           courses: [
-            { title: 'Health and Physical Education', tag: 'Gr 9–12', description: 'A health and physical education course.' },
-            { title: 'Team Sports and Weight Training (Men)', tag: 'Gr 9–12', description: 'Team sports and weight training for male students.' },
-            { title: 'Team Sports and Athletic Conditioning (Women)', tag: 'Gr 9–12', description: 'Team sports and athletic conditioning for female students.' },
+            { title: 'Health and Physical Education', tag: 'Gr 9–12', description: 'Nutrition, mental and emotional health and healthy choices, with fitness training, sports and games.' },
+            { title: 'Team Sports and Weight Training (Men)', tag: 'Gr 9–12', description: 'Team sports plus free weights and weight machines, with a focus on safety and proper form.' },
+            { title: 'Team Sports and Athletic Conditioning (Women)', tag: 'Gr 9–12', description: 'Team sports plus aerobic, strength and endurance training.' },
           ],
         },
         {
           name: 'Arts',
           courses: [
-            { title: 'Art I', tag: 'Gr 9–12', description: 'The entry studio-art course.' },
-            { title: 'Art II', tag: 'Gr 9–12', description: 'The second-level studio-art course.' },
-            { title: 'Honors Art III', tag: 'Honors', description: 'Third-level honors studio art.' },
-            { title: 'Honors Art IV', tag: 'Honors', description: 'Fourth-level honors studio art.' },
-            { title: 'Arts Appreciation: Wired for Wonder', tag: 'Gr 9–12', description: 'A creative-arts course.' },
-            { title: 'AP 2-D Art & Design', tag: 'AP', description: 'The AP 2-D art and design portfolio.' },
-            { title: 'Symphonic Band', tag: 'Gr 9–12', description: 'The concert band as a credit course.' },
-            { title: 'Ignite Praise Band', tag: 'Gr 9–12', description: 'The school praise band as a credit course.' },
-            { title: 'Theatrical Studies', tag: 'Gr 9–12', description: 'A theatre course.' },
-            { title: 'Honors Acting Studio', tag: 'Honors', description: 'The honors acting course.' },
-            { title: 'Digital Photography I', tag: 'Gr 9–12', description: 'First-level digital photography.' },
-            { title: 'Yearbook', tag: 'Gr 9–12', description: 'Producing the school yearbook.' },
+            { title: 'Art I', tag: 'Gr 9–12', description: 'Drawing and composition in many materials, from pencil and pastels to paint, printmaking and digital art.' },
+            { title: 'Art II', tag: 'Gr 9–12', description: 'More materials and techniques, with weekly sketchbooks, artist statements and class critiques; taken after Art I, with portfolio approval.' },
+            { title: 'Honors Art III', tag: 'Honors', description: 'Advanced drawing and journal work, art competitions and planning an art show; taken after Art II.' },
+            { title: 'Honors Art IV', tag: 'Honors', description: 'Advanced work in each student’s own interests, building a portfolio for college art programs.' },
+            { title: 'Arts Appreciation: Wired for Wonder', tag: 'Gr 9–12', description: 'Experiencing music, art, theater, dance, film and worship, with the background to enjoy them outside class.' },
+            { title: 'AP 2-D Art & Design', tag: 'AP', description: 'A College Board portfolio of 15 digital images and 5 finished works, submitted as the final exam.' },
+            { title: 'Symphonic Band', tag: 'Gr 9–12', description: 'Building instrumental skills and performing as a group; attendance at rehearsals and performances is required.' },
+            { title: 'Ignite Praise Band', tag: 'Gr 9–12', description: 'Singers and instrumentalists who lead worship for their classmates. Audition required.' },
+            { title: 'Theatrical Studies', tag: 'Gr 9–12', description: 'Theater history, acting, playwriting, design and production.' },
+            { title: 'Honors Acting Studio', tag: 'Honors', description: 'Advanced acting for students preparing for college programs, with main stage shows, competitions and festivals. Audition required.' },
+            { title: 'Digital Photography I', tag: 'Gr 9–12', description: 'Learning to use a DSLR camera and building a portfolio. Students need access to a Canon DSLR or mirrorless camera.' },
+            { title: 'Yearbook', tag: 'Gr 9–12', description: 'Writing, photojournalism and page design for a yearbook covering all three divisions. Application required.' },
           ],
         },
         {
           name: 'Electives',
           courses: [
-            { title: 'AP Seminar', tag: 'AP', description: 'The AP Seminar course.' },
-            { title: 'AP Research', tag: 'AP', description: 'The AP Research course.' },
-            { title: 'Entrepreneurship and Marketing', tag: 'Business', description: 'A business elective in entrepreneurship and marketing.' },
-            { title: 'Honors Business Capstone', tag: 'Business', description: 'An honors business capstone course.' },
-            { title: 'Educational Internship', tag: 'Gr 9–12', description: 'An educational internship.' },
-            { title: 'Public Speaking and Debate', tag: 'Gr 9–12', description: 'A public-speaking and debate elective.' },
-            { title: 'Computer Science & AI', tag: 'Gr 9–12', description: 'An elective in computer science and artificial intelligence.' },
-            { title: 'World Missions: History, Culture, and Future Impact', tag: 'Gr 9–12', description: 'An elective on the history, culture and future impact of world missions.' },
-            { title: 'Honors Christian Thought', tag: 'Honors', description: 'An honors course in Christian thought.' },
+            { title: 'AP Seminar', tag: 'AP', description: 'Exploring real-world topics from several viewpoints, with research, essays and presentations; the first AP Capstone course.' },
+            { title: 'AP Research', tag: 'AP', description: 'A year-long study on a topic the student picks, ending in a 4,000–5,000 word paper and an oral defense.' },
+            { title: 'Entrepreneurship and Marketing', tag: 'Business', description: 'Turning an idea into a business, from branding and marketing to finance, ending with a pitch competition.' },
+            { title: 'Honors Business Capstone', tag: 'Business', description: 'Investment research and portfolio management, with students acting as managers of the Cougar Investment Fund.' },
+            { title: 'Educational Internship', tag: 'Gr 9–12', description: 'For students who want to become teachers: helping a school teacher in class and working with small groups. Application required.' },
+            { title: 'Public Speaking and Debate', tag: 'Gr 9–12', description: 'Practice with many kinds of talks, interviews and research-based debates.' },
+            { title: 'Computer Science & AI', tag: 'Gr 9–12', description: 'An introduction to programming, data, the Internet, cybersecurity and how artificial intelligence works.' },
+            { title: 'World Missions: History, Culture, and Future Impact', tag: 'Gr 9–12', description: 'The history and practice of Christian missions around the world, with talks from current missionaries.' },
+            { title: 'Honors Christian Thought', tag: 'Honors', description: 'Tools and topics for studying Scripture and questions of Christian faith and life. An elective that goes beyond the core Bible class and does not replace it.' },
           ],
         },
       ],
@@ -6727,107 +6726,118 @@ const CARMEL_CHRISTIAN: CourseOfferings = {
     {
       title: 'Middle School Courses',
       grades: 'GRADES 6 – 8',
+      // Moved from the 2024-25 guide 2027-01-02 (plan carmelcourses, user decision). Required classes and
+      // electives now come from one guide: one row per class on its p. 2 grid, and the electives on
+      // pp. 11-16, which match the school's "Electives - Middle School" page (uREC_ID=587932).
+      // Foundational Spanish is an elective, counted once, under Spanish. The grid prints "Spanish 7",
+      // "Spanish 8" and "World Studies 1 / 2"; the titles here are the class pages' own.
       teaser:
-        'A full academic core plus a broad elective slate. The core follows the 2024-25 Middle School Curriculum Guide. The electives follow the school’s 2026–27 Middle School Electives page.',
-      source: 'Carmel Christian Middle School Curriculum',
-      sourceUrl:
-        'https://carmelchristian.org/apps/pages/index.jsp?uREC_ID=487132&type=d&pREC_ID=935888',
+        '54 classes and electives from the 2026–27 Middle School guide. Math and language arts each come at three levels: grade level, honors and Advanced Studies.',
+      source: 'Carmel Christian 2026-27 Middle School Course Description Guide',
+      sourceUrl: 'https://www.calameo.com/read/003203619afed2d83d614',
       departments: [
         {
           name: 'Bible',
           courses: [
-            { title: 'Sixth Grade Bible', tag: 'Gr 6', description: 'The grade-6 Bible course.' },
-            { title: 'Seventh Grade Bible', tag: 'Gr 7', description: 'The grade-7 Bible course.' },
-            { title: 'Eighth Grade Bible', tag: 'Gr 8', description: 'The grade-8 Bible course.' },
+            { title: 'Sixth Grade Bible', tag: 'Gr 6', description: 'God’s larger story, picking up where 5th grade ends, and how to apply biblical truth and Christlike character to daily life.' },
+            { title: 'Seventh Grade Bible', tag: 'Gr 7', description: 'The life of Christ, including how Old Testament prophecies connect to Jesus.' },
+            { title: 'Eighth Grade Bible', tag: 'Gr 8', description: 'Connecting Bible knowledge to daily life, using worldview, ethics, history and theology to look at current issues.' },
           ],
         },
         {
           name: 'Language Arts',
           courses: [
-            { title: 'Language Arts 6', tag: 'Gr 6', description: 'The grade-6 language-arts course.' },
-            { title: 'Language Arts 7', tag: 'Gr 7', description: 'The grade-7 language-arts course.' },
-            { title: 'Language Arts 8', tag: 'Gr 8', description: 'The grade-8 language-arts course.' },
-            { title: 'Honors Level Courses', tag: 'Honors', description: 'Honors-track language arts, offered in grades 6–8.' },
-            { title: 'Advanced Seminar Courses', tag: 'CCS Pathways', description: 'Advanced-seminar language arts through CCS Pathways, grades 6–8.' },
+            { title: '6th Grade ELA', tag: 'Gr 6', description: 'Fiction, nonfiction and poetry, with class discussion, writing, grammar and vocabulary.' },
+            { title: 'Honors 6th Grade ELA', tag: 'Honors · Gr 6', description: 'The 6th grade work at a faster pace, with deeper analysis, extra texts and more independent work.' },
+            { title: 'Advanced Studies 6th Grade ELA', tag: 'Advanced · Gr 6', description: 'A faster, enriched course for students with very high academic ability, chosen by the school, with a wide range of texts, writing and grammar.' },
+            { title: '7th Grade ELA', tag: 'Gr 7', description: 'Fiction, nonfiction and poetry, with more literary analysis, plus speaking, writing, grammar and vocabulary.' },
+            { title: 'Honors 7th Grade ELA', tag: 'Honors · Gr 7', description: 'The 7th grade work at a faster pace, with deeper analysis, extra texts and more independent work.' },
+            { title: 'Advanced Studies 7th Grade ELA', tag: 'Advanced · Gr 7', description: 'A faster, enriched course for students with very high academic ability, chosen by the school, with close reading, discussion, speaking and writing.' },
+            { title: '8th Grade ELA', tag: 'Gr 8', description: 'Analytical reading of fiction, nonfiction and poetry, with grammar, vocabulary and an MLA research paper.' },
+            { title: 'Honors 8th Grade ELA', tag: 'Honors · Gr 8', description: 'The 8th grade work at a faster pace, with deeper analysis, extra texts and more independent work.' },
+            { title: 'Advanced Studies 8th Grade', tag: 'Advanced · Gr 8', description: 'A faster, enriched language arts course for students with very high academic ability, chosen by the school, with close reading, discussion and writing.' },
           ],
         },
         {
           name: 'Math',
           courses: [
-            { title: 'Math 6', tag: 'Gr 6', description: 'The grade-6 mathematics course.' },
-            { title: 'Math 6 Honors', tag: 'Honors', description: 'The honors grade-6 mathematics course.' },
-            { title: 'Math 7', tag: 'Gr 7', description: 'The grade-7 mathematics course.' },
-            { title: 'Pre-Algebra', tag: 'Gr 7–8', description: 'The pre-algebra course.' },
-            { title: 'Pre-Algebra Honors', tag: 'Honors', description: 'The honors pre-algebra course.' },
-            { title: 'Algebra I Honors', tag: 'Honors', description: 'The honors Algebra I course.' },
-            { title: 'Advanced Seminar Courses', tag: 'CCS Pathways', description: 'Advanced-seminar math through CCS Pathways, grades 6–8.' },
+            { title: '6th Grade Math', tag: 'Gr 6', description: 'Ratios and rates, dividing fractions, negative numbers, expressions and equations, and an introduction to statistics.' },
+            { title: 'Honors 6th/7th Grade Math', tag: 'Honors · Gr 6', description: 'Grade-level math at a faster pace, applied to more kinds of problems, including real-world ones.' },
+            { title: 'Advanced Studies 7th Grade Math', tag: 'Advanced · Gr 6', description: '7th grade math for 6th graders with very high academic ability, chosen by the school. The focus is on understanding over memorizing.' },
+            { title: '7th Grade Math', tag: 'Gr 7', description: 'Proportions, percents, integers, expressions and equations, plus statistics, probability, area, surface area and volume.' },
+            { title: 'Honors 7th/8th Grade Math', tag: 'Honors · Gr 7', description: 'Grade-level math at a faster pace, applied to more kinds of problems, including real-world ones.' },
+            { title: 'Advanced Studies Math 1', tag: 'Advanced · Gr 7', description: 'High-school-level Math 1 for 7th graders with very high academic ability, chosen by the school. It puts them on a path to AP Calculus and AP Statistics.' },
+            { title: '8th Grade Math', tag: 'Gr 8', description: 'Algebra and geometry applied to real situations, with systems of equations, functions, graphing, statistics and probability.' },
+            { title: 'Honors Math 1', tag: 'Honors · Gr 8', description: 'A high-school-level course in algebra, functions, geometry, statistics and probability, for 8th graders who meet the requirements.' },
+            { title: 'Advanced Studies Math 2', tag: 'Advanced · Gr 8', description: 'The step after Math 1, for 8th graders with very high academic ability, chosen by the school. A faster course that prepares them for upper-level math.' },
           ],
         },
         {
           name: 'Spanish',
           courses: [
-            { title: 'Foundational Spanish', tag: 'Gr 6', description: 'The introductory middle-school Spanish course.' },
-            { title: 'Spanish 1-A', tag: 'Gr 7', description: 'The first half of the Spanish I sequence.' },
-            { title: 'Spanish I-B', tag: 'Gr 8', description: 'The second half of the Spanish I sequence.' },
+            { title: 'Foundational Spanish', tag: 'Gr 6', description: 'A one-semester elective in common Spanish vocabulary and grammar, with an introduction to culture.' },
+            { title: 'Spanish 1-A', tag: 'Gr 7', description: 'The first half of a high-school-level Spanish I course, from describing yourself to sharing likes and feelings.' },
+            { title: 'Spanish I-B', tag: 'Gr 8', description: 'The second half of Spanish I. After both halves and placement tests, students can earn high school credit on entering 9th grade and start in Spanish II.' },
           ],
         },
         {
           name: 'Science',
           courses: [
-            { title: 'Earth Science', tag: 'Gr 6', description: 'The grade-6 science course.' },
-            { title: 'Life Science', tag: 'Gr 7', description: 'The grade-7 science course.' },
-            { title: 'Physical Science', tag: 'Gr 8', description: 'The grade-8 science course.' },
+            { title: 'Earth Science', tag: 'Gr 6', description: 'The history and makeup of the earth, from both old-earth and young-earth views, plus the oceans, atmosphere and space.' },
+            { title: 'Life Science', tag: 'Gr 7', description: 'Cells, microscopic organisms, ecosystems and the human body, with experiments and class discussion.' },
+            { title: 'Physical Science', tag: 'Gr 8', description: 'Chemistry and physics basics, including matter, motion, energy, atoms, the periodic table and waves, with experiments and projects.' },
           ],
         },
         {
           name: 'Social Studies',
           courses: [
-            { title: 'World Studies I: Development of Civilizations', tag: 'Gr 6', description: 'The grade-6 social-studies course.' },
-            { title: 'World Studies II: Modern Era', tag: 'Gr 7', description: 'The grade-7 social-studies course.' },
-            { title: 'North Carolina and American History', tag: 'Gr 8', description: 'The grade-8 social-studies course.' },
+            { title: 'World Studies I: Development of Civilizations', tag: 'Gr 6', description: 'The rise and fall of civilizations, including Mesopotamia, Egypt, Israel, India, China and Greece.' },
+            { title: 'World Studies II: Modern Era', tag: 'Gr 7', description: 'The economies, governments, cultures, history and geography of nations on each continent.' },
+            { title: 'North Carolina and American History', tag: 'Gr 8', description: 'American history with a focus on North Carolina, and how and why key events happened.' },
           ],
         },
-        // The three elective groups follow the school's live 2026–27 "Electives - Middle
-        // School" page (uREC_ID=587932, read in Chrome 2026-12-06), in its own groups and
-        // grade bands (plan consistency7, CAR-W1). Its Foundational Spanish (6th grade)
-        // is listed under Spanish above. The core departments above follow the
-        // 2024-25 Curriculum Guide, as the live curriculum page now links only the book.
+        {
+          name: '6th Grade',
+          courses: [
+            { title: 'Cougar Community Time', tag: 'Gr 6', description: 'A required, year-long class on staying organized, servant leadership, empathy, first impressions and being a good citizen online and off.' },
+          ],
+        },
         {
           name: 'Physical Activity Electives',
           courses: [
-            { title: 'Physical Education', tag: 'Gr 6–8', description: 'Middle-school physical education. A PE uniform is required.' },
+            { title: 'Physical Education', tag: 'Gr 6–8', description: 'Movement skills, fitness, a range of sports and being a good teammate. A PE uniform is required.' },
           ],
         },
         {
           name: 'Arts Electives',
           courses: [
-            { title: 'Art Foundations', tag: 'Gr 6', description: 'The entry visual-art elective.' },
-            { title: 'Middle School Art', tag: 'Gr 7–8', description: 'The continuing visual-art elective.' },
-            { title: 'Middle School Band', tag: 'Gr 6–8', description: 'The middle-school band. No audition; beginners are fitted for an instrument before the year.' },
-            { title: 'Ignite the Sound', tag: 'Gr 6', description: 'A sixth-grade music elective. No audition.' },
-            { title: 'Ignite Praise Band', tag: 'Gr 7–8', description: 'The middle-school praise band. Audition required.' },
-            { title: 'Carmel Christian Choir', tag: 'Gr 6–8', description: 'The middle-school choir. No audition.' },
-            { title: 'Beginning Theatre', tag: 'Gr 6', description: 'The entry theatre elective. No audition.' },
-            { title: 'Theatre Arts', tag: 'Gr 7–8', description: 'The continuing theatre elective. No audition.' },
-            { title: 'Musical Theatre', tag: 'Gr 6–8', description: 'A musical-theatre elective. No audition.' },
-            { title: 'Studio Theatre', tag: 'Gr 7–8', description: 'A theatre elective. No audition.' },
+            { title: 'Art Foundations', tag: 'Gr 6', description: 'A semester of drawing, painting, clay, printmaking and design, with an introduction to art history.' },
+            { title: 'Middle School Art', tag: 'Gr 7–8', description: 'A semester of higher-level drawing, painting, printmaking and concept art, with some art history.' },
+            { title: 'Middle School Band', tag: 'Gr 6–8', description: 'A year of woodwind, brass or percussion, with Christmas and spring concerts. No audition; beginners are fitted for an instrument before the year.' },
+            { title: 'Ignite the Sound', tag: 'Gr 6', description: 'A semester for students who play guitar, bass, piano or drums, learning to play together in worship. No audition.' },
+            { title: 'Ignite Praise Band', tag: 'Gr 7–8', description: 'A year-long praise band of singers and instrumentalists who lead worship in chapel. Audition required.' },
+            { title: 'Carmel Christian Choir', tag: 'Gr 6–8', description: 'A year of singing for beginners and experienced singers, with Christmas and spring concerts. No audition.' },
+            { title: 'Beginning Theatre', tag: 'Gr 6', description: 'A semester of acting, improvisation, voice and theater history, with performances and projects. No audition.' },
+            { title: 'Theatre Arts', tag: 'Gr 7–8', description: 'A semester of acting, improvisation, stage basics and theater history for older students. No audition.' },
+            { title: 'Musical Theatre', tag: 'Gr 6–8', description: 'A semester of acting, singing and dance, with scenes, solos and group numbers, plus the history of musical theater from classic Broadway to today. No audition.' },
+            { title: 'Studio Theatre', tag: 'Gr 7–8', description: 'A year-long advanced acting course that prepares students for main stage shows, competitions and festivals. No audition; work outside class is required.' },
           ],
         },
         {
           name: 'Core Content Electives',
           courses: [
-            { title: 'News and Media Production', tag: 'Gr 6', description: 'A semester-long news and media elective.' },
-            { title: 'Learning CAD through Tinkercad', tag: 'Gr 6', description: 'A semester-long elective in computer-aided design.' },
-            { title: 'STEM - Computer Science for Innovators and Thinkers', tag: 'Gr 6', description: 'A semester-long computer-science elective.' },
-            { title: 'STEM - Exploring Design Technology', tag: 'Gr 7–8', description: 'A semester-long design-technology elective.' },
-            { title: 'Coding', tag: 'Gr 6–8', description: 'A semester-long coding elective.' },
-            { title: 'Christian Leadership', tag: 'Gr 6–7', description: 'A semester-long leadership elective.' },
-            { title: 'Young Men - Bible Study', tag: 'Gr 8', description: 'A semester-long Bible study for eighth-grade boys.' },
-            { title: 'Young Ladies - Bible Study', tag: 'Gr 8', description: 'A semester-long Bible study for eighth-grade girls.' },
-            { title: 'Newspaper', tag: 'Gr 7–8', description: 'A semester-long newspaper elective.' },
-            { title: 'STEM - Science of Technology', tag: 'Gr 7', description: 'A semester-long STEM elective.' },
-            { title: 'STEM - Medical Detectives', tag: 'Gr 8', description: 'A semester-long STEM elective in medical science.' },
-            { title: 'Study Hall', tag: 'Gr 6–8', description: 'A supervised study period.' },
+            { title: 'News and Media Production', tag: 'Gr 6', description: 'A semester of filming, interviewing and editing, making weekly announcements and features for the school.' },
+            { title: 'Learning CAD through Tinkercad', tag: 'Gr 6', description: 'A semester of basic computer-aided design, from simple coins and chess pieces to 3D vehicles tested in simulations.' },
+            { title: 'STEM - Computer Science for Innovators and Thinkers', tag: 'Gr 6', description: 'A semester of programming for the physical world, such as coding a small device, a wearable or interactive art.' },
+            { title: 'STEM - Exploring Design Technology', tag: 'Gr 7–8', description: 'A semester of team engineering projects that use basic circuits, programming and 3D design.' },
+            { title: 'Coding', tag: 'Gr 6–8', description: 'A semester of block-based coding, making animations, games, digital art and music.' },
+            { title: 'Christian Leadership', tag: 'Gr 6–7', description: 'A semester on a Christ-centered view of leadership. Students apply, with teacher recommendations.' },
+            { title: 'Young Men - Bible Study', tag: 'Gr 8', description: 'A semester of weekly Scripture, discussion and prayer for eighth-grade boys, including those new to the Bible.' },
+            { title: 'Young Ladies - Bible Study', tag: 'Gr 8', description: 'A semester of weekly Scripture, discussion and prayer for eighth-grade girls, including those new to the Bible.' },
+            { title: 'Newspaper', tag: 'Gr 7–8', description: 'A semester of news writing, interviewing, photography, editing and layout for the middle school paper, The Cougar Connection.' },
+            { title: 'STEM - Science of Technology', tag: 'Gr 7', description: 'A semester on how everyday technology works, with projects on materials, nanotechnology (building at a tiny scale) and sustainable energy.' },
+            { title: 'STEM - Medical Detectives', tag: 'Gr 8', description: 'A semester of lab work solving medical mysteries, from vital signs and the nervous system to disease outbreaks.' },
+            { title: 'Study Hall', tag: 'Gr 6–8', description: 'Time to work on homework independently and practice test-taking strategies.' },
           ],
         },
       ],
@@ -6838,8 +6848,7 @@ const CARMEL_CHRISTIAN: CourseOfferings = {
       teaser:
         'Five core subjects described per grade and six Special Areas for all grades, from the 2026-27 Elementary Course Description Guide. The guide describes structured literacy (Orton-Gillingham) and a hands-on STEM lab from Kindergarten.',
       source: 'Carmel Christian 2026-27 Elementary School Course Description Guide',
-      sourceUrl:
-        'https://www.carmelchristian.org/academics-elementary',
+      sourceUrl: 'https://www.calameo.com/read/003203619741f2e73179f',
       notPublished:
         'The elementary guide describes each subject by grade (for example, "Math" for each grade) rather than as separately titled courses, which is normal for K–5. Each row below sums up the guide’s text for one subject, from Kindergarten to Grade 5.',
       departments: [

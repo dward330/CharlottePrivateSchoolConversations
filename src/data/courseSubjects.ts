@@ -75,7 +75,7 @@ export const SUBJECT_AREAS: Record<LowerMiddleSubject, string> = {
 /** Middle School rows that are not subjects, by exact title. They are left out of the
  *  Middle School course count too. */
 export const NOT_COURSES: Record<string, readonly string[]> = {
-  'carmel-christian': ['Study Hall'],
+  'carmel-christian': ['Study Hall', 'Cougar Community Time'],
   'charlotte-country-day': ['Counseling', 'Library Program', 'The Advisory Program'],
   'charlotte-prep': ['Persuasive Speech Project', 'Ignite Talks', 'Capstone Project'],
   'davidson-day': ['Study Skills', 'Upper School course access'],
@@ -134,7 +134,7 @@ export const COURSE_SUBJECTS: Record<string, SchoolSubjects> = {
       pe: c('Physical Education'), engineering: c('STEM', 'engineering builds'),
     },
     middle: {
-      religion: c('Sixth Grade Bible'), english: c('Language Arts 6'), math: c('Math 6'), spanish: c('Foundational Spanish'),
+      religion: c('Sixth Grade Bible'), english: c('6th Grade ELA'), math: c('6th Grade Math'), spanish: c('Foundational Spanish'),
       science: c('Earth Science'), socialStudies: c('World Studies I: Development of Civilizations'), pe: c('Physical Education'),
       visualArt: c('Art Foundations'), bandOrchestra: c('Middle School Band'), music: c('Carmel Christian Choir'), theater: c('Beginning Theatre'),
       media: c('News and Media Production'), computing: c('Coding'), engineering: c('Learning CAD through Tinkercad'),

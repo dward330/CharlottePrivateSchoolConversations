@@ -9,7 +9,7 @@
 
 ## Robotics
 
-No robotics team or club found. The high school teaches an Intro to Engineering & Robotics class, which is a course.
+No robotics team or club found. The high school teaches an Intro to Engineering class, which is a course.
 
 ## STEM clubs counted
 
@@ -27,7 +27,7 @@ Source: Carmel Christian 2027-2028 High School Course Description Guide, <https:
 
 ## Seen and not counted
 
-- Intro to Engineering & Robotics (a high school class)
+- Intro to Engineering (a high school class)
 - Elementary STEM Lab (a weekly special)
 
 ## Pages read

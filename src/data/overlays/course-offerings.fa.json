@@ -13,7 +13,6 @@
         "cannon:guideYear",
         "covenant-day:guideYear",
         "davidson-day:guideYear",
-        "carmel-christian:guideYear",
         "southlake-christian:guideYear",
         "trinity-episcopal:guideYear",
         "charlotte-prep:guideYear"
@@ -417,7 +416,7 @@
         "covenant-day:divisions[1].departments[2].courses[8].title",
         "covenant-day:divisions[2].departments[7].courses[4].title",
         "davidson-day:divisions[2].departments[7].name",
-        "carmel-christian:divisions[1].departments[6].courses[0].title",
+        "carmel-christian:divisions[1].departments[7].courses[0].title",
         "carmel-christian:divisions[2].departments[1].courses[4].title",
         "hickory-grove-christian:divisions[0].departments[10].name",
         "hickory-grove-christian:divisions[1].departments[5].courses[0].title",
@@ -621,12 +620,13 @@
         "carmel-christian:divisions[1].departments[3].courses[0].tag",
         "carmel-christian:divisions[1].departments[4].courses[0].tag",
         "carmel-christian:divisions[1].departments[5].courses[0].tag",
-        "carmel-christian:divisions[1].departments[7].courses[0].tag",
-        "carmel-christian:divisions[1].departments[7].courses[3].tag",
-        "carmel-christian:divisions[1].departments[7].courses[6].tag",
+        "carmel-christian:divisions[1].departments[6].courses[0].tag",
         "carmel-christian:divisions[1].departments[8].courses[0].tag",
-        "carmel-christian:divisions[1].departments[8].courses[1].tag",
-        "carmel-christian:divisions[1].departments[8].courses[2].tag",
+        "carmel-christian:divisions[1].departments[8].courses[3].tag",
+        "carmel-christian:divisions[1].departments[8].courses[6].tag",
+        "carmel-christian:divisions[1].departments[9].courses[0].tag",
+        "carmel-christian:divisions[1].departments[9].courses[1].tag",
+        "carmel-christian:divisions[1].departments[9].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[0].courses[0].tag",
         "hickory-grove-christian:divisions[1].departments[1].courses[0].tag",
         "hickory-grove-christian:divisions[1].departments[2].courses[0].tag",
@@ -694,12 +694,12 @@
         "covenant-day:divisions[1].departments[1].courses[8].tag",
         "davidson-day:divisions[1].departments[0].courses[5].tag",
         "carmel-christian:divisions[1].departments[0].courses[1].tag",
-        "carmel-christian:divisions[1].departments[1].courses[1].tag",
-        "carmel-christian:divisions[1].departments[2].courses[2].tag",
+        "carmel-christian:divisions[1].departments[1].courses[3].tag",
+        "carmel-christian:divisions[1].departments[2].courses[3].tag",
         "carmel-christian:divisions[1].departments[3].courses[1].tag",
         "carmel-christian:divisions[1].departments[4].courses[1].tag",
         "carmel-christian:divisions[1].departments[5].courses[1].tag",
-        "carmel-christian:divisions[1].departments[8].courses[9].tag",
+        "carmel-christian:divisions[1].departments[9].courses[9].tag",
         "hickory-grove-christian:divisions[1].departments[0].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[1].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[2].courses[1].tag",
@@ -769,13 +769,14 @@
         "covenant-day:divisions[1].departments[2].courses[8].tag",
         "davidson-day:divisions[1].departments[0].courses[7].tag",
         "carmel-christian:divisions[1].departments[0].courses[2].tag",
-        "carmel-christian:divisions[1].departments[1].courses[2].tag",
+        "carmel-christian:divisions[1].departments[1].courses[6].tag",
+        "carmel-christian:divisions[1].departments[2].courses[6].tag",
         "carmel-christian:divisions[1].departments[3].courses[2].tag",
         "carmel-christian:divisions[1].departments[4].courses[2].tag",
         "carmel-christian:divisions[1].departments[5].courses[2].tag",
-        "carmel-christian:divisions[1].departments[8].courses[6].tag",
-        "carmel-christian:divisions[1].departments[8].courses[7].tag",
-        "carmel-christian:divisions[1].departments[8].courses[10].tag",
+        "carmel-christian:divisions[1].departments[9].courses[6].tag",
+        "carmel-christian:divisions[1].departments[9].courses[7].tag",
+        "carmel-christian:divisions[1].departments[9].courses[10].tag",
         "hickory-grove-christian:divisions[1].departments[0].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[1].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[2].courses[2].tag",
@@ -970,7 +971,7 @@
         "charlotte-latin:divisions[1].departments[2].courses[1].tag",
         "cannon:divisions[1].departments[1].courses[1].tag",
         "davidson-day:divisions[1].departments[0].courses[3].tag",
-        "carmel-christian:divisions[1].departments[8].courses[5].tag"
+        "carmel-christian:divisions[1].departments[9].courses[5].tag"
       ]
     },
     {
@@ -1006,13 +1007,12 @@
         "cannon:divisions[1].departments[3].courses[2].tag",
         "davidson-day:divisions[1].departments[0].courses[6].tag",
         "davidson-day:divisions[1].departments[1].courses[1].tag",
-        "carmel-christian:divisions[1].departments[2].courses[3].tag",
-        "carmel-christian:divisions[1].departments[7].courses[1].tag",
-        "carmel-christian:divisions[1].departments[7].courses[4].tag",
-        "carmel-christian:divisions[1].departments[7].courses[7].tag",
-        "carmel-christian:divisions[1].departments[7].courses[9].tag",
-        "carmel-christian:divisions[1].departments[8].courses[3].tag",
-        "carmel-christian:divisions[1].departments[8].courses[8].tag",
+        "carmel-christian:divisions[1].departments[8].courses[1].tag",
+        "carmel-christian:divisions[1].departments[8].courses[4].tag",
+        "carmel-christian:divisions[1].departments[8].courses[7].tag",
+        "carmel-christian:divisions[1].departments[8].courses[9].tag",
+        "carmel-christian:divisions[1].departments[9].courses[3].tag",
+        "carmel-christian:divisions[1].departments[9].courses[8].tag",
         "hickory-grove-christian:divisions[1].departments[5].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[5].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[5].courses[3].tag",
@@ -1097,8 +1097,7 @@
       "t": "Math 7",
       "of": "3db1701e",
       "at": [
-        "providence-day:divisions[1].departments[1].courses[1].title",
-        "carmel-christian:divisions[1].departments[2].courses[2].title"
+        "providence-day:divisions[1].departments[1].courses[1].title"
       ]
     },
     {
@@ -1501,12 +1500,12 @@
         "covenant-day:divisions[1].departments[3].courses[4].tag",
         "covenant-day:divisions[1].departments[3].courses[5].tag",
         "covenant-day:divisions[1].departments[3].courses[6].tag",
-        "carmel-christian:divisions[1].departments[6].courses[0].tag",
-        "carmel-christian:divisions[1].departments[7].courses[2].tag",
-        "carmel-christian:divisions[1].departments[7].courses[5].tag",
-        "carmel-christian:divisions[1].departments[7].courses[8].tag",
-        "carmel-christian:divisions[1].departments[8].courses[4].tag",
-        "carmel-christian:divisions[1].departments[8].courses[11].tag",
+        "carmel-christian:divisions[1].departments[7].courses[0].tag",
+        "carmel-christian:divisions[1].departments[8].courses[2].tag",
+        "carmel-christian:divisions[1].departments[8].courses[5].tag",
+        "carmel-christian:divisions[1].departments[8].courses[8].tag",
+        "carmel-christian:divisions[1].departments[9].courses[4].tag",
+        "carmel-christian:divisions[1].departments[9].courses[11].tag",
         "hickory-grove-christian:divisions[1].departments[7].courses[0].tag",
         "southlake-christian:divisions[1].departments[0].courses[5].tag",
         "southlake-christian:divisions[1].departments[0].courses[10].tag",
@@ -4446,7 +4445,7 @@
       "of": "0a9bd0ea",
       "at": [
         "providence-day:divisions[2].departments[8].courses[7].title",
-        "carmel-christian:divisions[1].departments[7].courses[8].title",
+        "carmel-christian:divisions[1].departments[8].courses[8].title",
         "hickory-grove-christian:divisions[1].departments[6].courses[7].title"
       ]
     },
@@ -4738,10 +4737,6 @@
         "carmel-christian:divisions[0].departments[7].courses[3].tag",
         "carmel-christian:divisions[0].departments[7].courses[9].tag",
         "carmel-christian:divisions[0].departments[8].courses[8].tag",
-        "carmel-christian:divisions[1].departments[1].courses[3].tag",
-        "carmel-christian:divisions[1].departments[2].courses[1].tag",
-        "carmel-christian:divisions[1].departments[2].courses[4].tag",
-        "carmel-christian:divisions[1].departments[2].courses[5].tag",
         "hickory-grove-christian:divisions[0].departments[0].courses[1].tag",
         "hickory-grove-christian:divisions[0].departments[0].courses[3].tag",
         "hickory-grove-christian:divisions[0].departments[0].courses[5].tag",
@@ -5313,7 +5308,6 @@
       "of": "3eb171b1",
       "at": [
         "charlotte-latin:divisions[1].departments[2].courses[0].title",
-        "carmel-christian:divisions[1].departments[2].courses[0].title",
         "trinity-episcopal:divisions[1].departments[0].courses[0].title"
       ]
     },
@@ -5331,7 +5325,6 @@
         "charlotte-latin:divisions[1].departments[2].courses[1].title",
         "charlotte-country-day:divisions[1].departments[0].courses[3].title",
         "cannon:divisions[1].departments[1].courses[1].title",
-        "carmel-christian:divisions[1].departments[2].courses[3].title",
         "southlake-christian:divisions[1].departments[0].courses[7].title",
         "trinity-episcopal:divisions[1].departments[0].courses[1].title"
       ]
@@ -6037,8 +6030,7 @@
       "of": "d34cd34c",
       "at": [
         "charlotte-latin:divisions[2].departments[2].courses[1].description",
-        "covenant-day:divisions[0].departments[3].courses[10].description",
-        "carmel-christian:divisions[0].departments[4].courses[11].description"
+        "covenant-day:divisions[0].departments[3].courses[10].description"
       ]
     },
     {
@@ -6252,8 +6244,7 @@
       "of": "58226eb6",
       "at": [
         "charlotte-latin:divisions[2].departments[3].courses[13].description",
-        "covenant-day:divisions[0].departments[1].courses[12].description",
-        "carmel-christian:divisions[0].departments[2].courses[14].description"
+        "covenant-day:divisions[0].departments[1].courses[12].description"
       ]
     },
     {
@@ -6409,8 +6400,7 @@
       "of": "c092d8e4",
       "at": [
         "charlotte-latin:divisions[2].departments[4].courses[7].description",
-        "covenant-day:divisions[0].departments[2].courses[8].description",
-        "carmel-christian:divisions[0].departments[3].courses[11].description"
+        "covenant-day:divisions[0].departments[2].courses[8].description"
       ]
     },
     {
@@ -6425,8 +6415,7 @@
       "of": "380c4f3f",
       "at": [
         "charlotte-latin:divisions[2].departments[4].courses[8].description",
-        "covenant-day:divisions[0].departments[2].courses[10].description",
-        "carmel-christian:divisions[0].departments[3].courses[12].description"
+        "covenant-day:divisions[0].departments[2].courses[10].description"
       ]
     },
     {
@@ -9983,7 +9972,7 @@
       "of": "7e263085",
       "at": [
         "charlotte-catholic:divisions[0].departments[1].courses[3].title",
-        "carmel-christian:divisions[1].departments[8].courses[11].title",
+        "carmel-christian:divisions[1].departments[9].courses[11].title",
         "southlake-christian:divisions[1].departments[0].courses[15].title"
       ]
     },
@@ -12629,7 +12618,9 @@
       "t": "Honors · Gr 8",
       "of": "2dcbb342",
       "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[5].tag"
+        "charlotte-country-day:divisions[1].departments[0].courses[5].tag",
+        "carmel-christian:divisions[1].departments[1].courses[7].tag",
+        "carmel-christian:divisions[1].departments[2].courses[7].tag"
       ]
     },
     {
@@ -13721,8 +13712,7 @@
       "t": "جغرافیای انسانی در سطح دانشگاهی.",
       "of": "22a34bc8",
       "at": [
-        "charlotte-country-day:divisions[2].departments[3].courses[9].description",
-        "carmel-christian:divisions[0].departments[4].courses[10].description"
+        "charlotte-country-day:divisions[2].departments[3].courses[9].description"
       ]
     },
     {
@@ -16745,8 +16735,7 @@
       "t": "حسابان دیفرانسیل و انتگرال در سطح دانشگاهی.",
       "of": "cf28429f",
       "at": [
-        "covenant-day:divisions[0].departments[1].courses[10].description",
-        "carmel-christian:divisions[0].departments[2].courses[13].description"
+        "covenant-day:divisions[0].departments[1].courses[10].description"
       ]
     },
     {
@@ -16954,8 +16943,7 @@
       "t": "تاریخ آمریکا در سطح دانشگاهی.",
       "of": "4eab3535",
       "at": [
-        "covenant-day:divisions[0].departments[3].courses[7].description",
-        "carmel-christian:divisions[0].departments[4].courses[8].description"
+        "covenant-day:divisions[0].departments[3].courses[7].description"
       ]
     },
     {
@@ -17053,8 +17041,7 @@
       "t": "اسپانیایی سال اول.",
       "of": "a3c9ba01",
       "at": [
-        "covenant-day:divisions[0].departments[5].courses[0].description",
-        "carmel-christian:divisions[0].departments[5].courses[0].description"
+        "covenant-day:divisions[0].departments[5].courses[0].description"
       ]
     },
     {
@@ -17243,8 +17230,7 @@
       "t": "گروه سازی کنسرت به‌عنوان یک درس واحددار.",
       "of": "24e64e54",
       "at": [
-        "covenant-day:divisions[0].departments[6].courses[2].description",
-        "carmel-christian:divisions[0].departments[7].courses[6].description"
+        "covenant-day:divisions[0].departments[6].courses[2].description"
       ]
     },
     {
@@ -17378,8 +17364,7 @@
       "t": "تولید سالنامهٔ مدرسه.",
       "of": "2c363213",
       "at": [
-        "covenant-day:divisions[0].departments[6].courses[13].description",
-        "carmel-christian:divisions[0].departments[7].courses[11].description"
+        "covenant-day:divisions[0].departments[6].courses[13].description"
       ]
     },
     {
@@ -17572,7 +17557,8 @@
       "t": "پایهٔ 6",
       "of": "496b28f2",
       "at": [
-        "covenant-day:divisions[1].departments[0].name"
+        "covenant-day:divisions[1].departments[0].name",
+        "carmel-christian:divisions[1].departments[6].name"
       ]
     },
     {
@@ -18701,8 +18687,7 @@
       "t": "Algebra I Honors",
       "of": "86ff9905",
       "at": [
-        "davidson-day:divisions[2].departments[1].courses[1].title",
-        "carmel-christian:divisions[1].departments[2].courses[5].title"
+        "davidson-day:divisions[2].departments[1].courses[1].title"
       ]
     },
     {
@@ -19548,6 +19533,13 @@
       ]
     },
     {
+      "t": "2027-28",
+      "of": "28b871c5",
+      "at": [
+        "carmel-christian:guideYear"
+      ]
+    },
+    {
       "t": "90 مدخل درسی (67 عنوان متمایز) در سرتاسر 9 دپارتمان — از جمله 16 دورهٔ Advanced Placement — برگرفته از Course Description Guide سال 2027-28 مدرسه.",
       "of": "21a1fa24",
       "at": [
@@ -19562,8 +19554,8 @@
       ]
     },
     {
-      "t": "یک درس Bible دربارهٔ مبانی کتاب مقدس.",
-      "of": "6fb36ce0",
+      "t": "ماهیت و اعتبار کتب مقدس، کتاب‌مقدس به‌عنوان یک داستان واحد، و اصول زندگی مسیحی.",
+      "of": "fea34e55",
       "at": [
         "carmel-christian:divisions[0].departments[0].courses[0].description"
       ]
@@ -19577,8 +19569,8 @@
       ]
     },
     {
-      "t": "یک درس Bible در دفاعیات دینی (توضیح و دفاع از ایمان).",
-      "of": "204651c0",
+      "t": "چگونه می‌توان ایمان مسیحی را توضیح داد و از آن دفاع کرد، و این ایمان چگونه به پرسش‌های جامعهٔ امروز پاسخ می‌دهد.",
+      "of": "2720200f",
       "at": [
         "carmel-christian:divisions[0].departments[0].courses[1].description"
       ]
@@ -19591,8 +19583,8 @@
       ]
     },
     {
-      "t": "یک درس مقدماتی Bible دربارهٔ جهان‌بینی‌ها.",
-      "of": "782ddae4",
+      "t": "جهان‌بینی مسیحی در کنار پنج جهان‌بینی دیگر: سکولاریسم، مارکسیسم، پسامدرنیسم، معنویت نوین و اسلام.",
+      "of": "d0706e9e",
       "at": [
         "carmel-christian:divisions[0].departments[0].courses[2].description"
       ]
@@ -19605,8 +19597,8 @@
       ]
     },
     {
-      "t": "یک درس Bible دربارهٔ شناخت فرهنگ.",
-      "of": "cd0a912f",
+      "t": "آخرین درس کتاب‌مقدس، دربارهٔ به‌کار بردن جهان‌بینی مسیحی در مسائل روز و گفت‌وگوهای روزمره.",
+      "of": "7b47e971",
       "at": [
         "carmel-christian:divisions[0].departments[0].courses[3].description"
       ]
@@ -19635,8 +19627,8 @@
       ]
     },
     {
-      "t": "مسیر Pathways از درس Genres and Themes.",
-      "of": "f5bad98a",
+      "t": "Genres and Themes در سطح Pathways، که در کنار سطح‌های Standard و Honors ارائه می‌شود.",
+      "of": "a1f8cbf7",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[0].description"
       ]
@@ -19669,148 +19661,148 @@
       ]
     },
     {
-      "t": "مسیر استاندارد از درس Genres and Themes.",
-      "of": "ddbbd050",
+      "t": "داستان کوتاه، رمان، شعر و نمایشنامه، همراه با نگارش، ارائه، دستور زبان و واژگان.",
+      "of": "832148b5",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[1].description"
       ]
     },
     {
-      "t": "مسیر honors از درس Genres and Themes.",
-      "of": "f4fd4a64",
+      "t": "درس Genres and Themes با عمق بیشتر، همراه با مطالعهٔ مستقل بیشتر و نگارش پیچیده‌تر.",
+      "of": "8ddf0625",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[2].description"
       ]
     },
     {
-      "t": "مسیر Pathways از سالِ ادبیات آمریکا.",
-      "of": "614e41a5",
+      "t": "American Literature در سطح Pathways، که در کنار سطح‌های Standard و Honors ارائه می‌شود.",
+      "of": "6a4d38cb",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[3].description"
       ]
     },
     {
-      "t": "مسیر استاندارد از سالِ ادبیات آمریکا.",
-      "of": "8f36e75f",
+      "t": "نثر و شعر نویسندگان آمریکایی از دوره‌های اصلی، که در بستر زندگی و زمانهٔ هر نویسنده خوانده می‌شود.",
+      "of": "ea7abdd4",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[4].description"
       ]
     },
     {
-      "t": "مسیر honors از سالِ ادبیات آمریکا.",
-      "of": "ece21bd3",
+      "t": "درس American Literature با عمق بیشتر، همراه با مطالعهٔ مستقل بیشتر و مفاهیم پیشرفته‌تر.",
+      "of": "d01cdcfc",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[5].description"
       ]
     },
     {
-      "t": "مسیر Pathways از سالِ ادبیات بریتانیا.",
-      "of": "b7d1ce3a",
+      "t": "British Literature در سطح Pathways، که در کنار سطح‌های Standard و Honors ارائه می‌شود.",
+      "of": "78f84a02",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[6].description"
       ]
     },
     {
-      "t": "مسیر استاندارد از سالِ ادبیات بریتانیا.",
-      "of": "db985eb8",
+      "t": "ادبیات بریتانیا از دورهٔ آنگلوساکسون تا اوایل قرن 20، همراه با تاریخ پشت هر اثر و چند نوع نگارش.",
+      "of": "4d95b7a2",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[7].description"
       ]
     },
     {
-      "t": "مسیر honors از سالِ ادبیات بریتانیا.",
-      "of": "9626cfa4",
+      "t": "درس British Literature با عمق بیشتر، همراه با مطالعهٔ مستقل بیشتر و نگارش پیچیده‌تر.",
+      "of": "1271ae30",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[8].description"
       ]
     },
     {
-      "t": "مسیر Pathways از سالِ ادبیات جهان.",
-      "of": "0ab0c213",
+      "t": "World Literature در سطح Pathways، که در کنار سطح‌های Standard و Honors ارائه می‌شود.",
+      "of": "8bc1b52f",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[9].description"
       ]
     },
     {
-      "t": "مسیر استاندارد از سالِ ادبیات جهان.",
-      "of": "80270a49",
+      "t": "آثار مهم از فرهنگ‌ها و گونه‌های ادبی بسیار، با محوریت نگارش منظم و بحث کلاسی.",
+      "of": "97312a83",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[10].description"
       ]
     },
     {
-      "t": "مسیر honors از سالِ ادبیات جهان.",
-      "of": "9ea8fdfd",
+      "t": "درس World Literature با عمق بیشتر، همراه با مطالعهٔ مستقل بیشتر، نگارش پیچیده و اندیشه‌های انتزاعی.",
+      "of": "de865efc",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[11].description"
       ]
     },
     {
-      "t": "زبان و نگارش انگلیسی در سطح کالج.",
-      "of": "32bc1e18",
+      "t": "اینکه نویسندگان چگونه از هدف، مخاطب و سبک بهره می‌گیرند، از راه نثر دوره‌های گوناگون، با مقاله‌نویسی‌های زمان‌دار پیاپی.",
+      "of": "dbe9b24c",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[12].description"
       ]
     },
     {
-      "t": "تحلیل ادبی و نگارش در سطح کالج.",
-      "of": "411d86ce",
+      "t": "خواندن دقیق آثار مهم نویسندگانی مانند Shakespeare و Ibsen، همراه با بحث و مقاله‌نویسی زمان‌دار، با سرعت زیاد.",
+      "of": "6853bec4",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[13].description"
       ]
     },
     {
-      "t": "مسیر Pathways از درس Math 1.",
-      "of": "fd236b84",
+      "t": "Math 1 در سطح Pathways، که در کنار سطح Standard ارائه می‌شود.",
+      "of": "84da1104",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[0].description"
       ]
     },
     {
-      "t": "مسیر استاندارد از درس Math 1.",
-      "of": "64fb9d16",
+      "t": "جبر، هندسه و توابع، همراه با رابطه‌های خطی، درجه دوم و نمایی.",
+      "of": "36285e5b",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[1].description"
       ]
     },
     {
-      "t": "مسیر Pathways از درس Math 2.",
-      "of": "7f206693",
+      "t": "Math 2 در سطح Pathways، که در کنار سطح‌های Standard و Honors ارائه می‌شود.",
+      "of": "3ba71cc0",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[2].description"
       ]
     },
     {
-      "t": "مسیر استاندارد از درس Math 2.",
-      "of": "e7032581",
+      "t": "توابع و معادله‌های درجه دوم، هندسه با اثبات، و احتمال، بر پایهٔ Math 1.",
+      "of": "3ccad50b",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[3].description"
       ]
     },
     {
-      "t": "مسیر honors از درس Math 2.",
-      "of": "a925b02d",
+      "t": "مباحث Math 2 با عمق و سرعت بیشتر، که دانش‌آموزان در آن مسئله‌های بیشتری را خودشان حل می‌کنند.",
+      "of": "a7a376c4",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[4].description"
       ]
     },
     {
-      "t": "مسیر Pathways از Math 3.",
-      "of": "9d1e5736",
+      "t": "Math 3 در سطح Pathways، که در کنار سطح‌های Standard و Honors ارائه می‌شود.",
+      "of": "00ba5e33",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[5].description"
       ]
     },
     {
-      "t": "مسیر استاندارد از Math 3.",
-      "of": "c500b164",
+      "t": "عبارت‌های چندجمله‌ای و گویا، لگاریتم، مثلثات، هندسه و آمار، همگی در یک درس.",
+      "of": "79045a8b",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[6].description"
       ]
     },
     {
-      "t": "مسیر honors از Math 3.",
-      "of": "2722a4f0",
+      "t": "درسی سریع‌تر دربارهٔ مباحث Math 3، با مطالب پیشرفتهٔ اضافی مانند اثبات.",
+      "of": "207c812c",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[7].description"
       ]
@@ -19824,15 +19816,15 @@
       ]
     },
     {
-      "t": "مسیر Pathways از Math 4.",
-      "of": "7f1be965",
+      "t": "Math 4 در سطح Pathways، که در کنار سطح Standard ارائه می‌شود.",
+      "of": "2f713903",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[8].description"
       ]
     },
     {
-      "t": "مسیر استاندارد از Math 4.",
-      "of": "46f4b217",
+      "t": "جبر پیشرفته، توابع، مثلثات و آمار، برای آمادگی ریاضی سال اول دانشگاه.",
+      "of": "3a6a6581",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[9].description"
       ]
@@ -19846,50 +19838,64 @@
       ]
     },
     {
-      "t": "مسیر استاندارد از احتمال و آمار.",
-      "of": "571bdc7e",
+      "t": "بررسی داده‌ها، برنامه‌ریزی یک پژوهش، احتمال، و نتیجه‌گیری از داده‌ها.",
+      "of": "ee13ac52",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[10].description"
       ]
     },
     {
-      "t": "مسیر honors از احتمال و آمار.",
-      "of": "e46f2e9a",
+      "t": "همان مباحث در سطح دانشگاهی، که دانش‌آموزان در آن پژوهشی از خود را برنامه‌ریزی، اجرا و تحلیل می‌کنند.",
+      "of": "5ab8171d",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[11].description"
       ]
     },
     {
-      "t": "precalculus در سطح کالج.",
-      "of": "2444457a",
+      "t": "توابع و مدل‌های ریاضی که دانش‌آموزان را برای حساب دیفرانسیل و انتگرال آماده می‌کند، از جمله مثلثات، لگاریتم، بردار، ماتریس و حد.",
+      "of": "e28ced27",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[12].description"
       ]
     },
     {
-      "t": "مسیر استاندارد از زیست‌شناسی.",
-      "of": "23f4c74e",
+      "t": "حد، مشتق و انتگرال معین، با مسئله‌هایی که با نمودار، عدد، معادله و کلمات حل می‌شوند.",
+      "of": "6c266b2e",
+      "at": [
+        "carmel-christian:divisions[0].departments[2].courses[13].description"
+      ]
+    },
+    {
+      "t": "آماری هم‌سنگ یک درس یک‌نیمسالهٔ دانشگاهی: بررسی داده‌ها، نمونه‌گیری، آزمایش و نتیجه‌گیری.",
+      "of": "4a32c9d9",
+      "at": [
+        "carmel-christian:divisions[0].departments[2].courses[14].description"
+      ]
+    },
+    {
+      "t": "درسی با آزمایشگاه دربارهٔ سلول‌ها، ژنتیک، بوم‌شناسی، گیاهان و جانوران.",
+      "of": "2090a7b8",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[0].description"
       ]
     },
     {
-      "t": "مسیر honors از زیست‌شناسی.",
-      "of": "311cdec2",
+      "t": "مباحث Biology با عمق بیشتر، که دانش‌آموزان در آن پژوهش‌های روز را پیدا، تحلیل و ارائه می‌کنند.",
+      "of": "d322f282",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[1].description"
       ]
     },
     {
-      "t": "مسیر استاندارد از شیمی.",
-      "of": "33a38cd9",
+      "t": "ماده از چه ساخته شده و چگونه رفتار می‌کند، از ذرات زیراتمی تا پیوندها و واکنش‌ها، همراه با مهارت‌های آزمایشگاهی.",
+      "of": "d0afd042",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[2].description"
       ]
     },
     {
-      "t": "مسیر honors از شیمی.",
-      "of": "b1f1c215",
+      "t": "مباحث Chemistry با عمق بیشتر، با یک پروژه در هر یک‌چهارم سال تحصیلی.",
+      "of": "dd363f34",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[3].description"
       ]
@@ -19903,8 +19909,8 @@
       ]
     },
     {
-      "t": "علوم جنایی. یک سال در میان ارائه می‌شود.",
-      "of": "015df395",
+      "t": "علم چگونه به حل جرم‌ها کمک می‌کند، از راه کار آزمایشگاهی و بررسی پرونده‌ها. یک سال در میان و پس از Biology و Chemistry ارائه می‌شود.",
+      "of": "06c2a7ad",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[4].description"
       ]
@@ -19918,22 +19924,22 @@
       ]
     },
     {
-      "t": "مسیر استاندارد از تشریح و فیزیولوژی.",
-      "of": "0f1130a2",
+      "t": "دستگاه‌های بدن و چگونگی کار آن‌ها با یکدیگر، همراه با آزمایش و تشریح؛ پس از Biology و Chemistry گرفته می‌شود.",
+      "of": "a3b23267",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[5].description"
       ]
     },
     {
-      "t": "مسیر honors از تشریح و فیزیولوژی.",
-      "of": "031449ae",
+      "t": "دستگاه‌های بدن در سطحی عمیق‌تر، با آزمایشگاه، تشریح و ارائهٔ دانش‌آموزی بیشتر؛ پس از Biology و Chemistry گرفته می‌شود.",
+      "of": "71d2f0b1",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[6].description"
       ]
     },
     {
-      "t": "فیزیک مفهومی.",
-      "of": "f023bd0c",
+      "t": "مفاهیم پشت حرکت، نیرو، انرژی، موج و برق، که به‌جای ریاضیات سنگین با فعالیت آموزش داده می‌شود.",
+      "of": "d3756029",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[7].description"
       ]
@@ -19946,15 +19952,15 @@
       ]
     },
     {
-      "t": "فیزیک honors.",
-      "of": "527e1981",
+      "t": "حرکت، نیرو و انرژی، با معادله‌ها و آزمایش‌های آزمایشگاهی؛ دانش‌آموزان را برای مهندسی و علوم دانشگاه آماده می‌کند.",
+      "of": "2c1611a9",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[8].description"
       ]
     },
     {
-      "t": "مهندسی مقدماتی. یک سال در میان ارائه می‌شود.",
-      "of": "ade449bf",
+      "t": "فرایند طراحی، کار گروهی و مدل‌سازی 3D، که به نمونه‌های اولیهٔ چاپ 3D می‌رسد. یک سال در میان ارائه می‌شود.",
+      "of": "64f3d568",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[9].description"
       ]
@@ -19967,22 +19973,36 @@
       ]
     },
     {
-      "t": "دورهٔ مهندسیِ honors سطح دوم.",
-      "of": "03e9ee7a",
+      "t": "پروژه‌های مکانیکی، الکتریکی و معماری، مانند جرثقیل و پل متحرک، که با چاپگر 3D و برش لیزری ساخته می‌شوند.",
+      "of": "4b0b8c9e",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[10].description"
       ]
     },
     {
-      "t": "مسیر استاندارد از تاریخ جهان.",
-      "of": "2215bcd7",
+      "t": "زیست‌شناسی در سطح دانشگاهی با کار مستقل فراوان، دربارهٔ فرگشت، انتقال انرژی و چگونگی ساختار و تنظیم موجودات زنده.",
+      "of": "b8fcb532",
+      "at": [
+        "carmel-christian:divisions[0].departments[3].courses[11].description"
+      ]
+    },
+    {
+      "t": "پیوندهای جهان طبیعی، و علت‌ها، خطرها و راه‌حل‌های ممکن برای مشکلات زیست‌محیطی.",
+      "of": "6a794efe",
+      "at": [
+        "carmel-christian:divisions[0].departments[3].courses[12].description"
+      ]
+    },
+    {
+      "t": "رویدادها، اندیشه‌ها و جنبش‌هایی که تمدن‌های گذشته و امروز را شکل دادند، و پیوند آن‌ها با مسائل امروز جهان.",
+      "of": "aa28b2cb",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[0].description"
       ]
     },
     {
-      "t": "مسیر honors از تاریخ جهان.",
-      "of": "2dcecd2b",
+      "t": "مباحث World History با عمق بیشتر، همراه با منابع دست‌اول و نگارش استدلالی.",
+      "of": "ed082f0b",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[1].description"
       ]
@@ -19996,15 +20016,15 @@
       ]
     },
     {
-      "t": "مسیر استاندارد از حکومت و اقتصاد آمریکا.",
-      "of": "609d36bf",
+      "t": "یک نیمسال دربارهٔ چگونگی کار دولت‌های فدرال، ایالتی و محلی، و یک نیمسال دربارهٔ اقتصاد شخصی، ملی و جهانی.",
+      "of": "a6c27770",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[2].description"
       ]
     },
     {
-      "t": "مسیر honors از حکومت و اقتصاد آمریکا.",
-      "of": "5591d84b",
+      "t": "مباحث حکومت و اقتصاد با عمق بیشتر، همراه با تحلیل و کار گروهی بیشتر.",
+      "of": "4f3a6a0f",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[3].description"
       ]
@@ -20019,22 +20039,22 @@
       ]
     },
     {
-      "t": "مسیر استاندارد از تاریخ آمریکا.",
-      "of": "e59f7649",
+      "t": "مروری بر تاریخ آمریکا از دورهٔ استعمار تا امروز، با کتاب درسی، منابع دست‌اول و رویدادهای روز.",
+      "of": "7b9fab1a",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[4].description"
       ]
     },
     {
-      "t": "مسیر honors از تاریخ آمریکا.",
-      "of": "9826041d",
+      "t": "مباحث US History با مطالعهٔ بیشتر و تحلیل عمیق‌تر.",
+      "of": "16022a79",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[5].description"
       ]
     },
     {
-      "t": "تاریخ جهان مدرن در سطح کالج.",
-      "of": "bace66a6",
+      "t": "رویدادها و روندهای جهان از حدود سال 1200 تا امروز، که از راه اسناد اصلی و استدلال‌های تاریخی بررسی می‌شود.",
+      "of": "1a1cf370",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[6].description"
       ]
@@ -20047,8 +20067,8 @@
       ]
     },
     {
-      "t": "حکومت و سیاست آمریکا در سطح کالج.",
-      "of": "84f086dc",
+      "t": "یک درس مقدماتی دانشگاهی دربارهٔ حکومت آمریکا، که در آن اسناد، داده‌ها و استدلال‌های سیاسی سنجیده می‌شوند.",
+      "of": "ece723de",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[7].description"
       ]
@@ -20062,6 +20082,13 @@
       ]
     },
     {
+      "t": "یک درس مقدماتی دانشگاهی دربارهٔ تاریخ آمریکا، با تمرکز بر علت‌ها، پیامدها و ارزیابی شواهد.",
+      "of": "95f47235",
+      "at": [
+        "carmel-christian:divisions[0].departments[4].courses[8].description"
+      ]
+    },
+    {
       "t": "Cultural Geography",
       "of": "6a5fa1f5",
       "at": [
@@ -20069,43 +20096,64 @@
       ]
     },
     {
-      "t": "یک درس اختیاری جغرافیای فرهنگی.",
-      "of": "47aa782f",
+      "t": "فرهنگ‌ها چگونه رشد و تغییر می‌کنند، و مردم و محل زندگی‌شان چگونه به یکدیگر شکل می‌دهند.",
+      "of": "1676c7e6",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[9].description"
       ]
     },
     {
-      "t": "یک درس مالی شخصی.",
-      "of": "f41cf752",
+      "t": "مردم چگونه از راه فرهنگ، کشاورزی، سیاست و اقتصاد با زمین و با یکدیگر تعامل دارند.",
+      "of": "996afbb7",
+      "at": [
+        "carmel-christian:divisions[0].departments[4].courses[10].description"
+      ]
+    },
+    {
+      "t": "مطالعهٔ رفتار و فرایندهای ذهنی، از جمله یادگیری، رشد، اختلال‌ها و روان‌شناسی اجتماعی.",
+      "of": "c20718fb",
+      "at": [
+        "carmel-christian:divisions[0].departments[4].courses[11].description"
+      ]
+    },
+    {
+      "t": "بودجه‌بندی، پس‌انداز، اعتبار، وام دانشجویی، سرمایه‌گذاری، مالیات، بیمه و پرهیز از کلاهبرداری.",
+      "of": "a1a7d7ab",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[12].description"
       ]
     },
     {
-      "t": "مسیر honors از امور مالی شخصی.",
-      "of": "3caf8ce3",
+      "t": "مباحث Personal Finance همراه با بررسی موردی، پژوهش مستقل و نگاهی دقیق‌تر به آنچه با هر انتخاب به دست می‌آید یا از دست می‌رود.",
+      "of": "1cbb22e3",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[13].description"
       ]
     },
     {
-      "t": "مسیر استاندارد از اسپانیایی سال دوم.",
-      "of": "8d578eb5",
+      "t": "دستور زبان پایه، واژگان رایج و گفت‌وگوی ساده، همراه با فرهنگ و جغرافیای کشورهای اسپانیایی‌زبان.",
+      "of": "81549f89",
+      "at": [
+        "carmel-christian:divisions[0].departments[5].courses[0].description"
+      ]
+    },
+    {
+      "t": "گوش دادن، صحبت کردن، خواندن و نوشتن، از جمله صحبت دربارهٔ گذشته؛ بیشتر به زبان اسپانیایی تدریس می‌شود.",
+      "of": "48a93806",
       "at": [
         "carmel-christian:divisions[0].departments[5].courses[1].description"
       ]
     },
     {
-      "t": "مسیر honors از اسپانیایی سال دوم.",
-      "of": "2d17b2b1",
+      "t": "مباحث Spanish II در سطحی بالاتر، که تقریباً تمام آن به زبان اسپانیایی تدریس می‌شود.",
+      "of": "a4c9b641",
       "at": [
         "carmel-christian:divisions[0].departments[5].courses[2].description"
       ]
     },
     {
-      "t": "مسیر honors از اسپانیایی سال سوم.",
-      "of": "79c652fe",
+      "t": "بیان نظر، آرزو و برنامه‌های آینده، در کلاسی که تقریباً تمام آن به زبان اسپانیایی تدریس می‌شود.",
+      "of": "dead2e0d",
       "at": [
         "carmel-christian:divisions[0].departments[5].courses[3].description"
       ]
@@ -20118,8 +20166,8 @@
       ]
     },
     {
-      "t": "اسپانیایی در سطح دانشگاهی.",
-      "of": "bc7b6a51",
+      "t": "زبان و فرهنگ اسپانیایی، همراه با گفت‌وگو، خواندن، گوش دادن و ارائه در موقعیت‌های واقعی زندگی.",
+      "of": "9b8564b3",
       "at": [
         "carmel-christian:divisions[0].departments[5].courses[4].description"
       ]
@@ -20132,8 +20180,8 @@
       ]
     },
     {
-      "t": "یک گزینهٔ آنلاین زبان جهانی.",
-      "of": "de88952b",
+      "t": "برنامه‌ای مجازی، با پرداخت هزینه، برای زبان‌هایی غیر از اسپانیایی، از جمله فرانسوی، آلمانی، لاتین، ماندارین و زبان اشارهٔ آمریکایی.",
+      "of": "c197459b",
       "at": [
         "carmel-christian:divisions[0].departments[5].courses[5].description"
       ]
@@ -20153,8 +20201,8 @@
       ]
     },
     {
-      "t": "یک درس سلامت و تربیت بدنی.",
-      "of": "f60cf45b",
+      "t": "تغذیه، سلامت روانی و عاطفی و انتخاب‌های سالم، همراه با تمرین آمادگی جسمانی، ورزش و بازی.",
+      "of": "dcc57488",
       "at": [
         "carmel-christian:divisions[0].departments[6].courses[0].description"
       ]
@@ -20167,8 +20215,8 @@
       ]
     },
     {
-      "t": "ورزش‌های تیمی و تمرین با وزنه برای دانش‌آموزان پسر.",
-      "of": "1fa31af6",
+      "t": "ورزش‌های گروهی به‌همراه وزنهٔ آزاد و دستگاه‌های بدن‌سازی، با تمرکز بر ایمنی و شیوهٔ درست اجرا.",
+      "of": "118e0672",
       "at": [
         "carmel-christian:divisions[0].departments[6].courses[1].description"
       ]
@@ -20181,22 +20229,22 @@
       ]
     },
     {
-      "t": "ورزش‌های تیمی و آماده‌سازی ورزشی برای دانش‌آموزان دختر.",
-      "of": "506fcde8",
+      "t": "ورزش‌های گروهی به‌همراه تمرین هوازی، قدرتی و استقامتی.",
+      "of": "4df80025",
       "at": [
         "carmel-christian:divisions[0].departments[6].courses[2].description"
       ]
     },
     {
-      "t": "دورهٔ ورودی studio-art.",
-      "of": "6c29989b",
+      "t": "طراحی و ترکیب‌بندی با مواد گوناگون، از مداد و پاستل تا رنگ، چاپ دستی و هنر دیجیتال.",
+      "of": "bf08369d",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[0].description"
       ]
     },
     {
-      "t": "دورهٔ studio-art سطح دوم.",
-      "of": "9252bbb2",
+      "t": "مواد و شیوه‌های بیشتر، همراه با دفتر طراحی هفتگی، بیانیهٔ هنرمند و نقد کلاسی؛ پس از Art I و با تأیید نمونه‌کارها گرفته می‌شود.",
+      "of": "f77a5d8f",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[1].description"
       ]
@@ -20209,15 +20257,15 @@
       ]
     },
     {
-      "t": "studio art honors سطح سوم.",
-      "of": "6de2b031",
+      "t": "طراحی پیشرفته و کار با دفتر هنری، مسابقه‌های هنری و برنامه‌ریزی یک نمایشگاه؛ پس از Art II گرفته می‌شود.",
+      "of": "fa4fe771",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[2].description"
       ]
     },
     {
-      "t": "studio art honors سطح چهارم.",
-      "of": "08bfe334",
+      "t": "کار پیشرفته بر پایهٔ علاقهٔ هر دانش‌آموز، همراه با ساختن مجموعه‌ای از نمونه‌کارها برای برنامه‌های هنری دانشگاه.",
+      "of": "8658b461",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[3].description"
       ]
@@ -20230,8 +20278,8 @@
       ]
     },
     {
-      "t": "یک درس هنرهای خلاق.",
-      "of": "a176c5a3",
+      "t": "تجربهٔ موسیقی، هنر، تئاتر، رقص، فیلم و پرستش، همراه با پیش‌زمینه‌ای برای لذت بردن از آن‌ها بیرون از کلاس.",
+      "of": "e633d5bb",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[4].description"
       ]
@@ -20244,10 +20292,17 @@
       ]
     },
     {
-      "t": "پورتفولیوی AP 2-D art and design.",
-      "of": "220f1f56",
+      "t": "مجموعه‌ای برای College Board شامل 15 تصویر دیجیتال و 5 اثر کامل، که به‌عنوان آزمون پایانی تحویل داده می‌شود.",
+      "of": "588f3f57",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[5].description"
+      ]
+    },
+    {
+      "t": "پرورش مهارت‌های نوازندگی و اجرای گروهی؛ حضور در تمرین‌ها و اجراها الزامی است.",
+      "of": "85221725",
+      "at": [
+        "carmel-christian:divisions[0].departments[7].courses[6].description"
       ]
     },
     {
@@ -20255,12 +20310,12 @@
       "of": "fdcc7b94",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[7].title",
-        "carmel-christian:divisions[1].departments[7].courses[4].title"
+        "carmel-christian:divisions[1].departments[8].courses[4].title"
       ]
     },
     {
-      "t": "گروه پرستش مدرسه به‌عنوان یک درس واحددار.",
-      "of": "9fa6c3d6",
+      "t": "خوانندگان و نوازندگانی که پرستش را برای هم‌کلاسی‌هایشان رهبری می‌کنند. آزمون ورودی لازم است.",
+      "of": "1d9d43df",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[7].description"
       ]
@@ -20273,8 +20328,8 @@
       ]
     },
     {
-      "t": "یک درس تئاتر.",
-      "of": "1228458a",
+      "t": "تاریخ تئاتر، بازیگری، نمایشنامه‌نویسی، طراحی و تولید.",
+      "of": "7558053c",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[8].description"
       ]
@@ -20287,8 +20342,8 @@
       ]
     },
     {
-      "t": "دورهٔ بازیگری honors.",
-      "of": "13d7db36",
+      "t": "بازیگری پیشرفته برای دانش‌آموزانی که برای برنامه‌های دانشگاهی آماده می‌شوند، همراه با نمایش روی صحنهٔ اصلی، مسابقه و جشنواره. آزمون ورودی لازم است.",
+      "of": "47e7a8b2",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[9].description"
       ]
@@ -20301,10 +20356,17 @@
       ]
     },
     {
-      "t": "عکاسی دیجیتال سطح اول.",
-      "of": "c3c9686d",
+      "t": "یادگیری کار با دوربین DSLR و ساختن مجموعهٔ نمونه‌کار. دانش‌آموزان باید به یک دوربین Canon DSLR یا بدون آینه دسترسی داشته باشند.",
+      "of": "573a1338",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[10].description"
+      ]
+    },
+    {
+      "t": "نگارش، عکاسی خبری و صفحه‌آرایی برای سالنامه‌ای که هر سه بخش مدرسه را پوشش می‌دهد. ارائهٔ درخواست لازم است.",
+      "of": "73d2125c",
+      "at": [
+        "carmel-christian:divisions[0].departments[7].courses[11].description"
       ]
     },
     {
@@ -20315,8 +20377,8 @@
       ]
     },
     {
-      "t": "درس AP Seminar.",
-      "of": "8a87ceaf",
+      "t": "بررسی موضوع‌های دنیای واقعی از چند دیدگاه، همراه با پژوهش، مقاله و ارائه؛ نخستین درس AP Capstone.",
+      "of": "c8c7848e",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[0].description"
       ]
@@ -20329,8 +20391,8 @@
       ]
     },
     {
-      "t": "درس AP Research.",
-      "of": "88121e4b",
+      "t": "پژوهشی یک‌ساله دربارهٔ موضوعی به انتخاب دانش‌آموز، که با مقاله‌ای 4,000–5,000 کلمه‌ای و دفاع شفاهی به پایان می‌رسد.",
+      "of": "d5602397",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[1].description"
       ]
@@ -20351,8 +20413,8 @@
       ]
     },
     {
-      "t": "یک درس اختیاری کسب‌وکار در کارآفرینی و بازاریابی.",
-      "of": "28fac35a",
+      "t": "تبدیل یک ایده به کسب‌وکار، از برندسازی و بازاریابی تا امور مالی، که با مسابقهٔ ارائهٔ طرح به پایان می‌رسد.",
+      "of": "8b9c3213",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[2].description"
       ]
@@ -20365,8 +20427,8 @@
       ]
     },
     {
-      "t": "یک درس honors پروژهٔ جامع پایانی در کسب‌وکار.",
-      "of": "e0d02c55",
+      "t": "پژوهش سرمایه‌گذاری و مدیریت سبد دارایی، که دانش‌آموزان در آن نقش مدیران Cougar Investment Fund را دارند.",
+      "of": "08f01626",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[3].description"
       ]
@@ -20379,8 +20441,8 @@
       ]
     },
     {
-      "t": "یک دورهٔ کارآموزی آموزشی.",
-      "of": "1dbb863d",
+      "t": "برای دانش‌آموزانی که می‌خواهند معلم شوند: کمک به یکی از معلمان مدرسه در کلاس و کار با گروه‌های کوچک. ارائهٔ درخواست لازم است.",
+      "of": "a69e050c",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[4].description"
       ]
@@ -20393,8 +20455,8 @@
       ]
     },
     {
-      "t": "یک درس اختیاری سخنرانی عمومی و مناظره.",
-      "of": "afc0683b",
+      "t": "تمرین انواع سخنرانی، مصاحبه و مناظرهٔ مبتنی بر پژوهش.",
+      "of": "35d7d332",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[5].description"
       ]
@@ -20407,8 +20469,8 @@
       ]
     },
     {
-      "t": "یک درس اختیاری در علوم رایانه و هوش مصنوعی.",
-      "of": "773ea2a9",
+      "t": "آشنایی با برنامه‌نویسی، داده، اینترنت، امنیت سایبری و چگونگی کار هوش مصنوعی.",
+      "of": "080008eb",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[6].description"
       ]
@@ -20421,8 +20483,8 @@
       ]
     },
     {
-      "t": "یک درس اختیاری دربارهٔ تاریخ، فرهنگ و تأثیر آیندهٔ مأموریت‌های مذهبی جهانی.",
-      "of": "992c77df",
+      "t": "تاریخ و شیوهٔ کار مأموریت‌های مسیحی در سراسر جهان، همراه با سخنرانی مبلّغانی که اکنون فعال‌اند.",
+      "of": "55b9388f",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[7].description"
       ]
@@ -20435,15 +20497,15 @@
       ]
     },
     {
-      "t": "یک درس honors در اندیشهٔ مسیحی.",
-      "of": "61966cc9",
+      "t": "ابزارها و موضوع‌هایی برای مطالعهٔ کتب مقدس و پرسش‌های ایمان و زندگی مسیحی. درسی اختیاری که از کلاس اصلی کتاب‌مقدس فراتر می‌رود و جای آن را نمی‌گیرد.",
+      "of": "31dd7769",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[8].description"
       ]
     },
     {
-      "t": "یک هستهٔ درسی کامل به‌همراه مجموعهٔ گسترده‌ای از درس‌های اختیاری. هستهٔ درسی از Middle School Curriculum Guide سال 2024-25 پیروی می‌کند. درس‌های اختیاری از صفحهٔ Middle School Electives مدرسه برای 2026–27 پیروی می‌کنند.",
-      "of": "ca52368a",
+      "t": "54 کلاس و درس اختیاری از راهنمای Middle School سال 2026–27. ریاضی و language arts هرکدام در سه سطح ارائه می‌شوند: سطح پایهٔ تحصیلی، Honors و Advanced Studies.",
+      "of": "49979b4b",
       "at": [
         "carmel-christian:divisions[1].teaser"
       ]
@@ -20456,8 +20518,8 @@
       ]
     },
     {
-      "t": "دورهٔ Bible کلاس ششم.",
-      "of": "847f6f4b",
+      "t": "داستان بزرگ‌تر خدا، از همان جایی که پایهٔ 5 به پایان می‌رسد، و چگونگی به‌کار بردن حقیقت کتاب‌مقدس و منش مسیح‌گونه در زندگی روزمره.",
+      "of": "b6ab09f1",
       "at": [
         "carmel-christian:divisions[1].departments[0].courses[0].description"
       ]
@@ -20470,8 +20532,8 @@
       ]
     },
     {
-      "t": "دورهٔ Bible کلاس هفتم.",
-      "of": "4ad5b87c",
+      "t": "زندگی مسیح، از جمله اینکه پیشگویی‌های عهد عتیق چگونه به عیسی پیوند می‌خورند.",
+      "of": "a3f2bbee",
       "at": [
         "carmel-christian:divisions[1].departments[0].courses[1].description"
       ]
@@ -20484,152 +20546,299 @@
       ]
     },
     {
-      "t": "دورهٔ Bible کلاس هشتم.",
-      "of": "11e3db79",
+      "t": "پیوند دادن دانش کتاب‌مقدس به زندگی روزمره، با بهره‌گیری از جهان‌بینی، اخلاق، تاریخ و الهیات برای نگاه به مسائل روز.",
+      "of": "0660a9fc",
       "at": [
         "carmel-christian:divisions[1].departments[0].courses[2].description"
       ]
     },
     {
-      "t": "Language Arts 6",
-      "of": "b59687b1",
+      "t": "6th Grade ELA",
+      "of": "87ce671a",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[0].title"
       ]
     },
     {
-      "t": "دورهٔ language-arts کلاس ششم.",
-      "of": "cd1cfee2",
+      "t": "داستان، متن‌های غیرداستانی و شعر، همراه با بحث کلاسی، نگارش، دستور زبان و واژگان.",
+      "of": "ae77a256",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[0].description"
       ]
     },
     {
-      "t": "Language Arts 7",
-      "of": "b496861e",
+      "t": "Honors 6th Grade ELA",
+      "of": "3634c629",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[1].title"
       ]
     },
     {
-      "t": "دورهٔ language-arts کلاس هفتم.",
-      "of": "f1b2815d",
+      "t": "Honors · Gr 6",
+      "of": "2fcbb668",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[1].tag",
+        "carmel-christian:divisions[1].departments[2].courses[1].tag"
+      ]
+    },
+    {
+      "t": "همان درس پایهٔ 6 با سرعت بیشتر، همراه با تحلیل عمیق‌تر، متن‌های اضافی و کار مستقل بیشتر.",
+      "of": "e7e10d36",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[1].description"
       ]
     },
     {
-      "t": "Language Arts 8",
-      "of": "af967e3f",
+      "t": "Advanced Studies 6th Grade ELA",
+      "of": "28eee40b",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[2].title"
       ]
     },
     {
-      "t": "دورهٔ language-arts کلاس هشتم.",
-      "of": "5af0608c",
+      "t": "پیشرفته · Gr 6",
+      "of": "04fa470d",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[2].tag",
+        "carmel-christian:divisions[1].departments[2].courses[2].tag"
+      ]
+    },
+    {
+      "t": "درسی سریع‌تر و غنی‌تر برای دانش‌آموزانی با توان تحصیلی بسیار بالا که مدرسه انتخاب می‌کند، با متن‌های گوناگون، نگارش و دستور زبان.",
+      "of": "b4c42b30",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[2].description"
       ]
     },
     {
-      "t": "Honors Level Courses",
-      "of": "b22b0dc8",
+      "t": "7th Grade ELA",
+      "of": "60bfea41",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[3].title"
       ]
     },
     {
-      "t": "language arts مسیرِ honors، ارائه‌شده در کلاس‌های 6–8.",
-      "of": "f84a371d",
+      "t": "داستان، متن‌های غیرداستانی و شعر، با تحلیل ادبی بیشتر، به‌علاوهٔ سخن گفتن، نگارش، دستور زبان و واژگان.",
+      "of": "dee7761d",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[3].description"
       ]
     },
     {
-      "t": "Advanced Seminar Courses",
-      "of": "466bda26",
+      "t": "Honors 7th Grade ELA",
+      "of": "a97d39e2",
       "at": [
-        "carmel-christian:divisions[1].departments[1].courses[4].title",
-        "carmel-christian:divisions[1].departments[2].courses[6].title"
+        "carmel-christian:divisions[1].departments[1].courses[4].title"
       ]
     },
     {
-      "t": "CCS Pathways",
-      "of": "ef5834d7",
+      "t": "Honors · Gr 7",
+      "of": "30cbb7fb",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[4].tag",
-        "carmel-christian:divisions[1].departments[2].courses[6].tag"
+        "carmel-christian:divisions[1].departments[2].courses[4].tag"
       ]
     },
     {
-      "t": "language arts سمینار پیشرفته از طریق CCS Pathways، کلاس‌های 6–8.",
-      "of": "48b7f84b",
+      "t": "همان درس پایهٔ 7 با سرعت بیشتر، همراه با تحلیل عمیق‌تر، متن‌های اضافی و کار مستقل بیشتر.",
+      "of": "d3f2daa5",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[4].description"
       ]
     },
     {
-      "t": "دورهٔ ریاضیات کلاس ششم.",
-      "of": "355776b7",
+      "t": "Advanced Studies 7th Grade ELA",
+      "of": "34425754",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[5].title"
+      ]
+    },
+    {
+      "t": "پیشرفته · Gr 7",
+      "of": "03fa457a",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[5].tag",
+        "carmel-christian:divisions[1].departments[2].courses[5].tag"
+      ]
+    },
+    {
+      "t": "درسی سریع‌تر و غنی‌تر برای دانش‌آموزانی با توان تحصیلی بسیار بالا که مدرسه انتخاب می‌کند، با خواندن دقیق، بحث، سخن گفتن و نگارش.",
+      "of": "ec478f99",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[5].description"
+      ]
+    },
+    {
+      "t": "8th Grade ELA",
+      "of": "2e296eb0",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[6].title"
+      ]
+    },
+    {
+      "t": "خواندن تحلیلی داستان، متن‌های غیرداستانی و شعر، همراه با دستور زبان، واژگان و یک مقالهٔ پژوهشی به شیوهٔ MLA.",
+      "of": "8ee33d53",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[6].description"
+      ]
+    },
+    {
+      "t": "Honors 8th Grade ELA",
+      "of": "23fe630f",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[7].title"
+      ]
+    },
+    {
+      "t": "همان درس پایهٔ 8 با سرعت بیشتر، همراه با تحلیل عمیق‌تر، متن‌های اضافی و کار مستقل بیشتر.",
+      "of": "9ee39ca4",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[7].description"
+      ]
+    },
+    {
+      "t": "Advanced Studies 8th Grade",
+      "of": "662bd8dd",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[8].title"
+      ]
+    },
+    {
+      "t": "پیشرفته · Gr 8",
+      "of": "f6fa3103",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[8].tag",
+        "carmel-christian:divisions[1].departments[2].courses[8].tag"
+      ]
+    },
+    {
+      "t": "درس language arts سریع‌تر و غنی‌تر برای دانش‌آموزانی با توان تحصیلی بسیار بالا که مدرسه انتخاب می‌کند، با خواندن دقیق، بحث و نگارش.",
+      "of": "d0aef163",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[8].description"
+      ]
+    },
+    {
+      "t": "ریاضی پایهٔ 6",
+      "of": "81633dfc",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[0].title",
+        "hickory-grove-christian:divisions[1].departments[3].courses[0].title"
+      ]
+    },
+    {
+      "t": "نسبت و نرخ، تقسیم کسرها، عددهای منفی، عبارت‌ها و معادله‌ها، و آشنایی با آمار.",
+      "of": "12e6ada6",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[0].description"
       ]
     },
     {
-      "t": "Math 6 Honors",
-      "of": "a2c6cd96",
+      "t": "Honors 6th/7th Grade Math",
+      "of": "4eed1d2b",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[1].title"
       ]
     },
     {
-      "t": "دورهٔ ریاضیات honors کلاس ششم.",
-      "of": "eaea780a",
+      "t": "ریاضی همان پایه با سرعت بیشتر، که برای انواع بیشتری از مسئله‌ها، از جمله مسئله‌های واقعی، به کار می‌رود.",
+      "of": "56d8cd93",
       "at": [
-        "carmel-christian:divisions[1].departments[2].courses[1].description"
+        "carmel-christian:divisions[1].departments[2].courses[1].description",
+        "carmel-christian:divisions[1].departments[2].courses[4].description"
       ]
     },
     {
-      "t": "دورهٔ ریاضیات کلاس هفتم.",
-      "of": "8e2c4d2c",
+      "t": "Advanced Studies 7th Grade Math",
+      "of": "4a22d152",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[2].title"
+      ]
+    },
+    {
+      "t": "ریاضی پایهٔ 7 برای دانش‌آموزان پایهٔ 6 با توان تحصیلی بسیار بالا که مدرسه انتخاب می‌کند. تأکید بر فهمیدن است، نه حفظ کردن.",
+      "of": "408feb44",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[2].description"
       ]
     },
     {
-      "t": "دورهٔ pre-algebra.",
-      "of": "c5693d21",
+      "t": "ریاضی پایهٔ 7",
+      "of": "d5191f95",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[3].title",
+        "hickory-grove-christian:divisions[1].departments[3].courses[1].title"
+      ]
+    },
+    {
+      "t": "تناسب، درصد، عددهای صحیح، عبارت‌ها و معادله‌ها، به‌علاوهٔ آمار، احتمال، مساحت، مساحت سطح و حجم.",
+      "of": "b01d8704",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[3].description"
       ]
     },
     {
-      "t": "Pre-Algebra Honors",
-      "of": "cbe14f60",
+      "t": "Honors 7th/8th Grade Math",
+      "of": "75759649",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[4].title"
       ]
     },
     {
-      "t": "دورهٔ pre-algebra honors.",
-      "of": "857b0eb8",
+      "t": "Advanced Studies Math 1",
+      "of": "9fe62477",
       "at": [
-        "carmel-christian:divisions[1].departments[2].courses[4].description"
+        "carmel-christian:divisions[1].departments[2].courses[5].title"
       ]
     },
     {
-      "t": "درس Algebra I در سطح honors.",
-      "of": "a89fc10b",
+      "t": "درس Math 1 در سطح دبیرستان برای دانش‌آموزان پایهٔ 7 با توان تحصیلی بسیار بالا که مدرسه انتخاب می‌کند. این درس آن‌ها را در مسیر AP Calculus و AP Statistics قرار می‌دهد.",
+      "of": "d0c3b502",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[5].description"
       ]
     },
     {
-      "t": "math سمینار پیشرفته از طریق CCS Pathways، کلاس‌های 6–8.",
-      "of": "0e4b5c4b",
+      "t": "ریاضی پایهٔ 8",
+      "of": "6c5ce476",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[6].title",
+        "hickory-grove-christian:divisions[1].departments[3].courses[2].title"
+      ]
+    },
+    {
+      "t": "جبر و هندسه در موقعیت‌های واقعی، همراه با دستگاه معادله‌ها، توابع، رسم نمودار، آمار و احتمال.",
+      "of": "a369d731",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[6].description"
+      ]
+    },
+    {
+      "t": "Honors Math 1",
+      "of": "df00914d",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[7].title"
+      ]
+    },
+    {
+      "t": "درسی در سطح دبیرستان در جبر، توابع، هندسه، آمار و احتمال، برای دانش‌آموزان پایهٔ 8 که شرایط لازم را دارند.",
+      "of": "b6c8a3ab",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[7].description"
+      ]
+    },
+    {
+      "t": "Advanced Studies Math 2",
+      "of": "a0e6260a",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[8].title"
+      ]
+    },
+    {
+      "t": "گام پس از Math 1، برای دانش‌آموزان پایهٔ 8 با توان تحصیلی بسیار بالا که مدرسه انتخاب می‌کند. درسی سریع‌تر که آن‌ها را برای ریاضی سطح‌های بالاتر آماده می‌کند.",
+      "of": "8893ca6f",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[8].description"
       ]
     },
     {
@@ -20640,8 +20849,8 @@
       ]
     },
     {
-      "t": "دورهٔ مقدماتی اسپانیایی دورهٔ راهنمایی.",
-      "of": "1051e32b",
+      "t": "یک درس اختیاری یک‌نیمساله دربارهٔ واژگان و دستور زبان رایج اسپانیایی، همراه با آشنایی با فرهنگ.",
+      "of": "24c0816e",
       "at": [
         "carmel-christian:divisions[1].departments[3].courses[0].description"
       ]
@@ -20654,8 +20863,8 @@
       ]
     },
     {
-      "t": "نیمهٔ نخست توالی Spanish I.",
-      "of": "732b25a9",
+      "t": "نیمهٔ نخست درس Spanish I در سطح دبیرستان، از توصیف خود تا بیان علاقه‌ها و احساسات.",
+      "of": "f47d42af",
       "at": [
         "carmel-christian:divisions[1].departments[3].courses[1].description"
       ]
@@ -20668,29 +20877,29 @@
       ]
     },
     {
-      "t": "نیمهٔ دوم توالی Spanish I.",
-      "of": "d05d7c37",
+      "t": "نیمهٔ دوم Spanish I. پس از هر دو نیمه و آزمون‌های تعیین سطح، دانش‌آموزان می‌توانند هنگام ورود به پایهٔ 9 واحد دبیرستان بگیرند و از Spanish II شروع کنند.",
+      "of": "08ada4c8",
       "at": [
         "carmel-christian:divisions[1].departments[3].courses[2].description"
       ]
     },
     {
-      "t": "دورهٔ علوم کلاس ششم.",
-      "of": "08f7ec8b",
+      "t": "تاریخ و ساختار زمین، از هر دو دیدگاه زمین کهن و زمین جوان، به‌علاوهٔ اقیانوس‌ها، جوّ و فضا.",
+      "of": "3626fb8a",
       "at": [
         "carmel-christian:divisions[1].departments[4].courses[0].description"
       ]
     },
     {
-      "t": "دورهٔ علوم کلاس هفتم.",
-      "of": "459dae2c",
+      "t": "سلول‌ها، موجودات میکروسکوپی، زیست‌بوم‌ها و بدن انسان، همراه با آزمایش و بحث کلاسی.",
+      "of": "8fc4c99b",
       "at": [
         "carmel-christian:divisions[1].departments[4].courses[1].description"
       ]
     },
     {
-      "t": "دورهٔ علوم کلاس هشتم.",
-      "of": "b616b301",
+      "t": "مبانی شیمی و فیزیک، از جمله ماده، حرکت، انرژی، اتم، جدول تناوبی و موج، همراه با آزمایش و پروژه.",
+      "of": "3c969a6a",
       "at": [
         "carmel-christian:divisions[1].departments[4].courses[2].description"
       ]
@@ -20703,8 +20912,8 @@
       ]
     },
     {
-      "t": "دورهٔ social-studies کلاس ششم.",
-      "of": "f12bb946",
+      "t": "برآمدن و فروپاشی تمدن‌ها، از جمله بین‌النهرین، مصر، اسرائیل، هند، چین و یونان.",
+      "of": "36dad74f",
       "at": [
         "carmel-christian:divisions[1].departments[5].courses[0].description"
       ]
@@ -20717,8 +20926,8 @@
       ]
     },
     {
-      "t": "دورهٔ social-studies کلاس هفتم.",
-      "of": "7d235783",
+      "t": "اقتصاد، حکومت، فرهنگ، تاریخ و جغرافیای کشورهای هر قاره.",
+      "of": "9b829409",
       "at": [
         "carmel-christian:divisions[1].departments[5].courses[1].description"
       ]
@@ -20731,329 +20940,343 @@
       ]
     },
     {
-      "t": "دورهٔ social-studies کلاس هشتم.",
-      "of": "beb3f384",
+      "t": "تاریخ آمریکا با تمرکز بر North Carolina، و اینکه رویدادهای مهم چگونه و چرا رخ دادند.",
+      "of": "fddb3800",
       "at": [
         "carmel-christian:divisions[1].departments[5].courses[2].description"
+      ]
+    },
+    {
+      "t": "Cougar Community Time",
+      "of": "773e476a",
+      "at": [
+        "carmel-christian:divisions[1].departments[6].courses[0].title"
+      ]
+    },
+    {
+      "t": "کلاسی الزامی و یک‌ساله دربارهٔ منظم بودن، رهبری خدمت‌محور، همدلی، نخستین برداشت‌ها و شهروند خوب بودن در فضای مجازی و بیرون از آن.",
+      "of": "3c26dac3",
+      "at": [
+        "carmel-christian:divisions[1].departments[6].courses[0].description"
       ]
     },
     {
       "t": "Physical Activity Electives",
       "of": "fa55d9cd",
       "at": [
-        "carmel-christian:divisions[1].departments[6].name"
+        "carmel-christian:divisions[1].departments[7].name"
       ]
     },
     {
-      "t": "تربیت بدنی دورهٔ راهنمایی. لباس ویژهٔ تربیت بدنی الزامی است.",
-      "of": "a186f0c7",
+      "t": "مهارت‌های حرکتی، آمادگی جسمانی، ورزش‌های گوناگون و هم‌تیمی خوب بودن. لباس ورزشی PE لازم است.",
+      "of": "d95621f3",
       "at": [
-        "carmel-christian:divisions[1].departments[6].courses[0].description"
+        "carmel-christian:divisions[1].departments[7].courses[0].description"
       ]
     },
     {
       "t": "Arts Electives",
       "of": "6068ffcf",
       "at": [
-        "carmel-christian:divisions[1].departments[7].name"
+        "carmel-christian:divisions[1].departments[8].name"
       ]
     },
     {
       "t": "Art Foundations",
       "of": "cefe9968",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[0].title",
+        "carmel-christian:divisions[1].departments[8].courses[0].title",
         "southlake-christian:divisions[2].departments[10].courses[0].title"
       ]
     },
     {
-      "t": "درس اختیاری ورودی هنرهای تجسمی.",
-      "of": "9326d53b",
+      "t": "یک نیمسال طراحی، نقاشی، کار با گِل، چاپ دستی و دیزاین، همراه با آشنایی با تاریخ هنر.",
+      "of": "e240c9a4",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[0].description"
+        "carmel-christian:divisions[1].departments[8].courses[0].description"
       ]
     },
     {
       "t": "Middle School Art",
       "of": "8bb2de41",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[1].title"
+        "carmel-christian:divisions[1].departments[8].courses[1].title"
       ]
     },
     {
-      "t": "درس اختیاری ادامهٔ هنرهای تجسمی.",
-      "of": "5005e69d",
+      "t": "یک نیمسال طراحی، نقاشی، چاپ دستی و هنر مفهومی در سطحی بالاتر، همراه با کمی تاریخ هنر.",
+      "of": "cd4af936",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[1].description"
+        "carmel-christian:divisions[1].departments[8].courses[1].description"
       ]
     },
     {
       "t": "Middle School Band",
       "of": "720dc0bb",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[2].title"
+        "carmel-christian:divisions[1].departments[8].courses[2].title"
       ]
     },
     {
-      "t": "گروه سازِ دورهٔ راهنمایی. بدون آزمون ورودی؛ برای نوآموزان پیش از آغاز سال ساز مناسب انتخاب می‌شود.",
-      "of": "d0c2be53",
+      "t": "یک سال نوازندگی سازهای بادی چوبی، بادی برنجی یا کوبه‌ای، با کنسرت‌های کریسمس و بهار. بدون آزمون ورودی؛ برای نوآموزان پیش از آغاز سال ساز مناسب انتخاب می‌شود.",
+      "of": "613e7785",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[2].description"
+        "carmel-christian:divisions[1].departments[8].courses[2].description"
       ]
     },
     {
       "t": "Ignite the Sound",
       "of": "3b674573",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[3].title"
+        "carmel-christian:divisions[1].departments[8].courses[3].title"
       ]
     },
     {
-      "t": "یک درس اختیاری موسیقی برای پایهٔ ششم. بدون آزمون ورودی.",
-      "of": "bafbef96",
+      "t": "یک نیمسال برای دانش‌آموزانی که گیتار، باس، پیانو یا درام می‌نوازند و یاد می‌گیرند در پرستش با هم بنوازند. بدون آزمون ورودی.",
+      "of": "8d0aa105",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[3].description"
+        "carmel-christian:divisions[1].departments[8].courses[3].description"
       ]
     },
     {
-      "t": "گروه موسیقی پرستشی دورهٔ راهنمایی. آزمون ورودی لازم است.",
-      "of": "dc90abe3",
+      "t": "گروه موسیقی پرستشی یک‌ساله از خوانندگان و نوازندگانی که پرستش را در chapel رهبری می‌کنند. آزمون ورودی لازم است.",
+      "of": "0ef98a5f",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[4].description"
+        "carmel-christian:divisions[1].departments[8].courses[4].description"
       ]
     },
     {
       "t": "Carmel Christian Choir",
       "of": "b73a7251",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[5].title"
+        "carmel-christian:divisions[1].departments[8].courses[5].title"
       ]
     },
     {
-      "t": "کُر دورهٔ راهنمایی. بدون آزمون ورودی.",
-      "of": "4cbefee1",
+      "t": "یک سال آواز برای نوآموزان و خوانندگان باتجربه، با کنسرت‌های کریسمس و بهار. بدون آزمون ورودی.",
+      "of": "0707dc58",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[5].description"
+        "carmel-christian:divisions[1].departments[8].courses[5].description"
       ]
     },
     {
       "t": "Beginning Theatre",
       "of": "3c8c380b",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[6].title"
+        "carmel-christian:divisions[1].departments[8].courses[6].title"
       ]
     },
     {
-      "t": "درس اختیاری ورودی تئاتر. بدون آزمون ورودی.",
-      "of": "edbcacf0",
+      "t": "یک نیمسال بازیگری، بداهه‌پردازی، صدا و تاریخ تئاتر، همراه با اجرا و پروژه. بدون آزمون ورودی.",
+      "of": "aa081fb3",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[6].description"
+        "carmel-christian:divisions[1].departments[8].courses[6].description"
       ]
     },
     {
       "t": "Theatre Arts",
       "of": "08d00d7e",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[7].title"
+        "carmel-christian:divisions[1].departments[8].courses[7].title"
       ]
     },
     {
-      "t": "درس اختیاری ادامهٔ تئاتر. بدون آزمون ورودی.",
-      "of": "b428bd66",
+      "t": "یک نیمسال بازیگری، بداهه‌پردازی، مبانی صحنه و تاریخ تئاتر برای دانش‌آموزان بزرگ‌تر. بدون آزمون ورودی.",
+      "of": "5b1a6255",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[7].description"
+        "carmel-christian:divisions[1].departments[8].courses[7].description"
       ]
     },
     {
-      "t": "یک درس اختیاری تئاتر موزیکال. بدون آزمون ورودی.",
-      "of": "0c5a1605",
+      "t": "یک نیمسال بازیگری، آواز و رقص، با صحنه‌ها، تک‌خوانی‌ها و اجراهای گروهی، به‌علاوهٔ تاریخ تئاتر موزیکال از Broadway کلاسیک تا امروز. بدون آزمون ورودی.",
+      "of": "aa89ba45",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[8].description"
+        "carmel-christian:divisions[1].departments[8].courses[8].description"
       ]
     },
     {
       "t": "Studio Theatre",
       "of": "6597bf88",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[9].title"
+        "carmel-christian:divisions[1].departments[8].courses[9].title"
       ]
     },
     {
-      "t": "یک درس اختیاری تئاتر. بدون آزمون ورودی.",
-      "of": "de6b7034",
+      "t": "درس یک‌سالهٔ بازیگری پیشرفته که دانش‌آموزان را برای نمایش روی صحنهٔ اصلی، مسابقه و جشنواره آماده می‌کند. بدون آزمون ورودی؛ کار بیرون از کلاس الزامی است.",
+      "of": "e986af44",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[9].description"
+        "carmel-christian:divisions[1].departments[8].courses[9].description"
       ]
     },
     {
       "t": "Core Content Electives",
       "of": "065bc887",
       "at": [
-        "carmel-christian:divisions[1].departments[8].name"
+        "carmel-christian:divisions[1].departments[9].name"
       ]
     },
     {
       "t": "News and Media Production",
       "of": "4e51251a",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[0].title"
+        "carmel-christian:divisions[1].departments[9].courses[0].title"
       ]
     },
     {
-      "t": "یک درس اختیاری خبر و رسانه به‌مدت یک نیمسال.",
-      "of": "6c241ce8",
+      "t": "یک نیمسال فیلم‌برداری، مصاحبه و تدوین، برای ساختن اطلاعیه‌های هفتگی و گزارش‌های ویژه برای مدرسه.",
+      "of": "1224820f",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[0].description"
+        "carmel-christian:divisions[1].departments[9].courses[0].description"
       ]
     },
     {
       "t": "Learning CAD through Tinkercad",
       "of": "2f99b427",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[1].title"
+        "carmel-christian:divisions[1].departments[9].courses[1].title"
       ]
     },
     {
-      "t": "یک درس اختیاری طراحی به کمک رایانه به‌مدت یک نیمسال.",
-      "of": "97e7d65c",
+      "t": "یک نیمسال طراحی پایه به کمک رایانه، از سکه‌ها و مهره‌های سادهٔ شطرنج تا وسایل نقلیهٔ 3D که در شبیه‌سازی آزمایش می‌شوند.",
+      "of": "a2c8fe6b",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[1].description"
+        "carmel-christian:divisions[1].departments[9].courses[1].description"
       ]
     },
     {
       "t": "STEM - Computer Science for Innovators and Thinkers",
       "of": "0886c623",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[2].title"
+        "carmel-christian:divisions[1].departments[9].courses[2].title"
       ]
     },
     {
-      "t": "یک درس اختیاری علوم رایانه به‌مدت یک نیمسال.",
-      "of": "d10e2c0c",
+      "t": "یک نیمسال برنامه‌نویسی برای دنیای فیزیکی، مانند کدنویسی برای یک دستگاه کوچک، یک وسیلهٔ پوشیدنی یا هنر تعاملی.",
+      "of": "f9dbb704",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[2].description"
+        "carmel-christian:divisions[1].departments[9].courses[2].description"
       ]
     },
     {
       "t": "STEM - Exploring Design Technology",
       "of": "2ea1c597",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[3].title"
+        "carmel-christian:divisions[1].departments[9].courses[3].title"
       ]
     },
     {
-      "t": "یک درس اختیاری فناوری طراحی به‌مدت یک نیمسال.",
-      "of": "1351b4f3",
+      "t": "یک نیمسال پروژه‌های مهندسی گروهی که از مدارهای ساده، برنامه‌نویسی و طراحی 3D بهره می‌گیرند.",
+      "of": "cd9cd0ac",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[3].description"
+        "carmel-christian:divisions[1].departments[9].courses[3].description"
       ]
     },
     {
       "t": "Coding",
       "of": "606d7627",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[4].title",
+        "carmel-christian:divisions[1].departments[9].courses[4].title",
         "hickory-grove-christian:divisions[0].departments[9].courses[0].title",
         "hickory-grove-christian:divisions[1].departments[7].courses[2].title"
       ]
     },
     {
-      "t": "یک درس اختیاری برنامه‌نویسی به‌مدت یک نیمسال.",
-      "of": "47c201e8",
+      "t": "یک نیمسال کدنویسی بلوکی، برای ساختن پویانمایی، بازی، هنر دیجیتال و موسیقی.",
+      "of": "dddee166",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[4].description"
+        "carmel-christian:divisions[1].departments[9].courses[4].description"
       ]
     },
     {
       "t": "Christian Leadership",
       "of": "7dddde73",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[5].title",
+        "carmel-christian:divisions[1].departments[9].courses[5].title",
         "hickory-grove-christian:divisions[1].departments[8].courses[4].title"
       ]
     },
     {
-      "t": "یک درس اختیاری رهبری به‌مدت یک نیمسال.",
-      "of": "a3aca2f1",
+      "t": "یک نیمسال دربارهٔ نگاهی مسیح‌محور به رهبری. دانش‌آموزان با توصیهٔ معلمان درخواست می‌دهند.",
+      "of": "59837d29",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[5].description"
+        "carmel-christian:divisions[1].departments[9].courses[5].description"
       ]
     },
     {
       "t": "Young Men - Bible Study",
       "of": "f39c60b3",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[6].title"
+        "carmel-christian:divisions[1].departments[9].courses[6].title"
       ]
     },
     {
-      "t": "یک دورهٔ مطالعهٔ کتاب‌مقدس به‌مدت یک نیمسال برای پسران پایهٔ هشتم.",
-      "of": "5a434999",
+      "t": "یک نیمسال مطالعهٔ هفتگی کتب مقدس، بحث و دعا برای پسران پایهٔ هشتم، از جمله کسانی که تازه با کتاب‌مقدس آشنا می‌شوند.",
+      "of": "c823396c",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[6].description"
+        "carmel-christian:divisions[1].departments[9].courses[6].description"
       ]
     },
     {
       "t": "Young Ladies - Bible Study",
       "of": "e0fd27dd",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[7].title"
+        "carmel-christian:divisions[1].departments[9].courses[7].title"
       ]
     },
     {
-      "t": "یک دورهٔ مطالعهٔ کتاب‌مقدس به‌مدت یک نیمسال برای دختران پایهٔ هشتم.",
-      "of": "b603ed51",
+      "t": "یک نیمسال مطالعهٔ هفتگی کتب مقدس، بحث و دعا برای دختران پایهٔ هشتم، از جمله کسانی که تازه با کتاب‌مقدس آشنا می‌شوند.",
+      "of": "9eed22b6",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[7].description"
+        "carmel-christian:divisions[1].departments[9].courses[7].description"
       ]
     },
     {
       "t": "Newspaper",
       "of": "44969328",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[8].title"
+        "carmel-christian:divisions[1].departments[9].courses[8].title"
       ]
     },
     {
-      "t": "یک درس اختیاری روزنامهٔ مدرسه به‌مدت یک نیمسال.",
-      "of": "2533be57",
+      "t": "یک نیمسال خبرنویسی، مصاحبه، عکاسی، ویرایش و صفحه‌آرایی برای روزنامهٔ دورهٔ راهنمایی، The Cougar Connection.",
+      "of": "60fb05ac",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[8].description"
+        "carmel-christian:divisions[1].departments[9].courses[8].description"
       ]
     },
     {
       "t": "STEM - Science of Technology",
       "of": "98599ccc",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[9].title"
+        "carmel-christian:divisions[1].departments[9].courses[9].title"
       ]
     },
     {
-      "t": "یک درس اختیاری STEM به‌مدت یک نیمسال.",
-      "of": "35ba6f27",
+      "t": "یک نیمسال دربارهٔ چگونگی کار فناوری‌های روزمره، با پروژه‌هایی دربارهٔ مواد، فناوری نانو (ساختن در مقیاس بسیار ریز) و انرژی پایدار.",
+      "of": "7e71b60c",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[9].description"
+        "carmel-christian:divisions[1].departments[9].courses[9].description"
       ]
     },
     {
       "t": "STEM - Medical Detectives",
       "of": "d8cbb99c",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[10].title"
+        "carmel-christian:divisions[1].departments[9].courses[10].title"
       ]
     },
     {
-      "t": "یک درس اختیاری STEM در علوم پزشکی به‌مدت یک نیمسال.",
-      "of": "bc40254f",
+      "t": "یک نیمسال کار آزمایشگاهی برای حل معماهای پزشکی، از علائم حیاتی و دستگاه عصبی تا شیوع بیماری‌ها.",
+      "of": "6c327727",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[10].description"
+        "carmel-christian:divisions[1].departments[9].courses[10].description"
       ]
     },
     {
-      "t": "یک زمان مطالعهٔ تحت نظارت.",
-      "of": "ef14b196",
+      "t": "زمانی برای انجام مستقل تکالیف و تمرین راهبردهای آزمون دادن.",
+      "of": "7e9ceaee",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[11].description"
+        "carmel-christian:divisions[1].departments[9].courses[11].description"
       ]
     },
     {
@@ -22769,13 +22992,6 @@
       ]
     },
     {
-      "t": "ریاضی پایهٔ 6",
-      "of": "81633dfc",
-      "at": [
-        "hickory-grove-christian:divisions[1].departments[3].courses[0].title"
-      ]
-    },
-    {
       "t": "Reveal Math Course 1: تقسیم کسر و اعشار، اعداد منفی، نسبت‌ها و نرخ‌ها، عبارت‌ها و معادله‌ها، مساحت، مساحت رویه و حجم، و استدلال آماری.",
       "of": "72e3a827",
       "at": [
@@ -22783,24 +22999,10 @@
       ]
     },
     {
-      "t": "ریاضی پایهٔ 7",
-      "of": "d5191f95",
-      "at": [
-        "hickory-grove-christian:divisions[1].departments[3].courses[1].title"
-      ]
-    },
-    {
       "t": "Reveal Math Course 2: روابط تناسبی، اعداد گویا، نقشه‌های مقیاس‌دار و ترسیم‌های هندسی، مساحت، مساحت رویه و حجم، و استنباط از نمونه‌ها.",
       "of": "57becf1a",
       "at": [
         "hickory-grove-christian:divisions[1].departments[3].courses[1].description"
-      ]
-    },
-    {
-      "t": "ریاضی پایهٔ 8",
-      "of": "6c5ce476",
-      "at": [
-        "hickory-grove-christian:divisions[1].departments[3].courses[2].title"
       ]
     },
     {

@@ -15,7 +15,6 @@
         "cannon:guideYear",
         "covenant-day:guideYear",
         "davidson-day:guideYear",
-        "carmel-christian:guideYear",
         "southlake-christian:guideYear",
         "trinity-episcopal:guideYear",
         "charlotte-prep:guideYear"
@@ -450,7 +449,7 @@
         "covenant-day:divisions[1].departments[2].courses[8].title",
         "covenant-day:divisions[2].departments[7].courses[4].title",
         "davidson-day:divisions[2].departments[7].name",
-        "carmel-christian:divisions[1].departments[6].courses[0].title",
+        "carmel-christian:divisions[1].departments[7].courses[0].title",
         "carmel-christian:divisions[2].departments[1].courses[4].title",
         "hickory-grove-christian:divisions[0].departments[10].name",
         "hickory-grove-christian:divisions[1].departments[5].courses[0].title",
@@ -671,12 +670,13 @@
         "carmel-christian:divisions[1].departments[3].courses[0].tag",
         "carmel-christian:divisions[1].departments[4].courses[0].tag",
         "carmel-christian:divisions[1].departments[5].courses[0].tag",
-        "carmel-christian:divisions[1].departments[7].courses[0].tag",
-        "carmel-christian:divisions[1].departments[7].courses[3].tag",
-        "carmel-christian:divisions[1].departments[7].courses[6].tag",
+        "carmel-christian:divisions[1].departments[6].courses[0].tag",
         "carmel-christian:divisions[1].departments[8].courses[0].tag",
-        "carmel-christian:divisions[1].departments[8].courses[1].tag",
-        "carmel-christian:divisions[1].departments[8].courses[2].tag",
+        "carmel-christian:divisions[1].departments[8].courses[3].tag",
+        "carmel-christian:divisions[1].departments[8].courses[6].tag",
+        "carmel-christian:divisions[1].departments[9].courses[0].tag",
+        "carmel-christian:divisions[1].departments[9].courses[1].tag",
+        "carmel-christian:divisions[1].departments[9].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[0].courses[0].tag",
         "hickory-grove-christian:divisions[1].departments[1].courses[0].tag",
         "hickory-grove-christian:divisions[1].departments[2].courses[0].tag",
@@ -747,12 +747,12 @@
         "covenant-day:divisions[1].departments[1].courses[8].tag",
         "davidson-day:divisions[1].departments[0].courses[5].tag",
         "carmel-christian:divisions[1].departments[0].courses[1].tag",
-        "carmel-christian:divisions[1].departments[1].courses[1].tag",
-        "carmel-christian:divisions[1].departments[2].courses[2].tag",
+        "carmel-christian:divisions[1].departments[1].courses[3].tag",
+        "carmel-christian:divisions[1].departments[2].courses[3].tag",
         "carmel-christian:divisions[1].departments[3].courses[1].tag",
         "carmel-christian:divisions[1].departments[4].courses[1].tag",
         "carmel-christian:divisions[1].departments[5].courses[1].tag",
-        "carmel-christian:divisions[1].departments[8].courses[9].tag",
+        "carmel-christian:divisions[1].departments[9].courses[9].tag",
         "hickory-grove-christian:divisions[1].departments[0].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[1].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[2].courses[1].tag",
@@ -825,13 +825,14 @@
         "covenant-day:divisions[1].departments[2].courses[8].tag",
         "davidson-day:divisions[1].departments[0].courses[7].tag",
         "carmel-christian:divisions[1].departments[0].courses[2].tag",
-        "carmel-christian:divisions[1].departments[1].courses[2].tag",
+        "carmel-christian:divisions[1].departments[1].courses[6].tag",
+        "carmel-christian:divisions[1].departments[2].courses[6].tag",
         "carmel-christian:divisions[1].departments[3].courses[2].tag",
         "carmel-christian:divisions[1].departments[4].courses[2].tag",
         "carmel-christian:divisions[1].departments[5].courses[2].tag",
-        "carmel-christian:divisions[1].departments[8].courses[6].tag",
-        "carmel-christian:divisions[1].departments[8].courses[7].tag",
-        "carmel-christian:divisions[1].departments[8].courses[10].tag",
+        "carmel-christian:divisions[1].departments[9].courses[6].tag",
+        "carmel-christian:divisions[1].departments[9].courses[7].tag",
+        "carmel-christian:divisions[1].departments[9].courses[10].tag",
         "hickory-grove-christian:divisions[1].departments[0].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[1].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[2].courses[2].tag",
@@ -1032,7 +1033,7 @@
         "charlotte-latin:divisions[1].departments[2].courses[1].tag",
         "cannon:divisions[1].departments[1].courses[1].tag",
         "davidson-day:divisions[1].departments[0].courses[3].tag",
-        "carmel-christian:divisions[1].departments[8].courses[5].tag"
+        "carmel-christian:divisions[1].departments[9].courses[5].tag"
       ],
       "t": "Gr 6–7"
     },
@@ -1071,13 +1072,12 @@
         "cannon:divisions[1].departments[3].courses[2].tag",
         "davidson-day:divisions[1].departments[0].courses[6].tag",
         "davidson-day:divisions[1].departments[1].courses[1].tag",
-        "carmel-christian:divisions[1].departments[2].courses[3].tag",
-        "carmel-christian:divisions[1].departments[7].courses[1].tag",
-        "carmel-christian:divisions[1].departments[7].courses[4].tag",
-        "carmel-christian:divisions[1].departments[7].courses[7].tag",
-        "carmel-christian:divisions[1].departments[7].courses[9].tag",
-        "carmel-christian:divisions[1].departments[8].courses[3].tag",
-        "carmel-christian:divisions[1].departments[8].courses[8].tag",
+        "carmel-christian:divisions[1].departments[8].courses[1].tag",
+        "carmel-christian:divisions[1].departments[8].courses[4].tag",
+        "carmel-christian:divisions[1].departments[8].courses[7].tag",
+        "carmel-christian:divisions[1].departments[8].courses[9].tag",
+        "carmel-christian:divisions[1].departments[9].courses[3].tag",
+        "carmel-christian:divisions[1].departments[9].courses[8].tag",
         "hickory-grove-christian:divisions[1].departments[5].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[5].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[5].courses[3].tag",
@@ -1167,8 +1167,7 @@
       "text": "Math 7",
       "of": "3db1701e",
       "at": [
-        "providence-day:divisions[1].departments[1].courses[1].title",
-        "carmel-christian:divisions[1].departments[2].courses[2].title"
+        "providence-day:divisions[1].departments[1].courses[1].title"
       ],
       "t": "Math 7"
     },
@@ -1616,12 +1615,12 @@
         "covenant-day:divisions[1].departments[3].courses[4].tag",
         "covenant-day:divisions[1].departments[3].courses[5].tag",
         "covenant-day:divisions[1].departments[3].courses[6].tag",
-        "carmel-christian:divisions[1].departments[6].courses[0].tag",
-        "carmel-christian:divisions[1].departments[7].courses[2].tag",
-        "carmel-christian:divisions[1].departments[7].courses[5].tag",
-        "carmel-christian:divisions[1].departments[7].courses[8].tag",
-        "carmel-christian:divisions[1].departments[8].courses[4].tag",
-        "carmel-christian:divisions[1].departments[8].courses[11].tag",
+        "carmel-christian:divisions[1].departments[7].courses[0].tag",
+        "carmel-christian:divisions[1].departments[8].courses[2].tag",
+        "carmel-christian:divisions[1].departments[8].courses[5].tag",
+        "carmel-christian:divisions[1].departments[8].courses[8].tag",
+        "carmel-christian:divisions[1].departments[9].courses[4].tag",
+        "carmel-christian:divisions[1].departments[9].courses[11].tag",
         "hickory-grove-christian:divisions[1].departments[7].courses[0].tag",
         "southlake-christian:divisions[1].departments[0].courses[5].tag",
         "southlake-christian:divisions[1].departments[0].courses[10].tag",
@@ -4899,7 +4898,7 @@
       "of": "0a9bd0ea",
       "at": [
         "providence-day:divisions[2].departments[8].courses[7].title",
-        "carmel-christian:divisions[1].departments[7].courses[8].title",
+        "carmel-christian:divisions[1].departments[8].courses[8].title",
         "hickory-grove-christian:divisions[1].departments[6].courses[7].title"
       ],
       "t": "మ్యూజికల్ థియేటర్"
@@ -5202,10 +5201,6 @@
         "carmel-christian:divisions[0].departments[7].courses[3].tag",
         "carmel-christian:divisions[0].departments[7].courses[9].tag",
         "carmel-christian:divisions[0].departments[8].courses[8].tag",
-        "carmel-christian:divisions[1].departments[1].courses[3].tag",
-        "carmel-christian:divisions[1].departments[2].courses[1].tag",
-        "carmel-christian:divisions[1].departments[2].courses[4].tag",
-        "carmel-christian:divisions[1].departments[2].courses[5].tag",
         "hickory-grove-christian:divisions[0].departments[0].courses[1].tag",
         "hickory-grove-christian:divisions[0].departments[0].courses[3].tag",
         "hickory-grove-christian:divisions[0].departments[0].courses[5].tag",
@@ -5840,7 +5835,6 @@
       "of": "3eb171b1",
       "at": [
         "charlotte-latin:divisions[1].departments[2].courses[0].title",
-        "carmel-christian:divisions[1].departments[2].courses[0].title",
         "trinity-episcopal:divisions[1].departments[0].courses[0].title"
       ],
       "t": "Math 6"
@@ -5860,7 +5854,6 @@
         "charlotte-latin:divisions[1].departments[2].courses[1].title",
         "charlotte-country-day:divisions[1].departments[0].courses[3].title",
         "cannon:divisions[1].departments[1].courses[1].title",
-        "carmel-christian:divisions[1].departments[2].courses[3].title",
         "southlake-christian:divisions[1].departments[0].courses[7].title",
         "trinity-episcopal:divisions[1].departments[0].courses[1].title"
       ],
@@ -6654,8 +6647,7 @@
       "of": "d34cd34c",
       "at": [
         "charlotte-latin:divisions[2].departments[2].courses[1].description",
-        "covenant-day:divisions[0].departments[3].courses[10].description",
-        "carmel-christian:divisions[0].departments[4].courses[11].description"
+        "covenant-day:divisions[0].departments[3].courses[10].description"
       ],
       "t": "కళాశాల స్థాయి మనస్తత్వ శాస్త్రం."
     },
@@ -6899,8 +6891,7 @@
       "of": "58226eb6",
       "at": [
         "charlotte-latin:divisions[2].departments[3].courses[13].description",
-        "covenant-day:divisions[0].departments[1].courses[12].description",
-        "carmel-christian:divisions[0].departments[2].courses[14].description"
+        "covenant-day:divisions[0].departments[1].courses[12].description"
       ],
       "t": "కళాశాల స్థాయి గణాంకాలు."
     },
@@ -7076,8 +7067,7 @@
       "of": "c092d8e4",
       "at": [
         "charlotte-latin:divisions[2].departments[4].courses[7].description",
-        "covenant-day:divisions[0].departments[2].courses[8].description",
-        "carmel-christian:divisions[0].departments[3].courses[11].description"
+        "covenant-day:divisions[0].departments[2].courses[8].description"
       ],
       "t": "కళాశాల స్థాయి జీవశాస్త్రం."
     },
@@ -7094,8 +7084,7 @@
       "of": "380c4f3f",
       "at": [
         "charlotte-latin:divisions[2].departments[4].courses[8].description",
-        "covenant-day:divisions[0].departments[2].courses[10].description",
-        "carmel-christian:divisions[0].departments[3].courses[12].description"
+        "covenant-day:divisions[0].departments[2].courses[10].description"
       ],
       "t": "కళాశాల స్థాయి పర్యావరణ శాస్త్రం."
     },
@@ -11131,7 +11120,7 @@
       "of": "7e263085",
       "at": [
         "charlotte-catholic:divisions[0].departments[1].courses[3].title",
-        "carmel-christian:divisions[1].departments[8].courses[11].title",
+        "carmel-christian:divisions[1].departments[9].courses[11].title",
         "southlake-christian:divisions[1].departments[0].courses[15].title"
       ],
       "t": "Study Hall"
@@ -14145,7 +14134,9 @@
       "text": "Honors · Gr 8",
       "of": "2dcbb342",
       "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[5].tag"
+        "charlotte-country-day:divisions[1].departments[0].courses[5].tag",
+        "carmel-christian:divisions[1].departments[1].courses[7].tag",
+        "carmel-christian:divisions[1].departments[2].courses[7].tag"
       ],
       "t": "Honors · Gr 8"
     },
@@ -15391,8 +15382,7 @@
       "text": "College-level human geography.",
       "of": "22a34bc8",
       "at": [
-        "charlotte-country-day:divisions[2].departments[3].courses[9].description",
-        "carmel-christian:divisions[0].departments[4].courses[10].description"
+        "charlotte-country-day:divisions[2].departments[3].courses[9].description"
       ],
       "t": "కళాశాల స్థాయి మానవ భౌగోళిక శాస్త్రం."
     },
@@ -18828,8 +18818,7 @@
       "text": "College-level differential and integral calculus.",
       "of": "cf28429f",
       "at": [
-        "covenant-day:divisions[0].departments[1].courses[10].description",
-        "carmel-christian:divisions[0].departments[2].courses[13].description"
+        "covenant-day:divisions[0].departments[1].courses[10].description"
       ],
       "t": "కళాశాల-స్థాయి differential మరియు integral calculus."
     },
@@ -19066,8 +19055,7 @@
       "text": "College-level American history.",
       "of": "4eab3535",
       "at": [
-        "covenant-day:divisions[0].departments[3].courses[7].description",
-        "carmel-christian:divisions[0].departments[4].courses[8].description"
+        "covenant-day:divisions[0].departments[3].courses[7].description"
       ],
       "t": "కళాశాల-స్థాయి American history."
     },
@@ -19179,8 +19167,7 @@
       "text": "First-year Spanish.",
       "of": "a3c9ba01",
       "at": [
-        "covenant-day:divisions[0].departments[5].courses[0].description",
-        "carmel-christian:divisions[0].departments[5].courses[0].description"
+        "covenant-day:divisions[0].departments[5].courses[0].description"
       ],
       "t": "మొదటి-సంవత్సరం Spanish."
     },
@@ -19396,8 +19383,7 @@
       "text": "The concert band as a credit course.",
       "of": "24e64e54",
       "at": [
-        "covenant-day:divisions[0].departments[6].courses[2].description",
-        "carmel-christian:divisions[0].departments[7].courses[6].description"
+        "covenant-day:divisions[0].departments[6].courses[2].description"
       ],
       "t": "credit courseగా concert band."
     },
@@ -19550,8 +19536,7 @@
       "text": "Producing the school yearbook.",
       "of": "2c363213",
       "at": [
-        "covenant-day:divisions[0].departments[6].courses[13].description",
-        "carmel-christian:divisions[0].departments[7].courses[11].description"
+        "covenant-day:divisions[0].departments[6].courses[13].description"
       ],
       "t": "పాఠశాల yearbook రూపొందించడం."
     },
@@ -19771,7 +19756,8 @@
       "text": "6th Grade",
       "of": "496b28f2",
       "at": [
-        "covenant-day:divisions[1].departments[0].name"
+        "covenant-day:divisions[1].departments[0].name",
+        "carmel-christian:divisions[1].departments[6].name"
       ],
       "t": "6వ తరగతి"
     },
@@ -21046,8 +21032,7 @@
       "text": "Algebra I Honors",
       "of": "86ff9905",
       "at": [
-        "davidson-day:divisions[2].departments[1].courses[1].title",
-        "carmel-christian:divisions[1].departments[2].courses[5].title"
+        "davidson-day:divisions[2].departments[1].courses[1].title"
       ],
       "t": "Algebra I Honors"
     },
@@ -22014,6 +21999,14 @@
       "t": "అధ్యాపక పర్యవేక్షకుడితో విద్యార్థి స్వయంగా రూపొందించుకునే అధ్యయన క్రమం, ఆమోదిత సారాంశం మరియు పాఠ్యప్రణాళిక అవసరం; GPA నుంచి మినహాయించబడుతుంది."
     },
     {
+      "text": "2027-28",
+      "of": "28b871c5",
+      "at": [
+        "carmel-christian:guideYear"
+      ],
+      "t": "2027-28"
+    },
+    {
       "text": "90 course entries (67 distinct titles) across 9 departments — including 16 Advanced Placement courses — from the school’s 2027-28 Course Description Guide.",
       "of": "21a1fa24",
       "at": [
@@ -22030,12 +22023,12 @@
       "t": "Biblical Foundations"
     },
     {
-      "text": "A Bible course in biblical foundations.",
-      "of": "6fb36ce0",
+      "text": "The nature and authority of Scripture, the Bible as one story, and the principles of Christian living.",
+      "of": "fea34e55",
       "at": [
         "carmel-christian:divisions[0].departments[0].courses[0].description"
       ],
-      "t": "బైబిల్ పునాదులపై ఒక Bible కోర్సు."
+      "t": "లేఖనాల స్వభావం, అధికారం, ఒకే కథగా బైబిల్, క్రైస్తవ జీవన సూత్రాలు."
     },
     {
       "text": "Apologetics",
@@ -22047,12 +22040,12 @@
       "t": "Apologetics"
     },
     {
-      "text": "A Bible course in apologetics (explaining and defending the faith).",
-      "of": "204651c0",
+      "text": "How to explain and support the Christian faith, and how it answers questions raised in modern society.",
+      "of": "2720200f",
       "at": [
         "carmel-christian:divisions[0].departments[0].courses[1].description"
       ],
-      "t": "apologeticsలో (విశ్వాసాన్ని వివరించడం, సమర్థించడం) ఒక Bible కోర్సు."
+      "t": "క్రైస్తవ విశ్వాసాన్ని ఎలా వివరించాలి, ఎలా సమర్థించాలి, ఆధునిక సమాజంలో వచ్చే ప్రశ్నలకు అది ఎలా సమాధానం ఇస్తుంది."
     },
     {
       "text": "Introduction to Worldviews",
@@ -22063,12 +22056,12 @@
       "t": "Introduction to Worldviews"
     },
     {
-      "text": "An introductory Bible course on worldviews.",
-      "of": "782ddae4",
+      "text": "The Christian worldview beside five others: secularism, Marxism, postmodernism, new spirituality and Islam.",
+      "of": "d0706e9e",
       "at": [
         "carmel-christian:divisions[0].departments[0].courses[2].description"
       ],
-      "t": "ప్రపంచ దృక్పథాలపై ఒక పరిచయ Bible కోర్సు."
+      "t": "క్రైస్తవ ప్రపంచ దృక్పథం, దాని పక్కన మరో ఐదు: లౌకికవాదం, మార్క్సిజం, ఆధునికోత్తరవాదం, కొత్త ఆధ్యాత్మికత, ఇస్లాం."
     },
     {
       "text": "Understanding the Culture",
@@ -22079,12 +22072,12 @@
       "t": "Understanding the Culture"
     },
     {
-      "text": "A Bible course on understanding the culture.",
-      "of": "cd0a912f",
+      "text": "The final Bible course, on applying a Christian worldview to current issues and everyday conversations.",
+      "of": "7b47e971",
       "at": [
         "carmel-christian:divisions[0].departments[0].courses[3].description"
       ],
-      "t": "సంస్కృతిని అర్థం చేసుకోవడంపై ఒక Bible కోర్సు."
+      "t": "చివరి బైబిల్ కోర్సు; నేటి సమస్యలకు, రోజువారీ సంభాషణలకు క్రైస్తవ ప్రపంచ దృక్పథాన్ని ఎలా అన్వయించాలో నేర్పుతుంది."
     },
     {
       "text": "Genres and Themes",
@@ -22112,12 +22105,12 @@
       "t": "Pathways"
     },
     {
-      "text": "The Pathways track of Genres and Themes.",
-      "of": "f5bad98a",
+      "text": "Genres and Themes at the Pathways level, offered beside the standard and honors levels.",
+      "of": "a1f8cbf7",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[0].description"
       ],
-      "t": "Genres and Themes యొక్క Pathways ట్రాక్."
+      "t": "Pathways స్థాయిలో Genres and Themes; ఇది Standard, Honors స్థాయిలతో పాటు అందుబాటులో ఉంటుంది."
     },
     {
       "text": "Standard",
@@ -22148,172 +22141,172 @@
       "t": "Standard"
     },
     {
-      "text": "The standard track of Genres and Themes.",
-      "of": "ddbbd050",
+      "text": "Short stories, novels, poetry and drama, with writing, presentations, grammar and vocabulary.",
+      "of": "832148b5",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[1].description"
       ],
-      "t": "Genres and Themes యొక్క ప్రామాణిక ట్రాక్."
+      "t": "చిన్న కథలు, నవలలు, కవిత్వం, నాటకం; వీటితో పాటు రచన, ప్రదర్శనలు, వ్యాకరణం, పదజాలం."
     },
     {
-      "text": "The honors track of Genres and Themes.",
-      "of": "f4fd4a64",
+      "text": "The Genres and Themes course in greater depth, with more independent reading and more complex writing.",
+      "of": "8ddf0625",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[2].description"
       ],
-      "t": "Genres and Themes యొక్క honors ట్రాక్."
+      "t": "Genres and Themes కోర్సు మరింత లోతుగా, ఎక్కువ స్వతంత్ర పఠనం, మరింత క్లిష్టమైన రచనతో."
     },
     {
-      "text": "The Pathways track of the American-literature year.",
-      "of": "614e41a5",
+      "text": "American Literature at the Pathways level, offered beside the standard and honors levels.",
+      "of": "6a4d38cb",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[3].description"
       ],
-      "t": "American-literature సంవత్సరం యొక్క Pathways ట్రాక్."
+      "t": "Pathways స్థాయిలో American Literature; ఇది Standard, Honors స్థాయిలతో పాటు అందుబాటులో ఉంటుంది."
     },
     {
-      "text": "The standard track of the American-literature year.",
-      "of": "8f36e75f",
+      "text": "Prose and poetry by American writers from the major periods, read in the context of each writer’s life and times.",
+      "of": "ea7abdd4",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[4].description"
       ],
-      "t": "American-literature సంవత్సరం యొక్క ప్రామాణిక ట్రాక్."
+      "t": "ప్రధాన కాలాలకు చెందిన అమెరికన్ రచయితల గద్యం, కవిత్వం; ప్రతి రచయిత జీవితం, కాలం నేపథ్యంలో చదువుతారు."
     },
     {
-      "text": "The honors track of the American-literature year.",
-      "of": "ece21bd3",
+      "text": "The American Literature course in greater depth, with more independent reading and more advanced concepts.",
+      "of": "d01cdcfc",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[5].description"
       ],
-      "t": "American-literature సంవత్సరం యొక్క honors ట్రాక్."
+      "t": "American Literature కోర్సు మరింత లోతుగా, ఎక్కువ స్వతంత్ర పఠనం, మరింత ఉన్నత భావనలతో."
     },
     {
-      "text": "The Pathways track of the British-literature year.",
-      "of": "b7d1ce3a",
+      "text": "British Literature at the Pathways level, offered beside the standard and honors levels.",
+      "of": "78f84a02",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[6].description"
       ],
-      "t": "British-literature సంవత్సరం యొక్క Pathways ట్రాక్."
+      "t": "Pathways స్థాయిలో British Literature; ఇది Standard, Honors స్థాయిలతో పాటు అందుబాటులో ఉంటుంది."
     },
     {
-      "text": "The standard track of the British-literature year.",
-      "of": "db985eb8",
+      "text": "British writing from the Anglo-Saxon period to the early 20th century, with the history behind each work and several kinds of writing.",
+      "of": "4d95b7a2",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[7].description"
       ],
-      "t": "British-literature సంవత్సరం యొక్క ప్రామాణిక ట్రాక్."
+      "t": "ఆంగ్లో-సాక్సన్ కాలం నుంచి 20వ శతాబ్దం ఆరంభం వరకు బ్రిటిష్ సాహిత్యం; ప్రతి రచన వెనుక ఉన్న చరిత్ర, పలు రకాల రచనతో."
     },
     {
-      "text": "The honors track of the British-literature year.",
-      "of": "9626cfa4",
+      "text": "The British Literature course in greater depth, with more independent reading and more complex writing.",
+      "of": "1271ae30",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[8].description"
       ],
-      "t": "British-literature సంవత్సరం యొక్క honors ట్రాక్."
+      "t": "British Literature కోర్సు మరింత లోతుగా, ఎక్కువ స్వతంత్ర పఠనం, మరింత క్లిష్టమైన రచనతో."
     },
     {
-      "text": "The Pathways track of the world-literature year.",
-      "of": "0ab0c213",
+      "text": "World Literature at the Pathways level, offered beside the standard and honors levels.",
+      "of": "8bc1b52f",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[9].description"
       ],
-      "t": "world-literature సంవత్సరం యొక్క Pathways ట్రాక్."
+      "t": "Pathways స్థాయిలో World Literature; ఇది Standard, Honors స్థాయిలతో పాటు అందుబాటులో ఉంటుంది."
     },
     {
-      "text": "The standard track of the world-literature year.",
-      "of": "80270a49",
+      "text": "Major works from many cultures and genres, with regular writing and class discussion at the center.",
+      "of": "97312a83",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[10].description"
       ],
-      "t": "world-literature సంవత్సరం యొక్క ప్రామాణిక ట్రాక్."
+      "t": "అనేక సంస్కృతులు, సాహిత్య ప్రక్రియల ముఖ్య రచనలు; క్రమం తప్పని రచన, తరగతి చర్చ దీనికి కేంద్రం."
     },
     {
-      "text": "The honors track of the world-literature year.",
-      "of": "9ea8fdfd",
+      "text": "The World Literature course in greater depth, with more independent reading, complex writing and abstract ideas.",
+      "of": "de865efc",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[11].description"
       ],
-      "t": "world-literature సంవత్సరం యొక్క honors ట్రాక్."
+      "t": "World Literature కోర్సు మరింత లోతుగా, ఎక్కువ స్వతంత్ర పఠనం, క్లిష్టమైన రచన, అమూర్త భావనలతో."
     },
     {
-      "text": "College-level English language and composition.",
-      "of": "32bc1e18",
+      "text": "How writers use purpose, audience and style, studied through prose from many periods, with frequent timed essays.",
+      "of": "dbe9b24c",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[12].description"
       ],
-      "t": "కళాశాల-స్థాయి English భాష మరియు రచన."
+      "t": "రచయితలు ఉద్దేశాన్ని, పాఠకులను, శైలిని ఎలా ఉపయోగిస్తారో అనేక కాలాల గద్యం ద్వారా నేర్చుకుంటారు; నిర్ణీత సమయంలో వ్యాసాలు తరచుగా రాస్తారు."
     },
     {
-      "text": "College-level literary analysis and composition.",
-      "of": "411d86ce",
+      "text": "Close reading of major works by writers such as Shakespeare and Ibsen, with discussion and timed essays at a fast pace.",
+      "of": "6853bec4",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[13].description"
       ],
-      "t": "కళాశాల-స్థాయి సాహిత్య విశ్లేషణ మరియు రచన."
+      "t": "Shakespeare, Ibsen వంటి రచయితల ముఖ్య రచనలను నిశితంగా చదవడం, చర్చ, నిర్ణీత సమయంలో రాసే వ్యాసాలు, వేగవంతమైన బోధన."
     },
     {
-      "text": "The Pathways track of Math 1.",
-      "of": "fd236b84",
+      "text": "Math 1 at the Pathways level, offered beside the standard level.",
+      "of": "84da1104",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[0].description"
       ],
-      "t": "Math 1 యొక్క Pathways ట్రాక్."
+      "t": "Pathways స్థాయిలో Math 1; ఇది Standard స్థాయితో పాటు అందుబాటులో ఉంటుంది."
     },
     {
-      "text": "The standard track of Math 1.",
-      "of": "64fb9d16",
+      "text": "Algebra, geometry and functions, with linear, quadratic and exponential relationships.",
+      "of": "36285e5b",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[1].description"
       ],
-      "t": "Math 1 యొక్క ప్రామాణిక ట్రాక్."
+      "t": "బీజగణితం, జ్యామితి, ప్రమేయాలు; రేఖీయ, వర్గ, ఘాతాంక సంబంధాలతో."
     },
     {
-      "text": "The Pathways track of Math 2.",
-      "of": "7f206693",
+      "text": "Math 2 at the Pathways level, offered beside the standard and honors levels.",
+      "of": "3ba71cc0",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[2].description"
       ],
-      "t": "Math 2 యొక్క Pathways ట్రాక్."
+      "t": "Pathways స్థాయిలో Math 2; ఇది Standard, Honors స్థాయిలతో పాటు అందుబాటులో ఉంటుంది."
     },
     {
-      "text": "The standard track of Math 2.",
-      "of": "e7032581",
+      "text": "Quadratic functions and equations, geometry with proofs, and probability, building on Math 1.",
+      "of": "3ccad50b",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[3].description"
       ],
-      "t": "Math 2 యొక్క ప్రామాణిక ట్రాక్."
+      "t": "వర్గ ప్రమేయాలు, సమీకరణాలు, నిరూపణలతో జ్యామితి, సంభావ్యత; Math 1పై ఆధారపడి కొనసాగుతుంది."
     },
     {
-      "text": "The honors track of Math 2.",
-      "of": "a925b02d",
+      "text": "The Math 2 topics in more depth and at a faster pace, with more independent problem solving.",
+      "of": "a7a376c4",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[4].description"
       ],
-      "t": "Math 2 యొక్క honors ట్రాక్."
+      "t": "Math 2 అంశాలు మరింత లోతుగా, మరింత వేగంగా; విద్యార్థులు ఎక్కువ సమస్యలను సొంతంగా పరిష్కరిస్తారు."
     },
     {
-      "text": "The Pathways track of Math 3.",
-      "of": "9d1e5736",
+      "text": "Math 3 at the Pathways level, offered beside the standard and honors levels.",
+      "of": "00ba5e33",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[5].description"
       ],
-      "t": "Math 3 యొక్క Pathways ట్రాక్."
+      "t": "Pathways స్థాయిలో Math 3; ఇది Standard, Honors స్థాయిలతో పాటు అందుబాటులో ఉంటుంది."
     },
     {
-      "text": "The standard track of Math 3.",
-      "of": "c500b164",
+      "text": "Polynomial and rational expressions, logarithms, trigonometry, geometry and statistics in one combined course.",
+      "of": "79045a8b",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[6].description"
       ],
-      "t": "Math 3 యొక్క ప్రామాణిక ట్రాక్."
+      "t": "బహుపది, అకరణీయ సమాసాలు, సంవర్గమానాలు, త్రికోణమితి, జ్యామితి, గణాంకశాస్త్రం, అన్నీ ఒకే కోర్సులో."
     },
     {
-      "text": "The honors track of Math 3.",
-      "of": "2722a4f0",
+      "text": "A faster course on the Math 3 topics, with added advanced content such as proofs.",
+      "of": "207c812c",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[7].description"
       ],
-      "t": "Math 3 యొక్క honors ట్రాక్."
+      "t": "Math 3 అంశాలపై మరింత వేగవంతమైన కోర్సు; నిరూపణల వంటి అదనపు ఉన్నత అంశాలు ఉంటాయి."
     },
     {
       "text": "Math 4",
@@ -22325,20 +22318,20 @@
       "t": "Math 4"
     },
     {
-      "text": "The Pathways track of Math 4.",
-      "of": "7f1be965",
+      "text": "Math 4 at the Pathways level, offered beside the standard level.",
+      "of": "2f713903",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[8].description"
       ],
-      "t": "Math 4 యొక్క Pathways ట్రాక్."
+      "t": "Pathways స్థాయిలో Math 4; ఇది Standard స్థాయితో పాటు అందుబాటులో ఉంటుంది."
     },
     {
-      "text": "The standard track of Math 4.",
-      "of": "46f4b217",
+      "text": "Advanced algebra, functions, trigonometry and statistics, to prepare for first-year college math.",
+      "of": "3a6a6581",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[9].description"
       ],
-      "t": "Math 4 యొక్క ప్రామాణిక ట్రాక్."
+      "t": "ఉన్నత బీజగణితం, ప్రమేయాలు, త్రికోణమితి, గణాంకశాస్త్రం; కళాశాల మొదటి సంవత్సరం గణితానికి సిద్ధం చేస్తుంది."
     },
     {
       "text": "Probability & Statistics",
@@ -22350,60 +22343,76 @@
       "t": "Probability & Statistics"
     },
     {
-      "text": "The standard track of probability and statistics.",
-      "of": "571bdc7e",
+      "text": "Exploring data, planning a study, probability, and drawing conclusions from data.",
+      "of": "ee13ac52",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[10].description"
       ],
-      "t": "probability మరియు statistics యొక్క ప్రామాణిక ట్రాక్."
+      "t": "దత్తాంశాన్ని పరిశీలించడం, అధ్యయనాన్ని ప్రణాళిక చేయడం, సంభావ్యత, దత్తాంశం నుంచి నిర్ధారణలు చేయడం."
     },
     {
-      "text": "The honors track of probability and statistics.",
-      "of": "e46f2e9a",
+      "text": "A college-level look at the same topics, in which students plan, run and analyze a study of their own.",
+      "of": "5ab8171d",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[11].description"
       ],
-      "t": "probability మరియు statistics యొక్క honors ట్రాక్."
+      "t": "అవే అంశాలు కళాశాల స్థాయిలో; విద్యార్థులు తమ సొంత అధ్యయనాన్ని ప్రణాళిక చేసి, నిర్వహించి, విశ్లేషిస్తారు."
     },
     {
-      "text": "College-level precalculus.",
-      "of": "2444457a",
+      "text": "Functions and math models that prepare students for calculus, including trigonometry, logarithms, vectors, matrices and limits.",
+      "of": "e28ced27",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[12].description"
       ],
-      "t": "కళాశాల-స్థాయి precalculus."
+      "t": "కలనగణితానికి సిద్ధం చేసే ప్రమేయాలు, గణిత నమూనాలు; త్రికోణమితి, సంవర్గమానాలు, సదిశలు, మాత్రికలు, అవధులు ఇందులో ఉంటాయి."
     },
     {
-      "text": "The standard track of biology.",
-      "of": "23f4c74e",
+      "text": "Limits, derivatives and definite integrals, with problems worked in graphs, numbers, equations and words.",
+      "of": "6c266b2e",
+      "at": [
+        "carmel-christian:divisions[0].departments[2].courses[13].description"
+      ],
+      "t": "అవధులు, అవకలజాలు, నిశ్చిత సమాకలనాలు; సమస్యలను గ్రాఫులు, సంఖ్యలు, సమీకరణాలు, మాటల్లో పరిష్కరిస్తారు."
+    },
+    {
+      "text": "A one-semester college course’s worth of statistics: exploring data, sampling, experiments and drawing conclusions.",
+      "of": "4a32c9d9",
+      "at": [
+        "carmel-christian:divisions[0].departments[2].courses[14].description"
+      ],
+      "t": "కళాశాలలో ఒక సెమిస్టర్ కోర్సుకు సమానమైన గణాంకశాస్త్రం: దత్తాంశ పరిశీలన, నమూనా సేకరణ, ప్రయోగాలు, నిర్ధారణలు."
+    },
+    {
+      "text": "A lab course on cells, genetics, ecology, plants and animals.",
+      "of": "2090a7b8",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[0].description"
       ],
-      "t": "biology యొక్క ప్రామాణిక ట్రాక్."
+      "t": "కణాలు, జన్యుశాస్త్రం, జీవావరణ శాస్త్రం, మొక్కలు, జంతువులపై ల్యాబ్ కోర్సు."
     },
     {
-      "text": "The honors track of biology.",
-      "of": "311cdec2",
+      "text": "The Biology topics in more depth, with students finding, analyzing and presenting current research.",
+      "of": "d322f282",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[1].description"
       ],
-      "t": "biology యొక్క honors ట్రాక్."
+      "t": "Biology అంశాలు మరింత లోతుగా; విద్యార్థులు తాజా పరిశోధనలను వెతికి, విశ్లేషించి, సమర్పిస్తారు."
     },
     {
-      "text": "The standard track of chemistry.",
-      "of": "33a38cd9",
+      "text": "What matter is made of and how it behaves, from subatomic particles to bonding and reactions, with lab skills.",
+      "of": "d0afd042",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[2].description"
       ],
-      "t": "chemistry యొక్క ప్రామాణిక ట్రాక్."
+      "t": "పదార్థం దేనితో తయారైంది, ఎలా ప్రవర్తిస్తుంది; ఉపపరమాణు కణాల నుంచి బంధాలు, చర్యల వరకు, ల్యాబ్ నైపుణ్యాలతో."
     },
     {
-      "text": "The honors track of chemistry.",
-      "of": "b1f1c215",
+      "text": "The Chemistry topics in more depth, with a project each quarter.",
+      "of": "dd363f34",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[3].description"
       ],
-      "t": "chemistry యొక్క honors ట్రాక్."
+      "t": "Chemistry అంశాలు మరింత లోతుగా, విద్యా సంవత్సరంలోని ప్రతి త్రైమాసికంలో ఒక ప్రాజెక్టుతో."
     },
     {
       "text": "Forensics",
@@ -22415,12 +22424,12 @@
       "t": "Forensics"
     },
     {
-      "text": "Forensic science. Offered in alternating years.",
-      "of": "015df395",
+      "text": "How science helps solve crimes, through labs and case studies. Offered in alternating years, after Biology and Chemistry.",
+      "of": "06c2a7ad",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[4].description"
       ],
-      "t": "ఫోరెన్సిక్ సైన్స్. ఏడాది మార్చి ఏడాది అందించబడుతుంది."
+      "t": "నేరాలను ఛేదించడంలో విజ్ఞానశాస్త్రం ఎలా సాయపడుతుందో ల్యాబ్‌లు, కేస్ స్టడీల ద్వారా. ఏడాది విడిచి ఏడాది, Biology, Chemistry తర్వాత అందిస్తారు."
     },
     {
       "text": "Human Anatomy & Physiology",
@@ -22432,28 +22441,28 @@
       "t": "Human Anatomy & Physiology"
     },
     {
-      "text": "The standard track of anatomy and physiology.",
-      "of": "0f1130a2",
+      "text": "The body’s systems and how they work together, with experiments and dissections; taken after Biology and Chemistry.",
+      "of": "a3b23267",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[5].description"
       ],
-      "t": "anatomy మరియు physiology యొక్క ప్రామాణిక ట్రాక్."
+      "t": "శరీర వ్యవస్థలు, అవి కలిసి ఎలా పనిచేస్తాయి; ప్రయోగాలు, విచ్ఛేదనలతో. Biology, Chemistry తర్వాత తీసుకుంటారు."
     },
     {
-      "text": "The honors track of anatomy and physiology.",
-      "of": "031449ae",
+      "text": "The body’s systems at a deeper level, with more labs, dissections and student presentations; taken after Biology and Chemistry.",
+      "of": "71d2f0b1",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[6].description"
       ],
-      "t": "anatomy మరియు physiology యొక్క honors ట్రాక్."
+      "t": "శరీర వ్యవస్థలు మరింత లోతైన స్థాయిలో, ఎక్కువ ల్యాబ్‌లు, విచ్ఛేదనలు, విద్యార్థుల ప్రదర్శనలతో. Biology, Chemistry తర్వాత తీసుకుంటారు."
     },
     {
-      "text": "Conceptual physics.",
-      "of": "f023bd0c",
+      "text": "The ideas behind motion, forces, energy, waves and electricity, taught through activities rather than heavy math.",
+      "of": "d3756029",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[7].description"
       ],
-      "t": "కాన్సెప్చువల్ ఫిజిక్స్."
+      "t": "చలనం, బలాలు, శక్తి, తరంగాలు, విద్యుత్తు వెనుక ఉన్న భావనలు; భారీ గణితంతో కాకుండా కార్యకలాపాల ద్వారా నేర్పుతారు."
     },
     {
       "text": "Honors Physics",
@@ -22464,20 +22473,20 @@
       "t": "Honors Physics"
     },
     {
-      "text": "Honors physics.",
-      "of": "527e1981",
+      "text": "Motion, force and energy, using equations and lab experiments; prepares students for college engineering and science.",
+      "of": "2c1611a9",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[8].description"
       ],
-      "t": "ఆనర్స్ ఫిజిక్స్."
+      "t": "చలనం, బలం, శక్తి; సమీకరణాలు, ల్యాబ్ ప్రయోగాలతో. కళాశాల ఇంజనీరింగ్, విజ్ఞానశాస్త్రానికి విద్యార్థులను సిద్ధం చేస్తుంది."
     },
     {
-      "text": "Introductory engineering. Offered in alternating years.",
-      "of": "ade449bf",
+      "text": "The design process, teamwork and 3D modeling, ending in 3D-printed prototypes. Offered in alternating years.",
+      "of": "64f3d568",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[9].description"
       ],
-      "t": "పరిచయ engineering. ఏడాది మార్చి ఏడాది అందించబడుతుంది."
+      "t": "డిజైన్ ప్రక్రియ, జట్టుగా పనిచేయడం, 3D మోడలింగ్; చివరికి 3D-ప్రింట్ చేసిన నమూనాలు తయారు చేస్తారు. ఏడాది విడిచి ఏడాది అందిస్తారు."
     },
     {
       "text": "Honors Engineering II",
@@ -22488,28 +22497,44 @@
       "t": "Honors Engineering II"
     },
     {
-      "text": "The second-level honors engineering course.",
-      "of": "03e9ee7a",
+      "text": "Mechanical, electrical and architectural projects, such as cranes and drawbridges, built with 3D printers and laser cutters.",
+      "of": "4b0b8c9e",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[10].description"
       ],
-      "t": "రెండవ-స్థాయి honors engineering కోర్సు."
+      "t": "క్రేన్లు, ఎత్తే వంతెనల వంటి యాంత్రిక, విద్యుత్, నిర్మాణ ప్రాజెక్టులు; 3D ప్రింటర్లు, లేజర్ కట్టర్లతో తయారు చేస్తారు."
     },
     {
-      "text": "The standard track of world history.",
-      "of": "2215bcd7",
+      "text": "College-level biology with much independent work, covering evolution, energy transfer and how living things are built and regulated.",
+      "of": "b8fcb532",
+      "at": [
+        "carmel-christian:divisions[0].departments[3].courses[11].description"
+      ],
+      "t": "ఎక్కువ స్వతంత్ర పనితో కళాశాల స్థాయి జీవశాస్త్రం; పరిణామం, శక్తి బదిలీ, జీవుల నిర్మాణం, నియంత్రణ ఇందులో ఉంటాయి."
+    },
+    {
+      "text": "How the natural world is connected, and the causes, risks and possible fixes of environmental problems.",
+      "of": "6a794efe",
+      "at": [
+        "carmel-christian:divisions[0].departments[3].courses[12].description"
+      ],
+      "t": "ప్రకృతి ప్రపంచం ఎలా అనుసంధానమై ఉంది, పర్యావరణ సమస్యల కారణాలు, ప్రమాదాలు, సాధ్యమైన పరిష్కారాలు."
+    },
+    {
+      "text": "The events, ideas and movements that shaped past and present civilizations, and how they connect to world issues today.",
+      "of": "aa28b2cb",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[0].description"
       ],
-      "t": "world history యొక్క ప్రామాణిక ట్రాక్."
+      "t": "గత, వర్తమాన నాగరికతలను తీర్చిదిద్దిన సంఘటనలు, ఆలోచనలు, ఉద్యమాలు, నేటి ప్రపంచ సమస్యలతో వాటి సంబంధం."
     },
     {
-      "text": "The honors track of world history.",
-      "of": "2dcecd2b",
+      "text": "The World History topics in more depth, with primary sources and argument writing.",
+      "of": "ed082f0b",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[1].description"
       ],
-      "t": "world history యొక్క honors ట్రాక్."
+      "t": "World History అంశాలు మరింత లోతుగా, ప్రాథమిక ఆధారాలు, వాదనాత్మక రచనతో."
     },
     {
       "text": "US Government & Economics",
@@ -22521,20 +22546,20 @@
       "t": "US Government & Economics"
     },
     {
-      "text": "The standard track of US government and economics.",
-      "of": "609d36bf",
+      "text": "One semester on how federal, state and local government works, and one on personal, national and world economics.",
+      "of": "a6c27770",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[2].description"
       ],
-      "t": "US government మరియు economics యొక్క ప్రామాణిక ట్రాక్."
+      "t": "సమాఖ్య, రాష్ట్ర, స్థానిక ప్రభుత్వాలు ఎలా పనిచేస్తాయో ఒక సెమిస్టర్, వ్యక్తిగత, జాతీయ, ప్రపంచ ఆర్థికశాస్త్రంపై మరో సెమిస్టర్."
     },
     {
-      "text": "The honors track of US government and economics.",
-      "of": "5591d84b",
+      "text": "The Government and Economics topics in more depth, with more analysis and group work.",
+      "of": "4f3a6a0f",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[3].description"
       ],
-      "t": "US government మరియు economics యొక్క honors ట్రాక్."
+      "t": "ప్రభుత్వం, ఆర్థికశాస్త్రం అంశాలు మరింత లోతుగా, ఎక్కువ విశ్లేషణ, బృంద పనితో."
     },
     {
       "text": "US History",
@@ -22547,28 +22572,28 @@
       "t": "US History"
     },
     {
-      "text": "The standard track of US history.",
-      "of": "e59f7649",
+      "text": "A survey of American history from the Colonial Period to today, using textbooks, primary sources and current events.",
+      "of": "7b9fab1a",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[4].description"
       ],
-      "t": "US history యొక్క ప్రామాణిక ట్రాక్."
+      "t": "వలస కాలం నుంచి నేటి వరకు అమెరికన్ చరిత్ర పరిచయం; పాఠ్యపుస్తకాలు, ప్రాథమిక ఆధారాలు, వర్తమాన సంఘటనలతో."
     },
     {
-      "text": "The honors track of US history.",
-      "of": "9826041d",
+      "text": "The US History topics with more reading and deeper analysis.",
+      "of": "16022a79",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[5].description"
       ],
-      "t": "US history యొక్క honors ట్రాక్."
+      "t": "US History అంశాలు, ఎక్కువ పఠనం, మరింత లోతైన విశ్లేషణతో."
     },
     {
-      "text": "College-level modern world history.",
-      "of": "bace66a6",
+      "text": "World events and trends from about 1200 to today, studied through original documents and historical arguments.",
+      "of": "1a1cf370",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[6].description"
       ],
-      "t": "కళాశాల-స్థాయి ఆధునిక world history."
+      "t": "సుమారు 1200 నుంచి నేటి వరకు ప్రపంచ సంఘటనలు, ధోరణులు; అసలు పత్రాలు, చారిత్రక వాదనల ద్వారా చదువుతారు."
     },
     {
       "text": "AP US Government & Politics",
@@ -22579,12 +22604,12 @@
       "t": "AP US Government & Politics"
     },
     {
-      "text": "College-level US government and politics.",
-      "of": "84f086dc",
+      "text": "An introductory college course on US government, weighing documents, data and political arguments.",
+      "of": "ece723de",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[7].description"
       ],
-      "t": "కళాశాల-స్థాయి US government మరియు politics."
+      "t": "అమెరికా ప్రభుత్వంపై కళాశాల పరిచయ కోర్సు; పత్రాలు, దత్తాంశం, రాజకీయ వాదనలను బేరీజు వేస్తారు."
     },
     {
       "text": "AP US History",
@@ -22596,6 +22621,14 @@
       "t": "AP US History"
     },
     {
+      "text": "An introductory college course on US history, focused on causes, effects and judging evidence.",
+      "of": "95f47235",
+      "at": [
+        "carmel-christian:divisions[0].departments[4].courses[8].description"
+      ],
+      "t": "అమెరికా చరిత్రపై కళాశాల పరిచయ కోర్సు; కారణాలు, ప్రభావాలు, ఆధారాలను అంచనా వేయడంపై దృష్టి."
+    },
+    {
       "text": "Cultural Geography",
       "of": "6a5fa1f5",
       "at": [
@@ -22604,52 +22637,76 @@
       "t": "Cultural Geography"
     },
     {
-      "text": "A cultural geography elective.",
-      "of": "47aa782f",
+      "text": "How cultures grow and change, and how people and the places they live shape one another.",
+      "of": "1676c7e6",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[9].description"
       ],
-      "t": "ఒక cultural geography ఐచ్ఛికం."
+      "t": "సంస్కృతులు ఎలా ఎదుగుతాయి, ఎలా మారుతాయి, మనుషులు, వారు నివసించే ప్రదేశాలు ఒకరినొకరు ఎలా ప్రభావితం చేస్తాయి."
     },
     {
-      "text": "A personal-finance course.",
-      "of": "f41cf752",
+      "text": "How people interact with the earth and each other, through culture, farming, politics and the economy.",
+      "of": "996afbb7",
+      "at": [
+        "carmel-christian:divisions[0].departments[4].courses[10].description"
+      ],
+      "t": "సంస్కృతి, వ్యవసాయం, రాజకీయాలు, ఆర్థిక వ్యవస్థ ద్వారా ప్రజలు భూమితో, ఒకరితో ఒకరు ఎలా సంబంధం కలిగి ఉంటారు."
+    },
+    {
+      "text": "The study of behavior and mental processes, including learning, development, disorders and social psychology.",
+      "of": "c20718fb",
+      "at": [
+        "carmel-christian:divisions[0].departments[4].courses[11].description"
+      ],
+      "t": "ప్రవర్తన, మానసిక ప్రక్రియల అధ్యయనం; నేర్చుకోవడం, ఎదుగుదల, మానసిక రుగ్మతలు, సామాజిక మనస్తత్వశాస్త్రం ఇందులో ఉంటాయి."
+    },
+    {
+      "text": "Budgeting, saving, credit, student loans, investing, taxes, insurance and avoiding fraud.",
+      "of": "a1a7d7ab",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[12].description"
       ],
-      "t": "ఒక personal-finance కోర్సు."
+      "t": "బడ్జెట్ వేయడం, పొదుపు, క్రెడిట్, విద్యార్థి రుణాలు, పెట్టుబడి, పన్నులు, బీమా, మోసాలను నివారించడం."
     },
     {
-      "text": "The honors track of personal finance.",
-      "of": "3caf8ce3",
+      "text": "The Personal Finance topics with case studies, independent research and a closer look at trade-offs.",
+      "of": "1cbb22e3",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[13].description"
       ],
-      "t": "personal finance యొక్క honors ట్రాక్."
+      "t": "Personal Finance అంశాలు; కేస్ స్టడీలు, స్వతంత్ర పరిశోధనతో పాటు ప్రతి నిర్ణయంలో ఏమి వస్తుంది, ఏమి వదులుకోవాలి అనే దానిపై మరింత నిశిత పరిశీలన."
     },
     {
-      "text": "The standard track of second-year Spanish.",
-      "of": "8d578eb5",
+      "text": "Basic grammar, common vocabulary and simple conversation, with the culture and geography of Spanish-speaking countries.",
+      "of": "81549f89",
+      "at": [
+        "carmel-christian:divisions[0].departments[5].courses[0].description"
+      ],
+      "t": "ప్రాథమిక వ్యాకరణం, సాధారణ పదజాలం, సులువైన సంభాషణ; స్పానిష్ మాట్లాడే దేశాల సంస్కృతి, భౌగోళిక శాస్త్రంతో."
+    },
+    {
+      "text": "Listening, speaking, reading and writing, including how to talk about the past; taught mostly in Spanish.",
+      "of": "48a93806",
       "at": [
         "carmel-christian:divisions[0].departments[5].courses[1].description"
       ],
-      "t": "రెండవ-సంవత్సర Spanish యొక్క ప్రామాణిక ట్రాక్."
+      "t": "వినడం, మాట్లాడడం, చదవడం, రాయడం, గతం గురించి మాట్లాడడం కూడా; ఎక్కువగా స్పానిష్‌లోనే బోధిస్తారు."
     },
     {
-      "text": "The honors track of second-year Spanish.",
-      "of": "2d17b2b1",
+      "text": "The Spanish II topics to a higher level, taught almost entirely in Spanish.",
+      "of": "a4c9b641",
       "at": [
         "carmel-christian:divisions[0].departments[5].courses[2].description"
       ],
-      "t": "రెండవ-సంవత్సర Spanish యొక్క honors ట్రాక్."
+      "t": "Spanish II అంశాలు మరింత ఉన్నత స్థాయిలో, దాదాపు పూర్తిగా స్పానిష్‌లోనే బోధిస్తారు."
     },
     {
-      "text": "The honors track of third-year Spanish.",
-      "of": "79c652fe",
+      "text": "Sharing opinions, wishes and future plans, in a class taught almost entirely in Spanish.",
+      "of": "dead2e0d",
       "at": [
         "carmel-christian:divisions[0].departments[5].courses[3].description"
       ],
-      "t": "మూడవ-సంవత్సర Spanish యొక్క honors ట్రాక్."
+      "t": "అభిప్రాయాలు, కోరికలు, భవిష్యత్ ప్రణాళికలు పంచుకోవడం; తరగతి దాదాపు పూర్తిగా స్పానిష్‌లోనే ఉంటుంది."
     },
     {
       "text": "AP Spanish",
@@ -22660,12 +22717,12 @@
       "t": "AP Spanish"
     },
     {
-      "text": "College-level Spanish.",
-      "of": "bc7b6a51",
+      "text": "Spanish language and culture, with conversation, reading, listening and presenting in real-life situations.",
+      "of": "9b8564b3",
       "at": [
         "carmel-christian:divisions[0].departments[5].courses[4].description"
       ],
-      "t": "కళాశాల-స్థాయి Spanish."
+      "t": "స్పానిష్ భాష, సంస్కృతి; నిజ జీవిత సందర్భాల్లో సంభాషణ, చదవడం, వినడం, సమర్పించడం."
     },
     {
       "text": "World Language (Online)",
@@ -22676,12 +22733,12 @@
       "t": "World Language (Online)"
     },
     {
-      "text": "An online world-language option.",
-      "of": "de88952b",
+      "text": "A virtual program, for a fee, in languages other than Spanish, including French, German, Latin, Mandarin and American Sign Language.",
+      "of": "c197459b",
       "at": [
         "carmel-christian:divisions[0].departments[5].courses[5].description"
       ],
-      "t": "ఒక ఆన్‌లైన్ world-language ఎంపిక."
+      "t": "స్పానిష్ కాకుండా ఇతర భాషల్లో, రుసుముతో కూడిన వర్చువల్ కార్యక్రమం; ఫ్రెంచ్, జర్మన్, లాటిన్, మాండరిన్, అమెరికన్ సైన్ లాంగ్వేజ్ వీటిలో ఉన్నాయి."
     },
     {
       "text": "Health & Fitness",
@@ -22700,12 +22757,12 @@
       "t": "ఆరోగ్యం మరియు శారీరక విద్య"
     },
     {
-      "text": "A health and physical education course.",
-      "of": "f60cf45b",
+      "text": "Nutrition, mental and emotional health and healthy choices, with fitness training, sports and games.",
+      "of": "dcc57488",
       "at": [
         "carmel-christian:divisions[0].departments[6].courses[0].description"
       ],
-      "t": "ఒక ఆరోగ్య, శారీరక విద్య కోర్సు."
+      "t": "పోషణ, మానసిక, భావోద్వేగ ఆరోగ్యం, ఆరోగ్యకరమైన ఎంపికలు; ఫిట్‌నెస్ శిక్షణ, క్రీడలు, ఆటలతో."
     },
     {
       "text": "Team Sports and Weight Training (Men)",
@@ -22716,12 +22773,12 @@
       "t": "Team Sports and Weight Training (Men)"
     },
     {
-      "text": "Team sports and weight training for male students.",
-      "of": "1fa31af6",
+      "text": "Team sports plus free weights and weight machines, with a focus on safety and proper form.",
+      "of": "118e0672",
       "at": [
         "carmel-christian:divisions[0].departments[6].courses[1].description"
       ],
-      "t": "పురుష విద్యార్థుల కోసం జట్టు క్రీడలు మరియు బరువుల శిక్షణ."
+      "t": "జట్టు క్రీడలతో పాటు ఫ్రీ వెయిట్స్, వెయిట్ మెషీన్లు; భద్రత, సరైన పద్ధతిపై దృష్టి."
     },
     {
       "text": "Team Sports and Athletic Conditioning (Women)",
@@ -22732,28 +22789,28 @@
       "t": "Team Sports and Athletic Conditioning (Women)"
     },
     {
-      "text": "Team sports and athletic conditioning for female students.",
-      "of": "506fcde8",
+      "text": "Team sports plus aerobic, strength and endurance training.",
+      "of": "4df80025",
       "at": [
         "carmel-christian:divisions[0].departments[6].courses[2].description"
       ],
-      "t": "మహిళా విద్యార్థుల కోసం జట్టు క్రీడలు మరియు athletic conditioning."
+      "t": "జట్టు క్రీడలతో పాటు ఏరోబిక్, బలం, ఓర్పు శిక్షణ."
     },
     {
-      "text": "The entry studio-art course.",
-      "of": "6c29989b",
+      "text": "Drawing and composition in many materials, from pencil and pastels to paint, printmaking and digital art.",
+      "of": "bf08369d",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[0].description"
       ],
-      "t": "ప్రవేశ studio-art కోర్సు."
+      "t": "పెన్సిల్, పాస్టెల్స్ నుంచి పెయింట్, ప్రింట్‌మేకింగ్, డిజిటల్ కళ వరకు అనేక మాధ్యమాల్లో డ్రాయింగ్, కూర్పు."
     },
     {
-      "text": "The second-level studio-art course.",
-      "of": "9252bbb2",
+      "text": "More materials and techniques, with weekly sketchbooks, artist statements and class critiques; taken after Art I, with portfolio approval.",
+      "of": "f77a5d8f",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[1].description"
       ],
-      "t": "రెండవ-స్థాయి studio-art కోర్సు."
+      "t": "మరిన్ని మాధ్యమాలు, పద్ధతులు; వారానికోసారి స్కెచ్‌బుక్, కళాకారుడి వివరణలు, తరగతిలో విమర్శలతో. Art I తర్వాత, పోర్ట్‌ఫోలియో ఆమోదంతో తీసుకుంటారు."
     },
     {
       "text": "Honors Art III",
@@ -22764,20 +22821,20 @@
       "t": "Honors Art III"
     },
     {
-      "text": "Third-level honors studio art.",
-      "of": "6de2b031",
+      "text": "Advanced drawing and journal work, art competitions and planning an art show; taken after Art II.",
+      "of": "fa4fe771",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[2].description"
       ],
-      "t": "మూడవ-స్థాయి honors studio art."
+      "t": "ఉన్నత డ్రాయింగ్, ఆర్ట్ జర్నల్ పని, కళా పోటీలు, కళా ప్రదర్శన ప్రణాళిక; Art II తర్వాత తీసుకుంటారు."
     },
     {
-      "text": "Fourth-level honors studio art.",
-      "of": "08bfe334",
+      "text": "Advanced work in each student’s own interests, building a portfolio for college art programs.",
+      "of": "8658b461",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[3].description"
       ],
-      "t": "నాలుగవ-స్థాయి honors studio art."
+      "t": "ప్రతి విద్యార్థి సొంత ఆసక్తుల ప్రకారం ఉన్నత పని; కళాశాల కళా కార్యక్రమాల కోసం పోర్ట్‌ఫోలియో తయారు చేస్తారు."
     },
     {
       "text": "Arts Appreciation: Wired for Wonder",
@@ -22788,12 +22845,12 @@
       "t": "Arts Appreciation: Wired for Wonder"
     },
     {
-      "text": "A creative-arts course.",
-      "of": "a176c5a3",
+      "text": "Experiencing music, art, theater, dance, film and worship, with the background to enjoy them outside class.",
+      "of": "e633d5bb",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[4].description"
       ],
-      "t": "ఒక సృజనాత్మక కళల కోర్సు."
+      "t": "సంగీతం, కళ, నాటకం, నృత్యం, సినిమా, ఆరాధనను అనుభవించడం; తరగతి బయట కూడా వాటిని ఆస్వాదించడానికి కావలసిన అవగాహనతో."
     },
     {
       "text": "AP 2-D Art & Design",
@@ -22804,29 +22861,37 @@
       "t": "AP 2-D Art & Design"
     },
     {
-      "text": "The AP 2-D art and design portfolio.",
-      "of": "220f1f56",
+      "text": "A College Board portfolio of 15 digital images and 5 finished works, submitted as the final exam.",
+      "of": "588f3f57",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[5].description"
       ],
-      "t": "AP 2-D art మరియు design portfolio."
+      "t": "15 డిజిటల్ చిత్రాలు, 5 పూర్తయిన కళాకృతులతో College Board పోర్ట్‌ఫోలియో; దీన్ని తుది పరీక్షగా సమర్పిస్తారు."
+    },
+    {
+      "text": "Building instrumental skills and performing as a group; attendance at rehearsals and performances is required.",
+      "of": "85221725",
+      "at": [
+        "carmel-christian:divisions[0].departments[7].courses[6].description"
+      ],
+      "t": "వాయిద్య నైపుణ్యాలను పెంచుకోవడం, బృందంగా ప్రదర్శించడం; రిహార్సల్స్, ప్రదర్శనలకు హాజరు తప్పనిసరి."
     },
     {
       "text": "Ignite Praise Band",
       "of": "fdcc7b94",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[7].title",
-        "carmel-christian:divisions[1].departments[7].courses[4].title"
+        "carmel-christian:divisions[1].departments[8].courses[4].title"
       ],
       "t": "Ignite Praise Band"
     },
     {
-      "text": "The school praise band as a credit course.",
-      "of": "9fa6c3d6",
+      "text": "Singers and instrumentalists who lead worship for their classmates. Audition required.",
+      "of": "1d9d43df",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[7].description"
       ],
-      "t": "ఒక క్రెడిట్ కోర్సుగా స్కూలు praise band."
+      "t": "తోటి విద్యార్థుల కోసం ఆరాధనను నడిపించే గాయకులు, వాయిద్యకారులు. ఆడిషన్ తప్పనిసరి."
     },
     {
       "text": "Theatrical Studies",
@@ -22837,12 +22902,12 @@
       "t": "Theatrical Studies"
     },
     {
-      "text": "A theatre course.",
-      "of": "1228458a",
+      "text": "Theater history, acting, playwriting, design and production.",
+      "of": "7558053c",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[8].description"
       ],
-      "t": "ఒక theatre కోర్సు."
+      "t": "నాటక చరిత్ర, నటన, నాటక రచన, డిజైన్, నిర్మాణం."
     },
     {
       "text": "Honors Acting Studio",
@@ -22853,12 +22918,12 @@
       "t": "Honors Acting Studio"
     },
     {
-      "text": "The honors acting course.",
-      "of": "13d7db36",
+      "text": "Advanced acting for students preparing for college programs, with main stage shows, competitions and festivals. Audition required.",
+      "of": "47e7a8b2",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[9].description"
       ],
-      "t": "honors acting కోర్సు."
+      "t": "కళాశాల కార్యక్రమాలకు సిద్ధమవుతున్న విద్యార్థులకు ఉన్నత నటన; ప్రధాన వేదిక ప్రదర్శనలు, పోటీలు, ఉత్సవాలతో. ఆడిషన్ తప్పనిసరి."
     },
     {
       "text": "Digital Photography I",
@@ -22869,12 +22934,20 @@
       "t": "Digital Photography I"
     },
     {
-      "text": "First-level digital photography.",
-      "of": "c3c9686d",
+      "text": "Learning to use a DSLR camera and building a portfolio. Students need access to a Canon DSLR or mirrorless camera.",
+      "of": "573a1338",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[10].description"
       ],
-      "t": "మొదటి-స్థాయి digital photography."
+      "t": "DSLR కెమెరా వాడడం నేర్చుకోవడం, పోర్ట్‌ఫోలియో తయారు చేయడం. విద్యార్థులకు Canon DSLR లేదా మిర్రర్‌లెస్ కెమెరా అందుబాటులో ఉండాలి."
+    },
+    {
+      "text": "Writing, photojournalism and page design for a yearbook covering all three divisions. Application required.",
+      "of": "73d2125c",
+      "at": [
+        "carmel-christian:divisions[0].departments[7].courses[11].description"
+      ],
+      "t": "మూడు విభాగాలనూ కవర్ చేసే ఇయర్‌బుక్ కోసం రచన, ఫోటో జర్నలిజం, పేజీ డిజైన్. దరఖాస్తు తప్పనిసరి."
     },
     {
       "text": "AP Seminar",
@@ -22885,12 +22958,12 @@
       "t": "AP Seminar"
     },
     {
-      "text": "The AP Seminar course.",
-      "of": "8a87ceaf",
+      "text": "Exploring real-world topics from several viewpoints, with research, essays and presentations; the first AP Capstone course.",
+      "of": "c8c7848e",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[0].description"
       ],
-      "t": "AP Seminar కోర్సు."
+      "t": "నిజ ప్రపంచ అంశాలను పలు దృక్కోణాల నుంచి పరిశీలించడం; పరిశోధన, వ్యాసాలు, ప్రదర్శనలతో. ఇది AP Capstone మొదటి కోర్సు."
     },
     {
       "text": "AP Research",
@@ -22901,12 +22974,12 @@
       "t": "AP Research"
     },
     {
-      "text": "The AP Research course.",
-      "of": "88121e4b",
+      "text": "A year-long study on a topic the student picks, ending in a 4,000–5,000 word paper and an oral defense.",
+      "of": "d5602397",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[1].description"
       ],
-      "t": "AP Research కోర్సు."
+      "t": "విద్యార్థి ఎంచుకున్న అంశంపై ఏడాది పొడవునా అధ్యయనం; చివరికి 4,000–5,000 పదాల పరిశోధనా పత్రం, మౌఖిక సమర్థన ఉంటాయి."
     },
     {
       "text": "Entrepreneurship and Marketing",
@@ -22926,12 +22999,12 @@
       "t": "Business"
     },
     {
-      "text": "A business elective in entrepreneurship and marketing.",
-      "of": "28fac35a",
+      "text": "Turning an idea into a business, from branding and marketing to finance, ending with a pitch competition.",
+      "of": "8b9c3213",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[2].description"
       ],
-      "t": "entrepreneurship మరియు marketing లో ఒక business ఐచ్ఛికం."
+      "t": "ఒక ఆలోచనను వ్యాపారంగా మార్చడం; బ్రాండింగ్, మార్కెటింగ్ నుంచి ఫైనాన్స్ వరకు, చివరికి పిచ్ పోటీతో."
     },
     {
       "text": "Honors Business Capstone",
@@ -22942,12 +23015,12 @@
       "t": "Honors Business Capstone"
     },
     {
-      "text": "An honors business capstone course.",
-      "of": "e0d02c55",
+      "text": "Investment research and portfolio management, with students acting as managers of the Cougar Investment Fund.",
+      "of": "08f01626",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[3].description"
       ],
-      "t": "ఒక honors business capstone కోర్సు."
+      "t": "పెట్టుబడి పరిశోధన, పోర్ట్‌ఫోలియో నిర్వహణ; విద్యార్థులు Cougar Investment Fund నిర్వాహకులుగా వ్యవహరిస్తారు."
     },
     {
       "text": "Educational Internship",
@@ -22958,12 +23031,12 @@
       "t": "Educational Internship"
     },
     {
-      "text": "An educational internship.",
-      "of": "1dbb863d",
+      "text": "For students who want to become teachers: helping a school teacher in class and working with small groups. Application required.",
+      "of": "a69e050c",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[4].description"
       ],
-      "t": "ఒక విద్యాపరమైన internship."
+      "t": "ఉపాధ్యాయులు కావాలనుకునే విద్యార్థుల కోసం: తరగతిలో పాఠశాల ఉపాధ్యాయుడికి సాయం చేయడం, చిన్న బృందాలతో పనిచేయడం. దరఖాస్తు తప్పనిసరి."
     },
     {
       "text": "Public Speaking and Debate",
@@ -22974,12 +23047,12 @@
       "t": "Public Speaking and Debate"
     },
     {
-      "text": "A public-speaking and debate elective.",
-      "of": "afc0683b",
+      "text": "Practice with many kinds of talks, interviews and research-based debates.",
+      "of": "35d7d332",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[5].description"
       ],
-      "t": "ఒక public-speaking మరియు debate ఐచ్ఛికం."
+      "t": "అనేక రకాల ప్రసంగాలు, ఇంటర్వ్యూలు, పరిశోధన ఆధారిత చర్చాపోటీల సాధన."
     },
     {
       "text": "Computer Science & AI",
@@ -22990,12 +23063,12 @@
       "t": "Computer Science & AI"
     },
     {
-      "text": "An elective in computer science and artificial intelligence.",
-      "of": "773ea2a9",
+      "text": "An introduction to programming, data, the Internet, cybersecurity and how artificial intelligence works.",
+      "of": "080008eb",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[6].description"
       ],
-      "t": "కంప్యూటర్ సైన్స్, కృత్రిమ మేధలో ఒక ఐచ్ఛిక కోర్సు."
+      "t": "ప్రోగ్రామింగ్, డేటా, ఇంటర్నెట్, సైబర్ భద్రత, కృత్రిమ మేధ ఎలా పనిచేస్తుందో పరిచయం."
     },
     {
       "text": "World Missions: History, Culture, and Future Impact",
@@ -23006,12 +23079,12 @@
       "t": "World Missions: History, Culture, and Future Impact"
     },
     {
-      "text": "An elective on the history, culture and future impact of world missions.",
-      "of": "992c77df",
+      "text": "The history and practice of Christian missions around the world, with talks from current missionaries.",
+      "of": "55b9388f",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[7].description"
       ],
-      "t": "world missions చరిత్ర, సంస్కృతి, భవిష్యత్ ప్రభావంపై ఒక ఐచ్ఛిక కోర్సు."
+      "t": "ప్రపంచవ్యాప్తంగా క్రైస్తవ మిషన్ల చరిత్ర, ఆచరణ; ప్రస్తుతం పనిచేస్తున్న మిషనరీల ప్రసంగాలతో."
     },
     {
       "text": "Honors Christian Thought",
@@ -23022,20 +23095,20 @@
       "t": "Honors Christian Thought"
     },
     {
-      "text": "An honors course in Christian thought.",
-      "of": "61966cc9",
+      "text": "Tools and topics for studying Scripture and questions of Christian faith and life. An elective that goes beyond the core Bible class and does not replace it.",
+      "of": "31dd7769",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[8].description"
       ],
-      "t": "క్రైస్తవ చింతనలో ఒక honors కోర్సు."
+      "t": "లేఖనాలను, క్రైస్తవ విశ్వాసం, జీవితానికి సంబంధించిన ప్రశ్నలను అధ్యయనం చేయడానికి సాధనాలు, అంశాలు. ఇది ప్రధాన బైబిల్ తరగతిని దాటి వెళ్లే ఐచ్ఛిక కోర్సు; దానికి బదులు కాదు."
     },
     {
-      "text": "A full academic core plus a broad elective slate. The core follows the 2024-25 Middle School Curriculum Guide. The electives follow the school’s 2026–27 Middle School Electives page.",
-      "of": "ca52368a",
+      "text": "54 classes and electives from the 2026–27 Middle School guide. Math and language arts each come at three levels: grade level, honors and Advanced Studies.",
+      "of": "49979b4b",
       "at": [
         "carmel-christian:divisions[1].teaser"
       ],
-      "t": "పూర్తి ప్రధాన విద్యా కోర్సులతో పాటు విస్తృతమైన ఐచ్ఛిక కోర్సుల శ్రేణి. ప్రధాన కోర్సులు 2024-25 Middle School Curriculum Guideను అనుసరిస్తాయి. ఐచ్ఛిక కోర్సులు పాఠశాల 2026–27 Middle School Electives పేజీని అనుసరిస్తాయి."
+      "t": "2026–27 Middle School guide నుంచి 54 తరగతులు, ఐచ్ఛిక కోర్సులు. గణితం, language arts రెండూ మూడు స్థాయిల్లో ఉంటాయి: తరగతి స్థాయి, Honors, Advanced Studies."
     },
     {
       "text": "Sixth Grade Bible",
@@ -23046,12 +23119,12 @@
       "t": "Sixth Grade Bible"
     },
     {
-      "text": "The grade-6 Bible course.",
-      "of": "847f6f4b",
+      "text": "God’s larger story, picking up where 5th grade ends, and how to apply biblical truth and Christlike character to daily life.",
+      "of": "b6ab09f1",
       "at": [
         "carmel-christian:divisions[1].departments[0].courses[0].description"
       ],
-      "t": "గ్రేడ్-6 Bible కోర్సు."
+      "t": "5వ తరగతి ముగిసిన చోట నుంచి కొనసాగే దేవుని గొప్ప కథ; బైబిల్ సత్యాన్ని, క్రీస్తు వంటి స్వభావాన్ని రోజువారీ జీవితానికి ఎలా అన్వయించాలి."
     },
     {
       "text": "Seventh Grade Bible",
@@ -23062,12 +23135,12 @@
       "t": "Seventh Grade Bible"
     },
     {
-      "text": "The grade-7 Bible course.",
-      "of": "4ad5b87c",
+      "text": "The life of Christ, including how Old Testament prophecies connect to Jesus.",
+      "of": "a3f2bbee",
       "at": [
         "carmel-christian:divisions[1].departments[0].courses[1].description"
       ],
-      "t": "గ్రేడ్-7 Bible కోర్సు."
+      "t": "క్రీస్తు జీవితం; పాత నిబంధన ప్రవచనాలు యేసుతో ఎలా ముడిపడి ఉన్నాయో కూడా."
     },
     {
       "text": "Eighth Grade Bible",
@@ -23078,174 +23151,341 @@
       "t": "Eighth Grade Bible"
     },
     {
-      "text": "The grade-8 Bible course.",
-      "of": "11e3db79",
+      "text": "Connecting Bible knowledge to daily life, using worldview, ethics, history and theology to look at current issues.",
+      "of": "0660a9fc",
       "at": [
         "carmel-christian:divisions[1].departments[0].courses[2].description"
       ],
-      "t": "గ్రేడ్-8 Bible కోర్సు."
+      "t": "బైబిల్ జ్ఞానాన్ని రోజువారీ జీవితంతో అనుసంధానించడం; ప్రపంచ దృక్పథం, నీతిశాస్త్రం, చరిత్ర, వేదాంతశాస్త్రం ద్వారా నేటి సమస్యలను పరిశీలించడం."
     },
     {
-      "text": "Language Arts 6",
-      "of": "b59687b1",
+      "text": "6th Grade ELA",
+      "of": "87ce671a",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[0].title"
       ],
-      "t": "Language Arts 6"
+      "t": "6th Grade ELA"
     },
     {
-      "text": "The grade-6 language-arts course.",
-      "of": "cd1cfee2",
+      "text": "Fiction, nonfiction and poetry, with class discussion, writing, grammar and vocabulary.",
+      "of": "ae77a256",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[0].description"
       ],
-      "t": "గ్రేడ్-6 language-arts కోర్సు."
+      "t": "కల్పిత, కల్పితేతర రచనలు, కవిత్వం; తరగతి చర్చ, రచన, వ్యాకరణం, పదజాలంతో."
     },
     {
-      "text": "Language Arts 7",
-      "of": "b496861e",
+      "text": "Honors 6th Grade ELA",
+      "of": "3634c629",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[1].title"
       ],
-      "t": "Language Arts 7"
+      "t": "Honors 6th Grade ELA"
     },
     {
-      "text": "The grade-7 language-arts course.",
-      "of": "f1b2815d",
+      "text": "Honors · Gr 6",
+      "of": "2fcbb668",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[1].tag",
+        "carmel-christian:divisions[1].departments[2].courses[1].tag"
+      ],
+      "t": "Honors · Gr 6"
+    },
+    {
+      "text": "The 6th grade work at a faster pace, with deeper analysis, extra texts and more independent work.",
+      "of": "e7e10d36",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[1].description"
       ],
-      "t": "గ్రేడ్-7 language-arts కోర్సు."
+      "t": "6వ తరగతి పాఠాలే వేగంగా, మరింత లోతైన విశ్లేషణ, అదనపు పాఠ్యాలు, ఎక్కువ స్వతంత్ర పనితో."
     },
     {
-      "text": "Language Arts 8",
-      "of": "af967e3f",
+      "text": "Advanced Studies 6th Grade ELA",
+      "of": "28eee40b",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[2].title"
       ],
-      "t": "Language Arts 8"
+      "t": "Advanced Studies 6th Grade ELA"
     },
     {
-      "text": "The grade-8 language-arts course.",
-      "of": "5af0608c",
+      "text": "Advanced · Gr 6",
+      "of": "04fa470d",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[2].tag",
+        "carmel-christian:divisions[1].departments[2].courses[2].tag"
+      ],
+      "t": "Advanced · Gr 6"
+    },
+    {
+      "text": "A faster, enriched course for students with very high academic ability, chosen by the school, with a wide range of texts, writing and grammar.",
+      "of": "b4c42b30",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[2].description"
       ],
-      "t": "గ్రేడ్-8 language-arts కోర్సు."
+      "t": "చాలా ఎక్కువ విద్యా సామర్థ్యం ఉండి, పాఠశాల ఎంపిక చేసిన విద్యార్థుల కోసం వేగవంతమైన, మరింత సమృద్ధమైన కోర్సు; విస్తృత పాఠ్యాలు, రచన, వ్యాకరణంతో."
     },
     {
-      "text": "Honors Level Courses",
-      "of": "b22b0dc8",
+      "text": "7th Grade ELA",
+      "of": "60bfea41",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[3].title"
       ],
-      "t": "Honors Level Courses"
+      "t": "7th Grade ELA"
     },
     {
-      "text": "Honors-track language arts, offered in grades 6–8.",
-      "of": "f84a371d",
+      "text": "Fiction, nonfiction and poetry, with more literary analysis, plus speaking, writing, grammar and vocabulary.",
+      "of": "dee7761d",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[3].description"
       ],
-      "t": "honors-ట్రాక్ language arts, గ్రేడ్‌లు 6–8 లో అందించబడింది."
+      "t": "కల్పిత, కల్పితేతర రచనలు, కవిత్వం; ఎక్కువ సాహిత్య విశ్లేషణతో పాటు మాట్లాడడం, రచన, వ్యాకరణం, పదజాలం."
     },
     {
-      "text": "Advanced Seminar Courses",
-      "of": "466bda26",
+      "text": "Honors 7th Grade ELA",
+      "of": "a97d39e2",
       "at": [
-        "carmel-christian:divisions[1].departments[1].courses[4].title",
-        "carmel-christian:divisions[1].departments[2].courses[6].title"
+        "carmel-christian:divisions[1].departments[1].courses[4].title"
       ],
-      "t": "Advanced Seminar Courses"
+      "t": "Honors 7th Grade ELA"
     },
     {
-      "text": "CCS Pathways",
-      "of": "ef5834d7",
+      "text": "Honors · Gr 7",
+      "of": "30cbb7fb",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[4].tag",
-        "carmel-christian:divisions[1].departments[2].courses[6].tag"
+        "carmel-christian:divisions[1].departments[2].courses[4].tag"
       ],
-      "t": "CCS Pathways"
+      "t": "Honors · Gr 7"
     },
     {
-      "text": "Advanced-seminar language arts through CCS Pathways, grades 6–8.",
-      "of": "48b7f84b",
+      "text": "The 7th grade work at a faster pace, with deeper analysis, extra texts and more independent work.",
+      "of": "d3f2daa5",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[4].description"
       ],
-      "t": "CCS Pathways ద్వారా advanced-seminar language arts, గ్రేడ్‌లు 6–8."
+      "t": "7వ తరగతి పాఠాలే వేగంగా, మరింత లోతైన విశ్లేషణ, అదనపు పాఠ్యాలు, ఎక్కువ స్వతంత్ర పనితో."
     },
     {
-      "text": "The grade-6 mathematics course.",
-      "of": "355776b7",
+      "text": "Advanced Studies 7th Grade ELA",
+      "of": "34425754",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[5].title"
+      ],
+      "t": "Advanced Studies 7th Grade ELA"
+    },
+    {
+      "text": "Advanced · Gr 7",
+      "of": "03fa457a",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[5].tag",
+        "carmel-christian:divisions[1].departments[2].courses[5].tag"
+      ],
+      "t": "Advanced · Gr 7"
+    },
+    {
+      "text": "A faster, enriched course for students with very high academic ability, chosen by the school, with close reading, discussion, speaking and writing.",
+      "of": "ec478f99",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[5].description"
+      ],
+      "t": "చాలా ఎక్కువ విద్యా సామర్థ్యం ఉండి, పాఠశాల ఎంపిక చేసిన విద్యార్థుల కోసం వేగవంతమైన, మరింత సమృద్ధమైన కోర్సు; నిశిత పఠనం, చర్చ, మాట్లాడడం, రచనతో."
+    },
+    {
+      "text": "8th Grade ELA",
+      "of": "2e296eb0",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[6].title"
+      ],
+      "t": "8th Grade ELA"
+    },
+    {
+      "text": "Analytical reading of fiction, nonfiction and poetry, with grammar, vocabulary and an MLA research paper.",
+      "of": "8ee33d53",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[6].description"
+      ],
+      "t": "కల్పిత, కల్పితేతర రచనలు, కవిత్వాన్ని విశ్లేషణాత్మకంగా చదవడం; వ్యాకరణం, పదజాలం, MLA పద్ధతిలో ఒక పరిశోధనా పత్రంతో."
+    },
+    {
+      "text": "Honors 8th Grade ELA",
+      "of": "23fe630f",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[7].title"
+      ],
+      "t": "Honors 8th Grade ELA"
+    },
+    {
+      "text": "The 8th grade work at a faster pace, with deeper analysis, extra texts and more independent work.",
+      "of": "9ee39ca4",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[7].description"
+      ],
+      "t": "8వ తరగతి పాఠాలే వేగంగా, మరింత లోతైన విశ్లేషణ, అదనపు పాఠ్యాలు, ఎక్కువ స్వతంత్ర పనితో."
+    },
+    {
+      "text": "Advanced Studies 8th Grade",
+      "of": "662bd8dd",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[8].title"
+      ],
+      "t": "Advanced Studies 8th Grade"
+    },
+    {
+      "text": "Advanced · Gr 8",
+      "of": "f6fa3103",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[8].tag",
+        "carmel-christian:divisions[1].departments[2].courses[8].tag"
+      ],
+      "t": "Advanced · Gr 8"
+    },
+    {
+      "text": "A faster, enriched language arts course for students with very high academic ability, chosen by the school, with close reading, discussion and writing.",
+      "of": "d0aef163",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[8].description"
+      ],
+      "t": "చాలా ఎక్కువ విద్యా సామర్థ్యం ఉండి, పాఠశాల ఎంపిక చేసిన విద్యార్థుల కోసం వేగవంతమైన, మరింత సమృద్ధమైన language arts కోర్సు; నిశిత పఠనం, చర్చ, రచనతో."
+    },
+    {
+      "text": "6th Grade Math",
+      "of": "81633dfc",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[0].title",
+        "hickory-grove-christian:divisions[1].departments[3].courses[0].title"
+      ],
+      "t": "6వ తరగతి గణితం"
+    },
+    {
+      "text": "Ratios and rates, dividing fractions, negative numbers, expressions and equations, and an introduction to statistics.",
+      "of": "12e6ada6",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[0].description"
       ],
-      "t": "గ్రేడ్-6 mathematics కోర్సు."
+      "t": "నిష్పత్తులు, రేట్లు, భిన్నాల భాగహారం, రుణాత్మక సంఖ్యలు, సమాసాలు, సమీకరణాలు, గణాంకశాస్త్ర పరిచయం."
     },
     {
-      "text": "Math 6 Honors",
-      "of": "a2c6cd96",
+      "text": "Honors 6th/7th Grade Math",
+      "of": "4eed1d2b",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[1].title"
       ],
-      "t": "Math 6 Honors"
+      "t": "Honors 6th/7th Grade Math"
     },
     {
-      "text": "The honors grade-6 mathematics course.",
-      "of": "eaea780a",
+      "text": "Grade-level math at a faster pace, applied to more kinds of problems, including real-world ones.",
+      "of": "56d8cd93",
       "at": [
-        "carmel-christian:divisions[1].departments[2].courses[1].description"
+        "carmel-christian:divisions[1].departments[2].courses[1].description",
+        "carmel-christian:divisions[1].departments[2].courses[4].description"
       ],
-      "t": "honors గ్రేడ్-6 mathematics కోర్సు."
+      "t": "తరగతి స్థాయి గణితం వేగంగా; నిజ జీవిత సమస్యలతో సహా మరిన్ని రకాల సమస్యలకు అన్వయిస్తారు."
     },
     {
-      "text": "The grade-7 mathematics course.",
-      "of": "8e2c4d2c",
+      "text": "Advanced Studies 7th Grade Math",
+      "of": "4a22d152",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[2].title"
+      ],
+      "t": "Advanced Studies 7th Grade Math"
+    },
+    {
+      "text": "7th grade math for 6th graders with very high academic ability, chosen by the school. The focus is on understanding over memorizing.",
+      "of": "408feb44",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[2].description"
       ],
-      "t": "గ్రేడ్-7 mathematics కోర్సు."
+      "t": "చాలా ఎక్కువ విద్యా సామర్థ్యం ఉండి, పాఠశాల ఎంపిక చేసిన 6వ తరగతి విద్యార్థులకు 7వ తరగతి గణితం. బట్టీ పట్టడం కంటే అర్థం చేసుకోవడంపై దృష్టి పెడతారు."
     },
     {
-      "text": "The pre-algebra course.",
-      "of": "c5693d21",
+      "text": "7th Grade Math",
+      "of": "d5191f95",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[3].title",
+        "hickory-grove-christian:divisions[1].departments[3].courses[1].title"
+      ],
+      "t": "7వ తరగతి గణితం"
+    },
+    {
+      "text": "Proportions, percents, integers, expressions and equations, plus statistics, probability, area, surface area and volume.",
+      "of": "b01d8704",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[3].description"
       ],
-      "t": "pre-algebra కోర్సు."
+      "t": "అనుపాతాలు, శాతాలు, పూర్ణాంకాలు, సమాసాలు, సమీకరణాలు; వీటితో పాటు గణాంకశాస్త్రం, సంభావ్యత, వైశాల్యం, ఉపరితల వైశాల్యం, ఘనపరిమాణం."
     },
     {
-      "text": "Pre-Algebra Honors",
-      "of": "cbe14f60",
+      "text": "Honors 7th/8th Grade Math",
+      "of": "75759649",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[4].title"
       ],
-      "t": "Pre-Algebra Honors"
+      "t": "Honors 7th/8th Grade Math"
     },
     {
-      "text": "The honors pre-algebra course.",
-      "of": "857b0eb8",
+      "text": "Advanced Studies Math 1",
+      "of": "9fe62477",
       "at": [
-        "carmel-christian:divisions[1].departments[2].courses[4].description"
+        "carmel-christian:divisions[1].departments[2].courses[5].title"
       ],
-      "t": "honors pre-algebra కోర్సు."
+      "t": "Advanced Studies Math 1"
     },
     {
-      "text": "The honors Algebra I course.",
-      "of": "a89fc10b",
+      "text": "High-school-level Math 1 for 7th graders with very high academic ability, chosen by the school. It puts them on a path to AP Calculus and AP Statistics.",
+      "of": "d0c3b502",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[5].description"
       ],
-      "t": "honors Algebra I కోర్సు."
+      "t": "చాలా ఎక్కువ విద్యా సామర్థ్యం ఉండి, పాఠశాల ఎంపిక చేసిన 7వ తరగతి విద్యార్థులకు హైస్కూల్ స్థాయి Math 1. ఇది వారిని AP Calculus, AP Statistics దిశగా తీసుకెళ్తుంది."
     },
     {
-      "text": "Advanced-seminar math through CCS Pathways, grades 6–8.",
-      "of": "0e4b5c4b",
+      "text": "8th Grade Math",
+      "of": "6c5ce476",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[6].title",
+        "hickory-grove-christian:divisions[1].departments[3].courses[2].title"
+      ],
+      "t": "8వ తరగతి గణితం"
+    },
+    {
+      "text": "Algebra and geometry applied to real situations, with systems of equations, functions, graphing, statistics and probability.",
+      "of": "a369d731",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[6].description"
       ],
-      "t": "CCS Pathways ద్వారా advanced-seminar math, గ్రేడ్‌లు 6–8."
+      "t": "నిజ పరిస్థితులకు అన్వయించే బీజగణితం, జ్యామితి; సమీకరణాల వ్యవస్థలు, ప్రమేయాలు, గ్రాఫులు, గణాంకశాస్త్రం, సంభావ్యతతో."
+    },
+    {
+      "text": "Honors Math 1",
+      "of": "df00914d",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[7].title"
+      ],
+      "t": "Honors Math 1"
+    },
+    {
+      "text": "A high-school-level course in algebra, functions, geometry, statistics and probability, for 8th graders who meet the requirements.",
+      "of": "b6c8a3ab",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[7].description"
+      ],
+      "t": "బీజగణితం, ప్రమేయాలు, జ్యామితి, గణాంకశాస్త్రం, సంభావ్యతలో హైస్కూల్ స్థాయి కోర్సు; అర్హతలు నెరవేర్చే 8వ తరగతి విద్యార్థుల కోసం."
+    },
+    {
+      "text": "Advanced Studies Math 2",
+      "of": "a0e6260a",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[8].title"
+      ],
+      "t": "Advanced Studies Math 2"
+    },
+    {
+      "text": "The step after Math 1, for 8th graders with very high academic ability, chosen by the school. A faster course that prepares them for upper-level math.",
+      "of": "8893ca6f",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[8].description"
+      ],
+      "t": "Math 1 తర్వాతి మెట్టు; చాలా ఎక్కువ విద్యా సామర్థ్యం ఉండి, పాఠశాల ఎంపిక చేసిన 8వ తరగతి విద్యార్థుల కోసం. ఈ వేగవంతమైన కోర్సు వారిని పై స్థాయి గణితానికి సిద్ధం చేస్తుంది."
     },
     {
       "text": "Foundational Spanish",
@@ -23256,12 +23496,12 @@
       "t": "Foundational Spanish"
     },
     {
-      "text": "The introductory middle-school Spanish course.",
-      "of": "1051e32b",
+      "text": "A one-semester elective in common Spanish vocabulary and grammar, with an introduction to culture.",
+      "of": "24c0816e",
       "at": [
         "carmel-christian:divisions[1].departments[3].courses[0].description"
       ],
-      "t": "పరిచయ middle-school Spanish కోర్సు."
+      "t": "సాధారణ స్పానిష్ పదజాలం, వ్యాకరణంపై ఒక సెమిస్టర్ ఐచ్ఛిక కోర్సు; సంస్కృతి పరిచయంతో."
     },
     {
       "text": "Spanish 1-A",
@@ -23272,12 +23512,12 @@
       "t": "Spanish 1-A"
     },
     {
-      "text": "The first half of the Spanish I sequence.",
-      "of": "732b25a9",
+      "text": "The first half of a high-school-level Spanish I course, from describing yourself to sharing likes and feelings.",
+      "of": "f47d42af",
       "at": [
         "carmel-christian:divisions[1].departments[3].courses[1].description"
       ],
-      "t": "Spanish I క్రమం యొక్క మొదటి సగం."
+      "t": "హైస్కూల్ స్థాయి Spanish I కోర్సు మొదటి సగం; తమను తాము వర్ణించుకోవడం నుంచి ఇష్టాలు, భావాలు పంచుకోవడం వరకు."
     },
     {
       "text": "Spanish I-B",
@@ -23288,36 +23528,36 @@
       "t": "Spanish I-B"
     },
     {
-      "text": "The second half of the Spanish I sequence.",
-      "of": "d05d7c37",
+      "text": "The second half of Spanish I. After both halves and placement tests, students can earn high school credit on entering 9th grade and start in Spanish II.",
+      "of": "08ada4c8",
       "at": [
         "carmel-christian:divisions[1].departments[3].courses[2].description"
       ],
-      "t": "Spanish I క్రమం యొక్క రెండవ సగం."
+      "t": "Spanish I రెండో సగం. రెండు సగాలు, ప్లేస్‌మెంట్ పరీక్షల తర్వాత, విద్యార్థులు 9వ తరగతిలో చేరేటప్పుడు హైస్కూల్ క్రెడిట్ పొందవచ్చు, Spanish II నుంచి మొదలుపెట్టవచ్చు."
     },
     {
-      "text": "The grade-6 science course.",
-      "of": "08f7ec8b",
+      "text": "The history and makeup of the earth, from both old-earth and young-earth views, plus the oceans, atmosphere and space.",
+      "of": "3626fb8a",
       "at": [
         "carmel-christian:divisions[1].departments[4].courses[0].description"
       ],
-      "t": "గ్రేడ్-6 science కోర్సు."
+      "t": "భూమి చరిత్ర, నిర్మాణం; పురాతన భూమి, యువ భూమి అనే రెండు అభిప్రాయాల నుంచి. వీటితో పాటు మహాసముద్రాలు, వాతావరణం, అంతరిక్షం."
     },
     {
-      "text": "The grade-7 science course.",
-      "of": "459dae2c",
+      "text": "Cells, microscopic organisms, ecosystems and the human body, with experiments and class discussion.",
+      "of": "8fc4c99b",
       "at": [
         "carmel-christian:divisions[1].departments[4].courses[1].description"
       ],
-      "t": "గ్రేడ్-7 science కోర్సు."
+      "t": "కణాలు, సూక్ష్మజీవులు, పర్యావరణ వ్యవస్థలు, మానవ శరీరం; ప్రయోగాలు, తరగతి చర్చతో."
     },
     {
-      "text": "The grade-8 science course.",
-      "of": "b616b301",
+      "text": "Chemistry and physics basics, including matter, motion, energy, atoms, the periodic table and waves, with experiments and projects.",
+      "of": "3c969a6a",
       "at": [
         "carmel-christian:divisions[1].departments[4].courses[2].description"
       ],
-      "t": "గ్రేడ్-8 science కోర్సు."
+      "t": "రసాయన, భౌతిక శాస్త్రాల ప్రాథమికాంశాలు; పదార్థం, చలనం, శక్తి, పరమాణువులు, ఆవర్తన పట్టిక, తరంగాలు, ప్రయోగాలు, ప్రాజెక్టులతో."
     },
     {
       "text": "World Studies I: Development of Civilizations",
@@ -23328,12 +23568,12 @@
       "t": "World Studies I: Development of Civilizations"
     },
     {
-      "text": "The grade-6 social-studies course.",
-      "of": "f12bb946",
+      "text": "The rise and fall of civilizations, including Mesopotamia, Egypt, Israel, India, China and Greece.",
+      "of": "36dad74f",
       "at": [
         "carmel-christian:divisions[1].departments[5].courses[0].description"
       ],
-      "t": "గ్రేడ్-6 social-studies కోర్సు."
+      "t": "మెసపొటేమియా, ఈజిప్టు, ఇజ్రాయెల్, భారతదేశం, చైనా, గ్రీసు సహా నాగరికతల ఉత్థానపతనాలు."
     },
     {
       "text": "World Studies II: Modern Era",
@@ -23344,12 +23584,12 @@
       "t": "World Studies II: Modern Era"
     },
     {
-      "text": "The grade-7 social-studies course.",
-      "of": "7d235783",
+      "text": "The economies, governments, cultures, history and geography of nations on each continent.",
+      "of": "9b829409",
       "at": [
         "carmel-christian:divisions[1].departments[5].courses[1].description"
       ],
-      "t": "గ్రేడ్-7 social-studies కోర్సు."
+      "t": "ప్రతి ఖండంలోని దేశాల ఆర్థిక వ్యవస్థలు, ప్రభుత్వాలు, సంస్కృతులు, చరిత్ర, భౌగోళిక శాస్త్రం."
     },
     {
       "text": "North Carolina and American History",
@@ -23360,34 +23600,50 @@
       "t": "North Carolina and American History"
     },
     {
-      "text": "The grade-8 social-studies course.",
-      "of": "beb3f384",
+      "text": "American history with a focus on North Carolina, and how and why key events happened.",
+      "of": "fddb3800",
       "at": [
         "carmel-christian:divisions[1].departments[5].courses[2].description"
       ],
-      "t": "గ్రేడ్-8 social-studies కోర్సు."
+      "t": "North Carolinaపై దృష్టితో అమెరికన్ చరిత్ర, ముఖ్య సంఘటనలు ఎలా, ఎందుకు జరిగాయి."
+    },
+    {
+      "text": "Cougar Community Time",
+      "of": "773e476a",
+      "at": [
+        "carmel-christian:divisions[1].departments[6].courses[0].title"
+      ],
+      "t": "Cougar Community Time"
+    },
+    {
+      "text": "A required, year-long class on staying organized, servant leadership, empathy, first impressions and being a good citizen online and off.",
+      "of": "3c26dac3",
+      "at": [
+        "carmel-christian:divisions[1].departments[6].courses[0].description"
+      ],
+      "t": "ఏడాది పొడవునా ఉండే తప్పనిసరి తరగతి: పనులను క్రమపద్ధతిలో ఉంచుకోవడం, సేవా నాయకత్వం, సహానుభూతి, తొలి అభిప్రాయం, ఆన్‌లైన్‌లోనూ బయటా మంచి పౌరుడిగా ఉండడం."
     },
     {
       "text": "Physical Activity Electives",
       "of": "fa55d9cd",
       "at": [
-        "carmel-christian:divisions[1].departments[6].name"
+        "carmel-christian:divisions[1].departments[7].name"
       ],
       "t": "Physical Activity Electives"
     },
     {
-      "text": "Middle-school physical education. A PE uniform is required.",
-      "of": "a186f0c7",
+      "text": "Movement skills, fitness, a range of sports and being a good teammate. A PE uniform is required.",
+      "of": "d95621f3",
       "at": [
-        "carmel-christian:divisions[1].departments[6].courses[0].description"
+        "carmel-christian:divisions[1].departments[7].courses[0].description"
       ],
-      "t": "middle-school శారీరక విద్య. PE యూనిఫాం తప్పనిసరి."
+      "t": "కదలిక నైపుణ్యాలు, ఫిట్‌నెస్, పలు రకాల క్రీడలు, మంచి జట్టు సభ్యుడిగా ఉండడం. PE యూనిఫాం తప్పనిసరి."
     },
     {
       "text": "Arts Electives",
       "of": "6068ffcf",
       "at": [
-        "carmel-christian:divisions[1].departments[7].name"
+        "carmel-christian:divisions[1].departments[8].name"
       ],
       "t": "Arts Electives"
     },
@@ -23395,152 +23651,152 @@
       "text": "Art Foundations",
       "of": "cefe9968",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[0].title",
+        "carmel-christian:divisions[1].departments[8].courses[0].title",
         "southlake-christian:divisions[2].departments[10].courses[0].title"
       ],
       "t": "Art Foundations"
     },
     {
-      "text": "The entry visual-art elective.",
-      "of": "9326d53b",
+      "text": "A semester of drawing, painting, clay, printmaking and design, with an introduction to art history.",
+      "of": "e240c9a4",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[0].description"
+        "carmel-christian:divisions[1].departments[8].courses[0].description"
       ],
-      "t": "ప్రవేశ visual-art ఐచ్ఛికం."
+      "t": "డ్రాయింగ్, పెయింటింగ్, మట్టి పని, ప్రింట్‌మేకింగ్, డిజైన్‌లో ఒక సెమిస్టర్; కళా చరిత్ర పరిచయంతో."
     },
     {
       "text": "Middle School Art",
       "of": "8bb2de41",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[1].title"
+        "carmel-christian:divisions[1].departments[8].courses[1].title"
       ],
       "t": "Middle School Art"
     },
     {
-      "text": "The continuing visual-art elective.",
-      "of": "5005e69d",
+      "text": "A semester of higher-level drawing, painting, printmaking and concept art, with some art history.",
+      "of": "cd4af936",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[1].description"
+        "carmel-christian:divisions[1].departments[8].courses[1].description"
       ],
-      "t": "కొనసాగే visual-art ఐచ్ఛికం."
+      "t": "పై స్థాయి డ్రాయింగ్, పెయింటింగ్, ప్రింట్‌మేకింగ్, కాన్సెప్ట్ ఆర్ట్‌లో ఒక సెమిస్టర్; కొంత కళా చరిత్రతో."
     },
     {
       "text": "Middle School Band",
       "of": "720dc0bb",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[2].title"
+        "carmel-christian:divisions[1].departments[8].courses[2].title"
       ],
       "t": "Middle School Band"
     },
     {
-      "text": "The middle-school band. No audition; beginners are fitted for an instrument before the year.",
-      "of": "d0c2be53",
+      "text": "A year of woodwind, brass or percussion, with Christmas and spring concerts. No audition; beginners are fitted for an instrument before the year.",
+      "of": "613e7785",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[2].description"
+        "carmel-christian:divisions[1].departments[8].courses[2].description"
       ],
-      "t": "middle-school band. ఆడిషన్ లేదు; ప్రారంభకులకు సంవత్సరం మొదలయ్యే ముందే తగిన వాయిద్యాన్ని ఎంపిక చేస్తారు."
+      "t": "వుడ్‌విండ్, బ్రాస్ లేదా పెర్కషన్‌లో ఒక సంవత్సరం; క్రిస్మస్, వసంతకాల కచేరీలతో. ఆడిషన్ లేదు; ప్రారంభకులకు సంవత్సరం మొదలయ్యే ముందే తగిన వాయిద్యాన్ని ఎంపిక చేస్తారు."
     },
     {
       "text": "Ignite the Sound",
       "of": "3b674573",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[3].title"
+        "carmel-christian:divisions[1].departments[8].courses[3].title"
       ],
       "t": "Ignite the Sound"
     },
     {
-      "text": "A sixth-grade music elective. No audition.",
-      "of": "bafbef96",
+      "text": "A semester for students who play guitar, bass, piano or drums, learning to play together in worship. No audition.",
+      "of": "8d0aa105",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[3].description"
+        "carmel-christian:divisions[1].departments[8].courses[3].description"
       ],
-      "t": "ఒక గ్రేడ్-6 సంగీత ఐచ్ఛికం. ఆడిషన్ లేదు."
+      "t": "గిటార్, బాస్, పియానో లేదా డ్రమ్స్ వాయించే విద్యార్థులకు ఒక సెమిస్టర్; ఆరాధనలో కలిసి వాయించడం నేర్చుకుంటారు. ఆడిషన్ లేదు."
     },
     {
-      "text": "The middle-school praise band. Audition required.",
-      "of": "dc90abe3",
+      "text": "A year-long praise band of singers and instrumentalists who lead worship in chapel. Audition required.",
+      "of": "0ef98a5f",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[4].description"
+        "carmel-christian:divisions[1].departments[8].courses[4].description"
       ],
-      "t": "middle-school praise band. ఆడిషన్ తప్పనిసరి."
+      "t": "చాపెల్‌లో ఆరాధనను నడిపించే గాయకులు, వాయిద్యకారులతో ఏడాది పొడవునా ఉండే praise band. ఆడిషన్ తప్పనిసరి."
     },
     {
       "text": "Carmel Christian Choir",
       "of": "b73a7251",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[5].title"
+        "carmel-christian:divisions[1].departments[8].courses[5].title"
       ],
       "t": "Carmel Christian Choir"
     },
     {
-      "text": "The middle-school choir. No audition.",
-      "of": "4cbefee1",
+      "text": "A year of singing for beginners and experienced singers, with Christmas and spring concerts. No audition.",
+      "of": "0707dc58",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[5].description"
+        "carmel-christian:divisions[1].departments[8].courses[5].description"
       ],
-      "t": "middle-school choir. ఆడిషన్ లేదు."
+      "t": "ప్రారంభకులకు, అనుభవం ఉన్న గాయకులకు ఒక సంవత్సరం గానం; క్రిస్మస్, వసంతకాల కచేరీలతో. ఆడిషన్ లేదు."
     },
     {
       "text": "Beginning Theatre",
       "of": "3c8c380b",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[6].title"
+        "carmel-christian:divisions[1].departments[8].courses[6].title"
       ],
       "t": "Beginning Theatre"
     },
     {
-      "text": "The entry theatre elective. No audition.",
-      "of": "edbcacf0",
+      "text": "A semester of acting, improvisation, voice and theater history, with performances and projects. No audition.",
+      "of": "aa081fb3",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[6].description"
+        "carmel-christian:divisions[1].departments[8].courses[6].description"
       ],
-      "t": "ప్రవేశ theatre ఐచ్ఛికం. ఆడిషన్ లేదు."
+      "t": "నటన, ఇంప్రూవైజేషన్, స్వరం, నాటక చరిత్రలో ఒక సెమిస్టర్; ప్రదర్శనలు, ప్రాజెక్టులతో. ఆడిషన్ లేదు."
     },
     {
       "text": "Theatre Arts",
       "of": "08d00d7e",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[7].title"
+        "carmel-christian:divisions[1].departments[8].courses[7].title"
       ],
       "t": "Theatre Arts"
     },
     {
-      "text": "The continuing theatre elective. No audition.",
-      "of": "b428bd66",
+      "text": "A semester of acting, improvisation, stage basics and theater history for older students. No audition.",
+      "of": "5b1a6255",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[7].description"
+        "carmel-christian:divisions[1].departments[8].courses[7].description"
       ],
-      "t": "కొనసాగే theatre ఐచ్ఛికం. ఆడిషన్ లేదు."
+      "t": "పెద్ద విద్యార్థులకు నటన, ఇంప్రూవైజేషన్, వేదిక ప్రాథమికాంశాలు, నాటక చరిత్రలో ఒక సెమిస్టర్. ఆడిషన్ లేదు."
     },
     {
-      "text": "A musical-theatre elective. No audition.",
-      "of": "0c5a1605",
+      "text": "A semester of acting, singing and dance, with scenes, solos and group numbers, plus the history of musical theater from classic Broadway to today. No audition.",
+      "of": "aa89ba45",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[8].description"
+        "carmel-christian:divisions[1].departments[8].courses[8].description"
       ],
-      "t": "ఒక musical-theatre ఐచ్ఛికం. ఆడిషన్ లేదు."
+      "t": "నటన, గానం, నృత్యంలో ఒక సెమిస్టర్; సన్నివేశాలు, సోలోలు, బృంద ప్రదర్శనలు, క్లాసిక్ Broadway నుంచి నేటి వరకు సంగీత నాటక చరిత్రతో. ఆడిషన్ లేదు."
     },
     {
       "text": "Studio Theatre",
       "of": "6597bf88",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[9].title"
+        "carmel-christian:divisions[1].departments[8].courses[9].title"
       ],
       "t": "Studio Theatre"
     },
     {
-      "text": "A theatre elective. No audition.",
-      "of": "de6b7034",
+      "text": "A year-long advanced acting course that prepares students for main stage shows, competitions and festivals. No audition; work outside class is required.",
+      "of": "e986af44",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[9].description"
+        "carmel-christian:divisions[1].departments[8].courses[9].description"
       ],
-      "t": "ఒక theatre ఐచ్ఛికం. ఆడిషన్ లేదు."
+      "t": "ప్రధాన వేదిక ప్రదర్శనలు, పోటీలు, ఉత్సవాలకు విద్యార్థులను సిద్ధం చేసే, ఏడాది పొడవునా ఉండే ఉన్నత నటన కోర్సు. ఆడిషన్ లేదు; తరగతి బయట పని తప్పనిసరి."
     },
     {
       "text": "Core Content Electives",
       "of": "065bc887",
       "at": [
-        "carmel-christian:divisions[1].departments[8].name"
+        "carmel-christian:divisions[1].departments[9].name"
       ],
       "t": "Core Content Electives"
     },
@@ -23548,188 +23804,188 @@
       "text": "News and Media Production",
       "of": "4e51251a",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[0].title"
+        "carmel-christian:divisions[1].departments[9].courses[0].title"
       ],
       "t": "News and Media Production"
     },
     {
-      "text": "A semester-long news and media elective.",
-      "of": "6c241ce8",
+      "text": "A semester of filming, interviewing and editing, making weekly announcements and features for the school.",
+      "of": "1224820f",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[0].description"
+        "carmel-christian:divisions[1].departments[9].courses[0].description"
       ],
-      "t": "ఒక సెమిస్టర్-పొడవు వార్తలు మరియు మీడియా ఐచ్ఛికం."
+      "t": "చిత్రీకరణ, ఇంటర్వ్యూలు, ఎడిటింగ్‌లో ఒక సెమిస్టర్; పాఠశాల కోసం వారపు ప్రకటనలు, ఫీచర్లు తయారు చేస్తారు."
     },
     {
       "text": "Learning CAD through Tinkercad",
       "of": "2f99b427",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[1].title"
+        "carmel-christian:divisions[1].departments[9].courses[1].title"
       ],
       "t": "Learning CAD through Tinkercad"
     },
     {
-      "text": "A semester-long elective in computer-aided design.",
-      "of": "97e7d65c",
+      "text": "A semester of basic computer-aided design, from simple coins and chess pieces to 3D vehicles tested in simulations.",
+      "of": "a2c8fe6b",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[1].description"
+        "carmel-christian:divisions[1].departments[9].courses[1].description"
       ],
-      "t": "computer-aided designలో ఒక సెమిస్టర్-పొడవు ఐచ్ఛికం."
+      "t": "కంప్యూటర్ సాయంతో చేసే ప్రాథమిక డిజైన్‌లో ఒక సెమిస్టర్; సాధారణ నాణేలు, చదరంగం పావుల నుంచి సిమ్యులేషన్లలో పరీక్షించే 3D వాహనాల వరకు."
     },
     {
       "text": "STEM - Computer Science for Innovators and Thinkers",
       "of": "0886c623",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[2].title"
+        "carmel-christian:divisions[1].departments[9].courses[2].title"
       ],
       "t": "STEM - Computer Science for Innovators and Thinkers"
     },
     {
-      "text": "A semester-long computer-science elective.",
-      "of": "d10e2c0c",
+      "text": "A semester of programming for the physical world, such as coding a small device, a wearable or interactive art.",
+      "of": "f9dbb704",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[2].description"
+        "carmel-christian:divisions[1].departments[9].courses[2].description"
       ],
-      "t": "ఒక సెమిస్టర్-పొడవు computer-science ఐచ్ఛికం."
+      "t": "భౌతిక ప్రపంచం కోసం ప్రోగ్రామింగ్‌లో ఒక సెమిస్టర్; చిన్న పరికరం, ధరించగలిగే వస్తువు లేదా ఇంటరాక్టివ్ కళకు కోడ్ రాయడం వంటివి."
     },
     {
       "text": "STEM - Exploring Design Technology",
       "of": "2ea1c597",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[3].title"
+        "carmel-christian:divisions[1].departments[9].courses[3].title"
       ],
       "t": "STEM - Exploring Design Technology"
     },
     {
-      "text": "A semester-long design-technology elective.",
-      "of": "1351b4f3",
+      "text": "A semester of team engineering projects that use basic circuits, programming and 3D design.",
+      "of": "cd9cd0ac",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[3].description"
+        "carmel-christian:divisions[1].departments[9].courses[3].description"
       ],
-      "t": "ఒక సెమిస్టర్-పొడవు design-technology ఐచ్ఛికం."
+      "t": "ప్రాథమిక సర్క్యూట్లు, ప్రోగ్రామింగ్, 3D డిజైన్ ఉపయోగించే జట్టు ఇంజనీరింగ్ ప్రాజెక్టుల ఒక సెమిస్టర్."
     },
     {
       "text": "Coding",
       "of": "606d7627",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[4].title",
+        "carmel-christian:divisions[1].departments[9].courses[4].title",
         "hickory-grove-christian:divisions[0].departments[9].courses[0].title",
         "hickory-grove-christian:divisions[1].departments[7].courses[2].title"
       ],
       "t": "Coding"
     },
     {
-      "text": "A semester-long coding elective.",
-      "of": "47c201e8",
+      "text": "A semester of block-based coding, making animations, games, digital art and music.",
+      "of": "dddee166",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[4].description"
+        "carmel-christian:divisions[1].departments[9].courses[4].description"
       ],
-      "t": "ఒక సెమిస్టర్-పొడవు coding ఐచ్ఛికం."
+      "t": "బ్లాక్ ఆధారిత కోడింగ్‌లో ఒక సెమిస్టర్; యానిమేషన్లు, గేమ్‌లు, డిజిటల్ కళ, సంగీతం తయారు చేస్తారు."
     },
     {
       "text": "Christian Leadership",
       "of": "7dddde73",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[5].title",
+        "carmel-christian:divisions[1].departments[9].courses[5].title",
         "hickory-grove-christian:divisions[1].departments[8].courses[4].title"
       ],
       "t": "Christian Leadership"
     },
     {
-      "text": "A semester-long leadership elective.",
-      "of": "a3aca2f1",
+      "text": "A semester on a Christ-centered view of leadership. Students apply, with teacher recommendations.",
+      "of": "59837d29",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[5].description"
+        "carmel-christian:divisions[1].departments[9].courses[5].description"
       ],
-      "t": "ఒక సెమిస్టర్-పొడవు నాయకత్వ ఐచ్ఛికం."
+      "t": "క్రీస్తు కేంద్రిత నాయకత్వ దృక్పథంపై ఒక సెమిస్టర్. విద్యార్థులు ఉపాధ్యాయుల సిఫారసులతో దరఖాస్తు చేసుకుంటారు."
     },
     {
       "text": "Young Men - Bible Study",
       "of": "f39c60b3",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[6].title"
+        "carmel-christian:divisions[1].departments[9].courses[6].title"
       ],
       "t": "Young Men - Bible Study"
     },
     {
-      "text": "A semester-long Bible study for eighth-grade boys.",
-      "of": "5a434999",
+      "text": "A semester of weekly Scripture, discussion and prayer for eighth-grade boys, including those new to the Bible.",
+      "of": "c823396c",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[6].description"
+        "carmel-christian:divisions[1].departments[9].courses[6].description"
       ],
-      "t": "గ్రేడ్-8 బాలుర కోసం ఒక సెమిస్టర్-పొడవు Bible అధ్యయనం."
+      "t": "ఎనిమిదో తరగతి బాలుర కోసం వారానికోసారి లేఖన పఠనం, చర్చ, ప్రార్థనతో ఒక సెమిస్టర్; బైబిల్‌కు కొత్తవారికి కూడా."
     },
     {
       "text": "Young Ladies - Bible Study",
       "of": "e0fd27dd",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[7].title"
+        "carmel-christian:divisions[1].departments[9].courses[7].title"
       ],
       "t": "Young Ladies - Bible Study"
     },
     {
-      "text": "A semester-long Bible study for eighth-grade girls.",
-      "of": "b603ed51",
+      "text": "A semester of weekly Scripture, discussion and prayer for eighth-grade girls, including those new to the Bible.",
+      "of": "9eed22b6",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[7].description"
+        "carmel-christian:divisions[1].departments[9].courses[7].description"
       ],
-      "t": "గ్రేడ్-8 బాలికల కోసం ఒక సెమిస్టర్-పొడవు Bible అధ్యయనం."
+      "t": "ఎనిమిదో తరగతి బాలికల కోసం వారానికోసారి లేఖన పఠనం, చర్చ, ప్రార్థనతో ఒక సెమిస్టర్; బైబిల్‌కు కొత్తవారికి కూడా."
     },
     {
       "text": "Newspaper",
       "of": "44969328",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[8].title"
+        "carmel-christian:divisions[1].departments[9].courses[8].title"
       ],
       "t": "Newspaper"
     },
     {
-      "text": "A semester-long newspaper elective.",
-      "of": "2533be57",
+      "text": "A semester of news writing, interviewing, photography, editing and layout for the middle school paper, The Cougar Connection.",
+      "of": "60fb05ac",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[8].description"
+        "carmel-christian:divisions[1].departments[9].courses[8].description"
       ],
-      "t": "ఒక సెమిస్టర్-పొడవు వార్తాపత్రిక ఐచ్ఛికం."
+      "t": "మిడిల్ స్కూల్ వార్తాపత్రిక The Cougar Connection కోసం వార్తా రచన, ఇంటర్వ్యూలు, ఫోటోగ్రఫీ, ఎడిటింగ్, లేఅవుట్‌లో ఒక సెమిస్టర్."
     },
     {
       "text": "STEM - Science of Technology",
       "of": "98599ccc",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[9].title"
+        "carmel-christian:divisions[1].departments[9].courses[9].title"
       ],
       "t": "STEM - Science of Technology"
     },
     {
-      "text": "A semester-long STEM elective.",
-      "of": "35ba6f27",
+      "text": "A semester on how everyday technology works, with projects on materials, nanotechnology (building at a tiny scale) and sustainable energy.",
+      "of": "7e71b60c",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[9].description"
+        "carmel-christian:divisions[1].departments[9].courses[9].description"
       ],
-      "t": "ఒక సెమిస్టర్-పొడవు STEM ఐచ్ఛికం."
+      "t": "రోజువారీ సాంకేతికత ఎలా పనిచేస్తుందో ఒక సెమిస్టర్; పదార్థాలు, నానోటెక్నాలజీ (అతి సూక్ష్మ స్థాయిలో నిర్మించడం), సుస్థిర శక్తిపై ప్రాజెక్టులతో."
     },
     {
       "text": "STEM - Medical Detectives",
       "of": "d8cbb99c",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[10].title"
+        "carmel-christian:divisions[1].departments[9].courses[10].title"
       ],
       "t": "STEM - Medical Detectives"
     },
     {
-      "text": "A semester-long STEM elective in medical science.",
-      "of": "bc40254f",
+      "text": "A semester of lab work solving medical mysteries, from vital signs and the nervous system to disease outbreaks.",
+      "of": "6c327727",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[10].description"
+        "carmel-christian:divisions[1].departments[9].courses[10].description"
       ],
-      "t": "వైద్య శాస్త్రంలో ఒక సెమిస్టర్-పొడవు STEM ఐచ్ఛికం."
+      "t": "వైద్య రహస్యాలను ఛేదించే ల్యాబ్ పనితో ఒక సెమిస్టర్; శరీర కీలక సంకేతాలు, నాడీ వ్యవస్థ నుంచి వ్యాధుల వ్యాప్తి వరకు."
     },
     {
-      "text": "A supervised study period.",
-      "of": "ef14b196",
+      "text": "Time to work on homework independently and practice test-taking strategies.",
+      "of": "7e9ceaee",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[11].description"
+        "carmel-christian:divisions[1].departments[9].courses[11].description"
       ],
-      "t": "ఒక పర్యవేక్షించబడిన అధ్యయన కాలం."
+      "t": "హోంవర్క్‌ను సొంతంగా చేసుకోవడానికి, పరీక్షలు రాసే వ్యూహాలను సాధన చేయడానికి సమయం."
     },
     {
       "text": "KINDERGARTEN – GRADE 5",
@@ -25685,14 +25941,6 @@
       "t": "తొలి అమెరికన్ల నుంచి పారిశ్రామికీకరణ వరకు అమెరికా చరిత్ర, ప్రతి అక్టోబర్‌లో Washington, DC కు తరగతి యాత్రతో సహా."
     },
     {
-      "text": "6th Grade Math",
-      "of": "81633dfc",
-      "at": [
-        "hickory-grove-christian:divisions[1].departments[3].courses[0].title"
-      ],
-      "t": "6వ తరగతి గణితం"
-    },
-    {
       "text": "Reveal Math Course 1: fraction and decimal division, negative numbers, ratios and rates, expressions and equations, area, surface area and volume, and statistical reasoning.",
       "of": "72e3a827",
       "at": [
@@ -25701,28 +25949,12 @@
       "t": "Reveal Math Course 1: భిన్నాలు, దశాంశాల భాగహారం, రుణ సంఖ్యలు, నిష్పత్తులు, రేట్లు, సమాసాలు, సమీకరణాలు, వైశాల్యం, ఉపరితల వైశాల్యం, ఘనపరిమాణం, సాంఖ్యిక తార్కికం."
     },
     {
-      "text": "7th Grade Math",
-      "of": "d5191f95",
-      "at": [
-        "hickory-grove-christian:divisions[1].departments[3].courses[1].title"
-      ],
-      "t": "7వ తరగతి గణితం"
-    },
-    {
       "text": "Reveal Math Course 2: proportional relationships, rational numbers, scale drawings and geometric constructions, area, surface area and volume, and inferences from samples.",
       "of": "57becf1a",
       "at": [
         "hickory-grove-christian:divisions[1].departments[3].courses[1].description"
       ],
       "t": "Reveal Math Course 2: అనుపాత సంబంధాలు, అకరణీయ సంఖ్యలు, స్కేల్ డ్రాయింగ్‌లు, జ్యామితీయ నిర్మాణాలు, వైశాల్యం, ఉపరితల వైశాల్యం, ఘనపరిమాణం, నమూనాల నుంచి అనుమితులు."
-    },
-    {
-      "text": "8th Grade Math",
-      "of": "6c5ce476",
-      "at": [
-        "hickory-grove-christian:divisions[1].departments[3].courses[2].title"
-      ],
-      "t": "8వ తరగతి గణితం"
     },
     {
       "text": "Reveal Math Course 3: linear equations in one or two variables, functions, and the Pythagorean Theorem applied to similarity and congruence.",

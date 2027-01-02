@@ -7,7 +7,7 @@
 Every level and category of school data this app presents, derived from the code that
 defines it. This is the answer to "what do we hold on a school, and where does it live?"
 
-**14 schools × 16 research areas**, 657 ingested research documents.
+**14 schools × 16 research areas**, 659 ingested research documents.
 
 This file is **generated**. Adding a research area, a card, or a Compare row updates it
 on the next `npm run schema`; `npm run check:schema` fails the build if it has drifted,
@@ -60,7 +60,7 @@ exists yet and **the section does not render at all** for that school.
 |---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | School at a Glance | `school-at-a-glance` | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | Admissions | `admissions` | 1 | 1 | 1 | 2 | 3 | 2 | 2 | 2 | — | 1 | 4 | 3 | 1 | 2 |
-| Course Offerings | `course-offerings` | 2 | 2 | 2 | 2 | 3 | 2 | 1 | 4 | 2 | 1 | 3 | 4 | 1 | 2 |
+| Course Offerings | `course-offerings` | 2 | 4 | 2 | 2 | 3 | 2 | 1 | 4 | 2 | 1 | 3 | 4 | 1 | 2 |
 | Global Exposure | `international-travel` | 2 | — | — | 2 | 2 | 2 | — | — | 2 | — | — | 7 | — | — |
 | Learning Support & Student Services | `learning-support` | 2 | — | 2 | — | 2 | — | — | — | 2 | — | 1 | 2 | 1 | — |
 | Faith & Spiritual Life | `faith-spiritual-life` | — | 2 | 2 | 2 | — | — | — | 2 | — | — | 2 | — | 2 | 2 |
@@ -102,7 +102,7 @@ research dossier folds in behind a structured card.
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `curriculum` | Course Offerings | 14/14 | 15 |
+| `curriculum` | Course Offerings | 14/14 | 17 |
 
 ### Global Exposure `international-travel`
 

@@ -13,7 +13,6 @@
         "cannon:guideYear",
         "covenant-day:guideYear",
         "davidson-day:guideYear",
-        "carmel-christian:guideYear",
         "southlake-christian:guideYear",
         "trinity-episcopal:guideYear",
         "charlotte-prep:guideYear"
@@ -417,7 +416,7 @@
         "covenant-day:divisions[1].departments[2].courses[8].title",
         "covenant-day:divisions[2].departments[7].courses[4].title",
         "davidson-day:divisions[2].departments[7].name",
-        "carmel-christian:divisions[1].departments[6].courses[0].title",
+        "carmel-christian:divisions[1].departments[7].courses[0].title",
         "carmel-christian:divisions[2].departments[1].courses[4].title",
         "hickory-grove-christian:divisions[0].departments[10].name",
         "hickory-grove-christian:divisions[1].departments[5].courses[0].title",
@@ -621,12 +620,13 @@
         "carmel-christian:divisions[1].departments[3].courses[0].tag",
         "carmel-christian:divisions[1].departments[4].courses[0].tag",
         "carmel-christian:divisions[1].departments[5].courses[0].tag",
-        "carmel-christian:divisions[1].departments[7].courses[0].tag",
-        "carmel-christian:divisions[1].departments[7].courses[3].tag",
-        "carmel-christian:divisions[1].departments[7].courses[6].tag",
+        "carmel-christian:divisions[1].departments[6].courses[0].tag",
         "carmel-christian:divisions[1].departments[8].courses[0].tag",
-        "carmel-christian:divisions[1].departments[8].courses[1].tag",
-        "carmel-christian:divisions[1].departments[8].courses[2].tag",
+        "carmel-christian:divisions[1].departments[8].courses[3].tag",
+        "carmel-christian:divisions[1].departments[8].courses[6].tag",
+        "carmel-christian:divisions[1].departments[9].courses[0].tag",
+        "carmel-christian:divisions[1].departments[9].courses[1].tag",
+        "carmel-christian:divisions[1].departments[9].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[0].courses[0].tag",
         "hickory-grove-christian:divisions[1].departments[1].courses[0].tag",
         "hickory-grove-christian:divisions[1].departments[2].courses[0].tag",
@@ -694,12 +694,12 @@
         "covenant-day:divisions[1].departments[1].courses[8].tag",
         "davidson-day:divisions[1].departments[0].courses[5].tag",
         "carmel-christian:divisions[1].departments[0].courses[1].tag",
-        "carmel-christian:divisions[1].departments[1].courses[1].tag",
-        "carmel-christian:divisions[1].departments[2].courses[2].tag",
+        "carmel-christian:divisions[1].departments[1].courses[3].tag",
+        "carmel-christian:divisions[1].departments[2].courses[3].tag",
         "carmel-christian:divisions[1].departments[3].courses[1].tag",
         "carmel-christian:divisions[1].departments[4].courses[1].tag",
         "carmel-christian:divisions[1].departments[5].courses[1].tag",
-        "carmel-christian:divisions[1].departments[8].courses[9].tag",
+        "carmel-christian:divisions[1].departments[9].courses[9].tag",
         "hickory-grove-christian:divisions[1].departments[0].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[1].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[2].courses[1].tag",
@@ -769,13 +769,14 @@
         "covenant-day:divisions[1].departments[2].courses[8].tag",
         "davidson-day:divisions[1].departments[0].courses[7].tag",
         "carmel-christian:divisions[1].departments[0].courses[2].tag",
-        "carmel-christian:divisions[1].departments[1].courses[2].tag",
+        "carmel-christian:divisions[1].departments[1].courses[6].tag",
+        "carmel-christian:divisions[1].departments[2].courses[6].tag",
         "carmel-christian:divisions[1].departments[3].courses[2].tag",
         "carmel-christian:divisions[1].departments[4].courses[2].tag",
         "carmel-christian:divisions[1].departments[5].courses[2].tag",
-        "carmel-christian:divisions[1].departments[8].courses[6].tag",
-        "carmel-christian:divisions[1].departments[8].courses[7].tag",
-        "carmel-christian:divisions[1].departments[8].courses[10].tag",
+        "carmel-christian:divisions[1].departments[9].courses[6].tag",
+        "carmel-christian:divisions[1].departments[9].courses[7].tag",
+        "carmel-christian:divisions[1].departments[9].courses[10].tag",
         "hickory-grove-christian:divisions[1].departments[0].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[1].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[2].courses[2].tag",
@@ -970,7 +971,7 @@
         "charlotte-latin:divisions[1].departments[2].courses[1].tag",
         "cannon:divisions[1].departments[1].courses[1].tag",
         "davidson-day:divisions[1].departments[0].courses[3].tag",
-        "carmel-christian:divisions[1].departments[8].courses[5].tag"
+        "carmel-christian:divisions[1].departments[9].courses[5].tag"
       ]
     },
     {
@@ -1006,13 +1007,12 @@
         "cannon:divisions[1].departments[3].courses[2].tag",
         "davidson-day:divisions[1].departments[0].courses[6].tag",
         "davidson-day:divisions[1].departments[1].courses[1].tag",
-        "carmel-christian:divisions[1].departments[2].courses[3].tag",
-        "carmel-christian:divisions[1].departments[7].courses[1].tag",
-        "carmel-christian:divisions[1].departments[7].courses[4].tag",
-        "carmel-christian:divisions[1].departments[7].courses[7].tag",
-        "carmel-christian:divisions[1].departments[7].courses[9].tag",
-        "carmel-christian:divisions[1].departments[8].courses[3].tag",
-        "carmel-christian:divisions[1].departments[8].courses[8].tag",
+        "carmel-christian:divisions[1].departments[8].courses[1].tag",
+        "carmel-christian:divisions[1].departments[8].courses[4].tag",
+        "carmel-christian:divisions[1].departments[8].courses[7].tag",
+        "carmel-christian:divisions[1].departments[8].courses[9].tag",
+        "carmel-christian:divisions[1].departments[9].courses[3].tag",
+        "carmel-christian:divisions[1].departments[9].courses[8].tag",
         "hickory-grove-christian:divisions[1].departments[5].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[5].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[5].courses[3].tag",
@@ -1097,8 +1097,7 @@
       "t": "Math 7",
       "of": "3db1701e",
       "at": [
-        "providence-day:divisions[1].departments[1].courses[1].title",
-        "carmel-christian:divisions[1].departments[2].courses[2].title"
+        "providence-day:divisions[1].departments[1].courses[1].title"
       ]
     },
     {
@@ -1501,12 +1500,12 @@
         "covenant-day:divisions[1].departments[3].courses[4].tag",
         "covenant-day:divisions[1].departments[3].courses[5].tag",
         "covenant-day:divisions[1].departments[3].courses[6].tag",
-        "carmel-christian:divisions[1].departments[6].courses[0].tag",
-        "carmel-christian:divisions[1].departments[7].courses[2].tag",
-        "carmel-christian:divisions[1].departments[7].courses[5].tag",
-        "carmel-christian:divisions[1].departments[7].courses[8].tag",
-        "carmel-christian:divisions[1].departments[8].courses[4].tag",
-        "carmel-christian:divisions[1].departments[8].courses[11].tag",
+        "carmel-christian:divisions[1].departments[7].courses[0].tag",
+        "carmel-christian:divisions[1].departments[8].courses[2].tag",
+        "carmel-christian:divisions[1].departments[8].courses[5].tag",
+        "carmel-christian:divisions[1].departments[8].courses[8].tag",
+        "carmel-christian:divisions[1].departments[9].courses[4].tag",
+        "carmel-christian:divisions[1].departments[9].courses[11].tag",
         "hickory-grove-christian:divisions[1].departments[7].courses[0].tag",
         "southlake-christian:divisions[1].departments[0].courses[5].tag",
         "southlake-christian:divisions[1].departments[0].courses[10].tag",
@@ -4446,7 +4445,7 @@
       "of": "0a9bd0ea",
       "at": [
         "providence-day:divisions[2].departments[8].courses[7].title",
-        "carmel-christian:divisions[1].departments[7].courses[8].title",
+        "carmel-christian:divisions[1].departments[8].courses[8].title",
         "hickory-grove-christian:divisions[1].departments[6].courses[7].title"
       ]
     },
@@ -4738,10 +4737,6 @@
         "carmel-christian:divisions[0].departments[7].courses[3].tag",
         "carmel-christian:divisions[0].departments[7].courses[9].tag",
         "carmel-christian:divisions[0].departments[8].courses[8].tag",
-        "carmel-christian:divisions[1].departments[1].courses[3].tag",
-        "carmel-christian:divisions[1].departments[2].courses[1].tag",
-        "carmel-christian:divisions[1].departments[2].courses[4].tag",
-        "carmel-christian:divisions[1].departments[2].courses[5].tag",
         "hickory-grove-christian:divisions[0].departments[0].courses[1].tag",
         "hickory-grove-christian:divisions[0].departments[0].courses[3].tag",
         "hickory-grove-christian:divisions[0].departments[0].courses[5].tag",
@@ -5313,7 +5308,6 @@
       "of": "3eb171b1",
       "at": [
         "charlotte-latin:divisions[1].departments[2].courses[0].title",
-        "carmel-christian:divisions[1].departments[2].courses[0].title",
         "trinity-episcopal:divisions[1].departments[0].courses[0].title"
       ]
     },
@@ -5331,7 +5325,6 @@
         "charlotte-latin:divisions[1].departments[2].courses[1].title",
         "charlotte-country-day:divisions[1].departments[0].courses[3].title",
         "cannon:divisions[1].departments[1].courses[1].title",
-        "carmel-christian:divisions[1].departments[2].courses[3].title",
         "southlake-christian:divisions[1].departments[0].courses[7].title",
         "trinity-episcopal:divisions[1].departments[0].courses[1].title"
       ]
@@ -6037,8 +6030,7 @@
       "of": "d34cd34c",
       "at": [
         "charlotte-latin:divisions[2].departments[2].courses[1].description",
-        "covenant-day:divisions[0].departments[3].courses[10].description",
-        "carmel-christian:divisions[0].departments[4].courses[11].description"
+        "covenant-day:divisions[0].departments[3].courses[10].description"
       ]
     },
     {
@@ -6252,8 +6244,7 @@
       "of": "58226eb6",
       "at": [
         "charlotte-latin:divisions[2].departments[3].courses[13].description",
-        "covenant-day:divisions[0].departments[1].courses[12].description",
-        "carmel-christian:divisions[0].departments[2].courses[14].description"
+        "covenant-day:divisions[0].departments[1].courses[12].description"
       ]
     },
     {
@@ -6409,8 +6400,7 @@
       "of": "c092d8e4",
       "at": [
         "charlotte-latin:divisions[2].departments[4].courses[7].description",
-        "covenant-day:divisions[0].departments[2].courses[8].description",
-        "carmel-christian:divisions[0].departments[3].courses[11].description"
+        "covenant-day:divisions[0].departments[2].courses[8].description"
       ]
     },
     {
@@ -6425,8 +6415,7 @@
       "of": "380c4f3f",
       "at": [
         "charlotte-latin:divisions[2].departments[4].courses[8].description",
-        "covenant-day:divisions[0].departments[2].courses[10].description",
-        "carmel-christian:divisions[0].departments[3].courses[12].description"
+        "covenant-day:divisions[0].departments[2].courses[10].description"
       ]
     },
     {
@@ -9983,7 +9972,7 @@
       "of": "7e263085",
       "at": [
         "charlotte-catholic:divisions[0].departments[1].courses[3].title",
-        "carmel-christian:divisions[1].departments[8].courses[11].title",
+        "carmel-christian:divisions[1].departments[9].courses[11].title",
         "southlake-christian:divisions[1].departments[0].courses[15].title"
       ]
     },
@@ -12629,7 +12618,9 @@
       "t": "Honors · গ্রেড 8",
       "of": "2dcbb342",
       "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[5].tag"
+        "charlotte-country-day:divisions[1].departments[0].courses[5].tag",
+        "carmel-christian:divisions[1].departments[1].courses[7].tag",
+        "carmel-christian:divisions[1].departments[2].courses[7].tag"
       ]
     },
     {
@@ -13721,8 +13712,7 @@
       "t": "কলেজ-পর্যায়ের মানব-ভূগোল।",
       "of": "22a34bc8",
       "at": [
-        "charlotte-country-day:divisions[2].departments[3].courses[9].description",
-        "carmel-christian:divisions[0].departments[4].courses[10].description"
+        "charlotte-country-day:divisions[2].departments[3].courses[9].description"
       ]
     },
     {
@@ -16745,8 +16735,7 @@
       "t": "কলেজ-পর্যায়ের অন্তরকলন ও সমাকলন।",
       "of": "cf28429f",
       "at": [
-        "covenant-day:divisions[0].departments[1].courses[10].description",
-        "carmel-christian:divisions[0].departments[2].courses[13].description"
+        "covenant-day:divisions[0].departments[1].courses[10].description"
       ]
     },
     {
@@ -16954,8 +16943,7 @@
       "t": "কলেজ-পর্যায়ের মার্কিন ইতিহাস।",
       "of": "4eab3535",
       "at": [
-        "covenant-day:divisions[0].departments[3].courses[7].description",
-        "carmel-christian:divisions[0].departments[4].courses[8].description"
+        "covenant-day:divisions[0].departments[3].courses[7].description"
       ]
     },
     {
@@ -17053,8 +17041,7 @@
       "t": "প্রথম বর্ষের Spanish।",
       "of": "a3c9ba01",
       "at": [
-        "covenant-day:divisions[0].departments[5].courses[0].description",
-        "carmel-christian:divisions[0].departments[5].courses[0].description"
+        "covenant-day:divisions[0].departments[5].courses[0].description"
       ]
     },
     {
@@ -17243,8 +17230,7 @@
       "t": "একটি ক্রেডিট কোর্স হিসেবে concert band।",
       "of": "24e64e54",
       "at": [
-        "covenant-day:divisions[0].departments[6].courses[2].description",
-        "carmel-christian:divisions[0].departments[7].courses[6].description"
+        "covenant-day:divisions[0].departments[6].courses[2].description"
       ]
     },
     {
@@ -17378,8 +17364,7 @@
       "t": "স্কুলের yearbook তৈরি করা।",
       "of": "2c363213",
       "at": [
-        "covenant-day:divisions[0].departments[6].courses[13].description",
-        "carmel-christian:divisions[0].departments[7].courses[11].description"
+        "covenant-day:divisions[0].departments[6].courses[13].description"
       ]
     },
     {
@@ -17572,7 +17557,8 @@
       "t": "গ্রেড 6",
       "of": "496b28f2",
       "at": [
-        "covenant-day:divisions[1].departments[0].name"
+        "covenant-day:divisions[1].departments[0].name",
+        "carmel-christian:divisions[1].departments[6].name"
       ]
     },
     {
@@ -18701,8 +18687,7 @@
       "t": "Algebra I Honors",
       "of": "86ff9905",
       "at": [
-        "davidson-day:divisions[2].departments[1].courses[1].title",
-        "carmel-christian:divisions[1].departments[2].courses[5].title"
+        "davidson-day:divisions[2].departments[1].courses[1].title"
       ]
     },
     {
@@ -19548,6 +19533,13 @@
       ]
     },
     {
+      "t": "2027-28",
+      "of": "28b871c5",
+      "at": [
+        "carmel-christian:guideYear"
+      ]
+    },
+    {
       "t": "9টি বিভাগ জুড়ে 90টি কোর্স-এন্ট্রি (আলাদা 67টি শিরোনাম) — 16টি Advanced Placement কোর্সসহ — স্কুলের 2027-28 Course Description Guide থেকে।",
       "of": "21a1fa24",
       "at": [
@@ -19562,8 +19554,8 @@
       ]
     },
     {
-      "t": "বাইবেলের মূল ভিত্তি নিয়ে একটি Bible কোর্স।",
-      "of": "6fb36ce0",
+      "t": "শাস্ত্রের প্রকৃতি ও কর্তৃত্ব, একটিমাত্র কাহিনি হিসেবে বাইবেল, এবং খ্রিস্টীয় জীবনযাপনের নীতি।",
+      "of": "fea34e55",
       "at": [
         "carmel-christian:divisions[0].departments[0].courses[0].description"
       ]
@@ -19577,8 +19569,8 @@
       ]
     },
     {
-      "t": "apologetics (ধর্মবিশ্বাসের ব্যাখ্যা ও তার পক্ষে যুক্তি) নিয়ে একটি Bible কোর্স।",
-      "of": "204651c0",
+      "t": "খ্রিস্টীয় বিশ্বাস কীভাবে ব্যাখ্যা ও সমর্থন করা যায়, এবং আধুনিক সমাজে ওঠা প্রশ্নের উত্তর তা কীভাবে দেয়।",
+      "of": "2720200f",
       "at": [
         "carmel-christian:divisions[0].departments[0].courses[1].description"
       ]
@@ -19591,8 +19583,8 @@
       ]
     },
     {
-      "t": "বিশ্বদৃষ্টি নিয়ে একটি প্রাথমিক Bible কোর্স।",
-      "of": "782ddae4",
+      "t": "খ্রিস্টীয় বিশ্বদৃষ্টি এবং তার পাশে আরও পাঁচটি: ধর্মনিরপেক্ষতাবাদ, মার্ক্সবাদ, উত্তরাধুনিকতাবাদ, নতুন আধ্যাত্মিকতা ও ইসলাম।",
+      "of": "d0706e9e",
       "at": [
         "carmel-christian:divisions[0].departments[0].courses[2].description"
       ]
@@ -19605,8 +19597,8 @@
       ]
     },
     {
-      "t": "সংস্কৃতিকে বোঝা নিয়ে একটি Bible কোর্স।",
-      "of": "cd0a912f",
+      "t": "বাইবেলের শেষ কোর্স, যেখানে সমসাময়িক বিষয় ও প্রতিদিনের আলাপে খ্রিস্টীয় বিশ্বদৃষ্টি প্রয়োগ করা শেখানো হয়।",
+      "of": "7b47e971",
       "at": [
         "carmel-christian:divisions[0].departments[0].courses[3].description"
       ]
@@ -19635,8 +19627,8 @@
       ]
     },
     {
-      "t": "Genres and Themes-এর Pathways ট্র্যাক।",
-      "of": "f5bad98a",
+      "t": "Pathways স্তরে Genres and Themes, যা Standard ও Honors স্তরের পাশাপাশি পড়ানো হয়।",
+      "of": "a1f8cbf7",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[0].description"
       ]
@@ -19669,148 +19661,148 @@
       ]
     },
     {
-      "t": "Genres and Themes-এর standard ট্র্যাক।",
-      "of": "ddbbd050",
+      "t": "ছোটগল্প, উপন্যাস, কবিতা ও নাটক, সঙ্গে লেখা, উপস্থাপনা, ব্যাকরণ ও শব্দভাণ্ডার।",
+      "of": "832148b5",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[1].description"
       ]
     },
     {
-      "t": "Genres and Themes-এর honors ট্র্যাক।",
-      "of": "f4fd4a64",
+      "t": "Genres and Themes কোর্সটি আরও গভীরভাবে, বেশি স্বনির্ভর পাঠ ও আরও জটিল লেখাসহ।",
+      "of": "8ddf0625",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[2].description"
       ]
     },
     {
-      "t": "American-literature বছরের Pathways ট্র্যাক।",
-      "of": "614e41a5",
+      "t": "Pathways স্তরে American Literature, যা Standard ও Honors স্তরের পাশাপাশি পড়ানো হয়।",
+      "of": "6a4d38cb",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[3].description"
       ]
     },
     {
-      "t": "American-literature বছরের standard ট্র্যাক।",
-      "of": "8f36e75f",
+      "t": "প্রধান যুগগুলোর মার্কিন লেখকদের গদ্য ও কবিতা, প্রত্যেক লেখকের জীবন ও সময়ের প্রেক্ষাপটে পড়া হয়।",
+      "of": "ea7abdd4",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[4].description"
       ]
     },
     {
-      "t": "American-literature বছরের honors ট্র্যাক।",
-      "of": "ece21bd3",
+      "t": "American Literature কোর্সটি আরও গভীরভাবে, বেশি স্বনির্ভর পাঠ ও আরও উচ্চতর ধারণাসহ।",
+      "of": "d01cdcfc",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[5].description"
       ]
     },
     {
-      "t": "British-literature বছরের Pathways ট্র্যাক।",
-      "of": "b7d1ce3a",
+      "t": "Pathways স্তরে British Literature, যা Standard ও Honors স্তরের পাশাপাশি পড়ানো হয়।",
+      "of": "78f84a02",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[6].description"
       ]
     },
     {
-      "t": "British-literature বছরের standard ট্র্যাক।",
-      "of": "db985eb8",
+      "t": "অ্যাংলো-স্যাক্সন যুগ থেকে 20 শতকের গোড়া পর্যন্ত ব্রিটিশ সাহিত্য, প্রতিটি রচনার পেছনের ইতিহাস ও নানা ধরনের লেখাসহ।",
+      "of": "4d95b7a2",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[7].description"
       ]
     },
     {
-      "t": "British-literature বছরের honors ট্র্যাক।",
-      "of": "9626cfa4",
+      "t": "British Literature কোর্সটি আরও গভীরভাবে, বেশি স্বনির্ভর পাঠ ও আরও জটিল লেখাসহ।",
+      "of": "1271ae30",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[8].description"
       ]
     },
     {
-      "t": "world-literature বছরের Pathways ট্র্যাক।",
-      "of": "0ab0c213",
+      "t": "Pathways স্তরে World Literature, যা Standard ও Honors স্তরের পাশাপাশি পড়ানো হয়।",
+      "of": "8bc1b52f",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[9].description"
       ]
     },
     {
-      "t": "world-literature বছরের standard ট্র্যাক।",
-      "of": "80270a49",
+      "t": "বহু সংস্কৃতি ও সাহিত্যধারার প্রধান রচনা, যার কেন্দ্রে আছে নিয়মিত লেখা ও ক্লাসের আলোচনা।",
+      "of": "97312a83",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[10].description"
       ]
     },
     {
-      "t": "world-literature বছরের honors ট্র্যাক।",
-      "of": "9ea8fdfd",
+      "t": "World Literature কোর্সটি আরও গভীরভাবে, বেশি স্বনির্ভর পাঠ, জটিল লেখা ও বিমূর্ত ভাবনাসহ।",
+      "of": "de865efc",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[11].description"
       ]
     },
     {
-      "t": "College-স্তরের English ভাষা ও composition।",
-      "of": "32bc1e18",
+      "t": "লেখকেরা উদ্দেশ্য, পাঠক ও শৈলী কীভাবে কাজে লাগান, তা বহু যুগের গদ্যের মাধ্যমে পড়া হয়; প্রায়ই নির্দিষ্ট সময়ে প্রবন্ধ লিখতে হয়।",
+      "of": "dbe9b24c",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[12].description"
       ]
     },
     {
-      "t": "College-স্তরের literary analysis ও composition।",
-      "of": "411d86ce",
+      "t": "Shakespeare ও Ibsen-এর মতো লেখকদের প্রধান রচনার নিবিড় পাঠ, আলোচনা ও নির্দিষ্ট সময়ে লেখা প্রবন্ধসহ, দ্রুত গতিতে।",
+      "of": "6853bec4",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[13].description"
       ]
     },
     {
-      "t": "Math 1-এর Pathways ট্র্যাক।",
-      "of": "fd236b84",
+      "t": "Pathways স্তরে Math 1, যা Standard স্তরের পাশাপাশি পড়ানো হয়।",
+      "of": "84da1104",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[0].description"
       ]
     },
     {
-      "t": "Math 1-এর standard ট্র্যাক।",
-      "of": "64fb9d16",
+      "t": "বীজগণিত, জ্যামিতি ও ফাংশন, সঙ্গে রৈখিক, দ্বিঘাত ও সূচকীয় সম্পর্ক।",
+      "of": "36285e5b",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[1].description"
       ]
     },
     {
-      "t": "Math 2-এর Pathways ট্র্যাক।",
-      "of": "7f206693",
+      "t": "Pathways স্তরে Math 2, যা Standard ও Honors স্তরের পাশাপাশি পড়ানো হয়।",
+      "of": "3ba71cc0",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[2].description"
       ]
     },
     {
-      "t": "Math 2-এর standard ট্র্যাক।",
-      "of": "e7032581",
+      "t": "দ্বিঘাত ফাংশন ও সমীকরণ, প্রমাণসহ জ্যামিতি এবং সম্ভাবনা, Math 1-এর ওপর ভিত্তি করে।",
+      "of": "3ccad50b",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[3].description"
       ]
     },
     {
-      "t": "Math 2-এর honors ট্র্যাক।",
-      "of": "a925b02d",
+      "t": "Math 2-এর বিষয়গুলো আরও গভীরভাবে ও দ্রুত গতিতে, যেখানে শিক্ষার্থীরা নিজেরা বেশি সমস্যার সমাধান করে।",
+      "of": "a7a376c4",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[4].description"
       ]
     },
     {
-      "t": "Math 3-এর Pathways ট্র্যাক।",
-      "of": "9d1e5736",
+      "t": "Pathways স্তরে Math 3, যা Standard ও Honors স্তরের পাশাপাশি পড়ানো হয়।",
+      "of": "00ba5e33",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[5].description"
       ]
     },
     {
-      "t": "Math 3-এর standard ট্র্যাক।",
-      "of": "c500b164",
+      "t": "বহুপদী ও মূলদ রাশি, লগারিদম, ত্রিকোণমিতি, জ্যামিতি ও পরিসংখ্যান, সব একটি কোর্সে।",
+      "of": "79045a8b",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[6].description"
       ]
     },
     {
-      "t": "Math 3-এর honors ট্র্যাক।",
-      "of": "2722a4f0",
+      "t": "Math 3-এর বিষয়গুলোর ওপর দ্রুততর একটি কোর্স, সঙ্গে প্রমাণের মতো বাড়তি উচ্চতর বিষয়।",
+      "of": "207c812c",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[7].description"
       ]
@@ -19824,15 +19816,15 @@
       ]
     },
     {
-      "t": "Math 4-এর Pathways ট্র্যাক।",
-      "of": "7f1be965",
+      "t": "Pathways স্তরে Math 4, যা Standard স্তরের পাশাপাশি পড়ানো হয়।",
+      "of": "2f713903",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[8].description"
       ]
     },
     {
-      "t": "Math 4-এর standard ট্র্যাক।",
-      "of": "46f4b217",
+      "t": "উচ্চতর বীজগণিত, ফাংশন, ত্রিকোণমিতি ও পরিসংখ্যান, কলেজের প্রথম বর্ষের গণিতের প্রস্তুতির জন্য।",
+      "of": "3a6a6581",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[9].description"
       ]
@@ -19846,50 +19838,64 @@
       ]
     },
     {
-      "t": "probability ও statistics-এর standard ট্র্যাক।",
-      "of": "571bdc7e",
+      "t": "উপাত্ত খতিয়ে দেখা, সমীক্ষার পরিকল্পনা, সম্ভাবনা এবং উপাত্ত থেকে সিদ্ধান্তে পৌঁছানো।",
+      "of": "ee13ac52",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[10].description"
       ]
     },
     {
-      "t": "probability ও statistics-এর honors ট্র্যাক।",
-      "of": "e46f2e9a",
+      "t": "একই বিষয়গুলো কলেজ-পর্যায়ে, যেখানে শিক্ষার্থীরা নিজেদের একটি সমীক্ষার পরিকল্পনা করে, চালায় ও বিশ্লেষণ করে।",
+      "of": "5ab8171d",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[11].description"
       ]
     },
     {
-      "t": "College-স্তরের precalculus।",
-      "of": "2444457a",
+      "t": "ক্যালকুলাসের প্রস্তুতির জন্য ফাংশন ও গাণিতিক মডেল, যার মধ্যে আছে ত্রিকোণমিতি, লগারিদম, ভেক্টর, ম্যাট্রিক্স ও সীমা।",
+      "of": "e28ced27",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[12].description"
       ]
     },
     {
-      "t": "biology-র standard ট্র্যাক।",
-      "of": "23f4c74e",
+      "t": "সীমা, অন্তরজ ও নির্দিষ্ট সমাকলন, যেখানে সমস্যার সমাধান হয় লেখচিত্র, সংখ্যা, সমীকরণ ও কথায়।",
+      "of": "6c266b2e",
+      "at": [
+        "carmel-christian:divisions[0].departments[2].courses[13].description"
+      ]
+    },
+    {
+      "t": "কলেজের এক সেমিস্টারের সমান পরিসংখ্যান: উপাত্ত খতিয়ে দেখা, নমুনা সংগ্রহ, পরীক্ষা ও সিদ্ধান্তে পৌঁছানো।",
+      "of": "4a32c9d9",
+      "at": [
+        "carmel-christian:divisions[0].departments[2].courses[14].description"
+      ]
+    },
+    {
+      "t": "কোষ, জিনতত্ত্ব, বাস্তুবিদ্যা, উদ্ভিদ ও প্রাণী নিয়ে একটি ল্যাব কোর্স।",
+      "of": "2090a7b8",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[0].description"
       ]
     },
     {
-      "t": "biology-র honors ট্র্যাক।",
-      "of": "311cdec2",
+      "t": "Biology-র বিষয়গুলো আরও গভীরভাবে, যেখানে শিক্ষার্থীরা সাম্প্রতিক গবেষণা খুঁজে বের করে, বিশ্লেষণ করে ও উপস্থাপন করে।",
+      "of": "d322f282",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[1].description"
       ]
     },
     {
-      "t": "chemistry-র standard ট্র্যাক।",
-      "of": "33a38cd9",
+      "t": "পদার্থ কী দিয়ে তৈরি ও কেমন আচরণ করে, অতিপারমাণবিক কণা থেকে বন্ধন ও বিক্রিয়া পর্যন্ত, সঙ্গে ল্যাবের দক্ষতা।",
+      "of": "d0afd042",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[2].description"
       ]
     },
     {
-      "t": "chemistry-র honors ট্র্যাক।",
-      "of": "b1f1c215",
+      "t": "Chemistry-র বিষয়গুলো আরও গভীরভাবে, শিক্ষাবর্ষের প্রতি কোয়ার্টারে একটি প্রকল্পসহ।",
+      "of": "dd363f34",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[3].description"
       ]
@@ -19903,8 +19909,8 @@
       ]
     },
     {
-      "t": "Forensic science। এক বছর পরপর অফার করা হয়।",
-      "of": "015df395",
+      "t": "ল্যাব ও কেস স্টাডির মাধ্যমে দেখা, বিজ্ঞান কীভাবে অপরাধের সমাধানে সাহায্য করে। এক বছর পরপর পড়ানো হয়, Biology ও Chemistry-র পরে।",
+      "of": "06c2a7ad",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[4].description"
       ]
@@ -19918,22 +19924,22 @@
       ]
     },
     {
-      "t": "anatomy ও physiology-র standard ট্র্যাক।",
-      "of": "0f1130a2",
+      "t": "শরীরের তন্ত্রগুলো ও সেগুলো কীভাবে একসঙ্গে কাজ করে, পরীক্ষা ও ব্যবচ্ছেদসহ; Biology ও Chemistry-র পরে নেওয়া হয়।",
+      "of": "a3b23267",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[5].description"
       ]
     },
     {
-      "t": "anatomy ও physiology-র honors ট্র্যাক।",
-      "of": "031449ae",
+      "t": "শরীরের তন্ত্রগুলো আরও গভীর স্তরে, বেশি ল্যাব, ব্যবচ্ছেদ ও শিক্ষার্থীদের উপস্থাপনাসহ; Biology ও Chemistry-র পরে নেওয়া হয়।",
+      "of": "71d2f0b1",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[6].description"
       ]
     },
     {
-      "t": "Conceptual physics।",
-      "of": "f023bd0c",
+      "t": "গতি, বল, শক্তি, তরঙ্গ ও বিদ্যুতের পেছনের ধারণা, যা ভারী গণিতের বদলে হাতে-কলমে কাজের মাধ্যমে শেখানো হয়।",
+      "of": "d3756029",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[7].description"
       ]
@@ -19946,15 +19952,15 @@
       ]
     },
     {
-      "t": "Honors physics।",
-      "of": "527e1981",
+      "t": "গতি, বল ও শক্তি, সমীকরণ ও ল্যাবের পরীক্ষাসহ; কলেজের প্রকৌশল ও বিজ্ঞানের জন্য শিক্ষার্থীদের প্রস্তুত করে।",
+      "of": "2c1611a9",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[8].description"
       ]
     },
     {
-      "t": "প্রারম্ভিক engineering। এক বছর পরপর অফার করা হয়।",
-      "of": "ade449bf",
+      "t": "নকশার প্রক্রিয়া, দলগত কাজ ও 3D মডেলিং, যার শেষে 3D-প্রিন্ট করা প্রোটোটাইপ তৈরি হয়। এক বছর পরপর পড়ানো হয়।",
+      "of": "64f3d568",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[9].description"
       ]
@@ -19967,22 +19973,36 @@
       ]
     },
     {
-      "t": "দ্বিতীয়-স্তরের honors engineering কোর্স।",
-      "of": "03e9ee7a",
+      "t": "ক্রেন ও টানা-সেতুর মতো যান্ত্রিক, বৈদ্যুতিক ও স্থাপত্য প্রকল্প, যা 3D প্রিন্টার ও লেজার কাটার দিয়ে বানানো হয়।",
+      "of": "4b0b8c9e",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[10].description"
       ]
     },
     {
-      "t": "world history-র standard ট্র্যাক।",
-      "of": "2215bcd7",
+      "t": "অনেকখানি স্বনির্ভর কাজসহ কলেজ-পর্যায়ের জীববিজ্ঞান, যার মধ্যে আছে বিবর্তন, শক্তির স্থানান্তর এবং জীবের গঠন ও নিয়ন্ত্রণ।",
+      "of": "b8fcb532",
+      "at": [
+        "carmel-christian:divisions[0].departments[3].courses[11].description"
+      ]
+    },
+    {
+      "t": "প্রাকৃতিক জগৎ কীভাবে পরস্পর যুক্ত, এবং পরিবেশগত সমস্যার কারণ, ঝুঁকি ও সম্ভাব্য সমাধান।",
+      "of": "6a794efe",
+      "at": [
+        "carmel-christian:divisions[0].departments[3].courses[12].description"
+      ]
+    },
+    {
+      "t": "যেসব ঘটনা, ভাবনা ও আন্দোলন অতীত ও বর্তমান সভ্যতাকে গড়ে তুলেছে, এবং আজকের বিশ্বের সমস্যার সঙ্গে সেগুলোর যোগসূত্র।",
+      "of": "aa28b2cb",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[0].description"
       ]
     },
     {
-      "t": "world history-র honors ট্র্যাক।",
-      "of": "2dcecd2b",
+      "t": "World History-র বিষয়গুলো আরও গভীরভাবে, প্রাথমিক উৎস ও যুক্তিমূলক লেখাসহ।",
+      "of": "ed082f0b",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[1].description"
       ]
@@ -19996,15 +20016,15 @@
       ]
     },
     {
-      "t": "US government ও economics-এর standard ট্র্যাক।",
-      "of": "609d36bf",
+      "t": "এক সেমিস্টার ফেডারেল, অঙ্গরাজ্য ও স্থানীয় সরকার কীভাবে কাজ করে তা নিয়ে, আর এক সেমিস্টার ব্যক্তিগত, জাতীয় ও বিশ্ব অর্থনীতি নিয়ে।",
+      "of": "a6c27770",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[2].description"
       ]
     },
     {
-      "t": "US government ও economics-এর honors ট্র্যাক।",
-      "of": "5591d84b",
+      "t": "সরকার ও অর্থনীতির বিষয়গুলো আরও গভীরভাবে, বেশি বিশ্লেষণ ও দলগত কাজসহ।",
+      "of": "4f3a6a0f",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[3].description"
       ]
@@ -20019,22 +20039,22 @@
       ]
     },
     {
-      "t": "US history-র standard ট্র্যাক।",
-      "of": "e59f7649",
+      "t": "ঔপনিবেশিক যুগ থেকে আজ পর্যন্ত মার্কিন ইতিহাসের সামগ্রিক পরিচয়, পাঠ্যবই, প্রাথমিক উৎস ও সাম্প্রতিক ঘটনার সাহায্যে।",
+      "of": "7b9fab1a",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[4].description"
       ]
     },
     {
-      "t": "US history-র honors ট্র্যাক।",
-      "of": "9826041d",
+      "t": "US History-র বিষয়গুলো, বেশি পাঠ ও আরও গভীর বিশ্লেষণসহ।",
+      "of": "16022a79",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[5].description"
       ]
     },
     {
-      "t": "College-স্তরের modern world history।",
-      "of": "bace66a6",
+      "t": "আনুমানিক 1200 সাল থেকে আজ পর্যন্ত বিশ্বের ঘটনা ও ধারা, মূল দলিল ও ঐতিহাসিক যুক্তির মাধ্যমে পড়া হয়।",
+      "of": "1a1cf370",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[6].description"
       ]
@@ -20047,8 +20067,8 @@
       ]
     },
     {
-      "t": "College-স্তরের US government ও politics।",
-      "of": "84f086dc",
+      "t": "মার্কিন সরকার নিয়ে কলেজের একটি প্রারম্ভিক কোর্স, যেখানে দলিল, উপাত্ত ও রাজনৈতিক যুক্তি যাচাই করা হয়।",
+      "of": "ece723de",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[7].description"
       ]
@@ -20062,6 +20082,13 @@
       ]
     },
     {
+      "t": "মার্কিন ইতিহাস নিয়ে কলেজের একটি প্রারম্ভিক কোর্স, যার মূল বিষয় কারণ, ফলাফল ও প্রমাণ যাচাই।",
+      "of": "95f47235",
+      "at": [
+        "carmel-christian:divisions[0].departments[4].courses[8].description"
+      ]
+    },
+    {
       "t": "Cultural Geography",
       "of": "6a5fa1f5",
       "at": [
@@ -20069,43 +20096,64 @@
       ]
     },
     {
-      "t": "একটি cultural geography elective।",
-      "of": "47aa782f",
+      "t": "সংস্কৃতি কীভাবে বেড়ে ওঠে ও বদলায়, এবং মানুষ ও তাদের বাসস্থান কীভাবে একে অপরকে গড়ে তোলে।",
+      "of": "1676c7e6",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[9].description"
       ]
     },
     {
-      "t": "একটি personal-finance কোর্স।",
-      "of": "f41cf752",
+      "t": "সংস্কৃতি, কৃষি, রাজনীতি ও অর্থনীতির মধ্য দিয়ে মানুষ কীভাবে পৃথিবী ও একে অপরের সঙ্গে সম্পর্কিত হয়।",
+      "of": "996afbb7",
+      "at": [
+        "carmel-christian:divisions[0].departments[4].courses[10].description"
+      ]
+    },
+    {
+      "t": "আচরণ ও মানসিক প্রক্রিয়ার অধ্যয়ন, যার মধ্যে আছে শেখা, বিকাশ, মানসিক ব্যাধি ও সামাজিক মনোবিজ্ঞান।",
+      "of": "c20718fb",
+      "at": [
+        "carmel-christian:divisions[0].departments[4].courses[11].description"
+      ]
+    },
+    {
+      "t": "বাজেট, সঞ্চয়, ক্রেডিট, শিক্ষাঋণ, বিনিয়োগ, কর, বিমা ও প্রতারণা এড়ানো।",
+      "of": "a1a7d7ab",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[12].description"
       ]
     },
     {
-      "t": "personal finance-এর honors ট্র্যাক।",
-      "of": "3caf8ce3",
+      "t": "Personal Finance-এর বিষয়গুলো, কেস স্টাডি ও স্বনির্ভর গবেষণাসহ, এবং প্রতিটি সিদ্ধান্তে কী পাওয়া যায় আর কী ছাড়তে হয় তা আরও খুঁটিয়ে দেখা।",
+      "of": "1cbb22e3",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[13].description"
       ]
     },
     {
-      "t": "দ্বিতীয়-বছরের Spanish-এর standard ট্র্যাক।",
-      "of": "8d578eb5",
+      "t": "প্রাথমিক ব্যাকরণ, প্রচলিত শব্দ ও সহজ কথোপকথন, সঙ্গে স্প্যানিশভাষী দেশগুলোর সংস্কৃতি ও ভূগোল।",
+      "of": "81549f89",
+      "at": [
+        "carmel-christian:divisions[0].departments[5].courses[0].description"
+      ]
+    },
+    {
+      "t": "শোনা, বলা, পড়া ও লেখা, অতীতের কথা বলাসহ; বেশির ভাগ স্প্যানিশেই পড়ানো হয়।",
+      "of": "48a93806",
       "at": [
         "carmel-christian:divisions[0].departments[5].courses[1].description"
       ]
     },
     {
-      "t": "দ্বিতীয়-বছরের Spanish-এর honors ট্র্যাক।",
-      "of": "2d17b2b1",
+      "t": "Spanish II-এর বিষয়গুলো আরও উঁচু স্তরে, প্রায় পুরোটাই স্প্যানিশে পড়ানো হয়।",
+      "of": "a4c9b641",
       "at": [
         "carmel-christian:divisions[0].departments[5].courses[2].description"
       ]
     },
     {
-      "t": "তৃতীয়-বছরের Spanish-এর honors ট্র্যাক।",
-      "of": "79c652fe",
+      "t": "মতামত, ইচ্ছা ও ভবিষ্যৎ পরিকল্পনা জানানো, এমন ক্লাসে যা প্রায় পুরোটাই স্প্যানিশে পড়ানো হয়।",
+      "of": "dead2e0d",
       "at": [
         "carmel-christian:divisions[0].departments[5].courses[3].description"
       ]
@@ -20118,8 +20166,8 @@
       ]
     },
     {
-      "t": "কলেজ-পর্যায়ের Spanish।",
-      "of": "bc7b6a51",
+      "t": "স্প্যানিশ ভাষা ও সংস্কৃতি, বাস্তব জীবনের পরিস্থিতিতে কথোপকথন, পড়া, শোনা ও উপস্থাপনাসহ।",
+      "of": "9b8564b3",
       "at": [
         "carmel-christian:divisions[0].departments[5].courses[4].description"
       ]
@@ -20132,8 +20180,8 @@
       ]
     },
     {
-      "t": "একটি online world-language বিকল্প।",
-      "of": "de88952b",
+      "t": "স্প্যানিশ ছাড়া অন্য ভাষার একটি ভার্চুয়াল কর্মসূচি, যার জন্য ফি লাগে; এর মধ্যে আছে ফরাসি, জার্মান, লাতিন, মান্দারিন ও আমেরিকান সাইন ল্যাঙ্গুয়েজ।",
+      "of": "c197459b",
       "at": [
         "carmel-christian:divisions[0].departments[5].courses[5].description"
       ]
@@ -20153,8 +20201,8 @@
       ]
     },
     {
-      "t": "স্বাস্থ্য ও শারীরিক শিক্ষার একটি কোর্স।",
-      "of": "f60cf45b",
+      "t": "পুষ্টি, মানসিক ও আবেগগত স্বাস্থ্য ও স্বাস্থ্যকর সিদ্ধান্ত, সঙ্গে ফিটনেস প্রশিক্ষণ, ক্রীড়া ও খেলাধুলা।",
+      "of": "dcc57488",
       "at": [
         "carmel-christian:divisions[0].departments[6].courses[0].description"
       ]
@@ -20167,8 +20215,8 @@
       ]
     },
     {
-      "t": "পুরুষ শিক্ষার্থীদের জন্য দলগত খেলা ও ভারোত্তোলন প্রশিক্ষণ।",
-      "of": "1fa31af6",
+      "t": "দলগত খেলা, সঙ্গে ফ্রি ওয়েট ও ওয়েট মেশিন, নিরাপত্তা ও সঠিক ভঙ্গির ওপর জোর দিয়ে।",
+      "of": "118e0672",
       "at": [
         "carmel-christian:divisions[0].departments[6].courses[1].description"
       ]
@@ -20181,22 +20229,22 @@
       ]
     },
     {
-      "t": "নারী শিক্ষার্থীদের জন্য দলগত খেলা ও athletic conditioning।",
-      "of": "506fcde8",
+      "t": "দলগত খেলা, সঙ্গে অ্যারোবিক, শক্তি ও সহনশীলতার প্রশিক্ষণ।",
+      "of": "4df80025",
       "at": [
         "carmel-christian:divisions[0].departments[6].courses[2].description"
       ]
     },
     {
-      "t": "প্রবেশ-স্তরের studio-art কোর্স।",
-      "of": "6c29989b",
+      "t": "নানা উপকরণে ছবি আঁকা ও কম্পোজিশন, পেনসিল ও প্যাস্টেল থেকে রং, প্রিন্টমেকিং ও ডিজিটাল আর্ট পর্যন্ত।",
+      "of": "bf08369d",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[0].description"
       ]
     },
     {
-      "t": "দ্বিতীয়-স্তরের studio-art কোর্স।",
-      "of": "9252bbb2",
+      "t": "আরও উপকরণ ও কৌশল, প্রতি সপ্তাহের স্কেচবুক, শিল্পীর বক্তব্য ও ক্লাসে সমালোচনাসহ; Art I-এর পরে, পোর্টফোলিও অনুমোদন সাপেক্ষে নেওয়া হয়।",
+      "of": "f77a5d8f",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[1].description"
       ]
@@ -20209,15 +20257,15 @@
       ]
     },
     {
-      "t": "তৃতীয়-স্তরের honors studio art।",
-      "of": "6de2b031",
+      "t": "উচ্চতর অঙ্কন ও আর্ট জার্নালের কাজ, শিল্প প্রতিযোগিতা ও একটি প্রদর্শনীর পরিকল্পনা; Art II-এর পরে নেওয়া হয়।",
+      "of": "fa4fe771",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[2].description"
       ]
     },
     {
-      "t": "চতুর্থ-স্তরের honors studio art।",
-      "of": "08bfe334",
+      "t": "প্রত্যেক শিক্ষার্থীর নিজের আগ্রহ অনুযায়ী উচ্চতর কাজ, কলেজের শিল্পকলা কর্মসূচির জন্য পোর্টফোলিও তৈরি করতে করতে।",
+      "of": "8658b461",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[3].description"
       ]
@@ -20230,8 +20278,8 @@
       ]
     },
     {
-      "t": "সৃজনশীল শিল্পকলার একটি কোর্স।",
-      "of": "a176c5a3",
+      "t": "সংগীত, শিল্পকলা, নাটক, নৃত্য, চলচ্চিত্র ও আরাধনার অভিজ্ঞতা, আর ক্লাসের বাইরেও সেগুলো উপভোগ করার মতো পটভূমি।",
+      "of": "e633d5bb",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[4].description"
       ]
@@ -20244,10 +20292,17 @@
       ]
     },
     {
-      "t": "AP 2-D art ও design portfolio।",
-      "of": "220f1f56",
+      "t": "College Board-এর একটি পোর্টফোলিও, যাতে থাকে 15টি ডিজিটাল ছবি ও 5টি সম্পূর্ণ শিল্পকর্ম; এটি চূড়ান্ত পরীক্ষা হিসেবে জমা দেওয়া হয়।",
+      "of": "588f3f57",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[5].description"
+      ]
+    },
+    {
+      "t": "বাদ্যযন্ত্রের দক্ষতা গড়ে তোলা ও দল হিসেবে পরিবেশন; মহড়া ও পরিবেশনায় উপস্থিতি বাধ্যতামূলক।",
+      "of": "85221725",
+      "at": [
+        "carmel-christian:divisions[0].departments[7].courses[6].description"
       ]
     },
     {
@@ -20255,12 +20310,12 @@
       "of": "fdcc7b94",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[7].title",
-        "carmel-christian:divisions[1].departments[7].courses[4].title"
+        "carmel-christian:divisions[1].departments[8].courses[4].title"
       ]
     },
     {
-      "t": "একটি ক্রেডিট কোর্স হিসেবে স্কুলের praise band।",
-      "of": "9fa6c3d6",
+      "t": "গায়ক ও বাদ্যযন্ত্রীরা, যারা সহপাঠীদের জন্য আরাধনা পরিচালনা করে। অডিশন লাগে।",
+      "of": "1d9d43df",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[7].description"
       ]
@@ -20273,8 +20328,8 @@
       ]
     },
     {
-      "t": "একটি theatre কোর্স।",
-      "of": "1228458a",
+      "t": "নাটকের ইতিহাস, অভিনয়, নাট্যরচনা, নকশা ও প্রযোজনা।",
+      "of": "7558053c",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[8].description"
       ]
@@ -20287,8 +20342,8 @@
       ]
     },
     {
-      "t": "honors acting কোর্স।",
-      "of": "13d7db36",
+      "t": "কলেজের কর্মসূচির জন্য প্রস্তুত হচ্ছে এমন শিক্ষার্থীদের উচ্চতর অভিনয়, মূল মঞ্চের নাটক, প্রতিযোগিতা ও উৎসবসহ। অডিশন লাগে।",
+      "of": "47e7a8b2",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[9].description"
       ]
@@ -20301,10 +20356,17 @@
       ]
     },
     {
-      "t": "প্রথম-স্তরের digital photography।",
-      "of": "c3c9686d",
+      "t": "DSLR ক্যামেরা চালানো শেখা ও পোর্টফোলিও তৈরি। শিক্ষার্থীদের একটি Canon DSLR বা মিররলেস ক্যামেরা ব্যবহারের সুযোগ থাকতে হবে।",
+      "of": "573a1338",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[10].description"
+      ]
+    },
+    {
+      "t": "তিনটি বিভাগকে নিয়ে তৈরি ইয়ারবুকের জন্য লেখা, আলোকচিত্র-সাংবাদিকতা ও পাতার নকশা। আবেদন করতে হয়।",
+      "of": "73d2125c",
+      "at": [
+        "carmel-christian:divisions[0].departments[7].courses[11].description"
       ]
     },
     {
@@ -20315,8 +20377,8 @@
       ]
     },
     {
-      "t": "AP Seminar কোর্স।",
-      "of": "8a87ceaf",
+      "t": "বাস্তব জগতের বিষয় নানা দৃষ্টিকোণ থেকে খতিয়ে দেখা, গবেষণা, প্রবন্ধ ও উপস্থাপনাসহ; AP Capstone-এর প্রথম কোর্স।",
+      "of": "c8c7848e",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[0].description"
       ]
@@ -20329,8 +20391,8 @@
       ]
     },
     {
-      "t": "AP Research কোর্স।",
-      "of": "88121e4b",
+      "t": "শিক্ষার্থীর নিজের বেছে নেওয়া বিষয়ে এক বছরের গবেষণা, যার শেষে থাকে 4,000–5,000 শব্দের একটি গবেষণাপত্র ও মৌখিক ডিফেন্স।",
+      "of": "d5602397",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[1].description"
       ]
@@ -20351,8 +20413,8 @@
       ]
     },
     {
-      "t": "entrepreneurship ও marketing-এ একটি business elective।",
-      "of": "28fac35a",
+      "t": "একটি ভাবনাকে ব্যবসায় রূপ দেওয়া, ব্র্যান্ডিং ও বিপণন থেকে অর্থায়ন পর্যন্ত, যার শেষে থাকে একটি পিচ প্রতিযোগিতা।",
+      "of": "8b9c3213",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[2].description"
       ]
@@ -20365,8 +20427,8 @@
       ]
     },
     {
-      "t": "একটি honors business capstone কোর্স।",
-      "of": "e0d02c55",
+      "t": "বিনিয়োগ নিয়ে গবেষণা ও পোর্টফোলিও ব্যবস্থাপনা, যেখানে শিক্ষার্থীরা Cougar Investment Fund-এর ব্যবস্থাপকের ভূমিকায় থাকে।",
+      "of": "08f01626",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[3].description"
       ]
@@ -20379,8 +20441,8 @@
       ]
     },
     {
-      "t": "শিক্ষাক্ষেত্রে একটি ইন্টার্নশিপ।",
-      "of": "1dbb863d",
+      "t": "যেসব শিক্ষার্থী শিক্ষক হতে চায় তাদের জন্য: ক্লাসে স্কুলের একজন শিক্ষককে সাহায্য করা ও ছোট দলের সঙ্গে কাজ করা। আবেদন করতে হয়।",
+      "of": "a69e050c",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[4].description"
       ]
@@ -20393,8 +20455,8 @@
       ]
     },
     {
-      "t": "একটি public-speaking ও debate elective।",
-      "of": "afc0683b",
+      "t": "নানা ধরনের বক্তৃতা, সাক্ষাৎকার ও গবেষণাভিত্তিক বিতর্কের অনুশীলন।",
+      "of": "35d7d332",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[5].description"
       ]
@@ -20407,8 +20469,8 @@
       ]
     },
     {
-      "t": "কম্পিউটার বিজ্ঞান ও কৃত্রিম বুদ্ধিমত্তা নিয়ে একটি ঐচ্ছিক কোর্স।",
-      "of": "773ea2a9",
+      "t": "প্রোগ্রামিং, উপাত্ত, ইন্টারনেট, সাইবার নিরাপত্তা ও কৃত্রিম বুদ্ধিমত্তা কীভাবে কাজ করে তার প্রাথমিক পরিচয়।",
+      "of": "080008eb",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[6].description"
       ]
@@ -20421,8 +20483,8 @@
       ]
     },
     {
-      "t": "বিশ্ব মিশনের ইতিহাস, সংস্কৃতি ও ভবিষ্যৎ প্রভাব নিয়ে একটি ঐচ্ছিক কোর্স।",
-      "of": "992c77df",
+      "t": "বিশ্বজুড়ে খ্রিস্টীয় মিশনের ইতিহাস ও কার্যক্রম, বর্তমানে কর্মরত মিশনারিদের বক্তব্যসহ।",
+      "of": "55b9388f",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[7].description"
       ]
@@ -20435,15 +20497,15 @@
       ]
     },
     {
-      "t": "খ্রিস্টীয় চিন্তাধারা নিয়ে একটি honors কোর্স।",
-      "of": "61966cc9",
+      "t": "শাস্ত্র এবং খ্রিস্টীয় বিশ্বাস ও জীবনের প্রশ্ন নিয়ে অধ্যয়নের উপায় ও বিষয়। এটি একটি ঐচ্ছিক কোর্স, যা মূল বাইবেল ক্লাসের চেয়ে আরও এগিয়ে যায়, কিন্তু তার বিকল্প নয়।",
+      "of": "31dd7769",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[8].description"
       ]
     },
     {
-      "t": "একটি পূর্ণ academic core এবং একটি বিস্তৃত elective স্লেট। core অংশটি 2024-25 Middle School Curriculum Guide অনুসরণ করে। elective-গুলো অনুসরণ করে স্কুলের 2026–27 Middle School Electives পাতা।",
-      "of": "ca52368a",
+      "t": "2026–27 Middle School গাইড থেকে 54টি ক্লাস ও ঐচ্ছিক কোর্স। গণিত এবং ভাষা ও সাহিত্য, দুটিই তিনটি স্তরে পড়ানো হয়: গ্রেড-স্তর, Honors ও Advanced Studies।",
+      "of": "49979b4b",
       "at": [
         "carmel-christian:divisions[1].teaser"
       ]
@@ -20456,8 +20518,8 @@
       ]
     },
     {
-      "t": "গ্রেড-6 Bible কোর্স।",
-      "of": "847f6f4b",
+      "t": "ঈশ্বরের বৃহত্তর কাহিনি, গ্রেড 5 যেখানে শেষ হয় সেখান থেকে শুরু, এবং বাইবেলের সত্য ও খ্রিস্টের মতো চরিত্র প্রতিদিনের জীবনে কীভাবে প্রয়োগ করা যায়।",
+      "of": "b6ab09f1",
       "at": [
         "carmel-christian:divisions[1].departments[0].courses[0].description"
       ]
@@ -20470,8 +20532,8 @@
       ]
     },
     {
-      "t": "গ্রেড-7 Bible কোর্স।",
-      "of": "4ad5b87c",
+      "t": "খ্রিস্টের জীবন, যার মধ্যে আছে পুরাতন নিয়মের ভবিষ্যদ্বাণীগুলো কীভাবে যিশুর সঙ্গে যুক্ত।",
+      "of": "a3f2bbee",
       "at": [
         "carmel-christian:divisions[1].departments[0].courses[1].description"
       ]
@@ -20484,152 +20546,299 @@
       ]
     },
     {
-      "t": "গ্রেড-8 Bible কোর্স।",
-      "of": "11e3db79",
+      "t": "বাইবেলের জ্ঞানকে প্রতিদিনের জীবনের সঙ্গে যুক্ত করা, এবং বিশ্বদৃষ্টি, নীতিশাস্ত্র, ইতিহাস ও ধর্মতত্ত্বের আলোয় সমসাময়িক বিষয় দেখা।",
+      "of": "0660a9fc",
       "at": [
         "carmel-christian:divisions[1].departments[0].courses[2].description"
       ]
     },
     {
-      "t": "Language Arts 6",
-      "of": "b59687b1",
+      "t": "6th Grade ELA",
+      "of": "87ce671a",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[0].title"
       ]
     },
     {
-      "t": "গ্রেড-6 language-arts কোর্স।",
-      "of": "cd1cfee2",
+      "t": "কথাসাহিত্য, নন-ফিকশন ও কবিতা, সঙ্গে ক্লাসে আলোচনা, লেখা, ব্যাকরণ ও শব্দভাণ্ডার।",
+      "of": "ae77a256",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[0].description"
       ]
     },
     {
-      "t": "Language Arts 7",
-      "of": "b496861e",
+      "t": "Honors 6th Grade ELA",
+      "of": "3634c629",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[1].title"
       ]
     },
     {
-      "t": "গ্রেড-7 language-arts কোর্স।",
-      "of": "f1b2815d",
+      "t": "Honors · গ্রেড 6",
+      "of": "2fcbb668",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[1].tag",
+        "carmel-christian:divisions[1].departments[2].courses[1].tag"
+      ]
+    },
+    {
+      "t": "গ্রেড 6-এর পড়াই দ্রুত গতিতে, আরও গভীর বিশ্লেষণ, বাড়তি পাঠ্য ও বেশি স্বনির্ভর কাজসহ।",
+      "of": "e7e10d36",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[1].description"
       ]
     },
     {
-      "t": "Language Arts 8",
-      "of": "af967e3f",
+      "t": "Advanced Studies 6th Grade ELA",
+      "of": "28eee40b",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[2].title"
       ]
     },
     {
-      "t": "গ্রেড-8 language-arts কোর্স।",
-      "of": "5af0608c",
+      "t": "Advanced · গ্রেড 6",
+      "of": "04fa470d",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[2].tag",
+        "carmel-christian:divisions[1].departments[2].courses[2].tag"
+      ]
+    },
+    {
+      "t": "অত্যন্ত উচ্চ শিক্ষাগত সক্ষমতার, স্কুলের বাছাই করা শিক্ষার্থীদের জন্য দ্রুততর ও সমৃদ্ধ একটি কোর্স, যাতে আছে নানা ধরনের পাঠ্য, লেখা ও ব্যাকরণ।",
+      "of": "b4c42b30",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[2].description"
       ]
     },
     {
-      "t": "Honors Level Courses",
-      "of": "b22b0dc8",
+      "t": "7th Grade ELA",
+      "of": "60bfea41",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[3].title"
       ]
     },
     {
-      "t": "Honors-track language arts, গ্রেড 6–8-এ অফার করা।",
-      "of": "f84a371d",
+      "t": "কথাসাহিত্য, নন-ফিকশন ও কবিতা, আরও বেশি সাহিত্য বিশ্লেষণসহ, সঙ্গে বলা, লেখা, ব্যাকরণ ও শব্দভাণ্ডার।",
+      "of": "dee7761d",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[3].description"
       ]
     },
     {
-      "t": "Advanced Seminar Courses",
-      "of": "466bda26",
+      "t": "Honors 7th Grade ELA",
+      "of": "a97d39e2",
       "at": [
-        "carmel-christian:divisions[1].departments[1].courses[4].title",
-        "carmel-christian:divisions[1].departments[2].courses[6].title"
+        "carmel-christian:divisions[1].departments[1].courses[4].title"
       ]
     },
     {
-      "t": "CCS Pathways",
-      "of": "ef5834d7",
+      "t": "Honors · গ্রেড 7",
+      "of": "30cbb7fb",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[4].tag",
-        "carmel-christian:divisions[1].departments[2].courses[6].tag"
+        "carmel-christian:divisions[1].departments[2].courses[4].tag"
       ]
     },
     {
-      "t": "CCS Pathways-এর মাধ্যমে advanced-seminar language arts, গ্রেড 6–8।",
-      "of": "48b7f84b",
+      "t": "গ্রেড 7-এর পড়াই দ্রুত গতিতে, আরও গভীর বিশ্লেষণ, বাড়তি পাঠ্য ও বেশি স্বনির্ভর কাজসহ।",
+      "of": "d3f2daa5",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[4].description"
       ]
     },
     {
-      "t": "গ্রেড-6 mathematics কোর্স।",
-      "of": "355776b7",
+      "t": "Advanced Studies 7th Grade ELA",
+      "of": "34425754",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[5].title"
+      ]
+    },
+    {
+      "t": "Advanced · গ্রেড 7",
+      "of": "03fa457a",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[5].tag",
+        "carmel-christian:divisions[1].departments[2].courses[5].tag"
+      ]
+    },
+    {
+      "t": "অত্যন্ত উচ্চ শিক্ষাগত সক্ষমতার, স্কুলের বাছাই করা শিক্ষার্থীদের জন্য দ্রুততর ও সমৃদ্ধ একটি কোর্স, যাতে আছে নিবিড় পাঠ, আলোচনা, বলা ও লেখা।",
+      "of": "ec478f99",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[5].description"
+      ]
+    },
+    {
+      "t": "8th Grade ELA",
+      "of": "2e296eb0",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[6].title"
+      ]
+    },
+    {
+      "t": "কথাসাহিত্য, নন-ফিকশন ও কবিতার বিশ্লেষণমূলক পাঠ, সঙ্গে ব্যাকরণ, শব্দভাণ্ডার ও MLA রীতির একটি গবেষণাপত্র।",
+      "of": "8ee33d53",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[6].description"
+      ]
+    },
+    {
+      "t": "Honors 8th Grade ELA",
+      "of": "23fe630f",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[7].title"
+      ]
+    },
+    {
+      "t": "গ্রেড 8-এর পড়াই দ্রুত গতিতে, আরও গভীর বিশ্লেষণ, বাড়তি পাঠ্য ও বেশি স্বনির্ভর কাজসহ।",
+      "of": "9ee39ca4",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[7].description"
+      ]
+    },
+    {
+      "t": "Advanced Studies 8th Grade",
+      "of": "662bd8dd",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[8].title"
+      ]
+    },
+    {
+      "t": "Advanced · গ্রেড 8",
+      "of": "f6fa3103",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[8].tag",
+        "carmel-christian:divisions[1].departments[2].courses[8].tag"
+      ]
+    },
+    {
+      "t": "অত্যন্ত উচ্চ শিক্ষাগত সক্ষমতার, স্কুলের বাছাই করা শিক্ষার্থীদের জন্য ভাষা ও সাহিত্যের দ্রুততর ও সমৃদ্ধ একটি কোর্স, যাতে আছে নিবিড় পাঠ, আলোচনা ও লেখা।",
+      "of": "d0aef163",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[8].description"
+      ]
+    },
+    {
+      "t": "6ষ্ঠ গ্রেডের গণিত",
+      "of": "81633dfc",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[0].title",
+        "hickory-grove-christian:divisions[1].departments[3].courses[0].title"
+      ]
+    },
+    {
+      "t": "অনুপাত ও হার, ভগ্নাংশের ভাগ, ঋণাত্মক সংখ্যা, রাশি ও সমীকরণ, এবং পরিসংখ্যানের প্রাথমিক পরিচয়।",
+      "of": "12e6ada6",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[0].description"
       ]
     },
     {
-      "t": "Math 6 Honors",
-      "of": "a2c6cd96",
+      "t": "Honors 6th/7th Grade Math",
+      "of": "4eed1d2b",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[1].title"
       ]
     },
     {
-      "t": "honors গ্রেড-6 mathematics কোর্স।",
-      "of": "eaea780a",
+      "t": "গ্রেড-স্তরের গণিত দ্রুত গতিতে, যা আরও নানা ধরনের সমস্যায় প্রয়োগ করা হয়, বাস্তব জীবনের সমস্যাসহ।",
+      "of": "56d8cd93",
       "at": [
-        "carmel-christian:divisions[1].departments[2].courses[1].description"
+        "carmel-christian:divisions[1].departments[2].courses[1].description",
+        "carmel-christian:divisions[1].departments[2].courses[4].description"
       ]
     },
     {
-      "t": "গ্রেড-7 mathematics কোর্স।",
-      "of": "8e2c4d2c",
+      "t": "Advanced Studies 7th Grade Math",
+      "of": "4a22d152",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[2].title"
+      ]
+    },
+    {
+      "t": "অত্যন্ত উচ্চ শিক্ষাগত সক্ষমতার, স্কুলের বাছাই করা গ্রেড 6-এর শিক্ষার্থীদের জন্য গ্রেড 7-এর গণিত। মুখস্থ করার চেয়ে বোঝার ওপর জোর দেওয়া হয়।",
+      "of": "408feb44",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[2].description"
       ]
     },
     {
-      "t": "pre-algebra কোর্স।",
-      "of": "c5693d21",
+      "t": "7ম গ্রেডের গণিত",
+      "of": "d5191f95",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[3].title",
+        "hickory-grove-christian:divisions[1].departments[3].courses[1].title"
+      ]
+    },
+    {
+      "t": "সমানুপাত, শতাংশ, পূর্ণসংখ্যা, রাশি ও সমীকরণ, সঙ্গে পরিসংখ্যান, সম্ভাবনা, ক্ষেত্রফল, পৃষ্ঠতলের ক্ষেত্রফল ও আয়তন।",
+      "of": "b01d8704",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[3].description"
       ]
     },
     {
-      "t": "Pre-Algebra Honors",
-      "of": "cbe14f60",
+      "t": "Honors 7th/8th Grade Math",
+      "of": "75759649",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[4].title"
       ]
     },
     {
-      "t": "honors pre-algebra কোর্স।",
-      "of": "857b0eb8",
+      "t": "Advanced Studies Math 1",
+      "of": "9fe62477",
       "at": [
-        "carmel-christian:divisions[1].departments[2].courses[4].description"
+        "carmel-christian:divisions[1].departments[2].courses[5].title"
       ]
     },
     {
-      "t": "honors Algebra I কোর্স।",
-      "of": "a89fc10b",
+      "t": "অত্যন্ত উচ্চ শিক্ষাগত সক্ষমতার, স্কুলের বাছাই করা গ্রেড 7-এর শিক্ষার্থীদের জন্য হাই স্কুল পর্যায়ের Math 1। এটি তাদের AP Calculus ও AP Statistics-এর পথে নিয়ে যায়।",
+      "of": "d0c3b502",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[5].description"
       ]
     },
     {
-      "t": "CCS Pathways-এর মাধ্যমে advanced-seminar math, গ্রেড 6–8।",
-      "of": "0e4b5c4b",
+      "t": "8ম গ্রেডের গণিত",
+      "of": "6c5ce476",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[6].title",
+        "hickory-grove-christian:divisions[1].departments[3].courses[2].title"
+      ]
+    },
+    {
+      "t": "বাস্তব পরিস্থিতিতে প্রয়োগ করা বীজগণিত ও জ্যামিতি, সঙ্গে সমীকরণ জোট, ফাংশন, লেখচিত্র, পরিসংখ্যান ও সম্ভাবনা।",
+      "of": "a369d731",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[6].description"
+      ]
+    },
+    {
+      "t": "Honors Math 1",
+      "of": "df00914d",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[7].title"
+      ]
+    },
+    {
+      "t": "বীজগণিত, ফাংশন, জ্যামিতি, পরিসংখ্যান ও সম্ভাবনা নিয়ে হাই স্কুল পর্যায়ের একটি কোর্স, গ্রেড 8-এর যেসব শিক্ষার্থী শর্ত পূরণ করে তাদের জন্য।",
+      "of": "b6c8a3ab",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[7].description"
+      ]
+    },
+    {
+      "t": "Advanced Studies Math 2",
+      "of": "a0e6260a",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[8].title"
+      ]
+    },
+    {
+      "t": "Math 1-এর পরের ধাপ, অত্যন্ত উচ্চ শিক্ষাগত সক্ষমতার, স্কুলের বাছাই করা গ্রেড 8-এর শিক্ষার্থীদের জন্য। দ্রুততর এই কোর্স তাদের আরও উঁচু স্তরের গণিতের জন্য প্রস্তুত করে।",
+      "of": "8893ca6f",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[8].description"
       ]
     },
     {
@@ -20640,8 +20849,8 @@
       ]
     },
     {
-      "t": "প্রারম্ভিক middle-school Spanish কোর্স।",
-      "of": "1051e32b",
+      "t": "প্রচলিত স্প্যানিশ শব্দ ও ব্যাকরণ নিয়ে এক সেমিস্টারের একটি ঐচ্ছিক কোর্স, সঙ্গে সংস্কৃতির প্রাথমিক পরিচয়।",
+      "of": "24c0816e",
       "at": [
         "carmel-christian:divisions[1].departments[3].courses[0].description"
       ]
@@ -20654,8 +20863,8 @@
       ]
     },
     {
-      "t": "Spanish I ক্রম-এর প্রথমার্ধ।",
-      "of": "732b25a9",
+      "t": "হাই স্কুল পর্যায়ের Spanish I কোর্সের প্রথম অর্ধেক, নিজের বর্ণনা দেওয়া থেকে পছন্দ ও অনুভূতি জানানো পর্যন্ত।",
+      "of": "f47d42af",
       "at": [
         "carmel-christian:divisions[1].departments[3].courses[1].description"
       ]
@@ -20668,29 +20877,29 @@
       ]
     },
     {
-      "t": "Spanish I ক্রম-এর দ্বিতীয়ার্ধ।",
-      "of": "d05d7c37",
+      "t": "Spanish I-এর দ্বিতীয় অর্ধেক। দুই অর্ধেক ও প্লেসমেন্ট পরীক্ষার পর শিক্ষার্থীরা গ্রেড 9-এ ওঠার সময় হাই স্কুলের ক্রেডিট পেতে পারে এবং Spanish II থেকে শুরু করতে পারে।",
+      "of": "08ada4c8",
       "at": [
         "carmel-christian:divisions[1].departments[3].courses[2].description"
       ]
     },
     {
-      "t": "গ্রেড-6 science কোর্স।",
-      "of": "08f7ec8b",
+      "t": "পৃথিবীর ইতিহাস ও গঠন, প্রাচীন-পৃথিবী ও নবীন-পৃথিবী উভয় মত থেকে, সঙ্গে মহাসাগর, বায়ুমণ্ডল ও মহাকাশ।",
+      "of": "3626fb8a",
       "at": [
         "carmel-christian:divisions[1].departments[4].courses[0].description"
       ]
     },
     {
-      "t": "গ্রেড-7 science কোর্স।",
-      "of": "459dae2c",
+      "t": "কোষ, অণুজীব, বাস্তুতন্ত্র ও মানবদেহ, পরীক্ষা ও ক্লাসে আলোচনাসহ।",
+      "of": "8fc4c99b",
       "at": [
         "carmel-christian:divisions[1].departments[4].courses[1].description"
       ]
     },
     {
-      "t": "গ্রেড-8 science কোর্স।",
-      "of": "b616b301",
+      "t": "রসায়ন ও পদার্থবিজ্ঞানের মৌলিক বিষয়, যার মধ্যে আছে পদার্থ, গতি, শক্তি, পরমাণু, পর্যায় সারণি ও তরঙ্গ, পরীক্ষা ও প্রকল্পসহ।",
+      "of": "3c969a6a",
       "at": [
         "carmel-christian:divisions[1].departments[4].courses[2].description"
       ]
@@ -20703,8 +20912,8 @@
       ]
     },
     {
-      "t": "গ্রেড-6 social-studies কোর্স।",
-      "of": "f12bb946",
+      "t": "সভ্যতার উত্থান ও পতন, যার মধ্যে আছে মেসোপটেমিয়া, মিশর, ইসরায়েল, ভারত, চীন ও গ্রিস।",
+      "of": "36dad74f",
       "at": [
         "carmel-christian:divisions[1].departments[5].courses[0].description"
       ]
@@ -20717,8 +20926,8 @@
       ]
     },
     {
-      "t": "গ্রেড-7 social-studies কোর্স।",
-      "of": "7d235783",
+      "t": "প্রতিটি মহাদেশের বিভিন্ন দেশের অর্থনীতি, সরকার, সংস্কৃতি, ইতিহাস ও ভূগোল।",
+      "of": "9b829409",
       "at": [
         "carmel-christian:divisions[1].departments[5].courses[1].description"
       ]
@@ -20731,329 +20940,343 @@
       ]
     },
     {
-      "t": "গ্রেড-8 social-studies কোর্স।",
-      "of": "beb3f384",
+      "t": "North Carolina-র ওপর জোর দিয়ে মার্কিন ইতিহাস, এবং মূল ঘটনাগুলো কীভাবে ও কেন ঘটেছিল।",
+      "of": "fddb3800",
       "at": [
         "carmel-christian:divisions[1].departments[5].courses[2].description"
+      ]
+    },
+    {
+      "t": "Cougar Community Time",
+      "of": "773e476a",
+      "at": [
+        "carmel-christian:divisions[1].departments[6].courses[0].title"
+      ]
+    },
+    {
+      "t": "সারা বছরের একটি বাধ্যতামূলক ক্লাস: গুছিয়ে চলা, সেবামূলক নেতৃত্ব, সহমর্মিতা, প্রথম পরিচয়ে নিজেকে তুলে ধরা, এবং অনলাইনে ও অনলাইনের বাইরে ভালো নাগরিক হওয়া।",
+      "of": "3c26dac3",
+      "at": [
+        "carmel-christian:divisions[1].departments[6].courses[0].description"
       ]
     },
     {
       "t": "Physical Activity Electives",
       "of": "fa55d9cd",
       "at": [
-        "carmel-christian:divisions[1].departments[6].name"
+        "carmel-christian:divisions[1].departments[7].name"
       ]
     },
     {
-      "t": "Middle-school physical education। PE ইউনিফর্ম বাধ্যতামূলক।",
-      "of": "a186f0c7",
+      "t": "নড়াচড়ার দক্ষতা, ফিটনেস, নানা ধরনের খেলা ও ভালো সতীর্থ হওয়া। PE-র ইউনিফর্ম লাগে।",
+      "of": "d95621f3",
       "at": [
-        "carmel-christian:divisions[1].departments[6].courses[0].description"
+        "carmel-christian:divisions[1].departments[7].courses[0].description"
       ]
     },
     {
       "t": "Arts Electives",
       "of": "6068ffcf",
       "at": [
-        "carmel-christian:divisions[1].departments[7].name"
+        "carmel-christian:divisions[1].departments[8].name"
       ]
     },
     {
       "t": "Art Foundations",
       "of": "cefe9968",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[0].title",
+        "carmel-christian:divisions[1].departments[8].courses[0].title",
         "southlake-christian:divisions[2].departments[10].courses[0].title"
       ]
     },
     {
-      "t": "প্রবেশ-স্তরের visual-art elective।",
-      "of": "9326d53b",
+      "t": "ছবি আঁকা, রং করা, মাটির কাজ, প্রিন্টমেকিং ও নকশার এক সেমিস্টার, সঙ্গে শিল্পকলার ইতিহাসের প্রাথমিক পরিচয়।",
+      "of": "e240c9a4",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[0].description"
+        "carmel-christian:divisions[1].departments[8].courses[0].description"
       ]
     },
     {
       "t": "Middle School Art",
       "of": "8bb2de41",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[1].title"
+        "carmel-christian:divisions[1].departments[8].courses[1].title"
       ]
     },
     {
-      "t": "ধারাবাহিক visual-art elective।",
-      "of": "5005e69d",
+      "t": "আরও উঁচু স্তরের ছবি আঁকা, রং করা, প্রিন্টমেকিং ও কনসেপ্ট আর্টের এক সেমিস্টার, সঙ্গে কিছুটা শিল্পকলার ইতিহাস।",
+      "of": "cd4af936",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[1].description"
+        "carmel-christian:divisions[1].departments[8].courses[1].description"
       ]
     },
     {
       "t": "Middle School Band",
       "of": "720dc0bb",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[2].title"
+        "carmel-christian:divisions[1].departments[8].courses[2].title"
       ]
     },
     {
-      "t": "middle-school band। অডিশন নেই; নতুনদের জন্য বছর শুরুর আগেই উপযুক্ত বাদ্যযন্ত্র ঠিক করে দেওয়া হয়।",
-      "of": "d0c2be53",
+      "t": "এক বছর ধরে উডউইন্ড, ব্রাস বা পারকাশন শেখা, সঙ্গে বড়দিন ও বসন্তের কনসার্ট। অডিশন নেই; নতুনদের জন্য বছর শুরুর আগেই উপযুক্ত বাদ্যযন্ত্র ঠিক করে দেওয়া হয়।",
+      "of": "613e7785",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[2].description"
+        "carmel-christian:divisions[1].departments[8].courses[2].description"
       ]
     },
     {
       "t": "Ignite the Sound",
       "of": "3b674573",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[3].title"
+        "carmel-christian:divisions[1].departments[8].courses[3].title"
       ]
     },
     {
-      "t": "ষষ্ঠ গ্রেডের সংগীতের একটি ঐচ্ছিক কোর্স। অডিশন নেই।",
-      "of": "bafbef96",
+      "t": "যেসব শিক্ষার্থী গিটার, বেস, পিয়ানো বা ড্রাম বাজায় তাদের জন্য এক সেমিস্টার, যেখানে তারা আরাধনায় একসঙ্গে বাজাতে শেখে। অডিশন নেই।",
+      "of": "8d0aa105",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[3].description"
+        "carmel-christian:divisions[1].departments[8].courses[3].description"
       ]
     },
     {
-      "t": "middle school-এর praise band। অডিশন লাগে।",
-      "of": "dc90abe3",
+      "t": "গায়ক ও বাদ্যযন্ত্রীদের নিয়ে সারা বছরের একটি praise band, যারা চ্যাপেলে আরাধনা পরিচালনা করে। অডিশন লাগে।",
+      "of": "0ef98a5f",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[4].description"
+        "carmel-christian:divisions[1].departments[8].courses[4].description"
       ]
     },
     {
       "t": "Carmel Christian Choir",
       "of": "b73a7251",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[5].title"
+        "carmel-christian:divisions[1].departments[8].courses[5].title"
       ]
     },
     {
-      "t": "middle-school choir। অডিশন নেই।",
-      "of": "4cbefee1",
+      "t": "নতুন ও অভিজ্ঞ গায়কদের জন্য এক বছরের গান শেখা, সঙ্গে বড়দিন ও বসন্তের কনসার্ট। অডিশন নেই।",
+      "of": "0707dc58",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[5].description"
+        "carmel-christian:divisions[1].departments[8].courses[5].description"
       ]
     },
     {
       "t": "Beginning Theatre",
       "of": "3c8c380b",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[6].title"
+        "carmel-christian:divisions[1].departments[8].courses[6].title"
       ]
     },
     {
-      "t": "প্রবেশ-স্তরের theatre elective। অডিশন নেই।",
-      "of": "edbcacf0",
+      "t": "অভিনয়, ইম্প্রোভাইজেশন, কণ্ঠ ও নাটকের ইতিহাসের এক সেমিস্টার, পরিবেশনা ও প্রকল্পসহ। অডিশন নেই।",
+      "of": "aa081fb3",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[6].description"
+        "carmel-christian:divisions[1].departments[8].courses[6].description"
       ]
     },
     {
       "t": "Theatre Arts",
       "of": "08d00d7e",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[7].title"
+        "carmel-christian:divisions[1].departments[8].courses[7].title"
       ]
     },
     {
-      "t": "ধারাবাহিক theatre elective। অডিশন নেই।",
-      "of": "b428bd66",
+      "t": "বড় শিক্ষার্থীদের জন্য অভিনয়, ইম্প্রোভাইজেশন, মঞ্চের প্রাথমিক বিষয় ও নাটকের ইতিহাসের এক সেমিস্টার। অডিশন নেই।",
+      "of": "5b1a6255",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[7].description"
+        "carmel-christian:divisions[1].departments[8].courses[7].description"
       ]
     },
     {
-      "t": "একটি musical-theatre elective। অডিশন নেই।",
-      "of": "0c5a1605",
+      "t": "অভিনয়, গান ও নাচের এক সেমিস্টার, দৃশ্য, একক ও দলীয় পরিবেশনাসহ, সঙ্গে ক্লাসিক Broadway থেকে আজ পর্যন্ত মিউজিক্যাল থিয়েটারের ইতিহাস। অডিশন নেই।",
+      "of": "aa89ba45",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[8].description"
+        "carmel-christian:divisions[1].departments[8].courses[8].description"
       ]
     },
     {
       "t": "Studio Theatre",
       "of": "6597bf88",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[9].title"
+        "carmel-christian:divisions[1].departments[8].courses[9].title"
       ]
     },
     {
-      "t": "একটি theatre elective। অডিশন নেই।",
-      "of": "de6b7034",
+      "t": "সারা বছরের উচ্চতর অভিনয়ের কোর্স, যা শিক্ষার্থীদের মূল মঞ্চের নাটক, প্রতিযোগিতা ও উৎসবের জন্য প্রস্তুত করে। অডিশন নেই; ক্লাসের বাইরে কাজ করতে হয়।",
+      "of": "e986af44",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[9].description"
+        "carmel-christian:divisions[1].departments[8].courses[9].description"
       ]
     },
     {
       "t": "Core Content Electives",
       "of": "065bc887",
       "at": [
-        "carmel-christian:divisions[1].departments[8].name"
+        "carmel-christian:divisions[1].departments[9].name"
       ]
     },
     {
       "t": "News and Media Production",
       "of": "4e51251a",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[0].title"
+        "carmel-christian:divisions[1].departments[9].courses[0].title"
       ]
     },
     {
-      "t": "সংবাদ ও মিডিয়া নিয়ে একটি সেমিস্টার-দীর্ঘ elective।",
-      "of": "6c241ce8",
+      "t": "ভিডিও তোলা, সাক্ষাৎকার নেওয়া ও সম্পাদনার এক সেমিস্টার, যেখানে স্কুলের জন্য সাপ্তাহিক ঘোষণা ও ফিচার তৈরি হয়।",
+      "of": "1224820f",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[0].description"
+        "carmel-christian:divisions[1].departments[9].courses[0].description"
       ]
     },
     {
       "t": "Learning CAD through Tinkercad",
       "of": "2f99b427",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[1].title"
+        "carmel-christian:divisions[1].departments[9].courses[1].title"
       ]
     },
     {
-      "t": "computer-aided design নিয়ে একটি সেমিস্টার-দীর্ঘ elective।",
-      "of": "97e7d65c",
+      "t": "কম্পিউটারের সাহায্যে প্রাথমিক নকশার এক সেমিস্টার, সাধারণ মুদ্রা ও দাবার ঘুঁটি থেকে সিমুলেশনে পরীক্ষা করা 3D যান পর্যন্ত।",
+      "of": "a2c8fe6b",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[1].description"
+        "carmel-christian:divisions[1].departments[9].courses[1].description"
       ]
     },
     {
       "t": "STEM - Computer Science for Innovators and Thinkers",
       "of": "0886c623",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[2].title"
+        "carmel-christian:divisions[1].departments[9].courses[2].title"
       ]
     },
     {
-      "t": "computer science নিয়ে একটি সেমিস্টার-দীর্ঘ elective।",
-      "of": "d10e2c0c",
+      "t": "বাস্তব জগতের জিনিসের জন্য প্রোগ্রামিংয়ের এক সেমিস্টার, যেমন ছোট একটি যন্ত্র, পরার মতো ডিভাইস বা ইন্টারঅ্যাকটিভ আর্টের কোড লেখা।",
+      "of": "f9dbb704",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[2].description"
+        "carmel-christian:divisions[1].departments[9].courses[2].description"
       ]
     },
     {
       "t": "STEM - Exploring Design Technology",
       "of": "2ea1c597",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[3].title"
+        "carmel-christian:divisions[1].departments[9].courses[3].title"
       ]
     },
     {
-      "t": "একটি সেমিস্টার-দীর্ঘ design-technology elective।",
-      "of": "1351b4f3",
+      "t": "দলগত প্রকৌশল প্রকল্পের এক সেমিস্টার, যাতে প্রাথমিক সার্কিট, প্রোগ্রামিং ও 3D নকশা কাজে লাগে।",
+      "of": "cd9cd0ac",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[3].description"
+        "carmel-christian:divisions[1].departments[9].courses[3].description"
       ]
     },
     {
       "t": "Coding",
       "of": "606d7627",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[4].title",
+        "carmel-christian:divisions[1].departments[9].courses[4].title",
         "hickory-grove-christian:divisions[0].departments[9].courses[0].title",
         "hickory-grove-christian:divisions[1].departments[7].courses[2].title"
       ]
     },
     {
-      "t": "coding নিয়ে একটি সেমিস্টার-দীর্ঘ elective।",
-      "of": "47c201e8",
+      "t": "ব্লকভিত্তিক কোডিংয়ের এক সেমিস্টার, যেখানে অ্যানিমেশন, গেম, ডিজিটাল আর্ট ও সংগীত তৈরি হয়।",
+      "of": "dddee166",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[4].description"
+        "carmel-christian:divisions[1].departments[9].courses[4].description"
       ]
     },
     {
       "t": "Christian Leadership",
       "of": "7dddde73",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[5].title",
+        "carmel-christian:divisions[1].departments[9].courses[5].title",
         "hickory-grove-christian:divisions[1].departments[8].courses[4].title"
       ]
     },
     {
-      "t": "একটি সেমিস্টার-দীর্ঘ leadership elective।",
-      "of": "a3aca2f1",
+      "t": "নেতৃত্বের খ্রিস্টকেন্দ্রিক দৃষ্টিভঙ্গি নিয়ে এক সেমিস্টার। শিক্ষার্থীরা শিক্ষকের সুপারিশসহ আবেদন করে।",
+      "of": "59837d29",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[5].description"
+        "carmel-christian:divisions[1].departments[9].courses[5].description"
       ]
     },
     {
       "t": "Young Men - Bible Study",
       "of": "f39c60b3",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[6].title"
+        "carmel-christian:divisions[1].departments[9].courses[6].title"
       ]
     },
     {
-      "t": "অষ্টম গ্রেডের ছেলেদের জন্য একটি সেমিস্টার-দীর্ঘ বাইবেল অধ্যয়ন।",
-      "of": "5a434999",
+      "t": "অষ্টম গ্রেডের ছেলেদের জন্য প্রতি সপ্তাহে শাস্ত্রপাঠ, আলোচনা ও প্রার্থনার এক সেমিস্টার, বাইবেলে যারা নতুন তাদেরসহ।",
+      "of": "c823396c",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[6].description"
+        "carmel-christian:divisions[1].departments[9].courses[6].description"
       ]
     },
     {
       "t": "Young Ladies - Bible Study",
       "of": "e0fd27dd",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[7].title"
+        "carmel-christian:divisions[1].departments[9].courses[7].title"
       ]
     },
     {
-      "t": "অষ্টম গ্রেডের মেয়েদের জন্য একটি সেমিস্টার-দীর্ঘ বাইবেল অধ্যয়ন।",
-      "of": "b603ed51",
+      "t": "অষ্টম গ্রেডের মেয়েদের জন্য প্রতি সপ্তাহে শাস্ত্রপাঠ, আলোচনা ও প্রার্থনার এক সেমিস্টার, বাইবেলে যারা নতুন তাদেরসহ।",
+      "of": "9eed22b6",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[7].description"
+        "carmel-christian:divisions[1].departments[9].courses[7].description"
       ]
     },
     {
       "t": "Newspaper",
       "of": "44969328",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[8].title"
+        "carmel-christian:divisions[1].departments[9].courses[8].title"
       ]
     },
     {
-      "t": "স্কুল পত্রিকা নিয়ে একটি সেমিস্টার-দীর্ঘ elective।",
-      "of": "2533be57",
+      "t": "মিডল স্কুলের পত্রিকা The Cougar Connection-এর জন্য সংবাদ লেখা, সাক্ষাৎকার, আলোকচিত্র, সম্পাদনা ও পাতা সাজানোর এক সেমিস্টার।",
+      "of": "60fb05ac",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[8].description"
+        "carmel-christian:divisions[1].departments[9].courses[8].description"
       ]
     },
     {
       "t": "STEM - Science of Technology",
       "of": "98599ccc",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[9].title"
+        "carmel-christian:divisions[1].departments[9].courses[9].title"
       ]
     },
     {
-      "t": "একটি সেমিস্টার-দীর্ঘ STEM elective।",
-      "of": "35ba6f27",
+      "t": "প্রতিদিনের প্রযুক্তি কীভাবে কাজ করে তা নিয়ে এক সেমিস্টার, উপকরণ, ন্যানোপ্রযুক্তি (অতি ক্ষুদ্র মাপে কিছু তৈরি) ও টেকসই শক্তি নিয়ে প্রকল্পসহ।",
+      "of": "7e71b60c",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[9].description"
+        "carmel-christian:divisions[1].departments[9].courses[9].description"
       ]
     },
     {
       "t": "STEM - Medical Detectives",
       "of": "d8cbb99c",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[10].title"
+        "carmel-christian:divisions[1].departments[9].courses[10].title"
       ]
     },
     {
-      "t": "চিকিৎসাবিজ্ঞান নিয়ে একটি সেমিস্টার-দীর্ঘ STEM elective।",
-      "of": "bc40254f",
+      "t": "চিকিৎসা-রহস্য সমাধানের ল্যাব কাজের এক সেমিস্টার, শরীরের প্রধান লক্ষণ ও স্নায়ুতন্ত্র থেকে রোগের প্রাদুর্ভাব পর্যন্ত।",
+      "of": "6c327727",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[10].description"
+        "carmel-christian:divisions[1].departments[9].courses[10].description"
       ]
     },
     {
-      "t": "একটি তত্ত্বাবধানকৃত study period।",
-      "of": "ef14b196",
+      "t": "নিজে নিজে হোমওয়ার্ক করা ও পরীক্ষা দেওয়ার কৌশল অনুশীলনের সময়।",
+      "of": "7e9ceaee",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[11].description"
+        "carmel-christian:divisions[1].departments[9].courses[11].description"
       ]
     },
     {
@@ -22769,13 +22992,6 @@
       ]
     },
     {
-      "t": "6ষ্ঠ গ্রেডের গণিত",
-      "of": "81633dfc",
-      "at": [
-        "hickory-grove-christian:divisions[1].departments[3].courses[0].title"
-      ]
-    },
-    {
       "t": "Reveal Math Course 1: ভগ্নাংশ ও দশমিকের ভাগ, ঋণাত্মক সংখ্যা, অনুপাত ও হার, রাশি ও সমীকরণ, ক্ষেত্রফল, পৃষ্ঠতলের ক্ষেত্রফল ও আয়তন, এবং পরিসংখ্যানগত যুক্তি।",
       "of": "72e3a827",
       "at": [
@@ -22783,24 +22999,10 @@
       ]
     },
     {
-      "t": "7ম গ্রেডের গণিত",
-      "of": "d5191f95",
-      "at": [
-        "hickory-grove-christian:divisions[1].departments[3].courses[1].title"
-      ]
-    },
-    {
       "t": "Reveal Math Course 2: সমানুপাতিক সম্পর্ক, মূলদ সংখ্যা, স্কেল অনুযায়ী অঙ্কন ও জ্যামিতিক অঙ্কন, ক্ষেত্রফল, পৃষ্ঠতলের ক্ষেত্রফল ও আয়তন, এবং নমুনা থেকে অনুমান।",
       "of": "57becf1a",
       "at": [
         "hickory-grove-christian:divisions[1].departments[3].courses[1].description"
-      ]
-    },
-    {
-      "t": "8ম গ্রেডের গণিত",
-      "of": "6c5ce476",
-      "at": [
-        "hickory-grove-christian:divisions[1].departments[3].courses[2].title"
       ]
     },
     {
