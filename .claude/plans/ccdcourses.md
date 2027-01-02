@@ -311,7 +311,11 @@ once this is live, because a course count is restated in four other areas.
 - **AP Physics 1.** The row carries the whole entry rule from the p. 8 table: the plan's short form left out
   the 87 in math and the Physics I route.
 - **Honors Topics in Advanced Economics.** The p. 8 table also asks for Precalculus and 87 in Algebra II (85 in
-  Honors). Added to the research record; the row keeps the plan's text.
+  Honors). Added to the research record, and since review pass 1 the row carries the whole rule.
+- **Other changes from the plan, all picked at review pass 1.** General Music is tagged "From Gr 5" (step 6
+  said keep "Gr 5"): the music page says "starting in fifth grade". College Support's AP Physics C line now
+  credits the 2026–27 profile (step 9 said it stays). Grade limits were added to AP Computer Science
+  Principles, Chime Ensemble and Buccaneer Software Studio, with the last one's permission route.
 - `check:metrics` exits 1 on old advisories (raw files, `_stem` records), none about this change.
 - `/add-school` reread: nothing to change.
 - **Compare's innovation and design row.** Renaming the Middle School department to `Science` also takes this

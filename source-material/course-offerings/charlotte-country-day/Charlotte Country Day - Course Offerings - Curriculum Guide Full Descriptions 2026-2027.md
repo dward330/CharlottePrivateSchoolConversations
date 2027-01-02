@@ -267,11 +267,11 @@ Recorded, not settled.
 | --- | --- | --- | --- |
 | AP Physics 1 | Sciences | guide p. 18 | Kinematics, forces, work and energy, momentum, rotation, oscillations and fluids, plus light, optics and electricity. Grades 11–12; Grade 10 with department approval. Needs 90 in Chemistry or 87 in Honors Chemistry, or 85 in Physics 1 or AP Science, and 87 in math (85 in Honors), with Precalculus already taken or alongside. The index prints the title as "AP Physics I" |
 | Honors Topics in Advanced Economics | History & Social Studies | guide p. 22 | First semester, college level, microeconomics and macroeconomics through lectures, discussion and case studies. Grades 11–12. Needs 87 in Modern World History (85 in Honors or AP Human Geography, as the p. 8 table prints it), plus Precalculus, completed or alongside, and 87 in Algebra II (85 in Honors) |
-| Chime Ensemble | Fine Arts | guide p. 29 | One semester, offered twice a year. Hand chimes and music reading; no musical training needed |
+| Chime Ensemble | Fine Arts | guide p. 29 | One semester, offered twice a year. Hand chimes and music reading; no musical training needed. Grades 10–12; ninth graders in second semester |
 | Architectural Design Studio II | Fine Arts | guide p. 32 | Second semester. Building materials, construction methods and three-dimensional design, with Maker Space projects. Grades 11–12, after the first studio. The index prints "Architectural Design I, II" |
 | Intro to Python & Logic | Technology & Computer Science | guide p. 34 | Second semester. Writing and debugging Python code. Grades 9–12, no coding experience needed |
 | AP Computer Science Principles | Technology & Computer Science | guide p. 34 | Full year. How the internet works, data, algorithms, programming, cybersecurity and ethics. Grades 10–12. Needs 90 in Geometry or 85 in Honors Geometry; no coding experience needed |
-| Buccaneer Software Studio – Honors | Technology & Computer Science | guide p. 34 | First semester. Students work as a software team on large programs, mobile apps and web platforms. Grades 11–12, after AP Computer Science A |
+| Buccaneer Software Studio – Honors | Technology & Computer Science | guide p. 34 | First semester. Students work as a software team on large programs, mobile apps and web platforms. Grades 11–12, after AP Computer Science A or with the instructor's permission (p. 9 table; the p. 34 entry names only the course) |
 | Ethical Leadership in Practice: Centering Student Voice | Non-Departmental | guide p. 35 | First semester. Leadership theory applied to real questions at the school, ending in recommendations to school leaders. Grades 10–12. Taught by the Head of School, Dr. Tara Christie Kinsey |
 
 ## Lower School — curriculum pages

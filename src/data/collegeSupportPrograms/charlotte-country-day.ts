@@ -628,7 +628,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
       },
       {
         kind: 'verify',
-        text: 'Post-AP computer science (re-read 2027-01-02, plan ccdcourses): the 2026–27 profile lists none. The 2026–27 course guide has Buccaneer Software Studio – Honors, with AP Computer Science A as the prerequisite. The 2025–26 course, Advanced Topics in Computer Science, is gone.',
+        text: 'Post-AP computer science (re-read 2027-01-02, plan ccdcourses): the 2026–27 profile lists none. The 2026–27 course guide has Buccaneer Software Studio – Honors, with AP Computer Science A, or the instructor’s permission, as the way in. The 2025–26 course, Advanced Topics in Computer Science, is gone.',
       },
     ],
     sources: [
