@@ -28,14 +28,21 @@ It is also the first to render a **third-party figure on a trip row**: AFAR's gr
 and group sizes on the 2026–27 rows, from goafar.org and worded "per AFAR" (user
 decision, 2026-10-18), with `goafar.org` cited only in `trips.sources`. A card a school cannot fill is omitted,
 never padded toward Country Day's depth. The area sits directly after Course Offerings
-and has been **on Compare since 2026-10-26** (plan `globalcompare`), through five
-`compareOnly` `travel-*` rows in `src/data/metricValues.ts`. Its stat strip is still the
+and has been **on Compare since 2026-10-26** (plan `globalcompare`), through six
+`compareOnly` `travel-*` rows in `src/data/metricValues.ts`. A school that ends at grade 8 has
+no cell in them, because it is not a Compare column on this topic. Its stat strip is still the
 school's own `stats`, never `metricValues.ts` rows.
 
 **The model for a new school is `charlotte-country-day.ts`** (the `/global-exposure`
 standard since 2026-10-13): its header comment, URL constants at the top,
 `'<domain> — <page>'` source labels and card order. Providence Day's file is the model
 for the `credential` card only, which Country Day does not have.
+
+**Adding a school, adding a card and keeping a school current are all
+[`/global-exposure`](../../../.claude/skills/global-exposure/SKILL.md)'s job** (plan
+`globalrefresh`, 2027-01-02). It reads the school's own live site, and its `sources.md` records
+where each school publishes its trips. Its old deep-research PDF step is retired, so the "built
+from a PDF" notes above are history.
 
 ## Two gates
 
@@ -49,13 +56,15 @@ researched" shell.
 ## The rules every school file follows
 
 - **A ledger change moves the Compare rows.** Adding or removing a trip, a homestay or a
-  credential changes the five `travel-*` cells in `src/data/metricValues.ts` (trips abroad
-  this school year, youngest division, host-family stays, credential, countries), and
+  credential changes the six `travel-*` cells in `src/data/metricValues.ts` (trips abroad
+  this school year, youngest division, host-family stays, credential, countries, continents), and
   `npm run check:travelrows` fails the build until those cells follow — value, sub-line
   **and** tooltip text (the check verifies the figures; the tooltip prose naming places is
   yours to update). A new destination must also be classified in that script's `KNOWN` or
-  `DOMESTIC` set. When the next school year's trips are published, bump `TRAVEL_YEAR` there
-  and the `travel-trips` label together.
+  `DOMESTIC` set (a country also in `CONTINENT`). `TRAVEL_YEAR` there and the `travel-trips`
+  label move together, and **moving them is always the user's call**: it empties the cell of
+  every school that has not posted the new year. A school that ends at grade 8 gets no cell,
+  and the check fails if one is added.
 
 - **A live-page URL for every fact.** Each card's `sources` lists the specific pages
   behind that card's facts. A fact with no URL is not rendered. The per-fact map lives

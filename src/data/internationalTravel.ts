@@ -5,7 +5,7 @@
 // questions to ask on the tour). Every card is optional per school.
 //
 // Placed directly after Course Offerings in TOPIC_ORDER at the user's request
-// (2026-10-11). On Compare since 2026-10-26 (plan `globalcompare`) through five
+// (2026-10-11). On Compare since 2026-10-26 (plan `globalcompare`) through six
 // `compareOnly` `travel-*` rows in src/data/metricValues.ts, derived from each
 // ledger and re-derived by `npm run check:travelrows`. The section's four
 // headline numbers are still the topic's own `stats`, never VALUE_METRICS rows.

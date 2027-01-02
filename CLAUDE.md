@@ -121,7 +121,7 @@ six tuition rows replaced `top-tuition` the same day, plan `comparerows`; 44 →
 the script like the area count. Those six rows exist only for
 NC high schools — the UNC System dashboard covers no other state — so an out-of-state
 candidate (a Fort Mill, SC school, say) scores 0/6 on them and should be judged against
-the other 40. The five Global Exposure Compare rows (2026-10-26) are excluded from the
+the other 40. The six Global Exposure Compare rows (2026-10-26) are excluded from the
 floor by `FLOOR_EXCLUDED_TOPICS` in `coverage_floor.mjs`. A candidate is never gated on
 Global Exposure research. The three Wells Fargo Cup Compare rows (2026-11-01, `cup-best` 2026-11-07) are excluded by
 `FLOOR_EXCLUDED_KEYS`, because only schools in these NC associations can hold them.
@@ -187,10 +187,12 @@ first sweep"; and the area gate is set one notch looser than the script derives 
 may simply be unresearched. The script reports both so the gap stays visible.
 
 **Sections with their own skill come after the school ships** (2026-12-27). `/add-school`
-sweeps Learning Support and Global Exposure, which count toward the area floor, and Faith &
-Spiritual Life for a faith-based school. Its plan then lists the follow-up commands for
-those, Latest News, Transportation & Carpool, the Wells Fargo Cup card and the Summer
-Schedule Builder, because each of those skills stops on a school that is not in the app yet.
+sweeps Learning Support, which counts toward the area floor, and Faith & Spiritual Life for a
+faith-based school. Its plan then lists the follow-up commands for those, Latest News,
+Transportation & Carpool, the Wells Fargo Cup card and the Summer Schedule Builder, because each
+of those skills stops on a school that is not in the app yet. **Global Exposure is built in the new
+school's own plan** when it is kept, by `/global-exposure`'s build mode, like Course Offerings (plan
+`globalrefresh`, 2027-01-02).
 **A new research area, or a card with its own skill, updates `/add-school`'s sweep table or
 its step 5c tables in the same PR.** So does a refresh skill that can also build its section:
 it says "build mode" in its own file, and `/add-school` then uses it (user, 2026-12-27).
@@ -763,6 +765,28 @@ goes at the end of `divisions`**, because the locale overlays key on the array i
 keeps the school's own rule**, by course header, as its Compare comment records it. The skill
 writes only source-material, its own `sources.md` and the plan, and never deploys. See
 [`.claude/skills/course-offerings/SKILL.md`](.claude/skills/course-offerings/SKILL.md).
+
+### Building and refreshing Global Exposure — `/global-exposure`
+
+`/global-exposure <school>` covers the Global Exposure area (slug `international-travel`). It picks
+its mode from the repo, using `survey.mjs` beside the skill. **Build mode** is for a school without
+the area, and `/add-school`'s plan follows it. **Add-card mode** is for one card a school lacks.
+**Refresh mode** re-reads the school's whole site and compares every trip, date, figure and link with
+the app. `--all` runs that full refresh for every school that has the area and ends in one plan: run
+it in April and early October. `--all --cycles-only` only names which schools posted a new cycle or
+lost a page. The skill does its own research; the deep-research PDF step is retired (plan
+`globalrefresh`, 2027-01-02). Where each school publishes its trips is in
+[`sources.md`](.claude/skills/global-exposure/sources.md) beside it, which is a map, never evidence.
+
+Five rules travel with it. **The trip ledger is a history, not an edition:** a new year goes above
+the earlier ones, which stay. **Trip pages come down after sign-up closes**, so a missing page never
+means a cancelled trip, and its citation moves to an archive copy. **Moving the Compare year
+(`TRAVEL_YEAR`) is always the user's call**, because it empties the cell of every school that has not
+posted the new year. **A go / no-go counts live pages only**, against the thinnest shipped school.
+**No student is named, and no trip price or exact travel date is shown.** A school that ends at grade
+8 may have the area, but it gets no `travel-*` Compare cell, and `check:travelrows` fails on one. The
+skill writes only source-material, its own `sources.md` and the plan, and never deploys. See
+[`.claude/skills/global-exposure/SKILL.md`](.claude/skills/global-exposure/SKILL.md).
 
 ## Student-name standard (required)
 
