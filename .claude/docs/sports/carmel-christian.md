@@ -1,5 +1,5 @@
 # Carmel Christian School — Sports
-> Distilled from 6 source document(s) in `source-material/sports/carmel-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-19.
+> Distilled from 6 source document(s) in `source-material/sports/carmel-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2027-01-01.
 **Documents:** 247Sports Recruiting Rankings, College Commitments 2024-2026, College Commitments Class of 2027, Redesign Research 2026, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Standings 2020-2026
 
 
@@ -791,9 +791,11 @@ Title and runner-up years come from the NCISAA's own results archive, read for a
 | 2024–25 | 0 | 25 | 0 |
 | 2025–26 | 0 | 25 | 15 |
 
+Seen 2027-01-01 (plan `cuprefresh`): the NCISAA moved its 2025–26 table to its own page, `past-champions-2025-2026/`, and `current-champions/` now shows the unfinished 2026–27 season. The source link below is updated, and every 2025–26 row on the moved page still matches the ledger.
+
 Sources:
 
-- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
+- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
 - 2024–25 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2024-2025/
 - 2023–24 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/pastchampions2023-2024/
 - 2022–23 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2022-2023/
@@ -916,9 +918,9 @@ Within the six Cup seasons the brackets give Carmel Christian three team state t
 - https://www.maxpreps.com/nc/matthews/carmel-christian-cougars/basketball/22-23/schedule/
 - https://www.maxpreps.com/nc/matthews/carmel-christian-cougars/basketball/23-24/schedule/
 - https://www.maxpreps.com/nc/matthews/carmel-christian-cougars/basketball/history/
-- https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/history/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2024-2025/
+- https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2020-2021/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2021-2022/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2022-2023/

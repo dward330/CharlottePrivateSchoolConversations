@@ -23,9 +23,11 @@ Title and runner-up years come from the NCISAA's own results archive first, read
 
 The 2020 football bracket prints `27-21` beside Charlotte Christian's semifinal line and shows no champion cell, so it cannot be read alone. The Charlotte Observer's report names the final as Charlotte Christian 27, Rabun Gap 21, on Nov. 20, 2020. As an arithmetic check, Charlotte Christian's 2020–21 fall total of 70 equals 50 for that title plus 20 for girls cross country's 7th place; this is a check on the reading, not a source.
 
+Seen 2027-01-01 (plan `cuprefresh`): the NCISAA moved its 2025–26 table to its own page, `past-champions-2025-2026/`, and `current-champions/` now shows the unfinished 2026–27 season. The source link below is updated, and every 2025–26 row on the moved page still matches the ledger.
+
 Sources:
 
-- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
+- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
 - 2024–25 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2024-2025/
 - 2023–24 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/pastchampions2023-2024/
 - 2022–23 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2022-2023/

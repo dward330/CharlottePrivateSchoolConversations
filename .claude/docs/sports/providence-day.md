@@ -1,6 +1,6 @@
 # Providence Day School — Sports
-> Distilled from 22 source document(s) in `source-material/sports/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-07.
-**Documents:** Awards and Honors, Championships, Coaches, Pedigree and Continuity, D1 Matriculation, Facilities and Infrastructure, NIL Landscape, National Football Profile, Power 4 Offers, Professional Athletes, Sports Medicine and Performance, Sports Offered, Top 100 Recruiting Rankings, Win-Loss Records, 247Sports Recruiting Rankings, College Commitments 2024-2026, College Commitments Class of 2027, Redesign Research 2026, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Division Sizes 2025-26, Wells Fargo Cup History and Scoring, Wells Fargo Cup Points 2026-27 Season, Wells Fargo Cup Standings 2020-2026
+> Distilled from 23 source document(s) in `source-material/sports/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2027-01-01.
+**Documents:** Awards and Honors, Championships, Coaches, Pedigree and Continuity, D1 Matriculation, Facilities and Infrastructure, NIL Landscape, National Football Profile, Power 4 Offers, Professional Athletes, Sports Medicine and Performance, Sports Offered, Top 100 Recruiting Rankings, Win-Loss Records, 247Sports Recruiting Rankings, College Commitments 2024-2026, College Commitments Class of 2027, Redesign Research 2026, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Division Sizes 2025-26, Wells Fargo Cup History and Scoring, Wells Fargo Cup Points 2026-27 Season, Wells Fargo Cup Standings 2020-2026, Wells Fargo Cup Standings 2026-27 In Progress
 
 
 ---
@@ -2460,9 +2460,11 @@ Retrieved 2026-11-01 with curl from the NCISAA's own Wells Fargo Cup pages, for 
 
 The ledger was re-checked in the same pass. All six official season tables were fetched, and all 60 `CUP_RECORDS` rows for the 10 NCISAA schools on the roster matched on place, points, fall, winter, spring and class. Charlotte Catholic's single NCHSAA row (2025–26, 6A, 1st, 655) was not confirmed in that pass, because the cited article returned no usable match. It was confirmed later on 2026-11-01 against the NCHSAA's own post, "2025-2026 Wells Fargo State Cup Champions" (published 2026-06-25): https://www.nchsaa.org/2025-2026-wells-fargo-cup-champions/. That post lists 6A as Charlotte Catholic 655, Watauga 580, East Chapel Hill 515, Northern Guilford 507.5 and Middle Creek (Apex) 450.83. It names only the top five, so no field size is held for NCHSAA 6A.
 
+Seen 2027-01-01 (plan `cuprefresh`): the NCISAA moved its 2025–26 table to its own page, `past-champions-2025-2026/`, and `current-champions/` now shows the unfinished 2026–27 season. The source link below is updated, and every 2025–26 row on the moved page still matches the ledger.
+
 Sources:
 
-- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
+- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
 - 2024–25 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2024-2025/
 - 2023–24 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/pastchampions2023-2024/
 - 2022–23 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2022-2023/
@@ -2586,6 +2588,8 @@ Other report claims that failed: Conference Cup points do NOT feed the NCHSAA St
 
 Published oddities are copied as published: in 2022–23 4A Carmel Christian is listed 14th with 142.5, below Wesleyan's 14th with 147.5; in 2024–25 3A the list runs T7, T7, 8 and Hickory Grove sits at 12. 2019–20 is left out because the season was cut short (spring is DNF). PD's school-stated count of 12 Cups through 2024–25, "4th Cup Title in five years", agrees with these tables. The results table holds the app's roster; the following table holds the rest of the 4A field, so Providence Day's table shows the whole division, including Metrolina Christian, a Charlotte 4A school outside the roster.
 
+Seen 2027-01-01 (plan `cuprefresh`): the NCISAA moved its 2025–26 table to its own page, `past-champions-2025-2026/`, and `current-champions/` now shows the unfinished 2026–27 season. The source link below is updated, and every 2025–26 row on the moved page still matches the ledger.
+
 Sources:
 
 - 2020–21 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2020-2021/
@@ -2593,7 +2597,7 @@ Sources:
 - 2022–23 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2022-2023/
 - 2023–24 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/pastchampions2023-2024/
 - 2024–25 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2024-2025/
-- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
+- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
 - Scoring and history: https://www.ncisaa.org/recognition/wells-fargo-cup/history/
 - NCISAA sport list: https://www.ncisaa.org/sports/
 - 2025–26 NCISAA champions by sport: https://www.highschoolot.com/story/the-2025-26-ncisaa-team-state-champions-in-every-sport/22322092/
@@ -2827,6 +2831,55 @@ Track and cross country are not listed: the design calls them recurring point so
 
 ---
 
+## Wells Fargo Cup Standings 2026-27 In Progress
+
+*Source file: `Providence Day - Sports - Wells Fargo Cup Standings 2026-27 In Progress.md`*
+
+# Providence Day - Sports - Wells Fargo Cup Standings 2026-27 In Progress
+
+## Method
+
+Retrieved 2027-01-01 with curl from the NCISAA's Current Standings page, while planning `/wells-fargo-cup`'s refresh mode (plan `cuprefresh`). Rows were transcribed by script from the published tables.
+
+**These are not final.** Only the fall column is filled in; winter and spring are blank for every school in all four classes. Nothing in this file belongs in the Cup ledger (`src/data/wellsFargoCup.ts`) or on a card, which hold finished seasons only. When the final 2026–27 table posts, its record replaces this file.
+
+This file holds 4A, the class of seven roster schools: Providence Day, Charlotte Latin, Charlotte Country Day, Cannon, Covenant Day, Charlotte Christian and Carmel Christian. 2A and 3A are in Davidson Day's file of the same name. Against 2025–26, Greensboro Day and Gaston Christian are new to 4A and Forsyth Country Day has left it.
+
+In the same pass all six final seasons were fetched and compared with the ledger: all 407 NCISAA rows in `CUP_RECORDS` match on class, place, tie, splits and total.
+
+A blank place is copied as "(blank)". The association prints 0 points for those schools. A dash in Winter and Spring means the cell was empty.
+
+Sources:
+
+- 2026–27 current standings: https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
+- 2025–26 final standings, moved to its own page by this date: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
+
+## Wells Fargo Cup 4A standings, 2026–27, fall points only
+
+| Place | School | Fall | Winter | Spring | Total |
+|---|---|---|---|---|---|
+| 1 | Charlotte Latin School | 285 | — | — | 285 |
+| 2 | Providence Day School | 242.5 | — | — | 242.5 |
+| 3 | Charlotte Country Day School | 230 | — | — | 230 |
+| 4 | Durham Academy | 187.5 | — | — | 187.5 |
+| 5 | Cary Academy | 167.5 | — | — | 167.5 |
+| 6 | Christ School | 125 | — | — | 125 |
+| 7 | Rabun Gap School | 110 | — | — | 110 |
+| 8 | North Raleigh Christian Academy | 107.5 | — | — | 107.5 |
+| T9 | Cannon School | 105 | — | — | 105 |
+| T9 | Greensboro Day School | 105 | — | — | 105 |
+| T9 | Covenant Day School | 105 | — | — | 105 |
+| 12 | Ravenscroft School | 100 | — | — | 100 |
+| 13 | Wesleyan Christian Academy | 60 | — | — | 60 |
+| 14 | Metrolina Christian Academy | 47.5 | — | — | 47.5 |
+| 15 | Charlotte Christian School | 22.5 | — | — | 22.5 |
+| (blank) | Gaston Christian School | 0 | — | — | 0 |
+| (blank) | Carmel Christian School | 0 | — | — | 0 |
+| (blank) | Saint Mary’s School | 0 | — | — | 0 |
+
+
+---
+
 ## Sources referenced across these documents
 
 - http://results.tfmeetpro.com/Mitchell_Timing/NCISAA_Division_1_Track_and_Field_Championships/
@@ -2979,6 +3032,7 @@ Track and cross country are not listed: the design calls them recurring point so
 - https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/history/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2024-2025/
+- https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2020-2021/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2021-2022/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2022-2023/

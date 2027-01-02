@@ -7,7 +7,7 @@
 Every level and category of school data this app presents, derived from the code that
 defines it. This is the answer to "what do we hold on a school, and where does it live?"
 
-**14 schools × 16 research areas**, 654 ingested research documents.
+**14 schools × 16 research areas**, 656 ingested research documents.
 
 This file is **generated**. Adding a research area, a card, or a Compare row updates it
 on the next `npm run schema`; `npm run check:schema` fails the build if it has drifted,
@@ -66,7 +66,7 @@ exists yet and **the section does not render at all** for that school.
 | Faith & Spiritual Life | `faith-spiritual-life` | — | 2 | 2 | 2 | — | — | — | 2 | — | — | 2 | — | 2 | 2 |
 | Student Clubs | `student-clubs` | 11 | 2 | 2 | 10 | 12 | 9 | 3 | 6 | 11 | 2 | 1 | 10 | 1 | 4 |
 | The Arts | `the-arts` | 9 | 2 | 1 | 9 | 9 | 7 | 2 | 8 | 7 | 1 | 3 | 8 | 1 | 2 |
-| Sports | `sports` | 19 | 6 | 6 | 20 | 20 | 20 | 2 | 19 | 21 | 5 | 6 | 22 | 5 | 2 |
+| Sports | `sports` | 19 | 6 | 6 | 20 | 20 | 20 | 2 | 19 | 22 | 5 | 6 | 23 | 5 | 2 |
 | College Support | `college-support` | 12 | 4 | 3 | 13 | 11 | 13 | — | 9 | 13 | 2 | 3 | 13 | 2 | — |
 | High School Placement | `high-school-placement` | — | — | — | — | — | — | 3 | — | — | — | — | — | — | 3 |
 | After School | `after-school` | 5 | 1 | — | 6 | 6 | 6 | 1 | 4 | 5 | 1 | 1 | 7 | 1 | 1 |
@@ -164,7 +164,7 @@ research dossier folds in behind a structured card.
 | `national-profile` | National Profile | 7/14 | 4 |
 | `power-4` | Power 4 Offers | 7/14 | 1 |
 | `pros` | Professional Athletes | 7/14 | 1 |
-| `redesign-research` | Sports Research Dossier (2026) | 12/14 | 9 |
+| `redesign-research` | Sports Research Dossier (2026) | 12/14 | 10 |
 | `sports-medicine` | Sports Medicine & Performance | 7/14 | 1 |
 | `sports-offered` | Sports Offered | 9/14 | 3 |
 | `win-loss` | Win–Loss Records | 7/14 | 2 |
@@ -290,7 +290,8 @@ Root type `SportsProgram` · registry `SPORTS_CARDS` · `src/data/sportsProgram.
 Results live in `src/data/wellsFargoCup.ts`, because one school's table needs other
 schools' rows. The `cup` key in a school's module holds its point sources and citations,
 and its presence is what renders the card, always second, after `offered`. Add a school
-with `/wells-fargo-cup`. Fifteen rules travel with it:
+with `/wells-fargo-cup`, which also refreshes the ledger and the links against the
+associations' live tables. These rules travel with it:
 
 - **Official association tables only.** An AI report is a lead to check, never a source.
 - **Computed headline numbers are never hard-coded.** Headlines, tiles and rows all come
@@ -337,6 +338,9 @@ with `/wells-fargo-cup`. Fifteen rules travel with it:
 - **Three Compare rows read the ledger.** `cup-finish`, `cup-titles` and `cup-best` are typed in
   `metricValues.ts` for every high school, card or not, and `check:cup` fails until they
   match. A new season or a ledger correction moves them.
+- **Finished seasons only, six at a time.** A new season goes in only when both associations
+  have posted their final tables, and the oldest one then drops. An unfinished season never
+  enters the ledger. A season's source link is its own page, never `current-champions/`.
 
 **`pipeline.roster[].rank247` holds the 247Sports Composite rank, and nothing else.**
 It renders as the 247 Nat'l / 247 State columns of the commitment roster; the columns

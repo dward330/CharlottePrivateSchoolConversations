@@ -1,5 +1,5 @@
 # SouthLake Christian Academy — Sports
-> Distilled from 5 source document(s) in `source-material/sports/southlake-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-27.
+> Distilled from 5 source document(s) in `source-material/sports/southlake-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2027-01-01.
 **Documents:** College Commitments 2024-2026, College Commitments Class of 2027, Program and Championship Ledger 2026, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Standings 2020-2026
 
 
@@ -863,9 +863,11 @@ Retrieved 2026-12-27 by the `/wells-fargo-cup` skill, for the planned SouthLake 
 
 **Outside the window, so not on the card.** The Winning Record card's titles (football 2017, boys lacrosse 2018 and 2019) and its 2019 football and 2020 girls swimming runner-up finishes all came before the 2020–21 season, the first one in the table.
 
+Seen 2027-01-01 (plan `cuprefresh`): the NCISAA moved its 2025–26 table to its own page, `past-champions-2025-2026/`, and `current-champions/` now shows the unfinished 2026–27 season. The source link below is updated, and every 2025–26 row on the moved page still matches the ledger.
+
 **Sources.**
 
-- https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
+- https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2024-2025/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/pastchampions2023-2024/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2022-2023/
@@ -948,9 +950,9 @@ Dropped: none. No other sport reached a state final in these six seasons.
 - https://www.maxpreps.com/nc/huntersville/southlake-christian-academy-eagles/basketball/23-24/roster/
 - https://www.maxpreps.com/nc/huntersville/southlake-christian-academy-eagles/football/25-26/roster/
 - https://www.maxpreps.com/nc/huntersville/southlake-christian-academy-eagles/lacrosse/24-25/roster/
-- https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/history/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2024-2025/
+- https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2020-2021/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2021-2022/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2022-2023/

@@ -314,7 +314,9 @@
       ],
       "auto": [],
       "review": [
-        { "file": "src/data/schoolGlance/<slug>.ts", "field": "History entries that restate a Cup win or a season's title count (for Davidson Day: 2024, the 2A Cup and seven titles)", "why": "School at a Glance History restates the ledger's place and the season's titles, so a corrected ledger row must move it too (plan addschoolglancedd)" }
+        { "file": "src/data/schoolGlance/<slug>.ts", "field": "History entries that restate a Cup win or a season's title count (for Davidson Day: 2024, the 2A Cup and seven titles)", "why": "School at a Glance History restates the ledger's place and the season's titles, so a corrected ledger row must move it too (plan addschoolglancedd)" },
+        { "file": "src/data/sportsPrograms/<slug>.ts", "field": "sentences that restate the Cup outside the Cup card (for Davidson Day: record.seasonDetail 2023–24 and honors, Cups in 2019–20 and 2023–24; for Charlotte Catholic: the offered stat tile and honors, 10 Cups; for Charlotte Latin: honors, eighteen Cups, most recently in 2019; for Charlotte Country Day: honors, won ten times, most recently 2021–22)", "why": "the counts are all-time figures from the school or the association, so update one only from that source, never by adding one to it (plan cuprefresh)" },
+        { "file": "src/data/collegeSupportPrograms/<slug>.ts", "field": "sentences that restate the Cup (for Charlotte Catholic: 10 Wells Fargo Cups, twice)", "why": "the count comes from the NCHSAA's all-time list, as on the Sports card (plan cuprefresh)" }
       ],
       "commands": [
         "npm run check:cup"

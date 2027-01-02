@@ -56,9 +56,11 @@ Retrieved 2026-11-02 by the `/wells-fargo-cup` skill, for the planned Hickory Gr
 - **Three school URLs moved.** `https://www.hgchristian.org/athletics`, `/athletics/new-coaches-and-teams` and `/athletics/records-and-titles/` all redirect to `https://www.hgchristian.org/athletics-home`. The records and coaches now live on the three season pages.
 - **Some coaches have changed since the app's roster was written.** The Spring Sports page names Brittany Balser for softball, and the Winter Sports page names Meredith Gentili for swimming and Rachel Little for varsity winter cheer. The Coaching card is outside this plan.
 
+Seen 2027-01-01 (plan `cuprefresh`): the NCISAA moved its 2025–26 table to its own page, `past-champions-2025-2026/`, and `current-champions/` now shows the unfinished 2026–27 season. The source link below is updated, and every 2025–26 row on the moved page still matches the ledger.
+
 **Sources.**
 
-- https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
+- https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2024-2025/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/pastchampions2023-2024/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2022-2023/

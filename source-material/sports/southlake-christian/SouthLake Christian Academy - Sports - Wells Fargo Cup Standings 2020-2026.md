@@ -40,9 +40,11 @@ Retrieved 2026-12-27 by the `/wells-fargo-cup` skill, for the planned SouthLake 
 
 **Outside the window, so not on the card.** The Winning Record card's titles (football 2017, boys lacrosse 2018 and 2019) and its 2019 football and 2020 girls swimming runner-up finishes all came before the 2020–21 season, the first one in the table.
 
+Seen 2027-01-01 (plan `cuprefresh`): the NCISAA moved its 2025–26 table to its own page, `past-champions-2025-2026/`, and `current-champions/` now shows the unfinished 2026–27 season. The source link below is updated, and every 2025–26 row on the moved page still matches the ledger.
+
 **Sources.**
 
-- https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
+- https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2024-2025/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/pastchampions2023-2024/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2022-2023/

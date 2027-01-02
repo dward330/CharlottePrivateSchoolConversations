@@ -55,9 +55,11 @@ Left alone: small record differences between the card and the bracket (volleybal
 
 **Reach limits.** Golf and track team tables were not read: `ncisaa.shotstat.com` did not resolve, and most track seasons link no results. Girls tennis 2021 is a single runner-up, so it stays off the list under the usual bar. Term totals leave at most 20 spring points unexplained in 2021–22, 42.5 in 2023–24 and 22.5 in 2025–26, and 37.5 is 2020–21's whole spring, so a title or runner-up finish cannot hide in any of them. In fall 2020–21, volleyball's quarterfinal leaves at most 22.5.
 
+Seen 2027-01-01 (plan `cuprefresh`): the NCISAA moved its 2025–26 table to its own page, `past-champions-2025-2026/`, and `current-champions/` now shows the unfinished 2026–27 season. The source link below is updated, and every 2025–26 row on the moved page still matches the ledger.
+
 Sources:
 
-- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
+- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
 - 2024–25 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2024-2025/
 - 2023–24 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/pastchampions2023-2024/
 - 2022–23 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2022-2023/

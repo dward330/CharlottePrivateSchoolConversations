@@ -154,6 +154,13 @@
       </dl>
     </div>
     <div class="skill">
+      <div class="head"><span class="cmd">/wells-fargo-cup</span><span class="tag">writes no code</span></div>
+      <p class="job">Refreshes the Wells Fargo Cup for every school at once: compares every standings row and link we show with the associations' live tables, and plans a correction or the yearly move to a new finished season. The same command adds the card to a school without it; the full entry is under Adding coverage below.</p>
+      <dl>
+        <dt>Run it when</dt><dd>Late June or July, September and January. Add a school's name to check where that school's points come from as well.</dd>
+      </dl>
+    </div>
+    <div class="skill">
       <div class="head"><span class="cmd">/consistency-self-scan [school]</span><span class="tag">writes no code</span></div>
       <p class="job">Scans every school page for places where the app contradicts itself: a headline that disagrees with its list, one fact stated two ways in two cards, a Compare cell that disagrees with the school page. Diagnoses each against the live source.</p>
       <dl>
@@ -258,12 +265,12 @@
       </dl>
     </div>
     <div class="skill">
-      <div class="head"><span class="cmd">/wells-fargo-cup &lt;school&gt;</span><span class="tag">writes no code</span></div>
-      <p class="job">Adds the next school to the Sports area's Wells Fargo Cup card: re-verifies that school's rows in the shared ledger against the association's own published tables and builds its "where the points come from" list, which stays empty when one sport that never reached a final earned more points than all the listed sports together.</p>
+      <div class="head"><span class="cmd">/wells-fargo-cup [school]</span><span class="tag">writes no code</span></div>
+      <p class="job">Adds a school to the Sports area's Wells Fargo Cup card, or refreshes the Cup when the school already has the card or you name no school. Adding re-verifies that school's rows in the shared ledger against the association's own published tables and builds its "where the points come from" list, which stays empty when one sport that never reached a final earned more points than all the listed sports together.</p>
       <dl>
-        <dt>Run it when</dt><dd>A school in the app has no Cup card. Every roster school had one as of November 2026, so this now serves a newly added school.</dd>
-        <dt>It produces</dt><dd>A go/no-go with the computed headline, tiles and table rows, the verified record, and a <code>/plan</code> handoff.</dd>
-        <dt>It never</dt><dd>Types a computed figure, or trusts an AI report over the association's tables.</dd>
+        <dt>Run it when</dt><dd>A high school in the app has no Cup card, which today means a newly added one. Or to check the Cup we show: in late June or July, once both associations have posted their final standings; in September, for late corrections; and in January, when last season's table moves to a new page.</dd>
+        <dt>It produces</dt><dd>When adding: a go/no-go with the computed headline, tiles and table rows, the verified record, and a <code>/plan</code> handoff. When refreshing: a read-only script compares every ledger row and link with the NCISAA's live tables, the NCHSAA's posts are read by hand, and the run ends in one of three outcomes. A <b>season roll</b> shows each school's place, Cups won and best finish before and after, then asks you. A <b>correction</b> goes to <code>/plan</code>. <b>Nothing to change</b> prints the newest standings and writes no files.</dd>
+        <dt>It never</dt><dd>Types a computed figure, trusts an AI report over the association's tables, puts an unfinished season on a page, or rolls to a new season without asking you. The card keeps six seasons, so a roll drops the oldest, and a title can leave with it.</dd>
       </dl>
     </div>
     <div class="skill">

@@ -164,10 +164,10 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Charlotte Latin School](sports/charlotte-latin.md) — 20 docs
 - [Charlotte Preparatory School](sports/charlotte-prep.md) — 2 docs
 - [Covenant Day School](sports/covenant-day.md) — 19 docs
-- [Davidson Day School](sports/davidson-day.md) — 21 docs
+- [Davidson Day School](sports/davidson-day.md) — 22 docs
 - [Gaston Day School](sports/gaston-day.md) — 5 docs
 - [Hickory Grove Christian School](sports/hickory-grove-christian.md) — 6 docs
-- [Providence Day School](sports/providence-day.md) — 22 docs
+- [Providence Day School](sports/providence-day.md) — 23 docs
 - [SouthLake Christian Academy](sports/southlake-christian.md) — 5 docs
 - [Trinity Episcopal School](sports/trinity-episcopal.md) — 2 docs
 
@@ -233,4 +233,4 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 
 
 ## Data layer
-- `src/data/schools.json` — 654 documents across 16 topics and 14 schools.
+- `src/data/schools.json` — 656 documents across 16 topics and 14 schools.

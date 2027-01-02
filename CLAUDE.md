@@ -344,6 +344,14 @@ ledger (`src/data/wellsFargoCup.ts`) drives every headline, tile and table throu
 `src/lib/wellsFargoCup.ts`, and a `cup` key in a school's module is what turns the card on.
 `/wells-fargo-cup` adds each later school, then hands off to `/plan`.
 
+**With no school named, or a school that has the card, the same command refreshes the Cup** (plan
+`cuprefresh`, 2027-01-01). Its read-only `standings.mjs` compares every NCISAA ledger row and every
+cited standings link with the association's live pages; the NCHSAA is read by hand. **Only a
+finished season enters the ledger**, once both associations have posted their finals, and the
+window stays six seasons, so the oldest drops. That roll is always the user's call. Never cite
+`current-champions/` for a finished season: the page moves on mid-season and the link then opens
+the wrong year.
+
 **Figures come only from the association's own published tables.** An AI report is a lead
 to check, never a source: the report behind the design matched 10 of 60 official cells, so
 its "six straight" is wrong, and Providence Day won 5 of 6. Computed figures are never
