@@ -1,7 +1,7 @@
 ---
 name: allseniorsjan27
 title: Every high school's current seniors (Class of 2027) brought up to date after the fall signing period — 24 → 107 public commitments across twelve College Pipeline cards and the "Current seniors committed" Compare row
-status: english-done
+status: in-progress
 phases: 2
 created: 2027-01-02
 branch: feat/allseniors-jan27
@@ -281,3 +281,16 @@ after pass 3. Nothing is open, and nothing was fixed without a re-review.
 **Where Phase 2 starts:** the splices are done on this branch. Each locale has 31 units in `sports` and 8
 in `metric-values` with English text and no translation. Run the splices one locale at a time if they are
 needed again: `i18n_splice_work.mjs` uses one shared scratch file, and two at once break each other.
+
+### Phase 2, 2027-01-02
+
+- All 39 units (31 `sports`, 8 `metric-values`) are translated in the nine prose locales. Each starts from
+  the approved translation on `main`; only the sentences whose English changed were rewritten. The three
+  shared Class of 2027 sentences use one text per locale, and the Compare row is named by that locale's own
+  label. Italian, Haitian Creole and Hindi had left that name in English on the Gaston Day card.
+- **The two new sport labels follow each locale's sport column.** Hindi and Farsi keep most sport names in
+  English there (`Volleyball`, `Swimming`), so `Beach Volleyball` and `Acrobatics & Tumbling` stay English in
+  those two. The other seven translate both. Existing English keeps, such as `Swimming` in Spanish, were not
+  changed.
+- Browser check (es, hi, ar): all twelve Compare counts, the College Pipeline card on Charlotte Catholic and
+  Gaston Day, and the roster rows on Carmel Christian.
