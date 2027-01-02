@@ -293,3 +293,18 @@ The review fixes added English the Phase 2 steps do not mention:
 - **`sports`, Providence Day.** Eight new Winning Record row notes (Boys and Girls Track & Field, Boys and Girls Cross Country, Girls Tennis, Boys Tennis, Boys Lacrosse, Girls Golf), and the girls swimming note and season detail without the "by 88".
 - **`financial-aid-report`, Country Day.** The source line gained a link; check whether the extractor reads it.
 - **Design page.** The Cup and Winning Record cards were hand-edited ahead of the build (version `1798904714-0881`), so the Phase 2 re-capture replaces that text with the built page.
+
+### Phase 2, 2027-01-02
+
+- **Spliced by stamp:** 17 strings per locale (sports 13, college-support 3, school-at-a-glance 1, financial-aid-report 1, less
+  one the extractor reports as empty). Every dropped string is one of this plan's edits, and no carried translation changed.
+  The `financial-aid-report` source line is not extracted, so its new link needed nothing.
+- **Outside the plan: the splice could not run.** The extractor stops on a field it cannot classify, and three Start Here
+  wizard codes (`ratioOf`, `serves`, `onlyFor`, from #681) had never been classified. They are skip fields now, in
+  `scripts/i18n_fields.mjs`.
+- **Kreyòl, the farm line:** "330 kawo tè" became "330 akr". A kawo is a different, larger unit, and the School at a Glance
+  card already said "akr".
+- **`check:digits`:** one item, left as it is. Arabic writes "2 of 11 events" with its dual form, as the reviewed line did.
+- **Audits:** `audit:rtlpunct` ran as a full sweep (`SportsProgram.tsx` and the catalogs changed), and `audit:mobile` on the
+  three schools the new text touches, in Telugu, French and Hindi. The date and money sweeps were skipped: the new text
+  holds no date and no money, and `check:dates` and `check:moneytext` pass.
