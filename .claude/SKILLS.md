@@ -27,7 +27,7 @@
 | 🎙️ | [`admissions-episode`](#admissions-episode) | One school's admissions → podcast | ❌ Generates files | Single |
 | 🗓️ | [`admissions-refresh`](#admissions-refresh) | One school's admissions (or all 14) → live-site check → refresh plan; no section yet → go/no-go → build plan | ❌ Never | — |
 | ☀️ | [`summer-refresh`](#summer-refresh) | One school's summer area (or a sweep of all) → live summer pages → season roll or same-season correction across ten surfaces, or the builder for a school without it → refresh plan; no section yet → go/no-go → build plan | ❌ Never | — |
-| 📚 | [`course-offerings`](#course-offerings) | One school's course cards → each level's own source (catalog PDF, flipbook, tiles, division pages) → a new edition or a changed list across every surface → refresh plan; a missing level → go/no-go → add-level plan; no section yet → go/no-go → build plan | ❌ Never | — |
+| 📚 | [`course-offerings`](#course-offerings) | One school's course cards → each level's own source (catalog PDF, flipbook, tiles, division pages) → a new edition or a changed list across every surface → refresh plan (`--all` does that for every school); a missing level → go/no-go → add-level plan; no section yet → go/no-go → build plan | ❌ Never | — |
 | 🌍 | [`global-exposure`](#global-exposure) | Deep-research prompt → verified Global Exposure plan | ❌ Never | — |
 | 🧩 | [`learning-support`](#learning-support) | The school's own live site → two research passes → go/no-go → Learning Support plan | ❌ Never | — |
 | 🎧 | [`learning-support-episode`](#learning-support-episode) | One school's Learning Support → podcast | ❌ Generates files | Single |
@@ -598,7 +598,7 @@ a student, or deploy.
 **Build, extend or refresh one school's Course Offerings area (the Lower, Middle and Upper
 School course cards) from the school's own course lists, and hand the work to `/plan`.**
 
-`.claude/skills/course-offerings/SKILL.md` · added 2027-01-02 · supporting files:
+`.claude/skills/course-offerings/SKILL.md` · added 2027-01-02 · updated 2027-01-02 (`--all` is now the full refresh for every school; the light check moved to `--all --editions-only`) · supporting files:
 `sources.md` (where each school publishes each level's courses, how it is read and counted, and
 what went wrong last time; updated by every run) and `survey.mjs` (a read-only report that
 picks the mode and prints the go / no-go bar)
@@ -613,8 +613,9 @@ than re-found each time.
 **Use it when** a school may have posted next year's catalog or changed its course pages:
 `/course-offerings <school>`, "refresh <school>'s course offerings", "has <school> posted next
 year's course catalog". Use it to add a level a school has no card for ("add the Lower School
-courses for <school>"). Run `/course-offerings --all` in February, May and September to see
-which schools have posted a new edition. `/add-school`'s plan follows its *Build mode* for a
+courses for <school>"). Run `/course-offerings --all` in February, May and September to
+refresh every school at full depth, or `/course-offerings --all --editions-only` for a quick
+look at which schools have posted a new edition. `/add-school`'s plan follows its *Build mode* for a
 new school.
 
 | Step | What it does |
@@ -631,7 +632,8 @@ new school.
 | **9** | Reports, then invokes `/plan` as `<short slug>courses`. With no differences, says so in one line and stops. |
 | **Add-level** | Researches the one level with all six checks, decides its grain, compares it with the thinnest card shipped at that level, and gives GO, GO-thin (the user decides) or NO-GO (a confirmed absence, recorded). On a GO the brief appends the division and adds a NEW flag. |
 | **B1–B8** | **Build mode**: the levels and the school's own grade bands, the sources, each level's grain, the count rule, re-verification, a go / no-go (at least one level with a named list), records and a build brief with the wiring list. |
-| **`--all`** | For every school: does each level's link still resolve, which edition is posted, and is a missing level now published. One shared record; names the schools due a full run. |
+| **`--all`** | The **full refresh for every school**, one after another (user, 2027-01-02: a light sweep does not get all the data). Each school gets the whole single-school pass; only a file with the same hash as the record is skipped. Progress is saved after every level in `reports/course-offerings/all/PROGRESS.md`, so a run picks up where it stopped. New editions and gone sources are put to the user in one round at the end, then one plan, `allcourses<mon><yy>`. |
+| **`--all --editions-only`** | The quick check: does each level's link still resolve, which edition is posted, and is a missing level now published. One shared record; names the schools due a full run. It cannot say a school is unchanged. |
 
 > **⚠️ "Not published" has been wrong at five of fourteen schools.** Covenant Day, Charlotte
 > Latin, Carmel Christian, Hickory Grove and Trinity were each first recorded as publishing
