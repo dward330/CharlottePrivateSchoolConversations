@@ -247,5 +247,6 @@ NCHSAA, Spring: Baseball, Lacrosse, Men's Golf, Men's Tennis, Men's Volleyball, 
 | Lacrosse | Girls | 2025, 2026 | — |
 | Swimming | Girls | 2026 | — |
 | Basketball | Boys | — | 2024, 2026 |
+| Basketball | Girls | — | 2024, 2026 |
 
 Track and cross country are not listed: the design calls them recurring point sources, but no retrieved source supports that for PD.

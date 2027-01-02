@@ -241,3 +241,18 @@ order in `schools.json` and put back date-only note changes. Confirm no `## Meth
 ## Open questions
 
 None.
+
+## Implementation notes
+
+### Phase 1, 2027-01-02
+
+- **Step 3 check:** every Cup list entry at all 11 schools has at least one title year or two runner-up years, so the
+  new sentence is true everywhere.
+- **Step 7, biochemistry line: worded differently from the plan.** The plan's "an AP or IB HL science or computer
+  science course" is wider than the guide (record L3102–3104), which names five courses and not AP Chemistry, for one.
+  The line now names the guide's own list.
+- **Step 2:** the design page also gained the Girls Basketball row in "Where Providence Day's points come from", since
+  the same data entry draws it.
+- **Step 11:** the Country Day arts Method note is past the generated note's 45,000-character cap, so that note did not
+  change. Date-only notes and the reordered `schools.json` were put back.
+- **`/add-school` reread:** nothing needed to change. No area, card, Compare row or skill was added.

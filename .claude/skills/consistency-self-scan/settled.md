@@ -289,7 +289,7 @@ The parent appends newly verified "not a conflict" groups here through the round
 | Charlotte Country Day | teams | 72 / 55 | School's count vs chips; footnote names both bases |
 | Charlotte Country Day | institutions | 1 / 150 | A merit detail vs reps hosted |
 | Charlotte Country Day | seniors | 27 / 32 / 141 | Ratio, UNC admits, Class of 2026 |
-| Charlotte Country Day | students | 12 / 15 / 10 / 20 / 17 / 1 / 341 / 347 | Trip groups, MUNCH 2026/2025, 1:1 support, and the two attributed aid counts |
+| Charlotte Country Day | students | 12 / 15 / 10 / 20 / 17 / 1 / 341 / 347 / 1745 / 56 | Trip groups, MUNCH 2026/2025, 1:1 support, the two attributed aid counts, enrollment, and the 1945–48 school size in the history card |
 | Providence Day | teams | 66 / 56 | Footnote explains the basis |
 | Providence Day | institutions | 13 / 8 / 150 / 77 | Different facts; 383 left the group when R8 stopped reading the all-levels commit row (plan consistency7) |
 | Providence Day | seniors | 179 / 35 | 179 ÷ 5 = 35.8; the 35 is the school's own per-class figure |

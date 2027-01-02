@@ -102,6 +102,7 @@ export const providenceDay: SportsProgram = {
       { sport: 'lacrosse', gender: 'girls', season: 'spring', titleYears: [2025, 2026] },
       { sport: 'swimming', gender: 'girls', season: 'winter', titleYears: [2026] },
       { sport: 'basketball', gender: 'boys', season: 'winter', titleYears: [], runnerUpYears: [2024, 2026] },
+      { sport: 'basketball', gender: 'girls', season: 'winter', titleYears: [], runnerUpYears: [2024, 2026] },
     ],
     sources: [
       { label: 'NCISAA Wells Fargo Cup standings, 2025–26', url: `${CUP_BASE}past-champions-2025-2026/` },
@@ -114,6 +115,7 @@ export const providenceDay: SportsProgram = {
       { label: 'NCISAA sport list', url: 'https://www.ncisaa.org/sports/' },
       { label: 'High School OT — 2025–26 NCISAA champions in every sport', url: CHAMPS },
       { label: 'WBTV — 2025 football state final', url: 'https://www.wbtv.com/2025/11/22/providence-day-tops-christian-42-6-ncisaa-division-i-state-championship/' },
+      { label: 'NCISAA playoff results archive', url: 'https://archives.ncisaa.org/' },
     ],
   },
 

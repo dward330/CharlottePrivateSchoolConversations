@@ -580,7 +580,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
       },
       {
         label: 'Sciences',
-        text: '**Organic Chemistry** and **Physical Computational Biochemistry** are one-semester electives taken after AP. Organic Chemistry is for students who have finished AP or IB Chemistry. **AP Physics 1** replaced Honors Physics in 2026–27. The 2026–27 profile says it is now the course students take before AP Physics C.',
+        text: '**Organic Chemistry** and **Physical Computational Biochemistry** are one-semester electives. Organic Chemistry is for students who have finished AP or IB Chemistry. Physical Computational Biochemistry needs one of these courses, taken first: Organic Chemistry, AP Physics, AP Biology, AP Computer Science, or IB HL Biology or Chemistry. All but Organic Chemistry can also be taken at the same time. **AP Physics 1** replaced Honors Physics in 2026–27. The 2026–27 profile says it is now the course students take before AP Physics C.',
       },
       {
         label: 'Computer science',
@@ -588,7 +588,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
       },
       {
         label: 'World language',
-        text: 'The ceiling is AP or IB HL across Chinese, French, Spanish and Latin. No post-AP language seminar is listed, and German has dropped out of the roster since 2015–16.',
+        text: 'The ceiling is AP or IB HL in French, Spanish and Latin. In Chinese it is IB Chinese, at the IB’s beginner level (ab initio). No post-AP language seminar is listed, and German has dropped out of the roster since 2015–16.',
       },
       {
         label: 'Beyond campus',
@@ -806,7 +806,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
           '**IB Diploma Programme** — the school says it was the **first school in North Carolina** to offer it, or the first private school, as its history page puts it. **26 seniors in the Class of 2027** take the full diploma from junior year. Its five-year pass rate is 88%. For a student whose strengths do not fit the AP model, it is a second clear path to the hardest course load. It also has an Extended Essay built in.',
           '**Senior Externship** — a January job-shadowing program that started in 2017. The school says it works with **175+ local employers across 20+ industries**, and also gives the numbers as 100+ employers in 20 industries. In a recent year **136 seniors** were placed with 68 Charlotte-area employers. Most hosts were current and past parents and alumni.',
           '**Science Outreach Program** — rising juniors and seniors work with science professors at local institutions on primary research over the summer, then present at the annual Science Symposium.',
-          '**Weddington Farm** — a **330-acre living classroom** with crops, farm animals, beekeeping, mushroom farming and a ten-mile trail system. It is used for lessons in green farming, ecology and starting a business.',
+          '**Our Farm** (also called Weddington Farm) — a **330-acre living classroom** with crops, farm animals, beekeeping, mushroom farming and an eight-mile trail system. It is used for lessons in green farming, ecology and starting a business.',
           '**Special Olympics Mecklenburg County Spring Games** — the Upper School has paused classes for two days every April **since 1984** to host them. To an admissions office, a 40-year commitment by the whole school reads very differently than a service club.',
         ],
         note:
@@ -832,6 +832,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
       { label: '2025–26 School Profile (memberships)', url: PROFILE_2526 },
       { label: 'Collegiate athletics', url: 'https://www.charlottecountryday.org/cd-experience/athletics/collegiate-athletics' },
       { label: 'International Studies', url: 'https://www.charlottecountryday.org/cd-education/international-studies' },
+      { label: 'Our Farm', url: 'https://www.charlottecountryday.org/cd-experience/beyond-the-classroom/weddington-farm' },
     ],
   },
 

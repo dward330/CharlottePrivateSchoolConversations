@@ -79,7 +79,7 @@ export const charlotteCountryDay: SportsProgram = {
       },
     ],
     footnote:
-      'Middle School splits several sports into Green and White squads. The school’s figure of 72 teams in 26 sports counts boys’ and girls’ programs separately. Its team directory shows roughly 65, because the two count teams in different ways. Country Day runs two campuses: Cannon (Upper/Lower School and main athletics) and Bissell (Middle School).',
+      'Middle School splits several sports into Green and White squads. The school’s figure of 72 teams in 26 sports counts boys’ and girls’ programs separately. Its team directory shows roughly 65, because the two count teams in different ways. Country Day’s teams are based on two campuses: Cannon (Upper/Lower School and main athletics) and Bissell (Middle School).',
     sources: [
       { label: 'charlottecountryday.org — Athletics', url: ATHLETICS },
       {
@@ -569,8 +569,8 @@ export const charlotteCountryDay: SportsProgram = {
         text: "Two on-campus sports-medicine facilities, anchored by the O'Leary Sports Medicine Center, which the school compares to top college centers",
       },
       {
-        label: 'S&C staff',
-        text: '2 full-time coaches with dedicated centers in both Harris Performance Gym and Bruton Smith; 6 performance and sports-medicine specialists overall',
+        label: 'Sports performance',
+        text: 'A Director of Sports Performance, with dedicated centers in both Harris Performance Gym and Bruton Smith. The school counts 6 performance and sports-medicine specialists in all.',
       },
     ],
     careNote:
@@ -580,6 +580,11 @@ export const charlotteCountryDay: SportsProgram = {
         label: 'charlottecountryday.org — Sports Medicine',
         url: 'https://www.charlottecountryday.org/cd-experience/athletics/sports-medicine',
       },
+      {
+        label: 'charlottecountryday.org — Sports Performance',
+        url: 'https://www.charlottecountryday.org/cd-experience/athletics/sports-performance',
+      },
+      { label: 'charlottecountryday.org — Athletics', url: ATHLETICS },
       { label: 'Little — Country Day athletics project', url: 'https://www.littleonline.com/work/project/charlotte-country-day-school/' },
       { label: 'OrthoCarolina — sports affiliates', url: 'https://www.orthocarolina.com/listings/sports-affiliates' },
       {

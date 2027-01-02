@@ -1252,6 +1252,20 @@ now reads 27–5 (MaxPreps), and its bar reads 75–21 (.781). The 24–7 is fro
 Win-Loss Records PDF, citing HighSchoolOT's 2025 bracket; the two sources disagree, and by the
 user's ruling MaxPreps wins. Nothing on this school's card changes.
 
+### Re-verification 2027-01-02 (plan consistency11, self-scan)
+
+Read in Claude in Chrome:
+
+- https://www.charlottecountryday.org/cd-experience/athletics : "6 Performance and Sports Medicine specialists" and "Five full-time
+ athletic trainers support sports-related injuries for all our student-athletes."
+- https://www.charlottecountryday.org/cd-experience/athletics/sports-medicine : "Five full-time athletic trainers", five named.
+ The figure 6 and a count of strength coaches are not on this page.
+- https://www.charlottecountryday.org/cd-experience/athletics/sports-performance and
+ https://www.charlottecountryday.org/cd-experience/athletics/athletics-directory : one performance staff member is listed,
+ "Stefan Montanez, Director of Sports Performance".
+- So 5 trainers + 1 director = the school's 6. The "2 full-time S&C coaches" in the body above
+ comes from the June 2026 Sports Medicine and Performance PDF and is on none of these pages.
+
 
 ---
 
@@ -1593,6 +1607,7 @@ Country Day's list totals 155 state championships, which matches the Sports Offe
 - https://www.charlottecountryday.org/cd-experience/athletics/live-stream
 - https://www.charlottecountryday.org/cd-experience/athletics/news-details/~board/athletics-news/post/coach-brad-touma-national-interscholastic-lacrosse-coaches-association-hall-of-fame-honoree
 - https://www.charlottecountryday.org/cd-experience/athletics/sports-medicine
+- https://www.charlottecountryday.org/cd-experience/athletics/sports-performance
 - https://www.charlottecountryday.org/cd-experience/athletics/teams/athletics-team
 - https://www.charlottecountryday.org/news-events/news-details-page/~board/athletics-news/post/student-athletes-commit-to-college-athletic-programs1
 - https://www.charlottecountryday.org/news-events/news-details-page/~board/athletics-news/post/student-athletes-commit-to-college-athletic-programs2
