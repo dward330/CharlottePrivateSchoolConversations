@@ -348,9 +348,9 @@ ledger (`src/data/wellsFargoCup.ts`) drives every headline, tile and table throu
 `cuprefresh`, 2027-01-01). Its read-only `standings.mjs` compares every NCISAA ledger row and every
 cited standings link with the association's live pages; the NCHSAA is read by hand. **Only a
 finished season enters the ledger**, once both associations have posted their finals, and the
-window stays six seasons, so the oldest drops. That roll is always the user's call. Never cite
-`current-champions/` for a finished season: the page moves on mid-season and the link then opens
-the wrong year.
+window stays six seasons, so the oldest drops. That roll is always the user's call. Cite a finished
+season at its own page, and at `current-champions/` only while it has none: that page moves on
+mid-season, and the link then opens the wrong year.
 
 **Figures come only from the association's own published tables.** An AI report is a lead
 to check, never a source: the report behind the design matched 10 of 60 official cells, so

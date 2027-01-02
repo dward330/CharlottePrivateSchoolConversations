@@ -536,7 +536,8 @@ for (const s of STRUCTURED) {
     w('  match. A new season or a ledger correction moves them.')
     w('- **Finished seasons only, six at a time.** A new season goes in only when both associations')
     w('  have posted their final tables, and the oldest one then drops. An unfinished season never')
-    w('  enters the ledger. A season\'s source link is its own page, never `current-champions/`.')
+    w('  enters the ledger. A season\'s source link is its own page, or `current-champions/` only')
+    w('  while it has none.')
     w()
     // Standing rule set 2026-10-26 with the 247 rank columns (plan recruitranks).
     // Lives here so a new school's /add-school pass knows the field exists and

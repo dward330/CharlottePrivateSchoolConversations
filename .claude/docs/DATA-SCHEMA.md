@@ -340,7 +340,8 @@ associations' live tables. These rules travel with it:
   match. A new season or a ledger correction moves them.
 - **Finished seasons only, six at a time.** A new season goes in only when both associations
   have posted their final tables, and the oldest one then drops. An unfinished season never
-  enters the ledger. A season's source link is its own page, never `current-champions/`.
+  enters the ledger. A season's source link is its own page, or `current-champions/` only
+  while it has none.
 
 **`pipeline.roster[].rank247` holds the 247Sports Composite rank, and nothing else.**
 It renders as the 247 Nat'l / 247 State columns of the commitment roster; the columns

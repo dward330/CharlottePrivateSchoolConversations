@@ -13,14 +13,16 @@
  *   - LINKS: a cited page that prints a different season from the one in its label.
  *     That is how a moved link shows up: on 2027-01-01 the "2025–26" link on 11
  *     school pages opened the 2026–27 table, still HTTP 200. Also a season two schools
- *     cite at two URLs, and a season in CUP_SEASONS nobody cites;
+ *     cite at two URLs, and a card with no link for a season it has a row in;
  *   - ROWS: every NCISAA row in CUP_RECORDS against its page (class, place, tie,
- *     splits, total), a placed school missing from a class the app shows, and
+ *     splits, total), a placed school missing from a class the app shows, a school we
+ *     hold that is missing from another class (its "In 1A" cell), and
  *     CUP_DIVISION_LEADERS and CUP_FIELD_SIZES;
  *   - NEWEST SEASON: what current-champions/ shows, which terms are posted, and where
  *     the schools in the app stand.
  *
- * `--rows <season>` prints ledger-ready lines for 2A, 3A and 4A, for a season roll.
+ * `--rows <season>` prints ledger-ready lines for 2A, 3A and 4A, and for the 1A schools
+ * the ledger already names, for a season roll.
  * `--from <dir>` reads saved HTML instead of fetching. Each file is named after the
  * last part of its URL: past-champions-2024-2025.html, current-champions.html.
  *
@@ -138,6 +140,8 @@ const slugOf = (name) => slugByName.get(norm(name))
 
 /** season → url → the schools citing it there. */
 const cited = new Map()
+/** A school with a card → the seasons it links. */
+const citedBy = new Map()
 const noCard = []
 for (const s of manifest) {
   let program
@@ -146,6 +150,7 @@ for (const s of manifest) {
     program = Object.values(mod).find((v) => v && typeof v === 'object' && 'offered' in v)
   }
   if (!program?.cup) { if (BRANDS[s.slug]?.hasHighSchool !== false) noCard.push(s.name); continue }
+  citedBy.set(s.slug, new Set(program.cup.sources.map(({ label }) => LABEL.exec(label)?.[1])))
   for (const { label, url } of program.cup.sources) {
     const season = LABEL.exec(label)?.[1]
     if (!season) continue
@@ -182,6 +187,10 @@ for (const season of CUP_SEASONS) {
   }
   if (right.length > 1) finding(`${season}: schools cite ${right.length} different URLs: ${right.map(([u, s]) => `${u} (${s.join(', ')})`).join(' · ')}`)
 }
+for (const [slug, seasons] of citedBy) {
+  const missing = CUP_SEASONS.filter((s) => cited.has(s) && !seasons.has(s) && CUP_RECORDS.some((r) => r.school === slug && r.season === s && r.association === 'NCISAA'))
+  if (missing.length) finding(`${slug}: its card has no standings link for ${missing.join(', ')}`)
+}
 for (const season of cited.keys()) if (!CUP_SEASONS.includes(season)) finding(`${season}: cited by a school, but not in CUP_SEASONS`)
 if (!findings) console.log(`  ✓ all ${CUP_SEASONS.length} seasons: every link opens the season its label names`)
 
@@ -192,6 +201,8 @@ const ledger = CUP_RECORDS.filter((r) => r.association === 'NCISAA')
 const latest = CUP_SEASONS.at(-1)
 const notes = []
 let matched = 0
+for (const r of ledger) if (!CUP_SEASONS.includes(r.season)) finding(`${r.season} ${r.classification} ${CUP_SHORT_NAMES[r.school] ?? r.school}: a ledger row for a season not in CUP_SEASONS`)
+for (const l of CUP_DIVISION_LEADERS) if (l.association === 'NCISAA' && !CUP_SEASONS.includes(l.season)) finding(`${l.season} ${l.classification} ${l.school}: a leader for a season not in CUP_SEASONS`)
 for (const season of CUP_SEASONS) {
   const mine = ledger.filter((r) => r.season === season)
   const page = pageFor(season)
@@ -231,7 +242,8 @@ for (const season of CUP_SEASONS) {
   const have = new Set(mine.map((r) => r.school))
   for (const r of page.rows) {
     const slug = slugOf(r.name)
-    if (r.place === null || have.has(slug) || !(covered.has(r.cls) || roster.has(slug))) continue
+    // A school we hold needs its row in any class, or its cell reads as a dash, not "In 1A".
+    if (r.place === null || have.has(slug) || !(covered.has(r.cls) || slug)) continue
     finding(`${season} ${r.cls} ${r.name}: placed ${placeOf(r)} on the page, not in the ledger`)
   }
 
@@ -287,9 +299,11 @@ if (rowsSeason) {
     const sums = TERMS.reduce((n, t) => n + (r[t] ?? 0), 0) === (r.total ?? 0)
     return sums ? terms.map((t) => `, ${t}: ${r[t] ?? 0}`).join('') : ''
   }
+  // 1A only for a school the ledger already names: no school in the app plays there.
+  const wanted = page.rows.filter((r) => r.cls !== '1A' || slugOf(r.name))
   const line = (r, lead) => `association: 'NCISAA', classification: '${r.cls}', season: '${page.season}', place: ${r.place}, ${r.tied ? 'tied: true, ' : ''}points: ${r.total ?? 0}${lead ? '' : ', isEstimate: false'}${tail(r)} },`
   console.log(`\nROWS FOR ${page.season}${terms.length < 3 ? '  (UNFINISHED: never add these to the ledger)' : ''}\n\n  // CUP_RECORDS`)
-  for (const cls of CLASSES.slice(1)) for (const r of page.rows.filter((x) => x.cls === cls)) {
+  for (const cls of CLASSES) for (const r of wanted.filter((x) => x.cls === cls)) {
     const slug = slugOf(r.name)
     if (!slug) unnamed.push(r)
     if (r.place !== null) console.log(`  { school: ${q(slug ?? `NEW: ${r.name}`)}, ${line(r)}`)
@@ -301,10 +315,11 @@ if (rowsSeason) {
   }
   console.log('\n  // CUP_FIELD_SIZES')
   for (const cls of CLASSES.slice(1)) console.log(`  'NCISAA|${cls}': ${page.rows.filter((r) => r.cls === cls).length},`)
-  const blank = page.rows.filter((r) => r.cls !== '1A' && r.place === null)
+  const blank = wanted.filter((r) => r.place === null)
   console.log(`\n  No place, so no row: ${blank.map((r) => `${r.name} (${r.cls})`).join(', ') || 'none'}`)
   console.log(`  No CUP_SHORT_NAMES entry: ${unnamed.map((r) => `${r.name} (${r.cls}${r.place === null ? ', no place' : ''})`).join(', ') || 'none'}`)
-  console.log(`  1A: ${page.rows.filter((r) => r.cls === '1A').length} schools, not printed. No school in the app plays there`)
+  const inOneA = (rows) => rows.filter((r) => r.cls === '1A').length
+  console.log(`  1A: ${inOneA(page.rows)} schools, ${inOneA(wanted)} of them already in the ledger's name list and printed above`)
 }
 
 if (noCard.length) console.log(`\nHigh schools in the app with no Cup card: ${noCard.join(', ')}`)

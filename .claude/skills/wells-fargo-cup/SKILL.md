@@ -73,8 +73,8 @@ node --experimental-strip-types .claude/skills/wells-fargo-cup/standings.mjs
 ```
 
 It reports a school that is placed on a page and missing from the ledger, which is how a new
-school's rows show up. Add `--rows <season>` to print ledger-ready lines for 2A, 3A and 4A. It
-counts 1A schools without printing them, so **a new 1A school's tables are read by hand**. Exit 2
+school's rows show up. Add `--rows <season>` to print ledger-ready lines for 2A, 3A and 4A, and for
+the 1A schools the ledger already names. So **a new 1A school's tables are read by hand**. Exit 2
 means a page could not be read, and then nothing it printed counts as clean.
 
 The tables are plain HTML, so `curl` with a browser user agent works for a look at one page.
@@ -91,8 +91,10 @@ The tables are plain HTML, so `curl` with a browser user agent works for a look 
 
 **`current-champions/` moves on in the middle of a season.** It showed the final 2025–26 table on
 2026-11-06 and an unfinished 2026–27 table, fall points only, on 2027-01-01. The finished season
-moves to its own page, which the site's menu links. Never cite `current-champions/` for a
-finished season: the link keeps working and opens the wrong year, as it did on 11 school pages.
+moves to its own page, which the site's menu links. **Cite a finished season at its own page.**
+A `current-champions/` link keeps working and opens the wrong year, as it did on 11 school pages.
+Use it only while the finished season has no page of its own, and run refresh mode again in January
+to change it.
 **Every page prints its class and season in the text above each table**, so read that before
 trusting a table.
 
@@ -276,7 +278,8 @@ It reads the URLs from every school's own `cup.sources`, fetches each once plus
 
 - **LINKS:** a cited page that prints a different season from its label. A moved link is a
   correction, even when every figure is right.
-- **ROWS:** every NCISAA ledger row, the division leaders and the field sizes against the pages.
+- **ROWS:** every NCISAA ledger row, the division leaders and the field sizes against the pages,
+  and any school we hold that is placed in a class without a row, 1A included.
   "NOT COMPARED" means no page it read shows that season, so those rows are unchecked, not right.
   Two published rows that do not add up are known and print as notes, not findings.
 - **NEWEST SEASON:** `IN PROGRESS` or `ALL THREE TERMS POSTED`, and where our schools stand.
@@ -416,7 +419,8 @@ Hand `/plan` this table, filled in.
 | What moves | Where |
 |---|---|
 | `CUP_SEASONS`: add the new season, drop the oldest | `src/data/wellsFargoCup.ts` |
-| Rows and leaders: add the new season from `--rows <season>`, and remove the dropped one (`check:cup` fails on a row whose season is not in the list). The NCHSAA rows are typed from its post | same |
+| Rows and leaders: add the new season from `--rows <season>`, and remove the dropped one. `check:cup` fails on a leftover row, but only `standings.mjs` reports a leftover leader. The NCHSAA rows are typed from its post | same |
+| **The 1A rows it prints**, for schools already in the ledger that now play 1A. Without them their cells read as a dash instead of "In 1A" | same |
 | `CUP_FIELD_SIZES`, for 2A, 3A and 4A | same |
 | Schools new to a table: a short name, and a homepage confirmed by name and city in a browser | same, `src/data/highSchools.ts` and `High School Destinations.md` |
 | `CUP_SPORTS`, if an association added or dropped a sport (`https://www.ncisaa.org/sports/`). A new sport needs a `sports.cup.sport_*` key in all 10 language files | same |
@@ -426,19 +430,23 @@ Hand `/plan` this table, filled in.
 | The same file's 4A field-size rule. It expects every 4A school listed to have a ledger row, and fails if one finishes with no place | same |
 | Sentences that restate the Cup | R5 |
 
-**The season's link must be a page that will stay put.** If the finished table is still on
-`current-champions/`, it has no page of its own yet, so say in the plan that the link will move,
-and run this skill again in January.
+**In June or July the finished table is probably still on `current-champions/`,** with no page of its
+own. Cite it there, say in the plan that the link will move, and run this skill again in January.
 
 ### Known for the 2026–27 roll
 
 From the fall tables, read 2027-01-01. Delete this section once that roll ships.
 
 - Greensboro Day and Gaston Christian are in 4A. Forsyth Country Day is not.
-- Five schools have no name or homepage in the app: Liberty Christian Academy (3A), and Cape Fear
-  Christian Academy, Southeastern Christian, North Hills Christian School and Salem Christian
-  School (2A). Salem Christian may be Salem Baptist Christian School, already in the ledger, under
-  a new name. Check before adding it twice.
+- Four schools have no name or homepage in the app: Liberty Christian Academy (3A), and Cape Fear
+  Christian Academy, Southeastern Christian and North Hills Christian School (2A).
+- **Salem Christian School (2A) is not new.** It is Salem Baptist Christian School under its new name
+  (the note on that record in `src/data/highSchools.ts`), and the ledger holds it as
+  `salem-baptist`. The script lists it as having no name. If it has a place in the final table, keep
+  the slug and change its short name to Salem Christian in the roll itself, not before: the 2020–21
+  page prints "Salem Baptist", so an earlier change breaks that match.
+- Five schools already in the ledger are in 1A: Wayne Country Day, Statesville Christian, The
+  O'Neal School, The Burlington School and Friendship Christian.
 - Three 4A schools have no place yet: Gaston Christian, Saint Mary's and Carmel Christian. A school
   still unplaced in the final table gets no ledger row, and its `cup-finish` cell is empty. For
   Carmel Christian that also empties `cup-titles` and `cup-best`, which need all six seasons, so

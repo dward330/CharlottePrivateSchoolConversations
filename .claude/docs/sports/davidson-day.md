@@ -1555,7 +1555,7 @@ Retrieved 2027-01-01 with curl from the NCISAA's Current Standings page, while p
 
 **These are not final.** Only the fall column is filled in; winter and spring are blank for every school in all four classes. Nothing in this file belongs in the Cup ledger (`src/data/wellsFargoCup.ts`) or on a card, which hold finished seasons only. When the final 2026–27 table posts, its record replaces this file.
 
-This file holds 3A (Davidson Day, SouthLake Christian and Hickory Grove Christian) and 2A (Gaston Day). 4A is in Providence Day's file of the same name. Five schools in these two tables have no entry in the ledger's name list yet: Liberty Christian Academy in 3A, and Cape Fear Christian Academy, Southeastern Christian, North Hills Christian School and Salem Christian School in 2A.
+This file holds 3A (Davidson Day, SouthLake Christian and Hickory Grove Christian) and 2A (Gaston Day). 4A is in Providence Day's file of the same name. Four schools in these two tables are new to the ledger: Liberty Christian Academy in 3A, and Cape Fear Christian Academy, Southeastern Christian and North Hills Christian School in 2A. Salem Christian School in 2A is Salem Baptist Christian School under its new name, which the ledger holds as `salem-baptist`.
 
 A blank place is copied as "(blank)". The association prints 0 points for those schools. A dash in Winter and Spring means the cell was empty.
 
