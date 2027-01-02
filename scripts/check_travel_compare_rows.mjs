@@ -32,8 +32,12 @@
  *     the faith, Learning Support and Admissions rows their own gates place (an
  *     insert elsewhere shifts every overlay `[N]` path after it), all
  *     `compareOnly: true`;
- *   - every row lists the same school keys, including every school with a
- *     program, and a school with no program is null in all five rows;
+ *   - every row lists the same school keys, including every high school with a
+ *     program, and a school with no program is null in all six rows;
+ *   - a school that ends at grade 8 (`hasHighSchool: false` in brands.ts) has no
+ *     key at all: it is not a Compare column on this topic (COMPARE_K8_TOPICS in
+ *     src/lib/manifest.ts), so a cell for it could never show. Its ledger still
+ *     has to classify every destination (plan `globalrefresh`, 2027-01-02);
  *   - travel-trips: the label contains TRAVEL_YEAR; value = that year's trip
  *     count and sub = "<u> Upper School · <m> Middle School" (a zero side
  *     omitted), or null with no sub when the ledger has no such year;
@@ -46,8 +50,10 @@
  *   - travel-continents: the distinct-continent count, and the window sub-line;
  *   - every non-null cell carries a `quals` tooltip.
  *
- * ROLLOVER. When 2027–28 trips are published, bump TRAVEL_YEAR and the
- * travel-trips label together; this check fails until both move.
+ * ROLLOVER. TRAVEL_YEAR and the travel-trips label move together; this check
+ * fails until both do. Moving them is the user's call, asked by
+ * `/global-exposure --all` once at least half the schools with the area have
+ * posted the new year, because it empties the cell of every school that has not.
  *
  * Run: npm run check:travelrows  (chained into `npm run build`).
  * TRAVEL_DIR=<dir> points it at a copy of the ledgers, for negative tests.
@@ -103,6 +109,8 @@ const DIV_ORDER = ['LS', 'MS', 'US']
 const DIV_NAME = { LS: 'Lower School', MS: 'Middle School', US: 'Upper School' }
 
 const { VALUE_METRICS } = await import(path.resolve('src/data/metricValues.ts'))
+const { BRANDS } = await import(path.resolve('src/data/brands.ts'))
+const endsAtGrade8 = (slug) => BRANDS[slug]?.hasHighSchool === false
 
 const findings = []
 const programs = {}
@@ -207,9 +215,13 @@ for (const rowIdx of idx) {
   }
 
   for (const s of slugs) {
-    if (!(s in row.values)) findings.push(`${tag} ${s}: school has a program but no key in values`)
+    if (!endsAtGrade8(s) && !(s in row.values)) findings.push(`${tag} ${s}: school has a program but no key in values`)
   }
   for (const [s, v] of Object.entries(row.values)) {
+    if (endsAtGrade8(s)) {
+      findings.push(`${tag} ${s}: the school ends at grade 8, so Compare never shows this cell — remove its key`)
+      continue
+    }
     const d = derived[s]?.[row.key]
     const sub = row.subs?.[s]
     if (v != null && !row.quals?.[s]) findings.push(`${tag} ${s}: non-null cell "${v}" has no quals tooltip`)
@@ -237,5 +249,5 @@ if (findings.length) {
   process.exit(1)
 }
 console.log(
-  `check:travelrows — ${idx.length} rows × ${slugs.length} schools match the trip ledgers (${TRAVEL_YEAR})`,
+  `check:travelrows — ${idx.length} rows × ${slugs.filter((s) => !endsAtGrade8(s)).length} schools match the trip ledgers (${TRAVEL_YEAR})`,
 )

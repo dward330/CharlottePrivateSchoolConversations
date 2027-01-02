@@ -46,7 +46,7 @@ function readManifest() {
 
 /**
  * Compare-row topics left out of the floor. The user decided 2026-10-26 (plan
- * `globalcompare`) that the five Global Exposure rows do not count toward the
+ * `globalcompare`) that the Global Exposure rows (six now) do not count toward the
  * /add-school bar: the area is built by its own /global-exposure skill, and
  * counting it would make Hickory Grove 27/41 the floor and gate every candidate
  * on Global Exposure research.

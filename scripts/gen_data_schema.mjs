@@ -254,7 +254,7 @@ const STRUCTURED = [
   // that a K-12 school does not. Trinity Episcopal is its first occupant; see
   // the K-8 school shape section (§7) for what a K-8 page carries overall.
   { topic: 'high-school-placement', file: 'highSchoolPlacement.ts', reg: 'HIGH_SCHOOL_PLACEMENT_CARDS', root: 'HighSchoolPlacementProgram', dir: 'highSchoolPlacementPrograms' },
-  // On Compare since 2026-10-26 through five compareOnly `travel-*` rows; its
+  // On Compare since 2026-10-26 through six compareOnly `travel-*` rows; its
   // stat strip is still the topic's own data, never VALUE_METRICS.
   { topic: 'international-travel', file: 'internationalTravel.ts', reg: 'INTERNATIONAL_TRAVEL_CARDS', root: 'InternationalTravelProgram', dir: 'internationalTravel' },
   // On Compare since 2026-12-07 (plan `lscompare`) through sixteen compareOnly

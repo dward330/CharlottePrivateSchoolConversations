@@ -406,6 +406,9 @@ error state on the live site.
   school's nineteen `adm-*` Compare cells. Use it when only admissions dates may have moved.
 - `/transportation-and-carpool` — refreshes the Transportation & Carpool area alone, for a school
   that has it. Use it when only bus routes, fares or carpool rules may have moved.
+- `/global-exposure` — refreshes the Global Exposure area alone: trips, exchanges, sign-up dates and
+  its six `travel-*` Compare cells. Use it when a school may have posted next year's trips. A trip
+  page that came down after sign-up closed is normal there, never a dropped fact.
 - `/athlete-commits`, `/wells-fargo-cup`, `/nc-admissions-refresh` — the derived cards this
   skill leaves alone.
 - `.claude/plans/pdrevamp.md` — the run this skill was distilled from, with its

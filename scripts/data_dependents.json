@@ -237,12 +237,22 @@
         "src/data/internationalTravel/**"
       ],
       "auto": [
-        { "file": "src/lib/startFacts.ts", "what": "the Start Here wizard reads the travel-countries Compare cell; npm run check:wizard fails on a value it cannot read (plan startherewizard)" }
+        { "file": "src/lib/startFacts.ts", "what": "the Start Here wizard reads the travel-countries Compare cell; npm run check:wizard fails on a value it cannot read (plan startherewizard)" },
+        { "file": "src/data/metricValues.ts", "what": "the six travel-* Compare rows; npm run check:travelrows derives every value and the year sub-lines from the trip ledger and fails until they match. It does not read the tooltip prose, so a place a tooltip names is fixed by hand" },
+        { "file": "src/locales/en.json", "what": "wizard.topic.travel.how says the trip records cover \"two to five school years\"; npm run check:wizard fails when a school's ledger has more or fewer years, and the sentence then changes in all ten catalogs" }
       ],
       "review": [
-        { "file": "src/data/schoolGlance/<slug>.ts", "field": "the Students & Campus Countries of origin cell and the 2007 History entry (for Providence Day: 73 countries of family origin; the Global Studies Diploma's first year, 2007)", "why": "Global Exposure prints the same figures, so the two must match (plan addschoolglancepd)" }
+        { "file": "src/data/schoolGlance/<slug>.ts", "field": "the Students & Campus Countries of origin cell and the 2007 History entry (for Providence Day: 73 countries of family origin; the Global Studies Diploma's first year, 2007)", "why": "Global Exposure prints the same figures, so the two must match (plan addschoolglancepd)" },
+        { "file": "src/data/faithLife/charlotte-christian.ts", "field": "the Winterim mission trips entry (the 2027 list) and the packet link in its sources", "why": "the same Winterim packet lists the trips on both cards, so a new packet moves both" },
+        { "file": "src/data/metricValues.ts", "field": "the faith-mission-trips row (for Charlotte Christian: Offered, grades 9–12)", "why": "it restates mission trips that Global Exposure may also list; check:faithrows holds it to the faith card, not to the trip ledger" },
+        { "file": "src/data/collegeSupportPrograms/<slug>.ts", "field": "the Edge card: Cannon's Global Studies Certificate steps; Davidson Day's AFAR sites and years and its Global Studies Diploma rules (also its standout points and a tour question); Providence Day's Global Studies Diploma; Charlotte Christian's Winterim", "why": "College Support restates the credential, the dig sites and the program" },
+        { "file": "src/data/clubsPrograms/<slug>.ts", "field": "the service card: Providence Day's Round Square tile (280+ schools, 50 countries, how long a member); Charlotte Christian's Winterim tile, partners and packet link; Cannon's Winterm tile; Davidson Day's AFAR partner line", "why": "Student Clubs restates the network, the program and its partners" },
+        { "file": "src/data/clubClusters.ts", "field": "Davidson Day's Global Studies Diploma cluster lines", "why": "they restate the credential's name and where seniors present" },
+        { "file": "src/data/financialAidReports.ts", "field": "Cannon's Winterm course cost component", "why": "the cost of the same program; the price stays there and never goes on a Global Exposure card" }
       ],
       "commands": [
+        "npm run check:travelrows",
+        "npm run check:wizard",
         "npm run check:consistency -- --report"
       ]
     },

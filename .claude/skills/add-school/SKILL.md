@@ -10,7 +10,7 @@ description: >
   row we could actually populate, measured against the thinnest school already shipped. If
   the user proceeds, it walks the thin research areas one at a time, asks which Welcome
   Video the page should feature, lists the sections that their own skills add once the
-  school ships (Learning Support, Global Exposure, Faith & Spiritual Life, Transportation,
+  school ships (Learning Support, Faith & Spiritual Life, Transportation,
   Wells Fargo Cup, Summer Schedule Builder, Latest News), offers to run the page and all
   those sections in one go, then invokes /plan to
   write the implementation plan. Use when the user types /add-school, or asks to "add a
@@ -150,7 +150,7 @@ For each research area, probe the sources that area actually lives on:
 | School at a Glance | the About, Fast Facts, Accreditation, Leadership and History pages, plus the school profile. Look for enrollment by division, student–teacher ratio, average class size, faculty degrees, campus acres, accreditors, head of school, founding year. Nearly every school publishes some of these, so a low score usually means a page was missed. |
 | Admissions | the **admissions process / how-to-apply** page and its dated deadline calendar — this area needs *dates*, not narrative. Look for: an application deadline, a decision-notification date, a response deadline, the entrance test named per grade band, the application fee, and the portal's name. A page that says "rolling admissions, contact us" populates nothing. Check the **school year label against the dates themselves** — the two disagree more often than you would expect (see the Charlotte Country Day note below). |
 | Course Offerings | a published curriculum guide / course catalog (PDF or page), for each level the school teaches. Without one this area is near-zero. A level that looks unpublished from a plain fetch may sit in click-to-open tiles or behind a flipbook: score it "unclear", not zero ([`/course-offerings`](../course-offerings/SKILL.md), Step 4, has the checklist). |
-| Global Exposure | travel, exchange and global-studies pages: named trips with a season and year, partner schools, homestays, a global diploma or certificate, a network such as Round Square. "We value global citizenship" populates nothing. The school's own pages only. |
+| Global Exposure | travel, exchange and global-studies pages: named trips with a season and year, partner schools, homestays, a global diploma or certificate, a network such as Round Square. "We value global citizenship" populates nothing. The school's own pages only. **Trip pages often come down once sign-up closes**, so look in the news board for stories about trips that ran, and score the area "unclear", not zero, when the travel page is thin or missing ([`/global-exposure`](../global-exposure/SKILL.md) has the places to look). |
 | Learning Support & Student Services | the learning-support, counseling and health pages, and the staff directory. Look for who is eligible, how a 504 or IEP is handled, named services, a published fee, and named staff. Official, **live** pages only: a Wayback copy or an old handbook is a lead and never counts. |
 | **Faith & Spiritual Life** *(faith-based schools only)* | confirm from the school's own Home or About page that it is faith-based. Then the chapel, Bible or theology course, retreat, statement of faith, service and campus-ministry pages, and what admissions asks of families. The school's own pages only, never a church's site. |
 | Student Clubs | a clubs/activities list; honor-society pages; student-life section |
@@ -246,9 +246,10 @@ Rules for the table:
   Compare figure**: a school can be perfect on Admissions and still fail the Compare bar.
   The three Wells Fargo Cup rows are the exception. Leave them out of the Sports percentage
   too, since the ledger fills them and no school's site does.
-- **Learning Support and Faith & Spiritual Life are judged by their own skill's bar, not by
-  the ~50% line.** Read "Step 5" of [`/learning-support`](../learning-support/SKILL.md) and
-  of [`/faith-life`](../faith-life/SKILL.md), and report **likely GO**, **likely NO-GO** or
+- **Global Exposure, Learning Support and Faith & Spiritual Life are judged by their own skill's
+  bar, not by the ~50% line.** Read "Step 5" of [`/learning-support`](../learning-support/SKILL.md)
+  and of [`/faith-life`](../faith-life/SKILL.md), and *Build mode*, B5, of
+  [`/global-exposure`](../global-exposure/SKILL.md) (its GO, thin is **unclear** here), and report **likely GO**, **likely NO-GO** or
   **unclear** beside the percentage. This sweep only predicts that verdict; the skill's own
   run decides it.
 - **Score against the cards the existing schools actually have, not every card that
@@ -308,10 +309,10 @@ hand from `DATA-SCHEMA.md`, which lists every row. Three **areas** are left out 
 count as well (`FLOOR_EXCLUDED_AREAS`): Read Reviews, Faith & Spiritual Life and
 Transportation & Carpool.
 
-**Learning Support and Global Exposure do count as areas**, although each is built by its own
-skill after the school ships (step 5c). So sweep both, and count a viable one toward the
-candidate's area total. Skipping them would mark every candidate two areas short. Say in the
-report which areas in the total rest on a follow-up.
+**Learning Support does count as an area**, although its own skill builds it after the school
+ships (step 5c). So sweep it, and count it toward the candidate's area total when it is viable.
+Skipping it would mark every candidate one area short. Say in the report that this area rests on a
+follow-up. Global Exposure counts too, and the school's own plan builds it.
 
 **The six Top 6 NC admit-rate rows exist only for NC high schools.** They come from the UNC
 System dashboard, which covers NC schools alone, so an out-of-state candidate (Fort Mill,
@@ -432,8 +433,8 @@ If they decline: stop. Report the URLs you found so the sweep is not wasted if t
 to it later. Write nothing.
 
 If they proceed: **walk the research areas that came back under ~50%, one at a time**, in
-schema order, along with any Learning Support or Faith area marked *unclear* or *likely
-NO-GO*. For each, give the percentage and the counts behind it, what is missing, and
+schema order, along with any Global Exposure, Learning Support or Faith area marked *unclear* or
+*likely NO-GO*. For each, give the percentage and the counts behind it, what is missing, and
 what including it would actually look like on the page — then offer **three** options, not
 two. One question per area, not a single bundled list, because the decisions are
 independent and the reasoning differs per area.
@@ -486,10 +487,11 @@ When the user picks it, run a **focused deep research pass on that one area only
   step: it converts a *not-found* into a **confirmed `null`**, which is exactly what a deep
   pass is for. Note it is UNC-system campuses only, so it complements a matriculation list
   rather than replacing one.
-- **For Learning Support and Faith & Spiritual Life, the deep pass stays on the school's own
-  live pages.** The third-party and archived sources above do not count for either area: use
-  them only to find where a fact lives now. The likely places are the staff directory, the
-  course catalog, the family handbook and the careers page.
+- **For Global Exposure, Learning Support and Faith & Spiritual Life, the deep pass stays on the
+  school's own live pages.** The third-party and archived sources above do not count toward the
+  decision for any of the three: use them only to find where a fact lives now. The likely places are
+  the staff directory, the course catalog, the family handbook and the careers page. For Global
+  Exposure they are the whole news board, each division's own page and the school calendar.
 - **For Admissions, the deep pass is mostly the archive and the consortium.** A school's
   own calendar page is often the *only* place its dates appear, and it is rewritten each
   cycle — so an archived copy is what distinguishes "not published" from "published, then
@@ -622,7 +624,6 @@ Tell the user which ones look worth running, from what the sweep saw:
 |---|---|---|
 | Latest News | [`/add-school-news`](../add-school-news/SKILL.md) | always. It needs the news page URL from the user (step 5b; never work it out yourself). The user also deploys the news Worker with their own Cloudflare token, **before** the site is deployed. Some schools publish athletics news only: ask whether to use it |
 | Learning Support & Student Services | [`/learning-support`](../learning-support/SKILL.md) | the area was scored likely GO, or unclear and the user kept it |
-| Global Exposure | [`/global-exposure`](../global-exposure/SKILL.md) | the area was kept in step 5. It starts from a deep-research PDF the user runs |
 | Faith & Spiritual Life | [`/faith-life`](../faith-life/SKILL.md) | the school is faith-based and the area was scored likely GO, or unclear and kept |
 | Transportation & Carpool | [`/transportation-and-carpool`](../transportation-and-carpool/SKILL.md) | the school's site mentions buses, a carpool line or student parking |
 | Wells Fargo Cup card (Sports) | [`/wells-fargo-cup`](../wells-fargo-cup/SKILL.md) | an NC high school in the NCISAA or NCHSAA. Never a K–8 school |
@@ -643,6 +644,7 @@ builds, `/implement` follows these instead of improvising:
 |---|---|
 | School at a Glance | [`/school-at-a-glance`](../school-at-a-glance/SKILL.md) |
 | Course Offerings | [`/course-offerings`](../course-offerings/SKILL.md), *Build mode*, B1 to B7: the levels, where each is published, the six checks before "not published", the count rule and the go / no-go per level |
+| Global Exposure, when step 5 kept it | [`/global-exposure`](../global-exposure/SKILL.md), *Build mode*, B1 to B6: its two research passes, its card standard and its go / no-go. Then B7's record, its `sources.md` entry and its wiring list. It reads the school's site itself; there is no PDF to wait for |
 | Admissions | [`/admissions-refresh`](../admissions-refresh/SKILL.md), *Build mode*, B1 to B6: its bar, its research and its re-verification |
 | Summer Programs | [`/summer-refresh`](../summer-refresh/SKILL.md), *Build mode*, B2 to B6: its go / no-go, its transcription and which cards the prices allow |
 | The College Pipeline card (Sports) | [`/athlete-commits`](../athlete-commits/SKILL.md), its roster and source order. It needs Chrome. Add the school's website pages and official Instagram accounts to its `signing-sources.md` |
@@ -712,7 +714,8 @@ The brief must carry, explicitly:
      tuition rows stay `null` and render "Ends at grade 8"), add its `GRADE_BANDS` entry in
      `scripts/check_tuition_rows.mjs`, its nineteen `adm-*` Admissions cells, and the eleven
      `faith-*` cells if it holds Faith. None of it counts toward the floor; no other topic
-     gets a cell.
+     gets a cell. **Global Exposure gets none even when the school has the area**, and
+     `npm run check:travelrows` fails if one is added.
   3. **No college card, ever**, even if the school publishes a strong college list. The
      rule is settled (§7) and a plan that re-raises it wastes a review cycle.
   4. **Sports ships 2–3 cards**, and `record` needs its own judgment — the `TitleResult`
@@ -730,6 +733,9 @@ The brief must carry, explicitly:
   fails the build until all nineteen exist. A grade it does not teach is `null`, never
   typed (`hasTk: false` in `brands.ts` if its youngest grade is kindergarten). Never a gate
   criterion: the rows are out of the floor.
+- **If Global Exposure is in, its six `travel-*` Compare cells are owed work** for a school with
+  grades 9–12, each with a tooltip. `npm run check:travelrows` fails the build until all six match the
+  school's trips. A K–8 school owes none. Never a gate criterion: the rows are out of the floor.
 - **The skill to follow for each area this plan builds** (step 5c, second table), named on that
   area's research step. A fresh window will not know the skill exists.
 - **The follow-up sections from step 5c**, in the order to run them, each with its command and
