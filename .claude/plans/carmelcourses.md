@@ -1,11 +1,11 @@
 ---
 name: carmelcourses
 title: Carmel Christian's Middle School card moves to the 2026–27 guide, and its High School and Middle School courses get real descriptions
-status: english-done
+status: implemented
 phases: 2
 created: 2027-01-02
 branch: fix/carmelcourses
-prs: []
+prs: [709]
 ---
 
 # Carmel Christian: 2026–27 Middle School courses and real descriptions
@@ -215,7 +215,7 @@ Research prose only: the nine `PROSE_TRANSLATED` locales (es, bn, ht, te, fr, fa
 - **For Phase 2:** `courseSubjects.ts` has no scope rule in `audit_scope.mjs`, so the browser audits widen to
   the full sweep. That file feeds only the Start Here wizard, so limit them with `--only carmel-christian`.
 - **Phase 2 built 2027-01-02.** 166 units in each of the nine locales. All 157 course descriptions, notes and
-  teasers were found translated on the rendered page in every locale; es, hi and ar were also read by eye.
+  teasers were found translated on the rendered page in every locale; es, hi and ar were also spot-checked on screen.
 - `check_work_integrity.mjs` exits 1 on any splice, because the string count changes (3,426 to 3,456). A direct
   comparison with `main` shows all 3,290 kept translations unchanged.
 - The Phase 2 audits ran with `--since HEAD` before the overlays were committed, which limits them to the strings
