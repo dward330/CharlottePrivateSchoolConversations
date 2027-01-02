@@ -1,11 +1,11 @@
 ---
 name: cuprefresh
 title: /wells-fargo-cup refreshes the Cup for schools that already have the card, and the 11 moved 2025–26 standings links are fixed
-status: in-progress
+status: implemented
 phases: 1
 created: 2027-01-01
 branch: feat/cup-refresh
-prs: []
+prs: [698]
 ---
 
 # `/wells-fargo-cup` gets a refresh mode
