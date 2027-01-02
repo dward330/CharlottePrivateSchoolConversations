@@ -13,7 +13,6 @@
         "cannon:guideYear",
         "covenant-day:guideYear",
         "davidson-day:guideYear",
-        "carmel-christian:guideYear",
         "southlake-christian:guideYear",
         "trinity-episcopal:guideYear",
         "charlotte-prep:guideYear"
@@ -417,7 +416,7 @@
         "covenant-day:divisions[1].departments[2].courses[8].title",
         "covenant-day:divisions[2].departments[7].courses[4].title",
         "davidson-day:divisions[2].departments[7].name",
-        "carmel-christian:divisions[1].departments[6].courses[0].title",
+        "carmel-christian:divisions[1].departments[7].courses[0].title",
         "carmel-christian:divisions[2].departments[1].courses[4].title",
         "hickory-grove-christian:divisions[0].departments[10].name",
         "hickory-grove-christian:divisions[1].departments[5].courses[0].title",
@@ -621,12 +620,13 @@
         "carmel-christian:divisions[1].departments[3].courses[0].tag",
         "carmel-christian:divisions[1].departments[4].courses[0].tag",
         "carmel-christian:divisions[1].departments[5].courses[0].tag",
-        "carmel-christian:divisions[1].departments[7].courses[0].tag",
-        "carmel-christian:divisions[1].departments[7].courses[3].tag",
-        "carmel-christian:divisions[1].departments[7].courses[6].tag",
+        "carmel-christian:divisions[1].departments[6].courses[0].tag",
         "carmel-christian:divisions[1].departments[8].courses[0].tag",
-        "carmel-christian:divisions[1].departments[8].courses[1].tag",
-        "carmel-christian:divisions[1].departments[8].courses[2].tag",
+        "carmel-christian:divisions[1].departments[8].courses[3].tag",
+        "carmel-christian:divisions[1].departments[8].courses[6].tag",
+        "carmel-christian:divisions[1].departments[9].courses[0].tag",
+        "carmel-christian:divisions[1].departments[9].courses[1].tag",
+        "carmel-christian:divisions[1].departments[9].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[0].courses[0].tag",
         "hickory-grove-christian:divisions[1].departments[1].courses[0].tag",
         "hickory-grove-christian:divisions[1].departments[2].courses[0].tag",
@@ -694,12 +694,12 @@
         "covenant-day:divisions[1].departments[1].courses[8].tag",
         "davidson-day:divisions[1].departments[0].courses[5].tag",
         "carmel-christian:divisions[1].departments[0].courses[1].tag",
-        "carmel-christian:divisions[1].departments[1].courses[1].tag",
-        "carmel-christian:divisions[1].departments[2].courses[2].tag",
+        "carmel-christian:divisions[1].departments[1].courses[3].tag",
+        "carmel-christian:divisions[1].departments[2].courses[3].tag",
         "carmel-christian:divisions[1].departments[3].courses[1].tag",
         "carmel-christian:divisions[1].departments[4].courses[1].tag",
         "carmel-christian:divisions[1].departments[5].courses[1].tag",
-        "carmel-christian:divisions[1].departments[8].courses[9].tag",
+        "carmel-christian:divisions[1].departments[9].courses[9].tag",
         "hickory-grove-christian:divisions[1].departments[0].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[1].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[2].courses[1].tag",
@@ -769,13 +769,14 @@
         "covenant-day:divisions[1].departments[2].courses[8].tag",
         "davidson-day:divisions[1].departments[0].courses[7].tag",
         "carmel-christian:divisions[1].departments[0].courses[2].tag",
-        "carmel-christian:divisions[1].departments[1].courses[2].tag",
+        "carmel-christian:divisions[1].departments[1].courses[6].tag",
+        "carmel-christian:divisions[1].departments[2].courses[6].tag",
         "carmel-christian:divisions[1].departments[3].courses[2].tag",
         "carmel-christian:divisions[1].departments[4].courses[2].tag",
         "carmel-christian:divisions[1].departments[5].courses[2].tag",
-        "carmel-christian:divisions[1].departments[8].courses[6].tag",
-        "carmel-christian:divisions[1].departments[8].courses[7].tag",
-        "carmel-christian:divisions[1].departments[8].courses[10].tag",
+        "carmel-christian:divisions[1].departments[9].courses[6].tag",
+        "carmel-christian:divisions[1].departments[9].courses[7].tag",
+        "carmel-christian:divisions[1].departments[9].courses[10].tag",
         "hickory-grove-christian:divisions[1].departments[0].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[1].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[2].courses[2].tag",
@@ -970,7 +971,7 @@
         "charlotte-latin:divisions[1].departments[2].courses[1].tag",
         "cannon:divisions[1].departments[1].courses[1].tag",
         "davidson-day:divisions[1].departments[0].courses[3].tag",
-        "carmel-christian:divisions[1].departments[8].courses[5].tag"
+        "carmel-christian:divisions[1].departments[9].courses[5].tag"
       ]
     },
     {
@@ -1006,13 +1007,12 @@
         "cannon:divisions[1].departments[3].courses[2].tag",
         "davidson-day:divisions[1].departments[0].courses[6].tag",
         "davidson-day:divisions[1].departments[1].courses[1].tag",
-        "carmel-christian:divisions[1].departments[2].courses[3].tag",
-        "carmel-christian:divisions[1].departments[7].courses[1].tag",
-        "carmel-christian:divisions[1].departments[7].courses[4].tag",
-        "carmel-christian:divisions[1].departments[7].courses[7].tag",
-        "carmel-christian:divisions[1].departments[7].courses[9].tag",
-        "carmel-christian:divisions[1].departments[8].courses[3].tag",
-        "carmel-christian:divisions[1].departments[8].courses[8].tag",
+        "carmel-christian:divisions[1].departments[8].courses[1].tag",
+        "carmel-christian:divisions[1].departments[8].courses[4].tag",
+        "carmel-christian:divisions[1].departments[8].courses[7].tag",
+        "carmel-christian:divisions[1].departments[8].courses[9].tag",
+        "carmel-christian:divisions[1].departments[9].courses[3].tag",
+        "carmel-christian:divisions[1].departments[9].courses[8].tag",
         "hickory-grove-christian:divisions[1].departments[5].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[5].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[5].courses[3].tag",
@@ -1097,8 +1097,7 @@
       "t": "Math 7",
       "of": "3db1701e",
       "at": [
-        "providence-day:divisions[1].departments[1].courses[1].title",
-        "carmel-christian:divisions[1].departments[2].courses[2].title"
+        "providence-day:divisions[1].departments[1].courses[1].title"
       ]
     },
     {
@@ -1501,12 +1500,12 @@
         "covenant-day:divisions[1].departments[3].courses[4].tag",
         "covenant-day:divisions[1].departments[3].courses[5].tag",
         "covenant-day:divisions[1].departments[3].courses[6].tag",
-        "carmel-christian:divisions[1].departments[6].courses[0].tag",
-        "carmel-christian:divisions[1].departments[7].courses[2].tag",
-        "carmel-christian:divisions[1].departments[7].courses[5].tag",
-        "carmel-christian:divisions[1].departments[7].courses[8].tag",
-        "carmel-christian:divisions[1].departments[8].courses[4].tag",
-        "carmel-christian:divisions[1].departments[8].courses[11].tag",
+        "carmel-christian:divisions[1].departments[7].courses[0].tag",
+        "carmel-christian:divisions[1].departments[8].courses[2].tag",
+        "carmel-christian:divisions[1].departments[8].courses[5].tag",
+        "carmel-christian:divisions[1].departments[8].courses[8].tag",
+        "carmel-christian:divisions[1].departments[9].courses[4].tag",
+        "carmel-christian:divisions[1].departments[9].courses[11].tag",
         "hickory-grove-christian:divisions[1].departments[7].courses[0].tag",
         "southlake-christian:divisions[1].departments[0].courses[5].tag",
         "southlake-christian:divisions[1].departments[0].courses[10].tag",
@@ -4446,7 +4445,7 @@
       "of": "0a9bd0ea",
       "at": [
         "providence-day:divisions[2].departments[8].courses[7].title",
-        "carmel-christian:divisions[1].departments[7].courses[8].title",
+        "carmel-christian:divisions[1].departments[8].courses[8].title",
         "hickory-grove-christian:divisions[1].departments[6].courses[7].title"
       ]
     },
@@ -4738,10 +4737,6 @@
         "carmel-christian:divisions[0].departments[7].courses[3].tag",
         "carmel-christian:divisions[0].departments[7].courses[9].tag",
         "carmel-christian:divisions[0].departments[8].courses[8].tag",
-        "carmel-christian:divisions[1].departments[1].courses[3].tag",
-        "carmel-christian:divisions[1].departments[2].courses[1].tag",
-        "carmel-christian:divisions[1].departments[2].courses[4].tag",
-        "carmel-christian:divisions[1].departments[2].courses[5].tag",
         "hickory-grove-christian:divisions[0].departments[0].courses[1].tag",
         "hickory-grove-christian:divisions[0].departments[0].courses[3].tag",
         "hickory-grove-christian:divisions[0].departments[0].courses[5].tag",
@@ -5313,7 +5308,6 @@
       "of": "3eb171b1",
       "at": [
         "charlotte-latin:divisions[1].departments[2].courses[0].title",
-        "carmel-christian:divisions[1].departments[2].courses[0].title",
         "trinity-episcopal:divisions[1].departments[0].courses[0].title"
       ]
     },
@@ -5331,7 +5325,6 @@
         "charlotte-latin:divisions[1].departments[2].courses[1].title",
         "charlotte-country-day:divisions[1].departments[0].courses[3].title",
         "cannon:divisions[1].departments[1].courses[1].title",
-        "carmel-christian:divisions[1].departments[2].courses[3].title",
         "southlake-christian:divisions[1].departments[0].courses[7].title",
         "trinity-episcopal:divisions[1].departments[0].courses[1].title"
       ]
@@ -6037,8 +6030,7 @@
       "of": "d34cd34c",
       "at": [
         "charlotte-latin:divisions[2].departments[2].courses[1].description",
-        "covenant-day:divisions[0].departments[3].courses[10].description",
-        "carmel-christian:divisions[0].departments[4].courses[11].description"
+        "covenant-day:divisions[0].departments[3].courses[10].description"
       ]
     },
     {
@@ -6252,8 +6244,7 @@
       "of": "58226eb6",
       "at": [
         "charlotte-latin:divisions[2].departments[3].courses[13].description",
-        "covenant-day:divisions[0].departments[1].courses[12].description",
-        "carmel-christian:divisions[0].departments[2].courses[14].description"
+        "covenant-day:divisions[0].departments[1].courses[12].description"
       ]
     },
     {
@@ -6409,8 +6400,7 @@
       "of": "c092d8e4",
       "at": [
         "charlotte-latin:divisions[2].departments[4].courses[7].description",
-        "covenant-day:divisions[0].departments[2].courses[8].description",
-        "carmel-christian:divisions[0].departments[3].courses[11].description"
+        "covenant-day:divisions[0].departments[2].courses[8].description"
       ]
     },
     {
@@ -6425,8 +6415,7 @@
       "of": "380c4f3f",
       "at": [
         "charlotte-latin:divisions[2].departments[4].courses[8].description",
-        "covenant-day:divisions[0].departments[2].courses[10].description",
-        "carmel-christian:divisions[0].departments[3].courses[12].description"
+        "covenant-day:divisions[0].departments[2].courses[10].description"
       ]
     },
     {
@@ -9983,7 +9972,7 @@
       "of": "7e263085",
       "at": [
         "charlotte-catholic:divisions[0].departments[1].courses[3].title",
-        "carmel-christian:divisions[1].departments[8].courses[11].title",
+        "carmel-christian:divisions[1].departments[9].courses[11].title",
         "southlake-christian:divisions[1].departments[0].courses[15].title"
       ]
     },
@@ -12629,7 +12618,9 @@
       "t": "Honors · Gr 8",
       "of": "2dcbb342",
       "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[5].tag"
+        "charlotte-country-day:divisions[1].departments[0].courses[5].tag",
+        "carmel-christian:divisions[1].departments[1].courses[7].tag",
+        "carmel-christian:divisions[1].departments[2].courses[7].tag"
       ]
     },
     {
@@ -13721,8 +13712,7 @@
       "t": "Geografía humana de nivel universitario.",
       "of": "22a34bc8",
       "at": [
-        "charlotte-country-day:divisions[2].departments[3].courses[9].description",
-        "carmel-christian:divisions[0].departments[4].courses[10].description"
+        "charlotte-country-day:divisions[2].departments[3].courses[9].description"
       ]
     },
     {
@@ -16745,8 +16735,7 @@
       "t": "Cálculo diferencial e integral de nivel universitario.",
       "of": "cf28429f",
       "at": [
-        "covenant-day:divisions[0].departments[1].courses[10].description",
-        "carmel-christian:divisions[0].departments[2].courses[13].description"
+        "covenant-day:divisions[0].departments[1].courses[10].description"
       ]
     },
     {
@@ -16954,8 +16943,7 @@
       "t": "Historia estadounidense de nivel universitario.",
       "of": "4eab3535",
       "at": [
-        "covenant-day:divisions[0].departments[3].courses[7].description",
-        "carmel-christian:divisions[0].departments[4].courses[8].description"
+        "covenant-day:divisions[0].departments[3].courses[7].description"
       ]
     },
     {
@@ -17053,8 +17041,7 @@
       "t": "Español de primer año.",
       "of": "a3c9ba01",
       "at": [
-        "covenant-day:divisions[0].departments[5].courses[0].description",
-        "carmel-christian:divisions[0].departments[5].courses[0].description"
+        "covenant-day:divisions[0].departments[5].courses[0].description"
       ]
     },
     {
@@ -17243,8 +17230,7 @@
       "t": "La banda de concierto como asignatura con crédito.",
       "of": "24e64e54",
       "at": [
-        "covenant-day:divisions[0].departments[6].courses[2].description",
-        "carmel-christian:divisions[0].departments[7].courses[6].description"
+        "covenant-day:divisions[0].departments[6].courses[2].description"
       ]
     },
     {
@@ -17378,8 +17364,7 @@
       "t": "Producción del anuario del colegio.",
       "of": "2c363213",
       "at": [
-        "covenant-day:divisions[0].departments[6].courses[13].description",
-        "carmel-christian:divisions[0].departments[7].courses[11].description"
+        "covenant-day:divisions[0].departments[6].courses[13].description"
       ]
     },
     {
@@ -17572,7 +17557,8 @@
       "t": "6.º curso",
       "of": "496b28f2",
       "at": [
-        "covenant-day:divisions[1].departments[0].name"
+        "covenant-day:divisions[1].departments[0].name",
+        "carmel-christian:divisions[1].departments[6].name"
       ]
     },
     {
@@ -18701,8 +18687,7 @@
       "t": "Algebra I Honors",
       "of": "86ff9905",
       "at": [
-        "davidson-day:divisions[2].departments[1].courses[1].title",
-        "carmel-christian:divisions[1].departments[2].courses[5].title"
+        "davidson-day:divisions[2].departments[1].courses[1].title"
       ]
     },
     {
@@ -19548,6 +19533,13 @@
       ]
     },
     {
+      "t": "2027-28",
+      "of": "28b871c5",
+      "at": [
+        "carmel-christian:guideYear"
+      ]
+    },
+    {
       "t": "90 entradas de cursos (67 títulos distintos) en 9 departamentos — incluidos 16 cursos Advanced Placement — según la Course Description Guide 2027-28 del colegio.",
       "of": "21a1fa24",
       "at": [
@@ -19562,8 +19554,8 @@
       ]
     },
     {
-      "t": "Un curso de Bible sobre fundamentos bíblicos.",
-      "of": "6fb36ce0",
+      "t": "La naturaleza y la autoridad de las Escrituras, la Biblia como una sola historia y los principios de la vida cristiana.",
+      "of": "fea34e55",
       "at": [
         "carmel-christian:divisions[0].departments[0].courses[0].description"
       ]
@@ -19577,8 +19569,8 @@
       ]
     },
     {
-      "t": "Un curso de Bible sobre apologética (explicar y defender la fe).",
-      "of": "204651c0",
+      "t": "Cómo explicar y defender la fe cristiana, y cómo responde a las preguntas que surgen en la sociedad moderna.",
+      "of": "2720200f",
       "at": [
         "carmel-christian:divisions[0].departments[0].courses[1].description"
       ]
@@ -19591,8 +19583,8 @@
       ]
     },
     {
-      "t": "Un curso introductorio de Bible sobre cosmovisiones.",
-      "of": "782ddae4",
+      "t": "La cosmovisión cristiana junto a otras cinco: secularismo, marxismo, posmodernismo, nueva espiritualidad e islam.",
+      "of": "d0706e9e",
       "at": [
         "carmel-christian:divisions[0].departments[0].courses[2].description"
       ]
@@ -19605,8 +19597,8 @@
       ]
     },
     {
-      "t": "Un curso de Bible sobre la comprensión de la cultura.",
-      "of": "cd0a912f",
+      "t": "El último curso de Biblia, sobre cómo aplicar una cosmovisión cristiana a los temas actuales y a las conversaciones cotidianas.",
+      "of": "7b47e971",
       "at": [
         "carmel-christian:divisions[0].departments[0].courses[3].description"
       ]
@@ -19635,8 +19627,8 @@
       ]
     },
     {
-      "t": "La vía Pathways de Genres and Themes.",
-      "of": "f5bad98a",
+      "t": "Genres and Themes en el nivel Pathways, que se ofrece junto a los niveles Standard y Honors.",
+      "of": "a1f8cbf7",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[0].description"
       ]
@@ -19669,148 +19661,148 @@
       ]
     },
     {
-      "t": "La vía estándar de Genres and Themes.",
-      "of": "ddbbd050",
+      "t": "Cuentos, novelas, poesía y teatro, con escritura, presentaciones, gramática y vocabulario.",
+      "of": "832148b5",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[1].description"
       ]
     },
     {
-      "t": "La vía honors de Genres and Themes.",
-      "of": "f4fd4a64",
+      "t": "El curso Genres and Themes con mayor profundidad, con más lectura independiente y escritura más compleja.",
+      "of": "8ddf0625",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[2].description"
       ]
     },
     {
-      "t": "La vía Pathways del año de literatura estadounidense.",
-      "of": "614e41a5",
+      "t": "American Literature en el nivel Pathways, que se ofrece junto a los niveles Standard y Honors.",
+      "of": "6a4d38cb",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[3].description"
       ]
     },
     {
-      "t": "La vía estándar del año de literatura estadounidense.",
-      "of": "8f36e75f",
+      "t": "Prosa y poesía de escritores estadounidenses de los principales períodos, leídas en el contexto de la vida y la época de cada autor.",
+      "of": "ea7abdd4",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[4].description"
       ]
     },
     {
-      "t": "La vía honors del año de literatura estadounidense.",
-      "of": "ece21bd3",
+      "t": "El curso American Literature con mayor profundidad, con más lectura independiente y conceptos más avanzados.",
+      "of": "d01cdcfc",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[5].description"
       ]
     },
     {
-      "t": "La vía Pathways del año de literatura británica.",
-      "of": "b7d1ce3a",
+      "t": "British Literature en el nivel Pathways, que se ofrece junto a los niveles Standard y Honors.",
+      "of": "78f84a02",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[6].description"
       ]
     },
     {
-      "t": "La vía estándar del año de literatura británica.",
-      "of": "db985eb8",
+      "t": "Literatura británica desde el período anglosajón hasta principios del siglo XX, con la historia detrás de cada obra y varios tipos de escritura.",
+      "of": "4d95b7a2",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[7].description"
       ]
     },
     {
-      "t": "La vía honors del año de literatura británica.",
-      "of": "9626cfa4",
+      "t": "El curso British Literature con mayor profundidad, con más lectura independiente y escritura más compleja.",
+      "of": "1271ae30",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[8].description"
       ]
     },
     {
-      "t": "La vía Pathways del año de literatura universal.",
-      "of": "0ab0c213",
+      "t": "World Literature en el nivel Pathways, que se ofrece junto a los niveles Standard y Honors.",
+      "of": "8bc1b52f",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[9].description"
       ]
     },
     {
-      "t": "La vía estándar del año de literatura universal.",
-      "of": "80270a49",
+      "t": "Obras importantes de muchas culturas y géneros, con la escritura frecuente y el diálogo en clase como eje.",
+      "of": "97312a83",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[10].description"
       ]
     },
     {
-      "t": "La vía honors del año de literatura universal.",
-      "of": "9ea8fdfd",
+      "t": "El curso World Literature con mayor profundidad, con más lectura independiente, escritura compleja e ideas abstractas.",
+      "of": "de865efc",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[11].description"
       ]
     },
     {
-      "t": "Lengua inglesa y composición de nivel universitario.",
-      "of": "32bc1e18",
+      "t": "Cómo los escritores usan el propósito, el público y el estilo, a partir de prosa de muchas épocas, con ensayos cronometrados frecuentes.",
+      "of": "dbe9b24c",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[12].description"
       ]
     },
     {
-      "t": "Análisis literario y composición de nivel universitario.",
-      "of": "411d86ce",
+      "t": "Lectura atenta de grandes obras de autores como Shakespeare e Ibsen, con debate y ensayos cronometrados a un ritmo rápido.",
+      "of": "6853bec4",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[13].description"
       ]
     },
     {
-      "t": "La vía Pathways de Math 1.",
-      "of": "fd236b84",
+      "t": "Math 1 en el nivel Pathways, que se ofrece junto al nivel Standard.",
+      "of": "84da1104",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[0].description"
       ]
     },
     {
-      "t": "La vía estándar de Math 1.",
-      "of": "64fb9d16",
+      "t": "Álgebra, geometría y funciones, con relaciones lineales, cuadráticas y exponenciales.",
+      "of": "36285e5b",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[1].description"
       ]
     },
     {
-      "t": "La vía Pathways de Math 2.",
-      "of": "7f206693",
+      "t": "Math 2 en el nivel Pathways, que se ofrece junto a los niveles Standard y Honors.",
+      "of": "3ba71cc0",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[2].description"
       ]
     },
     {
-      "t": "La vía estándar de Math 2.",
-      "of": "e7032581",
+      "t": "Funciones y ecuaciones cuadráticas, geometría con demostraciones y probabilidad, a partir de lo visto en Math 1.",
+      "of": "3ccad50b",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[3].description"
       ]
     },
     {
-      "t": "La vía honors de Math 2.",
-      "of": "a925b02d",
+      "t": "Los temas de Math 2 con más profundidad y a un ritmo más rápido, con más resolución independiente de problemas.",
+      "of": "a7a376c4",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[4].description"
       ]
     },
     {
-      "t": "La vía Pathways de Math 3.",
-      "of": "9d1e5736",
+      "t": "Math 3 en el nivel Pathways, que se ofrece junto a los niveles Standard y Honors.",
+      "of": "00ba5e33",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[5].description"
       ]
     },
     {
-      "t": "La vía estándar de Math 3.",
-      "of": "c500b164",
+      "t": "Expresiones polinómicas y racionales, logaritmos, trigonometría, geometría y estadística en un solo curso integrado.",
+      "of": "79045a8b",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[6].description"
       ]
     },
     {
-      "t": "La vía honors de Math 3.",
-      "of": "2722a4f0",
+      "t": "Un curso más rápido sobre los temas de Math 3, con contenido avanzado adicional, como las demostraciones.",
+      "of": "207c812c",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[7].description"
       ]
@@ -19824,15 +19816,15 @@
       ]
     },
     {
-      "t": "La vía Pathways de Math 4.",
-      "of": "7f1be965",
+      "t": "Math 4 en el nivel Pathways, que se ofrece junto al nivel Standard.",
+      "of": "2f713903",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[8].description"
       ]
     },
     {
-      "t": "La vía estándar de Math 4.",
-      "of": "46f4b217",
+      "t": "Álgebra avanzada, funciones, trigonometría y estadística, como preparación para las matemáticas de primer año de universidad.",
+      "of": "3a6a6581",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[9].description"
       ]
@@ -19846,50 +19838,64 @@
       ]
     },
     {
-      "t": "La vía estándar de probabilidad y estadística.",
-      "of": "571bdc7e",
+      "t": "Explorar datos, planificar un estudio, probabilidad y sacar conclusiones a partir de los datos.",
+      "of": "ee13ac52",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[10].description"
       ]
     },
     {
-      "t": "La vía honors de probabilidad y estadística.",
-      "of": "e46f2e9a",
+      "t": "Los mismos temas a nivel universitario: los estudiantes planifican, realizan y analizan un estudio propio.",
+      "of": "5ab8171d",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[11].description"
       ]
     },
     {
-      "t": "Precálculo de nivel universitario.",
-      "of": "2444457a",
+      "t": "Funciones y modelos matemáticos que preparan para el cálculo, incluidos trigonometría, logaritmos, vectores, matrices y límites.",
+      "of": "e28ced27",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[12].description"
       ]
     },
     {
-      "t": "La vía estándar de biología.",
-      "of": "23f4c74e",
+      "t": "Límites, derivadas e integrales definidas, con problemas trabajados en gráficas, números, ecuaciones y palabras.",
+      "of": "6c266b2e",
+      "at": [
+        "carmel-christian:divisions[0].departments[2].courses[13].description"
+      ]
+    },
+    {
+      "t": "El equivalente a un curso universitario de estadística de un semestre: exploración de datos, muestreo, experimentos y conclusiones.",
+      "of": "4a32c9d9",
+      "at": [
+        "carmel-christian:divisions[0].departments[2].courses[14].description"
+      ]
+    },
+    {
+      "t": "Un curso con laboratorio sobre células, genética, ecología, plantas y animales.",
+      "of": "2090a7b8",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[0].description"
       ]
     },
     {
-      "t": "La vía honors de biología.",
-      "of": "311cdec2",
+      "t": "Los temas de Biology con más profundidad: los estudiantes buscan, analizan y presentan investigaciones actuales.",
+      "of": "d322f282",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[1].description"
       ]
     },
     {
-      "t": "La vía estándar de química.",
-      "of": "33a38cd9",
+      "t": "De qué está hecha la materia y cómo se comporta, desde las partículas subatómicas hasta los enlaces y las reacciones, con técnicas de laboratorio.",
+      "of": "d0afd042",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[2].description"
       ]
     },
     {
-      "t": "La vía honors de química.",
-      "of": "b1f1c215",
+      "t": "Los temas de Chemistry con más profundidad, con un proyecto en cada cuarto del año escolar.",
+      "of": "dd363f34",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[3].description"
       ]
@@ -19903,8 +19909,8 @@
       ]
     },
     {
-      "t": "Ciencia forense. Se ofrece en años alternos.",
-      "of": "015df395",
+      "t": "Cómo ayuda la ciencia a resolver delitos, con prácticas de laboratorio y casos reales. Se ofrece en años alternos, después de Biology y Chemistry.",
+      "of": "06c2a7ad",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[4].description"
       ]
@@ -19918,22 +19924,22 @@
       ]
     },
     {
-      "t": "La vía estándar de anatomía y fisiología.",
-      "of": "0f1130a2",
+      "t": "Los sistemas del cuerpo y cómo funcionan juntos, con experimentos y disecciones; se cursa después de Biology y Chemistry.",
+      "of": "a3b23267",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[5].description"
       ]
     },
     {
-      "t": "La vía honors de anatomía y fisiología.",
-      "of": "031449ae",
+      "t": "Los sistemas del cuerpo a un nivel más profundo, con más laboratorio, disecciones y presentaciones de los estudiantes; se cursa después de Biology y Chemistry.",
+      "of": "71d2f0b1",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[6].description"
       ]
     },
     {
-      "t": "Física conceptual.",
-      "of": "f023bd0c",
+      "t": "Las ideas detrás del movimiento, las fuerzas, la energía, las ondas y la electricidad, enseñadas con actividades más que con matemáticas intensas.",
+      "of": "d3756029",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[7].description"
       ]
@@ -19946,15 +19952,15 @@
       ]
     },
     {
-      "t": "Física honors.",
-      "of": "527e1981",
+      "t": "Movimiento, fuerza y energía, con ecuaciones y experimentos de laboratorio; prepara para la ingeniería y las ciencias en la universidad.",
+      "of": "2c1611a9",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[8].description"
       ]
     },
     {
-      "t": "Ingeniería introductoria. Se ofrece en años alternos.",
-      "of": "ade449bf",
+      "t": "El proceso de diseño, el trabajo en equipo y el modelado 3D, hasta llegar a prototipos impresos en 3D. Se ofrece en años alternos.",
+      "of": "64f3d568",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[9].description"
       ]
@@ -19967,22 +19973,36 @@
       ]
     },
     {
-      "t": "El curso honors de ingeniería de segundo nivel.",
-      "of": "03e9ee7a",
+      "t": "Proyectos mecánicos, eléctricos y arquitectónicos, como grúas y puentes levadizos, construidos con impresoras 3D y cortadoras láser.",
+      "of": "4b0b8c9e",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[10].description"
       ]
     },
     {
-      "t": "La vía estándar de historia universal.",
-      "of": "2215bcd7",
+      "t": "Biología de nivel universitario con mucho trabajo independiente, sobre la evolución, la transferencia de energía y cómo se forman y se regulan los seres vivos.",
+      "of": "b8fcb532",
+      "at": [
+        "carmel-christian:divisions[0].departments[3].courses[11].description"
+      ]
+    },
+    {
+      "t": "Cómo está conectado el mundo natural, y las causas, los riesgos y las posibles soluciones de los problemas ambientales.",
+      "of": "6a794efe",
+      "at": [
+        "carmel-christian:divisions[0].departments[3].courses[12].description"
+      ]
+    },
+    {
+      "t": "Los acontecimientos, las ideas y los movimientos que dieron forma a las civilizaciones pasadas y presentes, y su relación con los problemas mundiales de hoy.",
+      "of": "aa28b2cb",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[0].description"
       ]
     },
     {
-      "t": "La vía honors de historia universal.",
-      "of": "2dcecd2b",
+      "t": "Los temas de World History con más profundidad, con fuentes primarias y escritura argumentativa.",
+      "of": "ed082f0b",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[1].description"
       ]
@@ -19996,15 +20016,15 @@
       ]
     },
     {
-      "t": "La vía estándar de gobierno y economía de EE. UU.",
-      "of": "609d36bf",
+      "t": "Un semestre sobre cómo funcionan los gobiernos federal, estatal y local, y otro sobre economía personal, nacional y mundial.",
+      "of": "a6c27770",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[2].description"
       ]
     },
     {
-      "t": "La vía honors de gobierno y economía de EE. UU.",
-      "of": "5591d84b",
+      "t": "Los temas de gobierno y economía con más profundidad, con más análisis y trabajo en grupo.",
+      "of": "4f3a6a0f",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[3].description"
       ]
@@ -20019,22 +20039,22 @@
       ]
     },
     {
-      "t": "La vía estándar de historia de EE. UU.",
-      "of": "e59f7649",
+      "t": "Un recorrido por la historia de Estados Unidos desde el período colonial hasta hoy, con libros de texto, fuentes primarias y noticias de actualidad.",
+      "of": "7b9fab1a",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[4].description"
       ]
     },
     {
-      "t": "La vía honors de historia de EE. UU.",
-      "of": "9826041d",
+      "t": "Los temas de US History con más lectura y un análisis más profundo.",
+      "of": "16022a79",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[5].description"
       ]
     },
     {
-      "t": "Historia universal moderna de nivel universitario.",
-      "of": "bace66a6",
+      "t": "Acontecimientos y tendencias mundiales desde alrededor de 1200 hasta hoy, estudiados con documentos originales y argumentos históricos.",
+      "of": "1a1cf370",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[6].description"
       ]
@@ -20047,8 +20067,8 @@
       ]
     },
     {
-      "t": "Gobierno y política de EE. UU. de nivel universitario.",
-      "of": "84f086dc",
+      "t": "Un curso universitario introductorio sobre el gobierno de EE. UU., en el que se evalúan documentos, datos y argumentos políticos.",
+      "of": "ece723de",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[7].description"
       ]
@@ -20062,6 +20082,13 @@
       ]
     },
     {
+      "t": "Un curso universitario introductorio sobre la historia de EE. UU., centrado en las causas, los efectos y la evaluación de pruebas.",
+      "of": "95f47235",
+      "at": [
+        "carmel-christian:divisions[0].departments[4].courses[8].description"
+      ]
+    },
+    {
       "t": "Cultural Geography",
       "of": "6a5fa1f5",
       "at": [
@@ -20069,43 +20096,64 @@
       ]
     },
     {
-      "t": "Una optativa de geografía cultural.",
-      "of": "47aa782f",
+      "t": "Cómo crecen y cambian las culturas, y cómo las personas y los lugares donde viven se influyen mutuamente.",
+      "of": "1676c7e6",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[9].description"
       ]
     },
     {
-      "t": "Un curso de finanzas personales.",
-      "of": "f41cf752",
+      "t": "Cómo se relacionan las personas con la tierra y entre sí, a través de la cultura, la agricultura, la política y la economía.",
+      "of": "996afbb7",
+      "at": [
+        "carmel-christian:divisions[0].departments[4].courses[10].description"
+      ]
+    },
+    {
+      "t": "El estudio de la conducta y los procesos mentales, incluidos el aprendizaje, el desarrollo, los trastornos y la psicología social.",
+      "of": "c20718fb",
+      "at": [
+        "carmel-christian:divisions[0].departments[4].courses[11].description"
+      ]
+    },
+    {
+      "t": "Presupuesto, ahorro, crédito, préstamos estudiantiles, inversión, impuestos, seguros y cómo evitar el fraude.",
+      "of": "a1a7d7ab",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[12].description"
       ]
     },
     {
-      "t": "La vía honors de finanzas personales.",
-      "of": "3caf8ce3",
+      "t": "Los temas de Personal Finance con estudio de casos, investigación independiente y una mirada más atenta a lo que se gana y se pierde con cada decisión.",
+      "of": "1cbb22e3",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[13].description"
       ]
     },
     {
-      "t": "La vía estándar del español de segundo año.",
-      "of": "8d578eb5",
+      "t": "Gramática básica, vocabulario común y conversación sencilla, con la cultura y la geografía de los países hispanohablantes.",
+      "of": "81549f89",
+      "at": [
+        "carmel-christian:divisions[0].departments[5].courses[0].description"
+      ]
+    },
+    {
+      "t": "Escuchar, hablar, leer y escribir, incluido cómo hablar del pasado; se enseña sobre todo en español.",
+      "of": "48a93806",
       "at": [
         "carmel-christian:divisions[0].departments[5].courses[1].description"
       ]
     },
     {
-      "t": "La vía honors del español de segundo año.",
-      "of": "2d17b2b1",
+      "t": "Los temas de Spanish II a un nivel más alto, con clases casi totalmente en español.",
+      "of": "a4c9b641",
       "at": [
         "carmel-christian:divisions[0].departments[5].courses[2].description"
       ]
     },
     {
-      "t": "La vía honors del español de tercer año.",
-      "of": "79c652fe",
+      "t": "Expresar opiniones, deseos y planes para el futuro, en una clase impartida casi totalmente en español.",
+      "of": "dead2e0d",
       "at": [
         "carmel-christian:divisions[0].departments[5].courses[3].description"
       ]
@@ -20118,8 +20166,8 @@
       ]
     },
     {
-      "t": "Español de nivel universitario.",
-      "of": "bc7b6a51",
+      "t": "Lengua y cultura españolas, con conversación, lectura, comprensión auditiva y presentaciones en situaciones de la vida real.",
+      "of": "9b8564b3",
       "at": [
         "carmel-christian:divisions[0].departments[5].courses[4].description"
       ]
@@ -20132,8 +20180,8 @@
       ]
     },
     {
-      "t": "Una opción en línea de lengua extranjera.",
-      "of": "de88952b",
+      "t": "Un programa virtual, con costo, en idiomas distintos del español, incluidos francés, alemán, latín, mandarín y lengua de señas americana.",
+      "of": "c197459b",
       "at": [
         "carmel-christian:divisions[0].departments[5].courses[5].description"
       ]
@@ -20153,8 +20201,8 @@
       ]
     },
     {
-      "t": "Una asignatura de salud y educación física.",
-      "of": "f60cf45b",
+      "t": "Nutrición, salud mental y emocional y decisiones saludables, con entrenamiento físico, deportes y juegos.",
+      "of": "dcc57488",
       "at": [
         "carmel-christian:divisions[0].departments[6].courses[0].description"
       ]
@@ -20167,8 +20215,8 @@
       ]
     },
     {
-      "t": "Deportes de equipo y entrenamiento con pesas para estudiantes varones.",
-      "of": "1fa31af6",
+      "t": "Deportes de equipo más pesas libres y máquinas, con énfasis en la seguridad y la técnica correcta.",
+      "of": "118e0672",
       "at": [
         "carmel-christian:divisions[0].departments[6].courses[1].description"
       ]
@@ -20181,22 +20229,22 @@
       ]
     },
     {
-      "t": "Deportes de equipo y acondicionamiento atlético para estudiantes mujeres.",
-      "of": "506fcde8",
+      "t": "Deportes de equipo más entrenamiento aeróbico, de fuerza y de resistencia.",
+      "of": "4df80025",
       "at": [
         "carmel-christian:divisions[0].departments[6].courses[2].description"
       ]
     },
     {
-      "t": "El curso de arte de estudio de entrada.",
-      "of": "6c29989b",
+      "t": "Dibujo y composición con muchos materiales, desde lápiz y pasteles hasta pintura, grabado y arte digital.",
+      "of": "bf08369d",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[0].description"
       ]
     },
     {
-      "t": "El curso de arte de estudio de segundo nivel.",
-      "of": "9252bbb2",
+      "t": "Más materiales y técnicas, con cuadernos de bocetos semanales, declaraciones de artista y críticas en clase; se cursa después de Art I, con aprobación del portafolio.",
+      "of": "f77a5d8f",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[1].description"
       ]
@@ -20209,15 +20257,15 @@
       ]
     },
     {
-      "t": "Arte de estudio honors de tercer nivel.",
-      "of": "6de2b031",
+      "t": "Dibujo avanzado y trabajo en diario artístico, concursos de arte y planificación de una exposición; se cursa después de Art II.",
+      "of": "fa4fe771",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[2].description"
       ]
     },
     {
-      "t": "Arte de estudio honors de cuarto nivel.",
-      "of": "08bfe334",
+      "t": "Trabajo avanzado según los intereses de cada estudiante, con la creación de un portafolio para programas universitarios de arte.",
+      "of": "8658b461",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[3].description"
       ]
@@ -20230,8 +20278,8 @@
       ]
     },
     {
-      "t": "Un curso de artes creativas.",
-      "of": "a176c5a3",
+      "t": "Vivir la música, el arte, el teatro, la danza, el cine y la adoración, con las bases para disfrutarlos fuera de clase.",
+      "of": "e633d5bb",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[4].description"
       ]
@@ -20244,10 +20292,17 @@
       ]
     },
     {
-      "t": "El portafolio AP de arte y diseño en 2-D.",
-      "of": "220f1f56",
+      "t": "Un portafolio del College Board con 15 imágenes digitales y 5 obras terminadas, que se entrega como examen final.",
+      "of": "588f3f57",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[5].description"
+      ]
+    },
+    {
+      "t": "Desarrollo de destrezas instrumentales e interpretación en grupo; la asistencia a ensayos y presentaciones es obligatoria.",
+      "of": "85221725",
+      "at": [
+        "carmel-christian:divisions[0].departments[7].courses[6].description"
       ]
     },
     {
@@ -20255,12 +20310,12 @@
       "of": "fdcc7b94",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[7].title",
-        "carmel-christian:divisions[1].departments[7].courses[4].title"
+        "carmel-christian:divisions[1].departments[8].courses[4].title"
       ]
     },
     {
-      "t": "La banda de alabanza de la escuela como curso con crédito.",
-      "of": "9fa6c3d6",
+      "t": "Cantantes e instrumentistas que dirigen la alabanza para sus compañeros. Se requiere audición.",
+      "of": "1d9d43df",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[7].description"
       ]
@@ -20273,8 +20328,8 @@
       ]
     },
     {
-      "t": "Un curso de teatro.",
-      "of": "1228458a",
+      "t": "Historia del teatro, actuación, dramaturgia, diseño y producción.",
+      "of": "7558053c",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[8].description"
       ]
@@ -20287,8 +20342,8 @@
       ]
     },
     {
-      "t": "El curso honors de actuación.",
-      "of": "13d7db36",
+      "t": "Actuación avanzada para quienes se preparan para programas universitarios, con montajes en el escenario principal, concursos y festivales. Se requiere audición.",
+      "of": "47e7a8b2",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[9].description"
       ]
@@ -20301,10 +20356,17 @@
       ]
     },
     {
-      "t": "Fotografía digital de primer nivel.",
-      "of": "c3c9686d",
+      "t": "Aprender a usar una cámara DSLR y crear un portafolio. Los estudiantes necesitan tener acceso a una cámara Canon DSLR o sin espejo.",
+      "of": "573a1338",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[10].description"
+      ]
+    },
+    {
+      "t": "Redacción, fotoperiodismo y diseño de páginas para un anuario que abarca las tres divisiones. Se requiere solicitud.",
+      "of": "73d2125c",
+      "at": [
+        "carmel-christian:divisions[0].departments[7].courses[11].description"
       ]
     },
     {
@@ -20315,8 +20377,8 @@
       ]
     },
     {
-      "t": "La asignatura AP Seminar.",
-      "of": "8a87ceaf",
+      "t": "Explorar temas del mundo real desde varios puntos de vista, con investigación, ensayos y presentaciones; el primer curso de AP Capstone.",
+      "of": "c8c7848e",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[0].description"
       ]
@@ -20329,8 +20391,8 @@
       ]
     },
     {
-      "t": "La asignatura AP Research.",
-      "of": "88121e4b",
+      "t": "Un estudio de un año sobre un tema que elige el estudiante, que termina con un trabajo de 4,000–5,000 palabras y una defensa oral.",
+      "of": "d5602397",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[1].description"
       ]
@@ -20351,8 +20413,8 @@
       ]
     },
     {
-      "t": "Una optativa de negocios en emprendimiento y marketing.",
-      "of": "28fac35a",
+      "t": "Convertir una idea en un negocio, desde la marca y el marketing hasta las finanzas, con un concurso de presentaciones de negocio al final.",
+      "of": "8b9c3213",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[2].description"
       ]
@@ -20365,8 +20427,8 @@
       ]
     },
     {
-      "t": "Un curso honors de proyecto final de negocios.",
-      "of": "e0d02c55",
+      "t": "Investigación de inversiones y gestión de carteras; los estudiantes actúan como gestores del Cougar Investment Fund.",
+      "of": "08f01626",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[3].description"
       ]
@@ -20379,8 +20441,8 @@
       ]
     },
     {
-      "t": "Unas prácticas educativas.",
-      "of": "1dbb863d",
+      "t": "Para estudiantes que quieren ser docentes: ayudan a un maestro de la escuela en clase y trabajan con grupos pequeños. Se requiere solicitud.",
+      "of": "a69e050c",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[4].description"
       ]
@@ -20393,8 +20455,8 @@
       ]
     },
     {
-      "t": "Una optativa de oratoria y debate.",
-      "of": "afc0683b",
+      "t": "Práctica con muchos tipos de discursos, entrevistas y debates basados en investigación.",
+      "of": "35d7d332",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[5].description"
       ]
@@ -20407,8 +20469,8 @@
       ]
     },
     {
-      "t": "Una optativa de informática e inteligencia artificial.",
-      "of": "773ea2a9",
+      "t": "Una introducción a la programación, los datos, Internet, la ciberseguridad y cómo funciona la inteligencia artificial.",
+      "of": "080008eb",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[6].description"
       ]
@@ -20421,8 +20483,8 @@
       ]
     },
     {
-      "t": "Una optativa sobre la historia, la cultura y el impacto futuro de las misiones mundiales.",
-      "of": "992c77df",
+      "t": "La historia y la práctica de las misiones cristianas en todo el mundo, con charlas de misioneros en activo.",
+      "of": "55b9388f",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[7].description"
       ]
@@ -20435,15 +20497,15 @@
       ]
     },
     {
-      "t": "Una asignatura Honors de pensamiento cristiano.",
-      "of": "61966cc9",
+      "t": "Herramientas y temas para estudiar las Escrituras y cuestiones de la fe y la vida cristianas. Una optativa que va más allá de la clase principal de Biblia y no la sustituye.",
+      "of": "31dd7769",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[8].description"
       ]
     },
     {
-      "t": "Un núcleo académico completo más una amplia gama de optativas. El núcleo sigue la 2024-25 Middle School Curriculum Guide. Las optativas siguen la página Middle School Electives 2026–27 del colegio.",
-      "of": "ca52368a",
+      "t": "54 clases y optativas de la guía de Middle School 2026–27. Matemáticas y lengua y literatura se ofrecen en tres niveles cada una: nivel de grado, Honors y Advanced Studies.",
+      "of": "49979b4b",
       "at": [
         "carmel-christian:divisions[1].teaser"
       ]
@@ -20456,8 +20518,8 @@
       ]
     },
     {
-      "t": "El curso de Bible de 6.º grado.",
-      "of": "847f6f4b",
+      "t": "La gran historia de Dios, retomada donde termina 5.º grado, y cómo aplicar la verdad bíblica y un carácter semejante al de Cristo a la vida diaria.",
+      "of": "b6ab09f1",
       "at": [
         "carmel-christian:divisions[1].departments[0].courses[0].description"
       ]
@@ -20470,8 +20532,8 @@
       ]
     },
     {
-      "t": "El curso de Bible de 7.º grado.",
-      "of": "4ad5b87c",
+      "t": "La vida de Cristo, incluida la relación entre las profecías del Antiguo Testamento y Jesús.",
+      "of": "a3f2bbee",
       "at": [
         "carmel-christian:divisions[1].departments[0].courses[1].description"
       ]
@@ -20484,152 +20546,299 @@
       ]
     },
     {
-      "t": "El curso de Bible de 8.º grado.",
-      "of": "11e3db79",
+      "t": "Relacionar el conocimiento de la Biblia con la vida diaria, usando la cosmovisión, la ética, la historia y la teología para analizar temas actuales.",
+      "of": "0660a9fc",
       "at": [
         "carmel-christian:divisions[1].departments[0].courses[2].description"
       ]
     },
     {
-      "t": "Language Arts 6",
-      "of": "b59687b1",
+      "t": "6th Grade ELA",
+      "of": "87ce671a",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[0].title"
       ]
     },
     {
-      "t": "El curso de language arts de 6.º grado.",
-      "of": "cd1cfee2",
+      "t": "Ficción, no ficción y poesía, con diálogo en clase, escritura, gramática y vocabulario.",
+      "of": "ae77a256",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[0].description"
       ]
     },
     {
-      "t": "Language Arts 7",
-      "of": "b496861e",
+      "t": "Honors 6th Grade ELA",
+      "of": "3634c629",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[1].title"
       ]
     },
     {
-      "t": "El curso de language arts de 7.º grado.",
-      "of": "f1b2815d",
+      "t": "Honors · Gr 6",
+      "of": "2fcbb668",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[1].tag",
+        "carmel-christian:divisions[1].departments[2].courses[1].tag"
+      ]
+    },
+    {
+      "t": "El contenido de 6.º grado a un ritmo más rápido, con análisis más profundo, textos adicionales y más trabajo independiente.",
+      "of": "e7e10d36",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[1].description"
       ]
     },
     {
-      "t": "Language Arts 8",
-      "of": "af967e3f",
+      "t": "Advanced Studies 6th Grade ELA",
+      "of": "28eee40b",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[2].title"
       ]
     },
     {
-      "t": "El curso de language arts de 8.º grado.",
-      "of": "5af0608c",
+      "t": "Avanzada · Gr 6",
+      "of": "04fa470d",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[2].tag",
+        "carmel-christian:divisions[1].departments[2].courses[2].tag"
+      ]
+    },
+    {
+      "t": "Un curso más rápido y enriquecido para estudiantes con una capacidad académica muy alta, elegidos por la escuela, con una amplia variedad de textos, escritura y gramática.",
+      "of": "b4c42b30",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[2].description"
       ]
     },
     {
-      "t": "Honors Level Courses",
-      "of": "b22b0dc8",
+      "t": "7th Grade ELA",
+      "of": "60bfea41",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[3].title"
       ]
     },
     {
-      "t": "Language arts de vía honors, ofrecida en los grados 6–8.",
-      "of": "f84a371d",
+      "t": "Ficción, no ficción y poesía, con más análisis literario, además de expresión oral, escritura, gramática y vocabulario.",
+      "of": "dee7761d",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[3].description"
       ]
     },
     {
-      "t": "Advanced Seminar Courses",
-      "of": "466bda26",
+      "t": "Honors 7th Grade ELA",
+      "of": "a97d39e2",
       "at": [
-        "carmel-christian:divisions[1].departments[1].courses[4].title",
-        "carmel-christian:divisions[1].departments[2].courses[6].title"
+        "carmel-christian:divisions[1].departments[1].courses[4].title"
       ]
     },
     {
-      "t": "CCS Pathways",
-      "of": "ef5834d7",
+      "t": "Honors · Gr 7",
+      "of": "30cbb7fb",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[4].tag",
-        "carmel-christian:divisions[1].departments[2].courses[6].tag"
+        "carmel-christian:divisions[1].departments[2].courses[4].tag"
       ]
     },
     {
-      "t": "Language arts de seminario avanzado a través de CCS Pathways, grados 6–8.",
-      "of": "48b7f84b",
+      "t": "El contenido de 7.º grado a un ritmo más rápido, con análisis más profundo, textos adicionales y más trabajo independiente.",
+      "of": "d3f2daa5",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[4].description"
       ]
     },
     {
-      "t": "El curso de matemáticas de 6.º grado.",
-      "of": "355776b7",
+      "t": "Advanced Studies 7th Grade ELA",
+      "of": "34425754",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[5].title"
+      ]
+    },
+    {
+      "t": "Avanzada · Gr 7",
+      "of": "03fa457a",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[5].tag",
+        "carmel-christian:divisions[1].departments[2].courses[5].tag"
+      ]
+    },
+    {
+      "t": "Un curso más rápido y enriquecido para estudiantes con una capacidad académica muy alta, elegidos por la escuela, con lectura atenta, debate, expresión oral y escritura.",
+      "of": "ec478f99",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[5].description"
+      ]
+    },
+    {
+      "t": "8th Grade ELA",
+      "of": "2e296eb0",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[6].title"
+      ]
+    },
+    {
+      "t": "Lectura analítica de ficción, no ficción y poesía, con gramática, vocabulario y un trabajo de investigación en formato MLA.",
+      "of": "8ee33d53",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[6].description"
+      ]
+    },
+    {
+      "t": "Honors 8th Grade ELA",
+      "of": "23fe630f",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[7].title"
+      ]
+    },
+    {
+      "t": "El contenido de 8.º grado a un ritmo más rápido, con análisis más profundo, textos adicionales y más trabajo independiente.",
+      "of": "9ee39ca4",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[7].description"
+      ]
+    },
+    {
+      "t": "Advanced Studies 8th Grade",
+      "of": "662bd8dd",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[8].title"
+      ]
+    },
+    {
+      "t": "Avanzada · Gr 8",
+      "of": "f6fa3103",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[8].tag",
+        "carmel-christian:divisions[1].departments[2].courses[8].tag"
+      ]
+    },
+    {
+      "t": "Un curso de lengua y literatura más rápido y enriquecido para estudiantes con una capacidad académica muy alta, elegidos por la escuela, con lectura atenta, debate y escritura.",
+      "of": "d0aef163",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[8].description"
+      ]
+    },
+    {
+      "t": "Matemáticas de 6.º grado",
+      "of": "81633dfc",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[0].title",
+        "hickory-grove-christian:divisions[1].departments[3].courses[0].title"
+      ]
+    },
+    {
+      "t": "Razones y tasas, división de fracciones, números negativos, expresiones y ecuaciones, y una introducción a la estadística.",
+      "of": "12e6ada6",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[0].description"
       ]
     },
     {
-      "t": "Math 6 Honors",
-      "of": "a2c6cd96",
+      "t": "Honors 6th/7th Grade Math",
+      "of": "4eed1d2b",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[1].title"
       ]
     },
     {
-      "t": "El curso de matemáticas honors de 6.º grado.",
-      "of": "eaea780a",
+      "t": "Matemáticas del grado a un ritmo más rápido, aplicadas a más tipos de problemas, incluidos los de la vida real.",
+      "of": "56d8cd93",
       "at": [
-        "carmel-christian:divisions[1].departments[2].courses[1].description"
+        "carmel-christian:divisions[1].departments[2].courses[1].description",
+        "carmel-christian:divisions[1].departments[2].courses[4].description"
       ]
     },
     {
-      "t": "El curso de matemáticas de 7.º grado.",
-      "of": "8e2c4d2c",
+      "t": "Advanced Studies 7th Grade Math",
+      "of": "4a22d152",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[2].title"
+      ]
+    },
+    {
+      "t": "Matemáticas de 7.º grado para estudiantes de 6.º grado con una capacidad académica muy alta, elegidos por la escuela. Lo principal es comprender, más que memorizar.",
+      "of": "408feb44",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[2].description"
       ]
     },
     {
-      "t": "El curso de preálgebra.",
-      "of": "c5693d21",
+      "t": "Matemáticas de 7.º grado",
+      "of": "d5191f95",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[3].title",
+        "hickory-grove-christian:divisions[1].departments[3].courses[1].title"
+      ]
+    },
+    {
+      "t": "Proporciones, porcentajes, enteros, expresiones y ecuaciones, además de estadística, probabilidad, área, área de superficie y volumen.",
+      "of": "b01d8704",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[3].description"
       ]
     },
     {
-      "t": "Pre-Algebra Honors",
-      "of": "cbe14f60",
+      "t": "Honors 7th/8th Grade Math",
+      "of": "75759649",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[4].title"
       ]
     },
     {
-      "t": "El curso de preálgebra honors.",
-      "of": "857b0eb8",
+      "t": "Advanced Studies Math 1",
+      "of": "9fe62477",
       "at": [
-        "carmel-christian:divisions[1].departments[2].courses[4].description"
+        "carmel-christian:divisions[1].departments[2].courses[5].title"
       ]
     },
     {
-      "t": "El curso honors de Algebra I.",
-      "of": "a89fc10b",
+      "t": "Math 1 de nivel de high school para estudiantes de 7.º grado con una capacidad académica muy alta, elegidos por la escuela. Los encamina hacia AP Calculus y AP Statistics.",
+      "of": "d0c3b502",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[5].description"
       ]
     },
     {
-      "t": "Matemáticas de seminario avanzado a través de CCS Pathways, grados 6–8.",
-      "of": "0e4b5c4b",
+      "t": "Matemáticas de 8.º grado",
+      "of": "6c5ce476",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[6].title",
+        "hickory-grove-christian:divisions[1].departments[3].courses[2].title"
+      ]
+    },
+    {
+      "t": "Álgebra y geometría aplicadas a situaciones reales, con sistemas de ecuaciones, funciones, gráficas, estadística y probabilidad.",
+      "of": "a369d731",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[6].description"
+      ]
+    },
+    {
+      "t": "Honors Math 1",
+      "of": "df00914d",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[7].title"
+      ]
+    },
+    {
+      "t": "Un curso de nivel de high school en álgebra, funciones, geometría, estadística y probabilidad, para estudiantes de 8.º grado que cumplen los requisitos.",
+      "of": "b6c8a3ab",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[7].description"
+      ]
+    },
+    {
+      "t": "Advanced Studies Math 2",
+      "of": "a0e6260a",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[8].title"
+      ]
+    },
+    {
+      "t": "El paso siguiente a Math 1, para estudiantes de 8.º grado con una capacidad académica muy alta, elegidos por la escuela. Un curso más rápido que los prepara para las matemáticas de nivel superior.",
+      "of": "8893ca6f",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[8].description"
       ]
     },
     {
@@ -20640,8 +20849,8 @@
       ]
     },
     {
-      "t": "El curso introductorio de español de middle school.",
-      "of": "1051e32b",
+      "t": "Una optativa de un semestre sobre vocabulario y gramática comunes del español, con una introducción a la cultura.",
+      "of": "24c0816e",
       "at": [
         "carmel-christian:divisions[1].departments[3].courses[0].description"
       ]
@@ -20654,8 +20863,8 @@
       ]
     },
     {
-      "t": "La primera mitad de la secuencia de Spanish I.",
-      "of": "732b25a9",
+      "t": "La primera mitad de un curso Spanish I de nivel de high school, desde describirse a uno mismo hasta expresar gustos y sentimientos.",
+      "of": "f47d42af",
       "at": [
         "carmel-christian:divisions[1].departments[3].courses[1].description"
       ]
@@ -20668,29 +20877,29 @@
       ]
     },
     {
-      "t": "La segunda mitad de la secuencia de Spanish I.",
-      "of": "d05d7c37",
+      "t": "La segunda mitad de Spanish I. Tras completar ambas mitades y los exámenes de nivel, los estudiantes pueden obtener crédito de high school al entrar en 9.º grado y empezar en Spanish II.",
+      "of": "08ada4c8",
       "at": [
         "carmel-christian:divisions[1].departments[3].courses[2].description"
       ]
     },
     {
-      "t": "El curso de ciencias de 6.º grado.",
-      "of": "08f7ec8b",
+      "t": "La historia y la composición de la Tierra, desde las posturas de la Tierra antigua y de la Tierra joven, además de los océanos, la atmósfera y el espacio.",
+      "of": "3626fb8a",
       "at": [
         "carmel-christian:divisions[1].departments[4].courses[0].description"
       ]
     },
     {
-      "t": "El curso de ciencias de 7.º grado.",
-      "of": "459dae2c",
+      "t": "Células, organismos microscópicos, ecosistemas y el cuerpo humano, con experimentos y diálogo en clase.",
+      "of": "8fc4c99b",
       "at": [
         "carmel-christian:divisions[1].departments[4].courses[1].description"
       ]
     },
     {
-      "t": "El curso de ciencias de 8.º grado.",
-      "of": "b616b301",
+      "t": "Fundamentos de química y física, incluidos la materia, el movimiento, la energía, los átomos, la tabla periódica y las ondas, con experimentos y proyectos.",
+      "of": "3c969a6a",
       "at": [
         "carmel-christian:divisions[1].departments[4].courses[2].description"
       ]
@@ -20703,8 +20912,8 @@
       ]
     },
     {
-      "t": "El curso de estudios sociales de 6.º grado.",
-      "of": "f12bb946",
+      "t": "El auge y la caída de las civilizaciones, incluidas Mesopotamia, Egipto, Israel, India, China y Grecia.",
+      "of": "36dad74f",
       "at": [
         "carmel-christian:divisions[1].departments[5].courses[0].description"
       ]
@@ -20717,8 +20926,8 @@
       ]
     },
     {
-      "t": "El curso de estudios sociales de 7.º grado.",
-      "of": "7d235783",
+      "t": "Las economías, los gobiernos, las culturas, la historia y la geografía de naciones de cada continente.",
+      "of": "9b829409",
       "at": [
         "carmel-christian:divisions[1].departments[5].courses[1].description"
       ]
@@ -20731,329 +20940,343 @@
       ]
     },
     {
-      "t": "El curso de estudios sociales de 8.º grado.",
-      "of": "beb3f384",
+      "t": "Historia de Estados Unidos con énfasis en North Carolina, y cómo y por qué ocurrieron los acontecimientos clave.",
+      "of": "fddb3800",
       "at": [
         "carmel-christian:divisions[1].departments[5].courses[2].description"
+      ]
+    },
+    {
+      "t": "Cougar Community Time",
+      "of": "773e476a",
+      "at": [
+        "carmel-christian:divisions[1].departments[6].courses[0].title"
+      ]
+    },
+    {
+      "t": "Una clase obligatoria de todo el año sobre organización, liderazgo de servicio, empatía, primeras impresiones y ser buen ciudadano dentro y fuera de internet.",
+      "of": "3c26dac3",
+      "at": [
+        "carmel-christian:divisions[1].departments[6].courses[0].description"
       ]
     },
     {
       "t": "Physical Activity Electives",
       "of": "fa55d9cd",
       "at": [
-        "carmel-christian:divisions[1].departments[6].name"
+        "carmel-christian:divisions[1].departments[7].name"
       ]
     },
     {
-      "t": "Educación física de middle school. Se exige uniforme de educación física.",
-      "of": "a186f0c7",
+      "t": "Destrezas de movimiento, condición física, diversos deportes y ser un buen compañero de equipo. Se requiere uniforme de PE.",
+      "of": "d95621f3",
       "at": [
-        "carmel-christian:divisions[1].departments[6].courses[0].description"
+        "carmel-christian:divisions[1].departments[7].courses[0].description"
       ]
     },
     {
       "t": "Arts Electives",
       "of": "6068ffcf",
       "at": [
-        "carmel-christian:divisions[1].departments[7].name"
+        "carmel-christian:divisions[1].departments[8].name"
       ]
     },
     {
       "t": "Art Foundations",
       "of": "cefe9968",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[0].title",
+        "carmel-christian:divisions[1].departments[8].courses[0].title",
         "southlake-christian:divisions[2].departments[10].courses[0].title"
       ]
     },
     {
-      "t": "La optativa de arte visual de entrada.",
-      "of": "9326d53b",
+      "t": "Un semestre de dibujo, pintura, arcilla, grabado y diseño, con una introducción a la historia del arte.",
+      "of": "e240c9a4",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[0].description"
+        "carmel-christian:divisions[1].departments[8].courses[0].description"
       ]
     },
     {
       "t": "Middle School Art",
       "of": "8bb2de41",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[1].title"
+        "carmel-christian:divisions[1].departments[8].courses[1].title"
       ]
     },
     {
-      "t": "La optativa de arte visual de continuación.",
-      "of": "5005e69d",
+      "t": "Un semestre de dibujo, pintura, grabado y arte conceptual de nivel más alto, con algo de historia del arte.",
+      "of": "cd4af936",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[1].description"
+        "carmel-christian:divisions[1].departments[8].courses[1].description"
       ]
     },
     {
       "t": "Middle School Band",
       "of": "720dc0bb",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[2].title"
+        "carmel-christian:divisions[1].departments[8].courses[2].title"
       ]
     },
     {
-      "t": "La banda de middle school. Sin audición; a los principiantes se les asigna un instrumento antes de empezar el curso.",
-      "of": "d0c2be53",
+      "t": "Un año de viento madera, metales o percusión, con conciertos de Navidad y primavera. Sin audición; a los principiantes se les asigna un instrumento adecuado antes de empezar el año.",
+      "of": "613e7785",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[2].description"
+        "carmel-christian:divisions[1].departments[8].courses[2].description"
       ]
     },
     {
       "t": "Ignite the Sound",
       "of": "3b674573",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[3].title"
+        "carmel-christian:divisions[1].departments[8].courses[3].title"
       ]
     },
     {
-      "t": "Una optativa de música de sexto grado. Sin audición.",
-      "of": "bafbef96",
+      "t": "Un semestre para estudiantes que tocan guitarra, bajo, piano o batería, en el que aprenden a tocar juntos en la alabanza. Sin audición.",
+      "of": "8d0aa105",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[3].description"
+        "carmel-christian:divisions[1].departments[8].courses[3].description"
       ]
     },
     {
-      "t": "La banda de alabanza de middle school. Se requiere audición.",
-      "of": "dc90abe3",
+      "t": "Una banda de alabanza de todo el año, con cantantes e instrumentistas que dirigen la alabanza en la capilla. Se requiere audición.",
+      "of": "0ef98a5f",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[4].description"
+        "carmel-christian:divisions[1].departments[8].courses[4].description"
       ]
     },
     {
       "t": "Carmel Christian Choir",
       "of": "b73a7251",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[5].title"
+        "carmel-christian:divisions[1].departments[8].courses[5].title"
       ]
     },
     {
-      "t": "El coro de middle school. Sin audición.",
-      "of": "4cbefee1",
+      "t": "Un año de canto para principiantes y cantantes con experiencia, con conciertos de Navidad y primavera. Sin audición.",
+      "of": "0707dc58",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[5].description"
+        "carmel-christian:divisions[1].departments[8].courses[5].description"
       ]
     },
     {
       "t": "Beginning Theatre",
       "of": "3c8c380b",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[6].title"
+        "carmel-christian:divisions[1].departments[8].courses[6].title"
       ]
     },
     {
-      "t": "La optativa de teatro de entrada. Sin audición.",
-      "of": "edbcacf0",
+      "t": "Un semestre de actuación, improvisación, voz e historia del teatro, con presentaciones y proyectos. Sin audición.",
+      "of": "aa081fb3",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[6].description"
+        "carmel-christian:divisions[1].departments[8].courses[6].description"
       ]
     },
     {
       "t": "Theatre Arts",
       "of": "08d00d7e",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[7].title"
+        "carmel-christian:divisions[1].departments[8].courses[7].title"
       ]
     },
     {
-      "t": "La optativa de teatro de continuación. Sin audición.",
-      "of": "b428bd66",
+      "t": "Un semestre de actuación, improvisación, nociones básicas de escena e historia del teatro para estudiantes mayores. Sin audición.",
+      "of": "5b1a6255",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[7].description"
+        "carmel-christian:divisions[1].departments[8].courses[7].description"
       ]
     },
     {
-      "t": "Una optativa de teatro musical. Sin audición.",
-      "of": "0c5a1605",
+      "t": "Un semestre de actuación, canto y danza, con escenas, solos y números en grupo, además de la historia del teatro musical desde el Broadway clásico hasta hoy. Sin audición.",
+      "of": "aa89ba45",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[8].description"
+        "carmel-christian:divisions[1].departments[8].courses[8].description"
       ]
     },
     {
       "t": "Studio Theatre",
       "of": "6597bf88",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[9].title"
+        "carmel-christian:divisions[1].departments[8].courses[9].title"
       ]
     },
     {
-      "t": "Una optativa de teatro. Sin audición.",
-      "of": "de6b7034",
+      "t": "Un curso avanzado de actuación de todo el año que prepara para montajes en el escenario principal, concursos y festivales. Sin audición; se requiere trabajo fuera de clase.",
+      "of": "e986af44",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[9].description"
+        "carmel-christian:divisions[1].departments[8].courses[9].description"
       ]
     },
     {
       "t": "Core Content Electives",
       "of": "065bc887",
       "at": [
-        "carmel-christian:divisions[1].departments[8].name"
+        "carmel-christian:divisions[1].departments[9].name"
       ]
     },
     {
       "t": "News and Media Production",
       "of": "4e51251a",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[0].title"
+        "carmel-christian:divisions[1].departments[9].courses[0].title"
       ]
     },
     {
-      "t": "Una optativa de noticias y medios de un semestre.",
-      "of": "6c241ce8",
+      "t": "Un semestre de filmar, entrevistar y editar, para producir anuncios semanales y reportajes para la escuela.",
+      "of": "1224820f",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[0].description"
+        "carmel-christian:divisions[1].departments[9].courses[0].description"
       ]
     },
     {
       "t": "Learning CAD through Tinkercad",
       "of": "2f99b427",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[1].title"
+        "carmel-christian:divisions[1].departments[9].courses[1].title"
       ]
     },
     {
-      "t": "Una optativa de diseño asistido por ordenador de un semestre.",
-      "of": "97e7d65c",
+      "t": "Un semestre de diseño básico asistido por computadora, desde monedas y piezas de ajedrez sencillas hasta vehículos 3D probados en simulaciones.",
+      "of": "a2c8fe6b",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[1].description"
+        "carmel-christian:divisions[1].departments[9].courses[1].description"
       ]
     },
     {
       "t": "STEM - Computer Science for Innovators and Thinkers",
       "of": "0886c623",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[2].title"
+        "carmel-christian:divisions[1].departments[9].courses[2].title"
       ]
     },
     {
-      "t": "Una optativa de informática de un semestre.",
-      "of": "d10e2c0c",
+      "t": "Un semestre de programación para el mundo físico, como programar un dispositivo pequeño, una prenda o accesorio electrónico, o arte interactivo.",
+      "of": "f9dbb704",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[2].description"
+        "carmel-christian:divisions[1].departments[9].courses[2].description"
       ]
     },
     {
       "t": "STEM - Exploring Design Technology",
       "of": "2ea1c597",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[3].title"
+        "carmel-christian:divisions[1].departments[9].courses[3].title"
       ]
     },
     {
-      "t": "Una optativa de tecnología de diseño de un semestre.",
-      "of": "1351b4f3",
+      "t": "Un semestre de proyectos de ingeniería en equipo que usan circuitos básicos, programación y diseño 3D.",
+      "of": "cd9cd0ac",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[3].description"
+        "carmel-christian:divisions[1].departments[9].courses[3].description"
       ]
     },
     {
       "t": "Coding",
       "of": "606d7627",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[4].title",
+        "carmel-christian:divisions[1].departments[9].courses[4].title",
         "hickory-grove-christian:divisions[0].departments[9].courses[0].title",
         "hickory-grove-christian:divisions[1].departments[7].courses[2].title"
       ]
     },
     {
-      "t": "Una optativa de programación de un semestre.",
-      "of": "47c201e8",
+      "t": "Un semestre de programación por bloques, para crear animaciones, juegos, arte digital y música.",
+      "of": "dddee166",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[4].description"
+        "carmel-christian:divisions[1].departments[9].courses[4].description"
       ]
     },
     {
       "t": "Christian Leadership",
       "of": "7dddde73",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[5].title",
+        "carmel-christian:divisions[1].departments[9].courses[5].title",
         "hickory-grove-christian:divisions[1].departments[8].courses[4].title"
       ]
     },
     {
-      "t": "Una optativa de liderazgo de un semestre.",
-      "of": "a3aca2f1",
+      "t": "Un semestre sobre una visión del liderazgo centrada en Cristo. Los estudiantes presentan una solicitud, con recomendaciones de docentes.",
+      "of": "59837d29",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[5].description"
+        "carmel-christian:divisions[1].departments[9].courses[5].description"
       ]
     },
     {
       "t": "Young Men - Bible Study",
       "of": "f39c60b3",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[6].title"
+        "carmel-christian:divisions[1].departments[9].courses[6].title"
       ]
     },
     {
-      "t": "Un estudio bíblico de un semestre para los chicos de octavo grado.",
-      "of": "5a434999",
+      "t": "Un semestre de Escrituras, diálogo y oración semanales para chicos de octavo grado, incluidos los que se acercan a la Biblia por primera vez.",
+      "of": "c823396c",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[6].description"
+        "carmel-christian:divisions[1].departments[9].courses[6].description"
       ]
     },
     {
       "t": "Young Ladies - Bible Study",
       "of": "e0fd27dd",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[7].title"
+        "carmel-christian:divisions[1].departments[9].courses[7].title"
       ]
     },
     {
-      "t": "Un estudio bíblico de un semestre para las chicas de octavo grado.",
-      "of": "b603ed51",
+      "t": "Un semestre de Escrituras, diálogo y oración semanales para chicas de octavo grado, incluidas las que se acercan a la Biblia por primera vez.",
+      "of": "9eed22b6",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[7].description"
+        "carmel-christian:divisions[1].departments[9].courses[7].description"
       ]
     },
     {
       "t": "Newspaper",
       "of": "44969328",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[8].title"
+        "carmel-christian:divisions[1].departments[9].courses[8].title"
       ]
     },
     {
-      "t": "Una optativa de periódico escolar de un semestre.",
-      "of": "2533be57",
+      "t": "Un semestre de redacción de noticias, entrevistas, fotografía, edición y maquetación para el periódico de middle school, The Cougar Connection.",
+      "of": "60fb05ac",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[8].description"
+        "carmel-christian:divisions[1].departments[9].courses[8].description"
       ]
     },
     {
       "t": "STEM - Science of Technology",
       "of": "98599ccc",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[9].title"
+        "carmel-christian:divisions[1].departments[9].courses[9].title"
       ]
     },
     {
-      "t": "Una optativa STEM de un semestre.",
-      "of": "35ba6f27",
+      "t": "Un semestre sobre cómo funciona la tecnología cotidiana, con proyectos sobre materiales, nanotecnología (construir a escala diminuta) y energía sostenible.",
+      "of": "7e71b60c",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[9].description"
+        "carmel-christian:divisions[1].departments[9].courses[9].description"
       ]
     },
     {
       "t": "STEM - Medical Detectives",
       "of": "d8cbb99c",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[10].title"
+        "carmel-christian:divisions[1].departments[9].courses[10].title"
       ]
     },
     {
-      "t": "Una optativa STEM de un semestre sobre ciencias médicas.",
-      "of": "bc40254f",
+      "t": "Un semestre de laboratorio para resolver misterios médicos, desde los signos vitales y el sistema nervioso hasta los brotes de enfermedades.",
+      "of": "6c327727",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[10].description"
+        "carmel-christian:divisions[1].departments[9].courses[10].description"
       ]
     },
     {
-      "t": "Un período de estudio supervisado.",
-      "of": "ef14b196",
+      "t": "Tiempo para hacer la tarea de forma independiente y practicar estrategias para los exámenes.",
+      "of": "7e9ceaee",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[11].description"
+        "carmel-christian:divisions[1].departments[9].courses[11].description"
       ]
     },
     {
@@ -22769,13 +22992,6 @@
       ]
     },
     {
-      "t": "Matemáticas de 6.º grado",
-      "of": "81633dfc",
-      "at": [
-        "hickory-grove-christian:divisions[1].departments[3].courses[0].title"
-      ]
-    },
-    {
       "t": "Reveal Math Course 1: división de fracciones y decimales, números negativos, razones y tasas, expresiones y ecuaciones, área, área superficial y volumen, y razonamiento estadístico.",
       "of": "72e3a827",
       "at": [
@@ -22783,24 +22999,10 @@
       ]
     },
     {
-      "t": "Matemáticas de 7.º grado",
-      "of": "d5191f95",
-      "at": [
-        "hickory-grove-christian:divisions[1].departments[3].courses[1].title"
-      ]
-    },
-    {
       "t": "Reveal Math Course 2: relaciones proporcionales, números racionales, dibujos a escala y construcciones geométricas, área, área superficial y volumen, e inferencias a partir de muestras.",
       "of": "57becf1a",
       "at": [
         "hickory-grove-christian:divisions[1].departments[3].courses[1].description"
-      ]
-    },
-    {
-      "t": "Matemáticas de 8.º grado",
-      "of": "6c5ce476",
-      "at": [
-        "hickory-grove-christian:divisions[1].departments[3].courses[2].title"
       ]
     },
     {

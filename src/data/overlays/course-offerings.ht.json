@@ -13,7 +13,6 @@
         "cannon:guideYear",
         "covenant-day:guideYear",
         "davidson-day:guideYear",
-        "carmel-christian:guideYear",
         "southlake-christian:guideYear",
         "trinity-episcopal:guideYear",
         "charlotte-prep:guideYear"
@@ -417,7 +416,7 @@
         "covenant-day:divisions[1].departments[2].courses[8].title",
         "covenant-day:divisions[2].departments[7].courses[4].title",
         "davidson-day:divisions[2].departments[7].name",
-        "carmel-christian:divisions[1].departments[6].courses[0].title",
+        "carmel-christian:divisions[1].departments[7].courses[0].title",
         "carmel-christian:divisions[2].departments[1].courses[4].title",
         "hickory-grove-christian:divisions[0].departments[10].name",
         "hickory-grove-christian:divisions[1].departments[5].courses[0].title",
@@ -621,12 +620,13 @@
         "carmel-christian:divisions[1].departments[3].courses[0].tag",
         "carmel-christian:divisions[1].departments[4].courses[0].tag",
         "carmel-christian:divisions[1].departments[5].courses[0].tag",
-        "carmel-christian:divisions[1].departments[7].courses[0].tag",
-        "carmel-christian:divisions[1].departments[7].courses[3].tag",
-        "carmel-christian:divisions[1].departments[7].courses[6].tag",
+        "carmel-christian:divisions[1].departments[6].courses[0].tag",
         "carmel-christian:divisions[1].departments[8].courses[0].tag",
-        "carmel-christian:divisions[1].departments[8].courses[1].tag",
-        "carmel-christian:divisions[1].departments[8].courses[2].tag",
+        "carmel-christian:divisions[1].departments[8].courses[3].tag",
+        "carmel-christian:divisions[1].departments[8].courses[6].tag",
+        "carmel-christian:divisions[1].departments[9].courses[0].tag",
+        "carmel-christian:divisions[1].departments[9].courses[1].tag",
+        "carmel-christian:divisions[1].departments[9].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[0].courses[0].tag",
         "hickory-grove-christian:divisions[1].departments[1].courses[0].tag",
         "hickory-grove-christian:divisions[1].departments[2].courses[0].tag",
@@ -694,12 +694,12 @@
         "covenant-day:divisions[1].departments[1].courses[8].tag",
         "davidson-day:divisions[1].departments[0].courses[5].tag",
         "carmel-christian:divisions[1].departments[0].courses[1].tag",
-        "carmel-christian:divisions[1].departments[1].courses[1].tag",
-        "carmel-christian:divisions[1].departments[2].courses[2].tag",
+        "carmel-christian:divisions[1].departments[1].courses[3].tag",
+        "carmel-christian:divisions[1].departments[2].courses[3].tag",
         "carmel-christian:divisions[1].departments[3].courses[1].tag",
         "carmel-christian:divisions[1].departments[4].courses[1].tag",
         "carmel-christian:divisions[1].departments[5].courses[1].tag",
-        "carmel-christian:divisions[1].departments[8].courses[9].tag",
+        "carmel-christian:divisions[1].departments[9].courses[9].tag",
         "hickory-grove-christian:divisions[1].departments[0].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[1].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[2].courses[1].tag",
@@ -769,13 +769,14 @@
         "covenant-day:divisions[1].departments[2].courses[8].tag",
         "davidson-day:divisions[1].departments[0].courses[7].tag",
         "carmel-christian:divisions[1].departments[0].courses[2].tag",
-        "carmel-christian:divisions[1].departments[1].courses[2].tag",
+        "carmel-christian:divisions[1].departments[1].courses[6].tag",
+        "carmel-christian:divisions[1].departments[2].courses[6].tag",
         "carmel-christian:divisions[1].departments[3].courses[2].tag",
         "carmel-christian:divisions[1].departments[4].courses[2].tag",
         "carmel-christian:divisions[1].departments[5].courses[2].tag",
-        "carmel-christian:divisions[1].departments[8].courses[6].tag",
-        "carmel-christian:divisions[1].departments[8].courses[7].tag",
-        "carmel-christian:divisions[1].departments[8].courses[10].tag",
+        "carmel-christian:divisions[1].departments[9].courses[6].tag",
+        "carmel-christian:divisions[1].departments[9].courses[7].tag",
+        "carmel-christian:divisions[1].departments[9].courses[10].tag",
         "hickory-grove-christian:divisions[1].departments[0].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[1].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[2].courses[2].tag",
@@ -970,7 +971,7 @@
         "charlotte-latin:divisions[1].departments[2].courses[1].tag",
         "cannon:divisions[1].departments[1].courses[1].tag",
         "davidson-day:divisions[1].departments[0].courses[3].tag",
-        "carmel-christian:divisions[1].departments[8].courses[5].tag"
+        "carmel-christian:divisions[1].departments[9].courses[5].tag"
       ]
     },
     {
@@ -1006,13 +1007,12 @@
         "cannon:divisions[1].departments[3].courses[2].tag",
         "davidson-day:divisions[1].departments[0].courses[6].tag",
         "davidson-day:divisions[1].departments[1].courses[1].tag",
-        "carmel-christian:divisions[1].departments[2].courses[3].tag",
-        "carmel-christian:divisions[1].departments[7].courses[1].tag",
-        "carmel-christian:divisions[1].departments[7].courses[4].tag",
-        "carmel-christian:divisions[1].departments[7].courses[7].tag",
-        "carmel-christian:divisions[1].departments[7].courses[9].tag",
-        "carmel-christian:divisions[1].departments[8].courses[3].tag",
-        "carmel-christian:divisions[1].departments[8].courses[8].tag",
+        "carmel-christian:divisions[1].departments[8].courses[1].tag",
+        "carmel-christian:divisions[1].departments[8].courses[4].tag",
+        "carmel-christian:divisions[1].departments[8].courses[7].tag",
+        "carmel-christian:divisions[1].departments[8].courses[9].tag",
+        "carmel-christian:divisions[1].departments[9].courses[3].tag",
+        "carmel-christian:divisions[1].departments[9].courses[8].tag",
         "hickory-grove-christian:divisions[1].departments[5].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[5].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[5].courses[3].tag",
@@ -1097,8 +1097,7 @@
       "t": "Math 7",
       "of": "3db1701e",
       "at": [
-        "providence-day:divisions[1].departments[1].courses[1].title",
-        "carmel-christian:divisions[1].departments[2].courses[2].title"
+        "providence-day:divisions[1].departments[1].courses[1].title"
       ]
     },
     {
@@ -1501,12 +1500,12 @@
         "covenant-day:divisions[1].departments[3].courses[4].tag",
         "covenant-day:divisions[1].departments[3].courses[5].tag",
         "covenant-day:divisions[1].departments[3].courses[6].tag",
-        "carmel-christian:divisions[1].departments[6].courses[0].tag",
-        "carmel-christian:divisions[1].departments[7].courses[2].tag",
-        "carmel-christian:divisions[1].departments[7].courses[5].tag",
-        "carmel-christian:divisions[1].departments[7].courses[8].tag",
-        "carmel-christian:divisions[1].departments[8].courses[4].tag",
-        "carmel-christian:divisions[1].departments[8].courses[11].tag",
+        "carmel-christian:divisions[1].departments[7].courses[0].tag",
+        "carmel-christian:divisions[1].departments[8].courses[2].tag",
+        "carmel-christian:divisions[1].departments[8].courses[5].tag",
+        "carmel-christian:divisions[1].departments[8].courses[8].tag",
+        "carmel-christian:divisions[1].departments[9].courses[4].tag",
+        "carmel-christian:divisions[1].departments[9].courses[11].tag",
         "hickory-grove-christian:divisions[1].departments[7].courses[0].tag",
         "southlake-christian:divisions[1].departments[0].courses[5].tag",
         "southlake-christian:divisions[1].departments[0].courses[10].tag",
@@ -4446,7 +4445,7 @@
       "of": "0a9bd0ea",
       "at": [
         "providence-day:divisions[2].departments[8].courses[7].title",
-        "carmel-christian:divisions[1].departments[7].courses[8].title",
+        "carmel-christian:divisions[1].departments[8].courses[8].title",
         "hickory-grove-christian:divisions[1].departments[6].courses[7].title"
       ]
     },
@@ -4738,10 +4737,6 @@
         "carmel-christian:divisions[0].departments[7].courses[3].tag",
         "carmel-christian:divisions[0].departments[7].courses[9].tag",
         "carmel-christian:divisions[0].departments[8].courses[8].tag",
-        "carmel-christian:divisions[1].departments[1].courses[3].tag",
-        "carmel-christian:divisions[1].departments[2].courses[1].tag",
-        "carmel-christian:divisions[1].departments[2].courses[4].tag",
-        "carmel-christian:divisions[1].departments[2].courses[5].tag",
         "hickory-grove-christian:divisions[0].departments[0].courses[1].tag",
         "hickory-grove-christian:divisions[0].departments[0].courses[3].tag",
         "hickory-grove-christian:divisions[0].departments[0].courses[5].tag",
@@ -5313,7 +5308,6 @@
       "of": "3eb171b1",
       "at": [
         "charlotte-latin:divisions[1].departments[2].courses[0].title",
-        "carmel-christian:divisions[1].departments[2].courses[0].title",
         "trinity-episcopal:divisions[1].departments[0].courses[0].title"
       ]
     },
@@ -5331,7 +5325,6 @@
         "charlotte-latin:divisions[1].departments[2].courses[1].title",
         "charlotte-country-day:divisions[1].departments[0].courses[3].title",
         "cannon:divisions[1].departments[1].courses[1].title",
-        "carmel-christian:divisions[1].departments[2].courses[3].title",
         "southlake-christian:divisions[1].departments[0].courses[7].title",
         "trinity-episcopal:divisions[1].departments[0].courses[1].title"
       ]
@@ -6037,8 +6030,7 @@
       "of": "d34cd34c",
       "at": [
         "charlotte-latin:divisions[2].departments[2].courses[1].description",
-        "covenant-day:divisions[0].departments[3].courses[10].description",
-        "carmel-christian:divisions[0].departments[4].courses[11].description"
+        "covenant-day:divisions[0].departments[3].courses[10].description"
       ]
     },
     {
@@ -6252,8 +6244,7 @@
       "of": "58226eb6",
       "at": [
         "charlotte-latin:divisions[2].departments[3].courses[13].description",
-        "covenant-day:divisions[0].departments[1].courses[12].description",
-        "carmel-christian:divisions[0].departments[2].courses[14].description"
+        "covenant-day:divisions[0].departments[1].courses[12].description"
       ]
     },
     {
@@ -6409,8 +6400,7 @@
       "of": "c092d8e4",
       "at": [
         "charlotte-latin:divisions[2].departments[4].courses[7].description",
-        "covenant-day:divisions[0].departments[2].courses[8].description",
-        "carmel-christian:divisions[0].departments[3].courses[11].description"
+        "covenant-day:divisions[0].departments[2].courses[8].description"
       ]
     },
     {
@@ -6425,8 +6415,7 @@
       "of": "380c4f3f",
       "at": [
         "charlotte-latin:divisions[2].departments[4].courses[8].description",
-        "covenant-day:divisions[0].departments[2].courses[10].description",
-        "carmel-christian:divisions[0].departments[3].courses[12].description"
+        "covenant-day:divisions[0].departments[2].courses[10].description"
       ]
     },
     {
@@ -9983,7 +9972,7 @@
       "of": "7e263085",
       "at": [
         "charlotte-catholic:divisions[0].departments[1].courses[3].title",
-        "carmel-christian:divisions[1].departments[8].courses[11].title",
+        "carmel-christian:divisions[1].departments[9].courses[11].title",
         "southlake-christian:divisions[1].departments[0].courses[15].title"
       ]
     },
@@ -12629,7 +12618,9 @@
       "t": "Honors · Gr 8",
       "of": "2dcbb342",
       "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[5].tag"
+        "charlotte-country-day:divisions[1].departments[0].courses[5].tag",
+        "carmel-christian:divisions[1].departments[1].courses[7].tag",
+        "carmel-christian:divisions[1].departments[2].courses[7].tag"
       ]
     },
     {
@@ -13721,8 +13712,7 @@
       "t": "Jeyografi imèn nan nivo inivèsite.",
       "of": "22a34bc8",
       "at": [
-        "charlotte-country-day:divisions[2].departments[3].courses[9].description",
-        "carmel-christian:divisions[0].departments[4].courses[10].description"
+        "charlotte-country-day:divisions[2].departments[3].courses[9].description"
       ]
     },
     {
@@ -16745,8 +16735,7 @@
       "t": "Kalkil diferansyèl ak entegral nivo inivèsite.",
       "of": "cf28429f",
       "at": [
-        "covenant-day:divisions[0].departments[1].courses[10].description",
-        "carmel-christian:divisions[0].departments[2].courses[13].description"
+        "covenant-day:divisions[0].departments[1].courses[10].description"
       ]
     },
     {
@@ -16954,8 +16943,7 @@
       "t": "Istwa ameriken nivo inivèsite.",
       "of": "4eab3535",
       "at": [
-        "covenant-day:divisions[0].departments[3].courses[7].description",
-        "carmel-christian:divisions[0].departments[4].courses[8].description"
+        "covenant-day:divisions[0].departments[3].courses[7].description"
       ]
     },
     {
@@ -17053,8 +17041,7 @@
       "t": "Panyòl premye ane.",
       "of": "a3c9ba01",
       "at": [
-        "covenant-day:divisions[0].departments[5].courses[0].description",
-        "carmel-christian:divisions[0].departments[5].courses[0].description"
+        "covenant-day:divisions[0].departments[5].courses[0].description"
       ]
     },
     {
@@ -17243,8 +17230,7 @@
       "t": "Bann konsè a kòm yon kou kredi.",
       "of": "24e64e54",
       "at": [
-        "covenant-day:divisions[0].departments[6].courses[2].description",
-        "carmel-christian:divisions[0].departments[7].courses[6].description"
+        "covenant-day:divisions[0].departments[6].courses[2].description"
       ]
     },
     {
@@ -17378,8 +17364,7 @@
       "t": "Pwodwi anyè lekòl la.",
       "of": "2c363213",
       "at": [
-        "covenant-day:divisions[0].departments[6].courses[13].description",
-        "carmel-christian:divisions[0].departments[7].courses[11].description"
+        "covenant-day:divisions[0].departments[6].courses[13].description"
       ]
     },
     {
@@ -17572,7 +17557,8 @@
       "t": "Grad 6",
       "of": "496b28f2",
       "at": [
-        "covenant-day:divisions[1].departments[0].name"
+        "covenant-day:divisions[1].departments[0].name",
+        "carmel-christian:divisions[1].departments[6].name"
       ]
     },
     {
@@ -18701,8 +18687,7 @@
       "t": "Algebra I Honors",
       "of": "86ff9905",
       "at": [
-        "davidson-day:divisions[2].departments[1].courses[1].title",
-        "carmel-christian:divisions[1].departments[2].courses[5].title"
+        "davidson-day:divisions[2].departments[1].courses[1].title"
       ]
     },
     {
@@ -19548,6 +19533,13 @@
       ]
     },
     {
+      "t": "2027-28",
+      "of": "28b871c5",
+      "at": [
+        "carmel-christian:guideYear"
+      ]
+    },
+    {
       "t": "90 antre kou (67 tit diferan) atravè 9 depatman — ansanm ak 16 kou Advanced Placement — soti nan Course Description Guide 2027-28 lekòl la.",
       "of": "21a1fa24",
       "at": [
@@ -19562,8 +19554,8 @@
       ]
     },
     {
-      "t": "Yon kou Bible sou fondasyon biblik.",
-      "of": "6fb36ce0",
+      "t": "Nati ak otorite Ekriti yo, Bib la kòm yon sèl istwa, ak prensip lavi kretyen.",
+      "of": "fea34e55",
       "at": [
         "carmel-christian:divisions[0].departments[0].courses[0].description"
       ]
@@ -19577,8 +19569,8 @@
       ]
     },
     {
-      "t": "Yon kou Bible sou apolojetik (esplike epi defann lafwa).",
-      "of": "204651c0",
+      "t": "Kijan pou esplike ak soutni lafwa kretyen, ak kijan li reponn kesyon ki leve nan sosyete modèn nan.",
+      "of": "2720200f",
       "at": [
         "carmel-christian:divisions[0].departments[0].courses[1].description"
       ]
@@ -19591,8 +19583,8 @@
       ]
     },
     {
-      "t": "Yon kou Bible entwodiksyon sou vizyon moun gen sou lemonn.",
-      "of": "782ddae4",
+      "t": "Vizyon mond kretyen an bò kote senk lòt: sekilarism, maksism, posmodènism, nouvo espirityalite ak Islam.",
+      "of": "d0706e9e",
       "at": [
         "carmel-christian:divisions[0].departments[0].courses[2].description"
       ]
@@ -19605,8 +19597,8 @@
       ]
     },
     {
-      "t": "Yon kou Bible sou konprann kilti a.",
-      "of": "cd0a912f",
+      "t": "Dènye kou Bib la, sou kijan pou aplike yon vizyon mond kretyen nan kesyon aktyèl yo ak nan konvèsasyon chak jou.",
+      "of": "7b47e971",
       "at": [
         "carmel-christian:divisions[0].departments[0].courses[3].description"
       ]
@@ -19635,8 +19627,8 @@
       ]
     },
     {
-      "t": "Pist Pathways nan Genres and Themes.",
-      "of": "f5bad98a",
+      "t": "Genres and Themes nan nivo Pathways, ki ofri ansanm ak nivo Standard ak Honors.",
+      "of": "a1f8cbf7",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[0].description"
       ]
@@ -19669,148 +19661,148 @@
       ]
     },
     {
-      "t": "Pist estanda nan Genres and Themes.",
-      "of": "ddbbd050",
+      "t": "Istwa kout, woman, pwezi ak teyat, ak ekriti, prezantasyon, gramè ak vokabilè.",
+      "of": "832148b5",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[1].description"
       ]
     },
     {
-      "t": "Pist honors nan Genres and Themes.",
-      "of": "f4fd4a64",
+      "t": "Kou Genres and Themes la pi an pwofondè, ak plis lekti endepandan ak ekriti ki pi konplèks.",
+      "of": "8ddf0625",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[2].description"
       ]
     },
     {
-      "t": "Pist Pathways nan ane literati ameriken an.",
-      "of": "614e41a5",
+      "t": "American Literature nan nivo Pathways, ki ofri ansanm ak nivo Standard ak Honors.",
+      "of": "6a4d38cb",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[3].description"
       ]
     },
     {
-      "t": "Pist estanda nan ane literati ameriken an.",
-      "of": "8f36e75f",
+      "t": "Pwoz ak pwezi ekriven ameriken ki soti nan gwo peryòd yo, li nan kontèks lavi ak epòk chak ekriven.",
+      "of": "ea7abdd4",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[4].description"
       ]
     },
     {
-      "t": "Pist honors nan ane literati ameriken an.",
-      "of": "ece21bd3",
+      "t": "Kou American Literature la pi an pwofondè, ak plis lekti endepandan ak konsèp ki pi avanse.",
+      "of": "d01cdcfc",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[5].description"
       ]
     },
     {
-      "t": "Pist Pathways nan ane literati britanik la.",
-      "of": "b7d1ce3a",
+      "t": "British Literature nan nivo Pathways, ki ofri ansanm ak nivo Standard ak Honors.",
+      "of": "78f84a02",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[6].description"
       ]
     },
     {
-      "t": "Pist estanda nan ane literati britanik la.",
-      "of": "db985eb8",
+      "t": "Literati britanik depi peryòd anglo-sakson an rive nan kòmansman 20yèm syèk la, ak istwa ki dèyè chak zèv ak plizyè kalite ekriti.",
+      "of": "4d95b7a2",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[7].description"
       ]
     },
     {
-      "t": "Pist honors nan ane literati britanik la.",
-      "of": "9626cfa4",
+      "t": "Kou British Literature la pi an pwofondè, ak plis lekti endepandan ak ekriti ki pi konplèks.",
+      "of": "1271ae30",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[8].description"
       ]
     },
     {
-      "t": "Pist Pathways nan ane literati mondyal la.",
-      "of": "0ab0c213",
+      "t": "World Literature nan nivo Pathways, ki ofri ansanm ak nivo Standard ak Honors.",
+      "of": "8bc1b52f",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[9].description"
       ]
     },
     {
-      "t": "Pist estanda nan ane literati mondyal la.",
-      "of": "80270a49",
+      "t": "Gwo zèv ki soti nan anpil kilti ak anpil jan, ak ekriti regilye ak diskisyon nan klas kòm baz kou a.",
+      "of": "97312a83",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[10].description"
       ]
     },
     {
-      "t": "Pist honors nan ane literati mondyal la.",
-      "of": "9ea8fdfd",
+      "t": "Kou World Literature la pi an pwofondè, ak plis lekti endepandan, ekriti konplèks ak lide abstrè.",
+      "of": "de865efc",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[11].description"
       ]
     },
     {
-      "t": "Lang ak konpozisyon anglè nan nivo kolèj.",
-      "of": "32bc1e18",
+      "t": "Kijan ekriven sèvi ak bi, piblik ak estil, atravè pwoz ki soti nan anpil epòk, ak redaksyon souvan nan tan limite.",
+      "of": "dbe9b24c",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[12].description"
       ]
     },
     {
-      "t": "Analiz literè ak konpozisyon nan nivo kolèj.",
-      "of": "411d86ce",
+      "t": "Lekti atantif gwo zèv ekriven tankou Shakespeare ak Ibsen, ak diskisyon ak redaksyon nan tan limite, sou yon ritm rapid.",
+      "of": "6853bec4",
       "at": [
         "carmel-christian:divisions[0].departments[1].courses[13].description"
       ]
     },
     {
-      "t": "Pist Pathways nan Math 1.",
-      "of": "fd236b84",
+      "t": "Math 1 nan nivo Pathways, ki ofri ansanm ak nivo Standard la.",
+      "of": "84da1104",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[0].description"
       ]
     },
     {
-      "t": "Pist estanda nan Math 1.",
-      "of": "64fb9d16",
+      "t": "Aljèb, jeyometri ak fonksyon, ak relasyon lineyè, kadratik ak eksponansyèl.",
+      "of": "36285e5b",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[1].description"
       ]
     },
     {
-      "t": "Pist Pathways nan Math 2.",
-      "of": "7f206693",
+      "t": "Math 2 nan nivo Pathways, ki ofri ansanm ak nivo Standard ak Honors.",
+      "of": "3ba71cc0",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[2].description"
       ]
     },
     {
-      "t": "Pist estanda nan Math 2.",
-      "of": "e7032581",
+      "t": "Fonksyon ak ekwasyon kadratik, jeyometri ak prèv, ak pwobabilite, ki bati sou Math 1.",
+      "of": "3ccad50b",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[3].description"
       ]
     },
     {
-      "t": "Pist honors nan Math 2.",
-      "of": "a925b02d",
+      "t": "Sijè Math 2 yo pi an pwofondè epi sou yon ritm pi rapid, kote elèv yo rezoud plis pwoblèm pou kont yo.",
+      "of": "a7a376c4",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[4].description"
       ]
     },
     {
-      "t": "Pist Pathways nan Math 3.",
-      "of": "9d1e5736",
+      "t": "Math 3 nan nivo Pathways, ki ofri ansanm ak nivo Standard ak Honors.",
+      "of": "00ba5e33",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[5].description"
       ]
     },
     {
-      "t": "Pist estanda nan Math 3.",
-      "of": "c500b164",
+      "t": "Ekspresyon polinòm ak rasyonèl, logaritm, trigonometri, jeyometri ak estatistik nan yon sèl kou.",
+      "of": "79045a8b",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[6].description"
       ]
     },
     {
-      "t": "Pist honors nan Math 3.",
-      "of": "2722a4f0",
+      "t": "Yon kou pi rapid sou sijè Math 3 yo, ak lòt kontni avanse tankou prèv.",
+      "of": "207c812c",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[7].description"
       ]
@@ -19824,15 +19816,15 @@
       ]
     },
     {
-      "t": "Pist Pathways nan Math 4.",
-      "of": "7f1be965",
+      "t": "Math 4 nan nivo Pathways, ki ofri ansanm ak nivo Standard la.",
+      "of": "2f713903",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[8].description"
       ]
     },
     {
-      "t": "Pist estanda nan Math 4.",
-      "of": "46f4b217",
+      "t": "Aljèb avanse, fonksyon, trigonometri ak estatistik, pou prepare elèv yo pou matematik premye ane inivèsite.",
+      "of": "3a6a6581",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[9].description"
       ]
@@ -19846,50 +19838,64 @@
       ]
     },
     {
-      "t": "Pist estanda nan pwobabilite ak estatistik.",
-      "of": "571bdc7e",
+      "t": "Eksplore done, planifye yon etid, pwobabilite, ak tire konklizyon nan done yo.",
+      "of": "ee13ac52",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[10].description"
       ]
     },
     {
-      "t": "Pist honors nan pwobabilite ak estatistik.",
-      "of": "e46f2e9a",
+      "t": "Menm sijè yo nan nivo inivèsite: elèv yo planifye, fè ak analize pwòp etid pa yo.",
+      "of": "5ab8171d",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[11].description"
       ]
     },
     {
-      "t": "Precalculus nan nivo kolèj.",
-      "of": "2444457a",
+      "t": "Fonksyon ak modèl matematik ki prepare elèv yo pou kalkil, tankou trigonometri, logaritm, vektè, matris ak limit.",
+      "of": "e28ced27",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[12].description"
       ]
     },
     {
-      "t": "Pist estanda nan byoloji.",
-      "of": "23f4c74e",
+      "t": "Limit, derive ak entegral defini, ak pwoblèm ki travay ak grafik, chif, ekwasyon ak mo.",
+      "of": "6c266b2e",
+      "at": [
+        "carmel-christian:divisions[0].departments[2].courses[13].description"
+      ]
+    },
+    {
+      "t": "Ekivalan yon kou estatistik inivèsite ki dire yon semès: eksplore done, echantiyonaj, eksperyans ak tire konklizyon.",
+      "of": "4a32c9d9",
+      "at": [
+        "carmel-christian:divisions[0].departments[2].courses[14].description"
+      ]
+    },
+    {
+      "t": "Yon kou ak laboratwa sou selil, jenetik, ekoloji, plant ak bèt.",
+      "of": "2090a7b8",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[0].description"
       ]
     },
     {
-      "t": "Pist honors nan byoloji.",
-      "of": "311cdec2",
+      "t": "Sijè Biology yo pi an pwofondè, kote elèv yo chèche, analize ak prezante rechèch aktyèl.",
+      "of": "d322f282",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[1].description"
       ]
     },
     {
-      "t": "Pist estanda nan chimi.",
-      "of": "33a38cd9",
+      "t": "De kisa matyè fèt ak kijan li konpòte l, depi patikil sibatomik rive nan lyezon ak reyaksyon, ak teknik laboratwa.",
+      "of": "d0afd042",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[2].description"
       ]
     },
     {
-      "t": "Pist honors nan chimi.",
-      "of": "b1f1c215",
+      "t": "Sijè Chemistry yo pi an pwofondè, ak yon pwojè nan chak ka ane eskolè a.",
+      "of": "dd363f34",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[3].description"
       ]
@@ -19903,8 +19909,8 @@
       ]
     },
     {
-      "t": "Syans forensik. Yo ofri l yon ane sou de.",
-      "of": "015df395",
+      "t": "Kijan lasyans ede rezoud krim, ak laboratwa ak etid ka. Yo ofri l youn nan chak de ane, apre Biology ak Chemistry.",
+      "of": "06c2a7ad",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[4].description"
       ]
@@ -19918,22 +19924,22 @@
       ]
     },
     {
-      "t": "Pist estanda nan anatomi ak fizyoloji.",
-      "of": "0f1130a2",
+      "t": "Sistèm kò a ak kijan yo travay ansanm, ak eksperyans ak diseksyon; elèv yo pran l apre Biology ak Chemistry.",
+      "of": "a3b23267",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[5].description"
       ]
     },
     {
-      "t": "Pist honors nan anatomi ak fizyoloji.",
-      "of": "031449ae",
+      "t": "Sistèm kò a nan yon nivo pi pwofon, ak plis laboratwa, diseksyon ak prezantasyon elèv; yo pran l apre Biology ak Chemistry.",
+      "of": "71d2f0b1",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[6].description"
       ]
     },
     {
-      "t": "Fizik konseptyèl.",
-      "of": "f023bd0c",
+      "t": "Lide ki dèyè mouvman, fòs, enèji, onn ak elektrisite, anseye ak aktivite olye ak anpil matematik.",
+      "of": "d3756029",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[7].description"
       ]
@@ -19946,15 +19952,15 @@
       ]
     },
     {
-      "t": "Honors fizik.",
-      "of": "527e1981",
+      "t": "Mouvman, fòs ak enèji, ak ekwasyon ak eksperyans laboratwa; li prepare elèv yo pou jeni ak syans nan inivèsite.",
+      "of": "2c1611a9",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[8].description"
       ]
     },
     {
-      "t": "Enjenyri entwodiktwa. Yo ofri l yon ane sou de.",
-      "of": "ade449bf",
+      "t": "Pwosesis konsepsyon, travay ann ekip ak modelizasyon 3D, ki fini ak pwototip enprime an 3D. Yo ofri l youn nan chak de ane.",
+      "of": "64f3d568",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[9].description"
       ]
@@ -19967,22 +19973,36 @@
       ]
     },
     {
-      "t": "Dezyèm nivo kou honors enjenyri a.",
-      "of": "03e9ee7a",
+      "t": "Pwojè mekanik, elektrik ak achitekti, tankou gri ak pon-levi, ki bati ak enprimant 3D ak machin koupe ak lazè.",
+      "of": "4b0b8c9e",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[10].description"
       ]
     },
     {
-      "t": "Pist estanda nan istwa mondyal.",
-      "of": "2215bcd7",
+      "t": "Biyoloji nivo inivèsite ak anpil travay endepandan, sou evolisyon, transfè enèji ak kijan bèt vivan yo bati ak kijan yo regle.",
+      "of": "b8fcb532",
+      "at": [
+        "carmel-christian:divisions[0].departments[3].courses[11].description"
+      ]
+    },
+    {
+      "t": "Kijan mond natirèl la konekte, ak kòz, risk ak solisyon posib pou pwoblèm anviwònman yo.",
+      "of": "6a794efe",
+      "at": [
+        "carmel-christian:divisions[0].departments[3].courses[12].description"
+      ]
+    },
+    {
+      "t": "Evènman, lide ak mouvman ki te bay sivilizasyon pase ak prezan yo fòm, ak kijan yo konekte ak pwoblèm mondyal jodi a.",
+      "of": "aa28b2cb",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[0].description"
       ]
     },
     {
-      "t": "Pist honors nan istwa mondyal.",
-      "of": "2dcecd2b",
+      "t": "Sijè World History yo pi an pwofondè, ak sous primè ak ekriti agimantatif.",
+      "of": "ed082f0b",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[1].description"
       ]
@@ -19996,15 +20016,15 @@
       ]
     },
     {
-      "t": "Pist estanda nan gouvènman ak ekonomi US.",
-      "of": "609d36bf",
+      "t": "Yon semès sou kijan gouvènman federal, eta ak lokal fonksyone, ak yon lòt sou ekonomi pèsonèl, nasyonal ak mondyal.",
+      "of": "a6c27770",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[2].description"
       ]
     },
     {
-      "t": "Pist honors nan gouvènman ak ekonomi US.",
-      "of": "5591d84b",
+      "t": "Sijè gouvènman ak ekonomi yo pi an pwofondè, ak plis analiz ak travay an gwoup.",
+      "of": "4f3a6a0f",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[3].description"
       ]
@@ -20019,22 +20039,22 @@
       ]
     },
     {
-      "t": "Pist estanda nan istwa US.",
-      "of": "e59f7649",
+      "t": "Yon apèsi sou istwa ameriken depi peryòd kolonyal la rive jodi a, ak liv lekòl, sous primè ak nouvèl aktyèl.",
+      "of": "7b9fab1a",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[4].description"
       ]
     },
     {
-      "t": "Pist honors nan istwa US.",
-      "of": "9826041d",
+      "t": "Sijè US History yo ak plis lekti ak analiz pi pwofon.",
+      "of": "16022a79",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[5].description"
       ]
     },
     {
-      "t": "Istwa mondyal modèn nan nivo kolèj.",
-      "of": "bace66a6",
+      "t": "Evènman ak tandans nan mond lan depi anviwon 1200 rive jodi a, etidye atravè dokiman orijinal ak agiman istorik.",
+      "of": "1a1cf370",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[6].description"
       ]
@@ -20047,8 +20067,8 @@
       ]
     },
     {
-      "t": "Gouvènman ak politik US nan nivo kolèj.",
-      "of": "84f086dc",
+      "t": "Yon kou inivèsite entwodiksyon sou gouvènman Etazini, kote elèv yo peze dokiman, done ak agiman politik.",
+      "of": "ece723de",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[7].description"
       ]
@@ -20062,6 +20082,13 @@
       ]
     },
     {
+      "t": "Yon kou inivèsite entwodiksyon sou istwa Etazini, ki konsantre sou kòz, efè ak evalye prèv.",
+      "of": "95f47235",
+      "at": [
+        "carmel-christian:divisions[0].departments[4].courses[8].description"
+      ]
+    },
+    {
       "t": "Cultural Geography",
       "of": "6a5fa1f5",
       "at": [
@@ -20069,43 +20096,64 @@
       ]
     },
     {
-      "t": "Yon elektif jeyografi kiltirèl.",
-      "of": "47aa782f",
+      "t": "Kijan kilti yo grandi ak chanje, ak kijan moun ak kote yo rete enfliyanse youn lòt.",
+      "of": "1676c7e6",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[9].description"
       ]
     },
     {
-      "t": "Yon kou finans pèsonèl.",
-      "of": "f41cf752",
+      "t": "Kijan moun aji ak tè a ak youn ak lòt, atravè kilti, agrikilti, politik ak ekonomi.",
+      "of": "996afbb7",
+      "at": [
+        "carmel-christian:divisions[0].departments[4].courses[10].description"
+      ]
+    },
+    {
+      "t": "Etid konpòtman ak pwosesis mantal, tankou aprantisaj, devlopman, twoub ak sikoloji sosyal.",
+      "of": "c20718fb",
+      "at": [
+        "carmel-christian:divisions[0].departments[4].courses[11].description"
+      ]
+    },
+    {
+      "t": "Fè bidjè, epay, kredi, prè etidyan, envestisman, taks, asirans ak kijan pou evite fwod.",
+      "of": "a1a7d7ab",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[12].description"
       ]
     },
     {
-      "t": "Pist honors nan finans pèsonèl.",
-      "of": "3caf8ce3",
+      "t": "Sijè Personal Finance yo ak etid ka, rechèch endepandan ak yon gade pi pre sou sa ou genyen ak sa ou pèdi ak chak chwa.",
+      "of": "1cbb22e3",
       "at": [
         "carmel-christian:divisions[0].departments[4].courses[13].description"
       ]
     },
     {
-      "t": "Pist estanda nan Panyòl dezyèm ane.",
-      "of": "8d578eb5",
+      "t": "Gramè debaz, vokabilè kouran ak konvèsasyon senp, ak kilti ak jeyografi peyi ki pale panyòl yo.",
+      "of": "81549f89",
+      "at": [
+        "carmel-christian:divisions[0].departments[5].courses[0].description"
+      ]
+    },
+    {
+      "t": "Koute, pale, li ak ekri, ansanm ak kijan pou pale sou tan pase; yo anseye l sitou an panyòl.",
+      "of": "48a93806",
       "at": [
         "carmel-christian:divisions[0].departments[5].courses[1].description"
       ]
     },
     {
-      "t": "Pist honors nan Panyòl dezyèm ane.",
-      "of": "2d17b2b1",
+      "t": "Sijè Spanish II yo nan yon nivo pi wo, anseye prèske nèt an panyòl.",
+      "of": "a4c9b641",
       "at": [
         "carmel-christian:divisions[0].departments[5].courses[2].description"
       ]
     },
     {
-      "t": "Pist honors nan Panyòl twazyèm ane.",
-      "of": "79c652fe",
+      "t": "Pataje opinyon, swè ak plan pou lavni, nan yon klas ki anseye prèske nèt an panyòl.",
+      "of": "dead2e0d",
       "at": [
         "carmel-christian:divisions[0].departments[5].courses[3].description"
       ]
@@ -20118,8 +20166,8 @@
       ]
     },
     {
-      "t": "Panyòl nivo inivèsite.",
-      "of": "bc7b6a51",
+      "t": "Lang ak kilti panyòl, ak konvèsasyon, lekti, koute ak prezantasyon nan sitiyasyon lavi reyèl.",
+      "of": "9b8564b3",
       "at": [
         "carmel-christian:divisions[0].departments[5].courses[4].description"
       ]
@@ -20132,8 +20180,8 @@
       ]
     },
     {
-      "t": "Yon opsyon lang mondyal an liy.",
-      "of": "de88952b",
+      "t": "Yon pwogram vityèl, ki peye, nan lòt lang pase panyòl, tankou franse, alman, laten, mandaren ak lang siy ameriken.",
+      "of": "c197459b",
       "at": [
         "carmel-christian:divisions[0].departments[5].courses[5].description"
       ]
@@ -20153,8 +20201,8 @@
       ]
     },
     {
-      "t": "Yon kou sante ak edikasyon fizik.",
-      "of": "f60cf45b",
+      "t": "Nitrisyon, sante mantal ak emosyonèl ak bon chwa pou sante, ak antrènman fizik, espò ak jwèt.",
+      "of": "dcc57488",
       "at": [
         "carmel-christian:divisions[0].departments[6].courses[0].description"
       ]
@@ -20167,8 +20215,8 @@
       ]
     },
     {
-      "t": "Espò an ekip ak antrenman ak pwa pou elèv gason.",
-      "of": "1fa31af6",
+      "t": "Espò ekip ansanm ak pwa lib ak machin miskilasyon, ak atansyon sou sekirite ak bon teknik.",
+      "of": "118e0672",
       "at": [
         "carmel-christian:divisions[0].departments[6].courses[1].description"
       ]
@@ -20181,22 +20229,22 @@
       ]
     },
     {
-      "t": "Espò an ekip ak kondisyònman atletik pou elèv fi.",
-      "of": "506fcde8",
+      "t": "Espò ekip ansanm ak antrènman ayewobik, fòs ak andirans.",
+      "of": "4df80025",
       "at": [
         "carmel-christian:divisions[0].departments[6].courses[2].description"
       ]
     },
     {
-      "t": "Kou studio-atizay antre a.",
-      "of": "6c29989b",
+      "t": "Desen ak konpozisyon ak anpil materyèl, depi kreyon ak pastèl rive nan penti, gravi ak atizay dijital.",
+      "of": "bf08369d",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[0].description"
       ]
     },
     {
-      "t": "Dezyèm nivo kou studio-atizay la.",
-      "of": "9252bbb2",
+      "t": "Plis materyèl ak teknik, ak kaye desen chak semèn, deklarasyon atis ak kritik nan klas; yo pran l apre Art I, ak apwobasyon pòtfolyo a.",
+      "of": "f77a5d8f",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[1].description"
       ]
@@ -20209,15 +20257,15 @@
       ]
     },
     {
-      "t": "Twazyèm nivo studio-atizay honors.",
-      "of": "6de2b031",
+      "t": "Desen avanse ak travay nan jounal atistik, konkou atizay ak planifye yon ekspozisyon; yo pran l apre Art II.",
+      "of": "fa4fe771",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[2].description"
       ]
     },
     {
-      "t": "Katriyèm nivo studio-atizay honors.",
-      "of": "08bfe334",
+      "t": "Travay avanse dapre enterè chak elèv, pandan y ap bati yon pòtfolyo pou pwogram atizay inivèsite yo.",
+      "of": "8658b461",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[3].description"
       ]
@@ -20230,8 +20278,8 @@
       ]
     },
     {
-      "t": "Yon kou atizay kreyatif.",
-      "of": "a176c5a3",
+      "t": "Viv mizik, atizay, teyat, dans, sinema ak adorasyon, ak baz pou pran plezi ladan yo deyò klas la.",
+      "of": "e633d5bb",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[4].description"
       ]
@@ -20244,10 +20292,17 @@
       ]
     },
     {
-      "t": "Pòtfolyo AP 2-D atizay ak design.",
-      "of": "220f1f56",
+      "t": "Yon pòtfolyo College Board ki gen 15 imaj dijital ak 5 zèv fini, ki remèt kòm egzamen final.",
+      "of": "588f3f57",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[5].description"
+      ]
+    },
+    {
+      "t": "Devlope konpetans sou enstriman ak jwe an gwoup; prezans nan repetisyon ak prezantasyon yo obligatwa.",
+      "of": "85221725",
+      "at": [
+        "carmel-christian:divisions[0].departments[7].courses[6].description"
       ]
     },
     {
@@ -20255,12 +20310,12 @@
       "of": "fdcc7b94",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[7].title",
-        "carmel-christian:divisions[1].departments[7].courses[4].title"
+        "carmel-christian:divisions[1].departments[8].courses[4].title"
       ]
     },
     {
-      "t": "Praise band lekòl la kòm yon kou kredi.",
-      "of": "9fa6c3d6",
+      "t": "Chantè ak mizisyen ki dirije adorasyon pou kamarad klas yo. Yo mande odisyon.",
+      "of": "1d9d43df",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[7].description"
       ]
@@ -20273,8 +20328,8 @@
       ]
     },
     {
-      "t": "Yon kou teyat.",
-      "of": "1228458a",
+      "t": "Istwa teyat, jwe wòl, ekri pyès teyat, konsepsyon ak pwodiksyon.",
+      "of": "7558053c",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[8].description"
       ]
@@ -20287,8 +20342,8 @@
       ]
     },
     {
-      "t": "Kou aktè honors la.",
-      "of": "13d7db36",
+      "t": "Teyat avanse pou elèv k ap prepare pou pwogram inivèsite, ak pyès sou gran sèn nan, konkou ak festival. Yo mande odisyon.",
+      "of": "47e7a8b2",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[9].description"
       ]
@@ -20301,10 +20356,17 @@
       ]
     },
     {
-      "t": "Premye nivo fotografi dijital.",
-      "of": "c3c9686d",
+      "t": "Aprann sèvi ak yon kamera DSLR ak bati yon pòtfolyo. Elèv yo bezwen gen aksè a yon kamera Canon DSLR oswa san miwa (mirrorless).",
+      "of": "573a1338",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[10].description"
+      ]
+    },
+    {
+      "t": "Ekriti, fotojounalism ak konsepsyon paj pou yon yearbook (album ane a) ki kouvri tou twa divizyon yo. Yo mande aplikasyon.",
+      "of": "73d2125c",
+      "at": [
+        "carmel-christian:divisions[0].departments[7].courses[11].description"
       ]
     },
     {
@@ -20315,8 +20377,8 @@
       ]
     },
     {
-      "t": "Kou AP Seminar la.",
-      "of": "8a87ceaf",
+      "t": "Eksplore sijè ki soti nan mond reyèl la ak plizyè pwennvi, ak rechèch, redaksyon ak prezantasyon; premye kou AP Capstone la.",
+      "of": "c8c7848e",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[0].description"
       ]
@@ -20329,8 +20391,8 @@
       ]
     },
     {
-      "t": "Kou AP Research la.",
-      "of": "88121e4b",
+      "t": "Yon etid ki dire yon ane sou yon sijè elèv la chwazi, ki fini ak yon travay 4,000–5,000 mo ak yon defans oral.",
+      "of": "d5602397",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[1].description"
       ]
@@ -20351,8 +20413,8 @@
       ]
     },
     {
-      "t": "Yon elektif biznis nan antreprenarya ak maketing.",
-      "of": "28fac35a",
+      "t": "Fè yon lide tounen yon biznis, depi mak ak maketing rive nan finans, ki fini ak yon konkou prezantasyon biznis.",
+      "of": "8b9c3213",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[2].description"
       ]
@@ -20365,8 +20427,8 @@
       ]
     },
     {
-      "t": "Yon kou capstone (pwojè final) honors nan biznis.",
-      "of": "e0d02c55",
+      "t": "Rechèch sou envestisman ak jesyon pòtfolyo, kote elèv yo aji kòm jeran Cougar Investment Fund lan.",
+      "of": "08f01626",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[3].description"
       ]
@@ -20379,8 +20441,8 @@
       ]
     },
     {
-      "t": "Yon estaj edikatif.",
-      "of": "1dbb863d",
+      "t": "Pou elèv ki vle vin pwofesè: yo ede yon pwofesè lekòl la nan klas ak travay ak ti gwoup. Yo mande aplikasyon.",
+      "of": "a69e050c",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[4].description"
       ]
@@ -20393,8 +20455,8 @@
       ]
     },
     {
-      "t": "Yon elektif pale an piblik ak deba.",
-      "of": "afc0683b",
+      "t": "Pratik ak anpil kalite diskou, entèvyou ak deba ki baze sou rechèch.",
+      "of": "35d7d332",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[5].description"
       ]
@@ -20407,8 +20469,8 @@
       ]
     },
     {
-      "t": "Yon kou elektif nan syans enfòmatik ak entèlijans atifisyèl.",
-      "of": "773ea2a9",
+      "t": "Yon entwodiksyon nan pwogramasyon, done, Entènèt, sibèsekirite ak kijan entèlijans atifisyèl fonksyone.",
+      "of": "080008eb",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[6].description"
       ]
@@ -20421,8 +20483,8 @@
       ]
     },
     {
-      "t": "Yon elektif sou istwa, kilti ak enpak pou demen misyon atravè lemonn.",
-      "of": "992c77df",
+      "t": "Istwa ak pratik misyon kretyen atravè lemonn, ak konferans misyonè ki an aktivite.",
+      "of": "55b9388f",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[7].description"
       ]
@@ -20435,15 +20497,15 @@
       ]
     },
     {
-      "t": "Yon kou honors nan panse kretyen.",
-      "of": "61966cc9",
+      "t": "Zouti ak sijè pou etidye Ekriti yo ak kesyon sou lafwa ak lavi kretyen. Yon elektif ki ale pi lwen pase klas Bib prensipal la epi ki pa ranplase l.",
+      "of": "31dd7769",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[8].description"
       ]
     },
     {
-      "t": "Yon nwayo akademik konplè plis yon seri elektif ki laj. Nwayo a swiv Middle School Curriculum Guide 2024-25 la. Elektif yo swiv paj Middle School Electives 2026–27 lekòl la.",
-      "of": "ca52368a",
+      "t": "54 klas ak elektif ki soti nan gid Middle School 2026–27 la. Matematik ak language arts ofri chak nan twa nivo: nivo klas la, Honors ak Advanced Studies.",
+      "of": "49979b4b",
       "at": [
         "carmel-christian:divisions[1].teaser"
       ]
@@ -20456,8 +20518,8 @@
       ]
     },
     {
-      "t": "Kou Bible klas 6 la.",
-      "of": "847f6f4b",
+      "t": "Gran istwa Bondye a, depi kote 5yèm ane a fini, ak kijan pou aplike verite biblik ak yon karaktè ki sanble ak Kris nan lavi chak jou.",
+      "of": "b6ab09f1",
       "at": [
         "carmel-christian:divisions[1].departments[0].courses[0].description"
       ]
@@ -20470,8 +20532,8 @@
       ]
     },
     {
-      "t": "Kou Bible klas 7 la.",
-      "of": "4ad5b87c",
+      "t": "Lavi Kris, ansanm ak kijan pwofesi Ansyen Testaman yo konekte ak Jezi.",
+      "of": "a3f2bbee",
       "at": [
         "carmel-christian:divisions[1].departments[0].courses[1].description"
       ]
@@ -20484,152 +20546,299 @@
       ]
     },
     {
-      "t": "Kou Bible klas 8 la.",
-      "of": "11e3db79",
+      "t": "Konekte konesans Bib la ak lavi chak jou, ak vizyon mond, etik, istwa ak teyoloji pou gade kesyon aktyèl yo.",
+      "of": "0660a9fc",
       "at": [
         "carmel-christian:divisions[1].departments[0].courses[2].description"
       ]
     },
     {
-      "t": "Language Arts 6",
-      "of": "b59687b1",
+      "t": "6th Grade ELA",
+      "of": "87ce671a",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[0].title"
       ]
     },
     {
-      "t": "Kou language-arts klas 6 la.",
-      "of": "cd1cfee2",
+      "t": "Fiksyon, tèks ki pa fiksyon ak pwezi, ak diskisyon nan klas, ekriti, gramè ak vokabilè.",
+      "of": "ae77a256",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[0].description"
       ]
     },
     {
-      "t": "Language Arts 7",
-      "of": "b496861e",
+      "t": "Honors 6th Grade ELA",
+      "of": "3634c629",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[1].title"
       ]
     },
     {
-      "t": "Kou language-arts klas 7 la.",
-      "of": "f1b2815d",
+      "t": "Honors · Gr 6",
+      "of": "2fcbb668",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[1].tag",
+        "carmel-christian:divisions[1].departments[2].courses[1].tag"
+      ]
+    },
+    {
+      "t": "Travay 6yèm ane a sou yon ritm pi rapid, ak analiz pi pwofon, lòt tèks anplis ak plis travay endepandan.",
+      "of": "e7e10d36",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[1].description"
       ]
     },
     {
-      "t": "Language Arts 8",
-      "of": "af967e3f",
+      "t": "Advanced Studies 6th Grade ELA",
+      "of": "28eee40b",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[2].title"
       ]
     },
     {
-      "t": "Kou language-arts klas 8 la.",
-      "of": "5af0608c",
+      "t": "Avanse · Gr 6",
+      "of": "04fa470d",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[2].tag",
+        "carmel-christian:divisions[1].departments[2].courses[2].tag"
+      ]
+    },
+    {
+      "t": "Yon kou pi rapid ak pi rich pou elèv ki gen kapasite akademik ki wo anpil, lekòl la chwazi yo, ak yon gwo varyete tèks, ekriti ak gramè.",
+      "of": "b4c42b30",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[2].description"
       ]
     },
     {
-      "t": "Honors Level Courses",
-      "of": "b22b0dc8",
+      "t": "7th Grade ELA",
+      "of": "60bfea41",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[3].title"
       ]
     },
     {
-      "t": "Language arts pist honors, ofri nan klas 6–8.",
-      "of": "f84a371d",
+      "t": "Fiksyon, tèks ki pa fiksyon ak pwezi, ak plis analiz literè, ansanm ak pale, ekriti, gramè ak vokabilè.",
+      "of": "dee7761d",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[3].description"
       ]
     },
     {
-      "t": "Advanced Seminar Courses",
-      "of": "466bda26",
+      "t": "Honors 7th Grade ELA",
+      "of": "a97d39e2",
       "at": [
-        "carmel-christian:divisions[1].departments[1].courses[4].title",
-        "carmel-christian:divisions[1].departments[2].courses[6].title"
+        "carmel-christian:divisions[1].departments[1].courses[4].title"
       ]
     },
     {
-      "t": "CCS Pathways",
-      "of": "ef5834d7",
+      "t": "Honors · Gr 7",
+      "of": "30cbb7fb",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[4].tag",
-        "carmel-christian:divisions[1].departments[2].courses[6].tag"
+        "carmel-christian:divisions[1].departments[2].courses[4].tag"
       ]
     },
     {
-      "t": "Language arts advanced-seminar atravè CCS Pathways, klas 6–8.",
-      "of": "48b7f84b",
+      "t": "Travay 7yèm ane a sou yon ritm pi rapid, ak analiz pi pwofon, lòt tèks anplis ak plis travay endepandan.",
+      "of": "d3f2daa5",
       "at": [
         "carmel-christian:divisions[1].departments[1].courses[4].description"
       ]
     },
     {
-      "t": "Kou matematik klas 6 la.",
-      "of": "355776b7",
+      "t": "Advanced Studies 7th Grade ELA",
+      "of": "34425754",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[5].title"
+      ]
+    },
+    {
+      "t": "Avanse · Gr 7",
+      "of": "03fa457a",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[5].tag",
+        "carmel-christian:divisions[1].departments[2].courses[5].tag"
+      ]
+    },
+    {
+      "t": "Yon kou pi rapid ak pi rich pou elèv ki gen kapasite akademik ki wo anpil, lekòl la chwazi yo, ak lekti atantif, diskisyon, pale ak ekriti.",
+      "of": "ec478f99",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[5].description"
+      ]
+    },
+    {
+      "t": "8th Grade ELA",
+      "of": "2e296eb0",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[6].title"
+      ]
+    },
+    {
+      "t": "Lekti analitik fiksyon, tèks ki pa fiksyon ak pwezi, ak gramè, vokabilè ak yon travay rechèch nan fòma MLA.",
+      "of": "8ee33d53",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[6].description"
+      ]
+    },
+    {
+      "t": "Honors 8th Grade ELA",
+      "of": "23fe630f",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[7].title"
+      ]
+    },
+    {
+      "t": "Travay 8yèm ane a sou yon ritm pi rapid, ak analiz pi pwofon, lòt tèks anplis ak plis travay endepandan.",
+      "of": "9ee39ca4",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[7].description"
+      ]
+    },
+    {
+      "t": "Advanced Studies 8th Grade",
+      "of": "662bd8dd",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[8].title"
+      ]
+    },
+    {
+      "t": "Avanse · Gr 8",
+      "of": "f6fa3103",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[8].tag",
+        "carmel-christian:divisions[1].departments[2].courses[8].tag"
+      ]
+    },
+    {
+      "t": "Yon kou language arts pi rapid ak pi rich pou elèv ki gen kapasite akademik ki wo anpil, lekòl la chwazi yo, ak lekti atantif, diskisyon ak ekriti.",
+      "of": "d0aef163",
+      "at": [
+        "carmel-christian:divisions[1].departments[1].courses[8].description"
+      ]
+    },
+    {
+      "t": "Matematik 6yèm ane",
+      "of": "81633dfc",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[0].title",
+        "hickory-grove-christian:divisions[1].departments[3].courses[0].title"
+      ]
+    },
+    {
+      "t": "Rapò ak to, divize fraksyon, nonm negatif, ekspresyon ak ekwasyon, ak yon entwodiksyon nan estatistik.",
+      "of": "12e6ada6",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[0].description"
       ]
     },
     {
-      "t": "Math 6 Honors",
-      "of": "a2c6cd96",
+      "t": "Honors 6th/7th Grade Math",
+      "of": "4eed1d2b",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[1].title"
       ]
     },
     {
-      "t": "Kou matematik honors klas 6 la.",
-      "of": "eaea780a",
+      "t": "Matematik nivo klas la sou yon ritm pi rapid, aplike nan plis kalite pwoblèm, ansanm ak pwoblèm lavi reyèl.",
+      "of": "56d8cd93",
       "at": [
-        "carmel-christian:divisions[1].departments[2].courses[1].description"
+        "carmel-christian:divisions[1].departments[2].courses[1].description",
+        "carmel-christian:divisions[1].departments[2].courses[4].description"
       ]
     },
     {
-      "t": "Kou matematik klas 7 la.",
-      "of": "8e2c4d2c",
+      "t": "Advanced Studies 7th Grade Math",
+      "of": "4a22d152",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[2].title"
+      ]
+    },
+    {
+      "t": "Matematik 7yèm ane pou elèv 6yèm ane ki gen kapasite akademik ki wo anpil, lekòl la chwazi yo. Yo mete aksan sou konprann olye sou aprann pa kè.",
+      "of": "408feb44",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[2].description"
       ]
     },
     {
-      "t": "Kou pre-aljèb la.",
-      "of": "c5693d21",
+      "t": "Matematik 7yèm ane",
+      "of": "d5191f95",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[3].title",
+        "hickory-grove-christian:divisions[1].departments[3].courses[1].title"
+      ]
+    },
+    {
+      "t": "Pwopòsyon, pousantaj, nonm antye, ekspresyon ak ekwasyon, ansanm ak estatistik, pwobabilite, sipèfisi, sipèfisi total ak volim.",
+      "of": "b01d8704",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[3].description"
       ]
     },
     {
-      "t": "Pre-Algebra Honors",
-      "of": "cbe14f60",
+      "t": "Honors 7th/8th Grade Math",
+      "of": "75759649",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[4].title"
       ]
     },
     {
-      "t": "Kou pre-aljèb honors la.",
-      "of": "857b0eb8",
+      "t": "Advanced Studies Math 1",
+      "of": "9fe62477",
       "at": [
-        "carmel-christian:divisions[1].departments[2].courses[4].description"
+        "carmel-christian:divisions[1].departments[2].courses[5].title"
       ]
     },
     {
-      "t": "Kou Algebra I honors la.",
-      "of": "a89fc10b",
+      "t": "Math 1 nivo high school pou elèv 7yèm ane ki gen kapasite akademik ki wo anpil, lekòl la chwazi yo. Li mete yo sou chemen AP Calculus ak AP Statistics.",
+      "of": "d0c3b502",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[5].description"
       ]
     },
     {
-      "t": "Matematik advanced-seminar atravè CCS Pathways, klas 6–8.",
-      "of": "0e4b5c4b",
+      "t": "Matematik 8yèm ane",
+      "of": "6c5ce476",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[6].title",
+        "hickory-grove-christian:divisions[1].departments[3].courses[2].title"
+      ]
+    },
+    {
+      "t": "Aljèb ak jeyometri aplike nan sitiyasyon reyèl, ak sistèm ekwasyon, fonksyon, grafik, estatistik ak pwobabilite.",
+      "of": "a369d731",
       "at": [
         "carmel-christian:divisions[1].departments[2].courses[6].description"
+      ]
+    },
+    {
+      "t": "Honors Math 1",
+      "of": "df00914d",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[7].title"
+      ]
+    },
+    {
+      "t": "Yon kou nivo high school nan aljèb, fonksyon, jeyometri, estatistik ak pwobabilite, pou elèv 8yèm ane ki ranpli kondisyon yo.",
+      "of": "b6c8a3ab",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[7].description"
+      ]
+    },
+    {
+      "t": "Advanced Studies Math 2",
+      "of": "a0e6260a",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[8].title"
+      ]
+    },
+    {
+      "t": "Etap ki vini apre Math 1, pou elèv 8yèm ane ki gen kapasite akademik ki wo anpil, lekòl la chwazi yo. Yon kou pi rapid ki prepare yo pou matematik nivo siperyè.",
+      "of": "8893ca6f",
+      "at": [
+        "carmel-christian:divisions[1].departments[2].courses[8].description"
       ]
     },
     {
@@ -20640,8 +20849,8 @@
       ]
     },
     {
-      "t": "Kou Panyòl middle-school entwodiktwa a.",
-      "of": "1051e32b",
+      "t": "Yon elektif ki dire yon semès sou vokabilè ak gramè panyòl kouran, ak yon entwodiksyon nan kilti a.",
+      "of": "24c0816e",
       "at": [
         "carmel-christian:divisions[1].departments[3].courses[0].description"
       ]
@@ -20654,8 +20863,8 @@
       ]
     },
     {
-      "t": "Premye mwatye sekans Spanish I a.",
-      "of": "732b25a9",
+      "t": "Premye mwatye yon kou Spanish I nivo high school, depi dekri tèt ou rive pataje sa ou renmen ak santiman ou.",
+      "of": "f47d42af",
       "at": [
         "carmel-christian:divisions[1].departments[3].courses[1].description"
       ]
@@ -20668,29 +20877,29 @@
       ]
     },
     {
-      "t": "Dezyèm mwatye sekans Spanish I a.",
-      "of": "d05d7c37",
+      "t": "Dezyèm mwatye Spanish I. Apre toude mwatye yo ak tès plasman yo, elèv yo ka jwenn kredi high school lè yo antre nan 9yèm ane epi kòmanse nan Spanish II.",
+      "of": "08ada4c8",
       "at": [
         "carmel-christian:divisions[1].departments[3].courses[2].description"
       ]
     },
     {
-      "t": "Kou syans klas 6 la.",
-      "of": "08f7ec8b",
+      "t": "Istwa ak konpozisyon tè a, dapre ni pozisyon ki di tè a ansyen ni sa ki di tè a jèn, ansanm ak oseyan yo, atmosfè a ak lespas.",
+      "of": "3626fb8a",
       "at": [
         "carmel-christian:divisions[1].departments[4].courses[0].description"
       ]
     },
     {
-      "t": "Kou syans klas 7 la.",
-      "of": "459dae2c",
+      "t": "Selil, òganis mikwoskopik, ekosistèm ak kò moun, ak eksperyans ak diskisyon nan klas.",
+      "of": "8fc4c99b",
       "at": [
         "carmel-christian:divisions[1].departments[4].courses[1].description"
       ]
     },
     {
-      "t": "Kou syans klas 8 la.",
-      "of": "b616b301",
+      "t": "Baz chimi ak fizik, tankou matyè, mouvman, enèji, atòm, tablo peryodik ak onn, ak eksperyans ak pwojè.",
+      "of": "3c969a6a",
       "at": [
         "carmel-christian:divisions[1].departments[4].courses[2].description"
       ]
@@ -20703,8 +20912,8 @@
       ]
     },
     {
-      "t": "Kou syans sosyal klas 6 la.",
-      "of": "f12bb946",
+      "t": "Monte ak tonbe sivilizasyon yo, tankou Mezopotami, Ejip, Izrayèl, End, Lachin ak Lagrès.",
+      "of": "36dad74f",
       "at": [
         "carmel-christian:divisions[1].departments[5].courses[0].description"
       ]
@@ -20717,8 +20926,8 @@
       ]
     },
     {
-      "t": "Kou syans sosyal klas 7 la.",
-      "of": "7d235783",
+      "t": "Ekonomi, gouvènman, kilti, istwa ak jeyografi nasyon sou chak kontinan.",
+      "of": "9b829409",
       "at": [
         "carmel-christian:divisions[1].departments[5].courses[1].description"
       ]
@@ -20731,329 +20940,343 @@
       ]
     },
     {
-      "t": "Kou syans sosyal klas 8 la.",
-      "of": "beb3f384",
+      "t": "Istwa ameriken ak aksan sou North Carolina, ak kijan ak poukisa gwo evènman yo te rive.",
+      "of": "fddb3800",
       "at": [
         "carmel-christian:divisions[1].departments[5].courses[2].description"
+      ]
+    },
+    {
+      "t": "Cougar Community Time",
+      "of": "773e476a",
+      "at": [
+        "carmel-christian:divisions[1].departments[6].courses[0].title"
+      ]
+    },
+    {
+      "t": "Yon klas obligatwa ki dire tout ane a sou òganizasyon, lidèchip sèvis, anpati, premye enpresyon ak kijan pou yon bon sitwayen anliy kou deyò entènèt.",
+      "of": "3c26dac3",
+      "at": [
+        "carmel-christian:divisions[1].departments[6].courses[0].description"
       ]
     },
     {
       "t": "Physical Activity Electives",
       "of": "fa55d9cd",
       "at": [
-        "carmel-christian:divisions[1].departments[6].name"
+        "carmel-christian:divisions[1].departments[7].name"
       ]
     },
     {
-      "t": "Edikasyon fizik middle-school. Yo mande yon inifòm PE.",
-      "of": "a186f0c7",
+      "t": "Konpetans mouvman, kondisyon fizik, divès espò ak kijan pou yon bon kowekipye. Yo mande yon inifòm PE.",
+      "of": "d95621f3",
       "at": [
-        "carmel-christian:divisions[1].departments[6].courses[0].description"
+        "carmel-christian:divisions[1].departments[7].courses[0].description"
       ]
     },
     {
       "t": "Arts Electives",
       "of": "6068ffcf",
       "at": [
-        "carmel-christian:divisions[1].departments[7].name"
+        "carmel-christian:divisions[1].departments[8].name"
       ]
     },
     {
       "t": "Art Foundations",
       "of": "cefe9968",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[0].title",
+        "carmel-christian:divisions[1].departments[8].courses[0].title",
         "southlake-christian:divisions[2].departments[10].courses[0].title"
       ]
     },
     {
-      "t": "Elektif atizay vizyèl antre a.",
-      "of": "9326d53b",
+      "t": "Yon semès desen, penti, ajil, gravi ak konsepsyon, ak yon entwodiksyon nan istwa atizay.",
+      "of": "e240c9a4",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[0].description"
+        "carmel-christian:divisions[1].departments[8].courses[0].description"
       ]
     },
     {
       "t": "Middle School Art",
       "of": "8bb2de41",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[1].title"
+        "carmel-christian:divisions[1].departments[8].courses[1].title"
       ]
     },
     {
-      "t": "Elektif atizay vizyèl kontinye a.",
-      "of": "5005e69d",
+      "t": "Yon semès desen, penti, gravi ak atizay konsèp nan yon nivo pi wo, ak yon ti istwa atizay.",
+      "of": "cd4af936",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[1].description"
+        "carmel-christian:divisions[1].departments[8].courses[1].description"
       ]
     },
     {
       "t": "Middle School Band",
       "of": "720dc0bb",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[2].title"
+        "carmel-christian:divisions[1].departments[8].courses[2].title"
       ]
     },
     {
-      "t": "Band middle-school la. Pa gen odisyon; yo pare yon enstriman pou debitan yo anvan ane a.",
-      "of": "d0c2be53",
+      "t": "Yon ane enstriman van an bwa, an kwiv oswa pèkisyon, ak konsè Nwèl ak prentan. Pa gen odisyon; yo jwenn yon enstriman ki bon pou debitan yo anvan ane a.",
+      "of": "613e7785",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[2].description"
+        "carmel-christian:divisions[1].departments[8].courses[2].description"
       ]
     },
     {
       "t": "Ignite the Sound",
       "of": "3b674573",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[3].title"
+        "carmel-christian:divisions[1].departments[8].courses[3].title"
       ]
     },
     {
-      "t": "Yon elektif mizik pou sizyèm ane. Pa gen odisyon.",
-      "of": "bafbef96",
+      "t": "Yon semès pou elèv ki jwe gita, bas, pyano oswa batri, kote yo aprann jwe ansanm nan adorasyon. Pa gen odisyon.",
+      "of": "8d0aa105",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[3].description"
+        "carmel-christian:divisions[1].departments[8].courses[3].description"
       ]
     },
     {
-      "t": "Band louwanj middle school la. Yo mande odisyon.",
-      "of": "dc90abe3",
+      "t": "Yon band louwanj ki dire tout ane a, ak chantè ak mizisyen ki dirije adorasyon nan chapèl. Yo mande odisyon.",
+      "of": "0ef98a5f",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[4].description"
+        "carmel-christian:divisions[1].departments[8].courses[4].description"
       ]
     },
     {
       "t": "Carmel Christian Choir",
       "of": "b73a7251",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[5].title"
+        "carmel-christian:divisions[1].departments[8].courses[5].title"
       ]
     },
     {
-      "t": "Koral middle-school la. Pa gen odisyon.",
-      "of": "4cbefee1",
+      "t": "Yon ane chante pou debitan ak chantè ki gen eksperyans, ak konsè Nwèl ak prentan. Pa gen odisyon.",
+      "of": "0707dc58",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[5].description"
+        "carmel-christian:divisions[1].departments[8].courses[5].description"
       ]
     },
     {
       "t": "Beginning Theatre",
       "of": "3c8c380b",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[6].title"
+        "carmel-christian:divisions[1].departments[8].courses[6].title"
       ]
     },
     {
-      "t": "Elektif teyat antre a. Pa gen odisyon.",
-      "of": "edbcacf0",
+      "t": "Yon semès teyat, enpwovizasyon, vwa ak istwa teyat, ak prezantasyon ak pwojè. Pa gen odisyon.",
+      "of": "aa081fb3",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[6].description"
+        "carmel-christian:divisions[1].departments[8].courses[6].description"
       ]
     },
     {
       "t": "Theatre Arts",
       "of": "08d00d7e",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[7].title"
+        "carmel-christian:divisions[1].departments[8].courses[7].title"
       ]
     },
     {
-      "t": "Elektif teyat kontinye a. Pa gen odisyon.",
-      "of": "b428bd66",
+      "t": "Yon semès teyat, enpwovizasyon, baz sèn ak istwa teyat pou elèv ki pi gran yo. Pa gen odisyon.",
+      "of": "5b1a6255",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[7].description"
+        "carmel-christian:divisions[1].departments[8].courses[7].description"
       ]
     },
     {
-      "t": "Yon elektif teyat mizikal. Pa gen odisyon.",
-      "of": "0c5a1605",
+      "t": "Yon semès teyat, chante ak dans, ak sèn, solo ak nimewo an gwoup, ansanm ak istwa teyat mizikal depi Broadway klasik rive jodi a. Pa gen odisyon.",
+      "of": "aa89ba45",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[8].description"
+        "carmel-christian:divisions[1].departments[8].courses[8].description"
       ]
     },
     {
       "t": "Studio Theatre",
       "of": "6597bf88",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[9].title"
+        "carmel-christian:divisions[1].departments[8].courses[9].title"
       ]
     },
     {
-      "t": "Yon elektif teyat. Pa gen odisyon.",
-      "of": "de6b7034",
+      "t": "Yon kou teyat avanse ki dire tout ane a, ki prepare elèv yo pou pyès sou gran sèn nan, konkou ak festival. Pa gen odisyon; yo mande travay deyò klas la.",
+      "of": "e986af44",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[9].description"
+        "carmel-christian:divisions[1].departments[8].courses[9].description"
       ]
     },
     {
       "t": "Core Content Electives",
       "of": "065bc887",
       "at": [
-        "carmel-christian:divisions[1].departments[8].name"
+        "carmel-christian:divisions[1].departments[9].name"
       ]
     },
     {
       "t": "News and Media Production",
       "of": "4e51251a",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[0].title"
+        "carmel-christian:divisions[1].departments[9].courses[0].title"
       ]
     },
     {
-      "t": "Yon elektif nouvèl ak medya ki dire yon semès.",
-      "of": "6c241ce8",
+      "t": "Yon semès filme, fè entèvyou ak montaj, pou pwodui anons chak semèn ak repòtaj pou lekòl la.",
+      "of": "1224820f",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[0].description"
+        "carmel-christian:divisions[1].departments[9].courses[0].description"
       ]
     },
     {
       "t": "Learning CAD through Tinkercad",
       "of": "2f99b427",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[1].title"
+        "carmel-christian:divisions[1].departments[9].courses[1].title"
       ]
     },
     {
-      "t": "Yon elektif konsepsyon asiste pa òdinatè ki dire yon semès.",
-      "of": "97e7d65c",
+      "t": "Yon semès konsepsyon debaz asiste pa òdinatè, depi pyès monnen ak pyès echèk senp rive nan machin 3D ki teste nan similasyon.",
+      "of": "a2c8fe6b",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[1].description"
+        "carmel-christian:divisions[1].departments[9].courses[1].description"
       ]
     },
     {
       "t": "STEM - Computer Science for Innovators and Thinkers",
       "of": "0886c623",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[2].title"
+        "carmel-christian:divisions[1].departments[9].courses[2].title"
       ]
     },
     {
-      "t": "Yon elektif syans enfòmatik ki dire yon semès.",
-      "of": "d10e2c0c",
+      "t": "Yon semès pwogramasyon pou mond fizik la, tankou kode yon ti aparèy, yon bagay ou ka mete sou ou oswa atizay entèaktif.",
+      "of": "f9dbb704",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[2].description"
+        "carmel-christian:divisions[1].departments[9].courses[2].description"
       ]
     },
     {
       "t": "STEM - Exploring Design Technology",
       "of": "2ea1c597",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[3].title"
+        "carmel-christian:divisions[1].departments[9].courses[3].title"
       ]
     },
     {
-      "t": "Yon elektif teknoloji-design ki dire yon semès.",
-      "of": "1351b4f3",
+      "t": "Yon semès pwojè jeni ann ekip ki sèvi ak sikui debaz, pwogramasyon ak konsepsyon 3D.",
+      "of": "cd9cd0ac",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[3].description"
+        "carmel-christian:divisions[1].departments[9].courses[3].description"
       ]
     },
     {
       "t": "Coding",
       "of": "606d7627",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[4].title",
+        "carmel-christian:divisions[1].departments[9].courses[4].title",
         "hickory-grove-christian:divisions[0].departments[9].courses[0].title",
         "hickory-grove-christian:divisions[1].departments[7].courses[2].title"
       ]
     },
     {
-      "t": "Yon elektif kodaj ki dire yon semès.",
-      "of": "47c201e8",
+      "t": "Yon semès kodaj ak blòk, pou fè animasyon, jwèt, atizay dijital ak mizik.",
+      "of": "dddee166",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[4].description"
+        "carmel-christian:divisions[1].departments[9].courses[4].description"
       ]
     },
     {
       "t": "Christian Leadership",
       "of": "7dddde73",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[5].title",
+        "carmel-christian:divisions[1].departments[9].courses[5].title",
         "hickory-grove-christian:divisions[1].departments[8].courses[4].title"
       ]
     },
     {
-      "t": "Yon elektif lidèchip ki dire yon semès.",
-      "of": "a3aca2f1",
+      "t": "Yon semès sou yon vizyon lidèchip ki santre sou Kris. Elèv yo fè aplikasyon, ak rekòmandasyon pwofesè.",
+      "of": "59837d29",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[5].description"
+        "carmel-christian:divisions[1].departments[9].courses[5].description"
       ]
     },
     {
       "t": "Young Men - Bible Study",
       "of": "f39c60b3",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[6].title"
+        "carmel-christian:divisions[1].departments[9].courses[6].title"
       ]
     },
     {
-      "t": "Yon etid Bib ki dire yon semès pou ti gason uityèm ane.",
-      "of": "5a434999",
+      "t": "Yon semès Ekriti, diskisyon ak lapriyè chak semèn pou ti gason uityèm ane, ansanm ak sa ki fèk ap dekouvri Bib la.",
+      "of": "c823396c",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[6].description"
+        "carmel-christian:divisions[1].departments[9].courses[6].description"
       ]
     },
     {
       "t": "Young Ladies - Bible Study",
       "of": "e0fd27dd",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[7].title"
+        "carmel-christian:divisions[1].departments[9].courses[7].title"
       ]
     },
     {
-      "t": "Yon etid Bib ki dire yon semès pou ti fi uityèm ane.",
-      "of": "b603ed51",
+      "t": "Yon semès Ekriti, diskisyon ak lapriyè chak semèn pou ti fi uityèm ane, ansanm ak sa ki fèk ap dekouvri Bib la.",
+      "of": "9eed22b6",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[7].description"
+        "carmel-christian:divisions[1].departments[9].courses[7].description"
       ]
     },
     {
       "t": "Newspaper",
       "of": "44969328",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[8].title"
+        "carmel-christian:divisions[1].departments[9].courses[8].title"
       ]
     },
     {
-      "t": "Yon elektif jounal ki dire yon semès.",
-      "of": "2533be57",
+      "t": "Yon semès ekri nouvèl, fè entèvyou, fotografi, edisyon ak mizanpaj pou jounal middle school la, The Cougar Connection.",
+      "of": "60fb05ac",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[8].description"
+        "carmel-christian:divisions[1].departments[9].courses[8].description"
       ]
     },
     {
       "t": "STEM - Science of Technology",
       "of": "98599ccc",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[9].title"
+        "carmel-christian:divisions[1].departments[9].courses[9].title"
       ]
     },
     {
-      "t": "Yon elektif STEM ki dire yon semès.",
-      "of": "35ba6f27",
+      "t": "Yon semès sou kijan teknoloji chak jou mache, ak pwojè sou materyèl, nanoteknoloji (bati sou yon echèl piti anpil) ak enèji dirab.",
+      "of": "7e71b60c",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[9].description"
+        "carmel-christian:divisions[1].departments[9].courses[9].description"
       ]
     },
     {
       "t": "STEM - Medical Detectives",
       "of": "d8cbb99c",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[10].title"
+        "carmel-christian:divisions[1].departments[9].courses[10].title"
       ]
     },
     {
-      "t": "Yon elektif STEM nan syans medikal ki dire yon semès.",
-      "of": "bc40254f",
+      "t": "Yon semès travay laboratwa pou rezoud mistè medikal, depi siy vital ak sistèm nève rive nan epidemi.",
+      "of": "6c327727",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[10].description"
+        "carmel-christian:divisions[1].departments[9].courses[10].description"
       ]
     },
     {
-      "t": "Yon peryòd etid ak siveyans.",
-      "of": "ef14b196",
+      "t": "Tan pou fè devwa pou kont ou ak pratike estrateji pou pran tès.",
+      "of": "7e9ceaee",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[11].description"
+        "carmel-christian:divisions[1].departments[9].courses[11].description"
       ]
     },
     {
@@ -22769,13 +22992,6 @@
       ]
     },
     {
-      "t": "Matematik 6yèm ane",
-      "of": "81633dfc",
-      "at": [
-        "hickory-grove-christian:divisions[1].departments[3].courses[0].title"
-      ]
-    },
-    {
       "t": "Reveal Math Course 1: divizyon fraksyon ak desimal, nonb negatif, rapò ak to, ekspresyon ak ekwasyon, sifas, sifas total ak volim, ak rezònman estatistik.",
       "of": "72e3a827",
       "at": [
@@ -22783,24 +22999,10 @@
       ]
     },
     {
-      "t": "Matematik 7yèm ane",
-      "of": "d5191f95",
-      "at": [
-        "hickory-grove-christian:divisions[1].departments[3].courses[1].title"
-      ]
-    },
-    {
       "t": "Reveal Math Course 2: relasyon pwopòsyonèl, nonb rasyonèl, desen a lechèl ak konstriksyon jewometrik, sifas, sifas total ak volim, ak dediksyon apati echantiyon.",
       "of": "57becf1a",
       "at": [
         "hickory-grove-christian:divisions[1].departments[3].courses[1].description"
-      ]
-    },
-    {
-      "t": "Matematik 8yèm ane",
-      "of": "6c5ce476",
-      "at": [
-        "hickory-grove-christian:divisions[1].departments[3].courses[2].title"
       ]
     },
     {

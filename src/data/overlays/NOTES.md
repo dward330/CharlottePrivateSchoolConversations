@@ -5004,3 +5004,19 @@ which does not say whether it is returned; Ask the School asks.
 
 **Soft spots for a native reviewer:** the driving directions from Denver and Huntersville; "Late Wait" (it must not read as "is delayed"); the CLOSED
 chip (fr *CLOSES*, it *CHIUSE*, agreeing with "registrations"); "Denver pickup", which is the Denver entrance, not the town.
+
+## Carmel Christian courses (`carmelcourses`) — Phase 2, 2027-01-02
+
+166 new units per locale, 136 dropped, all Carmel's. The 3,290 kept units are unchanged in every locale.
+`check_work_integrity.mjs` reports one violation per locale here, because a splice changes the string count. That is expected.
+
+- **Kept in English everywhere:** course titles, `Cougar Community Time`, and the level names `Pathways`, `Standard`,
+  `Honors` and `Advanced Studies`, which match the tags on the same rows.
+- **A course named inside a description keeps its English title** ("after Biology and Chemistry"), so a parent can find the row.
+- **`6th Grade Math`, `7th Grade Math` and `8th Grade Math` are translated** because Hickory Grove shares those strings.
+  They sit beside English titles such as `Honors 6th/7th Grade Math`. That is the shared-string rule, not a leak.
+- **`Advanced · Gr N` follows each locale's own word for the `Advanced` tag:** es, ht, fa and hi translate it; bn, te, fr, it and ar keep it.
+- **"Early 20th century"** is `siglo XX`, `XXe siècle` and `XX secolo` in es, fr and it. `check:digits` lists those three.
+
+**Soft spots for a native reviewer:** "old-earth and young-earth views", "trade-offs" (worded as what each choice gains and
+loses), "artist statements", "concept art", "main stage shows", "first impressions", and "quarter" (a quarter of the school year).

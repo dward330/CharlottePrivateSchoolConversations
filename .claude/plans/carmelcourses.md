@@ -214,6 +214,12 @@ Research prose only: the nine `PROSE_TRANSLATED` locales (es, bn, ht, te, fr, fa
 - `check:live` fails in Phase 1 as expected: 136 stale entries per locale, all from this school's old text.
 - **For Phase 2:** `courseSubjects.ts` has no scope rule in `audit_scope.mjs`, so the browser audits widen to
   the full sweep. That file feeds only the Start Here wizard, so limit them with `--only carmel-christian`.
+- **Phase 2 built 2027-01-02.** 166 units in each of the nine locales. All 157 course descriptions, notes and
+  teasers were found translated on the rendered page in every locale; es, hi and ar were also read by eye.
+- `check_work_integrity.mjs` exits 1 on any splice, because the string count changes (3,426 to 3,456). A direct
+  comparison with `main` shows all 3,290 kept translations unchanged.
+- The Phase 2 audits ran with `--since HEAD` before the overlays were committed, which limits them to the strings
+  Phase 2 changed. Only `audit:mobile` has an `--only` flag.
 - `/add-school` was considered: no area, card, skill or data module changed, so nothing in it needed to.
 
 ### Adversarial review 2027-01-02
