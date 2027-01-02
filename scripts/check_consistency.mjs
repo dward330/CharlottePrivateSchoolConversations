@@ -121,7 +121,8 @@
  *   R17 Winning Record → Wells Fargo Cup, the reverse of R13: a matrix row with one
  *       or more STATE cells, or two or more RUNNER-UP cells, needs an entry in
  *       the school's Cup point sources for that sport and gender ("(B & G)" needs
- *       one of the two; a program with no gender matches either). That is the
+ *       one of the two, or both when a cell says "STATE x2"; a program with no
+ *       gender matches either). That is the
  *       card's own list rule, and its sentence says so. Presence only, never
  *       years: some matrices reach outside the Cup window ("2019 & 2020 finals"),
  *       and a fall title can post before the Cup season it counts in. Fix the
@@ -777,10 +778,12 @@ for (const [slug, prog] of Object.entries(data.sportsPrograms)) {
     const titles = count(/^STATE/)
     const seconds = count(/^RUNNER-UP/)
     if (!titles && seconds < 2) continue
-    const hit = sources.some((ps) =>
-      canonSport(ps.sport) === sport && (genders.includes('*') || genders.includes(ps.gender)))
-    if (!hit)
-      add('R17', slug, `the Winning Record gives ${r.program} ${titles} title(s) and ${seconds} runner-up season(s), but the Wells Fargo Cup point sources have no entry for it, so the Cup card does not highlight it`)
+    const listed = (g) => sources.some((ps) => canonSport(ps.sport) === sport && (g === '*' || ps.gender === g))
+    // "STATE x2" on a "(B & G)" row is a title for each team, so both need an entry.
+    const both = genders.length > 1 && (r.cells ?? []).some((c) => /^STATE x2/.test(String(c?.result ?? '')))
+    const missing = both ? genders.filter((g) => !listed(g)) : genders.some(listed) ? [] : [genders.join(' or ')]
+    for (const g of missing)
+      add('R17', slug, `the Winning Record gives ${r.program} ${titles} title season(s) and ${seconds} runner-up season(s), but the Wells Fargo Cup point sources have no ${g === '*' ? '' : `${g} `}entry for it, so the Cup card does not highlight it`)
   }
 }
 

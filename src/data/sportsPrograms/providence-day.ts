@@ -96,11 +96,24 @@ export const providenceDay: SportsProgram = {
 
   /* -------------------------------------------------------------- 1b cup -- */
   cup: {
+    // Every NCISAA sport, every season from 2020–21 to 2025–26, read 2027-01-02: a
+    // sport is here with one title, or with two or more second places. The evidence
+    // per finish is in the Cup Standings record named above (plan consistency11).
     pointSources: [
+      { sport: 'soccer', gender: 'girls', season: 'spring', titleYears: [2021, 2022, 2024, 2025, 2026], runnerUpYears: [2023] },
       { sport: 'football11', gender: 'boys', season: 'fall', titleYears: [2021, 2022, 2023, 2025], runnerUpYears: [2024] },
-      { sport: 'soccer', gender: 'girls', season: 'spring', titleYears: [2024, 2025, 2026] },
-      { sport: 'lacrosse', gender: 'girls', season: 'spring', titleYears: [2025, 2026] },
-      { sport: 'swimming', gender: 'girls', season: 'winter', titleYears: [2026] },
+      { sport: 'trackField', gender: 'boys', season: 'spring', titleYears: [2021, 2022, 2023], runnerUpYears: [2024] },
+      { sport: 'trackField', gender: 'girls', season: 'spring', titleYears: [2021, 2022], runnerUpYears: [2023, 2024, 2025] },
+      { sport: 'lacrosse', gender: 'girls', season: 'spring', titleYears: [2025, 2026], runnerUpYears: [2023] },
+      { sport: 'fieldHockey', gender: 'girls', season: 'fall', titleYears: [2020, 2022], runnerUpYears: [2021] },
+      { sport: 'crossCountry', gender: 'boys', season: 'fall', titleYears: [2020, 2023] },
+      { sport: 'lacrosse', gender: 'boys', season: 'spring', titleYears: [2021], runnerUpYears: [2023, 2024] },
+      { sport: 'wrestling', gender: 'boys', season: 'winter', titleYears: [2022], runnerUpYears: [2021, 2023] },
+      { sport: 'swimming', gender: 'girls', season: 'winter', titleYears: [2026], runnerUpYears: [2025] },
+      { sport: 'crossCountry', gender: 'girls', season: 'fall', titleYears: [2023], runnerUpYears: [2021] },
+      { sport: 'tennis', gender: 'girls', season: 'fall', titleYears: [], runnerUpYears: [2020, 2023, 2024] },
+      { sport: 'tennis', gender: 'boys', season: 'spring', titleYears: [], runnerUpYears: [2023, 2024] },
+      { sport: 'golf', gender: 'girls', season: 'fall', titleYears: [], runnerUpYears: [2024, 2025] },
       { sport: 'basketball', gender: 'boys', season: 'winter', titleYears: [], runnerUpYears: [2024, 2026] },
       { sport: 'basketball', gender: 'girls', season: 'winter', titleYears: [], runnerUpYears: [2024, 2026] },
     ],
@@ -116,6 +129,21 @@ export const providenceDay: SportsProgram = {
       { label: 'High School OT — 2025–26 NCISAA champions in every sport', url: CHAMPS },
       { label: 'WBTV — 2025 football state final', url: 'https://www.wbtv.com/2025/11/22/providence-day-tops-christian-42-6-ncisaa-division-i-state-championship/' },
       { label: 'NCISAA playoff results archive', url: 'https://archives.ncisaa.org/' },
+      { label: 'NCISAA — 2021 wrestling team results', url: 'https://archives.ncisaa.org/index.php?sport=14&years=2020-2021' },
+      { label: 'NCISAA — 2022 wrestling team results', url: 'https://archives.ncisaa.org/index.php?sport=14&years=2021-2022' },
+      { label: 'NCISAA — 2023 wrestling team results', url: 'https://admin.ncisaa.org/uploads/Docs/Wrestling%20Team%20scores-2023.pdf' },
+      { label: 'NCISAA — 2025 swimming team scores', url: 'https://admin.ncisaa.org/uploads/SWIMMING/2025/division%201%20scores.pdf' },
+      { label: 'NCISAA — 2021 track results', url: 'https://admin.ncisaa.org/uploads/NCISAA%20D1%20Results.pdf' },
+      { label: 'Christ School — 2022 track team scores', url: 'https://www.christschool.org/article/track-claims-five-gold-medals-places-2nd-state-track-meet' },
+      { label: 'Yahoo News — 2022 track finals, boys and girls', url: 'https://news.yahoo.com/ncisaa-saturday-rewind-weather-delays-210719781.html' },
+      { label: 'MileSplit — 2023 track results', url: 'https://nc.milesplit.com/meets/555797-ncisaa-division-i-state-championships-2023/results/938443/raw' },
+      { label: 'Yahoo Sports — 2024 track finals, boys and girls', url: 'https://sports.yahoo.com/super-saturday-seven-charlotte-area-011100010.html' },
+      { label: 'NCISAA — 2025 track results', url: 'https://admin.ncisaa.org/uploads/Docs/NCISAA%20D1%20Final%20Results.pdf' },
+      { label: 'Mitchell Timing — 2020 cross country results', url: 'http://results.tfmeetpro.com/Mitchell_Timing/NCISAA_XC_Championships_2020/' },
+      { label: 'Mitchell Timing — 2021 cross country results', url: 'http://results.tfmeetpro.com/Mitchell_Timing/NCISAA_XC_Championships_2021/' },
+      { label: 'Mitchell Timing — 2023 cross country results', url: 'http://results.tfmeetpro.com/Mitchell_Timing/NCISAA_Cross_Country_Championships_2023/' },
+      { label: 'HighSchoolOT — 2024 girls golf team scores', url: 'https://www.highschoolot.com/story/sophomore-jenna-kim-3-peats-ncisaa-di-girls-golf-title-as-does-durham-academy/21683327/' },
+      { label: 'NCISAA — 2025 girls golf team results', url: 'https://admin.ncisaa.org/uploads/25-26%20Championship%20Logos/NCISAA%20Division%20I%20Girls%20Golf%20Team%20Results.pdf' },
     ],
   },
 
@@ -159,7 +187,8 @@ export const providenceDay: SportsProgram = {
         program: 'Girls Swimming',
         cells: [
           { result: 'NONE' },
-          { result: 'NONE' },
+          // 2025 Division I: Charlotte Country Day 385, Providence Day 314, Cary Academy 313.
+          { result: 'RUNNER-UP', record: 'meet-scored' },
           { result: 'STATE', record: 'meet-scored' },
         ],
         note: 'Won the 2026 D1 meet by 88 points on depth',
@@ -187,6 +216,64 @@ export const providenceDay: SportsProgram = {
           { result: 'RUNNER-UP', toVerify: true },
         ],
         note: "Lost the '24 and '26 finals to Cannon",
+      },
+      // The eight rows below finish what the Cup card lists inside these three seasons
+      // (plan consistency11). Appended, never inserted: the overlays key on the index. A
+      // lost final carries no record, for the reason given on Girls Basketball above.
+      {
+        program: 'Boys Track & Field',
+        cells: [{ result: 'RUNNER-UP', record: 'meet-scored' }, { result: 'NONE' }, { result: 'NONE' }],
+        note: 'Won in 2021, 2022 and 2023, then second to Christ School in 2024',
+      },
+      {
+        program: 'Girls Track & Field',
+        cells: [
+          { result: 'RUNNER-UP', record: 'meet-scored' },
+          { result: 'RUNNER-UP', record: 'meet-scored' },
+          { result: 'NONE' },
+        ],
+        // 2024: 138 to 125. 2025: 107.5 to 107.
+        note: 'Second to Charlotte Country Day in 2024 and 2025, the second time by half a point',
+      },
+      {
+        program: 'Boys Cross Country',
+        // Fall 2023: 87 to 90. Fall 2024: 5th. Fall 2025: 11th.
+        cells: [{ result: 'STATE', record: 'meet-scored' }, { result: 'NONE' }, { result: 'NONE' }],
+        note: 'Won the 2023 meet by three points over Charlotte Country Day',
+      },
+      {
+        program: 'Girls Cross Country',
+        // Fall 2024: 8th. Fall 2025: 5th.
+        cells: [{ result: 'STATE', record: 'meet-scored' }, { result: 'NONE' }, { result: 'NONE' }],
+        note: 'Won the 2023 meet, 41 points to Charlotte Country Day’s 83 (the lower score wins)',
+      },
+      {
+        program: 'Girls Tennis',
+        cells: [
+          { result: 'RUNNER-UP', toVerify: true },
+          { result: 'RUNNER-UP', toVerify: true },
+          { result: 'NONE' },
+        ],
+        note: 'Lost the 2023 and 2024 finals to Charlotte Country Day',
+      },
+      {
+        program: 'Boys Tennis',
+        cells: [{ result: 'RUNNER-UP', toVerify: true }, { result: 'NONE' }, { result: 'NONE' }],
+        note: 'Lost the 2024 final 5–4 to Cary Academy',
+      },
+      {
+        program: 'Boys Lacrosse',
+        cells: [{ result: 'RUNNER-UP', toVerify: true }, { result: 'NONE' }, { result: 'NONE' }],
+        note: 'Lost the 2024 final 8–7 to Cannon',
+      },
+      {
+        program: 'Girls Golf',
+        cells: [
+          { result: 'NONE' },
+          { result: 'RUNNER-UP', record: 'meet-scored' },
+          { result: 'RUNNER-UP', record: 'meet-scored' },
+        ],
+        note: 'Tied Charlotte Latin at 476 strokes in 2025 and lost the tiebreak',
       },
     ],
     didNotWin:
@@ -228,6 +315,13 @@ export const providenceDay: SportsProgram = {
       },
       { label: 'NCISAA — 2026 girls tennis bracket', url: 'https://archives.ncisaa.org/index.php?sport=11&currentyear=1' },
       { label: 'NCISAA — 2023–24 girls basketball bracket', url: 'https://archives.ncisaa.org/index.php?sport=23&years=2023-2024' },
+      { label: 'NCISAA playoff results archive', url: 'https://archives.ncisaa.org/' },
+      { label: 'Mitchell Timing — 2023 cross country results', url: 'http://results.tfmeetpro.com/Mitchell_Timing/NCISAA_Cross_Country_Championships_2023/' },
+      { label: 'Yahoo Sports — 2024 track finals, boys and girls', url: 'https://sports.yahoo.com/super-saturday-seven-charlotte-area-011100010.html' },
+      { label: 'NCISAA — 2025 track results', url: 'https://admin.ncisaa.org/uploads/Docs/NCISAA%20D1%20Final%20Results.pdf' },
+      { label: 'NCISAA — 2025 swimming team scores', url: 'https://admin.ncisaa.org/uploads/SWIMMING/2025/division%201%20scores.pdf' },
+      { label: 'HighSchoolOT — 2024 girls golf team scores', url: 'https://www.highschoolot.com/story/sophomore-jenna-kim-3-peats-ncisaa-di-girls-golf-title-as-does-durham-academy/21683327/' },
+      { label: 'NCISAA — 2025 girls golf team results', url: 'https://admin.ncisaa.org/uploads/25-26%20Championship%20Logos/NCISAA%20Division%20I%20Girls%20Golf%20Team%20Results.pdf' },
       { label: 'Mitchell Timing — 2026 NCISAA Division 1 track championships', url: 'http://results.tfmeetpro.com/Mitchell_Timing/NCISAA_Division_1_Track_and_Field_Championships/' },
       {
         label: '2025 football final',

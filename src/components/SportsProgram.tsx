@@ -582,7 +582,11 @@ export function WellsFargoCupBody({ slug, data }: { slug: string; data: CupProgr
         {hasSources ? (
           <Trans
             i18nKey={nchsaa ? 'sports.cup.sportsHintNchsaa' : 'sports.cup.sportsHint'}
-            values={{ school }}
+            values={{
+              school,
+              first: keepSeasonsWhole(isolateFigures(CUP_SEASONS[0])),
+              last: keepSeasonsWhole(isolateFigures(CUP_SEASONS[CUP_SEASONS.length - 1])),
+            }}
             components={{ b: <strong className="cup-key-word" /> }}
           />
         ) : (

@@ -256,3 +256,12 @@ None.
 - **Step 11:** the Country Day arts Method note is past the generated note's 45,000-character cap, so that note did not
   change. Date-only notes and the reordered `schools.json` were put back.
 - **`/add-school` reread:** nothing needed to change. No area, card, Compare row or skill was added.
+
+### Adversarial review 2027-01-02
+
+**Pass 1** (commit `1ef51a5d`): 4 found, 4 confirmed, 0 rejected, 4 fixed, 0 declined.
+
+- #1 (must-fix, outside the plan's scope, user picked it): the new Cup sentence was false at Providence Day, whose list had never had the all-sports, six-season read the other schools' lists had. Fixed: every NCISAA sport and season from 2020–21 to 2025–26 was read from the association's archive, official timing and press. Ten sports were added and three more gained years (16 in all), girls swimming 2024–25 became a runner-up, and eight Winning Record rows were added so rule R13 holds. The research record's line saying track and cross country had no source was wrong and is corrected.
+- #2 (should-fix, outside scope, picked): the sentence did not say which years it covers. Fixed: both keys now end "from {{first}} to {{last}}", filled from `CUP_SEASONS` as the tile label is.
+- #3 (minor, picked): R17 accepted one gender's entry for a "(B & G)" row whose cell is `STATE x2`. Fixed: both are needed. Negative test: with Davidson Day's girls cross country entry removed, R17 named it and exited 1; the file was restored byte for byte.
+- #4 (minor, picked): the 16% figure named the profile without a link. Fixed: the section's source line links it.
