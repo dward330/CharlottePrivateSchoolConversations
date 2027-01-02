@@ -190,10 +190,10 @@
       </dl>
     </div>
     <div class="skill">
-      <div class="head"><span class="cmd">/athlete-commits &lt;school&gt;</span><span class="tag chrome">needs Chrome</span><span class="tag">writes no code</span></div>
+      <div class="head"><span class="cmd">/athlete-commits &lt;school&gt; [--seniors-only]</span><span class="tag chrome">needs Chrome</span><span class="tag">writes no code</span></div>
       <p class="job">Refreshes one school's College Pipeline card and its four Compare commit rows by reading every varsity roster for the last four seasons and following each senior to a college roster, through the recruiting trackers and databases.</p>
       <dl>
-        <dt>Run it when</dt><dd>A pipeline card may be stale, especially after the signing waves in mid-November, early February and late April.</dd>
+        <dt>Run it when</dt><dd>A pipeline card may be stale, especially after the signing waves in mid-November, early February and late April. In the weeks after a wave, <code>--seniors-only</code> checks just this year's senior class and skips the three past seasons; it changes only the current seniors' rows and their Compare count.</dd>
         <dt>It produces</dt><dd>New, changed and ruled-out athletes with the funnel and Compare deltas, the verified roster record, and a <code>/plan</code> handoff.</dd>
         <dt>It never</dt><dd>Counts a verbal commitment in the window rows, rolls the three-class window for one school alone, or names a student without a documented commitment.</dd>
       </dl>
@@ -354,6 +354,6 @@
     <li><strong>The site is rated E.</strong> A school's statement on human sexuality is never carried, anywhere.</li>
   </ul>
 
-  <p class="foot">The repo's own register is <code>.claude/SKILLS.md</code>, updated in the same PR as any skill change; it carries the per-step tables and the traps behind each rule. This page is a reading guide to it, current as of December 30, 2026, with twenty-four skills registered.
+  <p class="foot">The repo's own register is <code>.claude/SKILLS.md</code>, updated in the same PR as any skill change; it carries the per-step tables and the traps behind each rule. This page is a reading guide to it, current as of January 1, 2027, with twenty-four skills registered.
  Its source is <code>.claude/docs/skills-guide.html</code>, and a standing rule republishes it with every skill change.</p>
 </div>

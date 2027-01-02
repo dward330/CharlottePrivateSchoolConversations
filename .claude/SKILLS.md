@@ -7,7 +7,7 @@
 > materially changed gets recorded here **in the same PR that changes it** — see
 > [Maintaining this index](#maintaining) at the bottom.
 
-**24 active** · 0 retired · Last updated **2026-12-30**
+**24 active** · 0 retired · Last updated **2027-01-01**
 
 ---
 
@@ -38,7 +38,7 @@
 | 📣 | [`cup-episode`](#cup-episode) | One Cup division → podcast | ❌ Generates files | Single |
 | 💡 | [`episode-ideas`](#episode-ideas) | What should the show cover next? → ranked, de-duplicated episode ideas | ❌ Never | — |
 | 🧭 | [`research-area-ideas`](#research-area-ideas) | What should the school pages cover next? → ranked new research areas, each backed by 2+ schools' own sites | ❌ Never | — |
-| 🎯 | [`athlete-commits`](#athlete-commits) | Varsity rosters → college rosters → missing commits → pipeline plan | ❌ Never | — |
+| 🎯 | [`athlete-commits`](#athlete-commits) | Varsity rosters → college rosters → missing commits → pipeline plan; `--seniors-only` checks just this year's seniors | ❌ Never | — |
 | 🔍 | [`consistency-self-scan`](#consistency-self-scan) | Where does the app contradict itself? → diagnosed worklist → fix plan | ❌ Never | — |
 | 🌐 | [`site-recheck`](#site-recheck) | Did the school's own website move or change under us? → URL map, news board, every card against its page, Show sources audit → refresh plan | ❌ Never | — |
 
@@ -1236,7 +1236,7 @@ build on a ledger the association disagrees with; or deploy. Adding the publishe
 cross-referencing its varsity rosters against college rosters and recruiting services, then
 hand the verified record to `/plan`.**
 
-`.claude/skills/athlete-commits/SKILL.md` · added 2026-11-08 · updated 2026-11-23 (plan `allcommits`: four Compare rows with `all-commits-2426`; counted means listed, with `JUCO` and `Other` levels; the floor-wording rule); 2026-11-22 (Notre Dame counts as Power 4 in every sport, football included); 2026-11-08 (every
+`.claude/skills/athlete-commits/SKILL.md` · added 2026-11-08 · updated 2027-01-01 (plan `seniorsonly`: the `--seniors-only` flag; Chrome asked for in both modes; the window roll now lists the class year typed in the code); 2026-11-23 (plan `allcommits`: four Compare rows with `all-commits-2426`; counted means listed, with `JUCO` and `Other` levels; the floor-wording rule); 2026-11-22 (Notre Dame counts as Power 4 in every sport, football included); 2026-11-08 (every
 varsity sport, HighSchoolOT trackers, LaxNumbers; window check, per-class retention file,
 `seniors-committed` row; the current-senior pass — timing, roster-wide mode, evidence
 grading — after the eleven-school sweep in plan `seniorsrow`)
@@ -1261,7 +1261,8 @@ minimum": they say what the school publishes, then "so the real count may be hig
 
 **Use it when** a school's pipeline card may be stale: `/athlete-commits`, "find new college
 commits for <school>", "cross-reference <school>'s rosters", "are there athletes we're
-missing for <school>".
+missing for <school>". For the senior class alone, in the weeks after a signing wave:
+`/athlete-commits <school> --seniors-only`, "check this year's seniors at <school>".
 
 | Step | What it does |
 |---|---|
@@ -1272,6 +1273,14 @@ missing for <school>".
 | **4** | Classifies with the existing level / conference / sport vocabulary (junior college → `JUCO` with `NJCAA`; dance or cheer → `Other` with `—`; never D3); `rank247` only where 247 publishes a Composite rank. |
 | **5** | Reports new, changed, verbal and ruled-out athletes, the funnel and Compare deltas, and the nulls separately from the unchecked gaps. |
 | **6–7** | Rebuilds `<School> - Sports - College Commitments 2024-2026.md`, writes `… - Varsity Roster Cross-Reference <year>.md`, **writes or extends `… - College Commitments Class of <year>.md` for the current seniors (kept forever; zero commitments is still a file)**, notes the dossier, and invokes `/plan` as `<slug>commits` with the three window values (P4, D1, all levels) and the `seniors-committed` value. |
+
+**`--seniors-only`** checks one school's current senior class and nothing else: the
+current-senior rows on the card and the `seniors-committed` cell. It re-checks the rows and
+leads already held, then looks for new names, against current-season rosters only. It can run
+without Chrome if the user says so, with each blocked source listed as unchecked. It writes one
+file (`… College Commitments Class of <year>.md`) and hands off as `<slug>seniors`. It never moves the
+funnel, the bars or the three window rows, and a **class guard** stops any card change once the
+senior class has moved on and the window has not rolled.
 
 > **🔑 Claude in Chrome is required, not optional.** RealGM's school page (every basketball
 > graduate with their college) and LaxNumbers' team recruits page (every lacrosse commit by
