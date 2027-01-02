@@ -2621,7 +2621,7 @@ The claim above that the girls soccer titles are "2024-2026, not 2022-2024" was 
 **What was not read, and why it cannot change the list.** `ncisaa.shotstat.com`, which hosts the NCISAA's golf scoreboards, does not resolve from this environment, so girls golf places for 2021–2023 and boys golf places for 2022–2025 were not read. The published Cup points settle them. A runner-up scores 45, or 42.5 when two schools tie for second. The finishes confirmed above, with the lost quarterfinals and semifinals in the brackets, leave less than that:
 
 - Girls golf: none in fall 2021, at most 20 points in fall 2022 and 25 in fall 2023. So 2024 and 2025 are its only runner-up years. Providence Day was outside the top eight in 2020.
-- Boys golf: none in spring 2022, 2023 or 2024. Providence Day was not on the 4A list in 2021 and was 10th in 2026. At most one runner-up season (2025) is possible, and one does not list a sport.
+- Boys golf: none in spring 2022, 2023, 2024 or 2025. Providence Day was not on the 4A list in 2021 and was 10th in 2026. So it has no runner-up season.
 
 Boys swimming 2026 was not read either, and one runner-up season would not list it. No runner-up's season record is typed: a bracket prints the record going into the final.
 
@@ -2646,6 +2646,8 @@ Sources read, beyond those listed below:
 - 2025 swimming: https://admin.ncisaa.org/uploads/SWIMMING/2025/division%201%20scores.pdf
 - 2024 girls golf: https://www.highschoolot.com/story/sophomore-jenna-kim-3-peats-ncisaa-di-girls-golf-title-as-does-durham-academy/21683327/
 - 2025 girls golf: https://admin.ncisaa.org/uploads/25-26%20Championship%20Logos/NCISAA%20Division%20I%20Girls%20Golf%20Team%20Results.pdf
+- 2021 boys golf, 4A team results: https://admin.ncisaa.org/uploads/2021%20Boys%20Golf%20Championship%20Scores%20-%204A%20Team%20Results%20%281%29.pdf
+- 2026 boys golf: https://www.highschoolot.com/story/the-2026-ncisaa-4a-boys-golf-championships-scores-and-top-ten-results/22357812/
 
 Sources:
 
@@ -2982,6 +2984,7 @@ Sources:
 - https://247sports.com/season/<year>-football/recruitrankings/?InstitutionGroup=HighSchool&State=NC
 - https://247sports.com/season/<year>-womens-basketball/compositerecruitrankings/?InstitutionGroup=HighSchool&State=NC
 - https://247sports.com/season/<year>-womens-basketball/recruitrankings/?InstitutionGroup=HighSchool&State=NC
+- https://admin.ncisaa.org/uploads/2021%20Boys%20Golf%20Championship%20Scores%20-%204A%20Team%20Results%20%281%29.pdf
 - https://admin.ncisaa.org/uploads/25-26%20Championship%20Logos/NCISAA%20Division%20I%20Girls%20Golf%20Team%20Results.pdf
 - https://admin.ncisaa.org/uploads/Docs/NCISAA%20D1%20Final%20Results.pdf
 - https://admin.ncisaa.org/uploads/Docs/Wrestling%20Team%20scores-2023.pdf
@@ -3120,6 +3123,7 @@ Sources:
 - https://www.highschoolot.com/story/sophomore-jenna-kim-3-peats-ncisaa-di-girls-golf-title-as-does-durham-academy/21683327/
 - https://www.highschoolot.com/story/state-board-of-education-bans-athletes-at-public-nc-high-schools-from-profiting-off-nil/21478959/
 - https://www.highschoolot.com/story/the-2025-26-ncisaa-team-state-champions-in-every-sport/22322092/
+- https://www.highschoolot.com/story/the-2026-ncisaa-4a-boys-golf-championships-scores-and-top-ten-results/22357812/
 - https://www.instagram.com/p/DejpxWCB57-/
 - https://www.instagram.com/p/Df2FyDKRBYh/
 - https://www.instagram.com/p/Dfnw60ORx5N/
