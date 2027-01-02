@@ -44,7 +44,7 @@ const CC_MS =
 const CC_HS =
   'https://carmelchristian.org/apps/pages/index.jsp?uREC_ID=487088&type=d'
 const CC_GUIDE_HS = 'https://www.calameo.com/read/0032036193f3204704d93' // the 2027-28 guide (plan carmelrefresh)
-const CC_GUIDE_ES = 'https://www.carmelchristian.org/academics-elementary'
+const CC_GUIDE_ES = 'https://www.calameo.com/read/003203619741f2e73179f'
 const CC_PRODUCTIONS =
   'https://carmelchristian.org/apps/pages/index.jsp?uREC_ID=487089&type=d'
 const CC_SEASON_2425 =

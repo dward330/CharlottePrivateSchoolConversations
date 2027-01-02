@@ -1,5 +1,10 @@
 # Carmel Christian School — Course Offerings
 
+> **Superseded for the app (2027-01-02).** Middle School moves to the 2026-27 guide: see
+> `Carmel Christian - Course Offerings - Curriculum Guide Full Descriptions Middle School 2026-2027.md`.
+> High School stays on the 2027-28 guide listed under Method below, and what each course covers is in
+> `Carmel Christian - Course Offerings - Curriculum Guide Full Descriptions High School 2027-2028.md`.
+
 **Provenance**
 
 - **Compiled by:** Claude Code deep research pass, at Derrick's request (as part of
