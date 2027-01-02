@@ -1,7 +1,7 @@
 ---
 name: carmelcourses
 title: Carmel Christian's Middle School card moves to the 2026–27 guide, and its High School and Middle School courses get real descriptions
-status: in-progress
+status: english-done
 phases: 2
 created: 2027-01-02
 branch: fix/carmelcourses
@@ -175,7 +175,7 @@ Research prose only: the nine `PROSE_TRANSLATED` locales (es, bn, ht, te, fr, fa
 - [ ] `node .claude/skills/course-offerings/survey.mjs --school carmel-christian` — rows 90 / 54 / 11, 16 AP, teaser and Compare agree
 - [ ] Every row in `courseOfferings.ts` equals its line in `rows.txt` (department, title, tag, description)
 - [ ] `npm run check:consistency`, `check:matrices`, `check:wizard`, `check:schema`, `check:cardlink`, `check:metrics`, `check:spelling` — pass
-- [ ] `node scripts/plain_review.mjs --topic course-offerings --courses-markers` — nothing open on this school's rows
+- [ ] `node scripts/plain_review.mjs --topic course-offerings --courses-markers --slugs carmel-christian --worklist <file>` — nothing open on this school's rows
 - [ ] `npm run check:live` — fails in Phase 1 by design, and only for this school's changed strings
 - [ ] Browser: `/school/carmel-christian/#course-offerings`, every panel open; the Middle School and Elementary source links open the right guide; the Arts card's Elementary link too
 
@@ -201,3 +201,43 @@ Research prose only: the nine `PROSE_TRANSLATED` locales (es, bn, ht, te, fr, fa
 - "Pathways" is not explained on either card. The school's booklet calls Pathways a program with individual
   service plans, specialized instruction, advanced studies, speech and language services and tutoring, but the
   High School guide never says what the level is — **default:** leave it unexplained on the card, as today.
+
+## Implementation notes
+
+**Phase 1 built 2027-01-02, English only, on `fix/carmelcourses`.** Every step landed as written.
+
+- Step 1: no newer guide on the school's Calaméo account; both covers still read 2026-2027.
+- All 144 descriptions were also read beside the class text in both guides, on screen.
+- `rows.txt` was updated with the review's fixes, so it still equals the app.
+- The `plain_review.mjs` command under Verification had no mode option and only printed its usage. Corrected.
+- `check:metrics` exits 1 as it did before this plan: none of its findings is about these files.
+- `check:live` fails in Phase 1 as expected: 136 stale entries per locale, all from this school's old text.
+- **For Phase 2:** `courseSubjects.ts` has no scope rule in `audit_scope.mjs`, so the browser audits widen to
+  the full sweep. That file feeds only the Start Here wizard, so limit them with `--only carmel-christian`.
+- `/add-school` was considered: no area, card, skill or data module changed, so nothing in it needed to.
+
+### Adversarial review 2027-01-02
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|---|---|---|---|---|
+| 1 | 13, plus 1 by the implementer | 8 in full or in part, plus R13 | 5 | 8, and R13 in this plan | 0 |
+| 2 | 1 | 1 | 0 | 1 | 0 |
+| 3 | 0 | 0 | 0 | 0 | 0 |
+
+Pass 4 skipped: nothing was fixed after pass 3. Nothing is open or unreviewed.
+
+- R1 AP 2-D Art & Design, "final exam" — rejected: the guide says it (p. 19)
+- R2 US History, textbooks and current events — rejected: the guide says it (p. 14)
+- R3 Honors Art IV, individual interests — rejected: the guide says it (p. 19)
+- R4 Science of Technology, everyday technology — rejected: the guide says it (Middle School p. 16)
+- R5 AP World History, historical arguments — rejected: the guide says it (p. 13)
+- R6 Arts Appreciation left out worship — fixed
+- R7 Musical Theatre, Broadway history attached to the scenes — fixed
+- R8 Honors Christian Thought did not say what it covers — fixed
+- R9 six unsupported phrases — two fixed (Honors Art III, Honors US History); the guide supports the other four
+- R10 Advanced Studies rows left out the ability criterion — fixed, six rows
+- R11 Art II portfolio approval, Spanish I-B credit timing — fixed; listing every prerequisite rejected as style
+- R12 notes about our own app shipped in `src/content` — fixed, moved under `## Method`
+- R13 the plan's wording command had no mode option — corrected above
+- Implementer's own: Digital Photography I, "their own access" — fixed
+- Pass 2, #1: three record notes thinner than the rows they support — fixed
