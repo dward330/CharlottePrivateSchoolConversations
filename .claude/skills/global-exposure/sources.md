@@ -119,7 +119,8 @@ updates the school's entry here, with the date.
     `/cannon-school-news/details/~board/…`. Check both.
 - **Also:** the Global Studies credits PDF (permalink `3bd2ca09-c697-4ae8-ac6c-4ff7cbe2836d`), the course
   catalog and the school profile. One year's profile is an image with no text.
-- **Next cycle.** Winterm stories appear from January to March. A Middle School or summer trip appears in the fall.
+- **Next cycle.** Winterm stories appear from late January. Stories about summer trips appeared in July (July 3, 2025
+  and July 21, 2026). A trip can surface late: one from January 2026 was first named in a story dated August 25, 2026.
 - **Gap.** The newest year on record is 2025–26, so Compare's "Trips abroad, 2026–27" is empty for Cannon.
 - **Traps.** The certificate is the "Global Studies Certificate" on the program page and the "Global
   Education Certificate" in the catalog: the page uses the program's own name. The user chose a compact
@@ -152,7 +153,9 @@ What our other records already hold about travel. **Every line is a lead**, from
 another area. Open the live page before counting any of it.
 
 - **Carmel Christian:** Impact Week each year, and a mission trip ("local, stateside or abroad") in the
-  high school graduation requirements. An International Student Program. No destination or year is named.
+  high school graduation requirements. An International Student Program. **No trip abroad is
+  named.** The places our records name are all in the United States (western North Carolina in 2024–25, and a
+  Washington, D.C. week for 8th grade).
 - **Charlotte Catholic:** `/departments/campus-ministry/mission-trips` names a Dominican Republic trip
   (spring 2027) and a domestic one to Kentucky (summer 2027), and says the international trip is back
   after a pause since COVID.

@@ -362,6 +362,36 @@ standing rule.
 - Should the deep-research PDF stay as an optional first step? **Default:** no. An attached PDF is read as
   leads only.
 
+## Implementation notes
+
+- **The go / no-go names one more case than the plan did.** The plan gave GO, thin for a school that misses one test,
+  and NO-GO when no live page names a trip, an exchange or a credential. It said nothing about a school that has a
+  live page and fails both the trip test and the card test. The skill calls that a NO-GO. Confirmed by the user at the
+  review, 2027-01-02.
+- **A K–8 key in the `travel-*` rows fails for every K–8 school**, not only one that has the area: Compare shows
+  neither.
+- **`/add-school` follows B1 to B6, then B7's record, `sources.md` entry and wiring list.** Only the `/plan` handoff is
+  skipped. The plan said B1 to B6, which would have left the record unwritten.
+- **Two extra rows in `data_dependents.json`**: `clubClusters.ts` (Davidson Day's diploma lines) and
+  `financialAidReports.ts` (Cannon's Winterm cost). Both restate the area.
+- **Known limit:** the Start Here wizard reads only the `travel-countries` Compare cell, so a K–8 school with the area
+  would read "Not in our travel research yet" there. No school is in that position. The skill tells the build plan to
+  raise it.
+
+### Adversarial review 2027-01-02
+
+Pass 1: 9 found, 8 confirmed, 1 rejected, 8 fixed, 0 declined.
+
+- #1 (R2) should-fix: a third year at Cannon also breaks the wizard's year sentence. Fixed.
+- #2 (R3) should-fix: the wizard's gap wording for a K–8 school with the area. Fixed as a documented limit; no app change.
+- #3 (R4) should-fix: Cannon's summer stories appear in July, not the fall. Fixed.
+- #4 (R5) should-fix: step 5c counted two sections off the list, now three. Fixed.
+- #5 (R6) minor: "when step 5 kept it" left out a likely GO. Fixed in both files.
+- #6 (R7) minor: stale row counts in three code comments. Fixed.
+- #7 (R8) minor: the extra NO-GO case. Recorded above.
+- #8 (R9) minor: Carmel Christian's lead. Fixed.
+- R1 rejected: the Skills Guide was being held until the review's fixes were in, and is republished before the PR.
+
 ## Appendix: `survey.mjs`
 
 Tested on 2027-01-02 under Node 24 from outside the repo with `REPO=<repo path>`.

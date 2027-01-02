@@ -264,8 +264,11 @@ For each thing that moved, work through the places that restate it:
   named in a tooltip is yours to update.
 - **A new destination** goes in that script's `KNOWN` and `CONTINENT`, or in `DOMESTIC`.
 - **The Start Here wizard** reads `travel-countries`, and its text says how many school years the records
-  cover ("two to five school years", `wizard.topic.travel.how` in all ten catalogs). **A sixth ledger year
-  at any school, or a school with only one, fails `check:wizard`** and adds a catalog change to the plan.
+  cover ("two to five school years", `wizard.topic.travel.how` in all ten catalogs). `check:wizard` builds that
+  span from the shortest and the longest record on Compare, so **anything that changes either one fails it** and
+  adds a catalog change to the plan: a sixth year at any school, a new school with only one, or **a third year at
+  the only school with two** (Cannon on 2027-01-02, so its next year of trips does this). `survey.mjs --bar`
+  prints each school's count of years.
 - **Every other card in the dependents entry**: Faith, College Support, Student Clubs, School at a Glance.
 
 Then **grep `src/data` for each old value**. Each hit is a line the brief must list. A published podcast
@@ -431,7 +434,10 @@ lines, and the wiring:
 - **for a school with grades 9 to 12, six `travel-*` cells** in `src/data/metricValues.ts`, each with a tooltip,
   and any new destination classified in `check_travel_compare_rows.mjs`;
 - **for a school that ends at grade 8, no Compare cell at all.** It is not a Compare column on this topic, and
-  `check:travelrows` fails if a cell is added. Its destinations still have to be classified;
+  `check:travelrows` fails if a cell is added. Its destinations still have to be classified. **One known limit
+  to put to the user in that plan:** the Start Here wizard reads only the `travel-countries` cell, so it would say
+  "Not in our travel research yet" about a school whose own page shows its trips. Changing that is app work
+  (`src/lib/startFacts.ts` and `startMatch.ts`);
 - a `TITLE_OVERRIDES` entry and its key in all ten catalogs for each `credential` or `network` card;
 - one `{ kind: 'area', … }` entry in `src/data/newContent.ts`, dated the merge. A brand-new school's own
   `school` entry covers it;

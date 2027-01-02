@@ -239,7 +239,7 @@
       "auto": [
         { "file": "src/lib/startFacts.ts", "what": "the Start Here wizard reads the travel-countries Compare cell; npm run check:wizard fails on a value it cannot read (plan startherewizard)" },
         { "file": "src/data/metricValues.ts", "what": "the six travel-* Compare rows; npm run check:travelrows derives every value and the year sub-lines from the trip ledger and fails until they match. It does not read the tooltip prose, so a place a tooltip names is fixed by hand" },
-        { "file": "src/locales/en.json", "what": "wizard.topic.travel.how says the trip records cover \"two to five school years\"; npm run check:wizard fails when a school's ledger has more or fewer years, and the sentence then changes in all ten catalogs" }
+        { "file": "src/locales/en.json", "what": "wizard.topic.travel.how says the trip records cover \"two to five school years\"; npm run check:wizard fails when the shortest or longest trip record among the Compare schools changes (a third year at Cannon, the only school with two, does it), and the sentence then changes in all ten catalogs" }
       ],
       "review": [
         { "file": "src/data/schoolGlance/<slug>.ts", "field": "the Students & Campus Countries of origin cell and the 2007 History entry (for Providence Day: 73 countries of family origin; the Global Studies Diploma's first year, 2007)", "why": "Global Exposure prints the same figures, so the two must match (plan addschoolglancepd)" },

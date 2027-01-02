@@ -26,7 +26,7 @@ conversation can lose it.
 ## Order
 
 1. The school page (`/plan`, then `/implement`), merged first. Its plan includes Global Exposure when
-   step 5 kept the area. Every other skill stops on a school that is not in the app.
+   the area was scored likely GO, or unclear and the user kept it. Every other skill stops on a school that is not in the app.
 2. Wells Fargo Cup, Latest News and the Summer Schedule Builder decision. They hold little or no
    new prose, so they are quick.
 3. Learning Support, Faith & Spiritual Life, Transportation & Carpool. Each is English, reviews,

@@ -629,8 +629,8 @@ Tell the user which ones look worth running, from what the sweep saw:
 | Wells Fargo Cup card (Sports) | [`/wells-fargo-cup`](../wells-fargo-cup/SKILL.md) | an NC high school in the NCISAA or NCHSAA. Never a K–8 school |
 | Summer Schedule Builder card | [`/summer-schedule-builder`](../summer-schedule-builder/SKILL.md) | you have **seen camp prices** on the school's live pages, for its full summer slate with sessions. If not, say so and leave it for when next summer is posted. The Camp Catalog and Cost Planner come first, in the new school's own plan |
 
-Two sections are **not** on this list, because the new school's own plan builds them: School
-at a Glance and Read Reviews (step 6).
+Three sections are **not** on this list, because the new school's own plan builds them: School
+at a Glance, Read Reviews (step 6) and, when the area is in, Global Exposure (the next table).
 
 Do not run any of these before the school's PR is merged, and do not add them to the new
 school's plan as build steps. They go in the brief as a list, so the plan can hand it back when
@@ -644,7 +644,7 @@ builds, `/implement` follows these instead of improvising:
 |---|---|
 | School at a Glance | [`/school-at-a-glance`](../school-at-a-glance/SKILL.md) |
 | Course Offerings | [`/course-offerings`](../course-offerings/SKILL.md), *Build mode*, B1 to B7: the levels, where each is published, the six checks before "not published", the count rule and the go / no-go per level |
-| Global Exposure, when step 5 kept it | [`/global-exposure`](../global-exposure/SKILL.md), *Build mode*, B1 to B6: its two research passes, its card standard and its go / no-go. Then B7's record, its `sources.md` entry and its wiring list. It reads the school's site itself; there is no PDF to wait for |
+| Global Exposure, when it was scored likely GO, or unclear and the user kept it | [`/global-exposure`](../global-exposure/SKILL.md), *Build mode*, B1 to B6: its two research passes, its card standard and its go / no-go. Then B7's record, its `sources.md` entry and its wiring list. It reads the school's site itself; there is no PDF to wait for |
 | Admissions | [`/admissions-refresh`](../admissions-refresh/SKILL.md), *Build mode*, B1 to B6: its bar, its research and its re-verification |
 | Summer Programs | [`/summer-refresh`](../summer-refresh/SKILL.md), *Build mode*, B2 to B6: its go / no-go, its transcription and which cards the prices allow |
 | The College Pipeline card (Sports) | [`/athlete-commits`](../athlete-commits/SKILL.md), its roster and source order. It needs Chrome. Add the school's website pages and official Instagram accounts to its `signing-sources.md` |
@@ -715,7 +715,9 @@ The brief must carry, explicitly:
      `scripts/check_tuition_rows.mjs`, its nineteen `adm-*` Admissions cells, and the eleven
      `faith-*` cells if it holds Faith. None of it counts toward the floor; no other topic
      gets a cell. **Global Exposure gets none even when the school has the area**, and
-     `npm run check:travelrows` fails if one is added.
+     `npm run check:travelrows` fails if one is added. The Start Here wizard would then say
+     "Not in our travel research yet" about it: put that to the user in the brief
+     (`/global-exposure`, B7).
   3. **No college card, ever**, even if the school publishes a strong college list. The
      rule is settled (§7) and a plan that re-raises it wastes a review cycle.
   4. **Sports ships 2–3 cards**, and `record` needs its own judgment — the `TitleResult`

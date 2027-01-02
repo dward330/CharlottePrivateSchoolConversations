@@ -17,7 +17,7 @@
  * COUNTING RULES (identical to the rows' notes). A `dest` splits on `,` and
  * `&` into pieces; England, Scotland and the United Kingdom fold into ONE
  * country; a DOMESTIC destination (Latin's 2025–26 New Mexico) is not a trip
- * abroad and is excluded from rows 2, 3 and 5. Any piece in neither KNOWN nor
+ * abroad and is excluded from rows 2, 3, 5 and 6. Any piece in neither KNOWN nor
  * DOMESTIC fails — that is the guard that would have caught New Mexico being
  * counted as a country.
  *

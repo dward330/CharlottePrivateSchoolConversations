@@ -2814,10 +2814,10 @@ export const VALUE_METRICS: ValueMetric[] = [
   // build), so a ledger change fails the build until these cells — value, sub
   // and tooltip text — follow. Each trip is cited in
   // source-material/international-travel/<slug>/<School> - International Travel - Source URLs.md.
-  // All five are `compareOnly`: the section's own stat strip is the program's
+  // All six are `compareOnly`: the section's own stat strip is the program's
   // `stats`, never VALUE_METRICS. Counting rules: England, Scotland and the
   // United Kingdom are one country; domestic destinations (Latin's 2025–26 New
-  // Mexico) are excluded from rows 2, 3 and 5. These rows are APPENDED LAST so
+  // Mexico) are excluded from rows 2, 3, 5 and 6. These rows are APPENDED LAST so
   // no overlay `[N]` path shifts; check:travelrows asserts they stay there.
   {
     topic: 'international-travel',
