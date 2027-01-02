@@ -1,11 +1,11 @@
 ---
 name: allseniorsjan27
 title: Every high school's current seniors (Class of 2027) brought up to date after the fall signing period — 24 → 107 public commitments across twelve College Pipeline cards and the "Current seniors committed" Compare row
-status: in-progress
+status: implemented
 phases: 2
 created: 2027-01-02
 branch: feat/allseniors-jan27
-prs: []
+prs: [701]
 ---
 
 # Current seniors, all twelve high schools, after the fall 2026 signing period
