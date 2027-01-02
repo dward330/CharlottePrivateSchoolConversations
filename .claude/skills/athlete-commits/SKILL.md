@@ -13,10 +13,12 @@ description: >
   athletes with the funnel and Compare deltas, saves the verified record to
   source-material, and hands off to /plan. `--seniors-only` checks just the current senior
   class (the card's current-senior rows and the `seniors-committed` Compare row) and skips the
-  three past seasons. Use when the user types /athlete-commits, or asks
-  to "find new college commits for <school>", "cross-reference <school>'s rosters",
+  three past seasons. `--all` runs that same seniors pass, at full depth, for every high
+  school in the app: it saves after each sport, picks up where it stopped, and ends in one plan.
+  Use when the user types /athlete-commits, or asks to "find new college commits for <school>", "cross-reference <school>'s rosters",
   "refresh <school>'s college pipeline", "are there athletes we're missing for <school>",
-  "check this year's seniors at <school>", "have any <school> seniors committed".
+  "check this year's seniors at <school>", "have any <school> seniors committed",
+  "check every school's seniors".
   This skill writes ONLY source-material and the plan (via /plan), never app code.
 ---
 
@@ -41,7 +43,9 @@ with the roster. So a refresh needs **data, not component changes**.
 
 Steps 0–7 describe the **full run**. `/athlete-commits <school> --seniors-only` checks the
 current senior class alone; what it changes in each step is under
-[Seniors-only mode](#seniors-only-mode). The hard constraints bind both modes.
+[Seniors-only mode](#seniors-only-mode). `/athlete-commits --all` runs the seniors-only steps for
+every high school: [All-schools seniors mode](#all-schools-seniors-mode---all). The hard constraints
+bind every mode.
 
 ## Hard constraints
 
@@ -112,7 +116,7 @@ page away. On3's and SwimCloud's domains are **not permitted** in the extension 
 Cloudflare-blocked to curl); their data reaches you only through search snippets, so do not
 spend a turn on either.
 
-**Ask for Chrome in both modes. The full run requires it; `--seniors-only` can go on without
+**Ask for Chrome in every mode. The full run requires it; `--seniors-only` can go on without
 it if the user says so.** Current seniors have no college roster yet, so much of their evidence
 is in commitment trackers and club lists that answer curl. But many of the schools' own sites
 refuse scripted fetches, and those hold the signing-day posts; LaxNumbers needs Chrome too.
@@ -120,8 +124,8 @@ List each source a run without Chrome could not open as **unchecked**, never as 
 
 ## Step 1 — Which school
 
-If the user did not name one, ask. Then read `src/data/schools.json` and `src/data/brands.ts`
-and **stop** on either of these:
+If the user did not name one, ask, unless they typed `--all`, which covers every high school.
+Then read `src/data/schools.json` and `src/data/brands.ts` and **stop** on either of these:
 
 - the slug is not in `schools.json` — "this skill only runs for schools in the web app; run
   `/add-school` first";
@@ -130,8 +134,9 @@ and **stop** on either of these:
 
 **Mode.** `--seniors-only`, before or after the school, runs the steps as
 [Seniors-only mode](#seniors-only-mode) changes them. Asking for it in plain words ("check
-this year's seniors at Cannon") is the same as typing the flag. Anything else is the full run:
-never assume the flag. Say which mode is running before you research.
+this year's seniors at Cannon") is the same as typing the flag. `--all`, or "check every
+school's seniors", runs [All-schools seniors mode](#all-schools-seniors-mode---all). Anything else is
+the full run: never assume a flag. Say which mode is running before you research.
 
 If the school's `src/data/sportsPrograms/<slug>.ts` has **no `pipeline` card**, say so:
 the sweep can still run, but a card the school never had is a **new card** under the UX-design
@@ -382,9 +387,10 @@ path). Two-phase, as every card change with prose is. Say whether the UX gate ap
 `/athlete-commits <school> --seniors-only` refreshes one school's current senior class: the
 last block of rows on its College Pipeline card and its *Current seniors committed* Compare
 cell. It pulls no past season and re-checks no graduate. Run it after each signing wave
-(mid-November, early February, late April). It still covers **one school per run**: the
+(mid-November, early February, late April). It covers **one school per run**: the
 statewide lists name every school at once, so the report may mention another school's hit, but
-only the school asked for is recorded and planned.
+only the school asked for is recorded and planned. For every school, use
+[`--all`](#all-schools-seniors-mode---all).
 
 | Step | With `--seniors-only` |
 |---|---|
@@ -457,6 +463,88 @@ Compare value is looked up by its position in the nine overlays. The plan splice
 `sports` and `metric-values` for every locale (`i18n_splice_work.mjs`, then `i18n:build`), or the
 new row's sport shows in English everywhere. A splice that adds untranslated units means
 the plan is two-phase after all.
+
+## All-schools seniors mode (`--all`)
+
+`/athlete-commits --all` runs *Seniors-only mode* for **every high school in the app**, one school
+after another, and hands over one plan. It is for the weeks after a signing wave. It covers
+current seniors only: `--all` and `--all --seniors-only` are the same run, and no run covers every
+school's past seasons.
+
+**⛔ Every school gets the full single-school pass** (user, 2027-01-01: "--all needs to keep the
+thorough methodology"). A school's result must be the one `/athlete-commits <school>
+--seniors-only` would have given on the same day. That means every varsity sport's current roster,
+every row and lead re-checked, every sport's commitment sources, and the school's own signing
+posts. This is not a light sweep like `/admissions-refresh --all`. **When time or tokens run
+short, cover fewer schools in the sitting, never less of a school.** Do not skip a school or a
+sport because the statewide lists had no hit for it, or because its last run found nothing.
+
+**Which schools.** Every slug in `schools.json` whose entry in `brands.ts` does not say
+`hasHighSchool: false`, in `schools.json` order. Work the list out on each run, and never type a
+count. `--all` with a school named contradicts itself: ask which one the user meant.
+
+**Before the first school:**
+
+1. **Chrome** (Step 0). If it drops out partway, stop and ask the user to reconnect it. An earlier
+   "go on without it" covers only the school it was said for.
+2. **The window check and the class guard**, once for the whole run. In June, or when the code's
+   class is later, stop here. When the code's class is earlier, tell the user the run can save
+   records only, and ask before spending the time.
+3. **Open plans.** Read `.claude/plans/INDEX.md` for an unimplemented plan that changes any
+   school's current-senior rows (`<slug>seniors`, `<slug>commits`, an earlier `allseniors…`). Name
+   it and ask, or two plans will edit the same rows.
+4. **The progress file**, `reports/athlete-commits/all-seniors/PROGRESS.md` (gitignored). If one
+   is there for the same class, this run **continues** it. If a signing wave has opened since it
+   started, or it is over 14 days old, ask whether to continue or start again, because the schools
+   already done may be out of date.
+
+**The statewide lists are read once, in full, and used for every school.** They are the same pages
+whichever school is being checked, so this loses nothing. Save each page's text in
+`reports/athlete-commits/all-seniors/statewide/` with its URL and read date, then search it for
+each school by every name that school goes by ("Charlotte Latin", "Latin", "CLS"). A list read
+more than 3 days ago is read again before the next school. Everything that is about one school is
+read for that school, in its turn: rosters, LaxNumbers' and PrepVolleyball's school pages, name
+searches, and its signing posts.
+
+**Then, one school at a time, finish Steps 1 to 6 before opening the next:**
+
+1. Re-read *Seniors-only mode* and *The current-senior pass* in this file. By the sixth school the
+   start of the conversation has been summarized, and a method worked from memory gets thinner.
+2. Run the pass.
+3. Fill in the school's **coverage table** in the progress file: one row per varsity sport on its
+   Sports Offered card, with the roster read (its URL, or unchecked and why), the number of
+   seniors, the commitment sources tried, and the result. Write each commitment or lead found
+   there with its URLs as you find it, so a run cut off mid-school does not lose it. Add a line for
+   the signing posts and one for the rows and leads re-checked. Every other student is a count,
+   never a name.
+4. Write the school's class file (Step 6), a zero included.
+5. Mark the school **done**, with its `seniors-committed` before → after, and print its short report.
+
+**A school is done only when every sport has a row and every row has its sources.** A source that
+would not open is tried again at the end of the run. If it still will not open, the school is
+**done, with unchecked sources**, each one named in the final report.
+
+**Stopping and picking up again.** A whole run can use more than one 5-hour limit, and that is
+expected. Write the progress file after every sport, not only after every school, so a run cut off
+by the limit loses one sport at most. Typing `/athlete-commits --all` again continues from the
+first sport without a row. Before continuing, check that each done school's class file still
+holds this run's dated entry: the files are uncommitted, and the working tree is shared. A fresh
+window costs less than a long one, because the long one re-reads its whole conversation at every
+step. So when a run stops at a limit, tell the user to continue it in a new window.
+
+**The report.** One table, a row per school: `seniors-committed` before → after, new, changed,
+removed, leads, and unchecked. Then Step 5's detail for each school where something moved. Say how
+many of the schools are done. **Never report an unfinished run as finished**, and never list a
+school not yet reached as "no change".
+
+**One plan for all of it.** When every school is done, invoke `/plan` once, as
+`allseniors<mon><yy>` (`allseniorsfeb27`), with a section per school that carries the whole
+*Seniors-only mode* brief. One plan means one ingest, one splice and rebuild of `sports` and
+`metric-values` per locale, and one review. A school where nothing moved contributes its record
+only. The plan is two-phase if any school's part is. If the user wants the finished schools shipped
+before the rest, hand those over, mark them **handed off** in the progress file, and use a
+different plan name for the others. Delete `reports/athlete-commits/all-seniors/` once the plan
+covering the last school is written: everything that lasts is in the class files.
 
 ## Wording for row notes and cell tips
 
