@@ -95,7 +95,7 @@ export const charlotteLatin: SportsProgram = {
   cup: {
     pointSources: [
       { sport: 'golf', gender: 'boys', season: 'spring', titleYears: [2023, 2024, 2025, 2026], runnerUpYears: [2022] },
-      { sport: 'wrestling', gender: 'boys', season: 'winter', titleYears: [2021, 2023, 2024, 2026], runnerUpYears: [2025] },
+      { sport: 'wrestling', gender: 'boys', season: 'winter', titleYears: [2021, 2023, 2024, 2026], runnerUpYears: [2022, 2025] },
       { sport: 'lacrosse', gender: 'girls', season: 'spring', titleYears: [2021, 2022, 2023, 2024], runnerUpYears: [2026] },
       { sport: 'swimming', gender: 'boys', season: 'winter', titleYears: [2021, 2022, 2023, 2024], runnerUpYears: [2025] },
       { sport: 'soccer', gender: 'girls', season: 'spring', titleYears: [2023], runnerUpYears: [2021, 2022, 2024, 2025] },
@@ -114,6 +114,7 @@ export const charlotteLatin: SportsProgram = {
       { label: 'NCISAA Wells Fargo Cup scoring and history', url: `${CUP_BASE}history/` },
       { label: 'NCISAA sport list', url: 'https://www.ncisaa.org/sports/' },
       { label: 'NCISAA playoff results archive', url: 'https://archives.ncisaa.org/' },
+      { label: 'NCISAA — 2022 wrestling team results', url: 'https://archives.ncisaa.org/index.php?sport=14&years=2021-2022' },
       { label: 'Charlotte Latin team championships', url: 'https://clshawks.com/sports/2026/3/31/cls-team-championships.aspx' },
       { label: 'High School OT — 2026 boys golf title', url: 'https://www.highschoolot.com/story/the-2026-ncisaa-4a-boys-golf-championships-scores-and-top-ten-results/22357812/' },
     ],

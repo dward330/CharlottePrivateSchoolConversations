@@ -1775,7 +1775,7 @@ https://www.highschoolot.com/story/the-2025-26-ncisaa-team-state-champions-in-ev
 | Football | STATE 12–1 | RUNNER-UP 9–3 | STATE 13–0 | 4 titles in 5 years; first undefeated season |
 | Girls Soccer | STATE 24–1–1 | STATE (record UNCONFIRMED) | STATE 18–4–1 | Three-peat — strongest program |
 | Girls Lacrosse | — | STATE 20–1 | STATE 13–8 | First-ever title in '25, then repeated |
-| Girls Swimming | — | — | STATE (meet-scored, 420 pts) | Won by 88 over Country Day |
+| Girls Swimming | — | — | STATE (meet-scored, 420 pts) | 420–328 over Country Day (92; the article's text says 88) |
 | Boys Basketball | RUNNER-UP 25–9 | SEMIFINAL 24–7 | RUNNER-UP 23–7 | Elite but title-less in window |
 | Girls Basketball | UNCONFIRMED | UNCONFIRMED | RUNNER-UP | Lost '26 final to Cannon (Cannon's 3rd straight) |
 
@@ -2616,9 +2616,14 @@ The point-source list was six sports long because it was first taken from the Wi
 
 The claim above that the girls soccer titles are "2024-2026, not 2022-2024" was about the Gemini report's three-year run. The NCISAA brackets also show titles in 2021 and 2022, with a lost final in 2023.
 
-**Two reports disagree on one golf score, not on the finish.** HighSchoolOT's 2024 girls golf story says Durham Academy won by four strokes and prints 461 to Providence Day's 474. Both put Providence Day second, which is all the card uses, so no margin is printed.
+**HighSchoolOT's 2024 girls golf story disagrees with itself on the margin, not on the finish.** Its text says Durham Academy won by four strokes, and its table prints 461 to Providence Day's 474. Both put Providence Day second, which is all the card uses, so no margin is printed. Its 2026 girls swimming story does the same: the text says "88 points clear" above a table reading 420 to 328, which is 92. The Winning Record card used to print the 88 and now prints only the two scores.
 
-**Reach limits.** `ncisaa.shotstat.com`, which hosts the NCISAA's golf scoreboards, does not resolve from this environment. Girls golf 2021 and 2022 and boys golf 2022–2025 team places were not read (Providence Day was 10th in boys golf in 2026 and outside the top eight in girls golf in 2020; the 2023 girls report names North Raleigh Christian as second). A further girls golf runner-up year, or a boys golf entry, cannot be ruled out. Boys swimming 2026 was not read either; one runner-up season would not list it. No runner-up's season record is typed: a bracket prints the record going into the final.
+**What was not read, and why it cannot change the list.** `ncisaa.shotstat.com`, which hosts the NCISAA's golf scoreboards, does not resolve from this environment, so girls golf places for 2021–2023 and boys golf places for 2022–2025 were not read. The published Cup points settle them. A runner-up scores 45, and the finishes confirmed above leave less than that:
+
+- Girls golf: at most 22.5 points in fall 2021, 42.5 in fall 2022 and 25 in fall 2023. So 2024 and 2025 are its only runner-up years. Providence Day was outside the top eight in 2020.
+- Boys golf: at most 30 in spring 2022, and none in 2023 or 2024. Providence Day was not on the 4A list in 2021 and was 10th in 2026. At most one runner-up season (2025) is possible, and one does not list a sport.
+
+Boys swimming 2026 was not read either, and one runner-up season would not list it. No runner-up's season record is typed: a bracket prints the record going into the final.
 
 Sources read, beyond those listed below:
 
@@ -2640,7 +2645,6 @@ Sources read, beyond those listed below:
 - 2026 wrestling: https://www.highschoolot.com/story/ncisaa-2026-wrestling-championship-coverage-results-placers/22322289/
 - 2025 swimming: https://admin.ncisaa.org/uploads/SWIMMING/2025/division%201%20scores.pdf
 - 2024 girls golf: https://www.highschoolot.com/story/sophomore-jenna-kim-3-peats-ncisaa-di-girls-golf-title-as-does-durham-academy/21683327/
-- 2023 girls golf: https://journalnow.com/ncisaa-2023-girls-golf-state-championship-results/article_562c9b9a-7375-11ee-a279-3331eb87dfa3.html
 - 2025 girls golf: https://admin.ncisaa.org/uploads/25-26%20Championship%20Logos/NCISAA%20Division%20I%20Girls%20Golf%20Team%20Results.pdf
 
 Sources:
@@ -3034,7 +3038,6 @@ Sources:
 - https://guhoyas.com/sports/mens-swimming-and-diving/roster
 - https://highschoolfootballamerica.com/no-43-rabun-gap-nacoochee-beats-no-56-providence-day-for-ncisaa-division-i-title/
 - https://hubison.com/sports/mens-basketball/roster
-- https://journalnow.com/ncisaa-2023-girls-golf-state-championship-results/article_562c9b9a-7375-11ee-a279-3331eb87dfa3.html
 - https://judolphins.com/sports/mens-lacrosse/roster
 - https://lewisbrisbois.com/blog/category/sports-law/the-nil-stalemate-issues-in-north-carolina-between-nil-rights
 - https://mgoblue.com/sports/football/roster

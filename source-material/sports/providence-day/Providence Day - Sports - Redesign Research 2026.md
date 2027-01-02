@@ -88,7 +88,7 @@ https://www.highschoolot.com/story/the-2025-26-ncisaa-team-state-champions-in-ev
 | Football | STATE 12–1 | RUNNER-UP 9–3 | STATE 13–0 | 4 titles in 5 years; first undefeated season |
 | Girls Soccer | STATE 24–1–1 | STATE (record UNCONFIRMED) | STATE 18–4–1 | Three-peat — strongest program |
 | Girls Lacrosse | — | STATE 20–1 | STATE 13–8 | First-ever title in '25, then repeated |
-| Girls Swimming | — | — | STATE (meet-scored, 420 pts) | Won by 88 over Country Day |
+| Girls Swimming | — | — | STATE (meet-scored, 420 pts) | 420–328 over Country Day (92; the article's text says 88) |
 | Boys Basketball | RUNNER-UP 25–9 | SEMIFINAL 24–7 | RUNNER-UP 23–7 | Elite but title-less in window |
 | Girls Basketball | UNCONFIRMED | UNCONFIRMED | RUNNER-UP | Lost '26 final to Cannon (Cannon's 3rd straight) |
 

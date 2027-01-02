@@ -265,3 +265,11 @@ None.
 - #2 (should-fix, outside scope, picked): the sentence did not say which years it covers. Fixed: both keys now end "from {{first}} to {{last}}", filled from `CUP_SEASONS` as the tile label is.
 - #3 (minor, picked): R17 accepted one gender's entry for a "(B & G)" row whose cell is `STATE x2`. Fixed: both are needed. Negative test: with Davidson Day's girls cross country entry removed, R17 named it and exited 1; the file was restored byte for byte.
 - #4 (minor, picked): the 16% figure named the profile without a link. Fixed: the section's source line links it.
+
+**Pass 2** (commit `4557be4c`): 3 found, 3 confirmed, 0 rejected, 3 fixed, 0 declined. Two more were seen while checking (S1, S2) and put to the user in the same question; both fixed.
+
+- S1 (must-fix, outside scope, picked): Providence Day's page said the 2026 girls swimming title was won "by 88" beside 420 to 328, which is 92. The source story makes the same slip. Fixed in the row note and the season detail: the scores stay and the margin goes.
+- R1 (should-fix, outside scope, picked): Charlotte Latin tied for second in wrestling in 2022 and its Cup list left the year out. Fixed, list and record.
+- S2 (should-fix, outside scope, picked): Country Day was second in girls cross country in 2022 and its Cup list left the year out. Fixed, list and record.
+- R3 (minor, record only, picked): the golf caveat was looser than the evidence. Fixed: the Cup points show no girls golf year and no boys golf entry is missing. The line resting on the 2023 girls golf story is gone, because that story's body is scrambled for non-subscribers and should not have been read around.
+- R2 (minor, record only, picked): "two reports disagree" was one story disagreeing with itself. Reworded.

@@ -191,7 +191,9 @@ export const providenceDay: SportsProgram = {
           { result: 'RUNNER-UP', record: 'meet-scored' },
           { result: 'STATE', record: 'meet-scored' },
         ],
-        note: 'Won the 2026 D1 meet by 88 points on depth',
+        // 420–328 is 92. HighSchoolOT's text says "88 points clear" above its own 420 and 328,
+        // so no margin is printed (plan consistency11, review pass 2).
+        note: 'Won the 2026 D1 meet on depth',
       },
       {
         program: 'Boys Basketball',
@@ -303,7 +305,7 @@ export const providenceDay: SportsProgram = {
       },
       {
         program: 'Girls Swimming',
-        text: '2026 NCISAA D1 meet: 420 points to Charlotte Country Day’s 328 — PD won just 2 of 11 events but took the meet by 88 on depth, ending Country Day’s two-year run.',
+        text: '2026 NCISAA D1 meet: 420 points to Charlotte Country Day’s 328 — PD won just 2 of 11 events but took the meet on depth, ending Country Day’s two-year run.',
       },
     ],
     sources: [
