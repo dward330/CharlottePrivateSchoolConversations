@@ -8,7 +8,7 @@
  * typed prose headline and the Compare commit rows against these same numbers.
  *
  * THE WINDOW. The funnel and the bars cover the Classes of 2024–2026. Class of
- * 2027 rows are current seniors' commitments (mostly verbal), listed on the
+ * 2027 rows are current seniors' commitments (verbal or signed), listed on the
  * roster and counted by the Compare `seniors-committed` row, never here.
  *
  * Plain functions with type-only imports, so the build-time checker can run

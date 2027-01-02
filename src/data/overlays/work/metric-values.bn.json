@@ -397,7 +397,8 @@
         "providence-day:[2].values.charlotte-catholic",
         "providence-day:[2].values.providence-day",
         "providence-day:[38].values.charlotte-country-day",
-        "providence-day:[42].values.charlotte-christian"
+        "providence-day:[42].values.charlotte-christian",
+        "providence-day:[45].values.charlotte-christian"
       ],
       "t": "11"
     },
@@ -411,6 +412,7 @@
         "providence-day:[2].values.davidson-day",
         "providence-day:[38].values.providence-day",
         "providence-day:[42].values.charlotte-country-day",
+        "providence-day:[45].values.charlotte-latin",
         "providence-day:[66].values.hickory-grove-christian"
       ],
       "t": "9"
@@ -5412,6 +5414,8 @@
       "at": [
         "providence-day:[32].values.carmel-christian",
         "providence-day:[44].values.gaston-day",
+        "providence-day:[45].values.carmel-christian",
+        "providence-day:[45].values.hickory-grove-christian",
         "providence-day:[46].values.davidson-day",
         "providence-day:[50].values.davidson-day",
         "providence-day:[51].values.cannon",
@@ -6468,7 +6472,6 @@
         "providence-day:[38].values.hickory-grove-christian",
         "providence-day:[38].values.trinity-episcopal",
         "providence-day:[43].values.carmel-christian",
-        "providence-day:[45].values.cannon",
         "providence-day:[51].values.charlotte-country-day",
         "providence-day:[66].values.southlake-christian",
         "providence-day:[67].values.charlotte-catholic",
@@ -6485,6 +6488,8 @@
         "providence-day:[39].values.charlotte-catholic",
         "providence-day:[42].values.cannon",
         "providence-day:[43].values.hickory-grove-christian",
+        "providence-day:[45].values.charlotte-country-day",
+        "providence-day:[45].values.covenant-day",
         "providence-day:[46].values.providence-day",
         "providence-day:[48].values.providence-day",
         "providence-day:[50].values.cannon",
@@ -7158,9 +7163,6 @@
         "providence-day:[42].values.covenant-day",
         "providence-day:[42].values.carmel-christian",
         "providence-day:[42].values.gaston-day",
-        "providence-day:[45].values.charlotte-christian",
-        "providence-day:[45].values.charlotte-latin",
-        "providence-day:[45].values.gaston-day",
         "providence-day:[53].values.charlotte-catholic",
         "providence-day:[53].values.charlotte-country-day",
         "providence-day:[53].values.davidson-day",
@@ -7175,7 +7177,7 @@
       "at": [
         "providence-day:[42].values.davidson-day",
         "providence-day:[44].values.southlake-christian",
-        "providence-day:[45].values.charlotte-catholic",
+        "providence-day:[45].values.southlake-christian",
         "providence-day:[48].values.charlotte-country-day",
         "providence-day:[53].values.providence-day",
         "providence-day:[67].values.cannon"
@@ -7188,12 +7190,6 @@
       "at": [
         "providence-day:[42].values.hickory-grove-christian",
         "providence-day:[42].values.southlake-christian",
-        "providence-day:[45].values.charlotte-country-day",
-        "providence-day:[45].values.covenant-day",
-        "providence-day:[45].values.davidson-day",
-        "providence-day:[45].values.carmel-christian",
-        "providence-day:[45].values.hickory-grove-christian",
-        "providence-day:[45].values.southlake-christian",
         "providence-day:[48].values.cannon",
         "providence-day:[48].values.charlotte-christian",
         "providence-day:[48].values.davidson-day",
@@ -7225,13 +7221,13 @@
       "t": "2024-2026 ব্যাচগুলো জুড়ে পনেরোটি Power Four কমিট, যেগুলোর নাম স্কুলের signing প্রতিবেদন, সংবাদপত্রের signing তালিকা ও কলেজগুলোর নিজেদের রোস্টারে আছে। CCHS কোনো সম্মিলিত signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে।"
     },
     {
-      "text": "Cannon publishes no signing list, so the real count may be higher. Several of Cannon’s best-known athletes committed outside the Classes of 2024–2026 and are not counted here.",
-      "of": "9f550130",
+      "text": "Cannon publishes no full signing list, so the real count may be higher. Several of Cannon’s best-known athletes committed outside the Classes of 2024–2026 and are not counted here.",
+      "of": "4f97f6fd",
       "at": [
         "providence-day:[42].quals.cannon.text",
         "providence-day:[43].quals.cannon.text"
       ],
-      "t": "Cannon কোনো signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে। Cannon-এর বেশ কয়েকজন সুপরিচিত অ্যাথলেট 2024–2026 ব্যাচগুলোর বাইরে কমিট করেছে এবং তাই এখানে গোনা হয়নি।"
+      "t": "Cannon সম্পূর্ণ signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে। Cannon-এর বেশ কয়েকজন সুপরিচিত অ্যাথলেট 2024–2026 ব্যাচগুলোর বাইরে কমিট করেছে এবং তাই এখানে গোনা হয়নি।"
     },
     {
       "text": "The school’s public commitment list runs through 2025, so its Class of 2026 comes from college rosters and the school’s own announcements. The eleven include two Notre Dame football signees. The real count may be higher.",
@@ -7268,12 +7264,12 @@
       "t": "Davidson Day 2024 ব্যাচের জন্য কোনো signing তালিকা প্রকাশ করেনি, তাই সেটি কলেজের রোস্টার থেকে নেওয়া হয়েছে। 2025 ব্যাচের তথ্য স্কুলের সাতজন ক্রীড়াবিদের signing তালিকা ও কলেজের রোস্টার থেকে, এবং 2026 ব্যাচের তথ্য স্কুলের সারসংক্ষেপ থেকে। প্রকৃত সংখ্যা আরও বেশি হতে পারে।"
     },
     {
-      "text": "Anne Bradley Bing (’25) signed with South Carolina volleyball, an SEC program. Gaston Day publishes no signing list, so the real count may be higher.",
-      "of": "5e752041",
+      "text": "Anne Bradley Bing (’25) signed with South Carolina volleyball, an SEC program. Gaston Day publishes no full signing list, so the real count may be higher.",
+      "of": "326efdd8",
       "at": [
         "providence-day:[42].quals.gaston-day.text"
       ],
-      "t": "Anne Bradley Bing (’25) SEC-এর একটি প্রোগ্রাম South Carolina volleyball-এর সঙ্গে সই করেছেন। Gaston Day কোনো signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে।"
+      "t": "Anne Bradley Bing (’25) SEC-এর একটি প্রোগ্রাম South Carolina volleyball-এর সঙ্গে সই করেছেন। Gaston Day সম্পূর্ণ signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে।"
     },
     {
       "text": "Division I commits",
@@ -7321,7 +7317,6 @@
       "of": "1beb2a44",
       "at": [
         "providence-day:[43].values.covenant-day",
-        "providence-day:[45].values.providence-day",
         "providence-day:[46].values.charlotte-country-day",
         "providence-day:[50].values.charlotte-latin"
       ],
@@ -7333,6 +7328,8 @@
       "at": [
         "providence-day:[43].values.gaston-day",
         "providence-day:[43].values.southlake-christian",
+        "providence-day:[45].values.gaston-day",
+        "providence-day:[45].values.davidson-day",
         "providence-day:[51].values.davidson-day",
         "providence-day:[67].values.davidson-day"
       ],
@@ -7371,20 +7368,20 @@
       "t": "তিনজন baseball-এর ও একজন football-এর। Class of 2024 থেকে গেছেন Conner Barozzino (Appalachian State) ও Jahzir Dukes (North Carolina Central, football)। Class of 2025 থেকে গেছেন Davis Cabbage (UNC Wilmington) ও Ben Green (UNC Asheville)। চারজনই mid-major Division I-এ। স্কুল সর্ব-খেলার কোনো signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে।"
     },
     {
-      "text": "Both volleyball: Megan Brown (’24) at Wofford and Anne Bradley Bing (’25) at South Carolina. Gaston Day publishes no signing list, so the real count may be higher.",
-      "of": "939d24b6",
+      "text": "Both volleyball: Megan Brown (’24) at Wofford and Anne Bradley Bing (’25) at South Carolina. Gaston Day publishes no full signing list, so the real count may be higher.",
+      "of": "6481b22d",
       "at": [
         "providence-day:[43].quals.gaston-day.text"
       ],
-      "t": "দুজনই volleyball-এর: Wofford-এ Megan Brown (’24) এবং South Carolina-য় Anne Bradley Bing (’25)। Gaston Day কোনো signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে।"
+      "t": "দুজনই volleyball-এর: Wofford-এ Megan Brown (’24) এবং South Carolina-য় Anne Bradley Bing (’25)। Gaston Day সম্পূর্ণ signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে।"
     },
     {
-      "text": "One in baseball and one in boys lacrosse. Nick Coggins (’24) went to UNC Wilmington, and Alex Ordoqui (’25) to VMI. SouthLake publishes no signing list, so the real count may be higher.",
-      "of": "8c54c873",
+      "text": "One in baseball and one in boys lacrosse. Nick Coggins (’24) went to UNC Wilmington, and Alex Ordoqui (’25) to VMI. SouthLake publishes no full signing list, so the real count may be higher.",
+      "of": "8b4055ba",
       "at": [
         "providence-day:[43].quals.southlake-christian.text"
       ],
-      "t": "একজন বেসবলে ও একজন ছেলেদের ল্যাক্রোসে। Nick Coggins (’24) গেছেন UNC Wilmington-এ, আর Alex Ordoqui (’25) VMI-তে। SouthLake কোনো signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে।"
+      "t": "একজন বেসবলে ও একজন ছেলেদের ল্যাক্রোসে। Nick Coggins (’24) গেছেন UNC Wilmington-এ, আর Alex Ordoqui (’25) VMI-তে। SouthLake সম্পূর্ণ signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে।"
     },
     {
       "text": "College commits (all levels)",
@@ -7431,7 +7428,8 @@
       "text": "20",
       "of": "8df2997f",
       "at": [
-        "providence-day:[44].values.carmel-christian"
+        "providence-day:[44].values.carmel-christian",
+        "providence-day:[45].values.providence-day"
       ],
       "t": "20"
     },
@@ -7454,16 +7452,32 @@
       "t": "বর্তমান সিনিয়র ব্যাচের কমিট"
     },
     {
-      "text": "Class of 2027 athletes with a public college-athletics commitment at any level, verbal until signed. They join the rows above when the class graduates. Not every school publishes a full signing list, so the real count may be higher.",
-      "of": "e975efd9",
+      "text": "Class of 2027 athletes with a public college-athletics commitment at any level, verbal or signed. They join the rows above when the class graduates. Not every school publishes a full signing list, so the real count may be higher.",
+      "of": "1e12d078",
       "at": [
         "providence-day:[45].note"
       ],
-      "t": "যেকোনো স্তরে কলেজ খেলাধুলায় প্রকাশ্য কমিট করা 2027 ব্যাচের ক্রীড়াবিদ, সই না করা পর্যন্ত মৌখিক। ব্যাচটি স্নাতক হলে তাঁরা উপরের সারিগুলোতে যুক্ত হন। সব স্কুল পূর্ণ signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে।"
+      "t": "যেকোনো স্তরে কলেজ খেলাধুলায় প্রকাশ্য কমিট করা 2027 ব্যাচের ক্রীড়াবিদ, মৌখিক বা সই করা। ব্যাচটি স্নাতক হলে তাঁরা উপরের সারিগুলোতে যুক্ত হন। সব স্কুল পূর্ণ signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে।"
     },
     {
-      "text": "Public commitments by the current senior class, counted at any level and verbal until signed. The count grows through the spring signing period, and not every school publishes a full signing list, so the real count may be higher. Names are on the school’s College Pipeline card.",
-      "of": "122355ef",
+      "text": "14",
+      "of": "17eb23f8",
+      "at": [
+        "providence-day:[45].values.cannon"
+      ],
+      "t": "14"
+    },
+    {
+      "text": "30",
+      "of": "87f05176",
+      "at": [
+        "providence-day:[45].values.charlotte-catholic"
+      ],
+      "t": "30"
+    },
+    {
+      "text": "Public commitments by the current senior class, counted at any level, verbal or signed. The count grows through the spring signing period, and not every school publishes a full signing list, so the real count may be higher. Names are on the school’s College Pipeline card.",
+      "of": "c51d3c0d",
       "at": [
         "providence-day:[45].quals.cannon.text",
         "providence-day:[45].quals.providence-day.text",
@@ -7478,7 +7492,7 @@
         "providence-day:[45].quals.hickory-grove-christian.text",
         "providence-day:[45].quals.southlake-christian.text"
       ],
-      "t": "বর্তমান সিনিয়র ব্যাচের প্রকাশ্য কমিট, যেকোনো স্তরে গোনা এবং সই না করা পর্যন্ত মৌখিক। বসন্তের সাইনিং পর্বে সংখ্যাটি বাড়তে থাকে, আর সব স্কুল পূর্ণ signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে। নামগুলো স্কুলের \"কলেজে যাওয়ার পথ\" কার্ডে আছে।"
+      "t": "বর্তমান সিনিয়র ব্যাচের প্রকাশ্য কমিট, যেকোনো স্তরে গোনা, মৌখিক বা সই করা। বসন্তের সাইনিং পর্বে সংখ্যাটি বাড়তে থাকে, আর সব স্কুল পূর্ণ signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে। নামগুলো স্কুলের \"কলেজে যাওয়ার পথ\" কার্ডে আছে।"
     },
     {
       "text": "Trips abroad, 2026–27",

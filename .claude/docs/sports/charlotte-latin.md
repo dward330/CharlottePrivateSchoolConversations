@@ -1,5 +1,5 @@
 # Charlotte Latin School — Sports
-> Distilled from 20 source document(s) in `source-material/sports/charlotte-latin/`. Auto-extracted full text, lightly cleaned. Rebuilt 2027-01-01.
+> Distilled from 20 source document(s) in `source-material/sports/charlotte-latin/`. Auto-extracted full text, lightly cleaned. Rebuilt 2027-01-02.
 **Documents:** 247Sports Recruiting Rankings, Awards and Honors, Championships, Coaches, Pedigree and Continuity, College Commitments 2024-2026, College Commitments Class of 2027, D1 Matriculation, Facilities and Infrastructure, NIL Landscape, National Football Profile, Power 4 Offers, Professional Athletes, Redesign Research 2026, Sports Medicine and Performance, Sports Offered, Top 100 Recruiting Rankings, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Points 2026-27 Season, Wells Fargo Cup Standings 2020-2026, Win-Loss Records
 
 
@@ -525,8 +525,8 @@ Verbal commitments are listed, never counted in the window rows. See
 > of the `seniors-committed` Compare row and is promoted into the 2024–26 window file when the
 > window rolls after graduation (from 1 June 2027). **Never delete it.**
 >
-> **Status: 1 confirmed.** Latin posts a named signing-day article on clshawks.com each
-> November and February (the Class of 2026 reached 25); the fall 2026 post is not up yet.
+> **Status (2027-01-02): 9 confirmed, 7 of them signed, 1 lead.** Re-run after the February and late April signing
+> waves. The value was 1 before this sweep.
 >
 > Verbal commitments are listed, never counted in `p4-commits-2426` / `d1-commits-2426`.
 > **Two-source rule:** a row needs the college's or school's own announcement, or two
@@ -543,26 +543,45 @@ girls basketball previews, RealGM (Chrome) where a team page was reachable, and 
 own athletics news pages. School-published signing-day posts for the Class of 2027 are not
 yet up anywhere: the early signing period opens 2026-11-11. Re-run after it.
 
-## Confirmed — 1
-| Athlete | Sport | College | Conf. | Level | Confirmed by |
-|---|---|---|---|---|---|
-| Thomas Greathouse | Swimming | George Washington | Atlantic 10 | D1 | SwimSwam "NC High School State Champion Thomas Greathouse Verbals To George Washington For Fall 2027"; Charlotte Observer swimming preview 2026-11-03 ("George Washington commit"). https://swimswam.com/north-carolina-hs-state-champion-thomas-greathouse-verbals-to-george-washington-for-fall-2027/ · https://sports.yahoo.com/articles/best-high-school-swimmers-charlotte-100000360.html |
+## Sweep record (2027-01-02, `/athlete-commits --all`)
+Read: clshawks.com; the athletics Instagram account and its 18 team accounts back to 2026-08-01 (softball and boys tennis have no post since then; the "Lax Commits" highlight holds graduates only); and MaxPreps 2026-27 rosters (seniors: football 13, volleyball 6, boys soccer 6, girls tennis 4, field hockey 9, boys basketball 7, girls basketball 2).
+Statewide lists: HighSchoolOT's trackers (no Class of 2027 entry), NC Football News, 247Sports football and basketball, LaxNumbers, Team 91 Charlotte, Prep Baseball Report, PrepVolleyball, TopDrawerSoccer, Charlotte Soccer Academy, TennisRecruiting, Junior Golf Scoreboard, MileSplit, MAX Field Hockey, and the Charlotte Observer's swimming preview (2026-11-03), signing list (2026-11-11) and eight All-Observer fall teams (December 2026). Also read in full on 2027-01-02: the Observer's football signing list (2026-12-02, https://sports.yahoo.com/college-football/articles/where-charlotte-area-football-players-100000248.html), Perfect Game's North Carolina commitments for 2027 (https://www.perfectgame.org/College/CollegeCommitments.aspx), LaxNumbers' whole 2027 lists, men and women (https://www.laxnumbers.com/recruits.php), Charlotte Style's commitments page and the Track & XC Portal commitment list (https://trackxcportal.com/commitments). The school's own rosters print class years for every team, and all 876 athlete bios on clshawks.com were read for the words commit and signed. MileSplit's team roster (https://nc.milesplit.com/teams/7274/roster) gives the class year for track and cross country (38 in the Class of 2027). The other seniors were searched by name in groups, which is weaker than the bio check.
+Every name below was checked as a senior: a junior on the 2025-26 roster, a senior on the 2026-27 roster, or named
+in the school's own senior signing post. Posts from before 2026-08-01 were not used.
+**None found:** basketball, volleyball, soccer, lacrosse (beyond the lead), tennis, softball, cross country, track, wrestling, cheer and dance.
+**Unchecked:** spring 2027 rosters are not up, so spring teams were checked from the 2025-26 ones. The boys golf account is gone.
 
-David Sammons (Cal) is a junior (Class of 2028) and is not counted. TopDrawerSoccer lists one
-2027 girls soccer player with no commitment.
+## Confirmed — 9 public commitments
+| Athlete | Sport | College | Conf. | Level | Status | Confirmed by |
+|---|---|---|---|---|---|---|
+| Maria Champion | Swimming | Texas A&M | SEC | P4 | Signed 2026-11-11 | School post [1]; school Instagram [2]; swimming account [3] |
+| Cooper Holland | Baseball | NC State | ACC | P4 | Signed 2026-11-11 | School post [1]; school Instagram [2] |
+| Graham Wagner | Golf | Virginia Tech | ACC | P4 | Signed 2026-11-11 | School post [1]; school Instagram [2] |
+| DJ Douglas | Football | Army | American | D1 | Committed, autumn 2026 | School bio, senior season ("Army commit") [7]; Observer football signing list, 2026-12-02 [8]. 247Sports' Army list does not have him |
+| Peyton Booker | Baseball | Queens | ASUN | D1 | Signed 2026-11-11 | School post [1]; school Instagram [2] |
+| Tyler Dugan | Swimming | Colgate | Patriot | D1 | Signed 2026-11-11 | School post [1]; school Instagram [2]; swimming account [3] |
+| Thomas Greathouse | Swimming | George Washington | Atlantic 10 | D1 | Signed 2026-11-11 | School post [1]; school Instagram [2]; SwimSwam [4] |
+| Margaret Piasecki | Field Hockey | Georgetown | Big East | D1 | Signed 2026-11-11 | School post [1]; school Instagram [2]; MAX Field Hockey [5]; All-Observer [6] |
+| Troy Logan | Football | Denison | NCAC | D3 | Committed, autumn 2026 | School bio, senior season ("Denison University commit") [9] |
 
-## Leads — not counted (updated 2026-11-08, `/athlete-commits` graduate refresh)
-| Athlete | Sport | College | Level | Evidence | Why not a row |
-|---|---|---|---|---|---|
-| Adelaide Rhodes | Girls Lacrosse | Claremont-Mudd-Scripps | D3 | LaxNumbers girls recruits, Class 2027 (https://laxnumbers.com/team_info.php?y=2027&t=22580&s=2); on Latin's MaxPreps girls lacrosse rosters 2024-25 and 2025-26 as "Addie Rhodes" | One reader-submitted source only. Re-check against Latin's November 2026 and spring 2027 signing posts. |
+### Sources
+1. Charlotte Latin, "Seven Hawks Celebrated with Signing Day", 2026-11-12: https://clshawks.com/news/2026/11/12/baseball-seven-hawks-celebrated-with-signing-day.aspx
+2. Charlotte Latin Athletics, Instagram, 2026-11-12: https://www.instagram.com/p/DfqaPPZEVNd/ · school account: https://www.instagram.com/p/Dfsl_LqEVrb/
+3. Charlotte Latin swimming, Instagram: https://www.instagram.com/p/Dfp0u3Jv_kX/
+4. https://swimswam.com/north-carolina-hs-state-champion-thomas-greathouse-verbals-to-george-washington-for-fall-2027/
+5. MAX Field Hockey: https://maxfh.longstreth.com/college-commitments/?view=grid&class=2027&state=NC
+6. Charlotte Observer, All-Observer field hockey team: https://sports.yahoo.com/high-school-sports/articles/top-field-hockey-players-region-100000863.html
+7. Charlotte Latin, athlete bio: https://clshawks.com/sports/football/roster/dj-douglas/6487
+8. Charlotte Observer, football signing list, 2026-12-02: https://sports.yahoo.com/college-football/articles/where-charlotte-area-football-players-100000248.html
+9. Charlotte Latin, athlete bio: https://clshawks.com/sports/football/roster/troy-logan/6495
 
-Also swept on 2026-11-08: RealGM (no 2027 grads with a college listed), LaxNumbers boys 2027
-(no recruits) and the 20 HighSchoolOT tracker pages (no Class of 2027 Latin entry).
-Latin's November 2026 post is the next source to check. Latin holds three events a year,
-in November, February and April.
+## Leads — not rows
+| Athlete | Sport | College | Source |
+|---|---|---|---|
+| Adelaide (Addie) Rhodes | Girls Lacrosse | Claremont-Mudd-Scripps (D3) | LaxNumbers (https://www.laxnumbers.com/team_info.php?y=2027&t=22580&s=2) and a self-made SportsRecruits profile. Both are self-reported. The school's 2025-26 roster says junior |
 
-## Totals for the `seniors-committed` row (as of 2026-11-08)
-**1 confirmed** (value `'1'`).
+## Totals for the `seniors-committed` row (as of 2027-01-02)
+**9**: 3 Power 4, 5 other Division I, 1 Division III.
 
 
 ---
@@ -1959,6 +1978,7 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://clshawks.com/news/2025/11/12/football-12-hawks-celebrated-on-signing-day.aspx
 - https://clshawks.com/news/2025/2/5/general-nine-hawks-celebrated-on-signing-day.aspx
 - https://clshawks.com/news/2025/4/24/cheerleading-winter-seven-hawks-added-to-an-impressive-class-of-22-collegiate-signees.aspx
+- https://clshawks.com/news/2026/11/12/baseball-seven-hawks-celebrated-with-signing-day.aspx
 - https://clshawks.com/news/2026/2/16/wrestling-mat-hawks-dominant-perfo
 - https://clshawks.com/news/2026/2/16/wrestling-mat-hawks-dominant-perform
 - https://clshawks.com/news/2026/2/16/wrestling-mat-hawks-dominant-performance-wi
@@ -1980,6 +2000,8 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://clshawks.com/sports/field-hockey/schedule/2023-24
 - https://clshawks.com/sports/field-hockey/schedule/2024-25
 - https://clshawks.com/sports/field-hockey/schedule/2025-26
+- https://clshawks.com/sports/football/roster/dj-douglas/6487
+- https://clshawks.com/sports/football/roster/troy-logan/6495
 - https://clshawks.com/sports/football/schedule/2023-24
 - https://clshawks.com/sports/mens-basketball/schedule/2023-24
 - https://clshawks.com/sports/womens-basketball/schedule/2023-24
@@ -1997,8 +2019,9 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://guhoyas.com/sports/football/roster
 - https://laxnumbers.com/team_info.php?y=2024&t=22580&s=2
 - https://laxnumbers.com/team_info.php?y=2026&t=12771&s=2
-- https://laxnumbers.com/team_info.php?y=2027&t=22580&s=2
+- https://maxfh.longstreth.com/college-commitments/?view=grid&class=2027&state=NC
 - https://navysports.com/sports/mens-basketball/roster/2024-25
+- https://nc.milesplit.com/teams/7274/roster
 - https://ncfootballnews.com/ncisaa-football-state-champions-2000-to-2024/
 - https://news.yahoo.com/charlotte-latin-uses-depth-win-042321778.html
 - https://news.yahoo.com/ncisaa-roundup-providence-day-boys-163726530.html
@@ -2008,8 +2031,10 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://resources.finalsite.net/images/f_auto,q_auto/v1755883675/charlottelatin/pmf1fudad6pvqb7qbepm/StrengthCenter.jpg
 - https://rollinssports.com/sports/womens-lacrosse/roster/2025
 - https://sports.yahoo.com/articles/2026-national-prep-wrestling-championships-140805426.html
-- https://sports.yahoo.com/articles/best-high-school-swimmers-charlotte-100000360.html
+- https://sports.yahoo.com/college-football/articles/where-charlotte-area-football-players-100000248.html
+- https://sports.yahoo.com/high-school-sports/articles/top-field-hockey-players-region-100000863.html
 - https://swimswam.com/north-carolina-hs-state-champion-thomas-greathouse-verbals-to-george-washington-for-fall-2027/
+- https://trackxcportal.com/commitments
 - https://utsports.com/news/2023/12/6/kredich-announces-2024-swimming-diving-signing-class
 - https://utsports.com/sports/swimming-and-diving/roster/aidan-hill/23250
 - https://virginiasports.com/news/2024/08/28/wlax-class-2024
@@ -2034,6 +2059,11 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://www.highschoolot.com/story/state-board-of-education-bans-athlet
 - https://www.highschoolot.com/story/the-2025-26-ncisaa-team-state-champions-in-every-sport/22322092/
 - https://www.highschoolot.com/story/the-2026-ncisaa-4a-boys-golf-championships-scores-and-top-ten-results/22357812/
+- https://www.instagram.com/p/Dfp0u3Jv_kX/
+- https://www.instagram.com/p/DfqaPPZEVNd/
+- https://www.instagram.com/p/Dfsl_LqEVrb/
+- https://www.laxnumbers.com/recruits.php
+- https://www.laxnumbers.com/team_info.php?y=2027&t=22580&s=2
 - https://www.liquisearch.com/charlotte_latin_school/notable_alumni
 - https://www.maxpreps.com/high-schools/charlotte-latin-hawks-(charlotte,nc
 - https://www.maxpreps.com/nc/charlotte/charlotte-latin-hawks/
@@ -2057,5 +2087,6 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://www.ncisaa.org/sports/
 - https://www.on3.com/high-school/charlotte-latin-school-charlotte-nc-13024/football/alumni/
 - https://www.on3.com/nil/news/north-carolina-private-high-school-athletes-can-soon-begin-to
+- https://www.perfectgame.org/College/CollegeCommitments.aspx
 - https://www.pro-football-reference.com/schools/high_schools.cgi?id=62d74a0e
 - https://www.wccbcharlotte.com/2025/08/12/local-high-school-star-athlete-signs-nil-deal-with-national-brand/

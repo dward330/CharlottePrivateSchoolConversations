@@ -72,9 +72,11 @@
  *   R12 One college, one conference (cross-school): within a sport group, every
  *       College Pipeline row for one college gives the same conference and the same
  *       level, on every school's roster, Class of 2027 rows included. The groups are
- *       football, wrestling and everything else, because those two are where a
- *       college plays outside its main conference (Davidson wrestles in the SoCon
- *       and plays golf in the Atlantic 10). Spellings of one college or conference
+ *       football, wrestling, lacrosse, swimming & diving and everything else, because
+ *       those four are where a college plays outside its main conference (Davidson
+ *       wrestles in the SoCon and plays golf in the Atlantic 10; Air Force lacrosse is
+ *       in the ASUN, Furman women's lacrosse in the Big South, Howard swimming in the
+ *       NEC: plan `allseniorsjan27`). Spellings of one college or conference
  *       are folded by meaning: Miami (Ohio) is never Miami, Johnson & Wales
  *       (Charlotte) is never the Providence campus, "South Atlantic" is SAC. Add a
  *       spelling to the fold when one appears. Never add a school to skip.
@@ -664,7 +666,11 @@ const confKey = (conf) => {
   return CONF_SPELLINGS.get(c) ?? c
 }
 const sportGroup = (sport) =>
-  /football/i.test(sport) ? 'football' : /wrestling/i.test(sport) ? 'wrestling' : 'other sports'
+  /football/i.test(sport) ? 'football'
+    : /wrestling/i.test(sport) ? 'wrestling'
+    : /lacrosse/i.test(sport) ? 'lacrosse'
+    : /swim|div(e|ing)/i.test(sport) ? 'swimming'
+    : 'other sports'
 
 const byCollege = new Map()
 for (const [slug, prog] of Object.entries(data.sportsPrograms)) {

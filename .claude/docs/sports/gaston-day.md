@@ -1,5 +1,5 @@
 # Gaston Day School — Sports
-> Distilled from 5 source document(s) in `source-material/sports/gaston-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2027-01-01.
+> Distilled from 5 source document(s) in `source-material/sports/gaston-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2027-01-02.
 **Documents:** College Commitments Class of 2027, College Commitments 2024-2026, Program and Championship Ledger 2026, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Standings 2020-2026
 
 
@@ -17,8 +17,8 @@
 > of the `seniors-committed` Compare row and is promoted into the 2024–26 window file when the
 > window rolls after graduation (from 1 June 2027). **Never delete it.**
 >
-> **Status: 1 confirmed.** Gaston Day has no College Pipeline card, so this row is the only
-> place the commitment shows; the card itself would be a separate UX decision.
+> **Status (2027-01-02): 2 confirmed, both signed. No leads.** Re-run after the February and late April signing
+> waves. The value was 1 before this sweep.
 >
 > Verbal commitments are listed, never counted in `p4-commits-2426` / `d1-commits-2426`.
 > **Two-source rule:** a row needs the college's or school's own announcement, or two
@@ -35,22 +35,38 @@ girls basketball previews, RealGM (Chrome) where a team page was reachable, and 
 own athletics news pages. School-published signing-day posts for the Class of 2027 are not
 yet up anywhere: the early signing period opens 2026-11-11. Re-run after it.
 
-## Confirmed — 1
-| Athlete | Sport | College | Conf. | Level | Confirmed by |
-|---|---|---|---|---|---|
-| Bree Smith | Swimming | Stanford | ACC | **P4** | Charlotte Observer swimming preview 2026-11-03: listed as "Sr., 50/100 free … Stanford commit", and athletic director Lulu Brase is quoted directly: "senior committed to Stanford University" — the school's own statement, on the record. https://sports.yahoo.com/articles/best-high-school-swimmers-charlotte-100000360.html |
-
-No SwimSwam or Swimming World article was found; re-check after the early signing period for
-a Stanford release.
-
-## Totals for the `seniors-committed` row (as of 2026-11-08)
-**1 confirmed** (value `'1'`).
-
 ## Re-check (2026-11-09, `/athlete-commits gaston-day`)
 The Class of 2027 seniors on the posted 2026-27 MaxPreps rosters (boys basketball 2, boys
 soccer 2, girls tennis 2, volleyball 1) were run against all 18 HighSchoolOT trackers and
 RealGM. **No new commitment.** The value stays `'1'`. This was still before the early
 signing period (opens 2026-11-11), so it is provisional: re-run after the November wave.
+
+## Sweep record (2027-01-02, `/athlete-commits --all`)
+Read: the athletics news page and the school's site (no signing post); the athletics Instagram account back to 2026-08-01 (120 posts). The volleyball account has no post since then; and MaxPreps 2026-27 rosters (seniors: volleyball 2, boys soccer 3, girls tennis 2, boys basketball 3, girls basketball 1).
+Statewide lists: HighSchoolOT's trackers (no Class of 2027 entry), NC Football News, 247Sports football and basketball, LaxNumbers, Team 91 Charlotte, Prep Baseball Report, PrepVolleyball, TopDrawerSoccer, Charlotte Soccer Academy, TennisRecruiting, Junior Golf Scoreboard, MileSplit, MAX Field Hockey, and the Charlotte Observer's swimming preview (2026-11-03), signing list (2026-11-11) and eight All-Observer fall teams (December 2026). Also read in full on 2027-01-02: the Observer's football signing list (2026-12-02, https://sports.yahoo.com/college-football/articles/where-charlotte-area-football-players-100000248.html), Perfect Game's North Carolina commitments for 2027 (https://www.perfectgame.org/College/CollegeCommitments.aspx), LaxNumbers' whole 2027 lists, men and women (https://www.laxnumbers.com/recruits.php), Charlotte Style's commitments page and the Track & XC Portal commitment list (https://trackxcportal.com/commitments). The school's own team pages post no rosters. MileSplit's team roster (https://nc.milesplit.com/teams/7354/roster) gives the class year for track and cross country (5 in the Class of 2027). 27 roster names without a known commitment were then searched one at a time, because a search for several names at once misses real commitments. A search that finds nothing is not proof that there is none.
+Every name below was checked as a senior: a junior on the 2025-26 roster, a senior on the 2026-27 roster, or named
+in the school's own senior signing post. Posts from before 2026-08-01 were not used.
+**None found:** soccer, basketball, tennis, golf, field hockey, cross country, track, baseball, softball, lacrosse, wrestling and cheer.
+**Unchecked:** rosters for swimming, field hockey, golf, softball and lacrosse, which were not found. Spring 2027 rosters are not up, so spring teams were checked from the 2025-26 ones. No other official team account was found.
+
+## Confirmed — 2 public commitments
+| Athlete | Sport | College | Conf. | Level | Status | Confirmed by |
+|---|---|---|---|---|---|---|
+| Bree Smith | Swimming | Stanford | ACC | P4 | Signed 2026-11 | School "SIGNING DAY!" post [1]; Charlotte Observer swimming preview, which quotes the athletic director [2] |
+| Kendyl Taylor | Beach Volleyball | Jacksonville | ASUN | D1 | Signed 2026-11 | School "SIGNING DAY!" post [1]; All-Observer volleyball team [3] |
+
+Taylor plays indoor volleyball at Gaston Day and signed for beach volleyball.
+
+### Sources
+1. Gaston Day Athletics, Instagram, 2026-11-16: https://www.instagram.com/p/Df1C856GTxV/
+2. https://sports.yahoo.com/articles/best-high-school-swimmers-charlotte-100000360.html
+3. Charlotte Observer, All-Observer girls volleyball team, December 2026: https://sports.yahoo.com/high-school-sports/articles/meet-2026-observer-girls-volleyball-100000950.html
+
+## Leads — not rows
+None.
+
+## Totals for the `seniors-committed` row (as of 2027-01-02)
+**2**: 1 Power 4, 1 other Division I.
 
 
 ---
@@ -655,10 +671,14 @@ Dropped, under the usual bar of a title or a runner-up year: boys golf 2021 (3rd
 - https://charlotte.jwuathletics.com/sports/mens-basketball/schedule
 - https://gamecocksonline.com/sports/wvball/roster/player/anne-bradley-bing/
 - https://gastondayathletics.com/
+- https://nc.milesplit.com/teams/7354/roster
 - https://sports.yahoo.com/articles/best-high-school-swimmers-charlotte-100000360.html
+- https://sports.yahoo.com/college-football/articles/where-charlotte-area-football-players-100000248.html
 - https://sports.yahoo.com/happy-blue-gaston-day-boys-170121762.html
+- https://sports.yahoo.com/high-school-sports/articles/meet-2026-observer-girls-volleyball-100000950.html
 - https://sports.yahoo.com/south-point-boys-tennis-gaston-011132558.html
 - https://sports.yahoo.com/super-saturday-seven-charlotte-area-011100010.html
+- https://trackxcportal.com/commitments
 - https://woffordterriers.com/news/2023/12/14/volleyball-inks-five-signees.aspx
 - https://woffordterriers.com/sports/womens-volleyball/roster
 - https://woffordterriers.com/sports/womens-volleyball/roster/megan-brown/8731
@@ -675,6 +695,8 @@ Dropped, under the usual bar of a title or a runner-up year: boys golf 2021 (3rd
 - https://www.highschoolot.com/the-2024-25-ncisaa-team-state-champions-in-every-sport/22016545/
 - https://www.highschoolot.com/the-2024-25-ncisaa-team-state-champions-in-every-sport/22016545/:
 - https://www.highschoolot.com/the-2025-26-ncisaa-team-state-champions-in-every-sport/22322092/
+- https://www.instagram.com/p/Df1C856GTxV/
+- https://www.laxnumbers.com/recruits.php
 - https://www.maxpreps.com/nc/gastonia/gaston-day-spartans/
 - https://www.maxpreps.com/nc/gastonia/gaston-day-spartans/<sport>/<yy-yy>/roster/`
 - https://www.maxpreps.com/nc/gastonia/gaston-day-spartans/basketball/25-26/roster/
@@ -688,4 +710,5 @@ Dropped, under the usual bar of a title or a runner-up year: boys golf 2021 (3rd
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2022-2023/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/pastchampions2023-2024/
 - https://www.onealschool.org/news-detail?pk=1536408
+- https://www.perfectgame.org/College/CollegeCommitments.aspx
 - https://www.privateschoolreview.com/gaston-day-school-profile

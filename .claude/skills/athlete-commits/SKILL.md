@@ -235,7 +235,7 @@ record it.
 | Golf | Junior Golf Scoreboard commitments via search | the college's roster |
 | Field hockey | MAX Field Hockey commitments via search | the college's roster |
 | Wrestling | InterMat / FloWrestling commit lists via search | the college's roster |
-| Any | Grouped OR-searches of 4–6 names + "commit OR roster OR college" | the Charlotte Observer preseason previews (via Yahoo), which print "committed to …" for every school in one article: swimming and girls/boys basketball in early November, lacrosse and baseball/softball in February–March, the All-Observer teams each June |
+| Any | Grouped OR-searches of 4–6 names + "commit OR roster OR college" (graduates only; a current senior is searched one name at a time, see below) | the Charlotte Observer preseason previews (via Yahoo), which print "committed to …" for every school in one article: swimming and girls/boys basketball in early November, lacrosse and baseball/softball in February–March, the All-Observer teams each June |
 
 ### The current-senior pass (feeds `seniors-committed`)
 
@@ -252,7 +252,15 @@ graduate refresh, and the eleven-school sweep of 2026-11-08 (plan `seniorsrow`) 
   rankings pages (football and basketball), Team 91 Charlotte's "The Scoop — The
   Commitments" and Ultimate Lacrosse Charlotte's and Team 91 Carolina's commitment pages,
   Prep Baseball Report's NC class rankings, PrepVolleyball's class watchlist, and the
-  Observer previews above. Only then go school by school for the schools' own posts.
+  Observer previews above. [`signing-sources.md`](signing-sources.md), *Whole lists*, has the rest,
+  with links. Read each list whole **before** searching for any name: on 2027-01-02 the lists
+  named commits that no name search had found. Only then go school by school for the schools' own posts.
+- **Read the Observer's articles in full, not only their lists.** Its previews and All-Observer
+  teams also say "has committed to …" and "signed with …" in the running text. Search each article
+  for every "commit" and "sign", and for each school's name.
+- **Then search one name at a time, with the search tool's `extended` mode.** A search for several
+  names at once drops some of them without saying so, and `standard` mode is too shallow. In the
+  twelve-school run (plan `allseniorsjan27`) grouped and `standard` searches missed four real commitments.
 - **The school's own posts are on its website and its official Instagram accounts, and
   [`signing-sources.md`](signing-sources.md) lists both for every school.** Read every place in
   the school's section, in every mode, the way that file says; do not search for them again. A
@@ -261,7 +269,9 @@ graduate refresh, and the eleven-school sweep of 2026-11-08 (plan `seniorsrow`) 
   unaffiliated or student-run is not used, even as a lead. Read only: never follow, like or
   message. An account that will not open is **unchecked**. In the first test (2027-01-01) Covenant
   Day's account named three fall signees while the app still showed 0.
-- **Confirm the class year on the school's roster before counting.** The previews mix
+- **Confirm the class year on the school's roster before counting.** Read every team page on the
+  school's own site, not only MaxPreps. [`signing-sources.md`](signing-sources.md), *Rosters with
+  class years*, says which sites print the class. The previews mix
   juniors and seniors in one list: two Providence Day swimmers committed to Florida and UNC
   were juniors (Class of 2028) and would have inflated the row.
 - **Grade the evidence.** A club's own newsletter about its own players counts as a source
@@ -326,8 +336,14 @@ Record the choice.
   volleyball tracker named the sport behind Cannon's "William Smith" row).
 - **When sources disagree on the sport**, follow the editorial source, record the
   disagreement in the per-class file, and re-check the college's roster when it is
-  published (a Charlotte Catholic Bucknell commit is a soccer forward to TopDrawerSoccer and
-  a lacrosse midfielder to his club).
+  published. The school's own post settles it: a Charlotte Catholic Bucknell commit was a soccer
+  forward to TopDrawerSoccer and a lacrosse midfielder to his club, and the school's signing post
+  said lacrosse.
+- **One college, one conference, within a sport group** (`check:consistency` R12). Football,
+  wrestling, lacrosse, and swimming and diving are each their own group, because a college can play
+  those outside its main conference: Air Force lacrosse is in the ASUN. Take the conference from
+  that sport's own page. If another correct row fails R12, add a group to the check, never a school
+  to skip.
 
 ## Step 5 — Report
 
@@ -438,11 +454,12 @@ decommits or switches college, change or remove the row and let the count follow
 entry in the class file, with the date and the source.
 
 **Signed is still uncounted.** A signed senior stays in the current-senior block until the
-window rolls, because the code leaves the class out, not the signature. The `rosterNote` on
-several cards says the rows are "verbal commitments" that are not counted "until those athletes
-sign", which goes wrong the day one of them signs. If any listed athlete has signed, rewrite
-that sentence to say the rows are public commitments, not counted until the class graduates.
-The code comment above those rows ("not yet signed") changes with it.
+window rolls, because the code leaves the class out, not the signature. Every card's
+`rosterNote` carries the same three sentences about these rows (plan `allseniorsjan27`): current
+seniors with a public commitment, "verbal or signed", not counted "until the class graduates". They
+stay true when somebody signs, so leave them alone, and copy them word for word to a school that gets
+its first current-senior row. What does need a change is any sentence that counts or names the
+seniors, or that gives a 2024–26 count without its years now that more rows sit in the table below it.
 
 **Graduates found by accident are leads, not work.** Name them in the report, suggest a full
 run, and leave the window rows alone.
@@ -459,9 +476,9 @@ one-phase, record-only plan: the file is tracked and ingested, so it lands throu
 - the `seniors-committed` value and its trailing comment;
 - **every sentence on the school's page that counts or names its current seniors.** Grep the
   school's `src/data` modules for the athletes, "current senior" and the class year. Cannon's
-  `subhead` counts its six and names their colleges, and another of its Sports cards names one of
-  them. A school's first current-senior row needs a `rosterNote` sentence, and its last one
-  leaving takes that sentence away;
+  `subhead` counts its seniors and names their Division I colleges, and another of its Sports cards
+  names one of them. A school's first current-senior row needs the shared `rosterNote` sentences, and its last one
+  leaving takes those sentences away;
 - the ingest step;
 - the window check's result and the class guard's.
 

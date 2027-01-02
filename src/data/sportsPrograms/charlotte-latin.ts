@@ -298,7 +298,7 @@ export const charlotteLatin: SportsProgram = {
     headline:
       '63 college commitments across 2024–26, 22 of them Division I and 8 Power 4 — a pipeline led by swimming and girls’ lacrosse.',
     subhead:
-      'Swimming alone produced eight Division I commits and four Power 4, to North Carolina, Tennessee, Northwestern and Cal. Football produced two Division I commits, Neil Salvage to South Carolina and Matthew Barber to Georgetown.',
+      'In the Classes of 2024–26, swimming alone produced eight Division I commits and four Power 4, to North Carolina, Tennessee, Northwestern and Cal. Football produced two Division I commits in those classes, Neil Salvage to South Carolina and Matthew Barber to Georgetown.',
     funnel: [
       {
         label: 'Committed to college athletics',
@@ -330,7 +330,7 @@ export const charlotteLatin: SportsProgram = {
       { sport: 'Basketball', match: ['Boys Basketball', 'Girls Basketball'] },
     ],
     realityCheck:
-      'Latin’s Division I pipeline runs through the pool and the girls’ lacrosse field. Swimming produced eight D1 commits and girls’ lacrosse four. Between them, swimming and girls’ lacrosse account for six of the eight Power 4 signees. Football produced two Division I commits, despite the program’s twelve state titles. For most Latin families, the realistic outcome is still a Division III place at an academically strong college. These colleges recur on the signing lists: Washington & Lee · Emory · Case Western · Denison · Hampden-Sydney.',
+      'Latin’s Division I pipeline runs through the pool and the girls’ lacrosse field. In the Classes of 2024–26, swimming produced eight D1 commits and girls’ lacrosse four. Between them, swimming and girls’ lacrosse account for six of the eight Power 4 signees. Football produced two Division I commits in those classes, despite the program’s twelve state titles. For most Latin families, the realistic outcome is still a Division III place at an academically strong college. These colleges recur on the signing lists: Washington & Lee · Emory · Case Western · Denison · Hampden-Sydney.',
     rankedRecruits:
       'Wrestling is where Latin stands out nationally. Spear Gorelick ’26 was a 2025 National Prep All-American. He was seeded No. 6 nationally at 150 lbs before the 2026 National Prep Championships, and he reached 100 career wins before signing with Davidson. Freshman Jack Gilson also reached the national bracket at 138 lbs. In golf, Griffin Cheatwood was NCISAA medalist and Charlotte Observer Golfer of the Year. Aston Lee was CISAA Golfer of the Year. No Latin athlete currently appears in a 247Sports/On3/Rivals national top-100 for football or basketball.',
     roster: [
@@ -397,11 +397,19 @@ export const charlotteLatin: SportsProgram = {
       { cls: "'24", name: 'Jordan Pence', sport: 'Football', college: 'Hampden-Sydney', conf: 'ODAC', level: 'D3' },
       { cls: "'24", name: 'James Peters', sport: 'Baseball', college: 'Wooster', conf: 'NCAC', level: 'D3' },
       { cls: "'24", name: 'Nic Levy', sport: 'Boys Basketball', college: 'Johnson & Wales', conf: 'GNAC', level: 'D3' },
-      // Class of 2027 — public verbal commitments, not yet signed; not in the funnel or Compare
+      // Class of 2027 — public commitments, verbal or signed; not in the funnel or the window Compare rows
       { cls: "'27", name: 'Thomas Greathouse', sport: 'Swimming', college: 'George Washington', conf: 'Atlantic 10', level: 'D1' },
+      { cls: "'27", name: 'Maria Champion', sport: 'Swimming', college: 'Texas A&M', conf: 'SEC', level: 'P4' },
+      { cls: "'27", name: 'Cooper Holland', sport: 'Baseball', college: 'NC State', conf: 'ACC', level: 'P4' },
+      { cls: "'27", name: 'Graham Wagner', sport: 'Golf', college: 'Virginia Tech', conf: 'ACC', level: 'P4' },
+      { cls: "'27", name: 'DJ Douglas', sport: 'Football', college: 'Army', conf: 'American', level: 'D1' },
+      { cls: "'27", name: 'Peyton Booker', sport: 'Baseball', college: 'Queens (Charlotte)', conf: 'ASUN', level: 'D1' },
+      { cls: "'27", name: 'Tyler Dugan', sport: 'Swimming', college: 'Colgate', conf: 'Patriot', level: 'D1' },
+      { cls: "'27", name: 'Margaret Piasecki', sport: 'Field Hockey', college: 'Georgetown', conf: 'Big East', level: 'D1' },
+      { cls: "'27", name: 'Troy Logan', sport: 'Football', college: 'Denison', conf: 'NCAC', level: 'D3' },
     ],
     rosterNote:
-      'P4 = SEC · Big Ten · ACC · Big 12. Other marks the three Class of 2025 signees to college dance and cheer teams. Neither is an NCAA sport, so they count in the funnel total but not in the Division I or Power 4 counts. The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or the Power 4 and Division I rows until those athletes sign.',
+      'P4 = SEC · Big Ten · ACC · Big 12. Other marks the three Class of 2025 signees to college dance and cheer teams. Neither is an NCAA sport, so they count in the funnel total but not in the Division I or Power 4 counts. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.',
     sources: [
       {
         label: 'clshawks.com — 2026 signing day',
@@ -422,6 +430,10 @@ export const charlotteLatin: SportsProgram = {
       },
       { label: 'SwimSwam — Thomas Greathouse verbals to George Washington for fall 2027', url: 'https://swimswam.com/north-carolina-hs-state-champion-thomas-greathouse-verbals-to-george-washington-for-fall-2027/' },
       { label: 'Charlotte Observer via Yahoo — 2026–27 Charlotte-area swimming preview', url: 'https://sports.yahoo.com/articles/best-high-school-swimmers-charlotte-100000360.html' },
+      { label: 'clshawks.com — November 2026 signing day', url: 'https://clshawks.com/news/2026/11/12/baseball-seven-hawks-celebrated-with-signing-day.aspx' },
+      { label: 'clshawks.com — DJ Douglas, football', url: 'https://clshawks.com/sports/football/roster/dj-douglas/6487' },
+      { label: 'clshawks.com — Troy Logan, football', url: 'https://clshawks.com/sports/football/roster/troy-logan/6495' },
+      { label: 'Charlotte Observer via Yahoo — football signing list, December 2026', url: 'https://sports.yahoo.com/college-football/articles/where-charlotte-area-football-players-100000248.html' },
     ],
   },
 

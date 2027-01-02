@@ -262,7 +262,7 @@ export const charlotteCatholic: SportsProgram = {
   pipeline: {
     headline: '54 known college athletes across three graduating classes — 39 of them Division I and 15 Power Four.',
     subhead:
-      'Every athlete below is named in a signing-day article, a newspaper signing list or the college’s own roster.',
+      'Every athlete below from the Classes of 2024–2026 is named in a signing-day article, a newspaper signing list or the college’s own roster.',
     funnel: [
       { label: 'Student body', hint: 'grades 9–12, 2023–24', count: '1,330', width: 1.0, shade: 'pale' },
       { label: 'Alumni who played in college', hint: 'NCAA / NAIA / JUCO, all years', count: '1000+', width: 0.62, shade: 'pale' },
@@ -271,7 +271,7 @@ export const charlotteCatholic: SportsProgram = {
       { label: 'Power Four', hint: 'ACC · Big Ten · Big 12 · SEC, plus Notre Dame', derive: 'p4', width: 0.13, shade: 'full' },
     ],
     funnelNote:
-      'The 1000+ figure is the school’s own all-time count. It is not limited to these three classes, so it counts a different span of years from the rows beneath it. CCHS holds separate fall, winter and spring signing days and publishes no combined list. So athletes appear here once a signing article, a newspaper signing list or the college’s own roster names them. The real count may be higher.',
+      'The 1000+ figure is the school’s own all-time count. It is not limited to these three classes, so it counts a different span of years from the rows beneath it. CCHS holds separate fall, winter and spring signing days and publishes no combined list. So graduates appear here once a signing article, a newspaper signing list or the college’s own roster names them. The real count may be higher.',
     sportBars: [
       { sport: 'Baseball', match: ['Baseball'] },
       { sport: 'Football', match: ['Football'] },
@@ -286,7 +286,7 @@ export const charlotteCatholic: SportsProgram = {
       { sport: 'Field hockey', match: ['Field hockey'] },
     ],
     realityCheck:
-      'Baseball is now the school’s deepest pipeline, with 13 of the 54 athletes listed here. They include Power Four signees at Duke, North Carolina, Virginia Tech, Arizona and NC State across three classes. Football and lacrosse follow with 11 each, and both lacrosse programs won state titles in 2026.',
+      'Baseball is now the school’s deepest pipeline, with 13 of the 54 athletes from the Classes of 2024–2026. They include Power Four signees at Duke, North Carolina, Virginia Tech, Arizona and NC State across three classes. Football and lacrosse follow with 11 each, and both lacrosse programs won state titles in 2026.',
     rankedRecruits:
       'Four football signees carry 247Sports Composite ranks. Among them, Jack Larsen (Notre Dame) was No. 15 in North Carolina in the Class of 2024. No CCHS athlete in these classes was a national top-100 recruit.',
     roster: [
@@ -348,15 +348,40 @@ export const charlotteCatholic: SportsProgram = {
       { cls: "'24", name: 'Charlotte Bergman', sport: 'Tennis', college: 'Belmont Abbey College', conf: 'Conference Carolinas', level: 'D2' },
       { cls: "'24", name: 'Brody Roderick', sport: 'Baseball', college: 'Southern Wesleyan University', conf: 'Conference Carolinas', level: 'D2' },
       { cls: "'24", name: 'Molly Haskell', sport: 'Field hockey', college: 'Sewanee', conf: 'SAA', level: 'D3' },
-      // Class of 2027 — public verbal commitments, not yet signed; not in the funnel or Compare
+      // Class of 2027 — public commitments, verbal or signed; not in the funnel or the window Compare rows
       { cls: "'27", name: 'James Hedley', sport: 'Lacrosse', college: 'University of North Carolina', conf: 'ACC', level: 'P4' },
       { cls: "'27", name: 'John Hucko', sport: 'Baseball', college: 'Auburn University', conf: 'SEC', level: 'P4' },
       { cls: "'27", name: 'Griffin McKain', sport: 'Baseball', college: 'Clemson University', conf: 'ACC', level: 'P4' },
       { cls: "'27", name: 'Madi Hertzig', sport: 'Swim & dive', college: 'Yale University', conf: 'Ivy', level: 'D1' },
-      { cls: "'27", name: 'Emmett Drensek', sport: 'Soccer', college: 'Bucknell University', conf: 'Patriot', level: 'D1' },
+      { cls: "'27", name: 'Emmett Drensek', sport: 'Lacrosse', college: 'Bucknell University', conf: 'Patriot', level: 'D1' },
+      { cls: "'27", name: 'Ellie Druhan', sport: 'Swim & dive', college: 'Vanderbilt University', conf: 'SEC', level: 'P4' },
+      { cls: "'27", name: 'Reagan Leckner', sport: 'Swim & dive', college: 'West Virginia University', conf: 'Big 12', level: 'P4' },
+      { cls: "'27", name: 'Jason Leonard', sport: 'Lacrosse', college: 'Air Force Academy', conf: 'ASUN', level: 'D1' },
+      { cls: "'27", name: 'Elysia Dempsey', sport: 'Soccer', college: 'Furman University', conf: 'Southern', level: 'D1' },
+      { cls: "'27", name: 'Savanna Leckner', sport: 'Soccer', college: 'Radford University', conf: 'Big South', level: 'D1' },
+      { cls: "'27", name: 'Addison Thibodeau', sport: 'Soccer', college: 'Western Kentucky University', conf: 'CUSA', level: 'D1' },
+      { cls: "'27", name: 'Luke Danser', sport: 'Baseball', college: 'University of Dayton', conf: 'Atlantic 10', level: 'D1' },
+      { cls: "'27", name: 'Will Johnson', sport: 'Football', college: 'Davidson College', conf: 'Pioneer', level: 'D1' },
+      { cls: "'27", name: 'Aidan Flynn', sport: 'Football', college: 'Columbia University', conf: 'Ivy', level: 'D1' },
+      { cls: "'27", name: 'Alex Trautman', sport: 'Baseball', college: 'Florida Southern College', conf: 'SSC', level: 'D2' },
+      { cls: "'27", name: 'Chatham Riginos', sport: 'Baseball', college: 'Wingate University', conf: 'SAC', level: 'D2' },
+      { cls: "'27", name: 'Ethan Love', sport: 'Baseball', college: 'Lees-McRae College', conf: 'Conference Carolinas', level: 'D2' },
+      { cls: "'27", name: 'Taber Borst', sport: 'Lacrosse', college: 'Catawba College', conf: 'SAC', level: 'D2' },
+      { cls: "'27", name: 'Brooke McLain', sport: 'Soccer', college: 'Erskine College', conf: 'Conference Carolinas', level: 'D2' },
+      { cls: "'27", name: 'Piper Glossner', sport: 'Softball', college: 'Belmont Abbey College', conf: 'Conference Carolinas', level: 'D2' },
+      { cls: "'27", name: 'Jack Smanda', sport: 'Baseball', college: 'Catholic University', conf: 'Landmark', level: 'D3' },
+      { cls: "'27", name: 'Xander Letizia', sport: 'Baseball', college: 'Catholic University', conf: 'Landmark', level: 'D3' },
+      { cls: "'27", name: 'Joseph Swift', sport: 'Baseball', college: 'Pfeiffer University', conf: 'USA South', level: 'D3' },
+      { cls: "'27", name: 'Braden Mathis', sport: 'Soccer', college: 'Sewanee', conf: 'SAA', level: 'D3' },
+      { cls: "'27", name: 'Rex Bumgarner', sport: 'Soccer', college: 'Dickinson College', conf: 'Centennial', level: 'D3' },
+      { cls: "'27", name: 'Bear Brensinger', sport: 'Soccer', college: 'Arcadia University', conf: 'MAC Freedom', level: 'D3' },
+      { cls: "'27", name: 'Fallon Leckner', sport: 'Soccer', college: 'Saint Francis University (Pa.)', conf: 'PAC', level: 'D3' },
+      { cls: "'27", name: 'Madison Miller', sport: 'Soccer', college: 'Franklin & Marshall College', conf: 'Centennial', level: 'D3' },
+      { cls: "'27", name: 'Madison Schwartz', sport: 'Field hockey', college: 'Tufts University', conf: 'NESCAC', level: 'D3' },
+      { cls: "'27", name: 'James Pawlowski', sport: 'Lacrosse', college: 'Denison University', conf: 'NCAC', level: 'D3' },
     ],
     rosterNote:
-      'Cannon Ridinger graduated from CCHS after earlier attending Charlotte Country Day and Hotchkiss. He is counted once, under CCHS, the school he graduated from. Evan MacIntyre is counted as P4. Three athletes were named on signing lists or by recruiting sites: Mary Catherine Farley (Wofford), Audrey Pardue (Georgetown) and Conor Clendenin (Ithaca). They have not appeared on those colleges’ rosters and are excluded from every count. The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or the Power 4 and Division I rows until those athletes sign.',
+      'Cannon Ridinger graduated from CCHS after earlier attending Charlotte Country Day and Hotchkiss. He is counted once, under CCHS, the school he graduated from. Evan MacIntyre is counted as P4. Three athletes were named on signing lists or by recruiting sites: Mary Catherine Farley (Wofford), Audrey Pardue (Georgetown) and Conor Clendenin (Ithaca). They have not appeared on those colleges’ rosters and are excluded from every count. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.',
     sources: [
       { label: "NCES Private School Survey, 2023–24 (enrollment)", url: "https://nces.ed.gov/surveys/pss/privateschoolsearch/school_detail.asp?Search=1&SchoolName=Charlotte+Catholic&State=37&ID=01010823" },
       { label: 'catholicnewsherald.com — 15 CCHS student-athletes commit (Nov 2023, Class of 2024)', url: SIGN24 },
@@ -374,7 +399,6 @@ export const charlotteCatholic: SportsProgram = {
       { label: 'Prep Baseball Report — North Carolina Class of 2027 rankings', url: 'https://www.prepbaseballreport.com/rankings/NC/North-Carolina-class-of-2027' },
       { label: 'SwimSwam — Madi Hertzig chooses Yale (2027)', url: 'https://swimswam.com/nc-high-school-6a-state-champ-madi-hertzig-chooses-yale-2027/' },
       { label: 'Charlotte Observer via Yahoo — 2026–27 Charlotte-area swimming preview', url: 'https://sports.yahoo.com/articles/best-high-school-swimmers-charlotte-100000360.html' },
-      { label: 'TopDrawerSoccer — recruiting roundup, Dec. 8–14, 2025 (Drensek)', url: 'https://www.topdrawersoccer.com/club-soccer-articles/recruiting-roundup:-december-8-14_aid55451' },
       { label: 'Charlotte Observer via Yahoo — early football signing list (Dec 2023, Class of 2024)', url: 'https://ca.news.yahoo.com/national-signing-day-where-observer-104500782.html' },
       { label: 'Charlotte Observer via Yahoo — early football signing list (Dec 2024, Class of 2025)', url: 'https://sports.yahoo.com/articles/where-charlotte-area-football-players-113000707.html' },
       { label: 'arizonawildcats.com — Arizona baseball 2026 signing class (Quinn O’Rourke)', url: 'https://arizonawildcats.com/news/2025/11/12/arizona-baseball-unveils-15-man-2026-signing-class.aspx' },
@@ -384,6 +408,17 @@ export const charlotteCatholic: SportsProgram = {
       { label: 'gopack.com — NC State baseball roster (Gornet)', url: 'https://gopack.com/sports/baseball/roster' },
       { label: 'HighSchoolOT — NC recruiting trackers, by sport', url: 'https://www.highschoolot.com/story/recruiting-tracker-see-where-nc-s-high-school-athletes-are-committed-to-play/21296096/' },
       { label: 'RealGM — Charlotte Catholic High School basketball players', url: 'https://basketball.realgm.com/highschool/teams/2034/Charlotte-Catholic-High-School-NC' },
+      { label: 'Charlotte Catholic on Instagram — 25 student-athletes at signing day, November 11, 2026', url: 'https://www.instagram.com/p/DfnONCtGBTL/' },
+      { label: 'Charlotte Observer via Yahoo — fall signing list, November 2026', url: 'https://sports.yahoo.com/articles/where-charlotte-area-high-school-103000087.html' },
+      { label: 'Charlotte Catholic boys lacrosse on Instagram — signing day, November 2026', url: 'https://www.instagram.com/p/DfnZLzemfeK/' },
+      { label: 'Charlotte Catholic boys lacrosse on Instagram — Taber Borst to Catawba', url: 'https://www.instagram.com/p/DdcG_yoHOn5/' },
+      { label: 'Charlotte Catholic baseball on Instagram — Ethan Love to Lees-McRae', url: 'https://www.instagram.com/p/Dg5-J1yAEJJ/' },
+      { label: 'Team 91 Charlotte — Class of 2027 commitments (Drensek, Leonard, Pawlowski)', url: 'https://charlotte.team91lacrosse.com/commitments/' },
+      { label: 'LaxNumbers — Charlotte Catholic boys lacrosse recruits, 2027 (Pawlowski)', url: 'https://www.laxnumbers.com/team_info.php?y=2027&t=12753&s=2' },
+      { label: 'Davidson Football on X — Will Johnson signs', url: 'https://x.com/DavidsonFB/status/2128888171182358839' },
+      { label: 'NC Football News — recruiting roundup (Johnson, Flynn)', url: 'https://ncfootballnews.com/nc-recruiting-roundup-north-carolina-central-lands-two-fierce-defenders-2027-commitments/' },
+      { label: 'Prep Redzone — Aidan Flynn', url: 'https://prepredzone.com/player/aidan-flynn/' },
+      { label: 'Bowling Green Daily News — Western Kentucky soccer’s six signees (Thibodeau)', url: 'https://bgdailynews.com/2026/11/17/wku-announces-six-signees-for-class-of-2027/' },
     ],
   },
 

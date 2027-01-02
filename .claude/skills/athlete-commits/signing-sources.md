@@ -2,7 +2,8 @@
 
 Read by `/athlete-commits` in every mode, for the "school's own signing posts" part of Step 3.
 Two places per school: its website and its **official** Instagram accounts. Every athletics and team
-account here was opened in Chrome on 2027-01-01.
+account here was opened in Chrome on 2027-01-01. The whole lists and the roster links below were
+read on 2027-01-02.
 
 ## What counts as official (user, 2027-01-01)
 
@@ -70,6 +71,48 @@ JSON.stringify({ posts: all.length, reached: Number.isFinite(min) ? day(min) : '
 Then print `__hits.join('\n')` and `__open.join('\n')` in slices: a tool result stops at 1,000
 characters.
 
+**Opening many `/p/` links is refused.** Instagram answers HTTP 429, or the page fails to load, after
+a few post links opened directly. Load the profile and click its posts from the grid instead, a few
+seconds apart. At the first refusal stop, and ask the user.
+
+## Whole lists, read once per run
+
+Each covers many schools, so read it whole and search it for every school in the run, before any
+name search. "Chrome" means a script is refused.
+
+| Sport | List | How |
+|---|---|---|
+| Lacrosse, boys and girls | [LaxNumbers, all recruits](https://www.laxnumbers.com/recruits.php) | Chrome; set men or women, the class and the state |
+| Lacrosse, girls | [Charlotte Style](https://www.stylelacrosse.com/commitments) | the club's own list |
+| Lacrosse, boys | [Team 91 Charlotte](https://charlotte.team91lacrosse.com/commitments/) | the club's own list |
+| Soccer | [Charlotte Soccer Academy](https://charlottesocceracademy.com/commitments-and-alumni/) | the club's own list |
+| Baseball | [Perfect Game](https://www.perfectgame.org/College/CollegeCommitments.aspx) | Chrome; set the class and NC |
+| Baseball | Prep Baseball Report, one page per college: `prepbaseballreport.com/schools/<college>` | prints each player's high school |
+| Field hockey | [MAX Field Hockey](https://maxfh.longstreth.com/college-commitments/?view=grid&class=2027&state=NC) | change the class in the link |
+| Track and cross country | [Track & XC Portal](https://trackxcportal.com/commitments) | |
+| All sports | The Charlotte Observer, on Yahoo Sports: the fall signing list (second week of November), the football signing list (early December) and the All-Observer teams (December) | search for the newest one; read the whole article |
+
+No statewide softball list was found.
+
+**Do not fetch `signingdayiq.com`.** Its `robots.txt` bars this tool. List it as unchecked.
+
+## Rosters with class years
+
+- **The school's own team pages print the class** at Cannon, Charlotte Christian, Charlotte Country
+  Day, Charlotte Latin, Covenant Day, Davidson Day, Providence Day and SouthLake. Charlotte Catholic
+  prints rosters without it. Carmel Christian, Gaston Day and Hickory Grove post no rosters.
+- **MileSplit has a track and cross country roster with class years for every school:**
+  `https://nc.milesplit.com/teams/<id>/roster`.
+
+| School | id | School | id |
+|---|---|---|---|
+| Cannon | 7291 | Covenant Day | 7346 |
+| Carmel Christian | 15562 | Davidson Day | 15951 |
+| Charlotte Catholic | 7289 | Gaston Day | 7354 |
+| Charlotte Christian | 7275 | Hickory Grove | 7305 |
+| Charlotte Country Day | 7273 | Providence Day | 7271 |
+| Charlotte Latin | 7274 | SouthLake | 13911 |
+
 **Keep this file true.** When a page moves, or an account is gone, renamed or replaced, fix its row
 in the same PR as the run's plan. To find a new one, open the school's athletics account and click
 its "following" count. Recheck the "no official account" lines each fall. A new high school in the
@@ -80,8 +123,10 @@ ones cannot be read unless the user follows them: report them as unchecked.
 
 ## Cannon
 
-- **Website:** <https://www.cannonschool.org/news-and-stories>. It has had no signing posts. The
-  school announces on Instagram, so its accounts matter most here.
+- **Website:** <https://www.cannonschool.org/news-and-stories>. It posted its fall signing day in
+  late 2026, naming seven seniors:
+  <https://www.cannonschool.org/news-and-stories/in-the-news-details/~board/cannon-news-cougar-news-internal-sources/post/seven-cannon-seniors-celebrate-fall-signing-day>.
+  The school also announces on Instagram.
 - **Main:** [cannonathletics](https://www.instagram.com/cannonathletics/)
 
 | Sport | Account |
@@ -193,7 +238,8 @@ way back to the start date: it carries every sport.
 ## Charlotte Latin
 
 - **Website:** <https://clshawks.com/>, with a named post each November, February and late April. The
-  best signing source of any school. Its header links the team accounts below.
+  best signing source of any school. Its header links the team accounts below. Open each senior's bio
+  on the team pages too: it can say "<college> commit" before any signing post does.
 - **Main:** [cl_hawks](https://www.instagram.com/cl_hawks/)
 
 | Sport | Account |
@@ -288,8 +334,9 @@ No official account found for any other sport.
 ## Providence Day
 
 - **Website:** "Alumni at the Next Level",
-  <https://www.pdschargers.com/more/honors-hall-of-fame-wells-fargo-cup/>, and the news board,
-  <https://www.providenceday.org/pd-communications/news-media>.
+  <https://www.pdschargers.com/more/honors-hall-of-fame-wells-fargo-cup/>; the athletics site's own
+  news, <https://www.pdschargers.com/>, which posts each signing ceremony with every name; and the news
+  board, <https://www.providenceday.org/pd-communications/news-media>.
 - **Main:** [pds.chargers](https://www.instagram.com/pds.chargers/) (not `pdsathletics`, which is
   Princeton Day School)
 
@@ -321,8 +368,9 @@ The PD Sports Network account (`pdsportsnetwork`) is a student-run media club, s
 ## SouthLake Christian
 
 - **Website:** <https://www.southlakechristian.org/athletics>. No signing post has been found there.
-- **Main:** [southlakechristian](https://www.instagram.com/southlakechristian/), the school's own
-  account. No athletics account in use was found (`southlakeeagles` stopped in 2013).
+- **Main:** [slca_athletics](https://www.instagram.com/slca_athletics/), which posts the signing days;
+  the school's own account is [southlakechristian](https://www.instagram.com/southlakechristian/).
+  (`southlakeeagles` stopped in 2013.)
 
 | Sport | Account |
 |---|---|

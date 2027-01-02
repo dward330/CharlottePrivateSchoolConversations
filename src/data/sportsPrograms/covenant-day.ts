@@ -232,7 +232,7 @@ export const covenantDay: SportsProgram = {
       { sport: 'Tennis', match: ['Tennis'] },
     ],
     realityCheck:
-      'The pipeline reaches many sports, but rarely the top levels. Commitments span ten sports. But outside field hockey, the highest level is Division I mid-major (Division I programs outside the biggest conferences). Those placements: Louisiana Tech · East Carolina · UNC Charlotte in softball and football · Appalachian State in basketball and baseball · Queens · Gardner-Webb · Wofford. That also explains the absence of NIL activity and top-100 recruiting rankings, which track Power 4 football and basketball pipelines.',
+      'The pipeline reaches many sports, but rarely the top levels. The 2024–26 commitments span ten sports. But outside field hockey, the highest level is Division I mid-major (Division I programs outside the biggest conferences). Those placements: Louisiana Tech · East Carolina · UNC Charlotte in softball and football · Appalachian State in basketball and baseball · Queens · Gardner-Webb · Wofford. That also explains the absence of NIL activity and top-100 recruiting rankings, which track Power 4 football and basketball pipelines.',
     rankedRecruits:
       'No recruit listed here has a published national top-100 ranking. The two best-covered recruits are Emily Eaton ’24 and Michael Marcus Jr ’24. Eaton was 2023 NCISAA Player of the Year and NC Player of the Year per Max Field Hockey, and signed with a top-10-ranked Louisville program. Marcus, a 6′9″ forward, chose Appalachian State after NC state-level coverage.',
     roster: [
@@ -271,9 +271,14 @@ export const covenantDay: SportsProgram = {
       { cls: "'26", name: 'Luke Thompson', sport: 'Basketball', college: 'Macalester', conf: 'MIAC', level: 'D3' },
       { cls: "'26", name: 'Jalen Boyd', sport: 'Baseball', college: 'Paul D. Camp CC', conf: 'NJCAA', level: 'JUCO' },
       { cls: "'26", name: 'Matthew Dorsey', sport: 'Baseball', college: 'Wake Tech CC', conf: 'NJCAA', level: 'JUCO' },
+      // Class of 2027 — public commitments, verbal or signed; not in the funnel or the window Compare rows
+      { cls: "'27", name: 'Ethan Frazier', sport: 'Baseball', college: 'Erskine', conf: 'Conference Carolinas', level: 'D2' },
+      { cls: "'27", name: 'Ann Randolph Bryan', sport: 'Field Hockey', college: 'Hamilton', conf: 'NESCAC', level: 'D3' },
+      { cls: "'27", name: 'Anne Gordon Smith', sport: 'Swimming', college: 'Dickinson', conf: 'Centennial', level: 'D3' },
+      { cls: "'27", name: 'Ben Keefer', sport: 'Volleyball', college: 'Calvin', conf: 'MCVL', level: 'D3' },
     ],
     rosterNote:
-      'Compiled from the school’s own Lions News signing articles (September 2024 through April 2026) and its Lions Beyond CDS alumni lists. Each row shows the college the athlete went to out of Covenant Day. This site confirmed the levels and conferences for each college. JUCO = junior college, a two-year college.',
+      'The 2024–26 rows come from the school’s own Lions News signing articles (September 2024 through April 2026) and its Lions Beyond CDS alumni lists. Each of those rows shows the college the athlete went to out of Covenant Day. This site confirmed the levels and conferences for each college. JUCO = junior college, a two-year college. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.',
     sources: [
       {
         label: 'covenantday.org — 2 student-athletes commit to D1 schools (Eaton, Marcus)',
@@ -295,6 +300,11 @@ export const covenantDay: SportsProgram = {
       { label: 'Wisconsin Lutheran — 2025 football roster (Jakota Hase)', url: 'https://wlcsports.com/sports/football/roster/2025' },
       { label: 'Appalachian State — 2026 baseball roster (Grant Gardner)', url: 'https://appstatesports.com/sports/baseball/roster/2026' },
       { label: 'Charlotte — 2025 football roster (Chris Rivens)', url: 'https://charlotte49ers.com/sports/football/roster/2025' },
+      { label: 'Covenant Day on Instagram — fall signees, November 2026', url: 'https://www.instagram.com/p/Dfp4kwzqqnd/' },
+      { label: 'Charlotte Observer via Yahoo — fall signing list, November 2026', url: 'https://sports.yahoo.com/articles/where-charlotte-area-high-school-103000087.html' },
+      { label: 'On Deck Academy — college commitments (Frazier)', url: 'https://ondeckacademy.com/on-deck-os-college-commitments/' },
+      { label: 'Perfect Game — Erskine commitments (Frazier)', url: 'https://www.perfectgame.org/College/CollegeCommitments.aspx?college=1926' },
+      { label: 'Calvin — men’s volleyball in the MCVL preseason poll', url: 'https://calvinknights.com/news/2025/12/10/calvin-mens-volleyball-picked-seventh-in-mcvl-preseason-poll.aspx' },
     ],
   },
 

@@ -268,9 +268,13 @@ export const carmelChristian: SportsProgram = {
       { cls: "'24", name: 'Jazmyne Slay', sport: 'Volleyball', college: 'Winston-Salem State', conf: 'CIAA', level: 'D2' },
       { cls: "'24", name: 'Owen Akers', sport: 'Tennis', college: 'Johns Hopkins', conf: 'Centennial', level: 'D3' },
       { cls: "'24", name: 'Cole Bryant', sport: 'Golf', college: 'Randolph-Macon', conf: 'ODAC', level: 'D3' },
+      // Class of 2027 — public commitments, verbal or signed; not in the funnel or the window Compare rows
+      { cls: "'27", name: 'Mason Frey', sport: 'Boys Soccer', college: 'Navy', conf: 'Patriot', level: 'D1' },
+      { cls: "'27", name: 'Sophie Lorraine', sport: 'Swimming', college: 'Carson-Newman', conf: 'SAC', level: 'D2' },
+      { cls: "'27", name: 'Cailyn Houghton', sport: 'Acrobatics & Tumbling', college: 'Gannon', conf: 'PSAC', level: 'D2' },
     ],
     rosterNote:
-      'Every row is from the school’s own "Next Steps" signee list or its signing-day and news posts. This site added the level labels (P4 / D1 / D2 / D3 / NAIA) and conferences from each college’s status. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2026 rows are the signees the school has announced so far. The school’s list for that class is not yet published.',
+      'Every row is from the school’s own "Next Steps" signee list or its signing-day and news posts. This site added the level labels (P4 / D1 / D2 / D3 / NAIA) and conferences from each college’s status. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2026 rows are the signees the school has announced so far. The school’s list for that class is not yet published. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.',
     sources: [
       { label: 'carmelchristianathletics.org — Next Steps (college commits)', url: NEXT_STEPS },
       {
@@ -280,6 +284,9 @@ export const carmelChristian: SportsProgram = {
       { label: 'carmelchristian.org — James Wood commits to WVU Tech', url: 'https://www.carmelchristian.org/apps/news/show_news.jsp?REC_ID=1030111&id=0' },
       { label: 'South Carolina — men’s tennis roster (Gabe Avram)', url: 'https://gamecocksonline.com/sports/mten/roster/' },
       { label: 'HighSchoolOT — NC boys tennis recruiting tracker', url: 'https://www.highschoolot.com/story/north-carolina-high-school-boys-tennis-recruiting-tracker/21296827/' },
+      { label: 'Carmel Christian on Instagram — signing day, November 10, 2026', url: 'https://www.instagram.com/p/Dfk0oP1DEkx/' },
+      { label: 'Charlotte Soccer Academy — Class of 2027 commitments (Frey)', url: 'https://charlottesocceracademy.com/commitments-and-alumni/' },
+      { label: 'Gannon — acrobatics & tumbling is an NCAA championship sport', url: 'https://gannonsports.com/news/2026/1/16/general-gannon-celebrates-ncaa-championship-status-for-acrobatics-tumbling.aspx' },
     ],
   },
 

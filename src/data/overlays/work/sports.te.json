@@ -256,12 +256,12 @@
       "t": "2024–26 బ్యాచ్‌లలో 39 Division I commitments, వాటిలో 16 Power 4 — మరియు ఏ క్రీడ ఏ స్థాయికి దారితీస్తుందో చూపే వివరణ."
     },
     {
-      "text": "Built from the school’s official \"Alumni at the Next Level\" list. This site added the division and conference labels from each college’s NCAA status.",
-      "of": "94c48bb0",
+      "text": "The 2024–26 rows come from the school’s official \"Alumni at the Next Level\" list. This site added the division and conference labels from each college’s NCAA status.",
+      "of": "be1b510d",
       "at": [
         "providence-day:pipeline.subhead"
       ],
-      "t": "పాఠశాల అధికారిక \"Alumni at the Next Level\" జాబితా ఆధారంగా రూపొందించబడింది. ఒక్కో కళాశాల NCAA హోదా ఆధారంగా division మరియు conference పేర్లను ఈ సైట్ చేర్చింది."
+      "t": "2024–26 వరుసలు పాఠశాల అధికారిక \"Alumni at the Next Level\" జాబితా నుంచి వచ్చినవి. ఒక్కో కళాశాల NCAA హోదా ఆధారంగా division మరియు conference పేర్లను ఈ సైట్ చేర్చింది."
     },
     {
       "text": "Committed to college athletics",
@@ -344,20 +344,14 @@
       "t": "Power 4"
     },
     {
-      "text": "(SEC · Big Ten · ACC · Big 12)",
-      "of": "851e32c5",
+      "text": "(SEC · Big Ten · ACC · Big 12, plus Notre Dame)",
+      "of": "b6dc9a76",
       "at": [
         "providence-day:pipeline.funnel[2].hint",
-        "charlotte-latin:pipeline.funnel[2].hint",
-        "charlotte-country-day:pipeline.funnel[2].hint",
-        "covenant-day:pipeline.funnel[2].hint",
-        "davidson-day:pipeline.funnel[2].hint",
-        "carmel-christian:pipeline.funnel[2].hint",
-        "hickory-grove-christian:pipeline.funnel[2].hint",
-        "gaston-day:pipeline.funnel[2].hint",
-        "southlake-christian:pipeline.funnel[2].hint"
+        "charlotte-christian:pipeline.funnel[2].hint",
+        "cannon:pipeline.funnel[2].hint"
       ],
-      "t": "(SEC · Big Ten · ACC · Big 12)"
+      "t": "(SEC · Big Ten · ACC · Big 12, అదనంగా Notre Dame)"
     },
     {
       "text": "The full D1 count may well be higher than this one. For a single senior class, the school’s own graphic shows 31 future NCAA student-athletes across 15 sports and 24 colleges. The 2026–27 profile puts the Class of 2026 at 31 college athletes, 13 of them at Division I. An offer is also not a commitment. One top recruit can hold 7–8 Power 4 offers but makes one commitment. Of the 16 P4 commits, the ACC has 9, the Big Ten 4 and the SEC 3. The Big 12 has none in this window.",
@@ -419,12 +413,15 @@
         "providence-day:pipeline.roster[93].sport",
         "providence-day:pipeline.roster[94].sport",
         "providence-day:pipeline.roster[95].sport",
+        "providence-day:pipeline.roster[97].sport",
         "charlotte-latin:pipeline.roster[6].sport",
         "charlotte-latin:pipeline.roster[19].sport",
         "charlotte-latin:pipeline.roster[31].sport",
         "charlotte-latin:pipeline.roster[37].sport",
         "charlotte-latin:pipeline.roster[47].sport",
         "charlotte-latin:pipeline.roster[60].sport",
+        "charlotte-latin:pipeline.roster[67].sport",
+        "charlotte-latin:pipeline.roster[71].sport",
         "charlotte-latin:coaching.tenure[7].role",
         "charlotte-christian:pipeline.roster[0].sport",
         "charlotte-christian:pipeline.roster[1].sport",
@@ -444,6 +441,7 @@
         "charlotte-christian:pipeline.roster[39].sport",
         "charlotte-christian:pipeline.roster[40].sport",
         "charlotte-christian:pipeline.roster[42].sport",
+        "charlotte-christian:pipeline.roster[53].sport",
         "charlotte-catholic:pipeline.roster[3].sport",
         "charlotte-catholic:pipeline.roster[4].sport",
         "charlotte-catholic:pipeline.roster[5].sport",
@@ -455,6 +453,8 @@
         "charlotte-catholic:pipeline.roster[26].sport",
         "charlotte-catholic:pipeline.roster[39].sport",
         "charlotte-catholic:pipeline.roster[50].sport",
+        "charlotte-catholic:pipeline.roster[66].sport",
+        "charlotte-catholic:pipeline.roster[67].sport",
         "charlotte-country-day:pipeline.roster[20].sport",
         "cannon:pipeline.roster[0].sport",
         "cannon:pipeline.roster[1].sport",
@@ -503,6 +503,10 @@
         "providence-day:pipeline.roster[56].sport",
         "providence-day:pipeline.roster[72].sport",
         "providence-day:pipeline.roster[92].sport",
+        "providence-day:pipeline.roster[99].sport",
+        "providence-day:pipeline.roster[100].sport",
+        "providence-day:pipeline.roster[101].sport",
+        "providence-day:pipeline.roster[105].sport",
         "charlotte-latin:pipeline.roster[1].sport",
         "charlotte-latin:pipeline.roster[2].sport",
         "charlotte-latin:pipeline.roster[22].sport",
@@ -517,6 +521,8 @@
         "charlotte-latin:pipeline.roster[58].sport",
         "charlotte-latin:pipeline.roster[59].sport",
         "charlotte-latin:pipeline.roster[63].sport",
+        "charlotte-latin:pipeline.roster[64].sport",
+        "charlotte-latin:pipeline.roster[69].sport",
         "charlotte-christian:pipeline.roster[21].sport",
         "charlotte-country-day:pipeline.roster[0].sport",
         "charlotte-country-day:pipeline.roster[1].sport",
@@ -528,9 +534,12 @@
         "charlotte-country-day:pipeline.roster[31].sport",
         "charlotte-country-day:pipeline.roster[43].sport",
         "charlotte-country-day:pipeline.roster[45].sport",
+        "charlotte-country-day:pipeline.roster[51].sport",
         "cannon:pipeline.roster[2].sport",
         "cannon:pipeline.roster[27].sport",
+        "covenant-day:pipeline.roster[37].sport",
         "davidson-day:pipeline.roster[10].sport",
+        "carmel-christian:pipeline.roster[21].sport",
         "gaston-day:pipeline.roster[3].sport",
         "southlake-christian:coaching.tenure[10].role"
       ],
@@ -574,9 +583,12 @@
         "providence-day:pipeline.roster[78].sport",
         "providence-day:pipeline.roster[79].sport",
         "providence-day:pipeline.roster[80].sport",
+        "charlotte-latin:pipeline.roster[70].sport",
         "charlotte-country-day:pipeline.roster[36].sport",
         "charlotte-country-day:pipeline.roster[41].sport",
-        "covenant-day:pipeline.roster[0].sport"
+        "charlotte-country-day:pipeline.roster[48].sport",
+        "covenant-day:pipeline.roster[0].sport",
+        "covenant-day:pipeline.roster[36].sport"
       ],
       "t": "Field Hockey"
     },
@@ -592,6 +604,7 @@
         "charlotte-latin:pipeline.roster[5].sport",
         "charlotte-latin:pipeline.roster[15].sport",
         "charlotte-latin:pipeline.roster[23].sport",
+        "charlotte-latin:pipeline.roster[66].sport",
         "charlotte-christian:pipeline.roster[24].sport",
         "charlotte-christian:pipeline.roster[27].sport",
         "charlotte-christian:pipeline.roster[45].sport",
@@ -601,7 +614,9 @@
         "charlotte-catholic:pipeline.roster[17].sport",
         "charlotte-country-day:pipeline.roster[38].sport",
         "carmel-christian:pipeline.roster[9].sport",
-        "carmel-christian:pipeline.roster[19].sport"
+        "carmel-christian:pipeline.roster[19].sport",
+        "hickory-grove-christian:pipeline.roster[9].sport",
+        "southlake-christian:pipeline.roster[6].sport"
       ],
       "t": "Golf"
     },
@@ -616,6 +631,7 @@
         "providence-day:pipeline.roster[69].sport",
         "providence-day:pipeline.roster[70].sport",
         "charlotte-latin:pipeline.roster[11].sport",
+        "charlotte-country-day:pipeline.roster[50].sport",
         "cannon:pipeline.roster[9].sport",
         "cannon:pipeline.roster[13].sport",
         "cannon:pipeline.roster[14].sport",
@@ -625,7 +641,9 @@
         "cannon:pipeline.roster[21].sport",
         "cannon:pipeline.roster[22].sport",
         "cannon:pipeline.roster[28].sport",
-        "southlake-christian:pipeline.roster[1].sport"
+        "cannon:pipeline.roster[34].sport",
+        "southlake-christian:pipeline.roster[1].sport",
+        "southlake-christian:pipeline.roster[7].sport"
       ],
       "t": "Boys Lacrosse"
     },
@@ -639,9 +657,12 @@
         "providence-day:pipeline.roster[38].sport",
         "providence-day:pipeline.roster[44].sport",
         "providence-day:pipeline.roster[75].sport",
+        "providence-day:pipeline.roster[98].sport",
         "charlotte-latin:pipeline.roster[41].sport",
         "charlotte-latin:pipeline.roster[56].sport",
         "charlotte-latin:pipeline.roster[62].sport",
+        "charlotte-christian:pipeline.roster[52].sport",
+        "charlotte-christian:pipeline.roster[56].sport",
         "charlotte-country-day:pipeline.roster[3].sport",
         "charlotte-country-day:pipeline.roster[29].sport",
         "charlotte-country-day:pipeline.roster[30].sport",
@@ -663,6 +684,7 @@
         "hickory-grove-christian:coaching.tenure[1].role",
         "gaston-day:pipeline.roster[0].sport",
         "southlake-christian:pipeline.roster[4].sport",
+        "southlake-christian:pipeline.roster[5].sport",
         "southlake-christian:coaching.tenure[0].role"
       ],
       "t": "బాలుర బాస్కెట్‌బాల్"
@@ -683,6 +705,7 @@
         "cannon:coaching.tenure[4].role",
         "covenant-day:pipeline.roster[16].sport",
         "covenant-day:pipeline.roster[30].sport",
+        "covenant-day:pipeline.roster[38].sport",
         "davidson-day:pipeline.roster[11].sport",
         "davidson-day:pipeline.roster[12].sport",
         "carmel-christian:pipeline.roster[17].sport",
@@ -699,11 +722,15 @@
         "providence-day:pipeline.roster[17].sport",
         "providence-day:pipeline.roster[45].sport",
         "providence-day:pipeline.roster[66].sport",
+        "providence-day:pipeline.roster[102].sport",
+        "providence-day:pipeline.roster[103].sport",
         "charlotte-latin:pipeline.roster[18].sport",
         "charlotte-latin:pipeline.roster[20].sport",
         "charlotte-latin:pipeline.roster[26].sport",
         "charlotte-latin:pipeline.roster[30].sport",
         "charlotte-latin:pipeline.roster[61].sport",
+        "charlotte-latin:pipeline.roster[65].sport",
+        "charlotte-latin:pipeline.roster[68].sport",
         "charlotte-christian:pipeline.roster[6].sport",
         "charlotte-christian:pipeline.roster[7].sport",
         "charlotte-christian:pipeline.roster[12].sport",
@@ -712,6 +739,8 @@
         "charlotte-christian:pipeline.roster[37].sport",
         "charlotte-christian:pipeline.roster[38].sport",
         "charlotte-christian:pipeline.roster[48].sport",
+        "charlotte-christian:pipeline.roster[49].sport",
+        "charlotte-christian:pipeline.roster[51].sport",
         "charlotte-catholic:pipeline.roster[0].sport",
         "charlotte-catholic:pipeline.roster[1].sport",
         "charlotte-catholic:pipeline.roster[2].sport",
@@ -727,6 +756,13 @@
         "charlotte-catholic:pipeline.roster[52].sport",
         "charlotte-catholic:pipeline.roster[55].sport",
         "charlotte-catholic:pipeline.roster[56].sport",
+        "charlotte-catholic:pipeline.roster[65].sport",
+        "charlotte-catholic:pipeline.roster[68].sport",
+        "charlotte-catholic:pipeline.roster[69].sport",
+        "charlotte-catholic:pipeline.roster[70].sport",
+        "charlotte-catholic:pipeline.roster[74].sport",
+        "charlotte-catholic:pipeline.roster[75].sport",
+        "charlotte-catholic:pipeline.roster[76].sport",
         "charlotte-country-day:pipeline.roster[5].sport",
         "charlotte-country-day:pipeline.roster[9].sport",
         "charlotte-country-day:pipeline.roster[10].sport",
@@ -739,6 +775,7 @@
         "covenant-day:pipeline.roster[28].sport",
         "covenant-day:pipeline.roster[33].sport",
         "covenant-day:pipeline.roster[34].sport",
+        "covenant-day:pipeline.roster[35].sport",
         "carmel-christian:pipeline.roster[1].sport",
         "carmel-christian:pipeline.roster[6].sport",
         "carmel-christian:pipeline.roster[8].sport",
@@ -749,8 +786,10 @@
         "hickory-grove-christian:pipeline.roster[3].sport",
         "hickory-grove-christian:pipeline.roster[4].sport",
         "hickory-grove-christian:pipeline.roster[6].sport",
+        "hickory-grove-christian:pipeline.roster[8].sport",
         "southlake-christian:pipeline.roster[2].sport",
         "southlake-christian:pipeline.roster[3].sport",
+        "southlake-christian:pipeline.roster[9].sport",
         "southlake-christian:coaching.tenure[1].role"
       ],
       "t": "బేస్‌బాల్"
@@ -762,12 +801,16 @@
         "providence-day:pipeline.roster[25].sport",
         "providence-day:pipeline.roster[51].sport",
         "providence-day:pipeline.roster[52].sport",
+        "providence-day:pipeline.roster[104].sport",
         "charlotte-latin:pipeline.roster[28].sport",
         "charlotte-latin:pipeline.roster[29].sport",
         "charlotte-latin:pipeline.roster[51].sport",
         "charlotte-latin:pipeline.roster[52].sport",
         "charlotte-latin:pipeline.roster[57].sport",
         "charlotte-country-day:pipeline.roster[21].sport",
+        "charlotte-country-day:pipeline.roster[49].sport",
+        "cannon:pipeline.roster[30].sport",
+        "cannon:pipeline.roster[35].sport",
         "davidson-day:pipeline.roster[4].sport",
         "davidson-day:pipeline.roster[5].sport"
       ],
@@ -787,10 +830,12 @@
         "charlotte-latin:pipeline.roster[36].sport",
         "charlotte-christian:pipeline.roster[28].sport",
         "charlotte-country-day:pipeline.roster[37].sport",
+        "cannon:pipeline.roster[33].sport",
         "davidson-day:pipeline.roster[15].sport",
         "davidson-day:pipeline.roster[16].sport",
         "davidson-day:pipeline.roster[19].sport",
         "davidson-day:pipeline.roster[20].sport",
+        "carmel-christian:pipeline.roster[20].sport",
         "hickory-grove-christian:coaching.tenure[6].role",
         "southlake-christian:coaching.tenure[5].role"
       ],
@@ -801,14 +846,19 @@
       "of": "3d1c7bf4",
       "at": [
         "providence-day:pipeline.roster[28].sport",
+        "providence-day:pipeline.roster[96].sport",
         "charlotte-latin:pipeline.roster[32].sport",
         "charlotte-latin:pipeline.roster[38].sport",
         "charlotte-latin:pipeline.roster[39].sport",
         "charlotte-christian:pipeline.roster[8].sport",
         "charlotte-christian:pipeline.roster[11].sport",
         "charlotte-catholic:pipeline.roster[48].sport",
+        "charlotte-catholic:pipeline.roster[73].sport",
+        "cannon:pipeline.roster[32].sport",
         "covenant-day:pipeline.roster[25].sport",
-        "covenant-day:pipeline.roster[27].sport"
+        "covenant-day:pipeline.roster[27].sport",
+        "hickory-grove-christian:pipeline.roster[7].sport",
+        "southlake-christian:pipeline.roster[8].sport"
       ],
       "t": "Softball"
     },
@@ -831,6 +881,8 @@
         "charlotte-christian:pipeline.roster[22].sport",
         "charlotte-christian:pipeline.roster[25].sport",
         "charlotte-christian:pipeline.roster[41].sport",
+        "charlotte-christian:pipeline.roster[50].sport",
+        "cannon:pipeline.roster[31].sport",
         "covenant-day:pipeline.roster[2].sport",
         "davidson-day:pipeline.roster[6].sport",
         "davidson-day:pipeline.roster[7].sport",
@@ -845,6 +897,8 @@
         "providence-day:pipeline.roster[57].sport",
         "providence-day:pipeline.roster[58].sport",
         "providence-day:pipeline.roster[73].sport",
+        "davidson-day:pipeline.roster[21].sport",
+        "davidson-day:pipeline.roster[22].sport",
         "southlake-christian:coaching.tenure[11].role"
       ],
       "t": "Boys Tennis"
@@ -864,17 +918,18 @@
       "at": [
         "providence-day:pipeline.roster[85].sport",
         "charlotte-country-day:coaching.tenure[1].role",
+        "cannon:pipeline.roster[29].sport",
         "southlake-christian:coaching.tenure[12].role"
       ],
       "t": "బాలికల టెన్నిస్"
     },
     {
-      "text": "This site added the level labels (P4 / D1 / D2 / D3) and conferences from each college’s NCAA status. These labels are not on the school’s list. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or the Power 4 and Division I rows until those athletes sign.",
-      "of": "86dabb58",
+      "text": "This site added the level labels (P4 / D1 / D2 / D3) and conferences from each college’s NCAA status. These labels are not on the school’s list. P4 = SEC · Big Ten · ACC · Big 12, plus Notre Dame. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "ba417bae",
       "at": [
         "providence-day:pipeline.rosterNote"
       ],
-      "t": "ఒక్కో కళాశాల NCAA హోదా ఆధారంగా స్థాయి పేర్లను (P4 / D1 / D2 / D3) మరియు conferencesను ఈ సైట్ చేర్చింది. ఈ పేర్లు పాఠశాల జాబితాలో లేవు. P4 = SEC · Big Ten · ACC · Big 12. 2027 బ్యాచ్ వరుసలు బహిరంగ మౌఖిక commitments, అప్పటికే ప్రకటించినవి కాబట్టి జాబితాలో ఉన్నాయి. ఆ క్రీడాకారులు సంతకం చేసేవరకు ఈ వరుసలను ఫన్నెల్‌లో, క్రీడల వారీ బార్లలో లేదా Power 4 మరియు Division I వరుసలలో లెక్కించరు."
+      "t": "ఒక్కో కళాశాల NCAA హోదా ఆధారంగా స్థాయి పేర్లను (P4 / D1 / D2 / D3) మరియు conferencesను ఈ సైట్ చేర్చింది. ఈ పేర్లు పాఠశాల జాబితాలో లేవు. P4 = SEC · Big Ten · ACC · Big 12, అదనంగా Notre Dame. 2027 బ్యాచ్ వరుసలు బహిరంగ commitment ఉన్న ప్రస్తుత సీనియర్లవి, అది మౌఖికమైనా సంతకం చేసినదైనా. ఈ బ్యాచ్ గ్రాడ్యుయేట్ అయ్యేవరకు ఈ వరుసలను ఫన్నెల్‌లో, క్రీడల వారీ బార్లలో, లేదా Power 4, Division I మరియు అన్ని స్థాయిల పోలిక వరుసలలో లెక్కించరు. వీటిని \"ప్రస్తుత సీనియర్ల commitments\" వరుసలో లెక్కిస్తారు."
     },
     {
       "text": "Four pros — an NFL top-10 pick, two NBA players and a Team USA Olympian — atop an NC-record run of Gatorade Players of the Year.",
@@ -2014,12 +2069,27 @@
       "t": "2024–26లో 63 కళాశాల commitments, వాటిలో 22 Division I మరియు 8 Power 4 — స్విమ్మింగ్ మరియు బాలికల lacrosse నాయకత్వం వహించే మార్గం."
     },
     {
-      "text": "Swimming alone produced eight Division I commits and four Power 4, to North Carolina, Tennessee, Northwestern and Cal. Football produced two Division I commits, Neil Salvage to South Carolina and Matthew Barber to Georgetown.",
-      "of": "241d7005",
+      "text": "In the Classes of 2024–26, swimming alone produced eight Division I commits and four Power 4, to North Carolina, Tennessee, Northwestern and Cal. Football produced two Division I commits in those classes, Neil Salvage to South Carolina and Matthew Barber to Georgetown.",
+      "of": "2c87a8b9",
       "at": [
         "charlotte-latin:pipeline.subhead"
       ],
-      "t": "ఒక్క స్విమ్మింగ్ మాత్రమే ఎనిమిది Division I commitments మరియు నాలుగు Power 4 అందించింది — North Carolina, Tennessee, Northwestern మరియు Calకి. football రెండు Division I commitments అందించింది: Neil Salvage, South Carolinaకి, మరియు Matthew Barber, Georgetownకి."
+      "t": "2024–26 బ్యాచ్‌లలో ఒక్క స్విమ్మింగ్ మాత్రమే ఎనిమిది Division I commitments మరియు నాలుగు Power 4 అందించింది — North Carolina, Tennessee, Northwestern మరియు Calకి. ఆ బ్యాచ్‌లలో football రెండు Division I commitments అందించింది: Neil Salvage, South Carolinaకి, మరియు Matthew Barber, Georgetownకి."
+    },
+    {
+      "text": "(SEC · Big Ten · ACC · Big 12)",
+      "of": "851e32c5",
+      "at": [
+        "charlotte-latin:pipeline.funnel[2].hint",
+        "charlotte-country-day:pipeline.funnel[2].hint",
+        "covenant-day:pipeline.funnel[2].hint",
+        "davidson-day:pipeline.funnel[2].hint",
+        "carmel-christian:pipeline.funnel[2].hint",
+        "hickory-grove-christian:pipeline.funnel[2].hint",
+        "gaston-day:pipeline.funnel[2].hint",
+        "southlake-christian:pipeline.funnel[2].hint"
+      ],
+      "t": "(SEC · Big Ten · ACC · Big 12)"
     },
     {
       "text": "Thirty-four of the 63 commitments, roughly 54%, are to NCAA Division III programs. They are concentrated in academically selective conferences (NESCAC, UAA, ODAC, NCAC). Latin celebrates its signees at three events each year and publishes every name. The Class of 2026’s 25 commitments are the most of any Latin class since at least 2008. The count includes three signees to college dance and cheer teams, which sit outside the NCAA divisions shown here.",
@@ -2030,12 +2100,12 @@
       "t": "63 commitmentsలో ముప్పై నాలుగు, దాదాపు 54%, NCAA Division III కార్యక్రమాలకు. ఇవి విద్యాపరంగా ఎంపిక ఆధారిత conferencesలో (NESCAC, UAA, ODAC, NCAC) కేంద్రీకృతమై ఉన్నాయి. Latin ప్రతి సంవత్సరం మూడు కార్యక్రమాల్లో తన signeesను సత్కరిస్తుంది మరియు ప్రతి పేరును ప్రచురిస్తుంది. 2026 బ్యాచ్ యొక్క 25 commitments కనీసం 2008 నుంచి ఏ Latin బ్యాచ్‌కైనా అత్యధికం. ఈ లెక్కలో కళాశాల dance మరియు cheer జట్లకు సంతకం చేసిన ముగ్గురు కూడా ఉన్నారు, ఇవి ఇక్కడ చూపిన NCAA విభాగాల వెలుపల ఉంటాయి."
     },
     {
-      "text": "Latin’s Division I pipeline runs through the pool and the girls’ lacrosse field. Swimming produced eight D1 commits and girls’ lacrosse four. Between them, swimming and girls’ lacrosse account for six of the eight Power 4 signees. Football produced two Division I commits, despite the program’s twelve state titles. For most Latin families, the realistic outcome is still a Division III place at an academically strong college. These colleges recur on the signing lists: Washington & Lee · Emory · Case Western · Denison · Hampden-Sydney.",
-      "of": "6b5bbe0a",
+      "text": "Latin’s Division I pipeline runs through the pool and the girls’ lacrosse field. In the Classes of 2024–26, swimming produced eight D1 commits and girls’ lacrosse four. Between them, swimming and girls’ lacrosse account for six of the eight Power 4 signees. Football produced two Division I commits in those classes, despite the program’s twelve state titles. For most Latin families, the realistic outcome is still a Division III place at an academically strong college. These colleges recur on the signing lists: Washington & Lee · Emory · Case Western · Denison · Hampden-Sydney.",
+      "of": "2c2ea1a2",
       "at": [
         "charlotte-latin:pipeline.realityCheck"
       ],
-      "t": "Latin Division I మార్గం స్విమ్మింగ్ పూల్ మరియు బాలికల lacrosse మైదానం గుండా సాగుతుంది. స్విమ్మింగ్ ఎనిమిది D1 commitments, బాలికల lacrosse నాలుగు అందించాయి. స్విమ్మింగ్, బాలికల lacrosse కలిసి ఎనిమిది Power 4 signeesలో ఆరుగురిని అందించాయి. కార్యక్రమానికి పన్నెండు రాష్ట్ర టైటిళ్లు ఉన్నప్పటికీ, football రెండు Division I commitments అందించింది. చాలా Latin కుటుంబాలకు వాస్తవిక ఫలితం ఇప్పటికీ విద్యాపరంగా బలమైన కళాశాలలో Division III స్థానమే. ఈ కళాశాలలు signing జాబితాలలో పదేపదే కనిపిస్తాయి: Washington & Lee · Emory · Case Western · Denison · Hampden-Sydney."
+      "t": "Latin Division I మార్గం స్విమ్మింగ్ పూల్ మరియు బాలికల lacrosse మైదానం గుండా సాగుతుంది. 2024–26 బ్యాచ్‌లలో స్విమ్మింగ్ ఎనిమిది D1 commitments, బాలికల lacrosse నాలుగు అందించాయి. స్విమ్మింగ్, బాలికల lacrosse కలిసి ఎనిమిది Power 4 signeesలో ఆరుగురిని అందించాయి. కార్యక్రమానికి పన్నెండు రాష్ట్ర టైటిళ్లు ఉన్నప్పటికీ, ఆ బ్యాచ్‌లలో football రెండు Division I commitments అందించింది. చాలా Latin కుటుంబాలకు వాస్తవిక ఫలితం ఇప్పటికీ విద్యాపరంగా బలమైన కళాశాలలో Division III స్థానమే. ఈ కళాశాలలు signing జాబితాలలో పదేపదే కనిపిస్తాయి: Washington & Lee · Emory · Case Western · Denison · Hampden-Sydney."
     },
     {
       "text": "Wrestling is where Latin stands out nationally. Spear Gorelick ’26 was a 2025 National Prep All-American. He was seeded No. 6 nationally at 150 lbs before the 2026 National Prep Championships, and he reached 100 career wins before signing with Davidson. Freshman Jack Gilson also reached the national bracket at 138 lbs. In golf, Griffin Cheatwood was NCISAA medalist and Charlotte Observer Golfer of the Year. Aston Lee was CISAA Golfer of the Year. No Latin athlete currently appears in a 247Sports/On3/Rivals national top-100 for football or basketball.",
@@ -2081,7 +2151,8 @@
         "charlotte-country-day:pipeline.roster[33].sport",
         "charlotte-country-day:pipeline.roster[35].sport",
         "charlotte-country-day:pipeline.roster[39].sport",
-        "charlotte-country-day:pipeline.roster[40].sport"
+        "charlotte-country-day:pipeline.roster[40].sport",
+        "cannon:pipeline.roster[36].sport"
       ],
       "t": "Track / XC"
     },
@@ -2123,12 +2194,12 @@
       "t": "Tennis"
     },
     {
-      "text": "P4 = SEC · Big Ten · ACC · Big 12. Other marks the three Class of 2025 signees to college dance and cheer teams. Neither is an NCAA sport, so they count in the funnel total but not in the Division I or Power 4 counts. The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or the Power 4 and Division I rows until those athletes sign.",
-      "of": "2780719f",
+      "text": "P4 = SEC · Big Ten · ACC · Big 12. Other marks the three Class of 2025 signees to college dance and cheer teams. Neither is an NCAA sport, so they count in the funnel total but not in the Division I or Power 4 counts. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "ba850cbe",
       "at": [
         "charlotte-latin:pipeline.rosterNote"
       ],
-      "t": "P4 = SEC · Big Ten · ACC · Big 12. \"ఇతర\" ట్యాగ్ కళాశాల dance మరియు cheer జట్లకు సంతకం చేసిన 2025 బ్యాచ్‌లోని ముగ్గురిని సూచిస్తుంది. ఆ రెండింటిలో ఏదీ NCAA క్రీడ కాదు, కాబట్టి వారిని ఫన్నెల్ మొత్తంలో లెక్కిస్తారు కానీ Division I లేదా Power 4 సంఖ్యలలో లెక్కించరు. 2027 బ్యాచ్ వరుసలు బహిరంగ మౌఖిక commitments, అప్పటికే ప్రకటించినవి కాబట్టి జాబితాలో ఉన్నాయి. ఆ క్రీడాకారులు సంతకం చేసేవరకు ఈ వరుసలను ఫన్నెల్‌లో, క్రీడల వారీ బార్లలో లేదా Power 4 మరియు Division I వరుసలలో లెక్కించరు."
+      "t": "P4 = SEC · Big Ten · ACC · Big 12. \"ఇతర\" ట్యాగ్ కళాశాల dance మరియు cheer జట్లకు సంతకం చేసిన 2025 బ్యాచ్‌లోని ముగ్గురిని సూచిస్తుంది. ఆ రెండింటిలో ఏదీ NCAA క్రీడ కాదు, కాబట్టి వారిని ఫన్నెల్ మొత్తంలో లెక్కిస్తారు కానీ Division I లేదా Power 4 సంఖ్యలలో లెక్కించరు. 2027 బ్యాచ్ వరుసలు బహిరంగ commitment ఉన్న ప్రస్తుత సీనియర్లవి, అది మౌఖికమైనా సంతకం చేసినదైనా. ఈ బ్యాచ్ గ్రాడ్యుయేట్ అయ్యేవరకు ఈ వరుసలను ఫన్నెల్‌లో, క్రీడల వారీ బార్లలో, లేదా Power 4, Division I మరియు అన్ని స్థాయిల పోలిక వరుసలలో లెక్కించరు. వీటిని \"ప్రస్తుత సీనియర్ల commitments\" వరుసలో లెక్కిస్తారు."
     },
     {
       "text": "An NFL starting quarterback, an NBA three-point record-holder, and an LPGA golfer — with an NC Mr. Basketball among them.",
@@ -3003,15 +3074,6 @@
       "t": "(అన్ని విభాగాలు, 2024–26)"
     },
     {
-      "text": "(SEC · Big Ten · ACC · Big 12, plus Notre Dame)",
-      "of": "b6dc9a76",
-      "at": [
-        "charlotte-christian:pipeline.funnel[2].hint",
-        "cannon:pipeline.funnel[2].hint"
-      ],
-      "t": "(SEC · Big Ten · ACC · Big 12, అదనంగా Notre Dame)"
-    },
-    {
       "text": "The classes of 2024 and 2025 come from the school’s published \"Knights in College\" roster. That list does not yet include the Class of 2026, which is confirmed on the colleges’ own rosters and in the school’s announcements. At 75%, the Division I share of commitments is unusually high.",
       "of": "975743a9",
       "at": [
@@ -3020,12 +3082,12 @@
       "t": "2024 మరియు 2025 బ్యాచ్‌లు పాఠశాల ప్రచురించిన \"Knights in College\" జాబితా నుండి వచ్చాయి. ఆ జాబితాలో 2026 బ్యాచ్ ఇంకా చేరలేదు; అది కళాశాలల సొంత rosters మరియు పాఠశాల ప్రకటనల ద్వారా ధ్రువీకరించబడింది. 75%తో, commitmentsలో Division I వాటా అసాధారణంగా ఎక్కువ."
     },
     {
-      "text": "Football is the biggest source of college commits, with sixteen Division I commits. Among them are Jamal Rule to Nebraska and two service-academy signees: Henry Hulbert to Army and Vincent Rosen to Air Force. Football also has six of the eleven Power 4 signees. The other five come from five sports: baseball, wrestling, softball, lacrosse and track. Charlotte Christian sends athletes to college from many sports, not mostly from one.",
-      "of": "349372cb",
+      "text": "Football is the biggest source of college commits, with sixteen Division I commits in the Classes of 2024–26. Among them are Jamal Rule to Nebraska and two service-academy signees: Henry Hulbert to Army and Vincent Rosen to Air Force. Football also has six of the eleven Power 4 signees. The other five come from five sports: baseball, wrestling, softball, lacrosse and track. Charlotte Christian sends athletes to college from many sports, not mostly from one.",
+      "of": "c70f334f",
       "at": [
         "charlotte-christian:pipeline.realityCheck"
       ],
-      "t": "కళాశాల commitmentsకు అతిపెద్ద వనరు football, పదహారు Division I commitmentsతో. వాటిలో Nebraskaకి Jamal Rule, అలాగే సైనిక అకాడమీలకు ఇద్దరు signees ఉన్నారు: Armyకి Henry Hulbert మరియు Air Forceకి Vincent Rosen. పదకొండు మంది Power 4 signeesలో ఆరుగురు కూడా football నుంచే. మిగతా ఐదుగురు ఐదు క్రీడల నుంచి వచ్చారు: బేస్‌బాల్, రెజ్లింగ్, సాఫ్ట్‌బాల్, lacrosse మరియు track. Charlotte Christian ఎక్కువగా ఒకే క్రీడ నుంచి కాక, అనేక క్రీడల నుంచి క్రీడాకారులను కళాశాలకు పంపుతుంది."
+      "t": "కళాశాల commitmentsకు అతిపెద్ద వనరు football, 2024–26 బ్యాచ్‌లలో పదహారు Division I commitmentsతో. వాటిలో Nebraskaకి Jamal Rule, అలాగే సైనిక అకాడమీలకు ఇద్దరు signees ఉన్నారు: Armyకి Henry Hulbert మరియు Air Forceకి Vincent Rosen. పదకొండు మంది Power 4 signeesలో ఆరుగురు కూడా football నుంచే. మిగతా ఐదుగురు ఐదు క్రీడల నుంచి వచ్చారు: బేస్‌బాల్, రెజ్లింగ్, సాఫ్ట్‌బాల్, lacrosse మరియు track. Charlotte Christian ఎక్కువగా ఒకే క్రీడ నుంచి కాక, అనేక క్రీడల నుంచి క్రీడాకారులను కళాశాలకు పంపుతుంది."
     },
     {
       "text": "Bryce Young (’24, Notre Dame) was the No. 73 national recruit in the 247Sports Composite. Jamal Rule (’26, Nebraska) was the No. 31 prospect in North Carolina. The opposite case is the most useful one. Stephen Curry left in 2006 with no major-conference scholarship offer and 31 point guards ranked ahead of him. Virginia Tech, the college his father attended, offered him only a walk-on spot.",
@@ -3042,6 +3104,10 @@
         "charlotte-christian:pipeline.roster[13].sport",
         "charlotte-christian:pipeline.roster[30].sport",
         "charlotte-christian:pipeline.roster[43].sport",
+        "charlotte-christian:pipeline.roster[54].sport",
+        "charlotte-christian:pipeline.roster[55].sport",
+        "charlotte-christian:pipeline.roster[57].sport",
+        "charlotte-christian:pipeline.roster[58].sport",
         "charlotte-catholic:pipeline.roster[15].sport",
         "charlotte-catholic:pipeline.roster[19].sport",
         "charlotte-catholic:pipeline.roster[21].sport",
@@ -3054,6 +3120,10 @@
         "charlotte-catholic:pipeline.roster[43].sport",
         "charlotte-catholic:pipeline.roster[45].sport",
         "charlotte-catholic:pipeline.roster[54].sport",
+        "charlotte-catholic:pipeline.roster[58].sport",
+        "charlotte-catholic:pipeline.roster[61].sport",
+        "charlotte-catholic:pipeline.roster[71].sport",
+        "charlotte-catholic:pipeline.roster[83].sport",
         "covenant-day:pipeline.roster[12].sport"
       ],
       "t": "Lacrosse"
@@ -3067,12 +3137,12 @@
       "t": "Soccer & Track"
     },
     {
-      "text": "The school’s published commitment list runs through the Class of 2025. The Class of 2026 rows are confirmed on the colleges’ own rosters and in the school’s announcements. This site added the level labels and conferences from each college’s NCAA status. The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or the Power 4 and Division I rows until those athletes sign.",
-      "of": "52bd9e8f",
+      "text": "The school’s published commitment list runs through the Class of 2025. The Class of 2026 rows are confirmed on the colleges’ own rosters and in the school’s announcements. This site added the level labels and conferences from each college’s NCAA status. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "a112724e",
       "at": [
         "charlotte-christian:pipeline.rosterNote"
       ],
-      "t": "పాఠశాల ప్రచురించిన commitment జాబితా 2025 బ్యాచ్ వరకు ఉంది. 2026 బ్యాచ్ వరుసలు కళాశాలల సొంత rosters మరియు పాఠశాల ప్రకటనల ద్వారా ధ్రువీకరించబడ్డాయి. ఒక్కో కళాశాల NCAA హోదా ఆధారంగా స్థాయి పేర్లను మరియు conferencesను ఈ సైట్ చేర్చింది. 2027 బ్యాచ్ వరుసలు బహిరంగ మౌఖిక commitments, అప్పటికే ప్రకటించినవి కాబట్టి జాబితాలో ఉన్నాయి. ఆ క్రీడాకారులు సంతకం చేసేవరకు ఈ వరుసలను ఫన్నెల్‌లో, క్రీడల వారీ బార్లలో లేదా Power 4 మరియు Division I వరుసలలో లెక్కించరు."
+      "t": "పాఠశాల ప్రచురించిన commitment జాబితా 2025 బ్యాచ్ వరకు ఉంది. 2026 బ్యాచ్ వరుసలు కళాశాలల సొంత rosters మరియు పాఠశాల ప్రకటనల ద్వారా ధ్రువీకరించబడ్డాయి. ఒక్కో కళాశాల NCAA హోదా ఆధారంగా స్థాయి పేర్లను మరియు conferencesను ఈ సైట్ చేర్చింది. 2027 బ్యాచ్ వరుసలు బహిరంగ commitment ఉన్న ప్రస్తుత సీనియర్లవి, అది మౌఖికమైనా సంతకం చేసినదైనా. ఈ బ్యాచ్ గ్రాడ్యుయేట్ అయ్యేవరకు ఈ వరుసలను ఫన్నెల్‌లో, క్రీడల వారీ బార్లలో, లేదా Power 4, Division I మరియు అన్ని స్థాయిల పోలిక వరుసలలో లెక్కించరు. వీటిని \"ప్రస్తుత సీనియర్ల commitments\" వరుసలో లెక్కిస్తారు."
     },
     {
       "text": "Stephen Curry — four-time NBA champion, two-time MVP and the league’s all-time three-point leader — leads a ledger of 35 professional alumni.",
@@ -3887,12 +3957,12 @@
       "t": "మూడు పట్టభద్ర బ్యాచ్‌లలో మాకు తెలిసిన 54 మంది కళాశాల క్రీడాకారులు — వారిలో 39 మంది Division I మరియు 15 మంది Power Four."
     },
     {
-      "text": "Every athlete below is named in a signing-day article, a newspaper signing list or the college’s own roster.",
-      "of": "9fad76a6",
+      "text": "Every athlete below from the Classes of 2024–2026 is named in a signing-day article, a newspaper signing list or the college’s own roster.",
+      "of": "8b8b95df",
       "at": [
         "charlotte-catholic:pipeline.subhead"
       ],
-      "t": "కింద ఉన్న ప్రతి క్రీడాకారుడూ signing-day కథనంలో, వార్తాపత్రిక signing జాబితాలో లేదా కళాశాల స్వంత రోస్టర్‌లో పేర్కొనబడ్డారు."
+      "t": "కింద ఉన్న 2024–2026 బ్యాచ్‌ల ప్రతి క్రీడాకారుడూ signing-day కథనంలో, వార్తాపత్రిక signing జాబితాలో లేదా కళాశాల స్వంత రోస్టర్‌లో పేర్కొనబడ్డారు."
     },
     {
       "text": "Student body",
@@ -3975,20 +4045,20 @@
       "t": "ACC · Big Ten · Big 12 · SEC, అదనంగా Notre Dame"
     },
     {
-      "text": "The 1000+ figure is the school’s own all-time count. It is not limited to these three classes, so it counts a different span of years from the rows beneath it. CCHS holds separate fall, winter and spring signing days and publishes no combined list. So athletes appear here once a signing article, a newspaper signing list or the college’s own roster names them. The real count may be higher.",
-      "of": "c3cd58f9",
+      "text": "The 1000+ figure is the school’s own all-time count. It is not limited to these three classes, so it counts a different span of years from the rows beneath it. CCHS holds separate fall, winter and spring signing days and publishes no combined list. So graduates appear here once a signing article, a newspaper signing list or the college’s own roster names them. The real count may be higher.",
+      "of": "90df6ba1",
       "at": [
         "charlotte-catholic:pipeline.funnelNote"
       ],
-      "t": "1000+ అనే సంఖ్య పాఠశాల స్వంత సర్వకాల లెక్క. ఇది ఈ మూడు బ్యాచ్‌లకు మాత్రమే పరిమితం కాదు, కాబట్టి ఇది దాని కింది వరుసల కంటే వేరే సంవత్సరాల కాలాన్ని లెక్కిస్తుంది. CCHS శరదృతువు, శీతాకాలం మరియు వసంత signing days వేర్వేరుగా నిర్వహిస్తుంది మరియు ఉమ్మడి జాబితాను ప్రచురించదు. కాబట్టి signing కథనం, వార్తాపత్రిక signing జాబితా లేదా కళాశాల స్వంత రోస్టర్ పేర్కొన్న వెంటనే క్రీడాకారులు ఇక్కడ కనిపిస్తారు. అసలు సంఖ్య ఇంకా ఎక్కువగా ఉండవచ్చు."
+      "t": "1000+ అనే సంఖ్య పాఠశాల స్వంత సర్వకాల లెక్క. ఇది ఈ మూడు బ్యాచ్‌లకు మాత్రమే పరిమితం కాదు, కాబట్టి ఇది దాని కింది వరుసల కంటే వేరే సంవత్సరాల కాలాన్ని లెక్కిస్తుంది. CCHS శరదృతువు, శీతాకాలం మరియు వసంత signing days వేర్వేరుగా నిర్వహిస్తుంది మరియు ఉమ్మడి జాబితాను ప్రచురించదు. కాబట్టి signing కథనం, వార్తాపత్రిక signing జాబితా లేదా కళాశాల స్వంత రోస్టర్ పేర్కొన్న వెంటనే గ్రాడ్యుయేట్లు ఇక్కడ కనిపిస్తారు. అసలు సంఖ్య ఇంకా ఎక్కువగా ఉండవచ్చు."
     },
     {
-      "text": "Baseball is now the school’s deepest pipeline, with 13 of the 54 athletes listed here. They include Power Four signees at Duke, North Carolina, Virginia Tech, Arizona and NC State across three classes. Football and lacrosse follow with 11 each, and both lacrosse programs won state titles in 2026.",
-      "of": "4bd6d212",
+      "text": "Baseball is now the school’s deepest pipeline, with 13 of the 54 athletes from the Classes of 2024–2026. They include Power Four signees at Duke, North Carolina, Virginia Tech, Arizona and NC State across three classes. Football and lacrosse follow with 11 each, and both lacrosse programs won state titles in 2026.",
+      "of": "8b1b5d28",
       "at": [
         "charlotte-catholic:pipeline.realityCheck"
       ],
-      "t": "ఇప్పుడు పాఠశాలలో అత్యంత లోతైన మార్గం baseball, ఇక్కడ పేర్కొన్న 54 మంది క్రీడాకారుల్లో 13 మంది అందులోనివారే. వారిలో మూడు బ్యాచ్‌లలో Duke, North Carolina, Virginia Tech, Arizona మరియు NC Stateలో Power Four signees కూడా ఉన్నారు. తర్వాత football మరియు lacrosse ఒక్కొక్కటి 11 మందితో ఉన్నాయి, మరియు రెండు lacrosse కార్యక్రమాలూ 2026లో రాష్ట్ర టైటిళ్లు గెలిచాయి."
+      "t": "ఇప్పుడు పాఠశాలలో అత్యంత లోతైన మార్గం baseball, 2024–2026 బ్యాచ్‌ల 54 మంది క్రీడాకారుల్లో 13 మంది అందులోనివారే. వారిలో మూడు బ్యాచ్‌లలో Duke, North Carolina, Virginia Tech, Arizona మరియు NC Stateలో Power Four signees కూడా ఉన్నారు. తర్వాత football మరియు lacrosse ఒక్కొక్కటి 11 మందితో ఉన్నాయి, మరియు రెండు lacrosse కార్యక్రమాలూ 2026లో రాష్ట్ర టైటిళ్లు గెలిచాయి."
     },
     {
       "text": "Four football signees carry 247Sports Composite ranks. Among them, Jack Larsen (Notre Dame) was No. 15 in North Carolina in the Class of 2024. No CCHS athlete in these classes was a national top-100 recruit.",
@@ -4005,7 +4075,15 @@
         "charlotte-catholic:pipeline.roster[8].sport",
         "charlotte-catholic:pipeline.roster[11].sport",
         "charlotte-catholic:pipeline.roster[13].sport",
-        "charlotte-catholic:pipeline.roster[58].sport",
+        "charlotte-catholic:pipeline.roster[62].sport",
+        "charlotte-catholic:pipeline.roster[63].sport",
+        "charlotte-catholic:pipeline.roster[64].sport",
+        "charlotte-catholic:pipeline.roster[72].sport",
+        "charlotte-catholic:pipeline.roster[77].sport",
+        "charlotte-catholic:pipeline.roster[78].sport",
+        "charlotte-catholic:pipeline.roster[79].sport",
+        "charlotte-catholic:pipeline.roster[80].sport",
+        "charlotte-catholic:pipeline.roster[81].sport",
         "covenant-day:pipeline.roster[5].sport",
         "covenant-day:pipeline.roster[6].sport",
         "covenant-day:pipeline.roster[10].sport",
@@ -4059,7 +4137,9 @@
         "charlotte-catholic:pipeline.roster[35].sport",
         "charlotte-catholic:pipeline.roster[41].sport",
         "charlotte-catholic:pipeline.roster[49].sport",
-        "charlotte-catholic:pipeline.roster[57].sport"
+        "charlotte-catholic:pipeline.roster[57].sport",
+        "charlotte-catholic:pipeline.roster[59].sport",
+        "charlotte-catholic:pipeline.roster[60].sport"
       ],
       "t": "స్విమ్ & డైవ్"
     },
@@ -4067,17 +4147,18 @@
       "text": "Field hockey",
       "of": "87281338",
       "at": [
-        "charlotte-catholic:pipeline.roster[53].sport"
+        "charlotte-catholic:pipeline.roster[53].sport",
+        "charlotte-catholic:pipeline.roster[82].sport"
       ],
       "t": "ఫీల్డ్ హాకీ"
     },
     {
-      "text": "Cannon Ridinger graduated from CCHS after earlier attending Charlotte Country Day and Hotchkiss. He is counted once, under CCHS, the school he graduated from. Evan MacIntyre is counted as P4. Three athletes were named on signing lists or by recruiting sites: Mary Catherine Farley (Wofford), Audrey Pardue (Georgetown) and Conor Clendenin (Ithaca). They have not appeared on those colleges’ rosters and are excluded from every count. The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or the Power 4 and Division I rows until those athletes sign.",
-      "of": "b8eb8e8e",
+      "text": "Cannon Ridinger graduated from CCHS after earlier attending Charlotte Country Day and Hotchkiss. He is counted once, under CCHS, the school he graduated from. Evan MacIntyre is counted as P4. Three athletes were named on signing lists or by recruiting sites: Mary Catherine Farley (Wofford), Audrey Pardue (Georgetown) and Conor Clendenin (Ithaca). They have not appeared on those colleges’ rosters and are excluded from every count. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "9c59300b",
       "at": [
         "charlotte-catholic:pipeline.rosterNote"
       ],
-      "t": "Cannon Ridinger ముందుగా Charlotte Country Day మరియు Hotchkissలో చదివిన తర్వాత CCHS నుంచి పట్టభద్రుడయ్యారు. ఆయనను ఒక్కసారి మాత్రమే, ఆయన పట్టభద్రుడైన పాఠశాల CCHS కింద లెక్కించారు. Evan MacIntyreను P4గా లెక్కించారు. ముగ్గురు క్రీడాకారుల పేర్లు signing జాబితాలలో లేదా recruiting సైట్లలో వచ్చాయి: Mary Catherine Farley (Wofford), Audrey Pardue (Georgetown) మరియు Conor Clendenin (Ithaca). వారు ఆ కళాశాలల రోస్టర్లలో కనిపించలేదు, కాబట్టి ప్రతి లెక్క నుంచి మినహాయించారు. 2027 బ్యాచ్ వరుసలు బహిరంగ మౌఖిక commitments, అప్పటికే ప్రకటించినవి కాబట్టి జాబితాలో ఉన్నాయి. ఆ క్రీడాకారులు సంతకం చేసేవరకు ఈ వరుసలను ఫన్నెల్‌లో, క్రీడల వారీ బార్లలో లేదా Power 4 మరియు Division I వరుసలలో లెక్కించరు."
+      "t": "Cannon Ridinger ముందుగా Charlotte Country Day మరియు Hotchkissలో చదివిన తర్వాత CCHS నుంచి పట్టభద్రుడయ్యారు. ఆయనను ఒక్కసారి మాత్రమే, ఆయన పట్టభద్రుడైన పాఠశాల CCHS కింద లెక్కించారు. Evan MacIntyreను P4గా లెక్కించారు. ముగ్గురు క్రీడాకారుల పేర్లు signing జాబితాలలో లేదా recruiting సైట్లలో వచ్చాయి: Mary Catherine Farley (Wofford), Audrey Pardue (Georgetown) మరియు Conor Clendenin (Ithaca). వారు ఆ కళాశాలల రోస్టర్లలో కనిపించలేదు, కాబట్టి ప్రతి లెక్క నుంచి మినహాయించారు. 2027 బ్యాచ్ వరుసలు బహిరంగ commitment ఉన్న ప్రస్తుత సీనియర్లవి, అది మౌఖికమైనా సంతకం చేసినదైనా. ఈ బ్యాచ్ గ్రాడ్యుయేట్ అయ్యేవరకు ఈ వరుసలను ఫన్నెల్‌లో, క్రీడల వారీ బార్లలో, లేదా Power 4, Division I మరియు అన్ని స్థాయిల పోలిక వరుసలలో లెక్కించరు. వీటిని \"ప్రస్తుత సీనియర్ల commitments\" వరుసలో లెక్కిస్తారు."
     },
     {
       "text": "Six alumni in professional sport, and a national lacrosse ranking that moved 158 places from 2024–25 to 2025–26.",
@@ -4884,12 +4965,12 @@
       "t": "గత ఐదు సంవత్సరాలలో ఏటా సుమారు 15 మంది చివరి సంవత్సరం విద్యార్థులు commit అవుతున్నారని పాఠశాల తెలిపింది — 2026–27 profile ప్రకారం Class of 2026లో 13 మంది మరియు గత నాలుగు బ్యాచ్‌లలో 60 మంది."
     },
     {
-      "text": "Swimming supplies five of the nine Power 4 commits, including all three from the class of 2026 (to Stanford, Florida and Purdue). Track and cross country supply the most Division I commits: nine. Five commitments went to Ivy League programs, consistent with Country Day’s academic profile. The school’s count of 48 includes one signee in college cheer, which sits outside the NCAA divisions shown here.",
-      "of": "2297dee8",
+      "text": "Swimming supplies five of the nine Power 4 commits, including all three from the class of 2026 (to Stanford, Florida and Purdue). Track and cross country supply the most Division I commits: nine. Five of the 2024–26 commitments went to Ivy League programs, consistent with Country Day’s academic profile. The school’s count of 48 includes one signee in college cheer, which sits outside the NCAA divisions shown here.",
+      "of": "83578a4d",
       "at": [
         "charlotte-country-day:pipeline.funnelNote"
       ],
-      "t": "తొమ్మిది Power 4 commitmentsలో ఐదింటిని స్విమ్మింగ్ అందిస్తుంది, 2026 బ్యాచ్‌లోని మూడూ ఇందులో ఉన్నాయి (Stanford, Florida మరియు Purdueకి). అత్యధిక Division I commitments ట్రాక్ మరియు క్రాస్ కంట్రీ నుంచి వచ్చాయి: తొమ్మిది. ఐదు commitments Ivy League కార్యక్రమాలకు వెళ్లాయి, ఇది Country Day విద్యా స్వరూపానికి అనుగుణంగా ఉంది. పాఠశాల లెక్కించిన 48లో కళాశాల cheerలో సంతకం చేసిన ఒకరు ఉన్నారు; అది ఇక్కడ చూపిన NCAA విభాగాల పరిధిలోకి రాదు."
+      "t": "తొమ్మిది Power 4 commitmentsలో ఐదింటిని స్విమ్మింగ్ అందిస్తుంది, 2026 బ్యాచ్‌లోని మూడూ ఇందులో ఉన్నాయి (Stanford, Florida మరియు Purdueకి). అత్యధిక Division I commitments ట్రాక్ మరియు క్రాస్ కంట్రీ నుంచి వచ్చాయి: తొమ్మిది. 2024–26 commitmentsలో ఐదు Ivy League కార్యక్రమాలకు వెళ్లాయి, ఇది Country Day విద్యా స్వరూపానికి అనుగుణంగా ఉంది. పాఠశాల లెక్కించిన 48లో కళాశాల cheerలో సంతకం చేసిన ఒకరు ఉన్నారు; అది ఇక్కడ చూపిన NCAA విభాగాల పరిధిలోకి రాదు."
     },
     {
       "text": "Swimming is clearly the biggest source of Power 4 commits: five of nine P4 commits, and every 2026 P4 signee. Football and basketball, the sports that dominate national recruiting coverage, produced one D1 commit each across three classes. For most Country Day families, the pipeline runs through Olympic sports like swimming and track, and racquet sports like tennis. It leads into academically selective programs. For most families, the pipeline does not run through football and basketball.",
@@ -4925,12 +5006,12 @@
       "t": "Squash"
     },
     {
-      "text": "This site added the level labels and conferences. These labels are not on the school’s published roster. P4 = SEC · Big Ten · ACC · Big 12. Other marks a college cheer signee. Cheer is not an NCAA sport, so she counts in the funnel total but not in the Division I or Power 4 counts.",
-      "of": "f5c2d1a8",
+      "text": "This site added the level labels and conferences. These labels are not on the school’s published roster. P4 = SEC · Big Ten · ACC · Big 12. Other marks a college cheer signee. Cheer is not an NCAA sport, so she counts in the funnel total but not in the Division I or Power 4 counts. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "4ad27b0d",
       "at": [
         "charlotte-country-day:pipeline.rosterNote"
       ],
-      "t": "స్థాయి పేర్లను మరియు conferencesను ఈ సైట్ చేర్చింది. ఈ పేర్లు పాఠశాల ప్రచురించిన జాబితాలో లేవు. P4 = SEC · Big Ten · ACC · Big 12. \"ఇతర\" ట్యాగ్ కళాశాల cheer జట్టుకు సంతకం చేసిన ఒక క్రీడాకారిణిని సూచిస్తుంది. Cheer NCAA క్రీడ కాదు, కాబట్టి ఆమెను ఫన్నెల్ మొత్తంలో లెక్కిస్తారు కానీ Division I లేదా Power 4 సంఖ్యలలో లెక్కించరు."
+      "t": "స్థాయి పేర్లను మరియు conferencesను ఈ సైట్ చేర్చింది. ఈ పేర్లు పాఠశాల ప్రచురించిన జాబితాలో లేవు. P4 = SEC · Big Ten · ACC · Big 12. \"ఇతర\" ట్యాగ్ కళాశాల cheer జట్టుకు సంతకం చేసిన ఒక క్రీడాకారిణిని సూచిస్తుంది. Cheer NCAA క్రీడ కాదు, కాబట్టి ఆమెను ఫన్నెల్ మొత్తంలో లెక్కిస్తారు కానీ Division I లేదా Power 4 సంఖ్యలలో లెక్కించరు. 2027 బ్యాచ్ వరుసలు బహిరంగ commitment ఉన్న ప్రస్తుత సీనియర్లవి, అది మౌఖికమైనా సంతకం చేసినదైనా. ఈ బ్యాచ్ గ్రాడ్యుయేట్ అయ్యేవరకు ఈ వరుసలను ఫన్నెల్‌లో, క్రీడల వారీ బార్లలో, లేదా Power 4, Division I మరియు అన్ని స్థాయిల పోలిక వరుసలలో లెక్కించరు. వీటిని \"ప్రస్తుత సీనియర్ల commitments\" వరుసలో లెక్కిస్తారు."
     },
     {
       "text": "A two-time Super Bowl champion, an ATP world No. 29, an NFL running back and a USL Goalkeeper of the Year.",
@@ -5684,20 +5765,20 @@
       "t": "2024–26లో తెలిసిన ఇరవై మూడు కళాశాల commitments, వాటిలో పన్నెండు Division I మరియు నాలుగు Power 4. ఇంకా ఎక్కువ ఉండవచ్చు, ఎందుకంటే Cannon పూర్తి signing జాబితాను ఒకే చోట ప్రచురించదు."
     },
     {
-      "text": "Lacrosse leads the way. The three-time state champion Class of 2024 sent seven players on to college programs. Five of them went to Division I programs, including North Carolina, Brown and St. John’s. Basketball follows with a Miami signee and East Carolina, Elon and East Tennessee State commits. Six current seniors already hold public Division I commitments: Princeton, Coastal Carolina, Ohio, Furman, Villanova and Brown.",
-      "of": "aaa4b9c1",
+      "text": "Lacrosse leads the way. The three-time state champion Class of 2024 sent seven players on to college programs. Five of them went to Division I programs, including North Carolina, Brown and St. John’s. Basketball follows with a Miami signee and East Carolina, Elon and East Tennessee State commits. Fourteen current seniors also hold public commitments. Ten of them are to Division I programs: Princeton, Coastal Carolina, Ohio, Georgetown, Villanova, Brown, Fairfield, George Washington, Appalachian State and Florida Atlantic.",
+      "of": "72010517",
       "at": [
         "cannon:pipeline.subhead"
       ],
-      "t": "Lacrosse ముందు నడుస్తోంది. మూడుసార్లు రాష్ట్ర ఛాంపియన్ అయిన 2024 బ్యాచ్ ఏడుగురు ఆటగాళ్లను కళాశాల కార్యక్రమాలకు పంపింది. వారిలో ఐదుగురు North Carolina, Brown మరియు St. John’s సహా Division I కార్యక్రమాలకు వెళ్లారు. తర్వాత బాస్కెట్‌బాల్: Miamiకి ఒక signee, East Carolina, Elon మరియు East Tennessee Stateకు commitments. ప్రస్తుత చివరి సంవత్సర విద్యార్థుల్లో ఆరుగురు ఇప్పటికే బహిరంగ Division I commitments కలిగి ఉన్నారు: Princeton, Coastal Carolina, Ohio, Furman, Villanova మరియు Brown."
+      "t": "Lacrosse ముందు నడుస్తోంది. మూడుసార్లు రాష్ట్ర ఛాంపియన్ అయిన 2024 బ్యాచ్ ఏడుగురు ఆటగాళ్లను కళాశాల కార్యక్రమాలకు పంపింది. వారిలో ఐదుగురు North Carolina, Brown మరియు St. John’s సహా Division I కార్యక్రమాలకు వెళ్లారు. తర్వాత బాస్కెట్‌బాల్: Miamiకి ఒక signee, East Carolina, Elon మరియు East Tennessee Stateకు commitments. ప్రస్తుత చివరి సంవత్సర విద్యార్థుల్లో పద్నాలుగు మందికి కూడా బహిరంగ commitments ఉన్నాయి. వాటిలో పది Division I కార్యక్రమాలకు: Princeton, Coastal Carolina, Ohio, Georgetown, Villanova, Brown, Fairfield, George Washington, Appalachian State మరియు Florida Atlantic."
     },
     {
-      "text": "The true numbers may be higher than the ones on this card. Cannon does not publish a list of alumni playing in college. So these names come from college rosters and recruiting services rather than from the school. This card counts collegiate athletes, with or without a scholarship. Division III programs award no athletic scholarships.",
-      "of": "f3ddd31b",
+      "text": "The true numbers may be higher than the ones on this card. Cannon does not publish a list of alumni playing in college. So the 2024–26 names come from college rosters and recruiting services rather than from the school. This card counts collegiate athletes, with or without a scholarship. Division III programs award no athletic scholarships.",
+      "of": "e28ec76e",
       "at": [
         "cannon:pipeline.funnelNote"
       ],
-      "t": "అసలు సంఖ్యలు ఈ కార్డులో ఉన్నవాటికంటే ఎక్కువ ఉండవచ్చు. కళాశాల స్థాయిలో ఆడుతున్న పూర్వ విద్యార్థుల జాబితాను Cannon ప్రచురించదు. కాబట్టి ఈ పేర్లు పాఠశాల నుంచి కాక కళాశాల rosters మరియు recruiting సేవల నుంచి వచ్చినవి. ఈ కార్డు స్కాలర్‌షిప్ ఉన్నా లేకపోయినా కళాశాల స్థాయి క్రీడాకారులను లెక్కిస్తుంది. Division III కార్యక్రమాలు క్రీడా స్కాలర్‌షిప్‌లు ఇవ్వవు."
+      "t": "అసలు సంఖ్యలు ఈ కార్డులో ఉన్నవాటికంటే ఎక్కువ ఉండవచ్చు. కళాశాల స్థాయిలో ఆడుతున్న పూర్వ విద్యార్థుల జాబితాను Cannon ప్రచురించదు. కాబట్టి 2024–26 పేర్లు పాఠశాల నుంచి కాక కళాశాల rosters మరియు recruiting సేవల నుంచి వచ్చినవి. ఈ కార్డు స్కాలర్‌షిప్ ఉన్నా లేకపోయినా కళాశాల స్థాయి క్రీడాకారులను లెక్కిస్తుంది. Division III కార్యక్రమాలు క్రీడా స్కాలర్‌షిప్‌లు ఇవ్వవు."
     },
     {
       "text": "Lacrosse, not basketball, is Cannon’s deepest pipeline. Eight of the twenty-three commitments and five of the twelve Division I places come from one sport. Most of them come from a single class that won three straight titles. The four Power 4 commits are a swimmer to Notre Dame, an offensive lineman and a lacrosse attackman to North Carolina, and one basketball player to Miami. The flagship boys’ basketball program’s other placements in this window are East Carolina, two Division III colleges and a junior college. Winning titles and sending players on to college teams are two different things.",
@@ -5716,12 +5797,12 @@
       "t": "Cannon బలమైన recruiting సూచిక బాలికల బాస్కెట్‌బాల్‌లో ఉంది. JaKaila Gaskin (’28, 6'3\" center) Prep Girls Hoops ప్రకారం జాతీయంగా నం. 30 మరియు తన బ్యాచ్‌లో NCలో నం. 3. Gaskin USA Basketball ప్రొఫైల్ ఉన్న నాలుగు-నక్షత్రాల క్రీడాకారిణి, Ohio State, Tennessee, Alabama, Auburn, Florida మరియు Louisville నుంచి ఆఫర్లు ఉన్నాయి. ప్రస్తుత చివరి సంవత్సరం విద్యార్థిని Brooke Busby (’27) Princetonకు commit అయ్యారు. అంతకుముందు, Jaden Bradley ఐదు-నక్షత్రాల క్రీడాకారుడు, జాతీయంగా నం. 18, మరియు Reigan Richardson ’21 McDonald’s All-American."
     },
     {
-      "text": "The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until these athletes sign. They are counted in Current seniors committed. JUCO = junior college, a two-year college.",
-      "of": "00f33c8c",
+      "text": "The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed. JUCO = junior college, a two-year college.",
+      "of": "5e3973f4",
       "at": [
         "cannon:pipeline.rosterNote"
       ],
-      "t": "2027 బ్యాచ్ వరుసలు బహిరంగ మౌఖిక commitments, అప్పటికే ప్రకటించినవి కాబట్టి జాబితాలో ఉన్నాయి. ఆ క్రీడాకారులు సంతకం చేసేవరకు ఈ వరుసలను ఫన్నెల్‌లో, క్రీడల వారీ బార్లలో, లేదా Power 4, Division I మరియు అన్ని స్థాయిల పోలిక వరుసలలో లెక్కించరు. వీటిని ప్రస్తుత సీనియర్ల commitmentsలో లెక్కిస్తారు. JUCO = junior college, అంటే రెండేళ్ల కళాశాల."
+      "t": "2027 బ్యాచ్ వరుసలు బహిరంగ commitment ఉన్న ప్రస్తుత సీనియర్లవి, అది మౌఖికమైనా సంతకం చేసినదైనా. ఈ బ్యాచ్ గ్రాడ్యుయేట్ అయ్యేవరకు ఈ వరుసలను ఫన్నెల్‌లో, క్రీడల వారీ బార్లలో, లేదా Power 4, Division I మరియు అన్ని స్థాయిల పోలిక వరుసలలో లెక్కించరు. వీటిని \"ప్రస్తుత సీనియర్ల commitments\" వరుసలో లెక్కిస్తారు. JUCO = junior college, అంటే రెండేళ్ల కళాశాల."
     },
     {
       "text": "A Daytona 500 winner, a PGA Tour golfer, an NBA three-point champion and a trophy-winning pro footballer — an unusually wide set of professional paths.",
@@ -6472,12 +6553,12 @@
       "t": "ఈ సంఖ్యలు 2024–26 బ్యాచ్‌లలోని ప్రతి signee పేరును పేర్కొనే పాఠశాల సొంత signing posts నుంచి వచ్చాయి. ప్రతి జట్టు పేజీ ప్రచురించే, కళాశాలలో ఆడుతున్న పూర్వ విద్యార్థుల Lions Beyond CDS జాబితాల నుంచి కూడా ఇవి వచ్చాయి. Elijah Green ’24ను William Peace roster ఆధారంగా చేర్చారు. అసలు సంఖ్య ఇంకా ఎక్కువగా ఉండవచ్చు. 2006 నుంచి తమకు 175+ కళాశాల క్రీడాకారులు ఉన్నారని పాఠశాల చెబుతుంది."
     },
     {
-      "text": "The pipeline reaches many sports, but rarely the top levels. Commitments span ten sports. But outside field hockey, the highest level is Division I mid-major (Division I programs outside the biggest conferences). Those placements: Louisiana Tech · East Carolina · UNC Charlotte in softball and football · Appalachian State in basketball and baseball · Queens · Gardner-Webb · Wofford. That also explains the absence of NIL activity and top-100 recruiting rankings, which track Power 4 football and basketball pipelines.",
-      "of": "3a6dc695",
+      "text": "The pipeline reaches many sports, but rarely the top levels. The 2024–26 commitments span ten sports. But outside field hockey, the highest level is Division I mid-major (Division I programs outside the biggest conferences). Those placements: Louisiana Tech · East Carolina · UNC Charlotte in softball and football · Appalachian State in basketball and baseball · Queens · Gardner-Webb · Wofford. That also explains the absence of NIL activity and top-100 recruiting rankings, which track Power 4 football and basketball pipelines.",
+      "of": "de6dcae7",
       "at": [
         "covenant-day:pipeline.realityCheck"
       ],
-      "t": "ఈ పైప్‌లైన్ అనేక క్రీడలకు చేరుతుంది, కానీ అగ్ర స్థాయిలకు అరుదుగా మాత్రమే. commitments పది క్రీడలలో విస్తరించి ఉన్నాయి. కానీ field hockey మినహా గరిష్ఠ స్థాయి Division I mid-major (అతిపెద్ద conferencesకు వెలుపల ఉన్న Division I కార్యక్రమాలు). ఆ స్థానాలు: Louisiana Tech · East Carolina · softball మరియు footballలో UNC Charlotte · basketball మరియు baseballలో Appalachian State · Queens · Gardner-Webb · Wofford. NIL కార్యకలాపాలు మరియు top-100 recruiting ర్యాంకింగ్‌లు లేకపోవడాన్ని కూడా ఇది వివరిస్తుంది, ఎందుకంటే అవి Power 4 football మరియు basketball పైప్‌లైన్‌లను అనుసరిస్తాయి."
+      "t": "ఈ పైప్‌లైన్ అనేక క్రీడలకు చేరుతుంది, కానీ అగ్ర స్థాయిలకు అరుదుగా మాత్రమే. 2024–26 commitments పది క్రీడలలో విస్తరించి ఉన్నాయి. కానీ field hockey మినహా గరిష్ఠ స్థాయి Division I mid-major (అతిపెద్ద conferencesకు వెలుపల ఉన్న Division I కార్యక్రమాలు). ఆ స్థానాలు: Louisiana Tech · East Carolina · softball మరియు footballలో UNC Charlotte · basketball మరియు baseballలో Appalachian State · Queens · Gardner-Webb · Wofford. NIL కార్యకలాపాలు మరియు top-100 recruiting ర్యాంకింగ్‌లు లేకపోవడాన్ని కూడా ఇది వివరిస్తుంది, ఎందుకంటే అవి Power 4 football మరియు basketball పైప్‌లైన్‌లను అనుసరిస్తాయి."
     },
     {
       "text": "No recruit listed here has a published national top-100 ranking. The two best-covered recruits are Emily Eaton ’24 and Michael Marcus Jr ’24. Eaton was 2023 NCISAA Player of the Year and NC Player of the Year per Max Field Hockey, and signed with a top-10-ranked Louisville program. Marcus, a 6′9″ forward, chose Appalachian State after NC state-level coverage.",
@@ -6498,12 +6579,12 @@
       "t": "XC / Track"
     },
     {
-      "text": "Compiled from the school’s own Lions News signing articles (September 2024 through April 2026) and its Lions Beyond CDS alumni lists. Each row shows the college the athlete went to out of Covenant Day. This site confirmed the levels and conferences for each college. JUCO = junior college, a two-year college.",
-      "of": "4e397ac2",
+      "text": "The 2024–26 rows come from the school’s own Lions News signing articles (September 2024 through April 2026) and its Lions Beyond CDS alumni lists. Each of those rows shows the college the athlete went to out of Covenant Day. This site confirmed the levels and conferences for each college. JUCO = junior college, a two-year college. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "bd4943a0",
       "at": [
         "covenant-day:pipeline.rosterNote"
       ],
-      "t": "పాఠశాల సొంత Lions News signing కథనాల (సెప్టెంబర్ 2024 నుంచి ఏప్రిల్ 2026) నుంచి మరియు దాని Lions Beyond CDS పూర్వ విద్యార్థుల జాబితాల నుంచి సేకరించబడింది. ప్రతి వరుస Covenant Day నుంచి క్రీడాకారుడు వెళ్లిన కళాశాలను చూపుతుంది. ఒక్కో కళాశాల స్థాయిలను మరియు conferencesను ఈ సైట్ ధ్రువీకరించింది. JUCO = junior college, అంటే రెండేళ్ల కళాశాల."
+      "t": "2024–26 వరుసలు పాఠశాల సొంత Lions News signing కథనాల (సెప్టెంబర్ 2024 నుంచి ఏప్రిల్ 2026) నుంచి మరియు దాని Lions Beyond CDS పూర్వ విద్యార్థుల జాబితాల నుంచి వచ్చినవి. ఆ వరుసల్లో ప్రతి ఒక్కటీ Covenant Day నుంచి క్రీడాకారుడు వెళ్లిన కళాశాలను చూపుతుంది. ఒక్కో కళాశాల స్థాయిలను మరియు conferencesను ఈ సైట్ ధ్రువీకరించింది. JUCO = junior college, అంటే రెండేళ్ల కళాశాల. 2027 బ్యాచ్ వరుసలు బహిరంగ commitment ఉన్న ప్రస్తుత సీనియర్లవి, అది మౌఖికమైనా సంతకం చేసినదైనా. ఈ బ్యాచ్ గ్రాడ్యుయేట్ అయ్యేవరకు ఈ వరుసలను ఫన్నెల్‌లో, క్రీడల వారీ బార్లలో, లేదా Power 4, Division I మరియు అన్ని స్థాయిల పోలిక వరుసలలో లెక్కించరు. వీటిని \"ప్రస్తుత సీనియర్ల commitments\" వరుసలో లెక్కిస్తారు."
     },
     {
       "text": "The program’s benchmark alumna started every game as an ACC freshman; its benchmark season put boys soccer first in the nation.",
@@ -7180,12 +7261,12 @@
       "t": "ఏడు commitmentsతో బాస్కెట్‌బాల్ ముందుంది. ఐదుగురు North Carolina, Clemson, Dayton, Furman మరియు Woffordతో, ఒకరు Division II Charleston (WV)తో సంతకం చేశారు. ఏడో వ్యక్తి Dukeలో preferred walk-on (జట్టులో స్థానం హామీ, క్రీడా ఆర్థిక సహాయం లేకుండా). సాకర్‌కు ఆరు ఉన్నాయి, NC State, Villanova నుండి మూడు Division III కార్యక్రమాల వరకు. 2026 బ్యాచ్ ఇద్దరు లాక్రాస్ క్రీడాకారిణులను Division IIకు మరియు ఇద్దరు ట్రాక్ క్రీడాకారులను Division IIIకు కూడా పంపింది."
     },
     {
-      "text": "There may be more commitments than the ones shown here. The school published a seven-athlete signing list for the Class of 2025. Its 2025–26 Athletics Recap names all eight collegiate athletes in the Class of 2026. Every other row on this card is confirmed on the college’s own roster. The school published no list for the Class of 2024, so that class may still be understated. Collegiate athlete is the school’s term. This card counts collegiate athletes, with or without a scholarship. Nick Arnold joined Duke as a preferred walk-on. Division III programs such as Chicago, Roanoke, Sewanee, Emory and Berry award no athletic scholarships. The school says more than 100 Davidson Day athletes have gone on to compete at 80 different colleges.",
-      "of": "e127720b",
+      "text": "There may be more commitments than the ones shown here. The school published a seven-athlete signing list for the Class of 2025. Its 2025–26 Athletics Recap names all eight collegiate athletes in the Class of 2026. Every other 2024–26 row on this card is confirmed on the college’s own roster. The school published no list for the Class of 2024, so that class may still be understated. Collegiate athlete is the school’s term. This card counts collegiate athletes, with or without a scholarship. Nick Arnold joined Duke as a preferred walk-on. Division III programs such as Chicago, Roanoke, Sewanee, Emory and Berry award no athletic scholarships. The school says more than 100 Davidson Day athletes have gone on to compete at 80 different colleges.",
+      "of": "dd9df17a",
       "at": [
         "davidson-day:pipeline.funnelNote"
       ],
-      "t": "ఇక్కడ చూపిన వాటికంటే ఎక్కువ commitments ఉండవచ్చు. 2025 బ్యాచ్‌కు పాఠశాల ఏడుగురు క్రీడాకారుల signing జాబితాను ప్రచురించింది. దాని 2025–26 Athletics Recap 2026 బ్యాచ్‌లోని ఎనిమిది మంది కళాశాల స్థాయి క్రీడాకారుల పేర్లనూ ఇస్తుంది. ఈ కార్డులోని మిగతా ప్రతి వరుస ఆ కళాశాల సొంత రోస్టర్‌లో నిర్ధారించబడింది. 2024 బ్యాచ్‌కు పాఠశాల ఏ జాబితానూ ప్రచురించలేదు, కాబట్టి ఆ బ్యాచ్ సంఖ్య ఇంకా తక్కువగా చూపబడి ఉండవచ్చు. కళాశాల స్థాయి క్రీడాకారుడు అనేది పాఠశాల పదం. ఈ కార్డు స్కాలర్‌షిప్ ఉన్నా లేకపోయినా కళాశాల స్థాయి క్రీడాకారులను లెక్కిస్తుంది. Nick Arnold preferred walk-onగా Dukeలో చేరారు. Chicago, Roanoke, Sewanee, Emory, Berry వంటి Division III కార్యక్రమాలు క్రీడా స్కాలర్‌షిప్‌లు ఇవ్వవు. 100కి పైగా Davidson Day క్రీడాకారులు 80 వేర్వేరు కళాశాలలలో పోటీపడేందుకు వెళ్లారని పాఠశాల చెబుతుంది."
+      "t": "ఇక్కడ చూపిన వాటికంటే ఎక్కువ commitments ఉండవచ్చు. 2025 బ్యాచ్‌కు పాఠశాల ఏడుగురు క్రీడాకారుల signing జాబితాను ప్రచురించింది. దాని 2025–26 Athletics Recap 2026 బ్యాచ్‌లోని ఎనిమిది మంది కళాశాల స్థాయి క్రీడాకారుల పేర్లనూ ఇస్తుంది. ఈ కార్డులోని మిగతా ప్రతి 2024–26 వరుస ఆ కళాశాల సొంత రోస్టర్‌లో నిర్ధారించబడింది. 2024 బ్యాచ్‌కు పాఠశాల ఏ జాబితానూ ప్రచురించలేదు, కాబట్టి ఆ బ్యాచ్ సంఖ్య ఇంకా తక్కువగా చూపబడి ఉండవచ్చు. కళాశాల స్థాయి క్రీడాకారుడు అనేది పాఠశాల పదం. ఈ కార్డు స్కాలర్‌షిప్ ఉన్నా లేకపోయినా కళాశాల స్థాయి క్రీడాకారులను లెక్కిస్తుంది. Nick Arnold preferred walk-onగా Dukeలో చేరారు. Chicago, Roanoke, Sewanee, Emory, Berry వంటి Division III కార్యక్రమాలు క్రీడా స్కాలర్‌షిప్‌లు ఇవ్వవు. 100కి పైగా Davidson Day క్రీడాకారులు 80 వేర్వేరు కళాశాలలలో పోటీపడేందుకు వెళ్లారని పాఠశాల చెబుతుంది."
     },
     {
       "text": "The unusual thing about this pipeline is still the ratio: thirteen of the twenty-one known commitments are Division I. Basketball remains the biggest source, with seven college commitments in three classes. Soccer is close behind with six, including a Big East defender at Villanova and an ACC signee at NC State. The Class of 2026 added two lacrosse players bound for Division II and two track athletes bound for Division III. So athletes outside basketball now have examples of their own.",
@@ -7204,12 +7285,12 @@
       "t": "వరుస బ్యాచ్‌లలో ముగ్గురు నాలుగు-నక్షత్రాల బాస్కెట్‌బాల్ recruits: 247Sports ప్రకారం Cody Peck ’26 మరియు Isaiah Denis ’25, On3 ప్రకారం Will Stevens ’26. Peck 247Sports సొంత ర్యాంకింగ్‌లో జాతీయంగా నం. 82 (దాని Compositeలో నం. 120) మరియు ESPN ప్రకారం నం. 99. ఆయన చివరి సంవత్సరం కోసం IMG Academy నుంచి బదిలీ అయి Creighton, Tennessee మరియు Miamiలను కాదని Daytonను ఎంచుకున్నారు. Denis UNCతో ఒప్పందం చేసుకునే ముందు On3 Industry ర్యాంకింగ్‌లో నం. 56, 247Sports సొంత ర్యాంకింగ్‌లో ఉత్తర Carolinaలో నం. 1. 6 అడుగుల 10 అంగుళాల center Stevens On3 ప్రకారం NCలో నం. 1, Vanderbilt మరియు South Carolinaలను కాదని Clemsonకు commit అయ్యారు."
     },
     {
-      "text": "The Class of 2024 is listed from college rosters, because the school published no signing list for that year. The Class of 2026 is complete: the school’s 2025–26 Athletics Recap names all eight. Each college is the one the athlete signed with out of Davidson Day. This site added the level labels and conferences from each college’s NCAA status. Flagler competes in the Peach Belt Conference through 2026–27 and joins the Sunshine State Conference in 2027–28.",
-      "of": "715e765b",
+      "text": "The Class of 2024 is listed from college rosters, because the school published no signing list for that year. The Class of 2026 is complete: the school’s 2025–26 Athletics Recap names all eight. Each college is the one the athlete signed with out of Davidson Day. This site added the level labels and conferences from each college’s NCAA status. Flagler competes in the Peach Belt Conference through 2026–27 and joins the Sunshine State Conference in 2027–28. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "7a54b37e",
       "at": [
         "davidson-day:pipeline.rosterNote"
       ],
-      "t": "2024 బ్యాచ్ కళాశాల రోస్టర్ల నుండి జాబితా చేయబడింది, ఎందుకంటే ఆ సంవత్సరానికి పాఠశాల signing జాబితాను ప్రచురించలేదు. 2026 బ్యాచ్ పూర్తిగా ఉంది: పాఠశాల 2025–26 Athletics Recap ఎనిమిది మంది పేర్లనూ ఇస్తుంది. ప్రతి కళాశాల, క్రీడాకారుడు Davidson Day నుండి sign చేసినదే. ఒక్కో కళాశాల NCAA హోదా ఆధారంగా స్థాయి పేర్లను మరియు conferencesను ఈ సైట్ చేర్చింది. Flagler 2026–27 వరకు Peach Belt Conferenceలో పోటీపడుతుంది మరియు 2027–28లో Sunshine State Conferenceలో చేరుతుంది."
+      "t": "2024 బ్యాచ్ కళాశాల రోస్టర్ల నుండి జాబితా చేయబడింది, ఎందుకంటే ఆ సంవత్సరానికి పాఠశాల signing జాబితాను ప్రచురించలేదు. 2026 బ్యాచ్ పూర్తిగా ఉంది: పాఠశాల 2025–26 Athletics Recap ఎనిమిది మంది పేర్లనూ ఇస్తుంది. ప్రతి కళాశాల, క్రీడాకారుడు Davidson Day నుండి sign చేసినదే. ఒక్కో కళాశాల NCAA హోదా ఆధారంగా స్థాయి పేర్లను మరియు conferencesను ఈ సైట్ చేర్చింది. Flagler 2026–27 వరకు Peach Belt Conferenceలో పోటీపడుతుంది మరియు 2027–28లో Sunshine State Conferenceలో చేరుతుంది. 2027 బ్యాచ్ వరుసలు బహిరంగ commitment ఉన్న ప్రస్తుత సీనియర్లవి, అది మౌఖికమైనా సంతకం చేసినదైనా. ఈ బ్యాచ్ గ్రాడ్యుయేట్ అయ్యేవరకు ఈ వరుసలను ఫన్నెల్‌లో, క్రీడల వారీ బార్లలో, లేదా Power 4, Division I మరియు అన్ని స్థాయిల పోలిక వరుసలలో లెక్కించరు. వీటిని \"ప్రస్తుత సీనియర్ల commitments\" వరుసలో లెక్కిస్తారు."
     },
     {
       "text": "An NBA two-way signing, a Heisman finalist quarterback, a WNBA draft pick and a NASCAR Cup Series driver.",
@@ -7757,12 +7838,20 @@
       "t": "Cade Tyson (’22) 2022 NC Mr. Basketball మరియు ప్రోగ్రామ్ యొక్క రిక్రూటింగ్ శీర్షికగా వెళ్లాడు. అతను Belmont తో సంతకం చేశాడు, మరియు 2026 NBA G League Draft Combine మరియు Portsmouth ఆహ్వానితుడు. Jaeden Mustaf, Carmel వద్ద all-state మరియు మాజీ-NBA Jerrod Mustaf కుమారుడు, Georgia Tech తో సంతకం చేసే ముందు 2022–23 జట్టును 28–4 మరియు state ఫైనల్‌కు నడిపించాడు. Cody Peck (6'10\", four-star, top-100 → Dayton) తరచుగా Carmel తో ముడిపడతాడు కానీ అక్కడ కేవలం రెండు సీజన్‌లు మాత్రమే ఆడి వేరే చోట గ్రాడ్యుయేట్ అయ్యాడు. అతను Carmel కమిట్ కాదు."
     },
     {
-      "text": "Every row is from the school’s own \"Next Steps\" signee list or its signing-day and news posts. This site added the level labels (P4 / D1 / D2 / D3 / NAIA) and conferences from each college’s status. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2026 rows are the signees the school has announced so far. The school’s list for that class is not yet published.",
-      "of": "a70ff468",
+      "text": "Acrobatics & Tumbling",
+      "of": "d7bd6330",
+      "at": [
+        "carmel-christian:pipeline.roster[22].sport"
+      ],
+      "t": "అక్రోబాటిక్స్ & టంబ్లింగ్"
+    },
+    {
+      "text": "Every row is from the school’s own \"Next Steps\" signee list or its signing-day and news posts. This site added the level labels (P4 / D1 / D2 / D3 / NAIA) and conferences from each college’s status. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2026 rows are the signees the school has announced so far. The school’s list for that class is not yet published. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "6668b3cd",
       "at": [
         "carmel-christian:pipeline.rosterNote"
       ],
-      "t": "ప్రతి వరుస స్కూలు సొంత \"Next Steps\" సంతకందారుల జాబితా లేదా దాని signing-day మరియు వార్తా పోస్ట్‌ల నుండి వచ్చింది. స్థాయి లేబుల్‌లు (P4 / D1 / D2 / D3 / NAIA) మరియు కాన్ఫరెన్స్‌లను ప్రతి కళాశాల స్థితి నుండి ఈ సైట్ జోడించింది. P4 = SEC · Big Ten · ACC · Big 12. 2026 తరగతి వరుసలు స్కూలు ఇప్పటివరకు ప్రకటించిన సంతకందారులు. ఆ తరగతికి స్కూలు జాబితా ఇంకా ప్రచురించబడలేదు."
+      "t": "ప్రతి వరుస స్కూలు సొంత \"Next Steps\" సంతకందారుల జాబితా లేదా దాని signing-day మరియు వార్తా పోస్ట్‌ల నుండి వచ్చింది. స్థాయి లేబుల్‌లు (P4 / D1 / D2 / D3 / NAIA) మరియు కాన్ఫరెన్స్‌లను ప్రతి కళాశాల స్థితి నుండి ఈ సైట్ జోడించింది. P4 = SEC · Big Ten · ACC · Big 12. 2026 తరగతి వరుసలు స్కూలు ఇప్పటివరకు ప్రకటించిన సంతకందారులు. ఆ తరగతికి స్కూలు జాబితా ఇంకా ప్రచురించబడలేదు. 2027 బ్యాచ్ వరుసలు బహిరంగ commitment ఉన్న ప్రస్తుత సీనియర్లవి, అది మౌఖికమైనా సంతకం చేసినదైనా. ఈ బ్యాచ్ గ్రాడ్యుయేట్ అయ్యేవరకు ఈ వరుసలను ఫన్నెల్‌లో, క్రీడల వారీ బార్లలో, లేదా Power 4, Division I మరియు అన్ని స్థాయిల పోలిక వరుసలలో లెక్కించరు. వీటిని \"ప్రస్తుత సీనియర్ల commitments\" వరుసలో లెక్కిస్తారు."
     },
     {
       "text": "An NC Mr. Basketball and a high-major recruiting pipeline out of the basketball program.",
@@ -8070,12 +8159,12 @@
       "t": "2024–26 బ్యాచ్‌లలో మాకు తెలిసిన ఏడు కళాశాల commitments — వాటిలో నాలుగు Division I, baseball మరియు footballలో, ఏదీ Power 4 కాదు."
     },
     {
-      "text": "Built from Hickory Grove’s varsity rosters and each college’s own roster; the school publishes no list of its college signees.",
-      "of": "0f4ca231",
+      "text": "The 2024–26 names come from Hickory Grove’s varsity rosters and each college’s own roster. The school publishes no full list of its college signees.",
+      "of": "4ddc4e8f",
       "at": [
         "hickory-grove-christian:pipeline.subhead"
       ],
-      "t": "Hickory Grove varsity రోస్టర్లు మరియు ఒక్కో కళాశాల స్వంత రోస్టర్ ఆధారంగా రూపొందించబడింది; పాఠశాల తన కళాశాల signees జాబితాను ప్రచురించదు."
+      "t": "2024–26 పేర్లు Hickory Grove varsity రోస్టర్లు మరియు ఒక్కో కళాశాల స్వంత రోస్టర్ నుంచి వచ్చినవి. పాఠశాల తన కళాశాల signees పూర్తి జాబితాను ప్రచురించదు."
     },
     {
       "text": "(mid-major)",
@@ -8102,12 +8191,12 @@
       "t": "HGCS ఇటీవలి రెండు రాష్ట్ర టైటిళ్ల వెనుక ఉన్న కార్యక్రమం Baseball, ఏడు commitmentsలో ఆరింటిని అందించింది. ఆ commitments Division I కార్యక్రమాలతో పాటు Wingate, Mars Hillలలో Division II మరియు Gaston Collegeలో junior college వరకు చేరాయి. పాఠశాల అన్ని క్రీడల signing జాబితాను ప్రచురించదు, కాబట్టి అసలు సంఖ్య ఇంకా ఎక్కువగా ఉండవచ్చు."
     },
     {
-      "text": "Each row is the college the athlete went to out of Hickory Grove, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12. JUCO = junior college, a two-year college.",
-      "of": "49c0ac13",
+      "text": "Each 2024–26 row is the college the athlete went to out of Hickory Grove, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12. JUCO = junior college, a two-year college. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "8ff9efcd",
       "at": [
         "hickory-grove-christian:pipeline.rosterNote"
       ],
-      "t": "ప్రతి వరుస Hickory Grove నుంచి క్రీడాకారుడు వెళ్లిన కళాశాలను, ఆ కళాశాల స్వంత రోస్టర్‌లో ఉన్నట్లుగా చూపుతుంది. P4 = SEC · Big Ten · ACC · Big 12. JUCO = junior college, అంటే రెండేళ్ల కళాశాల."
+      "t": "ప్రతి 2024–26 వరుస Hickory Grove నుంచి క్రీడాకారుడు వెళ్లిన కళాశాలను, ఆ కళాశాల స్వంత రోస్టర్‌లో ఉన్నట్లుగా చూపుతుంది. P4 = SEC · Big Ten · ACC · Big 12. JUCO = junior college, అంటే రెండేళ్ల కళాశాల. 2027 బ్యాచ్ వరుసలు బహిరంగ commitment ఉన్న ప్రస్తుత సీనియర్లవి, అది మౌఖికమైనా సంతకం చేసినదైనా. ఈ బ్యాచ్ గ్రాడ్యుయేట్ అయ్యేవరకు ఈ వరుసలను ఫన్నెల్‌లో, క్రీడల వారీ బార్లలో, లేదా Power 4, Division I మరియు అన్ని స్థాయిల పోలిక వరుసలలో లెక్కించరు. వీటిని \"ప్రస్తుత సీనియర్ల commitments\" వరుసలో లెక్కిస్తారు."
     },
     {
       "text": "The honors here are individual NCISAA state champions in golf, cross country and track. No professional or Power-4 alumni are listed.",
@@ -8487,12 +8576,12 @@
       "t": "2024–26 బ్యాచ్‌లలో మాకు తెలిసిన మూడు కళాశాల commitments — వాటిలో రెండు Division I volleyball క్రీడాకారులవి, ఒకటి Power 4 కార్యక్రమానికి."
     },
     {
-      "text": "Built from Gaston Day’s varsity rosters and each college’s own roster; the school publishes no list of its college signees.",
-      "of": "79da291b",
+      "text": "The 2024–26 names come from Gaston Day’s varsity rosters and each college’s own roster. The school publishes no full list of its college signees.",
+      "of": "be21b549",
       "at": [
         "gaston-day:pipeline.subhead"
       ],
-      "t": "Gaston Day varsity రోస్టర్లు మరియు ఒక్కో కళాశాల స్వంత రోస్టర్ ఆధారంగా రూపొందించబడింది; పాఠశాల తన కళాశాల signees జాబితాను ప్రచురించదు."
+      "t": "2024–26 పేర్లు Gaston Day varsity రోస్టర్లు మరియు ఒక్కో కళాశాల స్వంత రోస్టర్ నుంచి వచ్చినవి. పాఠశాల తన కళాశాల signees పూర్తి జాబితాను ప్రచురించదు."
     },
     {
       "text": "Both Division I commits are volleyball players. One is Megan Brown (’24), at Wofford in the Southern Conference. The other is Anne Bradley Bing (’25), at South Carolina in the SEC, Gaston Day’s one Power 4 commitment in this window.",
@@ -8503,20 +8592,28 @@
       "t": "రెండు Division I commitments volleyball క్రీడాకారులవే. ఒకరు Southern Conferenceలోని Woffordలో Megan Brown (’24). మరొకరు SECలోని South Carolinaలో Anne Bradley Bing (’25), ఈ కాలంలో Gaston Day యొక్క ఏకైక Power 4 commitment."
     },
     {
-      "text": "Volleyball, Gaston Day’s state-championship program, produced both Division I commits. Braylen Todd (’26) went on to play basketball at Johnson & Wales in Charlotte. The school publishes no signing list or signing-day announcements, so the real count may be higher. Bree Smith (’27), a 50 and 100 freestyle swimmer, has committed to swim at Stanford.",
-      "of": "764c3c07",
+      "text": "Volleyball, Gaston Day’s state-championship program, produced both 2024–26 Division I commits. Braylen Todd (’26) went on to play basketball at Johnson & Wales in Charlotte. The school posts about its signing days but publishes no full list, so the real count may be higher. Two current seniors have signed. Bree Smith (’27), a 50 and 100 freestyle swimmer, signed with Stanford. Kendyl Taylor (’27), a volleyball player, signed with Jacksonville for beach volleyball.",
+      "of": "00d62e00",
       "at": [
         "gaston-day:pipeline.realityCheck"
       ],
-      "t": "Gaston Day రాష్ట్ర ఛాంపియన్‌షిప్ కార్యక్రమం Volleyball, రెండు Division I commitmentsనూ అందించింది. Braylen Todd (’26) Charlotteలోని Johnson & Walesలో basketball ఆడేందుకు వెళ్లారు. పాఠశాల signing జాబితాను గానీ signing-day ప్రకటనలను గానీ ప్రచురించదు, కాబట్టి అసలు సంఖ్య ఇంకా ఎక్కువగా ఉండవచ్చు. 50 మరియు 100 freestyle ఈవెంట్లలో పోటీపడే Bree Smith (’27) Stanfordలో ఈత కోసం commit అయ్యారు."
+      "t": "Gaston Day రాష్ట్ర ఛాంపియన్‌షిప్ కార్యక్రమం Volleyball, 2024–26లోని రెండు Division I commitmentsనూ అందించింది. Braylen Todd (’26) Charlotteలోని Johnson & Walesలో basketball ఆడేందుకు వెళ్లారు. పాఠశాల తన signing day గురించి పోస్ట్ చేస్తుంది కానీ పూర్తి జాబితాను ప్రచురించదు, కాబట్టి అసలు సంఖ్య ఇంకా ఎక్కువగా ఉండవచ్చు. ప్రస్తుత సీనియర్లలో ఇద్దరు సంతకం చేశారు. 50 మరియు 100 freestyle ఈవెంట్లలో పోటీపడే Bree Smith (’27) Stanfordతో సంతకం చేశారు. వాలీబాల్ ఆడే Kendyl Taylor (’27) బీచ్ వాలీబాల్ కోసం Jacksonvilleతో సంతకం చేశారు."
     },
     {
-      "text": "Each row is the college the athlete went to out of Gaston Day, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2027 row is a public commitment, listed because it is already announced. This row is not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the athlete signs. It is counted in Current seniors committed.",
-      "of": "80b76327",
+      "text": "Beach Volleyball",
+      "of": "8d9cd9b4",
+      "at": [
+        "gaston-day:pipeline.roster[4].sport"
+      ],
+      "t": "బీచ్ వాలీబాల్"
+    },
+    {
+      "text": "Each 2024–26 row is the college the athlete went to out of Gaston Day, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "ea87dac9",
       "at": [
         "gaston-day:pipeline.rosterNote"
       ],
-      "t": "ప్రతి వరుస Gaston Day నుంచి క్రీడాకారుడు వెళ్లిన కళాశాలను, ఆ కళాశాల స్వంత రోస్టర్‌లో ఉన్నట్లుగా చూపుతుంది. P4 = SEC · Big Ten · ACC · Big 12. 2027 బ్యాచ్ వరుస ఒక బహిరంగ commitment, అప్పటికే ప్రకటించినది కాబట్టి జాబితాలో ఉంది. సంతకం జరిగేవరకు ఈ వరుసను ఫన్నెల్‌లో, క్రీడల వారీ బార్లలో, లేదా Power 4, Division I మరియు అన్ని స్థాయిల పోలిక వరుసలలో లెక్కించరు. దీనిని ప్రస్తుత సీనియర్ల commitmentsలో లెక్కిస్తారు."
+      "t": "ప్రతి 2024–26 వరుస Gaston Day నుంచి క్రీడాకారుడు వెళ్లిన కళాశాలను, ఆ కళాశాల స్వంత రోస్టర్‌లో ఉన్నట్లుగా చూపుతుంది. P4 = SEC · Big Ten · ACC · Big 12. 2027 బ్యాచ్ వరుసలు బహిరంగ commitment ఉన్న ప్రస్తుత సీనియర్లవి, అది మౌఖికమైనా సంతకం చేసినదైనా. ఈ బ్యాచ్ గ్రాడ్యుయేట్ అయ్యేవరకు ఈ వరుసలను ఫన్నెల్‌లో, క్రీడల వారీ బార్లలో, లేదా Power 4, Division I మరియు అన్ని స్థాయిల పోలిక వరుసలలో లెక్కించరు. వీటిని \"ప్రస్తుత సీనియర్ల commitments\" వరుసలో లెక్కిస్తారు."
     },
     {
       "text": "Team titles lead the honors here: the school publishes team results, not individual awards.",
@@ -8944,12 +9041,12 @@
       "t": "2024–26 బ్యాచ్‌లలో మాకు తెలిసిన ఐదు కళాశాల commitments — వాటిలో రెండు Division I, బేస్‌బాల్, బాలుర lacrosseలో, ఏదీ Power 4 కాదు."
     },
     {
-      "text": "Built from SouthLake’s varsity rosters and each college’s own roster; the school publishes no list of its college signees.",
-      "of": "139fa90b",
+      "text": "The 2024–26 names come from SouthLake’s varsity rosters and each college’s own roster. The school publishes no full list of its college signees.",
+      "of": "78ff8fb9",
       "at": [
         "southlake-christian:pipeline.subhead"
       ],
-      "t": "SouthLake varsity రోస్టర్లు, ఒక్కో కళాశాల సొంత రోస్టర్ ఆధారంగా రూపొందించబడింది; పాఠశాల తన కళాశాల signees జాబితాను ప్రచురించదు."
+      "t": "2024–26 పేర్లు SouthLake varsity రోస్టర్లు మరియు ఒక్కో కళాశాల స్వంత రోస్టర్ నుంచి వచ్చినవి. పాఠశాల తన కళాశాల signees పూర్తి జాబితాను ప్రచురించదు."
     },
     {
       "text": "The two Division I commits are Nick Coggins (’24), a baseball outfielder at UNC Wilmington in the CAA, and Alex Ordoqui (’25), a lacrosse faceoff specialist at VMI in the Northeast Conference. There are no Power 4 commits in this window.",
@@ -8960,20 +9057,20 @@
       "t": "రెండు Division I commitments: CAAలోని UNC Wilmingtonలో బేస్‌బాల్ అవుట్‌ఫీల్డర్ Nick Coggins (’24), Northeast Conferenceలోని VMIలో lacrosse ఫేస్‌ఆఫ్ స్పెషలిస్ట్ Alex Ordoqui (’25). ఈ కాలంలో Power 4 commitments ఏవీ లేవు."
     },
     {
-      "text": "The other three went to Division II programs. Seth Moon (’24) went to Belmont Abbey for baseball, Andrija Brzovic (’24) to Southeastern Oklahoma State for basketball, and Hunter Tedder (’26) to Catawba for football. Wake Forest also lists Maddox Watson (’24) on its 2026–27 basketball roster, as a junior. He first appears on that roster two seasons after graduating, so he is not counted here. The school publishes no signing list, so the real count may be higher.",
-      "of": "877ee5ac",
+      "text": "The other three went to Division II programs. Seth Moon (’24) went to Belmont Abbey for baseball, Andrija Brzovic (’24) to Southeastern Oklahoma State for basketball, and Hunter Tedder (’26) to Catawba for football. Wake Forest also lists Maddox Watson (’24) on its 2026–27 basketball roster, as a junior. He first appears on that roster two seasons after graduating, so he is not counted here. The school posts about its signing days but publishes no full list, so the real count may be higher.",
+      "of": "8f60ef3d",
       "at": [
         "southlake-christian:pipeline.realityCheck"
       ],
-      "t": "మిగతా ముగ్గురు Division II కార్యక్రమాలకు వెళ్లారు. Seth Moon (’24) బేస్‌బాల్ కోసం Belmont Abbeyకి, Andrija Brzovic (’24) బాస్కెట్‌బాల్ కోసం Southeastern Oklahoma Stateకు, Hunter Tedder (’26) football కోసం Catawbaకు వెళ్లారు. Wake Forest కూడా తన 2026–27 బాస్కెట్‌బాల్ రోస్టర్‌లో Maddox Watson (’24)ను మూడో సంవత్సరం విద్యార్థిగా చూపిస్తుంది. గ్రాడ్యుయేట్ అయిన రెండు సీజన్ల తర్వాతే ఆ రోస్టర్‌లో మొదటిసారి కనిపించారు, కాబట్టి ఇక్కడ లెక్కించలేదు. పాఠశాల signing జాబితాను ప్రచురించదు, కాబట్టి అసలు సంఖ్య ఇంకా ఎక్కువగా ఉండవచ్చు."
+      "t": "మిగతా ముగ్గురు Division II కార్యక్రమాలకు వెళ్లారు. Seth Moon (’24) బేస్‌బాల్ కోసం Belmont Abbeyకి, Andrija Brzovic (’24) బాస్కెట్‌బాల్ కోసం Southeastern Oklahoma Stateకు, Hunter Tedder (’26) football కోసం Catawbaకు వెళ్లారు. Wake Forest కూడా తన 2026–27 బాస్కెట్‌బాల్ రోస్టర్‌లో Maddox Watson (’24)ను మూడో సంవత్సరం విద్యార్థిగా చూపిస్తుంది. గ్రాడ్యుయేట్ అయిన రెండు సీజన్ల తర్వాతే ఆ రోస్టర్‌లో మొదటిసారి కనిపించారు, కాబట్టి ఇక్కడ లెక్కించలేదు. పాఠశాల తన signing day గురించి పోస్ట్ చేస్తుంది కానీ పూర్తి జాబితాను ప్రచురించదు, కాబట్టి అసలు సంఖ్య ఇంకా ఎక్కువగా ఉండవచ్చు."
     },
     {
-      "text": "Each row is the college the athlete went to out of SouthLake, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12.",
-      "of": "32e86915",
+      "text": "Each 2024–26 row is the college the athlete went to out of SouthLake, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed. JUCO = junior college, a two-year college. NAIA = a separate college sports association.",
+      "of": "4ce7b66a",
       "at": [
         "southlake-christian:pipeline.rosterNote"
       ],
-      "t": "ప్రతి వరుస SouthLake నుంచి క్రీడాకారుడు వెళ్లిన కళాశాలను, ఆ కళాశాల సొంత రోస్టర్‌లో ఉన్నట్లుగా చూపుతుంది. P4 = SEC · Big Ten · ACC · Big 12."
+      "t": "ప్రతి 2024–26 వరుస SouthLake నుంచి క్రీడాకారుడు వెళ్లిన కళాశాలను, ఆ కళాశాల స్వంత రోస్టర్‌లో ఉన్నట్లుగా చూపుతుంది. P4 = SEC · Big Ten · ACC · Big 12. 2027 బ్యాచ్ వరుసలు బహిరంగ commitment ఉన్న ప్రస్తుత సీనియర్లవి, అది మౌఖికమైనా సంతకం చేసినదైనా. ఈ బ్యాచ్ గ్రాడ్యుయేట్ అయ్యేవరకు ఈ వరుసలను ఫన్నెల్‌లో, క్రీడల వారీ బార్లలో, లేదా Power 4, Division I మరియు అన్ని స్థాయిల పోలిక వరుసలలో లెక్కించరు. వీటిని \"ప్రస్తుత సీనియర్ల commitments\" వరుసలో లెక్కిస్తారు. JUCO = junior college, అంటే రెండేళ్ల కళాశాల. NAIA = కళాశాల క్రీడల ఒక ప్రత్యేక సంఘం."
     },
     {
       "text": "Seven Eagles made the NCISAA All-State teams in 2025–26, and the school’s Athletic Hall of Fame added six members in 2026.",

@@ -256,12 +256,12 @@
       "t": "39 angajman Division I atravè klas 2024–26 yo, 16 nan yo Power 4 — ak yon kat ki montre ki espò ki alimante ki nivo."
     },
     {
-      "text": "Built from the school’s official \"Alumni at the Next Level\" list. This site added the division and conference labels from each college’s NCAA status.",
-      "of": "94c48bb0",
+      "text": "The 2024–26 rows come from the school’s official \"Alumni at the Next Level\" list. This site added the division and conference labels from each college’s NCAA status.",
+      "of": "be1b510d",
       "at": [
         "providence-day:pipeline.subhead"
       ],
-      "t": "Bati apati lis ofisyèl “Alumni at the Next Level” lekòl la. Sit sa a te ajoute etikèt divizyon ak konferans yo apati estati NCAA chak inivèsite."
+      "t": "Liy 2024–26 yo soti nan lis ofisyèl “Alumni at the Next Level” lekòl la. Sit sa a te ajoute etikèt divizyon ak konferans yo apati estati NCAA chak inivèsite."
     },
     {
       "text": "Committed to college athletics",
@@ -344,20 +344,14 @@
       "t": "Power 4"
     },
     {
-      "text": "(SEC · Big Ten · ACC · Big 12)",
-      "of": "851e32c5",
+      "text": "(SEC · Big Ten · ACC · Big 12, plus Notre Dame)",
+      "of": "b6dc9a76",
       "at": [
         "providence-day:pipeline.funnel[2].hint",
-        "charlotte-latin:pipeline.funnel[2].hint",
-        "charlotte-country-day:pipeline.funnel[2].hint",
-        "covenant-day:pipeline.funnel[2].hint",
-        "davidson-day:pipeline.funnel[2].hint",
-        "carmel-christian:pipeline.funnel[2].hint",
-        "hickory-grove-christian:pipeline.funnel[2].hint",
-        "gaston-day:pipeline.funnel[2].hint",
-        "southlake-christian:pipeline.funnel[2].hint"
+        "charlotte-christian:pipeline.funnel[2].hint",
+        "cannon:pipeline.funnel[2].hint"
       ],
-      "t": "(SEC · Big Ten · ACC · Big 12)"
+      "t": "(SEC · Big Ten · ACC · Big 12, plis Notre Dame)"
     },
     {
       "text": "The full D1 count may well be higher than this one. For a single senior class, the school’s own graphic shows 31 future NCAA student-athletes across 15 sports and 24 colleges. The 2026–27 profile puts the Class of 2026 at 31 college athletes, 13 of them at Division I. An offer is also not a commitment. One top recruit can hold 7–8 Power 4 offers but makes one commitment. Of the 16 P4 commits, the ACC has 9, the Big Ten 4 and the SEC 3. The Big 12 has none in this window.",
@@ -419,12 +413,15 @@
         "providence-day:pipeline.roster[93].sport",
         "providence-day:pipeline.roster[94].sport",
         "providence-day:pipeline.roster[95].sport",
+        "providence-day:pipeline.roster[97].sport",
         "charlotte-latin:pipeline.roster[6].sport",
         "charlotte-latin:pipeline.roster[19].sport",
         "charlotte-latin:pipeline.roster[31].sport",
         "charlotte-latin:pipeline.roster[37].sport",
         "charlotte-latin:pipeline.roster[47].sport",
         "charlotte-latin:pipeline.roster[60].sport",
+        "charlotte-latin:pipeline.roster[67].sport",
+        "charlotte-latin:pipeline.roster[71].sport",
         "charlotte-latin:coaching.tenure[7].role",
         "charlotte-christian:pipeline.roster[0].sport",
         "charlotte-christian:pipeline.roster[1].sport",
@@ -444,6 +441,7 @@
         "charlotte-christian:pipeline.roster[39].sport",
         "charlotte-christian:pipeline.roster[40].sport",
         "charlotte-christian:pipeline.roster[42].sport",
+        "charlotte-christian:pipeline.roster[53].sport",
         "charlotte-catholic:pipeline.roster[3].sport",
         "charlotte-catholic:pipeline.roster[4].sport",
         "charlotte-catholic:pipeline.roster[5].sport",
@@ -455,6 +453,8 @@
         "charlotte-catholic:pipeline.roster[26].sport",
         "charlotte-catholic:pipeline.roster[39].sport",
         "charlotte-catholic:pipeline.roster[50].sport",
+        "charlotte-catholic:pipeline.roster[66].sport",
+        "charlotte-catholic:pipeline.roster[67].sport",
         "charlotte-country-day:pipeline.roster[20].sport",
         "cannon:pipeline.roster[0].sport",
         "cannon:pipeline.roster[1].sport",
@@ -503,6 +503,10 @@
         "providence-day:pipeline.roster[56].sport",
         "providence-day:pipeline.roster[72].sport",
         "providence-day:pipeline.roster[92].sport",
+        "providence-day:pipeline.roster[99].sport",
+        "providence-day:pipeline.roster[100].sport",
+        "providence-day:pipeline.roster[101].sport",
+        "providence-day:pipeline.roster[105].sport",
         "charlotte-latin:pipeline.roster[1].sport",
         "charlotte-latin:pipeline.roster[2].sport",
         "charlotte-latin:pipeline.roster[22].sport",
@@ -517,6 +521,8 @@
         "charlotte-latin:pipeline.roster[58].sport",
         "charlotte-latin:pipeline.roster[59].sport",
         "charlotte-latin:pipeline.roster[63].sport",
+        "charlotte-latin:pipeline.roster[64].sport",
+        "charlotte-latin:pipeline.roster[69].sport",
         "charlotte-christian:pipeline.roster[21].sport",
         "charlotte-country-day:pipeline.roster[0].sport",
         "charlotte-country-day:pipeline.roster[1].sport",
@@ -528,9 +534,12 @@
         "charlotte-country-day:pipeline.roster[31].sport",
         "charlotte-country-day:pipeline.roster[43].sport",
         "charlotte-country-day:pipeline.roster[45].sport",
+        "charlotte-country-day:pipeline.roster[51].sport",
         "cannon:pipeline.roster[2].sport",
         "cannon:pipeline.roster[27].sport",
+        "covenant-day:pipeline.roster[37].sport",
         "davidson-day:pipeline.roster[10].sport",
+        "carmel-christian:pipeline.roster[21].sport",
         "gaston-day:pipeline.roster[3].sport",
         "southlake-christian:coaching.tenure[10].role"
       ],
@@ -574,9 +583,12 @@
         "providence-day:pipeline.roster[78].sport",
         "providence-day:pipeline.roster[79].sport",
         "providence-day:pipeline.roster[80].sport",
+        "charlotte-latin:pipeline.roster[70].sport",
         "charlotte-country-day:pipeline.roster[36].sport",
         "charlotte-country-day:pipeline.roster[41].sport",
-        "covenant-day:pipeline.roster[0].sport"
+        "charlotte-country-day:pipeline.roster[48].sport",
+        "covenant-day:pipeline.roster[0].sport",
+        "covenant-day:pipeline.roster[36].sport"
       ],
       "t": "Field Hockey"
     },
@@ -592,6 +604,7 @@
         "charlotte-latin:pipeline.roster[5].sport",
         "charlotte-latin:pipeline.roster[15].sport",
         "charlotte-latin:pipeline.roster[23].sport",
+        "charlotte-latin:pipeline.roster[66].sport",
         "charlotte-christian:pipeline.roster[24].sport",
         "charlotte-christian:pipeline.roster[27].sport",
         "charlotte-christian:pipeline.roster[45].sport",
@@ -601,7 +614,9 @@
         "charlotte-catholic:pipeline.roster[17].sport",
         "charlotte-country-day:pipeline.roster[38].sport",
         "carmel-christian:pipeline.roster[9].sport",
-        "carmel-christian:pipeline.roster[19].sport"
+        "carmel-christian:pipeline.roster[19].sport",
+        "hickory-grove-christian:pipeline.roster[9].sport",
+        "southlake-christian:pipeline.roster[6].sport"
       ],
       "t": "Golf"
     },
@@ -616,6 +631,7 @@
         "providence-day:pipeline.roster[69].sport",
         "providence-day:pipeline.roster[70].sport",
         "charlotte-latin:pipeline.roster[11].sport",
+        "charlotte-country-day:pipeline.roster[50].sport",
         "cannon:pipeline.roster[9].sport",
         "cannon:pipeline.roster[13].sport",
         "cannon:pipeline.roster[14].sport",
@@ -625,7 +641,9 @@
         "cannon:pipeline.roster[21].sport",
         "cannon:pipeline.roster[22].sport",
         "cannon:pipeline.roster[28].sport",
-        "southlake-christian:pipeline.roster[1].sport"
+        "cannon:pipeline.roster[34].sport",
+        "southlake-christian:pipeline.roster[1].sport",
+        "southlake-christian:pipeline.roster[7].sport"
       ],
       "t": "Boys Lacrosse"
     },
@@ -639,9 +657,12 @@
         "providence-day:pipeline.roster[38].sport",
         "providence-day:pipeline.roster[44].sport",
         "providence-day:pipeline.roster[75].sport",
+        "providence-day:pipeline.roster[98].sport",
         "charlotte-latin:pipeline.roster[41].sport",
         "charlotte-latin:pipeline.roster[56].sport",
         "charlotte-latin:pipeline.roster[62].sport",
+        "charlotte-christian:pipeline.roster[52].sport",
+        "charlotte-christian:pipeline.roster[56].sport",
         "charlotte-country-day:pipeline.roster[3].sport",
         "charlotte-country-day:pipeline.roster[29].sport",
         "charlotte-country-day:pipeline.roster[30].sport",
@@ -663,6 +684,7 @@
         "hickory-grove-christian:coaching.tenure[1].role",
         "gaston-day:pipeline.roster[0].sport",
         "southlake-christian:pipeline.roster[4].sport",
+        "southlake-christian:pipeline.roster[5].sport",
         "southlake-christian:coaching.tenure[0].role"
       ],
       "t": "Baskètbòl Gason"
@@ -683,6 +705,7 @@
         "cannon:coaching.tenure[4].role",
         "covenant-day:pipeline.roster[16].sport",
         "covenant-day:pipeline.roster[30].sport",
+        "covenant-day:pipeline.roster[38].sport",
         "davidson-day:pipeline.roster[11].sport",
         "davidson-day:pipeline.roster[12].sport",
         "carmel-christian:pipeline.roster[17].sport",
@@ -699,11 +722,15 @@
         "providence-day:pipeline.roster[17].sport",
         "providence-day:pipeline.roster[45].sport",
         "providence-day:pipeline.roster[66].sport",
+        "providence-day:pipeline.roster[102].sport",
+        "providence-day:pipeline.roster[103].sport",
         "charlotte-latin:pipeline.roster[18].sport",
         "charlotte-latin:pipeline.roster[20].sport",
         "charlotte-latin:pipeline.roster[26].sport",
         "charlotte-latin:pipeline.roster[30].sport",
         "charlotte-latin:pipeline.roster[61].sport",
+        "charlotte-latin:pipeline.roster[65].sport",
+        "charlotte-latin:pipeline.roster[68].sport",
         "charlotte-christian:pipeline.roster[6].sport",
         "charlotte-christian:pipeline.roster[7].sport",
         "charlotte-christian:pipeline.roster[12].sport",
@@ -712,6 +739,8 @@
         "charlotte-christian:pipeline.roster[37].sport",
         "charlotte-christian:pipeline.roster[38].sport",
         "charlotte-christian:pipeline.roster[48].sport",
+        "charlotte-christian:pipeline.roster[49].sport",
+        "charlotte-christian:pipeline.roster[51].sport",
         "charlotte-catholic:pipeline.roster[0].sport",
         "charlotte-catholic:pipeline.roster[1].sport",
         "charlotte-catholic:pipeline.roster[2].sport",
@@ -727,6 +756,13 @@
         "charlotte-catholic:pipeline.roster[52].sport",
         "charlotte-catholic:pipeline.roster[55].sport",
         "charlotte-catholic:pipeline.roster[56].sport",
+        "charlotte-catholic:pipeline.roster[65].sport",
+        "charlotte-catholic:pipeline.roster[68].sport",
+        "charlotte-catholic:pipeline.roster[69].sport",
+        "charlotte-catholic:pipeline.roster[70].sport",
+        "charlotte-catholic:pipeline.roster[74].sport",
+        "charlotte-catholic:pipeline.roster[75].sport",
+        "charlotte-catholic:pipeline.roster[76].sport",
         "charlotte-country-day:pipeline.roster[5].sport",
         "charlotte-country-day:pipeline.roster[9].sport",
         "charlotte-country-day:pipeline.roster[10].sport",
@@ -739,6 +775,7 @@
         "covenant-day:pipeline.roster[28].sport",
         "covenant-day:pipeline.roster[33].sport",
         "covenant-day:pipeline.roster[34].sport",
+        "covenant-day:pipeline.roster[35].sport",
         "carmel-christian:pipeline.roster[1].sport",
         "carmel-christian:pipeline.roster[6].sport",
         "carmel-christian:pipeline.roster[8].sport",
@@ -749,8 +786,10 @@
         "hickory-grove-christian:pipeline.roster[3].sport",
         "hickory-grove-christian:pipeline.roster[4].sport",
         "hickory-grove-christian:pipeline.roster[6].sport",
+        "hickory-grove-christian:pipeline.roster[8].sport",
         "southlake-christian:pipeline.roster[2].sport",
         "southlake-christian:pipeline.roster[3].sport",
+        "southlake-christian:pipeline.roster[9].sport",
         "southlake-christian:coaching.tenure[1].role"
       ],
       "t": "Bezbòl"
@@ -762,12 +801,16 @@
         "providence-day:pipeline.roster[25].sport",
         "providence-day:pipeline.roster[51].sport",
         "providence-day:pipeline.roster[52].sport",
+        "providence-day:pipeline.roster[104].sport",
         "charlotte-latin:pipeline.roster[28].sport",
         "charlotte-latin:pipeline.roster[29].sport",
         "charlotte-latin:pipeline.roster[51].sport",
         "charlotte-latin:pipeline.roster[52].sport",
         "charlotte-latin:pipeline.roster[57].sport",
         "charlotte-country-day:pipeline.roster[21].sport",
+        "charlotte-country-day:pipeline.roster[49].sport",
+        "cannon:pipeline.roster[30].sport",
+        "cannon:pipeline.roster[35].sport",
         "davidson-day:pipeline.roster[4].sport",
         "davidson-day:pipeline.roster[5].sport"
       ],
@@ -787,10 +830,12 @@
         "charlotte-latin:pipeline.roster[36].sport",
         "charlotte-christian:pipeline.roster[28].sport",
         "charlotte-country-day:pipeline.roster[37].sport",
+        "cannon:pipeline.roster[33].sport",
         "davidson-day:pipeline.roster[15].sport",
         "davidson-day:pipeline.roster[16].sport",
         "davidson-day:pipeline.roster[19].sport",
         "davidson-day:pipeline.roster[20].sport",
+        "carmel-christian:pipeline.roster[20].sport",
         "hickory-grove-christian:coaching.tenure[6].role",
         "southlake-christian:coaching.tenure[5].role"
       ],
@@ -801,14 +846,19 @@
       "of": "3d1c7bf4",
       "at": [
         "providence-day:pipeline.roster[28].sport",
+        "providence-day:pipeline.roster[96].sport",
         "charlotte-latin:pipeline.roster[32].sport",
         "charlotte-latin:pipeline.roster[38].sport",
         "charlotte-latin:pipeline.roster[39].sport",
         "charlotte-christian:pipeline.roster[8].sport",
         "charlotte-christian:pipeline.roster[11].sport",
         "charlotte-catholic:pipeline.roster[48].sport",
+        "charlotte-catholic:pipeline.roster[73].sport",
+        "cannon:pipeline.roster[32].sport",
         "covenant-day:pipeline.roster[25].sport",
-        "covenant-day:pipeline.roster[27].sport"
+        "covenant-day:pipeline.roster[27].sport",
+        "hickory-grove-christian:pipeline.roster[7].sport",
+        "southlake-christian:pipeline.roster[8].sport"
       ],
       "t": "Softball"
     },
@@ -831,6 +881,8 @@
         "charlotte-christian:pipeline.roster[22].sport",
         "charlotte-christian:pipeline.roster[25].sport",
         "charlotte-christian:pipeline.roster[41].sport",
+        "charlotte-christian:pipeline.roster[50].sport",
+        "cannon:pipeline.roster[31].sport",
         "covenant-day:pipeline.roster[2].sport",
         "davidson-day:pipeline.roster[6].sport",
         "davidson-day:pipeline.roster[7].sport",
@@ -845,6 +897,8 @@
         "providence-day:pipeline.roster[57].sport",
         "providence-day:pipeline.roster[58].sport",
         "providence-day:pipeline.roster[73].sport",
+        "davidson-day:pipeline.roster[21].sport",
+        "davidson-day:pipeline.roster[22].sport",
         "southlake-christian:coaching.tenure[11].role"
       ],
       "t": "Boys Tennis"
@@ -864,17 +918,18 @@
       "at": [
         "providence-day:pipeline.roster[85].sport",
         "charlotte-country-day:coaching.tenure[1].role",
+        "cannon:pipeline.roster[29].sport",
         "southlake-christian:coaching.tenure[12].role"
       ],
       "t": "Tenis Fi"
     },
     {
-      "text": "This site added the level labels (P4 / D1 / D2 / D3) and conferences from each college’s NCAA status. These labels are not on the school’s list. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or the Power 4 and Division I rows until those athletes sign.",
-      "of": "86dabb58",
+      "text": "This site added the level labels (P4 / D1 / D2 / D3) and conferences from each college’s NCAA status. These labels are not on the school’s list. P4 = SEC · Big Ten · ACC · Big 12, plus Notre Dame. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "ba417bae",
       "at": [
         "providence-day:pipeline.rosterNote"
       ],
-      "t": "Sit sa a te ajoute etikèt nivo yo (P4 / D1 / D2 / D3) ak konferans yo apati estati NCAA chak inivèsite. Etikèt sa yo pa sou lis lekòl la. P4 = SEC · Big Ten · ACC · Big 12. Liy Klas 2027 yo se angajman vèbal piblik, epi yo liste paske yo deja anonse. Liy sa yo pa konte nan antonwa a, nan ba pa espò yo ni nan liy Power 4 ak Division I yo jiskaske atlèt sa yo siyen."
+      "t": "Sit sa a te ajoute etikèt nivo yo (P4 / D1 / D2 / D3) ak konferans yo apati estati NCAA chak inivèsite. Etikèt sa yo pa sou lis lekòl la. P4 = SEC · Big Ten · ACC · Big 12, plis Notre Dame. Liy Klas 2027 yo se elèv dènye ane aktyèl ki gen yon angajman piblik, vèbal oswa siyen. Liy sa yo pa konte nan antonwa a, nan ba pa espò yo, ni nan liy Konpare Power 4, Division I ak tout nivo yo jiskaske klas la diplome. Yo konte nan liy “Elèv dènye ane aktyèl ki angaje”."
     },
     {
       "text": "Four pros — an NFL top-10 pick, two NBA players and a Team USA Olympian — atop an NC-record run of Gatorade Players of the Year.",
@@ -2014,12 +2069,27 @@
       "t": "63 angajman inivèsitè atravè 2024–26, 22 nan yo Division I ak 8 Power 4 — yon rezo natasyon ak kwòs fi ap mennen."
     },
     {
-      "text": "Swimming alone produced eight Division I commits and four Power 4, to North Carolina, Tennessee, Northwestern and Cal. Football produced two Division I commits, Neil Salvage to South Carolina and Matthew Barber to Georgetown.",
-      "of": "241d7005",
+      "text": "In the Classes of 2024–26, swimming alone produced eight Division I commits and four Power 4, to North Carolina, Tennessee, Northwestern and Cal. Football produced two Division I commits in those classes, Neil Salvage to South Carolina and Matthew Barber to Georgetown.",
+      "of": "2c87a8b9",
       "at": [
         "charlotte-latin:pipeline.subhead"
       ],
-      "t": "Natasyon sèl pwodui uit angajman Division I ak kat Power 4, nan North Carolina, Tennessee, Northwestern ak Cal. Foutbòl ameriken pwodui de angajman Division I: Neil Salvage nan South Carolina ak Matthew Barber nan Georgetown."
+      "t": "Nan Klas 2024–26 yo, natasyon sèl pwodui uit angajman Division I ak kat Power 4, nan North Carolina, Tennessee, Northwestern ak Cal. Foutbòl ameriken pwodui de angajman Division I nan klas sa yo: Neil Salvage nan South Carolina ak Matthew Barber nan Georgetown."
+    },
+    {
+      "text": "(SEC · Big Ten · ACC · Big 12)",
+      "of": "851e32c5",
+      "at": [
+        "charlotte-latin:pipeline.funnel[2].hint",
+        "charlotte-country-day:pipeline.funnel[2].hint",
+        "covenant-day:pipeline.funnel[2].hint",
+        "davidson-day:pipeline.funnel[2].hint",
+        "carmel-christian:pipeline.funnel[2].hint",
+        "hickory-grove-christian:pipeline.funnel[2].hint",
+        "gaston-day:pipeline.funnel[2].hint",
+        "southlake-christian:pipeline.funnel[2].hint"
+      ],
+      "t": "(SEC · Big Ten · ACC · Big 12)"
     },
     {
       "text": "Thirty-four of the 63 commitments, roughly 54%, are to NCAA Division III programs. They are concentrated in academically selective conferences (NESCAC, UAA, ODAC, NCAC). Latin celebrates its signees at three events each year and publishes every name. The Class of 2026’s 25 commitments are the most of any Latin class since at least 2008. The count includes three signees to college dance and cheer teams, which sit outside the NCAA divisions shown here.",
@@ -2030,12 +2100,12 @@
       "t": "Trannkat nan 63 angajman yo, anviwon 54%, se nan pwogram NCAA Division III. Yo konsantre nan konferans akademikman selektif (NESCAC, UAA, ODAC, NCAC). Latin selebre atlèt ki siyen yo nan twa evènman chak ane epi li pibliye chak non. 25 angajman Klas 2026 la se plis pase nenpòt lòt klas Latin depi omwen 2008. Kont lan gen ladan l twa atlèt ki siyen ak ekip dans ak cheer inivèsite, ki deyò divizyon NCAA yo montre la a."
     },
     {
-      "text": "Latin’s Division I pipeline runs through the pool and the girls’ lacrosse field. Swimming produced eight D1 commits and girls’ lacrosse four. Between them, swimming and girls’ lacrosse account for six of the eight Power 4 signees. Football produced two Division I commits, despite the program’s twelve state titles. For most Latin families, the realistic outcome is still a Division III place at an academically strong college. These colleges recur on the signing lists: Washington & Lee · Emory · Case Western · Denison · Hampden-Sydney.",
-      "of": "6b5bbe0a",
+      "text": "Latin’s Division I pipeline runs through the pool and the girls’ lacrosse field. In the Classes of 2024–26, swimming produced eight D1 commits and girls’ lacrosse four. Between them, swimming and girls’ lacrosse account for six of the eight Power 4 signees. Football produced two Division I commits in those classes, despite the program’s twelve state titles. For most Latin families, the realistic outcome is still a Division III place at an academically strong college. These colleges recur on the signing lists: Washington & Lee · Emory · Case Western · Denison · Hampden-Sydney.",
+      "of": "2c2ea1a2",
       "at": [
         "charlotte-latin:pipeline.realityCheck"
       ],
-      "t": "Rezo Division I Latin la pase nan pisin nan ak teren kwòs fi a. Natasyon pwodui uit angajman D1 ak kwòs fi kat. Ansanm, natasyon ak kwòs fi fè sis nan uit atlèt Power 4 ki siyen yo. Foutbòl ameriken pwodui de angajman Division I, malgre douz tit eta pwogram nan. Pou pifò fanmi Latin, rezilta reyalis la toujou se yon plas Division III nan yon inivèsite akademikman solid. Inivèsite sa yo repete sou lis siyati yo: Washington & Lee · Emory · Case Western · Denison · Hampden-Sydney."
+      "t": "Rezo Division I Latin la pase nan pisin nan ak teren kwòs fi a. Nan Klas 2024–26 yo, natasyon pwodui uit angajman D1 ak kwòs fi kat. Ansanm, natasyon ak kwòs fi fè sis nan uit atlèt Power 4 ki siyen yo. Foutbòl ameriken pwodui de angajman Division I nan klas sa yo, malgre douz tit eta pwogram nan. Pou pifò fanmi Latin, rezilta reyalis la toujou se yon plas Division III nan yon inivèsite akademikman solid. Inivèsite sa yo repete sou lis siyati yo: Washington & Lee · Emory · Case Western · Denison · Hampden-Sydney."
     },
     {
       "text": "Wrestling is where Latin stands out nationally. Spear Gorelick ’26 was a 2025 National Prep All-American. He was seeded No. 6 nationally at 150 lbs before the 2026 National Prep Championships, and he reached 100 career wins before signing with Davidson. Freshman Jack Gilson also reached the national bracket at 138 lbs. In golf, Griffin Cheatwood was NCISAA medalist and Charlotte Observer Golfer of the Year. Aston Lee was CISAA Golfer of the Year. No Latin athlete currently appears in a 247Sports/On3/Rivals national top-100 for football or basketball.",
@@ -2081,7 +2151,8 @@
         "charlotte-country-day:pipeline.roster[33].sport",
         "charlotte-country-day:pipeline.roster[35].sport",
         "charlotte-country-day:pipeline.roster[39].sport",
-        "charlotte-country-day:pipeline.roster[40].sport"
+        "charlotte-country-day:pipeline.roster[40].sport",
+        "cannon:pipeline.roster[36].sport"
       ],
       "t": "Track / XC"
     },
@@ -2123,12 +2194,12 @@
       "t": "Tennis"
     },
     {
-      "text": "P4 = SEC · Big Ten · ACC · Big 12. Other marks the three Class of 2025 signees to college dance and cheer teams. Neither is an NCAA sport, so they count in the funnel total but not in the Division I or Power 4 counts. The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or the Power 4 and Division I rows until those athletes sign.",
-      "of": "2780719f",
+      "text": "P4 = SEC · Big Ten · ACC · Big 12. Other marks the three Class of 2025 signees to college dance and cheer teams. Neither is an NCAA sport, so they count in the funnel total but not in the Division I or Power 4 counts. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "ba850cbe",
       "at": [
         "charlotte-latin:pipeline.rosterNote"
       ],
-      "t": "P4 = SEC · Big Ten · ACC · Big 12. Etikèt Lòt la make twa atlèt Klas 2025 ki siyen ak ekip dans ak cheer inivèsite. Ni youn ni lòt pa yon espò NCAA, kidonk yo konte nan total antonwa a men yo pa konte nan kantite Division I oswa Power 4 yo. Liy Klas 2027 yo se angajman vèbal piblik, epi yo liste paske yo deja anonse. Liy sa yo pa konte nan antonwa a, nan ba pa espò yo ni nan liy Power 4 ak Division I yo jiskaske atlèt sa yo siyen."
+      "t": "P4 = SEC · Big Ten · ACC · Big 12. Etikèt Lòt la make twa atlèt Klas 2025 ki siyen ak ekip dans ak cheer inivèsite. Ni youn ni lòt pa yon espò NCAA, kidonk yo konte nan total antonwa a men yo pa konte nan kantite Division I oswa Power 4 yo. Liy Klas 2027 yo se elèv dènye ane aktyèl ki gen yon angajman piblik, vèbal oswa siyen. Liy sa yo pa konte nan antonwa a, nan ba pa espò yo, ni nan liy Konpare Power 4, Division I ak tout nivo yo jiskaske klas la diplome. Yo konte nan liy “Elèv dènye ane aktyèl ki angaje”."
     },
     {
       "text": "An NFL starting quarterback, an NBA three-point record-holder, and an LPGA golfer — with an NC Mr. Basketball among them.",
@@ -3003,15 +3074,6 @@
       "t": "(tout divizyon, 2024–26)"
     },
     {
-      "text": "(SEC · Big Ten · ACC · Big 12, plus Notre Dame)",
-      "of": "b6dc9a76",
-      "at": [
-        "charlotte-christian:pipeline.funnel[2].hint",
-        "cannon:pipeline.funnel[2].hint"
-      ],
-      "t": "(SEC · Big Ten · ACC · Big 12, plis Notre Dame)"
-    },
-    {
       "text": "The classes of 2024 and 2025 come from the school’s published \"Knights in College\" roster. That list does not yet include the Class of 2026, which is confirmed on the colleges’ own rosters and in the school’s announcements. At 75%, the Division I share of commitments is unusually high.",
       "of": "975743a9",
       "at": [
@@ -3020,12 +3082,12 @@
       "t": "Klas 2024 ak 2025 yo soti nan lis “Knights in College” lekòl la pibliye a. Lis sa a poko gen ladan l Klas 2026 la, ki konfime sou pwòp lis jwè inivèsite yo ak nan anons lekòl la. Ak 75%, pòsyon Division I nan angajman yo inabityèlman wo."
     },
     {
-      "text": "Football is the biggest source of college commits, with sixteen Division I commits. Among them are Jamal Rule to Nebraska and two service-academy signees: Henry Hulbert to Army and Vincent Rosen to Air Force. Football also has six of the eleven Power 4 signees. The other five come from five sports: baseball, wrestling, softball, lacrosse and track. Charlotte Christian sends athletes to college from many sports, not mostly from one.",
-      "of": "349372cb",
+      "text": "Football is the biggest source of college commits, with sixteen Division I commits in the Classes of 2024–26. Among them are Jamal Rule to Nebraska and two service-academy signees: Henry Hulbert to Army and Vincent Rosen to Air Force. Football also has six of the eleven Power 4 signees. The other five come from five sports: baseball, wrestling, softball, lacrosse and track. Charlotte Christian sends athletes to college from many sports, not mostly from one.",
+      "of": "c70f334f",
       "at": [
         "charlotte-christian:pipeline.realityCheck"
       ],
-      "t": "Foutbòl ameriken se pi gwo sous angajman inivèsite yo, ak sèz angajman Division I. Pami yo gen Jamal Rule nan Nebraska ak de atlèt ki siyen ak akademi militè: Henry Hulbert nan Army ak Vincent Rosen nan Air Force. Foutbòl ameriken gen tou sis nan onz atlèt Power 4 ki siyen yo. Senk lòt yo soti nan senk espò: bezbòl, lit, softball, kwòs ak atletism. Charlotte Christian voye atlèt nan inivèsite apati anpil espò, pa sitou apati youn sèlman."
+      "t": "Foutbòl ameriken se pi gwo sous angajman inivèsite yo, ak sèz angajman Division I nan Klas 2024–26 yo. Pami yo gen Jamal Rule nan Nebraska ak de atlèt ki siyen ak akademi militè: Henry Hulbert nan Army ak Vincent Rosen nan Air Force. Foutbòl ameriken gen tou sis nan onz atlèt Power 4 ki siyen yo. Senk lòt yo soti nan senk espò: bezbòl, lit, softball, kwòs ak atletism. Charlotte Christian voye atlèt nan inivèsite apati anpil espò, pa sitou apati youn sèlman."
     },
     {
       "text": "Bryce Young (’24, Notre Dame) was the No. 73 national recruit in the 247Sports Composite. Jamal Rule (’26, Nebraska) was the No. 31 prospect in North Carolina. The opposite case is the most useful one. Stephen Curry left in 2006 with no major-conference scholarship offer and 31 point guards ranked ahead of him. Virginia Tech, the college his father attended, offered him only a walk-on spot.",
@@ -3042,6 +3104,10 @@
         "charlotte-christian:pipeline.roster[13].sport",
         "charlotte-christian:pipeline.roster[30].sport",
         "charlotte-christian:pipeline.roster[43].sport",
+        "charlotte-christian:pipeline.roster[54].sport",
+        "charlotte-christian:pipeline.roster[55].sport",
+        "charlotte-christian:pipeline.roster[57].sport",
+        "charlotte-christian:pipeline.roster[58].sport",
         "charlotte-catholic:pipeline.roster[15].sport",
         "charlotte-catholic:pipeline.roster[19].sport",
         "charlotte-catholic:pipeline.roster[21].sport",
@@ -3054,6 +3120,10 @@
         "charlotte-catholic:pipeline.roster[43].sport",
         "charlotte-catholic:pipeline.roster[45].sport",
         "charlotte-catholic:pipeline.roster[54].sport",
+        "charlotte-catholic:pipeline.roster[58].sport",
+        "charlotte-catholic:pipeline.roster[61].sport",
+        "charlotte-catholic:pipeline.roster[71].sport",
+        "charlotte-catholic:pipeline.roster[83].sport",
         "covenant-day:pipeline.roster[12].sport"
       ],
       "t": "Lacrosse"
@@ -3067,12 +3137,12 @@
       "t": "Soccer & Track"
     },
     {
-      "text": "The school’s published commitment list runs through the Class of 2025. The Class of 2026 rows are confirmed on the colleges’ own rosters and in the school’s announcements. This site added the level labels and conferences from each college’s NCAA status. The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or the Power 4 and Division I rows until those athletes sign.",
-      "of": "52bd9e8f",
+      "text": "The school’s published commitment list runs through the Class of 2025. The Class of 2026 rows are confirmed on the colleges’ own rosters and in the school’s announcements. This site added the level labels and conferences from each college’s NCAA status. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "a112724e",
       "at": [
         "charlotte-christian:pipeline.rosterNote"
       ],
-      "t": "Lis angajman lekòl la pibliye a ale jiska Klas 2025 la. Liy Klas 2026 yo konfime sou pwòp lis jwè inivèsite yo ak nan anons lekòl la. Sit sa a te ajoute etikèt nivo yo ak konferans yo apati estati NCAA chak inivèsite. Liy Klas 2027 yo se angajman vèbal piblik, epi yo liste paske yo deja anonse. Liy sa yo pa konte nan antonwa a, nan ba pa espò yo ni nan liy Power 4 ak Division I yo jiskaske atlèt sa yo siyen."
+      "t": "Lis angajman lekòl la pibliye a ale jiska Klas 2025 la. Liy Klas 2026 yo konfime sou pwòp lis jwè inivèsite yo ak nan anons lekòl la. Sit sa a te ajoute etikèt nivo yo ak konferans yo apati estati NCAA chak inivèsite. Liy Klas 2027 yo se elèv dènye ane aktyèl ki gen yon angajman piblik, vèbal oswa siyen. Liy sa yo pa konte nan antonwa a, nan ba pa espò yo, ni nan liy Konpare Power 4, Division I ak tout nivo yo jiskaske klas la diplome. Yo konte nan liy “Elèv dènye ane aktyèl ki angaje”."
     },
     {
       "text": "Stephen Curry — four-time NBA champion, two-time MVP and the league’s all-time three-point leader — leads a ledger of 35 professional alumni.",
@@ -3887,12 +3957,12 @@
       "t": "54 atlèt inivèsitè nou konnen atravè twa klas gradyasyon — 39 nan yo Division I epi 15 Power Four."
     },
     {
-      "text": "Every athlete below is named in a signing-day article, a newspaper signing list or the college’s own roster.",
-      "of": "9fad76a6",
+      "text": "Every athlete below from the Classes of 2024–2026 is named in a signing-day article, a newspaper signing list or the college’s own roster.",
+      "of": "8b8b95df",
       "at": [
         "charlotte-catholic:pipeline.subhead"
       ],
-      "t": "Yo nonmen chak atlèt anba a nan yon atik jou siyati, nan yon lis siyati yon jounal oswa nan pwòp lis jwè inivèsite a."
+      "t": "Yo nonmen chak atlèt Klas 2024–2026 ki anba a nan yon atik jou siyati, nan yon lis siyati yon jounal oswa nan pwòp lis jwè inivèsite a."
     },
     {
       "text": "Student body",
@@ -3975,20 +4045,20 @@
       "t": "ACC · Big Ten · Big 12 · SEC, plis Notre Dame"
     },
     {
-      "text": "The 1000+ figure is the school’s own all-time count. It is not limited to these three classes, so it counts a different span of years from the rows beneath it. CCHS holds separate fall, winter and spring signing days and publishes no combined list. So athletes appear here once a signing article, a newspaper signing list or the college’s own roster names them. The real count may be higher.",
-      "of": "c3cd58f9",
+      "text": "The 1000+ figure is the school’s own all-time count. It is not limited to these three classes, so it counts a different span of years from the rows beneath it. CCHS holds separate fall, winter and spring signing days and publishes no combined list. So graduates appear here once a signing article, a newspaper signing list or the college’s own roster names them. The real count may be higher.",
+      "of": "90df6ba1",
       "at": [
         "charlotte-catholic:pipeline.funnelNote"
       ],
-      "t": "Chif 1000+ la se pwòp dekont lekòl la depi tout tan. Li pa limite ak twa klas sa yo, kidonk li konte yon peryòd ane ki diferan de liy ki anba l yo. CCHS gen jou siyati otòn, ivè ak prentan apa epi li pa pibliye okenn lis konbine. Kidonk atlèt yo parèt isit la depi yon atik siyati, yon lis siyati yon jounal oswa pwòp lis jwè inivèsite a nonmen yo. Kantite reyèl la ka pi wo."
+      "t": "Chif 1000+ la se pwòp dekont lekòl la depi tout tan. Li pa limite ak twa klas sa yo, kidonk li konte yon peryòd ane ki diferan de liy ki anba l yo. CCHS gen jou siyati otòn, ivè ak prentan apa epi li pa pibliye okenn lis konbine. Kidonk elèv ki diplome yo parèt isit la depi yon atik siyati, yon lis siyati yon jounal oswa pwòp lis jwè inivèsite a nonmen yo. Kantite reyèl la ka pi wo."
     },
     {
-      "text": "Baseball is now the school’s deepest pipeline, with 13 of the 54 athletes listed here. They include Power Four signees at Duke, North Carolina, Virginia Tech, Arizona and NC State across three classes. Football and lacrosse follow with 11 each, and both lacrosse programs won state titles in 2026.",
-      "of": "4bd6d212",
+      "text": "Baseball is now the school’s deepest pipeline, with 13 of the 54 athletes from the Classes of 2024–2026. They include Power Four signees at Duke, North Carolina, Virginia Tech, Arizona and NC State across three classes. Football and lacrosse follow with 11 each, and both lacrosse programs won state titles in 2026.",
+      "of": "8b1b5d28",
       "at": [
         "charlotte-catholic:pipeline.realityCheck"
       ],
-      "t": "Kounye a bezbòl se rezo ki pi fon lekòl la, ak 13 nan 54 atlèt ki sou lis isit la. Pami yo gen atlèt ki siyen Power Four nan Duke, North Carolina, Virginia Tech, Arizona ak NC State atravè twa klas. Foutbòl ameriken ak kwòs swiv ak 11 chak, epi tou de pwogram kwòs yo te genyen tit eta an 2026."
+      "t": "Kounye a bezbòl se rezo ki pi fon lekòl la, ak 13 nan 54 atlèt Klas 2024–2026 yo. Pami yo gen atlèt ki siyen Power Four nan Duke, North Carolina, Virginia Tech, Arizona ak NC State atravè twa klas. Foutbòl ameriken ak kwòs swiv ak 11 chak, epi tou de pwogram kwòs yo te genyen tit eta an 2026."
     },
     {
       "text": "Four football signees carry 247Sports Composite ranks. Among them, Jack Larsen (Notre Dame) was No. 15 in North Carolina in the Class of 2024. No CCHS athlete in these classes was a national top-100 recruit.",
@@ -4005,7 +4075,15 @@
         "charlotte-catholic:pipeline.roster[8].sport",
         "charlotte-catholic:pipeline.roster[11].sport",
         "charlotte-catholic:pipeline.roster[13].sport",
-        "charlotte-catholic:pipeline.roster[58].sport",
+        "charlotte-catholic:pipeline.roster[62].sport",
+        "charlotte-catholic:pipeline.roster[63].sport",
+        "charlotte-catholic:pipeline.roster[64].sport",
+        "charlotte-catholic:pipeline.roster[72].sport",
+        "charlotte-catholic:pipeline.roster[77].sport",
+        "charlotte-catholic:pipeline.roster[78].sport",
+        "charlotte-catholic:pipeline.roster[79].sport",
+        "charlotte-catholic:pipeline.roster[80].sport",
+        "charlotte-catholic:pipeline.roster[81].sport",
         "covenant-day:pipeline.roster[5].sport",
         "covenant-day:pipeline.roster[6].sport",
         "covenant-day:pipeline.roster[10].sport",
@@ -4059,7 +4137,9 @@
         "charlotte-catholic:pipeline.roster[35].sport",
         "charlotte-catholic:pipeline.roster[41].sport",
         "charlotte-catholic:pipeline.roster[49].sport",
-        "charlotte-catholic:pipeline.roster[57].sport"
+        "charlotte-catholic:pipeline.roster[57].sport",
+        "charlotte-catholic:pipeline.roster[59].sport",
+        "charlotte-catholic:pipeline.roster[60].sport"
       ],
       "t": "Natasyon ak plonjon"
     },
@@ -4067,17 +4147,18 @@
       "text": "Field hockey",
       "of": "87281338",
       "at": [
-        "charlotte-catholic:pipeline.roster[53].sport"
+        "charlotte-catholic:pipeline.roster[53].sport",
+        "charlotte-catholic:pipeline.roster[82].sport"
       ],
       "t": "Hockey sou gazon"
     },
     {
-      "text": "Cannon Ridinger graduated from CCHS after earlier attending Charlotte Country Day and Hotchkiss. He is counted once, under CCHS, the school he graduated from. Evan MacIntyre is counted as P4. Three athletes were named on signing lists or by recruiting sites: Mary Catherine Farley (Wofford), Audrey Pardue (Georgetown) and Conor Clendenin (Ithaca). They have not appeared on those colleges’ rosters and are excluded from every count. The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or the Power 4 and Division I rows until those athletes sign.",
-      "of": "b8eb8e8e",
+      "text": "Cannon Ridinger graduated from CCHS after earlier attending Charlotte Country Day and Hotchkiss. He is counted once, under CCHS, the school he graduated from. Evan MacIntyre is counted as P4. Three athletes were named on signing lists or by recruiting sites: Mary Catherine Farley (Wofford), Audrey Pardue (Georgetown) and Conor Clendenin (Ithaca). They have not appeared on those colleges’ rosters and are excluded from every count. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "9c59300b",
       "at": [
         "charlotte-catholic:pipeline.rosterNote"
       ],
-      "t": "Cannon Ridinger te gradye nan CCHS apre li te pase anvan sa nan Charlotte Country Day ak Hotchkiss. Nou konte l yon sèl fwa, anba CCHS, lekòl kote li gradye a. Nou konte Evan MacIntyre kòm P4. Yo te nonmen twa atlèt sou lis siyati oswa sou sit rekritman: Mary Catherine Farley (Wofford), Audrey Pardue (Georgetown) ak Conor Clendenin (Ithaca). Yo pa parèt sou lis jwè inivèsite sa yo, epi nou eskli yo nan chak dekont. Liy Klas 2027 yo se angajman vèbal piblik, epi yo liste paske yo deja anonse. Liy sa yo pa konte nan antonwa a, nan ba pa espò yo ni nan liy Power 4 ak Division I yo jiskaske atlèt sa yo siyen."
+      "t": "Cannon Ridinger te gradye nan CCHS apre li te pase anvan sa nan Charlotte Country Day ak Hotchkiss. Nou konte l yon sèl fwa, anba CCHS, lekòl kote li gradye a. Nou konte Evan MacIntyre kòm P4. Yo te nonmen twa atlèt sou lis siyati oswa sou sit rekritman: Mary Catherine Farley (Wofford), Audrey Pardue (Georgetown) ak Conor Clendenin (Ithaca). Yo pa parèt sou lis jwè inivèsite sa yo, epi nou eskli yo nan chak dekont. Liy Klas 2027 yo se elèv dènye ane aktyèl ki gen yon angajman piblik, vèbal oswa siyen. Liy sa yo pa konte nan antonwa a, nan ba pa espò yo, ni nan liy Konpare Power 4, Division I ak tout nivo yo jiskaske klas la diplome. Yo konte nan liy “Elèv dènye ane aktyèl ki angaje”."
     },
     {
       "text": "Six alumni in professional sport, and a national lacrosse ranking that moved 158 places from 2024–25 to 2025–26.",
@@ -4884,12 +4965,12 @@
       "t": "Lekòl la rapòte apeprè 15 elèv dènye ane k ap angaje pa ane pandan senk dènye ane yo — 13 nan Klas 2026 la ak 60 atravè kat dènye klas yo, dapre pwofil 2026–27 la."
     },
     {
-      "text": "Swimming supplies five of the nine Power 4 commits, including all three from the class of 2026 (to Stanford, Florida and Purdue). Track and cross country supply the most Division I commits: nine. Five commitments went to Ivy League programs, consistent with Country Day’s academic profile. The school’s count of 48 includes one signee in college cheer, which sits outside the NCAA divisions shown here.",
-      "of": "2297dee8",
+      "text": "Swimming supplies five of the nine Power 4 commits, including all three from the class of 2026 (to Stanford, Florida and Purdue). Track and cross country supply the most Division I commits: nine. Five of the 2024–26 commitments went to Ivy League programs, consistent with Country Day’s academic profile. The school’s count of 48 includes one signee in college cheer, which sits outside the NCAA divisions shown here.",
+      "of": "83578a4d",
       "at": [
         "charlotte-country-day:pipeline.funnelNote"
       ],
-      "t": "Natasyon bay senk nan nèf angajman Power 4 yo, ki enkli tout twa nan klas 2026 la (nan Stanford, Florida ak Purdue). Atletis ak cross country bay plis angajman Division I: nèf. Senk angajman te ale nan pwogram Ivy League, sa ki konsistan ak pwofil akademik Country Day. Total 48 lekòl la enkli yon atlèt ki siyen nan cheer inivèsitè, ki andeyò divizyon NCAA yo montre la a."
+      "t": "Natasyon bay senk nan nèf angajman Power 4 yo, ki enkli tout twa nan klas 2026 la (nan Stanford, Florida ak Purdue). Atletis ak cross country bay plis angajman Division I: nèf. Senk nan angajman 2024–26 yo te ale nan pwogram Ivy League, sa ki konsistan ak pwofil akademik Country Day. Total 48 lekòl la enkli yon atlèt ki siyen nan cheer inivèsitè, ki andeyò divizyon NCAA yo montre la a."
     },
     {
       "text": "Swimming is clearly the biggest source of Power 4 commits: five of nine P4 commits, and every 2026 P4 signee. Football and basketball, the sports that dominate national recruiting coverage, produced one D1 commit each across three classes. For most Country Day families, the pipeline runs through Olympic sports like swimming and track, and racquet sports like tennis. It leads into academically selective programs. For most families, the pipeline does not run through football and basketball.",
@@ -4925,12 +5006,12 @@
       "t": "Squash"
     },
     {
-      "text": "This site added the level labels and conferences. These labels are not on the school’s published roster. P4 = SEC · Big Ten · ACC · Big 12. Other marks a college cheer signee. Cheer is not an NCAA sport, so she counts in the funnel total but not in the Division I or Power 4 counts.",
-      "of": "f5c2d1a8",
+      "text": "This site added the level labels and conferences. These labels are not on the school’s published roster. P4 = SEC · Big Ten · ACC · Big 12. Other marks a college cheer signee. Cheer is not an NCAA sport, so she counts in the funnel total but not in the Division I or Power 4 counts. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "4ad27b0d",
       "at": [
         "charlotte-country-day:pipeline.rosterNote"
       ],
-      "t": "Sit sa a te ajoute etikèt nivo yo ak konferans yo. Etikèt sa yo pa sou lis lekòl la pibliye a. P4 = SEC · Big Ten · ACC · Big 12. Etikèt Lòt la make yon atlèt cheer ki siyen ak yon inivèsite. Cheer pa yon espò NCAA, kidonk li konte nan total antonwa a men li pa konte nan kantite Division I oswa Power 4 yo."
+      "t": "Sit sa a te ajoute etikèt nivo yo ak konferans yo. Etikèt sa yo pa sou lis lekòl la pibliye a. P4 = SEC · Big Ten · ACC · Big 12. Etikèt Lòt la make yon atlèt cheer ki siyen ak yon inivèsite. Cheer pa yon espò NCAA, kidonk li konte nan total antonwa a men li pa konte nan kantite Division I oswa Power 4 yo. Liy Klas 2027 yo se elèv dènye ane aktyèl ki gen yon angajman piblik, vèbal oswa siyen. Liy sa yo pa konte nan antonwa a, nan ba pa espò yo, ni nan liy Konpare Power 4, Division I ak tout nivo yo jiskaske klas la diplome. Yo konte nan liy “Elèv dènye ane aktyèl ki angaje”."
     },
     {
       "text": "A two-time Super Bowl champion, an ATP world No. 29, an NFL running back and a USL Goalkeeper of the Year.",
@@ -5684,20 +5765,20 @@
       "t": "Ventwa angajman inivèsitè nou konnen atravè 2024–26, douz ladan yo Division I ak kat Power 4. Ka gen plis, paske Cannon pa pibliye yon sèl lis siyati konplè."
     },
     {
-      "text": "Lacrosse leads the way. The three-time state champion Class of 2024 sent seven players on to college programs. Five of them went to Division I programs, including North Carolina, Brown and St. John’s. Basketball follows with a Miami signee and East Carolina, Elon and East Tennessee State commits. Six current seniors already hold public Division I commitments: Princeton, Coastal Carolina, Ohio, Furman, Villanova and Brown.",
-      "of": "aaa4b9c1",
+      "text": "Lacrosse leads the way. The three-time state champion Class of 2024 sent seven players on to college programs. Five of them went to Division I programs, including North Carolina, Brown and St. John’s. Basketball follows with a Miami signee and East Carolina, Elon and East Tennessee State commits. Fourteen current seniors also hold public commitments. Ten of them are to Division I programs: Princeton, Coastal Carolina, Ohio, Georgetown, Villanova, Brown, Fairfield, George Washington, Appalachian State and Florida Atlantic.",
+      "of": "72010517",
       "at": [
         "cannon:pipeline.subhead"
       ],
-      "t": "Kwòs ap mennen wout la. Klas 2024 la, twa fwa chanpyon eta, voye sèt jwè nan pwogram inivèsitè. Senk nan yo te ale nan pwogram Division I, tankou North Carolina, Brown ak St. John’s. Baskètbòl vin apre ak yon siyatè pou Miami ak angajman pou East Carolina, Elon ak East Tennessee State. Sis elèv dènye ane kounye a deja gen angajman Division I piblik: Princeton, Coastal Carolina, Ohio, Furman, Villanova ak Brown."
+      "t": "Kwòs ap mennen wout la. Klas 2024 la, twa fwa chanpyon eta, voye sèt jwè nan pwogram inivèsitè. Senk nan yo te ale nan pwogram Division I, tankou North Carolina, Brown ak St. John’s. Baskètbòl vin apre ak yon siyatè pou Miami ak angajman pou East Carolina, Elon ak East Tennessee State. Katòz elèv dènye ane aktyèl gen angajman piblik tou. Dis ladan yo se nan pwogram Division I: Princeton, Coastal Carolina, Ohio, Georgetown, Villanova, Brown, Fairfield, George Washington, Appalachian State ak Florida Atlantic."
     },
     {
-      "text": "The true numbers may be higher than the ones on this card. Cannon does not publish a list of alumni playing in college. So these names come from college rosters and recruiting services rather than from the school. This card counts collegiate athletes, with or without a scholarship. Division III programs award no athletic scholarships.",
-      "of": "f3ddd31b",
+      "text": "The true numbers may be higher than the ones on this card. Cannon does not publish a list of alumni playing in college. So the 2024–26 names come from college rosters and recruiting services rather than from the school. This card counts collegiate athletes, with or without a scholarship. Division III programs award no athletic scholarships.",
+      "of": "e28ec76e",
       "at": [
         "cannon:pipeline.funnelNote"
       ],
-      "t": "Vrè chif yo ka pi wo pase sa ki sou kat sa a. Cannon pa pibliye yon lis ansyen elèv k ap jwe nan inivèsite. Kidonk non sa yo soti nan lis ekip inivèsite yo ak nan sèvis rekritman yo, pa nan men lekòl la. Kat sa a konte atlèt kolèj, avèk oswa san bous. Pwogram Division III yo pa bay okenn bous atletik."
+      "t": "Vrè chif yo ka pi wo pase sa ki sou kat sa a. Cannon pa pibliye yon lis ansyen elèv k ap jwe nan inivèsite. Kidonk non 2024–26 yo soti nan lis ekip inivèsite yo ak nan sèvis rekritman yo, pa nan men lekòl la. Kat sa a konte atlèt kolèj, avèk oswa san bous. Pwogram Division III yo pa bay okenn bous atletik."
     },
     {
       "text": "Lacrosse, not basketball, is Cannon’s deepest pipeline. Eight of the twenty-three commitments and five of the twelve Division I places come from one sport. Most of them come from a single class that won three straight titles. The four Power 4 commits are a swimmer to Notre Dame, an offensive lineman and a lacrosse attackman to North Carolina, and one basketball player to Miami. The flagship boys’ basketball program’s other placements in this window are East Carolina, two Division III colleges and a junior college. Winning titles and sending players on to college teams are two different things.",
@@ -5716,12 +5797,12 @@
       "t": "Pi fò siy rekritman Cannon se nan baskètbòl fi. JaKaila Gaskin (’28, center 6'3\") klase No. 30 nasyonalman pa Prep Girls Hoops ak No. 3 nan NC pou klas li. Gaskin se yon rekri kat zetwal ak yon pwofil USA Basketball ak òf nan men Ohio State, Tennessee, Alabama, Auburn, Florida ak Louisville. Brooke Busby (’27), ki nan dènye ane kounye a, angaje ak Princeton. Anvan sa, Jaden Bradley te yon rekri senk zetwal, No. 18 nasyonalman, epi Reigan Richardson ’21 te yon McDonald’s All-American."
     },
     {
-      "text": "The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until these athletes sign. They are counted in Current seniors committed. JUCO = junior college, a two-year college.",
-      "of": "00f33c8c",
+      "text": "The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed. JUCO = junior college, a two-year college.",
+      "of": "5e3973f4",
       "at": [
         "cannon:pipeline.rosterNote"
       ],
-      "t": "Liy Klas 2027 yo se angajman vèbal piblik, epi yo liste paske yo deja anonse. Liy sa yo pa konte nan antonwa a, nan ba pa espò yo, ni nan liy Konpare Power 4, Division I ak tout nivo yo jiskaske atlèt sa yo siyen. Yo konte nan Current seniors committed. JUCO = junior college, yon kolèj de ane."
+      "t": "Liy Klas 2027 yo se elèv dènye ane aktyèl ki gen yon angajman piblik, vèbal oswa siyen. Liy sa yo pa konte nan antonwa a, nan ba pa espò yo, ni nan liy Konpare Power 4, Division I ak tout nivo yo jiskaske klas la diplome. Yo konte nan liy “Elèv dènye ane aktyèl ki angaje”. JUCO = junior college, yon kolèj de ane."
     },
     {
       "text": "A Daytona 500 winner, a PGA Tour golfer, an NBA three-point champion and a trophy-winning pro footballer — an unusually wide set of professional paths.",
@@ -6472,12 +6553,12 @@
       "t": "Kantite sa yo soti nan atik siyati lekòl la li menm, ki nonmen chak siyatè nan klas 2024–26 yo. Yo soti tou nan lis Lions Beyond CDS ansyen elèv k ap jwe nan inivèsite, ke paj chak ekip pibliye. Elijah Green ’24 parèt dapre roster William Peace. Kantite reyèl la ka pi wo. Lekòl la di li gen 175+ atlèt inivèsitè depi 2006."
     },
     {
-      "text": "The pipeline reaches many sports, but rarely the top levels. Commitments span ten sports. But outside field hockey, the highest level is Division I mid-major (Division I programs outside the biggest conferences). Those placements: Louisiana Tech · East Carolina · UNC Charlotte in softball and football · Appalachian State in basketball and baseball · Queens · Gardner-Webb · Wofford. That also explains the absence of NIL activity and top-100 recruiting rankings, which track Power 4 football and basketball pipelines.",
-      "of": "3a6dc695",
+      "text": "The pipeline reaches many sports, but rarely the top levels. The 2024–26 commitments span ten sports. But outside field hockey, the highest level is Division I mid-major (Division I programs outside the biggest conferences). Those placements: Louisiana Tech · East Carolina · UNC Charlotte in softball and football · Appalachian State in basketball and baseball · Queens · Gardner-Webb · Wofford. That also explains the absence of NIL activity and top-100 recruiting rankings, which track Power 4 football and basketball pipelines.",
+      "of": "de6dcae7",
       "at": [
         "covenant-day:pipeline.realityCheck"
       ],
-      "t": "Rezo a rive nan anpil espò, men li raman rive nan pi wo nivo yo. Angajman yo kouvri dis espò. Men andeyò hockey sou gazon, nivo ki pi wo a se Division I mid-major (pwogram Division I ki andeyò pi gwo konferans yo). Plasman sa yo: Louisiana Tech · East Carolina · UNC Charlotte nan softball ak foutbòl ameriken · Appalachian State nan baskètbòl ak bezbòl · Queens · Gardner-Webb · Wofford. Sa eksplike tou absans aktivite NIL ak klasman rekritman top-100, ki suiv rezo foutbòl ameriken ak baskètbòl Power 4 yo."
+      "t": "Rezo a rive nan anpil espò, men li raman rive nan pi wo nivo yo. Angajman 2024–26 yo kouvri dis espò. Men andeyò hockey sou gazon, nivo ki pi wo a se Division I mid-major (pwogram Division I ki andeyò pi gwo konferans yo). Plasman sa yo: Louisiana Tech · East Carolina · UNC Charlotte nan softball ak foutbòl ameriken · Appalachian State nan baskètbòl ak bezbòl · Queens · Gardner-Webb · Wofford. Sa eksplike tou absans aktivite NIL ak klasman rekritman top-100, ki suiv rezo foutbòl ameriken ak baskètbòl Power 4 yo."
     },
     {
       "text": "No recruit listed here has a published national top-100 ranking. The two best-covered recruits are Emily Eaton ’24 and Michael Marcus Jr ’24. Eaton was 2023 NCISAA Player of the Year and NC Player of the Year per Max Field Hockey, and signed with a top-10-ranked Louisville program. Marcus, a 6′9″ forward, chose Appalachian State after NC state-level coverage.",
@@ -6498,12 +6579,12 @@
       "t": "XC / Atletism"
     },
     {
-      "text": "Compiled from the school’s own Lions News signing articles (September 2024 through April 2026) and its Lions Beyond CDS alumni lists. Each row shows the college the athlete went to out of Covenant Day. This site confirmed the levels and conferences for each college. JUCO = junior college, a two-year college.",
-      "of": "4e397ac2",
+      "text": "The 2024–26 rows come from the school’s own Lions News signing articles (September 2024 through April 2026) and its Lions Beyond CDS alumni lists. Each of those rows shows the college the athlete went to out of Covenant Day. This site confirmed the levels and conferences for each college. JUCO = junior college, a two-year college. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "bd4943a0",
       "at": [
         "covenant-day:pipeline.rosterNote"
       ],
-      "t": "Konpile apati atik siyati Lions News lekòl la (septanm 2024 rive avril 2026) ak lis ansyen elèv Lions Beyond CDS li yo. Chak ranje montre inivèsite atlèt la te ale lè li kite Covenant Day. Sit sa a te konfime nivo ak konferans yo pou chak inivèsite. JUCO = junior college, yon kolèj de ane."
+      "t": "Liy 2024–26 yo soti nan pwòp atik siyati Lions News lekòl la (septanm 2024 rive avril 2026) ak nan lis ansyen elèv Lions Beyond CDS li yo. Chak liy sa yo montre inivèsite atlèt la te ale lè li kite Covenant Day. Sit sa a te konfime nivo ak konferans yo pou chak inivèsite. JUCO = junior college, yon kolèj de ane. Liy Klas 2027 yo se elèv dènye ane aktyèl ki gen yon angajman piblik, vèbal oswa siyen. Liy sa yo pa konte nan antonwa a, nan ba pa espò yo, ni nan liy Konpare Power 4, Division I ak tout nivo yo jiskaske klas la diplome. Yo konte nan liy “Elèv dènye ane aktyèl ki angaje”."
     },
     {
       "text": "The program’s benchmark alumna started every game as an ACC freshman; its benchmark season put boys soccer first in the nation.",
@@ -7180,12 +7261,12 @@
       "t": "Baskètbòl an tèt ak sèt angajman. Senk te siyen ak North Carolina, Clemson, Dayton, Furman ak Wofford, epi youn ak Charleston (WV) nan Division II. Setyèm nan se yon preferred walk-on (yo pwomèt li yon plas nan ekip la, san èd atletik) nan Duke. Foutbòl gen sis, soti NC State ak Villanova rive nan twa pwogram Division III. Klas 2026 la te voye tou de jwè lakwòs nan Division II ak de atlèt atletism nan Division III."
     },
     {
-      "text": "There may be more commitments than the ones shown here. The school published a seven-athlete signing list for the Class of 2025. Its 2025–26 Athletics Recap names all eight collegiate athletes in the Class of 2026. Every other row on this card is confirmed on the college’s own roster. The school published no list for the Class of 2024, so that class may still be understated. Collegiate athlete is the school’s term. This card counts collegiate athletes, with or without a scholarship. Nick Arnold joined Duke as a preferred walk-on. Division III programs such as Chicago, Roanoke, Sewanee, Emory and Berry award no athletic scholarships. The school says more than 100 Davidson Day athletes have gone on to compete at 80 different colleges.",
-      "of": "e127720b",
+      "text": "There may be more commitments than the ones shown here. The school published a seven-athlete signing list for the Class of 2025. Its 2025–26 Athletics Recap names all eight collegiate athletes in the Class of 2026. Every other 2024–26 row on this card is confirmed on the college’s own roster. The school published no list for the Class of 2024, so that class may still be understated. Collegiate athlete is the school’s term. This card counts collegiate athletes, with or without a scholarship. Nick Arnold joined Duke as a preferred walk-on. Division III programs such as Chicago, Roanoke, Sewanee, Emory and Berry award no athletic scholarships. The school says more than 100 Davidson Day athletes have gone on to compete at 80 different colleges.",
+      "of": "dd9df17a",
       "at": [
         "davidson-day:pipeline.funnelNote"
       ],
-      "t": "Ka gen plis angajman pase sa ki parèt isit la. Lekòl la te pibliye yon lis siyati sèt atlèt pou klas 2025 la. Athletics Recap 2025–26 li a bay non tout uit atlèt kolèj nan klas 2026 la. Chak lòt liy sou kat sa a konfime sou lis ekip inivèsite a li menm. Lekòl la pa t pibliye okenn lis pou klas 2024 la, kidonk klas sa a ka toujou pa byen reprezante. Atlèt kolèj se tèm lekòl la. Kat sa a konte atlèt kolèj, avèk oswa san bous. Nick Arnold te antre nan Duke kòm preferred walk-on. Pwogram Division III tankou Chicago, Roanoke, Sewanee, Emory ak Berry pa bay okenn bous atletik. Lekòl la di plis pase 100 atlèt Davidson Day ale konpetisyone nan 80 inivèsite diferan."
+      "t": "Ka gen plis angajman pase sa ki parèt isit la. Lekòl la te pibliye yon lis siyati sèt atlèt pou klas 2025 la. Athletics Recap 2025–26 li a bay non tout uit atlèt kolèj nan klas 2026 la. Chak lòt liy 2024–26 sou kat sa a konfime sou lis ekip inivèsite a li menm. Lekòl la pa t pibliye okenn lis pou klas 2024 la, kidonk klas sa a ka toujou pa byen reprezante. Atlèt kolèj se tèm lekòl la. Kat sa a konte atlèt kolèj, avèk oswa san bous. Nick Arnold te antre nan Duke kòm preferred walk-on. Pwogram Division III tankou Chicago, Roanoke, Sewanee, Emory ak Berry pa bay okenn bous atletik. Lekòl la di plis pase 100 atlèt Davidson Day ale konpetisyone nan 80 inivèsite diferan."
     },
     {
       "text": "The unusual thing about this pipeline is still the ratio: thirteen of the twenty-one known commitments are Division I. Basketball remains the biggest source, with seven college commitments in three classes. Soccer is close behind with six, including a Big East defender at Villanova and an ACC signee at NC State. The Class of 2026 added two lacrosse players bound for Division II and two track athletes bound for Division III. So athletes outside basketball now have examples of their own.",
@@ -7204,12 +7285,12 @@
       "t": "Twa rekri baskètbòl kat zetwal nan klas youn dèyè lòt: Cody Peck ’26 ak Isaiah Denis ’25 dapre 247Sports, ak Will Stevens ’26 dapre On3. Peck klase No. 82 nasyonalman nan pwòp klasman 247Sports (No. 120 nan Composite li a) ak No. 99 pa ESPN. Li te transfere soti IMG Academy pou dènye ane l epi li te chwazi Dayton olye Creighton, Tennessee ak Miami. Denis te No. 56 nan klasman On3 Industry a, ak No. 1 nan North Carolina nan pwòp klasman 247Sports, anvan li te siyen ak UNC. Stevens, yon center 6 pye 10, te No. 1 nan NC dapre On3 epi li te angaje ak Clemson olye Vanderbilt ak South Carolina."
     },
     {
-      "text": "The Class of 2024 is listed from college rosters, because the school published no signing list for that year. The Class of 2026 is complete: the school’s 2025–26 Athletics Recap names all eight. Each college is the one the athlete signed with out of Davidson Day. This site added the level labels and conferences from each college’s NCAA status. Flagler competes in the Peach Belt Conference through 2026–27 and joins the Sunshine State Conference in 2027–28.",
-      "of": "715e765b",
+      "text": "The Class of 2024 is listed from college rosters, because the school published no signing list for that year. The Class of 2026 is complete: the school’s 2025–26 Athletics Recap names all eight. Each college is the one the athlete signed with out of Davidson Day. This site added the level labels and conferences from each college’s NCAA status. Flagler competes in the Peach Belt Conference through 2026–27 and joins the Sunshine State Conference in 2027–28. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "7a54b37e",
       "at": [
         "davidson-day:pipeline.rosterNote"
       ],
-      "t": "Klas 2024 la soti nan lis ekip inivèsite yo, paske lekòl la pa t pibliye okenn lis siyati pou ane sa a. Klas 2026 la konplè: Athletics Recap 2025–26 lekòl la bay non tout uit yo. Chak inivèsite se sa atlèt la te siyen avè l lè l te kite Davidson Day. Sit sa a te ajoute etikèt nivo yo ak konferans yo apati estati NCAA chak inivèsite. Flagler konpetisyone nan Peach Belt Conference jiska 2026–27 epi l ap antre nan Sunshine State Conference an 2027–28."
+      "t": "Klas 2024 la soti nan lis ekip inivèsite yo, paske lekòl la pa t pibliye okenn lis siyati pou ane sa a. Klas 2026 la konplè: Athletics Recap 2025–26 lekòl la bay non tout uit yo. Chak inivèsite se sa atlèt la te siyen avè l lè l te kite Davidson Day. Sit sa a te ajoute etikèt nivo yo ak konferans yo apati estati NCAA chak inivèsite. Flagler konpetisyone nan Peach Belt Conference jiska 2026–27 epi l ap antre nan Sunshine State Conference an 2027–28. Liy Klas 2027 yo se elèv dènye ane aktyèl ki gen yon angajman piblik, vèbal oswa siyen. Liy sa yo pa konte nan antonwa a, nan ba pa espò yo, ni nan liy Konpare Power 4, Division I ak tout nivo yo jiskaske klas la diplome. Yo konte nan liy “Elèv dènye ane aktyèl ki angaje”."
     },
     {
       "text": "An NBA two-way signing, a Heisman finalist quarterback, a WNBA draft pick and a NASCAR Cup Series driver.",
@@ -7757,12 +7838,20 @@
       "t": "Cade Tyson (’22) te 2022 NC Mr. Basketball epi li kite kòm gwo non rekritman pwogram nan. Li te siyen ak Belmont, epi li te yon envite 2026 NBA G League Draft Combine ak Portsmouth. Jaeden Mustaf, all-state nan Carmel epi pitit ansyen NBA Jerrod Mustaf, mennen ekip 2022–23 la nan 28–4 ak final leta a anvan li te siyen ak Georgia Tech. Cody Peck (6'10\", four-star, top-100 → Dayton) souvan lye ak Carmel men li jwe sèlman de sezon la epi li gradye yon lòt kote. Li pa yon angajman Carmel."
     },
     {
-      "text": "Every row is from the school’s own \"Next Steps\" signee list or its signing-day and news posts. This site added the level labels (P4 / D1 / D2 / D3 / NAIA) and conferences from each college’s status. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2026 rows are the signees the school has announced so far. The school’s list for that class is not yet published.",
-      "of": "a70ff468",
+      "text": "Acrobatics & Tumbling",
+      "of": "d7bd6330",
+      "at": [
+        "carmel-christian:pipeline.roster[22].sport"
+      ],
+      "t": "Akwobasi ak tumbling"
+    },
+    {
+      "text": "Every row is from the school’s own \"Next Steps\" signee list or its signing-day and news posts. This site added the level labels (P4 / D1 / D2 / D3 / NAIA) and conferences from each college’s status. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2026 rows are the signees the school has announced so far. The school’s list for that class is not yet published. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "6668b3cd",
       "at": [
         "carmel-christian:pipeline.rosterNote"
       ],
-      "t": "Chak ranje soti nan lis ofisyèl \"Next Steps\" siyati lekòl la oswa nan piblikasyon jou siyati ak nouvèl li yo. Sit sa a te ajoute etikèt nivo yo (P4 / D1 / D2 / D3 / NAIA) ak konferans yo apati estati chak kolèj. P4 = SEC · Big Ten · ACC · Big 12. Ranje klas 2026 yo se siyati lekòl la anonse jiskaprezan. Lis lekòl la pou klas sa a poko pibliye."
+      "t": "Chak ranje soti nan lis ofisyèl \"Next Steps\" siyati lekòl la oswa nan piblikasyon jou siyati ak nouvèl li yo. Sit sa a te ajoute etikèt nivo yo (P4 / D1 / D2 / D3 / NAIA) ak konferans yo apati estati chak kolèj. P4 = SEC · Big Ten · ACC · Big 12. Ranje klas 2026 yo se siyati lekòl la anonse jiskaprezan. Lis lekòl la pou klas sa a poko pibliye. Liy Klas 2027 yo se elèv dènye ane aktyèl ki gen yon angajman piblik, vèbal oswa siyen. Liy sa yo pa konte nan antonwa a, nan ba pa espò yo, ni nan liy Konpare Power 4, Division I ak tout nivo yo jiskaske klas la diplome. Yo konte nan liy “Elèv dènye ane aktyèl ki angaje”."
     },
     {
       "text": "An NC Mr. Basketball and a high-major recruiting pipeline out of the basketball program.",
@@ -8070,12 +8159,12 @@
       "t": "Sèt angajman inivèsitè nou konnen atravè klas 2024–26 yo — kat ladan yo nan Division I, nan bezbòl ak foutbòl ameriken, epi okenn Power 4."
     },
     {
-      "text": "Built from Hickory Grove’s varsity rosters and each college’s own roster; the school publishes no list of its college signees.",
-      "of": "0f4ca231",
+      "text": "The 2024–26 names come from Hickory Grove’s varsity rosters and each college’s own roster. The school publishes no full list of its college signees.",
+      "of": "4ddc4e8f",
       "at": [
         "hickory-grove-christian:pipeline.subhead"
       ],
-      "t": "Bati apati lis jwè varsity Hickory Grove yo ak pwòp lis jwè chak kolèj; lekòl la pa pibliye okenn lis atlèt li ki siyen ak kolèj."
+      "t": "Non 2024–26 yo soti nan lis jwè varsity Hickory Grove yo ak nan pwòp lis jwè chak kolèj. Lekòl la pa pibliye yon lis konplè atlèt li ki siyen ak kolèj."
     },
     {
       "text": "(mid-major)",
@@ -8102,12 +8191,12 @@
       "t": "Baseball, pwogram ki dèyè de nan tit eta resan HGCS yo, reprezante sis nan sèt angajman yo. Angajman sa yo rive nan Division II nan Wingate ak Mars Hill ak nan junior college nan Gaston College, anplis pwogram Division I. Lekòl la pa pibliye okenn lis siyati pou tout espò, kidonk kantite reyèl la ka pi wo."
     },
     {
-      "text": "Each row is the college the athlete went to out of Hickory Grove, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12. JUCO = junior college, a two-year college.",
-      "of": "49c0ac13",
+      "text": "Each 2024–26 row is the college the athlete went to out of Hickory Grove, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12. JUCO = junior college, a two-year college. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "8ff9efcd",
       "at": [
         "hickory-grove-christian:pipeline.rosterNote"
       ],
-      "t": "Chak liy se kolèj atlèt la te ale apre Hickory Grove, jan li parèt sou pwòp lis jwè kolèj sa a. P4 = SEC · Big Ten · ACC · Big 12. JUCO = junior college, yon kolèj de ane."
+      "t": "Chak liy 2024–26 se kolèj atlèt la te ale apre Hickory Grove, jan li parèt sou pwòp lis jwè kolèj sa a. P4 = SEC · Big Ten · ACC · Big 12. JUCO = junior college, yon kolèj de ane. Liy Klas 2027 yo se elèv dènye ane aktyèl ki gen yon angajman piblik, vèbal oswa siyen. Liy sa yo pa konte nan antonwa a, nan ba pa espò yo, ni nan liy Konpare Power 4, Division I ak tout nivo yo jiskaske klas la diplome. Yo konte nan liy “Elèv dènye ane aktyèl ki angaje”."
     },
     {
       "text": "The honors here are individual NCISAA state champions in golf, cross country and track. No professional or Power-4 alumni are listed.",
@@ -8487,12 +8576,12 @@
       "t": "Twa angajman inivèsitè nou konnen atravè klas 2024–26 yo — de ladan yo se jwè volebòl Division I, youn nan yon pwogram Power 4."
     },
     {
-      "text": "Built from Gaston Day’s varsity rosters and each college’s own roster; the school publishes no list of its college signees.",
-      "of": "79da291b",
+      "text": "The 2024–26 names come from Gaston Day’s varsity rosters and each college’s own roster. The school publishes no full list of its college signees.",
+      "of": "be21b549",
       "at": [
         "gaston-day:pipeline.subhead"
       ],
-      "t": "Bati apati lis jwè varsity Gaston Day yo ak pwòp lis jwè chak kolèj; lekòl la pa pibliye okenn lis atlèt li ki siyen ak kolèj."
+      "t": "Non 2024–26 yo soti nan lis jwè varsity Gaston Day yo ak nan pwòp lis jwè chak kolèj. Lekòl la pa pibliye yon lis konplè atlèt li ki siyen ak kolèj."
     },
     {
       "text": "Both Division I commits are volleyball players. One is Megan Brown (’24), at Wofford in the Southern Conference. The other is Anne Bradley Bing (’25), at South Carolina in the SEC, Gaston Day’s one Power 4 commitment in this window.",
@@ -8503,20 +8592,28 @@
       "t": "Tou de angajman Division I yo se jwè volebòl. Youn se Megan Brown (’24), nan Wofford nan Southern Conference. Lòt la se Anne Bradley Bing (’25), nan South Carolina nan SEC, sèl angajman Power 4 Gaston Day nan fenèt sa a."
     },
     {
-      "text": "Volleyball, Gaston Day’s state-championship program, produced both Division I commits. Braylen Todd (’26) went on to play basketball at Johnson & Wales in Charlotte. The school publishes no signing list or signing-day announcements, so the real count may be higher. Bree Smith (’27), a 50 and 100 freestyle swimmer, has committed to swim at Stanford.",
-      "of": "764c3c07",
+      "text": "Volleyball, Gaston Day’s state-championship program, produced both 2024–26 Division I commits. Braylen Todd (’26) went on to play basketball at Johnson & Wales in Charlotte. The school posts about its signing days but publishes no full list, so the real count may be higher. Two current seniors have signed. Bree Smith (’27), a 50 and 100 freestyle swimmer, signed with Stanford. Kendyl Taylor (’27), a volleyball player, signed with Jacksonville for beach volleyball.",
+      "of": "00d62e00",
       "at": [
         "gaston-day:pipeline.realityCheck"
       ],
-      "t": "Volebòl, pwogram Gaston Day ki genyen tit eta, bay tou de angajman Division I yo. Braylen Todd (’26) al jwe baskètbòl nan Johnson & Wales nan Charlotte. Lekòl la pa pibliye okenn lis siyati ni anons jou siyati, kidonk kantite reyèl la ka pi wo. Bree Smith (’27), ki naje 50 ak 100 kous lib, angaje l pou l naje nan Stanford."
+      "t": "Volebòl, pwogram Gaston Day ki genyen tit eta, bay tou de angajman Division I 2024–26 yo. Braylen Todd (’26) al jwe baskètbòl nan Johnson & Wales nan Charlotte. Lekòl la pibliye mesaj sou jou siyati li yo men li pa pibliye yon lis konplè, kidonk kantite reyèl la ka pi wo. De elèv dènye ane aktyèl deja siyen. Bree Smith (’27), ki naje 50 ak 100 kous lib, siyen ak Stanford. Kendyl Taylor (’27), ki jwe volebòl, siyen ak Jacksonville pou volebòl plaj."
     },
     {
-      "text": "Each row is the college the athlete went to out of Gaston Day, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2027 row is a public commitment, listed because it is already announced. This row is not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the athlete signs. It is counted in Current seniors committed.",
-      "of": "80b76327",
+      "text": "Beach Volleyball",
+      "of": "8d9cd9b4",
+      "at": [
+        "gaston-day:pipeline.roster[4].sport"
+      ],
+      "t": "Volebòl plaj"
+    },
+    {
+      "text": "Each 2024–26 row is the college the athlete went to out of Gaston Day, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "ea87dac9",
       "at": [
         "gaston-day:pipeline.rosterNote"
       ],
-      "t": "Chak liy se kolèj atlèt la te ale apre Gaston Day, jan li parèt sou pwòp lis jwè kolèj sa a. P4 = SEC · Big Ten · ACC · Big 12. Liy Klas 2027 la se yon angajman piblik, epi li liste paske li deja anonse. Liy sa a pa konte nan antonwa a, nan ba pa espò yo, ni nan liy Konpare Power 4, Division I ak tout nivo yo jiskaske atlèt la siyen. Li konte nan Current seniors committed."
+      "t": "Chak liy 2024–26 se kolèj atlèt la te ale apre Gaston Day, jan li parèt sou pwòp lis jwè kolèj sa a. P4 = SEC · Big Ten · ACC · Big 12. Liy Klas 2027 yo se elèv dènye ane aktyèl ki gen yon angajman piblik, vèbal oswa siyen. Liy sa yo pa konte nan antonwa a, nan ba pa espò yo, ni nan liy Konpare Power 4, Division I ak tout nivo yo jiskaske klas la diplome. Yo konte nan liy “Elèv dènye ane aktyèl ki angaje”."
     },
     {
       "text": "Team titles lead the honors here: the school publishes team results, not individual awards.",
@@ -8944,12 +9041,12 @@
       "t": "Senk angajman inivèsitè nou konnen atravè klas 2024–26 yo — de ladan yo nan Division I, nan bezbòl ak kwòs gason, epi okenn Power 4."
     },
     {
-      "text": "Built from SouthLake’s varsity rosters and each college’s own roster; the school publishes no list of its college signees.",
-      "of": "139fa90b",
+      "text": "The 2024–26 names come from SouthLake’s varsity rosters and each college’s own roster. The school publishes no full list of its college signees.",
+      "of": "78ff8fb9",
       "at": [
         "southlake-christian:pipeline.subhead"
       ],
-      "t": "Bati apati lis jwè varsity SouthLake yo ak pwòp lis jwè chak kolèj; lekòl la pa pibliye okenn lis atlèt li ki siyen ak kolèj."
+      "t": "Non 2024–26 yo soti nan lis jwè varsity SouthLake yo ak nan pwòp lis jwè chak kolèj. Lekòl la pa pibliye yon lis konplè atlèt li ki siyen ak kolèj."
     },
     {
       "text": "The two Division I commits are Nick Coggins (’24), a baseball outfielder at UNC Wilmington in the CAA, and Alex Ordoqui (’25), a lacrosse faceoff specialist at VMI in the Northeast Conference. There are no Power 4 commits in this window.",
@@ -8960,20 +9057,20 @@
       "t": "De angajman Division I yo se Nick Coggins (’24), yon voltijè (outfielder) bezbòl nan UNC Wilmington nan CAA, ak Alex Ordoqui (’25), yon espesyalis faceoff nan kwòs nan VMI nan Northeast Conference. Pa gen angajman Power 4 nan peryòd sa a."
     },
     {
-      "text": "The other three went to Division II programs. Seth Moon (’24) went to Belmont Abbey for baseball, Andrija Brzovic (’24) to Southeastern Oklahoma State for basketball, and Hunter Tedder (’26) to Catawba for football. Wake Forest also lists Maddox Watson (’24) on its 2026–27 basketball roster, as a junior. He first appears on that roster two seasons after graduating, so he is not counted here. The school publishes no signing list, so the real count may be higher.",
-      "of": "877ee5ac",
+      "text": "The other three went to Division II programs. Seth Moon (’24) went to Belmont Abbey for baseball, Andrija Brzovic (’24) to Southeastern Oklahoma State for basketball, and Hunter Tedder (’26) to Catawba for football. Wake Forest also lists Maddox Watson (’24) on its 2026–27 basketball roster, as a junior. He first appears on that roster two seasons after graduating, so he is not counted here. The school posts about its signing days but publishes no full list, so the real count may be higher.",
+      "of": "8f60ef3d",
       "at": [
         "southlake-christian:pipeline.realityCheck"
       ],
-      "t": "Twa lòt yo ale nan pwogram Division II. Seth Moon (’24) ale nan Belmont Abbey pou bezbòl, Andrija Brzovic (’24) nan Southeastern Oklahoma State pou baskètbòl, epi Hunter Tedder (’26) nan Catawba pou foutbòl ameriken. Wake Forest bay Maddox Watson (’24) tou sou lis jwè baskètbòl 2026–27 li, kòm yon elèv twazyèm ane inivèsite. Li parèt sou lis sa a pou premye fwa de sezon apre li fin gradye, kidonk nou pa konte l isit la. Lekòl la pa pibliye okenn lis atlèt ki siyen, kidonk vrè kantite a ka pi wo."
+      "t": "Twa lòt yo ale nan pwogram Division II. Seth Moon (’24) ale nan Belmont Abbey pou bezbòl, Andrija Brzovic (’24) nan Southeastern Oklahoma State pou baskètbòl, epi Hunter Tedder (’26) nan Catawba pou foutbòl ameriken. Wake Forest bay Maddox Watson (’24) tou sou lis jwè baskètbòl 2026–27 li, kòm yon elèv twazyèm ane inivèsite. Li parèt sou lis sa a pou premye fwa de sezon apre li fin gradye, kidonk nou pa konte l isit la. Lekòl la pibliye mesaj sou jou siyati li yo men li pa pibliye yon lis konplè, kidonk vrè kantite a ka pi wo."
     },
     {
-      "text": "Each row is the college the athlete went to out of SouthLake, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12.",
-      "of": "32e86915",
+      "text": "Each 2024–26 row is the college the athlete went to out of SouthLake, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed. JUCO = junior college, a two-year college. NAIA = a separate college sports association.",
+      "of": "4ce7b66a",
       "at": [
         "southlake-christian:pipeline.rosterNote"
       ],
-      "t": "Chak liy se kolèj atlèt la te ale apre SouthLake, jan li parèt sou pwòp lis jwè kolèj sa a. P4 = SEC · Big Ten · ACC · Big 12."
+      "t": "Chak liy 2024–26 se kolèj atlèt la te ale apre SouthLake, jan li parèt sou pwòp lis jwè kolèj sa a. P4 = SEC · Big Ten · ACC · Big 12. Liy Klas 2027 yo se elèv dènye ane aktyèl ki gen yon angajman piblik, vèbal oswa siyen. Liy sa yo pa konte nan antonwa a, nan ba pa espò yo, ni nan liy Konpare Power 4, Division I ak tout nivo yo jiskaske klas la diplome. Yo konte nan liy “Elèv dènye ane aktyèl ki angaje”. JUCO = junior college, yon kolèj de ane. NAIA = yon asosyasyon espò inivèsitè apa."
     },
     {
       "text": "Seven Eagles made the NCISAA All-State teams in 2025–26, and the school’s Athletic Hall of Fame added six members in 2026.",

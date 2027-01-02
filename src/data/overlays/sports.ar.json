@@ -229,8 +229,8 @@
       ]
     },
     {
-      "t": "مبنيّ على قائمة المدرسة الرسمية \"Alumni at the Next Level\". وأضاف هذا الموقع تسميات الدرجة والرابطة من حالة NCAA لكل جامعة.",
-      "of": "94c48bb0",
+      "t": "صفوف 2024–26 مأخوذة من قائمة المدرسة الرسمية \"Alumni at the Next Level\". وأضاف هذا الموقع تسميات الدرجة والرابطة من حالة NCAA لكل جامعة.",
+      "of": "be1b510d",
       "at": [
         "providence-day:pipeline.subhead"
       ]
@@ -311,18 +311,12 @@
       ]
     },
     {
-      "t": "(SEC · Big Ten · ACC · Big 12)",
-      "of": "851e32c5",
+      "t": "(SEC · Big Ten · ACC · Big 12، إضافةً إلى Notre Dame)",
+      "of": "b6dc9a76",
       "at": [
         "providence-day:pipeline.funnel[2].hint",
-        "charlotte-latin:pipeline.funnel[2].hint",
-        "charlotte-country-day:pipeline.funnel[2].hint",
-        "covenant-day:pipeline.funnel[2].hint",
-        "davidson-day:pipeline.funnel[2].hint",
-        "carmel-christian:pipeline.funnel[2].hint",
-        "hickory-grove-christian:pipeline.funnel[2].hint",
-        "gaston-day:pipeline.funnel[2].hint",
-        "southlake-christian:pipeline.funnel[2].hint"
+        "charlotte-christian:pipeline.funnel[2].hint",
+        "cannon:pipeline.funnel[2].hint"
       ]
     },
     {
@@ -382,12 +376,15 @@
         "providence-day:pipeline.roster[93].sport",
         "providence-day:pipeline.roster[94].sport",
         "providence-day:pipeline.roster[95].sport",
+        "providence-day:pipeline.roster[97].sport",
         "charlotte-latin:pipeline.roster[6].sport",
         "charlotte-latin:pipeline.roster[19].sport",
         "charlotte-latin:pipeline.roster[31].sport",
         "charlotte-latin:pipeline.roster[37].sport",
         "charlotte-latin:pipeline.roster[47].sport",
         "charlotte-latin:pipeline.roster[60].sport",
+        "charlotte-latin:pipeline.roster[67].sport",
+        "charlotte-latin:pipeline.roster[71].sport",
         "charlotte-latin:coaching.tenure[7].role",
         "charlotte-christian:pipeline.roster[0].sport",
         "charlotte-christian:pipeline.roster[1].sport",
@@ -407,6 +404,7 @@
         "charlotte-christian:pipeline.roster[39].sport",
         "charlotte-christian:pipeline.roster[40].sport",
         "charlotte-christian:pipeline.roster[42].sport",
+        "charlotte-christian:pipeline.roster[53].sport",
         "charlotte-catholic:pipeline.roster[3].sport",
         "charlotte-catholic:pipeline.roster[4].sport",
         "charlotte-catholic:pipeline.roster[5].sport",
@@ -418,6 +416,8 @@
         "charlotte-catholic:pipeline.roster[26].sport",
         "charlotte-catholic:pipeline.roster[39].sport",
         "charlotte-catholic:pipeline.roster[50].sport",
+        "charlotte-catholic:pipeline.roster[66].sport",
+        "charlotte-catholic:pipeline.roster[67].sport",
         "charlotte-country-day:pipeline.roster[20].sport",
         "cannon:pipeline.roster[0].sport",
         "cannon:pipeline.roster[1].sport",
@@ -464,6 +464,10 @@
         "providence-day:pipeline.roster[56].sport",
         "providence-day:pipeline.roster[72].sport",
         "providence-day:pipeline.roster[92].sport",
+        "providence-day:pipeline.roster[99].sport",
+        "providence-day:pipeline.roster[100].sport",
+        "providence-day:pipeline.roster[101].sport",
+        "providence-day:pipeline.roster[105].sport",
         "charlotte-latin:pipeline.roster[1].sport",
         "charlotte-latin:pipeline.roster[2].sport",
         "charlotte-latin:pipeline.roster[22].sport",
@@ -478,6 +482,8 @@
         "charlotte-latin:pipeline.roster[58].sport",
         "charlotte-latin:pipeline.roster[59].sport",
         "charlotte-latin:pipeline.roster[63].sport",
+        "charlotte-latin:pipeline.roster[64].sport",
+        "charlotte-latin:pipeline.roster[69].sport",
         "charlotte-christian:pipeline.roster[21].sport",
         "charlotte-country-day:pipeline.roster[0].sport",
         "charlotte-country-day:pipeline.roster[1].sport",
@@ -489,9 +495,12 @@
         "charlotte-country-day:pipeline.roster[31].sport",
         "charlotte-country-day:pipeline.roster[43].sport",
         "charlotte-country-day:pipeline.roster[45].sport",
+        "charlotte-country-day:pipeline.roster[51].sport",
         "cannon:pipeline.roster[2].sport",
         "cannon:pipeline.roster[27].sport",
+        "covenant-day:pipeline.roster[37].sport",
         "davidson-day:pipeline.roster[10].sport",
+        "carmel-christian:pipeline.roster[21].sport",
         "gaston-day:pipeline.roster[3].sport",
         "southlake-christian:coaching.tenure[10].role"
       ]
@@ -533,9 +542,12 @@
         "providence-day:pipeline.roster[78].sport",
         "providence-day:pipeline.roster[79].sport",
         "providence-day:pipeline.roster[80].sport",
+        "charlotte-latin:pipeline.roster[70].sport",
         "charlotte-country-day:pipeline.roster[36].sport",
         "charlotte-country-day:pipeline.roster[41].sport",
-        "covenant-day:pipeline.roster[0].sport"
+        "charlotte-country-day:pipeline.roster[48].sport",
+        "covenant-day:pipeline.roster[0].sport",
+        "covenant-day:pipeline.roster[36].sport"
       ]
     },
     {
@@ -550,6 +562,7 @@
         "charlotte-latin:pipeline.roster[5].sport",
         "charlotte-latin:pipeline.roster[15].sport",
         "charlotte-latin:pipeline.roster[23].sport",
+        "charlotte-latin:pipeline.roster[66].sport",
         "charlotte-christian:pipeline.roster[24].sport",
         "charlotte-christian:pipeline.roster[27].sport",
         "charlotte-christian:pipeline.roster[45].sport",
@@ -559,7 +572,9 @@
         "charlotte-catholic:pipeline.roster[17].sport",
         "charlotte-country-day:pipeline.roster[38].sport",
         "carmel-christian:pipeline.roster[9].sport",
-        "carmel-christian:pipeline.roster[19].sport"
+        "carmel-christian:pipeline.roster[19].sport",
+        "hickory-grove-christian:pipeline.roster[9].sport",
+        "southlake-christian:pipeline.roster[6].sport"
       ]
     },
     {
@@ -573,6 +588,7 @@
         "providence-day:pipeline.roster[69].sport",
         "providence-day:pipeline.roster[70].sport",
         "charlotte-latin:pipeline.roster[11].sport",
+        "charlotte-country-day:pipeline.roster[50].sport",
         "cannon:pipeline.roster[9].sport",
         "cannon:pipeline.roster[13].sport",
         "cannon:pipeline.roster[14].sport",
@@ -582,7 +598,9 @@
         "cannon:pipeline.roster[21].sport",
         "cannon:pipeline.roster[22].sport",
         "cannon:pipeline.roster[28].sport",
-        "southlake-christian:pipeline.roster[1].sport"
+        "cannon:pipeline.roster[34].sport",
+        "southlake-christian:pipeline.roster[1].sport",
+        "southlake-christian:pipeline.roster[7].sport"
       ]
     },
     {
@@ -595,9 +613,12 @@
         "providence-day:pipeline.roster[38].sport",
         "providence-day:pipeline.roster[44].sport",
         "providence-day:pipeline.roster[75].sport",
+        "providence-day:pipeline.roster[98].sport",
         "charlotte-latin:pipeline.roster[41].sport",
         "charlotte-latin:pipeline.roster[56].sport",
         "charlotte-latin:pipeline.roster[62].sport",
+        "charlotte-christian:pipeline.roster[52].sport",
+        "charlotte-christian:pipeline.roster[56].sport",
         "charlotte-country-day:pipeline.roster[3].sport",
         "charlotte-country-day:pipeline.roster[29].sport",
         "charlotte-country-day:pipeline.roster[30].sport",
@@ -619,6 +640,7 @@
         "hickory-grove-christian:coaching.tenure[1].role",
         "gaston-day:pipeline.roster[0].sport",
         "southlake-christian:pipeline.roster[4].sport",
+        "southlake-christian:pipeline.roster[5].sport",
         "southlake-christian:coaching.tenure[0].role"
       ]
     },
@@ -638,6 +660,7 @@
         "cannon:coaching.tenure[4].role",
         "covenant-day:pipeline.roster[16].sport",
         "covenant-day:pipeline.roster[30].sport",
+        "covenant-day:pipeline.roster[38].sport",
         "davidson-day:pipeline.roster[11].sport",
         "davidson-day:pipeline.roster[12].sport",
         "carmel-christian:pipeline.roster[17].sport",
@@ -653,11 +676,15 @@
         "providence-day:pipeline.roster[17].sport",
         "providence-day:pipeline.roster[45].sport",
         "providence-day:pipeline.roster[66].sport",
+        "providence-day:pipeline.roster[102].sport",
+        "providence-day:pipeline.roster[103].sport",
         "charlotte-latin:pipeline.roster[18].sport",
         "charlotte-latin:pipeline.roster[20].sport",
         "charlotte-latin:pipeline.roster[26].sport",
         "charlotte-latin:pipeline.roster[30].sport",
         "charlotte-latin:pipeline.roster[61].sport",
+        "charlotte-latin:pipeline.roster[65].sport",
+        "charlotte-latin:pipeline.roster[68].sport",
         "charlotte-christian:pipeline.roster[6].sport",
         "charlotte-christian:pipeline.roster[7].sport",
         "charlotte-christian:pipeline.roster[12].sport",
@@ -666,6 +693,8 @@
         "charlotte-christian:pipeline.roster[37].sport",
         "charlotte-christian:pipeline.roster[38].sport",
         "charlotte-christian:pipeline.roster[48].sport",
+        "charlotte-christian:pipeline.roster[49].sport",
+        "charlotte-christian:pipeline.roster[51].sport",
         "charlotte-catholic:pipeline.roster[0].sport",
         "charlotte-catholic:pipeline.roster[1].sport",
         "charlotte-catholic:pipeline.roster[2].sport",
@@ -681,6 +710,13 @@
         "charlotte-catholic:pipeline.roster[52].sport",
         "charlotte-catholic:pipeline.roster[55].sport",
         "charlotte-catholic:pipeline.roster[56].sport",
+        "charlotte-catholic:pipeline.roster[65].sport",
+        "charlotte-catholic:pipeline.roster[68].sport",
+        "charlotte-catholic:pipeline.roster[69].sport",
+        "charlotte-catholic:pipeline.roster[70].sport",
+        "charlotte-catholic:pipeline.roster[74].sport",
+        "charlotte-catholic:pipeline.roster[75].sport",
+        "charlotte-catholic:pipeline.roster[76].sport",
         "charlotte-country-day:pipeline.roster[5].sport",
         "charlotte-country-day:pipeline.roster[9].sport",
         "charlotte-country-day:pipeline.roster[10].sport",
@@ -693,6 +729,7 @@
         "covenant-day:pipeline.roster[28].sport",
         "covenant-day:pipeline.roster[33].sport",
         "covenant-day:pipeline.roster[34].sport",
+        "covenant-day:pipeline.roster[35].sport",
         "carmel-christian:pipeline.roster[1].sport",
         "carmel-christian:pipeline.roster[6].sport",
         "carmel-christian:pipeline.roster[8].sport",
@@ -703,8 +740,10 @@
         "hickory-grove-christian:pipeline.roster[3].sport",
         "hickory-grove-christian:pipeline.roster[4].sport",
         "hickory-grove-christian:pipeline.roster[6].sport",
+        "hickory-grove-christian:pipeline.roster[8].sport",
         "southlake-christian:pipeline.roster[2].sport",
         "southlake-christian:pipeline.roster[3].sport",
+        "southlake-christian:pipeline.roster[9].sport",
         "southlake-christian:coaching.tenure[1].role"
       ]
     },
@@ -715,12 +754,16 @@
         "providence-day:pipeline.roster[25].sport",
         "providence-day:pipeline.roster[51].sport",
         "providence-day:pipeline.roster[52].sport",
+        "providence-day:pipeline.roster[104].sport",
         "charlotte-latin:pipeline.roster[28].sport",
         "charlotte-latin:pipeline.roster[29].sport",
         "charlotte-latin:pipeline.roster[51].sport",
         "charlotte-latin:pipeline.roster[52].sport",
         "charlotte-latin:pipeline.roster[57].sport",
         "charlotte-country-day:pipeline.roster[21].sport",
+        "charlotte-country-day:pipeline.roster[49].sport",
+        "cannon:pipeline.roster[30].sport",
+        "cannon:pipeline.roster[35].sport",
         "davidson-day:pipeline.roster[4].sport",
         "davidson-day:pipeline.roster[5].sport"
       ]
@@ -739,10 +782,12 @@
         "charlotte-latin:pipeline.roster[36].sport",
         "charlotte-christian:pipeline.roster[28].sport",
         "charlotte-country-day:pipeline.roster[37].sport",
+        "cannon:pipeline.roster[33].sport",
         "davidson-day:pipeline.roster[15].sport",
         "davidson-day:pipeline.roster[16].sport",
         "davidson-day:pipeline.roster[19].sport",
         "davidson-day:pipeline.roster[20].sport",
+        "carmel-christian:pipeline.roster[20].sport",
         "hickory-grove-christian:coaching.tenure[6].role",
         "southlake-christian:coaching.tenure[5].role"
       ]
@@ -752,14 +797,19 @@
       "of": "3d1c7bf4",
       "at": [
         "providence-day:pipeline.roster[28].sport",
+        "providence-day:pipeline.roster[96].sport",
         "charlotte-latin:pipeline.roster[32].sport",
         "charlotte-latin:pipeline.roster[38].sport",
         "charlotte-latin:pipeline.roster[39].sport",
         "charlotte-christian:pipeline.roster[8].sport",
         "charlotte-christian:pipeline.roster[11].sport",
         "charlotte-catholic:pipeline.roster[48].sport",
+        "charlotte-catholic:pipeline.roster[73].sport",
+        "cannon:pipeline.roster[32].sport",
         "covenant-day:pipeline.roster[25].sport",
-        "covenant-day:pipeline.roster[27].sport"
+        "covenant-day:pipeline.roster[27].sport",
+        "hickory-grove-christian:pipeline.roster[7].sport",
+        "southlake-christian:pipeline.roster[8].sport"
       ]
     },
     {
@@ -781,6 +831,8 @@
         "charlotte-christian:pipeline.roster[22].sport",
         "charlotte-christian:pipeline.roster[25].sport",
         "charlotte-christian:pipeline.roster[41].sport",
+        "charlotte-christian:pipeline.roster[50].sport",
+        "cannon:pipeline.roster[31].sport",
         "covenant-day:pipeline.roster[2].sport",
         "davidson-day:pipeline.roster[6].sport",
         "davidson-day:pipeline.roster[7].sport",
@@ -794,6 +846,8 @@
         "providence-day:pipeline.roster[57].sport",
         "providence-day:pipeline.roster[58].sport",
         "providence-day:pipeline.roster[73].sport",
+        "davidson-day:pipeline.roster[21].sport",
+        "davidson-day:pipeline.roster[22].sport",
         "southlake-christian:coaching.tenure[11].role"
       ]
     },
@@ -811,12 +865,13 @@
       "at": [
         "providence-day:pipeline.roster[85].sport",
         "charlotte-country-day:coaching.tenure[1].role",
+        "cannon:pipeline.roster[29].sport",
         "southlake-christian:coaching.tenure[12].role"
       ]
     },
     {
-      "t": "أضاف هذا الموقع تسميات المستوى (P4 / D1 / D2 / D3) والروابط من حالة NCAA لكل جامعة. وهذه التسميات ليست على قائمة المدرسة. P4 = SEC · Big Ten · ACC · Big 12. صفوف دفعة 2027 التزامات شفهية معلنة، وهي مُدرَجة لأنها أُعلنت بالفعل. ولا تُحتسَب هذه الصفوف في القمع ولا في أشرطة الرياضات ولا في صفَّي Power 4 وDivision I حتى يوقّع أولئك الرياضيون.",
-      "of": "86dabb58",
+      "t": "أضاف هذا الموقع تسميات المستوى (P4 / D1 / D2 / D3) والروابط من حالة NCAA لكل جامعة. وهذه التسميات ليست على قائمة المدرسة. P4 = SEC · Big Ten · ACC · Big 12، إضافةً إلى Notre Dame. صفوف دفعة 2027 هي لطلاب السنة الأخيرة الحاليين الذين لديهم التزام معلن، شفهي أو موقَّع. ولا تُحتسَب هذه الصفوف في القمع ولا في أشرطة الرياضات ولا في صفوف المقارنة الخاصّة بـ Power 4 وDivision I وجميع المستويات حتى تتخرّج الدفعة. لكنها تُحتسَب في صف «طلاب السنة الأخيرة الحاليون الملتزمون».",
+      "of": "ba417bae",
       "at": [
         "providence-day:pipeline.rosterNote"
       ]
@@ -1823,10 +1878,24 @@
       ]
     },
     {
-      "t": "أنتجت السباحة وحدها ثمانية التزامات بـ Division I وأربعة بـ Power 4، إلى North Carolina وTennessee وNorthwestern وCal. وأنتجت كرة القدم الأمريكية التزامَين بـ Division I: Neil Salvage إلى South Carolina وMatthew Barber إلى Georgetown.",
-      "of": "241d7005",
+      "t": "في دفعات 2024–26، أنتجت السباحة وحدها ثمانية التزامات بـ Division I وأربعة بـ Power 4، إلى North Carolina وTennessee وNorthwestern وCal. وأنتجت كرة القدم الأمريكية في تلك الدفعات التزامَين بـ Division I: Neil Salvage إلى South Carolina وMatthew Barber إلى Georgetown.",
+      "of": "2c87a8b9",
       "at": [
         "charlotte-latin:pipeline.subhead"
+      ]
+    },
+    {
+      "t": "(SEC · Big Ten · ACC · Big 12)",
+      "of": "851e32c5",
+      "at": [
+        "charlotte-latin:pipeline.funnel[2].hint",
+        "charlotte-country-day:pipeline.funnel[2].hint",
+        "covenant-day:pipeline.funnel[2].hint",
+        "davidson-day:pipeline.funnel[2].hint",
+        "carmel-christian:pipeline.funnel[2].hint",
+        "hickory-grove-christian:pipeline.funnel[2].hint",
+        "gaston-day:pipeline.funnel[2].hint",
+        "southlake-christian:pipeline.funnel[2].hint"
       ]
     },
     {
@@ -1837,8 +1906,8 @@
       ]
     },
     {
-      "t": "يمرّ خطّ Division I في Latin عبر المسبح وملعب لاكروس الإناث. فقد أنتجت السباحة ثمانية التزامات بـ D1 ولاكروس الإناث أربعة. وتمثّل السباحة ولاكروس الإناث معًا ستة من الموقّعين الثمانية مع Power 4. أما كرة القدم الأمريكية فأنتجت التزامَين بـ Division I، رغم ألقاب البرنامج الاثني عشر على مستوى الولاية. وبالنسبة إلى معظم أُسر Latin، تظل النتيجة الواقعية مقعدًا في Division III في جامعة قوية أكاديميًّا. وتتكرّر هذه الجامعات في قوائم التوقيع: Washington & Lee · Emory · Case Western · Denison · Hampden-Sydney.",
-      "of": "6b5bbe0a",
+      "t": "يمرّ خطّ Division I في Latin عبر المسبح وملعب لاكروس الإناث. ففي دفعات 2024–26، أنتجت السباحة ثمانية التزامات بـ D1 ولاكروس الإناث أربعة. وتمثّل السباحة ولاكروس الإناث معًا ستة من الموقّعين الثمانية مع Power 4. أما كرة القدم الأمريكية فأنتجت في تلك الدفعات التزامَين بـ Division I، رغم ألقاب البرنامج الاثني عشر على مستوى الولاية. وبالنسبة إلى معظم أُسر Latin، تظل النتيجة الواقعية مقعدًا في Division III في جامعة قوية أكاديميًّا. وتتكرّر هذه الجامعات في قوائم التوقيع: Washington & Lee · Emory · Case Western · Denison · Hampden-Sydney.",
+      "of": "2c2ea1a2",
       "at": [
         "charlotte-latin:pipeline.realityCheck"
       ]
@@ -1884,7 +1953,8 @@
         "charlotte-country-day:pipeline.roster[33].sport",
         "charlotte-country-day:pipeline.roster[35].sport",
         "charlotte-country-day:pipeline.roster[39].sport",
-        "charlotte-country-day:pipeline.roster[40].sport"
+        "charlotte-country-day:pipeline.roster[40].sport",
+        "cannon:pipeline.roster[36].sport"
       ]
     },
     {
@@ -1922,8 +1992,8 @@
       ]
     },
     {
-      "t": "P4 = SEC · Big Ten · ACC · Big 12. تشير «أخرى» إلى ثلاثة موقّعين من دفعة 2025 مع فرق جامعية للرقص والتشجيع. وليست أيٌّ منهما رياضةً ضمن NCAA، لذا يُحتسَبون في مجموع القمع لكن ليس في عددَي Division I أو Power 4. صفوف دفعة 2027 التزامات شفهية معلنة، وهي مُدرَجة لأنها أُعلنت بالفعل. ولا تُحتسَب هذه الصفوف في القمع ولا في أشرطة الرياضات ولا في صفَّي Power 4 وDivision I حتى يوقّع أولئك الرياضيون.",
-      "of": "2780719f",
+      "t": "P4 = SEC · Big Ten · ACC · Big 12. تشير «أخرى» إلى ثلاثة موقّعين من دفعة 2025 مع فرق جامعية للرقص والتشجيع. وليست أيٌّ منهما رياضةً ضمن NCAA، لذا يُحتسَبون في مجموع القمع لكن ليس في عددَي Division I أو Power 4. صفوف دفعة 2027 هي لطلاب السنة الأخيرة الحاليين الذين لديهم التزام معلن، شفهي أو موقَّع. ولا تُحتسَب هذه الصفوف في القمع ولا في أشرطة الرياضات ولا في صفوف المقارنة الخاصّة بـ Power 4 وDivision I وجميع المستويات حتى تتخرّج الدفعة. لكنها تُحتسَب في صف «طلاب السنة الأخيرة الحاليون الملتزمون».",
+      "of": "ba850cbe",
       "at": [
         "charlotte-latin:pipeline.rosterNote"
       ]
@@ -2697,14 +2767,6 @@
       ]
     },
     {
-      "t": "(SEC · Big Ten · ACC · Big 12، إضافةً إلى Notre Dame)",
-      "of": "b6dc9a76",
-      "at": [
-        "charlotte-christian:pipeline.funnel[2].hint",
-        "cannon:pipeline.funnel[2].hint"
-      ]
-    },
-    {
       "t": "تأتي دفعتا 2024 و2025 من قائمة المدرسة المنشورة \"Knights in College\". ولا تتضمّن تلك القائمة بعد دفعة 2026، المؤكَّدة في قوائم لاعبي الجامعات نفسها وفي إعلانات المدرسة. وبنسبة 75%، تُعدّ حصّة Division I من الالتزامات مرتفعة على نحو غير معتاد.",
       "of": "975743a9",
       "at": [
@@ -2712,8 +2774,8 @@
       ]
     },
     {
-      "t": "كرة القدم الأمريكية هي أكبر مصدر للالتزامات الجامعية، بستة عشر التزامًا في Division I. ومن بينها Jamal Rule إلى Nebraska وموقِّعان مع الأكاديميات العسكرية: Henry Hulbert إلى Army وVincent Rosen إلى Air Force. ولكرة القدم الأمريكية أيضًا ستة من موقِّعي Power 4 الأحد عشر. أما الخمسة الآخرون فيأتون من خمس رياضات: البيسبول والمصارعة والسوفتبول واللاكروس وألعاب القوى. وترسل Charlotte Christian رياضيين إلى الجامعات من رياضات كثيرة، لا من رياضة واحدة في الغالب.",
-      "of": "349372cb",
+      "t": "كرة القدم الأمريكية هي أكبر مصدر للالتزامات الجامعية، بستة عشر التزامًا في Division I في دفعات 2024–26. ومن بينها Jamal Rule إلى Nebraska وموقِّعان مع الأكاديميات العسكرية: Henry Hulbert إلى Army وVincent Rosen إلى Air Force. ولكرة القدم الأمريكية أيضًا ستة من موقِّعي Power 4 الأحد عشر. أما الخمسة الآخرون فيأتون من خمس رياضات: البيسبول والمصارعة والسوفتبول واللاكروس وألعاب القوى. وترسل Charlotte Christian رياضيين إلى الجامعات من رياضات كثيرة، لا من رياضة واحدة في الغالب.",
+      "of": "c70f334f",
       "at": [
         "charlotte-christian:pipeline.realityCheck"
       ]
@@ -2732,6 +2794,10 @@
         "charlotte-christian:pipeline.roster[13].sport",
         "charlotte-christian:pipeline.roster[30].sport",
         "charlotte-christian:pipeline.roster[43].sport",
+        "charlotte-christian:pipeline.roster[54].sport",
+        "charlotte-christian:pipeline.roster[55].sport",
+        "charlotte-christian:pipeline.roster[57].sport",
+        "charlotte-christian:pipeline.roster[58].sport",
         "charlotte-catholic:pipeline.roster[15].sport",
         "charlotte-catholic:pipeline.roster[19].sport",
         "charlotte-catholic:pipeline.roster[21].sport",
@@ -2744,6 +2810,10 @@
         "charlotte-catholic:pipeline.roster[43].sport",
         "charlotte-catholic:pipeline.roster[45].sport",
         "charlotte-catholic:pipeline.roster[54].sport",
+        "charlotte-catholic:pipeline.roster[58].sport",
+        "charlotte-catholic:pipeline.roster[61].sport",
+        "charlotte-catholic:pipeline.roster[71].sport",
+        "charlotte-catholic:pipeline.roster[83].sport",
         "covenant-day:pipeline.roster[12].sport"
       ]
     },
@@ -2755,8 +2825,8 @@
       ]
     },
     {
-      "t": "تمتد قائمة الالتزامات المنشورة للمدرسة حتى دفعة 2025. وصفوف دفعة 2026 مؤكَّدة في قوائم لاعبي الجامعات نفسها وفي إعلانات المدرسة. وأضاف هذا الموقع تسميات المستوى والروابط من حالة NCAA لكل جامعة. صفوف دفعة 2027 التزامات شفهية معلنة، وهي مُدرَجة لأنها أُعلنت بالفعل. ولا تُحتسَب هذه الصفوف في القمع ولا في أشرطة الرياضات ولا في صفَّي Power 4 وDivision I حتى يوقّع أولئك الرياضيون.",
-      "of": "52bd9e8f",
+      "t": "تمتد قائمة الالتزامات المنشورة للمدرسة حتى دفعة 2025. وصفوف دفعة 2026 مؤكَّدة في قوائم لاعبي الجامعات نفسها وفي إعلانات المدرسة. وأضاف هذا الموقع تسميات المستوى والروابط من حالة NCAA لكل جامعة. صفوف دفعة 2027 هي لطلاب السنة الأخيرة الحاليين الذين لديهم التزام معلن، شفهي أو موقَّع. ولا تُحتسَب هذه الصفوف في القمع ولا في أشرطة الرياضات ولا في صفوف المقارنة الخاصّة بـ Power 4 وDivision I وجميع المستويات حتى تتخرّج الدفعة. لكنها تُحتسَب في صف «طلاب السنة الأخيرة الحاليون الملتزمون».",
+      "of": "a112724e",
       "at": [
         "charlotte-christian:pipeline.rosterNote"
       ]
@@ -3474,8 +3544,8 @@
       ]
     },
     {
-      "t": "كل رياضي أدناه مذكور بالاسم في مقال عن يوم التوقيع، أو في قائمة توقيعات نشرتها صحيفة، أو في قائمة لاعبي الجامعة نفسها.",
-      "of": "9fad76a6",
+      "t": "كل رياضي أدناه من دفعات 2024–2026 مذكور بالاسم في مقال عن يوم التوقيع، أو في قائمة توقيعات نشرتها صحيفة، أو في قائمة لاعبي الجامعة نفسها.",
+      "of": "8b8b95df",
       "at": [
         "charlotte-catholic:pipeline.subhead"
       ]
@@ -3551,15 +3621,15 @@
       ]
     },
     {
-      "t": "رقم 1000+ هو عدّ المدرسة نفسها عبر تاريخها كله. وهو ليس مقصورًا على هذه الدفعات الثلاث، لذا يعدّ مدى سنوات مختلفًا عن الصفوف تحته. وتقيم CCHS أيام توقيع منفصلة في الخريف والشتاء والربيع ولا تنشر قائمة مجمَّعة. لذا يظهر الرياضيون هنا متى ذكرهم مقال توقيع أو قائمة توقيعات في صحيفة أو قائمة لاعبي الجامعة نفسها. قد يكون العدد الفعلي أكبر.",
-      "of": "c3cd58f9",
+      "t": "رقم 1000+ هو عدّ المدرسة نفسها عبر تاريخها كله. وهو ليس مقصورًا على هذه الدفعات الثلاث، لذا يعدّ مدى سنوات مختلفًا عن الصفوف تحته. وتقيم CCHS أيام توقيع منفصلة في الخريف والشتاء والربيع ولا تنشر قائمة مجمَّعة. لذا يظهر الخرّيجون هنا متى ذكرهم مقال توقيع أو قائمة توقيعات في صحيفة أو قائمة لاعبي الجامعة نفسها. قد يكون العدد الفعلي أكبر.",
+      "of": "90df6ba1",
       "at": [
         "charlotte-catholic:pipeline.funnelNote"
       ]
     },
     {
-      "t": "البيسبول هو الآن أعمق مسار في المدرسة، بـ 13 من الرياضيين الـ 54 المُدرَجين هنا. ومن بينهم موقِّعون مع Power Four في Duke وNorth Carolina وVirginia Tech وArizona وNC State عبر ثلاث دفعات. وتليه كرة القدم الأمريكية واللاكروس بـ 11 لكلٍّ منهما، وفاز برنامجا اللاكروس كلاهما بألقاب الولاية في 2026.",
-      "of": "4bd6d212",
+      "t": "البيسبول هو الآن أعمق مسار في المدرسة، بـ 13 من الرياضيين الـ 54 من دفعات 2024–2026. ومن بينهم موقِّعون مع Power Four في Duke وNorth Carolina وVirginia Tech وArizona وNC State عبر ثلاث دفعات. وتليه كرة القدم الأمريكية واللاكروس بـ 11 لكلٍّ منهما، وفاز برنامجا اللاكروس كلاهما بألقاب الولاية في 2026.",
+      "of": "8b1b5d28",
       "at": [
         "charlotte-catholic:pipeline.realityCheck"
       ]
@@ -3578,7 +3648,15 @@
         "charlotte-catholic:pipeline.roster[8].sport",
         "charlotte-catholic:pipeline.roster[11].sport",
         "charlotte-catholic:pipeline.roster[13].sport",
-        "charlotte-catholic:pipeline.roster[58].sport",
+        "charlotte-catholic:pipeline.roster[62].sport",
+        "charlotte-catholic:pipeline.roster[63].sport",
+        "charlotte-catholic:pipeline.roster[64].sport",
+        "charlotte-catholic:pipeline.roster[72].sport",
+        "charlotte-catholic:pipeline.roster[77].sport",
+        "charlotte-catholic:pipeline.roster[78].sport",
+        "charlotte-catholic:pipeline.roster[79].sport",
+        "charlotte-catholic:pipeline.roster[80].sport",
+        "charlotte-catholic:pipeline.roster[81].sport",
         "covenant-day:pipeline.roster[5].sport",
         "covenant-day:pipeline.roster[6].sport",
         "covenant-day:pipeline.roster[10].sport",
@@ -3629,19 +3707,22 @@
         "charlotte-catholic:pipeline.roster[35].sport",
         "charlotte-catholic:pipeline.roster[41].sport",
         "charlotte-catholic:pipeline.roster[49].sport",
-        "charlotte-catholic:pipeline.roster[57].sport"
+        "charlotte-catholic:pipeline.roster[57].sport",
+        "charlotte-catholic:pipeline.roster[59].sport",
+        "charlotte-catholic:pipeline.roster[60].sport"
       ]
     },
     {
       "t": "الهوكي الميداني",
       "of": "87281338",
       "at": [
-        "charlotte-catholic:pipeline.roster[53].sport"
+        "charlotte-catholic:pipeline.roster[53].sport",
+        "charlotte-catholic:pipeline.roster[82].sport"
       ]
     },
     {
-      "t": "تخرّج Cannon Ridinger من CCHS بعد أن التحق سابقًا بـ Charlotte Country Day وبـ Hotchkiss. ويُحتسب مرّة واحدة، تحت CCHS، المدرسة التي تخرّج منها. ويُحتسب Evan MacIntyre ضمن P4. ووردت أسماء ثلاثة رياضيين في قوائم توقيع أو على مواقع الاستقطاب: Mary Catherine Farley (Wofford) وAudrey Pardue (Georgetown) وConor Clendenin (Ithaca). ولم يظهروا في قوائم لاعبي تلك الجامعات، وهم مستثنَون من كل عدّ. صفوف دفعة 2027 التزامات شفهية معلنة، وهي مُدرَجة لأنها أُعلنت بالفعل. ولا تُحتسَب هذه الصفوف في القمع ولا في أشرطة الرياضات ولا في صفَّي Power 4 وDivision I حتى يوقّع أولئك الرياضيون.",
-      "of": "b8eb8e8e",
+      "t": "تخرّج Cannon Ridinger من CCHS بعد أن التحق سابقًا بـ Charlotte Country Day وبـ Hotchkiss. ويُحتسب مرّة واحدة، تحت CCHS، المدرسة التي تخرّج منها. ويُحتسب Evan MacIntyre ضمن P4. ووردت أسماء ثلاثة رياضيين في قوائم توقيع أو على مواقع الاستقطاب: Mary Catherine Farley (Wofford) وAudrey Pardue (Georgetown) وConor Clendenin (Ithaca). ولم يظهروا في قوائم لاعبي تلك الجامعات، وهم مستثنَون من كل عدّ. صفوف دفعة 2027 هي لطلاب السنة الأخيرة الحاليين الذين لديهم التزام معلن، شفهي أو موقَّع. ولا تُحتسَب هذه الصفوف في القمع ولا في أشرطة الرياضات ولا في صفوف المقارنة الخاصّة بـ Power 4 وDivision I وجميع المستويات حتى تتخرّج الدفعة. لكنها تُحتسَب في صف «طلاب السنة الأخيرة الحاليون الملتزمون».",
+      "of": "9c59300b",
       "at": [
         "charlotte-catholic:pipeline.rosterNote"
       ]
@@ -4352,8 +4433,8 @@
       ]
     },
     {
-      "t": "توفّر السباحة خمسة من التزامات Power 4 التسعة، منها الثلاثة كلّها من دفعة 2026 (إلى Stanford وFlorida وPurdue). وتوفّر ألعاب القوى واختراق الضاحية العدد الأكبر من التزامات Division I: تسعة. وذهبت خمسة التزامات إلى برامج Ivy League، بما يتّسق مع الملف الأكاديمي لـ Country Day. ويشمل عدد المدرسة البالغ 48 موقِّعًا واحدًا في التشجيع الجامعي (cheer)، وهو خارج أقسام NCAA المعروضة هنا.",
-      "of": "2297dee8",
+      "t": "توفّر السباحة خمسة من التزامات Power 4 التسعة، منها الثلاثة كلّها من دفعة 2026 (إلى Stanford وFlorida وPurdue). وتوفّر ألعاب القوى واختراق الضاحية العدد الأكبر من التزامات Division I: تسعة. وذهبت خمسة من التزامات 2024–26 إلى برامج Ivy League، بما يتّسق مع الملف الأكاديمي لـ Country Day. ويشمل عدد المدرسة البالغ 48 موقِّعًا واحدًا في التشجيع الجامعي (cheer)، وهو خارج أقسام NCAA المعروضة هنا.",
+      "of": "83578a4d",
       "at": [
         "charlotte-country-day:pipeline.funnelNote"
       ]
@@ -4388,8 +4469,8 @@
       ]
     },
     {
-      "t": "أضاف هذا الموقع تسميات المستوى والروابط. وهذه التسميات ليست على قائمة المدرسة المنشورة. P4 = SEC · Big Ten · ACC · Big 12. تشير «أخرى» إلى موقِّعة في فريق تشجيع جامعي. والتشجيع ليس رياضةً ضمن NCAA، لذا تُحتسَب في مجموع القمع لكن ليس في عددَي Division I أو Power 4.",
-      "of": "f5c2d1a8",
+      "t": "أضاف هذا الموقع تسميات المستوى والروابط. وهذه التسميات ليست على قائمة المدرسة المنشورة. P4 = SEC · Big Ten · ACC · Big 12. تشير «أخرى» إلى موقِّعة في فريق تشجيع جامعي. والتشجيع ليس رياضةً ضمن NCAA، لذا تُحتسَب في مجموع القمع لكن ليس في عددَي Division I أو Power 4. صفوف دفعة 2027 هي لطلاب السنة الأخيرة الحاليين الذين لديهم التزام معلن، شفهي أو موقَّع. ولا تُحتسَب هذه الصفوف في القمع ولا في أشرطة الرياضات ولا في صفوف المقارنة الخاصّة بـ Power 4 وDivision I وجميع المستويات حتى تتخرّج الدفعة. لكنها تُحتسَب في صف «طلاب السنة الأخيرة الحاليون الملتزمون».",
+      "of": "4ad27b0d",
       "at": [
         "charlotte-country-day:pipeline.rosterNote"
       ]
@@ -5053,15 +5134,15 @@
       ]
     },
     {
-      "t": "اللاكروس في الطليعة. فقد أرسلت دفعة 2024، بطلة الولاية ثلاث مرات متتالية، سبعة لاعبين إلى برامج جامعية. وذهب خمسة منهم إلى برامج Division I، من بينها North Carolina وBrown وSt. John’s. وتليها كرة السلة بموقِّع إلى Miami والتزامات مع East Carolina وElon وEast Tennessee State. وستة من طلاب السنة الأخيرة الحاليين يحملون بالفعل التزامات معلنة في Division I: Princeton وCoastal Carolina وOhio وFurman وVillanova وBrown.",
-      "of": "aaa4b9c1",
+      "t": "اللاكروس في الطليعة. فقد أرسلت دفعة 2024، بطلة الولاية ثلاث مرات متتالية، سبعة لاعبين إلى برامج جامعية. وذهب خمسة منهم إلى برامج Division I، من بينها North Carolina وBrown وSt. John’s. وتليها كرة السلة بموقِّع إلى Miami والتزامات مع East Carolina وElon وEast Tennessee State. ولدى أربعة عشر من طلاب السنة الأخيرة الحاليين أيضًا التزامات معلنة. عشرة منها مع برامج Division I: Princeton وCoastal Carolina وOhio وGeorgetown وVillanova وBrown وFairfield وGeorge Washington وAppalachian State وFlorida Atlantic.",
+      "of": "72010517",
       "at": [
         "cannon:pipeline.subhead"
       ]
     },
     {
-      "t": "قد تكون الأعداد الفعلية أعلى من المذكورة في هذه البطاقة. فلا تنشر Cannon قائمة بخرّيجيها الذين يلعبون في الجامعات. لذا تأتي هذه الأسماء من قوائم الفرق الجامعية وخدمات الاستقطاب لا من المدرسة. تعدّ هذه البطاقة الرياضيين الجامعيين، سواء حصلوا على منحة أم لا. وبرامج Division III لا تمنح أي منح رياضية.",
-      "of": "f3ddd31b",
+      "t": "قد تكون الأعداد الفعلية أعلى من المذكورة في هذه البطاقة. فلا تنشر Cannon قائمة بخرّيجيها الذين يلعبون في الجامعات. لذا تأتي أسماء 2024–26 من قوائم الفرق الجامعية وخدمات الاستقطاب لا من المدرسة. تعدّ هذه البطاقة الرياضيين الجامعيين، سواء حصلوا على منحة أم لا. وبرامج Division III لا تمنح أي منح رياضية.",
+      "of": "e28ec76e",
       "at": [
         "cannon:pipeline.funnelNote"
       ]
@@ -5081,8 +5162,8 @@
       ]
     },
     {
-      "t": "صفوف دفعة 2027 التزامات شفهية معلنة، وهي مُدرَجة لأنها أُعلنت بالفعل. ولا تُحتسَب هذه الصفوف في القمع ولا في أشرطة الرياضات ولا في صفوف المقارنة الخاصّة بـ Power 4 وDivision I وجميع المستويات حتى يوقّع هؤلاء الرياضيون. لكنها تُحتسَب في صف طلاب السنة الأخيرة الملتزمين حاليًّا. JUCO = كلية مجتمع، وهي كلية مدة الدراسة فيها سنتان.",
-      "of": "00f33c8c",
+      "t": "صفوف دفعة 2027 هي لطلاب السنة الأخيرة الحاليين الذين لديهم التزام معلن، شفهي أو موقَّع. ولا تُحتسَب هذه الصفوف في القمع ولا في أشرطة الرياضات ولا في صفوف المقارنة الخاصّة بـ Power 4 وDivision I وجميع المستويات حتى تتخرّج الدفعة. لكنها تُحتسَب في صف «طلاب السنة الأخيرة الحاليون الملتزمون». JUCO = كلية مجتمع، وهي كلية مدة الدراسة فيها سنتان.",
+      "of": "5e3973f4",
       "at": [
         "cannon:pipeline.rosterNote"
       ]
@@ -5743,8 +5824,8 @@
       ]
     },
     {
-      "t": "يصل خطّ التغذية إلى رياضات كثيرة، لكنه نادرًا ما يبلغ المستويات العليا. فالالتزامات تمتد عبر عشر رياضات. لكن خارج الهوكي الميداني، أعلى مستوى هو Division I من الدرجة المتوسطة (برامج Division I خارج أكبر الروابط). وهذه المقاعد: Louisiana Tech · East Carolina · UNC Charlotte في الكرة اللينة وكرة القدم الأمريكية · Appalachian State في كرة السلة والبيسبول · Queens · Gardner-Webb · Wofford. وهذا يفسّر أيضًا غياب نشاط NIL وتصنيفات الاستقطاب ضمن أفضل 100، إذ تتبع تلك خطوط كرة القدم الأمريكية وكرة السلة في Power 4.",
-      "of": "3a6dc695",
+      "t": "يصل خطّ التغذية إلى رياضات كثيرة، لكنه نادرًا ما يبلغ المستويات العليا. فالتزامات 2024–26 تمتد عبر عشر رياضات. لكن خارج الهوكي الميداني، أعلى مستوى هو Division I من الدرجة المتوسطة (برامج Division I خارج أكبر الروابط). وهذه المقاعد: Louisiana Tech · East Carolina · UNC Charlotte في الكرة اللينة وكرة القدم الأمريكية · Appalachian State في كرة السلة والبيسبول · Queens · Gardner-Webb · Wofford. وهذا يفسّر أيضًا غياب نشاط NIL وتصنيفات الاستقطاب ضمن أفضل 100، إذ تتبع تلك خطوط كرة القدم الأمريكية وكرة السلة في Power 4.",
+      "of": "de6dcae7",
       "at": [
         "covenant-day:pipeline.realityCheck"
       ]
@@ -5766,8 +5847,8 @@
       ]
     },
     {
-      "t": "جُمِع من مقالات توقيعات Lions News الخاصة بالمدرسة (سبتمبر 2024 حتى أبريل 2026) ومن قوائم خرّيجيها Lions Beyond CDS. ويُظهر كل صف الجامعة التي التحق بها الرياضي بعد Covenant Day. وأكّد هذا الموقع المستويات والروابط لكل جامعة. JUCO = كلية مجتمع، وهي كلية مدة الدراسة فيها سنتان.",
-      "of": "4e397ac2",
+      "t": "صفوف 2024–26 مأخوذة من مقالات توقيعات Lions News الخاصة بالمدرسة (سبتمبر 2024 حتى أبريل 2026) ومن قوائم خرّيجيها Lions Beyond CDS. ويُظهر كل صف من هذه الصفوف الجامعة التي التحق بها الرياضي بعد Covenant Day. وأكّد هذا الموقع المستويات والروابط لكل جامعة. JUCO = كلية مجتمع، وهي كلية مدة الدراسة فيها سنتان. صفوف دفعة 2027 هي لطلاب السنة الأخيرة الحاليين الذين لديهم التزام معلن، شفهي أو موقَّع. ولا تُحتسَب هذه الصفوف في القمع ولا في أشرطة الرياضات ولا في صفوف المقارنة الخاصّة بـ Power 4 وDivision I وجميع المستويات حتى تتخرّج الدفعة. لكنها تُحتسَب في صف «طلاب السنة الأخيرة الحاليون الملتزمون».",
+      "of": "bd4943a0",
       "at": [
         "covenant-day:pipeline.rosterNote"
       ]
@@ -6363,8 +6444,8 @@
       ]
     },
     {
-      "t": "قد تكون هناك التزامات أكثر من المعروضة هنا. نشرت المدرسة قائمة توقيع من سبعة رياضيين لدفعة 2025. ويسمّي Athletics Recap 2025–26 الخاص بها الرياضيين الجامعيين الثمانية جميعًا في دفعة 2026. وكل صفّ آخر في هذه البطاقة مؤكَّد في قائمة فريق الجامعة نفسها. ولم تنشر المدرسة أي قائمة لدفعة 2024، لذا قد تظلّ تلك الدفعة ممثَّلة بأقلّ من حجمها. وتسمية الرياضي الجامعي هي مصطلح المدرسة. تعدّ هذه البطاقة الرياضيين الجامعيين، سواء حصلوا على منحة أم لا. انضمّ Nick Arnold إلى Duke بصفة preferred walk-on. وبرامج Division III مثل Chicago وRoanoke وSewanee وEmory وBerry لا تمنح أي منح رياضية. وتقول المدرسة إن أكثر من 100 رياضي من Davidson Day مضوا للمنافسة في 80 جامعة مختلفة.",
-      "of": "e127720b",
+      "t": "قد تكون هناك التزامات أكثر من المعروضة هنا. نشرت المدرسة قائمة توقيع من سبعة رياضيين لدفعة 2025. ويسمّي Athletics Recap 2025–26 الخاص بها الرياضيين الجامعيين الثمانية جميعًا في دفعة 2026. وكل صفّ آخر من صفوف 2024–26 في هذه البطاقة مؤكَّد في قائمة فريق الجامعة نفسها. ولم تنشر المدرسة أي قائمة لدفعة 2024، لذا قد تظلّ تلك الدفعة ممثَّلة بأقلّ من حجمها. وتسمية الرياضي الجامعي هي مصطلح المدرسة. تعدّ هذه البطاقة الرياضيين الجامعيين، سواء حصلوا على منحة أم لا. انضمّ Nick Arnold إلى Duke بصفة preferred walk-on. وبرامج Division III مثل Chicago وRoanoke وSewanee وEmory وBerry لا تمنح أي منح رياضية. وتقول المدرسة إن أكثر من 100 رياضي من Davidson Day مضوا للمنافسة في 80 جامعة مختلفة.",
+      "of": "dd9df17a",
       "at": [
         "davidson-day:pipeline.funnelNote"
       ]
@@ -6384,8 +6465,8 @@
       ]
     },
     {
-      "t": "دفعة 2024 مُدرجة من قوائم فرق الجامعات، لأن المدرسة لم تنشر قائمة توقيع لتلك السنة. أما دفعة 2026 فكاملة: يسمّي Athletics Recap 2025–26 الخاص بالمدرسة الثمانية جميعًا. وكل جامعة هي التي وقّع معها الرياضي عند تخرّجه من Davidson Day. وأضاف هذا الموقع تسميات المستوى والروابط من حالة NCAA لكل جامعة. وتنافس Flagler في Peach Belt Conference حتى 2026–27 وتنضمّ إلى Sunshine State Conference في 2027–28.",
-      "of": "715e765b",
+      "t": "دفعة 2024 مُدرجة من قوائم فرق الجامعات، لأن المدرسة لم تنشر قائمة توقيع لتلك السنة. أما دفعة 2026 فكاملة: يسمّي Athletics Recap 2025–26 الخاص بالمدرسة الثمانية جميعًا. وكل جامعة هي التي وقّع معها الرياضي عند تخرّجه من Davidson Day. وأضاف هذا الموقع تسميات المستوى والروابط من حالة NCAA لكل جامعة. وتنافس Flagler في Peach Belt Conference حتى 2026–27 وتنضمّ إلى Sunshine State Conference في 2027–28. صفوف دفعة 2027 هي لطلاب السنة الأخيرة الحاليين الذين لديهم التزام معلن، شفهي أو موقَّع. ولا تُحتسَب هذه الصفوف في القمع ولا في أشرطة الرياضات ولا في صفوف المقارنة الخاصّة بـ Power 4 وDivision I وجميع المستويات حتى تتخرّج الدفعة. لكنها تُحتسَب في صف «طلاب السنة الأخيرة الحاليون الملتزمون».",
+      "of": "7a54b37e",
       "at": [
         "davidson-day:pipeline.rosterNote"
       ]
@@ -6868,8 +6949,15 @@
       ]
     },
     {
-      "t": "كل صف مأخوذ من قائمة المدرسة الرسمية للموقّعين \"Next Steps\" أو من منشوراتها في يوم التوقيع وأخبارها. وأضاف هذا الموقع تسميات المستوى (P4 / D1 / D2 / D3 / NAIA) والمؤتمرات بحسب وضع كل جامعة. P4 = SEC · Big Ten · ACC · Big 12. وصفوف دفعة 2026 هي الموقّعون الذين أعلنتهم المدرسة حتى الآن. ولم تُنشر قائمة المدرسة لتلك الدفعة بعد.",
-      "of": "a70ff468",
+      "t": "الأكروبات والجمباز الأرضي",
+      "of": "d7bd6330",
+      "at": [
+        "carmel-christian:pipeline.roster[22].sport"
+      ]
+    },
+    {
+      "t": "كل صف مأخوذ من قائمة المدرسة الرسمية للموقّعين \"Next Steps\" أو من منشوراتها في يوم التوقيع وأخبارها. وأضاف هذا الموقع تسميات المستوى (P4 / D1 / D2 / D3 / NAIA) والمؤتمرات بحسب وضع كل جامعة. P4 = SEC · Big Ten · ACC · Big 12. وصفوف دفعة 2026 هي الموقّعون الذين أعلنتهم المدرسة حتى الآن. ولم تُنشر قائمة المدرسة لتلك الدفعة بعد. صفوف دفعة 2027 هي لطلاب السنة الأخيرة الحاليين الذين لديهم التزام معلن، شفهي أو موقَّع. ولا تُحتسَب هذه الصفوف في القمع ولا في أشرطة الرياضات ولا في صفوف المقارنة الخاصّة بـ Power 4 وDivision I وجميع المستويات حتى تتخرّج الدفعة. لكنها تُحتسَب في صف «طلاب السنة الأخيرة الحاليون الملتزمون».",
+      "of": "6668b3cd",
       "at": [
         "carmel-christian:pipeline.rosterNote"
       ]
@@ -7142,8 +7230,8 @@
       ]
     },
     {
-      "t": "مبنيّ على قوائم لاعبي فرق varsity في Hickory Grove وعلى قائمة لاعبي كل جامعة نفسها؛ ولا تنشر المدرسة أي قائمة بطلابها الموقّعين مع الجامعات.",
-      "of": "0f4ca231",
+      "t": "أسماء 2024–26 مأخوذة من قوائم لاعبي فرق varsity في Hickory Grove ومن قائمة لاعبي كل جامعة نفسها. ولا تنشر المدرسة قائمة كاملة بطلابها الموقّعين مع الجامعات.",
+      "of": "4ddc4e8f",
       "at": [
         "hickory-grove-christian:pipeline.subhead"
       ]
@@ -7170,8 +7258,8 @@
       ]
     },
     {
-      "t": "يمثّل كل صف الجامعة التي التحق بها الرياضي بعد Hickory Grove، كما تظهر في قائمة لاعبي تلك الجامعة نفسها. P4 = SEC · Big Ten · ACC · Big 12. JUCO = كلية مجتمع، وهي كلية مدة الدراسة فيها سنتان.",
-      "of": "49c0ac13",
+      "t": "يمثّل كل صف من صفوف 2024–26 الجامعة التي التحق بها الرياضي بعد Hickory Grove، كما تظهر في قائمة لاعبي تلك الجامعة نفسها. P4 = SEC · Big Ten · ACC · Big 12. JUCO = كلية مجتمع، وهي كلية مدة الدراسة فيها سنتان. صفوف دفعة 2027 هي لطلاب السنة الأخيرة الحاليين الذين لديهم التزام معلن، شفهي أو موقَّع. ولا تُحتسَب هذه الصفوف في القمع ولا في أشرطة الرياضات ولا في صفوف المقارنة الخاصّة بـ Power 4 وDivision I وجميع المستويات حتى تتخرّج الدفعة. لكنها تُحتسَب في صف «طلاب السنة الأخيرة الحاليون الملتزمون».",
+      "of": "8ff9efcd",
       "at": [
         "hickory-grove-christian:pipeline.rosterNote"
       ]
@@ -7510,8 +7598,8 @@
       ]
     },
     {
-      "t": "مبنيّ على قوائم لاعبي فرق varsity في Gaston Day وعلى قائمة لاعبي كل جامعة نفسها؛ ولا تنشر المدرسة أي قائمة بطلابها الموقّعين مع الجامعات.",
-      "of": "79da291b",
+      "t": "أسماء 2024–26 مأخوذة من قوائم لاعبي فرق varsity في Gaston Day ومن قائمة لاعبي كل جامعة نفسها. ولا تنشر المدرسة قائمة كاملة بطلابها الموقّعين مع الجامعات.",
+      "of": "be21b549",
       "at": [
         "gaston-day:pipeline.subhead"
       ]
@@ -7524,15 +7612,22 @@
       ]
     },
     {
-      "t": "أنتج volleyball، برنامج Gaston Day المتوَّج بلقب الولاية، التزامَي Division I كليهما. وانتقل Braylen Todd (’26) للعب basketball في Johnson & Wales في Charlotte. لا تنشر المدرسة أي قائمة توقيعات ولا إعلانات ليوم التوقيع، لذا قد يكون العدد الفعلي أكبر. ولدى Bree Smith (’27)، في سباقَي 50 و100 حرة (freestyle)، التزامٌ معلن بالسباحة في Stanford.",
-      "of": "764c3c07",
+      "t": "أنتج volleyball، برنامج Gaston Day المتوَّج بلقب الولاية، التزامَي Division I كليهما في 2024–26. وانتقل Braylen Todd (’26) للعب basketball في Johnson & Wales في Charlotte. تنشر المدرسة منشورات عن أيام التوقيع لديها لكنها لا تنشر قائمة كاملة، لذا قد يكون العدد الفعلي أكبر. وقد وقّع اثنان من طلاب السنة الأخيرة الحاليين. فلدى Bree Smith (’27)، في سباقَي 50 و100 حرة (freestyle)، توقيعٌ مع Stanford. ولدى Kendyl Taylor (’27)، من فريق volleyball، توقيعٌ مع Jacksonville في الكرة الطائرة الشاطئية.",
+      "of": "00d62e00",
       "at": [
         "gaston-day:pipeline.realityCheck"
       ]
     },
     {
-      "t": "يمثّل كل صف الجامعة التي التحق بها الرياضي بعد Gaston Day، كما تظهر في قائمة لاعبي تلك الجامعة نفسها. P4 = SEC · Big Ten · ACC · Big 12. وصف دفعة 2027 التزام معلن، وهو مُدرَج لأنه أُعلن بالفعل. ولا يُحتسَب هذا الصف في القمع ولا في أشرطة الرياضات ولا في صفوف المقارنة الخاصّة بـ Power 4 وDivision I وجميع المستويات حتى يوقّع الرياضي. لكنه يُحتسَب في صف طلاب السنة الأخيرة الملتزمين حاليًّا.",
-      "of": "80b76327",
+      "t": "الكرة الطائرة الشاطئية",
+      "of": "8d9cd9b4",
+      "at": [
+        "gaston-day:pipeline.roster[4].sport"
+      ]
+    },
+    {
+      "t": "يمثّل كل صف من صفوف 2024–26 الجامعة التي التحق بها الرياضي بعد Gaston Day، كما تظهر في قائمة لاعبي تلك الجامعة نفسها. P4 = SEC · Big Ten · ACC · Big 12. صفوف دفعة 2027 هي لطلاب السنة الأخيرة الحاليين الذين لديهم التزام معلن، شفهي أو موقَّع. ولا تُحتسَب هذه الصفوف في القمع ولا في أشرطة الرياضات ولا في صفوف المقارنة الخاصّة بـ Power 4 وDivision I وجميع المستويات حتى تتخرّج الدفعة. لكنها تُحتسَب في صف «طلاب السنة الأخيرة الحاليون الملتزمون».",
+      "of": "ea87dac9",
       "at": [
         "gaston-day:pipeline.rosterNote"
       ]
@@ -7910,8 +8005,8 @@
       ]
     },
     {
-      "t": "مبنيّ على قوائم لاعبي فرق varsity في SouthLake وعلى قائمة لاعبي كل جامعة نفسها؛ ولا تنشر المدرسة أي قائمة بطلابها الموقّعين مع الجامعات.",
-      "of": "139fa90b",
+      "t": "أسماء 2024–26 مأخوذة من قوائم لاعبي فرق varsity في SouthLake ومن قائمة لاعبي كل جامعة نفسها. ولا تنشر المدرسة قائمة كاملة بطلابها الموقّعين مع الجامعات.",
+      "of": "78ff8fb9",
       "at": [
         "southlake-christian:pipeline.subhead"
       ]
@@ -7924,15 +8019,15 @@
       ]
     },
     {
-      "t": "ذهب الثلاثة الآخرون إلى برامج Division II. فقد ذهب Seth Moon (’24) إلى Belmont Abbey للبيسبول، وAndrija Brzovic (’24) إلى Southeastern Oklahoma State لكرة السلة، وHunter Tedder (’26) إلى Catawba لكرة القدم الأمريكية. وتذكر Wake Forest أيضًا Maddox Watson (’24) في قائمة لاعبيها لكرة السلة لعام 2026–27، في السنة الجامعية الثالثة. ويظهر في تلك القائمة أول مرة بعد موسمين من التخرّج، لذا لا يُحتسَب هنا. ولا تنشر المدرسة قائمة توقيعات، لذا قد يكون العدد الفعلي أكبر.",
-      "of": "877ee5ac",
+      "t": "ذهب الثلاثة الآخرون إلى برامج Division II. فقد ذهب Seth Moon (’24) إلى Belmont Abbey للبيسبول، وAndrija Brzovic (’24) إلى Southeastern Oklahoma State لكرة السلة، وHunter Tedder (’26) إلى Catawba لكرة القدم الأمريكية. وتذكر Wake Forest أيضًا Maddox Watson (’24) في قائمة لاعبيها لكرة السلة لعام 2026–27، في السنة الجامعية الثالثة. ويظهر في تلك القائمة أول مرة بعد موسمين من التخرّج، لذا لا يُحتسَب هنا. وتنشر المدرسة منشورات عن أيام التوقيع لديها لكنها لا تنشر قائمة كاملة، لذا قد يكون العدد الفعلي أكبر.",
+      "of": "8f60ef3d",
       "at": [
         "southlake-christian:pipeline.realityCheck"
       ]
     },
     {
-      "t": "يمثّل كل صف الجامعة التي التحق بها الرياضي بعد SouthLake، كما تظهر في قائمة لاعبي تلك الجامعة نفسها. P4 = SEC · Big Ten · ACC · Big 12.",
-      "of": "32e86915",
+      "t": "يمثّل كل صف من صفوف 2024–26 الجامعة التي التحق بها الرياضي بعد SouthLake، كما تظهر في قائمة لاعبي تلك الجامعة نفسها. P4 = SEC · Big Ten · ACC · Big 12. صفوف دفعة 2027 هي لطلاب السنة الأخيرة الحاليين الذين لديهم التزام معلن، شفهي أو موقَّع. ولا تُحتسَب هذه الصفوف في القمع ولا في أشرطة الرياضات ولا في صفوف المقارنة الخاصّة بـ Power 4 وDivision I وجميع المستويات حتى تتخرّج الدفعة. لكنها تُحتسَب في صف «طلاب السنة الأخيرة الحاليون الملتزمون». JUCO = كلية مجتمع، وهي كلية مدة الدراسة فيها سنتان. NAIA = رابطة رياضية جامعية منفصلة.",
+      "of": "4ce7b66a",
       "at": [
         "southlake-christian:pipeline.rosterNote"
       ]

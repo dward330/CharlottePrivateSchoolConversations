@@ -229,8 +229,8 @@
       ]
     },
     {
-      "t": "স্কুলের দাপ্তরিক \"Alumni at the Next Level\" তালিকা থেকে তৈরি। ডিভিশন ও কনফারেন্সের লেবেল এই সাইট যোগ করেছে, প্রতিটি কলেজের NCAA অবস্থান থেকে।",
-      "of": "94c48bb0",
+      "t": "2024–26-এর সারিগুলো স্কুলের দাপ্তরিক \"Alumni at the Next Level\" তালিকা থেকে নেওয়া। ডিভিশন ও কনফারেন্সের লেবেল এই সাইট যোগ করেছে, প্রতিটি কলেজের NCAA অবস্থান থেকে।",
+      "of": "be1b510d",
       "at": [
         "providence-day:pipeline.subhead"
       ]
@@ -311,18 +311,12 @@
       ]
     },
     {
-      "t": "(SEC · Big Ten · ACC · Big 12)",
-      "of": "851e32c5",
+      "t": "(SEC · Big Ten · ACC · Big 12, সঙ্গে Notre Dame)",
+      "of": "b6dc9a76",
       "at": [
         "providence-day:pipeline.funnel[2].hint",
-        "charlotte-latin:pipeline.funnel[2].hint",
-        "charlotte-country-day:pipeline.funnel[2].hint",
-        "covenant-day:pipeline.funnel[2].hint",
-        "davidson-day:pipeline.funnel[2].hint",
-        "carmel-christian:pipeline.funnel[2].hint",
-        "hickory-grove-christian:pipeline.funnel[2].hint",
-        "gaston-day:pipeline.funnel[2].hint",
-        "southlake-christian:pipeline.funnel[2].hint"
+        "charlotte-christian:pipeline.funnel[2].hint",
+        "cannon:pipeline.funnel[2].hint"
       ]
     },
     {
@@ -382,12 +376,15 @@
         "providence-day:pipeline.roster[93].sport",
         "providence-day:pipeline.roster[94].sport",
         "providence-day:pipeline.roster[95].sport",
+        "providence-day:pipeline.roster[97].sport",
         "charlotte-latin:pipeline.roster[6].sport",
         "charlotte-latin:pipeline.roster[19].sport",
         "charlotte-latin:pipeline.roster[31].sport",
         "charlotte-latin:pipeline.roster[37].sport",
         "charlotte-latin:pipeline.roster[47].sport",
         "charlotte-latin:pipeline.roster[60].sport",
+        "charlotte-latin:pipeline.roster[67].sport",
+        "charlotte-latin:pipeline.roster[71].sport",
         "charlotte-latin:coaching.tenure[7].role",
         "charlotte-christian:pipeline.roster[0].sport",
         "charlotte-christian:pipeline.roster[1].sport",
@@ -407,6 +404,7 @@
         "charlotte-christian:pipeline.roster[39].sport",
         "charlotte-christian:pipeline.roster[40].sport",
         "charlotte-christian:pipeline.roster[42].sport",
+        "charlotte-christian:pipeline.roster[53].sport",
         "charlotte-catholic:pipeline.roster[3].sport",
         "charlotte-catholic:pipeline.roster[4].sport",
         "charlotte-catholic:pipeline.roster[5].sport",
@@ -418,6 +416,8 @@
         "charlotte-catholic:pipeline.roster[26].sport",
         "charlotte-catholic:pipeline.roster[39].sport",
         "charlotte-catholic:pipeline.roster[50].sport",
+        "charlotte-catholic:pipeline.roster[66].sport",
+        "charlotte-catholic:pipeline.roster[67].sport",
         "charlotte-country-day:pipeline.roster[20].sport",
         "cannon:pipeline.roster[0].sport",
         "cannon:pipeline.roster[1].sport",
@@ -464,6 +464,10 @@
         "providence-day:pipeline.roster[56].sport",
         "providence-day:pipeline.roster[72].sport",
         "providence-day:pipeline.roster[92].sport",
+        "providence-day:pipeline.roster[99].sport",
+        "providence-day:pipeline.roster[100].sport",
+        "providence-day:pipeline.roster[101].sport",
+        "providence-day:pipeline.roster[105].sport",
         "charlotte-latin:pipeline.roster[1].sport",
         "charlotte-latin:pipeline.roster[2].sport",
         "charlotte-latin:pipeline.roster[22].sport",
@@ -478,6 +482,8 @@
         "charlotte-latin:pipeline.roster[58].sport",
         "charlotte-latin:pipeline.roster[59].sport",
         "charlotte-latin:pipeline.roster[63].sport",
+        "charlotte-latin:pipeline.roster[64].sport",
+        "charlotte-latin:pipeline.roster[69].sport",
         "charlotte-christian:pipeline.roster[21].sport",
         "charlotte-country-day:pipeline.roster[0].sport",
         "charlotte-country-day:pipeline.roster[1].sport",
@@ -489,9 +495,12 @@
         "charlotte-country-day:pipeline.roster[31].sport",
         "charlotte-country-day:pipeline.roster[43].sport",
         "charlotte-country-day:pipeline.roster[45].sport",
+        "charlotte-country-day:pipeline.roster[51].sport",
         "cannon:pipeline.roster[2].sport",
         "cannon:pipeline.roster[27].sport",
+        "covenant-day:pipeline.roster[37].sport",
         "davidson-day:pipeline.roster[10].sport",
+        "carmel-christian:pipeline.roster[21].sport",
         "gaston-day:pipeline.roster[3].sport",
         "southlake-christian:coaching.tenure[10].role"
       ]
@@ -533,9 +542,12 @@
         "providence-day:pipeline.roster[78].sport",
         "providence-day:pipeline.roster[79].sport",
         "providence-day:pipeline.roster[80].sport",
+        "charlotte-latin:pipeline.roster[70].sport",
         "charlotte-country-day:pipeline.roster[36].sport",
         "charlotte-country-day:pipeline.roster[41].sport",
-        "covenant-day:pipeline.roster[0].sport"
+        "charlotte-country-day:pipeline.roster[48].sport",
+        "covenant-day:pipeline.roster[0].sport",
+        "covenant-day:pipeline.roster[36].sport"
       ]
     },
     {
@@ -550,6 +562,7 @@
         "charlotte-latin:pipeline.roster[5].sport",
         "charlotte-latin:pipeline.roster[15].sport",
         "charlotte-latin:pipeline.roster[23].sport",
+        "charlotte-latin:pipeline.roster[66].sport",
         "charlotte-christian:pipeline.roster[24].sport",
         "charlotte-christian:pipeline.roster[27].sport",
         "charlotte-christian:pipeline.roster[45].sport",
@@ -559,7 +572,9 @@
         "charlotte-catholic:pipeline.roster[17].sport",
         "charlotte-country-day:pipeline.roster[38].sport",
         "carmel-christian:pipeline.roster[9].sport",
-        "carmel-christian:pipeline.roster[19].sport"
+        "carmel-christian:pipeline.roster[19].sport",
+        "hickory-grove-christian:pipeline.roster[9].sport",
+        "southlake-christian:pipeline.roster[6].sport"
       ]
     },
     {
@@ -573,6 +588,7 @@
         "providence-day:pipeline.roster[69].sport",
         "providence-day:pipeline.roster[70].sport",
         "charlotte-latin:pipeline.roster[11].sport",
+        "charlotte-country-day:pipeline.roster[50].sport",
         "cannon:pipeline.roster[9].sport",
         "cannon:pipeline.roster[13].sport",
         "cannon:pipeline.roster[14].sport",
@@ -582,7 +598,9 @@
         "cannon:pipeline.roster[21].sport",
         "cannon:pipeline.roster[22].sport",
         "cannon:pipeline.roster[28].sport",
-        "southlake-christian:pipeline.roster[1].sport"
+        "cannon:pipeline.roster[34].sport",
+        "southlake-christian:pipeline.roster[1].sport",
+        "southlake-christian:pipeline.roster[7].sport"
       ]
     },
     {
@@ -595,9 +613,12 @@
         "providence-day:pipeline.roster[38].sport",
         "providence-day:pipeline.roster[44].sport",
         "providence-day:pipeline.roster[75].sport",
+        "providence-day:pipeline.roster[98].sport",
         "charlotte-latin:pipeline.roster[41].sport",
         "charlotte-latin:pipeline.roster[56].sport",
         "charlotte-latin:pipeline.roster[62].sport",
+        "charlotte-christian:pipeline.roster[52].sport",
+        "charlotte-christian:pipeline.roster[56].sport",
         "charlotte-country-day:pipeline.roster[3].sport",
         "charlotte-country-day:pipeline.roster[29].sport",
         "charlotte-country-day:pipeline.roster[30].sport",
@@ -619,6 +640,7 @@
         "hickory-grove-christian:coaching.tenure[1].role",
         "gaston-day:pipeline.roster[0].sport",
         "southlake-christian:pipeline.roster[4].sport",
+        "southlake-christian:pipeline.roster[5].sport",
         "southlake-christian:coaching.tenure[0].role"
       ]
     },
@@ -638,6 +660,7 @@
         "cannon:coaching.tenure[4].role",
         "covenant-day:pipeline.roster[16].sport",
         "covenant-day:pipeline.roster[30].sport",
+        "covenant-day:pipeline.roster[38].sport",
         "davidson-day:pipeline.roster[11].sport",
         "davidson-day:pipeline.roster[12].sport",
         "carmel-christian:pipeline.roster[17].sport",
@@ -653,11 +676,15 @@
         "providence-day:pipeline.roster[17].sport",
         "providence-day:pipeline.roster[45].sport",
         "providence-day:pipeline.roster[66].sport",
+        "providence-day:pipeline.roster[102].sport",
+        "providence-day:pipeline.roster[103].sport",
         "charlotte-latin:pipeline.roster[18].sport",
         "charlotte-latin:pipeline.roster[20].sport",
         "charlotte-latin:pipeline.roster[26].sport",
         "charlotte-latin:pipeline.roster[30].sport",
         "charlotte-latin:pipeline.roster[61].sport",
+        "charlotte-latin:pipeline.roster[65].sport",
+        "charlotte-latin:pipeline.roster[68].sport",
         "charlotte-christian:pipeline.roster[6].sport",
         "charlotte-christian:pipeline.roster[7].sport",
         "charlotte-christian:pipeline.roster[12].sport",
@@ -666,6 +693,8 @@
         "charlotte-christian:pipeline.roster[37].sport",
         "charlotte-christian:pipeline.roster[38].sport",
         "charlotte-christian:pipeline.roster[48].sport",
+        "charlotte-christian:pipeline.roster[49].sport",
+        "charlotte-christian:pipeline.roster[51].sport",
         "charlotte-catholic:pipeline.roster[0].sport",
         "charlotte-catholic:pipeline.roster[1].sport",
         "charlotte-catholic:pipeline.roster[2].sport",
@@ -681,6 +710,13 @@
         "charlotte-catholic:pipeline.roster[52].sport",
         "charlotte-catholic:pipeline.roster[55].sport",
         "charlotte-catholic:pipeline.roster[56].sport",
+        "charlotte-catholic:pipeline.roster[65].sport",
+        "charlotte-catholic:pipeline.roster[68].sport",
+        "charlotte-catholic:pipeline.roster[69].sport",
+        "charlotte-catholic:pipeline.roster[70].sport",
+        "charlotte-catholic:pipeline.roster[74].sport",
+        "charlotte-catholic:pipeline.roster[75].sport",
+        "charlotte-catholic:pipeline.roster[76].sport",
         "charlotte-country-day:pipeline.roster[5].sport",
         "charlotte-country-day:pipeline.roster[9].sport",
         "charlotte-country-day:pipeline.roster[10].sport",
@@ -693,6 +729,7 @@
         "covenant-day:pipeline.roster[28].sport",
         "covenant-day:pipeline.roster[33].sport",
         "covenant-day:pipeline.roster[34].sport",
+        "covenant-day:pipeline.roster[35].sport",
         "carmel-christian:pipeline.roster[1].sport",
         "carmel-christian:pipeline.roster[6].sport",
         "carmel-christian:pipeline.roster[8].sport",
@@ -703,8 +740,10 @@
         "hickory-grove-christian:pipeline.roster[3].sport",
         "hickory-grove-christian:pipeline.roster[4].sport",
         "hickory-grove-christian:pipeline.roster[6].sport",
+        "hickory-grove-christian:pipeline.roster[8].sport",
         "southlake-christian:pipeline.roster[2].sport",
         "southlake-christian:pipeline.roster[3].sport",
+        "southlake-christian:pipeline.roster[9].sport",
         "southlake-christian:coaching.tenure[1].role"
       ]
     },
@@ -715,12 +754,16 @@
         "providence-day:pipeline.roster[25].sport",
         "providence-day:pipeline.roster[51].sport",
         "providence-day:pipeline.roster[52].sport",
+        "providence-day:pipeline.roster[104].sport",
         "charlotte-latin:pipeline.roster[28].sport",
         "charlotte-latin:pipeline.roster[29].sport",
         "charlotte-latin:pipeline.roster[51].sport",
         "charlotte-latin:pipeline.roster[52].sport",
         "charlotte-latin:pipeline.roster[57].sport",
         "charlotte-country-day:pipeline.roster[21].sport",
+        "charlotte-country-day:pipeline.roster[49].sport",
+        "cannon:pipeline.roster[30].sport",
+        "cannon:pipeline.roster[35].sport",
         "davidson-day:pipeline.roster[4].sport",
         "davidson-day:pipeline.roster[5].sport"
       ]
@@ -739,10 +782,12 @@
         "charlotte-latin:pipeline.roster[36].sport",
         "charlotte-christian:pipeline.roster[28].sport",
         "charlotte-country-day:pipeline.roster[37].sport",
+        "cannon:pipeline.roster[33].sport",
         "davidson-day:pipeline.roster[15].sport",
         "davidson-day:pipeline.roster[16].sport",
         "davidson-day:pipeline.roster[19].sport",
         "davidson-day:pipeline.roster[20].sport",
+        "carmel-christian:pipeline.roster[20].sport",
         "hickory-grove-christian:coaching.tenure[6].role",
         "southlake-christian:coaching.tenure[5].role"
       ]
@@ -752,14 +797,19 @@
       "of": "3d1c7bf4",
       "at": [
         "providence-day:pipeline.roster[28].sport",
+        "providence-day:pipeline.roster[96].sport",
         "charlotte-latin:pipeline.roster[32].sport",
         "charlotte-latin:pipeline.roster[38].sport",
         "charlotte-latin:pipeline.roster[39].sport",
         "charlotte-christian:pipeline.roster[8].sport",
         "charlotte-christian:pipeline.roster[11].sport",
         "charlotte-catholic:pipeline.roster[48].sport",
+        "charlotte-catholic:pipeline.roster[73].sport",
+        "cannon:pipeline.roster[32].sport",
         "covenant-day:pipeline.roster[25].sport",
-        "covenant-day:pipeline.roster[27].sport"
+        "covenant-day:pipeline.roster[27].sport",
+        "hickory-grove-christian:pipeline.roster[7].sport",
+        "southlake-christian:pipeline.roster[8].sport"
       ]
     },
     {
@@ -781,6 +831,8 @@
         "charlotte-christian:pipeline.roster[22].sport",
         "charlotte-christian:pipeline.roster[25].sport",
         "charlotte-christian:pipeline.roster[41].sport",
+        "charlotte-christian:pipeline.roster[50].sport",
+        "cannon:pipeline.roster[31].sport",
         "covenant-day:pipeline.roster[2].sport",
         "davidson-day:pipeline.roster[6].sport",
         "davidson-day:pipeline.roster[7].sport",
@@ -794,6 +846,8 @@
         "providence-day:pipeline.roster[57].sport",
         "providence-day:pipeline.roster[58].sport",
         "providence-day:pipeline.roster[73].sport",
+        "davidson-day:pipeline.roster[21].sport",
+        "davidson-day:pipeline.roster[22].sport",
         "southlake-christian:coaching.tenure[11].role"
       ]
     },
@@ -811,12 +865,13 @@
       "at": [
         "providence-day:pipeline.roster[85].sport",
         "charlotte-country-day:coaching.tenure[1].role",
+        "cannon:pipeline.roster[29].sport",
         "southlake-christian:coaching.tenure[12].role"
       ]
     },
     {
-      "t": "স্তরের লেবেল (P4 / D1 / D2 / D3) ও কনফারেন্সগুলো এই সাইট যোগ করেছে, প্রতিটি কলেজের NCAA অবস্থান থেকে। এই লেবেলগুলো স্কুলের তালিকায় নেই। P4 = SEC · Big Ten · ACC · Big 12। 2027 ব্যাচের সারিগুলো প্রকাশ্য মৌখিক কমিট, ইতিমধ্যেই ঘোষিত বলে তালিকায় রাখা হয়েছে। ওই ক্রীড়াবিদেরা সই না করা পর্যন্ত এই সারিগুলো ফানেলে, খেলাভিত্তিক বারে বা Power 4 ও Division I সারিতে গোনা হয় না।",
-      "of": "86dabb58",
+      "t": "স্তরের লেবেল (P4 / D1 / D2 / D3) ও কনফারেন্সগুলো এই সাইট যোগ করেছে, প্রতিটি কলেজের NCAA অবস্থান থেকে। এই লেবেলগুলো স্কুলের তালিকায় নেই। P4 = SEC · Big Ten · ACC · Big 12, সঙ্গে Notre Dame। 2027 ব্যাচের সারিগুলো বর্তমান সিনিয়র শিক্ষার্থীদের, যাঁদের প্রকাশ্য কমিট আছে, মৌখিক বা সই করা। ব্যাচটি গ্র্যাজুয়েট না হওয়া পর্যন্ত এই সারিগুলো ফানেলে, খেলাভিত্তিক বারে, বা তুলনা পাতার Power 4, Division I ও সব-স্তরের সারিতে গোনা হয় না। এগুলো \"বর্তমান সিনিয়র ব্যাচের কমিট\" সারিতে গোনা হয়।",
+      "of": "ba417bae",
       "at": [
         "providence-day:pipeline.rosterNote"
       ]
@@ -1823,10 +1878,24 @@
       ]
     },
     {
-      "t": "শুধু সাঁতার থেকেই এসেছে আটটি Division I কমিট এবং চারটি Power 4 — North Carolina, Tennessee, Northwestern ও Cal-এ। আমেরিকান ফুটবল থেকে এসেছে দুটি Division I কমিট: Neil Salvage, South Carolina-তে, এবং Matthew Barber, Georgetown-এ।",
-      "of": "241d7005",
+      "t": "2024–26 ব্যাচগুলোতে শুধু সাঁতার থেকেই এসেছে আটটি Division I কমিট এবং চারটি Power 4 — North Carolina, Tennessee, Northwestern ও Cal-এ। ওই ব্যাচগুলোতে আমেরিকান ফুটবল থেকে এসেছে দুটি Division I কমিট: Neil Salvage, South Carolina-তে, এবং Matthew Barber, Georgetown-এ।",
+      "of": "2c87a8b9",
       "at": [
         "charlotte-latin:pipeline.subhead"
+      ]
+    },
+    {
+      "t": "(SEC · Big Ten · ACC · Big 12)",
+      "of": "851e32c5",
+      "at": [
+        "charlotte-latin:pipeline.funnel[2].hint",
+        "charlotte-country-day:pipeline.funnel[2].hint",
+        "covenant-day:pipeline.funnel[2].hint",
+        "davidson-day:pipeline.funnel[2].hint",
+        "carmel-christian:pipeline.funnel[2].hint",
+        "hickory-grove-christian:pipeline.funnel[2].hint",
+        "gaston-day:pipeline.funnel[2].hint",
+        "southlake-christian:pipeline.funnel[2].hint"
       ]
     },
     {
@@ -1837,8 +1906,8 @@
       ]
     },
     {
-      "t": "Latin-এর Division I ধারা চলে সুইমিং পুল আর মেয়েদের ল্যাক্রোস মাঠ দিয়ে। সাঁতার থেকে এসেছে আটটি D1 কমিট এবং মেয়েদের ল্যাক্রোস থেকে চারটি। সাঁতার ও মেয়েদের ল্যাক্রোস মিলে আটজন Power 4 signee-র ছয়জন। প্রোগ্রামটির বারোটি রাজ্য শিরোপা সত্ত্বেও আমেরিকান ফুটবল থেকে এসেছে দুটি Division I কমিট। Latin-এর বেশিরভাগ পরিবারের জন্য বাস্তবসম্মত ফল এখনও শিক্ষাগতভাবে শক্তিশালী কোনো কলেজে Division III-তে জায়গা পাওয়া। signing তালিকায় এই কলেজগুলো বারবার ফিরে আসে: Washington & Lee · Emory · Case Western · Denison · Hampden-Sydney।",
-      "of": "6b5bbe0a",
+      "t": "Latin-এর Division I ধারা চলে সুইমিং পুল আর মেয়েদের ল্যাক্রোস মাঠ দিয়ে। 2024–26 ব্যাচগুলোতে সাঁতার থেকে এসেছে আটটি D1 কমিট এবং মেয়েদের ল্যাক্রোস থেকে চারটি। সাঁতার ও মেয়েদের ল্যাক্রোস মিলে আটজন Power 4 signee-র ছয়জন। প্রোগ্রামটির বারোটি রাজ্য শিরোপা সত্ত্বেও ওই ব্যাচগুলোতে আমেরিকান ফুটবল থেকে এসেছে দুটি Division I কমিট। Latin-এর বেশিরভাগ পরিবারের জন্য বাস্তবসম্মত ফল এখনও শিক্ষাগতভাবে শক্তিশালী কোনো কলেজে Division III-তে জায়গা পাওয়া। signing তালিকায় এই কলেজগুলো বারবার ফিরে আসে: Washington & Lee · Emory · Case Western · Denison · Hampden-Sydney।",
+      "of": "2c2ea1a2",
       "at": [
         "charlotte-latin:pipeline.realityCheck"
       ]
@@ -1884,7 +1953,8 @@
         "charlotte-country-day:pipeline.roster[33].sport",
         "charlotte-country-day:pipeline.roster[35].sport",
         "charlotte-country-day:pipeline.roster[39].sport",
-        "charlotte-country-day:pipeline.roster[40].sport"
+        "charlotte-country-day:pipeline.roster[40].sport",
+        "cannon:pipeline.roster[36].sport"
       ]
     },
     {
@@ -1922,8 +1992,8 @@
       ]
     },
     {
-      "t": "P4 = SEC · Big Ten · ACC · Big 12। \"অন্যান্য\" ট্যাগটি কলেজের নাচ ও চিয়ার দলে সই করা 2025 ব্যাচের তিনজনকে চিহ্নিত করে। দুটির কোনোটিই NCAA খেলা নয়, তাই তাঁদের ফানেলের মোট সংখ্যায় গোনা হয়, কিন্তু Division I বা Power 4 সংখ্যায় নয়। 2027 ব্যাচের সারিগুলো প্রকাশ্য মৌখিক কমিট, ইতিমধ্যেই ঘোষিত বলে তালিকায় রাখা হয়েছে। ওই ক্রীড়াবিদেরা সই না করা পর্যন্ত এই সারিগুলো ফানেলে, খেলাভিত্তিক বারে বা Power 4 ও Division I সারিতে গোনা হয় না।",
-      "of": "2780719f",
+      "t": "P4 = SEC · Big Ten · ACC · Big 12। \"অন্যান্য\" ট্যাগটি কলেজের নাচ ও চিয়ার দলে সই করা 2025 ব্যাচের তিনজনকে চিহ্নিত করে। দুটির কোনোটিই NCAA খেলা নয়, তাই তাঁদের ফানেলের মোট সংখ্যায় গোনা হয়, কিন্তু Division I বা Power 4 সংখ্যায় নয়। 2027 ব্যাচের সারিগুলো বর্তমান সিনিয়র শিক্ষার্থীদের, যাঁদের প্রকাশ্য কমিট আছে, মৌখিক বা সই করা। ব্যাচটি গ্র্যাজুয়েট না হওয়া পর্যন্ত এই সারিগুলো ফানেলে, খেলাভিত্তিক বারে, বা তুলনা পাতার Power 4, Division I ও সব-স্তরের সারিতে গোনা হয় না। এগুলো \"বর্তমান সিনিয়র ব্যাচের কমিট\" সারিতে গোনা হয়।",
+      "of": "ba850cbe",
       "at": [
         "charlotte-latin:pipeline.rosterNote"
       ]
@@ -2697,14 +2767,6 @@
       ]
     },
     {
-      "t": "(SEC · Big Ten · ACC · Big 12, সঙ্গে Notre Dame)",
-      "of": "b6dc9a76",
-      "at": [
-        "charlotte-christian:pipeline.funnel[2].hint",
-        "cannon:pipeline.funnel[2].hint"
-      ]
-    },
-    {
       "t": "2024 ও 2025 ব্যাচের তথ্য স্কুলের প্রকাশিত \"Knights in College\" তালিকা থেকে নেওয়া। ওই তালিকায় 2026 ব্যাচ এখনও নেই; এটি কলেজগুলোর নিজস্ব রোস্টার ও স্কুলের ঘোষণায় নিশ্চিত করা হয়েছে। 75% হারে, কমিটের মধ্যে Division I-এর অংশ অস্বাভাবিকভাবে বেশি।",
       "of": "975743a9",
       "at": [
@@ -2712,8 +2774,8 @@
       ]
     },
     {
-      "t": "কলেজ কমিটের সবচেয়ে বড় উৎস আমেরিকান ফুটবল, ষোলোটি Division I কমিট নিয়ে। এর মধ্যে আছেন Nebraska-তে Jamal Rule এবং সামরিক একাডেমিতে চুক্তিবদ্ধ দুজন: Army-তে Henry Hulbert ও Air Force-এ Vincent Rosen। এগারোজন Power 4 signee-র ছয়জনও আমেরিকান ফুটবলের। বাকি পাঁচজন এসেছেন পাঁচটি খেলা থেকে: বেসবল, কুস্তি, সফটবল, ল্যাক্রোস ও ট্র্যাক। Charlotte Christian কেবল একটি খেলা থেকে নয়, বহু খেলা থেকে ক্রীড়াবিদদের কলেজে পাঠায়।",
-      "of": "349372cb",
+      "t": "কলেজ কমিটের সবচেয়ে বড় উৎস আমেরিকান ফুটবল, 2024–26 ব্যাচগুলোতে ষোলোটি Division I কমিট নিয়ে। এর মধ্যে আছেন Nebraska-তে Jamal Rule এবং সামরিক একাডেমিতে চুক্তিবদ্ধ দুজন: Army-তে Henry Hulbert ও Air Force-এ Vincent Rosen। এগারোজন Power 4 signee-র ছয়জনও আমেরিকান ফুটবলের। বাকি পাঁচজন এসেছেন পাঁচটি খেলা থেকে: বেসবল, কুস্তি, সফটবল, ল্যাক্রোস ও ট্র্যাক। Charlotte Christian কেবল একটি খেলা থেকে নয়, বহু খেলা থেকে ক্রীড়াবিদদের কলেজে পাঠায়।",
+      "of": "c70f334f",
       "at": [
         "charlotte-christian:pipeline.realityCheck"
       ]
@@ -2732,6 +2794,10 @@
         "charlotte-christian:pipeline.roster[13].sport",
         "charlotte-christian:pipeline.roster[30].sport",
         "charlotte-christian:pipeline.roster[43].sport",
+        "charlotte-christian:pipeline.roster[54].sport",
+        "charlotte-christian:pipeline.roster[55].sport",
+        "charlotte-christian:pipeline.roster[57].sport",
+        "charlotte-christian:pipeline.roster[58].sport",
         "charlotte-catholic:pipeline.roster[15].sport",
         "charlotte-catholic:pipeline.roster[19].sport",
         "charlotte-catholic:pipeline.roster[21].sport",
@@ -2744,6 +2810,10 @@
         "charlotte-catholic:pipeline.roster[43].sport",
         "charlotte-catholic:pipeline.roster[45].sport",
         "charlotte-catholic:pipeline.roster[54].sport",
+        "charlotte-catholic:pipeline.roster[58].sport",
+        "charlotte-catholic:pipeline.roster[61].sport",
+        "charlotte-catholic:pipeline.roster[71].sport",
+        "charlotte-catholic:pipeline.roster[83].sport",
         "covenant-day:pipeline.roster[12].sport"
       ]
     },
@@ -2755,8 +2825,8 @@
       ]
     },
     {
-      "t": "স্কুলের প্রকাশিত কমিট-তালিকা 2025 ব্যাচ পর্যন্ত। 2026 ব্যাচের সারিগুলো কলেজগুলোর নিজস্ব রোস্টার ও স্কুলের ঘোষণায় নিশ্চিত করা হয়েছে। স্তরের লেবেল ও কনফারেন্সগুলো এই সাইট যোগ করেছে, প্রতিটি কলেজের NCAA অবস্থান থেকে। 2027 ব্যাচের সারিগুলো প্রকাশ্য মৌখিক কমিট, ইতিমধ্যেই ঘোষিত বলে তালিকায় রাখা হয়েছে। ওই ক্রীড়াবিদেরা সই না করা পর্যন্ত এই সারিগুলো ফানেলে, খেলাভিত্তিক বারে বা Power 4 ও Division I সারিতে গোনা হয় না।",
-      "of": "52bd9e8f",
+      "t": "স্কুলের প্রকাশিত কমিট-তালিকা 2025 ব্যাচ পর্যন্ত। 2026 ব্যাচের সারিগুলো কলেজগুলোর নিজস্ব রোস্টার ও স্কুলের ঘোষণায় নিশ্চিত করা হয়েছে। স্তরের লেবেল ও কনফারেন্সগুলো এই সাইট যোগ করেছে, প্রতিটি কলেজের NCAA অবস্থান থেকে। 2027 ব্যাচের সারিগুলো বর্তমান সিনিয়র শিক্ষার্থীদের, যাঁদের প্রকাশ্য কমিট আছে, মৌখিক বা সই করা। ব্যাচটি গ্র্যাজুয়েট না হওয়া পর্যন্ত এই সারিগুলো ফানেলে, খেলাভিত্তিক বারে, বা তুলনা পাতার Power 4, Division I ও সব-স্তরের সারিতে গোনা হয় না। এগুলো \"বর্তমান সিনিয়র ব্যাচের কমিট\" সারিতে গোনা হয়।",
+      "of": "a112724e",
       "at": [
         "charlotte-christian:pipeline.rosterNote"
       ]
@@ -3474,8 +3544,8 @@
       ]
     },
     {
-      "t": "নিচের প্রতিটি ক্রীড়াবিদের নাম কোনো signing day প্রতিবেদনে, কোনো সংবাদপত্রের signing তালিকায় অথবা কলেজের নিজের রোস্টারে আছে।",
-      "of": "9fad76a6",
+      "t": "নিচে 2024–2026 ব্যাচগুলোর প্রতিটি ক্রীড়াবিদের নাম কোনো signing day প্রতিবেদনে, কোনো সংবাদপত্রের signing তালিকায় অথবা কলেজের নিজের রোস্টারে আছে।",
+      "of": "8b8b95df",
       "at": [
         "charlotte-catholic:pipeline.subhead"
       ]
@@ -3551,15 +3621,15 @@
       ]
     },
     {
-      "t": "1000+ সংখ্যাটি স্কুলের নিজের সর্বকালীন হিসাব। এটি কেবল এই তিন ব্যাচেই সীমাবদ্ধ নয়, তাই এটি নিচের সারিগুলোর চেয়ে ভিন্ন সময়কাল গোনে। CCHS শরৎ, শীত ও বসন্তে আলাদা signing day করে এবং কোনো সম্মিলিত তালিকা প্রকাশ করে না। তাই কোনো signing প্রতিবেদন, সংবাদপত্রের signing তালিকা বা কলেজের নিজের রোস্টারে নাম এলেই ক্রীড়াবিদেরা এখানে যুক্ত হন। প্রকৃত সংখ্যা আরও বেশি হতে পারে।",
-      "of": "c3cd58f9",
+      "t": "1000+ সংখ্যাটি স্কুলের নিজের সর্বকালীন হিসাব। এটি কেবল এই তিন ব্যাচেই সীমাবদ্ধ নয়, তাই এটি নিচের সারিগুলোর চেয়ে ভিন্ন সময়কাল গোনে। CCHS শরৎ, শীত ও বসন্তে আলাদা signing day করে এবং কোনো সম্মিলিত তালিকা প্রকাশ করে না। তাই কোনো signing প্রতিবেদন, সংবাদপত্রের signing তালিকা বা কলেজের নিজের রোস্টারে নাম এলেই গ্র্যাজুয়েটরা এখানে যুক্ত হন। প্রকৃত সংখ্যা আরও বেশি হতে পারে।",
+      "of": "90df6ba1",
       "at": [
         "charlotte-catholic:pipeline.funnelNote"
       ]
     },
     {
-      "t": "এখন স্কুলের সবচেয়ে গভীর পাইপলাইনটি বেসবলের, এখানে তালিকাভুক্ত 54 জন ক্রীড়াবিদের মধ্যে 13 জন। এর মধ্যে তিন ব্যাচ জুড়ে Duke, North Carolina, Virginia Tech, Arizona ও NC State-এ Power Four-এর চুক্তিবদ্ধ খেলোয়াড়েরাও আছেন। এরপর আমেরিকান ফুটবল ও ল্যাক্রোস, প্রতিটিতে 11 জন, আর 2026 সালে দুটি ল্যাক্রোস প্রোগ্রামই রাজ্য শিরোপা জিতেছে।",
-      "of": "4bd6d212",
+      "t": "এখন স্কুলের সবচেয়ে গভীর পাইপলাইনটি বেসবলের, 2024–2026 ব্যাচগুলোর 54 জন ক্রীড়াবিদের মধ্যে 13 জন। এর মধ্যে তিন ব্যাচ জুড়ে Duke, North Carolina, Virginia Tech, Arizona ও NC State-এ Power Four-এর চুক্তিবদ্ধ খেলোয়াড়েরাও আছেন। এরপর আমেরিকান ফুটবল ও ল্যাক্রোস, প্রতিটিতে 11 জন, আর 2026 সালে দুটি ল্যাক্রোস প্রোগ্রামই রাজ্য শিরোপা জিতেছে।",
+      "of": "8b1b5d28",
       "at": [
         "charlotte-catholic:pipeline.realityCheck"
       ]
@@ -3578,7 +3648,15 @@
         "charlotte-catholic:pipeline.roster[8].sport",
         "charlotte-catholic:pipeline.roster[11].sport",
         "charlotte-catholic:pipeline.roster[13].sport",
-        "charlotte-catholic:pipeline.roster[58].sport",
+        "charlotte-catholic:pipeline.roster[62].sport",
+        "charlotte-catholic:pipeline.roster[63].sport",
+        "charlotte-catholic:pipeline.roster[64].sport",
+        "charlotte-catholic:pipeline.roster[72].sport",
+        "charlotte-catholic:pipeline.roster[77].sport",
+        "charlotte-catholic:pipeline.roster[78].sport",
+        "charlotte-catholic:pipeline.roster[79].sport",
+        "charlotte-catholic:pipeline.roster[80].sport",
+        "charlotte-catholic:pipeline.roster[81].sport",
         "covenant-day:pipeline.roster[5].sport",
         "covenant-day:pipeline.roster[6].sport",
         "covenant-day:pipeline.roster[10].sport",
@@ -3629,19 +3707,22 @@
         "charlotte-catholic:pipeline.roster[35].sport",
         "charlotte-catholic:pipeline.roster[41].sport",
         "charlotte-catholic:pipeline.roster[49].sport",
-        "charlotte-catholic:pipeline.roster[57].sport"
+        "charlotte-catholic:pipeline.roster[57].sport",
+        "charlotte-catholic:pipeline.roster[59].sport",
+        "charlotte-catholic:pipeline.roster[60].sport"
       ]
     },
     {
       "t": "ফিল্ড হকি",
       "of": "87281338",
       "at": [
-        "charlotte-catholic:pipeline.roster[53].sport"
+        "charlotte-catholic:pipeline.roster[53].sport",
+        "charlotte-catholic:pipeline.roster[82].sport"
       ]
     },
     {
-      "t": "Cannon Ridinger আগে Charlotte Country Day ও Hotchkiss-এ পড়ার পর CCHS থেকে স্নাতক হন। তাঁকে একবারই গোনা হয়েছে, CCHS-এর অধীনে, যে স্কুল থেকে তিনি স্নাতক হয়েছেন। Evan MacIntyre-কে P4 হিসেবে গোনা হয়েছে। তিনজন ক্রীড়াবিদের নাম signing তালিকায় বা রিক্রুটিং সাইটে এসেছে: Mary Catherine Farley (Wofford), Audrey Pardue (Georgetown) ও Conor Clendenin (Ithaca)। তাঁরা ওই কলেজগুলোর রোস্টারে আসেননি, তাই তাঁদের সব হিসাব থেকে বাদ দেওয়া হয়েছে। 2027 ব্যাচের সারিগুলো প্রকাশ্য মৌখিক কমিট, ইতিমধ্যেই ঘোষিত বলে তালিকায় রাখা হয়েছে। ওই ক্রীড়াবিদেরা সই না করা পর্যন্ত এই সারিগুলো ফানেলে, খেলাভিত্তিক বারে বা Power 4 ও Division I সারিতে গোনা হয় না।",
-      "of": "b8eb8e8e",
+      "t": "Cannon Ridinger আগে Charlotte Country Day ও Hotchkiss-এ পড়ার পর CCHS থেকে স্নাতক হন। তাঁকে একবারই গোনা হয়েছে, CCHS-এর অধীনে, যে স্কুল থেকে তিনি স্নাতক হয়েছেন। Evan MacIntyre-কে P4 হিসেবে গোনা হয়েছে। তিনজন ক্রীড়াবিদের নাম signing তালিকায় বা রিক্রুটিং সাইটে এসেছে: Mary Catherine Farley (Wofford), Audrey Pardue (Georgetown) ও Conor Clendenin (Ithaca)। তাঁরা ওই কলেজগুলোর রোস্টারে আসেননি, তাই তাঁদের সব হিসাব থেকে বাদ দেওয়া হয়েছে। 2027 ব্যাচের সারিগুলো বর্তমান সিনিয়র শিক্ষার্থীদের, যাঁদের প্রকাশ্য কমিট আছে, মৌখিক বা সই করা। ব্যাচটি গ্র্যাজুয়েট না হওয়া পর্যন্ত এই সারিগুলো ফানেলে, খেলাভিত্তিক বারে, বা তুলনা পাতার Power 4, Division I ও সব-স্তরের সারিতে গোনা হয় না। এগুলো \"বর্তমান সিনিয়র ব্যাচের কমিট\" সারিতে গোনা হয়।",
+      "of": "9c59300b",
       "at": [
         "charlotte-catholic:pipeline.rosterNote"
       ]
@@ -4352,8 +4433,8 @@
       ]
     },
     {
-      "t": "নয়টি Power 4 কমিটের পাঁচটিই আসে সাঁতার থেকে, এর মধ্যে 2026 ব্যাচের তিনটিই (Stanford, Florida ও Purdue-তে)। সবচেয়ে বেশি Division I কমিট আসে ট্র্যাক ও ক্রস কান্ট্রি থেকে: নয়টি। পাঁচটি কমিট গেছে Ivy League প্রোগ্রামে, যা Country Day-র শিক্ষাগত পরিচয়ের সঙ্গে সংগতিপূর্ণ। স্কুলের 48 সংখ্যার মধ্যে কলেজ চিয়ারে চুক্তিবদ্ধ একজন আছেন, যা এখানে দেখানো NCAA বিভাগগুলোর বাইরে পড়ে।",
-      "of": "2297dee8",
+      "t": "নয়টি Power 4 কমিটের পাঁচটিই আসে সাঁতার থেকে, এর মধ্যে 2026 ব্যাচের তিনটিই (Stanford, Florida ও Purdue-তে)। সবচেয়ে বেশি Division I কমিট আসে ট্র্যাক ও ক্রস কান্ট্রি থেকে: নয়টি। 2024–26-এর কমিটগুলোর পাঁচটি গেছে Ivy League প্রোগ্রামে, যা Country Day-র শিক্ষাগত পরিচয়ের সঙ্গে সংগতিপূর্ণ। স্কুলের 48 সংখ্যার মধ্যে কলেজ চিয়ারে চুক্তিবদ্ধ একজন আছেন, যা এখানে দেখানো NCAA বিভাগগুলোর বাইরে পড়ে।",
+      "of": "83578a4d",
       "at": [
         "charlotte-country-day:pipeline.funnelNote"
       ]
@@ -4388,8 +4469,8 @@
       ]
     },
     {
-      "t": "স্তরের লেবেল ও কনফারেন্সগুলো এই সাইট যোগ করেছে। এই লেবেলগুলো স্কুলের প্রকাশিত তালিকায় নেই। P4 = SEC · Big Ten · ACC · Big 12। \"অন্যান্য\" ট্যাগটি কলেজের চিয়ার দলে সই করা একজনকে চিহ্নিত করে। চিয়ার NCAA খেলা নয়, তাই তাঁকে ফানেলের মোট সংখ্যায় গোনা হয়, কিন্তু Division I বা Power 4 সংখ্যায় নয়।",
-      "of": "f5c2d1a8",
+      "t": "স্তরের লেবেল ও কনফারেন্সগুলো এই সাইট যোগ করেছে। এই লেবেলগুলো স্কুলের প্রকাশিত তালিকায় নেই। P4 = SEC · Big Ten · ACC · Big 12। \"অন্যান্য\" ট্যাগটি কলেজের চিয়ার দলে সই করা একজনকে চিহ্নিত করে। চিয়ার NCAA খেলা নয়, তাই তাঁকে ফানেলের মোট সংখ্যায় গোনা হয়, কিন্তু Division I বা Power 4 সংখ্যায় নয়। 2027 ব্যাচের সারিগুলো বর্তমান সিনিয়র শিক্ষার্থীদের, যাঁদের প্রকাশ্য কমিট আছে, মৌখিক বা সই করা। ব্যাচটি গ্র্যাজুয়েট না হওয়া পর্যন্ত এই সারিগুলো ফানেলে, খেলাভিত্তিক বারে, বা তুলনা পাতার Power 4, Division I ও সব-স্তরের সারিতে গোনা হয় না। এগুলো \"বর্তমান সিনিয়র ব্যাচের কমিট\" সারিতে গোনা হয়।",
+      "of": "4ad27b0d",
       "at": [
         "charlotte-country-day:pipeline.rosterNote"
       ]
@@ -5053,15 +5134,15 @@
       ]
     },
     {
-      "t": "ল্যাক্রোসই পথ দেখাচ্ছে। টানা তিনবারের রাজ্য চ্যাম্পিয়ন 2024 ব্যাচ সাতজন খেলোয়াড়কে কলেজ প্রোগ্রামে পাঠিয়েছে। তাঁদের পাঁচজন গেছেন Division I প্রোগ্রামে, North Carolina, Brown ও St. John’s সহ। এরপর বাস্কেটবল: Miami-তে একজন চুক্তিবদ্ধ খেলোয়াড় এবং East Carolina, Elon ও East Tennessee State-এ কমিট। বর্তমান শেষ বর্ষের ছয়জন শিক্ষার্থী ইতিমধ্যেই প্রকাশ্য Division I কমিট ধরে রেখেছে: Princeton, Coastal Carolina, Ohio, Furman, Villanova ও Brown।",
-      "of": "aaa4b9c1",
+      "t": "ল্যাক্রোসই পথ দেখাচ্ছে। টানা তিনবারের রাজ্য চ্যাম্পিয়ন 2024 ব্যাচ সাতজন খেলোয়াড়কে কলেজ প্রোগ্রামে পাঠিয়েছে। তাঁদের পাঁচজন গেছেন Division I প্রোগ্রামে, North Carolina, Brown ও St. John’s সহ। এরপর বাস্কেটবল: Miami-তে একজন চুক্তিবদ্ধ খেলোয়াড় এবং East Carolina, Elon ও East Tennessee State-এ কমিট। বর্তমান শেষ বর্ষের চৌদ্দজন শিক্ষার্থীরও প্রকাশ্য কমিট আছে। তার মধ্যে দশটি Division I প্রোগ্রামে: Princeton, Coastal Carolina, Ohio, Georgetown, Villanova, Brown, Fairfield, George Washington, Appalachian State ও Florida Atlantic।",
+      "of": "72010517",
       "at": [
         "cannon:pipeline.subhead"
       ]
     },
     {
-      "t": "প্রকৃত সংখ্যাগুলো এই কার্ডের সংখ্যার চেয়ে বেশি হতে পারে। কলেজে খেলা প্রাক্তন শিক্ষার্থীদের কোনো তালিকা Cannon প্রকাশ করে না। তাই এই নামগুলো স্কুল থেকে নয়, কলেজ দলগুলোর তালিকা ও রিক্রুটিং সার্ভিস থেকে নেওয়া। এই কার্ডে কলেজ-পর্যায়ের ক্রীড়াবিদদের গোনা হয়, বৃত্তি থাকুক বা না থাকুক। Division III প্রোগ্রাম কোনো ক্রীড়া বৃত্তি দেয় না।",
-      "of": "f3ddd31b",
+      "t": "প্রকৃত সংখ্যাগুলো এই কার্ডের সংখ্যার চেয়ে বেশি হতে পারে। কলেজে খেলা প্রাক্তন শিক্ষার্থীদের কোনো তালিকা Cannon প্রকাশ করে না। তাই 2024–26-এর নামগুলো স্কুল থেকে নয়, কলেজ দলগুলোর তালিকা ও রিক্রুটিং সার্ভিস থেকে নেওয়া। এই কার্ডে কলেজ-পর্যায়ের ক্রীড়াবিদদের গোনা হয়, বৃত্তি থাকুক বা না থাকুক। Division III প্রোগ্রাম কোনো ক্রীড়া বৃত্তি দেয় না।",
+      "of": "e28ec76e",
       "at": [
         "cannon:pipeline.funnelNote"
       ]
@@ -5081,8 +5162,8 @@
       ]
     },
     {
-      "t": "2027 ব্যাচের সারিগুলো প্রকাশ্য মৌখিক কমিট, ইতিমধ্যেই ঘোষিত বলে তালিকায় রাখা হয়েছে। ওই ক্রীড়াবিদেরা সই না করা পর্যন্ত এই সারিগুলো ফানেলে, খেলাভিত্তিক বারে, বা তুলনা পাতার Power 4, Division I ও সব-স্তরের সারিতে গোনা হয় না। এগুলো \"বর্তমান সিনিয়র ব্যাচের কমিট\" সারিতে গোনা হয়। JUCO = জুনিয়র কলেজ, অর্থাৎ দুই বছরের কলেজ।",
-      "of": "00f33c8c",
+      "t": "2027 ব্যাচের সারিগুলো বর্তমান সিনিয়র শিক্ষার্থীদের, যাঁদের প্রকাশ্য কমিট আছে, মৌখিক বা সই করা। ব্যাচটি গ্র্যাজুয়েট না হওয়া পর্যন্ত এই সারিগুলো ফানেলে, খেলাভিত্তিক বারে, বা তুলনা পাতার Power 4, Division I ও সব-স্তরের সারিতে গোনা হয় না। এগুলো \"বর্তমান সিনিয়র ব্যাচের কমিট\" সারিতে গোনা হয়। JUCO = জুনিয়র কলেজ, অর্থাৎ দুই বছরের কলেজ।",
+      "of": "5e3973f4",
       "at": [
         "cannon:pipeline.rosterNote"
       ]
@@ -5743,8 +5824,8 @@
       ]
     },
     {
-      "t": "পাইপলাইনটি অনেক খেলায় পৌঁছায়, কিন্তু শীর্ষ স্তরে কদাচিৎ। কমিটগুলো দশটি খেলা জুড়ে বিস্তৃত। কিন্তু ফিল্ড হকির বাইরে সর্বোচ্চ স্তর Division I মিড-মেজর (সবচেয়ে বড় কনফারেন্সগুলোর বাইরের Division I প্রোগ্রাম)। সেই প্লেসমেন্টগুলো: Louisiana Tech · East Carolina · সফটবল ও আমেরিকান ফুটবলে UNC Charlotte · বাস্কেটবল ও বেসবলে Appalachian State · Queens · Gardner-Webb · Wofford। এতে NIL কার্যক্রম ও শীর্ষ-100 রিক্রুটিং র‍্যাঙ্কিং না থাকারও ব্যাখ্যা মেলে, কারণ সেগুলো Power 4 আমেরিকান ফুটবল ও বাস্কেটবল পাইপলাইনকেই অনুসরণ করে।",
-      "of": "3a6dc695",
+      "t": "পাইপলাইনটি অনেক খেলায় পৌঁছায়, কিন্তু শীর্ষ স্তরে কদাচিৎ। 2024–26-এর কমিটগুলো দশটি খেলা জুড়ে বিস্তৃত। কিন্তু ফিল্ড হকির বাইরে সর্বোচ্চ স্তর Division I মিড-মেজর (সবচেয়ে বড় কনফারেন্সগুলোর বাইরের Division I প্রোগ্রাম)। সেই প্লেসমেন্টগুলো: Louisiana Tech · East Carolina · সফটবল ও আমেরিকান ফুটবলে UNC Charlotte · বাস্কেটবল ও বেসবলে Appalachian State · Queens · Gardner-Webb · Wofford। এতে NIL কার্যক্রম ও শীর্ষ-100 রিক্রুটিং র‍্যাঙ্কিং না থাকারও ব্যাখ্যা মেলে, কারণ সেগুলো Power 4 আমেরিকান ফুটবল ও বাস্কেটবল পাইপলাইনকেই অনুসরণ করে।",
+      "of": "de6dcae7",
       "at": [
         "covenant-day:pipeline.realityCheck"
       ]
@@ -5766,8 +5847,8 @@
       ]
     },
     {
-      "t": "স্কুলের নিজস্ব Lions News সাইনিং নিবন্ধগুলো (সেপ্টেম্বর 2024 থেকে এপ্রিল 2026) এবং এর Lions Beyond CDS প্রাক্তন শিক্ষার্থী তালিকা থেকে সংকলিত। প্রতিটি সারিতে Covenant Day থেকে ক্রীড়াবিদ যে কলেজে গেছেন সেটি দেখানো হয়েছে। প্রতিটি কলেজের স্তর ও কনফারেন্স এই সাইট নিশ্চিত করেছে। JUCO = জুনিয়র কলেজ, অর্থাৎ দুই বছরের কলেজ।",
-      "of": "4e397ac2",
+      "t": "2024–26-এর সারিগুলো স্কুলের নিজস্ব Lions News সাইনিং নিবন্ধ (সেপ্টেম্বর 2024 থেকে এপ্রিল 2026) এবং এর Lions Beyond CDS প্রাক্তন শিক্ষার্থী তালিকা থেকে নেওয়া। ওই প্রতিটি সারিতে Covenant Day থেকে ক্রীড়াবিদ যে কলেজে গেছেন সেটি দেখানো হয়েছে। প্রতিটি কলেজের স্তর ও কনফারেন্স এই সাইট নিশ্চিত করেছে। JUCO = জুনিয়র কলেজ, অর্থাৎ দুই বছরের কলেজ। 2027 ব্যাচের সারিগুলো বর্তমান সিনিয়র শিক্ষার্থীদের, যাঁদের প্রকাশ্য কমিট আছে, মৌখিক বা সই করা। ব্যাচটি গ্র্যাজুয়েট না হওয়া পর্যন্ত এই সারিগুলো ফানেলে, খেলাভিত্তিক বারে, বা তুলনা পাতার Power 4, Division I ও সব-স্তরের সারিতে গোনা হয় না। এগুলো \"বর্তমান সিনিয়র ব্যাচের কমিট\" সারিতে গোনা হয়।",
+      "of": "bd4943a0",
       "at": [
         "covenant-day:pipeline.rosterNote"
       ]
@@ -6363,8 +6444,8 @@
       ]
     },
     {
-      "t": "এখানে যতগুলো কমিট দেখানো হয়েছে, আসলে তার চেয়ে বেশি থাকতে পারে। স্কুলটি 2025 ব্যাচের জন্য সাতজন ক্রীড়াবিদের সাইনিং তালিকা প্রকাশ করেছিল। তাদের 2025–26 Athletics Recap 2026 ব্যাচের আটজন কলেজ-পর্যায়ের ক্রীড়াবিদের সবার নাম দিয়েছে। এই কার্ডের বাকি প্রতিটি সারি কলেজের নিজস্ব রোস্টারে নিশ্চিত করা। স্কুলটি 2024 ব্যাচের জন্য কোনো তালিকা প্রকাশ করেনি, তাই ওই ব্যাচের সংখ্যা এখনও কম দেখানো হতে পারে। কলেজ-পর্যায়ের ক্রীড়াবিদ কথাটি স্কুলের নিজের। এই কার্ডে কলেজ-পর্যায়ের ক্রীড়াবিদদের গোনা হয়, বৃত্তি থাকুক বা না থাকুক। Nick Arnold Duke-এ যোগ দিয়েছেন preferred walk-on হিসেবে। Chicago, Roanoke, Sewanee, Emory ও Berry-র মতো Division III প্রোগ্রাম কোনো ক্রীড়া বৃত্তি দেয় না। স্কুল জানায়, Davidson Day-র 100-র বেশি ক্রীড়াবিদ 80টি ভিন্ন কলেজে খেলতে গেছেন।",
-      "of": "e127720b",
+      "t": "এখানে যতগুলো কমিট দেখানো হয়েছে, আসলে তার চেয়ে বেশি থাকতে পারে। স্কুলটি 2025 ব্যাচের জন্য সাতজন ক্রীড়াবিদের সাইনিং তালিকা প্রকাশ করেছিল। তাদের 2025–26 Athletics Recap 2026 ব্যাচের আটজন কলেজ-পর্যায়ের ক্রীড়াবিদের সবার নাম দিয়েছে। এই কার্ডের 2024–26-এর বাকি প্রতিটি সারি কলেজের নিজস্ব রোস্টারে নিশ্চিত করা। স্কুলটি 2024 ব্যাচের জন্য কোনো তালিকা প্রকাশ করেনি, তাই ওই ব্যাচের সংখ্যা এখনও কম দেখানো হতে পারে। কলেজ-পর্যায়ের ক্রীড়াবিদ কথাটি স্কুলের নিজের। এই কার্ডে কলেজ-পর্যায়ের ক্রীড়াবিদদের গোনা হয়, বৃত্তি থাকুক বা না থাকুক। Nick Arnold Duke-এ যোগ দিয়েছেন preferred walk-on হিসেবে। Chicago, Roanoke, Sewanee, Emory ও Berry-র মতো Division III প্রোগ্রাম কোনো ক্রীড়া বৃত্তি দেয় না। স্কুল জানায়, Davidson Day-র 100-র বেশি ক্রীড়াবিদ 80টি ভিন্ন কলেজে খেলতে গেছেন।",
+      "of": "dd9df17a",
       "at": [
         "davidson-day:pipeline.funnelNote"
       ]
@@ -6384,8 +6465,8 @@
       ]
     },
     {
-      "t": "2024 ব্যাচের তালিকা কলেজের রোস্টার থেকে তৈরি, কারণ স্কুল ওই বছরের কোনো signing তালিকা প্রকাশ করেনি। 2026 ব্যাচ সম্পূর্ণ: স্কুলের 2025–26 Athletics Recap আটজনেরই নাম দিয়েছে। প্রতিটি কলেজ সেটিই, যার সঙ্গে ক্রীড়াবিদ Davidson Day থেকে চুক্তি করেছিলেন। স্তরের লেবেল ও কনফারেন্সগুলো এই সাইট যোগ করেছে, প্রতিটি কলেজের NCAA অবস্থান থেকে। Flagler 2026–27 পর্যন্ত Peach Belt Conference-এ খেলে এবং 2027–28-এ Sunshine State Conference-এ যোগ দেবে।",
-      "of": "715e765b",
+      "t": "2024 ব্যাচের তালিকা কলেজের রোস্টার থেকে তৈরি, কারণ স্কুল ওই বছরের কোনো signing তালিকা প্রকাশ করেনি। 2026 ব্যাচ সম্পূর্ণ: স্কুলের 2025–26 Athletics Recap আটজনেরই নাম দিয়েছে। প্রতিটি কলেজ সেটিই, যার সঙ্গে ক্রীড়াবিদ Davidson Day থেকে চুক্তি করেছিলেন। স্তরের লেবেল ও কনফারেন্সগুলো এই সাইট যোগ করেছে, প্রতিটি কলেজের NCAA অবস্থান থেকে। Flagler 2026–27 পর্যন্ত Peach Belt Conference-এ খেলে এবং 2027–28-এ Sunshine State Conference-এ যোগ দেবে। 2027 ব্যাচের সারিগুলো বর্তমান সিনিয়র শিক্ষার্থীদের, যাঁদের প্রকাশ্য কমিট আছে, মৌখিক বা সই করা। ব্যাচটি গ্র্যাজুয়েট না হওয়া পর্যন্ত এই সারিগুলো ফানেলে, খেলাভিত্তিক বারে, বা তুলনা পাতার Power 4, Division I ও সব-স্তরের সারিতে গোনা হয় না। এগুলো \"বর্তমান সিনিয়র ব্যাচের কমিট\" সারিতে গোনা হয়।",
+      "of": "7a54b37e",
       "at": [
         "davidson-day:pipeline.rosterNote"
       ]
@@ -6868,8 +6949,15 @@
       ]
     },
     {
-      "t": "প্রতিটি সারি স্কুলের নিজস্ব \"Next Steps\" signee তালিকা অথবা তার signing-day ও news পোস্ট থেকে নেওয়া। level লেবেল (P4 / D1 / D2 / D3 / NAIA) ও conference এই সাইট যোগ করেছে, প্রতিটি college-এর status থেকে। P4 = SEC · Big Ten · ACC · Big 12। 2026 শ্রেণির সারিগুলো স্কুল এখন পর্যন্ত যে signee-দের ঘোষণা করেছে তারা। ওই শ্রেণির জন্য স্কুলের তালিকা এখনো প্রকাশিত হয়নি।",
-      "of": "a70ff468",
+      "t": "অ্যাক্রোব্যাটিক্স ও টাম্বলিং",
+      "of": "d7bd6330",
+      "at": [
+        "carmel-christian:pipeline.roster[22].sport"
+      ]
+    },
+    {
+      "t": "প্রতিটি সারি স্কুলের নিজস্ব \"Next Steps\" signee তালিকা অথবা তার signing-day ও news পোস্ট থেকে নেওয়া। level লেবেল (P4 / D1 / D2 / D3 / NAIA) ও conference এই সাইট যোগ করেছে, প্রতিটি college-এর status থেকে। P4 = SEC · Big Ten · ACC · Big 12। 2026 শ্রেণির সারিগুলো স্কুল এখন পর্যন্ত যে signee-দের ঘোষণা করেছে তারা। ওই শ্রেণির জন্য স্কুলের তালিকা এখনো প্রকাশিত হয়নি। 2027 ব্যাচের সারিগুলো বর্তমান সিনিয়র শিক্ষার্থীদের, যাঁদের প্রকাশ্য কমিট আছে, মৌখিক বা সই করা। ব্যাচটি গ্র্যাজুয়েট না হওয়া পর্যন্ত এই সারিগুলো ফানেলে, খেলাভিত্তিক বারে, বা তুলনা পাতার Power 4, Division I ও সব-স্তরের সারিতে গোনা হয় না। এগুলো \"বর্তমান সিনিয়র ব্যাচের কমিট\" সারিতে গোনা হয়।",
+      "of": "6668b3cd",
       "at": [
         "carmel-christian:pipeline.rosterNote"
       ]
@@ -7142,8 +7230,8 @@
       ]
     },
     {
-      "t": "Hickory Grove-এর varsity রোস্টার এবং প্রতিটি কলেজের নিজস্ব রোস্টার থেকে তৈরি; স্কুল তার কলেজ signee-দের কোনো তালিকা প্রকাশ করে না।",
-      "of": "0f4ca231",
+      "t": "2024–26-এর নামগুলো Hickory Grove-এর varsity রোস্টার এবং প্রতিটি কলেজের নিজস্ব রোস্টার থেকে নেওয়া। স্কুল তার কলেজ signee-দের সম্পূর্ণ তালিকা প্রকাশ করে না।",
+      "of": "4ddc4e8f",
       "at": [
         "hickory-grove-christian:pipeline.subhead"
       ]
@@ -7170,8 +7258,8 @@
       ]
     },
     {
-      "t": "প্রতিটি সারি হলো Hickory Grove থেকে বেরিয়ে ক্রীড়াবিদ যে কলেজে গেছেন, সেই কলেজের নিজস্ব রোস্টারে যেমন তালিকাভুক্ত। P4 = SEC · Big Ten · ACC · Big 12। JUCO = জুনিয়র কলেজ, অর্থাৎ দুই বছরের কলেজ।",
-      "of": "49c0ac13",
+      "t": "2024–26-এর প্রতিটি সারি হলো Hickory Grove থেকে বেরিয়ে ক্রীড়াবিদ যে কলেজে গেছেন, সেই কলেজের নিজস্ব রোস্টারে যেমন তালিকাভুক্ত। P4 = SEC · Big Ten · ACC · Big 12। JUCO = জুনিয়র কলেজ, অর্থাৎ দুই বছরের কলেজ। 2027 ব্যাচের সারিগুলো বর্তমান সিনিয়র শিক্ষার্থীদের, যাঁদের প্রকাশ্য কমিট আছে, মৌখিক বা সই করা। ব্যাচটি গ্র্যাজুয়েট না হওয়া পর্যন্ত এই সারিগুলো ফানেলে, খেলাভিত্তিক বারে, বা তুলনা পাতার Power 4, Division I ও সব-স্তরের সারিতে গোনা হয় না। এগুলো \"বর্তমান সিনিয়র ব্যাচের কমিট\" সারিতে গোনা হয়।",
+      "of": "8ff9efcd",
       "at": [
         "hickory-grove-christian:pipeline.rosterNote"
       ]
@@ -7510,8 +7598,8 @@
       ]
     },
     {
-      "t": "Gaston Day-এর varsity রোস্টার এবং প্রতিটি কলেজের নিজস্ব রোস্টার থেকে তৈরি; স্কুল তার কলেজ signee-দের কোনো তালিকা প্রকাশ করে না।",
-      "of": "79da291b",
+      "t": "2024–26-এর নামগুলো Gaston Day-এর varsity রোস্টার এবং প্রতিটি কলেজের নিজস্ব রোস্টার থেকে নেওয়া। স্কুল তার কলেজ signee-দের সম্পূর্ণ তালিকা প্রকাশ করে না।",
+      "of": "be21b549",
       "at": [
         "gaston-day:pipeline.subhead"
       ]
@@ -7524,15 +7612,22 @@
       ]
     },
     {
-      "t": "Volleyball, Gaston Day-এর রাজ্য শিরোপাজয়ী প্রোগ্রাম, দুটি Division I কমিটই এনেছে। Braylen Todd (’26) Charlotte-এর Johnson & Wales-এ basketball খেলতে গেছেন। স্কুল কোনো signing তালিকা বা signing-day ঘোষণা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে। 50 ও 100 freestyle-এর সাঁতারু Bree Smith (’27) Stanford-এ সাঁতার কাটার জন্য কমিট করেছেন।",
-      "of": "764c3c07",
+      "t": "Volleyball, Gaston Day-এর রাজ্য শিরোপাজয়ী প্রোগ্রাম, 2024–26-এর দুটি Division I কমিটই এনেছে। Braylen Todd (’26) Charlotte-এর Johnson & Wales-এ basketball খেলতে গেছেন। স্কুল তার signing day নিয়ে পোস্ট করে, কিন্তু সম্পূর্ণ তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে। বর্তমান সিনিয়র ব্যাচের দুজন সই করেছেন। 50 ও 100 freestyle-এর সাঁতারু Bree Smith (’27) Stanford-এর সঙ্গে সই করেছেন। ভলিবল খেলোয়াড় Kendyl Taylor (’27) বিচ ভলিবলের জন্য Jacksonville-এর সঙ্গে সই করেছেন।",
+      "of": "00d62e00",
       "at": [
         "gaston-day:pipeline.realityCheck"
       ]
     },
     {
-      "t": "প্রতিটি সারি হলো Gaston Day থেকে বেরিয়ে ক্রীড়াবিদ যে কলেজে গেছেন, সেই কলেজের নিজস্ব রোস্টারে যেমন তালিকাভুক্ত। P4 = SEC · Big Ten · ACC · Big 12। 2027 ব্যাচের সারিটি একটি প্রকাশ্য কমিট, ইতিমধ্যেই ঘোষিত বলে তালিকায় রাখা হয়েছে। ক্রীড়াবিদ সই না করা পর্যন্ত এই সারিটি ফানেলে, খেলাভিত্তিক বারে, বা তুলনা পাতার Power 4, Division I ও সব-স্তরের সারিতে গোনা হয় না। এটি \"বর্তমান সিনিয়র ব্যাচের কমিট\" সারিতে গোনা হয়।",
-      "of": "80b76327",
+      "t": "বিচ ভলিবল",
+      "of": "8d9cd9b4",
+      "at": [
+        "gaston-day:pipeline.roster[4].sport"
+      ]
+    },
+    {
+      "t": "2024–26-এর প্রতিটি সারি হলো Gaston Day থেকে বেরিয়ে ক্রীড়াবিদ যে কলেজে গেছেন, সেই কলেজের নিজস্ব রোস্টারে যেমন তালিকাভুক্ত। P4 = SEC · Big Ten · ACC · Big 12। 2027 ব্যাচের সারিগুলো বর্তমান সিনিয়র শিক্ষার্থীদের, যাঁদের প্রকাশ্য কমিট আছে, মৌখিক বা সই করা। ব্যাচটি গ্র্যাজুয়েট না হওয়া পর্যন্ত এই সারিগুলো ফানেলে, খেলাভিত্তিক বারে, বা তুলনা পাতার Power 4, Division I ও সব-স্তরের সারিতে গোনা হয় না। এগুলো \"বর্তমান সিনিয়র ব্যাচের কমিট\" সারিতে গোনা হয়।",
+      "of": "ea87dac9",
       "at": [
         "gaston-day:pipeline.rosterNote"
       ]
@@ -7910,8 +8005,8 @@
       ]
     },
     {
-      "t": "SouthLake-এর varsity রোস্টার এবং প্রতিটি কলেজের নিজস্ব রোস্টার থেকে তৈরি; স্কুল তার কলেজ signee-দের কোনো তালিকা প্রকাশ করে না।",
-      "of": "139fa90b",
+      "t": "2024–26-এর নামগুলো SouthLake-এর varsity রোস্টার এবং প্রতিটি কলেজের নিজস্ব রোস্টার থেকে নেওয়া। স্কুল তার কলেজ signee-দের সম্পূর্ণ তালিকা প্রকাশ করে না।",
+      "of": "78ff8fb9",
       "at": [
         "southlake-christian:pipeline.subhead"
       ]
@@ -7924,15 +8019,15 @@
       ]
     },
     {
-      "t": "বাকি তিনজন গেছেন Division II প্রোগ্রামে। Seth Moon (’24) বেসবলের জন্য Belmont Abbey-তে, Andrija Brzovic (’24) বাস্কেটবলের জন্য Southeastern Oklahoma State-এ, আর Hunter Tedder (’26) আমেরিকান ফুটবলের জন্য Catawba-য়। Wake Forest-ও তার 2026–27 বাস্কেটবল রোস্টারে Maddox Watson (’24)-কে একজন জুনিয়র হিসেবে দেখায়। স্নাতক হওয়ার দুই মৌসুম পরে তিনি প্রথম ওই রোস্টারে আসেন, তাই তাঁকে এখানে গোনা হয়নি। স্কুল কোনো signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে।",
-      "of": "877ee5ac",
+      "t": "বাকি তিনজন গেছেন Division II প্রোগ্রামে। Seth Moon (’24) বেসবলের জন্য Belmont Abbey-তে, Andrija Brzovic (’24) বাস্কেটবলের জন্য Southeastern Oklahoma State-এ, আর Hunter Tedder (’26) আমেরিকান ফুটবলের জন্য Catawba-য়। Wake Forest-ও তার 2026–27 বাস্কেটবল রোস্টারে Maddox Watson (’24)-কে একজন জুনিয়র হিসেবে দেখায়। স্নাতক হওয়ার দুই মৌসুম পরে তিনি প্রথম ওই রোস্টারে আসেন, তাই তাঁকে এখানে গোনা হয়নি। স্কুল তার signing day নিয়ে পোস্ট করে, কিন্তু সম্পূর্ণ তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে।",
+      "of": "8f60ef3d",
       "at": [
         "southlake-christian:pipeline.realityCheck"
       ]
     },
     {
-      "t": "প্রতিটি সারি হলো SouthLake থেকে বেরিয়ে ক্রীড়াবিদ যে কলেজে গেছেন, সেই কলেজের নিজস্ব রোস্টারে যেমন তালিকাভুক্ত। P4 = SEC · Big Ten · ACC · Big 12।",
-      "of": "32e86915",
+      "t": "2024–26-এর প্রতিটি সারি হলো SouthLake থেকে বেরিয়ে ক্রীড়াবিদ যে কলেজে গেছেন, সেই কলেজের নিজস্ব রোস্টারে যেমন তালিকাভুক্ত। P4 = SEC · Big Ten · ACC · Big 12। 2027 ব্যাচের সারিগুলো বর্তমান সিনিয়র শিক্ষার্থীদের, যাঁদের প্রকাশ্য কমিট আছে, মৌখিক বা সই করা। ব্যাচটি গ্র্যাজুয়েট না হওয়া পর্যন্ত এই সারিগুলো ফানেলে, খেলাভিত্তিক বারে, বা তুলনা পাতার Power 4, Division I ও সব-স্তরের সারিতে গোনা হয় না। এগুলো \"বর্তমান সিনিয়র ব্যাচের কমিট\" সারিতে গোনা হয়। JUCO = জুনিয়র কলেজ, অর্থাৎ দুই বছরের কলেজ। NAIA = কলেজ খেলাধুলার একটি আলাদা সংস্থা।",
+      "of": "4ce7b66a",
       "at": [
         "southlake-christian:pipeline.rosterNote"
       ]

@@ -256,12 +256,12 @@
       "t": "39 impegni per la Division I nelle classi 2024–26, 16 dei quali Power 4 — e una mappa di quali sport alimentano quale livello."
     },
     {
-      "text": "Built from the school’s official \"Alumni at the Next Level\" list. This site added the division and conference labels from each college’s NCAA status.",
-      "of": "94c48bb0",
+      "text": "The 2024–26 rows come from the school’s official \"Alumni at the Next Level\" list. This site added the division and conference labels from each college’s NCAA status.",
+      "of": "be1b510d",
       "at": [
         "providence-day:pipeline.subhead"
       ],
-      "t": "Costruito a partire dall'elenco ufficiale della scuola \"Alumni at the Next Level\". Questo sito ha aggiunto le etichette di division e conference in base allo stato NCAA di ciascun college."
+      "t": "Le righe 2024–26 provengono dall’elenco ufficiale della scuola \"Alumni at the Next Level\". Questo sito ha aggiunto le etichette di division e conference in base allo stato NCAA di ciascun college."
     },
     {
       "text": "Committed to college athletics",
@@ -344,20 +344,14 @@
       "t": "Power 4"
     },
     {
-      "text": "(SEC · Big Ten · ACC · Big 12)",
-      "of": "851e32c5",
+      "text": "(SEC · Big Ten · ACC · Big 12, plus Notre Dame)",
+      "of": "b6dc9a76",
       "at": [
         "providence-day:pipeline.funnel[2].hint",
-        "charlotte-latin:pipeline.funnel[2].hint",
-        "charlotte-country-day:pipeline.funnel[2].hint",
-        "covenant-day:pipeline.funnel[2].hint",
-        "davidson-day:pipeline.funnel[2].hint",
-        "carmel-christian:pipeline.funnel[2].hint",
-        "hickory-grove-christian:pipeline.funnel[2].hint",
-        "gaston-day:pipeline.funnel[2].hint",
-        "southlake-christian:pipeline.funnel[2].hint"
+        "charlotte-christian:pipeline.funnel[2].hint",
+        "cannon:pipeline.funnel[2].hint"
       ],
-      "t": "(SEC · Big Ten · ACC · Big 12)"
+      "t": "(SEC · Big Ten · ACC · Big 12, più Notre Dame)"
     },
     {
       "text": "The full D1 count may well be higher than this one. For a single senior class, the school’s own graphic shows 31 future NCAA student-athletes across 15 sports and 24 colleges. The 2026–27 profile puts the Class of 2026 at 31 college athletes, 13 of them at Division I. An offer is also not a commitment. One top recruit can hold 7–8 Power 4 offers but makes one commitment. Of the 16 P4 commits, the ACC has 9, the Big Ten 4 and the SEC 3. The Big 12 has none in this window.",
@@ -419,12 +413,15 @@
         "providence-day:pipeline.roster[93].sport",
         "providence-day:pipeline.roster[94].sport",
         "providence-day:pipeline.roster[95].sport",
+        "providence-day:pipeline.roster[97].sport",
         "charlotte-latin:pipeline.roster[6].sport",
         "charlotte-latin:pipeline.roster[19].sport",
         "charlotte-latin:pipeline.roster[31].sport",
         "charlotte-latin:pipeline.roster[37].sport",
         "charlotte-latin:pipeline.roster[47].sport",
         "charlotte-latin:pipeline.roster[60].sport",
+        "charlotte-latin:pipeline.roster[67].sport",
+        "charlotte-latin:pipeline.roster[71].sport",
         "charlotte-latin:coaching.tenure[7].role",
         "charlotte-christian:pipeline.roster[0].sport",
         "charlotte-christian:pipeline.roster[1].sport",
@@ -444,6 +441,7 @@
         "charlotte-christian:pipeline.roster[39].sport",
         "charlotte-christian:pipeline.roster[40].sport",
         "charlotte-christian:pipeline.roster[42].sport",
+        "charlotte-christian:pipeline.roster[53].sport",
         "charlotte-catholic:pipeline.roster[3].sport",
         "charlotte-catholic:pipeline.roster[4].sport",
         "charlotte-catholic:pipeline.roster[5].sport",
@@ -455,6 +453,8 @@
         "charlotte-catholic:pipeline.roster[26].sport",
         "charlotte-catholic:pipeline.roster[39].sport",
         "charlotte-catholic:pipeline.roster[50].sport",
+        "charlotte-catholic:pipeline.roster[66].sport",
+        "charlotte-catholic:pipeline.roster[67].sport",
         "charlotte-country-day:pipeline.roster[20].sport",
         "cannon:pipeline.roster[0].sport",
         "cannon:pipeline.roster[1].sport",
@@ -503,6 +503,10 @@
         "providence-day:pipeline.roster[56].sport",
         "providence-day:pipeline.roster[72].sport",
         "providence-day:pipeline.roster[92].sport",
+        "providence-day:pipeline.roster[99].sport",
+        "providence-day:pipeline.roster[100].sport",
+        "providence-day:pipeline.roster[101].sport",
+        "providence-day:pipeline.roster[105].sport",
         "charlotte-latin:pipeline.roster[1].sport",
         "charlotte-latin:pipeline.roster[2].sport",
         "charlotte-latin:pipeline.roster[22].sport",
@@ -517,6 +521,8 @@
         "charlotte-latin:pipeline.roster[58].sport",
         "charlotte-latin:pipeline.roster[59].sport",
         "charlotte-latin:pipeline.roster[63].sport",
+        "charlotte-latin:pipeline.roster[64].sport",
+        "charlotte-latin:pipeline.roster[69].sport",
         "charlotte-christian:pipeline.roster[21].sport",
         "charlotte-country-day:pipeline.roster[0].sport",
         "charlotte-country-day:pipeline.roster[1].sport",
@@ -528,9 +534,12 @@
         "charlotte-country-day:pipeline.roster[31].sport",
         "charlotte-country-day:pipeline.roster[43].sport",
         "charlotte-country-day:pipeline.roster[45].sport",
+        "charlotte-country-day:pipeline.roster[51].sport",
         "cannon:pipeline.roster[2].sport",
         "cannon:pipeline.roster[27].sport",
+        "covenant-day:pipeline.roster[37].sport",
         "davidson-day:pipeline.roster[10].sport",
+        "carmel-christian:pipeline.roster[21].sport",
         "gaston-day:pipeline.roster[3].sport",
         "southlake-christian:coaching.tenure[10].role"
       ],
@@ -574,9 +583,12 @@
         "providence-day:pipeline.roster[78].sport",
         "providence-day:pipeline.roster[79].sport",
         "providence-day:pipeline.roster[80].sport",
+        "charlotte-latin:pipeline.roster[70].sport",
         "charlotte-country-day:pipeline.roster[36].sport",
         "charlotte-country-day:pipeline.roster[41].sport",
-        "covenant-day:pipeline.roster[0].sport"
+        "charlotte-country-day:pipeline.roster[48].sport",
+        "covenant-day:pipeline.roster[0].sport",
+        "covenant-day:pipeline.roster[36].sport"
       ],
       "t": "Field Hockey"
     },
@@ -592,6 +604,7 @@
         "charlotte-latin:pipeline.roster[5].sport",
         "charlotte-latin:pipeline.roster[15].sport",
         "charlotte-latin:pipeline.roster[23].sport",
+        "charlotte-latin:pipeline.roster[66].sport",
         "charlotte-christian:pipeline.roster[24].sport",
         "charlotte-christian:pipeline.roster[27].sport",
         "charlotte-christian:pipeline.roster[45].sport",
@@ -601,7 +614,9 @@
         "charlotte-catholic:pipeline.roster[17].sport",
         "charlotte-country-day:pipeline.roster[38].sport",
         "carmel-christian:pipeline.roster[9].sport",
-        "carmel-christian:pipeline.roster[19].sport"
+        "carmel-christian:pipeline.roster[19].sport",
+        "hickory-grove-christian:pipeline.roster[9].sport",
+        "southlake-christian:pipeline.roster[6].sport"
       ],
       "t": "Golf"
     },
@@ -616,6 +631,7 @@
         "providence-day:pipeline.roster[69].sport",
         "providence-day:pipeline.roster[70].sport",
         "charlotte-latin:pipeline.roster[11].sport",
+        "charlotte-country-day:pipeline.roster[50].sport",
         "cannon:pipeline.roster[9].sport",
         "cannon:pipeline.roster[13].sport",
         "cannon:pipeline.roster[14].sport",
@@ -625,7 +641,9 @@
         "cannon:pipeline.roster[21].sport",
         "cannon:pipeline.roster[22].sport",
         "cannon:pipeline.roster[28].sport",
-        "southlake-christian:pipeline.roster[1].sport"
+        "cannon:pipeline.roster[34].sport",
+        "southlake-christian:pipeline.roster[1].sport",
+        "southlake-christian:pipeline.roster[7].sport"
       ],
       "t": "Boys Lacrosse"
     },
@@ -639,9 +657,12 @@
         "providence-day:pipeline.roster[38].sport",
         "providence-day:pipeline.roster[44].sport",
         "providence-day:pipeline.roster[75].sport",
+        "providence-day:pipeline.roster[98].sport",
         "charlotte-latin:pipeline.roster[41].sport",
         "charlotte-latin:pipeline.roster[56].sport",
         "charlotte-latin:pipeline.roster[62].sport",
+        "charlotte-christian:pipeline.roster[52].sport",
+        "charlotte-christian:pipeline.roster[56].sport",
         "charlotte-country-day:pipeline.roster[3].sport",
         "charlotte-country-day:pipeline.roster[29].sport",
         "charlotte-country-day:pipeline.roster[30].sport",
@@ -663,6 +684,7 @@
         "hickory-grove-christian:coaching.tenure[1].role",
         "gaston-day:pipeline.roster[0].sport",
         "southlake-christian:pipeline.roster[4].sport",
+        "southlake-christian:pipeline.roster[5].sport",
         "southlake-christian:coaching.tenure[0].role"
       ],
       "t": "Boys Basketball"
@@ -683,6 +705,7 @@
         "cannon:coaching.tenure[4].role",
         "covenant-day:pipeline.roster[16].sport",
         "covenant-day:pipeline.roster[30].sport",
+        "covenant-day:pipeline.roster[38].sport",
         "davidson-day:pipeline.roster[11].sport",
         "davidson-day:pipeline.roster[12].sport",
         "carmel-christian:pipeline.roster[17].sport",
@@ -699,11 +722,15 @@
         "providence-day:pipeline.roster[17].sport",
         "providence-day:pipeline.roster[45].sport",
         "providence-day:pipeline.roster[66].sport",
+        "providence-day:pipeline.roster[102].sport",
+        "providence-day:pipeline.roster[103].sport",
         "charlotte-latin:pipeline.roster[18].sport",
         "charlotte-latin:pipeline.roster[20].sport",
         "charlotte-latin:pipeline.roster[26].sport",
         "charlotte-latin:pipeline.roster[30].sport",
         "charlotte-latin:pipeline.roster[61].sport",
+        "charlotte-latin:pipeline.roster[65].sport",
+        "charlotte-latin:pipeline.roster[68].sport",
         "charlotte-christian:pipeline.roster[6].sport",
         "charlotte-christian:pipeline.roster[7].sport",
         "charlotte-christian:pipeline.roster[12].sport",
@@ -712,6 +739,8 @@
         "charlotte-christian:pipeline.roster[37].sport",
         "charlotte-christian:pipeline.roster[38].sport",
         "charlotte-christian:pipeline.roster[48].sport",
+        "charlotte-christian:pipeline.roster[49].sport",
+        "charlotte-christian:pipeline.roster[51].sport",
         "charlotte-catholic:pipeline.roster[0].sport",
         "charlotte-catholic:pipeline.roster[1].sport",
         "charlotte-catholic:pipeline.roster[2].sport",
@@ -727,6 +756,13 @@
         "charlotte-catholic:pipeline.roster[52].sport",
         "charlotte-catholic:pipeline.roster[55].sport",
         "charlotte-catholic:pipeline.roster[56].sport",
+        "charlotte-catholic:pipeline.roster[65].sport",
+        "charlotte-catholic:pipeline.roster[68].sport",
+        "charlotte-catholic:pipeline.roster[69].sport",
+        "charlotte-catholic:pipeline.roster[70].sport",
+        "charlotte-catholic:pipeline.roster[74].sport",
+        "charlotte-catholic:pipeline.roster[75].sport",
+        "charlotte-catholic:pipeline.roster[76].sport",
         "charlotte-country-day:pipeline.roster[5].sport",
         "charlotte-country-day:pipeline.roster[9].sport",
         "charlotte-country-day:pipeline.roster[10].sport",
@@ -739,6 +775,7 @@
         "covenant-day:pipeline.roster[28].sport",
         "covenant-day:pipeline.roster[33].sport",
         "covenant-day:pipeline.roster[34].sport",
+        "covenant-day:pipeline.roster[35].sport",
         "carmel-christian:pipeline.roster[1].sport",
         "carmel-christian:pipeline.roster[6].sport",
         "carmel-christian:pipeline.roster[8].sport",
@@ -749,8 +786,10 @@
         "hickory-grove-christian:pipeline.roster[3].sport",
         "hickory-grove-christian:pipeline.roster[4].sport",
         "hickory-grove-christian:pipeline.roster[6].sport",
+        "hickory-grove-christian:pipeline.roster[8].sport",
         "southlake-christian:pipeline.roster[2].sport",
         "southlake-christian:pipeline.roster[3].sport",
+        "southlake-christian:pipeline.roster[9].sport",
         "southlake-christian:coaching.tenure[1].role"
       ],
       "t": "Baseball"
@@ -762,12 +801,16 @@
         "providence-day:pipeline.roster[25].sport",
         "providence-day:pipeline.roster[51].sport",
         "providence-day:pipeline.roster[52].sport",
+        "providence-day:pipeline.roster[104].sport",
         "charlotte-latin:pipeline.roster[28].sport",
         "charlotte-latin:pipeline.roster[29].sport",
         "charlotte-latin:pipeline.roster[51].sport",
         "charlotte-latin:pipeline.roster[52].sport",
         "charlotte-latin:pipeline.roster[57].sport",
         "charlotte-country-day:pipeline.roster[21].sport",
+        "charlotte-country-day:pipeline.roster[49].sport",
+        "cannon:pipeline.roster[30].sport",
+        "cannon:pipeline.roster[35].sport",
         "davidson-day:pipeline.roster[4].sport",
         "davidson-day:pipeline.roster[5].sport"
       ],
@@ -787,10 +830,12 @@
         "charlotte-latin:pipeline.roster[36].sport",
         "charlotte-christian:pipeline.roster[28].sport",
         "charlotte-country-day:pipeline.roster[37].sport",
+        "cannon:pipeline.roster[33].sport",
         "davidson-day:pipeline.roster[15].sport",
         "davidson-day:pipeline.roster[16].sport",
         "davidson-day:pipeline.roster[19].sport",
         "davidson-day:pipeline.roster[20].sport",
+        "carmel-christian:pipeline.roster[20].sport",
         "hickory-grove-christian:coaching.tenure[6].role",
         "southlake-christian:coaching.tenure[5].role"
       ],
@@ -801,14 +846,19 @@
       "of": "3d1c7bf4",
       "at": [
         "providence-day:pipeline.roster[28].sport",
+        "providence-day:pipeline.roster[96].sport",
         "charlotte-latin:pipeline.roster[32].sport",
         "charlotte-latin:pipeline.roster[38].sport",
         "charlotte-latin:pipeline.roster[39].sport",
         "charlotte-christian:pipeline.roster[8].sport",
         "charlotte-christian:pipeline.roster[11].sport",
         "charlotte-catholic:pipeline.roster[48].sport",
+        "charlotte-catholic:pipeline.roster[73].sport",
+        "cannon:pipeline.roster[32].sport",
         "covenant-day:pipeline.roster[25].sport",
-        "covenant-day:pipeline.roster[27].sport"
+        "covenant-day:pipeline.roster[27].sport",
+        "hickory-grove-christian:pipeline.roster[7].sport",
+        "southlake-christian:pipeline.roster[8].sport"
       ],
       "t": "Softball"
     },
@@ -831,6 +881,8 @@
         "charlotte-christian:pipeline.roster[22].sport",
         "charlotte-christian:pipeline.roster[25].sport",
         "charlotte-christian:pipeline.roster[41].sport",
+        "charlotte-christian:pipeline.roster[50].sport",
+        "cannon:pipeline.roster[31].sport",
         "covenant-day:pipeline.roster[2].sport",
         "davidson-day:pipeline.roster[6].sport",
         "davidson-day:pipeline.roster[7].sport",
@@ -845,6 +897,8 @@
         "providence-day:pipeline.roster[57].sport",
         "providence-day:pipeline.roster[58].sport",
         "providence-day:pipeline.roster[73].sport",
+        "davidson-day:pipeline.roster[21].sport",
+        "davidson-day:pipeline.roster[22].sport",
         "southlake-christian:coaching.tenure[11].role"
       ],
       "t": "Boys Tennis"
@@ -864,17 +918,18 @@
       "at": [
         "providence-day:pipeline.roster[85].sport",
         "charlotte-country-day:coaching.tenure[1].role",
+        "cannon:pipeline.roster[29].sport",
         "southlake-christian:coaching.tenure[12].role"
       ],
       "t": "Girls Tennis"
     },
     {
-      "text": "This site added the level labels (P4 / D1 / D2 / D3) and conferences from each college’s NCAA status. These labels are not on the school’s list. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or the Power 4 and Division I rows until those athletes sign.",
-      "of": "86dabb58",
+      "text": "This site added the level labels (P4 / D1 / D2 / D3) and conferences from each college’s NCAA status. These labels are not on the school’s list. P4 = SEC · Big Ten · ACC · Big 12, plus Notre Dame. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "ba417bae",
       "at": [
         "providence-day:pipeline.rosterNote"
       ],
-      "t": "Questo sito ha aggiunto le etichette di livello (P4 / D1 / D2 / D3) e le conference in base allo stato NCAA di ciascun college. Queste etichette non figurano nell'elenco della scuola. P4 = SEC · Big Ten · ACC · Big 12. Le righe della Class of 2027 sono impegni verbali pubblici, elencate perché già annunciate. Queste righe non sono conteggiate nell’imbuto, nelle barre per sport né nelle righe Power 4 e Division I finché quegli atleti non firmano."
+      "t": "Questo sito ha aggiunto le etichette di livello (P4 / D1 / D2 / D3) e le conference in base allo stato NCAA di ciascun college. Queste etichette non figurano nell'elenco della scuola. P4 = SEC · Big Ten · ACC · Big 12, più Notre Dame. Le righe della Class of 2027 sono studenti attualmente all’ultimo anno con un impegno pubblico, verbale o firmato. Queste righe non sono conteggiate nell’imbuto, nelle barre per sport né nelle righe Power 4, Division I e di tutti i livelli della pagina Confronta finché la classe non si diploma. Sono conteggiate nella riga «Studenti dell’ultimo anno impegnati»."
     },
     {
       "text": "Four pros — an NFL top-10 pick, two NBA players and a Team USA Olympian — atop an NC-record run of Gatorade Players of the Year.",
@@ -2014,12 +2069,27 @@
       "t": "63 impegni universitari nel 2024–26, 22 dei quali Division I e 8 Power 4 — un canale guidato da swimming e girls lacrosse."
     },
     {
-      "text": "Swimming alone produced eight Division I commits and four Power 4, to North Carolina, Tennessee, Northwestern and Cal. Football produced two Division I commits, Neil Salvage to South Carolina and Matthew Barber to Georgetown.",
-      "of": "241d7005",
+      "text": "In the Classes of 2024–26, swimming alone produced eight Division I commits and four Power 4, to North Carolina, Tennessee, Northwestern and Cal. Football produced two Division I commits in those classes, Neil Salvage to South Carolina and Matthew Barber to Georgetown.",
+      "of": "2c87a8b9",
       "at": [
         "charlotte-latin:pipeline.subhead"
       ],
-      "t": "Il solo swimming ha prodotto otto impegni Division I e quattro Power 4, verso North Carolina, Tennessee, Northwestern e Cal. Il football ha prodotto due impegni Division I: Neil Salvage a South Carolina e Matthew Barber a Georgetown."
+      "t": "Nelle classi 2024–26, il solo swimming ha prodotto otto impegni Division I e quattro Power 4, verso North Carolina, Tennessee, Northwestern e Cal. Il football ha prodotto due impegni Division I in quelle classi: Neil Salvage a South Carolina e Matthew Barber a Georgetown."
+    },
+    {
+      "text": "(SEC · Big Ten · ACC · Big 12)",
+      "of": "851e32c5",
+      "at": [
+        "charlotte-latin:pipeline.funnel[2].hint",
+        "charlotte-country-day:pipeline.funnel[2].hint",
+        "covenant-day:pipeline.funnel[2].hint",
+        "davidson-day:pipeline.funnel[2].hint",
+        "carmel-christian:pipeline.funnel[2].hint",
+        "hickory-grove-christian:pipeline.funnel[2].hint",
+        "gaston-day:pipeline.funnel[2].hint",
+        "southlake-christian:pipeline.funnel[2].hint"
+      ],
+      "t": "(SEC · Big Ten · ACC · Big 12)"
     },
     {
       "text": "Thirty-four of the 63 commitments, roughly 54%, are to NCAA Division III programs. They are concentrated in academically selective conferences (NESCAC, UAA, ODAC, NCAC). Latin celebrates its signees at three events each year and publishes every name. The Class of 2026’s 25 commitments are the most of any Latin class since at least 2008. The count includes three signees to college dance and cheer teams, which sit outside the NCAA divisions shown here.",
@@ -2030,12 +2100,12 @@
       "t": "Trentaquattro dei 63 impegni, circa il 54%, sono verso programmi NCAA Division III. Sono concentrati in conference accademicamente selettive (NESCAC, UAA, ODAC, NCAC). Latin celebra i suoi firmatari in tre eventi ogni anno e pubblica ogni nome. I 25 impegni della Class of 2026 sono il numero più alto di qualsiasi classe di Latin almeno dal 2008. Il conteggio include tre firmatari con squadre universitarie di danza e cheerleading, che restano fuori dalle divisioni NCAA mostrate qui."
     },
     {
-      "text": "Latin’s Division I pipeline runs through the pool and the girls’ lacrosse field. Swimming produced eight D1 commits and girls’ lacrosse four. Between them, swimming and girls’ lacrosse account for six of the eight Power 4 signees. Football produced two Division I commits, despite the program’s twelve state titles. For most Latin families, the realistic outcome is still a Division III place at an academically strong college. These colleges recur on the signing lists: Washington & Lee · Emory · Case Western · Denison · Hampden-Sydney.",
-      "of": "6b5bbe0a",
+      "text": "Latin’s Division I pipeline runs through the pool and the girls’ lacrosse field. In the Classes of 2024–26, swimming produced eight D1 commits and girls’ lacrosse four. Between them, swimming and girls’ lacrosse account for six of the eight Power 4 signees. Football produced two Division I commits in those classes, despite the program’s twelve state titles. For most Latin families, the realistic outcome is still a Division III place at an academically strong college. These colleges recur on the signing lists: Washington & Lee · Emory · Case Western · Denison · Hampden-Sydney.",
+      "of": "2c2ea1a2",
       "at": [
         "charlotte-latin:pipeline.realityCheck"
       ],
-      "t": "Il canale Division I di Latin passa per la piscina e il campo di girls lacrosse. Lo swimming ha prodotto otto impegni D1 e il girls lacrosse quattro. Insieme, swimming e girls lacrosse rappresentano sei degli otto firmatari Power 4. Il football ha prodotto due impegni Division I, nonostante i dodici titoli statali del programma. Per la maggior parte delle famiglie di Latin, l'esito realistico resta un posto in Division III in un college accademicamente forte. Questi college ricorrono negli elenchi delle firme: Washington & Lee · Emory · Case Western · Denison · Hampden-Sydney."
+      "t": "Il canale Division I di Latin passa per la piscina e il campo di girls lacrosse. Nelle classi 2024–26, lo swimming ha prodotto otto impegni D1 e il girls lacrosse quattro. Insieme, swimming e girls lacrosse rappresentano sei degli otto firmatari Power 4. Il football ha prodotto due impegni Division I in quelle classi, nonostante i dodici titoli statali del programma. Per la maggior parte delle famiglie di Latin, l'esito realistico resta un posto in Division III in un college accademicamente forte. Questi college ricorrono negli elenchi delle firme: Washington & Lee · Emory · Case Western · Denison · Hampden-Sydney."
     },
     {
       "text": "Wrestling is where Latin stands out nationally. Spear Gorelick ’26 was a 2025 National Prep All-American. He was seeded No. 6 nationally at 150 lbs before the 2026 National Prep Championships, and he reached 100 career wins before signing with Davidson. Freshman Jack Gilson also reached the national bracket at 138 lbs. In golf, Griffin Cheatwood was NCISAA medalist and Charlotte Observer Golfer of the Year. Aston Lee was CISAA Golfer of the Year. No Latin athlete currently appears in a 247Sports/On3/Rivals national top-100 for football or basketball.",
@@ -2081,7 +2151,8 @@
         "charlotte-country-day:pipeline.roster[33].sport",
         "charlotte-country-day:pipeline.roster[35].sport",
         "charlotte-country-day:pipeline.roster[39].sport",
-        "charlotte-country-day:pipeline.roster[40].sport"
+        "charlotte-country-day:pipeline.roster[40].sport",
+        "cannon:pipeline.roster[36].sport"
       ],
       "t": "Track / XC"
     },
@@ -2123,12 +2194,12 @@
       "t": "Tennis"
     },
     {
-      "text": "P4 = SEC · Big Ten · ACC · Big 12. Other marks the three Class of 2025 signees to college dance and cheer teams. Neither is an NCAA sport, so they count in the funnel total but not in the Division I or Power 4 counts. The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or the Power 4 and Division I rows until those athletes sign.",
-      "of": "2780719f",
+      "text": "P4 = SEC · Big Ten · ACC · Big 12. Other marks the three Class of 2025 signees to college dance and cheer teams. Neither is an NCAA sport, so they count in the funnel total but not in the Division I or Power 4 counts. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "ba850cbe",
       "at": [
         "charlotte-latin:pipeline.rosterNote"
       ],
-      "t": "P4 = SEC · Big Ten · ACC · Big 12. L’etichetta Altro indica i tre firmatari della Class of 2025 con squadre universitarie di danza e cheerleading. Nessuna delle due è uno sport NCAA, quindi sono conteggiati nel totale dell’imbuto ma non nei conteggi Division I o Power 4. Le righe della Class of 2027 sono impegni verbali pubblici, elencate perché già annunciate. Queste righe non sono conteggiate nell’imbuto, nelle barre per sport né nelle righe Power 4 e Division I finché quegli atleti non firmano."
+      "t": "P4 = SEC · Big Ten · ACC · Big 12. L’etichetta Altro indica i tre firmatari della Class of 2025 con squadre universitarie di danza e cheerleading. Nessuna delle due è uno sport NCAA, quindi sono conteggiati nel totale dell’imbuto ma non nei conteggi Division I o Power 4. Le righe della Class of 2027 sono studenti attualmente all’ultimo anno con un impegno pubblico, verbale o firmato. Queste righe non sono conteggiate nell’imbuto, nelle barre per sport né nelle righe Power 4, Division I e di tutti i livelli della pagina Confronta finché la classe non si diploma. Sono conteggiate nella riga «Studenti dell’ultimo anno impegnati»."
     },
     {
       "text": "An NFL starting quarterback, an NBA three-point record-holder, and an LPGA golfer — with an NC Mr. Basketball among them.",
@@ -3003,15 +3074,6 @@
       "t": "(tutte le division, 2024–26)"
     },
     {
-      "text": "(SEC · Big Ten · ACC · Big 12, plus Notre Dame)",
-      "of": "b6dc9a76",
-      "at": [
-        "charlotte-christian:pipeline.funnel[2].hint",
-        "cannon:pipeline.funnel[2].hint"
-      ],
-      "t": "(SEC · Big Ten · ACC · Big 12, più Notre Dame)"
-    },
-    {
       "text": "The classes of 2024 and 2025 come from the school’s published \"Knights in College\" roster. That list does not yet include the Class of 2026, which is confirmed on the colleges’ own rosters and in the school’s announcements. At 75%, the Division I share of commitments is unusually high.",
       "of": "975743a9",
       "at": [
@@ -3020,12 +3082,12 @@
       "t": "Le classi 2024 e 2025 provengono dalla rosa pubblicata dalla scuola \"Knights in College\". Quell’elenco non include ancora la Class of 2026, che è confermata sui roster delle università stesse e negli annunci della scuola. Al 75%, la quota di impegni Division I è insolitamente alta."
     },
     {
-      "text": "Football is the biggest source of college commits, with sixteen Division I commits. Among them are Jamal Rule to Nebraska and two service-academy signees: Henry Hulbert to Army and Vincent Rosen to Air Force. Football also has six of the eleven Power 4 signees. The other five come from five sports: baseball, wrestling, softball, lacrosse and track. Charlotte Christian sends athletes to college from many sports, not mostly from one.",
-      "of": "349372cb",
+      "text": "Football is the biggest source of college commits, with sixteen Division I commits in the Classes of 2024–26. Among them are Jamal Rule to Nebraska and two service-academy signees: Henry Hulbert to Army and Vincent Rosen to Air Force. Football also has six of the eleven Power 4 signees. The other five come from five sports: baseball, wrestling, softball, lacrosse and track. Charlotte Christian sends athletes to college from many sports, not mostly from one.",
+      "of": "c70f334f",
       "at": [
         "charlotte-christian:pipeline.realityCheck"
       ],
-      "t": "Il football è la principale fonte di impegni universitari, con sedici impegni Division I. Tra questi ci sono Jamal Rule a Nebraska e due firme per le accademie militari: Henry Hulbert ad Army e Vincent Rosen ad Air Force. Il football conta anche sei delle undici firme Power 4. Le altre cinque vengono da cinque sport: baseball, wrestling, softball, lacrosse e track. Charlotte Christian manda atleti al college da molti sport, non soprattutto da uno."
+      "t": "Il football è la principale fonte di impegni universitari, con sedici impegni Division I nelle classi 2024–26. Tra questi ci sono Jamal Rule a Nebraska e due firme per le accademie militari: Henry Hulbert ad Army e Vincent Rosen ad Air Force. Il football conta anche sei delle undici firme Power 4. Le altre cinque vengono da cinque sport: baseball, wrestling, softball, lacrosse e track. Charlotte Christian manda atleti al college da molti sport, non soprattutto da uno."
     },
     {
       "text": "Bryce Young (’24, Notre Dame) was the No. 73 national recruit in the 247Sports Composite. Jamal Rule (’26, Nebraska) was the No. 31 prospect in North Carolina. The opposite case is the most useful one. Stephen Curry left in 2006 with no major-conference scholarship offer and 31 point guards ranked ahead of him. Virginia Tech, the college his father attended, offered him only a walk-on spot.",
@@ -3042,6 +3104,10 @@
         "charlotte-christian:pipeline.roster[13].sport",
         "charlotte-christian:pipeline.roster[30].sport",
         "charlotte-christian:pipeline.roster[43].sport",
+        "charlotte-christian:pipeline.roster[54].sport",
+        "charlotte-christian:pipeline.roster[55].sport",
+        "charlotte-christian:pipeline.roster[57].sport",
+        "charlotte-christian:pipeline.roster[58].sport",
         "charlotte-catholic:pipeline.roster[15].sport",
         "charlotte-catholic:pipeline.roster[19].sport",
         "charlotte-catholic:pipeline.roster[21].sport",
@@ -3054,6 +3120,10 @@
         "charlotte-catholic:pipeline.roster[43].sport",
         "charlotte-catholic:pipeline.roster[45].sport",
         "charlotte-catholic:pipeline.roster[54].sport",
+        "charlotte-catholic:pipeline.roster[58].sport",
+        "charlotte-catholic:pipeline.roster[61].sport",
+        "charlotte-catholic:pipeline.roster[71].sport",
+        "charlotte-catholic:pipeline.roster[83].sport",
         "covenant-day:pipeline.roster[12].sport"
       ],
       "t": "Lacrosse"
@@ -3067,12 +3137,12 @@
       "t": "Soccer & Track"
     },
     {
-      "text": "The school’s published commitment list runs through the Class of 2025. The Class of 2026 rows are confirmed on the colleges’ own rosters and in the school’s announcements. This site added the level labels and conferences from each college’s NCAA status. The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or the Power 4 and Division I rows until those athletes sign.",
-      "of": "52bd9e8f",
+      "text": "The school’s published commitment list runs through the Class of 2025. The Class of 2026 rows are confirmed on the colleges’ own rosters and in the school’s announcements. This site added the level labels and conferences from each college’s NCAA status. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "a112724e",
       "at": [
         "charlotte-christian:pipeline.rosterNote"
       ],
-      "t": "L’elenco degli impegni pubblicato dalla scuola arriva fino alla Class of 2025. Le righe della Class of 2026 sono confermate sui roster delle università stesse e negli annunci della scuola. Questo sito ha aggiunto le etichette di livello e le conference in base allo stato NCAA di ciascun college. Le righe della Class of 2027 sono impegni verbali pubblici, elencate perché già annunciate. Queste righe non sono conteggiate nell’imbuto, nelle barre per sport né nelle righe Power 4 e Division I finché quegli atleti non firmano."
+      "t": "L’elenco degli impegni pubblicato dalla scuola arriva fino alla Class of 2025. Le righe della Class of 2026 sono confermate sui roster delle università stesse e negli annunci della scuola. Questo sito ha aggiunto le etichette di livello e le conference in base allo stato NCAA di ciascun college. Le righe della Class of 2027 sono studenti attualmente all’ultimo anno con un impegno pubblico, verbale o firmato. Queste righe non sono conteggiate nell’imbuto, nelle barre per sport né nelle righe Power 4, Division I e di tutti i livelli della pagina Confronta finché la classe non si diploma. Sono conteggiate nella riga «Studenti dell’ultimo anno impegnati»."
     },
     {
       "text": "Stephen Curry — four-time NBA champion, two-time MVP and the league’s all-time three-point leader — leads a ledger of 35 professional alumni.",
@@ -3887,12 +3957,12 @@
       "t": "54 atleti universitari di cui abbiamo notizia in tre classi di diplomati — 39 dei quali in Division I e 15 Power Four."
     },
     {
-      "text": "Every athlete below is named in a signing-day article, a newspaper signing list or the college’s own roster.",
-      "of": "9fad76a6",
+      "text": "Every athlete below from the Classes of 2024–2026 is named in a signing-day article, a newspaper signing list or the college’s own roster.",
+      "of": "8b8b95df",
       "at": [
         "charlotte-catholic:pipeline.subhead"
       ],
-      "t": "Ogni atleta elencato di seguito è citato per nome in un articolo sul signing day, in un elenco di firme pubblicato da un giornale o nella rosa del college stesso."
+      "t": "Ogni atleta delle classi 2024–2026 elencato di seguito è citato per nome in un articolo sul signing day, in un elenco di firme pubblicato da un giornale o nella rosa del college stesso."
     },
     {
       "text": "Student body",
@@ -3975,20 +4045,20 @@
       "t": "ACC · Big Ten · Big 12 · SEC, più Notre Dame"
     },
     {
-      "text": "The 1000+ figure is the school’s own all-time count. It is not limited to these three classes, so it counts a different span of years from the rows beneath it. CCHS holds separate fall, winter and spring signing days and publishes no combined list. So athletes appear here once a signing article, a newspaper signing list or the college’s own roster names them. The real count may be higher.",
-      "of": "c3cd58f9",
+      "text": "The 1000+ figure is the school’s own all-time count. It is not limited to these three classes, so it counts a different span of years from the rows beneath it. CCHS holds separate fall, winter and spring signing days and publishes no combined list. So graduates appear here once a signing article, a newspaper signing list or the college’s own roster names them. The real count may be higher.",
+      "of": "90df6ba1",
       "at": [
         "charlotte-catholic:pipeline.funnelNote"
       ],
-      "t": "La cifra 1000+ è il conteggio storico complessivo della scuola stessa. Non è limitata a queste tre classi, quindi copre un arco di anni diverso da quello delle righe sottostanti. CCHS organizza signing day separati in autunno, in inverno e in primavera e non pubblica un elenco unico. Quindi gli atleti compaiono qui non appena un articolo sulle firme, un elenco di firme di un giornale o la rosa del college stesso li nomina. Il conteggio reale potrebbe essere più alto."
+      "t": "La cifra 1000+ è il conteggio storico complessivo della scuola stessa. Non è limitata a queste tre classi, quindi copre un arco di anni diverso da quello delle righe sottostanti. CCHS organizza signing day separati in autunno, in inverno e in primavera e non pubblica un elenco unico. Quindi i diplomati compaiono qui non appena un articolo sulle firme, un elenco di firme di un giornale o la rosa del college stesso li nomina. Il conteggio reale potrebbe essere più alto."
     },
     {
-      "text": "Baseball is now the school’s deepest pipeline, with 13 of the 54 athletes listed here. They include Power Four signees at Duke, North Carolina, Virginia Tech, Arizona and NC State across three classes. Football and lacrosse follow with 11 each, and both lacrosse programs won state titles in 2026.",
-      "of": "4bd6d212",
+      "text": "Baseball is now the school’s deepest pipeline, with 13 of the 54 athletes from the Classes of 2024–2026. They include Power Four signees at Duke, North Carolina, Virginia Tech, Arizona and NC State across three classes. Football and lacrosse follow with 11 each, and both lacrosse programs won state titles in 2026.",
+      "of": "8b1b5d28",
       "at": [
         "charlotte-catholic:pipeline.realityCheck"
       ],
-      "t": "Il baseball è ora il canale più ricco della scuola, con 13 dei 54 atleti elencati qui. Tra questi ci sono firme Power Four a Duke, North Carolina, Virginia Tech, Arizona e NC State in tre classi. Seguono il football e il lacrosse con 11 ciascuno, ed entrambi i programmi di lacrosse hanno vinto titoli statali nel 2026."
+      "t": "Il baseball è ora il canale più ricco della scuola, con 13 dei 54 atleti delle classi 2024–2026. Tra questi ci sono firme Power Four a Duke, North Carolina, Virginia Tech, Arizona e NC State in tre classi. Seguono il football e il lacrosse con 11 ciascuno, ed entrambi i programmi di lacrosse hanno vinto titoli statali nel 2026."
     },
     {
       "text": "Four football signees carry 247Sports Composite ranks. Among them, Jack Larsen (Notre Dame) was No. 15 in North Carolina in the Class of 2024. No CCHS athlete in these classes was a national top-100 recruit.",
@@ -4005,7 +4075,15 @@
         "charlotte-catholic:pipeline.roster[8].sport",
         "charlotte-catholic:pipeline.roster[11].sport",
         "charlotte-catholic:pipeline.roster[13].sport",
-        "charlotte-catholic:pipeline.roster[58].sport",
+        "charlotte-catholic:pipeline.roster[62].sport",
+        "charlotte-catholic:pipeline.roster[63].sport",
+        "charlotte-catholic:pipeline.roster[64].sport",
+        "charlotte-catholic:pipeline.roster[72].sport",
+        "charlotte-catholic:pipeline.roster[77].sport",
+        "charlotte-catholic:pipeline.roster[78].sport",
+        "charlotte-catholic:pipeline.roster[79].sport",
+        "charlotte-catholic:pipeline.roster[80].sport",
+        "charlotte-catholic:pipeline.roster[81].sport",
         "covenant-day:pipeline.roster[5].sport",
         "covenant-day:pipeline.roster[6].sport",
         "covenant-day:pipeline.roster[10].sport",
@@ -4059,7 +4137,9 @@
         "charlotte-catholic:pipeline.roster[35].sport",
         "charlotte-catholic:pipeline.roster[41].sport",
         "charlotte-catholic:pipeline.roster[49].sport",
-        "charlotte-catholic:pipeline.roster[57].sport"
+        "charlotte-catholic:pipeline.roster[57].sport",
+        "charlotte-catholic:pipeline.roster[59].sport",
+        "charlotte-catholic:pipeline.roster[60].sport"
       ],
       "t": "Nuoto e tuffi"
     },
@@ -4067,17 +4147,18 @@
       "text": "Field hockey",
       "of": "87281338",
       "at": [
-        "charlotte-catholic:pipeline.roster[53].sport"
+        "charlotte-catholic:pipeline.roster[53].sport",
+        "charlotte-catholic:pipeline.roster[82].sport"
       ],
       "t": "Hockey su prato"
     },
     {
-      "text": "Cannon Ridinger graduated from CCHS after earlier attending Charlotte Country Day and Hotchkiss. He is counted once, under CCHS, the school he graduated from. Evan MacIntyre is counted as P4. Three athletes were named on signing lists or by recruiting sites: Mary Catherine Farley (Wofford), Audrey Pardue (Georgetown) and Conor Clendenin (Ithaca). They have not appeared on those colleges’ rosters and are excluded from every count. The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or the Power 4 and Division I rows until those athletes sign.",
-      "of": "b8eb8e8e",
+      "text": "Cannon Ridinger graduated from CCHS after earlier attending Charlotte Country Day and Hotchkiss. He is counted once, under CCHS, the school he graduated from. Evan MacIntyre is counted as P4. Three athletes were named on signing lists or by recruiting sites: Mary Catherine Farley (Wofford), Audrey Pardue (Georgetown) and Conor Clendenin (Ithaca). They have not appeared on those colleges’ rosters and are excluded from every count. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "9c59300b",
       "at": [
         "charlotte-catholic:pipeline.rosterNote"
       ],
-      "t": "Cannon Ridinger si è diplomato al CCHS dopo aver frequentato in precedenza Charlotte Country Day e Hotchkiss. È conteggiato una sola volta, sotto CCHS, la scuola in cui si è diplomato. Evan MacIntyre è conteggiato come P4. Tre atleti sono stati citati in elenchi di firme o da siti di reclutamento: Mary Catherine Farley (Wofford), Audrey Pardue (Georgetown) e Conor Clendenin (Ithaca). Non sono comparsi nelle rose di quei college e sono esclusi da ogni conteggio. Le righe della Class of 2027 sono impegni verbali pubblici, elencate perché già annunciate. Queste righe non sono conteggiate nell’imbuto, nelle barre per sport né nelle righe Power 4 e Division I finché quegli atleti non firmano."
+      "t": "Cannon Ridinger si è diplomato al CCHS dopo aver frequentato in precedenza Charlotte Country Day e Hotchkiss. È conteggiato una sola volta, sotto CCHS, la scuola in cui si è diplomato. Evan MacIntyre è conteggiato come P4. Tre atleti sono stati citati in elenchi di firme o da siti di reclutamento: Mary Catherine Farley (Wofford), Audrey Pardue (Georgetown) e Conor Clendenin (Ithaca). Non sono comparsi nelle rose di quei college e sono esclusi da ogni conteggio. Le righe della Class of 2027 sono studenti attualmente all’ultimo anno con un impegno pubblico, verbale o firmato. Queste righe non sono conteggiate nell’imbuto, nelle barre per sport né nelle righe Power 4, Division I e di tutti i livelli della pagina Confronta finché la classe non si diploma. Sono conteggiate nella riga «Studenti dell’ultimo anno impegnati»."
     },
     {
       "text": "Six alumni in professional sport, and a national lacrosse ranking that moved 158 places from 2024–25 to 2025–26.",
@@ -4884,12 +4965,12 @@
       "t": "La scuola riporta circa 15 diplomandi che si impegnano ogni anno negli ultimi cinque anni — 13 nella Class of 2026 e 60 nelle ultime quattro classi, secondo il profilo 2026–27."
     },
     {
-      "text": "Swimming supplies five of the nine Power 4 commits, including all three from the class of 2026 (to Stanford, Florida and Purdue). Track and cross country supply the most Division I commits: nine. Five commitments went to Ivy League programs, consistent with Country Day’s academic profile. The school’s count of 48 includes one signee in college cheer, which sits outside the NCAA divisions shown here.",
-      "of": "2297dee8",
+      "text": "Swimming supplies five of the nine Power 4 commits, including all three from the class of 2026 (to Stanford, Florida and Purdue). Track and cross country supply the most Division I commits: nine. Five of the 2024–26 commitments went to Ivy League programs, consistent with Country Day’s academic profile. The school’s count of 48 includes one signee in college cheer, which sits outside the NCAA divisions shown here.",
+      "of": "83578a4d",
       "at": [
         "charlotte-country-day:pipeline.funnelNote"
       ],
-      "t": "Lo swimming fornisce cinque dei nove impegni Power 4, inclusi tutti e tre quelli della classe 2026 (a Stanford, Florida e Purdue). Atletica e cross country forniscono il maggior numero di impegni Division I: nove. Cinque impegni sono andati a programmi della Ivy League, in coerenza con il profilo accademico di Country Day. Il conteggio di 48 della scuola include una firma nel cheerleading universitario, che resta al di fuori delle divisioni NCAA mostrate qui."
+      "t": "Lo swimming fornisce cinque dei nove impegni Power 4, inclusi tutti e tre quelli della classe 2026 (a Stanford, Florida e Purdue). Atletica e cross country forniscono il maggior numero di impegni Division I: nove. Cinque degli impegni 2024–26 sono andati a programmi della Ivy League, in coerenza con il profilo accademico di Country Day. Il conteggio di 48 della scuola include una firma nel cheerleading universitario, che resta al di fuori delle divisioni NCAA mostrate qui."
     },
     {
       "text": "Swimming is clearly the biggest source of Power 4 commits: five of nine P4 commits, and every 2026 P4 signee. Football and basketball, the sports that dominate national recruiting coverage, produced one D1 commit each across three classes. For most Country Day families, the pipeline runs through Olympic sports like swimming and track, and racquet sports like tennis. It leads into academically selective programs. For most families, the pipeline does not run through football and basketball.",
@@ -4925,12 +5006,12 @@
       "t": "Squash"
     },
     {
-      "text": "This site added the level labels and conferences. These labels are not on the school’s published roster. P4 = SEC · Big Ten · ACC · Big 12. Other marks a college cheer signee. Cheer is not an NCAA sport, so she counts in the funnel total but not in the Division I or Power 4 counts.",
-      "of": "f5c2d1a8",
+      "text": "This site added the level labels and conferences. These labels are not on the school’s published roster. P4 = SEC · Big Ten · ACC · Big 12. Other marks a college cheer signee. Cheer is not an NCAA sport, so she counts in the funnel total but not in the Division I or Power 4 counts. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "4ad27b0d",
       "at": [
         "charlotte-country-day:pipeline.rosterNote"
       ],
-      "t": "Questo sito ha aggiunto le etichette di livello e le conference. Queste etichette non figurano nella rosa pubblicata dalla scuola. P4 = SEC · Big Ten · ACC · Big 12. L’etichetta Altro indica una firmataria di cheerleading universitario. Il cheerleading non è uno sport NCAA, quindi lei è conteggiata nel totale dell’imbuto ma non nei conteggi Division I o Power 4."
+      "t": "Questo sito ha aggiunto le etichette di livello e le conference. Queste etichette non figurano nella rosa pubblicata dalla scuola. P4 = SEC · Big Ten · ACC · Big 12. L’etichetta Altro indica una firmataria di cheerleading universitario. Il cheerleading non è uno sport NCAA, quindi lei è conteggiata nel totale dell’imbuto ma non nei conteggi Division I o Power 4. Le righe della Class of 2027 sono studenti attualmente all’ultimo anno con un impegno pubblico, verbale o firmato. Queste righe non sono conteggiate nell’imbuto, nelle barre per sport né nelle righe Power 4, Division I e di tutti i livelli della pagina Confronta finché la classe non si diploma. Sono conteggiate nella riga «Studenti dell’ultimo anno impegnati»."
     },
     {
       "text": "A two-time Super Bowl champion, an ATP world No. 29, an NFL running back and a USL Goalkeeper of the Year.",
@@ -5684,20 +5765,20 @@
       "t": "Ventitré impegni universitari noti nel 2024–26, dodici dei quali Division I e quattro Power 4. Potrebbero essercene altri, perché Cannon non pubblica un unico elenco completo delle firme."
     },
     {
-      "text": "Lacrosse leads the way. The three-time state champion Class of 2024 sent seven players on to college programs. Five of them went to Division I programs, including North Carolina, Brown and St. John’s. Basketball follows with a Miami signee and East Carolina, Elon and East Tennessee State commits. Six current seniors already hold public Division I commitments: Princeton, Coastal Carolina, Ohio, Furman, Villanova and Brown.",
-      "of": "aaa4b9c1",
+      "text": "Lacrosse leads the way. The three-time state champion Class of 2024 sent seven players on to college programs. Five of them went to Division I programs, including North Carolina, Brown and St. John’s. Basketball follows with a Miami signee and East Carolina, Elon and East Tennessee State commits. Fourteen current seniors also hold public commitments. Ten of them are to Division I programs: Princeton, Coastal Carolina, Ohio, Georgetown, Villanova, Brown, Fairfield, George Washington, Appalachian State and Florida Atlantic.",
+      "of": "72010517",
       "at": [
         "cannon:pipeline.subhead"
       ],
-      "t": "Il lacrosse fa strada. La Class of 2024, tre volte campione statale, ha mandato sette giocatori a programmi universitari. Cinque di loro sono andati a programmi di Division I, tra cui North Carolina, Brown e St. John’s. Segue il basketball, con una firma per Miami e impegni con East Carolina, Elon ed East Tennessee State. Sei studenti dell’ultimo anno hanno già impegni pubblici in Division I: Princeton, Coastal Carolina, Ohio, Furman, Villanova e Brown."
+      "t": "Il lacrosse fa strada. La Class of 2024, tre volte campione statale, ha mandato sette giocatori a programmi universitari. Cinque di loro sono andati a programmi di Division I, tra cui North Carolina, Brown e St. John’s. Segue il basketball, con una firma per Miami e impegni con East Carolina, Elon ed East Tennessee State. Anche quattordici studenti attualmente all’ultimo anno hanno impegni pubblici. Dieci di questi sono con programmi Division I: Princeton, Coastal Carolina, Ohio, Georgetown, Villanova, Brown, Fairfield, George Washington, Appalachian State e Florida Atlantic."
     },
     {
-      "text": "The true numbers may be higher than the ones on this card. Cannon does not publish a list of alumni playing in college. So these names come from college rosters and recruiting services rather than from the school. This card counts collegiate athletes, with or without a scholarship. Division III programs award no athletic scholarships.",
-      "of": "f3ddd31b",
+      "text": "The true numbers may be higher than the ones on this card. Cannon does not publish a list of alumni playing in college. So the 2024–26 names come from college rosters and recruiting services rather than from the school. This card counts collegiate athletes, with or without a scholarship. Division III programs award no athletic scholarships.",
+      "of": "e28ec76e",
       "at": [
         "cannon:pipeline.funnelNote"
       ],
-      "t": "I numeri reali potrebbero essere più alti di quelli di questa scheda. Cannon non pubblica un elenco degli ex allievi che giocano al college. Quindi questi nomi provengono dai roster universitari e dai servizi di recruiting anziché dalla scuola. Questa scheda conta gli atleti universitari, con o senza borsa di studio. I programmi di Division III non assegnano borse di studio sportive."
+      "t": "I numeri reali potrebbero essere più alti di quelli di questa scheda. Cannon non pubblica un elenco degli ex allievi che giocano al college. Quindi i nomi 2024–26 provengono dai roster universitari e dai servizi di recruiting anziché dalla scuola. Questa scheda conta gli atleti universitari, con o senza borsa di studio. I programmi di Division III non assegnano borse di studio sportive."
     },
     {
       "text": "Lacrosse, not basketball, is Cannon’s deepest pipeline. Eight of the twenty-three commitments and five of the twelve Division I places come from one sport. Most of them come from a single class that won three straight titles. The four Power 4 commits are a swimmer to Notre Dame, an offensive lineman and a lacrosse attackman to North Carolina, and one basketball player to Miami. The flagship boys’ basketball program’s other placements in this window are East Carolina, two Division III colleges and a junior college. Winning titles and sending players on to college teams are two different things.",
@@ -5716,12 +5797,12 @@
       "t": "Il segnale di recruiting più forte di Cannon è nel girls basketball. JaKaila Gaskin (’28, centro da 6'3\") è classificata n. 30 a livello nazionale da Prep Girls Hoops e n. 3 in NC per la sua classe. Gaskin è una recluta four-star con un profilo USA Basketball e offerte da Ohio State, Tennessee, Alabama, Auburn, Florida e Louisville. Brooke Busby (’27), attualmente all'ultimo anno, si è impegnata con Princeton. In precedenza, Jaden Bradley è stato una recluta five-star, n. 18 a livello nazionale, e Reigan Richardson ’21 è stata una McDonald’s All-American."
     },
     {
-      "text": "The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until these athletes sign. They are counted in Current seniors committed. JUCO = junior college, a two-year college.",
-      "of": "00f33c8c",
+      "text": "The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed. JUCO = junior college, a two-year college.",
+      "of": "5e3973f4",
       "at": [
         "cannon:pipeline.rosterNote"
       ],
-      "t": "Le righe della Class of 2027 sono impegni verbali pubblici, elencate perché già annunciate. Queste righe non sono conteggiate nell’imbuto, nelle barre per sport né nelle righe Power 4, Division I e di tutti i livelli della pagina Confronta finché questi atleti non firmano. Sono conteggiate in Current seniors committed. JUCO = junior college, un college biennale."
+      "t": "Le righe della Class of 2027 sono studenti attualmente all’ultimo anno con un impegno pubblico, verbale o firmato. Queste righe non sono conteggiate nell’imbuto, nelle barre per sport né nelle righe Power 4, Division I e di tutti i livelli della pagina Confronta finché la classe non si diploma. Sono conteggiate nella riga «Studenti dell’ultimo anno impegnati». JUCO = junior college, un college biennale."
     },
     {
       "text": "A Daytona 500 winner, a PGA Tour golfer, an NBA three-point champion and a trophy-winning pro footballer — an unusually wide set of professional paths.",
@@ -6472,12 +6553,12 @@
       "t": "Questi conteggi provengono dagli articoli sulle firme pubblicati dalla scuola stessa, che nominano ogni firmatario delle classi 2024–26. Provengono anche dagli elenchi Lions Beyond CDS degli ex alunni che giocano al college, pubblicati sulla pagina di ogni squadra. Elijah Green ’24 è indicato in base al roster di William Peace. Il conteggio reale potrebbe essere più alto. La scuola dice di aver avuto 175+ atleti universitari dal 2006."
     },
     {
-      "text": "The pipeline reaches many sports, but rarely the top levels. Commitments span ten sports. But outside field hockey, the highest level is Division I mid-major (Division I programs outside the biggest conferences). Those placements: Louisiana Tech · East Carolina · UNC Charlotte in softball and football · Appalachian State in basketball and baseball · Queens · Gardner-Webb · Wofford. That also explains the absence of NIL activity and top-100 recruiting rankings, which track Power 4 football and basketball pipelines.",
-      "of": "3a6dc695",
+      "text": "The pipeline reaches many sports, but rarely the top levels. The 2024–26 commitments span ten sports. But outside field hockey, the highest level is Division I mid-major (Division I programs outside the biggest conferences). Those placements: Louisiana Tech · East Carolina · UNC Charlotte in softball and football · Appalachian State in basketball and baseball · Queens · Gardner-Webb · Wofford. That also explains the absence of NIL activity and top-100 recruiting rankings, which track Power 4 football and basketball pipelines.",
+      "of": "de6dcae7",
       "at": [
         "covenant-day:pipeline.realityCheck"
       ],
-      "t": "Il canale raggiunge molti sport, ma raramente i livelli più alti. Gli impegni coprono dieci sport. Ma al di fuori del field hockey, il livello più alto è la Division I mid-major (programmi di Division I al di fuori delle conference più grandi). Questi piazzamenti: Louisiana Tech · East Carolina · UNC Charlotte nel softball e nel football · Appalachian State nel basketball e nel baseball · Queens · Gardner-Webb · Wofford. Questo spiega anche l'assenza di attività NIL e di ranking di reclutamento top-100, che seguono i canali Power 4 di football e basketball."
+      "t": "Il canale raggiunge molti sport, ma raramente i livelli più alti. Gli impegni 2024–26 coprono dieci sport. Ma al di fuori del field hockey, il livello più alto è la Division I mid-major (programmi di Division I al di fuori delle conference più grandi). Questi piazzamenti: Louisiana Tech · East Carolina · UNC Charlotte nel softball e nel football · Appalachian State nel basketball e nel baseball · Queens · Gardner-Webb · Wofford. Questo spiega anche l'assenza di attività NIL e di ranking di reclutamento top-100, che seguono i canali Power 4 di football e basketball."
     },
     {
       "text": "No recruit listed here has a published national top-100 ranking. The two best-covered recruits are Emily Eaton ’24 and Michael Marcus Jr ’24. Eaton was 2023 NCISAA Player of the Year and NC Player of the Year per Max Field Hockey, and signed with a top-10-ranked Louisville program. Marcus, a 6′9″ forward, chose Appalachian State after NC state-level coverage.",
@@ -6498,12 +6579,12 @@
       "t": "XC / Track"
     },
     {
-      "text": "Compiled from the school’s own Lions News signing articles (September 2024 through April 2026) and its Lions Beyond CDS alumni lists. Each row shows the college the athlete went to out of Covenant Day. This site confirmed the levels and conferences for each college. JUCO = junior college, a two-year college.",
-      "of": "4e397ac2",
+      "text": "The 2024–26 rows come from the school’s own Lions News signing articles (September 2024 through April 2026) and its Lions Beyond CDS alumni lists. Each of those rows shows the college the athlete went to out of Covenant Day. This site confirmed the levels and conferences for each college. JUCO = junior college, a two-year college. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "bd4943a0",
       "at": [
         "covenant-day:pipeline.rosterNote"
       ],
-      "t": "Compilato dagli articoli sulle firme pubblicati dalla scuola stessa su Lions News (da settembre 2024 ad aprile 2026) e dai suoi elenchi di ex alunni Lions Beyond CDS. Ogni riga indica il college in cui l'atleta è andato dopo Covenant Day. Questo sito ha confermato livelli e conference di ciascun college. JUCO = junior college, un college biennale."
+      "t": "Le righe 2024–26 provengono dagli articoli sulle firme pubblicati dalla scuola stessa su Lions News (da settembre 2024 ad aprile 2026) e dai suoi elenchi di ex alunni Lions Beyond CDS. Ognuna di queste righe indica il college in cui l’atleta è andato dopo Covenant Day. Questo sito ha confermato livelli e conference di ciascun college. JUCO = junior college, un college biennale. Le righe della Class of 2027 sono studenti attualmente all’ultimo anno con un impegno pubblico, verbale o firmato. Queste righe non sono conteggiate nell’imbuto, nelle barre per sport né nelle righe Power 4, Division I e di tutti i livelli della pagina Confronta finché la classe non si diploma. Sono conteggiate nella riga «Studenti dell’ultimo anno impegnati»."
     },
     {
       "text": "The program’s benchmark alumna started every game as an ACC freshman; its benchmark season put boys soccer first in the nation.",
@@ -7180,12 +7261,12 @@
       "t": "Il basketball è in testa con sette impegni. Cinque hanno firmato con North Carolina, Clemson, Dayton, Furman e Wofford, e uno con Charleston (WV), in Division II. Il settimo è un preferred walk-on (con un posto promesso in rosa, senza aiuti sportivi) a Duke. Il soccer ne conta sei, da NC State e Villanova a tre programmi di Division III. La classe 2026 ha inoltre mandato due giocatrici di lacrosse in Division II e due atleti di atletica in Division III."
     },
     {
-      "text": "There may be more commitments than the ones shown here. The school published a seven-athlete signing list for the Class of 2025. Its 2025–26 Athletics Recap names all eight collegiate athletes in the Class of 2026. Every other row on this card is confirmed on the college’s own roster. The school published no list for the Class of 2024, so that class may still be understated. Collegiate athlete is the school’s term. This card counts collegiate athletes, with or without a scholarship. Nick Arnold joined Duke as a preferred walk-on. Division III programs such as Chicago, Roanoke, Sewanee, Emory and Berry award no athletic scholarships. The school says more than 100 Davidson Day athletes have gone on to compete at 80 different colleges.",
-      "of": "e127720b",
+      "text": "There may be more commitments than the ones shown here. The school published a seven-athlete signing list for the Class of 2025. Its 2025–26 Athletics Recap names all eight collegiate athletes in the Class of 2026. Every other 2024–26 row on this card is confirmed on the college’s own roster. The school published no list for the Class of 2024, so that class may still be understated. Collegiate athlete is the school’s term. This card counts collegiate athletes, with or without a scholarship. Nick Arnold joined Duke as a preferred walk-on. Division III programs such as Chicago, Roanoke, Sewanee, Emory and Berry award no athletic scholarships. The school says more than 100 Davidson Day athletes have gone on to compete at 80 different colleges.",
+      "of": "dd9df17a",
       "at": [
         "davidson-day:pipeline.funnelNote"
       ],
-      "t": "Potrebbero esserci più impegni di quelli mostrati qui. La scuola ha pubblicato un elenco di firme di sette atleti per la classe 2025. Il suo Athletics Recap 2025–26 nomina tutti gli otto atleti universitari della classe 2026. Ogni altra riga di questa scheda è confermata sul roster del college stesso. La scuola non ha pubblicato alcun elenco per la classe 2024, che quindi potrebbe essere ancora sottorappresentata. Atleta universitario è il termine della scuola. Questa scheda conta gli atleti universitari, con o senza borsa di studio. Nick Arnold è entrato a Duke come preferred walk-on. I programmi di Division III come Chicago, Roanoke, Sewanee, Emory e Berry non assegnano borse di studio sportive. La scuola dice che più di 100 atleti di Davidson Day hanno poi gareggiato in 80 diversi college."
+      "t": "Potrebbero esserci più impegni di quelli mostrati qui. La scuola ha pubblicato un elenco di firme di sette atleti per la classe 2025. Il suo Athletics Recap 2025–26 nomina tutti gli otto atleti universitari della classe 2026. Ogni altra riga 2024–26 di questa scheda è confermata sul roster del college stesso. La scuola non ha pubblicato alcun elenco per la classe 2024, che quindi potrebbe essere ancora sottorappresentata. Atleta universitario è il termine della scuola. Questa scheda conta gli atleti universitari, con o senza borsa di studio. Nick Arnold è entrato a Duke come preferred walk-on. I programmi di Division III come Chicago, Roanoke, Sewanee, Emory e Berry non assegnano borse di studio sportive. La scuola dice che più di 100 atleti di Davidson Day hanno poi gareggiato in 80 diversi college."
     },
     {
       "text": "The unusual thing about this pipeline is still the ratio: thirteen of the twenty-one known commitments are Division I. Basketball remains the biggest source, with seven college commitments in three classes. Soccer is close behind with six, including a Big East defender at Villanova and an ACC signee at NC State. The Class of 2026 added two lacrosse players bound for Division II and two track athletes bound for Division III. So athletes outside basketball now have examples of their own.",
@@ -7204,12 +7285,12 @@
       "t": "Tre reclute di basketball four-star in classi consecutive: Cody Peck '26 e Isaiah Denis '25 secondo 247Sports, e Will Stevens '26 secondo On3. Peck è classificato n. 82 a livello nazionale nella classifica propria di 247Sports (n. 120 nella sua Composite) e n. 99 da ESPN. Si è trasferito dall'IMG Academy per il suo anno da senior e ha scelto Dayton su Creighton, Tennessee e Miami. Denis è stato n. 56 nella classifica On3 Industry, e n. 1 del North Carolina nella classifica propria di 247Sports, prima di firmare con UNC. Stevens, un centro alto 6-foot-10, è stato n. 1 in NC secondo On3 e si è impegnato con Clemson su Vanderbilt e South Carolina."
     },
     {
-      "text": "The Class of 2024 is listed from college rosters, because the school published no signing list for that year. The Class of 2026 is complete: the school’s 2025–26 Athletics Recap names all eight. Each college is the one the athlete signed with out of Davidson Day. This site added the level labels and conferences from each college’s NCAA status. Flagler competes in the Peach Belt Conference through 2026–27 and joins the Sunshine State Conference in 2027–28.",
-      "of": "715e765b",
+      "text": "The Class of 2024 is listed from college rosters, because the school published no signing list for that year. The Class of 2026 is complete: the school’s 2025–26 Athletics Recap names all eight. Each college is the one the athlete signed with out of Davidson Day. This site added the level labels and conferences from each college’s NCAA status. Flagler competes in the Peach Belt Conference through 2026–27 and joins the Sunshine State Conference in 2027–28. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "7a54b37e",
       "at": [
         "davidson-day:pipeline.rosterNote"
       ],
-      "t": "La classe 2024 è ricostruita dai roster dei college, perché la scuola non ha pubblicato alcun elenco di firme per quell'anno. La classe 2026 è completa: l'Athletics Recap 2025–26 della scuola li nomina tutti e otto. Ogni college è quello con cui l'atleta ha firmato uscendo da Davidson Day. Questo sito ha aggiunto le etichette di livello e le conference in base allo stato NCAA di ciascun college. Flagler gareggia nella Peach Belt Conference fino al 2026–27 ed entra nella Sunshine State Conference nel 2027–28."
+      "t": "La classe 2024 è ricostruita dai roster dei college, perché la scuola non ha pubblicato alcun elenco di firme per quell'anno. La classe 2026 è completa: l'Athletics Recap 2025–26 della scuola li nomina tutti e otto. Ogni college è quello con cui l'atleta ha firmato uscendo da Davidson Day. Questo sito ha aggiunto le etichette di livello e le conference in base allo stato NCAA di ciascun college. Flagler gareggia nella Peach Belt Conference fino al 2026–27 ed entra nella Sunshine State Conference nel 2027–28. Le righe della Class of 2027 sono studenti attualmente all’ultimo anno con un impegno pubblico, verbale o firmato. Queste righe non sono conteggiate nell’imbuto, nelle barre per sport né nelle righe Power 4, Division I e di tutti i livelli della pagina Confronta finché la classe non si diploma. Sono conteggiate nella riga «Studenti dell’ultimo anno impegnati»."
     },
     {
       "text": "An NBA two-way signing, a Heisman finalist quarterback, a WNBA draft pick and a NASCAR Cup Series driver.",
@@ -7757,12 +7838,20 @@
       "t": "Cade Tyson (’22) è stato NC Mr. Basketball 2022 e ha lasciato la scuola come volto di punta del reclutamento del programma. Ha firmato con Belmont ed è stato invitato al NBA G League Draft Combine e a Portsmouth 2026. Jaeden Mustaf, all-state a Carmel e figlio dell’ex NBA Jerrod Mustaf, ha guidato la squadra 2022–23 a un 28–4 e alla finale statale prima di firmare con Georgia Tech. Cody Peck (6'10\", four-star, top-100 → Dayton) è spesso associato a Carmel ma vi ha giocato solo due stagioni e si è diplomato altrove. Non è un commit di Carmel."
     },
     {
-      "text": "Every row is from the school’s own \"Next Steps\" signee list or its signing-day and news posts. This site added the level labels (P4 / D1 / D2 / D3 / NAIA) and conferences from each college’s status. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2026 rows are the signees the school has announced so far. The school’s list for that class is not yet published.",
-      "of": "a70ff468",
+      "text": "Acrobatics & Tumbling",
+      "of": "d7bd6330",
+      "at": [
+        "carmel-christian:pipeline.roster[22].sport"
+      ],
+      "t": "Acrobatica e tumbling"
+    },
+    {
+      "text": "Every row is from the school’s own \"Next Steps\" signee list or its signing-day and news posts. This site added the level labels (P4 / D1 / D2 / D3 / NAIA) and conferences from each college’s status. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2026 rows are the signees the school has announced so far. The school’s list for that class is not yet published. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "6668b3cd",
       "at": [
         "carmel-christian:pipeline.rosterNote"
       ],
-      "t": "Ogni riga proviene dall’elenco ufficiale \"Next Steps\" dei firmatari della scuola o dai suoi post del signing day e delle notizie. Questo sito ha aggiunto le etichette di livello (P4 / D1 / D2 / D3 / NAIA) e le conference in base allo stato di ciascun college. P4 = SEC · Big Ten · ACC · Big 12. Le righe della classe 2026 sono i firmatari che la scuola ha annunciato finora. L’elenco della scuola per quella classe non è ancora pubblicato."
+      "t": "Ogni riga proviene dall’elenco ufficiale \"Next Steps\" dei firmatari della scuola o dai suoi post del signing day e delle notizie. Questo sito ha aggiunto le etichette di livello (P4 / D1 / D2 / D3 / NAIA) e le conference in base allo stato di ciascun college. P4 = SEC · Big Ten · ACC · Big 12. Le righe della classe 2026 sono i firmatari che la scuola ha annunciato finora. L’elenco della scuola per quella classe non è ancora pubblicato. Le righe della Class of 2027 sono studenti attualmente all’ultimo anno con un impegno pubblico, verbale o firmato. Queste righe non sono conteggiate nell’imbuto, nelle barre per sport né nelle righe Power 4, Division I e di tutti i livelli della pagina Confronta finché la classe non si diploma. Sono conteggiate nella riga «Studenti dell’ultimo anno impegnati»."
     },
     {
       "text": "An NC Mr. Basketball and a high-major recruiting pipeline out of the basketball program.",
@@ -8070,12 +8159,12 @@
       "t": "Sette impegni universitari noti nelle classi 2024–26 — quattro dei quali in Division I, nel baseball e nel football, e nessuno Power 4."
     },
     {
-      "text": "Built from Hickory Grove’s varsity rosters and each college’s own roster; the school publishes no list of its college signees.",
-      "of": "0f4ca231",
+      "text": "The 2024–26 names come from Hickory Grove’s varsity rosters and each college’s own roster. The school publishes no full list of its college signees.",
+      "of": "4ddc4e8f",
       "at": [
         "hickory-grove-christian:pipeline.subhead"
       ],
-      "t": "Costruito a partire dalle rose varsity di Hickory Grove e dalla rosa di ciascun college; la scuola non pubblica alcun elenco dei suoi firmatari universitari."
+      "t": "I nomi 2024–26 provengono dalle rose varsity di Hickory Grove e dalla rosa di ciascun college. La scuola non pubblica un elenco completo dei suoi firmatari universitari."
     },
     {
       "text": "(mid-major)",
@@ -8102,12 +8191,12 @@
       "t": "Il baseball, il programma dietro due dei recenti titoli statali di HGCS, conta sei dei sette impegni. Questi impegni arrivano alla Division II a Wingate e Mars Hill e al junior college a Gaston College, oltre che a programmi di Division I. La scuola non pubblica alcun elenco delle firme per tutti gli sport, quindi il conteggio reale potrebbe essere più alto."
     },
     {
-      "text": "Each row is the college the athlete went to out of Hickory Grove, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12. JUCO = junior college, a two-year college.",
-      "of": "49c0ac13",
+      "text": "Each 2024–26 row is the college the athlete went to out of Hickory Grove, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12. JUCO = junior college, a two-year college. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "8ff9efcd",
       "at": [
         "hickory-grove-christian:pipeline.rosterNote"
       ],
-      "t": "Ogni riga indica il college in cui l'atleta è andato dopo Hickory Grove, come riportato nella rosa di quel college. P4 = SEC · Big Ten · ACC · Big 12. JUCO = junior college, un college biennale."
+      "t": "Ogni riga 2024–26 indica il college in cui l’atleta è andato dopo Hickory Grove, come riportato nella rosa di quel college. P4 = SEC · Big Ten · ACC · Big 12. JUCO = junior college, un college biennale. Le righe della Class of 2027 sono studenti attualmente all’ultimo anno con un impegno pubblico, verbale o firmato. Queste righe non sono conteggiate nell’imbuto, nelle barre per sport né nelle righe Power 4, Division I e di tutti i livelli della pagina Confronta finché la classe non si diploma. Sono conteggiate nella riga «Studenti dell’ultimo anno impegnati»."
     },
     {
       "text": "The honors here are individual NCISAA state champions in golf, cross country and track. No professional or Power-4 alumni are listed.",
@@ -8487,12 +8576,12 @@
       "t": "Tre impegni universitari noti nelle classi 2024–26 — due dei quali di giocatrici di pallavolo in Division I, uno con un programma Power 4."
     },
     {
-      "text": "Built from Gaston Day’s varsity rosters and each college’s own roster; the school publishes no list of its college signees.",
-      "of": "79da291b",
+      "text": "The 2024–26 names come from Gaston Day’s varsity rosters and each college’s own roster. The school publishes no full list of its college signees.",
+      "of": "be21b549",
       "at": [
         "gaston-day:pipeline.subhead"
       ],
-      "t": "Costruito a partire dalle rose varsity di Gaston Day e dalla rosa di ciascun college; la scuola non pubblica alcun elenco dei suoi firmatari universitari."
+      "t": "I nomi 2024–26 provengono dalle rose varsity di Gaston Day e dalla rosa di ciascun college. La scuola non pubblica un elenco completo dei suoi firmatari universitari."
     },
     {
       "text": "Both Division I commits are volleyball players. One is Megan Brown (’24), at Wofford in the Southern Conference. The other is Anne Bradley Bing (’25), at South Carolina in the SEC, Gaston Day’s one Power 4 commitment in this window.",
@@ -8503,20 +8592,28 @@
       "t": "Entrambi gli impegni di Division I sono di giocatrici di pallavolo. Una è Megan Brown (’24), a Wofford nella Southern Conference. L’altra è Anne Bradley Bing (’25), a South Carolina nella SEC, l’unico impegno Power 4 di Gaston Day in questa finestra."
     },
     {
-      "text": "Volleyball, Gaston Day’s state-championship program, produced both Division I commits. Braylen Todd (’26) went on to play basketball at Johnson & Wales in Charlotte. The school publishes no signing list or signing-day announcements, so the real count may be higher. Bree Smith (’27), a 50 and 100 freestyle swimmer, has committed to swim at Stanford.",
-      "of": "764c3c07",
+      "text": "Volleyball, Gaston Day’s state-championship program, produced both 2024–26 Division I commits. Braylen Todd (’26) went on to play basketball at Johnson & Wales in Charlotte. The school posts about its signing days but publishes no full list, so the real count may be higher. Two current seniors have signed. Bree Smith (’27), a 50 and 100 freestyle swimmer, signed with Stanford. Kendyl Taylor (’27), a volleyball player, signed with Jacksonville for beach volleyball.",
+      "of": "00d62e00",
       "at": [
         "gaston-day:pipeline.realityCheck"
       ],
-      "t": "La pallavolo, il programma di Gaston Day vincitore di titoli statali, ha prodotto entrambi gli impegni di Division I. Braylen Todd (’26) è passato a giocare a basket alla Johnson & Wales di Charlotte. La scuola non pubblica alcun elenco delle firme né annunci del signing day, quindi il conteggio reale potrebbe essere più alto. Bree Smith (’27), specialista dei 50 e 100 stile libero, ha preso l’impegno di nuotare a Stanford."
+      "t": "La pallavolo, il programma di Gaston Day vincitore di titoli statali, ha prodotto entrambi gli impegni Division I del 2024–26. Braylen Todd (’26) è passato a giocare a basket alla Johnson & Wales di Charlotte. La scuola pubblica post sui suoi signing day ma non un elenco completo, quindi il conteggio reale potrebbe essere più alto. Due studenti attualmente all’ultimo anno hanno firmato. Bree Smith (’27), specialista dei 50 e 100 stile libero, ha firmato con Stanford. Kendyl Taylor (’27), che gioca a pallavolo, ha firmato con Jacksonville per il beach volley."
     },
     {
-      "text": "Each row is the college the athlete went to out of Gaston Day, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2027 row is a public commitment, listed because it is already announced. This row is not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the athlete signs. It is counted in Current seniors committed.",
-      "of": "80b76327",
+      "text": "Beach Volleyball",
+      "of": "8d9cd9b4",
+      "at": [
+        "gaston-day:pipeline.roster[4].sport"
+      ],
+      "t": "Beach volley"
+    },
+    {
+      "text": "Each 2024–26 row is the college the athlete went to out of Gaston Day, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed.",
+      "of": "ea87dac9",
       "at": [
         "gaston-day:pipeline.rosterNote"
       ],
-      "t": "Ogni riga indica il college in cui l'atleta è andato dopo Gaston Day, come riportato nella rosa di quel college. P4 = SEC · Big Ten · ACC · Big 12. La riga della Class of 2027 è un impegno pubblico, elencata perché già annunciata. Questa riga non è conteggiata nell’imbuto, nelle barre per sport né nelle righe Power 4, Division I e di tutti i livelli della pagina Confronta finché non arriva la firma. È conteggiata in Current seniors committed."
+      "t": "Ogni riga 2024–26 indica il college in cui l’atleta è andato dopo Gaston Day, come riportato nella rosa di quel college. P4 = SEC · Big Ten · ACC · Big 12. Le righe della Class of 2027 sono studenti attualmente all’ultimo anno con un impegno pubblico, verbale o firmato. Queste righe non sono conteggiate nell’imbuto, nelle barre per sport né nelle righe Power 4, Division I e di tutti i livelli della pagina Confronta finché la classe non si diploma. Sono conteggiate nella riga «Studenti dell’ultimo anno impegnati»."
     },
     {
       "text": "Team titles lead the honors here: the school publishes team results, not individual awards.",
@@ -8944,12 +9041,12 @@
       "t": "Cinque impegni universitari noti nelle classi 2024–26 — due dei quali in Division I, nel baseball e nel lacrosse maschile, e nessuno Power 4."
     },
     {
-      "text": "Built from SouthLake’s varsity rosters and each college’s own roster; the school publishes no list of its college signees.",
-      "of": "139fa90b",
+      "text": "The 2024–26 names come from SouthLake’s varsity rosters and each college’s own roster. The school publishes no full list of its college signees.",
+      "of": "78ff8fb9",
       "at": [
         "southlake-christian:pipeline.subhead"
       ],
-      "t": "Costruito a partire dalle rose varsity di SouthLake e dalla rosa di ciascun college; la scuola non pubblica alcun elenco dei suoi firmatari universitari."
+      "t": "I nomi 2024–26 provengono dalle rose varsity di SouthLake e dalla rosa di ciascun college. La scuola non pubblica un elenco completo dei suoi firmatari universitari."
     },
     {
       "text": "The two Division I commits are Nick Coggins (’24), a baseball outfielder at UNC Wilmington in the CAA, and Alex Ordoqui (’25), a lacrosse faceoff specialist at VMI in the Northeast Conference. There are no Power 4 commits in this window.",
@@ -8960,20 +9057,20 @@
       "t": "I due impegni Division I sono Nick Coggins (’24), esterno di baseball a UNC Wilmington nella CAA, e Alex Ordoqui (’25), specialista dei faceoff nel lacrosse a VMI nella Northeast Conference. In questa finestra non ci sono impegni Power 4."
     },
     {
-      "text": "The other three went to Division II programs. Seth Moon (’24) went to Belmont Abbey for baseball, Andrija Brzovic (’24) to Southeastern Oklahoma State for basketball, and Hunter Tedder (’26) to Catawba for football. Wake Forest also lists Maddox Watson (’24) on its 2026–27 basketball roster, as a junior. He first appears on that roster two seasons after graduating, so he is not counted here. The school publishes no signing list, so the real count may be higher.",
-      "of": "877ee5ac",
+      "text": "The other three went to Division II programs. Seth Moon (’24) went to Belmont Abbey for baseball, Andrija Brzovic (’24) to Southeastern Oklahoma State for basketball, and Hunter Tedder (’26) to Catawba for football. Wake Forest also lists Maddox Watson (’24) on its 2026–27 basketball roster, as a junior. He first appears on that roster two seasons after graduating, so he is not counted here. The school posts about its signing days but publishes no full list, so the real count may be higher.",
+      "of": "8f60ef3d",
       "at": [
         "southlake-christian:pipeline.realityCheck"
       ],
-      "t": "Gli altri tre sono andati in programmi Division II. Seth Moon (’24) è andato a Belmont Abbey per il baseball, Andrija Brzovic (’24) a Southeastern Oklahoma State per il basket e Hunter Tedder (’26) a Catawba per il football. Anche Wake Forest elenca Maddox Watson (’24) nella sua rosa di basket 2026–27, come junior (terzo anno). Compare per la prima volta in quella rosa due stagioni dopo il diploma, quindi non è conteggiato qui. La scuola non pubblica alcun elenco delle firme, quindi il conteggio reale potrebbe essere più alto."
+      "t": "Gli altri tre sono andati in programmi Division II. Seth Moon (’24) è andato a Belmont Abbey per il baseball, Andrija Brzovic (’24) a Southeastern Oklahoma State per il basket e Hunter Tedder (’26) a Catawba per il football. Anche Wake Forest elenca Maddox Watson (’24) nella sua rosa di basket 2026–27, come junior (terzo anno). Compare per la prima volta in quella rosa due stagioni dopo il diploma, quindi non è conteggiato qui. La scuola pubblica post sui suoi signing day ma non un elenco completo, quindi il conteggio reale potrebbe essere più alto."
     },
     {
-      "text": "Each row is the college the athlete went to out of SouthLake, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12.",
-      "of": "32e86915",
+      "text": "Each 2024–26 row is the college the athlete went to out of SouthLake, as listed on that college’s own roster. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed. JUCO = junior college, a two-year college. NAIA = a separate college sports association.",
+      "of": "4ce7b66a",
       "at": [
         "southlake-christian:pipeline.rosterNote"
       ],
-      "t": "Ogni riga indica il college in cui l’atleta è andato dopo SouthLake, come riportato nella rosa di quel college. P4 = SEC · Big Ten · ACC · Big 12."
+      "t": "Ogni riga 2024–26 indica il college in cui l’atleta è andato dopo SouthLake, come riportato nella rosa di quel college. P4 = SEC · Big Ten · ACC · Big 12. Le righe della Class of 2027 sono studenti attualmente all’ultimo anno con un impegno pubblico, verbale o firmato. Queste righe non sono conteggiate nell’imbuto, nelle barre per sport né nelle righe Power 4, Division I e di tutti i livelli della pagina Confronta finché la classe non si diploma. Sono conteggiate nella riga «Studenti dell’ultimo anno impegnati». JUCO = junior college, un college biennale. NAIA = un’associazione sportiva universitaria separata."
     },
     {
       "text": "Seven Eagles made the NCISAA All-State teams in 2025–26, and the school’s Athletic Hall of Fame added six members in 2026.",

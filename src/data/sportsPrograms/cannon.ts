@@ -238,7 +238,7 @@ export const cannon: SportsProgram = {
     headline:
       'Twenty-three known college commitments across 2024–26, twelve of them Division I and four Power 4. There may be more, because Cannon does not publish one full signing list.',
     subhead:
-      'Lacrosse leads the way. The three-time state champion Class of 2024 sent seven players on to college programs. Five of them went to Division I programs, including North Carolina, Brown and St. John’s. Basketball follows with a Miami signee and East Carolina, Elon and East Tennessee State commits. Six current seniors already hold public Division I commitments: Princeton, Coastal Carolina, Ohio, Furman, Villanova and Brown.',
+      'Lacrosse leads the way. The three-time state champion Class of 2024 sent seven players on to college programs. Five of them went to Division I programs, including North Carolina, Brown and St. John’s. Basketball follows with a Miami signee and East Carolina, Elon and East Tennessee State commits. Fourteen current seniors also hold public commitments. Ten of them are to Division I programs: Princeton, Coastal Carolina, Ohio, Georgetown, Villanova, Brown, Fairfield, George Washington, Appalachian State and Florida Atlantic.',
     funnel: [
       {
         label: 'Committed to college athletics',
@@ -258,7 +258,7 @@ export const cannon: SportsProgram = {
       },
     ],
     funnelNote:
-      'The true numbers may be higher than the ones on this card. Cannon does not publish a list of alumni playing in college. So these names come from college rosters and recruiting services rather than from the school. This card counts collegiate athletes, with or without a scholarship. Division III programs award no athletic scholarships.',
+      'The true numbers may be higher than the ones on this card. Cannon does not publish a list of alumni playing in college. So the 2024–26 names come from college rosters and recruiting services rather than from the school. This card counts collegiate athletes, with or without a scholarship. Division III programs award no athletic scholarships.',
     sportBars: [
       { sport: 'Boys Lacrosse', match: ['Boys Lacrosse'] },
       { sport: 'Boys Basketball', match: ['Boys Basketball'] },
@@ -306,7 +306,7 @@ export const cannon: SportsProgram = {
       { cls: "'24", name: 'Tyler Martin', sport: 'Boys Basketball', college: 'Denison', conf: 'NCAC', level: 'D3' },
       { cls: "'24", name: 'Liam Gibbons', sport: 'Boys Lacrosse', college: 'MIT', conf: 'NEWMAC', level: 'D3' },
       { cls: "'24", name: 'Carter Cassidy', sport: 'Boys Lacrosse', college: 'DePauw', conf: 'NCAC', level: 'D3' },
-      // Class of 2027 — public verbal commitments, not yet signed; not in the funnel or Compare
+      // Class of 2027 — public commitments, verbal or signed; not in the funnel or the window Compare rows
       { cls: "'27", name: 'Brooke Busby', sport: 'Girls Basketball', college: 'Princeton', conf: 'Ivy', level: 'D1' },
       { cls: "'27", name: 'Madison Drayton', sport: 'Girls Basketball', college: 'Coastal Carolina', conf: 'Sun Belt', level: 'D1' },
       {
@@ -318,12 +318,20 @@ export const cannon: SportsProgram = {
         level: 'D1',
         rank247: { national: 1359, state: 44, url: 'https://247sports.com/player/marcus-sales-jr-46150750/' },
       },
-      { cls: "'27", name: 'Kingston Davis', sport: 'Football', college: 'Furman', conf: 'Southern', level: 'D1' },
+      { cls: "'27", name: 'Kingston Davis', sport: 'Football', college: 'Georgetown', conf: 'Patriot', level: 'D1' },
       { cls: "'27", name: 'Tripp Cooler', sport: 'Swimming', college: 'Villanova', conf: 'Big East', level: 'D1' },
       { cls: "'27", name: 'Hudson Higbea', sport: 'Boys Lacrosse', college: 'Brown', conf: 'Ivy', level: 'D1' },
+      { cls: "'27", name: 'Linden Sonnefeld', sport: 'Girls Tennis', college: 'Fairfield', conf: 'MAAC', level: 'D1' },
+      { cls: "'27", name: 'Addison Maynor', sport: 'Girls Lacrosse', college: 'George Washington', conf: 'Atlantic 10', level: 'D1' },
+      { cls: "'27", name: 'Victoria Marion', sport: 'Track & Field', college: 'Appalachian State', conf: 'Sun Belt', level: 'D1' },
+      { cls: "'27", name: 'Layla Wagner', sport: 'Softball', college: 'Florida Atlantic', conf: 'American', level: 'D1' },
+      { cls: "'27", name: 'Sebastian Dally', sport: 'Boys Soccer', college: 'Mars Hill', conf: 'SAC', level: 'D2' },
+      { cls: "'27", name: 'Kircher Bracksieck', sport: 'Boys Lacrosse', college: 'Denison', conf: 'NCAC', level: 'D3' },
+      { cls: "'27", name: 'Kate Martin', sport: 'Girls Lacrosse', college: 'Washington & Lee', conf: 'ODAC', level: 'D3' },
+      { cls: "'27", name: 'Bella Chiemprabha', sport: 'Track / XC', college: 'Oberlin', conf: 'NCAC', level: 'D3' },
     ],
     rosterNote:
-      'The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until these athletes sign. They are counted in Current seniors committed. JUCO = junior college, a two-year college.',
+      'The Class of 2027 rows are current seniors with a public commitment, verbal or signed. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the class graduates. They are counted in Current seniors committed. JUCO = junior college, a two-year college.',
     sources: [
       {
         label: 'Charlotte-area signing day roundup',
@@ -387,6 +395,13 @@ export const cannon: SportsProgram = {
       { label: 'Skidmore — men’s lacrosse roster (JT Murphy)', url: 'https://skidmoreathletics.com/sports/mens-lacrosse/roster' },
       { label: 'William Smith — 2025 volleyball roster (Lily Wittgraefe)', url: 'https://hwsathletics.com/sports/womens-volleyball/roster/2025' },
       { label: 'Team 91 Charlotte — The Scoop: the 2027 commitments (Higbea)', url: 'https://team91charlotte.substack.com/p/the-scoop-the-commitments' },
+      { label: 'cannonschool.org — Cannon seniors celebrate signing days, November and December 2026', url: 'https://www.cannonschool.org/news-and-stories/in-the-news-details/~board/cannon-news-cougar-news-internal-sources/post/seven-cannon-seniors-celebrate-fall-signing-day' },
+      { label: 'Georgetown — 2027 football signing class (Kingston Davis)', url: 'https://guhoyas.com/news/2026/12/14/georgetown-football-signs-22-national-letters-of-intent.aspx' },
+      { label: 'Cannon softball on Instagram — Layla Wagner signs with Florida Atlantic', url: 'https://www.instagram.com/p/Dgpzj3Zxs8F/' },
+      { label: 'LaxNumbers — Cannon School boys lacrosse recruits, 2027 (Higbea, Bracksieck)', url: 'https://www.laxnumbers.com/team_info.php?y=2027&t=12767&s=2' },
+      { label: 'Team 91 Charlotte — The Scoop: our guys (Bracksieck)', url: 'https://team91charlotte.substack.com/p/the-scoop-our-guys' },
+      { label: 'Charlotte Style — Class of 2027 commitments (Martin)', url: 'https://www.stylelacrosse.com/commitments' },
+      { label: 'LaxNumbers — women’s recruits, 2027 (Martin)', url: 'https://www.laxnumbers.com/recruits.php' },
     ],
   },
 

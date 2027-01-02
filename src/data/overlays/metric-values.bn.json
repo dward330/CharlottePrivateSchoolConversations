@@ -348,7 +348,8 @@
         "providence-day:[2].values.charlotte-catholic",
         "providence-day:[2].values.providence-day",
         "providence-day:[38].values.charlotte-country-day",
-        "providence-day:[42].values.charlotte-christian"
+        "providence-day:[42].values.charlotte-christian",
+        "providence-day:[45].values.charlotte-christian"
       ]
     },
     {
@@ -361,6 +362,7 @@
         "providence-day:[2].values.davidson-day",
         "providence-day:[38].values.providence-day",
         "providence-day:[42].values.charlotte-country-day",
+        "providence-day:[45].values.charlotte-latin",
         "providence-day:[66].values.hickory-grove-christian"
       ]
     },
@@ -4768,6 +4770,8 @@
       "at": [
         "providence-day:[32].values.carmel-christian",
         "providence-day:[44].values.gaston-day",
+        "providence-day:[45].values.carmel-christian",
+        "providence-day:[45].values.hickory-grove-christian",
         "providence-day:[46].values.davidson-day",
         "providence-day:[50].values.davidson-day",
         "providence-day:[51].values.cannon",
@@ -5695,7 +5699,6 @@
         "providence-day:[38].values.hickory-grove-christian",
         "providence-day:[38].values.trinity-episcopal",
         "providence-day:[43].values.carmel-christian",
-        "providence-day:[45].values.cannon",
         "providence-day:[51].values.charlotte-country-day",
         "providence-day:[66].values.southlake-christian",
         "providence-day:[67].values.charlotte-catholic",
@@ -5711,6 +5714,8 @@
         "providence-day:[39].values.charlotte-catholic",
         "providence-day:[42].values.cannon",
         "providence-day:[43].values.hickory-grove-christian",
+        "providence-day:[45].values.charlotte-country-day",
+        "providence-day:[45].values.covenant-day",
         "providence-day:[46].values.providence-day",
         "providence-day:[48].values.providence-day",
         "providence-day:[50].values.cannon",
@@ -6302,9 +6307,6 @@
         "providence-day:[42].values.covenant-day",
         "providence-day:[42].values.carmel-christian",
         "providence-day:[42].values.gaston-day",
-        "providence-day:[45].values.charlotte-christian",
-        "providence-day:[45].values.charlotte-latin",
-        "providence-day:[45].values.gaston-day",
         "providence-day:[53].values.charlotte-catholic",
         "providence-day:[53].values.charlotte-country-day",
         "providence-day:[53].values.davidson-day",
@@ -6318,7 +6320,7 @@
       "at": [
         "providence-day:[42].values.davidson-day",
         "providence-day:[44].values.southlake-christian",
-        "providence-day:[45].values.charlotte-catholic",
+        "providence-day:[45].values.southlake-christian",
         "providence-day:[48].values.charlotte-country-day",
         "providence-day:[53].values.providence-day",
         "providence-day:[67].values.cannon"
@@ -6330,12 +6332,6 @@
       "at": [
         "providence-day:[42].values.hickory-grove-christian",
         "providence-day:[42].values.southlake-christian",
-        "providence-day:[45].values.charlotte-country-day",
-        "providence-day:[45].values.covenant-day",
-        "providence-day:[45].values.davidson-day",
-        "providence-day:[45].values.carmel-christian",
-        "providence-day:[45].values.hickory-grove-christian",
-        "providence-day:[45].values.southlake-christian",
         "providence-day:[48].values.cannon",
         "providence-day:[48].values.charlotte-christian",
         "providence-day:[48].values.davidson-day",
@@ -6364,8 +6360,8 @@
       ]
     },
     {
-      "t": "Cannon কোনো signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে। Cannon-এর বেশ কয়েকজন সুপরিচিত অ্যাথলেট 2024–2026 ব্যাচগুলোর বাইরে কমিট করেছে এবং তাই এখানে গোনা হয়নি।",
-      "of": "9f550130",
+      "t": "Cannon সম্পূর্ণ signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে। Cannon-এর বেশ কয়েকজন সুপরিচিত অ্যাথলেট 2024–2026 ব্যাচগুলোর বাইরে কমিট করেছে এবং তাই এখানে গোনা হয়নি।",
+      "of": "4f97f6fd",
       "at": [
         "providence-day:[42].quals.cannon.text",
         "providence-day:[43].quals.cannon.text"
@@ -6402,8 +6398,8 @@
       ]
     },
     {
-      "t": "Anne Bradley Bing (’25) SEC-এর একটি প্রোগ্রাম South Carolina volleyball-এর সঙ্গে সই করেছেন। Gaston Day কোনো signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে।",
-      "of": "5e752041",
+      "t": "Anne Bradley Bing (’25) SEC-এর একটি প্রোগ্রাম South Carolina volleyball-এর সঙ্গে সই করেছেন। Gaston Day সম্পূর্ণ signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে।",
+      "of": "326efdd8",
       "at": [
         "providence-day:[42].quals.gaston-day.text"
       ]
@@ -6449,7 +6445,6 @@
       "of": "1beb2a44",
       "at": [
         "providence-day:[43].values.covenant-day",
-        "providence-day:[45].values.providence-day",
         "providence-day:[46].values.charlotte-country-day",
         "providence-day:[50].values.charlotte-latin"
       ]
@@ -6460,6 +6455,8 @@
       "at": [
         "providence-day:[43].values.gaston-day",
         "providence-day:[43].values.southlake-christian",
+        "providence-day:[45].values.gaston-day",
+        "providence-day:[45].values.davidson-day",
         "providence-day:[51].values.davidson-day",
         "providence-day:[67].values.davidson-day"
       ]
@@ -6493,15 +6490,15 @@
       ]
     },
     {
-      "t": "দুজনই volleyball-এর: Wofford-এ Megan Brown (’24) এবং South Carolina-য় Anne Bradley Bing (’25)। Gaston Day কোনো signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে।",
-      "of": "939d24b6",
+      "t": "দুজনই volleyball-এর: Wofford-এ Megan Brown (’24) এবং South Carolina-য় Anne Bradley Bing (’25)। Gaston Day সম্পূর্ণ signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে।",
+      "of": "6481b22d",
       "at": [
         "providence-day:[43].quals.gaston-day.text"
       ]
     },
     {
-      "t": "একজন বেসবলে ও একজন ছেলেদের ল্যাক্রোসে। Nick Coggins (’24) গেছেন UNC Wilmington-এ, আর Alex Ordoqui (’25) VMI-তে। SouthLake কোনো signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে।",
-      "of": "8c54c873",
+      "t": "একজন বেসবলে ও একজন ছেলেদের ল্যাক্রোসে। Nick Coggins (’24) গেছেন UNC Wilmington-এ, আর Alex Ordoqui (’25) VMI-তে। SouthLake সম্পূর্ণ signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে।",
+      "of": "8b4055ba",
       "at": [
         "providence-day:[43].quals.southlake-christian.text"
       ]
@@ -6546,7 +6543,8 @@
       "t": "20",
       "of": "8df2997f",
       "at": [
-        "providence-day:[44].values.carmel-christian"
+        "providence-day:[44].values.carmel-christian",
+        "providence-day:[45].values.providence-day"
       ]
     },
     {
@@ -6566,15 +6564,29 @@
       ]
     },
     {
-      "t": "যেকোনো স্তরে কলেজ খেলাধুলায় প্রকাশ্য কমিট করা 2027 ব্যাচের ক্রীড়াবিদ, সই না করা পর্যন্ত মৌখিক। ব্যাচটি স্নাতক হলে তাঁরা উপরের সারিগুলোতে যুক্ত হন। সব স্কুল পূর্ণ signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে।",
-      "of": "e975efd9",
+      "t": "যেকোনো স্তরে কলেজ খেলাধুলায় প্রকাশ্য কমিট করা 2027 ব্যাচের ক্রীড়াবিদ, মৌখিক বা সই করা। ব্যাচটি স্নাতক হলে তাঁরা উপরের সারিগুলোতে যুক্ত হন। সব স্কুল পূর্ণ signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে।",
+      "of": "1e12d078",
       "at": [
         "providence-day:[45].note"
       ]
     },
     {
-      "t": "বর্তমান সিনিয়র ব্যাচের প্রকাশ্য কমিট, যেকোনো স্তরে গোনা এবং সই না করা পর্যন্ত মৌখিক। বসন্তের সাইনিং পর্বে সংখ্যাটি বাড়তে থাকে, আর সব স্কুল পূর্ণ signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে। নামগুলো স্কুলের \"কলেজে যাওয়ার পথ\" কার্ডে আছে।",
-      "of": "122355ef",
+      "t": "14",
+      "of": "17eb23f8",
+      "at": [
+        "providence-day:[45].values.cannon"
+      ]
+    },
+    {
+      "t": "30",
+      "of": "87f05176",
+      "at": [
+        "providence-day:[45].values.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "বর্তমান সিনিয়র ব্যাচের প্রকাশ্য কমিট, যেকোনো স্তরে গোনা, মৌখিক বা সই করা। বসন্তের সাইনিং পর্বে সংখ্যাটি বাড়তে থাকে, আর সব স্কুল পূর্ণ signing তালিকা প্রকাশ করে না, তাই প্রকৃত সংখ্যা আরও বেশি হতে পারে। নামগুলো স্কুলের \"কলেজে যাওয়ার পথ\" কার্ডে আছে।",
+      "of": "c51d3c0d",
       "at": [
         "providence-day:[45].quals.cannon.text",
         "providence-day:[45].quals.providence-day.text",
