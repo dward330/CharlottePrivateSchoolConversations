@@ -398,6 +398,8 @@ Pass 2, on those fixes: 3 found, 3 confirmed, 0 rejected, 3 fixed, 0 declined.
 - #2 minor: the K–8 wizard note named the wrong cause. Fixed.
 - #3 minor: two lines still said B1 to B6 alone. Fixed.
 
+Pass 3, on those fixes: 0 found. Pass 4 skipped: nothing was fixed after pass 3.
+
 ## Appendix: `survey.mjs`
 
 Tested on 2027-01-02 under Node 24 from outside the repo with `REPO=<repo path>`.
