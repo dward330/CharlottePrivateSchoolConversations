@@ -139,15 +139,6 @@ depends on assessment data, grades, the level of the current course and a teache
 Grand Canyon University and Liberty University. Areas include digital art, business, Christian studies,
 criminal justice, education, the medical field and technology.
 
-## Against the app
-
-| Class | Finding |
-| --- | --- |
-| Added, dropped, renamed, moved, tags | None. All 90 rows match |
-| Description, narrows | Educational Internship: the app says "An educational internship.", which hides that it is for students who want to become teachers |
-| Description, unsupported | Symphonic Band: the app calls it "the concert band". The guide does not |
-| Description, thin | The rest restate the title and claim nothing wrong |
-
 ## Method
 
 ### Full refresh 2027-01-02 (/course-offerings)
@@ -160,3 +151,16 @@ criminal justice, education, the medical field and technology.
 - p. 17: part of the health topics list is left out here, under the E-for-everyone rule
 - The course names for AP English differ inside the guide: the grid prints "AP English Language & Composition" and "AP English Literature & Composition", the course pages leave out "English". The app keeps the grid's names. The same goes for "Honors US Government & Economics", which the course page shortens
 - S2 still says 16 Advanced Placement courses, which matches the guide
+
+### Check against the guide 2027-01-02 (/implement carmelcourses)
+
+- Every description in the app was read beside the class text in S1, on screen. The review reworded Honors Christian Thought, Honors Art III ("focused journal work", not projects), Honors US History, Arts Appreciation (the list includes worship), Art II (portfolio approval) and Digital Photography I. S1 p. 19 does say the AP 2-D Art & Design portfolio is submitted for the final exam
+
+### Against the app
+
+| Class | Finding |
+| --- | --- |
+| Added, dropped, renamed, moved, tags | None. All 90 rows match |
+| Description, narrows | Educational Internship: the app says "An educational internship.", which hides that it is for students who want to become teachers |
+| Description, unsupported | Symphonic Band: the app calls it "the concert band". The guide does not |
+| Description, thin | The rest restate the title and claim nothing wrong |

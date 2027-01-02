@@ -5,7 +5,7 @@
 - **Compiled by:** Claude Code, `/course-offerings carmel-christian` (refresh mode), at Derrick's request
 - **Date read:** 2027-01-02, in Claude in Chrome
 - **Edition:** 2026-27 (cover "2026-2027 middle school COURSE DESCRIPTION GUIDE"), grades 6–8, 17 pages
-- **Supersedes for the app:** the Middle School catalog (2024-25) in the older Curriculum Guide record in this folder
+- **Supersedes:** the Middle School catalog (2024-25) in the older Curriculum Guide record in this folder
 
 ## Source URLs
 
@@ -20,19 +20,19 @@
 
 ## Counts
 
-| Department (app name) | In the app | In this guide |
-| --- | --- | --- |
-| Bible | 3 | 3 |
-| Language Arts | 5 | 9 |
-| Math | 7 | 9 |
-| Spanish | 3 | 3 |
-| Science | 3 | 3 |
-| Social Studies | 3 | 3 |
-| Physical Activity Electives | 1 | 1 |
-| Arts Electives | 10 | 10 |
-| Core Content Electives | 12 | 12 |
-| 6th Grade (Cougar Community Time) | 0 | 1 |
-| **Total** | **47** | **54** |
+| Department | Classes |
+| --- | --- |
+| Bible | 3 |
+| Language Arts | 9 |
+| Math | 9 |
+| Spanish | 3 |
+| Science | 3 |
+| Social Studies | 3 |
+| Physical Activity Electives | 1 |
+| Arts Electives | 10 |
+| Core Content Electives | 12 |
+| 6th Grade (Cougar Community Time) | 1 |
+| **Total** | **54** |
 
 One row per class named on the p. 2 grid. Foundational Spanish is an elective that the guide prints
 under both Spanish and the electives: it is counted once, under Spanish.
@@ -137,16 +137,6 @@ level of the current course and a teacher recommendation.
 - **STEM - Medical Detectives (8th)** — students act as medical investigators; vital signs, the nervous system and tracing disease outbreaks, through lab work.
 - **Study Hall (6th, 7th and 8th)** — time for independent work and for practicing test-taking strategies.
 
-## Against the app (2024-25 core)
-
-| Class | Rows |
-| --- | --- |
-| Added | 8th Grade Math · Honors Math 1 · Advanced Studies Math 1 · Advanced Studies Math 2 · Cougar Community Time |
-| Dropped | Pre-Algebra · Pre-Algebra Honors · Algebra I Honors |
-| Renamed | Language Arts 6, 7, 8 → 6th, 7th, 8th Grade ELA · Math 6, Math 7 → 6th, 7th Grade Math · Math 6 Honors → Honors 6th/7th Grade Math |
-| Split by grade | Honors Level Courses → Honors 6th, 7th, 8th Grade ELA (and Honors 7th/8th Grade Math, in math) · Advanced Seminar Courses → the Advanced Studies classes, in both subjects ("Seminar" is now "Studies") |
-| No change | Bible, Spanish, Science, Social Studies and all 23 electives: same titles and grades |
-
 ## Method
 
 ### Full refresh 2027-01-02 (/course-offerings)
@@ -160,3 +150,19 @@ level of the current course and a teacher recommendation.
 - S3 and S4 match the electives rows in the app, by title and grade
 - **S5 is not a newer edition.** Its course grid is the S1 grid. Its loose list of electives ("may include") names Broadcast Journalism, Choir/Voices of Praise, Photography and Sports & Science, none of which is in S1, S3 or S4. Not used. It prints the 2026-27 tuition and a financial aid deadline of February 5, 2027
 - **Search for a later edition:** S2, S3, the High School and Elementary curriculum pages, S6 and two searches limited to the school's domain and Calaméo. No 2027-28 Middle School guide was found. The Wayback CDX listing was refused (HTTP 429, four tries on two occasions), and the Carmel Parent area asks for a password and was not opened
+
+### Check against the guide 2027-01-02 (/implement carmelcourses)
+
+- Every description in the app was read beside the class text in S1, on screen. The review reworded Musical Theatre (classic Broadway to today is the history studied, not the scenes), Spanish I-B (the credit comes on entering 9th grade) and the six Advanced Studies rows (for very high academic ability)
+
+### Against the app (2024-25 core)
+
+| Class | Rows |
+| --- | --- |
+| Added | 8th Grade Math · Honors Math 1 · Advanced Studies Math 1 · Advanced Studies Math 2 · Cougar Community Time |
+| Dropped | Pre-Algebra · Pre-Algebra Honors · Algebra I Honors |
+| Renamed | Language Arts 6, 7, 8 → 6th, 7th, 8th Grade ELA · Math 6, Math 7 → 6th, 7th Grade Math · Math 6 Honors → Honors 6th/7th Grade Math |
+| Split by grade | Honors Level Courses → Honors 6th, 7th, 8th Grade ELA (and Honors 7th/8th Grade Math, in math) · Advanced Seminar Courses → the Advanced Studies classes, in both subjects ("Seminar" is now "Studies") |
+| No change | Bible, Spanish, Science, Social Studies and all 23 electives: same titles and grades |
+
+Row counts, old app card → this guide: Language Arts 5 → 9 · Math 7 → 9 · 6th Grade (Cougar Community Time) 0 → 1 · Total 47 → 54. The other departments did not change.
