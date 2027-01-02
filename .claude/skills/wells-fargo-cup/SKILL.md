@@ -421,6 +421,7 @@ Hand `/plan` this table, filled in.
 | `CUP_SEASONS`: add the new season, drop the oldest | `src/data/wellsFargoCup.ts` |
 | Rows and leaders: add the new season from `--rows <season>`, and remove the dropped one. `check:cup` fails on a leftover row, but only `standings.mjs` reports a leftover leader. The NCHSAA rows are typed from its post | same |
 | **The 1A rows it prints**, for schools already in the ledger that now play 1A. Without them their cells read as a dash instead of "In 1A" | same |
+| **Earlier 1A rows for a school new to the ledger.** Once its short name is in, the script reports each season it played 1A, and `--rows <season>` prints the line. Add the seasons still in the window | same |
 | `CUP_FIELD_SIZES`, for 2A, 3A and 4A | same |
 | Schools new to a table: a short name, and a homepage confirmed by name and city in a browser | same, `src/data/highSchools.ts` and `High School Destinations.md` |
 | `CUP_SPORTS`, if an association added or dropped a sport (`https://www.ncisaa.org/sports/`). A new sport needs a `sports.cup.sport_*` key in all 10 language files | same |
@@ -439,7 +440,9 @@ From the fall tables, read 2027-01-01. Delete this section once that roll ships.
 
 - Greensboro Day and Gaston Christian are in 4A. Forsyth Country Day is not.
 - Four schools have no name or homepage in the app: Liberty Christian Academy (3A), and Cape Fear
-  Christian Academy, Southeastern Christian and North Hills Christian School (2A).
+  Christian Academy, Southeastern Christian and North Hills Christian School (2A). The three 2A
+  schools played 1A before, so they also need 11 earlier rows, 2021–22 to 2025–26: Cape Fear
+  Christian 5, North Hills 4 and Southeastern 2.
 - **Salem Christian School (2A) is not new.** It is Salem Baptist Christian School under its new name
   (the note on that record in `src/data/highSchools.ts`), and the ledger holds it as
   `salem-baptist`. The script lists it as having no name. If it has a place in the final table, keep

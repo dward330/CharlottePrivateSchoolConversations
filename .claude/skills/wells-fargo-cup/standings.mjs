@@ -202,7 +202,8 @@ const latest = CUP_SEASONS.at(-1)
 const notes = []
 let matched = 0
 for (const r of ledger) if (!CUP_SEASONS.includes(r.season)) finding(`${r.season} ${r.classification} ${CUP_SHORT_NAMES[r.school] ?? r.school}: a ledger row for a season not in CUP_SEASONS`)
-for (const l of CUP_DIVISION_LEADERS) if (l.association === 'NCISAA' && !CUP_SEASONS.includes(l.season)) finding(`${l.season} ${l.classification} ${l.school}: a leader for a season not in CUP_SEASONS`)
+// Both associations: the season list is shared, and check:cup does not look at a leader's season.
+for (const l of CUP_DIVISION_LEADERS) if (!CUP_SEASONS.includes(l.season)) finding(`${l.season} ${l.association} ${l.classification} ${l.school}: a leader for a season not in CUP_SEASONS`)
 for (const season of CUP_SEASONS) {
   const mine = ledger.filter((r) => r.season === season)
   const page = pageFor(season)
