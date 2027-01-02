@@ -504,6 +504,10 @@ By sport (2024–26): Boys Lacrosse 8 (1 P4) · Boys Basketball 5 (1 P4) · Girl
 Football 3 (1 P4) · Volleyball 3 · Swimming 1 (1 P4). No row is "Not published" any more.
 
 ## Class of 2027 — public verbal commitments (NOT counted; appendix)
+**Superseded 2027-01-02.** The current record is `Cannon - Sports - College Commitments Class of 2027.md`
+(14 commitments; Kingston Davis is now Georgetown, not Furman). The table below is the November 2026
+state, kept for history. Current seniors now stay out of the counts until the class graduates, signed or not.
+
 Listed on the card because they are already announced (the Brooke Busby precedent), never
 in the funnel, the sport bars or Compare until signed. The early signing period for these
 athletes opens 2026-11-11 (football: December 2026).

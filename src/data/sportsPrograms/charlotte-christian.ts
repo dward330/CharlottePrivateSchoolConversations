@@ -264,7 +264,7 @@ export const charlotteChristian: SportsProgram = {
       { sport: 'Other', match: 'other' },
     ],
     realityCheck:
-      'Football is the biggest source of college commits, with sixteen Division I commits. Among them are Jamal Rule to Nebraska and two service-academy signees: Henry Hulbert to Army and Vincent Rosen to Air Force. Football also has six of the eleven Power 4 signees. The other five come from five sports: baseball, wrestling, softball, lacrosse and track. Charlotte Christian sends athletes to college from many sports, not mostly from one.',
+      'Football is the biggest source of college commits, with sixteen Division I commits in the Classes of 2024–26. Among them are Jamal Rule to Nebraska and two service-academy signees: Henry Hulbert to Army and Vincent Rosen to Air Force. Football also has six of the eleven Power 4 signees. The other five come from five sports: baseball, wrestling, softball, lacrosse and track. Charlotte Christian sends athletes to college from many sports, not mostly from one.',
     rankedRecruits:
       'Bryce Young (’24, Notre Dame) was the No. 73 national recruit in the 247Sports Composite. Jamal Rule (’26, Nebraska) was the No. 31 prospect in North Carolina. The opposite case is the most useful one. Stephen Curry left in 2006 with no major-conference scholarship offer and 31 point guards ranked ahead of him. Virginia Tech, the college his father attended, offered him only a walk-on spot.',
     roster: [

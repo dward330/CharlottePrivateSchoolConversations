@@ -298,7 +298,7 @@ export const charlotteLatin: SportsProgram = {
     headline:
       '63 college commitments across 2024–26, 22 of them Division I and 8 Power 4 — a pipeline led by swimming and girls’ lacrosse.',
     subhead:
-      'Swimming alone produced eight Division I commits and four Power 4, to North Carolina, Tennessee, Northwestern and Cal. Football produced two Division I commits, Neil Salvage to South Carolina and Matthew Barber to Georgetown.',
+      'In the Classes of 2024–26, swimming alone produced eight Division I commits and four Power 4, to North Carolina, Tennessee, Northwestern and Cal. Football produced two Division I commits in those classes, Neil Salvage to South Carolina and Matthew Barber to Georgetown.',
     funnel: [
       {
         label: 'Committed to college athletics',
@@ -330,7 +330,7 @@ export const charlotteLatin: SportsProgram = {
       { sport: 'Basketball', match: ['Boys Basketball', 'Girls Basketball'] },
     ],
     realityCheck:
-      'Latin’s Division I pipeline runs through the pool and the girls’ lacrosse field. Swimming produced eight D1 commits and girls’ lacrosse four. Between them, swimming and girls’ lacrosse account for six of the eight Power 4 signees. Football produced two Division I commits, despite the program’s twelve state titles. For most Latin families, the realistic outcome is still a Division III place at an academically strong college. These colleges recur on the signing lists: Washington & Lee · Emory · Case Western · Denison · Hampden-Sydney.',
+      'Latin’s Division I pipeline runs through the pool and the girls’ lacrosse field. In the Classes of 2024–26, swimming produced eight D1 commits and girls’ lacrosse four. Between them, swimming and girls’ lacrosse account for six of the eight Power 4 signees. Football produced two Division I commits in those classes, despite the program’s twelve state titles. For most Latin families, the realistic outcome is still a Division III place at an academically strong college. These colleges recur on the signing lists: Washington & Lee · Emory · Case Western · Denison · Hampden-Sydney.',
     rankedRecruits:
       'Wrestling is where Latin stands out nationally. Spear Gorelick ’26 was a 2025 National Prep All-American. He was seeded No. 6 nationally at 150 lbs before the 2026 National Prep Championships, and he reached 100 career wins before signing with Davidson. Freshman Jack Gilson also reached the national bracket at 138 lbs. In golf, Griffin Cheatwood was NCISAA medalist and Charlotte Observer Golfer of the Year. Aston Lee was CISAA Golfer of the Year. No Latin athlete currently appears in a 247Sports/On3/Rivals national top-100 for football or basketball.',
     roster: [

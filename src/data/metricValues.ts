@@ -2643,7 +2643,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'carmel-christian': '1', // ’24 Avram (South Carolina tennis, SEC) — see the Carmel College Commitments 2024-2026 source file
       'davidson-day': '5', // ’25 Denis (UNC), Gordon (Georgia) · ’26 Stevens (Clemson), Arnold (Duke, walk-on), Perry (NC State)
       'hickory-grove-christian': '0', // no Power 4 commit 2024–26; all four D1 commits are mid-major (Sun Belt, MEAC, CAA, Big South)
-      'gaston-day': '1', // ’25 Bing (South Carolina volleyball, SEC) — see the Gaston Day College Commitments 2024-2026 source file; ’27 B.Smith (Stanford) is a verbal, not counted
+      'gaston-day': '1', // ’25 Bing (South Carolina volleyball, SEC) — see the Gaston Day College Commitments 2024-2026 source file; ’27 B.Smith (Stanford) is a current senior, not counted
       'providence-day': '16', // 2024–26, every row verified on the college’s page 2026-11-08: ’24 Barnhardt, Shipp, Goodwin, Davis, Poole · ’25 Sanders, Skanes, Winston, G.Bartee, Neace · ’26 Sellars, Lott, Delaney, Baggett, Goldean, Z.G.Bartee (Makemson: Tennessee verbal, enrolled App State — counted D1)
       'southlake-christian': '0', // no Power 4 commit 2024–26. ’24 Watson is on Wake Forest's 2026–27 roster but joined two seasons after graduating: held out, see the SouthLake College Commitments 2024-2026 source file
     },
@@ -2685,7 +2685,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     label: 'Division I commits',
     note: 'Distinct athletes committed to any NCAA Division I program, Classes of 2024–2026 (includes the Power 4 count above). Not every school publishes a full signing list, so the real count may be higher.',
     values: {
-      cannon: '12', // ’24: A.Swartz, Galloway, B.Wilson, Frood, Maynor, W.Swartz, Falasca, Morrow · ’25: Kroll, McCorkle, Nix, Baker (2026 class: two D3 only; ’27 verbals not counted)
+      cannon: '12', // ’24: A.Swartz, Galloway, B.Wilson, Frood, Maynor, W.Swartz, Falasca, Morrow · ’25: Kroll, McCorkle, Nix, Baker (2026 class: two D3 only; ’27 seniors not counted)
       'charlotte-christian': '36', // ’24: 11 · ’25: 16 · ’26: 9 (Layton ’24 drafted, never enrolled — excluded)
       'charlotte-catholic': '39', // of 54 documented athletes; P4 is a subset. See the CCHS College Commitments 2024-2026 source file
       'charlotte-country-day': '28', // ’24: 10 · ’25: 12 · ’26: 6 — every row on the school’s own per-class list (17 / 18 / 13), cross-referenced 2026-11-08

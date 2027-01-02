@@ -253,3 +253,18 @@ None that block the build.
   post link, so no Instagram link was opened again. Each was read during the research run of 2027-01-01/02.
 - **Extra skill fixes.** The Step 3 "Any" row now says grouped searches are for graduates only, and the
   Bucknell example in Step 4 says how the school's own post settled it.
+- **Six more units per locale in Phase 2.** Review pass 1's fixes changed six sentences the patch had not
+  touched, so `sports` has 31 units to translate per locale, not 25 (39 in all with `metric-values`).
+
+### Adversarial review 2027-01-02
+
+**Pass 1:** 8 found, 8 confirmed, 0 rejected, 8 fixed, 0 declined.
+
+1. Charlotte Catholic: "13 of the 54 athletes listed here" beside a table of 84. Fixed.
+2. Charlotte Latin: football and swimming Division I counts gave no years. Fixed.
+3. Covenant Day: "span ten sports" gave no years. Fixed.
+4. `/athlete-commits` described card wording this plan removed. Fixed.
+5. Country Day, Charlotte Christian and Gaston Day: three counts gave no years. Fixed.
+6. Code comments called signed seniors "verbal". Fixed.
+7. Cannon's 2024-2026 record held a superseded senior table with no note. Fixed.
+8. The skill's roster list left out Carmel Christian. Fixed.

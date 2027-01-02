@@ -286,7 +286,7 @@ export const charlotteCatholic: SportsProgram = {
       { sport: 'Field hockey', match: ['Field hockey'] },
     ],
     realityCheck:
-      'Baseball is now the school’s deepest pipeline, with 13 of the 54 athletes listed here. They include Power Four signees at Duke, North Carolina, Virginia Tech, Arizona and NC State across three classes. Football and lacrosse follow with 11 each, and both lacrosse programs won state titles in 2026.',
+      'Baseball is now the school’s deepest pipeline, with 13 of the 54 athletes from the Classes of 2024–2026. They include Power Four signees at Duke, North Carolina, Virginia Tech, Arizona and NC State across three classes. Football and lacrosse follow with 11 each, and both lacrosse programs won state titles in 2026.',
     rankedRecruits:
       'Four football signees carry 247Sports Composite ranks. Among them, Jack Larsen (Notre Dame) was No. 15 in North Carolina in the Class of 2024. No CCHS athlete in these classes was a national top-100 recruit.',
     roster: [

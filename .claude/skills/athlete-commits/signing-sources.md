@@ -100,7 +100,7 @@ No statewide softball list was found.
 
 - **The school's own team pages print the class** at Cannon, Charlotte Christian, Charlotte Country
   Day, Charlotte Latin, Covenant Day, Davidson Day, Providence Day and SouthLake. Charlotte Catholic
-  prints rosters without it. Hickory Grove and Gaston Day post no rosters.
+  prints rosters without it. Carmel Christian, Gaston Day and Hickory Grove post no rosters.
 - **MileSplit has a track and cross country roster with class years for every school:**
   `https://nc.milesplit.com/teams/<id>/roster`.
 

@@ -454,11 +454,12 @@ decommits or switches college, change or remove the row and let the count follow
 entry in the class file, with the date and the source.
 
 **Signed is still uncounted.** A signed senior stays in the current-senior block until the
-window rolls, because the code leaves the class out, not the signature. The `rosterNote` on
-several cards says the rows are "verbal commitments" that are not counted "until those athletes
-sign", which goes wrong the day one of them signs. If any listed athlete has signed, rewrite
-that sentence to say the rows are public commitments, not counted until the class graduates.
-The code comment above those rows ("not yet signed") changes with it.
+window rolls, because the code leaves the class out, not the signature. Every card's
+`rosterNote` carries the same four sentences about these rows (plan `allseniorsjan27`): current
+seniors with a public commitment, "verbal or signed", not counted "until the class graduates". They
+stay true when somebody signs, so leave them alone, and copy them word for word to a school that gets
+its first current-senior row. What does need a change is any sentence that counts or names the
+seniors, or that gives a 2024–26 count without its years now that more rows sit in the table below it.
 
 **Graduates found by accident are leads, not work.** Name them in the report, suggest a full
 run, and leave the window rows alone.
@@ -476,7 +477,7 @@ one-phase, record-only plan: the file is tracked and ingested, so it lands throu
 - **every sentence on the school's page that counts or names its current seniors.** Grep the
   school's `src/data` modules for the athletes, "current senior" and the class year. Cannon's
   `subhead` counts its six and names their colleges, and another of its Sports cards names one of
-  them. A school's first current-senior row needs a `rosterNote` sentence, and its last one
+  them. A school's first current-senior row needs the shared `rosterNote` sentences, and its last one
   leaving takes that sentence away;
 - the ingest step;
 - the window check's result and the class guard's.

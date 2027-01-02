@@ -268,7 +268,7 @@ export const charlotteCountryDay: SportsProgram = {
       },
     ],
     funnelNote:
-      'Swimming supplies five of the nine Power 4 commits, including all three from the class of 2026 (to Stanford, Florida and Purdue). Track and cross country supply the most Division I commits: nine. Five commitments went to Ivy League programs, consistent with Country Day’s academic profile. The school’s count of 48 includes one signee in college cheer, which sits outside the NCAA divisions shown here.',
+      'Swimming supplies five of the nine Power 4 commits, including all three from the class of 2026 (to Stanford, Florida and Purdue). Track and cross country supply the most Division I commits: nine. Five of the 2024–26 commitments went to Ivy League programs, consistent with Country Day’s academic profile. The school’s count of 48 includes one signee in college cheer, which sits outside the NCAA divisions shown here.',
     sportBars: [
       { sport: 'Track / XC', match: ['Track / XC'] },
       { sport: 'Swimming', match: ['Swimming'] },
