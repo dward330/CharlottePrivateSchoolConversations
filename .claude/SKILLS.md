@@ -1269,7 +1269,7 @@ missing for <school>". For the senior class alone, in the weeks after a signing 
 | **0** | Tells the developer to **turn on Claude in Chrome** and loads the browser tools in one call. |
 | **1** | Asks which school; **refuses a school not in `schools.json`**, stops on a K-8 school, flags a school with no `pipeline` card as a UX-gate case. Reads what the card holds today and **runs the window check** — if a class has graduated past the Compare window's last year, tells the user it is time to roll the window by one. |
 | **2** | Pulls the rosters for **every varsity sport**: the school's own team pages (current classes) and MaxPreps for the last three seasons plus the current one (graduating classes). |
-| **3** | Greps the school's name in all 17 **HighSchoolOT per-sport recruiting trackers**, then cross-references every senior — RealGM and LaxNumbers in Chrome, the NC Football News trackers, PrepVolleyball, SwimSwam, TennisRecruiting, MileSplit, TopDrawerSoccer, Prep Girls Hoops — and confirms each on the **college's own roster**. Applies the graduate test. **The current-senior pass** runs roster-wide first (statewide trackers, club commitment lists, the Observer previews, grepped for every school at once), confirms each class year on the school's roster, and grades verbals by source type. |
+| **3** | Greps the school's name in all 17 **HighSchoolOT per-sport recruiting trackers**, then cross-references every senior — RealGM and LaxNumbers in Chrome, the NC Football News trackers, PrepVolleyball, SwimSwam, TennisRecruiting, MileSplit, TopDrawerSoccer, Prep Girls Hoops — and confirms each on the **college's own roster**. Applies the graduate test. **The current-senior pass** runs roster-wide first (statewide trackers, club commitment lists, the Observer previews, grepped for every school the run covers), confirms each class year on the school's roster, and grades verbals by source type. |
 | **4** | Classifies with the existing level / conference / sport vocabulary (junior college → `JUCO` with `NJCAA`; dance or cheer → `Other` with `—`; never D3); `rank247` only where 247 publishes a Composite rank. |
 | **5** | Reports new, changed, verbal and ruled-out athletes, the funnel and Compare deltas, and the nulls separately from the unchecked gaps. |
 | **6–7** | Rebuilds `<School> - Sports - College Commitments 2024-2026.md`, writes `… - Varsity Roster Cross-Reference <year>.md`, **writes or extends `… - College Commitments Class of <year>.md` for the current seniors (kept forever; zero commitments is still a file)**, notes the dossier, and invokes `/plan` as `<slug>commits` with the three window values (P4, D1, all levels) and the `seniors-committed` value. |
@@ -1280,7 +1280,8 @@ leads already held, then looks for new names, against current-season rosters onl
 without Chrome if the user says so, with each blocked source listed as unchecked. It writes one research
 file (`… College Commitments Class of <year>.md`) and hands off as `<slug>seniors`. It never moves the
 funnel, the bars or the three window rows, and a **class guard** stops any card change once the
-senior class has moved on and the window has not rolled.
+senior class has moved on and the window has not rolled. It also stops a June run once the
+window has rolled, until the next class starts its senior year on 1 July.
 
 > **🔑 Claude in Chrome is required for the full run.** RealGM's school page (every basketball
 > graduate with their college) and LaxNumbers' team recruits page (every lacrosse commit by
