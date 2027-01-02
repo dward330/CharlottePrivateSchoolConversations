@@ -1,5 +1,5 @@
 # Cannon School — Sports
-> Distilled from 19 source document(s) in `source-material/sports/cannon/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-07.
+> Distilled from 19 source document(s) in `source-material/sports/cannon/`. Auto-extracted full text, lightly cleaned. Rebuilt 2027-01-01.
 **Documents:** 247Sports Recruiting Rankings, Awards and Honors, Championships, Coaches, Pedigree and Continuity, College Commitments 2024-2026, College Commitments Class of 2027, D1 Matriculation, Facilities and Infrastructure, NIL Landscape, National Basketball Profile, Power 4 Offers, Professional Athletes, Redesign Research 2026, Sports Medicine and Performance, Sports Offered, Top 100 Recruiting Rankings, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Standings 2020-2026, Win-Loss Records
 
 
@@ -1686,9 +1686,11 @@ Title and runner-up years come from the NCISAA's own results archive first, read
 
 **Reach limits.** `ncisaa.shotstat.com`, which hosts the NCISAA's golf scoreboards from 2022 on, did not resolve from this environment. Boys golf 2021 was read from the official PDF. For boys golf 2022–2026 and girls golf 2021–2025, champions are known only from press and HighSchoolOT's roundups, none naming Cannon, so a runner-up finish cannot be ruled out. Track team tables were read for 2021, 2025 and 2026 only. Cross country team tables were read for 2020, 2021, 2023 and 2024 only. Swimming was read for 2021–2025, not 2026. Wrestling was read for 2021–2023 only. Girls golf 2021–2022 champions were not read. A missing year here is therefore not evidence of no finish.
 
+Seen 2027-01-01 (plan `cuprefresh`): the NCISAA moved its 2025–26 table to its own page, `past-champions-2025-2026/`, and `current-champions/` now shows the unfinished 2026–27 season. The source link below is updated, and every 2025–26 row on the moved page still matches the ledger.
+
 Sources:
 
-- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
+- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
 - 2024–25 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2024-2025/
 - 2023–24 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/pastchampions2023-2024/
 - 2022–23 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2022-2023/
@@ -2019,9 +2021,9 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://www.maxpreps.com/nc/concord/cannon-cougars/{volleyball,lacrosse,basketball,basketball/girls}/history/
 - https://www.nba.com/draft/2026/prospects/jaden-bradley
 - https://www.ncisaa.org/
-- https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/history/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2024-2025/
+- https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2020-2021/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2021-2022/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2022-2023/

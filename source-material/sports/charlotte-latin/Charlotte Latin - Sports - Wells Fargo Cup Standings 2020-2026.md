@@ -21,9 +21,11 @@ Title and runner-up years come from the NCISAA's own results archive first, read
 
 Latin's team championships link serves an HTML wrapper; the PDF itself is on the CDN URL listed below.
 
+Seen 2027-01-01 (plan `cuprefresh`): the NCISAA moved its 2025–26 table to its own page, `past-champions-2025-2026/`, and `current-champions/` now shows the unfinished 2026–27 season. The source link below is updated, and every 2025–26 row on the moved page still matches the ledger.
+
 Sources:
 
-- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
+- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
 - 2024–25 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2024-2025/
 - 2023–24 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/pastchampions2023-2024/
 - 2022–23 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2022-2023/

@@ -1,5 +1,5 @@
 # Charlotte Christian School — Sports
-> Distilled from 20 source document(s) in `source-material/sports/charlotte-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-16.
+> Distilled from 20 source document(s) in `source-material/sports/charlotte-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2027-01-01.
 **Documents:** 247Sports Recruiting Rankings, Awards and Honors, Championships, Coaches, Pedigree and Continuity, College Commitments 2024-2026, College Commitments Class of 2027, D1 Matriculation, Facilities and Infrastructure, NIL Landscape, National Profile, Podcast Episode 33 Saleh Athletic Center, Power 4 Offers, Professional Athletes, Redesign Research 2026, Sports Medicine and Performance, Sports Offered, Top 100 Recruiting Rankings, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Standings 2020-2026, Win-Loss Records
 
 
@@ -1839,9 +1839,11 @@ Title and runner-up years come from the NCISAA's own results archive first, read
 
 The 2020 football bracket prints `27-21` beside Charlotte Christian's semifinal line and shows no champion cell, so it cannot be read alone. The Charlotte Observer's report names the final as Charlotte Christian 27, Rabun Gap 21, on Nov. 20, 2020. As an arithmetic check, Charlotte Christian's 2020–21 fall total of 70 equals 50 for that title plus 20 for girls cross country's 7th place; this is a check on the reading, not a source.
 
+Seen 2027-01-01 (plan `cuprefresh`): the NCISAA moved its 2025–26 table to its own page, `past-champions-2025-2026/`, and `current-champions/` now shows the unfinished 2026–27 season. The source link below is updated, and every 2025–26 row on the moved page still matches the ledger.
+
 Sources:
 
-- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
+- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
 - 2024–25 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2024-2025/
 - 2023–24 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/pastchampions2023-2024/
 - 2022–23 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2022-2023/
@@ -2144,9 +2146,9 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://www.maxpreps.com/news/tgHbpWvfmE2DfgT_6iiGLQ/2025-north-carolina-preseason-maxpreps-top-25-high-school-football-rankings.htm
 - https://www.milb.com/player/dj-layton-816152
 - https://www.nba.com/warriors/news/warriors-guard-stephen-curry-honored-charlotte-christian-school-and-davidson-college-north
-- https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/history/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2024-2025/
+- https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2020-2021/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2021-2022/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2022-2023/

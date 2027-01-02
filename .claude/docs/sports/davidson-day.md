@@ -1,6 +1,6 @@
 # Davidson Day School — Sports
-> Distilled from 21 source document(s) in `source-material/sports/davidson-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-07.
-**Documents:** 247Sports Recruiting Rankings, Athletics Recap 2025-2026, College Commitments 2024-2026, College Commitments Class of 2027, Redesign Research 2026, School Profile 2026-2027, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Standings 2020-2026, Awards and Honors, Championships, Coaches Pedigree and Continuity, D1 and Top-50 Academic Matriculation, Facilities and Infrastructure, NIL Landscape, National Basketball Profile, Power 4 Offers, Professional Athletes, Sports Medicine and Performance, Sports Offered, Top 100 Recruiting Rankings, WinLoss Records
+> Distilled from 22 source document(s) in `source-material/sports/davidson-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2027-01-01.
+**Documents:** 247Sports Recruiting Rankings, Athletics Recap 2025-2026, College Commitments 2024-2026, College Commitments Class of 2027, Redesign Research 2026, School Profile 2026-2027, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Standings 2020-2026, Wells Fargo Cup Standings 2026-27 In Progress, Awards and Honors, Championships, Coaches Pedigree and Continuity, D1 and Top-50 Academic Matriculation, Facilities and Infrastructure, NIL Landscape, National Basketball Profile, Power 4 Offers, Professional Athletes, Sports Medicine and Performance, Sports Offered, Top 100 Recruiting Rankings, WinLoss Records
 
 
 ---
@@ -1076,9 +1076,11 @@ Left alone: small record differences between the card and the bracket (volleybal
 
 **Reach limits.** Golf and track team tables were not read: `ncisaa.shotstat.com` did not resolve, and most track seasons link no results. Girls tennis 2021 is a single runner-up, so it stays off the list under the usual bar. Term totals leave at most 20 spring points unexplained in 2021–22, 42.5 in 2023–24 and 22.5 in 2025–26, and 37.5 is 2020–21's whole spring, so a title or runner-up finish cannot hide in any of them. In fall 2020–21, volleyball's quarterfinal leaves at most 22.5.
 
+Seen 2027-01-01 (plan `cuprefresh`): the NCISAA moved its 2025–26 table to its own page, `past-champions-2025-2026/`, and `current-champions/` now shows the unfinished 2026–27 season. The source link below is updated, and every 2025–26 row on the moved page still matches the ledger.
+
 Sources:
 
-- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
+- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
 - 2024–25 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2024-2025/
 - 2023–24 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/pastchampions2023-2024/
 - 2022–23 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2022-2023/
@@ -1537,6 +1539,90 @@ the sports in question: "Boys' Soccer 2022, 2023, 2024" · "Girls' Soccer 2011, 
 sum to 37 across 13 programs. The newest year on the list is 2025, and the spring 2026 boys tennis
 title (2025–26) is still missing. So the school's 37 runs through 2024–25 (with the two years the
 NCISAA results do not support, recorded above), not through 2025–26 as the Honors ledger says.
+
+
+---
+
+## Wells Fargo Cup Standings 2026-27 In Progress
+
+*Source file: `Davidson Day - Sports - Wells Fargo Cup Standings 2026-27 In Progress.md`*
+
+# Davidson Day - Sports - Wells Fargo Cup Standings 2026-27 In Progress
+
+## Method
+
+Retrieved 2027-01-01 with curl from the NCISAA's Current Standings page, while planning `/wells-fargo-cup`'s refresh mode (plan `cuprefresh`). Rows were transcribed by script from the published tables.
+
+**These are not final.** Only the fall column is filled in; winter and spring are blank for every school in all four classes. Nothing in this file belongs in the Cup ledger (`src/data/wellsFargoCup.ts`) or on a card, which hold finished seasons only. When the final 2026–27 table posts, its record replaces this file.
+
+This file holds 3A (Davidson Day, SouthLake Christian and Hickory Grove Christian) and 2A (Gaston Day). 4A is in Providence Day's file of the same name. Four schools in these two tables are new to the ledger: Liberty Christian Academy in 3A, and Cape Fear Christian Academy, Southeastern Christian and North Hills Christian School in 2A. Salem Christian School in 2A is Salem Baptist Christian School under its new name, which the ledger holds as `salem-baptist`.
+
+A blank place is copied as "(blank)". The association prints 0 points for those schools. A dash in Winter and Spring means the cell was empty.
+
+Sources:
+
+- 2026–27 current standings: https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
+- 2025–26 final standings, moved to its own page by this date: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
+
+## Wells Fargo Cup 3A standings, 2026–27, fall points only
+
+| Place | School | Fall | Winter | Spring | Total |
+|---|---|---|---|---|---|
+| 1 | Cary Christian School | 157.5 | — | — | 157.5 |
+| 2 | Forsyth Country Day School | 142.5 | — | — | 142.5 |
+| 3 | Cape Fear Academy | 132.5 | — | — | 132.5 |
+| 4 | Davidson Day School | 122.5 | — | — | 122.5 |
+| 5 | Asheville Christian Academy | 105 | — | — | 105 |
+| T6 | Trinity School of Durham and Chapel Hill | 100 | — | — | 100 |
+| T6 | John Paul II Catholic High School | 100 | — | — | 100 |
+| 8 | Asheville School | 92.5 | — | — | 92.5 |
+| 9 | Calvary Day School | 90 | — | — | 90 |
+| 10 | Wake Christian Academy | 87.5 | — | — | 87.5 |
+| T11 | Coastal Christian High School | 80 | — | — | 80 |
+| T11 | Trinity Academy | 80 | — | — | 80 |
+| T11 | Burlington Christian Academy | 80 | — | — | 80 |
+| 14 | Wayne Christian School | 70 | — | — | 70 |
+| T15 | High Point Christian Academy | 60 | — | — | 60 |
+| T15 | Southlake Christian Academy | 60 | — | — | 60 |
+| 17 | Concord Academy | 45 | — | — | 45 |
+| 18 | Arendell Parrott Academy | 37.5 | — | — | 37.5 |
+| T19 | Hickory Grove Christian School | 25 | — | — | 25 |
+| T19 | Fayetteville Christian School | 25 | — | — | 25 |
+| T21 | Grace Christian School (Raleigh) | 22.5 | — | — | 22.5 |
+| T21 | Grace Christian (Sanford) | 22.5 | — | — | 22.5 |
+| 23 | Liberty Christian Academy | 0 | — | — | 0 |
+| 24 | Thales Academy - Apex | 0 | — | — | 0 |
+| 25 | Thales Academy - Rolesville | 0 | — | — | 0 |
+
+## Wells Fargo Cup 2A standings, 2026–27, fall points only
+
+| Place | School | Fall | Winter | Spring | Total |
+|---|---|---|---|---|---|
+| 1 | Hickory Christian Academy | 152.5 | — | — | 152.5 |
+| 2 | Village Christian Academy | 135 | — | — | 135 |
+| 3 | Caldwell Academy | 125 | — | — | 125 |
+| 4 | Carolina Day School | 120 | — | — | 120 |
+| 5 | St. Thomas More Academy | 117.5 | — | — | 117.5 |
+| 6 | Faith Christian School | 105 | — | — | 105 |
+| 7 | Rocky Mount Academy | 97.5 | — | — | 97.5 |
+| 8 | Harrells Christian Academy | 92.5 | — | — | 92.5 |
+| 9 | Gaston Day School | 80 | — | — | 80 |
+| 10 | Greenfield School | 75 | — | — | 75 |
+| T11 | The Epiphany School of Global Studies | 50 | — | — | 50 |
+| T11 | Westchester Country Day School | 50 | — | — | 50 |
+| T13 | Fayetteville Academy | 45 | — | — | 45 |
+| T13 | Trinity Christian School | 45 | — | — | 45 |
+| 15 | St. David’s School | 37.5 | — | — | 37.5 |
+| 16 | University Christian High School | 35 | — | — | 35 |
+| T17 | Cape Fear Christian Academy | 22.5 | — | — | 22.5 |
+| T17 | Carolina Friends School | 22.5 | — | — | 22.5 |
+| T17 | Northwood Temple Academy | 22.5 | — | — | 22.5 |
+| 20 | Southeastern Christian | 15 | — | — | 15 |
+| (blank) | North Hills Christian School | 0 | — | — | 0 |
+| (blank) | Neuse Christian Academy | 0 | — | — | 0 |
+| (blank) | Freedom Christian Academy | 0 | — | — | 0 |
+| (blank) | Salem Christian School | 0 | — | — | 0 |
+| (blank) | Berean Baptist Academy | 0 | — | — | 0 |
 
 
 ---
@@ -2456,6 +2542,7 @@ Davidson Day School — Athletics Research Series · compiled from public source
 - https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/history/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2024-2025/
+- https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2020-2021/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2021-2022/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2022-2023/

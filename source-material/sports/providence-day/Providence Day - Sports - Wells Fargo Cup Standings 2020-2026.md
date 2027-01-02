@@ -10,6 +10,8 @@ Other report claims that failed: Conference Cup points do NOT feed the NCHSAA St
 
 Published oddities are copied as published: in 2022–23 4A Carmel Christian is listed 14th with 142.5, below Wesleyan's 14th with 147.5; in 2024–25 3A the list runs T7, T7, 8 and Hickory Grove sits at 12. 2019–20 is left out because the season was cut short (spring is DNF). PD's school-stated count of 12 Cups through 2024–25, "4th Cup Title in five years", agrees with these tables. The results table holds the app's roster; the following table holds the rest of the 4A field, so Providence Day's table shows the whole division, including Metrolina Christian, a Charlotte 4A school outside the roster.
 
+Seen 2027-01-01 (plan `cuprefresh`): the NCISAA moved its 2025–26 table to its own page, `past-champions-2025-2026/`, and `current-champions/` now shows the unfinished 2026–27 season. The source link below is updated, and every 2025–26 row on the moved page still matches the ledger.
+
 Sources:
 
 - 2020–21 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2020-2021/
@@ -17,7 +19,7 @@ Sources:
 - 2022–23 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2022-2023/
 - 2023–24 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/pastchampions2023-2024/
 - 2024–25 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2024-2025/
-- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
+- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
 - Scoring and history: https://www.ncisaa.org/recognition/wells-fargo-cup/history/
 - NCISAA sport list: https://www.ncisaa.org/sports/
 - 2025–26 NCISAA champions by sport: https://www.highschoolot.com/story/the-2025-26-ncisaa-team-state-champions-in-every-sport/22322092/

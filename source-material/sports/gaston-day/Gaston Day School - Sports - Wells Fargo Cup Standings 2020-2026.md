@@ -60,9 +60,11 @@ The untraced 15 and 20 are too small to hide a title or a runner-up finish. In 2
 
 **Reach limits.** Boys and girls golf for 2024–25 and 2025–26 were not read beyond the term totals. 2025's 2A golf top three is Village Christian, Burlington Christian and O'Neal, per O'Neal's report. Cross country 2022 and 2025 and swimming 2026 were not read, and the fall and winter totals for those seasons are exact without them.
 
+Seen 2027-01-01 (plan `cuprefresh`): the NCISAA moved its 2025–26 table to its own page, `past-champions-2025-2026/`, and `current-champions/` now shows the unfinished 2026–27 season. The source link below is updated, and every 2025–26 row on the moved page still matches the ledger.
+
 Sources:
 
-- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
+- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
 - 2024–25 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2024-2025/
 - 2023–24 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/pastchampions2023-2024/
 - 2022–23 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2022-2023/

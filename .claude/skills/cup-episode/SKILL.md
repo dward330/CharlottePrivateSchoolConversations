@@ -63,9 +63,9 @@ Compare **every cell** of the division's latest final season (place, tie mark, p
 the fall/winter/spring splits where published) with `src/data/wellsFargoCup.ts`.
 
 - **Any difference → stop.** Report the cells, and recommend a ledger correction through
-  `/wells-fargo-cup` → `/plan`. Never build an episode on figures the app disagrees with.
+  `/wells-fargo-cup`'s refresh mode → `/plan`. Never build an episode on figures the app disagrees with.
 - **A newer final season posted** (for example 2026–27, in summer 2027) **→ stop** the same
-  way: the ledger gets the new season first.
+  way: the ledger gets the new season first, through the same refresh mode.
 - A page that cannot be reached: say which, and do not build until it can be checked.
 
 ## Step 3: the live season and extras

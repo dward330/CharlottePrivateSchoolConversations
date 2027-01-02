@@ -1,5 +1,5 @@
 # Trinity Episcopal School — Sports
-> Distilled from 2 source document(s) in `source-material/sports/trinity-episcopal/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-20.
+> Distilled from 2 source document(s) in `source-material/sports/trinity-episcopal/`. Auto-extracted full text, lightly cleaned. Rebuilt 2027-01-01.
 **Documents:** Selected Results and Coaching, Sports Offered and Participation
 
 

@@ -1,5 +1,5 @@
 # Gaston Day School — Sports
-> Distilled from 5 source document(s) in `source-material/sports/gaston-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-23.
+> Distilled from 5 source document(s) in `source-material/sports/gaston-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2027-01-01.
 **Documents:** College Commitments Class of 2027, College Commitments 2024-2026, Program and Championship Ledger 2026, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Standings 2020-2026
 
 
@@ -544,9 +544,11 @@ The untraced 15 and 20 are too small to hide a title or a runner-up finish. In 2
 
 **Reach limits.** Boys and girls golf for 2024–25 and 2025–26 were not read beyond the term totals. 2025's 2A golf top three is Village Christian, Burlington Christian and O'Neal, per O'Neal's report. Cross country 2022 and 2025 and swimming 2026 were not read, and the fall and winter totals for those seasons are exact without them.
 
+Seen 2027-01-01 (plan `cuprefresh`): the NCISAA moved its 2025–26 table to its own page, `past-champions-2025-2026/`, and `current-champions/` now shows the unfinished 2026–27 season. The source link below is updated, and every 2025–26 row on the moved page still matches the ledger.
+
 Sources:
 
-- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
+- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
 - 2024–25 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2024-2025/
 - 2023–24 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/pastchampions2023-2024/
 - 2022–23 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2022-2023/
@@ -679,8 +681,8 @@ Dropped, under the usual bar of a title or a runner-up year: boys golf 2021 (3rd
 - https://www.maxpreps.com/nc/gastonia/gaston-day-spartans/volleyball/
 - https://www.maxpreps.com/nc/gastonia/gaston-day-spartans/volleyball/23-24/roster/
 - https://www.maxpreps.com/nc/gastonia/gaston-day-spartans/volleyball/24-25/roster/
-- https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2024-2025/
+- https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2020-2021/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2021-2022/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2022-2023/

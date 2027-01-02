@@ -33,7 +33,7 @@
 | ✝️ | [`faith-life`](#faith-life) | A faith-based school's own site → two research passes → go/no-go → Faith & Spiritual Life plan | ❌ Never | — |
 | 🏛️ | [`school-at-a-glance`](#school-at-a-glance) | The school's own live site → every basic fact (size, faculty, who stays, governance, finances, history) → go/no-go → School at a Glance plan | ❌ Never | — |
 | 🚌 | [`transportation-and-carpool`](#transportation-and-carpool) | Adds the area to a school, or refreshes it when the school has it: the school's own live site → bus routes, fares, shuttle and late bus, sign-up, carpool and parking → go/no-go and a build plan, or every fact against the app and a refresh plan | ❌ Never | — |
-| 🏆 | [`wells-fargo-cup`](#wells-fargo-cup) | Official Cup tables → go/no-go → next school's Cup card plan | ❌ Never | — |
+| 🏆 | [`wells-fargo-cup`](#wells-fargo-cup) | Adds the Cup card to a school, or refreshes the Cup when the school has it or none is named: official Cup tables → go/no-go and a build plan, or every ledger row and link against the live tables → correction, yearly season roll or nothing to change | ❌ Never | — |
 | 🗓️ | [`summer-schedule-builder`](#summer-schedule-builder) | The school's live summer pages + brochure → shape fit → go/no-go → Summer Schedule Builder plan | ❌ Never | — |
 | 📣 | [`cup-episode`](#cup-episode) | One Cup division → podcast | ❌ Generates files | Single |
 | 💡 | [`episode-ideas`](#episode-ideas) | What should the show cover next? → ranked, de-duplicated episode ideas | ❌ Never | — |
@@ -63,7 +63,7 @@ school's Faith & Spiritual Life area, researched the same way and ending the sam
 in a go/no-go and then a `/plan` handoff), `transportation-and-carpool` (how students get
 to a school, researched the same way and ending the same way, with any design change put to
 the user first; a school that already has the area is refreshed instead, against a fresh read of
-its site), `wells-fargo-cup` (the next school's Cup card,
+its site), `wells-fargo-cup` (the next school's Cup card, or a refresh of the Cup for every school,
 ending the same way), `athlete-commits` (a roster school's College Pipeline refresh, ending
 the same way), `consistency-self-scan` (a whole-app scan for self-contradictions, ending the
 same way), `site-recheck` (one school's own website against everything the app cites and
@@ -1067,10 +1067,13 @@ is still live without asking.
 
 ## 🏆 `wells-fargo-cup`
 
-**Add the next school to the Sports area's Wells Fargo Cup card: re-verify its ledger rows
-against the association's own tables, confirm its point sources, and hand a GO to `/plan`.**
+**Add a school to the Sports area's Wells Fargo Cup card, or refresh the Cup data the app
+already shows.** The repo picks the mode. A school without the card gets **add mode**: its ledger
+rows re-verified against the association's own tables, its point sources confirmed, and a GO handed
+to `/plan`. A school with the card, or no school named, gets **refresh mode**: every ledger row and
+link against the live tables, then a correction, the yearly season roll, or nothing to change.
 
-`.claude/skills/wells-fargo-cup/SKILL.md` · added 2026-10-31 · updated 2026-12-28 (check the point-source list against the points)
+`.claude/skills/wells-fargo-cup/SKILL.md` + `standings.mjs` (the read-only comparison script) · added 2026-10-31 · updated 2027-01-01 (refresh mode, plan `cuprefresh`: on its first run it found that the 2025–26 link on 11 school pages opened the unfinished 2026–27 table)
 
 The card is data-driven, with a shared ledger in `src/data/wellsFargoCup.ts` and everything
 computed in `src/lib/wellsFargoCup.ts`. So a new school normally needs a `cup` block and no
@@ -1079,18 +1082,39 @@ rows, `cup-finish`, `cup-titles` and `cup-best`, so a new season or a ledger cor
 cells, and `check:cup` fails until they match.
 
 With SouthLake Christian (plan southlakecup), the twelfth card, every roster high school has
-the card again, so the skill next runs for a newly added high school.
+the card, so add mode next runs for a newly added high school.
 
-**Use it when** a school should get the Cup card: `/wells-fargo-cup`, "add the Wells Fargo
-Cup for <school>", "add the next school to the Cup card".
+**Use it when** a school should get the Cup card ("add the Wells Fargo Cup for <school>", "add
+the next school to the Cup card"), or to check the Cup we show: "refresh the Wells Fargo Cup", "is
+the Cup data current", "are the 2026–27 Cup standings final", "roll the Cup to the new season". Run
+the refresh in **late June or July** once both associations have posted, in **September** for late
+corrections, and in **January**, when last season's link moves.
+
+**Add mode**
 
 | Step | What it does |
 |---|---|
-| **1** | Asks which school; stops on a K-8 school, one that already has `cup`, or one not in `schools.json`. |
-| **2** | Fetches every season's official table and compares that school's rows and its divisions' leaders. |
+| **1** | Picks the mode; stops on a K-8 school or one not in `schools.json`. |
+| **2** | Runs `standings.mjs` over every season's official table, which compares that school's rows and its divisions' leaders. |
 | **3** | Builds the point sources for all six seasons from the association's own results (the NCISAA bracket archive, or the NCHSAA record books) and the school's title list, not the three-season `record` card, and drops anything unconfirmed. |
 | **4** | Reports **GO / NO-GO**, with the computed headline, tiles and table rows. GO needs one verified season. |
 | **5–6** | Saves the record to `source-material/sports/<slug>/` and invokes `/plan` as `<slug>cup`. |
+
+**Refresh mode**
+
+| Step | What it does |
+|---|---|
+| **R1** | Runs `standings.mjs`: a link that opens the wrong season, a ledger row that differs from its page, and how far the newest season has got. Exit 2 means a page could not be read, and then nothing counts as clean. |
+| **R2** | Reads the NCHSAA's posts by hand against Charlotte Catholic's rows. |
+| **R3** | Names the outcome: season roll, correction or nothing to change. Nothing to change writes no files. |
+| **R4** | Checks the point sources of the named school, or of every school on a roll. |
+| **R5** | Finds every sentence that restates the Cup. |
+| **R6** | Reports before and after for every school, and asks. |
+| **R7** | Saves one record per standings holder and invokes `/plan` as `cuproll<yy>` or `cupfix<mon><yy>`. |
+
+> **🏁 Finished seasons only, and the roll is the user's call.** A season goes in once both
+> associations have posted their finals. The window stays six seasons, so the oldest drops, and a
+> title can leave with it.
 
 > **🔒 Official association tables only.** An AI report is a lead to check, never a source:
 > the report behind the design matched 10 of 60 official cells.
@@ -1633,7 +1657,7 @@ How to update it:
    committed so any session can republish it. Keep the entry's shape: command, job line, then
    *Run it when* / *It produces* / *It never*. Put a new skill in the group its purpose fits
    (one that serves two groups gets its full entry in one and a short pointer entry in the other,
-   as `/episode-ideas` and `/transportation-and-carpool` do),
+   as `/episode-ideas`, `/transportation-and-carpool` and `/wells-fargo-cup` do),
    and keep the count in the lede and the footer and the footer's date current.
 2. Republish through the Claude artifacts connector (`mcp__claude-artifacts__*`).
    `get_artifact` on the link above gives the slug and the live version. The live page is

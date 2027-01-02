@@ -10,9 +10,11 @@ Retrieved 2026-11-01 with curl from the NCISAA's own Wells Fargo Cup pages, for 
 
 The ledger was re-checked in the same pass. All six official season tables were fetched, and all 60 `CUP_RECORDS` rows for the 10 NCISAA schools on the roster matched on place, points, fall, winter, spring and class. Charlotte Catholic's single NCHSAA row (2025–26, 6A, 1st, 655) was not confirmed in that pass, because the cited article returned no usable match. It was confirmed later on 2026-11-01 against the NCHSAA's own post, "2025-2026 Wells Fargo State Cup Champions" (published 2026-06-25): https://www.nchsaa.org/2025-2026-wells-fargo-cup-champions/. That post lists 6A as Charlotte Catholic 655, Watauga 580, East Chapel Hill 515, Northern Guilford 507.5 and Middle Creek (Apex) 450.83. It names only the top five, so no field size is held for NCHSAA 6A.
 
+Seen 2027-01-01 (plan `cuprefresh`): the NCISAA moved its 2025–26 table to its own page, `past-champions-2025-2026/`, and `current-champions/` now shows the unfinished 2026–27 season. The source link below is updated, and every 2025–26 row on the moved page still matches the ledger.
+
 Sources:
 
-- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
+- 2025–26 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2025-2026/
 - 2024–25 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions-2024-2025/
 - 2023–24 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/pastchampions2023-2024/
 - 2022–23 standings: https://www.ncisaa.org/recognition/wells-fargo-cup/past-champions/past-champions-2022-2023/
