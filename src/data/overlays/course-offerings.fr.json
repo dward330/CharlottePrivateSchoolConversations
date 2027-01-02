@@ -9,6 +9,7 @@
         "providence-day:guideYear",
         "charlotte-christian:guideYear",
         "charlotte-catholic:guideYear",
+        "charlotte-country-day:guideYear",
         "cannon:guideYear",
         "covenant-day:guideYear",
         "davidson-day:guideYear",
@@ -134,6 +135,8 @@
       "of": "722769af",
       "at": [
         "providence-day:divisions[0].departments[0].courses[1].title",
+        "charlotte-country-day:divisions[1].departments[1].courses[0].title",
+        "charlotte-country-day:divisions[1].departments[1].courses[2].title",
         "cannon:divisions[0].departments[0].courses[0].title",
         "covenant-day:divisions[1].departments[0].courses[0].title",
         "covenant-day:divisions[1].departments[1].courses[0].title",
@@ -171,7 +174,9 @@
         "charlotte-christian:divisions[2].departments[3].name",
         "charlotte-catholic:divisions[0].departments[6].name",
         "charlotte-country-day:divisions[0].departments[0].courses[3].title",
+        "charlotte-country-day:divisions[1].departments[2].name",
         "charlotte-country-day:divisions[1].departments[2].courses[0].title",
+        "charlotte-country-day:divisions[1].departments[2].courses[1].title",
         "charlotte-country-day:divisions[1].departments[2].courses[2].title",
         "charlotte-country-day:divisions[1].departments[2].courses[3].title",
         "cannon:divisions[0].departments[0].courses[2].title",
@@ -216,8 +221,8 @@
         "charlotte-christian:divisions[2].departments[4].name",
         "charlotte-catholic:divisions[0].departments[7].name",
         "charlotte-country-day:divisions[0].departments[0].courses[4].title",
+        "charlotte-country-day:divisions[1].departments[1].courses[1].title",
         "charlotte-country-day:divisions[1].departments[1].courses[3].title",
-        "charlotte-country-day:divisions[1].departments[1].courses[5].title",
         "cannon:divisions[0].departments[0].courses[3].title",
         "cannon:divisions[1].departments[0].courses[2].title",
         "cannon:divisions[2].departments[3].name",
@@ -549,8 +554,8 @@
         "charlotte-latin:divisions[2].departments[0].name",
         "charlotte-christian:divisions[2].departments[1].name",
         "charlotte-catholic:divisions[0].departments[0].name",
-        "charlotte-country-day:divisions[1].departments[1].courses[2].title",
         "charlotte-country-day:divisions[1].departments[1].courses[4].title",
+        "charlotte-country-day:divisions[1].departments[1].courses[6].title",
         "charlotte-country-day:divisions[2].departments[0].name",
         "cannon:divisions[1].departments[0].courses[0].title",
         "cannon:divisions[2].departments[0].name",
@@ -595,7 +600,8 @@
         "charlotte-christian:divisions[1].departments[3].courses[1].tag",
         "charlotte-christian:divisions[1].departments[4].courses[1].tag",
         "charlotte-country-day:divisions[1].departments[0].courses[1].tag",
-        "charlotte-country-day:divisions[1].departments[1].courses[1].tag",
+        "charlotte-country-day:divisions[1].departments[1].courses[2].tag",
+        "charlotte-country-day:divisions[1].departments[1].courses[3].tag",
         "charlotte-country-day:divisions[1].departments[2].courses[1].tag",
         "charlotte-country-day:divisions[1].departments[5].courses[2].tag",
         "charlotte-country-day:divisions[1].departments[5].courses[6].tag",
@@ -675,8 +681,8 @@
         "charlotte-christian:divisions[1].departments[3].courses[2].tag",
         "charlotte-christian:divisions[1].departments[4].courses[2].tag",
         "charlotte-country-day:divisions[1].departments[0].courses[3].tag",
-        "charlotte-country-day:divisions[1].departments[1].courses[2].tag",
-        "charlotte-country-day:divisions[1].departments[1].courses[3].tag",
+        "charlotte-country-day:divisions[1].departments[1].courses[4].tag",
+        "charlotte-country-day:divisions[1].departments[1].courses[5].tag",
         "charlotte-country-day:divisions[1].departments[2].courses[2].tag",
         "charlotte-country-day:divisions[1].departments[5].courses[3].tag",
         "covenant-day:divisions[1].departments[1].courses[0].tag",
@@ -749,9 +755,8 @@
         "charlotte-christian:divisions[1].departments[4].courses[3].tag",
         "charlotte-country-day:divisions[1].departments[0].courses[6].tag",
         "charlotte-country-day:divisions[1].departments[0].courses[7].tag",
-        "charlotte-country-day:divisions[1].departments[0].courses[8].tag",
-        "charlotte-country-day:divisions[1].departments[1].courses[4].tag",
-        "charlotte-country-day:divisions[1].departments[1].courses[5].tag",
+        "charlotte-country-day:divisions[1].departments[1].courses[6].tag",
+        "charlotte-country-day:divisions[1].departments[1].courses[7].tag",
         "charlotte-country-day:divisions[1].departments[2].courses[3].tag",
         "charlotte-country-day:divisions[1].departments[5].courses[4].tag",
         "cannon:divisions[1].departments[1].courses[3].tag",
@@ -928,16 +933,17 @@
         "charlotte-country-day:divisions[2].departments[2].courses[20].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[7].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[8].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[10].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[13].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[9].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[11].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[14].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[16].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[15].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[17].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[18].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[19].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[20].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[22].tag",
         "charlotte-country-day:divisions[2].departments[6].courses[0].tag",
-        "charlotte-country-day:divisions[2].departments[7].courses[2].tag",
+        "charlotte-country-day:divisions[2].departments[7].courses[3].tag",
         "charlotte-country-day:divisions[2].departments[8].courses[0].tag"
       ]
     },
@@ -995,6 +1001,7 @@
         "charlotte-latin:divisions[1].departments[5].courses[3].tag",
         "charlotte-latin:divisions[1].departments[5].courses[4].tag",
         "charlotte-latin:divisions[1].departments[5].courses[5].tag",
+        "charlotte-country-day:divisions[1].departments[3].courses[2].tag",
         "cannon:divisions[1].departments[2].courses[2].tag",
         "cannon:divisions[1].departments[3].courses[2].tag",
         "davidson-day:divisions[1].departments[0].courses[6].tag",
@@ -1054,6 +1061,8 @@
         "charlotte-catholic:divisions[0].departments[2].name",
         "charlotte-country-day:divisions[0].departments[0].courses[2].title",
         "charlotte-country-day:divisions[1].departments[0].name",
+        "charlotte-country-day:divisions[1].departments[0].courses[0].title",
+        "charlotte-country-day:divisions[1].departments[0].courses[1].title",
         "charlotte-country-day:divisions[2].departments[1].name",
         "cannon:divisions[0].departments[0].courses[1].title",
         "cannon:divisions[1].departments[1].name",
@@ -1117,7 +1126,6 @@
         "providence-day:divisions[2].departments[3].courses[1].tag",
         "providence-day:divisions[2].departments[3].courses[3].tag",
         "providence-day:divisions[2].departments[3].courses[5].tag",
-        "charlotte-country-day:divisions[1].departments[0].courses[2].tag",
         "cannon:divisions[1].departments[1].courses[2].tag",
         "cannon:divisions[1].departments[1].courses[4].tag",
         "cannon:divisions[2].departments[1].courses[2].tag",
@@ -1312,6 +1320,7 @@
         "providence-day:divisions[2].departments[1].name",
         "charlotte-latin:divisions[1].departments[1].name",
         "charlotte-latin:divisions[2].departments[1].name",
+        "charlotte-country-day:divisions[1].departments[1].courses[7].title",
         "hickory-grove-christian:divisions[1].departments[2].name",
         "southlake-christian:divisions[2].departments[3].name"
       ]
@@ -1756,7 +1765,6 @@
         "charlotte-christian:divisions[2].departments[5].courses[3].tag",
         "charlotte-christian:divisions[2].departments[5].courses[6].tag",
         "charlotte-christian:divisions[2].departments[7].courses[1].tag",
-        "charlotte-country-day:divisions[2].departments[0].courses[9].tag",
         "charlotte-country-day:divisions[2].departments[1].courses[0].tag",
         "charlotte-country-day:divisions[2].departments[1].courses[1].tag",
         "charlotte-country-day:divisions[2].departments[1].courses[3].tag",
@@ -1774,7 +1782,7 @@
         "charlotte-country-day:divisions[2].departments[5].courses[0].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[3].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[5].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[26].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[28].tag",
         "davidson-day:divisions[2].departments[4].courses[1].tag",
         "davidson-day:divisions[2].departments[4].courses[7].tag",
         "davidson-day:divisions[2].departments[5].courses[0].tag",
@@ -2402,6 +2410,7 @@
         "charlotte-country-day:divisions[2].departments[2].courses[2].tag",
         "charlotte-country-day:divisions[2].departments[2].courses[5].tag",
         "charlotte-country-day:divisions[2].departments[2].courses[12].tag",
+        "charlotte-country-day:divisions[2].departments[2].courses[16].tag",
         "charlotte-country-day:divisions[2].departments[2].courses[17].tag",
         "charlotte-country-day:divisions[2].departments[3].courses[5].tag",
         "charlotte-country-day:divisions[2].departments[3].courses[7].tag",
@@ -2411,12 +2420,13 @@
         "charlotte-country-day:divisions[2].departments[4].courses[5].tag",
         "charlotte-country-day:divisions[2].departments[4].courses[9].tag",
         "charlotte-country-day:divisions[2].departments[4].courses[13].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[9].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[21].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[22].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[10].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[23].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[24].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[25].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[26].tag",
         "charlotte-country-day:divisions[2].departments[6].courses[1].tag",
+        "charlotte-country-day:divisions[2].departments[6].courses[2].tag",
         "cannon:divisions[2].departments[1].courses[7].tag",
         "cannon:divisions[2].departments[1].courses[10].tag",
         "cannon:divisions[2].departments[1].courses[12].tag",
@@ -2943,7 +2953,6 @@
         "charlotte-latin:divisions[2].departments[3].courses[2].title",
         "charlotte-christian:divisions[2].departments[2].courses[1].title",
         "charlotte-catholic:divisions[0].departments[2].courses[2].title",
-        "charlotte-country-day:divisions[1].departments[0].courses[8].title",
         "charlotte-country-day:divisions[2].departments[1].courses[1].title",
         "covenant-day:divisions[0].departments[1].courses[1].title",
         "davidson-day:divisions[2].departments[1].courses[2].title",
@@ -3355,8 +3364,9 @@
         "charlotte-christian:divisions[2].departments[8].courses[3].tag",
         "charlotte-christian:divisions[2].departments[8].courses[5].tag",
         "charlotte-christian:divisions[2].departments[10].courses[0].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[11].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[12].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[13].tag",
+        "charlotte-country-day:divisions[2].departments[7].courses[1].tag",
         "davidson-day:divisions[2].departments[1].courses[4].tag",
         "davidson-day:divisions[2].departments[8].courses[4].tag",
         "hickory-grove-christian:divisions[0].departments[3].courses[8].tag",
@@ -3544,6 +3554,7 @@
       "of": "c07aaf7a",
       "at": [
         "providence-day:divisions[2].departments[3].courses[18].title",
+        "charlotte-country-day:divisions[2].departments[2].courses[16].title",
         "davidson-day:divisions[2].departments[3].courses[2].title"
       ]
     },
@@ -3720,7 +3731,7 @@
       "of": "1c7b7290",
       "at": [
         "providence-day:divisions[2].departments[4].courses[10].title",
-        "charlotte-country-day:divisions[2].departments[6].courses[1].title",
+        "charlotte-country-day:divisions[2].departments[6].courses[2].title",
         "davidson-day:divisions[2].departments[6].courses[2].title"
       ]
     },
@@ -3736,6 +3747,7 @@
       "of": "b34fad00",
       "at": [
         "providence-day:divisions[2].departments[4].courses[11].title",
+        "charlotte-country-day:divisions[2].departments[6].courses[1].title",
         "davidson-day:divisions[2].departments[6].courses[1].title"
       ]
     },
@@ -4253,7 +4265,7 @@
         "providence-day:divisions[2].departments[7].courses[8].title",
         "charlotte-latin:divisions[2].departments[7].courses[6].title",
         "charlotte-catholic:divisions[0].departments[0].courses[16].title",
-        "charlotte-country-day:divisions[2].departments[5].courses[26].title",
+        "charlotte-country-day:divisions[2].departments[5].courses[28].title",
         "covenant-day:divisions[0].departments[6].courses[13].title",
         "carmel-christian:divisions[0].departments[7].courses[11].title",
         "gaston-day:divisions[1].departments[7].courses[12].title"
@@ -4271,7 +4283,7 @@
       "of": "fa9a174d",
       "at": [
         "providence-day:divisions[2].departments[7].courses[9].title",
-        "charlotte-country-day:divisions[2].departments[5].courses[24].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[26].title"
       ]
     },
     {
@@ -4606,22 +4618,20 @@
         "charlotte-catholic:divisions[0].departments[10].courses[17].tag",
         "charlotte-catholic:divisions[0].departments[10].courses[24].tag",
         "charlotte-catholic:divisions[0].departments[10].courses[25].tag",
-        "charlotte-country-day:divisions[1].departments[0].courses[4].tag",
-        "charlotte-country-day:divisions[1].departments[0].courses[5].tag",
         "charlotte-country-day:divisions[2].departments[1].courses[2].tag",
         "charlotte-country-day:divisions[2].departments[1].courses[4].tag",
         "charlotte-country-day:divisions[2].departments[1].courses[9].tag",
         "charlotte-country-day:divisions[2].departments[2].courses[11].tag",
-        "charlotte-country-day:divisions[2].departments[2].courses[16].tag",
         "charlotte-country-day:divisions[2].departments[2].courses[22].tag",
         "charlotte-country-day:divisions[2].departments[3].courses[2].tag",
+        "charlotte-country-day:divisions[2].departments[3].courses[15].tag",
         "charlotte-country-day:divisions[2].departments[4].courses[0].tag",
         "charlotte-country-day:divisions[2].departments[4].courses[4].tag",
         "charlotte-country-day:divisions[2].departments[4].courses[8].tag",
         "charlotte-country-day:divisions[2].departments[4].courses[12].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[1].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[27].tag",
-        "charlotte-country-day:divisions[2].departments[6].courses[2].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[29].tag",
+        "charlotte-country-day:divisions[2].departments[6].courses[3].tag",
         "cannon:divisions[2].departments[1].courses[0].tag",
         "cannon:divisions[2].departments[1].courses[1].tag",
         "cannon:divisions[2].departments[1].courses[3].tag",
@@ -4858,7 +4868,7 @@
       "of": "d70bc8a8",
       "at": [
         "providence-day:divisions[2].departments[8].courses[16].title",
-        "charlotte-country-day:divisions[2].departments[5].courses[9].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[10].title"
       ]
     },
     {
@@ -5006,7 +5016,8 @@
         "charlotte-country-day:divisions[2].departments[3].courses[12].tag",
         "charlotte-country-day:divisions[2].departments[3].courses[13].tag",
         "charlotte-country-day:divisions[2].departments[3].courses[14].tag",
-        "charlotte-country-day:divisions[2].departments[3].courses[15].tag",
+        "charlotte-country-day:divisions[2].departments[3].courses[16].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[21].tag",
         "cannon:divisions[2].departments[7].courses[0].tag",
         "davidson-day:divisions[2].departments[1].courses[6].tag",
         "davidson-day:divisions[2].departments[5].courses[5].tag",
@@ -5190,8 +5201,8 @@
         "charlotte-christian:divisions[1].departments[4].courses[0].tag",
         "charlotte-country-day:divisions[1].departments[0].courses[0].tag",
         "charlotte-country-day:divisions[1].departments[1].courses[0].tag",
+        "charlotte-country-day:divisions[1].departments[1].courses[1].tag",
         "charlotte-country-day:divisions[1].departments[2].courses[0].tag",
-        "charlotte-country-day:divisions[1].departments[4].courses[5].tag",
         "charlotte-country-day:divisions[1].departments[5].courses[1].tag",
         "charlotte-country-day:divisions[1].departments[5].courses[5].tag",
         "cannon:divisions[1].departments[2].courses[0].tag",
@@ -5433,6 +5444,7 @@
         "charlotte-latin:divisions[1].departments[4].courses[1].title",
         "charlotte-christian:divisions[2].departments[5].courses[2].title",
         "charlotte-catholic:divisions[0].departments[10].courses[12].title",
+        "charlotte-country-day:divisions[1].departments[3].courses[2].title",
         "trinity-episcopal:divisions[1].departments[1].courses[1].title"
       ]
     },
@@ -5559,7 +5571,6 @@
       "of": "7f535550",
       "at": [
         "charlotte-latin:divisions[1].departments[5].courses[1].title",
-        "charlotte-country-day:divisions[1].departments[2].courses[4].title",
         "gaston-day:divisions[1].departments[7].courses[1].title"
       ]
     },
@@ -7730,10 +7741,8 @@
         "charlotte-christian:divisions[1].departments[5].courses[1].tag",
         "charlotte-christian:divisions[1].departments[5].courses[2].tag",
         "charlotte-christian:divisions[1].departments[5].courses[3].tag",
-        "charlotte-country-day:divisions[1].departments[2].courses[4].tag",
         "charlotte-country-day:divisions[1].departments[3].courses[0].tag",
         "charlotte-country-day:divisions[1].departments[3].courses[1].tag",
-        "charlotte-country-day:divisions[1].departments[3].courses[2].tag",
         "charlotte-country-day:divisions[1].departments[4].courses[0].tag",
         "charlotte-country-day:divisions[1].departments[4].courses[1].tag",
         "charlotte-country-day:divisions[1].departments[4].courses[2].tag",
@@ -10274,6 +10283,7 @@
       "of": "e8101e6c",
       "at": [
         "charlotte-catholic:divisions[0].departments[2].courses[4].title",
+        "charlotte-country-day:divisions[1].departments[0].courses[5].title",
         "charlotte-country-day:divisions[2].departments[1].courses[2].title",
         "davidson-day:divisions[1].departments[0].courses[9].title"
       ]
@@ -12372,14 +12382,6 @@
       ]
     },
     {
-      "t": "2025-26",
-      "of": "fe38e73d",
-      "at": [
-        "charlotte-country-day:guideYear",
-        "gaston-day:guideYear"
-      ]
-    },
-    {
       "t": "10 domaines disciplinaires — le français et l’espagnol dès la JK, un Design Lab, et un projet de recherche final, la Grade 4 Exhibition.",
       "of": "24301b41",
       "at": [
@@ -12547,93 +12549,92 @@
       ]
     },
     {
-      "t": "Neuf filières de mathématiques nommées, plus des matières par niveau dans 6 domaines — la géométrie dès le niveau 8.",
-      "of": "85b6204c",
+      "t": "Huit cours de mathématiques, jusqu’à Honors Geometry au niveau 8, plus des matières par niveau dans cinq autres domaines.",
+      "of": "2d543599",
       "at": [
         "charlotte-country-day:divisions[1].teaser"
       ]
     },
     {
-      "t": "Country Day ne publie de cours nommés de la Middle School que pour les mathématiques ; les autres disciplines sont publiées comme matières par niveau. L’école ne publie aucun catalogue de cours pour la Middle School.",
-      "of": "37377640",
+      "t": "Country Day décrit sa Middle School niveau par niveau, le plus souvent sous forme de matières plutôt que de cours nommés, sauf en mathématiques. L’école ne publie aucun catalogue de cours pour la Middle School.",
+      "of": "89799dfe",
       "at": [
         "charlotte-country-day:divisions[1].notPublished"
       ]
     },
     {
-      "t": "Fifth Grade Math",
-      "of": "8e9b0c69",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[0].title"
-      ]
-    },
-    {
-      "t": "Addition, soustraction, multiplication et division de nombres entiers, de décimaux et de fractions, avec en conclusion la géométrie de base.",
-      "of": "3e6ae669",
+      "t": "Nombres entiers, décimaux, fractions, pourcentages, polygones et plan cartésien, appliqués à des problèmes concrets en plusieurs étapes.",
+      "of": "59d99221",
       "at": [
         "charlotte-country-day:divisions[1].departments[0].courses[0].description"
       ]
     },
     {
-      "t": "Sixth Grade Math",
-      "of": "beb236c2",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[1].title"
-      ]
-    },
-    {
-      "t": "La droite numérique, les valeurs, les opérations sur les décimaux et les fractions, les rapports et les pourcentages, ainsi que les expressions et équations algébriques.",
-      "of": "7d6cec48",
+      "t": "Opérations sur les nombres, expressions et équations algébriques, rapports, données, statistiques et probabilités.",
+      "of": "e4582128",
       "at": [
         "charlotte-country-day:divisions[1].departments[0].courses[1].description"
-      ]
-    },
-    {
-      "t": "Sixth Grade Pre-Algebra",
-      "of": "78a8a540",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[2].title"
-      ]
-    },
-    {
-      "t": "Sens du nombre, fractions, facteurs, exposants, simplification d’expressions, et résolution et représentation graphique d’équations linéaires.",
-      "of": "ec91c941",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[2].description"
-      ]
-    },
-    {
-      "t": "Sens du nombre, fractions, facteurs, exposants, équations linéaires, rapports, proportions, pourcentages, probabilités et statistiques.",
-      "of": "cd0c4aa8",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[3].description"
       ]
     },
     {
       "t": "Honors Pre-Algebra",
       "of": "6d1077c8",
       "at": [
+        "charlotte-country-day:divisions[1].departments[0].courses[2].title"
+      ]
+    },
+    {
+      "t": "Honors · Niv. 6–7",
+      "of": "042d4522",
+      "at": [
+        "charlotte-country-day:divisions[1].departments[0].courses[2].tag"
+      ]
+    },
+    {
+      "t": "Les thèmes de Pre-Algebra, traités plus en profondeur et à un rythme plus soutenu.",
+      "of": "2bba9801",
+      "at": [
+        "charlotte-country-day:divisions[1].departments[0].courses[2].description"
+      ]
+    },
+    {
+      "t": "Fractions, exposants, inéquations, proportions, pourcentages, géométrie, probabilités et statistiques, jusqu’à la résolution et la représentation graphique d’équations linéaires.",
+      "of": "bbab60e9",
+      "at": [
+        "charlotte-country-day:divisions[1].departments[0].courses[3].description"
+      ]
+    },
+    {
+      "t": "Honors Algebra",
+      "of": "648e4f1c",
+      "at": [
         "charlotte-country-day:divisions[1].departments[0].courses[4].title"
       ]
     },
     {
-      "t": "Les mêmes thèmes que Pre-Algebra, traités plus en profondeur et à un rythme plus soutenu.",
-      "of": "276a4b21",
+      "t": "Honors · Niv. 7–8",
+      "of": "71b58600",
+      "at": [
+        "charlotte-country-day:divisions[1].departments[0].courses[4].tag"
+      ]
+    },
+    {
+      "t": "Les thèmes d’Algebra, traités plus en profondeur et à un rythme plus soutenu.",
+      "of": "e4d7b315",
       "at": [
         "charlotte-country-day:divisions[1].departments[0].courses[4].description"
       ]
     },
     {
-      "t": "Honors Algebra 1",
-      "of": "6798cd9f",
+      "t": "Honors · Niv. 8",
+      "of": "2dcbb342",
       "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[5].title",
-        "davidson-day:divisions[1].departments[0].courses[8].title"
+        "charlotte-country-day:divisions[1].departments[0].courses[5].tag"
       ]
     },
     {
-      "t": "Bases de l’algèbre, fonctions et systèmes linéaires, exposants, polynômes, équations du second degré, radicaux, et une introduction à la géométrie.",
-      "of": "0a19f05a",
+      "t": "Démonstrations, figures isométriques et semblables, triangles rectangles, trigonométrie, cercles, aires et volumes, et géométrie analytique.",
+      "of": "74f2ba60",
       "at": [
         "charlotte-country-day:divisions[1].departments[0].courses[5].description"
       ]
@@ -12646,34 +12647,24 @@
       ]
     },
     {
-      "t": "Les bases des expressions et des équations, les propriétés des nombres réels, les équations et inéquations linéaires, les systèmes, les exposants et les polynômes ; les élèves passent ensuite en Algebra 1 en 9e année.",
-      "of": "65ec0efd",
+      "t": "Les notions essentielles de l’algèbre à un rythme mesuré, des équations à une introduction au second degré, pour préparer les élèves à Algebra 1.",
+      "of": "8787929f",
       "at": [
         "charlotte-country-day:divisions[1].departments[0].courses[6].description"
       ]
     },
     {
-      "t": "Algebra 1",
-      "of": "94b1c55c",
+      "t": "Algebra",
+      "of": "5c21bea7",
       "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[7].title",
-        "covenant-day:divisions[0].departments[1].courses[0].title",
-        "southlake-christian:divisions[1].departments[0].courses[8].title",
-        "trinity-episcopal:divisions[1].departments[0].courses[5].title"
+        "charlotte-country-day:divisions[1].departments[0].courses[7].title"
       ]
     },
     {
-      "t": "Algebra I couvrant les bases de l’algèbre, les fonctions et systèmes linéaires, les exposants, les polynômes, les équations du second degré, les radicaux et une introduction à la géométrie.",
-      "of": "546b2984",
+      "t": "Équations et fonctions linéaires, systèmes, exposants, polynômes, factorisation, équations du second degré, radicaux et analyse de données.",
+      "of": "e7f361dc",
       "at": [
         "charlotte-country-day:divisions[1].departments[0].courses[7].description"
-      ]
-    },
-    {
-      "t": "Orientation pour les élèves ayant terminé Honors Algebra I, avec l’étude du raisonnement déductif, des démonstrations, de la trigonométrie et de la géométrie analytique.",
-      "of": "9f8c2169",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[8].description"
       ]
     },
     {
@@ -12684,102 +12675,94 @@
       ]
     },
     {
-      "t": "Language Arts & Social Studies (integrated)",
-      "of": "f0c5f727",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[1].courses[0].title",
-        "charlotte-country-day:divisions[1].departments[1].courses[1].title"
-      ]
-    },
-    {
-      "t": "Un programme intégré comportant des lectures interdisciplinaires pour mieux comprendre le monde et des travaux d’écriture pour communiquer des idées et des opinions essentielles.",
-      "of": "406c6c9c",
+      "t": "Textes documentaires, fiction et poésie, avec atelier d’écriture, lecture autonome, grammaire et vocabulaire.",
+      "of": "87be0ce7",
       "at": [
         "charlotte-country-day:divisions[1].departments[1].courses[0].description"
       ]
     },
     {
-      "t": "Les élèves parcourent le passé en découvrant la création et le développement des communautés au sein des civilisations du monde.",
-      "of": "55ea7f8e",
+      "t": "L’histoire des États-Unis, des peuples autochtones et de l’époque des grandes explorations jusqu’à la guerre de Sécession et la Reconstruction, à partir de sources primaires et secondaires.",
+      "of": "ad121b04",
       "at": [
         "charlotte-country-day:divisions[1].departments[1].courses[1].description"
       ]
     },
     {
-      "t": "Développe davantage les compétences de communication de base par l’étude de la littérature, les stratégies de lecture et l’écriture par étapes.",
-      "of": "022a22a7",
+      "t": "Littérature et poésie sur le leadership, la culture et l’expérience humaine, avec l’écriture de mémoires et d’autres textes.",
+      "of": "cb538d33",
       "at": [
         "charlotte-country-day:divisions[1].departments[1].courses[2].description"
       ]
     },
     {
-      "t": "Construit la compréhension de la géographie et des cultures du monde tout en examinant, par l’apprentissage par investigation, les grands tournants qui façonnent le monde.",
-      "of": "28a4221e",
+      "t": "Les civilisations anciennes, dont la Mésopotamie, l’Égypte, l’Inde, la Grèce, Rome, la Mésoamérique et les empires d’Afrique de l’Ouest.",
+      "of": "aa185e50",
       "at": [
         "charlotte-country-day:divisions[1].departments[1].courses[3].description"
       ]
     },
     {
-      "t": "S’appuie sur la littérature classique et contemporaine pour aider à cultiver l’amour de la lecture et de l’écriture.",
-      "of": "38ec1729",
+      "t": "Romans, nouvelles et poésie sur l’identité, la responsabilité, la technologie et la société, avec écriture analytique et créative.",
+      "of": "f660d4ef",
       "at": [
         "charlotte-country-day:divisions[1].departments[1].courses[4].description"
       ]
     },
     {
-      "t": "Examine l’histoire des États-Unis de la fin du XIXe siècle au XXe siècle, de la Reconstruction au Watergate.",
-      "of": "66db536f",
+      "t": "World Geography",
+      "of": "79c6af85",
+      "at": [
+        "charlotte-country-day:divisions[1].departments[1].courses[5].title"
+      ]
+    },
+    {
+      "t": "Les cinq thèmes de la géographie appliqués aux régions du monde, avec une introduction aux organisations mondiales comme les Nations unies.",
+      "of": "c794781e",
       "at": [
         "charlotte-country-day:divisions[1].departments[1].courses[5].description"
       ]
     },
     {
-      "t": "Sciences et ingénierie",
-      "of": "e4cb3b0c",
+      "t": "Lecture attentive de textes exigeants, et écriture analytique et créative avec une révision soignée.",
+      "of": "a51939cc",
       "at": [
-        "charlotte-country-day:divisions[1].departments[2].name"
+        "charlotte-country-day:divisions[1].departments[1].courses[6].description"
       ]
     },
     {
-      "t": "Les élèves deviennent des scientifiques en activité, établissant des liens authentiques avec le monde et élaborant des solutions selon la démarche de conception en ingénierie.",
-      "of": "42bc9266",
+      "t": "Comment les États-Unis ont changé, de la Reconstruction et de l’immigration à la Seconde Guerre mondiale, au mouvement des droits civiques et au Watergate.",
+      "of": "b785331a",
+      "at": [
+        "charlotte-country-day:divisions[1].departments[1].courses[7].description"
+      ]
+    },
+    {
+      "t": "Explorations pratiques du cycle de l’eau, de la matière, de l’électricité, des êtres vivants et du vol, selon la démarche de conception en ingénierie.",
+      "of": "142a1063",
       "at": [
         "charlotte-country-day:divisions[1].departments[2].courses[0].description"
       ]
     },
     {
-      "t": "Sciences : Forces of Change",
-      "of": "1fe8e61c",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[2].courses[1].title"
-      ]
-    },
-    {
-      "t": "Examine les thèmes sous l’angle des Forces of Change tout en recourant à la méthode scientifique et à la démarche de conception en ingénierie.",
-      "of": "53e95f6d",
+      "t": "Astronomie et géologie, selon la méthode scientifique et la démarche de conception en ingénierie.",
+      "of": "81b4d073",
       "at": [
         "charlotte-country-day:divisions[1].departments[2].courses[1].description"
       ]
     },
     {
-      "t": "Étude du corps humain par investigation, couvrant l’énergie, les systèmes corporels, les cellules, la génétique, la sélection naturelle et les transformations de l’énergie.",
-      "of": "42d7f722",
+      "t": "Sciences de la vie et sciences physiques à travers le corps humain, dont les cellules, la génétique, l’énergie, la chimie et les ondes, avec la démarche de conception en ingénierie.",
+      "of": "7ef346da",
       "at": [
         "charlotte-country-day:divisions[1].departments[2].courses[2].description"
       ]
     },
     {
-      "t": "Une introduction au domaine pluridisciplinaire des sciences de l’environnement, à l’aide d’études de cas pour évaluer les enjeux environnementaux.",
-      "of": "5e175c1e",
+      "t": "Sciences de l’environnement, dont la biodiversité, la pollution de l’eau et de l’air, les déchets, le changement climatique et l’écologie des populations.",
+      "of": "ba67c1ac",
       "at": [
         "charlotte-country-day:divisions[1].departments[2].courses[3].description"
-      ]
-    },
-    {
-      "t": "Construit étape par étape sur l’ensemble de la Middle School, avec un travail de design thinking et de prototypage.",
-      "of": "adbc4f0c",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[2].courses[4].description"
       ]
     },
     {
@@ -12791,8 +12774,8 @@
       ]
     },
     {
-      "t": "Un cours axé sur la maîtrise, qui fait pratiquer la lecture, l’écriture, l’écoute et l’expression orale selon les modes interprétatif, interpersonnel et présentationnel.",
-      "of": "926a270f",
+      "t": "Écouter, parler, lire et écrire à travers la conversation, des récits, des documents authentiques et des projets.",
+      "of": "c91dd940",
       "at": [
         "charlotte-country-day:divisions[1].departments[3].courses[0].description"
       ]
@@ -12805,22 +12788,15 @@
       ]
     },
     {
-      "t": "Développe la compétence linguistique et la conscience culturelle au moyen d’unités thématiques s’appuyant sur des sites web, des vidéos, des documents imprimés et des cartes authentiques.",
-      "of": "83b25501",
+      "t": "Des unités thématiques développent l’écoute, l’expression orale, la lecture et l’écriture, avec de la musique et des récits aux niveaux 5 et 6, puis une conversation plus autonome au niveau 8.",
+      "of": "d001e3da",
       "at": [
         "charlotte-country-day:divisions[1].departments[3].courses[1].description"
       ]
     },
     {
-      "t": "Latin",
-      "of": "13ebca01",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[3].courses[2].title"
-      ]
-    },
-    {
-      "t": "Proposé comme l’une des options de langue de la Middle School, aux côtés du français et de l’espagnol.",
-      "of": "754c5fbc",
+      "t": "Un cours de deux ans de langue et de culture latines ; les élèves quittent le français ou l’espagnol pour le suivre, ou remplissent les conditions pour suivre les deux.",
+      "of": "1429dea8",
       "at": [
         "charlotte-country-day:divisions[1].departments[3].courses[2].description"
       ]
@@ -12833,36 +12809,36 @@
       ]
     },
     {
-      "t": "Un enseignement fondamental des arts visuels qui élargit les compétences individuelles tout au long des années de Middle School.",
-      "of": "17bc97e4",
+      "t": "Un cours sur toute l’année aux niveaux 5 et 6, et l’un des cinq arts que les élèves peuvent choisir pour les niveaux 7 et 8.",
+      "of": "c2a2fa15",
       "at": [
         "charlotte-country-day:divisions[1].departments[4].courses[0].description"
       ]
     },
     {
-      "t": "Un ensemble instrumental consacré aux instruments à vent et aux percussions.",
-      "of": "e442efb0",
+      "t": "Tous les élèves de cinquième année s’y essaient pendant un trimestre ; ils peuvent ensuite le choisir au niveau 6, puis de nouveau pour les niveaux 7 et 8.",
+      "of": "2d7cf317",
       "at": [
         "charlotte-country-day:divisions[1].departments[4].courses[1].description"
       ]
     },
     {
-      "t": "Un ensemble vocal qui développe les compétences de chant et la compréhension musicale.",
-      "of": "1d2876f9",
+      "t": "Chaque élève de cinquième année y chante pendant un trimestre. C’est l’un des trois groupes musicaux au choix au niveau 6, et l’un des cinq arts pour les niveaux 7 et 8.",
+      "of": "ebd7b487",
       "at": [
         "charlotte-country-day:divisions[1].departments[4].courses[2].description"
       ]
     },
     {
-      "t": "Une formation en ensemble instrumental pour les instrumentistes à cordes.",
-      "of": "cee4d532",
+      "t": "Les élèves de cinquième année y passent un trimestre. Ceux de sixième année peuvent en faire leur groupe musical de l’année, et les plus âgés peuvent le choisir pour les niveaux 7 et 8.",
+      "of": "981dee45",
       "at": [
         "charlotte-country-day:divisions[1].departments[4].courses[3].description"
       ]
     },
     {
-      "t": "Un enseignement des arts de la scène qui développe la pensée créative et l’expression de soi.",
-      "of": "8cad43eb",
+      "t": "Tous les élèves le suivent toute l’année aux niveaux 5 et 6. Aux niveaux 7 et 8, c’est l’un des cinq arts auxquels ils peuvent se consacrer.",
+      "of": "26a5cad0",
       "at": [
         "charlotte-country-day:divisions[1].departments[4].courses[4].description"
       ]
@@ -12875,8 +12851,15 @@
       ]
     },
     {
-      "t": "Les fondamentaux et les notions musicales pour tous les élèves de cinquième année.",
-      "of": "2d1a51ea",
+      "t": "Dès le niv. 5",
+      "of": "33c7031d",
+      "at": [
+        "charlotte-country-day:divisions[1].departments[4].courses[5].tag"
+      ]
+    },
+    {
+      "t": "Les élèves chantent et jouent des mélodies, des rythmes et des accords sur divers instruments.",
+      "of": "95b1b465",
       "at": [
         "charlotte-country-day:divisions[1].departments[4].courses[5].description"
       ]
@@ -12889,36 +12872,36 @@
       ]
     },
     {
-      "t": "Un cours quotidien axé sur l’amélioration de la condition physique individuelle, l’endurance cardiovasculaire, la force physique et la découverte de divers sports.",
-      "of": "e7cabded",
+      "t": "Des cours quotidiens de condition physique et de sports variés ; les élèves de huitième année choisissent des activités selon leurs centres d’intérêt.",
+      "of": "7487fc4a",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[0].description"
       ]
     },
     {
-      "t": "Un enseignement sur la croissance et le développement humains, y compris les systèmes reproducteurs et l’accouchement.",
-      "of": "138f09bf",
+      "t": "La croissance et le développement humains, et des relations saines avec les amis et les adultes de confiance.",
+      "of": "03ccbba2",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[1].description"
       ]
     },
     {
-      "t": "Porte sur la nutrition, en mettant l’accent sur « Food is Fuel » et sur la façon dont le corps utilise l’énergie.",
-      "of": "3fa7079f",
+      "t": "La nutrition et la façon dont le corps utilise l’énergie des aliments, avec des activités de cohésion d’équipe au printemps.",
+      "of": "05277163",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[2].description"
       ]
     },
     {
-      "t": "L’identité, la gestion du stress, les stratégies d’adaptation, le bien-être mental et la prise de décision, y compris les effets des réseaux sociaux.",
-      "of": "43a8e01f",
+      "t": "L’identité, la gestion du stress, les stratégies d’adaptation, le bien-être mental et la prise de décision responsable.",
+      "of": "a7bc1b44",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[3].description"
       ]
     },
     {
-      "t": "La croissance et le développement humains, la prise de décision et les systèmes reproducteurs.",
-      "of": "6599dfdb",
+      "t": "La croissance et le développement humains, et la prise de décision responsable.",
+      "of": "a9769238",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[4].description"
       ]
@@ -12927,61 +12910,55 @@
       "t": "Counseling",
       "of": "fd305788",
       "at": [
-        "charlotte-country-day:divisions[1].departments[5].courses[5].title"
+        "charlotte-country-day:divisions[1].departments[5].courses[5].title",
+        "charlotte-country-day:divisions[1].departments[5].courses[6].title"
       ]
     },
     {
-      "t": "Le développement des compétences de vie, abordant les valeurs, les amitiés, la coopération, la prise de décision et les compétences sociales.",
-      "of": "6dab267f",
+      "t": "Des cours mensuels pour nommer ses émotions, se fixer des objectifs, gérer le stress et résoudre les conflits.",
+      "of": "79e6cb8f",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[5].description"
       ]
     },
     {
-      "t": "Counseling: Too Good For Drugs",
-      "of": "d4eae625",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[5].courses[6].title"
-      ]
-    },
-    {
-      "t": "Un programme portant sur la prise de décision et les compétences en communication.",
-      "of": "22d09a60",
+      "t": "Des cours mensuels sur les choix sains, la résistance à la pression des pairs, la définition d’objectifs et la communication claire.",
+      "of": "5f702f8e",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[6].description"
       ]
     },
     {
-      "t": "Information Literacy",
-      "of": "c9a596aa",
+      "t": "Library Program",
+      "of": "a7e43bac",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[7].title"
       ]
     },
     {
-      "t": "Compétences de recherche en bibliothèque et de citoyenneté numérique.",
-      "of": "f39a55a9",
+      "t": "Lecture autonome, recherche et culture numérique, enseignées avec les enseignants de la classe.",
+      "of": "b12f5b9b",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[7].description"
       ]
     },
     {
-      "t": "Advisory",
-      "of": "1597c5ce",
+      "t": "The Advisory Program",
+      "of": "cdc69a9b",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[8].title"
       ]
     },
     {
-      "t": "Chaque élève se voit attribuer un enseignant tuteur qui assure un accompagnement scolaire et personnel et sert de lien de communication entre l’école et la famille.",
-      "of": "b2a3933b",
+      "t": "Un petit groupe qui se réunit chaque jour avec un enseignant tuteur, lequel accompagne chaque élève et reste en contact avec la famille.",
+      "of": "61e5a921",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[8].description"
       ]
     },
     {
-      "t": "117 lignes de cours réparties dans 9 départements dans l’index du guide — 23 cours AP ET 18 cours IB, plus l’intégralité du tronc commun de l’IB Diploma. Il s’agit du guide 2025–26 ; le profil 2026–27 compte 26 cours AP. Présentées ici en 121 entrées, dont cinq cours que le guide décrit sans les indexer.",
-      "of": "82da0ae8",
+      "t": "120 lignes de cours réparties dans 9 départements dans l’index du guide — 25 cours AP ET 18 cours IB, plus l’intégralité du tronc commun de l’IB Diploma. Il s’agit du guide 2026–27 ; le profil 2026–27 compte 26 cours AP, en ajoutant AP Comparative Government. Présentées ici en 125 entrées, dont quatre cours que le guide décrit sans les indexer.",
+      "of": "cacfeb12",
       "at": [
         "charlotte-country-day:divisions[2].teaser"
       ]
@@ -13112,20 +13089,6 @@
       ]
     },
     {
-      "t": "Intermediate & Advanced ESL",
-      "of": "d20b9ff8",
-      "at": [
-        "charlotte-country-day:divisions[2].departments[0].courses[9].title"
-      ]
-    },
-    {
-      "t": "Des cours de soutien en anglais, aux côtés de ESL American History et de ESL World History, qui peuvent se substituer à un crédit d’anglais ou d’histoire.",
-      "of": "738a59da",
-      "at": [
-        "charlotte-country-day:divisions[2].departments[0].courses[9].description"
-      ]
-    },
-    {
       "t": "Le cours d’algèbre fondamental.",
       "of": "458d9721",
       "at": [
@@ -13154,8 +13117,8 @@
       ]
     },
     {
-      "t": "Un Algebra II plus approfondi et plus théorique, avec en plus la trigonométrie et les fonctions rationnelles ; exige 90 en Geometry ou 83 en Honors Geometry, ainsi qu’une recommandation d’enseignant.",
-      "of": "5e9109ad",
+      "t": "En grande partie le même contenu qu’Algebra II, mais bien plus approfondi, avec des problèmes inhabituels et non routiniers ; exige 90 en Geometry ou 83 en Honors Geometry, ainsi qu’une recommandation d’enseignant.",
+      "of": "442a2d32",
       "at": [
         "charlotte-country-day:divisions[2].departments[1].courses[4].description"
       ]
@@ -13432,8 +13395,8 @@
       ]
     },
     {
-      "t": "Notions de biologie marine, dont la dynamique trophique et les écosystèmes marins, avec un déplacement de collecte de données prévu à Charleston, avec nuitée.",
-      "of": "e64aedc3",
+      "t": "Notions de biologie marine, dont la dynamique trophique et les écosystèmes marins, avec un déplacement obligatoire de collecte de données à Charleston, avec nuitée.",
+      "of": "2ed277af",
       "at": [
         "charlotte-country-day:divisions[2].departments[2].courses[7].description"
       ]
@@ -13481,15 +13444,15 @@
       ]
     },
     {
-      "t": "Chimie accélérée ; exige 87 en Biology et 87 dans un cours de mathématiques (83 en Honors), ainsi qu’Algebra II au préalable ou en parallèle.",
-      "of": "0edaff1c",
+      "t": "Chimie accélérée ; exige 87 en Biology et 87 dans un cours de mathématiques (85 en Honors), ainsi qu’Algebra II au préalable ou en parallèle.",
+      "of": "f84ca212",
       "at": [
         "charlotte-country-day:divisions[2].departments[2].courses[11].description"
       ]
     },
     {
-      "t": "Chimie de niveau universitaire ; exige 90 en Chemistry I ou 85 en Honors Chemistry, ainsi que Precalculus au préalable ou en parallèle.",
-      "of": "e965809b",
+      "t": "Chimie de niveau universitaire ; exige 90 en Chemistry I ou 87 en Honors Chemistry, ainsi que Precalculus au préalable ou en parallèle.",
+      "of": "b05f3b9d",
       "at": [
         "charlotte-country-day:divisions[2].departments[2].courses[12].description"
       ]
@@ -13530,15 +13493,8 @@
       ]
     },
     {
-      "t": "Honors Physics I",
-      "of": "2930e912",
-      "at": [
-        "charlotte-country-day:divisions[2].departments[2].courses[16].title"
-      ]
-    },
-    {
-      "t": "Une version plus analytique de Physics I ; exige 87 dans le cours de sciences annuel en cours et 87 en mathématiques (83 en Honors pour chacun), ainsi que Precalculus au préalable ou en parallèle.",
-      "of": "63ff169a",
+      "t": "Physique de niveau universitaire avec travaux de laboratoire, couvrant le mouvement, les forces, l’énergie, la quantité de mouvement, la rotation et les fluides. Pour les niveaux 11–12, ou le niveau 10 avec l’accord du département. Exige 90 en Chemistry (87 en Honors), ou 85 en Physics I ou dans une science AP. Il faut aussi 87 en mathématiques (85 en Honors), ainsi que Precalculus au préalable ou en parallèle.",
+      "of": "9d38a29d",
       "at": [
         "charlotte-country-day:divisions[2].departments[2].courses[16].description"
       ]
@@ -13551,8 +13507,8 @@
       ]
     },
     {
-      "t": "Physique universitaire fondée sur le calcul différentiel et intégral, en mécanique ainsi qu’en électricité et magnétisme ; exige 90 en Physics I ou 85 en Honors Physics, ainsi qu’AP ou IB Calculus au préalable ou en parallèle.",
-      "of": "8152288f",
+      "t": "Physique universitaire fondée sur le calcul différentiel et intégral, en mécanique ainsi qu’en électricité et magnétisme, suivie après un premier cours de physique ; exige AP ou IB Calculus au préalable ou en parallèle.",
+      "of": "aea832c5",
       "at": [
         "charlotte-country-day:divisions[2].departments[2].courses[17].description"
       ]
@@ -13607,8 +13563,8 @@
       ]
     },
     {
-      "t": "Reproduit un semestre de chimie organique de premier cycle universitaire avec un volet complet de laboratoire de synthèse ; exige 83 en AP ou IB Chemistry.",
-      "of": "e35ca3b6",
+      "t": "Reproduit un semestre de chimie organique de premier cycle universitaire avec un volet complet de laboratoire de synthèse ; exige 87 en AP ou IB Chemistry.",
+      "of": "1b6eff7a",
       "at": [
         "charlotte-country-day:divisions[2].departments[2].courses[21].description"
       ]
@@ -13833,42 +13789,56 @@
       ]
     },
     {
+      "t": "Honors Topics in Advanced Economics",
+      "of": "0baf27d1",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[3].courses[15].title"
+      ]
+    },
+    {
+      "t": "Un cours semestriel de niveau universitaire en microéconomie et macroéconomie, sous forme de cours magistraux, de discussions et d’études de cas. Pour les niveaux 11–12. Exige 87 en Modern World History (85 en Honors ou en AP Human Geography) et 87 en Algebra II (85 en Honors), ainsi que Precalculus au préalable ou en parallèle.",
+      "of": "8f02a18b",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[3].courses[15].description"
+      ]
+    },
+    {
       "t": "Education for Social Justice",
       "of": "514771a4",
       "at": [
-        "charlotte-country-day:divisions[2].departments[3].courses[15].title"
+        "charlotte-country-day:divisions[2].departments[3].courses[16].title"
       ]
     },
     {
       "t": "Analyse critique de plusieurs formes d’oppression sociale et de manières alternatives de comprendre les rapports sociaux.",
       "of": "e04c3f45",
       "at": [
-        "charlotte-country-day:divisions[2].departments[3].courses[15].description"
+        "charlotte-country-day:divisions[2].departments[3].courses[16].description"
       ]
     },
     {
       "t": "IB Digital Society",
       "of": "c434311c",
       "at": [
-        "charlotte-country-day:divisions[2].departments[3].courses[16].title"
+        "charlotte-country-day:divisions[2].departments[3].courses[17].title"
       ]
     },
     {
       "t": "IB",
       "of": "5ce8f4d2",
       "at": [
-        "charlotte-country-day:divisions[2].departments[3].courses[16].tag",
+        "charlotte-country-day:divisions[2].departments[3].courses[17].tag",
         "charlotte-country-day:divisions[2].departments[4].courses[2].tag",
         "charlotte-country-day:divisions[2].departments[4].courses[14].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[15].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[25].tag"
+        "charlotte-country-day:divisions[2].departments[5].courses[16].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[27].tag"
       ]
     },
     {
-      "t": "Ouvert aux élèves de l’IB comme aux autres, en 11e et 12e année ; exige 87 dans le cours d’histoire en cours (80 en honors) ainsi que Precalculus au préalable ou en parallèle.",
-      "of": "1f86656f",
+      "t": "Comment les systèmes numériques tels que l’IA, les données et les algorithmes façonnent la société ; ouvert aux élèves de l’IB comme aux autres, en 11e et 12e année. Exige 87 dans le cours d’histoire en cours (80 en honors) ainsi que Precalculus au préalable ou en parallèle.",
+      "of": "0e70b576",
       "at": [
-        "charlotte-country-day:divisions[2].departments[3].courses[16].description"
+        "charlotte-country-day:divisions[2].departments[3].courses[17].description"
       ]
     },
     {
@@ -13879,8 +13849,8 @@
       ]
     },
     {
-      "t": "Une séquence de mandarin Honors à cinq niveaux ; l’accès exige 87 dans un cours de français, d’espagnol ou de latin en cours, ou 80 dans un cours Honors en cours.",
-      "of": "f07c6966",
+      "t": "Une séquence de mandarin Honors à cinq niveaux ; l’accès exige 90 dans un cours de français, d’espagnol ou de latin en cours, ou 85 dans un cours Honors en cours.",
+      "of": "8d9fe1cf",
       "at": [
         "charlotte-country-day:divisions[2].departments[4].courses[0].description"
       ]
@@ -13928,8 +13898,8 @@
       ]
     },
     {
-      "t": "Français accéléré ; exige 93 dans le cours de langue en cours ou 85 dans le cours Honors en cours.",
-      "of": "bdf92197",
+      "t": "Français accéléré ; exige 93 dans le cours de langue en cours ou 87 dans le cours Honors en cours.",
+      "of": "6781a005",
       "at": [
         "charlotte-country-day:divisions[2].departments[4].courses[4].description"
       ]
@@ -13942,8 +13912,8 @@
       ]
     },
     {
-      "t": "Langue et culture françaises de niveau universitaire ; exige 87 en Level 4 Honors.",
-      "of": "51ce3e3c",
+      "t": "Langue et culture françaises de niveau universitaire ; exige 90 en Level 4 Honors.",
+      "of": "a34f40c0",
       "at": [
         "charlotte-country-day:divisions[2].departments[4].courses[5].description"
       ]
@@ -14140,248 +14110,276 @@
       ]
     },
     {
+      "t": "Chime Ensemble",
+      "of": "ce18bcfa",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[5].courses[9].title"
+      ]
+    },
+    {
+      "t": "Les élèves jouent des carillons à main en groupe tout en apprenant à lire la musique ; aucune formation musicale n’est requise. Pour les niveaux 10–12, et pour les élèves de neuvième année au second semestre.",
+      "of": "fbf129c4",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[5].courses[9].description"
+      ]
+    },
+    {
       "t": "Développe la capacité à reconnaître et à décrire la mélodie, l’harmonie, la texture, le rythme, la forme, l’histoire et le style ; exige 87 dans le cours de musique en cours et un examen d’aptitude à l’entrée.",
       "of": "8fc985dc",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[9].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[10].description"
       ]
     },
     {
       "t": "Acting/Directing I",
       "of": "aae17f96",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[10].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[11].title"
       ]
     },
     {
       "t": "Introduit les outils du jeu d’acteur par un travail rigoureux sur la voix, la diction, le mouvement et l’usage de soi par l’acteur.",
       "of": "4d2b4951",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[10].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[11].description"
       ]
     },
     {
       "t": "Acting/Directing II",
       "of": "dffc4c0d",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[11].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[12].title"
       ]
     },
     {
-      "t": "Jeu et mise en scène avancés selon les approches de Stanislavski, Strasberg, Adler et Meisner, en format atelier.",
-      "of": "d025f4fa",
+      "t": "Jeu et mise en scène avancés en atelier, où les élèves créent des œuvres originales et appliquent des techniques à des textes de genres très variés.",
+      "of": "f951b4ee",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[11].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[12].description"
       ]
     },
     {
       "t": "Theater Workshop",
       "of": "e956cd97",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[12].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[13].title"
       ]
     },
     {
       "t": "Un cours-projet de fin de parcours pour les élèves avancés en jeu, en mise en scène ou en improvisation.",
       "of": "aad07054",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[12].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[13].description"
       ]
     },
     {
       "t": "Improvisation I",
       "of": "e0febe3e",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[13].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[14].title"
       ]
     },
     {
-      "t": "Étude approfondie de l’improvisation en format court et long, ainsi que de l’écriture de sketches.",
-      "of": "6cde3b39",
+      "t": "Une introduction approfondie à l’art de réagir spontanément à des idées et à des situations, qui développe le jeu d’ensemble, la communication non verbale et la prise de risque.",
+      "of": "878b7e75",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[13].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[14].description"
       ]
     },
     {
       "t": "Improvisation II",
       "of": "a805d555",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[14].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[15].title"
       ]
     },
     {
-      "t": "Improvisation avancée s’appuyant sur Improvisation I.",
-      "of": "7c97a299",
+      "t": "Perfectionne les techniques de jeu et la création originale, et aborde l’histoire du théâtre d’improvisation.",
+      "of": "46d01388",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[14].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[15].description"
       ]
     },
     {
       "t": "IB Theatre Arts (SL, HL)",
       "of": "1aced7a5",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[15].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[16].title"
       ]
     },
     {
       "t": "Théâtre IB au niveau moyen ou supérieur.",
       "of": "8540002d",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[15].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[16].description"
       ]
     },
     {
       "t": "2-D Art I–IV",
       "of": "be7d40e4",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[16].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[17].title"
       ]
     },
     {
       "t": "Une séquence à quatre niveaux en art bidimensionnel et en dessin.",
       "of": "209c21ef",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[16].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[17].description"
       ]
     },
     {
       "t": "Design/Photography I–IV",
       "of": "948a95c2",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[17].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[18].title"
       ]
     },
     {
       "t": "Une séquence à quatre niveaux en design numérique et en photographie.",
       "of": "95223949",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[17].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[18].description"
       ]
     },
     {
       "t": "Sculpture I–IV",
       "of": "c5637463",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[18].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[19].title"
       ]
     },
     {
       "t": "Une séquence à quatre niveaux en travail tridimensionnel et sculptural.",
       "of": "b5f1af9e",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[18].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[19].description"
       ]
     },
     {
       "t": "Architectural Design Studio",
       "of": "6db2f52a",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[19].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[20].title"
       ]
     },
     {
       "t": "Un cours d’atelier en conception architecturale.",
       "of": "e5037a97",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[19].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[20].description"
+      ]
+    },
+    {
+      "t": "Architectural Design Studio II",
+      "of": "154caf94",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[5].courses[21].title"
+      ]
+    },
+    {
+      "t": "Matériaux de construction, méthodes de construction et conception en trois dimensions, avec des projets pratiques au Maker Space ; fait suite au premier Studio.",
+      "of": "46eb6da1",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[5].courses[21].description"
       ]
     },
     {
       "t": "Special Projects in Visual Arts",
       "of": "3b48caeb",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[20].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[22].title"
       ]
     },
     {
       "t": "Travail d’atelier autonome fondé sur un portfolio, après le Level IV ; exige une évaluation du portfolio.",
       "of": "c635b62f",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[20].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[22].description"
       ]
     },
     {
       "t": "AP Studio: 2D Art",
       "of": "8ec6aea7",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[21].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[23].title"
       ]
     },
     {
       "t": "Un cours fondé sur un portfolio, qui envisage la création artistique comme une prise de décision informée et critique.",
       "of": "9b40537b",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[21].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[23].description"
       ]
     },
     {
       "t": "AP Studio: Design/Photography",
       "of": "2b2fd872",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[22].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[24].title"
       ]
     },
     {
       "t": "Un cours AP fondé sur un portfolio, en arts numériques et photographiques.",
       "of": "7a21e93a",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[22].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[24].description"
       ]
     },
     {
       "t": "AP Studio: Sculpture",
       "of": "76904ba7",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[23].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[25].title"
       ]
     },
     {
       "t": "Un cours AP fondé sur un portfolio, portant sur les enjeux de la sculpture et sur une prise de décision réfléchie.",
       "of": "6525611b",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[23].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[25].description"
       ]
     },
     {
       "t": "Œuvres majeures de l’art et de l’architecture dans les traditions européennes et non européennes, des peintures rupestres au vingt et unième siècle.",
       "of": "2752a433",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[24].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[26].description"
       ]
     },
     {
       "t": "IB Art I & II (SL, HL)",
       "of": "817498f6",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[25].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[27].title"
       ]
     },
     {
       "t": "Un cours d’arts visuels IB sur deux ans ; les portfolios doivent être remis en février de la deuxième année du secondaire pour l’admission.",
       "of": "877b996d",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[25].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[27].description"
       ]
     },
     {
       "t": "Les élèves réalisent The Postscript et apprennent la mise en page, l’édition photo, la révision de textes et l’écriture.",
       "of": "16656d2d",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[26].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[28].description"
       ]
     },
     {
       "t": "Yearbook Editor, Honors",
       "of": "1892f47f",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[27].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[29].title"
       ]
     },
     {
       "t": "Une option de leadership pour les membres de l’équipe de l’album de fin d’année qui reviennent et qui font office de chefs d’équipe et de rédacteurs.",
       "of": "0bca4859",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[27].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[29].description"
       ]
     },
     {
@@ -14393,38 +14391,45 @@
       ]
     },
     {
-      "t": "Exploring Computer Science",
-      "of": "b10739ea",
+      "t": "Intro to Python & Logic",
+      "of": "3a492900",
       "at": [
         "charlotte-country-day:divisions[2].departments[6].courses[0].title"
       ]
     },
     {
-      "t": "L’étendue de l’informatique, dont la programmation en Python, la conception de pages web, l’analyse de données, les applications mobiles et les enjeux éthiques de l’informatique.",
-      "of": "c31fbabd",
+      "t": "Écrire et déboguer du code en Python, pour les niveaux 9–12 ; aucune expérience en programmation n’est requise.",
+      "of": "94b6d143",
       "at": [
         "charlotte-country-day:divisions[2].departments[6].courses[0].description"
+      ]
+    },
+    {
+      "t": "Comment fonctionne Internet, comment les données sont utilisées et protégées, et comment les algorithmes influencent les décisions, avec des projets de programmation. Pour les niveaux 10–12 ; exige 90 en Geometry ou 85 en Honors Geometry. Aucune expérience en programmation n’est requise.",
+      "of": "76a47b48",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[6].courses[1].description"
       ]
     },
     {
       "t": "Suit le programme du College Board en Java, en mettant l’accent sur la résolution de problèmes, les méthodologies orientées objet, les algorithmes et les classes conteneurs.",
       "of": "9c7806a7",
       "at": [
-        "charlotte-country-day:divisions[2].departments[6].courses[1].description"
-      ]
-    },
-    {
-      "t": "Advanced Topics in Computer Science",
-      "of": "76e2bcaf",
-      "at": [
-        "charlotte-country-day:divisions[2].departments[6].courses[2].title"
-      ]
-    },
-    {
-      "t": "Structures de données en Java, puis projets conçus par les élèves et présentés devant le conseil académique ; exige AP Computer Science et une proposition de projet approuvée à l’inscription.",
-      "of": "61b7c02b",
-      "at": [
         "charlotte-country-day:divisions[2].departments[6].courses[2].description"
+      ]
+    },
+    {
+      "t": "Buccaneer Software Studio – Honors",
+      "of": "839c62f4",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[6].courses[3].title"
+      ]
+    },
+    {
+      "t": "Les élèves travaillent en équipe de développement logiciel pour créer des applications, des plateformes web et d’autres programmes de grande taille. Pour les niveaux 11–12, après AP Computer Science A ou avec l’autorisation de l’enseignant.",
+      "of": "9936b87b",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[6].courses[3].description"
       ]
     },
     {
@@ -14449,53 +14454,67 @@
       ]
     },
     {
+      "t": "Ethical Leadership in Practice: Centering Student Voice",
+      "of": "f6afc64c",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[7].courses[1].title"
+      ]
+    },
+    {
+      "t": "Les élèves étudient les théories du leadership et les appliquent à des questions réelles de l’école, puis adressent des recommandations à ses responsables ; enseigné par le Head of School.",
+      "of": "eac0096c",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[7].courses[1].description"
+      ]
+    },
+    {
       "t": "IB Theory of Knowledge",
       "of": "df3cf264",
       "at": [
-        "charlotte-country-day:divisions[2].departments[7].courses[1].title"
+        "charlotte-country-day:divisions[2].departments[7].courses[2].title"
       ]
     },
     {
       "t": "Tronc commun IB",
       "of": "a6f70289",
       "at": [
-        "charlotte-country-day:divisions[2].departments[7].courses[1].tag",
-        "charlotte-country-day:divisions[2].departments[7].courses[3].tag"
+        "charlotte-country-day:divisions[2].departments[7].courses[2].tag",
+        "charlotte-country-day:divisions[2].departments[7].courses[4].tag"
       ]
     },
     {
       "t": "Un cours du tronc commun de l’IB, suivi en avant-dernière année, qui analyse le savoir personnel et partagé à l’aide du cadre de la connaissance.",
       "of": "cc49f5c4",
       "at": [
-        "charlotte-country-day:divisions[2].departments[7].courses[1].description"
-      ]
-    },
-    {
-      "t": "Public Speaking and Professional Communication",
-      "of": "7dea299e",
-      "at": [
-        "charlotte-country-day:divisions[2].departments[7].courses[2].title"
-      ]
-    },
-    {
-      "t": "Développe l’assurance devant un auditoire ainsi que la maîtrise de l’organisation du contenu pour différents types de discours, les entretiens et l’écoute active.",
-      "of": "58f020cf",
-      "at": [
         "charlotte-country-day:divisions[2].departments[7].courses[2].description"
+      ]
+    },
+    {
+      "t": "Public Speaking",
+      "of": "af32eb92",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[7].courses[3].title"
+      ]
+    },
+    {
+      "t": "Les élèves écrivent leurs propres exposés et présentations, s’exercent devant une petite classe et progressent grâce aux enregistrements et aux retours.",
+      "of": "61de92f6",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[7].courses[3].description"
       ]
     },
     {
       "t": "IB Extended Essay & CAS",
       "of": "eaf5dd93",
       "at": [
-        "charlotte-country-day:divisions[2].departments[7].courses[3].title"
+        "charlotte-country-day:divisions[2].departments[7].courses[4].title"
       ]
     },
     {
       "t": "Le tronc commun de l’IB exige également l’Extended Essay, un travail de recherche d’envergure réalisé en avant-dernière année, ainsi que Creativity, Activity & Service.",
       "of": "f35ee079",
       "at": [
-        "charlotte-country-day:divisions[2].departments[7].courses[3].description"
+        "charlotte-country-day:divisions[2].departments[7].courses[4].description"
       ]
     },
     {
@@ -16609,6 +16628,15 @@
       ]
     },
     {
+      "t": "Algebra 1",
+      "of": "94b1c55c",
+      "at": [
+        "covenant-day:divisions[0].departments[1].courses[0].title",
+        "southlake-christian:divisions[1].departments[0].courses[8].title",
+        "trinity-episcopal:divisions[1].departments[0].courses[5].title"
+      ]
+    },
+    {
       "t": "Le cours d’entrée de la séquence de mathématiques.",
       "of": "e76a6dd4",
       "at": [
@@ -18404,6 +18432,13 @@
       "of": "316b4d07",
       "at": [
         "davidson-day:divisions[1].departments[0].courses[7].description"
+      ]
+    },
+    {
+      "t": "Honors Algebra 1",
+      "of": "6798cd9f",
+      "at": [
+        "davidson-day:divisions[1].departments[0].courses[8].title"
       ]
     },
     {
@@ -23144,6 +23179,13 @@
       "of": "bb90b5c4",
       "at": [
         "hickory-grove-christian:divisions[1].departments[8].courses[4].description"
+      ]
+    },
+    {
+      "t": "2025-26",
+      "of": "fe38e73d",
+      "at": [
+        "gaston-day:guideYear"
       ]
     },
     {

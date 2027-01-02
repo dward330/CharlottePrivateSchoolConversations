@@ -9,6 +9,7 @@
         "providence-day:guideYear",
         "charlotte-christian:guideYear",
         "charlotte-catholic:guideYear",
+        "charlotte-country-day:guideYear",
         "cannon:guideYear",
         "covenant-day:guideYear",
         "davidson-day:guideYear",
@@ -134,6 +135,8 @@
       "of": "722769af",
       "at": [
         "providence-day:divisions[0].departments[0].courses[1].title",
+        "charlotte-country-day:divisions[1].departments[1].courses[0].title",
+        "charlotte-country-day:divisions[1].departments[1].courses[2].title",
         "cannon:divisions[0].departments[0].courses[0].title",
         "covenant-day:divisions[1].departments[0].courses[0].title",
         "covenant-day:divisions[1].departments[1].courses[0].title",
@@ -171,7 +174,9 @@
         "charlotte-christian:divisions[2].departments[3].name",
         "charlotte-catholic:divisions[0].departments[6].name",
         "charlotte-country-day:divisions[0].departments[0].courses[3].title",
+        "charlotte-country-day:divisions[1].departments[2].name",
         "charlotte-country-day:divisions[1].departments[2].courses[0].title",
+        "charlotte-country-day:divisions[1].departments[2].courses[1].title",
         "charlotte-country-day:divisions[1].departments[2].courses[2].title",
         "charlotte-country-day:divisions[1].departments[2].courses[3].title",
         "cannon:divisions[0].departments[0].courses[2].title",
@@ -216,8 +221,8 @@
         "charlotte-christian:divisions[2].departments[4].name",
         "charlotte-catholic:divisions[0].departments[7].name",
         "charlotte-country-day:divisions[0].departments[0].courses[4].title",
+        "charlotte-country-day:divisions[1].departments[1].courses[1].title",
         "charlotte-country-day:divisions[1].departments[1].courses[3].title",
-        "charlotte-country-day:divisions[1].departments[1].courses[5].title",
         "cannon:divisions[0].departments[0].courses[3].title",
         "cannon:divisions[1].departments[0].courses[2].title",
         "cannon:divisions[2].departments[3].name",
@@ -549,8 +554,8 @@
         "charlotte-latin:divisions[2].departments[0].name",
         "charlotte-christian:divisions[2].departments[1].name",
         "charlotte-catholic:divisions[0].departments[0].name",
-        "charlotte-country-day:divisions[1].departments[1].courses[2].title",
         "charlotte-country-day:divisions[1].departments[1].courses[4].title",
+        "charlotte-country-day:divisions[1].departments[1].courses[6].title",
         "charlotte-country-day:divisions[2].departments[0].name",
         "cannon:divisions[1].departments[0].courses[0].title",
         "cannon:divisions[2].departments[0].name",
@@ -595,7 +600,8 @@
         "charlotte-christian:divisions[1].departments[3].courses[1].tag",
         "charlotte-christian:divisions[1].departments[4].courses[1].tag",
         "charlotte-country-day:divisions[1].departments[0].courses[1].tag",
-        "charlotte-country-day:divisions[1].departments[1].courses[1].tag",
+        "charlotte-country-day:divisions[1].departments[1].courses[2].tag",
+        "charlotte-country-day:divisions[1].departments[1].courses[3].tag",
         "charlotte-country-day:divisions[1].departments[2].courses[1].tag",
         "charlotte-country-day:divisions[1].departments[5].courses[2].tag",
         "charlotte-country-day:divisions[1].departments[5].courses[6].tag",
@@ -675,8 +681,8 @@
         "charlotte-christian:divisions[1].departments[3].courses[2].tag",
         "charlotte-christian:divisions[1].departments[4].courses[2].tag",
         "charlotte-country-day:divisions[1].departments[0].courses[3].tag",
-        "charlotte-country-day:divisions[1].departments[1].courses[2].tag",
-        "charlotte-country-day:divisions[1].departments[1].courses[3].tag",
+        "charlotte-country-day:divisions[1].departments[1].courses[4].tag",
+        "charlotte-country-day:divisions[1].departments[1].courses[5].tag",
         "charlotte-country-day:divisions[1].departments[2].courses[2].tag",
         "charlotte-country-day:divisions[1].departments[5].courses[3].tag",
         "covenant-day:divisions[1].departments[1].courses[0].tag",
@@ -749,9 +755,8 @@
         "charlotte-christian:divisions[1].departments[4].courses[3].tag",
         "charlotte-country-day:divisions[1].departments[0].courses[6].tag",
         "charlotte-country-day:divisions[1].departments[0].courses[7].tag",
-        "charlotte-country-day:divisions[1].departments[0].courses[8].tag",
-        "charlotte-country-day:divisions[1].departments[1].courses[4].tag",
-        "charlotte-country-day:divisions[1].departments[1].courses[5].tag",
+        "charlotte-country-day:divisions[1].departments[1].courses[6].tag",
+        "charlotte-country-day:divisions[1].departments[1].courses[7].tag",
         "charlotte-country-day:divisions[1].departments[2].courses[3].tag",
         "charlotte-country-day:divisions[1].departments[5].courses[4].tag",
         "cannon:divisions[1].departments[1].courses[3].tag",
@@ -928,16 +933,17 @@
         "charlotte-country-day:divisions[2].departments[2].courses[20].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[7].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[8].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[10].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[13].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[9].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[11].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[14].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[16].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[15].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[17].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[18].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[19].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[20].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[22].tag",
         "charlotte-country-day:divisions[2].departments[6].courses[0].tag",
-        "charlotte-country-day:divisions[2].departments[7].courses[2].tag",
+        "charlotte-country-day:divisions[2].departments[7].courses[3].tag",
         "charlotte-country-day:divisions[2].departments[8].courses[0].tag"
       ]
     },
@@ -995,6 +1001,7 @@
         "charlotte-latin:divisions[1].departments[5].courses[3].tag",
         "charlotte-latin:divisions[1].departments[5].courses[4].tag",
         "charlotte-latin:divisions[1].departments[5].courses[5].tag",
+        "charlotte-country-day:divisions[1].departments[3].courses[2].tag",
         "cannon:divisions[1].departments[2].courses[2].tag",
         "cannon:divisions[1].departments[3].courses[2].tag",
         "davidson-day:divisions[1].departments[0].courses[6].tag",
@@ -1054,6 +1061,8 @@
         "charlotte-catholic:divisions[0].departments[2].name",
         "charlotte-country-day:divisions[0].departments[0].courses[2].title",
         "charlotte-country-day:divisions[1].departments[0].name",
+        "charlotte-country-day:divisions[1].departments[0].courses[0].title",
+        "charlotte-country-day:divisions[1].departments[0].courses[1].title",
         "charlotte-country-day:divisions[2].departments[1].name",
         "cannon:divisions[0].departments[0].courses[1].title",
         "cannon:divisions[1].departments[1].name",
@@ -1117,7 +1126,6 @@
         "providence-day:divisions[2].departments[3].courses[1].tag",
         "providence-day:divisions[2].departments[3].courses[3].tag",
         "providence-day:divisions[2].departments[3].courses[5].tag",
-        "charlotte-country-day:divisions[1].departments[0].courses[2].tag",
         "cannon:divisions[1].departments[1].courses[2].tag",
         "cannon:divisions[1].departments[1].courses[4].tag",
         "cannon:divisions[2].departments[1].courses[2].tag",
@@ -1312,6 +1320,7 @@
         "providence-day:divisions[2].departments[1].name",
         "charlotte-latin:divisions[1].departments[1].name",
         "charlotte-latin:divisions[2].departments[1].name",
+        "charlotte-country-day:divisions[1].departments[1].courses[7].title",
         "hickory-grove-christian:divisions[1].departments[2].name",
         "southlake-christian:divisions[2].departments[3].name"
       ]
@@ -1756,7 +1765,6 @@
         "charlotte-christian:divisions[2].departments[5].courses[3].tag",
         "charlotte-christian:divisions[2].departments[5].courses[6].tag",
         "charlotte-christian:divisions[2].departments[7].courses[1].tag",
-        "charlotte-country-day:divisions[2].departments[0].courses[9].tag",
         "charlotte-country-day:divisions[2].departments[1].courses[0].tag",
         "charlotte-country-day:divisions[2].departments[1].courses[1].tag",
         "charlotte-country-day:divisions[2].departments[1].courses[3].tag",
@@ -1774,7 +1782,7 @@
         "charlotte-country-day:divisions[2].departments[5].courses[0].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[3].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[5].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[26].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[28].tag",
         "davidson-day:divisions[2].departments[4].courses[1].tag",
         "davidson-day:divisions[2].departments[4].courses[7].tag",
         "davidson-day:divisions[2].departments[5].courses[0].tag",
@@ -2402,6 +2410,7 @@
         "charlotte-country-day:divisions[2].departments[2].courses[2].tag",
         "charlotte-country-day:divisions[2].departments[2].courses[5].tag",
         "charlotte-country-day:divisions[2].departments[2].courses[12].tag",
+        "charlotte-country-day:divisions[2].departments[2].courses[16].tag",
         "charlotte-country-day:divisions[2].departments[2].courses[17].tag",
         "charlotte-country-day:divisions[2].departments[3].courses[5].tag",
         "charlotte-country-day:divisions[2].departments[3].courses[7].tag",
@@ -2411,12 +2420,13 @@
         "charlotte-country-day:divisions[2].departments[4].courses[5].tag",
         "charlotte-country-day:divisions[2].departments[4].courses[9].tag",
         "charlotte-country-day:divisions[2].departments[4].courses[13].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[9].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[21].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[22].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[10].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[23].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[24].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[25].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[26].tag",
         "charlotte-country-day:divisions[2].departments[6].courses[1].tag",
+        "charlotte-country-day:divisions[2].departments[6].courses[2].tag",
         "cannon:divisions[2].departments[1].courses[7].tag",
         "cannon:divisions[2].departments[1].courses[10].tag",
         "cannon:divisions[2].departments[1].courses[12].tag",
@@ -2943,7 +2953,6 @@
         "charlotte-latin:divisions[2].departments[3].courses[2].title",
         "charlotte-christian:divisions[2].departments[2].courses[1].title",
         "charlotte-catholic:divisions[0].departments[2].courses[2].title",
-        "charlotte-country-day:divisions[1].departments[0].courses[8].title",
         "charlotte-country-day:divisions[2].departments[1].courses[1].title",
         "covenant-day:divisions[0].departments[1].courses[1].title",
         "davidson-day:divisions[2].departments[1].courses[2].title",
@@ -3355,8 +3364,9 @@
         "charlotte-christian:divisions[2].departments[8].courses[3].tag",
         "charlotte-christian:divisions[2].departments[8].courses[5].tag",
         "charlotte-christian:divisions[2].departments[10].courses[0].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[11].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[12].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[13].tag",
+        "charlotte-country-day:divisions[2].departments[7].courses[1].tag",
         "davidson-day:divisions[2].departments[1].courses[4].tag",
         "davidson-day:divisions[2].departments[8].courses[4].tag",
         "hickory-grove-christian:divisions[0].departments[3].courses[8].tag",
@@ -3544,6 +3554,7 @@
       "of": "c07aaf7a",
       "at": [
         "providence-day:divisions[2].departments[3].courses[18].title",
+        "charlotte-country-day:divisions[2].departments[2].courses[16].title",
         "davidson-day:divisions[2].departments[3].courses[2].title"
       ]
     },
@@ -3720,7 +3731,7 @@
       "of": "1c7b7290",
       "at": [
         "providence-day:divisions[2].departments[4].courses[10].title",
-        "charlotte-country-day:divisions[2].departments[6].courses[1].title",
+        "charlotte-country-day:divisions[2].departments[6].courses[2].title",
         "davidson-day:divisions[2].departments[6].courses[2].title"
       ]
     },
@@ -3736,6 +3747,7 @@
       "of": "b34fad00",
       "at": [
         "providence-day:divisions[2].departments[4].courses[11].title",
+        "charlotte-country-day:divisions[2].departments[6].courses[1].title",
         "davidson-day:divisions[2].departments[6].courses[1].title"
       ]
     },
@@ -4253,7 +4265,7 @@
         "providence-day:divisions[2].departments[7].courses[8].title",
         "charlotte-latin:divisions[2].departments[7].courses[6].title",
         "charlotte-catholic:divisions[0].departments[0].courses[16].title",
-        "charlotte-country-day:divisions[2].departments[5].courses[26].title",
+        "charlotte-country-day:divisions[2].departments[5].courses[28].title",
         "covenant-day:divisions[0].departments[6].courses[13].title",
         "carmel-christian:divisions[0].departments[7].courses[11].title",
         "gaston-day:divisions[1].departments[7].courses[12].title"
@@ -4271,7 +4283,7 @@
       "of": "fa9a174d",
       "at": [
         "providence-day:divisions[2].departments[7].courses[9].title",
-        "charlotte-country-day:divisions[2].departments[5].courses[24].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[26].title"
       ]
     },
     {
@@ -4606,22 +4618,20 @@
         "charlotte-catholic:divisions[0].departments[10].courses[17].tag",
         "charlotte-catholic:divisions[0].departments[10].courses[24].tag",
         "charlotte-catholic:divisions[0].departments[10].courses[25].tag",
-        "charlotte-country-day:divisions[1].departments[0].courses[4].tag",
-        "charlotte-country-day:divisions[1].departments[0].courses[5].tag",
         "charlotte-country-day:divisions[2].departments[1].courses[2].tag",
         "charlotte-country-day:divisions[2].departments[1].courses[4].tag",
         "charlotte-country-day:divisions[2].departments[1].courses[9].tag",
         "charlotte-country-day:divisions[2].departments[2].courses[11].tag",
-        "charlotte-country-day:divisions[2].departments[2].courses[16].tag",
         "charlotte-country-day:divisions[2].departments[2].courses[22].tag",
         "charlotte-country-day:divisions[2].departments[3].courses[2].tag",
+        "charlotte-country-day:divisions[2].departments[3].courses[15].tag",
         "charlotte-country-day:divisions[2].departments[4].courses[0].tag",
         "charlotte-country-day:divisions[2].departments[4].courses[4].tag",
         "charlotte-country-day:divisions[2].departments[4].courses[8].tag",
         "charlotte-country-day:divisions[2].departments[4].courses[12].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[1].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[27].tag",
-        "charlotte-country-day:divisions[2].departments[6].courses[2].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[29].tag",
+        "charlotte-country-day:divisions[2].departments[6].courses[3].tag",
         "cannon:divisions[2].departments[1].courses[0].tag",
         "cannon:divisions[2].departments[1].courses[1].tag",
         "cannon:divisions[2].departments[1].courses[3].tag",
@@ -4858,7 +4868,7 @@
       "of": "d70bc8a8",
       "at": [
         "providence-day:divisions[2].departments[8].courses[16].title",
-        "charlotte-country-day:divisions[2].departments[5].courses[9].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[10].title"
       ]
     },
     {
@@ -5006,7 +5016,8 @@
         "charlotte-country-day:divisions[2].departments[3].courses[12].tag",
         "charlotte-country-day:divisions[2].departments[3].courses[13].tag",
         "charlotte-country-day:divisions[2].departments[3].courses[14].tag",
-        "charlotte-country-day:divisions[2].departments[3].courses[15].tag",
+        "charlotte-country-day:divisions[2].departments[3].courses[16].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[21].tag",
         "cannon:divisions[2].departments[7].courses[0].tag",
         "davidson-day:divisions[2].departments[1].courses[6].tag",
         "davidson-day:divisions[2].departments[5].courses[5].tag",
@@ -5190,8 +5201,8 @@
         "charlotte-christian:divisions[1].departments[4].courses[0].tag",
         "charlotte-country-day:divisions[1].departments[0].courses[0].tag",
         "charlotte-country-day:divisions[1].departments[1].courses[0].tag",
+        "charlotte-country-day:divisions[1].departments[1].courses[1].tag",
         "charlotte-country-day:divisions[1].departments[2].courses[0].tag",
-        "charlotte-country-day:divisions[1].departments[4].courses[5].tag",
         "charlotte-country-day:divisions[1].departments[5].courses[1].tag",
         "charlotte-country-day:divisions[1].departments[5].courses[5].tag",
         "cannon:divisions[1].departments[2].courses[0].tag",
@@ -5433,6 +5444,7 @@
         "charlotte-latin:divisions[1].departments[4].courses[1].title",
         "charlotte-christian:divisions[2].departments[5].courses[2].title",
         "charlotte-catholic:divisions[0].departments[10].courses[12].title",
+        "charlotte-country-day:divisions[1].departments[3].courses[2].title",
         "trinity-episcopal:divisions[1].departments[1].courses[1].title"
       ]
     },
@@ -5559,7 +5571,6 @@
       "of": "7f535550",
       "at": [
         "charlotte-latin:divisions[1].departments[5].courses[1].title",
-        "charlotte-country-day:divisions[1].departments[2].courses[4].title",
         "gaston-day:divisions[1].departments[7].courses[1].title"
       ]
     },
@@ -7730,10 +7741,8 @@
         "charlotte-christian:divisions[1].departments[5].courses[1].tag",
         "charlotte-christian:divisions[1].departments[5].courses[2].tag",
         "charlotte-christian:divisions[1].departments[5].courses[3].tag",
-        "charlotte-country-day:divisions[1].departments[2].courses[4].tag",
         "charlotte-country-day:divisions[1].departments[3].courses[0].tag",
         "charlotte-country-day:divisions[1].departments[3].courses[1].tag",
-        "charlotte-country-day:divisions[1].departments[3].courses[2].tag",
         "charlotte-country-day:divisions[1].departments[4].courses[0].tag",
         "charlotte-country-day:divisions[1].departments[4].courses[1].tag",
         "charlotte-country-day:divisions[1].departments[4].courses[2].tag",
@@ -10274,6 +10283,7 @@
       "of": "e8101e6c",
       "at": [
         "charlotte-catholic:divisions[0].departments[2].courses[4].title",
+        "charlotte-country-day:divisions[1].departments[0].courses[5].title",
         "charlotte-country-day:divisions[2].departments[1].courses[2].title",
         "davidson-day:divisions[1].departments[0].courses[9].title"
       ]
@@ -12372,14 +12382,6 @@
       ]
     },
     {
-      "t": "2025-26",
-      "of": "fe38e73d",
-      "at": [
-        "charlotte-country-day:guideYear",
-        "gaston-day:guideYear"
-      ]
-    },
-    {
       "t": "10 domèn matyè — ni Franse ni Panyòl apati JK, yon Design Lab, ak yon kapston rechèch Exhibition nan Grad 4.",
       "of": "24301b41",
       "at": [
@@ -12547,93 +12549,92 @@
       ]
     },
     {
-      "t": "Nèf pis matematik ki gen non plis matyè pa nivo atravè 6 domèn — Geometry depi Grad 8.",
-      "of": "85b6204c",
+      "t": "Uit kou matematik, rive jis nan Honors Geometry nan Grad 8, plis matyè pa nivo nan senk lòt domèn.",
+      "of": "2d543599",
       "at": [
         "charlotte-country-day:divisions[1].teaser"
       ]
     },
     {
-      "t": "Country Day pibliye kou Middle School ki gen non sèlman pou matematik; lòt disiplin yo pibliye kòm matyè pa nivo. Li pa pibliye okenn katalòg kou Middle School.",
-      "of": "37377640",
+      "t": "Country Day dekri Middle School li a ane pa ane, sitou kòm matyè olye de kou ki gen non, sof nan matematik. Li pa pibliye okenn katalòg kou Middle School.",
+      "of": "89799dfe",
       "at": [
         "charlotte-country-day:divisions[1].notPublished"
       ]
     },
     {
-      "t": "Fifth Grade Math",
-      "of": "8e9b0c69",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[0].title"
-      ]
-    },
-    {
-      "t": "Adisyon, soustraksyon, miltiplikasyon, ak divizyon nonb antye, desimal, ak fraksyon, ki fini ak jeyometri debaz.",
-      "of": "3e6ae669",
+      "t": "Nonb antye, desimal, fraksyon, pousantaj, poligòn ak plan kowòdone, aplike nan pwoblèm lavi reyèl ki gen plizyè etap.",
+      "of": "59d99221",
       "at": [
         "charlotte-country-day:divisions[1].departments[0].courses[0].description"
       ]
     },
     {
-      "t": "Sixth Grade Math",
-      "of": "beb236c2",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[1].title"
-      ]
-    },
-    {
-      "t": "Liy nonb nan, valè, operasyon ak desimal ak fraksyon, rapò ak pousantaj, ak ekspresyon ak ekwasyon aljebrik.",
-      "of": "7d6cec48",
+      "t": "Operasyon ak nonb, ekspresyon ak ekwasyon aljebrik, rapò, done, estatistik ak pwobabilite.",
+      "of": "e4582128",
       "at": [
         "charlotte-country-day:divisions[1].departments[0].courses[1].description"
-      ]
-    },
-    {
-      "t": "Sixth Grade Pre-Algebra",
-      "of": "78a8a540",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[2].title"
-      ]
-    },
-    {
-      "t": "Sans nonb, fraksyon, faktè, ekspozan, senplifye ekspresyon, ak rezoud ak grafike ekwasyon lineyè.",
-      "of": "ec91c941",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[2].description"
-      ]
-    },
-    {
-      "t": "Sans nonb, fraksyon, faktè, ekspozan, ekwasyon lineyè, rapò, pwopòsyon, pousantaj, pwobabilite, ak estatistik.",
-      "of": "cd0c4aa8",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[3].description"
       ]
     },
     {
       "t": "Honors Pre-Algebra",
       "of": "6d1077c8",
       "at": [
+        "charlotte-country-day:divisions[1].departments[0].courses[2].title"
+      ]
+    },
+    {
+      "t": "Honors · Gr 6–7",
+      "of": "042d4522",
+      "at": [
+        "charlotte-country-day:divisions[1].departments[0].courses[2].tag"
+      ]
+    },
+    {
+      "t": "Sijè Pre-Algebra yo ak plis pwofondè epi nan yon vitès pi rapid.",
+      "of": "2bba9801",
+      "at": [
+        "charlotte-country-day:divisions[1].departments[0].courses[2].description"
+      ]
+    },
+    {
+      "t": "Fraksyon, ekspozan, inegalite, pwopòsyon, pousantaj, jeyometri, pwobabilite ak estatistik, ki mennen nan rezoud ekwasyon lineyè ak trase grafik yo.",
+      "of": "bbab60e9",
+      "at": [
+        "charlotte-country-day:divisions[1].departments[0].courses[3].description"
+      ]
+    },
+    {
+      "t": "Honors Algebra",
+      "of": "648e4f1c",
+      "at": [
         "charlotte-country-day:divisions[1].departments[0].courses[4].title"
       ]
     },
     {
-      "t": "Menm sijè ak Pre-Algebra kouvri ak plis pwofondè epi nan yon vitès pi rapid.",
-      "of": "276a4b21",
+      "t": "Honors · Gr 7–8",
+      "of": "71b58600",
+      "at": [
+        "charlotte-country-day:divisions[1].departments[0].courses[4].tag"
+      ]
+    },
+    {
+      "t": "Sijè Algebra yo ak plis pwofondè epi nan yon vitès pi rapid.",
+      "of": "e4d7b315",
       "at": [
         "charlotte-country-day:divisions[1].departments[0].courses[4].description"
       ]
     },
     {
-      "t": "Honors Algebra 1",
-      "of": "6798cd9f",
+      "t": "Honors · Gr 8",
+      "of": "2dcbb342",
       "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[5].title",
-        "davidson-day:divisions[1].departments[0].courses[8].title"
+        "charlotte-country-day:divisions[1].departments[0].courses[5].tag"
       ]
     },
     {
-      "t": "Fondasyon aljèb, fonksyon ak sistèm lineyè, ekspozan, polinòm, kadratik, radikal, ak yon entwodiksyon nan jeyometri.",
-      "of": "0a19f05a",
+      "t": "Prèv, figi kongriyan ak figi sanblab, triyang rektang, trigonometri, sèk, sifas ak volim, ak jeyometri kowòdone.",
+      "of": "74f2ba60",
       "at": [
         "charlotte-country-day:divisions[1].departments[0].courses[5].description"
       ]
@@ -12646,34 +12647,24 @@
       ]
     },
     {
-      "t": "Baz ekspresyon ak ekwasyon, pwopriyete nonb reyèl, ekwasyon ak inegalite lineyè, sistèm, ekspozan ak polinòm; apre sa elèv yo pase nan Algebra 1 nan 9yèm ane.",
-      "of": "65ec0efd",
+      "t": "Sijè debaz aljèb nan yon vitès ki pa prese, soti nan ekwasyon rive nan yon entwodiksyon sou ekwasyon kwadratik, pou prepare elèv yo pou Algebra 1.",
+      "of": "8787929f",
       "at": [
         "charlotte-country-day:divisions[1].departments[0].courses[6].description"
       ]
     },
     {
-      "t": "Algebra 1",
-      "of": "94b1c55c",
+      "t": "Algebra",
+      "of": "5c21bea7",
       "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[7].title",
-        "covenant-day:divisions[0].departments[1].courses[0].title",
-        "southlake-christian:divisions[1].departments[0].courses[8].title",
-        "trinity-episcopal:divisions[1].departments[0].courses[5].title"
+        "charlotte-country-day:divisions[1].departments[0].courses[7].title"
       ]
     },
     {
-      "t": "Algebra I ki kouvri baz aljèb, fonksyon ak sistèm lineyè, ekspozan, polinòm, kadratik, radikal, ak yon entwodiksyon nan jeyometri.",
-      "of": "546b2984",
+      "t": "Ekwasyon ak fonksyon lineyè, sistèm, ekspozan, polinòm, faktorizasyon, ekwasyon kwadratik, radikal ak analiz done.",
+      "of": "e7f361dc",
       "at": [
         "charlotte-country-day:divisions[1].departments[0].courses[7].description"
-      ]
-    },
-    {
-      "t": "Plasman pou elèv ki fini Honors Algebra I, k ap etidye rezònman dediktif, prèv, trigonometri, ak jeyometri kòdone.",
-      "of": "9f8c2169",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[8].description"
       ]
     },
     {
@@ -12684,102 +12675,94 @@
       ]
     },
     {
-      "t": "Atizay Lang ak Syans Sosyal (entegre)",
-      "of": "f0c5f727",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[1].courses[0].title",
-        "charlotte-country-day:divisions[1].departments[1].courses[1].title"
-      ]
-    },
-    {
-      "t": "Yon pwogram entegre ki prezante lekti ant kourikoulòm pou amelyore konpreyansyon mond lan ak ekri pou kominike lide ak opinyon kle.",
-      "of": "406c6c9c",
+      "t": "Tèks ki pa fiksyon, fiksyon ak pwezi, ak atelye ekriti, lekti endepandan, gramè ak vokabilè.",
+      "of": "87be0ce7",
       "at": [
         "charlotte-country-day:divisions[1].departments[1].courses[0].description"
       ]
     },
     {
-      "t": "Elèv yo vwayaje atravè tan lontan pou aprann sou kreyasyon ak devlopman kominote nan sivilizasyon mondyal.",
-      "of": "55ea7f8e",
+      "t": "Istwa Etazini, soti nan pèp endijèn yo ak epòk eksplorasyon yo rive nan Gè Sivil la ak Rekonstriksyon an, ak sous primè ak segondè.",
+      "of": "ad121b04",
       "at": [
         "charlotte-country-day:divisions[1].departments[1].courses[1].description"
       ]
     },
     {
-      "t": "Devlope pi lwen konpetans kominikasyon debaz atravè etid literati, estrateji lekti, ak ekri pwosesis.",
-      "of": "022a22a7",
+      "t": "Literati ak pwezi sou lidèchip, kilti ak eksperyans moun, ak ekriti memwa ak lòt kalite ekriti.",
+      "of": "cb538d33",
       "at": [
         "charlotte-country-day:divisions[1].departments[1].courses[2].description"
       ]
     },
     {
-      "t": "Bati konpreyansyon jeyografi ak kilti mondyal pandan l ap envestige gwo pwen chanjman ki fòme mond lan atravè aprantisaj ki baze sou envestigasyon.",
-      "of": "28a4221e",
+      "t": "Ansyen sivilizasyon, tankou Mezopotami, Ejip, Lend, Lagrès, Wòm, Mezoamerik ak anpi Afrik Lwès yo.",
+      "of": "aa185e50",
       "at": [
         "charlotte-country-day:divisions[1].departments[1].courses[3].description"
       ]
     },
     {
-      "t": "Sèvi ak literati klasik ak kontanporen pou ede ankouraje yon lanmou pou lekti ak ekri.",
-      "of": "38ec1729",
+      "t": "Woman, istwa kout ak pwezi sou idantite, responsablite, teknoloji ak sosyete, ak ekriti analitik ak kreyatif.",
+      "of": "f660d4ef",
       "at": [
         "charlotte-country-day:divisions[1].departments[1].courses[4].description"
       ]
     },
     {
-      "t": "Egzamine istwa Etazini soti nan fen diznevyèm syèk la rive nan ventyèm nan, soti nan Rekonstriksyon rive nan Watergate.",
-      "of": "66db536f",
+      "t": "World Geography",
+      "of": "79c6af85",
+      "at": [
+        "charlotte-country-day:divisions[1].departments[1].courses[5].title"
+      ]
+    },
+    {
+      "t": "Senk tèm jewografi yo aplike nan diferan rejyon nan mond lan, ak yon entwodiksyon sou òganizasyon mondyal tankou Nasyonzini.",
+      "of": "c794781e",
       "at": [
         "charlotte-country-day:divisions[1].departments[1].courses[5].description"
       ]
     },
     {
-      "t": "Syans ak Enjenyri",
-      "of": "e4cb3b0c",
+      "t": "Lekti atantif sou tèks ki difisil, ak ekriti analitik ak kreyatif ak revizyon ki fèt ak swen.",
+      "of": "a51939cc",
       "at": [
-        "charlotte-country-day:divisions[1].departments[2].name"
+        "charlotte-country-day:divisions[1].departments[1].courses[6].description"
       ]
     },
     {
-      "t": "Elèv yo vin syantifik k ap travay, ki fè koneksyon otantik ak mond lan epi ki konstwi solisyon ak pwosesis konsepsyon enjenyri a.",
-      "of": "42bc9266",
+      "t": "Kijan Etazini chanje, soti nan Rekonstriksyon ak imigrasyon rive nan Dezyèm Gè Mondyal la, Mouvman Dwa Sivil la ak Watergate.",
+      "of": "b785331a",
+      "at": [
+        "charlotte-country-day:divisions[1].departments[1].courses[7].description"
+      ]
+    },
+    {
+      "t": "Envestigasyon pratik sou sik dlo a, matyè, elektrisite, bagay vivan ak vòl, ak pwosesis konsepsyon enjenyri a.",
+      "of": "142a1063",
       "at": [
         "charlotte-country-day:divisions[1].departments[2].courses[0].description"
       ]
     },
     {
-      "t": "Syans: Forces of Change",
-      "of": "1fe8e61c",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[2].courses[1].title"
-      ]
-    },
-    {
-      "t": "Egzamine sijè atravè lantiy Forces of Change la pandan l ap sèvi ak metòd syantifik la ak pwosesis konsepsyon enjenyri a.",
-      "of": "53e95f6d",
+      "t": "Astwonomi ak jewoloji, ak metòd syantifik la ak pwosesis konsepsyon enjenyri a.",
+      "of": "81b4d073",
       "at": [
         "charlotte-country-day:divisions[1].departments[2].courses[1].description"
       ]
     },
     {
-      "t": "Etid ki baze sou envestigasyon sou kò moun ki kouvri enèji, sistèm kò, selil, jenetik, seleksyon natirèl, ak transfòmasyon enèji.",
-      "of": "42d7f722",
+      "t": "Syans lavi ak syans fizik atravè kò moun, ki enkli selil, jenetik, enèji, chimi ak onn, ak pwosesis konsepsyon enjenyri a.",
+      "of": "7ef346da",
       "at": [
         "charlotte-country-day:divisions[1].departments[2].courses[2].description"
       ]
     },
     {
-      "t": "Yon entwodiksyon nan domèn ant disiplin syans anviwònmantal, ak etid ka pou evalye pwoblèm anviwònmantal.",
-      "of": "5e175c1e",
+      "t": "Syans anviwònman, ki enkli divèsite biyolojik, polisyon dlo ak lè, dechè, chanjman klima ak ekoloji popilasyon.",
+      "of": "ba67c1ac",
       "at": [
         "charlotte-country-day:divisions[1].departments[2].courses[3].description"
-      ]
-    },
-    {
-      "t": "Bati etap pa etap atravè Middle School la ak travay panse konsepsyon ak pwototip.",
-      "of": "adbc4f0c",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[2].courses[4].description"
       ]
     },
     {
@@ -12791,8 +12774,8 @@
       ]
     },
     {
-      "t": "Yon kou oryante sou metriz k ap pratike li, ekri, koute, ak pale nan mòd entèpretatif, entèpèsonèl, ak prezantasyonèl.",
-      "of": "926a270f",
+      "t": "Koute, pale, li ak ekri atravè konvèsasyon, istwa, materyèl otantik ak pwojè.",
+      "of": "c91dd940",
       "at": [
         "charlotte-country-day:divisions[1].departments[3].courses[0].description"
       ]
@@ -12805,22 +12788,15 @@
       ]
     },
     {
-      "t": "Devlope konpetans lang ak konsyans kiltirèl atravè inite tematik ak sit entènèt otantik, videyo, enprime, ak kat.",
-      "of": "83b25501",
+      "t": "Inite ki gen tèm devlope koute, pale, li ak ekri, ak mizik ak istwa nan Grad 5 ak 6, epi konvèsasyon pi endepandan lè yo rive nan Grad 8.",
+      "of": "d001e3da",
       "at": [
         "charlotte-country-day:divisions[1].departments[3].courses[1].description"
       ]
     },
     {
-      "t": "Laten",
-      "of": "13ebca01",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[3].courses[2].title"
-      ]
-    },
-    {
-      "t": "Ofri kòm youn nan opsyon lang Middle School yo ansanm ak Franse ak Panyòl.",
-      "of": "754c5fbc",
+      "t": "Yon kou de zan sou lang ak kilti laten; elèv yo kite Franse oswa Panyòl pou yo pran li, oswa yo kalifye pou yo pran toude.",
+      "of": "1429dea8",
       "at": [
         "charlotte-country-day:divisions[1].departments[3].courses[2].description"
       ]
@@ -12833,36 +12809,36 @@
       ]
     },
     {
-      "t": "Enstriksyon atizay vizyèl fondasyonèl ki elaji konpetans endividyèl atravè ane Middle School yo.",
-      "of": "17bc97e4",
+      "t": "Yon kou pou tout ane a nan Grad 5 ak 6, epi youn nan senk atizay elèv yo ka chwazi pou Grad 7 ak 8.",
+      "of": "c2a2fa15",
       "at": [
         "charlotte-country-day:divisions[1].departments[4].courses[0].description"
       ]
     },
     {
-      "t": "Yon ansanm enstrimantal nan pèfòmans van ak pèkisyon.",
-      "of": "e442efb0",
+      "t": "Tout elèv senkyèm ane eseye li pandan yon trimès; apre sa yo ka chwazi li nan Grad 6, epi ankò pou Grad 7 ak 8.",
+      "of": "2d7cf317",
       "at": [
         "charlotte-country-day:divisions[1].departments[4].courses[1].description"
       ]
     },
     {
-      "t": "Yon ansanm vokal ki devlope konpetans chante ak konpreyansyon mizikal.",
-      "of": "1d2876f9",
+      "t": "Chak elèv senkyèm ane chante ladan l pandan yon trimès. Se youn nan twa gwoup mizik pou chwazi nan Grad 6, epi youn nan senk atizay pou Grad 7 ak 8.",
+      "of": "ebd7b487",
       "at": [
         "charlotte-country-day:divisions[1].departments[4].courses[2].description"
       ]
     },
     {
-      "t": "Antrènman ansanm enstrimantal pou jwè kòd.",
-      "of": "cee4d532",
+      "t": "Elèv senkyèm ane yo pase yon trimès ladan l. Elèv sizyèm ane yo ka fè l tounen gwoup mizik yo pou ane a, epi elèv ki pi gran yo ka chwazi li pou Grad 7 ak 8.",
+      "of": "981dee45",
       "at": [
         "charlotte-country-day:divisions[1].departments[4].courses[3].description"
       ]
     },
     {
-      "t": "Enstriksyon atizay pèfòmans ki devlope panse kreyatif ak ekspresyon pèsonèl.",
-      "of": "8cad43eb",
+      "t": "Tout elèv pran li pandan tout ane a nan Grad 5 ak 6. Nan Grad 7 ak 8, se youn nan senk atizay yo ka konsantre sou li.",
+      "of": "26a5cad0",
       "at": [
         "charlotte-country-day:divisions[1].departments[4].courses[4].description"
       ]
@@ -12875,8 +12851,15 @@
       ]
     },
     {
-      "t": "Baz ak konsèp mizikal pou tout elèv senkyèm ane.",
-      "of": "2d1a51ea",
+      "t": "Depi Gr 5",
+      "of": "33c7031d",
+      "at": [
+        "charlotte-country-day:divisions[1].departments[4].courses[5].tag"
+      ]
+    },
+    {
+      "t": "Elèv yo chante epi jwe melodi, rit ak akò sou plizyè enstriman.",
+      "of": "95b1b465",
       "at": [
         "charlotte-country-day:divisions[1].departments[4].courses[5].description"
       ]
@@ -12889,36 +12872,36 @@
       ]
     },
     {
-      "t": "Yon klas chak jou ki konsantre sou amelyorasyon fòm fizik endividyèl, andirans kadyovaskilè, fòs fizik, ak ekspozisyon a divès espò.",
-      "of": "e7cabded",
+      "t": "Klas chak jou sou kondisyon fizik ak plizyè kalite espò; elèv uityèm ane yo chwazi aktivite ki koresponn ak enterè yo.",
+      "of": "7487fc4a",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[0].description"
       ]
     },
     {
-      "t": "Enstriksyon sou kwasans ak devlopman moun ki enkli sistèm repwodiktif ak akouchman.",
-      "of": "138f09bf",
+      "t": "Kwasans ak devlopman moun, ak relasyon ki an sante ak zanmi ak granmoun yo fè konfyans.",
+      "of": "03ccbba2",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[1].description"
       ]
     },
     {
-      "t": "Konsantre sou nitrisyon, ak aksan sou “Manje se Konbistib” ak kijan kò a sèvi ak enèji.",
-      "of": "3fa7079f",
+      "t": "Nitrisyon ak kijan kò a sèvi ak enèji ki soti nan manje, ak aktivite pou travay an ekip nan prentan.",
+      "of": "05277163",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[2].description"
       ]
     },
     {
-      "t": "Idantite, jesyon estrès, konpetans pou fè fas, byennèt mantal, ak pran desizyon, ki enkli enpak medya sosyal.",
-      "of": "43a8e01f",
+      "t": "Idantite, jesyon estrès, konpetans pou fè fas, byennèt mantal ak pran desizyon ki responsab.",
+      "of": "a7bc1b44",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[3].description"
       ]
     },
     {
-      "t": "Kwasans ak devlopman moun, pran desizyon, ak sistèm repwodiktif.",
-      "of": "6599dfdb",
+      "t": "Kwasans ak devlopman moun, ak pran desizyon ki responsab.",
+      "of": "a9769238",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[4].description"
       ]
@@ -12927,61 +12910,55 @@
       "t": "Konsèy",
       "of": "fd305788",
       "at": [
-        "charlotte-country-day:divisions[1].departments[5].courses[5].title"
+        "charlotte-country-day:divisions[1].departments[5].courses[5].title",
+        "charlotte-country-day:divisions[1].departments[5].courses[6].title"
       ]
     },
     {
-      "t": "Devlopman konpetans lavi ki adrese valè, zanmitay, koperasyon, pran desizyon, ak konpetans sosyal.",
-      "of": "6dab267f",
+      "t": "Klas chak mwa sou kijan pou bay emosyon yo non, fikse objektif, jere estrès ak rezoud konfli.",
+      "of": "79e6cb8f",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[5].description"
       ]
     },
     {
-      "t": "Counseling: Too Good For Drugs",
-      "of": "d4eae625",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[5].courses[6].title"
-      ]
-    },
-    {
-      "t": "Yon kourikoulòm ki adrese konpetans pou pran desizyon ak kominikasyon.",
-      "of": "22d09a60",
+      "t": "Klas chak mwa sou chwa ki bon pou lasante, reziste presyon kanmarad, fikse objektif ak kominike klèman.",
+      "of": "5f702f8e",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[6].description"
       ]
     },
     {
-      "t": "Alfabetizasyon Enfòmasyon",
-      "of": "c9a596aa",
+      "t": "Library Program",
+      "of": "a7e43bac",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[7].title"
       ]
     },
     {
-      "t": "Konpetans rechèch nan bibliyotèk ak sitwayènte dijital.",
-      "of": "f39a55a9",
+      "t": "Lekti endepandan, rechèch ak alfabetizasyon dijital, yo anseye ansanm ak pwofesè klas yo.",
+      "of": "b12f5b9b",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[7].description"
       ]
     },
     {
-      "t": "Advisory",
-      "of": "1597c5ce",
+      "t": "The Advisory Program",
+      "of": "cdc69a9b",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[8].title"
       ]
     },
     {
-      "t": "Yo asiyen chak elèv yon konseye pwofesè ki bay gid akademik ak pèsonèl epi ki sèvi kòm yon lyen kominikasyon lekòl-fanmi.",
-      "of": "b2a3933b",
+      "t": "Yon ti gwoup ki rankontre chak jou ak yon konseye, ki gide chak elèv epi ki rete an kontak ak fanmi an.",
+      "of": "61e5a921",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[8].description"
       ]
     },
     {
-      "t": "117 liy kou atravè 9 depatman nan endèks gid la — 23 kou AP AK 18 kou IB plis nwayo Diplòm IB konplè a. Sa se gid 2025–26 la; pwofil 2026–27 la konte 26 kou AP. Isit la yo parèt kòm 121 antre, ansanm ak senk kou gid la dekri men li pa mete nan endèks la.",
-      "of": "82da0ae8",
+      "t": "120 liy kou atravè 9 depatman nan endèks gid la — 25 kou AP AK 18 kou IB plis nwayo Diplòm IB konplè a. Sa se gid 2026–27 la; pwofil 2026–27 la konte 26 kou AP, paske li ajoute AP Comparative Government. Isit la yo parèt kòm 125 antre, ansanm ak kat kou gid la dekri men li pa mete nan endèks la.",
+      "of": "cacfeb12",
       "at": [
         "charlotte-country-day:divisions[2].teaser"
       ]
@@ -13112,20 +13089,6 @@
       ]
     },
     {
-      "t": "Intermediate & Advanced ESL",
-      "of": "d20b9ff8",
-      "at": [
-        "charlotte-country-day:divisions[2].departments[0].courses[9].title"
-      ]
-    },
-    {
-      "t": "Kou sipò lang angle, ansanm ak ESL American History ak ESL World History, ki ka ranplase kredi Angle oswa Istwa.",
-      "of": "738a59da",
-      "at": [
-        "charlotte-country-day:divisions[2].departments[0].courses[9].description"
-      ]
-    },
-    {
       "t": "Kou aljèb fondasyonèl la.",
       "of": "458d9721",
       "at": [
@@ -13154,8 +13117,8 @@
       ]
     },
     {
-      "t": "Yon Algebra II ki pi apwofondi ak plis teyori, plis trigonometri ak fonksyon rasyonèl; li egzije 90 nan Geometry oswa 83 nan Honors Geometry, plis rekòmandasyon pwofesè.",
-      "of": "5e9109ad",
+      "t": "Anpil nan menm matyè ak Algebra II, men ak plis pwofondè anpil, ak pwoblèm elèv yo pa abitye wè e ki pa woutin; li egzije 90 nan Geometry oswa 83 nan Honors Geometry, plis rekòmandasyon pwofesè.",
+      "of": "442a2d32",
       "at": [
         "charlotte-country-day:divisions[2].departments[1].courses[4].description"
       ]
@@ -13432,8 +13395,8 @@
       ]
     },
     {
-      "t": "Konsèp byoloji maren ki enkli dinamik twofik ak ekosistèm maren, ak yon vwayaj koleksyon done Charleston ak yon nwit ki prevwa.",
-      "of": "e64aedc3",
+      "t": "Konsèp byoloji maren ki enkli dinamik twofik ak ekosistèm maren, ak yon vwayaj obligatwa Charleston ak yon nwit pou koleksyon done.",
+      "of": "2ed277af",
       "at": [
         "charlotte-country-day:divisions[2].departments[2].courses[7].description"
       ]
@@ -13481,15 +13444,15 @@
       ]
     },
     {
-      "t": "Chimi akselere; li egzije 87 nan Biology ak 87 nan yon kou matematik (83 nan Honors), plis Algebra II anvan oswa an menm tan.",
-      "of": "0edaff1c",
+      "t": "Chimi akselere; li egzije 87 nan Biology ak 87 nan yon kou matematik (85 nan Honors), plis Algebra II anvan oswa an menm tan.",
+      "of": "f84ca212",
       "at": [
         "charlotte-country-day:divisions[2].departments[2].courses[11].description"
       ]
     },
     {
-      "t": "Chimi nan nivo inivèsite; li egzije 90 nan Chemistry I oswa 85 nan Honors Chemistry, plis Precalculus anvan oswa an menm tan.",
-      "of": "e965809b",
+      "t": "Chimi nan nivo inivèsite; li egzije 90 nan Chemistry I oswa 87 nan Honors Chemistry, plis Precalculus anvan oswa an menm tan.",
+      "of": "b05f3b9d",
       "at": [
         "charlotte-country-day:divisions[2].departments[2].courses[12].description"
       ]
@@ -13530,15 +13493,8 @@
       ]
     },
     {
-      "t": "Honors Physics I",
-      "of": "2930e912",
-      "at": [
-        "charlotte-country-day:divisions[2].departments[2].courses[16].title"
-      ]
-    },
-    {
-      "t": "Yon vèsyon Physics I ki pi analitik; li egzije 87 nan kou syans pou tout ane elèv la ap swiv kounye a ak 87 an matematik (83 nan Honors pou chak), plis Precalculus anvan oswa an menm tan.",
-      "of": "63ff169a",
+      "t": "Fizik nan nivo inivèsite ak travay laboratwa, ki kouvri mouvman, fòs, enèji, kantite mouvman, wotasyon ak fliyid. Pou klas 11–12, oswa Grad 10 ak apwobasyon depatman an. Li egzije 90 nan Chemistry (87 nan Honors), oswa 85 nan Physics I oswa nan yon syans AP. Elèv yo bezwen tou 87 nan matematik (85 nan Honors), ak Precalculus anvan oswa an menm tan.",
+      "of": "9d38a29d",
       "at": [
         "charlotte-country-day:divisions[2].departments[2].courses[16].description"
       ]
@@ -13551,8 +13507,8 @@
       ]
     },
     {
-      "t": "Fizik inivèsitè ki baze sou kalkil nan mekanik ak elektrisite ak mayetis; li egzije 90 nan Physics I oswa 85 nan Honors Physics, plis AP oswa IB Calculus anvan oswa an menm tan.",
-      "of": "8152288f",
+      "t": "Fizik inivèsitè ki baze sou kalkil nan mekanik ak elektrisite ak mayetis, elèv yo pran apre yon premye kou fizik; li egzije AP oswa IB Calculus, deja fèt oswa an menm tan.",
+      "of": "aea832c5",
       "at": [
         "charlotte-country-day:divisions[2].departments[2].courses[17].description"
       ]
@@ -13607,8 +13563,8 @@
       ]
     },
     {
-      "t": "Repwodui yon semès chimi òganik nan nivo lisans ak yon konpozan laboratwa sentetik konplè; li egzije 83 nan AP oswa IB Chemistry.",
-      "of": "e35ca3b6",
+      "t": "Repwodui yon semès chimi òganik nan nivo lisans ak yon konpozan laboratwa sentetik konplè; li egzije 87 nan AP oswa IB Chemistry.",
+      "of": "1b6eff7a",
       "at": [
         "charlotte-country-day:divisions[2].departments[2].courses[21].description"
       ]
@@ -13833,42 +13789,56 @@
       ]
     },
     {
+      "t": "Honors Topics in Advanced Economics",
+      "of": "0baf27d1",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[3].courses[15].title"
+      ]
+    },
+    {
+      "t": "Yon kou ki dire yon semès, nan nivo inivèsite, sou mikwoekonomi ak makwoekonomi, ak ekspoze, diskisyon ak etid ka. Pou klas 11–12. Li egzije 87 nan Modern World History (85 nan Honors oswa AP Human Geography) ak 87 nan Algebra II (85 nan Honors), ak Precalculus anvan oswa an menm tan.",
+      "of": "8f02a18b",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[3].courses[15].description"
+      ]
+    },
+    {
       "t": "Education for Social Justice",
       "of": "514771a4",
       "at": [
-        "charlotte-country-day:divisions[2].departments[3].courses[15].title"
+        "charlotte-country-day:divisions[2].departments[3].courses[16].title"
       ]
     },
     {
       "t": "Analiz kritik plizyè fòm opresyon sosyal ak fason altènatif pou konprann relasyon sosyal.",
       "of": "e04c3f45",
       "at": [
-        "charlotte-country-day:divisions[2].departments[3].courses[15].description"
+        "charlotte-country-day:divisions[2].departments[3].courses[16].description"
       ]
     },
     {
       "t": "IB Digital Society",
       "of": "c434311c",
       "at": [
-        "charlotte-country-day:divisions[2].departments[3].courses[16].title"
+        "charlotte-country-day:divisions[2].departments[3].courses[17].title"
       ]
     },
     {
       "t": "IB",
       "of": "5ce8f4d2",
       "at": [
-        "charlotte-country-day:divisions[2].departments[3].courses[16].tag",
+        "charlotte-country-day:divisions[2].departments[3].courses[17].tag",
         "charlotte-country-day:divisions[2].departments[4].courses[2].tag",
         "charlotte-country-day:divisions[2].departments[4].courses[14].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[15].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[25].tag"
+        "charlotte-country-day:divisions[2].departments[5].courses[16].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[27].tag"
       ]
     },
     {
-      "t": "Louvri pou elèv IB ak ki pa IB nan 11yèm ak 12yèm ane; li egzije 87 nan kou istwa elèv la ap swiv kounye a (80 nan honors) ak Precalculus anvan oswa an menm tan.",
-      "of": "1f86656f",
+      "t": "Kijan sistèm dijital tankou entèlijans atifisyèl, done ak algorit ap chanje sosyete a; louvri pou elèv IB ak ki pa IB nan 11yèm ak 12yèm ane. Li egzije 87 nan kou istwa elèv la ap swiv kounye a (80 nan honors) ak Precalculus anvan oswa an menm tan.",
+      "of": "0e70b576",
       "at": [
-        "charlotte-country-day:divisions[2].departments[3].courses[16].description"
+        "charlotte-country-day:divisions[2].departments[3].courses[17].description"
       ]
     },
     {
@@ -13879,8 +13849,8 @@
       ]
     },
     {
-      "t": "Yon sekans Honors Mandaren senk nivo; antre a egzije 87 nan yon klas Franse, Panyòl, oswa Laten aktyèl, oswa 80 nan yon klas Honors aktyèl.",
-      "of": "f07c6966",
+      "t": "Yon sekans Honors Mandaren senk nivo; antre a egzije 90 nan yon klas Franse, Panyòl, oswa Laten aktyèl, oswa 85 nan yon klas Honors aktyèl.",
+      "of": "8d9fe1cf",
       "at": [
         "charlotte-country-day:divisions[2].departments[4].courses[0].description"
       ]
@@ -13928,8 +13898,8 @@
       ]
     },
     {
-      "t": "Franse akselere; li egzije 93 nan klas lang aktyèl la oswa 85 nan Honors aktyèl la.",
-      "of": "bdf92197",
+      "t": "Franse akselere; li egzije 93 nan klas lang aktyèl la oswa 87 nan Honors aktyèl la.",
+      "of": "6781a005",
       "at": [
         "charlotte-country-day:divisions[2].departments[4].courses[4].description"
       ]
@@ -13942,8 +13912,8 @@
       ]
     },
     {
-      "t": "Lang ak kilti franse nan nivo inivèsite; li egzije 87 nan Nivo 4 Honors.",
-      "of": "51ce3e3c",
+      "t": "Lang ak kilti franse nan nivo inivèsite; li egzije 90 nan Nivo 4 Honors.",
+      "of": "a34f40c0",
       "at": [
         "charlotte-country-day:divisions[2].departments[4].courses[5].description"
       ]
@@ -14140,248 +14110,276 @@
       ]
     },
     {
+      "t": "Chime Ensemble",
+      "of": "ce18bcfa",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[5].courses[9].title"
+      ]
+    },
+    {
+      "t": "Elèv yo jwe hand chimes (ti klòch yo kenbe nan men) an gwoup pandan y ap aprann li mizik; yo pa bezwen okenn fòmasyon mizikal. Pou klas 10–12, epi pou elèv nevyèm ane nan dezyèm semès la.",
+      "of": "fbf129c4",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[5].courses[9].description"
+      ]
+    },
+    {
       "t": "Devlope kapasite pou rekonèt epi dekri melodi, amoni, teksti, rit, fòm, istwa, ak stil; li egzije 87 nan klas mizik elèv la ap swiv kounye a ak yon egzamen metriz pou antre.",
       "of": "8fc985dc",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[9].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[10].description"
       ]
     },
     {
       "t": "Acting/Directing I",
       "of": "aae17f96",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[10].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[11].title"
       ]
     },
     {
       "t": "Entwodui zouti aktyaj yo atravè travay disipline sou vwa, pale, mouvman, ak fason aktè a sèvi ak tèt li.",
       "of": "4d2b4951",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[10].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[11].description"
       ]
     },
     {
       "t": "Acting/Directing II",
       "of": "dffc4c0d",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[11].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[12].title"
       ]
     },
     {
-      "t": "Aktyaj ak direksyon avanse atravè apwòch Stanislavsky, Strasberg, Adler, ak Meisner nan fòma atelye.",
-      "of": "d025f4fa",
+      "t": "Aktyaj ak direksyon avanse nan yon atelye, kote elèv yo kreye travay orijinal epi aplike teknik sou tèks nan plizyè jan diferan.",
+      "of": "f951b4ee",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[11].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[12].description"
       ]
     },
     {
       "t": "Theater Workshop",
       "of": "e956cd97",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[12].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[13].title"
       ]
     },
     {
       "t": "Yon kou pwojè kapston pou elèv avanse nan aktyaj, direksyon, oswa improv.",
       "of": "aad07054",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[12].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[13].description"
       ]
     },
     {
       "t": "Improvisation I",
       "of": "e0febe3e",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[13].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[14].title"
       ]
     },
     {
-      "t": "Etid apwofondi sou enpwovizasyon fòm kout ak long plis ekri eskèch.",
-      "of": "6cde3b39",
+      "t": "Yon entwodiksyon apwofondi sou reponn espontaneman a lide ak sitiyasyon, ki devlope jwe an gwoup, kominikasyon san pawòl ak pran risk.",
+      "of": "878b7e75",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[13].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[14].description"
       ]
     },
     {
       "t": "Improvisation II",
       "of": "a805d555",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[14].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[15].title"
       ]
     },
     {
-      "t": "Enpwovizasyon avanse ki bati sou Improvisation I.",
-      "of": "7c97a299",
+      "t": "Amelyore konpetans sou sèn ak travay orijinal, epi gade istwa teyat enpwovizasyon.",
+      "of": "46d01388",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[14].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[15].description"
       ]
     },
     {
       "t": "IB Theatre Arts (SL, HL)",
       "of": "1aced7a5",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[15].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[16].title"
       ]
     },
     {
       "t": "Teyat IB nan nivo estanda oswa siperyè.",
       "of": "8540002d",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[15].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[16].description"
       ]
     },
     {
       "t": "2-D Art I–IV",
       "of": "be7d40e4",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[16].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[17].title"
       ]
     },
     {
       "t": "Yon sekans kat nivo nan atizay an de dimansyon ak desen.",
       "of": "209c21ef",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[16].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[17].description"
       ]
     },
     {
       "t": "Design/Photography I–IV",
       "of": "948a95c2",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[17].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[18].title"
       ]
     },
     {
       "t": "Yon sekans kat nivo nan konsepsyon dijital ak fotografi.",
       "of": "95223949",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[17].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[18].description"
       ]
     },
     {
       "t": "Sculpture I–IV",
       "of": "c5637463",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[18].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[19].title"
       ]
     },
     {
       "t": "Yon sekans kat nivo nan travay an twa dimansyon ak eskilti.",
       "of": "b5f1af9e",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[18].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[19].description"
       ]
     },
     {
       "t": "Architectural Design Studio",
       "of": "6db2f52a",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[19].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[20].title"
       ]
     },
     {
       "t": "Yon kou estidyo nan konsepsyon achitektiral.",
       "of": "e5037a97",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[19].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[20].description"
+      ]
+    },
+    {
+      "t": "Architectural Design Studio II",
+      "of": "154caf94",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[5].courses[21].title"
+      ]
+    },
+    {
+      "t": "Materyo konstriksyon, metòd konstriksyon ak konsepsyon an twa dimansyon, ak pwojè pratik nan Maker Space; li vin apre premye Studio a.",
+      "of": "46eb6da1",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[5].courses[21].description"
       ]
     },
     {
       "t": "Special Projects in Visual Arts",
       "of": "3b48caeb",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[20].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[22].title"
       ]
     },
     {
       "t": "Travay estidyo endepandan ki baze sou pòtfèy apre Nivo IV; li egzije yon evalyasyon pòtfèy.",
       "of": "c635b62f",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[20].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[22].description"
       ]
     },
     {
       "t": "AP Studio: 2D Art",
       "of": "8ec6aea7",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[21].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[23].title"
       ]
     },
     {
       "t": "Yon kou pòtfèy ki mete aksan sou kreyasyon atistik kòm yon pran desizyon enfòme ak kritik.",
       "of": "9b40537b",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[21].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[23].description"
       ]
     },
     {
       "t": "AP Studio: Design/Photography",
       "of": "2b2fd872",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[22].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[24].title"
       ]
     },
     {
       "t": "Yon kou pòtfèy AP nan atizay dijital ak fotografik.",
       "of": "7a21e93a",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[22].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[24].description"
       ]
     },
     {
       "t": "AP Studio: Sculpture",
       "of": "76904ba7",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[23].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[25].title"
       ]
     },
     {
       "t": "Yon kou pòtfèy AP ki adrese pwoblèm eskilti ak pran desizyon ak entansyon.",
       "of": "6525611b",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[23].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[25].description"
       ]
     },
     {
       "t": "Zèv atistik ak achitekti enpòtan nan tradisyon Ewopeyen ak ki pa Ewopeyen soti nan penti gwòt rive nan venteyinyèm syèk la.",
       "of": "2752a433",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[24].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[26].description"
       ]
     },
     {
       "t": "IB Art I & II (SL, HL)",
       "of": "817498f6",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[25].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[27].title"
       ]
     },
     {
       "t": "Yon kou atizay vizyèl IB de ane; pòtfèy yo dwe rive nan fevriye dezyèm ane pou admisyon.",
       "of": "877b996d",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[25].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[27].description"
       ]
     },
     {
       "t": "Elèv yo pwodui The Postscript, epi yo aprann mizanpaj, editaj foto ak tèks, ak ekri.",
       "of": "16656d2d",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[26].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[28].description"
       ]
     },
     {
       "t": "Yearbook Editor, Honors",
       "of": "1892f47f",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[27].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[29].title"
       ]
     },
     {
       "t": "Yon opsyon lidèchip pou estaf ane-liv ki retounen k ap sèvi kòm chèf ekip ak editè.",
       "of": "0bca4859",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[27].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[29].description"
       ]
     },
     {
@@ -14393,38 +14391,45 @@
       ]
     },
     {
-      "t": "Exploring Computer Science",
-      "of": "b10739ea",
+      "t": "Intro to Python & Logic",
+      "of": "3a492900",
       "at": [
         "charlotte-country-day:divisions[2].departments[6].courses[0].title"
       ]
     },
     {
-      "t": "Etandi syans enfòmatik ki enkli pwogramasyon Python, konsepsyon paj entènèt, analiz done, app telefòn, ak pwoblèm etik nan enfòmatik.",
-      "of": "c31fbabd",
+      "t": "Ekri kòd an Python epi korije erè ladan l, pou klas 9–12; yo pa bezwen okenn eksperyans nan kodaj.",
+      "of": "94b6d143",
       "at": [
         "charlotte-country-day:divisions[2].departments[6].courses[0].description"
+      ]
+    },
+    {
+      "t": "Kijan entènèt la mache, kijan yo itilize ak pwoteje done, ak kijan algorit enfliyanse desizyon, ak pwojè pwogramasyon. Pou klas 10–12; li egzije 90 nan Geometry oswa 85 nan Honors Geometry. Yo pa bezwen okenn eksperyans nan kodaj.",
+      "of": "76a47b48",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[6].courses[1].description"
       ]
     },
     {
       "t": "Swiv silabis College Board la nan Java, ak aksan sou rezolisyon pwoblèm, metodoloji oryante objè, algoritm, ak klas konteni.",
       "of": "9c7806a7",
       "at": [
-        "charlotte-country-day:divisions[2].departments[6].courses[1].description"
-      ]
-    },
-    {
-      "t": "Advanced Topics in Computer Science",
-      "of": "76e2bcaf",
-      "at": [
-        "charlotte-country-day:divisions[2].departments[6].courses[2].title"
-      ]
-    },
-    {
-      "t": "Estrikti done nan Java, apre sa pwojè elèv yo konsevwa yo prezante devan konsèy akademik la; li egzije AP Computer Science ak yon pwopozisyon pwojè yo apwouve nan moman enskripsyon an.",
-      "of": "61b7c02b",
-      "at": [
         "charlotte-country-day:divisions[2].departments[6].courses[2].description"
+      ]
+    },
+    {
+      "t": "Buccaneer Software Studio – Honors",
+      "of": "839c62f4",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[6].courses[3].title"
+      ]
+    },
+    {
+      "t": "Elèv yo travay kòm yon ekip lojisyèl pou kreye aplikasyon, platfòm wèb ak lòt gwo pwogram. Pou klas 11–12, apre AP Computer Science A oswa ak pèmisyon pwofesè a.",
+      "of": "9936b87b",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[6].courses[3].description"
       ]
     },
     {
@@ -14449,53 +14454,67 @@
       ]
     },
     {
+      "t": "Ethical Leadership in Practice: Centering Student Voice",
+      "of": "f6afc64c",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[7].courses[1].title"
+      ]
+    },
+    {
+      "t": "Elèv yo etidye teyori lidèchip epi aplike yo nan kesyon reyèl nan lekòl la, apre sa yo fè rekòmandasyon bay dirijan lekòl la; se Head of School la ki anseye li.",
+      "of": "eac0096c",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[7].courses[1].description"
+      ]
+    },
+    {
       "t": "IB Theory of Knowledge",
       "of": "df3cf264",
       "at": [
-        "charlotte-country-day:divisions[2].departments[7].courses[1].title"
+        "charlotte-country-day:divisions[2].departments[7].courses[2].title"
       ]
     },
     {
       "t": "Nwayo IB",
       "of": "a6f70289",
       "at": [
-        "charlotte-country-day:divisions[2].departments[7].courses[1].tag",
-        "charlotte-country-day:divisions[2].departments[7].courses[3].tag"
+        "charlotte-country-day:divisions[2].departments[7].courses[2].tag",
+        "charlotte-country-day:divisions[2].departments[7].courses[4].tag"
       ]
     },
     {
       "t": "Yon kou nwayo IB nan twazyèm ane k ap analize konesans pèsonèl ak pataje ak kad konesans lan.",
       "of": "cc49f5c4",
       "at": [
-        "charlotte-country-day:divisions[2].departments[7].courses[1].description"
-      ]
-    },
-    {
-      "t": "Public Speaking and Professional Communication",
-      "of": "7dea299e",
-      "at": [
-        "charlotte-country-day:divisions[2].departments[7].courses[2].title"
-      ]
-    },
-    {
-      "t": "Bati konfyans devan yon odyans ak metriz nan òganize kontni pou divès kategori diskou, entèvyou, ak koute aktif.",
-      "of": "58f020cf",
-      "at": [
         "charlotte-country-day:divisions[2].departments[7].courses[2].description"
+      ]
+    },
+    {
+      "t": "Public Speaking",
+      "of": "af32eb92",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[7].courses[3].title"
+      ]
+    },
+    {
+      "t": "Elèv yo ekri pwòp diskou ak prezantasyon yo, pratike devan yon ti klas, epi aprann nan anrejistreman ak kòmantè yo resevwa.",
+      "of": "61de92f6",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[7].courses[3].description"
       ]
     },
     {
       "t": "IB Extended Essay & CAS",
       "of": "eaf5dd93",
       "at": [
-        "charlotte-country-day:divisions[2].departments[7].courses[3].title"
+        "charlotte-country-day:divisions[2].departments[7].courses[4].title"
       ]
     },
     {
       "t": "Nwayo IB la egzije tou Extended Essay la, yon gwo papye rechèch ki fèt nan twazyèm ane, ak Creativity, Activity & Service.",
       "of": "f35ee079",
       "at": [
-        "charlotte-country-day:divisions[2].departments[7].courses[3].description"
+        "charlotte-country-day:divisions[2].departments[7].courses[4].description"
       ]
     },
     {
@@ -16609,6 +16628,15 @@
       ]
     },
     {
+      "t": "Algebra 1",
+      "of": "94b1c55c",
+      "at": [
+        "covenant-day:divisions[0].departments[1].courses[0].title",
+        "southlake-christian:divisions[1].departments[0].courses[8].title",
+        "trinity-episcopal:divisions[1].departments[0].courses[5].title"
+      ]
+    },
+    {
       "t": "Kou antre nan sekans matematik la.",
       "of": "e76a6dd4",
       "at": [
@@ -18404,6 +18432,13 @@
       "of": "316b4d07",
       "at": [
         "davidson-day:divisions[1].departments[0].courses[7].description"
+      ]
+    },
+    {
+      "t": "Honors Algebra 1",
+      "of": "6798cd9f",
+      "at": [
+        "davidson-day:divisions[1].departments[0].courses[8].title"
       ]
     },
     {
@@ -23144,6 +23179,13 @@
       "of": "bb90b5c4",
       "at": [
         "hickory-grove-christian:divisions[1].departments[8].courses[4].description"
+      ]
+    },
+    {
+      "t": "2025-26",
+      "of": "fe38e73d",
+      "at": [
+        "gaston-day:guideYear"
       ]
     },
     {

@@ -354,3 +354,14 @@ Pass 4 skipped: the only change after pass 3 is this record.
 
 **For Phase 2.** `src/lib/courseMatrix.ts` lost one unused line, so the browser audits may widen to a full
 sweep by themselves. That line cannot change a page beyond this school's Compare column.
+
+### Phase 2, 2027-01-02
+
+- Spliced by stamp: 89 strings added and 84 dropped per locale (course-offerings 79/74, metric-values 3/3,
+  college-support 5/5, the-arts 2/2). Every dropped string is one of this plan's edits, and no carried translation changed.
+- **Spanish course titles.** Step 2 said course titles stay in English. Spanish already translates descriptive
+  titles (the rule in `src/data/overlays/NOTES.md`), so its eight new descriptive titles are translated, such as
+  "Taller de diseño arquitectónico II" under the existing "Taller de diseño arquitectónico". Bangla and Hindi
+  translate only World Geography, as they do World History. Everything else stays in English.
+- `check_work_integrity.mjs` reports 189 positional findings (21 per locale). It compares row N with row N, and a
+  splice moves rows. Checked by stamp instead: 0 carried rows changed.

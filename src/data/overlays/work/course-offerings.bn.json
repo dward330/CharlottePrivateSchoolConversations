@@ -11,6 +11,7 @@
         "providence-day:guideYear",
         "charlotte-christian:guideYear",
         "charlotte-catholic:guideYear",
+        "charlotte-country-day:guideYear",
         "cannon:guideYear",
         "covenant-day:guideYear",
         "davidson-day:guideYear",
@@ -145,6 +146,8 @@
       "of": "722769af",
       "at": [
         "providence-day:divisions[0].departments[0].courses[1].title",
+        "charlotte-country-day:divisions[1].departments[1].courses[0].title",
+        "charlotte-country-day:divisions[1].departments[1].courses[2].title",
         "cannon:divisions[0].departments[0].courses[0].title",
         "covenant-day:divisions[1].departments[0].courses[0].title",
         "covenant-day:divisions[1].departments[1].courses[0].title",
@@ -184,7 +187,9 @@
         "charlotte-christian:divisions[2].departments[3].name",
         "charlotte-catholic:divisions[0].departments[6].name",
         "charlotte-country-day:divisions[0].departments[0].courses[3].title",
+        "charlotte-country-day:divisions[1].departments[2].name",
         "charlotte-country-day:divisions[1].departments[2].courses[0].title",
+        "charlotte-country-day:divisions[1].departments[2].courses[1].title",
         "charlotte-country-day:divisions[1].departments[2].courses[2].title",
         "charlotte-country-day:divisions[1].departments[2].courses[3].title",
         "cannon:divisions[0].departments[0].courses[2].title",
@@ -231,8 +236,8 @@
         "charlotte-christian:divisions[2].departments[4].name",
         "charlotte-catholic:divisions[0].departments[7].name",
         "charlotte-country-day:divisions[0].departments[0].courses[4].title",
+        "charlotte-country-day:divisions[1].departments[1].courses[1].title",
         "charlotte-country-day:divisions[1].departments[1].courses[3].title",
-        "charlotte-country-day:divisions[1].departments[1].courses[5].title",
         "cannon:divisions[0].departments[0].courses[3].title",
         "cannon:divisions[1].departments[0].courses[2].title",
         "cannon:divisions[2].departments[3].name",
@@ -597,8 +602,8 @@
         "charlotte-latin:divisions[2].departments[0].name",
         "charlotte-christian:divisions[2].departments[1].name",
         "charlotte-catholic:divisions[0].departments[0].name",
-        "charlotte-country-day:divisions[1].departments[1].courses[2].title",
         "charlotte-country-day:divisions[1].departments[1].courses[4].title",
+        "charlotte-country-day:divisions[1].departments[1].courses[6].title",
         "charlotte-country-day:divisions[2].departments[0].name",
         "cannon:divisions[1].departments[0].courses[0].title",
         "cannon:divisions[2].departments[0].name",
@@ -645,7 +650,8 @@
         "charlotte-christian:divisions[1].departments[3].courses[1].tag",
         "charlotte-christian:divisions[1].departments[4].courses[1].tag",
         "charlotte-country-day:divisions[1].departments[0].courses[1].tag",
-        "charlotte-country-day:divisions[1].departments[1].courses[1].tag",
+        "charlotte-country-day:divisions[1].departments[1].courses[2].tag",
+        "charlotte-country-day:divisions[1].departments[1].courses[3].tag",
         "charlotte-country-day:divisions[1].departments[2].courses[1].tag",
         "charlotte-country-day:divisions[1].departments[5].courses[2].tag",
         "charlotte-country-day:divisions[1].departments[5].courses[6].tag",
@@ -728,8 +734,8 @@
         "charlotte-christian:divisions[1].departments[3].courses[2].tag",
         "charlotte-christian:divisions[1].departments[4].courses[2].tag",
         "charlotte-country-day:divisions[1].departments[0].courses[3].tag",
-        "charlotte-country-day:divisions[1].departments[1].courses[2].tag",
-        "charlotte-country-day:divisions[1].departments[1].courses[3].tag",
+        "charlotte-country-day:divisions[1].departments[1].courses[4].tag",
+        "charlotte-country-day:divisions[1].departments[1].courses[5].tag",
         "charlotte-country-day:divisions[1].departments[2].courses[2].tag",
         "charlotte-country-day:divisions[1].departments[5].courses[3].tag",
         "covenant-day:divisions[1].departments[1].courses[0].tag",
@@ -805,9 +811,8 @@
         "charlotte-christian:divisions[1].departments[4].courses[3].tag",
         "charlotte-country-day:divisions[1].departments[0].courses[6].tag",
         "charlotte-country-day:divisions[1].departments[0].courses[7].tag",
-        "charlotte-country-day:divisions[1].departments[0].courses[8].tag",
-        "charlotte-country-day:divisions[1].departments[1].courses[4].tag",
-        "charlotte-country-day:divisions[1].departments[1].courses[5].tag",
+        "charlotte-country-day:divisions[1].departments[1].courses[6].tag",
+        "charlotte-country-day:divisions[1].departments[1].courses[7].tag",
         "charlotte-country-day:divisions[1].departments[2].courses[3].tag",
         "charlotte-country-day:divisions[1].departments[5].courses[4].tag",
         "cannon:divisions[1].departments[1].courses[3].tag",
@@ -987,16 +992,17 @@
         "charlotte-country-day:divisions[2].departments[2].courses[20].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[7].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[8].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[10].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[13].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[9].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[11].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[14].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[16].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[15].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[17].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[18].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[19].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[20].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[22].tag",
         "charlotte-country-day:divisions[2].departments[6].courses[0].tag",
-        "charlotte-country-day:divisions[2].departments[7].courses[2].tag",
+        "charlotte-country-day:divisions[2].departments[7].courses[3].tag",
         "charlotte-country-day:divisions[2].departments[8].courses[0].tag"
       ],
       "t": "সেমিস্টার"
@@ -1060,6 +1066,7 @@
         "charlotte-latin:divisions[1].departments[5].courses[3].tag",
         "charlotte-latin:divisions[1].departments[5].courses[4].tag",
         "charlotte-latin:divisions[1].departments[5].courses[5].tag",
+        "charlotte-country-day:divisions[1].departments[3].courses[2].tag",
         "cannon:divisions[1].departments[2].courses[2].tag",
         "cannon:divisions[1].departments[3].courses[2].tag",
         "davidson-day:divisions[1].departments[0].courses[6].tag",
@@ -1121,6 +1128,8 @@
         "charlotte-catholic:divisions[0].departments[2].name",
         "charlotte-country-day:divisions[0].departments[0].courses[2].title",
         "charlotte-country-day:divisions[1].departments[0].name",
+        "charlotte-country-day:divisions[1].departments[0].courses[0].title",
+        "charlotte-country-day:divisions[1].departments[0].courses[1].title",
         "charlotte-country-day:divisions[2].departments[1].name",
         "cannon:divisions[0].departments[0].courses[1].title",
         "cannon:divisions[1].departments[1].name",
@@ -1190,7 +1199,6 @@
         "providence-day:divisions[2].departments[3].courses[1].tag",
         "providence-day:divisions[2].departments[3].courses[3].tag",
         "providence-day:divisions[2].departments[3].courses[5].tag",
-        "charlotte-country-day:divisions[1].departments[0].courses[2].tag",
         "cannon:divisions[1].departments[1].courses[2].tag",
         "cannon:divisions[1].departments[1].courses[4].tag",
         "cannon:divisions[2].departments[1].courses[2].tag",
@@ -1404,6 +1412,7 @@
         "providence-day:divisions[2].departments[1].name",
         "charlotte-latin:divisions[1].departments[1].name",
         "charlotte-latin:divisions[2].departments[1].name",
+        "charlotte-country-day:divisions[1].departments[1].courses[7].title",
         "hickory-grove-christian:divisions[1].departments[2].name",
         "southlake-christian:divisions[2].departments[3].name"
       ],
@@ -1899,7 +1908,6 @@
         "charlotte-christian:divisions[2].departments[5].courses[3].tag",
         "charlotte-christian:divisions[2].departments[5].courses[6].tag",
         "charlotte-christian:divisions[2].departments[7].courses[1].tag",
-        "charlotte-country-day:divisions[2].departments[0].courses[9].tag",
         "charlotte-country-day:divisions[2].departments[1].courses[0].tag",
         "charlotte-country-day:divisions[2].departments[1].courses[1].tag",
         "charlotte-country-day:divisions[2].departments[1].courses[3].tag",
@@ -1917,7 +1925,7 @@
         "charlotte-country-day:divisions[2].departments[5].courses[0].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[3].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[5].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[26].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[28].tag",
         "davidson-day:divisions[2].departments[4].courses[1].tag",
         "davidson-day:divisions[2].departments[4].courses[7].tag",
         "davidson-day:divisions[2].departments[5].courses[0].tag",
@@ -2608,6 +2616,7 @@
         "charlotte-country-day:divisions[2].departments[2].courses[2].tag",
         "charlotte-country-day:divisions[2].departments[2].courses[5].tag",
         "charlotte-country-day:divisions[2].departments[2].courses[12].tag",
+        "charlotte-country-day:divisions[2].departments[2].courses[16].tag",
         "charlotte-country-day:divisions[2].departments[2].courses[17].tag",
         "charlotte-country-day:divisions[2].departments[3].courses[5].tag",
         "charlotte-country-day:divisions[2].departments[3].courses[7].tag",
@@ -2617,12 +2626,13 @@
         "charlotte-country-day:divisions[2].departments[4].courses[5].tag",
         "charlotte-country-day:divisions[2].departments[4].courses[9].tag",
         "charlotte-country-day:divisions[2].departments[4].courses[13].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[9].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[21].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[22].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[10].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[23].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[24].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[25].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[26].tag",
         "charlotte-country-day:divisions[2].departments[6].courses[1].tag",
+        "charlotte-country-day:divisions[2].departments[6].courses[2].tag",
         "cannon:divisions[2].departments[1].courses[7].tag",
         "cannon:divisions[2].departments[1].courses[10].tag",
         "cannon:divisions[2].departments[1].courses[12].tag",
@@ -3203,7 +3213,6 @@
         "charlotte-latin:divisions[2].departments[3].courses[2].title",
         "charlotte-christian:divisions[2].departments[2].courses[1].title",
         "charlotte-catholic:divisions[0].departments[2].courses[2].title",
-        "charlotte-country-day:divisions[1].departments[0].courses[8].title",
         "charlotte-country-day:divisions[2].departments[1].courses[1].title",
         "covenant-day:divisions[0].departments[1].courses[1].title",
         "davidson-day:divisions[2].departments[1].courses[2].title",
@@ -3667,8 +3676,9 @@
         "charlotte-christian:divisions[2].departments[8].courses[3].tag",
         "charlotte-christian:divisions[2].departments[8].courses[5].tag",
         "charlotte-christian:divisions[2].departments[10].courses[0].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[11].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[12].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[13].tag",
+        "charlotte-country-day:divisions[2].departments[7].courses[1].tag",
         "davidson-day:divisions[2].departments[1].courses[4].tag",
         "davidson-day:divisions[2].departments[8].courses[4].tag",
         "hickory-grove-christian:divisions[0].departments[3].courses[8].tag",
@@ -3878,6 +3888,7 @@
       "of": "c07aaf7a",
       "at": [
         "providence-day:divisions[2].departments[3].courses[18].title",
+        "charlotte-country-day:divisions[2].departments[2].courses[16].title",
         "davidson-day:divisions[2].departments[3].courses[2].title"
       ],
       "t": "AP Physics 1"
@@ -4079,7 +4090,7 @@
       "of": "1c7b7290",
       "at": [
         "providence-day:divisions[2].departments[4].courses[10].title",
-        "charlotte-country-day:divisions[2].departments[6].courses[1].title",
+        "charlotte-country-day:divisions[2].departments[6].courses[2].title",
         "davidson-day:divisions[2].departments[6].courses[2].title"
       ],
       "t": "AP Computer Science A"
@@ -4097,6 +4108,7 @@
       "of": "b34fad00",
       "at": [
         "providence-day:divisions[2].departments[4].courses[11].title",
+        "charlotte-country-day:divisions[2].departments[6].courses[1].title",
         "davidson-day:divisions[2].departments[6].courses[1].title"
       ],
       "t": "AP Computer Science Principles"
@@ -4684,7 +4696,7 @@
         "providence-day:divisions[2].departments[7].courses[8].title",
         "charlotte-latin:divisions[2].departments[7].courses[6].title",
         "charlotte-catholic:divisions[0].departments[0].courses[16].title",
-        "charlotte-country-day:divisions[2].departments[5].courses[26].title",
+        "charlotte-country-day:divisions[2].departments[5].courses[28].title",
         "covenant-day:divisions[0].departments[6].courses[13].title",
         "carmel-christian:divisions[0].departments[7].courses[11].title",
         "gaston-day:divisions[1].departments[7].courses[12].title"
@@ -4704,7 +4716,7 @@
       "of": "fa9a174d",
       "at": [
         "providence-day:divisions[2].departments[7].courses[9].title",
-        "charlotte-country-day:divisions[2].departments[5].courses[24].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[26].title"
       ],
       "t": "AP Art History"
     },
@@ -5070,22 +5082,20 @@
         "charlotte-catholic:divisions[0].departments[10].courses[17].tag",
         "charlotte-catholic:divisions[0].departments[10].courses[24].tag",
         "charlotte-catholic:divisions[0].departments[10].courses[25].tag",
-        "charlotte-country-day:divisions[1].departments[0].courses[4].tag",
-        "charlotte-country-day:divisions[1].departments[0].courses[5].tag",
         "charlotte-country-day:divisions[2].departments[1].courses[2].tag",
         "charlotte-country-day:divisions[2].departments[1].courses[4].tag",
         "charlotte-country-day:divisions[2].departments[1].courses[9].tag",
         "charlotte-country-day:divisions[2].departments[2].courses[11].tag",
-        "charlotte-country-day:divisions[2].departments[2].courses[16].tag",
         "charlotte-country-day:divisions[2].departments[2].courses[22].tag",
         "charlotte-country-day:divisions[2].departments[3].courses[2].tag",
+        "charlotte-country-day:divisions[2].departments[3].courses[15].tag",
         "charlotte-country-day:divisions[2].departments[4].courses[0].tag",
         "charlotte-country-day:divisions[2].departments[4].courses[4].tag",
         "charlotte-country-day:divisions[2].departments[4].courses[8].tag",
         "charlotte-country-day:divisions[2].departments[4].courses[12].tag",
         "charlotte-country-day:divisions[2].departments[5].courses[1].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[27].tag",
-        "charlotte-country-day:divisions[2].departments[6].courses[2].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[29].tag",
+        "charlotte-country-day:divisions[2].departments[6].courses[3].tag",
         "cannon:divisions[2].departments[1].courses[0].tag",
         "cannon:divisions[2].departments[1].courses[1].tag",
         "cannon:divisions[2].departments[1].courses[3].tag",
@@ -5330,7 +5340,7 @@
       "of": "d70bc8a8",
       "at": [
         "providence-day:divisions[2].departments[8].courses[16].title",
-        "charlotte-country-day:divisions[2].departments[5].courses[9].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[10].title"
       ],
       "t": "AP Music Theory"
     },
@@ -5498,7 +5508,8 @@
         "charlotte-country-day:divisions[2].departments[3].courses[12].tag",
         "charlotte-country-day:divisions[2].departments[3].courses[13].tag",
         "charlotte-country-day:divisions[2].departments[3].courses[14].tag",
-        "charlotte-country-day:divisions[2].departments[3].courses[15].tag",
+        "charlotte-country-day:divisions[2].departments[3].courses[16].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[21].tag",
         "cannon:divisions[2].departments[7].courses[0].tag",
         "davidson-day:divisions[2].departments[1].courses[6].tag",
         "davidson-day:divisions[2].departments[5].courses[5].tag",
@@ -5703,8 +5714,8 @@
         "charlotte-christian:divisions[1].departments[4].courses[0].tag",
         "charlotte-country-day:divisions[1].departments[0].courses[0].tag",
         "charlotte-country-day:divisions[1].departments[1].courses[0].tag",
+        "charlotte-country-day:divisions[1].departments[1].courses[1].tag",
         "charlotte-country-day:divisions[1].departments[2].courses[0].tag",
-        "charlotte-country-day:divisions[1].departments[4].courses[5].tag",
         "charlotte-country-day:divisions[1].departments[5].courses[1].tag",
         "charlotte-country-day:divisions[1].departments[5].courses[5].tag",
         "cannon:divisions[1].departments[2].courses[0].tag",
@@ -5976,6 +5987,7 @@
         "charlotte-latin:divisions[1].departments[4].courses[1].title",
         "charlotte-christian:divisions[2].departments[5].courses[2].title",
         "charlotte-catholic:divisions[0].departments[10].courses[12].title",
+        "charlotte-country-day:divisions[1].departments[3].courses[2].title",
         "trinity-episcopal:divisions[1].departments[1].courses[1].title"
       ],
       "t": "Latin I"
@@ -6119,7 +6131,6 @@
       "of": "7f535550",
       "at": [
         "charlotte-latin:divisions[1].departments[5].courses[1].title",
-        "charlotte-country-day:divisions[1].departments[2].courses[4].title",
         "gaston-day:divisions[1].departments[7].courses[1].title"
       ],
       "t": "Engineering"
@@ -8575,10 +8586,8 @@
         "charlotte-christian:divisions[1].departments[5].courses[1].tag",
         "charlotte-christian:divisions[1].departments[5].courses[2].tag",
         "charlotte-christian:divisions[1].departments[5].courses[3].tag",
-        "charlotte-country-day:divisions[1].departments[2].courses[4].tag",
         "charlotte-country-day:divisions[1].departments[3].courses[0].tag",
         "charlotte-country-day:divisions[1].departments[3].courses[1].tag",
-        "charlotte-country-day:divisions[1].departments[3].courses[2].tag",
         "charlotte-country-day:divisions[1].departments[4].courses[0].tag",
         "charlotte-country-day:divisions[1].departments[4].courses[1].tag",
         "charlotte-country-day:divisions[1].departments[4].courses[2].tag",
@@ -11462,6 +11471,7 @@
       "of": "e8101e6c",
       "at": [
         "charlotte-catholic:divisions[0].departments[2].courses[4].title",
+        "charlotte-country-day:divisions[1].departments[0].courses[5].title",
         "charlotte-country-day:divisions[2].departments[1].courses[2].title",
         "davidson-day:divisions[1].departments[0].courses[9].title"
       ],
@@ -13854,15 +13864,6 @@
       "t": "শিল্পকলার উৎপত্তি ও ঐতিহাসিক বিকাশের সঙ্গে একটি পরিচয়।"
     },
     {
-      "text": "2025-26",
-      "of": "fe38e73d",
-      "at": [
-        "charlotte-country-day:guideYear",
-        "gaston-day:guideYear"
-      ],
-      "t": "2025-26"
-    },
-    {
       "text": "10 subject areas — both French and Spanish from JK, a Design Lab, and a Grade 4 Exhibition research capstone.",
       "of": "24301b41",
       "at": [
@@ -14053,109 +14054,108 @@
       "t": "পড়ার প্রতি বাড়তে থাকা ভালোবাসাকে সহায়তা করে এবং সম্পূর্ণ গবেষণা-চক্রের দিকে এগিয়ে নেয়, যা গ্রেড 4-এর Exhibition প্রকল্পে প্রয়োগ করা হয়।"
     },
     {
-      "text": "Nine named math tracks plus grade-level subjects across 6 areas — Geometry as early as Grade 8.",
-      "of": "85b6204c",
+      "text": "Eight math courses, up to Honors Geometry in Grade 8, plus grade-level subjects in five other areas.",
+      "of": "2d543599",
       "at": [
         "charlotte-country-day:divisions[1].teaser"
       ],
-      "t": "নামভুক্ত নয়টি গণিত-ধারা, সঙ্গে 6টি ক্ষেত্রজুড়ে শ্রেণিভিত্তিক বিষয় — একেবারে গ্রেড 8-এই Geometry।"
+      "t": "আটটি গণিত কোর্স, গ্রেড 8-এ Honors Geometry পর্যন্ত, সঙ্গে আরও পাঁচটি ক্ষেত্রে শ্রেণিভিত্তিক বিষয়।"
     },
     {
-      "text": "Country Day publishes named Middle School courses only for mathematics; other disciplines are published as grade-level subjects. It publishes no Middle School course catalog.",
-      "of": "37377640",
+      "text": "Country Day describes its Middle School grade by grade, mostly as subjects rather than named courses, except in math. It publishes no Middle School course catalog.",
+      "of": "89799dfe",
       "at": [
         "charlotte-country-day:divisions[1].notPublished"
       ],
-      "t": "Country Day কেবল গণিতের ক্ষেত্রেই Middle School-এর কোর্সের নাম প্রকাশ করে; অন্য বিষয়গুলো প্রকাশিত হয় শ্রেণিভিত্তিক বিষয় হিসেবে। স্কুলটি Middle School-এর কোনো কোর্স-তালিকা প্রকাশ করে না।"
+      "t": "Country Day তার Middle School-এর বর্ণনা দেয় শ্রেণি ধরে ধরে, গণিত ছাড়া বেশির ভাগ ক্ষেত্রে নামভুক্ত কোর্স নয়, বিষয় হিসেবে। স্কুলটি Middle School-এর কোনো কোর্স-তালিকা প্রকাশ করে না।"
     },
     {
-      "text": "Fifth Grade Math",
-      "of": "8e9b0c69",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[0].title"
-      ],
-      "t": "Fifth Grade Math"
-    },
-    {
-      "text": "Addition, subtraction, multiplication, and division of whole numbers, decimals, and fractions, concluding with basic geometry.",
-      "of": "3e6ae669",
+      "text": "Whole numbers, decimals, fractions, percents, polygons and the coordinate plane, applied to multi-step, real-world problems.",
+      "of": "59d99221",
       "at": [
         "charlotte-country-day:divisions[1].departments[0].courses[0].description"
       ],
-      "t": "পূর্ণসংখ্যা, দশমিক ও ভগ্নাংশের যোগ, বিয়োগ, গুণ ও ভাগ, শেষ হয় গোড়ার জ্যামিতি দিয়ে।"
+      "t": "পূর্ণ সংখ্যা, দশমিক, ভগ্নাংশ, শতকরা, বহুভুজ ও স্থানাঙ্ক তল, যা বাস্তব জীবনের একাধিক ধাপের সমস্যায় প্রয়োগ করা হয়।"
     },
     {
-      "text": "Sixth Grade Math",
-      "of": "beb236c2",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[1].title"
-      ],
-      "t": "Sixth Grade Math"
-    },
-    {
-      "text": "The number line, values, operations with decimals and fractions, ratio and percent, and algebraic expressions and equations.",
-      "of": "7d6cec48",
+      "text": "Number operations, algebraic expressions and equations, ratios, data, statistics and probability.",
+      "of": "e4582128",
       "at": [
         "charlotte-country-day:divisions[1].departments[0].courses[1].description"
       ],
-      "t": "সংখ্যারেখা, মান, দশমিক ও ভগ্নাংশের প্রক্রিয়া, অনুপাত ও শতকরা, এবং বীজগাণিতিক রাশি ও সমীকরণ।"
-    },
-    {
-      "text": "Sixth Grade Pre-Algebra",
-      "of": "78a8a540",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[2].title"
-      ],
-      "t": "Sixth Grade Pre-Algebra"
-    },
-    {
-      "text": "Number sense, fractions, factors, exponents, simplifying expressions, and solving and graphing linear equations.",
-      "of": "ec91c941",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[2].description"
-      ],
-      "t": "সংখ্যাবোধ, ভগ্নাংশ, উৎপাদক, সূচক, রাশি সরলীকরণ এবং একঘাত সমীকরণের সমাধান ও লেখচিত্র।"
-    },
-    {
-      "text": "Number sense, fractions, factors, exponents, linear equations, ratios, proportions, percent, probability, and statistics.",
-      "of": "cd0c4aa8",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[3].description"
-      ],
-      "t": "সংখ্যাবোধ, ভগ্নাংশ, উৎপাদক, সূচক, একঘাত সমীকরণ, অনুপাত, সমানুপাত, শতকরা, সম্ভাব্যতা ও পরিসংখ্যান।"
+      "t": "সংখ্যার প্রক্রিয়া, বীজগাণিতিক রাশি ও সমীকরণ, অনুপাত, উপাত্ত, পরিসংখ্যান ও সম্ভাবনা।"
     },
     {
       "text": "Honors Pre-Algebra",
       "of": "6d1077c8",
       "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[4].title"
+        "charlotte-country-day:divisions[1].departments[0].courses[2].title"
       ],
       "t": "Honors Pre-Algebra"
     },
     {
-      "text": "The same topics as Pre-Algebra covered in greater depth and at a faster pace.",
-      "of": "276a4b21",
+      "text": "Honors · Gr 6–7",
+      "of": "042d4522",
+      "at": [
+        "charlotte-country-day:divisions[1].departments[0].courses[2].tag"
+      ],
+      "t": "Honors · গ্রেড 6–7"
+    },
+    {
+      "text": "The Pre-Algebra topics in greater depth and at a faster pace.",
+      "of": "2bba9801",
+      "at": [
+        "charlotte-country-day:divisions[1].departments[0].courses[2].description"
+      ],
+      "t": "Pre-Algebra-র বিষয়গুলো, বেশি গভীরে ও দ্রুততর গতিতে।"
+    },
+    {
+      "text": "Fractions, exponents, inequalities, proportions, percents, geometry, probability and statistics, leading to solving and graphing linear equations.",
+      "of": "bbab60e9",
+      "at": [
+        "charlotte-country-day:divisions[1].departments[0].courses[3].description"
+      ],
+      "t": "ভগ্নাংশ, সূচক, অসমতা, সমানুপাত, শতকরা, জ্যামিতি, সম্ভাবনা ও পরিসংখ্যান; এর পর একঘাত সমীকরণের সমাধান ও লেখচিত্র আঁকা।"
+    },
+    {
+      "text": "Honors Algebra",
+      "of": "648e4f1c",
+      "at": [
+        "charlotte-country-day:divisions[1].departments[0].courses[4].title"
+      ],
+      "t": "Honors Algebra"
+    },
+    {
+      "text": "Honors · Gr 7–8",
+      "of": "71b58600",
+      "at": [
+        "charlotte-country-day:divisions[1].departments[0].courses[4].tag"
+      ],
+      "t": "Honors · গ্রেড 7–8"
+    },
+    {
+      "text": "The Algebra topics in greater depth and at a faster pace.",
+      "of": "e4d7b315",
       "at": [
         "charlotte-country-day:divisions[1].departments[0].courses[4].description"
       ],
-      "t": "Pre-Algebra-র বিষয়গুলোই, তবে বেশি গভীরে ও দ্রুততর গতিতে।"
+      "t": "Algebra-র বিষয়গুলো, বেশি গভীরে ও দ্রুততর গতিতে।"
     },
     {
-      "text": "Honors Algebra 1",
-      "of": "6798cd9f",
+      "text": "Honors · Gr 8",
+      "of": "2dcbb342",
       "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[5].title",
-        "davidson-day:divisions[1].departments[0].courses[8].title"
+        "charlotte-country-day:divisions[1].departments[0].courses[5].tag"
       ],
-      "t": "Honors Algebra 1"
+      "t": "Honors · গ্রেড 8"
     },
     {
-      "text": "Algebra foundations, linear functions and systems, exponents, polynomials, quadratics, radicals, and an introduction to geometry.",
-      "of": "0a19f05a",
+      "text": "Proofs, congruent and similar figures, right triangles, trigonometry, circles, area and volume, and coordinate geometry.",
+      "of": "74f2ba60",
       "at": [
         "charlotte-country-day:divisions[1].departments[0].courses[5].description"
       ],
-      "t": "বীজগণিতের ভিত, একঘাত ফাংশন ও সমীকরণ-জোট, সূচক, বহুপদী, দ্বিঘাত, করণী, এবং জ্যামিতির সঙ্গে পরিচয়।"
+      "t": "প্রমাণ, সর্বসম ও সদৃশ চিত্র, সমকোণী ত্রিভুজ, ত্রিকোণমিতি, বৃত্ত, ক্ষেত্রফল ও আয়তন, এবং স্থানাঙ্ক জ্যামিতি।"
     },
     {
       "text": "Algebra 8A",
@@ -14166,39 +14166,28 @@
       "t": "Algebra 8A"
     },
     {
-      "text": "Foundations of expressions and equations, properties of real numbers, linear equations and inequalities, systems, exponents and polynomials; students then move to Algebra 1 in 9th grade.",
-      "of": "65ec0efd",
+      "text": "Core algebra topics at a deliberate pace, from equations to introductory quadratics, preparing students for Algebra 1.",
+      "of": "8787929f",
       "at": [
         "charlotte-country-day:divisions[1].departments[0].courses[6].description"
       ],
-      "t": "রাশি ও সমীকরণের ভিত্তি, বাস্তব সংখ্যার ধর্ম, একঘাত সমীকরণ ও অসমতা, সমীকরণ-জোট, সূচক ও বহুপদী; এরপর শিক্ষার্থীরা 9ম শ্রেণিতে Algebra 1-এ যান।"
+      "t": "ধীরস্থির গতিতে বীজগণিতের মূল বিষয়, সমীকরণ থেকে দ্বিঘাতের প্রাথমিক পরিচয় পর্যন্ত, যা শিক্ষার্থীদের Algebra 1-এর জন্য প্রস্তুত করে।"
     },
     {
-      "text": "Algebra 1",
-      "of": "94b1c55c",
+      "text": "Algebra",
+      "of": "5c21bea7",
       "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[7].title",
-        "covenant-day:divisions[0].departments[1].courses[0].title",
-        "southlake-christian:divisions[1].departments[0].courses[8].title",
-        "trinity-episcopal:divisions[1].departments[0].courses[5].title"
+        "charlotte-country-day:divisions[1].departments[0].courses[7].title"
       ],
-      "t": "Algebra 1"
+      "t": "Algebra"
     },
     {
-      "text": "Algebra I covering algebra foundations, linear functions and systems, exponents, polynomials, quadratics, radicals, and an introduction to geometry.",
-      "of": "546b2984",
+      "text": "Linear equations and functions, systems, exponents, polynomials, factoring, quadratic equations, radicals and data analysis.",
+      "of": "e7f361dc",
       "at": [
         "charlotte-country-day:divisions[1].departments[0].courses[7].description"
       ],
-      "t": "Algebra I — বীজগণিতের ভিত্তি, একঘাত ফাংশন ও সমীকরণ-জোট, সূচক, বহুপদী, দ্বিঘাত, করণী এবং জ্যামিতির সঙ্গে পরিচয়।"
-    },
-    {
-      "text": "Placement for students who completed Honors Algebra I, studying deductive reasoning, proofs, trigonometry, and coordinate geometry.",
-      "of": "9f8c2169",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[0].courses[8].description"
-      ],
-      "t": "Honors Algebra I শেষ করা শিক্ষার্থীদের জন্য; পড়ানো হয় অবরোহী যুক্তি, প্রমাণ, ত্রিকোণমিতি ও স্থানাঙ্ক জ্যামিতি।"
+      "t": "একঘাত সমীকরণ ও ফাংশন, সমীকরণ-জোট, সূচক, বহুপদী, উৎপাদকে বিশ্লেষণ, দ্বিঘাত সমীকরণ, মূলক রাশি ও উপাত্ত বিশ্লেষণ।"
     },
     {
       "text": "English & Social Studies",
@@ -14209,117 +14198,108 @@
       "t": "English ও সমাজবিজ্ঞান"
     },
     {
-      "text": "Language Arts & Social Studies (integrated)",
-      "of": "f0c5f727",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[1].courses[0].title",
-        "charlotte-country-day:divisions[1].departments[1].courses[1].title"
-      ],
-      "t": "Language Arts ও Social Studies (সমন্বিত)"
-    },
-    {
-      "text": "An integrated program featuring cross-curricular reading to enhance understanding of the world and writing to communicate key ideas and opinions.",
-      "of": "406c6c9c",
+      "text": "Nonfiction, fiction and poetry, with writing workshop, independent reading, grammar and vocabulary.",
+      "of": "87be0ce7",
       "at": [
         "charlotte-country-day:divisions[1].departments[1].courses[0].description"
       ],
-      "t": "সমন্বিত একটি কর্মসূচি, যেখানে বিশ্বকে বুঝতে পাঠক্রম-জুড়ে পড়া হয় এবং মূল ভাবনা ও মতামত জানাতে লেখা হয়।"
+      "t": "নন-ফিকশন, কথাসাহিত্য ও কবিতা, সঙ্গে লেখার কর্মশালা, স্বাধীন পাঠ, ব্যাকরণ ও শব্দভান্ডার।"
     },
     {
-      "text": "Students journey through the past learning about the creation and development of communities in global civilizations.",
-      "of": "55ea7f8e",
+      "text": "U.S. history from Indigenous peoples and the Age of Exploration through the Civil War and Reconstruction, using primary and secondary sources.",
+      "of": "ad121b04",
       "at": [
         "charlotte-country-day:divisions[1].departments[1].courses[1].description"
       ],
-      "t": "শিক্ষার্থীরা অতীতের ভেতর দিয়ে যাত্রা করে বিশ্বসভ্যতায় জনপদের সৃষ্টি ও বিকাশ সম্পর্কে জানেন।"
+      "t": "প্রাথমিক ও মাধ্যমিক উৎস ব্যবহার করে যুক্তরাষ্ট্রের ইতিহাস: আদিবাসী জনগোষ্ঠী ও অভিযাত্রার যুগ থেকে গৃহযুদ্ধ ও পুনর্গঠন পর্যন্ত।"
     },
     {
-      "text": "Further develops basic communication skills through the study of literature, reading strategies, and process writing.",
-      "of": "022a22a7",
+      "text": "Literature and poetry on leadership, culture and the human experience, with memoir and other writing.",
+      "of": "cb538d33",
       "at": [
         "charlotte-country-day:divisions[1].departments[1].courses[2].description"
       ],
-      "t": "সাহিত্য, পড়ার কৌশল ও ধাপে ধাপে লেখার অধ্যয়নের মধ্য দিয়ে গোড়ার যোগাযোগ-দক্ষতা আরও এগিয়ে নেয়।"
+      "t": "নেতৃত্ব, সংস্কৃতি ও মানব-অভিজ্ঞতা নিয়ে সাহিত্য ও কবিতা, সঙ্গে স্মৃতিকথা ও অন্যান্য লেখা।"
     },
     {
-      "text": "Builds understanding of global geography and cultures while investigating the major turning points shaping the world through inquiry-based learning.",
-      "of": "28a4221e",
+      "text": "Ancient civilizations, including Mesopotamia, Egypt, India, Greece, Rome, Mesoamerica and West African empires.",
+      "of": "aa185e50",
       "at": [
         "charlotte-country-day:divisions[1].departments[1].courses[3].description"
       ],
-      "t": "অনুসন্ধানভিত্তিক শিখনের মধ্য দিয়ে বিশ্বভূগোল ও সংস্কৃতির বোঝাপড়া গড়ে তোলে, সেই সঙ্গে বিশ্বকে বদলে দেওয়া প্রধান মোড়গুলো অনুসন্ধান করে।"
+      "t": "প্রাচীন সভ্যতা, যার মধ্যে আছে মেসোপটেমিয়া, মিশর, ভারত, গ্রিস, রোম, মেসোআমেরিকা ও পশ্চিম আফ্রিকার সাম্রাজ্যগুলো।"
     },
     {
-      "text": "Uses both classic and contemporary literature to help foster a love of reading and writing.",
-      "of": "38ec1729",
+      "text": "Novels, short stories and poetry on identity, responsibility, technology and society, with analytical and creative writing.",
+      "of": "f660d4ef",
       "at": [
         "charlotte-country-day:divisions[1].departments[1].courses[4].description"
       ],
-      "t": "পড়া ও লেখার প্রতি ভালোবাসা জাগাতে ধ্রুপদী ও সমকালীন — দুই ধরনের সাহিত্যই ব্যবহার করে।"
+      "t": "পরিচয়, দায়িত্ব, প্রযুক্তি ও সমাজ নিয়ে উপন্যাস, ছোটগল্প ও কবিতা, সঙ্গে বিশ্লেষণধর্মী ও সৃজনশীল লেখা।"
     },
     {
-      "text": "Examines U.S. history from the late nineteenth century through the twentieth, from Reconstruction through Watergate.",
-      "of": "66db536f",
+      "text": "World Geography",
+      "of": "79c6af85",
+      "at": [
+        "charlotte-country-day:divisions[1].departments[1].courses[5].title"
+      ],
+      "t": "বিশ্ব ভূগোল"
+    },
+    {
+      "text": "The five themes of geography applied to regions of the world, with an introduction to global organizations such as the United Nations.",
+      "of": "c794781e",
       "at": [
         "charlotte-country-day:divisions[1].departments[1].courses[5].description"
       ],
-      "t": "ঊনবিংশ শতকের শেষ থেকে বিংশ শতক পর্যন্ত যুক্তরাষ্ট্রের ইতিহাস পরীক্ষা করে দেখে — Reconstruction থেকে Watergate পর্যন্ত।"
+      "t": "বিশ্বের বিভিন্ন অঞ্চলে ভূগোলের পাঁচটি মূল ভাবনার প্রয়োগ, সঙ্গে জাতিসংঘের মতো বৈশ্বিক সংস্থার পরিচিতি।"
     },
     {
-      "text": "Science & Engineering",
-      "of": "e4cb3b0c",
+      "text": "Close reading of challenging texts, and analytical and creative writing with careful revision.",
+      "of": "a51939cc",
       "at": [
-        "charlotte-country-day:divisions[1].departments[2].name"
+        "charlotte-country-day:divisions[1].departments[1].courses[6].description"
       ],
-      "t": "বিজ্ঞান ও প্রকৌশল"
+      "t": "কঠিন পাঠ্যের নিবিড় পাঠ, এবং যত্ন করে সংশোধনসহ বিশ্লেষণধর্মী ও সৃজনশীল লেখা।"
     },
     {
-      "text": "Students become working scientists, making authentic connections to the world and constructing solutions using the engineering design process.",
-      "of": "42bc9266",
+      "text": "How the United States has changed, from Reconstruction and immigration through World War II, the Civil Rights Movement and Watergate.",
+      "of": "b785331a",
+      "at": [
+        "charlotte-country-day:divisions[1].departments[1].courses[7].description"
+      ],
+      "t": "যুক্তরাষ্ট্র কীভাবে বদলেছে: পুনর্গঠন ও অভিবাসন থেকে দ্বিতীয় বিশ্বযুদ্ধ, নাগরিক অধিকার আন্দোলন ও Watergate পর্যন্ত।"
+    },
+    {
+      "text": "Hands-on investigations of the water cycle, matter, electricity, living things and flight, using the engineering design process.",
+      "of": "142a1063",
       "at": [
         "charlotte-country-day:divisions[1].departments[2].courses[0].description"
       ],
-      "t": "শিক্ষার্থীরা কর্মরত বিজ্ঞানী হয়ে ওঠেন, বিশ্বের সঙ্গে সত্যিকারের যোগসূত্র তৈরি করেন এবং প্রকৌশল-নকশার প্রক্রিয়া ব্যবহার করে সমাধান গড়েন।"
+      "t": "প্রকৌশল-নকশার প্রক্রিয়া ব্যবহার করে পানিচক্র, পদার্থ, বিদ্যুৎ, জীব ও উড্ডয়ন নিয়ে হাতে-কলমে অনুসন্ধান।"
     },
     {
-      "text": "Science: Forces of Change",
-      "of": "1fe8e61c",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[2].courses[1].title"
-      ],
-      "t": "বিজ্ঞান: Forces of Change"
-    },
-    {
-      "text": "Examines topics through the lens of Forces of Change while using the scientific method and the engineering design process.",
-      "of": "53e95f6d",
+      "text": "Astronomy and geology, using the scientific method and the engineering design process.",
+      "of": "81b4d073",
       "at": [
         "charlotte-country-day:divisions[1].departments[2].courses[1].description"
       ],
-      "t": "বৈজ্ঞানিক পদ্ধতি ও প্রকৌশল-নকশার প্রক্রিয়া ব্যবহার করে Forces of Change-এর দৃষ্টিকোণ থেকে বিষয়গুলো পরীক্ষা করে দেখে।"
+      "t": "বৈজ্ঞানিক পদ্ধতি ও প্রকৌশল-নকশার প্রক্রিয়া ব্যবহার করে জ্যোতির্বিজ্ঞান ও ভূতত্ত্ব।"
     },
     {
-      "text": "Inquiry-based study of the human body covering energy, body systems, cells, genetics, natural selection, and energy transformations.",
-      "of": "42d7f722",
+      "text": "Life and physical science through the human body, including cells, genetics, energy, chemistry and waves, with the engineering design process.",
+      "of": "7ef346da",
       "at": [
         "charlotte-country-day:divisions[1].departments[2].courses[2].description"
       ],
-      "t": "মানবদেহের অনুসন্ধানভিত্তিক অধ্যয়ন, যাতে আছে শক্তি, দেহতন্ত্র, কোষ, বংশাণুবিদ্যা, প্রাকৃতিক নির্বাচন ও শক্তির রূপান্তর।"
+      "t": "মানবদেহের মধ্য দিয়ে জীববিজ্ঞান ও ভৌতবিজ্ঞান, যার মধ্যে আছে কোষ, বংশাণুবিদ্যা, শক্তি, রসায়ন ও তরঙ্গ, সঙ্গে প্রকৌশল-নকশার প্রক্রিয়া।"
     },
     {
-      "text": "An introduction to the multidisciplinary field of environmental science, using case studies to evaluate environmental issues.",
-      "of": "5e175c1e",
+      "text": "Environmental science, including biodiversity, water and air pollution, waste, climate change and population ecology.",
+      "of": "ba67c1ac",
       "at": [
         "charlotte-country-day:divisions[1].departments[2].courses[3].description"
       ],
-      "t": "পরিবেশ-বিজ্ঞানের বহুবিষয়ক ক্ষেত্রটির সঙ্গে পরিচয় করায়, যেখানে কেস স্টাডি ব্যবহার করে পরিবেশগত সমস্যা বিচার করা হয়।"
-    },
-    {
-      "text": "Built up step by step across the Middle School with design-thinking and prototyping work.",
-      "of": "adbc4f0c",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[2].courses[4].description"
-      ],
-      "t": "Middle School জুড়ে ধাপে ধাপে গড়ে তোলা হয়, সঙ্গে design-thinking ও নমুনা তৈরির কাজ।"
+      "t": "পরিবেশবিজ্ঞান, যার মধ্যে আছে জীববৈচিত্র্য, পানি ও বায়ু দূষণ, বর্জ্য, জলবায়ু পরিবর্তন ও জনসংখ্যা-বাস্তুবিদ্যা।"
     },
     {
       "text": "Modern & Classical Languages",
@@ -14331,12 +14311,12 @@
       "t": "আধুনিক ও ধ্রুপদী ভাষা"
     },
     {
-      "text": "A proficiency-oriented course practicing reading, writing, listening, and speaking in interpretive, interpersonal, and presentational modes.",
-      "of": "926a270f",
+      "text": "Listening, speaking, reading and writing through conversation, stories, authentic materials and projects.",
+      "of": "c91dd940",
       "at": [
         "charlotte-country-day:divisions[1].departments[3].courses[0].description"
       ],
-      "t": "দক্ষতামুখী একটি কোর্স, যেখানে ব্যাখ্যামূলক, আন্তঃব্যক্তিক ও উপস্থাপনামূলক ধরনে পড়া, লেখা, শোনা ও বলা অনুশীলন করা হয়।"
+      "t": "কথোপকথন, গল্প, বাস্তব উপকরণ ও প্রকল্পের মধ্য দিয়ে শোনা, বলা, পড়া ও লেখা।"
     },
     {
       "text": "French",
@@ -14347,28 +14327,20 @@
       "t": "French"
     },
     {
-      "text": "Develops language competency and cultural awareness through thematic units using authentic websites, videos, print, and maps.",
-      "of": "83b25501",
+      "text": "Themed units build listening, speaking, reading and writing, with music and stories in Grades 5 and 6 and more independent conversation by Grade 8.",
+      "of": "d001e3da",
       "at": [
         "charlotte-country-day:divisions[1].departments[3].courses[1].description"
       ],
-      "t": "প্রামাণিক ওয়েবসাইট, ভিডিও, ছাপা লেখা ও মানচিত্র ব্যবহার করে বিষয়ভিত্তিক অধ্যায়ের মধ্য দিয়ে ভাষাদক্ষতা ও সাংস্কৃতিক সচেতনতা গড়ে তোলে।"
+      "t": "বিষয়ভিত্তিক ইউনিটে শোনা, বলা, পড়া ও লেখার দক্ষতা গড়ে ওঠে; গ্রেড 5 ও 6-এ থাকে গান ও গল্প, আর গ্রেড 8 নাগাদ আরও স্বাধীন কথোপকথন।"
     },
     {
-      "text": "Latin",
-      "of": "13ebca01",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[3].courses[2].title"
-      ],
-      "t": "Latin"
-    },
-    {
-      "text": "Offered as one of the Middle School language options alongside French and Spanish.",
-      "of": "754c5fbc",
+      "text": "A two-year course in Latin language and culture; students switch from French or Spanish, or qualify to take both.",
+      "of": "1429dea8",
       "at": [
         "charlotte-country-day:divisions[1].departments[3].courses[2].description"
       ],
-      "t": "French ও Spanish-এর পাশাপাশি Middle School-এর ভাষা-বিকল্পগুলোর একটি হিসেবে দেওয়া হয়।"
+      "t": "Latin ভাষা ও সংস্কৃতির দুই বছরের কোর্স; শিক্ষার্থীরা French বা Spanish ছেড়ে এতে আসে, অথবা যোগ্যতা থাকলে দুটিই নেয়।"
     },
     {
       "text": "Visual Art",
@@ -14379,44 +14351,44 @@
       "t": "Visual Art"
     },
     {
-      "text": "Foundational visual-arts instruction expanding individual skill sets across the Middle School years.",
-      "of": "17bc97e4",
+      "text": "A year-long course in Grades 5 and 6, and one of five arts students may choose for Grades 7 and 8.",
+      "of": "c2a2fa15",
       "at": [
         "charlotte-country-day:divisions[1].departments[4].courses[0].description"
       ],
-      "t": "দৃশ্যকলার গোড়ার শিক্ষা, যা Middle School-এর বছরগুলোজুড়ে ব্যক্তিগত দক্ষতার পরিধি বাড়ায়।"
+      "t": "গ্রেড 5 ও 6-এ সারা বছরের কোর্স, আর গ্রেড 7 ও 8-এর জন্য শিক্ষার্থীরা যে পাঁচটি শিল্পকলা থেকে বেছে নিতে পারে, তার একটি।"
     },
     {
-      "text": "An instrumental ensemble in wind and percussion performance.",
-      "of": "e442efb0",
+      "text": "All fifth graders try it for a trimester; students may then choose it in Grade 6, and again for Grades 7 and 8.",
+      "of": "2d7cf317",
       "at": [
         "charlotte-country-day:divisions[1].departments[4].courses[1].description"
       ],
-      "t": "ফুঁ-যন্ত্র ও তালযন্ত্র পরিবেশনের একটি বাদ্যদল।"
+      "t": "পঞ্চম শ্রেণির সব শিক্ষার্থী এক ট্রাইমেস্টার এটি করে দেখে; এরপর গ্রেড 6-এ এবং আবার গ্রেড 7 ও 8-এর জন্য এটি বেছে নিতে পারে।"
     },
     {
-      "text": "A vocal ensemble developing singing skills and musical understanding.",
-      "of": "1d2876f9",
+      "text": "Every fifth grader sings in it for a trimester. It is one of three music groups to pick from in Grade 6, and one of five arts for Grades 7 and 8.",
+      "of": "ebd7b487",
       "at": [
         "charlotte-country-day:divisions[1].departments[4].courses[2].description"
       ],
-      "t": "গায়নদক্ষতা ও সংগীতের বোঝাপড়া গড়ে তোলা একটি কণ্ঠসংগীত দল।"
+      "t": "পঞ্চম শ্রেণির প্রত্যেক শিক্ষার্থী এক ট্রাইমেস্টার এতে গান গায়। গ্রেড 6-এ বেছে নেওয়ার তিনটি সংগীত দলের একটি এটি, আর গ্রেড 7 ও 8-এর পাঁচটি শিল্পকলার একটি।"
     },
     {
-      "text": "Instrumental ensemble training for string players.",
-      "of": "cee4d532",
+      "text": "Fifth graders spend one trimester in it. Sixth graders can make it their music group for the year, and older students can choose it for Grades 7 and 8.",
+      "of": "981dee45",
       "at": [
         "charlotte-country-day:divisions[1].departments[4].courses[3].description"
       ],
-      "t": "তারযন্ত্র বাদকদের জন্য বাদ্যদলের প্রশিক্ষণ।"
+      "t": "পঞ্চম শ্রেণির শিক্ষার্থীরা এতে এক ট্রাইমেস্টার কাটায়। ষষ্ঠ শ্রেণির শিক্ষার্থীরা একে সারা বছরের সংগীত দল হিসেবে নিতে পারে, আর বড় শিক্ষার্থীরা গ্রেড 7 ও 8-এর জন্য এটি বেছে নিতে পারে।"
     },
     {
-      "text": "Performing-arts instruction developing creative thinking and self-expression.",
-      "of": "8cad43eb",
+      "text": "All students take it for the full year in Grades 5 and 6. In Grades 7 and 8 it is one of the five arts they can focus on.",
+      "of": "26a5cad0",
       "at": [
         "charlotte-country-day:divisions[1].departments[4].courses[4].description"
       ],
-      "t": "পরিবেশনা-শিল্পের শিক্ষা, যা সৃজনশীল চিন্তা ও আত্মপ্রকাশ গড়ে তোলে।"
+      "t": "গ্রেড 5 ও 6-এ সব শিক্ষার্থী পুরো বছর এটি করে। গ্রেড 7 ও 8-এ এটি সেই পাঁচটি শিল্পকলার একটি, যেগুলোতে তারা মনোযোগ দিতে পারে।"
     },
     {
       "text": "General Music",
@@ -14427,12 +14399,20 @@
       "t": "General Music"
     },
     {
-      "text": "Musical fundamentals and concepts for all fifth-grade students.",
-      "of": "2d1a51ea",
+      "text": "From Gr 5",
+      "of": "33c7031d",
+      "at": [
+        "charlotte-country-day:divisions[1].departments[4].courses[5].tag"
+      ],
+      "t": "গ্রেড 5 থেকে"
+    },
+    {
+      "text": "Students sing and play melodies, rhythms and chords on a variety of instruments.",
+      "of": "95b1b465",
       "at": [
         "charlotte-country-day:divisions[1].departments[4].courses[5].description"
       ],
-      "t": "পঞ্চম শ্রেণির সব শিক্ষার্থীর জন্য সংগীতের গোড়ার বিষয় ও ধারণা।"
+      "t": "শিক্ষার্থীরা নানা ধরনের বাদ্যযন্ত্রে সুর, তাল ও কর্ড বাজায় এবং গান গায়।"
     },
     {
       "text": "PE, Health & Advisory",
@@ -14443,116 +14423,109 @@
       "t": "শারীরিক শিক্ষা, স্বাস্থ্য ও advisory"
     },
     {
-      "text": "A daily class focused on individual fitness improvement, cardiovascular endurance, physical strength, and exposure to various sports.",
-      "of": "e7cabded",
+      "text": "Daily classes in fitness and a variety of sports; eighth graders choose activities that fit their interests.",
+      "of": "7487fc4a",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[0].description"
       ],
-      "t": "প্রতিদিনের একটি ক্লাস, যার মনোযোগ ব্যক্তিগত ফিটনেসের উন্নতি, হৃৎ-সঞ্চালন সহনক্ষমতা, শারীরিক শক্তি এবং নানা খেলার সঙ্গে পরিচয়ে।"
+      "t": "শারীরিক সক্ষমতা ও নানা খেলার প্রতিদিনের ক্লাস; অষ্টম শ্রেণির শিক্ষার্থীরা নিজেদের আগ্রহ অনুযায়ী কার্যক্রম বেছে নেয়।"
     },
     {
-      "text": "Instruction on human growth and development including reproductive systems and childbirth.",
-      "of": "138f09bf",
+      "text": "Human growth and development, and healthy relationships with friends and trusted adults.",
+      "of": "03ccbba2",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[1].description"
       ],
-      "t": "মানব-বৃদ্ধি ও বিকাশ নিয়ে শিক্ষা, যাতে প্রজননতন্ত্র ও সন্তান জন্মদানের বিষয়ও আছে।"
+      "t": "মানব-বৃদ্ধি ও বিকাশ, এবং বন্ধু ও বিশ্বস্ত বড়দের সঙ্গে সুস্থ সম্পর্ক।"
     },
     {
-      "text": "Focuses on nutrition, emphasizing \"Food is Fuel\" and how bodies use energy.",
-      "of": "3fa7079f",
+      "text": "Nutrition and how the body uses energy from food, with team-building activities in the spring.",
+      "of": "05277163",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[2].description"
       ],
-      "t": "পুষ্টিতে মনোযোগ দেয়, জোর দেওয়া হয় \"খাবারই জ্বালানি\" ভাবনায় এবং দেহ কীভাবে শক্তি ব্যবহার করে তাতে।"
+      "t": "পুষ্টি ও শরীর কীভাবে খাবারের শক্তি ব্যবহার করে, সঙ্গে বসন্তে দল গড়ার কার্যক্রম।"
     },
     {
-      "text": "Identity, stress management, coping skills, mental well-being, and decision making, including social-media impacts.",
-      "of": "43a8e01f",
+      "text": "Identity, stress management, coping skills, mental well-being and responsible decision-making.",
+      "of": "a7bc1b44",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[3].description"
       ],
-      "t": "পরিচয়, চাপ সামলানো, মানিয়ে নেওয়ার দক্ষতা, মানসিক সুস্থতা ও সিদ্ধান্ত নেওয়া — সঙ্গে সামাজিক মাধ্যমের প্রভাব।"
+      "t": "পরিচয়, চাপ সামলানো, মানিয়ে নেওয়ার দক্ষতা, মানসিক সুস্থতা ও দায়িত্বশীল সিদ্ধান্ত নেওয়া।"
     },
     {
-      "text": "Human growth and development, decision making, and reproductive systems.",
-      "of": "6599dfdb",
+      "text": "Human growth and development, and responsible decision-making.",
+      "of": "a9769238",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[4].description"
       ],
-      "t": "মানব-বৃদ্ধি ও বিকাশ, সিদ্ধান্ত নেওয়া এবং প্রজননতন্ত্র।"
+      "t": "মানব-বৃদ্ধি ও বিকাশ, এবং দায়িত্বশীল সিদ্ধান্ত নেওয়া।"
     },
     {
       "text": "Counseling",
       "of": "fd305788",
       "at": [
-        "charlotte-country-day:divisions[1].departments[5].courses[5].title"
+        "charlotte-country-day:divisions[1].departments[5].courses[5].title",
+        "charlotte-country-day:divisions[1].departments[5].courses[6].title"
       ],
       "t": "Counseling"
     },
     {
-      "text": "Life-skills development addressing values, friendships, cooperation, decision-making, and social skills.",
-      "of": "6dab267f",
+      "text": "Monthly classes on naming emotions, setting goals, managing stress and solving conflicts.",
+      "of": "79e6cb8f",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[5].description"
       ],
-      "t": "জীবনদক্ষতার বিকাশ, যেখানে মূল্যবোধ, বন্ধুত্ব, সহযোগিতা, সিদ্ধান্ত নেওয়া ও সামাজিক দক্ষতা নিয়ে কাজ হয়।"
+      "t": "আবেগকে নাম দিয়ে চেনা, লক্ষ্য ঠিক করা, চাপ সামলানো ও দ্বন্দ্ব মেটানো নিয়ে মাসিক ক্লাস।"
     },
     {
-      "text": "Counseling: Too Good For Drugs",
-      "of": "d4eae625",
-      "at": [
-        "charlotte-country-day:divisions[1].departments[5].courses[6].title"
-      ],
-      "t": "Counseling: Too Good For Drugs"
-    },
-    {
-      "text": "A curriculum addressing decision-making and communication skills.",
-      "of": "22d09a60",
+      "text": "Monthly classes on healthy choices, resisting peer pressure, goal setting and clear communication.",
+      "of": "5f702f8e",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[6].description"
       ],
-      "t": "সিদ্ধান্ত নেওয়া ও যোগাযোগের দক্ষতা নিয়ে একটি পাঠক্রম।"
+      "t": "স্বাস্থ্যকর সিদ্ধান্ত, সমবয়সীদের চাপ সামলানো, লক্ষ্য ঠিক করা ও স্পষ্ট যোগাযোগ নিয়ে মাসিক ক্লাস।"
     },
     {
-      "text": "Information Literacy",
-      "of": "c9a596aa",
+      "text": "Library Program",
+      "of": "a7e43bac",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[7].title"
       ],
-      "t": "Information Literacy"
+      "t": "Library Program"
     },
     {
-      "text": "Library-based research and digital-citizenship skills.",
-      "of": "f39a55a9",
+      "text": "Independent reading, research and digital literacy, taught with classroom teachers.",
+      "of": "b12f5b9b",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[7].description"
       ],
-      "t": "লাইব্রেরিভিত্তিক গবেষণা ও ডিজিটাল নাগরিকতার দক্ষতা।"
+      "t": "স্বাধীন পাঠ, গবেষণা ও ডিজিটাল সাক্ষরতা, যা শ্রেণিশিক্ষকদের সঙ্গে মিলে শেখানো হয়।"
     },
     {
-      "text": "Advisory",
-      "of": "1597c5ce",
+      "text": "The Advisory Program",
+      "of": "cdc69a9b",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[8].title"
       ],
-      "t": "Advisory"
+      "t": "The Advisory Program"
     },
     {
-      "text": "Each student is assigned a faculty advisor providing academic and personal guidance and serving as a school-family communication link.",
-      "of": "b2a3933b",
+      "text": "A small group that meets daily with an advisor, who mentors each student and keeps in touch with the family.",
+      "of": "61e5a921",
       "at": [
         "charlotte-country-day:divisions[1].departments[5].courses[8].description"
       ],
-      "t": "প্রত্যেক শিক্ষার্থীকে একজন শিক্ষক-উপদেষ্টা দেওয়া হয়, যিনি পড়াশোনা ও ব্যক্তিগত পরামর্শ দেন এবং স্কুল ও পরিবারের মধ্যে যোগসূত্র হিসেবে কাজ করেন।"
+      "t": "একটি ছোট দল, যা প্রতিদিন একজন উপদেষ্টার সঙ্গে বসে; তিনি প্রত্যেক শিক্ষার্থীকে পরামর্শ দেন এবং পরিবারের সঙ্গে যোগাযোগ রাখেন।"
     },
     {
-      "text": "117 course lines across 9 departments in the guide’s index — 23 AP courses AND 18 IB courses plus the full IB Diploma core. That is the 2025–26 guide; the 2026–27 profile counts 26 AP courses. Shown here as 121 entries, including five courses the guide describes but does not index.",
-      "of": "82da0ae8",
+      "text": "120 course lines across 9 departments in the guide’s index — 25 AP courses AND 18 IB courses plus the full IB Diploma core. That is the 2026–27 guide; the 2026–27 profile counts 26 AP courses, adding AP Comparative Government. Shown here as 125 entries, including four courses the guide describes but does not index.",
+      "of": "cacfeb12",
       "at": [
         "charlotte-country-day:divisions[2].teaser"
       ],
-      "t": "গাইডের সূচিতে 9টি বিভাগজুড়ে 117টি কোর্স-ধারা — 23টি AP কোর্স এবং 18টি IB কোর্স, সঙ্গে সম্পূর্ণ IB Diploma-র মূল অংশ। এটি 2025–26-এর গাইড; 2026–27 প্রোফাইল গোনে 26টি AP কোর্স। এখানে দেখানো হয়েছে 121টি এন্ট্রি হিসেবে, যার মধ্যে পাঁচটি কোর্স আছে যেগুলোর বিবরণ গাইডে আছে কিন্তু সূচিতে নেই।"
+      "t": "গাইডের সূচিতে 9টি বিভাগজুড়ে 120টি কোর্স-ধারা — 25টি AP কোর্স এবং 18টি IB কোর্স, সঙ্গে সম্পূর্ণ IB Diploma-র মূল অংশ। এটি 2026–27-এর গাইড; 2026–27 প্রোফাইল গোনে 26টি AP কোর্স, AP Comparative Government যোগ করে। এখানে দেখানো হয়েছে 125টি এন্ট্রি হিসেবে, যার মধ্যে চারটি কোর্স আছে যেগুলোর বিবরণ গাইডে আছে কিন্তু সূচিতে নেই।"
     },
     {
       "text": "English 9: Foundations in English",
@@ -14697,22 +14670,6 @@
       "t": "মৌলিক রচনা নিয়ে এক সেমিস্টারের একটি ঐচ্ছিক কোর্স।"
     },
     {
-      "text": "Intermediate & Advanced ESL",
-      "of": "d20b9ff8",
-      "at": [
-        "charlotte-country-day:divisions[2].departments[0].courses[9].title"
-      ],
-      "t": "Intermediate ও Advanced ESL"
-    },
-    {
-      "text": "English-language-support courses, alongside ESL American History and ESL World History, which may substitute for English or History credit.",
-      "of": "738a59da",
-      "at": [
-        "charlotte-country-day:divisions[2].departments[0].courses[9].description"
-      ],
-      "t": "ইংরেজি ভাষায় সহায়তার কোর্স, সঙ্গে ESL American History ও ESL World History, যেগুলো English বা History-র ক্রেডিটের বিকল্প হতে পারে।"
-    },
-    {
       "text": "The foundational algebra course.",
       "of": "458d9721",
       "at": [
@@ -14745,12 +14702,12 @@
       "t": "দ্বিতীয় বর্ষের বীজগণিত কোর্স।"
     },
     {
-      "text": "A more in-depth Algebra II with more theory, plus trigonometry and rational functions; requires 90 in Geometry or 83 in Honors Geometry, plus teacher recommendation.",
-      "of": "5e9109ad",
+      "text": "Much of the same material as Algebra II in much greater depth, with unfamiliar, non-routine problems; requires 90 in Geometry or 83 in Honors Geometry, plus teacher recommendation.",
+      "of": "442a2d32",
       "at": [
         "charlotte-country-day:divisions[2].departments[1].courses[4].description"
       ],
-      "t": "আরও তত্ত্বসহ আরও গভীর Algebra II, সঙ্গে ত্রিকোণমিতি ও মূলদ ফাংশন; এর জন্য Geometry-তে 90 অথবা Honors Geometry-তে 83, এবং শিক্ষকের সুপারিশ লাগে।"
+      "t": "অনেকটাই Algebra II-এর বিষয়, তবে অনেক বেশি গভীরে, সঙ্গে অচেনা ও গতানুগতিক নয় এমন সমস্যা; এর জন্য Geometry-তে 90 অথবা Honors Geometry-তে 83, এবং শিক্ষকের সুপারিশ লাগে।"
     },
     {
       "text": "Honors Algebra II/Precalculus",
@@ -15062,12 +15019,12 @@
       "t": "Marine Biology"
     },
     {
-      "text": "Marine biology concepts including trophic dynamics and marine ecosystems, with an expected overnight Charleston data-collection trip.",
-      "of": "e64aedc3",
+      "text": "Marine biology concepts including trophic dynamics and marine ecosystems, with a required overnight data-collection trip to Charleston.",
+      "of": "2ed277af",
       "at": [
         "charlotte-country-day:divisions[2].departments[2].courses[7].description"
       ],
-      "t": "সামুদ্রিক জীববিজ্ঞানের ধারণা, যাতে আছে খাদ্যস্তরের গতিপ্রকৃতি ও সামুদ্রিক বাস্তুতন্ত্র; Charleston-এ রাতযাপনসহ তথ্য-সংগ্রহের সফর প্রত্যাশিত।"
+      "t": "সামুদ্রিক জীববিজ্ঞানের ধারণা, যাতে আছে খাদ্যস্তরের গতিপ্রকৃতি ও সামুদ্রিক বাস্তুতন্ত্র; Charleston-এ রাতযাপনসহ তথ্য-সংগ্রহের সফর বাধ্যতামূলক।"
     },
     {
       "text": "Human Anatomy: External Structural Systems",
@@ -15118,20 +15075,20 @@
       "t": "Honors Chemistry I"
     },
     {
-      "text": "Accelerated chemistry; requires 87 in Biology and 87 in a math course (83 in Honors), plus previous or concurrent Algebra II.",
-      "of": "0edaff1c",
+      "text": "Accelerated chemistry; requires 87 in Biology and 87 in a math course (85 in Honors), plus previous or concurrent Algebra II.",
+      "of": "f84ca212",
       "at": [
         "charlotte-country-day:divisions[2].departments[2].courses[11].description"
       ],
-      "t": "দ্রুতগতির রসায়ন; এর জন্য Biology-তে 87 এবং একটি গণিত কোর্সে 87 (Honors-এ 83) লাগে, সঙ্গে আগে বা একই সঙ্গে Algebra II।"
+      "t": "দ্রুতগতির রসায়ন; এর জন্য Biology-তে 87 এবং একটি গণিত কোর্সে 87 (Honors-এ 85) লাগে, সঙ্গে আগে বা একই সঙ্গে Algebra II।"
     },
     {
-      "text": "College-level chemistry; requires 90 in Chemistry I or 85 in Honors Chemistry, plus previous or concurrent Precalculus.",
-      "of": "e965809b",
+      "text": "College-level chemistry; requires 90 in Chemistry I or 87 in Honors Chemistry, plus previous or concurrent Precalculus.",
+      "of": "b05f3b9d",
       "at": [
         "charlotte-country-day:divisions[2].departments[2].courses[12].description"
       ],
-      "t": "কলেজ-পর্যায়ের রসায়ন; এর জন্য Chemistry I-এ 90 অথবা Honors Chemistry-তে 85 লাগে, সঙ্গে আগে বা একই সঙ্গে Precalculus।"
+      "t": "কলেজ-পর্যায়ের রসায়ন; এর জন্য Chemistry I-এ 90 অথবা Honors Chemistry-তে 87 লাগে, সঙ্গে আগে বা একই সঙ্গে Precalculus।"
     },
     {
       "text": "IB Chemistry SL",
@@ -15174,20 +15131,12 @@
       "t": "প্রাথমিক পদার্থবিজ্ঞান।"
     },
     {
-      "text": "Honors Physics I",
-      "of": "2930e912",
-      "at": [
-        "charlotte-country-day:divisions[2].departments[2].courses[16].title"
-      ],
-      "t": "Honors Physics I"
-    },
-    {
-      "text": "A more analytical version of Physics I; requires 87 in the current full-year science course and 87 in math (83 in Honors for each), plus previous or concurrent Precalculus.",
-      "of": "63ff169a",
+      "text": "College-level physics with lab work, covering motion, forces, energy, momentum, rotation and fluids. For grades 11–12, or Grade 10 with department approval. Requires 90 in Chemistry (87 in Honors), or 85 in Physics I or an AP science. Students also need 87 in math (85 in Honors), with Precalculus taken before or alongside.",
+      "of": "9d38a29d",
       "at": [
         "charlotte-country-day:divisions[2].departments[2].courses[16].description"
       ],
-      "t": "Physics I-এর আরও বিশ্লেষণধর্মী রূপ; এর জন্য চলতি পূর্ণবর্ষের বিজ্ঞান কোর্সে 87 ও গণিতে 87 (দুটির ক্ষেত্রেই Honors-এ 83) লাগে, সঙ্গে আগে বা একই সঙ্গে Precalculus।"
+      "t": "ল্যাবের কাজসহ কলেজ-পর্যায়ের পদার্থবিজ্ঞান, যাতে আছে গতি, বল, শক্তি, ভরবেগ, ঘূর্ণন ও প্রবাহী পদার্থ। গ্রেড 11–12-এর জন্য, অথবা বিভাগের অনুমোদন থাকলে গ্রেড 10-এর জন্য। এর জন্য Chemistry-তে 90 (Honors-এ 87), অথবা Physics I বা কোনো AP বিজ্ঞান কোর্সে 85 লাগে। সঙ্গে গণিতে 87 (Honors-এ 85) এবং আগে বা একই সঙ্গে Precalculus-ও লাগে।"
     },
     {
       "text": "AP Physics C: Mechanics, E&M",
@@ -15198,12 +15147,12 @@
       "t": "AP Physics C: Mechanics, E&M"
     },
     {
-      "text": "Calculus-based college physics in mechanics and electricity and magnetism; requires 90 in Physics I or 85 in Honors Physics, plus previous or concurrent AP or IB Calculus.",
-      "of": "8152288f",
+      "text": "Calculus-based college physics in mechanics and electricity and magnetism, taken after a first physics course; requires AP or IB Calculus, already taken or alongside.",
+      "of": "aea832c5",
       "at": [
         "charlotte-country-day:divisions[2].departments[2].courses[17].description"
       ],
-      "t": "বলবিদ্যা এবং তড়িৎ ও চুম্বকত্বে ক্যালকুলাসভিত্তিক কলেজ-পর্যায়ের পদার্থবিজ্ঞান; এর জন্য Physics I-এ 90 অথবা Honors Physics-এ 85 লাগে, সঙ্গে আগে বা একই সঙ্গে AP বা IB Calculus।"
+      "t": "বলবিদ্যা এবং তড়িৎ ও চুম্বকত্বে ক্যালকুলাসভিত্তিক কলেজ-পর্যায়ের পদার্থবিজ্ঞান, যা পদার্থবিজ্ঞানের প্রথম একটি কোর্সের পরে নেওয়া হয়; এর জন্য আগে বা একই সঙ্গে AP বা IB Calculus লাগে।"
     },
     {
       "text": "Astronomy: Solar Systems",
@@ -15262,12 +15211,12 @@
       "t": "Organic Chemistry"
     },
     {
-      "text": "Replicates a semester of undergraduate organic chemistry with a full synthetic lab component; requires 83 in AP or IB Chemistry.",
-      "of": "e35ca3b6",
+      "text": "Replicates a semester of undergraduate organic chemistry with a full synthetic lab component; requires 87 in AP or IB Chemistry.",
+      "of": "1b6eff7a",
       "at": [
         "charlotte-country-day:divisions[2].departments[2].courses[21].description"
       ],
-      "t": "স্নাতক পর্যায়ের জৈব রসায়নের এক সেমিস্টারের সমতুল্য, সঙ্গে পূর্ণ সংশ্লেষণ-ল্যাব; এর জন্য AP বা IB Chemistry-তে 83 লাগে।"
+      "t": "স্নাতক পর্যায়ের জৈব রসায়নের এক সেমিস্টারের সমতুল্য, সঙ্গে পূর্ণ সংশ্লেষণ-ল্যাব; এর জন্য AP বা IB Chemistry-তে 87 লাগে।"
     },
     {
       "text": "Honors Principles of Engineering",
@@ -15520,10 +15469,26 @@
       "t": "আফ্রিকা ও আমেরিকায় দাসপ্রথা থেকে শুরু করে দাসপ্রথা বিলোপ, Harlem Renaissance এবং নাগরিক অধিকার আন্দোলন পর্যন্ত প্রধান বিষয়গুলো।"
     },
     {
+      "text": "Honors Topics in Advanced Economics",
+      "of": "0baf27d1",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[3].courses[15].title"
+      ],
+      "t": "Honors Topics in Advanced Economics"
+    },
+    {
+      "text": "A one-semester, college-level course in microeconomics and macroeconomics, taught through lectures, discussion and case studies. For grades 11–12. Requires 87 in Modern World History (85 in Honors or AP Human Geography) and 87 in Algebra II (85 in Honors), with Precalculus taken before or alongside.",
+      "of": "8f02a18b",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[3].courses[15].description"
+      ],
+      "t": "ব্যষ্টিক ও সামষ্টিক অর্থনীতিতে এক সেমিস্টারের কলেজ-পর্যায়ের কোর্স, যা বক্তৃতা, আলোচনা ও কেস স্টাডির মাধ্যমে পড়ানো হয়। গ্রেড 11–12-এর জন্য। এর জন্য Modern World History-তে 87 (Honors বা AP Human Geography-তে 85) এবং Algebra II-তে 87 (Honors-এ 85) লাগে, সঙ্গে আগে বা একই সঙ্গে Precalculus।"
+    },
+    {
       "text": "Education for Social Justice",
       "of": "514771a4",
       "at": [
-        "charlotte-country-day:divisions[2].departments[3].courses[15].title"
+        "charlotte-country-day:divisions[2].departments[3].courses[16].title"
       ],
       "t": "Education for Social Justice"
     },
@@ -15531,7 +15496,7 @@
       "text": "Critical analysis of several forms of social oppression and alternative ways of understanding social relations.",
       "of": "e04c3f45",
       "at": [
-        "charlotte-country-day:divisions[2].departments[3].courses[15].description"
+        "charlotte-country-day:divisions[2].departments[3].courses[16].description"
       ],
       "t": "সামাজিক নিপীড়নের কয়েকটি রূপের সমালোচনামূলক বিশ্লেষণ এবং সামাজিক সম্পর্ক বোঝার বিকল্প উপায়।"
     },
@@ -15539,7 +15504,7 @@
       "text": "IB Digital Society",
       "of": "c434311c",
       "at": [
-        "charlotte-country-day:divisions[2].departments[3].courses[16].title"
+        "charlotte-country-day:divisions[2].departments[3].courses[17].title"
       ],
       "t": "IB Digital Society"
     },
@@ -15547,21 +15512,21 @@
       "text": "IB",
       "of": "5ce8f4d2",
       "at": [
-        "charlotte-country-day:divisions[2].departments[3].courses[16].tag",
+        "charlotte-country-day:divisions[2].departments[3].courses[17].tag",
         "charlotte-country-day:divisions[2].departments[4].courses[2].tag",
         "charlotte-country-day:divisions[2].departments[4].courses[14].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[15].tag",
-        "charlotte-country-day:divisions[2].departments[5].courses[25].tag"
+        "charlotte-country-day:divisions[2].departments[5].courses[16].tag",
+        "charlotte-country-day:divisions[2].departments[5].courses[27].tag"
       ],
       "t": "IB"
     },
     {
-      "text": "Open to IB and non-IB students in 11th and 12th grade; requires 87 in the current history course (80 in honors) and previous or concurrent Precalculus.",
-      "of": "1f86656f",
+      "text": "How digital systems such as AI, data and algorithms shape society; open to IB and non-IB students in 11th and 12th grade. Requires 87 in the current history course (80 in honors) and previous or concurrent Precalculus.",
+      "of": "0e70b576",
       "at": [
-        "charlotte-country-day:divisions[2].departments[3].courses[16].description"
+        "charlotte-country-day:divisions[2].departments[3].courses[17].description"
       ],
-      "t": "11শ ও 12শ শ্রেণির IB ও IB নয় — দুই ধরনের শিক্ষার্থীর জন্যই খোলা; এর জন্য চলতি ইতিহাস কোর্সে 87 (honors-এ 80) এবং আগে বা একই সঙ্গে Precalculus লাগে।"
+      "t": "AI, উপাত্ত ও অ্যালগরিদমের মতো ডিজিটাল ব্যবস্থা কীভাবে সমাজকে গড়ে তোলে; 11শ ও 12শ শ্রেণির IB ও IB নয় — দুই ধরনের শিক্ষার্থীর জন্যই খোলা। এর জন্য চলতি ইতিহাস কোর্সে 87 (honors-এ 80) এবং আগে বা একই সঙ্গে Precalculus লাগে।"
     },
     {
       "text": "Honors Chinese I–V",
@@ -15572,12 +15537,12 @@
       "t": "Honors Chinese I–V"
     },
     {
-      "text": "A five-level Honors Mandarin sequence; entry requires 87 in a current French, Spanish, or Latin class, or 80 in a current Honors class.",
-      "of": "f07c6966",
+      "text": "A five-level Honors Mandarin sequence; entry requires 90 in a current French, Spanish, or Latin class, or 85 in a current Honors class.",
+      "of": "8d9fe1cf",
       "at": [
         "charlotte-country-day:divisions[2].departments[4].courses[0].description"
       ],
-      "t": "Mandarin-এর পাঁচ স্তরের একটি Honors ধারাবাহিকতা; ঢুকতে হলে চলতি French, Spanish বা Latin ক্লাসে 87, অথবা চলতি একটি Honors ক্লাসে 80 লাগে।"
+      "t": "Mandarin-এর পাঁচ স্তরের একটি Honors ধারাবাহিকতা; ঢুকতে হলে চলতি French, Spanish বা Latin ক্লাসে 90, অথবা চলতি একটি Honors ক্লাসে 85 লাগে।"
     },
     {
       "text": "Chinese II",
@@ -15628,12 +15593,12 @@
       "t": "Honors French II, III, IV"
     },
     {
-      "text": "Accelerated French; requires 93 in the current language class or 85 in current Honors.",
-      "of": "bdf92197",
+      "text": "Accelerated French; requires 93 in the current language class or 87 in current Honors.",
+      "of": "6781a005",
       "at": [
         "charlotte-country-day:divisions[2].departments[4].courses[4].description"
       ],
-      "t": "দ্রুতগতির French; এর জন্য চলতি ভাষা-ক্লাসে 93 অথবা চলতি Honors-এ 85 লাগে।"
+      "t": "দ্রুতগতির French; এর জন্য চলতি ভাষা-ক্লাসে 93 অথবা চলতি Honors-এ 87 লাগে।"
     },
     {
       "text": "AP French Language & Culture",
@@ -15644,12 +15609,12 @@
       "t": "AP French Language & Culture"
     },
     {
-      "text": "College-level French language and culture; requires 87 in Level 4 Honors.",
-      "of": "51ce3e3c",
+      "text": "College-level French language and culture; requires 90 in Level 4 Honors.",
+      "of": "a34f40c0",
       "at": [
         "charlotte-country-day:divisions[2].departments[4].courses[5].description"
       ],
-      "t": "কলেজ-পর্যায়ের French ভাষা ও সংস্কৃতি; এর জন্য Level 4 Honors-এ 87 লাগে।"
+      "t": "কলেজ-পর্যায়ের French ভাষা ও সংস্কৃতি; এর জন্য Level 4 Honors-এ 90 লাগে।"
     },
     {
       "text": "IB French HL",
@@ -15870,10 +15835,26 @@
       "t": "তালযন্ত্র পরিবেশনার একটি দল।"
     },
     {
+      "text": "Chime Ensemble",
+      "of": "ce18bcfa",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[5].courses[9].title"
+      ],
+      "t": "Chime Ensemble"
+    },
+    {
+      "text": "Students play hand chimes as a group while learning to read music; no musical training is needed. For grades 10–12, and for ninth graders in the second semester.",
+      "of": "fbf129c4",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[5].courses[9].description"
+      ],
+      "t": "শিক্ষার্থীরা দল বেঁধে হ্যান্ড চাইম বাজাতে বাজাতে স্বরলিপি পড়তে শেখে; সংগীতের কোনো প্রশিক্ষণ লাগে না। গ্রেড 10–12-এর জন্য, আর দ্বিতীয় সেমিস্টারে নবম শ্রেণির শিক্ষার্থীদের জন্যও।"
+    },
+    {
       "text": "Develops the ability to recognize and describe melody, harmony, texture, rhythm, form, history, and style; requires 87 in the current music class and an entrance proficiency exam.",
       "of": "8fc985dc",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[9].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[10].description"
       ],
       "t": "সুর, সুরসংগতি, বুনন, ছন্দ, আঙ্গিক, ইতিহাস ও রীতি চিনতে ও বর্ণনা করতে পারার ক্ষমতা গড়ে তোলে; এর জন্য চলতি সংগীত ক্লাসে 87 এবং একটি প্রবেশ দক্ষতা-পরীক্ষা লাগে।"
     },
@@ -15881,7 +15862,7 @@
       "text": "Acting/Directing I",
       "of": "aae17f96",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[10].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[11].title"
       ],
       "t": "Acting/Directing I"
     },
@@ -15889,7 +15870,7 @@
       "text": "Introduces the tools of acting through disciplined work on voice, speech, movement, and the actor’s use of self.",
       "of": "4d2b4951",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[10].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[11].description"
       ],
       "t": "কণ্ঠ, উচ্চারণ, চলন এবং অভিনেতার নিজেকে ব্যবহার করার নিয়মিত অনুশীলনের মধ্য দিয়ে অভিনয়ের সরঞ্জামগুলোর সঙ্গে পরিচয় করায়।"
     },
@@ -15897,23 +15878,23 @@
       "text": "Acting/Directing II",
       "of": "dffc4c0d",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[11].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[12].title"
       ],
       "t": "Acting/Directing II"
     },
     {
-      "text": "Advanced acting and directing across Stanislavsky, Strasberg, Adler, and Meisner approaches in workshop format.",
-      "of": "d025f4fa",
+      "text": "Advanced acting and directing in a workshop, where students create original work and apply techniques to scripts across a range of genres.",
+      "of": "f951b4ee",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[11].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[12].description"
       ],
-      "t": "কর্মশালার আকারে Stanislavsky, Strasberg, Adler ও Meisner পদ্ধতিজুড়ে উচ্চতর অভিনয় ও নির্দেশনা।"
+      "t": "কর্মশালার আকারে উচ্চতর অভিনয় ও নির্দেশনা, যেখানে শিক্ষার্থীরা মৌলিক কাজ তৈরি করে এবং নানা ধারার চিত্রনাট্যে কৌশল প্রয়োগ করে।"
     },
     {
       "text": "Theater Workshop",
       "of": "e956cd97",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[12].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[13].title"
       ],
       "t": "Theater Workshop"
     },
@@ -15921,7 +15902,7 @@
       "text": "A capstone project course for advanced students in acting, directing, or improv.",
       "of": "aad07054",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[12].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[13].description"
       ],
       "t": "অভিনয়, নির্দেশনা বা improv-এ অগ্রসর শিক্ষার্থীদের জন্য সমাপনী প্রকল্পের একটি কোর্স।"
     },
@@ -15929,39 +15910,39 @@
       "text": "Improvisation I",
       "of": "e0febe3e",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[13].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[14].title"
       ],
       "t": "Improvisation I"
     },
     {
-      "text": "In-depth study of short- and long-form improvisation plus sketch writing.",
-      "of": "6cde3b39",
+      "text": "An in-depth introduction to responding spontaneously to ideas and situations, building ensemble skills, nonverbal communication and risk-taking.",
+      "of": "878b7e75",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[13].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[14].description"
       ],
-      "t": "সংক্ষিপ্ত ও দীর্ঘ ধরনের improvisation-এর গভীর অধ্যয়ন, সঙ্গে sketch লেখা।"
+      "t": "ভাবনা ও পরিস্থিতিতে স্বতঃস্ফূর্তভাবে সাড়া দেওয়ার গভীর পরিচিতি, যা দলগত অভিনয়ের দক্ষতা, অবাচনিক যোগাযোগ ও ঝুঁকি নেওয়ার সাহস গড়ে তোলে।"
     },
     {
       "text": "Improvisation II",
       "of": "a805d555",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[14].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[15].title"
       ],
       "t": "Improvisation II"
     },
     {
-      "text": "Advanced improvisation building on Improvisation I.",
-      "of": "7c97a299",
+      "text": "Refines performance skills and original work, and looks at the history of improvisational theater.",
+      "of": "46d01388",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[14].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[15].description"
       ],
-      "t": "Improvisation I-এর ওপর গড়ে ওঠা উচ্চতর improvisation।"
+      "t": "মঞ্চ-পরিবেশনার দক্ষতা ও মৌলিক কাজকে আরও পরিণত করে, এবং তাৎক্ষণিক অভিনয়-নাট্যের ইতিহাস দেখে।"
     },
     {
       "text": "IB Theatre Arts (SL, HL)",
       "of": "1aced7a5",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[15].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[16].title"
       ],
       "t": "IB Theatre Arts (SL, HL)"
     },
@@ -15969,7 +15950,7 @@
       "text": "IB theatre at standard or higher level.",
       "of": "8540002d",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[15].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[16].description"
       ],
       "t": "সাধারণ বা উচ্চতর স্তরে IB থিয়েটার।"
     },
@@ -15977,7 +15958,7 @@
       "text": "2-D Art I–IV",
       "of": "be7d40e4",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[16].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[17].title"
       ],
       "t": "2-D Art I–IV"
     },
@@ -15985,7 +15966,7 @@
       "text": "A four-level sequence in two-dimensional art and drawing.",
       "of": "209c21ef",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[16].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[17].description"
       ],
       "t": "দ্বিমাত্রিক শিল্প ও অঙ্কনে চার স্তরের একটি ধারাবাহিকতা।"
     },
@@ -15993,7 +15974,7 @@
       "text": "Design/Photography I–IV",
       "of": "948a95c2",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[17].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[18].title"
       ],
       "t": "Design/Photography I–IV"
     },
@@ -16001,7 +15982,7 @@
       "text": "A four-level sequence in digital design and photography.",
       "of": "95223949",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[17].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[18].description"
       ],
       "t": "ডিজিটাল নকশা ও আলোকচিত্রে চার স্তরের একটি ধারাবাহিকতা।"
     },
@@ -16009,7 +15990,7 @@
       "text": "Sculpture I–IV",
       "of": "c5637463",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[18].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[19].title"
       ],
       "t": "Sculpture I–IV"
     },
@@ -16017,7 +15998,7 @@
       "text": "A four-level sequence in three-dimensional and sculptural work.",
       "of": "b5f1af9e",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[18].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[19].description"
       ],
       "t": "ত্রিমাত্রিক ও ভাস্কর্যের কাজে চার স্তরের একটি ধারাবাহিকতা।"
     },
@@ -16025,7 +16006,7 @@
       "text": "Architectural Design Studio",
       "of": "6db2f52a",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[19].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[20].title"
       ],
       "t": "Architectural Design Studio"
     },
@@ -16033,15 +16014,31 @@
       "text": "A studio course in architectural design.",
       "of": "e5037a97",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[19].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[20].description"
       ],
       "t": "স্থাপত্য-নকশার একটি স্টুডিও কোর্স।"
+    },
+    {
+      "text": "Architectural Design Studio II",
+      "of": "154caf94",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[5].courses[21].title"
+      ],
+      "t": "Architectural Design Studio II"
+    },
+    {
+      "text": "Building materials, construction methods and three-dimensional design, with hands-on Maker Space projects; follows the first studio.",
+      "of": "46eb6da1",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[5].courses[21].description"
+      ],
+      "t": "নির্মাণসামগ্রী, নির্মাণপদ্ধতি ও ত্রিমাত্রিক নকশা, সঙ্গে Maker Space-এ হাতে-কলমে প্রকল্প; এটি প্রথম Studio-র পরের ধাপ।"
     },
     {
       "text": "Special Projects in Visual Arts",
       "of": "3b48caeb",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[20].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[22].title"
       ],
       "t": "Special Projects in Visual Arts"
     },
@@ -16049,7 +16046,7 @@
       "text": "Portfolio-based independent studio work following Level IV; requires portfolio evaluation.",
       "of": "c635b62f",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[20].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[22].description"
       ],
       "t": "Level IV-এর পরে পোর্টফোলিওভিত্তিক স্বাধীন স্টুডিও কাজ; এর জন্য পোর্টফোলিও মূল্যায়ন লাগে।"
     },
@@ -16057,7 +16054,7 @@
       "text": "AP Studio: 2D Art",
       "of": "8ec6aea7",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[21].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[23].title"
       ],
       "t": "AP Studio: 2D Art"
     },
@@ -16065,7 +16062,7 @@
       "text": "A portfolio course emphasizing art-making as informed and critical decision-making.",
       "of": "9b40537b",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[21].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[23].description"
       ],
       "t": "পোর্টফোলিওভিত্তিক একটি কোর্স, যেখানে শিল্প-সৃষ্টিকে সুচিন্তিত ও সমালোচনামূলক সিদ্ধান্ত নেওয়ার প্রক্রিয়া হিসেবে দেখা হয়।"
     },
@@ -16073,7 +16070,7 @@
       "text": "AP Studio: Design/Photography",
       "of": "2b2fd872",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[22].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[24].title"
       ],
       "t": "AP Studio: Design/Photography"
     },
@@ -16081,7 +16078,7 @@
       "text": "An AP portfolio course in digital and photographic arts.",
       "of": "7a21e93a",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[22].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[24].description"
       ],
       "t": "ডিজিটাল ও আলোকচিত্র শিল্পে AP পোর্টফোলিও কোর্স।"
     },
@@ -16089,7 +16086,7 @@
       "text": "AP Studio: Sculpture",
       "of": "76904ba7",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[23].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[25].title"
       ],
       "t": "AP Studio: Sculpture"
     },
@@ -16097,7 +16094,7 @@
       "text": "An AP portfolio course addressing sculptural issues and purposeful decision-making.",
       "of": "6525611b",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[23].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[25].description"
       ],
       "t": "ভাস্কর্যের প্রশ্ন ও উদ্দেশ্যমূলক সিদ্ধান্ত নেওয়া নিয়ে একটি AP পোর্টফোলিও কোর্স।"
     },
@@ -16105,7 +16102,7 @@
       "text": "Significant works of art and architecture in European and non-European traditions from cave paintings to the twenty-first century.",
       "of": "2752a433",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[24].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[26].description"
       ],
       "t": "গুহাচিত্র থেকে একবিংশ শতক পর্যন্ত ইউরোপীয় ও অ-ইউরোপীয় ঐতিহ্যের গুরুত্বপূর্ণ শিল্পকর্ম ও স্থাপত্য।"
     },
@@ -16113,7 +16110,7 @@
       "text": "IB Art I & II (SL, HL)",
       "of": "817498f6",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[25].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[27].title"
       ],
       "t": "IB Art I & II (SL, HL)"
     },
@@ -16121,7 +16118,7 @@
       "text": "A two-year IB visual arts course; portfolios due February of sophomore year for admittance.",
       "of": "877b996d",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[25].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[27].description"
       ],
       "t": "দুই বছরের একটি IB দৃশ্যকলা কোর্স; ভর্তির জন্য পোর্টফোলিও জমা দিতে হয় দশম শ্রেণির ফেব্রুয়ারিতে।"
     },
@@ -16129,7 +16126,7 @@
       "text": "Students produce The Postscript, learning page layout, photo and copy editing, and writing.",
       "of": "16656d2d",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[26].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[28].description"
       ],
       "t": "শিক্ষার্থীরা The Postscript তৈরি করেন এবং পৃষ্ঠা-বিন্যাস, ছবি ও লেখা সম্পাদনা এবং লেখালেখি শেখেন।"
     },
@@ -16137,7 +16134,7 @@
       "text": "Yearbook Editor, Honors",
       "of": "1892f47f",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[27].title"
+        "charlotte-country-day:divisions[2].departments[5].courses[29].title"
       ],
       "t": "Yearbook Editor, Honors"
     },
@@ -16145,7 +16142,7 @@
       "text": "A leadership option for returning yearbook staff serving as team leaders and editors.",
       "of": "0bca4859",
       "at": [
-        "charlotte-country-day:divisions[2].departments[5].courses[27].description"
+        "charlotte-country-day:divisions[2].departments[5].courses[29].description"
       ],
       "t": "ফিরে আসা বর্ষপঞ্জি-কর্মীদের জন্য নেতৃত্বের একটি সুযোগ, যেখানে তাঁরা দলনেতা ও সম্পাদক হিসেবে কাজ করেন।"
     },
@@ -16159,44 +16156,52 @@
       "t": "প্রযুক্তি ও কম্পিউটার বিজ্ঞান"
     },
     {
-      "text": "Exploring Computer Science",
-      "of": "b10739ea",
+      "text": "Intro to Python & Logic",
+      "of": "3a492900",
       "at": [
         "charlotte-country-day:divisions[2].departments[6].courses[0].title"
       ],
-      "t": "Exploring Computer Science"
+      "t": "Intro to Python & Logic"
     },
     {
-      "text": "The breadth of computer science including Python programming, web page design, data analysis, phone apps, and ethical issues in computing.",
-      "of": "c31fbabd",
+      "text": "Writing and debugging code in Python, for grades 9–12; no coding experience is needed.",
+      "of": "94b6d143",
       "at": [
         "charlotte-country-day:divisions[2].departments[6].courses[0].description"
       ],
-      "t": "কম্পিউটার বিজ্ঞানের পরিধি — Python প্রোগ্রামিং, ওয়েবপাতার নকশা, তথ্য-বিশ্লেষণ, ফোনের অ্যাপ এবং কম্পিউটিংয়ের নৈতিক প্রশ্ন।"
+      "t": "Python-এ কোড লেখা ও ডিবাগ করা, গ্রেড 9–12-এর জন্য; কোডিংয়ের কোনো অভিজ্ঞতা লাগে না।"
+    },
+    {
+      "text": "How the internet works, how data is used and protected, and how algorithms shape decisions, with programming projects. For grades 10–12; requires 90 in Geometry or 85 in Honors Geometry. No coding experience is needed.",
+      "of": "76a47b48",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[6].courses[1].description"
+      ],
+      "t": "ইন্টারনেট কীভাবে কাজ করে, উপাত্ত কীভাবে ব্যবহার ও সুরক্ষিত করা হয়, আর অ্যালগরিদম কীভাবে সিদ্ধান্তকে প্রভাবিত করে, সঙ্গে প্রোগ্রামিং প্রকল্প। গ্রেড 10–12-এর জন্য; এর জন্য Geometry-তে 90 অথবা Honors Geometry-তে 85 লাগে। কোডিংয়ের কোনো অভিজ্ঞতা লাগে না।"
     },
     {
       "text": "Follows the College Board syllabus in Java, emphasizing problem-solving, object-oriented methodologies, algorithms, and container classes.",
       "of": "9c7806a7",
       "at": [
-        "charlotte-country-day:divisions[2].departments[6].courses[1].description"
+        "charlotte-country-day:divisions[2].departments[6].courses[2].description"
       ],
       "t": "Java-তে College Board-এর পাঠ্যসূচি অনুসরণ করে; জোর দেওয়া হয় সমস্যা-সমাধান, বস্তুভিত্তিক পদ্ধতি, অ্যালগরিদম ও container class-এ।"
     },
     {
-      "text": "Advanced Topics in Computer Science",
-      "of": "76e2bcaf",
+      "text": "Buccaneer Software Studio – Honors",
+      "of": "839c62f4",
       "at": [
-        "charlotte-country-day:divisions[2].departments[6].courses[2].title"
+        "charlotte-country-day:divisions[2].departments[6].courses[3].title"
       ],
-      "t": "Advanced Topics in Computer Science"
+      "t": "Buccaneer Software Studio – Honors"
     },
     {
-      "text": "Data structures in Java, then student-designed projects presented before the academic council; requires AP Computer Science and a project proposal approved at registration.",
-      "of": "61b7c02b",
+      "text": "Students work as a software team to build apps, web platforms and other large programs. For grades 11–12, after AP Computer Science A or with the instructor’s permission.",
+      "of": "9936b87b",
       "at": [
-        "charlotte-country-day:divisions[2].departments[6].courses[2].description"
+        "charlotte-country-day:divisions[2].departments[6].courses[3].description"
       ],
-      "t": "Java-তে ডেটা স্ট্রাকচার, তারপর শিক্ষার্থীদের নিজেদের নকশা করা প্রকল্প, যা academic council-এর সামনে উপস্থাপন করা হয়; এর জন্য AP Computer Science এবং নিবন্ধনের সময় অনুমোদিত একটি প্রকল্প-প্রস্তাব লাগে।"
+      "t": "শিক্ষার্থীরা একটি সফটওয়্যার দল হিসেবে কাজ করে অ্যাপ, ওয়েব প্ল্যাটফর্ম ও অন্যান্য বড় প্রোগ্রাম বানায়। গ্রেড 11–12-এর জন্য, AP Computer Science A-র পরে অথবা শিক্ষকের অনুমতি নিয়ে।"
     },
     {
       "text": "Non-Departmental",
@@ -16223,10 +16228,26 @@
       "t": "বাধ্যতামূলক একটি রূপান্তর-কোর্স, যাতে আছে লক্ষ্য নির্ধারণ, সময় ব্যবস্থাপনা, সিদ্ধান্ত নেওয়া, গণমাধ্যম সাক্ষরতা, নেতৃত্ব, সুস্থতা ও পরিচয়ের বিকাশ।"
     },
     {
+      "text": "Ethical Leadership in Practice: Centering Student Voice",
+      "of": "f6afc64c",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[7].courses[1].title"
+      ],
+      "t": "Ethical Leadership in Practice: Centering Student Voice"
+    },
+    {
+      "text": "Students study leadership theories and apply them to real questions at the school, then make recommendations to school leaders; taught by the Head of School.",
+      "of": "eac0096c",
+      "at": [
+        "charlotte-country-day:divisions[2].departments[7].courses[1].description"
+      ],
+      "t": "শিক্ষার্থীরা নেতৃত্বের তত্ত্ব পড়ে, স্কুলের বাস্তব প্রশ্নে তা প্রয়োগ করে, তারপর স্কুলের নেতৃত্বকে সুপারিশ দেয়; পড়ান Head of School।"
+    },
+    {
       "text": "IB Theory of Knowledge",
       "of": "df3cf264",
       "at": [
-        "charlotte-country-day:divisions[2].departments[7].courses[1].title"
+        "charlotte-country-day:divisions[2].departments[7].courses[2].title"
       ],
       "t": "IB Theory of Knowledge"
     },
@@ -16234,8 +16255,8 @@
       "text": "IB core",
       "of": "a6f70289",
       "at": [
-        "charlotte-country-day:divisions[2].departments[7].courses[1].tag",
-        "charlotte-country-day:divisions[2].departments[7].courses[3].tag"
+        "charlotte-country-day:divisions[2].departments[7].courses[2].tag",
+        "charlotte-country-day:divisions[2].departments[7].courses[4].tag"
       ],
       "t": "IB মূল অংশ"
     },
@@ -16243,31 +16264,31 @@
       "text": "A junior-year IB core course analyzing personal and shared knowledge using the knowledge framework.",
       "of": "cc49f5c4",
       "at": [
-        "charlotte-country-day:divisions[2].departments[7].courses[1].description"
+        "charlotte-country-day:divisions[2].departments[7].courses[2].description"
       ],
       "t": "junior বর্ষে IB-র মূল অংশের একটি কোর্স, যা knowledge framework ব্যবহার করে ব্যক্তিগত ও যৌথ জ্ঞান বিশ্লেষণ করে।"
     },
     {
-      "text": "Public Speaking and Professional Communication",
-      "of": "7dea299e",
+      "text": "Public Speaking",
+      "of": "af32eb92",
       "at": [
-        "charlotte-country-day:divisions[2].departments[7].courses[2].title"
+        "charlotte-country-day:divisions[2].departments[7].courses[3].title"
       ],
-      "t": "Public Speaking and Professional Communication"
+      "t": "Public Speaking"
     },
     {
-      "text": "Builds confidence before an audience and proficiency organizing content for varied speech categories, interviews, and active listening.",
-      "of": "58f020cf",
+      "text": "Students write their own talks and presentations, practice in front of a small class, and learn from recordings and feedback.",
+      "of": "61de92f6",
       "at": [
-        "charlotte-country-day:divisions[2].departments[7].courses[2].description"
+        "charlotte-country-day:divisions[2].departments[7].courses[3].description"
       ],
-      "t": "শ্রোতার সামনে আত্মবিশ্বাস গড়ে তোলে, আর নানা ধরনের বক্তৃতা, সাক্ষাৎকার ও মনোযোগী শ্রবণের জন্য বিষয় সাজানোর দক্ষতা বাড়ায়।"
+      "t": "শিক্ষার্থীরা নিজেদের বক্তৃতা ও উপস্থাপনা লেখে, ছোট একটি ক্লাসের সামনে অনুশীলন করে, আর রেকর্ডিং ও মতামত থেকে শেখে।"
     },
     {
       "text": "IB Extended Essay & CAS",
       "of": "eaf5dd93",
       "at": [
-        "charlotte-country-day:divisions[2].departments[7].courses[3].title"
+        "charlotte-country-day:divisions[2].departments[7].courses[4].title"
       ],
       "t": "IB Extended Essay ও CAS"
     },
@@ -16275,7 +16296,7 @@
       "text": "The IB core also requires the Extended Essay, a major research paper completed junior year, and Creativity, Activity & Service.",
       "of": "f35ee079",
       "at": [
-        "charlotte-country-day:divisions[2].departments[7].courses[3].description"
+        "charlotte-country-day:divisions[2].departments[7].courses[4].description"
       ],
       "t": "IB-র মূল অংশে আরও লাগে Extended Essay — junior বর্ষে শেষ হওয়া একটি বড় গবেষণাপত্র — এবং Creativity, Activity & Service।"
     },
@@ -18674,6 +18695,16 @@
       "t": "কলেজ-পর্যায়ের সাহিত্য-বিশ্লেষণ; পরীক্ষা বাধ্যতামূলক।"
     },
     {
+      "text": "Algebra 1",
+      "of": "94b1c55c",
+      "at": [
+        "covenant-day:divisions[0].departments[1].courses[0].title",
+        "southlake-christian:divisions[1].departments[0].courses[8].title",
+        "trinity-episcopal:divisions[1].departments[0].courses[5].title"
+      ],
+      "t": "Algebra 1"
+    },
+    {
       "text": "The entry course of the math sequence.",
       "of": "e76a6dd4",
       "at": [
@@ -20719,6 +20750,14 @@
         "davidson-day:divisions[1].departments[0].courses[7].description"
       ],
       "t": "অষ্টম শ্রেণির প্রচলিত কোর্স, যা Algebra 1-এ নিয়ে যায়।"
+    },
+    {
+      "text": "Honors Algebra 1",
+      "of": "6798cd9f",
+      "at": [
+        "davidson-day:divisions[1].departments[0].courses[8].title"
+      ],
+      "t": "Honors Algebra 1"
     },
     {
       "text": "Upper-School-credit algebra taken as early as Grade 7 on the fastest track.",
@@ -26116,6 +26155,14 @@
         "hickory-grove-christian:divisions[1].departments[8].courses[4].description"
       ],
       "t": "কেবল নির্বাচিত 8ম গ্রেডের শিক্ষার্থীদের জন্য: সেবামূলক নেতৃত্বের এক সেমিস্টারের কোর্স, সারা বছর ক্যাম্পাস লিডার হিসেবে সেবা করার অঙ্গীকারসহ।"
+    },
+    {
+      "text": "2025-26",
+      "of": "fe38e73d",
+      "at": [
+        "gaston-day:guideYear"
+      ],
+      "t": "2025-26"
     },
     {
       "text": "Five subject strands by grade, plus required LEAD courses and arts electives. (The Early/Lower School, PS–4, publishes no named courses or per-grade subject list.)",
