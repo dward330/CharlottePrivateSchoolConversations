@@ -1,11 +1,11 @@
 ---
 name: globalrefresh
 title: /global-exposure builds, adds a missing card to, or refreshes a school's Global Exposure area from its own live site, and /add-school uses it
-status: in-progress
+status: implemented
 phases: 1
 created: 2027-01-02
 branch: feat/global-exposure-refresh
-prs: []
+prs: [710]
 ---
 
 # `/global-exposure` gets build, add-card and refresh modes
