@@ -208,3 +208,16 @@ fiscal year ending 2026. Read in Claude in Chrome: the organization page
 URL (`/nonprofits/full_text/202643179349307294/IRS990ScheduleD`, which redirects to a signed
 copy titled "TY 2025 Form 990 Schedule D") for Parts V and VI. The 990-T (unrelated business income)
 was not read: it carries nothing this area prints.
+
+### Re-verification 2027-01-02 (plan consistency11, self-scan)
+
+Read in Claude in Chrome:
+
+- https://www.charlottecountryday.org/admissions/our-campuses : the page prints both "Our students benefit from two campuses located
+  four miles apart, covering approximately 117 acres" and "Our three campuses offer students a
+  wealth of opportunities"; "Less than 10 miles away near Weddington, Our Farm".
+- https://www.charlottecountryday.org/cd-experience/beyond-the-classroom/weddington-farm : headed "Our Farm"; "Nestled in Weddington, NC
+  lies a remarkable 330-acres of land"; "Weddington Farm is an exemplary model of sustainable
+  farming"; "an eight-mile trail system". The 2026-27 profile PDF says "a ten-mile trail system".
+- https://www.charlottecountryday.org/summer/farm-details : "330-acre working farm and outdoor learning lab, located at 1509 Crane Road
+  in Waxhaw, NC, just 15 miles from campus". One farm, two names and two place names.
