@@ -1,7 +1,7 @@
 ---
 name: ccdcourses
 title: Charlotte Country Day's course cards move to the 2026–27 Upper School guide and the rewritten Middle School pages
-status: in-progress
+status: english-done
 phases: 2
 created: 2027-01-02
 branch: fix/ccdcourses
@@ -321,3 +321,36 @@ once this is live, because a course count is restated in four other areas.
 - **Compare's innovation and design row.** Renaming the Middle School department to `Science` also takes this
   school's Middle School mark off that row (`["LS","MS"]` → `["LS"]`). It follows from removing the Engineering
   row. The `'Science & Engineering'` alias in `courseMatrix.ts` matched nothing afterward and is gone.
+
+### Adversarial review 2027-01-02
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|---|---|---|---|---|
+| 1 (`7c06f283`) | 10 | 9 | 1 | 9 | 0 |
+| 2 (`e0ce0792`) | 2 | 2 | 0 | 2 | 0 |
+| 3 (`0a11f335`) | 1 | 1 | 0 | 1 | 0 |
+
+Pass 1:
+- R1 General Music evidence and tag: fixed (music page quoted in the record, tag "From Gr 5").
+- R2 Economics entry rule: fixed (the whole p. 8 rule is on the row).
+- R3 AP Physics 1 before AP Physics C: fixed (credited to the profile; outside the plan's scope, picked by the developer).
+- R4 College Support's computer science text had no guide link: fixed (the course guide is in that card's sources).
+- R5 stale clause in the skill's `sources.md`: fixed.
+- R6 25 AP beside 26 AP with no reason: fixed (the Upper School teaser and the Compare note now end
+  "adding AP Comparative Government", which is longer than the text in steps 2 and 7).
+- R7 grade limits on three rows, and the Software Studio's permission route: fixed.
+- R8 "early grades" in the French row: fixed.
+- R9 Compare's innovation and design row: fixed (noted above, unused alias removed).
+- R10 "23 AP + 18 IB" in code comments: rejected, an example of how a compound value is added up.
+
+Pass 2:
+- 1 Implementation notes out of date: fixed.
+- 2 permission route and Chime Ensemble grades missing from the record and a dev-only flag: fixed.
+
+Pass 3:
+- 1 notes left out the R4 and R6 wording changes: fixed by the R4 and R6 lines above.
+
+Pass 4 skipped: the only change after pass 3 is this record.
+
+**For Phase 2.** `src/lib/courseMatrix.ts` lost one unused line, so the browser audits may widen to a full
+sweep by themselves. That line cannot change a page beyond this school's Compare column.
