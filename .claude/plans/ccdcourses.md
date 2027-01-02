@@ -1,11 +1,11 @@
 ---
 name: ccdcourses
 title: Charlotte Country Day's course cards move to the 2026–27 Upper School guide and the rewritten Middle School pages
-status: english-done
+status: implemented
 phases: 2
 created: 2027-01-02
 branch: fix/ccdcourses
-prs: []
+prs: [705]
 ---
 
 # Charlotte Country Day: 2026–27 courses
@@ -365,3 +365,4 @@ sweep by themselves. That line cannot change a page beyond this school's Compare
   translate only World Geography, as they do World History. Everything else stays in English.
 - `check_work_integrity.mjs` reports 189 positional findings (21 per locale). It compares row N with row N, and a
   splice moves rows. Checked by stamp instead: 0 carried rows changed.
+- The date, mobile and right-to-left audits ran as full sweeps, split by locale and in parallel. All pass.
