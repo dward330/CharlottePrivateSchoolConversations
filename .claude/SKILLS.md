@@ -705,7 +705,7 @@ cycle. `/add-school`'s plan follows its *Build mode* for a new school.
 | **9** | Updates the school's one citation record in place with a dated entry, and its `sources.md` entry. |
 | **10** | Reports, then invokes `/plan` as `<short slug>globalrefresh`. With no differences, says so in one line and stops. |
 | **Add-card** | Researches one card and gives GO or NO-GO (a confirmed absence, recorded). |
-| **B1–B7** | **Build mode**: confirm the school, two research passes, map onto the live card registry, a go / no-go on live pages only against the thinnest shipped school, re-verification, one round of questions, then the record and a build brief with the wiring list. `/add-school`'s plan uses B1 to B6. |
+| **B1–B7** | **Build mode**: confirm the school, two research passes, map onto the live card registry, a go / no-go on live pages only against the thinnest shipped school, re-verification, one round of questions, then the record and a build brief with the wiring list. `/add-school`'s plan uses B1 to B6, then B7's record, `sources.md` entry and wiring list. |
 | **`--all`** | The **full refresh for every school that has the area**, one after another. Progress is saved after every card in `reports/global-exposure/all/PROGRESS.md`, so a run picks up where it stopped. Ends with a quick look at the schools without the area, one round of questions and one plan, `allglobal<mon><yy>`. |
 | **`--all --cycles-only`** | The quick check: who has posted a new cycle, or lost a page. One shared record. It cannot say a school is unchanged. |
 

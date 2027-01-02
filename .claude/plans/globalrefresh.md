@@ -366,8 +366,8 @@ standing rule.
 
 - **The go / no-go names one more case than the plan did.** The plan gave GO, thin for a school that misses one test,
   and NO-GO when no live page names a trip, an exchange or a credential. It said nothing about a school that has a
-  live page and fails both the trip test and the card test. The skill calls that a NO-GO. Confirmed by the user at the
-  review, 2027-01-02.
+  live page and fails both the trip test and the card test. The skill calls that a NO-GO. The user chose to have it
+  recorded here at the review, 2027-01-02.
 - **A K–8 key in the `travel-*` rows fails for every K–8 school**, not only one that has the area: Compare shows
   neither.
 - **`/add-school` follows B1 to B6, then B7's record, `sources.md` entry and wiring list.** Only the `/plan` handoff is
@@ -391,6 +391,12 @@ Pass 1: 9 found, 8 confirmed, 1 rejected, 8 fixed, 0 declined.
 - #7 (R8) minor: the extra NO-GO case. Recorded above.
 - #8 (R9) minor: Carmel Christian's lead. Fixed.
 - R1 rejected: the Skills Guide was being held until the fixes from this pass were in, and was then republished.
+
+Pass 2, on those fixes: 3 found, 3 confirmed, 0 rejected, 3 fixed, 0 declined.
+
+- #1 minor: the likely-GO wording left out a likely NO-GO the user keeps. Fixed in both files.
+- #2 minor: the K–8 wizard note named the wrong cause. Fixed.
+- #3 minor: two lines still said B1 to B6 alone. Fixed.
 
 ## Appendix: `survey.mjs`
 

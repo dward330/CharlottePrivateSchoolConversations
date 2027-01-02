@@ -565,5 +565,5 @@ dates in `sources.md`. End by naming the schools due a full run. It asks nothing
 - [`/course-offerings`](../course-offerings/SKILL.md): the model for the modes, `sources.md` and the survey.
 - [`/site-recheck`](../site-recheck/SKILL.md): the whole school against its site. Use it after a site rebuild.
 - [`/faith-life`](../faith-life/SKILL.md): mission trips sit on its service card, and may be named on both.
-- [`/add-school`](../add-school/SKILL.md): a new school's plan follows *Build mode*, B1 to B6.
+- [`/add-school`](../add-school/SKILL.md): a new school's plan follows *Build mode*, B1 to B6, then B7's record, `sources.md` entry and wiring list.
 - [`src/data/internationalTravel/README.md`](../../../src/data/internationalTravel/README.md): the data rules.
