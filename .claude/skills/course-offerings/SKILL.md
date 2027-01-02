@@ -13,8 +13,9 @@ description: >
   which differ by school and are mapped in sources.md beside this skill), finds whether the
   school has posted a new edition (always put to the user), diffs every course, count and link
   against the app, and hands /plan a two-phase brief covering the cards and everything that
-  restates them. `--all` is a light sweep that names which schools have posted a new catalog or
-  moved a source. Tells the developer to turn on the Claude in Chrome extension first, because
+  restates them. `--all` runs that full refresh for every school in the app, one after another,
+  saving as it goes, and ends in one plan; `--all --editions-only` is the quick check that only
+  names which schools have posted a new catalog or moved a source. Tells the developer to turn on the Claude in Chrome extension first, because
   most roster sites answer scripted fetches with a Cloudflare challenge. Use when the user types
   /course-offerings, or asks to "refresh <school>'s course offerings", "has <school> posted next
   year's course catalog", "add the Lower School courses for <school>", "add Course Offerings for
@@ -129,7 +130,8 @@ when a card exists but holds one row, as Davidson Day's Lower School does.
 Say which mode and why. Then read `.claude/plans/INDEX.md`: if a plan that builds or refreshes
 this school's courses is not yet implemented, say so and ask whether to go on.
 
-`--all` runs the sweep in the *`--all` mode* section.
+`--all` runs the full refresh for every school (the *All-schools mode* section).
+`--all --editions-only` runs the quick check (the *Editions-only check* section).
 
 ## Step 2 — Read what the app holds
 
@@ -457,23 +459,101 @@ lines and the wiring a new school's courses need:
 - the ingest, `npm run schema`, then the gates in Step 9;
 - two phases, with the school spliced into the `course-offerings` work files.
 
-## `--all` mode
+## All-schools mode (`--all`)
 
-`/course-offerings --all` is the cheap sweep. Run it in **February, May and September**: the
-catalogs the app holds were posted between January and April, and Country Day's was
-re-issued in August.
+`/course-offerings --all` runs the refresh for **every school in the app**, one school after
+another, and hands over one plan. Run it in **February, May and September**: the catalogs the
+app holds were posted between January and April, and Country Day's was re-issued in August.
+
+**⛔ Every school gets the full single-school pass** (user, 2027-01-02: a light sweep does not
+get all the data). A school's result must be the one `/course-offerings <school>` would have
+given on the same day: every level pulled from its source, counted, and every row diffed
+(Steps 2 to 6). A light check cannot see a change on a division page or inside a tile, which
+is where most Lower and Middle School cards come from, and it counts nothing. **When time or
+tokens run short, cover fewer schools in the sitting, never less of a school.**
+
+**The one safe skip.** A level whose source is a file with the **same SHA-256 as the record**
+has not changed, so its pull and census are skipped and the record gets a dated line saying so.
+That holds only when the record's text came from that file. A page, a tile set or a flipbook
+read on screen has no hash and is always re-read in full. Step 6 still runs for the school if
+any of its levels changed.
+
+**Which schools.** Every slug in `schools.json`, in `schools.json` order. Work the list out on
+each run and never type a count. `--all` with a school named contradicts itself: ask which the
+user meant. A level with no card is **not** researched here (that is add-level mode), but if a
+school's pages now plainly show a course list for one, say so in the report.
+
+**Before the first school:**
+
+1. **Chrome** (Step 0). If it drops out partway, stop and ask the user to reconnect it.
+2. **Open plans.** Read `.claude/plans/INDEX.md` for an unimplemented plan that changes any
+   school's courses. Name it and ask, or two plans will edit the same rows.
+3. **The progress file**, `reports/course-offerings/all/PROGRESS.md` (ignored by git). If one
+   is there, this run **continues** it. If it is over 30 days old, ask whether to continue or
+   start again, because the schools already done may be out of date.
+4. **The survey**, with no school, saved into the progress file as the starting state.
+
+**Then, one school at a time, finish all of this before opening the next:**
+
+1. Re-read Steps 2 to 8 of this file and the school's `sources.md` entry. By the sixth school
+   the start of the conversation has been summarized, and a method worked from memory gets
+   thinner. Every school reads differently, so the last school's method is the wrong one.
+2. Run Steps 2 to 6. **Hold the edition question** (Step 3): note the new edition in the
+   progress file and census the school against the **newest** edition posted, so the answer
+   costs no second pull. If the user later chooses to stay on the current edition, that
+   school's findings are cut down to what is wrong within it.
+3. After **each level**, write its line in the progress file: the source read (address, date,
+   hash or "no file"), the edition, rows before → after, and the count of findings by class.
+   A run cut off mid-school then loses one level at most.
+4. Write the school's record and update its `sources.md` entry (Step 8), a no-change result
+   included.
+5. Mark the school **done**, and print its short report.
+
+**A school is done only when every level it has a card for has a line.** A source that would
+not open is tried again at the end of the run. If it still will not open, the school is
+**done, with unchecked sources**, each one named in the final report. Never list such a level
+as "no change".
+
+**The user's calls, in one round at the end**: every new edition found (Step 3's two options,
+per school, four to a question) and every source that is gone (Step 7). Nothing is decided for
+them, and nothing is asked school by school while the run is going.
+
+**Stopping and picking up again.** A whole run can use more than one usage limit, and that is
+expected. Typing `/course-offerings --all` again continues from the first level without a
+line. Before continuing, check that each done school's record still holds this run's dated
+entry: the files are uncommitted, and the working tree is shared. When a run stops at a limit,
+tell the user to continue it in a new window, which costs less than a long one.
+
+**The report.** One table, a row per school: the edition before → after, rows before → after
+per level, `us-courses` and `advanced-courses` before → after, and the findings by class. Then
+Step 9's detail for each school where something moved. Say how many schools are done. **Never
+report an unfinished run as finished**, and never list a school not yet reached as "no change".
+
+**One plan for all of it.** When every school is done and the user has made their calls,
+invoke `/plan` once, as `allcourses<mon><yy>` (`allcoursesfeb27`), with a section per school
+that carries the whole Step 9 brief. One plan means one ingest, one splice and rebuild of
+`course-offerings` and `metric-values` per locale, and one review. A school where nothing
+moved contributes its record only. If the user wants the finished schools shipped before the
+rest, hand those over, mark them **handed off** in the progress file, and use a different plan
+name for the others. Delete `reports/course-offerings/all/` once the plan covering the last
+school is written: everything that lasts is in the records and `sources.md`.
+
+## Editions-only check (`--all --editions-only`)
+
+The quick look, for when the question is only "has anyone posted a new catalog?". It is not a
+refresh and **it cannot say a school is unchanged**.
 
 Run the survey with no school. Then, for every school, serially per host and paced as Step 0
 says, open each level's source link and the page that links it. Read only: does the link
 still resolve, which edition is posted (year, file hash, or the tile titles for an undated
 page), and whether the school now shows a course source for a level that has no card.
 
-Print one row per school: **unchanged**, **new edition posted**, **same edition, file
-changed**, **source moved**, or **a missing level may now be published**. Write one record,
-`source-material/course-offerings/_shared/All Schools - Course Offerings - Curriculum Edition
-Check <YYYY-MM>.md` (the `_shared` folder is not a school, so the ingest gives it no card),
-and update the editions and addresses in `sources.md`. End by naming the schools due a full
-run.
+Print one row per school: **new edition posted**, **same edition, file changed**, **source
+moved**, **a missing level may now be published**, or **nothing seen at this depth**. Write
+one record, `source-material/course-offerings/_shared/All Schools - Course Offerings -
+Curriculum Edition Check <YYYY-MM>.md` (the `_shared` folder is not a school, so the ingest
+gives it no card), and update the editions and addresses in `sources.md`. End by naming the
+schools due a full run.
 
 It asks nothing, plans nothing and counts no courses.
 

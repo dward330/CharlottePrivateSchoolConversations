@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * survey.mjs — a read-only report on every school's Course Offerings data, for
- * /course-offerings Step 1, its go / no-go bar and its --all sweep.
+ * /course-offerings Step 1, its go / no-go bar and both --all modes.
  *
  *   node .claude/skills/course-offerings/survey.mjs
  *   node .claude/skills/course-offerings/survey.mjs --school <slug>

@@ -744,7 +744,9 @@ course cards (user, 2027-01-02). It picks one of three modes from the repo, usin
 beside the skill. **Build mode** is for a school with no course data, and `/add-school`'s plan
 follows it for a new school. **Add-level mode** is for a level a school teaches with no card.
 **Refresh mode** re-reads every level and compares every course, count and link with the app.
-`--all` is a light sweep of every school's catalog edition: run it in February, May and September.
+`--all` runs that full refresh for every school, saving after each level and ending in one plan
+(user, 2027-01-02: a light sweep does not get all the data). Run it in February, May and
+September. `--all --editions-only` is the quick check of which schools posted a new catalog.
 
 **No two schools publish their courses the same way**: a text PDF, a two-column PDF, a flipbook
 with a PDF behind it, Issuu page images that need OCR, click-to-open tiles, division pages, or a
